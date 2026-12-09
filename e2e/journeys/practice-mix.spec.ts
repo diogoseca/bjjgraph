@@ -10,7 +10,8 @@ const CLASSIC = { answerMode: "classic" } as const
  * which included past + new (new = gaps) okay? Similar to how Anki mixes known + new cards", and "The
  * goal today is to do 20 flashcards". Three claims, each read off the mounted session the player opens,
  * never recomputed here:
- *   1. a fresh player's Practice holds new gap cards (the weak-spots ranking, D1);
+ *   1. a fresh player's Practice holds new cards, by value from standing (PLAN2, v1.398.0, the owner's U270 a; until then the
+ *      weak-spots ranking, D1), and its words say which rolls they prepare for;
  *   2. a player with due cards gets the planner's queue — with the planner already loaded (2a), and pressed COLD
  *      (2b, SIDE-R2 B1): the drawer's opening asks for the planner, and a queue pressed before it lands is upgraded
  *      to the plan once it does; a revealed, ungraded card stays put (2c, SIDE-R3 N4), even when the planner lands
@@ -61,7 +62,7 @@ async function setup(page: any, seed: { due: number, answered: number }, beforeO
     if (warm && !await a._ensureGameplanRuntime()) throw Error("Study runtime did not load");
     a.setPaused(true);
     a.srs = {}; a.prep = {}; a.stage = {}; a.rec = {}; a.cardDone = new Set(); a._miniGraded = new Set();
-    a._gameplanProvider = null;   // no study comparison: new cards come from the weak-spots ranking (D1)
+    a._gameplanProvider = null;   // no study comparison: new cards by value from standing (PLAN2; the weak spots until v1.398.0, D1)
     const day = a._epochDay();
     // reviews: ONE owed card in each of `due` real decks, so the planner's card ratio has rows to space
     const keys = Object.keys(a.flashcards.decks).filter((k) => k.endsWith("|Top") && a._deckCardCount(a.flashcards.decks[k]) >= 3).slice(0, due + 2);
@@ -87,8 +88,8 @@ async function setup(page: any, seed: { due: number, answered: number }, beforeO
 /** The Practice door the player has today: the stat row's due cell (the sidebar's Practice row later). */
 async function openPractice(j: any, cold = false) {
   // L2 (v1.292.0): Master the game asks a place's moves before its cards; these journeys are about the cards, so their
-  // player knows the moves today's plan would ask. `cold`: the journey holds the planner's chunk, so nothing is marked,
-  // and its plan asks moves (the count below takes them out of the day's goal, as the plan does)
+  // player knows the moves today's plan would ask. `cold`: nothing is marked (a journey holding the planner's chunk, or claim
+  // 1's fresh player), and its plan asks moves (the count below takes them out of the day's goal, as the plan does)
   if (!cold) await j.knowsPlanMoves();
   await j.clickByMouse('[data-explore-stats] [data-b="due"]', "Practice");
   // L1 (v1.290.0): Master the game opens as a list with one button; its press opens the day's first card, as the row did by itself before
@@ -116,16 +117,28 @@ async function readQueue(page: any) {
   return rows;
 }
 
-test("Practice: a fresh player's session is new gap cards from the weak-spots ranking", async ({ page }) => {
+test("Practice: a fresh player's session is new cards, by value from standing", async ({ page }) => {
   const { j, fx } = await setup(page, { due: 0, answered: 0 });
   expect(fx.goal, "the default daily goal is 20 cards").toBe(20);
-  await openPractice(j);
+  // A FRESH PLAYER AS THEY COME (PLAN2 round 2, PR #523's reader, L5: round 1 marked every move the plan asks known first, which
+  // made this a player who knows every move): no answer, no known move, Practice pressed at once. The value is priced after the
+  // frame (lazy, v1.340.0); a press before it opens on the traffic order, and the untouched session takes the priced plan when
+  // it lands (round 2, M1). So the claim is read once the session's plan is priced. Its places ask their moves too (L2): the rows
+  // read below are the deck rows
+  expect(await page.evaluate(() => { const a = (window as any).__neural; return [Object.keys(a.srs || {}).length, Object.keys(a.moves || {}).length]; }),
+    "premise: a fresh player, no answer and no known move").toEqual([0, 0]);
+  await openPractice(j, true);   // (nothing marked)
+  await expect.poll(() => page.evaluate(() => { const p = (window as any).__neural._session?.plan; return p && p.value ? p.value.status : null; }),
+    { timeout: 90_000, message: "the session's plan is priced for a fresh player" }).toBe("ok");
   const rows = await readQueue(page);
   console.log(`[practice] fresh: ${rows.length} rows, kinds ${rows.map((r) => r.kind).join(",")}`);
-  expect(rows.every((r) => r.kind === "new"), "every row is a new gap deck").toBe(true);
-  const ranking = await page.evaluate(() => (window as any).__neural.weakSpots().keys as string[]);
-  expect(rows.every((r) => ranking.includes(r.key)), "each comes from the weak-spots ranking").toBe(true);
-  await inDetails(page, () => expect(page.locator('[data-session-section="Practice"]')).toContainText("weakest first"));
+  expect(rows.every((r) => r.kind === "new"), "every row is a new deck").toBe(true);
+  // PLAN2: the worth plan, priced from standing, the same rule as every player's (which things, and in what order:
+  // plan-start-standing.spec.ts and tests/plan_blend.test.mjs)
+  expect(await page.evaluate(() => { const p = (window as any).__neural._session.plan; return [p.order, p.value && p.value.status, p.value && p.value.start]; }),
+    "the worth plan, from standing").toEqual(["worth", "ok", "standing-position"]);
+  await inDetails(page, () => expect(page.locator('[data-session-section="Practice"]')).toContainText("new, by how much they raise your win chance"));
+  await expect(page.locator("[data-plan-more]"), "More new cards, by the same rule").toHaveText("More new cards \u00b7 for rolls that start standing");
   await expect(page.locator("[data-practice-goal]")).toHaveText("Daily goal: 0 of 20 today");
 });
 

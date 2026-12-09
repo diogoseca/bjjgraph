@@ -276,6 +276,9 @@ for (const touch of [true, false]) {
     test.use(touch ? { viewport: { width: 390, height: 631 }, hasTouch: true, isMobile: true } : { viewport: { width: 1440, height: 900 } })
 
     // FINDING 1, route H: a corridor door (the list, its shelf unfolded), the shelf folded, "Start today's session", then ≡ ONCE
+    // (PLAN2 round 2: at 390x631 More's price, landing after the frame once its button is in view, repainted the list after the
+    // fold, and card first opened a card by itself: unfolding the shelf now spends card first, `_masterBelts`. Mutant SB, that
+    // spend taken away: this test red at the touch size, the mouse size green, its price landing before the fold)
     test(`R1-1: ≡ shows the list at its first press after a card the player opened (a corridor door, then the button) (${touch ? "touch" : "mouse"})`, async ({ page }) => {
       const { j } = await setup(page)
       await press(page, ".ng-logo", "open the drawer", touch)

@@ -56,6 +56,9 @@ async function door(page: any, j: any, keyboard = false, touch = false, belts = 
     await page.touchscreen.tap(b!.x + b!.width / 2, b!.y + b!.height / 2);
   } else await j.clickByMouse(selector, "open Practice");
   await expect(page.locator("[data-practice-page]")).toHaveCount(1);
+  // PLAN2 round 2 (M1): the known moves above made the value price again, and an untouched session takes the priced plan when
+  // it lands, the page opening again on its first place; these journeys act on the page once that has happened (`planSettled`)
+  if (!held) await j.planSettled();
   // L1-R0 (v1.290.0): the open card's buttons (Reveal, Review again, Got it, ‹ ›) are moved into the drawer's foot, one bar for
   // the open ask (`_masterDock`), so this file presses them there, `[data-master-bar]`, the same buttons with the same handlers.
   // L1 (v1.290.0): Master the game opens as a list with one button, the shelf folded under "Belt lessons". These journeys were

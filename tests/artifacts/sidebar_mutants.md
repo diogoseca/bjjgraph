@@ -26,7 +26,7 @@ App (`e2e/journeys/practice-mix.spec.ts`, 3 tests ran per mutant):
 | mutant | verdict | red at |
 |---|---|---|
 | E1 the session dealt reviews-then-new (`plan.queue` ignored) | KILLED | "Practice: a player with due cards gets reviews and new decks, interleaved" |
-| E2 the planner fills the goal from the reviews' share only | KILLED | "Practice: a fresh player's session is new gap cards from the weak-spots ranking" |
+| E2 the planner fills the goal from the reviews' share only | KILLED until v1.398.0; NOT COVERED since | was "Practice: a fresh player's session is new gap cards from the weak-spots ranking". PLAN2 (v1.398.0) deals a fresh player by value (the worth plan), so the path E2 mutates (today's order) is taken only with no game in hand, which no journey here boots; the renamed claim 1 ("…new cards, by value from standing") cannot meet it |
 | E3 the goal line does not count today's answers | KILLED | "Practice: the daily goal shows progress and never blocks a review" |
 | E4 the goal blocks: the queue stops walking once it is met | KILLED | "Practice: the daily goal shows progress and never blocks a review" |
 | E5 app default goal 30 | KILLED | "…fresh player…", "…daily goal shows progress…" |

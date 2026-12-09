@@ -25773,6 +25773,163 @@ before this round, and fixed or recorded); what they found closes each finding's
   open. Figures, unchanged against 55a37d1fa: eager 395,776 B gzip, deferred 583,080 B raw (its ceiling), first hand 448,163 B,
   core 415,093 B; CLAUDE.md 39,592 (dev's), docs/Neural.md 74,015.
 
+## v1.398.0 — Every pick of your next new technique prepares for a roll that starts standing, day one included; the scramble start shows in Settings as Coming soon (PLAN2; the owner's U270 a, 9 Dec 2026)
+
+**The owner, 9 Dec:** "can we do all ubiquitously now 'Rolls that start standing, as in a match / What it does now: takedowns
+and guard pulls first, then side control, closed guard and the back.' first and mark 'b / Rolls that start in a scramble on the
+ground / Side control, half guard and closed guard first; standing moves to the end. About 2 points better in a scramble, 1 to 2
+worse from standing.' as a coming soon tagged feature switch in settings? will that make it easier for caching algorithms, etc?"
+
+**What changed** (VISION1 had found one gap and one surface the value order did not reach):
+- DAY ONE. A record with no answer was `fail("empty")` in `ngPracticeItems`, so a brand-new player's first plan was today's
+  order, the weak spots (a roll from Anywhere, a loss counted double), and the plan said so (`practice_order_fallback` "empty").
+  It is now a session of new things like anyone's, priced by FLOW from standing at win chance only. The master list reads the same
+  builder, so such a record now owes 0 at every place instead of "not known".
+- "MORE NEW CARDS". With no comparison of the player's own it added the weak spots, "weakest first". It now adds decks by what
+  one new card adds to the chance of winning a roll from standing (`order.deckValue`, the solve today's new things were priced
+  by: no solve of its own), best first, worth more than nothing, none of today's; the button reads "More new cards · for rolls
+  that start standing". A comparison the player ran keeps its own ranking and words. On a DAY OF REVIEWS the open still prices
+  nothing (v1.340.0's rule; practice-order.spec.ts "opening with due cards never prices the value"), the button says the same
+  words (`morePrice`), and the player's press plans again with `more`: ONE solve, inside the press, then the decks by value.
+- SETTINGS → Practice (the group whose id is `flashcards`), after Answer mode: "New techniques prepare you for", two choice cards: "Rolls that start standing, as in a match" (chosen)
+  and "Rolls that start in a scramble on the ground", tagged "Coming soon", `aria-disabled`, reached by the arrows and never
+  chosen by a press, Space, Enter or an arrow; a press says why in a polite line. It reads nothing and writes nothing. The
+  owner's "About 2 points better…" is left out of the copy (a number that would need its own measurement on the day it ships),
+  and the row is not titled "Rolls start" (the Rolling group already has "Where the roll starts", a different setting).
+
+**Not changed:** My weak spots (U268 b), the comparison and its worker (the player declares its start), belt lessons (authored),
+what is due and when, any stored key. The weak-spots acceptance journey read the ranking off a fresh player's plan (D1); it
+now reads the ranking the plan holds, with its claims unchanged.
+
+**Measured:** tests/artifacts/plan_value_first20.json re-pinned: only "gi fresh" and "nogi fresh" moved (order oldest → worth, value
+none → ok, first Standing Position|Bottom, then Closed Guard|Bottom, Standing Position|Top); the other 12 sample players are
+byte-identical. "More new cards" with every deck worth something kept (~2,600 rows; gi 2,648, no-gi 2,420 for a new player) made
+a plan 5 to 7 times slower to build (28 to 46 ms against 5 to 6 ms, ~0.6 MB of rows, node, real wire), so it keeps 100 (ten
+presses), ranked once per order: 6 to 10 ms. Browser, gi, 390x631, three runs each (normal CPU / 4× slowed): a new player's
+value warm-up 366–446 ms in 10–11 slices / 1,443–1,580 ms in 28–34 slices, the longest 26 ms; the Practice tap to its plan
+150–164 / 609–684 ms; a review day's "More new cards" press, one solve in one task, 90–98 / 397–466 ms. Offline per single start
+(node, 5 solves, warm): standing gi 106 / no-gi 79 ms, side control 146 / 133, half guard 121 / 160, closed guard 135 / 100.
+The first full run of the 48 touched journey files: 670 passed, 5 red, all five specs pinning the old rule or reading the wrong
+line, corrected (and one real fault found by them: the count line's clause for the cards "More new cards" added still said
+"weakest first"; it now says "for rolls that start standing").
+
+**Specs that pinned the old rule, rewritten:** gameplan-learning-loop D1 (the owner's 30 Sep rule keeps its first half, "every
+player, a new one included, always has a plan"; "from the weak spots" gave way to U270 a), its no-gi defender test (the
+comparison's defender row led a no-answer plan only through the fallback; it is now reached through "More new cards", which keeps
+the comparison's ranking and opens the first deck it adds; the claim, role and reason kept, is unchanged), practice-mix claim 1
+(waits for the value, as a press that comes after it does), practice-order's no-answer case, practice-tap-plan (both presses wait
+for the value; the count line it reads is the value plan's), weak-spots-acceptance (reads the ranking the plan holds).
+
+**Found on the way, not changed:** at 1440x900 with a short list, "More new cards" stands about 220 px tall: `drillBtn` gives every
+button `flex:1`, and in Master the game's column it grows into the spare height. Read from source and seen on the PLAN2 sheet;
+not run on dev (PLAN2 changes only the button's words). One line would fix it (`more.style.flex = "none"`); a layout call.
+
+**Payload:** against dev's build of the same sources (`node neural/build/build.mjs` on a copy of dev's four files, gzip -9): neural.js
+(eager) +149 B raw, +38 B gzip; gameplan.js (deferred) +1,286 / +434; settings-ui.js (deferred, loads with Settings) +1,321 /
++389. The four MDP-bound game bundles differ by 1 or 2 gzip bytes (the manifest hash they carry), nothing else. The payload
+gate's eager and deferred figures: reports/planner.md, PLAN2.
+
+**Mutants:** each against a green control, the file restored byte for byte after (cmp), the clean bundle rebuilt.
+P1, the "empty" gate back in ngPracticeItems: 3 units red (the frozen first 20, More new cards by value, a record with no answer
+is a session) and the day-one journeys red at their premise, the value never priced for a record with no answer
+(plan-start-standing day one at both sizes, gameplan-learning-loop D1). P2, "More new cards" back to the weak spots: the
+plan_blend unit red (not run against a journey). P3, the scramble an ordinary choice (choiceCards' soon guards gone, the row
+storing like Answer mode): the Settings unit red, the journey red at "the press chooses nothing" by mouse and by touch. P3b, the
+arrows' guard alone gone, the row storing: the unit red, the journey red at "an arrow reaches the scramble and does not choose
+it" (the touch size presses no key and stays green). P4, the row writing its choice when drawn: 7 Settings units red, the
+journey red at "no setting's write stamp moved" at both sizes. A first P3 went red at "a press says why", before the claim it
+was aimed at; the journey now reads what a press chose before what it says, and P3b was added for the keyboard.
+
+**Round 2 (PR #523's independent reader: MERGE AFTER FIXES, four mediums; the orchestrator's rulings, 9 Dec 2026).**
+- **M1, a fast tapper's day one.** A press on Practice before the value was priced opened on the traffic order and kept it, so
+  "day one starts at standing" held only for a tap after the warm-up. Now, when the value lands, a session nobody has touched
+  takes the priced plan (`_practiceValueLanded`). Touched (`_practiceTouched`), the ruling's list: a card answered, shown or
+  skipped, a move shown or confirmed (the face at mount, `moved`, today's answers, the cloze's `shown`/`done`/`had`). ≡ or a
+  look through the list is not a touch. It takes the plan whole, and the card that card first had opened is drawn again at
+  the priced plan's first place, its moves first (L2; `renderSession`). It does not keep the open row as `_practiceGuard`'s
+  keepOpen does: the guard re-plans only when the open card survives into the new plan, and the open card here is the
+  traffic order's, which card first opened by itself (STAGE3-R1 keeps an open deck only when the PLAYER moved to it). A
+  touched session keeps its rows and the plan it opened with. A journey that acts on the page in the swap's window waits for
+  it: `planSettled` (e2e/dsl.ts), asked by `startMaster` and `masterList`, and by practice-page's door and the learning
+  loop's retry. The first 49-file sweep found 21 journeys red that act on the page while it is still being re-planned
+  (master-cloze, practice-page, practice-drawer PD4, answer-mode, srs-due, the learning loop's retry; the value's swap or
+  More's price landing, not told apart one by one); with these waits they pass.
+  Two wrong turns, undone. I sent the page back to the list to re-open it there, believing the in-place draw skipped the
+  moves; its mutant (the return taken away) stayed green twice, so the in-place draw already asks them, and the block went.
+  And I widened "touched" twice, to the player's own opens and then to any press on the page (a capture listener), to fix
+  practice-card-first R1-1; neither fixed it, and a probe then showed the swap never runs there (a review day: the value is
+  "unused"). Both went; the cause is the next entry.
+- **Card first after a corridor door and a fold (found by the sweep, R1-1 at 390x631).** Card first stays away from a list the
+  player came for: a corridor door or a press on Belt lessons, read as `s.beltsOpen`. A fold made the page its own again, and
+  the next paint of the list opened a card by itself. On dev nothing paints after the fold in that journey; here More's price,
+  started when its button first comes into view (M2), does: at 390x631 the journey's scroll to Belt lessons brings the button
+  into view, and the price lands about 0.8 s later, after the fold (the probe, three runs: `_practiceMoreLanded` at 791 to
+  862 ms, `_masterStart` 40 ms after it, `__firsts` 1, the journey's Start button then hidden, a 240 s timeout; at 1440x900
+  the price lands before the fold and nothing opens). Now unfolding the shelf SPENDS card first (`s.auto` 2, as a door naming
+  its place does in `openMasterAt`), so the player who came for the list keeps it whatever paints later.
+- **M2, no solve inside a press (the 1 Dec rule).** More's one solve on a review day ran inside its press (0.40 to 0.47 s at 4x
+  CPU). It is now priced after the frame, in slices (`ngPqWarm` with `more`: `ngPqMoreSteps`), when the button is first in view
+  (an IntersectionObserver), and merged in its own task. A press before it is in says "More new cards · finding the best for
+  rolls that start standing…" (aria-busy) and is answered once when it lands; a second press while it waits adds nothing. A
+  failed solve is kept for that mastery (`moreFailed`, counted in `ngPracticeCounts().failed`): nothing is added, the button
+  stays usable and says "weakest first", and no later plan for that mastery promises standing again (`canPrice` false).
+- **M3.** Rows added by value carried the weak spots' tier sentence ("Worth polishing once the bigger leaks are closed"). They
+  now carry the value's own: "New cards, picked for how much they raise your chance of winning a roll from standing."
+- **M4.** TAP1's v1.256.6 mutant, re-run against round 1's spec: it SURVIVED at both viewports (the planner was already in, so the press never reached the hold); the new
+  held test is red at both, at "after a tap, Practice's count line is written by the plan". The defect's condition (a press with the planner not
+  yet loaded) is restored as its own test, the gameplan.js chunk held past the press; round 1's wait is kept as a second test.
+- **Lows.** L1: a cold FLOW (or a start the kernel lacks) says "weakest first" before the press (`canPrice`). L3:
+  `neural_find_more_weaknesses` sends `ranking: "worth"` when More adds by value. L4: the stale comments and headers. L5:
+  practice-mix claim 1 is a fresh player again (no known move). L6: not followed as asked: no page draws the weak-spots
+  ranking in order any more, so weak-spots-acceptance reads the app's ranking, and its header says why. L7: the Settings note
+  is checked in view, and a second press or Space writes it again (a no-break space toggled at its end) so a screen reader
+  hears it again. L9: after 100 decks the button says "A session adds at most 100 new techniques" ("That is every new
+  technique for now" when the list runs out first; "That is every technique your comparison ranked" for a comparison).
+- **One more fault, found by measuring M2:** `ready` handed both landings their plan INSIDE the warm-up's last slice (`_afterPress`
+  runs its job at once), the long task fix-plan-warmup took out: an early press's last slice 327 to 370 ms at 4x. Both now run
+  in a task of their own (setTimeout 0): the warm-up's longest slice is 10 to 37 ms. After dev's v1.395.0 merge practice-order's
+  bound on it ("no task of the warm-up runs over 50 ms", 4x CPU) read over in 4 of 32 runs on this branch (51 to 59 ms), dev 0
+  of 10 in a paired turn. `ready` itself still read the session inside that slice (`_practiceTouched`, today's answers), so its
+  whole body now runs in a task of its own too, and nothing of the app's runs in a timed slice. Paired again, 20 runs each,
+  sliceMax printed: this branch 25 to 48 ms, 0 of 20 over; dev's own neural/src at e572de552 23 to 55 ms, 2 of 20 over (52 and 55 ms). The bound sits in the tail of
+  both at this box's load; dev's gate, not changed here.
+- **Measured (4x CPU, gi, 390x631, the review-day fixture, three runs each; scratch probe, in-page):** the press's own task 135 to
+  170 ms (round 1: 397 to 466 ms, the solve inside it), no solve in it; pressed before the price, the ten rows land 1.6 s after
+  the press. The longest task in the 2.5 s after the press: 398 to 503 ms. It is NOT the press and not a solve: Chrome's
+  long-animation-frame entries and wrappers on the app's methods put it in `_refreshGameplanUI`'s `planSummary(1)`, after an
+  added deck's cards land (a knowledge change, "residency"), FLOW's weak spots scored again (`flowScore`, 209 to 264 ms of it),
+  once per deck the press opens. That code is unchanged by this PR and is the path a press that opens a deck took on dev too
+  (read from source; not measured on dev's build). Found, not changed: a hydration-only change could skip that re-score.
+- **Mutants** (each against a green control, the files restored byte for byte, the clean bundle rebuilt): M1R (`ready` never
+  takes the priced plan) red at "the priced plan is the session's", both sizes; M1T (`_practiceTouched` always false) red at
+  "and the plan it opened with", both; M2R (More's solve inside the call again) red in the unit and at the double press's "both
+  presses landed", both, while the journey's "no solve inside a press" STAYED GREEN (the solve then runs whole in the task that
+  first saw the button, not in a press); M2F (a failed solve not kept) red in the unit; M3R (the weak spots' reasons back) red
+  in the unit and at "the deck it opened says why", both; L10R (a later plan promising standing after a failure) and L1R
+  (`canPrice` ignored) red in the unit; L7R (a second press writes the same line) red in the unit and at "a second press says it
+  again", both; L9R (no stop words) red in the unit and at "it says why it stops" (mouse; the touch size skips that test); M4T
+  as above. The press-before-price and one-answer tests ran three times at both sizes, 12/12. On the merged tree (dev's
+  v1.395.0 in): M1R and M1T red again at the same assertions, both sizes; SB (unfolding the shelf no longer spends card first)
+  red at practice-card-first R1-1 at 390x631 ("Element is not attached to the DOM": card first opened a card under the
+  journey's press), its 1440 size green as expected (More's price lands before the fold there). LT (both landings back inside
+  `ready`) was red at practice-order's slices bound (472 and 467 ms) until `ready` moved out of the slice whole; it cannot be
+  now, so it is retired with the claim it pinned. RO (the re-open) and AC (the press listener) went with their code.
+- **Runs on the merged tree (local, under the build lock, in turns of at most 20 minutes):** the 11 files the sweep found red
+  and the round's own, 162 passed, 1 skipped by design, 1 red (the slices bound, above); the 13 other journey files that call
+  `startMaster` or `masterList`, 211 passed; the generated mid-locked-rows-inert, 1 passed; units 2,236 with one red, LEAK1's
+  listener gate (tests/page_listeners.test.mjs, new from dev) on the press listener, fixed through `_on` and then removed with it.
+- **Bytes, on dev v1.395.0 merged in:** deferred raw 586,531 B, +3,451 on dev's 583,080 (gameplan.js 75,499 -> 77,527, settings-ui.js
+  29,191 -> 30,614), the ceiling stepped to it in its own commit (13,469 B remain of the owner's 600,000); eager neural.js +2,363 B
+  raw, eager gzip 396,387 B (3,613 B under the action line); the build census's app rows re-seeded in their own commit.
+- **CI's shard 4, red on both rounds' heads (start-from.spec.ts, "the row ships in Settings → Rolling"):** its v1.165.0 promise
+  read "no 'coming soon' text anywhere in the modal", and since SET1 the modal draws every group at once, so Practice's new honest
+  "Coming soon" tripped it. A stale scope, not a break: it now reads the Rolling group (found, holding the row's three names, so
+  it cannot pass on nothing), every pill still live. Mutants on the scoped spec: SFL (v1.165.0's shape, the weak pill locked and
+  titled "Coming soon") red at "weak is not locked"; SFT (a "Coming soon" line back in Rolling, no pill locked) red at 'no "coming
+  soon" text in Rolling'. Why the survey missed it: it grepped the specs for the selectors and functions PLAN2 changes, never for
+  the words it adds; a spec asserting a phrase ABSENT across a shared surface names none of them. Round 1's CI run showed the
+  same red, unread before round 2. A change that adds visible words greps the specs for those words.
+
 ## v1.399.0 — Hovering a node lights it as the selected node is lit (HOVER2), and a dashed pulse runs to it (HOVER3)
 
 **The asks.** The owner, 5 Dec 2026, on the v1.353.0 hover: "i dont see anything, maybe what you did was a miss, i was

@@ -423,9 +423,11 @@ test("SETH4: Answer mode and each place shows are radio groups of cards, every l
     assert.equal(card.querySelectorAll(".ng-set-cn").filter((b) => g.parentElement.contains(b)).length, 0, id + ": no box explaining only the chosen one");
   }
   const tags = card.querySelectorAll(".ng-set-tag");
-  // OFF1 (v1.302.0): the Opponent row's choice cards tag Normal too, so Settings holds exactly two tags, each on its row's default
-  const tagged = (t) => { const c = t.parentElement.parentElement; return c.getAttribute("data-mode-pick") || c.getAttribute("data-opponent-pick"); };
-  assert.deepEqual(tags.map((t) => [t.textContent, tagged(t)]), [["Recommended", "auto"], ["Recommended", "normal"]], "two tags: on Auto, and on the opponent's Normal");
+  // OFF1 (v1.302.0): the Opponent row's choice cards tag Normal too, each on its row's default. PLAN2 (v1.398.0, the owner's U270 a):
+  // a third, "Coming soon", on the one choice no one can make yet (the scramble start; e2e/journeys/plan-start-standing.spec.ts)
+  const tagged = (t) => { const c = t.parentElement.parentElement; return c.getAttribute("data-mode-pick") || c.getAttribute("data-plan-start-pick") || c.getAttribute("data-opponent-pick"); };
+  assert.deepEqual(tags.map((t) => [t.textContent, tagged(t)]), [["Recommended", "auto"], ["Coming soon", "scramble"], ["Recommended", "normal"]],
+    "three tags: on Auto, on the scramble start, and on the opponent's Normal");
   // the arrows choose, wrapping, and focus follows the choice through the redraw
   const keyOn = (id, k) => { const g = group(id); document.activeElement = g.querySelector('[aria-checked="true"]'); return g.fire("keydown", { key: k }); };
   const ev = keyOn("mode", "ArrowDown"); assert.equal(ev.defaultPrevented, true); assert.equal(ev.stopped, true, "the key does not reach the game");
@@ -436,6 +438,45 @@ test("SETH4: Answer mode and each place shows are radio groups of cards, every l
   keyOn("shows", "ArrowRight"); assert.deepEqual([app.get("landQuestions", true), app._layerOn("card")], [false, true], "ArrowRight: The card only");
   keyOn("shows", "ArrowLeft"); assert.deepEqual([app.get("landQuestions", true), app._layerOn("card")], [true, true], "ArrowLeft: A question");
   assert.equal(keyOn("mode", "Tab").defaultPrevented, undefined, "Tab is left to the browser: it leaves the group in one step");
+});
+
+// PLAN2 (v1.398.0; the owner's U270 a, 9 Dec 2026): "New techniques prepare you for", in Flashcards. Two choice cards: standing,
+// chosen; the scramble shown, tagged "Coming soon", read as unavailable (aria-disabled), and never chosen by a press, Space, Enter
+// or an arrow: a press says why in the group's polite line. Nothing is stored, stamped, saved or sent. The presses by a real mouse,
+// a touch tap and the keyboard, and the 390x631 target: e2e/journeys/plan-start-standing.spec.ts. Mutants P3 (the soon guards gone,
+// the row picking and storing like Answer mode) and P4 (the row writing its choice when drawn) turn this red
+test("PLAN2: the scramble start is shown, Coming soon, and nothing chooses it; the row stores nothing", async () => {
+  const { app, card, calls } = fixture();
+  const before = { settings: JSON.stringify(app.settings || {}), at: JSON.stringify(app._settingsAt || {}) };
+  await app.openSettings("flashcards");
+  const g = card.querySelectorAll("[data-choices]").find((x) => x.getAttribute("data-choices") === "planstart");
+  assert.ok(g, "drawn"); assert.equal(g.getAttribute("role"), "radiogroup"); assert.equal(g.getAttribute("aria-label"), "New techniques prepare you for");
+  const cs = g.querySelectorAll('[role="radio"]'), at = (v) => cs.find((c) => c.getAttribute("data-plan-start-pick") === v);
+  assert.deepEqual(cs.map((c) => c.getAttribute("data-plan-start-pick")), ["standing", "scramble"]);
+  const state = () => [at("standing").getAttribute("aria-checked"), at("scramble").getAttribute("aria-checked")];
+  assert.deepEqual(state(), ["true", "false"], "standing chosen");
+  assert.deepEqual([at("standing").getAttribute("aria-disabled"), at("scramble").getAttribute("aria-disabled")], [null, "true"], "the scramble unavailable");
+  assert.ok(at("scramble").textContent.includes("Coming soon") && at("scramble").textContent.includes("Side control, half guard and closed guard first"), "tagged, its line shown");
+  const say = g.querySelector(".ng-set-soon");
+  assert.ok(say && say.getAttribute("aria-live") === "polite" && say.textContent === "", "the line is there, empty, from the first draw");
+  at("scramble").click();
+  assert.deepEqual(state(), ["true", "false"], "a press chooses nothing");
+  assert.equal(say.textContent, "Coming soon. Until then, every new technique is picked for rolls that start standing.", "and says why");
+  // a second press says it again (PR #523's reader, L7): the polite line's text changes (a trailing no-break space, alternating),
+  // because the same text written again is not read again
+  const first = say.textContent; at("scramble").click();
+  assert.ok(say.textContent !== first && say.textContent.trim() === first, "a second press: the line changes, the words the same");
+  at("scramble").click();
+  assert.equal(say.textContent, first, "and a third alternates back");
+  for (const k of ["ArrowDown", "ArrowUp", "ArrowRight", "ArrowLeft"]) {
+    document.activeElement = at("standing"); g.fire("keydown", { key: k });
+    const g2 = card.querySelectorAll("[data-choices]").find((x) => x.getAttribute("data-choices") === "planstart");
+    const c2 = g2.querySelectorAll('[role="radio"]');
+    assert.deepEqual(c2.map((c) => c.getAttribute("aria-checked")), ["true", "false"], k + " reaches the scramble and does not choose it");
+  }
+  assert.deepEqual([JSON.stringify(app.settings || {}), JSON.stringify(app._settingsAt || {})], [before.settings, before.at], "no setting written, none stamped");
+  assert.equal(calls.saved, 0, "nothing saved");
+  assert.deepEqual(calls.events.filter((e) => /plan|start|scramble/i.test(e.event)), [], "nothing sent");
 });
 
 // ── THE MODIFIERS' PANEL, PRESSED (v1.301.0, MODS1): every press writes its own technique's settings key, stamped, and saves;
