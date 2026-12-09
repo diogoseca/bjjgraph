@@ -267,6 +267,40 @@ export async function installReader(app) {
     // the click and the pointer's own events are cancelled; a touch event is stopped, never cancelled, so it can stay passive.
     on(window, type, event => reader.shield(event), { capture: true, passive: type.startsWith("touch") });
   }
+  // UXLAB #25 (owner, 2026-12-04: "Sidebar closes on a press outside it"): THE PRESS-OUTSIDE PAIR. While the drawer shows, a CLICK
+  // outside it closes it, as its ✕ does: a primary press that lifts within 6px of where it went down, and it goes on to what it was on
+  // (a button, a card). A press on the MAP (its canvas) is the app's tap router's (`attachInput`, `end`: a tap closes the drawer
+  // there, and on the bare map that is all it does, U259 a); this pair takes every other press, and is deferred with the
+  // reader, whose install comes with the first page (a landing's, an article's): before it nothing outside the drawer can be pressed
+  // but the map. Capture phase: the wrap's pointer capture (§6.1) retargets the pointerup, so only the pointerdown's target is read.
+  // NOT OUTSIDE: the drawer's own column (it runs the full height from the left: whatever lies over it there, a toast over its top,
+  // the reward card on a phone, is the drawer's too), its toggle
+  // (`.ng-logo` closes it itself), the reader and its index, a menu or a dialog and what opens one (`aria-haspopup`: the seat star,
+  // whose list menu works beside an open drawer, STAR1), a notice's own controls (`role=status`/`alert`: the reward card's ✕, the
+  // account banner, the replay bar), the z ladder's deliberate screens (90-99: the modal, the account menu, the play sheet), and a
+  // press that closed a menu (`_pressAway`, as on the map: that press is the menu's). NOT WHILE THE DRAWER KEEPS (`_keepDrawer`,
+  // the one predicate of every closer): Master the game (U258 a, owner 2026-12-07), a checkpoint and a session's deck (M1, PR
+  // #513's independent reader, 7 Dec 2026), a list run (LAB ANSWER 9 a): its drawer stays, whatever is pressed outside it.
+  // AN APP FROM BEFORE THE DEPLOY HAS NO `_keepDrawer` (N1, PR #513's independent reader, Re-check 2): this file is fetched when
+  // the first page comes (`_appAsset`, `?v=` the app's version) and the server holds only the new one, so a tab opened before
+  // the deploy runs this pair against an app without it, and a bare call threw on every press while its drawer showed. There the
+  // drawer KEEPS, so the pair never arms, as PR #518's M3 guards `_within` in master-list.js: that app never had the pair (dev's
+  // reader closes nothing on a press outside the drawer), and its map's router never closes the drawer on a computer either. Its
+  // `_practiceInDrawer` (the first cut of this guard) kept Master the game alone, so beside a list, a checkpoint or a session's
+  // deck the pair closed what that app keeps, and a checkpoint was abandoned (the sync's verifier, 9 Dec 2026: dev's app with
+  // this reader, a box beside the drawer).
+  const keeps = () => app._keepDrawer ? app._keepDrawer() : true;
+  let down = null;
+  const inside = (t) => {
+    for (; t; t = t.parentElement) if (t.matches(".ng-logo,.ng-reader,.ng-reader-toc,[role=menu],[role=dialog],[aria-haspopup],[role=status],[role=alert]") || getComputedStyle(t).zIndex >= 90) return true;
+  };
+  on(document, "pointerdown", (e) => {
+    down = app.deckShown && !keeps() && e.isPrimary && !e.button && e.clientX > rect(app.drillRef.current).right && e.target != app.canvasRef.current && !inside(e.target) ? e : null;
+  }, true);
+  on(document, "pointerup", (e) => {
+    const d = down; down = null;
+    if (d && app._pressAway != d.timeStamp && e.pointerId == d.pointerId && Math.hypot(e.clientX - d.clientX, e.clientY - d.clientY) <= 6 && app.deckShown) app.setDeckOpen(false);
+  }, true);
   reader.hooked = true; reader.publishCard(app._landEl);
 }
 
@@ -328,6 +362,14 @@ class Reader {
         event.stopPropagation();
       }, { passive: true });
     }
+    // UXLAB #90 (owner, 2026-12-04: "scrolling over the moves scrolls the page down, not the moves sideways"): the hand's row, adopted
+    // into this column, glides on any wheel (the app's own listener on the row, v1.123.0: deltaY too, as on the map's tray, where nothing
+    // above it scrolls). Here a VERTICAL wheel over it is the page's while the page can scroll: stopped on its way down to the row,
+    // never prevented, so the browser scrolls the page. An across wheel (a trackpad's swipe, Shift+wheel) goes on to the row and
+    // glides it (`_trayGlideBy`, still the row's one scrollLeft writer, §6.5). Deferred with the reader: the map alone has no page.
+    listen(this.root, "wheel", (event) => {
+      if (Math.abs(event.deltaX) <= Math.abs(event.deltaY) && this.root.scrollHeight - this.root.clientHeight > 1 && app.optionsRef.current.contains(event.target)) event.stopPropagation();
+    }, { capture: true, passive: true });
     listen(this.root, "keydown", (event) => {
       // the search's keys go on to the app from the article too (REFSEARCH: a late "/" was dead here)
       if (event.key !== "Escape" && !this.app._isSearchKey(event) && !this.gameInput(event)) { this.readingInteraction(); event.stopPropagation(); }
@@ -732,6 +774,7 @@ class Reader {
     // is named separately in attachInput: pointerdown must not capture the wrap.
     contents.style.pointerEvents = "auto";
     listen(contents, "click", event => this.link(event));
+    listen(contents, "scroll", () => this.indexFade(), { passive: true });
     for (const type of ["wheel", "touchstart", "focusin"]) listen(contents, type, event => {
       this.readingInteraction(); event.stopPropagation();
     }, { passive: true });
@@ -739,13 +782,17 @@ class Reader {
     const hit = this.app._nodeAndRoleForPath(path), node = this.app.nodes[hit.idx];
     const indexTitle = element("h2", {}, title);
     if (node) {
-      const role = node.ty === "positions" ? /\/Bottom$/.test(path) ? "Bottom" : "Top"
-        : /\/Defender$/.test(path) ? node.ty === "submissions" ? "Escaping" : "Defending" : "Attacking";
-      // D-338 (owner, reversing D-331 N1): one phrase, role first, the qualifier in line:
-      // "Escaping Loop Choke from Half Guard", never "Loop Choke · Escaping / from Half Guard".
-      const qual = this.app.nodeQual(node);
-      indexTitle.textContent = role + " " + this.app.graphName(node);
-      if (qual) indexTitle.append(" ", element("small", {}, qual));
+      // UXLAB #92, #94, #95 (owner, 2026-12-04, reversing D-338's "role first, the qualifier in line"): the NAME leads and the role
+      // follows it in a quieter italic, in the graph's own word for that seat ("the first toc item should be like Side Control
+      // _Bottom_ (no aka Side Mount)"; "Attacking ... should match the specific Finishing instead of Attacking ... same thing for
+      // other roles"). `seatWord` is the canvas sub-line's vocabulary: Top/Bottom, Finishing/Escaping, Attempting/Defending. A hub's
+      // path names no seat and reads as the primary one, as before. The origin ("from Twister Side Control") is the second line, a
+      // real subtitle in small letters ("the front position is also important to be shown at the bottom of Twister attacking");
+      // an alias, a family alias or a kind in brackets (`nodeQual`'s other answers) is not shown here.
+      const word = this.app.seatWord(node.ty, !/\/(Bottom|Defender)$/.test(path)), from = this.app.splitName(node.t).from;
+      indexTitle.replaceChildren(this.app.graphName(node) + " ", element("em", { class: "ng-reader-role" }, word[0] + word.slice(1).toLowerCase()));
+      // (the space reads as one: a block's leading space is not painted, and a screen reader and textContent say the line apart)
+      if (from) indexTitle.append(" ", element("small", { class: "ng-reader-from" }, from));
     }
     contents.append(indexTitle);
     // D-338: the index navigates and shows what is closed; it no longer opens or closes a
@@ -1345,6 +1392,15 @@ class Reader {
     }
     if (best && best !== this.indexBest) { this.indexBest = best; c.scrollTop = best.offsetTop - c.clientHeight / 2 + best.clientHeight / 2; }
   }
+  // UXLAB #88: the index scrolls with no scrollbar, so an edge fades only while there is more of it that way: "t" above, "b" below
+  // (reading.css). Read on the index's own scroll and after each layout of its band; it writes one attribute and nothing else.
+  indexFade() {
+    const c = this.contents;
+    if (!c || c.hidden) return;
+    const fade = (c.scrollTop > 1 ? "t" : "") + (c.scrollTop + c.clientHeight < c.scrollHeight - 1 ? "b" : "");
+    // written only when it changes (a scroll's every event reads it); none is no attribute, so no mask
+    fade ? c.dataset.tocFade != fade && (c.dataset.tocFade = fade) : delete c.dataset.tocFade;
+  }
   layout() {
     if (this.layoutFrame || this.app.__ngDestroyed) return;
     this.layoutFrame = requestAnimationFrame(() => { this.layoutFrame = 0; this.layoutNow(); });
@@ -1537,8 +1593,10 @@ class Reader {
       // and left the map's key 8px off the edge after an article): the legend keeps its stylesheet's place. Measured on this build,
       // pane shut: under at 390, 574, 768, 1024, 1152, 1280 and 1300; clear at 1320 and 1340 (the grid's edge computes to 1,308) and
       // beside the index (from 1,350px free); and clear with the pane open at 1440 (the column moves right, the drawer covers the bar).
+      // UXLAB #35 (owner, 2026-12-04): the legend moved to the bottom RIGHT, so "under the grid" is read against the grid's own two
+      // edges. The lane below still runs to the screen's right edge for the share cue's reserve (the cue stands in that corner).
       const bar = rect(a.wrapRef.current.querySelector(".ng-winbar")), lane = { left: free.center - grid / 2, right: W };
-      this.barUnder = !!bar && bar.left < lane.right && bar.right > lane.left;
+      this.barUnder = !!bar && bar.left < free.center + grid / 2 && bar.right > lane.left;
       // With the shelf retired (U114 a) nothing else reserves the bottom: the article runs to the fold (owner, 2026-11-09).
       const end = H - (chrome?.bottomReserve ?? a._readerReserve(lane));
       for (const [key, value] of Object.entries({ left: 0, top, width: W, height: Math.max(80, end - top) })) style(root, key, value);
@@ -1581,7 +1639,20 @@ class Reader {
       if (toc) {
         toc.hidden = root.dataset.readerReady !== "true" || !fits;
         root.toggleAttribute("data-indexed", !toc.hidden);
-        for (const [key, value] of Object.entries({ left: lead, right: "auto", top, "max-height": Math.max(44, end - top) })) style(toc, key, value);
+        // UXLAB #88 (owner, 2026-12-04: "TOC fits between search and play"): the index is a band of the map's left column, 12px under
+        // the lowest control at its top (the sidebar button and search, `.ng-logo`/`.ng-search`) and 12px over the highest at its foot
+        // (`[data-map-foot]`: the map's own controls in that corner join by carrying the attribute, and call `_reader.layout()` when
+        // they show or hide). Only a control that is painted and stands over the index's x-range counts; with none, the band runs
+        // from the reader's own top to the article's end, as before. The rows scroll inside the band (reading.css: no scrollbar,
+        // a fade at an edge only while there is more that way, `indexFade`). THE ONE WRITER of the index's inline geometry is this
+        // block: the lab's mock-up fought it from outside every 600ms and the index jumped each second.
+        const column = (selector, edge, gap) => [...a.wrapRef.current.querySelectorAll(selector)].flatMap(el => {
+          const r = rect(el);
+          return r.height && r.right > lead && r.left < lead + tocWidth && getComputedStyle(el).visibility != "hidden" ? [r[edge] + gap] : [];
+        });
+        const bandTop = Math.max(top, ...column(".ng-logo,.ng-search", "bottom", 12)), bandEnd = Math.min(end, ...column("[data-map-foot]", "top", -12));
+        for (const [key, value] of Object.entries({ left: lead, right: "auto", top: bandTop, "max-height": Math.max(44, bandEnd - bandTop) })) style(toc, key, value);
+        this.indexFade();
       }
       root.toggleAttribute("data-reference", reference);
       for (const s of [...this.gameSections, this.sections.find(s => s.type === "videos")]) if (s) this.paintPart(s);

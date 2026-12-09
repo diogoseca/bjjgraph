@@ -136,17 +136,136 @@ test("answering cards never opens the pane, and nothing outside it asks to save"
   expect(await paused(page), "and did not stop the game").toBe(false)
 })
 
-test("a graph click does not close the pane on desktop", async ({ page }) => {
+/**
+ * CLAIM CHANGED (UXLAB #25, owner 2026-12-04: "Sidebar closes on a press outside it"). This was "a graph click does not close
+ * the pane on desktop" (PANE LAW), pinned through `closeDeckIfStudying()`. Now, at any width, a CLICK outside the drawer closes
+ * it as its ✕ does: a press that lifts within 6px of where it went down. Asserted by a real mouse (the press-outside pair is a
+ * document listener, so no seam can stand in for it):
+ *  - a drag on the map pans the map and leaves the drawer open; a drag on a box beside the drawer (neither the map nor the
+ *    reader) leaves it open too, and a click there closes it;
+ *  - a press on the drawer, on the article, or while the account menu is up (that press is the menu's) leaves it open (and a
+ *    press on a menu's opener, the seat's star beside an open drawer: seat-star.spec.ts, "the press keeps the drawer open"),
+ *    and a press on a box laid over the drawer (a toast over its top) is the drawer's;
+ *  - a click on the bare map closes it and lets go of the pause the drawer took (`_paneAutoPaused`), and that is ALL it does
+ *    (U259 a, owner 2026-12-07: "the first click on the bare map closes ONLY the sidebar; a second click closes the article"):
+ *    the page stays; a second click closes it (BGCLOSE, map-press-closes-page.spec.ts, into free roam, whose clock is stopped).
+ *    With the drawer shut the first click closes the page, as on dev (map-press-closes-page.spec.ts).
+ * A press on the map is the tap router's (`attachInput`, `end`); every other press outside the drawer is the reader's
+ * press-outside pair's (reader.src.js, `installReader`).
+ * Mutants, red here by name: the router's close removed ("a click on the map closes the drawer"); the bare map's close not ALL
+ * it does, `_tapBackground` run with it ("and only the drawer: the page stays"); the pair's 6px rule dropped, any lift closes
+ * ("a drag on a box beside the drawer leaves it open"); the pair not installed ("a click on a box beside the drawer closes
+ * it"); the reader not "inside" ("a press on the article"); the drawer's column not read ("a press on a box laid over the
+ * drawer leaves it open").
+ */
+test("a click on the map closes the pane on desktop; a drag, the drawer, the article and the account menu do not", async ({ page }) => {
   const j = journey(page)
   await j.boot("/")
   await j.land("Mount Top")
-  await page.locator(".ng-logo").click()
-  expect(await shown(page)).toBe(true)
-
-  // closeDeckIfStudying is the canvas-click seam (canvas hit-testing has no DOM to click)
-  await page.evaluate(() => (window as any).__neural.closeDeckIfStudying())
-  expect(await shown(page), "desktop graph clicks leave the pane alone").toBe(true)
-  expect(await paused(page), "and leave the game stopped").toBe(true)
+  await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
+  await j.readerLayoutSettled()
+  const reward = await page.evaluate(() => { const b = document.querySelector("[data-reward-close]"), r = b?.getBoundingClientRect(); return r && r.width ? [r.left + r.width / 2, r.top + r.height / 2] as [number, number] : null })
+  if (reward) { await page.mouse.click(...reward); await j.advance(600); await j.readerLayoutSettled() }
+  await j.clickByMouse(".ng-logo", "the drawer icon")
+  expect(await shown(page), "premise: the drawer is open").toBe(true)
+  expect(await paused(page), "premise: and it stopped the game").toBe(true)
+  // a point of bare map: the canvas owns it and the app's own picker finds no node there
+  const barePoint = () => page.evaluate(() => {
+    const a = (window as any).__neural, was = a._hover, ex = document.querySelector(".ng-explorer")!.getBoundingClientRect()
+    const left = a.deckShown ? ex.right : 0
+    try {
+      for (let y = 120; y < innerHeight - 80; y += 37) for (let x = innerWidth - 60; x > left + 80; x -= 53) {
+        if (document.elementFromPoint(x, y)?.tagName !== "CANVAS") continue
+        a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
+        if (!a._hover || a._hover.idx < 0) return [x, y] as [number, number]
+      }
+      return null
+    } finally { a._hover = was }
+  })
+  const bare = await barePoint()
+  expect(bare, "premise: a point of bare map beside the drawer").not.toBeNull()
+  const [x, y] = bare!
+  // A DRAG: down, 60px away in steps, up — the map's pan
+  const cam0 = await page.evaluate(() => { const c = (window as any).__neural.cam; return [c.cx, c.cy] })
+  await page.mouse.move(x, y); await page.mouse.down()
+  for (let i = 1; i <= 6; i++) await page.mouse.move(x - i * 10, y + i * 4)
+  await page.mouse.up(); await j.advance(100)
+  expect(await shown(page), "a drag pans the map and leaves the drawer open").toBe(true)
+  const cam1 = await page.evaluate(() => { const c = (window as any).__neural.cam; return [c.cx, c.cy] })
+  expect(cam1, "premise: the drag was the map's pan").not.toEqual(cam0)
+  // A PRESS ON THE DRAWER (its list, away from any control) and ON THE ARTICLE
+  const inDrawer = await page.evaluate(() => { const r = document.querySelector(".ng-explorer")!.getBoundingClientRect(); return [r.right - 6, r.bottom - 6] as [number, number] })
+  await page.mouse.click(...inDrawer); await j.advance(100)
+  expect(await shown(page), "a press on the drawer leaves it open").toBe(true)
+  // A BOX LAID OVER THE DRAWER: a fixture of the app's root plane (where the reward card stands), not the drawer's child nor the
+  // map's (whose own press would go on into the map), over its list; a press there is the drawer's, by where it lands
+  const over = await page.evaluate(() => {
+    const a = (window as any).__neural, ex = document.querySelector(".ng-explorer")!.getBoundingClientRect()
+    const d = document.createElement("div"); d.id = "pl-over"
+    Object.assign(d.style, { position: "fixed", left: ex.left + 40 + "px", top: ex.bottom - 120 + "px", width: "160px", height: "60px", zIndex: "89" })
+    ;(a.__ngRoot || document.body).appendChild(d)
+    const r = d.getBoundingClientRect()
+    return { at: [r.left + 80, r.top + 30] as [number, number], top: document.elementFromPoint(r.left + 80, r.top + 30) === d }
+  })
+  expect(over.top, "premise: the box is what the press meets").toBe(true)
+  await page.mouse.click(...over.at); await j.advance(100)
+  await page.evaluate(() => document.getElementById("pl-over")!.remove())
+  expect(await shown(page), "a press on a box laid over the drawer leaves it open").toBe(true)
+  const onArticle = await page.evaluate(() => {
+    const body = document.querySelector("[data-reader-body]") as HTMLElement, r = body.getBoundingClientRect(), ex = document.querySelector(".ng-explorer")!.getBoundingClientRect()
+    for (let yy = Math.max(r.top + 8, 40); yy < Math.min(r.bottom, innerHeight) - 8; yy += 23) for (let xx = Math.max(r.left, ex.right) + 8; xx < r.right - 8; xx += 31) {
+      // plain text of the article: no control between the point and the article's body (the reader's own scroller is focusable)
+      let e = document.elementFromPoint(xx, yy) as HTMLElement | null
+      if (!e || !body.contains(e)) continue
+      while (e && e !== body && !e.matches('a,button,input,select,textarea,summary,video,iframe,[role=button],[role=link],[tabindex]')) e = e.parentElement
+      if (e === body) return [xx, yy] as [number, number]
+    }
+    return null
+  })
+  expect(onArticle, "premise: a plain point of the article beside the drawer").not.toBeNull()
+  await page.mouse.click(...onArticle!); await j.advance(100)
+  expect(await shown(page), "a press on the article leaves the drawer open").toBe(true)
+  // A BOX BESIDE THE DRAWER, neither the map nor the reader (a fixture of the app's root plane): the reader's press-outside pair
+  // takes it. A press that moves 7px before it lifts is a drag and leaves the drawer; a click closes it
+  const beside = await page.evaluate(() => {
+    const a = (window as any).__neural, ex = document.querySelector(".ng-explorer")!.getBoundingClientRect()
+    const d = document.createElement("div"); d.id = "pl-beside"
+    Object.assign(d.style, { position: "fixed", left: ex.right + 160 + "px", top: "300px", width: "160px", height: "60px", zIndex: "89" })
+    ;(a.__ngRoot || document.body).appendChild(d)
+    const r = d.getBoundingClientRect()
+    return { at: [r.left + 40, r.top + 30] as [number, number], top: document.elementFromPoint(r.left + 40, r.top + 30) === d }
+  })
+  expect(beside.top, "premise: the box beside the drawer is what the press meets").toBe(true)
+  await page.mouse.move(...beside.at); await page.mouse.down(); await page.mouse.move(beside.at[0] + 7, beside.at[1]); await page.mouse.up(); await j.advance(100)
+  expect(await shown(page), "a drag on a box beside the drawer leaves it open").toBe(true)
+  await page.mouse.click(...beside.at); await j.advance(100)
+  expect(await shown(page), "a click on a box beside the drawer closes it").toBe(false)
+  await page.evaluate(() => document.getElementById("pl-beside")!.remove())
+  await j.clickByMouse(".ng-logo", "the drawer icon")
+  expect(await shown(page), "premise: the drawer is open again").toBe(true)
+  // THE ACCOUNT MENU UP: a press outside it closes the menu, and only the menu
+  await j.openAccountMenu()
+  await expect(page.locator('.ng-account-menu[data-open="1"]'), "premise: the account menu is up").toBeVisible()
+  await page.mouse.click(x, y); await j.advance(100)
+  await expect(page.locator('.ng-account-menu[data-open="1"]'), "premise: that press closed the menu").toHaveCount(0)
+  expect(await shown(page), "the press that closes the account menu leaves the drawer open").toBe(true)
+  // A CLICK ON THE BARE MAP: the drawer, and only the drawer (U259 a)
+  const path0 = await page.evaluate(() => location.pathname)
+  expect(path0, "premise: the page of a place is open").not.toBe("/")
+  await page.mouse.click(x, y); await j.advance(100)
+  expect(await shown(page), "a click on the map closes the drawer").toBe(false)
+  expect(await page.evaluate(() => (window as any).__neural._paneAutoPaused), "and lets go of the pause the drawer took, as its ✕ does").toBe(false)
+  await j.advance(600)
+  expect([await page.evaluate(() => location.pathname), await page.evaluate(() => !!(window as any).__neural._roam)],
+    "and only the drawer: the page stays (U259 a)").toEqual([path0, false])
+  await expect(page.locator('[data-reader][data-reader-ready="true"]'), "its article still shown").toBeVisible()
+  // A SECOND CLICK ON THE BARE MAP (the drawer gone, the camera moved with it: a bare point found again) closes the page
+  const again = await barePoint()
+  expect(again, "premise: a point of bare map with the drawer shut").not.toBeNull()
+  await page.mouse.click(...again!); await j.advance(100)
+  await expect.poll(() => page.evaluate(() => location.pathname), { message: "a second click closes the page (BGCLOSE)" }).toBe("/")
+  // (the map alone is free roam, whose own clock is stopped: `_enterRoam`, U123. The pause after this press is the roam's, not the drawer's)
+  expect(await page.evaluate(() => (window as any).__neural._roam), "the press went on to the map: free roam").toBe(true)
 })
 
 test("Esc closes the pane once no overlay is up", async ({ page }) => {

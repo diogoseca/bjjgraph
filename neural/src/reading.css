@@ -166,14 +166,33 @@ article>:is(.also-known-as,.often-confused-with)>em { display:none; }
 .ng-reader [data-reader-media] [data-film-close] { display:none!important; }
 .ng-reader [data-reader-media-slot] { margin-bottom:12px; }
 .ng-reader [data-reader-media-slot]:empty { display:none; }
-.ng-reader-toc { position:fixed;z-index:6;width:200px;box-sizing:border-box;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;cursor:auto;background:none;border:0;box-shadow:none;padding:0;color:#d6def0;font:13px/1.4 "Plus Jakarta Sans",sans-serif;text-shadow:1px 0 #111726,-1px 0 #111726,0 1px #111726,0 -1px #111726; }
+/* UXLAB #88, #91 (owner, 2026-12-04): the index is a band between the map's search and the controls at its foot (reader.src.js, the
+   band's one writer). Its rows scroll inside it with no scrollbar; an edge fades only while there is more that way (`indexFade`). */
+.ng-reader-toc { position:fixed;z-index:6;width:200px;box-sizing:border-box;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;touch-action:pan-y;cursor:auto;background:none;border:0;box-shadow:none;padding:0 0 5px;color:#d6def0;font:13px/1.4 "Plus Jakarta Sans",sans-serif;text-shadow:1px 0 #111726,-1px 0 #111726,0 1px #111726,0 -1px #111726; }
+.ng-reader-toc::-webkit-scrollbar { display:none; }
+/* one mask, its two ends set by the attribute's letters ("t", "b", "tb"): 22px at the top, 28px at the foot, none where 0 */
+.ng-reader-toc[data-toc-fade] { --f:linear-gradient(#0000,#000 var(--t,0px),#000 calc(100% - var(--b,0px)),#0000);-webkit-mask-image:var(--f);mask-image:var(--f); }
+[data-toc-fade*=t] { --t:22px; }
+[data-toc-fade*=b] { --b:28px; }
 .ng-reader-toc[hidden] { display:none!important; }
-.ng-reader-toc h2 { margin:0 8px 6px;font:600 17px/1.4 "Space Grotesk",sans-serif;color:#f0f3fa; }
-.ng-reader-toc h2 small { font:inherit;font-weight:400;color:#b6c5df; }
+.ng-reader-toc h2 { margin:0 8px 8px;font:600 16px/1.25 "Space Grotesk",sans-serif;color:#f0f3fa; }
+/* UXLAB #92, #94, #95: the name leads; the seat's word follows in a quieter face, and the origin is a subtitle under both. The meter's
+   wall clones this heading's nodes into its own h2, so the two classes are styled wherever they stand. */
+.ng-reader-role { margin-left:2px;font:italic 500 12.5px/1 "Plus Jakarta Sans",sans-serif;letter-spacing:.01em;color:#a3acc6; }
+.ng-reader-from { display:block;margin-top:3px;font:500 10.5px/1.3 "Plus Jakarta Sans",sans-serif;letter-spacing:.02em;color:#8f98b5; }
 /* U9 b: each row's opacity follows how much of its part is in view (syncIndex, 0.35 to 0.85). */
 .ng-reader-toc-row { display:flex;align-items:center;gap:2px;transition:opacity .3s ease; }
 .ng-reader-toc-row .ng-section-eye { color:#8b97b0; }
-.ng-reader-toc-row a { min-height:44px;display:flex;align-items:center;box-sizing:border-box;padding:8px;color:inherit!important;transition:none;overflow-wrap:anywhere;text-decoration:none; }
+/* UXLAB #91: rows that LOOK 34px apart (20px line, 7px above and below). U260 a (owner 2026-12-07) asked each a 44px tap zone;
+   at a 34px pitch zones that do not overlap cannot be 44px, and the first cut (`inset:-5px 0` on every row, the lower row taking
+   each seam) gave a middle row 34px shifted 5px UP, so a press from 4px under its words opened the row below (PR #513's M4,
+   measured at 1440x900). Each row now answers its own box, the boundary midway between two rows' words; only the ends reach 5px past the
+   list (`::before`): the first row above, the last below, where the index's own 5px foot keeps its zone inside it (no overflow,
+   so no fade). reader-index-band.spec.ts measures the zones with every row live. */
+.ng-reader-toc-row a { position:relative;min-height:34px;display:flex;align-items:center;box-sizing:border-box;padding:7px 8px;line-height:20px;color:inherit!important;transition:none;overflow-wrap:anywhere;text-decoration:none; }
+.ng-reader-toc-row a::before { content:"";position:absolute;inset:0; }
+.ng-reader-toc-row:first-of-type a::before { top:-5px; }
+.ng-reader-toc-row:last-child a::before { bottom:-5px; }
 .ng-reader-toc-row a:hover { text-decoration:underline;text-underline-offset:3px; }
 .ng-reader-toc-row[data-collapsed=true] a:hover { color:inherit!important; }
 .ng-reader[data-reference] .ng-reader-head { justify-content:flex-start; }
@@ -194,7 +213,9 @@ article>:is(.also-known-as,.often-confused-with)>em { display:none; }
 [data-reader-body]>:is(.ng-meter-left,.ng-meter-wall) { box-sizing:border-box;width:100%;clear:both; }
 [data-reader-body]>.ng-meter-left { margin-bottom:calc(var(--reader-unit)/2);padding:calc(var(--reader-unit)/2) var(--reader-unit);background:#141b2bd9;border-radius:12px;color:#a8b0c2;font-size:13px;line-height:1.5; }
 .ng-meter-wall h2 { display:block;min-height:0;padding:var(--reader-unit) var(--reader-unit) calc(var(--reader-unit)/2);color:#dbe2f0;font:600 17px/1.3 "Space Grotesk",sans-serif; }
-.ng-meter-wall h2 small { color:#8b97b0;font-size:13px;font-weight:500; }
+/* the index heading's nodes, cloned (`render`): one step larger in the wall's 17px heading */
+.ng-meter-wall h2 .ng-reader-role { font-size:14px; }
+.ng-meter-wall h2 .ng-reader-from { font-size:12px; }
 .ng-meter-lead { margin:0;max-height:calc(1.65em*3);overflow:hidden;-webkit-mask-image:linear-gradient(#000 40%,transparent);mask-image:linear-gradient(#000 40%,transparent); }
 .ng-meter-panel { margin-top:calc(var(--reader-unit)/2);padding:var(--reader-unit);background:#1b2034;border-radius:14px;box-shadow:var(--section-shadow); }
 .ng-meter-panel p { margin:0 0 calc(var(--reader-unit)/2); }
