@@ -25214,3 +25214,53 @@ Mediums, both unpinned claims at the centre of the PR, and ten Lows.
 **Not done.** Deleted pages are counted, not submitted. The first production run after this diffs from the deploy before
 it, whose ping was refused like every other: pages promoted before that were never accepted by IndexNow (search engines
 still read the sitemap). A one-off `--base <older sha>` run would cover them; not done without the owner's word.
+
+## v1.393.3 — `_redirects` is one order on every machine: the generator walks the content tree sorted (REDIR1; 9 Dec 2026)
+
+**The fault.** INDEXNOW1's guarded capture refused at `_redirects`. The local build and CI's build of the same commit
+wrote the same 1,807 lines, 141,269 bytes, in two orders. `scripts/regenerate_redirects.py` walked `rglob("*.json")`
+for the alias rules (since v1.27.1) and `rglob("*.md")` for the case rules (since v1.23.0), unsorted. `rglob` lists a
+directory in the filesystem's own order, a hash order on ext4: stable on one filesystem, different on another.
+- Local builds agree with each other (sha256 `c1db2265…`).
+- CI's builds agree with each other: dev's cf7972388, 6644f4317 and e76171105, and the PR, all `459c14b2…`.
+- The two differ, on 1,638 positions, lines 162 to 1,804. So this predates INDEXNOW1.
+
+**Why no visitor saw it.** Cloudflare files every exact rule in a map keyed by its source and consults it before any
+wildcard (`scripts/check_redirect_limits.py`, the pinned port), so the order of exact rules decides nothing unless a
+source repeats.
+- None is contested: 1,914 candidate sources.
+- 3 repeat, each with one target: two aliases each in Rear Naked Choke.json and Wrist Lock.json slugify alike, and De
+  La Riva Inversion Entry's alias repeats an authored rule, which always comes first.
+
+**What ships.**
+- One helper, `walk()`, sorts by the path's parts below the category directory (code-point order, no locale), and
+  both walks use it.
+- Only the ORDER of `_redirects` changes in the bytes CI deploys:
+  - against CI's previous file, 1,635 positions move, lines 162 to 1,804;
+  - the 161 authored exact rules (lines 1 to 161) and the 3 edge wildcards (lines 1,805 to 1,807) do not move;
+  - `static/redirect-fallback.json` is byte-equal (`be6a597e…`).
+
+**Measured** in process against base 3d9ba3830, into temp dirs, on five directory orders (the disk's own, reversed,
+three seeded shuffles):
+- **The old generator** writes 5 different files, and on this disk reproduces the local capture's bytes exactly.
+- **The new generator** writes one file, `0e6388ca…`, for all five orders.
+- **Unchanged against CI and local:**
+  - the same multiset of lines;
+  - the same loaded rule set: the static map source → (target, status), 1,804 rules, and the dynamic list in order, 3.
+- **INDEXNOW1 REDIRECTS' five-part rule** passes from CI's old bytes to the new ones.
+
+**Gated.** `tests/redirect_limits_test.py`, class `WalkOrder`, run by `test:units` through
+`tests/redirect_limits_py.test.mjs`:
+- **A fixture tree and the real tree**, each fed two directory orders through a wrapped `Path.rglob`. Each case
+  counts that the second order really differs (5,859 paths on the real tree) and asserts identical `_redirects` and
+  fallback bytes.
+- **The fixture holds one source two files claim with two targets.** Sorted, the first file in path order wins on
+  every disk.
+- **The unsorted walk is seeded in the test as the mutant** that tells the two feeds apart.
+- **Three mutants of the generator are each red at both tests:**
+  - `walk()` unsorted;
+  - only the alias walk unsorted;
+  - only the case walk unsorted.
+
+**Not done.** A source two files claim with two targets is still resolved silently, first in path order (0 today). The
+first-wins `seen` set does not report it.
