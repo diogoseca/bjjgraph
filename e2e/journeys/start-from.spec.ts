@@ -16,7 +16,7 @@ import { journey } from "../dsl";
  *
  * The claims, each with the mutant that kills it:
  *   1. the row ships, ALL THREE pills live: `weak` writes and re-renders, the
- *      note names the live spot, no "coming soon" text anywhere in the modal — lock the pill again
+ *      note names the live spot, no "coming soon" text in Rolling          — lock the pill again
  *   2. Standing opens EVERY roll on standing-position; Anywhere does not     — delete the branch
  *      …and the `start-pos` draw is still consumed, one per roll, either way — drop the rng() call
  *   3. the test rail (`rigStart`) outranks the setting                       — reorder the branches
@@ -43,6 +43,8 @@ const openRolling = async (page: any) => {
     const gi = document.querySelector("[data-settings-gi]");
     return {
       text: (m as HTMLElement).innerText,
+      // the Rolling group alone: where the v1.165.0 promise was made (null when the group is not found, never read as clean)
+      rollingText: (document.querySelector('[data-settings-group="rolling"]') as HTMLElement | null)?.innerText ?? null,
       present: !!row,
       picks: [...document.querySelectorAll("[data-start-pick]")].map((b: any) => ({
         v: b.getAttribute("data-start-pick"),
@@ -140,14 +142,21 @@ test("the row ships in Settings → Rolling: Standing · Anywhere · My weak spo
   expect(s.note).toContain("the default");
 
   // the v1.165.0 promise KEPT: every pill is live, nothing is locked, and no "coming soon" text
-  // survives anywhere in the modal
+  // survives in Rolling
   for (const p of s.picks) {
     expect(p.locked, `${p.v} is not locked`).toBe(false);
     expect(p.cursor, `${p.v} takes the pointer`).toBe("pointer");
     expect(p.title, `${p.v} promises nothing`).toBe("");
   }
   expect(s.soon, "the coming-soon line is gone").toBe("");
-  expect(/coming soon/i.test(s.text), 'no "coming soon" text anywhere in the modal').toBe(false);
+  // READ IN ROLLING (v1.398.0, PLAN2): the modal draws every group at once (SET1), and Settings → Practice now carries an honest
+  // "Coming soon" of its own (the scramble start, the owner's U270 a), so the promise is read where it was made: the Rolling group,
+  // the row inside it. Never vacuous: the group is found and holds the row's three names. Mutants against this scope (PLAN2's
+  // report): the weak pill locked again with its "Coming soon" title (v1.165.0's own shape) red at "weak is not locked"; a
+  // "Coming soon" line put back in the Rolling group, no pill locked, red at 'no "coming soon" text in Rolling'
+  expect(s.rollingText, "the Rolling group is on the page").not.toBeNull();
+  for (const p of s.picks) expect(s.rollingText, `the Rolling group holds ${p.label}`).toContain(p.label);
+  expect(/coming soon/i.test(s.rollingText!), 'no "coming soon" text in Rolling').toBe(false);
 
   const beats0 = await page.evaluate(() => ((window as any).__neural.beats || []).length);
 
