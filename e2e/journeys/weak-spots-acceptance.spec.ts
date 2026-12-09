@@ -17,15 +17,19 @@ import { journey } from "../dsl";
  * is now the ranking THE OPEN PLAN HOLDS (`ngGameplanWeakSpots` over the app's own `_gameplanWeakFallback`, read after the same
  * presses), and requires the plan to say it holds the weak spots (`status`), so a comparison-ranked plan can never be read as
  * this ranking. The claims and their floors are unchanged; the mutant table below was recorded on the rendered rows before
- * v1.398.0 (those rows were this list, cut to the goal) and was not re-run on the new read. Settings is where the player picks the uniform and where the roll starts. Every
- * click is a measured mouse click (`clickByMouse`); every assertion reads the rendered rows by their own
- * marker, `data-session-row` (the deck key), and pairs lists by that identity, never by position.
+ * v1.398.0 (those rows were this list, cut to the goal) and was not re-run on the new read.
+ * THE READ IS THE APP'S, NOT THE PAGE'S, SINCE v1.398.0 (PR #523's reader, L6; the orchestrator asked for the page where it was
+ * read before): no page draws this ranking in order any more. Today's new rows and "More new cards" come by value; "More new
+ * cards" shows the weak spots only while the value cannot be priced (a cold FLOW, a failed solve), which these claims cannot
+ * use, since they are FLOW's own; My weak spots draws one opening at a time; no button opens the "weak" bucket. So the ranking
+ * is read with the planner's own gate over the app's ranking, after the same presses, and the presses (‹ Back → Explore → "N
+ * new", "Refresh plan") no longer carry it: they only bring the plan back. Settings is where the player picks the uniform and
+ * where the roll starts. Every click is a measured mouse click (`clickByMouse`); lists are paired by deck key, never by position.
  *
- * WHY A 200-CARD DAILY GOAL. Practice holds as many new decks as the goal buys: ~2 at the default 20, ~20
- * at the 200 maximum. P1 narrows new practice to the current belt. Each comparison now covers three
- * earned-belt profiles in a fixed order, reading each profile's real rendered queue, then deduplicates
- * their union. The same 15-distinct-row and 10-shared-row floors remain; a narrow band cannot quietly
- * reduce the pricing/start evidence. Blue comes first so the Standing-start oracle stays in its band.
+ * THE 200-CARD DAILY GOAL is kept from before v1.398.0, when the plan held as many new decks as the goal bought (~2 at the
+ * default 20, ~20 at 200). The ranking is now read whole, so the goal no longer narrows the read (S1 below cannot kill any
+ * more). Each comparison covers three earned-belt profiles in a fixed order and deduplicates their union; the same
+ * 15-distinct-row and 10-shared-row floors remain. Blue comes first so the Standing-start oracle stays in its band.
  *
  * WHY CLAIM 1 BOOTS TWICE. A gi player's plan differs from a no-gi player's even on no-gi numbers,
  * because the two rulesets reach different states: comparing the two plans cannot tell the gi numbers
@@ -76,7 +80,8 @@ import { journey } from "../dsl";
  *   M7  the memo key loses the start                                              → 2 red at 2a
  *   M8  "My weak spots" ranks from Standing                                       → 2 red at 2d
  *   M9  Standing ranks from Closed Guard instead                                  → 2 red at 2a
- *   S1  this spec leaves the daily goal at 30, so the plan holds 3 rows           → 1 and 2 red at the row floor
+ *   S1  this spec leaves the daily goal at 30, so the plan holds 3 rows           → 1 and 2 red at the row floor (until v1.398.0:
+ *       the ranking is read whole since, so the goal cannot narrow it and S1 cannot kill)
  * NON-KILLS, recorded so nobody reads this file as covering them:
  *   M3a the memo key alone loses the frame — survives: the ruleset flip releases FLOW's cache anyway.
  *   M3b the flip alone stops releasing FLOW — survives: the memo key carries the frame anyway.

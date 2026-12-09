@@ -25331,3 +25331,48 @@ arrows' guard alone gone, the row storing: the unit red, the journey red at "an 
 it" (the touch size presses no key and stays green). P4, the row writing its choice when drawn: 7 Settings units red, the
 journey red at "no setting's write stamp moved" at both sizes. A first P3 went red at "a press says why", before the claim it
 was aimed at; the journey now reads what a press chose before what it says, and P3b was added for the keyboard.
+
+**Round 2 (PR #523's independent reader: MERGE AFTER FIXES, four mediums; the orchestrator's rulings, 9 Dec 2026).**
+- **M1, a fast tapper's day one.** A press on Practice before the value was priced opened on the traffic order and kept it, so
+  "day one starts at standing" held only for a tap after the warm-up. Now `ready` hands the priced plan to a session nobody has
+  touched (`_practiceValueLanded`): no card answered, shown or skipped, no move shown or confirmed (`_practiceTouched`: the face
+  at mount, `moved`, today's answers, the cloze's `shown`/`done`/`had`). It takes the plan whole and opens on its first place,
+  not keeping the open row as `_practiceGuard`'s keepOpen does: keeping it would leave the player on the traffic order's card,
+  which STAGE3-R1 kept only when the player moved to it. A touched session keeps its rows and the plan it opened with.
+- **M2, no solve inside a press (the 1 Dec rule).** More's one solve on a review day ran inside its press (0.40 to 0.47 s at 4x
+  CPU). It is now priced after the frame, in slices (`ngPqWarm` with `more`: `ngPqMoreSteps`), when the button is first in view
+  (an IntersectionObserver), and merged in its own task. A press before it is in says "More new cards · finding the best for
+  rolls that start standing…" (aria-busy) and is answered once when it lands; a second press while it waits adds nothing. A
+  failed solve is kept for that mastery (`moreFailed`, counted in `ngPracticeCounts().failed`): nothing is added, the button
+  stays usable and says "weakest first", and no later plan for that mastery promises standing again (`canPrice` false).
+- **M3.** Rows added by value carried the weak spots' tier sentence ("Worth polishing once the bigger leaks are closed"). They
+  now carry the value's own: "New cards, picked for how much they raise your chance of winning a roll from standing."
+- **M4.** TAP1's v1.256.6 mutant, re-run against round 1's spec: it SURVIVED at both viewports (the planner was already in, so the press never reached the hold); the new
+  held test is red at both, at "after a tap, Practice's count line is written by the plan". The defect's condition (a press with the planner not
+  yet loaded) is restored as its own test, the gameplan.js chunk held past the press; round 1's wait is kept as a second test.
+- **Lows.** L1: a cold FLOW (or a start the kernel lacks) says "weakest first" before the press (`canPrice`). L3:
+  `neural_find_more_weaknesses` sends `ranking: "worth"` when More adds by value. L4: the stale comments and headers. L5:
+  practice-mix claim 1 is a fresh player again (no known move). L6: not followed as asked: no page draws the weak-spots
+  ranking in order any more, so weak-spots-acceptance reads the app's ranking, and its header says why. L7: the Settings note
+  is checked in view, and a second press or Space writes it again (a no-break space toggled at its end) so a screen reader
+  hears it again. L9: after 100 decks the button says "A session adds at most 100 new techniques" ("That is every new
+  technique for now" when the list runs out first; "That is every technique your comparison ranked" for a comparison).
+- **One more fault, found by measuring M2:** `ready` handed both landings their plan INSIDE the warm-up's last slice (`_afterPress`
+  runs its job at once), the long task fix-plan-warmup took out: an early press's last slice 327 to 370 ms at 4x. Both now run
+  in a task of their own (setTimeout 0): the warm-up's longest slice is 10 to 37 ms.
+- **Measured (4x CPU, gi, 390x631, the review-day fixture, three runs each; scratch probe, in-page):** the press's own task 135 to
+  170 ms (round 1: 397 to 466 ms, the solve inside it), no solve in it; pressed before the price, the ten rows land 1.6 s after
+  the press. The longest task in the 2.5 s after the press: 398 to 503 ms. It is NOT the press and not a solve: Chrome's
+  long-animation-frame entries and wrappers on the app's methods put it in `_refreshGameplanUI`'s `planSummary(1)`, after an
+  added deck's cards land (a knowledge change, "residency"), FLOW's weak spots scored again (`flowScore`, 209 to 264 ms of it),
+  once per deck the press opens. That code is unchanged by this PR and is the path a press that opens a deck took on dev too
+  (read from source; not measured on dev's build). Found, not changed: a hydration-only change could skip that re-score.
+- **Mutants** (each against a green control, the files restored byte for byte, the clean bundle rebuilt): M1R (`ready` never
+  takes the priced plan) red at "the priced plan is the session's", both sizes; M1T (`_practiceTouched` always false) red at
+  "and the plan it opened with", both; M2R (More's solve inside the call again) red in the unit and at the double press's "both
+  presses landed", both, while the journey's "no solve inside a press" STAYED GREEN (the solve then runs whole in the task that
+  first saw the button, not in a press); M2F (a failed solve not kept) red in the unit; M3R (the weak spots' reasons back) red
+  in the unit and at "the deck it opened says why", both; L10R (a later plan promising standing after a failure) and L1R
+  (`canPrice` ignored) red in the unit; L7R (a second press writes the same line) red in the unit and at "a second press says it
+  again", both; L9R (no stop words) red in the unit and at "it says why it stops" (mouse; the touch size skips that test); M4T
+  as above. The press-before-price and one-answer tests ran three times at both sizes, 12/12.

@@ -462,6 +462,12 @@ test("PLAN2: the scramble start is shown, Coming soon, and nothing chooses it; t
   at("scramble").click();
   assert.deepEqual(state(), ["true", "false"], "a press chooses nothing");
   assert.equal(say.textContent, "Coming soon. Until then, every new technique is picked for rolls that start standing.", "and says why");
+  // a second press says it again (PR #523's reader, L7): the polite line's text changes (a trailing no-break space, alternating),
+  // because the same text written again is not read again
+  const first = say.textContent; at("scramble").click();
+  assert.ok(say.textContent !== first && say.textContent.trim() === first, "a second press: the line changes, the words the same");
+  at("scramble").click();
+  assert.equal(say.textContent, first, "and a third alternates back");
   for (const k of ["ArrowDown", "ArrowUp", "ArrowRight", "ArrowLeft"]) {
     document.activeElement = at("standing"); g.fire("keydown", { key: k });
     const g2 = card.querySelectorAll("[data-choices]").find((x) => x.getAttribute("data-choices") === "planstart");

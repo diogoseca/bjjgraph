@@ -226,7 +226,13 @@ export async function ngInstallSettingsPresentation(target, dependencies) {
       ln.textContent = line;
       c.setAttribute("aria-labelledby", nm.id); c.setAttribute("aria-describedby", ln.id);
       c.append(mark, nm, ln);
-      c.addEventListener("click", () => { if (soon) say.textContent = note; else if (v !== now) onPick(v); });
+      // a second press says it again (round 2, the reader's L7): the same words are not read twice from a polite line, so each
+      // press alternates a trailing no-break space; and the line is brought into view (a card at the panel's foot hid it)
+      c.addEventListener("click", () => {
+        if (!soon) { if (v !== now) onPick(v); return; }
+        say.textContent = note + (say.textContent === note ? "\u00a0" : "");
+        say.scrollIntoView?.({ block: "nearest" });
+      });
       g.appendChild(c); return c;
     });
     if (say) g.appendChild(say);

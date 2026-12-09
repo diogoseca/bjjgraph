@@ -88,8 +88,8 @@ async function setup(page: any, seed: { due: number, answered: number }, beforeO
 /** The Practice door the player has today: the stat row's due cell (the sidebar's Practice row later). */
 async function openPractice(j: any, cold = false) {
   // L2 (v1.292.0): Master the game asks a place's moves before its cards; these journeys are about the cards, so their
-  // player knows the moves today's plan would ask. `cold`: the journey holds the planner's chunk, so nothing is marked,
-  // and its plan asks moves (the count below takes them out of the day's goal, as the plan does)
+  // player knows the moves today's plan would ask. `cold`: nothing is marked (a journey holding the planner's chunk, or claim
+  // 1's fresh player), and its plan asks moves (the count below takes them out of the day's goal, as the plan does)
   if (!cold) await j.knowsPlanMoves();
   await j.clickByMouse('[data-explore-stats] [data-b="due"]', "Practice");
   // L1 (v1.290.0): Master the game opens as a list with one button; its press opens the day's first card, as the row did by itself before
@@ -120,13 +120,16 @@ async function readQueue(page: any) {
 test("Practice: a fresh player's session is new cards, by value from standing", async ({ page }) => {
   const { j, fx } = await setup(page, { due: 0, answered: 0 });
   expect(fx.goal, "the default daily goal is 20 cards").toBe(20);
-  // PLAN2: the value is priced after the frame (lazy, v1.340.0); until it is, the plan deals by how often a place comes up in
-  // rolls, and says so. Asked here as the drawer's count asks it, and waited for, so the claim is the value's. The moves are
-  // marked known FIRST (`openPractice` would mark them after): a known move is a new record, so the value prices again
-  await j.knowsPlanMoves();
-  await expect.poll(() => page.evaluate(() => { const p = (window as any).__neural.planSummary(); return p && p.value ? p.value.status : null; }),
-    { timeout: 90_000, message: "the value is priced for a fresh player" }).toBe("ok");
-  await openPractice(j, true);   // (the moves are marked above)
+  // A FRESH PLAYER AS THEY COME (PLAN2 round 2, PR #523's reader, L5: round 1 marked every move the plan asks known first, which
+  // made this a player who knows every move): no answer, no known move, Practice pressed at once. The value is priced after the
+  // frame (lazy, v1.340.0); a press before it opens on the traffic order, and the untouched session takes the priced plan when
+  // it lands (round 2, M1). So the claim is read once the session's plan is priced. Its places ask their moves too (L2): the rows
+  // read below are the deck rows
+  expect(await page.evaluate(() => { const a = (window as any).__neural; return [Object.keys(a.srs || {}).length, Object.keys(a.moves || {}).length]; }),
+    "premise: a fresh player, no answer and no known move").toEqual([0, 0]);
+  await openPractice(j, true);   // (nothing marked)
+  await expect.poll(() => page.evaluate(() => { const p = (window as any).__neural._session?.plan; return p && p.value ? p.value.status : null; }),
+    { timeout: 90_000, message: "the session's plan is priced for a fresh player" }).toBe("ok");
   const rows = await readQueue(page);
   console.log(`[practice] fresh: ${rows.length} rows, kinds ${rows.map((r) => r.kind).join(",")}`);
   expect(rows.every((r) => r.kind === "new"), "every row is a new deck").toBe(true);

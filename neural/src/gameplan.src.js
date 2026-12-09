@@ -62,10 +62,13 @@ export function ngGameplanRecommendations(provider, stamp, decks) {
 }
 
 // D1 (owner, 2026-09-30): "every player, a new one included, always has a plan". With no study
-// comparison to rank by (none requested yet, still computing, or out of date), new material is
-// ranked by the weak-spots ranking the app already computes (FLOW, `weakSpots()`). The plan says so
+// comparison to rank by (none requested yet, still computing, or out of date), the plan's ranking is
+// the weak-spots ranking the app already computes (FLOW, `weakSpots()`). The plan says so
 // (`status: "weak-spots"`, and `comparison` keeps the comparison's own state); it is never passed off
 // as a comparison result. Rows arrive ranked, one per technique family; the same deck gate applies.
+// Since PLAN2 (v1.398.0, the owner's U270 a) NEW material does not come from it on the worth plan: today's new things and
+// "More new cards" come by value from standing (`ngGameplanWorth`); the weak spots rank More new cards only while the value
+// cannot be priced (a cold FLOW, no start, a failed solve), said ("weakest first"), and on today's order (no game yet).
 export function ngGameplanWeakSpots(fallback, decks) {
   const rows = [];
   for (const r of (fallback && fallback.rows) || []) {
@@ -270,8 +273,9 @@ function ngGameplanOrder(input) {
 }
 
 // "MORE NEW CARDS" BY VALUE (PLAN2): every deck the weak spots' own gate lets in (allowed, cards to ask, headroom left), worth
-// more than nothing from the plan's start, best first, a tie by name. A weak spots row keeps its reason; any other deck says why
-// it is here. THE RANKING IS THE ORDER'S: every deck priced and sorted once per order (`ngGameplanWorthRank`; the order is
+// more than nothing from the plan's start, best first, a tie by name. EVERY ROW SAYS WHY IT IS HERE, THE VALUE'S OWN SENTENCE
+// (round 2, the reader's M3): a weak spots row's tier sentence ("Worth polishing once the bigger leaks are closed") under a
+// button that says best first from standing was false. tests/plan_blend.test.mjs pins it. THE RANKING IS THE ORDER'S: every deck priced and sorted once per order (`ngGameplanWorthRank`; the order is
 // memoised above, and its price never changes), and only the gate is read again per plan, since a deck's cards land later.
 // AT MOST 100 ROWS ARE KEPT (`NG_GAMEPLAN_MORE_ROWS`, ten presses of ten): every deck worth more than nothing is about 2,600 (gi
 // 2,648, no-gi 2,420 for a new player); kept whole and ranked per plan, they made every plan 5 to 7 times slower to build (28 to
@@ -279,7 +283,7 @@ function ngGameplanOrder(input) {
 // tenth press. The weak spots offered 60 to 97
 export const NG_GAMEPLAN_MORE_ROWS = 100;
 const ngGameplanWorthRank = new WeakMap();
-function ngGameplanWorthPool(decks, ranked, order) {
+function ngGameplanWorthPool(decks, order) {
   let rank = ngGameplanWorthRank.get(order);
   if (!rank) {
     const priced = [];
@@ -287,12 +291,11 @@ function ngGameplanWorthPool(decks, ranked, order) {
     priced.sort((a, b) => b[1] - a[1] || ngGameplanCompare(a[0], b[0]));
     ngGameplanWorthRank.set(order, (rank = priced.map((x) => x[0])));
   }
-  const why = new Map(ranked.map((r) => [r.key, r.reason])), out = [];
+  const out = [];
   for (const key of rank) {
     const d = decks[key];
     if (!d || d.allowed === false || !d.count || !(d.headroom > 0)) continue;
-    out.push({ key, role: key.split("|")[1] || "", source: "worth",
-      reason: why.get(key) || "New cards, picked for how much they raise your chance of winning a roll from standing." });
+    out.push({ key, role: key.split("|")[1] || "", source: "worth", reason: "New cards, picked for how much they raise your chance of winning a roll from standing." });
   }
   return out;
 }
@@ -319,13 +322,17 @@ function ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, r
   // While the value is not priced yet ("pending", a cold FLOW), the weak spots serve, said as before ("weakest first").
   // `moreFrom` names which, for the button's words (app.src.jsx `_newOrderText`) and the plan's own
   // A DAY OF REVIEWS priced nothing (practice-queue.src.js: the value only when new material is reached), so it has no deck
-  // price; its button still promises the roll from standing (`morePrice`), and the player's press keeps the promise: the app plans
-  // again with `more`, which prices the decks then (one solve) and lands as any later plan does (app.src.jsx `_practiceAppend`)
+  // price; its button still promises the roll from standing (`morePrice`), and the app keeps the promise: it plans again with
+  // `more`, which prices the decks in slices after the frame, once the button is first in view or at its press, and lands as any
+  // later plan does (app.src.jsx `_practiceMoreLanded`); a press before that waits, said (`moreWait`). THE PROMISE ONLY WHERE IT
+  // CAN BE KEPT (round 2, the reader's L1): a cold FLOW or a start the kernel lacks prices nothing (`order.canPrice` false), so
+  // the button says "weakest first" from the start, never a promise of standing that flips at the press
   const moreFrom = ranking.status !== "weak-spots" ? "comparison" : typeof order.deckValue === "function" ? "worth" : "weak-spots";
-  const morePrice = moreFrom === "weak-spots" && !order.moreAsked && !!order.value && (order.value.status === "unused" || order.value.status === "pending");
-  const pool = moreFrom === "worth" ? ngGameplanWorthPool(decks, ranking.rows, order) : ranking.rows;
+  const morePrice = moreFrom === "weak-spots" && !order.moreAsked && !!order.canPrice && !!order.value && (order.value.status === "unused" || order.value.status === "pending");
+  const pool = moreFrom === "worth" ? ngGameplanWorthPool(decks, order) : ranking.rows;
+  let moreCapped = false;
   for (const [index, r] of pool.entries()) {
-    if (moreFrom === "worth" && more.length >= NG_GAMEPLAN_MORE_ROWS) break;
+    if (moreFrom === "worth" && more.length >= NG_GAMEPLAN_MORE_ROWS) { moreCapped = true; break; }
     const d = decks[r.key];
     if (keys.has(r.key) || !d) continue;
     const questions = [...new Set(d.questions || [])].filter((q) => !used.has(q)), pending = d.exact ? 0 : Math.max(0, d.count - (d.questions || []).length);
@@ -350,7 +357,11 @@ function ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, r
     reviewed, due, fresh, more, blocked: debt.blocked, dueQuestions, status: ranking.status, comparison,
     // `moreText`: the words after "More new cards ·" when they come by value, carried here so the eager bundle holds none of them
     assumptions: ranking.assumptions, newFrom: "worth", moreFrom, ...(moreFrom === "worth" || morePrice ? { moreText: "for rolls that start standing" } : {}),
-    ...(morePrice ? { morePrice } : {}),
+    ...(morePrice ? { morePrice, moreWait: "finding the best for rolls that start standing\u2026" } : {}), ...(order.morePending ? { morePending: true } : {}),
+    // WHY THE BUTTON STOPS (round 2, the reader's L9): its list empty, the button says so instead of going grey without a word;
+    // by value the list holds the best 100 (`NG_GAMEPLAN_MORE_ROWS`), so after ten presses that is the reason
+    moreEnd: moreCapped ? "A session adds at most " + NG_GAMEPLAN_MORE_ROWS + " new techniques"
+      : moreFrom === "comparison" ? "That is every technique your comparison ranked" : "That is every new technique for now",
     order: "worth", orderStatus: "ok",
     visits: order.visits, counts: order.counts, guarded, missing: ranking.missing, room: newCards, newCards, dueCards: dueQuestions.length,
     total, overrun: Math.max(0, reviewed.length + total + ngGameplanMoveTerms({ movesToday, moves: order.moves }) - budget),

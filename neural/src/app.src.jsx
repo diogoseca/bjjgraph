@@ -7059,7 +7059,8 @@ class Component extends DCLogic {
   }
   // `count`: only the plan's counts are read (the drawer row; the warm-up after an answer): the value is never read, only seen
   // to be priced for this mastery (practice-queue.src.js, `lazy` 2)
-  // `more` (PLAN2): the player's press on "More new cards" on a day that priced nothing; the decks are priced then (practice-queue.src.js)
+  // `more` (PLAN2): "More new cards" on a day that priced nothing (the button first in view, or its press); the decks are priced
+  // in slices after the frame, and the plan says `morePending` until they are (practice-queue.src.js)
   planSummary(count, more) {
     if (!this._gameplanRuntime) return null;
     // EVERYTHING OPENS (U163 c, owner, 13 Nov): new cards come from every family. Until v1.270.0 a deck outside the worn
@@ -7080,14 +7081,23 @@ class Component extends DCLogic {
       // THE VALUE ORDER (v1.340.0, the owner's U230 c / U243): new things by how much a right answer raises the chance of winning a
       // roll from standing (practice-queue.src.js `ngPracticeValue`, FLOW's adjoint): the FLOW score already built above for the
       // weak spots (its kernel, and the player's own policy once they have rolled), and the game's mastery, moves included.
-      // LAZY: no plan ever solves inside the call that asked (a tap, the row's count); a value not yet priced for this mastery
-      // is the traffic order now, said, and its solves run after the frame; `ready` repaints when they are in
+      // LAZY: no plan ever solves inside the call that asked (a tap, the row's count, More new cards' press); a value not yet priced
+      // for this mastery is the traffic order now, said, and its solves run after the frame; `ready` acts when they are in. PLAN2's
+      // first form solved More's one solve inside its press (0.40 to 0.47 s at 4x CPU); round 2 (the reader's M2) made it lazy too
       worth: { game, seats: this._practiceSeats(game), stage: this.stage, live: this._ratingLiveNow(), flow: this.flowScore(), mastery: (k) => this.mastery(k),
-        // `ready`: the solves are in. Nothing on screen reads them but a practice session still empty (an open session keeps the
-        // plan it opened with; the row's count never reads the value), so only that is repainted. It used to build the whole plan
-        // here: one task of 1.1 to 1.3 s on a 4x-slowed phone (FLOW's weak spots scored again, a deck having landed), and a tap
-        // waited for it (fix-plan-warmup); the next open builds it, from the memo
-        lazy: count ? 2 : 1, more, ready: () => { const s = this._session; if (s && s.practice && !s.keys.length) this._refreshGameplanUI(); },
+        // `ready`: the solves are in. What reads them: a practice session still empty (repainted); More new cards waiting on its
+        // price (`_practiceMoreLanded`); and a session opened while the value was pending that nobody has touched yet, which takes
+        // the priced plan (`_practiceValueLanded`, round 2's M1). A touched session keeps its plan; the row's count never reads the
+        // value. It used to build the whole plan here: one task of 1.1 to 1.3 s on a 4x-slowed phone (FLOW's weak spots scored
+        // again, a deck having landed), and a tap waited for it (fix-plan-warmup); each of those plans again after any press
+        lazy: count ? 2 : 1, more, ready: () => {
+          const s = this._session;
+          if (!s || !s.practice) return;
+          if (!s.keys.length) this._refreshGameplanUI();
+          // M1 first: a day one's More button is in view as it opens, and the priced plan it takes brings More's price with it
+          else if (s.plan && s.plan.value && s.plan.value.status === "pending" && !s.morePending && !this._practiceTouched(s)) this._practiceValueLanded(s);
+          else if (s.morePending || (s.moreSeen && s.plan && s.plan.morePrice)) this._practiceMoreLanded(s);
+        },
         // L2: the moves record and the seats its moves are asked at; never on "Multiple choice" (`_asksMoves`)
         ...(this._asksMoves() ? { moves: this.moves || {}, moveSeats: this._practiceSeatsAt.mseats, movesRev: this._movesRev || 0 } : {}) } });
     if (plan.orderStatus !== "ok" && this._orderBeat !== plan.orderStatus) { this._orderBeat = plan.orderStatus; this.fx("practice_order_fallback", { reason: plan.orderStatus }); }
@@ -7558,7 +7568,7 @@ class Component extends DCLogic {
       // PLAN2: "More new cards" and its words travel together (`moreFrom`, `moreText`), so a comparison landing never keeps the
       // words of the value order it replaced
       s.plan = { ...old, more: incoming.more.filter(r => !held.has(r.key)), status: incoming.status, comparison: incoming.comparison,
-        moreFrom: incoming.moreFrom, moreText: incoming.moreText, morePrice: incoming.morePrice,
+        moreFrom: incoming.moreFrom, moreText: incoming.moreText, morePrice: incoming.morePrice, moreWait: incoming.moreWait, moreEnd: incoming.moreEnd,
         assumptions: incoming.assumptions, missing: incoming.missing, why: (incoming.guarded === old.guarded && incoming.why) || old.why };
       this._paintGameplanProgress(s);
       return;
@@ -7635,6 +7645,8 @@ class Component extends DCLogic {
       this._practiceRows(s);
       this._paintGameplanProgress(s);
     }
+    // a plan mounted while its value is pending: the open card as it was, for `_practiceTouched` (round 2's M1)
+    if (s.plan.value && s.plan.value.status === "pending") s.valueFace ??= this._practiceFace(s);
     // a plan that becomes worth here asks whether its guard is whole: mounted, or today's order turning worth (a slow first
     // visit, where the curriculum lands after the tap: R409-R1, the reader's finding 2)
     if (!old || old.order !== "worth") this._practiceGuard(s);
@@ -7669,7 +7681,7 @@ class Component extends DCLogic {
   _practiceGuard(s, landed) {
     const p = s && s.plan, live = this._ratingLiveNow(), st = live ? live.status : "unasked";
     if (!p || p.order !== "worth" || p.guarded !== false || s.guardSettled) return;
-    const face = () => { const k = s.keys[s.idx], d = this._deckState && this._deckState[k]; return k + "|" + (d ? d.idx : 0) + "|" + !!(d && d.revealed); };
+    const face = () => this._practiceFace(s);
     if (st === "checking") { this._guardWait = s; s.guardFace ??= face(); return; }
     s.guardSettled = true;
     const send = (reason, plan) => this.track("neural_practice_unguarded", { reason, short: plan.counts.law.short, owed: plan.counts.law.owed });
@@ -7696,6 +7708,66 @@ class Component extends DCLogic {
       if (list) list.scrollTop = top;
       if (next.guarded === false) send("short", next);
     });
+  }
+
+  // the open card as a string: its deck, its card and its side (`_practiceGuard`, `_practiceTouched`)
+  _practiceFace(s) { const k = s.keys[s.idx], d = this._deckState && this._deckState[k]; return k + "|" + (d ? d.idx : 0) + "|" + !!(d && d.revealed); }
+  // TOUCHED: a card answered (cards or moves), shown, or skipped, a cloze shown or tapped, or another place opened by the player,
+  // read against the open card as it was when the pending plan was mounted (`valueFace`: a deck's inline state outlives a session)
+  _practiceTouched(s) {
+    const f = this._practiceFace(s);
+    if (s.moved || f !== s.valueFace || f.endsWith("|true") || this.practiceToday().done !== s.started) return true;
+    for (const c of s.cz ? s.cz.values() : []) if (c.shown || c.done || c.had.size) return true;
+    return false;
+  }
+  // DAY ONE IS FROM STANDING FOR A FAST TAPPER TOO (round 2, the reader's M1; the orchestrator's ruling, 9 Dec 2026). A session
+  // opened while the value was still pricing (a brand-new player's first 0.4 s, 1.4 to 1.6 s on a 4x-slowed phone) took the
+  // traffic order, said, and kept it: its first place Side Control, not standing. Now, when the value lands, a session NOBODY
+  // HAS TOUCHED (`_practiceTouched`) takes the priced plan whole, after any press in flight, as `_practiceGuard` takes a plan
+  // again when the live set lands, and opens on its first place, as the cold queue's rule has it (STAGE3-R1: the open deck is
+  // kept only if the PLAYER moved to it; here the open card was the traffic order's, never chosen). A cloze it opened on, untouched,
+  // goes with it. A touched session keeps its rows. Pinned by e2e/journeys/plan-start-standing.spec.ts ("a press before the
+  // value is priced…"; mutant M1R)
+  // IN A TASK OF ITS OWN (setTimeout 0), never inside `ready`: `ready` runs in the warm-up's last slice, and a plan built there is
+  // the long task fix-plan-warmup took out (the press before the price measured 327 to 370 ms in that slice at 4x CPU, round 2)
+  _practiceValueLanded(s) {
+    setTimeout(() => this._afterPress(() => {
+      const p = s.plan, R = this._gameplanRuntime;
+      if (this._session !== s || !this._sessionInline() || !p || p.order !== "worth" || !p.value || p.value.status !== "pending" || this._practiceTouched(s)) return;
+      const next = this.planSummary();
+      if (next.order !== "worth" || !next.value || next.value.status !== "ok") return;
+      if (s.czOpen != null && R && R.ngClozeClose) R.ngClozeClose(this, s);
+      s.cz = null; s.valueFace = null; s.guardFace = undefined;
+      s.plan = null; this._practiceAppend(s, next);
+    }), 0);
+  }
+  // MORE NEW CARDS, PRICED AFTER THE FRAME (round 2, the reader's M2; the orchestrator's ruling: the 1 Dec rule stands, no plan
+  // solves inside a tap). On a day of reviews the button promises the roll from standing (`morePrice`): its one solve runs in
+  // slices once the button is first in view (`moreSeen`), and lands here, in a task of its own, its plan taken in as any later
+  // plan is (rows kept: only More's list and words change). A press before that waits (`morePending`, said on the button) and is
+  // answered here, once (a second press while it waits does nothing). A solve that failed leaves the weak spots, said ("weakest
+  // first"), and the button usable: nothing is added under the promise it could not keep
+  // IN A TASK OF ITS OWN (setTimeout 0), never inside `ready`: `ready` runs in the warm-up's last slice, and a plan built there is
+  // the long task fix-plan-warmup took out (the press before the price measured 327 to 370 ms in that slice at 4x CPU, round 2)
+  _practiceMoreLanded(s) {
+    setTimeout(() => this._afterPress(() => {
+      const press = s.morePending;
+      s.morePending = false;
+      if (this._session !== s || !s.plan || !s.plan.morePrice) { if (this._session === s) this._paintGameplanProgress(s); return; }
+      const next = this.planSummary(0, 1);
+      if (next.morePending) { s.morePending = press; return; }   // a newer mastery is pricing: its own `ready` comes
+      this._practiceAppend(s, next);
+      if (press && next.moreFrom === "worth" && this._sessionInline()) this._practiceMoreAdd(s);
+      else this._paintGameplanProgress(s);
+    }), 0);
+  }
+  // the press's work: ten decks of More new cards join the session, the first opens. `ranking`: what really ranked them, "worth"
+  // since PLAN2 (round 2, the reader's L3: until then always the plan's status, "weak-spots" while they came by value)
+  _practiceMoreAdd(s) {
+    const at = s.keys.length;
+    this.track("neural_find_more_weaknesses", { techniques: Math.min(10, s.plan.more.length), ranking: s.plan.moreFrom === "worth" ? "worth" : s.plan.status });
+    this._practiceAppend(s, s.plan, s.plan.more.slice(0, 10));
+    this._sessionOpeners[at]?.(); this._scrollFocusedDeck();
   }
 
   // EVERYTHING OWED, OLDEST FIRST (STAGE3-R1: the door the reader found missing; the orchestrator's words). One level down,
@@ -8001,14 +8073,24 @@ class Component extends DCLogic {
     more.setAttribute("data-plan-more", "1");
     more.onclick = () => {
       if (!s.plan) { this.openPlanSession(s.anchor, "open-plan"); return; }
-      // PLAN2: a day of reviews priced nothing; the press prices its new decks from standing, as the button says (`morePrice`)
-      if (s.plan.morePrice) this._practiceAppend(s, this.planSummary(0, 1));
-      const at = s.keys.length;
-      this.track("neural_find_more_weaknesses", { techniques: Math.min(10, s.plan.more.length), ranking: s.plan.status });
-      this._practiceAppend(s, s.plan, s.plan.more.slice(0, 10));
-      this._sessionOpeners[at]?.(); this._scrollFocusedDeck();
+      if (s.morePending) return;   // waiting on its price: that one press is answered when it lands (`_practiceMoreLanded`)
+      // PLAN2: a day of reviews priced nothing; More's decks come from standing, as the button says (`morePrice`), priced after the
+      // frame: in hand, they are taken in now; not yet, the press waits for them, said
+      if (s.plan.morePrice) {
+        const next = this.planSummary(0, 1);
+        if (next.morePending) { s.morePending = true; this._paintGameplanProgress(s); return; }
+        this._practiceAppend(s, next);
+      }
+      this._practiceMoreAdd(s);
     };
     end.appendChild(more);
+    // the button first in view on a day of reviews: its price starts now, in slices (`_practiceMoreLanded`), so a press finds it
+    s.moreIO?.disconnect();
+    if (typeof IntersectionObserver === "function") (s.moreIO = new IntersectionObserver((es) => {
+      if (!es.some((e) => e.isIntersecting)) return;
+      s.moreIO.disconnect(); s.moreSeen = true;
+      if (this._session === s && s.plan && s.plan.morePrice && !s.morePending && !this.planSummary(0, 1).morePending) this._practiceMoreLanded(s);
+    })).observe(more);
     this._practiceCorridor(); this._practiceRows(s);
     // as it opens, nothing is open: the list waits for the press (L1); after it, the open card stays open across a re-render
     if (!s.list) {
@@ -8350,14 +8432,17 @@ class Component extends DCLogic {
     // Each half only when it has something to say (SIDE-R2 M6): no plan makes no claim about new work.
     s.count.textContent = lines ? lines.count : [p.dueCards ? cards(p.dueCards) + " to review across " + techs(due.length) : "", s.plan?.fresh.length ? s.plan.newCards + " new across " + techs(s.plan.fresh.length) + ", " +
       this._newOrderText(s.plan) : ""].filter(Boolean).join(" \u00b7 ");
-    const more = s.more;
-    more.disabled = !!s.plan && !s.plan.more.length;
+    const more = s.more, ended = !!s.plan && !s.plan.more.length;
+    more.disabled = ended;
+    if (s.morePending) more.setAttribute("aria-busy", "true"); else more.removeAttribute("aria-busy");
     // "Keep practising" on the completion card deals the next round by worth; this button keeps its own meaning, the ranked
     // new decks, under a label true of a worth plan (STAGE3-R1); an owed session has neither. Today's order (the fallback)
     // reads the same since R409-6 (the orchestrator, seen live at 10:40 on 14 Nov): it does the same thing there, and its
     // "Keep practising · more new cards" was left over, not chosen. With no plan yet it opens one: "More new cards" alone.
     // written only when changed: a repaint between a press and its release must not swallow it (FGD13's class)
-    const moreLabel = s.plan ? "More new cards \u00b7 " + this._newOrderText(s.plan) : "More new cards";
+    // while its price is worked out, it says so (`moreWait`); with nothing left to add, why (`moreEnd`, round 2's L9)
+    const moreLabel = !s.plan ? "More new cards" : s.morePending && s.plan.moreWait ? "More new cards \u00b7 " + s.plan.moreWait
+      : ended && s.plan.moreEnd ? s.plan.moreEnd : "More new cards \u00b7 " + this._newOrderText(s.plan);
     if (more.textContent !== moreLabel) more.textContent = moreLabel;
     more.hidden = !!s.owed;
     const n = this.dueCount(), door = "Everything owed, oldest first \u00b7 " + n + (n === 1 ? " card" : " cards");
