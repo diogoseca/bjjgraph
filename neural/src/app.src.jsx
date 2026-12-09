@@ -18,9 +18,10 @@ const NG_OUTCOME_BUBBLE = false;
 // v1.255.2: a sign-in this browser started (see _signinCompleted), and how long it may take to complete: 30 minutes for a log-in or
 // Google's round trip, 24 hours for a sign-up's email confirmation. One localStorage key per browser, never per account: no owner.
 const NG_SIGNIN_INTENT_KEY = "bjj-neural-signin-intent", NG_SIGNIN_INTENT_MS = 30 * 60 * 1000, NG_SIGNIN_CREATE_MS = 24 * 60 * 60 * 1000;
-// SAVE1 (v1.301.3): the save lines' own mark, one browser key and never an account's (see `_saveLineFor`); the four lines;
-// a ✕ hides its line for this many days
-const NG_SAVE_LINES_KEY = "bjj_save_lines", NG_SAVE_LINE_KINDS = ["belt", "list", "done", "badge"], NG_SAVE_LINE_WEEK = 7;
+// SAVE1 (v1.301.3): the save lines' own mark, one browser key and never an account's (see `_saveLineFor`); the three lines (the
+// badge's fourth went in UXLAB #81, and a mark stored for it is dropped at the next write: a browser key, never a setting); a ✕ hides
+// its line for this many days
+const NG_SAVE_LINES_KEY = "bjj_save_lines", NG_SAVE_LINE_KINDS = ["belt", "list", "done"], NG_SAVE_LINE_WEEK = 7;
 // THE SIGNED-IN NAME, ITS INITIAL AND THE ADDRESS NEVER REACH ANALYTICS (v1.261.2). The app never calls identify(), but it PRINTS the
 // identity, and PostHog's autocapture and session replay read what is printed. posthog-js 1.447.12, as the site loads it: a click's
 // target and every ancestor to <body> go into `$elements_chain` with ALL their attributes (`attr__title`, `attr__aria-label`, data-*)
@@ -61,6 +62,11 @@ const NG_LAND_ANSWER_STEPS = Object.freeze([
   Object.freeze({ correct: 0.02, wrong: -0.02, trap: -0.04 }),
   Object.freeze({ correct: 0.01, wrong: -0.01, trap: -0.02 }),
 ]);
+// UXLAB #87 (owner, 2026-12-04: "the current place's name and role stand out"): the name's growth (`nameFontPx`: 24 -> 30px, and a
+// phone's 18 -> 22.5 where it fits), and the current place's ROLE line (the canvas sub-line, "BOTTOM", "FINISHING") x1.3 at weight 800,
+// letter-spaced: 11 -> 14.3px in the single label, 12 -> 15.6px in the pair's group. Every width that lays it out (the star's x, the
+// block's width, the claims, `_labelWidthPx`) is measured at that size, with that spacing (`draw`).
+const NG_NAME_FIT = 22.5, NG_ROLE_PX = [14.3, 15.6], NG_ROLE_LS = "0.6px";
 // The option tray's own horizontal inset, both ends (`updateUiShift` writes it; the pane's reserve is
 // added on the left only). The template's inline 24px is the same value for the first paint.
 const NG_TRAY_INSET = 24;
@@ -950,13 +956,39 @@ class Component extends DCLogic {
   //                  Control" ends at 316.6 of 320 there), and 3px of margin on a deploy gate is
   //                  not worth 1px of type. On a phone the rank is restored by the announcer
   //                  alone, which drops further there — see `_applyTypeScale`.
-  NG_NAME_PX = 24;
+  // UXLAB #87 (owner, 2026-12-04: "the current place's name and role stand out"): the wide step went from 24px to 30px (x1.25,
+  // x1.25). The narrow one grows the same x1.25, to 22.5px (`NG_NAME_FIT`), for a NAME THAT FITS (U261 a, owner 2026-12-07: "22.5 px
+  // when it fits the screen, 18 px only for a name that would run off"): 18 stays the bound above for the rest (`nameFontPx`).
+  // (The role line's sizes and spacing, `NG_ROLE_PX` and `NG_ROLE_LS`, and `NG_NAME_FIT` are module constants: no spec reads them.)
+  NG_NAME_PX = 30;
   NG_NAME_PX_NARROW = 18;
   /** The size the graph draws the CURRENT STATE's name at. The draw, `richLabel` and
-   *  `_labelWidthPx` all read this; never re-type the number. */
-  nameFontPx() { return this.isMobile() ? this.NG_NAME_PX_NARROW : this.NG_NAME_PX; }
+   *  `_labelWidthPx` all read this; never re-type the number.
+   *  ON A PHONE IT IS THE NODE'S (U261 a): 22.5px where that name fits the room a phone's framing gives it, else 18. The room is
+   *  the screen less the orb's margin (`NG_LABEL_LEFT_MIN`), the orb up to its middle, then the orb's far half as the label
+   *  clears it (at the roll's zoom, the closest the camera frames: `rollCamTarget`), the 11px gap and the draw's 12px at the right
+   *  edge; the width is `_labelWidthPx` at 22.5, the widest of its rows. A node no name is asked for, 18 (dual-pair.spec.ts and
+   *  map-names.spec.ts hold 320px).
+   *  THE FAR HALF IS THE WIDEST RING THE ORB CAN WEAR (U261-R1, the reader's finding 2). The framing holds the orb off the left edge
+   *  by its focus mark (`rollCamTarget`'s `rDrawn`, x1.28), but the label starts past whatever ring the orb wears (`halfW`, i.e.
+   *  `_nodeHalfW`: x2.4 for a dealt move, x2.7 for a page's or a list's light, x3 for a session's ring). The first cut counted the
+   *  focus mark twice, so a dealt technique's label (its hand on a phone rings it x2.4) started 3.9px past the room the rule gave
+   *  it: measured at 390, "High Guard to Rubber Guard", classified to fit with 0.7px to spare, was drawn at 22.5 and cut to
+   *  "High Guard to Rubber Gu…" (label at x 73.7, 3.9 past the rule's 69.8) where 18 holds it whole. NOT DECIDED FROM EACH FRAME'S
+   *  ROOM: that room moves with the camera through every flight and arrival and with every ring dealt or lifted, so a name near
+   *  the bound would change size in mid-flight or when its hand is dealt; the rings come and go, so the room is taken with the
+   *  widest (x3): a name is 22.5 only where it fits whatever its orb wears, and keeps its size while it is the place you stand on.
+   *  Pinned by phone-name-fit.spec.ts ("the widest names at 22.5 are drawn whole").
+   *  (A camera the player moves, a pan or a pinch, gives the room it gives: the name is fitted to it, `_fitText`, as on dev.) */
+  nameFontPx(n) {
+    // at vw = graphW x ROLL_ZOOM (scale W / vw): the focus mark x1.28 to the orb's middle and the widest ring x3 past it, 4.28 radii,
+    // at the node scale there, `nodeK` = max(0.4, min(1, 2 x ROLL_ZOOM)): its floor, 0.4, while ROLL_ZOOM is under 0.2 (0.085), so
+    // 4.28 x 0.4 = 1.712 (tests/neural_type_scale.test.mjs computes the room from nodeK's whole rule and goes red if that moves)
+    return !this.isMobile() ? this.NG_NAME_PX : n && this._labelWidthPx(n, NG_NAME_FIT) + 1.712 * Math.max(n.r, (this.nodes[n.pi] || n).r) * this.W / this.graphW / this.ROLL_ZOOM + this.NG_LABEL_LEFT_MIN + 23 <= this.W ? NG_NAME_FIT : this.NG_NAME_PX_NARROW;
+  }
+
   /** The announcer is a STATUS LINE and must read below the name of the state it describes.
-   *  Kept a full step down at both widths (24/18 and 18/15 = 1.33x and 1.2x, plus a weight step,
+   *  Kept a full step down at both widths (30/18 and 18/15 = 1.67x and 1.2x since UXLAB #87, plus a weight step,
    *  700 against 600). Pinned by tests/neural_type_scale.test.mjs. */
   announcerPx() { return this.isMobile() ? 15 : 18; }
   after(sec, fn, ignorePause) {
@@ -1355,7 +1387,11 @@ class Component extends DCLogic {
     this.ctx = this.canvas.getContext("2d");
     this._ro = new ResizeObserver(() => this.resize());
     this._ro.observe(this.wrapRef.current);
-    this._onChoiceFonts = () => { this._inkM = this._nm = null; this.fitChoiceTitles(); this.requestFrame("font"); };   // a font that lands changes every map name's width (`_planNames`), and its face (SLEEP1: a waker)
+    // a font that lands changes every map name's width (`_planNames`), and its face (SLEEP1: a waker). AND THE WIDTHS `_labelWidthPx`
+    // KEEPS (N2, PR #513's independent reader, Re-check 2): on a phone its 22.5px width decides the name's size (`nameFontPx`), so a
+    // name measured on the fallback face before Space Grotesk landed kept that face's verdict for the visit. Pinned by
+    // phone-name-fit.spec.ts ("the web font landing").
+    this._onChoiceFonts = () => { this._inkM = this._nm = this._labelWCache = null; this.fitChoiceTitles(); this.requestFrame("font"); };
     this._on(document.fonts, "loadingdone", this._onChoiceFonts);
     this._onWinResize = () => this.resize();
     this._on(window, "resize", this._onWinResize);
@@ -1372,6 +1408,8 @@ class Component extends DCLogic {
     // could reach card 34 only by dragging or by clicking "see more" repeatedly. Take the larger
     // of the two deltas so a trackpad's real horizontal gesture still works unchanged.
     const orow = this.optionsRef.current;
+    // (UXLAB #90: in the reader, which adopts this row into its column, a VERTICAL wheel over it is the page's: the reader stops it on
+    // its way down to here, never preventing it, while its page can scroll. reader.src.js, its root's capture listener.)
     if (orow) orow.addEventListener("wheel", (e) => {
       if (orow.scrollWidth - orow.clientWidth < 1) return;   // nothing folded — leave the page alone
       const d = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
@@ -4154,7 +4192,8 @@ class Component extends DCLogic {
 
   // The ONLY way the pane opens or closes is a user action routed through here (or through the
   // direct-assign study entry points). Nothing in the roll loop may call it — see PANE LAW below.
-  setDeckOpen(open) {
+  // `keepLit`: a close that comes from a press on the MAP keeps what lit it (`applyDeckVisibility`, H1); every other close clears.
+  setDeckOpen(open, keepLit) {
     if (open && !this.deckOpen) this.track("neural_drill_opened", { deck_key: this._posKey || null });
     if (!open) {
       this._listDragRelease();   // a lifter of the list drag's lease (`_listDragStart`): the drawer is closing
@@ -4162,11 +4201,11 @@ class Component extends DCLogic {
       if (this._mcAdvT) { clearTimeout(this._mcAdvT); this._mcAdvT = null; } // a closed deck must not auto-advance
     }
     this.deckOpen = !!open;       // sticky: once opened it stays open across lands until closed
-    this.applyDeckVisibility();
+    this.applyDeckVisibility(keepLit);
     if (!open && this._session && this._session.cz) { this._czSync(); this._undoRelease(); }   // L2: the map as it is today; a held push goes
     this.lastInteract = this.now;
   }
-  applyDeckVisibility() {
+  applyDeckVisibility(keepLit) {
     // an anchored chooser cannot outlive the surface it hangs off (v1.99.5)
     if (this._pickEl) this.closeListPicker();
     const open = this.deckReady && this.deckOpen;
@@ -4226,8 +4265,22 @@ class Component extends DCLogic {
       // was dismissed made the link's whole promise unreachable on the only device it ships
       // to. A LIST selection therefore survives a mobile close (desktop keeps the original
       // clear-on-close: there the pane never covered the graph, so nothing was hidden).
+      // ── AND ON A COMPUTER, A CLOSE THAT COMES FROM A PRESS ON THE MAP KEEPS WHAT LIT IT (`keepLit`; PR #513's independent
+      // reader, H1, and the orchestrator's ruling, 7 Dec 2026) ── UXLAB #25 made a press on the map close the drawer (the tap
+      // router, `attachInput` `end`), and this clear then took the System, the Principle or the list that lit the map, its focus
+      // set and the System's preview: a press on a lit place beside a System's guide staged the place and ended the walk, where
+      // on dev (whose map press never closed the drawer on a computer) the guide and its light stayed and the player walked the
+      // set one place at a time. The press on the map is the same wish as a phone's close (to look at the graph), so it keeps
+      // the whole of it: `_systemId`, `_conceptId`, `_listFocusId`, `_focusIdxSet`, the preview and the concept film, and the
+      // drawer opened again is on what lit it. Every other close (the ✕, Esc, the toggle, a press OFF the map outside the
+      // drawer: the reader's pair) clears as before. Pinned by e2e/journeys/map-press-keeps-lit.spec.ts.
+      // THE PREVIEW KEPT IS PAUSED (N3, PR #513's independent reader, Re-check 2): mounted in a shut drawer, a System's intro the
+      // player had unmuted played on with no control on screen. Opened again, the drawer shows it paused, its own control there
+      // to play it; one that comes ready after the close is paused on arrival (`_renderSystemMedia`). Every other close stops it
+      // whole (`clearFocus`). Pinned by map-press-keeps-lit.spec.ts (N3).
       const keepList = this.isMobile() && this._listFocusId && this.listIdxs(this._listFocusId).length ? this._listFocusId : null;
-      this.clearFocus();
+      if (!keepLit) this.clearFocus();
+      else this._systemMedia?.handle?.pause?.();
       if (keepList) { this._listFocusId = keepList; this.setFocusIdxSet(this.listIdxs(keepList), true); }
       this._learningViewsTracked = {};
       const fallback = this._tutEl
@@ -4269,7 +4322,7 @@ class Component extends DCLogic {
     this.forceUpdate();
     this._paneTransition = false;
     // SAVE1: a save line lives while the drawer shows. Closing drops it (one of the slot's lifters) and writes the day it
-    // was shown; opening asks for the one a guest is owed on screen now, the badge's or the belt's (`_saveLinesOnOpen`)
+    // was shown; opening asks for the one a guest is owed on screen now, the belt's on his first day (`_saveLinesOnOpen`)
     if (open && !wasShown) this._saveLinesOnOpen();
     else if (!open && wasShown) { this._saveLineDrop(); this._saveMarksFlush(); }
   }
@@ -4293,6 +4346,33 @@ class Component extends DCLogic {
   // The card's text is 283 px wide in the 360 px drawer (266 px on a phone), about what a phone always showed.
   // Pinned by e2e/journeys/practice-drawer.spec.ts (the width, the technique beside it, the Back, the 44 px answers).
   _practiceInDrawer() { return !!this._session?.practice && !this._checkpoint && !this.deck; }
+  // A DRAWER A PRESS OUTSIDE IT DOES NOT CLOSE (UXLAB #25's exception; U258 a for Master the game, and PR #513's independent
+  // reader, M1, with the orchestrator's ruling, 7 Dec 2026: "a checkpoint quiz, or a deck opened from a session, counts as
+  // 'keep the drawer': a click outside does not abandon it"). Master the game's session (whatever it shows: its corridor, a
+  // checkpoint started from it, a deck opened from it), any checkpoint, and a deck opened while a session is open
+  // (`studyFromSession`). U258 a read `_practiceInDrawer`, which is false during a checkpoint and over a deck, so a click beside
+  // such a drawer closed it, and the close cancelled the quiz (`setDeckOpen`: `_cancelCheckpoint`) or ended the session's deck
+  // (dev, whose map press never closed the drawer on a computer, kept both). THE ONE PREDICATE of every closer that a press
+  // outside the drawer reaches: the map's tap router (its close and its place branch, `attachInput` `end`), the reader's
+  // press-outside pair (reader.src.js), and a phone's strip tap (`closeDeckIfStudying`), so ON A PHONE a tap on the strip beside
+  // a checkpoint or a session's deck is consumed and leaves them, as it leaves Master the game (U258 a); dev closed the drawer
+  // there and abandoned the quiz. Their ways out are the drawer's own: its ✕, ‹ Back and Esc. A SESSION'S deck is the one it opened
+  // (`_inSession`: `studyFromSession` sets it, a cold deck included; the session's list, `openStudy` and every exit clear it): the
+  // first cut read any deck while a session was open, so a deck opened from the badge over a System's review kept its drawer and a
+  // place pressed beside it did nothing (the checker of PR #513's fixes; dev staged it). Read only while the drawer shows (`end`).
+  // A LIST RUN KEEPS IT TOO (LAB ANSWER 9 a, the orchestrator, 8 Dec 2026: "A list run keeps the drawer exactly as a session deck
+  // does under M1 ...; Esc, the close button and Back still end it; on a phone a strip tap keeps it too"): a saved list's run,
+  // "Practice this list" or "Go through every card" (`openListSession`, `deckList`), from the press that opens it to one of its
+  // exits (Esc, ✕, ‹ Back, its end card's Close, a way back in that retires `_session`), WHATEVER IT SHOWS: its loading, its rows,
+  // its empty state, its end card. Exactly as a session's deck, which keeps from its cold start (`studyFromSession` sets
+  // `_inSession` before its cards are in) to "Session complete" (measured, 8 Dec 2026: the first cut kept only while the run's
+  // rows were drawn, so a press beside its "Loading cards…" or its end card closed the drawer where a session's deck kept).
+  // NOT WITH ANOTHER DECK OVER IT (`_studyOpen`): null through every state of the run's own (`renderSession` clears it), set only
+  // by a deck opened over it (the Mastered deck from the badge, `openStudy`), a deck as any, as M1 made a badge deck over a
+  // session's review. Until it a click outside closed the drawer and the run went with it, where dev kept it on a computer.
+  // Pinned by e2e/journeys/practice-map-press.spec.ts (a checkpoint, by mouse and by touch; a session's deck, graded to its end
+  // too; a deck that is not one; a list run, each control, by mouse and by touch, while its cards load, finished, a deck over one).
+  _keepDrawer() { const s = this._session; return !!(this._checkpoint || s && (s.practice || this._inSession || s.deckList && !this._studyOpen)); }
   // Does a System or Concept detail view own the Explore body right now? The SAME predicate
   // renderExplorer branches on (a live query outranks either), kept here so the chrome above
   // the list and the list itself cannot disagree about what is showing.
@@ -4449,27 +4529,30 @@ class Component extends DCLogic {
     this._noteBlackBelt();
   }
   // ── THE SAVE LINES (SAVE1, v1.301.3; the owner's U215 a, 24 Nov: "Go") ──────────────────────────────────────────────
-  // FOUR QUIET LINES, each at the moment a guest has just made something he would lose, each naming it: never a modal, never
+  // THREE QUIET LINES, each at the moment a guest has just made something he would lose, each naming it: never a modal, never
   // in the way of play. One line, one Save (the sign-in there is, `openAuth("create")`) and a ✕. Where each stands:
   //   belt   under the belt row, on his first day, once its number shows (`_placeBeltLine`)
   //   list   on the row of the first list he makes (`newList` marks it, the Your lists rows draw it)
   //   done   in a Master the game session's Done card (`_sessionDoneCard`)
-  //   badge  over the account badge on a later day: what is kept here, cards, lists, the belt (`_saveLinesOnOpen`). Its Save
-  //          is the badge's own Save beside it (`[data-badge-save]`, `_saveLineSave`), so it carries none of its own.
+  // UXLAB #81 (owner, 2026-12-04: no "In this browser only: N cards." note): the fourth, the badge's line over the account badge on
+  // a later day ("In this browser only: N cards, N lists and your … belt."), is gone; the badge's own Save (`[data-badge-save]`)
+  // stays. A later day still carries no belt line (`_placeBeltLine`), so a later day's drawer now opens with no line at all.
   // THE RULES: a guest only, while the drawer shows (an account, or one played offline, never sees one); gone for good once
   // anyone has signed in on this browser; each at most once a local day; its ✕ hides that one for a week; ONE ON SCREEN AT A
-  // TIME. On a later day the belt's is the badge's to say, so a day carries one of the two, never both.
+  // TIME.
   // THEY REPLACED THE TOAST (SAVE1-R0, the orchestrator's ruling, 24 Nov): `maybeShowSaveHint` put "Save your progress / Open
   // the sidebar to keep it" in the announcer once a page, after a guest's second answered card or twentieth move (the
   // `save_hint` beat, `bumpBounce`'s only purpose), and it is deleted: the lines say the same where it is true, its second
   // line no longer was (the sidebar keeps nothing), and five nudges were one too many.
   // THE ONE SLOT (`_saveLine`, §6.5) AND ITS LIFTERS, the complete set: the drawer closing (`applyDeckVisibility`), a ✕, a
   // Save (the badge's included), a sign-in (`updateAccountUI`), and a later MOMENT (a list made, a session done) taking it
-  // from a line that was only come upon (belt, badge). A line come upon never takes it from another on screen.
+  // from a line that was only come upon (the belt's; the badge's went with UXLAB #81). A line come upon never takes it from
+  // another on screen.
   // THE MARK (approved by the orchestrator, 24 Nov): NG_SAVE_LINES_KEY, a plain browser key beside `bjj_view_mode` and
   // `bjj_gi_mode`. Never in the progress blob, never a setting, never synced, never read for an account. Its whole shape:
-  // `{in: 1 once a sign-in happened here, <kind>: [day shown, day hidden]}` in local epoch days (0 = never), four fixed
-  // kinds, under 100 B. A ✕ and a sign-in write it at once; a SHOWING is written when it ends (the drawer closes, the page
+  // `{in: 1 once a sign-in happened here, <kind>: [day shown, day hidden]}` in local epoch days (0 = never), three fixed
+  // kinds (UXLAB #81, v1.395.0, took the fourth, `badge`: a stored badge pair is read by nothing and dropped at the next
+  // write, `_saveMarksFlush`), under 100 B. A ✕ and a sign-in write it at once; a SHOWING is written when it ends (the drawer closes, the page
   // hides, the app goes), so a drawer that is only read writes nothing while it is open (belt-row.spec.ts and
   // master-cloze.spec.ts compare storage key by key across exactly that). Storage that cannot be read shows nothing: a
   // "once a day" that cannot be kept is not promised.
@@ -4539,7 +4622,7 @@ class Component extends DCLogic {
       el.appendChild(b);
       return b;
     };
-    if (kind !== "badge") btn("data-save-line-save", "Save your progress: create an account", "<span>Save</span>", () => this._saveLineSave());
+    btn("data-save-line-save", "Save your progress: create an account", "<span>Save</span>", () => this._saveLineSave());
     btn("data-save-line-x", "Not now", '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>', () => this._saveLineHide(kind)).title = "Not now (hidden for a week)";
     return el;
   }
@@ -4564,48 +4647,28 @@ class Component extends DCLogic {
     if (m && !m.in) { m.in = 1; this._saveMkDirty = true; this._saveMarksFlush(); }
   }
   /**
-   * WHAT A GUEST KEEPS HERE: the cards (and moves) he has answered, his lists, the belt he wears, and whether any of it is
-   * from an EARLIER day (a card or move last answered before today, a day of answers or rolls before today, a list made
-   * before today), which is what makes this a second day.
+   * A LATER DAY: a guest keeps something here (cards or moves he has answered, a list) and some of it is from an EARLIER day (a
+   * card or move last answered before today, a day of answers or rolls before today, a list made before today). The belt's line is
+   * his first day's only. (UXLAB #81 took the badge's line, the only reader of what is kept, its counts and the belt: `_saveHeld`.)
    */
-  _saveHeld() {
-    const today = this._epochDay(), todayKey = this._dayKey(), midnight = new Date().setHours(0, 0, 0, 0), qs = new Set();
-    let moves = 0, later = false;
-    for (const cards of Object.values(this.srs || {})) for (const [q, c] of Object.entries(cards || {})) {
-      if (Array.isArray(c) && Number.isInteger(c[2])) { qs.add(q); if (c[2] < today) later = true; }
+  _saveLater() {
+    const today = this._epochDay(), todayKey = this._dayKey(), midnight = new Date().setHours(0, 0, 0, 0), ids = this.listsArray(), lists = this._listsMap();
+    let n = ids.length, later = ids.some((id) => (lists[id].t || 0) < midnight);
+    for (const book of [this.srs, this.moves]) for (const deck of Object.values(book || {})) for (const c of Object.values(deck || {})) {
+      if (Array.isArray(c) && Number.isInteger(c[2])) { n++; if (c[2] < today) later = true; }
     }
-    for (const seat of Object.values(this.moves || {})) for (const r of Object.values(seat || {})) {
-      if (Array.isArray(r) && Number.isInteger(r[2])) { moves++; if (r[2] < today) later = true; }
-    }
-    for (const days of [this._days, this._rollDays]) for (const k of Object.keys(days || {})) if (k < todayKey && days[k] > 0) later = true;
-    const ids = this.listsArray(), lists = this._listsMap();
-    if (ids.some((id) => (lists[id].t || 0) < midnight)) later = true;
-    const cards = qs.size + moves;
-    return { cards: cards, lists: ids.length, belt: this.beltWorn(), later: later && cards + ids.length > 0 };
+    for (const days of [this._days, this._rollDays]) for (const k in days) if (k < todayKey && days[k] > 0) later = true;
+    return later && n > 0;
   }
-  /** THE DRAWER OPENS: on a later day the badge says what is kept here; on his first day the belt row's number does */
+  /** THE DRAWER OPENS: on his first day the belt row's number says what is kept here (a later day's badge line went, UXLAB #81) */
   _saveLinesOnOpen() {
-    if (!this._saveLineOk()) return;
-    const held = this._saveHeld();
-    if (held.later) this._placeBadgeLine(held); else this._placeBeltLine();
+    if (this._saveLineOk()) this._placeBeltLine();
   }
-  _placeBadgeLine(held) {
-    const wrap = this.accountRef.current, chip = this.acctChipRef.current;
-    if (!wrap || !chip || !wrap.getClientRects().length || !this._saveLineFree("badge")) return;
-    const n = (k, one, many) => k.toLocaleString("en") + " " + (k === 1 ? one : many), parts = [];
-    if (held.cards) parts.push(n(held.cards, "card", "cards"));
-    if (held.lists) parts.push(n(held.lists, "list", "lists"));
-    if (held.belt.level > 0) parts.push("your " + held.belt.id + " belt");
-    if (!parts.length) return;
-    const said = parts.length > 1 ? parts.slice(0, -1).join(", ") + " and " + parts[parts.length - 1] : parts[0];
-    const el = this._saveLineFor("badge", "In this browser only: " + said + ".", false);
-    if (el && el.nextElementSibling !== chip) wrap.insertBefore(el, chip);
-  }
-  /** the line under the belt row on screen, once its number shows, on his first day (a later day is the badge's) */
+  /** the line under the belt row on screen, once its number shows, on his first day only */
   _placeBeltLine() {
     if (!this._beltNumShown || !this._saveLineOk()) return;
     // the stored mark and the day first: a line spent today reads no layout at all (this runs at every repaint of the row)
-    if (!(this._saveLine && this._saveLine.kind === "belt") && (!this._saveLineFree("belt") || this._saveHeld().later)) return;
+    if (!(this._saveLine && this._saveLine.kind === "belt") && (!this._saveLineFree("belt") || this._saveLater())) return;
     const row = [...(this.drillRef?.current?.querySelectorAll("[data-belt-row]") || [])].find((r) => r.getClientRects().length);
     if (!row) return;
     const el = this._saveLineFor("belt", "Your belt lives in this browser only.", false);
@@ -5242,8 +5305,10 @@ class Component extends DCLogic {
    *  flight of zero length handed the tracking spring a huge velocity, vw 147 → 31 million → 2241 over 3 s). `_pull`'s LIFTERS: its own deadline, and any
    *  press or key (`_pullStop`, from the window's two capture listeners), which leaves the camera where it is, at rest. A
    *  wheel or a pinch writes the camera and its target whole, and takes over by itself.
-   *  THE VISIBLE MAP, BESIDE AN OPEN DRAWER (ESC2-R2, the reader's F7): on a computer a press on the bare map leaves the drawer
-   *  open (pane law), and the whole map framed at the canvas's width put its left part under the drawer. The box starts at
+   *  THE VISIBLE MAP, BESIDE AN OPEN DRAWER (ESC2-R2, the reader's F7): on a computer a press on the bare map beside a drawer
+   *  that KEEPS leaves it open (Master the game, `_keepDrawer`: U258 a, U258-R1; elsewhere, since UXLAB #25, U259 a and M2, the
+   *  first press only closes the drawer and the next finds it shut), and the whole map framed at the canvas's width put its
+   *  left part under the drawer. The box starts at
    *  the drawer's edge (`_paneLayout`, the camera's own measure; 0 with it shut and on a phone, where it is the screen), and
    *  `_fitView` records that centre, so `_paneCameraTarget` adds nothing twice. */
   _pullBack() {
@@ -7285,7 +7350,7 @@ class Component extends DCLogic {
   openStudy(key) {
     // open the drill sidebar focused on this deck, regardless of current state
     // (same on-demand residency rule as studyFromSession: a study surface IS its cards)
-    this._studyOpen = key;
+    this._studyOpen = key; this._inSession = false;   // not the session's deck (`_keepDrawer`)
     if (!this._deckResident(key)) this.hydrateDeck(key).then(() => this._restudy(key));
     this.drillEntries = [this._entryForKey(key, this._session && this._session.filter)];
     this._posKey = key; this.activeDrill = 0; this.deckIdx = 0; this.revealed = false;
@@ -10763,7 +10828,11 @@ class Component extends DCLogic {
     // PANE LAW: on desktop a graph click NEVER closes the pane — the tab, the ✕ and Esc do.
     // Mobile keeps exactly one dismissal: the pane covers the screen there, so tapping the
     // exposed 20% graph strip is the only way back out.
-    if (this.deckOpen && this.sbOffset() === 0) { this.setDeckOpen(false); this._session = null; this._sessionNodes = null; this._inSession = false; }
+    // UXLAB #25 (owner, 2026-12-04) reversed the desktop half: a click outside the drawer now closes it at any width (`attachInput`:
+    // the map's tap router and the press-outside pair). This seam stays the phone's, whose tap is consumed.
+    // U258 a (owner, 2026-12-07): never during Master the game: its drawer stays and its session goes on (the tap is consumed).
+    // M1 (7 Dec 2026): nor during a checkpoint or a session's deck (`_keepDrawer`, the one predicate of every closer); LAB ANSWER 9 a: a list run.
+    if (this.deckOpen && this.sbOffset() === 0 && !this._keepDrawer()) { this.setDeckOpen(false); this._session = null; this._sessionNodes = null; this._inSession = false; }
   }
   renderExplorer() {
     // HELD WHILE A LIST ITEM IS IN THE HAND (LISTS-R Slice 3, the lease: `_listDragStart`): it runs once when the drag ends
@@ -13861,7 +13930,7 @@ class Component extends DCLogic {
         // in that file: it is copied to the site as it is, so its bytes are not stripped like this bundle's.
         if (this._systemMedia !== media || !el.isConnected) return;
         media.handle = ngMountSystemPreview(target, preview, {
-          onReady: () => { fallback.hidden = true; },
+          onReady: () => { fallback.hidden = true; if (!this.deckShown) media.handle?.pause?.(); },   // ready in a drawer a map press shut (N3)
           onError: () => { target.hidden = true; fallback.hidden = false; if (this._systemMedia === media) this._systemPlayer = null; },
         });
         if (media.handle) {
@@ -14484,9 +14553,10 @@ class Component extends DCLogic {
   }
   // ---------- dossier: the technique page, living in the left pane ----------
   isMobile() { return (this.W || window.innerWidth) <= 640; }
-  openDossier(idx, skipCam, surface) {
-    this._stopSystemPreview();
-    this._stopConceptFilm();
+  // `keepLit`: pressed on the map (the tap router): its close keeps what lit the map (`applyDeckVisibility`, H1), the System's
+  // preview and the Principle's film with it (the drawer opened again is on them); from the drawer's own rows they stop as before
+  openDossier(idx, skipCam, surface, keepLit) {
+    if (!keepLit) { this._stopSystemPreview(); this._stopConceptFilm(); }
     const n = this.nodes && this.nodes[idx]; if (!n) return;
     if (!skipCam && surface) this._trackExplore(idx, surface);
     if (this._pickEl) this.closeListPicker(); // the chooser's anchor is about to be re-rendered away
@@ -14511,7 +14581,7 @@ class Component extends DCLogic {
     // current node again (owner 2026-10-15, v1.227.0). Keeping the old position's
     // live engagement here let a sidebar/list restage inherit its prior roll.
     this.stageRollAt(idx);
-    if (this.deckShown) this.setDeckOpen(false);
+    if (this.deckShown) this.setDeckOpen(false, keepLit);
     // v1.255.1: no latch of its own. `_dossierAutoPaused` was released only by the dossier's close, which no path reached,
     // so it was written and never read; it went with the dossier. The pause itself is unchanged.
     if (!this.paused) this.setPaused(true);
@@ -14653,10 +14723,12 @@ class Component extends DCLogic {
    *  · THE RINGS OF A SESSION THE DRAWER DOES NOT SHOW (F9). `_sessionNodes` rings and names a drawer session's places (a
    *    "Suggested for you" bucket, Practice, a lesson, a list's drill). Esc shuts the drawer first and keeps `_session`,
    *    which every way back in retires (`_exitStudyTo`, `openMasterAt`), so with the drawer shut its rings are a mark of
-   *    nothing open: they go. With the drawer showing it (a computer: a press on the bare map leaves the drawer open, pane
-   *    law) the session is open and keeps them. NOT the roll's, and kept: `_focusIdxSet`, the light of a page or a list the
-   *    drawer opened. The drawer's close clears it on a computer; on a phone a lit list stays lit on purpose (`keepList`,
-   *    `applyDeckVisibility`: closing the drawer there is how you look at the graph). Nothing in a roll writes it.
+   *    nothing open: they go. With the drawer showing it (a computer, beside a drawer that keeps: Master the game, U258 a,
+   *    `_keepDrawer`; beside any other, since UXLAB #25, U259 a and M2, the first press only closes the drawer and this runs
+   *    at the second, the drawer shut) the session is open and keeps them. NOT the roll's, and kept: `_focusIdxSet`, the light of a page or a list the
+   *    drawer opened. The drawer's close clears it on a computer, but for a close that comes from a press on the map (`keepLit`,
+   *    H1); on a phone a lit list stays lit on purpose (`keepList`, `applyDeckVisibility`: closing the drawer there is how you
+   *    look at the graph). Nothing in a roll writes it.
    * What it does NOT touch: anything stored (the roll was filed by `_closeRoll` exactly as before), the drawer (pane law),
    * the camera (the caller's pull-back), and a place the drawer lights on purpose (`_shown`, a cloze: their own lifters).
    */
@@ -16598,23 +16670,41 @@ class Component extends DCLogic {
     if (this.uiShift !== previous) this._reader?.layoutNow();
     // THE LEGEND'S ONE WRITER, every frame, from what is on screen. v1.254.0 (owner, 2026-11-10): the key (Position, Transition,
     // Submission) is "only revealed at the beginning ... a node or an article has not yet been selected and revealed", so it shows on
-    // the map alone (`_mapAlone`) and nowhere else; the win bar stays. And "the table of contents/index is way more important": where
-    // the bar meets the index's box or comes within its 12px clearance, the bar steps aside until there is room. Hidden, not removed:
+    // the map alone (`_mapAlone`) and nowhere else; the win bar stays. (And "the table of contents/index is way more important": the
+    // bar stepped aside where it met the index's box, until UXLAB #35 moved the legend out of the index's column, below.) Hidden, not removed:
     // `_paintWinThermometer` stays its one writer, `_readerReserve` already skips a hidden bar, and the film's seat row keeps the
     // figure (`currentWinView`). Nothing here moves either box (the key keeps its place above the bar; the index's height is the
     // reader's), so the answer cannot feed back into itself.
     // WINBAR1 (owner, 2026-11-11): and where the bar falls under the reader's column (`barUnder`, measured by the reader's own layout)
     // it is away too, so the column runs to the bottom edge. Only while that column is on screen: the map alone keeps the bar. Away is
     // hidden, never unpainted: `_paintWinThermometer` writes it on every decision, so a resize that brings it back shows today's number.
-    const leg = this.legendRef.current, bar = this.legendMarkRef.current?.closest(".ng-winbar"), alone = this._mapAlone();
-    if (leg) leg.toggleAttribute("data-away", !alone);
-    if (bar) {
-      const toc = this._readerTocEl?.isConnected && this._readerTocEl.getBoundingClientRect(), b = bar.getBoundingClientRect();
-      bar.toggleAttribute("data-away", !!this._studyRoll || !!toc && toc.height > 0 && b.left < toc.right && b.right > toc.left && b.top < toc.bottom + 12
-        || !alone && !!this._reader?.barUnder);   // OFF1: a study has no Win %, so the bar is away for the whole study
-    }
+    // UXLAB #9, #35 (owner, 2026-12-04): the legend stands in the map's bottom-RIGHT corner (xdc-template.html; the bottom-left is
+    // the player's), and its KEY shows for its first 3 seconds on the page, fades, and is then gone for the rest of the visit
+    // (`data-gone`): its first frame's time on the app (`_legendAt`, set once), from the frame clock (`this.now`: the page's real
+    // time in the rAF loop, paused or not, never going back; the pumped clock in test mode), and the test written here on every
+    // frame, so a key drawn again later is gone from its first frame and no animation can replay. Not an `after()` timer:
+    // `startRoll` clears those at the intro's end, before 3s. Gone is `visibility:hidden` after the fade (helmet.html): out of
+    // hit-testing and the accessibility tree (§6.1). PR #513's M3 (orchestrator's ruling, 2026-12-07): the live Win/Lose bar is
+    // information, not legend, and stays for the whole roll under its own rules above (WINBAR1 and OFF1; v1.254.0's step aside
+    // for the index went with the bar's place in the index's column). The share cue stands in the same corner on a computer (its
+    // foot 24px up, 44px tall, so it always meets the legend's 30px foot there), so the legend stands 12px ABOVE a cue that shows,
+    // as a phone's cue stands above it: at the bar's own x, so WINBAR1 reads the bar where it always stands. (The first cut stood it
+    // 12px left of the cue, which carried the bar under the column, and WINBAR1 put it away for the whole shared visit from the first
+    // landing: the checker of PR #513's fixes.) A hidden cue has no height; a phone's stylesheet holds the legend at 27px.
+    // THE MAP SLEEPS (SLEEP1, dev v1.388.0): this writer runs only in a frame, so the key's 3 s are asked through `_within` (THE
+    // INVENTORY, `startLoop`): a map asleep before they end wakes at them (`due`) and the key goes on time, then the map sleeps
+    // again. No boot measured sleeps inside them today (the opening and the first landing keep it awake past them: "/" sleeps at
+    // 6.8 s, an article at 3.7 s), so the deadline is the key's own, not a lucky neighbour's. Pinned by map-sleeps.spec.ts ("the
+    // legend's key goes 3 s after its first frame, on a map asleep when they end"). Everything else here is written in the frame
+    // that changes it: the bar's and the key's away (the DOM they read wakes the map, `dom`), the step above the cue (its display).
+    const leg = this.legendRef.current, bar = this.legendMarkRef.current?.closest(".ng-winbar"), alone = this._mapAlone(), cue = this.shareCueRef.current.getBoundingClientRect();
+    this._legendAt ||= this.now;   // the first frame's time (a 0 is taken again: one frame later)
+    const gone = !this._within(this._legendAt, 3);
+    if (leg) { leg.toggleAttribute("data-gone", gone); leg.toggleAttribute("data-away", !alone); leg.parentElement.style.bottom = (cue.height ? this.H - cue.top + 12 : 30) + "px"; }
+    // OFF1: a study has no Win %, so the bar is away for the whole study
+    if (bar) bar.toggleAttribute("data-away", !!this._studyRoll || !alone && !!this._reader?.barUnder);
     // fade the key out only while option cards actually overlap it; fade back in otherwise
-    if (leg && op) {
+    if (leg && op && !gone) {
       let overlap = false;
       if (op.children.length && this._handShown()) {   // a put-away hand (v1.171.0) covers nothing
         const lr = leg.getBoundingClientRect();
@@ -24025,13 +24115,12 @@ class Component extends DCLogic {
   // actual font. Cached per node + headline size, because the follow-cam calls `rollCamTarget`
   // every frame and `measureText` is not free. Measured on a SCRATCH context: `this.ctx` is
   // mid-frame state during a draw and its `font` is state, so borrowing it would be a heisenbug.
-  _labelWidthPx(n) {
+  _labelWidthPx(n, px = this.nameFontPx(n)) {
     // ONE SOURCE WITH THE DRAW (v1.138.0, two-row names v1.173.2). The pair group and the merged
     // rich label now draw the same short headline plus optional qualifier. Measuring the old
     // inline `displayName` after the draw stopped using it shifted qualified phone labels left by
     // space the visible rows did not occupy.
-    const px = this.nameFontPx();
-    const key = n.idx + "|" + px;
+    const key = n.idx + "|" + px + "|" + this.playerRole;   // the single label's role word is the player's seat (`roleLabel`)
     this._labelWCache = this._labelWCache || new Map();
     const hit = this._labelWCache.get(key);
     if (hit != null) return hit;
@@ -24048,6 +24137,12 @@ class Component extends DCLogic {
           c.font = "600 11.5px " + fam + ", sans-serif";
           w = Math.max(w, c.measureText(sp.from).width || 0);
         }
+        // UXLAB #87: the focus's role line is drawn x1.3 at 800, letter-spaced, and a long seat word ("ATTEMPTING") can now be the
+        // widest row over a short name: measured at the draw's own font and spacing (`focusRoleF`, `NG_ROLE_LS`), then put back
+        c.font = "800 " + NG_ROLE_PX[+(n.pi >= 0)] + "px " + fam + ", sans-serif";
+        c.letterSpacing = NG_ROLE_LS;
+        w = Math.max(w, c.measureText(n.pi >= 0 ? this.seatWord(n.ty, n.z > 0) : String(this.roleLabel()).toUpperCase()).width || 0);
+        c.letterSpacing = "0px";
       }
     } catch (e) { w = 0; }   // no canvas: fall back to the orb-centred framing, never to a crash
     this._labelWCache.set(key, w);
@@ -24845,6 +24940,12 @@ class Component extends DCLogic {
   //   data        `ingest`; runtime: the deferred gameplan bundle landing (the light, the look); font: a web font landing (every
   //               name's face and width, `_onChoiceFonts`); due: a `_due` time reached; hoverpulse: the next of the hover's
   //               pulses (HOVER3, `draw()`): live while one travels, asleep between them, woken for the next by its own `_due`.
+  //   legend      (READER & CHROME, v1.395.0, PR #513) the legend's KEY, gone 3 s after its first frame (`_legendAt`,
+  //               `updateUiShift`): a `due`, asked through `_within`. The branch's other movers ride the wakers above: the
+  //               drawer closed by a press on the map or off the drawer (input; its slide, "pane"), the index's band and fade
+  //               (the reader writes only a change, so `dom` sees nothing at rest; its scroll is input), the Win/Lose bar and the
+  //               legend's step above the share cue (written in the frame, from DOM that wakes it), the 30 and 22.5px names and
+  //               the role line (still at rest; the travelling name is "name"). Pinned by map-sleeps.spec.ts, 11 to 13.
   // THE CLOCK WHILE ASLEEP. `this.now` is the frame's time, stamped by `_tick`; code running between frames (a handler, a timer,
   // a fetch) stamps it too (`flare`, `lastInteract`, `_hover.t`, a beat's `t`). Asleep, the last frame may be minutes old, so a
   // stamp would be born expired (a flare already out, a hover already settled). So while the loop sleeps `now` reads the wall
@@ -25115,7 +25216,12 @@ class Component extends DCLogic {
   // two cannot disagree (§6.5). It selects in free roam and on a reference page (`_roam`), with the drawer open (pane law), on
   // the place the drawer named (`_shownNode`, either half: L3), and on a board held before its first move. Anything else is a
   // roll, where a press leaves it.
-  _pressSelects(i) { const sh = this._shownNode(); return this._roam || this.deckShown || !!sh && (i === sh.idx || i === sh.pi) || this.paused && !this._played; }
+  // WHERE A PRESS ON THE MAP SELECTS (ESC2, and PR #513's M2, merged at v1.395.0): never beside a drawer that keeps (a session's
+  // deck, a checkpoint, a list run: `_keepDrawer`); else free roam and a reference page; the place the drawer showed, either
+  // half (not a hover's look, `by` 2); a board held before its first move (not a roll the drawer paused). Anywhere else a press
+  // leaves the roll, or, the drawer open, only closes the drawer. The tap router and the hover's light both ask it (HOVER2):
+  // so the drawer open over a live roll, or a drawer that keeps, lights nothing, as a press there selects nothing.
+  _pressSelects(i) { const sh = this._shownNode(); return !(this.deckShown && this._keepDrawer()) && (this._roam || !!sh && this._shown.by !== 2 && (i === sh.idx || i === sh.pi) || this.paused && !(this._paneAutoPaused && this.currentPos != null) && !this._played); }
   // THE HOVER'S LIGHT (HOVER2; the owner, 5 Dec 2026: "i was referring to the highlight of the current node, like the bloom
   // around it and edges that light up"). A MOUSE resting on a node lights it as the selected node is lit: its edges (the same
   // pass, the same weights) and its bloom (the same resting glow), and nothing else. NOT the selected node's mark and rim:
@@ -25195,9 +25301,10 @@ class Component extends DCLogic {
       // drawer's way out, and it went on into the tap router at pointerup: over a node it staged a roll
       // there (the live roll discarded), over the background it dismissed the landing card. It closes,
       // and that is all it does; a drag begun with it still pans.
-      const shown = this.deckShown;
+      // (U258 a: during Master the game the drawer stays and the tap is still the drawer's, consumed: a phone's drawer covers the map)
+      const shown = this.deckShown && !this.sbOffset();
       this.closeDeckIfStudying();
-      if (ptrs.size === 0) closing = shown && !this.deckShown;
+      if (ptrs.size === 0) closing = shown;
       // A HAND ON THE GRAPH ENDS THE FILM (v1.106.5). This covers pan, pinch and tap in one place —
       // the overlays that own controls have already returned above, and the replay bar is a
       // root-plane sibling of this wrap, so its own ✕ never reaches here. NOT the tap that closes the
@@ -25211,7 +25318,8 @@ class Component extends DCLogic {
       // menu, or the film, and the whole page with its roll. On the bare map that press now does its one thing; on a
       // node it does what it always did (the film ends and the node is staged), except during a roll, where a press on a
       // node is a press on the map (ESC2) and does its one thing too.
-      if (ptrs.size === 0) spent = this._pressAway === e.timeStamp || (!!this._replay && !closing);
+      // (2: the press ended a film; 1: it shut a menu. Beside the open drawer during a live roll only a film's goes on, M2 in `end`.)
+      if (ptrs.size === 0) spent = this._replay && !closing ? 2 : +(this._pressAway === e.timeStamp);
       // A RIGHT OR MIDDLE CLICK IS NOT A PRESS (ESC2-R2, the reader of PR #508): the router took any button, so the context
       // menu's click left a roll, closed a page or staged a place. It still pans and ends a film or a look (a hand on the map);
       // it is never a tap (`end`). Touch and a pen's tip report the primary button. A press by a pointer the map still holds
@@ -25317,8 +25425,30 @@ class Component extends DCLogic {
         // ladder's first step, the question: a fault older than BGCLOSE), on a node it opened that node. It ends the gesture
         // and presses nothing: the capture is released, the pointer forgotten, a pinch or a pan ended, as above and below.
         if (dragging && moved < 5 && e && e.type !== "pointercancel" && !closing && !aside) {
+          // UXLAB #25 (owner, 2026-12-04: "Sidebar closes on a press outside it", reversing the pane law's "on desktop a graph click
+          // NEVER closes the pane"), U259 a (owner, 2026-12-07): A TAP ON THE MAP BESIDE THE DRAWER (a computer's: a phone's is
+          // consumed above) CLOSES IT. On a place it goes on, after, to what the place does with the drawer beside it (but during a
+          // live roll the close is all it does, M2 below); on the bare map the close is ALL it does, so with an article open the first tap closes only the drawer and a second closes the page. Not
+          // a press that has closed something of its own (`spent`), and not during Master the game (U258 a, dev's predicate: the
+          // session's drawer stays, and the bare map does what it does beside it, the page closing, the session kept: `_bareMap`).
+          // DURING MASTER THE GAME A PRESS ON A PLACE IS A PRESS ON THE MAP (U258-R1, the reader's finding 1; his words: "a click on
+          // the map leaves the sidebar and its card alone; the card folds only from the dimmed sidebar, its head or the slab"). It
+          // went on to the place (`stageRollAt`), which ends the session (`rollFromPosition`, as on dev) and so closed the drawer
+          // too: the card, the session and the drawer went in one click. Now it does what the bare map does beside the session
+          // (`_tapBackground`), as during a roll a press on a node leaves it as the bare map does (ESC2, below): the map is not the
+          // session's surface, and a place is opened once the card is folded. A phone's strip tap was the drawer's already
+          // (consumed at pointerdown). The close is read after the press, as before (`openDossier` shuts the drawer itself).
+          // A press OFF the map outside the drawer is the reader's press-outside pair's (reader.src.js, `installReader`), deferred with
+          // it: before the reader's install nothing lies outside the drawer to press but the map (the page, its card, hand and film
+          // come with it).
+          // M1 (PR #513's independent reader; the orchestrator's ruling, 7 Dec 2026): and not while the drawer keeps (`_keepDrawer`:
+          // Master the game, a checkpoint, a session's deck; a list run, LAB ANSWER 9 a), where a press on a place is a press on the map, as U258-R1 has it.
+          // ONLY WHILE THAT DRAWER SHOWS (the checker of PR #513's fixes): Esc shuts the drawer and keeps its session or deck, and a
+          // place pressed then did nothing at all until the session ended, where dev staged it (content-capstone.spec.ts, "Esc during
+          // the capstone, then Master the game, then a place"; practice-map-press.spec.ts, a session's deck shut by Esc).
+          const pane = () => !spent && this.deckShown && !this._keepDrawer(), bare = pane();
           this._updateHover(e);
-          if (this._hover && this._hover.idx >= 0) {
+          if (this._hover?.idx >= 0 && !(this.deckShown && this._keepDrawer())) {
             // ── TAPPING A NODE IS COMING BACK (v1.129.5) ─────────────────────────────────────
             // Owner: "sometimes when i click techniques like Float Passing … nothing happens, no
             // navigation, no url change, no new dialog … nothing but the node lighting up", and
@@ -25347,17 +25477,43 @@ class Component extends DCLogic {
             //    search or a list row): that is reading a place, and a press there is how the map is browsed (another place,
             //    one press) and the ONLY way to read the other seat of the place you read (D-318 U6a: the pair's other half,
             //    `readingOtherHalf` in e2e/dsl.ts). Neither was among the paths the ruling took; Esc and the bare map close it;
-            //  · the drawer open beside the map (pane law: the drawer holds the game); the place the drawer showed (`_shownNode`,
-            //    pressed as named, L3: that place, either half, and no other: during its camera lease a press on ANOTHER place
-            //    leaves as anywhere in a roll, ESC2-R2, the reader's F3); a press that has already closed something of its own
-            //    (`spent`: a film ended, a menu shut), as on the bare map.
-            if (!this._pressSelects(this._hover.idx)) { if (!spent) this._tapBackground(); }   // (the hover's light asks the same, HOVER2)
+            //  · the place the drawer showed (`_shownNode`, pressed as named, L3: that place, either half, and no other: during its
+            //    camera lease a press on ANOTHER place leaves as anywhere in a roll, ESC2-R2, the reader's F3); a press that has
+            //    already closed something of its own (`spent`: a film ended, a menu shut), as on the bare map.
+            // WITH THE DRAWER OPEN BESIDE THE MAP, THAT PRESS ONLY CLOSES THE DRAWER (PR #513's independent reader, M2; the
+            // orchestrator's ruling, 7 Dec 2026: "the first press on the map, bare OR on a place, only closes the drawer: it starts
+            // no new roll and throws nothing away. The next press does what it does on dev"). Until it, the drawer open was on the
+            // list above ("the drawer holds the game"): the press went on to `stageRollAt`, or `openDossier` on the orb you stand
+            // on, and since UXLAB #25 the drawer closed after it, so a click meant to dismiss the drawer, landing on that ~150 px
+            // orb, ended the live roll and started another: ESC2's failure mode behind the drawer. Now the test is ESC2's whatever
+            // the drawer, and with the drawer open its leave is the close below and nothing else (`!this.deckShown` on
+            // `_tapBackground`), so the next press, the drawer shut, is ESC2's, as on dev. ITS ROLL with the drawer open: the
+            // drawer's own pause (`_paneAutoPaused`, the pause its close gives back) does not hold the board, so a roll the drawer
+            // stopped is still one in play; a board held before the drawer opened (staged, read: `paused`, never `_played`), free
+            // roam and a reference page are routed as before, the drawer closing after (H1 keeps what lit the map), and so is the
+            // place the drawer showed (L3's one press: last-rolls-places.spec.ts), and so is a press already SPENT on a film beside it
+            // (the film ended: no close of the drawer follows, `pane`), which on a place goes on to it as it always did
+            // (BGCLOSE-R1's F6, map-press-closes-page.spec.ts: red without this). Pinned by live-roll-drawer-press.spec.ts.
+            // THE CHECKERS OF PR #513's FIXES: (a) only a FILM's spent press (`spent` 2): a press that shut a menu beside the drawer
+            // filed the live roll and staged a fresh one, the very thing M2 forbids, so it now does its one thing (the menu) and the
+            // roll goes on; (b) the drawer's pause makes a roll only once the roll has a PLACE (`currentPos`): a shared class's link
+            // opens the drawer at ingest, before the intro has chosen one, and its first press on a lit place closed the drawer and
+            // let the intro start a roll at a random place, where dev staged the place pressed (H1's "walking a shared class one
+            // place at a time ... stays"; map-press-keeps-lit.spec.ts); (c) a board staged beside the drawer holds its own clock, so
+            // the close that follows gives back no pause the drawer took (dev: the staged board held, the drawer open beside it);
+            // (d) a HOVER's look (`ngHoverLook`, by 2) is not a place shown: it lights only because the drawer holds the clock, and
+            // a press on the orb a resting mouse had named filed the roll (live-roll-drawer-press.spec.ts).
+            // (dev's test, the same terms: `_pressSelects` is ESC2's rule as one method, which the hover's light asks too, HOVER2;
+            // a film's spent press beside the drawer is the press's own and stays here)
+            if (!(spent > 1 && this.deckShown) && !this._pressSelects(this._hover.idx)) { if (!spent && !this.deckShown) this._tapBackground(); }
             else {
               if (e.type === "pointerup") this._trackExplore(this._hover.idx, "graph");
-              if (this._hover.idx === this.currentPos) this.openDossier(this._hover.idx);
+              if (pane()) this._paneAutoPaused = false;
+              if (this._hover.idx === this.currentPos) this.openDossier(this._hover.idx, 0, 0, 1);
               else this.stageRollAt(this._hover.idx);
             }
-          } else if (!spent) { this._tapBackground(); }
+          } else if (!spent && !bare) { this._tapBackground(); }
+          if (pane()) this.setDeckOpen(false, 1);   // a close from a press on the map keeps what lit it (H1, `applyDeckVisibility`)
         }
         dragging = false; closing = false; spent = false; aside = false; el.style.cursor = "grab";
       }
@@ -26298,6 +26454,11 @@ class Component extends DCLogic {
       const star = (s) => { seatStars.push(s); claims.push({ l: s.x - starPx / 2, r: s.x + starPx / 2, t: s.y - starPx / 2, b: s.y + starPx / 2, g: gid, w: "star", i: s.idx }); };
       // the pointer's label: written from x0 (right of its orb) unless that box is not clear and the mirror ending at x1 is
       const NB = this._nameBlocks(), wid = (f, s) => s ? (ctx.font = f, ctx.measureText(s).width) : 0;
+      // UXLAB #87: the current place's role line (11px in the single label, 12px in the pair's group, before): its font, and its
+      // spacing switched on for exactly the lines that are measured or written at that font (`ctx.letterSpacing` is state)
+      const roleFam = this._displayFam || "'Space Grotesk'", focusRoleF = (i) => "800 " + NG_ROLE_PX[i] + "px " + roleFam + ", sans-serif";
+      const spaced = (on) => { ctx.letterSpacing = on ? NG_ROLE_LS : "0px"; };
+      const widRole = (f, s, on) => { spaced(on); const w = wid(f, s); spaced(false); return w; };
       // `own` (v1.281.1, STAR3, the reader of #422's D1, ruled): only the group whose OWN star opened the list menu does not count
       // the menu (STAR2's `pick`); every other pointer label keeps clear of it, as move names do
       const clear = (l, r, t, b, own) => l >= NB.l + 4 && r <= W - 4 && t >= 4 && b <= H - 4 && !claims.concat(NB.blocks).some((q) => !(q.pick && own) && l < q.r + 3 && r > q.l - 3 && t < q.b + 3 && b > q.t - 3);
@@ -26357,8 +26518,8 @@ class Component extends DCLogic {
           // heading's stands, unmoved, as the label it will be (its role word and size), until the label has a place to go to
           const n = this.nodes[drawFocus]; if (!n) return;
           still = true;
-          rest = [restLine(this.seatWord(n.ty, trav.above), "700", n.pi >= 0 ? 12 : 11, NaN, NaN, this.myColor(n), 1, true),
-            restLine(this.graphName(n), "700", this.nameFontPx(), NaN, NaN, { r: 240, g: 243, b: 248 }, 1)];
+          rest = [restLine(this.seatWord(n.ty, trav.above), "800", NG_ROLE_PX[+(n.pi >= 0)], NaN, NaN, this.myColor(n), 1, true),
+            restLine(this.graphName(n), "700", this.nameFontPx(n), NaN, NaN, { r: 240, g: 243, b: 248 }, 1)];
         } else trav.lastRest = rest;
         const dfam = this._displayFam || "'Space Grotesk'", font = (l, px) => l.weight + " " + px + "px " + dfam + ", sans-serif";
         const nm = rest.find((l) => !l.role && l.weight === "700") || rest[0];
@@ -26376,10 +26537,10 @@ class Component extends DCLogic {
           const px0 = l.px * k0, px = lerp(px0, l.px);
           const y0 = l.role ? base(st.sub, l, px0) : l === nm ? nameY0 : nameY0 + (l.y - nm.y) * k0;
           const c0 = l.role ? st.subCol : l.col, col = { r: lerp(c0.r, l.col.r), g: lerp(c0.g, l.col.g), b: lerp(c0.b, l.col.b) };
-          ctx.font = font(l, px);
+          ctx.font = font(l, px); spaced(l.role);   // the role line in flight is the current place's (UXLAB #87)
           const w = ctx.measureText(l.text).width, x = lerp(l.role ? st.sub.cx : st.name.cx, l.x) - 0.5 * (1 - e) * w, y = lerp(y0, l.y);
           ctx.fillStyle = this.rgba(col, A * arriveA * l.a);
-          ctx.fillText(l.text, x, y);
+          ctx.fillText(l.text, x, y); spaced(false);
           out[l === nm ? "name" : l.role ? "role" : "qual"] = { text: l.text, x, y, px, w, rest: { x: l.x, y: l.y, px: l.px } };
         }
         ctx.shadowBlur = 0;
@@ -26397,11 +26558,25 @@ class Component extends DCLogic {
         const sp = this.splitName(n.t);
         const main = this.graphName(n);
         const qual = n.ty === "positions" ? "" : sp.from || "";
-        const dfam0 = this._displayFam || "'Space Grotesk'", rNamePx0 = big ? this.nameFontPx() : 13;
+        const dfam0 = this._displayFam || "'Space Grotesk'", rNamePx0 = big ? this.nameFontPx(n) : 13;
+        // Shift the existing role/name pair together by half a row when a qualifier appears, so
+        // adding the third line does not move the visual centre of the whole merged label.
+        const lift = qual ? this.NG_LABEL_LEAD / 2 : 0;
+        // UXLAB #87 (owner: "the name's top edge kept where it was, its baseline moves down by the growth, so it never meets the
+        // role"): these offsets were set for the size before x1.25 (a computer's 24px, a phone's 18px), so a grown name drops its
+        // baseline by its ascent's share of the growth (0.72 of a px of size) and the role stays. A phone's grows too since U261 a
+        // (18 to 22.5px where the name fits; PR #513's L1: with no drop its top rose, the ink gap under the role 3px where dev's 18px
+        // name had 5, measured at 390x844), so its growth counts from its own 18. (The pair group's role clears its name by
+        // `nameClr`, which scales with the name.)
+        const drop = big ? 0.72 * Math.max(0, rNamePx0 - (this.isMobile() ? this.NG_NAME_PX_NARROW : 24)) : 0;
+        const roleY = sy - (big ? 7 : 5) - lift;
+        const nameY = sy + (big ? 11 : 9) - lift + drop;
+        const qualY = nameY + this.NG_LABEL_LEAD;
+        const roleF = big ? focusRoleF(0) : "700 10px " + dfam0 + ", sans-serif";
         let ox = sx + halfW(n) + 11;
         if (big) {   // the position's own: placed (POSNAME); its width as it will be drawn, trimmed to the room its side has
-          const lift0 = qual ? this.NG_LABEL_LEAD / 2 : 0, t0 = sy - 7 - lift0 - 11, b0 = sy + 11 - lift0 + (qual ? this.NG_LABEL_LEAD : 0) + 4;
-          const wBlock = (room) => Math.max(wid("700 11px " + dfam0 + ", sans-serif", role.toUpperCase()) + 15 + starPx / 2, Math.min(room, wid("700 " + rNamePx0 + "px " + dfam0 + ", sans-serif", main)), Math.min(room, wid("600 11.5px " + dfam0 + ", sans-serif", qual)));
+          const t0 = roleY - NG_ROLE_PX[0], b0 = (qual ? qualY : nameY) + 4;
+          const wBlock = (room) => Math.max(widRole(roleF, role.toUpperCase(), true) + 15 + starPx / 2, Math.min(room, wid("700 " + rNamePx0 + "px " + dfam0 + ", sans-serif", main)), Math.min(room, wid("600 11.5px " + dfam0 + ", sans-serif", qual)));
           const x1 = sx - halfW(n) - 11, wR = wBlock(Math.max(60, W - ox - 12)), wL = wBlock(Math.max(60, x1 - 12));
           const pu = clearP(ox, ox + wR, t0, b0), pm = !pu && clearP(x1 - wL, x1, t0, b0);
           this._lastPosCand = { idx, usual: { l: ox, r: ox + wR, t: t0, b: b0 }, mirror: { l: x1 - wL, r: x1, t: t0, b: b0 }, pad: 3, claims: claims.length, at: pu ? "usual" : pm ? "mirror" : null };
@@ -26409,22 +26584,17 @@ class Component extends DCLogic {
           if (ox == null) return;
         }
         const maxW = Math.max(60, ox > sx ? W - ox - 12 : sx - halfW(n) - 11 - ox);
-        // Shift the existing role/name pair together by half a row when a qualifier appears, so
-        // adding the third line does not move the visual centre of the whole merged label.
-        const lift = qual ? this.NG_LABEL_LEAD / 2 : 0;
-        const roleY = sy - (big ? 7 : 5) - lift;
-        const nameY = sy + (big ? 11 : 9) - lift;
-        const qualY = nameY + this.NG_LABEL_LEAD;
         ctx.shadowColor = "rgba(0,0,0,0.92)"; ctx.shadowBlur = 8;
         ctx.textBaseline = "alphabetic";
         const dfam = this._displayFam || "'Space Grotesk'";
         // in flight (OPEN1): laid out and claimed here, as always; drawn by `drawTravel`, on its way here
         const tr = big && trav, put = (t, x, y) => { if (!tr) ctx.fillText(t, x, y); };
-        ctx.font = "700 " + (big ? 11 : 10) + "px " + dfam + ", sans-serif";
+        ctx.font = roleF; spaced(big);
         ctx.fillStyle = this.rgba(roleCol, lA);
         put(role.toUpperCase(), ox, roleY); ink(role.toUpperCase(), ox, roleY);
         if (big) star({ idx, roleX: ox, x: ox + ctx.measureText(role.toUpperCase()).width + 15, y: roleY - 4, alpha: lA * starA });
-        const rNamePx = big ? this.nameFontPx() : 13;
+        spaced(false);
+        const rNamePx = big ? this.nameFontPx(n) : 13;
         ctx.font = (big ? "700 " : "600 ") + rNamePx + "px " + dfam + ", sans-serif";
         ctx.fillStyle = this.rgba({ r: 240, g: 243, b: 248 }, lA);
         const drawnMain = this._fitText(ctx, main, maxW);
@@ -26436,11 +26606,11 @@ class Component extends DCLogic {
           ctx.fillStyle = this.rgba({ r: 240, g: 243, b: 248 }, lA * 0.62);
           put(drawnQual, ox, qualY); ink(drawnQual, ox, qualY);
         }
-        if (tr) trav.rest = [restLine(role.toUpperCase(), "700", 11, ox, roleY, roleCol, 1, true), restLine(drawnMain, "700", rNamePx, ox, nameY, { r: 240, g: 243, b: 248 }, 1),
+        if (tr) trav.rest = [restLine(role.toUpperCase(), "800", NG_ROLE_PX[0], ox, roleY, roleCol, 1, true), restLine(drawnMain, "700", rNamePx, ox, nameY, { r: 240, g: 243, b: 248 }, 1),
           drawnQual && restLine(drawnQual, "600", 11.5, ox, qualY, { r: 240, g: 243, b: 248 }, 0.62)].filter(Boolean);
         ctx.shadowBlur = 0;
         // Published draw output: canvas has no DOM, and `ox`/baselines are draw-local geometry.
-        this._lastRichLabel = { idx: idx, kicker: role, name: drawnMain, qual: drawnQual, big: !!big, ox: ox, roleY: roleY, nameY: nameY, qualY: qual ? qualY : null, namePx: rNamePx };
+        this._lastRichLabel = { idx: idx, kicker: role, name: drawnMain, qual: drawnQual, big: !!big, ox: ox, roleY: roleY, nameY: nameY, qualY: qual ? qualY : null, namePx: rNamePx, roleFont: roleF, roleLs: big && NG_ROLE_LS };
       };
       // active move during travel: "ATTACKING / Triangle Choke" etc.
       if (this.pulse && this.activeMove) {
@@ -26540,7 +26710,7 @@ class Component extends DCLogic {
         const lift = qual ? this.NG_LABEL_LEAD / 2 : 0;
         const nameY = sy + 6 - lift;
         const qualY = nameY + this.NG_LABEL_LEAD;
-        const namePx = focused ? this.nameFontPx() : 15;
+        const namePx = focused ? this.nameFontPx(n) : 15;
         // THE ROLE WORD RIDES ITS ORB (v1.135.0) unless that tears apart two adjacent subtitle
         // rows (v1.173.2). Above roles still sit beside their upper member, and an unqualified
         // lower role still follows its lower member. A qualified lower role instead sits exactly
@@ -26559,8 +26729,8 @@ class Component extends DCLogic {
             : Math.max(nameY + nameClr, syAct + 4);
         // THE POINTER'S GROUP TAKES THE OTHER SIDE OF ITS PAIR when its own is off the map, under a control or on the position's
         // name (v1.275.0, `side`); the position's own group never moves ("the name never moves").
-        const fN = "700 " + namePx + "px " + dfam + ", sans-serif", fQ = "600 " + (focused ? "11.5px " : "10.5px ") + dfam + ", sans-serif", fS = "700 " + (focused ? 12 : 11) + "px " + dfam + ", sans-serif";
-        const gw = Math.max(wid(fN, nm), wid(fQ, qual), wid(fS, sub) + 15 + starPx / 2), gt = Math.min(nameY, subY) - namePx, gb = Math.max(qualY, subY) + 4;
+        const fN = "700 " + namePx + "px " + dfam + ", sans-serif", fQ = "600 " + (focused ? "11.5px " : "10.5px ") + dfam + ", sans-serif", fS = focused ? focusRoleF(1) : "700 11px " + dfam + ", sans-serif";
+        const gw = Math.max(wid(fN, nm), wid(fQ, qual), widRole(fS, sub, focused) + 15 + starPx / 2), gt = Math.min(nameY, subY) - namePx, gb = Math.max(qualY, subY) + 4;
         // the position's own group is placed (POSNAME): its usual side, the mirror, or not this frame (`true`: named, nothing
         // else stands in for it); the pointer's group mirrors once as before (`side`)
         const ox = focused ? place(sx + hw2 + 11, Math.min(gw, Math.max(60, W - sx - hw2 - 23)), gt, gb, sx - hw2 - 11) : side(sx + hw2 + 11, gw, gt, gb, sx - hw2 - 11, this._pickAnchor?.getAttribute("data-seat-star") === String(act.idx));
@@ -26589,12 +26759,13 @@ class Component extends DCLogic {
         // and there is no DOM to read it back from, so a spec asserting the type hierarchy would
         // otherwise have to re-type the number and agree with a broken build by construction
         // (CLAUDE.md 6.3). Read by e2e/journeys/announcer-coherence.spec.ts.
-        this._lastPairLabel = { idx: n.idx, ox: ox, sy: sy, main: drawnMain, qual: drawnQual, sub: sub, above: above, focused: focused, midY: sy, nameY: nameY, qualY: qual ? qualY : null, subY: subY, namePx: namePx, travel: tr ? trav.p : null };
-        ctx.font = fS;
+        this._lastPairLabel = { idx: n.idx, ox: ox, sy: sy, main: drawnMain, qual: drawnQual, sub: sub, above: above, focused: focused, midY: sy, nameY: nameY, qualY: qual ? qualY : null, subY: subY, namePx: namePx, subFont: fS, subLs: focused && NG_ROLE_LS, travel: tr ? trav.p : null };
+        ctx.font = fS; spaced(focused);
         ctx.fillStyle = this.rgba(subCol, aF);
         put(sub, ox, subY); ink(sub, ox, subY);
         star({ idx: act.idx, roleX: ox, x: ox + ctx.measureText(sub).width + 15, y: subY - 4, alpha: focused ? aF * starA : aF });
-        if (tr) trav.rest = [restLine(sub, "700", 12, ox, subY, subCol, 1, true), restLine(drawnMain, "700", namePx, ox, nameY, { r: 240, g: 243, b: 248 }, 1),
+        spaced(false);
+        if (tr) trav.rest = [restLine(sub, "800", NG_ROLE_PX[1], ox, subY, subCol, 1, true), restLine(drawnMain, "700", namePx, ox, nameY, { r: 240, g: 243, b: 248 }, 1),
           drawnQual && restLine(drawnQual, "600", 11.5, ox, qualY, { r: 240, g: 243, b: 248 }, 0.62)].filter(Boolean);
         ctx.shadowBlur = 0;
         return true;

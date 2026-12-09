@@ -85,6 +85,10 @@ export function ngMountSystemPreview(target, preview, { onReady = () => {}, onEr
   const timer = setTimeout(fail, 20000);
   const handle = {
     frame, url,
+    pause() {
+      if (destroyed) return;
+      try { preview.provider === "bunny" ? player?.pause() : player?.pauseVideo(); } catch { /* not ready yet: paused on its ready */ }
+    },
     destroy() {
       if (destroyed) return;
       destroyed = true; clearTimeout(timer);

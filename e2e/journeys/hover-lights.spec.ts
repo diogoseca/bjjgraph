@@ -22,10 +22,11 @@ import { journey } from "../dsl"
  *   H3  the drawer's look on the bare map too (`NG_HOVER.drawerOnly` false)                  → "a resting mouse never…"
  *   H4  the light stays on the node the camera carried away (no 28 px test in `_hoverLit`)   → "the bare map…" (the camera step)
  *   H5  the pointer on the empty map keeps the last hover (`_updateHover`)                   → "the bare map…" (the leave step)
- *   H6  the light outlives the drawer over a roll (`_hoverLit` without `_pressSelects`)      → "the drawer shut again…"
+ *   H6  the light outlives its rule (`_hoverLit` without `_pressSelects`)                     → "the drawer open…" (dev v1.395.0)
  *   H7  the hovered node wears the selected node's mark                                      → "an article open…"
  *   H8  a pointer that is not a mouse lights (`_hoverLit` without `m`)                       → "a phone…"
- *   H9  the drawer open, during a roll, lights nothing (`_pressSelects` without `deckShown`) → "the drawer open…"
+ *   H9  the drawer open, during a roll, lights (`_pressSelects` with `deckShown`, as before PR #513's M2) → "the drawer open…"
+ *   K1  a drawer that keeps lights the map beside it (`_pressSelects` without `_keepDrawer`) → "the bare map beside a session's deck…"
  *   H10 the name goes 0.5 s after the pointer stops, the light staying                       → "the bare map…" (the name step)
  *   H11 a rest that came over a roll lights once the roll is left (`_hoverLit` without `s`)  → "Esc out of a roll…" (and
  *       esc-leaves-roll.spec.ts: every press and Esc that leaves with the mouse on a node, "+0.1 s: no light drawn")
@@ -62,7 +63,7 @@ import { journey } from "../dsl"
  * THE PULSE AND THE MAP'S SLEEP (SLEEP1, dev v1.388.0): these journeys run in TEST MODE, where no loop runs and nothing
  * sleeps, so they are blind to it. That the pulse keeps the map awake while it travels, lets it sleep between two, wakes it for
  * the next by name (`hoverpulse`) and never again once the mouse leaves is pinned in PRODUCTION mode by map-sleeps.spec.ts
- * (claim 11, "hoverpulse: ...", mutants W1 to W6).
+ * (claim 15, "hoverpulse: ...", mutants W1 to W6).
  */
 
 type W = any
@@ -423,7 +424,12 @@ test.describe("1440x900", () => {
     expect(Math.max(Math.abs(c1[0] - c0[0]) * sc, Math.abs(c1[1] - c0[1]) * sc), "the camera stays on the page's position (px)").toBeLessThan(0.5)
   })
 
-  test("the drawer open, during a roll: a resting mouse lights the node at once, and the drawer's look follows as before", async ({ page }) => {
+  // THE DRAWER OPEN OVER A LIVE ROLL (merged with dev v1.395.0, PR #513's M2, the orchestrator's ruling of 7 Dec 2026: "the
+  // first press on the map, bare OR on a place, only closes the drawer"). A press there selects nothing, so nothing lights
+  // (`_pressSelects`, the one rule both ask). Until that merge this test read "lights the node at once", and a second one, "the
+  // drawer shut again over a roll: the light goes with the drawer", read the light leaving; it went at the merge, its subject
+  // gone (nothing lit beside the drawer over a roll), and H6, the light outliving its rule, is red here instead.
+  test("the drawer open, during a roll: a resting mouse lights nothing (a press there only closes the drawer), and the drawer's look follows as before", async ({ page }) => {
     const j = journey(page)
     await rolling(j)
     await page.evaluate(() => (window as W).__neural.setDeckOpen(true))
@@ -432,26 +438,35 @@ test.describe("1440x900", () => {
     expect(await page.evaluate(() => { const a = (window as W).__neural; return [!a._roam, !!a._played] }), "premise: the roll was in play").toEqual([true, true])
     const t = await target(page)
     await restOn(page, j, t!)
+    expect(await page.evaluate((i) => { const a = (window as W).__neural; return [a._hover ? a._hover.idx : null, a._pressSelects(i)] }, t!.idx),
+      "premise: the mouse's rest on it; a press there would only close the drawer").toEqual([t!.idx, false])
     const L = await lightOf(page, t!.idx)
-    expect([L.hv, L.ring! >= 20], `lit at once, before the look settles (${L.ring})`).toEqual([t!.idx, true])
+    expect([L.hv, L.ring, L.litEdges], "nothing lit").toEqual([-1, 0, 0])
     await j.advance(900)
     expect(await page.evaluate(() => { const s = (window as W).__neural._shown; return s && s.by }), "the drawer's look, as before (PUX1)").toBe(2)
+    expect((await lightOf(page, t!.idx)).hv, "its look is not a place shown: still nothing lit").toBe(-1)
   })
 
-  test("the drawer shut again over a roll, the mouse still on the node it lit: the light goes with the drawer", async ({ page }) => {
+  // A DRAWER THAT KEEPS (a session's deck, a checkpoint, a list run: `_keepDrawer`, dev v1.395.0's M1): a press on the map
+  // beside it selects nothing, so nothing lights, on the bare map too (K1: `_pressSelects` without the keep term)
+  test("the bare map beside a session's deck (a drawer that keeps): a resting mouse lights nothing, as a press there selects nothing", async ({ page }) => {
     const j = journey(page)
-    await rolling(j)
-    await page.evaluate(() => (window as W).__neural.setDeckOpen(true))
-    await expect.poll(async () => { await j.advance(200); return page.evaluate(() => !!(window as W).__neural.deckShown) }, { timeout: 30_000, message: "premise: the drawer open" }).toBe(true)
+    await bare(page, j)
+    await j.clickByMouse(".ng-logo", "the drawer icon")
+    await page.evaluate(() => {
+      const a = (window as W).__neural, dk = Object.keys(a._lessonIndex || {})[0], e = a._lessonIndex[dk]
+      a.openLessonStudy({ deckKey: dk, nodeId: e.nodeId }, { name: e.unit, lessons: [{ deckKey: dk, nodeId: e.nodeId }] }, { id: e.belt })
+    })
+    await j.advance(600); await j.decksSettled()
+    await page.waitForFunction(() => (((window as W).__neural || {}).deck || []).length > 0, null, { timeout: 20_000 })
+    await camAtRest(page, j)
+    expect(await page.evaluate(() => { const a = (window as W).__neural; return [!!a._roam, !!a.deckShown, !!a._keepDrawer()] }), "premise: the bare map, a session's deck beside it").toEqual([true, true, true])
     const t = await target(page)
     await restOn(page, j, t!)
-    expect((await lightOf(page, t!.idx)).hv, "premise: lit, the drawer open").toBe(t!.idx)
-    await page.evaluate(() => (window as W).__neural.setDeckOpen(false))
-    await expect.poll(async () => { await j.advance(16); return page.evaluate(() => !(window as W).__neural.deckShown) }, { timeout: 10_000, message: "premise: the drawer shut" }).toBe(true)
-    expect(await page.evaluate((i) => { const a = (window as W).__neural; return [!!a._roam, a._pressSelects(i), a._hover ? a._hover.idx : null] }, t!.idx), "premise: the roll back, where a press on it leaves the roll; the mouse's rest still on it").toEqual([false, false, t!.idx])
-    expect((await orbAt(page, t!.idx, t!)).d, "premise: its orb still under the still mouse (px)").toBeLessThan(28)
+    expect(await page.evaluate((i) => { const a = (window as W).__neural; return [a._hover ? a._hover.idx : null, a._pressSelects(i)] }, t!.idx),
+      "premise: the mouse's rest on it; a press there selects nothing").toEqual([t!.idx, false])
     const L = await lightOf(page, t!.idx)
-    expect([L.hv, L.ring, L.litEdges], "the drawer shut, the roll back: nothing lit").toEqual([-1, 0, 0])
+    expect([L.hv, L.ring, L.litEdges], "nothing lit").toEqual([-1, 0, 0])
   })
 
   test("Esc out of a roll with the mouse resting on a node: the bare map comes unlit (ESC2), and the mouse's next rest lights", async ({ page }) => {
