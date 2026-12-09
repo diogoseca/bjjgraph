@@ -12,6 +12,9 @@
 4. THE LAYERS. The real source emit passes; a wildcard that shadows a later exact rule, a built page
    under a fallback wildcard and a fallback rule outside the Function's routes each fail.
 5. THE PROBE, against a local server that implements both layers, and two that each drop one.
+6. ONE ORDER (v1.393.3, REDIR1). regenerate_redirects.py emits the same bytes whatever order the disk lists the
+   content tree in: a fixture and the real tree, each fed two directory orders, and the unsorted walk seeded as the
+   mutant that tells them apart.
 """
 
 from __future__ import annotations
@@ -534,6 +537,107 @@ class DeployWiring(unittest.TestCase):
                     self.assertNotEqual(mutant, text, "dead mutant anchor")
                     self.assertTrue(wiring_failures(workflow, mutant), f"{workflow}: a probe step that {name} passed")
         print("[redirect-limits] RED deploy probe step that runs nothing or requests no URL, in both workflows")
+
+
+class WalkOrder(unittest.TestCase):
+    """REDIR1: the emit is the same bytes whatever order the filesystem lists the content tree in.
+
+    `rglob` returns a directory's entries in the filesystem's own order (a hash order on ext4), so before v1.393.3 a
+    local build and CI's wrote the same 1,807 lines in two orders (INDEXNOW1 REDIRECTS). Each case feeds the emitter
+    two directory orders by wrapping Path.rglob, counts that the second order really differs, and asserts identical
+    _redirects and fallback bytes. The unsorted walk is the seeded mutant: under the same two orders it must differ,
+    or the feed proves nothing.
+    """
+
+    ORDERS = {"ascending": lambda paths: sorted(paths, key=lambda p: p.as_posix()),
+              "descending": lambda paths: sorted(paths, key=lambda p: p.as_posix(), reverse=True)}
+
+    def emit(self, rr, order, content=None, authored=None):
+        from unittest import mock
+        real_rglob = Path.rglob
+        fed = []
+
+        def rglob(path, pattern):
+            items = self.ORDERS[order](list(real_rglob(path, pattern)))
+            fed.append([p.as_posix() for p in items])
+            return iter(items)
+
+        saved = rr.CONTENT_DIR, rr.AUTHORED_REDIRECTS, rr.PUBLIC_DIR, rr.OUTPUT
+        with tempfile.TemporaryDirectory(prefix="redirect-walk-") as tmp, mock.patch.object(Path, "rglob", rglob):
+            rr.CONTENT_DIR = content or rr.CONTENT_DIR
+            rr.AUTHORED_REDIRECTS = authored or rr.AUTHORED_REDIRECTS
+            rr.PUBLIC_DIR = Path(tmp)
+            rr.OUTPUT = rr.PUBLIC_DIR / "_redirects"
+            try:
+                with redirect_stdout(io.StringIO()):
+                    rr.main()
+                return rr.OUTPUT.read_text(), (rr.PUBLIC_DIR / rr.FALLBACK_REL).read_text(), fed
+            finally:
+                rr.CONTENT_DIR, rr.AUTHORED_REDIRECTS, rr.PUBLIC_DIR, rr.OUTPUT = saved
+
+    def fixture(self, root: Path) -> tuple[Path, Path]:
+        content = root / "content"
+        files = {
+            "Positions/Mount.md": "", "Positions/Mount/Top.md": "", "Positions/Side Control.md": "",
+            "Positions/Closed Guard.md": "", "Positions/Closed Guard.json": {"aliases": ["Full Guard", "Guarda Fechada"]},
+            "Transitions/Arm Drag.md": "", "Transitions/Arm Drag.json": {"aliases": ["Arm Drag Takedown"]},
+            "Submissions/Kimura.md": "", "Submissions/Kimura.json": {"aliases": ["Double Wristlock"]},
+            "Submissions/Kimura/From Guard.md": "", "Submissions/Kimura/From Guard.json": {"aliases": ["Guard Kimura"]},
+            # One source two files claim, with two targets: the first file in path order wins, on every disk.
+            "Submissions/Americana.md": "", "Submissions/Americana.json": {"aliases": ["Keylock"]},
+            "Submissions/Paintbrush.md": "", "Submissions/Paintbrush.json": {"aliases": ["Keylock"]},
+        }
+        for rel, body in files.items():
+            path = content / rel
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(json.dumps(body) if isinstance(body, dict) else "---\ntitle: x\n---\n")
+        authored = root / "authored_redirects"
+        authored.write_text("/old-mount /Positions/Mount 301\n/Training/* / 301\n")
+        return content, authored
+
+    def test_a_fixture_tree_emits_one_order_whatever_the_disk_lists(self):
+        import regenerate_redirects as rr
+        with tempfile.TemporaryDirectory(prefix="redirect-walk-fixture-") as tmp:
+            content, authored = self.fixture(Path(tmp))
+            up = self.emit(rr, "ascending", content, authored)
+            down = self.emit(rr, "descending", content, authored)
+            self.assertNotEqual(up[2], down[2], "the two feeds were the same order: nothing was tested")
+            self.assertEqual(up[0], down[0], "_redirects depends on the order the disk lists the content tree")
+            self.assertEqual(up[1], down[1], "the fallback table depends on the order the disk lists the tree")
+            lines = up[0].splitlines()
+            self.assertEqual(sum(1 for line in lines if line.startswith("/submissions/keylock ")), 1)
+            self.assertIn("/submissions/keylock /Submissions/Americana 301", lines,
+                          "a source two files claim goes to the first file in path order")
+            aliases = sum(1 for line in lines if line.split()[0] in {
+                "/positions/full-guard", "/positions/guarda-fechada", "/transitions/arm-drag-takedown",
+                "/submissions/double-wristlock", "/submissions/kimura/guard-kimura", "/submissions/keylock"})
+            cases = sum(1 for line in lines if line.split()[0] == line.split()[1].lower())
+            self.assertEqual(aliases, 6, lines)
+            self.assertGreaterEqual(cases, 8, lines)
+            # The seeded mutant: the unsorted walk, under the same two feeds, emits two files.
+            original = rr.walk
+            try:
+                rr.walk = lambda cat_dir, pattern: list(cat_dir.rglob(pattern))
+                mutant_up = self.emit(rr, "ascending", content, authored)[0]
+                mutant_down = self.emit(rr, "descending", content, authored)[0]
+            finally:
+                rr.walk = original
+            self.assertNotEqual(mutant_up, mutant_down, "the unsorted walk must differ under the two feeds")
+            self.assertIn("/submissions/keylock /Submissions/Paintbrush 301", mutant_down.splitlines(),
+                          "unsorted, the disk's order picked the other winner")
+        print(f"[redirect-limits] RED unsorted walk: two directory orders emit two _redirects and two winners for one "
+              f"source; sorted, one file ({len(lines)} lines, {aliases} alias and {cases} case rules)")
+
+    def test_the_real_tree_emits_one_order_whatever_the_disk_lists(self):
+        import regenerate_redirects as rr
+        up, down = self.emit(rr, "ascending"), self.emit(rr, "descending")
+        walked = sum(len(paths) for paths in up[2])
+        self.assertGreater(walked, 3000, "the real content tree was not walked")
+        self.assertNotEqual(up[2], down[2], "the two feeds were the same order: nothing was tested")
+        self.assertEqual(up[0], down[0], "the real _redirects depends on the order the disk lists content/")
+        self.assertEqual(up[1], down[1], "the real fallback table depends on the order the disk lists content/")
+        print(f"[redirect-limits] control: the real tree, {walked} paths fed in two orders, emits one _redirects "
+              f"({len(up[0].splitlines())} lines)")
 
 
 if __name__ == "__main__":
