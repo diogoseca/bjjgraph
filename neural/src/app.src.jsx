@@ -7711,7 +7711,7 @@ class Component extends DCLogic {
       this._paintGameplanProgress(s);
     }
     // a plan mounted while its value is pending: the open card as it was, for `_practiceTouched` (round 2's M1)
-    if (s.plan.value && s.plan.value.status === "pending") { s.valueFace ??= this._practiceFace(s); this._practiceActedHook(); }
+    if (s.plan.value && s.plan.value.status === "pending") s.valueFace ??= this._practiceFace(s);
     // a plan that becomes worth here asks whether its guard is whole: mounted, or today's order turning worth (a slow first
     // visit, where the curriculum lands after the tap: R409-R1, the reader's finding 2)
     if (!old || old.order !== "worth") this._practiceGuard(s);
@@ -7779,27 +7779,12 @@ class Component extends DCLogic {
   _practiceFace(s) { const k = s.keys[s.idx], d = this._deckState && this._deckState[k]; return k + "|" + (d ? d.idx : 0) + "|" + !!(d && d.revealed); }
   // TOUCHED: a card answered (cards or moves), shown, or skipped, a cloze shown or tapped, or another place opened by the player,
   // read against the open card as it was when the pending plan was mounted (`valueFace`: a deck's inline state outlives a session).
-  // And ANY PRESS OF THE PLAYER'S OWN on the page (`acted`: a pointer, a tap, a key that activates a control; the button, a row,
-  // ≡, Belt lessons, a fold), a door (`s.auto` 2), or a card open that card first (PUX1, `s.auto` 1) did not open. Only what the
-  // page did by itself is taken away (practice-card-first.spec.ts R1-1 met both: a card the player opened with the button
-  // swapped, and, with only the opens counted, its touch run still timed out with a card of the traffic order open)
+  // The ruling's list, no wider: ≡ or a row of the list is not a touch (a session the player only looked through takes the plan)
   _practiceTouched(s) {
     const f = this._practiceFace(s);
     if (s.moved || f !== s.valueFace || f.endsWith("|true") || this.practiceToday().done !== s.started) return true;
-    if (s.acted || s.auto === 2 || (!s.list && s.auto !== 1)) return true;
     for (const c of s.cz ? s.cz.values() : []) if (c.shown || c.done || c.had.size) return true;
     return false;
-  }
-  // `acted`: one listener for the app, installed the first time a pending plan is mounted (capture, so a control that stops its
-  // event still counts). The press that opens Practice lands before the panel is the Practice page, so it is not one
-  _practiceActedHook() {
-    if (this._actedHook || typeof document === "undefined" || typeof document.addEventListener !== "function") return;
-    this._actedHook = true;
-    const mark = (e) => {
-      const s = this._session, p = this.drillRef.current;
-      if (s && s.practice && p && p.hasAttribute("data-practice-page") && e.target && p.contains(e.target)) s.acted = true;
-    };
-    this._on(document, "pointerdown", mark, true); this._on(document, "click", mark, true);   // with the app's life (LEAK1)
   }
   // DAY ONE IS FROM STANDING FOR A FAST TAPPER TOO (round 2, the reader's M1; the orchestrator's ruling, 9 Dec 2026). A session
   // opened while the value was still pricing (a brand-new player's first 0.4 s, 1.4 to 1.6 s on a 4x-slowed phone) took the
@@ -8257,6 +8242,11 @@ class Component extends DCLogic {
   }
   // the shelf the Path's corridor left here (v1.287.0), folded under its row; every corridor door opens it (`openCorridor`)
   _masterBelts(s, open) {
+    // the shelf unfolded (its row pressed, or a corridor door) SPENDS card first (`s.auto` 2, as a door naming its place does in
+    // `openMasterAt`): the player came for the list, and a fold later does not hand the page back to it. Until PLAN2 round 2
+    // that rested on `s.beltsOpen` alone, so a fold, then any later paint, opened a card by itself; More's price, now landing
+    // after the frame, is such a paint (practice-card-first.spec.ts R1-1, at 390x631: its price lands after the fold)
+    if (open) s.auto = 2;
     s.beltsOpen = open; s.corridor.hidden = !open; s.belts.setAttribute("aria-expanded", String(open));
   }
   // the list (`s.list`: ≡, or no card to open) the belt and the button; with a card open the belt (PUX1), the slim line, the open

@@ -1083,19 +1083,21 @@ export class Journey {
    * THE OPEN PLAN SETTLED (PLAN2 round 2, PR #523's reader, M1). A session opened while the value was still pricing (lazy, after
    * the frame: a brand-new player's first 0.4 s, or any open right after a new answer or a known move) is the traffic order,
    * said, and when the value lands a session the player has not touched (no card answered, shown or skipped) takes the priced
-   * plan, and the page opens again on its first place (app.src.jsx `_practiceValueLanded`): the list's rows and the open card
-   * or moves change under a journey that acts in that window. `startMaster` and `masterList` ask this first, and a journey that
-   * acts on the page some other way right after opening asks it itself. Settled: the plan needs no value, or its value is in;
-   * or the warm-up is over and the session keeps its plan (touched, or not on screen); then the landing's own task has run.
+   * plan, the card card first had opened drawn again at its first place (app.src.jsx `_practiceValueLanded`): the list's rows
+   * and the open card or moves change under a journey that acts in that window. More new cards' price lands the same way, once
+   * its button is first in view (`_practiceMoreLanded`), and redraws the rows. `startMaster` and `masterList` ask this first,
+   * and a journey that acts on the page some other way right after opening asks it itself. Settled: no warm-up in flight (the
+   * value's or More's), and the plan needs no value, or its value is in, or the session keeps its plan (touched, or not on
+   * screen); then the landing's own task has run.
    * Never a claim: e2e/journeys/plan-start-standing.spec.ts pins the swap itself.
    */
   async planSettled() {
     await expect.poll(() => this.page.evaluate(() => {
       const a = (window as W).__neural, s = a && a._session, v = s && s.plan && s.plan.value, rt = a && a._gameplanRuntime
-      if (!v || v.status !== "pending") return true
-      const warm = rt && rt.ngPracticeCounts ? !rt.ngPracticeCounts().pending : false
-      return warm && (a._practiceTouched(s) || !a._sessionInline())
-    }), { timeout: 90_000, message: "the open plan is settled (its value in, none needed, or kept by a touched session)" }).toBe(true)
+      const idle = !rt || !rt.ngPracticeCounts || !rt.ngPracticeCounts().pending   // no runtime yet: nothing can be warming
+      if (!v || v.status !== "pending") return idle && !(s && s.morePending)
+      return idle && !!rt && (a._practiceTouched(s) || !a._sessionInline())
+    }), { timeout: 90_000, message: "the open plan is settled (no warm-up in flight; its value in, none needed, or kept by a touched session)" }).toBe(true)
     await this.page.evaluate(() => new Promise((r) => setTimeout(() => requestAnimationFrame(() => setTimeout(r, 0)), 0)))
     return this
   }
@@ -1108,7 +1110,7 @@ export class Journey {
    * at its measured centre). Retried whole, since the card can open by itself between a look and a press. Returns with a card open.
    */
   async startMaster(touch = false) {
-    await this.planSettled()   // PLAN2 round 2: the open plan settled first (a card the page opened can still be swapped)
+    await this.planSettled()   // PLAN2 round 2: the open plan settled first (a card the page opened can still be redrawn)
     const sel = "[data-master-start]", dock = "[data-master-dock]"
     await expect(async () => {
       if (await this.page.locator(dock).isVisible()) return
@@ -1127,7 +1129,7 @@ export class Journey {
   /** MASTER THE GAME'S LIST (PUX1): the page opens on a card, and its list (the places' rows, Belt lessons, More new cards,
    *  Session details) waits behind ≡ in the navigation. Pressed by mouse when a card shows; a list already shown is taken. */
   async masterList() {
-    await this.planSettled()   // PLAN2 round 2: the open plan settled first (its rows can still be swapped)
+    await this.planSettled()   // PLAN2 round 2: the open plan settled first (its rows can still be redrawn)
     await expect(async () => {
       if (await this.page.locator("[data-master-dock]").isVisible()) await this.clickByMouse("[data-master-list]", "≡: Master the game's list")
       await expect(this.page.locator("[data-master-belts]"), "the list shows (Belt lessons on screen)").toBeVisible({ timeout: 2_000 })

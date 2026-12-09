@@ -254,8 +254,7 @@ for (const [w, h, touch] of [
       const r = await page.evaluate(() => { const a = (window as W).__neural, p = a._session.plan; return { first: p.visits[0] && p.visits[0].seat, start: p.value.start }; });
       expect(r, "its first place is standing, from standing").toEqual({ first: expect.stringMatching(/^Standing Position\|(Top|Bottom)$/), start: "standing-position" });
       await expect(page.locator("[data-master-start]"), "the page's button names it").toContainText("Standing Position");
-      // and the page opens again as a fresh open would (card first, PUX1): at standing, its moves first (L2), never the traffic
-      // order's place it had opened by itself, nor a card drawn straight past the moves
+      // and the card card first had opened (PUX1, the traffic order's place) is drawn again at standing, its moves first (L2)
       await expect.poll(() => page.evaluate(() => { const s = (window as W).__neural._session; return s.list ? "the list" : s.czOpen != null ? "moves at " + s.czOpen : "a card at " + s.keys[s.idx]; }),
         { timeout: 30_000, message: "the page opens on standing's moves" }).toMatch(/^moves at Standing Position\|/);
     });
