@@ -1,4 +1,4 @@
-/* THE BELT DRAWN AND THE DRAWER'S FOOT, DEFERRED (v1.392.0; the BELT BYTES ruling, 9 Dec: "the belt must give bytes back before
+/* THE BELT DRAWN AND THE DRAWER'S FOOT, DEFERRED (v1.401.0; the BELT BYTES ruling, 9 Dec: "the belt must give bytes back before
    it can merge. Do D1 and D2"). These rules left helmet.html's eager <style>: the build (neural/build/build.mjs) strips this
    file's comments, minifies it and writes it INTO app/belt-art.js (`NG_BELT_CSS`, an esbuild `define`), and the app writes it
    once as `<style id="ng-belt-css" spa-preserve>` the moment that module lands (`_ensureBeltArt`), before it draws anything.

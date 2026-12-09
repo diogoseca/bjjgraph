@@ -90,7 +90,7 @@
   padding: 10px 16px 24px !important;
   min-height: 0;
 }
-/* The drawer's foot stays while Master the game is open (v1.392.0, the owner's lab "medal" #44 / #46): its goal slab reads the
+/* The drawer's foot stays while Master the game is open (v1.401.0, the owner's lab "medal" #44 / #46): its goal slab reads the
    day's goal and the days to the next step there, in the drill foot's colour (helmet.html, `.ng-goal[data-practicing]`). From
    v1.248.0 to v1.358 the whole foot was hidden here; the guest's save line still is, so a phone's card keeps that room. */
 [data-practice-page] .ng-acctwrap [data-save-line] {

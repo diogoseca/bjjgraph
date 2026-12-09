@@ -31,7 +31,7 @@ import { resolve } from "node:path"
  *    figure, and with room again it comes back; over a share cue it stands 12px above it, and stays through the first landing;
  *  - the legend never meets the index; every index row stays reachable (1440x560 by wheel, 1366x560 by a finger's drag) and
  *    answers its press.
- *  - the search icon is a 44px target under the drawer button, in its column (v1.392.0, the owner's lab "medal" #30: at the
+ *  - the search icon is a 44px target under the drawer button, in its column (v1.401.0, the owner's lab "medal" #30: at the
  *    drawer's search box row, top 62; until then 6px right of the drawer button, at its top, owner note 3 above), covering
  *    neither the index nor the stage;
  *    every sampled point of it at 390x631 hits it; a press opens the drawer with its search box focused; it is hidden while the
@@ -310,7 +310,7 @@ for (const [width, height, touch] of [[390, 631, true], [1440, 900, false]] as [
       const g = await icon(page)
       expect(g.label, "it is named Search").toBe("Search")
       expect([g.box[2], g.box[3]], "a 44px target").toEqual([44, 44])
-      // v1.392.0 (#30): under the drawer button, in its column, at the row of the drawer's own search box (read once it
+      // v1.401.0 (#30): under the drawer button, in its column, at the row of the drawer's own search box (read once it
       // opens, below); until then `[6, 0]`, "6px right of the drawer button, at its top"
       expect(g.box[0], "in the drawer button's column").toBe(g.logo[0])
       expect(g.box[1], "under the drawer button").toBeGreaterThanOrEqual(g.logo[1] + g.logo[3])
@@ -319,7 +319,7 @@ for (const [width, height, touch] of [[390, 631, true], [1440, 900, false]] as [
         if (top != null) expect(top, `${what} starts below the icon ${JSON.stringify(g)}`).toBeGreaterThanOrEqual(g.bottom)
       // the stage: the node band spans the width, so in the drawer button's column the icon now sits over its left edge (#30);
       // it starts below the drawer button's row, as it is measured from, and the landed place is framed clear of the icon
-      // (until v1.392.0 the icon sat in that row and "the node band starts below the icon" held)
+      // (until v1.401.0 the icon sat in that row and "the node band starts below the icon" held)
       expect(g.bandTop, `the node band starts below the drawer button ${JSON.stringify(g)}`).toBeGreaterThanOrEqual(g.logo[1] + g.logo[3])
       expect(g.place, `premise: the page's place is the one landed on ${JSON.stringify(g)}`).not.toBeNull()
       expect(g.place!.under, `the landed place is framed clear of the icon, by 24px ${JSON.stringify(g)}`).toBe(false)
@@ -415,7 +415,7 @@ for (const [width, height, touch] of [[1440, 900, false], [390, 844, true]] as [
 //     search-icon-capture (the icon's pointerdown stop removed, §6.1) ...... a press opens the drawer
 //     search-icon-over-drawer / search-no-focus (390 by touch) ............. a press opens the drawer
 //     slash-own-path ("/" off the seam) .................................... "/" takes the same seam
-//     search-phone-seat-lost (neural.css) .................................. 6px right of the drawer button (v1.392.0: "under the
+//     search-phone-seat-lost (neural.css) .................................. 6px right of the drawer button (v1.401.0: "under the
 //                                                                            drawer button, in its column")
 //   reading.css, alone on the served build (PR #513's L3): the index's `touch-action:pan-y` -> none ... a finger's drag scrolls the
 //   index to its end.

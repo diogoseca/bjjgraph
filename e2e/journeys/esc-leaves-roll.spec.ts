@@ -168,7 +168,7 @@ const points = (page: Page, skip: number[] = []) => page.evaluate((skip) => {
   const inView = (p: W) => p.x > 24 && p.y > 70 && p.x < innerWidth - 24 && p.y < innerHeight - 24
   const picks = (p: W) => { a._hover = null; a._updateHover({ type: "pointerup", clientX: p.x, clientY: p.y }); return a._hover && a._hover.idx >= 0 ? a._hover.idx : -1 }
   const owns = (p: W) => document.elementFromPoint(p.x, p.y) === a.canvas
-  // another place: a thumb's distance (24 px) from every control as well (v1.392.0, as map-cloze-look.spec.ts): the search icon
+  // another place: a thumb's distance (24 px) from every control as well (v1.401.0, as map-cloze-look.spec.ts): the search icon
   // stands in the map's left column under the drawer button (the owner's lab "medal" #30), and a tap 9 px under it went to it
   // (Chromium's touch adjustment), so "the press landed on the map" failed at 390x631 for a place at (48, 115)
   const thumb = (p: W) => [[0, 0], [24, 0], [-24, 0], [0, 24], [0, -24]].every(([dx, dy]) => owns({ x: p.x + dx, y: p.y + dy }))

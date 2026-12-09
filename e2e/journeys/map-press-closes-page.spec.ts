@@ -112,7 +112,7 @@ const someNode = (page: Page, touch = false) => page.evaluate((touch) => {
   // tap went to the card's ✕ (Chromium's touch adjustment gives a near miss to the control), and nothing on the page had moved.
   // A touch press is therefore taken only where `bare` takes one: its 14 px ring all map. Which node lies there depends on the
   // camera's framing at that moment, which is why it came and went (PR #474 x2, PR #475, DRAW2's CI once before OPEN1).
-  // AND ABOVE WHERE THE HAND DEALS (v1.392.0). A tap stages the place on its pointerup and the hand deals at once; the click
+  // AND ABOVE WHERE THE HAND DEALS (v1.401.0). A tap stages the place on its pointerup and the hand deals at once; the click
   // the browser sends after the tap goes to whatever is under the finger by then. At 390x631 the hand's first card stands at
   // x 12-185, y 265-438 38 ms after the tap (traced), so a place pressed there ("a node again", Overhook-Control at (54,397))
   // played that card ("You go for Darce Choke"): the board was not held, and the next press on a place left the roll (ESC2)

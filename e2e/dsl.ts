@@ -1217,7 +1217,7 @@ export class Journey {
 
   async clickByMouse(selector: string, what?: string) {
     const label = what || selector;
-    // THE DRAWER'S FIRST OPEN WAITS FOR ITS FOOT'S RULES (v1.392.0, D2): until app/belt-art.js lands (at most 4 s,
+    // THE DRAWER'S FIRST OPEN WAITS FOR ITS FOOT'S RULES (v1.401.0, D2): until app/belt-art.js lands (at most 4 s,
     // `NG_FOOT_WAIT_MS`) the opened drawer is laid out but not shown and takes no press (`data-foot-wait`, helmet.html). A
     // target inside it is not on screen yet: the press waits for it to show, as a player's would, and is then hit-tested as
     // ever. A target outside a waiting drawer is pressed at once. (The press that opened the drawer asked for the module, so

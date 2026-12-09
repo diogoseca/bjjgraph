@@ -2,7 +2,7 @@ import { expect, test, type Page } from "@playwright/test"
 import { resolve } from "node:path"
 import { journey } from "../dsl"
 
-/** THE BELT'S SHEET, DEFERRED (v1.392.0, D1 + D2; the BELT BYTES ruling, 9 Dec 2026: "the belt must give bytes back before it
+/** THE BELT'S SHEET, DEFERRED (v1.401.0, D1 + D2; the BELT BYTES ruling, 9 Dec 2026: "the belt must give bytes back before it
  * can merge. Do D1 and D2 ... D2: the first drawer open waits for the sheet, no unstyled foot").
  *
  * The rules of the belt drawn (D1) and of the drawer's foot (D2) left helmet.html's eager <style> for neural/src/belt-art.css,
@@ -23,7 +23,7 @@ import { journey } from "../dsl"
  * The run on the build before the move (08f9a8d11): D1 green (nothing visible was to change); D2 RED at "the open waits for
  * the foot's rules" on every way (that build has no wait: the rules were eager) and green at "never unstyled".
  * Red-proof (each applied to the source, rebuilt, this file run alone after a green control, restored; recorded in the
- * archive entry, v1.392.0):
+ * archive entry, v1.401.0):
  *   S1 a rule of the drawing dropped from belt-art.css (`.ng-belt-art .slv`)        → "the belt looks as it did"
  *   S2 the sheet written a task after the drawing (`setTimeout`)                     → "nothing it styles is on screen before it"
  *   S3 the wait removed (`held` always false in `applyDeckVisibility`)               → "the foot is never on screen unstyled"

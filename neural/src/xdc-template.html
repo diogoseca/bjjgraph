@@ -83,15 +83,15 @@
   </button>
   <!-- SEARCH (v1.254.0, owner, 2026-11-10: "a search icon on the right of the dashboard, next to the open drawer icon"). The drawer's
        own search box, the path "/" and Cmd/Ctrl+K take (`openSearchPane`); the old search modal is retired (v1.254.1). Hidden with the
-       drawer button while the drawer is open. v1.392.0 (the owner's lab, medal #30): UNDER the drawer button, in its column, at the
+       drawer button while the drawer is open. v1.401.0 (the owner's lab, medal #30): UNDER the drawer button, in its column, at the
        height of the drawer's own search box (top 62), so each control in the map's left column sits at the row it opens into. -->
   <button type="button" aria-label="Search" title="Search (/)" class="ng-search" onClick="{{ openSearchPane }}" style="position:absolute;top:62px;left:22px;pointer-events:auto;cursor:pointer;z-index:9;border:0;background:transparent;padding:0;width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#cbd4e6;">
     <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"></circle><path d="m20 20-4.35-4.35"></path></svg>
   </button>
-  <!-- YOU, ON THE MAP (v1.392.0, the owner's lab "medal" #11, #13, #26, #29, #30): the belted avatar in the map's bottom-left corner,
+  <!-- YOU, ON THE MAP (v1.401.0, the owner's lab "medal" #11, #13, #26, #29, #30): the belted avatar in the map's bottom-left corner,
        on the very spot of the drawer foot's own avatar (left 12, its disc's top 60 px up), and the play above it at the height of
        the foot's play. The avatar opens the drawer; the play opens Master the game (`openPlanSession("due")`). The box is the
-       corner's seat: `data-map-foot` (v1.392.0) is the reading index's seam, which ends 12 px above it; `data-crowd` hides both
+       corner's seat: `data-map-foot` (v1.401.0) is the reading index's seam, which ends 12 px above it; `data-crowd` hides both
        while something else takes the corner (`_paintMapYou`, every frame, from measured rects), and the drawer hides them as it
        hides the logo. The avatar is the foot's markup, its disc first; the belt is drawn into it once the deferred drawing lands
        (`_ensureBeltArt`, `_paintYou`), as the foot's is. -->
@@ -168,7 +168,7 @@
     <div ref="{{ drillListRef }}" style="display:none;flex:1;overflow-y:auto;padding:14px 24px 14px;flex-direction:column;gap:10px;"></div>
     <div ref="{{ drillFootRef }}" style="display:none;flex:none;padding:12px 24px 16px;border-top:1px solid rgba(150,170,210,.1);background:rgba(15,17,30,.55);flex-direction:column;gap:9px;"></div>
     <!-- THE BADGE (owner U46 b, v1.242.0): inside the drawer. Its menu is short (renderAccountMenu); the stat row, the guest save
-         block and the feedback/legal foot that lived here moved into it. TWO TIERS (v1.392.0, the owner's lab "medal" #10, #12,
+         block and the feedback/legal foot that lived here moved into it. TWO TIERS (v1.401.0, the owner's lab "medal" #10, #12,
          #29, #34): today's goal on top, a full-width slab ("n of 20 · reach today's goal", a stitched thread, the play) that opens
          Master the game, so the drawer's own Master the game row is gone; and you, the drawer's last row: the belted avatar and
          your name (the badge, which opens the menu), "Log in" or "Save" for a guest, and the cog (the same menu). The slab keeps

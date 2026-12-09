@@ -96,13 +96,13 @@
   .ng-dr-rank-line b{font-weight:700;color:#eef1f6;font-variant-numeric:tabular-nums;}
   .ng-dr-dot{flex:none;width:8px;height:8px;margin:0 5.5px;border-radius:50%;}
   .ng-dr-none{padding:4px 10px 8px 40px;font-size:12.5px;color:#7e8aa3;}
-  /* YOU AND YOUR BELT (v1.392.0, the owner's lab "medal": #10 #12 #13 #26 #29 #30 #34 #37 #44 #46 #89). The drawer's foot is two
+  /* YOU AND YOUR BELT (v1.401.0, the owner's lab "medal": #10 #12 #13 #26 #29 #30 #34 #37 #44 #46 #89). The drawer's foot is two
      tiers, the goal slab over you (the drawer's last row); the map's player and play sit on the same spot with the drawer shut.
      ONE SET OF TOKENS places both, so opening the drawer leaves you where you were: the foot's side and bottom padding, its row,
      the gap between the tiers and the slab's height. The map's play is centred on the slab's play (89 px up), the player's disc
      on the badge's (its top 60 px up). */
   :root{--ng-you-x:12px;--ng-you-pb:12px;--ng-you-row:48px;--ng-you-gap:6px;--ng-slab:44px;}
-  /* THE FOOT'S OWN RULES (the slab, you, the badge's name, the guest's link, the cog) ARE DEFERRED (v1.392.0, D2; the BELT
+  /* THE FOOT'S OWN RULES (the slab, you, the badge's name, the guest's link, the cog) ARE DEFERRED (v1.401.0, D2; the BELT
      BYTES ruling, 9 Dec): neural/src/belt-art.css, which travels inside app/belt-art.js, and the drawer's first open waits for
      it (`applyDeckVisibility`, `_footShow`). Only the tokens above and the map's halves of the rules both shared stay here. The
      wait: the opened drawer laid out but not shown, and no press reaches it or anything in it (the slab's inline `auto` too). */
@@ -112,7 +112,7 @@
   .ng-mapyou-me:hover .ng-badge-av{filter:brightness(1.1);}
   :is(.ng-mapyou-play,.ng-mapyou-me):focus-visible{outline:2px solid #9ea3ff;outline-offset:2px;}
   /* THE BELTED AVATAR (#89): a 38 px disc lifted 6 px (the template's, on the first frame), the belt round its bottom only, drawn
-     in SVG over it (`.ng-belt-art`, belt-art.src.js, the knot one constant there; a deferred module since v1.392.0, so it lands
+     in SVG over it (`.ng-belt-art`, belt-art.src.js, the knot one constant there; a deferred module since v1.401.0, so it lands
      a moment after the disc), and a black belt's number on a red tag inside the 48 px box (#37). The disc is styled here; the
      belt and the tag are belt-art.css's, written when the drawing lands (D1: nothing they style exists before). */
   .ng-you-av{position:relative;flex:none;display:block;width:var(--ng-you-row);height:var(--ng-you-row);}
@@ -132,7 +132,7 @@
   .ng-mapyou-play:hover{background:rgba(255,255,255,.07);color:#fff;}
   /* SAVE1 (v1.301.3): THE SAVE LINES (`_saveLineFor`). One quiet line, a faint weave for texture, its Save and its ✕ each a
      44 px target. In the foot the belt's line stands over the badge's row (belt-art.css, `.ng-acctwrap>[data-save-line]`); the badge's own line
-     went with UXLAB #81 (v1.392.0 here, as the reader's v1.390.0). */
+     went with UXLAB #81 (v1.401.0 here, as the reader's v1.390.0). */
   .ng-saveln{display:flex;align-items:center;gap:0;min-height:44px;padding:0 0 0 12px;box-sizing:border-box;border-radius:11px;border:1px solid rgba(140,165,255,.17);background:repeating-linear-gradient(135deg,rgba(160,180,255,.05) 0 1px,transparent 1px 6px),linear-gradient(180deg,rgba(64,82,160,.16),rgba(40,52,110,.12));font:500 12px/1.4 "Plus Jakarta Sans",sans-serif;color:#b6bfd8;text-align:left;}
   .ng-saveln-t{flex:1;min-width:0;padding:7px 4px 7px 0;text-wrap:pretty;}
   .ng-saveln button{flex:none;min-width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;padding:0;border:0;background:transparent;cursor:pointer;font-family:inherit;color:inherit;}
@@ -305,9 +305,9 @@
   @media (max-width:640px){
     .ng-sharecue{bottom:84px!important;right:14px!important;}
     .ng-logo{top:16px!important;left:10px!important;}
-    .ng-search{top:62px!important;left:10px!important;}   /* under the drawer button, in its column (v1.392.0, #30) */
+    .ng-search{top:62px!important;left:10px!important;}   /* under the drawer button, in its column (v1.401.0, #30) */
     .ng-drill{width:88vw!important;}
-    .ng-evtoast{width:min(86vw,calc(100vw - 128px))!important;}   /* clear of the drawer button's column (x 10-54), which holds search too since v1.392.0 */
+    .ng-evtoast{width:min(86vw,calc(100vw - 128px))!important;}   /* clear of the drawer button's column (x 10-54), which holds search too since v1.401.0 */
     .ng-optionrow{padding-top:10px!important;padding-bottom:6px!important;gap:9px!important;}
     .ng-optionrow:not([data-flush]){padding-left:12px!important;padding-right:12px!important;}
     .ng-legendkey{display:none!important;}

@@ -2,7 +2,7 @@ import { expect, test, type Page } from "@playwright/test"
 import { resolve } from "node:path"
 import { journey } from "../dsl"
 
-/** YOU AND YOUR BELT (v1.392.0; the owner's design lab "medal", 3-4 Dec 2026: #10, #11, #13, #26, #29, #30, #34, #37, #44, #46, #89).
+/** YOU AND YOUR BELT (v1.401.0; the owner's design lab "medal", 3-4 Dec 2026: #10, #11, #13, #26, #29, #30, #34, #37, #44, #46, #89).
  *
  * What a player sees and what a press does, on the served build at 1440x900 by mouse:
  *   1. THE PLAYER OPENS THE SIDEBAR: the belted avatar in the map's bottom-left corner sits on the very spot of the drawer
@@ -15,32 +15,32 @@ import { journey } from "../dsl"
  *      own progress load (`initialState`, the guest blob), dress both avatars alike: the colour, white tape on the earned
  *      slots and a ghost on the rest, and on black no slots and the number (the unit's, for the same record) on a red tag
  *      inside the 48 px box.
- *   5. THE BELT IS DRAWN A MOMENT LATER, NEVER WRONG (v1.392.0, the owner's U264 a: the drawing and the slab's pace are the
+ *   5. THE BELT IS DRAWN A MOMENT LATER, NEVER WRONG (v1.401.0, the owner's U264 a: the drawing and the slab's pace are the
  *      deferred `app/belt-art.js`): with that file held, the blue record's avatars already wear blue and two stripes as
  *      attributes and show their disc, with no belt drawn at all; the first press asks for the file; released, both avatars
  *      draw blue with tape on exactly two slots. The harness deals no hand on its own, so the press is the trigger here; the
  *      first-hand path (the value modules' start, one frame and a task after a playable hand) is what a real boot takes, and
  *      payload-first-hand.spec.ts keeps the file off the boot path.
- *   6. A FAILED LOAD IS ASKED AGAIN (the independent reader of v1.392.0, finding 2): the drawing's first request dropped, the
+ *   6. A FAILED LOAD IS ASKED AGAIN (the independent reader of v1.401.0, finding 2): the drawing's first request dropped, the
  *      discs stay alone, and the next intent (the drawer opened) sends a new request under its own URL (`&retry=1`) and draws
  *      the belt; the same URL again would be answered from the browser's module map, failed, with no request at all.
  * The pure half (the knot's contract, what an avatar wears, the next step, the pace) is tests/belt_avatar.test.mjs.
  *
  * Red-proof (each applied to the source, rebuilt, this file run, restored; all five RED at the test named, 4 Dec 2026, on a
- * build where this file is green; recorded in the archive entry, v1.392.0):
+ * build where this file is green; recorded in the archive entry, v1.401.0):
  *   E1 the player's press handler emptied (`_mapPlayer`)              → "the player opens the sidebar"
  *   E2 the play's press guard dropped (§6.1: the press reaches the map) → "the play opens Master the game"
  *   E3 the map avatar's top token off by 4 px (helmet.html)            → "on the very spot of the foot's avatar"
  *   E4 `_paintGoal` counts `this.cardsToday` (the day's first credits)  → "the slab says a real practice count"
  *   E5 `_paintYou` skips the map's avatar                              → "both avatars wear it"
- * v1.392.0 (the drawing deferred), each applied to the source, rebuilt, this file run, restored (recorded in the archive entry):
+ * v1.401.0 (the drawing deferred), each applied to the source, rebuilt, this file run, restored (recorded in the archive entry):
  *   E6 the drawing asked for at mount (`_ensureBeltArt()` on boot, the eager way)
  *                                                                      → "drawn a moment later" ("nothing has asked for the drawing")
  *   E7 two stripes taped on the wrong slots (helmet.html `:is(.sp3,.sp4)`) → "drawn a moment later" ("white tape on the earned slots")
  *   E8 no first-press trigger (`_ensureBeltArt` on pointerdown/keydown)    → "drawn a moment later" ("the first key asks for the drawing")
  *   E9 the seam's attribute dropped (`data-map-foot`)                      → "the player opens the sidebar" ("the corner's seat is the
  *                                                                         index's seam")
- * The reader's fix (v1.392.0), applied, rebuilt, run, restored:
+ * The reader's fix (v1.401.0), applied, rebuilt, run, restored:
  *   E10 the retry asks the same URL again (`&retry=N` dropped from `_ensureBeltArt`)
  *                                                                      → "a failed load … is asked again" ("the drawer's opening asks
  *                                                                         again, and the request goes out")
@@ -88,7 +88,7 @@ test("the player opens the sidebar: on the foot avatar's very spot, and its pres
   await expect(page.locator("[data-map-player]"), "the player holds the map's corner").toBeVisible()
   const shut = await page.evaluate(() => {
     const r = (s: string) => { const b = document.querySelector(s)!.getBoundingClientRect(); return [b.left, b.top, b.width, b.height] }
-    // the reading index's seam (v1.392.0): ONE box carries `data-map-foot`, the player's, holding the play and the avatar
+    // the reading index's seam (v1.401.0): ONE box carries `data-map-foot`, the player's, holding the play and the avatar
     const foot = [...document.querySelectorAll("[data-map-foot]")], box = foot[0]?.getBoundingClientRect()
     return { disc: r("[data-map-player] .ng-badge-av"), play: r("[data-map-play]"),
       seam: { count: foot.length, isYou: foot[0]?.hasAttribute("data-map-you"), visibility: foot[0] ? getComputedStyle(foot[0]).visibility : null,
@@ -148,7 +148,7 @@ test("with a number, practising: the days to the next step at his own pace, agai
   await j.masterList()
   const row = page.locator("[data-master-top] [data-belt-row]")
   await expect(row).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
-  // the pace comes with the deferred drawing (v1.392.0), which the drawer's opening asked for: the days join the count
+  // the pace comes with the deferred drawing (v1.401.0), which the drawer's opening asked for: the days join the count
   await drawn(page)
   await expect(page.locator("[data-goal-line]")).toContainText(" to ", { timeout: 30_000 })
   const got = await page.evaluate(() => {
@@ -263,7 +263,7 @@ const foot = (page: Page) => page.evaluate(() => {
  * `[data-goal-slab]`); on this branch the slab's press is Master the game's door (`_goalPress`), so int-uxlab pins that fold.
  * The first cut keyed the rule on the slab's `data-practicing` (the whole page): it folded by the drawer's back only, and on
  * the list behind ≡, no card open, the you row stayed hidden (RED here at "the you row is back once the card folds").
- * Red-proof (v1.392.0, recorded in the archive entry): the build before the rule, RED at "the you row hides while the card is
+ * Red-proof (v1.401.0, recorded in the archive entry): the build before the rule, RED at "the you row hides while the card is
  * open"; Q5-M1 the short line at 600 px (helmet.html, `max-height:699px` → `600px`) → RED at "the you row hides while the card is
  * open"; Q5-M2 the rule's `:has([data-master-card])` dropped (the whole page) → RED at "the you row is back once the card folds".
  */
@@ -314,7 +314,7 @@ test.describe("a short phone while a card is open: the foot is the goal slab alo
  * THE LABEL (the lab's elo-tag-fit: left 24, top 38, 8.5 px tabular figures on an 11 px line) is 11 px tall again (12 px since
  * this branch's first cut, which put the digits half a pixel high); its digits' ink centre is measured against its box: the baseline read off a
  * zero-size marker in the tag, the digits' ink above it from the face the tag is drawn in (`measureText`).
- * Red-proof (v1.392.0, recorded in the archive entry): the build before, RED at "the number on the map's player, the drawer
+ * Red-proof (v1.401.0, recorded in the archive entry): the build before, RED at "the number on the map's player, the drawer
  * never opened" (1440 and 390) and at "the label is 11 px"; Q8-M1 no black ask when the drawing lands (`_ensureBeltArt`) → RED
  * at the first; Q8-M2 the label 12 px again (helmet.html) → RED at the second.
  */

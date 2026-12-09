@@ -450,17 +450,17 @@ tried.**
 - **`?dual` prototype payloads** (v1.113–v1.125) — **retired v1.126.0**, accepted-and-ignored.
 - **`cardOrder` / Option ordering** (Settings) — **retired v1.122.0**; the key is dormant, not
   pruned, because a settings key can never be deleted.
-- **The search icon "next to the open drawer icon"** (owner, v1.254.0: 6 px right of it, at its top) — **moved v1.392.0**
+- **The search icon "next to the open drawer icon"** (owner, v1.254.0: 6 px right of it, at its top) — **moved v1.401.0**
   under it, in its column, at the drawer's search box row (the owner's lab "medal" #30). legend-search.spec.ts says both.
-- **The badge's "Today: 12 of 20 cards · 2 rolls"** (owner U46 b, v1.242.0) — **left v1.392.0** with the two-tier foot (lab
+- **The badge's "Today: 12 of 20 cards · 2 rolls"** (owner U46 b, v1.242.0) — **left v1.401.0** with the two-tier foot (lab
   #10): the goal slab says the cards, Last rolls the rolls; `rollDays` is still kept and synced (the save offer reads it).
 - **Practice as a row of the drawer's list, with the belt row under it** (U56 e, U60 b; STAGE2's one belt in the drawer,
-  v1.276.0) — **moved v1.392.0** to the foot as the goal slab, the belt worn by the badge's avatar (lab #10, #89); Master the
+  v1.276.0) — **moved v1.401.0** to the foot as the goal slab, the belt worn by the badge's avatar (lab #10, #89); Master the
   game keeps its own belt row and number.
-- **The drawer's foot hidden in practice** (challenge-ui.css, v1.248.0) — **shown v1.392.0**, the slab in the practice
+- **The drawer's foot hidden in practice** (challenge-ui.css, v1.248.0) — **shown v1.401.0**, the slab in the practice
   bar's colour (lab #44, #46); the guest's save line still hidden there. At 390x631 the list is that much shorter (the
-  v1.392.0 entry lists the specs re-stated).
-- **The guest's badge link always "Save"** (v1.242.0) — **"Log in" v1.392.0** until he has something here, then "Save" (lab #10).
+  v1.401.0 entry lists the specs re-stated).
+- **The guest's badge link always "Save"** (v1.242.0) — **"Log in" v1.401.0** until he has something here, then "Save" (lab #10).
 
 ### Alternatives that were built or measured, and rejected — do not re-propose
 
@@ -26162,7 +26162,7 @@ minutes): hover-lights 16 of 16, map-sleeps 28 of 28; the other 35 files that re
 629 passed, 9 skipped, 0 failed. The Mount's-page walk first failed its premise: Elbow Escape from Back had an orb in reach the
 whole way. It now picks a pair whose way crosses its label with nothing in reach.
 
-## v1.392.0 — You and your belt: the drawer's foot in two tiers, the belted avatar on the map, the days to the next step (YOU & YOUR BELT; the owner's design lab "medal", 3–4 Dec 2026; built, then trimmed to fit)
+## v1.401.0 — You and your belt: the drawer's foot in two tiers, the belted avatar on the map, the days to the next step (YOU & YOUR BELT; the owner's design lab "medal", 3–4 Dec 2026; built, then trimmed to fit)
 
 **What the player sees.** The drawer's foot is two tiers (#10, #12). On top, the **goal slab**: a full-width button that reads
 "3 of 20 · reach today's goal" (#34) over a stitched thread in the belt's colour (green once the goal is met), with an outline
@@ -26181,7 +26181,7 @@ hidden in practice since v1.248.0), takes the practice bar's background (#46), a
 **Where each piece lives.**
 - `neural/src/belt-avatar.src.js` (new, pure, in the eager bundle after rating.src.js): `ngBeltAvatarState` (what an avatar
   wears, from the belt row's own reading), written on the first frame as attributes.
-- `neural/src/belt-art.src.js` (new in v1.392.0, pure, the deferred `app/belt-art.js`, esbuild ESM like mastery-gold.js): THE
+- `neural/src/belt-art.src.js` (new in v1.401.0, pure, the deferred `app/belt-art.js`, esbuild ESM like mastery-gold.js): THE
   KNOT as ONE constant (`NG_BELT_KNOT`, a one-line swap for any of the lab's knots.json candidates, which keep the same
   drawing contract: a 48x56 viewBox, `.cl` the belt colour, `.slv` the bar, `.sp1`–`.sp4` the slots, ids written `ID-…`);
   `ngBeltArtSVG` (ids made unique per avatar, the generator's blur filter only when the knot uses it), `ngBeltArtHTML` (what
@@ -26213,7 +26213,7 @@ his own points per item). Not covered, and said at the code: `days` counts a rev
 pace is an upper bound; the number is never stored by day, so the pace is derived, not measured.
 
 **Hooks for the two other bakes.** For the reading index (agent A): `[data-map-you]`, the corner's seat, which keeps its box
-whether it shows or not, carries `data-map-foot` (v1.392.0: the index's band reads every bottom-left control by that
+whether it shows or not, carries `data-map-foot` (v1.401.0: the index's band reads every bottom-left control by that
 attribute, its rect and its computed visibility; `mapYouSeat()` went) and calls `this._reader?.layout()` when `data-crowd`
 shows or hides it; and, in the meantime,
 the index's top (reader.src.js `layout`): where the search icon now stands in the index's column, the index starts 12 px under
@@ -26222,7 +26222,7 @@ that grows from the slab (agent C, #38): `[data-goal-slab]` (the box; its button
 and `[data-b="due"]`), its `data-practicing` (the predicate of the panel's `data-practice-page`, written by `_layoutPane`),
 `app.practiceOpen()`, and `app._goalPress()` (the slab's door, one place to change).
 
-**The trim (v1.392.0, the owner's U264 a: "trim to fit"; this branch's share: eager at most 399,446 B gzip, +250 on dev
+**The trim (v1.401.0, the owner's U264 a: "trim to fit"; this branch's share: eager at most 399,446 B gzip, +250 on dev
 v1.363.0's 399,196; deferred at most 594,961 B raw, +4,500 on 590,461).** The belt's DRAWING and the slab's PACE left the
 eager bundle for `app/belt-art.js` (4,340 B raw), asked by `_ensureBeltArt` from dev's own start of the game values
 (`_ensureGameValues`' activation task: a playable hand painted, one frame, one task; no schedule of its own, so
@@ -26239,7 +26239,7 @@ the map player's markup, styles and painters (neural.js +2,427 B gzip: the foot'
 +1,328 B: the foot's rules about 765, the avatar's 444, the player's 250), which a first frame shows and so cannot wait for a
 deferred file; moving the avatar's drawing CSS too (363 B gzip, 1,615 B raw) would cost the deferred share.
 
-**The independent reader's findings (v1.392.0) and their fixes.**
+**The independent reader's findings (v1.401.0) and their fixes.**
 - 1 (the eager share): confirmed to the byte, and NOT MET after the fixes either. On the final tree (stale worker cores removed,
   check_payload_budget.py, payload-first-hand): eager 402,934 B gzip (+3,738 on dev's 399,196; the share is +250, so 3,488 B
   over; +5,251 on the v1.344.0 baseline, so validate:payload is red on both its step cap and the 400,000 B action line);
@@ -26256,7 +26256,7 @@ deferred file; moving the avatar's drawing CSS too (363 B gzip, 1,615 B raw) wou
   reader.js again), at most 3 retries a visit (`_beltArtTries`: Master the game's paints are triggers too, so a browser that
   stays offline asks 4 times in all). Pinned by belt-avatar.spec.ts ("a failed load of the drawing is asked again"); its
   mutant E10 (the retry without its own URL) is red there.
-- 3 (a save line spent unseen): the foot stays on Master the game's page since v1.392.0, but its save line is hidden there
+- 3 (a save line spent unseen): the foot stays on Master the game's page since v1.401.0, but its save line is hidden there
   (challenge-ui.css), so a drawer opened straight onto that page (the map's play) placed the guest's badge line hidden,
   marked its day in `bjj_save_lines` and sent `neural_save_line_shown`; the list showed none that day. One predicate now,
   `_footLineSeen` (the foot on screen, and not Master the game's page), asked by both lines that stand in the foot (the
@@ -26294,14 +26294,14 @@ same avatar on the same spot, and two buttons of one name in the tab order would
 
 **Tests and mutants.**
 - tests/belt_avatar.test.mjs (12 tests, new): the knot's contract, what an avatar wears, the next step, the pace and its
-  fallback, and (v1.392.0) the pace from the app's own state (`ngBeltPaceOf`: the 14 completed days before today). AV-M1 to
+  fallback, and (v1.401.0) the pace from the app's own state (`ngBeltPaceOf`: the 14 completed days before today). AV-M1 to
   AV-M9 are each red on a named test; two equivalent mutants are recorded in its header.
 - e2e/journeys/belt-avatar.spec.ts (6 journeys since the reader's fix, 1440 by mouse, new): the player opens the drawer from the foot avatar's very
   spot; the play opens Master the game; one card graded "again" in it moves the slab's "n of 20" with `practiceToday()`
   (`cardsToday` does not move, so a slab reading first credits is caught); with a number, the days to the next step against
   Master the game's own row at the documented pace; blue with two stripes and black with its tag, loaded as the app loads a
   guest's record. E1 to E5 (the player's press, the play's §6.1 guard, the map avatar's seat, the count's source, the map
-  avatar's painter) are each red on the journey named in its header, on a build where it is green. v1.392.0: the blue
+  avatar's painter) are each red on the journey named in its header, on a build where it is green. v1.401.0: the blue
   journey holds `app/belt-art.js` and checks the disc alone (blue and two stripes already written, nothing drawn, the file
   not asked), the first key asking for it, and both avatars drawn blue with tape on exactly two slots once it lands; the
   seat is read as the index's seam (`[data-map-foot]`, one, shown, holding the play and the avatar). E6 (the drawing asked
@@ -26347,16 +26347,16 @@ that measure in its own commit (ruling A).
 progress blob's `days`, already loaded as `_days`; the guest's link reads `srs`, `moves` and the lists in memory; the save
 offer still reads `rollDays`). One existing key is written at new moments: `bjj_save_lines` (SAVE1's browser mark), by the
 belt's line, which stands in the foot over the badge now (the badge's own line went with UXLAB #81, this round) and by the guest's "Log in"
-(`_badgeCta` flushes the mark before the dialog, as a Save does). The reader of v1.392.0 found its MEANING changed (a day
+(`_badgeCta` flushes the mark before the dialog, as a Save does). The reader of v1.401.0 found its MEANING changed (a day
 marked for a line nobody saw, finding 3 above); fixed, so a mark again means a line shown.
 
 
-**This round (8 Dec 2026): renumbered to v1.392.0 on dev v1.388.0; the owner's Q5 a and Q8 a; what the reader replaces, dropped; SLEEP1.**
+**This round (8 Dec 2026): renumbered to v1.401.0 on dev v1.388.0; the owner's Q5 a and Q8 a; what the reader replaces, dropped; SLEEP1.**
 - **Merged** origin/dev e76171105 (v1.388.0: PR #516 list decks, PR #518 SLEEP1, ROOM1's deferrals) as a real merge: five
   bookkeeping conflicts (package.json and its lockfile, budget_site.json, build_fingerprint.json, this archive), each to dev's
   side or both (the archive), none replayed by rerere; app.src.jsx and helmet.html merged clean, no hunk within 15 lines of the
   other side's. The wire regenerated (5 unit files read dev's new wire shapes: learning content, dossiers, link runs, concepts,
-  search rank; 24 of 24 green after). Renumbered v1.371.0 -> v1.392.0 in its own commit (136 names in 36 files).
+  search rank; 24 of 24 green after). Renumbered v1.371.0 -> v1.401.0 in its own commit (136 names in 36 files).
 - **Q5 a** (a short phone while a card is open shows the goal slab alone): under 700 px tall (APTS-R4: the real p10 is 631)
   at a phone's width (640 px, `isMobile`), while a card is open on Master the game's page (the page wears
   `data-master-card`, PUX1), the you row hides (helmet.html, one rule, `:has()` as reading.css uses it); it is back when the
@@ -26443,5 +26443,5 @@ marked for a line nobody saw, finding 3 above); fixed, so a mark again means a l
   the same menu): the owner's call. None is needed for the 399,700 limit (790 B of room); D1 is the one that costs nothing a
   player sees.
 - **Docs.** docs/Neural.md 74,012 chars (its ceiling 74,017: 5 under; never raised). This archive 2,345,667 chars with this section,
-  +32,629 over dev's ceiling 2,313,038 (2,333,756 before it, +20,718: the v1.392.0 entry as the first round left it, with this
+  +32,629 over dev's ceiling 2,313,038 (2,333,756 before it, +20,718: the v1.401.0 entry as the first round left it, with this
   round's three corrections); no docs ceiling raised, as ruled: the over is this entry's own narrative, the orchestrator's call.

@@ -1,4 +1,4 @@
-// THE BELT DRAWN, AND HOW FAR ITS NEXT STEP IS: the later half of the belted avatar (v1.392.0, the owner's U264 a, "trim to
+// THE BELT DRAWN, AND HOW FAR ITS NEXT STEP IS: the later half of the belted avatar (v1.401.0, the owner's U264 a, "trim to
 // fit": the 400,000 B action line on the boot payload does not move). The avatar's FIRST half is eager (belt-avatar.src.js
 // `ngBeltAvatarState`, what it wears; the disc and its letter are in the template), so a player sees his disc on the map's
 // first frame; this half is a deferred module, `app/belt-art.js` (neural/build/build.mjs; declared in
@@ -16,7 +16,7 @@
 // no slots and the 4-digit number sits on a red tag inside the 48 px box (#37, 8.5 px tabular figures). Its look is
 // belt-art.css's `.ng-belt-art` and `.ng-belt-tag` rules, which style both class vocabularies, #89's (.st .bk .hl .cr and its
 // gradients) and the knot generator's (.ksh .kl .kd .kin .ke .khl).
-// ITS STYLESHEET COMES WITH IT (v1.392.0, D1 + D2, the BELT BYTES ruling of 9 Dec): neural/src/belt-art.css, the belt drawn and
+// ITS STYLESHEET COMES WITH IT (v1.401.0, D1 + D2, the BELT BYTES ruling of 9 Dec): neural/src/belt-art.css, the belt drawn and
 // the drawer's foot, is `NG_BELT_CSS` below, minified into this module by the build (an esbuild `define`; "" when this source
 // is imported as it is, as the unit does). The app writes it as `<style id="ng-belt-css">` when this module lands, before it
 // draws, and the drawer's first open waits for it (`_footShow`).
@@ -29,7 +29,7 @@
 // The drawing's contract, pinned by tests/belt_avatar.test.mjs: a 48x56 viewBox; `.cl` takes the belt's colour, `.slv` is the
 // rank bar, `.sp1`..`.sp4` its four stripe slots (each also `.sp`), every id is written `ID-…` (made unique per avatar here),
 // and `ID-blur` (the generator's shadow filter) is defined whenever the knot uses it.
-// #89's knot is written as small as it draws (v1.392.0, 3,381 -> 3,005 characters): only attributes equal to their SVG
+// #89's knot is written as small as it draws (v1.401.0, 3,381 -> 3,005 characters): only attributes equal to their SVG
 // defaults went (a gradient's x1 y1 0, x2 1, y2 0; a stop's offset 0 and colour black; a rect's y 0) and "27.0" is "27".
 // Proved pixel-identical to the untrimmed drawing at 4x for white, blue and purple with 0-4 stripes and black (16 avatars,
 // byte-equal screenshots under the shipped stylesheet, 7 Dec; a 0.02 change in one stop's opacity, or one stripe slot unclassed, is not).

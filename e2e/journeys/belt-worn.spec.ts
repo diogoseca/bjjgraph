@@ -25,13 +25,13 @@ import { multiBeltEndgame } from "../gen/personas"
  * the Path row left the drawer and its words with it (the first small loss the owner accepted); their two assertions here
  * went with them. Each changed line says what it claimed before. The mutants above were run against the Path row's belt;
  * the new row's are in tests/belt_row.test.mjs.
- * v1.392.0 (the owner's lab "medal" #10, #89): the drawer list's Master the game row left for the goal slab at the drawer's
+ * v1.401.0 (the owner's lab "medal" #10, #89): the drawer list's Master the game row left for the goal slab at the drawer's
  * foot, and the belt it wore is worn by the badge's avatar beside it (`.ngAcctChip .ng-you-av`, the same `data-belt` and
  * `data-stripes`, painted from the same reading by `_paintYou`, the map player's avatar alike). Every assertion moved to it
  * unchanged; black still wears no stripes there.
  */
 
-// v1.392.0: the badge's avatar (before: the drawer's "Master the game" row, `[data-belt-row] .ng-belt`, v1.276.0; and before
+// v1.401.0: the badge's avatar (before: the drawer's "Master the game" row, `[data-belt-row] .ng-belt`, v1.276.0; and before
 // that `[data-path-belt] .ng-tab-belt`, under the Path row)
 const tabBelt = (page: Page) => page.locator('.ngAcctChip .ng-you-av')
 

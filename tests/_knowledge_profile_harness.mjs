@@ -12,6 +12,6 @@ const strip = (name) => readFileSync(new URL("../neural/src/" + name, import.met
 // belt.src.js (v1.211.0) rides along: the app's belt readers (`wornBelt`, the merge's `belts.held`
 // line) call it, and the bundle concatenates it above the class too.
 // rating.src.js (v1.269.0) rides along for the same reason: `rating()` calls it, and the bundle concatenates it too.
-// belt-avatar.src.js (v1.392.0) too: the belt sync and the belt row paint the avatars with it (`_paintYou`).
+// belt-avatar.src.js (v1.401.0) too: the belt sync and the belt row paint the avatars with it (`_paintYou`).
 export const knowledgeSource = strip("wire-keys.src.js") + "\n" + strip("knowledge-profile.src.js") + "\n" + strip("belt.src.js") + "\n" + strip("rating.src.js") + "\n" + strip("belt-avatar.src.js");
 if (/^\s*(export|import)\s/m.test(knowledgeSource)) throw new Error("Knowledge harness export strip failed");
