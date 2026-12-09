@@ -25936,8 +25936,13 @@ survived: at its step the nearest orb was the pair's own, so both rules agreed. 
 where the pick's nearest orb is another node's, off its drawn shape. P4, P5 and P6, whose text the cap's line rewrote, are
 red again on the pulse and reduced-motion journeys.
 
-**Payload.** Eager gzip 396,524 B against dev's 395,455 B (v1.393.1's deploy log; dev's app is unchanged since), +1,069 B
-for the PR, of which HOVER6 is +306 B; 3,476 B of room. Deferred 580,963 B, unchanged. **Runs** (local, under the lock): hover-lights,
-map-sleeps, seat-star, seat-star-coverage, map-names and esc-leaves-roll gave 169 passed, 3 skipped and 0 failed before the merge
-with dev v1.393.3. On the merged build, all 36 spec files that read the hover or a seat star gave 646 passed, 6 skipped
-and 0 failed.
+**Payload.** On dev v1.393.3: eager gzip 396,524 B against dev's 395,455 B, +1,069 B for the PR, of which HOVER6 is +306 B.
+Merged with dev v1.395.0: eager 396,871 B against dev's 395,776 B (its deploy log), +1,095 B, with 3,129 B of room.
+Deferred 583,080 B is dev's own: its ceiling, 0 B spare, and nothing deferred added. **Runs** (local, under the lock),
+on dev v1.393.3:
+- the six direct files: 169 passed, 3 skipped;
+- the 36 files that read the hover or a seat star: 646 passed, 6 skipped, 0 failed.
+
+On dev v1.395.0, in lock turns of under 20 minutes:
+- hover-lights, map-sleeps and dev's three drawer-press journeys: 42 + 47 passed;
+- the other 35 files that read the hover, a seat star or `_pressSelects`: 629 passed, 9 skipped, 0 failed.
