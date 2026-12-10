@@ -1030,7 +1030,6 @@ class Component extends DCLogic {
    * inverted. A deliberate pause/resume clears the pane, dossier and background claims. */
   _clearPauseLatches() {
     this._paneAutoPaused = false;
-    this._bgAutoPaused = false;
   }
   /**
    * SHOW ON THE MAP IS A LOOK, NOT A RETURN TO PLAY (L3 ruling 1, v1.293.0). A Last rolls row's "Show on the map" frames the
@@ -2337,7 +2336,6 @@ class Component extends DCLogic {
     // Measured on the iso build: 1170 ties + 2505 lower-layer segments = 62% of 5969 removed, and
     // what remains is a single sheet at one height — which is itself a depth cue, for free.
     const _isLower = (n) => !!n.pairId && n.role !== "top" && n.role !== "attacker";
-    let nTie = 0, nLower = 0;
     for (const l of data.links) {
       const a = Array.isArray(l) ? l[0] : idIndex.get(l.source), b = Array.isArray(l) ? l[1] : idIndex.get(l.target);
       if (a == null || b == null || a === b || !nodes[a] || !nodes[b]) continue;
@@ -2351,11 +2349,10 @@ class Component extends DCLogic {
       // deg is deliberately counted BEFORE the filter: radii must not move in this step, so the
       // change is provably render-only (same geometry, fewer strokes).
       adj[a].push(b); adj[b].push(a); na.deg++; nb.deg++;
-      if (tie) { nTie++; continue; }
-      if (_isLower(na) || _isLower(nb)) { nLower++; continue; }
+      if (tie) continue;
+      if (_isLower(na) || _isLower(nb)) continue;
       links.push([a, b]);
     }
-    if (nTie || nLower) this._webTrim = { ties: nTie, lower: nLower, drawn: links.length };
     for (const n of nodes) n.r = 2.0 + Math.min(5.5, Math.sqrt(n.deg) * 0.62);
     // ── THE LIFT IS EDGE-ANCHORED, NOT A BAKED CONSTANT (v1.113.1) ──────────────────────────────
     // The emitter baked z into y as a flat ±4.0. That cannot work, for two measured reasons:
@@ -2620,7 +2617,7 @@ class Component extends DCLogic {
     // RULESET MASK — built here so the very first frame already honours the stored ruleset.
     this._rebuildRulesetMask();
     this.gcx = cx; this.gcy = cy;
-    this.graphW = maxX - minX; this.graphH = maxY - minY; this.graphR = r;
+    this.graphW = maxX - minX; this.graphR = r;
     this.trail = []; this.pulse = null;
     this.focusIdx = -1; this.optionIdxs = [];
     this.camFocus = { x: cx, y: cy };
@@ -2630,7 +2627,6 @@ class Component extends DCLogic {
     const vw0 = this.graphW * 2.3;
     this.cam = { cx, cy, vw: vw0, lvw: Math.log(vw0) };
     this.camTarget = { cx, cy, vw: vw0 };
-    this.phaseVW = this.graphW * 0.34;
     this._rebuildMapPaint();
   }
 
@@ -3158,7 +3154,7 @@ class Component extends DCLogic {
     let restore = own ? own.onClose : null;
     if (!own && card.closest(".ng-landfilm")) { const was = this.paused; this._choiceLearn(); restore = () => this.setPaused(was === true); }
     card._expanded = true; card._mediaPaused = false; card._mediaStale = false; card._mediaClip = clip;
-    card._playerReady = false; this._expandedClip = card;
+    this._expandedClip = card;
     const generation = card._mediaGeneration = (card._mediaGeneration || 0) + 1;
     const live = () => card.isConnected && card._expanded && card._mediaGeneration === generation;
     const launch = card.querySelector("[data-film-play]"); if (launch) launch.hidden = true;
@@ -3191,7 +3187,6 @@ class Component extends DCLogic {
         events: {
           onReady: e => {
             if (!live()) return;
-            card._playerReady = true;
             const iframe = e.target.getIframe?.();
             if (iframe) { iframe.title = clip.title || "Technique video"; iframe.setAttribute("allow", "autoplay; encrypted-media; picture-in-picture; fullscreen"); }
             if (card._mediaPaused || card.closest("[hidden],[inert]")) e.target.pauseVideo();
@@ -3272,7 +3267,7 @@ class Component extends DCLogic {
   }
   collapseClip(card) {
     if (!card) return;
-    card._mediaGeneration = (card._mediaGeneration || 0) + 1; card._playerReady = false;
+    card._mediaGeneration = (card._mediaGeneration || 0) + 1;
     card.querySelector("[data-film-resume]")?.remove();
     const launch = card.querySelector("[data-film-play]"); if (launch) launch.hidden = false;
     let restore = null;
@@ -4247,7 +4242,6 @@ class Component extends DCLogic {
     // tail re-renders the pane body — mid-transition that's a double render that eats one-shot
     // state (migration notice, shelf scroll). The flag makes the refresh skip it; the caller's
     // own render is the one that lands.
-    this._paneTransition = true;
     if (open && !wasShown) {
       this._csStep("pane_opened"); // marked HERE, not in setDeckOpen: study entry points assign deckOpen directly
       // EVERY open path wires the pane's static controls exactly once (v1.93.0). The tab bar,
@@ -4348,7 +4342,6 @@ class Component extends DCLogic {
     this._layoutPane();
     this.updateUiShift(0);
     this.forceUpdate();
-    this._paneTransition = false;
     // SAVE1: a save line lives while the drawer shows. Closing drops it (one of the slot's lifters) and writes the day it
     // was shown; opening asks for the one a guest is owed on screen now, the belt's on his first day (`_saveLinesOnOpen`)
     if (open && !wasShown) this._saveLinesOnOpen();
@@ -11111,7 +11104,6 @@ class Component extends DCLogic {
     let off = 0;
     for (const n of ns) { const ok = this.giAllows(n) && !(n.cal && n.cal.stateAlias); mask[n.idx] = ok ? 1 : 0; if (!ok) off++; }
     this._rsOk = mask;
-    this._rsOff = off;
     this._rsFrame = this._giMode;
     return mask;
   }
@@ -11567,7 +11559,7 @@ class Component extends DCLogic {
     this.currentPos = null; this.focusIdx = -1; this.activeMove = null; this.pulse = null;
     this.trail = []; this.ripples = [];
     this._session = null; this._sessionNodes = null; this._inSession = false;
-    this._lastActor = null; this._currentDeckKey = null;
+    this._lastActor = null;
     this._combo = 0; this._landPending = false; this._updateComboChip();
     this.hideCenter(); this.setEvent("", "", "muted");
     this.setPaused(true);
@@ -11961,7 +11953,7 @@ class Component extends DCLogic {
     const l = this._listsMap()[listId];
     const count = l ? l.items.length : 0;
     const shareId = ngListShareId(code);
-    this._lastShareUrl = url; this._lastShareId = shareId;
+    this._lastShareUrl = url;
     this.fx("list_shared", { share_id: shareId, items: count, chars: url.length });
     // canonical encoding => the creator's share_id and every recipient's are the same string,
     // so this joins into a real viral funnel with no server state.
@@ -21532,7 +21524,7 @@ class Component extends DCLogic {
     this._closeRoll();
     this._roam = false; // any fresh roll leaves free roam
     this._noticesBack();   // ...and its held notice shows (ESC2, `_bareMap`)
-    this._lastActor = null; this._currentDeckKey = null;
+    this._lastActor = null;
     if (!(pageArrival && this._sessionShown())) { this._sessionNodes = null; this._session = null; this._inSession = false; }   // REFSEARCH-2
     this.moveCount = 0; this.maxMoves = 9 + ((this.rng("max-moves") * 4) | 0);
     // THE OPPONENT'S "OFF" IS A STUDY, NOT A WEAKER OPPONENT (OFF1, v1.302.0; the owner's U218 b, 25 Nov 2026: "Two choices:
@@ -21586,9 +21578,7 @@ class Component extends DCLogic {
     this.currentPos = this.nodes[chosen].ty === "submissions" ? chosen : posIdx; this.focusIdx = chosen; this.pulse = null; this.activeMove = null;
     this.camFocus = this.pairMid(this.nodes[chosen]);
     this.releaseCamera();
-    this.prevPosVal = this.myVal(this.nodes[posIdx]);
     this._syncUrl(chosen);                     // the address bar follows the CHOSEN node — a
-    this._lastChosenIdx = chosen;              // technique URL is never rewritten to its origin
     this._played = false;                        // nothing counts until it runs unpaused
     this._prefetchLandDeck(chosen);              // the flight is the deck's runway (v1.106.6)
     this.hideCenter(); this.setPaused(!!staged); // staged: land here, but hold the clock
@@ -22387,7 +22377,6 @@ class Component extends DCLogic {
     this._openHandOff = false;
     this.focusIdx = -1; this.pulse = null;
     this.camFocus = this.pairMid(this.nodes[this.currentPos]);
-    this.prevPosVal = this.myVal(this.nodes[this.currentPos]);
     this._played = false;
     // WHEN THE BOARD MOUNTS (`kick`): the kicker's time after the pick, or a restart's longer breath out (`_openRestartPath`,
     // decided here from the camera at its pick, now that the new node is drawn)
