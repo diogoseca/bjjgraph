@@ -13,19 +13,21 @@
 //   L2-14 a control position drawn as a finish again (L2-R1, ruling 5)  → "the seam: where a row leads…" and "over the whole
 //         wire, both rulesets: a row's second line agrees with its outcome's node…"
 // AND ON THE APP CLASS (L2-R1):
-//   L2-15 the seat's existence read per answer (the reader's finding 1) → "two new moves at a place that had none, then Undo…"
+//   (L2-15, the seat's existence read per answer, pinned the Undo's "two new moves at a place that had none": gone with it)
 //   (no mutant for "a 'Did not' on a move you knew…": it states what the writer leaves alone, the belt's two readings; that
 //    a held level never falls is the rating's own rule and its own tests, tests/rating.test.mjs)
-// THE WRITER (app.src.jsx, `_gradeMoves`, `_ungradeMoves`, `_movesToday`), on the app class with this payload:
+// THE WRITER (app.src.jsx, `_gradeMoves`, `_movesToday`), on the app class with this payload:
 //   L2-6 one point for six (the day counts a cloze, not its moves)    → "six answers are six of the day's 20…"
 //   L2-7 the row written with its pair at index 3                     → "a cloze of six writes six rows…"
 //   L2-8 the journal line dropped                                     → "a cloze of six writes six rows…"
 //   L2-9 the badge without moves                                      → "six answers are six of the day's 20…"
-//   L2-10 Undo leaving a row changed (a new cell kept)                → "Undo takes the confirm back exactly…"
-//   L2-11 Undo leaving the answers in the journal                     → "Undo takes the confirm back exactly…"
+// THE CONFIRM'S UNDO LEFT WITH THE TRIM (v1.400.0, U264 a): the card offers none since v1.400.0 (the owner's lab #52), so
+// `_ungradeMoves` had no caller and went, and with it its four tests here ("Undo takes the confirm back exactly…", "Undo is
+// refused once a row is no longer the row the confirm wrote…", "two new moves at a place that had none, then Undo…", and
+// the last line of "a 'Did not' on a move you knew…", "Undo restores the number exactly") and mutants L2-10, L2-11, L2-15.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { ngClozeLeads, ngClozeBack, ngClozeSay, ngClozeLeadsOf, ngClozeWay } from "../neural/src/master-cloze.src.js";
+import { ngClozeLeads, ngClozeAsk, ngClozeLeadsOf, ngClozeWay } from "../neural/src/master-cloze.src.js";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ngKnowledgeScheduleRow } from "../neural/src/knowledge-profile.src.js";
@@ -89,26 +91,12 @@ test("the seam: where a row leads is a place and its side, or a finish with no s
   assert.deepEqual(leads([o({ idx: 0, role: "top" }, 40, "failure")]), [], "no success outcome: nothing is said");
 });
 
-test("the day's words", () => {
-  const DAY = 20774;   // a Tuesday (17 Nov 2026)
-  assert.equal(ngClozeBack([DAY + 7, 7, DAY, 1], DAY, true), "back in 7 days");
-  assert.equal(ngClozeBack([DAY + 30, 30, DAY, 1], DAY, true), "back in 30 days");
-  assert.equal(ngClozeBack([DAY + 1, 1, DAY, 0], DAY, false), "again on Wednesday", "a miss comes back tomorrow, named by its day");
-  assert.equal(ngClozeBack([DAY + 2, 1, DAY, 0], DAY, false), "again on Thursday");
-  assert.equal(ngClozeBack([DAY + 3, 3, DAY, 1], DAY, true), "back on Friday", "inside a week: the day's name");
-  assert.equal(ngClozeBack([DAY + 6, 6, DAY, 1], DAY, true), "back on Monday");
-  assert.equal(ngClozeBack([DAY, 1, DAY, 0], DAY, false), "again on Wednesday", "never today: the day after at the soonest");
-});
-
-test("the words over the rows", () => {
-  assert.deepEqual(ngClozeSay({ hide: 6, goal: 20 }), ["Six moves start here. Say each one to yourself, then Show.", "Each blank is one move; each counts one toward today's 20."]);
-  assert.deepEqual(ngClozeSay({ hide: 1, goal: 30 }), ["One move starts here. Say it to yourself, then Show.", "Each blank is one move; each counts one toward today's 30."]);
-  assert.deepEqual(ngClozeSay({ hide: 2, solid: 4 }), ["Two moves to say. The four you have stay in sight.", ""]);
-  assert.deepEqual(ngClozeSay({ hide: 1, solid: 1 }), ["One move to say. The one you have stays in sight.", ""]);
-  assert.deepEqual(ngClozeSay({ hide: 6, shown: true }), ["Tap the ones you had.", "Nothing tapped = not yet. Hide puts the blanks back."]);
-  assert.deepEqual(ngClozeSay({ hide: 6, shown: true, had: 4 }), ["Tap the ones you had. 4 so far.", "Nothing tapped = not yet. Hide puts the blanks back."]);
-  assert.equal(ngClozeSay({ hide: 6, shown: true })[1], ngClozeSay({ hide: 6, shown: true, had: 1 })[1], "ONE small line for both states: nothing moves at the first tap (L2-R1)");
-  assert.deepEqual(ngClozeSay({ hide: 2, solid: 9 })[0], "Two moves to say. The 9 you have stay in sight.", "past six, the figure");
+// the question over the rows (v1.400.0, the owner's lab #50 and #78; the day's words after Done and the words over the rows,
+// `ngClozeBack` and `ngClozeSay`, left with Done, the "Had it?" taps and "back in 7 days", #52 and #77)
+test("the question", () => {
+  assert.equal(ngClozeAsk(4), "Can you guess these 4 moves");
+  assert.equal(ngClozeAsk(6), "Can you guess these 6 moves", "each hidden move one of the day's goal (U200): its number, never a word");
+  assert.equal(ngClozeAsk(1), "Can you guess this move");
 });
 
 // ── the writer, on the app class (the census way: tests/_rating_fixture.mjs) ──
@@ -117,7 +105,6 @@ function app() {
   let id = 100;
   a._progressHost = {
     journal: (_i, rows) => rows.map((r) => { lines.push([++id, ...r]); return id; }),
-    unjournal: (_i, ids) => { const gone = new Set(ids); let n = 0; for (let i = lines.length - 1; i >= 0; i--) if (gone.has(lines[i][0])) { lines.splice(i, 1); n++; } return n; },
   };
   a._published = 0; a._publishKnowledge = () => { a._published++; };
   a._pushes = 0; a._pushCloud = () => { a._pushes++; };
@@ -139,7 +126,7 @@ test("a cloze of six writes six rows through the one writer: the row, the journa
   assert.deepEqual(a.moves["76/bottom"][303].slice(0, 4), [D + 1, 1, D, 0], "not tapped: what a hidden move's No stores (back to one day)");
   assert.deepEqual(lines.map((l) => l.slice(1, 6)), SIX.map(([st, mv, ok]) => [1, st, mv, ok ? 1 : 0, D]), "one journal line an answer, in order");
   assert.deepEqual(lines.map((l) => l[6]), SIX.map(([st, mv]) => a.moves[st][mv]), "each line carries the row it left");
-  assert.equal(u.ids.length, 6);
+  assert.deepEqual(u.wrote, SIX.map(([st, mv]) => [st, mv, a.moves[st][mv]]), "it returns the rows it wrote");
   assert.deepEqual([a._movesRev - rev, a._published, a._saves], [1, 1, 1], "one revision, one republish, one save for the whole cloze");
 });
 
@@ -159,51 +146,8 @@ test("six answers are six of the day's 20, by the plan's own rule; never on Mult
   assert.equal(a.practiceToday().done, 1, "Multiple choice: the plan asks no moves, so the day counts none (ruling 6)");
 });
 
-test("Undo takes the confirm back exactly: the rows, a cell and a state that were not there, the journal; then the push goes", () => {
-  const { a, lines } = app(), D = RATING_DAY;
-  a.moves = { "76/bottom": { 301: [D - 1, 7, D - 8, 1, 7, 7], 303: [D - 2, 30, D - 32, 1, 30, 30] } };
-  lines.push([7, 1, "12/top", "5", 1, D - 1, [D + 2, 3, D - 1, 1, 3, 3]]);   // an answer of before, undelivered
-  const before = JSON.stringify(a.moves), journal = JSON.stringify(lines), done = a.practiceToday().done;
-  const u = a._gradeMoves(SIX);
-  assert.notEqual(JSON.stringify(a.moves), before);
-  a._undoHold = "held";
-  assert.equal(a._ungradeMoves(u), true);
-  assert.equal(JSON.stringify(a.moves), before, "byte for byte: 302, 304, 306 and the state 90/top are gone again; 301 and 303 are their old rows");
-  assert.equal(JSON.stringify(lines), journal, "the journal holds what it held, in order");
-  assert.equal(a.practiceToday().done, done, "and the day's count is what it was");
-  assert.equal(a._undoHold, null, "the held push is let go");
-  assert.equal(a._pushes, 1, "…and asked for, once");
-});
-
-test("Undo is refused once a row is no longer the row the confirm wrote (a pull or another tab rebuilt it)", () => {
-  const { a, lines } = app(), D = RATING_DAY;
-  const u = a._gradeMoves(SIX);
-  a.moves["76/bottom"][302] = [D + 3, 3, D, 1, 3, 3];   // a merge's row
-  const now = JSON.stringify(a.moves), n = lines.length;
-  assert.equal(a._ungradeMoves(u), false);
-  assert.equal(JSON.stringify(a.moves), now, "nothing is touched");
-  assert.equal(lines.length, n, "the journal neither");
-});
-
 // ── L2-R1 (the reader of PR #438 and the orchestrator's rulings, 18 Nov 2026) ──
-test("two new moves at a place that had none, then Undo: the moves record is what it was, the empty seat gone (L2-R1, finding 1)", () => {
-  const { a, lines } = app(), D = RATING_DAY;
-  a.moves = { "76/bottom": { 301: [D - 1, 7, D - 8, 1, 7, 7] } };
-  const before = JSON.stringify(a.moves);
-  const u = a._gradeMoves([["108/top", "316", true], ["108/top", "1242", false]]);
-  assert.deepEqual(Object.keys(a.moves["108/top"]), ["316", "1242"], "premise: two rows at a seat that did not exist");
-  assert.deepEqual(u.prior.map((p) => p[2]), [false, false], "the seat did not exist, for the second answer as for the first: decided once, before the loop");
-  assert.equal(a._ungradeMoves(u), true);
-  assert.equal(JSON.stringify(a.moves), before, "exactly: no \"108/top\":{} left behind");
-  assert.equal(lines.length, 0, "and its answers left the journal");
-  // a seat that existed, emptied by an Undo of its own new cells, stays (it was there before)
-  a.moves = { "76/bottom": {} };
-  const u2 = a._gradeMoves([["76/bottom", "301", true], ["76/bottom", "302", true]]);
-  assert.equal(a._ungradeMoves(u2), true);
-  assert.equal(JSON.stringify(a.moves), JSON.stringify({ "76/bottom": {} }), "a seat that was there, empty, is there again, empty");
-});
-
-test("a 'Did not' on a move you knew can lower the number, never the belt or its stripes; Undo restores the number exactly (L2-R1, ruling 7)", () => {
+test("a 'Did not' on a move you knew can lower the number, never the belt or its stripes (L2-R1, ruling 7)", () => {
   const { a } = app(), D = RATING_DAY, G = a._ratingGame("gi");
   const [st, hand] = [...G.seats].find(([, h]) => [...h].some(([, w]) => typeof w === "number" && w > 0));
   const mv = [...hand].find(([, w]) => typeof w === "number" && w > 0)[0];
@@ -211,14 +155,11 @@ test("a 'Did not' on a move you knew can lower the number, never the belt or its
   a._movesRev = (a._movesRev || 0) + 1;
   const n0 = a.rating().points, belt0 = JSON.stringify(a.beltWorn()), path0 = JSON.stringify(a.wornBelt());
   assert.ok(Number.isFinite(n0), "premise: the number is read");
-  const u = a._gradeMoves([[st, mv, false]]);
+  a._gradeMoves([[st, mv, false]]);
   const n1 = a.rating().points;
   assert.ok(n1 < n0, `the number dips, as a roll's No does (${n0} → ${n1}): the owner's rule is about the belt, not the number`);
   assert.equal(JSON.stringify(a.beltWorn()), belt0, "the belt and its stripes are what they were");
   assert.equal(JSON.stringify(a.wornBelt()), path0, "and the Path's own belt");
-  assert.equal(a._ungradeMoves(u), true);
-  assert.equal(a.rating().points, n0, "Undo restores the number exactly");
-  assert.equal(JSON.stringify(a.beltWorn()), belt0);
 });
 
 // THE RULE IS THE OUTCOME'S NODE (ruling 5), on the real wire, every seat of each ruleset's game and every move its hand

@@ -124,10 +124,19 @@ const watchMore = (page: Page) => page.evaluate(() => {
 });
 
 /** Press at the control's measured centre, which must be its own (a real mouse, or a touch tap). With a card up in Master the
- *  game (PUX1), "More new cards" is on the list behind ≡, so the player presses ≡ first (practice-order.spec.ts does the same). */
+ *  game (PUX1), "More new cards" is on the list behind the card, so the player opens the list first: SINCE v1.400.0 BY THE
+ *  CARD'S OWN TITLE (route 4: PUX1's ≡ left with the owner's lab #43): the open place's row; on a "Guess the moves" card, whose
+ *  header is hidden (#78), its place line's ⌄; on a deck More new cards opened, which no place row heads, the deck's own open
+ *  row. Restated on the practice branch's merge of PLAN2: the old press of `[data-master-list]`, run first on the merged
+ *  build, waited 240 s for a button that is no longer drawn (red at all four 1074x796 tests). */
+const TITLE = "[data-master-card] [data-master-row][data-on]", UNFOLD = "[data-cloze] [data-master-unfold]", DECK = '[data-master-card] [data-session-row][aria-expanded="true"]';
+async function unfold(page: Page, j: ReturnType<typeof journey>, touch: boolean) {
+  const u = (await page.locator(UNFOLD).first().isVisible()) ? UNFOLD : (await page.locator(TITLE).first().isVisible()) ? TITLE : DECK;
+  await press(page, j, u, u === UNFOLD ? "the place line's ⌄: Master the game's list" : u === TITLE ? "the card's title: Master the game's list" : "the open deck's own row, the card's title: the list", touch);
+}
 async function press(page: Page, j: ReturnType<typeof journey>, sel: string, what: string, touch: boolean) {
-  if (sel !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(sel).first().isVisible()))
-    await press(page, j, "[data-master-list]", "≡: Master the game's list", touch);
+  if (![TITLE, UNFOLD, DECK].includes(sel) && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(sel).first().isVisible()))
+    await unfold(page, j, touch);
   await page.locator(sel).first().scrollIntoViewIfNeeded();
   const at = await page.evaluate((s) => {
     const el = document.querySelector(s) as HTMLElement | null;
@@ -143,7 +152,7 @@ async function press(page: Page, j: ReturnType<typeof journey>, sel: string, wha
 /** Two presses back to back on one control (a double press), after the same hit check `press` makes. */
 async function doublePress(page: Page, j: ReturnType<typeof journey>, sel: string, what: string, touch: boolean) {
   if (await page.locator("[data-master-dock]").isVisible() && !(await page.locator(sel).first().isVisible()))
-    await press(page, j, "[data-master-list]", "≡: Master the game's list", touch);
+    await unfold(page, j, touch);
   await page.locator(sel).first().scrollIntoViewIfNeeded();
   const at = await page.evaluate((s) => {
     const el = document.querySelector(s) as HTMLElement | null;
@@ -276,13 +285,14 @@ for (const [w, h, touch] of [
           { timeout: 90_000, message: "the traffic plan is mounted, its value pending" }).toEqual(["worth", "pending"]);
         const before = await page.evaluate(() => (window as W).__neural._session.keys.slice());
         // one answer: the page opens its first place on its moves by itself (card first, PUX1), else its button does (`startMaster`
-        // waits for the plan to settle, so it is not used here: this answer must land BEFORE the price); Show, then Done (nothing
-        // tapped is "not yet": an answer)
+        // waits for the plan to settle, so it is not used here: this answer must land BEFORE the price); Show, then › (v1.400.0's
+        // card grades the moves with › after Show: the cloze's Done left with the owner's lab #50 and #52. Restated on the practice
+        // branch's merge of PLAN2: the old press of `[data-cz-done]`, run first on the merged build, found no Done and timed out)
         await page.locator("[data-master-dock]").waitFor({ state: "visible", timeout: 20_000 }).catch(() => {});
         if (!(await page.locator("[data-master-dock]").isVisible())) await press(page, j, "[data-master-start]", "Start today's session", touch);
         await expect(page.locator("[data-master-bar] [data-cz-show]"), "premise: the first place asks its moves").toBeVisible({ timeout: 30_000 });
         await press(page, j, "[data-master-bar] [data-cz-show]", "Show", touch);
-        await press(page, j, "[data-master-bar] [data-cz-done]", "Done", touch);
+        await press(page, j, "[data-master-bar] [data-cz-step]", "›: the moves graded", touch);
         await expect.poll(() => page.evaluate(() => (window as W).__neural.practiceToday().done), { timeout: 30_000, message: "an answer counted" }).toBeGreaterThan(0);
         expect(await page.evaluate(() => (window as W).__neural._session.plan.value.status), "premise: the answer landed while the price was out").toBe("pending");
         await cdp.send("Emulation.setCPUThrottlingRate", { rate: 1 });

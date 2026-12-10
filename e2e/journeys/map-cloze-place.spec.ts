@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { journey, masterListSeam } from "../dsl"
 
 /**
  * A CLOZE'S PLACE ON THE MAP (L2b S2, v1.296.0). The orchestrator's ruling (d) on L2b Part A, 19 Nov 2026: "When a place's
@@ -62,7 +62,7 @@ const PLACES = ["Mount|Bottom", "Side Control|Bottom", "Closed Guard|Bottom"]
 async function press(page: Page, selector: string, what: string, touch: boolean, scroll = true) {
   // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
   // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
-  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await press(page, "[data-master-list]", "≡, the list", touch, false)
+  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await masterListSeam(page)
   if (scroll) await page.locator(selector).first().scrollIntoViewIfNeeded()
   const at = await page.evaluate((sel) => {
     const el = document.querySelector(sel) as HTMLElement | null
@@ -248,7 +248,7 @@ test.describe("1440x900, mouse", () => {
     expect((await staged()).inBand, "Esc: the hold is gone, and the board's own framing takes the camera back to the place it stands").toBe(true)
   })
 
-  test("at Show the place is lit and its shown moves named; nothing moves while they are in view; Hide and Done put the light out", async ({ page }) => {
+  test("at Show the place is lit and its shown moves named; nothing moves while they are in view; Try again puts the light out, and › leaves the place", async ({ page }) => {
     const j = await setup(page, { at: "Half Guard|Top" })
     await openCloze(page, false)
     await settle(j, page)
@@ -277,48 +277,27 @@ test.describe("1440x900, mouse", () => {
     expect(v.clozeNames.every((i: number) => v.rows.includes(i)), "only the cloze's own moves").toBe(true)
     // design round 6, rule 6: "The map's own names stay off while Practice is on" (the roll's hand stands at Half Guard)
     expect(v.boxes.filter((b: W) => b.w === "move" || b.w === "lit").map((b: W) => b.i), "the map's own names step back: no move of the roll's hand, no trail").toEqual([])
-    await press(page, "[data-master-bar] [data-cz-hide]", "Hide", false, false)
+    await press(page, "[data-master-bar] [data-cz-hide]", "Try again", false, false)
     await j.advance(450)
     const h = await view(page)
-    expect(h.light, "Hide: the light is out").toBeNull()
+    expect(h.light, "Try again: the light is out").toBeNull()
     expect(h.clozeNames, "and no move of the cloze is named").toEqual([])
     expect(moved(h.placePt, v.placePt), "and nothing moves").toBeLessThan(1)
     await press(page, "[data-master-bar] [data-cz-show]", "Show", false, false)
     await j.advance(450)
     expect((await view(page)).light?.k, "premise: lit again").toBe(1)
-    await press(page, "[data-master-bar] [data-cz-done]", "Done", false, false)
+    // v1.400.0 (the owner's lab #52): no Done; › grades the shown card and moves on, so the place is let go
+    await press(page, "[data-master-bar] [data-cz-step]", "›", false, false)
     await j.advance(450)
     const d = await view(page)
-    expect(d.done, "premise: confirmed").toBe(true)
-    expect(d.light, "Done: the light is out").toBeNull()
-    expect(d.czAt, "the cloze still open: the place is still held").toBe(true)
+    expect(d.done, "premise: graded").toBe(true)
+    expect(await page.evaluate(() => (window as W).__neural._session.czOpen), "› leaves the place").not.toBe(SEAT)
+    expect(d.clozeNames.filter((i: number) => v.rows.includes(i)), "and no move of its cloze is named").toEqual([])
   })
 
-  for (const when of ["before Show", "after Show"] as const) {
-    test(`a move played beside an open cloze, ${when}: the game runs, the camera is the roll's again, and the names are the roll's`, async ({ page }) => {
-      const j = await setup(page, { at: "Half Guard|Top" })
-      await openCloze(page, false)
-      await settle(j, page)
-      if (when === "after Show") {
-        await press(page, "[data-master-bar] [data-cz-show]", "Show", false, false)
-        await j.advance(1000)
-        expect((await view(page)).clozeNames.length, "premise: lit, its shown moves named").toBeGreaterThan(0)
-      }
-      expect((await theRoll(page)).inView, "premise: held at the cloze's place, the roll's own is off the map").toBe(false)
-      await playAMove(j, page)
-      // while the move travels (the landing comes about 2 s on, and may close the cloze), read every 200 ms for 1.6 s
-      const seen: W[] = []
-      for (let k = 0; k < 8; k++) { await j.advance(200); seen.push(await theRoll(page)) }
-      expect([seen[0].paused, seen[0].open], "premise: the roll runs, the cloze still open in the drawer").toEqual([false, SEAT])
-      expect(seen.some((r) => r.headInView), "the game runs: the camera is the roll's again, the move comes onto the map as it travels (KH1)").toBe(true)
-      expect(seen.filter((r) => r.open === SEAT).map((r) => r.cloze), "none of the cloze's names stay while the roll runs (S8)").toEqual(seen.filter((r) => r.open === SEAT).map(() => 0))
-      for (let i = 0; i < 12 && !(await theRoll(page)).dealt; i++) await j.advance(500)
-      // (the names planner gives a held name back half a second after the camera rests, `_planNames`: up to 4 s here)
-      for (let i = 0; i < 8 && !(await theRoll(page)).hand; i++) await j.advance(500)
-      const d = await theRoll(page)
-      expect([d.dealt > 0, d.hand > 0], "and once the roll's next hand is dealt, it is named").toEqual([true, true])
-    })
-  }
+  // ("a move played beside an open cloze, before Show / after Show", RETIRED v1.400.0: the owner's lab #48 puts the landing
+  // away, the hand's option row included, the whole time a card is open, a cloze too, so no move can be played beside one.
+  // KH1 above, killed there, is recorded as not covered here any more.)
 
   test("a press on the bare map with a cloze lit closes the page and lets the map go: the cloze stays open and unlit, and Show takes the map back", async ({ page }) => {
     const j = await setup(page, { at: "Half Guard|Top" })

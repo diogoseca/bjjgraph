@@ -450,6 +450,12 @@ tried.**
 - **`?dual` prototype payloads** (v1.113–v1.125) — **retired v1.126.0**, accepted-and-ignored.
 - **`cardOrder` / Option ordering** (Settings) — **retired v1.122.0**; the key is dormant, not
   pruned, because a settings key can never be deleted.
+- **Master the game as a view of its own** (U135 a, v1.261.0; "‹ Master the game", U169 c) —
+  **reversed v1.400.0** (the owner's lab #38, #65, #71): a card over the dimmed sidebar, the
+  head keeps its logo. PUX1's ≡ and its peek (#43, #55), L2's bars, "Had it?", Done and Undo
+  (#50, #52, #76) and L2 item 12's ↑ ↓ (#61) went with it.
+- **The cloze confirm's Undo and the push's hold for it** (L2, L2-R1, v1.292.0) — **deleted v1.400.0** (the trim, U264 a):
+  the card had offered no Undo since v1.400.0, so `_ungradeMoves`, `unjournal`, `journalMark` and `_undoHold` had no caller.
 
 ### Alternatives that were built or measured, and rejected — do not re-propose
 
@@ -26150,3 +26156,300 @@ button. Both layers stay.
 minutes): hover-lights 16 of 16, map-sleeps 28 of 28; the other 35 files that read the hover, a seat star or `_pressSelects`:
 629 passed, 9 skipped, 0 failed. The Mount's-page walk first failed its premise: Elbow Escape from Back had an orb in reach the
 whole way. It now picks a pair whose way crosses its label with nothing in reach.
+
+## v1.400.0 — Master the game is a card laid over the sidebar: Show, then ›; the page follows the card (the owner's design lab, 3–4 Dec 2026, patches #38–#82); an empty frame before its first card, the ✕ folds it, and the trim
+
+**Its version.** v1.400.0, built in two rounds (after the reader, v1.366.0, and the belt branch, v1.367.0, on dev v1.363.0,
+merged in, never rebased), renumbered v1.372.0 on dev v1.369.0 and v1.400.0 on dev v1.399.0 (the lab released, 9 Dec 2026),
+each merged in the same way. Every round carries "v1.400.0" in the code, the specs and the paragraphs below (they said
+v1.372.0 until the second renumber): the paragraphs before the section "v1.400.0, on dev v1.363.0" are its first round, that
+section the second, and the section "v1.400.0, on dev v1.399.0" at its end the third.
+
+**His words.** "translate these changes into actual worktree implementation to PR into dev", then "make these effects actually
+work, not just mock data". The lab's patches (an old build, v1.303.0, with injected CSS/HTML/JS) are the visual spec; this
+entry is the practice card's area (build agent C). The goal slab and the account row are another agent's (B).
+
+**What a player sees.**
+- Opening Master the game no longer takes the sidebar over (#38, #71). The sidebar keeps the view it had (the list or a page,
+  its scroll, its search), dimmed to opacity .14 and saturate .3 (#66), and the card lies over its lower part. The head keeps
+  the BJJGraph logo (#65; "‹ Master the game" since v1.276.0). A press on the dimmed part, or on the head, folds the card.
+- The first card is open at once. No places list, no ≡ (#43, which takes PUX1's list button away; the list still shows where
+  a door asks for it, through `_masterList`), no belt block (#45), no peek of the next place (#55), no divider, no tallies (#76),
+  no "Shares cards with N other decks" (#74). A dark sheet, #0b0d18 (#58), with even 26 px sides (#79). "New" is quiet gold (#47).
+- Each card says what it is: "Multiple choice", "Flashcard" or "Guess the moves" (#53, #60).
+- Guess the moves (#50, #52, #72, #77, #78): the real answers are drawn from the start, blurred 5 px, out of the accessibility
+  tree and not selectable; the prompt is "Can you guess these N moves / from <place> <side>?". One action at a time: Show, then
+  ›. Space after Show is "Try again": the answers blur again and the card owes another look. › (or →) grades every asked move
+  had, through the app's one writer (`ngClozeDone` → `_gradeMoves`), unless Try again was pressed, then none had. A card never
+  shown is left ungraded. Show changes only the blur and the highlight. A card met again (←) is hidden again, with Show / Hide
+  on Space, a view that writes nothing. Retired with it: the bars, the "Had it?" toggles, Done, Next, the Undo line, the
+  "back on Tuesday" times (L2, U198–U204; `ngClozeBack`, `ngClozeSay` and their units).
+- Multiple choice (#54, #73, #75): no white frame, no dots; the question fits 2–3 lines and each answer one line, by measured
+  fitting (`ngFitCard`: the question 17 → 13 px, the answers one shared size 14 → 11 px, read from the laid-out boxes). Once
+  answered, the middle button goes and › leads (#59, #60: no "Next card").
+- The action is an outline pill (#69); the one solid action leads, the rest are quiet (#59).
+- Only ← → change the card (#61). ↑ ↓ no longer page practice (L2 item 12's ↑ ↓, newer word wins); a deck study keeps them.
+- The page follows the card (#48): the address and the title become the card's place (history replaced, not pushed), the
+  camera glides there (PUX1's `_cardLook`, already on dev), and the article and the landing are put away
+  (`_putReaderAway("practice")`, a new value of the free-roam latch; its backstop keeps it). On a computer a pill reads
+  "Show article ⌄" / "Hide article ⌃" (#49). After the fold the article stays away until you go somewhere else; the address
+  and title go back to where you were.
+- In article view the page behind dims too, all but the position in play (#82).
+- Adapted beyond the lab, where it never went: the card is alone from its first paint, before the planner's chunk lands
+  (`_masterMode` hides the belt block and the slim line in the drawer: P1-A at 390×631 found the answers under the bar);
+  the open place's row drops its gold tally with its count (#76); the session's end card stays, with "More new cards"
+  under it, compact (no 🎉, tighter pads) so both stand whole in the 390×631 card (P1-C); the hand is put away with the
+  landing, so the journeys of a move played beside an open card or cloze are retired (#48); a row in sight is a Tab stop,
+  so the keyboard still lights its way (L2b S4; its Had it? toggle went with #52).
+- Found and fixed on the way: the rules that reach outside the drawer (#48, #49, #82) first hung on an `html:has()`, which
+  re-styled the whole page on every map frame (a camera flight ran twenty times slower: early-presses.spec.ts); they hang
+  on one flag now, `<html data-practice-card>` (`ngCardFlag`, from `ngMasterCard` and `_layoutPane`). A tap on the map
+  that brings the drawer back no longer folds the card with its own click (only a press that began on the drawer folds).
+  A session kept across a page's own landing keeps the page's address for its fold (the card owns the address bar). The
+  article stays away after the card, its game does not: a page's reader holds the running roll's hand, so once no card is
+  open (Esc, the fold, the list) that hand is in sight and playable (`data-reader-practice`; the lab's latch hid it too).
+
+**The seam with the goal slab (agent B).** The card is anchored in ONE place: the drawer becomes a grid while practice is
+open (challenge-ui.css, `.ng-drill[data-practice-page]`), and the card's sheet and its navigation sit in the rows just above
+`.ng-acctwrap` (row 5). On dev that is the account row; on B's branch the slab lives inside it and marks itself
+`data-practice-slab`, and the card's foot then meets it square. A press on the slab folds the card through `drawerHome`: the
+drawer's own click, in its capture phase, takes it before the slab's own press (the lab's `.mxr7-go` fold, scoped to the
+drawer and to the named attribute). The slab's owner sets the attribute; on dev nothing carries it yet.
+
+**Owner decisions reversed (each cited at the code and in the pinning spec):** U135 a / U169 c (the brand names Practice) by
+#65; PUX1's ≡ and peek by #43 and #55; PUX1's belt line on top of a card (the owner, 1 Dec) by #45, on the card only (the
+list keeps it, v1.400.0's PRACTICE-R1 below); L2's bars, Had it? and
+Done (U198, U201 b) by #50 and #52; L2 item 12's ↑ ↓ by #61; v1.276.0's "‹ Master the game" by #65.
+
+**Runs and bytes.** `npm run test:units`: 2,160 passed, 0 failed. `@curated` (local config, 2 workers): 63 of 64; the one red
+is bundle-version's stamp, because the copied site's postscript.js was built at v1.357.0 (a site build of this branch stamps
+v1.400.0). The practice journeys were run file by file; their reds were adapted to the card, then rerun green. One exception:
+practice-order's "warms up in slices" (50 ms bound at 4× CPU) is red at 64 to 99 ms, and as red on dev's own bundle at the
+same hour (77 ms, load average 9 to 10). `npm run ci:validate`: 27 of 29 steps; the two reds are actionlint, which is not
+installed on this seat. Eager gzip 399,267 B (dev 398,693, +574); deferred raw 590,936 B (+1,051, all gameplan.js; the
+ceiling raised in its own commit).
+
+**v1.400.0, on dev v1.363.0 (7 Dec 2026).** dev v1.363.0 merged in (a merge commit, no rebase, no squash). Then the answers
+U266 a, U262 a and U264 a (the trim):
+- **The empty card frame (U266 a).** In the half second before the first card (the planner's chunk, then a new deck's cards)
+  the drawer showed the owed cards' list, then "Loading 8 cards…", then the card: three sizes in a row (346, 185, then 315 px
+  at 1440×900, read frame by frame). Now, at once, the card's own sheet and bar stand where the card will be, empty,
+  `aria-busy="true"` (app.src.jsx `_paintFrame`, `s.frame`); the first ask drawn whole fills them and nothing moves. To make
+  that possible THE CARD HAS ONE SIZE ON A SCREEN: the sheet is 452 px tall (the lab's six-move "Guess the moves" at
+  1440×900), or the whole room on a short phone; a longer card scrolls in it, a shorter one leaves its lower part empty (a
+  change of look the owner may want to see: one line of challenge-ui.css takes it back). The frame's lifters, the complete set:
+  the first ask drawn whole (`ngMasterCard`, which then gives the ask the focus its open gave, a cloze's host or a card's
+  row: it cannot land on a hidden frame, so Space worked only after a click, found by practice-card-over.spec.ts and
+  practice-page.spec.ts's P1-E), no card to open by itself (`ngMasterPaint`), the list asked for (`_masterList`), the planner
+  failing to load, and 3 s (`openPlanSession`; `_unframe`: then the page as it was, the list and its button). Pinned by
+  practice-card-frame.spec.ts: 1440×900 by mouse (a returning player, a cloze) and 390×844 by touch (a new player, a deck's
+  card), each box read at every change of the drawer from the press to the first ask, within 1 px, and no text before it,
+  then Space; and the 3 s lifter. Five mutants, each red where its header says. The journeys that hold the planner and pressed
+  the list at once (master-list.spec.ts DRAW2, practice-card-first.spec.ts R1-1, practice-page.spec.ts's door for P1-A cold,
+  P1-D and P1-F) now wait for the frame to give way first, 3 s, as a player does.
+- **The ✕ folds the card (U262 a).** While a card is up the drawer's ✕ is the dimmed part's fold, the same path
+  (`drawerHome` from the drawer's own click capture, `_foldDown` and the keyboard's detail 0 included): the card folds, the
+  session ends as the dimmed press ends it, and the drawer stays open on what it showed. Named "Fold the practice card" then,
+  "Close panel" otherwise. practice-card-over.spec.ts, test 6 (its mutant red). Six journeys closed the drawer with one ✕
+  over a card and now press it twice (practice-page.spec.ts P1-E, practice-order.spec.ts's goal dot, challenges-ui.spec.ts's
+  keyboard close, corridor-reach.spec.ts's View Collection, path-visit-telemetry.spec.ts's corridor visits; master-list.spec.ts
+  L1-R1b, whose ✕ no longer keeps the session behind a shut drawer: only Esc does, the finding's own path).
+- **The fold keeps the closed map's mark** (BGCLOSE-R1, F2). Since v1.400.0 the card makes its place the address (`ngCardPage`,
+  a replace on a new path), which drops the entry's `ngMap`, so the fold's way back (`_exitStudyTo`, a replace of the origin)
+  put "/" back without it: map-press-closes-page.spec.ts's "Master the game and its Back on the closed map keep it closed" was
+  red at both sizes on this branch. The session's origin now keeps the mark and the way back writes it again.
+- **The seam is `[data-goal-slab]`** (it was `[data-practice-slab]`): the belt branch's slab (v1.367.0) carries that
+  attribute, so a press on it folds the card, and the bar gives up its bottom corners over it. On this branch, with no slab,
+  practice-card-over.spec.ts test 7 lays a stand-in carrying the attribute in `.ng-acctwrap` (its mutant red).
+- **The trim (U264 a): eager back within this branch's share (+100 B gzip on dev v1.363.0's 399,196).** The frame put the
+  branch at +771 B eager (scratch builds of `neural/src`, gzip -9 of neural.js + neural.css, against dev v1.363.0's). Each
+  move measured alone, in order: (1) the confirm's Undo, which v1.400.0 took off the card (#52) and so left with no caller:
+  `_ungradeMoves`, the journal's `unjournal` and `journalMark` (progress-owner.src.js), and the cloud push's hold while an
+  Undo was offered (`_undoHold`, `_undoEnd`, `_undoRelease`, `_undoHeld`, read by `_pushCloud`, the drawer's close and a
+  hidden tab), with `_gradeMoves`'s bookkeeping for it: −627 B eager, −96 B deferred; a confirm's save now pushes as every
+  save does (tests/progress_owner.integration.test.mjs, a new test and its mutant; the Undo's own tests left, listed in that
+  file and in tests/master_cloze.test.mjs); (2) three lines the card had hidden since v1.400.0: the key legend under the card
+  (#54, #74), the drill head's belt line (`[data-practice-belt]`), and `.ng-mdock > button` (the ≡'s, #43): −151 B eager,
+  −21 B deferred (practice-page.spec.ts read the legend and the belt line hidden, and now pins that neither is drawn);
+  (3) eager rules the card's look overrides (`.ng-practice-cards`' rule and its `--practice-belt`, the practice page's
+  `[data-mini-deck]` and `[data-mini-q]`): −52 B of CSS, and +71 B of neural.js from the minifier's renaming, so +19 B in all;
+  kept, since what it takes away is dead. Not moved to the deferred bundle: that costs about three times the gzip it saves in raw bytes,
+  against 673 B of deferred room in this branch's share.
+- **Stored keys.** None new, none changed. The cloze's confirm writes the progress record's `moves` rows through the one
+  writer (`_gradeMoves`, as on dev), the journal of undelivered answers through `journal` (as on dev); what left is the Undo's
+  own rewrite and removal of that journal key (`unjournal`), which nothing called. Not storage: the card's place is the
+  address with a replace carrying `ngNode` (v1.400.0, `ngCardPage`), and the fold writes the closed map's `ngMap` back.
+
+**Runs and bytes (v1.400.0).** On the committed tree, built with `npm run dev:neural:app` (stale worker cores removed), every
+browser run under the build lock with the local config and two workers. Units (`npm run test:units`): 2,160 of 2,160.
+Playwright: the fourteen practice journeys (master-list, practice-card-first, practice-page, practice-card-frame,
+practice-card-over, practice-drawer, practice-mix, master-cloze, practice-order, srs-due, sidebar, gameplan-learning-loop,
+map-cloze-look, last-rolls-places, 238 tests) and the 32 other specs that open Master the game (340): every red above fixed
+and run again green, except last-rolls-places "back from Practise here to a past roll's state", red on dev v1.363.0's own build as
+often (2 of 6 there, 1 of 6 here, the same assertion: a deck's hydration redraws Last rolls after the fold, and the row the
+fold's own draw remembered is spent; not this branch's). practice-card-frame.spec.ts's F4 built and run: red at 1 and 2.
+`@curated`: 63 of 64; the red is bundle-version.spec.ts, whose stamp is the served postscript.js of the last full site build
+(1.357.0; a seat does not run `npm run build`). `npm run ci:validate -- --keep-going`: 27 of 29 steps; the two reds are
+actionlint, not installed on this seat. Eager gzip 399,197 B (dev v1.363.0 399,196, +1; this branch's share +100); deferred raw
+591,788 B (+1,327, all gameplan.js; the ceiling set to the measure in its own commit); the first hand 451,771 B gzip, its core
+418,722 B (the branch as merged, before these answers: 451,789 and 418,740).
+
+**PRACTICE-R1 (7 Dec 2026; the branch's independent reader, one finding fixed here).** THE LIST'S BELT LINE KEEPS PUX1'S
+LOOK. v1.400.0's rewrite of the card's look (`ngMasterLookCSS`, master-list.src.js) dropped every `[data-master-top]` rule
+with the belt line on top of a card (#45). The list still draws that line (a corridor door such as View Collection or Belt
+lessons, the day's goal met, the planner cold), so it fell back to the drawer row's inset (helmet.html `.ng-dr-rank`, 41 px
+left for an icon this page has not, 12 right): its box ran from 70 px against the button's 29 at 1440×900 and 390×844, the
+misfit the owner named on 1 Dec ("left and right margins or padding smaller than the next or previous elements which fits
+strange"). The rules are back, deferred with the rest of the look, at dev's PUX1 values: no side margin, 12 px under, the bar
+at .75, the number 12 px, the line 11.5 px and muted. Pinned by practice-card-first.spec.ts "as it opens…": on the list the
+belt line's left and right edges are the button block's (`[data-master-cta]`; the list shows no count line, so dev's
+reference, the count line, could not serve). Red at both sizes on ad23006b0 ([70, 301] against [29, 313] at 390×631;
+[70, 318] against [29, 330] at 1440×900), green after. NOT COVERED: the line's quieter type is not asserted.
+Runs: practice-card-first 21 of 21; master-list, master-cloze, practice-page, practice-card-over, practice-card-frame,
+belt-row, belt-meter, belt-worn, save-lines 114 of 114; units 2,160 of 2,160. Bytes: eager gzip 399,197 B (unchanged);
+deferred raw 592,086 B (+298 B, gameplan.js 74,614 → 74,912 B; +1,625 B on dev v1.363.0, the ceiling set to the measure in
+its own commit); the first hand 451,771 B gzip, its core 418,722 B (unchanged: gameplan.js is not in it).
+
+**v1.400.0, on dev v1.399.0 (9 Dec 2026).** The lab released (Cobbler, 9 Dec 2026: practice first, as v1.400.0). dev v1.399.0
+(8001486ec: the reader #513, the standing-start plan #523, the hover light #511) merged in (a merge commit, no rebase, no
+squash), the version renumbered in its own commit, then Cobbler's Q4 a, the merge's seams in the specs, route 4 and the inert
+sidebar:
+- **The merge.** Eight files in conflict, each resolved from both sides. app.src.jsx `setDeckOpen`: git rerere replayed a
+  recorded resolution, checked hunk by hunk against both sides: dev's `applyDeckVisibility(keepLit)` (a close from a press on
+  the map keeps what lit it) with this branch's `this._czSync()` alone (`_undoRelease` left with the confirm's Undo, U264 a).
+  practice-page.spec.ts's `door`: the frame's wait (U266 a), then dev's `planSettled` (#523 M1). The archive: dev's entries
+  v1.373.0 to v1.399.0 first, byte for byte, this entry last. budget_docs.json: dev's whole (Q4 a). budget_site.json: dev's
+  note and deferred ceiling, measured again below. build_fingerprint.json: dev's, re-seeded as the last commit. package.json
+  and the lockfile: dev's 1.399.0, then 1.400.0. No caller of the Undo's removed code (`_undoRelease`, `_undoEnd`,
+  `_undoHeld`, `_undoHold`, `_ungradeMoves`, `unjournal`, `journalMark`) is left in neural/src, e2e or tests, and dev's new
+  code names none of the identifiers this branch removed. #523's seams, read where both sides met: the late swap of an
+  untouched session (`_practiceValueLanded`) and More priced when first in view (`_practiceMoreLanded`) run beside the card
+  unchanged; the page's door waits for the frame, then for the plan to settle.
+- **Q4 a.** docs/Neural.md fits dev's 74,017 with no raise: this branch's +5,000 (to 79,017) and its note did not come
+  through the merge, and its own lines were trimmed: Practice's paragraph is two lines, the ≡ sentence it replaced is gone.
+  74,015 of 74,017 with route 4's words. CLAUDE.md 39,592 of 40,000.
+- **The served wire (found this round, no code).** `npm run dev:neural:app` refreshes the served app and its MDP, not the
+  wire beside them: `regenerate_neural_data.py` writes source/quartz/static/neural, and this worktree's source/public copy
+  was a site build of 4 Dec (689 files different, graph-data.json still `links`, before ROOM1's `linkRuns`). The first three
+  slices below ran on it, and the payload gate measured it (eager 401,807 B: graph-data.json alone +4,221 B gzip). Copied
+  across (`cp -a source/quartz/static/neural/. source/public/static/neural/`, no file on one side only); every run and figure
+  from slice C on is on the current wire.
+- **The merge's seams in the specs (STALE SPEC; each old claim run first on the merged build, red, then restated).** PLAN2's
+  journeys (v1.398.0) were written for PUX1's ≡ and the cloze's Done, which this branch took away (#43; #50, #52).
+  plan-start-standing.spec.ts: its press helper opened the list with ≡ (red at all four 1074x796 tests, 240 s waiting for a
+  button no longer drawn) and graded a cloze with Done; now the card's title (route 4: the place's row, a cloze's ⌄, or the
+  open deck's own row) and ›. gameplan-learning-loop.spec.ts "the defender row, opened" read the reason paragraph visible;
+  the row More opens is a card now, which draws its one ask and no reason line: the claim is that row opened (its card), its
+  role and the comparison's reason unchanged. challenges-ui.spec.ts's two keyboard tests reached the list through
+  `masterList`, which now waits for the plan to settle (PLAN2), under the test's paused clock: red at 240 s at both entries;
+  the keyboard's own way is back, as dev's ≡ was: Tab to the card's title, Enter. practice-card-frame.spec.ts test 2: since
+  PLAN2 a new player's day one opens on standing's moves (U270 a), so its first ask was "Guess the moves" (red at "the first
+  ask is a deck's card"); with standing's moves alone marked known the next place's moves came first; its player now knows
+  every seated move (as `knowsPlanMoves` marks them, without the planner, which the test holds), so a deck is asked and test
+  2 keeps the deck's own path (F3, F4).
+- **Route 4: the card's own title unfolds the list** (MEDAL-LAB's recommendation, from the routes critic's missed route;
+  Cobbler, 9 Dec 2026: "do not decide it and do not wait for it: build the route you recommend"). Since #43 an open card had
+  no way to its list (Compare practice choices, Session details & queue, the places, More new cards, Belt lessons) until the
+  day's goal was met. The open place's row, the card's header (#55), is now its disclosure: a quiet ⌄ (the › turned, 18 px)
+  after the place's name in the bar's ink #8f98b5, no border, `aria-expanded="false"`, named "<place>, <side>: show the
+  list". Its press (mouse, touch, Enter or Space) is `_masterList`: the card folds back into the list it came from, that row
+  in place, the session and every answer kept (a shown card stays ungraded and owed, the day's count unmoved), and the focus
+  is on the list's Start/Continue. A "Guess the moves" card hides the header (#78): its place line carries the same ⌄
+  (master-cloze.src.js `.mx-unfold`, drawn, so the line's words are unchanged and master-cloze.spec.ts's "from Mount Bottom?"
+  holds). A card no place row heads (a deck More new cards opened, a loose card) is headed by its deck's own open row, whose
+  › is already turned down and whose press did nothing in practice: it is that card's title (found by
+  plan-start-standing.spec.ts's "after 100 decks": the place's title alone left that card with no way back to More). One
+  capture listener on the drawer's list (`ngMasterUnfold`, master-list.src.js), ahead of the rows' own press, which would
+  open the same place again. The bar stays ‹ Show › (#43), the fold one press (U262 a). Presses from the open card: 1 to the
+  list; 3 to "Compare practice choices" (the title, Session details & queue, Refresh plan).
+- **The dimmed sidebar is inert while practising** (the routes critic's finding). It took no pointer (challenge-ui.css), but
+  its controls stayed Tab stops between the head and the card, a dead "Master the game" row among them. `ngCardFlag` sets
+  `inert` on the explorer's tools, its list and the dossier with the page's marker (asked from `_layoutPane` after each
+  toggle of it; written only on a change), and lifts it with the marker. `inert` hit-tests as pointer-events:none, so a press
+  on the dimmed part still lands on the drawer and folds the card; the head (the logo, the ✕) keeps its presses. From the ✕
+  the next Tab stop is the card's title; Shift+Tab from the card is the title, one press.
+- **Pinned** by practice-list-route.spec.ts (new, 9 tests): the title at 1440x900 by mouse and at 390x631 and 390x844 by
+  touch (its look, its name and state, the bar unchanged, one press to the list with the row in place and the focus on
+  Start/Continue, the session and records kept, then Compare in 3); a shown card left by its title stays ungraded and owed
+  and the fold is still one press on the dimmed (inert) part; the keyboard at 1440x900 (Enter) and 390x844 (Space): from the
+  ✕ the next stop is the title, the sidebar inert, Shift+Tab from the card is the title, the key lists, Enter on Start opens
+  a card, the fold gives the sidebar back; a "Guess the moves" card's ⌄. RED BEFORE: all 9 on the merged build without the
+  route, each at the route's own first claim, every premise before it green ("a disclosure, folded"; the title's press, a
+  <div> under the point; "the next Tab stop after the ✕ is the card's title"; the ⌄'s aria-expanded). Mutants, each alone on
+  the served bundle built with it (sha256), after a green control, the clean build back byte for byte: R4-M1 (the press taken
+  away) 9 of 9 red at "the list shows"; R4-M2 (`inert` dropped) both keyboard tests red at "the next Tab stop after the ✕";
+  R4-M3 (the focus not moved) 6 of 9 red at "the focus is on Start/Continue" (the three "unfolds", both keyboard tests, the
+  ⌄; the "left by its title" three claim no focus). NOT COVERED: the address on the list stays the last card's place (#48's
+  `ngCardPage`, the same for every route); a Belt-lessons shelf card's header (the same row). Still a seam: the journeys'
+  `masterListSeam` (dsl.ts) calls `_masterList` where their helpers met ≡; only this spec, plan-start-standing.spec.ts and
+  challenges-ui.spec.ts press the title.
+- **SLEEP1** (this branch's movers against THE INVENTORY, app.src.jsx). The card's DOM, its frame's `aria-busy`, the ⌄'s
+  list, the inert toggles and the aria written on the title: `dom` (the title's attributes are written with the value already
+  there at rest, which the observer ignores; `inert` only on a change). The sidebar's dim (.2 s) and the article's (.35 s):
+  `css`. The fold, the title's press, the ✕, the goal slab: `input`. The card's look (`_cardLook`), a cloze's flight to its
+  place, #523's late swap: `camera` (a flight's lease) and `dom`. The frame's 3 s lifter (a timer outside `after()`): its DOM
+  change, `dom`. Route 4 adds no transition and no timer. No new waker; map-sleeps.spec.ts at --workers=1 on the final build:
+  28 of 28.
+- **Triage of the other reds.** Every red of the first three slices (slice 1 on the merged build, A, R) is classified.
+  practice-list-route's 9 in slice 1 were its RED BEFORE (the merged build, no route yet). STALE SPEC: the four above. The
+  route's own gap (plan-start-standing's "after 100 decks", the deck's row), closed before its commit. The rest were the
+  seat, not the code (ENVIRONMENT, the stale served wire above): practice-map-press's 17 list-run tests and list-deck's no-gi
+  list (279), at "Element is not attached to the DOM", and gameplan-study-live's two (the plan's last poll); the same tests,
+  unchanged, on the current wire: practice-map-press 38 of 38, list-deck 5 of 5 (slice C), gameplan-study-live 4 of 4 (slice
+  C2). Timing: master-cloze:606 (the "Hover to reveal" premise, out of time while the unit suites ran beside slice A), 16 of
+  16 in slice A2. No REAL BREAK. Dev's own known reds (gameplan-study-live's hit(), #523; legend-search at 768 by touch) did
+  not show in these runs. last-rolls-places "back from Practise here to a past roll's state", looked at once: green in slice
+  A and again in slice A2 (36 of 36).
+- **Stored keys.** None new, none changed.
+
+**Runs and bytes (v1.400.0 on dev v1.399.0).** The unit suites (inside ci:validate): 2,234 of 2,234. One clean build (`npm
+run dev:neural:app`, stale worker cores removed first, the served wire copied from the emit): served neural.js 11a476a2,
+gameplan.js bf363707, neural.css c2902e24; the mutant turn's clean rebuild byte-identical. The practice journeys in slices at
+`--workers=2` on the local config, each its own lock turn under 20 minutes. On the stale wire: slice 1 (the merged build: 79
+passed, 32 red, 5 not run, 17.4 min), slice A (392 passed, 6 red, 13.6 min), slice R (the first route build: 62 passed, 4
+red, 1 skipped, 6.0 min). On the current wire and the final build: slice C (the route's spec, the restated four,
+practice-map-press, list-deck: 97 passed, 1 skipped by design, 2.9 min), slice A2 (29 files: 439 of 439, 10.9 min), slice C2
+(gameplan-study-live, practice-card-first, practice-card-over, practice-mix, practice-tap-plan, start-from,
+weak-spots-acceptance: 51 of 51, 1.5 min). Every spec file the branch changed (30) ran on the final build. map-sleeps.spec.ts
+at `--workers=1` on the final build: 28 of 28. `npm run ci:validate -- --keep-going`: 29 replayed, 27 passed; the two reds
+are the actionlint pair (no binary on this seat). `validate:claudemd` OK. check_payload_budget.py, exit 0: eager gzip 397,586
+B (dev's 397,612, -26; 2,414 B under the 400,000 stop and under the lab's 399,700 line); deferred raw 590,063 B (+3,532 B on
+586,531, all of it gameplan.js: 77,527 -> 79,162 B the card as merged, -> 81,059 B with route 4 and the inert sidebar; the
+ceiling set to the measure in its own commit; 9,937 B of the owner's 600,000 remain). The first hand
+(payload-first-hand.spec.ts, `--workers=1`): 449,958 B gzip, its core 416,888 B (limit 423,209), the artifact restored after.
+Route 4's two pictures (390x631 and 1440x900, the card and its list) were handed to MEDAL-LAB for PRACTICE LIST ROUTES. The
+archive 2,458,350 of 2,463,038, no raise.
+
+**LAB PARITY (10 Dec 2026; the owner: the lab page at 3987 "is what is intended").** One fix round on the parity probe's
+gaps. Each value is the lab's own, measured on its page as a client (its dock hidden, its channel blocked), at 1440x900 and
+390x631:
+- **Fixed.** G8: a "Guess the moves" place line on one line, stepped down 0.5 px at a time from 18 to no less than 12 (#50),
+  with route 4's ⌄ in its width; the ⌄ is 44x44 (was 40x32) and the line is no taller (15.5 px at 390 for "from Standing
+  Position Bottom?"). G11: the deck's own `0 8px 8px` back (the trim e5a0c8b65 took it for dead), so the answers run from
+  x 39 to 320 at 1440 and 39 to 303 at 390 (were 19 px in). G12: the header at x 21, its name at 49, 44 px tall (were 17
+  and 47). G13: the kind tag 11 px under it (was 2). G15: the foot's padding 12px 24px 16px, the bar 25 px in (was 13).
+  G16: a multiple choice's ‹ › 44x48, and once answered › the 64x44 pill (#60, #69; was 56 wide); the cloze keeps #72's.
+  G17: answered rows get a ring only, on the .045 fill (#58 over #54's tints). G18: the pill is "Show article" / "Hide
+  article", its chevron a drawn aria-hidden <i> (#49). G20: the list puts the address and title back to the session's
+  origin, as `_exitStudyTo` does. The map's page goes back with the card's look, so the origin is also the map's page (it
+  stayed on the last card's place). A card's own side (#48) is unchanged.
+- **Pinned** in practice-list-route.spec.ts (13 tests, was 9), each claim citing the lab's value. G12, G15 and G20 are in
+  "unfolds the list"; G11, G13, G16, G17 and G18 are in a new multiple-choice test (G18 at 1440 only). G8 is in the
+  ⌄ test, plus a new 390x631 test on a long place. RED BEFORE: the HEAD sources built, the claims run soft: every claim
+  red at every size (G12 17/47, G13 2, G15 13, G11 19, G16 56, G17 a .1 tint, G18 a glyph in its name, G20 the last
+  card's place, G8 cut). MUTANT: the deck's padding taken away again: G11 red at all three sizes, the other 10 tests green.
+- **Restated.** map-row-way's "a place opened under the pointer" (43f0d119f), red first. The old rules were put back one by
+  one, and only the lab's foot moves the bars: the cloze's bars sit 8 px higher over the list's row, which put the row's
+  centre on a bar's edge. The row is now pressed 8 px above its centre; the claims are unchanged.
+- **Runs** (`--workers=2`, local config, the final build gameplan.js bf854fba). A: the route's spec, practice-card-*,
+  practice-page, 71 of 71. B1: 8 files that grep the changed selectors, 157 of 157. B2: 18 files, 283 passed, 5 skipped by
+  design, 2 red: the premise above and gameplan-study-live. That spec reads neural/dist from the cwd and A to B2 ran from
+  e2e/; from the root it passed 4 of 4. B4: map-row-way restated, 9 of 9. B5: 15 more files that open the card, 195 of
+  195. 10:29 to 11:01, no turn over 12 minutes. `npm run ci:validate -- --keep-going`: 29 replayed, 27 passed, the reds the
+  actionlint pair (no binary on this seat); unit suites 2,234 of 2,234.
+- **Figures.** check_payload_budget.py exits 0: eager gzip 397,588 B (+2). Deferred raw 590,836 B (+773 B, all in
+  gameplan.js), the ceiling set to it in 2df52b5d6. Neural.md 74,015 (not touched), CLAUDE.md 39,592,
+  the archive 2,461,926 of 2,463,038.
+- **Left as is.** A picked trap keeps the plausible ring, the branch's own rule (#54 has none for trap). The multiple choice's
+  foot is 78 px to the lab's 77 (the lab's slab, the belt PR's, sits under it). gen/mid-locked-rows-inert was not run: its
+  config uses a shared fixed port.

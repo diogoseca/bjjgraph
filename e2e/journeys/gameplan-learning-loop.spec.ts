@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { journey } from "../dsl";
+import { journey, masterListSeam } from "../dsl";
 // v1.282.0 (rulings R2, SET1-GO): written when nothing stored meant Classic recall in the sidebar; since then nothing
 // stored is Auto (a new card asks multiple choice), so every journey here states the mode it was written under,
 // Recall, through the DSL (`journey(page, CLASSIC)`), and keeps every assertion.
@@ -136,7 +136,7 @@ async function answerAll(page: any, touch: boolean, again = false) {
 async function hit(page: any, selector: string, touch: boolean) {
   // PUX1: while an ask is open the list (the session's details with it) waits behind ≡ in the navigation; a target of the
   // list not on screen then is reached the way a player reaches it, ≡ first (a target inside the closed details is opened below)
-  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible()) && !(await page.locator("[data-practice-details]").first().isVisible())) await hit(page, "[data-master-list]", touch);
+  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible()) && !(await page.locator("[data-practice-details]").first().isVisible())) await masterListSeam(page);   // (no ≡ since v1.400.0, the owner's lab #43: the list through the doors' seam)
   // Scroll is deliberate here because the reader chose a section. The actual
   // hit still checks the measured centre, opacity and intercepting ancestors.
   const target = page.locator(selector).first();
@@ -348,7 +348,11 @@ test("no-gi defender recommendations retain their actual role and reason", async
   // ranking and opens the first deck it adds. The claim is unchanged: that row keeps its role and the comparison's reason
   await expect(page.locator("[data-plan-more]"), "More new cards keeps the comparison's ranking").toHaveText(/ranked by your study comparison/);
   await hit(page, "[data-plan-more]", isMobile);
-  await expect(page.locator(`[data-gameplan-reason="${key}"]`), "the defender row, opened").toBeVisible();
+  // the row it opens is a CARD since v1.400.0 (Master the game is a card over the sidebar), and the card draws its one ask, no
+  // reason line under it (`ngMasterLookCSS`). Restated on the practice branch's merge of PLAN2: the old claim (the reason
+  // paragraph visible), run first on the merged build, was red with that deck's card open and its reason in the DOM, hidden.
+  // Now: that row, opened (its card shown); its role and the comparison's reason, as before, the next two claims
+  await expect(page.locator(`[data-session-row="${key}"][aria-expanded="true"]`), "the defender row, opened (its card)").toBeVisible();
   // one plain sentence per card (item 9): the role is the row's own subtitle, the reason the provider's
   await expect(page.locator(`[data-session-row="${key}"]`)).toContainText("Defender");
   await expect(page.locator(`[data-gameplan-reason="${key}"]`)).toContainText("defense practice credit");

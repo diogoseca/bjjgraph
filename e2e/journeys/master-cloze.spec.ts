@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { readFileSync, readdirSync } from "node:fs"
 import { resolve } from "node:path"
-import { journey } from "../dsl"
+import { journey, masterListSeam } from "../dsl"
 
 /** THE CLOZE (L2, v1.292.0): a position's moves, asked in Master the game's list. The owner's U198 (a cloze, Show then Hide),
  * U200 (six techniques, six points), U201 b (Bars, and where a move takes you once revealed) and U204 a (a quiet second
@@ -75,6 +75,15 @@ import { journey } from "../dsl"
  *   L2-R2e a card that stays down never leaves "cz"        → at "after Show the cards are still down: the player's own setting"
  *          (the step that reads what each down card carries: "badge" again)
  *   L2-R2f a card turned up before the cloze stays up      → at "a card turned up before the cloze opened is face down again"
+ * SINCE v1.400.0 (the owner's design lab, 3 to 4 Dec 2026; "Guess the moves"): the cloze is a card over the dimmed sidebar,
+ * and L2's own controls are reversed by the owner's newer word. The bars are the real answers, blurred 5 px and out of the
+ * accessibility tree (#50); there is no "Had it?" toggle, no Done, no Next, and no Undo line or "back on …" times (#52, #76):
+ * one action at a time, Show, then ›, and › grades every asked move had, unless Space after Show ("Try again", the old
+ * Hide's button, `data-cz-hide`) hid them again, then none had. Show changes only the blur and the highlight (#72, so no fade);
+ * a cloze met again is hidden again, Show / Hide (#77); only ← → change the card (#61). The tests below keep L2's claims on
+ * what is written and what the map shows, pressed the new way; the ones whose subject is gone are retired with it: Undo's
+ * exactness (L2-k, L2-R1a, L2-R1g, L2-R1i), the line's height at the first tap (L2-R1h), the toggle's target and the fade.
+ * Those mutants are retired with them. The new card's own journeys: practice-card-over.spec.ts.
  * NOT COVERED here: a player on "Multiple choice" (no cloze until L4: tests/practice_queue.test.mjs pins the plan); a player
  *   with no stored answer at all (the plan is the older order until a first answer: cards only); a row lighting its way (L2b S4;
  *   the camera at a cloze is map-cloze-place.spec.ts's); another tab or device taking a confirm in before its Undo; the push itself (a journey's
@@ -91,7 +100,7 @@ const dot = (seat: string) => seat.replace("|", " · ")
 async function press(page: Page, selector: string, what: string, touch: boolean, scroll = true) {
   // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
   // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
-  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await press(page, "[data-master-list]", "≡, the list", touch, false)
+  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await masterListSeam(page)
   if (scroll) await page.locator(selector).first().scrollIntoViewIfNeeded()
   const at = await page.evaluate((sel) => {
     const el = document.querySelector(sel) as HTMLElement | null
@@ -217,7 +226,7 @@ function authored(title: string): [string, number][] | null {
 }
 const rowsOf = (page: Page) => page.locator("[data-cz-row]").evaluateAll((els) => els.map((el) => {
   const q = (s: string) => el.querySelector(s), all = (s: string) => [...el.querySelectorAll(s)]
-  return { kind: el.getAttribute("data-cz-row"), label: el.getAttribute("aria-label"), name: q(".nm")?.textContent || null, bar: !!q(".br"), h: Math.round(el.getBoundingClientRect().height * 10) / 10,
+  return { kind: el.getAttribute("data-cz-row"), label: el.getAttribute("aria-label"), name: q(".nm")?.textContent || null, bar: el.hasAttribute("data-hid"), shy: q(".tw")?.getAttribute("aria-hidden") === "true", h: Math.round(el.getBoundingClientRect().height * 10) / 10,
     line: !!q(".d2"), arrow: !!q(".d2 .ar"), tri: !!q(".d2 .tri"), places: all(".d2 .pl").map((p) => p.textContent), roles: all(".d2 .rt").map((p) => p.textContent),
     or: !!q(".d2 .or"), orRole: !!q(".d2 .or .rt"), over: q(".d2") ? q(".d2")!.scrollWidth > q(".d2")!.clientWidth + 0.5 : false,
     had: el.hasAttribute("data-had"), when: q(".tl")?.textContent || null, tog: q("[data-cz-had]")?.textContent || null }
@@ -234,94 +243,50 @@ for (const touch of [true, false]) {
     test.use(touch ? { viewport: { width: 390, height: 631 }, hasTouch: true, isMobile: true } : { viewport: { width: 1440, height: 900 } })
     const tag = touch ? "touch" : "mouse"
 
-    test(`a cloze of six: bars, Show, Hide keeps the taps and writes nothing, Done writes six and adds six, Undo takes it back exactly (${tag})`, async ({ page }) => {
+    test(`a cloze of six: its answers blurred, Show, Try again writes nothing, › writes the six and adds six (${tag})`, async ({ page }) => {
       const errors: string[] = []
       page.on("pageerror", (e) => errors.push(String(e.message || e)))
       await setup(page)
       await openMaster(page, touch)
       await expect(page.locator('[data-master-row="Mount|Bottom"] small'), "the place says what it owes: its six moves").toHaveText(/^6 due/)
       await openCloze(page, "Mount|Bottom", touch)
-      // BEFORE SHOW: one blank bar a hidden move, the count said, nothing about where any leads
+      // BEFORE SHOW (#50): each asked move's real answer, blurred, out of the accessibility tree, named only as "Hidden move i of 6"
       let rows = await rowsOf(page)
       expect(rows.length, "six rows").toBe(6)
-      for (const r of rows) expect([r.bar, r.name, r.line, r.h], "a bar: no name, no second line, 36 px").toEqual([true, null, false, 36])
-      await expect(page.locator("[data-cloze] .in")).toHaveText("Six moves start here. Say each one to yourself, then Show.Each blank is one move; each counts one toward today's 20.")
-      await expect(page.locator("[data-cloze] .d2"), "the second line is absent before Show").toHaveCount(0)
-      expect(await page.locator("[data-cloze]").innerText(), "no move is named before Show").not.toMatch(/Escape|Roll|Guard|Choke/)
-      const before = await owned(page), stored = await storedWhole(page)
-      // SHOW, some taps, HIDE, SHOW: the taps are kept, and nothing is written
+      rows.forEach((r, i) => expect([r.bar, r.shy, r.label], "a hidden move: blurred, not read out").toEqual([true, true, `Hidden move ${i + 1} of 6`]))
+      const look = await page.locator("[data-cloze] [data-cz-row] .tw").first().evaluate((el) => { const c = getComputedStyle(el); return [c.filter, c.userSelect] })
+      expect(look, "blurred 5 px, and not selectable").toEqual(["blur(5px)", "none"])
+      await expect(page.locator("[data-cloze] .mx-czq"), "the question names the count and the place (#78)").toContainText("Can you guess these 6 moves")
+      await expect(page.locator("[data-cloze] .mx-where")).toHaveText("from Mount Bottom?")
+      const before = await owned(page), tops = await rowTops(page)
+      // SHOW: the blur goes, nothing else moves (#72), and nothing is written
       await press(page, "[data-master-bar] [data-cz-show]", "Show", touch, false)
       rows = await rowsOf(page)
-      for (const r of rows) expect([r.bar, !!r.name, r.h, r.tog], `${r.name}: a name, 44 px, its toggle`).toEqual([false, true, 44, "Had it?"])
-      const names = rows.map((r) => r.name!)
-      // NOTHING MOVES UNDER THE FINGER AT THE FIRST "Had it?" (L2-R1, finding 3: the line over the rows was two lines only
-      // while nothing was tapped, and every row jumped 15 px): each row's top before the first tap, after it, after all four
-      const tops = await rowTops(page), small = await page.locator("[data-cloze] .in small").innerText()
-      for (const i of [0, 1, 2, 4]) {
-        await press(page, `[data-cz-row]:nth-of-type(${i + 2}) [data-cz-had]`, `Had it? on ${names[i]}`, touch, false)
-        if (i === 0) expect(await rowTops(page), "no row moves at the first Had it?").toEqual(tops)
-      }
-      expect(await rowTops(page), "nor at the taps after it").toEqual(tops)
-      expect([small, await page.locator("[data-cloze] .in small").innerText()], "one small line for both states").toEqual(["Nothing tapped = not yet. Hide puts the blanks back.", "Nothing tapped = not yet. Hide puts the blanks back."])
-      const tapped = (await rowsOf(page)).filter((r) => r.had).map((r) => r.name)
-      expect(tapped, "the four tapped rows are gold").toEqual([names[0], names[1], names[2], names[4]])
-      await expect(page.locator("[data-cloze] .in")).toContainText("Tap the ones you had. 4 so far.")
-      await expect(page.locator("[data-master-bar] [data-cz-done]")).toHaveText("Done 4 had")
-      // revealed and not confirmed: Hide or Done first. The foot's ‹ › are off, and the keys do not step off it either
-      expect(await page.locator("[data-master-bar] [data-cz-prev], [data-master-bar] [data-cz-step]").evaluateAll((els) => els.map((e) => (e as HTMLButtonElement).disabled)), "‹ and › are off while the moves are shown and not confirmed").toEqual([true, true])
-      // (one key at a time: → then ← would step off and back, and read the same)
-      for (const k of ["ArrowRight", "ArrowDown", "ArrowLeft", "ArrowUp"]) {
-        await page.keyboard.press(k)
-        await page.waitForTimeout(150)
-        expect(await page.evaluate(() => { const s = (window as W).__neural._session; return [s.czOpen, s.cz.get(s.czOpen).shown] }), `${k} does not step off a cloze that is shown and not confirmed`).toEqual(["Mount|Bottom", true])
-      }
-      await expect(page.locator('[data-cloze="Mount|Bottom"]')).toBeVisible()
-      expect((await rowsOf(page)).filter((r) => r.had).map((r) => r.name), "and the taps are as they were").toEqual(tapped)
-      await press(page, "[data-master-bar] [data-cz-hide]", "Hide", touch, false)
-      expect((await rowsOf(page)).every((r) => r.bar && !r.line), "Hide puts the bars back, and the second lines go at once").toBe(true)
-      expect(await owned(page), "Hide is a view, never a grade: nothing a player owns moved").toEqual(before)
+      for (const r of rows) expect([r.bar, r.shy, !!r.name, r.line], `${r.name}: in sight, named, its second line`).toEqual([false, false, true, true])
+      expect(await rowTops(page), "Show changes nothing but the answers: no row moves").toEqual(tops)
+      expect(await owned(page), "Show is a view, never a grade: nothing a player owns moved").toEqual(before)
+      // one action at a time (#52): the middle is Try again, › leads
+      await expect(page.locator("[data-master-bar] [data-cz-hide]")).toContainText("Try again")
+      await expect(page.locator("[data-master-bar] [data-cz-step]"), "› leads on").toHaveAttribute("data-lead", "")
+      // TRY AGAIN: blurred again, nothing written
+      await press(page, "[data-master-bar] [data-cz-hide]", "Try again", touch, false)
+      expect((await rowsOf(page)).every((r) => r.bar && r.shy), "Try again blurs every answer again").toBe(true)
+      expect(await owned(page), "Try again writes nothing either").toEqual(before)
       await press(page, "[data-master-bar] [data-cz-show]", "Show again", touch, false)
-      expect((await rowsOf(page)).filter((r) => r.had).map((r) => r.name), "Show, Hide, Show keeps the taps").toEqual(tapped)
       expect(await owned(page), "still nothing written").toEqual(before)
-      // DONE: six rows, six of the day's 20
-      await press(page, "[data-master-bar] [data-cz-done]", "Done", touch, false)
+      // ›: six rows, each answered today, none had (the card was hidden again), six of the day's 20
+      await press(page, "[data-master-bar] [data-cz-step]", "›", touch, false)
       const after = await owned(page)
       const wrote = await page.evaluate((d) => { const a = (window as W).__neural; return Object.values(a.moves).flatMap((m: W) => Object.values(m)).filter((r: W) => r[2] === d).map((r: W) => r[3]) }, DAY)
       expect(wrote.length, "a cloze of six writes six rows, each answered today").toBe(6)
-      expect(wrote.filter((x) => x === 1).length, "four of them a Yes").toBe(4)
+      expect(wrote.filter((x) => x === 1).length, "none of them a Yes: Try again was pressed").toBe(0)
       expect(after.done - before.done, "six answers are six of the day's 20").toBe(6)
       expect(JSON.parse(after.journal).length - JSON.parse(before.journal).length, "one journal line an answer").toBe(6)
-      await expect(page.locator("[data-cloze] .gl .gn"), "the gold number: the moves you remember from here").toHaveText("4")
-      await expect(page.locator("[data-cz-plus]")).toHaveText("+6 toward today’s 20")
-      rows = await rowsOf(page)
-      // each row says when it comes back, as the record now holds it: a Yes its row's own due day, a No tomorrow (a Wednesday)
-      const held = await movesOf(page)
-      expect(held.every((m) => !!m.row && m.row[2] === DAY), "premise: the record holds a row answered today for each of the six").toBe(true)
-      expect(new Date(DAY * 864e5).getUTCDay(), "premise: the day of this journey is a Tuesday").toBe(2)
-      expect(rows.map((r) => r.when), "each row says when it comes back").toEqual(rows.map((r, i) => (r.had ? `back in ${held[i].row![0] - DAY} days` : "again on Wednesday")))
-      expect(rows.filter((r) => r.had).every((r, i) => held[rows.indexOf(r)].row![0] - DAY >= 7), "a Yes on a move a week old comes back in a week or more").toBe(true)
       await expect(page.locator("[data-plan-goal]"), "the day's count reads the six").toContainText("6 of 20 today")
       await expect(page.locator("[data-badge-today]"), "and the badge's today counts the six moves").toContainText("Today: 6 of 20")
-      // UNDO'S REACH is at least 44 px each way, measured at its edges (L2-R1, finding 4: the first row covered its lower 8 px)
-      const reach = await page.locator("[data-cloze] .un").evaluate((el) => {
-        const r = el.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2
-        const is = (x: number, y: number) => document.elementFromPoint(x, y) === el
-        return { up: is(cx, cy - 21), down: is(cx, cy + 21), left: is(cx - 21, cy), right: is(cx + 21, cy), corners: [[-21, -21], [21, -21], [-21, 21], [21, 21]].map(([dx, dy]) => is(cx + dx, cy + dy)) }
-      })
-      expect(reach, "Undo is the control 21 px from its centre in every direction (a 44 px reach by elementFromPoint)").toEqual({ up: true, down: true, left: true, right: true, corners: [true, true, true, true] })
-      // UNDO: the last confirm back, byte for byte, and the cloze shown again with its taps
-      await press(page, "[data-cloze] .un", "Undo", touch, false)
-      expect(await owned(page), "Undo restores what a player owns, byte for byte").toEqual(before)
-      expect(await storedWhole(page), "and everything stored, every key, is what it was before Done (the two save times apart)").toBe(stored)
-      expect((await rowsOf(page)).filter((r) => r.had).map((r) => r.name), "the taps are kept").toEqual(tapped)
-      await expect(page.locator("[data-master-bar] [data-cz-done]"), "and Done is offered again").toBeVisible()
-      await press(page, "[data-master-bar] [data-cz-done]", "Done again", touch, false)
-      expect((await owned(page)).done - before.done).toBe(6)
-      // NEXT: the place's row counts what is left, and the next ask opens
-      await expect(page.locator('[data-master-row="Mount|Bottom"] small')).not.toHaveText(/^6 due/)
-      await press(page, "[data-master-bar] [data-cz-next]", "Next", touch, false)
+      // › moved on: the place is left, and its row counts what is left
       await expect(page.locator('[data-cloze="Mount|Bottom"]'), "the place is left").toBeHidden()
-      await expect(page.locator("[data-cloze] .un"), "and its Undo with it").toHaveCount(0)
+      await expect(page.locator('[data-master-row="Mount|Bottom"] small')).not.toHaveText(/^6 due/)
       expect(errors, "no page error").toEqual([])
     })
 
@@ -329,15 +294,15 @@ for (const touch of [true, false]) {
       await setup(page, { goal: 60 })   // a goal that holds all thirty: at 20 the day's goal cuts the third place to two (the journey below)
       await openMaster(page, touch)
       let checked = 0, finishes = 0, seconds = 0, own = 0
-      const way: Record<string, { or: boolean; orRole: boolean; done?: { or: boolean; orRole: boolean } }> = {}
+      const way: Record<string, { or: boolean; orRole: boolean }> = {}
       for (const seat of PLACES) {
         await openCloze(page, seat, touch)
-        await expect(page.locator("[data-cloze] .d2"), `${seat}: no second line before Show`).toHaveCount(0)
+        await expect(page.locator("[data-cloze] [data-cz-row=ask]:not([data-hid])"), `${seat}: no answer in sight before Show`).toHaveCount(0)
         await press(page, "[data-master-bar] [data-cz-show]", "Show", touch, false)
         const rows = await rowsOf(page), held = await movesOf(page)
         expect(rows.length, `${seat}: six rows`).toBe(6)
         for (const [ri, r] of rows.entries()) {
-          expect([r.h, r.line, r.arrow, r.over], `${seat} › ${r.name}: two lines (44 px), its arrow, nothing cut off`).toEqual([44, true, true, false])
+          expect([r.h >= 44, r.line, r.arrow, r.over], `${seat} › ${r.name}: two lines (44 px or more), its arrow, nothing cut off`).toEqual([true, true, true, false])
           const title = held[ri].title, src = SOURCE.get(title)
           expect(src, `${seat} › ${title}: premise: the move has an authored file`).toBeTruthy()
           if (src!.kind === "submission") {   // a submission dealt as a move is its own finish: its triangle and its name, no role
@@ -360,29 +325,18 @@ for (const touch of [true, false]) {
           if (want[1] && want[1][1] >= 25) { seconds++; way[r.name!] = { or: r.or, orRole: r.orRole } } else expect(r.or, `${r.name}: no second place under 25`).toBe(false)
           checked++
         }
-        // after Done the row has its full width: the second place comes back where it fits (its role first to go)
-        await press(page, "[data-master-bar] [data-cz-done]", "Done", touch, false)
-        for (const r of await rowsOf(page)) { expect(r.over, `${r.name}: nothing cut off after Done`).toBe(false); if (way[r.name!]) way[r.name!].done = { or: r.or, orRole: r.orRole } }
+        // graded, as a player leaves it (›): the next row's press opens the next place
+        await press(page, "[data-master-bar] [data-cz-step]", "›", touch, false)
       }
       expect(checked + own, "every row of the five clozes was read").toBe(30)
       expect(checked, "rows checked against their authored table").toBeGreaterThanOrEqual(15)
       expect(finishes, "a row that leads to a finish was among them").toBeGreaterThan(0)
       expect(seconds, "rows with a second place of 25 or more were among them").toBeGreaterThan(0)
-      // WHAT GIVES WAY, IN ORDER: a second place's role never stands where the second place had to go, and (spec.md, measured
-      // at 390x631) beside "Had it?" every two-place row of Mount and Side Control, bottom, gives its second place up
-      for (const [name, w] of Object.entries(way)) {
-        expect(!w.or && w.orRole, `${name}: no role without its place`).toBe(false)
-        if (w.done) expect(!w.or || w.done.or, `${name}: a second place that fits beside the toggle fits the full row too`).toBe(true)
-      }
+      // WHAT GIVES WAY, IN ORDER: a second place's role never stands where the second place had to go. (Since v1.400.0 the row has
+      // no "Had it?" beside it, #52: the row is always at its full width, and the claims about the toggle's room are retired)
+      for (const [name, w] of Object.entries(way)) expect(!w.or && w.orRole, `${name}: no role without its place`).toBe(false)
       console.log("WAY " + tag + " " + JSON.stringify(way))
-      // the longest real row at Mount, bottom ("Mount Escape to Half Guard Back Take": Back Control, top, or Half Guard, bottom),
-      // measured in the app's own face. Beside "Had it?" at 390 the second place's ROLE gives way and the place stays
-      // (spec.md, measured on the drawing's face, has the whole second place go there: the app's face is narrower, and
-      // nothing is cut off, asserted above). After Done the row is whole again: the place and its role.
-      const long = way["Mount Escape to Half Guard Back Take"]
-      expect(long, "premise: the longest real row was among the checked").toBeTruthy()
-      if (touch) expect([long.or, long.orRole], "beside the toggle at 390: the second place's role gives way first").toEqual([true, false])
-      expect(long.done, "after Done the second place and its role are back").toEqual({ or: true, orRole: true })
+      expect(way["Mount Escape to Half Guard Back Take"], "premise: the longest real row was among the checked").toBeTruthy()
     })
 
     // A ROW'S COUNT IS REACHABLE BY ITS OWN PRESS, for moves as for cards (L1-R2's rule): at a goal of 20 the plan asks six
@@ -407,14 +361,14 @@ for (const touch of [true, false]) {
         await press(page, row, "the row that says it owes", touch)
         await expect(page.locator(`[data-cloze="${cut!.seat}"]`), "its cloze opens").toBeVisible()
         const rows = (await rowsOf(page)).filter((r) => r.kind === "ask")
-        expect(rows.every((r) => r.bar), "the press opens blanks to say: never a cloze already confirmed").toBe(true)
+        expect(rows.every((r) => r.bar), "the press opens hidden answers to say: never a cloze already graded").toBe(true)
         expect([rows.length > 0, rows.length <= left], `the press asks moves the row counts (${rows.length} of the ${left} it says)`).toEqual([true, true])
         if (press_ === 0) expect(rows.length, "the first press asks the plan's share").toBe(cut!.asked)
         await press(page, `${bar} [data-cz-show]`, "Show", touch, false)
         const asked = await page.evaluate(() => { const a = (window as W).__neural, s = a._session; return s.cz.get(s.czOpen).rows.filter((r: W) => r.ask).map((r: W) => a.nodes[r.idx].t as string) })
         expect(asked.filter((x) => seen.includes(x)), "no move is asked twice in a day").toEqual([])
         seen.push(...asked)
-        await press(page, `${bar} [data-cz-done]`, "Done", touch, false)
+        await press(page, `${bar} [data-cz-step]`, "›: graded", touch, false)
         left -= rows.length
         if (left > 0) await expect(page.locator(`${row} small`), "the row counts down to what is left").toHaveText(new RegExp("^" + left + " due"))
       }
@@ -424,57 +378,11 @@ for (const touch of [true, false]) {
       expect((await owned(page)).done, "and each was one of the day's answers").toBe(6)
     })
 
-    // UNDO IS EXACT AT A PLACE THAT HAD NO STORED MOVES (L2-R1, the reader's finding 1, 2 of 2): two new moves confirmed at
-    // a place the record holds nothing for, then Undo, left `"<seat>":{}` behind. The ordinary first cloze of any place.
-    test(`new moves at a place the record holds nothing for: Done, then Undo, leaves everything stored as it was (${tag})`, async ({ page }) => {
-      await setup(page, { goal: 60 })   // a goal that reaches past the thirty due moves, to a place with new ones
-      await openMaster(page, touch)
-      const fresh = await page.evaluate(() => {
-        const a = (window as W).__neural, s = a._session, n: Record<string, { seat: string; key: string; n: number }> = {}
-        for (const m of s.plan.moves || []) if (!a.moves[m.key]) { n[m.seat] = n[m.seat] || { seat: m.seat, key: m.key, n: 0 }; if (n[m.seat].key === m.key) n[m.seat].n++ }
-        return Object.values(n).find((x) => x.n >= 2) || null
-      })
-      expect(fresh, "premise: the plan asks two new moves at a place the record holds no move for").not.toBeNull()
-      const stored = await storedWhole(page), bar = "[data-master-dock] [data-master-bar]"
-      expect(JSON.parse(stored), "premise: the stored record holds no such seat").not.toHaveProperty(["bjj-neural-owner:guest:progress", "blob", "moves", fresh!.key])
-      await openCloze(page, fresh!.seat, touch)
-      await press(page, `${bar} [data-cz-show]`, "Show", touch, false)
-      await press(page, "[data-cz-row] [data-cz-had]", "Had it? on the first", touch, false)
-      await press(page, `${bar} [data-cz-done]`, "Done", touch, false)
-      const held = await page.evaluate((k) => Object.keys((window as W).__neural.moves[k] || {}).length, fresh!.key)
-      expect(held, "premise: the confirm made the seat, with its new rows").toBeGreaterThanOrEqual(2)
-      expect(await storedWhole(page), "premise: and it is stored").not.toBe(stored)
-      await press(page, "[data-cloze] .un", "Undo", touch, false)
-      expect(await page.evaluate((k) => k in (window as W).__neural.moves, fresh!.key), "Undo: the seat the confirm made is gone, not left empty").toBe(false)
-      expect(await storedWhole(page), "and everything stored, every key, is what it was (the two save times apart)").toBe(stored)
-    })
+    // (RETIRED v1.400.0, the owner's lab #76: the Undo line went with the tallies after a graded cloze, so L2-R1's two Undo
+    // journeys, "new moves at a place the record holds nothing for: Done, then Undo…" and "the tab hidden while an Undo is
+    // offered…", have no subject left. A grade is final as a card's is; since v1.400.0 nothing holds its push either: the trim took the
+    // hold with `_ungradeMoves`, app.src.jsx `_gradeMoves`.)
 
-    // WHEN THE HOLD ON THE CLOUD PUSH ENDS, THE UNDO IS WITHDRAWN FIRST (L2-R1, the orchestrator's ruling on finding 2): a
-    // hidden tab flushes and pushes, so a confirm could reach the cloud and then be undone here. Back on the tab the
-    // confirm is final: the line has no Undo. (The push itself is tests/progress_owner.integration.test.mjs's, with a
-    // cloud that holds a record; a journey's player is a guest.)
-    test(`the tab hidden while an Undo is offered: back on the tab the confirm is final, the line has no Undo (${tag})`, async ({ page }) => {
-      await setup(page)
-      await openMaster(page, touch)
-      await openCloze(page, "Mount|Bottom", touch)
-      const bar = "[data-master-dock] [data-master-bar]", before = await owned(page)
-      await press(page, `${bar} [data-cz-show]`, "Show", touch, false)
-      await press(page, `${bar} [data-cz-done]`, "Done", touch, false)
-      await expect(page.locator("[data-cloze] .un"), "premise: Undo is offered after Done").toBeVisible()
-      const done = await owned(page)
-      expect(done.done - before.done, "premise: six answers counted").toBe(6)
-      await tabAway(page)
-      await expect(page.locator("[data-cloze] .un"), "back on the tab: the line has no Undo").toHaveCount(0)
-      await expect(page.locator("[data-cz-plus]"), "the result line stands").toHaveText("+6 toward today’s 20")
-      expect(await owned(page), "and the confirm is as it was: nothing taken back").toEqual(done)
-      // the place's own steps still work, and a new confirm elsewhere offers its own Undo
-      await press(page, `${bar} [data-cz-next]`, "Next", touch, false)
-      await expect(page.locator('[data-cloze="Mount|Bottom"]')).toBeHidden()
-    })
-
-    // A MOVE THIS RULESET DOES NOT HOLD IS NEVER HIDDEN AND NEVER LISTED (ruling 1), on the page: in gi 11 seats deal 18
-    // moves the gi game does not price (heel hooks mostly). The planner never asks one (its own guard, a unit); the
-    // cloze's builder has a guard of its own for a row the record holds for one, which would otherwise stand "in sight".
     test(`a move the hand deals and this ruleset's game does not price is never a bar and never in sight (${tag})`, async ({ page }) => {
       await setup(page, { goal: 60 })
       const bare = await page.evaluate((places: string[]) => {
@@ -510,7 +418,9 @@ for (const touch of [true, false]) {
     // The list button's reading was painted into the drawer's row (the first belt row in the page, hidden there), and the
     // row on screen kept the number from when the page opened. A player who knew six moves a place for a YEAR: a "did
     // not" on six of them moves the number by whole points (the record is rigged, never the app).
-    test(`the list's own belt row prints the current number after a cloze's Done, and the number before a confirm after its Undo (${tag})`, async ({ page }) => {
+    // v1.400.0: graded by Show, Try again, Show, › (none had); the card shows no belt line (#45), so the list's own row is the
+    // one read; the Undo half is retired (#76)
+    test(`the list's own belt row prints the current number after a cloze is graded (${tag})`, async ({ page }) => {
       await setup(page, { old: true })
       await openMaster(page, touch)
       const bar = "[data-master-dock] [data-master-bar]"
@@ -521,35 +431,23 @@ for (const touch of [true, false]) {
       await expect.poll(async () => (await row()).n, { timeout: 15_000, message: "premise: the list's own row prints a number" }).toMatch(/^\d{4}$/)
       const A = await row()
       expect([A.on, A.n], "premise: as the page opens, the row on screen prints the current number").toEqual([true, A.now])
-      // DONE at Mount, none had: the number goes down by whole points; back on the list the row reads it
+      // GRADED at Mount, none had: the number goes down by whole points; back on the list the row reads it
       await openCloze(page, "Mount|Bottom", touch)
       await press(page, `${bar} [data-cz-show]`, "Show", touch, false)
-      await press(page, `${bar} [data-cz-done]`, "Done", touch, false)
+      await press(page, `${bar} [data-cz-hide]`, "Try again", touch, false)
+      await press(page, `${bar} [data-cz-show]`, "Show", touch, false)
+      await press(page, `${bar} [data-cz-step]`, "›", touch, false)
       const B = await row()
       expect(Number(B.now), `premise: six "did not" moved the number by a whole point or more (${A.now} → ${B.now})`).toBeLessThan(Number(A.now))
-      // PUX1: the belt line stays on top with a place open (the owner, 1 Dec), and prints the number as it is now
-      await expect.poll(async () => { const r = await row(); return [r.on, r.n] }, { timeout: 15_000, message: "with a place open the belt line is on screen and prints the number after Done" }).toEqual([true, B.now])
-      await press(page, "[data-master-list]", "back to the list", touch, false)
-      await expect.poll(async () => { const r = await row(); return [r.on, r.n] }, { timeout: 15_000, message: "the list's own row prints the number as it is after Done, not as it was when the page opened" }).toEqual([true, B.now])
-      // another place: Done, then Undo: the number is back where it was before THAT confirm (B, not the page's first A)
-      const next = await page.evaluate(() => { const a = (window as W).__neural, s = a._session; return ((s.plan.moves || []).map((m: W) => m.seat as string).find((x: string) => x !== "Mount|Bottom")) || null })
-      expect(next, "premise: the plan asks moves at another place").not.toBeNull()
-      await openCloze(page, next!, touch)
-      await press(page, `${bar} [data-cz-show]`, "Show", touch, false)
-      await press(page, `${bar} [data-cz-done]`, "Done", touch, false)
-      const C = await row()
-      expect(Number(C.now), `premise: this confirm moved the number too (${B.now} → ${C.now})`).toBeLessThan(Number(B.now))
-      await press(page, "[data-cloze] .un", "Undo", touch, false)
-      const U = await row()
-      expect(U.exact, "premise: Undo puts the number back exactly").toBe(B.exact)
-      await press(page, "[data-master-list]", "back to the list", touch, false)
-      await expect.poll(async () => { const r = await row(); return [r.on, r.n] }, { timeout: 15_000, message: "after Undo the list's own row prints the number as it was before that confirm" }).toEqual([true, B.now])
+      await masterListSeam(page)
+      await expect.poll(async () => { const r = await row(); return [r.on, r.n] }, { timeout: 15_000, message: "the list's own row prints the number as it is after the grade, not as it was when the page opened" }).toEqual([true, B.now])
     })
 
     // MOVES BEFORE CARDS AT A POSITION (S0's law), whichever way the place is entered: its row's press opens the cloze
     // (`_masterGo`), and so do the two ways that land on a DECK without a press on the row, ↓ ↑ and the walk after a deck's
     // last answer (`_czEnter`). A player who owes six moves at five places and two cards at two of them, a goal of 60.
-    test(`a place entered from another asks its moves first: by ↓, and by the walk after a deck's last answer (${tag})`, async ({ page }) => {
+    // v1.400.0 (#61): the key is → (↓ no longer pages Master the game), stepping past A's last card
+    test(`a place entered from another asks its moves first: by →, and by the walk after a deck's last answer (${tag})`, async ({ page }) => {
       test.setTimeout(120_000)
       await setup(page, { cards: ["Mount|Bottom", "Side Control|Bottom"], goal: 60 })
       await openMaster(page, touch)
@@ -568,15 +466,14 @@ for (const touch of [true, false]) {
       // A, by its row: its moves first (the row's press), then its cards
       await openCloze(page, A, touch)
       await press(page, `${bar} [data-cz-show]`, "Show", touch, false)
-      await press(page, `${bar} [data-cz-done]`, "Done", touch, false)
-      await press(page, `${bar} [data-cz-next]`, "Next: its cards", touch, false)
+      await press(page, `${bar} [data-cz-step]`, "›: graded, then its cards", touch, false)
       await expect.poll(async () => { const s = await state(); return [s.cloze, s.card, s.seat] }, { message: "premise: A's moves answered, its first card is open" }).toEqual([null, true, A])
-      // ↓ from A's card lands on B's deck: B's moves first, never its card
+      // → past A's last card lands on B's deck: B's moves first, never its card
       await expect.poll(async () => (await state()).idx, { message: "premise: the open deck is the one beside B's" }).toBe(i)
-      await page.keyboard.press("ArrowDown")
-      await expect(page.locator(`[data-cloze="${B}"]`), "↓ onto another place opens its cloze: the moves first").toBeVisible()
+      for (let n = 0; n < 4 && (await state()).seat === A; n++) { await page.keyboard.press("ArrowRight"); await page.waitForTimeout(300) }
+      await expect(page.locator(`[data-cloze="${B}"]`), "→ onto another place opens its cloze: the moves first").toBeVisible()
       expect((await state()).card, "and no card of it is open").toBe(false)
-      expect((await rowsOf(page)).every((r) => r.bar || r.kind === "solid"), "its asked moves are bars: nothing was shown or answered by the key").toBe(true)
+      expect((await rowsOf(page)).every((r) => r.bar || r.kind === "solid"), "its asked moves are hidden: nothing was shown or answered by the key").toBe(true)
       // back to A by its row: its moves are answered, so its cards open; answer them to the deck's last
       await press(page, `[data-master-row="${A}"]`, "A's row again", touch)
       await expect.poll(async () => { const s = await state(); return [s.cloze, s.card, s.seat] }, { message: "premise: A's row opens its card now" }).toEqual([null, true, A])
@@ -593,34 +490,20 @@ for (const touch of [true, false]) {
       await expect(page.locator(`[data-cloze="${B}"]`)).toBeVisible()
     })
 
-    test(`the second line fades in after the name, not at all under reduced motion; the toggle and the name are different targets (${tag})`, async ({ page }) => {
+    // v1.400.0: L2's fade of the second line and the "Had it?" toggle's target are gone (#72, #52): Show takes the blur off,
+    // with a 0.2 s ease, and none under reduced motion; a press on a hidden answer is Show, on a phone too
+    test(`Show takes the blur off: eased, at once under reduced motion; a press on a hidden answer is Show (${tag})`, async ({ page }) => {
       await setup(page)
       await openMaster(page, touch)
       await openCloze(page, "Mount|Bottom", touch)
-      await press(page, "[data-master-bar] [data-cz-show]", "Show", touch, false)
-      const anim = () => page.locator("[data-cloze] .d2").first().evaluate((el) => { const c = getComputedStyle(el); return [c.animationName, c.animationDuration, c.animationDelay, c.animationTimingFunction] })
-      expect(await anim(), "180 ms, ease-out, 120 ms after the name").toEqual(["ngCzIn", "0.18s", "0.12s", "ease-out"])
-      // the toggle and the name are different targets: the point on the name is not the toggle's, and a press there marks nothing
-      const pts = await page.locator("[data-cz-row]").first().evaluate((el) => {
-        const n = el.querySelector(".nm")!.getBoundingClientRect(), t = el.querySelector("[data-cz-had]")!.getBoundingClientRect()
-        const at = (x: number, y: number) => { const e = document.elementFromPoint(x, y); return !!e && !!e.closest("[data-cz-had]") }
-        return { name: { x: n.left + Math.min(20, n.width / 2), y: n.top + n.height / 2 }, tog: { x: t.left + t.width / 2, y: t.top + t.height / 2, w: t.width, h: t.height },
-          onName: at(n.left + Math.min(20, n.width / 2), n.top + n.height / 2), onTog: at(t.left + t.width / 2, t.top + t.height / 2),
-          edges: [[t.left + 3, t.top + 3], [t.right - 3, t.bottom - 3]].map(([x, y]) => at(x, y)) }
-      })
-      expect([pts.onName, pts.onTog, pts.edges], "the name's point is not the toggle; the toggle's centre and corners are").toEqual([false, true, [true, true]])
-      expect(pts.tog.h, "the toggle's target is the row's height").toBeGreaterThanOrEqual(44)
-      expect(pts.tog.w).toBeGreaterThanOrEqual(44)
-      if (touch) await page.touchscreen.tap(pts.name.x, pts.name.y); else await page.mouse.click(pts.name.x, pts.name.y)
-      expect((await rowsOf(page)).filter((r) => r.had).length, "a press on the name marks nothing").toBe(0)
-      if (touch) await page.touchscreen.tap(pts.tog.x, pts.tog.y); else await page.mouse.click(pts.tog.x, pts.tog.y)
-      expect((await rowsOf(page)).filter((r) => r.had).length, "a press on the toggle marks its row").toBe(1)
-      // reduced motion: with the name, without a fade
-      await press(page, "[data-master-bar] [data-cz-hide]", "Hide", touch, false)
+      const tr = () => page.locator("[data-cloze] [data-cz-row] .tw").first().evaluate((el) => { const c = getComputedStyle(el); return [c.transitionProperty, c.transitionDuration] })
+      expect(await tr(), "the blur eases off").toEqual(["filter", "0.2s"])
+      await press(page, "[data-cloze] [data-cz-row] .tw", "a hidden answer", touch, false)
+      expect((await rowsOf(page)).some((r) => r.bar), "a press on a hidden answer is Show").toBe(false)
+      expect((await owned(page)).done, "and writes nothing").toBe(0)
+      await press(page, "[data-master-bar] [data-cz-hide]", "Try again", touch, false)
       await page.emulateMedia({ reducedMotion: "reduce" })
-      await press(page, "[data-master-bar] [data-cz-show]", "Show", touch, false)
-      expect((await anim())[0], "no fade under reduced motion").toBe("none")
-      expect(await page.locator("[data-cloze] .d2").first().evaluate((el) => getComputedStyle(el).opacity)).toBe("1")
+      expect((await tr())[1], "no easing under reduced motion").toBe("0s")
     })
   })
 }
@@ -681,20 +564,21 @@ test.describe("1440x900, mouse: the map beside an open cloze", () => {
     await page.mouse.move(card.x, card.y); await j.advance(400)
     m = await map()
     expect([m.down, m.named], "a pointer on a card turns nothing up and names nothing").toEqual([m.hand, 0])
-    // A BAR UNDER THE POINTER (L2b S4, ruling (a)): the map lights WHERE its move lives, the place and that one orb standing
-    // clear, and singles it out no further: no name, no gold, no hover label, no line, the hand still face down
+    // A HIDDEN MOVE UNDER THE POINTER (L2b S4, ruling (a); since v1.400.0 its blurred answer, #50, where the bar was): the map
+    // lights WHERE its move lives, the place and that one orb standing clear, and singles it out no further: no name, no gold,
+    // no hover label, no line, the hand still face down
     const bar = await page.evaluate(() => {
-      const el = document.querySelector('[data-cz-row="ask"]') as HTMLElement, b = (el.querySelector(".br") as HTMLElement).getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2
+      const el = document.querySelector('[data-cz-row="ask"][data-hid]') as HTMLElement, b = (el.querySelector(".tw") as HTMLElement).getBoundingClientRect(), x = b.left + Math.min(30, b.width / 2), y = b.top + b.height / 2
       return { x, y, i: [...document.querySelectorAll("[data-cz-row]")].indexOf(el), on: el.contains(document.elementFromPoint(x, y)) }
     })
-    expect(bar.on, "premise: the point is on the bar").toBe(true)
+    expect(bar.on, "premise: the point is on the hidden answer").toBe(true)
     await page.mouse.move(bar.x, bar.y); await j.advance(400)
     m = await map()
     const lit = await page.evaluate((i) => {
       const a = (window as W).__neural, L = a._lastLight, c = a._session.cz.get(a._session.czOpen)
       return { move: c.rows[i].idx, L: L ? { k: L.k, moves: L.holes.filter((h: W) => !h.place).map((h: W) => h.i).concat(L.marks.map((x: W) => x.i)), gold: L.marks.filter((x: W) => x.gold).length, way: L.way } : null }
     }, bar.i)
-    expect(lit.L && [lit.L.k, lit.L.moves], "a bar lights where its move lives: that one orb").toEqual([1, [lit.move]])
+    expect(lit.L && [lit.L.k, lit.L.moves], "a hidden move lights where it lives: that one orb").toEqual([1, [lit.move]])
     expect([lit.L!.gold, lit.L!.way], "no gold on it, no line").toEqual([0, null])
     expect([m.down, m.named, m.boxes, m.marks, m.hover], "and still no name, no gold mark, no hover label, the hand face down").toEqual([m.hand, 0, 0, 0, false])
     await page.mouse.move(200, 400)
@@ -708,7 +592,7 @@ test.describe("1440x900, mouse: the map beside an open cloze", () => {
     await press(page, "[data-master-bar] [data-cz-hide]", "Hide", false, false)
     await j.advance(400)
     expect((await map()).down, "Hide turns it down again").toBe(m.hand)
-    await press(page, "[data-master-list]", "back to the list", false, false)
+    await masterListSeam(page)
     await j.advance(400)
     expect(await page.evaluate(() => ((window as W).__neural._optionCards || []).filter((x: W) => x.card.hasAttribute("data-hide")).length), "the place left: the hand is as it was").toBe(0)
     w = await words()
@@ -725,9 +609,12 @@ test.describe("1440x900, mouse: the map beside an open cloze", () => {
     await j.advance(2500)
     const hand = () => page.evaluate(() => {
       const cards = [...document.querySelectorAll('[data-choice-group="you"] .ng-choice-card')] as HTMLElement[]
-      const says = (c: HTMLElement) => { const b = c.querySelector(".ng-choice-badge"); return b && getComputedStyle(b).visibility !== "hidden" ? getComputedStyle(b, "::after").content : "" }
+      // (what the badge says, read from its own rule: since v1.400.0 the owner's lab #48 puts the whole option row away while a
+      // card is open, so its visibility no longer tells the cloze's hiding (data-hide=cz, which says nothing) from that)
+      const says = (c: HTMLElement) => { const b = c.querySelector(".ng-choice-badge"); return b && (c.getAttribute("data-hide") !== "cz" || getComputedStyle(b).visibility !== "hidden") ? getComputedStyle(b, "::after").content : "" }
       return { n: cards.length, down: cards.filter((c) => c.hasAttribute("data-hide") && !c.hasAttribute("data-revealed")).length, up: cards.filter((c) => c.hasAttribute("data-revealed")).length,
-        how: [...new Set(cards.map((c) => c.getAttribute("data-hide")))].sort().join(","), offers: cards.filter((c) => c.hasAttribute("data-hide") && !c.hasAttribute("data-revealed") && /reveal/i.test(says(c))).length }
+        how: [...new Set(cards.map((c) => c.getAttribute("data-hide")))].sort().join(","), offers: cards.filter((c) => c.hasAttribute("data-hide") && !c.hasAttribute("data-revealed") && /reveal/i.test(says(c))).length,
+        away: !!cards[0] && getComputedStyle(cards[0]).visibility === "hidden" }
     })
     const first = () => page.evaluate(() => { const c = document.querySelector('[data-choice-group="you"] .ng-choice-card')!.getBoundingClientRect(); return { x: c.left + c.width / 2, y: c.top + c.height / 2 } })
     const hover = async () => { const c = await first(); await page.mouse.move(c.x, c.y); await j.advance(300); const h = await hand(); await page.mouse.move(200, 400); await j.advance(300); return h }
@@ -756,16 +643,19 @@ test.describe("1440x900, mouse: the map beside an open cloze", () => {
     h = await hand()
     expect([h.down, h.how], "after Show the cards are still down: the player's own setting").toEqual([h.n, "badge"])
     expect(h.offers, "after Show the badge is back on a card that is still down").toBeGreaterThan(0)
-    expect((await hover()).up, "and a hover reveals again").toBe(1)
+    // (a hover after Show, RETIRED v1.400.0: the owner's lab #48 puts the hand away while a card is open; the place closed, below, hovers)
+    expect(h.away, "the hand is put away while the card is open (#48)").toBe(true)
     // Hide: held down by the cloze again; then the place closed: the player's own hand
     await press(page, "[data-master-bar] [data-cz-hide]", "Hide", false, false)
     await j.advance(400)
     h = await hand()
     expect([h.offers, h.how], "Hide: no offer again").toEqual([0, "cz"])
-    await press(page, "[data-master-list]", "back to the list", false, false)
+    await masterListSeam(page)
     await j.advance(400)
     h = await hand()
     expect([h.down, h.how, h.offers > 0], "the place closed: the cards down by the player's setting, the offer back").toEqual([h.n, "badge", true])
     expect((await hover()).up, "and a hover reveals").toBe(1)
+    // (this page's hand is the reader's: since v1.400.0 its article stays away after the card, the owner's lab #48, and its game does not)
+    expect(await page.evaluate(() => getComputedStyle(document.querySelector(".ng-reader")!).visibility), "the article stays away after the card (#48)").toBe("hidden")
   })
 })

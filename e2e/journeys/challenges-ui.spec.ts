@@ -46,7 +46,7 @@ test.describe("Challenges UI", () => {
     await expect(page.locator(".ng-knowledge-header")).toHaveCount(0);
     // v1.242.0: the tabs became the drawer's rows; the view holding this corridor says where you are in the brand (the
     // Path's until v1.287.0, Master the game's since)
-    await expect(page.locator(".ng-drawer-brand")).toHaveText("\u2039 Master the game");
+    await expect(page.locator(".ng-drill[data-practice-page]"), "Master the game is open (before: the brand read ‹ Master the game; v1.400.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card)").toHaveCount(1);
 
     const tracks = page.locator(".ng-track-card");
     await expect(tracks).toHaveCount(5);
@@ -319,7 +319,7 @@ test.describe("Challenges UI", () => {
     // O1 (v1.287.0, SET1 slice B): View Collection opened the Path with the shelf open; the Path left the drawer, and the same
     // shelf sits at the foot of Master the game's corridor, open and scrolled into view
     await reward.locator("[data-reward-collection]").click();
-    await expect(page.locator(".ng-drawer-brand"), "View Collection opens Master the game").toHaveText("\u2039 Master the game");
+    await expect(page.locator(".ng-drill[data-practice-page]"), "View Collection opens Master the game (before: the brand read ‹ Master the game; v1.400.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card)").toHaveCount(1);
     await expect(page.locator("[data-practice-page] [data-rewards-shelf]")).toHaveAttribute("open", "");
     await expect.poll(() => page.evaluate(() => {
       // Master the game scrolls in the drawer's study list (`drillListRef`), not the home list: read the shelf off the screen
@@ -395,8 +395,15 @@ test.describe("Challenges UI", () => {
       // Master the game's corridor opens at the belt you wear (Black here), the earlier ones one press away; the Path drew all five
       await expect(page.locator("[data-practice-page] .ng-track-card[data-track='black']"), "Enter on the row opens the corridor").toHaveCount(1);
       // L1 (v1.290.0): the corridor sits folded under "Belt lessons", the list's last row; the keyboard opens it there first
-      // (PUX1: the page opens on its first card once the plan is in, the list behind ≡: Tab to ≡ and Enter, the keyboard's way)
-      if (await page.locator("[data-master-dock]").isVisible()) { await tabTo("[data-master-list]", "≡, the list"); await page.keyboard.press("Enter"); }
+      // (PUX1: the page opens on its first card once the plan is in, the list behind it. SINCE v1.400.0, the owner's lab #43, the
+      // card has no ≡; since route 4 its own title is the way, or a "Guess the moves" card's ⌄ on its place line: Tab to it and
+      // Enter, the keyboard's way, as dev's ≡ was. Restated on the merge of dev v1.399.0: the seam `masterList` the branch had
+      // put here now waits for the plan to settle (PLAN2), which this test's paused clock never lets happen: run first on the
+      // merged build, red at 240 s at both entries)
+      if (await page.locator("[data-master-dock]").isVisible()) {
+        const unfold = (await page.locator("[data-cloze] [data-master-unfold]").count()) ? "[data-cloze] [data-master-unfold]" : "[data-master-card] [data-master-row][data-on]";
+        await tabTo(unfold, "the card's title, the list"); await page.keyboard.press("Enter");
+      }
       const belts = await tabTo("[data-master-belts]", "Belt lessons");
       await page.keyboard.press("Enter");
       await expect(belts, "Enter unfolds the shelf").toHaveAttribute("aria-expanded", "true");
@@ -404,6 +411,11 @@ test.describe("Challenges UI", () => {
       await expect(black).toHaveAttribute("aria-pressed", "false");
       await page.keyboard.press("Enter");
       await expect(black, "Enter selects the advanced track").toHaveAttribute("aria-pressed", "true");
+      // v1.400.0 (U262 a): over Master the game's card the ✕ folds it, as the dimmed part's press does, the drawer staying
+      // open ("Fold the practice card"); the next ✕ is the drawer's "Close panel"
+      await tabTo(".ng-explorer-close", "Fold the practice card");
+      await page.keyboard.press("Enter");
+      await expect(page.locator("[data-practice-page]"), "Enter on the ✕ folds the card").toHaveCount(0);
       await tabTo(".ng-explorer-close", "Close");
       await page.keyboard.press("Enter");
       await expect(page.locator(".ng-explorer")).toBeHidden();
