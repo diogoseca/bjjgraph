@@ -1786,8 +1786,15 @@ class Component extends DCLogic {
         }, 0);
       };
       this._on(window, "pointerup", () => { if (!paneTouch) release(); }, true);
-      for (const type of ["click", "pointercancel", "touchcancel", "contextmenu", "blur"])
+      for (const type of ["click", "pointercancel", "touchcancel", "contextmenu"])
         this._on(window, type, release, true);
+      // THE WINDOW'S BLUR, NEVER AN ELEMENT'S (PLAN3, v1.399.2). This listener sits in the window's capture phase, which every
+      // element's blur passes through as well, and a mouse press moves focus AT its pointerdown: from v1.230.1 to v1.399.1 the
+      // latch set by that pointerdown was lifted 2 to 6 ms later, so nothing waited for a mouse press. Measured (9 Dec 2026, 4x
+      // CPU, 1440x900): the press on ≡ held across Practice's value landing, `_panePress` false right after the press, the page
+      // drawn again under it, no click, 6 of 6. A finger moves focus at its click, so a tap kept its latch (6 of 6 answered).
+      // Pinned by e2e/journeys/practice-landing-press.spec.ts ("a press on the open card's Show ...")
+      this._on(window, "blur", (e) => { if (e.target === window) release(); }, true);
       drill.addEventListener("touchend", () => { if (moved > 16) release(); }, { passive: true });
     }
     this.mastered = new Set();
@@ -7710,8 +7717,13 @@ class Component extends DCLogic {
       // ... and a plan taken again under an untouched player keeps the row open too (`_practiceGuard`'s `keepOpen`, R409-R1)
       s.idx = first && (s.moved || s.keepOpen) && s.keys.includes(first) ? s.keys.indexOf(first) : 0;
       s.required = s.keys.length;
-      // DRAW2: on the list as it opened (nothing open), in place: its drawn rows are kept; a card open is drawn again (L2)
-      if (s.list && s.rows?.isConnected) this._practiceRefill(s); else this.renderSession();
+      // DRAW2: on the list as it opened (nothing open), in place: its drawn rows are kept; a card open is drawn again (L2), in
+      // place too since PLAN3 (v1.399.2): `renderSession` made the whole page again, so ≡, the button, the belt, Belt lessons,
+      // More new cards and Session details were new elements under the player (PLAN2's value landing, 1 to 9 s after a review
+      // day's open at 4x CPU, took ≡ from under a mouse press). The page is drawn whole only when it is not on screen. Pinned by
+      // e2e/journeys/practice-landing-press.spec.ts ("the value landing keeps the page's controls", both sizes) and
+      // tests/practice_page.test.mjs (R409, "in place, its card open")
+      if (s.rows?.isConnected) this._practiceRefill(s); else this.renderSession();
     } else {
       for (const k of order) if (keys.has(k) && !s.keys.includes(k)) s.keys.push(k);
       s.required = s.keys.length;
@@ -7810,8 +7822,8 @@ class Component extends DCLogic {
       if (this._session !== s || !this._sessionInline() || !p || p.order !== "worth" || !p.value || p.value.status !== "pending" || this._practiceTouched(s)) return;
       const next = this.planSummary();
       if (next.order !== "worth" || !next.value || next.value.status !== "ok") return;
-      // the card card first opened is drawn again at the priced plan's first place (`_practiceAppend` → `renderSession`), its moves
-      // first (L2: plan-start-standing.spec.ts reads "moves at Standing Position"); on the list, the list is refilled in place
+      // the card card first opened is drawn again at the priced plan's first place, in place (`_practiceAppend` → `_practiceRefill`:
+      // the page's controls stay, PLAN3), its moves first (L2: plan-start-standing.spec.ts reads "moves at Standing Position")
       if (s.czOpen != null && R && R.ngClozeClose) R.ngClozeClose(this, s);
       s.cz = null; s.valueFace = null; s.guardFace = undefined;
       s.plan = null; this._practiceAppend(s, next);
@@ -8169,12 +8181,7 @@ class Component extends DCLogic {
     })).observe(more);
     this._practiceCorridor(); this._practiceRows(s);
     // as it opens, nothing is open: the list waits for the press (L1); after it, the open card stays open across a re-render
-    if (!s.list) {
-      // L2: a session drawn again keeps its open cloze (the page's DOM is new, the cloze's answers are the session's); and
-      // a plan landing under an untouched player opens its first place on its cloze, as the button would
-      const i = Math.max(0, Math.min(s.keys.length - 1, s.idx || 0)), R = this._gameplanRuntime;
-      if (!(R && R.ngClozeResume && R.ngClozeResume(this, s, s.moved ? null : this._masterSeatOf(s, s.keys[i])))) this._sessionOpeners[i]?.();
-    }
+    this._practiceReopen(s);
     if (!s.keys.length) {
       const empty = document.createElement("p"); empty.setAttribute("data-session-empty", "1");
       empty.textContent = s.plan ? "Nothing to practise here right now." : this._gameplanLoadState === "failed" ? "Open study plan to retry." : "Loading cards…";
@@ -8185,10 +8192,12 @@ class Component extends DCLogic {
     this._paintGameplanProgress(s);
   }
 
-  // A PLAN LANDING ON THE LIST AS IT OPENED (DRAW2, v1.300.1): the page stays (the belt, the button, the positions' rows,
-  // Belt lessons and its shelf: the same elements, so a press on one is never lost); what the plan decides is filled in:
-  // the session's own cards (hidden under the list until the press), the queue, "Why these decks?", the button's words and
-  // the rows (`_masterPaint`, keyed by place). What `renderSession` resets for the cards is reset here too.
+  // A PLAN LANDING ON THE PAGE (DRAW2, v1.300.1, on the list as it opened; PLAN3, v1.399.2, with a card open as well): the page
+  // stays (the belt, the button, ≡ and the open card's bar, the positions' rows, Belt lessons and its shelf, More new cards,
+  // Session details: the same elements, so a press on one is never lost); what the plan decides is filled in: the session's
+  // own cards, the queue, "Why these decks?", the button's words and the rows (`_masterPaint`, keyed by place); and with a card
+  // open, the card again (`_practiceReopen`, as `_renderPractice` opens it). What `renderSession` resets for the cards is reset
+  // here too.
   _practiceRefill(s) {
     this.deck = null; this.drillEntries = null; this._studyOpen = null; this._inSession = false;
     this._miniReg = {}; this._sessionPaint = {}; this._openMini = null; this._openRow = null; this._focusRow = null;
@@ -8197,6 +8206,7 @@ class Component extends DCLogic {
     s.explanation.replaceChildren(this._gameplanIntro(s));
     this._gameplanProgress(s);
     this._practiceRows(s);
+    this._practiceReopen(s);
     if (!s.keys.length) {
       const empty = document.createElement("p"); empty.setAttribute("data-session-empty", "1");
       empty.textContent = s.plan ? "Nothing to practise here right now." : this._gameplanLoadState === "failed" ? "Open study plan to retry." : "Loading cards…";
@@ -8204,6 +8214,14 @@ class Component extends DCLogic {
     }
     this._masterMode(s);
     this._paintGameplanProgress(s);
+  }
+  // THE OPEN CARD, DRAWN AGAIN (L2): a session drawn again keeps its open cloze (the cards' DOM is new, the cloze's answers are
+  // the session's); and a plan landing under an untouched player opens its first place on its cloze, as the button would.
+  // One place for both draws (`_renderPractice`, `_practiceRefill`), so a landing opens the same card whichever draws it
+  _practiceReopen(s) {
+    if (s.list) return;
+    const i = Math.max(0, Math.min(s.keys.length - 1, s.idx || 0)), R = this._gameplanRuntime;
+    if (!(R && R.ngClozeResume && R.ngClozeResume(this, s, s.moved ? null : this._masterSeatOf(s, s.keys[i])))) this._sessionOpeners[i]?.();
   }
   _practiceRows(s) {
     if (!s.rows?.isConnected) return;
