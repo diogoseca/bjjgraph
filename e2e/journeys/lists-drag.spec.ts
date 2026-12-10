@@ -241,6 +241,9 @@ test("1440 by mouse: a drag lifts the press latch at its start, where the browse
   expect(await latch(), "premise: the press holds the latch").toBe(true);
   await page.mouse.move(from.x + 6, from.y + 4, { steps: 3 });
   await page.mouse.move(to.x, to.y, { steps: 14 });
+  // the last dragover the target's own, as `drag` above has it (LISTDECK1): two small moves at the target
+  await page.mouse.move(to.x + 1, to.y, { steps: 2 });
+  await page.mouse.move(to.x, to.y, { steps: 2 });
   expect(await targets(page), "premise: the item is in the hand, held over Guard").toEqual([T.id]);
   expect(await page.evaluate(() => (window as W).__cancelsStopped), "premise: the browser's pointercancel came, and the app never heard it").toBeGreaterThan(0);
   expect(await latch(), "the drag began: the press is over, and what it held runs").toBe(false);
