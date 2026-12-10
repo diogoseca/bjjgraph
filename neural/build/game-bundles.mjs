@@ -120,7 +120,9 @@ export async function buildGameBundles({ root, build }) {
     + ",createAdapter:ngMdpCreateGameAdapter,expandAsync:ngMdpExpandAsync,registrationKey:ngGameValueRegistrationKey,expansionOptions:" + JSON.stringify(computation.expansion) + "});\n"
     + "ngMdpInstallWorker(self, {...host,solveOptions:" + JSON.stringify(computation.solve) + "});\n";
   mkdirSync(dist, { recursive: true });
-  const common = { bundle: true, minify: true, legalComments: "none", logLevel: "info",
+  // charset utf8 (v1.401.0, LAB BELT SEARCH): every bundle here is an ES module or a worker, which a browser always decodes as
+  // UTF-8, so a "·" ships as itself instead of a \xB7 escape (the same strings, fewer bytes; settings-ui.js already does this).
+  const common = { bundle: true, minify: true, charset: "utf8", legalComments: "none", logLevel: "info",
     absWorkingDir: root, treeShaking: true };
   const core = await buildGameWorkerCore({root,build,joinSources,common,expected});
   // Serial builds share one caller-owned memory reservation.

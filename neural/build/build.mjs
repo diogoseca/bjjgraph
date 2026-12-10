@@ -476,7 +476,7 @@ await build({
 // No import or prefetch until masteryGold is on (or the one-line site policy changes).
 await build({
   entryPoints: [R("src/mastery-gold.src.js")], bundle: true, format: "esm", target: "es2019",
-  minify: true, legalComments: "none", outfile: R("dist/mastery-gold.js"), logLevel: "info",
+  minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/mastery-gold.js"), logLevel: "info",
 });
 
 // The belt drawn (the knot, one line) and the slab's pace (v1.401.0, the owner's U264 a: out of the boot payload). No static
@@ -488,7 +488,7 @@ await build({
 const beltCSS = (await transform(readFileSync(R("src/belt-art.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, ""), { loader: "css", minify: true })).code.trim();
 await build({
   entryPoints: [R("src/belt-art.src.js")], bundle: true, format: "esm", target: "es2019",
-  minify: true, legalComments: "none", outfile: R("dist/belt-art.js"), logLevel: "info",
+  minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/belt-art.js"), logLevel: "info",
   define: { NG_BELT_CSS_BUILD: JSON.stringify(beltCSS) },
 });
 
@@ -510,7 +510,7 @@ await build({
 const READER_ONLY_PROPS = /^(?:teaseDrop|mediaSlot|sortColumns|readingInteraction|gameHomes|renderSerial|tileSizer|pageArticle|leadCells|placeTop|gridW|gameKey|selecting|seating|extract|gameInput|referenceClips|lightReference|highlightReference|syncSections|mediaOrigin|gamePage|splitSections|syncIndex|mediaNext|readingOrder|chromeActive|partEl|roleLinks|ownsMedia|indexBest|held|heldAt|heldY|noticeMap|noticeHome|noticeHeld|holdNotice|armNotice|leaveNotice|closeNotices|dropNotice|undoNotice|dropNotices|swallowing|shields|moveIds|relatedPrinciples|principleWhy|principleLinks|lateLinks|linkSource|tocRow)$/;
 await build({
   entryPoints: [R("src/reader.src.js")], bundle: true, format: "esm", target: "es2019",
-  minify: true, mangleProps: READER_ONLY_PROPS, legalComments: "none", outfile: R("dist/reader.js"), logLevel: "info",
+  minify: true, mangleProps: READER_ONLY_PROPS, legalComments: "none", charset: "utf8", outfile: R("dist/reader.js"), logLevel: "info",
 });
 
 await build({
@@ -522,6 +522,8 @@ await build({
   target: "es2019",
   minify: true,
   legalComments: "none",
+  // NO charset here (measured in LAB BELT SEARCH, v1.401.0): utf8 makes neural.js 870 B smaller raw but 228 B LARGER gzipped,
+  // and the eager line is counted in gzip; the deferred ES modules above and in game-bundles.mjs take it (raw is their measure).
   outfile: R("dist/neural.js"),
   loader: { ".tsx": "tsx" },
   jsx: "automatic",
