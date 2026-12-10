@@ -24,6 +24,10 @@ import { journey } from "../dsl"
  *       (and tests/practice_page.test.mjs, R409: "in place, its card open")
  *   LB  an element's blur lifts the press latch again (the window's capture `blur` releases on any target) → 3
  *   dev 8001486ec, the two together                                                                      → 1 (both sizes), 2, 3
+ * THE HOLD IS PROVEN, NOT ASSUMED (PLAN4, the reader's L1): each held press asserts the landing had not come when it went down
+ * (`landings` 0 right after `mouse.down()`), test 1 takes its controls in the premise's own evaluate (one task of the page's),
+ * and test 2 reads the plan taken after the press (`value` "ok"). Re-run 10 Dec 2026: LA red at 1's "each control is the
+ * element it was before the landing" (both sizes), LB at 3's "the press on Show showed the answer"; never at a hold check.
  * NOT COVERED: a touch held across the landing (a hold of seconds is a long press, not a tap; the probe's 150 ms taps
  * straddling a released landing answered 6 of 6 on dev already); LA alone leaves 2 green (the latch then owes the landing to
  * the press) and LB alone leaves 2 green (≡ is kept in place): 2 is red only with both, as on dev.

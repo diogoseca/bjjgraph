@@ -26215,7 +26215,10 @@ the point's element) meets the same redraw with no press at all, which is why CI
 - `_practiceAppend`: a plan landing on the page draws it in place whenever the page is on screen: DRAW2's refill (v1.300.1,
   until now only on the list as it opened) with a card open too, the card opened again by `_practiceReopen` (the L2 block
   `_renderPractice` had, now one helper for both draws). ≡, the button, the belt, Belt lessons, More new cards and Session
-  details stay the elements they were; the session's cards, the queue and "Why these decks?" are drawn again.
+  details' summary stay the elements they were, and so do the place rows while the set of places is the same. New after a
+  landing: the session's cards and the queue, what Session details holds ("Why these decks?", Refresh plan, the study
+  panel, whose search loses its focus), the place rows when the set of places changes, and the open card's ‹ Show ›. A
+  press on those is kept by the press latch alone (PLAN4's correction, below: the first wording claimed more).
 - the press latch's `blur` lifter releases on the window's own blur only.
 
 **The journey** (e2e/journeys/practice-landing-press.spec.ts, new). Its first draft booted the order fixture and went red at its
@@ -26256,3 +26259,30 @@ for byte after each (cmp), the clean bundle rebuilt last, rc 0):
 
 2 is red only with both faults, as on dev: with LA alone the latch owes the landing to the press, which lands first; with LB
 alone ≡ is kept in place.
+
+**PLAN4: the reader's lows on #525 (verdict MERGE, no High or Medium), one push.**
+- L1: the journey could pass without its hold (a landing in the 50 to 100 ms between the premise read and the press, or
+  between the premise and test 1's second evaluate). Now each held press asserts `landings` 0 right after `mouse.down()`,
+  test 1's controls are taken in the same evaluate as the premise read, and test 2 polls `value` to "ok": the plan is
+  taken after the press (≡ is not a touch). Mutants LA and LB re-run on the new journey, each red at its claim and never at the new hold checks: LA at test 1, both sizes
+  ("each control is the element it was before the landing"), and practice_page's R409; LB at test 3 ("the press on Show
+  showed the answer"); the fix 4 of 4 green.
+- L2: the latch has no expiry (v1.198.2's "a lost pointerup only defers the repaint to the next release anywhere; nothing is
+  dropped", deleted by v1.230.1, is back at the definition with every lifter and what waits). `dragstart` is a lifter now.
+  Probed (headless Chromium, 1440x900, a mouse, no throttle): a native drag of a Your-lists row: pointercancel 2 ms after
+  dragstart lifts the latch; the study panel's `<select>`: pointerup and click reach the page (latch down at 37 ms; a
+  keyboard choice then lands); the drawer's scrollbar (scrollbars shown): the press sets the latch, its pointerup lifts it
+  (126 ms). None stuck past the next press; a headed popup and other browsers not measured. Seen beside it: a job owed with
+  the pointer resting over Explore's list waits for the pointer to leave (`_afterPress`'s hover hold, by design). Chromium's
+  pointercancel makes a real drag unable to show the new lifter, so lists-drag's new test stops that pointercancel in the
+  window's capture phase (registered before the app's listeners) and counts it: the drag is real, and only dragstart can
+  lift the latch. Mutant LD (dragstart out): red at the claim ("the drag began: the press is over"), past both premises (the item in the
+  hand over Guard; the browser's pointercancel came and the app never heard it); lists-drag 7 of 7 green on the fix. Its first
+  draft ended the drag without lists-drag's two small moves at the target and went red at its premise on the fix too.
+- L3: the comments and the PR body named more elements as kept than are; they now say what stays, what is new, and that a
+  press on the new ones is the latch's to keep.
+- L4 (known, not this PR): `_practiceRefill` repeats `renderSession`'s card reset and `_renderPractice`'s empty line, a
+  question answered in two places (§6.5), since DRAW2.
+- L5 (known, not this PR): `ready` → `_refreshGameplanUI` on an empty session and `hydrateDecks().then(_paintGameplanProgress)`
+  rebuild the place rows through `ngMasterSync` without asking the latch; any landing in list mode moves the study form and
+  drops its focus (since DRAW2; since #523 it can come 1 to 9 s after the open).
