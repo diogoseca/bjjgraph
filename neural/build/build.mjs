@@ -214,10 +214,8 @@ const React = {
 ;(globalThis).React = React
 class DCLogic {
   constructor(props) { this.props = props || {}; this.state = {} }
-  setState(u, cb) { Object.assign(this.state, typeof u === "function" ? u(this.state) : u); this.forceUpdate(); if (cb) cb() }
   forceUpdate() { /* template skeleton is static; the app updates the DOM imperatively via refs */ }
   componentDidMount() {}
-  componentDidUpdate() {}
   componentWillUnmount() {}
   renderVals() { return {} }
 }

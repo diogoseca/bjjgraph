@@ -13,7 +13,7 @@
      written by `_syncEdgeFade` (was `_syncTrayFade`) from the live scroll position — the `.ng-stabs[data-fade]` idiom — and
      an edge fades only while a card is hidden past it. mask-image, not an overlay: the cards are
      translucent over the graph. */
-  .ng-optionrow{-ms-overflow-style:none;scrollbar-width:none;--fl:0px;--fr:0px;--fade-w:36px;}
+  .ng-optionrow{scrollbar-width:none;--fl:0px;--fr:0px;--fade-w:36px;}
   /* ONE EARNED FADE, TWO ROWS (v1.217.0): the hand and the landing card's videos row share these
      three rules; each row sets only its own --fade-w. `_syncEdgeFade` writes data-fade for both. */
   .ng-optionrow[data-fade],.ng-landfilm .ng-cliprow[data-fade]{-webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--fl),#000 calc(100% - var(--fr)),transparent);mask-image:linear-gradient(90deg,transparent,#000 var(--fl),#000 calc(100% - var(--fr)),transparent);}
@@ -31,7 +31,7 @@
          over a bright frame.
      Pinned by e2e/journeys/film-row-arrows.spec.ts. */
   .ng-landfilm{--film-inset:15px;--film-fade:45px;}
-  .ng-landfilm .ng-cliprow{margin-inline:calc(-1 * var(--film-inset));padding-inline:var(--film-inset);scrollbar-width:none;-ms-overflow-style:none;--fl:0px;--fr:0px;--fade-w:var(--film-fade);}
+  .ng-landfilm .ng-cliprow{margin-inline:calc(-1 * var(--film-inset));padding-inline:var(--film-inset);scrollbar-width:none;--fl:0px;--fr:0px;--fade-w:var(--film-fade);}
   .ng-landfilm .ng-cliprow::-webkit-scrollbar{display:none;}
   .ng-film-arrow{position:absolute;z-index:2;top:calc(50% - 25px);transition:opacity .15s ease,visibility 0s;}
   .ng-film-arrow[data-off]{visibility:hidden;opacity:0;transition:opacity .15s ease,visibility 0s .15s;}
