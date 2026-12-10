@@ -39,7 +39,9 @@ import { resolve } from "node:path"
  * the card and the film on screen, the key away by `data-away`, not `data-gone`). Only its 1440 mouse form is kept here.
  * HARNESS: frames move only with `j.advance` (test mode arms no rAF loop), so each read pumps one first, and the key's 3 s are
  * pumped frame time; its 0.6 s fade is a CSS transition in wall time, so the hidden state is polled, and a bar that STAYS is read
- * once the slowest fade would be over (`barStays`: a bar put away is still visible through its transition). The DSL serves `{}`
+ * once the slowest fade would be over (`barStays`: a bar put away is still visible through its transition). Past the key's 3 s
+ * the bar's decision is read with its premise from one pumped frame (`barRead`, LEGEND1): the opening's card and article can come
+ * up by wall time after the last pump, and the bar's decision follows them a frame later. The DSL serves `{}`
  * dossiers; the seat-row case routes real ones so the film has its seat row. Red-proof is at the foot of this file.
  */
 
@@ -65,6 +67,23 @@ const barStays = async (page: Page) => {
   return page.evaluate(() => { const b = document.querySelector(".ng-winbar") as HTMLElement; return { away: b.hasAttribute("data-away"), visibility: getComputedStyle(b).visibility } })
 }
 const STAYS = { away: false, visibility: "visible" }
+/** THE BAR'S DECISION AND ITS PREMISE FROM ONE FRAME (LEGEND1, PR #513's L-R3-2; dev's own e2e-full red, 9 Dec 2026). The bar's
+ *  away is written at the top of a frame (`updateUiShift`), so a page that comes up after it, by wall time (the opening's landing
+ *  card waits for the reader to adopt its rows), is decided on the NEXT frame. Measured at 768 by touch on dev 64f06db2e: past
+ *  the key's 3 s the card and the article are on screen in 3 of 3 unloaded runs, the bar under the reader's column and not yet
+ *  away; one frame later WINBAR1 puts it away, which is the CI red, and reading `_mapAlone()` beside that stale decision is red
+ *  every time. So one frame is pumped and the decision ("away"), "the map alone" and "under the column" are read in ONE evaluate,
+ *  then the computed visibility after 0.7 s of real time (the legend's slowest fade is 0.6 s), with no frame in between. */
+const barRead = async (page: Page) => {
+  const at = await page.evaluate(() => {
+    const a = (window as W).__neural
+    a.advance(50)
+    const b = document.querySelector(".ng-winbar") as HTMLElement, g = document.querySelector("[data-reader-body]")?.getBoundingClientRect(), r = b.getBoundingClientRect()
+    return { away: b.hasAttribute("data-away"), alone: a._mapAlone() as boolean, under: !!g && g.width > 0 && r.left < g.right && r.right > g.left }
+  })
+  await page.waitForTimeout(700)
+  return { ...at, visibility: await page.evaluate(() => getComputedStyle(document.querySelector(".ng-winbar")!).visibility) }
+}
 const under = (page: Page) => page.evaluate(() => { const b = document.querySelector(".ng-winbar")!.getBoundingClientRect(), g = document.querySelector("[data-reader-body]")!.getBoundingClientRect(); return b.left < g.right && b.right > g.left })
 /** A point of bare map: the canvas owns it AND the app's own picker (`_updateHover`, the tap's hit test) finds no node there. */
 const emptyMap = (page: Page) => page.evaluate(() => {
@@ -99,7 +118,18 @@ for (const [width, height, touch] of [[1440, 900, false], [768, 1024, true]] as 
       await j.advance(300)
       await expect.poll(() => keyShown(page), { message: "past 3 s the key is hidden" }).toBe("hidden")
       await expect(page.locator(".ng-legendkey"), "and out of the accessibility tree").toBeHidden()
-      expect(await barStays(page), "past the key's 3 s the win bar stays (PR #513 M3: information, not legend)").toEqual(STAYS)
+      // Past the key's 3 s the bar is decided by its own rules, read with their premise from the same frame (`barRead`): on the map
+      // alone it STAYS (PR #513 M3: information, not legend); with a page up (the opening's card and article, by wall time) WINBAR1
+      // decides, away exactly where the bar falls under the reader's column. At 1440 it never does, so the bar stays there either way.
+      // Which branch ran is printed, so a run where the map was never alone is counted, not silent.
+      const read = await barRead(page)
+      console.log(`[legend-search] past the key's 3 s at ${width}: ${read.alone ? "the map alone, the bar STAYS" : `a page up, WINBAR1 (under the column: ${read.under})`}`)
+      if (read.alone) expect({ away: read.away, visibility: read.visibility }, "past the key's 3 s the win bar stays (the map alone: PR #513 M3, information, not legend)").toEqual(STAYS)
+      else {
+        if (width >= 1000) expect(read.under, "premise: at 1440 the bar never falls under the reader's column").toBe(false)
+        expect({ away: read.away, visibility: read.visibility }, `past the key's 3 s the win bar stays except under the reader's column (a page up: WINBAR1 decides; under the column: ${read.under})`)
+          .toEqual({ away: read.under, visibility: read.under ? "hidden" : "visible" })
+      }
       // a landing: the bar stays where it is clear of the reader's grid (1440, beside the index) and is away where it falls under
       // it (768), measured from the boxes (WINBAR1, owner 2026-11-11; winbar-fold.spec.ts pins the 768 half)
       await j.land("Mount Top")
