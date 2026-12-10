@@ -26419,3 +26419,37 @@ ceiling set to the measure in its own commit; 9,937 B of the owner's 600,000 rem
 (payload-first-hand.spec.ts, `--workers=1`): 449,958 B gzip, its core 416,888 B (limit 423,209), the artifact restored after.
 Route 4's two pictures (390x631 and 1440x900, the card and its list) were handed to MEDAL-LAB for PRACTICE LIST ROUTES. The
 archive 2,458,350 of 2,463,038, no raise.
+
+**LAB PARITY (10 Dec 2026; the owner: the lab page at 3987 "is what is intended").** One fix round on the parity probe's
+gaps. Each value is the lab's own, measured on its page as a client (its dock hidden, its channel blocked), at 1440x900 and
+390x631:
+- **Fixed.** G8: a "Guess the moves" place line on one line, stepped down 0.5 px at a time from 18 to no less than 12 (#50),
+  with route 4's ⌄ in its width; the ⌄ is 44x44 (was 40x32) and the line is no taller (15.5 px at 390 for "from Standing
+  Position Bottom?"). G11: the deck's own `0 8px 8px` back (the trim e5a0c8b65 took it for dead), so the answers run from
+  x 39 to 320 at 1440 and 39 to 303 at 390 (were 19 px in). G12: the header at x 21, its name at 49, 44 px tall (were 17
+  and 47). G13: the kind tag 11 px under it (was 2). G15: the foot's padding 12px 24px 16px, the bar 25 px in (was 13).
+  G16: a multiple choice's ‹ › 44x48, and once answered › the 64x44 pill (#60, #69; was 56 wide); the cloze keeps #72's.
+  G17: answered rows get a ring only, on the .045 fill (#58 over #54's tints). G18: the pill is "Show article" / "Hide
+  article", its chevron a drawn aria-hidden <i> (#49). G20: the list puts the address and title back to the session's
+  origin, as `_exitStudyTo` does. The map's page goes back with the card's look, so the origin is also the map's page (it
+  stayed on the last card's place). A card's own side (#48) is unchanged.
+- **Pinned** in practice-list-route.spec.ts (13 tests, was 9), each claim citing the lab's value. G12, G15 and G20 are in
+  "unfolds the list"; G11, G13, G16, G17 and G18 are in a new multiple-choice test (G18 at 1440 only). G8 is in the
+  ⌄ test, plus a new 390x631 test on a long place. RED BEFORE: the HEAD sources built, the claims run soft: every claim
+  red at every size (G12 17/47, G13 2, G15 13, G11 19, G16 56, G17 a .1 tint, G18 a glyph in its name, G20 the last
+  card's place, G8 cut). MUTANT: the deck's padding taken away again: G11 red at all three sizes, the other 10 tests green.
+- **Restated.** map-row-way's "a place opened under the pointer" (43f0d119f), red first. The old rules were put back one by
+  one, and only the lab's foot moves the bars: the cloze's bars sit 8 px higher over the list's row, which put the row's
+  centre on a bar's edge. The row is now pressed 8 px above its centre; the claims are unchanged.
+- **Runs** (`--workers=2`, local config, the final build gameplan.js bf854fba). A: the route's spec, practice-card-*,
+  practice-page, 71 of 71. B1: 8 files that grep the changed selectors, 157 of 157. B2: 18 files, 283 passed, 5 skipped by
+  design, 2 red: the premise above and gameplan-study-live. That spec reads neural/dist from the cwd and A to B2 ran from
+  e2e/; from the root it passed 4 of 4. B4: map-row-way restated, 9 of 9. B5: 15 more files that open the card, 195 of
+  195. 10:29 to 11:01, no turn over 12 minutes. `npm run ci:validate -- --keep-going`: 29 replayed, 27 passed, the reds the
+  actionlint pair (no binary on this seat); unit suites 2,234 of 2,234.
+- **Figures.** check_payload_budget.py exits 0: eager gzip 397,588 B (+2). Deferred raw 590,836 B (+773 B, all in
+  gameplan.js), the ceiling set to it in 2df52b5d6. Neural.md 74,015 (not touched), CLAUDE.md 39,592,
+  the archive 2,461,926 of 2,463,038.
+- **Left as is.** A picked trap keeps the plausible ring, the branch's own rule (#54 has none for trap). The multiple choice's
+  foot is 78 px to the lab's 77 (the lab's slab, the belt PR's, sits under it). gen/mid-locked-rows-inert was not run: its
+  config uses a shared fixed port.
