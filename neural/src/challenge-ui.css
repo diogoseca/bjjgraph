@@ -79,7 +79,8 @@
    THE CARD HAS ONE SIZE ON A SCREEN (v1.400.0, for U266 a's empty frame, answered 7 Dec 2026: "the first
    card fills the frame and nothing jumps"): the sheet is 452 px tall, the room a "Guess the moves" card takes at its cap of
    six moves at 1440x900 in the lab (#38-#82), or the whole room where there is less (a short phone); a longer card scrolls
-   in it, a shorter one leaves the sheet's lower part empty. The bar keeps its 46 px buttons' height when it is empty. While
+   in it, a shorter one leaves the sheet's lower part empty. The bar keeps its 46 px buttons' height when it is empty, 24 px in
+   from the card's sides, 12 over it and 16 under (LAB PARITY: the lab's own foot, 12px 24px 16px; the owner, 10 Dec 2026). While
    the frame waits (`aria-busy`, app.src.jsx `_paintFrame`) what is drawn under it is hidden and cannot scroll. */
 .ng-drill[data-practice-page] { grid-template: auto auto minmax(0,1fr) auto auto / minmax(0,1fr); }
 .ng-drill[data-practice-page] > * { grid-column: 1 / -1; min-width: 0; }
@@ -89,7 +90,7 @@
 .ng-drill[data-practice-page] > :is(.ng-drawer-head, .ng-explorer-tools, .ng-learning-list, .ng-learning-list + div) { opacity: .14; filter: saturate(.3); transition: opacity .2s, filter .2s; }
 .ng-drill[data-practice-page] > :is(.ng-explorer-tools, .ng-learning-list, .ng-learning-list + div) { pointer-events: none; }
 .ng-drill[data-practice-page] > .ng-pane-drillhead + div { grid-row: 3; align-self: end; height: min(100%, 452px); z-index: 2; margin: 8px 12px 0; padding: 12px 16px 14px !important; border: 1px solid rgba(150,170,210,.16); border-bottom: 0; border-radius: 14px 14px 0 0; background: #0b0d18; box-shadow: 0 -14px 30px rgba(0,0,0,.4); min-height: 0; }
-.ng-drill[data-practice-page] > .ng-pane-drillhead + div + div { grid-row: 4; z-index: 2; margin: 0 12px 8px; padding: 10px 12px !important; border: 1px solid rgba(150,170,210,.16); border-top-color: rgba(150,170,210,.1); border-radius: 0 0 14px 14px; background: #0b0d18 !important; }
+.ng-drill[data-practice-page] > .ng-pane-drillhead + div + div { grid-row: 4; z-index: 2; margin: 0 12px 8px; padding: 12px 24px 16px !important; border: 1px solid rgba(150,170,210,.16); border-top-color: rgba(150,170,210,.1); border-radius: 0 0 14px 14px; background: #0b0d18 !important; }
 .ng-drill[data-practice-page]:has([data-goal-slab]) > .ng-pane-drillhead + div + div { margin-bottom: 0; border-bottom: 0; border-radius: 0; }
 .ng-drill[data-practice-page] > .ng-acctwrap { grid-row: 5; z-index: 2; }
 .ng-drill[data-practice-page] .ng-mdock { min-height: 46px; }

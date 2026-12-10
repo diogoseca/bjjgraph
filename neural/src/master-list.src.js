@@ -329,8 +329,10 @@ export const ngMasterLookCSS = (L) =>
   "[data-master-top] .ng-dr-rank-line{font-size:11.5px;color:rgba(154,162,189,.8)}[data-master-top] .ng-dr-rank-line b{color:#c0c7da;font-weight:650}" +
   // THE CARD'S OWN TITLE UNFOLDS THE LIST (v1.400.0, route 4; MEDAL-LAB's recommendation, Cobbler's "build the route you
   // recommend", 9 Dec 2026): the header is a press (`ngMasterUnfold`), its ⌄ quiet after the place's name in the bar's ink, no
-  // border; a "Guess the moves" card's place line carries the same ⌄ (master-cloze.src.js, `.mx-unfold`)
-  C + " .ng-mrow[data-on]{width:100%;margin:0 0 2px;padding:2px 10px;background:none}" + C + " .ng-mrow[data-on] :is(.ng-mchev,.ng-mprog,.ng-mgold,.ng-mbody small){display:none}" +
+  // border; a "Guess the moves" card's place line carries the same ⌄ (master-cloze.src.js, `.mx-unfold`). LAB PARITY (the owner:
+  // 3987 is what is intended, 10 Dec 2026): the row stays where the lab draws it, the list row's own 8 px out on each side and
+  // 4px 8px inside (#55), a 44 px press; its name 28 px in
+  C + " .ng-mrow[data-on]{padding:4px 8px;background:none}" + C + " .ng-mrow[data-on] :is(.ng-mchev,.ng-mprog,.ng-mgold,.ng-mbody small){display:none}" +
   C + " .ng-mrow[data-on] .ng-mbody{display:flex;align-items:center}" + C + " .ng-mrow[data-on] .ng-mname{min-width:0}" +
   C + " .ng-mrow[data-on] .ng-mbody::after{content:'›';flex:none;margin-left:10px;transform:rotate(90deg);font-size:18px;line-height:1;color:#8f98b5}" +
   "@media (hover:hover){" + C + " .ng-mrow[data-on]:hover .ng-mbody::after{color:#c7cde0}}" +
@@ -338,17 +340,21 @@ export const ngMasterLookCSS = (L) =>
   C + " .ng-mnew{font-size:11.5px;font-weight:600;color:#e9cf98}" +
   C + " [data-session-complete]{padding:12px 14px!important}" + C + " [data-session-complete]>div:first-child{display:none}" + C + " [data-session-done-title]{margin-bottom:4px!important}" +
   C + " [data-session-done-title]+div{margin-bottom:8px!important}" + C + " [data-session-complete]>div:has(+button){padding:10px 12px 8px!important;margin-bottom:10px!important}" +
-  P + "section.ng-practice-cards[data-session]{border:0;padding:0 10px}" + P + "section.ng-practice-cards div:focus{outline:none}" + P + "[data-mini-deck]{padding:0!important}" + P + "[data-mini-deck]>div:has(>[data-mini-q]){border:0!important;background:none!important;padding:0 0 4px!important;box-shadow:none!important}" +
+  // LAB PARITY: the deck's own 8 px inside the section's 10 (the eager rule the trim, e5a0c8b65, took for dead), so a multiple
+  // choice stands on the cloze's 26 px sides (#79); its kind tag 11 px under the header, #54's 6 px over it and the 3 px the
+  // lab's tag, an inline box, sat down its line (here a block)
+  P + "section.ng-practice-cards[data-session]{border:0;padding:0 10px}" + P + "section.ng-practice-cards div:focus{outline:none}" + P + "[data-mini-deck]{padding:0 8px 8px!important}" + P + "[data-mini-deck]>div:has(>[data-mini-q]){border:0!important;background:none!important;padding:9px 0 4px!important;box-shadow:none!important}" +
   P + ".mx-kind{font-size:12px;font-weight:500;line-height:1.3;color:#8f98b5;margin:2px 0 6px}" + P + "[data-mini-q]{font-size:17px!important;font-weight:600!important;line-height:1.3!important;color:#f1f3f9!important;letter-spacing:-.005em}" +
   P + "[data-mini-a]{margin-top:12px!important;border:1px solid rgba(150,170,210,.14)!important;border-radius:12px!important;background:rgba(255,255,255,.045)!important;padding:12px 14px!important;font-size:14px!important;line-height:1.45!important;color:#dfe4f0!important}" +
-  // multiple choice (#54): no frame, the answers one line each at one shared size (`ngFitCard`), a letter in a ring
+  // multiple choice (#54): no frame, the answers one line each at one shared size (`ngFitCard`), a letter in a ring; once
+  // answered a ring only, on the rows' plain fill (LAB PARITY: #58's .045 over #54's tints)
   P + "[aria-label='Answer options']{gap:8px!important;margin-top:12px}" +
   P + "[data-practice-mc-opt]{display:block!important;min-height:48px;padding:11px 14px!important;border-radius:12px!important;border:1px solid rgba(150,170,210,.18)!important;background:rgba(255,255,255,.045)!important;font-size:14px!important;font-weight:500;line-height:1.35!important;color:#dfe4f0!important;white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis}" +
   P + "[data-practice-mc-opt]>b{display:inline-grid;place-items:center;vertical-align:middle;width:24px;height:24px;margin:-3px 12px 0 0!important;border-radius:50%;border:1px solid rgba(150,170,210,.3);font-size:11px;font-weight:700!important;color:#9aa6c2!important}" +
   "@media (hover:hover){" + P + "[data-practice-mc-opt]:not([aria-disabled=true]):hover{border-color:rgba(158,163,255,.5)!important;background:rgba(110,140,255,.07)!important}}" + P + "[data-practice-mc-opt][aria-disabled=true]:not([data-mc-result]){opacity:.5}" +
-  P + "[data-mc-result=correct]{border-color:rgba(126,224,168,.7)!important;background:rgba(126,224,168,.1)!important;color:#eafff2!important}" + P + "[data-mc-result=correct]>b{background:#7ee0a8;border-color:#7ee0a8;color:#0f1a14!important}" +
-  P + ":is([data-mc-result=plausible],[data-mc-result=trap]){border-color:rgba(255,150,110,.65)!important;background:rgba(255,130,90,.08)!important}" + P + ":is([data-mc-result=plausible],[data-mc-result=trap])>b{background:rgba(255,150,110,.9);border-color:transparent;color:#1f120c!important}" +
-  P + "[data-mc-result=wrong]{border-color:rgba(255,110,110,.6)!important;background:rgba(255,90,90,.08)!important}" + P + "[data-mc-result=wrong]>b{background:rgba(255,110,110,.9);border-color:transparent;color:#1f0c0c!important}" +
+  P + "[data-mc-result=correct]{border-color:rgba(126,224,168,.7)!important;color:#eafff2!important}" + P + "[data-mc-result=correct]>b{background:#7ee0a8;border-color:#7ee0a8;color:#0f1a14!important}" +
+  P + ":is([data-mc-result=plausible],[data-mc-result=trap]){border-color:rgba(255,150,110,.65)!important}" + P + ":is([data-mc-result=plausible],[data-mc-result=trap])>b{background:rgba(255,150,110,.9);border-color:transparent;color:#1f120c!important}" +
+  P + "[data-mc-result=wrong]{border-color:rgba(255,110,110,.6)!important}" + P + "[data-mc-result=wrong]>b{background:rgba(255,110,110,.9);border-color:transparent;color:#1f0c0c!important}" +
   // the bar (#60, #69, #72, #77): ‹ 44 px, the action, › 56 px, all 46 px tall; the action an outline pill, the way back to
   // the answers ("Try again", "Hide", "Review again") quiet; › a plain arrow until it is what leads on
   B + "{gap:6px;justify-content:space-between}" + B + ">button{height:46px!important;min-height:0;border-radius:999px!important;box-shadow:none!important}" +
@@ -357,10 +363,14 @@ export const ngMasterLookCSS = (L) =>
   B + ">:is(.mr[aria-pressed=false]:not(:disabled),[data-cz-show],[data-cz-peek][aria-pressed=false],[data-mini-got])," + B + ">.mn[data-lead]:not(:disabled)," + B + ":is(:has(>.mr[hidden]),:has(>.mr[aria-pressed=true]))>.mn:not(:disabled){" + L.pill + "}" +
   B + ">:is(.mr[aria-pressed=true],[data-cz-hide],[data-cz-peek][aria-pressed=true],[data-mini-again]){" + L.quiet + "}" + B + ">:is([data-mini-again],[data-mini-got]){font-size:13px!important;white-space:nowrap}" + B + " kbd{font-size:10px!important;opacity:.55!important;border-radius:999px!important}" +
   B + ">.mr:disabled{border:0!important;background:none!important;color:#6f7894!important;font-size:13px!important;font-weight:500!important;opacity:1!important}" +
+  // a multiple choice's own ‹ › (LAB PARITY, #60 and #69): 44×48, and once answered › the 64×44 pill (the cloze keeps #72's)
+  B + ":is(:has(>.mr:disabled),:has(>.mr[hidden]))>:is(.mp,.mn){width:44px!important;height:48px!important}" + B + ":has(>.mr[hidden])>.mn{width:64px!important;height:44px!important}" +
   // the page behind the open card: the landing's card put away (#48), the article page dimmed but its title (#82)
   ON + ":is(.ng-landcard,.ng-landstack,.ng-landnav,.ng-optionrow,.ng-landfilm,.ng-landcard *,.ng-optionrow *,.ng-landfilm *){visibility:hidden!important;pointer-events:none!important}" +
   ON + ":is(#quartz-body .center>:not(.page-header),#quartz-body .center>.page-header>:not(.popover-hint),#quartz-body .center>.page-header>.popover-hint>:not(.article-title),#quartz-body>:not(.center),#sidebar-overlay,body>.search){" + L.dim + ";transition:opacity .35s,filter .35s}" +
-  ".ng-artpill{display:none;position:fixed;bottom:22px;left:calc(180px + 50vw);transform:translateX(-50%);z-index:60;align-items:center;height:36px;padding:0 16px;border-radius:999px;border:1px solid rgba(150,170,210,.24);background:rgba(18,21,38,.86);backdrop-filter:blur(10px);color:#cbd4e6;font:inherit;font-size:13px;font-weight:600;cursor:pointer;pointer-events:auto}" +
+  ".ng-artpill{display:none;position:fixed;bottom:22px;left:calc(180px + 50vw);transform:translateX(-50%);z-index:60;align-items:center;height:36px;padding:0 16px;border-radius:999px;border:1px solid rgba(150,170,210,.24);background:rgba(18,21,38,.86);backdrop-filter:blur(10px);gap:6px;color:#cbd4e6;font:inherit;font-size:13px;font-weight:600;cursor:pointer;pointer-events:auto}" +
+  // its chevron drawn, out of its name (LAB PARITY, #49)
+  ".ng-artpill i{width:7px;height:7px;border-right:1.6px solid;border-bottom:1.6px solid;transform:translateY(-2px) rotate(45deg)}.ng-artpill[data-art-on] i{transform:translateY(2px) rotate(-135deg)}" +
   "@media (min-width:1024px){" + ON + ".ng-artpill:not([hidden]){display:flex}}" +
   // the article stays away after the card (#48), its game does not: once no card is open (Esc, the fold, the list) a running
   // roll's hand, which a page's reader holds, is in sight and playable again (last-rolls-places.spec.ts, "Practise here, Esc, a move")
@@ -383,9 +393,18 @@ function ngFitCard(app) {
 // is not filled with cards) and the article reader is put away (`_putReaderAway`'s "practice" latch, which the fold keeps:
 // the article stays away until you go somewhere else); the map already glides to it and lights it (`_cardLook`, the
 // cloze's `ngClozeMap`). The place: the open cloze's seat, else the open deck's, on the side the card is about.
+// THE LIST GIVES THE ADDRESS BACK (LAB PARITY, v1.400.0, G20): route 4's list is no card, so the address and the title go
+// back to what they were before the card took them (the session's `origin`, as the fold writes them, `_exitStudyTo`), which
+// is also the page the map shows there (the look is the card's, and goes with it); the card's article goes with the card.
+// The next card takes the address again. A page reached meanwhile becomes the origin (`pageArrival`, REFSEARCH-R1).
 function ngCardPage(app, s) {
   const k = s.list ? null : s.czOpen != null ? s.czOpen : s.keys[s.idx || 0], i = k ? app.nodeForKey(k) : -1;
-  const at = i >= 0 ? app._seatMember(i, k.endsWith("|Bottom") ? "bottom" : "top") : -1;
+  const at = i >= 0 ? app._seatMember(i, k.endsWith("|Bottom") ? "bottom" : "top") : -1, o = s.origin;
+  if (s.list && s.pageAt != null) {
+    if (s.artOn) app._putReaderAway("practice");
+    s.pageAt = null; s.artOn = false;
+    if (o) app._writeUrl(o.path, o.mark ? { ngMap: true } : {}, true, o.title);
+  }
   if (at >= 0 && s.pageAt !== at) {
     s.pageAt = at; s.artOn = false;
     app._putReaderAway("practice");
@@ -400,6 +419,7 @@ function ngArticlePill(app, s, at) {
   let p = app._artPillEl;
   if (!p || !p.isConnected) {
     p = app._artPillEl = document.createElement("button"); p.type = "button"; p.className = "ng-artpill"; p.setAttribute("data-card-article", "1");
+    p.innerHTML = '<span></span><i aria-hidden="true"></i>';   // its label, and its chevron drawn (LAB PARITY, #49)
     p.onmousedown = (e) => e.preventDefault();   // a mouse press leaves the keys with the card (Space, ⏎), not on the pill
     (app.__ngRoot || document.body).appendChild(p);
   }
@@ -410,8 +430,9 @@ function ngArticlePill(app, s, at) {
     if (s.artOn) app._readArticle(app._nodeUrlPath(s.pageAt), false, false); else app._putReaderAway("practice");
     ngArticlePill(app, s, s.pageAt);
   };
-  const h = s.artOn ? "Hide article ⌃" : "Show article ⌄";
-  if (p.textContent !== h) p.textContent = h;
+  const h = s.artOn ? "Hide article" : "Show article";
+  if (p.firstChild.textContent !== h) p.firstChild.textContent = h;
+  p.toggleAttribute("data-art-on", !!s.artOn);
   p.hidden = at < 0;
 }
 // "MORE NEW CARDS" (the player's own press for new cards past the plan, ANKI1-R1) lives on the list while cards are asked, so

@@ -29,8 +29,23 @@ import { journey } from "../dsl"
  * title's press taken away (`ngMasterUnfold` returns at once) → all 9 at "the list shows"; R4-M2 `inert` dropped (`ngCardFlag`
  * leaves the sidebar as it is) → both "keyboard…" at "the next Tab stop after the ✕"; R4-M3 the focus not moved (no `focus()`
  * after `_masterList`) → the three "unfolds", both "keyboard…" and the ⌄ at "the focus is on Start/Continue" (6 of 9, 9 Dec).
- * NOT COVERED: the address on the list stays the last card's place (#48's `ngCardPage`; the routes critic's note, shared by
- * every route); a Belt-lessons shelf card's header (it is the same row, `data-master-card="shelf"`).
+ * NOT COVERED: a Belt-lessons shelf card's header (it is the same row, `data-master-card="shelf"`).
+ * LAB PARITY (v1.400.0; the owner, twice on 10 Dec 2026: the lab page at http://localhost:3987/, an older build with the
+ * design patches on, "is what is intended"; a parity probe compared it with this build at 1440x900 and 390x631). Each claim
+ * below carries the lab's value, measured on the lab's own page as a client (its dock hidden, its channel blocked):
+ *   G8  a "Guess the moves" card's place line on one line, its size stepping from 18 px down to 12 (#50), route 4's ⌄ in its
+ *       width, the ⌄ a 44 px tall press (it was 40x32) that makes the line no taller ("from Standing Position Bottom?" at 390:
+ *       15.5 px; at 1440 16 px);
+ *   G11 the multiple choice's question and answers 27 px in from the sheet (x 39 to 320 at 1440, 39 to 303 at 390): the deck's
+ *       own 8 px, the rule the trim (e5a0c8b65) took for dead;
+ *   G12 the header row 9 px in (x 21), its name 37 px in (x 49), 44 px tall;   G13 the kind tag 11 px under it;
+ *   G15 the bar 25 px in from the card's sides, the foot's padding 12px 24px 16px;
+ *   G16 a multiple choice's ‹ › 44x48, and once answered › the 64x44 outline pill (#60, #69);
+ *   G17 the answered rows keep the plain fill (#58 over #54's tints), a ring only;
+ *   G18 the pill named "Show article" / "Hide article", its chevron drawn and out of its name (#49);
+ *   G20 the list gives the address and the title back to the session's origin, as the fold does (it was the last card's).
+ * RED BEFORE (10 Dec, the HEAD build 15c27e270, every LAB PARITY claim run soft so each one reports): all red, at every size
+ * it runs at; MUTANT (built, served bundle by sha256): the deck's padding taken away again → G11 red at all three sizes.
  */
 
 type W = any
@@ -56,12 +71,13 @@ async function press(page: Page, selector: string, what: string, touch: boolean)
   else await page.mouse.click(at.x, at.y)
 }
 
-/** the fixture player (owed cards at 8 positions) who knows the plan's moves, so the first ask is a card */
-async function cards(page: Page) {
+/** the fixture player (owed cards at 8 positions) who knows the plan's moves, so the first ask is a card (`mode` "mc": a
+ *  multiple-choice card, the setting's own writer, as answer-mode.spec.ts presses it) */
+async function cards(page: Page, mode: "classic" | "mc" = "classic") {
   const { orderFixture } = await import("../../tests/_practice_order_fixture.mjs")
   const fx = orderFixture(SERVED)
   await page.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d }, fx.day)
-  const j = journey(page, { answerMode: "classic" } as const)
+  const j = journey(page, { answerMode: mode })
   await j.boot("/", { initialState: { ...fx.blob, explored: [...fx.heavy, ...fx.light] } })
   await ready(page)
   for (let i = 0; i < 12 && (await page.evaluate(() => (window as W).__neural.currentPos == null)); i++) await j.advance(1000)
@@ -70,9 +86,9 @@ async function cards(page: Page) {
   await j.knowsPlanMoves()
   return j
 }
-/** practice-card-over.spec.ts's player: six moves due at three places, so the first ask is a "Guess the moves" card */
-async function moves(page: Page) {
-  const PLACES = ["Side Control|Bottom", "Mount|Bottom", "Closed Guard|Bottom"]
+/** practice-card-over.spec.ts's player: six moves due at three places, so the first ask is a "Guess the moves" card (or at
+ *  the places given) */
+async function moves(page: Page, PLACES = ["Side Control|Bottom", "Mount|Bottom", "Closed Guard|Bottom"]) {
   await page.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d }, 20774)
   const j = journey(page, { answerMode: "classic" })
   await j.boot("/", { initialState: { v: 2, explored: PLACES } })
@@ -129,12 +145,36 @@ const listed = (page: Page, seat: string) => page.evaluate((k) => {
     focus: f ? (f.matches("[data-master-start]") ? "start" : f.tagName.toLowerCase() + "." + f.className) : "none", card: document.querySelectorAll("[data-master-card]").length }
 }, seat)
 
+/** LAB PARITY (the owner, twice on 10 Dec 2026: the lab page at 3987 "is what is intended"): the open card measured from its
+ *  sheet's edges, in CSS px, against what the lab draws at 1440x900 and 390x631 (measured on the lab's own page, as a client,
+ *  10 Dec): the header row (its left, its name's left, its height), the kind tag's gap under it, the question and each answer
+ *  (left and right), the bar (left and right) and the foot's padding, ‹ and › (width, height), › once answered, every
+ *  answer row's fill and result */
+const geom = (page: Page) => page.evaluate(() => {
+  const vis = (e: Element | null | undefined) => !!e && (e as HTMLElement).offsetParent !== null && e.getBoundingClientRect().height > 0
+  const first = (q: string) => [...document.querySelectorAll(q)].find(vis) as HTMLElement | undefined
+  const sheet = first(".ng-drill > .ng-pane-drillhead + div")!.getBoundingClientRect(), r1 = (v: number) => Math.round(v * 10) / 10
+  const X = (e: Element | null | undefined) => { if (!e) return null; const r = e.getBoundingClientRect(); return [r1(r.left - sheet.left), r1(sheet.right - r.right)] }
+  const WH = (e: Element | null | undefined) => { if (!e) return null; const r = e.getBoundingClientRect(); return [r1(r.width), r1(r.height)] }
+  const header = first(".ng-drill [data-master-card] .ng-mrow[data-on]"), kind = first(".ng-drill [data-mini-deck] .mx-kind"), dock = first(".ng-drill > .ng-pane-drillhead + div + div")
+  const opts = [...document.querySelectorAll(".ng-drill [data-practice-mc-opt]")].filter(vis), next = first(".ng-drill [data-master-bar] > .mn")
+  return {
+    header: header ? [X(header)![0], X(header.querySelector(".ng-mname"))![0], r1(header.getBoundingClientRect().height)] : null,
+    kindGap: header && kind ? r1(kind.getBoundingClientRect().top - header.getBoundingClientRect().bottom) : null,
+    question: X(first(".ng-drill [data-mini-q]")), answers: opts.map((o) => X(o)),
+    bar: X(first(".ng-drill [data-master-bar]")), footPad: dock ? getComputedStyle(dock).padding : null,
+    prev: WH(first(".ng-drill [data-master-bar] > .mp")), next: WH(next), nextRing: next ? getComputedStyle(next).borderTopColor : null,
+    fills: opts.map((o) => getComputedStyle(o).backgroundColor), results: opts.map((o) => o.getAttribute("data-mc-result")),
+  }
+})
+
 for (const v of [{ w: 1440, h: 900, touch: false }, { w: 390, h: 631, touch: true }, { w: 390, h: 844, touch: true }]) {
   test.describe(`${v.w}x${v.h}, ${v.touch ? "touch" : "mouse"}`, () => {
     test.use(v.touch ? { viewport: { width: v.w, height: v.h }, hasTouch: true, isMobile: true } : { viewport: { width: v.w, height: v.h } })
 
     test(`the card's title unfolds the list in one press, the session kept; Compare in 3 (${v.w}x${v.h})`, async ({ page }) => {
       const j = await cards(page)
+      const origin = await page.evaluate(() => ({ path: location.pathname, title: document.title }))
       await open(page, j, v.touch)
       const t = await title(page)
       expect(t.seat, "premise: the open place's row heads the card").not.toBeNull()
@@ -146,9 +186,13 @@ for (const v of [{ w: 1440, h: 900, touch: false }, { w: 390, h: 631, touch: tru
       expect(t.afterName, "the ⌄ stands after the place's name, inside the title").toBe(true)
       expect(t.bar, "the bar stays exactly ‹ Show › (#43)").toEqual(["‹", "action", "›"])
       expect(t.list, "no list button (#43)").toBe(0)
+      const g = await geom(page)
+      expect(g.header, "LAB PARITY (G12): the header row where the lab draws it, 9 px in from the sheet's edge (x 21), its name 37 px in (x 49), a 44 px press").toEqual([9, 37, 44])
+      expect([g.bar, g.footPad], "LAB PARITY (G15): the bar 25 px in from the card's sides, the foot's padding the lab's 12px 24px 16px").toEqual([[25, 25], "12px 24px 16px"])
       const before = await kept(page)
       await press(page, TITLE, "the card's title", v.touch)
       await expect.poll(async () => (await listed(page, t.seat!)).list, { message: "the list shows" }).toBe(true)
+      expect(await page.evaluate(() => ({ path: location.pathname, title: document.title })), "LAB PARITY (G20): the list gives the address and the title back, as the fold does (the session's origin, the page the map shows)").toEqual(origin)
       const l = await listed(page, t.seat!)
       expect(l.card, "the card folded back into the list").toBe(0)
       expect(l.belts, "the list's own rows are on screen (Belt lessons)").toBe(true)
@@ -185,6 +229,33 @@ for (const v of [{ w: 1440, h: 900, touch: false }, { w: 390, h: 631, touch: tru
       expect(await page.evaluate((yy) => (document.elementFromPoint(60, yy) as HTMLElement).className, y), "the dimmed (inert) part under the pointer is the drawer itself").toContain("ng-drill")
       if (v.touch) await page.touchscreen.tap(60, y); else await page.mouse.click(60, y)
       await expect(page.locator("[data-practice-page]"), "one press folds the card").toHaveCount(0)
+    })
+
+    test(`LAB PARITY: a multiple-choice card as the lab draws it, before and after its answer (${v.w}x${v.h})`, async ({ page }) => {
+      const j = await cards(page, "mc")
+      await open(page, j, v.touch)
+      await expect(page.locator(".ng-drill [data-mini-deck] .mx-kind"), "premise: a multiple-choice card is open").toHaveText("Multiple choice")
+      // the card's own arrival (its deck slides up 0.26 s, `animation` inline) done, as the lab was measured
+      await page.waitForFunction(() => { const d = document.querySelector(".ng-drill [data-master-ask] [data-mini-deck]"); return !!d && d.getAnimations().every((x) => x.playState !== "running") })
+      const g = await geom(page)
+      expect(g.answers.length, "premise: its answers are drawn").toBeGreaterThan(1)
+      expect([g.question, ...g.answers], "LAB PARITY (G11): the question and every answer 27 px in from the sheet's sides (x 39 to 320 at 1440, 39 to 303 at 390), on the cloze's own").toEqual(Array(1 + g.answers.length).fill([27, 27]))
+      expect(g.kindGap, "LAB PARITY (G13): the kind tag 11 px under the header").toBe(11)
+      expect([g.prev, g.next], "LAB PARITY (G16): ‹ and › 44x48 before the answer").toEqual([[44, 48], [44, 48]])
+      const plain = g.fills[0]
+      await press(page, ".ng-drill [data-practice-mc-opt]", "the first answer", v.touch)
+      await expect.poll(async () => (await geom(page)).results.filter(Boolean).length, { message: "answered" }).toBeGreaterThan(0)
+      const a = await geom(page)
+      expect([a.prev, a.next, a.nextRing], "LAB PARITY (G16): once answered ‹ stays 44x48 and › is the 64x44 outline pill (#60, #69)").toEqual([[44, 48], [64, 44], "rgba(241, 243, 249, 0.7)"])
+      expect(a.fills.filter((_, i) => a.results[i]), "LAB PARITY (G17): the right row and the picked one keep the plain fill, a ring only").toEqual(a.results.filter(Boolean).map(() => plain))
+      if (v.touch) return
+      // the desktop's "Show article" pill (#49): its words are its name, its chevron drawn and hidden from it
+      const pill = page.locator("[data-card-article]")
+      const chevron = () => pill.evaluate((p) => { const i = p.querySelector(":scope > [aria-hidden=true]"), cs = i && getComputedStyle(i); return cs ? [cs.borderTopStyle, cs.borderRightStyle, cs.borderBottomStyle, cs.transform !== "none"] : null })
+      await expect(pill, "LAB PARITY (G18): named \"Show article\", no glyph in its name").toHaveAccessibleName("Show article")
+      expect(await chevron(), "LAB PARITY (G18): its chevron drawn (two sides of a turned box), out of the accessibility tree").toEqual(["none", "solid", "solid", true])
+      await press(page, "[data-card-article]", "Show article", false)
+      await expect(pill, "LAB PARITY (G18): then \"Hide article\"").toHaveAccessibleName("Hide article")
     })
   })
 }
@@ -231,6 +302,19 @@ for (const v of [{ w: 1440, h: 900, key: "Enter" }, { w: 390, h: 844, key: "Spac
   })
 }
 
+/** the "Guess the moves" card's place line (LAB PARITY, G8; the lab's #50, cloze-blurred: "always on one line: its size steps
+ *  down from the question's until it fits (never under 12px)"): it fits beside route 4's ⌄ (no ellipsis), at a size from 18
+ *  down to 12, its height its text's own (1.35 × its size: the ⌄ makes it no taller), and the ⌄ a press 44 px tall (the points
+ *  21 px over and under its centre are the ⌄'s) */
+const FITS = { fits: true, size: true, line: true, press: [true, true] }
+const placeLine = (page: Page) => page.evaluate(() => {
+  const w = document.querySelector("[data-cloze] .mx-where") as HTMLElement, t = w.firstElementChild as HTMLElement, b = w.querySelector("[data-master-unfold]") as HTMLElement
+  const px = parseFloat(getComputedStyle(w).fontSize), r = b.getBoundingClientRect(), x = r.left + r.width / 2, c = r.top + r.height / 2
+  const on = (d: number) => { const e = document.elementFromPoint(x, c + d); return !!e && (e === b || b.contains(e)) }
+  return { fit: { fits: t.scrollWidth <= t.clientWidth + 1, size: px >= 12 && px <= 18, line: Math.abs(w.getBoundingClientRect().height - px * 1.35) < 1, press: [on(-21), on(21)] },
+    px, text: w.textContent, x, y: c }
+})
+
 test.describe("a Guess the moves card", () => {
   test.use({ viewport: { width: 1440, height: 900 } })
 
@@ -250,6 +334,7 @@ test.describe("a Guess the moves card", () => {
     expect(at.glyph, "the same ⌄").toBe('"›"')
     expect(at.ink, "in the bar's ink").toBe("rgb(143, 152, 181)")
     expect(at.where, "the place line's words are unchanged (the ⌄ is drawn)").toMatch(/^from .+\?$/)
+    expect((await placeLine(page)).fit, "LAB PARITY (G8): the place line on one line at 18 px down to 12 (#50), the ⌄'s box in its width; the ⌄ a 44 px tall press that makes the line no taller").toEqual(FITS)
     // Show, then leave by the ⌄: the moves stay ungraded and owed
     await press(page, "[data-cz-show]", "Show", false)
     await j.advance(300)
@@ -260,5 +345,24 @@ test.describe("a Guess the moves card", () => {
     expect(l.row, "the place's row is in the list").toBe(true)
     expect(l.focus, "the focus is on Start/Continue").toBe("start")
     expect(await kept(page), "the moves ungraded, the day's count unchanged").toEqual(before)
+  })
+})
+
+test.describe("a Guess the moves card at 390x631, its place a long one", () => {
+  test.use({ viewport: { width: 390, height: 631 }, hasTouch: true, isMobile: true })
+
+  test("LAB PARITY (G8): \"from Standing Position Bottom?\" steps down to one line beside the ⌄, and a tap 18 px under the ⌄'s centre lists", async ({ page }) => {
+    // moves due at one place away from standing: PLAN2's day starts standing, so the first cloze asks Standing Position's
+    // new moves, whose line is 261 px at 18 px where 234 are left beside the ⌄ (measured on the HEAD build, 10 Dec)
+    const j = await moves(page, ["Leg Drag Control|Bottom"])
+    await open(page, j, true, true)
+    const seat = await page.evaluate(() => (window as W).__neural._session.czOpen as string)
+    expect(seat, "premise: the cloze asks at Standing Position, bottom").toBe("Standing Position|Bottom")
+    const p = await placeLine(page)
+    expect(p.text, "premise: its words").toBe("from Standing Position Bottom?")
+    expect(p.fit, "LAB PARITY (G8): the long place line on one line, stepped down (18 px does not fit at 390), the ⌄ in its width and 44 px tall").toEqual(FITS)
+    expect(p.px, "stepped down from the question's 18 px").toBeLessThan(18)
+    await page.touchscreen.tap(p.x, p.y + 18)
+    await expect.poll(async () => (await listed(page, seat)).list, { message: "LAB PARITY (G8): a tap in the ⌄'s 44 px, outside its old 32, lists" }).toBe(true)
   })
 })

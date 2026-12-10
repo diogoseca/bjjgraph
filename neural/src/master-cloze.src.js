@@ -317,9 +317,17 @@ function ngClozeHTML(app, c) {
 }
 // WHAT GIVES WAY (spec.md), measured after layout: the second place's role, then the second place; only then may the first
 // place's name end in an ellipsis. The arrow and the first role never go.
+// THE PLACE LINE ON ONE LINE (LAB PARITY, v1.400.0; the owner, 10 Dec 2026: the lab at 3987 is what is intended; its #50):
+// "from <place> <side>?" steps down from the question's size by half a pixel until it fits beside the ⌄ (route 4's, whose
+// box is in the line's own width), never under 12 px; only past that does it end in an ellipsis
 function ngClozeFit(c) {
   const host = c.host;
   if (!host || !host.isConnected) return;
+  const w = host.querySelector(".mx-where"), t = w && w.firstChild;
+  if (t && t.clientWidth) {
+    w.style.fontSize = "";
+    for (let px = parseFloat(getComputedStyle(w).fontSize); px > 12 && t.scrollWidth > t.clientWidth + 0.5; ) w.style.fontSize = (px -= 0.5) + "px";
+  }
   for (const [i, el] of [...host.querySelectorAll("[data-cz-row]")].entries()) {
     const r = c.rows[i], line = el.querySelector(".d2");
     if (!line || !r) continue;
@@ -334,7 +342,8 @@ function ngClozeFit(c) {
 const NG_CLOZE_CSS = "[data-master-ask][data-cz]>:not([data-cloze]){display:none !important}" +
   ".ngz{padding:0 10px 6px;outline:none}.ngz .mx-kind{display:flex;align-items:center;justify-content:space-between}" +
   ".ngz .mx-czq{margin:0 0 12px;font-size:18px;font-weight:600;line-height:1.35;letter-spacing:-.01em;color:#f3f5fa}.ngz .mx-where{display:flex;align-items:center;font-weight:500;color:#8f98b5}.ngz .mx-where>span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ngz .mx-where b{font-weight:700;color:#f3f5fa}" +
-  ".ngz .mx-unfold{flex:none;width:40px;height:32px;min-height:0;margin:-4px -10px -4px 0;padding:0;border:0;background:none;color:#8f98b5;font:inherit;cursor:pointer}.ngz .mx-unfold::after{content:'\u203a';display:inline-block;transform:rotate(90deg);font-size:18px;line-height:1}@media (hover:hover){.ngz .mx-unfold:hover{color:#c7cde0}}" +
+  // the ⌄ a 44×44 target (LAB PARITY: the card keeps 44 elsewhere) that takes no more of the line's height than its text, 1.35em
+  ".ngz .mx-unfold{position:relative;z-index:1;flex:none;width:44px;height:44px;min-height:0;margin:calc(.675em - 22px) -12px calc(.675em - 22px) 0;padding:0;border:0;background:none;color:#8f98b5;font:inherit;cursor:pointer}.ngz .mx-unfold::after{content:'\u203a';display:inline-block;transform:rotate(90deg);font-size:18px;line-height:1}@media (hover:hover){.ngz .mx-unfold:hover{color:#c7cde0}}" +
   ".ngz .cz{position:relative;display:flex;align-items:center;gap:10px;min-height:56px;padding:8px 12px;background:rgba(255,255,255,.045)}.ngz .cz+.cz{box-shadow:inset 0 1px 0 rgba(150,170,210,.08)}" +
   ".ngz .cz:not(.cz+.cz){border-radius:12px 12px 0 0}.ngz .cz:not(:has(+.cz)){border-radius:0 0 12px 12px}.ngz .cz:not(.cz+.cz):not(:has(+.cz)){border-radius:12px}" +
   ".ngz .cz:focus-visible{outline:2px solid rgba(158,163,255,.7)!important;outline-offset:-2px}.ngz .cz[data-hid] .tw{filter:blur(5px);-webkit-user-select:none;user-select:none;cursor:pointer}.ngz .tw{transition:filter .2s}@media (prefers-reduced-motion:reduce){.ngz .tw{transition:none}}" +
