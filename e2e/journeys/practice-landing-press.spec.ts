@@ -93,28 +93,35 @@ async function openOnCard(page: Page, touch: boolean) {
   await j.knowsPlanMoves()   // the first ask is a card (its Show in the bar), not the cloze
   // the landing, counted: the app's own method, called straight through (no rail: it neither holds nor hurries the landing)
   await page.evaluate(() => {
-    const a = (window as W).__neural, f = a._practiceValueLanded
+    const w = window as W, a = w.__neural, f = a._practiceValueLanded
     a.__landings = 0
     a._practiceValueLanded = function (this: W, ...x: W[]) { a.__landings++; return f.apply(this, x) }
+    w.__state = () => {
+      const s = a._session, c = a._gameplanRuntime.ngPracticeCounts()
+      return { value: s.plan && s.plan.value ? s.plan.value.status : null, touched: a._practiceTouched(s), list: !!s.list, keys: s.keys.slice(), warmed: c.warmed,
+        listShown: !!(s.cta && !s.cta.hidden), answer: !!document.querySelector("[data-master-dock] [data-mini-got]"), landings: a.__landings }
+    }
   })
   const cdp = await page.context().newCDPSession(page)
   await cdp.send("Emulation.setCPUThrottlingRate", { rate: 4 })
   await page.locator('[data-explore-stats] [data-b="due"]').first().scrollIntoViewIfNeeded()
   await press(page, '[data-explore-stats] [data-b="due"]', "the Master the game row", touch)
   await expect(page.locator("[data-master-dock] .mr:not([disabled])"), "card first: a card is open, its Show live").toBeVisible({ timeout: 30_000 })
-  const pre = await state(page)
+  // ONE evaluate, so one task of the page's, which no landing can split: the premise read and the controls taken together, so
+  // the elements test 1 compares are the ones from before the landing (the reader's L1: they were taken in a second evaluate)
+  const pre = await page.evaluate((kept) => {
+    const w = window as W
+    w.__kept = Object.fromEntries(Object.entries(kept).map(([k, sel]) => [k, document.querySelector(sel as string)]))
+    return { ...w.__state(), there: Object.fromEntries(Object.entries(w.__kept).map(([k, el]) => [k, !!el])) }
+  }, KEPT)
   // the premise of every claim here: the page opened before its value was priced, and nobody has touched it
   expect([pre.value, pre.touched, pre.list, pre.landings], "the open came before the value; the session untouched; a card open").toEqual(["pending", false, false, 0])
-  const there = await page.evaluate((kept) => Object.fromEntries(Object.entries(kept).map(([k, sel]) => [k, !!document.querySelector(sel as string)])), KEPT)
-  expect(there, "premise: each control is on the page before the landing").toEqual(Object.fromEntries(Object.keys(KEPT).map((k) => [k, true])))
+  expect(pre.there, "premise: each control is on the page before the landing").toEqual(Object.fromEntries(Object.keys(KEPT).map((k) => [k, true])))
   return { cdp, pre }
 }
 
-const state = (page: Page) => page.evaluate(() => {
-  const a = (window as W).__neural, s = a._session, c = a._gameplanRuntime.ngPracticeCounts()
-  return { value: s.plan && s.plan.value ? s.plan.value.status : null, touched: a._practiceTouched(s), list: !!s.list, keys: s.keys.slice(), warmed: c.warmed,
-    listShown: !!(s.cta && !s.cta.hidden), answer: !!document.querySelector("[data-master-dock] [data-mini-got]"), landings: a.__landings }
-})
+const state = (page: Page) => page.evaluate(() => (window as W).__state() as { value: string | null, touched: boolean, list: boolean, keys: string[],
+  warmed: number, listShown: boolean, answer: boolean, landings: number })
 
 /** hold until the value's landing has been called (the count), then three tasks and a frame, so it has run, or been owed to
  *  the press in flight */
@@ -131,8 +138,7 @@ for (const z of [{ name: "1440x900, mouse", vp: { width: 1440, height: 900 }, to
     test.use({ viewport: z.vp, hasTouch: z.touch, isMobile: z.touch })
     test("the value landing keeps the page's controls: the same elements, and a card open again", async ({ page }) => {
       test.setTimeout(180_000)
-      const { cdp, pre } = await openOnCard(page, z.touch)
-      await page.evaluate((kept) => { (window as W).__kept = Object.fromEntries(Object.entries(kept).map(([k, sel]) => [k, document.querySelector(sel as string)])) }, KEPT)
+      const { cdp } = await openOnCard(page, z.touch)
       await landed(page)
       await expect.poll(async () => (await state(page)).value, { timeout: 30_000, message: "the untouched session took the priced plan" }).toBe("ok")
       const same = await page.evaluate((kept) => Object.fromEntries(Object.entries(kept).map(([k, sel]) => {
@@ -151,12 +157,15 @@ test.describe("1440x900, mouse: a press held across the landing", () => {
 
   test("a press on ≡ held across the landing opens the list", async ({ page }) => {
     test.setTimeout(180_000)
-    const { cdp, pre } = await openOnCard(page, false)
+    const { cdp } = await openOnCard(page, false)
     const at = await centre(page, "[data-master-list]", "≡")
     await page.mouse.move(at.x, at.y); await page.mouse.down()
+    expect((await state(page)).landings, "the press went down before the landing: it is held across it").toBe(0)
     await landed(page)
     await page.mouse.up()
     await expect.poll(async () => { const s = await state(page); return [s.list, s.listShown] }, { timeout: 15_000, message: "the press on ≡ opened the list" }).toEqual([true, true])
+    // ≡ is not a touch (`_practiceTouched`), so the landing owed to the press takes the plan once the press is done
+    await expect.poll(async () => (await state(page)).value, { timeout: 30_000, message: "the plan taken after the press: owed to it, not lost" }).toBe("ok")
     await cdp.send("Emulation.setCPUThrottlingRate", { rate: 1 })
   })
 
@@ -165,6 +174,7 @@ test.describe("1440x900, mouse: a press held across the landing", () => {
     const { cdp, pre } = await openOnCard(page, false)
     const at = await centre(page, "[data-master-dock] .mr:not([disabled])", "the open card's Show")
     await page.mouse.move(at.x, at.y); await page.mouse.down()
+    expect((await state(page)).landings, "the press went down before the landing: it is held across it").toBe(0)
     await landed(page)
     await page.mouse.up()
     await expect.poll(async () => (await state(page)).answer, { timeout: 15_000, message: "the press on Show showed the answer" }).toBe(true)

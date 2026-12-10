@@ -1769,6 +1769,14 @@ class Component extends DCLogic {
       // lost their picker). Keep touch ownership through click, then flush after its handlers.
       // Cancellation, a non-tap swipe, a context menu or window blur ends an abandoned touch.
       // Pinned by share-mobile's held Systems response during a native capture touch.
+      // THE LATCH HAS NO EXPIRY (v1.198.2's rule, restored in PLAN4). `_panePress` is set by any press in the drawer (this
+      // capture pointerdown) and lifted by: a mouse or pen's pointerup anywhere (a finger's waits for its click), a click,
+      // pointercancel, touchcancel, contextmenu, dragstart, the window's own blur, and a finger that moved more than 16 px. While
+      // it is up, every `_afterPress` job waits (Explore's payload repaints; Practice's adopt, guard, value and More landings;
+      // `_practiceLesson`, `openMasterAt`, the corridor's repaints), and so do master-list's card-first open and the soft card
+      // move (`_masterPlace`). A press whose release never comes defers them to the next release anywhere, so to the player's
+      // next press; nothing is dropped. Measured (10 Dec 2026, headless Chromium, 1440x900, a mouse): a native drag lifts it at
+      // the pointercancel that follows its dragstart (2 ms); the study panel's <select> gets its pointerup and click
       let paneTouch = false;
       drill.addEventListener("pointerdown", (e) => { this._panePress = true; paneTouch = e.pointerType === "touch"; }, true);
       // The pointer that last ENTERED the drawer, for `_afterPress`'s hover hold: a finger has no hover
@@ -1786,7 +1794,10 @@ class Component extends DCLogic {
         }, 0);
       };
       this._on(window, "pointerup", () => { if (!paneTouch) release(); }, true);
-      for (const type of ["click", "pointercancel", "touchcancel", "contextmenu"])
+      // dragstart (PLAN4, the reader's L2): a native drag ends the press, and a browser that sends no pointercancel at a drag's
+      // start (Chromium sends one) would hold the latch to the player's next press. Pinned by e2e/journeys/lists-drag.spec.ts
+      // ("a drag lifts the press latch at its start ...")
+      for (const type of ["click", "pointercancel", "touchcancel", "contextmenu", "dragstart"])
         this._on(window, type, release, true);
       // THE WINDOW'S BLUR, NEVER AN ELEMENT'S (PLAN3, v1.399.2). This listener sits in the window's capture phase, which every
       // element's blur passes through as well, and a mouse press moves focus AT its pointerdown: from v1.230.1 to v1.399.1 the
@@ -7720,7 +7731,10 @@ class Component extends DCLogic {
       // DRAW2: on the list as it opened (nothing open), in place: its drawn rows are kept; a card open is drawn again (L2), in
       // place too since PLAN3 (v1.399.2): `renderSession` made the whole page again, so ≡, the button, the belt, Belt lessons,
       // More new cards and Session details were new elements under the player (PLAN2's value landing, 1 to 9 s after a review
-      // day's open at 4x CPU, took ≡ from under a mouse press). The page is drawn whole only when it is not on screen. Pinned by
+      // day's open at 4x CPU, took ≡ from under a mouse press). The page is drawn whole only when it is not on screen. Those
+      // stay; still new after a landing (`_practiceRefill`): the open card's ‹ Show › (the next card's own), the place rows
+      // when the set of places changes, and what Session details holds. A press on one of those is kept only by the press latch
+      // (`_panePress`), which owes the landing to it. Pinned by
       // e2e/journeys/practice-landing-press.spec.ts ("the value landing keeps the page's controls", both sizes) and
       // tests/practice_page.test.mjs (R409, "in place, its card open")
       if (s.rows?.isConnected) this._practiceRefill(s); else this.renderSession();
@@ -8192,12 +8206,15 @@ class Component extends DCLogic {
     this._paintGameplanProgress(s);
   }
 
-  // A PLAN LANDING ON THE PAGE (DRAW2, v1.300.1, on the list as it opened; PLAN3, v1.399.2, with a card open as well): the page
-  // stays (the belt, the button, ≡ and the open card's bar, the positions' rows, Belt lessons and its shelf, More new cards,
-  // Session details: the same elements, so a press on one is never lost); what the plan decides is filled in: the session's
-  // own cards, the queue, "Why these decks?", the button's words and the rows (`_masterPaint`, keyed by place); and with a card
-  // open, the card again (`_practiceReopen`, as `_renderPractice` opens it). What `renderSession` resets for the cards is reset
-  // here too.
+  // A PLAN LANDING ON THE PAGE (DRAW2, v1.300.1, on the list as it opened; PLAN3, v1.399.2, with a card open as well). The SAME
+  // elements after it: the belt, the button, ≡ and the dock around the open card's bar, Belt lessons and its shelf, More new
+  // cards, Session details' summary (folded or open as the player left it), and the place rows while the set of places is the
+  // same (`ngMasterSync` repaints them by place). NEW elements: the session's own cards and the queue; what Session details
+  // holds ("Why these decks?", Refresh plan, the study panel: the study form is moved into a new box, so a study search with
+  // the focus loses it); the place rows when the set of places changes (a value landing usually changes it); and, with a card
+  // open, the card again (`_practiceReopen`, as `_renderPractice` opens it), whose ‹ Show › are the new card's (`_masterDock`).
+  // A press held on a new one is kept only by the press latch (`_panePress`): the landing waits for its release. What
+  // `renderSession` resets for the cards is reset here too.
   _practiceRefill(s) {
     this.deck = null; this.drillEntries = null; this._studyOpen = null; this._inSession = false;
     this._miniReg = {}; this._sessionPaint = {}; this._openMini = null; this._openRow = null; this._focusRow = null;
