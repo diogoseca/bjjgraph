@@ -65,19 +65,20 @@ const DAY = 20774
 const SEAT = "Mount|Bottom"
 const PLACES = ["Mount|Bottom", "Side Control|Bottom", "Closed Guard|Bottom"]
 
-async function press(page: Page, selector: string, what: string, touch: boolean, scroll = true) {
+/** `dy`: the press that many px below the control's centre (above, when negative), still inside it */
+async function press(page: Page, selector: string, what: string, touch: boolean, scroll = true, dy = 0) {
   // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
   // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
   if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await masterListSeam(page)
   if (scroll) await page.locator(selector).first().scrollIntoViewIfNeeded()
-  const at = await page.evaluate((sel) => {
+  const at = await page.evaluate(([sel, dy]) => {
     const el = document.querySelector(sel) as HTMLElement | null
     if (!el) return { ok: false, why: "no element matches", x: 0, y: 0 }
-    const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2
+    const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2 + dy
     if (x < 0 || y < 0 || x > innerWidth || y > innerHeight) return { ok: false, why: "off screen", x, y }
     const top = document.elementFromPoint(x, y)
     return { ok: !!top && (top === el || el.contains(top)), why: top ? "<" + top.tagName.toLowerCase() + " " + (top as HTMLElement).className + ">" : "nothing", x, y }
-  }, selector)
+  }, [selector, dy] as const)
   expect(at.ok, `${what}: the point under the press is the control (${at.why})`).toBe(true)
   if (touch) await page.touchscreen.tap(at.x, at.y)
   else await page.mouse.click(at.x, at.y)
@@ -127,13 +128,13 @@ async function setup(page: Page, opts: { at: string; cards?: boolean }) {
   await j.advance(2500)
   return j
 }
-async function openCloze(page: Page, touch: boolean) {
+async function openCloze(page: Page, touch: boolean, dy = 0) {
   await press(page, ".ng-logo", "open the drawer", touch, false)
   await press(page, '[data-explore-stats] [data-b="due"]', "the Master the game row", touch)
   await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.plan?.order || null), { timeout: 30_000, message: "the worth plan lands" }).toBe("worth")
   await journey(page).masterList()   // PUX1: the page opens on its first ask; the places' rows wait behind ≡
   await expect(page.locator(`[data-master-row="${SEAT}"]`).first(), "the place's row is painted").toBeVisible({ timeout: 30_000 })
-  await press(page, `[data-master-row="${SEAT}"]`, "the place's row", touch)
+  await press(page, `[data-master-row="${SEAT}"]`, "the place's row", touch, true, dy)
   await expect(page.locator(`[data-cloze="${SEAT}"]`), "its cloze is open").toBeVisible()
 }
 /** the camera at rest: advance until it stops moving (the glide over), at most 4 s of frames */
@@ -238,7 +239,12 @@ test.describe("1440x900, mouse", () => {
 
   test("a place opened under the pointer: nothing lights until the pointer moves; its first move lights the bar under it", async ({ page }) => {
     const j = await setup(page, { at: "Half Guard|Top" })
-    await openCloze(page, false)
+    // LAB PARITY (the owner: 3987 is what is intended, 9 Dec): the lab's foot, 12px 24px 16px, is 8 px taller than the
+    // 10px 12px this premise was written on, and the card stands on the page's foot, so the cloze's bars open 8 px higher
+    // over the list's row. Pressed at its centre, the row now leaves the pointer 0.5 px from the ask bar's lower edge, on
+    // the seam with the solid bar under it (red on the LAB PARITY build: the pointer on `solid`). Pressed 8 px above its
+    // centre, still inside its 44 px, the pointer is where it was over the bars before: 8.5 px inside the ask bar.
+    await openCloze(page, false, -8)
     await settle(j, page)
     const under = await page.evaluate(() => {
       const el = document.querySelector("[data-cz-row]:hover") as HTMLElement | null
