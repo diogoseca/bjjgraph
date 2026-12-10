@@ -5336,7 +5336,6 @@ class Component extends DCLogic {
       }
     } else this.setFocusIdxSet(idxs, noFrame);
   }
-  closeConcept() { this.clearFocus(); this.showExplorerList(); }
   /** ESC'S PULL-BACK TO THE WHOLE MAP (ESC1; `_onKey`, after `_closePage`). The Principle map's own fit (`focusConcept`, above):
    *  every node the map shows, padding 1.3, under the top row (64, as there). Its own box, because `_viewRect` still answers
    *  the hidden reader's band in free roam (measured 74..386 px of 900 at 1440x900: the map press's framing), and the map is
@@ -7603,10 +7602,6 @@ class Component extends DCLogic {
     // objective's action, `setViewMode`, `openLearningView`, `openPane("challenges")`) opens it with surface "corridor";
     // already open (above), a corridor door opens nothing and sends nothing.
     this.openPlanSession("due", undefined, "corridor");
-  }
-  openDueSession() {
-    if (!this.dueCount()) { this.openFlashBrowser("due", "Due Today"); return; }
-    this.openPlanSession("due");   // v1.138.0: one surface, anchored on Maintenance
   }
   /**
    * ONE STUDY SURFACE, TWO DOORS (v1.138.0). Owner: "when we click to show them, it should show
@@ -9914,7 +9909,7 @@ class Component extends DCLogic {
    * THE EXPLORE ROOT: the top-level list, un-drilled and unfiltered. A Principle, a Learning entry
    * or a System is a PAGE rendered in the list's place (reference law, CLAUDE.md §5): `_conceptId`
    * / `_systemId` own the list while set and `renderExplorer` hands it back the moment they are
-   * null. This is what the pages' own "‹ Back" does (`closeConcept`, `closeSystem`: clear the
+   * null. This is what the pages' own "‹ Back" does (`closeSystem`, for both kinds of page: clear the
    * selection, re-list) plus the search rail, because a query also hides the root
    * (`_exploreDetailOwnsList` defers to it). The address bar is left where ‹ Back leaves it.
    * It STARTS NOTHING — no seat, no hand, no roll: a reference page closed is still not a place,
@@ -11786,20 +11781,14 @@ class Component extends DCLogic {
     this._saveProgress();
     this._expandList(toId);
     this._landList = { id: toId, node: nodeId };   // the next render brings the moved item into view
-    this._armMoveUndo(undo);
+    this._armItemUndo(undo);
     this.track("neural_list_item_moved", { via: via === "drag" ? "drag" : "menu", count: to.items.length });
     return { moved: true, already: had, count: to.items.length, emptied: !m[fromId] };
   }
-  /** The move's Undo (the one slot `_undoList` the delete uses: the newest offer wins and the row names what it undoes).
+  /** The move's Undo (the one slot `_undoList` the delete uses: the newest offer wins and the row names what it undoes;
+   *  armed by `_armItemUndo`, as a removal's is: the move's own copy of it was the same 90 s, line for line).
    *  It writes NEWER cells, so it syncs like the move: back into the source at its old place, out of the target unless
    *  the target held it before; a source the move emptied comes back whole. */
-  _armMoveUndo(rec) {
-    this._undoList = Object.assign({ t: Date.now() }, rec);
-    if (this._undoT) clearTimeout(this._undoT);
-    const mine = this._undoList;
-    // real setTimeout, not the sim clock: this is UI patience, not game time (the delete's 90 s)
-    this._undoT = setTimeout(() => { if (this._undoList === mine) { this._undoList = null; this._refreshListSurfaces(); } }, 90000);
-  }
   undoMoveListItem() {
     const u = this._undoList; if (!u || u.kind !== "move") return false;
     this._undoList = null;
@@ -14664,7 +14653,7 @@ class Component extends DCLogic {
     const body = this._conceptBody(c);
     this._conceptPaint = { id, body: ((window.NG_CONTENT && window.NG_CONTENT.decks) || {})[c.key], retry: !!(this._docRetried || {})[c.key], failures: (this._contentFails || {})[c.key] || 0 };
     const idxs = this.conceptNodeIdxs(c);
-    const back = mk('<span style="color:#9ab0e0;font-size:12.5px;font-weight:600;">\u2039 ' + (c.cat === "Learning" ? "All learning" : "All principles") + '</span>', 12, () => this.closeConcept());
+    const back = mk('<span style="color:#9ab0e0;font-size:12.5px;font-weight:600;">\u2039 ' + (c.cat === "Learning" ? "All learning" : "All principles") + '</span>', 12, () => this.closeSystem());
     back.setAttribute("data-concept-back", c.cat);
     back.style.pointerEvents = "auto";
     list.appendChild(back);
@@ -15502,18 +15491,6 @@ class Component extends DCLogic {
       return true;
     } catch (e) { document.title = before; this._urlFault("push", path, e); }
   }
-  /** the node a path names, or -1. Used by boot-seeding and by Back/Forward. */
-  _nodeForPath(path) {
-    if (!path || !this._idIndex) return -1;
-    const id = this._decodePath(path);
-    if (!id) return -1;
-    const raw = this._idIndex.get(id);
-    const i = raw == null ? raw : this.canonicalState(raw);
-    // same rule as `_nodeAndRoleForPath`: a Back/Forward pop onto a node the ruleset removed
-    // resolves to nothing, so the caller falls through rather than seating an absent state.
-    if (i != null && this.nodes[i] && !this.rsAllows(this.nodes[i])) return -1;
-    return i == null ? -1 : i;
-  }
   /**
    * The node a path names AND the ROLE it asks for, or `{idx:-1}`.
    *
@@ -15998,12 +15975,7 @@ class Component extends DCLogic {
     this.revealed = true; this.renderDrill();
   }
   // ═══ P2: MC flashcards graduating to recall (owner's fusion rule) ═══
-  qhash(q) { // FNV-1a over the question text — the per-card stage key
-    let h = 0x811c9dc5;
-    const s = String(q || "");
-    for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
-    return ("0000000" + h.toString(16)).slice(-8);
-  }
+  qhash(q) { return ngKnowledgeQuestionHash(q); }   // FNV-1a over the question text — the per-card stage key (knowledge-profile.src.js, the same function)
   /** A CARD'S KEY (CARD1-S2, v1.303.0; the owner's U220 a, "a short unique hash key"): the one identity a card's progress is
    *  filed under (`stage`, `srs`, the undelivered-answer journal, the manifest's shared index, the live files). Its stable
    *  key `k` when the wire carries one: a card whose question was reworded keeps the key of the text it replaced (the
