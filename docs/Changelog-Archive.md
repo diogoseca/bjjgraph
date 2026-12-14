@@ -26453,3 +26453,17 @@ gaps. Each value is the lab's own, measured on its page as a client (its dock hi
 - **Left as is.** A picked trap keeps the plausible ring, the branch's own rule (#54 has none for trap). The multiple choice's
   foot is 78 px to the lab's 77 (the lab's slab, the belt PR's, sits under it). gen/mid-locked-rows-inert was not run: its
   config uses a shared fixed port.
+
+**Reader fixes (Cobbler's rulings on PR #526's reader, 10 Dec; practice-reader-fixes.spec.ts).**
+- H1: a flip within 400 ms is none, a held key one press, › after Try again "Not known ›". Before: a double click or tap
+  wrote 6 of 6 not had; a held ⏎ graded 4 unseen clozes. Mutants red.
+- M1: the last ask graded, › leads on. M2: the look scoped to the card. M3: `showN` is a touch.
+- L1: ← → on the list do nothing. L6: the ✕ keeps the session, as on dev. L8: no local address.
+- L2 left: `_masterKeyRow` dead for practice (#61).
+- L3 left: the mini-deck's words on every surface.
+- L4 left: Back with a card open skips the restore (#48).
+- L5 left: map-row-way's -8 press point.
+- L7 left: the dimmed head a Tab stop; the ✕ "Close panel" again.
+- U280 d (the owner): route 4 removed; no list from a card till the goal.
+- CI (last-rolls-places:728): a deck chunk's repaint folded the past roll; kept now. Dev 20/20, branch 13/20, after 20/20.
+- Deferred 589,837 B (-999), eager gzip 397,758 B.
