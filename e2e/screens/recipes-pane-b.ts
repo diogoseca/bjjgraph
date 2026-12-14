@@ -777,13 +777,13 @@ export const recipes: Record<string, Recipe> = {
     await ready(c)
     await mastered(c)
   } },
-  // NO PRESS REACHES IT: the "due" bucket's only door is openDueSession (app.src.jsx), which has 0 callers; called here for
-  // a guest with nothing due, which is the case it opens the browser for
+  // NO PRESS REACHES IT: the "due" bucket's only door was openDueSession (app.src.jsx), which had 0 callers and left in v1.401.0
+  // as dead code; for a guest with nothing due it called openFlashBrowser("due", "Due Today"), which is called here
   "flash-browser-due": { via: "internal", marker: ".ng-modal", expectText: "Nothing due right now", run: async (c) => {
     await boot(c, "/")
     await ready(c)
-    if (await c.page.evaluate(() => (window as W).__neural.dueCount())) unreachable("the fresh guest owes cards, so openDueSession opens a session, not the browser")
-    await c.page.evaluate(() => (window as W).__neural.openDueSession())
+    if (await c.page.evaluate(() => (window as W).__neural.dueCount())) unreachable("the fresh guest owes cards, so the due bucket's door would open a session, not the browser")
+    await c.page.evaluate(() => (window as W).__neural.openFlashBrowser("due", "Due Today"))
     await c.j.advance(300)
   } },
   // NO PRESS REACHES IT: no caller passes the "explored" bucket to openFlashBrowser (0 of its 2 callers); the label is the
