@@ -26712,3 +26712,20 @@ had not touched them).
   here: a probe of that premise 243 runs (1x to 4x CPU, 2 to 8 workers, bundles held 2 s), Standing every time. Seen once here
   instead, on :293: `planSettled` timed out (90 s) with the value still pending and the session untouched, 1 of 10. This branch's
   spec (dev has no such file); not fixed this round, for want of a red reproduction.
+- **CI's shard-3 red, found** (the next round, same day). A race, by the clock: the drawer's own count starts pricing the value
+  as the drawer opens, so the price is in before the press on Master the game or lands after the card opened. Priced first (CI's
+  side), the page opens the priced plan's first place, as the button does: Leg Drag Control, bottom, where G8's moves were due.
+  Priced after, the late swap opened the place of the plan's first deck of cards instead (Standing Position, which G8 read, so
+  the paragraph above's "traffic order's cloze" was the other side); and a day of moves alone (no deck of cards) never took the
+  priced plan, so :293's `planSettled` waited out its 90 s: the same race. Forced on HEAD 86ab982d9's build (the price waited for
+  before the press; the planner held by route until after it): G8 red 3 of 3 with CI's words, :293 red 1 of 1. Fixed in the app
+  (51a4f3686): `ready` tries the landing before "still empty", the landing opens the priced plan's first place (`_masterStart`),
+  and a step from cloze to cloze is the player's move (`s.moved`; the landing fix alone took a stepped-to place back, and
+  practice-card-over's "→ moves on" went red once, 1 run of 1, 0 of 4 after). plan-start-standing: three journeys at both sizes,
+  red first; mutants KA, KC, KK, KM red. G8's moves now due at Standing Position, bottom, itself (61f915aac), its first place on
+  either side: forced late, forced early, unforced, 3 of 3 each, "18 px in 261 px". Runs on the fixed build: practice-list-route
+  39 of 39 (`--repeat-each=3`), plan-start-standing 21 (1 skipped by design), practice-landing-press 4, practice-reader-fixes 12,
+  last-rolls-places 36, practice-card-over 7 (and 28 of 28 at 4x), master-cloze 16, practice-tap-plan 4, practice-order 24,
+  practice-card-first 19, map-cloze-place 9, early-presses 51; units 2,238 of 2,238. Figures (a clean build, the wire equal to
+  the emit): eager gzip 394,384 → 394,440 B (+56; 5,260 under 399,700); deferred raw 585,858 B unchanged (gameplan.js 80,772 B,
+  no ceiling move); neural.js 818,805 → 819,058 B raw.
