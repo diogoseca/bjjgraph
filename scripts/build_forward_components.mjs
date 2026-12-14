@@ -7,6 +7,7 @@ import {
   rm,
   writeFile,
 } from "node:fs/promises";
+import { execFileSync } from "node:child_process";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { runInNewContext } from "node:vm";
@@ -107,6 +108,23 @@ await cp(source, output, {
   filter: (path) =>
     !path.endsWith(".DS_Store") && path !== resolve(source, "package.json"),
 });
+
+// EVERY SCREEN (SCREENS1): the gallery's pictures and manifest are committed under forward/every-screen/ (refreshed on
+// demand by `npm run screens`) and arrive with the copy above, so no capture runs in a deploy. This stamp is what the
+// page compares the pictures against: the version and commit THIS build is made from, so it can say when they are stale.
+const buildCommit = (() => {
+  if (process.env.GITHUB_SHA) return process.env.GITHUB_SHA;
+  try {
+    return execFileSync("git", ["rev-parse", "HEAD"], { cwd: root }).toString().trim();
+  } catch {
+    return "unknown";
+  }
+})();
+await mkdir(resolve(output, "every-screen"), { recursive: true });
+await writeFile(
+  resolve(output, "every-screen/build.json"),
+  `${JSON.stringify({ version: JSON.parse(await readFile(resolve(root, "package.json"), "utf8")).version, commit: buildCommit })}\n`,
+);
 
 // THE DIGEST EMAIL'S OWN CODE, copied rather than duplicated. /dev/email/ renders the real
 // email by importing these two, so the preview cannot drift from what the Worker sends; they

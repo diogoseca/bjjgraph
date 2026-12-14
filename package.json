@@ -1,6 +1,6 @@
 {
   "name": "bjjgraph",
-  "version": "1.399.3",
+  "version": "1.399.4",
   "description": "BJJ knowledge graph and state machine",
   "scripts": {
     "postinstall": "cd source && npm install",
@@ -8,6 +8,11 @@
     "serve": "node scripts/dev-serve.mjs",
     "build:forward": "node scripts/build_forward_components.mjs",
     "validate:forward": "node scripts/check_forward_catalog.mjs",
+    "validate:dev-hub": "python3 -B scripts/check_dev_hub_private.py",
+    "validate:dev-hub:source": "python3 -B scripts/check_dev_hub_private.py --source",
+    "screens:capture": "playwright test -c e2e/playwright.screens.config.ts",
+    "screens:gallery": "node scripts/screens_gallery.mjs",
+    "screens": "npm run screens:capture && npm run screens:gallery",
     "ci:validate": "bash scripts/ci-local.sh",
     "validate:claudemd": "python3 scripts/check_claudemd_budget.py && python3 scripts/check_claudemd_refs.py",
     "census:update": "node scripts/update_census.mjs",
@@ -73,7 +78,7 @@
     "clips:source": "python3 scripts/source_clips.py",
     "clips:verify": "python3 scripts/verify_clips.py",
     "clips:report": "python3 scripts/source_clips.py --stage report",
-    "build": "cd source && node quartz/bootstrap-cli.mjs build --concurrency 4 -d ../content && python3 ../scripts/regenerate_redirects.py && python3 ../scripts/regenerate_headers.py && python3 ../scripts/check_headers_cache.py && python3 ../scripts/regenerate_llms_txt.py && cd .. && npm run regenerate:pwa && npm run validate:pwa && npm run build:forward && npm run build:share-shell && python3 scripts/check_redirect_targets.py && python3 scripts/apply_affiliate_ref.py && npm run regenerate:agents && python3 scripts/apply_affiliate_ref.py && python3 scripts/check_redirect_limits.py && npm run validate:payload && npm run validate:page-titles && npm run validate:no-names:built",
+    "build": "cd source && node quartz/bootstrap-cli.mjs build --concurrency 4 -d ../content && python3 ../scripts/regenerate_redirects.py && python3 ../scripts/regenerate_headers.py && python3 ../scripts/check_headers_cache.py && python3 ../scripts/regenerate_llms_txt.py && cd .. && npm run regenerate:pwa && npm run validate:pwa && npm run build:forward && npm run build:share-shell && python3 scripts/check_redirect_targets.py && python3 scripts/apply_affiliate_ref.py && npm run regenerate:agents && python3 scripts/apply_affiliate_ref.py && python3 scripts/check_redirect_limits.py && npm run validate:payload && npm run validate:dev-hub && npm run validate:page-titles && npm run validate:no-names:built",
     "regenerate:build": "npm run regenerate && npm run build",
     "test": "bash scripts/check_no_raw_random.sh && playwright test -c e2e/playwright.config.ts",
     "test:curated": "bash scripts/check_no_raw_random.sh && playwright test -c e2e/playwright.config.ts --grep @curated",

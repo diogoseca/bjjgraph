@@ -301,6 +301,55 @@ def app_assets_suite():
     app_reseed_suite()
     bundle_stamp_suite()
     version_value_suite()
+    dev_hub_exclusion_suite()
+
+
+def dev_hub_exclusion_suite():
+    """SCREENS1 (v1.399.4, orchestrator Q2 b): the census leaves the owner-only dev/ hub out, COUNTED.
+    Real tiny trees, no build. Each control names the claim it holds:
+      - the walk leaves out exactly the files under dev/, and says how many;
+      - a gallery refresh (a picture added under dev/) moves NO census row;
+      - only the exact prefix dev/ is left out: devtools/ and static/dev/ still move the census;
+      - Tier 0 fails on ZERO left out while the hub's source exists, and not when it is absent."""
+    import check_build_fingerprint as gate
+    checked = 0
+    with tempfile.TemporaryDirectory(prefix='v-dev-hub-') as tmp:
+        root = Path(tmp) / 'public'; source = Path(tmp) / 'forward'; source.mkdir()
+        (root / 'static/neural/app').mkdir(parents=True)
+        (root / 'static/neural/app/neural.js').write_bytes(b'globalThis.NG_APP_VERSION="1.0.0";')
+        (root / 'index.html').write_text('<html><head><title>t</title></head><body><article>a</article></body></html>')
+        (root / 'dev/every-screen/shots').mkdir(parents=True)
+        (root / 'dev/index.html').write_text('<html><head><meta name="robots" content="noindex"/></head><body></body></html>')
+        (root / 'dev/every-screen/shots/a.webp').write_bytes(b'RIFF0000WEBP')
+        base = gate.capture(1, root)
+        assert base['_excluded'] == {'dir': 'dev/', 'files': 2}, base['_excluded']
+        assert 'dev' not in base['by_dir'] and base['census']['files'] == 2, (base['by_dir'], base['census']['files'])
+        assert gate.check_excluded(base, source) == []
+        checked += 1; print('PASS dev-hub left out: 2 files under dev/ counted, 2 counted in the census, by_dir has no dev')
+
+        (root / 'dev/every-screen/shots/b.webp').write_bytes(b'RIFF1111WEBP')
+        (root / 'dev/every-screen/index.html').write_text('<html><head><title>g</title></head><body></body></html>')
+        refreshed = gate.capture(1, root)
+        assert refreshed['_excluded']['files'] == 4, refreshed['_excluded']
+        assert gate.check_census(base, refreshed) == [], gate.check_census(base, refreshed)
+        checked += 1; print('PASS dev-hub refresh: 2 more files under dev/ move no census row (left out 4)')
+
+        for near in ('devtools/x.html', 'static/dev/x.js', 'dev.html'):
+            p = root / near; p.parent.mkdir(parents=True, exist_ok=True); p.write_text('<html><body>x</body></html>')
+            moved = gate.check_census(base, gate.capture(1, root))
+            assert any('census files' in m for m in moved), (near, moved)
+            p.unlink(); checked += 1; print(f'PASS dev-hub prefix exact: {near} still moves the census')
+
+        shutil.rmtree(root / 'dev')
+        bare = gate.capture(1, root)
+        assert bare['_excluded']['files'] == 0
+        problems = gate.check_excluded(bare, source)
+        assert len(problems) == 1 and '0 files left out under dev/' in problems[0], problems
+        checked += 1; print('PASS dev-hub missing: 0 left out while forward/ exists is a Tier 0 failure')
+        assert gate.check_excluded(bare, Path(tmp) / 'no-forward') == []
+        checked += 1; print('PASS dev-hub no source: 0 left out without forward/ passes (a fixture tree)')
+    assert checked == 7, checked
+    print(f'PASS coverage: {checked} dev-hub exclusion cases; real filesystem trees, no build')
 
 
 def bundle_stamp_suite():

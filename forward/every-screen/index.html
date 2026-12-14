@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Every screen (from the real build) | BJJGraph dev</title>
+    <link rel="stylesheet" href="../shared/tokens.css" />
+    <style>
+      /* EVERY SCREEN (SCREENS1). Shots of the REAL app, not the mock libraries beside it. Data: ./manifest.json
+         (scripts/screens_gallery.mjs), stamp: ./build.json (scripts/build_forward_components.mjs). Dark only. */
+      :root { --gap: 8px; }
+      body { margin: 0; background: var(--fc-bg); color: var(--fc-text); font: 14px/1.45 var(--fc-font); }
+      a { color: var(--fc-blue); }
+      .es { max-width: 1600px; margin: 0 auto; padding: calc(var(--gap) * 3); }
+      .es-top { display: flex; gap: calc(var(--gap) * 2); align-items: baseline; flex-wrap: wrap; }
+      .es-top a { font-size: 13px; }
+      h1 { font: 700 28px/1.2 var(--fc-display); margin: calc(var(--gap) * 2) 0 var(--gap); }
+      .es-lede { color: var(--fc-text-soft); max-width: 900px; margin: 0 0 calc(var(--gap) * 2); }
+      .es-stamp { color: var(--fc-muted); font-size: 13px; margin: 0 0 var(--gap); }
+      .es-stale { background: rgba(255, 180, 90, 0.12); border: 1px solid var(--fc-amber); color: var(--fc-amber);
+        border-radius: var(--fc-radius-sm); padding: var(--gap) calc(var(--gap) * 2); margin: 0 0 calc(var(--gap) * 2); }
+      .es-counts { display: flex; flex-wrap: wrap; gap: var(--gap); margin: 0 0 calc(var(--gap) * 2); }
+      .es-counts button { font: inherit; color: var(--fc-text); background: var(--fc-surface); border: 1px solid var(--fc-border);
+        border-radius: 999px; padding: calc(var(--gap) * 0.5) calc(var(--gap) * 1.5); cursor: pointer; }
+      .es-counts button[aria-pressed="true"] { border-color: var(--fc-blue); background: var(--fc-surface-strong); }
+      .es-counts b { font-variant-numeric: tabular-nums; }
+      .es-search { font: inherit; color: var(--fc-text); background: var(--fc-canvas); border: 1px solid var(--fc-border);
+        border-radius: var(--fc-radius-sm); padding: var(--gap) calc(var(--gap) * 1.5); min-width: 280px; }
+      .es-area { margin: calc(var(--gap) * 4) 0 calc(var(--gap) * 2); font: 700 18px/1.2 var(--fc-display);
+        border-bottom: 1px solid var(--fc-border); padding-bottom: var(--gap); }
+      .es-area small { color: var(--fc-muted); font: 400 13px var(--fc-font); margin-left: var(--gap); }
+      .es-tile { background: var(--fc-surface); border: 1px solid var(--fc-border); border-radius: var(--fc-radius-md);
+        padding: calc(var(--gap) * 2); margin: 0 0 calc(var(--gap) * 2); }
+      .es-tile h3 { margin: 0 0 calc(var(--gap) * 0.5); font: 700 16px/1.3 var(--fc-display); }
+      .es-reach { color: var(--fc-text-soft); margin: 0 0 calc(var(--gap) * 0.5); }
+      .es-meta { color: var(--fc-muted); font-size: 12px; margin: 0 0 var(--gap); }
+      .es-meta code { color: var(--fc-text-soft); }
+      .es-marks { display: flex; flex-wrap: wrap; gap: calc(var(--gap) * 0.5); margin: 0 0 var(--gap); }
+      .es-mark { font-size: 12px; border-radius: 999px; padding: 2px var(--gap); border: 1px solid; }
+      .es-mark.nojourney { color: var(--fc-amber); border-color: var(--fc-amber); }
+      .es-mark.noroute { color: var(--fc-red); border-color: var(--fc-red); }
+      .es-mark.internal { color: var(--fc-purple); border-color: var(--fc-purple); }
+      .es-mark.notjudged { color: var(--fc-muted); border-color: var(--fc-border-strong); }
+      .es-shots { display: grid; grid-template-columns: 200px 1fr; gap: calc(var(--gap) * 2); align-items: start; }
+      .es-shot { margin: 0; }
+      .es-shot img { display: block; width: 100%; height: auto; border-radius: var(--fc-radius-sm); border: 1px solid var(--fc-border);
+        background: var(--fc-canvas); }
+      .es-shot figcaption { color: var(--fc-muted); font-size: 12px; margin-top: calc(var(--gap) * 0.5); }
+      .es-missing { border: 1px dashed var(--fc-border-strong); border-radius: var(--fc-radius-sm); color: var(--fc-muted);
+        padding: calc(var(--gap) * 2); font-size: 13px; min-height: 120px; }
+      .es-missing b { color: var(--fc-text-soft); display: block; margin-bottom: calc(var(--gap) * 0.5); }
+      @media (max-width: 720px) { .es-shots { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <main id="app" class="es"><p>Loading the gallery&hellip;</p></main>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
