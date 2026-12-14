@@ -4523,9 +4523,10 @@ class Component extends DCLogic {
     if (!s.frame || this._session !== s) return;
     s.frame = false;
     if (s.cta) this._masterMode(s);
+    const d = this.drillRef?.current; if (!d) return;   // a page never drawn (the stand-in app): no frame painted, no focus to give
     this._paintFrame();
-    const f = document.activeElement, d = this.drillRef.current, el = s.czOpen != null ? s.czHost : this._openMini && this._openMini.el;
-    if (el && d && d.contains(el) && (!f || f === document.body || d.contains(f))) el.focus({ preventScroll: true });
+    const f = document.activeElement, el = s.czOpen != null ? s.czHost : this._openMini && this._openMini.el;
+    if (el && d.contains(el) && (!f || f === document.body || d.contains(f))) el.focus({ preventScroll: true });
   }
   // render whichever body the active tab owns (no-op while a study surface holds the pane)
   _renderPaneBody() {
