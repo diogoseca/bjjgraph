@@ -149,19 +149,37 @@ async function press(page: Page, j: ReturnType<typeof journey>, sel: string, wha
 }
 
 /** Two presses back to back on one control (a double press), after the same hit check `press` makes. */
+/** Two presses back to back, as a player's double press is: measured at the control's centre (the list first when it is behind the card),
+ *  then sent as ONE batch of input events (mouse: a move, down, up, down, up; touch: start, end, start, end), so no round trip of
+ *  the test runs between the presses. ONE BATCH, NOT TWO PRESSES (PLAN4, 14 Dec 2026): as two awaited presses, a round trip of
+ *  the test ran between them, and More's price (it starts when ≡ shows the button) lands at 20x CPU 78 to 114 ms after the second
+ *  press here; on dev 2018450c0's e2e-full (shard 3, 10 Dec) it landed between them: the first press was answered (ten decks,
+ *  the first open) and the second fell on the card ("both presses landed": 1). With 200 ms between the two presses that red
+ *  comes 2 runs of 3 by mouse; batched, 0 of 6 at both sizes, the two presses 30 to 40 ms apart. What is left is the FIRST
+ *  press's own margin (the price must still be out when the batch lands): the scroll and the measure are one evaluate for that,
+ *  and a 300 ms wait before the batch loses it by mouse (3 of 3), named at "premise: the press landed before the price". */
 async function doublePress(page: Page, j: ReturnType<typeof journey>, sel: string, what: string, touch: boolean) {
   if (await page.locator("[data-master-dock]").isVisible() && !(await page.locator(sel).first().isVisible()))
     await unfold(page);
-  await page.locator(sel).first().scrollIntoViewIfNeeded();
   const at = await page.evaluate((s) => {
     const el = document.querySelector(s) as HTMLElement | null;
     if (!el) return { ok: false, why: "no element matches", x: 0, y: 0 };
+    el.scrollIntoView({ block: "nearest" });
     const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, top = document.elementFromPoint(x, y);
     return { ok: !!top && (top === el || el.contains(top)), why: top ? "<" + top.tagName.toLowerCase() + ">" : "nothing", x, y };
   }, sel);
   expect(at.ok, `${what}: the point under the press is the control (${at.why})`).toBe(true);
-  if (touch) { await page.touchscreen.tap(at.x, at.y); await page.touchscreen.tap(at.x, at.y); }
-  else { await page.mouse.click(at.x, at.y); await page.mouse.click(at.x, at.y); }
+  const cdp = await page.context().newCDPSession(page);
+  try {
+    if (touch) {
+      const p = [{ x: at.x, y: at.y, radiusX: 1, radiusY: 1, force: 1, id: 1 }];
+      const t = (type: string) => cdp.send("Input.dispatchTouchEvent", { type, touchPoints: type === "touchStart" ? p : [] });
+      await Promise.all([t("touchStart"), t("touchEnd"), t("touchStart"), t("touchEnd")]);
+    } else {
+      const m = (type: string) => cdp.send("Input.dispatchMouseEvent", { type, x: at.x, y: at.y, button: type === "mouseMoved" ? "none" : "left", buttons: type === "mousePressed" ? 1 : 0, clickCount: 1 });
+      await Promise.all([m("mouseMoved"), m("mousePressed"), m("mouseReleased"), m("mousePressed"), m("mouseReleased")]);
+    }
+  } finally { await cdp.detach(); }
 }
 
 /** Bring a control wholly into the Settings panel by a real wheel over the panel, and wait until it holds still. */

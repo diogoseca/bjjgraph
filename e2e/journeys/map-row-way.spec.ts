@@ -98,6 +98,17 @@ async function setup(page: Page, opts: { at: string; cards?: boolean }) {
   await j.advance(12000)   // the root intro finishes before a seat is staged
   const dealt = await page.evaluate(({ places, at, seat }: W) => {
     const a = (window as W).__neural, d = a._epochDay(), out: Record<string, number> = {}
+    // STAGED FIRST, THEN DEALT (PLAN4, 14 Dec 2026). A hand's order reads the roll as it is (`optionsFor` ranks by
+    // `moveEdge`/`moveChance`: the opponent at `currentPos`, momentum, the position bonus, the roll's ai-skill draw), and the
+    // sixth of it is seeded "remembered". Dealt before the staging, it read wherever the root intro's roll happened to be: from
+    // most stands the sixth at Mount, bottom is Bridge and Roll (opened fifth, below the pointer), from 0 to 18 of 133 (Mount,
+    // Crucifix, Back Control, North-South, bottom…) it is Trap and Roll from Mount, which the cloze opens THIRD, under the press
+    // that opened it, so "a place opened under the pointer" failed its premise (dev 2018450c0's e2e-full, shard 3, 10 Dec; 0 of
+    // 20 locally, where the intro rarely stands there; forced onto Mount, bottom, it is Trap and Roll for some ai-skill draws).
+    // Staged first, every hand here is dealt at the stand the cloze opens at, fresh (momentum 0), and there the hand at Mount,
+    // bottom is the same for every ai skill a roll can draw (0.06 to 0.20, swept: Bridge and Roll sixth). The cloze sorts by the
+    // ruleset's static hand table (`_ratingGame`), so its own order never moved: only the seed did
+    a.stageRollAt(a.nodeForKey(at), at.endsWith("|Bottom") ? "bottom" : "top")   // as a press on its place on the map stages it
     a.moves = a.moves || {}
     for (const k of places) {
       const i = a.nodeForKey(k), role = k.endsWith("|Bottom") ? "bottom" : "top", o = a._ordById.get(a.siteIdOf(a.nodes[i].id)), dl = a._dealtOrds(i, role) || []
@@ -109,7 +120,6 @@ async function setup(page: Page, opts: { at: string; cards?: boolean }) {
     }
     a._movesRev = (a._movesRev || 0) + 1
     a._saveProgress(); a._flushSave()
-    a.stageRollAt(a.nodeForKey(at), at.endsWith("|Bottom") ? "bottom" : "top")   // as a press on its place on the map stages it
     return out
   }, { places: PLACES, at: opts.at, seat: SEAT })
   for (const k of PLACES) expect(dealt[k], `premise: ${k} deals at least six moves`).toBeGreaterThanOrEqual(6)

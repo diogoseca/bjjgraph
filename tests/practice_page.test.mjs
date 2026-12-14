@@ -71,9 +71,12 @@ function page(blob, day, { bare = false } = {}) {
   a.srs = structuredClone(blob.srs); a.stage = structuredClone(blob.stage || {}); a.prep = {}; a.rec = {};
   a._gameplanRuntime = G; a.weakSpots = () => ({ cold: true, keys: Object.keys(a.flashcards.decks).filter((k) => k.endsWith("|Attacker")).slice(0, 30), veryWeak: [], weak: [] });
   a._checkKnowledgeDay = () => {}; a.startFrom = () => "standing"; a.fx = () => {}; a.track = () => {};
-  const painted = { rendered: 0 };
+  // `rendered`: the page laid out again, whole (`renderSession`) or in place (`_practiceRefill`, PLAN3 v1.399.2: a landing with a
+  // card open keeps the page's controls); `inPlace`: the second kind alone
+  const painted = { rendered: 0, inPlace: 0 };
   Object.assign(a, { _sessionInline: () => true, _deckState: {}, hydrateDecks: () => Promise.resolve(), _paintGameplanProgress: () => {},
     renderSession: () => { painted.rendered++; a._sessionOpeners = []; if (a._session) { a._session.visitShown = null; a._session.queue = el(); a._session.rows = Object.assign(el(), { isConnected: true }); a._practiceRows(a._session); } },
+    _practiceRefill: (s) => { painted.rendered++; painted.inPlace++; a._sessionOpeners = []; s.visitShown = null; s.queue = el(); s.rows = Object.assign(el(), { isConnected: true }); a._practiceRows(s); },
     _sessionRow: () => ({ el: el(), open() {} }), _sessionOpeners: [], nodeForKey: () => -1, _scrollFocusedDeck: () => {} });
   a.practiceToday = () => ({ done: GD.ngGameplanReviewed(a.srs, day).length, goal: 20 });
   return { a, painted };
@@ -347,12 +350,13 @@ function guardSession(opts = {}) {
 
 test("an untouched session takes its plan again, once, when the live set lands after the tap (R409)", async () => {
   const { a, s, painted, tracked, release, asked } = guardSession();
-  const first = s.keys[0], rendered = painted.rendered;
+  const first = s.keys[0], rendered = painted.rendered, inPlace = painted.inPlace;
   await release(true);
   assert.equal(a._ratingLiveNow().status, "ok");
   assert.deepEqual([s.plan.guarded, asked(), s.plan.dueCards], [true, 3, 20], "the three due longest are among the 20");
   assert.ok(s.plan.why.includes("The three cards due longest come every day"), "and now the explanation says so");
   assert.equal(painted.rendered, rendered + 1, "the page was laid out again, once");
+  assert.equal(painted.inPlace, inPlace + 1, "in place, its card open: the page's controls stay the elements they were (PLAN3)");
   assert.deepEqual([s.idx, s.keys[0]], [0, first], "on the same first position: what the player sees first does not change for this player");
   assert.deepEqual(tracked, [], "taken again: no event");
 });
