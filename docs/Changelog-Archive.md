@@ -26630,3 +26630,36 @@ gaps. Each value is the lab's own, measured on its page as a client (its dock hi
 - U280 d (the owner): route 4 removed; no list from a card till the goal.
 - CI (last-rolls-places:728): a deck chunk's repaint folded the past roll; kept now. Dev 20/20, branch 13/20, after 20/20.
 - Deferred 589,837 B (-999), eager gzip 397,758 B.
+
+**v1.400.0, on dev v1.399.2 (14 Dec 2026; M4).** dev v1.399.2 (0ec117d02: LEGEND1 #524, PLAN3 and PLAN4 #525) merged in, a merge
+commit (c772f24ef), no rebase. Five files in conflict, rerere replayed none: plan-start-standing's `doublePress` (this branch's
+`unfold`, then dev's one-batch double press with the scroll in its evaluate); the archive (dev's v1.399.1 and v1.399.2 first,
+this entry last, each byte for byte, no line of either parent removed); build_fingerprint.json dev's (re-seeded last); the
+version 1.400.0. app.src.jsx merged clean: #525's in-place landing (`_practiceAppend` to `_practiceRefill` to `_practiceReopen`)
+and its latch (the window's own blur, dragstart) land on this card as they are, since the card draws through the same functions;
+no ≡ and nothing of route 4 came back. #525's comments that named ≡ name the dock and its bar (comments only: neural.js
+byte-identical).
+- **M4** (Cobbler's ruling, with the owner's U280 d). practice-landing-press.spec.ts, #525's file run first unchanged on the
+  built merge: 4 of 4 red at its premise "each control is on the page before the landing" ("≡": false; the value pending,
+  untouched, a card open and `landings` 0 held in all four). Measured across the landing at both sizes: the dock, its bar and
+  the page's controls under the card stay the same elements; the card, its ‹ Show › and the place row (the places changed) are
+  new. Restated: 1 keeps the dock, its bar, the button, the belt, Belt lessons, More new cards and Session details, and a card
+  opens again (both sizes); 2 presses the open card's › held across the landing (`landings` 0 at the press, let go after the
+  landing was called): the card steps to the next ask, the rows the player had; 3 as written. After: 4 of 4, then 12 of 12
+  (three repeats).
+- **LA and LB**, as #525 defines them, each built into the bundle from app.src.jsx, the whole file run under the lock, the
+  source restored byte for byte and rebuilt (neural.js 4a104ec8 again). LA (`s.list &&` back in `_practiceAppend`): red at 1,
+  both sizes, "each control is the element it was before the landing" (all seven new), and R409's "in place, its card open" (1
+  of 16). LB (the capture blur releases on any target): red at 2, "the press on › stepped to the next ask", and at 3, "the press
+  on Show showed the answer". Never at a hold check. LB reds 2 here and did not on dev: ≡ was kept in place, and › is new after
+  a landing. LA's first build failed on a bad replacement and is not counted.
+- **The archive's ceiling** 2,463,038 to 2,513,038 (+50,000, D-316 (2a)) in its own commit: the merge put the archive at
+  2,477,975, 14,937 over. Nothing shortened.
+- **Figures** (a clean build, the served wire current): eager gzip 397,779 B (+21; 1,921 under 399,700); deferred raw 589,837 B
+  (unchanged, and its ceiling); neural.js 4a104ec8, gameplan.js e93e98c6; the first hand 450,127 B gzip, its core 417,057 B
+  (limit 423,209). Neural.md 74,014 of 74,017, CLAUDE.md 39,592 of 40,000, the archive 2,481,591 of 2,513,038.
+- **Runs** (`--workers=2`, local config, each slice its own lock turn under 20 minutes): lists-drag 7, plan-start-standing 16 (1
+  skipped by design), map-row-way 9 and practice-reader-fixes 12, 43 passed; last-rolls-places 36 of 36 and its :728 alone 10 of
+  10; practice-card-over, master-cloze, map-cloze-place, corridor-reach, practice-card-first and gameplan-study-live 78 of 78.
+  Units 2,237 of 2,237. ci:validate: 29 replayed, 27 passed, the actionlint pair red (no binary here).
+- **ES2020** (v1.399.3) was not on dev at 07:47, 08:09 and 08:10 (14 Dec): not merged here.
