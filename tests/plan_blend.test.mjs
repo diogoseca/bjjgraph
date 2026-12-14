@@ -62,6 +62,8 @@
 //                                                                             prices new things by value, and says so", "the six
 //                                                                             players' first 20 new things are frozen" and (since the
 //                                                                             reader's L1) "the value order raises the chance of winning…"
+//   W4  the two sentences back to "the ones that most raise your chance of     → "the app prices new things by value, and says so" and "More new
+//       winning a roll from standing first" (false at λ 1: the reader's M1)       cards come by value from standing…"
 // NOT COVERED here: the page in a browser (the Master-the-game journeys read the plan's words: e2e/journeys/srs-due.spec.ts,
 // practice-page.spec.ts, gameplan-learning-loop.spec.ts); how long one solve takes on a phone (16 ms in node on the build box).
 //
