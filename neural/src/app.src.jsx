@@ -9766,9 +9766,12 @@ class Component extends DCLogic {
     m.style.display = "flex";
     m.setAttribute("data-open", "1");
     if (chip) chip.setAttribute("aria-expanded", "true");
+    // THE GOAL SLAB IS OUTSIDE IT (the independent reader of v1.401.0, M1): the slab shares the menu's wrap (the foot), but its
+    // press opens Master the game (or folds its card), and the menu left open stood over the card; a press there closes it as
+    // any press outside does (account-menu.spec.ts)
     this._acctMenuAway = (e) => {
       const wrap = this.accountRef.current;
-      if ((wrap && wrap.contains(e.target)) || m.contains(e.target)) return;
+      if ((wrap && wrap.contains(e.target) && !e.target.closest?.("[data-goal-slab]")) || m.contains(e.target)) return;
       this._pressAway = e.timeStamp;   // this press closed the menu: on the bare map it does nothing more (`attachInput`, `spent`)
       this.closeAccountMenu();
     };
@@ -10203,6 +10206,7 @@ class Component extends DCLogic {
   _mapPlayer() { if (!this.deckShown) this.toggleExplorer(); }
   /** the map's play: Master the game, as the slab opens it (a session already under way is shown again) */
   _mapPlay() {
+    this.closeAccountMenu();   // (M1: the menu never stands over the card a door opens; it lives with the open drawer, so moot here)
     if (this._session?.practice && !this.deckShown) { this.deckReady = true; this.deckOpen = true; this.applyDeckVisibility(); }
     this.openPlanSession("due", undefined, "map");
   }
