@@ -331,6 +331,12 @@ jobs:
       # Pure-unit suites (node --test, no browser, no build, ~4s): the share-link wire codec, the
       # neural deck-hydration contract, and the FLOW selfcheck. Separate from the Playwright
       # gates. Needs the payload above — see the ordering note there before moving either step.
+      # SCREENS1: the dev hub's source half (no build): the app's build inputs name nothing of forward/ or /dev, every
+      # forward/ page is noindex, and the gallery's committed pictures fit their budget. The built half runs in
+      # npm run build (so the PR's e2e-full build) and both deploys.
+      - name: The dev hub stays the owner's (source half, no build)
+        run: npm run validate:dev-hub:source
+
       - name: Public article export and crawler rules
         run: python3 -B tests/agent_discovery_test.py
 
