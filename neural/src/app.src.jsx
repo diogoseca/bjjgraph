@@ -4256,10 +4256,8 @@ class Component extends DCLogic {
     // `_paneAutoPaused`'S LIFTERS, the complete set (§6.5): the close branch below (it resumes, or hands the pause to a film
     // that is running); `_showPlace` (hands it to a look, on a phone); `_clearPauseLatches` (a reference page takes the roll
     // away); and `setPaused(false)`, any other hand that starts the clock (FOLLOW1: a clock that runs is nobody's).
-    // _paneTransition: the open/close beats run challenge-evidence processing, whose refresh
-    // tail re-renders the pane body — mid-transition that's a double render that eats one-shot
-    // state (migration notice, shelf scroll). The flag makes the refresh skip it; the caller's
-    // own render is the one that lands.
+    // (`_paneTransition`, the flag that kept the Path row's refresh from rendering the pane body a second time mid-transition,
+    // is gone: its reader left with the Path row in v1.284.0, and the flag, written and never read since, in v1.401.0.)
     if (open && !wasShown) {
       this._csStep("pane_opened"); // marked HERE, not in setDeckOpen: study entry points assign deckOpen directly
       // EVERY open path wires the pane's static controls exactly once (v1.93.0). The tab bar,
@@ -14940,7 +14938,8 @@ class Component extends DCLogic {
    *    `_suppressLand` that `applyDeckVisibility` and `stopReplay` already observe.
    *  · ITS OWN LATCH. Each surface owns a boolean so closing it can only give back a clock it
    *    took; reusing `_paneAutoPaused` here would make the next pane close release a pause it
-   *    never took. Hence `_bgAutoPaused`.
+   *    never took. Hence `_bgAutoPaused` (its reader since gone with that latch; the field, left written
+   *    and never read, removed in v1.401.0).
    *  · THE PANE IS NOT TOUCHED ON DESKTOP. The old branch called `closeExplorerIfOpen()`, which
    *    has no width guard — so a desktop background tap closed the pane, contradicting PANE LAW
    *    ("desktop graph clicks leave it alone"). `closeDeckIfStudying()` is the guarded helper
@@ -22228,7 +22227,7 @@ class Component extends DCLogic {
    * same thing — `roll_archived` carries the state count and the shelf depth, `roll_discarded`
    * carries the reason it was not a roll.
    *
-   * Callers keep their own per-roll resets (`_lastActor`, `_currentDeckKey`, `_played`, `_roam`):
+   * Callers keep their own per-roll resets (`_lastActor`, `_played`, `_roam`; `_currentDeckKey`, never read, went in v1.401.0):
    * this owns the archived RECORD and nothing else.
    */
   _closeRoll() {

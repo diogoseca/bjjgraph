@@ -105,9 +105,12 @@
   /* THE FOOT'S OWN RULES (the slab, you, the badge's name, the guest's link, the cog) ARE DEFERRED (v1.401.0, D2; the BELT
      BYTES ruling, 9 Dec): neural/src/belt-art.css, which travels inside app/belt-art.js, and the drawer's first open waits for
      it (`applyDeckVisibility`, `_footShow`). Only the tokens above and the map's halves of the rules both shared stay here. The
-     wait: the opened drawer laid out but not shown, and no press reaches it or anything in it (the slab's inline `auto` too). */
+     wait: the opened drawer laid out but not shown, and no press reaches anything in it (the slab's inline `auto` too). The
+     drawer itself still takes the press (LAB BELT SEARCH, D2's fall-through): given none, a press inside its box went through to
+     the map, whose press shuts an open drawer; its own pointerdown stops at it, as on any open drawer (attachInput's overlay
+     stop). e2e/journeys/foot-wait-press.spec.ts. */
   .ng-drill[data-foot-wait]{opacity:0;}
-  .ng-drill[data-foot-wait],.ng-drill[data-foot-wait] *{pointer-events:none!important;}
+  .ng-drill[data-foot-wait] *{pointer-events:none!important;}
   .ng-mapyou-play path{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;}
   .ng-mapyou-me:hover .ng-badge-av{filter:brightness(1.1);}
   :is(.ng-mapyou-play,.ng-mapyou-me):focus-visible{outline:2px solid #9ea3ff;outline-offset:2px;}
