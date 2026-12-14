@@ -31,6 +31,18 @@ import { journey } from "../dsl"
  *   F4 no focus given as the frame lifts (`ngMasterCard`'s `el.focus`) → 1 at "the cloze holds the focus", 2 at "the card
  *      holds the focus"
  *   T  no 3 s lifter (`openPlanSession`'s `setTimeout`) → 3 at "lifted at 3 s"
+ *   2b. 390x844, touch, the same new player, the first card's deck slower than the frame's 3 s (held by a route until the
+ *      lifter has run): the frame gives way at 3 s to the card's own loading state in the same box, and when the deck lands the
+ *      card holds the focus and Space shows its answer.
+ * STALE SPEC (v1.401.0's fix round, practice-card-frame:191): "no text before the ask, and no wait lifted before it" held only
+ * if the first ask landed inside the frame's 3 s, which `openPlanSession`'s lifter does not promise ("past that the page shows
+ * what it has"). Under a slow profile (CPU 5x by CDP, every deck chunk 1.5 s late, the spec as it was) it was red 10 of 10 on
+ * dev be49ca270's app and on the belt's, at that claim, with "Loading 10 cards…" in the frame's box after the lifter. Restated:
+ * the same claim inside the frame's 3 s, each reading timed from the press; what comes after them is 2b's. No assertion dropped.
+ * AND AN APP RACE BEHIND IT: a card opened under the frame cannot take its focus (the frame hides it); the lift by the first
+ * ask gives it (`ngMasterCard`), but a lift by the 3 s lifter between the card's open and its deck's landing gave none, so a
+ * keyboard player's Space did nothing. `_unframe` now gives the focus as the ask's lift does. Mutant F5 (that focus line
+ * taken out of `_unframe`) → 2b red at "the card holds the focus".
  * NOT COVERED: a corridor door (it asks for the list: no frame), the planner failing to load (the list, as before), a door that
  * names a place (`openMasterAt`: its card fills the frame by the same lifter as 1's).
  */
@@ -100,6 +112,7 @@ const record = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, drill = a.drillRef.current as HTMLElement, sheet = a.drillListRef.current as HTMLElement, bar = a.drillFootRef.current as HTMLElement
   const box = (e: HTMLElement) => { const r = e.getBoundingClientRect(); return [r.top, r.left, r.width, r.height] }
   const read = () => ({
+    t: performance.now(),
     page: drill.hasAttribute("data-practice-page"), busy: sheet.getAttribute("aria-busy"), barBusy: bar.getAttribute("aria-busy"),
     sheet: box(sheet), bar: box(bar), text: sheet.innerText.trim().slice(0, 80), barText: bar.innerText.trim().slice(0, 40),
     ask: !!sheet.querySelector("[data-master-ask]:not([hidden]) :is([data-cloze], [data-mini-deck])"),
@@ -107,6 +120,9 @@ const record = (page: Page) => page.evaluate(() => {
   const w = window as W
   w.__frameLog = []
   w.__frameRead = read
+  // the press's time: its first pointer or touch event (before the app's own handler starts the frame's 3 s)
+  w.__frameT0 = null
+  for (const ev of ["pointerdown", "touchstart", "mousedown"]) document.addEventListener(ev, () => { w.__frameT0 ??= performance.now() }, { capture: true, once: true })
   new MutationObserver(() => { const r = read(); if (r.page) w.__frameLog.push(r) }).observe(drill, { subtree: true, childList: true, attributes: true, characterData: true })
 })
 const now = (page: Page) => page.evaluate(() => (window as W).__frameRead())
@@ -144,8 +160,10 @@ async function landed(page: Page, f: W, what: string) {
   expect(log.length, "premise: the drawer's changes were read").toBeGreaterThan(2)
   const moved = log.filter((r) => !near(r.sheet, f.sheet) || !near(r.bar, f.bar))
   expect(moved, "nothing moved between the frame and the first ask").toEqual([])
-  const early = log.filter((r) => !r.ask && (r.busy === null || r.text || r.barText))
-  expect(early, "no text before the ask, and no wait lifted before it").toEqual([])
+  const t0: number | null = await page.evaluate(() => (window as W).__frameT0)
+  expect(t0, "premise: the press is timed").not.toBeNull()
+  const early = log.filter((r) => !r.ask && (r.busy === null || r.text || r.barText) && r.t - t0! < 3000)
+  expect(early, "no text before the ask, and no wait lifted before it, inside the frame's 3 s (the lifter's own bound; past it, 2b)").toEqual([])
   return c
 }
 
@@ -196,6 +214,35 @@ test.describe("390x844, touch", () => {
     await landed(page, f, "the first new card")
     await expect(page.locator("[data-master-ask] [data-mini-deck]"), "the first ask is a deck's card").toBeVisible()
     // a card's focus (its opener's, app.src.jsx) could not land on the hidden frame either: given as the frame lifts
+    expect(await page.evaluate(() => !!document.activeElement?.closest("[data-master-ask]")), "the card holds the focus").toBe(true)
+    await page.keyboard.press("Space")
+    await expect(page.locator("[data-mini-a]:visible"), "Space: the answer").toHaveCount(1)
+  })
+
+  test("2b: the first card's deck slower than the frame's 3 s: the frame gives way to the card's loading state in the same box, and the card that lands holds the focus", async ({ page }) => {
+    const j = await boot(page, false, true)
+    // every deck chunk asked from here on is held until the lifter has run (the manifest, `_index`, and the belt's live check pass)
+    let release!: () => void
+    const gate = new Promise<void>((r) => { release = r })
+    const held: string[] = []
+    await page.route(/\/flashcards\/(?!_index|live-)[^/]+\.json(\?.*)?$/, async (r) => { held.push(r.request().url()); await gate; await r.fallback() })
+    const f = await openFramed(page, j, true)
+    expect(f.sheet[3], "the card's one size on a 390x844 phone").toBe(452)
+    j.releasePayload("app/gameplan.js")
+    await expect.poll(() => held.length, { message: "premise: the plan landed and its first card's deck was asked for (held)", timeout: 15_000 }).toBeGreaterThan(0)
+    await expect.poll(async () => (await now(page)).busy, { timeout: 8_000, message: "the frame gives way" }).toBe(null)
+    const at = await page.evaluate(() => performance.now() - (window as W).__frameT0)
+    expect(at, "at the lifter's 3 s, not before").toBeGreaterThanOrEqual(3000)
+    const l = await now(page)
+    const ask = await page.evaluate(() => {
+      const q = document.querySelector("[data-master-ask]") as HTMLElement | null
+      return { loading: !!q?.querySelector("[data-mini-deck-state=pending],[data-mini-deck-state=loading]"), says: /Loading \d+ cards/.test(q?.innerText || "") }
+    })
+    expect([l.ask, ask.loading, ask.says], "onto the card's own loading state (\"Loading N cards…\"), its deck still held").toEqual([false, true, true])
+    expect(near(l.sheet, f.sheet) && near(l.bar, f.bar), `in the frame's box: the sheet ${JSON.stringify(l.sheet)}, the frame ${JSON.stringify(f.sheet)}`).toBe(true)
+    release()
+    await expect(page.locator("[data-master-ask] [data-mini-deck]"), "the deck lands: the first ask is its card").toBeVisible({ timeout: 30_000 })
+    await expect.poll(async () => (await now(page)).ask, { message: "the card is drawn whole" }).toBe(true)
     expect(await page.evaluate(() => !!document.activeElement?.closest("[data-master-ask]")), "the card holds the focus").toBe(true)
     await page.keyboard.press("Space")
     await expect(page.locator("[data-mini-a]:visible"), "Space: the answer").toHaveCount(1)

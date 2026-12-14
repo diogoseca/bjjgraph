@@ -4515,10 +4515,17 @@ class Component extends DCLogic {
   // the frame lifted onto the page as it is (the list, its foot shut): only the session's own, still up; a session whose page
   // was never drawn (`_renderPractice` draws it as it opens; tests/gameplan_study_host_app.test.mjs's stand-in app does not)
   // has no frame on screen and no list to show
+  // AND THE FOCUS GOES WITH THE LIFT (v1.401.0, practice-card-frame 2b): a card opened under the frame could not take its focus
+  // (the frame hides it), and the ask's own lift gives it (`ngMasterCard`); a lift by the 3 s lifter between the card's open and
+  // its deck's landing gave none, so Space did nothing on a slow line. Given here by the same rule: unless the player put it
+  // somewhere outside the drawer meanwhile.
   _unframe(s) {
     if (!s.frame || this._session !== s) return;
     s.frame = false;
     if (s.cta) this._masterMode(s);
+    this._paintFrame();
+    const f = document.activeElement, d = this.drillRef.current, el = s.czOpen != null ? s.czHost : this._openMini && this._openMini.el;
+    if (el && d && d.contains(el) && (!f || f === document.body || d.contains(f))) el.focus({ preventScroll: true });
   }
   // render whichever body the active tab owns (no-op while a study surface holds the pane)
   _renderPaneBody() {
