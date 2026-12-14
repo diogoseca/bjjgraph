@@ -124,7 +124,7 @@
      under the drawer (z 7 < 8), the play an outline glyph like the map icons' (#29). `data-crowd`: something else holds the corner
      (`_paintMapYou`). LAB PARITY at 390x631 (v1.401.0, the lab's computed values): the play has no shadow under its glyph (the
      lab's `.mxp-go`: filter none, where the logo and the search keep theirs), is lit .06 under the mouse and pressed to 0.95
-     (#26). */
+     (#26); the map's disc wears a 1 px ring and no glow (#11's `.mxp-av`; the foot's keeps #10's glow). */
   .ng-mapyou{position:absolute;z-index:7;left:var(--ng-you-x);bottom:calc(var(--ng-you-pb) - 8px);width:var(--ng-you-row);height:calc(8px + var(--ng-you-row) + var(--ng-you-gap) + 1px + 44px);pointer-events:none;transition:opacity .25s;}
   .ng-mapyou[data-crowd]{opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s;}
   /* ...and out of reach at once: while it fades a press is the control's that took the corner, never the player's */
@@ -133,6 +133,7 @@
   .ng-mapyou-me{left:0;bottom:0;width:var(--ng-you-row);height:calc(var(--ng-you-row) + 8px);border-radius:12px;}
   .ng-mapyou-me:active{transform:scale(.97);}
   .ng-mapyou-me .ng-you-av{position:absolute;left:0;top:0;}
+  .ng-mapyou-me .ng-badge-av{box-shadow:0 0 0 1px rgba(0,0,0,.32);}
   .ng-mapyou-play{left:calc((var(--ng-you-row) - 44px) / 2);bottom:calc(8px + var(--ng-you-row) + var(--ng-you-gap) + 1px);width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#cbd4e6;transition:opacity .2s,filter .15s,transform .15s;}
   .ng-mapyou-play svg{display:block;margin-left:1px;width:22px;height:22px;}
   .ng-mapyou-play:hover{background:rgba(255,255,255,.06);color:#fff;}
