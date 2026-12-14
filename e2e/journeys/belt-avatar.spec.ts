@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test"
 import { resolve } from "node:path"
-import { journey } from "../dsl"
+import { journey, masterListSeam } from "../dsl"
 
 /** YOU AND YOUR BELT (v1.401.0; the owner's design lab "medal", 3-4 Dec 2026: #10, #11, #13, #26, #29, #30, #34, #37, #44, #46, #89).
  *
@@ -121,7 +121,7 @@ test("the play opens Master the game, and the slab says a real practice count", 
   const before = await page.evaluate(() => Object.assign({ credits: (window as W).__neural.cardsToday || 0 }, (window as W).__neural.practiceToday()))
   await j.clickByMouse("[data-map-play]", "the play on the map")
   await expect(page.locator("[data-practice-page]"), "the press opens Master the game").toHaveCount(1)
-  await expect(page.locator(".ng-drawer-brand")).toHaveText("‹ Master the game")
+  await expect(page.locator(".ng-drill[data-practice-page]"), "the press opens today's session (before: the brand read ‹ Master the game; v1.400.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card; the card names the view)").toHaveCount(1)
   await expect(page.locator("[data-goal-slab]"), "the slab knows it is practising (#44)").toHaveAttribute("data-practicing", "")
   expect(await page.evaluate(() => (window as W).__neural.practiceOpen()), "practiceOpen() says so too").toBe(true)
   await expect(page.locator("[data-goal-line]")).toHaveText(new RegExp("^" + before.done + " of " + before.goal + " today's goal"))
@@ -295,8 +295,10 @@ test.describe("a short phone while a card is open: the foot is the goal slab alo
       await expect(page.locator("[data-you-row]"), "not short: the you row stays").toBeVisible()
       expect(await foot(page), "both tiers").toMatchObject({ slab: true, you: true })
     }
-    // THE CARD FOLDS (≡, back to Master the game's list): the page stays, no card is open, the you row is back
-    await tap(page, "[data-master-list]", "≡ (back to the list)")
+    // THE CARD FOLDS INTO MASTER THE GAME'S LIST: the page stays, no card is open, the you row is back. Through the app's seam to the
+    // list (`masterListSeam`, what its own doors call: the goal met, the last ask graded): no press of the open card leads to it
+    // since v1.400.0 (the owner's lab #43, his U280 d; until then ≡, `[data-master-list]`, pressed here)
+    await masterListSeam(page)
     await expect(page.locator("[data-practice-page] [data-master-card]"), "the card folded").toHaveCount(0)
     await expect(page.locator("[data-practice-page]"), "premise: still on Master the game's page").toHaveCount(1)
     await expect(page.locator("[data-you-row]"), "the you row is back once the card folds").toBeVisible()
