@@ -14,8 +14,13 @@ import { journey, masterListSeam } from "../dsl"
  *  M2: the card's look reaches no other session: a System's review keeps its card dots and its tag chip's place; and a
  *  multiple choice's result is announced again (its `aria-live` region drawn, not `display:none`).
  *  L1: ← → on the list open nothing (on the goal-met list → started another round).
- *  L6: the ✕ keeps the session, as on dev (where it was `closeDeck`, as Esc is): it shuts the drawer, `_session` kept while it
- *  is shut; the way back in (the logo) is the drawer's own list, and Master the game opens again on the card left.
+ *  L6, BACK TO THE OWNER'S U262 a (7 Dec 2026; Cobbler's re-check ruling, 14 Dec: his answer outranks the ruling of 10 Dec that
+ *  made the ✕ keep the session, as on dev): while a practice card is up the sidebar's ✕ ("Fold the practice card") FOLDS THE
+ *  CARD, as the dimmed part's press does, and the sidebar stays open on what it showed; with no card up the ✕ is "Close panel"
+ *  again and closes the drawer. Esc is unchanged (it shuts the drawer and keeps the session, master-list.spec.ts). THE PHONE'S
+ *  CONSEQUENCE, named and measured here at 390x631: the ✕ over a card does not hide the drawer, which stays up over 343 of the
+ *  screen's 390 px (from its left edge; at 1440 it is a 360 px side panel); a second ✕ does. RED BEFORE on 417f86355's build
+ *  (L6's ✕, "Close panel", the drawer shut, the session kept): at "named for what it does while a card is up" at both sizes.
  *  RED BEFORE (b49e0d25e's build, 10 Dec): each test at its first claim; the repro counts are in the archive's "Reader fixes".
  *  MUTANTS (H1, one per guard, on the served bundle, sha256 read): the 400 ms guard off → both double presses red; the repeat
  *  guard off → both held keys red; the label off → "› says Not known" red. */
@@ -305,29 +310,29 @@ for (const v of [{ w: 1440, h: 900, touch: false }, { w: 390, h: 631, touch: tru
   test.describe(`L6, ${v.w}x${v.h}`, () => {
     test.use(v.touch ? { viewport: { width: v.w, height: v.h }, hasTouch: true, isMobile: true } : { viewport: { width: v.w, height: v.h } })
 
-    test(`L6: the ✕ shuts the drawer and keeps the session, as Esc does; Master the game opens again on the card left (${v.w}x${v.h})`, async ({ page }) => {
+    test(`L6, back to U262 a: the ✕ folds the card and the sidebar stays open on what it showed; with no card up it closes the drawer (${v.w}x${v.h})`, async ({ page }) => {
       const j = await cardsPlayer(page)
       await openPractice(page, j, v.touch, false)
-      const card = () => page.evaluate(() => { const a = (window as W).__neural, s = a._session, k = s && s.keys[s.idx], q = [...document.querySelectorAll("[data-master-ask] [data-mini-q]")].find((e) => (e as HTMLElement).offsetParent) as HTMLElement | undefined
-        return { key: k || null, idx: k && a._deckState && a._deckState[k] ? a._deckState[k].idx : null, q: q ? q.textContent : null } })
-      // the second card of the open deck, so "the card left" is not the first
-      await page.keyboard.press("ArrowRight")
-      await page.waitForTimeout(300)
-      const before = await card()
-      expect(before.q, "premise: a card is open").not.toBeNull()
-      await page.evaluate(() => { (window as W).__l6 = (window as W).__neural._session })
+      expect(await page.evaluate(() => !!(window as W).__neural._session), "premise: a session, its card up").toBe(true)
       // the ✕ at its measured centre (it is dimmed behind the card, as the head is: L7)
       const x = await centre(page, ".ng-explorer-close")
       expect(x.ok, `premise: the ✕ is under the point (${x.why})`).toBe(true)
-      await expect(page.locator(".ng-explorer-close"), "L6: named for what it does, as on dev").toHaveAttribute("aria-label", "Close panel")
+      await expect(page.locator(".ng-explorer-close"), "U262 a: named for what it does while a card is up").toHaveAttribute("aria-label", "Fold the practice card")
       if (v.touch) await page.touchscreen.tap(x.x, x.y); else await page.mouse.click(x.x, x.y)
-      await expect.poll(() => page.evaluate(() => !!(window as W).__neural.deckShown), { message: "L6: the ✕ shuts the drawer" }).toBe(false)
-      expect(await page.evaluate(() => (window as W).__neural._session === (window as W).__l6), "L6: the session is kept while the drawer is shut, as Esc keeps it (dev's ✕)").toBe(true)
-      // the way back in, as on dev: the drawer's own list, then Master the game, on the card left
-      await press(page, ".ng-logo", "open the drawer again", v.touch)
-      await expect(page.locator("[data-drawer-explore]"), "the drawer opens on its list, as on dev").toBeVisible()
-      await press(page, '[data-explore-stats] [data-b="due"]', "the Master the game row", v.touch)
-      await expect.poll(card, { timeout: 30_000, message: "L6: Master the game opens again on the card left" }).toEqual(before)
+      await expect(page.locator("[data-practice-page]"), "U262 a: the ✕ folds the card").toHaveCount(0)
+      const after = await page.evaluate(() => {
+        const a = (window as W).__neural, list = document.querySelector(".ng-learning-list") as HTMLElement, d = document.querySelector(".ng-explorer") as HTMLElement
+        const r = d.getBoundingClientRect()
+        return { open: !!a.deckShown, session: !!a._session, list: !!list.offsetParent && !list.inert, drawer: [Math.round(r.left), Math.round(r.width)], vw: innerWidth }
+      })
+      note(`L6 the drawer after the ✕'s fold at ${v.w}x${v.h} ([left, width] against the viewport's width):`, after)
+      expect([after.open, after.session, after.list], "U262 a: the session folded, the sidebar open on its list, live again").toEqual([true, false, true])
+      // the phone's consequence, measured: after the ✕ the drawer is still up over most of a phone's screen (343 of 390 px, from
+      // its left edge, 14 Dec), where at 1440 it is a side panel (360 of 1440 px)
+      expect(after.drawer[0] <= 0 && after.drawer[1] / after.vw > 0.8, `the drawer up after the ✕'s fold covers most of the width at 390 and not at 1440 (${after.drawer[1]} of ${after.vw} px)`).toBe(v.touch)
+      await expect(page.locator(".ng-explorer-close"), "no card up: the ✕ is the drawer's close again").toHaveAttribute("aria-label", "Close panel")
+      await press(page, ".ng-explorer-close", "the ✕ again", v.touch)
+      await expect.poll(() => page.evaluate(() => !!(window as W).__neural.deckShown), { message: "with no card up, the ✕ closes the drawer" }).toBe(false)
     })
   })
 }

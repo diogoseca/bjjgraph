@@ -881,17 +881,22 @@ test.describe("1440x900, mouse: the reader's findings 4 to 6 (L1-R1)", () => {
 
   // L1-R1b, the reader's finding 2 (measured 5 of 5): Esc and ✕ shut the drawer and KEPT the session, so openMasterAt returned
   // with the drawer shut, no card and no beat. L3 calls it from Last rolls. At once, and with the game settled 10 s.
-  // (U262 a's ✕ fold, v1.400.0, is undone: the ✕ shuts the drawer and keeps the session again, as on dev and as Esc does, so the
-  // finding's own path is pinned for both: L6, the reader of PR #526; Cobbler's ruling, 10 Dec 2026, over U262 a; the fold's premises here, run first on this build, red)
+  // SINCE v1.400.0 (U262 a) the ✕ folds a card that is up, as the dimmed part's press does (the session ends, the drawer
+  // stays open), and only a second ✕ shuts the drawer: no session is kept behind the ✕ any more, and openMasterAt starts one
+  // from the shut drawer. Esc still shuts the drawer and keeps the session (the finding's own path)
   for (const shut of ["Esc", "the drawer's ✕"]) for (const wait of [0, 10_000]) {
     test(`openMasterAt after Master the game was shut by ${shut}, ${wait ? "10 s later" : "at once"}: the place opens, in view`, async ({ page }) => {
       const { j } = await setup(page)
       await openMaster(page, false)
       const seat = (await planSeats(page))[1]
       if (shut === "Esc") await page.keyboard.press("Escape")
-      else await press(page, ".ng-explorer-close", "the drawer's ✕", false)
+      else {
+        await press(page, ".ng-explorer-close", "the drawer's ✕: it folds the card", false)
+        await expect(page.locator("[data-practice-page]"), "premise: the card folded, the drawer open").toHaveCount(0)
+        await press(page, ".ng-explorer-close", "the drawer's ✕ again: it shuts the drawer", false)
+      }
       await expect.poll(() => page.evaluate(() => (window as W).__neural.deckShown), { message: "premise: the drawer is shut" }).toBe(false)
-      expect(await page.evaluate(() => !!(window as W).__neural._session), "premise: the session is kept, as the reader measured").toBe(true)
+      expect(await page.evaluate(() => !!(window as W).__neural._session), shut === "Esc" ? "premise: the session is kept, as the reader measured" : "premise: the ✕'s fold ended it").toBe(shut === "Esc")
       if (wait) await j.advance(wait)
       await page.evaluate((k) => (window as W).__neural.openMasterAt(k), seat)
       await expect.poll(() => page.evaluate(() => (window as W).__neural.deckShown), { timeout: 30_000, message: "the drawer opens" }).toBe(true)

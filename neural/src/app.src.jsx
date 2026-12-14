@@ -1404,12 +1404,14 @@ class Component extends DCLogic {
     // A PRESS ON THE DIMMED SIDEBAR OR ON THE GOAL SLAB FOLDS THE PRACTICE CARD (v1.400.0, the owner's lab #38 and #43): the view
     // under the card takes no pointer (challenge-ui.css), so that press lands on the drawer itself; the slab, at the foot, is
     // the goal slab's box, `[data-goal-slab]` (THE ONE SEAM with the slab's owner, the belt branch, v1.367.0: harmless where
-    // no slab is drawn), taken here before its own press. THE DRAWER'S ✕ KEEPS THE SESSION, AS ON DEV (the reader of PR #526, L6;
-    // Cobbler's ruling, 10 Dec 2026, over U262 a's fold): it shuts the drawer (`closeDeck`), `_session` kept while it is shut, as
-    // Esc keeps it; Master the game opens again on the card left. The head keeps its own press (the brand folds). Only a press that BEGAN
+    // no slab is drawn), taken here before its own press. AND THE DRAWER'S ✕ (`.ng-explorer-close`) FOLDS IT THE SAME WAY (U262 a,
+    // 7 Dec 2026): the drawer stays open on what it showed, as after the dimmed part's press; it closes the
+    // drawer again once no practice card is up (L6 of PR #526 made it keep the session, as on dev, on a ruling; put back on the
+    // re-check, 14 Dec: the owner's answer outranks the ruling. On a phone the ✕ over a card leaves the drawer up, over 343 of a
+    // 390 px screen, and a second ✕ shuts it; Esc shuts it and keeps the session). The head keeps its own press (the brand folds too). Only a press that BEGAN
     // there: a tap on the map that brings the drawer back (S3's look) has its click land on the drawer it just showed
-    // (map-cloze-look.spec.ts); a key's click (detail 0) on the slab folds
-    const dr = this.drillRef.current, fold = (t) => t === dr || !!t.closest?.("[data-goal-slab]");
+    // (map-cloze-look.spec.ts); a key's click (detail 0) on the slab or the ✕ folds
+    const dr = this.drillRef.current, fold = (t) => t === dr || !!t.closest?.("[data-goal-slab],.ng-explorer-close");
     dr?.addEventListener("pointerdown", (e) => { this._foldDown = fold(e.target); }, true);
     dr?.addEventListener("click", (e) => {
       if (this._practiceInDrawer() && fold(e.target) && (e.detail === 0 || this._foldDown)) { e.stopPropagation(); this.drawerHome(); }
@@ -10049,8 +10051,8 @@ class Component extends DCLogic {
     const fold = "Fold the practice card", x = b.nextElementSibling;
     b.setAttribute("aria-label", card ? fold : sub ? "Back to the sidebar" : "BJJGraph: the top of the sidebar");
     if (card) b.setAttribute("data-pane-back", "1"); else b.removeAttribute("data-pane-back");
-    // the ✕ shuts the drawer, the session kept (L6, as on dev): "Close panel" always
-    if (x && x.title !== "Close panel") x.setAttribute("aria-label", x.title = "Close panel");
+    // the ✕ folds a practice card (U262 a, the drill's click capture), so it is named for what it does then
+    if (x) x.setAttribute("aria-label", x.title = card ? fold : "Close panel");
   }
   _drawerRow(icon, label, tail, onClick) {
     const b = document.createElement("button"); b.type = "button"; b.className = "ng-dr-row";
