@@ -804,11 +804,13 @@ class Component extends DCLogic {
     if (this._cs) this._csBeat(beat, props || {}); // cold-start funnel rides the SAME beat stream
     if (this.beats.length > 4000) this.beats.splice(0, 1000);
     // Challenges are completed by doing. The guard matters because acknowledgements emit beats. A study's roll beats are
-    // not doing it (NG_STUDY_UNCOUNTED); the beat itself is still logged and sounded above.
+    // not doing it (NG_STUDY_UNCOUNTED); the beat itself is still logged and sounded above. Every beat a study does send
+    // carries `study`, so the engine pays it no sequence coin (OFF6: Tap and Carry On waits for the next real roll,
+    // `ngRewardChanges`); the beat in the log keeps the props it was emitted with.
     if (!this._inChallenges && !(this._studyRoll && NG_STUDY_UNCOUNTED.has(beat))) {
       this._inChallenges = true;
       try {
-        this.noteChallenges(beat, props || {});
+        this.noteChallenges(beat, this._studyRoll ? Object.assign({}, props, { study: true }) : props || {});
       } catch (e) {
         console.warn("[neural] challenge event failed:", e);
       } finally {

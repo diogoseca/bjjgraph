@@ -124,7 +124,16 @@ function ngRewardChanges(
   if (beat === "roll_end") {
     nextRuntime.afterLoss = props && props.outcome === "lose";
   }
-  if (beat === "roll_staged" && nextRuntime.afterLoss) {
+  // A STUDY PAYS NO SEQUENCE COIN, AND THE ONE A LOSS ARMED WAITS FOR THE NEXT REAL ROLL (OFF6, v1.401.2; the OFF5
+  // finding). `roll_staged` counts in a study (the Roam challenge is a staged roll anywhere), so before this a lost Normal
+  // roll paid Tap and Carry On on the next roll staged from the map even when it was a study (the opponent's Off): a coin
+  // for a roll that was not played. A beat from a study carries `study` (the app's `fx` puts it on every beat a study sends
+  // here), and on one the coin is not paid and `afterLoss` is left as it was: a study never clears it either (its
+  // `roll_end` never reaches the engine, NG_STUDY_UNCOUNTED), so the next roll staged with the opponent on pays it, a belt
+  // test included. The other sequence, Research Position, needs a `commit`, which a study never sends. `afterLoss` lives in
+  // `_challengeRuntime`, which is not stored: nothing a player keeps changes shape. Pinned by tests/study_no_coins.test.mjs
+  // and e2e/journeys/opponent-off.spec.ts ("OFF6").
+  if (beat === "roll_staged" && nextRuntime.afterLoss && !(props && props.study)) {
     candidates.add("tap-and-carry-on");
     nextRuntime.afterLoss = false;
   }
