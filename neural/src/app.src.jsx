@@ -1825,7 +1825,8 @@ class Component extends DCLogic {
       // latch set by that pointerdown was lifted 2 to 6 ms later, so nothing waited for a mouse press. Measured (9 Dec 2026, 4x
       // CPU, 1440x900): the press on ≡ held across Practice's value landing, `_panePress` false right after the press, the page
       // drawn again under it, no click, 6 of 6. A finger moves focus at its click, so a tap kept its latch (6 of 6 answered).
-      // Pinned by e2e/journeys/practice-landing-press.spec.ts ("a press on the open card's Show ...")
+      // Pinned by e2e/journeys/practice-landing-press.spec.ts ("a press on the open card's › ..." and "... Show ...": on
+      // v1.400.0's card, which has no ≡, both are new after a landing, so mutant LB reds both)
       this._on(window, "blur", (e) => { if (e.target === window) release(); }, true);
       drill.addEventListener("touchend", () => { if (moved > 16) release(); }, { passive: true });
     }
@@ -7808,9 +7809,9 @@ class Component extends DCLogic {
       // day's open at 4x CPU, took ≡ from under a mouse press). The page is drawn whole only when it is not on screen. Those
       // stay; still new after a landing (`_practiceRefill`): the open card's ‹ Show › (the next card's own), the place rows
       // when the set of places changes, and what Session details holds. A press on one of those is kept only by the press latch
-      // (`_panePress`), which owes the landing to it. Pinned by
-      // e2e/journeys/practice-landing-press.spec.ts ("the value landing keeps the page's controls", both sizes) and
-      // tests/practice_page.test.mjs (R409, "in place, its card open")
+      // (`_panePress`), which owes the landing to it. On v1.400.0's card (no ≡, the owner's lab #43) the dock and its bar in the
+      // foot stay too, around the new ‹ Show ›. Pinned by e2e/journeys/practice-landing-press.spec.ts ("the value landing keeps
+      // the card's dock and the page's controls", both sizes) and tests/practice_page.test.mjs (R409, "in place, its card open")
       if (s.rows?.isConnected) this._practiceRefill(s); else this.renderSession();
     } else {
       for (const k of order) if (keys.has(k) && !s.keys.includes(k)) s.keys.push(k);
@@ -8282,14 +8283,14 @@ class Component extends DCLogic {
   }
 
   // A PLAN LANDING ON THE PAGE (DRAW2, v1.300.1, on the list as it opened; PLAN3, v1.399.2, with a card open as well). The SAME
-  // elements after it: the belt, the button, ≡ and the dock around the open card's bar, Belt lessons and its shelf, More new
-  // cards, Session details' summary (folded or open as the player left it), and the place rows while the set of places is the
-  // same (`ngMasterSync` repaints them by place). NEW elements: the session's own cards and the queue; what Session details
-  // holds ("Why these decks?", Refresh plan, the study panel: the study form is moved into a new box, so a study search with
-  // the focus loses it); the place rows when the set of places changes (a value landing usually changes it); and, with a card
-  // open, the card again (`_practiceReopen`, as `_renderPractice` opens it), whose ‹ Show › are the new card's (`_masterDock`).
-  // A press held on a new one is kept only by the press latch (`_panePress`): the landing waits for its release. What
-  // `renderSession` resets for the cards is reset here too.
+  // elements after it: the belt, the button, the dock around the open card's bar (no ≡ since v1.400.0, the owner's lab #43),
+  // Belt lessons and its shelf, More new cards, Session details' summary (folded or open as the player left it), and the place
+  // rows while the set of places is the same (`ngMasterSync` repaints them by place). NEW elements: the session's own cards and
+  // the queue; what Session details holds ("Why these decks?", Refresh plan, the study panel: the study form is moved into a
+  // new box, so a study search with the focus loses it); the place rows when the set of places changes (a value landing usually
+  // changes it); and, with a card open, the card again (`_practiceReopen`, as `_renderPractice` opens it), whose ‹ Show › are
+  // the new card's (`_masterDock`). A press held on a new one is kept only by the press latch (`_panePress`): the landing waits
+  // for its release. What `renderSession` resets for the cards is reset here too.
   _practiceRefill(s) {
     this.deck = null; this.drillEntries = null; this._studyOpen = null; this._inSession = false;
     this._miniReg = {}; this._sessionPaint = {}; this._openMini = null; this._openRow = null; this._focusRow = null;
