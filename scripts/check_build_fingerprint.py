@@ -39,6 +39,8 @@ TIERS
           counts, JSON-LD blocks and their @type histogram, in-article links, the
           structural markers, static/** count, the three root bundle hashes, and
           every static/neural/app/** file's name, byte size and SHA-256.
+          Every count is over the emit MINUS the owner-only dev/ hub (EXCLUDED_DIR, v1.399.4),
+          which is counted, printed, and must be non-zero while forward/ exists (Tier 0).
 
 APP INVENTORY AND BLIND SPOTS
 ----------------------------
@@ -188,6 +190,18 @@ APP_BUILD = ("npm", "run", "regenerate:neural")
 RETIRED_DATE_CARDINALITIES = frozenset((
     "property=article:published_time", "property=article:modified_time",
 ))
+# SCREENS1 (v1.399.4, orchestrator Q2 b): the owner-only /dev hub is LEFT OUT of the census. Its
+# screen gallery holds ~500 pictures that a refresh adds and removes, and the census must not need a
+# guarded capture every time they are re-shot. The hub has its own gates: validate:dev-hub
+# (scripts/check_dev_hub_private.py: no public surface names it, every page noindex, the gallery's
+# budget), validate:forward, and the forward-components journeys.
+# The exclusion is COUNTED, so it cannot hide a collapse: every run prints how many files it left out,
+# and Tier 0 fails when that is ZERO while forward/ (the hub's source) exists. A build that stopped
+# emitting the hub, or a walk that stopped seeing it, is then red here, not invisible.
+# Only this one top-level directory, by exact prefix; no other path is ever excluded.
+# The receipt (golden_provenance.read_capture_receipt) still binds the WHOLE emitted tree, dev/ included.
+EXCLUDED_DIR = "dev/"
+EXCLUDED_SOURCE = ROOT / "forward"
 
 # Capabilities that live INSIDE a bundle rather than in any page's markup, so no per-page
 # marker can see them. The bundle sha already catches any change, but a sha says only
@@ -412,6 +426,23 @@ def check_baseline(base: dict) -> list[str]:
     return problems
 
 
+def exclude_dev(files: dict) -> tuple[dict, int]:
+    """The walk minus EXCLUDED_DIR, and how many files that left out (see EXCLUDED_DIR)."""
+    kept = {rel: rec for rel, rec in files.items() if not rel.startswith(EXCLUDED_DIR)}
+    return kept, len(files) - len(kept)
+
+
+def check_excluded(cur: dict, source: Path | None = None) -> list[str]:
+    """Tier 0: the exclusion must have left SOMETHING out while the hub's source exists."""
+    source = EXCLUDED_SOURCE if source is None else source   # read at call time, so a fixture can point it
+    got = cur["_excluded"]["files"]
+    if got == 0 and source.is_dir():
+        return [f"TIER 0: 0 files left out under {cur['_excluded']['dir']} while {source.name}/ exists. "
+                f"The census leaves the owner-only hub out by counting it; this build did not emit the hub "
+                f"(npm run build:forward), or the walk stopped seeing it."]
+    return []
+
+
 def capture(jobs: int, tree: Path = None, *, receipt_args=None, version: str | None = None) -> dict:
     """`version`: the value normalised in listed files and counted everywhere (check_version_refs).
     main passes package.json's; left None it is read from the tree's own anchored literals."""
@@ -421,6 +452,7 @@ def capture(jobs: int, tree: Path = None, *, receipt_args=None, version: str | N
 
     files = scan_tree(tree, jobs)
     receipt = read_capture_receipt(receipt_args, tree, files=files, require_output_hash=True) if receipt_args else None
+    files, excluded = exclude_dev(files)
     cov = coverage(files)
     version = version or tree_version(tree)
     app, baked, refs = app_inventory(files, tree, version)
@@ -460,6 +492,8 @@ def capture(jobs: int, tree: Path = None, *, receipt_args=None, version: str | N
         "_app_baked": baked,
         "_version_refs": refs,
         "_version": version,
+        # Checked by check_excluded, never committed: a gallery refresh moves it, and the census must not move.
+        "_excluded": {"dir": EXCLUDED_DIR, "files": excluded},
         "bundle_tokens": bundle_tokens,
         "census": {k: cov.get(k, 0) for k in CENSUS_KEYS},
         "zeros": {k: cov.get(k, 0) for k in ZEROS},
@@ -702,12 +736,15 @@ def main() -> None:
           f"· {c['static_files']:,} static files")
     print(f"app assets: covered_files={cur['app_assets']['count']} "
           f"under {APP_PREFIX} (recursive names + bytes + SHA-256)")
+    print(f"left out of the census: {cur['_excluded']['files']:,} files under {cur['_excluded']['dir']} "
+          f"(the owner-only hub; validate:dev-hub and validate:forward gate it; 0 fails while "
+          f"{EXCLUDED_SOURCE.name}/ exists)")
     print("  UNASSERTED BY THIS CENSUS: date spread for article:published_time and "
           "article:modified_time; exact timestamp cardinality retired. "
           "scripts/check_publication_dates.py owns spread; meta presence is still counted here.")
 
     expected = None if a.artifact_only else package_version()
-    floors = (check_floors(cur) + check_app_version(cur["_app_baked"], expected)
+    floors = (check_floors(cur) + check_excluded(cur) + check_app_version(cur["_app_baked"], expected)
               + check_version_refs(cur["_version_refs"], cur["_version"]))
     listed = sorted(n for n, (_, _, is_listed) in cur["_version_refs"].items() if is_listed)
     print(f"version value {cur['_version']!r}: normalised in {len(listed)} listed file(s) "
@@ -730,7 +767,7 @@ def main() -> None:
     if a.update:
         ContentGuard(cur, a, 'updated census').finish()
         a.baseline.parent.mkdir(parents=True, exist_ok=True)
-        for k in ("_app_baked", "_version_refs", "_version"):
+        for k in ("_app_baked", "_version_refs", "_version", "_excluded"):
             cur.pop(k)
         cur["_note"] = NOTE
         a.baseline.write_text(json.dumps(cur, indent=1, sort_keys=True) + "\n")
