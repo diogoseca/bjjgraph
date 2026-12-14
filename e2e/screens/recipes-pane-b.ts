@@ -5,7 +5,14 @@
  * Every setup is copied from the journey that already reaches the state (named beside each recipe), with the same seeds,
  * fixtures and payload rules; a recipe adds only the presses a player makes and waits until the state is on screen.
  * Seeded saved progress (a record in the boot's blob, or the same model writes the journeys make) still counts as `presses`:
- * the state itself is reached by presses on top of it. */
+ * the state itself is reached by presses on top of it.
+ * NOTE (v1.401.0, YOU & YOUR BELT; the independent reader's L7, no change in that PR): this tool still names the drawer before
+ * the belt. inventory.json (JSON, so the note is here) keeps eight rows on it: badge-guest, badge-signed-in and badge-offline
+ * (`.ngAcctChip [data-badge-today]`, the badge's "Today" line, gone), drawer-practice-row (`_renderTrain`, now the foot's goal
+ * slab), and belt-row-wait, -none, -ok and -dip (the drawer's `.ng-dr-rank[data-belt-row]`, now Master the game's own row and
+ * the avatar's belt); `beltRow` below and recipes-pane-a.ts's belt save-line recipe wait on the first `[data-belt-row]`, which is
+ * Master the game's now. forward/every-screen/manifest.json and tests/artifacts/_beltrow_shoot.mjs carry the same names. A tool, not a
+ * gate: the gallery's shots are not re-shot; rename these rows when the gallery is next taken. */
 import { expect, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { resolve } from "node:path"

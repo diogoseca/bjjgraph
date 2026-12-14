@@ -20,6 +20,8 @@
  * Returns {belt, stripes, color, tag, label}. Black wears no stripes and its tag is the number (empty until there is
  * one); every other belt wears 0-4 stripes and no tag. No stripe is drawn that the level does not hold.
  */
+// NOTE (v1.401.0, the independent reader's L3; no change): belt and stripes are re-derived here from `row.level` (L >= 20,
+// floor(L/5), L%5) instead of read from the row; the other two places and the named fix are at app.src.jsx `_paintGoal`.
 export function ngBeltAvatarState(row, ids, colors) {
   const L = row && Number.isInteger(row.level) ? Math.max(0, Math.min(20, row.level)) : 0;
   const black = L >= 20, id = ids[black ? 4 : Math.floor(L / 5)], stripes = black ? 0 : L % 5;

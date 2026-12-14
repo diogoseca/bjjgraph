@@ -62,6 +62,8 @@ export function ngBeltArtHTML(uid) {
  * there is no number yet (the row is not "ok") or nothing is left to reach (at the top). `to` is in points, as printed on
  * the row ("192 to your 1st stripe").
  */
+// NOTE (v1.401.0, the independent reader's L3; no change): this re-derives the next step `_beltRowHTML` writes (app.src.jsx);
+// the three places, and the named fix, are listed at `_paintGoal`.
 export function ngBeltNextStep(row, ids) {
   if (!row || row.state !== "ok") return null;
   if (row.top) return row.top.to > 0 ? { label: "the top of the scale", to: row.top.to } : null;

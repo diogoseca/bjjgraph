@@ -32,8 +32,13 @@ import { resolve } from "node:path"
  *  - the legend never meets the index; every index row stays reachable (1440x560 by wheel, 1366x560 by a finger's drag) and
  *    answers its press.
  *  - the search icon is a 44px target under the drawer button, in its column (v1.401.0, the owner's lab "medal" #30: at the
- *    drawer's search box row, top 62; until then 6px right of the drawer button, at its top, owner note 3 above), covering
- *    neither the index nor the stage;
+ *    drawer's search box row, top 62; until then 6px right of the drawer button, at its top, owner note 3 above). It covers
+ *    none of the index, the landing card, its film, the hand or the article (each starts below it). THE STAGE IS NO LONGER
+ *    CLEAR OF IT (L4 of the independent reader of v1.401.0): the node band spans the width, so in the drawer button's column
+ *    the icon sits over the band's left edge; what is claimed is that the band starts below the drawer button's row and that
+ *    the landed place is framed clear of the icon by 24px. A tap within about 24px of the icon is the icon's (Chromium's touch
+ *    adjustment), so a node drawn that close to it is hard to tap at 390x631: an accepted cost, named in the PR body
+ *    (esc-leaves-roll, map-cloze-look and map-press-closes-page sample no point within 24px of a control);
  *    every sampled point of it at 390x631 hits it; a press opens the drawer with its search box focused; it is hidden while the
  *    drawer is open; "/" takes the same seam.
  * Dev's 768-by-touch half of "the key is hidden once a node is revealed", run on v1.395.0's merged build (8 Dec 2026): green by

@@ -10136,6 +10136,12 @@ class Component extends DCLogic {
    * (`_ensureBeltArt`), which the drawer's opening already asked for, so the days join the count when it lands and never
    * stand in for anything before. THE LINE NEVER CUTS: it steps its size down, half a pixel at a time, to 10.5 px at most
    * (#44), measured only when its text or width changed. Written only when it changed (SIDE-R2 M10).
+   * NOTE (v1.401.0, the independent reader's L3; no change in that PR): the belt is computed in three places that agree today.
+   * `ngRatingRow(this.beltWorn().level, reading-if-its-frame)` is written out here, in `_paintYou` and in `_paintBeltRow`;
+   * `ngBeltNextStep` (belt-art.src.js) re-derives the next step that `_beltRowHTML` writes; and `ngBeltAvatarState`
+   * (belt-avatar.src.js) re-derives belt and stripes from the level rather than reading the row's. belt-avatar.spec.ts ("against
+   * Master the game's own belt row") and tests/belt_avatar.test.mjs hold them together; a change to `ngRatingBeltOf` (a new black
+   * threshold, say) must change all three. The fix named: one `_beltRowNow()` seam, the avatar reading `row.belt`/`row.stripes`.
    */
   _paintGoal(t) {
     const box = this._goalSlab(); if (!box) return;
@@ -10237,6 +10243,9 @@ class Component extends DCLogic {
       if (this.__ngDestroyed) return;
       // ITS STYLESHEET FIRST (D1, belt-art.css): written once a page (a remounted app finds it; `spa-preserve` keeps it
       // through Quartz's head patch), before the drawing goes in, so the belt and its tag are never drawn unstyled
+      // NOTE (v1.401.0, the independent reader's L6; no change): once per DOCUMENT, by its id: a newer belt-art.js landing in
+      // the same document (a deploy between two SPA navigations, the module asked again) keeps the older sheet. Harmless while
+      // belt-art.css keeps its shape; if it changes shape between deploys, write the sheet by the module's own version.
       if (!document.getElementById("ng-belt-css")) { const st = document.createElement("style"); st.id = "ng-belt-css"; st.setAttribute("spa-preserve", ""); st.textContent = m.NG_BELT_CSS; document.head.appendChild(st); }
       this._beltArt = m; this._paintYou(); this._paintGoal();
       // A BLACK BELT'S NUMBER FROM THE START (the owner's Q8 a, 8 Dec): black wears its number on the tag, so its row is read
@@ -10253,6 +10262,10 @@ class Component extends DCLogic {
    * THE LEGEND IS NOT ITS NEIGHBOUR: the interim seat that stood it right of the player (helmet.html, the legend and its win bar
    * beside him) is dropped in v1.401.0 for the reader's own (the lab's #9 / #35, READER & CHROME v1.390.0: the legend in the
    * map's bottom right, its key gone a few seconds after its first frame), which this branch lands after. The seat reads no legend.
+   * NOTE (v1.401.0, the independent reader's L5; no change): the crowd test measures every frame the map moves (a
+   * getBoundingClientRect for each listed surface, a getComputedStyle for some), paid only in motion (the loop sleeps after
+   * three calm frames) and not measured. If it shows in a profile: test only when a listed surface's rect changed, or every Nth
+   * frame.
    */
   _paintMapYou() {
     const el = this.mapYouRef?.current; if (!el || this.deckShown) return;
