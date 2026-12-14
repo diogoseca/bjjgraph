@@ -117,6 +117,12 @@ const WEARS: Record<string, Record<string, string>> = {
   },
 }
 const BELTS = [{ name: "white", lvl: 3 }, { name: "blue", lvl: 7 }, { name: "black", lvl: 20 }]
+// THE MAP'S TAG wears the lab's own shadow, one soft shadow (#11's `.mxp-elo`; LAB PARITY at 390x631, v1.401.0, belt-art.css);
+// the foot's keeps #10's, the table's. STALE SPEC: "both avatars wear it alike" ran first, unchanged, on the build with that fix
+// (served belt-art.js af9f7069), red for every belt at both sizes (the map's tag 0 1px 3px against the foot's 0 1px 2px and its
+// inset hairline). Restated: alike in every part and every property but the tag's shadow, and the map's tag's shadow claimed
+const SHADOW = TAG.indexOf("boxShadow"), MAP_TAG_SHADOW = "rgba(0, 0, 0, 0.55) 0px 1px 3px 0px"
+const butShadow = (look: Record<string, string>) => ({ ...look, tag: look.tag.split("|").filter((_, i) => i !== SHADOW).join("|") })
 
 for (const v of [{ w: 1440, h: 900 }, { w: 390, h: 844 }]) for (const b of BELTS) test(`D1: the belt looks as it did, ${b.name} (${v.w}x${v.h})`, async ({ page }) => {
   await page.setViewportSize({ width: v.w, height: v.h })
@@ -125,7 +131,8 @@ for (const v of [{ w: 1440, h: 900 }, { w: 390, h: 844 }]) for (const b of BELTS
   await expect(page.locator(".ng-you-av .ng-belt-art"), "the belt is drawn in both avatars").toHaveCount(2, { timeout: 30_000 })
   if (b.name === "black") await expect(page.locator("[data-map-player] [data-belt-tag]"), "the number is in").toHaveText(/^\d{4}$/, { timeout: 30_000 })
   const [foot, map] = await drawnLook(page)
-  expect(foot, `${b.name}: both avatars wear it alike`).toEqual(map)
+  expect(butShadow(foot), `${b.name}: both avatars wear it alike, but for the tag's shadow`).toEqual(butShadow(map))
+  expect(map.tag.split("|")[SHADOW], `${b.name}: the map's tag wears the lab's own shadow (#11)`).toBe(MAP_TAG_SHADOW)
   expect(foot, `${b.name}: the belt looks as it did (each drawn part's computed style)`).toEqual({ ...BASE, ...WEARS[b.name] })
 })
 

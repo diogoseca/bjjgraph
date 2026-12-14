@@ -86,3 +86,5 @@
   .ng-you-av[data-belt="black"] .ng-belt-art .sp{display:none;}
   .ng-belt-tag{display:none;position:absolute;z-index:5;left:24px;top:38px;height:11px;padding:0 2px;border-radius:2.5px;background:#b8282f;color:#fff;font:700 8.5px/11px "Plus Jakarta Sans",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;box-shadow:0 1px 2px rgba(0,0,0,.55),inset 0 0 0 .5px rgba(255,255,255,.2);pointer-events:none;}
   .ng-you-av[data-tag] .ng-belt-tag{display:block;}
+  /* the map's tag wears the lab's own shadow (#11's `.mxp-elo`, placed by #37; LAB PARITY at 390x631, v1.401.0); the foot's keeps #10's */
+  .ng-mapyou-me .ng-belt-tag{box-shadow:0 1px 3px rgba(0,0,0,.55);}
