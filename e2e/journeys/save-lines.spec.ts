@@ -30,6 +30,9 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  *                                                                     → was "foot …" red on the badge's line; EQUIVALENT on the
  *                                                                       belt's (Master the game's belt row takes it), 8 Dec
  *   M5b foot  `_placeBeltLine` reads no belt row                      → "foot … opened straight into Master the game" red
+ * L1 (the independent reader of v1.401.0: a line spent while the drawer was still invisible, D2's wait): MOOT since D2's
+ * re-ruling (14 Dec), as "L1 …" below claims: with app/belt-art.js held, his first number lands on the open drawer and the
+ * line's showing is counted while the drawer is drawn. Mutant W1 (D2's wait brought back alone) → "L1 …" red, both views.
  * NOT PINNED: the line's look (the screens in the PR are the evidence); `pagehide`'s write of the mark (the drawer's close
  * writes the same mark, and that is what is asserted).
  * NOT SERVED HERE: the cloud (the auth fixture's account starts empty); dossiers (the harness's `{}`: no film strip).
@@ -156,6 +159,41 @@ for (const v of VIEWS) test(`belt (${v.name}): his first number brings the line 
   await expect(page.locator(".ngAcctChip .ng-you-av")).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
   await page.waitForTimeout(400)
   expect(await lines(page), "a later day: no line, the belt's or the badge's").toEqual([])
+})
+
+for (const v of VIEWS) test(`L1 (${v.name}): a line is spent only while the drawer is drawn: the drawing held, his first number landing on the open drawer`, async ({ page }) => {
+  await page.setViewportSize({ width: v.w, height: v.h })
+  const fx = await record(true)
+  await bootGuest(page, fx, fx.day, { payloads: { "app/belt-art.js": { never: true } } })
+  let release!: () => void
+  const gate = new Promise<void>((r) => { release = r })
+  await page.route(/\/flashcards\/live-\d+\.json(\?.*)?$/, async (r) => {
+    await gate
+    const name = new URL(r.request().url()).pathname.split("/").pop()!
+    await r.fulfill({ status: 200, contentType: "application/json", body: readFileSync(resolve(SERVED, "flashcards", name), "utf8") })
+  })
+  // every showing counted (`neural_save_line_shown`, the day's mark written with it), with whether the drawer was drawn then
+  await page.evaluate(() => {
+    const a = (window as W).__neural, t = a.track.bind(a), w = window as W
+    w.__shown = []
+    a.track = (ev: string, p: W) => {
+      if (ev === "neural_save_line_shown") {
+        const d = document.querySelector(".ng-drill") as HTMLElement
+        let op = 1; for (let e: HTMLElement | null = d; e; e = e.parentElement) op *= Number(getComputedStyle(e).opacity)
+        w.__shown.push({ line: p && p.line, drawn: d.getClientRects().length > 0 && op > 0.01 && !d.hasAttribute("data-foot-wait") })
+      }
+      return t(ev, p)
+    }
+  })
+  await openDrawer(page, v.touch)
+  await expect(page.locator(".ngAcctChip .ng-you-av")).toHaveAttribute("data-belt-state", "wait")
+  expect(await page.evaluate(() => !(window as W).__neural._beltArt), "premise: the drawing is held").toBe(true)
+  release()
+  await expect(page.locator(".ngAcctChip .ng-you-av")).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
+  await expect.poll(() => page.evaluate(() => (window as W).__shown.length), { message: "premise: his first number's line was shown" }).toBeGreaterThan(0)
+  const shown: W[] = await page.evaluate(() => (window as W).__shown)
+  expect(shown.filter((x) => !x.drawn), "every showing counted while the drawer is drawn: never one spent unseen").toEqual([])
+  expect(await lines(page), "the one line, his belt's, on screen").toEqual([{ kind: "belt", text: "Your belt lives in this browser only.", shown: true }])
 })
 
 for (const v of VIEWS) test(`list (${v.name}): his first list says where it is kept once it holds a technique, and takes the slot from the belt's`, async ({ page }) => {
