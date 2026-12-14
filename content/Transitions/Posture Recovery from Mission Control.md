@@ -36,27 +36,6 @@ description: "Master posture recovery from Mission Control in BJJ. Complete guid
 
 
 
-<!-- Schema Markup - VideoObject (curated film-study clips) -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  "name": "Posture Recovery from Mission Control \u2014 Film Study",
-  "itemListElement": [
-    {
-      "@type": "VideoObject",
-      "position": 1,
-      "name": "Passing Rubber Guard: Posture Preservation",
-      "description": "Posture Recovery from Mission Control film study: Passing Rubber Guard: Posture Preservation.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/3RAXSx1a4OA/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/3RAXSx1a4OA",
-      "url": "https://www.youtube.com/watch?v=3RAXSx1a4OA",
-      "duration": "PT411S"
-    }
-  ]
-}
-</script>
-
 
 
 <script type="application/ld+json">
@@ -95,24 +74,6 @@ The fundamental challenge of this technique is that Mission Control's mechanical
 
 </section>
 
-
-<section id="film-study" class="content-section">
-
-## Film Study
-
-<p class="section-subtitle">Watch Posture Recovery from Mission Control in action — curated instructionals</p>
-
-
-<div class="film-clip">
-
-![](https://www.youtube.com/watch?v=3RAXSx1a4OA)
-
-<p class="clip-credit"><strong>Passing Rubber Guard: Posture Preservation</strong> · 6:51 · <a href="https://www.youtube.com/watch?v=3RAXSx1a4OA" rel="noopener">Watch on YouTube</a></p>
-
-</div>
-
-
-</section>
 
 
 <section id="possible-outcomes" class="content-section">
