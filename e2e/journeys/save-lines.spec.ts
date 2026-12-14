@@ -306,6 +306,11 @@ for (const v of VIEWS) test(`foot (${v.name}): a drawer opened straight into Mas
   expect(at, "under Master the game's own belt row, not in the foot, where the page hides a line").toEqual({ underRow: true, inFoot: false })
   expect((await lines(page)).map((l) => [l.kind, l.shown]), "one line, on screen").toEqual([["belt", true]])
   expect(shown, "counted once, a line seen").toEqual(["belt"])
+  // THE ✕ FOLDS THE CARD FIRST (dev v1.400.0, U262 a: "the drawer's ✕ folds the card as the dimmed part does, and the drawer
+  // stays open"); the next ✕ closes the drawer. STALE SPEC: one ✕ ran first on the merge's build (fac103dcb), red at
+  // closeDrawer's "the drawer head is hidden", at 1440 and at 390x631
+  await press(page, ".ng-explorer-close", "the drawer's ✕, which folds the card", v.touch)
+  await expect(page.locator("[data-practice-page]"), "the ✕ folds the card").toHaveCount(0)
   await closeDrawer(page, v.touch)
   expect(await marks(page), "the day is marked for a line seen").not.toBeNull()
   // the same day, the drawer's list: none again (once a day)
