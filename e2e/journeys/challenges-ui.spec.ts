@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { journey } from "../dsl";
+import { journey, masterListSeam } from "../dsl";
 
 const progressBlob = (overrides: Record<string, unknown> = {}) => ({
   v: 2,
@@ -396,14 +396,11 @@ test.describe("Challenges UI", () => {
       await expect(page.locator("[data-practice-page] .ng-track-card[data-track='black']"), "Enter on the row opens the corridor").toHaveCount(1);
       // L1 (v1.290.0): the corridor sits folded under "Belt lessons", the list's last row; the keyboard opens it there first
       // (PUX1: the page opens on its first card once the plan is in, the list behind it. SINCE v1.400.0, the owner's lab #43, the
-      // card has no ≡; since route 4 its own title is the way, or a "Guess the moves" card's ⌄ on its place line: Tab to it and
-      // Enter, the keyboard's way, as dev's ≡ was. Restated on the merge of dev v1.399.0: the seam `masterList` the branch had
-      // put here now waits for the plan to settle (PLAN2), which this test's paused clock never lets happen: run first on the
-      // merged build, red at 240 s at both entries)
-      if (await page.locator("[data-master-dock]").isVisible()) {
-        const unfold = (await page.locator("[data-cloze] [data-master-unfold]").count()) ? "[data-cloze] [data-master-unfold]" : "[data-master-card] [data-master-row][data-on]";
-        await tabTo(unfold, "the card's title, the list"); await page.keyboard.press("Enter");
-      }
+      // card has no ≡, and SINCE U280 d (the owner, 10 Dec 2026: no way to the list until the day's goal is met) no press of the
+      // card leads to it: route 4's title and ⌄, which the keyboard took here, are gone (run first on the build without them: red
+      // at "the card's title, the list", no such Tab stop). The list here is the app's own seam (`masterListSeam`, what its doors
+      // call; not `masterList`, which waits for the plan to settle, PLAN2, and this test's paused clock never lets it)
+      if (await page.locator("[data-master-dock]").isVisible()) await masterListSeam(page);
       const belts = await tabTo("[data-master-belts]", "Belt lessons");
       await page.keyboard.press("Enter");
       await expect(belts, "Enter unfolds the shelf").toHaveAttribute("aria-expanded", "true");

@@ -1,41 +1,27 @@
 import { expect, test, type Page } from "@playwright/test"
 import { resolve } from "node:path"
-import { journey } from "../dsl"
+import { journey, masterListSeam } from "../dsl"
 
-/** THE CARD'S OWN TITLE UNFOLDS THE LIST (v1.400.0, route 4: MEDAL-LAB's recommendation, from the routes critic's "missed
- * route"; Cobbler, 9 Dec 2026: "do not decide it and do not wait for it: build the route you recommend"). Since the owner's lab
- * #43 the open card had no way to its list ("Compare practice choices", Session details, the places, More new cards, Belt
- * lessons) until the day's goal was met. Now the open place's row, the card's header (#55), is the card's disclosure: a quiet
- * ⌄ after the place's name in the bar's ink (#8f98b5), no border, `aria-expanded="false"`, named "<place>, <side>: show the list";
- * its press (mouse, touch, ⏎ or Space) is `_masterList`: the card folds back into the list it came from, that row in place,
- * the session and every answer kept (a shown card stays ungraded and owed, the day's count does not move), and the focus is
- * on the list's Start/Continue. A "Guess the moves" card hides the header (#78): its place line carries the same ⌄. A card no
- * place row heads (a deck More new cards opened, a loose card) is headed by its deck's own open row, its › already turned
- * down: that row is its title (plan-start-standing.spec.ts's "after 100 decks" presses More ten times, each time reaching it
- * through the open card's title, whichever of the three it is: red there on the merge before this row was a title). The bar
- * stays exactly ‹ Show › (#43 and its pins), the one-press fold holds (U262 a, #38/#71). ALSO: the dimmed sidebar is `inert`
- * while practising (it took no pointer but its 12 controls stayed Tab stops); its press still lands on the drawer and folds.
- * Presses from the open card: 1 to the list, then Session details & queue and Refresh plan: 3 to "Compare practice choices"
- * ("Why these decks?" is skipped: Refresh plan is drawn once the details open).
+/** THE CARD'S HEADER IS A PLAIN ROW, AND NOTHING ON THE OPEN CARD LEADS TO THE LIST (U280 d, the owner, 10 Dec 2026: "There is
+ * no way to the list or to Compare practice choices until the daily goal is met - there shouldnt ever be, those are now forgone
+ * screens right? it simplifies things i think"). Route 4 (v1.400.0, MEDAL-LAB's recommendation: the open place's row as the card's
+ * disclosure, its ⌄, a "Guess the moves" card's ⌄ on its place line, the open deck's own row as a title, all through
+ * `ngMasterUnfold`) is REMOVED. Its claims left with it, each run once against the removal first and red there, which is the
+ * point (U280 d): "a disclosure, folded", "named for its press", the ⌄'s glyph, ink and place, "the list shows" at the title's
+ * press, the focus on Start/Continue, "Compare practice choices, in 3 presses from the card", and the place line's ⌄. Pinned
+ * now: the header takes no press (a press on it, mouse or touch, changes nothing: no list, the same card, nothing written); no
+ * list control is on screen or reachable from the open card (by the pointer: none drawn; by the keyboard: no Tab stop from the ✕
+ * to the end of the drawer is one); and the keyboard's walk from the ✕ goes to the card's own controls (its next stop is the
+ * card's Show, the bar's middle `.mr`; measured). KEPT: the dimmed sidebar is `inert` while practising (it took no pointer but its 12 controls stayed
+ * Tab stops; ngCardFlag); the one-press fold (#38/#71).
  * The BUILT page, the seeded player of practice-card-first.spec.ts (tests/_practice_order_fixture.mjs) for a card, and
  * practice-card-over.spec.ts's (six moves due at three places) for a "Guess the moves" card; pressed at measured points: the
  * mouse at 1440x900, touch taps at 390x631 (a short phone) and 390x844, the keyboard at 1440x900 and 390x844.
- * RED BEFORE: all 9 run on the merged build without the route (v1.400.0's merge of dev v1.399.0, 9 Dec 2026), each red at the
- * route's own first claim, every premise before it green: the three "unfolds" at "a disclosure, folded" (no aria-expanded);
- * the three "left by its title" at the title's press ("the point under the press is the control", a <div> under it: the
- * header took no pointer); both keyboard tests at "the next Tab stop after the ✕ is the card's title" (the dimmed sidebar's
- * controls came first); the Guess the moves card at its ⌄'s aria-expanded (no ⌄).
- * MUTANTS (built into the bundle, each run alone after a green control, the served bundle proven by sha256): R4-M1 the
- * title's press taken away (`ngMasterUnfold` returns at once) → all 9 at "the list shows"; R4-M2 `inert` dropped (`ngCardFlag`
- * leaves the sidebar as it is) → both "keyboard…" at "the next Tab stop after the ✕"; R4-M3 the focus not moved (no `focus()`
- * after `_masterList`) → the three "unfolds", both "keyboard…" and the ⌄ at "the focus is on Start/Continue" (6 of 9, 9 Dec).
- * NOT COVERED: a Belt-lessons shelf card's header (it is the same row, `data-master-card="shelf"`).
- * LAB PARITY (v1.400.0; the owner, twice on 10 Dec 2026: the lab page, an older build with the
- * design patches on, "is what is intended"; a parity probe compared it with this build at 1440x900 and 390x631). Each claim
- * below carries the lab's value, measured on the lab's own page as a client (its dock hidden, its channel blocked):
- *   G8  a "Guess the moves" card's place line on one line, its size stepping from 18 px down to 12 (#50), route 4's ⌄ in its
- *       width, the ⌄ a 44 px tall press (it was 40x32) that makes the line no taller ("from Standing Position Bottom?" at 390:
- *       15.5 px; at 1440 16 px);
+ * LAB PARITY (v1.400.0; the owner, twice on 10 Dec 2026: the lab page, an older build with the design patches on, "is what is
+ * intended"; a parity probe compared it with this build at 1440x900 and 390x631). Each claim below carries the lab's value,
+ * measured on the lab's own page as a client (its dock hidden, its channel blocked):
+ *   G8  a "Guess the moves" card's place line on one line, its size stepping from 18 px down to 12 (#50) only when it must
+ *       (route 4's ⌄ beside it left with U280 d, so the line has its whole width);
  *   G11 the multiple choice's question and answers 27 px in from the sheet (x 39 to 320 at 1440, 39 to 303 at 390): the deck's
  *       own 8 px, the rule the trim (e5a0c8b65) took for dead;
  *   G12 the header row 9 px in (x 21), its name 37 px in (x 49), 44 px tall;   G13 the kind tag 11 px under it;
@@ -43,9 +29,13 @@ import { journey } from "../dsl"
  *   G16 a multiple choice's ‹ › 44x48, and once answered › the 64x44 outline pill (#60, #69);
  *   G17 the answered rows keep the plain fill (#58 over #54's tints), a ring only;
  *   G18 the pill named "Show article" / "Hide article", its chevron drawn and out of its name (#49);
- *   G20 the list gives the address and the title back to the session's origin, as the fold does (it was the last card's).
+ *   G20 the list gives the address and the title back to the session's origin, as the fold does (it was the last card's): the
+ *       list now shows only at the app's own doors (the last ask graded, the goal met, a corridor door), through `_masterList`,
+ *       which this journey calls (`masterListSeam`).
  * RED BEFORE (10 Dec, the HEAD build 15c27e270, every LAB PARITY claim run soft so each one reports): all red, at every size
  * it runs at; MUTANT (built, served bundle by sha256): the deck's padding taken away again → G11 red at all three sizes.
+ * U280 d's pins RED BEFORE on the route 4 build (b49e0d25e): "a press on the header changes nothing" (the list showed), "no list
+ * control is a Tab stop" (the header and the place line's ⌄ were), and "the next Tab stop after the ✕" (the header was).
  */
 
 type W = any
@@ -127,16 +117,37 @@ const kept = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, s = a._session
   return { same: s === (window as W).__routeS, keys: s ? s.keys.join(",") : "", done: a.practiceToday().done, srs: JSON.stringify(a.srs || {}), moves: JSON.stringify(a.moves || {}) }
 })
-/** what the title says and draws: its name, its state, its ⌄ (the pseudo-element) and the bar under the card */
-const title = (page: Page) => page.evaluate((sel) => {
-  const el = document.querySelector(sel) as HTMLElement | null, body = el && el.querySelector(".ng-mbody"), name = el && el.querySelector(".ng-mname")
-  const after = body ? getComputedStyle(body, "::after") : null
+/** the card's header (the open place's row) as it stands: whether it takes a press (what is under its centre), a Tab stop, a
+ *  disclosure, a ⌄; and the bar under the card */
+const header = (page: Page) => page.evaluate((sel) => {
+  const el = document.querySelector(sel) as HTMLElement | null, body = el && el.querySelector(".ng-mbody")
+  const after = body ? getComputedStyle(body, "::after") : null, r = el ? el.getBoundingClientRect() : null
+  const under = r ? document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2) : null
   const bar = [...document.querySelectorAll("[data-master-bar] > button")].filter((b) => (b as HTMLElement).offsetParent !== null)
-  return { seat: el ? el.getAttribute("data-master-row") : null, label: el && el.getAttribute("aria-label"), expanded: el && el.getAttribute("aria-expanded"),
-    glyph: after ? after.content : "", ink: after ? after.color : "", border: el ? getComputedStyle(el).borderTopStyle : "",
-    afterName: !!(name && body && name.getBoundingClientRect().right <= body.getBoundingClientRect().right - 10),
+  return { seat: el ? el.getAttribute("data-master-row") : null, shown: !!el && !!el.offsetParent, x: r ? r.left + r.width / 2 : 0, y: r ? r.top + r.height / 2 : 0,
+    press: !!el && !!under && (under === el || el.contains(under)), tab: el ? el.tabIndex : null, expanded: el && el.getAttribute("aria-expanded"), glyph: after ? after.content : "",
     bar: bar.map((b) => (b.classList.contains("mp") ? "‹" : b.classList.contains("mn") ? "›" : "action")), list: document.querySelectorAll("[data-master-list]").length }
 }, TITLE)
+/** what the open card itself shows: the list's controls on screen (none, U280 d), the card open */
+const LIST_CONTROLS = "[data-master-start],[data-master-belts],[data-practice-details] > summary,[data-gameplan-refresh],[data-plan-more] button,[data-master-unfold],[data-master-group] ,.ng-mrow:not([data-on])"
+const listOnScreen = (page: Page) => page.evaluate((q) => [...document.querySelectorAll(q)].filter((e) => { const r = (e as HTMLElement).getBoundingClientRect(); return (e as HTMLElement).offsetParent !== null && r.width > 0 && r.height > 0 && !(e as HTMLElement).matches("[data-on]") }).map((e) => e.getAttribute("data-master-row") ?? e.tagName.toLowerCase()), LIST_CONTROLS)
+/** the keyboard's walk from the ✕: every Tab stop until the focus leaves the drawer (or 40 stops), each named */
+const tabWalk = async (page: Page) => {
+  await page.locator(".ng-explorer-close").focus()
+  const stops: { what: string; list: boolean; card: boolean }[] = []
+  for (let i = 0; i < 40; i++) {
+    await page.keyboard.press("Tab")
+    const f = await page.evaluate((q) => {
+      const e = document.activeElement as HTMLElement | null, d = document.querySelector(".ng-drill") as HTMLElement
+      if (!e || !d.contains(e)) return null
+      return { what: e.tagName.toLowerCase() + (e.getAttribute("data-master-row") != null ? "[data-master-row=" + e.getAttribute("data-master-row") + "]" : "") + (e.className && typeof e.className === "string" ? "." + e.className.split(" ").join(".") : "") + (e.hasAttribute("data-mini-deck") ? "[data-mini-deck]" : "") + (e.hasAttribute("data-cloze") ? "[data-cloze]" : ""),
+        list: e.matches(q) || !!e.closest("[data-master-rows] > .ng-mrow"), card: !!e.closest("[data-master-ask],[data-master-dock]") }
+    }, LIST_CONTROLS)
+    if (!f) break
+    stops.push(f)
+  }
+  return stops
+}
 /** the list as the press leaves it: shown, the place's row in it, and where the focus is */
 const listed = (page: Page, seat: string) => page.evaluate((k) => {
   const a = (window as W).__neural, s = a._session, row = document.querySelector(`[data-master-row="${CSS.escape(k)}"]`) as HTMLElement | null
@@ -172,56 +183,35 @@ for (const v of [{ w: 1440, h: 900, touch: false }, { w: 390, h: 631, touch: tru
   test.describe(`${v.w}x${v.h}, ${v.touch ? "touch" : "mouse"}`, () => {
     test.use(v.touch ? { viewport: { width: v.w, height: v.h }, hasTouch: true, isMobile: true } : { viewport: { width: v.w, height: v.h } })
 
-    test(`the card's title unfolds the list in one press, the session kept; Compare in 3 (${v.w}x${v.h})`, async ({ page }) => {
+    test(`the card's header is a plain row: a press on it changes nothing, no list control on the card (${v.w}x${v.h})`, async ({ page }) => {
       const j = await cards(page)
       const origin = await page.evaluate(() => ({ path: location.pathname, title: document.title }))
       await open(page, j, v.touch)
-      const t = await title(page)
-      expect(t.seat, "premise: the open place's row heads the card").not.toBeNull()
-      expect(t.expanded, "a disclosure, folded").toBe("false")
-      expect(t.label, "named for its press").toMatch(/^[^:]+: show the list$/)
-      expect(t.glyph, "a ⌄ is drawn after the name").toBe('"›"')
-      expect(t.ink, "in the bar's ink (#8f98b5)").toBe("rgb(143, 152, 181)")
-      expect(t.border, "no border").toBe("none")
-      expect(t.afterName, "the ⌄ stands after the place's name, inside the title").toBe(true)
-      expect(t.bar, "the bar stays exactly ‹ Show › (#43)").toEqual(["‹", "action", "›"])
-      expect(t.list, "no list button (#43)").toBe(0)
+      const h = await header(page)
+      expect([h.seat !== null, h.shown], "premise: the open place's row heads the card").toEqual([true, true])
+      expect(h.bar, "the bar stays exactly ‹ Show › (#43)").toEqual(["‹", "action", "›"])
+      expect(h.list, "no list button (#43)").toBe(0)
+      // U280 d: no disclosure, no ⌄, no press, no Tab stop
+      expect([h.expanded, h.glyph === "none" || h.glyph === "" || h.glyph === "normal", h.press, h.tab], "U280 d: the header is a plain row: no disclosure, no ⌄, no press, no Tab stop").toEqual([null, true, false, -1])
+      expect(await listOnScreen(page), "U280 d: no control of the list is on screen while the card is open").toEqual([])
       const g = await geom(page)
-      expect(g.header, "LAB PARITY (G12): the header row where the lab draws it, 9 px in from the sheet's edge (x 21), its name 37 px in (x 49), a 44 px press").toEqual([9, 37, 44])
+      expect(g.header, "LAB PARITY (G12): the header row where the lab draws it, 9 px in from the sheet's edge (x 21), its name 37 px in (x 49), 44 px tall").toEqual([9, 37, 44])
       expect([g.bar, g.footPad], "LAB PARITY (G15): the bar 25 px in from the card's sides, the foot's padding the lab's 12px 24px 16px").toEqual([[25, 25], "12px 24px 16px"])
+      // a press on the header's centre: what is under it takes it, and nothing changes
       const before = await kept(page)
-      await press(page, TITLE, "the card's title", v.touch)
-      await expect.poll(async () => (await listed(page, t.seat!)).list, { message: "the list shows" }).toBe(true)
-      expect(await page.evaluate(() => ({ path: location.pathname, title: document.title })), "LAB PARITY (G20): the list gives the address and the title back, as the fold does (the session's origin, the page the map shows)").toEqual(origin)
-      const l = await listed(page, t.seat!)
-      expect(l.card, "the card folded back into the list").toBe(0)
-      expect(l.belts, "the list's own rows are on screen (Belt lessons)").toBe(true)
-      expect(l.row, "the place's row is in the list, in place").toBe(true)
-      expect(l.focus, "the focus is on Start/Continue").toBe("start")
+      if (v.touch) await page.touchscreen.tap(h.x, h.y); else await page.mouse.click(h.x, h.y)
+      await j.advance(300)
+      expect(await page.evaluate(() => { const s = (window as W).__neural._session; return { list: !!s.list, card: document.querySelectorAll("[data-master-card]").length } }), "U280 d: a press on the header shows no list; the card stays").toEqual({ list: false, card: 1 })
       expect(await kept(page), "the session, its decks, the day's count and every record kept").toEqual(before)
-      // 1 press to the list; then 2 more to "Compare practice choices"
-      await press(page, "[data-practice-details] > summary", "Session details & queue", v.touch)
-      await expect(page.locator("[data-practice-details]")).toHaveAttribute("open", "")
-      await press(page, "[data-gameplan-refresh]", "Refresh plan", v.touch)
-      await expect(page.locator("[data-game-study-controls]"), "Compare practice choices, in 3 presses from the card").toHaveCount(1, { timeout: 30_000 })
+      // G20: the list (at one of the app's own doors, `_masterList`) gives the address and the title back
+      await masterListSeam(page)
+      await expect.poll(async () => (await listed(page, h.seat!)).list, { message: "premise: the list shows at the app's seam" }).toBe(true)
+      expect(await page.evaluate(() => ({ path: location.pathname, title: document.title })), "LAB PARITY (G20): the list gives the address and the title back, as the fold does (the session's origin, the page the map shows)").toEqual(origin)
     })
 
-    test(`a shown card left by its title stays ungraded and owed; the fold is still one press (${v.w}x${v.h})`, async ({ page }) => {
+    test(`the fold is one press; the dimmed sidebar is inert behind the card (${v.w}x${v.h})`, async ({ page }) => {
       const j = await cards(page)
       await open(page, j, v.touch)
-      const t = await title(page)
-      const reveal = "[data-master-bar] .mr:not([disabled])"
-      if (await page.locator(reveal).count()) {
-        await press(page, reveal, "Show", v.touch)
-        await j.advance(300)
-      }
-      const before = await kept(page)
-      await press(page, TITLE, "the card's title", v.touch)
-      await expect.poll(async () => (await listed(page, t.seat!)).list, { message: "the list shows" }).toBe(true)
-      expect(await kept(page), "nothing graded, the day's count unchanged").toEqual(before)
-      // back to a card from the list's own button, then the one-press fold (U262 a, #38/#71): the dimmed sidebar's press
-      await press(page, "[data-master-start]", "Start/Continue", v.touch)
-      await expect(page.locator("[data-master-dock]"), "a card again").toBeVisible({ timeout: 10_000 })
       // a point of the dimmed part between the drawer's head and the card's sheet
       const gap = await page.evaluate(() => ({ head: (document.querySelector(".ng-drawer-head") as HTMLElement).getBoundingClientRect().bottom, card: (document.querySelector(".ng-pane-drillhead + div") as HTMLElement).getBoundingClientRect().top }))
       expect(gap.card - gap.head, "premise: the dimmed part shows between the head and the card").toBeGreaterThan(20)
@@ -260,39 +250,23 @@ for (const v of [{ w: 1440, h: 900, touch: false }, { w: 390, h: 631, touch: tru
   })
 }
 
-for (const v of [{ w: 1440, h: 900, key: "Enter" }, { w: 390, h: 844, key: "Space" }]) {
+for (const v of [{ w: 1440, h: 900 }, { w: 390, h: 844 }]) {
   test.describe(`keyboard ${v.w}x${v.h}`, () => {
     test.use({ viewport: { width: v.w, height: v.h } })
 
-    test(`keyboard: Shift+Tab from the card is its title, ${v.key} lists; the sidebar behind is out of the Tab order (${v.w}x${v.h})`, async ({ page }) => {
+    test(`keyboard: from the ✕ the next stop is the card's Show; no Tab stop leads to the list; the sidebar behind is out of the Tab order (${v.w}x${v.h})`, async ({ page }) => {
       const j = await cards(page)
       await open(page, j, false)
-      const t = await title(page)
-      // the dimmed sidebar is inert: from the ✕, the next stop is the card's title (no dimmed search, rows or "Master the game")
-      await page.locator(".ng-explorer-close").focus()
-      await page.keyboard.press("Tab")
-      expect(await page.evaluate((sel) => document.activeElement === document.querySelector(sel), TITLE), "the next Tab stop after the ✕ is the card's title").toBe(true)
       const inert = await page.evaluate(() => [".ng-explorer-tools", ".ng-learning-list"].map((s) => (document.querySelector(s) as HTMLElement).inert))
       expect(inert, "the dimmed sidebar is inert while practising").toEqual([true, true])
-      // the card's own focus (the deck box its opener focuses), then Shift+Tab: its title, the stop before the card (a deck
-      // row that is not the place's own, a lesson's, would stand between them: counted, and said)
-      await page.evaluate(() => { const a = (window as W).__neural, el = a._openMini && a._openMini.el; if (el) el.focus() })
-      let back = 0
-      for (; back < 3; ) {
-        await page.keyboard.press("Shift+Tab"); back++
-        if (await page.evaluate((sel) => document.activeElement === document.querySelector(sel), TITLE)) break
-      }
-      test.info().annotations.push({ type: "shift-tabs", description: String(back) })
-      expect(await page.evaluate((sel) => document.activeElement === document.querySelector(sel), TITLE), "Shift+Tab from the card reaches its title").toBe(true)
-      expect(back, "one Shift+Tab: the title is the stop before the card").toBe(1)
-      const before = await kept(page)
-      await page.keyboard.press(v.key)
-      await expect.poll(async () => (await listed(page, t.seat!)).list, { message: "the list shows" }).toBe(true)
-      expect((await listed(page, t.seat!)).focus, "the focus is on Start/Continue").toBe("start")
-      expect(await kept(page), "the session and the day's count kept").toEqual(before)
-      // the list's way back to a card is its focused button: ⏎ opens one, and the sidebar is still inert under it
-      await page.keyboard.press("Enter")
-      await expect(page.locator("[data-master-dock]"), "⏎ on Start/Continue opens a card").toBeVisible({ timeout: 10_000 })
+      const walk = await tabWalk(page)
+      test.info().annotations.push({ type: "tab-walk", description: walk.map((x) => x.what).join(" → ") })
+      expect(walk.length, "premise: the walk has stops in the drawer").toBeGreaterThan(0)
+      expect([walk[0].card, walk[0].what], "U280 d: the next Tab stop after the ✕ is the card's own control, its Show (the bar's middle, `.mr`), not its header").toEqual([true, "button.mr"])
+      expect(walk.filter((x) => x.list).map((x) => x.what), "U280 d: no Tab stop from the ✕ to the end of the drawer is a control of the list").toEqual([])
+      // Enter and Space on the card do what they do on a card, never the list
+      const before = await page.evaluate(() => !!(window as W).__neural._session.list)
+      expect(before, "premise: no list").toBe(false)
       // the fold (the head's own press, by the keyboard) gives the sidebar back: no longer inert
       await page.locator(".ng-drawer-brand").focus()
       await page.keyboard.press("Enter")
@@ -303,66 +277,47 @@ for (const v of [{ w: 1440, h: 900, key: "Enter" }, { w: 390, h: 844, key: "Spac
 }
 
 /** the "Guess the moves" card's place line (LAB PARITY, G8; the lab's #50, cloze-blurred: "always on one line: its size steps
- *  down from the question's until it fits (never under 12px)"): it fits beside route 4's ⌄ (no ellipsis), at a size from 18
- *  down to 12, its height its text's own (1.35 × its size: the ⌄ makes it no taller), and the ⌄ a press 44 px tall (the points
- *  21 px over and under its centre are the ⌄'s) */
-const FITS = { fits: true, size: true, line: true, press: [true, true] }
+ *  down from the question's until it fits (never under 12px)"): it fits (no ellipsis), at a size from 18 down to 12, its height
+ *  its text's own (1.35 × its size); no ⌄ beside it and nothing in it to press (U280 d) */
+const FITS = { fits: true, size: true, line: true, press: 0 }
 const placeLine = (page: Page) => page.evaluate(() => {
-  const w = document.querySelector("[data-cloze] .mx-where") as HTMLElement, t = w.firstElementChild as HTMLElement, b = w.querySelector("[data-master-unfold]") as HTMLElement
-  const px = parseFloat(getComputedStyle(w).fontSize), r = b.getBoundingClientRect(), x = r.left + r.width / 2, c = r.top + r.height / 2
-  const on = (d: number) => { const e = document.elementFromPoint(x, c + d); return !!e && (e === b || b.contains(e)) }
-  return { fit: { fits: t.scrollWidth <= t.clientWidth + 1, size: px >= 12 && px <= 18, line: Math.abs(w.getBoundingClientRect().height - px * 1.35) < 1, press: [on(-21), on(21)] },
-    px, text: w.textContent, x, y: c }
+  const w = document.querySelector("[data-cloze] .mx-where") as HTMLElement, t = w.firstElementChild as HTMLElement
+  const px = parseFloat(getComputedStyle(w).fontSize)
+  return { fit: { fits: t.scrollWidth <= t.clientWidth + 1, size: px >= 12 && px <= 18, line: Math.abs(w.getBoundingClientRect().height - px * 1.35) < 1, press: w.querySelectorAll("button,[data-master-unfold],[tabindex]").length },
+    px, text: w.textContent, width: t.clientWidth }
 })
 
 test.describe("a Guess the moves card", () => {
   test.use({ viewport: { width: 1440, height: 900 } })
 
-  test("its place line carries the same ⌄: the press lists, the moves ungraded, the focus on Start/Continue", async ({ page }) => {
+  test("its place line names the place and leads nowhere: no ⌄, no list from the card (U280 d)", async ({ page }) => {
     const j = await moves(page)
     await open(page, j, false, true)
-    const seat = await page.evaluate(() => (window as W).__neural._session.czOpen as string)
-    const u = "[data-cloze] [data-master-unfold]"
-    const at = await page.evaluate((sel) => {
-      const b = document.querySelector(sel) as HTMLElement | null, after = b ? getComputedStyle(b, "::after") : null
-      return { label: b && b.getAttribute("aria-label"), expanded: b && b.getAttribute("aria-expanded"), glyph: after ? after.content : "", ink: b ? getComputedStyle(b).color : "",
-        where: (document.querySelector("[data-cloze] .mx-where") as HTMLElement).textContent, header: !!(document.querySelector("[data-master-row][data-on]") as HTMLElement | null)?.offsetParent }
-    }, u)
+    const at = await page.evaluate(() => ({ where: (document.querySelector("[data-cloze] .mx-where") as HTMLElement).textContent, header: !!(document.querySelector("[data-master-row][data-on]") as HTMLElement | null)?.offsetParent,
+      unfold: document.querySelectorAll("[data-master-unfold]").length }))
     expect(at.header, "premise: the header is hidden on a Guess the moves card (#78)").toBe(false)
-    expect(at.expanded).toBe("false")
-    expect(at.label, "named for its press").toMatch(/: show the list$/)
-    expect(at.glyph, "the same ⌄").toBe('"›"')
-    expect(at.ink, "in the bar's ink").toBe("rgb(143, 152, 181)")
-    expect(at.where, "the place line's words are unchanged (the ⌄ is drawn)").toMatch(/^from .+\?$/)
-    expect((await placeLine(page)).fit, "LAB PARITY (G8): the place line on one line at 18 px down to 12 (#50), the ⌄'s box in its width; the ⌄ a 44 px tall press that makes the line no taller").toEqual(FITS)
-    // Show, then leave by the ⌄: the moves stay ungraded and owed
-    await press(page, "[data-cz-show]", "Show", false)
-    await j.advance(300)
-    const before = await kept(page)
-    await press(page, u, "the place line's ⌄", false)
-    await expect.poll(async () => (await listed(page, seat)).list, { message: "the list shows" }).toBe(true)
-    const l = await listed(page, seat)
-    expect(l.row, "the place's row is in the list").toBe(true)
-    expect(l.focus, "the focus is on Start/Continue").toBe("start")
-    expect(await kept(page), "the moves ungraded, the day's count unchanged").toEqual(before)
+    expect(at.where, "the place line's words").toMatch(/^from .+\?$/)
+    expect(at.unfold, "U280 d: no ⌄ on the place line").toBe(0)
+    expect((await placeLine(page)).fit, "LAB PARITY (G8): the place line on one line at 18 px down to 12 (#50); nothing in it to press (U280 d)").toEqual(FITS)
+    expect(await listOnScreen(page), "U280 d: no control of the list is on screen while the cloze is open").toEqual([])
+    const walk = await tabWalk(page)
+    expect(walk.filter((x) => x.list).map((x) => x.what), "U280 d: no Tab stop leads to the list").toEqual([])
   })
 })
 
 test.describe("a Guess the moves card at 390x631, its place a long one", () => {
   test.use({ viewport: { width: 390, height: 631 }, hasTouch: true, isMobile: true })
 
-  test("LAB PARITY (G8): \"from Standing Position Bottom?\" steps down to one line beside the ⌄, and a tap 18 px under the ⌄'s centre lists", async ({ page }) => {
+  test("LAB PARITY (G8): \"from Standing Position Bottom?\" on one line, the line's whole width its own (U280 d)", async ({ page }) => {
     // moves due at one place away from standing: PLAN2's day starts standing, so the first cloze asks Standing Position's
-    // new moves, whose line is 261 px at 18 px where 234 are left beside the ⌄ (measured on the HEAD build, 10 Dec)
+    // new moves, whose line is 261 px at 18 px (measured on the HEAD build, 10 Dec)
     const j = await moves(page, ["Leg Drag Control|Bottom"])
     await open(page, j, true, true)
     const seat = await page.evaluate(() => (window as W).__neural._session.czOpen as string)
     expect(seat, "premise: the cloze asks at Standing Position, bottom").toBe("Standing Position|Bottom")
     const p = await placeLine(page)
+    test.info().annotations.push({ type: "place-line", description: `${p.px} px in ${p.width} px` })
     expect(p.text, "premise: its words").toBe("from Standing Position Bottom?")
-    expect(p.fit, "LAB PARITY (G8): the long place line on one line, stepped down (18 px does not fit at 390), the ⌄ in its width and 44 px tall").toEqual(FITS)
-    expect(p.px, "stepped down from the question's 18 px").toBeLessThan(18)
-    await page.touchscreen.tap(p.x, p.y + 18)
-    await expect.poll(async () => (await listed(page, seat)).list, { message: "LAB PARITY (G8): a tap in the ⌄'s 44 px, outside its old 32, lists" }).toBe(true)
+    expect(p.fit, "LAB PARITY (G8): the long place line on one line at 18 px down to 12, nothing in it to press (U280 d)").toEqual(FITS)
   })
 })

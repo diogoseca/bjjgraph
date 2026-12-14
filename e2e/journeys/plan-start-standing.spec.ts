@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 import { resolve } from "node:path";
-import { journey } from "../dsl";
+import { journey, masterListSeam } from "../dsl";
 
 /**
  * EVERY PICK OF YOUR NEXT NEW TECHNIQUE PREPARES FOR A ROLL THAT STARTS STANDING (PLAN2, v1.398.0; the owner's U270 a, 9 Dec 2026:
@@ -124,19 +124,18 @@ const watchMore = (page: Page) => page.evaluate(() => {
 });
 
 /** Press at the control's measured centre, which must be its own (a real mouse, or a touch tap). With a card up in Master the
- *  game (PUX1), "More new cards" is on the list behind the card, so the player opens the list first: SINCE v1.400.0 BY THE
- *  CARD'S OWN TITLE (route 4: PUX1's ≡ left with the owner's lab #43): the open place's row; on a "Guess the moves" card, whose
- *  header is hidden (#78), its place line's ⌄; on a deck More new cards opened, which no place row heads, the deck's own open
- *  row. Restated on the practice branch's merge of PLAN2: the old press of `[data-master-list]`, run first on the merged
- *  build, waited 240 s for a button that is no longer drawn (red at all four 1074x796 tests). */
-const TITLE = "[data-master-card] [data-master-row][data-on]", UNFOLD = "[data-cloze] [data-master-unfold]", DECK = '[data-master-card] [data-session-row][aria-expanded="true"]';
-async function unfold(page: Page, j: ReturnType<typeof journey>, touch: boolean) {
-  const u = (await page.locator(UNFOLD).first().isVisible()) ? UNFOLD : (await page.locator(TITLE).first().isVisible()) ? TITLE : DECK;
-  await press(page, j, u, u === UNFOLD ? "the place line's ⌄: Master the game's list" : u === TITLE ? "the card's title: Master the game's list" : "the open deck's own row, the card's title: the list", touch);
+ *  game (PUX1), "More new cards" is on the list behind the card, so the journey opens the list first. SINCE U280 d (the owner,
+ *  10 Dec 2026: "There is no way to the list or to Compare practice choices until the daily goal is met - there shouldnt ever
+ *  be") the card has no press to its list: route 4's title (the open place's row, a "Guess the moves" card's ⌄, the open deck's
+ *  own row), which stood here, is gone, so the journey takes the app's one seam to the list (`masterListSeam`, what the app's
+ *  own doors call), as the other journeys do. Run first on the build without route 4: red at the title's press (no ⌄, and the
+ *  header took no press). */
+async function unfold(page: Page) {
+  await masterListSeam(page);
 }
 async function press(page: Page, j: ReturnType<typeof journey>, sel: string, what: string, touch: boolean) {
-  if (![TITLE, UNFOLD, DECK].includes(sel) && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(sel).first().isVisible()))
-    await unfold(page, j, touch);
+  if (await page.locator("[data-master-dock]").isVisible() && !(await page.locator(sel).first().isVisible()))
+    await unfold(page);
   await page.locator(sel).first().scrollIntoViewIfNeeded();
   const at = await page.evaluate((s) => {
     const el = document.querySelector(s) as HTMLElement | null;
@@ -152,7 +151,7 @@ async function press(page: Page, j: ReturnType<typeof journey>, sel: string, wha
 /** Two presses back to back on one control (a double press), after the same hit check `press` makes. */
 async function doublePress(page: Page, j: ReturnType<typeof journey>, sel: string, what: string, touch: boolean) {
   if (await page.locator("[data-master-dock]").isVisible() && !(await page.locator(sel).first().isVisible()))
-    await unfold(page, j, touch);
+    await unfold(page);
   await page.locator(sel).first().scrollIntoViewIfNeeded();
   const at = await page.evaluate((s) => {
     const el = document.querySelector(s) as HTMLElement | null;

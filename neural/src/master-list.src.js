@@ -327,15 +327,12 @@ export const ngMasterLookCSS = (L) =>
   // .75, the number 12 px, the line 11.5 px and muted. Pinned by practice-card-first.spec.ts ("the belt line is on the list").
   "[data-master-top] .ng-dr-rank{margin:0 0 12px}[data-master-top] .ng-dr-rank-top{opacity:.75}[data-master-top] .ng-belt-num{font-size:12px;color:#aab2c8}" +
   "[data-master-top] .ng-dr-rank-line{font-size:11.5px;color:rgba(154,162,189,.8)}[data-master-top] .ng-dr-rank-line b{color:#c0c7da;font-weight:650}" +
-  // THE CARD'S OWN TITLE UNFOLDS THE LIST (v1.400.0, route 4; MEDAL-LAB's recommendation, Cobbler's "build the route you
-  // recommend", 9 Dec 2026): the header is a press (`ngMasterUnfold`), its ⌄ quiet after the place's name in the bar's ink, no
-  // border; a "Guess the moves" card's place line carries the same ⌄ (master-cloze.src.js, `.mx-unfold`). LAB PARITY (the owner:
-  // 3987 is what is intended, 10 Dec 2026): the row stays where the lab draws it, the list row's own 8 px out on each side and
-  // 4px 8px inside (#55), a 44 px press; its name 28 px in
-  C + " .ng-mrow[data-on]{padding:4px 8px;background:none}" + C + " .ng-mrow[data-on] :is(.ng-mchev,.ng-mprog,.ng-mgold,.ng-mbody small){display:none}" +
+  // THE CARD'S HEADER IS A PLAIN ROW (#55; U280 d, the owner, 10 Dec 2026: "There is no way to the list or to Compare practice
+  // choices until the daily goal is met - there shouldnt ever be", so route 4's press and its ⌄ left): no press, no Tab stop
+  // (`ngMasterCard`). LAB PARITY (the owner: 3987 is what is intended, 10 Dec 2026): the row stays where the lab draws it, the
+  // list row's own 8 px out on each side and 4px 8px inside (#55), 44 px tall; its name 28 px in
+  C + " .ng-mrow[data-on]{padding:4px 8px;background:none;pointer-events:none}" + C + " .ng-mrow[data-on] :is(.ng-mchev,.ng-mprog,.ng-mgold,.ng-mbody small){display:none}" +
   C + " .ng-mrow[data-on] .ng-mbody{display:flex;align-items:center}" + C + " .ng-mrow[data-on] .ng-mname{min-width:0}" +
-  C + " .ng-mrow[data-on] .ng-mbody::after{content:'›';flex:none;margin-left:10px;transform:rotate(90deg);font-size:18px;line-height:1;color:#8f98b5}" +
-  "@media (hover:hover){" + C + " .ng-mrow[data-on]:hover .ng-mbody::after{color:#c7cde0}}" +
   C + " .ng-mrow[data-on] .ng-mname{font-size:15px;font-weight:600;line-height:1.3;color:#e9ecf4}" + C + " .ng-mname em{font-size:13px;font-weight:500;letter-spacing:0;text-transform:none;color:#8f98b5!important}" + C + " .ng-mname em::before{content:'· ';color:#5d6580}" +
   C + " .ng-mnew{font-size:11.5px;font-weight:600;color:#e9cf98}" +
   C + " [data-session-complete]{padding:12px 14px!important}" + C + " [data-session-complete]>div:first-child{display:none}" + C + " [data-session-done-title]{margin-bottom:4px!important}" +
@@ -396,7 +393,7 @@ function ngFitCard(app) {
 // is not filled with cards) and the article reader is put away (`_putReaderAway`'s "practice" latch, which the fold keeps:
 // the article stays away until you go somewhere else); the map already glides to it and lights it (`_cardLook`, the
 // cloze's `ngClozeMap`). The place: the open cloze's seat, else the open deck's, on the side the card is about.
-// THE LIST GIVES THE ADDRESS BACK (LAB PARITY, v1.400.0, G20): route 4's list is no card, so the address and the title go
+// THE LIST GIVES THE ADDRESS BACK (LAB PARITY, v1.400.0, G20): the list (its doors: the last ask graded, the goal met, ...) is no card, so the address and the title go
 // back to what they were before the card took them (the session's `origin`, as the fold writes them, `_exitStudyTo`), which
 // is also the page the map shows there (the look is the card's, and goes with it); the card's article goes with the card.
 // The next card takes the address again. A page reached meanwhile becomes the origin (`pageArrival`, REFSEARCH-R1).
@@ -466,20 +463,6 @@ export function ngCardFlag(app) {
   document.documentElement.toggleAttribute("data-practice-card", on && d.style.display !== "none" && !!d.querySelector("[data-master-card]"));
   for (const r of [app.explorerToolsRef, app.explorerListRef, app.dossierRef]) { const el = r && r.current; if (el && el.inert !== on) el.inert = on; }
 }
-// THE TITLE'S PRESS (route 4): mouse, touch, ⏎ or Space on the open place's row, the ⌄ on a cloze's place line, or the open
-// deck's own row where a card has no place row over it (a deck More new cards added, a loose card: its › already turned down,
-// and in practice its press did nothing), folds the card back into the list it came from (`_masterList`: the session and every
-// answer kept, that row in place) and puts the focus on the list's Start/Continue. One capture on the page (the drawer's list
-// lives as long as the app), ahead of the rows' own press, which would open the same place again
-function ngMasterUnfold(app, e, page) {
-  const x = app._session, t = e.target.closest && e.target.closest('.ng-mrow[data-on],[data-master-unfold],[data-session-row][aria-expanded="true"]');
-  if (!t || !x || !x.practice || x.list || !x.cta || !page.contains(t)) return;
-  e.stopPropagation();
-  const seat = x.czOpen != null ? x.czOpen : app._masterSeatOf(x, x.keys[x.idx]);
-  app._masterList(x);
-  const b = x.cta.querySelector("[data-master-start]"), row = x.rowEls && x.rowEls.get(seat);
-  (b && !b.disabled ? b : row)?.focus();
-}
 export function ngMasterCard(app, s) {
   const page = s.top && s.top.parentNode;
   if (!page || !s.rows) return;
@@ -491,13 +474,8 @@ export function ngMasterCard(app, s) {
   const shelf = !s.list && s.czOpen == null && (r ? r.source === "lesson" : !!(app._lessonIndex && app._lessonIndex[k]));
   if (s.list) page.removeAttribute("data-master-card"); else if (page.getAttribute("data-master-card") !== (shelf ? "shelf" : "ask")) page.setAttribute("data-master-card", shelf ? "shelf" : "ask");
   ngCardFlag(app);
-  // the title is the card's disclosure (route 4): named for its press while it heads a card, the list's own row again after
-  if (!page._ngUnfold) { page._ngUnfold = 1; page.addEventListener("click", (e) => ngMasterUnfold(app, e, page), true); }
-  for (const r of s.rowEls ? s.rowEls.values() : []) {
-    const [n, sd] = (r.getAttribute("data-master-row") || "").split("|");
-    if (!s.list && r.hasAttribute("data-on")) { r.setAttribute("aria-expanded", "false"); r.setAttribute("aria-label", (n || "Other cards") + (sd ? ", " + sd.toLowerCase() : "") + ": show the list"); }
-    else if (r.hasAttribute("aria-expanded")) { r.removeAttribute("aria-expanded"); r.removeAttribute("aria-label"); }
-  }
+  // the header is no Tab stop while it heads a card (U280 d: no way to the list from the card), the list's own row again after
+  for (const r of s.rowEls ? s.rowEls.values() : []) { const h = !s.list && r.hasAttribute("data-on"); if (h !== (r.getAttribute("tabindex") === "-1")) { if (h) r.tabIndex = -1; else r.removeAttribute("tabindex"); } }
   // the first ask drawn whole fills the empty frame (U266 a): a cloze, or a card whose deck is in (not "Loading N cards…").
   // The ask's focus (a cloze's `ngClozeShow`, a card's opener in app.src.jsx: Space and the arrows follow it) cannot land on
   // a hidden frame, so it is given here, unless the player put it somewhere outside the drawer meanwhile
