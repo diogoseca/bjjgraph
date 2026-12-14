@@ -26682,3 +26682,33 @@ byte-identical).
   10; practice-card-over, master-cloze, map-cloze-place, corridor-reach, practice-card-first and gameplan-study-live 78 of 78.
   Units 2,237 of 2,237. ci:validate: 29 replayed, 27 passed, the actionlint pair red (no binary here).
 - **ES2020** (v1.399.3) was not on dev at 07:47, 08:09 and 08:10 (14 Dec): not merged here.
+
+**v1.400.0, on dev v1.399.3 (14 Dec 2026; es2020).** dev v1.399.3 (2a6695db1, PR #528: the app bundles build at esbuild target
+es2020) merged in, a merge commit (07d1d0126), no rebase. Four files in conflict, rerere replayed none: the archive (dev's v1.399.3
+first, this entry last, each byte for byte, no line of either parent removed); build_fingerprint.json dev's (re-seeded last);
+package.json and the lockfile 1.400.0. build.mjs, game-bundles.mjs and tests/build_target.test.mjs are dev's, whole (this branch
+had not touched them).
+- **Figures** (a clean build, the served wire equal to the emit), f7b8c5f94's build, then this one: eager gzip 397,779 → 394,384 B
+  (−3,395; 5,316 under 399,700); deferred raw 589,837 → 585,858 B (−3,979: reader.js −2,233, game-values.js −821,
+  choice-values.js −815, gameplan.js −61, settings-ui.js −49), its ceiling stepped to it in its own commit (de43a874b), 14,142 B of
+  the owner's 600,000 left; first hand 450,127 → 446,769 B gzip, its core 417,057 → 413,699 B (limit 423,209); neural.js 827,494 →
+  818,895 B (fingerprint bytes), gameplan.js 80,833 → 80,772 B. Against dev's own: its entry's eager 394,308 (on v1.399.1's tree:
+  +76 here) and deferred 582,552 (+3,306 here, all gameplan.js); its fingerprint's neural.js 819,361 (−466 here), gameplan.js
+  77,466 (+3,306), neural.css 61,911 (+752), the other eleven rows equal in bytes.
+- **Comments** (f7acfb2f9, the last round's reader): practice-landing-press.spec.ts's NOT COVERED adds that a landing owed to a
+  held press still running after the release is no longer proven on this card (› and Show touch the session, so it returns early,
+  and `touched` passes after any landing, `_practiceValueLanded` clearing `s.valueFace`); plan-start-standing's `doublePress` says
+  More's price starts when its button is first in view, on this card through the list's seam, not ≡. A grep over the lines this
+  branch adds found one more naming ≡ as live, `_masterList`'s "≡ is the list", restated. Dev's own unchanged lines that still
+  name ≡ (PUX1 notes in the journeys, `_masterList`'s head) were left.
+- **Runs** (`--workers=2`, local config, each slice its own lock turn): practice-landing-press 4, practice-reader-fixes 12,
+  last-rolls-places 36, plan-start-standing 16 (1 skipped by design), map-row-way 9, lists-drag 7: 83 passed; practice-card-over,
+  master-cloze, map-cloze-place, corridor-reach, practice-card-first, gameplan-study-live and practice-list-route 91 of 91. Units
+  2,238 of 2,238 (dev's build_target test with them). ci:validate: 29 replayed, 26 passed; the actionlint pair (no binary here)
+  and the unit step, red at verify_clips' deadline test (a 0.1 s deadline against a 0.15 s sleep, under the step's load; 5 of 5
+  alone after, and green in the units run before).
+- **CI on f7b8c5f94** (run 49243864412): shard 3 red at practice-list-route.spec.ts:311 (G8, 390x631), the premise "the cloze asks
+  at Standing Position, bottom": "Leg Drag Control|Bottom", the traffic order's cloze, kept after `planSettled`. Not reproduced
+  here: a probe of that premise 243 runs (1x to 4x CPU, 2 to 8 workers, bundles held 2 s), Standing every time. Seen once here
+  instead, on :293: `planSettled` timed out (90 s) with the value still pending and the session untouched, 1 of 10. This branch's
+  spec (dev has no such file); not fixed this round, for want of a red reproduction.
