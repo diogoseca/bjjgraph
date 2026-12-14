@@ -14,6 +14,11 @@ import { journey, masterListSeam } from "../dsl"
  * to the end of the drawer is one); and the keyboard's walk from the ✕ goes to the card's own controls (its next stop is the
  * card's Show, the bar's middle `.mr`; measured). KEPT: the dimmed sidebar is `inert` while practising (it took no pointer but its 12 controls stayed
  * Tab stops; ngCardFlag); the one-press fold (#38/#71).
+ * THE RE-CHECK OF PR #526 (14 Dec 2026). R2: the header is `inert` while it heads a card (master-list.src.js `ngMasterCard`) and
+ * the rows' one handler ignores it then (app.src.jsx): an activation that still reaches it (`el.click()`, a screen reader's)
+ * changes nothing, and Chrome's accessibility tree holds no button for it. Neither alone holds both (measured: an inert button
+ * still takes `el.click()`, and the handler's guard alone leaves the button in the tree). RED BEFORE on 417f86355's build at
+ * both ("moved" false to true; a button "Open Guard · Bottom", not ignored).
  * The BUILT page, the seeded player of practice-card-first.spec.ts (tests/_practice_order_fixture.mjs) for a card, and
  * practice-card-over.spec.ts's (six moves due at three places) for a "Guess the moves" card; pressed at measured points: the
  * mouse at 1440x900, touch taps at 390x631 (a short phone) and 390x844, the keyboard at 1440x900 and 390x844.
@@ -285,6 +290,49 @@ for (const v of [{ w: 1440, h: 900 }, { w: 390, h: 844 }]) {
     })
   })
 }
+
+/** R2 (the re-check of PR #526): the card's header took no pointer, touch or Tab (U280 d), but it was still a <button> a screen
+ *  reader could reach and activate, and the rows' one handler (app.src.jsx `_masterSkeleton`'s `rowsEl.onclick`) ran `_masterGo`
+ *  for it: the player's move set (`s.moved`), and on a place whose cloze is done its first unanswered card opened. Its activation
+ *  is `el.click()` (what a screen reader's does); its announcement is Chrome's own accessibility tree (CDP), since Playwright
+ *  1.61's `ariaSnapshot` does not model `inert` (measured: it lists an inert button) and `page.accessibility` is gone */
+const note = (what: string, v: unknown) => { test.info().annotations.push({ type: "measured", description: what + " " + JSON.stringify(v) }); console.log("MEASURED " + what + " " + JSON.stringify(v)) }
+const axHeader = async (page: Page) => {
+  const cdp = await page.context().newCDPSession(page)
+  try {
+    const { root } = await cdp.send("DOM.getDocument", { depth: 0 })
+    const { nodeId } = await cdp.send("DOM.querySelector", { nodeId: root.nodeId, selector: TITLE })
+    const { node } = await cdp.send("DOM.describeNode", { nodeId })
+    const { nodes } = await cdp.send("Accessibility.getFullAXTree")
+    const place = await page.evaluate((sel) => (document.querySelector(sel)!.querySelector(".ng-mname")?.textContent || "").trim(), TITLE)
+    return { header: nodes.filter((n: any) => n.backendDOMNodeId === node.backendNodeId)
+      .map((n: any) => ({ role: n.role && n.role.value, name: n.name && n.name.value, ignored: !!n.ignored, why: (n.ignoredReasons || []).map((r: any) => r.name) })),
+      // where else the place's name is announced (not the header): measured, for what a screen reader still hears of the place
+      elsewhere: nodes.filter((n: any) => n.backendDOMNodeId !== node.backendNodeId && !n.ignored && n.name && typeof n.name.value === "string" && place && n.name.value.includes(place))
+        .map((n: any) => (n.role && n.role.value) + ": " + n.name.value) }
+  } finally { await cdp.detach() }
+}
+test.describe("R2, 1440x900", () => {
+  test.use({ viewport: { width: 1440, height: 900 } })
+
+  test("R2: the card's header is no button to assistive tech: its activation changes nothing, and the accessibility tree has no button for it", async ({ page }) => {
+    const j = await cards(page)
+    await open(page, j, false)
+    const h = await header(page)
+    expect([h.seat !== null, h.shown], "premise: the open place's row heads the card").toEqual([true, true])
+    const at = () => page.evaluate(() => { const a = (window as W).__neural, s = a._session; return { list: !!s.list, face: a._practiceFace(s), cz: s.czOpen ?? null, moved: !!s.moved } })
+    const before = { at: await at(), kept: await kept(page) }
+    expect(before.at.moved, "premise: the player has not moved yet").toBe(false)
+    await page.evaluate((sel) => (document.querySelector(sel) as HTMLElement).click(), TITLE)
+    await j.advance(300)
+    const after = { at: await at(), kept: await kept(page) }
+    note("R2 the header's el.click():", { before: before.at, after: after.at })
+    expect.soft(after, "R2: the header's activation changes nothing: the same card, `s.moved` unchanged, nothing written").toEqual(before)
+    const ax = await axHeader(page)
+    note("R2 the header in Chrome's accessibility tree:", ax)
+    expect.soft(ax.header.filter((n: any) => !n.ignored && n.role === "button"), "R2: no button for the header in the accessibility tree").toEqual([])
+  })
+})
 
 /** the "Guess the moves" card's place line (LAB PARITY, G8; the lab's #50, cloze-blurred: "always on one line: its size steps
  *  down from the question's until it fits (never under 12px)"): it fits (no ellipsis), at a size from 18 down to 12, its height

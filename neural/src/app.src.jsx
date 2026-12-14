@@ -8366,8 +8366,10 @@ class Component extends DCLogic {
     // owner's lab #43, which takes PUX1's ≡ away): the list still shows where a door asks for it (`_masterList`)
     const dock = s.dock = document.createElement("div"); dock.className = "ng-mdock"; dock.setAttribute("data-master-dock", "1");
     dock.innerHTML = '<span class="ng-mbar" data-master-bar="1"></span>';
-    // one handler for every row, so a row repainted in place never loses its press (FGD13's class)
-    s.rowsEl.onclick = (e) => { const b = e.target.closest && e.target.closest("[data-master-row]"); if (b) this._masterGo(s, b.getAttribute("data-master-row"), true); };
+    // one handler for every row, so a row repainted in place never loses its press (FGD13's class). THE CARD'S HEADER (the open
+    // place's row while a card is up, `[data-on]`) TAKES NO PRESS (U280 d; the re-check of PR #526, R2): an activation that still
+    // reaches it (`el.click()`, a screen reader's) opened the place's first unanswered card and set `s.moved`; it is inert then too
+    s.rowsEl.onclick = (e) => { const b = e.target.closest && e.target.closest("[data-master-row]"); if (b && !(b.hasAttribute("data-on") && !s.list)) this._masterGo(s, b.getAttribute("data-master-row"), true); };
     s.belts.innerHTML = '<span class="ng-mtrophy"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 01-8 0zM5 5h3v3a3 3 0 01-3-3zM19 5h-3v3a3 3 0 003-3zM12 12v4m-4 4h8"/></svg></span><span class="ng-mbody"><span class="ng-mname">Belt lessons</span><small>' + ngBeltDisplayName(this.wornBelt().id) + ' · units, checkpoints, belt tests, rewards</small></span><span class="ng-mchev">›</span>';
     s.belts.onclick = () => this._masterBelts(s, !s.beltsOpen);
     this._masterBelts(s, !!s.beltsOpen);

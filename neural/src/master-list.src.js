@@ -474,8 +474,10 @@ export function ngMasterCard(app, s) {
   const shelf = !s.list && s.czOpen == null && (r ? r.source === "lesson" : !!(app._lessonIndex && app._lessonIndex[k]));
   if (s.list) page.removeAttribute("data-master-card"); else if (page.getAttribute("data-master-card") !== (shelf ? "shelf" : "ask")) page.setAttribute("data-master-card", shelf ? "shelf" : "ask");
   ngCardFlag(app);
-  // the header is no Tab stop while it heads a card (U280 d: no way to the list from the card), the list's own row again after
-  for (const r of s.rowEls ? s.rowEls.values() : []) { const h = !s.list && r.hasAttribute("data-on"); if (h !== (r.getAttribute("tabindex") === "-1")) { if (h) r.tabIndex = -1; else r.removeAttribute("tabindex"); } }
+  // the header is no Tab stop while it heads a card (U280 d: no way to the list from the card), the list's own row again after;
+  // and INERT then (the re-check of PR #526, R2): a screen reader still met a button there and could activate it, so it is out
+  // of the accessibility tree while it heads a card (its press is ignored too: app.src.jsx, the rows' one handler)
+  for (const r of s.rowEls ? s.rowEls.values() : []) { const h = !s.list && r.hasAttribute("data-on"); if (h !== (r.getAttribute("tabindex") === "-1")) { if (h) r.tabIndex = -1; else r.removeAttribute("tabindex"); } if (r.inert !== h) r.inert = h; }
   // the first ask drawn whole fills the empty frame (U266 a): a cloze, or a card whose deck is in (not "Loading N cards…").
   // The ask's focus (a cloze's `ngClozeShow`, a card's opener in app.src.jsx: Space and the arrows follow it) cannot land on
   // a hidden frame, so it is given here, unless the player put it somewhere outside the drawer meanwhile
