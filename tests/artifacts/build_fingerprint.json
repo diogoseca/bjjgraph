@@ -3,11 +3,11 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "d50134f3d915fff46c96058baacc228f15160ce5",
+   "git_head": "9059b26997087e90c895880835a7881f65d51447",
    "inputs": {
-    "tree": "684de57fff5eead7282ffe15faa47f5b3b5edfcb"
+    "tree": "87c070900032ef5126b324c6b2a90ff7ce21c960"
    },
-   "package_version": "1.400.0",
+   "package_version": "1.402.0",
    "rows_from": "neural/dist",
    "schema": "app-assets-rebuild-v2"
   },
@@ -89,7 +89,7 @@
    },
    "static/neural/app/gameplan.js": {
     "bytes": 80837,
-    "sha256": "559fa0a8ae6170228e3368da310c6cfb573683ef52dad95e7598faa79e6ebee6"
+    "sha256": "91b21e0195ab833e04438160380e9c58f2fd948456033103c971a83685766928"
    },
    "static/neural/app/mastery-gold.js": {
     "bytes": 892,
