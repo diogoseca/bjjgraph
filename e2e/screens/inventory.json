@@ -1,0 +1,4386 @@
+{
+ "duplicatesDropped": [
+  "inv-pane.json:concept-detail",
+  "inv-pane.json:legal-privacy",
+  "inv-pane.json:legal-terms",
+  "inv-pane.json:local-only-banner",
+  "inv-pane.json:meter-wall",
+  "inv-pane.json:play-confirm-fresh-roll",
+  "inv-pane.json:progress-recovery-hold",
+  "inv-pane.json:reader-load-failure",
+  "inv-pane.json:reward-notice",
+  "inv-pane.json:shared-cue-phone",
+  "inv-pane.json:shared-incoming",
+  "inv-pane.json:system-detail",
+  "inv-pane.json:system-detail-error",
+  "inv-pane.json:tutorial-white-challenges",
+  "inv-static.json:legal-box-load-failed",
+  "inv-static.json:progress-recovery-hold"
+ ],
+ "_note": "EVERY SCREEN (SCREENS1): every surface a player can reach, read from the build inputs by three readers (the map and the roll; the drawer and its views; the static site, functions and email). One row per visibly different state. Recipes: e2e/screens/recipes.ts. Assembled by scripts/screens_gallery.mjs.",
+ "sources": [
+  {
+   "reader": "inv-static.json",
+   "candidatesCounted": 99,
+   "rows": 81,
+   "notAScreen": 18
+  },
+  {
+   "reader": "inv-map.json",
+   "candidatesCounted": 134,
+   "rows": 89,
+   "notAScreen": 88
+  },
+  {
+   "reader": "inv-pane.json",
+   "candidatesCounted": 135,
+   "rows": 109,
+   "notAScreen": 51
+  }
+ ],
+ "rows": [
+  {
+   "id": "layer-dock",
+   "area": "The map",
+   "name": "Bottom-centre glyphs ▶ ? ⋯ to bring back a hidden video/question/hand",
+   "reach": "Put a layer away BEFORE reader.js has loaded, or when reader.js failed to load.",
+   "needs": "reader module absent",
+   "drawnBy": "neural/src/app.src.jsx:_renderLayerDock",
+   "openers": [
+    "_renderLayerDock",
+    "setLayer"
+   ],
+   "route": "internal-only",
+   "routeNote": "_renderLayerDock returns at once when _reader exists, and installReader removes it; in normal play the reader loads with the first hand, so a player sees it only on a reader load failure",
+   "viewport": "both",
+   "notes": "docs (neural-app.md seam index) still name it as the collapsed-layer UI",
+   "marker": "[data-layer-dock] [data-layer-show]"
+  },
+  {
+   "id": "legend-key",
+   "area": "The map",
+   "name": "Legend key bottom-right: ● Position, ◆ Transition, ▲ Submission",
+   "reach": "Open bjjgraph.org/ on a wide screen; visible on the bare map for the first 3 s of the visit only.",
+   "needs": "no card, film or article on screen",
+   "drawnBy": "neural/src/app.src.jsx:updateUiShift (its one writer)",
+   "openers": [
+    "updateUiShift",
+    "_mapAlone"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "wide-only",
+   "notes": "hidden at ≤640 px by CSS; gone for the rest of the visit after 3 s",
+   "marker": ".ng-legendkey:not([data-gone]):not([data-away])"
+  },
+  {
+   "id": "win-bar",
+   "area": "The map",
+   "name": "Win/Lose bar bottom-right with a white marker and \"Win N%\"",
+   "reach": "Any roll after values land.",
+   "needs": "a live roll, not a study roll",
+   "drawnBy": "neural/src/app.src.jsx:_paintWinThermometer",
+   "openers": [
+    "_paintWinThermometer",
+    "updateUiShift"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "away under the reader's column (WINBAR1) and in a study roll",
+   "marker": ".ng-winbar:not([data-away]) [data-legend-win][data-win-chance]"
+  },
+  {
+   "id": "top-left-buttons",
+   "area": "The map",
+   "name": "Drawer button (with a gold dot when reviews are due) and Search button, top-left",
+   "reach": "Always on the map; hidden while the drawer is open.",
+   "needs": "",
+   "drawnBy": "neural/src/xdc-template.html (.ng-logo, .ng-search)",
+   "openers": [
+    "_setEarlyOpen"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "pressed before data lands they show aria-busy until honoured. They open the drawer/search (other reader).",
+   "marker": ".ng-logo [data-drawer-dot]"
+  },
+  {
+   "id": "seat-star",
+   "area": "The map",
+   "name": "Star beside a place's name on the map (outline = not saved, gold = in a list)",
+   "reach": "Any landing; the star sits by the seat label on the canvas.",
+   "needs": "",
+   "drawnBy": "neural/src/app.src.jsx:_syncSeatStars (via _listAddButton)",
+   "openers": [
+    "_syncSeatStars",
+    "_listAddButton"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "opens the list picker (openListPicker, menus reader)",
+   "marker": ".ng-seat-star[data-seat-star]"
+  },
+  {
+   "id": "roll-from-confirm",
+   "area": "The map",
+   "name": "\"Start a fresh roll / Set the board here — Roll from <name>? Play as Top/Bottom\" confirm",
+   "reach": "Drawer > a technique row's ▶, a list row's ▶, or Last rolls ▶.",
+   "needs": "drawer open",
+   "drawnBy": "neural/src/app.src.jsx:confirmPlayFrom",
+   "openers": [
+    "confirmPlayFrom",
+    "_playButton"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "covers aria app.src.jsx:15676 and z candidate app.src.jsx:15655 (95)",
+   "marker": "[data-play-confirm] [role=dialog]"
+  },
+  {
+   "id": "replay-bar",
+   "area": "The map",
+   "name": "REPLAY strip \"<roll> · k/n\" with ✕ while a past roll replays on the map",
+   "reach": "Drawer > Last rolls > a roll's replay control.",
+   "needs": "an archived roll",
+   "drawnBy": "neural/src/app.src.jsx:_renderReplayBar",
+   "openers": [
+    "startReplay",
+    "_renderReplayBar"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "covers aria app.src.jsx:21764; on a phone with the drawer open it sits at the drawer's foot ([data-in-drawer])",
+   "marker": ".ng-replaybar[data-replay-bar]"
+  },
+  {
+   "id": "opening-first",
+   "area": "Landing and questions",
+   "name": "The opening: the whole graph zooms onto your start place, \"Starting the roll\" above it, then the place's controls rise in",
+   "reach": "Open bjjgraph.org/ fresh (no URL page, no shared link). Plays once at boot.",
+   "needs": "first boot of the visit at \"/\"",
+   "drawnBy": "neural/src/app.src.jsx:_openingPose + _openingBoard (centre kicker by showCenter)",
+   "openers": [
+    "_firstOpening",
+    "startRoll",
+    "showCenter"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "kicker reads \"Your weak spot: <crack>\" with Settings > Rolling > Where the roll starts = My weak spots. Reduced motion snaps the camera. _openStamp/_openUnstamp/_openBoardEnd/_openCss/_openSafe are this animation's helpers, not screens.",
+   "marker": "canvas:_camOpen"
+  },
+  {
+   "id": "opening-restart",
+   "area": "Landing and questions",
+   "name": "Restart: the map breathes out to the whole graph and dives to the next start, \"Restarting the roll\"",
+   "reach": "Finish, lose or run out a roll; after the verdict's countdown the next roll starts by itself.",
+   "needs": "a roll just ended",
+   "drawnBy": "neural/src/app.src.jsx:_openingPose (restart branch)",
+   "openers": [
+    "startRoll",
+    "_openRestartPath"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "canvas:_camOpen.restart; [data-ng-open] on the wrap"
+  },
+  {
+   "id": "land-ask-line",
+   "area": "Landing and questions",
+   "name": "The question as one quiet line under Your moves, with \"Answer for Points\"",
+   "reach": "Boot at \"/\" and wait for the first place (or press any orb). First landing in this browser tab.",
+   "needs": "no question taken up yet in this tab; drawer closed",
+   "drawnBy": "neural/src/app.src.jsx:renderLandCard",
+   "openers": [
+    "renderLandCard",
+    "enterLand",
+    "stageRollAt",
+    "openDossier",
+    "_landFold"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "answers are built but inert, no clock. The card's ✕ on an opened, unanswered card folds it back to this line with its time parked (_landFold, FOLD1).",
+   "marker": ".ng-landcard[data-land-ask] [data-land-ask-go]"
+  },
+  {
+   "id": "land-question-mc",
+   "area": "Landing and questions",
+   "name": "Question card, multiple choice (3 options, A–C), clock bar draining on top",
+   "reach": "From the asking line press \"Answer for Points\" (or tap the question). After one take-up in the tab, later places show it directly.",
+   "needs": "a landing with a deck",
+   "drawnBy": "neural/src/app.src.jsx:renderLandCard + _mcBlock",
+   "openers": [
+    "_landReveal",
+    "renderLandCard"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "clock = [data-land-clock]; deck count top right [data-land-count]; Space/letters a-c answer. Covers aria app.src.jsx:16144 (the block's live line). With the drawer open the full card shows with no clock.",
+   "marker": ".ng-landcard[data-landcard] [data-land-q] [data-land-mc-opt]"
+  },
+  {
+   "id": "land-question-recall",
+   "area": "Landing and questions",
+   "name": "Question card as a flashcard: Show answer, then Got it / Review again",
+   "reach": "Settings > Answer mode = Recall, then take a question up; or Auto once that card reached stage 2.",
+   "needs": "Recall mode, or a stage-2+ card in Auto",
+   "drawnBy": "neural/src/app.src.jsx:_recallBlock",
+   "openers": [
+    "renderLandCard",
+    "_landReveal"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "[data-land-reveal] before, [data-land-answer] after; Space toggles. Covers aria app.src.jsx:16293.",
+   "marker": "[data-land-recall]"
+  },
+  {
+   "id": "land-answer-correct",
+   "area": "Landing and questions",
+   "name": "Right answer: green mark, \"Correct.\", a green glint and +N on your move cards",
+   "reach": "Take a question up and pick the right option.",
+   "needs": "a taken-up MC question",
+   "drawnBy": "neural/src/app.src.jsx:_mcBlock (answer)",
+   "openers": [
+    "_landAnswered"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "first right answer in a landing can raise momentum (combo).",
+   "marker": "[data-land-mc-opt][data-mc-result=\"correct\"][aria-checked=\"true\"]"
+  },
+  {
+   "id": "land-answer-wrong",
+   "area": "Landing and questions",
+   "name": "Wrong answer: red mark (trap or plausible), correct one shown, \"−4% move\" hits on your cards",
+   "reach": "Take a question up and pick a wrong option.",
+   "needs": "a taken-up MC question",
+   "drawnBy": "neural/src/app.src.jsx:_mcBlock (answer)",
+   "openers": [
+    "_landAnswered",
+    "_outcome"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "breaks momentum on the first card; later clicks only 'explore' (no grade).",
+   "marker": "[data-land-mc-opt][data-mc-result=\"trap\"],[data-land-mc-opt][data-mc-result=\"plausible\"]"
+  },
+  {
+   "id": "land-clock-hot",
+   "area": "Landing and questions",
+   "name": "Last 3 seconds: the card glows and the announcer counts \"Answer 3… 2… 1…\"",
+   "reach": "Take a question up and do not answer.",
+   "needs": "a running question clock",
+   "drawnBy": "neural/src/app.src.jsx:_tickDecision",
+   "openers": [
+    "_armLandClock"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ng-landcard.ng-clock-hot"
+  },
+  {
+   "id": "land-expired",
+   "area": "Landing and questions",
+   "name": "Time up: correct answer highlighted, \"Time — the correct answer is highlighted.\", \"too slow −4%\"",
+   "reach": "Take a question up and let the clock run out.",
+   "needs": "a running question clock",
+   "drawnBy": "neural/src/app.src.jsx:_expireLandQ",
+   "openers": [
+    "_expireLandQ"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "the hand stays live and untimed. Covers aria query sites 22649 (and 22615 for the drill).",
+   "marker": "[data-land-mc-opt][data-mc-result=\"correct\"][aria-checked=\"false\"][aria-disabled=\"true\"]"
+  },
+  {
+   "id": "land-paging",
+   "area": "Landing and questions",
+   "name": "Paging the deck: side chevrons, stacked card backs, position k/n",
+   "reach": "On a question card swipe, scroll sideways, press ←/→ or a chevron.",
+   "needs": "a deck with more than one card",
+   "drawnBy": "neural/src/app.src.jsx:_updateLandDeck",
+   "openers": [
+    "_landPageTo"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ng-landnav[data-land-nav] [data-land-prev],[data-land-next]"
+  },
+  {
+   "id": "land-deck-complete",
+   "area": "Landing and questions",
+   "name": "\"Deck complete — congratulations!\" in the announcer",
+   "reach": "Page through a place's deck and answer every card.",
+   "needs": "every card of the deck answered this landing",
+   "drawnBy": "neural/src/app.src.jsx:_updateLandDeck (setEvent)",
+   "openers": [
+    "_updateLandDeck"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "proof": ".ng-evtoast (text 'Deck complete — congratulations!')"
+  },
+  {
+   "id": "land-card-only",
+   "area": "Landing and questions",
+   "name": "The place's card with no question",
+   "reach": "Settings > Rolling > During a roll, each place shows = The card only.",
+   "needs": "landQuestions off",
+   "drawnBy": "neural/src/app.src.jsx:renderLandCard",
+   "openers": [
+    "renderLandCard"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "UNRESOLVED: could not confirm what the card paints with no question in the reader era (identity/film live elsewhere).",
+   "marker": ".ng-landcard[data-landcard] without [data-land-q]"
+  },
+  {
+   "id": "land-card-hidden-notice",
+   "area": "Landing and questions",
+   "name": "\"Questions hidden. You can show it again in Settings.\" with Undo (5 s)",
+   "reach": "Press the question card's ✕ (on the asking line, or after answering).",
+   "needs": "a landing with the card on",
+   "drawnBy": "neural/src/reader.src.js:notice",
+   "openers": [
+    "setLayer",
+    "paintPart"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "after 5 s nothing on the map brings it back: the 'Questions' label is never shown (paintPart), the old dock is gone once the reader loads; Settings, or the Contents row (wide only), restores it.",
+   "marker": "[data-hidesec-notice=\"card\"]"
+  },
+  {
+   "id": "land-attempt",
+   "area": "Landing and questions",
+   "name": "A technique staged: its card highlighted \"Execute\" (or \"Finish it\") with its question",
+   "reach": "Press a transition (diamond) or submission (triangle) orb on the map, or open its page.",
+   "needs": "",
+   "drawnBy": "neural/src/app.src.jsx:renderLandCard (mode attempt) + _highlightStagedCard",
+   "openers": [
+    "stageRollAt",
+    "openDossier",
+    "_highlightStagedCard"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-landcard=\"attempt\"]"
+  },
+  {
+   "id": "land-defense-calm",
+   "area": "Landing and questions",
+   "name": "Generic defending card with the escape hand, calm (no clock, no red)",
+   "reach": "Press a submission's defending orb, or open /Submissions/<name>/Defender.",
+   "needs": "",
+   "drawnBy": "neural/src/app.src.jsx:renderLandCard (mode defense) + _landCardChrome",
+   "openers": [
+    "stageRollAt",
+    "enterDefense"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-landcard=\"defense\"] with no .ng-vignette"
+  },
+  {
+   "id": "caught-live-drill",
+   "area": "Landing and questions",
+   "name": "Caught: red vignette, the map fogs to threat + seat + escapes, a timed escape drill (multiple choice) above the escapes",
+   "reach": "Play a roll until the opponent catches you in a submission from another place.",
+   "needs": "a live roll; Opponent not Off",
+   "drawnBy": "neural/src/app.src.jsx:enterDefense + renderLandCard (defense) + _mcBlock surface panic",
+   "openers": [
+    "enterDefense",
+    "showVignette"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "announcer \"Caught · <name> locked in\". With the card off the drill is skipped (panic_skipped).",
+   "marker": "[data-landcard=\"defense\"] [data-panic-mc-opt]"
+  },
+  {
+   "id": "caught-drill-answered",
+   "area": "Landing and questions",
+   "name": "Escape drill answered: right = escapes pump and the next card deals; wrong = reveal, no boost",
+   "reach": "While caught, pick an option in the drill.",
+   "needs": "caught-live-drill",
+   "drawnBy": "neural/src/app.src.jsx:_mcBlock (panic)",
+   "openers": [
+    "enterDefense"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-panic-mc-opt][data-mc-result]"
+  },
+  {
+   "id": "caught-drill-expired",
+   "area": "Landing and questions",
+   "name": "Escape drill timed out: \"too slow · no boost\", answer shown, escapes unchanged",
+   "reach": "While caught, let the drill's clock run out.",
+   "needs": "caught-live-drill",
+   "drawnBy": "neural/src/app.src.jsx:_expireLandQ (defense branch)",
+   "openers": [
+    "_expireLandQ"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "covers aria query site 22615",
+   "marker": "[data-panic-mc-opt][data-mc-result=\"correct\"][aria-disabled=\"true\"]"
+  },
+  {
+   "id": "danger-vignette",
+   "area": "Landing and questions",
+   "name": "Red pulsing screen edge while caught",
+   "reach": "Get caught in a submission during a roll.",
+   "needs": "Danger animation On (Settings > Rolling), no reduced motion",
+   "drawnBy": "neural/src/app.src.jsx:showVignette",
+   "openers": [
+    "showVignette"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "z 44; one double beat, then softer every 30 s",
+   "marker": ".ng-vignette"
+  },
+  {
+   "id": "phone-catch-layout",
+   "area": "Landing and questions",
+   "name": "Phone catch: the drill question moves above Moves so every answer fits without scrolling",
+   "reach": "On a phone (≤640 px), get caught in a submission during a roll.",
+   "needs": "caught, card on",
+   "drawnBy": "neural/src/reader.src.js:layoutNow",
+   "openers": [
+    "_phoneCatch"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "touch-only",
+   "notes": "viewport is width ≤640 (isMobile), not pointer type",
+   "marker": "[data-phone-catch] on the app wrap"
+  },
+  {
+   "id": "hand-your-moves",
+   "area": "The hand",
+   "name": "Your moves: a row of move cards (shape+digit, video, Move/Works/Submit %, Win %)",
+   "reach": "Any landing in a roll (boot at \"/\" and wait).",
+   "needs": "a dealt hand",
+   "drawnBy": "neural/src/app.src.jsx:renderChoiceGroups + buildOptionCard",
+   "openers": [
+    "renderChoiceGroups",
+    "enterLand"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "digits 1–9 play; Suggested/Recommended badge on the best card",
+   "marker": "[data-choice-group=\"you\"] .ng-choice-card[data-tech]"
+  },
+  {
+   "id": "hand-threats",
+   "area": "The hand",
+   "name": "Opponent threats: red-headed cards with YOUR win chance if they try it",
+   "reach": "Any landing where the opponent has moves from here.",
+   "needs": "a dealt hand with threats",
+   "drawnBy": "neural/src/app.src.jsx:renderChoiceGroups + _paintThreatValue",
+   "openers": [
+    "renderChoiceGroups",
+    "_paintEdge"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-choice-group=\"opponent\"] [data-opponent-threat]"
+  },
+  {
+   "id": "hand-value-status",
+   "area": "The hand",
+   "name": "Line beside Your moves: \"Calculating win chances…\" / \"Sorted by win chance\" / \"Sort by win chance\" / \"Win chance unavailable · Retry\"",
+   "reach": "Any landing; the line changes as values land, or fail.",
+   "needs": "",
+   "drawnBy": "neural/src/app.src.jsx:_paintValueSlot",
+   "openers": [
+    "paintChoiceValues"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "empty in a study roll (Opponent Off)",
+   "marker": "[data-choice-value-status]"
+  },
+  {
+   "id": "hand-escape-tray",
+   "area": "The hand",
+   "name": "Escape hand: the escapes from the submission you are in",
+   "reach": "Get caught, or press a submission's defending orb.",
+   "needs": "defending",
+   "drawnBy": "neural/src/app.src.jsx:renderChoiceGroups (escape) + buildOptionCard",
+   "openers": [
+    "enterDefense"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ng-choice-card[data-choice-action=\"escape\"]"
+  },
+  {
+   "id": "hand-hidden-moves",
+   "area": "The hand",
+   "name": "Moves dealt face down (names and films hidden, % kept), word \"Hidden\" by Your moves",
+   "reach": "Settings > Rolling > Hide moves until I look = On, or press the Shown/Hidden word by \"Your moves\".",
+   "needs": "",
+   "drawnBy": "neural/src/app.src.jsx:_paintCard + _paintHand + _paintHideSwitch",
+   "openers": [
+    "_paintHideSwitch",
+    "_paintHand"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "hover (or first tap) turns a card up. The header hint ('Hover a card to reveal it') is unreachable: NG_HIDE_HINT is \"badge\", not \"header\".",
+   "marker": ".ng-choice-card[data-hide]"
+  },
+  {
+   "id": "hand-hidden-ask",
+   "area": "The hand",
+   "name": "A turned-up card asks \"Did you get it?\" (Yes) or \"Still got it?\" (Yes/No)",
+   "reach": "With hidden moves on, hover or tap a card face up.",
+   "needs": "hand-hidden-moves",
+   "drawnBy": "neural/src/app.src.jsx:_paintCard (grade strip)",
+   "openers": [
+    "_paintCard"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ng-choice-card[data-asking] [data-choice-grade]"
+  },
+  {
+   "id": "hand-executing",
+   "area": "The hand",
+   "name": "The chosen card stays as a stand-in: \"Executing…\"/\"Entering…\", then Landed / Failed / Countered",
+   "reach": "Play any move (press its card or its digit).",
+   "needs": "a dealt hand",
+   "drawnBy": "neural/src/app.src.jsx:executionCard + executionEvent",
+   "openers": [
+    "activateOption",
+    "enterAttempt"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "covers aria app.src.jsx:22844; the 1.08 s sweep runs on the canvas",
+   "marker": "[data-executing-tech][data-execution-status]"
+  },
+  {
+   "id": "hand-loading-submission",
+   "area": "The hand",
+   "name": "\"Loading submission choices…\" in the hand, or \"Choices could not load. Retry\"",
+   "reach": "Land on a submission whose choices are not loaded yet (cold cache).",
+   "needs": "slow or failed choices file",
+   "drawnBy": "neural/src/app.src.jsx:waitForSubmissionChoices",
+   "openers": [
+    "waitForSubmissionChoices"
+   ],
+   "route": "internal-only",
+   "routeNote": "depends on network timing; no press forces it",
+   "viewport": "both",
+   "notes": "",
+   "proof": "[data-retry-choices] (failed); optionsRef div[role=status] (loading)"
+  },
+  {
+   "id": "hand-closed-notice",
+   "area": "The hand",
+   "name": "Hand put away: \"Moves hidden… Settings · Undo\" (5 s)",
+   "reach": "Press the ✕ beside the last move card.",
+   "needs": "a shown hand",
+   "drawnBy": "neural/src/reader.src.js:notice (✕ by neural/src/app.src.jsx:_buildHandClose)",
+   "openers": [
+    "_buildHandClose",
+    "setLayer"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "a put-away hand is dealt but hidden (visibility:hidden), untimed",
+   "marker": "[data-hidesec-notice=\"hand\"]"
+  },
+  {
+   "id": "hand-cloze-face-down",
+   "area": "The hand",
+   "name": "\"Moves face down while you answer\" over a hand held face down",
+   "reach": "Drawer > Master the game, open a cloze card on a computer with the session beside the map.",
+   "needs": "wide screen; Master the game session inline",
+   "drawnBy": "neural/src/app.src.jsx:_paintHideSwitch (cloze branch)",
+   "openers": [
+    "_paintHideSwitch"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "wide-only",
+   "notes": "sessions are the other reader's; listed because it changes the map's hand",
+   "marker": "[data-cz-words]"
+  },
+  {
+   "id": "film-card",
+   "area": "Film",
+   "name": "The current place's video card: title, clips, peek of the next clip, Win % footer",
+   "reach": "Any landing that has clips (boot at \"/\").",
+   "needs": "clips for this place",
+   "drawnBy": "neural/src/app.src.jsx:_renderLandFilm",
+   "openers": [
+    "_renderLandFilm",
+    "_applyLayers",
+    "_dockLandFilm"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "beside the card from 1152 px free, under it otherwise; chevrons [data-film-prev]/[data-film-next]; Win % = [data-current-film-win] (_paintCurrentFilmWin)",
+   "marker": ".ng-landfilm[data-land-film]"
+  },
+  {
+   "id": "film-none",
+   "area": "Film",
+   "name": "\"No video of this move yet … Know one?\" placeholder with a Feedback button",
+   "reach": "Land on a place with no curated clip.",
+   "needs": "no clip",
+   "drawnBy": "neural/src/app.src.jsx:_renderLandFilm",
+   "openers": [
+    "_renderLandFilm"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "its button [data-film-suggest] opens the Feedback modal (openFeedback, other reader)",
+   "marker": ".ng-film-none[data-choice-media]"
+  },
+  {
+   "id": "film-closed-notice",
+   "area": "Film",
+   "name": "\"Video hidden… Settings · Undo\" after the film's ✕",
+   "reach": "Press the ✕ on the video card.",
+   "needs": "film-card",
+   "drawnBy": "neural/src/reader.src.js:notice",
+   "openers": [
+    "setLayer"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-hidesec-notice=\"videos\"]"
+  },
+  {
+   "id": "film-theater",
+   "area": "Film",
+   "name": "Video theater: the clip zooms to 95% of the screen over a dim, one ✕",
+   "reach": "Press the play circle on the video card (or Resume, a move card's play circle, a reference clip).",
+   "needs": "a clip",
+   "drawnBy": "neural/src/app.src.jsx:_openFilmTheater (via expandClip)",
+   "openers": [
+    "expandClip",
+    "_openFilmTheater"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "covers aria app.src.jsx:3210 and z candidate choice-value.css .ng-video-theater (96). Plays muted if autoplay is blocked. Reward toasts wait for it.",
+   "marker": "dialog.ng-video-theater[open]"
+  },
+  {
+   "id": "film-theater-failed",
+   "area": "Film",
+   "name": "Theater shows \"Open video on YouTube ↗\" instead of a player",
+   "reach": "Press play while YouTube's script is blocked or the clip errors.",
+   "needs": "YouTube blocked or erroring",
+   "drawnBy": "neural/src/app.src.jsx:expandClip (fail)",
+   "openers": [
+    "expandClip"
+   ],
+   "route": "internal-only",
+   "routeNote": "needs a blocked or failing player",
+   "viewport": "both",
+   "notes": "",
+   "marker": "dialog.ng-video-theater a[href^=\"https://www.youtube.com/watch\"]"
+  },
+  {
+   "id": "choice-watch",
+   "area": "Film",
+   "name": "A move's own video in the theater (from the play circle on its card)",
+   "reach": "Press the 44 px play circle in the middle of a move card's picture.",
+   "needs": "a move with an approved clip",
+   "drawnBy": "neural/src/app.src.jsx:_openChoiceWatch -> expandClip -> _openFilmTheater",
+   "openers": [
+    "_openChoiceWatch"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "pauses the game and declines the question; close restores",
+   "marker": "dialog.ng-video-theater[open]"
+  },
+  {
+   "id": "study-roll-finish",
+   "area": "The roll",
+   "name": "Study roll finish: \"You finish with <move>\" and a New roll button; no win bar or Win %",
+   "reach": "Settings > Rolling > Opponent = Off, then finish a submission.",
+   "needs": "Opponent Off",
+   "drawnBy": "neural/src/app.src.jsx:_studyFinish",
+   "openers": [
+    "_studyFinish"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-study-new-roll]"
+  },
+  {
+   "id": "announcer",
+   "area": "The roll",
+   "name": "Top-centre announcer: \"You go for X\", \"Opponent goes for Y\", \"Caught\", \"Tapped\", \"Answer 3…\", \"Link copied\"…",
+   "reach": "Play any move in a roll.",
+   "needs": "",
+   "drawnBy": "neural/src/app.src.jsx:setEvent",
+   "openers": [
+    "setEvent",
+    "executionEvent",
+    "_chainLine"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "one slot; also share, list and capstone sentences",
+   "proof": ".ng-evtoast (inline opacity 1)"
+  },
+  {
+   "id": "outcome-floats",
+   "area": "The roll",
+   "name": "A cause word rising above Your moves (\"too slow\", \"missed\", \"correct\", \"×N momentum lost\") and ±N% popping off card numbers",
+   "reach": "Answer a taken-up question, or let it expire.",
+   "needs": "",
+   "drawnBy": "neural/src/app.src.jsx:_outcomeCause + _cardHit",
+   "openers": [
+    "_outcome"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "z 16, ~1.3 s, pointer-events none; screen-reader sentence in [data-outcome-live] (aria app.src.jsx:20730)",
+   "marker": ".ng-cause[data-outcome-float]"
+  },
+  {
+   "id": "combo-pop",
+   "area": "The roll",
+   "name": "Centre burst \"MOMENTUM ×N — DOUBLE COMBO!\" (… RAMPAGE!, GODLIKE)",
+   "reach": "Answer landing questions right on two or more landings in a row.",
+   "needs": "",
+   "drawnBy": "neural/src/app.src.jsx:_comboPop",
+   "openers": [
+    "_comboUp"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "z 72 (coaching band); z candidate helmet.html .ng-combo-pop",
+   "marker": ".ng-combo-pop[data-combo-pop]"
+  },
+  {
+   "id": "momentum-chip",
+   "area": "The roll",
+   "name": "Top-right pill \"×N momentum · +X%\"",
+   "reach": "Build a combo of 2+; it flashes broken when the combo breaks.",
+   "needs": "combo ≥2",
+   "drawnBy": "neural/src/app.src.jsx:_updateComboChip",
+   "openers": [
+    "_comboUp",
+    "_breakCombo"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ng-momentum[data-momentum]"
+  },
+  {
+   "id": "dominance-flash",
+   "area": "The roll",
+   "name": "A soft blue/red tint pulsing from the screen edges on a big swing",
+   "reach": "Make a move that changes your standing a lot.",
+   "needs": "",
+   "drawnBy": "neural/src/app.src.jsx:flashFx",
+   "openers": [
+    "flashFx"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "canvas:flash (fxRef opacity > 0)"
+  },
+  {
+   "id": "reward-toast",
+   "area": "The roll",
+   "name": "\"PATCH EARNED\" / \"MAT COIN MINTED\" notice with View Collection and ✕ (4.8 s)",
+   "reach": "Complete a challenge objective by playing (e.g. a patch or coin minted).",
+   "needs": "",
+   "drawnBy": "neural/src/challenge-feedback.src.js:showNextChallengeReward",
+   "openers": [
+    "queueChallengeReward",
+    "showNextChallengeReward"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "close = [data-reward-close]; waits while a move executes, the theater is open, the opponent's turn, or the bare map. Covers aria challenge-feedback.src.js:83. z 14.",
+   "marker": ".ng-challenge-reward[data-reward]"
+  },
+  {
+   "id": "white-challenges-card",
+   "area": "The roll",
+   "name": "\"White Challenges n/20\" card bottom-left with its next objective",
+   "reach": "None.",
+   "needs": "",
+   "drawnBy": "neural/src/app.src.jsx:renderTutorial",
+   "openers": [
+    "renderTutorial",
+    "restartTutorial",
+    "neural/src/challenge-feedback.src.js:renderTutorial"
+   ],
+   "route": "none",
+   "routeNote": "DEAD: challenge-feedback.src.js is concatenated after app.src.jsx and Object.assign(Component.prototype, …) replaces the class's renderTutorial with a remover, so this card is never built",
+   "viewport": "both",
+   "notes": "helmet.html still styles .ng-tut (z 7) and the ladder comment still lists 'tut/cue 7'",
+   "marker": ".ng-tut[data-tut]"
+  },
+  {
+   "id": "execution-sweep",
+   "area": "The roll",
+   "name": "The move plays out: a band and needle sweep along the edge for ~1.08 s, camera framing the move",
+   "reach": "Play any move.",
+   "needs": "a dealt hand",
+   "drawnBy": "neural/src/app.src.jsx:startExecution / draw",
+   "openers": [
+    "enterAttempt",
+    "activateOption"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "canvas:_execution"
+  },
+  {
+   "id": "opponent-turn",
+   "area": "The roll",
+   "name": "Opponent's turn: chain lines drawn on the map with \"Opponent goes for …\" then \"It lands: …\"",
+   "reach": "Miss a move that hands over the turn.",
+   "needs": "a live roll, Opponent not Off",
+   "drawnBy": "neural/src/app.src.jsx:opponentDefend + _drawChain",
+   "openers": [
+    "opponentDefend",
+    "_chainOn",
+    "_chainLine"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "canvas:_chain (and _lastChain)"
+  },
+  {
+   "id": "free-roam",
+   "area": "The roll",
+   "name": "Bare map: the page closed, whole map in view, nothing staged, address back to /",
+   "reach": "Press Esc, or press empty sky, during a roll or on a page.",
+   "needs": "",
+   "drawnBy": "neural/src/app.src.jsx:_closePage + _bareMap + _enterRoam",
+   "openers": [
+    "_closePage",
+    "_bareMap",
+    "_enterRoam"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "pressing any orb stages it again",
+   "marker": "canvas:_roam"
+  },
+  {
+   "id": "lit-set",
+   "area": "The roll",
+   "name": "A set of techniques lit on the map (a list, a system, a principle, a shared class)",
+   "reach": "Open a Principle/System page, a list, or a shared link.",
+   "needs": "",
+   "drawnBy": "neural/src/app.src.jsx:draw (focus set)",
+   "openers": [
+    "setFocusIdxSet",
+    "focusConcept",
+    "relightShare"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "canvas:_focusIdxSet"
+  },
+  {
+   "id": "hover-lights",
+   "area": "The roll",
+   "name": "Hovering an orb lights its way with a pulse that rests",
+   "reach": "Hover any orb with a mouse.",
+   "needs": "a pointer that hovers",
+   "drawnBy": "neural/src/app.src.jsx:draw (hover)",
+   "openers": [
+    "attachInput"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "wide-only",
+   "notes": "viewport here means hover-capable pointer, not width",
+   "marker": "canvas:_hover"
+  },
+  {
+   "id": "capstone-roll",
+   "area": "The roll",
+   "name": "Belt test: centre \"CONTENT CAPSTONE — <belt> capstone, N moves · win by tap or on points\", then \"Content capstone · N moves left\"",
+   "reach": "Drawer > Challenges / Master the game > start a capstone.",
+   "needs": "capstone unlocked",
+   "drawnBy": "neural/src/app.src.jsx:showCenter + enterLand",
+   "openers": [
+    "showCenter"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "started from the challenges UI (other reader); plays on the map",
+   "marker": "canvas:_beltTest"
+  },
+  {
+   "id": "end-win",
+   "area": "The roll",
+   "name": "\"SUBMISSION — You finished it — <move>\", board put away, \"Restarting · New roll in 3s…\"",
+   "reach": "Land a submission in a roll.",
+   "needs": "a live roll",
+   "drawnBy": "neural/src/app.src.jsx:endRound + showCenter",
+   "openers": [
+    "endRound"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "the centre block (evCenterRef) has no class or data attribute; victory cascade of flares",
+   "marker": "canvas:endZoom; [data-ng-open=\"faint\"] on the wrap"
+  },
+  {
+   "id": "end-lose",
+   "area": "The roll",
+   "name": "\"TAPPED OUT — You got caught — <submission>\" then the countdown",
+   "reach": "Get caught and fail to escape.",
+   "needs": "a live roll",
+   "drawnBy": "neural/src/app.src.jsx:endRound + showCenter",
+   "openers": [
+    "endRound"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "canvas:endZoom (with _lastOutcome 'lose')"
+  },
+  {
+   "id": "end-reset",
+   "area": "The roll",
+   "name": "\"NO SUBMISSION — Roll complete\" then the countdown",
+   "reach": "Use up the roll's moves, or reach a place with no move.",
+   "needs": "a live roll",
+   "drawnBy": "neural/src/app.src.jsx:endRound + showCenter",
+   "openers": [
+    "endRound"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "canvas:endZoom (with _lastOutcome 'reset')"
+  },
+  {
+   "id": "end-belt-test",
+   "area": "The roll",
+   "name": "Belt test verdict: \"Won on points\" or \"Not yet — retry from Challenges\"",
+   "reach": "Finish a capstone roll.",
+   "needs": "capstone-roll",
+   "drawnBy": "neural/src/app.src.jsx:endRound (belt test branch)",
+   "openers": [
+    "endRound"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "canvas:endZoom"
+  },
+  {
+   "id": "boot-loading",
+   "area": "Loading and errors",
+   "name": "Loading the graph… (spinner over an empty dark map)",
+   "reach": "Open bjjgraph.org/ (or any app page). It shows until the graph file is fetched and ingested.",
+   "needs": "",
+   "drawnBy": "neural/src/xdc-template.html:loaderRef (hidden by neural/src/app.src.jsx:boot)",
+   "openers": [
+    "boot"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "covers aria candidate xdc-template.html:57. No marker of its own: a spec must read loaderRef.",
+   "proof": "the wrap's first div[role=status][aria-live=polite] (loaderRef: no class, no data-*) while its style.display is not 'none'"
+  },
+  {
+   "id": "boot-failed-static-page",
+   "area": "Loading and errors",
+   "name": "The app gives up and the plain static article shows instead",
+   "reach": "No press. The graph file fails 5 times (400 ms apart), the payload throws in ingest, or no playable position exists.",
+   "needs": "a network or payload failure",
+   "drawnBy": "neural/src/app.src.jsx:_fallbackToLegacy (removes #neural-root)",
+   "openers": [
+    "boot",
+    "startRoll"
+   ],
+   "route": "internal-only",
+   "routeNote": "a failure state only; build.mjs's mount catch sets the same attribute",
+   "viewport": "both",
+   "notes": "what then shows is the Quartz article, which is the static-site reader's scope",
+   "marker": "html[data-variant=\"legacy\"] and no #neural-root"
+  },
+  {
+   "id": "progress-hold",
+   "area": "Loading and errors",
+   "name": "\"Your saved progress needs attention\" box (Retry, Download recovery copy)",
+   "reach": "No press. Saved progress cannot be restored safely, the account cannot be identified, or the mount throws.",
+   "needs": "a storage or identity failure",
+   "drawnBy": "neural/build/build.mjs:hold (the ngProgressCreateHost option; called by progress-owner.src.js showHold)",
+   "openers": [
+    "mountFailed",
+    "resume"
+   ],
+   "route": "internal-only",
+   "routeNote": "failure state; drawn by build.mjs, outside neural/src, at z 10001",
+   "viewport": "both",
+   "notes": "not in docs/Neural.md",
+   "marker": "#neural-progress-recovery[role=alert]"
+  },
+  {
+   "id": "local-only-banner",
+   "area": "Loading and errors",
+   "name": "\"Can't reach your account. You're playing on this device…\" banner with Try again",
+   "reach": "Signed in on this device, then boot while the sign-in service cannot load (offline or blocked).",
+   "needs": "a stored signed-in account; sign-in SDK unavailable",
+   "drawnBy": "neural/src/app.src.jsx:_renderLocalOnly",
+   "openers": [
+    "_renderLocalOnly",
+    "updateAccountUI"
+   ],
+   "route": "internal-only",
+   "routeNote": "needs an outage; no press opens it",
+   "viewport": "both",
+   "notes": "covers aria app.src.jsx:9080; z 9, top centre; 'Try again' = [data-local-only-retry]",
+   "marker": "[data-local-only]"
+  },
+  {
+   "id": "category-hub-arrival",
+   "area": "Loading and errors",
+   "name": "A category address (/Positions, /Systems, /Principles…) opens the drawer with that section expanded; nothing plays",
+   "reach": "Open bjjgraph.org/Positions (or /Transitions, /Submissions, /Systems, /Principles, /Learning).",
+   "needs": "",
+   "drawnBy": "neural/src/app.src.jsx:_seedPageFromUrl",
+   "openers": [
+    "_seedPageFromUrl",
+    "openPane"
+   ],
+   "route": "url-only",
+   "routeNote": "reached by address (e.g. the static site's category nav), not by an in-app press",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-explore-section] expanded in .ng-drill"
+  },
+  {
+   "id": "share-unfurl-named",
+   "area": "Share links",
+   "name": "Share link preview card naming the techniques",
+   "reach": "Paste a /l/<code> link into WhatsApp, Telegram, X or Slack (server-side fetch, no JS)",
+   "needs": "Pages Function deployed; a code that decodes to ordinals present in l-manifest.json (AQID -> Armbar Control Top, Cross Ashi-Garami Top)",
+   "drawnBy": "functions/l/[[path]].js (HTMLRewriter on l.html) + neural/src/lists.src.js ngShareOgTitle/ngShareOgDescription",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "og:image stays /static/og-image.png; description ends '— open to see them lit up on the BJJ knowledge graph, and drill them.' Not reproducible on a local static server (needs wrangler/Pages).",
+   "proof": "html[data-share-og=\"1\"]; response header x-share-og: ok:<n>; og:title \"2 techniques: …\"",
+   "url": "/l/AQID"
+  },
+  {
+   "id": "share-unfurl-generic",
+   "area": "Share links",
+   "name": "Share link preview card, generic",
+   "reach": "A /l/<code> link whose code is missing/invalid/unresolved, or with no Function deployed",
+   "needs": "Function states none | invalid | no-manifest | unresolved, or the _redirects rewrite rung",
+   "drawnBy": "scripts/build_share_shell.mjs (OG_TITLE/OG_DESC) served via functions/l/[[path]].js or the '/l/* /l.html 200' rewrite",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Description: 'Techniques from a class, on the BJJ knowledge graph — open the link to see them lit up and drill them.'",
+   "proof": "meta[property=\"og:title\"][data-share-og=\"title\"] content \"A shared technique list · BJJGraph\"; x-share-og: invalid|none|no-manifest|unresolved",
+   "url": "/l/not!a!code"
+  },
+  {
+   "id": "share-shell-static",
+   "area": "Share links",
+   "name": "Share page /l/<code>, static (no-JS) view",
+   "reach": "Open a shared class link with JavaScript off",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "scripts/build_share_shell.mjs (copy of index.html: <base href=/>, noindex,nofollow, title[data-share-title])",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "A no-JS recipient sees the home page, with nothing about the shared list. With JS the app decodes the code client-side (app.src.jsx _openSharedListFromUrl).",
+   "proof": "title[data-share-title=\"1\"] \"Shared technique list · BJJGraph\" (body is the home article: h1.homepage-title)",
+   "url": "/l/AQID"
+  },
+  {
+   "id": "page-link-preview",
+   "area": "Share links",
+   "name": "Link preview card for any site page",
+   "reach": "Paste any article URL into a chat app or social post",
+   "needs": "",
+   "drawnBy": "source/quartz/components/Head.tsx (og:title/og:description/og:image, twitter:card summary_large_image)",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Every page uses the one image /static/og-image.png (branding/og.png); title and description are the page's own.",
+   "proof": "meta[property=\"og:image\"][content=\"https://bjjgraph.org/static/og-image.png\"]",
+   "url": "/Positions/Mount"
+  },
+  {
+   "id": "share-arrival-wide",
+   "area": "Share links",
+   "name": "Shared class arrival on a computer: the class lit on the map and the drawer open on it",
+   "reach": "Open a /l/<code> link on a wide screen.",
+   "needs": "a valid share code",
+   "drawnBy": "neural/src/app.src.jsx:_openSharedListFromUrl + _offerShare",
+   "openers": [
+    "_openSharedListFromUrl",
+    "_offerShare",
+    "openPane"
+   ],
+   "route": "url-only",
+   "routeNote": "arrives only by a link",
+   "viewport": "wide-only",
+   "notes": "the drawer's shared block is the other reader's. A link dismissed earlier this visit and reloaded lights nothing.",
+   "marker": "canvas:_sharedIncoming; body[data-share-band=\"class\"]"
+  },
+  {
+   "id": "share-arrival-phone",
+   "area": "Share links",
+   "name": "Shared class arrival on a phone: class lit, announcer \"Shared with you · N techniques lit · tap Class to read them\", Class ▸ pill",
+   "reach": "Open a /l/<code> link on a phone.",
+   "needs": "a valid share code",
+   "drawnBy": "neural/src/app.src.jsx:_openSharedListFromUrl + _offerShare + _announceArrival",
+   "openers": [
+    "_openSharedListFromUrl",
+    "_offerShare"
+   ],
+   "route": "url-only",
+   "routeNote": "arrives only by a link",
+   "viewport": "touch-only",
+   "notes": "isMobile = width ≤640; the sentence waits for the first landing",
+   "marker": "[data-share-cue=\"class\"]"
+  },
+  {
+   "id": "share-already-saved",
+   "area": "Share links",
+   "name": "\"Already saved · This class is in your Lists\"",
+   "reach": "Open a /l/<code> link you saved before.",
+   "needs": "the list still exists",
+   "drawnBy": "neural/src/app.src.jsx:_openSharedListFromUrl",
+   "openers": [
+    "_openSharedListFromUrl"
+   ],
+   "route": "url-only",
+   "routeNote": "arrives only by a link",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ng-evtoast + [data-share-cue=\"class\"]"
+  },
+  {
+   "id": "share-broken",
+   "area": "Share links",
+   "name": "Damaged link: \"This link is incomplete\" / \"This link didn't work\" and an amber \"Link incomplete ▸\"/\"Link unreadable ▸\" pill",
+   "reach": "Open a /l/<code> link that was cut or mistyped.",
+   "needs": "",
+   "drawnBy": "neural/src/app.src.jsx:_openSharedListFromUrl + _brokenCopy",
+   "openers": [
+    "_openSharedListFromUrl"
+   ],
+   "route": "url-only",
+   "routeNote": "arrives only by a link",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-share-open=\"broken\"]"
+  },
+  {
+   "id": "share-stale",
+   "area": "Share links",
+   "name": "Link from a newer graph: amber \"Newer link ▸\" pill",
+   "reach": "Open a valid /l/<code> whose techniques this build cannot resolve.",
+   "needs": "",
+   "drawnBy": "neural/src/app.src.jsx:_openSharedListFromUrl",
+   "openers": [
+    "_openSharedListFromUrl"
+   ],
+   "route": "url-only",
+   "routeNote": "arrives only by a link",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-share-open=\"stale\"]"
+  },
+  {
+   "id": "share-cue",
+   "area": "Share links",
+   "name": "Bottom-right pill: ◉/◎ N (light the class again) + \"Class ▸\"",
+   "reach": "After a shared-link arrival, or after saving it; hidden while the drawer is open.",
+   "needs": "a live share cue",
+   "drawnBy": "neural/src/app.src.jsx:_renderShareCue",
+   "openers": [
+    "_renderShareCue",
+    "openShareCue",
+    "relightShare",
+    "_setShareCue"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Class ▸ opens the drawer on Explore (openShareCue)",
+   "marker": ".ng-sharecue [data-share-cue]"
+  },
+  {
+   "id": "reader-article",
+   "area": "Reading a page",
+   "name": "The complete article under the game controls (sections as tiles, two columns when wide)",
+   "reach": "Any landing in a roll (boot at \"/\"), or open a /Positions|Transitions|Submissions/… page, a search hit or an Explore row.",
+   "needs": "",
+   "drawnBy": "neural/src/reader.src.js:render (via open)",
+   "openers": [
+    "_readArticle",
+    "installReader"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "two columns above 660 px of grid ([data-right]); ≤640 px stacks",
+   "marker": ".ng-reader[data-reader-ready=\"true\"]"
+  },
+  {
+   "id": "reader-dormant-arrival",
+   "area": "Reading a page",
+   "name": "Page arrival: the place seated, card and hand dormant, no clock, article first",
+   "reach": "Type or open a node URL, e.g. /Positions/Mount, or press a search hit.",
+   "needs": "",
+   "drawnBy": "neural/src/reader.src.js:open + sync",
+   "openers": [
+    "_seedFromUrl",
+    "_readArticle"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "an answer or a move starts play (beginPlay)",
+   "marker": ".ng-reader-dormant on the app wrap"
+  },
+  {
+   "id": "reader-loading",
+   "area": "Reading a page",
+   "name": "\"Loading the complete article…\"",
+   "reach": "Open any article on a slow connection.",
+   "needs": "",
+   "drawnBy": "neural/src/reader.src.js:open",
+   "openers": [
+    "_readArticle"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ng-reader[data-reader-ready=\"false\"] .ng-reader-article p[role=status]"
+  },
+  {
+   "id": "reader-fetch-failed",
+   "area": "Reading a page",
+   "name": "Article error with \"Retry article\" and \"Open the original page in a new tab\"",
+   "reach": "Open an article while its page fails to fetch.",
+   "needs": "a failed fetch",
+   "drawnBy": "neural/src/reader.src.js:open (catch)",
+   "openers": [
+    "_readArticle"
+   ],
+   "route": "internal-only",
+   "routeNote": "needs a failed fetch",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-reader-retry]"
+  },
+  {
+   "id": "reader-module-failed",
+   "area": "Reading a page",
+   "name": "Modal \"Reading could not load. Please try again.\" with Retry reading",
+   "reach": "Any reading or first hand while reader.js (or its CSS) fails to load.",
+   "needs": "reader.js load failure",
+   "drawnBy": "neural/src/app.src.jsx:_readArticle (catch) + openModal",
+   "openers": [
+    "_readArticle",
+    "openModal"
+   ],
+   "route": "internal-only",
+   "routeNote": "needs a failed module fetch",
+   "viewport": "both",
+   "notes": "z candidate xdc-template.html .ng-modal (95)",
+   "marker": ".ng-modal [data-reader-load-retry]"
+  },
+  {
+   "id": "reader-contents",
+   "area": "Reading a page",
+   "name": "Contents index floating left: the page's name, seat, origin and a row per section",
+   "reach": "Any article on a wide, tall screen.",
+   "needs": "free width ≥1350 px and height >500 px",
+   "drawnBy": "neural/src/reader.src.js:render + syncIndex",
+   "openers": [
+    "_readArticle"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "wide-only",
+   "notes": "",
+   "marker": "nav.ng-reader-toc#reader-contents:not([hidden])"
+  },
+  {
+   "id": "reader-section-notice",
+   "area": "Reading a page",
+   "name": "\"<Section> hidden… Settings · Undo\" after a section's ✕",
+   "reach": "Press the ✕ on any article section tile.",
+   "needs": "",
+   "drawnBy": "neural/src/reader.src.js:notice",
+   "openers": [
+    "toggleSection"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-hidesec-notice]"
+  },
+  {
+   "id": "reader-related-principles",
+   "area": "Reading a page",
+   "name": "Related principles rows; a name opens its gist in place, an icon opens the page in a new tab",
+   "reach": "Any technique article that a Principle names.",
+   "needs": "",
+   "drawnBy": "neural/src/reader.src.js:principleLinks",
+   "openers": [
+    "render",
+    "lateLinks"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ng-rp"
+  },
+  {
+   "id": "reader-meter-wall",
+   "area": "Reading a page",
+   "name": "\"You've opened your 30 new pages for <month>.\" wall with Keep playing",
+   "reach": "Open bjjgraph.org/<page>?meter=on and open 30 new technique/position pages in a month.",
+   "needs": "?meter=on",
+   "drawnBy": "neural/src/reader.src.js:wallUp",
+   "openers": [
+    "meter",
+    "render"
+   ],
+   "route": "url-only",
+   "routeNote": "NG_METER.on is false (meter.src.js); only ?meter=on turns it on for one visit",
+   "viewport": "both",
+   "notes": "not in docs/Neural.md",
+   "marker": "[data-meter-wall]"
+  },
+  {
+   "id": "reader-meter-left",
+   "area": "Reading a page",
+   "name": "\"N new pages left this month · …\" line above the article",
+   "reach": "With ?meter=on, open the 21st new page of the month or later.",
+   "needs": "?meter=on",
+   "drawnBy": "neural/src/reader.src.js:render",
+   "openers": [
+    "meter"
+   ],
+   "route": "url-only",
+   "routeNote": "same switch as the wall",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-meter-left]"
+  },
+  {
+   "id": "concept-article",
+   "area": "Reading a page",
+   "name": "A Principle or Learning page: its complete article, its techniques lit, a Study tools button",
+   "reach": "Drawer > Explore > Principles (or Learning) > a row; or a search hit; or /Principles/<name>.",
+   "needs": "",
+   "drawnBy": "neural/src/reader.src.js:render (reference page)",
+   "openers": [
+    "_readArticle",
+    "highlightReference"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "starts no roll (_refPage); [data-reader-study] = Study tools",
+   "marker": ".ng-reader[data-reader-path^=\"/Principles/\"],.ng-reader[data-reader-path^=\"/Learning/\"]"
+  },
+  {
+   "id": "concept-detail",
+   "area": "Reading a page",
+   "name": "The concept's panel in the drawer (summary, film, related, member techniques)",
+   "reach": "On a Principle/Learning article press Study tools.",
+   "needs": "concept-article",
+   "drawnBy": "neural/src/app.src.jsx:renderConceptDetail",
+   "openers": [
+    "openConcept",
+    "showExplorerList"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "the only route in is Study tools (Explore rows and search open the article instead); drawer = other reader's surface; also re-opened by Back/Forward onto an entry openConcept/openSystem pushed (popstate -> _seedPageFromUrl), and by links inside the other panel",
+   "marker": "[data-concept-detail]"
+  },
+  {
+   "id": "concept-detail-failed",
+   "area": "Reading a page",
+   "name": "\"This article could not be loaded.\" with Retry in the concept panel",
+   "reach": "Study tools on a concept whose body fails to load.",
+   "needs": "a failed body fetch",
+   "drawnBy": "neural/src/app.src.jsx:renderConceptDetail",
+   "openers": [
+    "openConcept"
+   ],
+   "route": "internal-only",
+   "routeNote": "needs a failed fetch",
+   "viewport": "both",
+   "notes": "loading state = [data-concept-loading]",
+   "marker": "[data-concept-retry]"
+  },
+  {
+   "id": "system-article",
+   "area": "Reading a page",
+   "name": "A System page: its complete article, its techniques lit, Study tools",
+   "reach": "Drawer > Explore > Systems > a row; a search hit; or /Systems/<name>.",
+   "needs": "",
+   "drawnBy": "neural/src/reader.src.js:render (reference page)",
+   "openers": [
+    "_readArticle"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ng-reader[data-reader-path^=\"/Systems/\"]"
+  },
+  {
+   "id": "system-detail",
+   "area": "Reading a page",
+   "name": "The System's panel: course, guide, sources, members",
+   "reach": "On a System article press Study tools.",
+   "needs": "system-article",
+   "drawnBy": "neural/src/app.src.jsx:renderSystemDetail + _renderSystemCourse + _renderSystemGuide + _renderSystemReferences",
+   "openers": [
+    "openSystem"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "drawer surface; only route in is Study tools; also re-opened by Back/Forward onto an entry openConcept/openSystem pushed (popstate -> _seedPageFromUrl), and by links inside the other panel",
+   "marker": "[data-system-detail]"
+  },
+  {
+   "id": "system-preview",
+   "area": "Reading a page",
+   "name": "The course's official intro video (or its cover) at the top of the System panel",
+   "reach": "Study tools on a System that has a product with a preview.",
+   "needs": "a product with embed_url or image",
+   "drawnBy": "neural/src/app.src.jsx:_renderSystemMedia + neural/src/system-preview.src.js:ngMountSystemPreview",
+   "openers": [
+    "_renderSystemMedia"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-system-media][data-system-preview]"
+  },
+  {
+   "id": "system-detail-failed",
+   "area": "Reading a page",
+   "name": "\"Guide could not be loaded…\" with Retry, or the System record's loading line",
+   "reach": "Study tools on a System whose record fails.",
+   "needs": "a failed fetch",
+   "drawnBy": "neural/src/app.src.jsx:renderSystemDetail",
+   "openers": [
+    "openSystem"
+   ],
+   "route": "internal-only",
+   "routeNote": "needs a failed fetch",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-system-retry]"
+  },
+  {
+   "id": "drawer-home",
+   "area": "The drawer",
+   "name": "Drawer home: the one list (Explore fold open, Master the game, belt row, Your lists, Last rolls, badge at the foot)",
+   "reach": "Press the BJJGraph logo (top left). Press it again, Esc, or the bare map on a phone to close.",
+   "needs": "Graph data loaded (before that the press is remembered: see drawer-early-press).",
+   "drawnBy": "app.src.jsx:renderExplorer",
+   "openers": [
+    "app.src.jsx:toggleExplorer",
+    "app.src.jsx:openPane",
+    "app.src.jsx:drawerHome",
+    "app.src.jsx:showExplorerList",
+    "setViewMode@app.src.jsx:9913",
+    "setViewMode@app.src.jsx:10696",
+    "setViewMode@app.src.jsx:4515"
+   ],
+   "route": "visible",
+   "routeNote": "Logo .ng-logo (title 'Open the sidebar'); every study surface's back/brand returns here through _exitStudyTo (setViewMode(target)).",
+   "viewport": "both",
+   "notes": "Pane law: opening stops the game, closing resumes it only if the pane stopped it. Phone: an 88vw left drawer; desktop focuses the drawer's search input. The closed logo carries [data-drawer-dot] while practice is left today. openPane('challenges'|'collection') redirects to openCorridor.",
+   "marker": ".ng-drill [data-drawer-explore]"
+  },
+  {
+   "id": "drawer-early-press",
+   "area": "The drawer",
+   "name": "Logo or search pressed before the graph data lands (the press is remembered, the control shows busy)",
+   "reach": "Press the logo or the search icon in the first moments after load.",
+   "needs": "Graph data not yet ingested (slow network makes it reliable).",
+   "drawnBy": "app.src.jsx:_setEarlyOpen",
+   "openers": [
+    "app.src.jsx:toggleExplorer",
+    "app.src.jsx:openSearchPane"
+   ],
+   "route": "visible",
+   "routeNote": "Transient; honoured by openPane when data lands; a second press or Esc cancels.",
+   "viewport": "both",
+   "notes": "EARLY1. Not a drawn screen of its own: the drawer (or search) opens once data lands.",
+   "marker": ".ng-logo[aria-busy=\"true\"], .ng-search[aria-busy=\"true\"]"
+  },
+  {
+   "id": "drawer-category-open",
+   "area": "The drawer",
+   "name": "Explore category expanded (Positions / Transitions / Submissions rows with + and Play chips)",
+   "reach": "Open the drawer, press a category header under Explore.",
+   "needs": "None.",
+   "drawnBy": "app.src.jsx:renderExplorer",
+   "openers": [
+    "header press [data-explore-section]",
+    "URL arrival /Positions etc. (_seedPageFromUrl)"
+   ],
+   "route": "visible",
+   "routeNote": "A category hub URL (/Positions, /Transitions, /Submissions) opens the drawer with that section expanded.",
+   "viewport": "both",
+   "notes": "Rows: the name calls openDossier (stages a roll at that node, drawer closes: map scope), + opens the list picker, the Play chip [data-play-from] opens play-confirm-fresh-roll. buildExplorer is the data index behind it.",
+   "marker": "[data-explore-section=\"Positions\"][aria-expanded=\"true\"]"
+  },
+  {
+   "id": "drawer-concepts-loading",
+   "area": "The drawer",
+   "name": "Principles / Learning sections while concepts.json loads (placeholders)",
+   "reach": "Open the drawer and expand Principles or Learning before the index arrives.",
+   "needs": "concepts.json not loaded yet (throttle network).",
+   "drawnBy": "app.src.jsx:renderExplorer",
+   "openers": [
+    "header press [data-explore-section=\"Principles\"]"
+   ],
+   "route": "visible",
+   "routeNote": "Transient loading state.",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-concepts-status]"
+  },
+  {
+   "id": "drawer-concepts-open",
+   "area": "The drawer",
+   "name": "Principles / Learning expanded: concept rows",
+   "reach": "Open the drawer, expand Principles or Learning.",
+   "needs": "None.",
+   "drawnBy": "app.src.jsx:renderExplorer",
+   "openers": [
+    "header press [data-explore-section=\"Learning\"]"
+   ],
+   "route": "visible",
+   "routeNote": "A row opens the article in the reader (_readArticle) and closes the drawer (reference law); the in-drawer concept detail is reached only through the reader's Study tools.",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-concept-row]"
+  },
+  {
+   "id": "drawer-systems-pending",
+   "area": "The drawer",
+   "name": "Systems section: 'Loading systems…'",
+   "reach": "Open the drawer, expand Systems before systems.json lands.",
+   "needs": "systems.json in flight.",
+   "drawnBy": "app.src.jsx:_renderSystemsStatus",
+   "openers": [
+    "header press [data-explore-section=\"Systems\"]"
+   ],
+   "route": "visible",
+   "routeNote": "Transient.",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-systems-status=\"pending\"]"
+  },
+  {
+   "id": "drawer-systems-error",
+   "area": "The drawer",
+   "name": "Systems section: 'Systems could not be loaded.' with Retry systems",
+   "reach": "Open the drawer, expand Systems when systems.json fails.",
+   "needs": "systems.json fetch fails (block it).",
+   "drawnBy": "app.src.jsx:_renderSystemsStatus",
+   "openers": [
+    "header press [data-explore-section=\"Systems\"]"
+   ],
+   "route": "internal-only",
+   "routeNote": "Failure state: only a failed fetch reaches it.",
+   "viewport": "both",
+   "notes": "Retry re-calls _ensureSystems(true) and showExplorerList.",
+   "marker": "[data-systems-status=\"error\"]"
+  },
+  {
+   "id": "drawer-systems-open",
+   "area": "The drawer",
+   "name": "Systems expanded: topic branches and system rows",
+   "reach": "Open the drawer, expand Systems, expand a topic.",
+   "needs": "systems.json loaded.",
+   "drawnBy": "app.src.jsx:renderExplorer",
+   "openers": [
+    "header press [data-explore-section=\"Systems\"]",
+    "[data-system-category] press"
+   ],
+   "route": "visible",
+   "routeNote": "A [data-system-row] leaf opens the System article in the reader, not the in-drawer detail.",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-system-category]"
+  },
+  {
+   "id": "last-rolls-home-empty",
+   "area": "The drawer",
+   "name": "Last rolls block in the drawer: 'No rolls yet'",
+   "reach": "Open the drawer before the first roll starts.",
+   "needs": "No roll in this tab yet (the front door starts one by itself after the intro).",
+   "drawnBy": "app.src.jsx:_renderRollsHome",
+   "openers": [
+    "app.src.jsx:openPane"
+   ],
+   "route": "visible",
+   "routeNote": "Short window only: rollLog is in memory and the app autostarts a roll; also seen while a study roll runs (OFF1).",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ng-dr-none"
+  },
+  {
+   "id": "last-rolls-home-rows",
+   "area": "The drawer",
+   "name": "Last rolls block: This roll plus up to three past rolls",
+   "reach": "Open the drawer after rolling.",
+   "needs": "At least one roll this tab.",
+   "drawnBy": "app.src.jsx:_renderRollsHome",
+   "openers": [
+    "app.src.jsx:openPane"
+   ],
+   "route": "visible",
+   "routeNote": "Head and rows open the history view.",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-roll-home]"
+  },
+  {
+   "id": "search-results",
+   "area": "The drawer",
+   "name": "Search results in the drawer (rows, families with 'All N starts')",
+   "reach": "Press the search icon, '/' or Cmd/Ctrl+K, type.",
+   "needs": "Alias index loaded for the empty state.",
+   "drawnBy": "app.src.jsx:_renderSearch",
+   "openers": [
+    "app.src.jsx:openSearchPane",
+    ".ng-search icon",
+    "'/' or Cmd/Ctrl+K (_isSearchKey)"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Families [data-search-fam] expand; [data-search-more] reveals all starts; [data-search-sentinel] pages rows in. A Systems hit carries data-system-row too.",
+   "marker": "[data-search-row]"
+  },
+  {
+   "id": "search-empty",
+   "area": "The drawer",
+   "name": "Search with no match: 'No techniques match “q”'",
+   "reach": "Search for nonsense text.",
+   "needs": "_aliasesReady (otherwise the list stays blank).",
+   "drawnBy": "app.src.jsx:_renderSearch",
+   "openers": [
+    "app.src.jsx:openSearchPane"
+   ],
+   "route": "visible",
+   "routeNote": "Before aliases load the same query shows nothing at all.",
+   "viewport": "both",
+   "notes": "",
+   "proof": "no data-* marker: the drawer list holds only the text span"
+  },
+  {
+   "id": "history-empty",
+   "area": "The drawer",
+   "name": "Last rolls view: 'No rolls yet — press play…'",
+   "reach": "Open the drawer before any roll, press Last rolls.",
+   "needs": "No roll this tab.",
+   "drawnBy": "app.src.jsx:renderRollHistory",
+   "openers": [
+    "setViewMode@app.src.jsx:9987",
+    "app.src.jsx:renderDrillHome"
+   ],
+   "route": "visible",
+   "routeNote": "Short window (autostarted roll).",
+   "viewport": "both",
+   "notes": "Head reads '‹ Last rolls' (_paintDrawerHead).",
+   "marker": "[data-hist-empty]"
+  },
+  {
+   "id": "history-populated",
+   "area": "The drawer",
+   "name": "Last rolls view: 'Previous rolls' and 'This roll' state rows",
+   "reach": "Open the drawer, press Last rolls or a roll row.",
+   "needs": "At least one roll.",
+   "drawnBy": "app.src.jsx:renderDrillHome",
+   "openers": [
+    "setViewMode@app.src.jsx:9987",
+    "setViewMode@app.src.jsx:9990",
+    "app.src.jsx:renderRollHistory"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Past rolls are [data-past-roll] rows with Roll from [data-roll-from] and replay [data-replay-roll] (replay plays on the map).",
+   "marker": "[data-hist]"
+  },
+  {
+   "id": "history-row-actions",
+   "area": "The drawer",
+   "name": "A Last rolls state row opened: 'Show on the map' and 'Practise here'",
+   "reach": "In Last rolls, press a state row.",
+   "needs": "A roll with states; Practise here only for positions.",
+   "drawnBy": "app.src.jsx:_histRow",
+   "openers": [
+    "row press in [data-hist]"
+   ],
+   "route": "visible",
+   "routeNote": "Show on the map calls _showPlace (map); Practise here calls openMasterAt (practice-master-at).",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ng-hact [data-hist-show]"
+  },
+  {
+   "id": "system-detail-loading",
+   "area": "The drawer",
+   "name": "System detail loading: 'Loading system…' / guide loading",
+   "reach": "As system-detail, on a slow network.",
+   "needs": "Record or guide in flight.",
+   "drawnBy": "app.src.jsx:renderSystemDetail",
+   "openers": [
+    "app.src.jsx:openSystem"
+   ],
+   "route": "visible",
+   "routeNote": "Transient.",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-system-record-status], [data-system-loading]"
+  },
+  {
+   "id": "concept-detail-loading-error",
+   "area": "The drawer",
+   "name": "Concept detail loading ('Loading article…') or error ('This article could not be loaded.' + retry)",
+   "reach": "As concept-detail on a slow or failing network.",
+   "needs": "Body in flight or failed.",
+   "drawnBy": "app.src.jsx:renderConceptDetail",
+   "openers": [
+    "app.src.jsx:openConcept"
+   ],
+   "route": "visible",
+   "routeNote": "Error half is failure-only ([data-concept-retry]).",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-concept-loading]"
+  },
+  {
+   "id": "settings-loading",
+   "area": "Settings",
+   "name": "Settings while its deferred module loads",
+   "reach": "Badge › Settings (first open of the tab).",
+   "needs": "settings-ui.js not cached.",
+   "drawnBy": "app.src.jsx:_renderSettingsLoadState",
+   "openers": [
+    "app.src.jsx:openSettings",
+    "app.src.jsx:renderSettings",
+    "[data-menu-settings]",
+    "app.src.jsx:openModal",
+    "z90-99@xdc-template.html:72"
+   ],
+   "route": "visible",
+   "routeNote": "Transient.",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-settings-load=\"loading\"]"
+  },
+  {
+   "id": "settings-error",
+   "area": "Settings",
+   "name": "Settings failed to load, with Retry",
+   "reach": "Badge › Settings with the module fetch failing.",
+   "needs": "settings-ui.js fetch fails.",
+   "drawnBy": "app.src.jsx:_renderSettingsLoadState",
+   "openers": [
+    "app.src.jsx:openSettings",
+    "app.src.jsx:renderSettings",
+    "[data-menu-settings]",
+    "app.src.jsx:openModal",
+    "z90-99@xdc-template.html:72"
+   ],
+   "route": "internal-only",
+   "routeNote": "Failure state.",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-settings-load=\"error\"] [data-settings-retry]"
+  },
+  {
+   "id": "settings-general",
+   "area": "Settings",
+   "name": "Settings › General",
+   "reach": "Badge › Settings, scroll or pick 'General' in the section rail.",
+   "needs": "None.",
+   "drawnBy": "settings-ui.src.js:renderSettings",
+   "openers": [
+    "app.src.jsx:openSettings",
+    "app.src.jsx:renderSettings",
+    "[data-menu-settings]",
+    "app.src.jsx:openModal",
+    "z90-99@xdc-template.html:72"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Uniform [data-settings-gi], Sound, Sound volume. One scrolling page of groups since SET1; the rail [data-settings-tabs] becomes chips under 600 px. Foot [data-settings-legal] opens the legal modal.",
+   "marker": "[data-settings-card] [data-settings-group=\"app\"]"
+  },
+  {
+   "id": "settings-practice",
+   "area": "Settings",
+   "name": "Settings › Practice",
+   "reach": "Badge › Settings, scroll or pick 'Practice' in the section rail.",
+   "needs": "None.",
+   "drawnBy": "settings-ui.src.js:renderSettings",
+   "openers": [
+    "app.src.jsx:openSettings",
+    "app.src.jsx:renderSettings",
+    "[data-menu-settings]",
+    "app.src.jsx:openModal",
+    "z90-99@xdc-template.html:72"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Daily goal; Answer mode [data-answer-mode] with choice cards [data-mode-pick]; 'New techniques prepare you for' [data-plan-start] with Scramble shown 'Coming soon' (disabled).",
+   "marker": "[data-settings-card] [data-settings-group=\"flashcards\"]"
+  },
+  {
+   "id": "settings-rolling",
+   "area": "Settings",
+   "name": "Settings › Rolling",
+   "reach": "Badge › Settings, scroll or pick 'Rolling' in the section rail.",
+   "needs": "None.",
+   "drawnBy": "settings-ui.src.js:renderSettings",
+   "openers": [
+    "app.src.jsx:openSettings",
+    "app.src.jsx:renderSettings",
+    "[data-menu-settings]",
+    "app.src.jsx:openModal",
+    "z90-99@xdc-template.html:72"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Opponent [data-settings-opponent], Where the roll starts [data-settings-start], hide moves [data-settings-hide-moves], places show [data-settings-shows], danger animation [data-danger-animation], layer rows [data-layer-row].",
+   "marker": "[data-settings-card] [data-settings-group=\"rolling\"]"
+  },
+  {
+   "id": "settings-articles",
+   "area": "Settings",
+   "name": "Settings › Articles",
+   "reach": "Badge › Settings, scroll or pick 'Articles' in the section rail.",
+   "needs": "None.",
+   "drawnBy": "settings-ui.src.js:renderSettings",
+   "openers": [
+    "app.src.jsx:openSettings",
+    "app.src.jsx:renderSettings",
+    "[data-menu-settings]",
+    "app.src.jsx:openModal",
+    "z90-99@xdc-template.html:72"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Section toggles [data-section-settings].",
+   "marker": "[data-settings-card] [data-settings-group=\"reading\"]"
+  },
+  {
+   "id": "settings-your-odds",
+   "area": "Settings",
+   "name": "Settings › Your odds (modifiers)",
+   "reach": "Badge › Settings, scroll or pick 'Your odds (modifiers)' in the section rail.",
+   "needs": "None.",
+   "drawnBy": "app.src.jsx:buildModifiers",
+   "openers": [
+    "app.src.jsx:openSettings",
+    "app.src.jsx:renderSettings",
+    "[data-menu-settings]",
+    "app.src.jsx:openModal",
+    "z90-99@xdc-template.html:72"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Host .ng-set-mods: search, category filter, add [data-mod-add], saved line [data-mods-saved] ('Saved on this device…' for a guest, 'Saved with your progress…' for an account). Not described in docs/Neural.md.",
+   "marker": "[data-settings-card] [data-settings-group=\"modifiers\"]"
+  },
+  {
+   "id": "settings-email-signed-in",
+   "area": "Settings",
+   "name": "Settings › Email (training-day digest)",
+   "reach": "Badge › Settings, scroll or pick 'Email (training-day digest)' in the section rail.",
+   "needs": "Signed in AND stored emailDigest true.",
+   "drawnBy": "settings-ui.src.js:renderSettings",
+   "openers": [
+    "app.src.jsx:openSettings",
+    "app.src.jsx:renderSettings",
+    "[data-menu-settings]",
+    "app.src.jsx:openModal",
+    "z90-99@xdc-template.html:72"
+   ],
+   "route": "internal-only",
+   "routeNote": "Only an account whose stored emailDigest is true (set before v1.261.1) sees it; no press turns it on now.",
+   "viewport": "both",
+   "notes": "[data-digest-setting]. NG_DIGEST_LIVE = false: the group is filtered out of _settingsTabs unless the account already has emailDigest on.",
+   "marker": "[data-settings-card] [data-settings-group=\"notifications\"]"
+  },
+  {
+   "id": "settings-email-guest-line",
+   "area": "Settings",
+   "name": "Settings › Email for a guest: sign-in line",
+   "reach": "None: the Email group is never in a guest's list.",
+   "needs": "Guest (unreachable).",
+   "drawnBy": "settings-ui.src.js:renderSettings",
+   "openers": [
+    "app.src.jsx:openSettings"
+   ],
+   "route": "none",
+   "routeNote": "openSettings filters 'notifications' out unless NG_DIGEST_LIVE or a signed-in account with emailDigest; a guest never qualifies.",
+   "viewport": "both",
+   "notes": "Dead branch while NG_DIGEST_LIVE is false.",
+   "marker": "[data-notif-signedout]"
+  },
+  {
+   "id": "settings-keyboard",
+   "area": "Settings",
+   "name": "Settings › Keyboard",
+   "reach": "Badge › Settings, scroll or pick 'Keyboard' in the section rail.",
+   "needs": "None.",
+   "drawnBy": "settings-ui.src.js:renderSettings",
+   "openers": [
+    "app.src.jsx:openSettings",
+    "app.src.jsx:renderSettings",
+    "[data-menu-settings]",
+    "app.src.jsx:openModal",
+    "z90-99@xdc-template.html:72"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Key list .ng-set-keys.",
+   "marker": "[data-settings-card] [data-settings-group=\"shortcuts\"]"
+  },
+  {
+   "id": "settings-aimed",
+   "area": "Settings",
+   "name": "Settings opened from an article's hidden-part notice, the aimed row highlighted",
+   "reach": "Turn an article part off (Settings › Rolling or Articles), open an article, press 'Settings' in the notice of the hidden part.",
+   "needs": "A hidden section or part.",
+   "drawnBy": "settings-ui.src.js:renderSettings",
+   "openers": [
+    "app.src.jsx:openSettings",
+    "reader.src.js [data-hidesec-settings]",
+    "app.src.jsx:openModal",
+    "z90-99@xdc-template.html:72"
+   ],
+   "route": "visible",
+   "routeNote": "Lands on Rolling or Reading with _settingsAim.",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-settings-aimed]"
+  },
+  {
+   "id": "badge-guest",
+   "area": "Account and sign-in",
+   "name": "Badge at the drawer foot, guest: 'Guest', today's cards and rolls, Save pill",
+   "reach": "Open the drawer as a guest.",
+   "needs": "Signed out.",
+   "drawnBy": "app.src.jsx:_paintBadge",
+   "openers": [
+    "app.src.jsx:openPane"
+   ],
+   "route": "visible",
+   "routeNote": "[data-badge-save] (Save) is displayed only for a guest; it opens auth-create.",
+   "viewport": "both",
+   "notes": "updateAccountUI writes name/avatar; the line reads 'Today: N of G cards · R rolls'.",
+   "marker": ".ngAcctChip [data-badge-today]"
+  },
+  {
+   "id": "badge-signed-in",
+   "area": "Account and sign-in",
+   "name": "Badge, signed in: the account's name and initial, no Save",
+   "reach": "Sign in, open the drawer.",
+   "needs": "Signed in.",
+   "drawnBy": "app.src.jsx:_paintBadge",
+   "openers": [
+    "app.src.jsx:openPane"
+   ],
+   "route": "visible",
+   "routeNote": "Same element as the guest badge; differs by text and the hidden Save.",
+   "viewport": "both",
+   "notes": "No data-* distinguishes it; name is analytics-masked (NG_NO_CAPTURE).",
+   "marker": ".ngAcctChip [data-badge-today]"
+  },
+  {
+   "id": "badge-offline",
+   "area": "Account and sign-in",
+   "name": "Badge 'Offline' with '!' avatar: an account's progress played unverified",
+   "reach": "Signed-in account whose session cannot be verified at boot.",
+   "needs": "Signed in before, auth service unreachable (_progressLocalOnly).",
+   "drawnBy": "app.src.jsx:_paintBadge",
+   "openers": [
+    "app.src.jsx:openPane"
+   ],
+   "route": "internal-only",
+   "routeNote": "Failure state; pairs with local-only-banner.",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ngAcctChip [data-badge-today]"
+  },
+  {
+   "id": "save-lines",
+   "area": "Account and sign-in",
+   "name": "Guest save line (SAVE1) under the belt row, a list, or the done card",
+   "reach": "Play as a guest; the line appears once a day.",
+   "needs": "Guest; not dismissed this week (✕ hides it for a week).",
+   "drawnBy": "app.src.jsx:_saveLineBuild",
+   "openers": [
+    "app.src.jsx:_renderTrain",
+    "app.src.jsx:renderLists"
+   ],
+   "route": "visible",
+   "routeNote": "Kinds: data-save-line=\"belt\" | \"list\" | \"done\". Its Save [data-save-line-save] opens auth-create.",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ng-saveln[data-save-line]"
+  },
+  {
+   "id": "auth-create",
+   "area": "Account and sign-in",
+   "name": "Sign-in modal, create mode: 'Create your account' (email, password, Continue with Google)",
+   "reach": "Drawer › badge › Create account, or the badge's Save, or a save line's Save.",
+   "needs": "Signed out.",
+   "drawnBy": "app.src.jsx:renderAuth",
+   "openers": [
+    "app.src.jsx:openAuth",
+    "[data-menu-create]",
+    "[data-badge-save] (openSignup)",
+    "[data-save-line-save]",
+    "app.src.jsx:openModal",
+    "z90-99@xdc-template.html:72"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "No data-* on the auth card; the heading text and the .sw mode link tell the modes apart.",
+   "marker": ".ng-modal input[type=\"email\"]"
+  },
+  {
+   "id": "auth-login",
+   "area": "Account and sign-in",
+   "name": "Sign-in modal, log-in mode: 'Welcome back'",
+   "reach": "Drawer › badge › Log in (or the .sw switch link).",
+   "needs": "Signed out.",
+   "drawnBy": "app.src.jsx:renderAuth",
+   "openers": [
+    "app.src.jsx:openAuth",
+    "[data-menu-login]",
+    "app.src.jsx:openModal",
+    "z90-99@xdc-template.html:72"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Same card as auth-create.",
+   "marker": ".ng-modal input[type=\"email\"]"
+  },
+  {
+   "id": "auth-check-inbox",
+   "area": "Account and sign-in",
+   "name": "After create: centre message 'Check your inbox — Confirm your email to finish creating the account'",
+   "reach": "Submit the create form with a new address.",
+   "needs": "Working auth backend.",
+   "drawnBy": "app.src.jsx:showCenter",
+   "openers": [
+    "app.src.jsx:renderAuth"
+   ],
+   "route": "visible",
+   "routeNote": "Needs a real sign-up round trip.",
+   "viewport": "both",
+   "notes": "Drawn on the map's centre box, not in the pane.",
+   "proof": "no unique marker: the map's centre event box (evCenterRef)"
+  },
+  {
+   "id": "lists-empty",
+   "area": "Lists",
+   "name": "Your lists, empty: 'Organize techniques into classes or training lists.'",
+   "reach": "Open the drawer as a player with no lists.",
+   "needs": "No lists.",
+   "drawnBy": "app.src.jsx:renderLists",
+   "openers": [
+    "app.src.jsx:openPane"
+   ],
+   "route": "visible",
+   "routeNote": "With a received class pending it reads 'Save the shared class above to keep it — or tap + to start your own.'",
+   "viewport": "both",
+   "notes": "New list [data-lists-new].",
+   "marker": "[data-lists-empty]"
+  },
+  {
+   "id": "lists-populated",
+   "area": "Lists",
+   "name": "Your lists with list rows (due chip, Practice)",
+   "reach": "Create a list (+), or add a technique with + on a row.",
+   "needs": "One or more lists.",
+   "drawnBy": "app.src.jsx:renderLists",
+   "openers": [
+    "app.src.jsx:openPane"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "[data-list-due], [data-list-practice].",
+   "marker": "[data-list-row]"
+  },
+  {
+   "id": "list-expanded",
+   "area": "Lists",
+   "name": "A list expanded: its items with menu dots and Play",
+   "reach": "Press a list row.",
+   "needs": "A list with items.",
+   "drawnBy": "app.src.jsx:renderLists",
+   "openers": [
+    "list row press"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-list-items]"
+  },
+  {
+   "id": "list-rename",
+   "area": "Lists",
+   "name": "Inline rename field on a list",
+   "reach": "List menu › Rename (or a new list).",
+   "needs": "A list.",
+   "drawnBy": "app.src.jsx:renderLists",
+   "openers": [
+    "[data-list-menu-item] Rename"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-list-rename]"
+  },
+  {
+   "id": "list-undo",
+   "area": "Lists",
+   "name": "Undo row after delete / remove / move / add, or the 'Kept in …' line",
+   "reach": "Delete a list, remove or move an item, or add one.",
+   "needs": "A list action within 90 s.",
+   "drawnBy": "app.src.jsx:_undoRow",
+   "openers": [
+    "app.src.jsx:renderLists"
+   ],
+   "route": "visible",
+   "routeNote": "One slot; newest wins.",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-list-undo], [data-list-undo-remove], [data-list-undo-move], [data-list-undo-add], [data-list-undo-kept]"
+  },
+  {
+   "id": "share-fallback",
+   "area": "Lists",
+   "name": "Share link shown in a field to copy by hand",
+   "reach": "List menu › Share link when the clipboard write is refused.",
+   "needs": "Clipboard denied (no permission / insecure context).",
+   "drawnBy": "app.src.jsx:_showShareFallback",
+   "openers": [
+    "list menu Share link"
+   ],
+   "route": "internal-only",
+   "routeNote": "Only when navigator.clipboard fails; the normal path is a toast.",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-list-url]"
+  },
+  {
+   "id": "shared-stale",
+   "area": "Lists",
+   "name": "Received link is stale: block plus 'Newer link ▸' pill",
+   "reach": "Open a share link whose items changed.",
+   "needs": "A share code with unknown items.",
+   "drawnBy": "app.src.jsx:renderLists",
+   "openers": [
+    "app.src.jsx:_openSharedListFromUrl",
+    "setViewMode@app.src.jsx:13943",
+    "_offerShare",
+    "app.src.jsx:_renderShareCue"
+   ],
+   "route": "url-only",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-shared-stale]"
+  },
+  {
+   "id": "shared-broken",
+   "area": "Lists",
+   "name": "Received link is broken (clipped or unreadable)",
+   "reach": "Open a truncated or corrupted share link.",
+   "needs": "A bad share code.",
+   "drawnBy": "app.src.jsx:renderLists",
+   "openers": [
+    "app.src.jsx:_openSharedListFromUrl",
+    "setViewMode@app.src.jsx:13943",
+    "_offerShare",
+    "app.src.jsx:_renderShareCue"
+   ],
+   "route": "url-only",
+   "routeNote": "Kinds: clipped | unreadable.",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-shared-broken][data-shared-broken-kind]"
+  },
+  {
+   "id": "study-deck-card",
+   "area": "Practice and study",
+   "name": "Full-screen study deck in the pane: a card with Reveal (or multiple choice loading)",
+   "reach": "Drawer › badge › Mastered › a row.",
+   "needs": "A deck with cards.",
+   "drawnBy": "app.src.jsx:renderDrill",
+   "openers": [
+    "app.src.jsx:openStudy",
+    "app.src.jsx:studyFromSession",
+    "drillTechNav"
+   ],
+   "route": "visible",
+   "routeNote": "[data-mc-loading] while the multiple-choice pool warms.",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ng-drill[data-pane-study] [data-reveal]"
+  },
+  {
+   "id": "study-deck-placeholder",
+   "area": "Practice and study",
+   "name": "Study deck placeholder: 'Flashcards for this … are being authored.'",
+   "reach": "Open a deck with no cards.",
+   "needs": "A deck with no authored cards.",
+   "drawnBy": "app.src.jsx:renderDrill",
+   "openers": [
+    "app.src.jsx:openStudy"
+   ],
+   "route": "visible",
+   "routeNote": "Needs an uncarded technique.",
+   "viewport": "both",
+   "notes": "",
+   "proof": "no data-* marker (text only)"
+  },
+  {
+   "id": "study-deck-done",
+   "area": "Practice and study",
+   "name": "Study deck done: 'All N cards reviewed' with Review again / Next technique",
+   "reach": "Answer every card of a study deck.",
+   "needs": "A short deck.",
+   "drawnBy": "app.src.jsx:renderDrill",
+   "openers": [
+    "app.src.jsx:openStudy"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "proof": "no data-* marker (text only)"
+  },
+  {
+   "id": "list-session-cards",
+   "area": "Practice and study",
+   "name": "List practice session in the pane (inline cards)",
+   "reach": "Your lists › a list's Practice (or a received class's Drill these).",
+   "needs": "A list with carded techniques.",
+   "drawnBy": "app.src.jsx:renderSession",
+   "openers": [
+    "app.src.jsx:openListSession",
+    "[data-list-practice]",
+    "list menu Practice this list",
+    "[data-shared-drill] Drill these"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Inline mini decks (_miniDeck).",
+   "marker": ".ng-drill[data-pane-study] [data-session]"
+  },
+  {
+   "id": "list-session-empty",
+   "area": "Practice and study",
+   "name": "List session with nothing to practise ('Loading cards…' / 'None of these techniques has cards to practise yet.')",
+   "reach": "Practise a list of uncarded techniques.",
+   "needs": "A list without cards.",
+   "drawnBy": "app.src.jsx:renderSession",
+   "openers": [
+    "app.src.jsx:openListSession",
+    "[data-list-practice]",
+    "list menu Practice this list",
+    "[data-shared-drill] Drill these"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-session-empty]"
+  },
+  {
+   "id": "list-session-done",
+   "area": "Practice and study",
+   "name": "List session done card, with 'Go through every card'",
+   "reach": "Finish a list session.",
+   "needs": "A finished list.",
+   "drawnBy": "app.src.jsx:_sessionDoneCard",
+   "openers": [
+    "app.src.jsx:renderSession"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-session-complete], [data-list-deck-all]"
+  },
+  {
+   "id": "practice-card-ask",
+   "area": "Practice and study",
+   "name": "Master the game: today's first card open by itself, belt on top, next ask peeking",
+   "reach": "Drawer › Master the game.",
+   "needs": "Cards owed or new cards available.",
+   "drawnBy": "master-list.src.js:ngMasterPaint",
+   "openers": [
+    "app.src.jsx:openPlanSession",
+    "drawer row Master the game",
+    "app.src.jsx:_renderPractice"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "PUX1. Multiple-choice or recall card inside [data-master-ask]; [data-master-peek] shows the next ask.",
+   "marker": ".ng-drill[data-practice-page][data-master-card=\"ask\"]"
+  },
+  {
+   "id": "practice-list",
+   "area": "Practice and study",
+   "name": "Master the game list view (≡): rows by position, Belt lessons button, details",
+   "reach": "Master the game › ≡ in the foot.",
+   "needs": "A plan.",
+   "drawnBy": "master-list.src.js:ngMasterPaint",
+   "openers": [
+    "app.src.jsx:openPlanSession",
+    "drawer row Master the game",
+    "app.src.jsx:_renderPractice",
+    "app.src.jsx:_masterList"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ng-drill[data-practice-page]:not([data-master-card]) [data-master-rows]"
+  },
+  {
+   "id": "practice-cloze",
+   "area": "Practice and study",
+   "name": "Master the game: the moves question (cloze) for a position",
+   "reach": "Master the game with Answer mode asking moves, on a position card.",
+   "needs": "Answer mode not multiple choice (_asksMoves); a position with moves.",
+   "drawnBy": "master-cloze.src.js:ngClozePaint",
+   "openers": [
+    "master-cloze.src.js:ngClozeShow",
+    "master-cloze.src.js:ngClozeBuild"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Hide [data-cz-hide], Done [data-cz-done].",
+   "marker": "[data-master-ask][data-cz] [data-cloze]"
+  },
+  {
+   "id": "practice-card-shelf",
+   "area": "Practice and study",
+   "name": "Master the game: a lesson card opened from Belt lessons, the shelf kept under it",
+   "reach": "Master the game › Belt lessons › a lesson.",
+   "needs": "Curriculum loaded.",
+   "drawnBy": "master-list.src.js:ngMasterPaint",
+   "openers": [
+    "app.src.jsx:openPlanSession",
+    "drawer row Master the game",
+    "app.src.jsx:_renderPractice",
+    "[data-lesson] (_practiceLesson)"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ng-drill[data-practice-page][data-master-card=\"shelf\"]"
+  },
+  {
+   "id": "practice-empty",
+   "area": "Practice and study",
+   "name": "Master the game empty: 'Loading cards…' / 'Nothing to practise here right now.'",
+   "reach": "Open Master the game while decks load, or with nothing owed or new.",
+   "needs": "No cards available.",
+   "drawnBy": "app.src.jsx:_renderPractice",
+   "openers": [
+    "app.src.jsx:openPlanSession",
+    "drawer row Master the game",
+    "app.src.jsx:_renderPractice"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-session-empty]"
+  },
+  {
+   "id": "practice-new-player-note",
+   "area": "Practice and study",
+   "name": "Master the game note for a new player ('Play a roll and every position…')",
+   "reach": "Open Master the game as a fresh guest.",
+   "needs": "No history.",
+   "drawnBy": "app.src.jsx:_renderPractice",
+   "openers": [
+    "app.src.jsx:openPlanSession",
+    "drawer row Master the game",
+    "app.src.jsx:_renderPractice"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-master-note]"
+  },
+  {
+   "id": "practice-done-complete",
+   "area": "Practice and study",
+   "name": "Session complete card ('You reviewed N of M cards today' / 'You've met today's goal.') with Keep practising",
+   "reach": "Answer today's goal in Master the game.",
+   "needs": "Goal reached.",
+   "drawnBy": "app.src.jsx:_sessionDoneCard",
+   "openers": [
+    "app.src.jsx:renderSession",
+    "app.src.jsx:_renderPractice"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-session-complete]"
+  },
+  {
+   "id": "practice-done-incomplete",
+   "area": "Practice and study",
+   "name": "Done card 'Reviews still need attention'",
+   "reach": "End a session that is not complete.",
+   "needs": "Session not complete.",
+   "drawnBy": "app.src.jsx:_sessionDoneCard",
+   "openers": [
+    "app.src.jsx:renderSession"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-session-incomplete]"
+  },
+  {
+   "id": "practice-details",
+   "area": "Practice and study",
+   "name": "'Session details & queue' unfolded: queue, Everything owed, plan explanation, Open study plan",
+   "reach": "Master the game › list › Session details & queue.",
+   "needs": "A session.",
+   "drawnBy": "app.src.jsx:_renderPractice",
+   "openers": [
+    "app.src.jsx:openPlanSession",
+    "drawer row Master the game",
+    "app.src.jsx:_renderPractice"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Holds [data-gameplan-summary] with 'Why these decks?' and [data-gameplan-refresh] / [data-gameplan-load].",
+   "marker": "details[data-practice-details][open]"
+  },
+  {
+   "id": "practice-owed",
+   "area": "Practice and study",
+   "name": "Everything owed, oldest first (an owed session)",
+   "reach": "Session details & queue › Everything owed, oldest first.",
+   "needs": "Cards owed.",
+   "drawnBy": "app.src.jsx:_renderPractice",
+   "openers": [
+    "app.src.jsx:_openOwedPractice",
+    "[data-practice-owed]"
+   ],
+   "route": "visible",
+   "routeNote": "Same page; s.owed marks it, no own DOM marker.",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ng-drill[data-practice-page]"
+  },
+  {
+   "id": "practice-more-new",
+   "area": "Practice and study",
+   "name": "More new cards (pending while priced)",
+   "reach": "Master the game › More new cards.",
+   "needs": "A plan.",
+   "drawnBy": "app.src.jsx:_paintPractice",
+   "openers": [
+    "[data-plan-more]"
+   ],
+   "route": "visible",
+   "routeNote": "aria-busy only while its price is pending.",
+   "viewport": "both",
+   "notes": "_paintPractice also paints counts and buttons across every practice row.",
+   "marker": "[data-plan-more][aria-busy=\"true\"]"
+  },
+  {
+   "id": "practice-master-at",
+   "area": "Practice and study",
+   "name": "Master the game opened at a place (from Last rolls 'Practise here')",
+   "reach": "Last rolls › a position row › Practise here.",
+   "needs": "A roll through a position.",
+   "drawnBy": "master-list.src.js:ngMasterPaint",
+   "openers": [
+    "app.src.jsx:openMasterAt",
+    "[data-hist-go]"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Back returns to the history row (_histBack).",
+   "marker": ".ng-drill[data-practice-page]"
+  },
+  {
+   "id": "system-session",
+   "area": "Practice and study",
+   "name": "System card session ('Review related technique cards')",
+   "reach": "System detail › Review related technique cards.",
+   "needs": "A System with carded techniques.",
+   "drawnBy": "app.src.jsx:renderSession",
+   "openers": [
+    "app.src.jsx:openSession",
+    "[data-system-drill]"
+   ],
+   "route": "visible",
+   "routeNote": "The only route to openSession's non-plan buckets.",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ng-drill[data-pane-study] [data-session]"
+  },
+  {
+   "id": "corridor-belts",
+   "area": "Challenges",
+   "name": "Belt lessons corridor under Master the game: belt sections with curriculum lessons",
+   "reach": "Master the game › list › Belt lessons.",
+   "needs": "curriculum.json loaded.",
+   "drawnBy": "challenge-ui.src.js:renderChallenges",
+   "openers": [
+    "app.src.jsx:openCorridor",
+    "[data-master-belts] (_masterBelts)",
+    "challenge-ui.src.js:openLearningView",
+    "setViewMode@challenge-ui.src.js:250"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Track [data-track]; curriculum [data-track-curriculum]; a [data-lesson] opens practice-card-shelf.",
+   "marker": "[data-master-shelf] .ng-belt-section[data-belt]"
+  },
+  {
+   "id": "corridor-belt-folded",
+   "area": "Challenges",
+   "name": "A belt section folded",
+   "reach": "Press a belt's toggle.",
+   "needs": "None.",
+   "drawnBy": "challenge-ui.src.js:renderChallenges",
+   "openers": [
+    "challenge-ui.src.js:_setBeltSectionOpen",
+    "[data-belt-toggle]"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ng-belt-section[data-collapsed]"
+  },
+  {
+   "id": "corridor-earlier-belts",
+   "area": "Challenges",
+   "name": "'Show earlier belts' expanded",
+   "reach": "Belt lessons › Show earlier belts.",
+   "needs": "A worn belt above white.",
+   "drawnBy": "challenge-ui.src.js:renderChallenges",
+   "openers": [
+    "app.src.jsx:openCorridor",
+    "[data-master-belts] (_masterBelts)",
+    "challenge-ui.src.js:openLearningView",
+    "setViewMode@challenge-ui.src.js:250"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-earlier-belts]"
+  },
+  {
+   "id": "corridor-lesson-inline-deck",
+   "area": "Challenges",
+   "name": "A lesson's inline deck opened inside the corridor",
+   "reach": "Belt lessons › a lesson's deck toggle.",
+   "needs": "A lesson with cards.",
+   "drawnBy": "challenge-ui.src.js:renderChallenges",
+   "openers": [
+    "[data-lesson-deck-toggle]"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-lesson-deck-toggle] + [data-mini-deck]"
+  },
+  {
+   "id": "corridor-principles",
+   "area": "Challenges",
+   "name": "Principles of this level",
+   "reach": "Belt lessons, a belt section.",
+   "needs": "Curriculum with principles.",
+   "drawnBy": "challenge-ui.src.js:renderBeltPrinciples",
+   "openers": [
+    "challenge-ui.src.js:renderChallenges"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-principles]"
+  },
+  {
+   "id": "checkpoint-deck",
+   "area": "Challenges",
+   "name": "Checkpoint deck (full-screen deck headed 'Checkpoint'), result toast 'Checkpoint passed' / 'Not yet — n/m'",
+   "reach": "Belt lessons › a ready checkpoint.",
+   "needs": "The unit's lessons done.",
+   "drawnBy": "app.src.jsx:renderDrill",
+   "openers": [
+    "[data-checkpoint] (startCheckpoint)"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Result is a setEvent toast on the map.",
+   "marker": ".ng-drill[data-pane-study]"
+  },
+  {
+   "id": "capstone-start",
+   "area": "Challenges",
+   "name": "Capstone press: drawer closes, map shows 'CONTENT CAPSTONE'",
+   "reach": "Belt lessons › a belt's capstone.",
+   "needs": "Every unit of the belt complete.",
+   "drawnBy": "app.src.jsx:showCenter",
+   "openers": [
+    "[data-capstone] (startBeltTest)"
+   ],
+   "route": "visible",
+   "routeNote": "Leaves the pane for the map.",
+   "viewport": "both",
+   "notes": "",
+   "proof": "no pane marker: the map's centre box"
+  },
+  {
+   "id": "rewards-shelf",
+   "area": "Challenges",
+   "name": "Rewards shelf (patches and mat coins) at the corridor's foot",
+   "reach": "Belt lessons, scroll to the foot.",
+   "needs": "At least one reward earned.",
+   "drawnBy": "challenge-ui.src.js:renderRewardsShelf",
+   "openers": [
+    "challenge-ui.src.js:renderChallenges",
+    "[data-reward-collection]"
+   ],
+   "route": "visible",
+   "routeNote": "Absent until something is earned.",
+   "viewport": "both",
+   "notes": "",
+   "marker": "details[data-rewards-shelf]"
+  },
+  {
+   "id": "lesson-study-unit-session",
+   "area": "Challenges",
+   "name": "openLessonStudy's unit-session branch (study a lesson outside Practice)",
+   "reach": "None.",
+   "needs": "-",
+   "drawnBy": "app.src.jsx:openLessonStudy",
+   "openers": [
+    "challenge-ui.src.js:challengeAction (_challengeActionTarget)"
+   ],
+   "route": "none",
+   "routeNote": "Its only caller is in the corridor, which renders only inside a practice session, so it always takes the _practiceLesson branch.",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ng-drill[data-pane-study]"
+  },
+  {
+   "id": "drawer-practice-row",
+   "area": "Progress",
+   "name": "Master the game row with today's done/goal tail",
+   "reach": "Open the drawer; the row sits under Explore.",
+   "needs": "None (tail reads 0/goal for a new player).",
+   "drawnBy": "app.src.jsx:_renderTrain",
+   "openers": [
+    "app.src.jsx:openPane"
+   ],
+   "route": "visible",
+   "routeNote": "Press opens Master the game (openPlanSession('due')).",
+   "viewport": "both",
+   "notes": "_paintTrain repaints its numbers. NG_PRACTICE_NAME = 'Master the game'.",
+   "marker": "[data-explore-stats] [data-b=\"due\"]"
+  },
+  {
+   "id": "belt-row-wait",
+   "area": "Progress",
+   "name": "Belt row while the rating is being computed",
+   "reach": "Open the drawer right after load.",
+   "needs": "Rating not computed yet.",
+   "drawnBy": "app.src.jsx:_paintBeltRow",
+   "openers": [
+    "app.src.jsx:_renderTrain"
+   ],
+   "route": "visible",
+   "routeNote": "Transient.",
+   "viewport": "both",
+   "notes": "Also painted at the top of Master the game ([data-master-top] .ng-dr-rank).",
+   "marker": ".ng-dr-rank[data-belt-row][data-belt-state=\"wait\"]"
+  },
+  {
+   "id": "belt-row-none",
+   "area": "Progress",
+   "name": "Belt row for a new player: 'Answer a few cards to get your number'",
+   "reach": "Open the drawer as a fresh guest.",
+   "needs": "No answered cards.",
+   "drawnBy": "app.src.jsx:_paintBeltRow",
+   "openers": [
+    "app.src.jsx:_renderTrain"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ng-dr-rank[data-belt-row][data-belt-state=\"none\"]"
+  },
+  {
+   "id": "belt-row-ok",
+   "area": "Progress",
+   "name": "Belt row with the player's belt and number",
+   "reach": "Open the drawer after answering some cards.",
+   "needs": "Some answered cards.",
+   "drawnBy": "app.src.jsx:_paintBeltRow",
+   "openers": [
+    "app.src.jsx:_renderTrain"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ng-dr-rank[data-belt-row][data-belt-state=\"ok\"]"
+  },
+  {
+   "id": "belt-row-dip",
+   "area": "Progress",
+   "name": "Belt row with a dip line (the number fell)",
+   "reach": "Open the drawer after the rating dropped.",
+   "needs": "A recent fall in the rating.",
+   "drawnBy": "app.src.jsx:_paintBeltRow",
+   "openers": [
+    "app.src.jsx:_renderTrain"
+   ],
+   "route": "visible",
+   "routeNote": "Needs history in which the number went down.",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-belt-dip]"
+  },
+  {
+   "id": "flash-browser-mastered",
+   "area": "Progress",
+   "name": "Flash browser 'Mastered' list (modal) with rows that open a deck",
+   "reach": "Drawer › badge › Mastered N · P%.",
+   "needs": "Mastered decks for a populated list; empty text 'Nothing here yet — drill some cards to fill this list.'",
+   "drawnBy": "app.src.jsx:renderFlashBrowser",
+   "openers": [
+    "app.src.jsx:openFlashBrowser",
+    "[data-menu-mastered]",
+    "app.src.jsx:openModal",
+    "z90-99@xdc-template.html:72"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "A row closes the modal and calls openStudy (study-deck).",
+   "proof": "no data-* marker: .ng-modal card with the list"
+  },
+  {
+   "id": "flash-browser-due",
+   "area": "Progress",
+   "name": "Flash browser 'Due Today' (and its empty text)",
+   "reach": "None.",
+   "needs": "-",
+   "drawnBy": "app.src.jsx:renderFlashBrowser",
+   "openers": [
+    "app.src.jsx:openDueSession"
+   ],
+   "route": "none",
+   "routeNote": "openDueSession has zero callers; its 'due' bucket is the only door to this bucket.",
+   "viewport": "both",
+   "notes": "Dead.",
+   "proof": "no data-* marker"
+  },
+  {
+   "id": "flash-browser-explored",
+   "area": "Progress",
+   "name": "Flash browser 'explored' bucket: 'States you land in during a roll show up here…'",
+   "reach": "None.",
+   "needs": "-",
+   "drawnBy": "app.src.jsx:renderFlashBrowser",
+   "openers": [
+    "app.src.jsx:openFlashBrowser"
+   ],
+   "route": "none",
+   "routeNote": "No caller passes the 'explored' bucket.",
+   "viewport": "both",
+   "notes": "Dead copy.",
+   "proof": "no data-* marker"
+  },
+  {
+   "id": "gameplan-loading",
+   "area": "Game plan",
+   "name": "Plan explanation while the plan loads",
+   "reach": "Session details & queue before the plan lands.",
+   "needs": "Plan not built yet.",
+   "drawnBy": "app.src.jsx:_gameplanIntro",
+   "openers": [
+    "app.src.jsx:_renderPractice"
+   ],
+   "route": "visible",
+   "routeNote": "Transient.",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-gameplan-loading]"
+  },
+  {
+   "id": "gameplan-summary",
+   "area": "Game plan",
+   "name": "Plan explanation with 'Why these decks?' and Refresh plan",
+   "reach": "Session details & queue once the plan is in.",
+   "needs": "A plan.",
+   "drawnBy": "app.src.jsx:_gameplanIntro",
+   "openers": [
+    "app.src.jsx:_renderPractice",
+    "app.src.jsx:openPlanSession"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-gameplan-summary]"
+  },
+  {
+   "id": "gameplan-study-panel",
+   "area": "Game plan",
+   "name": "Study comparison panel (status by phase, groups, Retry comparison)",
+   "reach": "Session details & queue › Open study plan / Refresh plan.",
+   "needs": "Browser study admitted (visible page, worker free).",
+   "drawnBy": "app.src.jsx:_paintGameStudyPanel",
+   "openers": [
+    "app.src.jsx:openPlanSession",
+    "[data-gameplan-refresh]",
+    "[data-gameplan-load]"
+   ],
+   "route": "visible",
+   "routeNote": "Study runs only on deliberate plan intent, never on the drawer row's press.",
+   "viewport": "both",
+   "notes": "Retry [data-gameplan-study-retry] shows only in phase error|unavailable; groups [data-study-group].",
+   "marker": "[data-gameplan-study] [data-gameplan-study-state][data-phase]"
+  },
+  {
+   "id": "gameplan-compare-controls",
+   "area": "Game plan",
+   "name": "'Compare practice choices' controls (scope, count, search, Compare selected)",
+   "reach": "Session details & queue › Open study plan (controls install on that intent).",
+   "needs": "ngGameplanStudyInstallBrowser has run.",
+   "drawnBy": "game-study-controls.src.js:ngGameplanStudyControls",
+   "openers": [
+    "app.src.jsx:_paintGameStudyPanel"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "[data-study-control=\"scope|count|results|selected|message\"]; button 'Compare selected' / 'Requesting comparison…'. Not described in docs/Neural.md.",
+   "marker": "section[data-game-study-controls]"
+  },
+  {
+   "id": "account-menu-guest",
+   "area": "Menus and dialogs",
+   "name": "Account menu, guest: Create account, Log in, Mastered N · P%, Moves known, Settings, Feedback, Terms/Privacy/GitHub",
+   "reach": "Open the drawer, press the badge.",
+   "needs": "Signed out.",
+   "drawnBy": "app.src.jsx:renderAccountMenu",
+   "openers": [
+    "app.src.jsx:openAccountMenu",
+    "toggleAccountMenu (.ngAcctChip)",
+    "z90-99@app.src.jsx:9608",
+    "role=menu@xdc-template.html:160"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Outside tap (capture-phase) and Esc close it; never touches the pause latch.",
+   "marker": ".ng-account-menu[data-open] [data-menu-create]"
+  },
+  {
+   "id": "account-menu-signed-in",
+   "area": "Menus and dialogs",
+   "name": "Account menu, signed in: address and Sign out, plus the common rows",
+   "reach": "Sign in, open the drawer, press the badge.",
+   "needs": "Signed in.",
+   "drawnBy": "app.src.jsx:renderAccountMenu",
+   "openers": [
+    "app.src.jsx:openAccountMenu",
+    "toggleAccountMenu (.ngAcctChip)",
+    "z90-99@app.src.jsx:9608",
+    "role=menu@xdc-template.html:160"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "[data-menu-logout].",
+   "marker": ".ng-account-menu[data-open] [data-menu-email]"
+  },
+  {
+   "id": "account-menu-storage-error",
+   "area": "Menus and dialogs",
+   "name": "Account menu with 'Progress could not be saved on this device…' status",
+   "reach": "Open the account menu after a progress write failed.",
+   "needs": "_progressStorageError (storage full or blocked).",
+   "drawnBy": "app.src.jsx:renderAccountMenu",
+   "openers": [
+    "app.src.jsx:openAccountMenu",
+    "toggleAccountMenu (.ngAcctChip)",
+    "z90-99@app.src.jsx:9608",
+    "role=menu@xdc-template.html:160"
+   ],
+   "route": "internal-only",
+   "routeNote": "Failure state (fill or block localStorage).",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ng-account-menu[data-open] p[role=\"status\"]"
+  },
+  {
+   "id": "feedback-modal",
+   "area": "Menus and dialogs",
+   "name": "Feedback modal (text box, Send)",
+   "reach": "Drawer › badge › Feedback.",
+   "needs": "None.",
+   "drawnBy": "app.src.jsx:openFeedback",
+   "openers": [
+    "[data-menu-feedback]",
+    "app.src.jsx:openModal",
+    "z90-99@xdc-template.html:72"
+   ],
+   "route": "visible",
+   "routeNote": "After Send: toast 'Sent — thank you'.",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-feedback-title]"
+  },
+  {
+   "id": "feedback-video",
+   "area": "Menus and dialogs",
+   "name": "Feedback modal, video variant (suggest a better video)",
+   "reach": "Open a film on the map, press its suggest control.",
+   "needs": "A film card on screen.",
+   "drawnBy": "app.src.jsx:openFeedback",
+   "openers": [
+    "[data-film-suggest]",
+    "app.src.jsx:openModal",
+    "z90-99@xdc-template.html:72"
+   ],
+   "route": "visible",
+   "routeNote": "Launched from the map's film, not the pane.",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-feedback-title]"
+  },
+  {
+   "id": "legal-extended",
+   "area": "Menus and dialogs",
+   "name": "Legal modal with the extended version unfolded",
+   "reach": "In a legal modal, open 'Extended version'.",
+   "needs": "None.",
+   "drawnBy": "app.src.jsx:openLegal",
+   "openers": [
+    "app.src.jsx:openLegal",
+    "[data-menu-terms]",
+    "[data-menu-privacy]",
+    "[data-settings-legal] [data-legal]",
+    "role=dialog@app.src.jsx:6737",
+    "app.src.jsx:openModal",
+    "z90-99@xdc-template.html:72"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-legal-ext][data-open]"
+  },
+  {
+   "id": "legal-loading-error",
+   "area": "Menus and dialogs",
+   "name": "Legal modal 'Loading…' / 'This page could not be loaded.'",
+   "reach": "Open Terms or Privacy on a slow or failing network.",
+   "needs": "Page fetch in flight or failed.",
+   "drawnBy": "app.src.jsx:openLegal",
+   "openers": [
+    "app.src.jsx:openLegal",
+    "[data-menu-terms]",
+    "[data-menu-privacy]",
+    "[data-settings-legal] [data-legal]",
+    "role=dialog@app.src.jsx:6737",
+    "app.src.jsx:openModal",
+    "z90-99@xdc-template.html:72"
+   ],
+   "route": "visible",
+   "routeNote": "Error half is failure-only.",
+   "viewport": "both",
+   "notes": "No distinct marker for the two states; text only.",
+   "marker": ".ng-legal[data-legal]"
+  },
+  {
+   "id": "play-confirm-set-board",
+   "area": "Menus and dialogs",
+   "name": "Confirm 'Set the board here' (staged start from a past roll)",
+   "reach": "Last rolls › a previous roll's ▶ (Roll from).",
+   "needs": "A past roll in this tab.",
+   "drawnBy": "app.src.jsx:confirmPlayFrom",
+   "openers": [
+    "app.src.jsx:confirmPlayFrom",
+    "role=dialog@app.src.jsx:15676",
+    "z90-99@app.src.jsx:15655",
+    "[data-roll-from] (_pastRollRow)"
+   ],
+   "route": "visible",
+   "routeNote": "staged: true only from the past-roll Roll from.",
+   "viewport": "both",
+   "notes": "",
+   "marker": "[data-play-confirm]"
+  },
+  {
+   "id": "list-menu",
+   "area": "Menus and dialogs",
+   "name": "List actions menu: Practice this list, Rename, Duplicate, Share link, Delete",
+   "reach": "Press a list row's dots.",
+   "needs": "A list.",
+   "drawnBy": "app.src.jsx:_openAnchoredMenu",
+   "openers": [
+    "app.src.jsx:openListMenu",
+    "[data-list-menu]",
+    "z90-99@app.src.jsx:12454",
+    "role=menu@app.src.jsx:12452"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Items [data-list-menu-item].",
+   "marker": ".ng-listpicker[data-list-menu-open]"
+  },
+  {
+   "id": "item-menu",
+   "area": "Menus and dialogs",
+   "name": "List item menu: Share, Move up, Move down, Add to…, Move to…, Remove",
+   "reach": "Expand a list, press an item's dots.",
+   "needs": "A list with items.",
+   "drawnBy": "app.src.jsx:_openAnchoredMenu",
+   "openers": [
+    "app.src.jsx:openItemMenu",
+    "z90-99@app.src.jsx:12454",
+    "role=menu@app.src.jsx:12452"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ng-listpicker[data-list-item-menu-open]"
+  },
+  {
+   "id": "list-picker-add",
+   "area": "Menus and dialogs",
+   "name": "Add to list picker (with inline new-list name)",
+   "reach": "Press + on an Explore, search or received row, or the seat star.",
+   "needs": "None.",
+   "drawnBy": "app.src.jsx:renderListPicker",
+   "openers": [
+    "app.src.jsx:openListPicker",
+    "_listAddButton +",
+    "z90-99@app.src.jsx:12726",
+    "role=menu@app.src.jsx:12719"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "[data-list-pick-newname]; data-list-surface names the door.",
+   "marker": ".ng-listpicker[data-list-picker]"
+  },
+  {
+   "id": "list-picker-move",
+   "area": "Menus and dialogs",
+   "name": "Move to / Add to picker from an item menu",
+   "reach": "Item menu › Move to… or Add to….",
+   "needs": "Two or more lists.",
+   "drawnBy": "app.src.jsx:renderListPicker",
+   "openers": [
+    "app.src.jsx:openListPicker",
+    "z90-99@app.src.jsx:12726",
+    "role=menu@app.src.jsx:12719"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "marker": ".ng-listpicker[data-list-picker-move], .ng-listpicker[data-list-picker-add]"
+  },
+  {
+   "id": "home-static",
+   "area": "The site without JavaScript",
+   "name": "Home page, static (no-JS) view",
+   "reach": "Open bjjgraph.org/ with JavaScript off; crawlers and a failed bundle see the same",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "content/index.md (authored) via source/quartz/components/ArticleTitle.tsx (homepage-title) + Content.tsx",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Tagline 'BJJ game, mapped.' + intro article + BETA footer. CategoryNav is .desktop-only, so a no-JS phone has no nav; the Search button shows but does nothing without JS.",
+   "proof": "body[data-slug=\"index\"] h1.homepage-title, with no title[data-share-title]",
+   "url": "/"
+  },
+  {
+   "id": "cat-positions-flat",
+   "area": "The site without JavaScript",
+   "name": "Positions category index (flat page)",
+   "reach": "bjjgraph.org/Positions (bare URL; sitemap-listed). The CategoryNav link goes to the folder copy /Positions/ instead",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "scripts/regenerate_category_hub_pages.py -> content/Positions.md; Quartz ContentPage emitter (source/quartz/plugins/emitters/contentPage.tsx)",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "h2 per position family (Ashi Garami ... Other Techniques). With JS the app seeds this category's page from the URL (app.src.jsx _seedPageFromUrl).",
+   "proof": "body[data-slug=\"Positions\"]",
+   "url": "/Positions"
+  },
+  {
+   "id": "cat-transitions-flat",
+   "area": "The site without JavaScript",
+   "name": "Transitions category index (flat page)",
+   "reach": "bjjgraph.org/Transitions (bare URL; sitemap-listed). The CategoryNav link goes to the folder copy /Transitions/ instead",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "scripts/regenerate_category_hub_pages.py -> content/Transitions.md; Quartz ContentPage emitter (source/quartz/plugins/emitters/contentPage.tsx)",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "one h3 link per transition (~1,011); the largest page, ~1.08 MB. With JS the app seeds this category's page from the URL (app.src.jsx _seedPageFromUrl).",
+   "proof": "body[data-slug=\"Transitions\"]",
+   "url": "/Transitions"
+  },
+  {
+   "id": "cat-submissions-flat",
+   "area": "The site without JavaScript",
+   "name": "Submissions category index (flat page)",
+   "reach": "bjjgraph.org/Submissions (bare URL; sitemap-listed). The CategoryNav link goes to the folder copy /Submissions/ instead",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "scripts/regenerate_category_hub_pages.py -> content/Submissions.md; Quartz ContentPage emitter (source/quartz/plugins/emitters/contentPage.tsx)",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "one h3 link per submission. With JS the app seeds this category's page from the URL (app.src.jsx _seedPageFromUrl).",
+   "proof": "body[data-slug=\"Submissions\"]",
+   "url": "/Submissions"
+  },
+  {
+   "id": "cat-systems-flat",
+   "area": "The site without JavaScript",
+   "name": "Systems category index (flat page)",
+   "reach": "bjjgraph.org/Systems (bare URL; sitemap-listed). The CategoryNav link goes to the folder copy /Systems/ instead",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "scripts/regenerate_category_hub_pages.py -> content/Systems.md; Quartz ContentPage emitter (source/quartz/plugins/emitters/contentPage.tsx)",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "h2 groups: Attack System ... Training Methodology. With JS the app seeds this category's page from the URL (app.src.jsx _seedPageFromUrl).",
+   "proof": "body[data-slug=\"Systems\"]",
+   "url": "/Systems"
+  },
+  {
+   "id": "cat-learning-flat",
+   "area": "The site without JavaScript",
+   "name": "Learning category index (flat page)",
+   "reach": "bjjgraph.org/Learning (bare URL; sitemap-listed). The CategoryNav link goes to the folder copy /Learning/ instead",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "content/Learning.md (category hub); Quartz ContentPage emitter (source/quartz/plugins/emitters/contentPage.tsx)",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "h3 link per Learning article. With JS the app seeds this category's page from the URL (app.src.jsx _seedPageFromUrl).",
+   "proof": "body[data-slug=\"Learning\"]",
+   "url": "/Learning"
+  },
+  {
+   "id": "cat-principles-flat",
+   "area": "The site without JavaScript",
+   "name": "Principles category index (flat page)",
+   "reach": "bjjgraph.org/Principles (bare URL; sitemap-listed). The CategoryNav link goes to the folder copy /Principles/ instead",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "content/Principles.md (category hub); Quartz ContentPage emitter (source/quartz/plugins/emitters/contentPage.tsx)",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "h3 link per principle. With JS the app seeds this category's page from the URL (app.src.jsx _seedPageFromUrl).",
+   "proof": "body[data-slug=\"Principles\"]",
+   "url": "/Principles"
+  },
+  {
+   "id": "cat-folder-copy",
+   "area": "The site without JavaScript",
+   "name": "Category index, folder copy (X/index.html)",
+   "reach": "Press a category in the desktop left nav (CategoryNav links to 'Positions/' etc. with a trailing slash) or type /Positions/",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root; desktop width (CategoryNav is desktop-only)",
+   "drawnBy": "source/quartz/plugins/emitters/folderPage.tsx + components/pages/FolderContent.tsx (page listing commented out)",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Six copies (Positions, Transitions, Submissions, Systems, Learning, Principles). Same article as the flat page, but a different document: no popover-hint class on <article>, slug .../index, canonical points to the flat URL. Production serves bare /X flat and /X/ folder (both 200).",
+   "proof": "body[data-slug=\"Positions/index\"]",
+   "url": "/Positions/"
+  },
+  {
+   "id": "position-hub",
+   "area": "The site without JavaScript",
+   "name": "Position hub page (both sides)",
+   "reach": "Category index link, an in-article link, search result, sitemap",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "templates/Positions/TEMPLATE-DUAL.md.jinja2 via scripts/regenerate_md_from_json.py",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "82 top-level hubs. aside.entity-relations ('Also known as') when the position has aliases. Sections: Film Study, Key Principles, Top vs Bottom, Related Positions.",
+   "proof": "body[data-slug=\"Positions/Mount\"] section#top-summary + section#bottom-summary",
+   "url": "/Positions/Mount"
+  },
+  {
+   "id": "position-variation",
+   "area": "The site without JavaScript",
+   "name": "Nested position (variation) hub",
+   "reach": "Link from its parent hub's Related Positions or a technique page",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "templates/Positions/TEMPLATE-DUAL.md.jinja2 (same as hub, nested folder)",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "51 nested positions, each with its own Top/Bottom pages one level deeper (e.g. /Positions/X-Guard/Reverse-X-Guard/Top).",
+   "proof": "body[data-slug=\"Positions/Mount/High-Mount\"] section#top-summary",
+   "url": "/Positions/Mount/High-Mount"
+  },
+  {
+   "id": "position-role-top",
+   "area": "The site without JavaScript",
+   "name": "Position role page: Top",
+   "reach": "'Playing as Top' link from the hub, technique outcomes, llms.txt",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "templates/Positions/TEMPLATE-TOP.md.jinja2; title role span from components/ArticleTitle.tsx",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "133 Top pages (82 + 51 nested). Sections: Position Definition, Prerequisites, Decision Making, Success Rates and Statistics.",
+   "proof": "h1.article-title span.title-role (\" Top\") + h2#key-offensive-principles",
+   "url": "/Positions/Mount/Top"
+  },
+  {
+   "id": "position-role-bottom",
+   "area": "The site without JavaScript",
+   "name": "Position role page: Bottom",
+   "reach": "'Playing as Bottom' link from the hub; llms.txt 'Mount escapes' points here",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "templates/Positions/TEMPLATE-BOTTOM.md.jinja2",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "133 Bottom pages.",
+   "proof": "h1.article-title span.title-role (\" Bottom\") + h2#key-defensive-principles",
+   "url": "/Positions/Mount/Bottom"
+  },
+  {
+   "id": "position-role-legacy-lowercase",
+   "area": "The site without JavaScript",
+   "name": "Legacy lowercase role page (top.md / bottom.md)",
+   "reach": "Sitemap only (e.g. https://bjjgraph.org/Positions/X-Guard/bottom); no built page links to them",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "content/Positions/{North-South,X-Guard,K-Guard,Z-Guard}/{top,bottom}.md (tracked, last touched v1.288.0, no JSON source)",
+   "openers": [],
+   "route": "url-only",
+   "routeNote": "Listed in sitemap.xml but nothing on the site links to them",
+   "viewport": "both",
+   "notes": "8 pages that duplicate the canonical Top/Bottom pages under lowercase names; an older role layout ('X-Guard Bottom' as one h1). Each would collide with its capitalised twin on a case-insensitive disk.",
+   "proof": "body[data-slug=\"Positions/X-Guard/bottom\"] (h1 has NO span.title-role)",
+   "url": "/Positions/X-Guard/bottom"
+  },
+  {
+   "id": "node-folder-copy",
+   "area": "The site without JavaScript",
+   "name": "Per-node folder copy (X/index.html)",
+   "reach": "Only by typing the URL with a trailing slash, e.g. /Positions/Mount/",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "source/quartz/plugins/emitters/folderPage.tsx",
+   "openers": [],
+   "route": "url-only",
+   "routeNote": "No page links any node URL with a trailing slash and the sitemap lists none",
+   "viewport": "both",
+   "notes": "1,494 copies (Positions 133, Transitions 1,011, Submissions 350) of the node's hub article; canonical points to the bare URL. The 7 hubless submission folders and the 6 category copies are their own rows.",
+   "proof": "body[data-slug=\"Positions/Mount/index\"]",
+   "url": "/Positions/Mount/"
+  },
+  {
+   "id": "transition-hub",
+   "area": "The site without JavaScript",
+   "name": "Technique (transition) hub page",
+   "reach": "Category index, a position's decision tree, outcome links, sitemap",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "templates/Transitions/TEMPLATE-DUAL.md.jinja2",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "1,011 pages. Sections: Possible Outcomes, Attacker vs Defender, Variations, Position Integration, Related Techniques.",
+   "proof": "body[data-slug^=\"Transitions/\"] div.role-links (\"Play as Attacker\")",
+   "url": "/Transitions/Switch-to-Triangle"
+  },
+  {
+   "id": "transition-attacker",
+   "area": "The site without JavaScript",
+   "name": "Technique page: Attacker",
+   "reach": "'Play as Attacker' link on the hub",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "templates/Transitions/TEMPLATE-ATTACKER.md.jinja2",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "1,011 pages; title suffix 'BJJ Technique Guide'.",
+   "proof": "body[data-current-role=\"attacker\"][data-slug^=\"Transitions/\"] h2#execution-steps",
+   "url": "/Transitions/Switch-to-Triangle/Attacker"
+  },
+  {
+   "id": "transition-defender",
+   "area": "The site without JavaScript",
+   "name": "Technique page: Defender",
+   "reach": "'Play as Defender' link on the hub",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "templates/Transitions/TEMPLATE-DEFENDER.md.jinja2",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "1,011 pages; title suffix 'BJJ Defense Guide'.",
+   "proof": "body[data-current-role=\"defender\"][data-slug^=\"Transitions/\"] section#recognition-cues",
+   "url": "/Transitions/Switch-to-Triangle/Defender"
+  },
+  {
+   "id": "submission-family-hub",
+   "area": "The site without JavaScript",
+   "name": "Submission family hub",
+   "reach": "Submissions index, a variant page's Related links",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "templates/Submissions/TEMPLATE-FAMILY.md.jinja2",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Title suffix 'BJJ Submission Family'; ends with section#safety-considerations headed 'Injury risks'.",
+   "proof": "h2#what-positions-can-you-finish-from",
+   "url": "/Submissions/Armbar"
+  },
+  {
+   "id": "submission-variant",
+   "area": "The site without JavaScript",
+   "name": "Submission variant page (from a position)",
+   "reach": "Family hub's 'What positions can you finish from?', a position's attack list",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "templates/Submissions/TEMPLATE-DUAL.md.jinja2",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "283 variants; the 5 standalone submissions (/Submissions/Buggy-Choke, Carni-Shoulder-Lock, Choke-from-Crucifix, Invisible-Collar-Choke, Wrist-Lock) use this same template one level up.",
+   "proof": "section#from-positions + h2#injury-risks + div.role-links",
+   "url": "/Submissions/Armbar/from-Mount"
+  },
+  {
+   "id": "submission-attacker",
+   "area": "The site without JavaScript",
+   "name": "Submission page: Attacker",
+   "reach": "'Play as Attacker' on the variant page",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "templates/Submissions/TEMPLATE-ATTACKER.md.jinja2",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "288 pages; title suffix 'BJJ Submission Guide'.",
+   "proof": "body[data-current-role=\"attacker\"][data-slug^=\"Submissions/\"] h2#execution-steps",
+   "url": "/Submissions/Armbar/from-Mount/Attacker"
+  },
+  {
+   "id": "submission-defender",
+   "area": "The site without JavaScript",
+   "name": "Submission page: Defender",
+   "reach": "'Play as Defender' on the variant page",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "templates/Submissions/TEMPLATE-DEFENDER.md.jinja2",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "288 pages; title suffix 'BJJ Defense Guide'.",
+   "proof": "h2#how-to-recognize-this-submission",
+   "url": "/Submissions/Armbar/from-Mount/Defender"
+  },
+  {
+   "id": "submission-hubless-folder",
+   "area": "The site without JavaScript",
+   "name": "Empty 'Folder:' page for a submission family with no hub",
+   "reach": "Only by URL: /Submissions/Ankle-Lock (308 -> /Submissions/Ankle-Lock/)",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "source/quartz/plugins/emitters/folderPage.tsx default title (no content file at that slug)",
+   "openers": [],
+   "route": "none",
+   "routeNote": "0 inbound links and not in the sitemap",
+   "viewport": "both",
+   "notes": "7 such pages (Ankle-Lock, Chin-Strap-Guillotine, Flying-Armbar, Gift-Wrap-Armbar, Neck-Crank, Suloev-Stretch, Von-Flue-Choke): a raw 'Folder: Submissions/X' title over an empty article.",
+   "proof": "h1.article-title \"Folder: Submissions/Ankle-Lock\"",
+   "url": "/Submissions/Ankle-Lock/"
+  },
+  {
+   "id": "system-guide-course",
+   "area": "The site without JavaScript",
+   "name": "Systems guide with a course (product) block and official preview",
+   "reach": "Systems index, related cards, sitemap",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "templates/Systems.md.jinja2 + scripts/apply_affiliate_ref.py (adds /static/system-guide.css and system-guide-media.js)",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "68 guides carry a course block, 67 an official preview. 'Back to Systems' link, Is this for you?, Coverage and limits, Sources.",
+   "proof": "main[data-system-guide] section#unlock-this-system[data-course-placement=\"top\"] + [data-system-preview]",
+   "url": "/Systems/Danaher-Armbar-System"
+  },
+  {
+   "id": "system-guide-plain",
+   "area": "The site without JavaScript",
+   "name": "Systems guide without a product",
+   "reach": "Systems index, related cards",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "templates/Systems.md.jinja2",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "15 guides (strategy/framework pages).",
+   "proof": "main[data-system-guide] without [data-course-placement]",
+   "url": "/Systems/Competition-Strategy"
+  },
+  {
+   "id": "system-guide-preview-player",
+   "area": "The site without JavaScript",
+   "name": "Systems guide: official preview player mounted (static fallback)",
+   "reach": "A Systems guide when JS runs but the app bundle fails (or is absent)",
+   "needs": "JS on, /static/neural/app/neural.js unavailable (e2e routes it to 404)",
+   "drawnBy": "/static/system-guide-media.js + /static/system-preview.js (neural/src/system-preview.src.js)",
+   "openers": [],
+   "route": "url-only",
+   "routeNote": "Only appears when the app is missing; with the app working the app mounts the same preview itself (app.src.jsx imports /static/system-preview.js)",
+   "viewport": "both",
+   "notes": "Pinned by e2e/journeys/system-static-preview.spec.ts and system-static-rhythm.spec.ts.",
+   "proof": "[data-system-preview] iframe (Bunny player)",
+   "url": "/Systems/Danaher-Leg-Lock-System"
+  },
+  {
+   "id": "learning-page",
+   "area": "The site without JavaScript",
+   "name": "Learning article",
+   "reach": "Learning index, llms.txt 'Position before submission', related reading",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "templates/Learning.md.jinja2",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "26 pages. Native <details> disclosures work without JS (e2e/journeys/learning-static.spec.ts).",
+   "proof": "article .learning-reader[data-content-type=\"learning\"]",
+   "url": "/Learning/Funneling"
+  },
+  {
+   "id": "principle-page",
+   "area": "The site without JavaScript",
+   "name": "Principle article",
+   "reach": "Principles index, links from technique pages",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "templates/Principles.md.jinja2",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "63 pages.",
+   "proof": "article .principle-meta (meta-chip row)",
+   "url": "/Principles/Wedges"
+  },
+  {
+   "id": "game-over-static",
+   "area": "The site without JavaScript",
+   "name": "Game Over page, static view",
+   "reach": "Any submission's success outcome link ([[game-over]], 946 pages) -> /game-over alias -> /Game-Over",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "content/Game Over.md (frontmatter only: cssclasses hide-content, noindex)",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "No-JS: only the title, an empty article, nav and footer. With JS the app owns the screen (game over is dynamic). noindex, not in the sitemap.",
+   "proof": "body[data-slug=\"Game-Over\"] h1.article-title \"Game Over\"",
+   "url": "/Game-Over"
+  },
+  {
+   "id": "tree-page",
+   "area": "The site without JavaScript",
+   "name": "Tree Explorer page (dead)",
+   "reach": "None: _redirects sends /Tree to / (301)",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "content/Tree.md (frontmatter only, hide-content, noindex)",
+   "openers": [],
+   "route": "none",
+   "routeNote": "Still emitted, but /Tree 301s to / and only Tree.html itself links to it",
+   "viewport": "both",
+   "notes": "A leftover mount point; the article is empty.",
+   "proof": "body[data-slug=\"Tree\"] h1 \"Tree Explorer\"",
+   "url": "/Tree.html"
+  },
+  {
+   "id": "tags-index",
+   "area": "The site without JavaScript",
+   "name": "Tag index",
+   "reach": "Only by URL /tags/",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "source/quartz/plugins/emitters/tagPage.tsx + components/pages/TagContent.tsx",
+   "openers": [],
+   "route": "url-only",
+   "routeNote": "Only tag pages link to it; not in the sitemap",
+   "viewport": "both",
+   "notes": "Lists 72 tags (all from the 26 Learning articles' frontmatter), each a.tag-link with its page list.",
+   "proof": "body[data-slug=\"tags/index\"] h1 \"Tag Index\"",
+   "url": "/tags/"
+  },
+  {
+   "id": "tag-page",
+   "area": "The site without JavaScript",
+   "name": "Single tag page",
+   "reach": "Only from the tag index or another tag page",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "source/quartz/plugins/emitters/tagPage.tsx + components/pages/TagContent.tsx",
+   "openers": [],
+   "route": "url-only",
+   "routeNote": "72 pages, linked only from each other; not in the sitemap",
+   "viewport": "both",
+   "notes": "",
+   "proof": "h1.article-title \"Tag: guard\" + div.page-listing",
+   "url": "/tags/guard"
+  },
+  {
+   "id": "not-found-static",
+   "area": "The site without JavaScript",
+   "name": "404 Page Not Found, static view",
+   "reach": "Any missing URL (Cloudflare serves 404.html)",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "source/quartz/plugins/emitters/404.tsx + components/pages/404.tsx",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "No-JS: 'This page does not exist yet.', 'Request this page' (href '#', dead without JS), 'Search similar pages' (no-op without JS), 'Back to homepage'. With JS and the app working, the app overlays it (what it shows there is the app readers' call).",
+   "proof": "h1#not-found-title \"Page Not Found\"",
+   "url": "/does-not-exist"
+  },
+  {
+   "id": "not-found-did-you-mean",
+   "area": "The site without JavaScript",
+   "name": "404 with 'Did you mean …?' suggestion",
+   "reach": "A mistyped URL when JS runs but the app bundle fails",
+   "needs": "JS on, app bundle unavailable",
+   "drawnBy": "source/quartz/components/scripts/notFound.inline.ts (Levenshtein over contentIndex)",
+   "openers": [],
+   "route": "url-only",
+   "routeNote": "Hidden whenever the app mounts (hide rule)",
+   "viewport": "both",
+   "notes": "Also fills #not-found-path and the GitHub 'Request this page' issue link.",
+   "proof": "#did-you-mean (style display no longer none) + a#did-you-mean-link",
+   "url": "/Positions/Mont"
+  },
+  {
+   "id": "static-search-panel",
+   "area": "The site without JavaScript",
+   "name": "Quartz search panel (static fallback)",
+   "reach": "Press 'Search' at the top of a static page when JS runs but the app bundle fails",
+   "needs": "JS on, app bundle unavailable",
+   "drawnBy": "source/quartz/components/Search.tsx + scripts/search.inline.ts",
+   "openers": [],
+   "route": "url-only",
+   "routeNote": "Hidden whenever the app mounts",
+   "viewport": "both",
+   "notes": "Uses /static/contentIndex.json.",
+   "proof": "#search-container.active #search-bar",
+   "url": "/Positions"
+  },
+  {
+   "id": "static-link-popover",
+   "area": "The site without JavaScript",
+   "name": "Link hover preview popover (static fallback)",
+   "reach": "Hover an internal link on a static page when JS runs but the app bundle fails",
+   "needs": "JS on, app bundle unavailable, pointer hover",
+   "drawnBy": "source/quartz/components/scripts/popover.inline.ts (enablePopovers: true)",
+   "openers": [],
+   "route": "url-only",
+   "routeNote": "Hidden whenever the app mounts",
+   "viewport": "both",
+   "notes": "",
+   "proof": ".popover.visible .popover-inner",
+   "url": "/Positions/Mount"
+  },
+  {
+   "id": "terms-static",
+   "area": "Legal",
+   "name": "Terms of Service, static view",
+   "reach": "bjjgraph.org/terms; links from the home page, privacy, llms.txt",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "content/terms.md (authored)",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Effective date 12 November 2026; numbered sections incl. '5. Safety disclaimer — important' and '8. Affiliate disclosure'.",
+   "proof": "body[data-slug=\"terms\"] h1 \"Terms of Service\" + h2#in-short",
+   "url": "/terms"
+  },
+  {
+   "id": "privacy-static",
+   "area": "Legal",
+   "name": "Privacy Policy, static view",
+   "reach": "bjjgraph.org/privacy; links from the home page, terms, auth.md",
+   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
+   "drawnBy": "content/privacy.md (authored)",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Sections from 'In short' to 'Your rights'.",
+   "proof": "body[data-slug=\"privacy\"] h1 \"Privacy Policy\" + h2#in-short",
+   "url": "/privacy"
+  },
+  {
+   "id": "terms-box",
+   "area": "Legal",
+   "name": "Terms box over the app (short version)",
+   "reach": "Open /terms with JS, or account menu -> Terms",
+   "needs": "JS on, app working",
+   "drawnBy": "neural/src/app.src.jsx openLegal('terms') (reads the page's own article)",
+   "openers": [
+    "[data-menu-terms]",
+    "URL /terms"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Shows the page's 'In short' section; the map plays behind it. Other links open a new tab.",
+   "proof": ".ng-legal[data-legal=\"terms\"] [data-legal-short]",
+   "url": "/terms"
+  },
+  {
+   "id": "privacy-box",
+   "area": "Legal",
+   "name": "Privacy box over the app (short version)",
+   "reach": "Open /privacy with JS, or account menu -> Privacy, or a link inside the terms box",
+   "needs": "JS on, app working",
+   "drawnBy": "neural/src/app.src.jsx openLegal('privacy')",
+   "openers": [
+    "[data-menu-privacy]",
+    "URL /privacy",
+    "[data-legal-link] in the terms box"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "",
+   "proof": ".ng-legal[data-legal=\"privacy\"] [data-legal-short]",
+   "url": "/privacy"
+  },
+  {
+   "id": "legal-box-extended",
+   "area": "Legal",
+   "name": "Legal box, extended version open",
+   "reach": "Press 'Extended version ›' in either legal box",
+   "needs": "JS on, app working; press [data-legal-more]",
+   "drawnBy": "neural/src/app.src.jsx _legalToggle",
+   "openers": [
+    "[data-legal-more]"
+   ],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "The rest of the article inside the box.",
+   "proof": "[data-legal-more][aria-expanded=\"true\"] + #ng-legal-ext:not([hidden])",
+   "url": "/privacy"
+  },
+  {
+   "id": "unsub-confirm",
+   "area": "Pages Functions",
+   "name": "Unsubscribe confirm page",
+   "reach": "Press 'Unsubscribe' in a training-day email (GET of the signed link), or a mail client's List-Unsubscribe without the one-click marker",
+   "needs": "A valid signed link (UNSUB_HMAC_SECRET), Pages Function runtime",
+   "drawnBy": "functions/unsubscribe.js:confirmPage",
+   "openers": [
+    "digest email: a[href*='/unsubscribe']"
+   ],
+   "route": "email",
+   "routeNote": "Reached only from the link in a digest email",
+   "viewport": "both",
+   "notes": "'Nothing has changed yet. You can turn them back on any time in Settings.' Bare unstyled page (sans-serif, 420px column), no site chrome.",
+   "proof": "h2 \"Stop the training-day emails?\" + form input[name=\"confirm\"][value=\"1\"]",
+   "url": "/unsubscribe?u=<user_id>&t=<hmac>",
+   "expectText": "Stop the training-day emails?"
+  },
+  {
+   "id": "unsub-done",
+   "area": "Pages Functions",
+   "name": "Unsubscribed (first stop)",
+   "reach": "Press the Unsubscribe button on the confirm page",
+   "needs": "Valid link; Supabase reachable",
+   "drawnBy": "functions/unsubscribe.js:onRequest (final page())",
+   "openers": [
+    "unsub-confirm: button[type=submit] 'Unsubscribe'"
+   ],
+   "route": "email",
+   "routeNote": "Only after the confirm page",
+   "viewport": "both",
+   "notes": "'No more training-day emails. You can turn them back on any time in Settings.'",
+   "proof": "h2 \"Unsubscribed.\"",
+   "url": "/unsubscribe?u=<user_id>&t=<hmac> (POST confirm=1)",
+   "expectText": "Unsubscribed."
+  },
+  {
+   "id": "unsub-final",
+   "area": "Pages Functions",
+   "name": "Unsubscribed for good (locked stop)",
+   "reach": "Unsubscribe a second time after a mail went out following an earlier stop",
+   "needs": "Existing digest_suppress row with a digest_sent row after it (or an unreadable check)",
+   "drawnBy": "functions/unsubscribe.js:onRequest (lock branch)",
+   "openers": [],
+   "route": "email",
+   "routeNote": "Only after a repeat unsubscribe",
+   "viewport": "both",
+   "notes": "Names coach@bjjgraph.org.",
+   "proof": "h2 \"Unsubscribed for good.\"",
+   "url": "/unsubscribe?u=<user_id>&t=<hmac> (POST)",
+   "expectText": "Unsubscribed for good."
+  },
+  {
+   "id": "unsub-invalid",
+   "area": "Pages Functions",
+   "name": "Invalid unsubscribe link (400)",
+   "reach": "Open /unsubscribe with a missing or wrong token",
+   "needs": "No token or a wrong one",
+   "drawnBy": "functions/unsubscribe.js:onRequest",
+   "openers": [],
+   "route": "url-only",
+   "routeNote": "Only a tampered or truncated link reaches it",
+   "viewport": "both",
+   "notes": "Plain text, status 400, no HTML.",
+   "proof": "body text \"Invalid unsubscribe link.\"",
+   "url": "/unsubscribe",
+   "expectText": "Invalid unsubscribe link."
+  },
+  {
+   "id": "unsub-error",
+   "area": "Pages Functions",
+   "name": "Could not unsubscribe (502)",
+   "reach": "Confirm when the digest_suppress write fails",
+   "needs": "Valid link; Supabase write failing",
+   "drawnBy": "functions/unsubscribe.js:onRequest",
+   "openers": [],
+   "route": "email",
+   "routeNote": "Only when Supabase rejects the write",
+   "viewport": "both",
+   "notes": "Plain text, status 502.",
+   "proof": "body text \"Could not unsubscribe — try again later.\"",
+   "url": "/unsubscribe?u=<user_id>&t=<hmac> (POST)",
+   "expectText": "Could not unsubscribe"
+  },
+  {
+   "id": "ping-json",
+   "area": "Pages Functions",
+   "name": "/ping spike JSON",
+   "reach": "Type bjjgraph.org/ping",
+   "needs": "Pages Function runtime",
+   "drawnBy": "functions/ping.js",
+   "openers": [],
+   "route": "url-only",
+   "routeNote": "robots.txt disallows /ping; nothing links to it",
+   "viewport": "both",
+   "notes": "A v1.77.0 spike its own header says to delete once answered; still deployed and still routed by _routes.json.",
+   "proof": "JSON key \"spike\": \"pages-functions-at-repo-root\"",
+   "url": "/ping",
+   "expectText": "spike"
+  },
+  {
+   "id": "allowance-wall",
+   "area": "Pages Functions",
+   "name": "Article held back: 'This page is part of this month's free pages.'",
+   "reach": "Open a Positions/Transitions/Submissions article past the monthly allowance of new pages",
+   "needs": "Pages variable METER_HOLD=on (OFF today) and the visitor over the limit",
+   "drawnBy": "site/allowance-edge.mjs:wallFor/holdPage (wrapped by functions/_middleware.js)",
+   "openers": [],
+   "route": "none",
+   "routeNote": "Switched off unless METER_HOLD is 'on'",
+   "viewport": "both",
+   "notes": "Keeps the title and the article's first 80+ character paragraph, then 'New pages open again on <d Month yyyy>. …'; TOC emptied, structured data stripped. The app reads X-Bjj-Allowance and may draw its own state.",
+   "proof": "section.bjj-allowance-wall[data-allowance-wall] + article.bjj-metered",
+   "url": "/Positions/Mount"
+  },
+  {
+   "id": "digest-first-day",
+   "area": "Email",
+   "name": "Training-day digest email: First day",
+   "reach": "Email to a player who turned on Settings → Training-day email · Beta, after an active day (cron 04:00 UTC, from coach@bjjgraph.org)",
+   "needs": "Opted in, an un-mailed dayLog day; preview without sending at /dev/email/",
+   "drawnBy": "workers/digest/render.js:renderHtml (fixture first-day in workers/digest/fixtures.js)",
+   "openers": [],
+   "route": "email",
+   "routeNote": "Arrives by email only",
+   "viewport": "both",
+   "notes": "No delta, no streak, no weak spots; 'Next belt: BLUE — 0 of 6 white units proven'.",
+   "proof": "h1 \"1 card · 1 technique\""
+  },
+  {
+   "id": "digest-typical",
+   "area": "Email",
+   "name": "Training-day digest email: Typical day",
+   "reach": "Email to a player who turned on Settings → Training-day email · Beta, after an active day (cron 04:00 UTC, from coach@bjjgraph.org)",
+   "needs": "Opted in, an un-mailed dayLog day; preview without sending at /dev/email/",
+   "drawnBy": "workers/digest/render.js:renderHtml (fixture typical in workers/digest/fixtures.js)",
+   "openers": [],
+   "route": "email",
+   "routeNote": "Arrives by email only",
+   "viewport": "both",
+   "notes": "Weak spot with attributed video, plus 'And one for the road'.",
+   "proof": "h1 \"24 cards · 6 techniques\" + \"4 training days in a row\""
+  },
+  {
+   "id": "digest-long-streak-losing-ground",
+   "area": "Email",
+   "name": "Training-day digest email: Long streak, score slipping",
+   "reach": "Email to a player who turned on Settings → Training-day email · Beta, after an active day (cron 04:00 UTC, from coach@bjjgraph.org)",
+   "needs": "Opted in, an un-mailed dayLog day; preview without sending at /dev/email/",
+   "drawnBy": "workers/digest/render.js:renderHtml (fixture long-streak-losing-ground in workers/digest/fixtures.js)",
+   "openers": [],
+   "route": "email",
+   "routeNote": "Arrives by email only",
+   "viewport": "both",
+   "notes": "Negative delta beside a long streak.",
+   "proof": "\"60 training days in a row\" + \"(-0.7% today)\""
+  },
+  {
+   "id": "digest-weak-spot-no-video",
+   "area": "Email",
+   "name": "Training-day digest email: Weak spot, no video",
+   "reach": "Email to a player who turned on Settings → Training-day email · Beta, after an active day (cron 04:00 UTC, from coach@bjjgraph.org)",
+   "needs": "Opted in, an un-mailed dayLog day; preview without sending at /dev/email/",
+   "drawnBy": "workers/digest/render.js:renderHtml (fixture weak-spot-no-video in workers/digest/fixtures.js)",
+   "openers": [],
+   "route": "email",
+   "routeNote": "Arrives by email only",
+   "viewport": "both",
+   "notes": "Most common weak-spot form.",
+   "proof": "h1 \"31 cards · 4 techniques\" + \"is your softest spot right now.\" with no \"great video\""
+  },
+  {
+   "id": "digest-forty-techniques",
+   "area": "Email",
+   "name": "Training-day digest email: Forty techniques",
+   "reach": "Email to a player who turned on Settings → Training-day email · Beta, after an active day (cron 04:00 UTC, from coach@bjjgraph.org)",
+   "needs": "Opted in, an un-mailed dayLog day; preview without sending at /dev/email/",
+   "drawnBy": "workers/digest/render.js:renderHtml (fixture forty-techniques in workers/digest/fixtures.js)",
+   "openers": [],
+   "route": "email",
+   "routeNote": "Arrives by email only",
+   "viewport": "both",
+   "notes": "List caps at ten.",
+   "proof": "li \"…and 30 more\""
+  },
+  {
+   "id": "digest-black-belt",
+   "area": "Email",
+   "name": "Training-day digest email: Black belt",
+   "reach": "Email to a player who turned on Settings → Training-day email · Beta, after an active day (cron 04:00 UTC, from coach@bjjgraph.org)",
+   "needs": "Opted in, an un-mailed dayLog day; preview without sending at /dev/email/",
+   "drawnBy": "workers/digest/render.js:renderHtml (fixture black-belt in workers/digest/fixtures.js)",
+   "openers": [],
+   "route": "email",
+   "routeNote": "Arrives by email only",
+   "viewport": "both",
+   "notes": "No 'Next belt' line.",
+   "proof": "\"Belt: <b>BLACK</b> — 4 of 6 units proven\""
+  },
+  {
+   "id": "digest-no-belt-line",
+   "area": "Email",
+   "name": "Training-day digest email: No belt line",
+   "reach": "Email to a player who turned on Settings → Training-day email · Beta, after an active day (cron 04:00 UTC, from coach@bjjgraph.org)",
+   "needs": "Opted in, an un-mailed dayLog day; preview without sending at /dev/email/",
+   "drawnBy": "workers/digest/render.js:renderHtml (fixture no-belt-line in workers/digest/fixtures.js)",
+   "openers": [],
+   "route": "email",
+   "routeNote": "Arrives by email only",
+   "viewport": "both",
+   "notes": "App older than v1.211.0, or line refused.",
+   "proof": "h1 \"18 cards · 3 techniques\" with no \"belt\" line"
+  },
+  {
+   "id": "digest-hostile-text",
+   "area": "Email",
+   "name": "Training-day digest email: Names that fight the markup",
+   "reach": "Email to a player who turned on Settings → Training-day email · Beta, after an active day (cron 04:00 UTC, from coach@bjjgraph.org)",
+   "needs": "Opted in, an un-mailed dayLog day; preview without sending at /dev/email/",
+   "drawnBy": "workers/digest/render.js:renderHtml (fixture hostile-text in workers/digest/fixtures.js)",
+   "openers": [],
+   "route": "email",
+   "routeNote": "Arrives by email only",
+   "viewport": "both",
+   "notes": "Test-shaped: runDigest only mails names in the public manifest, so a real player never gets this.",
+   "proof": "escaped \"Ude-Garami &lt;&quot;Kimura&quot;&gt; &amp; Americana (attacking)\""
+  },
+  {
+   "id": "digest-hostile-numbers",
+   "area": "Email",
+   "name": "Training-day digest email: Numbers that are not numbers",
+   "reach": "Email to a player who turned on Settings → Training-day email · Beta, after an active day (cron 04:00 UTC, from coach@bjjgraph.org)",
+   "needs": "Opted in, an un-mailed dayLog day; preview without sending at /dev/email/",
+   "drawnBy": "workers/digest/render.js:renderHtml (fixture hostile-numbers in workers/digest/fixtures.js)",
+   "openers": [],
+   "route": "email",
+   "routeNote": "Arrives by email only",
+   "viewport": "both",
+   "notes": "Test-shaped: runDigest coerces numbers first; this proves the renderer's second layer.",
+   "proof": "h1 starts with escaped \"&lt;a href=\""
+  },
+  {
+   "id": "digest-plaintext",
+   "area": "Email",
+   "name": "Training-day digest, plain-text part",
+   "reach": "Text-only mail clients show this part of the same email",
+   "needs": "Opted in; preview at /dev/email/ (plain-text pane)",
+   "drawnBy": "workers/digest/render.js:renderText (any fixture)",
+   "openers": [],
+   "route": "email",
+   "routeNote": "Arrives by email only",
+   "viewport": "both",
+   "notes": "",
+   "proof": "first line \"TODAY AT BJJGRAPH\" + \"Unsubscribe (one click to confirm):\""
+  },
+  {
+   "id": "digest-inbox-line",
+   "area": "Email",
+   "name": "Training-day digest in the inbox list (subject + preview line)",
+   "reach": "The mailbox list row before opening",
+   "needs": "Opted in",
+   "drawnBy": "workers/digest/render.js:renderSubject + renderPreheader (div[data-preheader=\"1\"])",
+   "openers": [],
+   "route": "email",
+   "routeNote": "Arrives by email only",
+   "viewport": "both",
+   "notes": "Preheader falls back to the Game Knowledge line when there is no weak spot.",
+   "proof": "subject \"Today at BJJGraph: 6 techniques, 41.5%\" (typical); preview \"Berimbolo (attacking) is your softest spot right now.\""
+  },
+  {
+   "id": "supabase-signup-confirm",
+   "area": "Email",
+   "name": "Supabase 'confirm your signup' email",
+   "reach": "Create account with email and password in the app's sign-in modal ('Create account'); the app then says 'Check your inbox'",
+   "needs": "Supabase project with email confirmations on (dashboard setting)",
+   "drawnBy": "Supabase Auth dashboard template (not in the repo; supabase/config.toml leaves [auth.email.template.*] commented)",
+   "openers": [
+    "sign-in modal 'Create account' (app.src.jsx A.signUp)"
+   ],
+   "route": "email",
+   "routeNote": "Arrives by email only",
+   "viewport": "both",
+   "notes": "Unresolved: whether production sends it. workers/digest/index.js says signup mail was auto-confirmed (verified 2026-09-01); the app's copy expects a confirmation.",
+   "proof": "Supabase default confirmation link to the site (redirect allow-list bjjgraph.org)"
+  },
+  {
+   "id": "supabase-password-reset",
+   "area": "Email",
+   "name": "Supabase password-reset email",
+   "reach": "None: window.__bjjAuth.resetPassword exists (source/quartz/components/scripts/supabase.ts) but nothing in neural/src calls it",
+   "needs": "",
+   "drawnBy": "Supabase Auth dashboard template (not in the repo)",
+   "openers": [],
+   "route": "none",
+   "routeNote": "0 callers of resetPassword in neural/src",
+   "viewport": "both",
+   "notes": "A user who forgets an email password has no in-app path to this email.",
+   "proof": "Supabase default reset email"
+  },
+  {
+   "id": "llms-txt",
+   "area": "For machines",
+   "name": "llms.txt (topic index for AI agents)",
+   "reach": "Type bjjgraph.org/llms.txt; Link header rel=describedby on article responses",
+   "needs": "",
+   "drawnBy": "scripts/regenerate_llms_txt.py",
+   "openers": [],
+   "route": "url-only",
+   "routeNote": "Machine-facing; no page links it",
+   "viewport": "both",
+   "notes": "~78 KB markdown-ish text.",
+   "proof": "first line \"# BJJ Graph\"",
+   "url": "/llms.txt"
+  },
+  {
+   "id": "api-md",
+   "area": "For machines",
+   "name": "api.md (public resources description)",
+   "reach": "bjjgraph.org/api.md; .well-known/api-catalog service-doc; llms.txt",
+   "needs": "",
+   "drawnBy": "site/api.md copied by scripts/regenerate_agent_discovery.py",
+   "openers": [],
+   "route": "url-only",
+   "routeNote": "Machine-facing",
+   "viewport": "both",
+   "notes": "",
+   "proof": "first line \"# BJJ Graph public resources\"",
+   "url": "/api.md"
+  },
+  {
+   "id": "auth-md",
+   "area": "For machines",
+   "name": "auth.md (access and sign-in for agents)",
+   "reach": "bjjgraph.org/auth.md; linked from api.md and llms.txt",
+   "needs": "",
+   "drawnBy": "site/auth.md copied by scripts/regenerate_agent_discovery.py",
+   "openers": [],
+   "route": "url-only",
+   "routeNote": "Machine-facing",
+   "viewport": "both",
+   "notes": "",
+   "proof": "first line \"# BJJ Graph access and sign-in\"",
+   "url": "/auth.md"
+  },
+  {
+   "id": "openapi-json",
+   "area": "For machines",
+   "name": "openapi.json",
+   "reach": "bjjgraph.org/openapi.json; api-catalog service-desc",
+   "needs": "",
+   "drawnBy": "site/openapi.json copied by scripts/regenerate_agent_discovery.py",
+   "openers": [],
+   "route": "url-only",
+   "routeNote": "Machine-facing",
+   "viewport": "both",
+   "notes": "",
+   "proof": "JSON \"openapi\" key",
+   "url": "/openapi.json"
+  },
+  {
+   "id": "markdown-mirror",
+   "area": "For machines",
+   "name": "Markdown mirror of every public article",
+   "reach": "bjjgraph.org/markdown/<path>.md, e.g. /markdown/Positions/Mount.md; listed in site-index.json",
+   "needs": "",
+   "drawnBy": "scripts/regenerate_agent_discovery.py (from the built <article>)",
+   "openers": [],
+   "route": "url-only",
+   "routeNote": "Machine-facing",
+   "viewport": "both",
+   "notes": "4,547 files, one per sitemap URL.",
+   "proof": "first line \"# Mount | BJJ Position Guide | BJJ Graph\" then \"Source: https://bjjgraph.org/Positions/Mount\"",
+   "url": "/markdown/Positions/Mount.md"
+  },
+  {
+   "id": "site-index-json",
+   "area": "For machines",
+   "name": "site-index.json (article directory)",
+   "reach": "bjjgraph.org/site-index.json; llms.txt and api.md",
+   "needs": "",
+   "drawnBy": "scripts/regenerate_agent_discovery.py",
+   "openers": [],
+   "route": "url-only",
+   "routeNote": "Machine-facing",
+   "viewport": "both",
+   "notes": "4,547 entries, ~1.2 MB.",
+   "proof": "JSON {\"name\": \"BJJ Graph\", \"pages\": [...]}",
+   "url": "/site-index.json"
+  },
+  {
+   "id": "markdown-negotiation",
+   "area": "For machines",
+   "name": "Article served as Markdown by content negotiation",
+   "reach": "Request any public page with Accept: text/markdown",
+   "needs": "Header Accept: text/markdown; Pages Function runtime",
+   "drawnBy": "site/agent-response.mjs:respond (via functions/_middleware.js)",
+   "openers": [],
+   "route": "url-only",
+   "routeNote": "Only reachable with a non-browser Accept header",
+   "viewport": "both",
+   "notes": "Same bytes as the markdown mirror.",
+   "proof": "response Content-Type text/markdown + Content-Location /markdown/…md",
+   "url": "/Positions/Mount"
+  },
+  {
+   "id": "sitemap-xml",
+   "area": "For machines",
+   "name": "sitemap.xml",
+   "reach": "robots.txt Sitemap line; Link rel=sitemap",
+   "needs": "",
+   "drawnBy": "Quartz ContentIndex emitter (enableSiteMap)",
+   "openers": [],
+   "route": "url-only",
+   "routeNote": "Machine-facing",
+   "viewport": "both",
+   "notes": "4,547 <loc>: no folder copies, no tags, no Game-Over, includes the 8 lowercase role pages.",
+   "proof": "<urlset> with <loc>https://bjjgraph.org/terms</loc>",
+   "url": "/sitemap.xml"
+  },
+  {
+   "id": "robots-txt",
+   "area": "For machines",
+   "name": "robots.txt",
+   "reach": "bjjgraph.org/robots.txt",
+   "needs": "",
+   "drawnBy": "source/quartz/static/robots.txt",
+   "openers": [],
+   "route": "url-only",
+   "routeNote": "Machine-facing",
+   "viewport": "both",
+   "notes": "Disallows /dev/, /l/, /l.html, /l-manifest.json, /unsubscribe, /ping.",
+   "proof": "\"Content-Signal: search=yes, ai-input=yes\"",
+   "url": "/robots.txt"
+  },
+  {
+   "id": "rss-index-xml",
+   "area": "For machines",
+   "name": "RSS feed index.xml",
+   "reach": "Only by URL /index.xml",
+   "needs": "",
+   "drawnBy": "Quartz ContentIndex emitter (enableRSS)",
+   "openers": [],
+   "route": "none",
+   "routeNote": "No <link rel=alternate> in any page head and not referenced anywhere",
+   "viewport": "both",
+   "notes": "10 items (recently modified role pages); a Quartz default nobody points at.",
+   "proof": "<description>Last 10 notes on BJJ Graph</description>",
+   "url": "/index.xml"
+  },
+  {
+   "id": "api-catalog",
+   "area": "For machines",
+   "name": ".well-known/api-catalog (linkset)",
+   "reach": "Link rel=api-catalog header on article responses",
+   "needs": "",
+   "drawnBy": "scripts/regenerate_agent_discovery.py",
+   "openers": [],
+   "route": "url-only",
+   "routeNote": "Machine-facing",
+   "viewport": "both",
+   "notes": "",
+   "proof": "JSON \"linkset\" with service-desc openapi.json",
+   "url": "/.well-known/api-catalog"
+  },
+  {
+   "id": "assetlinks-json",
+   "area": "For machines",
+   "name": ".well-known/assetlinks.json (Android TWA)",
+   "reach": "Fetched by Android when verifying a TWA app",
+   "needs": "TWA_PACKAGE_ID / TWA_SHA256_CERT_FINGERPRINTS Pages vars",
+   "drawnBy": "scripts/regenerate_pwa.py + scripts/_pwa.py from pwa/assetlinks.template.json",
+   "openers": [],
+   "route": "url-only",
+   "routeNote": "Machine-facing",
+   "viewport": "both",
+   "notes": "The local build ships the placeholder package and an all-zero fingerprint; production depends on the deploy's vars (unchecked here).",
+   "proof": "\"package_name\": \"org.example.bjjgraph\"",
+   "url": "/.well-known/assetlinks.json"
+  },
+  {
+   "id": "pwa-install",
+   "area": "Installed app",
+   "name": "Install prompt and home-screen icon",
+   "reach": "Browser 'Install app' / 'Add to Home Screen' on any page",
+   "needs": "A browser that offers install (Chromium/Android, iOS Share sheet)",
+   "drawnBy": "pwa/manifest.json -> /manifest.webmanifest (scripts/regenerate_pwa.py); <link rel=manifest> and apple-touch-icon in source/quartz/components/Head.tsx",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Drawn by the browser; the app itself has no install button (no beforeinstallprompt handler).",
+   "proof": "manifest \"name\": \"BJJ Graph\"; icons /static/pwa/icon-192.png, icon-512.png, icon-maskable-512.png",
+   "url": "/"
+  },
+  {
+   "id": "pwa-standalone-launch",
+   "area": "Installed app",
+   "name": "Standalone launch (splash, no browser bar)",
+   "reach": "Open the installed app from the home screen",
+   "needs": "Installed PWA",
+   "drawnBy": "manifest.webmanifest (display standalone, background_color/theme_color #1a1a2e)",
+   "openers": [],
+   "route": "visible",
+   "routeNote": "",
+   "viewport": "both",
+   "notes": "Drawn by the OS from the manifest.",
+   "proof": "display-mode: standalone; splash colour #1a1a2e with icon-512",
+   "url": "/"
+  },
+  {
+   "id": "dev-hub",
+   "area": "Dev hub",
+   "name": "/dev/ Forward hub (components, screens, use cases, journeys, sound lab, experiments, email preview)",
+   "reach": "Type bjjgraph.org/dev/ (owner tool)",
+   "needs": "",
+   "drawnBy": "forward/index.html + forward/hub.js, built by scripts/build_forward_components.mjs",
+   "openers": [],
+   "route": "url-only",
+   "routeNote": "noindex,nofollow and robots-disallowed; owner-only",
+   "viewport": "both",
+   "notes": "Includes /dev/email/ (the digest fixtures rendered by the real render.js) and /dev/sounds/.",
+   "proof": "title \"Forward Libraries | BJJGraph\" + main#app header.hub-head",
+   "url": "/dev/"
+  }
+ ]
+}
