@@ -18,7 +18,9 @@ import { journey, masterListSeam } from "../dsl"
  * the rows' one handler ignores it then (app.src.jsx): an activation that still reaches it (`el.click()`, a screen reader's)
  * changes nothing, and Chrome's accessibility tree holds no button for it. Neither alone holds both (measured: an inert button
  * still takes `el.click()`, and the handler's guard alone leaves the button in the tree). RED BEFORE on 417f86355's build at
- * both ("moved" false to true; a button "Open Guard · Bottom", not ignored).
+ * both ("moved" false to true; a button "Open Guard · Bottom", not ignored). R5: the keyboard test's "Enter and Space on the
+ * card" line now has its presses (⏎ on the card's Show, then Space: no list, no list control, the card open); green before
+ * too: a pin of what held, not a fix.
  * The BUILT page, the seeded player of practice-card-first.spec.ts (tests/_practice_order_fixture.mjs) for a card, and
  * practice-card-over.spec.ts's (six moves due at three places) for a "Guess the moves" card; pressed at measured points: the
  * mouse at 1440x900, touch taps at 390x631 (a short phone) and 390x844, the keyboard at 1440x900 and 390x844.
@@ -279,9 +281,22 @@ for (const v of [{ w: 1440, h: 900 }, { w: 390, h: 844 }]) {
       expect(walk.length, "premise: the walk has stops in the drawer").toBeGreaterThan(0)
       expect([walk[0].card, walk[0].what], "U280 d: the next Tab stop after the ✕ is the card's own control, its Show (the bar's middle, `.mr`), not its header").toEqual([true, "button.mr"])
       expect(walk.filter((x) => x.list).map((x) => x.what), "U280 d: no Tab stop from the ✕ to the end of the drawer is a control of the list").toEqual([])
-      // Enter and Space on the card do what they do on a card, never the list
+      // Enter and Space on the card do what they do on a card, never the list (the re-check's R5: the line had no press after it;
+      // green on 417f86355's build too, a pin of what held): ⏎ on the card's Show shows its answer, then Space; after each the
+      // list is not shown, none of its controls is on screen, and the card is still open
       const before = await page.evaluate(() => !!(window as W).__neural._session.list)
       expect(before, "premise: no list").toBe(false)
+      const onCard = () => page.evaluate(() => ({ list: !!(window as W).__neural._session.list, card: document.querySelectorAll("[data-master-card]").length,
+        dock: !!(document.querySelector("[data-master-dock]") as HTMLElement | null)?.offsetParent }))
+      await page.locator("[data-master-dock] .mr").focus()
+      await page.keyboard.press("Enter")
+      await expect(page.locator("[data-master-dock] [data-mini-got]"), "R5: ⏎ on the card's Show shows its answer, as on a card").toBeVisible()
+      expect(await onCard(), "R5: after ⏎ on the card, no list: the card is still open").toEqual({ list: false, card: 1, dock: true })
+      expect(await listOnScreen(page), "R5: after ⏎ on the card, no control of the list is on screen").toEqual([])
+      await page.keyboard.press("Space")
+      await page.waitForTimeout(300)
+      expect(await onCard(), "R5: after Space on the card, no list: the card is still open").toEqual({ list: false, card: 1, dock: true })
+      expect(await listOnScreen(page), "R5: after Space on the card, no control of the list is on screen").toEqual([])
       // the fold (the head's own press, by the keyboard) gives the sidebar back: no longer inert
       await page.locator(".ng-drawer-brand").focus()
       await page.keyboard.press("Enter")
