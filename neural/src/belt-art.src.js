@@ -116,8 +116,12 @@ export function ngBeltPaceOf(r, days, goal, dayKey, now = new Date()) {
   return ngBeltPace({ points: r.points, items: r.counts && r.counts.weighted, days: days || {}, past, goal });
 }
 
-/** Whole days to cover `to` points at `pace` (≥ 1); null without a pace. */
+/** The most days the slab will name: past this, a pace is no promise a player can use, so the line reads as it does with
+ *  no number (the independent reader of v1.401.0, L2: a record barely over the floor priced "384001 days to 1st stripe"). */
+export const NG_BELT_DAYS_MAX = 3650;
+/** Whole days to cover `to` points at `pace` (≥ 1); null without a pace, or past NG_BELT_DAYS_MAX days. */
 export function ngBeltDays(to, pace) {
   if (!pace || !(pace.perDay > 0) || !(to > 0)) return null;
-  return Math.max(1, Math.ceil(to / pace.perDay));
+  const d = Math.max(1, Math.ceil(to / pace.perDay));
+  return d > NG_BELT_DAYS_MAX ? null : d;
 }

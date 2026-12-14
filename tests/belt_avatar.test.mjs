@@ -28,13 +28,16 @@
 // v1.401.0, re-run on belt-art.src.js (AV-M1 turned "the drawing keeps the contract" red too, the swap's ids staying `ID-`):
 //   AV-M8  `ngBeltPaceOf`'s window ends today, not yesterday                         → "the pace from the app's own state"
 //   AV-M9  `ngBeltPaceOf` paces a reading that is not final                          → "the pace from the app's own state"
+// The reader's L2 (v1.401.0), applied, this file run, restored:
+//   AV-M10 `ngBeltDays` without its ceiling (`d > NG_BELT_DAYS_MAX` dropped)          → "no days past ten years"
+//   AV-M11 the ceiling one day short (`d >= NG_BELT_DAYS_MAX`)                         → "no days past ten years"
 //
 // Run: node --test tests/belt_avatar.test.mjs
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { ngBeltAvatarState } from "../neural/src/belt-avatar.src.js";
-import { NG_BELT_KNOT, ngBeltArtSVG, ngBeltArtHTML, ngBeltNextStep, ngBeltPace, ngBeltPaceOf, ngBeltDays, NG_BELT_PACE_DAYS } from "../neural/src/belt-art.src.js";
+import { NG_BELT_KNOT, ngBeltArtSVG, ngBeltArtHTML, ngBeltNextStep, ngBeltPace, ngBeltPaceOf, ngBeltDays, NG_BELT_PACE_DAYS, NG_BELT_DAYS_MAX } from "../neural/src/belt-art.src.js";
 import { ngRatingRow, ngRatingLevelFloor } from "../neural/src/rating.src.js";
 import { NG_BELT_IDS } from "../neural/src/belt.src.js";
 
@@ -164,4 +167,12 @@ test("days are whole and never zero", () => {
   assert.equal(ngBeltDays(10, { perDay: 3 }), 4, "3.33 days is 4");
   assert.equal(ngBeltDays(1, { perDay: 50 }), 1, "a step closer than a day's pace is one day");
   assert.equal(ngBeltDays(6, { perDay: 3 }), 2);
+});
+
+test("no days past ten years: 3,650 days are named, 3,651 are not (the line then reads as with no number)", () => {
+  assert.equal(NG_BELT_DAYS_MAX, 3650);
+  assert.equal(ngBeltDays(3650, { perDay: 1 }), 3650, "the edge itself is named");
+  assert.equal(ngBeltDays(3651, { perDay: 1 }), null, "one day past it is not");
+  assert.equal(ngBeltDays(3650.5, { perDay: 1 }), null, "a part day past it rounds up past the edge");
+  assert.equal(ngBeltDays(384000, { perDay: 1 }), null, "the reader's probe (384001 days) names no days");
 });
