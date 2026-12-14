@@ -26201,6 +26201,149 @@ bar away under the reader's column once a page is up, read by a claim that never
   (the wall-time pause above): dev's read red 4 of 4, the fix green 4 of 4.
 - map-sleeps under the same load: 28 of 28 green, the bound's premise held in every call.
 
+## v1.399.2 — A plan landing with a card open draws Practice again in place, and a mouse press holds the landing until its click (PLAN3; 9 Dec 2026)
+
+**The red.** Dev's own full run on v1.398.0 (64f06db2e) went red in gameplan-study-live.spec.ts :126, ≡ "not attached to the
+DOM" at the spec's `hit()` hop to the list; the re-run passed it; the hover PR's run (on the same dev) went red on :126, :219
+and :240 the same way. 4 reds in 3 runs of the file on CI.
+
+**Classified first (app × spec), by a real-time probe** (scratch: plan3/probe-taps.spec.ts; the study spec's own setup, the
+Mount review debt, the planner loaded first; CDP CPU 4x from the press on, no clock pumping):
+- the trace: PLAN2's value landing (`ready` → `_practiceValueLanded` → `_practiceAppend` with the plan taken back →
+  `renderSession`) came 1 to 9 s after the open (390x631: 2.4 to 4.7 s; 1440x900: about 9 s at 4x, 2 s at 1x) and made the
+  whole page again: Session details, the button and the refresh in `_masterSkeleton`, ≡ in `_masterMode`, 70 to 400 ms apart
+  inside one long task;
+- held presses, the landing let go mid-press (the "straddle"): a MOUSE press on ≡ lost its click 6 of 6 (1440x900): the latch
+  that owes a landing to a press in flight (`_panePress`) was false right after the press, because the press's own focus move
+  fired an element's `blur`, and the latch's lifters listen for `blur` in the window's capture phase, where every element's
+  blur passes (v1.230.1 added it for the window's blur). A FINGER moves focus at its click: 6 of 6 answered;
+- 100 ms taps spread over the landing window: 0 of 24 lost on dev, none of them straddling the landing; on e572de552 (before
+  PLAN2) 0 of 24 lost and ≡ never replaced: nothing drew the page again after the open.
+Verdict: APP FAULT (a mouse press on ≡ held across the landing is lost); the spec's multi-step read (visible, enabled, scroll,
+the point's element) meets the same redraw with no press at all, which is why CI saw it first.
+
+**The fix.**
+- `_practiceAppend`: a plan landing on the page draws it in place whenever the page is on screen: DRAW2's refill (v1.300.1,
+  until now only on the list as it opened) with a card open too, the card opened again by `_practiceReopen` (the L2 block
+  `_renderPractice` had, now one helper for both draws). ≡, the button, the belt, Belt lessons, More new cards and Session
+  details' summary stay the elements they were, and so do the place rows while the set of places is the same. New after a
+  landing: the session's cards and the queue, what Session details holds ("Why these decks?", Refresh plan, the study
+  panel, whose search loses its focus), the place rows when the set of places changes, and the open card's ‹ Show ›. A
+  press on those is kept by the press latch alone (PLAN4's correction, below: the first wording claimed more).
+- the press latch's `blur` lifter releases on the window's own blur only.
+
+**The journey** (e2e/journeys/practice-landing-press.spec.ts, new). Its first draft booted the order fixture and went red at its
+premise on dev: that player's plan never prices a value (`value.status` "unused"), so no landing comes. It now opens on the
+study spec's own player (a fresh record, two Mount cards due today, the planner loaded first), measured first: the value is
+"pending" at the open in all four cases (both sizes, moves known or not); a fresh player opens on the cloze, so the journey
+marks the plan's moves known (`knowsPlanMoves`) and answers classic, for a card with its Show. A held press ends on the
+landing itself: a count on `_practiceValueLanded` that calls straight through (no rail, no clock).
+- dev 8001486ec: 4 of 4 red, each at its claim (all six controls new elements at both sizes; no list; no answer)
+- the fix: 4 of 4 green
+
+**The study file, 20 times a size** (gameplan-study-live.spec.ts, 4 tests, `--repeat-each=20`, local, under the shared lock):
+
+| tree | 1440x900 (mouse) | 390x631 (touch) |
+|---|---|---|
+| e572de552 (before PLAN2), x10 | 0 of 40 red | (not run) |
+| dev 64f06db2e (PLAN2) | 63 of 80 red (:126 17, :219 13, :240 18, :254 15; 40 "reachable" false at :39, 23 "not attached" at the scroll) | 1 of 80 red (:254, "not attached") |
+| the fix (on dev 8001486ec) | 0 of 80 red | 0 of 80 red |
+
+A detached element measures a zero rect, so "reachable" false at :39 is the same redraw as "not attached" one step later.
+
+**Nearest files on the fix** (the latch, the redraw or ≡: plan-start-standing, practice-card-first, practice-tap-plan,
+practice-order, practice-mix: 66 passed, 1 skipped by the spec's own rule at 390 touch; practice-page,
+share-list-hydration-press, share-mobile, master-cloze, session-scroll, master-list, map-cloze-place: 119 passed). Units:
+practice_page, gameplan_study_host_app, page_listeners, gameplan_runtime, hover_light: 50 of 50. The unit harness stubbed
+`renderSession` alone as the page's layout, so 15 practice_page tests met the real `_practiceRefill` on a stub list
+(`s.rows.replaceChildren is not a function`): the harness now stubs the in-place draw as a layout too, and R409's
+"laid out again, once" also reads that it was in place.
+
+**Mutants** (scratch plan3/mutants_p3.py: each built into the bundle and run against the whole journey, the file restored byte
+for byte after each (cmp), the clean bundle rebuilt last, rc 0):
+
+| mutant | the journey | units |
+|---|---|---|
+| LA: a landing with a card open draws the whole page again (`s.list &&` back) | 1 red at both sizes; 2 and 3 green | practice_page R409 "laid out ... once" in place: red (1 of 16) |
+| LB: an element's blur lifts the press latch (the window's capture `blur` on any target) | 3 red; 1 and 2 green | (not run) |
+| dev 8001486ec (both) | 1 (both sizes), 2 and 3 red | |
+
+2 is red only with both faults, as on dev: with LA alone the latch owes the landing to the press, which lands first; with LB
+alone ≡ is kept in place.
+
+**PLAN4: the reader's lows on #525 (verdict MERGE, no High or Medium), one push.**
+- L1: the journey could pass without its hold (a landing in the 50 to 100 ms between the premise read and the press, or
+  between the premise and test 1's second evaluate). Now each held press asserts `landings` 0 right after `mouse.down()`,
+  test 1's controls are taken in the same evaluate as the premise read, and test 2 polls `value` to "ok": the plan is
+  taken after the press (≡ is not a touch). Mutants LA and LB re-run on the new journey, each red at its claim and never at the new hold checks: LA at test 1, both sizes
+  ("each control is the element it was before the landing"), and practice_page's R409; LB at test 3 ("the press on Show
+  showed the answer"); the fix 4 of 4 green.
+- L2: the latch has no expiry (v1.198.2's "a lost pointerup only defers the repaint to the next release anywhere; nothing is
+  dropped", deleted by v1.230.1, is back at the definition with every lifter and what waits). `dragstart` is a lifter now.
+  Probed (headless Chromium, 1440x900, a mouse, no throttle): a native drag of a Your-lists row: pointercancel 2 ms after
+  dragstart lifts the latch; the study panel's `<select>`: pointerup and click reach the page (latch down at 37 ms; a
+  keyboard choice then lands); the drawer's scrollbar (scrollbars shown): the press sets the latch, its pointerup lifts it
+  (126 ms). None stuck past the next press; a headed popup and other browsers not measured. Seen beside it: a job owed with
+  the pointer resting over Explore's list waits for the pointer to leave (`_afterPress`'s hover hold, by design). Chromium's
+  pointercancel makes a real drag unable to show the new lifter, so lists-drag's new test stops that pointercancel in the
+  window's capture phase (registered before the app's listeners) and counts it: the drag is real, and only dragstart can
+  lift the latch. Mutant LD (dragstart out): red at the claim ("the drag began: the press is over"), past both premises (the item in the
+  hand over Guard; the browser's pointercancel came and the app never heard it); lists-drag 7 of 7 green on the fix. Its first
+  draft ended the drag without lists-drag's two small moves at the target and went red at its premise on the fix too.
+- L3: the comments and the PR body named more elements as kept than are; they now say what stays, what is new, and that a
+  press on the new ones is the latch's to keep.
+- L4 (known, not this PR): `_practiceRefill` repeats `renderSession`'s card reset and `_renderPractice`'s empty line, a
+  question answered in two places (§6.5), since DRAW2.
+- L5 (known, not this PR): `ready` → `_refreshGameplanUI` on an empty session and `hydrateDecks().then(_paintGameplanProgress)`
+  rebuild the place rows through `ngMasterSync` without asking the latch; any landing in list mode moves the study form and
+  drops its focus (since DRAW2; since #523 it can come 1 to 9 s after the open).
+- DEV 2018450c0'S TWO SHARD-3 REDS (e2e-full, 10 Dec; the orchestrator's ask, 14 Dec): neither is #525's; both are SPEC faults,
+  and both specs are fixed here. Each red test 20 times at its size, dev 2018450c0 and this branch: plan-start-standing :321
+  (1074x796, mouse) 0 of 20 and 0 of 20; map-row-way :239 (1440x900, mouse) 0 of 20 and 0 of 20. Classified by forcing each
+  mechanism, the same on both trees (#525 touches neither a hand's order nor More's price):
+  - More twice (:321). More's price starts when ≡ shows the button. The spec pressed twice by two awaited presses, ~550 ms apart
+    at 20x CPU, and the price landed 78 to 114 ms after the second (10 runs, both trees). On a slower runner it lands between
+    them: the first press is answered (ten decks, the first open) and the second falls on the card ("both presses landed": 1).
+    Forced, 200 ms between the presses: 2 of 3 red by mouse, as in CI. A second press after the answer is lost 8 of 8 on both
+    trees (it lands on the belt line, inert); held down across the landing it is kept 8 of 8 on both (the latch holds the answer
+    to its release). Nothing in the app covers the gap between two presses, and nothing it does there is wrong. Fix:
+    `doublePress` sends one batch of input events: 0 of 6 red in the probe (the two presses 30 to 40 ms apart, both pending),
+    then :321 40 of 40 green (20 a size) and the whole file 13 passed (1 skipped by its own rule: the 100-decks test runs at one
+    size). What is left is the first press's own margin: a 300 ms wait before the batch loses it by mouse (3 of 3), at its named
+    premise, not silently.
+  - map-row-way (:239). The setup dealt each place's hand BEFORE staging the roll, so the order read wherever the root intro's
+    roll stood (`optionsFor` ranks by `moveEdge`/`moveChance`: the opponent at `currentPos`, momentum, the position bonus, the
+    roll's ai-skill draw), and the sixth at Mount, bottom, seeded "remembered", was Bridge and Roll from 115 to 133 of 133
+    stands and Trap and Roll from Mount from 0 to 18. The cloze opens the same each run, Trap and Roll third, under the press
+    that opened it; seeded remembered, the bar under the pointer is solid and the premise false (CI's page showed exactly that).
+    Probed with the intro's roll staged at Mount or Crucifix, bottom, before the deal: 4 of 4 red; Back Control 2 of 2 green.
+    Fix: staged first, then dealt: forced onto Mount, bottom and dealt there, the original 1 of 3 and 1 of 4 red (there the seed
+    also turns on the roll's ai-skill draw), the fix 3 of 3 and 4 of 4 green; at the staged stand the hand at Mount, bottom is
+    the same for every ai skill a roll can draw (0.06 to 0.20, 29 values, 3 runs: Bridge and Roll sixth); :239 20 of 20 and the
+    whole file 9 of 9. The cloze sorts by the ruleset's static hand table (`_ratingGame`), so its order never moved; only the
+    seed did.
+  - Not changed: map-cloze-look.spec.ts and map-cloze-place.spec.ts deal before staging the same way (nothing of theirs red;
+    which move they seed remembered varies the same way).
+
+## v1.399.3 — The app bundles build at esbuild target es2020 (ES2020, 14 Dec 2026)
+
+The build rewrote every `?.` and `??` into longer code because seven bundles were built at `es2019` (four in
+`neural/build/build.mjs`, three in `game-bundles.mjs`). Four builds were already at `es2020`: the model worker, the study host
+and worker, and the worker core. Now all eleven are at `es2020`, and `build.mjs` states the floor once at `NG_BUNDLE_TARGET`:
+Chrome and Edge 80, Firefox 74, Safari 13.1.
+
+**Nobody below that floor loses the app.** The app's loader, `variant.inline.ts`, shipped in `prescript.js` and bundled by
+Quartz with no target, has used optional chaining since v1.54.0, so such a browser cannot parse it and is shown the static
+article. In a browser, with them removed before boot:
+- `replaceAll` and `Object.hasOwn` are not needed to boot or to play a roll (`replaceAll` escapes the challenge reward card;
+  `hasOwn` serves a list's order and due rows, and the practice planner);
+- `replaceChildren` already runs at boot (the landing card's deck, and the reader).
+
+**Payload** (dev v1.399.1, then this): eager gzip 397,611 → 394,308 B (−3,303 B); eager raw 1,516,010 → 1,507,564 B;
+deferred raw 586,531 → 582,552 B (−3,979 B; its ceiling is unchanged). `tests/build_target.test.mjs` fails naming the file and
+line of any app build at another target or none, and below 11 builds read; four mutants (a target back to es2019, a target
+removed, the constant changed, the worker core's target) are red.
+
 ## v1.401.0 — You and your belt: the drawer's foot in two tiers, the belted avatar on the map, the days to the next step (YOU & YOUR BELT; the owner's design lab "medal", 3–4 Dec 2026; built, then trimmed to fit)
 
 **What the player sees.** The drawer's foot is two tiers (#10, #12). On top, the **goal slab**: a full-width button that reads
