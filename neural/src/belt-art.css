@@ -14,7 +14,7 @@
    The order of the rules is theirs in helmet.html; they now come after every eager rule, and the computed styles of the foot
    and the avatars were compared with the build before the move (e2e/journeys/belt-sheet.spec.ts). */
   /* the foot's band (LAB PARITY at 390x631, v1.401.0, the lab's computed value): #2's bottom block, kept under #10 and #12's two
-     tiers, darkening downward on no colour of its own */
+     tiers, darkening downward on no colour of its own; none while Master the game is open (#38, below) */
   .ng-acctwrap{flex:none;display:flex;flex-direction:column;gap:var(--ng-you-gap);padding:8px var(--ng-you-x) var(--ng-you-pb);border-top:1px solid rgba(150,170,210,.1);background:linear-gradient(180deg,rgba(15,17,30,.2),rgba(15,17,30,.6));}
   .ng-acctwrap button{margin:0;font-family:"Plus Jakarta Sans",sans-serif;-webkit-tap-highlight-color:transparent;}
   /* the goal slab (#10, #34): the line, a stitched thread in the belt's colour (green once the goal is met), the play (#29) */
@@ -33,10 +33,10 @@
   .ng-goal-play path{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;}
   /* while Master the game is open (#44; the owner's lab #38 and #58, which took #46's drill-foot colour off the whole card): the
      slab is the practice card's own bottom, one sheet with it: the card's colour, its sides and a hairline over it, its lower
-     corners, no gap under its bar (the foot's top padding and rule go), and the play turned into a ⌄, since a press folds the
+     corners, no gap under its bar (the foot's top padding, rule and band go), and the play turned into a ⌄, since a press folds the
      card; hovered, only the ⌄ lights. The lab's computed values (LAB PARITY against 3987, e2e/journeys/belt-avatar.spec.ts).
      The line steps its size down instead of cutting (`_fitGoalLine`) */
-  .ng-acctwrap:has(>.ng-goal[data-practicing]){padding-top:0;border-top:0;}
+  .ng-acctwrap:has(>.ng-goal[data-practicing]){padding-top:0;border-top:0;background:none;}
   .ng-goal[data-practicing] .ng-goal-go,.ng-goal[data-practicing] .ng-goal-go:hover{border-color:rgba(150,170,210,.16);border-top-color:rgba(150,170,210,.1);border-radius:0 0 12px 12px;background:#0b0d18;}
   .ng-goal[data-practicing] .ng-goal-play svg{display:none;}
   .ng-goal[data-practicing] .ng-goal-play::before{content:"";width:8px;height:8px;border-right:1.7px solid currentColor;border-bottom:1.7px solid currentColor;transform:translateY(-2px) rotate(45deg);}
