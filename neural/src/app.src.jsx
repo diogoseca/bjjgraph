@@ -13008,7 +13008,10 @@ class Component extends DCLogic {
     let left = Math.round(r.left + r.width / 2 - w / 2);
     left = Math.max(8, Math.min(left, vw - w - 8));
     let top = Math.round(r.top - h - 8);           // prefer ABOVE: the + often sits low on screen
-    if (top < 8) top = Math.round(r.bottom + 8);   // no room -> below
+    // ABOVE WHILE IT FITS UNDER THE INSET, the 8 px gap to the anchor giving way first (v1.401.0: the drawer's two-tier foot
+    // left a long list's last row, scrolled to the list's middle at 390x631, 4 px short of the 8 px gap, and the menu flipped
+    // below over the hand's cards; lists-menu.spec.ts "the menu ends whole on screen for a long list's LAST row")
+    if (top < 8) top = r.top - h >= 8 ? 8 : Math.round(r.bottom + 8);   // no room -> below
     // IT MUST NOT COVER THE OPTION HAND. The + it hangs off is often ON an option card, and a
     // menu over the tray does not merely look wrong: at z:90 it OWNS those taps, so the card the
     // user reaches for next delivers its click to a "New list" row instead. (Caught by
