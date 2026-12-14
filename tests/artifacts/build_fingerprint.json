@@ -1,5 +1,16 @@
 {
  "_meta": {
+  "app_provenance": {
+   "command": "npm run regenerate:neural",
+   "esbuild": "0.27.0",
+   "git_head": "4abed61433da0fd3ad2d56578ad94194cb99133b",
+   "inputs": {
+    "tree": "0f46c4f64f4e6da9ec7eb6ca2f5645d0b7bdd147"
+   },
+   "package_version": "1.402.0",
+   "rows_from": "neural/dist",
+   "schema": "app-assets-rebuild-v2"
+  },
   "capture_tree": "/home/user/bjj-orchestrator/scratch/shared/clip1/capture/capcl1-3b8360b8c/pr-clip1-3b8360b8c",
   "content_provenance": {
    "capture_git_head": "3b8360b8ce18684b0f33d441c773a6de49e64fa7",
@@ -78,7 +89,7 @@
    },
    "static/neural/app/gameplan.js": {
     "bytes": 80837,
-    "sha256": "559fa0a8ae6170228e3368da310c6cfb573683ef52dad95e7598faa79e6ebee6"
+    "sha256": "91b21e0195ab833e04438160380e9c58f2fd948456033103c971a83685766928"
    },
    "static/neural/app/mastery-gold.js": {
     "bytes": 892,
