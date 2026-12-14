@@ -26624,6 +26624,38 @@ marked for a line nobody saw, finding 3 above); fixed, so a mark again means a l
   the cog's icon out of the template: -250 B gzip; the cog would be an empty button until it lands, or go (the badge opens
   the same menu): the owner's call. None is needed for the 399,700 limit (790 B of room); D1 is the one that costs nothing a
   player sees.
-- **Docs.** docs/Neural.md 74,012 chars (its ceiling 74,017: 5 under; never raised). This archive 2,345,667 chars with this section,
-  +32,629 over dev's ceiling 2,313,038 (2,333,756 before it, +20,718: the v1.401.0 entry as the first round left it, with this
-  round's three corrections); no docs ceiling raised, as ruled: the over is this entry's own narrative, the orchestrator's call.
+- **Docs.** docs/Neural.md 74,017 chars (its ceiling 74,017: at it; never raised). This archive 2,482,218 chars with this section,
+  +19,180 over dev v1.399.3's ceiling 2,463,038 and 30,820 under the 2,513,038 this branch raised it to, once, by +50,000 in its own
+  commit (D-316, the orchestrator's ruling: the merge with dev v1.399.3 put it at 2,478,319). On 8 Dec, at 2,345,667 against dev's
+  ceiling then, 2,313,038 (2,333,756 before that round's section, +20,718: the v1.401.0 entry as the first round left it, with that
+  round's three corrections), no docs ceiling was raised, as ruled: the over was this entry's own narrative, the orchestrator's call.
+
+**This round (14 Dec 2026): merged with dev v1.399.3; D2's fall-through; the figures and the runs on that dev.** Merged origin/dev
+2a6695db1 (v1.399.3: PR #528, every app bundle at esbuild target es2020; PR #525, v1.399.2, practice landings) as a real merge,
+cde838ba7: five conflicts, none replayed by rerere. package.json and its lockfile keep 1.401.0; build.mjs and game-bundles.mjs
+take dev's es2020 (`NG_BUNDLE_TARGET`) on every build, this branch's belt-art.js build included (tests/build_target.test.mjs
+green), with this branch's charset utf8 kept (mastery-gold, belt-art, reader, game-bundles' common); this archive takes dev's
+v1.399.2 and v1.399.3 entries, then this entry whole; app.src.jsx, dev's four specs (one new), the units and the fingerprint
+merged clean (its app rows re-seeded last); the archive's ceiling +50,000 in its own commit (Docs, above). D2'S FALL-THROUGH (LAB BELT
+SEARCH, item 3): the drawer waiting for its sheet took no press by giving the drawer itself `pointer-events:none` as well as its
+contents, so a press inside its box went through to the map, whose press shuts an open drawer (UXLAB #25). Measured on the
+merge, belt-art.js held: e2e/journeys/foot-wait-press.spec.ts (new) red at 1440x900 by mouse and 390x844 by touch, at "the
+drawer stays open" (elementFromPoint: the <canvas>). The shield (helmet.html: the waiting drawer keeps its own pointer events,
+its contents take none, and its pointerdown stops at it, `attachInput`'s overlay stop): green at both. The mutant (the shield
+removed in helmet.html, built, the served neural.css sha256 94670c0a…, the unshielded build's own): red at the same claim, the
+source restored (cmp). The shield costs −26 B raw / −4 B gzip (neural.css; neural.js byte-identical). Three comments in
+app.src.jsx that still named fields d69fb8efa removed (`_paneTransition`, `_bgAutoPaused`, `_currentDeckKey`) say they are
+gone. The stopped run's answer-mode and gameplan-study-live edits (a wait for `data-foot-wait` before a press) are dropped:
+dev's two files ran 66 of 66 on the shielded build (once, then twice over), so the cause they named was not measured here;
+gameplan-study-live :126/:219 (dev's PLAN3 intermittent) did not show. belt-avatar's "the player opens the sidebar" read the
+open foot inside D2's wait (its press on the player is the boot's first, which asks for belt-art.js): 1 red in 7, the disc at
+(13, 834), not (17, 840); it now reads the foot once the drawer shows (belt-art.js 1.5 s late: the old read red 2 of 2, the new
+green 2 of 2). FIGURES (check_payload_budget.py on clean builds, `npm run dev:neural:app`, the served wire equal to neural/dist;
+dev 2a6695db1 built the same way beside it): eager 396,696 B gzip (dev 394,327: +2,369; 3,004 B under this round's 399,700),
+eager raw 1,515,143 B (dev 1,507,688); deferred 592,410 B raw (dev 582,552: +9,858, belt-art.js 9,974, reader.js +14, the
+charset −130), the ceiling stepped to it in its own commit, 7,590 B under the owner's 600,000; payload-first-hand core
+416,073 B (dev 413,617: +2,456; 7,136 B under 423,209), its total 449,143 B gzip (dev 446,687). RUNS (the local config on its
+own port, one worker, each under the build lock): the 26 spec files this branch changes against dev (foot-wait-press among
+them) in four slices, 463 tests: 458 passed, 4 skipped (esc-leaves-roll's own, at 390x631), 1 red (belt-avatar's, above; the
+file 11 of 11 after); answer-mode and gameplan-study-live 66 of 66; `npm run test:units` 2,253 of 2,253; `npm run ci:validate
+-- --keep-going` 29 replayed, 27 passed, red only the actionlint pair (no actionlint binary on this machine).
