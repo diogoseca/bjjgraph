@@ -172,9 +172,10 @@
      lab's `.mxp-go`: filter none, where the logo and the search keep theirs), is lit .06 under the mouse and pressed to 0.95
      (#26); the map's disc wears a 1 px ring and no glow (#11's `.mxp-av`; the foot's keeps #10's glow). */
   .ng-mapyou{position:absolute;z-index:7;left:var(--ng-you-x);bottom:calc(var(--ng-you-pb) - 8px);width:var(--ng-you-row);height:calc(8px + var(--ng-you-row) + var(--ng-you-gap) + 1px + 44px);pointer-events:none;transition:opacity .25s;}
-  .ng-mapyou[data-crowd]{opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s;}
-  /* ...and out of reach at once: while it fades a press is the control's that took the corner, never the player's */
-  .ng-mapyou[data-crowd] button{pointer-events:none!important;}
+  .ng-mapyou[data-crowd],.ng-mapyou[data-yield]{opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s;}
+  /* ...and out of reach at once: while it fades a press is the control's that took the corner, never the player's.
+     `data-yield` (v1.401.0): a hovered pair's name stands on the corner (`_paintMapYou`) */
+  .ng-mapyou[data-crowd] button,.ng-mapyou[data-yield] button{pointer-events:none!important;}
   .ng-mapyou button{position:absolute;padding:0;border:0;background:transparent;cursor:pointer;-webkit-tap-highlight-color:transparent;}
   .ng-mapyou-me{left:0;bottom:0;width:var(--ng-you-row);height:calc(var(--ng-you-row) + 8px);border-radius:12px;}
   .ng-mapyou-me:active{transform:scale(.97);}

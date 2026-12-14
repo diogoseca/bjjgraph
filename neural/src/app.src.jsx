@@ -10277,6 +10277,10 @@ class Component extends DCLogic {
   _paintMapYou() {
     const el = this.mapYouRef?.current; if (!el || this.deckShown) return;
     const me = el.getBoundingClientRect(); if (!me.width) return;
+    // a hovered pair's name standing on the corner in the frame last drawn (the name pass, `clear`): the player steps out
+    // without moving the index's seam (`data-yield`, not `data-crowd`: the index keeps its place, so the name keeps its own)
+    const give = !!this._nameOnYou;
+    if (el.hasAttribute("data-yield") !== give) el.toggleAttribute("data-yield", give);
     const H = this.H || window.innerHeight, op = this.optionsRef.current;
     const hits = (node) => {
       if (!node?.isConnected) return false;
@@ -26046,7 +26050,7 @@ class Component extends DCLogic {
       // and `_syncSeatStars` closed the menu with the star (a press opened it, the next frame shut it; v1.279.0 kept it open).
       // Every other name still keeps clear of the menu, and a star whose label goes for any other reason (the seat changing,
       // other paint) is still removed with its menu, so a menu is never left open over a position that is no longer the seat.
-      if (r.width > 0 && r.height > 0 && cs.display !== "none" && cs.visibility !== "hidden" && o >= 0.05) blocks.push({ l: r.left - cv.left, r: r.right - cv.left, t: r.top - cv.top, b: r.bottom - cv.top, el, o, cv, pick: el === this._pickEl && !!this._pickAnchor?.hasAttribute("data-seat-star") });
+      if (r.width > 0 && r.height > 0 && cs.display !== "none" && cs.visibility !== "hidden" && o >= 0.05) blocks.push({ l: r.left - cv.left, r: r.right - cv.left, t: r.top - cv.top, b: r.bottom - cv.top, el, o, cv, pick: el === this._pickEl && !!this._pickAnchor?.hasAttribute("data-seat-star"), you: el === this.mapYouRef?.current });
     }
     return { blocks, l: this._paneLayout().left, r: this.W, b: this.H, v: blocks.map((b) => [b.l, b.t, b.r, b.b].map(Math.round)).join(";") };
   }
@@ -26199,6 +26203,7 @@ class Component extends DCLogic {
   draw() {
     const ctx = this.ctx; if (!ctx || !this.nodes) return;
     this._frameN = (this._frameN || 0) + 1;   // (what is asked once a frame: `_czWay`)
+    this._nameOnYou = false;   // set by this frame's name pass when a hovered pair's name stands on the player's corner
     this._warmMapPaint();
     const W = this.W, H = this.H, dpr = this.dpr;
     // A directed arrival lights the chosen seat from the pick, without focusing or dealing it before enterLand.
@@ -26842,7 +26847,11 @@ class Component extends DCLogic {
       const widRole = (f, s, on) => { spaced(on); const w = wid(f, s); spaced(false); return w; };
       // `own` (v1.281.1, STAR3, the reader of #422's D1, ruled): only the group whose OWN star opened the list menu does not count
       // the menu (STAR2's `pick`); every other pointer label keeps clear of it, as move names do
-      const clear = (l, r, t, b, own) => l >= NB.l + 4 && r <= W - 4 && t >= 4 && b <= H - 4 && !claims.concat(NB.blocks).some((q) => !(q.pick && own) && l < q.r + 3 && r > q.l - 3 && t < q.b + 3 && b > q.t - 3);
+      // THE MAP'S PLAYER GIVES WAY TO THE POINTER'S NAME (v1.401.0, hover-lights.spec.ts "Mount's page…"): its corner box is not
+      // counted here (`you`), so a hovered pair beside it keeps the side that is clear of everything else (at 1440 on Mount's
+      // page, Elbow Escape from Back's name had been mirrored onto the article, its star under the page's text), and the
+      // player steps out while that name stands within 8 px of it (`_nameOnYou`, read by `_paintMapYou`: `data-yield`)
+      const clear = (l, r, t, b, own) => l >= NB.l + 4 && r <= W - 4 && t >= 4 && b <= H - 4 && !claims.concat(NB.blocks).some((q) => !(q.pick && own) && !q.you && l < q.r + 3 && r > q.l - 3 && t < q.b + 3 && b > q.t - 3);
       const side = (x0, w, t, b, x1, own) => clear(x0, x0 + w, t, b, own) || !clear(x1 - w, x1, t, b, own) ? x0 : x1 - w;
       // THE POSITION'S OWN NAME (v1.280.0, POSNAME; narrowed by GOLD1-R1, ruled: "refused ONLY where it would be under paint
       // that hides it (the rule `_hides` already knows, from #414) or cut by the screen. A control's box that paints nothing
@@ -27116,6 +27125,7 @@ class Component extends DCLogic {
         // else stands in for it); the pointer's group mirrors once as before (`side`)
         const ox = focused ? place(sx + hw2 + 11, Math.min(gw, Math.max(60, W - sx - hw2 - 23)), gt, gb, sx - hw2 - 11) : side(sx + hw2 + 11, gw, gt, gb, sx - hw2 - 11, this._pickAnchor?.getAttribute("data-seat-star") === String(act.idx));
         if (ox == null) { this._lastPairLabel = null; return true; }
+        if (!focused && NB.blocks.some((q) => q.you && ox < q.r + 8 && ox + gw > q.l - 8 && gt < q.b + 8 && gb > q.t - 8)) this._nameOnYou = true;
         const gMaxW = Math.max(60, ox > sx ? W - ox - 12 : sx - hw2 - 11 - ox);
         // in flight (OPEN1): laid out and claimed here, as always; drawn by `drawTravel`, on its way here
         const tr = focused && trav, put = (t, x, y) => { if (!tr) ctx.fillText(t, x, y); };

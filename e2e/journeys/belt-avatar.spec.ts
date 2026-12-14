@@ -44,6 +44,14 @@ import { journey, masterListSeam } from "../dsl"
  *   E10 the retry asks the same URL again (`&retry=N` dropped from `_ensureBeltArt`)
  *                                                                      → "a failed load … is asked again" ("the drawer's opening asks
  *                                                                         again, and the request goes out")
+ *   7. THE PLAYER GIVES WAY TO A HOVERED PAIR'S NAME (v1.401.0's fix round; the orchestrator's ruling on hover-lights:666, "the
+ *      map's player must give way"): at 1440 on Mount's page the mouse rests on Elbow Escape from Back's orb, next to the
+ *      corner; its name keeps the side clear of the page (dev's side), its star is the press under its centre, and the player
+ *      steps out while the name stands there (`data-yield`), back once the mouse leaves. Before the fix the name was mirrored
+ *      onto the article, its star under the page's text (hover-lights "Mount's page…" red on CI, run 49346119723).
+ *   H1 the player's box counted against the pointer's name again (`clear` without `!q.you`)
+ *                                                                      → here at "its star is the press", and hover-lights:666
+ *   H2 the player never yields (`_paintMapYou` without `data-yield`)   → here at "the player steps out"
  */
 
 type W = any
@@ -119,6 +127,62 @@ test("the player opens the sidebar: on the foot avatar's very spot, and its pres
   expect(open.disc, "on the very spot of the foot's avatar (#13)").toEqual(shut.disc)
   expect(shut.play[0] + shut.play[2] / 2, "the map's play is centred over the avatar").toBe(shut.disc[0] + shut.disc[2] / 2)
   expect(shut.play[1] + shut.play[3] / 2, "at the height of the foot's play (#30)").toBe(open.play[1] + open.play[3] / 2)
+})
+
+test("the player gives way to a hovered pair's name: on Mount's page at 1440, Elbow Escape from Back's name keeps the clear side and its star takes the press", async ({ page }) => {
+  const j = journey(page)
+  await j.boot("/Positions/Mount")
+  await expect.poll(async () => { await j.advance(200); return page.evaluate(() => (window as W).__neural._reader?.root?.dataset.readerReady) },
+    { message: "premise: the URL's page is read", timeout: 20_000 }).toBe("true")
+  await j.readerLayoutSettled()
+  await j.advance(2500)
+  const cam = () => page.evaluate(() => { const a = (window as W).__neural; return [a.cam.cx, a.cam.cy, a.cam.vw, a.W / a.cam.vw] })
+  await expect.poll(async () => {
+    const a = await cam(); await j.advance(300); const b = await cam()
+    return Math.max(Math.abs(b[0] - a[0]) * b[3], Math.abs(b[1] - a[1]) * b[3], Math.abs(b[2] / a[2] - 1) * 1e4) < 0.05
+  }, { timeout: 30_000, message: "premise: the camera at rest" }).toBe(true)
+  const orb = await page.evaluate(() => {
+    const a = (window as W).__neural, rect = a.canvas.getBoundingClientRect(), s = a.W / a.cam.vw, n = a.nodes.find((x: W) => x.t === "Elbow Escape from Back")
+    if (!n) return null
+    const x = rect.left + a.W / 2 + (n.x - a.cam.cx) * s, y = rect.top + a.H / 2 + (a._LY(n) - a.cam.cy) * s
+    const you = document.querySelector("[data-map-you]")!.getBoundingClientRect()
+    return { idx: n.idx, x, y, canvas: document.elementFromPoint(x, y) === a.canvas, near: x - you.right < 160 && y > you.top - 40 }
+  })
+  expect(orb && [orb.canvas, orb.near], "premise: Elbow Escape from Back's orb is on the map, next to the player's corner").toEqual([true, true])
+  await page.mouse.move(orb!.x, orb!.y)
+  await j.advance(100)
+  await expect(page.locator(`[data-seat-star="${orb!.idx}"]`), "its name is up, with its star").toHaveCount(1)
+  await j.advance(400)
+  const read = await page.evaluate((i) => {
+    const st = document.querySelector(`[data-seat-star="${i}"]`) as HTMLElement, r = st.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2
+    const top = document.elementFromPoint(x, y) as HTMLElement | null, you = document.querySelector("[data-map-you]") as HTMLElement
+    return { star: !!top && (top === st || st.contains(top)), under: top ? top.tagName.toLowerCase() + "." + String(top.className).slice(0, 30) : "none",
+      hover: (window as W).__neural._hover?.idx ?? -1, yield: you.hasAttribute("data-yield"), shown: getComputedStyle(you).visibility }
+  }, orb!.idx)
+  expect(read.hover, "the pair is hovered").toBe(orb!.idx)
+  expect(read.star, `its star is the press under its centre (${read.under})`).toBe(true)
+  expect(read.yield, "the player steps out while the name stands on its corner").toBe(true)
+  await expect.poll(() => page.evaluate(() => getComputedStyle(document.querySelector("[data-map-you]")!).visibility), { message: "…and is gone once its fade ends (0.2 s)" }).toBe("hidden")
+  // the mouse onto bare map (the canvas owns the point and the app's picker finds no node there: hover-lights' `emptyPoint`)
+  const bare = await page.evaluate(() => {
+    const a = (window as W).__neural, R = a._viewRect(), c = a.canvas.getBoundingClientRect(), keep = a._hover
+    try {
+      for (let y = R.top + 120; y < R.top + R.height - 120; y += 19) for (let x = R.left + 120; x < R.left + R.width - 120; x += 23) {
+        if (document.elementFromPoint(c.left + x, c.top + y) !== a.canvas) continue
+        a._hover = null; a._updateHover({ type: "probe", clientX: c.left + x, clientY: c.top + y, pointerType: "mouse" })
+        if (!a._hover) return { x: c.left + x, y: c.top + y }
+      }
+    } finally { a._hover = keep }
+    return null
+  })
+  expect(bare, "premise: a point of bare map").not.toBeNull()
+  await page.mouse.move(bare!.x, bare!.y, { steps: 4 })
+  await j.advance(600)
+  expect(await page.evaluate(() => (window as W).__neural._hover?.idx ?? -1), "premise: the mouse is on bare map, nothing hovered").toBe(-1)
+  await expect.poll(async () => {
+    await j.advance(100)
+    return page.evaluate(() => { const you = document.querySelector("[data-map-you]") as HTMLElement; return [you.hasAttribute("data-yield"), getComputedStyle(you).visibility] })
+  }, { message: "the mouse gone, the player is back", timeout: 10_000 }).toEqual([false, "visible"])
 })
 
 test("the play opens Master the game, and the slab says a real practice count", async ({ page }) => {
