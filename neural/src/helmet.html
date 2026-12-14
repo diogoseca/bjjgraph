@@ -121,7 +121,10 @@
   .ng-you-av{position:relative;flex:none;display:block;width:var(--ng-you-row);height:var(--ng-you-row);}
   .ng-you-av .ng-badge-av{position:absolute;z-index:2;left:5px;top:0;width:38px;height:38px;padding-bottom:6px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#4a6cff,#9a5cff);color:#fff;font:700 15px/1 "Plus Jakarta Sans",sans-serif;box-shadow:0 0 0 1px rgba(0,0,0,.32),0 0 3px 1px rgba(0,0,0,.3);transition:filter .15s;}
   /* THE MAP'S PLAYER AND PLAY (#11, #13, #26, #29, #30): the corner's seat (`[data-map-you]`, its box kept whether it shows or not),
-     under the drawer (z 7 < 8), the play in the map icons' style. `data-crowd`: something else holds the corner (`_paintMapYou`). */
+     under the drawer (z 7 < 8), the play an outline glyph like the map icons' (#29). `data-crowd`: something else holds the corner
+     (`_paintMapYou`). LAB PARITY at 390x631 (v1.401.0, the lab's computed values): the play has no shadow under its glyph (the
+     lab's `.mxp-go`: filter none, where the logo and the search keep theirs), is lit .06 under the mouse and pressed to 0.95
+     (#26). */
   .ng-mapyou{position:absolute;z-index:7;left:var(--ng-you-x);bottom:calc(var(--ng-you-pb) - 8px);width:var(--ng-you-row);height:calc(8px + var(--ng-you-row) + var(--ng-you-gap) + 1px + 44px);pointer-events:none;transition:opacity .25s;}
   .ng-mapyou[data-crowd]{opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s;}
   /* ...and out of reach at once: while it fades a press is the control's that took the corner, never the player's */
@@ -130,9 +133,10 @@
   .ng-mapyou-me{left:0;bottom:0;width:var(--ng-you-row);height:calc(var(--ng-you-row) + 8px);border-radius:12px;}
   .ng-mapyou-me:active{transform:scale(.97);}
   .ng-mapyou-me .ng-you-av{position:absolute;left:0;top:0;}
-  .ng-mapyou-play{left:calc((var(--ng-you-row) - 44px) / 2);bottom:calc(8px + var(--ng-you-row) + var(--ng-you-gap) + 1px);width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#cbd4e6;filter:drop-shadow(0 1px 3px rgba(0,0,0,.7));transition:background .14s,color .14s;}
+  .ng-mapyou-play{left:calc((var(--ng-you-row) - 44px) / 2);bottom:calc(8px + var(--ng-you-row) + var(--ng-you-gap) + 1px);width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#cbd4e6;transition:opacity .2s,filter .15s,transform .15s;}
   .ng-mapyou-play svg{display:block;margin-left:1px;width:22px;height:22px;}
-  .ng-mapyou-play:hover{background:rgba(255,255,255,.07);color:#fff;}
+  .ng-mapyou-play:hover{background:rgba(255,255,255,.06);color:#fff;}
+  .ng-mapyou-play:active{transform:scale(.95);}
   /* SAVE1 (v1.301.3): THE SAVE LINES (`_saveLineFor`). One quiet line, a faint weave for texture, its Save and its ✕ each a
      44 px target. In the foot the belt's line stands over the badge's row (belt-art.css, `.ng-acctwrap>[data-save-line]`); the badge's own line
      went with UXLAB #81 (v1.401.0 here, as the reader's v1.390.0). */
