@@ -1,0 +1,840 @@
+{
+ "note": "LOSS4 (v1.402.0): tests/artifacts/_loss4_measure.mjs --write. Each player's first 20 new things at λ 0 and λ 1, and FLOW's win / loss / runs-out (H 11) after learning them, from standing and two ground starts. Content edits move it: run the script again and say what moved.",
+ "constant": 1,
+ "players": {
+  "gi new": {
+   "order": "worth",
+   "value": "ok",
+   "appLam": 1,
+   "learned": {
+    "cards": 0,
+    "decks": 0,
+    "moves": 0
+   },
+   "moved": 16,
+   "new": 4,
+   "lists": {
+    "0": [
+     "Pull Guard from Standing (move, Standing Position|Bottom)",
+     "Level Change Takedown (move, Standing Position|Bottom)",
+     "Standing Position|Bottom (card)",
+     "Standing Position|Bottom (card)",
+     "Cross Collar Choke from Closed Guard (move, Closed Guard|Bottom)",
+     "Scissor Sweep (move, Closed Guard|Bottom)",
+     "Closed Guard|Bottom (card)",
+     "Closed Guard|Bottom (card)",
+     "Guard Pull (move, Standing Position|Top)",
+     "Arm Drag (move, Standing Position|Top)",
+     "Standing Position|Top (card)",
+     "Standing Position|Top (card)",
+     "Kimura from Side Control (move, Side Control|Top)",
+     "Americana from Side Control (move, Side Control|Top)",
+     "Kimura from Side Control|Attacker (card)",
+     "Kimura from Side Control|Attacker (card)",
+     "Rear Naked Choke from Back Control (move, Back Control|Top)",
+     "Bow and Arrow Choke from Back Control (move, Back Control|Top)",
+     "Rear Naked Choke from Back Control|Attacker (card)",
+     "Rear Naked Choke from Back Control|Attacker (card)"
+    ],
+    "1": [
+     "Pull Guard from Standing (move, Standing Position|Bottom)",
+     "Level Change Takedown (move, Standing Position|Bottom)",
+     "Standing Position|Bottom (card)",
+     "Standing Position|Bottom (card)",
+     "Elbow Escape to Guard (move, Side Control|Bottom)",
+     "Shrimp Escape (move, Side Control|Bottom)",
+     "Side Control|Bottom (card)",
+     "Side Control|Bottom (card)",
+     "Cross Collar Choke from Closed Guard (move, Closed Guard|Bottom)",
+     "Scissor Sweep (move, Closed Guard|Bottom)",
+     "Closed Guard|Bottom (card)",
+     "Closed Guard|Bottom (card)",
+     "Guard Pull (move, Standing Position|Top)",
+     "Arm Drag (move, Standing Position|Top)",
+     "Standing Position|Top (card)",
+     "Standing Position|Top (card)",
+     "Kimura from Side Control (move, Side Control|Top)",
+     "Americana from Side Control (move, Side Control|Top)",
+     "Kimura from Side Control|Attacker (card)",
+     "Kimura from Side Control|Attacker (card)"
+    ]
+   },
+   "starts": {
+    "standing-position": {
+     "0": {
+      "win": 0.5749961464165587,
+      "loss": 0.18309610808985463,
+      "out": 0.24190774549358665
+     },
+     "1": {
+      "win": 0.5754560868371064,
+      "loss": 0.16926502469137134,
+      "out": 0.2552788884715223
+     },
+     "before": {
+      "win": 0.5161315679159862,
+      "loss": 0.21252644854894195,
+      "out": 0.2713419835350718
+     }
+    },
+    "closed-guard": {
+     "0": {
+      "win": 0.5730517814137341,
+      "loss": 0.20985597565363973,
+      "out": 0.21709224293262613
+     },
+     "1": {
+      "win": 0.5745478063392607,
+      "loss": 0.19793409240425153,
+      "out": 0.22751810125648775
+     },
+     "before": {
+      "win": 0.5320586468650541,
+      "loss": 0.2276403953285152,
+      "out": 0.24030095780643068
+     }
+    },
+    "side-control": {
+     "0": {
+      "win": 0.549859768859543,
+      "loss": 0.25056533204325737,
+      "out": 0.1995748990971996
+     },
+     "1": {
+      "win": 0.567460371179152,
+      "loss": 0.21673915484488465,
+      "out": 0.2158004739759633
+     },
+     "before": {
+      "win": 0.524781180891332,
+      "loss": 0.2583072094945354,
+      "out": 0.21691160961413264
+     }
+    }
+   },
+   "more": {
+    "0": [
+     "Side Control|Top",
+     "Closed Guard|Bottom",
+     "Standing Position|Top",
+     "Mount|Top",
+     "Standing Position|Bottom",
+     "Half Guard|Top",
+     "Back Control|Top",
+     "Half Guard|Bottom",
+     "Side Control|Bottom",
+     "Open Guard|Top"
+    ],
+    "1": [
+     "Side Control|Top",
+     "Closed Guard|Bottom",
+     "Standing Position|Top",
+     "Side Control|Bottom",
+     "Standing Position|Bottom",
+     "Mount|Top",
+     "Half Guard|Top",
+     "Half Guard|Bottom",
+     "Closed Guard|Top",
+     "Open Guard|Bottom"
+    ],
+    "moved": 5,
+    "new": 2
+   }
+  },
+  "gi 2w": {
+   "order": "worth",
+   "value": "ok",
+   "appLam": 1,
+   "learned": {
+    "cards": 141,
+    "decks": 55,
+    "moves": 139
+   },
+   "moved": 20,
+   "new": 16,
+   "lists": {
+    "0": [
+     "Sickle Sweep (move, De La Riva Guard|Bottom)",
+     "Single Leg X Entry (move, De La Riva Guard|Bottom)",
+     "De La Riva Guard|Bottom (card)",
+     "De La Riva Guard|Bottom (card)",
+     "Arm Triangle from High Mount (move, High Mount|Top)",
+     "Americana from High Mount (move, High Mount|Top)",
+     "High Mount|Top (card)",
+     "High Mount|Top (card)",
+     "North-South Choke from North-South (move, North-South|Top)",
+     "Americana from North-South (move, North-South|Top)",
+     "North-South|Top (card)",
+     "North-South|Top (card)",
+     "Flower Sweep (move, Closed Guard|Bottom)",
+     "Loop Choke from Closed Guard (move, Closed Guard|Bottom)",
+     "Guard Opening Sequence|Defender (card)",
+     "Guard Opening Sequence|Defender (card)",
+     "Loop Choke from Half Guard (move, Half Guard|Top)",
+     "Leg Weave Pass (move, Half Guard|Top)",
+     "Half Guard to Back Take|Defender (card)",
+     "Half Guard to Back Take|Defender (card)"
+    ],
+    "1": [
+     "Frame from Side Control (move, Side Control|Bottom)",
+     "Ghost Escape from Side Control (move, Side Control|Bottom)",
+     "Kimura from Side Control|Defender (card)",
+     "Kimura from Side Control|Defender (card)",
+     "Trap and Roll from Mount (move, Mount|Bottom)",
+     "Bridge and Roll (move, Mount|Bottom)",
+     "Mount|Bottom (card)",
+     "Mount|Bottom (card)",
+     "Hand Fighting from Back (move, Back Control|Bottom)",
+     "Hip Escape from Back Control (move, Back Control|Bottom)",
+     "Back Control|Bottom (card)",
+     "Back Control|Bottom (card)",
+     "Sickle Sweep (move, De La Riva Guard|Bottom)",
+     "Single Leg X Entry (move, De La Riva Guard|Bottom)",
+     "De La Riva Guard|Bottom (card)",
+     "De La Riva Guard|Bottom (card)",
+     "Arm Extraction (move, Mounted Triangle|Bottom)",
+     "Frame and Escape Mounted Triangle (move, Mounted Triangle|Bottom)",
+     "Mounted Triangle|Bottom (card)",
+     "Mounted Triangle|Bottom (card)"
+    ]
+   },
+   "starts": {
+    "standing-position": {
+     "0": {
+      "win": 0.7976236795498697,
+      "loss": 0.08027247286691849,
+      "out": 0.12210384758321183
+     },
+     "1": {
+      "win": 0.7954889975274484,
+      "loss": 0.0761545651162613,
+      "out": 0.12835643735629032
+     },
+     "before": {
+      "win": 0.7913674765581088,
+      "loss": 0.08211797868262208,
+      "out": 0.12651454475926913
+     }
+    },
+    "closed-guard": {
+     "0": {
+      "win": 0.8226388906088803,
+      "loss": 0.08010183086728276,
+      "out": 0.09725927852383695
+     },
+     "1": {
+      "win": 0.8194611367472013,
+      "loss": 0.077364236752809,
+      "out": 0.10317462649998967
+     },
+     "before": {
+      "win": 0.8164287943715878,
+      "loss": 0.08188998664332742,
+      "out": 0.10168121898508481
+     }
+    },
+    "side-control": {
+     "0": {
+      "win": 0.7618756497399415,
+      "loss": 0.12985180184194978,
+      "out": 0.10827254841810874
+     },
+     "1": {
+      "win": 0.7667202070856746,
+      "loss": 0.11790364544064248,
+      "out": 0.11537614747368295
+     },
+     "before": {
+      "win": 0.7568939013033933,
+      "loss": 0.13110968294630948,
+      "out": 0.11199641575029723
+     }
+    }
+   },
+   "more": {
+    "0": [
+     "Half Guard|Top",
+     "Back Control|Top",
+     "Mount|Top",
+     "High Mount|Top",
+     "Kesa Gatame|Top",
+     "S Mount|Top",
+     "Technical Mount|Top",
+     "Clinch|Top",
+     "Mount|Bottom",
+     "Armbar from Armbar Control|Attacker"
+    ],
+    "1": [
+     "Half Guard|Top",
+     "Back Control|Top",
+     "Mount|Top",
+     "Mount|Bottom",
+     "Back Control|Bottom",
+     "Front Headlock|Bottom",
+     "Turtle|Bottom",
+     "High Mount|Top",
+     "Clinch|Top",
+     "Kesa Gatame|Top"
+    ],
+    "moved": 7,
+    "new": 3
+   }
+  },
+  "gi 6w": {
+   "order": "worth",
+   "value": "ok",
+   "appLam": 1,
+   "learned": {
+    "cards": 433,
+    "decks": 137,
+    "moves": 407
+   },
+   "moved": 20,
+   "new": 20,
+   "lists": {
+    "0": [
+     "Kimura from High Mount (move, High Mount|Top)",
+     "High Mount to S Mount (move, High Mount|Top)",
+     "Kimura from High Mount|Attacker (card)",
+     "Kimura from High Mount|Attacker (card)",
+     "Sweep from Knee Shield (move, Knee Shield Half Guard|Bottom)",
+     "Knee Shield Half Guard to Z-Guard (move, Knee Shield Half Guard|Bottom)",
+     "Sweep from Knee Shield|Attacker (card)",
+     "Sweep from Knee Shield|Attacker (card)",
+     "Arm Triangle from Ushiro Kesa Gatame (move, Ushiro Kesa Gatame|Top)",
+     "North-South Choke from Ushiro Kesa Gatame (move, Ushiro Kesa Gatame|Top)",
+     "Ushiro Kesa Gatame|Top (card)",
+     "Ushiro Kesa Gatame|Top (card)",
+     "Kesa Gatame to Ushiro Kesa Gatame (move, Kesa Gatame|Top)",
+     "Belly Down Armbar from Kesa Gatame (move, Kesa Gatame|Top)",
+     "Kesa Gatame to Ushiro Kesa Gatame|Attacker (card)",
+     "Kesa Gatame to Ushiro Kesa Gatame|Attacker (card)",
+     "Overhook Pass to Side Control (move, Overhook Control|Top)",
+     "Anaconda Choke (move, Overhook Control|Top)",
+     "Overhook Control|Top (card)",
+     "Overhook Control|Top (card)"
+    ],
+    "1": [
+     "Heel Drag Escape (move, Mount|Bottom)",
+     "Mount Escape to Half Guard Back Take (move, Mount|Bottom)",
+     "Cross Collar Choke from Mount|Defender (card)",
+     "Cross Collar Choke from Mount|Defender (card)",
+     "Transition to Diamond Guard (move, Closed Guard|Bottom)",
+     "Kimura Sweep (move, Closed Guard|Bottom)",
+     "Can Opener from Closed Guard|Defender (card)",
+     "Can Opener from Closed Guard|Defender (card)",
+     "Half Guard to Demi Guard (move, Half Guard|Bottom)",
+     "Half Guard to K-Guard (move, Half Guard|Bottom)",
+     "Underhook Pass|Defender (card)",
+     "Underhook Pass|Defender (card)",
+     "Arm Drag Escape (move, Front Headlock|Bottom)",
+     "Roll Through to Reversal (move, Front Headlock|Bottom)",
+     "Arm in Guillotine from Front Headlock|Defender (card)",
+     "Arm in Guillotine from Front Headlock|Defender (card)",
+     "Push Knee and Reguard from Knee on Belly (move, Knee on Belly|Bottom)",
+     "Frame and Shrimp from Knee on Belly (move, Knee on Belly|Bottom)",
+     "Knee on Belly|Bottom (card)",
+     "Knee on Belly|Bottom (card)"
+    ]
+   },
+   "starts": {
+    "standing-position": {
+     "0": {
+      "win": 0.8694798865658939,
+      "loss": 0.04918400166928808,
+      "out": 0.081336111764818
+     },
+     "1": {
+      "win": 0.8696100411123984,
+      "loss": 0.04824346598157747,
+      "out": 0.08214649290602416
+     },
+     "before": {
+      "win": 0.8687248385041212,
+      "loss": 0.049327309104288904,
+      "out": 0.08194785239158991
+     }
+    },
+    "closed-guard": {
+     "0": {
+      "win": 0.8780029004623551,
+      "loss": 0.05636847415992621,
+      "out": 0.06562862537771871
+     },
+     "1": {
+      "win": 0.8782316649527524,
+      "loss": 0.055380296349550856,
+      "out": 0.06638803869769674
+     },
+     "before": {
+      "win": 0.8772792562558214,
+      "loss": 0.05651092822548948,
+      "out": 0.06620981551868915
+     }
+    },
+    "side-control": {
+     "0": {
+      "win": 0.8327443833153962,
+      "loss": 0.08935096762062321,
+      "out": 0.07790464906398055
+     },
+     "1": {
+      "win": 0.8330950330194196,
+      "loss": 0.08795808768295071,
+      "out": 0.07894687929762972
+     },
+     "before": {
+      "win": 0.831652996651609,
+      "loss": 0.08969520048941523,
+      "out": 0.0786518028589758
+     }
+    }
+   },
+   "more": {
+    "0": [
+     "Belly Down Armbar from Armbar Control|Attacker",
+     "Posture Recovery|Defender",
+     "Can Opener from Closed Guard|Defender",
+     "Darce Choke from Darce Control|Attacker",
+     "Stand Up in Closed Guard|Defender",
+     "Guillotine Choke from Guillotine Control|Attacker",
+     "Knee Slice from Closed Guard|Defender",
+     "Kimura from Armbar Control|Attacker",
+     "Elbow Escape to Guard|Defender",
+     "Underhook Pass|Defender"
+    ],
+    "1": [
+     "Can Opener from Closed Guard|Defender",
+     "Americana from Side Control|Defender",
+     "Posture Recovery|Defender",
+     "Arm Triangle from Side Control|Defender",
+     "Armbar from Side Control|Defender",
+     "Belly Down Armbar from Armbar Control|Attacker",
+     "Cross Collar Choke from Closed Guard|Defender",
+     "Rear Naked Choke from Back Control|Defender",
+     "Darce Choke from Darce Control|Attacker",
+     "Ezekiel Choke from Side Control|Defender"
+    ],
+    "moved": 10,
+    "new": 6
+   }
+  },
+  "nogi new": {
+   "order": "worth",
+   "value": "ok",
+   "appLam": 1,
+   "learned": {
+    "cards": 0,
+    "decks": 0,
+    "moves": 0
+   },
+   "moved": 13,
+   "new": 5,
+   "lists": {
+    "0": [
+     "Level Change Takedown (move, Standing Position|Bottom)",
+     "Takedown from Bottom (move, Standing Position|Bottom)",
+     "Standing Position|Bottom (card)",
+     "Standing Position|Bottom (card)",
+     "Arm Triangle from Side Control (move, Side Control|Top)",
+     "Kimura from Side Control (move, Side Control|Top)",
+     "Arm Triangle from Side Control|Attacker (card)",
+     "Arm Triangle from Side Control|Attacker (card)",
+     "Rear Naked Choke from Back Control (move, Back Control|Top)",
+     "Back Control Maintenance (move, Back Control|Top)",
+     "Rear Naked Choke from Back Control|Attacker (card)",
+     "Rear Naked Choke from Back Control|Attacker (card)",
+     "Arm Drag (move, Standing Position|Top)",
+     "Ankle Pick (move, Standing Position|Top)",
+     "Standing Position|Top (card)",
+     "Standing Position|Top (card)",
+     "Arm Drag to Back (move, Open Guard|Bottom)",
+     "Triangle Choke from Open Guard (move, Open Guard|Bottom)",
+     "Open Guard|Bottom (card)",
+     "Open Guard|Bottom (card)"
+    ],
+    "1": [
+     "Level Change Takedown (move, Standing Position|Bottom)",
+     "Takedown from Bottom (move, Standing Position|Bottom)",
+     "Standing Position|Bottom (card)",
+     "Standing Position|Bottom (card)",
+     "Elbow Escape to Guard (move, Side Control|Bottom)",
+     "Shrimp Escape (move, Side Control|Bottom)",
+     "Side Control|Bottom (card)",
+     "Side Control|Bottom (card)",
+     "Arm Triangle from Side Control (move, Side Control|Top)",
+     "Kimura from Side Control (move, Side Control|Top)",
+     "Arm Triangle from Side Control|Attacker (card)",
+     "Arm Triangle from Side Control|Attacker (card)",
+     "Arm Drag (move, Standing Position|Top)",
+     "Sprawl (move, Standing Position|Top)",
+     "Standing Position|Top (card)",
+     "Standing Position|Top (card)",
+     "Rear Naked Choke from Back Control (move, Back Control|Top)",
+     "Back Control Maintenance (move, Back Control|Top)",
+     "Rear Naked Choke from Back Control|Attacker (card)",
+     "Rear Naked Choke from Back Control|Attacker (card)"
+    ]
+   },
+   "starts": {
+    "standing-position": {
+     "0": {
+      "win": 0.5752105446856716,
+      "loss": 0.1764356012408101,
+      "out": 0.24835385407351834
+     },
+     "1": {
+      "win": 0.573645447741586,
+      "loss": 0.167039612424506,
+      "out": 0.259314939833908
+     },
+     "before": {
+      "win": 0.5148920033636397,
+      "loss": 0.20754989169694948,
+      "out": 0.2775581049394108
+     }
+    },
+    "closed-guard": {
+     "0": {
+      "win": 0.5490774954044517,
+      "loss": 0.20620649923097253,
+      "out": 0.24471600536457574
+     },
+     "1": {
+      "win": 0.5493253911287533,
+      "loss": 0.1962998826117937,
+      "out": 0.25437472625945295
+     },
+     "before": {
+      "win": 0.5252266536907712,
+      "loss": 0.21295361059480222,
+      "out": 0.2618197357144266
+     }
+    },
+    "side-control": {
+     "0": {
+      "win": 0.547541199653035,
+      "loss": 0.2383941804775507,
+      "out": 0.21406461986941425
+     },
+     "1": {
+      "win": 0.5621940415162228,
+      "loss": 0.2096654139746955,
+      "out": 0.22814054450908172
+     },
+     "before": {
+      "win": 0.5211512871435577,
+      "loss": 0.24673230546831051,
+      "out": 0.23211640738813175
+     }
+    }
+   },
+   "more": {
+    "0": [
+     "Side Control|Top",
+     "Standing Position|Top",
+     "Standing Position|Bottom",
+     "Closed Guard|Bottom",
+     "Mount|Top",
+     "Half Guard|Top",
+     "Back Control|Top",
+     "Half Guard|Bottom",
+     "Side Control|Bottom",
+     "Front Headlock|Top"
+    ],
+    "1": [
+     "Side Control|Top",
+     "Standing Position|Top",
+     "Standing Position|Bottom",
+     "Side Control|Bottom",
+     "Closed Guard|Bottom",
+     "Half Guard|Bottom",
+     "Half Guard|Top",
+     "Mount|Top",
+     "Back Control|Top",
+     "Open Guard|Bottom"
+    ],
+    "moved": 7,
+    "new": 1
+   }
+  },
+  "nogi 2w": {
+   "order": "worth",
+   "value": "ok",
+   "appLam": 1,
+   "learned": {
+    "cards": 140,
+    "decks": 54,
+    "moves": 140
+   },
+   "moved": 20,
+   "new": 17,
+   "lists": {
+    "0": [
+     "Americana from High Mount (move, High Mount|Top)",
+     "Kimura from High Mount (move, High Mount|Top)",
+     "High Mount|Top (card)",
+     "High Mount|Top (card)",
+     "Arm Drag Sweep (move, Feet on Hips Guard|Bottom)",
+     "Feet on Hips Tripod Sweep (move, Feet on Hips Guard|Bottom)",
+     "Arm Drag Sweep|Attacker (card)",
+     "Arm Drag Sweep|Attacker (card)",
+     "John Wayne Sweep (move, Knee Shield Half Guard|Bottom)",
+     "Kimura from Knee Shield Half Guard (move, Knee Shield Half Guard|Bottom)",
+     "Knee Shield Half Guard|Bottom (card)",
+     "Knee Shield Half Guard|Bottom (card)",
+     "Can Opener from Closed Guard (move, Closed Guard|Top)",
+     "Knee Slice from Closed Guard (move, Closed Guard|Top)",
+     "Can Opener from Closed Guard|Attacker (card)",
+     "Can Opener from Closed Guard|Attacker (card)",
+     "Half Guard Whizzer Counter (move, Half Guard|Top)",
+     "Half Guard to Flattened Half Guard (move, Half Guard|Top)",
+     "Half Guard to Back Take|Defender (card)",
+     "Underhook Sweep from Half|Defender (card)"
+    ],
+    "1": [
+     "Sit Out from Side Control (move, Side Control|Bottom)",
+     "Ghost Escape from Side Control (move, Side Control|Bottom)",
+     "Arm Triangle from Side Control|Defender (card)",
+     "Arm Triangle from Side Control|Defender (card)",
+     "Elbow Escape from Mount (move, Mount|Bottom)",
+     "Upa Escape (move, Mount|Bottom)",
+     "Mount|Bottom (card)",
+     "Mount|Bottom (card)",
+     "Stand and Circle Away (move, Front Headlock|Bottom)",
+     "Arm Drag Escape (move, Front Headlock|Bottom)",
+     "Front Headlock|Bottom (card)",
+     "Front Headlock|Bottom (card)",
+     "Hand Fighting from Back (move, Back Control|Bottom)",
+     "Hip Escape from Back Control (move, Back Control|Bottom)",
+     "Back Control|Bottom (card)",
+     "Back Control|Bottom (card)",
+     "John Wayne Sweep (move, Knee Shield Half Guard|Bottom)",
+     "Knee Shield Retention (move, Knee Shield Half Guard|Bottom)",
+     "Knee Shield Half Guard|Bottom (card)",
+     "Knee Shield Half Guard|Bottom (card)"
+    ]
+   },
+   "starts": {
+    "standing-position": {
+     "0": {
+      "win": 0.7956750434438236,
+      "loss": 0.07947087168904596,
+      "out": 0.12485408486713048
+     },
+     "1": {
+      "win": 0.7949940025828952,
+      "loss": 0.07535389107725754,
+      "out": 0.12965210633984725
+     },
+     "before": {
+      "win": 0.7897657500750714,
+      "loss": 0.08181832994275665,
+      "out": 0.12841591998217192
+     }
+    },
+    "closed-guard": {
+     "0": {
+      "win": 0.8065206760129506,
+      "loss": 0.0805219847255648,
+      "out": 0.11295733926148457
+     },
+     "1": {
+      "win": 0.7958195256709162,
+      "loss": 0.08427474164547899,
+      "out": 0.11990573268360483
+     },
+     "before": {
+      "win": 0.7904508192544908,
+      "loss": 0.09069103845135312,
+      "out": 0.11885814229415609
+     }
+    },
+    "side-control": {
+     "0": {
+      "win": 0.755334272203195,
+      "loss": 0.12805702819840456,
+      "out": 0.1166086995984004
+     },
+     "1": {
+      "win": 0.7605001601014669,
+      "loss": 0.11743100063090232,
+      "out": 0.12206883926763075
+     },
+     "before": {
+      "win": 0.7480904108673339,
+      "loss": 0.1312703818716684,
+      "out": 0.12063920726099775
+     }
+    }
+   },
+   "more": {
+    "0": [
+     "Half Guard|Top",
+     "Back Control|Top",
+     "Mount|Top",
+     "Closed Guard|Top",
+     "High Mount|Top",
+     "S Mount|Top",
+     "North-South|Top",
+     "Kesa Gatame|Top",
+     "Front Headlock|Bottom",
+     "Armbar from Armbar Control|Attacker"
+    ],
+    "1": [
+     "Half Guard|Top",
+     "Back Control|Top",
+     "Closed Guard|Top",
+     "Mount|Top",
+     "Front Headlock|Bottom",
+     "Mount|Bottom",
+     "Back Control|Bottom",
+     "Turtle|Bottom",
+     "High Mount|Top",
+     "S Mount|Top"
+    ],
+    "moved": 8,
+    "new": 3
+   }
+  },
+  "nogi 6w": {
+   "order": "worth",
+   "value": "ok",
+   "appLam": 1,
+   "learned": {
+    "cards": 440,
+    "decks": 142,
+    "moves": 400
+   },
+   "moved": 16,
+   "new": 16,
+   "lists": {
+    "0": [
+     "Complete Pass from Quarter (move, Quarter Guard|Top)",
+     "Kimura from Quarter Guard (move, Quarter Guard|Top)",
+     "Quarter Guard|Top (card)",
+     "Quarter Guard|Top (card)",
+     "Peruvian Necktie from Front Headlock (move, Front Headlock|Top)",
+     "Kimura from Front Headlock (move, Front Headlock|Top)",
+     "Peruvian Necktie from Front Headlock|Attacker (card)",
+     "Peruvian Necktie from Front Headlock|Attacker (card)",
+     "Overhook Pass to Side Control (move, Overhook Control|Top)",
+     "Anaconda Choke (move, Overhook Control|Top)",
+     "Overhook Control|Top (card)",
+     "Overhook Control|Top (card)",
+     "Kesa Gatame to Side Control (move, Kesa Gatame|Top)",
+     "Kesa Gatame Arm Crush from Kesa Gatame (move, Kesa Gatame|Top)",
+     "Kesa Gatame to Side Control|Attacker (card)",
+     "Kesa Gatame to Side Control|Attacker (card)",
+     "Buggy Release to Guard (move, Buggy Choke|Bottom)",
+     "Sit to Half Guard (move, Buggy Choke|Bottom)",
+     "Buggy Choke|Bottom (card)",
+     "Buggy Choke|Bottom (card)"
+    ],
+    "1": [
+     "Shoulder Walk Escape from Back (move, Back Control|Bottom)",
+     "Scoot Hips to Guard from Back (move, Back Control|Bottom)",
+     "Rear Naked Choke from Back Control|Defender (card)",
+     "Rear Naked Choke from Back Control|Defender (card)",
+     "Heel Drag Escape (move, Mount|Bottom)",
+     "Bridge and Roll (move, Mount|Bottom)",
+     "Americana from Mount|Defender (card)",
+     "Americana from Mount|Defender (card)",
+     "Kimura Defense Arm Extraction (move, Kimura Trap|Top)",
+     "Kimura from Kimura Trap|Defender (card)",
+     "Kimura from Kimura Trap|Defender (card)",
+     "Kimura from Kimura Trap|Defender (card)",
+     "Kimura from Side Control|Defender (card)",
+     "Kimura from Side Control|Defender (card)",
+     "Kimura from Side Control|Defender (card)",
+     "Americana from Side Control|Defender (card)",
+     "Buggy Release to Guard (move, Buggy Choke|Bottom)",
+     "Sit to Half Guard (move, Buggy Choke|Bottom)",
+     "Buggy Choke|Bottom (card)",
+     "Buggy Choke|Bottom (card)"
+    ]
+   },
+   "starts": {
+    "standing-position": {
+     "0": {
+      "win": 0.8660870756123988,
+      "loss": 0.04891742743299168,
+      "out": 0.08499549695460948
+     },
+     "1": {
+      "win": 0.8661077535602647,
+      "loss": 0.047814882357436306,
+      "out": 0.08607736408229899
+     },
+     "before": {
+      "win": 0.8652749461756266,
+      "loss": 0.04911024424498352,
+      "out": 0.08561480957938987
+     }
+    },
+    "closed-guard": {
+     "0": {
+      "win": 0.8736582838724709,
+      "loss": 0.05039454245483071,
+      "out": 0.07594717367269838
+     },
+     "1": {
+      "win": 0.8739576761573167,
+      "loss": 0.04924041552221463,
+      "out": 0.0768019083204687
+     },
+     "before": {
+      "win": 0.8730629553551017,
+      "loss": 0.050531643526688264,
+      "out": 0.07640540111821004
+     }
+    },
+    "side-control": {
+     "0": {
+      "win": 0.8327223465428366,
+      "loss": 0.08367974879034198,
+      "out": 0.0835979046668214
+     },
+     "1": {
+      "win": 0.8342182380232401,
+      "loss": 0.08100328993729967,
+      "out": 0.08477847203946019
+     },
+     "before": {
+      "win": 0.8315915018149512,
+      "loss": 0.08425511868735089,
+      "out": 0.08415337949769788
+     }
+    }
+   },
+   "more": {
+    "0": [
+     "Posture Recovery|Defender",
+     "Guillotine Choke from Guillotine Control|Attacker",
+     "Anaconda Choke from Anaconda Control|Attacker",
+     "Stack Pass|Defender",
+     "High Elbow Guillotine from Guillotine Control|Attacker",
+     "Kimura from Side Control|Defender",
+     "Stand Up in Closed Guard|Defender",
+     "Guillotine Defense|Defender",
+     "De La Riva Guard|Bottom",
+     "Level Change Takedown|Defender"
+    ],
+    "1": [
+     "Kimura from Side Control|Defender",
+     "Rear Naked Choke from Back Control|Defender",
+     "Americana from Side Control|Defender",
+     "Guillotine Choke from Guillotine Control|Defender",
+     "Armbar from Side Control|Defender",
+     "North-South Choke from Side Control|Defender",
+     "Guard Recovery from Guillotine Control|Attacker",
+     "Posture Recovery|Defender",
+     "Anaconda Choke from Anaconda Control|Attacker",
+     "Guillotine Choke from Guillotine Control|Attacker"
+    ],
+    "moved": 10,
+    "new": 6
+   }
+  }
+ }
+}
