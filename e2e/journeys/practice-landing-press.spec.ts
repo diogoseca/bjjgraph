@@ -29,6 +29,9 @@ import { journey } from "../dsl"
  *      press touched it (1440x900; dev's 2 pressed ≡ and opened the list, which this card does not have)
  *   3. a mouse press on the open card's Show held across the landing shows the answer, and the session keeps its rows: the
  *      press touched it (1440x900; as dev's, unchanged)
+ *   4. a mouse press on the open card's › held across the landing, slid off the control and let go after the landing was called:
+ *      no click lands on a control, the session is untouched under it, and the landing it owed runs at the release and takes
+ *      the priced plan (`value` "ok"; 1440x900; the re-check of PR #526, R4: #525's claim, no longer proven on this card)
  * MUTANTS (14 Dec 2026, on this branch: each built into the bundle from app.src.jsx, the whole file run under the lock, the
  * source restored byte for byte and rebuilt, neural.js's sha256 back to the clean build's):
  *   LA  a landing with a card open draws the whole card again (`_practiceAppend`: `s.list &&` back)  → 1 (both sizes): "each
@@ -37,6 +40,8 @@ import { journey } from "../dsl"
  *   LB  an element's blur lifts the press latch again (the window's capture `blur` releases on any target) → 2: "the press on
  *       › stepped to the next ask" (the open card still Mount|Bottom's first: the click lost), 3: "the press on Show showed
  *       the answer"; 1 green at both sizes
+ *   LC  the release drops what the press owed (the latch's release clears `_paneOwed` without running it)  → 4: "the owed
+ *       landing ran after the release" (the value still "pending")
  *   Never red at a hold check. On dev LB alone left 2 green (≡ was kept in place); here 2's › is new after a landing as Show
  *   is, so LB reds it too.
  * THE HOLD IS PROVEN, NOT ASSUMED (PLAN4, the reader's L1): each held press asserts the landing had not come when it went down
@@ -46,10 +51,9 @@ import { journey } from "../dsl"
  * and 3 read the rows the player had (`keys` as before the press: a landing run under the press takes the priced plan's).
  * NOT COVERED: a touch held across the landing (a hold of seconds is a long press, not a tap; the probe's 150 ms taps
  * straddling a released landing answered 6 of 6 on dev already); ‹ (disabled on the first ask); the place row (no press since
- * U280 d); LA and LB together (not run on this branch); and a landing owed to a held press still running after the release,
- * which is no longer proven on this card: dev's 2 read the plan taken after the press (`value` "ok", ≡ not being a touch);
- * › and Show touch the session, so the owed landing returns early (`_practiceTouched`), and 2 and 3's `touched` check passes
- * after any landing, because `_practiceValueLanded` clears `s.valueFace`.
+ * U280 d); LA, LB and LC together (not run on this branch). 2 and 3 cannot prove the owed landing runs after the release: › and
+ * Show touch the session, so it returns early (`_practiceTouched`), and their `touched` check passes after any landing, because
+ * `_practiceValueLanded` clears `s.valueFace`; 4 proves it (a press that touched nothing).
  */
 
 type W = any
@@ -210,6 +214,38 @@ test.describe("1440x900, mouse: a press held across the landing", () => {
     const after = await state(page)
     expect(after.touched, "the answer shown touches the session").toBe(true)
     expect(after.keys, "so it keeps its rows: the landing went by").toEqual(pre.keys)
+    await cdp.send("Emulation.setCPUThrottlingRate", { rate: 1 })
+  })
+
+  test("a press on the open card's › held across the landing, slid off and let go: no click lands, and the owed landing takes the priced plan", async ({ page }) => {
+    test.setTimeout(180_000)
+    const { cdp } = await openOnCard(page, false)
+    // every click the page gets from here, by what it landed on (a press let go off its control clicks their common ancestor)
+    await page.evaluate(() => { const w = window as W; w.__clicks = []; window.addEventListener("click", (e) => { const t = e.target as HTMLElement, b = t.closest && t.closest("button"); w.__clicks.push(b ? "button." + b.className : t.tagName.toLowerCase() + "." + t.className) }, true) })
+    const at = await centre(page, "[data-master-dock] .mn:not([disabled])", "the open card's ›")
+    // off the control: the first point of the dock, scanned from its top left, that no control is under (a gap of the bar, or
+    // the dock's own padding)
+    const off = await page.evaluate(() => {
+      const d = document.querySelector("[data-master-dock]") as HTMLElement, r = d.getBoundingClientRect()
+      for (let y = r.top + 2; y < r.bottom - 1; y += 3) for (let x = r.left + 2; x < r.right - 1; x += 2) {
+        const top = document.elementFromPoint(x, y) as HTMLElement | null
+        if (top && d.contains(top) && !top.closest("button")) return { x, y, ok: true, why: "<" + top.tagName.toLowerCase() + " " + top.className + ">" }
+      }
+      return { x: 0, y: 0, ok: false, why: "no point of the dock is off its controls" }
+    })
+    expect(off.ok, `premise: a point in the dock off every control (${off.why})`).toBe(true)
+    await page.mouse.move(at.x, at.y); await page.mouse.down()
+    expect((await state(page)).landings, "the press went down before the landing: it is held across it").toBe(0)
+    await page.mouse.move(off.x, off.y, { steps: 4 })
+    await landed(page)
+    const held = await state(page)
+    expect([held.value, held.touched], "the landing is owed to the press: the value still pending under it, the session untouched").toEqual(["pending", false])
+    await page.mouse.up()
+    await expect.poll(async () => (await state(page)).value, { timeout: 15_000, message: "the owed landing ran after the release: the session took the priced plan" }).toBe("ok")
+    const clicks = await page.evaluate(() => (window as W).__clicks as string[])
+    test.info().annotations.push({ type: "measured", description: "clicks after the release: " + JSON.stringify(clicks) })
+    expect(clicks.filter((c) => c.startsWith("button")), "no click landed on a control: the press was let go off ›").toEqual([])
+    expect(await page.evaluate(() => !!(window as W).__neural._session.moved), "and the player moved nothing").toBe(false)
     await cdp.send("Emulation.setCPUThrottlingRate", { rate: 1 })
   })
 })
