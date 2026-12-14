@@ -23,7 +23,7 @@ function fixture(t, { htmlDirectory = false } = {}) {
     fs.mkdirSync(path.dirname(p), { recursive: true })
     fs.writeFileSync(p, bytes)
   }
-  for (const script of ['check_payload_budget.py', 'emit_fingerprint.py', '_payload_policy.py'])
+  for (const script of ['check_payload_budget.py', 'emit_fingerprint.py', '_payload_policy.py', '_dev_hub.py'])
     write(`scripts/${script}`, fs.readFileSync(path.join(ROOT, 'scripts', script)))
   for (const rel of owned.html_paths) write(`source/public/${rel}`, owned.html)
   for (const [rel, bytes] of Object.entries(owned.other_files)) write(`source/public/${rel}`, bytes)
@@ -151,4 +151,34 @@ test('--set-floors requires a reason, refuses tag extinction, and seeds a positi
   assert.match(after._meta.tag_routes_floor_note, /X-09.*tags:.*frontmatter/)
   assert.match(after._meta.tag_routes_floor_note, /tags\/index\.html/)
   assert.match(after._meta.tag_routes_floor_note, /Owned one-route control/)
+})
+
+// SCREENS1 (v1.399.4): the owner-only dev/ hub is left out of BOTH page walks, COUNTED (scripts/_dev_hub.py, shared
+// with the build census). Its pages move neither html_file_count nor html_total_bytes; the count left out is printed;
+// zero left out while forward/ exists is a Tier 0 failure; a fixture with no forward/ passes at zero (the tests above).
+test('the dev hub is left out of the budget, counted: no page or byte of it counts, and none left out with forward/ is red', (t) => {
+  const f = fixture(t)
+  const base = f.run()
+  assert.equal(base.status, 0, base.out)
+  assert.match(base.out, /left out of the budget: 0 files under dev\//)
+  const bytes = Number(/([\d,]+) B total HTML across 6 files/.exec(base.out)[1].replaceAll(',', ''))
+  f.write('source/public/dev/index.html', owned.html)
+  f.write('source/public/dev/every-screen/index.html', owned.html + ' '.repeat(5000))
+  f.write('source/public/dev/every-screen/shots/a.webp', 'RIFF0000WEBP')
+  fs.mkdirSync(path.join(f.root, 'forward'))
+  const green = f.run()
+  assert.equal(green.status, 0, green.out)
+  coverage(green, 6, 2)
+  assert.match(green.out, /left out of the budget: 3 files under dev\//)
+  assert.match(green.out, new RegExp(`${bytes.toLocaleString('en-US')} B total HTML across 6 files`))
+  for (const near of ['devtools/x.html', 'static/dev/x.html', 'dev.html']) {
+    f.write(`source/public/${near}`, owned.html)
+    const moved = f.run()
+    assert.match(moved.out, / B total HTML across 7 files/, `${near} must still count`)
+    fs.unlinkSync(path.join(f.root, 'source/public', near))
+  }
+  fs.rmSync(path.join(f.root, 'source/public/dev'), { recursive: true })
+  const red = f.run()
+  assert.equal(red.status, 1, red.out)
+  assert.match(red.out, /TIER 0: 0 files left out under dev\/ while forward\/ exists/)
 })

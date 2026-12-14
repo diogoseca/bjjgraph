@@ -200,8 +200,8 @@ RETIRED_DATE_CARDINALITIES = frozenset((
 # emitting the hub, or a walk that stopped seeing it, is then red here, not invisible.
 # Only this one top-level directory, by exact prefix; no other path is ever excluded.
 # The receipt (golden_provenance.read_capture_receipt) still binds the WHOLE emitted tree, dev/ included.
-EXCLUDED_DIR = "dev/"
-EXCLUDED_SOURCE = ROOT / "forward"
+# ONE implementation, shared with check_payload_budget.py: scripts/_dev_hub.py.
+from _dev_hub import HUB_DIR as EXCLUDED_DIR, exclude_hub, hub_problems  # noqa: E402
 
 # Capabilities that live INSIDE a bundle rather than in any page's markup, so no per-page
 # marker can see them. The bundle sha already catches any change, but a sha says only
@@ -427,20 +427,13 @@ def check_baseline(base: dict) -> list[str]:
 
 
 def exclude_dev(files: dict) -> tuple[dict, int]:
-    """The walk minus EXCLUDED_DIR, and how many files that left out (see EXCLUDED_DIR)."""
-    kept = {rel: rec for rel, rec in files.items() if not rel.startswith(EXCLUDED_DIR)}
-    return kept, len(files) - len(kept)
+    """The walk minus EXCLUDED_DIR, and how many files that left out (scripts/_dev_hub.py)."""
+    return exclude_hub(files)
 
 
 def check_excluded(cur: dict, source: Path | None = None) -> list[str]:
-    """Tier 0: the exclusion must have left SOMETHING out while the hub's source exists."""
-    source = EXCLUDED_SOURCE if source is None else source   # read at call time, so a fixture can point it
-    got = cur["_excluded"]["files"]
-    if got == 0 and source.is_dir():
-        return [f"TIER 0: 0 files left out under {cur['_excluded']['dir']} while {source.name}/ exists. "
-                f"The census leaves the owner-only hub out by counting it; this build did not emit the hub "
-                f"(npm run build:forward), or the walk stopped seeing it."]
-    return []
+    """Tier 0: the exclusion must have left SOMETHING out while the hub's source exists (scripts/_dev_hub.py)."""
+    return hub_problems(cur["_excluded"]["files"], source)
 
 
 def capture(jobs: int, tree: Path = None, *, receipt_args=None, version: str | None = None) -> dict:
@@ -738,7 +731,7 @@ def main() -> None:
           f"under {APP_PREFIX} (recursive names + bytes + SHA-256)")
     print(f"left out of the census: {cur['_excluded']['files']:,} files under {cur['_excluded']['dir']} "
           f"(the owner-only hub; validate:dev-hub and validate:forward gate it; 0 fails while "
-          f"{EXCLUDED_SOURCE.name}/ exists)")
+          f"forward/ exists)")
     print("  UNASSERTED BY THIS CENSUS: date spread for article:published_time and "
           "article:modified_time; exact timestamp cardinality retired. "
           "scripts/check_publication_dates.py owns spread; meta presence is still counted here.")
