@@ -189,3 +189,7 @@ HANDOFF.md
 # in every worktree, so the file can never be staged by accident from anywhere.
 CLAUDE.local.md
 *.local.md
+
+# EVERY SCREEN (SCREENS1): the capture's working files (full results, every picture shot). Only the compact pictures
+# scripts/screens_gallery.mjs copies into forward/every-screen/shots/ are committed.
+/screens-out/

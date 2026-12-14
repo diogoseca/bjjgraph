@@ -149,7 +149,7 @@ async function story(page: Page, touch: boolean) {
   expect(hit.h, "the slab is its 44px door").toBe(44)
   expect(hit.title, "its tooltip says what a tap does").toMatch(/^Start today's session · /)
   await press(page, '[data-explore-stats] [data-b="due"]', "the goal slab", touch)
-  await expect(page.locator(".ng-drawer-brand"), "a tap opens today's session, named").toHaveText("‹ Master the game")
+  await expect(page.locator(".ng-drill[data-practice-page]"), "a tap opens today's session (before: the brand read ‹ Master the game; v1.400.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card; the card names the view)").toHaveCount(1)
   await journey(page).masterList()
   await expect(page.locator("[data-master-top] [data-belt-row]")).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
   const row = (await rowState(page))!

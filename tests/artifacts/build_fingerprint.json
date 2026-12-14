@@ -3,18 +3,18 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "efaec00d6507d1de935fad9bdb37b59bed2f1bfc",
+   "git_head": "d50134f3d915fff46c96058baacc228f15160ce5",
    "inputs": {
-    "tree": "a658d330ff99ff83c96091b8e1a9d2d5495f06a1"
+    "tree": "684de57fff5eead7282ffe15faa47f5b3b5edfcb"
    },
-   "package_version": "1.401.0",
+   "package_version": "1.400.0",
    "rows_from": "neural/dist",
    "schema": "app-assets-rebuild-v2"
   },
-  "capture_tree": "/home/user/bjj-orchestrator/scratch/shared/indexnow/capture/capin1-0cfe92fc7/pr-indexnow1-0cfe92fc7",
+  "capture_tree": "/home/user/bjj-orchestrator/scratch/shared/screens1/capture/capsc1-2d4812f9c/pr-screens1-2d4812f9c",
   "content_provenance": {
-   "capture_git_head": "0cfe92fc7a9b8e996fbe6ea34324c885c89c8427",
-   "capture_id": "b8f6f48a725e4edbbed79082289e75c8",
+   "capture_git_head": "2d4812f9c8e68d7b21c59485a13e484eb616331e",
+   "capture_id": "995d0d7d47534e1b9d64c3f650b5c90e",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
    "content_files": 6331,
@@ -44,12 +44,12 @@
     }
    },
    "output_identity": {
-    "files": 15837,
-    "sha256": "40d866daab1cf847cccb14b9c641416f9dcb3232d28550ed6036815908cef575"
+    "files": 16344,
+    "sha256": "b25039c75091205b3d42cfd2faa250cdfae597934e762c811347aa727162a023"
    },
    "output_roots": [
-    "/home/user/bjj-orchestrator/qz/capin1-0cfe92fc7/source/public",
-    "/home/user/bjj-orchestrator/scratch/shared/indexnow/capture/capin1-0cfe92fc7/pr-indexnow1-0cfe92fc7"
+    "/home/user/bjj-orchestrator/qz/capsc1-2d4812f9c/source/public",
+    "/home/user/bjj-orchestrator/scratch/shared/screens1/capture/capsc1-2d4812f9c/pr-screens1-2d4812f9c"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"
@@ -58,33 +58,29 @@
  },
  "_note": "Committed census for scripts/check_build_fingerprint.py. Re-seed with --update (and a guarded capture's receipt) whenever the emit legitimately changes (content edits move article_links and the @type histogram), or with --update-app-assets when only static/neural/app/** moved, and say in the commit message what moved and why. This is the cheap shape gate; per-page byte/field comparison is scripts/emit_diff.py against an external golden snapshot.",
  "app_assets": {
-  "count": 15,
+  "count": 14,
   "files": {
-   "static/neural/app/belt-art.js": {
-    "bytes": 9974,
-    "sha256": "a11d6eeffd0e799aed36d2ee7e55b25948eb17d097321b86ba4de5e006131cb6"
-   },
    "static/neural/app/choice-values.js": {
-    "bytes": 17944,
-    "sha256": "6a7eb19b4fbc3affbc4c03f4129b6b9041cfc543f7d69ac93f05860f93cdcd39"
+    "bytes": 17987,
+    "sha256": "55cfe4613717c3ae3e4069f2511900c9014d872383e2b9130a03026f2c385bee"
    },
    "static/neural/app/game-model.worker.js": {
     "bytes": 2869,
-    "sha256": "517023f038595fb78bfdb8f66b36621668f77cb56e6c5e83d6c7fa98f5e78c6b"
+    "sha256": "b2b9666a56dda76c7b6b75fa95c431b54d46dba20cd514ce21c5ee517a376789"
    },
    "static/neural/app/game-study.js": {
-    "bytes": 78851,
-    "sha256": "7fb7086c94e9d436911584b33eedb08931da9851dbbc55c970b7f7e5709062b4",
+    "bytes": 78867,
+    "sha256": "a33d7e0cb322f18448fc55077389bab5f37fb0dda378096efe9d079bf0d4f879",
     "version_token": "normalised"
    },
    "static/neural/app/game-study.worker.js": {
     "bytes": 112379,
-    "sha256": "92bd230f0a4edc7cc143bc8a12d4abbdf7f79970ab78e1822f07f9a8090d3e08",
+    "sha256": "85005edc479ca5b1a8cb3f9b5a9244ec0138a22fb7b9fdb8727175152b399bc7",
     "version_token": "normalised"
    },
    "static/neural/app/game-values.js": {
     "bytes": 27361,
-    "sha256": "7e62c1f444749fce62d055318a15fdfb7ff2d2f0cf19bd69870dbb0c52c5064e",
+    "sha256": "08c79e09cc31f3746b100762f8948b73eed60f226085e4c14ea752b101307f21",
     "version_token": "normalised"
    },
    "static/neural/app/game-worker-core-8fb4c67157d70782121019ffbc7f87e314d074d425c0f16df7c9ac919deb3f75.js": {
@@ -92,25 +88,25 @@
     "sha256": "8fb4c67157d70782121019ffbc7f87e314d074d425c0f16df7c9ac919deb3f75"
    },
    "static/neural/app/gameplan.js": {
-    "bytes": 77395,
-    "sha256": "9b06da1edf28c79a946bddacc752321079a5c5d7ae9b92ed3f6c7cea392289bf"
+    "bytes": 80837,
+    "sha256": "559fa0a8ae6170228e3368da310c6cfb573683ef52dad95e7598faa79e6ebee6"
    },
    "static/neural/app/mastery-gold.js": {
     "bytes": 892,
     "sha256": "ec8f567a6f736239dab612a393d9026a4a3770821fb42b572bf9523cadb58951"
    },
    "static/neural/app/neural.css": {
-    "bytes": 62623,
-    "sha256": "c18c1caf7422dec646f8433d08ab638b1aa92de7809c5335e969b8d755fbf857"
+    "bytes": 62663,
+    "sha256": "85f7e5397c9270290651701a6eac63740261c7712f96e36cc3465eb6212882a6"
    },
    "static/neural/app/neural.js": {
-    "bytes": 826104,
-    "sha256": "5ba260ede7495506aed75db748688ece1849d08dac1203bff3468f95cede81de",
+    "bytes": 819185,
+    "sha256": "54cffaee0438424a1be8ce517abdb14bbe5a4bc1edc6aa3bd0d40e215ed8d524",
     "version_token": "normalised"
    },
    "static/neural/app/reader.js": {
-    "bytes": 52732,
-    "sha256": "c72080107b55edffd3c9b2ed1fc4756325744be5ead047feb321d5dfbad3fe26"
+    "bytes": 52718,
+    "sha256": "bf68787957d192c7d52ab5c708f551d628eb4b006b9eb2ec7567dd10a6d4e5f1"
    },
    "static/neural/app/reading.css": {
     "bytes": 13271,
@@ -148,12 +144,12 @@
   }
  },
  "by_class": {
-  "binary": 16,
-  "css": 17,
+  "binary": 7,
+  "css": 5,
   "gzip": 1,
-  "html": 6142,
-  "js": 41,
-  "json_opaque": 4992,
+  "html": 6132,
+  "js": 15,
+  "json_opaque": 4990,
   "json_semantic": 5,
   "text_opaque": 4614,
   "text_semantic": 7,
@@ -168,7 +164,6 @@
   "Submissions": 1284,
   "Systems": 84,
   "Transitions": 4045,
-  "dev": 59,
   "markdown": 4547,
   "static": 5080,
   "tags": 73
@@ -176,26 +171,26 @@
  "census": {
   "article_headings": 90051,
   "article_links": 194122,
-  "files": 15837,
+  "files": 15778,
   "gzip_files": 1,
-  "head_links": 49199,
-  "html_pages": 6142,
+  "head_links": 49132,
+  "html_pages": 6132,
   "jsonld_blocks": 31111,
-  "meta_tags": 128627,
-  "outside_links": 144998,
+  "meta_tags": 128593,
+  "outside_links": 144991,
   "pages_with_article": 6131,
-  "pages_with_canonical": 6134,
-  "pages_with_description": 6137,
+  "pages_with_canonical": 6132,
+  "pages_with_description": 6131,
   "pages_with_og_title": 6131,
-  "pages_with_outside_links": 6138,
-  "pages_with_title": 6142,
+  "pages_with_outside_links": 6131,
+  "pages_with_title": 6132,
   "semantic_json": 5,
   "semantic_text": 7,
   "semantic_xml": 2,
   "static_files": 5080
  },
  "distinct_values": {
-  "name=description": 4484,
+  "name=description": 4478,
   "property=og:title": 4623
  },
  "jsonld_types": {
@@ -222,26 +217,25 @@
   "id:quartz-root": 6131,
   "id:sidebar-overlay": 6131,
   "js:__rollPositions": 6131,
-  "meta:robots": 12,
+  "meta:robots": 4,
   "tag:article": 6131,
   "tag:footer": 6131,
-  "tag:main": 6009,
-  "tag:nav": 6132
+  "tag:main": 6006,
+  "tag:nav": 6131
  },
  "meta_keys": {
-  "charset=UTF-8": 6,
-  "charset=utf-8": 6136,
-  "http-equiv=refresh": 3,
-  "name=description": 6137,
+  "charset=utf-8": 6132,
+  "http-equiv=refresh": 1,
+  "name=description": 6131,
   "name=generator": 6131,
-  "name=robots": 12,
+  "name=robots": 4,
   "name=theme-color": 6131,
   "name=twitter:card": 6131,
   "name=twitter:description": 6131,
   "name=twitter:image": 6131,
   "name=twitter:image:alt": 6131,
   "name=twitter:title": 6131,
-  "name=viewport": 6139,
+  "name=viewport": 6131,
   "property=article:modified_time": 6049,
   "property=article:published_time": 6049,
   "property=og:description": 6131,

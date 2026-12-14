@@ -44,6 +44,9 @@ def baseline_bindings(repo, root, receipt):
     # Format 5: /postscript.js carries the deploy's build stamp exactly once, equal to package.json's.
     (public / 'postscript.js').write_text(
         f'fixture;var e="{build.package_version()}";window.__NEURAL_BUILD=e;')
+    # v1.399.4 (SCREENS1 Q2 b): a real build emits the owner-only dev/ hub, which the census leaves out
+    # COUNTED, and Tier 0 fails on zero left out while forward/ exists. Before the receipt is taken.
+    (public / 'dev').mkdir(); (public / 'dev/index.html').write_text('fixture hub')
     receipt = {**receipt, 'output_roots': [str(public)], 'output_identity': output_identity(scan_tree(public, 1))}
     rp = root / 'built.content.json'; rp.write_text(json.dumps(receipt))
     budget = root / 'tests/artifacts/budget_site.json'; budget.parent.mkdir(parents=True)
@@ -64,6 +67,16 @@ def baseline_bindings(repo, root, receipt):
             with redirect_stdout(StringIO()) as log:
                 module.main()
             assert 'MATCH' in log.getvalue() and ('OK' in log.getvalue()), log.getvalue()
+            if name == 'build':
+                # v1.399.4: the CLI prints what it left out, and a tree without the hub is a Tier 0 failure.
+                assert 'left out of the census: 1 files under dev/' in log.getvalue(), log.getvalue()
+                hub = public / 'dev/index.html'; kept = hub.read_bytes(); hub.unlink()
+                try:
+                    with redirect_stdout(StringIO()) as log: module.main()
+                    raise AssertionError('build census accepted a tree with no dev/ hub while forward/ exists')
+                except SystemExit as e:
+                    assert e.code == 1 and '0 files left out under dev/' in log.getvalue(), (e.code, log.getvalue())
+                hub.write_bytes(kept); assert hub.read_bytes() == kept
             data = json.loads(baseline_before); del data['_meta']['content_provenance']
             baseline.write_text(json.dumps(data))
             try:

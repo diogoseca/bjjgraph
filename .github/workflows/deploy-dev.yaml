@@ -171,6 +171,13 @@ jobs:
       - name: Payload budget (gate)
         run: npm run validate:payload
 
+      # THE DEV HUB STAYS THE OWNER'S (SCREENS1): /dev/ is built from forward/ and carries the "Every screen" gallery.
+      # It runs after the discovery export and the payload budget, so every surface it reads is final: no page,
+      # sitemap, llms.txt, share page, redirect or discovery file links /dev; the app holds none of the hub; robots
+      # disallows /dev/; every hub page is noindex; and the payload budget walks none of it. Fails naming the offender.
+      - name: The dev hub stays the owner's (gate)
+        run: npm run validate:dev-hub
+
       - name: App titles match every built node and reference page
         run: npm run validate:page-titles
 

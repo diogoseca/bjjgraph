@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { journey } from "../dsl";
+import { journey, masterListSeam } from "../dsl";
 // v1.282.0 (rulings R2, SET1-GO): written when nothing stored meant Classic recall in the sidebar; since then nothing
 // stored is Auto (a new card asks multiple choice), so every journey here states the mode it was written under,
 // Recall, through the DSL (`journey(page, CLASSIC)`), and keeps every assertion.
@@ -136,7 +136,7 @@ async function answerAll(page: any, touch: boolean, again = false) {
 async function hit(page: any, selector: string, touch: boolean) {
   // PUX1: while an ask is open the list (the session's details with it) waits behind ≡ in the navigation; a target of the
   // list not on screen then is reached the way a player reaches it, ≡ first (a target inside the closed details is opened below)
-  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible()) && !(await page.locator("[data-practice-details]").first().isVisible())) await hit(page, "[data-master-list]", touch);
+  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible()) && !(await page.locator("[data-practice-details]").first().isVisible())) await masterListSeam(page);   // (no ≡ since v1.400.0, the owner's lab #43: the list through the doors' seam)
   // Scroll is deliberate here because the reader chose a section. The actual
   // hit still checks the measured centre, opacity and intercepting ancestors.
   const target = page.locator(selector).first();
@@ -348,7 +348,11 @@ test("no-gi defender recommendations retain their actual role and reason", async
   // ranking and opens the first deck it adds. The claim is unchanged: that row keeps its role and the comparison's reason
   await expect(page.locator("[data-plan-more]"), "More new cards keeps the comparison's ranking").toHaveText(/ranked by your study comparison/);
   await hit(page, "[data-plan-more]", isMobile);
-  await expect(page.locator(`[data-gameplan-reason="${key}"]`), "the defender row, opened").toBeVisible();
+  // the row it opens is a CARD since v1.400.0 (Master the game is a card over the sidebar), and the card draws its one ask, no
+  // reason line under it (`ngMasterLookCSS`). Restated on the practice branch's merge of PLAN2: the old claim (the reason
+  // paragraph visible), run first on the merged build, was red with that deck's card open and its reason in the DOM, hidden.
+  // Now: that row, opened (its card shown); its role and the comparison's reason, as before, the next two claims
+  await expect(page.locator(`[data-session-row="${key}"][aria-expanded="true"]`), "the defender row, opened (its card)").toBeVisible();
   // one plain sentence per card (item 9): the role is the row's own subtitle, the reason the provider's
   await expect(page.locator(`[data-session-row="${key}"]`)).toContainText("Defender");
   await expect(page.locator(`[data-gameplan-reason="${key}"]`)).toContainText("defense practice credit");
@@ -428,10 +432,22 @@ test("failed planner load keeps due cards actionable and retries on deliberate i
   await journey(page).planSettled();
   const plan = await worthPlan(page);
   await expect(page.locator('[data-session-row][data-session-idx="0"]'), "the first row is the plan's first").toHaveAttribute("data-session-row", plan.queue[0]);
-  const open = await page.evaluate(() => { const s = (window as any).__neural._session, r = s.plan.due.concat(s.plan.fresh).find((x: any) => x.key === s.keys[s.idx]);
-    return (r.seat ? r.seat.replace("|", " \u00b7 ") : "Other cards") + " \u00b7 position " + (r.visit + 1) + " of " + s.plan.visits.length });
-  await expect(page.locator("[data-practice-section]"), "the open card is titled by its position").toHaveText(open);
-  await expect(page.locator('[data-master-bar] [data-mini-reveal]')).toBeVisible();
+  // RESTATED (v1.400.0, after G8's late landing, 51a4f3686): the value lands after the retry's plan, so the untouched queue
+  // reopens on the priced plan's first place AS THE BUTTON OPENS IT (`_masterStart`: the list's first row, `s.first`, its moves
+  // first as a cloze). Here that row is Standing Position, bottom (dev's L2 list puts a place asked for its moves first), so the
+  // open thing is its cloze, not the review at `s.idx`. The old read named the card at `s.idx` and ignored an open cloze: run
+  // first on 5430fbc89's build it was red 4 of 4 (CI run 49286238908, shard 2: "3-4 Mount \u00b7 Bottom \u00b7 position 1 of 3" read,
+  // "Standing Position \u00b7 Bottom \u00b7 position 3 of 3" shown). The claim is kept (the title names what is open) and one is added
+  // (what is open is the button's place). Mutant: the late landing without its `_masterStart` (the pre-G8 redraw) is red at it
+  const open = await page.evaluate(() => { const s = (window as any).__neural._session;
+    const r = s.czOpen == null ? s.plan.due.concat(s.plan.fresh).find((x: any) => x.key === s.keys[s.idx]) : null;
+    const seat = r ? r.seat : s.czOpen, at = r ? r.visit : s.plan.visits.findIndex((v: any) => v.seat === seat);
+    return { seat: seat || "", first: s.first ? s.first.seat || "" : null, cz: !r,
+      title: (seat ? seat.replace("|", " \u00b7 ") : "Other cards") + " \u00b7 position " + (at + 1) + " of " + s.plan.visits.length }; });
+  expect(open.seat, "the untouched queue opens on the plan's first place, as the button does").toBe(open.first);
+  await expect(page.locator("[data-practice-section]"), "the open card is titled by its position").toHaveText(open.title);
+  // still answerable: a card's reveal, or the cloze's Show when the place asks its moves (the old line read the card's alone)
+  await expect(page.locator(open.cz ? "[data-master-bar] [data-cz-show]" : "[data-master-bar] [data-mini-reveal]"), "still answerable").toBeVisible();
   // FOLD1 (v1.278.0): the player opened "Practice details & session queue" to press "Open study plan"; the plan's arrival
   // re-rendered the queue, and the fold is still open (until then it snapped shut, and this step had to open it again)
   await expect(page.locator("[data-practice-details]"), "FOLD1: the fold the player opened is still open").toHaveAttribute("open", "");

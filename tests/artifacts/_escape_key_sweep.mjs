@@ -89,7 +89,7 @@ for (let seed = 1; seed <= 100; seed++) {
         const si = touched[(rr() * touched.length) | 0], list = escapes(a, si).filter(({ o }) => (op === "threat") === !!o.threat);
         if (list.length) { const { o, role } = list[(rr() * list.length) | 0]; a.playerRole = role; const k = a._moveKey(o); if (k) { last = a._gradeMoves([[k[0], k[1], op !== "no"]]); answers++; } }
       } else if (op === "day") window.__NG_EPOCH_DAY__ += 1;
-      else if (op === "undo") { if (last) a._ungradeMoves(last); last = null; }
+      else if (op === "undo") { last = null; }   // v1.400.0: the confirm's Undo is gone (app.src.jsx `_gradeMoves`); the op stays, so a seed draws the same sequence
       else if (op === "pull") { const m = a._mergeProgressBlobs(a._progressBlob(), other); const j = a.__journal; a = boot(M, m); a.__journal = j; }
       else if (op === "pullback") { const m = a._mergeProgressBlobs(other, a._progressBlob()); const j = a.__journal; a = boot(M, m); a.__journal = j; }
       else if (op === "guest") { const m = M.ngProgressGuestMerge((x, y) => a._mergeProgressBlobs(x, y), a._progressBlob(), clone(other)); const j = a.__journal; a = boot(M, m); a.__journal = j; }
