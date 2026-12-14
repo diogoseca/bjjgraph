@@ -29,8 +29,15 @@
   .ng-goal-go:hover .ng-goal-play{color:#fff;}
   .ng-goal-play svg{display:block;margin-left:1px;width:20px;height:20px;}
   .ng-goal-play path{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;}
-  /* while Master the game is open (#44, #46): the drill foot's own background, and a line that steps down instead of cutting */
-  .ng-goal[data-practicing] .ng-goal-go{background:linear-gradient(rgba(15,17,30,.55),rgba(15,17,30,.55)),#191d31;}
+  /* while Master the game is open (#44; the owner's lab #38 and #58, which took #46's drill-foot colour off the whole card): the
+     slab is the practice card's own bottom, one sheet with it: the card's colour, its sides and a hairline over it, its lower
+     corners, no gap under its bar (the foot's top padding and rule go), and the play turned into a ⌄, since a press folds the
+     card; hovered, only the ⌄ lights. The lab's computed values (LAB PARITY against 3987, e2e/journeys/belt-avatar.spec.ts).
+     The line steps its size down instead of cutting (`_fitGoalLine`) */
+  .ng-acctwrap:has(>.ng-goal[data-practicing]){padding-top:0;border-top:0;}
+  .ng-goal[data-practicing] .ng-goal-go,.ng-goal[data-practicing] .ng-goal-go:hover{border-color:rgba(150,170,210,.16);border-top-color:rgba(150,170,210,.1);border-radius:0 0 12px 12px;background:#0b0d18;}
+  .ng-goal[data-practicing] .ng-goal-play svg{display:none;}
+  .ng-goal[data-practicing] .ng-goal-play::before{content:"";width:8px;height:8px;border-right:1.7px solid currentColor;border-bottom:1.7px solid currentColor;transform:translateY(-2px) rotate(45deg);}
   /* A SHORT PHONE WHILE A CARD IS OPEN (the owner's Q5 a, 8 Dec): under 700 px tall (APTS-R4: the real p10 is 631) at a phone's
      width (`isMobile`, 640 px), the foot is the slab alone while a card is open on Master the game's page (the page wears
      `data-master-card`, PUX1's `ngMasterCard`; its list behind ≡ is no card), and you come back when it folds (≡, or the

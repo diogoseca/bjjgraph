@@ -125,8 +125,28 @@ test("the play opens Master the game, and the slab says a real practice count", 
   await expect(page.locator("[data-goal-slab]"), "the slab knows it is practising (#44)").toHaveAttribute("data-practicing", "")
   expect(await page.evaluate(() => (window as W).__neural.practiceOpen()), "practiceOpen() says so too").toBe(true)
   await expect(page.locator("[data-goal-line]")).toHaveText(new RegExp("^" + before.done + " of " + before.goal + " today's goal"))
-  // the drill foot's own colour (#46)
-  expect(await page.locator("[data-goal-slab] button").evaluate((e) => getComputedStyle(e).backgroundImage)).toContain("rgba(15, 17, 30, 0.55)")
+  // THE SLAB CLOSES THE CARD (v1.401.0, LAB PARITY against 3987; the owner's lab #38, #58): under the card it is the card's
+  // own bottom, one sheet with it: the card's #0b0d18 (#58 took the drill foot's colour, #46, off the whole card), the card's
+  // sides and a hairline over it, the card's lower corners, no gap under the bar, and its play turned into a ⌄ (a press folds
+  // the card). These are the lab's computed values at 1440x900 and 390x631; before, a box of its own (#191d31 under a 0.55
+  // veil, 12 px corners all round, 9 px below the bar, the play) stood under the card
+  await page.mouse.move(5, 5)
+  const slabLook = () => page.locator("[data-goal-slab] button").evaluate((e) => {
+    const cs = getComputedStyle(e), r = e.getBoundingClientRect(), play = e.querySelector(".ng-goal-play")!, chev = getComputedStyle(play, "::before")
+    const bar = document.querySelector(".ng-drill > .ng-pane-drillhead + div + div")!.getBoundingClientRect()
+    return { bg: cs.backgroundColor, image: cs.backgroundImage, top: cs.borderTopColor, sides: [cs.borderLeftColor, cs.borderRightColor, cs.borderBottomColor],
+      corners: [cs.borderTopLeftRadius, cs.borderTopRightRadius, cs.borderBottomRightRadius, cs.borderBottomLeftRadius].join(" "),
+      underBar: Math.round(r.top - bar.bottom), edges: [Math.round(r.left - bar.left), Math.round(r.right - bar.right)],
+      play: getComputedStyle(play.querySelector("svg")!).display,
+      chevron: [chev.content, chev.width, chev.height, chev.borderRightWidth, chev.borderBottomWidth, chev.borderTopWidth, chev.transform] }
+  })
+  const LAB = { bg: "rgb(11, 13, 24)", image: "none", top: "rgba(150, 170, 210, 0.1)", sides: ["rgba(150, 170, 210, 0.16)", "rgba(150, 170, 210, 0.16)", "rgba(150, 170, 210, 0.16)"],
+    corners: "0px 0px 12px 12px", underBar: 0, edges: [0, 0], play: "none", chevron: ['""', "8px", "8px", "1px", "1px", "0px", "matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, -2)"] }
+  expect(await slabLook(), "the slab is the card's bottom, the lab's").toEqual(LAB)
+  await page.hover("[data-goal-slab] button")
+  await page.waitForTimeout(300)
+  expect(await slabLook(), "hovered, it stays the card's (the lab's: only the ⌄ lights)").toEqual(LAB)
+  await page.mouse.move(5, 5)
   // ONE CARD, answered and graded by presses: a MISS, which today's goal counts (mistakes included) and the day's first-credit
   // counter (`cardsToday`, the count the old badge line read) does not, so the slab can only be right by reading the goal's own
   await j.startMaster()

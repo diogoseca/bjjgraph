@@ -9759,12 +9759,15 @@ class Component extends DCLogic {
     // root-level overlay family while open, fixed-anchored to the chip's measured corner.
     const root = this.__ngRoot || document.body;
     if (m.parentElement !== root) root.appendChild(m);
-    const chip = this.acctChipRef.current;
-    const r = chip ? chip.getBoundingClientRect() : null;
+    // OVER THE WHOLE FOOT (v1.401.0, LAB PARITY against 3987): the goal slab sits over the badge, so the menu stands 10 px over
+    // the slab while it is laid out, its right edge on the you row's (the cog's), as the lab's; never on today's goal
+    const chip = this.acctChipRef.current, slab = this._goalSlab();
+    const r = chip ? chip.parentElement.getBoundingClientRect() : null, s = slab && slab.getBoundingClientRect();
+    const top = r ? (s && s.height ? Math.min(r.top, s.top) : r.top) : 0;
     m.style.position = "fixed";
     m.style.left = "auto"; m.style.top = "auto";
     m.style.right = (r ? Math.max(8, window.innerWidth - r.right) : 24) + "px";
-    m.style.bottom = ((r ? window.innerHeight - r.top : 64) + 10) + "px";
+    m.style.bottom = (r ? window.innerHeight - top + 10 : 74) + "px";
     m.style.zIndex = "90"; // Z LADDER (helmet.html): deliberate band — above combo 72, under the modal 95
     m.style.display = "flex";
     m.setAttribute("data-open", "1");

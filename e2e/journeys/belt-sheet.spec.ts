@@ -159,8 +159,12 @@ test("D1: with the drawing held, nothing it styles is on screen before its sheet
 
 // ── D2 ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 // THE FOOT'S LOOK, as the sheet styles it (unstyled, each of these is the browser's default): the foot a column, the slab 44 px
-// with 12 px corners, you a 48 px flex row, the cog 34 px, the line a block
-const STYLED = "column|44px|12px|flex|48px|34px|block"
+// with 12 px corners, you a 48 px flex row, the cog 34 px, the line a block. WHILE MASTER THE GAME IS OPEN (the map's play opens
+// the drawer straight on the practice card) the sheet gives the slab the card's lower corners only (v1.401.0, LAB PARITY: the
+// owner's lab #38, #58, belt-art.css): that look is the sheet's too, and still not the browser's default (0px). STALE SPEC: the
+// one-look claim ran first on the build with the slab joined to the card, red at "the map's play" (radius "0px 0px 12px 12px")
+const STYLED_LOOKS = ["column|44px|12px|flex|48px|34px|block", "column|44px|0px 0px 12px 12px|flex|48px|34px|block"]
+const STYLED = { has: (look: string) => STYLED_LOOKS.includes(look) }
 /** sampled on every animation frame and every DOM change from now: is the foot on screen (a box, nothing over it hiding it,
  *  no ancestor at opacity 0), and does it wear the sheet's look; the drawer's state beside it */
 const watchFoot = async (page: Page) => page.evaluate(() => {
@@ -194,12 +198,12 @@ async function waitsThenShows(page: Page, j: ReturnType<typeof journey>, how: st
   await expect.poll(() => asked(j), { message: `${how}: the drawing (and the foot's rules) asked for` }).toBeGreaterThan(0)
   await page.waitForTimeout(400)
   const held: any[] = await page.evaluate(() => (window as W).__footS.slice())
-  expect(held.filter((s) => s.shown && s.styled !== STYLED).slice(0, 3), `${how}: the foot is never on screen unstyled, while the module is held (${held.length} frames and changes sampled)`).toEqual([])
+  expect(held.filter((s) => s.shown && !STYLED.has(s.styled)).slice(0, 3), `${how}: the foot is never on screen unstyled, while the module is held (${held.length} frames and changes sampled)`).toEqual([])
   expect(await shownNow(page), `${how}: the open waits for the foot's rules (not shown while they are held)`).toBe(false)
   j.releasePayload("app/belt-art.js")
   await expect.poll(() => shownNow(page), { message: `${how}: released, the drawer shows` }).toBe(true)
   const S = await stopFoot(page)
-  const bad = S.filter((s) => s.shown && s.styled !== STYLED)
+  const bad = S.filter((s) => s.shown && !STYLED.has(s.styled))
   expect(bad.slice(0, 3), `${how}: the foot is never on screen unstyled, from the press to the drawer shown (${S.length} frames and changes sampled)`).toEqual([])
   expect(S.some((s) => s.shown), `${how}: premise, the foot was seen on screen`).toBe(true)
   expect(S.filter((s) => s.open && !s.shown).length, `${how}: premise, the drawer was open and waiting`).toBeGreaterThan(0)
@@ -250,7 +254,7 @@ test.describe("D2: the drawer's first open waits for the foot's rules, by every 
     await j.clickByMouse(".ng-logo", "the drawer icon again")
     const S = await stopFoot(page)
     expect(await shownNow(page), "landed: the next open shows on the press").toBe(true)
-    expect(S.filter((s) => s.shown && s.styled !== STYLED), "never unstyled").toEqual([])
+    expect(S.filter((s) => s.shown && !STYLED.has(s.styled)), "never unstyled").toEqual([])
   })
 })
 
@@ -286,7 +290,7 @@ test("D2: landed before the press, no wait: the drawer shows on the press, style
   await page.waitForTimeout(100)
   const S = await stopFoot(page)
   expect(S.filter((s) => s.open && !s.shown), "no frame open and not shown").toEqual([])
-  expect(S.filter((s) => s.shown && s.styled !== STYLED), "never unstyled").toEqual([])
+  expect(S.filter((s) => s.shown && !STYLED.has(s.styled)), "never unstyled").toEqual([])
 })
 
 test("D2: a failed load does not leave the drawer unopenable: it opens at once, styled late by the open's own retry", async ({ page }) => {

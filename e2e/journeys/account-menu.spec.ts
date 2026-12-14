@@ -48,6 +48,15 @@ test("the badge sits in the drawer and opens its menu above itself", async ({ pa
   const m = await j.boxOf(".ng-account-menu", "the account menu")
   const badge = await j.boxOf(".ngAcctChip", "the badge")
   expect(m.y + m.height, "menu sits above the badge").toBeLessThanOrEqual(badge.y + 1)
+  // ABOVE THE WHOLE FOOT (v1.401.0, LAB PARITY against 3987): the goal slab sits over the badge, and the menu stands over the
+  // slab, 10 px above it, its right edge on the you row's (the cog's), as the lab's does at 1440x900 and 390x631 (menu
+  // 111..347 x 463..780 over a slab at 790); before, it covered the slab, anchored on the badge alone (67..303 x ..830)
+  // (read once the menu's own entrance has settled: it rises a few px as it fades in)
+  const foot = () => page.evaluate(() => {
+    const r = (s: string) => document.querySelector(s)!.getBoundingClientRect()
+    return { over: Math.round(r("[data-goal-slab]").top - r(".ng-account-menu").bottom), right: Math.round(r(".ng-account-menu").right - r("[data-you-row]").right) }
+  })
+  await expect.poll(foot, { message: "the menu stands 10 px over the goal slab, never on it, its right edge on the you row's, the cog's (the lab's)" }).toEqual({ over: 10, right: 0 })
   await j.clickByMouse(".ngAcctChip", "the badge again")
   expect(await menuOpen(page), "the badge toggles the menu shut").toBe(false)
   await expect(page.locator(".ngAcctChip")).toHaveAttribute("aria-expanded", "false")
