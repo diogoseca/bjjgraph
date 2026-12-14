@@ -152,16 +152,6 @@ description: "Defend the Old School Position Sweep from half guard top. Recognit
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "Old school sweep counter",
-      "description": "Old School Position Sweep (Defender) film study: Old school sweep counter.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/bTt-zpZCWos/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/bTt-zpZCWos",
-      "url": "https://www.youtube.com/watch?v=bTt-zpZCWos",
-      "duration": "PT16S"
-    },
-    {
-      "@type": "VideoObject",
-      "position": 2,
       "name": "BJJ Basics: Counter Old School Sweep",
       "description": "Old School Position Sweep (Defender) film study: BJJ Basics: Counter Old School Sweep.",
       "thumbnailUrl": "https://i.ytimg.com/vi/3CM7prP1kzc/hqdefault.jpg",
@@ -192,14 +182,6 @@ As the defender against the Old School Position Sweep, you are the top player ca
 
 <p class="section-subtitle">Watch Old School Position Sweep (Defender) in action — curated instructionals</p>
 
-
-<div class="film-clip">
-
-![](https://www.youtube.com/watch?v=bTt-zpZCWos)
-
-<p class="clip-credit"><strong>Old school sweep counter</strong> · 0:16 · <a href="https://www.youtube.com/watch?v=bTt-zpZCWos" rel="noopener">Watch on YouTube</a></p>
-
-</div>
 
 <div class="film-clip">
 
