@@ -26783,3 +26783,38 @@ had not touched them).
   5430fbc89's build. Runs on the merged build: gameplan-learning-loop, practice-list-route and plan-start-standing 46 passed (1
   skipped by design). Units 2,242 of 2,242. validate:dev-hub OK once build:forward had rebuilt the built hub's two pages, which
   lacked dev's noindex because they predated the merge. Figures unchanged: eager gzip 394,455 B, deferred raw 585,923 B.
+
+## v1.400.2 — The practice card's frame spec reads up to the first ask, and a late deck no longer takes the keys from the card on the page (FRAME191, 14 Dec 2026)
+
+`e2e/journeys/practice-card-frame.spec.ts` test 2 ("a new player…") went red on CI three times on PRs that changed no app
+code: #529 once, #531 twice, all in shard 3. Crossing app × spec found two causes. Both happen on a new player's late swap
+(`_practiceValueLanded`, round 2's M1). The value is priced after the first card is drawn, and the page, untouched, then opens
+the priced plan's first place, whose deck is often still on its way.
+
+- **Test timing** (#529, #531's first run: "no text before the ask, and no wait lifted before it"). The read took every reading
+  up to the poll's success. When the poll first looked after the swap, the swap's "Loading 4 cards…" (drawn after the first
+  ask, the frame long lifted) read as an early lift. The text read now stops at the first ask, as the spec's header always
+  said; the boxes are still read through the whole log. Test 2 reads its focus in the batch the frame lifts in, and presses
+  Space once the page has settled (the value priced and taken, the card drawn). Before, a Space between the swap and its card
+  reached no card.
+- **An app race** (#531's second run: "Space: the answer", 0 shown). Row ids are positions (`"s0"`), so the redrawn first row
+  has the old row's id. A chunk landing after the swap ran the old, detached row's deck callback: its `build` registered
+  `_miniReg["s0"]` over the card on the page, and Space, ⏎ and ← → (`_focusedMini`) acted on a card off the page. A keyboard
+  player on a slow network met it too; touch did not (the bar's buttons are the card's own). The callback now returns for a
+  row out of the document. The sheet is never moved, so such a row never comes back, and the row that replaced it asks for
+  the same chunk and draws it. New test 4 pins it. No stored data is touched.
+
+**Classification.** An instrumented copy of test 2 ran 8 times on CI (run 49393524204, a throwaway branch). All 8 were green
+and none swapped: the value landed after Space there, which ends the swap. Locally, holding the poll until the swap
+reproduced the first cause 8 of 8 with CI's record ("Other cards / Armbar from Armbar Control … Loading", the frame lifted).
+Delaying the first deck chunk the page asked for (1.5 to 2 s) reproduced the second cause 8 of 8 whenever Space came after
+that chunk landed, and 0 of 4 when Space came before it. Test 4 holds exactly the first card's chunk.
+
+**Proof.** A scratch copy of the spec (never committed) held `landed`'s poll until the swap. Under it the old read was red
+8 of 8, and the new read was green 30 of 30 with Chromium's CPU slowed 4x. At full speed the file ran 5 times over (20 of 20)
+and test 4 alone 10 of 10. Mutants, each red where named, 3 of 3:
+- S (the guard removed) → 4;
+- F3 (the lift without its loading test) → 2;
+- F4 (no focus at the lift) → 2.
+
+F4 turns test 1 red 2 of 3 only. Its focus read comes after the landing, and it is unchanged here.
