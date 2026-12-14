@@ -26764,3 +26764,22 @@ had not touched them).
   gzip 394,440 → 394,455 B (+15; 5,245 under 399,700; first hand not re-run, under 500 B); deferred raw 585,858 → 585,923 B
   (+65, all gameplan.js, 80,772 → 80,837), its ceiling moved to it in its own commit (b9bd16ae6); neural.js 819,058 → 819,095 B
   raw. App rows re-seeded last.
+- **CI's shard-2 red on 5430fbc89, and dev v1.399.4 merged** (the next round, same day). CI run 49286238908, shard 2:
+  gameplan-learning-loop.spec.ts:393 ("failed planner load keeps due cards actionable…") red at "the open card is titled by
+  its position": "3-4 Mount · Bottom · position 1 of 3" read, "Standing Position · Bottom · position 3 of 3" shown. Red 4 of 4
+  locally on the same build: not a race. It had been red since G8's late landing (51a4f3686), and neither round ran the file.
+  Cause, in the spec: the value lands after the retry's plan, so the untouched queue reopens on the priced plan's first place as
+  the button opens it (`_masterStart`, `s.first`). Here that is Standing Position, bottom, its moves as a cloze: dev's L2 list
+  puts a place asked for its moves before card-only places, and a probe read the list's rows Standing Position, 3-4 Mount, Mount
+  against the plan's visits 3-4 Mount, Mount, Standing Position. The test named the card at `s.idx` and ignored the open cloze.
+  Restated (1bd82d074, no assertion dropped): the title is read from what is open (the cloze, else the card), one claim is
+  added (what is open is the button's place), and "still answerable" reads the cloze's Show when a cloze is open. Green 3 of 3;
+  mutant G8-off (the late landing without its `_masterStart`, served neural.js fd68b714) red 2 of 2 at the new claim, then the
+  source was restored (cmp). Seen, not changed (dev's): the list's first place is titled "position 3 of 3", because the heading
+  numbers the plan's visits and the list puts a moves place first. Then origin/dev 799454eeb (v1.399.4, PR #527, the screens
+  gallery in the dev hub) was merged for real (5e9dafe5c). Three conflicts, no rerere replay: the version stays 1.400.0, dev's
+  new scripts are taken, the fingerprint is dev's whole (its _meta lost app_provenance in dev's census re-seed), and this
+  branch's app rows are re-seeded last. No app file changed: neural.js d5375b06 and gameplan.js 559fa0a8 are byte-identical to
+  5430fbc89's build. Runs on the merged build: gameplan-learning-loop, practice-list-route and plan-start-standing 46 passed (1
+  skipped by design). Units 2,242 of 2,242. validate:dev-hub OK once build:forward had rebuilt the built hub's two pages, which
+  lacked dev's noindex because they predated the merge. Figures unchanged: eager gzip 394,455 B, deferred raw 585,923 B.
