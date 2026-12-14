@@ -1416,9 +1416,11 @@ class Component extends DCLogic {
     // re-check, 14 Dec: the owner's answer outranks the ruling. On a phone the ✕ over a card leaves the drawer up, over 343 of a
     // 390 px screen, and a second ✕ shuts it; Esc shuts it and keeps the session). The head keeps its own press (the brand folds too). Only a press that BEGAN
     // there: a tap on the map that brings the drawer back (S3's look) has its click land on the drawer it just showed
-    // (map-cloze-look.spec.ts); a key's click (detail 0) on the slab or the ✕ folds
+    // (map-cloze-look.spec.ts); a key's click (detail 0) on the slab or the ✕ folds. NOT A PRESS ON THE DRAWER STILL WAITING FOR ITS
+    // FOOT (v1.401.0, D2, `data-foot-wait`): not shown yet, it takes the press itself so the map never hears it, and the map's
+    // play opens it straight on a card the player has not seen (foot-wait-press.spec.ts)
     const dr = this.drillRef.current, fold = (t) => t === dr || !!t.closest?.("[data-goal-slab],.ng-explorer-close");
-    dr?.addEventListener("pointerdown", (e) => { this._foldDown = fold(e.target); }, true);
+    dr?.addEventListener("pointerdown", (e) => { this._foldDown = fold(e.target) && !dr.hasAttribute("data-foot-wait"); }, true);
     dr?.addEventListener("click", (e) => {
       if (this._practiceInDrawer() && fold(e.target) && (e.detail === 0 || this._foldDown)) { e.stopPropagation(); this.drawerHome(); }
       this._foldDown = false;
