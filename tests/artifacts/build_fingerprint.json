@@ -1,26 +1,15 @@
 {
  "_meta": {
-  "app_provenance": {
-   "command": "npm run regenerate:neural",
-   "esbuild": "0.27.0",
-   "git_head": "9059b26997087e90c895880835a7881f65d51447",
-   "inputs": {
-    "tree": "87c070900032ef5126b324c6b2a90ff7ce21c960"
-   },
-   "package_version": "1.402.0",
-   "rows_from": "neural/dist",
-   "schema": "app-assets-rebuild-v2"
-  },
-  "capture_tree": "/home/user/bjj-orchestrator/scratch/shared/screens1/capture/capsc1-2d4812f9c/pr-screens1-2d4812f9c",
+  "capture_tree": "/home/user/bjj-orchestrator/scratch/shared/clip1/capture/capcl1-3b8360b8c/pr-clip1-3b8360b8c",
   "content_provenance": {
-   "capture_git_head": "2d4812f9c8e68d7b21c59485a13e484eb616331e",
-   "capture_id": "995d0d7d47534e1b9d64c3f650b5c90e",
+   "capture_git_head": "3b8360b8ce18684b0f33d441c773a6de49e64fa7",
+   "capture_id": "1f75bd154c724b39a73d601a7e175312",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
    "content_files": 6331,
    "content_md": 4549,
    "content_scope": "content-excluding-obsidian-v1",
-   "content_tree": "2a58eee5707770d8384d21b7e1fbc827ab3c0662",
+   "content_tree": "5625184bc60df07032af3efe1411ca5426f22b0e",
    "dirty_paths_end": [],
    "dirty_paths_start": [],
    "environment_assertions": {
@@ -45,11 +34,11 @@
    },
    "output_identity": {
     "files": 16344,
-    "sha256": "b25039c75091205b3d42cfd2faa250cdfae597934e762c811347aa727162a023"
+    "sha256": "eae7d666acf007e7c969e3edfd9339e7f0792038a178d304815f354affbabd8a"
    },
    "output_roots": [
-    "/home/user/bjj-orchestrator/qz/capsc1-2d4812f9c/source/public",
-    "/home/user/bjj-orchestrator/scratch/shared/screens1/capture/capsc1-2d4812f9c/pr-screens1-2d4812f9c"
+    "/home/user/bjj-orchestrator/qz/capcl1-3b8360b8c/source/public",
+    "/home/user/bjj-orchestrator/scratch/shared/clip1/capture/capcl1-3b8360b8c/pr-clip1-3b8360b8c"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"
@@ -89,7 +78,7 @@
    },
    "static/neural/app/gameplan.js": {
     "bytes": 80837,
-    "sha256": "91b21e0195ab833e04438160380e9c58f2fd948456033103c971a83685766928"
+    "sha256": "559fa0a8ae6170228e3368da310c6cfb573683ef52dad95e7598faa79e6ebee6"
    },
    "static/neural/app/mastery-gold.js": {
     "bytes": 892,
@@ -169,15 +158,15 @@
   "tags": 73
  },
  "census": {
-  "article_headings": 90051,
-  "article_links": 194122,
+  "article_headings": 90044,
+  "article_links": 194106,
   "files": 15778,
   "gzip_files": 1,
   "head_links": 49132,
   "html_pages": 6132,
-  "jsonld_blocks": 31111,
+  "jsonld_blocks": 31104,
   "meta_tags": 128593,
-  "outside_links": 144991,
+  "outside_links": 144984,
   "pages_with_article": 6131,
   "pages_with_canonical": 6132,
   "pages_with_description": 6131,
@@ -200,7 +189,7 @@
   "DefinedTerm": 3075,
   "FAQPage": 3085,
   "HowTo": 2935,
-  "ItemList": 3878,
+  "ItemList": 3871,
   "Organization": 6131,
   "WebApplication": 2,
   "WebPage": 5894,

@@ -174,16 +174,6 @@ description: "Complete guide to defending the Old School Sweep from half guard t
     {
       "@type": "VideoObject",
       "position": 1,
-      "name": "Old school sweep counter",
-      "description": "Old School Sweep (Defender) film study: Old school sweep counter.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/bTt-zpZCWos/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/bTt-zpZCWos",
-      "url": "https://www.youtube.com/watch?v=bTt-zpZCWos",
-      "duration": "PT16S"
-    },
-    {
-      "@type": "VideoObject",
-      "position": 2,
       "name": "BJJ Basics: Counter Old School Sweep",
       "description": "Old School Sweep (Defender) film study: BJJ Basics: Counter Old School Sweep.",
       "thumbnailUrl": "https://i.ytimg.com/vi/3CM7prP1kzc/hqdefault.jpg",
@@ -214,14 +204,6 @@ Defending the Old School Sweep requires immediate recognition of the sweep threa
 
 <p class="section-subtitle">Watch Old School Sweep (Defender) in action — curated instructionals</p>
 
-
-<div class="film-clip">
-
-![](https://www.youtube.com/watch?v=bTt-zpZCWos)
-
-<p class="clip-credit"><strong>Old school sweep counter</strong> · 0:16 · <a href="https://www.youtube.com/watch?v=bTt-zpZCWos" rel="noopener">Watch on YouTube</a></p>
-
-</div>
 
 <div class="film-clip">
 
