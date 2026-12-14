@@ -99,11 +99,16 @@ test("the player opens the sidebar: on the foot avatar's very spot, and its pres
   await expect.poll(() => page.evaluate(() => !!(window as W).__neural.deckShown), { message: "the press opens the drawer" }).toBe(true)
   await expect(page.locator(".ng-learning-list"), "on its list").toBeVisible()
   await expect(page.locator("[data-map-you]"), "the map's player steps back while the drawer holds the corner").toBeHidden()
-  // THE FOOT IS READ AS SHOWN (D2, `data-foot-wait`): the press on the player is this boot's first press, which asks for
-  // app/belt-art.js, and the drawer it opens is laid out but not shown, its foot unstyled, until that lands. Read in that wait,
-  // the foot's disc stood at (13, 834), not (17, 840): 1 red in 7 runs on the v1.399.3 merge, and every run with the file held.
-  await expect.poll(() => page.evaluate(() => !!(window as W).__neural._beltArt && !document.querySelector(".ng-drill")!.hasAttribute("data-foot-wait")),
-    { message: "the drawer shows, its foot's rules in (belt-art.js landed)" }).toBe(true)
+  // THE FOOT IS READ AT ONCE (D2 re-ruled, 14 Dec: the foot's rules are eager, and the drawer opened is drawn and pressable at
+  // once). The press on the player is this boot's first press, which asks for app/belt-art.js; the drawer no longer waits for it
+  // (D2 had it laid out but not shown, its foot unstyled, until that landed: "the drawer shows, its foot's rules in (belt-art.js
+  // landed)" was read first, removed by the re-ruling). Read on the press, the module still on its way or not
+  const drawn = await page.evaluate(() => {
+    const d = document.querySelector(".ng-drill") as HTMLElement
+    let op = 1; for (let e: HTMLElement | null = d; e; e = e.parentElement) op *= Number(getComputedStyle(e).opacity)
+    return d.getClientRects().length > 0 && op > 0.01 && !d.hasAttribute("data-foot-wait")
+  })
+  expect(drawn, "the drawer is drawn on the press, its foot styled (nothing waits for belt-art.js)").toBe(true)
   const open = await page.evaluate(() => {
     const r = (s: string) => { const b = document.querySelector(s)!.getBoundingClientRect(); return [b.left, b.top, b.width, b.height] }
     return { disc: r(".ngAcctChip .ng-badge-av"), play: r("[data-goal-slab] .ng-goal-play") }
@@ -453,7 +458,7 @@ test.describe("LAB PARITY (v1.401.0): the map's rail and the drawer's foot wear 
     if (v.touch) await tap(page, "[data-map-player]", "the player on the map")
     else await j.clickByMouse("[data-map-player]", "the player on the map")
     await expect.poll(() => page.evaluate(() => !!(window as W).__neural._beltArt && !!(window as W).__neural.deckShown && !document.querySelector(".ng-drill")!.hasAttribute("data-foot-wait")),
-      { message: "premise: the drawer shows, its foot's rules in" }).toBe(true)
+      { message: "premise: the drawer shows, the belt's drawing in (the foot's tag)" }).toBe(true)
     expect.soft((await style(page, ".ngAcctChip .ng-badge-av")).shadow, "the foot's disc keeps its glow (the lab's #10)").toBe(LOOK.footDisc)
     expect.soft((await style(page, ".ngAcctChip [data-belt-tag]")).shadow, "the foot's tag keeps its own (the lab's #10)").toBe(LOOK.footTag)
     const wrap = await style(page, ".ng-acctwrap")

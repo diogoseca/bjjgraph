@@ -64,10 +64,6 @@ type W = any
 const SERVED = resolve(__dirname, "../../source/public/static/neural")
 
 async function press(page: Page, selector: string, what: string, touch: boolean) {
-  // THE DRAWER'S FIRST OPEN WAITS FOR ITS FOOT'S RULES (v1.401.0, D2: `data-foot-wait`, not shown and taking no press until
-  // app/belt-art.js lands, at most 4 s): a control inside it is pressed once it shows, as a player's would be (R1-1 pressed
-  // the Master the game row a few ms after the press that opened the drawer and asked for the module: opacity 0.00)
-  await page.waitForFunction((sel) => !document.querySelector(sel)?.closest("[data-foot-wait]"), selector, { timeout: 6_000 })
   const at = await page.evaluate((sel) => {
     const el = document.querySelector(sel) as HTMLElement | null
     if (!el) return { ok: false, why: "no element matches", x: 0, y: 0 }

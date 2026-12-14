@@ -491,9 +491,9 @@ await build({
 // The belt drawn (the knot, one line) and the slab's pace (v1.401.0, the owner's U264 a: out of the boot payload). No static
 // import: the app's `_ensureBeltArt` imports it one frame and a task after the first playable hand, or on intent (the drawer
 // opened, the first press or key). Declared in check_payload_budget.py's DEFERRED; banned on boot by payload-first-hand.
-// ITS STYLESHEET RIDES IN IT (v1.401.0, D1 + D2): src/belt-art.css (the belt drawn and the drawer's foot), stripped and minified
-// as neural.css is, becomes the module's `NG_BELT_CSS`; the app writes it as a <style> when the module lands. Both halves are
-// asserted below, after neural.css is made (BELT_PROBE).
+// ITS STYLESHEET RIDES IN IT (v1.401.0, D1): src/belt-art.css (the belt drawn; the drawer's foot is eager again, D2 re-ruled),
+// stripped and minified as neural.css is, becomes the module's `NG_BELT_CSS`; the app writes it as a <style> when the module
+// lands. Both halves are asserted below, after neural.css is made (BELT_PROBE).
 const beltCSS = (await transform(readFileSync(R("src/belt-art.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, ""), { loader: "css", minify: true })).code.trim();
 await build({
   entryPoints: [R("src/belt-art.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
@@ -637,12 +637,17 @@ for (const sel of READ_PROBE) {
     );
   }
 }
-// THE SAME TWO HALVES FOR belt-art.css (v1.401.0, D1 + D2): its rules are in belt-art.js and in no eager rule. An empty sheet,
-// or a rule left in (or copied back to) helmet.html, ships the bytes twice or styles nothing; either throws here.
+// THE SAME TWO HALVES FOR belt-art.css (v1.401.0, D1): the belt drawn's rules are in belt-art.js and in no eager rule. An empty
+// sheet, or a rule left in (or copied back to) helmet.html, ships the bytes twice or styles nothing; either throws here.
+// AND THE FOOT'S THE OTHER WAY ROUND (D2 re-ruled, 14 Dec: the drawer opens drawn at once): eager, and never in the module.
 const beltJs = readFileSync(R("dist/belt-art.js"), "utf8");
-for (const sel of [".ng-belt-art", ".ng-belt-tag", ".ng-goal-go", ".ng-you-cog", ".ngSignupCta"]) {
+for (const sel of [".ng-belt-art", ".ng-belt-tag"]) {
   if (!beltCSS.includes(sel) || !beltJs.includes(sel)) throw new Error(`[build] belt-art.js is missing ${sel}: src/belt-art.css did not reach the module`);
   if (cssMin.includes(sel)) throw new Error(`[build] ${sel} is in the EAGER neural.css as well as belt-art.js: a rule of belt-art.css is in helmet.html`);
+}
+for (const sel of [".ng-acctwrap{", ".ng-goal-go", ".ng-you-cog", ".ngSignupCta"]) {
+  if (!cssMin.includes(sel)) throw new Error(`[build] the drawer's foot rule ${sel} is not in the EAGER neural.css: the foot would open unstyled`);
+  if (beltCSS.includes(sel)) throw new Error(`[build] the drawer's foot rule ${sel} is in belt-art.js: the foot's rules are eager (D2 re-ruled)`);
 }
 // POSITIVE COVERAGE, NOT SILENCE (§6.6): print what was removed, so a build that quietly stops
 // stripping — or one where the pattern matches nothing — is visible instead of looking clean.

@@ -16,10 +16,10 @@
 // no slots and the 4-digit number sits on a red tag inside the 48 px box (#37, 8.5 px tabular figures). Its look is
 // belt-art.css's `.ng-belt-art` and `.ng-belt-tag` rules, which style both class vocabularies, #89's (.st .bk .hl .cr and its
 // gradients) and the knot generator's (.ksh .kl .kd .kin .ke .khl).
-// ITS STYLESHEET COMES WITH IT (v1.401.0, D1 + D2, the BELT BYTES ruling of 9 Dec): neural/src/belt-art.css, the belt drawn and
-// the drawer's foot, is `NG_BELT_CSS` below, minified into this module by the build (an esbuild `define`; "" when this source
-// is imported as it is, as the unit does). The app writes it as `<style id="ng-belt-css">` when this module lands, before it
-// draws, and the drawer's first open waits for it (`_footShow`).
+// ITS STYLESHEET COMES WITH IT (v1.401.0, D1, the BELT BYTES ruling of 9 Dec): neural/src/belt-art.css, the belt drawn, is
+// `NG_BELT_CSS` below, minified into this module by the build (an esbuild `define`; "" when this source is imported as it is,
+// as the unit does). The app writes it as `<style id="ng-belt-css">` when this module lands, before it draws. The drawer's
+// foot is eager again and no open waits for this module (D2 re-ruled, 14 Dec).
 //
 // THE KNOT IS ONE LINE (the owner is still choosing it, U265). `NG_BELT_KNOT` below is the whole tie: band, knot and both
 // ends, because in every candidate the ends leave from under the knot at their own place, so the three swap together. The six

@@ -2,31 +2,44 @@ import { expect, test, type Page } from "@playwright/test"
 import { resolve } from "node:path"
 import { journey } from "../dsl"
 
-/** THE BELT'S SHEET, DEFERRED (v1.401.0, D1 + D2; the BELT BYTES ruling, 9 Dec 2026: "the belt must give bytes back before it
- * can merge. Do D1 and D2 ... D2: the first drawer open waits for the sheet, no unstyled foot").
+/** THE BELT'S SHEET, DEFERRED (v1.401.0, D1; the BELT BYTES ruling, 9 Dec 2026, and the orchestrator's D2 re-ruling, 14 Dec 2026:
+ * "a drawer that a player opened must be drawn and take presses at once").
  *
- * The rules of the belt drawn (D1) and of the drawer's foot (D2) left helmet.html's eager <style> for neural/src/belt-art.css,
- * which the build writes into the deferred `app/belt-art.js`; the app writes it as `<style id="ng-belt-css">` when that module
- * lands (`_ensureBeltArt`), and an open of the drawer before then is laid out but not shown (`data-foot-wait`) until it does
- * (`_footShow`). What a player sees, on the served build:
+ * The rules of the belt drawn (D1) left helmet.html's eager <style> for neural/src/belt-art.css, which the build writes into the
+ * deferred `app/belt-art.js`; the app writes it as `<style id="ng-belt-css">` when that module lands (`_ensureBeltArt`). The
+ * drawer foot's rules went with them (D2) and the drawer's first open waited for them; the re-ruling put them back in the eager
+ * sheet and took the wait away. What a player sees, on the served build:
  *   D1. THE BELT LOOKS AS IT DID: the drawn parts' computed styles (the drawing, every class of both vocabularies, the tag) are
  *       the build's before the move, for a white, a blue and a black belt, at 1440x900 and 390x844 (the table below was read
  *       off that build, 08f9a8d11, and this file runs green there). And with the module held, nothing it styles is ever on
  *       screen: no drawing and no tag exist, in any frame, and the moment they are put in, the sheet is already in.
- *   D2. THE FOOT IS NEVER ON SCREEN UNSTYLED: with the module held, the drawer opened by every way the app has (the logo, the
- *       search, the map's player and play, "/", a touch on the logo and on the player at 390x844, a hub that opens it at boot,
- *       a press made before the data and honoured at boot) is sampled on every animation frame and every DOM change from the
- *       press: the foot is not shown, or it is styled; it is not shown while the module is held (the open waits), and released,
- *       the drawer shows, styled. Esc while it waits shuts it, and the release does not reopen it. Landed before the press:
- *       no wait, the drawer shows on the press's own frame. A failed load: the drawer opens at once (styled late, by the retry
- *       the open asks for). A load that never answers: the drawer opens after NG_FOOT_WAIT_MS (4 s), not before.
- * The run on the build before the move (08f9a8d11): D1 green (nothing visible was to change); D2 RED at "the open waits for
- * the foot's rules" on every way (that build has no wait: the rules were eager) and green at "never unstyled".
+ *   D2. THE DRAWER IS DRAWN AT ONCE AND NEVER UNSTYLED: with the module held, the drawer opened by every way the app has (the
+ *       logo, the search, the map's player and play, "/", a touch on the logo and on the player at 390x844, a hub that opens it
+ *       at boot, a press made before the data and honoured at boot) is sampled on every animation frame and every DOM change
+ *       from the press: shown on the press (no frame with the drawer open and not shown), its foot styled whenever it is shown,
+ *       and released, the drawing lands into the open drawer. Esc shuts it, and the release does not reopen it. Landed before
+ *       the press: the same. A failed load touches nothing: the drawer opens at once, styled, and the next open asks again under
+ *       its own URL and draws the belt. ABORTED (the independent reader's M2, as the re-ruling reduced it): with every request
+ *       for app/belt-art.js aborted, at 1440x900 by mouse and 390x631 by touch, the drawer opens at once, the foot's two icons are
+ *       their intended size (the slab's play 20 px, the cog 18 px), every control of the foot takes a press (the cog and the
+ *       badge open the menu, the guest's link its dialog, the slab Master the game), and the avatar shows its disc without its
+ *       belt until the drawing lands (the slab's own ask, let through).
+ * REMOVED BY THE RE-RULING (each named in the PR body with what replaced it): "the open waits for the foot's rules (not shown while
+ * they are held)" and "premise, the drawer was open and waiting" (now: shown on the press, no frame open and not shown);
+ * "released, the drawer shows" (now: released, the drawing lands into the open drawer); Esc's "waiting" (now: shown at once);
+ * the failed load's "waiting while the load is under way", "the failed load ends the wait" and "styled late, when the retry
+ * lands" (now: shown and styled at once; the retry the next open's, under its own URL); and the load that never answers, "still
+ * waiting at 3 s" and "shown once the bound has passed" (now: the ABORTED proof, and the held module's "shown on the press").
+ * The run on the build before the move (08f9a8d11): D1 green (nothing visible was to change).
  * Red-proof (each applied to the source, rebuilt, this file run alone after a green control, restored; recorded in the
  * archive entry, v1.401.0):
  *   S1 a rule of the drawing dropped from belt-art.css (`.ng-belt-art .slv`)        → "the belt looks as it did"
  *   S2 the sheet written a task after the drawing (`setTimeout`)                     → "nothing it styles is on screen before it"
- *   S3 the wait removed (`held` always false in `applyDeckVisibility`)               → "the foot is never on screen unstyled"
+ *   W1 the wait brought back alone (the opened drawer at opacity 0 while belt-art.js is on its way; its rules still eager)
+ *                                                                                    → D2 "shown on the press", every way
+ *   W2 D2 whole (the build before the re-ruling, 3e8435319: the foot's rules in belt-art.js, the wait)
+ *                                                                                    → D2 "shown on the press", and ABORTED's
+ *                                                                                      "the foot's icons are their size"
  */
 
 type W = any
@@ -198,26 +211,28 @@ const shownNow = (page: Page) => page.evaluate(() => {
   let op = 1; for (let e: HTMLElement | null = f; e; e = e.parentElement) op *= Number(getComputedStyle(e).opacity)
   return f.getClientRects().length > 0 && op > 0.01
 })
-/** the claims every way shares: the press opens it (state), it is not shown while the module is held (the wait), released it
- *  shows, styled, and no frame or change between shows the foot unstyled */
-async function waitsThenShows(page: Page, j: ReturnType<typeof journey>, how: string) {
+/** the claims every way shares (D2 re-ruled): the press opens it (state), it is shown on the press while the module is held (no
+ *  frame or change open and not shown), its foot styled whenever shown, and released, the drawing lands into the open drawer */
+async function drawnAtOnce(page: Page, j: ReturnType<typeof journey>, how: string) {
   await expect.poll(() => page.evaluate(() => !!(window as W).__neural.deckShown), { message: `${how}: the press opens the drawer` }).toBe(true)
-  await expect.poll(() => asked(j), { message: `${how}: the drawing (and the foot's rules) asked for` }).toBeGreaterThan(0)
+  expect(await shownNow(page), `${how}: shown on the press, the drawing still held (nothing waits for it)`).toBe(true)
+  await expect.poll(() => asked(j), { message: `${how}: the drawing asked for` }).toBeGreaterThan(0)
   await page.waitForTimeout(400)
   const held: any[] = await page.evaluate(() => (window as W).__footS.slice())
   expect(held.filter((s) => s.shown && !STYLED.has(s.styled)).slice(0, 3), `${how}: the foot is never on screen unstyled, while the module is held (${held.length} frames and changes sampled)`).toEqual([])
-  expect(await shownNow(page), `${how}: the open waits for the foot's rules (not shown while they are held)`).toBe(false)
+  expect(held.filter((s) => s.open && !s.shown).slice(0, 3), `${how}: shown on the press: no frame or change with the drawer open and not shown, while the module is held`).toEqual([])
   j.releasePayload("app/belt-art.js")
-  await expect.poll(() => shownNow(page), { message: `${how}: released, the drawer shows` }).toBe(true)
+  await expect(page.locator(".ngAcctChip .ng-you-av .ng-belt-art"), `${how}: released, the drawing lands into the open drawer`).toHaveCount(1, { timeout: 30_000 })
+  expect(await shownNow(page), `${how}: released, the drawer is still shown`).toBe(true)
   const S = await stopFoot(page)
   const bad = S.filter((s) => s.shown && !STYLED.has(s.styled))
-  expect(bad.slice(0, 3), `${how}: the foot is never on screen unstyled, from the press to the drawer shown (${S.length} frames and changes sampled)`).toEqual([])
+  expect(bad.slice(0, 3), `${how}: the foot is never on screen unstyled, from the press to the drawing landed (${S.length} frames and changes sampled)`).toEqual([])
   expect(S.some((s) => s.shown), `${how}: premise, the foot was seen on screen`).toBe(true)
-  expect(S.filter((s) => s.open && !s.shown).length, `${how}: premise, the drawer was open and waiting`).toBeGreaterThan(0)
+  expect(S.filter((s) => s.open && !s.shown).slice(0, 3), `${how}: shown on the press: no frame or change open and not shown, from the press to the drawing landed`).toEqual([])
 }
 const HELD = { "app/belt-art.js": { never: true } }
 
-test.describe("D2: the drawer's first open waits for the foot's rules, by every way it opens (1440)", () => {
+test.describe("D2: the drawer opened is drawn at once, by every way it opens, the drawing held (1440)", () => {
   const ways: { how: string; press: (page: Page, j: ReturnType<typeof journey>) => Promise<void> }[] = [
     { how: "the logo", press: (_p, j) => j.clickByMouse(".ng-logo", "the drawer icon") },
     { how: "the search", press: (_p, j) => j.clickByMouse(".ng-search", "the search icon") },
@@ -229,12 +244,12 @@ test.describe("D2: the drawer's first open waits for the foot's rules, by every 
     const j = await bootRecord(page, 7, HELD)
     await watchFoot(page)
     await w.press(page, j)
-    await waitsThenShows(page, j, w.how)
+    await drawnAtOnce(page, j, w.how)
   })
   test("a hub, which opens the drawer itself at boot", async ({ page }) => {
     const j = await bootRecord(page, 7, HELD, "/Positions")
     await watchFoot(page)
-    await waitsThenShows(page, j, "a hub at boot")
+    await drawnAtOnce(page, j, "a hub at boot")
   })
   test("a press made before the data, honoured at boot (EARLY1)", async ({ page }) => {
     const j = journey(page)
@@ -244,15 +259,15 @@ test.describe("D2: the drawer's first open waits for the foot's rules, by every 
     await j.clickByMouse(".ng-logo", "the drawer icon, before the data")
     await expect(page.locator(".ng-logo"), "the press was taken (EARLY1's pressed look)").toHaveAttribute("aria-busy", "true")
     j.releasePayload("graph-data.json")
-    await waitsThenShows(page, j, "the early press")
+    await drawnAtOnce(page, j, "the early press")
   })
-  test("Esc while it waits shuts it, and the release does not reopen it; the next open shows at once", async ({ page }) => {
+  test("Esc shuts the drawer opened with the drawing held, and the release does not reopen it; the next open shows at once", async ({ page }) => {
     const j = await bootRecord(page, 7, HELD)
     await j.clickByMouse(".ng-logo", "the drawer icon")
     await expect.poll(() => page.evaluate(() => !!(window as W).__neural.deckShown)).toBe(true)
-    expect(await shownNow(page), "waiting").toBe(false)
+    expect(await shownNow(page), "shown on the press, the drawing held").toBe(true)
     await page.keyboard.press("Escape")
-    await expect.poll(() => page.evaluate(() => !!(window as W).__neural.deckShown), { message: "Esc shuts the waiting drawer" }).toBe(false)
+    await expect.poll(() => page.evaluate(() => !!(window as W).__neural.deckShown), { message: "Esc shuts the drawer" }).toBe(false)
     j.releasePayload("app/belt-art.js")
     await expect(page.locator(".ng-you-av .ng-belt-art"), "the drawing lands").toHaveCount(2, { timeout: 30_000 })
     await page.waitForTimeout(300)
@@ -281,7 +296,7 @@ test.describe("D2: by touch at 390x844", () => {
     const j = await bootRecord(page, 7, HELD)
     await watchFoot(page)
     await tap(page, w.sel, w.how)
-    await waitsThenShows(page, j, w.how)
+    await drawnAtOnce(page, j, w.how)
   })
 })
 
@@ -300,29 +315,81 @@ test("D2: landed before the press, no wait: the drawer shows on the press, style
   expect(S.filter((s) => s.shown && !STYLED.has(s.styled)), "never unstyled").toEqual([])
 })
 
-test("D2: a failed load does not leave the drawer unopenable: it opens at once, styled late by the open's own retry", async ({ page }) => {
+test("D2: a failed load touches nothing: the drawer opens at once, styled; the next open asks again under its own URL and draws the belt", async ({ page }) => {
   const j = await bootRecord(page, 7)
   const urls: string[] = []
-  // the first request fails 300 ms after it is made (the open is waiting by then), every later one is served
+  // the first request fails 300 ms after it is made (the drawer is open by then), every later one is served
   await page.route(/\/app\/belt-art\.js/, (r) => { urls.push(r.request().url()); return urls.length === 1 ? new Promise<void>((ok) => setTimeout(() => ok(r.abort()), 300)) : r.fallback() })
   const t0 = Date.now()
   await j.clickByMouse(".ng-logo", "the drawer icon")
-  expect(await shownNow(page), "waiting while the load is under way").toBe(false)
-  await expect.poll(() => shownNow(page), { message: "the failed load ends the wait: the drawer shows", timeout: 2_000 }).toBe(true)
-  expect(Date.now() - t0, "at once, not after the 4 s bound").toBeLessThan(2_000)
-  await expect.poll(() => urls.length, { message: "the open's retry goes out, under its own URL" }).toBe(2)
+  expect(await shownNow(page), "shown at once, while the load is under way").toBe(true)
+  expect(await page.evaluate(() => getComputedStyle(document.querySelector(".ng-goal-go")!).height), "styled at once, before any load lands").toBe("44px")
+  expect(Date.now() - t0, "at once").toBeLessThan(2_000)
+  await expect.poll(() => page.evaluate(() => ((window as W).__neural._beltArtTries || 0) >= 1), { message: "premise: the first load failed" }).toBe(true)
+  expect(await shownNow(page), "the failure leaves the drawer as it was: shown").toBe(true)
+  await page.keyboard.press("Escape")
+  await expect.poll(() => page.evaluate(() => !!(window as W).__neural.deckShown)).toBe(false)
+  await j.clickByMouse(".ng-logo", "the drawer icon again")
+  await expect.poll(() => urls.length, { message: "asked again by the next open at the latest, under its own URL" }).toBe(2)
   expect(new URL(urls[1]).searchParams.get("retry")).toBe("1")
-  await expect.poll(() => page.evaluate(() => getComputedStyle(document.querySelector(".ng-goal-go")!).height), { message: "styled late, when the retry lands" }).toBe("44px")
+  await expect(page.locator(".ngAcctChip .ng-you-av .ng-belt-art"), "the retry lands: the belt is drawn").toHaveCount(1, { timeout: 30_000 })
+  expect(await page.evaluate(() => getComputedStyle(document.querySelector(".ng-goal-go")!).height), "still styled").toBe("44px")
 })
 
-test("D2: a load that never answers does not leave the drawer unopenable: it opens after the 4 s bound, not before", async ({ page }) => {
-  const j = await bootRecord(page, 7, HELD)
-  await j.clickByMouse(".ng-logo", "the drawer icon")
-  const t0 = Date.now()
-  await expect.poll(() => page.evaluate(() => !!(window as W).__neural.deckShown)).toBe(true)
-  await page.waitForTimeout(3_000)
-  expect(await shownNow(page), "still waiting at 3 s").toBe(false)
-  await expect.poll(() => shownNow(page), { message: "shown once the bound has passed", timeout: 4_000 }).toBe(true)
-  expect(Date.now() - t0, "at the bound (4 s), not long after").toBeLessThan(5_500)
-  void j
-})
+/** ABORTED (M2): every request for the module aborted, the foot measured and pressed as a player presses it */
+for (const [label, viewport, touch] of [["1440x900 by mouse", { width: 1440, height: 900 }, false], ["390x631 by touch", { width: 390, height: 631 }, true]] as const) {
+  test.describe(`D2, ABORTED: ${label}`, () => {
+    test.use(touch ? { viewport, hasTouch: true, isMobile: true } : { viewport })
+    test(`with app/belt-art.js aborted, the drawer opens at once, the foot's icons are their size, every foot control takes a press, and the avatar shows without its belt until the drawing lands (${label})`, async ({ page }) => {
+      await bootRecord(page, 7)
+      const urls: string[] = []
+      let abort = true
+      await page.route(/\/app\/belt-art\.js/, (r) => { urls.push(r.request().url()); return abort ? r.abort() : r.fallback() })
+      const press = async (sel: string, what: string) => {
+        const at = await page.evaluate((s) => {
+          const el = [...document.querySelectorAll(s)].find((e) => e.getClientRects().length) as HTMLElement | undefined
+          if (!el) return { ok: false, why: "nothing on screen matches", x: 0, y: 0 }
+          const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, top = document.elementFromPoint(x, y)
+          return { ok: !!top && (top === el || el.contains(top)), why: top ? "<" + top.tagName.toLowerCase() + " " + (top as HTMLElement).className + ">" : "nothing", x, y }
+        }, sel)
+        expect(at.ok, `${what}: the point under the press is the control (${at.why})`).toBe(true)
+        if (touch) await page.touchscreen.tap(at.x, at.y); else await page.mouse.click(at.x, at.y)
+      }
+      const menuOpen = () => page.evaluate(() => !!(window as W).__neural._acctMenuOpen)
+      await press(".ng-logo", "the drawer icon")
+      await expect.poll(() => page.evaluate(() => !!(window as W).__neural.deckShown), { message: "the press opens the drawer" }).toBe(true)
+      expect(await shownNow(page), "the drawer opens at once, the drawing's request aborted").toBe(true)
+      await expect.poll(() => urls.length, { message: "premise: the drawing was asked for, and its request aborted" }).toBeGreaterThan(0)
+      await expect.poll(() => page.evaluate(() => !(window as W).__neural._beltArtLoad), { message: "premise: the load failed" }).toBe(true)
+      const look = await page.evaluate(() => {
+        const box = (s: string) => { const el = document.querySelector(s); if (!el) return null; const r = el.getBoundingClientRect(); return [Math.round(r.width), Math.round(r.height)] }
+        const disc = document.querySelector(".ngAcctChip .ng-badge-av") as HTMLElement
+        return { play: box(".ng-goal-play svg"), cog: box(".ng-you-cog svg"), slab: box(".ng-goal-go")![1], chip: box(".ngAcctChip")![1],
+          disc: box(".ngAcctChip .ng-badge-av"), discShown: getComputedStyle(disc).visibility !== "hidden" && getComputedStyle(disc).display !== "none",
+          belt: document.querySelectorAll(".ng-you-av .ng-belt-art").length, landed: !!(window as W).__neural._beltArt }
+      })
+      expect([look.play, look.cog], "the foot's icons are their intended size: the slab's play 20 px, the cog 18 px").toEqual([[20, 20], [18, 18]])
+      expect([look.slab, look.chip], "the foot is laid out: the slab 44 px, you 48 px").toEqual([44, 48])
+      expect({ disc: look.disc, shown: look.discShown, belt: look.belt, landed: look.landed }, "the avatar shows its disc without its belt").toEqual({ disc: [38, 38], shown: true, belt: 0, landed: false })
+      // every control of the foot takes a press
+      await press(".ng-you-cog", "the cog")
+      await expect.poll(menuOpen, { message: "the cog opens the menu" }).toBe(true)
+      await page.keyboard.press("Escape")
+      await expect.poll(menuOpen, { message: "Esc shuts the menu" }).toBe(false)
+      await press(".ngAcctChip", "the badge")
+      await expect.poll(menuOpen, { message: "the badge opens the menu" }).toBe(true)
+      await page.keyboard.press("Escape")
+      await expect.poll(menuOpen, { message: "Esc shuts the menu" }).toBe(false)
+      const cta = await page.evaluate(() => { const c = document.querySelector(".ngSignupCta") as HTMLElement; return { shown: c.getClientRects().length > 0 && getComputedStyle(c).display !== "none", kind: c.getAttribute("data-cta") } })
+      expect(cta.shown, "premise: the guest's link is shown (a guest with a record here)").toBe(true)
+      await press(".ngSignupCta", "the guest's link")
+      await expect(page.locator("body"), "the guest's link opens its dialog").toContainText(cta.kind === "save" ? "Create your account" : "Welcome back")
+      await page.evaluate(() => (window as W).__neural.closeModal())
+      // the drawing let through now: the slab's own open asks again (its next intent), and the belt lands
+      abort = false
+      await press('[data-goal-slab] [data-b="due"]', "the goal slab")
+      await expect(page.locator(".ng-drill[data-practice-page]"), "the slab opens Master the game").toHaveCount(1)
+      await expect(page.locator(".ngAcctChip .ng-you-av .ng-belt-art"), "the avatar wears its belt once the drawing lands").toHaveCount(1, { timeout: 30_000 })
+    })
+  })
+}
