@@ -1,20 +1,9 @@
 {
  "_meta": {
-  "app_provenance": {
-   "command": "npm run regenerate:neural",
-   "esbuild": "0.27.0",
-   "git_head": "31de7eeb45e5b8a44aa8097cc163a5c22d76f865",
-   "inputs": {
-    "tree": "70ab5541645b6fe7a5c201be3aee54327ae3a6da"
-   },
-   "package_version": "1.401.0",
-   "rows_from": "neural/dist",
-   "schema": "app-assets-rebuild-v2"
-  },
-  "capture_tree": "/home/user/bjj-orchestrator/scratch/shared/clip1/capture/capcl1-3b8360b8c/pr-clip1-3b8360b8c",
+  "capture_tree": "/home/user/bjj-orchestrator/golden/pr-belt-4172cd0b6/pr-belt-4172cd0b6",
   "content_provenance": {
-   "capture_git_head": "3b8360b8ce18684b0f33d441c773a6de49e64fa7",
-   "capture_id": "1f75bd154c724b39a73d601a7e175312",
+   "capture_git_head": "4172cd0b625320109f8335fa3bffc181d56376b0",
+   "capture_id": "d070f206e1d44cb7bfbd36d40a467d3c",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
    "content_files": 6331,
@@ -44,12 +33,12 @@
     }
    },
    "output_identity": {
-    "files": 16344,
-    "sha256": "eae7d666acf007e7c969e3edfd9339e7f0792038a178d304815f354affbabd8a"
+    "files": 16345,
+    "sha256": "8b284e1088d39e28078d298fa683adce7a24b84a6ad3837620d592053ccec0f8"
    },
    "output_roots": [
-    "/home/user/bjj-orchestrator/qz/capcl1-3b8360b8c/source/public",
-    "/home/user/bjj-orchestrator/scratch/shared/clip1/capture/capcl1-3b8360b8c/pr-clip1-3b8360b8c"
+    "/home/user/bjj-orchestrator/design/uxlab/cap-belt/source/public",
+    "/home/user/bjj-orchestrator/golden/pr-belt-4172cd0b6/pr-belt-4172cd0b6"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"
@@ -152,7 +141,7 @@
   "css": 5,
   "gzip": 1,
   "html": 6132,
-  "js": 15,
+  "js": 16,
   "json_opaque": 4990,
   "json_semantic": 5,
   "text_opaque": 4614,
@@ -169,13 +158,13 @@
   "Systems": 84,
   "Transitions": 4045,
   "markdown": 4547,
-  "static": 5080,
+  "static": 5081,
   "tags": 73
  },
  "census": {
   "article_headings": 90044,
   "article_links": 194106,
-  "files": 15778,
+  "files": 15779,
   "gzip_files": 1,
   "head_links": 49132,
   "html_pages": 6132,
@@ -191,7 +180,7 @@
   "semantic_json": 5,
   "semantic_text": 7,
   "semantic_xml": 2,
-  "static_files": 5080
+  "static_files": 5081
  },
  "distinct_values": {
   "name=description": 4478,
