@@ -13,7 +13,11 @@ import { journey } from "../dsl"
  * its foot, and the belt is worn by the badge's avatar beside it (`.ngAcctChip .ng-you-av`: `data-belt`, `data-stripes`,
  * `data-belt-state`, `data-belt-number`); the number and its lines are Master the game's own belt row's
  * (`[data-master-top] [data-belt-row]`, one press away). So the drawer opening is read off the avatar, and the row off Master
- * the game; the placeholder's width claim went with the drawer's row (the avatar holds no number but black's tag).
+ * the game. THE ROW'S OWN TWO CLAIMS STAY ON THE ROW (the independent reader of v1.401.0, M3: they were dropped when the drawer's
+ * row left, though Master the game's row still draws the same placeholder): while its number is checked the row holds a quiet
+ * placeholder, invisible and the width of a number, and nothing jumps when the number lands (the belt and the number's box keep
+ * their widths), at 1440 by mouse and 390 by touch (`rowWaits`). Mutant M3 (the placeholder taken out of the layout,
+ * helmet.html's `.ng-belt-num[aria-hidden="true"]` display:none, rebuilt, run, restored with cmp) → red at "a quiet placeholder".
  *
  * The law (the levels, the merge, the guest, the promotion, a reopen) is pinned headless in tests/belt_row.test.mjs with
  * its mutants; the words are pinned there from the rendered markup. This file pins the browser's half: the order of the
@@ -159,6 +163,38 @@ async function story(page: Page, touch: boolean) {
   expect([row.clipped, row.inside], "no text clips, and the row stays inside the drawer").toEqual([false, true])
 }
 
+// M3: Master the game's own belt row, opened while its live check is held: the placeholder, then the number, nothing jumping
+async function rowWaits(page: Page, touch: boolean) {
+  const { ratingFixture, ratingApp } = await import("../../tests/_rating_fixture.mjs")
+  const fx = ratingFixture(SERVED)
+  const a = ratingApp(SERVED, "gi")
+  a.srs = fx.blob.srs; a.stage = fx.blob.stage; a.moves = fx.blob.moves; a._epochDay = () => fx.day
+  const want = a.rating()
+  expect([want.status, want.final], "the unit's construction reads the record").toEqual(["ok", true])
+  await bootSeeded(page, fx)
+  // hold both live files until the waiting row is measured (registered after the boot: the newest route wins)
+  let release!: () => void
+  const gate = new Promise<void>((r) => { release = r })
+  await page.route(/\/flashcards\/live-\d+\.json(\?.*)?$/, async (r) => {
+    await gate
+    const name = new URL(r.request().url()).pathname.split("/").pop()!
+    await r.fulfill({ status: 200, contentType: "application/json", body: readFileSync(resolve(SERVED, "flashcards", name), "utf8") })
+  })
+  await press(page, ".ng-logo", "the drawer icon", touch)
+  await press(page, '[data-explore-stats] [data-b="due"]', "the goal slab", touch)
+  await journey(page).masterList()
+  const row = page.locator("[data-master-top] [data-belt-row]")
+  await expect(row, "premise: Master the game's row waits for its number").toHaveAttribute("data-belt-state", "wait")
+  const waiting = (await rowState(page))!
+  expect([waiting.belt, waiting.stripes, waiting.number], "waiting: the belt held, no number").toEqual(["white", "0", ""])
+  expect([waiting.hidden, waiting.numW > 20], "a quiet placeholder: invisible, the width of a number").toEqual([true, true])
+  release()
+  await expect(row).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
+  const landed = (await rowState(page))!
+  expect(landed.number, "the number: the unit's for the same record, rounded down").toBe(String(Math.floor(want.points)))
+  expect([landed.beltW, landed.numW], "nothing jumps when it lands: the belt and the number's box keep their widths").toEqual([waiting.beltW, waiting.numW])
+}
+
 async function dip(page: Page, touch: boolean) {
   const { ratingFixture } = await import("../../tests/_rating_fixture.mjs")
   const fx = ratingFixture(SERVED)
@@ -233,6 +269,9 @@ async function flip(page: Page, touch: boolean) {
 test("the belt at 1440 by mouse: the belt held, then the number once checked; nothing jumps; only the level is written; the tap opens today's session", async ({ page }) => {
   await story(page, false)
 })
+test("Master the game's belt row at 1440 by mouse: a quiet placeholder of a number's width, then the number; nothing jumps (M3)", async ({ page }) => {
+  await rowWaits(page, false)
+})
 test("the dip at 1440: the stripes stay and the second line says so", async ({ page }) => {
   await dip(page, false)
 })
@@ -260,6 +299,9 @@ test.describe("phone 390x631, by touch", () => {
   test.use({ viewport: { width: 390, height: 631 }, hasTouch: true, isMobile: true })
   test("the belt at 390 by touch: the belt held, then the number once checked; nothing jumps; only the level is written; the tap opens today's session", async ({ page }) => {
     await story(page, true)
+  })
+  test("Master the game's belt row at 390 by touch: a quiet placeholder of a number's width, then the number; nothing jumps (M3)", async ({ page }) => {
+    await rowWaits(page, true)
   })
   test("the dip at 390: the stripes stay and the second line fits", async ({ page }) => {
     await dip(page, true)
