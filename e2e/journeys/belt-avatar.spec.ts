@@ -83,7 +83,8 @@ const drawn = (page: Page) => expect(page.locator(".ng-you-av .ng-belt-art"), "t
 
 test("the player opens the sidebar: on the foot avatar's very spot, and its press opens the drawer", async ({ page }) => {
   const j = journey(page)
-  await j.boot("/")
+  // the belt's drawing held for the whole test (it never lands): the drawer and its foot are read without it
+  await j.boot("/", { payloads: { "app/belt-art.js": { never: true } } })
   await page.waitForFunction(() => !!(window as W).__neural?._progressLoaded)
   await expect(page.locator("[data-map-player]"), "the player holds the map's corner").toBeVisible()
   const shut = await page.evaluate(() => {
@@ -102,7 +103,9 @@ test("the player opens the sidebar: on the foot avatar's very spot, and its pres
   // THE FOOT IS READ AT ONCE (D2 re-ruled, 14 Dec: the foot's rules are eager, and the drawer opened is drawn and pressable at
   // once). The press on the player is this boot's first press, which asks for app/belt-art.js; the drawer no longer waits for it
   // (D2 had it laid out but not shown, its foot unstyled, until that landed: "the drawer shows, its foot's rules in (belt-art.js
-  // landed)" was read first, removed by the re-ruling). Read on the press, the module still on its way or not
+  // landed)" was read first, removed by the re-ruling). Read with the module held: on the build before the re-ruling (W2) this
+  // read is red
+  expect(await page.evaluate(() => !(window as W).__neural._beltArt), "premise: the belt's drawing is held").toBe(true)
   const drawn = await page.evaluate(() => {
     const d = document.querySelector(".ng-drill") as HTMLElement
     let op = 1; for (let e: HTMLElement | null = d; e; e = e.parentElement) op *= Number(getComputedStyle(e).opacity)
