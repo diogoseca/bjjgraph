@@ -13,7 +13,9 @@
    NG_FOOT_WAIT_MS shows it then: either way the foot is styled late, when a later load lands (the open's own retry).
    The order of the rules is theirs in helmet.html; they now come after every eager rule, and the computed styles of the foot
    and the avatars were compared with the build before the move (e2e/journeys/belt-sheet.spec.ts). */
-  .ng-acctwrap{flex:none;display:flex;flex-direction:column;gap:var(--ng-you-gap);padding:8px var(--ng-you-x) var(--ng-you-pb);border-top:1px solid rgba(150,170,210,.1);background:rgba(15,17,30,.35);}
+  /* the foot's band (LAB PARITY at 390x631, v1.401.0, the lab's computed value): #2's bottom block, kept under #10 and #12's two
+     tiers, darkening downward on no colour of its own */
+  .ng-acctwrap{flex:none;display:flex;flex-direction:column;gap:var(--ng-you-gap);padding:8px var(--ng-you-x) var(--ng-you-pb);border-top:1px solid rgba(150,170,210,.1);background:linear-gradient(180deg,rgba(15,17,30,.2),rgba(15,17,30,.6));}
   .ng-acctwrap button{margin:0;font-family:"Plus Jakarta Sans",sans-serif;-webkit-tap-highlight-color:transparent;}
   /* the goal slab (#10, #34): the line, a stitched thread in the belt's colour (green once the goal is met), the play (#29) */
   .ng-goal-go{position:relative;display:flex;align-items:flex-end;gap:10px;width:100%;height:var(--ng-slab);padding:0 5px 5px 12px;border:1px solid rgba(150,170,210,.14);border-radius:12px;background:rgba(255,255,255,.035);color:inherit;text-align:left;cursor:pointer;transition:border-color .15s,background-color .15s;}
