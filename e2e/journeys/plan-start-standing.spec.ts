@@ -152,8 +152,9 @@ async function press(page: Page, j: ReturnType<typeof journey>, sel: string, wha
 /** Two presses back to back, as a player's double press is: measured at the control's centre (the list first when it is behind the card),
  *  then sent as ONE batch of input events (mouse: a move, down, up, down, up; touch: start, end, start, end), so no round trip of
  *  the test runs between the presses. ONE BATCH, NOT TWO PRESSES (PLAN4, 14 Dec 2026): as two awaited presses, a round trip of
- *  the test ran between them, and More's price (it starts when ≡ shows the button) lands at 20x CPU 78 to 114 ms after the second
- *  press here; on dev 2018450c0's e2e-full (shard 3, 10 Dec) it landed between them: the first press was answered (ten decks,
+ *  the test ran between them, and More's price (it starts when the button is first in view, `moreSeen`: on this card, when the
+ *  list is shown through the app's seam, `unfold` / `masterListSeam`; the card has no ≡) lands at 20x CPU 78 to 114 ms after the
+ *  second press here; on dev 2018450c0's e2e-full (shard 3, 10 Dec) it landed between them: the first press was answered (ten decks,
  *  the first open) and the second fell on the card ("both presses landed": 1). With 200 ms between the two presses that red
  *  comes 2 runs of 3 by mouse; batched, 0 of 6 at both sizes, the two presses 30 to 40 ms apart. What is left is the FIRST
  *  press's own margin (the price must still be out when the batch lands): the scroll and the measure are one evaluate for that,

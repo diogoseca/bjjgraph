@@ -46,7 +46,10 @@ import { journey } from "../dsl"
  * and 3 read the rows the player had (`keys` as before the press: a landing run under the press takes the priced plan's).
  * NOT COVERED: a touch held across the landing (a hold of seconds is a long press, not a tap; the probe's 150 ms taps
  * straddling a released landing answered 6 of 6 on dev already); ‹ (disabled on the first ask); the place row (no press since
- * U280 d); LA and LB together (not run on this branch).
+ * U280 d); LA and LB together (not run on this branch); and a landing owed to a held press still running after the release,
+ * which is no longer proven on this card: dev's 2 read the plan taken after the press (`value` "ok", ≡ not being a touch);
+ * › and Show touch the session, so the owed landing returns early (`_practiceTouched`), and 2 and 3's `touched` check passes
+ * after any landing, because `_practiceValueLanded` clears `s.valueFace`.
  */
 
 type W = any

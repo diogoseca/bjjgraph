@@ -8530,7 +8530,7 @@ class Component extends DCLogic {
     // reader's finding 4; Esc and the drawer's own exits already clear it)
     if (this._mc && this._mc.surface === "practice") { this._mc.spent = true; this._mc = null; }
     this._openRow = this._focusRow = null;
-    s.list = true; s.auto = 2; s.frame = false; this._masterMode(s); this._masterPaint(s);   // ≡ is the list, never a card again (PUX1-R1, finding 1)
+    s.list = true; s.auto = 2; s.frame = false; this._masterMode(s); this._masterPaint(s);   // the list asked for again (a door; ≡ until v1.400.0) is the list, never a card again (PUX1-R1, finding 1)
     const l = this.drillListRef.current; if (l) l.scrollTop = 0;
     this._askBeltRow();
   }
