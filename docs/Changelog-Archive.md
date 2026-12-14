@@ -26783,3 +26783,61 @@ had not touched them).
   5430fbc89's build. Runs on the merged build: gameplan-learning-loop, practice-list-route and plan-start-standing 46 passed (1
   skipped by design). Units 2,242 of 2,242. validate:dev-hub OK once build:forward had rebuilt the built hub's two pages, which
   lacked dev's noindex because they predated the merge. Figures unchanged: eager gzip 394,455 B, deferred raw 585,923 B.
+
+## v1.402.0 — Master the game picks new things by a win +1 and a loss −1: no setting (LOSS4; the owner's answer to U281, 14 Dec 2026)
+
+**The owner, 14 Dec**, on U281 ("the loss weight as a setting: what is the default?"): "all available options are bad - a loss
+is like -1 and a win is +1, challenge me fi you think there's a better way to go about this that doesnt involve showing an extra
+setting to the user pls". No setting, no Settings row, no stored key, nothing synced. It replaces U267 a (7 Dec, v1.382.0: win
+chance only) and the Settings row U281 asked about.
+
+**What changed:** `NG_PQ_LOSS` 0 → 1 (practice-queue.src.js). Checked in the code first: a new thing's value is FLOW's
+`win − λ·loss` over a roll from standing (`ngFlowV0` / `ngFlowAdjointSteps`, read by `ngPqValueSteps`), and a roll still
+undecided at FLOW's horizon (`NG_FLOW_H`, 11 plies) counts 0. So λ 1 is exactly "a win +1, a loss −1, a roll that runs out
+0". Read by `ngPracticeOrder` alone: the plan's new things and its More new cards (`deckValue`, the same solve). What a player
+sees: the order of new things and of More new cards' decks. No number and no word changes, and every card's number stays the
+chance to win (29 Sep). The weight acts only through rolls that run out: were every roll decided, win − loss = 2·win − 1, the
+order of win alone (LOSS2).
+
+**Measured** (tests/artifacts/_loss4_measure.mjs, numbers in tests/artifacts/loss4_measure.json; dev's source and this branch
+give the same figures, the app's own plan equalling the λ 0 order on dev and the λ 1 order here, in all 18 rows). A new white
+belt, and two real-shaped players built by rule: 14 and 42 days of Master the game, 20 new things a day answered right, dealt at
+λ 0 (today's players), nothing due. FLOW's 11-ply roll after the plan's first 20, from standing (the plan's start) and two ground
+starts (half on each seat), in points:
+- new white belt, gi: 16 of the first 20 change place, 4 are new things. Standing win +0.046, loss −1.383; closed guard
+  +0.150 / −1.192; side control +1.760 / −3.383. No-gi: 13 / 5; standing −0.157 / −0.940; closed guard +0.025 / −0.991;
+  side control +1.465 / −2.873. What comes forward is the escapes under side control (Elbow Escape to Guard, Shrimp Escape and
+  the deck), at places 5 to 8 in both rulesets;
+- two weeks, gi: 20 / 16; standing −0.213 / −0.412; closed guard −0.318 / −0.274; side control +0.484 / −1.195. No-gi: 20 / 17;
+  standing −0.068 / −0.412; closed guard −1.070 / +0.375; side control +0.517 / −1.063. Escapes from side control, mount, the
+  back and the mounted triangle replace De La Riva and high-mount attacks;
+- six weeks, gi: 20 / 20; standing +0.013 / −0.094; closed guard +0.023 / −0.099; side control +0.035 / −0.139. No-gi: 16 / 16;
+  standing +0.002 / −0.110; closed guard +0.030 / −0.115; side control +0.150 / −0.268;
+- More new cards, first 10 decks: 5 to 10 change place, 1 to 6 are new (Side Control|Bottom comes in fourth for the new player).
+The plan optimises from standing only; from closed guard the no-gi two-week player loses on both (−1.070 / +0.375).
+
+**Not changed, each with a recommendation** (the survey, counted on dev's tree: `NG_PQ_LOSS` 3 lines in neural/src, its definition and two
+defaults; `lam` 49 lines in 5 files; `LAM` or `_evLam` 21 lines in 7; the lexicographic objective 7 lines in 2):
+- My weak spots rank at FLOW's 2 (`flowScore`, `NG_EDGE_LAM`), and so does the plan's ranking while FLOW is cold. +1/−1 would
+  change it; one rule everywhere argues for 1. A separate PR, measured as LOSS3 measured 2 → 0.
+- EDGE (`NG_EDGE_LAM` 2; the wire ships `evLam` [2] only): the hand's order before Win % arrives, FLOW's e0 feature, and the MDP
+  variant's `lossAversion` key. EDGE is drawn nowhere (`edgeMark` has no caller). Moving it means re-emitting the wire and the MDP
+  variants: leave it, or align it at the next re-emit.
+- Win % and the hand: max win, then min loss, then min unfinished (mdp-model.src.js, choice-value.src.js). The card shows the
+  chance to win; unchanged by his 29 Sep rule.
+- The opponent: positional counters by the authored strength pair (`oppVal`), finishes sampled; FLOW's opponent samples the
+  authored shares. No weight. The rank ladder already counts a win +1 and a loss −1. The belt test decides a roll that runs out on
+  points. The Python `lam` values are FLOW's and EDGE's 2 (`solve_flow.py`, `solve_edge_values.py`); no twin of this constant.
+- The words: six sentences in gameplan.src.js say new things come by "how much they raise your chance of winning". Under +1/−1
+  that is half the rule. Not changed here (no word changes); proposed for the owner.
+
+**Pins:** tests/artifacts/plan_value_first20.json re-pinned (PLAN_VALUE_UPDATE=1; plan_blend.test.mjs passed 20 / 20 on dev's
+source and the same wire first): gi fresh 16 places / 4 new, one 16 / 4, white 12 / 4, top 8 / 0, guard 10 / 2, chink 2 / 0;
+no-gi fresh 13 / 5, one 13 / 5, white 12 / 4, top 16 / 1, guard and chink 0; a day of reviews 0 (it prices nothing). The app rows
+re-seeded (validate:build-shape:app). No MDP-bound file changed (app.src.jsx untouched).
+
+**Mutant** W3, the weight back at 0: plan_blend.test.mjs tests 5, 7 and 8 red (recorded in its header). Restated, none
+deleted: test 5 and 7 at λ 1, test 9 also on win − loss, plan-start-standing's day-one value [ok, standing, 1].
+
+**Payload** (both served app dirs deleted first, then dev:neural:app): eager gzip 394,455 B and deferred raw 585,923 B, dev's own
+figures to the byte. Comments are stripped and 0 → 1 is one byte for one: gameplan.js stays 80,837 B, its hash re-seeded alone.
