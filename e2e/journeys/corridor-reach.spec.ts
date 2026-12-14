@@ -141,10 +141,9 @@ for (const touch of [false, true]) {
       test(`View Collection from ${door}, the plan warm, lands on an open shelf and counts one visit (${tag})`, async ({ page }) => {
         const { errors } = await bootMid(page)
         await openMaster(page, touch, !door.endsWith("as its list"))
-        // v1.400.0 (U262 a): over the card the ✕ folds it, the drawer staying open; the next ✕ closes the drawer
-        await press(page, ".ng-explorer-close", "fold Master the game's card (the plan is warm now)", touch)
-        await expect(page.locator(".ng-drill[data-practice-page]"), "the ✕ folds the card").toHaveCount(0)
-        await press(page, ".ng-explorer-close", "close the drawer", touch)
+        // the ✕ closes the drawer, the session kept, as on dev (L6, the reader of PR #526; Cobbler's ruling, 10 Dec 2026, over U262 a: U262 a's "the ✕ folds the card", run
+        // first on this build, red there)
+        await press(page, ".ng-explorer-close", "close the drawer from Master the game (the plan is warm now)", touch)
         if (!door.startsWith("the map")) {
           await press(page, ".ng-logo", "open the drawer", touch)
           if (await practice(page)) await foldPractice(page, touch)   // the dimmed head folds the card (v1.400.0, the owner's lab #65)
@@ -227,10 +226,15 @@ for (const touch of [false, true]) {
           expect(await page.evaluate(() => (window as W).__neural.drillListRef.current.contains(document.activeElement)), "premise: the focus is inside the page after Back").toBe(true)
           // in the list: on what the player came from, the checkpoint's row (L1-R1b)
           if (!card) expect(await page.evaluate((sel) => document.activeElement === document.querySelector(sel), cp), "the focus is on the checkpoint's row").toBe(true)
-          // toward a card that exists: →, or ← from the session's last card (a key moves the queue by itself; ↓ ↑ until
-          // v1.400.0, the owner's lab #61: only ← → change cards)
+          // the key a player tries: →, or ← from the session's last card (↓ ↑ until v1.400.0, the owner's lab #61: only ← →
+          // change cards, and those on a card only, L1)
           const atEnd = await page.evaluate(() => { const s = (window as W).__neural._session; return (s.idx || 0) + 1 >= s.keys.length })
           await page.keyboard.press(atEnd ? "ArrowLeft" : "ArrowRight")
+          // ON THE LIST THE KEY OPENS NOTHING (the reader of PR #526, L1; Cobbler's ruling, 10 Dec 2026: ← → there opened a card,
+          // as no key did on dev): it lifts the hold as every move does, and the next card comes by the app's own seam, below,
+          // as for the other moves. Run first as it was, on L1's build: red at "after a key, the next card comes into view"
+          await page.waitForTimeout(300)
+          expect(await page.evaluate(() => !!(window as W).__neural._session.list), "L1: the key on the list opened no card").toBe(true)
         } else {
           if (move === "a wheel") { await page.mouse.move(list.x + list.w / 2, list.y + list.h / 2); await page.mouse.wheel(0, -120) }
           else if (move === "a mouse press") await page.mouse.click(list.x + 6, list.y + list.h / 2)   // the page's own padding
@@ -240,13 +244,13 @@ for (const touch of [false, true]) {
             for (let i = 1; i <= 5; i++) await cdp.send("Input.dispatchTouchEvent", { type: "touchMove", touchPoints: [{ x, y: y + i * 16 }] })
             await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] })
           }
-          // the next card, by the app's own seam (it lifts nothing): toward a card that exists, or the open one if it is the
-          // only one; both scroll through `_scrollFocusedDeck`, which the hold blocks
-          await page.evaluate(() => {
-            const a = (window as W).__neural, s = a._session
-            if (!a.sessionNav((s.idx || 0) + 1 < s.keys.length ? 1 : -1)) a._scrollFocusedDeck()
-          })
         }
+        // the next card, by the app's own seam (it lifts nothing): toward a card that exists, or the open one if it is the
+        // only one; both scroll through `_scrollFocusedDeck`, which the hold blocks
+        await page.evaluate(() => {
+          const a = (window as W).__neural, s = a._session
+          if (!a.sessionNav((s.idx || 0) + 1 < s.keys.length ? 1 : -1)) a._scrollFocusedDeck()
+        })
         await expect.poll(nextCardInView, { message: `after ${move}, the next card comes into view` }).toBe(true)
       }
       expect(errors, "no page error").toEqual([])

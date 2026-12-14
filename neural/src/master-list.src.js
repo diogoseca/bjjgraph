@@ -318,7 +318,7 @@ export const NG_PRACTICE_LOOK = {
 };
 export const ngMasterLookCSS = (L) =>
   // one ask on the card: the open place's row (its header), the ask; never the belt, the slim line, the other rows, the rule
-  C + ">:is([data-master-top],[data-master-slim],[data-master-note],[data-plan-more],[data-master-details])," + P + "[data-master-card=ask]>:is([data-master-belts],[data-master-shelf])," + C + ">[data-master-rows]>:not([data-master-ask]):not([data-on]),[data-master-ask] :is(p[data-gameplan-reason],p[data-gameplan-reason]~details,[data-mini-graded]),[data-mini-deck]>div:has(>span.mt),[data-mini-deck]>div>div:not([data-mini-q]):not(.mx-kind),.ng-mbar>[hidden]," + P + ".ng-mrow[data-on]:has(+[data-cz]){display:none!important}" +
+  C + ">:is([data-master-top],[data-master-slim],[data-master-note],[data-plan-more],[data-master-details])," + P + "[data-master-card=ask]>:is([data-master-belts],[data-master-shelf])," + C + ">[data-master-rows]>:not([data-master-ask]):not([data-on]),[data-master-ask] :is(p[data-gameplan-reason],p[data-gameplan-reason]~details,[data-mini-graded])," + P + "[data-mini-deck]>div:has(>span.mt)," + P + "[data-mini-deck]>div:has(>[data-mini-q])>div:not([data-mini-q]):not(.mx-kind),.ng-mbar>[hidden]," + P + ".ng-mrow[data-on]:has(+[data-cz]){display:none!important}" +
   // THE LIST'S BELT LINE (PUX1, the owner's 1 Dec words: "more discrete… less contrasting text or more transparent, and left
   // and right margins or padding smaller than the next or previous elements which fits strange"; the lab's patch #39). #45
   // took the belt line off the CARD only: the list (a corridor door, the day's goal met, the planner cold) still draws it,
@@ -360,6 +360,9 @@ export const ngMasterLookCSS = (L) =>
   B + "{gap:6px;justify-content:space-between}" + B + ">button{height:46px!important;min-height:0;border-radius:999px!important;box-shadow:none!important}" +
   B + ">:is(.mp,.mn){width:44px!important;border:1px solid transparent!important;background:transparent!important;color:#8f98b5!important;font-size:18px!important}" + B + ">.mn{width:56px!important}" + B + ">:is(.mp,.mn):disabled{opacity:.35}" +
   "@media (hover:hover){" + B + ">button:not(:disabled):hover{background:rgba(255,255,255,.06)!important}}" +
+  // H1 (the reader of PR #526; Cobbler's ruling): after "Try again" › says what it will write, "Not known ›", in the "Review
+  // again" ink, whole at 390 (it grows from 56 px to its words)
+  B + ">.mn[data-cz-miss][data-cz-step]:not(:disabled){width:auto!important;padding:0 14px!important;white-space:nowrap;font-size:14px!important;font-weight:700!important;border-color:rgba(232,150,107,.55)!important;color:#f0c4ad!important}" +
   B + ">:is(.mr[aria-pressed=false]:not(:disabled),[data-cz-show],[data-cz-peek][aria-pressed=false],[data-mini-got])," + B + ">.mn[data-lead]:not(:disabled)," + B + ":is(:has(>.mr[hidden]),:has(>.mr[aria-pressed=true]))>.mn:not(:disabled){" + L.pill + "}" +
   B + ">:is(.mr[aria-pressed=true],[data-cz-hide],[data-cz-peek][aria-pressed=true],[data-mini-again]){" + L.quiet + "}" + B + ">:is([data-mini-again],[data-mini-got]){font-size:13px!important;white-space:nowrap}" + B + " kbd{font-size:10px!important;opacity:.55!important;border-radius:999px!important}" +
   B + ">.mr:disabled{border:0!important;background:none!important;color:#6f7894!important;font-size:13px!important;font-weight:500!important;opacity:1!important}" +

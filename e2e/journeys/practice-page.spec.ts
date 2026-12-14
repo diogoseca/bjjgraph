@@ -267,10 +267,8 @@ for (const paused of [false, true]) test(`P1-E: card arrows, Space, swipe and cl
   await expect(page.locator('[data-practice-page]'), "P1-E: a card swipe cannot dismiss Practice").toBeVisible();
   await expect(q, "P1-E: horizontal swipe pages the card").not.toHaveText(first!);
   await page.waitForTimeout(710); // the shared swipe guard suppresses synthetic clicks for 700 ms
-  // v1.400.0 (U262 a): the ✕ folds the card first, as the dimmed part's press does, the drawer staying open; a second ✕
-  // closes the drawer, and the pause is read then
-  await j.clickByMouse(".ng-explorer-close", "fold the card");
-  await expect(page.locator("[data-practice-page]"), "P1-E: the ✕ folds the card").toHaveCount(0);
+  // the ✕ closes Practice's drawer at once, the session kept, as on dev (L6, the reader of PR #526; Cobbler's ruling, 10 Dec 2026, over U262 a: U262 a's "P1-E: the ✕
+  // folds the card", run first on this build, red there)
   await j.clickByMouse(".ng-explorer-close", "close Practice");
   await expect(page.locator(".ng-drill"), "P1-E: Close actually dismissed the page").toBeHidden();
   expect(await page.evaluate(() => (window as any).__neural.paused), "P1-E: close restores only its own pause").toBe(paused);

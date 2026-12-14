@@ -307,6 +307,46 @@ for (const [w, h, touch] of [
       }
     });
 
+    // M3 (the reader of PR #526; Cobbler's ruling, 10 Dec 2026): A CLOZE SHOWN ONCE IS TOUCHED, whatever "Try again" did after
+    // (`_practiceTouched` reads `showN`). Try again set `shown` false, so the late swap found the session untouched and replaced
+    // the card the player was working on with the priced plan's first place. RED BEFORE on b49e0d25e's build: "the cloze the
+    // player shown is still the one open"
+    test(`a cloze shown, then Try again, before the price: the session is touched and keeps its card when the value lands (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+      const j = await bootFresh(page);
+      const held = await holdPlanner(page);
+      await press(page, j, ".ng-logo", "open the drawer", touch);
+      await expect.poll(held.asked, { message: "premise: the drawer asked for the planner, and it is held" }).toBeGreaterThan(0);
+      await press(page, j, '[data-explore-stats] [data-b="due"]', "the Practice row", touch);
+      await expect(page.locator("[data-practice-page]")).toHaveCount(1);
+      const cdp = await page.context().newCDPSession(page);
+      try {
+        await cdp.send("Emulation.setCPUThrottlingRate", { rate: 20 });
+        held.release();
+        await expect.poll(() => page.evaluate(() => { const p = (window as W).__neural._session?.plan; return p ? [p.order, p.value && p.value.status] : null; }),
+          { timeout: 90_000, message: "the traffic plan is mounted, its value pending" }).toEqual(["worth", "pending"]);
+        await page.locator("[data-master-dock]").waitFor({ state: "visible", timeout: 20_000 }).catch(() => {});
+        if (!(await page.locator("[data-master-dock]").isVisible())) await press(page, j, "[data-master-start]", "Start today's session", touch);
+        await expect(page.locator("[data-master-bar] [data-cz-show]"), "premise: the first place asks its moves").toBeVisible({ timeout: 30_000 });
+        await press(page, j, "[data-master-bar] [data-cz-show]", "Show", touch);
+        await page.waitForTimeout(450);   // (H1: a flip within 400 ms of the last is none)
+        await press(page, j, "[data-master-bar] [data-cz-hide]", "Try again", touch);
+        const before = await page.evaluate(() => { const s = (window as W).__neural._session; return { seat: s.czOpen, keys: s.keys.slice(), shown: s.cz.get(s.czOpen).shown, showN: s.cz.get(s.czOpen).showN }; });
+        expect([before.shown, before.showN], "premise: shown once, then hidden again by Try again").toEqual([false, 1]);
+        expect(await page.evaluate(() => (window as W).__neural.practiceToday().done), "premise: nothing graded").toBe(0);
+        expect(await page.evaluate(() => (window as W).__neural._session.plan.value.status), "premise: the price is still out").toBe("pending");
+        await cdp.send("Emulation.setCPUThrottlingRate", { rate: 1 });
+        await expect.poll(() => page.evaluate(() => { const rt = (window as W).__neural._gameplanRuntime; return rt.ngPracticeCounts().warmed > 0 && !rt.ngPracticeCounts().pending; }),
+          { timeout: 90_000, message: "the value lands" }).toBe(true);
+        await page.waitForTimeout(500);   // `ready` acts after any press in flight (`_afterPress`): give it the time it would take
+        const after = await page.evaluate(() => { const s = (window as W).__neural._session; return { seat: s.czOpen, keys: s.keys.slice(), value: s.plan && s.plan.value && s.plan.value.status }; });
+        expect(after.seat, "M3: the cloze the player showed is still the one open").toBe(before.seat);
+        expect(after.keys, "M3: a touched session keeps its rows").toEqual(before.keys);
+        expect(after.value, "and the plan it opened with").toBe("pending");
+      } finally {
+        await cdp.send("Emulation.setCPUThrottlingRate", { rate: 1 });
+      }
+    });
+
     test(`a day of reviews: More new cards is priced after the frame, never inside its press, and adds by value from standing (${touch ? "touch" : "mouse"})`, async ({ page }) => {
       const { j, open } = await bootReviews(page, touch);
       await watchClicks(page); await watchMore(page);

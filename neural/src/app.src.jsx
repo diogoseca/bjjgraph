@@ -1404,12 +1404,12 @@ class Component extends DCLogic {
     // A PRESS ON THE DIMMED SIDEBAR OR ON THE GOAL SLAB FOLDS THE PRACTICE CARD (v1.400.0, the owner's lab #38 and #43): the view
     // under the card takes no pointer (challenge-ui.css), so that press lands on the drawer itself; the slab, at the foot, is
     // the goal slab's box, `[data-goal-slab]` (THE ONE SEAM with the slab's owner, the belt branch, v1.367.0: harmless where
-    // no slab is drawn), taken here before its own press. AND THE DRAWER'S ✕ (`.ng-explorer-close`) FOLDS IT THE SAME WAY (U262 a,
-    // 7 Dec 2026): the drawer stays open on what it showed, as after the dimmed part's press; it closes the
-    // drawer again once no practice card is up. The head keeps its own press (the brand folds too). Only a press that BEGAN
+    // no slab is drawn), taken here before its own press. THE DRAWER'S ✕ KEEPS THE SESSION, AS ON DEV (the reader of PR #526, L6;
+    // Cobbler's ruling, 10 Dec 2026, over U262 a's fold): it shuts the drawer (`closeDeck`), `_session` kept while it is shut, as
+    // Esc keeps it; Master the game opens again on the card left. The head keeps its own press (the brand folds). Only a press that BEGAN
     // there: a tap on the map that brings the drawer back (S3's look) has its click land on the drawer it just showed
-    // (map-cloze-look.spec.ts); a key's click (detail 0) on the slab or the ✕ folds
-    const dr = this.drillRef.current, fold = (t) => t === dr || !!t.closest?.("[data-goal-slab],.ng-explorer-close");
+    // (map-cloze-look.spec.ts); a key's click (detail 0) on the slab folds
+    const dr = this.drillRef.current, fold = (t) => t === dr || !!t.closest?.("[data-goal-slab]");
     dr?.addEventListener("pointerdown", (e) => { this._foldDown = fold(e.target); }, true);
     dr?.addEventListener("click", (e) => {
       if (this._practiceInDrawer() && fold(e.target) && (e.detail === 0 || this._foldDown)) { e.stopPropagation(); this.drawerHome(); }
@@ -1561,10 +1561,12 @@ class Component extends DCLogic {
         // techniques and between flashcards"). Same shape as the History-home branch above and
         // the same `_focusedMini` handle — ←/→ page the open deck's cards, ↑/↓ walk the queue.
         // IN MASTER THE GAME ONLY ← → CHANGE THE CARD (v1.400.0, the owner's lab #61, newer than L2 item 12's ↑ ↓): they are
-        // ‹ › in the foot (`_masterStep`, across decks and places), and ↑ ↓ keep their usual jobs (the card's own scroll)
+        // ‹ › in the foot (`_masterStep`, across decks and places), and ↑ ↓ keep their usual jobs (the card's own scroll). ON THE
+        // LIST THEY OPEN NOTHING (the reader of PR #526, L1: → opened a card there, and on the goal-met list started another
+        // round), as on dev: a card or a round is the player's deliberate press
         e.preventDefault();
         if (e.key === "ArrowUp" || e.key === "ArrowDown") this.sessionNav(e.key === "ArrowDown" ? 1 : -1, true);
-        else if (this._session.practice) this._masterStep(this._session, e.key === "ArrowLeft" ? -1 : 1);
+        else if (this._session.practice) { if (!this._session.list) this._masterStep(this._session, e.key === "ArrowLeft" ? -1 : 1); }
         else { const c = this._focusedMini(); if (c) (e.key === "ArrowLeft" ? c.prev() : c.next()); }
       } else if (!typing && this.isDrillOpen() && (e.key === "ArrowLeft" || e.key === "ArrowRight" || e.key === "ArrowUp" || e.key === "ArrowDown")) {
         e.preventDefault();
@@ -1595,7 +1597,9 @@ class Component extends DCLogic {
         if (t && t.closest && t.closest("button,summary,a[href],select,[role='button'],[contenteditable]")) return;
         const mini = this._focusedMini(), place = this._placeOpen();
         if (place) { e.preventDefault(); if (place.go) place.go(); }
-        else if (mini) { e.preventDefault(); mini.enter(); }
+        // A HELD ⏎ OR SPACE IS ONE PRESS IN PRACTICE (the reader of PR #526, H1; Cobbler's ruling): its repeats (`_keyRepeat`) showed
+        // and graded clozes nobody saw, and toggled Show and "Try again" under a held Space
+        else if (mini) { e.preventDefault(); if (!(this._keyRepeat && this._session && this._session.practice)) mini.enter(); }
         else if (this.isDrillOpen()) {
           // the study takeover reads back the same way, so ⏎ means the same thing there as ↓ —
           // and, like ↓, never during an open checkpoint quiz (see the drill arrows above)
@@ -1622,7 +1626,7 @@ class Component extends DCLogic {
         if (e.key === " " && this.isDrillOpen()) { if (this._checkpoint) { /* the quiz owns the deck (drill arrows above) */ } else if (!this.revealed) this.drillReveal(); else this.drillGrade(true); }
         // `_focusedMini()` is the surface scope, not just a registry hit: it is what keeps Space
         // off a deck that belongs to another tab (see its own header).
-        else if (e.key === " " && this._focusedMini()) { this._focusedMini().reveal(); }
+        else if (e.key === " " && this._focusedMini()) { if (!(this._keyRepeat && this._session && this._session.practice)) this._focusedMini().reveal(); }   // (H1: a held Space is one press)
         else if (e.key === " " && this._placeOpen()) this._placeOpen().show();   // an open Last rolls row: Show on the map (L3, ruling 2)
         // SPACE TOGGLES A LIVE RECALL BLOCK (ported from journey/defend-wt, v1.91.0). LAST of the
         // three, so an open study surface and a focused mini-row both keep the key they already
@@ -7852,7 +7856,9 @@ class Component extends DCLogic {
   _practiceTouched(s) {
     const f = this._practiceFace(s);
     if (s.moved || f !== s.valueFace || f.endsWith("|true") || this.practiceToday().done !== s.started) return true;
-    for (const c of s.cz ? s.cz.values() : []) if (c.shown || c.done || c.had.size) return true;
+    // a cloze SHOWN once is touched, whatever "Try again" did after (the reader of PR #526, M3: Try again set `shown` false, and
+    // the late swap replaced the card under the player); `had` is filled at the grade only, so `done` says it
+    for (const c of s.cz ? s.cz.values() : []) if (c.showN || c.done) return true;
     return false;
   }
   // DAY ONE IS FROM STANDING FOR A FAST TAPPER TOO (round 2, the reader's M1; the orchestrator's ruling, 9 Dec 2026). A session
@@ -9981,8 +9987,8 @@ class Component extends DCLogic {
     const fold = "Fold the practice card", x = b.nextElementSibling;
     b.setAttribute("aria-label", card ? fold : sub ? "Back to the sidebar" : "BJJGraph: the top of the sidebar");
     if (card) b.setAttribute("data-pane-back", "1"); else b.removeAttribute("data-pane-back");
-    // the ✕ folds a practice card (U262 a, the drill's click capture), so it is named for what it does then
-    if (x) x.setAttribute("aria-label", x.title = card ? fold : "Close panel");
+    // the ✕ shuts the drawer, the session kept (L6, as on dev): "Close panel" always
+    if (x && x.title !== "Close panel") x.setAttribute("aria-label", x.title = "Close panel");
   }
   _drawerRow(icon, label, tail, onClick) {
     const b = document.createElement("button"); b.type = "button"; b.className = "ng-dr-row";

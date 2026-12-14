@@ -269,9 +269,14 @@ for (const touch of [true, false]) {
       await expect(page.locator("[data-master-bar] [data-cz-hide]")).toContainText("Try again")
       await expect(page.locator("[data-master-bar] [data-cz-step]"), "› leads on").toHaveAttribute("data-lead", "")
       // TRY AGAIN: blurred again, nothing written
+      // a flip within 400 ms of the last is none since H1 (the reader of PR #526, Cobbler's ruling, 10 Dec 2026;
+      // master-cloze.src.js `ngClozeFlip`): each flip here a deliberate press, 450 ms after the last. Run first as it
+      // was, on the fix's build: red at the flip
+      await page.waitForTimeout(450)
       await press(page, "[data-master-bar] [data-cz-hide]", "Try again", touch, false)
       expect((await rowsOf(page)).every((r) => r.bar && r.shy), "Try again blurs every answer again").toBe(true)
       expect(await owned(page), "Try again writes nothing either").toEqual(before)
+      await page.waitForTimeout(450)   // H1: a deliberate flip, 450 ms after the last
       await press(page, "[data-master-bar] [data-cz-show]", "Show again", touch, false)
       expect(await owned(page), "still nothing written").toEqual(before)
       // ›: six rows, each answered today, none had (the card was hidden again), six of the day's 20
@@ -434,7 +439,9 @@ for (const touch of [true, false]) {
       // GRADED at Mount, none had: the number goes down by whole points; back on the list the row reads it
       await openCloze(page, "Mount|Bottom", touch)
       await press(page, `${bar} [data-cz-show]`, "Show", touch, false)
+      await page.waitForTimeout(450)   // H1: a deliberate flip, 450 ms after the last
       await press(page, `${bar} [data-cz-hide]`, "Try again", touch, false)
+      await page.waitForTimeout(450)   // H1: a deliberate flip, 450 ms after the last
       await press(page, `${bar} [data-cz-show]`, "Show", touch, false)
       await press(page, `${bar} [data-cz-step]`, "›", touch, false)
       const B = await row()
@@ -589,6 +596,7 @@ test.describe("1440x900, mouse: the map beside an open cloze", () => {
     expect(m.down, "after Show the hand is face up again").toBe(0)
     w = await words()
     expect([w.sw, w.press, w.label], "after Show the roll's own words and switch are back").toEqual([roll.sw, true, roll.label])
+    await page.waitForTimeout(450)   // H1: a deliberate flip, 450 ms after the last
     await press(page, "[data-master-bar] [data-cz-hide]", "Hide", false, false)
     await j.advance(400)
     expect((await map()).down, "Hide turns it down again").toBe(m.hand)
@@ -646,6 +654,7 @@ test.describe("1440x900, mouse: the map beside an open cloze", () => {
     // (a hover after Show, RETIRED v1.400.0: the owner's lab #48 puts the hand away while a card is open; the place closed, below, hovers)
     expect(h.away, "the hand is put away while the card is open (#48)").toBe(true)
     // Hide: held down by the cloze again; then the place closed: the player's own hand
+    await page.waitForTimeout(450)   // H1: a deliberate flip, 450 ms after the last
     await press(page, "[data-master-bar] [data-cz-hide]", "Hide", false, false)
     await j.advance(400)
     h = await hand()

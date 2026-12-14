@@ -30,7 +30,7 @@ import { journey } from "../dsl"
  * leaves the sidebar as it is) → both "keyboard…" at "the next Tab stop after the ✕"; R4-M3 the focus not moved (no `focus()`
  * after `_masterList`) → the three "unfolds", both "keyboard…" and the ⌄ at "the focus is on Start/Continue" (6 of 9, 9 Dec).
  * NOT COVERED: a Belt-lessons shelf card's header (it is the same row, `data-master-card="shelf"`).
- * LAB PARITY (v1.400.0; the owner, twice on 10 Dec 2026: the lab page at http://localhost:3987/, an older build with the
+ * LAB PARITY (v1.400.0; the owner, twice on 10 Dec 2026: the lab page, an older build with the
  * design patches on, "is what is intended"; a parity probe compared it with this build at 1440x900 and 390x631). Each claim
  * below carries the lab's value, measured on the lab's own page as a client (its dock hidden, its channel blocked):
  *   G8  a "Guess the moves" card's place line on one line, its size stepping from 18 px down to 12 (#50), route 4's ⌄ in its
@@ -145,7 +145,7 @@ const listed = (page: Page, seat: string) => page.evaluate((k) => {
     focus: f ? (f.matches("[data-master-start]") ? "start" : f.tagName.toLowerCase() + "." + f.className) : "none", card: document.querySelectorAll("[data-master-card]").length }
 }, seat)
 
-/** LAB PARITY (the owner, twice on 10 Dec 2026: the lab page at 3987 "is what is intended"): the open card measured from its
+/** LAB PARITY (the owner, twice on 10 Dec 2026: the lab page "is what is intended"): the open card measured from its
  *  sheet's edges, in CSS px, against what the lab draws at 1440x900 and 390x631 (measured on the lab's own page, as a client,
  *  10 Dec): the header row (its left, its name's left, its height), the kind tag's gap under it, the question and each answer
  *  (left and right), the bar (left and right) and the foot's padding, ‹ and › (width, height), › once answered, every

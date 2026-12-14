@@ -277,12 +277,17 @@ test.describe("1440x900, mouse", () => {
     expect(v.clozeNames.every((i: number) => v.rows.includes(i)), "only the cloze's own moves").toBe(true)
     // design round 6, rule 6: "The map's own names stay off while Practice is on" (the roll's hand stands at Half Guard)
     expect(v.boxes.filter((b: W) => b.w === "move" || b.w === "lit").map((b: W) => b.i), "the map's own names step back: no move of the roll's hand, no trail").toEqual([])
+    // a flip within 400 ms of the last is none since H1 (the reader of PR #526, Cobbler's ruling, 10 Dec 2026;
+    // master-cloze.src.js `ngClozeFlip`): each flip here a deliberate press, 450 ms after the last. Run first as it
+    // was, on the fix's build: red at the flip
+    await page.waitForTimeout(450)
     await press(page, "[data-master-bar] [data-cz-hide]", "Try again", false, false)
     await j.advance(450)
     const h = await view(page)
     expect(h.light, "Try again: the light is out").toBeNull()
     expect(h.clozeNames, "and no move of the cloze is named").toEqual([])
     expect(moved(h.placePt, v.placePt), "and nothing moves").toBeLessThan(1)
+    await page.waitForTimeout(450)   // H1: a deliberate flip, 450 ms after the last
     await press(page, "[data-master-bar] [data-cz-show]", "Show", false, false)
     await j.advance(450)
     expect((await view(page)).light?.k, "premise: lit again").toBe(1)
@@ -318,8 +323,10 @@ test.describe("1440x900, mouse", () => {
     await j.advance(8000)
     expect((await view(page)).light, "nor later (the reader: still lit at +8.5 s)").toBeNull()
     // Hide, then Show again: the map is taken back
+    await page.waitForTimeout(450)   // H1: a deliberate flip, 450 ms after the last
     await press(page, "[data-master-bar] [data-cz-hide]", "Hide", false, false)
     await j.advance(300)
+    await page.waitForTimeout(450)   // H1: a deliberate flip, 450 ms after the last
     await press(page, "[data-master-bar] [data-cz-show]", "Show", false, false)
     await settle(j, page)
     const back = await view(page)

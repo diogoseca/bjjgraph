@@ -247,6 +247,10 @@ export function ngClozeStep(app, s, dir) {
   if (s.czOpen == null && (!to || to.cz == null)) return false;
   if (to) ngClozeTo(app, s, to, dir);
   else if (dir > 0 && n.own) app._masterGo(s, n.own, true);   // answered: `ngClozeGo` lets its cards open (`_masterFree`)
+  // THE LAST ASK GRADED LEADS ON (the reader of PR #526, M1; Cobbler's ruling, 10 Dec 2026): a cloze that is the session's last
+  // stop, graded by ›, had nowhere to go and stayed, blurred, › disabled, the end card painted under it and hidden. It goes
+  // where dev's "Next · the list" went (`_masterList`): the list, the end card on it
+  else if (dir > 0 && c && c.done) app._masterList(s);
   return true;
 }
 // the button, a row, `openMasterAt`: a place opens on its cloze while it has one to ask; answered, on its cards
@@ -371,16 +375,19 @@ function ngClozeBar(app, s, c) {
   const N = ngClozeNext(app, s), next = N.stop, b = (cls, html, attr, on, off) => {
     const e = document.createElement("button"); e.type = "button"; e.className = cls; e.innerHTML = html; e.setAttribute(attr, "1"); e.onclick = on; e.disabled = !!off; return e;
   };
-  const owes = !!c.showN && !c.done, sig = [c.seat, c.shown, !!c.done, !!c.peek, owes, N.at, next ? (next.cz != null ? next.cz : next.i) : N.own, !!N.prev].join("|");
+  const owes = !!c.showN && !c.done, miss = owes && !!c.again, sig = [c.seat, c.shown, !!c.done, !!c.peek, owes, miss, N.at, next ? (next.cz != null ? next.cz : next.i) : N.own, !!N.prev].join("|");
   if (bar._cz === sig && bar.firstChild && bar.firstChild.hasAttribute("data-cz-prev")) return;
   bar._cz = sig; bar._from = null;
   const mid = c.done ? b("cz-b", (c.peek ? "Hide" : "Show") + " <kbd>space</kbd>", "data-cz-peek", () => ngClozePeek(app, s))
     : c.shown ? b("cz-b", "Try again <kbd>space</kbd>", "data-cz-hide", () => ngClozeFlip(app, s, false))
       : b("cz-b", "Show <kbd>space</kbd>", "data-cz-show", () => ngClozeFlip(app, s, true));
   if (c.done) mid.setAttribute("aria-pressed", String(!!c.peek));
-  bar.replaceChildren(b("mp cz-b cz-n", "‹", "data-cz-prev", () => app._masterStep(s, -1), !N.prev), mid, b("mn cz-b cz-n", "›", "data-cz-step", () => app._masterStep(s, 1), !(next || N.own || owes)));
+  // ONCE "TRY AGAIN" IS PRESSED, › SAYS WHAT IT WILL WRITE (H1, the ruling's (b)): "Not known ›", before the press, so the grade
+  // is never invisible
+  bar.replaceChildren(b("mp cz-b cz-n", "‹", "data-cz-prev", () => app._masterStep(s, -1), !N.prev), mid, b("mn cz-b cz-n", miss ? "Not known ›" : "›", "data-cz-step", () => app._masterStep(s, 1), !(next || N.own || owes)));
   bar.lastChild.toggleAttribute("data-lead", c.done ? !!c.peek : c.shown);
-  bar.firstChild.setAttribute("aria-label", "Previous"); bar.lastChild.setAttribute("aria-label", owes ? "Next, and grade this card" : "Next");
+  bar.lastChild.toggleAttribute("data-cz-miss", miss);
+  bar.firstChild.setAttribute("aria-label", "Previous"); bar.lastChild.setAttribute("aria-label", miss ? "Next, and mark these moves not known" : owes ? "Next, and grade this card" : "Next");
 }
 const ngCzSig = (c) => [c.shown, !!c.done, !!c.peek, ...c.had].join("|");
 function ngClozeDraw(app, s, c) {
@@ -398,9 +405,15 @@ function ngClozeHead(app, s, c) {
   const h = c.seat.replace("|", " · ") + (vi >= 0 ? " · position " + (vi + 1) + " of " + s.plan.visits.length : "");
   if (s.heading && s.heading.textContent !== h) s.heading.textContent = h;
 }
+// A FLIP WITHIN 400 MS OF THE LAST IS NONE (the reader of PR #526, H1; Cobbler's ruling, 10 Dec 2026): Show turns into "Try
+// again" in the same box, so a double click, a double tap or a doubled Space marked the card for a "not had" nobody chose; a
+// held Space or ⏎ is never a flip (app.src.jsx, `_keyRepeat`). The owner's rule: a mis-tap must not send a year-old move back
+// to one day with no way back
+const NG_CZ_FLIP_MS = 400;
 function ngClozeFlip(app, s, on) {
-  const c = ngCzNow(s);
-  if (!c || c.done || c.shown === on) return;
+  const c = ngCzNow(s), t = performance.now();
+  if (!c || c.done || c.shown === on || t - (c.flipAt || -1e9) < NG_CZ_FLIP_MS) return;
+  c.flipAt = t;
   c.shown = on;   // a view, never a grade: nothing is written
   // each Show is its own (a tablet's lit row from an earlier one is not this one's, S4); "Try again" marks the card for another
   // showing, and its grade (at ›) is then not had (#52)

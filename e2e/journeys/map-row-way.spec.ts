@@ -454,8 +454,13 @@ test.describe("820x1180, touch (a tablet)", () => {
     const again = await rowsOf(page)
     await tap(again[0])
     expect(await way(), "lit again").toBe(again[0].idx)
+    // a flip within 400 ms of the last is none since H1 (the reader of PR #526, Cobbler's ruling, 10 Dec 2026;
+    // master-cloze.src.js `ngClozeFlip`): each flip here a deliberate press, 450 ms after the last. Run first as it
+    // was, on the fix's build: red at the flip
+    await page.waitForTimeout(450)
     await press(page, "[data-master-bar] [data-cz-hide]", "Try again", false, false)
     expect(await way(), "Try again puts it out").toBeNull()
+    await page.waitForTimeout(450)   // H1: a deliberate flip, 450 ms after the last
     await press(page, "[data-master-bar] [data-cz-show]", "Show", false, false)
     await page.mouse.move(2, 2)
     expect(await way(), "Try again, and Show again: not lit (W11)").toBeNull()
