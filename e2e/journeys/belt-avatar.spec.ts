@@ -383,3 +383,86 @@ test("a black belt's label is 11 px and its digits sit centred in it (Q8 a)", as
   expect(off, `the digits' centre within 0.5 px of the label's (${Math.abs(fit.d).toFixed(3)} px ${fit.d < 0 ? "high" : "low"})`).toBeLessThanOrEqual(0.5)
   expect(fit.height, "the label is 11 px").toBe("11px")
 })
+
+/**
+ * LAB PARITY AT 390x631 (v1.401.0, the phone's map player and rail against the lab on 3987, the owner's "medal" lab, read as a
+ * client; the landing put aside on both pages by a tap on the bare map, BGCLOSE). What a player sees of the map's rail and of the
+ * drawer's foot, as the lab computes it; at 1440x900 by mouse too, where the hover and the press show:
+ *   - THE MAP'S PLAY (#26, #29): an outline glyph with no shadow under it (the lab's `.mxp-go`: filter none; the logo and the
+ *     search keep theirs), lit rgba(255,255,255,.06) and white under the mouse, pressed to 0.95. Before: the map icons' drop
+ *     shadow (0 1px 3px rgba(0,0,0,.7)), lit .07, no press.
+ *   - THE MAP'S DISC (#11's `.mxp-av`): a 1 px dark ring and nothing round it; the foot's disc keeps its glow (#10's `.mxr7-av`:
+ *     the ring and 0 0 3px 1px rgba(0,0,0,.3)). Before: the foot's glow on both.
+ *   - THE MAP'S TAG, a black belt's number (#11's `.mxp-elo`, placed by #37): one soft shadow, 0 1px 3px rgba(0,0,0,.55); the
+ *     foot's keeps #10's (0 1px 2px and a .5 px light hairline inside). Before: the foot's on both.
+ *   - THE FOOT (#2's bottom block, under #10 and #12's two tiers): a band darkening downward, linear-gradient(180deg,
+ *     rgba(15,17,30,.2), rgba(15,17,30,.6)) on no colour; while Master the game is open (#38) no band at all, the slab the
+ *     card's own bottom. Before: a flat rgba(15,17,30,.35), the card open or not.
+ * Each claim soft, so every one shows. Red first on the build before the fixes (served neural.css 0ecf1b0e, belt-art.js aad0472e),
+ * at every claim above (5 by touch, 7 by mouse), the foot's own disc and tag green; green with the fixes (neural.css b0b0ac7a,
+ * belt-art.js af9f7069). Each fix then taken out alone, built and served, red at its claim only, the source restored (cmp):
+ * M1 the play's (neural.css 4a754a70) → "no shadow under the glyph", "under the mouse", "pressed"; M2 the disc's (neural.css
+ * 80d0d80a) → "the map's disc"; M3 the tag's (belt-art.js 1f241ec9) → "the map's tag"; M4 the band (belt-art.js 4c8ce7bb) →
+ * "the foot: a band"; M5 practising's none (belt-art.js 1c23290d) → "practising, the foot is no band".
+ */
+test.describe("LAB PARITY (v1.401.0): the map's rail and the drawer's foot wear the lab's computed values", () => {
+  test.use({ hasTouch: true })
+  const LOOK = {
+    play: { filter: "none", transition: "opacity 0.2s, filter 0.15s, transform 0.15s" },
+    playHover: { bg: "rgba(255, 255, 255, 0.06)", color: "rgb(255, 255, 255)", filter: "none" },
+    playPressed: "matrix(0.95, 0, 0, 0.95, 0, 0)",
+    mapDisc: "rgba(0, 0, 0, 0.32) 0px 0px 0px 1px",
+    footDisc: "rgba(0, 0, 0, 0.32) 0px 0px 0px 1px, rgba(0, 0, 0, 0.3) 0px 0px 3px 1px",
+    mapTag: "rgba(0, 0, 0, 0.55) 0px 1px 3px 0px",
+    footTag: "rgba(0, 0, 0, 0.55) 0px 1px 2px 0px, rgba(255, 255, 255, 0.2) 0px 0px 0px 0.5px inset",
+    foot: { bg: "rgba(0, 0, 0, 0)", image: "linear-gradient(rgba(15, 17, 30, 0.2), rgba(15, 17, 30, 0.6))" },
+    footPractising: { bg: "rgba(0, 0, 0, 0)", image: "none" },
+  }
+  const style = (page: Page, sel: string) => page.locator(sel).first().evaluate((e) => {
+    const c = getComputedStyle(e)
+    return { filter: c.filter, transition: c.transition, bg: c.backgroundColor, image: c.backgroundImage, color: c.color, shadow: c.boxShadow, transform: c.transform }
+  })
+  for (const v of [{ name: "390x631, by touch", w: 390, h: 631, touch: true }, { name: "1440x900, by mouse", w: 1440, h: 900, touch: false }]) test(`${v.name}`, async ({ page }) => {
+    await page.setViewportSize({ width: v.w, height: v.h })
+    const { j, number } = await bootRecord(page, 20)
+    await page.keyboard.press("Shift")   // the first key asks for the drawing (the harness deals no hand by itself)
+    await drawn(page)
+    await expect(page.locator("[data-map-player] [data-belt-tag]"), "premise: a black belt's number on the map's player").toHaveText(number, { timeout: 30_000 })
+    await expect(page.locator("[data-map-player]"), "premise: the player holds the map's corner").toBeVisible()
+    // THE MAP'S RAIL
+    const play = await style(page, "[data-map-play]")
+    expect.soft({ filter: play.filter, transition: play.transition }, "the map's play: no shadow under the glyph (the lab's #29)").toEqual(LOOK.play)
+    expect.soft((await style(page, "[data-map-player] .ng-badge-av")).shadow, "the map's disc: a 1 px dark ring, no glow (the lab's #11)").toBe(LOOK.mapDisc)
+    expect.soft((await style(page, "[data-map-player] [data-belt-tag]")).shadow, "the map's tag: one soft shadow (the lab's #11)").toBe(LOOK.mapTag)
+    if (!v.touch) {
+      const at = await page.locator("[data-map-play]").evaluate((e) => { const r = e.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2 } })
+      await page.mouse.move(at.x, at.y)
+      await expect.poll(async () => (await style(page, "[data-map-play]")).color, { message: "premise: the mouse is over the play" }).toBe(LOOK.playHover.color)
+      const lit = await style(page, "[data-map-play]")
+      expect.soft({ bg: lit.bg, color: lit.color, filter: lit.filter }, "the map's play under the mouse: lit .06, white, still no shadow (the lab's #29)").toEqual(LOOK.playHover)
+      await page.mouse.down()
+      // the press eases in (the lab's transform .15s): read until it lands, or 2 s, then claimed
+      const pressed = await expect.poll(async () => (await style(page, "[data-map-play]")).transform, { timeout: 2_000 }).toBe(LOOK.playPressed)
+        .then(() => LOOK.playPressed, async () => (await style(page, "[data-map-play]")).transform)
+      expect.soft(pressed, "the map's play pressed: 0.95 (the lab's #26)").toBe(LOOK.playPressed)
+      await page.mouse.move(v.w / 2, v.h / 2)
+      await page.mouse.up()
+      expect(await page.evaluate(() => !!(window as W).__neural.deckShown), "premise: a press let go off the play opens nothing").toBe(false)
+    }
+    // THE DRAWER'S FOOT, opened from the map's player as a player opens it
+    if (v.touch) await tap(page, "[data-map-player]", "the player on the map")
+    else await j.clickByMouse("[data-map-player]", "the player on the map")
+    await expect.poll(() => page.evaluate(() => !!(window as W).__neural._beltArt && !!(window as W).__neural.deckShown && !document.querySelector(".ng-drill")!.hasAttribute("data-foot-wait")),
+      { message: "premise: the drawer shows, its foot's rules in" }).toBe(true)
+    expect.soft((await style(page, ".ngAcctChip .ng-badge-av")).shadow, "the foot's disc keeps its glow (the lab's #10)").toBe(LOOK.footDisc)
+    expect.soft((await style(page, ".ngAcctChip [data-belt-tag]")).shadow, "the foot's tag keeps its own (the lab's #10)").toBe(LOOK.footTag)
+    const wrap = await style(page, ".ng-acctwrap")
+    expect.soft({ bg: wrap.bg, image: wrap.image }, "the foot: a band darkening downward (the lab's #2 under #10, #12)").toEqual(LOOK.foot)
+    // ...and while Master the game is open: the slab is the card's bottom, the foot no band (#38)
+    if (v.touch) await tap(page, '[data-goal-slab] [data-b="due"]', "the goal slab")
+    else await j.clickByMouse('[data-goal-slab] [data-b="due"]', "the goal slab")
+    await expect(page.locator("[data-goal-slab]"), "premise: Master the game is open").toHaveAttribute("data-practicing", "")
+    const open = await style(page, ".ng-acctwrap")
+    expect.soft({ bg: open.bg, image: open.image }, "practising, the foot is no band: the slab is the card's own bottom (the lab's #38)").toEqual(LOOK.footPractising)
+  })
+})
