@@ -21,6 +21,10 @@ import { journey, masterListSeam } from "../dsl"
  *  CONSEQUENCE, named and measured here at 390x631: the ✕ over a card does not hide the drawer, which stays up over 343 of the
  *  screen's 390 px (from its left edge; at 1440 it is a 360 px side panel); a second ✕ does. RED BEFORE on 417f86355's build
  *  (L6's ✕, "Close panel", the drawer shut, the session kept): at "named for what it does while a card is up" at both sizes.
+ *  R1 (the re-check): two separate ⏎ presses within 400 ms on a cloze, the first its Show, graded every asked move "had" after a
+ *  look nobody had: `czReg.enter` steps only 400 ms after the last flip (`NG_CZ_FLIP_MS`, master-cloze.src.js). RED WITHOUT
+ *  THE GUARD (on 417f86355's build, and the guard taken out of this build's source, built, gameplan.js 114423c0 served): at
+ *  "the first ⏎ showed the cloze, and it is still the one open, ungraded" (the second ⏎, 161 ms on, graded it and stepped on).
  *  RED BEFORE (b49e0d25e's build, 10 Dec): each test at its first claim; the repro counts are in the archive's "Reader fixes".
  *  MUTANTS (H1, one per guard, on the served bundle, sha256 read): the 400 ms guard off → both double presses red; the repeat
  *  guard off → both held keys red; the label off → "› says Not known" red. */
@@ -171,6 +175,30 @@ test.describe("H1, 1440x900, mouse", () => {
     note("held Enter (1 + 36 repeats):", { first: c0.seat, now: c1 && c1.seat, after })
     expect(after, "H1: a held ⏎ grades no cloze the player never saw").toEqual({ rows: 0, had: 0, graded: 0 })
     expect(c1 && [c1.seat, c1.shown, c1.showN], "H1: the first cloze, shown once").toEqual([c0.seat, true, 1])
+  })
+
+  test("R1: two separate ⏎ presses about 150 ms apart on a cloze: the first shows, the second writes nothing; a ⏎ 450 ms on steps", async ({ page }) => {
+    const j = await movesPlayer(page, PLACES)
+    await openPractice(page, j, false)
+    const c0 = (await cz(page))!
+    expect(await page.evaluate(() => { const s = (window as W).__neural._session; return document.activeElement === s.czHost }), "premise: the cloze holds the keys").toBe(true)
+    // each ⏎'s keydown, as the page gets it: two presses (a keydown and a keyup each), not a held key's repeat
+    await page.evaluate(() => { const w = window as W; w.__enter = []; window.addEventListener("keydown", (e) => { if (e.key === "Enter") w.__enter.push([Math.round(performance.now()), e.repeat]) }, true) })
+    const record = () => page.evaluate(() => JSON.stringify((window as W).__neural.moves || {}))
+    const r0 = await record()
+    await page.keyboard.press("Enter")
+    await page.waitForTimeout(150)
+    await page.keyboard.press("Enter")
+    await page.waitForTimeout(300)
+    const keys = await page.evaluate(() => (window as W).__enter as [number, boolean][])
+    const c1 = (await cz(page))!, r1 = await record()
+    note("two ⏎ presses on a cloze:", { keydowns: keys, gap: keys.length === 2 ? keys[1][0] - keys[0][0] : null, after: c1 })
+    expect([keys.length, keys.every((k) => !k[1]), keys.length === 2 && keys[1][0] - keys[0][0] < 400], "premise: two separate presses (no repeat), under 400 ms apart").toEqual([2, true, true])
+    expect([c1.seat, c1.shown, c1.showN, c1.done], "R1: the first ⏎ showed the cloze, and it is still the one open, ungraded").toEqual([c0.seat, true, 1, false])
+    expect(r1 === r0, "R1: the second ⏎ wrote nothing (the moves record unchanged)").toBe(true)
+    await page.waitForTimeout(450)
+    await page.keyboard.press("Enter")
+    await expect.poll(() => written(page, c0.asked), { message: "a ⏎ 450 ms after the Show still steps, and grades what was shown: every asked move had" }).toEqual({ had: c0.asked.length, not: 0, ivl: expect.any(Array) })
   })
 
   test("H1: once Try again is pressed, › says \"Not known\" before the press, and writes that (1440x900)", async ({ page }) => {

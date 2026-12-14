@@ -476,9 +476,11 @@ function ngClozeShow(app, s, seat, mine) {
     if (!app._czFit) { app._czFit = () => { const x = app._session, o = x && ngCzNow(x); if (o) ngClozeFit(o); }; app._on(window, "resize", app._czFit); if (document.fonts && document.fonts.ready) document.fonts.ready.then(app._czFit); }
   }
   s.czOpen = seat; s.czHost.hidden = false; s.ask.setAttribute("data-cz", "");
-  // Space: Show, then "Try again" (#52); on a graded card Show / Hide (#77). ⏎: Show, then › (which grades)
+  // Space: Show, then "Try again" (#52); on a graded card Show / Hide (#77). ⏎: Show, then › (which grades). ⏎'S STEP WAITS 400 MS
+  // AFTER THE LAST FLIP (the re-check of PR #526, R1): two separate ⏎ presses about 150 ms apart, the first a Show, graded every
+  // asked move "had" after a look nobody had (`NG_CZ_FLIP_MS`, as a flip's own guard; › pressed in the bar is never held back)
   s.czReg = { reveal: () => { const o = ngCzNow(s); if (o.done) ngClozePeek(app, s); else ngClozeFlip(app, s, !o.shown); },
-    enter: () => { const o = ngCzNow(s); if (o.shown || o.done) app._masterStep(s, 1); else ngClozeFlip(app, s, true); },
+    enter: () => { const o = ngCzNow(s); if (o.shown || o.done) { if (performance.now() - (o.flipAt || -1e9) >= NG_CZ_FLIP_MS) app._masterStep(s, 1); } else ngClozeFlip(app, s, true); },
     prev: () => app._masterStep(s, -1), next: () => app._masterStep(s, 1), at: () => [0, 1] };
   if (s.list) { s.list = false; app._masterMode(s); }
   ngClozeDraw(app, s, c);
