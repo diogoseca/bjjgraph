@@ -36,6 +36,16 @@ import { journey, masterListSeam } from "../dsl"
  * it runs at; MUTANT (built, served bundle by sha256): the deck's padding taken away again → G11 red at all three sizes.
  * U280 d's pins RED BEFORE on the route 4 build (b49e0d25e): "a press on the header changes nothing" (the list showed), "no list
  * control is a Tab stop" (the header and the place line's ⌄ were), and "the next Tab stop after the ✕" (the header was).
+ * G8'S PLAYER, AND THE PRICE'S RACE (14 Dec; CI run 49243864412, shard 3: "the cloze asks at Standing Position" received Leg Drag
+ * Control). The drawer's own count starts pricing the value as the drawer opens, so it is in before the press on Master the game
+ * or it lands after the card opened, by the clock. G8's moves were due at Leg Drag Control, bottom, and it read Standing Position
+ * off the LATE side only: the late swap opened the place of the plan's first deck of cards, passing over its first place (those
+ * due moves, no card there); priced before the press, as on CI, the page opened that first place, as the button does. Forced, the
+ * price waited for before the press: red 3 of 3 on HEAD 86ab982d9's build, CI's picture. The late swap now opens the plan's first
+ * place too (app.src.jsx `_practiceValueLanded`), and G8's moves are due at Standing Position, bottom, itself, its first place on
+ * either side (both forced, 3 of 3 each, green): the claim is the same line at the same size. The same race's late side made the
+ * 1440 "Guess the moves" card wait out planSettled's 90 s (1 run in 10): a day of moves alone (no deck of cards) never took the
+ * priced plan; fixed in the same place, pinned by plan-start-standing.spec.ts.
  */
 
 type W = any
@@ -309,9 +319,11 @@ test.describe("a Guess the moves card at 390x631, its place a long one", () => {
   test.use({ viewport: { width: 390, height: 631 }, hasTouch: true, isMobile: true })
 
   test("LAB PARITY (G8): \"from Standing Position Bottom?\" on one line, the line's whole width its own (U280 d)", async ({ page }) => {
-    // moves due at one place away from standing: PLAN2's day starts standing, so the first cloze asks Standing Position's
-    // new moves, whose line is 261 px at 18 px (measured on the HEAD build, 10 Dec)
-    const j = await moves(page, ["Leg Drag Control|Bottom"])
+    // moves due at Standing Position, bottom, itself (six of its dealt moves, no card answered): the day's first place on either
+    // side of the price's race, so its cloze is the first ask whether the value is priced before the press (the page opens on the
+    // priced plan's first place, as the button does) or lands after the card opened (the late swap opens the same place since
+    // v1.400.0's landing fix); both sides forced, 3 of 3 each (14 Dec). Its line is 261 px at 18 px (measured 10 Dec, and 14 Dec)
+    const j = await moves(page, ["Standing Position|Bottom"])
     await open(page, j, true, true)
     const seat = await page.evaluate(() => (window as W).__neural._session.czOpen as string)
     expect(seat, "premise: the cloze asks at Standing Position, bottom").toBe("Standing Position|Bottom")
