@@ -201,7 +201,10 @@ test("dashboard and opened plan share counts, target overrun and keyboard-access
   // ", a loss counting as 3 wins" followed, U229 c). v1.402.0 (LOSS4: a win +1, a loss -1, no setting) changes no word: the
   // weight is still not named. POSITIVE on purpose: a "not.toContainText" alone would also pass on a plan that never reached its
   // value order. Mutant W2 (the words back): red here and in tests/plan_blend.test.mjs
-  await expect(reasons, "no loss weight named").toContainText("raise your chance of winning a roll from standing first, the way you play; a card due");
+  // v1.402.0 (the reader's M1): the clause says the rule, "first what most improves a roll from standing, the way you play: more
+  // wins, fewer losses"; until then "the ones that most raise your chance of winning a roll from standing first", false at a win +1
+  // and a loss -1
+  await expect(reasons, "no loss weight named; the rule said as it is").toContainText("first what most improves a roll from standing, the way you play: more wins, fewer losses; a card due");
   // v1.248.0: the owner's plain copy (item 9) ends on what the ranking is NOT. A compaction once cut it
   // while the sentence above was the only pin, so the caveat carries its own. Mutant: drop that sentence.
   await expect(reasons, "the ranking's own caveat stays").toContainText("that is not a measure of real grappling");

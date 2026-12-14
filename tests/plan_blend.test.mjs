@@ -59,8 +59,9 @@
 //                                                                             and e2e/journeys/gameplan-learning-loop.spec.ts
 // MUTANTS (v1.402.0, LOSS4: a win +1, a loss -1, the owner's answer to U281, 14 Dec), the same way:
 //   W3  the weight back at 0 (v1.382.0's win chance only)                    → "a card's value is FLOW's gain from standing…", "the app
-//                                                                             prices new things by value, and says so" and "the six
-//                                                                             players' first 20 new things are frozen"
+//                                                                             prices new things by value, and says so", "the six
+//                                                                             players' first 20 new things are frozen" and (since the
+//                                                                             reader's L1) "the value order raises the chance of winning…"
 // NOT COVERED here: the page in a browser (the Master-the-game journeys read the plan's words: e2e/journeys/srs-due.spec.ts,
 // practice-page.spec.ts, gameplan-learning-loop.spec.ts); how long one solve takes on a phone (16 ms in node on the build box).
 //
@@ -248,8 +249,9 @@ test("the app prices new things by value, and says so; a cold FLOW is today's or
   const fresh = plan.fresh.filter((r) => r.kind === "new");
   assert.ok(fresh.length > 0);
   for (const r of fresh) assert.equal(r.reason, "New cards, picked for how much they raise your chance of winning a roll from standing.");
-  // the clause ends at "the way you play": no loss weight is named (until v1.382.0 ", a loss counting as 3 wins" followed)
-  assert.match(plan.why, /the ones that most raise your chance of winning a roll from standing first, the way you play; a card due in a deck/);
+  // no loss weight is named (until v1.382.0 ", a loss counting as 3 wins" followed "the way you play")
+  // v1.402.0 (LOSS4, the reader's M1): the clause says the rule as it is, a win +1 and a loss -1 ("raise your chance of winning" was false)
+  assert.match(plan.why, /first what most improves a roll from standing, the way you play: more wins, fewer losses; a card due in a deck/);
   assert.doesNotMatch(plan.why, /loss counting|counting as/);
   // FLOW cold (a boot before the payload): the order is the traffic order, field for field, and the plan says why
   const b = app("gi", players(app("gi")).one); b.flowScore = () => null;
@@ -299,11 +301,14 @@ test("the six players' first 20 new things are frozen; what is due never moves",
 test("the value order raises the chance of winning from standing more than traffic does, in the first round", () => {
   // the claim the owner chose it for, on the real wire: after the plan's first 20 (one player who answered one card), FLOW's
   // win chance from standing has risen more than traffic's first 20 raise it; and since LOSS4 (v1.402.0) so has the plan's own
-  // measure, win − loss (λ `NG_PQ_LOSS`, 1)
+  // measure, win − loss (λ 1, the owner's +1 / −1). And the plan's order raises win − loss more than the win-only order (λ 0)
+  // would for this player: the reason the weight moved (PR #532's reader, L1: mutant W3, the weight back at 0, makes the two
+  // orders one and turns this test red; the loop alone would stay green, a win-only order beating traffic on win − loss too)
   const a = app("gi", players(app("gi")).one), F = a.flowScore(), K = F.kernel, game = a._ratingGame("gi");
   const d0 = ngFlowStart(K, { posId: NG_PQ_START }).d0;
-  const run = (flow) => ngPracticeOrder({ day: a._epochDay(), goal: 20, srs: a.srs, stage: a.stage, decks: a._gameplanDecks(true), game,
-    seats: a._practiceSeats(game), moves: {}, moveSeats: a._practiceSeatsAt.mseats, ...(flow ? { flow, mastery: (k) => a.mastery(k) } : {}) });
+  const run = (flow, lam) => ngPracticeOrder({ day: a._epochDay(), goal: 20, srs: a.srs, stage: a.stage, decks: a._gameplanDecks(true), game,
+    seats: a._practiceSeats(game), moves: {}, moveSeats: a._practiceSeatsAt.mseats, ...(flow ? { flow, mastery: (k) => a.mastery(k) } : {}),
+    ...(lam != null ? { lam } : {}) });
   const win = (order, lam) => {
     const cnt = new Map();
     for (const r of order.rows) cnt.set(r.key, (cnt.get(r.key) || 0) + r.count);
@@ -312,11 +317,12 @@ test("the value order raises the chance of winning from standing more than traff
     for (let k = 0; k < m.length; k++) m[k] = Math.min(NG_FLOW_MCAP, a.mastery(K.deckKeys[k]) + 0.03 * (cnt.get(K.deckKeys[k]) || 0));
     return ngFlowV0(K, m, lam, NG_FLOW_H, null, d0);
   };
-  const v = run(F), t = run(null);
-  for (const lam of [0, NG_PQ_LOSS]) {
+  const v = run(F), t = run(null), winOnly = run(F, 0);
+  for (const lam of [0, 1]) {
     const byValue = win(v, lam), byTraffic = win(t, lam);
     assert.ok(byValue > byTraffic, `${lam ? "win − loss" : "win chance"} from standing after 20: by value ${byValue.toFixed(4)}, by traffic ${byTraffic.toFixed(4)}`);
   }
+  assert.ok(win(v, 1) > win(winOnly, 1), `win − loss from standing after 20: the plan's order ${win(v, 1).toFixed(4)}, the win-only order ${win(winOnly, 1).toFixed(4)}`);
 });
 
 test("your defence is priced in FLOW: a finish's and a positional move's Defender deck carry value, and the adjoint is its derivative", () => {
@@ -568,7 +574,7 @@ test("More new cards come by value from standing (on a day of reviews, after the
       assert.equal(r.reason, WORTH_WHY, `${frame} ${who}: ${r.key} says why it is here in the value's words (round 2, M3)`);
     }
     if (p.more.length === 100) { capped++; assert.equal(p.moreEnd, "A session adds at most 100 new techniques", `${frame} ${who}: why it stops (L9)`); }
-    assert.match(p.why, /More new cards\u201d adds whole new techniques, the ones that most raise your chance of winning a roll from standing first\.$/, `${frame} ${who}: the plan says it`);
+    assert.match(p.why, /More new cards\u201d adds whole new techniques, first what most improves a roll from standing: more wins, fewer losses\.$/, `${frame} ${who}: the plan says it`);
   }
   assert.ok(capped >= 2, `the 100-row list met (${capped} of 6)`);
   // A DAY OF REVIEWS prices nothing at its open (v1.340.0's rule, kept), yet its button promises the roll from standing; the app

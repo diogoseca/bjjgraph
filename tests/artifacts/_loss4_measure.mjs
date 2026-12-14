@@ -1,26 +1,34 @@
 // LOSS4 (v1.402.0; the owner, 14 Dec 2026: "a loss is like -1 and a win is +1"): what moving Master the game's loss weight
-// from 0 (win chance only, v1.382.0) to 1 (win minus loss) does to the first 20 NEW things a player is asked, and to the
-// chance to win and to lose a roll after learning them. The numbers ship in tests/artifacts/loss4_measure.json and in the
-// v1.402.0 archive entry; this script recomputes them. Not a test: `node --test tests/*.test.mjs` does not collect it.
+// to 1 (win minus loss) does to the first 20 NEW things a player is asked, and to the chance to win and to lose a roll after
+// learning them, FROM BOTH WEIGHTS IT REPLACES: 3 ("a loss counting as 3 wins", U229 c), which PRODUCTION runs (v1.363.0, live
+// since 7 Dec), and 0 (win chance only, U267 a, v1.382.0), which dev has run since 7 Dec and production never ran (PR #532's
+// reader, M2: the first version measured from 0 alone and called it today's players). The numbers ship in
+// tests/artifacts/loss4_measure.json and in the v1.402.0 archive entry; this script recomputes them. Not a test:
+// `node --test tests/*.test.mjs` does not collect it.
 //
 //   node tests/artifacts/_loss4_measure.mjs            prints the table, writes nothing
 //   node tests/artifacts/_loss4_measure.mjs --write    also rewrites tests/artifacts/loss4_measure.json
 //
 // THE PLAYERS, gi and no-gi, each built by rule from the worktree's own wire (source/quartz/static/neural), never by a typed key:
-//   new     a new white belt: nothing answered, nothing rolled
-//   2w, 6w  REAL-SHAPED: a player who did Master the game for 14 (2w) or 42 (6w) days, 20 new things a day, every one
-//           answered right, from the plan the app dealt them; the past is dealt at λ 0 (dev's rule until this change), so the
-//           two fixtures are the same whatever the constant in the source. Each answer is stored the way the app stores it
-//           (a card: its deck's `prep` + 1, a row and a stage; a move: its seat's row, answered Yes) and nothing is due today
-//           (every row [today + 25, 30, today − 5]), so today's plan is new things only, as it is once a day's reviews are done.
-//           No rolls are recorded: every player plays the authored attempt shares (FLOW's `pi` null)
-// THE PLAN at λ 0 and λ 1: the order the app builds (`ngPracticeOrder`, the very input `planSummary` hands it, captured), not
-// lazy, its first 20 new things in the order the law visits them. `app` says which λ the app's own plan equals (its constant).
-// THE MEASURE: FLOW's backward pass (flow.src.js, H 11 plies: the plan's own roll) at the mastery after learning the first k
-// things (practice-queue's own "learned" rule, `ngPqValueSteps`), from three starts: standing (the plan's start), and two
-// ground starts, closed guard and side control (half on each seat, `ngFlowStart`). win / loss / runs-out sum to 1.
-// "moved": places k (1..20) where the two lists differ; "new": things in the λ 1 list that the λ 0 list does not hold (as a
-// multiset: a card is its deck); "more": of the first 10 decks of "More new cards" (`ngGameplanWorthPool`), how many differ.
+//   new            a new white belt: nothing answered, nothing rolled
+//   2w, 6w         REAL-SHAPED: a player who did Master the game for 14 (2w) or 42 (6w) days, 20 new things a day, every one
+//   past λ3/λ0     answered right, from the plan THIS tree's planner dealt them at the weight the name gives: λ 3 (production's)
+//                  or λ 0 (dev's), so the pasts are the same whatever the constant in the source. Each answer is stored the way
+//                  the app stores it (a card: its deck's `prep` + 1, a row and a stage; a move: its seat's row, answered Yes) and
+//                  nothing is due today (every row [today + 25, 30, today − 5]), so today's plan is new things only, as it is
+//                  once a day's reviews are done. No rolls are recorded: every player plays the authored attempt shares (`pi` null)
+// PRODUCTION'S PLANNER DIFFERS BESIDE THE WEIGHT: there a record with no answer, and "More new cards", get My weak spots (the
+// value order reaches both at PLAN2, v1.398.0). So for a production player WITH answers the λ 3 → 1 figures are the weight's
+// share of what the promotion changes; a new white belt on production is not dealt the λ 3 list at all.
+// THE PLAN at λ 3, λ 0 and λ 1: the order the app builds (`ngPracticeOrder`, the very input `planSummary` hands it, captured),
+// not lazy, its first 20 new things in the order the law visits them. `appLam` lists the λ whose order the app's own plan equals.
+// THE MEASURE: FLOW's backward pass (flow.src.js, H 11 plies: the plan's own roll) at the mastery after learning the first 20
+// (practice-queue's own "learned" rule, `ngPqValueSteps`), from three starts: standing (the plan's start), and two ground
+// starts, closed guard and side control (half on each seat, `ngFlowStart`). win / loss / runs-out sum to 1.
+// "moved": places k (1..20) where the λ x list and the λ 1 list differ; "new": things in the λ 1 list that the λ x list does not
+// hold (a multiset: a card is its deck); "defence": picks on a bottom seat or a Defender deck (a move's seat, a card's deck,
+// ending "|Bottom" or "|Defender"; closed guard's bottom counts, so it is a set, not a verdict); "more": the first 10 decks of
+// "More new cards" (`ngGameplanWorthPool`), moved and new the same way.
 import { readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
@@ -106,49 +114,67 @@ function nameOf(a, it) {
 }
 const STARTS = ["standing-position", "closed-guard", "side-control"];
 const DAYS = { "2w": 14, "6w": 42 };
-const out = { note: "LOSS4 (v1.402.0): tests/artifacts/_loss4_measure.mjs --write. Each player's first 20 new things at λ 0 and λ 1, " +
-  "and FLOW's win / loss / runs-out (H 11) after learning them, from standing and two ground starts. Content edits move it: run the script again and say what moved.",
+const PASTS = [3, 0];                  // production's weight (v1.363.0), dev's since 7 Dec (v1.382.0)
+const LAMS = [3, 0, 1];                // the two it replaces, then the owner's
+const DEF = /\|(Bottom|Defender)$/;
+const out = { note: "LOSS4 (v1.402.0): tests/artifacts/_loss4_measure.mjs --write. Each player's first 20 new things at λ 3 (production's " +
+  "weight), λ 0 (dev's since 7 Dec) and λ 1 (the owner's), for a new white belt and players whose past was dealt at λ 3 or λ 0, and FLOW's " +
+  "win / loss / runs-out (H 11) after learning them, from standing and two ground starts. Content edits move it: run the script again and say what moved.",
   constant: RT.LOSS, players: {} };
 const t0 = Date.now();
 for (const frame of ["gi", "nogi"]) {
-  // the real-shaped past: the plan's own days at λ 0
-  const rec = { prep: {}, stage: {}, srs: {}, moves: {} }, recs = { new: clone(rec) };
-  for (let d = 1; d <= DAYS["6w"]; d++) {
-    const a = app(frame, rec); await settled(a);
-    answer(rec, first20(RT.last(), 0), a._epochDay());
-    for (const [k, n] of Object.entries(DAYS)) if (n === d) recs[k] = clone(rec);
+  const recs = { new: { prep: {}, stage: {}, srs: {}, moves: {} } };
+  for (const past of PASTS) {          // the real-shaped pasts: the plan's own days at that weight
+    const rec = { prep: {}, stage: {}, srs: {}, moves: {} };
+    for (let d = 1; d <= DAYS["6w"]; d++) {
+      const a = app(frame, rec); await settled(a);
+      answer(rec, first20(RT.last(), past), a._epochDay());
+      for (const [k, n] of Object.entries(DAYS)) if (n === d) recs[k + " past λ" + past] = clone(rec);
+    }
   }
   for (const [name, r] of Object.entries(recs)) {
     const a = app(frame, clone(r)), plan = await settled(a), inp = RT.last(), game = a._ratingGame(frame);
     const K = a.flowScore().kernel, m0 = RT.masteryOf(K, (k) => a.mastery(k));
-    const lists = { 0: first20(inp, 0), 1: first20(inp, 1) }, ids = { 0: lists[0].map(tag), 1: lists[1].map(tag) };
+    const lists = {}, ids = {}, more = {};
+    for (const lam of LAMS) {
+      lists[lam] = first20(inp, lam); ids[lam] = lists[lam].map(tag);
+      const o = RT.order({ ...inp, lam, lazy: false, more: true });
+      more[lam] = RT.pool(a._gameplanDecks(true), o).slice(0, 10).map((x) => x.key);
+    }
     const appIds = plan.order === "worth" ? plan.visits.flatMap((v) => [...(v.moves || []).map((id) => "move " + id.split(":")[2] + " @ " + v.seat),
       ...plan.fresh.filter((x) => v.keys.includes(x.key)).flatMap((x) => Array(x.count).fill("card " + x.key))]).slice(0, 20) : null;
     const same = (x, y) => JSON.stringify(x) === JSON.stringify(y);
-    const left = ids[0].slice(); let fresh = 0;
-    for (const t of ids[1]) { const i = left.indexOf(t); if (i < 0) fresh++; else left.splice(i, 1); }
-    const row = { order: plan.order, value: plan.value ? plan.value.status : "none", appLam: same(appIds, ids[0]) ? 0 : same(appIds, ids[1]) ? 1 : null,
+    const diff = (x, y) => {           // x's list against y's: places that differ, and y's things x does not hold
+      const left = x.slice(); let fresh = 0;
+      for (const t of y) { const i = left.indexOf(t); if (i < 0) fresh++; else left.splice(i, 1); }
+      return { moved: x.filter((t, k) => y[k] !== t).length, new: fresh };
+    };
+    const row = { order: plan.order, value: plan.value ? plan.value.status : "none", appLam: LAMS.filter((l) => same(appIds, ids[l])),
       learned: { cards: Object.values(r.prep).reduce((s, n) => s + n, 0), decks: Object.keys(r.prep).length, moves: Object.values(r.moves).reduce((s, h) => s + Object.keys(h).length, 0) },
-      moved: ids[0].filter((t, k) => ids[1][k] !== t).length, new: fresh, lists: {}, starts: {} };
-    for (const lam of [0, 1]) row.lists[lam] = lists[lam].map((it) => nameOf(a, it));
+      to1: {}, defence: {}, lists: {}, more, starts: {} };
+    for (const x of PASTS) row.to1[x] = { ...diff(ids[x], ids[1]), more: diff(more[x], more[1]) };
+    for (const lam of LAMS) {
+      row.lists[lam] = lists[lam].map((it) => nameOf(a, it));
+      row.defence[lam] = lists[lam].filter((it) => DEF.test(it.kind === "move" ? it.seat : it.deck)).length;
+    }
     for (const s of STARTS) {
       const st = ngFlowStart(K, { posId: s });
       if (st.miss) throw new Error(frame + ": the kernel holds no seat of " + s);
       row.starts[s] = { before: wl(K, m0, st.d0) };
-      for (const lam of [0, 1]) row.starts[s][lam] = wl(K, learn(K, m0, game, lists[lam]), st.d0);
+      for (const lam of LAMS) row.starts[s][lam] = wl(K, learn(K, m0, game, lists[lam]), st.d0);
     }
-    const more = {};
-    for (const lam of [0, 1]) { const o = RT.order({ ...inp, lam, lazy: false, more: true }); more[lam] = RT.pool(a._gameplanDecks(true), o).slice(0, 10).map((x) => x.key); }
-    row.more = { 0: more[0], 1: more[1], moved: more[0].filter((k, i) => more[1][i] !== k).length, new: more[1].filter((k) => !more[0].includes(k)).length };
     out.players[frame + " " + name] = row;
   }
 }
-const pc = (x) => (100 * x).toFixed(2);
+const pc = (x) => (100 * x).toFixed(2), pt = (x) => (x >= 0 ? "+" : "") + (100 * x).toFixed(3);
 console.log(`constant NG_PQ_LOSS = ${out.constant}; ${((Date.now() - t0) / 1000).toFixed(0)} s`);
-console.log("player | the app's plan | learned (cards/decks/moves) | first 20: moved / new | start | win λ0 → λ1 | loss λ0 → λ1 | runs out λ0 → λ1 | More: moved / new");
+console.log("player | the app's plan | learned (cards/decks/moves) | first 20 moved/new 3→1, 0→1 | defence λ3/λ0/λ1 | More moved/new 3→1, 0→1 | start | " +
+  "win λ3 / λ0 / λ1 (λ1−λ3, λ1−λ0) | loss λ3 / λ0 / λ1 (λ1−λ3, λ1−λ0) | runs out λ3 / λ0 / λ1");
 for (const [p, r] of Object.entries(out.players)) for (const s of STARTS) {
-  const x = r.starts[s];
-  console.log(`${p} | ${r.order}/${r.value} = λ ${r.appLam} | ${r.learned.cards}/${r.learned.decks}/${r.learned.moves} | ${r.moved} / ${r.new} | ${s} | ${pc(x[0].win)} → ${pc(x[1].win)} (${(100 * (x[1].win - x[0].win)).toFixed(3)}) | ` +
-    `${pc(x[0].loss)} → ${pc(x[1].loss)} (${(100 * (x[1].loss - x[0].loss)).toFixed(3)}) | ${pc(x[0].out)} → ${pc(x[1].out)} | ${r.more.moved} / ${r.more.new}  [before: ${pc(x.before.win)} / ${pc(x.before.loss)}]`);
+  const x = r.starts[s], f = (k) => `${pc(x[3][k])} / ${pc(x[0][k])} / ${pc(x[1][k])} (${pt(x[1][k] - x[3][k])}, ${pt(x[1][k] - x[0][k])})`;
+  console.log(`${p} | ${r.order}/${r.value} = λ ${r.appLam.join(",") || "none"} | ${r.learned.cards}/${r.learned.decks}/${r.learned.moves} | ` +
+    `${r.to1[3].moved}/${r.to1[3].new}, ${r.to1[0].moved}/${r.to1[0].new} | ${r.defence[3]}/${r.defence[0]}/${r.defence[1]} | ` +
+    `${r.to1[3].more.moved}/${r.to1[3].more.new}, ${r.to1[0].more.moved}/${r.to1[0].more.new} | ${s} | ${f("win")} | ${f("loss")} | ` +
+    `${pc(x[3].out)} / ${pc(x[0].out)} / ${pc(x[1].out)}  [before: ${pc(x.before.win)} / ${pc(x.before.loss)}]`);
 }
 if (process.argv.includes("--write")) writeFileSync(resolve(ROOT, "tests/artifacts/loss4_measure.json"), JSON.stringify(out, null, 1) + "\n");

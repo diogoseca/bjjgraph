@@ -99,9 +99,10 @@ const NG_PQ_SLOTS = 4;        // new cards a deck can give in one day: its visit
 // Settings row, no stored key, nothing synced, and the number every card shows stays the chance to win (29 Sep: one card
 // number). It replaces U267 a (7 Dec: win chance only, λ 0, "if i want to win the tournament, i gotta increase the win chance
 // every time") and the Settings row U281 asked about; before that it was 3 (U229 c, 1 Dec), and LOSS1's setting (PR #507)
-// closed unmerged. The weight acts only through rolls that run out: were every roll decided, win − loss would be 2·win − 1,
-// the order of win alone (LOSS2). What it moves for a new white belt and two players two and six weeks into Master the game:
-// tests/artifacts/loss4_measure.json, recomputed by tests/artifacts/_loss4_measure.mjs. Read by `ngPracticeOrder` alone (the
+// closed unmerged. 0 never reached production: PRODUCTION (v1.363.0) runs 3, so a production player moves 3 → 1 and a dev
+// player 0 → 1 (PR #532's reader, M2). The weight acts only through rolls that run out: were every roll decided, win − loss
+// would be 2·win − 1, the order of win alone (LOSS2). What it moves, from 3 and from 0, for a new white belt and players two
+// and six weeks into Master the game: tests/artifacts/loss4_measure.json, recomputed by tests/artifacts/_loss4_measure.mjs. Read by `ngPracticeOrder` alone (the
 // plan's new things and its More new cards); the λ parameter stays for the units. NOT this constant: My weak spots rank at
 // FLOW's own 2 (`flowScore`, `NG_EDGE_LAM` in app.src.jsx), and the cards and the hand rank win first, losses only on a tie
 export const NG_PQ_LOSS = 1;

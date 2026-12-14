@@ -378,15 +378,20 @@ function ngGameplanWorth({ day, ruleset, revision, stamp, budget, decks, debt, r
     // v1.382.0 (U267 a, win chance only): the new-card clause ends at "the way you play". Until then it went on ", a loss counting
     // as 3 wins" (U229 c), the one place a player read the plan's loss weight. Pinned by tests/plan_blend.test.mjs and
     // e2e/journeys/gameplan-learning-loop.spec.ts
+    // v1.402.0 (LOSS4, a win +1 and a loss -1, `NG_PQ_LOSS`): the two clauses that said "the ones that MOST raise your chance of
+    // winning" became false (a win-only order raises it more for some players: PR #532's reader, M1), so both say the rule as it
+    // is: first what most improves a roll from standing, more wins and fewer losses (4 bytes shorter each: the deferred bundle sits
+    // at its ceiling). The four sentences that say new cards are "picked for how much they raise your chance of winning" stay,
+    // the shorter truth (the orchestrator's ruling, 14 Dec)
     why: "Master the game asks the cards that are due first, position by position, starting where it is worth most: what comes up most in " +
       "your rolls and what you are closest to forgetting. It asks about six at a position at a time, and a position comes round again " +
       "while its cards are due. " + (guarded ? "The three cards due longest come every day, " + (order.moves ? "moves among them, " : "") + "so none waits forever. " : "") + "New cards come only when nothing " +
-      "due in this game is left" + (byValue ? ", the ones that most raise your chance of winning a roll from standing first, the way you " +
-      "play" : "") + "; a card due in a deck this ruleset leaves out waits in \u201cEverything owed, oldest first\u201d. " +
+      "due in this game is left" + (byValue ? ", first what most improves a roll from standing, the way you play: more wins, " +
+      "fewer losses" : "") + "; a card due in a deck this ruleset leaves out waits in \u201cEverything owed, oldest first\u201d. " +
       "Correct answers make your moves more likely to work in the game; that is not a measure of real grappling. A question two decks " +
       "share counts once. \u201cKeep practising\u201d deals the next round; \u201cMore new cards\u201d adds whole new techniques" +
       // PLAN2: by value, the same rule as today's new things, and the weak spots' own caveat would describe another ranking
-      (moreFrom === "worth" || morePrice ? ", the ones that most raise your chance of winning a roll from standing first." : ": " + ranking.assumptions.join(" ")),
+      (moreFrom === "worth" || morePrice ? ", first what most improves a roll from standing: more wins, fewer losses." : ": " + ranking.assumptions.join(" ")),
   });
 }
 
