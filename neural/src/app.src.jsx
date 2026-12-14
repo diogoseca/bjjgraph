@@ -4271,6 +4271,7 @@ class Component extends DCLogic {
       this._explorerReturnFocus = active && active !== document.body ? active : null;
     } else if (!open && wasShown) {
       this._histBack = null;   // the way back to a Last rolls row is for a drawer that stayed open (`renderDrillHome`, L3-R2)
+      this._histVisit = (this._histVisit || 0) + 1;   // and a draw after it is a new visit: no unfold carried (`renderDrillHome`)
       this._handBackMc("pane", true); // exposed landing pages may have changed while the pane owned the keys
       // ── CLOSING THE PANE WHILE A FILM IS RUNNING HANDS THE CLOCK OVER, IT DOES NOT RESUME ──
       // On a phone the 88vw drawer IS the screen, so closing it is how you WATCH the replay you
@@ -6190,6 +6191,13 @@ class Component extends DCLogic {
     // meter (v1.76.0 canon). _layoutPane shows the head only for study takeover now.
     head.innerHTML = "";
 
+    // A REPAINT KEEPS THE PAST ROLLS THE PLAYER SEES UNFOLDED (CI red on PR #526, last-rolls-places.spec.ts:728: 7 of 20 red on
+    // b49e0d25e, dev 20 of 20 green). The card is up over Last rolls itself (`_drillView` stays "home"), so a deck chunk landing
+    // after the fold (`onFlashcardsReady`, ~50 to 270 ms after the fold's own draw) drew Last rolls again with the way back
+    // spent, and the past roll that draw had unfolded folded under the player. A draw of the same visit (`_histVisit`: the
+    // drawer not shut, the view not left since) unfolds again what was unfolded (read BEFORE the list is emptied)
+    this._pastKeep = list._ngHist === this._histVisit ? new Set([...list.querySelectorAll("[data-past-roll]")].filter((r) => r.nextElementSibling && r.nextElementSibling.style.display === "flex").map((r) => r.getAttribute("data-past-roll"))) : null;
+    list._ngHist = this._histVisit;
     list.innerHTML = "";
     this._miniReg = {};
     // COMING BACK FROM "PRACTISE HERE" (L3-R1, R6: after "‹ Master the game" no row was open, 7 of 7): the row it was pressed
@@ -6209,6 +6217,7 @@ class Component extends DCLogic {
     if (back) this._openRow = this._focusRow = this._histBackRid = back.rid;
     // grouped roll history: a row opens the two actions of the place it holds (`_histRow`, L3)
     this.renderRollHistory(list);
+    this._pastKeep = null;
     if (back) { this._histBackRid = null; list.scrollTop = back.y; this._scrollFocusedDeck(); }
   }
 
@@ -6625,7 +6634,7 @@ class Component extends DCLogic {
     };
     r.addEventListener("click", fold);
     // coming back from "Practise here" to a state of this roll: the roll is drawn unfolded, so the row is there to open (R6)
-    if (String(this._histBackRid || "").startsWith("p" + roll.ts + "_")) fold();
+    if (String(this._histBackRid || "").startsWith("p" + roll.ts + "_") || (this._pastKeep && this._pastKeep.has(String(roll.ts)))) fold();
     box.appendChild(r); box.appendChild(detail);
     return box;
   }
@@ -9915,6 +9924,7 @@ class Component extends DCLogic {
     if (m === "challenges" || m === "collection") { this.openCorridor(); return; }
     if (NG_PANE_TABS.indexOf(m) < 0) return;
     if (this._viewMode === m) return;
+    this._histVisit = (this._histVisit || 0) + 1;   // a view left: Last rolls drawn after it is a new visit (`renderDrillHome`)
     // a focus set belongs to the tab that lit it: leaving Explore drops the highlight, so the
     // Challenges tab's curriculum fog is never fighting a stale System selection for the graph
     this.clearFocus();
