@@ -99,6 +99,11 @@ test("the player opens the sidebar: on the foot avatar's very spot, and its pres
   await expect.poll(() => page.evaluate(() => !!(window as W).__neural.deckShown), { message: "the press opens the drawer" }).toBe(true)
   await expect(page.locator(".ng-learning-list"), "on its list").toBeVisible()
   await expect(page.locator("[data-map-you]"), "the map's player steps back while the drawer holds the corner").toBeHidden()
+  // THE FOOT IS READ AS SHOWN (D2, `data-foot-wait`): the press on the player is this boot's first press, which asks for
+  // app/belt-art.js, and the drawer it opens is laid out but not shown, its foot unstyled, until that lands. Read in that wait,
+  // the foot's disc stood at (13, 834), not (17, 840): 1 red in 7 runs on the v1.399.3 merge, and every run with the file held.
+  await expect.poll(() => page.evaluate(() => !!(window as W).__neural._beltArt && !document.querySelector(".ng-drill")!.hasAttribute("data-foot-wait")),
+    { message: "the drawer shows, its foot's rules in (belt-art.js landed)" }).toBe(true)
   const open = await page.evaluate(() => {
     const r = (s: string) => { const b = document.querySelector(s)!.getBoundingClientRect(); return [b.left, b.top, b.width, b.height] }
     return { disc: r(".ngAcctChip .ng-badge-av"), play: r("[data-goal-slab] .ng-goal-play") }
