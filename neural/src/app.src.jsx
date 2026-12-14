@@ -8787,7 +8787,7 @@ class Component extends DCLogic {
       detail.appendChild(explanation);
       // authored but not here yet: opening the row IS the request for it (and, after a dropped
       // chunk, the retry) — same contract as the roll history's rows.
-      // A ROW THE PAGE DREW AGAIN DRAWS NOTHING (FRAME191, v1.400.2). Row ids are positions ("s0"), so after a redraw
+      // A ROW THE PAGE DREW AGAIN DRAWS NOTHING (FRAME191, v1.401.3). Row ids are positions ("s0"), so after a redraw
       // (`_practiceRefill`: the late swap, a guard landing, `renderSession`) the new row at a place has the old row's id. A
       // chunk that lands after that ran this callback for the old, detached row: its `build` registered `_miniReg["s0"]` again,
       // over the card on the page, and Space, ⏎ and ← → (`_focusedMini`) acted on a card nobody could see (CI: "Space: the

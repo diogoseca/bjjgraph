@@ -26784,7 +26784,7 @@ had not touched them).
   skipped by design). Units 2,242 of 2,242. validate:dev-hub OK once build:forward had rebuilt the built hub's two pages, which
   lacked dev's noindex because they predated the merge. Figures unchanged: eager gzip 394,455 B, deferred raw 585,923 B.
 
-## v1.400.2 — The practice card's frame spec reads up to the first ask, and a late deck no longer takes the keys from the card on the page (FRAME191, 14 Dec 2026)
+## v1.401.3 — The practice card's frame spec reads up to the first ask, and a late deck no longer takes the keys from the card on the page (FRAME191, 14 Dec 2026)
 
 `e2e/journeys/practice-card-frame.spec.ts` test 2 ("a new player…") went red on CI three times on PRs that changed no app
 code: #529 once, #531 twice, all in shard 3. Crossing app × spec found two causes. Both happen on a new player's late swap
@@ -26817,4 +26817,13 @@ and test 4 alone 10 of 10. Mutants, each red where named, 3 of 3:
 - F3 (the lift without its loading test) → 2;
 - F4 (no focus at the lift) → 2.
 
-F4 turns test 1 red 2 of 3 only. Its focus read comes after the landing, and it is unchanged here.
+**The independent reader (MERGE AFTER FIXES; the app change judged correct and minimal).**
+- M1: test 4 now asserts that the swapped card keeps the replaced row's id. That id is content's choice, and without it S
+  has nothing to act on.
+- L1: test 1 reads the cloze's focus as the frame lifts. F4 now turns both tests red 3 of 3; test 1 was 2 of 3.
+- L2: the read before the ask checks the bar's wait too. Mutant B (the bar's wait lifted once the planner is in) is red 3 of 3
+  in tests 1 and 2, and green 6 of 6 under the read before.
+- L4, recorded as a non-kill: in multiple-choice mode the replaced row's late `render()` also spent the page's choices block.
+  The guard stops that too, but test 4 answers in classic mode.
+- After these changes the file ran 20 of 20, and the slow profile 30 of 30 again. The version moved to v1.401.3 (the belt PR
+  took v1.401.0).
