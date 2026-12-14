@@ -26286,3 +26286,30 @@ alone ≡ is kept in place.
 - L5 (known, not this PR): `ready` → `_refreshGameplanUI` on an empty session and `hydrateDecks().then(_paintGameplanProgress)`
   rebuild the place rows through `ngMasterSync` without asking the latch; any landing in list mode moves the study form and
   drops its focus (since DRAW2; since #523 it can come 1 to 9 s after the open).
+- DEV 2018450c0'S TWO SHARD-3 REDS (e2e-full, 10 Dec; the orchestrator's ask, 14 Dec): neither is #525's; both are SPEC faults,
+  and both specs are fixed here. Each red test 20 times at its size, dev 2018450c0 and this branch: plan-start-standing :321
+  (1074x796, mouse) 0 of 20 and 0 of 20; map-row-way :239 (1440x900, mouse) 0 of 20 and 0 of 20. Classified by forcing each
+  mechanism, the same on both trees (#525 touches neither a hand's order nor More's price):
+  - More twice (:321). More's price starts when ≡ shows the button. The spec pressed twice by two awaited presses, ~550 ms apart
+    at 20x CPU, and the price landed 78 to 114 ms after the second (10 runs, both trees). On a slower runner it lands between
+    them: the first press is answered (ten decks, the first open) and the second falls on the card ("both presses landed": 1).
+    Forced, 200 ms between the presses: 2 of 3 red by mouse, as in CI. A second press after the answer is lost 8 of 8 on both
+    trees (it lands on the belt line, inert); held down across the landing it is kept 8 of 8 on both (the latch holds the answer
+    to its release). Nothing in the app covers the gap between two presses, and nothing it does there is wrong. Fix:
+    `doublePress` sends one batch of input events: 0 of 6 red in the probe (the two presses 30 to 40 ms apart, both pending),
+    then :321 40 of 40 green (20 a size) and the whole file 13 passed (1 skipped by its own rule: the 100-decks test runs at one
+    size). What is left is the first press's own margin: a 300 ms wait before the batch loses it by mouse (3 of 3), at its named
+    premise, not silently.
+  - map-row-way (:239). The setup dealt each place's hand BEFORE staging the roll, so the order read wherever the root intro's
+    roll stood (`optionsFor` ranks by `moveEdge`/`moveChance`: the opponent at `currentPos`, momentum, the position bonus, the
+    roll's ai-skill draw), and the sixth at Mount, bottom, seeded "remembered", was Bridge and Roll from 115 to 133 of 133
+    stands and Trap and Roll from Mount from 0 to 18. The cloze opens the same each run, Trap and Roll third, under the press
+    that opened it; seeded remembered, the bar under the pointer is solid and the premise false (CI's page showed exactly that).
+    Probed with the intro's roll staged at Mount or Crucifix, bottom, before the deal: 4 of 4 red; Back Control 2 of 2 green.
+    Fix: staged first, then dealt: forced onto Mount, bottom and dealt there, the original 1 of 3 and 1 of 4 red (there the seed
+    also turns on the roll's ai-skill draw), the fix 3 of 3 and 4 of 4 green; at the staged stand the hand at Mount, bottom is
+    the same for every ai skill a roll can draw (0.06 to 0.20, 29 values, 3 runs: Bridge and Roll sixth); :239 20 of 20 and the
+    whole file 9 of 9. The cloze sorts by the ruleset's static hand table (`_ratingGame`), so its order never moved; only the
+    seed did.
+  - Not changed: map-cloze-look.spec.ts and map-cloze-place.spec.ts deal before staging the same way (nothing of theirs red;
+    which move they seed remembered varies the same way).
