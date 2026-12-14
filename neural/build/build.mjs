@@ -26,6 +26,15 @@ const SOURCE = resolve(HERE, "../../source");
 const require = createRequire(resolve(SOURCE, "package.json"));
 const { build, transform } = require("esbuild");
 
+// THE APP'S BROWSER FLOOR (ES2020, v1.399.3): every app bundle and worker is built at esbuild target es2020, so `?.` and `??`
+// ship as written instead of es2019's longer rewrites (the eager download about 3.4 KB gzip lighter). The floor this states:
+// Chrome and Edge 80, Firefox 74, Safari 13.1 (iOS 13.4). No browser below it loses anything: the app's own loader (Quartz's
+// variant.inline.ts, shipped in prescript.js, which Quartz bundles with no target) has used optional chaining since v1.54.0, so
+// such a browser cannot parse it and is shown the static article; and the eager bundle already calls `replaceChildren` (Chrome
+// 86, Safari 14) as the landing card renders. game-bundles.mjs, study-bundles.mjs and worker-core.mjs state the same target;
+// tests/build_target.test.mjs fails naming the file and line of any app build whose target differs, or that states none.
+const NG_BUNDLE_TARGET = "es2020";
+
 // APP VERSION, baked at build time (v1.148.1). `openFeedback()` reports it as `app_version`
 // on every neural_technique_requested / neural_issue_reported capture. It was READ there from
 // v1.105.5 and DEFINED nowhere, and the read is `typeof NG_APP_VERSION !== "undefined" ? ... :
@@ -461,7 +470,7 @@ await buildGameBundles({ root: resolve(HERE, "../.."), build });
 // No static import from the eager entry: fetched only by openSettings intent.
 await build({
   stdin: { contents: settingsUI, sourcefile: "settings-ui.src.js", resolveDir: R("src"), loader: "js" },
-  bundle: true, format: "esm", target: "es2019", minify: true, legalComments: "none",
+  bundle: true, format: "esm", target: NG_BUNDLE_TARGET, minify: true, legalComments: "none",
   // Emit settings strings as UTF-8 to keep their deferred payload compact.
   charset: "utf8",
   define: { NG_SETTINGS_UI_BUILD: JSON.stringify(SETTINGS_UI_BUILD) },
@@ -470,7 +479,7 @@ await build({
 
 // No import or prefetch until masteryGold is on (or the one-line site policy changes).
 await build({
-  entryPoints: [R("src/mastery-gold.src.js")], bundle: true, format: "esm", target: "es2019",
+  entryPoints: [R("src/mastery-gold.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
   minify: true, legalComments: "none", outfile: R("dist/mastery-gold.js"), logLevel: "info",
 });
 
@@ -491,7 +500,7 @@ await build({
 // Its review's fixes add principleLinks, lateLinks, linkSource and tocRow (the late section's); never `linksOwed`, which e2e/dsl.ts reads.
 const READER_ONLY_PROPS = /^(?:teaseDrop|mediaSlot|sortColumns|readingInteraction|gameHomes|renderSerial|tileSizer|pageArticle|leadCells|placeTop|gridW|gameKey|selecting|seating|extract|gameInput|referenceClips|lightReference|highlightReference|syncSections|mediaOrigin|gamePage|splitSections|syncIndex|mediaNext|readingOrder|chromeActive|partEl|roleLinks|ownsMedia|indexBest|held|heldAt|heldY|noticeMap|noticeHome|noticeHeld|holdNotice|armNotice|leaveNotice|closeNotices|dropNotice|undoNotice|dropNotices|swallowing|shields|moveIds|relatedPrinciples|principleWhy|principleLinks|lateLinks|linkSource|tocRow)$/;
 await build({
-  entryPoints: [R("src/reader.src.js")], bundle: true, format: "esm", target: "es2019",
+  entryPoints: [R("src/reader.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
   minify: true, mangleProps: READER_ONLY_PROPS, legalComments: "none", outfile: R("dist/reader.js"), logLevel: "info",
 });
 
@@ -501,7 +510,7 @@ await build({
   // Load the shared player only when a System is opened.
   external: ["/static/system-preview.js"],
   format: "iife",
-  target: "es2019",
+  target: NG_BUNDLE_TARGET,
   minify: true,
   legalComments: "none",
   outfile: R("dist/neural.js"),

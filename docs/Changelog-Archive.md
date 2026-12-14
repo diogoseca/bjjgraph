@@ -26313,3 +26313,22 @@ alone ≡ is kept in place.
     seed did.
   - Not changed: map-cloze-look.spec.ts and map-cloze-place.spec.ts deal before staging the same way (nothing of theirs red;
     which move they seed remembered varies the same way).
+
+## v1.399.3 — The app bundles build at esbuild target es2020 (ES2020, 14 Dec 2026)
+
+The build rewrote every `?.` and `??` into longer code because seven bundles were built at `es2019` (four in
+`neural/build/build.mjs`, three in `game-bundles.mjs`). Four builds were already at `es2020`: the model worker, the study host
+and worker, and the worker core. Now all eleven are at `es2020`, and `build.mjs` states the floor once at `NG_BUNDLE_TARGET`:
+Chrome and Edge 80, Firefox 74, Safari 13.1.
+
+**Nobody below that floor loses the app.** The app's loader, `variant.inline.ts`, shipped in `prescript.js` and bundled by
+Quartz with no target, has used optional chaining since v1.54.0, so such a browser cannot parse it and is shown the static
+article. In a browser, with them removed before boot:
+- `replaceAll` and `Object.hasOwn` are not needed to boot or to play a roll (`replaceAll` escapes the challenge reward card;
+  `hasOwn` serves a list's order and due rows, and the practice planner);
+- `replaceChildren` already runs at boot (the landing card's deck, and the reader).
+
+**Payload** (dev v1.399.1, then this): eager gzip 397,611 → 394,308 B (−3,303 B); eager raw 1,516,010 → 1,507,564 B;
+deferred raw 586,531 → 582,552 B (−3,979 B; its ceiling is unchanged). `tests/build_target.test.mjs` fails naming the file and
+line of any app build at another target or none, and below 11 builds read; four mutants (a target back to es2019, a target
+removed, the constant changed, the worker core's target) are red.
