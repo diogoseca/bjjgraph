@@ -26809,8 +26809,9 @@ starts (half on each seat), in points:
   side control +1.465 / −2.873. What comes forward is the escapes under side control (Elbow Escape to Guard, Shrimp Escape and
   the deck), at places 5 to 8 in both rulesets;
 - two weeks, gi: 20 / 16; standing −0.213 / −0.412; closed guard −0.318 / −0.274; side control +0.484 / −1.195. No-gi: 20 / 17;
-  standing −0.068 / −0.412; closed guard −1.070 / +0.375; side control +0.517 / −1.063. Escapes from side control, mount, the
-  back and the mounted triangle replace De La Riva and high-mount attacks;
+  standing −0.068 / −0.412; closed guard −1.070 / +0.375; side control +0.517 / −1.063. Escapes come first: gi from side
+  control, mount, the back and the mounted triangle (for De La Riva and high-mount attacks), no-gi from side control, mount, the
+  front headlock and the back (for high-mount attacks and sweeps);
 - six weeks, gi: 20 / 20; standing +0.013 / −0.094; closed guard +0.023 / −0.099; side control +0.035 / −0.139. No-gi: 16 / 16;
   standing +0.002 / −0.110; closed guard +0.030 / −0.115; side control +0.150 / −0.268;
 - More new cards, first 10 decks: 5 to 10 change place, 1 to 6 are new (Side Control|Bottom comes in fourth for the new player).
