@@ -7253,9 +7253,12 @@ class Component extends DCLogic {
         lazy: count ? 2 : 1, more, ready: () => setTimeout(() => {
           const s = this._session;
           if (!s || !s.practice) return;
-          if (!s.keys.length) this._refreshGameplanUI();
-          // M1 first: a day one's More button is in view as it opens, and the priced plan it takes brings More's price with it
-          else if (s.plan && s.plan.value && s.plan.value.status === "pending" && !s.morePending && !this._practiceTouched(s)) this._practiceValueLanded(s);
+          // M1 first: a day one's More button is in view as it opens, and the priced plan it takes brings More's price with it.
+          // BEFORE "still empty" too (v1.400.0): a day of moves alone holds no deck of cards (`keys` empty) and its plan is a worth
+          // plan, which the empty branch's plan only adds to (`_practiceAppend`, a session in progress): the untouched session
+          // kept the traffic order and its value "pending" for good (plan-start-standing.spec.ts, "a day of moves alone")
+          if (s.plan && s.plan.value && s.plan.value.status === "pending" && !s.morePending && !this._practiceTouched(s)) this._practiceValueLanded(s);
+          else if (!s.keys.length) this._refreshGameplanUI();
           else if (s.morePending || (s.moreSeen && s.plan && s.plan.morePrice)) this._practiceMoreLanded(s);
         }, 0),
         // L2: the moves record and the seats its moves are asked at; never on "Multiple choice" (`_asksMoves`)
@@ -7918,6 +7921,16 @@ class Component extends DCLogic {
       if (s.czOpen != null && R && R.ngClozeClose) R.ngClozeClose(this, s);
       s.cz = null; s.valueFace = null; s.guardFace = undefined;
       s.plan = null; this._practiceAppend(s, next);
+      // ...ON ITS FIRST PLACE, AS THE BUTTON OPENS IT (`_masterStart`, the card-first open; v1.400.0). The redraw above opens the
+      // place of the plan's first deck of CARDS (`_practiceReopen`), so a first place that asks only moves (moves due there, no
+      // card) was passed over, its cloze closed under the player and the next place's opened, and a day of moves alone (no deck)
+      // opened nothing. A value priced before the press opens that first place; the late swap now opens the same one (CI run
+      // 49243864412 met the two sides disagreeing). Pinned by plan-start-standing.spec.ts ("moves due at the first place…",
+      // "a day of moves alone…") and practice-list-route.spec.ts (G8, either side)
+      if (this._session !== s || s.list) return;
+      this._masterPaint(s);
+      const f = s.first, at = s.czOpen != null ? s.czOpen : s.keys.length ? this._masterSeatOf(s, s.keys[s.idx]) : null;
+      if (f && at !== (f.seat || "")) this._masterStart(s);
     }), 0);
   }
   // MORE NEW CARDS, PRICED AFTER THE FRAME (round 2, the reader's M2; the orchestrator's ruling: the 1 Dec rule stands, no plan
@@ -8566,8 +8579,11 @@ class Component extends DCLogic {
     const m = this._focusedMini(), at = m && m.at && m.at();
     if (at && (dir > 0 ? at[0] < at[1] - 1 : at[0] > 0)) { (dir > 0 ? m.next : m.prev)(); return; }
     // L2: a position's cloze is one of the asks, before its cards: ‹ › step onto it and off it
-    const R = this._gameplanRuntime;
-    if (R && R.ngClozeStep && R.ngClozeStep(this, s, dir)) return;
+    const R = this._gameplanRuntime, was = s.czOpen + "|" + s.idx;
+    // a step that opened another place is the player's own move (`s.moved`, which `_practiceTouched` reads), from a cloze to the
+    // next place's cloze too (v1.400.0): that step set nothing, so a value landing after it took the place back under the player
+    // (plan-start-standing.spec.ts, "a step to the next place's moves before the price")
+    if (R && R.ngClozeStep && R.ngClozeStep(this, s, dir)) { if (s.czOpen + "|" + s.idx !== was) s.moved = true; return; }
     const k = s.keys[(s.idx || 0) + dir];
     if (k == null) return;
     (this._deckState = this._deckState || {})[k] = { idx: dir > 0 ? 0 : -1, revealed: false };
