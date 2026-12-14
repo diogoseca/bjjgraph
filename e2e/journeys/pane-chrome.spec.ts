@@ -37,7 +37,7 @@ test("the drawer icon opens a drawer whose rows are live", async ({
   await expect(page.locator(".ng-learning-nav"), "the tab bar is gone").toHaveCount(0)
   await j.openCorridor({ allBelts: false })
   await expect(page.locator(".ng-challenge-ladder"), "Master the game renders the corridor").toBeVisible()
-  await expect(page.locator(".ng-drawer-brand")).toHaveText("\u2039 Master the game")
+  await expect(page.locator(".ng-drill[data-practice-page]"), "Master the game is open (before: the brand read ‹ Master the game; v1.400.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card)").toHaveCount(1)
 
   await j.clickByMouse('[data-view="explore"]', "the brand, home")
   await expect(

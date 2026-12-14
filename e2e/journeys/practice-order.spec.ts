@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test"
 import { resolve } from "node:path"
-import { journey } from "../dsl"
+import { journey, masterListSeam, stepTechnique } from "../dsl"
 // v1.282.0 (rulings R2, SET1-GO; the reader of #423, D3): written when nothing stored meant Classic recall in the sidebar;
 // since then nothing stored is Auto (a new card asks multiple choice). A test whose claim is about what a player with nothing
 // stored meets runs on the DEFAULT (`boot(…, DEFAULT)`): "the planner's first position comes first … nothing is stored" and
@@ -76,18 +76,20 @@ const SERVED = resolve(__dirname, "../../source/public/static/neural")
 async function press(page: Page, selector: string, what: string, touch: boolean) {
   // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
   // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
-  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await press(page, "[data-master-list]", "≡, the list", touch)
+  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await masterListSeam(page)
   await page.locator(selector).first().scrollIntoViewIfNeeded()
-  const at = await page.evaluate((sel) => {
-    const el = document.querySelector(sel) as HTMLElement | null
+  // the drawer's ✕ over a practice card is dimmed with the head (v1.400.0, the owner's lab #66: .14) and still its own press
+  const floor = selector === ".ng-explorer-close" && await page.locator(".ng-drill[data-practice-page]").count() > 0 ? 0.1 : 0.5
+  const at = await page.evaluate(([sel, floor]) => {
+    const el = document.querySelector(sel as string) as HTMLElement | null
     if (!el) return { ok: false, why: "no element matches", x: 0, y: 0 }
     const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2
     const top = document.elementFromPoint(x, y)
     let alpha = 1
     for (let n: HTMLElement | null = el; n; n = n.parentElement) alpha *= Number(getComputedStyle(n).opacity)
-    if (alpha < 0.5) return { ok: false, why: "effective opacity " + alpha.toFixed(2), x, y }
+    if (alpha < (floor as number)) return { ok: false, why: "effective opacity " + alpha.toFixed(2), x, y }
     return { ok: !!top && (top === el || el.contains(top)), why: top ? "<" + top.tagName.toLowerCase() + " " + (top as HTMLElement).className + ">" : "nothing", x, y }
-  }, selector)
+  }, [selector, floor] as const)
   expect(at.ok, `${what}: the point under the press is the control (${at.why})`).toBe(true)
   if (touch) await page.touchscreen.tap(at.x, at.y)
   else await page.mouse.click(at.x, at.y)
@@ -209,7 +211,7 @@ for (const touch of [true, false]) {
       await expect(page.locator("[data-master-dock]"), "the card is back").toBeVisible()
       // paging the queue moves the heading with the open card, and stores nothing
       for (let i = 1; i < Math.min(4, s.keys.length); i++) {
-        await page.keyboard.press("ArrowDown")   // L1-R0: "Next technique" is a key now (↓); the foot's › walks cards and crosses decks
+        await stepTechnique(page, 1)   // v1.400.0, the owner's lab #61: ↓ ↑ no longer page Master the game; → walks to the next technique
         await expect.poll(() => page.evaluate(() => (window as W).__neural._session.idx), { message: "the queue moves on" }).toBe(i)
         const r = s.rows.find((x: W) => x.key === s.keys[i])
         await expect(page.locator("[data-practice-section]")).toHaveText(`${r.seat ? dot(r.seat) : "Other cards"} · position ${r.visit + 1} of ${s.visits.length}`)
@@ -485,6 +487,9 @@ for (const touch of [true, false]) {
       expect((await state()).owed, "premise: cards still owed at the end").toBeGreaterThan(0)
       await expect(page.locator("[data-session-complete]"), "the end card names what was done today").toContainText(/You reviewed \d+ of \d+ cards today\./)
       await expect(page.locator("[data-session-complete]"), "the end card names no owed count").not.toContainText(/due/)
+      // v1.400.0 (U262 a): over the card the ✕ folds it, as the dimmed part's press does; a second ✕ closes the drawer
+      await press(page, ".ng-explorer-close", "fold the card", touch)
+      await expect(page.locator("[data-practice-page]"), "the ✕ folds the card").toHaveCount(0)
       await press(page, ".ng-explorer-close", "close the drawer", touch)
       await expect(page.locator(".ng-logo"), "the drawer is closed").toBeVisible()
       await expect(dot, "and the closed drawer's icon wears no dot past the goal").toBeHidden()
@@ -608,12 +613,14 @@ for (const touch of [true, false]) {
         // …and that check can see a move (the reader's control for K7a, PUX1-R2): the list's top padding 16 px more, the card
         // goes with it. (`!important`: a rule of the list's own holds its padding-top at 10 px, so an inline padding is never
         // applied; that is why K7a's mutant, an inline 16 px, moved nothing: the mutant was inert, not this check blind)
+        // Since v1.400.0 the sheet stands at the foot of the drawer (the owner's lab #38: `align-self:end`, its height capped), so
+        // a padding moves its card by less than itself; the control moves the sheet whole, 16 px down
         const pad = (px: number) => page.evaluate((v) => { const L = (window as W).__neural.drillListRef.current as HTMLElement
-          if (v) L.style.setProperty("padding-top", parseFloat(getComputedStyle(L).paddingTop) + v + "px", "important"); else L.style.removeProperty("padding-top") }, px)
+          if (v) L.style.setProperty("translate", "0 " + v + "px", "important"); else L.style.removeProperty("translate") }, px)
         await pad(16)
         const shifted = await cardTop()
         await pad(0)
-        expect(Math.abs((shifted ?? 0) - (topBefore ?? 0)), "control: the list's top 16 px lower moves the card's top 16 px").toBeCloseTo(16, 0)
+        expect(Math.abs((shifted ?? 0) - (topBefore ?? 0)), "control: the sheet 16 px lower moves the card's top 16 px").toBeCloseTo(16, 0)
       } else {
         await expect.poll(async () => (await read()).events.length, { message: "one event" }).toBe(1)
         const after = await read()

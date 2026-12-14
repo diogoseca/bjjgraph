@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test"
 import { resolve } from "node:path"
-import { journey } from "../dsl"
+import { journey, masterListSeam, foldPractice } from "../dsl"
 
 /** (PUX1, v1.353.0: the page now opens on its first card, and this list is behind ≡ in the navigation: `openMaster` reaches it
  * the way a player does, and a list target pressed while a card is open goes through ≡ first, `press`. The card-first page
@@ -107,19 +107,21 @@ const GONE = "Gone Position|Top"
 async function press(page: Page, selector: string, what: string, touch: boolean, scroll = true) {
   // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
   // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
-  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await press(page, "[data-master-list]", "≡, the list", touch, false)
+  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await masterListSeam(page)
   if (scroll) await page.locator(selector).first().scrollIntoViewIfNeeded()
-  const at = await page.evaluate((sel) => {
-    const el = document.querySelector(sel) as HTMLElement | null
+  // the drawer's ✕ over a practice card is dimmed with the head (v1.400.0, the owner's lab #66: .14) and still its own press
+  const floor = selector === ".ng-explorer-close" && await page.locator(".ng-drill[data-practice-page]").count() > 0 ? 0.1 : 0.5
+  const at = await page.evaluate(([sel, floor]) => {
+    const el = document.querySelector(sel as string) as HTMLElement | null
     if (!el) return { ok: false, why: "no element matches", x: 0, y: 0 }
     const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2
     if (x < 0 || y < 0 || x > innerWidth || y > innerHeight) return { ok: false, why: "off screen", x, y }
     const top = document.elementFromPoint(x, y)
     let alpha = 1
     for (let n: HTMLElement | null = el; n; n = n.parentElement) alpha *= Number(getComputedStyle(n).opacity)
-    if (alpha < 0.5) return { ok: false, why: "effective opacity " + alpha.toFixed(2), x, y }
+    if (alpha < (floor as number)) return { ok: false, why: "effective opacity " + alpha.toFixed(2), x, y }
     return { ok: !!top && (top === el || el.contains(top)), why: top ? "<" + top.tagName.toLowerCase() + " " + (top as HTMLElement).className + ">" : "nothing", x, y }
-  }, selector)
+  }, [selector, floor] as const)
   expect(at.ok, `${what}: the point under the press is the control (${at.why})`).toBe(true)
   if (touch) await page.touchscreen.tap(at.x, at.y)
   else await page.mouse.click(at.x, at.y)
@@ -245,9 +247,11 @@ for (const touch of [true, false]) {
     })
 
     // DRAW2: the planner still loading when Master the game opens (held here, then let in): the list is drawn as it opens
-    // ("Loading your positions…", Belt lessons), and the plan fills it in place: Belt lessons pressed 80 ms after the press
+    // ("Loading your positions…", Belt lessons), and the plan fills it in place. SINCE v1.400.0 (U266 a) the page opens on
+    // the card's empty frame, which waits for its first card 3 s at most (`_unframe`), then gives way to that list: Belt
+    // lessons is pressed as the list shows (until then 80 ms after the press, the list standing at once), and
     // stays the same row and stays unfolded when the plan lands, and the plan's rows then open as pressed
-    test(`Master the game's list is drawn once: the planner still loading, Belt lessons pressed 80 ms after the press stays (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+    test(`Master the game's list is drawn once: the planner still loading, Belt lessons pressed as the list shows stays (${touch ? "touch" : "mouse"})`, async ({ page }) => {
       const PLANNER = "app/gameplan.js"
       const { j } = await setup(page, { moves: true, payloads: { [PLANNER]: { never: true } } })
       expect(await page.evaluate(() => !!(window as W).__neural._gameplanRuntime), "premise: the planner is not in").toBe(false)
@@ -255,7 +259,8 @@ for (const touch of [true, false]) {
       await press(page, ".ng-logo", "open the drawer", touch, false)
       await press(page, '[data-explore-stats] [data-b="due"]', "the Master the game row", touch)
       await page.waitForTimeout(80)
-      await press(page, "[data-master-belts]", "Belt lessons, 80 ms after the press", touch)
+      await expect(page.locator("[data-practice-page] > [aria-busy]"), "the frame lifts at 3 s, the planner still held").toHaveCount(0, { timeout: 6_000 })
+      await press(page, "[data-master-belts]", "Belt lessons, as the list shows", touch)
       await expect(page.locator('[data-master-belts][aria-expanded="true"]'), "Belt lessons unfolds").toHaveCount(1)
       j.releasePayload(PLANNER)
       await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.plan?.order || null), { timeout: 30_000, message: "the worth plan lands" }).toBe("worth")
@@ -316,7 +321,8 @@ for (const touch of [true, false]) {
         return { top: r.top, bottom: r.bottom, h: innerHeight, sizes: [...el.querySelectorAll("button")].map((c) => Math.round(c.getBoundingClientRect().height)) }
       })
       expect(dock.bottom, "inside the screen").toBeLessThanOrEqual(dock.h)
-      expect(dock.top, "at the foot, in thumb reach").toBeGreaterThan(dock.h - 110)
+      // (since v1.400.0 the foot's own row stands under it, the owner's lab #38: the card's bar meets it, in the screen's lower part)
+      expect(dock.top, "at the foot, in thumb reach").toBeGreaterThan(dock.h * 0.6)
       for (const h of dock.sizes) expect(h).toBeGreaterThanOrEqual(44)
       // L1-R0: ONE bar for the open ask, in the foot: ≡, then the card's own ‹ Reveal ›; the card keeps no button row
       const bar = "[data-master-dock] [data-master-bar]"
@@ -343,7 +349,7 @@ for (const touch of [true, false]) {
       await press(page, `${bar} .mp`, "‹ back across", touch, false)
       await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return [a._session.idx, a._focusedMini().at()[0]] }), { message: "‹ crosses back, to the deck's last card" }).toEqual([at0[0], at0[2] - 1])
       // ≡ back to the list, the answer kept
-      await press(page, "[data-master-list]", "back to the list", touch, false)
+      await masterListSeam(page)
       await expect(page.locator("[data-master-dock]")).toBeHidden()
       await expect(page.locator("[data-master-start] b")).toHaveText("Continue today's session")
       await expect(page.locator("[data-master-count]")).toHaveText("1 of 20 today")
@@ -397,7 +403,7 @@ for (const touch of [true, false]) {
       const left = await card()
       expect(left.at, "premise: the deck moved on to its next card").toBeGreaterThan(0)
       await press(page, `${bar} [data-mini-reveal]`, "Reveal the next card, and leave it ungraded", touch, false)
-      await press(page, "[data-master-list]", "back to the list", touch, false)
+      await masterListSeam(page)
       await expect(page.locator("[data-master-start]")).toBeVisible()
       // (i) the list a player comes back to is in the plan's order
       expect(await page.locator('[data-master-row][data-master-group="plan"]').evaluateAll((els) => els.map((e) => e.getAttribute("data-master-row"))),
@@ -409,7 +415,8 @@ for (const touch of [true, false]) {
       await expect(page.locator(`${bar} [data-mini-got]`), "still revealed").toBeVisible()
       await press(page, `${bar} .mp`, "‹ to the answered card", touch, false)
       await press(page, `${bar} [data-mini-reveal]`, "Reveal it", touch, false)
-      await expect(page.locator("[data-mini-graded]:visible"), "the answered card is not asked again: it says it is graded").toHaveCount(1)
+      // (its "Graded — next card →" line is drawn and not shown since v1.400.0, the owner's lab #54 and #59: the bar's › leads)
+      await expect(page.locator("[data-master-ask] [data-mini-graded]"), "the answered card is not asked again: it is marked graded").toHaveCount(1)
       await expect(page.locator(`${bar} [data-mini-got]`), "and offers no grade").toHaveCount(0)
       await clean(page, "≡ and the button")
     })
@@ -471,6 +478,7 @@ for (const touch of [true, false]) {
         const at = await page.evaluate((q) => {
           const el = document.querySelector(q) as HTMLElement | null
           if (!el) return { ok: false, x: 0, y: 0 }
+          el.scrollIntoView({ block: "nearest" })   // (the list in the card is shorter since v1.400.0, the owner's lab #38: at 390×631 a row may sit a scroll away)
           const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, top = document.elementFromPoint(x, y)
           return { ok: !!top && (top === el || el.contains(top)) && x >= 0 && y >= 0 && x <= innerWidth && y <= innerHeight, x, y }
         }, sel)
@@ -495,7 +503,7 @@ for (const touch of [true, false]) {
       await press(page, `${bar} [data-mini-reveal]`, "Reveal", touch, false)
       const got = await point(`${bar} [data-mini-got]`, "Got it")
       await tap(got)
-      await tap(await point("[data-master-list]", "≡, the list"))
+      await masterListSeam(page)   // (no ≡ since v1.400.0, the owner's lab #43: the list through the seam the app's doors use)
       await tap(await point(row, "the place's own row"))
       left--
       expect(left, "premise: the place still owes after the plan's share").toBeGreaterThan(0)
@@ -514,15 +522,15 @@ for (const touch of [true, false]) {
           await press(page, `${bar} [data-mini-got]`, "Got it", touch, false)
           await expect.poll(() => answeredToday(page, card!), { message: "and the answer is that card's" }).toBe(true)
           left--
-          await press(page, "[data-master-list]", "back to the list", touch, false)
+          await masterListSeam(page)
           await expect(sub, "the list: what the place still owes").toHaveText(new RegExp("^" + left + " due"))
           await press(page, row, "the row that says it owes", touch)
           continue
         }
         // THE PLACE'S LAST OWED CARD, AND AT ONCE ≡: the list shows, and nothing opens by itself (the walk to the next
         // unfinished deck was still pending, and a card opened from the list 520 ms later)
-        const last = await point(`${bar} [data-mini-got]`, "Got it"), list = await point("[data-master-list]", "back to the list")
-        await tap(last); await tap(list)
+        const last = await point(`${bar} [data-mini-got]`, "Got it")
+        await tap(last); await masterListSeam(page)   // (no ≡ since v1.400.0, #43: the seam, at once)
         left--
         await page.waitForTimeout(900)
         await expect(page.locator("[data-master-start]"), "≡ right after a deck's last answer: the list stays, nothing opens by itself").toBeVisible()
@@ -555,7 +563,7 @@ for (const touch of [true, false]) {
         // and the next door is still taken, so one run names every door that fails)
         if (!(await openCard(page))!.today) await press(page, `${bar} .mp`, "‹ to the answered card", touch, false)
         expect((await openCard(page))!.today, "premise: the deck is left on a card answered today").toBe(true)
-        await press(page, "[data-master-list]", "back to the list", touch, false)
+        await masterListSeam(page)
       }
       const owed = async (door: string) => {
         await expect(page.locator("[data-mini-q]:visible"), `${door}: a card is open`).toHaveCount(1)
@@ -631,7 +639,7 @@ for (const touch of [true, false]) {
         await press(page, `${bar} [data-mini-got]`, "Got it", touch, false)
         await expect.poll(() => page.evaluate(() => (window as W).__neural.practiceToday().done), { message: `answer ${i + 1} counts` }).toBe(i + 1)
       }
-      await press(page, "[data-master-list]", "back to the list", touch, false)
+      await masterListSeam(page)
       await expect(page.locator(`[data-master-row="${cut!.seat}"] small`), "the place still owes three").toHaveText(/^3 due/)
       await expect(page.locator("[data-master-start] b")).toHaveText("Today's 10 are done")
       await press(page, "[data-master-keep]", "Keep practising", touch)
@@ -698,96 +706,24 @@ for (const touch of [true, false]) {
       await expect.poll(() => page.evaluate(({ key, qh }) => { const a = (window as W).__neural, r = a.srs[key] && a.srs[key][qh]; return !!(r && r[2] === a._epochDay()) }, { key: rig!.key, qh: rig!.qh }), { message: "premise: the card is answered (its own deck's row is today's)" }).toBe(true)
       const after = await rows()
       expect(Number(after.now), `premise: the number moved by a whole point or more (${open.now} → ${after.now})`).toBeLessThan(Number(open.now))
-      // PUX1: the page's own belt line stays on top with a place open (the owner, 1 Dec) and prints the number after the
-      // answer; the drawer's own row stays out of sight
-      expect(after.drawer ? after.drawer.on : false, "(the drawer's own row is not on screen)").toBe(false)
-      await expect.poll(async () => { const r = await rows(); return [r.master!.on, r.master!.n] }, { timeout: 15_000, message: "with a place open the belt line is on screen and prints the number after the answer" }).toEqual([true, after.now])
+      // v1.400.0 (the owner's lab #45, #66, #71; until then PUX1 kept the page's belt line on top of a card, the owner, 1 Dec):
+      // the card shows no belt line, and the drawer's own row is behind it, dimmed with the sidebar it keeps; the line's
+      // number is written all the same
+      expect(await page.evaluate(() => { let a = 1; for (let n = document.querySelector("[data-explore-stats] [data-belt-number]") as HTMLElement | null; n; n = n.parentElement) a *= Number(getComputedStyle(n).opacity); return a }), "(the drawer's own row is dimmed behind the card)").toBeLessThan(0.2)
+      await expect.poll(async () => { const r = await rows(); return [r.master!.on, r.master!.n] }, { timeout: 15_000, message: "with a card open the belt line is not on the card, and its number is the one after the answer" }).toEqual([false, after.now])
       // back to the list: the row on screen reads the number as it is now
-      await press(page, "[data-master-list]", "back to the list", touch, false)
+      await masterListSeam(page)
       await expect.poll(async () => { const r = await rows(); return [r.master!.on, r.master!.n] }, { timeout: 15_000, message: "the list's own row prints the number as it is now, not as it was when the page opened" }).toEqual([true, after.now])
       // and the drawer's own row, when the drawer's list is back
-      await press(page, "[data-drawer-back], .ng-drawer-back, [aria-label=\"Back to the sidebar\"]", "‹ Master the game (Back)", touch, false)
+      await foldPractice(page, touch)   // v1.400.0 (lab #65): the dimmed head folds the card, back where it was opened from
       await expect.poll(async () => { const r = await rows(); return r.drawer ? [r.drawer.on, r.drawer.n] : null }, { timeout: 15_000, message: "the drawer's own row prints it too" }).toEqual([true, after.now])
       await clean(page, "the belt row")
     })
 
-    // L2 item 12 (the fourth read of PR #434, 18 of 18, and the orchestrator's ruling): ↑ ↓ are the keys' form of a tap on a
-    // row, and open a card that is due and not answered while the place they land on owes one. L1 walked what the session
-    // already held: with the plan's one card of a cut place answered, ↑ and ↓ opened that card again beside a row reading
-    // "3 due". The state is the reader's: the plan's share of the place answered, the player on the deck beside it, on the
-    // side the key comes from (after it for ↑: a place outside the plan, opened by its row, takes the session's last row).
-    for (const key of ["ArrowUp", "ArrowDown"] as const) {
-      const name = key === "ArrowUp" ? "↑" : "↓"
-      test(`${name} lands on a card that is still owed, at a place the plan took one card of four from (${touch ? "touch" : "mouse"})`, async ({ page }) => {
-        test.setTimeout(120_000)
-        const { rest } = await setup(page, { settings: { dailyGoal: 10 } })
-        await openMaster(page, touch)
-        const cut = await page.evaluate(() => {
-          const a = (window as W).__neural, s = a._session
-          for (const r of s.view.rows) {
-            const asked = s.plan.due.concat(s.plan.fresh).filter((x: W) => a._masterSeatOf(s, x.key) === r.seat).reduce((n: number, x: W) => n + (x.owed ? x.owed.length : 0), 0)
-            if (r.seat && asked === 1 && r.due > asked) return { seat: r.seat as string, due: r.due as number }
-          }
-          return null
-        })
-        expect(cut, "premise: at a goal of 10 the plan takes one card of a place that owes more").not.toBeNull()
-        const owes = await page.evaluate(async (seat) => {
-          const a = (window as W).__neural, day = a._epochDay()
-          await a.hydrateDeck(seat)
-          for (const c of a._cardsOf(a.flashcards.decks[seat]) || []) {
-            const qh = a.cardKey(c), n = Object.values(a.srs[seat]).filter((r: W) => r[0] <= day && r[2] < day).length
-            if (n >= 4) break
-            if (!a.srs[seat][qh]) a.srs[seat][qh] = [day - 20, 7, day - 27]
-          }
-          a._paintPractice(a._session)
-          return Object.values(a.srs[seat]).filter((r: W) => r[0] <= day && r[2] < day).length
-        }, cut!.seat)
-        expect(owes, "premise: the place owes four").toBe(4)
-        const row = `[data-master-row="${cut!.seat}"]`, bar = "[data-master-dock] [data-master-bar]"
-        // the plan's one card there, by its row and the foot
-        await press(page, row, "the cut place's row", touch)
-        await expect.poll(async () => { const c = await openCard(page); return !!c && !c.today && (await openSeat(page)) === cut!.seat }, { timeout: 15_000, message: "premise: the place's one planned card is open, not yet answered" }).toBe(true)
-        const first = (await openCard(page))!
-        await press(page, `${bar} [data-mini-reveal]`, "Reveal", touch, false)
-        await press(page, `${bar} [data-mini-got]`, "Got it", touch, false)
-        await expect.poll(() => answeredToday(page, first), { message: "premise: that card is answered" }).toBe(true)
-        await page.waitForTimeout(900)   // the walk to the next unfinished deck (520 ms) has come and gone
-        const at = () => page.evaluate((seat) => {
-          const a = (window as W).__neural, s = a._session, i = s.keys.findIndex((k: string) => a._masterSeatOf(s, k) === seat)
-          return { i, n: s.keys.length as number, idx: s.idx as number, done: !!a._sessionRowDone(s, s.keys[i]), cloze: s.czOpen != null }
-        }, cut!.seat)
-        let st = await at()
-        expect([st.done, st.cloze], "premise: every card the session holds at the cut place is answered, and no cloze is open").toEqual([true, false])
-        await expect(page.locator(`${row} small`), "premise: the row says the place still owes three").toHaveText(/^3 due/)
-        // stand beside the cut place's deck, on the side the key comes from
-        const side = key === "ArrowUp" ? 1 : -1
-        if (st.idx !== st.i + side) {
-          const beside = await page.evaluate(({ i }) => { const a = (window as W).__neural, s = a._session; return s.keys[i] == null ? null : (a._masterSeatOf(s, s.keys[i]) as string | null) }, { i: st.i + side })
-          if (beside && beside !== cut!.seat) await press(page, `[data-master-row="${beside}"]`, "the place beside it", touch)
-          else {
-            expect(side, "premise: only after the session's last deck is there nothing to stand on (a place outside the plan gives one)").toBe(1)
-            await press(page, `[data-master-row="${rest[0]}"]`, "a place outside the plan", touch)
-          }
-          await expect.poll(async () => { const s2 = await at(); return !!(await openCard(page)) && (side > 0 ? s2.idx > s2.i : s2.idx < s2.i) }, { timeout: 15_000, message: `premise: a card is open ${side > 0 ? "after" : "before"} the cut place's deck` }).toBe(true)
-        }
-        st = await at()
-        expect(st.done, "premise: the cut place's deck is still all answered (nothing joined it yet)").toBe(true)
-        // THE KEY, until it lands on the cut place: every landing is a card not yet answered
-        for (let n = 0; n < 12 && (await openSeat(page)) !== cut!.seat; n++) {
-          const before = await openCard(page)
-          await page.keyboard.press(key)
-          await expect.poll(async () => { const c = await openCard(page); return !!c && (!before || c.key !== before.key || c.qh !== before.qh) }, { timeout: 15_000, message: `${name} opens another card` }).toBe(true)
-          const c = (await openCard(page))!
-          expect(c.today, `${name} opens a card that is not yet answered`).toBe(false)
-        }
-        expect(await openSeat(page), `premise: ${name} reached the cut place`).toBe(cut!.seat)
-        const landed = (await openCard(page))!
-        expect([landed.key === first.key && landed.qh === first.qh, landed.today], `${name} at the place that says "3 due": a card that is still owed, never the one just answered`).toEqual([false, false])
-        await expect(page.locator(`${row} small`), "the row still says three are due").toHaveText(/^3 due/)
-        await expect(page.locator(`${row} [data-master-prog]`), "and the figure agrees with the count").toHaveText("1/4")
-        await clean(page, `${name} on a cut place`)
-      })
-    }
+    // (RETIRED v1.400.0: L2 item 12's "↑ ↓ land on a card that is still owed, at a place the plan took one card of four from",
+    // both keys. The owner's lab #61, newer than that ruling: only ← → change the card in Master the game, and ↑ ↓ page
+    // nothing there. ‹ › across decks keep the claim that every door into a place opens on a card not yet answered: the
+    // test "every door into a place…" above.)
 
     // L1-R2, the second reader's "unlisted owing place" (2 of 2), ruled: the list's set is today's plan, the record's places and
     // the places that owe a card. A record from before `explored` was stored holds no place at all, and owes cards all the same.
@@ -835,7 +771,7 @@ for (const touch of [true, false]) {
       }
       expect(await page.evaluate(() => (window as W).__neural.practiceToday()), "premise: the plan answered meets the goal").toEqual({ done: 20, goal: 20 })
       await page.evaluate(() => (window as W).__neural.set("dailyGoal", 25))
-      await press(page, "[data-master-list]", "back to the list", touch, false)
+      await masterListSeam(page)
       await expect(page.locator("[data-master-start] b"), "nothing left before the goal: the next round").toHaveText("Keep practising")
       await expect(page.locator("[data-master-start] small")).toHaveText("20 answered \u00b7 the next round, worth most first")
       const before = await page.evaluate(() => (window as W).__neural._session.keys.slice())
@@ -922,7 +858,7 @@ test.describe("1440x900, mouse: the reader's findings 4 to 6 (L1-R1)", () => {
     await press(page, "[data-master-start]", "the button", false)
     await expect(page.locator("[data-practice-mc-opt]:visible"), "premise: a multiple-choice card is open").toHaveCount(3, { timeout: 20_000 })
     const before = await page.evaluate(() => JSON.stringify((window as W).__neural.srs))
-    await press(page, "[data-master-list]", "back to the list", false, false)
+    await masterListSeam(page)
     await expect(page.locator("[data-master-start]")).toBeVisible()
     await page.keyboard.press("a")
     await page.waitForTimeout(800)
@@ -944,16 +880,23 @@ test.describe("1440x900, mouse: the reader's findings 4 to 6 (L1-R1)", () => {
   })
 
   // L1-R1b, the reader's finding 2 (measured 5 of 5): Esc and ✕ shut the drawer and KEPT the session, so openMasterAt returned
-  // with the drawer shut, no card and no beat. L3 calls it from Last rolls. At once, and with the game settled 10 s
+  // with the drawer shut, no card and no beat. L3 calls it from Last rolls. At once, and with the game settled 10 s.
+  // SINCE v1.400.0 (U262 a) the ✕ folds a card that is up, as the dimmed part's press does (the session ends, the drawer
+  // stays open), and only a second ✕ shuts the drawer: no session is kept behind the ✕ any more, and openMasterAt starts one
+  // from the shut drawer. Esc still shuts the drawer and keeps the session (the finding's own path)
   for (const shut of ["Esc", "the drawer's ✕"]) for (const wait of [0, 10_000]) {
     test(`openMasterAt after Master the game was shut by ${shut}, ${wait ? "10 s later" : "at once"}: the place opens, in view`, async ({ page }) => {
       const { j } = await setup(page)
       await openMaster(page, false)
       const seat = (await planSeats(page))[1]
       if (shut === "Esc") await page.keyboard.press("Escape")
-      else await press(page, ".ng-explorer-close", "the drawer's ✕", false)
+      else {
+        await press(page, ".ng-explorer-close", "the drawer's ✕: it folds the card", false)
+        await expect(page.locator("[data-practice-page]"), "premise: the card folded, the drawer open").toHaveCount(0)
+        await press(page, ".ng-explorer-close", "the drawer's ✕ again: it shuts the drawer", false)
+      }
       await expect.poll(() => page.evaluate(() => (window as W).__neural.deckShown), { message: "premise: the drawer is shut" }).toBe(false)
-      expect(await page.evaluate(() => !!(window as W).__neural._session), "premise: the session is kept, as the reader measured").toBe(true)
+      expect(await page.evaluate(() => !!(window as W).__neural._session), shut === "Esc" ? "premise: the session is kept, as the reader measured" : "premise: the ✕'s fold ended it").toBe(shut === "Esc")
       if (wait) await j.advance(wait)
       await page.evaluate((k) => (window as W).__neural.openMasterAt(k), seat)
       await expect.poll(() => page.evaluate(() => (window as W).__neural.deckShown), { timeout: 30_000, message: "the drawer opens" }).toBe(true)

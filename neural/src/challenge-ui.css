@@ -68,46 +68,39 @@
   padding: 4px 24px 16px !important;
 }
 
-/* Practice is a view INSIDE the drawer, at the drawer's width, as Path is (owner U135 a, v1.261.0); from v1.248.0 to
-   v1.260.0 it was a 760px page centred over the map, which hid the map that follows each card (app.src.jsx,
-   `_practiceInDrawer`). All answer content is in one scroller. No pinned account/goal/footer can cover a long
-   question or an enlarged response control.
-   Opaque: the drawer's own 98.4% gradient lets the paused game's bright text show through on a phone (measured in
-   PRACT1; Path shows it too, under its rows), and Practice is a reading surface. */
-.ng-drill[data-practice-page] {
-  background: #111522 !important;
-}
-/* The brand reads "‹ Practice" and is the way back, so the drill head is the belt line alone. */
-.ng-drill[data-practice-page] .ng-pane-drillhead {
-  padding: 0 22px 6px !important;
-}
-[data-practice-page] .ng-pane-drillhead small {
-  display: block;
-  color: #a6b3ca;
-  font-size: 11px;
-}
-[data-practice-page] .ng-pane-drillhead + div {
-  padding: 10px 16px 24px !important;
-  min-height: 0;
-}
-[data-practice-page] .ng-acctwrap {
-  display: none !important;
-}
-.ng-practice-cards {
-  border-left: 3px solid var(--practice-belt, #d8dde8);
-  padding-left: 9px;
-}
+/* PRACTICE IS A CARD OVER THE SIDEBAR (v1.400.0; the owner's lab, patches #38, #71 and #66, newer than U135 a's view of its
+   own, v1.261.0). The drawer is a grid while it practises (`_layoutPane` writes `display:grid`): its head, the search, then
+   the view it had, spanning down to the account's row, left exactly as it was (view, scroll, search) and dimmed; the card
+   (the drill list, then its foot with the bar) lies over that view's lower part, docked on the drawer's bottom block,
+   `.ng-acctwrap`: THE ONE SEAM, where the day's goal slab stands (the belt branch's `[data-goal-slab]` closes the card from
+   below, so the bar gives up its bottom corners). A press on the dimmed part, on that slab or on the ✕ folds the card
+   (`drawerHome`, from the drawer's own click, app.src.jsx; the ✕ is U262 a). The drill head is not shown (#45: no belt
+   block; `_layoutPane`). The card's own look rides the deferred bundle (master-list.src.js).
+   THE CARD HAS ONE SIZE ON A SCREEN (v1.400.0, for U266 a's empty frame, answered 7 Dec 2026: "the first
+   card fills the frame and nothing jumps"): the sheet is 452 px tall, the room a "Guess the moves" card takes at its cap of
+   six moves at 1440x900 in the lab (#38-#82), or the whole room where there is less (a short phone); a longer card scrolls
+   in it, a shorter one leaves the sheet's lower part empty. The bar keeps its 46 px buttons' height when it is empty, 24 px in
+   from the card's sides, 12 over it and 16 under (LAB PARITY: the lab's own foot, 12px 24px 16px; the owner, 10 Dec 2026). While
+   the frame waits (`aria-busy`, app.src.jsx `_paintFrame`) what is drawn under it is hidden and cannot scroll. */
+.ng-drill[data-practice-page] { grid-template: auto auto minmax(0,1fr) auto auto / minmax(0,1fr); }
+.ng-drill[data-practice-page] > * { grid-column: 1 / -1; min-width: 0; }
+.ng-drill[data-practice-page] > .ng-drawer-head { grid-row: 1; }
+.ng-drill[data-practice-page] > .ng-explorer-tools { grid-row: 2; }
+.ng-drill[data-practice-page] > :is(.ng-learning-list, .ng-learning-list + div) { grid-row: 3 / 5; min-height: 0; overflow: hidden !important; }
+.ng-drill[data-practice-page] > :is(.ng-drawer-head, .ng-explorer-tools, .ng-learning-list, .ng-learning-list + div) { opacity: .14; filter: saturate(.3); transition: opacity .2s, filter .2s; }
+.ng-drill[data-practice-page] > :is(.ng-explorer-tools, .ng-learning-list, .ng-learning-list + div) { pointer-events: none; }
+.ng-drill[data-practice-page] > .ng-pane-drillhead + div { grid-row: 3; align-self: end; height: min(100%, 452px); z-index: 2; margin: 8px 12px 0; padding: 12px 16px 14px !important; border: 1px solid rgba(150,170,210,.16); border-bottom: 0; border-radius: 14px 14px 0 0; background: #0b0d18; box-shadow: 0 -14px 30px rgba(0,0,0,.4); min-height: 0; }
+.ng-drill[data-practice-page] > .ng-pane-drillhead + div + div { grid-row: 4; z-index: 2; margin: 0 12px 8px; padding: 12px 24px 16px !important; border: 1px solid rgba(150,170,210,.16); border-top-color: rgba(150,170,210,.1); border-radius: 0 0 14px 14px; background: #0b0d18 !important; }
+.ng-drill[data-practice-page]:has([data-goal-slab]) > .ng-pane-drillhead + div + div { margin-bottom: 0; border-bottom: 0; border-radius: 0; }
+.ng-drill[data-practice-page] > .ng-acctwrap { grid-row: 5; z-index: 2; }
+.ng-drill[data-practice-page] .ng-mdock { min-height: 46px; }
+.ng-drill[data-practice-page] > [aria-busy] { overflow: hidden !important; }
+.ng-drill[data-practice-page] > [aria-busy] > * { visibility: hidden; }
 [data-practice-section] {
   color: #c4cfe2;
   font-size: 12px;
   font-weight: 700;
   margin-bottom: 8px;
-}
-[data-practice-page] [data-mini-deck] {
-  padding: 0 8px 8px !important;
-}
-[data-practice-page] [data-mini-q] {
-  font-size: 15px !important;
 }
 [data-practice-page] button,
 [data-practice-page] summary {
@@ -147,16 +140,12 @@
 .ng-mtrophy { flex: none; display: flex; color: #9aa6bd; }
 [data-master-belts] { margin-top: 12px; }
 .ng-mdock { display: flex; align-items: center; gap: 8px; width: 100%; }
-.ng-mdock > button { flex: none; width: 44px; height: 44px; border-radius: 11px; border: 1px solid rgba(150,170,210,.22); background: rgba(255,255,255,.035); color: #aab4c8; font: inherit; font-size: 15px; font-weight: 700; display: flex; align-items: center; justify-content: center; cursor: pointer; }
 /* the open card's own buttons, moved into the foot (L1-R0, `_masterDock`): they keep their card styles, sized for the thumb here */
 .ng-mbar { flex: 1; min-width: 0; display: flex; align-items: center; gap: 8px; }
 .ng-mbar > button { height: 44px !important; margin: 0 !important; min-width: 0; }
 .ng-mbar > .mp, .ng-mbar > .mn { flex: none !important; width: 44px !important; }
 .ng-mbar > button:not(.mp):not(.mn) { flex: 1 !important; }
 .ng-mdock button:disabled { opacity: .38; cursor: default; }
-[data-practice-keys] {
-  margin: 8px 0;
-}
 [data-practice-details] {
   color: #a9b6cf;
   font-size: 12px;

@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 import { resolve } from "node:path";
-import { journey } from "../dsl";
+import { journey, masterListSeam } from "../dsl";
 
 /**
  * EVERY PICK OF YOUR NEXT NEW TECHNIQUE PREPARES FOR A ROLL THAT STARTS STANDING (PLAN2, v1.398.0; the owner's U270 a, 9 Dec 2026:
@@ -17,6 +17,10 @@ import { journey } from "../dsl";
  *     order, said ("by how often they come up in your rolls"); when the value lands, the untouched session takes the priced
  *     plan, and its first place is standing. A session with one answer (its first place's moves confirmed; the CPU slowed 20x
  *     through CDP so the price is still out when the answer lands) keeps its rows and the plan it opened with.
+ *     A DAY THAT OPENS ON MOVES (v1.400.0; CI run 49243864412 met the two sides of the price's race disagreeing): the landing
+ *     opens the priced plan's first place, as the button does and as a session priced before the press opens. Moves due at the
+ *     first place (no card there) stay open, where the landing opened the place of the plan's first deck of cards; and a day of
+ *     moves alone (no deck of cards at all) takes the priced plan, where it kept the traffic order and its value pending.
  *  2. "MORE NEW CARDS" says it prepares for the same roll: "More new cards · for rolls that start standing". On a DAY OF REVIEWS
  *     (a player owing more than the goal) the open still prices nothing (v1.340.0's rule, practice-order.spec.ts) and the button
  *     says the same words. Its decks are priced after the frame, in slices, once the button is first in view, NEVER INSIDE A
@@ -49,6 +53,14 @@ import { journey } from "../dsl";
  *  M3R More's rows keep the weak spots' reasons (gameplan.src.js)                          → claim 2 red at "the deck it opened says why…"
  *  L7R the second press writes the same line                                               → claim 3 red at "a second press says it again"
  *  L9R no stop words (the button greys without one)                                        → claim 2 red at "it says why it stops" (mouse size)
+ * MUTANTS, v1.400.0 (the late landing on a day that opens on moves; built, the served neural.js by sha256, the source restored after):
+ *  KA  `ready` takes the "still empty" branch first again → "a day of moves alone" red at "the priced plan is the session's", both sizes
+ *  KC  no opening as the button after the landing        → "a day of moves alone" red at "it opens on the priced plan's first place"
+ *      (nothing open) and "moves due at the first place" red at "the landing opens…" (Closed Guard, bottom), both sizes
+ *  KK  that opening only for a day of no deck of cards   → practice-list-route.spec.ts's G8, the price forced late, red 3 of 3 (Closed
+ *      Guard, bottom); not run against this journey
+ *  KM  `_masterStep` not marking a step from cloze to cloze as the player's move (the landing fix alone) → "a step to the next
+ *      place's moves" red at "the place the player stepped to is still the one open" (Mount, bottom), both sizes
  * NOT covered here: which places come after the first visit (tests/plan_blend.test.mjs freezes the first 20 for every sample
  * player, and checks More new cards' order against FLOW's own pricer).
  */
@@ -124,10 +136,18 @@ const watchMore = (page: Page) => page.evaluate(() => {
 });
 
 /** Press at the control's measured centre, which must be its own (a real mouse, or a touch tap). With a card up in Master the
- *  game (PUX1), "More new cards" is on the list behind ≡, so the player presses ≡ first (practice-order.spec.ts does the same). */
+ *  game (PUX1), "More new cards" is on the list behind the card, so the journey opens the list first. SINCE U280 d (the owner,
+ *  10 Dec 2026: "There is no way to the list or to Compare practice choices until the daily goal is met - there shouldnt ever
+ *  be") the card has no press to its list: route 4's title (the open place's row, a "Guess the moves" card's ⌄, the open deck's
+ *  own row), which stood here, is gone, so the journey takes the app's one seam to the list (`masterListSeam`, what the app's
+ *  own doors call), as the other journeys do. Run first on the build without route 4: red at the title's press (no ⌄, and the
+ *  header took no press). */
+async function unfold(page: Page) {
+  await masterListSeam(page);
+}
 async function press(page: Page, j: ReturnType<typeof journey>, sel: string, what: string, touch: boolean) {
-  if (sel !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(sel).first().isVisible()))
-    await press(page, j, "[data-master-list]", "≡: Master the game's list", touch);
+  if (await page.locator("[data-master-dock]").isVisible() && !(await page.locator(sel).first().isVisible()))
+    await unfold(page);
   await page.locator(sel).first().scrollIntoViewIfNeeded();
   const at = await page.evaluate((s) => {
     const el = document.querySelector(s) as HTMLElement | null;
@@ -141,18 +161,19 @@ async function press(page: Page, j: ReturnType<typeof journey>, sel: string, wha
 }
 
 /** Two presses back to back on one control (a double press), after the same hit check `press` makes. */
-/** Two presses back to back, as a player's double press is: measured at the control's centre (≡ first when it is behind it),
+/** Two presses back to back, as a player's double press is: measured at the control's centre (the list first when it is behind the card),
  *  then sent as ONE batch of input events (mouse: a move, down, up, down, up; touch: start, end, start, end), so no round trip of
  *  the test runs between the presses. ONE BATCH, NOT TWO PRESSES (PLAN4, 14 Dec 2026): as two awaited presses, a round trip of
- *  the test ran between them, and More's price (it starts when ≡ shows the button) lands at 20x CPU 78 to 114 ms after the second
- *  press here; on dev 2018450c0's e2e-full (shard 3, 10 Dec) it landed between them: the first press was answered (ten decks,
+ *  the test ran between them, and More's price (it starts when the button is first in view, `moreSeen`: on this card, when the
+ *  list is shown through the app's seam, `unfold` / `masterListSeam`; the card has no ≡) lands at 20x CPU 78 to 114 ms after the
+ *  second press here; on dev 2018450c0's e2e-full (shard 3, 10 Dec) it landed between them: the first press was answered (ten decks,
  *  the first open) and the second fell on the card ("both presses landed": 1). With 200 ms between the two presses that red
  *  comes 2 runs of 3 by mouse; batched, 0 of 6 at both sizes, the two presses 30 to 40 ms apart. What is left is the FIRST
  *  press's own margin (the price must still be out when the batch lands): the scroll and the measure are one evaluate for that,
  *  and a 300 ms wait before the batch loses it by mouse (3 of 3), named at "premise: the press landed before the price". */
 async function doublePress(page: Page, j: ReturnType<typeof journey>, sel: string, what: string, touch: boolean) {
   if (await page.locator("[data-master-dock]").isVisible() && !(await page.locator(sel).first().isVisible()))
-    await press(page, j, "[data-master-list]", "≡: Master the game's list", touch);
+    await unfold(page);
   const at = await page.evaluate((s) => {
     const el = document.querySelector(s) as HTMLElement | null;
     if (!el) return { ok: false, why: "no element matches", x: 0, y: 0 };
@@ -218,6 +239,52 @@ async function bootFresh(page: Page) {
   }), { timeout: 60_000, message: "graph, deck manifest and curriculum in" }).toBe(true);
   return j;
 }
+
+/** A player who knows moves and has answered no card: six moves due at each of `PLACES`. The default is practice-card-over.spec.ts's
+ *  player (practice-list-route.spec.ts's "Guess the moves" one too), six due at each of three places: A DAY OF MOVES ALONE, its
+ *  session holds no deck of cards (`keys` empty) */
+async function bootMoves(page: Page, PLACES = ["Side Control|Bottom", "Mount|Bottom", "Closed Guard|Bottom"]) {
+  await page.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d; }, 20774);
+  const j = journey(page, { answerMode: "classic" });
+  await j.boot("/", { initialState: { v: 2, explored: PLACES } });
+  await expect.poll(() => page.evaluate(() => {
+    const a = (window as W).__neural;
+    return !!(a && a.nodes && a.nodes.length && a.flashcards && a.flashcards.decks && Object.keys(a.flashcards.decks).length && a.curriculum);
+  }), { timeout: 60_000, message: "graph, deck manifest and curriculum in" }).toBe(true);
+  await page.evaluate((places: string[]) => {
+    const a = (window as W).__neural, d = a._epochDay();
+    a.moves = a.moves || {};
+    for (const k of places) {
+      const i = a.nodeForKey(k), role = k.endsWith("|Bottom") ? "bottom" : "top", o = a._ordById.get(a.siteIdOf(a.nodes[i].id)), dl = a._dealtOrds(i, role) || [];
+      const r = (a.moves[o + "/" + role] = a.moves[o + "/" + role] || {});
+      dl.slice(0, 6).forEach((m: string, n: number) => { r[m] = [d - 1 - n, 7, d - 8 - n, 1, 7, 7]; });
+    }
+    a._movesRev = (a._movesRev || 0) + 1;
+    a._saveProgress(); a._flushSave();
+    a.setPaused(true);
+  }, PLACES);
+  return j;
+}
+/** The fast tapper's press (claim 1): the planner held, the drawer opened, Master the game pressed, then the planner let through;
+ *  every plan the session mounts is logged as it is mounted (`__mounts`: its value, and how many decks of cards it holds) */
+async function pressedBeforeThePrice(page: Page, j: ReturnType<typeof journey>, touch: boolean) {
+  const held = await holdPlanner(page);
+  await press(page, j, ".ng-logo", "open the drawer", touch);
+  await expect.poll(held.asked, { message: "premise: the drawer asked for the planner, and it is held" }).toBeGreaterThan(0);
+  await press(page, j, '[data-explore-stats] [data-b="due"]', "the Practice row", touch);
+  await expect(page.locator("[data-practice-page]")).toHaveCount(1);
+  expect(await page.evaluate(() => !!(window as W).__neural._gameplanRuntime), "premise: the press landed before the planner, so before any price").toBe(false);
+  await page.evaluate(() => {
+    const a = (window as W).__neural, o = a._practiceAppend, log: W[] = (a.__mounts = []);
+    a._practiceAppend = function (this: W, s: W, ...x: W[]) { const r = o.call(this, s, ...x); if (s.plan) log.push([s.plan.value && s.plan.value.status, s.keys.length]); return r; };
+  });
+  held.release();
+}
+/** What the page has open against the priced plan's first place (its first visit), and the place its button would open */
+const openAt = (page: Page) => page.evaluate(() => {
+  const s = (window as W).__neural._session, v0 = s.plan.visits[0] && s.plan.visits[0].seat;
+  return { open: s.czOpen === v0 ? "the first place" : s.czOpen ?? "nothing", button: s.first && s.first.seat === v0 ? "the first place" : s.first ? s.first.seat : null, keys: s.keys.length, moved: !!s.moved, list: !!s.list };
+});
 
 for (const [w, h, touch] of [
   [1074, 796, false],
@@ -294,13 +361,14 @@ for (const [w, h, touch] of [
           { timeout: 90_000, message: "the traffic plan is mounted, its value pending" }).toEqual(["worth", "pending"]);
         const before = await page.evaluate(() => (window as W).__neural._session.keys.slice());
         // one answer: the page opens its first place on its moves by itself (card first, PUX1), else its button does (`startMaster`
-        // waits for the plan to settle, so it is not used here: this answer must land BEFORE the price); Show, then Done (nothing
-        // tapped is "not yet": an answer)
+        // waits for the plan to settle, so it is not used here: this answer must land BEFORE the price); Show, then › (v1.400.0's
+        // card grades the moves with › after Show: the cloze's Done left with the owner's lab #50 and #52. Restated on the practice
+        // branch's merge of PLAN2: the old press of `[data-cz-done]`, run first on the merged build, found no Done and timed out)
         await page.locator("[data-master-dock]").waitFor({ state: "visible", timeout: 20_000 }).catch(() => {});
         if (!(await page.locator("[data-master-dock]").isVisible())) await press(page, j, "[data-master-start]", "Start today's session", touch);
         await expect(page.locator("[data-master-bar] [data-cz-show]"), "premise: the first place asks its moves").toBeVisible({ timeout: 30_000 });
         await press(page, j, "[data-master-bar] [data-cz-show]", "Show", touch);
-        await press(page, j, "[data-master-bar] [data-cz-done]", "Done", touch);
+        await press(page, j, "[data-master-bar] [data-cz-step]", "›: the moves graded", touch);
         await expect.poll(() => page.evaluate(() => (window as W).__neural.practiceToday().done), { timeout: 30_000, message: "an answer counted" }).toBeGreaterThan(0);
         expect(await page.evaluate(() => (window as W).__neural._session.plan.value.status), "premise: the answer landed while the price was out").toBe("pending");
         await cdp.send("Emulation.setCPUThrottlingRate", { rate: 1 });
@@ -309,6 +377,124 @@ for (const [w, h, touch] of [
         await page.waitForTimeout(500);   // `ready` acts after any press in flight (`_afterPress`): give it the time it would take
         const after = await page.evaluate(() => { const s = (window as W).__neural._session; return { keys: s.keys.slice(), value: s.plan && s.plan.value && s.plan.value.status }; });
         expect(after.keys, "a touched session keeps its rows").toEqual(before);
+        expect(after.value, "and the plan it opened with").toBe("pending");
+      } finally {
+        await cdp.send("Emulation.setCPUThrottlingRate", { rate: 1 });
+      }
+    });
+
+    // M3 (the reader of PR #526; Cobbler's ruling, 10 Dec 2026): A CLOZE SHOWN ONCE IS TOUCHED, whatever "Try again" did after
+    // (`_practiceTouched` reads `showN`). Try again set `shown` false, so the late swap found the session untouched and replaced
+    // the card the player was working on with the priced plan's first place. RED BEFORE on b49e0d25e's build: "the cloze the
+    // player shown is still the one open"
+    test(`a cloze shown, then Try again, before the price: the session is touched and keeps its card when the value lands (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+      const j = await bootFresh(page);
+      const held = await holdPlanner(page);
+      await press(page, j, ".ng-logo", "open the drawer", touch);
+      await expect.poll(held.asked, { message: "premise: the drawer asked for the planner, and it is held" }).toBeGreaterThan(0);
+      await press(page, j, '[data-explore-stats] [data-b="due"]', "the Practice row", touch);
+      await expect(page.locator("[data-practice-page]")).toHaveCount(1);
+      const cdp = await page.context().newCDPSession(page);
+      try {
+        await cdp.send("Emulation.setCPUThrottlingRate", { rate: 20 });
+        held.release();
+        await expect.poll(() => page.evaluate(() => { const p = (window as W).__neural._session?.plan; return p ? [p.order, p.value && p.value.status] : null; }),
+          { timeout: 90_000, message: "the traffic plan is mounted, its value pending" }).toEqual(["worth", "pending"]);
+        await page.locator("[data-master-dock]").waitFor({ state: "visible", timeout: 20_000 }).catch(() => {});
+        if (!(await page.locator("[data-master-dock]").isVisible())) await press(page, j, "[data-master-start]", "Start today's session", touch);
+        await expect(page.locator("[data-master-bar] [data-cz-show]"), "premise: the first place asks its moves").toBeVisible({ timeout: 30_000 });
+        await press(page, j, "[data-master-bar] [data-cz-show]", "Show", touch);
+        await page.waitForTimeout(450);   // (H1: a flip within 400 ms of the last is none)
+        await press(page, j, "[data-master-bar] [data-cz-hide]", "Try again", touch);
+        const before = await page.evaluate(() => { const s = (window as W).__neural._session; return { seat: s.czOpen, keys: s.keys.slice(), shown: s.cz.get(s.czOpen).shown, showN: s.cz.get(s.czOpen).showN }; });
+        expect([before.shown, before.showN], "premise: shown once, then hidden again by Try again").toEqual([false, 1]);
+        expect(await page.evaluate(() => (window as W).__neural.practiceToday().done), "premise: nothing graded").toBe(0);
+        expect(await page.evaluate(() => (window as W).__neural._session.plan.value.status), "premise: the price is still out").toBe("pending");
+        await cdp.send("Emulation.setCPUThrottlingRate", { rate: 1 });
+        await expect.poll(() => page.evaluate(() => { const rt = (window as W).__neural._gameplanRuntime; return rt.ngPracticeCounts().warmed > 0 && !rt.ngPracticeCounts().pending; }),
+          { timeout: 90_000, message: "the value lands" }).toBe(true);
+        await page.waitForTimeout(500);   // `ready` acts after any press in flight (`_afterPress`): give it the time it would take
+        const after = await page.evaluate(() => { const s = (window as W).__neural._session; return { seat: s.czOpen, keys: s.keys.slice(), value: s.plan && s.plan.value && s.plan.value.status }; });
+        expect(after.seat, "M3: the cloze the player showed is still the one open").toBe(before.seat);
+        expect(after.keys, "M3: a touched session keeps its rows").toEqual(before.keys);
+        expect(after.value, "and the plan it opened with").toBe("pending");
+      } finally {
+        await cdp.send("Emulation.setCPUThrottlingRate", { rate: 1 });
+      }
+    });
+
+    // claim 1, A DAY OF MOVES ALONE (v1.400.0, the other side of CI run 49243864412's race): the fast tapper above, for a player whose
+    // day asks only moves, so the session holds no deck of cards. The value landed on `ready`'s "session still empty" branch, and the
+    // plan that branch takes keeps a worth plan's rows (`_practiceAppend`, a session in progress): the untouched session kept the
+    // traffic order and its value "pending" for good (practice-list-route.spec.ts's "Guess the moves" card then waited out
+    // planSettled's 90 s, 1 run in 10 there, every run with the planner held). It now takes the priced plan as a session of cards
+    // does, and opens on the priced plan's first place, as the button would (`_masterStart`): it has no card to open again
+    test(`a day of moves alone, pressed before the price: the untouched session takes the priced plan, its first place open (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+      const j = await bootMoves(page);
+      await pressedBeforeThePrice(page, j, touch);
+      await expect.poll(() => page.evaluate(() => (window as W).__neural.__mounts[0] || null), { timeout: 30_000, message: "premise: the session opened on the traffic order, no deck of cards in it" }).toEqual(["pending", 0]);
+      await expect.poll(() => page.evaluate(() => { const p = (window as W).__neural._session?.plan; return p && p.value ? p.value.status : null; }),
+        { timeout: 60_000, message: "the priced plan is the session's" }).toBe("ok");
+      await expect.poll(() => openAt(page), { timeout: 30_000, message: "it opens on the priced plan's first place, as the button would, and is still untouched" })
+        .toEqual({ open: "the first place", button: "the first place", keys: 0, moved: false, list: false });
+      await expect(page.locator("[data-master-ask] [data-cloze]"), "its moves asked, as a cloze").toBeVisible();
+    });
+
+    // claim 1, MOVES DUE AT THE FIRST PLACE (v1.400.0; CI run 49243864412's red, its two sides): six moves due at Standing Position,
+    // bottom, and no card there, so the priced plan's first place asks only moves and its first deck of cards is at another place.
+    // Pressed before the price, the session opens on those moves (the traffic order's first place too); when the value landed, the
+    // redraw opened the place of the first deck of cards (Closed Guard, bottom), the due moves closed under the player. A value
+    // priced before the press opened Standing Position. It now opens the priced plan's first place, as the button does, either way
+    test(`moves due at the first place, pressed before the price: the landing keeps that place open, as the button would (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+      const j = await bootMoves(page, ["Standing Position|Bottom"]);
+      await pressedBeforeThePrice(page, j, touch);
+      await expect.poll(() => page.evaluate(() => (window as W).__neural.__mounts[0]?.[0] || null), { timeout: 30_000, message: "premise: the session opened on the traffic order" }).toBe("pending");
+      await expect.poll(() => page.evaluate(() => { const p = (window as W).__neural._session?.plan; return p && p.value ? p.value.status : null; }),
+        { timeout: 60_000, message: "the priced plan is the session's" }).toBe("ok");
+      const plan = await page.evaluate(() => { const a = (window as W).__neural, s = a._session, v0 = s.plan.visits[0].seat;
+        return { first: v0, cards: s.keys.filter((k: string) => a._masterSeatOf(s, k) === v0).length, keys: s.keys.length }; });
+      expect(plan.first, "premise: the priced plan's first place is the one the moves are due at").toBe("Standing Position|Bottom");
+      expect([plan.cards, plan.keys > 0], "premise: it asks only moves there, and the plan's decks of cards are at other places").toEqual([0, true]);
+      await expect.poll(() => openAt(page), { timeout: 30_000, message: "the landing opens the priced plan's first place, as the button would, and the session is still untouched" })
+        .toEqual({ open: "the first place", button: "the first place", keys: plan.keys, moved: false, list: false });
+      await expect(page.locator("[data-master-ask] [data-cloze] .mx-where"), "its moves asked, as a cloze").toHaveText("from Standing Position Bottom?");
+    });
+
+    // claim 1, A STEP TO THE NEXT PLACE BEFORE THE PRICE (v1.400.0): › from one place's moves to the next place's is the player
+    // opening another place, so the session is touched and keeps that place when the value lands. A step from cloze to cloze set
+    // nothing `_practiceTouched` reads (a step onto cards sets `moved`), so once a day of moves alone could take the priced plan
+    // (the fix above) the landing took the place back under the player. RED on that fix alone (its build, 14 Dec): "the place the
+    // player stepped to" received Mount, bottom, the first place, at both sizes; green on HEAD 86ab982d9's build, whose landing never
+    // took such a day's plan. practice-card-over.spec.ts's "→ moves on" went red once on that build (1 run of 1, 0 of 4 after): the
+    // same step, the clock deciding; this test forces it
+    test(`a step to the next place's moves before the price: the session is touched and keeps that place when the value lands (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+      const j = await bootMoves(page);
+      const held = await holdPlanner(page);
+      await press(page, j, ".ng-logo", "open the drawer", touch);
+      await expect.poll(held.asked, { message: "premise: the drawer asked for the planner, and it is held" }).toBeGreaterThan(0);
+      await press(page, j, '[data-explore-stats] [data-b="due"]', "the Practice row", touch);
+      await expect(page.locator("[data-practice-page]")).toHaveCount(1);
+      const cdp = await page.context().newCDPSession(page);
+      const seat = () => page.evaluate(() => (window as W).__neural._session.czOpen as string | null);
+      try {
+        await cdp.send("Emulation.setCPUThrottlingRate", { rate: 20 });   // before the planner is let through: its warm-up is slowed too
+        held.release();
+        await expect.poll(() => page.evaluate(() => { const p = (window as W).__neural._session?.plan; return p ? [p.order, p.value && p.value.status] : null; }),
+          { timeout: 90_000, message: "the traffic plan is mounted, its value pending" }).toEqual(["worth", "pending"]);
+        await expect(page.locator("[data-master-ask] [data-cloze]"), "premise: the first place asks its moves").toBeVisible({ timeout: 30_000 });
+        const first = await seat();
+        await press(page, j, "[data-master-bar] [data-cz-step]", "›", touch);
+        await expect.poll(seat, { timeout: 30_000, message: "premise: › opened the next place's moves" }).not.toBe(first);
+        const next = await seat();
+        expect(next, "premise: a place's moves").not.toBeNull();
+        expect(await page.evaluate(() => (window as W).__neural.practiceToday().done), "premise: nothing graded (› on moves never shown writes nothing)").toBe(0);
+        expect(await page.evaluate(() => (window as W).__neural._session.plan.value.status), "premise: the price is still out").toBe("pending");
+        await cdp.send("Emulation.setCPUThrottlingRate", { rate: 1 });
+        await expect.poll(() => page.evaluate(() => { const rt = (window as W).__neural._gameplanRuntime; return rt.ngPracticeCounts().warmed > 0 && !rt.ngPracticeCounts().pending; }),
+          { timeout: 90_000, message: "the value lands" }).toBe(true);
+        await page.waitForTimeout(500);   // `ready` acts after any press in flight (`_afterPress`): give it the time it would take
+        const after = await page.evaluate(() => { const s = (window as W).__neural._session; return { seat: s.czOpen, value: s.plan && s.plan.value && s.plan.value.status }; });
+        expect(after.seat, "the place the player stepped to is still the one open").toBe(next);
         expect(after.value, "and the plan it opened with").toBe("pending");
       } finally {
         await cdp.send("Emulation.setCPUThrottlingRate", { rate: 1 });
