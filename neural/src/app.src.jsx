@@ -16616,6 +16616,27 @@ class Component extends DCLogic {
     if (!deck) {
       const ph = document.createElement("div");
       ph.style.cssText = "margin-top:auto;background:rgba(30,34,54,.5);border:1px dashed rgba(150,170,210,.22);border-radius:12px;padding:18px 16px;";
+      // NO CARDS IN HAND IS THREE TRUTHS, NOT ONE (GALLERY2, v1.401.1; the gallery's row study-deck-placeholder). Every
+      // opener (`openStudy`, `studyFromSession`) asks for the deck before this paints and repaints through `_restudy` when
+      // it lands or fails, so with no cards here the deck is on its way, or it did not arrive, or it really has no cards.
+      // This branch said "being authored" for all three: a full study deck opened on a cold deck told the player its
+      // cards were not written yet, while they were downloading. `_miniDeckEmpty` has told them apart since long before;
+      // this is its rule, and "being authored" is left for a deck the manifest gives no cards ("empty") or does not list.
+      const st = this.deckStatus(info.key);
+      ph.setAttribute("data-drill-deck-state", st);
+      if (st === "pending" || st === "loading" || st === "failed") {
+        const n = this._deckCardCount(((this.flashcards && this.flashcards.decks) || {})[info.key]), failed = st === "failed";
+        ph.innerHTML =
+          '<div style="margin-bottom:12px;">' + chipLabel + '</div>' +
+          '<div style="font-size:13.5px;font-weight:600;color:#cdd5e6;line-height:1.45;margin-bottom:8px;">' +
+            (failed ? "Couldn’t load these cards" : "Loading " + n + (n === 1 ? " card" : " cards") + "…") + '</div>' +
+          '<div style="font-size:11.5px;color:#8b97b0;line-height:1.5;">' +
+            (failed
+              ? "Your connection dropped mid-download. Nothing is lost — close and reopen this deck to try again."
+              : "This deck is on its way. Your progress on it is already counted.") + '</div>';
+        list.appendChild(ph);
+        return;
+      }
       ph.innerHTML =
         '<div style="margin-bottom:12px;">' + chipLabel + '</div>' +
         '<div style="font-size:13.5px;font-weight:600;color:#cdd5e6;line-height:1.45;margin-bottom:8px;">Flashcards for this ' + info.cat.toLowerCase() + ' are being authored.</div>' +

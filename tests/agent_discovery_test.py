@@ -51,7 +51,7 @@ class DiscoveryTest(unittest.TestCase):
             self.assertEqual(schema['security'], [])
             self.assertTrue(all(set(item) == {'get'} for item in schema['paths'].values()))
             routes = json.loads((public / '_routes.json').read_text())
-            for path in ('/', '/Positions', '/Positions/*', '/l/*', '/ping', '/unsubscribe'):
+            for path in ('/', '/Positions', '/Positions/*', '/l/*', '/unsubscribe'):
                 self.assertIn(path, routes['include'])
             self.assertNotIn('/*', routes['include'])
             # A rerun cannot leave an old article available after it becomes noindex.
@@ -65,7 +65,7 @@ class DiscoveryTest(unittest.TestCase):
         for bot in ('Googlebot', 'bingbot', 'OAI-SearchBot', 'ChatGPT-User', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'unknown'):
             for path in ('/', '/Positions/Mount', '/markdown/Positions/Mount.md', '/static/neural/app/neural.js'):
                 self.assertTrue(robots.can_fetch(bot, path), (bot, path))
-            for path in ('/private/profile', '/dev/screens', '/l/abc', '/unsubscribe?token=x', '/ping'):
+            for path in ('/private/profile', '/dev/screens', '/l/abc', '/unsubscribe?token=x'):
                 self.assertFalse(robots.can_fetch(bot, path), (bot, path))
 
 

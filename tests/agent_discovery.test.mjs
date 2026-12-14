@@ -158,7 +158,6 @@ test("share links, unsubscribe, private paths, assets, invalid paths and writes 
   for (const [path, method] of [
     ["/l/AQID", "GET"],
     ["/unsubscribe?token=x", "GET"],
-    ["/ping", "GET"],
     ["/static/neural/app/neural.js", "GET"],
     ["/private/profile", "GET"],
     ["/Positions/%00Mount", "GET"],

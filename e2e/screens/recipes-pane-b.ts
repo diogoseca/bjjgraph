@@ -371,12 +371,13 @@ export const recipes: Record<string, Recipe> = {
     await c.j.decksSettled()
     await expect(c.page.locator(".ng-drill [data-reveal]")).toBeVisible({ timeout: 20_000 })
   } },
-  // the deck's cards asked for and never answered: the placeholder `renderDrill` draws while a deck has no cards in hand
-  "study-deck-placeholder": { via: "fault", expectText: "are being authored", run: async (c) => {
+  // the deck's cards asked for and never answered: `renderDrill`'s no-cards state while the deck downloads (GALLERY2: it said
+  // "being authored" here until v1.401.1)
+  "study-deck-placeholder": { via: "fault", expectText: "Loading", run: async (c) => {
     await studyDeck(c, { cold: true })
     await c.page.route(/\/flashcards\/(?!_index)[^/?]+\.json(\?.*)?$/, () => { /* held: never answered */ })
     await tap(c, MASTERED_ROW, "a Mastered row")
-    await expect(c.page.locator(".ng-drill")).toContainText("are being authored", { timeout: 15_000 })
+    await expect(c.page.locator('.ng-drill [data-drill-deck-state="loading"]')).toContainText("Loading", { timeout: 15_000 })
   } },
   "study-deck-done": { via: "presses", expectText: "cards reviewed", run: async (c) => {
     await studyDeck(c, { short: true })
