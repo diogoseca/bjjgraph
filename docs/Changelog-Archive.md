@@ -26783,3 +26783,28 @@ had not touched them).
   5430fbc89's build. Runs on the merged build: gameplan-learning-loop, practice-list-route and plan-start-standing 46 passed (1
   skipped by design). Units 2,242 of 2,242. validate:dev-hub OK once build:forward had rebuilt the built hub's two pages, which
   lacked dev's noindex because they predated the merge. Figures unchanged: eager gzip 394,455 B, deferred raw 585,923 B.
+
+## v1.401.2 — A study earns no coin from the built-in sequences: Tap and Carry On waits for the next real roll (OFF6; 14 Dec 2026)
+
+**The fault** (found by OFF5, the opponent-Off tests, PR #531). A study (Settings' Opponent at Off, `_studyRoll`) keeps the
+roll's beats from the challenge engine (NG_STUDY_UNCOUNTED, OFF1), but `roll_staged` counts in a study (the Roam challenge is a
+staged roll anywhere). The coin Tap and Carry On is a sequence in the engine (`ngRewardChanges`): a lost `roll_end` arms
+`afterLoss`, and the next `roll_staged` pays it. So a Normal roll lost in a defender's seat, then Opponent set to Off and a roll
+staged from the map, paid the coin during the study (measured 14 Dec: `_studyRoll` true, then roll_staged, then coin_earned
+tap-and-carry-on, stored in `coins`). In Off alone, a lost belt test (a belt test always plays the opponent) armed it the same way.
+
+**The fix.** `fx` puts `study: true` on every beat a study sends the engine (the logged beat keeps its own props), and the engine
+pays Tap and Carry On only on a `roll_staged` without it, leaving `afterLoss` as it was. A study never clears `afterLoss` either
+(its `roll_end` never reaches the engine), so the coin waits for the next roll staged with the opponent on, a belt test included.
+Research Position, the other sequence (three videos, then a move), needs a `commit`, which a study never sends, and a roll's
+landing resets its count. No stored key changes: `afterLoss` lives in `_challengeRuntime`, which is not stored; `coins` keeps its
+shape.
+
+**Pinned.** tests/study_uncounted.test.mjs test 5 (the app's own `fx` with the engine and the catalogue loaded) and
+e2e/journeys/off-no-coins.spec.ts (the lost roll in a defender's seat, a study staged from the map, then Normal; its own file, so
+PR #531's helpers in opponent-off.spec.ts are not declared twice when both land). Mutants, each alone, the bundle rebuilt for the
+journey, against a green run: the engine paying a study's `roll_staged` -> both red at "no coin"; `fx` not marking a study's
+beats -> both red at "no coin"; a study's `roll_staged` clearing `afterLoss` -> the unit at "the armed coin waits", the journey
+at "the next real roll"; "commit" dropped from NG_STUDY_UNCOUNTED -> the unit at "a study: no coin"; dev's code -> both red.
+Run on the change: the unit suite (2,243, 0 failed); 29 spec files that read coins, sequences or `roll_staged` (13 generated, 16
+core with opponent-off: 294 passed, 4 skipped by design: mouse-only claims at 390). Eager gzip 394,480 B.

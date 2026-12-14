@@ -12,7 +12,7 @@
 // `roll_staged` (the `props.study` term removed) -> "a study: no coin"; `fx` no longer marking a study's beats -> "a study: no
 // coin"; a study's `roll_staged` clearing `afterLoss` (the coin lost, not waiting) -> "the armed coin waits"; "commit" dropped
 // from NG_STUDY_UNCOUNTED (Research Position paid in a study) -> "a study: no coin". On dev's code (both halves of the fix out)
-// -> "a study: no coin". The journey half is opponent-off.spec.ts "OFF6".
+// -> "a study: no coin". The journey half is e2e/journeys/off-no-coins.spec.ts.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";

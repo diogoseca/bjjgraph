@@ -132,7 +132,7 @@ function ngRewardChanges(
   // `roll_end` never reaches the engine, NG_STUDY_UNCOUNTED), so the next roll staged with the opponent on pays it, a belt
   // test included. The other sequence, Research Position, needs a `commit`, which a study never sends. `afterLoss` lives in
   // `_challengeRuntime`, which is not stored: nothing a player keeps changes shape. Pinned by tests/study_no_coins.test.mjs
-  // and e2e/journeys/opponent-off.spec.ts ("OFF6").
+  // and e2e/journeys/off-no-coins.spec.ts.
   if (beat === "roll_staged" && nextRuntime.afterLoss && !(props && props.study)) {
     candidates.add("tap-and-carry-on");
     nextRuntime.afterLoss = false;
