@@ -26729,3 +26729,38 @@ had not touched them).
   practice-card-first 19, map-cloze-place 9, early-presses 51; units 2,238 of 2,238. Figures (a clean build, the wire equal to
   the emit): eager gzip 394,384 → 394,440 B (+56; 5,260 under 399,700); deferred raw 585,858 B unchanged (gameplan.js 80,772 B,
   no ceiling move); neural.js 818,805 → 819,058 B raw.
+- **The reader's re-check of 86ab982d9 (MERGE, no High, no Medium) and Cobbler's seven, in the same push** (the next round, same
+  day). L6 BACK TO THE OWNER'S U262 a, on Cobbler's re-check ruling (the owner's answer outranks the ruling of 10 Dec): L6's two
+  app.src.jsx hunks of 162f4f608 reversed by hand (no revert), the rest of it kept. While a card is up the ✕ is "Fold the
+  practice card" and folds it, the sidebar open on what it showed; with no card up it is "Close panel" and closes the drawer;
+  Esc unchanged (it shuts the drawer and keeps the session). U262 a's ✕ claims restored as they stood at b49e0d25e in
+  challenges-ui, corridor-reach, master-list, path-visit-telemetry, practice-card-over, practice-order and practice-page, and
+  practice-reader-fixes' L6 pair restated: 23 red first on 417f86355's build, each at its ✕ claim, Esc's tests green. The
+  phone's consequence, measured at 390x631: the ✕ over a card leaves the drawer up over 343 of 390 px (at 1440 a 360 px side
+  panel), and a second ✕ shuts it. R1: `czReg.enter` steps only 400 ms after the last flip; two separate ⏎ presses about 160 ms
+  apart showed a cloze and graded it, red on 417f86355's build and with the guard taken out of this build (gameplan.js 114423c0
+  served), green with it, a ⏎ 450 ms on still stepping. R2: the card's header `inert` while it heads a card (`ngMasterCard`) and
+  the rows' handler ignoring it then; neither alone holds both claims (an inert button still takes `el.click()`; the guard alone
+  leaves the button in Chrome's tree); red before at both (`s.moved` false to true; a button "Open Guard · Bottom"). With the
+  header out of the tree, the place's name on that card is heard only in the page's title. R4: practice-landing-press test 4: ›
+  held across the landing, slid off, let go after it: no click, the session untouched, the owed landing on the priced plan
+  ("ok"); green before, mutant LC (the release drops what the press owed) red at it. R5: the keyboard test's "Enter and Space on
+  the card" line pressed (⏎ on Show, then Space: no list, no list control, the card open); green before, a pin. R3 and R6 said
+  in the PR body, no code. Item 7 (G8): w20's logs record no hold time; its late forcing, re-run and timed on 86ab982d9's app
+  build, held the planner 187 ms, so the >3 s hold was run there (one build): gameplan.js held 3,681 to 3,699 ms, the empty
+  frame lifted with the planner absent: G8 3 of 3 green, :293 1 of 1 red at `planSettled`'s 90 s (the day of moves that never
+  took the priced plan, fixed by 51a4f3686). On the final build, held over 3 s (3,691 to 3,731 ms): G8 6 of 6, :293 3 of 3; the
+  value held until after the plan was built (the CPU at 20x from before the drawer, the plan mounted at the press with its value
+  pending; once 60x): G8 4 of 4, :293 2 of 2 (one more :293 run stopped at the forcing's own premise, the value landed inside
+  3.5 s). A route hold on game-values.js holds nothing: it is not asked for before the press, and the plan's value is its own
+  warm-up (`ngPqWarm`). Runs on the final build (neural.js d5375b06, gameplan.js 559fa0a8; `--workers=2`, local config):
+  practice-reader-fixes 13, practice-list-route 14, practice-landing-press 5, master-cloze 16, plan-start-standing 22 (1 skipped
+  by design), path-visit-telemetry 3, practice-order 24, corridor-reach 23, challenges-ui 18, master-list 39, practice-page 29,
+  last-rolls-places 36, all passed; practice-card-over 6 of 7 in its slice, its ✕ test red once at the scroll claim (3338 read
+  at the open, 3308 after the ✕), 58 of 58 alone after, the dimmed part's fold test 24 of 24. An instrumented copy failed 8 of
+  72, each with the list 30 px taller at the drawer's first paint (scrollHeight 4047, not 4017) before any card, and 3308 after
+  the ✕ as in every pass: a race in the opener, the restored test kept as it stood. Units 2,238 of 2,238. ci:validate: 29
+  replayed, 27 passed; red only the actionlint pair (no binary here). Figures (a clean build, the wire equal to the emit): eager
+  gzip 394,440 → 394,455 B (+15; 5,245 under 399,700; first hand not re-run, under 500 B); deferred raw 585,858 → 585,923 B
+  (+65, all gameplan.js, 80,772 → 80,837), its ceiling moved to it in its own commit (b9bd16ae6); neural.js 819,058 → 819,095 B
+  raw. App rows re-seeded last.
