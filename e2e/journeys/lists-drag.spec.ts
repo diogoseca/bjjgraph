@@ -20,6 +20,8 @@ import { journey } from "../dsl";
  * a full list a target; the drop without its after-step; a phone dragging; dragend not ending the drag; the grip not
  * replacing the glyph; closing the drawer not lifting the lease: 8 of 8 red. NOT KILLED HERE: the lease's 15 s expiry
  * (a journey would hold the suite 15 s); nothing covers it.
+ * THE PRESS LATCH AT A DRAG'S START (PLAN4, v1.399.2): a drag ends the press that began it, so the drawer's press latch
+ * (`_panePress`) lifts at its dragstart. MUTANT: "dragstart" taken out of the latch's lifters (app.src.jsx) → that test red.
  */
 
 type W = any;
@@ -217,6 +219,36 @@ test("every lifter of the lease ends a held drag and runs the held rebuild: the 
     });
     expect(await lists(page), what + ": and the release dropped nothing").toEqual(before);
   }
+});
+
+// THE PRESS LATCH LIFTS AT A DRAG'S START (PLAN4, the reader's L2). The drawer's press latch (`_panePress`, app.src.jsx) holds
+// the work owed to a press until its release, with no expiry. A native drag ends the press with no pointerup; Chromium sends
+// pointercancel 2 ms after the dragstart (measured 10 Dec 2026), which lifts it, but a browser that sends none held it to the
+// player's next press. Here the window never hears that pointercancel: an init script, registered before the app's own
+// listeners, stops it in the window's capture phase, and counts it, so the drag is real and only its dragstart can lift the latch.
+test("1440 by mouse: a drag lifts the press latch at its start, where the browser sends no pointercancel", async ({ page }) => {
+  await page.addInitScript(() => {
+    (window as W).__cancelsStopped = 0;
+    window.addEventListener("pointercancel", (e) => { (window as W).__cancelsStopped++; e.stopImmediatePropagation(); }, true);
+  });
+  const { made: [S, T] } = await atLists(page, [{ name: "Monday", n: 3 }, { name: "Guard", n: 1 }]);
+  const x = S.items[1];
+  await page.locator(itemRow(x, S.id)).scrollIntoViewIfNeeded();
+  const from = await gripPoint(page, x, S.id), to = centre(await boxOf(page, `[data-list-row="${T.id}"]`));
+  const latch = () => page.evaluate(() => !!(window as W).__neural._panePress);
+  await page.mouse.move(from.x, from.y);
+  await page.mouse.down();
+  expect(await latch(), "premise: the press holds the latch").toBe(true);
+  await page.mouse.move(from.x + 6, from.y + 4, { steps: 3 });
+  await page.mouse.move(to.x, to.y, { steps: 14 });
+  // the last dragover the target's own, as `drag` above has it (LISTDECK1): two small moves at the target
+  await page.mouse.move(to.x + 1, to.y, { steps: 2 });
+  await page.mouse.move(to.x, to.y, { steps: 2 });
+  expect(await targets(page), "premise: the item is in the hand, held over Guard").toEqual([T.id]);
+  expect(await page.evaluate(() => (window as W).__cancelsStopped), "premise: the browser's pointercancel came, and the app never heard it").toBeGreaterThan(0);
+  expect(await latch(), "the drag began: the press is over, and what it held runs").toBe(false);
+  await page.mouse.up();
+  expect((await lists(page))[T.id].items, "and the drop lands as ever").toEqual([T.items[0], x]);
 });
 
 test.describe("at 390x631 by touch", () => {
