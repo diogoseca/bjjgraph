@@ -1,5 +1,16 @@
 {
  "_meta": {
+  "app_provenance": {
+   "command": "npm run regenerate:neural",
+   "esbuild": "0.27.0",
+   "git_head": "ae2d1f55b1f04b8d06d2e8a833531f1cc2a140e9",
+   "inputs": {
+    "tree": "7c98ddd7cf88d7fefe810950365874f8e70d978c"
+   },
+   "package_version": "1.402.0",
+   "rows_from": "neural/dist",
+   "schema": "app-assets-rebuild-v2"
+  },
   "capture_tree": "/home/user/bjj-orchestrator/golden/pr-belt-4172cd0b6/pr-belt-4172cd0b6",
   "content_provenance": {
    "capture_git_head": "4172cd0b625320109f8335fa3bffc181d56376b0",
@@ -81,8 +92,8 @@
     "sha256": "8fb4c67157d70782121019ffbc7f87e314d074d425c0f16df7c9ac919deb3f75"
    },
    "static/neural/app/gameplan.js": {
-    "bytes": 80764,
-    "sha256": "adfd7c6efcaf6bb015dc3f538e8c7bed4a2e7d0093a9f45a8007898d0de109b2"
+    "bytes": 80756,
+    "sha256": "36a3c7c111c28280cb536376aafc8cf06cc7e3e9d1240b36993faaf38ea2f0e3"
    },
    "static/neural/app/mastery-gold.js": {
     "bytes": 892,
