@@ -113,6 +113,9 @@ const beltRule = stripExports("belt.src.js");
 // rating.src.js (v1.269.0): the ONE definition of the rating — the share of the game recalled now, its points and
 // the belt lines (table a). Pure and shared like the belt rule: the unit suite imports the identical source.
 const ratingRule = stripExports("rating.src.js");
+// belt-avatar.src.js (v1.401.0): what the player's belted avatar wears, for the sidebar's foot and the map's corner. Pure like
+// the two above; the unit suite imports it. Its drawing and the slab's pace are the deferred belt-art.js below (v1.401.0).
+const beltAvatar = stripExports("belt-avatar.src.js");
 {
   // EVERY top-level binding form, not just function/const: two `let NGL_FOO` in one scope is
   // the same SyntaxError, and it would delete the same whole app. (The guard used to scan
@@ -123,7 +126,7 @@ const ratingRule = stripExports("rating.src.js");
         (m) => m[1],
       ),
     );
-  const groups = [["lists-codec.src.js", listsCodec], ["lists.src.js", listsStore], ["flow.src.js", flowKernel], ["wire-keys.src.js", wireKeys], ["knowledge-profile.src.js", knowledgeProfile], ["gameplan-debt.src.js", gameplanDebt], ["progress-owner.src.js", progressOwner], ["systems-demand.src.js", systemsDemand], ["belt.src.js", beltRule], ["rating.src.js", ratingRule]];
+  const groups = [["lists-codec.src.js", listsCodec], ["lists.src.js", listsStore], ["flow.src.js", flowKernel], ["wire-keys.src.js", wireKeys], ["knowledge-profile.src.js", knowledgeProfile], ["gameplan-debt.src.js", gameplanDebt], ["progress-owner.src.js", progressOwner], ["systems-demand.src.js", systemsDemand], ["belt.src.js", beltRule], ["rating.src.js", ratingRule], ["belt-avatar.src.js", beltAvatar]];
   const clash = [];
   for (let a = 0; a < groups.length; a++) {
     for (let b = a + 1; b < groups.length; b++) {
@@ -220,10 +223,8 @@ const React = {
 ;(globalThis).React = React
 class DCLogic {
   constructor(props) { this.props = props || {}; this.state = {} }
-  setState(u, cb) { Object.assign(this.state, typeof u === "function" ? u(this.state) : u); this.forceUpdate(); if (cb) cb() }
   forceUpdate() { /* template skeleton is static; the app updates the DOM imperatively via refs */ }
   componentDidMount() {}
-  componentDidUpdate() {}
   componentWillUnmount() {}
   renderVals() { return {} }
 }
@@ -291,6 +292,10 @@ ${beltRule}
 /* ---- begin rating.src.js (the rating: share of the game recalled now, points, belt lines) ---- */
 ${ratingRule}
 /* ---- end rating.src.js ---- */
+
+/* ---- begin belt-avatar.src.js (the belted avatar: what it wears) ---- */
+${beltAvatar}
+/* ---- end belt-avatar.src.js ---- */
 
 /* ---- begin challenge definitions + pure engine ---- */
 ${challengeDefinitions}
@@ -480,7 +485,20 @@ await build({
 // No import or prefetch until masteryGold is on (or the one-line site policy changes).
 await build({
   entryPoints: [R("src/mastery-gold.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
-  minify: true, legalComments: "none", outfile: R("dist/mastery-gold.js"), logLevel: "info",
+  minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/mastery-gold.js"), logLevel: "info",
+});
+
+// The belt drawn (the knot, one line) and the slab's pace (v1.401.0, the owner's U264 a: out of the boot payload). No static
+// import: the app's `_ensureBeltArt` imports it one frame and a task after the first playable hand, or on intent (the drawer
+// opened, the first press or key). Declared in check_payload_budget.py's DEFERRED; banned on boot by payload-first-hand.
+// ITS STYLESHEET RIDES IN IT (v1.401.0, D1): src/belt-art.css (the belt drawn; the drawer's foot is eager again, D2 re-ruled),
+// stripped and minified as neural.css is, becomes the module's `NG_BELT_CSS`; the app writes it as a <style> when the module
+// lands. Both halves are asserted below, after neural.css is made (BELT_PROBE).
+const beltCSS = (await transform(readFileSync(R("src/belt-art.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, ""), { loader: "css", minify: true })).code.trim();
+await build({
+  entryPoints: [R("src/belt-art.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
+  minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/belt-art.js"), logLevel: "info",
+  define: { NG_BELT_CSS_BUILD: JSON.stringify(beltCSS) },
 });
 
 // Independent article renderer: requested on reading intent or after the real first hand.
@@ -501,7 +519,7 @@ await build({
 const READER_ONLY_PROPS = /^(?:teaseDrop|mediaSlot|sortColumns|readingInteraction|gameHomes|renderSerial|tileSizer|pageArticle|leadCells|placeTop|gridW|gameKey|selecting|seating|extract|gameInput|referenceClips|lightReference|highlightReference|syncSections|mediaOrigin|gamePage|splitSections|syncIndex|mediaNext|readingOrder|chromeActive|partEl|roleLinks|ownsMedia|indexBest|held|heldAt|heldY|noticeMap|noticeHome|noticeHeld|holdNotice|armNotice|leaveNotice|closeNotices|dropNotice|undoNotice|dropNotices|swallowing|shields|moveIds|relatedPrinciples|principleWhy|principleLinks|lateLinks|linkSource|tocRow)$/;
 await build({
   entryPoints: [R("src/reader.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
-  minify: true, mangleProps: READER_ONLY_PROPS, legalComments: "none", outfile: R("dist/reader.js"), logLevel: "info",
+  minify: true, mangleProps: READER_ONLY_PROPS, legalComments: "none", charset: "utf8", outfile: R("dist/reader.js"), logLevel: "info",
 });
 
 await build({
@@ -513,6 +531,8 @@ await build({
   target: NG_BUNDLE_TARGET,
   minify: true,
   legalComments: "none",
+  // NO charset here (measured in LAB BELT SEARCH, v1.401.0): utf8 makes neural.js 870 B smaller raw but 228 B LARGER gzipped,
+  // and the eager line is counted in gzip; the deferred ES modules above and in game-bundles.mjs take it (raw is their measure).
   outfile: R("dist/neural.js"),
   loader: { ".tsx": "tsx" },
   jsx: "automatic",
@@ -616,6 +636,18 @@ for (const sel of READ_PROBE) {
         "the deferral exists to move. Remove readingCSS from cssJoined.",
     );
   }
+}
+// THE SAME TWO HALVES FOR belt-art.css (v1.401.0, D1): the belt drawn's rules are in belt-art.js and in no eager rule. An empty
+// sheet, or a rule left in (or copied back to) helmet.html, ships the bytes twice or styles nothing; either throws here.
+// AND THE FOOT'S THE OTHER WAY ROUND (D2 re-ruled, 14 Dec: the drawer opens drawn at once): eager, and never in the module.
+const beltJs = readFileSync(R("dist/belt-art.js"), "utf8");
+for (const sel of [".ng-belt-art", ".ng-belt-tag"]) {
+  if (!beltCSS.includes(sel) || !beltJs.includes(sel)) throw new Error(`[build] belt-art.js is missing ${sel}: src/belt-art.css did not reach the module`);
+  if (cssMin.includes(sel)) throw new Error(`[build] ${sel} is in the EAGER neural.css as well as belt-art.js: a rule of belt-art.css is in helmet.html`);
+}
+for (const sel of [".ng-acctwrap{", ".ng-goal-go", ".ng-you-cog", ".ngSignupCta"]) {
+  if (!cssMin.includes(sel)) throw new Error(`[build] the drawer's foot rule ${sel} is not in the EAGER neural.css: the foot would open unstyled`);
+  if (beltCSS.includes(sel)) throw new Error(`[build] the drawer's foot rule ${sel} is in belt-art.js: the foot's rules are eager (D2 re-ruled)`);
 }
 // POSITIVE COVERAGE, NOT SILENCE (§6.6): print what was removed, so a build that quietly stops
 // stripping — or one where the pattern matches nothing — is visible instead of looking clean.

@@ -181,9 +181,11 @@ for (const [w, h, touch] of [[1440, 900, false], [390, 631, true]] as [number, n
           win1: !!c["white.win1"]?.done, read: !!c["white.coach1"]?.done };
       });
       expect(counted, "Last rolls holds nothing; no roll challenge ticked; reading the hand did").toEqual({ past: 0, empty: true, commit: false, win1: false, read: true });
-      // OFF1-R1: and the badge's "Today: … rolls" does not count the study running now
-      const badge = await W(page)(() => { const a = (window as any).__neural; a._paintBadge(); return document.querySelector("[data-badge-today]")?.textContent || null; });
-      expect(badge, "the badge counts no study").toMatch(/· 0 rolls$/);
+      // OFF1-R1: and the day's rolls do not count the study running now. Until v1.401.0 read off the badge's "Today: … rolls"
+      // (`[data-badge-today]`, "· 0 rolls"), which left with the lab's two-tier foot (#10); now off the day's kept count
+      // (`rollDays`, the save offer's), which a study never reaches
+      const rolls = await W(page)(() => { const a = (window as any).__neural; return (a._rollDays || {})[a._dayKey()] || 0; });
+      expect(rolls, "the day's rolls count no study").toBe(0);
     });
 
     test(`at ${w}x${h}: Off: a finish lands, its card stays, and the roll ends quietly with New roll`, async ({ page }) => {
