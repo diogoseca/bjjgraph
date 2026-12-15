@@ -27215,35 +27215,27 @@ and test 4 alone 10 of 10. Mutants, each red where named, 3 of 3:
   row and lifts the row between `clickByMouse`'s measurement and its press.
 - The next head was green on every shard.
 
+## v1.401.4 — The reader's Lows on #530 (R1-R3) and the account row under the card (R4)
+
+The independent reader's re-check of aefc28853 (MERGE; three Lows) and one finding on the v1.401.0 preview, each pinned red first on dev v1.401.0's build and by a named mutant (built into the bundle, the served sha256 checked, run, restored with cmp). R1: Enter on the goal slab left the account menu open over Master the game's card (no pointerdown, so `_acctMenuAway` never ran); `_goalPress` shuts it (account-menu.spec.ts claim 9; R1m). R3: the cog had `aria-haspopup="menu"` and no `aria-expanded`, and closing the menu by a key sent focus to the badge whatever opened it; both openers say open or shut and focus goes back to the opener (claim 10; R3b). R2: zoomed out (`_lodK` under 0.5) a hovered pair is named by the single label, which never asked the map player to step out; it does now (`onYou`, belt-avatar.spec.ts claim 8; R2a). Two faults of v1.401.0's own step-aside came with it. The test read the controls' boxes, which drop the player once it fades, so while frames ran it flickered (out and back every 0.2-0.3 s; claim 7 "every frame"; R2b): it reads the corner's own box (`_nameBlocks().you`). And the yield was written before the draw that decides it, so on the bare map, asleep once the mouse rests, it never came (claim 8; R2c): `_paintMapYield` follows `draw()`. R4: `[data-practice-page] button { min-height: 44px }` reached the foot, so with the card open "Log in" grew 16 -> 44 px (text 14 px lower, box to 909.5 of 900) and the cog 34 -> 44; the you row keeps its rest sizes, as the lab's does (`min-height: 0`, its link 36x16 at 865.5 in both states, read as a client) (claim 11; R4m). A 390x631 phone shows no account row under the card. FIGURES (clean build): eager 397,892 B gzip (+209 on 397,683; 2,108 under 400,000), neural.js 825,894 -> 826,685 B, neural.css 67,918 -> 67,967 B; deferred 591,901 B unchanged; first-hand core 417,293 B (+210; 5,916 under 423,209). RUNS on that build: account-menu and belt-avatar 27 of 27; 14 nearby files (hover-lights, map-names, seat-star, known-move-seal, map-press-closes-page, save-lines, foot-wait-press, practice-map-press, master-list, sidebar, belt-sheet, guest-join, pane-law, live-roll-drawer-press) 242 of 242; payload-first-hand 1 of 1; `npm run test:units` 2,254 of 2,255 (verify_clips' deadline case red once under load, 3 of 3 alone; untouched here).
+
 ## v1.401.5 — Beside any section of a node's page the win bar fades 3 s after its last value; the map alone keeps it (WINFADE, 15 Dec 2026)
 
-**The rule** (owner, before the release: "it should fade out after 3s when other elements are shown like any article things", then
-"any article sections"). With any section of a node's page on screen (`_mapAlone` false: Moves, Questions, the film, the article),
-the bar shows for 3 s after its last new value or its coming into view, then fades: `data-faded`, .3 s of opacity, then
-`visibility:hidden` (out of hit-testing and the accessibility tree; no layout moves). A new value brings it back at once. The map
-alone keeps it. Away (`data-away`: under the column, a study) wins over everything, so opponent Off still never shows it. The brief
-called it WINBAR1, the 11 Nov rule's name, so the code says WINFADE.
+**The rule** (owner, before the release: "fade out after 3s when other elements are shown like any article things", then "any
+article sections"). With any section of a node's page on screen (`_mapAlone` false), the bar shows for 3 s after its last new value
+or its coming into view, then fades (`data-faded`: .3 s of opacity, then `visibility:hidden`). A new value brings it back at once;
+the map alone keeps it; away (`data-away`: under the column, a study) wins, so opponent Off never shows it. The brief's name,
+WINBAR1, is the 11 Nov rule's, so the code says WINFADE.
 
-**The code.** One timer, one owner: the legend's writer `updateUiShift` stamps `_winAt` on a new value (`_winVer`, bumped by
-`_paintWinThermometer` only when the text or the hand changes) or when the bar turns live (`!alone && !away`), and writes
-`data-faded` from `_within(_winAt, NG_WINBAR_FADE_S)`, which also wakes a sleeping map at the deadline. The frame clock is the
-page's real time when the game is paused. `_mapAlone` now counts the dealt hand only once the reader holds it as its Moves
-section; a hand on the bare map is the roll's tray (sidebar.spec.ts:479 went red on the first cut, which counted it).
+**The code.** One timer, one owner: `updateUiShift` stamps `_winAt` on a new value (`_winVer`, bumped by `_paintWinThermometer`
+when the text or hand changes) or when the bar turns live, and writes `data-faded` from `_within(_winAt, NG_WINBAR_FADE_S)`.
+`_mapAlone` counts the dealt hand only once the reader holds it as Moves (the first cut counted a hand on the bare map;
+sidebar.spec.ts:479 went red). At 390 a page up already has the bar away; the legend was already `pointer-events:none`.
 
-**Readings.** At 390 a page up already has the bar away (WINBAR1), so the fade matters where the page leaves it room. "Takes no
-press" was already true: the legend is `pointer-events:none`; what the fade adds is `visibility:hidden`.
-
-**Pinned** by e2e/journeys/winbar-fade.spec.ts (1440x900 mouse, 390x631 touch). Mutants, each built into the served bundle,
-against a green clean run and a neutral control: never armed → "1: … the bar fades"; not re-armed on a value (only coming into
-view starts it) → "1: 2.5 s after its value it still shows"; a new value not bringing back a faded bar → "2: a new value brings the bar back at once"; the fade with the article away → "3: the map alone …" at both
-sizes; the `[data-faded]` rule gone → "1: faded: opacity 0 and hidden". NOT KILLED, recorded: the hand term of `_mapAlone` (no
-journey opens the Moves section with neither the card nor the article on screen). map-sleeps' MBAR (the bar away with the key)
-→ test 842.
-
-**The bar's readers past 3 s beside a page**, from 18 files that read `.ng-winbar` (all run before the dev merge, 280 passed, 4 skipped; on the merged tree the five changed files again, 36 of 36): legend-search
-(the landed reads, the step-aside, the shared link), winbar-fold test 3, opponent-off OFF5's Normal control and map-sleeps read
-it as shown or faded, never weaker than "not away"; map-sleeps' rest windows first wait for the fade to settle (its wake fell inside
-them). Where a spec claims the bar AWAY it now reads `data-away`, since a faded bar is hidden too: land-layers, legend-search,
-reader-fold, winbar-fold. Read by visibility alone, the harness's bar-never-away survived on this build; with the decision read too, all twelve win-bar rows are killed at their claims. The eight
-win-bar rows of tests/artifacts/neural_app_mutants.mjs were retargeted (four had matched nothing since v1.399.3's es2020 target).
-The gallery's win-bar row gets a new value at 1440 when the bar has faded. Eager gzip 398,131 B against dev v1.401.3's 397,942 B (+189 B), 1,869 B under the action line.
+**Pinned** by e2e/journeys/winbar-fade.spec.ts; its header lists the mutants (never armed, not re-armed, a new value not bringing
+it back, the fade with the article away, the CSS rule gone: each red where named) and the hand term of `_mapAlone`, NOT KILLED.
+Specs that read the bar past 3 s beside a page (legend-search, winbar-fold, opponent-off OFF5, map-sleeps) read it as shown or
+faded; where one claims it AWAY it now reads `data-away` too (land-layers, legend-search, reader-fold, winbar-fold), since a faded
+bar is hidden as well: read by visibility alone, the harness's bar-never-away survived. All twelve win-bar rows of
+tests/artifacts/neural_app_mutants.mjs are killed at their claims (eight retargeted; four had matched nothing since v1.399.3).
+Eager gzip 398,347 B with dev v1.401.4 merged: +194 B over #536's 398,153 B, 1,653 B under the action line.

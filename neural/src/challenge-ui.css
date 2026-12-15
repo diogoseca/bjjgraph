@@ -112,6 +112,12 @@
 [data-practice-page] summary {
   min-height: 44px;
 }
+/* ...but not the account row under the card (v1.401.4, R4, seen on the v1.401.0 preview at 1440x900 as a guest): the rule above
+   reached the foot's buttons, so "Log in" grew from 16 px to 44 (its top kept, its text 14 px lower, its box past the screen's
+   bottom) and the cog from 34 to 44. The row keeps its rest sizes (helmet.html); the link's reach is its own 44 px ::after. */
+[data-practice-page] .ng-you button {
+  min-height: 0;
+}
 /* MASTER THE GAME'S LIST (L1, v1.290.0): the designer's page (design/master-r2/rolls, kit.css), on the drawer's tokens.
    The button, the day's bar, the slim line after the press, the navigation in the pinned foot, and the "Belt lessons" row.
    The places' own rows (their dots, rule and note) paint only once the deferred bundle is in, so their rules ride it

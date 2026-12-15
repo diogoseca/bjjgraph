@@ -52,6 +52,22 @@ import { journey, masterListSeam } from "../dsl"
  *   H1 the player's box counted against the pointer's name again (`clear` without `!q.you`)
  *                                                                      → here at "its star is the press", and hover-lights:666
  *   H2 the player never yields (`_paintMapYou` without `data-yield`)   → here at "the player steps out"
+ *      EVERY FRAME (v1.401.4, the reader's R2): frames drawn while the name stands there keep the player out. The step-aside
+ *      test read the controls' boxes (`_nameBlocks().blocks`), which drop the player once it fades, so the next frame put it
+ *      back: on dev v1.401.0's build, out and back every 0.2-0.3 s while frames ran, and over the name once they stopped
+ *      (red at "every frame"). It reads the corner's own box now (`_nameBlocks().you`, shown or not).
+ *   8. A SINGLE NAME MAKES IT STEP OUT TOO (v1.401.4, the reader's R2): zoomed out (`_lodK` under 0.5) a hovered pair is named
+ *      by the single label, which never asked the corner. On the bare map (ESC2's free roam, the whole map), the camera panned
+ *      so a node stands just over the player's corner, the first (by name width) whose single label, read in a frame drawn
+ *      here, stands within 8 px of it (the pair's rule); the mouse rests on its orb: hovered, named alone, and the player steps
+ *      out, every frame, gone once its fade ends, back once the mouse leaves. Red on dev v1.401.0's build at "the player steps
+ *      out" (New York Entry from Rubber Guard, its name 6 px over the corner's top). With the test added it was still red there:
+ *      the yield was written by `updateUiShift`, which runs before the draw, so it read the frame before, and the bare map
+ *      sleeps once the mouse rests: the frame that drew the name was the last. `_paintMapYield` now follows `draw()` too.
+ *   R2a the single label without the corner's test (`onYou` after `hx`) → here at "the player steps out"
+ *   R2b the corner read from `blocks` again (`you` from `NB.blocks`)    → in 7 at "every frame" (here green: the bare map
+ *                                                                         sleeps once the mouse rests, so no frame comes to flicker)
+ *   R2c the yield written only by `updateUiShift` (no `_paintMapYield` after `draw()`) → here at "the player steps out"
  */
 
 type W = any
@@ -162,8 +178,88 @@ test("the player gives way to a hovered pair's name: on Mount's page at 1440, El
   expect(read.hover, "the pair is hovered").toBe(orb!.idx)
   expect(read.star, `its star is the press under its centre (${read.under})`).toBe(true)
   expect(read.yield, "the player steps out while the name stands on its corner").toBe(true)
+  // EVERY FRAME (v1.401.4, R2): frames drawn while the name stands there keep the player out. The step-aside test read the
+  // controls' boxes, which drop the player once it fades, so the next frame drawn put it back: out and back every 0.2-0.3 s
+  const frames: boolean[] = []
+  for (let k = 0; k < 20; k++) { await j.advance(100); frames.push(await page.evaluate(() => document.querySelector("[data-map-you]")!.hasAttribute("data-yield"))) }
+  expect(frames, "the player stays out, every frame, while the name stands there (2 s of frames)").toEqual(frames.map(() => true))
   await expect.poll(() => page.evaluate(() => getComputedStyle(document.querySelector("[data-map-you]")!).visibility), { message: "…and is gone once its fade ends (0.2 s)" }).toBe("hidden")
   // the mouse onto bare map (the canvas owns the point and the app's picker finds no node there: hover-lights' `emptyPoint`)
+  const bare = await page.evaluate(() => {
+    const a = (window as W).__neural, R = a._viewRect(), c = a.canvas.getBoundingClientRect(), keep = a._hover
+    try {
+      for (let y = R.top + 120; y < R.top + R.height - 120; y += 19) for (let x = R.left + 120; x < R.left + R.width - 120; x += 23) {
+        if (document.elementFromPoint(c.left + x, c.top + y) !== a.canvas) continue
+        a._hover = null; a._updateHover({ type: "probe", clientX: c.left + x, clientY: c.top + y, pointerType: "mouse" })
+        if (!a._hover) return { x: c.left + x, y: c.top + y }
+      }
+    } finally { a._hover = keep }
+    return null
+  })
+  expect(bare, "premise: a point of bare map").not.toBeNull()
+  await page.mouse.move(bare!.x, bare!.y, { steps: 4 })
+  await j.advance(600)
+  expect(await page.evaluate(() => (window as W).__neural._hover?.idx ?? -1), "premise: the mouse is on bare map, nothing hovered").toBe(-1)
+  await expect.poll(async () => {
+    await j.advance(100)
+    return page.evaluate(() => { const you = document.querySelector("[data-map-you]") as HTMLElement; return [you.hasAttribute("data-yield"), getComputedStyle(you).visibility] })
+  }, { message: "the mouse gone, the player is back", timeout: 10_000 }).toEqual([false, "visible"])
+})
+
+test("the player gives way to a single name too: zoomed out on the bare map, a node's name just over the corner, and the player steps out, every frame", async ({ page }) => {
+  const j = journey(page)
+  await j.boot("/"); await j.land("Mount Top"); await j.readerLayoutSettled(); await j.advance(100)
+  await page.keyboard.press("Escape")   // ESC2: the roll left, free roam, the camera pulled back to the whole map
+  await j.advance(2500)
+  expect(await page.evaluate(() => { const a = (window as W).__neural; return [!!a._roam, !!a.deckShown] }), "premise: the bare map, the drawer shut").toEqual([true, false])
+  const cam = () => page.evaluate(() => { const a = (window as W).__neural; return [a.cam.cx, a.cam.cy, a.cam.vw, a.W / a.cam.vw] })
+  await expect.poll(async () => {
+    const a = await cam(); await j.advance(300); const b = await cam()
+    return Math.max(Math.abs(b[0] - a[0]) * b[3], Math.abs(b[1] - a[1]) * b[3], Math.abs(b[2] / a[2] - 1) * 1e4) < 0.05
+  }, { timeout: 30_000, message: "premise: the camera at rest" }).toBe(true)
+  // the node: the camera panned (as a drag leaves it) so its orb stands just over the player's corner; the first, by name width,
+  // whose single label, read in a frame drawn here with the app's own pick at that point, stands within 8 px of the corner
+  const spot = await page.evaluate(() => {
+    const a = (window as W).__neural, c = a.canvas.getBoundingClientRect(), cam0 = { ...a.cam }
+    const ye = document.querySelector("[data-map-you]")!.getBoundingClientRect(), Y = { l: ye.left - c.left, r: ye.right - c.left, t: ye.top - c.top, b: ye.bottom - c.top }
+    a._nm = {}; a.draw()
+    if (!(a._lodK < 0.5)) return { lod: a._lodK }
+    const s = a.W / a.cam.vw, ctx = a.ctx, f = a.focusIdx
+    ctx.font = "600 13px 'Plus Jakarta Sans', sans-serif"
+    const cands = a.nodes.filter((n: W) => f < 0 || (n.idx !== f && n.idx !== a.nodes[f].pi)).map((n: W) => ({ n, w: ctx.measureText(a.graphName(n)).width }))
+      .filter((x: W) => x.w > 60 && x.w < 300).sort((p: W, q: W) => p.w - q.w).slice(0, 200)
+    try {
+      for (const { n } of cands) for (const [sx, sy] of [[30, Y.t - 3], [40, Y.t - 5]]) {
+        a.cam = { ...cam0, cx: n.x - (sx - a.W / 2) / s, cy: a._LY(n) - (sy - a.H / 2) / s }
+        a._hover = null; a._updateHover({ type: "probe", clientX: c.left + sx, clientY: c.top + sy, pointerType: "mouse" })
+        if (a._hover?.idx !== n.idx) continue
+        a._nm = {}; a.draw()
+        const b = a._lastHoverLabel?.idx === n.idx && (a._lastNameBoxes || []).find((q: W) => q.w === "hover" && q.i === n.idx)
+        if (b && b.l < Y.r + 8 && b.r > Y.l - 8 && b.t < Y.b + 8 && b.b > Y.t - 8) return { idx: n.idx, t: n.t, x: c.left + sx, y: c.top + sy, cam: { cx: a.cam.cx, cy: a.cam.cy, vw: a.cam.vw } }
+      }
+      return { tried: cands.length }
+    } finally { a.cam = cam0; a._hover = null; a.draw() }
+  })
+  expect(spot, `premise: zoomed out, and a node whose single label stands within 8 px of the corner (${JSON.stringify(spot)})`).toHaveProperty("idx")
+  const S = spot as { idx: number; t: string; x: number; y: number; cam: { cx: number; cy: number; vw: number } }
+  test.info().annotations.push({ type: "measured", description: JSON.stringify(S) })
+  await page.evaluate((k) => { const a = (window as W).__neural; a.cam = { ...a.cam, ...k, lvw: Math.log(k.vw) }; a.camTarget = { ...k } }, S.cam)
+  await j.advance(300)
+  await page.mouse.move(S.x, S.y)
+  await j.advance(500)
+  const read = await page.evaluate((i) => {
+    const a = (window as W).__neural, c = a.canvas.getBoundingClientRect(), you = document.querySelector("[data-map-you]") as HTMLElement, y = you.getBoundingClientRect()
+    const b = (a._lastNameBoxes || []).find((q: W) => q.w === "hover" && q.i === i)
+    return { hover: a._hover?.idx ?? -1, single: a._lastHoverLabel?.idx === i,
+      near: !!b && b.l + c.left < y.right + 8 && b.r + c.left > y.left - 8 && b.t + c.top < y.bottom + 8 && b.b + c.top > y.top - 8, yield: you.hasAttribute("data-yield") }
+  }, S.idx)
+  expect([read.hover, read.single], `${S.t} is hovered and named by the single label`).toEqual([S.idx, true])
+  expect(read.near, "premise: its name stands within 8 px of the player's corner").toBe(true)
+  expect(read.yield, "the player steps out while the name stands on its corner").toBe(true)
+  const frames: boolean[] = []
+  for (let k = 0; k < 20; k++) { await j.advance(100); frames.push(await page.evaluate(() => document.querySelector("[data-map-you]")!.hasAttribute("data-yield"))) }
+  expect(frames, "the player stays out, every frame, while the name stands there (2 s of frames)").toEqual(frames.map(() => true))
+  await expect.poll(() => page.evaluate(() => getComputedStyle(document.querySelector("[data-map-you]")!).visibility), { message: "…and is gone once its fade ends (0.2 s)" }).toBe("hidden")
   const bare = await page.evaluate(() => {
     const a = (window as W).__neural, R = a._viewRect(), c = a.canvas.getBoundingClientRect(), keep = a._hover
     try {

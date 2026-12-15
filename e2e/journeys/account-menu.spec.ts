@@ -25,6 +25,22 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  *      card. At 1440x900 by mouse and 390x631 by touch: the menu opened by the cog, the slab pressed, the menu shut, and Master
  *      the game open with no menu over its card. Mutant M1 (the slab's exception taken out of `_acctMenuAway`, rebuilt, this
  *      claim run, restored with cmp) → red at "the slab's press shut the menu".
+ *   9. ENTER ON THE GOAL SLAB WITH THE MENU OPEN (v1.401.4, the reader's R1 on aefc28853): claim 8 by keys. At 1440x900 the menu
+ *      opened by the cog (a mouse), then Shift+Tab back to the slab and Enter: no pointerdown, so `_acctMenuAway` never ran and
+ *      the menu stayed over Master the game's card. `_goalPress` now shuts it. Red on dev v1.401.0's build at "the slab's Enter
+ *      shut the menu"; mutant R1m (the line taken out of `_goalPress`) → red there.
+ *  10. THE COG SAYS ITS MENU'S STATE, AND CLOSING HANDS FOCUS BACK TO WHAT OPENED IT (v1.401.4, the reader's R3): the cog had
+ *      `aria-haspopup="menu"` and never `aria-expanded`, and closing the menu from a key sent focus to the badge whatever opened
+ *      it. Both openers now say open or shut (one menu), and Esc from a menu the cog opened by Enter puts focus back on the cog
+ *      (the badge's own way is unchanged). Red on dev v1.401.0's build at "the cog says its menu is shut"; mutant R3b (focus
+ *      back to the badge always) → red at "focus back on the cog".
+ *  11. THE ACCOUNT ROW UNDER MASTER THE GAME'S CARD KEEPS ITS REST BOXES (v1.401.4, R4, seen on the v1.401.0 preview at
+ *      1440x900 as a guest): the practice page's 44 px floor for its buttons (challenge-ui.css) reached the foot, so "Log in"
+ *      grew from 16 px to 44 (its top kept, its text 14 px lower, its box past the screen's bottom) and the cog from 34 to 44.
+ *      At 1440x900 by mouse: the badge, the link (and its text) and the cog in the same boxes at rest and with the card open
+ *      from the slab, the link inside the screen. Red on dev v1.401.0's build at "where they were at rest" (link 16 -> 44 px,
+ *      its text 866.5 -> 880.5, its box to 909.5; cog 34 -> 44); mutant R4m (the row's rule taken out) → red there. A 390x631
+ *      phone does not show the row under the card (read on dev's build: the link hidden there), so it has no such case.
  * Keyboard reach (Tab to the badge, Enter, the small links by key) is sidebar.spec.ts's claim 7.
  * U61 c / U67 a red-proof (SIDECX2): restoring About or the separate Request a technique row
  * each fails its named absence assertion in the signed-out claim (1 test ran per control).
@@ -263,6 +279,126 @@ for (const [label, viewport, touch] of [["1440x900 by mouse", { width: 1440, hei
       })
       expect(over, "Master the game's card is on screen, and no point of it is the menu's").toEqual({ card: true, menuHits: 0 })
       await expect(page.locator(".ngAcctChip"), "the badge says its menu is shut").toHaveAttribute("aria-expanded", "false")
+    })
+  })
+}
+
+/** where focus is, named: the cog, the badge, an item of the menu, or the element's tag */
+const focusOn = (page: Page) => page.evaluate(() => {
+  const e = document.activeElement as HTMLElement | null
+  return !e ? "none" : e.matches(".ng-you-cog") ? "cog" : e.matches(".ngAcctChip") ? "badge" : e.getAttribute("role") === "menuitem" ? "menuitem" : e.matches('[data-goal-slab] [data-b="due"]') ? "slab" : e.tagName.toLowerCase()
+})
+/** a key pressed until focus is on `want` (at most `n` presses) */
+const keyTo = async (page: Page, key: string, want: string, n = 6) => {
+  for (let k = 0; k < n; k++) { if ((await focusOn(page)) === want) return true; await page.keyboard.press(key) }
+  return (await focusOn(page)) === want
+}
+
+/** 9. Enter on the goal slab with the menu open: the menu shuts, and Master the game's card opens with no menu over it (R1) */
+test.describe("the slab by Enter with the menu open, 1440x900", () => {
+  test.use({ viewport: { width: 1440, height: 900 } })
+  test("Enter on the goal slab with the menu open shuts the menu and opens Master the game with no menu over it", async ({ page }) => {
+    const j = journey(page)
+    await j.boot("/")
+    await page.waitForFunction(() => !!(window as any).__neural?._progressLoaded)
+    await j.clickByMouse(".ng-logo", "the drawer icon")
+    await expect.poll(() => paneShown(page), { message: "premise: the drawer is open" }).toBe(true)
+    await j.clickByMouse(".ng-you-cog", "the cog")
+    await expect.poll(() => menuOpen(page), { message: "premise: the cog opened the menu" }).toBe(true)
+    // from the cog the player's keys go back to the slab (Shift+Tab: the guest's link, the badge, the slab); no press anywhere
+    expect(await keyTo(page, "Shift+Tab", "slab"), "premise: Shift+Tab reaches the goal slab").toBe(true)
+    expect(await menuOpen(page), "premise: the menu is still open, the slab focused").toBe(true)
+    await page.keyboard.press("Enter")
+    await expect(page.locator(".ng-drill[data-practice-page]"), "the slab's Enter opened Master the game").toHaveCount(1)
+    expect(await page.evaluate(() => ({ open: !!(window as any).__neural._acctMenuOpen, shown: (() => { const m = document.querySelector(".ng-account-menu") as HTMLElement | null; return !!m && m.style.display !== "none" })() })),
+      "the slab's Enter shut the menu").toEqual({ open: false, shown: false })
+    const over = await page.evaluate(() => {
+      const sheet = (window as any).__neural.drillListRef.current as HTMLElement, r = sheet.getBoundingClientRect(), m = document.querySelector(".ng-account-menu") as HTMLElement
+      const pts: [number, number][] = [[r.left + r.width / 2, r.top + r.height / 2], [r.left + 8, r.top + 8], [r.right - 8, r.top + 8], [r.left + 8, r.bottom - 8], [r.right - 8, r.bottom - 8]]
+      return { card: r.width > 0 && r.height > 0, menuHits: pts.filter(([x, y]) => { const t = document.elementFromPoint(x, y); return !!t && m.contains(t) }).length }
+    })
+    expect(over, "Master the game's card is on screen, and no point of it is the menu's").toEqual({ card: true, menuHits: 0 })
+    await expect(page.locator(".ng-you-cog"), "the cog says its menu is shut").toHaveAttribute("aria-expanded", "false")
+  })
+})
+
+/** 10. the cog says whether its menu is open, and closing the menu hands focus back to the control that opened it (R3) */
+test.describe("the cog's menu state and focus, 1440x900", () => {
+  test.use({ viewport: { width: 1440, height: 900 } })
+  test("the cog says its menu's state, and Esc hands focus back to the control that opened the menu", async ({ page }) => {
+    const j = journey(page)
+    await j.boot("/")
+    await page.waitForFunction(() => !!(window as any).__neural?._progressLoaded)
+    await j.clickByMouse(".ng-logo", "the drawer icon")
+    await expect.poll(() => paneShown(page), { message: "premise: the drawer is open" }).toBe(true)
+    const cog = page.locator(".ng-you-cog"), chip = page.locator(".ngAcctChip")
+    await expect(cog, "the cog says its menu is shut").toHaveAttribute("aria-expanded", "false")
+    // by mouse: the cog opens it and says so, and so does the badge (one menu); a second press shuts it
+    await j.clickByMouse(".ng-you-cog", "the cog")
+    expect(await menuOpen(page), "premise: the cog opened the menu").toBe(true)
+    await expect(cog, "the cog says its menu is open").toHaveAttribute("aria-expanded", "true")
+    await expect(chip, "…and so does the badge: one menu").toHaveAttribute("aria-expanded", "true")
+    await j.clickByMouse(".ng-you-cog", "the cog again")
+    expect(await menuOpen(page), "premise: the cog shut the menu").toBe(false)
+    await expect(cog, "the cog says its menu is shut again").toHaveAttribute("aria-expanded", "false")
+    // by keys: Tab from the badge to the cog, Enter opens the menu on its first item, Esc shuts it and focus is back on the cog
+    await chip.focus()
+    expect(await keyTo(page, "Tab", "cog"), "premise: Tab reaches the cog").toBe(true)
+    await page.keyboard.press("Enter")
+    expect(await menuOpen(page), "Enter on the cog opened the menu").toBe(true)
+    expect(await focusOn(page), "on its first item").toBe("menuitem")
+    await expect(cog, "the cog says its menu is open (keys)").toHaveAttribute("aria-expanded", "true")
+    await page.keyboard.press("Escape")
+    expect(await menuOpen(page), "Esc shut it").toBe(false)
+    expect(await focusOn(page), "focus back on the cog, which opened it").toBe("cog")
+    await expect(cog, "the cog says its menu is shut (keys)").toHaveAttribute("aria-expanded", "false")
+    // ...and the badge's own way is as it was: Enter on the badge, Esc, focus back on the badge
+    await chip.focus()
+    await page.keyboard.press("Enter")
+    expect(await menuOpen(page), "Enter on the badge opened the menu").toBe(true)
+    expect(await focusOn(page), "on its first item (the badge's way)").toBe("menuitem")
+    await page.keyboard.press("Escape")
+    expect(await focusOn(page), "focus back on the badge, which opened it").toBe("badge")
+  })
+})
+
+/** 11. the account row under Master the game's card keeps its rest boxes (R4) */
+for (const [label, viewport, touch] of [["1440x900 by mouse", { width: 1440, height: 900 }, false]] as const) {
+  test.describe(`the account row under the card, ${label}`, () => {
+    test.use(touch ? { viewport, hasTouch: true, isMobile: true } : { viewport })
+    test(`the account row keeps its rest boxes with Master the game's card open from the slab (${label})`, async ({ page }) => {
+      const j = journey(page)
+      await j.boot("/")
+      await page.waitForFunction(() => !!(window as any).__neural?._progressLoaded)
+      const press = async (sel: string, what: string) => {
+        const at = await page.evaluate((s) => {
+          const el = document.querySelector(s) as HTMLElement | null
+          if (!el) return null
+          const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, top = document.elementFromPoint(x, y)
+          return top && (top === el || el.contains(top)) ? { x, y } : null
+        }, sel)
+        expect(at, `${what}: its centre is on screen and nothing covers it`).not.toBeNull()
+        if (touch) await page.touchscreen.tap(at!.x, at!.y); else await page.mouse.click(at!.x, at!.y)
+      }
+      /** the row's boxes to a tenth of a pixel: the badge, the guest's link and its text (a range over it), the cog */
+      const row = () => page.evaluate(() => {
+        const b = (r: DOMRect) => [r.left, r.top, r.width, r.height].map((v) => Math.round(v * 10) / 10)
+        const cta = document.querySelector(".ngSignupCta") as HTMLElement, rg = document.createRange(); rg.selectNodeContents(cta)
+        return { badge: b(document.querySelector(".ngAcctChip")!.getBoundingClientRect()), link: b(cta.getBoundingClientRect()), text: b(rg.getBoundingClientRect()),
+          cog: b(document.querySelector(".ng-you-cog")!.getBoundingClientRect()) }
+      })
+      await press(".ng-logo", "the drawer icon")
+      await expect.poll(() => paneShown(page), { message: "premise: the drawer is open" }).toBe(true)
+      await expect(page.locator(".ngSignupCta"), "premise: a guest's link in the account row").toBeVisible()
+      const rest = await row()
+      expect([rest.link[3], rest.cog[3]], "premise: at rest the link is 16 px tall and the cog 34").toEqual([16, 34])
+      await press('[data-goal-slab] [data-b="due"]', "the goal slab")
+      await expect(page.locator(".ng-drill[data-practice-page]"), "premise: the slab opened Master the game").toHaveCount(1)
+      await expect(page.locator(".ngSignupCta"), "premise: the link is still there").toBeVisible()
+      const card = await row()
+      test.info().annotations.push({ type: "measured", description: JSON.stringify({ rest, card }) })
+      expect(card, "the badge, the link, its text and the cog where they were at rest").toEqual(rest)
+      expect(card.link[1] + card.link[3], "the link's box inside the screen").toBeLessThanOrEqual(viewport.height)
     })
   })
 }
