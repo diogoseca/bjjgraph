@@ -20,15 +20,21 @@ import { resolve } from "node:path"
  * back on the map alone (U137 a). Note 2's step-aside went with the bar's place in the index's column; at the bottom right what
  * puts the bar away for want of room is the column of a narrower screen, and with room again it comes back. A share cue stands
  * in the same corner on a computer, so the legend stands above it.
+ * CLAIMS CHANGED (WINFADE, owner 2026-12-15, before the release: "it should fade out after 3s when other elements are shown like any
+ * article things", then "any article sections"; winbar-fade.spec.ts): beside any section of a node's page the bar fades 3 s after
+ * its own last value or its coming into view. So past the key's 3 s with a page up it is no longer read as ON SCREEN: what M3 and
+ * WINBAR1 decide is read (not AWAY, where it is clear of the column), and the screen must show exactly the fade's decision of the
+ * same frame (`besidePage`). On the map alone nothing fades it, and it is still read as staying on screen (STAYS).
  *
  * THE CLAIMS, by mouse and by touch:
  *  - the legend stands at the bottom right, right-aligned (the key and the bar end at its right edge), and shows on arrival;
  *  - in its first 3 s the key shows on the map alone and is hidden while a node's card, film or article is on screen
  *    (`_mapAlone`), on a page whose article is alone on screen too (a Principle by its URL); past 3 s of frames the key is
  *    hidden, and it stays hidden: on the map alone again, and after a resize;
- *  - the win bar stays past the key's 3 s: on the map, on a node's page beside the index, on the map alone again (at 768, where
- *    it was away under the column); where a narrower screen puts it under the column it is away, the film's seat row keeping the
- *    figure, and with room again it comes back; over a share cue it stands 12px above it, and stays through the first landing;
+ *  - the win bar stays past the key's 3 s: on the map, on the map alone again (at 768, where it was away under the column); on a
+ *    node's page beside the index it is not put away (and shows or has faded by its own 3 s, WINFADE); where a narrower screen
+ *    puts it under the column it is away, the film's seat row keeping the figure, and with room again it comes back; over a share
+ *    cue it stands 12px above it, and is not put away through the first landing;
  *  - the legend never meets the index; every index row stays reachable (1440x560 by wheel, 1366x560 by a finger's drag) and
  *    answers its press.
  *  - the search icon is a 44px target under the drawer button, in its column (v1.401.0, the owner's lab "medal" #30: at the
@@ -74,6 +80,14 @@ const barStays = async (page: Page) => {
   return page.evaluate(() => { const b = document.querySelector(".ng-winbar") as HTMLElement; return { away: b.hasAttribute("data-away"), visibility: getComputedStyle(b).visibility } })
 }
 const STAYS = { away: false, visibility: "visible" }
+/** BESIDE A PAGE (WINFADE, header): the bar's decisions (away, faded) from one moment, then its computed visibility once the slowest
+ *  fade is over, no frame in between. `shownOrFaded` is what that read must be: not away, and hidden exactly when faded. */
+const besidePage = async (page: Page) => {
+  const d = await page.evaluate(() => { const b = document.querySelector(".ng-winbar") as HTMLElement; return { away: b.hasAttribute("data-away"), faded: b.hasAttribute("data-faded") } })
+  await page.waitForTimeout(700)
+  return { ...d, visibility: await page.evaluate(() => getComputedStyle(document.querySelector(".ng-winbar")!).visibility) }
+}
+const shownOrFaded = (b: { faded: boolean }) => ({ away: false, visibility: b.faded ? "hidden" : "visible" })
 /** THE BAR'S DECISION AND ITS PREMISE FROM ONE FRAME (LEGEND1, PR #513's L-R3-2; dev's own e2e-full red, 9 Dec 2026). The bar's
  *  away is written at the top of a frame (`updateUiShift`), so a page that comes up after it, by wall time (the opening's landing
  *  card waits for the reader to adopt its rows), is decided on the NEXT frame. Measured at 768 by touch on dev 64f06db2e: past
@@ -86,7 +100,7 @@ const barRead = async (page: Page) => {
     const a = (window as W).__neural
     a.advance(50)
     const b = document.querySelector(".ng-winbar") as HTMLElement, g = document.querySelector("[data-reader-body]")?.getBoundingClientRect(), r = b.getBoundingClientRect()
-    return { away: b.hasAttribute("data-away"), alone: a._mapAlone() as boolean, under: !!g && g.width > 0 && r.left < g.right && r.right > g.left }
+    return { away: b.hasAttribute("data-away"), faded: b.hasAttribute("data-faded"), alone: a._mapAlone() as boolean, under: !!g && g.width > 0 && r.left < g.right && r.right > g.left }
   })
   await page.waitForTimeout(700)
   return { ...at, visibility: await page.evaluate(() => getComputedStyle(document.querySelector(".ng-winbar")!).visibility) }
@@ -130,12 +144,12 @@ for (const [width, height, touch] of [[1440, 900, false], [768, 1024, true]] as 
       // decides, away exactly where the bar falls under the reader's column. At 1440 it never does, so the bar stays there either way.
       // Which branch ran is printed, so a run where the map was never alone is counted, not silent.
       const read = await barRead(page)
-      console.log(`[legend-search] past the key's 3 s at ${width}: ${read.alone ? "the map alone, the bar STAYS" : `a page up, WINBAR1 (under the column: ${read.under})`}`)
+      console.log(`[legend-search] past the key's 3 s at ${width}: ${read.alone ? "the map alone, the bar STAYS" : `a page up, WINBAR1 (under the column: ${read.under}), WINFADE (faded: ${read.faded})`}`)
       if (read.alone) expect({ away: read.away, visibility: read.visibility }, "past the key's 3 s the win bar stays (the map alone: PR #513 M3, information, not legend)").toEqual(STAYS)
       else {
         if (width >= 1000) expect(read.under, "premise: at 1440 the bar never falls under the reader's column").toBe(false)
-        expect({ away: read.away, visibility: read.visibility }, `past the key's 3 s the win bar stays except under the reader's column (a page up: WINBAR1 decides; under the column: ${read.under})`)
-          .toEqual({ away: read.under, visibility: read.under ? "hidden" : "visible" })
+        expect({ away: read.away, visibility: read.visibility }, `past the key's 3 s the win bar stays except under the reader's column (a page up: WINBAR1 decides; under the column: ${read.under}; and WINFADE's own 3 s: faded ${read.faded})`)
+          .toEqual({ away: read.under, visibility: read.under || read.faded ? "hidden" : "visible" })
       }
       // a landing: the bar stays where it is clear of the reader's grid (1440, beside the index) and is away where it falls under
       // it (768), measured from the boxes (WINBAR1, owner 2026-11-11; winbar-fold.spec.ts pins the 768 half)
@@ -145,8 +159,15 @@ for (const [width, height, touch] of [[1440, 900, false], [768, 1024, true]] as 
       const landed = await legend(page)
       expect(landed.card || landed.article, `premise: the node's card or article is on screen ${JSON.stringify(landed)}`).toBe(true)
       expect(await under(page), "premise: the bar falls under the grid at 768 and not at 1440").toBe(width < 1000)
-      if (width < 1000) await expect(page.locator(".ng-winbar"), "under the column the win bar is away").toBeHidden()
-      else expect(await barStays(page), "the win bar stays").toEqual(STAYS)
+      if (width < 1000) {
+        await expect.poll(async () => { await frame(j); return page.locator(".ng-winbar").getAttribute("data-away") }, { message: "under the column the win bar is away (its decision, `data-away`: since WINFADE a faded bar is hidden too, so visibility alone no longer tells)" }).toBe("")
+        await expect(page.locator(".ng-winbar"), "under the column the win bar is away").toBeHidden()
+      }
+      else {
+        const b = await besidePage(page)
+        console.log(`[legend-search] landed at ${width}: WINFADE faded ${b.faded}`)
+        expect({ away: b.away, visibility: b.visibility }, "the win bar stays beside the index: not away (WINBAR1), shown unless its own 3 s faded it (WINFADE)").toEqual(shownOrFaded(b))
+      }
       // A patch earned at this landing shows its notice at the top; put it away first, so no tap below lands on it.
       const reward = await page.evaluate(() => { const b = document.querySelector("[data-reward-close]"), r = b?.getBoundingClientRect(); return r && r.width ? [r.left + r.width / 2, r.top + r.height / 2] as [number, number] : null })
       if (reward) { if (touch) await page.touchscreen.tap(...reward); else await page.mouse.click(...reward); await j.advance(600); await j.readerLayoutSettled() }
@@ -192,7 +213,8 @@ test.describe("a page on arrival, 1440 by mouse", () => {
     expect(toc, "the legend never meets the index").toEqual({ meets: false })
     await j.advance(3200)
     await expect.poll(() => page.evaluate(() => (window as W).__neural.legendRef.current.hasAttribute("data-gone")), { message: "premise: past 3 s, the key is gone" }).toBe(true)
-    expect(await barStays(page), "past the key's 3 s the bar stays on the page (PR #513 M3)").toEqual(STAYS)
+    const past = await besidePage(page)
+    expect({ away: past.away, visibility: past.visibility }, `past the key's 3 s the bar stays on the page (PR #513 M3): not away, shown unless its own 3 s faded it (WINFADE: faded ${past.faded})`).toEqual(shownOrFaded(past))
     await expect.poll(() => page.locator(".ng-winbar [data-legend-win]").getAttribute("data-win-chance"), { message: "premise: the bar's number is worked out", timeout: 60_000 }).toMatch(/\d/)
     const fig = await seatFigure(page)
     expect(fig.seat, "the bar and the film's seat row print the same figure").toBe(fig.bar.replace(/%/g, ""))
@@ -224,10 +246,13 @@ test.describe("1440, by mouse", () => {
     await j.readerLayoutSettled(); await frame(j)
     await j.advance(3200); await settle(j)
     expect(await under(page), "premise: at 1440x900 the bar is clear of the grid").toBe(false)
-    expect(await barStays(page), "with room, past the key's 3 s, the bar shows").toEqual(STAYS)
+    const roomy = await besidePage(page)
+    expect({ away: roomy.away, visibility: roomy.visibility }, `with room, past the key's 3 s, the bar shows: not away, shown unless its own 3 s faded it (WINFADE: faded ${roomy.faded})`).toEqual(shownOrFaded(roomy))
     await page.setViewportSize({ width: 1024, height: 900 }); await settle(j)
     expect(await under(page), "premise: at 1024x900 the bar falls under the grid").toBe(true)
-    await expect.poll(async () => { await frame(j); return bar(page) }, { message: "where the column takes its room, the bar steps aside" }).toBe("hidden")
+    // WINFADE: past its 3 s beside the page the bar is faded already, so the step aside is read as its decision (`data-away`) with
+    // the visibility; read by visibility alone, bar-never-away survived the replay on the WINFADE build
+    await expect.poll(async () => { await frame(j); return [await page.locator(".ng-winbar").getAttribute("data-away"), await bar(page)] }, { message: "where the column takes its room, the bar steps aside" }).toEqual(["", "hidden"])
     await expect.poll(() => page.locator(".ng-winbar [data-legend-win]").getAttribute("data-win-chance"), { message: "premise: the bar's number is worked out", timeout: 60_000 }).toMatch(/\d/)
     const fig = await seatFigure(page)
     expect(fig.seat, "the film's seat row keeps the figure while the bar is away").toBe(fig.bar.replace(/%/g, ""))
@@ -425,7 +450,8 @@ for (const [width, height, touch] of [[1440, 900, false], [390, 844, true]] as [
         await expect.poll(async () => { await j.advance(500); return page.evaluate(() => { const a = (window as W).__neural, el = a._reader?.articleEl as HTMLElement | undefined; return !!el?.isConnected && getComputedStyle(el).visibility === "visible" && !a._mapAlone() }) },
           { timeout: 30_000, message: "premise: the first landing, its article on screen" }).toBe(true)
         await j.advance(4500)
-        expect(await barStays(page), `${width}x${height}: after the first landing the bar stays over the cue`).toEqual(STAYS)
+        const landed = await besidePage(page)
+        expect({ away: landed.away, visibility: landed.visibility }, `${width}x${height}: after the first landing the bar stays over the cue: not away, shown unless its own 3 s faded it (WINFADE: faded ${landed.faded})`).toEqual(shownOrFaded(landed))
       }
     })
   })

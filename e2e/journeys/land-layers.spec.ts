@@ -363,6 +363,7 @@ test("the measured reader and shelf reserve the final paragraph's space", async 
   // premise "the phone has bottom controls under the column" and "the article ends above the screen's bottom" are REPLACED: any
   // visible control under the column is still cleared, and with none the article runs to the bottom edge.
   await j.advance(50)   // the legend's writer runs on a pumped frame; `visibility` turns 0.3s after `data-away`
+  await expect(page.locator(".ng-winbar"), "WINBAR1: under the column the win bar is away (its decision, `data-away`: since WINFADE a faded bar is hidden too, so visibility alone no longer tells)").toHaveAttribute("data-away", "")
   await expect(page.locator(".ng-winbar"), "WINBAR1: under the column the win bar is away").toBeHidden()
   const boxes = await page.evaluate(() => {
     const a = (window as any).__neural, r = document.querySelector("[data-reader]")!.getBoundingClientRect()

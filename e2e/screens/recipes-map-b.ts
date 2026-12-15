@@ -135,6 +135,22 @@ export const recipes: Record<string, Recipe> = {
         if (live.away && !/\d/.test(roam.label)) unreachable(`at 390x631 the live decision's bar is away under the reader's column (${JSON.stringify(live)}); `
           + `on the map alone it is back but the decision is closed with the page, so it reads "${roam.label}" with no number (${JSON.stringify(roam)})`)
       }
+      // WINFADE (owner, 2026-12-15; winbar-fade.spec.ts): beside the page the bar shows for 3 s after its value (or its coming into
+      // view), then fades. A bar the landing's pumps already faded comes back with the next decision's number: one move to another
+      // position, every draw that could end the exchange early rigged (CLAUDE.md 6.3); the shot is then taken inside its 3 s.
+      if (!c.touch && await c.page.evaluate(() => document.querySelector(".ng-winbar")!.hasAttribute("data-faded"))) {
+        await j.rig("resolve", [0]); await j.rig("outcome", Array(32).fill(0)); await j.rig("opp-finish", [0.99])
+        const was = await c.page.locator(".ng-winbar [data-legend-win]").getAttribute("data-win-chance")
+        const move = await c.page.evaluate(() => {
+          const a = (window as W).__neural, dealt = (a.optionIdxs || []).map((i: number) => a.nodes[i].t)
+          return ["Mount to Knee on Belly", "Mount to 3-4 Mount", "Mount to S-Mount"].find(t => dealt.includes(t)) ?? null
+        })
+        if (!move) throw new Error("no move to another position in the hand")
+        await j.pick(move); await j.nextHand(30000)
+        await expect.poll(async () => { await j.advance(50); return c.page.locator(".ng-winbar [data-legend-win]").getAttribute("data-win-chance") },
+          { timeout: 60_000, message: "the next decision's number is worked out" }).not.toBe(was)
+        await dismissRewards(c)
+      }
       await expect.poll(async () => { await j.advance(50); return c.page.evaluate(() => { const b = document.querySelector(".ng-winbar") as HTMLElement; return !b.hasAttribute("data-away") && getComputedStyle(b).visibility === "visible" && /\d/.test(b.querySelector("[data-legend-win]")?.getAttribute("data-win-chance") || "") }) },
         { timeout: 30_000, message: "the bar shows, with its number" }).toBe(true)
     },
@@ -562,60 +578,13 @@ async function untilAnnounced(c: Ctx, re: RegExp, capMs = 20_000) {
 const closeDrawer = async (c: Ctx) => {
   if (await c.page.evaluate(() => !!(window as W).__neural.deckShown)) await press(c, ".ng-explorer-close", "close the drawer")
 }
-/** Save a received class the way the recipient does: wide, the open drawer's Save; phone, Class ▸ first. */
+/** Save a received class the way the recipient does: wide, the open drawer's Save; phone, Class ▸ first. Save is pressed where
+ *  the class opens, nothing scrolled: SCREENS1 found it under the drawer's account foot at 390x631 (its centre at y 621), and
+ *  since GALLERY2 (v1.401.1) the class's actions sit under its title, so a thumb reaches it there too (pinned by
+ *  e2e/journeys/share-save-reach.spec.ts). steadyHit refuses a point another element owns, so the old fault fails here. */
 async function saveArrival(c: Ctx) {
   if (!(await c.page.evaluate(() => !!(window as W).__neural.deckShown))) await press(c, '[data-share-open="class"]', "Class ▸")
-  // FOUND (SCREENS1): at 390x631 the drawer opens the shared class with Save's centre at y 621, under the sticky account
-  // footer (.ng-acctwrap owns that point), so a phone player must scroll the drawer before Save can be pressed. A player
-  // scrolls: bring it to the middle of its scroller, then press it where it is drawn.
-  const save = c.page.locator("[data-shared-save]").filter({ visible: true }).first()
-  // a player SCROLLS: a real scroll gesture (a finger's swipe on touch, the wheel on a mouse) inside the drawer's list, up
-  // by the drawer's height, so Save comes up past the account footer if the list lets it
-  // the list that holds Save, once it can scroll (the drawer is still laying out its rows for a moment after it opens);
-  // the swipe starts 100 px below the list's top, well clear of the account footer, where a thumb would start it
-  let lst: { x: number; y: number; before: number | null } = { x: 0, y: 0, before: null }
-  for (let k = 0; k < 15 && lst.before === null; k++) {
-    lst = await save.evaluate((el: HTMLElement) => {
-      let sc: HTMLElement | null = el.parentElement
-      while (sc && !(sc.scrollHeight > sc.clientHeight + 1 && /(auto|scroll)/.test(getComputedStyle(sc).overflowY))) sc = sc.parentElement
-      if (!sc) return { x: 0, y: 0, before: null }
-      const r = sc.getBoundingClientRect()
-      return { x: r.left + r.width / 2, y: r.top + 100, before: sc.scrollTop }
-    })
-    if (lst.before === null) { await c.page.waitForTimeout(200); await c.j.advance(100) }
-  }
-  if (lst.before === null) throw new Error("Save sits in no list that scrolls")
-  // question-off-screen.spec.ts's finger: `Input.synthesizeScrollGesture` scrolls nothing in headless Chromium (that spec
-  // measured it), a CDP touch drag held still before the lift does. On a mouse, the wheel at the same point.
-  if (c.touch) {
-    const cdp = await c.page.context().newCDPSession(c.page)
-    const t = (type: string, y?: number) => cdp.send("Input.dispatchTouchEvent", { type, touchPoints: y == null ? [] : [{ x: Math.round(lst.x), y }] })
-    await t("touchStart", Math.round(lst.y) + 250)
-    for (let i = 1; i <= 12; i++) { await t("touchMove", Math.round(lst.y) + 250 - (i * 250) / 12); await c.page.waitForTimeout(16) }
-    await c.page.waitForTimeout(150)
-    await t("touchEnd")
-  } else {
-    await c.page.mouse.move(lst.x, lst.y); await c.page.mouse.wheel(0, 400)
-  }
-  await c.page.waitForTimeout(300); await c.j.advance(200); await c.page.waitForTimeout(200)
-  // what a thumb can reach: the part of Save no other element owns, sampled down its vertical centre line
-  const reach = await save.evaluate((el: HTMLElement) => {
-    const r = el.getBoundingClientRect(), x = r.left + r.width / 2, free: number[] = []
-    for (let y = Math.ceil(r.top) + 1; y < r.bottom - 1; y += 2) { const t = document.elementFromPoint(x, y); if (t && (t === el || el.contains(t))) free.push(y) }
-    let sc: HTMLElement | null = el.parentElement
-    while (sc && !(sc.scrollHeight > sc.clientHeight + 1 && /(auto|scroll)/.test(getComputedStyle(sc).overflowY))) sc = sc.parentElement
-    const foot = document.querySelector(".ng-acctwrap")?.getBoundingClientRect()
-    return { x, top: r.top, bottom: r.bottom, free, footTop: foot ? foot.top : null,
-      scroller: sc ? { top: sc.scrollTop, max: sc.scrollHeight - sc.clientHeight, cls: String(sc.className).slice(0, 30) } : null }
-  })
-  if (reach.free.length * 2 < reach.bottom - reach.top - 4) {
-    const s = reach.scroller
-    console.log(`[screens] FINDING ${c.row.id} ${c.size}: after a ${c.touch ? "swipe" : "wheel"} up (the list was at ${lst.before}), Save spans y ${Math.round(reach.top)}-${Math.round(reach.bottom)}, the account footer starts at ${reach.footTop == null ? "?" : Math.round(reach.footTop)}; ${reach.free.length * 2} px of it can be pressed; its scroller ${s ? `${s.cls} is at ${Math.round(s.top)} of ${Math.round(s.max)}` : "is none"}`)
-  }
-  if (!reach.free.length) throw new Error(`Save cannot be pressed anywhere: ${JSON.stringify(reach)}`)
-  const y = reach.free[Math.floor(reach.free.length / 2)]
-  if (c.touch) await c.page.touchscreen.tap(reach.x, y); else await c.page.mouse.click(reach.x, y)
-  await c.j.advance(300)
+  await steadyHit(c, "[data-shared-save]", "Save")
   const n = await pumpUntil(c, 200, 4_000, async () => { const k = await c.page.evaluate(() => Object.keys((window as W).__neural.lists || {}).length); return k >= 1 ? k : null }, "the class is saved: no list after Save")
   expect(n, "the class is saved, once").toBe(1)
 }

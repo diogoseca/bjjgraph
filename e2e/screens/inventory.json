@@ -87,8 +87,8 @@
    "route": "visible",
    "routeNote": "",
    "viewport": "both",
-   "notes": "away under the reader's column (WINBAR1) and in a study roll",
-   "marker": ".ng-winbar:not([data-away]) [data-legend-win][data-win-chance]"
+   "notes": "away under the reader's column (WINBAR1) and in a study roll; beside a page it fades 3 s after its value (WINFADE)",
+   "marker": ".ng-winbar:not([data-away]):not([data-faded]) [data-legend-win][data-win-chance]"
   },
   {
    "id": "top-left-buttons",
@@ -2359,18 +2359,18 @@
   {
    "id": "study-deck-placeholder",
    "area": "Practice and study",
-   "name": "Study deck placeholder: 'Flashcards for this … are being authored.'",
-   "reach": "Open a deck with no cards.",
-   "needs": "A deck with no authored cards.",
+   "name": "Study deck with no cards in hand: 'Loading N cards…' while its deck downloads ('Couldn't load these cards' if it fails, 'being authored' only for a deck with no cards)",
+   "reach": "Open a deck whose cards have not been fetched yet.",
+   "needs": "A deck not yet fetched (its chunk held).",
    "drawnBy": "app.src.jsx:renderDrill",
    "openers": [
     "app.src.jsx:openStudy"
    ],
    "route": "visible",
-   "routeNote": "Needs an uncarded technique.",
+   "routeNote": "Every deck opened cold passes through it.",
    "viewport": "both",
-   "notes": "",
-   "proof": "no data-* marker (text only)"
+   "notes": "GALLERY2 (v1.401.1): it said 'being authored' while the deck was only loading.",
+   "marker": ".ng-drill [data-drill-deck-state]"
   },
   {
    "id": "study-deck-done",
@@ -3943,22 +3943,6 @@
    "expectText": "Could not unsubscribe"
   },
   {
-   "id": "ping-json",
-   "area": "Pages Functions",
-   "name": "/ping spike JSON",
-   "reach": "Type bjjgraph.org/ping",
-   "needs": "Pages Function runtime",
-   "drawnBy": "functions/ping.js",
-   "openers": [],
-   "route": "url-only",
-   "routeNote": "robots.txt disallows /ping; nothing links to it",
-   "viewport": "both",
-   "notes": "A v1.77.0 spike its own header says to delete once answered; still deployed and still routed by _routes.json.",
-   "proof": "JSON key \"spike\": \"pages-functions-at-repo-root\"",
-   "url": "/ping",
-   "expectText": "spike"
-  },
-  {
    "id": "allowance-wall",
    "area": "Pages Functions",
    "name": "Article held back: 'This page is part of this month's free pages.'",
@@ -4288,7 +4272,7 @@
    "route": "url-only",
    "routeNote": "Machine-facing",
    "viewport": "both",
-   "notes": "Disallows /dev/, /l/, /l.html, /l-manifest.json, /unsubscribe, /ping.",
+   "notes": "Disallows /dev/, /l/, /l.html, /l-manifest.json, /unsubscribe.",
    "proof": "\"Content-Signal: search=yes, ai-input=yes\"",
    "url": "/robots.txt"
   },
