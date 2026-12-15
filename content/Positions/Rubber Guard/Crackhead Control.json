@@ -183,7 +183,7 @@
     ],
     "flashcards": [
       {
-        "question": "Crackhead defense: what arm habit avoids offering an easy isolation between the high legs?",
+        "question": "Crackhead defense: what arm habit avoids an easy isolation?",
         "answer": "Avoid extending an arm between the high legs where it can be isolated.",
         "answer_line": "Keep the elbows bent and close",
         "distractors": {
@@ -194,7 +194,8 @@
           "trap": [
             "Lock elbows to lift the leg clinch"
           ]
-        }
+        },
+        "id": "e1241173"
       },
       {
         "question": "Crackhead defense: what does a second leg rising behind your head add?",
@@ -211,7 +212,7 @@
         }
       },
       {
-        "question": "Crackhead defense: before the upper clinch closes, where can you establish a useful early frame?",
+        "question": "Crackhead defense: where do you build an early frame before it closes?",
         "answer": "Build a balanced base and an early hip frame before the high clinch closes.",
         "answer_line": "At the hip line with a balanced base",
         "distractors": {
@@ -222,10 +223,11 @@
           "trap": [
             "Outside the thigh, elbow flared"
           ]
-        }
+        },
+        "id": "58dedc54"
       },
       {
-        "question": "Crackhead defense: what comes before standing tall or extracting an arm?",
+        "question": "Crackhead defense: what comes before standing tall or freeing an arm?",
         "answer": "Undo the high-leg connection before attempting to stand tall or extract an arm.",
         "answer_line": "Loosen the high-leg enclosure",
         "distractors": {
@@ -236,10 +238,11 @@
           "trap": [
             "Turn shoulders with wrists fixed"
           ]
-        }
+        },
+        "id": "bd501f88"
       },
       {
-        "question": "Crackhead defense: why is a forceful stack a poor answer to the high clinch?",
+        "question": "Crackhead defense: what is the risk of a forceful stack?",
         "answer": "Do not answer the clinch by driving the partner onto the neck.",
         "answer_line": "It loads their neck but may hold you",
         "distractors": {
@@ -250,10 +253,11 @@
           "trap": [
             "Stacking forces the knee hug open"
           ]
-        }
+        },
+        "id": "08ad4855"
       },
       {
-        "question": "Crackhead defense: when is ordinary guard passing a reasonable next phase?",
+        "question": "Crackhead defense, top: when can you start ordinary guard passing?",
         "answer": "Begin ordinary guard passing once the shoulders and arms are free of the high enclosure.",
         "answer_line": "Once shoulders and arms are clear",
         "distractors": {
@@ -264,10 +268,11 @@
           "trap": [
             "Before clearing either high leg"
           ]
-        }
+        },
+        "id": "03e51095"
       },
       {
-        "question": "Crackhead defense: which first control supports the opponent adding the second leg?",
+        "question": "Crackhead defense: which control lets them add the second leg?",
         "answer": "The bottom player keeps the opponent close with a Mission Control leg and hand connection.",
         "answer_line": "Mission Control shin-and-hand hold",
         "distractors": {
@@ -278,10 +283,11 @@
           "trap": [
             "Knee shield and foot on the hip"
           ]
-        }
+        },
+        "id": "2598b91c"
       },
       {
-        "question": "Crackhead defense: why does a high two-leg clinch not necessarily mean Dead Orchard is complete?",
+        "question": "Crackhead: why isn't a high two-leg clinch always Dead Orchard?",
         "answer": "This is a facing guard configuration. Unlike the basic Invisible Collar path, it does not require first clearing an arm to the mat and clearing the neck; unlike Dead Orchard, it does not define a completed both-arm leg triangle.",
         "answer_line": "Both shoulders need the leg triangle",
         "distractors": {
@@ -292,7 +298,8 @@
           "trap": [
             "High shin and overhook form the trap"
           ]
-        }
+        },
+        "id": "2f496e50"
       }
     ],
     "clips": []
@@ -477,7 +484,7 @@
     ],
     "flashcards": [
       {
-        "question": "Crackhead entry: what should be established before your second leg rises?",
+        "question": "Crackhead Control: what do you set before your second leg rises?",
         "answer": "Establish the first high leg and its hand support before adding the second leg.",
         "answer_line": "Low posture; hand holds first shin",
         "distractors": {
@@ -488,10 +495,11 @@
           "trap": [
             "Wrist pull as the high shin slips"
           ]
-        }
+        },
+        "id": "aad88e2c"
       },
       {
-        "question": "Crackhead control: what is the purpose of bringing the second leg high?",
+        "question": "Crackhead Control: why bring the second leg high?",
         "answer": "Reinforce the clinch without forcing the knees beyond a comfortable hip angle.",
         "answer_line": "Reinforce the clinch behind the head",
         "distractors": {
@@ -502,10 +510,11 @@
           "trap": [
             "Shin under chin, knee hug released"
           ]
-        }
+        },
+        "id": "0989e750"
       },
       {
-        "question": "Crackhead control: what must you keep checking before claiming an arm-isolation attack?",
+        "question": "Crackhead Control: what do you check before an arm-isolation attack?",
         "answer": "Do not assume that high legs alone have isolated an arm or completed Dead Orchard.",
         "answer_line": "The position of both opposing elbows",
         "distractors": {
@@ -516,10 +525,11 @@
           "trap": [
             "Only whether the chin can rise"
           ]
-        }
+        },
+        "id": "d692ec43"
       },
       {
-        "question": "Crackhead control: how should you tighten the leg connection without levering your own knees?",
+        "question": "Crackhead Control: how do you tighten the leg connection safely?",
         "answer": "Use hip position and connected leg pressure rather than pulling the feet against fixed knees.",
         "answer_line": "Adjust hips and keep knees close",
         "distractors": {
@@ -530,7 +540,8 @@
           "trap": [
             "Spread knees while crossing feet"
           ]
-        }
+        },
+        "id": "c3181a0e"
       },
       {
         "question": "Crackhead control: how can you return to Mission Control?",
@@ -547,7 +558,7 @@
         }
       },
       {
-        "question": "Crackhead control: what should you do when the opponent compresses your upper back in a stack?",
+        "question": "Crackhead Control, they compress your upper back: what do you do?",
         "answer": "Release and frame when the opponent compresses your upper back or you cannot comfortably maintain the clinch.",
         "answer_line": "Open the clinch and rebuild frames",
         "distractors": {
@@ -558,10 +569,11 @@
           "trap": [
             "Keep neck loaded, waiting for an arm"
           ]
-        }
+        },
+        "id": "383f9de6"
       },
       {
-        "question": "Crackhead control: what keeps the opponent close while your free leg travels upward?",
+        "question": "Crackhead Control: what keeps them close while your free leg rises?",
         "answer": "The bottom player keeps the opponent close with a Mission Control leg and hand connection.",
         "answer_line": "The supported first high leg",
         "distractors": {
@@ -572,10 +584,11 @@
           "trap": [
             "Rising foot before it has connected"
           ]
-        }
+        },
+        "id": "72314e33"
       },
       {
-        "question": "Crackhead control: what does the basic entry not require before adding the second leg?",
+        "question": "Crackhead Control: what does entry not need before the second leg?",
         "answer": "This is a facing guard configuration. Unlike the basic Invisible Collar path, it does not require first clearing an arm to the mat and clearing the neck; unlike Dead Orchard, it does not define a completed both-arm leg triangle.",
         "answer_line": "Hand-to-mat trap plus neck clearance",
         "distractors": {
@@ -586,7 +599,8 @@
           "trap": [
             "Hip angle that spares a fixed knee"
           ]
-        }
+        },
+        "id": "f1119ec2"
       }
     ],
     "clips": []

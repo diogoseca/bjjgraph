@@ -9,7 +9,10 @@ const Component = new Function("DCLogic", "React", "NG_APP_VERSION", `${knowledg
   class {}, { createRef: () => ({ current: null }) }, "alias-test",
 );
 const ID = "Submissions/Rear-Naked-Choke/from-Back-Control";
+// INDEX is the per-site record the app holds; WIRE is what aliases.json ships since ROOM1 (format 2: each family's aka
+// once, its member sites under it). Serving WIRE and expecting INDEX on the node pins ngWireAliases' decode.
 const INDEX = { [ID]: { aka: [], family: { name: "Rear Naked Choke", aka: ["Mata Leão", "RNC"] } } };
+const WIRE = { sites: {}, families: [{ name: "Rear Naked Choke", aka: ["Mata Leão", "RNC"], sites: { [ID]: [] } }] };
 
 function app() {
   const a = Object.create(Component.prototype);
@@ -34,7 +37,7 @@ test("alias loading shares a versioned request, populates both seats and invalid
   assert.equal(a.nodeMatches(a.nodes[0], "mata leao"), false);
   const pending = a._ensureAliases();
   assert.equal(a._ensureAliases(), pending);
-  release({ ok: true, json: async () => INDEX });
+  release({ ok: true, json: async () => WIRE });
   assert.equal(await pending, true);
   assert.equal(await a._ensureAliases(), true);
   assert.deepEqual(requested, ["/static/neural/aliases.json?v=alias-test"]);
@@ -79,7 +82,7 @@ test("three failed attempts stop until explicit Retry and a later successful cha
   let calls = 0, healthy = false;
   t.mock.method(globalThis, "fetch", async () => {
     calls++;
-    if (healthy) return { ok: true, json: async () => INDEX };
+    if (healthy) return { ok: true, json: async () => WIRE };
     if (calls === 1) throw new Error("offline");
     if (calls === 2) return { ok: false, status: 503 };
     return { ok: true, json: async () => { throw new Error("invalid JSON"); } };
@@ -99,12 +102,21 @@ test("three failed attempts stop until explicit Retry and a later successful cha
 
 test("malformed indexes apply nothing, while unknown IDs in a valid newer index are harmless", async (t) => {
   const a = app();
-  let payload = { ...INDEX, "Positions/Bad": { aka: "not an array" } };
+  let payload = { ...WIRE, sites: { "Positions/Bad": "not an array" } };
   t.mock.method(globalThis, "fetch", async () => ({ ok: true, json: async () => payload }));
   assert.equal(await a._ensureAliases(), false);
   assert.equal(a.nodes[0].aliasMeta, undefined, "validation precedes every mutation");
   a._aliasesFailed = false;
-  payload = { ...INDEX, "Positions/New-Site": { aka: ["New alias"] } };
+  payload = { ...WIRE, sites: { "Positions/New-Site": ["New alias"] } };
   assert.equal(await a._ensureAliases(), true);
   assert.equal(a.nodeMatches(a.nodes[0], "RNC"), true);
+});
+
+test("format 1 (the per-site shape) and a site named twice are malformed bodies: nothing is applied", async (t) => {
+  for (const payload of [INDEX, { sites: { [ID]: ["x"] }, families: WIRE.families }]) {
+    const a = app();
+    t.mock.method(globalThis, "fetch", async () => ({ ok: true, json: async () => payload }));
+    assert.equal(await a._ensureAliases(), false);
+    assert.equal(a.nodes[0].aliasMeta, undefined, "validation precedes every mutation");
+  }
 });

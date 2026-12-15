@@ -56,7 +56,7 @@ description: "How to defend against Gift Wrap to Back in BJJ. Recognition cues, 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that a Gift Wrap to Back is being attempted?",
+      "name": "Gift Wrap to Back, defending: what is the earliest cue you feel?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling the attacker's near hand control your wrist and begin pushing your arm across your body toward your opposite shoulder. This arm feed is the initiating movement of the entire technique. Recognizing this pressure immediately and reacting by keeping your elbow tight and retracting your arm is the highest-percentage defensive moment in the entire sequence."
@@ -64,7 +64,7 @@ description: "How to defend against Gift Wrap to Back in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "Why is turning away the worst reaction to arm pressure from S mount bottom?",
+      "name": "S Mount bottom, arm pressure: why is turning away the worst reaction?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning away is the exact reaction the gift wrap technique requires. It simultaneously feeds your arm across your centerline (completing half the gift wrap setup) and exposes your back (completing the positional requirement for the back take). The attacker is deliberately creating arm threat pressure specifically to provoke this turning response. Facing the attacker instead denies both conditions simultaneously."
@@ -72,7 +72,7 @@ description: "How to defend against Gift Wrap to Back in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "What defensive dilemma does the Gift Wrap create, and how should you prioritize your responses?",
+      "name": "Gift Wrap defense from S Mount: which arm priority do you keep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The dilemma is that defending the arm tightly (keeping elbow clamped) creates armbar vulnerability, while allowing the arm to cross your body to avoid the armbar enables the gift wrap and back take. The priority should be keeping the elbow tight to prevent the gift wrap, because remaining in S Mount bottom with armbar threat is significantly better than conceding back control. You trade one bad position for a worse one by allowing the arm to cross."
@@ -80,7 +80,7 @@ description: "How to defend against Gift Wrap to Back in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "They have the gift wrap and are rotating around your head: what is your best defense?",
+      "name": "Gift Wrap, they rotate around your head: what is your best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Block their rotation by posting your far arm against the mat and driving your shoulder into their path to prevent them from clearing your shoulder. Simultaneously hip escape toward their legs to create distance. If you can stall the rotation long enough, the attacker may need to reset or switch attacks. Accepting that stripping the grip is unlikely at this point and focusing on positional defense gives you the best chance of recovery."
@@ -88,7 +88,7 @@ description: "How to defend against Gift Wrap to Back in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "How can you recover half guard during the Gift Wrap to Back transition?",
+      "name": "Gift Wrap to Back, defending: how do you recover half guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Time your bridge and hip escape to coincide with the attacker's rotation, when their hips momentarily lift off your body as they walk around your head. Bridge explosively while hip escaping toward their legs, then insert your top knee between your bodies to establish half guard entanglement. The key is directional escape toward their legs combined with the bridge, not just bridging upward."

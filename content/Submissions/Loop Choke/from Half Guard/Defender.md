@@ -56,7 +56,7 @@ description: "How to defend the Loop Choke from Half Guard Bottom in BJJ. Recogn
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest and most effective moment to defend the Loop Choke from Half Guard?",
+      "name": "Loop Choke, half guard defense: when is the best time to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most effective defensive moment is when the attacker first reaches for the far collar, before establishing the deep four-finger grip. At this stage, simply using your near-side hand to block the collar opening and protecting with a tucked chin can prevent the entire attack from developing. Once the deep grip is established past the trachea, every subsequent defensive action becomes harder because the attacker can use the existing grip as an anchor. If the deep grip is established, the next critical window is before the collar threads under the chin—once threaded and the attacker sprawls, the defense becomes an emergency escape rather than a prevention."
@@ -64,7 +64,7 @@ description: "How to defend the Loop Choke from Half Guard Bottom in BJJ. Recogn
     },
     {
       "@type": "Question",
-      "name": "When should you tap to the Loop Choke from Half Guard rather than continue attempting to escape?",
+      "name": "Loop Choke from Half Guard: when do you tap instead of keep escaping?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You should tap immediately when you feel bilateral compression on both carotid arteries with the collar loop fully established under your chin and the attacker committed to the sprawl finish. Once the loop is closed with the attacker's body weight creating tightening distance, unconsciousness can occur within 8-12 seconds. There is no safe escape window from a properly locked loop choke with full sprawl pressure. Continuing to resist risks loss of consciousness, which is far more dangerous than tapping and resetting. In training, always err on the side of tapping early—every choke defense drill starts from prevention, not from escaping a fully locked submission."
@@ -72,7 +72,7 @@ description: "How to defend the Loop Choke from Half Guard Bottom in BJJ. Recogn
     },
     {
       "@type": "Question",
-      "name": "Why is coming up for the underhook dangerous when they already have a deep collar grip?",
+      "name": "Half Guard, deep collar grip: why is the underhook risky?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Coming up for the underhook extends your neck forward and lifts your chin away from your chest, creating the exact space under the jaw that the attacker needs to thread the collar. Your forward motion drives your neck into the collar loop, and the momentum of coming up makes it difficult to retract once the collar slides under your chin. Essentially, the underhook attempt becomes the trigger mechanism for the choke—the attacker waits for this specific movement before threading. You must check for and address the collar grip before initiating any underhook attempt, or modify your guard game to use techniques that do not require extending the neck."
@@ -80,7 +80,7 @@ description: "How to defend the Loop Choke from Half Guard Bottom in BJJ. Recogn
     },
     {
       "@type": "Question",
-      "name": "How does closing guard neutralize the Loop Choke from Half Guard even after the collar is threaded?",
+      "name": "Loop Choke from Half Guard, collar in: how does closing guard stop it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Closing full guard around the attacker's hips eliminates the sprawl—the primary finishing mechanism of the loop choke from half guard. The sprawl requires the attacker to drive their hips away from the defender to create the distance that tightens the collar loop. With guard closed, the attacker's hips are locked against the defender's body, preventing any distance creation. While the collar may still be threaded under the chin, without the sprawl the attacker cannot generate sufficient tightening force to complete the choke. This buys time to work on stripping the collar grip from the relative safety of closed guard, where the defender has better control and more defensive options."
@@ -88,7 +88,7 @@ description: "How to defend the Loop Choke from Half Guard Bottom in BJJ. Recogn
     },
     {
       "@type": "Question",
-      "name": "What body positioning best prevents the loop choke from being started on you in half guard bottom?",
+      "name": "Half Guard, defending: how do you stop the Loop Choke early?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal defensive position combines a strongly tucked chin pressed toward your chest, your near-side hand actively protecting the collar opening on the side the attacker will target, elbows tight to your ribs, and constant lateral hip movement to prevent the attacker from settling crossface pressure. Use a knee shield or butterfly hook to maintain distance and prevent the attacker from collapsing their chest weight onto you, which facilitates collar access. Before any offensive movement from half guard bottom, verify the attacker's grip situation—if they have a deep collar grip, address it with grip stripping before initiating underhooks or sweeps."

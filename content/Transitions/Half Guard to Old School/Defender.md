@@ -56,7 +56,7 @@ description: "How to defend and prevent the Transition to Old School in BJJ half
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that the Transition to Old School is being initiated?",
+      "name": "Half Guard top: what is the earliest cue they're going Old School?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling the bottom player's foot hook behind your trapped ankle and their legs beginning to triangle into the figure-four lockdown configuration. This is the foundational control of the entire Old School system, and recognizing it immediately gives you the maximum defensive window. Before they can pump, thread an underhook, or establish head control, you should already be deploying your whizzer, crossface, and wide base posting."
@@ -64,7 +64,7 @@ description: "How to defend and prevent the Transition to Old School in BJJ half
     },
     {
       "@type": "Question",
-      "name": "Why is it counterproductive to explosively pull your trapped leg out of the lockdown?",
+      "name": "Half Guard top, lockdown: why does ripping your leg out backfire?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The lockdown is mechanically designed to exploit exactly this reaction. When you explosively extend or pull your leg, you create the hip extension and forward weight shift that the bottom player needs to execute the Old School Sweep or Electric Chair transition. The explosive motion also momentarily compromises your base and upper body control, creating windows for the underhook. Instead, free the leg through gradual ankle manipulation and hip pressure changes while maintaining upper body defensive structure."
@@ -72,7 +72,7 @@ description: "How to defend and prevent the Transition to Old School in BJJ half
     },
     {
       "@type": "Question",
-      "name": "What defensive structure should you establish immediately upon recognizing the lockdown?",
+      "name": "Half Guard top, they get the lockdown: what defense do you set first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Deploy three simultaneous defensive measures: 1) Thread a deep whizzer under the bottom player's near-side arm to prevent underhook establishment, 2) Drive heavy crossface pressure with your opposite shoulder into their jaw to turn their head and prevent them from turning to their side, 3) Post your free leg wide with knee angled out for maximum base stability against pump-induced weight shifts. This three-point defense must be established within 2-3 seconds of lockdown recognition."
@@ -80,7 +80,7 @@ description: "How to defend and prevent the Transition to Old School in BJJ half
     },
     {
       "@type": "Question",
-      "name": "How should you counter the bottom player's lockdown pumps without feeding into their sweep timing?",
+      "name": "Half Guard top, they pump the lockdown: how do you respond?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Absorb the pump energy through your wide-posted free leg rather than resisting with your trapped leg. Keep your hips low and heavy, letting the pump pass through your base without disrupting your upper body positioning. Do not react with explosive counter-movements as these create the rhythm the bottom player is trying to establish. Maintain steady, consistent downward pressure through your chest and crossface, and use the moments between pumps to incrementally work on ankle extraction."
@@ -88,7 +88,7 @@ description: "How to defend and prevent the Transition to Old School in BJJ half
     },
     {
       "@type": "Question",
-      "name": "They have lockdown and underhook but no head control yet — your best defensive option from top?",
+      "name": "Half Guard top, lockdown and underhook, no head control: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This is your last high-percentage window. Drive your crossface pressure dramatically harder to turn their head away and prevent them from reaching for head control with their far arm. Simultaneously deepen your whizzer to limit the underhook's range of motion and prevent them from positioning their shoulder under your center of gravity. If you can flatten them back to the mat before head control is secured, the Old School position is incomplete and their sweep leverage is significantly reduced. Consider transitioning to Kimura attack on their underhooking arm if they overcommit to the position."

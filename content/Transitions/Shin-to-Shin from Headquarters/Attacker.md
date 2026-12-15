@@ -74,7 +74,7 @@ description: "Master the Shin-to-Shin entry from Headquarters bottom. Learn timi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for attempting shin-to-shin insertion from headquarters bottom?",
+      "name": "Shin-to-Shin from Headquarters bottom: when do you insert the shin?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal window appears when the top player shifts weight or adjusts grips to initiate a specific passing direction. When they load a knee cut, their weight shifts toward the trapped-leg side and lightens on the posting leg. When they adjust grips for a toreando, both hands temporarily release control. These micro-transitions create 0.5-1 second windows where the posting leg is less loaded and the insertion meets less resistance. Attempting insertion during full static headquarters pressure dramatically reduces success rate."
@@ -82,7 +82,7 @@ description: "Master the Shin-to-Shin entry from Headquarters bottom. Learn timi
     },
     {
       "@type": "Question",
-      "name": "Why must you hip escape toward the posting leg before inserting your shin?",
+      "name": "Shin-to-Shin insertion: why hip escape toward the posting leg first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The hip escape creates the diagonal angle necessary for your shin to cross the opponent's shin perpendicularly rather than contacting parallel. Without this angle change, your shin slides off their leg or makes contact at a shallow angle that provides no mechanical leverage. The hip escape also shifts your body mass toward the posting leg, which adds weight behind the shin connection once established. A flat-hips insertion attempt is the single most common reason this transition fails."
@@ -90,7 +90,7 @@ description: "Master the Shin-to-Shin entry from Headquarters bottom. Learn timi
     },
     {
       "@type": "Question",
-      "name": "Your opponent drives forward aggressively through your shin insertion attempt — how do you adapt?",
+      "name": "Shin-to-Shin, they drive forward through it: what do you convert to?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the insertion is being collapsed by forward drive, immediately convert the attempt to a butterfly hook by curling your foot and hooking behind their thigh rather than maintaining the shin-across-shin contact. Their forward momentum actually loads the butterfly hook perfectly for an elevation sweep. The key is recognizing within the first half-second that the shin-to-shin is being stuffed and converting rather than stubbornly fighting for a connection that has been denied."
@@ -106,7 +106,7 @@ description: "Master the Shin-to-Shin entry from Headquarters bottom. Learn timi
     },
     {
       "@type": "Question",
-      "name": "What role do upper body grips play during the shin insertion, and what happens without them?",
+      "name": "Shin-to-Shin insertion: what do your upper body grips do for you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Upper body grips serve as the essential second layer of control that prevents the opponent from driving their chest and shoulders through the shin connection. Without grips, the opponent can simply apply heavy forward pressure with their upper body, folding you over your own shin connection and passing despite the lower body contact. A sleeve grip prevents them from posting for base recovery, while a collar grip controls their posture and distance. The shin connection handles the lower body; grips handle the upper body — both are required for the transition to succeed."
@@ -114,7 +114,7 @@ description: "Master the Shin-to-Shin entry from Headquarters bottom. Learn timi
     },
     {
       "@type": "Question",
-      "name": "From bottom headquarters, they backstep the posting leg away from your shin — what does that create?",
+      "name": "Bottom headquarters, they backstep the posting leg: what opens up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The backstep actually creates significant opportunity despite denying the shin-to-shin connection. When they remove the posting leg, they compromise their triangulated headquarters base and create space on that side. This space allows you to recover guard positioning — either establishing a De La Riva hook on their remaining lead leg, sitting up into seated guard, or using the momentary space to hip escape and recover full open guard. Their avoidance of shin-to-shin essentially resets the position, which benefits the bottom player who was in a disadvantageous headquarters situation."

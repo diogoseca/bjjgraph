@@ -56,7 +56,7 @@ description: "How to prevent Reverse De La Riva Recovery in BJJ. Recognition cue
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most critical window for preventing RDLR recovery as the top player?",
+      "name": "Top vs Reverse De La Riva: when is the key window to stop recovery?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The critical window is the moment immediately after you clear the RDLR hook or strip a primary grip. This is when the bottom player's guard structure is at its weakest, but they will immediately begin recovery movements (frames, hip escape, hook threading). You must accelerate your passing progression during this window rather than pausing to consolidate. Every second of delay increases their recovery probability significantly because the hip escape only needs a few inches of space to begin the hook reinsertion sequence."
@@ -64,7 +64,7 @@ description: "How to prevent Reverse De La Riva Recovery in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "Why is controlling the bottom player's near-side knee essential for preventing recovery?",
+      "name": "Top vs Reverse De La Riva: why control their near-side knee?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The near-side knee is the gateway through which the RDLR hook reinserts. When their inside leg threads underneath your near leg, it passes through the space at knee level. Controlling their knee with your hand or pinning it with your leg physically blocks this threading lane, making hook recovery mechanically impossible regardless of how well they hip escape. Without addressing this control point, even excellent shoulder pressure cannot prevent a skilled guard player from sneaking the hook back into position."
@@ -72,7 +72,7 @@ description: "How to prevent Reverse De La Riva Recovery in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "Passing when your opponent hip escapes hard: follow their movement or cut the angle?",
+      "name": "Passing Reverse De La Riva, they hip escape hard: how do you respond?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Cut the angle rather than following their movement. Chasing their hip escape means you are always behind their movement, circling without consolidating position. Instead, drive your shoulder pressure diagonally across their centerline toward the direction they are escaping. This collapses the space they are trying to create and prevents the angle formation needed for hook reinsertion. Think of it as driving through them rather than around them—your pressure should meet them where they are going, not where they were."
@@ -80,7 +80,7 @@ description: "How to prevent Reverse De La Riva Recovery in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "Which cue shows the bottom player is recovering RDLR rather than switching to another guard?",
+      "name": "Top vs Reverse De La Riva: what cue shows hook recovery?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "RDLR recovery is characterized by the inside leg threading motion underneath your near leg, hip escape away from you to create hook reinsertion angle, and their outside hand reaching for your near-side pants. If instead you see them sitting up with both legs pulling in (butterfly transition), posting on a far hip (seated guard), or extending both legs to push you away (open guard reset), they are transitioning to a different guard. The distinction matters because each requires different counter-passing responses—RDLR recovery demands near-leg control while guard transitions may require different pressure angles."

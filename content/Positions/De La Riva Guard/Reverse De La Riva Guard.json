@@ -408,7 +408,7 @@
     ],
     "flashcards": [
       {
-        "question": "Their RDLR hook and ankle grip are tight and their hips elevate—what is your first priority?",
+        "question": "RDLR top, hook and ankle grip tight, hips up: what comes first?",
         "answer": "Your immediate priority is to address the ankle grip before attempting any other action. The ankle grip is the steering mechanism that controls the direction of the hook's rotational force. By breaking or controlling their wrist first, you neutralize their ability to direct sweeping momentum. Simultaneously, keep your hips back and widen your base to prevent them from getting underneath your center of gravity. Never attempt to strip the hook with vertical force, as this feeds directly into their sweeping mechanics.",
         "answer_line": "Neutralize the ankle grip first",
         "distractors": {
@@ -419,10 +419,11 @@
           "trap": [
             "Rip the hook off with force"
           ]
-        }
+        },
+        "id": "7e846c83"
       },
       {
-        "question": "Passing RDLR, which grips and contact points keep your passing position stable?",
+        "question": "RDLR, top: which grips and contact points keep your pass stable?",
         "answer": "Essential grips include control of the far hip or pants to prevent rotation, collar or cross-face control to limit their upper body mobility and inversion capacity, and grip on their far leg (knee or ankle) to prevent effective framing. Your feet should maintain a wide base with posting on the hooking-side leg. The combination of upper body control and lower body management creates a unified system that prevents them from generating the rotational momentum needed for sweeps or back takes.",
         "answer_line": "Far hip, collar, far-leg control",
         "distractors": {
@@ -433,10 +434,11 @@
           "trap": [
             "Chase only the hooking leg"
           ]
-        }
+        },
+        "id": "2ec80776"
       },
       {
-        "question": "Facing RDLR, how do you shut down a berimbolo as they rotate their shoulders toward the mat?",
+        "question": "RDLR top, they rotate for a berimbolo: how do you shut it down?",
         "answer": "When you recognize shoulder rotation indicating berimbolo entry, immediately backstep your hooked leg while driving your chest forward and down toward their hips. This removes the space they need to complete the inversion while maintaining pressure. Your far hip grip becomes critical—use it to turn their hips away from you, preventing them from completing the rotation underneath. If they've already committed deeply, consider transitioning to a bodylock where you wrap their torso and drive them flat, eliminating their rotational capacity entirely.",
         "answer_line": "Backstep, chest down, turn far hip",
         "distractors": {
@@ -447,10 +449,11 @@
           "trap": [
             "Follow the roll and go with it"
           ]
-        }
+        },
+        "id": "99dee5c4"
       },
       {
-        "question": "Against RDLR, what weight distribution stops the waiter sweep when they drive forward?",
+        "question": "RDLR top, they drive forward: how do you set your weight?",
         "answer": "Against forward pressure indicating waiter sweep setup, shift your weight backward by sitting your hips back while maintaining chest connection forward. This creates a counterbalance where your center of gravity stays behind the line of their hook rather than drifting over it. Widen your base laterally and post strongly on your near-side leg. If they commit heavily to the forward drive, use their momentum against them by backstepping and circling to leg drag position, converting their offensive pressure into your passing opportunity.",
         "answer_line": "Sit hips back, keep chest forward",
         "distractors": {
@@ -461,10 +464,11 @@
           "trap": [
             "Push into their hook harder"
           ]
-        }
+        },
+        "id": "7da0dcdc"
       },
       {
-        "question": "Your base gets compromised and the bottom player begins getting underneath you—how do you recover?",
+        "question": "RDLR top, base broken and they get underneath: how do you recover?",
         "answer": "If your base is compromised and they're getting underneath, immediately disengage rather than fighting from a losing position. Release your grips and backstep completely away from the guard, resetting to standing position. Attempting to maintain base once they have elevation advantage typically results in completed sweeps. After resetting, re-engage with proper headquarters positioning, addressing the ankle grip first before attempting to pass. This tactical retreat preserves position rather than giving up back exposure or completing a sweep for your opponent.",
         "answer_line": "Disengage and reset to standing",
         "distractors": {
@@ -475,10 +479,11 @@
           "trap": [
             "Post hard and ride out the sweep"
           ]
-        }
+        },
+        "id": "0fa8753e"
       },
       {
-        "question": "How should you manage energy when passing RDLR against an opponent with superior hip mobility?",
+        "question": "RDLR top vs a mobile player: what do you control before the hook?",
         "answer": "Against mobile opponents, avoid extended grip fighting exchanges at the hook level where their hip mobility gives them advantage. Instead, focus on systematic progression: establish upper body control first (collar tie or cross-face) to limit their inversion capacity before addressing the hook. Use pressure passing methodologies that keep them flat rather than float passing that allows hip elevation. Accept that you may need multiple passing attempts, maintaining headquarters position between attempts rather than forcing single committed passes that can be countered by their mobility.",
         "answer_line": "Upper body control before the hook",
         "distractors": {
@@ -489,10 +494,11 @@
           "trap": [
             "Force a single committed pass"
           ]
-        }
+        },
+        "id": "e0319d80"
       },
       {
-        "question": "They switch from RDLR to X-Guard mid-pass—what adjustments are required immediately?",
+        "question": "RDLR, they switch to X-Guard mid-pass: what do you do immediately?",
         "answer": "Upon X-Guard transition, your priorities shift immediately: extract your trapped leg by stepping back forcefully while posting your free leg wide for base. Do not attempt to continue the original passing trajectory. Control their far leg (the one elevating your hip) by gripping the ankle and pushing it down toward the mat. Establish upper body control through collar or shoulder pressure to prevent them from generating sweeping momentum. From there, you can attempt long step passing around their X-Guard structure or backstep to reset to headquarters position against a less developed guard.",
         "answer_line": "Extract leg, control their far ankle",
         "distractors": {
@@ -503,10 +509,11 @@
           "trap": [
             "Stay put and grip fight the X"
           ]
-        }
+        },
+        "id": "d6429732"
       },
       {
-        "question": "What visual and tactile cues indicate the bottom player is about to attempt kiss of the dragon?",
+        "question": "RDLR top: what do you see and feel just before kiss of the dragon?",
         "answer": "Visual cues include their head beginning to lower toward the mat, shoulders rotating toward you, and hips elevating higher than their normal guard position. Tactile cues include increased pulling pressure on your hooked leg toward their centerline, their far leg releasing its posting position to prepare for the roll, and a shift in their grip from ankle control to deeper hip or belt control. When you feel them loading your weight forward while their hips elevate, this indicates imminent kiss of the dragon entry. Immediate backstep and hip distance are required to prevent the technique.",
         "answer_line": "Head down, shoulders turn, hips rise",
         "distractors": {
@@ -517,7 +524,8 @@
           "trap": [
             "Drive forward into the pressure"
           ]
-        }
+        },
+        "id": "72634063"
       }
     ],
     "clips": [
@@ -884,7 +892,7 @@
     ],
     "flashcards": [
       {
-        "question": "In RDLR, they drive forward hard to flatten you—what adjustment keeps your position?",
+        "question": "Reverse De La Riva, they drive to flatten you: how do you adjust?",
         "answer": "When facing forward pressure, elevate your hips higher while pulling their weight onto you with your ankle grip, loading them for a waiter sweep. Your far leg should frame against their hip or bicep to prevent them from flattening you completely. If they commit heavily forward, this feeds directly into your sweep—use their momentum by extending your hook-side leg while pulling across with your grips. The key is not fighting the pressure but redirecting it into your offensive system.",
         "answer_line": "Elevate hips, load the waiter sweep",
         "distractors": {
@@ -895,10 +903,11 @@
           "trap": [
             "Brace hips down against the drive"
           ]
-        }
+        },
+        "id": "482a86c4"
       },
       {
-        "question": "Which grips and contact points hold your RDLR structure against active passing?",
+        "question": "Reverse De La Riva: which grips and frames hold it against passing?",
         "answer": "Essential grips include near-side hand controlling opponent's far ankle or pants (the steering mechanism), far-side hand framing on their near hip or knee to maintain distance, and the inverted hook around their far leg with active instep pressure. Your far leg must control their near leg through posting on hip, hooking behind knee, or establishing a frame. This diagonal control system—far ankle + near leg frame—creates the unified structure that prevents both forward drives and lateral passing attempts.",
         "answer_line": "Far ankle grip + near-leg frame",
         "distractors": {
@@ -909,10 +918,11 @@
           "trap": [
             "Release the hook to grip collar"
           ]
-        }
+        },
+        "id": "a797fe1f"
       },
       {
-        "question": "They strip your RDLR ankle grip and start clearing the hook—how do you retain guard?",
+        "question": "Reverse DLR, grip stripped, hook clearing: how do you keep guard?",
         "answer": "When the ankle grip breaks, immediately transition your near-side hand to their pants at the knee or establish a collar tie if in gi. Simultaneously, your far leg must increase its engagement on their near leg to compensate for lost control. If they're stripping the hook, consider transitioning proactively to X-Guard or Single Leg X before they complete the strip, rather than fighting to maintain a compromised RDLR. Active transition beats passive resistance—use their hook-clearing motion as momentum for your guard change.",
         "answer_line": "Transition to X-Guard proactively",
         "distractors": {
@@ -923,10 +933,11 @@
           "trap": [
             "Chase the stripped hook with force"
           ]
-        }
+        },
+        "id": "4ea02e3c"
       },
       {
-        "question": "Your opponent backsteps away from the hook—what is the highest-percentage follow-up technique?",
+        "question": "Reverse De La Riva, they backstep away: what is your best follow-up?",
         "answer": "Backstepping creates optimal conditions for X-Guard or Single Leg X transition. As they step back, immediately slide your hook-side foot to their far hip while your other foot establishes position on their near hip or behind their near knee. This converts their escaping momentum into your guard transition momentum. The backstep removes their forward pressure, giving you space to reconfigure your hooks into the elevated X-Guard structure. From there, technical standup sweeps become immediately available.",
         "answer_line": "Transition to X-Guard/Single Leg X",
         "distractors": {
@@ -937,10 +948,11 @@
           "trap": [
             "Extend the hook and pull them in"
           ]
-        }
+        },
+        "id": "410f74d7"
       },
       {
-        "question": "How do you manage energy during extended RDLR exchanges against a patient passer?",
+        "question": "Reverse De La Riva: how do you manage energy against a patient passer?",
         "answer": "Against patient passers, avoid maintaining maximum hip elevation continuously—this exhausts your core rapidly. Instead, use pulsing pressure where you elevate and create off-balancing threats in bursts, then settle to a sustainable baseline position between attacks. Keep your grips active but not death-grip tight. Force them to react to your movements rather than holding static positions waiting for opportunities. If they're patient, you dictate the tempo by threatening techniques that require their response, creating openings in their defensive structure.",
         "answer_line": "Pulse pressure, then rest baseline",
         "distractors": {
@@ -951,10 +963,11 @@
           "trap": [
             "Stay static until they attack"
           ]
-        }
+        },
+        "id": "569919ba"
       },
       {
-        "question": "In RDLR, they smash your far-leg frame to flatten you—what defensive adjustment is required?",
+        "question": "Reverse De La Riva, they smash your far-leg frame: how do you adjust?",
         "answer": "When they attack your far leg frame, you have two primary options: redirect to offense or reframe defensively. Offensively, their forward commitment to smash your frame feeds into waiter sweep mechanics—elevate with your hook and pull their weight across as they drive. Defensively, if the sweep timing isn't available, transition your far leg to a different frame position (hip to bicep, or establish shin frame across their thigh) before they can consolidate the smash. Never let them pin your far leg to the mat—continuous frame adjustment is essential.",
         "answer_line": "Reframe leg, never let it pin",
         "distractors": {
@@ -965,10 +978,11 @@
           "trap": [
             "Let the leg get pinned to mat"
           ]
-        }
+        },
+        "id": "cc129cf2"
       },
       {
-        "question": "What visual and tactile cues indicate the optimal moment to attempt kiss of the dragon?",
+        "question": "Kiss of the Dragon: what do you see and feel when the timing is right?",
         "answer": "Optimal kiss of the dragon timing occurs when: (1) opponent stands tall or straightens their posture, creating the space to rotate underneath; (2) their weight shifts backward as they attempt to disengage from your hook; (3) they release their hip control grip to address another threat. Tactile cues include feeling their weight lift off your hook pressure and sensing decreased forward drive. You need clearance underneath their hips to complete the rotation—if they're heavy and low, the technique requires a different setup or transition to other attacks.",
         "answer_line": "When they stand tall, weight back",
         "distractors": {
@@ -979,10 +993,11 @@
           "trap": [
             "Force it while they're flat and low"
           ]
-        }
+        },
+        "id": "306a7afa"
       },
       {
-        "question": "Your berimbolo stalls with shoulders on the mat and no back control—how do you recover?",
+        "question": "Berimbolo stalls, shoulders on the mat, no back: how do you recover?",
         "answer": "When berimbolo stalls with shoulders down, immediately assess if you can complete the inversion or need to abort. If they're defending well, abandon the back take and recover to open guard by pulling your hips away and re-establishing basic RDLR or transitioning to seated guard. If you're partially inverted, continuing to force the rotation typically results in getting passed or having your back taken. The recovery requires hip escape movement away from them while re-establishing your hooks and grips from a reset position. Accept the failed attempt and reset rather than fighting from compromised angles.",
         "answer_line": "Abort, hip escape, reset guard",
         "distractors": {
@@ -993,7 +1008,8 @@
           "trap": [
             "Continue inverting from stall"
           ]
-        }
+        },
+        "id": "3b3b0ae6"
       }
     ],
     "clips": [
@@ -1011,7 +1027,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What configuration defines Reverse De La Riva and separates it from standard De La Riva?",
+      "question": "Reverse De La Riva: what hook sets it apart from standard De La Riva?",
       "answer": "Reverse De La Riva is defined by an inverted hook in which the bottom player threads their near leg across and behind the opponent's far leg from the outside, wrapping the instep around the thigh or calf so the hook points backward relative to a standard De La Riva hook. Standard De La Riva wraps the outside of the opponent's near leg with a forward-facing hook that generates pushing off-balancing, whereas the reverse orientation reverses the vector to pull the opponent's base in a rotational arc. This backward-threaded hook is the single mechanical feature that gives the position its identity. Both players' games are built around whether that inverted hook stays connected or gets cleared.",
       "answer_line": "Inverted hook behind their far leg",
       "distractors": {
@@ -1022,7 +1038,8 @@
         "trap": [
           "Hook goes over the top, not under"
         ]
-      }
+      },
+      "id": "c231e8bb"
     },
     {
       "question": "Why does the reverse DLR hook off-balance rotationally instead of pushing or pulling linearly?",

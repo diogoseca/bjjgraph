@@ -4,9 +4,8 @@
 <style>
   html,body{margin:0;padding:0;height:100%;background:#1a1a2e;overflow:hidden;}
   *{box-sizing:border-box;}
-  @keyframes ngFadeUp{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);}}
-  @keyframes ngHintFade{0%{opacity:0;}12%,68%{opacity:.5;}100%{opacity:0;}}
-  @keyframes ngTabPulse{0%,100%{box-shadow:0 6px 26px rgba(0,0,0,.4),0 0 0 0 rgba(120,160,255,.34);}50%{box-shadow:0 6px 26px rgba(0,0,0,.4),0 0 0 7px rgba(120,160,255,0);}}
+  /* ROOM1 (v1.373.0): six keyframes left here that no rule, no bundle and no spec named (ngFadeUp, ngHintFade, ngTabPulse,
+     ngCount, ngNudge, ngPulseChip): 523 B raw, 130 B gzip of the first download. A new animation names its own. */
   /* THE TRAY'S FADE IS EARNED (v1.213.2, owner 2026-10-01: "after scrolling to the rightmost node,
      there should be some padding at the end, and no darkened fading since we reached the end"). It
      was one constant mask on both edges, so the last card stayed darkened at the end, the first at
@@ -14,7 +13,7 @@
      written by `_syncEdgeFade` (was `_syncTrayFade`) from the live scroll position — the `.ng-stabs[data-fade]` idiom — and
      an edge fades only while a card is hidden past it. mask-image, not an overlay: the cards are
      translucent over the graph. */
-  .ng-optionrow{-ms-overflow-style:none;scrollbar-width:none;--fl:0px;--fr:0px;--fade-w:36px;}
+  .ng-optionrow{scrollbar-width:none;--fl:0px;--fr:0px;--fade-w:36px;}
   /* ONE EARNED FADE, TWO ROWS (v1.217.0): the hand and the landing card's videos row share these
      three rules; each row sets only its own --fade-w. `_syncEdgeFade` writes data-fade for both. */
   .ng-optionrow[data-fade],.ng-landfilm .ng-cliprow[data-fade]{-webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--fl),#000 calc(100% - var(--fr)),transparent);mask-image:linear-gradient(90deg,transparent,#000 var(--fl),#000 calc(100% - var(--fr)),transparent);}
@@ -32,7 +31,7 @@
          over a bright frame.
      Pinned by e2e/journeys/film-row-arrows.spec.ts. */
   .ng-landfilm{--film-inset:15px;--film-fade:45px;}
-  .ng-landfilm .ng-cliprow{margin-inline:calc(-1 * var(--film-inset));padding-inline:var(--film-inset);scrollbar-width:none;-ms-overflow-style:none;--fl:0px;--fr:0px;--fade-w:var(--film-fade);}
+  .ng-landfilm .ng-cliprow{margin-inline:calc(-1 * var(--film-inset));padding-inline:var(--film-inset);scrollbar-width:none;--fl:0px;--fr:0px;--fade-w:var(--film-fade);}
   .ng-landfilm .ng-cliprow::-webkit-scrollbar{display:none;}
   .ng-film-arrow{position:absolute;z-index:2;top:calc(50% - 25px);transition:opacity .15s ease,visibility 0s;}
   .ng-film-arrow[data-off]{visibility:hidden;opacity:0;transition:opacity .15s ease,visibility 0s .15s;}
@@ -44,21 +43,24 @@
   [data-reader-pending]{visibility:hidden!important;}
   .ng-logo,.ng-search{transition:background .14s,color .14s;filter:drop-shadow(0 1px 3px rgba(0,0,0,.7));}
   .ng-logo:hover,.ng-search:hover{background:rgba(255,255,255,.07)!important;color:#fff!important;}
-  /* v1.254.0: the legend's key shows on the map alone, and the win bar steps aside for the index (updateUiShift, the one writer).
+  /* v1.254.0: the legend's key shows on the map alone; the win bar steps aside under the column (WINBAR1; updateUiShift, the one writer).
      Hidden, never removed: visibility takes each out of hit-testing and the accessibility tree, and the bar keeps its one painter.
      The key's !importants outrank its inline opacity (the hand's fade) and its inline .6s transition. */
   .ng-legendkey[data-away]{opacity:0!important;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s!important;}
   .ng-winbar{transition:opacity .3s ease;}
+  /* UXLAB #9, #35: the KEY, its first seconds on the page over, fades for .6s and is then hidden for the visit (`data-gone`; after
+     the rule above, so its .6s wins). PR #513's M3: only the key. The win bar is information, not legend, and keeps its own rules */
+  .ng-legendkey[data-gone]{opacity:0!important;visibility:hidden;transition:opacity .6s ease-in,visibility 0s .6s!important;}
   .ng-winbar[data-away]{opacity:0;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s;}
+  /* WINFADE (owner, 2026-12-15): beside any section of a node's page the bar fades 3 s after its last new value or its coming into view
+     (updateUiShift, the one writer). The same fade as away, and the same hidden: no press, no screen reader. */
+  .ng-winbar[data-faded]{opacity:0;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s;}
   @keyframes ngSpin{to{transform:rotate(360deg);}}
-  @keyframes ngCount{from{transform:scaleX(1);}to{transform:scaleX(0);}}
   @keyframes ngCardIn{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
   /* ngCardIn overrides `transform` outright, which silently drops the translateX(-50%) that
      horizontally centres a left:50% overlay: the card enters half its own width to the right and
      snaps into place when the animation ends. Anything centred that way needs this variant. */
   @keyframes ngCardInX{from{opacity:0;transform:translate(-50%,8px);}to{opacity:1;transform:translate(-50%,0);}}
-  @keyframes ngNudge{0%,100%{transform:translateX(0);}50%{transform:translateX(5px);}}
-  @keyframes ngPulseChip{0%,100%{box-shadow:0 0 0 0 rgba(120,170,255,.5);}50%{box-shadow:0 0 0 6px rgba(120,170,255,0);}}
   /* ---------- THE DRAWER (v1.242.0, owner A5 / E1 / T-b) ----------
      rows read as one list: a 19px stroked glyph, the name, a quiet tail; the Explore categories
      hang off a thin guide line; Train's Practice tail is today's goal bar. */
@@ -97,25 +99,98 @@
   .ng-dr-rank-line b{font-weight:700;color:#eef1f6;font-variant-numeric:tabular-nums;}
   .ng-dr-dot{flex:none;width:8px;height:8px;margin:0 5.5px;border-radius:50%;}
   .ng-dr-none{padding:4px 10px 8px 40px;font-size:12.5px;color:#7e8aa3;}
-  /* THE BADGE: your name and today's numbers at the drawer's foot; the guest's save offer beside it */
-  .ng-acctwrap{flex:none;display:flex;align-items:center;gap:8px;padding:8px 10px 12px;border-top:1px solid rgba(150,170,210,.1);background:rgba(15,17,30,.35);}
-  .ngAcctChip{flex:1;min-width:0;min-height:54px;display:flex;align-items:center;gap:12px;padding:0 8px;border:0;border-radius:12px;background:transparent;color:inherit;font-family:"Plus Jakarta Sans",sans-serif;text-align:left;cursor:pointer;}
-  .ngAcctChip:hover{background:rgba(255,255,255,.05);}
-  .ng-badge-av{flex:none;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#4a6cff,#9a5cff);color:#fff;font-size:14px;font-weight:700;}
-  .ng-badge-who{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px;}
-  .ng-badge-who>*{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-  .ng-badge-who b{font-size:14px;font-weight:600;color:#f0f2fa;}
-  .ng-badge-who small{font-size:11.5px;color:#9aa2bd;}
+  /* YOU AND YOUR BELT (v1.401.0, the owner's lab "medal": #10 #12 #13 #26 #29 #30 #34 #37 #44 #46 #89). The drawer's foot is two
+     tiers, the goal slab over you (the drawer's last row); the map's player and play sit on the same spot with the drawer shut.
+     ONE SET OF TOKENS places both, so opening the drawer leaves you where you were: the foot's side and bottom padding, its row,
+     the gap between the tiers and the slab's height. The map's play is centred on the slab's play (89 px up), the player's disc
+     on the badge's (its top 60 px up). */
+  :root{--ng-you-x:12px;--ng-you-pb:12px;--ng-you-row:48px;--ng-you-gap:6px;--ng-slab:44px;}
+  /* THE FOOT'S OWN RULES (the slab, you, the badge's name, the guest's link, the cog) ARE EAGER (v1.401.0, D2 re-ruled, 14 Dec:
+     "a drawer that a player opened must be drawn and take presses at once"). D2 had deferred them into app/belt-art.js, with the
+     drawer's first open waiting for them; that wait and its shield are gone, so the drawer opens drawn and pressable on the press
+     whatever the network does (e2e/journeys/foot-wait-press.spec.ts, belt-sheet.spec.ts). Only the belt's drawing is deferred
+     (D1, belt-art.css). */
+  /* the foot's band (LAB PARITY at 390x631, v1.401.0, the lab's computed value): #2's bottom block, kept under #10 and #12's two
+     tiers, darkening downward on no colour of its own; none while Master the game is open (#38, below) */
+  .ng-acctwrap{flex:none;display:flex;flex-direction:column;gap:var(--ng-you-gap);padding:8px var(--ng-you-x) var(--ng-you-pb);border-top:1px solid rgba(150,170,210,.1);background:linear-gradient(180deg,rgba(15,17,30,.2),rgba(15,17,30,.6));}
+  .ng-acctwrap button{margin:0;font-family:"Plus Jakarta Sans",sans-serif;-webkit-tap-highlight-color:transparent;}
+  /* the goal slab (#10, #34): the line, a stitched thread in the belt's colour (green once the goal is met), the play (#29) */
+  .ng-goal-go{position:relative;display:flex;align-items:flex-end;gap:10px;width:100%;height:var(--ng-slab);padding:0 5px 5px 12px;border:1px solid rgba(150,170,210,.14);border-radius:12px;background:rgba(255,255,255,.035);color:inherit;text-align:left;cursor:pointer;transition:border-color .15s,background-color .15s;}
+  .ng-goal-go:hover{border-color:rgba(158,163,255,.4);background:rgba(255,255,255,.05);}
+  .ng-goal-txt{flex:1;min-width:0;align-self:center;display:flex;flex-direction:column;gap:6px;}
+  .ng-goal-line{display:block;font:500 13px/16px "Plus Jakarta Sans",sans-serif;font-variant-numeric:tabular-nums;color:#9aa2bd;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .ng-goal-line b{font-weight:700;color:#f4f6fb;}
+  .ng-goal-thr{position:relative;display:block;height:3px;border-radius:2px;background:rgba(255,255,255,.07);overflow:hidden;}
+  .ng-goal-thr>i{position:absolute;left:0;top:0;bottom:0;width:var(--goal,0%);border-radius:2px;background:repeating-linear-gradient(90deg,rgba(0,0,0,.38) 0 1.5px,transparent 1.5px 3.5px) 0 1px/100% 1px repeat-x,var(--belt,#e6e2d6);transition:width .4s ease;}
+  .ng-goal[data-belt="black"] .ng-goal-thr>i{background:repeating-linear-gradient(90deg,rgba(255,255,255,.45) 0 1.5px,transparent 1.5px 3.5px) 0 1px/100% 1px repeat-x,var(--belt);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.25);}
+  .ng-goal[data-met] .ng-goal-thr>i{background:repeating-linear-gradient(90deg,rgba(0,0,0,.3) 0 1.5px,transparent 1.5px 3.5px) 0 1px/100% 1px repeat-x,#7ee0a8;box-shadow:none;}
+  .ng-goal-play{flex:none;width:34px;height:34px;display:grid;place-items:center;color:#cbd4e6;transition:color .15s;}
+  .ng-goal-go:hover .ng-goal-play{color:#fff;}
+  .ng-goal-play svg{display:block;margin-left:1px;width:20px;height:20px;}
+  .ng-goal-play path{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;}
+  /* while Master the game is open (#44; the owner's lab #38 and #58, which took #46's drill-foot colour off the whole card): the
+     slab is the practice card's own bottom, one sheet with it: the card's colour, its sides and a hairline over it, its lower
+     corners, no gap under its bar (the foot's top padding, rule and band go), and the play turned into a ⌄, since a press folds the
+     card; hovered, only the ⌄ lights. The lab's computed values (LAB PARITY against 3987, e2e/journeys/belt-avatar.spec.ts).
+     The line steps its size down instead of cutting (`_fitGoalLine`) */
+  .ng-acctwrap:has(>.ng-goal[data-practicing]){padding-top:0;border-top:0;background:none;}
+  .ng-goal[data-practicing] .ng-goal-go,.ng-goal[data-practicing] .ng-goal-go:hover{border-color:rgba(150,170,210,.16);border-top-color:rgba(150,170,210,.1);border-radius:0 0 12px 12px;background:#0b0d18;}
+  .ng-goal[data-practicing] .ng-goal-play svg{display:none;}
+  .ng-goal[data-practicing] .ng-goal-play::before{content:"";width:8px;height:8px;border-right:1.7px solid currentColor;border-bottom:1.7px solid currentColor;transform:translateY(-2px) rotate(45deg);}
+  /* A SHORT PHONE WHILE A CARD IS OPEN (the owner's Q5 a, 8 Dec): under 700 px tall (APTS-R4: the real p10 is 631) at a phone's
+     width (`isMobile`, 640 px), the foot is the slab alone while a card is open on Master the game's page (the page wears
+     `data-master-card`, PUX1's `ngMasterCard`; its list behind ≡ is no card), and you come back when it folds (≡, or the
+     slab's press, which is the practice branch's) */
+  @media (max-width:640px) and (max-height:699px){[data-practice-page]:has([data-master-card]) [data-you-row]{display:none;}}
+  /* you, the drawer's last row: the badge (the belted avatar and the name; it opens the menu), the guest's link, the cog */
+  .ng-you{position:relative;display:flex;align-items:center;gap:10px;height:var(--ng-you-row);min-width:0;}
+  .ngAcctChip{flex:1;min-width:0;height:var(--ng-you-row);display:flex;align-items:center;gap:10px;padding:0;border:0;border-radius:12px;background:transparent;color:inherit;text-align:left;cursor:pointer;}
+  .ngAcctChip:hover .ng-badge-av{filter:brightness(1.1);}
+  .ng-badge-who{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;}
+  .ng-you[data-cta] .ng-badge-who{padding-bottom:17px;}
+  .ng-badge-who b{display:block;max-width:100%;font:700 14px/18px "Plus Jakarta Sans",sans-serif;color:#f0f2fa;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
   .ngAcctChip .ph-no-capture{pointer-events:none;}
-  /* the guest's calmer save offer (round 4, after G7 e): quiet outline, not a shouting gradient */
-  .ngSignupCta{flex:none;min-height:34px;padding:0 14px;cursor:pointer;font:700 12px/1 "Plus Jakarta Sans",sans-serif;color:#dce4ff;background:rgba(110,140,255,.12);border:1px solid rgba(140,165,255,.36);border-radius:999px;}
-  .ngSignupCta:hover{background:rgba(110,140,255,.22);}
-  /* SAVE1: the badge's Save is the badge line's Save too, so it reaches 44 px tall without looking any taller */
-  .ngSignupCta{position:relative;}
-  .ngSignupCta::after{content:"";position:absolute;left:-1px;right:-1px;top:-6px;bottom:-6px;}   /* from the padding box: 32 + 12 = 44 */
+  /* the guest's link under his name (#10): "Log in", or the gold "Save" once he has something here; a 44 px target */
+  .ngSignupCta{position:absolute;left:calc(var(--ng-you-row) + 10px);top:25.5px;height:16px;padding:0;border:0;border-radius:4px;background:none;font:650 12px/16px "Plus Jakarta Sans",sans-serif;color:#a9b6ff;cursor:pointer;text-underline-offset:2px;}
+  .ngSignupCta:hover{text-decoration:underline;}
+  .ngSignupCta[data-cta="save"]{color:#e9cf98;}
+  .ngSignupCta::after{content:"";position:absolute;left:50%;top:50%;width:max(calc(100% + 8px),44px);height:44px;transform:translate(-50%,-50%);}
+  .ng-you-cog{position:relative;flex:none;width:34px;height:34px;display:grid;place-items:center;padding:0;border:0;border-radius:10px;background:none;color:#c7cde0;cursor:pointer;transition:background-color .15s,color .15s;}
+  .ng-you-cog::after{content:"";position:absolute;inset:-5px;}
+  .ng-you-cog:hover{background:rgba(255,255,255,.06);color:#f0f2fa;}
+  .ng-you-cog svg{width:18px;height:18px;display:block;}
+  :is(.ng-goal-go,.ngAcctChip,.ngSignupCta,.ng-you-cog):focus-visible{outline:2px solid #9ea3ff;outline-offset:2px;}
+  .ng-mapyou-play path{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;}
+  .ng-mapyou-me:hover .ng-badge-av{filter:brightness(1.1);}
+  :is(.ng-mapyou-play,.ng-mapyou-me):focus-visible{outline:2px solid #9ea3ff;outline-offset:2px;}
+  /* THE BELTED AVATAR (#89): a 38 px disc lifted 6 px (the template's, on the first frame), the belt round its bottom only, drawn
+     in SVG over it (`.ng-belt-art`, belt-art.src.js, the knot one constant there; a deferred module since v1.401.0, so it lands
+     a moment after the disc), and a black belt's number on a red tag inside the 48 px box (#37). The disc is styled here; the
+     belt and the tag are belt-art.css's, written when the drawing lands (D1: nothing they style exists before). */
+  .ng-you-av{position:relative;flex:none;display:block;width:var(--ng-you-row);height:var(--ng-you-row);}
+  .ng-you-av .ng-badge-av{position:absolute;z-index:2;left:5px;top:0;width:38px;height:38px;padding-bottom:6px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#4a6cff,#9a5cff);color:#fff;font:700 15px/1 "Plus Jakarta Sans",sans-serif;box-shadow:0 0 0 1px rgba(0,0,0,.32),0 0 3px 1px rgba(0,0,0,.3);transition:filter .15s;}
+  /* THE MAP'S PLAYER AND PLAY (#11, #13, #26, #29, #30): the corner's seat (`[data-map-you]`, its box kept whether it shows or not),
+     under the drawer (z 7 < 8), the play an outline glyph like the map icons' (#29). `data-crowd`: something else holds the corner
+     (`_paintMapYou`). LAB PARITY at 390x631 (v1.401.0, the lab's computed values): the play has no shadow under its glyph (the
+     lab's `.mxp-go`: filter none, where the logo and the search keep theirs), is lit .06 under the mouse and pressed to 0.95
+     (#26); the map's disc wears a 1 px ring and no glow (#11's `.mxp-av`; the foot's keeps #10's glow). */
+  .ng-mapyou{position:absolute;z-index:7;left:var(--ng-you-x);bottom:calc(var(--ng-you-pb) - 8px);width:var(--ng-you-row);height:calc(8px + var(--ng-you-row) + var(--ng-you-gap) + 1px + 44px);pointer-events:none;transition:opacity .25s;}
+  .ng-mapyou[data-crowd],.ng-mapyou[data-yield]{opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s;}
+  /* ...and out of reach at once: while it fades a press is the control's that took the corner, never the player's.
+     `data-yield` (v1.401.0): a hovered pair's name stands on the corner (`_paintMapYou`) */
+  .ng-mapyou[data-crowd] button,.ng-mapyou[data-yield] button{pointer-events:none!important;}
+  .ng-mapyou button{position:absolute;padding:0;border:0;background:transparent;cursor:pointer;-webkit-tap-highlight-color:transparent;}
+  .ng-mapyou-me{left:0;bottom:0;width:var(--ng-you-row);height:calc(var(--ng-you-row) + 8px);border-radius:12px;}
+  .ng-mapyou-me:active{transform:scale(.97);}
+  .ng-mapyou-me .ng-you-av{position:absolute;left:0;top:0;}
+  .ng-mapyou-me .ng-badge-av{box-shadow:0 0 0 1px rgba(0,0,0,.32);}
+  .ng-mapyou-play{left:calc((var(--ng-you-row) - 44px) / 2);bottom:calc(8px + var(--ng-you-row) + var(--ng-you-gap) + 1px);width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#cbd4e6;transition:opacity .2s,filter .15s,transform .15s;}
+  .ng-mapyou-play svg{display:block;margin-left:1px;width:22px;height:22px;}
+  .ng-mapyou-play:hover{background:rgba(255,255,255,.06);color:#fff;}
+  .ng-mapyou-play:active{transform:scale(.95);}
   /* SAVE1 (v1.301.3): THE SAVE LINES (`_saveLineFor`). One quiet line, a faint weave for texture, its Save and its ✕ each a
-     44 px target. The badge's line (no Save of its own) wraps the badge onto a second row above the name. */
-  .ng-acctwrap{flex-wrap:wrap;}
+     44 px target. In the foot the belt's line stands over the badge's row (`.ng-acctwrap>[data-save-line]`); the badge's own line
+     went with UXLAB #81 (v1.401.0 here, as the reader's v1.390.0). */
   .ng-saveln{display:flex;align-items:center;gap:0;min-height:44px;padding:0 0 0 12px;box-sizing:border-box;border-radius:11px;border:1px solid rgba(140,165,255,.17);background:repeating-linear-gradient(135deg,rgba(160,180,255,.05) 0 1px,transparent 1px 6px),linear-gradient(180deg,rgba(64,82,160,.16),rgba(40,52,110,.12));font:500 12px/1.4 "Plus Jakarta Sans",sans-serif;color:#b6bfd8;text-align:left;}
   .ng-saveln-t{flex:1;min-width:0;padding:7px 4px 7px 0;text-wrap:pretty;}
   .ng-saveln button{flex:none;min-width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;padding:0;border:0;background:transparent;cursor:pointer;font-family:inherit;color:inherit;}
@@ -126,7 +201,7 @@
   [data-save-line="belt"]{margin:0 12px 10px 41px;}
   [data-save-line="list"]{margin:2px 12px 8px 22px;}
   [data-save-line="done"]{margin:0 0 14px;}
-  [data-save-line="badge"]{flex-basis:100%;margin:0 0 4px;}
+  .ng-acctwrap>[data-save-line]{margin:0;}
   /* the badge's menu, portaled to the root above the badge; the small line carries the secondary links */
   .ng-account-menu{position:absolute;right:0;bottom:calc(100% + 10px);width:236px;flex-direction:column;background:linear-gradient(180deg,rgba(26,30,52,.99),rgba(18,21,38,.99));border:1px solid rgba(130,150,190,.22);border-radius:14px;box-shadow:0 14px 44px rgba(0,0,0,.55);padding:5px;animation:ngCardIn .18s ease both;}
   /* LEGAL3 (v1.264.0): the legal boxes (openLegal). Head, text, footer: the text scrolls between them, so "Extended version" and the
@@ -289,20 +364,21 @@
   @media (max-width:640px){
     .ng-sharecue{bottom:84px!important;right:14px!important;}
     .ng-logo{top:16px!important;left:10px!important;}
-    .ng-search{top:16px!important;left:60px!important;}
+    .ng-search{top:62px!important;left:10px!important;}   /* under the drawer button, in its column (v1.401.0, #30) */
     .ng-drill{width:88vw!important;}
-    .ng-evtoast{width:86vw!important;}
+    .ng-evtoast{width:min(86vw,calc(100vw - 128px))!important;}   /* clear of the drawer button's column (x 10-54), which holds search too since v1.401.0 */
     .ng-optionrow{padding-top:10px!important;padding-bottom:6px!important;gap:9px!important;}
     .ng-optionrow:not([data-flush]){padding-left:12px!important;padding-right:12px!important;}
     .ng-legendkey{display:none!important;}
     .ng-winbar{width:104px!important;}
-    .ng-legend{left:14px!important;bottom:27px!important;gap:0!important;}
+    .ng-legend{right:14px!important;bottom:27px!important;gap:0!important;}
     .ng-landcard{bottom:206px!important;max-height:34vh!important;}
     .ng-landcard{width:calc(100vw - 20px)!important;padding:11px 12px 10px!important;}
     /* the replay bar shares the card's dock, at every width — see its rule above */
     .ng-replaybar{bottom:206px!important;width:calc(100vw - 20px)!important;max-width:none!important;padding:8px 10px!important;}
     /* ── THE BOTTOM THUMB BAND HAS THREE TENANTS ──────────────────────────────────────────
        legend (left:14), transport (centred), drill pill (right:14) — all anchored at 28px.
+       (UXLAB #35: the legend now stands at right:14, below the cue's bottom:84 seat, and only for its first seconds.)
        The share cue's two buttons widen the pill LEFTWARD until, at 390px, it sat on top of
        the transport: the pill's z-index is 6 and the transport's is 4, so the play/pause and
        restart buttons were simply gone (measured: elementFromPoint over play returned the

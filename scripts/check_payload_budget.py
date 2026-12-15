@@ -92,6 +92,13 @@ BUDGET = ROOT / "tests/artifacts/budget_site.json"
 # grow a second way to count pages: the moment two counters exist, the one that drifts
 # quietly is the one a gate is trusting (CLAUDE.md 6.5).
 from emit_fingerprint import coverage as _emit_coverage, scan_tree as _emit_scan  # noqa: E402
+# THE DEV HUB IS NOT THE SITE (SCREENS1, v1.399.4, the orchestrator's word): /dev/ is the owner's (no page links it,
+# robots disallows it, every page of it is noindex) and carries the "Every screen" gallery's committed pictures. Both
+# page walks below leave it out, through the SAME predicate the build census uses (scripts/_dev_hub.py), and the count
+# left out is printed and must be non-zero while forward/ exists (Tier 0, check_floors). Before this, the hub's pages
+# were in html_total_bytes and html_file_count (11 pages on dev 2a6695db1), so a page added for the owner moved a budget
+# no visitor pays. scripts/check_dev_hub_private.py walks html_pages() and fails if it ever yields a hub page.
+from _dev_hub import HUB_DIR, exclude_hub, hub_problems  # noqa: E402
 
 # ---------------------------------------------------------------------------
 # TIER 0 -- NON-TRIVIALITY FLOORS.
@@ -181,6 +188,8 @@ DEFERRED = (
     "app/game-study.worker.js",
     "app/settings-ui.js",
     "app/mastery-gold.js",
+    # v1.401.0 (U264 a): the belt drawn and the slab's pace, imported after the first playable hand or on intent.
+    "app/belt-art.js",
 )
 
 # Ordinary worker JavaScript, shared between two independently created workers.
@@ -396,15 +405,13 @@ def measure(jobs: int = min(6, (os.cpu_count() or 4))) -> dict:
 
     total = 0
     count = 0
-    for f in PUBLIC.rglob("*.html"):
-        if not f.is_file():
-            continue
+    for f in html_pages(PUBLIC):
         total += f.stat().st_size
         count += 1
     out["html_total_bytes"] = total
     out["html_file_count"] = count
 
-    files = _emit_scan(PUBLIC, jobs=jobs)
+    files, out["hub_left_out"] = exclude_hub(_emit_scan(PUBLIC, jobs=jobs))
     cov = _emit_coverage(files)
     out["census"] = {
         "html_file_count": cov["html_pages"],
@@ -432,6 +439,12 @@ def measure(jobs: int = min(6, (os.cpu_count() or 4))) -> dict:
     if missing:
         print(f"WARNING: {len(missing)} sample path(s) not built: {missing}", file=sys.stderr)
     return out
+
+
+def html_pages(public: Path) -> list[Path]:
+    """Every emitted page this budget counts: every *.html under `public` except the dev hub's (scripts/_dev_hub.py)."""
+    pages, _ = exclude_hub({f.relative_to(public).as_posix(): f for f in public.rglob("*.html") if f.is_file()})
+    return [pages[rel] for rel in sorted(pages)]
 
 
 def fmt(n: int) -> str:
@@ -598,6 +611,9 @@ def check_floors(cur: dict) -> int:
         breaches.append(f"html_parse_errors: {census['html_parse_errors']:,} page(s) did "
                         f"not parse; their contents were not counted, so every count "
                         f"above is an undercount of unknown size")
+    breaches += hub_problems(cur.get("hub_left_out", 0))
+    print(f"  · left out of the budget: {cur.get('hub_left_out', 0):,} files under {HUB_DIR} (the owner-only hub; "
+          f"validate:dev-hub gates it; 0 fails while forward/ exists)")
 
     print(f"  · tier-0 coverage: {len(FLOOR_KEYS)} floor checks over "
           f"{census.get('html_file_count', 0)} HTML files; "

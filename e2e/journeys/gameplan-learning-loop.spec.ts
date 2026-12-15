@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { journey } from "../dsl";
+import { journey, masterListSeam } from "../dsl";
 // v1.282.0 (rulings R2, SET1-GO): written when nothing stored meant Classic recall in the sidebar; since then nothing
 // stored is Auto (a new card asks multiple choice), so every journey here states the mode it was written under,
 // Recall, through the DSL (`journey(page, CLASSIC)`), and keeps every assertion.
@@ -136,7 +136,7 @@ async function answerAll(page: any, touch: boolean, again = false) {
 async function hit(page: any, selector: string, touch: boolean) {
   // PUX1: while an ask is open the list (the session's details with it) waits behind ≡ in the navigation; a target of the
   // list not on screen then is reached the way a player reaches it, ≡ first (a target inside the closed details is opened below)
-  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible()) && !(await page.locator("[data-practice-details]").first().isVisible())) await hit(page, "[data-master-list]", touch);
+  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible()) && !(await page.locator("[data-practice-details]").first().isVisible())) await masterListSeam(page);   // (no ≡ since v1.400.0, the owner's lab #43: the list through the doors' seam)
   // Scroll is deliberate here because the reader chose a section. The actual
   // hit still checks the measured centre, opacity and intercepting ancestors.
   const target = page.locator(selector).first();
@@ -197,6 +197,10 @@ test("dashboard and opened plan share counts, target overrun and keyboard-access
   // nothing due in this ruleset's game is left (until then "Practice asks …" and "… only when nothing is due.")
   await expect(reasons, "opening it shows the reasons").toContainText("Master the game asks the cards that are due first, position by position, starting where it is worth most");
   await expect(reasons, "and the owner's rule for new cards").toContainText("New cards come only when nothing due in this game is left");
+  // v1.382.0 (U267 a, win chance only): the new cards' reason ends at "the way you play" and names no loss weight (until then
+  // ", a loss counting as 3 wins" followed, U229 c). POSITIVE on purpose: a "not.toContainText" alone would also pass on a plan
+  // that never reached its value order. Mutant W2 (the words back): red here and in tests/plan_blend.test.mjs
+  await expect(reasons, "win chance only: no loss weight named").toContainText("raise your chance of winning a roll from standing first, the way you play; a card due");
   // v1.248.0: the owner's plain copy (item 9) ends on what the ranking is NOT. A compaction once cut it
   // while the sentence above was the only pin, so the caveat carries its own. Mutant: drop that sentence.
   await expect(reasons, "the ranking's own caveat stays").toContainText("that is not a measure of real grappling");
@@ -338,10 +342,20 @@ test("no-gi defender recommendations retain their actual role and reason", async
   });
   await journey(page).knowsPlanMoves();   // L2: the cards are the subject; the moves of THIS record's plan (no-gi) are known
   await openPractice(page, isMobile);
-  await expect(page.locator('[data-gameplan-reason]')).toHaveAttribute("data-gameplan-reason", key);
+  // PLAN2 (v1.398.0, U270 a): this record has no answer, so until v1.398.0 its plan fell back to the ranking and the comparison's
+  // defender row led today's cards. Today's new cards now come by value from standing, as they did for every player with an
+  // answer (a defending half is priced at nothing); the comparison's rows come with "More new cards", which keeps its
+  // ranking and opens the first deck it adds. The claim is unchanged: that row keeps its role and the comparison's reason
+  await expect(page.locator("[data-plan-more]"), "More new cards keeps the comparison's ranking").toHaveText(/ranked by your study comparison/);
+  await hit(page, "[data-plan-more]", isMobile);
+  // the row it opens is a CARD since v1.400.0 (Master the game is a card over the sidebar), and the card draws its one ask, no
+  // reason line under it (`ngMasterLookCSS`). Restated on the practice branch's merge of PLAN2: the old claim (the reason
+  // paragraph visible), run first on the merged build, was red with that deck's card open and its reason in the DOM, hidden.
+  // Now: that row, opened (its card shown); its role and the comparison's reason, as before, the next two claims
+  await expect(page.locator(`[data-session-row="${key}"][aria-expanded="true"]`), "the defender row, opened (its card)").toBeVisible();
   // one plain sentence per card (item 9): the role is the row's own subtitle, the reason the provider's
   await expect(page.locator(`[data-session-row="${key}"]`)).toContainText("Defender");
-  await expect(page.locator('[data-gameplan-reason]')).toContainText("defense practice credit");
+  await expect(page.locator(`[data-gameplan-reason="${key}"]`)).toContainText("defense practice credit");
   await expect(page.locator('[data-session-complete]')).toHaveCount(0);
 });
 
@@ -412,13 +426,28 @@ test("failed planner load keeps due cards actionable and retries on deliberate i
   }), "the reopened queue itself becomes the plan").toEqual({ same: true, plan: true, review: false });
   // until v1.278.0 the reviews led it ("Due reviews · 2 cards", the review the first row, "2 cards to review across 1
   // technique" first on the count line); the untouched queue now becomes the worth plan WHOLE (U171 a): its first row is the
-  // plan's first, the open card is titled by its position, still answerable, and the count line is the plan's own
+  // plan's first, the open card is titled by its position, still answerable, and the count line is the plan's own.
+  // PLAN2 round 2 (M1): its value is priced after the frame, and a session nobody touched takes the priced plan when it lands,
+  // so the plan is read once it has settled (the line moved from "by how often…" to "by how much…" under a read made before)
+  await journey(page).planSettled();
   const plan = await worthPlan(page);
   await expect(page.locator('[data-session-row][data-session-idx="0"]'), "the first row is the plan's first").toHaveAttribute("data-session-row", plan.queue[0]);
-  const open = await page.evaluate(() => { const s = (window as any).__neural._session, r = s.plan.due.concat(s.plan.fresh).find((x: any) => x.key === s.keys[s.idx]);
-    return (r.seat ? r.seat.replace("|", " \u00b7 ") : "Other cards") + " \u00b7 position " + (r.visit + 1) + " of " + s.plan.visits.length });
-  await expect(page.locator("[data-practice-section]"), "the open card is titled by its position").toHaveText(open);
-  await expect(page.locator('[data-master-bar] [data-mini-reveal]')).toBeVisible();
+  // RESTATED (v1.400.0, after G8's late landing, 51a4f3686): the value lands after the retry's plan, so the untouched queue
+  // reopens on the priced plan's first place AS THE BUTTON OPENS IT (`_masterStart`: the list's first row, `s.first`, its moves
+  // first as a cloze). Here that row is Standing Position, bottom (dev's L2 list puts a place asked for its moves first), so the
+  // open thing is its cloze, not the review at `s.idx`. The old read named the card at `s.idx` and ignored an open cloze: run
+  // first on 5430fbc89's build it was red 4 of 4 (CI run 49286238908, shard 2: "3-4 Mount \u00b7 Bottom \u00b7 position 1 of 3" read,
+  // "Standing Position \u00b7 Bottom \u00b7 position 3 of 3" shown). The claim is kept (the title names what is open) and one is added
+  // (what is open is the button's place). Mutant: the late landing without its `_masterStart` (the pre-G8 redraw) is red at it
+  const open = await page.evaluate(() => { const s = (window as any).__neural._session;
+    const r = s.czOpen == null ? s.plan.due.concat(s.plan.fresh).find((x: any) => x.key === s.keys[s.idx]) : null;
+    const seat = r ? r.seat : s.czOpen, at = r ? r.visit : s.plan.visits.findIndex((v: any) => v.seat === seat);
+    return { seat: seat || "", first: s.first ? s.first.seat || "" : null, cz: !r,
+      title: (seat ? seat.replace("|", " \u00b7 ") : "Other cards") + " \u00b7 position " + (at + 1) + " of " + s.plan.visits.length }; });
+  expect(open.seat, "the untouched queue opens on the plan's first place, as the button does").toBe(open.first);
+  await expect(page.locator("[data-practice-section]"), "the open card is titled by its position").toHaveText(open.title);
+  // still answerable: a card's reveal, or the cloze's Show when the place asks its moves (the old line read the card's alone)
+  await expect(page.locator(open.cz ? "[data-master-bar] [data-cz-show]" : "[data-master-bar] [data-mini-reveal]"), "still answerable").toBeVisible();
   // FOLD1 (v1.278.0): the player opened "Practice details & session queue" to press "Open study plan"; the plan's arrival
   // re-rendered the queue, and the fold is still open (until then it snapped shut, and this step had to open it again)
   await expect(page.locator("[data-practice-details]"), "FOLD1: the fold the player opened is still open").toHaveAttribute("open", "");
@@ -426,46 +455,48 @@ test("failed planner load keeps due cards actionable and retries on deliberate i
 });
 
 // D1 (owner, 2026-09-30): "when no study comparison exists, fall back to the weak-spots ranking so
-// every player, a new one included, always has a plan". A player with nothing due and no comparison
-// opens a plan whose new rows are dealt from the app's OWN weak-spots ranking, in its order.
-// Mutant, recorded 2026-09-30: dropping the fallback in ngGameplanBuild leaves the new rows absent
-// and turns this red at its first assertion.
-test("D1: a new player with no comparison still gets a plan, dealt from the weak-spots ranking", async ({ page, isMobile }) => {
+// every player, a new one included, always has a plan". The first half stands: a player with nothing due and no comparison
+// opens a plan with new rows. The second, the weak spots dealing them, gave way to PLAN2 (v1.398.0; the owner's U270 a, 9 Dec
+// 2026: every pick of the next new technique prepares for a roll that starts standing): they come by value from standing, as
+// every other player's new things do, and the plan's words say so. Mutants, recorded 2026-09-30: dropping the fallback in
+// ngGameplanBuild leaves the new rows absent and turns this red at its first assertion; PLAN2's P1 (the "empty" gate back in
+// practice-queue.src.js) turns it red at "by value" (e2e/journeys/plan-start-standing.spec.ts carries P1's own record).
+test("D1, PLAN2: a new player with no comparison still gets a plan, its new rows by value from standing", async ({ page, isMobile }) => {
   await setup(page, false);
   await page.evaluate(() => {
     const a = (window as any).__neural; a.srs = {}; a.prep = {}; a.settings.dailyGoal = 30;
-    a.moves = {}; a._movesRev = (a._movesRev || 0) + 1;   // a NEW player: no answer of any kind (a known move is an answer, and would give the worth order)
-    const rank = a._gameplanWeakFallback.bind(a);
-    (window as any).__rankInputs = [];
-    a._gameplanWeakFallback = () => { const r = rank(); (window as any).__rankInputs.push(r.rows.map((x: any) => x.key)); return r; };
+    a.moves = {}; a._movesRev = (a._movesRev || 0) + 1;   // a NEW player: no answer of any kind
     a.renderExplorer();
   });
+  // the value is priced after the frame (lazy, v1.340.0); asked here as the drawer's count asks, and waited for
+  await expect.poll(() => page.evaluate(() => { const p = (window as any).__neural.planSummary(); return p && p.value ? p.value.status : null; }),
+    { timeout: 90_000, message: "the value is priced for a player with no answer" }).toBe("ok");
   await openPractice(page, isMobile);
-  // the same class, a sixth read and the two under it (L1-R2): all three lines sit in the fold, read with it open
   await inDetails(page, async () => {
-    await expect(page.locator('[data-session-section="Practice"]')).toContainText("weakest first");
-    await expect(page.locator('[data-gameplan-summary]')).toContainText("weakest spots first");
-    // item 9's caveat on the path every first session takes: Practice asks for no comparison
-    await expect(page.locator('[data-gameplan-summary]'), "the ranking's own game caveat stays").toContainText("These are game effects; they don't measure improvement on the mat.");
+    await expect(page.locator('[data-session-section="Practice"]'), "the count line of a plan by value").toContainText("new, by how much they raise your win chance");
+    await expect(page.locator('[data-gameplan-summary]')).toContainText("new ones by how much they raise your chance of winning from standing");
+    // item 9's caveat on the path every first session takes, in the plan's own words: the game is not the mat
+    await expect(page.locator('[data-gameplan-summary]'), "the game caveat stays").toContainText("that is not a measure of real grappling");
   });
   const got = await page.evaluate(() => {
     const a = (window as any).__neural, s = a._session;
-    return { status: s.plan.status, comparison: s.plan.comparison, fresh: s.plan.fresh.map((r: any) => r.key),
-      rankings: (window as any).__rankInputs as string[][] };
+    return { status: s.plan.status, order: s.plan.order, value: s.plan.value && [s.plan.value.status, s.plan.value.start], comparison: s.plan.comparison,
+      fresh: s.plan.fresh.map((r: any) => r.key), first: s.plan.visits[0] && s.plan.visits[0].seat };
   });
-  expect(got.status).toBe("weak-spots");
+  expect(got.status, "no comparison: the ranking the plan holds is the weak spots").toBe("weak-spots");
+  expect([got.order, got.value], "its new things by value, from standing").toEqual(["worth", ["ok", "standing-position"]]);
   expect(got.fresh.length, "a new player is dealt new techniques").toBeGreaterThan(0);
-  // the plan's order IS the ranking's order: each dealt key appears later in the ranking than the last
-  const ranking = got.rankings.find((keys) => got.fresh.every((k: string) => keys.includes(k)));
-  expect(ranking, "P1-D: frozen queue uses an actual ranking received at deal time").toBeTruthy();
-  const at = got.fresh.map((k: string) => ranking!.indexOf(k));
-  expect(at.every((i) => i >= 0), "every dealt key comes from the weak-spots ranking").toBe(true);
-  expect(at.every((i, n) => !n || i > at[n - 1]), "in the ranking's order").toBe(true);
+  expect(got.first, "standing first").toMatch(/^Standing Position\|(Top|Bottom)$/);
+  await expect(page.locator("[data-plan-more]"), "More new cards, by the same rule").toHaveText("More new cards \u00b7 for rolls that start standing");
   // the cell is painted by `_refreshGameplanUI`'s zero-delay timer (`_paintTrain`), so it is waited on, not read once
   // (FLAKE1: green as a one-shot read even under a 60 ms repaint delay, the plan landing before the press; nothing promises it)
   await expect(page.locator('[data-explore-stats] [data-b="due"]'), "the Explore cell counts the same plan").toHaveAttribute("data-new", String(got.fresh.length));
-  await expect(page.locator(`[data-gameplan-reason="${got.fresh[0]}"]`), "one plain sentence from the ranking's tier")
-    .toHaveText(/^(One of the biggest leaks in your game right now\.|A loose spot in your game, worth tightening\.|Worth polishing once the bigger leaks are closed\.|You.+\.)$/);
+  // one plain sentence: why it is here. Read off the plan's row: the first new deck of a plan by value is a PLACE's own deck
+  // (Standing Position), and Master the game draws no row for a place's own deck (L1-R0), so no line of its own is on the page;
+  // dev's D1 read it from the page because the weak spots' first deck had a row. A returning player's plan is the same since
+  // v1.340.0
+  expect(await page.evaluate(() => (window as any).__neural._session.plan.fresh[0].reason), "one plain sentence: why it is here")
+    .toBe("New cards, picked for how much they raise your chance of winning a roll from standing.");
 });
 
 // P1 deliberately replaces the old completion gate: more work belongs to the same visit.

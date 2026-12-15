@@ -366,7 +366,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the single most important moment to recognize when defending the Double Unders entry?",
+        "question": "Double Unders defense: what moment do you most need to recognize?",
         "answer": "The moment the passer clears your feet off their hips and steps forward to close distance to your thighs. This is the alarm that the underhook entry is imminent. Acting in that narrow window - framing on the hip and inserting a knee shield before both arms are under your thighs - is far easier than escaping a fully locked and stacked control after the hands have clasped.",
         "answer_line": "Feet cleared, opponent steps in",
         "distractors": {
@@ -377,7 +377,8 @@
           "trap": [
             "Wait until fully locked up"
           ]
-        }
+        },
+        "id": "eb2db942"
       },
       {
         "question": "Why does turning your hips to one side beat accepting a flat stack?",
@@ -394,7 +395,7 @@
         }
       },
       {
-        "question": "How can the passer's commitment of both arms under your legs be turned against them?",
+        "question": "Defending Double Unders, both their arms under your legs: what now?",
         "answer": "Because both of the passer's arms are buried under your legs, they cannot post, which leaves their back and their balance exposed. Before their hands clasp and their head anchors, you can dive your head below their hip line into deep half guard, or bridge sharply toward the open side to tip their unpostable base over and come up on top. Their commitment becomes your reversal opportunity.",
         "answer_line": "Dive deep half or bridge",
         "distractors": {
@@ -405,7 +406,8 @@
           "trap": [
             "Turn away to give up back"
           ]
-        }
+        },
+        "id": "9569b4b3"
       }
     ],
     "training_progressions": [

@@ -74,7 +74,7 @@ description: "How to execute Butterfly Guard to X-Guard in BJJ. Attacking perspe
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary mechanical principle that enables the butterfly guard to X-Guard transition?",
+      "name": "Butterfly to X-Guard: what principle makes the transition work?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary mechanical principle is using butterfly hooks to create elevation and off-balance, forcing the opponent to post their leg forward. This forward post creates the space and angle necessary to slide your hips underneath their base and establish X-Guard hooks. The transition succeeds because the opponent's defensive reaction to butterfly elevation naturally positions them for X-Guard entry - their defense against one attack creates the opening for the next."
@@ -82,7 +82,7 @@ description: "How to execute Butterfly Guard to X-Guard in BJJ. Attacking perspe
     },
     {
       "@type": "Question",
-      "name": "Why is maintaining grip control critical throughout the butterfly to X-Guard transition?",
+      "name": "Butterfly to X-Guard: what do your grips stop them doing?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Grip control serves multiple essential functions: it controls the opponent's posture preventing them from stepping backward, creates the forward pressure that forces them to post their leg, maintains connection during the hip slide so they cannot clear their leg, and sets up immediate sweep opportunities once X-Guard is established. Without grips, the opponent can simply pull their leg out and disengage before the transition completes, making the entire sequence fail."
@@ -90,7 +90,7 @@ description: "How to execute Butterfly Guard to X-Guard in BJJ. Attacking perspe
     },
     {
       "@type": "Question",
-      "name": "They post their right leg after your butterfly elevation: what hip slide direction and body angle?",
+      "name": "Butterfly to X-Guard, right leg posted: how do you slide your hips?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You should slide your hips toward the right side, positioning your body perpendicular to their right leg in a T-shape. Your left shoulder (inside shoulder) should point toward their posted right foot as you slide underneath. This perpendicular angle allows your legs to properly create the X configuration with maximum leverage. Sliding straight backward or at the wrong angle results in hooks that lack the proper leverage to control and sweep effectively."
@@ -98,7 +98,7 @@ description: "How to execute Butterfly Guard to X-Guard in BJJ. Attacking perspe
     },
     {
       "@type": "Question",
-      "name": "Why should you maintain at least one butterfly hook until the first X-Guard hook is secured?",
+      "name": "Butterfly to X-Guard: what does keeping one butterfly hook give you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintaining a butterfly hook provides continuous control and prevents the opponent from stepping back or disengaging during the transition. This creates a bridge between positions where you are never without control of their leg. Releasing both butterfly hooks prematurely leaves a gap where the opponent can easily clear their leg and pass. The butterfly hook should transform into the X-Guard inside hook in a continuous motion rather than two separate distinct movements."
@@ -106,7 +106,7 @@ description: "How to execute Butterfly Guard to X-Guard in BJJ. Attacking perspe
     },
     {
       "@type": "Question",
-      "name": "Once X-Guard is set, what two opposing forces do your legs create, and why do they matter?",
+      "name": "X-Guard set: what do your outside and inside legs each do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The outside leg across the hip pushes away from you while the inside leg behind the knee pulls toward you. These opposing forces create powerful off-balancing that destabilizes the opponent by splitting their base in two directions simultaneously. The push-pull dynamic is what makes X-Guard such an effective sweeping position because the opponent cannot counter both forces at once. Proper hook placement with active tension in both directions is critical for maintaining this mechanical advantage."
@@ -114,7 +114,7 @@ description: "How to execute Butterfly Guard to X-Guard in BJJ. Attacking perspe
     },
     {
       "@type": "Question",
-      "name": "They step the targeted leg back before your X-Guard hooks lock: what is your immediate response?",
+      "name": "Butterfly to X-Guard, they step the leg back early: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Scoot your hips forward aggressively following their retreating leg while maintaining contact with your remaining butterfly hook and upper body grips. If they fully clear the leg, immediately switch to the opposite leg as your new target since their weight has shifted in that direction. If you cannot capture either leg, recover to seated guard or shin-to-shin position using your grips to prevent them from establishing a passing position. Never stay flat on your back chasing a failed entry."

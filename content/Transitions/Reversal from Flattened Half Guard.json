@@ -486,7 +486,7 @@
     ],
     "flashcards": [
       {
-        "question": "In flattened half guard top, what cue shows a reversal rather than just frame recovery?",
+        "question": "Flattened Half Guard top: what cue shows reversal, not frame recovery?",
         "answer": "The key distinguishing cue is the depth and direction of the underhook. Frame recovery underhooks stay relatively shallow at armpit depth, while reversal underhooks drive deep past your center line toward your lat or far hip. Additionally, the bottom player's free hand positioning reveals intent - framing on your shoulder indicates recovery, while gripping your hip or belt indicates sweep intent. Recognizing underhook depth early gives you the most time to implement preventive measures.",
         "answer_line": "Deep underhook, hand on hip",
         "distractors": {
@@ -497,10 +497,11 @@
           "trap": [
             "Wait until the bridge starts"
           ]
-        }
+        },
+        "id": "ca687eb6"
       },
       {
-        "question": "Why is posting your far hand a reactive defense here, and what are its limitations?",
+        "question": "Flattened Half Guard top: when does posting your far hand work?",
         "answer": "Posting the far hand only becomes necessary after the bridge has initiated, meaning you have already failed to prevent the reversal prerequisites. While effective at stopping the sweep, posting removes your hand from hip control duties, potentially allowing the bottom player to insert their knee for guard recovery through a different pathway. The limitation is that you trade one defensive problem for another, which is why proactive underhook denial is the superior strategy.",
         "answer_line": "Only works after bridge starts",
         "distractors": {
@@ -511,10 +512,11 @@
           "trap": [
             "Rely on it, skip underhook denial"
           ]
-        }
+        },
+        "id": "f63e4df7"
       },
       {
-        "question": "You feel the bottom player tighten their half guard hook—how do you adjust base and pressure?",
+        "question": "Flattened Half Guard top, their hook tightens: how do you adjust?",
         "answer": "A tightening hook signals sweep preparation. Respond by widening your base slightly on the underhook side, increasing your crossface pressure to limit their ability to generate bridge power, and beginning active leg extraction work. Do not wait for the bridge to start. The hook tightening is a preparatory action that gives you a window to deny the prerequisites before the explosive phase begins. Work to loosen the hook through hip circling and knee positioning while maintaining chest pressure.",
         "answer_line": "Widen base, extract leg now",
         "distractors": {
@@ -525,10 +527,11 @@
           "trap": [
             "Loosen crossface to reset"
           ]
-        }
+        },
+        "id": "727a3bec"
       },
       {
-        "question": "Their bridge catches you and you start to tip—what is the emergency recovery sequence?",
+        "question": "Flattened Half Guard top, their bridge tips you: how do you recover?",
         "answer": "If the bridge catches you and you begin to tip, immediately post your far hand as wide as possible to create emergency base. Simultaneously drop your hips toward the mat on the posting side to lower your center of gravity. If the sweep continues despite the post, prepare to recover guard rather than fighting the reversal from a losing position. The worst response is going stiff and toppling - staying relaxed and posting gives you the best chance of maintaining position or at minimum recovering to a neutral guard position rather than being swept to full side control.",
         "answer_line": "Post wide, drop hips low",
         "distractors": {
@@ -539,7 +542,8 @@
           "trap": [
             "Stiffen up and resist hard"
           ]
-        }
+        },
+        "id": "39788cd7"
       }
     ],
     "training_progressions": [

@@ -64,7 +64,7 @@ description: "How to defend against Heel Grab Sweep in BJJ. Recognition cues, de
     },
     {
       "@type": "Question",
-      "name": "Why is sitting your hips down effective against this sweep but also potentially dangerous?",
+      "name": "Heel Grab Sweep defense: what is the risk of sitting your hips down?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Sitting your hips down and back is effective because it lowers your center of gravity below the elevation point where the opponent's leg extension generates sweeping force, essentially nullifying the mechanics of the sweep. However, it is dangerous because sitting brings your leg deeper into the opponent's entanglement and exposes you to transitions to Ashi Garami, Outside Ashi-Garami, or direct heel hook attacks. You must be prepared to immediately address leg lock threats if you choose this defensive option."
@@ -72,7 +72,7 @@ description: "How to defend against Heel Grab Sweep in BJJ. Recognition cues, de
     },
     {
       "@type": "Question",
-      "name": "How should you position your free leg to resist the diagonal sweeping forces of this technique?",
+      "name": "Heel Grab Sweep, defending: how do you set your free leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Position your free leg wide and diagonally behind you, creating a triangular base with your feet spread apart. The leg should be placed opposite the direction the opponent is trying to sweep you, which you can determine by observing which side they have shifted their hips toward. Keep your knee bent and maintain the ability to quickly reposition if the opponent changes their sweeping angle. A wide diagonal base resists forces from multiple directions, which is essential against the two-force sweep mechanics."
@@ -80,7 +80,7 @@ description: "How to defend against Heel Grab Sweep in BJJ. Recognition cues, de
     },
     {
       "@type": "Question",
-      "name": "They have both hands on your heel and extend explosively — what is your emergency defense?",
+      "name": "Heel Grab Sweep, they extend hard: what is your emergency defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the sweep has already been initiated with the explosive extension, your emergency response is to immediately post your hand on the mat behind you in the direction you are falling to prevent a full sweep completion. Simultaneously try to turn your body toward the opponent rather than falling flat backward, which can allow you to establish a scramble position rather than conceding full top control. This is a last-resort option, as effective defense should prevent reaching this stage through earlier grip fighting and base management."
@@ -88,7 +88,7 @@ description: "How to defend against Heel Grab Sweep in BJJ. Recognition cues, de
     },
     {
       "@type": "Question",
-      "name": "What is the relationship between this sweep's counter-defense and leg lock vulnerability?",
+      "name": "Heel Grab Sweep, defending: what risk comes with defending the sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Many effective defenses against the Heel Grab Sweep, particularly sitting down and lowering your base, bring your trapped leg deeper into the opponent's control and closer to leg entanglement configurations. The opponent can smoothly transition from a failed sweep attempt into Ashi Garami, Outside Ashi-Garami, or heel hook entries. Effective defenders must balance their anti-sweep positioning with leg lock awareness, being prepared to immediately address leg entanglement threats when they shut down the sweep. This creates the fundamental dilemma of the Single Leg X position."

@@ -50,7 +50,7 @@ description: "Defend against the omoplata from armbar control in BJJ. Recognitio
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do you recognize that the attacker is transitioning from armbar to omoplata?",
+      "name": "Armbar Control, defending: what do you see when they go to omoplata?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The key recognition cues are the attacker's far leg lifting away from your body and beginning to swing over your head, a shift in their hip angle from perpendicular armbar alignment to rotating parallel, and the release of one hand from your wrist while the other maintains control. You will also feel decreased extension pressure on your elbow replaced by a rotational loading sensation on your shoulder as their leg crosses over. Recognizing these cues early gives you the maximum escape window."
@@ -58,7 +58,7 @@ description: "Defend against the omoplata from armbar control in BJJ. Recognitio
     },
     {
       "@type": "Question",
-      "name": "When should you tap to the omoplata from armbar control to prevent injury?",
+      "name": "Omoplata defense: when do you tap to prevent injury?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately when you feel your shoulder being forced into internal rotation beyond your comfortable range and you cannot execute any remaining escape option. If the attacker has seated position with hip control established and your shoulder is rotating despite your defensive efforts, the mechanical advantage has shifted irreversibly. Tap before you feel sharp pain or a popping sensation — the shoulder joint can suffer permanent damage quickly once the rotational threshold is exceeded. Never hesitate to tap early in training."
@@ -66,7 +66,7 @@ description: "Defend against the omoplata from armbar control in BJJ. Recognitio
     },
     {
       "@type": "Question",
-      "name": "What is the most effective defensive option during the transition phase?",
+      "name": "Omoplata transition: what is your best defense, and when?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most effective defense during the transition is the forward roll, executed before the attacker establishes far hip control. As soon as you recognize the leg swinging over your head, tuck your chin, commit your weight forward, and roll over your trapped shoulder. The roll must be initiated before the attacker sits up and grips your hip — once hip control is established, the roll becomes blocked and your best escape window closes. Timing is the decisive factor in this defense."
@@ -74,7 +74,7 @@ description: "Defend against the omoplata from armbar control in BJJ. Recognitio
     },
     {
       "@type": "Question",
-      "name": "What common defensive mistake most often leads to injury in this position?",
+      "name": "Omoplata defense: what mistake most often causes injury?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most dangerous mistake is attempting to explosively posture up or muscle out against a fully locked omoplata with hip control. When the attacker has tight leg control and your shoulder is already loaded under rotational pressure, a sudden forceful postural change can spike the rotational force on the shoulder joint, causing acute injury to the rotator cuff or labrum. Instead, focus on incremental positional improvements or accept the tap if escape options have genuinely closed."
@@ -82,7 +82,7 @@ description: "Defend against the omoplata from armbar control in BJJ. Recognitio
     },
     {
       "@type": "Question",
-      "name": "How should you position your free arm when defending the omoplata transition?",
+      "name": "Omoplata transition, defending: what do you do with your free arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your free arm should immediately post on the mat on the far side of your body, creating a structural frame that prevents you from being flattened face-down. This posted arm gives you the base needed to resist the attacker's forward pressure and maintains enough space to attempt a forward roll or turn into the attacker. Never reach backward toward the attacker with your free hand, as this removes your only structural support against the flattening pressure that makes the finish nearly inescapable."

@@ -240,7 +240,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the most critical element of pressure to establish before attempting the back step?",
+        "question": "Back Step top: what pressure do you establish first?",
         "answer": "Forward chest pressure driving down toward the opponent's upper body is the most critical element. This pressure prevents them from sitting up and maintaining strong leg entanglement structure, and it creates the conditions necessary for successfully clearing your trapped leg and passing to side control. Without sufficient chest pressure, opponents can easily sit up, strengthen their leg control, and prevent the pass entirely.",
         "answer_line": "Forward chest pressure down",
         "distractors": {
@@ -251,10 +251,11 @@
           "trap": [
             "Pull head down for guillotine"
           ]
-        }
+        },
+        "id": "a2c08c0b"
       },
       {
-        "question": "Why is controlling the opponent's near arm essential before executing the back step?",
+        "question": "Back Step top: why control their near arm before you step?",
         "answer": "Controlling the near arm prevents the opponent from creating frames that push your chest away and maintain distance. Frames allow them to keep strong leg control and better attacking positions. By securing their near arm (wrist, sleeve, or tricep grip), you remove their ability to post and create space, making your forward pressure and back step movement much more effective and difficult to counter.",
         "answer_line": "Pin near arm, kill their frames",
         "distractors": {
@@ -265,10 +266,11 @@
           "trap": [
             "Release arm, grab both ankles"
           ]
-        }
+        },
+        "id": "340f8934"
       },
       {
-        "question": "How does the size and commitment of your back step movement affect the success of the pass?",
+        "question": "Back Step top: how big and committed should your step be?",
         "answer": "A large, committed back step that brings your entire leg over the opponent's body in one motion is essential for success. Small, hesitant steps leave your leg trapped halfway and allow the opponent to maintain partial control or recover full guard. The back step should be deliberate and explosive, with your knee ending near their far shoulder area, completely clearing their body and changing your angle of attack. Half-committed steps are one of the most common reasons for technical failure.",
         "answer_line": "One explosive step, leg fully over",
         "distractors": {
@@ -279,10 +281,11 @@
           "trap": [
             "Pause halfway to fix your grips"
           ]
-        }
+        },
+        "id": "f6cf1de3"
       },
       {
-        "question": "From outside ashi, when should you back step and when must you abort it?",
+        "question": "Back Step, outside ashi: when do you go, and when do you abort?",
         "answer": "The back step is most effective when initiated early in the leg entanglement sequence, particularly when the opponent is entering or establishing outside ashi-garami but has not yet locked in tight heel hook controls. If the opponent successfully locks in a tight heel hook configuration with both legs locked and good grip position on your heel, you should abandon the back step attempt entirely and focus on immediate heel hook defense (hiding heel, turning knee inward, stripping grips). Attempting to back step from a locked heel hook position puts your knee and ankle at severe injury risk.",
         "answer_line": "Step early, abort if heel hook locks",
         "distractors": {
@@ -293,10 +296,11 @@
           "trap": [
             "Muscle the pass into the finish"
           ]
-        }
+        },
+        "id": "066a977b"
       },
       {
-        "question": "How do you adjust your back step if they switch from outside ashi to inside ashi?",
+        "question": "Back Step, they switch to inside ashi: what do you adjust?",
         "answer": "When the opponent transitions to inside ashi during your pass attempt, you must adjust by placing extra emphasis on heel protection as you execute the back step. Your heel is now closer to their body and more vulnerable to heel hook attacks. Focus on hiding your heel by keeping your knee turned inward, and consider using your free hand to strip any grips they establish on your heel before completing the step. The basic mechanics remain the same, but your defensive awareness must increase. If they achieve strong inside ashi controls with good heel exposure, consider alternative escapes rather than forcing the back step.",
         "answer_line": "Hide heel, turn knee inward",
         "distractors": {
@@ -307,10 +311,11 @@
           "trap": [
             "Expose heel to finish step faster"
           ]
-        }
+        },
+        "id": "f9a6f648"
       },
       {
-        "question": "What are the key differences in execution between gi and no-gi back step passing?",
+        "question": "Back Step passing: what sets gi apart from no-gi?",
         "answer": "In gi back step passing, you have more grip options for controlling the near arm (sleeve grips, belt grips) and establishing your crossface (collar and lapel grips). These grips provide more secure control but can slow down your movement. In no-gi, you rely more on direct body contact, underhooks, overhooks, and wrist control. The no-gi version requires more explosive movement and tighter pressure since grips are less secure. No-gi also sees faster transitions and counters, so your back step commitment must be even more decisive. The fundamental mechanics remain identical, but grip strategies and pressure maintenance differ significantly.",
         "answer_line": "Gi grips control, no-gi speed",
         "distractors": {
@@ -321,10 +326,11 @@
           "trap": [
             "Ignore grips entirely in no-gi"
           ]
-        }
+        },
+        "id": "be194dbe"
       },
       {
-        "question": "Your opponent posts their far hand on the mat as you initiate the back step - how do you adjust?",
+        "question": "Back Step, they post their far hand: how do you adjust?",
         "answer": "A far-side post indicates the opponent is preparing to sit up or create a frame to block your shoulder pressure. You must swim your near arm underneath their posting arm to establish an underhook before completing the step. Alternatively, collapse their post by driving your shoulder into their posting arm while accelerating through the back step. Do not ignore the post and complete the step without addressing it, as the opponent will use that frame to immediately create space and begin guard recovery once you arrive in side control.",
         "answer_line": "Swim underhook or collapse post",
         "distractors": {
@@ -335,10 +341,11 @@
           "trap": [
             "Release near arm to chase post"
           ]
-        }
+        },
+        "id": "adb4d92d"
       },
       {
-        "question": "During the back step pin, what direction should your shoulder drive, and why is that angle critical?",
+        "question": "Back Step pin, top: which way does your shoulder drive?",
         "answer": "Your shoulder should drive at a 45-degree angle downward and across the opponent's sternum, not straight down. This diagonal force vector accomplishes two things simultaneously: it pins their shoulders flat to the mat preventing them from turning into you, and it drives their hips away preventing guard recovery. A purely downward force allows them to shrimp sideways, while a purely lateral force allows them to bridge up. The diagonal combines both pinning and flattening mechanics for maximum control.",
         "answer_line": "45-degree diagonal across sternum",
         "distractors": {
@@ -349,10 +356,11 @@
           "trap": [
             "Drive force toward hips only"
           ]
-        }
+        },
+        "id": "725ce31d"
       },
       {
-        "question": "Your back step is blocked and you're still in outside ashi: what chain attacks follow?",
+        "question": "Outside Ashi top, Back Step blocked: which passes can you chain to?",
         "answer": "When the back step is blocked, you have several chain options depending on how the opponent stopped you. If they maintained strong leg control, consider switching to a knee slice pass by redirecting your leg to the inside rather than over the top. If they sat up with good posture, try a leg weave pass by threading your free leg through their guard structure. If they created frames, address the frames first then re-attempt. The key is not to force the same technique repeatedly but to use their defensive reaction to set up the next pass in your sequence, creating a passing dilemma where their defense to one pass exposes them to another.",
         "answer_line": "Chain to knee slice or leg weave",
         "distractors": {
@@ -363,7 +371,8 @@
           "trap": [
             "Force leg through, risk your heel"
           ]
-        }
+        },
+        "id": "61d2917c"
       },
       {
         "question": "What near-arm grip best controls the back step in gi and no-gi?",
@@ -472,7 +481,7 @@
     ],
     "flashcards": [
       {
-        "question": "What's the earliest cue they're back stepping rather than just extracting the leg from your ashi?",
+        "question": "Ashi defense: what first cue says back step, not leg extraction?",
         "answer": "The earliest cue is the direction of their pressure and weight shift. A standard leg extraction involves the opponent pulling their leg backward and away from you, shifting weight rearward. A back step involves the opposite - the opponent drives forward with chest pressure onto your upper body while their free hand reaches to clear your top leg. This forward commitment is the distinguishing signal that differentiates a pass attempt from an escape attempt and should trigger your defensive response immediately.",
         "answer_line": "Forward chest pressure onto you",
         "distractors": {
@@ -483,10 +492,11 @@
           "trap": [
             "Turn belly-down to chase the leg"
           ]
-        }
+        },
+        "id": "f67671f9"
       },
       {
-        "question": "Why does threatening a heel hook defend the back step even if you can't finish it?",
+        "question": "Back Step defense: what does a heel hook threat force them to do?",
         "answer": "The heel hook threat creates a dilemma for the opponent: if they continue the back step while your heel hook grip is engaged, the rotational force of their stepping motion combined with your grip can cause serious knee injury. This forces them to stop their pass, address the submission threat by stripping your grips, and restart their sequence. Even an imperfect heel hook attempt buys you critical seconds to re-establish your posture and tighten your leg entanglement. The threat is often as effective as the actual submission in disrupting the pass.",
         "answer_line": "Forces them to stop, strip grips",
         "distractors": {
@@ -497,10 +507,11 @@
           "trap": [
             "Let go to fix your own posture"
           ]
-        }
+        },
+        "id": "64d0bebf"
       },
       {
-        "question": "They've cleared your top leg mid back step: what best prevents the pass now?",
+        "question": "Back Step, they cleared your top leg: what best stops the pass now?",
         "answer": "At this late stage, your best option is guard recovery rather than trying to re-establish the broken leg entanglement. As their leg clears over your body, immediately work to insert your near knee between your bodies to establish a knee shield or half guard. Your hands should be creating frames on their shoulders and hips to prevent them from settling their weight. The window for this recovery is extremely short - you must act during their stepping motion before they drive shoulder pressure and establish crossface control.",
         "answer_line": "Insert knee, recover half guard",
         "distractors": {
@@ -511,10 +522,11 @@
           "trap": [
             "Turtle up to protect your back"
           ]
-        }
+        },
+        "id": "0a62d7a6"
       },
       {
-        "question": "How does maintaining seated posture mechanically prevent the back step from succeeding?",
+        "question": "Back Step defense: what does staying seated upright keep in place?",
         "answer": "Seated posture prevents the back step through multiple mechanical advantages. First, your upright torso keeps your leg triangle structure intact because your hips are angled correctly to maintain the figure-4 lock. Second, an upright position means the opponent cannot generate the forward chest pressure needed to flatten you and free their trapped leg. Third, your seated position keeps your arms in optimal position to create frames and threaten submissions. When you are driven flat, all three of these mechanical advantages disappear simultaneously, which is why posture is the foundational defensive element.",
         "answer_line": "Upright torso keeps figure-4 lock",
         "distractors": {
@@ -525,10 +537,11 @@
           "trap": [
             "Lie flat to trap their leg"
           ]
-        }
+        },
+        "id": "75da7950"
       },
       {
-        "question": "From ashi, when is a counter-roll or inversion better than recovering guard against the back step?",
+        "question": "Back Step defense: when do you invert instead of recovering guard?",
         "answer": "The counter-roll is appropriate when the opponent commits aggressively to the back step with significant forward momentum and their weight is already passing over your body. In this scenario, their committed momentum can be redirected by inverting underneath them. Guard recovery is the better choice when the opponent is methodically and slowly executing the back step with controlled pressure, because their controlled weight distribution makes inversion extremely difficult and likely to fail. Assess their speed and commitment - explosive passes invite inversions, methodical passes require positional guard recovery.",
         "answer_line": "Invert when they blitz with momentum",
         "distractors": {
@@ -539,7 +552,8 @@
           "trap": [
             "Turn belly-down to explode free"
           ]
-        }
+        },
+        "id": "ec008b09"
       }
     ],
     "training_progressions": [

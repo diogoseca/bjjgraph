@@ -848,7 +848,7 @@
     ],
     "flashcards": [
       {
-        "question": "In butterfly bottom, they drive heavy chest pressure to flatten you — what adjustment do you make?",
+        "question": "Butterfly bottom, chest pressure flattens you: what do you do?",
         "answer": "First, post one hand behind you on the mat to create a frame preventing you from being driven flat. Simultaneously pull with your collar or underhook grip while pumping your hooks upward to create space. The combination of posting, pulling, and hook elevation should restore your upright posture. If you cannot restore posture, transition to half butterfly or closed guard before being completely flattened - a flat position eliminates your hook leverage entirely.",
         "answer_line": "Post hand, pull grip, pump hooks",
         "distractors": {
@@ -859,10 +859,11 @@
           "trap": [
             "Let them flatten, then escape"
           ]
-        }
+        },
+        "id": "37b1b00d"
       },
       {
-        "question": "What are the essential grips for maintaining effective butterfly hook control?",
+        "question": "Butterfly Guard: which grips do you need to keep hook control?",
         "answer": "Primary grips include collar grip on the same side as your intended sweep direction (allows you to pull their weight onto your sweeping hook), underhook on the opposite side (provides upper body control and arm drag threat), and sleeve or wrist control to prevent them posting. In no-gi, double underhooks or collar tie with wrist control serve similar functions. The grips must connect to your hook action - they direct where opponent's weight goes when you elevate.",
         "answer_line": "Collar same side, underhook other",
         "distractors": {
@@ -873,10 +874,11 @@
           "trap": [
             "Grip both ankles instead of collar"
           ]
-        }
+        },
+        "id": "a4db4fc6"
       },
       {
-        "question": "They drive a knee through your butterfly hooks to smash — how do you shut it down?",
+        "question": "Butterfly bottom, their knee drives through your hooks: what now?",
         "answer": "When you feel them loading weight onto one knee to drive through, immediately remove the same-side hook and hip escape in that direction, transitioning to deep half guard by getting your shoulder under their driving leg. The key is recognizing the smash early - once their knee passes your hip line, the smash is already successful. Alternatively, you can elevate explosively before they commit their weight, turning their forward momentum into sweep momentum.",
         "answer_line": "Remove hook, go deep half",
         "distractors": {
@@ -887,10 +889,11 @@
           "trap": [
             "Wait until knee passes hip line"
           ]
-        }
+        },
+        "id": "6a42acbf"
       },
       {
-        "question": "What grip priorities should you establish before attempting a butterfly sweep?",
+        "question": "Butterfly Guard: which grip do you get first before a sweep?",
         "answer": "First establish collar grip on the side you plan to sweep toward - this pulls their weight onto your sweeping hook. Second, secure underhook or overhook on the opposite side to prevent them posting in that direction. These two grips create the directional control needed for the sweep. Only initiate the sweep once both controls are secure - attempting sweeps without proper grips results in opponent easily posting and passing.",
         "answer_line": "Collar grip on sweep side first",
         "distractors": {
@@ -901,10 +904,11 @@
           "trap": [
             "Reach far underhook, expose the back"
           ]
-        }
+        },
+        "id": "a9f9bfbd"
       },
       {
-        "question": "How do you apply constant hook pressure without exhausting your hip flexors?",
+        "question": "Butterfly Hook Control: how do you keep hook pressure without tiring?",
         "answer": "Rather than maintaining maximum tension constantly, use rhythmic pulsing pressure - brief moments of strong elevation followed by momentary relaxation. This fatigue-resistant approach keeps opponent off-balance without burning out your hip flexors. Position your feet at the crease of their hips where minimal effort produces maximum disruption. Focus on timing your maximum pressure to coincide with sweep attempts rather than fighting a constant battle of strength.",
         "answer_line": "Pulse pressure, feet at hip crease",
         "distractors": {
@@ -915,10 +919,11 @@
           "trap": [
             "Hold maximum tension the entire roll"
           ]
-        }
+        },
+        "id": "244fe8bf"
       },
       {
-        "question": "Your opponent posts their hand wide when you initiate a sweep - what is your immediate adjustment?",
+        "question": "Butterfly Hook Sweep, they post a hand wide: what do you do next?",
         "answer": "The wide post exposes two immediate opportunities. First option: switch sweep direction to the opposite side since their weight is now committed to the posted side. Second option: attack the posted arm with a kimura grip since it's isolated away from their body. Third option: if they've squared their hips to post, execute an arm drag on the near arm since their posting side cannot react quickly. The posted hand is not a successful defense - it's an opportunity they've given you.",
         "answer_line": "Switch direction or kimura arm",
         "distractors": {
@@ -929,10 +934,11 @@
           "trap": [
             "Push through original direction"
           ]
-        }
+        },
+        "id": "beaa8d8a"
       },
       {
-        "question": "How do you manage energy when maintaining butterfly guard against a patient, pressure-based passer?",
+        "question": "Butterfly guard vs a patient pressure passer: how do you save energy?",
         "answer": "Avoid trying to sweep every few seconds against someone who stays low and heavy. Instead, use your hooks to prevent them settling while grip fighting to establish advantageous controls. When they become static waiting for you to tire, that's when you execute crisp sweep attempts. Alternate between active hook pressure and moments of positional holding. Consider transitioning to half guard or closed guard if they're content to wait - these positions allow better energy conservation while maintaining offense.",
         "answer_line": "Grip fight, wait for openings",
         "distractors": {
@@ -943,10 +949,11 @@
           "trap": [
             "Let them settle into pressure"
           ]
-        }
+        },
+        "id": "fbc3297a"
       },
       {
-        "question": "Your butterfly sweep fails and they pass to half guard — how do you stop the pass and recover?",
+        "question": "Butterfly bottom, they pass to half guard: how do you stop the pass?",
         "answer": "Immediately frame against their crossface with your inside arm and establish an underhook with your outside arm. Your bottom knee should shield against them completing the pass while your top leg looks to re-establish butterfly hook or go to knee shield. The underhook is critical - without it, they'll flatten you and complete the pass. From this defensive half guard, you can work back to butterfly if you secure the underhook, or transition to deep half by getting under their base.",
         "answer_line": "Frame crossface, get underhook",
         "distractors": {
@@ -957,7 +964,8 @@
           "trap": [
             "Let go of underhook, turn away"
           ]
-        }
+        },
+        "id": "a4314293"
       }
     ],
     "clips": [
@@ -972,7 +980,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What foot configuration defines Butterfly Hook Control and distinguishes it from other open guards?",
+      "question": "Butterfly Hook Control: what foot setup sets it apart?",
       "answer": "The defining feature is both insteps hooked inside the opponent's thighs, with the tops of the feet wedged into the inner-thigh crease rather than merely resting on the hips. This inside-the-thigh placement lets the seated player load elevation directly into the opponent's base through the femur, unlike the shin-based frames of positions like Z-guard or the foot-on-hip control of other open guards. The hooks keep a live connection to the opponent's lower body so that any lift immediately unsettles the top player's weight. It is this bilateral inside-hook structure, not a grip, that makes the position a butterfly configuration.",
       "answer_line": "Insteps hooked inside thighs",
       "distractors": {
@@ -983,7 +991,8 @@
         "trap": [
           "Hooks placed outside their thighs"
         ]
-      }
+      },
+      "id": "a9526086"
     },
     {
       "question": "Why is upright posture a shared requirement in butterfly hook control, not just a bottom preference?",

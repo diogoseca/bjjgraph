@@ -80,7 +80,7 @@ description: "Learn to execute the Re-flatten from Dogfight as the top player. D
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the three simultaneous pressure vectors used in the re-flatten sequence?",
+      "name": "Dogfight re-flatten: what three pressures do you apply together?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The three pressure vectors are crossface pressure driving the opponent's head offline, whizzer torque pulling their underhook shoulder toward the mat, and hip drive generating forward and downward force through body weight. All three must work in coordination to overcome the opponent's structural resistance and collapse their kneeling posture systematically."
@@ -88,7 +88,7 @@ description: "Learn to execute the Re-flatten from Dogfight as the top player. D
     },
     {
       "@type": "Question",
-      "name": "Their underhook is shallow and outside post is narrow — when do you start the re-flatten?",
+      "name": "Dogfight top, shallow underhook, narrow post: when do you re-flatten?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This is the ideal moment to initiate the re-flatten because both structural supports are compromised simultaneously. The shallow underhook means your whizzer will have maximum leverage advantage, and the narrow posting leg means less lateral base to resist your driving pressure. Attack immediately before the opponent can deepen their underhook or widen their base to restore structural integrity."
@@ -96,7 +96,7 @@ description: "Learn to execute the Re-flatten from Dogfight as the top player. D
     },
     {
       "@type": "Question",
-      "name": "Which body position element most determines whether the re-flatten from dogfight succeeds?",
+      "name": "Dogfight re-flatten: which element most decides if it works?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The crossface is the most critical element because it controls the opponent's head position, which dictates their ability to maintain forward pressure and structural integrity through the underhook. Without an effective crossface, the opponent can maintain their head position and forward drive, making the whizzer and hip pressure alone insufficient to collapse their posture."
@@ -112,7 +112,7 @@ description: "Learn to execute the Re-flatten from Dogfight as the top player. D
     },
     {
       "@type": "Question",
-      "name": "What grip positioning on the whizzer arm maximizes your torque for the re-flatten?",
+      "name": "Dogfight re-flatten: where on their arm does your whizzer grip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The whizzer should grip at or above the opponent's elbow on their underhook arm, with your arm threaded deeply over their arm and pulled tight against your ribs. This positioning creates the longest possible lever arm for generating rotational torque. A whizzer that only controls the wrist or forearm provides insufficient leverage to redirect the opponent's underhook force and break their structural integrity."
@@ -120,7 +120,7 @@ description: "Learn to execute the Re-flatten from Dogfight as the top player. D
     },
     {
       "@type": "Question",
-      "name": "They redirect your forward drive laterally into a sweep — what error caused this?",
+      "name": "Dogfight re-flatten, they sweep your drive: what error caused it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The error was overcommitting weight forward beyond your center of balance without maintaining adequate base through your posted free leg. Effective re-flattening requires controlled incremental pressure where your center of gravity stays over your knees, not projected past them. The correction is to widen your free leg base, apply pressure through hip weight transfer rather than forward lunging, and maintain the ability to retract if the opponent redirects your force."

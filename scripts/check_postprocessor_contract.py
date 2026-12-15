@@ -58,6 +58,10 @@ ARTICLE_EXCEPTIONS = frozenset({
     'dev/userjourneys/index.html',
     'dev/components/index.html',
     'dev/screens/index.html',
+    # SCREENS1 (v1.399.4, orchestrator Q1 a): the owner-only gallery of every screen, shot from the real
+    # build. A grid of tiles drawn by forward/every-screen/app.js, not an article; noindex, and kept out of
+    # every public surface by validate:dev-hub (scripts/check_dev_hub_private.py).
+    'dev/every-screen/index.html',
 })
 LITERAL_SHAPES = (
     ('charset', r'<meta charset="utf-8"/>', 1),

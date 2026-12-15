@@ -99,7 +99,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the main danger in engaging inverted guard, and how should you base to prevent it?",
+        "question": "Inverted Guard, top: how do you stay safe from the berimbolo?",
         "answer": "The primary danger is the berimbolo or rolling back take sequence where the inverted player uses your forward momentum to spin underneath and take your back. To mitigate this, maintain a wide base with weight distributed evenly, keep your hips back rather than driving forward, and control the opponent's far hip or pants to prevent them from initiating rotation. Never lean your weight forward without first controlling their hips.",
         "answer_line": "Control far hip, keep base wide",
         "distractors": {
@@ -110,10 +110,11 @@
           "trap": [
             "Lean weight forward without control"
           ]
-        }
+        },
+        "id": "3b3eea1e"
       },
       {
-        "question": "When your opponent starts to invert, what is the best window to pressure and shut it down?",
+        "question": "Inverted Guard, top: when is the best window to shut down inversion?",
         "answer": "The optimal timing window is during the initial inversion phase before they establish full shoulder contact and hip elevation. Once they achieve optimal inversion with elevated hips and rotational capability, passing becomes significantly harder. Attack immediately when you see them begin to turn their hips and shoulders toward the mat, before they can establish grips and foot placement on your body.",
         "answer_line": "Attack during initial inversion",
         "distractors": {
@@ -124,10 +125,11 @@
           "trap": [
             "Let them settle, then smash pass"
           ]
-        }
+        },
+        "id": "d7dbaf3b"
       },
       {
-        "question": "Against an inverted guard with good grips, which grip do you break first and why?",
+        "question": "Inverted guard, you pass: which grip do you break first?",
         "answer": "Prioritize breaking the grip on your far hip or belt first, as this is the grip that enables berimbolo rotation and controls your center of gravity. Without this grip, the opponent cannot effectively pull themselves underneath you. Secondary priority is the sleeve grip that controls your posting hand, as this prevents you from establishing base when they attempt sweeps or back takes.",
         "answer_line": "Break the far hip/belt grip first",
         "distractors": {
@@ -138,10 +140,11 @@
           "trap": [
             "Ignore grips, drive forward"
           ]
-        }
+        },
+        "id": "d7619587"
       },
       {
-        "question": "How do you tell a defensive retention inversion from an offensive berimbolo setup?",
+        "question": "Inverted Guard, top: how do you tell a berimbolo setup from retention?",
         "answer": "A defensive inversion typically shows the opponent inverting away from you with focus on creating distance and recovering guard, often with less aggressive gripping. An offensive berimbolo setup shows the opponent inverting toward you with aggressive far hip or belt grip, foot placement on your hip line, and rotational intent pulling your weight forward. The offensive version maintains close distance while the defensive version creates separation.",
         "answer_line": "Toward=berimbolo, away=retention",
         "distractors": {
@@ -152,10 +155,11 @@
           "trap": [
             "Drive forward into their hips"
           ]
-        }
+        },
+        "id": "1f9da0e6"
       },
       {
-        "question": "Which body cues tell you to stack pass rather than smash pass against inverted guard?",
+        "question": "Inverted Guard: which hip position tells you to stack or smash pass?",
         "answer": "Choose a stack pass when the opponent's hips are elevated with legs extended upward, creating vertical space to drive their knees toward their face. Choose a smash pass when the opponent's hips are more laterally oriented with legs to one side, allowing you to flatten them with shoulder pressure. If they maintain active hip rotation, stack pass is generally more effective; if their hips are relatively static, smash pass applies better.",
         "answer_line": "Stack if hips up, smash if lateral",
         "distractors": {
@@ -166,10 +170,11 @@
           "trap": [
             "Stand back and wait it out"
           ]
-        }
+        },
+        "id": "fdd88b18"
       },
       {
-        "question": "They keep granby rolling out of your passing pressure — what adjustment shuts that down?",
+        "question": "Inverted Guard, top, they keep granby rolling: what shuts it down?",
         "answer": "To shut down granby rolls, control the opponent's rotation by establishing a grip on their far shoulder or collar that prevents them from completing the roll. Additionally, follow their rotation with your pressure rather than maintaining a static angle - as they begin to roll, circle your pressure in the same direction while keeping your weight heavy on their hips. Headquarters position is particularly effective as it controls their bottom leg and limits rolling options.",
         "answer_line": "Grip far shoulder, follow rotation",
         "distractors": {
@@ -180,10 +185,11 @@
           "trap": [
             "Release grips to reset position"
           ]
-        }
+        },
+        "id": "7046e3ba"
       },
       {
-        "question": "What warning signs show they are entering a leg entanglement from inverted guard?",
+        "question": "Inverted Guard, top: what warning signs show a leg entanglement?",
         "answer": "Warning signs include: the opponent's inside foot hooking behind your knee or on your hip line, their outside leg threading between your legs, aggressive gripping of your pants at the knee or ankle, and hip rotation bringing their legs across your center line. If you feel their foot approaching your hip crease while they control your sleeve or pants, immediately step back and break grips before they can establish X-guard or single leg X entries.",
         "answer_line": "Foot hooks knee/hip, pant grip tight",
         "distractors": {
@@ -194,10 +200,11 @@
           "trap": [
             "Push forward into their legs"
           ]
-        }
+        },
+        "id": "c049056e"
       },
       {
-        "question": "How do you adjust your passing against a very flexible opponent who holds inverted guard?",
+        "question": "Inverted guard, you pass a very flexible opponent: how do you adjust?",
         "answer": "Against highly flexible opponents, avoid extended engagement that allows them to use their mobility advantage. Use rapid grip changes to prevent them from establishing optimal controls, and apply intermittent heavy pressure rather than sustained grinding. Consider using more dynamic passing like leg drags or toreando movements that test their ability to track you, rather than purely pressure-based approaches that play into their strength of maintaining unusual positions.",
         "answer_line": "Rapid grip changes, burst pressure",
         "distractors": {
@@ -208,7 +215,8 @@
           "trap": [
             "Commit both hands to one grip"
           ]
-        }
+        },
+        "id": "5be21447"
       }
     ],
     "decision_tree": [
@@ -661,7 +669,7 @@
     ],
     "flashcards": [
       {
-        "question": "In inverted guard, what body positioning is most critical for staying safe and effective?",
+        "question": "Inverted Guard: what body position keeps you safe and effective?",
         "answer": "The most critical element is keeping your weight distributed across your shoulder blades rather than your neck. Your head should be tucked with chin toward chest, and you should actively press your shoulders into the mat while elevating your hips. If you feel pressure on your cervical spine or neck, you've inverted incorrectly and need to immediately adjust by driving through your shoulders and lifting your hips higher to redistribute weight.",
         "answer_line": "Weight on shoulders, chin tucked",
         "distractors": {
@@ -672,10 +680,11 @@
           "trap": [
             "Arch the neck back for leverage"
           ]
-        }
+        },
+        "id": "5aa35909"
       },
       {
-        "question": "Your opponent starts stacking you in inverted guard—what immediate adjustment do you make?",
+        "question": "Inverted Guard, they start stacking you: what do you do first?",
         "answer": "Immediately execute a granby roll to the side opposite their pressure, using the momentum from their drive to assist your rotation. As you feel them committing weight forward, turn your hips toward one side while pushing off with your posting hand and rolling over your shoulder. This converts their passing pressure into your escape momentum. If the granby isn't available, actively rotate your hips and angle your legs to prevent them from achieving a direct line of pressure through your center.",
         "answer_line": "Granby roll opposite the pressure",
         "distractors": {
@@ -686,10 +695,11 @@
           "trap": [
             "Extend legs straight up"
           ]
-        }
+        },
+        "id": "005a5579"
       },
       {
-        "question": "What are the essential grips you need to establish from inverted guard to set up a berimbolo entry?",
+        "question": "Inverted Guard, berimbolo: which grips do you need?",
         "answer": "For berimbolo, you need a grip on the opponent's far hip or belt (critical for pulling yourself underneath and controlling their rotation), and a secondary grip on their sleeve or collar to prevent them from posting or basing away. The far hip grip is non-negotiable - without it, you cannot generate the pull necessary to rotate underneath them. The sleeve grip prevents them from posting their hand to stop your rotation.",
         "answer_line": "Far hip grip plus sleeve control",
         "distractors": {
@@ -700,10 +710,11 @@
           "trap": [
             "Grip nothing, rely on speed"
           ]
-        }
+        },
+        "id": "c1dd8e5b"
       },
       {
-        "question": "From inverted guard, what decides between a berimbolo and an X-guard entry?",
+        "question": "Inverted Guard: what decides a berimbolo versus an X-guard entry?",
         "answer": "The decision depends on opponent's weight distribution and posture. If opponent is leaning forward with weight over you and close distance, berimbolo is optimal because their forward momentum aids your rotation underneath. If opponent maintains an upright posture with weight back and creates distance, transition to X-guard or single leg X because you can use their leg as a platform for elevation and sweeps. Also consider your grip situation - strong far hip grip favors berimbolo while strong pants grip at the knee favors leg entanglement entries.",
         "answer_line": "Forward lean: berimbolo; upright: X",
         "distractors": {
@@ -714,10 +725,11 @@
           "trap": [
             "Ignore posture, force the berimbolo"
           ]
-        }
+        },
+        "id": "f716c10f"
       },
       {
-        "question": "Your opponent pins your hips with both hands in inverted guard—how do you create attacks?",
+        "question": "Inverted Guard, they pin your hips with both hands: how do you attack?",
         "answer": "When opponent commits both hands to controlling your hips, they sacrifice their base and grip fighting capability. Use this by attacking their grip hands with your feet - place your feet on their wrists or forearms to break the grip control. Alternatively, use the freedom in your upper body to establish collar or sleeve grips, then use those grips to off-balance them as you invert. You can also simply stand up using a technical standup when they're so focused on your hips that they can't address your upper body movement.",
         "answer_line": "Attack their grip hands with feet",
         "distractors": {
@@ -728,10 +740,11 @@
           "trap": [
             "Abandon upper body, force a spin"
           ]
-        }
+        },
+        "id": "80ebc67c"
       },
       {
-        "question": "What signs tell you to leave inverted guard and transition immediately?",
+        "question": "Inverted Guard: what signs tell you to leave right away?",
         "answer": "Key indicators include: your hip elevation declining (hips sinking toward mat), increasing pressure on your neck or shoulders, opponent consolidating grips on both your legs, your rotation becoming sluggish or blocked, and increasing energy expenditure to maintain basic positioning. When you notice these signs, immediately execute your highest percentage transition - whether berimbolo, guard recovery via granby roll, or technical standup. The position becomes dangerous when you've lost the ability to rotate freely.",
         "answer_line": "Hips sinking, neck pressure rising",
         "distractors": {
@@ -742,10 +755,11 @@
           "trap": [
             "Push through, hold the position"
           ]
-        }
+        },
+        "id": "53efbcb2"
       },
       {
-        "question": "How should you manage your energy while playing inverted guard during a long competition match?",
+        "question": "Inverted Guard, long match: how do you manage your energy?",
         "answer": "Inverted guard should be used as a transitional position, not a resting position. Enter inversion with a specific attack in mind and execute it within 3-5 seconds. If the attack fails, immediately transition to a more sustainable guard position like De La Riva or recover to seated guard rather than re-establishing inverted guard repeatedly. Use inversion sparingly as a tactical tool to create specific angles or defend specific passes, not as your primary guard system throughout the match.",
         "answer_line": "Attack fast, exit in 3-5 seconds",
         "distractors": {
@@ -756,10 +770,11 @@
           "trap": [
             "Stay inverted until submission"
           ]
-        }
+        },
+        "id": "f0809b7f"
       },
       {
-        "question": "Your opponent counter-rotates with your berimbolo attempt—what should you do?",
+        "question": "Berimbolo, they counter-rotate: what do you do?",
         "answer": "When opponent counter-rotates with your berimbolo, use their rotation to transition to alternative attacks. You can: follow them into a truck position by controlling their bottom leg as they rotate, switch to a kiss of the dragon variation by releasing your hook and spinning directly to their back, or accept the scramble and immediately establish X-guard or single leg X as you both settle. The key is maintaining grip on their hip throughout so you can redirect to whichever position becomes available based on how they complete their counter-rotation.",
         "answer_line": "Follow into truck position",
         "distractors": {
@@ -770,7 +785,8 @@
           "trap": [
             "Let go and stand up"
           ]
-        }
+        },
+        "id": "eca5878d"
       }
     ],
     "decision_tree": [

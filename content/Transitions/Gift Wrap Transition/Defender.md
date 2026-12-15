@@ -56,7 +56,7 @@ description: "How to defend against Gift Wrap Transition in BJJ. Recognition cue
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that a Gift Wrap attempt is beginning?",
+      "name": "Gift Wrap from High Mount: what is the earliest cue it's starting?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling the attacker establish single-hand wrist or forearm control on one of your arms while their opposite hand begins reaching toward your armpit. This two-hand coordination, where one hand pins and the other prepares to thread, is the signature setup motion. Recognizing this before the threading begins gives you the maximum defensive window to retract your arm and close your armpit space."
@@ -64,7 +64,7 @@ description: "How to defend against Gift Wrap Transition in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "Why is the attacker's threading phase the best moment to attempt a bridge escape?",
+      "name": "Gift Wrap threading, defending: what makes it the best time to bridge?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "During the threading phase, the attacker must reach one arm under your armpit while the other hand manages your wrist. This commits both hands to the wrap setup, leaving neither hand available to post against a bridge. Additionally, the threading requires the attacker to shift weight laterally, compromising their mount base. This combination of committed hands and shifted weight creates the largest instability window in the entire Gift Wrap sequence."
@@ -72,7 +72,7 @@ description: "How to defend against Gift Wrap Transition in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "Your arm is pulled across your chest but the grip transfer is incomplete: what do you do?",
+      "name": "Gift Wrap, arm across your chest, transfer incomplete: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Attack the incomplete grip transfer with two-on-one hand fighting. Both your hands should target the attacker's grip on your wrist, stripping it before the threading arm can secure the transfer. Simultaneously, rotate your trapped shoulder forward and toward the mat to reduce the angle the attacker needs to complete the wrap. This must be done explosively because the grip transfer window is brief - once the threading hand secures your wrist, the mechanical advantage shifts decisively to the attacker."
@@ -80,7 +80,7 @@ description: "How to defend against Gift Wrap Transition in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "How should you position your arms to minimize Gift Wrap vulnerability from High Mount bottom?",
+      "name": "High Mount bottom: how do you position your arms against Gift Wrap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep both elbows pinned tight to your ribs with forearms vertical and hands positioned near your chin and collarbones. This creates a defensive shell where no arm is isolated from your centerline. The key is preventing any gap between your elbow and your ribs, as this gap is what the attacker exploits to begin the threading. When you must use frames, keep them short and bent rather than extended, and immediately retract after each defensive action."
@@ -88,7 +88,7 @@ description: "How to defend against Gift Wrap Transition in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "They feint a choke from high mount: how do you defend without giving up the Gift Wrap?",
+      "name": "High Mount bottom, they feint a choke: how do you stop the Gift Wrap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Defend the choke with minimal arm extension. Tuck your chin hard and use your hands close to your neck rather than pushing away on their arms. If you must push, use one short frame while keeping the other arm completely retracted against your ribs. The attacker wants you to extend both arms in a panic response to the choke threat because that creates the arm isolation needed for the Gift Wrap. Disciplined, compact defense forces them to actually commit to the choke rather than using it as bait."

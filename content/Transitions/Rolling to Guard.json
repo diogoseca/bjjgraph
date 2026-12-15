@@ -243,7 +243,7 @@
     ],
     "flashcards": [
       {
-        "question": "Why is it critical to tuck your chin during a rolling to guard movement?",
+        "question": "Rolling to Guard: what does tucking your chin do for you?",
         "answer": "Tucking the chin protects the cervical spine by ensuring the roll occurs across the upper back and shoulders rather than directly on the head or neck. Without the chin tuck, body weight landing on the crown or back of the head creates dangerous compression forces on the cervical vertebrae. Additionally, a tucked chin keeps the neck muscles engaged as stabilizers throughout the rotation, prevents the opponent from accessing the neck for chokes during the transitional moment, and maintains better visual tracking of the opponent's position.",
         "answer_line": "Protects neck, rolls on shoulders",
         "distractors": {
@@ -254,7 +254,8 @@
           "trap": [
             "Look up to track opponent"
           ]
-        }
+        },
+        "id": "97aed021"
       },
       {
         "question": "What is the optimal timing window for initiating the roll from turtle?",
@@ -327,7 +328,7 @@
         }
       },
       {
-        "question": "Your opponent posts their hand on the mat as you initiate the roll - how do you adjust?",
+        "question": "Rolling to Guard, they post a hand as you roll: which way do you roll?",
         "answer": "When an opponent posts their hand, they commit that limb to a fixed point on the mat, simultaneously creating a structural anchor that blocks your roll in that direction and removing that hand from controlling your body. Immediately adjust your rolling angle away from the posted hand, rolling toward the opposite shoulder. Their posted arm also creates a temporary opening - you may be able to roll underneath the posted arm if it is extended wide. Use the committed post as information about their weight distribution and exploit the fact that one of their control hands is now occupied with the mat rather than controlling your movement.",
         "answer_line": "Roll away from the posted hand",
         "distractors": {
@@ -338,10 +339,11 @@
           "trap": [
             "Roll straight into the post"
           ]
-        }
+        },
+        "id": "c75c46ee"
       },
       {
-        "question": "They drive forward hard on your turtle; how does that affect your rolling escape timing?",
+        "question": "Turtle, they drive forward hard: how do you time your roll?",
         "answer": "Aggressive forward pressure is actually the optimal trigger for the roll because the opponent's weight has committed past their base, making them unable to quickly change direction when you rotate. Time your roll initiation at the peak of their forward drive, using their own momentum to accelerate your rotation. Your frames absorb the initial pressure, then convert to redirecting force as you begin the roll. Less muscular effort is required when working with their energy rather than against it. The danger is rolling too early before they fully commit, which gives them time to abort and follow, or too late when they have already flattened you and eliminated your rolling space.",
         "answer_line": "Use their forward drive as trigger",
         "distractors": {
@@ -352,10 +354,11 @@
           "trap": [
             "Wait until fully flattened out"
           ]
-        }
+        },
+        "id": "d4c262c7"
       },
       {
-        "question": "How do you chain Rolling to Guard with other escapes when the initial roll is blocked?",
+        "question": "Rolling to Guard, they block the roll: what do you chain into next?",
         "answer": "The key principle is that each escape attempt should load the next option rather than resetting to neutral. If the roll is blocked by hip pressure or sprawl, use the space your roll attempt created to immediately shrimp and re-guard using hip escape mechanics. If the opponent loads forward to stop your backward rotation, their weight commitment opens sit-through or deep half entry opportunities underneath them. If they grab your legs during the roll, transition to technical standup since your upper body is free. Recognize the block within the first quarter of the roll and redirect immediately - forcing a blocked roll results in worse position than intelligently transitioning mid-attempt.",
         "answer_line": "Redirect into shrimp or sit-through",
         "distractors": {
@@ -366,10 +369,11 @@
           "trap": [
             "Force the roll through the block"
           ]
-        }
+        },
+        "id": "bd8a5ea8"
       },
       {
-        "question": "What distinguishes high-level execution of this technique from beginner-level execution?",
+        "question": "Rolling to Guard: what sets apart a high-level roll from a beginner's?",
         "answer": "High-level practitioners execute three things that beginners do not. First, they maintain continuous motion from frame creation through roll completion to guard establishment as one seamless action with no pauses between phases. Second, they have superior spatial awareness, constantly tracking the opponent throughout the roll and making real-time directional adjustments mid-rotation. Third, they immediately threaten sweeps or submissions within 1-2 seconds of establishing guard, converting the defensive recovery into offensive pressure before the opponent can stabilize a passing position. Beginners typically pause between steps, roll without tracking the opponent, and remain passive after establishing guard.",
         "answer_line": "Seamless motion, then attack fast",
         "distractors": {
@@ -380,7 +384,8 @@
           "trap": [
             "Stop moving once guard is set"
           ]
-        }
+        },
+        "id": "bb72bee2"
       }
     ],
     "safety_considerations": "When practicing Rolling to Guard, controlled execution is paramount to prevent neck and spine injuries. Always tuck your chin firmly to your chest and ensure the roll occurs across the upper back and shoulders, never directly on the head or neck. Begin practice on soft surfaces and progress gradually to standard mats. Avoid explosive or uncontrolled rolling during initial learning phases, building speed only as mechanics become consistent. Be aware of training partners and mat boundaries during the dynamic movement - collisions during rolling are a significant injury source. Partners should provide progressive resistance and should never attempt to spike, compress, or drive the rolling player's head into the mat. Stop immediately if any neck discomfort, numbness, or tingling occurs. Practitioners with existing cervical spine issues, herniated discs, or shoulder injuries should consult medical professionals before practicing this technique.",

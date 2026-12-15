@@ -56,7 +56,7 @@ description: "Defend and escape the Armbar from Technical Mount in BJJ. Recognit
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is your first priority when you recognize an armbar from technical mount?",
+      "name": "Technical Mount armbar: what do you do first to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately grip your own collar or clasp your hands together, keeping the threatened elbow bent at 90 degrees or greater. This bent-arm position is structurally resistant to extension and buys time for secondary defensive actions. The grip must be established before the attacker secures full two-on-one wrist control — once they have both hands on your wrist with the arm extended, the submission is effectively complete and only the tap remains."
@@ -64,7 +64,7 @@ description: "Defend and escape the Armbar from Technical Mount in BJJ. Recognit
     },
     {
       "@type": "Question",
-      "name": "When should you tap to an armbar from Technical Mount rather than continue defending?",
+      "name": "Technical Mount armbar: when do you tap rather than keep defending?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately when your arm reaches full extension with the attacker's hips engaged against your elbow and their knees squeezed together. At this point, the mechanical advantage is overwhelming and continued resistance will result in elbow ligament damage within seconds. Other mandatory tap indicators include any popping sensation in the elbow joint, sudden sharp pain, or the feeling that the attacker's hip elevation is driving your elbow past its natural range. Training tomorrow is always more important than defending a mechanically finished submission."
@@ -72,7 +72,7 @@ description: "Defend and escape the Armbar from Technical Mount in BJJ. Recognit
     },
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for escape attempts against the Armbar from Technical Mount?",
+      "name": "Technical Mount armbar, defending: when is the best time to escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing window is during the attacker's leg swing-over — the moment they lift their inside leg to clear your head. During this phase, the attacker is balanced on their posted leg and their body weight shifts dramatically, making them most vulnerable to being displaced by an explosive bridge or disrupted by leg control. Before this window, the attacker has full Technical Mount base. After this window, the attacker has established the armbar position with legs secured. The escape must be explosive, directional toward the attacker, and immediately followed by guard recovery."
@@ -80,7 +80,7 @@ description: "Defend and escape the Armbar from Technical Mount in BJJ. Recognit
     },
     {
       "@type": "Question",
-      "name": "Armbar: they've swung over, your arm is partly extended, no finish yet — how do you defend?",
+      "name": "Armbar, they swung over and your arm is partly out: how do you defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Clasp your hands together or grip your collar to prevent further arm extension. Simultaneously turn your body toward the trapped arm so your elbow angles downward rather than upward, changing the hyperextension angle and buying time. Use your free hand to push on the attacker's near knee to create space. If you can sit up toward the attacker, you relieve extension pressure and may be able to stack them for guard recovery. If the arm becomes fully extended despite these efforts, tap immediately to avoid injury."
@@ -88,7 +88,7 @@ description: "Defend and escape the Armbar from Technical Mount in BJJ. Recognit
     },
     {
       "@type": "Question",
-      "name": "What is the hitchhiker escape from an armbar, and when should you attempt it?",
+      "name": "Armbar defense, hitchhiker escape: which way do you roll?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The hitchhiker escape involves rotating your entire body in the direction of the trapped arm's thumb — essentially rolling toward your belly. This rotation changes the angle of the elbow relative to the attacker's hips, relieving hyperextension pressure and allowing you to pull the elbow past the fulcrum point. Attempt this escape when the attacker has completed the swing-over and begun sitting back but before they squeeze knees fully or engage maximum hip elevation. The escape requires committed rotational movement and works best when combined with pulling the elbow tight to your ribs during the rotation."

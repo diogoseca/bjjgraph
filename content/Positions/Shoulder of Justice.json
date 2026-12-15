@@ -531,7 +531,7 @@
     ],
     "flashcards": [
       {
-        "question": "Why is breathing through your nose critical when trapped in Shoulder of Justice Bottom?",
+        "question": "Shoulder of Justice, bottom: why breathe through your nose?",
         "answer": "Breathing through your nose maintains composure and prevents panic reactions that lead to desperate defensive movements. Jaw pressure naturally makes you want to breathe through your mouth, but this triggers a stress response that accelerates fatigue and causes reactive errors like extending your near arm or bringing your far arm across your face. Nasal breathing activates the parasympathetic nervous system, helping you stay calm and think systematically about escape timing.",
         "answer_line": "Calms nerves, avoids panic",
         "distractors": {
@@ -542,10 +542,11 @@
           "trap": [
             "Breathe through mouth, relax jaw"
           ]
-        }
+        },
+        "id": "fd575380"
       },
       {
-        "question": "Your opponent increases shoulder pressure - what is the first thing you should NOT do?",
+        "question": "Shoulder of Justice, they add pressure: what should you not do first?",
         "answer": "Do not extend your near arm to push their shoulder away from your face. This is the most common reactive error and immediately exposes your arm to a high-percentage kimura attack. The opponent is specifically applying pressure to provoke this reaction. Instead, keep your near arm tight to your body and create micro-frames with your forearm without any arm extension.",
         "answer_line": "Extend near arm to push off",
         "distractors": {
@@ -556,10 +557,11 @@
           "trap": [
             "Cross far arm over face"
           ]
-        }
+        },
+        "id": "0bc2ff6a"
       },
       {
-        "question": "What is the proper timing for attempting a shrimp escape from this position?",
+        "question": "Shoulder of Justice, bottom: when should you time your shrimp?",
         "answer": "Time your shrimp to coincide with opponent's weight shifts, not during maximum pressure application. Wait for moments when they adjust their shoulder angle, transition toward submissions, or shift their base. Attempting explosive shrimps while they have maximum pressure and stable base wastes energy, achieves no positional improvement, and creates fatigue that worsens your situation. The window opens when their weight moves, even momentarily.",
         "answer_line": "Time shrimp to weight shifts",
         "distractors": {
@@ -570,7 +572,8 @@
           "trap": [
             "Explode shrimp continuously"
           ]
-        }
+        },
+        "id": "4b6e9a71"
       },
       {
         "question": "Why must your far arm stay tight to your body in this position?",
@@ -587,7 +590,7 @@
         }
       },
       {
-        "question": "What are the three escape priorities in order from Shoulder of Justice Bottom?",
+        "question": "Shoulder of Justice: what are your three escape priorities in order?",
         "answer": "First, relieve the shoulder pressure through proper positioning and micro-frames. Second, create space through well-timed shrimping when opponent's weight shifts. Third, recover guard by inserting knee shields or returning to closed guard. Attempting to recover guard without first relieving pressure and creating space results in failed escapes and wasted energy.",
         "answer_line": "Relieve, create space, recover",
         "distractors": {
@@ -598,10 +601,11 @@
           "trap": [
             "Skip relief, shrimp immediately"
           ]
-        }
+        },
+        "id": "b857cca6"
       },
       {
-        "question": "Under the Shoulder of Justice, they shift weight toward your head: what escape does this open?",
+        "question": "Shoulder of Justice, weight moves to your head: what escape opens?",
         "answer": "When opponent shifts weight toward your head, their hips become lighter on your hip line, creating a potential bridge and roll opportunity. Their forward weight shift also makes them vulnerable if you can time a coordinated bridge that disrupts their base. Additionally, you may be able to sneak your hips out toward your feet for a technical stand-up attempt if you can create the initial angle.",
         "answer_line": "Bridge and roll, hips light",
         "distractors": {
@@ -612,10 +616,11 @@
           "trap": [
             "Turn face into pressure now"
           ]
-        }
+        },
+        "id": "b9a1af75"
       },
       {
-        "question": "What happens if you turn your face into the pressure to relieve jaw discomfort?",
+        "question": "Shoulder of Justice: what opens if you turn your face into it?",
         "answer": "Turning into the pressure opens north-south transition pathways and potential back-take opportunities for your opponent. They can follow your turn, spin to north-south control, or take your back as you expose it. Instead, maintain your head turned away from the pressure while working on hip escape and space creation - accept the jaw discomfort as temporary.",
         "answer_line": "Opens north-south, back take",
         "distractors": {
@@ -626,10 +631,11 @@
           "trap": [
             "Nothing changes, stay safe"
           ]
-        }
+        },
+        "id": "f4fca019"
       },
       {
-        "question": "How do you create effective frames without exposing yourself to submissions?",
+        "question": "Shoulder of Justice, bottom: how do you frame without exposing arms?",
         "answer": "Create micro-frames using your forearms positioned close to your body rather than extending your arms fully. Your near-side elbow should stay tight to your ribs with your forearm creating a small wedge. These subtle frames maintain distance without extending vulnerable limbs that can be attacked. The goal is structural resistance through bone alignment, not muscular pushing that fatigues you and creates openings.",
         "answer_line": "Micro-frames, elbow tight",
         "distractors": {
@@ -640,7 +646,8 @@
           "trap": [
             "Extend arm fully for space"
           ]
-        }
+        },
+        "id": "44d63389"
       }
     ],
     "decision_tree": [

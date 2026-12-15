@@ -72,7 +72,7 @@ description: "Prevent the Frame from Shoulder of Justice by maintaining pressure
     },
     {
       "@type": "Question",
-      "name": "Your Shoulder of Justice angle is disrupted by their frame — reset it or advance to mount?",
+      "name": "Shoulder of Justice, they frame and break your angle: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Advance to mount. Once the shoulder angle is disrupted, re-establishing the precise 45-degree alignment requires resettling your entire position, which creates extended weight shifts the bottom player can exploit for further escape. Advancing to mount capitalizes on the current positional state and eliminates the framing problem entirely by moving to a position where shoulder pressure is not the primary control mechanism."

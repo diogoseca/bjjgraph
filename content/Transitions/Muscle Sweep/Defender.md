@@ -50,7 +50,7 @@ description: "How to defend against Muscle Sweep in BJJ. Recognition cues, defen
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the three setup elements you must deny to prevent the Muscle Sweep from being loaded?",
+      "name": "Muscle Sweep defense: which three setup elements do you deny?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The three elements are broken posture (head below shoulders), sleeve or wrist control preventing your post, and a 45-degree hip angle from the bottom player. Denying any single element significantly reduces the sweep's effectiveness, but denying posture is the highest priority since it is the prerequisite for the other two elements to function. Without broken posture, the bottom player cannot generate the pulling force needed to control your upper body or load your weight forward for the sweep."
@@ -58,7 +58,7 @@ description: "How to defend against Muscle Sweep in BJJ. Recognition cues, defen
     },
     {
       "@type": "Question",
-      "name": "They already have their muscle sweep grips and angle — what is your emergency defense?",
+      "name": "Muscle Sweep, grips and angle set: what is your emergency defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Post your free hand firmly on the mat on the side the sweep is directed toward, creating a tripod base structure that blocks the rolling direction. This is a last-resort defense because your posted arm becomes vulnerable to Kimura and armbar attacks. Immediately after stopping the sweep momentum, begin working to strip grips and recover posture rather than staying in the posted position. If the post fails, tuck your elbow and turn into the opponent rather than away to avoid giving up back control."
@@ -66,7 +66,7 @@ description: "How to defend against Muscle Sweep in BJJ. Recognition cues, defen
     },
     {
       "@type": "Question",
-      "name": "Why is driving your weight forward a dangerous response to feeling the Muscle Sweep being loaded?",
+      "name": "Muscle Sweep, defending: why is driving your weight forward a mistake?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Forward weight distribution is exactly what the Muscle Sweep exploits. The sweep's mechanics direct force upward and diagonally using the bottom player's hip drive combined with upper body pulling. Adding your own forward momentum to this equation actually accelerates the sweep by loading more weight onto the sweeping vector. The correct response is the opposite - sit your weight back through your hips, which removes the forward weight the sweep requires and creates distance that weakens the opponent's grip control and pulling leverage."
@@ -74,7 +74,7 @@ description: "How to defend against Muscle Sweep in BJJ. Recognition cues, defen
     },
     {
       "@type": "Question",
-      "name": "When should you widen your base as a preventive measure against the Muscle Sweep?",
+      "name": "Muscle Sweep, defending: when do you widen your base?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Widen your base the moment you feel the bottom player shifting their hips laterally to create an angle. This hip shift is the earliest reliable recognition cue that the Muscle Sweep is being set up. By spreading your knees wider than shoulder-width before the explosive phase, you create a broader support structure that is mechanically harder to roll over. A wide base also makes it easier to shift your weight toward the sweep direction if needed, giving you a more stable platform for all subsequent defensive actions."

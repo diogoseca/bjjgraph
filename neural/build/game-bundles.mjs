@@ -120,18 +120,21 @@ export async function buildGameBundles({ root, build }) {
     + ",createAdapter:ngMdpCreateGameAdapter,expandAsync:ngMdpExpandAsync,registrationKey:ngGameValueRegistrationKey,expansionOptions:" + JSON.stringify(computation.expansion) + "});\n"
     + "ngMdpInstallWorker(self, {...host,solveOptions:" + JSON.stringify(computation.solve) + "});\n";
   mkdirSync(dist, { recursive: true });
-  const common = { bundle: true, minify: true, legalComments: "none", logLevel: "info",
+  // every bundle here at es2020, the app's one browser floor (the comment at NG_BUNDLE_TARGET in build.mjs; ES2020, v1.399.3)
+  // charset utf8 (v1.401.0, LAB BELT SEARCH): every bundle here is an ES module or a worker, which a browser always decodes as
+  // UTF-8, so a "·" ships as itself instead of a \xB7 escape (the same strings, fewer bytes; settings-ui.js already does this).
+  const common = { bundle: true, minify: true, charset: "utf8", legalComments: "none", logLevel: "info",
     absWorkingDir: root, treeShaking: true };
   const core = await buildGameWorkerCore({root,build,joinSources,common,expected});
   // Serial builds share one caller-owned memory reservation.
   await build({ ...common, stdin: { contents: host, resolveDir: src, sourcefile: "game-values.js" },
-    target: "es2019", format: "esm", outfile: resolve(dist, "game-values.js") });
+    target: "es2020", format: "esm", outfile: resolve(dist, "game-values.js") });
   await build({ ...common, banner: { js: core.bootstrap }, stdin: { contents: worker(), resolveDir: src, sourcefile: "game-model.worker.js" },
     target: "es2020", format: "iife", outfile: resolve(dist, "game-model.worker.js") });
   await build({ ...common, entryPoints: [resolve(src, "choice-value.src.js")],
-    target: "es2019", format: "esm", outfile: resolve(dist, "choice-values.js") });
+    target: "es2020", format: "esm", outfile: resolve(dist, "choice-values.js") });
   await build({ ...common, entryPoints: [resolve(src, "gameplan.src.js")],
-    target: "es2019", format: "esm", outfile: resolve(dist, "gameplan.js") });
+    target: "es2020", format: "esm", outfile: resolve(dist, "gameplan.js") });
   const study = await buildStudyBundles({ root, build, common, expected, runtimeBuild, joinSources, computation, core });
   const files = ["game-values.js", "game-model.worker.js", "choice-values.js", "gameplan.js", ...study.files, core.file];
   const receipt = { version: 1, sharedCore: { file: core.file, sha256: core.sha256, bytes: core.bytes, sourceKey: core.sourceKey, sourceHashes: core.sourceHashes }, expected, study: study.config, manifestHash: runtimeBuild.manifestHash,

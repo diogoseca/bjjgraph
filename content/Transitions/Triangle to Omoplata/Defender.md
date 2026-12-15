@@ -56,7 +56,7 @@ description: "How to defend against Triangle to Omoplata in BJJ. Recognition cue
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the critical transition window for escape and how do you recognize it?",
+      "name": "Triangle to Omoplata, defending: what do you feel in the window?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The critical window occurs between the moment the attacker unlocks their triangle ankle lock and the moment their leg completes the swing over your back to establish omoplata control. This window typically lasts 1-2 seconds. You recognize it by feeling the triangle pressure release on your neck, the attacker's hip rotation beginning, and increased pulling pressure on your trapped wrist. This is your highest-percentage escape opportunity because neither submission is fully secured during this phase."
@@ -64,7 +64,7 @@ description: "How to defend against Triangle to Omoplata in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "Why must you reverse your pressure direction from forward to backward when the transition begins?",
+      "name": "Triangle to Omoplata, defending: why does forward pressure hurt now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "During triangle defense, driving forward (stacking) relieves choking pressure on the neck and is a correct defensive response. However, during the omoplata transition, forward pressure feeds directly into the shoulder lock by extending the trapped arm and creating the angle the attacker needs. The omoplata requires the defender's weight to be forward—driving backward removes the positional advantage the attacker needs to establish perpendicular hip alignment and shoulder rotation. Understanding this directional shift is the most critical defensive concept for this specific transition."
@@ -72,7 +72,7 @@ description: "How to defend against Triangle to Omoplata in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "Their shin is across your back in the omoplata—what is your first defensive priority?",
+      "name": "Omoplata, their shin across your back: what is your first priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Once the omoplata is established, your priorities in order are: First, prevent the attacker from establishing belt or hip control with their free hand—this grip prevents your forward roll escape. Second, keep your trapped elbow as close to your body as possible to minimize shoulder rotation. Third, prepare for the forward roll escape by posting your free hand and tucking your chin. Fourth, if the roll is blocked, work to square your hips toward the attacker and walk your body backward to reduce the shoulder angle. At this stage you are defending a consolidated omoplata rather than exploiting the transition window."
@@ -80,7 +80,7 @@ description: "How to defend against Triangle to Omoplata in BJJ. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "If they anticipate your omoplata forward roll and take your back, how do you respond?",
+      "name": "Omoplata roll, they follow and take your back: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the attacker follows your roll and establishes back control, immediately address the back control position by tucking your chin to prevent the rear naked choke, fighting the seatbelt grip by controlling the choking hand, and working to get your back to the mat. The transition from omoplata roll to back control is predictable, so when initiating the roll, be prepared to defend the back take by keeping your elbows tight and rolling to the side of the attacker's underhook rather than flat on your stomach. If you anticipate they will follow the roll, consider abandoning the roll and instead focusing on backward hip movement to reduce the omoplata angle."

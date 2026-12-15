@@ -412,7 +412,7 @@
     ],
     "flashcards": [
       {
-        "question": "Strip Grip from Zombie (bottom): What supports your pummel while they recover their hand?",
+        "question": "Zombie, bottom, strip grip: what supports your pummel as they recover?",
         "answer": "Maintain the Mission Control posture connection while the free hand works; a loose high foot is insufficient.",
         "answer_line": "High leg holds posture; knee braced",
         "distractors": {
@@ -423,10 +423,11 @@
           "trap": [
             "Ankle high while knee falls backward"
           ]
-        }
+        },
+        "id": "965aed4d"
       },
       {
-        "question": "Strip Grip from Zombie (bottom): Where can the hand-first pummel seek another opening?",
+        "question": "Zombie, bottom: where does your hand-first pummel find another gap?",
         "answer": "The demonstrated version works near the hand because the opponent can clamp more strongly directly at the elbow.",
         "answer_line": "Under hand, beyond the elbow clamp",
         "distractors": {
@@ -437,10 +438,11 @@
           "trap": [
             "Hook their forearm from the outside"
           ]
-        }
+        },
+        "id": "caf62ead"
       },
       {
-        "question": "Strip Grip from Zombie (bottom): What should you guide instead of grabbing fingers?",
+        "question": "Zombie, bottom, strip grip: what do you guide instead of fingers?",
         "answer": "Move the wrist-and-forearm line through available space to clear the inside frame without manipulating individual fingers.",
         "answer_line": "Wrist and forearm to the outer mat",
         "distractors": {
@@ -451,10 +453,11 @@
           "trap": [
             "Wrist inward beneath their sternum"
           ]
-        }
+        },
+        "id": "5d750c15"
       },
       {
-        "question": "Strip Grip from Zombie (bottom): Their hand reaches the mat; what prevents its return?",
+        "question": "Zombie, bottom, their hand hits the mat: what stops it returning?",
         "answer": "Follow the clearance by securing the arm wrap and supported knee so the opponent cannot easily bring the frame back inside.",
         "answer_line": "Cover arm promptly with knee hug",
         "distractors": {
@@ -465,7 +468,8 @@
           "trap": [
             "Keep wrist contact; delay arm wrap"
           ]
-        }
+        },
+        "id": "4ee3effd"
       }
     ],
     "training_progressions": [

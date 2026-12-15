@@ -246,7 +246,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the defining characteristic of the 'inside' position in inside ashi garami?",
+        "question": "Inside ashi: where does your inside shin sit on their hips?",
         "answer": "The inside position is defined by having your outside leg positioned between your opponent's legs, creating a wedge across their far hip. This inside leg acts as a blocking mechanism that prevents hip rotation and escape, distinguishing inside ashi from outside ashi where your legs are positioned on the outside of their leg.",
         "answer_line": "Shin wedges across far hip",
         "distractors": {
@@ -257,10 +257,11 @@
           "trap": [
             "Cross your ankles to lock legs"
           ]
-        }
+        },
+        "id": "19611062"
       },
       {
-        "question": "Why is creating an off-angle position (45-90 degrees) critical for inside ashi control?",
+        "question": "Inside Ashi: what does the 45-90 degree off-angle do for your control?",
         "answer": "The off-angle position prevents your opponent from driving forward pressure, jumping over your guard, or stacking you. When you're square to your opponent, they can use their weight and posture to pass or escape. The angle gives you mechanical leverage for control and creates the proper alignment for heel hook and ankle lock finishing mechanics while maintaining defensive integrity.",
         "answer_line": "Angle blocks their pressure/stack",
         "distractors": {
@@ -271,10 +272,11 @@
           "trap": [
             "Stay flat and drive forward"
           ]
-        }
+        },
+        "id": "c5ca03a9"
       },
       {
-        "question": "They start counter-entangling your free leg during your inside ashi entry: your response?",
+        "question": "Inside ashi, they counter-entangle your free leg: what comes first?",
         "answer": "You must immediately prioritize clearing your trapped leg and establishing defensive frames, even if it means temporarily releasing your attack. Never ignore counter leg attacks in favor of your own offensive attempts. Pull your free leg back, use your outside leg to block their advancement, and if necessary, accept a neutral 50-50 position rather than allowing them to secure a dominant entanglement on your leg.",
         "answer_line": "Clear leg, frame first",
         "distractors": {
@@ -285,10 +287,11 @@
           "trap": [
             "Push forward to smash pass"
           ]
-        }
+        },
+        "id": "a796314c"
       },
       {
-        "question": "What is the optimal timing for initiating an inside ashi entry from open guard?",
+        "question": "Open Guard to Inside Ashi: when is the best moment to enter?",
         "answer": "The optimal timing is when your opponent's weight is committed forward or they step toward you with the leg you're attacking. This forward weight commitment prevents them from easily stepping back and extracting their leg. If opponent is too far back, you should use techniques like collar drags, ankle picks, or off-balancing to create forward momentum first before entering.",
         "answer_line": "Enter on forward weight commit",
         "distractors": {
@@ -299,10 +302,11 @@
           "trap": [
             "Enter while they pull guard"
           ]
-        }
+        },
+        "id": "f1417135"
       },
       {
-        "question": "What are the two primary leg controls in inside ashi and what function does each serve?",
+        "question": "Inside Ashi: what do your inside leg and your outside leg each do?",
         "answer": "The inside leg (shin across opponent's far hip) serves as the primary wedge that prevents hip rotation and escape, creating the defining inside position. The outside leg (hooked behind opponent's near thigh or calf) acts as a secondary control that prevents circular escape and creates a pinching effect. Together they trap the leg between two points of control, making escape very difficult.",
         "answer_line": "Inside wedge, outside hook pins",
         "distractors": {
@@ -313,7 +317,8 @@
           "trap": [
             "Cross your legs for a lock"
           ]
-        }
+        },
+        "id": "e784227b"
       },
       {
         "question": "Why is inside ashi safer to enter than saddle or outside ashi?",
@@ -330,7 +335,7 @@
         }
       },
       {
-        "question": "What should your heel grip look like in inside ashi and why is this grip configuration important?",
+        "question": "Inside Ashi: how should your heel grip sit on the heel?",
         "answer": "Your heel grip should cup the heel with your palm across the Achilles tendon, fingers pointing toward the toes. This configuration controls heel rotation completely, preventing your opponent from rotating their foot to relieve pressure or extract their leg. A proper heel grip creates a pocket for inside heel hook attacks and provides maximum control with minimum effort.",
         "answer_line": "Palm on Achilles, cup heel",
         "distractors": {
@@ -341,10 +346,11 @@
           "trap": [
             "Grip pant leg, skip the heel"
           ]
-        }
+        },
+        "id": "7699a3ed"
       },
       {
-        "question": "They sprawl heavy on your chest with your inside leg half-threaded: what do you do?",
+        "question": "Inside ashi, they sprawl on your chest, leg half-in: what do you do?",
         "answer": "Abandon the inside ashi entry immediately rather than fighting through pressure from a compromised position. Frame against their shoulders to create space and withdraw your partially-threaded leg. Transition to butterfly guard by inserting hooks, or use a technical standup to reset to seated guard. Forcing a half-completed entry under sprawl pressure wastes energy and exposes you to guard passes. Reset and look for a cleaner entry opportunity when their weight shifts.",
         "answer_line": "Abandon entry, frame and reset",
         "distractors": {
@@ -355,10 +361,11 @@
           "trap": [
             "Push chest down to finish entry"
           ]
-        }
+        },
+        "id": "bfa7540a"
       },
       {
-        "question": "What grip sequence takes you from ankle control to the heel hook in inside ashi?",
+        "question": "Inside ashi: what grip sequence goes from ankle control to heel hook?",
         "answer": "Start with a two-on-one ankle grip to control the leg and break base. As you establish leg positions, transition your near-side hand to a C-grip on the heel with fingers wrapping around the heel bone and thumb on the Achilles. Your far-side hand maintains knee line control or transitions to reinforce the heel grip. Only after legs and angle are established should you commit to figure-four grip for the heel hook finish. Rushing to the figure-four before positional control is secure results in losing the grip when opponent moves.",
         "answer_line": "Two-on-one, then C-grip, then 4",
         "distractors": {
@@ -369,10 +376,11 @@
           "trap": [
             "Grab figure-four immediately"
           ]
-        }
+        },
+        "id": "e6e3af89"
       },
       {
-        "question": "In inside ashi they pummel your inside leg off their hip: how do you keep the position?",
+        "question": "Inside ashi, they pummel your leg off their hip: how do you keep it?",
         "answer": "Drive your inside leg deeper across their hip by extending forcefully while simultaneously pulling their trapped heel tighter to your chest. Use your outside leg hook to increase the pinching pressure, preventing them from creating the space needed to clear your shin. Angle your hips further away to load more weight onto the inside leg frame. If they partially clear your leg, immediately re-thread it before they complete the escape. The moment they stop pummeling to rest, advance to a more dominant position like saddle or threaten a submission to change their defensive focus.",
         "answer_line": "Drive leg deeper, pull heel in",
         "distractors": {
@@ -383,7 +391,8 @@
           "trap": [
             "Release hook to reposition"
           ]
-        }
+        },
+        "id": "103c7b72"
       }
     ],
     "safety_considerations": "Inside ashi entry is relatively safe compared to more committed leg entanglements, but practitioners must respect several important safety principles. Never force entries against skilled opponents who are counter-attacking your free leg without first addressing the threat - this can result in you being caught in a heel hook while attempting your own attack. When drilling entries, use controlled movement and clear communication about resistance levels, particularly during the leg threading phase where knees can be vulnerable to twisting. Partners should immediately verbally indicate if they feel unsafe pressure on their knee during entry. Progress resistance gradually over weeks, not within single training sessions. In competition or live sparring, be aware that inside ashi entries can result in scrambles where both athletes' legs become entangled - maintain awareness of your own leg safety at all times and never sacrifice your defensive positioning solely to complete an entry. Beginners should master the entry mechanics with zero resistance before adding any reactive elements.",

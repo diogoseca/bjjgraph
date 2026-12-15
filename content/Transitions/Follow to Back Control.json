@@ -471,7 +471,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest cue that they are switching from leg attack to taking your back?",
+        "question": "Leg attack to back take: what's the earliest cue you feel?",
         "answer": "The earliest cue is feeling the figure-four leg configuration release combined with a forward push off your trapped leg. The attacker actively pushes away from your leg to generate momentum toward your upper body. This release of leg pressure is the signal to immediately accelerate your rotation or prepare defensive frames.",
         "answer_line": "Figure-four release, push off",
         "distractors": {
@@ -482,10 +482,11 @@
           "trap": [
             "Opponent extends the leg lock"
           ]
-        }
+        },
+        "id": "616125ef"
       },
       {
-        "question": "They released their legs and are following your rotation — re-engage legs or keep turtling?",
+        "question": "Inversion, they release their legs and follow: what do you do next?",
         "answer": "In most cases, continue to turtle. Once the attacker has released and committed their hips to following, attempting to re-engage legs requires reversing your momentum entirely, which is slower than their forward drive. Complete your rotation to consolidated turtle where you have established defensive options. Only reverse direction if you detect the release very early and the attacker hesitates before committing to the follow.",
         "answer_line": "Continue rotating to turtle",
         "distractors": {
@@ -496,10 +497,11 @@
           "trap": [
             "Chase the abandoned leg lock"
           ]
-        }
+        },
+        "id": "92de7264"
       },
       {
-        "question": "The attacker has established seat belt but no hooks—what is your immediate defensive priority?",
+        "question": "Seatbelt, no hooks yet: what is your first defensive priority?",
         "answer": "Your immediate priority is preventing hook insertion, specifically the bottom hook. Use your bottom leg to kick back and strip any hooking attempts while pinching your knees together. Simultaneously, fight the underhook arm of the seat belt by stripping it with two-on-one control. Without hooks, the attacker cannot consolidate back control even with seat belt, giving you time to create escape angles.",
         "answer_line": "Strip the bottom hook attempt",
         "distractors": {
@@ -510,10 +512,11 @@
           "trap": [
             "Extend arms to push off"
           ]
-        }
+        },
+        "id": "500600b1"
       },
       {
-        "question": "What body position should you maintain during the inversion rotation to minimize back exposure?",
+        "question": "Inversion rotation: what body position minimizes back exposure?",
         "answer": "Maintain chin tucked tightly to chest, elbows driven into your knees creating a tight shell, and a rounded upper back. Your rotation should be compact and fast rather than extended and slow. Keep your arms connected to your torso throughout—never extend them behind you. This compact defensive ball minimizes the surface area the attacker can grip during the transition.",
         "answer_line": "Chin tucked, elbows to knees",
         "distractors": {
@@ -524,10 +527,11 @@
           "trap": [
             "Post hands out behind you"
           ]
-        }
+        },
+        "id": "c011f6da"
       },
       {
-        "question": "How does the timing of your initial inversion affect your vulnerability to the back take?",
+        "question": "Ushiro Ashi inversion: what speed keeps them off your back?",
         "answer": "Slow, telegraphed inversions give the attacker time to read the rotation and prepare their release and follow. Fast, explosive inversions create separation between you and the attacker, making it harder for them to track your rotation and arrive at your back in time. The ideal inversion is committed, explosive, and completed in a single motion rather than a gradual rotation that the attacker can pace themselves against.",
         "answer_line": "Fast, explosive beats slow",
         "distractors": {
@@ -538,10 +542,11 @@
           "trap": [
             "Pause mid-rotation to reset"
           ]
-        }
+        },
+        "id": "e653e633"
       },
       {
-        "question": "Your opponent has one hook in and seat belt—what escape direction should you pursue?",
+        "question": "Back control, seatbelt and one hook: which way do you turn?",
         "answer": "Escape toward the side of the inserted hook. By turning into the hook, you can use your hip movement to strip it by extending your leg and using knee pressure against their foot. Escaping away from the hook tightens it and makes removal harder. Simultaneously, fight the seat belt underhook with two-on-one grips to create upper body separation as you turn.",
         "answer_line": "Turn into the hooked side",
         "distractors": {
@@ -552,7 +557,8 @@
           "trap": [
             "Extend the leg to strip it"
           ]
-        }
+        },
+        "id": "c83fb73d"
       }
     ],
     "training_progressions": [

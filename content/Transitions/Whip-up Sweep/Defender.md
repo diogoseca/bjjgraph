@@ -56,7 +56,7 @@ description: "How to defend against Whip-up Sweep in BJJ. Recognition cues, defe
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that your opponent is about to attempt the whip-up sweep?",
+      "name": "Whip-up Sweep, top: what's the earliest cue they're starting it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling the opponent tighten their underhook while simultaneously beginning to extend the lockdown. The underhook tightening signals they are anchoring their upper-body drive, and the extension begins disrupting your base. This combination precedes the actual elevation by 1-2 seconds, giving you a narrow window to respond with crossface pressure, weight adjustment, or underhook strip before the sweep becomes difficult to stop."
@@ -64,7 +64,7 @@ description: "How to defend against Whip-up Sweep in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "Why does sitting on your heels stop the whip-up but still leave you in danger?",
+      "name": "Whip-up Sweep, top: what danger does sitting on your heels open?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Sitting back removes the forward weight that the whip-up needs to exploit, making the sweep mechanically impossible because there is no momentum to redirect upward. However, sitting back creates the exact conditions needed for the Old School sweep and Electric Chair submission, both of which require the opponent's weight to shift backward. The lockdown system is built on this dilemma, so sitting back only works if you are simultaneously prepared to defend the counter-attacks it opens."
@@ -72,7 +72,7 @@ description: "How to defend against Whip-up Sweep in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "They reach their elbow in the whip-up with the underhook secured: best defensive option now?",
+      "name": "Whip-up Sweep, underhook in, elbow reached: what's your best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "At this late stage, post your free hand far to the threatened side and sprawl your hips away to create a tripod base that prevents the sweep from completing to full reversal. Accept that you will likely end up in a dogfight scramble rather than preventing the elevation entirely. In dogfight, immediately fight for your own underhook and work to re-establish top control or circle to a dominant angle. Trying to flatten them back down at this point usually fails and wastes energy."
@@ -80,7 +80,7 @@ description: "How to defend against Whip-up Sweep in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "How should you manage the underhook battle from lockdown top to prevent the whip-up setup?",
+      "name": "Lockdown top: how do you stop the underhook that sets up the whip-up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Proactively deny the underhook by driving heavy shoulder pressure into the bottom player's face and chest while keeping your near-side arm tight to your body. If they begin threading for the underhook, use an arm swim by circling your elbow inside their arm to re-establish inside position, or lock a whizzer overhook to control their underhook arm and prevent it from reaching deep enough to anchor the sweep. Never leave space between your armpit and hip where the underhook can be inserted freely."
@@ -88,7 +88,7 @@ description: "How to defend against Whip-up Sweep in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "What weight distribution prevents the whip-up while still letting you work toward passing?",
+      "name": "Whip-up Sweep, top: where does your weight go to stop it and pass?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Distribute weight forward through your chest and shoulder pressure onto their upper torso for control, but keep your hips relatively low and back with your center of gravity centered over your knees rather than loaded forward past them. Your free leg posts wide at approximately 45 degrees for lateral stability. This creates enough pressure to flatten the bottom player and restrict their hip mobility without committing the forward momentum that the whip-up exploits. Small adjustments allow you to shift between pressure and extraction work."

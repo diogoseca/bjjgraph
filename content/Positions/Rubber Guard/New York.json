@@ -93,7 +93,7 @@
     ],
     "flashcards": [
       {
-        "question": "In New York, they drive their shin deeper across your back: what adjustment do you make?",
+        "question": "New York, they drive their shin across your back: what do you do?",
         "answer": "Immediately widen your base by spreading your knees apart to create a stable triangular foundation. This prevents being swept and gives you a platform to begin fighting for posture. Simultaneously, use your free hand to grip-fight against their shin-controlling hand to prevent them from consolidating deeper control. Do not attempt to pull backward while they have strong shin control, as this will accelerate their advancement to more dominant positions.",
         "answer_line": "Widen base, grip-fight their hand",
         "distractors": {
@@ -104,10 +104,11 @@
           "trap": [
             "Pull back away from the shin"
           ]
-        }
+        },
+        "id": "468931d3"
       },
       {
-        "question": "What is the correct sequence for escaping New York Top and why does order matter?",
+        "question": "New York top: in what order do you escape?",
         "answer": "The correct sequence is: base first, posture second, overhook extraction third, guard pass fourth. Order matters because each step creates the structural foundation for the next. Without base, posture attempts result in sweeps. Without posture, overhook extraction fails because the shin leverage keeps the arm pinned. Attempting to skip steps or address elements out of sequence allows the bottom player to counter and advance to more dominant positions or submissions.",
         "answer_line": "Base, posture, extract, pass",
         "distractors": {
@@ -118,10 +119,11 @@
           "trap": [
             "Skip straight to passing guard"
           ]
-        }
+        },
+        "id": "b243617a"
       },
       {
-        "question": "What are the essential grips and frames you need to establish when beginning your escape?",
+        "question": "New York top, starting your escape: which grips and frames do you set?",
         "answer": "Your free hand should establish a frame on their hip or belt to prevent them from following your hip movement. The trapped arm should focus on blocking their overhook from deepening rather than immediately extracting. Your knees need to create a wide base for stability. Grip-fighting the opponent's shin-gripping hand is essential for creating the opening needed to begin posture recovery. These frames prevent advancement while you work systematically toward escape.",
         "answer_line": "Frame hip, block overhook, base",
         "distractors": {
@@ -132,10 +134,11 @@
           "trap": [
             "Yank overhook arm straight out"
           ]
-        }
+        },
+        "id": "c77fa53b"
       },
       {
-        "question": "How do you shut down the primary submission threat (triangle) during your escape attempt?",
+        "question": "New York top, escaping: how do you shut down their triangle?",
         "answer": "Keep your trapped elbow tight to your body and pointed downward rather than flaring out. When you feel them attempting to elevate their hips or shoot their leg over your shoulder, immediately posture toward the trapped arm side while driving your weight forward to flatten their hips. If the triangle is already being locked, stack them immediately by driving forward and up while turning toward the choking leg to relieve pressure and create extraction opportunities.",
         "answer_line": "Tuck elbow down, then stack",
         "distractors": {
@@ -146,10 +149,11 @@
           "trap": [
             "Flare trapped elbow outward"
           ]
-        }
+        },
+        "id": "7af095be"
       },
       {
-        "question": "In New York, they drive forward toward Chill Dog or gogoplata: what adjustments do you make?",
+        "question": "New York, they drive forward: how do you stop Chill Dog or gogoplata?",
         "answer": "When they drive forward, use their momentum against them by accepting the forward pressure momentarily while stacking them. Drive your shoulder into their hips and begin to walk your knees forward to flatten them. This stacking defense neutralizes both Chill Dog and Gogoplata threats because it removes the hip elevation they need. From the stacked position, you can begin working to extract your arm and pass to side control.",
         "answer_line": "Stack them, flatten their hips",
         "distractors": {
@@ -160,10 +164,11 @@
           "trap": [
             "Retreat and give up position"
           ]
-        }
+        },
+        "id": "18284e85"
       },
       {
-        "question": "How should you apply pressure to prevent being swept while maintaining base in New York Top?",
+        "question": "New York top: how do you load your weight to avoid being swept?",
         "answer": "Apply downward pressure through your hips and chest while keeping your base wide with knees spread. Your weight should be distributed across both knees rather than concentrated on the trapped arm side where your base is compromised. Drive your hips down and back slightly rather than forward, which prevents them from using hip bumps. Keep your free hand posted or framing on their hip to feel for hip movement that signals sweep attempts.",
         "answer_line": "Weight both knees, hips back",
         "distractors": {
@@ -174,10 +179,11 @@
           "trap": [
             "Post weight on trapped arm side"
           ]
-        }
+        },
+        "id": "5557fdce"
       },
       {
-        "question": "You've managed to partially recover posture but your arm remains trapped - what do you do next?",
+        "question": "New York top, posture partly back, arm still trapped: what next?",
         "answer": "With partial posture recovered, immediately grip-fight their shin-controlling hand while maintaining your posture through core engagement. Circle your trapped elbow downward and toward your hip in a corkscrew motion rather than pulling straight back. As you extract, keep your weight on your knees and be ready to immediately address their guard retention attempts. Have your passing grip ready to control their legs the moment your arm comes free.",
         "answer_line": "Corkscrew elbow toward hip",
         "distractors": {
@@ -188,10 +194,11 @@
           "trap": [
             "Yank arm straight back out"
           ]
-        }
+        },
+        "id": "3da93fdd"
       },
       {
-        "question": "How do you manage energy expenditure during an extended engagement in New York Top?",
+        "question": "New York top, long escape: how do you manage your energy?",
         "answer": "Work methodically rather than explosively - calm systematic movements are 60% more successful and conserve energy. Take brief micro-pauses between escape attempts to allow grip strength recovery but never remain static for more than 3-5 seconds. Prioritize efficiency over speed, using leverage and body positioning rather than muscular exertion. Accept that escape may take 30-60 seconds of methodical work rather than a single explosive movement, and pace yourself accordingly.",
         "answer_line": "Work methodically, not explosively",
         "distractors": {
@@ -202,7 +209,8 @@
           "trap": [
             "Explode all-out in one burst"
           ]
-        }
+        },
+        "id": "89f72413"
       }
     ],
     "decision_tree": [
@@ -505,7 +513,7 @@
     ],
     "flashcards": [
       {
-        "question": "Holding New York, they widen base and circle away from your overhook: what do you do?",
+        "question": "New York, they widen base and circle off your overhook: what now?",
         "answer": "Immediately rotate your hips to follow their movement while tightening your overhook grip. As they widen base and circle, this creates the perfect opening for Carni position - rotate your body toward the overhook side and begin threading your leg for omoplata control. Their base widening actually compromises their ability to resist the rotational movement. If they stop circling, use the angle you've gained to threaten the omoplata sweep.",
         "answer_line": "Rotate hips, thread for omoplata",
         "distractors": {
@@ -516,10 +524,11 @@
           "trap": [
             "Let go of the overhook grip"
           ]
-        }
+        },
+        "id": "6d1f9d4e"
       },
       {
-        "question": "What are the essential grip configurations for maintaining strong New York control?",
+        "question": "New York: which grips keep your control strong?",
         "answer": "The overhook arm must wrap deep around the opponent's tricep with your shoulder tight against their armpit - not just controlling the elbow. Your shin-gripping hand should hold near the ankle with a full wrap grip, positioned between ankle and lower calf. The combination of deep overhook and high ankle grip creates maximum leverage. Your free hand (non-overhook side) should be ready to assist with transitions or defend their grip fighting attempts.",
         "answer_line": "Deep overhook, high ankle grip",
         "distractors": {
@@ -530,10 +539,11 @@
           "trap": [
             "Grip only at the elbow joint"
           ]
-        }
+        },
+        "id": "157e9b1d"
       },
       {
-        "question": "How do you set weight and hips to hold New York against a strong posture recovery?",
+        "question": "New York, they recover posture: how do you set your hips to hold it?",
         "answer": "Keep your hips angled slightly toward the overhook side rather than flat on your back. This angle loads their weight onto the compromised trapped arm side. Your core must remain engaged continuously to maintain hip elevation - the moment you relax, they can drive forward. Pull with your shin grip to maintain constant downward pressure on their shoulders. Small circular hip adjustments prevent them from establishing a stable platform for posture recovery.",
         "answer_line": "Hips angled toward overhook side",
         "distractors": {
@@ -544,7 +554,8 @@
           "trap": [
             "Lie flat with hips squared"
           ]
-        }
+        },
+        "id": "ca7d4b1a"
       },
       {
         "question": "New York: how do you shut down their main escape?",
@@ -562,7 +573,7 @@
         "id": "693f6b1d"
       },
       {
-        "question": "Your opponent drives forward aggressively trying to flatten you - how do you use this against them?",
+        "question": "New York, they drive forward to flatten you: where do you advance to?",
         "answer": "Accept their forward drive and use it to advance to Chill Dog or Invisible Collar. As they drive in, swim your free hand to the back of their head for Invisible Collar, or thread your leg deeper to begin Chill Dog setup for gogoplata. Their forward pressure actually assists these transitions because it brings their head closer and compresses the space you need to control. The key is recognizing their drive as an opportunity rather than a threat.",
         "answer_line": "Advance to Chill Dog/Collar",
         "distractors": {
@@ -573,10 +584,11 @@
           "trap": [
             "Push back against their drive"
           ]
-        }
+        },
+        "id": "5ce962d7"
       },
       {
-        "question": "How do you apply offensive pressure from New York to force reactions you can exploit?",
+        "question": "New York: how do you apply offensive pressure to force reactions?",
         "answer": "Use your shin across their back as a lever by pulling with your grip and engaging your hip flexors. This constant pulling pressure forces them to resist continuously, depleting their energy faster than yours. Simultaneously use your overhook to control their posting arm's angle, preventing them from establishing any stable position. Cycle through minor attack feints every 5-10 seconds to keep them reacting rather than implementing their escape plan. Their defensive reactions reveal which attack pathway will be highest percentage.",
         "answer_line": "Pull shin lever, feint attacks",
         "distractors": {
@@ -587,10 +599,11 @@
           "trap": [
             "Stay still and conserve grip"
           ]
-        }
+        },
+        "id": "57e41cd1"
       },
       {
-        "question": "In New York, your hips fail and you lose shin-to-shoulder connection: what do you do?",
+        "question": "New York, you lose shin-to-shoulder connection: what do you do?",
         "answer": "Immediately transition to your strongest available attack before control degrades completely. If you can threaten triangle or armbar, do so now while you still have overhook control. If that's not available, pull them into tighter closed guard while maintaining the overhook - this gives you recovery time while keeping offensive options. Never simply release and return to neutral closed guard if you can avoid it, as this wastes the positional advantage you created. Use the time in closed guard to rest your hips before re-attempting New York.",
         "answer_line": "Attack now or tighten closed guard",
         "distractors": {
@@ -601,10 +614,11 @@
           "trap": [
             "Release back to neutral guard"
           ]
-        }
+        },
+        "id": "bb3dbee2"
       },
       {
-        "question": "How do you conserve energy holding New York while keeping offensive threat?",
+        "question": "New York: how do you conserve energy while keeping the attack threat?",
         "answer": "New York control is structurally efficient - the opponent expends more energy defending than you do attacking. Use your skeletal structure rather than muscular effort by keeping your overhook locked at the joint rather than squeezing constantly. Your shin grip should use finger strength positioned for leverage rather than pure grip strength. Cycle through attack threats every 5-10 seconds to keep them reactive, but commit fully only when you feel genuine openings. This prevents the energy waste of uncommitted attacks while maintaining constant pressure.",
         "answer_line": "Use structure, not muscle",
         "distractors": {
@@ -615,7 +629,8 @@
           "trap": [
             "Muscle the grips continuously"
           ]
-        }
+        },
+        "id": "a001e954"
       }
     ],
     "decision_tree": [

@@ -254,7 +254,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal timing window for attempting the reguard to butterfly guard?",
+        "question": "Butterfly reguard: when is the best time to start it?",
         "answer": "The best timing is immediately upon recognizing your hooks becoming shallow or your posture breaking—before the opponent can capitalize on the degraded position. Waiting allows the top player to establish passing grips and consolidate control. The moment you feel your hooks losing depth or your back approaching the mat is the trigger to initiate the reguard sequence rather than trying to sweep from a compromised structure that will likely fail.",
         "answer_line": "Immediately as hooks go shallow",
         "distractors": {
@@ -265,10 +265,11 @@
           "trap": [
             "Wait for opponent's next move"
           ]
-        }
+        },
+        "id": "6a525805"
       },
       {
-        "question": "What conditions must exist before you can successfully attempt the reguard?",
+        "question": "Butterfly reguard: what two things must you have before you try it?",
         "answer": "At minimum, you need at least one hook still engaged inside the opponent's thigh and enough space between your hips and the opponent to perform a hip escape. If both hooks are completely cleared and the opponent has established chest-to-chest pressure, the reguard to butterfly is no longer viable—you should transition to half guard or closed guard recovery instead. The presence of even a shallow hook provides the connection point needed to rebuild the full guard structure.",
         "answer_line": "Hook in + room to hip escape",
         "distractors": {
@@ -279,7 +280,8 @@
           "trap": [
             "Clear both hooks, then reguard"
           ]
-        }
+        },
+        "id": "d1e031a5"
       },
       {
         "question": "What is the most critical hip movement during the reguard sequence?",
@@ -338,7 +340,7 @@
         }
       },
       {
-        "question": "They drive a heavy crossface as you try to recover butterfly guard—how do you adjust?",
+        "question": "Butterfly reguard, they drive a heavy crossface: how do you adjust?",
         "answer": "Frame on the crossface arm with your near forearm, pushing it away from your face while simultaneously hip escaping in the opposite direction. The hip escape is more important than fighting the crossface directly—creating angle negates the pressure entirely. If the crossface is too strong to frame against, use the momentum of their drive to turn into them and establish an underhook on the crossface side, which converts their pressure into your recovery tool and opens an underhook-based reguard path.",
         "answer_line": "Frame the arm, escape the angle",
         "distractors": {
@@ -349,10 +351,11 @@
           "trap": [
             "Turtle up to hide from pressure"
           ]
-        }
+        },
+        "id": "caa44ac5"
       },
       {
-        "question": "What options do you have if the reguard to butterfly guard is completely shut down?",
+        "question": "Butterfly reguard shut down: which guards can you fall back to?",
         "answer": "If you cannot reinsert hooks, transition to alternative guard recovery options based on what control you retain. With one hook remaining, transition to half butterfly or half guard. With no hooks but an underhook, enter deep half guard by getting your shoulder under their base. If flattened with no hooks, work closed guard recovery or frame and shrimp to establish any form of guard retention. The key is recognizing early when the butterfly reguard is failing and executing a plan B rather than continuing to fight for a position that is no longer available.",
         "answer_line": "Fall back to half or deep half",
         "distractors": {
@@ -363,10 +366,11 @@
           "trap": [
             "Turn away and turtle up"
           ]
-        }
+        },
+        "id": "2bb32973"
       },
       {
-        "question": "How do you maintain your remaining hook connection while reinserting the second hook?",
+        "question": "Butterfly Guard recovery: how do you hold one hook as you reinsert?",
         "answer": "Apply active upward pressure with the engaged hook throughout the recovery sequence—this maintains your connection to the opponent and prevents them from advancing past your guard. The engaged hook serves as an anchor point while your frames and hip escape create space on the other side for reinsertion. Never relax the engaged hook to focus on the other side, as this creates a window where the opponent can clear both hooks simultaneously and collapse your guard entirely.",
         "answer_line": "Keep engaged hook driving upward",
         "distractors": {
@@ -377,7 +381,8 @@
           "trap": [
             "Relax hook, focus other side"
           ]
-        }
+        },
+        "id": "dc4d6b16"
       }
     ],
     "safety_considerations": "Reguard drilling involves dynamic hip movement and hook reinsertion that can stress the hip flexors and adductors if performed repeatedly without adequate warm-up. When training with progressive resistance, communicate with your partner about the intensity of knee pressure during hook clearing attempts. Avoid explosive hook reinsertion against a fully locked-out partner, as forcing the instep past a resisting knee can strain the MCL or LCL. Progress resistance gradually and use controlled repetitions to develop timing rather than relying on speed and power that increases injury risk for both training partners.",

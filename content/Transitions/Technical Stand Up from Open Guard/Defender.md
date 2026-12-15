@@ -56,7 +56,7 @@ description: "Learn to defend against the Technical Stand Up from Open Guard in 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What's the earliest cue your opponent is setting up a technical stand up from open guard?",
+      "name": "Technical Stand Up: what is the earliest cue they are setting it up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the opponent shifting their weight to one hip while their hand begins reaching behind their body toward the mat for the posting position. This posting hand placement is the prerequisite for the entire stand-up sequence and occurs before any visible hip elevation. Secondary cues include increased pushing force through their feet on your hips to create distance and sudden grip releases as they free their posting hand. Recognizing these preparatory movements gives you the maximum reaction time."
@@ -64,7 +64,7 @@ description: "Learn to defend against the Technical Stand Up from Open Guard in 
     },
     {
       "@type": "Question",
-      "name": "Why is closing distance more effective than retreating when defending against a technical stand up?",
+      "name": "Technical Stand Up defense: what do you do about the distance?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The technical stand up requires space between the bottom player and their opponent to execute properly. The posting hand, hip elevation, and trailing leg sweep all depend on having sufficient room to complete the biomechanical sequence. By closing distance with forward pressure, you collapse the space needed for the tripod base and force the bottom player to use their energy managing your pressure rather than standing. Retreating gives them exactly the distance they need and allows them to stand with zero resistance."
@@ -72,7 +72,7 @@ description: "Learn to defend against the Technical Stand Up from Open Guard in 
     },
     {
       "@type": "Question",
-      "name": "Their hips are up and the trailing leg is swinging through. What's your best late counter?",
+      "name": "Technical Stand Up, trailing leg swinging: what is your best counter?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "At this late stage, your best option is to time a takedown entry as they transition from tripod to standing. Their base is narrowest when the trailing foot first contacts the mat behind them and before they establish shoulder-width stance. A well-timed single leg on their base foot or a body lock from clinch range can topple them during this brief instability window. Attempting to push them back down at this stage is less effective because their tripod is already established and they have upward momentum."
@@ -80,7 +80,7 @@ description: "Learn to defend against the Technical Stand Up from Open Guard in 
     },
     {
       "@type": "Question",
-      "name": "How should your defensive strategy differ when defending the technical stand up in gi versus no-gi?",
+      "name": "Technical Stand Up defense: how does gi differ from no-gi?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In gi, you have superior grip options to prevent the stand-up. Maintaining sleeve grips prevents the posting hand from reaching the mat, and collar grips allow you to pull them back down during hip elevation. Pant grips on the legs prevent the base foot from setting. In no-gi, without these friction-based grips, you must rely more on body positioning and pressure. Closing distance quickly with underhooks or body lock is essential because you cannot control their limbs from range effectively."
@@ -88,7 +88,7 @@ description: "Learn to defend against the Technical Stand Up from Open Guard in 
     },
     {
       "@type": "Question",
-      "name": "What are the risks of shooting too early versus too late during their technical stand up?",
+      "name": "Technical Stand Up: when is the right moment to shoot?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Shooting too early, while the opponent is still seated with their legs active in guard, exposes you to guillotines, front headlock attacks, and snap-downs because you are driving into their defensive guard structure rather than catching them in transition. Shooting too late, after they have established a full standing base with feet apart, means you are attacking a balanced opponent who can sprawl effectively. The optimal window is during the final phase when they are transitioning from tripod to standing, when their feet are closest together and their hands are occupied."

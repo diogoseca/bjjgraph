@@ -68,7 +68,7 @@ description: "How to execute Turtle to Guard recovery in BJJ. Complete attacking
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is hand fighting and grip prevention critical before attempting the turtle to guard rotation?",
+      "name": "Turtle to guard: what do you do with their grips before you rotate?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Hand fighting prevents opponent from establishing seat belt control or harness grips that would allow them to follow your rotation and secure back control. If opponent has strong grips, especially the seat belt, they can maintain their position as you rotate, converting your escape attempt into their back control. Stripping grips first ensures you can rotate freely without opponent maintaining dominant control. Additionally, controlling opponent's hands prevents them from establishing hooks that would make the position even more dangerous and the rotation mechanically impossible."
@@ -76,7 +76,7 @@ description: "How to execute Turtle to Guard recovery in BJJ. Complete attacking
     },
     {
       "@type": "Question",
-      "name": "What is the most critical hip movement that initiates a successful turtle to guard rotation?",
+      "name": "Turtle to guard: which hip movement starts the rotation?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The lateral hip shift away from opponent's weight commitment is the most critical movement. This hip shift creates a gap between your body and opponent's weight, which is the prerequisite for any rotation. Without this initial space creation, your hips remain pinned and rotation is mechanically impossible. The movement should originate from driving off your legs to push your hips laterally, not from twisting your torso. The shift must be explosive and timed to when opponent's weight is committed forward or to one side, creating a momentary window where their pressure cannot follow your hip displacement."
@@ -84,7 +84,7 @@ description: "How to execute Turtle to Guard recovery in BJJ. Complete attacking
     },
     {
       "@type": "Question",
-      "name": "They get one hook in while you are in turtle. How do you adjust your guard recovery?",
+      "name": "Turtle, they get one hook in: how do you adjust your guard recovery?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "With one hook in, immediately address the hook before attempting rotation. Trap the hooking foot by clamping your hand on their ankle or heel, then extract your hip away from the hook side by shifting laterally. Once the hook is controlled, you have two primary options: sit through to the hook side to trap their leg in half guard, using their own hook against them, or rotate to the opposite side where the hook provides less control. The sit-through option is often higher percentage because you convert their offensive hook into your half guard entanglement. Never attempt a full rotation with an unaddressed hook as opponent will follow your movement directly into back control."
@@ -92,7 +92,7 @@ description: "How to execute Turtle to Guard recovery in BJJ. Complete attacking
     },
     {
       "@type": "Question",
-      "name": "Which seat belt hand do you strip first from turtle, and in what direction do you break it?",
+      "name": "Turtle, seatbelt on: which hand do you strip first and which way?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Strip the choking hand first, which is the arm that passes over your shoulder toward your neck. This is the higher-priority threat because it enables rear naked choke attacks. To break this grip, use both hands in a two-on-one configuration, peeling their wrist away from your chest by pushing their hand toward their thumb line, which is the weakest axis of any grip. Push diagonally downward and away from your neck rather than straight out. Once the choking hand is stripped, the under-arm harness hand loses most of its offensive threat and becomes easier to manage, creating the window for your rotation."
@@ -100,7 +100,7 @@ description: "How to execute Turtle to Guard recovery in BJJ. Complete attacking
     },
     {
       "@type": "Question",
-      "name": "What conditions must exist before you commit to the explosive rotation from turtle to guard?",
+      "name": "Turtle to guard: what must be true before you commit to the rotation?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Four conditions should be present before committing to rotation. First, opponent's grips must be minimal or stripped, particularly no seat belt control established. Second, opponent's hooks must be addressed, meaning no hooks in or at most one hook that you have trapped at the ankle. Third, you must have created lateral space through a hip shift, giving your body room to rotate without being pinned by opponent's weight. Fourth, opponent's weight must be committed in a readable direction, either forward, to one side, or high on your back, which creates the timing window. Attempting rotation without these prerequisites results in failed escapes that waste energy and often give opponent better control than they had before."
@@ -108,7 +108,7 @@ description: "How to execute Turtle to Guard recovery in BJJ. Complete attacking
     },
     {
       "@type": "Question",
-      "name": "Your rotation to guard works but they drive a cross-face as you land. Immediate response?",
+      "name": "Turtle to guard, they drive a cross-face as you land: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Frame immediately with your forearm across their neck and jawline to stop the cross-face from flattening you. Simultaneously, use your opposite hand to grip their sleeve or wrist on the cross-facing arm to prevent them from driving through. Your legs must be active, locking closed guard immediately if possible to pull them off-base. If closed guard is not available, establish a knee shield with your near-side knee against their chest or hip to create distance. The cross-face only works if they can drive your head sideways, so your frame must address the head pressure first. Once stabilized, threaten a sweep or submission to stop their forward momentum rather than playing purely defensive."

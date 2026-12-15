@@ -93,7 +93,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the critical first step when finding yourself trapped in lockdown from top position?",
+        "question": "Trapped in Lockdown, top: what is the critical first step?",
         "answer": "The critical first step is establishing dominant upper body control through crossface or heavy shoulder pressure before attempting any leg extraction. Without upper body control, the bottom player can freely attack with sweeps and submissions. By flattening the opponent first, you limit their hip mobility and offensive options, making subsequent leg extraction significantly easier and safer.",
         "answer_line": "Crossface before extraction",
         "distractors": {
@@ -104,10 +104,11 @@
           "trap": [
             "Pull leg straight back first"
           ]
-        }
+        },
+        "id": "cab1c290"
       },
       {
-        "question": "Your opponent extends the lockdown aggressively to off-balance you — what do you do?",
+        "question": "Lockdown top, they extend it to off-balance you: what do you do?",
         "answer": "When opponent extends the lockdown aggressively, drive your weight forward through your chest and shoulder into their upper body rather than pulling backward. Pulling back plays into their strength and opens Electric Chair opportunities. Forward pressure compresses their space and makes extensions less effective. Simultaneously, widen your free leg base to stabilize against the off-balancing force.",
         "answer_line": "Drive forward, widen base",
         "distractors": {
@@ -118,10 +119,11 @@
           "trap": [
             "Pull straight back hard"
           ]
-        }
+        },
+        "id": "60e81c05"
       },
       {
-        "question": "Why should you avoid attempting to extract your trapped leg by pulling straight backward?",
+        "question": "Lockdown top: how do you extract the trapped leg safely?",
         "answer": "Pulling straight backward against the lockdown actually strengthens the opponent's control because the lockdown mechanism is designed to resist linear backward force. It also extends your leg into the Electric Chair position, giving them their primary submission opportunity. Instead, use circular motion and angle changes combined with hip pressure to extract the leg, working with the mechanics rather than directly against them.",
         "answer_line": "Circle knee, change angle",
         "distractors": {
@@ -132,10 +134,11 @@
           "trap": [
             "Extend leg fully backward"
           ]
-        }
+        },
+        "id": "a9660802"
       },
       {
-        "question": "What are the essential grips and controls for maintaining top position against lockdown?",
+        "question": "Lockdown, top: what grips and controls keep your top position?",
         "answer": "The essential controls are crossface with shoulder pressure driving into opponent's jaw or chest, control of their near-side hip or underhook arm to prevent them from turning into you, and a wide posted base with your free leg. Collar control in gi or head control in no-gi supplements the crossface. These combined controls flatten the opponent and neutralize their ability to create attacking angles.",
         "answer_line": "Crossface, hip control, wide base",
         "distractors": {
@@ -146,10 +149,11 @@
           "trap": [
             "Sit back on heels for base"
           ]
-        }
+        },
+        "id": "16532145"
       },
       {
-        "question": "Your opponent relaxes the lockdown to adjust their underhook grip — what do you do?",
+        "question": "Lockdown top, they relax it to adjust the underhook: what next?",
         "answer": "This is the optimal window for leg extraction. When the opponent relaxes the lockdown to adjust their upper body grips, the figure-four pressure on your trapped leg decreases momentarily. Immediately initiate your extraction sequence by driving your hip into them while circling the trapped knee outward. Combine this with increased crossface pressure to prevent them from re-tightening the lockdown. These brief windows during grip transitions are your highest-percentage extraction opportunities - never attempt extraction when they are actively extending or attacking.",
         "answer_line": "Extract now, circle knee out",
         "distractors": {
@@ -160,10 +164,11 @@
           "trap": [
             "Attack when they extend hard"
           ]
-        }
+        },
+        "id": "a4a20966"
       },
       {
-        "question": "Trapped in the lockdown, your opponent gets a strong underhook — what must you do immediately?",
+        "question": "Lockdown top, they get a strong underhook: what do you do first?",
         "answer": "Immediately address the underhook by driving heavy shoulder pressure into their face and chest while either swimming your arm over theirs to re-establish your underhook, or using your free hand to push their elbow down and away to break the underhook grip. Never allow the underhook to remain unchallenged as it enables the Old School sweep and back take opportunities.",
         "answer_line": "Swim over or strip underhook",
         "distractors": {
@@ -174,10 +179,11 @@
           "trap": [
             "Let underhook sit, pass legs"
           ]
-        }
+        },
+        "id": "cdd16314"
       },
       {
-        "question": "What weight distribution prevents the whip-up sweep while maintaining pressure?",
+        "question": "Lockdown top: how do you place your weight to stop the whip-up sweep?",
         "answer": "Keep your weight distributed forward through your chest onto their upper torso with your hips relatively low but not heavy on their hips. Your free leg posts wide for base with the knee pointed outward. This distribution creates downward pressure that makes it difficult for them to come up for the whip-up while maintaining enough mobility to adjust when they extend. Avoid sitting back with weight on your heels.",
         "answer_line": "Chest forward, wide leg post",
         "distractors": {
@@ -188,10 +194,11 @@
           "trap": [
             "Sit back, weight on heels"
           ]
-        }
+        },
+        "id": "fd86e85d"
       },
       {
-        "question": "How do you recover if the bottom player begins successfully executing the whip-up motion?",
+        "question": "Lockdown, top, they begin the whip-up: how do you recover?",
         "answer": "If they begin the whip-up, immediately drive your weight forward and down through your crossface, simultaneously posting your free hand far to the threatened side. If they continue coming up, you may need to accept the scramble to dogfight position and immediately fight for your own underhook. Alternatively, switch to a front headlock if they expose their neck during the transition. Never continue trying to pass once the whip-up is in motion.",
         "answer_line": "Post hand, drive crossface down",
         "distractors": {
@@ -202,7 +209,8 @@
           "trap": [
             "Keep passing through the whip"
           ]
-        }
+        },
+        "id": "772b481c"
       }
     ],
     "decision_tree": [
@@ -551,7 +559,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the correct leg configuration to establish and maintain a tight lockdown?",
+        "question": "Lockdown: what leg setup gives you a tight, lasting lockdown?",
         "answer": "The near-side leg threads over opponent's trapped leg at knee level, wrapping around and crossing back underneath their ankle. The bottom leg hooks under their shin from the outside. Ankles must be crossed tightly with the top foot flexed and pulling their heel toward your hip. Squeeze your knees together while extending your hips to maximize control and pressure on their trapped leg.",
         "answer_line": "Figure-four, ankles crossed",
         "distractors": {
@@ -562,10 +570,11 @@
           "trap": [
             "Cross ankles loosely, relax"
           ]
-        }
+        },
+        "id": "49c44d05"
       },
       {
-        "question": "Your opponent drives forward with heavy crossface pressure — which sweep opens up?",
+        "question": "Lockdown, they drive forward with a crossface: which sweep opens?",
         "answer": "Forward pressure from opponent creates the ideal setup for the whip-up sweep. Use their forward momentum against them by securing the underhook, extending the lockdown to load their weight, then explosively come up to your elbow and drive into them while maintaining the lockdown. Their forward pressure becomes the energy that propels you to top position or dogfight.",
         "answer_line": "Whip-up off their pressure",
         "distractors": {
@@ -576,10 +585,11 @@
           "trap": [
             "Push back to create space"
           ]
-        }
+        },
+        "id": "48e2d22a"
       },
       {
-        "question": "What are the essential grips needed to maintain offensive pressure from lockdown bottom?",
+        "question": "Lockdown bottom: which grips keep your offensive pressure going?",
         "answer": "The primary grip is the underhook on the trapped-leg side, reaching deep around their back. Secondary controls include overhook on their far arm to prevent them establishing underhook, or collar grip (in gi) on the crossface side. Your free hand frames against their shoulder or bicep to prevent flattening. These grips combined with tight lockdown create control over their entire upper body.",
         "answer_line": "Underhook, frame their bicep",
         "distractors": {
@@ -590,10 +600,11 @@
           "trap": [
             "Both hands defend the legs"
           ]
-        }
+        },
+        "id": "459047db"
       },
       {
-        "question": "How do you prevent being flattened when opponent establishes strong crossface control?",
+        "question": "Lockdown, bottom: how do you stop being flattened under a crossface?",
         "answer": "Immediately counter crossface by turning into the opponent rather than away. Use your outside arm to frame against their bicep or shoulder while whipping up toward them. The whip-up motion uses the lockdown extension to off-balance them while you come to your side. If you remain flat under crossface, you lose all offensive potential. Always maintain the ability to turn toward your opponent.",
         "answer_line": "Turn in, frame, whip up",
         "distractors": {
@@ -604,10 +615,11 @@
           "trap": [
             "Stay flat and wait it out"
           ]
-        }
+        },
+        "id": "82d8a439"
       },
       {
-        "question": "Your opponent sits back to extract their leg from the lockdown — what attacks open up?",
+        "question": "Lockdown, they sit back to pull their leg out: what opens up?",
         "answer": "When opponent sits back, this opens the Old School sweep and Electric Chair submission. For Old School, secure deep underhook, post your outside leg, and drive into them while extending the lockdown. For Electric Chair, release the triangle and step over their trapped leg with your outside leg, capturing in Electric Chair configuration while maintaining the underhook for control.",
         "answer_line": "Old School or Electric Chair",
         "distractors": {
@@ -618,10 +630,11 @@
           "trap": [
             "Release lockdown, reset guard"
           ]
-        }
+        },
+        "id": "5069ed7c"
       },
       {
-        "question": "What adjustment do you make when opponent begins successfully extracting their trapped leg?",
+        "question": "Lockdown, bottom, they start pulling their leg out: what do you do?",
         "answer": "When they begin extraction, immediately extend your lockdown forcefully while pulling their heel toward your hip with flexed feet. Simultaneously hip escape away from them to lengthen the leg and make extraction harder. If they continue progressing, release the lockdown and transition to deep half guard by going underneath them, or switch to traditional half guard retention with knee shield.",
         "answer_line": "Extend lockdown, hip escape",
         "distractors": {
@@ -632,10 +645,11 @@
           "trap": [
             "Drop underhook to chase leg"
           ]
-        }
+        },
+        "id": "db0f4040"
       },
       {
-        "question": "How do you manage energy expenditure while maintaining active lockdown offense?",
+        "question": "Lockdown: how do you save energy while still attacking?",
         "answer": "Lockdown should pulse between pressure and brief relaxation rather than constant maximum squeeze. Extend aggressively when attacking, then relax slightly to recover while maintaining the configuration. Use your opponent's movement and weight shifts as opportunities to attack rather than fighting static battles of strength. Time your biggest efforts for actual sweep attempts, not just retention.",
         "answer_line": "Pulse pressure, don't grind",
         "distractors": {
@@ -646,10 +660,11 @@
           "trap": [
             "Match their strength constantly"
           ]
-        }
+        },
+        "id": "ab14c675"
       },
       {
-        "question": "What indicates the correct timing to transition from lockdown retention to sweep attempt?",
+        "question": "Lockdown, bottom: what tells you it's time to go for the sweep?",
         "answer": "Transition to sweep when opponent commits their weight in one direction - either driving forward (whip-up) or sitting back (Old School). Watch for them posting one hand on the mat which indicates compromised base. When they release upper body pressure to adjust position or fight grips, immediately attack with coordinated extension and upper body drive. Never attempt sweeps when their base is solid and weight centered.",
         "answer_line": "When their weight commits",
         "distractors": {
@@ -660,7 +675,8 @@
           "trap": [
             "Attack when base is solid"
           ]
-        }
+        },
+        "id": "7934bb80"
       }
     ],
     "decision_tree": [

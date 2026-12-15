@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
-import { journey } from "../dsl"
+import { journey, masterListSeam } from "../dsl"
 
 /** EVERYTHING OPENS (v1.270.0, the owner, 13 Nov 2026, U163 c): "the belt only shows; timed recall and Recall Mode become
  * settings anyone can turn on".
@@ -49,7 +49,7 @@ const WHITE_FAMILIES = new Set<string>(CUR.belts.find((b: W) => b.id === "white"
 async function press(page: Page, selector: string, what: string, touch: boolean) {
   // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
   // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
-  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await press(page, "[data-master-list]", "≡, the list", touch)
+  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await masterListSeam(page)
   await page.locator(selector).first().scrollIntoViewIfNeeded()
   const at = await page.evaluate((sel) => {
     const el = document.querySelector(sel) as HTMLElement | null

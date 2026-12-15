@@ -80,7 +80,7 @@ description: "Learn to recover knee shield from flattened half guard as the bott
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most critical body position you must secure before attempting to insert the knee shield?",
+      "name": "Flattened Half: what do you secure before inserting the knee shield?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You must first secure an underhook on the opponent's far side. The underhook provides the structural foundation that prevents the opponent from fully settling their weight and creates the leverage needed for effective hip escapes. Without the underhook, hip escape attempts lack structural support to generate meaningful space, and the opponent can easily drive you flat again after each micro-movement."
@@ -88,7 +88,7 @@ description: "Learn to recover knee shield from flattened half guard as the bott
     },
     {
       "@type": "Question",
-      "name": "They crossface heavily as you hip escape from flattened half: how do you keep recovering?",
+      "name": "Flattened Half, they crossface as you hip escape: how do you recover?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Accept the crossface and focus on maintaining your underhook rather than fighting the head position directly. Use your underhook arm to brace against their far shoulder while executing smaller, more controlled hip escapes toward your trapped leg side. The underhook prevents the crossface from completely pinning you, and each hip escape compounds even under heavy pressure. Time your shrimps with moments when the opponent adjusts their crossface angle and pressure briefly lightens."
@@ -96,7 +96,7 @@ description: "Learn to recover knee shield from flattened half guard as the bott
     },
     {
       "@type": "Question",
-      "name": "Why must you hip escape toward your trapped leg side rather than away from it?",
+      "name": "Flattened half: why hip escape toward your trapped leg side?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Hip escaping toward your trapped leg side keeps your chest facing the opponent, preventing back exposure that skilled top players immediately exploit for back takes. Moving toward the free leg side naturally turns you away from the opponent, creating the exact rotation pattern they need to transition to back control. The trapped leg side direction also creates space at the correct angle for knee shield insertion across their hip line."
@@ -104,7 +104,7 @@ description: "Learn to recover knee shield from flattened half guard as the bott
     },
     {
       "@type": "Question",
-      "name": "What is the correct sequence for filling space after each hip escape increment?",
+      "name": "Flattened Half: what do you do right after each hip escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately insert your elbow or forearm into the gap created between your torso and the opponent's chest before they can collapse the space. This creates a structural wedge that preserves gained distance through a ratchet effect. Once the elbow is established, the next hip escape creates enough room to drive your knee upward toward their centerline. Each frame insertion must happen in the same motion as the hip escape with zero delay, because any gap allows the top player to re-establish pressure."
@@ -112,7 +112,7 @@ description: "Learn to recover knee shield from flattened half guard as the bott
     },
     {
       "@type": "Question",
-      "name": "When during the opponent's movement cycle is the optimal time to initiate your knee shield recovery?",
+      "name": "Flattened Half: when do you start your Knee Shield recovery?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The best window opens when the opponent shifts weight to advance position, adjust grips, or initiate a passing sequence. When they start a knee slice, change their crossface angle, or shift weight laterally for grip changes, their chest pressure momentarily reduces. This instant of lighter pressure is your trigger to execute a hip escape and advance the recovery. Recovering reactively during their movements is far more efficient than trying to create space against settled, static pressure."
@@ -120,7 +120,7 @@ description: "Learn to recover knee shield from flattened half guard as the bott
     },
     {
       "@type": "Question",
-      "name": "What should you do if the opponent strips your underhook during the recovery attempt?",
+      "name": "Flattened Half, they strip your underhook: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately re-fight for the underhook before attempting further hip escapes. Without the underhook, your recovery lacks structural integrity and subsequent movements will be neutralized by the opponent simply resettling their weight. Frame on their bicep or shoulder to create momentary space, then swim your arm back through. If they actively deny the underhook with a deep whizzer, transition to lockdown with your legs to stabilize the position before reattempting."

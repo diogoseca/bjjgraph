@@ -56,7 +56,7 @@ description: "Defend against the Old School to Half Guard recovery in BJJ. Capit
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What early cues indicate the bottom player is about to transition from Old School to Half Guard?",
+      "name": "Old School, defending: what early cues show they'll go to half guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is a decrease in lockdown tension on your trapped leg as the bottom player begins unhooking their controlling foot. Secondary cues include the bottom player releasing their head wrap grip and redirecting that hand toward your shoulder for a frame, and their underhook pressure shifting from a pulling motion to a pushing motion. These cues typically appear in sequence over 1-2 seconds before the full transition attempt."
@@ -64,7 +64,7 @@ description: "Defend against the Old School to Half Guard recovery in BJJ. Capit
     },
     {
       "@type": "Question",
-      "name": "Feeling their lockdown release, what action best prevents their half guard reset?",
+      "name": "Old School, their lockdown releases: what do you do first on top?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive heavy crossface pressure forward through your shoulder while simultaneously dropping your chest weight onto their torso. The combination of crossface and chest pressure prevents the knee shield insertion that defines successful half guard recovery. This must happen immediately—within one second of feeling the lockdown release—because the transition window is brief and the bottom player is actively racing to establish frames."
@@ -72,7 +72,7 @@ description: "Defend against the Old School to Half Guard recovery in BJJ. Capit
     },
     {
       "@type": "Question",
-      "name": "They insert a knee shield during the transition: how do you adjust your pressure?",
+      "name": "Old School to half guard, they insert a knee shield: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the knee shield is established, you have missed the primary counter window and must transition to standard half guard top passing strategies. Apply shoulder pressure into the knee shield to flatten it while fighting for crossface control. Consider long step pass or smash pass approaches that work against established knee shield. Do not continue trying to flatten someone who has already established frames—adapt to the new positional reality."
@@ -80,7 +80,7 @@ description: "Defend against the Old School to Half Guard recovery in BJJ. Capit
     },
     {
       "@type": "Question",
-      "name": "Why does it matter tactically to stop them recovering standard half guard from Old School?",
+      "name": "Old School, defending: why stop them from recovering half guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Old School bottom with a stalled lockdown is a relatively contained threat—the attack options are limited to lockdown-specific sweeps that you've already proven you can defend. Standard half guard bottom opens access to an entirely different and much broader offensive toolkit: knee shield retention, deep half entries, underhook sweeps, butterfly half hooks, and back takes. Allowing the transition means you must now defend against multiple threat systems instead of one."

@@ -50,7 +50,7 @@ description: "Recognize Closed Guard to Hindulotine and interrupt its required c
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Against Closed Guard to Hindulotine, what connection do you address first?",
+      "name": "Closed Guard to Hindulotine, defending: what do you address first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep the head and shoulders aligned as the enclosure begins."
@@ -66,7 +66,7 @@ description: "Recognize Closed Guard to Hindulotine and interrupt its required c
     },
     {
       "@type": "Question",
-      "name": "Against Closed Guard to Hindulotine, does interrupting one grip guarantee a new position?",
+      "name": "Closed Guard to Hindulotine: one grip broken, what do you check?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."

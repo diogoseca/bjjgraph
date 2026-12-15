@@ -450,6 +450,12 @@ tried.**
 - **`?dual` prototype payloads** (v1.113–v1.125) — **retired v1.126.0**, accepted-and-ignored.
 - **`cardOrder` / Option ordering** (Settings) — **retired v1.122.0**; the key is dormant, not
   pruned, because a settings key can never be deleted.
+- **Master the game as a view of its own** (U135 a, v1.261.0; "‹ Master the game", U169 c) —
+  **reversed v1.400.0** (the owner's lab #38, #65, #71): a card over the dimmed sidebar, the
+  head keeps its logo. PUX1's ≡ and its peek (#43, #55), L2's bars, "Had it?", Done and Undo
+  (#50, #52, #76) and L2 item 12's ↑ ↓ (#61) went with it.
+- **The cloze confirm's Undo and the push's hold for it** (L2, L2-R1, v1.292.0) — **deleted v1.400.0** (the trim, U264 a):
+  the card had offered no Undo since v1.400.0, so `_ungradeMoves`, `unjournal`, `journalMark` and `_undoHold` had no caller.
 
 ### Alternatives that were built or measured, and rejected — do not re-propose
 
@@ -23330,23 +23336,16 @@ since v1.255.0** (when `moves` shipped), so no orphaned escape row exists and no
 - the card-key gate's escapes half (scripts/check_card_keys.py, already in ci-validate): each side compiled by ITS OWN
   code (a `short_response` change re-keys every card and fails too), paired by key, then label, then the authored row
   and destination, then the destination alone; a clipped card's row must follow its rename; counts printed, 0 fails;
-- the content bot's `restore_escape_labels`, beside `restore_questions`: a label the model changed gets its action
-  back, ids are carried or stripped, and the shown schema hides the new `id`. Until now any Saturday run could re-key
-  953 of the 1,049 cards (only the clipped ones were refused); none had been.
+- the content bot's `restore_escape_labels`: a label the model changed gets its action back, ids are carried or
+  stripped, the shown schema hides `id`. Until now a Saturday run could re-key 953 of the 1,049 cards; none had.
 
-**With no ids nothing moves.** The 1,049 compiled escapes are byte-identical under dev's code and this branch's; dev's
-emit and this one's write the same 5,051 wire files but for the MDP manifest and its two variant descriptors, whose
-provenance alone moved (the emitter's and the app's hashes, so the mechanics hashes): the details hash and all 63 MDP
-parts are unchanged. A differential of 100 seeded records (944 escape answers on each build: own and threat, Yes and
-No, Undo, pulls both ways, a guest join, reboots) read 9,776 readings on dev be6c881dd and on this build: 0 differ; a
-key one character off differs in 7,710.
+**With no ids nothing moves.** The 1,049 escapes compile byte-identical; of 5,051 wire files only the MDP manifest and
+its two variants moved (provenance hashes; all 63 MDP parts unchanged). 100 seeded records (944 escape answers, Undo,
+pulls, a guest join, reboots) read 9,776 readings on dev be6c881dd and this build: 0 differ; a key one character off, 7,710.
 
-**An older build** keys an escape by the label it is shown. `tests/artifacts/_old_escape_key.mjs` ran the real class and
-host of production v1.306.2, of v1.298.0 (production until 30 Nov, possibly still open in a tab) and of dev v1.308.0 on a
-keyed row: each keeps it through load, save, a pull both ways, a guest join and a second tab beside this build, the
-pushes stop after round one, and it reads the reworded card as new, filing its answer under the new label's hash (hidden
-once that tab reloads). No build deletes a moves cell, so no step had to reach production first (ruling d). A control
-whose merge drops the keyed cell fails checks 2 to 7.
+**An older build** keys an escape by its label: `tests/artifacts/_old_escape_key.mjs` ran production v1.306.2, v1.298.0
+and dev v1.308.0 on a keyed row; each keeps it through load, save, pulls, a guest join and a second tab, and files a
+reworded card's answer under the new label's hash. No build deletes a moves cell (ruling d); a control that drops it fails.
 
 **Mutants, each red on a named test** (13): `_moveKey` ignoring `k`, or keyed by the label alone (escape_key 2, 3); the
 emitter's `k` on every id, the field named `id` (escape_key 2), the collision refusal (escape_key 4); the gate's base
@@ -23374,14 +23373,11 @@ replaced, as the template's sentence could be read; a wrong first id). Fixed in 
   only on submissions that make escape cards (not the 1,011 transitions that carry options);
 - an id ending in a newline: Python's `$` matched before it, the app's pattern does not; the three patterns (cards, the
   card emitter, escapes) now end in `\Z`;
-- the hidden-moves journey asserts the escape's key rule, not its label's hash, so it stays true once that escape is keyed;
-- the gate prints the faults found before it stops; the sweep behind the 0-of-9,776 figure is committed
-  (`tests/artifacts/_escape_key_sweep.mjs`; re-run against dev 5b7d68045: 0 differ, its mutant 7,710);
-- PR #480's new question writer, `apply_batch`, is pinned to leave defensive options byte-identical.
+- hidden-moves asserts the key rule, not the label's hash; the gate prints its faults before stopping; the 9,776-reading
+  sweep is committed (`tests/artifacts/_escape_key_sweep.mjs`); PR #480's `apply_batch` leaves defensive options alone.
 The reader's cases A to I through the new gate: every one that orphans a key fails; B' and H (the id kept) pass; D (a
-rewording that also changes its destination) still passes, read as a card deleted and another added. Mutants, each alone,
-each red on a named test: 21, the reader's three survivors among them (the gate's destination step, its compared-nothing
-floor, the bot's place step).
+rewording that also changes its destination) still passes, as a deletion plus an addition. Mutants: 21, each red on a named
+test, the reader's three survivors among them.
 
 **R2, after the reader's re-check (F1, F2 and the minor items FIXED; one new fault).** N1: R1's way out for a new
 escape, "its own label's hash" as its id, was byte for byte a rewording whose id is the hash of its NEW label, so that
@@ -24523,3 +24519,2723 @@ live capstone's roll went on as an ordinary one on 14 moves (unreachable today: 
 rulesets). Info 4 (older than CAP1): a throw in the capstone's own `rollFromPosition` cancels it, so the half-started
 ordinary roll cannot end as the capstone and write. content-capstone.spec.ts: two CAP1 tests; L1 (CAP1's null) red at the
 first only, I4 (no catch) red at the second only, its write shown (attempts.white 2 -> 3).
+
+## v1.369.0 — 4,171 more questions, shorter and clearer, every card's progress kept; 24 yes/no cards ask for recall (WORD1 B4; the owner's U238 a, 1 to 7 Dec 2026)
+
+**What a player sees:** the next 4,171 most-met long questions (ranks 2,001 to 6,000 by the rating's weight, plus the named
+follow-ups below; 4,176 cards in 487 files, 22.3% of gi card traffic), reworded under the owner's card style
+(`docs/Content.md`). Each card carries `id` = the hash of the question it replaced, so no grade, schedule or shared group moves
+(CARD1-S2). Average 86.2 → 63.7 characters, longest 70, 947 at 60 or under; 158 are safety-critical cards. **24 yes/no cards**
+on transition decks ("…does interrupting one grip guarantee a new position?", answer "No. …") now ask for recall, and each
+gains an answer line written from its own answer ("The remaining body and leg controls"), which the app shows as the short
+answer; the full answer is unchanged. **10 more such cards sit on submission decks**, whose answer lines graph.json does not
+carry outside the 30 reviewed decks (`REVIEWED_SUBMISSION_MC_DECKS`, D-321), so the app would show "No." under a recall
+question: 7 keep a short yes/no question instead ("Carni Shoulder Lock: does one broken grip free you?"), and 3 keep dev's
+text, already 70 or under ("Does entering Kimura from Triangle Control complete the submission?"). Found by the capture
+package's own rule (every planned answer line must reach its wire slot), before any capture. With a real answer instead of "No.", those cards now build multiple choice:
+the MC audit counts 72 of 72 cards viable in the 24 decks that hold them (48 before), so `tests/artifacts/mc_worklist.json`,
+which `validate:mc` rewrites on every run and nothing reads, is re-emitted in the same change (its deck list unchanged).
+The question-length ratchet's baseline moves 17,745 → 13,671 in the same change (`check_question_length.py --accept
+--reason`).
+
+**Proved on production first (PRODPROBE, 7 Dec, v1.363.0):** a guest in a fresh headless browser on bjjgraph.org (every
+request off the origin and every non-GET aborted), seeded with progress under the OLD wording's keys for seven cards of B1 to B3
+(a position, a technique, a submission, an escape, a yes/no, B2's split shared question and one shared by 22 decks): each
+reads its grade and due date on its new wording, the due count is the four owed, Practice lists their decks as Review and
+offers none as new; an unseeded reworded control shows as new; the split's other copy, which took its own id in B2, starts
+new there, as planned. `reports/wording.md`, PRODPROBE.
+
+**The batch** (`scripts/rewrite_questions.py`, one batch of 4,174 texts in traffic order, plus the follow-ups by name):
+- **The follow-ups:** 2 decks that asked one question twice (Combat Base, Electric Chair: worded apart, one fact each, the
+  B2 ruling (a)); 12 cards whose question held its answer (each now asks for it); 172 cards of one broken template (all
+  rewritten); the 34 yes/no cards (answer lines first, then reworded). 7 other cards keep a short yes/no question, because
+  their own answer line is "Yes" or "No".
+- **Hard 70:** the first pass (a soft 70) returned 2,096 rewrites over 70: B4's texts often lack the position's name, and
+  naming it first made them longer. Those were rerun with the batch's limit at 70.
+- **Written** by Sonnet 5.5, **judged** by Opus 5.5, **read card by card** by the wording seat: 407 overrides, most of them
+  fragments the hard limit made ("…: best response?"), the rest a wrong role, an answer given away, a lost condition or an
+  invented trigger. Re-judged: 4,167 "same"; 3 "unsure" (cards whose answer line is empty or odd in the card itself); 4
+  "changed" kept on purpose (the two Combat Base twins worded apart, and two whose new text fits the answer line better).
+- **One card by hand:** `content/Positions/Demi Guard.json` is not in the house JSON format, and the tool refuses to reformat
+  a whole file, so its one card was reworded in place with its key and skipped in the batch.
+- **A tool fault found** (not fixed here): when one chunk of `--propose` or `--judge` fails, the main loop stops saving, but the
+  pool still runs, and pays for, every queued chunk. Nothing was lost: the saved call envelopes were taken through the tool's
+  own check.
+
+**Checked:**
+- `--verify-batch --base 1a2714c95` (the answer-line commit): 21,719 cards compared; the only faults are the 10 submission
+  cards above, changed by hand after the batch, and the hand-edited Demi Guard card.
+- `check_card_keys.py --baseline-ref origin/dev`: 22,328 kept by their key, 4,176 reworded with their id.
+- `check_shared_questions.py`: 84 groups, all 54 with different answers reviewed; `validate_json --all` valid; the ratchet OK
+  at 13,671.
+- No replaced text in the payload, graph.json or the 475 changed pages (dev's copies hold them all). The pages move in 2,160 FAQ
+  question names only. graph.json moves in card objects' question and id (the 24 also in their answer line), plus two
+  submission hub lists that grow in graph.json only (belly-down-armbar 18 → 19, loop-choke 7 → 9: B3's near-duplicate effect;
+  no wire deck changes its card count, and graph-data.json is byte-identical with either graph.json).
+- After the merge of dev v1.363.0, and again after the 10 cards: md, hubs, graph-base and graph-strength reproduce the tree
+  (only graph.json's `generated` stamp differs).
+- **Two spec premises the batch moved, each fixed in the spec:** `sidebar.spec.ts` seeded its owed review under
+  `qhash(card.q)`, but a card's progress is keyed by `cardKey(card)` (CARD1-S2), its `k` once reworded; B4 reworded the card it
+  picks (3-4 Mount Top's first), so nothing was owed and "the closed drawer's icon wears an amber dot" went red on the PR's
+  shard 4 (dueCount 0 under the hash, 1 under `cardKey`). Its three seeds now use `cardKey`. `answer-mode.spec.ts` named a
+  deck with a card whose options need another deck; B4's answer line moved that deck off the list, and it now names Carni
+  Shoulder Lock Defender. A spec that keys progress by a question's hash, or names a deck for its current answers, breaks
+  whenever a batch rewords that card.
+
+**Payload** (against the capture of v1.355.0, dev's census tree; dev's content since is the same):
+- 678 on-demand deck chunks: −32,474 B raw, +9,300 B gzip (the random 8-hex ids do not compress);
+- the deck manifest, the live files, `curriculum.json`, graph-data.json and every dossier chunk are byte-identical, so no study
+  bundle moves.
+
+**Tokens (B4):** the writer $8.78 + $6.49 (the hard-70 rerun), the judge $20.19 + $9.79; total $45.25.
+
+## v1.373.0 — Room in the first download, and nothing a player can see changes (ROOM1; the orchestrator's brief make-room, 7 Dec 2026)
+
+**Why:** dev's first download (`neural.eager_gzip_bytes`, `check_payload_budget.py`) stood at 399,197 B against the
+owner's 400,000 B action line, and the deferred set at 590,461 B raw against his 600,000 B (U207 a). The owner's lab
+design did not fit: the belt branch needs about +3,800 B eager and +4,500 B deferred, the reader and practice +141 B
+and +3,624 B, the hover light +183 B. The brief: at least 6,000 B eager and 8,000 B deferred, no change a player can
+see, no line moved.
+
+**Measured, dev v1.369.0 (c3c358d44) against this branch,** each from a clean emit and bundle with the served neural
+folders removed first:
+
+| | dev | ROOM1 | moved |
+|---|---:|---:|---:|
+| eager gzip (`check_payload_budget.py`) | 399,197 | 392,626 | −6,571 |
+| deferred raw | 590,461 | 571,359 | −19,102 |
+| first hand, gzip (`payload-first-hand`) | 452,873 | 444,960 | −7,913 |
+| first hand, core (the delta basis) | 418,740 | 411,890 | −6,850 |
+
+(dev's first-hand figures are from its own deploy run, 47847440534; this branch's from the journey run here, whose
+shell files and postscript.js come from an older local Quartz build: the gzip total's extra −1,063 B is that
+postscript, outside the core. The core's −6,850 B is this branch's: dev's neural.js, rebuilt byte for byte from its
+own entry, and dev's graph-data.json, rebuilt byte for byte by writing the runs back as pairs, gzip at the journey's
+own level to −2,266 B and −4,452 B against this branch's, and neural.css's −130 B makes −6,848 B.)
+
+**What moved, one commit each:**
+
+- **S1, neural.css −130 B gzip:** six `@keyframes` no rule, no bundle and no spec named (`ngFadeUp`, `ngHintFade`,
+  `ngTabPulse`, `ngCount`, `ngNudge`, `ngPulseChip`).
+- **S2, neural.js −2,461 B gzip:** the sound catalog's words (label, group, durationMs, context, character, 7,662 B
+  raw over 44 cues) left the app; the engine never read them. They live in `neural/src/sound-notes.src.js`, which only
+  `scripts/build_forward_components.mjs` appends for the /dev sound lab. `sound.spec.ts` had asserted "at least 7
+  groups" on the app's catalog, which my first survey missed (it read only `cue.beat` in the spec's header): that
+  claim moved to the lab's build, and the spec now pins the trim itself.
+- **S3, concepts.json −6,348 B raw:** no `url` and no `key`; `ngWireConcepts` rebuilds both (`"/" + id`,
+  `name + "|" + cat`, 89 of 89).
+- **S4, aliases.json −12,754 B raw:** format 2 writes each submission family's aliases once (155 members of 16
+  families repeated them); `ngWireAliases` decodes to the old per-site record.
+- **S5, graph-data.json −4,221 B gzip:** `linkRuns` (5,124 pairs in 194 runs) under a new key; `ngWireLinks` and
+  `scripts/_wire_links.py` decode to the same pairs in the same order. A `links` wire still passes through, because
+  graph-data.json is cached 4 h under a fixed URL while neural.js is versioned per deploy. The three decoders cost
+  neural.js +241 B gzip, so S2 and S5 net −2,220 B there.
+
+**Readers moved, and what the survey missed first.** Every wire change was surveyed with `| wc -l` and moved reader by
+reader; three classes of reader escaped the first pass and were caught by the unit suite: (1) tests that call the
+emitter IN PROCESS (`build_concepts`) and read the row's key (`principle_applicability`, a second class in
+`learning_content.py`); (2) app-eval tests with their own prelude, which never loaded wire-keys.src.js
+(`mdp_data_corpus`, `mdp_corpus`, `opp_finish_chance`, `study_uncounted`; `scripts/semantics/wire_semantics.mjs` too,
+offline, given the prelude and not run here: its recorded hash in `tests/artifacts/semantics/scalars_consequences.json`
+moves at its next recompute); (3) a test that extracts `_deriveDualPairs` alone and feeds it the raw wire
+(`knowledge_scenario_manifest_corpus`). A fourth escaped the unit suite and was caught by the journeys: `alias-search.spec.ts` names the file as a
+regex, `/\/aliases\.json(?:\?|$)/`, so a literal grep for `aliases.json` cannot see it; its fixture now builds
+format 2. The lesson for the next wire trim: grep for the EMITTER FUNCTION, for `app.src.jsx` evaluations and for
+the file name with its dot escaped, as well as for the file name.
+
+**Proof.** `tests/room1_wire_trims.test.mjs` compares the decoded links with the committed layout's own links mapped
+through the emitted nodes (5,124 pairs, order included) and every rebuilt concept key with that concept's own body;
+the dossier test compares every decoded alias site with the authored content. Mutants: L1 (a run read from its third
+slot) and C1 (key as cat|name) red in room1_wire_trims, A1 (a family's aka dropped) red in neural_dossier_content;
+the emitter refuses a links encoder that drops a pair (P1) and an alias decoder that drops an aka (P2). The MDP data
+built from the new file equals the mechanics from decoded, permuted pairs (`mdp_data_corpus`). Units: 2,169 tests,
+2,149 pass, 0 fail. The 21 journeys that read the touched files (sound, the /dev lab, concepts, learning, video, every search and alias
+surface, the reading hydration, the pair split's four, cold start, first hand): 240 passed, 1 skipped (dual-pair's
+standing `test.fixme`), after the alias spec's fixture moved; the lab's build and `validate:forward` green.
+
+**Listed, not built (each needs its own job):** `cal.avail` omitted when both rulesets hold (−1,148 B gzip, ~12 disk
+readers including the availability validator, §6.6); a technique's origin as one `toTab` index (−2,446 B, ~25 readers
+including the MDP transport); node `id` derived from type and title (T3, −9,756 B, the primary key of 126 files);
+curriculum lessons by ordinal (−1,743 B, ~40 readers, many gen specs); systems-index `detailHash` (a URL, excluded).
+The "schedule writer the worker bundles carry" (LATE2's follow-up) measured 0 B: esbuild already drops it.
+
+**Ceilings:** `neural.deferred_raw_bytes` tightened 590,461 -> 571,359 B (28,641 B of the owner's 600,000 remain).
+The payload policy's two accepted baselines were not moved: that checkpoint is the orchestrator's.
+
+## v1.377.0 — A slow store or database still counts the page (METER2; the owner's U253 a, 7 Dec 2026)
+
+**What it was** (found in FLAKE1, v1.363.0). At the edge (`site/allowance-edge.mjs`), a signed-out reader's new page is
+counted by one conditional insert in the store, raced against a 300 ms bound (`within`, `STORE_MS`). Past the bound the
+page is served whole, the documented fail-open (`state=unknown; reason=store-timeout`), and the count went on unawaited
+and outside `waitUntil`, so the platform could cancel it once the response was sent: that page went uncounted. A
+signed-in reader's count (the account's database, `open_page`) was aborted at 800 ms, so a slow database never counted
+either. Asked whether to count it anyway, the owner said yes; the orchestrator ruled that this covers both.
+
+**Now.** When the bound passes (300 ms for the store, 800 ms for the database), the count already on its way is handed to
+`context.waitUntil`: the response is not held, and the count lands afterwards. It is that same promise, never a second
+statement or call, so a page is counted once whichever way the answer comes, and the store's conditional insert still
+admits nothing past the connection's limit. The database's call is no longer aborted at its bound; its own abort moves to
+25 s, inside the platform's limit for kept work. A late network count skips the verdict's read nobody would use. Only a
+timeout defers a count; an error ends it. A late count that fails is logged with its reason only (no address, no page),
+noted per UTC day as `late-count-failed` in `meter_daily`, and resolved, never thrown. Notes stay best effort (bounded at
+300 ms), so on a slow store `meter_daily` can undercount; the log line is the complete record. Off (the default), nothing
+runs.
+
+**The month's end** (the reader's L1). Kept alive for up to the platform's limit, a December count on a cold isolate could
+resume after January's first request had rolled the store over, then re-create December's table and mint a new December
+salt. Now the mint asks, in the same statement, that no later month exists (`INSERT … SELECT … WHERE NOT EXISTS (… month >
+?1)`), a refused mint is `store-late-month`, and the month's table is created only once its salt is confirmed. Left, and
+written at the code: a salt read just before a rollover can still let one row land, under a salt the store no longer holds
+(linked to nothing), in a table the next month's first request drops.
+
+**Tests** (`tests/allowance_edge.test.mjs`; the fake store `tests/_fake_d1.mjs`). The fakes play the end of a request:
+`end()` refuses every later statement or call, as the runtime may cancel work nobody kept alive, so a late write that was
+not handed to `waitUntil` cannot land in the test either (node alone would let it finish). The store's latency can change
+mid-test or depend on the statement, and a statement can be made to fail. Every request in the file now runs with a
+`waitUntil`, settles what it kept, and is checked for one property: a response the store's count did not decide leaves
+the count tables as it found them, on time and late, and nothing kept rejects; a closing test fails below 55 requests of
+15 kinds (measured 60 and 17). That property replaces a first-round test that gathered the uncounted cases in one place.
+New tests:
+- a store holding 5 pages turns slow (a second per statement): the 6th page is served whole at the bound (250 to 900 ms),
+  the store holds 5 when the page goes out and 6 once the request's kept work has settled, with one insert and no
+  verdict read;
+- the production entry (`withAllowance`, a context built as Pages builds one, its `waitUntil` bound to the worker's
+  context) hands the platform's `waitUntil` through, and the late count lands;
+- on time nothing is written after the verdict; a full connection on a slow store gains nothing late (90 stays 90);
+- a late count that fails: one log line without the address or the page, the note written, nothing kept rejects;
+- the month's end: December's count kept past January's rollover leaves only January's table and salt, logged as
+  `store-late-month`;
+- a slow database holding 5 of a reader's pages counts the 6th after the response, with one call; on time one call; a late
+  database failure is logged (`account-500`) and noted, never thrown;
+- a store failing at once and a late month refused at once defer nothing.
+
+**Mutants: 22 of 22 red** in the review round (11 of 11 in the first), each one edit to one committed file, both edge test
+files run, the file restored from git:
+| mutant | red at |
+|---|---|
+| the network's late count dropped, or left running but not kept | the slow-store, entry, failure and month's-end tests |
+| a second count when late / after an on-time verdict | the slow-store and one-count tests |
+| a late write for every request | 9 tests, through the no-count property |
+| the failure thrown / not logged / the address logged / not noted | the failure test (and the month's-end and database ones) |
+| kept on every error but the timeout / every store error deferred | the store-failing and late-month tests among others |
+| the response waits for the store / for the database | 21 / 24 tests |
+| the entry stops passing `waitUntil` | the entry test (1 !== 2) |
+| the mint without the later-month check / the tables before the salt | the month's-end test |
+| the late verdict read not skipped | the slow-store test |
+| the database's late count dropped / a second call / aborted at the bound | the database tests |
+| every database error deferred | the signed-in test (its notes, exactly) |
+| the property never runs | the closing floor test (0 of 0) |
+
+**Runs.** The edge file 35 of 35, three times at once; with the bundle test 38 of 38.
+
+## v1.382.0 — Master the game picks new things by the chance to win alone: no loss weight, no setting (LOSS3; the owner's U267 a, 7 Dec 2026)
+
+**The owner, 7 Dec:** "if i want to win the tournament, i gotta increase the win chance every time … maybe avoid it would be
+best". U267 asked how the plan should weigh a loss; his answer a: win chance only, no setting. LOSS1's Settings row (PR #507,
+"a loss counts as 1 to 5 wins") closed unmerged.
+
+**What changed:** `NG_PQ_LOSS` 3 → 0 (practice-queue.src.js), so a new thing is worth its gain in the chance to WIN a roll from
+standing, FLOW's adjoint at λ 0: a loss and a roll that runs out are both "not a win". "Why these decks?" no longer ends the
+new-card clause on ", a loss counting as 3 wins" (U229 c, 1 Dec). No stored key, no setting, nothing a player saved changes. No
+Python twin exists: the Python `lam` values are EDGE's and FLOW's own 2.
+
+**Why there is nothing left to choose (LOSS2, reports/planner.md):** a roll ends in a win, a loss or the moves running out
+(9 to 12 a roll; from standing with one card answered, 52 / 21 / 27 %). The weight only ever acted through the third: with a
+roll that runs out decided on points (the belt test's rule, or "whoever is ahead"), weights 0, 1, 3 and 5 gave the same order for
+all ten sample players. The Win % card was already lexicographic (win first, losses only as a tie-break), so the plan and the
+card now agree.
+
+**Measured** (scratch/planner/loss3/loss3.mjs, dev's source frozen against this branch, each on its wire: c3c358d44 on v1.369.0's,
+and again after merging ROOM1, 14224fc78 on v1.373.0's, with every number identical; each plan's first 20 new things, win
+chance from standing over the plan's 11 plies after each):
+- the plan the app builds equals dev's order at λ 0 for all 14 sample players (7 players × gi / no-gi), and My weak spots are
+  byte-identical before and after;
+- positions moved in the first 20: one 16 / 12 (gi / no-gi), white 11 / 16, top 12 / 16, guard 14 / 16, chink 2 / 0; the new
+  player (weak spots' plan) and the returning player (a day of reviews) 0;
+- win chance after 20, dev → this: one +0.21 / +0.27, white +0.72 / −0.25, top 0.00 / +0.01, guard +0.35 / +0.18, chink 0 / 0.
+  The one fall (no-gi white) is the law's visits: new things come position by position, so the order is not the greedy one;
+- `tests/artifacts/plan_value_first20.json` re-pinned (PLAN_VALUE_UPDATE=1): the same counts, by the test's own walk. dev's own
+  plan_blend.test.mjs passed 19 / 19 on dev's source and the same wire first (both wires), so the re-pin is the constant's alone.
+
+**Mutants** (each alone on the branch, against tests/plan_blend.test.mjs; recorded in its header):
+- W1, the weight back at 3: tests 5, 7 and 8 red;
+- W2, the words back: test 7 red, and the journey gameplan-learning-loop's new positive pin.
+
+**Not changed, a proposal for the owner:** My weak spots still rank at 2 (`NG_EDGE_LAM`, through `flowScore`'s
+`lam`). At 0 (one line in `flowScore`, the game's hands untouched), for the new player, the white belt and the guard player:
+- nearly every row changes rank (gi 65 / 67, 96 / 98, 33 / 39), but 7 to 10 of the top 10 stay in it;
+- 10 to 37 rows leave the list, most of them defending a finish (14, 23, 6 in gi), since stopping a finish is then worth only the
+  wins it later allows;
+- the new player's first plan, built from weak spots: gi 8 of 16 change (Mount top replaces Half Guard bottom as the second
+  deck), win after 16 55.54 → 56.13 %; no-gi unchanged.
+
+**Payload** (renumbered v1.382.0 on dev v1.377.0): eager 392,626 B gzip. Nothing of this change is in the eager bundle: the same
+neural.js with dev's "1.377.0" baked in gzips one byte larger, so the version's digits are the whole difference. Deferred
+571,318 B raw against dev's ceiling of 571,359 (not moved): the clause's 41 B leave gameplan.js (73,287 -> 73,246).
+
+## v1.383.0 — Any saved list is a flashcard deck, studied the normal way: what is due first, then its new cards (LISTDECK1; the owner, 7 Dec 2026)
+
+**The owner's words, 7 Dec 2026:** "any list can be turned into a deck for training. That can be your game plan and you can
+train specifically those cards and techniques", "is it even necessary if we have lists that we can flashcard study (make that
+pls!)" and "and also the normal flashcard review method!".
+
+**What a player sees:** every saved list's ⋮ menu leads with **Practice this list** (shown, and not choosable, when the list
+has nothing playable in the ruleset), and an open list carries the same as a clear button (44 px tall by touch). A row whose
+list owes cards says so ("3 due"). The session is Practice's review method over that list only: the list's due cards first,
+oldest first (`ngGameplanDebt` over the list's decks), then, once nothing in it is due, its new cards in the list's own order,
+by itself; a learned card that is not due is not asked. The grade buttons are the usual ones and every grade is written under
+the card's usual key (`gradeRecall` → `ngKnowledgeApplyGrade`), so the day's due count, Practice and every other deck that
+shares the question move with it. Nothing is due and nothing new: the list says when its next card is due ("…due in 9 days")
+and offers "Go through every card" (the old drill, `[data-list-deck-all]`). A received class keeps "Drill these" on the same
+engine. No new stored key; nothing re-keyed; storage only adds.
+
+**Inventory first** (every door to flashcard review on dev `c3c358d44`, from the source; the table is in the seat's report):
+Master the game (`openPlanSession("due")`: due first, oldest first, new cards only when nothing is due, by worth, toward the
+daily goal of 20); "Everything owed, oldest first" inside it (`_openOwedPractice`); a deck from an article or the Due Today
+browser (`openStudy`: one deck, every card); the due figure (opens Master the game; `openDueSession` has no caller left); a
+System's drill and the bucket sessions (`openSession`: every card); a received class's "Drill these" (`openListSession`:
+every card, due or not); a card on a roll's landing. Every door ends in one writer (`gradeRecall` → `_gradeKnowledge`; the
+landing card calls `_gradeKnowledge` itself). So "the normal method" already
+existed as one door, over everything; what was missing was that method over ONE list, and a door to it from the list (a
+saved list had none: the v1.103.7 "NO DRILL CONTROL" comment, rewritten here with the owner's date). The old drill counted a
+technique done by `lessonDone`; a list session now counts the list's own cards answered today (`ngListDeckProgress`). The
+ruleset filter on dealt decks and the whole list content were already right and are kept (`_listKeys`); an item with no deck
+in the manifest no longer gets an empty row.
+
+**Where it lives:** the order and the words are pure, in `neural/src/list-deck.src.js` (`ngListDeck`, `ngListDeckReview`,
+`ngListDeckProgress`), re-exported by the deferred `gameplan.js`, so the boot payload carries only the app's call sites.
+`openListSession` hydrates the list's decks and the runtime together, then snapshots the obligation (`_listDeckSnap`); a
+snapshot whose due half is done steps to the new half on the next render. The shared session code changes nothing for
+Practice: the foot's walk now keys on `!s.practice` instead of `!(s.plan || s.review)`, and `plan`/`review` were only ever
+written on practice sessions (`_practiceAppend` and the two practice constructors).
+
+**Two specs that knew the old shape:**
+- **The ⋮ menu is five thumb rows (281 px) and at 390×631 the room above the hand's tray is 258 px.** Left by its anchor the
+  menu covered the hand's cards (lists-menu.spec.ts, the 390 pair). `_placeListPicker` now gives way as little as it can: a
+  menu that sits above its own anchor and cannot clear the tray rises to the 8 px inset, over the tray's head and not its
+  cards. Never when it hangs below its anchor (it would cover the button).
+- **lists-drag.spec.ts's 1440 pair went red on clean code with the button.** The browser coalesces a held drag's moves
+  (measured: 5 dragover events for 17 moves), and the open list's button put the item 44 px lower, so the last event landed on
+  the list it is in and nothing was marked. The helper now ends with two small moves at the target. Same 18 of 18 (three
+  repeats) on dev's build and this branch's.
+
+**Proof (7 Dec 2026, local, under the build lock):**
+- **Units:** `tests/list_deck.test.mjs`, 7 tests. Mutants LD-1 to LD-5 (the debt read over every deck; new cards dealt while
+  one is due; a question answered elsewhere counted new; new rows in deck-name order; yesterday's session read complete),
+  each red on its named test, 7 of 7 green before and after, the module byte-identical after.
+- **Journeys:** `e2e/journeys/list-deck.spec.ts` (1440 by mouse; 390x631 by touch). Mutants LDJ-1 (no menu item), LDJ-2 (new
+  before due), LDJ-3 (no step from due to new) and LDJ-4 (the placement fallback removed, red in lists-menu.spec.ts), each
+  on a real rebuild, each red on its named assertion; clean controls green, app.src.jsx byte-identical after.
+- **A mutant trap worth knowing:** an app mutant rebuilt with a bare `node neural/build/build.mjs` does not build, because the
+  model manifest pins sha256(app.src.jsx) (`game-bundles.mjs`, "graph/gameplay changed after metadata emission"). A script
+  that does not stop on that runs the spec on the PREVIOUS bundle: the first round's LDJ-1 "passed" and its LDJ-3 "failed"
+  were both that. `npm run dev:neural:app` re-pins (it runs `regenerate:mdp` first). Each mutant's log now says "built".
+- **The area:** 18 journeys, 160 of 160 (every list journey, share-lists, play-from-row, answer-mode, and practice-page,
+  practice-order and srs-due for the shared session painter).
+- **After merging dev `14224fc78` (ROOM1, which changed the wire's shape):** the neural payload was regenerated from scratch,
+  then 8 journeys ran, 89 of 89 (list-deck, lists-menu, lists-drag, lists-picker, play-from-row, share-lists, answer-mode,
+  practice-page). `npm run ci:validate`: 29 of 29 replayed steps passed.
+- **Census:** the app rows were re-seeded with `validate:build-shape:app`. neural.js +2,014 B and gameplan.js +1,914 B; the
+  four model-bound bundles keep their size with a new sha.
+- **Local replay holes found:** `ci:validate` needs `ACTIONLINT=` pointing at the pinned binary. A worktree whose
+  `source/node_modules` links to an install made before 1 Dec lacks `@electric-sql/pglite` and fails step 25.
+
+**Bytes** (`check_payload_budget.py` on the merged tree, dev `14224fc78` v1.373.0 (ROOM1) merged, the neural payload
+regenerated from scratch; exit 0):
+- **Eager:** gzip 393,309 B, +683 B on dev's 392,626; 6,691 B under the 400,000 action line. (Before the merge: 399,881 B on
+  dev's 399,197, 119 B under; ROOM1 made the room.)
+- **Deferred:** raw 573,273 B, +1,914 B on ROOM1's 571,359, all of it `gameplan.js` (list-deck.src.js), the same +1,914 it
+  measured before the merge. The ceiling moved to that measured use in its own commit; 26,727 B remain under the owner's
+  600,000.
+- **First-hand:** core 412,576 B gzip, total 445,646 B (warn band: over the 365,000 target, under the 465,000 action).
+- **Re-checked after merging dev `d2c260845` (v1.377.0, METER2: no neural file) and the re-version to v1.383.0:** eager
+  393,310 B (+1 B, the baked version string), deferred unchanged at 573,273 B; list-deck and lists-menu 9 of 9;
+  `ci:validate` 29 of 29; the census app rows re-seeded again (the four model-bound bundles only, a new sha each).
+
+**The independent reader's findings on PR #516 (`reports/review-pr516.md`, "MERGE AFTER FIXES"; stored data clean), fixed
+the same night on the orchestrator's brief, each verified in the code first:**
+- **H1, the one a player would have met:** "Go through every card" opened on **"Session complete — The lesson goals in this
+  session are complete."** with no card asked, for every real player. The drill had no obligation (`review` null), so a row
+  counted done by lesson credit (`lessonDone`: `prep[key] >= _deckGoal(key)`, at most 3), and every card of a learned list
+  has already earned that. The journey passed only because it never seeded `prep`. **Proof:** the touch test with `prep`
+  seeded as a real player has it, run on the PR's head `d3fbbc54b`, red at its first answer (the page: the end card, no
+  card); the same file on the fix, green. The fix gives the drill its own done rule (`drillAll`): a deck is done when every
+  one of its cards was answered today, read through the mini deck's own one-grade-per-question-per-day latch, now one method
+  (`_gradedToday`), so a card counted done is one the deck would not grade again, and after midnight the count starts again.
+  It opens on its cards even if all were answered today (its end card is for a run the player finishes, `gradedHere`), and
+  its rows count answered-today over the deck's cards. The journey now seeds `prep`; mutant LDJ-6 (the rule back to lesson
+  credit) turns it red.
+- **M1, the orchestrator's ruling:** "Go through every card" in EVERY state of a list session (under the rows, under the end
+  card, as the empty state's press), on own lists and on a received class, so "Drill these" can still ask every card
+  whatever is due. `tests/artifacts/sidebar_capabilities.md` row 54 now says what changed for Drill these: the button and
+  its event are unchanged, the session asks what is due first, and every card is one press away. LDJ-9.
+- **M2:** an own list's practice fires `neural_list_practice_opened` (`{ techniques }`); `neural_share_list_drill` fires only
+  for a received class, with the props it always had. Pinned in list-deck.spec.ts and share-lists.spec.ts. LDJ-10.
+- **L1:** a press before the deck manifest lands works as on dev. `_listKeys` takes every playable item's deck key while
+  there is no deck table; the session opens at once ("Loading cards…"), waits for the manifest (`_whenDecks`, flushed by
+  `onFlashcardsReady`), reads the keys again strictly and deals. The lists drawn without the runtime or the manifest are
+  drawn again when both are in (`_listsCatchUp`). LDJ-7.
+- **L2:** the row's "N due" and the session's due cards are one computation, `ngListDeckDue` over the same helper
+  (`ngListDebt`) and the same decks (`_gameplanDecks(false, keys)`); `_listDue` and its `duePool` read are gone. Before, a
+  shared question filed under a deck that no longer holds it said "1 due" on the row and "Nothing in this list is due"
+  inside. Unit LD-8.
+- **L4:** past midnight a list session takes the new day's obligation (once, on the next beat), so it keeps counting; the
+  answers given are stored either way. LDJ-8.
+- **L7:** oldest-first pinned by a unit a sort by name, by size, by the list's order or a reversal each fails (LD-6, LD-7),
+  and the 1440 journey now seeds Upa Escape older than Armbar, last in the list with the smaller debt. The ruleset on lists
+  has a journey (no-gi: a gi-only technique is never dealt or counted, a list of gi-only techniques has nothing to
+  practise; LDJ-5). The assertion that could never fail was `play-from-row.spec.ts:73` (`[data-list-row] >
+  [data-list-practice]`: the button is always a grandchild), not list-deck.spec.ts:73 as the brief said; it now finds every
+  Practice button, checks it sits under the list's techniques, and requires one. LDJ-11.
+- **Not done, as the orchestrator scoped it:** L3 (a due card asked nowhere), L5 ("next due" can name a retired card), L6
+  (the session waits for every deck to load).
+- **A test fault the area run found in my own new spec:** the pre-manifest journey never set front-and-back mode, so its
+  last answer met a multiple-choice card with no "Got it" and it was red on clean code (and therefore red under four
+  mutants for a reason that was not theirs; each of those was also red on its own named assertion). Fixed in its own
+  commit and re-run three times.
+
+**Proof of the fixes (7 Dec 2026, local, under the build lock, on the tree merged with dev `45d870dc8`):**
+- Units: `tests/list_deck.test.mjs` 9 tests; LD-1 to LD-8 each red on its named test, the module byte-identical after.
+  `npm run test:units` 2186 of 2186.
+- Journey mutants LDJ-5 to LDJ-11, each on a real `dev:neural:app` rebuild, each red on its named assertion; app.src.jsx
+  byte-identical after; the clean control green but for the mode fault above.
+- Area: 19 journey files (the 18 before and dev's gameplan-learning-loop.spec.ts, since `_gameplanDecks` changed), 172 of
+  173, the one red the pre-manifest test's mode fault; then list-deck.spec.ts x3 after the mode fix, 12 of 12.
+- **Bytes:** eager 393,875 B gzip (+1,249 on dev's 392,626; +565 for these fixes), 6,125 B under the 400,000 action line.
+  Deferred raw 573,439 B, +166 on 573,273: +207 of list-deck.src.js and -41 from PR #517 (dev's own deploy log: 571,318);
+  the ceiling moved to it in its own commit. First-hand core 413,132 B gzip (+556), total 446,202 B.
+- Census: app rows re-seeded with `validate:build-shape:app`.
+
+**The reader's re-check at `0f5cbee26` ("MERGE AFTER FIXES": H1, M1, M2 and the lows fixed, stored data clean), and two
+Mediums the fixes made, fixed the same night:**
+- **N1, the late figures redrew Explore under a hand.** `_listsCatchUp` called `renderExplorer()` with none of the guards
+  the other async callers use and no scroll or caret kept. Explore's root path empties the list and does not restore
+  `scrollTop`. It ran on the first drawer opening of every page load (the study runtime is fetched then and lands later:
+  SIDE-R2 B1), so the list jumped to its top, a press in flight could meet a replaced row (the DRAW2 class), and a rename
+  being typed lost its field. Now nothing is redrawn: each row's `[data-list-due]` and the open list's button label are
+  painted where they stand (`_listDueChip`, `_listPracticeLabel`, shared with the first draw). Journey: `gameplan.js` held
+  by a gated route (the pattern of gameplan-learning-loop.spec.ts), a rename typed and its caret moved, then released; the
+  rows are the same elements (marked before), the field keeps focus, text and caret, the scroll is kept, and the rename
+  commits as typed. Mutant LDJ-12 (the old redraw) is red on "the figures land in place".
+- **N2, the row counted retired cards until the deck loaded.** An unloaded deck's questions are its schedule rows, and
+  `ngGameplanDebt` excludes a retired question only for a loaded deck, so the reader's probe said 3 on the row and 1 inside.
+  The list's due rows now take the app's own live test (`live`, the app passes `_rowLive`, DUE1's test, as `duePool`
+  reads it) and drop a row it calls retired before anything counts it, for the row and the session alike; a row not known
+  yet still counts, as in `duePool`. Unit: the reader's probe, 1 before and after the deck loads, 3 when nothing is known;
+  LD-9 (the predicate ignored) is red. NOT pinned by a journey: the app's two call sites passing the test (a journey would
+  have to fake the rating's live set or a retired grade); the spec header says so.
+- **Left as follow-ups, listed in the PR:** L3, L5, L6 (the reader: no reason not to merge), N3 (the every-card drill's end
+  card still says "The lesson goals in this session are complete."), N5 (a manifest that never arrives leaves a list
+  session on "Loading cards…"). N4 (zero deferred headroom) stands: the ceiling moved again, below.
+
+**Proof (8 Dec 2026, under the build lock):** units 10 tests, LD-1 to LD-9 each red, the module byte-identical after; the
+13 other list and share journey files 80 of 80; list-deck.spec.ts x3 15 of 15; LDJ-12 red on its named assertion, the
+clean control 5 of 5, app.src.jsx byte-identical to HEAD after. **Bytes:** eager 394,033 B gzip (+158), 5,967 B under
+400,000; deferred raw 573,530 B (+91, the predicate), the ceiling moved to it in its own commit; first-hand core 413,293 B
+gzip (+161), total 446,363 B. Census app rows re-seeded.
+
+## v1.388.0 — The map stops redrawing itself when nothing moves (SLEEP1; the owner, 7 Dec 2026)
+
+The owner, 7 Dec: "when nothing is moving yeah, the map should stop redrawing itself". `startLoop` drew the whole map on
+every animation frame for as long as the page was open; at CPU 4x a frame takes 0.1 to 0.4 s, so a phone was never idle
+and a tap waited for the frame in progress.
+
+**What changed.** Each mover says it still moves at its own gate, during the frame (`_live(why)`), and each deadline is
+asked through `_before(t)` / `_within(t0, d)`, which remember it. A pulse sent from anywhere (`startTravel`) wakes it.
+After NG_SLEEP_CALM (3) calm frames the loop sleeps, with one timer for the earliest deadline. Everything else that
+changes what the map shows wakes it through `requestFrame(why)`. Test mode has no loop and is untouched. The inventory is
+the header above `requestFrame`; the debug counter is `_fr`.
+
+**What the first builds taught (each is a comment at its code).**
+- The map never slept at first: 175 wakes in 175 frames at rest. The reader's layout pass writes its parts' attributes
+  back to the values they hold, and a same-value write is still a mutation record. The observer keeps old values now.
+- The pulses (SLEEP1 Q1 a) ran on the wall clock; a clock that stopped only while asleep still moved them through each
+  wake's 3 calm frames, and the auditor (a frame forced on a sleeping map = the map) missed on every check. They run now
+  only after a frame in which something moved.
+- The camera's exact springs never arrive: the last change a float can hold lands ~6 s after the visible motion, ~25 s on
+  a slow phone, and 2 of 5 slow-phone runs stayed awake on billionths of a pixel. Within 0.02 screen px it arrives and
+  holds, sticky (judged afresh each frame, a camera a hair over the line stepped on the first short frame after a wake).
+- Five waits had been rewritten from `now - t0 < d` to `now < t0 + d`, one ulp apart at an exact boundary on a pumped
+  clock: `_within` keeps the subtraction, so test mode decides as it always did.
+
+**Measured** (CPU 4x, 390x631, touch, real time, 5 runs each; dev 45d870dc8 against 94bfaf93f): frames in 10 idle seconds
+136/47/40/40/41 -> 0 in every run; CPU in those 10 s ~10.1 s -> 2 to 7 ms; tap input delay median 316 ms (p95 557) -> 4 ms
+(6); tap to the end of the next drawn frame 330 ms (572) -> 21 ms (29). Final tree, 2 more runs: 0 frames, 2 ms. Phone
+audit: 0 misses in 25. Test mode, dev against the branch, 12 pumped steps (a still map, a move, the landing, a flare, a
+camera flight): bit-identical at all 12; the dev-against-dev control too.
+
+**Proof.** map-sleeps.spec.ts, 14 tests, no test mode. 18 mutants, each red: the header says where, and which three are
+the counter's kill rather than the picture's (the act also woke the map another way in the harness). The move-played test
+caught M11 (no `_live("travel")`) in 2 runs of 5, because a real move's transitions, flares and camera cover most of the
+flight; the travel test (one leg from a plain timer, the camera held, a 10 ms sampler for a pulse frozen mid-flight)
+catches it and M17 (no wake in `startTravel`) 3 runs of 3. The survey (101 files naming a touched symbol): 44 journeys 701
+passed, 7 gen 7 passed, units in ci:validate. **Bytes:** eager 395,382 B gzip (+1,349 on dev's 394,033; 4,618 under the
+action line), neural.js +3,823 B raw; deferred +9 B raw (the hover look's two waits, after inlining a clock local), over
+LISTDECK1's exact ceiling: SLEEP1 Q3. NOT gated: the runtime, paint, data and font wakers; the CSS window is UNGUARDED.
+
+**The independent reader of PR #518: MERGE AFTER FIXES** (reports/review-pr518.md). Each finding reproduced on the branch,
+then was fixed; none could show in CI, where every journey runs in test mode (`__NEURAL_TEST__`, set by the DSL's boot):
+`_fr` is null there and the camera's arrival hold is off.
+- H1. The hold RETURNED before the display write, the only place the pane's inset reaches the screen: at rest the desktop
+  drawer opened, the map stood still, then jumped 180 px at the next retarget. The hold now keeps its place and still
+  shows it at the frame's inset.
+- H2. A directed pose hands a target equal to itself (`_openingFrame` before the pick), so the opening's zoom read as
+  arrived from frame 2: held 1.3 s, then cut 1.9x. The camera's own step now counts beside the distance to go (one general
+  guard; a pose check beside it could not be proved by a mutant). It also ends a flight as dev does: the last flight frame
+  lands on the goal still stepping 0.33 px and used to stop dead there; now the spring carries it ~1.2 px past and back
+  over ~1.2 s, 44 to 67 frames after the last 0.05 px move, so the camera journey's bound went from 40 to 90 frames, at 60
+  fps (the law is in its header; the reader measured 125 at 120 fps). I first blamed the CSS window, tried at 1.4 s in the
+  same round; logging every mover per frame showed the camera alone live, and the bundle from before the fixes passed 3 of
+  3.
+- M1. A paused lift was measured against 0, so a staged or paused board under a residual lift (0.75 to 85 px) drew 599 of
+  600 frames and never slept. The frozen lift is its own target now.
+- M3. The deferred runtime called `app._within`, which an app from before the deploy lacks, throwing on every hovered
+  paused frame. It falls back to the subtraction (+32 B deferred, SLEEP1 Q4).
+- M2, what a player DOES see (the orchestrator's ruling: keep it, show the owner): with `NG_AMBIENT_WAKES` false the orbs'
+  breath, the seat's glow and the dealt, lit and suggested rings stand still whenever nothing moves. Recorded at 1440x900,
+  a dealt hand at rest, 10 s each (recordings kept by the orchestrator): dev 5da7a4322's canvas showed 10 different
+  pictures in 10 one-second samples, the branch's 1, with 0 frames drawn. Keeping a slow breath (4 redraws a second while
+  a hand is dealt): a redraw is 1.4 ms of app work at 1440x900 and 6.5 ms on the slow-phone profile (390x631, CPU 4x), ~6
+  and ~44 ms of main thread with the paint; 40 wakes in 10 s, each with its 3 calm frames, took 7% and 53% of the main
+  thread, where one frame a tick would be ~2% and ~18%; asleep, 0.
+- Lows taken: a waker run by the frame itself (`_again`) skipped the calm count, so one called every frame kept the map
+  awake; `pointerout` and `contextrestored` now wake it; the Win marker's snap is production only. Declined: a longer CSS
+  window (1.4 s is ~48 more whole-map frames per animation start, to spare a name under 0.7 s over a rising pop);
+  observing `<head>` and `<html>` (settings wake through `set()`, and a periodic writer there would keep the map awake);
+  the `_hides` and label-age caches (they age on `now`, the wall clock while asleep).
+- Checked: at rest, the boot board, a position's, a Principle's and a System's page and the drawer open drew 0 frames in 5
+  s and slept (after a move played, 4, then asleep); test mode, dev against the branch: SAME at all 12 steps; the 7
+  journeys naming what this round touched: 183 passed, 3 skipped by design.
+**Proof.** tests/camera_rest.test.mjs (12 tests, `_camStep` with `_fr` set; R1 to R4 red) and tests/hover_look.test.mjs
+(2; H-1 and H-2 red); map-sleeps.spec.ts gains five production-mode journeys (the opening, the drawer, a waker every
+frame, the restored context, the hover look's leave). **Mutants of the round, each red on the final tree:** R1 (the hold
+before the display write: no slide, 720 to 720), R2 (no step in the arrival: 70 frames held before the pick), MA (`_again`
+skips the count: never sleeps), MC (no `contextrestored` waker: no frame), MP (no `pointerout` waker: the look outlives 3
+s), M16b (`NG_CAM_REST_PX = 1e-6`: 171 frames against 90); M0, M15 and M16 again red; the clean spec 19 of 19 twice. The
+MP journey first survived: it waited only for sleep, and the look's camera lease, the hover label or `userActiveNow` ended
+the look on their own deadlines; it now starts from no deadline pending (`_dueT`). **Bytes:** eager 395,456 B gzip (4,544
+under the action line); neural.js 821,695 B raw (+179 for the round); deferred 573,571 (+32, M3's guard; the ceiling moved
+to it in its own commit, SLEEP1 Q4 a); the census app rows re-seeded.
+
+## v1.393.0 — A technique reads its mistakes third and its related principles after its own, each opened in place (MORE2; the owner's U269 a, 8 Dec 2026)
+
+His note: "related principles should have the link be a small icon right of the principle name, and it should show after
+essential principles". A technique reads How it works, Common mistakes, Essential principles, Related principles, then as
+before (TECHNIQUE_ORDER). Related: the principles naming the move (`refs`, both halves; 51 principles, 655 technique sites).
+A name opens in place, the 44px icon a new tab; neither ends a roll.
+**Specs moved** (WAS/NOW at each): article-sections, article-order, safety-line, reading-navigation; article-dashboard's
+U100 a and held-line journeys to Toreando Pass (Knee's columns now end 328px apart; 32 pages: median gap 177 -> 121px).
+**Review fixes** (Cobbler's rulings): own `ng-rp` classes (Explore's card and the belt's rows own the old); no 2 s
+wait, the section lands late in place, the line read held; a failed index retried; a bare name is the site's link (Leg
+Entanglement, a Position: 38 sites lose their only row); no family sentence as the why; no position refs.
+**Mutants, each red:** M1-M20 (related-principles.spec.ts); order-position-list, order-reaches-others, columns-end-apart,
+training-one-tile-columns, hold-closed-line. **Bytes:** eager 0; deferred 580,836 (+7,265), its ceiling in its own commit.
+
+## v1.393.1 — The sitemap's dates are each page's last commit, not the second the deploy checked the site out (SITEMAP1; the owner, 8 Dec 2026)
+
+**The fault, measured.** Production's sitemap had 4,547 URLs and 771 distinct `<lastmod>` values, all on 7 Dec 2026, inside
+04:03:42.830 to 04:03:43.601 UTC. The deploy job logged "Checking out the ref" at 04:03:42.790 and wrote its files over the
+next second. Dev's own CI build of 6644f4317 shows the same shape: 987 values within 17:14:18.076 to 17:14:19.063 on 8 Dec.
+
+**The cause.** The sitemap and the RSS feed read `created` (`getDate`, `defaultDateType: "created"`). Only the
+filesystem tier ever set `created`: the git tier set `modified` and `published`, and no content page authors `date`. So it
+was each file's birth time, the same second on a fresh checkout. History was not the problem: both deploys check out
+`fetch-depth: 0`, the same run dated 4,590 of 4,590 Markdown paths, and `dateModified` already printed real commits.
+
+**What ships.** `source/quartz/plugins/emitters/contentIndex.ts` alone changes:
+- The sitemap's `<lastmod>` and the feed's `<pubDate>` print the page's `modified` date: its own last commit, the value
+  `dateModified`, `article:modified_time` and "Last updated" already print. Those three are byte-identical to dev's own
+  CI build on all 6,049 pages that print one.
+- A date after the build (a commit whose clock ran ahead) prints nothing. `dateModified` still prints it, as on dev;
+  that choice is lastmod.ts's, and lastmod.ts is frozen.
+- The feed's ten are the ten most recently modified pages.
+- Build cost: none (the emitter reads a date the transformer already computed).
+
+**Round 1, and why it was cut** (the independent review of PR #520, MERGE AFTER FIXES).
+Round 1 dated each generated page by its SOURCE JSON's last commit and carried that into `dateModified`: 3,375 of 4,549
+pages moved, 2,065 later and 1,310 earlier. The review found:
+- M2: on a corpus-wide JSON commit that rule puts about 99.5% of `dateModified` on one day. The existing spread gate
+  (`publication_date_policy.json`: modified max day share 0.95 and at least 16 days, run by the @curated
+  `published-time.spec.ts` in both deploys) then stays red for days.
+- M1: round 1's build-day cap (95%) rested on a measurement of the wrong set. It counted today's pages, not the tree a
+  deploy on that day would have built; at the time, 5 of the 7 cited days were over 95% (26 May: 99.8%).
+
+The orchestrator's ruling made it smaller:
+- the sitemap prints the date dev already publishes;
+- lastmod.ts is untouched, so no frozen-surfaces record is needed;
+- the build-day check goes.
+
+**What moved (local build at this head):**
+- the sitemap went from 1,191 values on 3 days (the worktree's checkout times) to 48 values on 26 days
+  (26 May to 7 Dec 2026), with 0 undated;
+- each URL's `<lastmod>` equals its own page's `dateModified` on 4,547 of 4,547 (4,545 by JSON-LD `dateModified`; the home page and one Cross Collar Choke `Finish` page print none, and equal their `article:modified_time`) URLs.
+
+**The gate,** `scripts/check_sitemap_dates.py`, runs in both deploys (a seventh named deploy-only gate in
+`check_build_chains.py`) and in e2e-full's build. That last step is now guarded too (`pr_build_gates`): exactly once,
+after `site-build`, under its success condition, with neither the step nor its job continue-on-error. The gate fails on:
+- under 4,000 URLs;
+- under 99% dated;
+- under 5 UTC days;
+- any date after HEAD's commit, or in the future;
+- an invalid date;
+- a HEAD that git cannot date.
+
+**Red proof:**
+- production's 7 Dec sitemap: DISTINCT_DAYS 1 and AFTER_HEAD 4,547;
+- dev's own CI build of 6644f4317: DISTINCT_DAYS 1 and AFTER_HEAD 4,547.
+
+**Mutants: 17 red.**
+- emitter: 4 (`tests/emitter_filesystem.test.mjs`);
+- gate: 8 (`tests/sitemap_dates.test.mjs`);
+- e2e-full guard: 5 (`tests/build_chains.test.mjs`), a job-level `continue-on-error` included.
+
+One non-kill, recorded in the spec header: an unguarded `<pubDate>` survives, because a page without a date never reaches
+the feed's ten there.
+
+**What is true about these dates, and what is not:**
+- Accepted (M3): a page is dated by the commit that changed it on its own branch, not by its merge or promotion. So on
+  production a `<lastmod>` can trail the deploy that published it by up to a week (7 Dec promotion: median 5.7 days).
+- Not a guarantee: the date is the page's last commit as the driver's one Git walk finds it (topo-order, first seen).
+  A merge that resolves a conflict to dev's side can move it back, as it already could for `dateModified`.
+
+**Follow-up, not in this PR:** the 73 tag pages still list each page's checkout birth time (`created`, through PageList).
+The fix measured in round 1 is one line, `created ||= published`, in lastmod.ts's git tier. It needs the owner's
+frozen-surfaces record.
+
+## v1.393.2 — The production deploy's change ping is accepted again: the key at the site root, the deployed diff as the URL list, and a refusal turns the job red (INDEXNOW1; 8 Dec 2026)
+
+**The fault, measured.** deploy.yaml's `indexnow` job ended "SUBMIT FAILED. Response: Forbidden, Reason: In case of key
+not valid" on every production deploy read, back to run 37591783268. On 7 Dec (run 47746508955) it sent 100 URLs, was
+refused, and the job was green. Three causes, all in the pinned `bojieyang/indexnow-action` v3 or in how it was used:
+1. The key file is committed under `source/quartz/static/`, which Quartz serves at /static/. On production
+   /static/<key>.txt answered 200 with the key. /<key>.txt, where the protocol looks when no keyLocation is named,
+   answered the site's 404 page (text/html). The action does take a `key-location`, but naming /static/ cannot work: "the
+   location of a key file determines the set of URLs that can be included with this key" (indexnow.org/documentation),
+   so a key under /static/ vouches only for /static/ URLs.
+2. The action's `failure-strategy` defaults to `ignore`: a refusal is a notice, and the job stays green.
+3. It submits the sitemap URLs whose lastmod is inside `since` (1 day), capped at `limit` (100). Since SITEMAP1 a
+   lastmod is the page's own last commit, and production is promoted weekly from a dev commit cut days earlier.
+   Measured with the build's own date walk (topo-order, combined merges, first seen, committer date):
+   - 7 Dec (c92a80bc6 over 91d4f8709): 690 changed pages; a 1-day window holds 0, 7 days 464, 8 days all 690.
+   - 30 Nov (91d4f8709 over 235db19a2): no page changed; 8 days hold 0, 14 days hold 1,122 unchanged ones.
+   - The 14 Dec candidate (6644f4317 over c92a80bc6): 475 changed, 465 of them dated more than a week before the
+     deploy; 8 days hold 10 of them beside 3 unchanged pages; 14 days hold all 475 beside 431 unchanged.
+   No date window tracks a promotion, so the URL list is now the deployed diff.
+
+**What ships.**
+- `scripts/regenerate_agent_discovery.py` copies the key file to the site root; the /static/ copy stays. Which committed
+  file is the key is one rule, `scripts/_indexnow.py`, shared with the submitter.
+- `scripts/indexnow_submit.py` (stdlib only) replaces the action. Its checks, in order:
+  - KEY;
+  - KEY_URL: GET the root key URL the submission names, which must answer 200 with the key, retrying for a minute;
+  - BASE: `--base auto`, the head commit of the newest successful deploy.yaml run on main other than this one, which
+    must be an ancestor of HEAD;
+  - SITEMAP;
+  - JOIN: every content .md at HEAD maps to a live sitemap URL through `quartz_page_path`, or is noindex;
+  - DIFF: the added and modified pages between BASE and HEAD;
+  - SUBMIT: in batches of at most 10,000; 200 and 202 pass, anything else fails.
+
+  The key is never printed, and an endpoint's answer is redacted.
+- deploy.yaml's `indexnow` job runs it: a full-depth checkout, plus `actions: read` for the base lookup. The key is no
+  longer written in the workflow.
+- A refused submission fails the job. The job runs after the site is live, so this blocks nothing. The run goes red, and
+  the next deploy's base (the last successful run) reaches back past it, so those pages are submitted again. A failure
+  rather than a warning, because the action's notice was in every one of those logs and nobody saw it.
+- deploy-dev.yaml: the preview never submitted and still does not (it has no IndexNow job). After its deploy it now runs
+  `--check-key-only` on wrangler's own deployment URL. So a build that loses the root copy goes red on the preview, a
+  week before production would find out.
+- `tests/bot_workflows_test.py` drops the action from its reviewed list.
+
+**Measured on real data.**
+- On production's live sitemap with the c92a80bc6 tree: JOIN 4,547 of 4,549 content pages. The other 2, Game Over and
+  Tree, are noindex.
+- DIFF over 91d4f8709 gives 690 URLs, equal to the walk.
+- The runs API's newest success is run 47746508955 at c92a80bc6.
+- Red proof: `--check-key-only` against production today fails KEY_URL with HTTP 404 (text/html).
+- On a full local build, the root copy is byte-identical to the committed key file. The headers and payload gates pass.
+  `check_census` moves exactly three build-census rows: files 15,836 to 15,837, `text_opaque` 4,613 to 4,614, and
+  `<root>` 30 to 31. Re-seeding them is the guarded `--update --content-receipt`, which is the orchestrator's.
+
+**Mutants, each red at its named test.** N1 to N13 in `tests/indexnow_submit.test.mjs`:
+- a refusal passes;
+- a key check on status only;
+- a /static/ keyLocation;
+- an unredacted answer;
+- every sitemap URL submitted;
+- noindex ignored;
+- a join that never fails;
+- this run as its own base;
+- no ancestor test;
+- one unbatched request;
+- check-key-only falling through;
+- a dry run that posts;
+- a key rule without its body test.
+
+N14 (the root copy deleted) is red in `tests/agent_discovery_test.py`. Not covered: the live runs API's filter
+semantics, checked by hand on 8 Dec.
+
+**Review round (same version).** The independent reader's verdict was MERGE AFTER FIXES, with no High. It found two
+Mediums, both unpinned claims at the centre of the PR, and ten Lows.
+- **M1, the wiring.** One line in a workflow could undo the PR with every script test green: `continue-on-error` or
+  `--dry-run` on the ping, or a preview that submits. `tests/indexnow_workflows.test.mjs` now reads every workflow
+  with PyYAML. Only deploy.yaml and deploy-dev.yaml may call the script, once each:
+  - the production call is the `indexnow` job's, after `deploy`, with no `if` and no `continue-on-error`;
+  - it reads exactly `--base auto` with no `--dry-run`, and keeps `actions: read`, GH_TOKEN and a full-history
+    checkout;
+  - the preview's only call is `--check-key-only`.
+  Sixteen mutants on a parsed copy are each named. Two more on the real files turned it red: `continue-on-error` on
+  the job, and `--check-key-only` deleted.
+- **M2, the resubmission.** "A red week is resubmitted" rested on `status=success` in a query no test read: the
+  reviewer dropped it and all 10 tests stayed green. The fake runs API now applies `branch`, `status` and `per_page`
+  as GitHub does. It lists a newer failed run and a newer run on another branch above the real base. Dropping either
+  filter turns the first test red (N15, N16).
+- **The Lows, all fixed:**
+  - **Redirects.** No request follows one. A 302 on the key URL (to /static/, say) and a 303 on the POST are failures;
+    urllib used to replay a POST as a body-less GET and print PASS (N17).
+  - **Retries.** A network error, a 429 and a 5xx are retried with doubling backoff on the runs API, the sitemap and
+    the POST. Then the run fails with one `FAIL` line, never a traceback, and a 429 is red once the retries are
+    spent (N18 to N20). Retries do not apply to a 403 or a 422.
+  - **The zero-pages guard is pinned** (N21).
+  - **`git ls-tree -z`.** A fixture page with a `"` in its name is quoted without it (N25).
+  - **JOIN's noindex rule is now the site's own.** It is the postprocessor contract's parse: one `noindex: true` line
+    in the leading frontmatter, a trailing comment allowed; a body line is text (N24).
+  - **One unjoinable page no longer blocks the week.** Up to three such pages (a draft, an ignored file name) each get
+    a warning annotation and are not submitted; a fourth fails (N22, N23).
+  - **The non-ancestor message says what is true:** usually an older run re-run after a newer one succeeded.
+  - **Wording.** CLAUDE.md's two lines now say the preview only checks its key, and deploy.yaml's header comment no
+    longer describes the old sitemap-driven action.
+  - **Credentials.** The ping's checkout keeps no token. The preview passes its deployment URL through `env:`.
+  - **Reading a red run.** The job comment says a red `indexnow` job means the site is live and the ping was refused
+    or unreachable; the deploy did not fail.
+- **Accepted, not fixed (L6).** Deleted and renamed-away pages are not submitted, although IndexNow asks for deleted
+  URLs too. The sitemap and the 301s still reach crawlers.
+- **Re-run after the fixes.** All 23 script mutants (N1 to N13 re-anchored, N15 to N25) are red at their named tests,
+  and every file was restored byte for byte. N7 is retired with the test it hit; N23 is its successor.
+- **The re-check said MERGE.** It found no High and no Medium, and asked for two nits:
+  - `timeout-minutes: 20` on the job, whose worst case is about 13 minutes;
+  - CLAUDE.md naming production as the deploy that runs Lighthouse CI, at line 573 and in §8's table row.
+  Its other Low (R1) was not changed. A changed page that cannot be joined is skipped for good on a green run, with
+  only a warning annotation to show it. That is the ruled policy, and the count is 0 today.
+
+**Not done.** Deleted pages are counted, not submitted. The first production run after this diffs from the deploy before
+it, whose ping was refused like every other: pages promoted before that were never accepted by IndexNow (search engines
+still read the sitemap). A one-off `--base <older sha>` run would cover them; not done without the owner's word.
+
+## v1.393.3 — `_redirects` is one order on every machine: the generator walks the content tree sorted (REDIR1; 9 Dec 2026)
+
+**The fault.** INDEXNOW1's guarded capture refused at `_redirects`. The local build and CI's build of the same commit
+wrote the same 1,807 lines, 141,269 bytes, in two orders. `scripts/regenerate_redirects.py` walked `rglob("*.json")`
+for the alias rules (since v1.27.1) and `rglob("*.md")` for the case rules (since v1.23.0), unsorted. `rglob` lists a
+directory in the filesystem's own order, a hash order on ext4: stable on one filesystem, different on another.
+- Local builds agree with each other (sha256 `c1db2265…`).
+- CI's builds agree with each other: dev's cf7972388, 6644f4317 and e76171105, and the PR, all `459c14b2…`.
+- The two differ, on 1,638 positions, lines 162 to 1,804. So this predates INDEXNOW1.
+
+**Why no visitor saw it.** Cloudflare files every exact rule in a map keyed by its source and consults it before any
+wildcard (`scripts/check_redirect_limits.py`, the pinned port), so the order of exact rules decides nothing unless a
+source repeats.
+- None is contested: 1,914 candidate sources.
+- 3 repeat, each with one target: two aliases each in Rear Naked Choke.json and Wrist Lock.json slugify alike, and De
+  La Riva Inversion Entry's alias repeats an authored rule, which always comes first.
+
+**What ships.**
+- One helper, `walk()`, sorts by the path's parts below the category directory (code-point order, no locale), and
+  both walks use it.
+- Only the ORDER of `_redirects` changes in the bytes CI deploys:
+  - against CI's previous file, 1,635 positions move, lines 162 to 1,804;
+  - the 161 authored exact rules (lines 1 to 161) and the 3 edge wildcards (lines 1,805 to 1,807) do not move;
+  - `static/redirect-fallback.json` is byte-equal (`be6a597e…`).
+
+**Measured** in process against base 3d9ba3830, into temp dirs, on five directory orders (the disk's own, reversed,
+three seeded shuffles):
+- **The old generator** writes 5 different files, and on this disk reproduces the local capture's bytes exactly.
+- **The new generator** writes one file, `0e6388ca…`, for all five orders.
+- **Unchanged against CI and local:**
+  - the same multiset of lines;
+  - the same loaded rule set: the static map source → (target, status), 1,804 rules, and the dynamic list in order, 3.
+- **INDEXNOW1 REDIRECTS' five-part rule** passes from CI's old bytes to the new ones.
+
+**Gated.** `tests/redirect_limits_test.py`, class `WalkOrder`, run by `test:units` through
+`tests/redirect_limits_py.test.mjs`:
+- **A fixture tree and the real tree**, each fed two directory orders through a wrapped `Path.rglob`. Each case
+  counts that the second order really differs (5,859 paths on the real tree) and asserts identical `_redirects` and
+  fallback bytes.
+- **The fixture holds one source two files claim with two targets.** Sorted, the first file in path order wins on
+  every disk.
+- **The unsorted walk is seeded in the test as the mutant** that tells the two feeds apart.
+- **Three mutants of the generator are each red at both tests:**
+  - `walk()` unsorted;
+  - only the alias walk unsorted;
+  - only the case walk unsorted.
+
+**Not done.** A source two files claim with two targets is still resolved silently, first in path order (0 today). The
+first-wins `seen` set does not report it.
+
+## v1.395.0 — The reader's index as a band of the map's column, its heading name first; the legend once, bottom right; a click off the drawer closes it, the bare map's first click only that and never in Master the game; the moves' wheel is the page's; the current place's label grows, a phone's where it fits (READER & CHROME; the owner's design lab, UXLAB #9 #25 #35 #81 #87 #88 #90 #91 #92 #94 #95, 4 Dec 2026; his answers U258 to U261, 7 Dec 2026)
+
+**His words (the lab's patch titles).** "TOC fits between search and play", "TOC: more room between items", the index heading's
+name first with the seat as a quieter word and the origin under it, "Scrolling over the moves scrolls the page down, not the moves
+sideways", "Graph: the current place's name and role stand out", "Legend: 3 s, then fades away", "Legend: bottom right, shown
+once", "Sidebar closes on a press outside it", and no "In this browser only: N cards." line over the badge. The lab's mock-ups
+(DOM injection, timers, a wrapped canvas context) were not ported; each change is built where the app does that thing.
+
+**The index (#88, #91; reader.src.js `layoutNow`, `indexFade`; reading.css).** Its top is 12px under the lowest painted control
+standing over its x-range at the top of the column (`.ng-logo`, `.ng-search`). That is where dev already put it (`ownTop`, the
+drawer button's bottom + 12: 74px at 1366, 1440 and 1920 wide; the search shares the button's row), so today the rule changes
+nothing there; it holds once a control in that column sits lower. Its foot is 12px over the highest `[data-map-foot]` control in
+that corner (the seam the bottom-left play controls join, calling `_reader.layout()` when they show or hide; none on dev, so the
+foot is the reader's bottom reserve). `layoutNow` stays the one writer of its inline geometry (the lab's patch re-wrote it every
+600ms from outside). Rows are 34px apart (v1.228.0's 44px minimum before; the lab's #88 took them to 28px and its #91 to 34px),
+the whole pitch the row's link (no overlap; each its own press zone, the ends 5px past the list, since PR #513's M4 and U260 a
+below), 8px under the heading. No scrollbar (`scrollbar-width:none` and the webkit
+pseudo); a mask fades an edge only while there is more to scroll that way (`data-toc-fade` t, b, tb, or none, set on the index's
+scroll and after every layout).
+
+**The heading (#92, #94, #95; reverses D-338's "role first, one phrase").** The name (`graphName`), then the seat in the graph's
+own word (`seatWord(kind, primary)`, title-cased: Finishing/Escaping on a submission, Top/Bottom on a position) as an `<em>`, italic
+500 12.5px Plus Jakarta Sans #a3acc6 with 2px before it, and the origin ("from Half Guard") as its own line, `display:block`, 500
+10.5px/1.3 #8f98b5, 3px above. Aliases, family and duplicate qualifiers are not shown there. The meter's wall clones the heading's
+nodes; its h2 styles the two classes at 14px and 12px (rendered and checked on a walled page).
+
+**The moves' wheel (#90; app.src.jsx, the `.ng-optionrow` wheel listener; since v1.395.0 the reader's, below).** Where a box above the row scrolls vertically (the
+reader) a vertical wheel is left to the page (no preventDefault, no glide) and only an across wheel glides the row; where nothing
+above scrolls, deltaY still glides it (v1.123.0). `_trayGlideBy` stays the one writer of the row's scrollLeft. On dev the hand
+always lands inside the reader, so option-overflow.spec.ts and choice-row-ends.spec.ts now reach the far end with an across wheel.
+
+**The current place's label (#87; `draw`: `richLabel`, the pair group, `drawTravel`'s rest lines; `_labelWidthPx`).** The wide name
+step is 30px (24 x1.25, `NG_NAME_PX`); the narrow one stays 18px, the measured bound at 320px (tests/neural_type_scale.test.mjs,
+dual-pair.spec.ts: the lab's 22.5px is past it; U261 a below: 22.5px where the name fits). The single label keeps its role where it was and drops a grown name's baseline by
+0.72 of the growth (its ascent), as the patch says; the pair group already clears its role by `nameClr`, which scales with the
+name. The focus's role line is 800 at x1.3 (14.3px single, 15.6px pair) with 0.6px letter-spacing, and every width that lays it
+out is measured at that font and spacing: the star's x, `wBlock`, the group width, the claims, the rest lines in flight, and now
+`_labelWidthPx` (a long seat word over a short name can be the widest row). The frame publishes the role's font and spacing
+(`_lastRichLabel.roleFont/roleLs`, `_lastPairLabel.subFont/subLs`), and article-sections.spec.ts measures the drawn rows with them.
+
+**The legend (#9, #35; `updateUiShift`, the legend's one writer; xdc-template.html; helmet.html).** It stands at the bottom right
+(right 38px, bottom 30px; 14px on a phone), right-aligned. It shows for its first 3 s of the map's frames (`this.now`, the frame
+clock, so pumped time in test mode; an `after()` timer would have been dropped by `startRoll`'s `clearTimers` at the intro's end),
+fades over 0.6 s, and is then `visibility:hidden` for the rest of the visit (its first frame's time, `_legendAt`; never a replayed
+animation). Inside its 3 s the key keeps v1.254.0's rule (the map alone) and the bar WINBAR1's (away under the grid, now read
+against the grid's two edges, the bar standing on the right; the share cue's lane unchanged). The v1.254.0 step-aside for the
+index went with the bar's place in the index's column. (PR #513's M3, below: only the KEY goes after its 3 s; the bar stays for
+the roll under WINBAR1's rules, and the legend stands above a share cue in its corner instead of giving way to it.)
+
+**The drawer (#25; reverses the pane law's "on desktop a graph click NEVER closes the pane").** While the drawer shows, a primary
+press that goes down outside it and lifts within 6px of where it went down closes it as its ✕ does; a drag (a pan) never does, and
+nothing is swallowed (the map's press goes on: on the bare map it closes the page, BGCLOSE). Not outside: the drawer, its own
+toggle, the reader and its index, a menu or a dialog and what opens one (`aria-haspopup`: the seat's star, whose list menu works
+beside an open drawer, STAR1; seat-star.spec.ts caught it), the z ladder's 90-99 screens, a notice's own controls
+(`role=status`/`alert`: the reward card, whose ✕ on a phone stands past the drawer's edge, map-cloze-look.spec.ts; the account
+banner, the replay bar), a press that lands on the drawer's own box whatever lies over it there, and any press while the account
+menu is up (that press closes the menu, and only the menu). (The first round closed Master the game's drawer too, restating
+map-cloze-place and early-presses; U258 a below reversed it.) Document capture listeners, passive, reading only the
+pointerdown's target, since the wrap's pointer capture (§6.1) retargets the pointerup. A phone's strip tap still closes it,
+consumed (SIDE-R2 P1).
+
+**The badge's save line (#81).** The fourth quiet line ("In this browser only: N cards, N lists and your … belt.") is gone; the
+belt's first-day line and Done's stay, and the badge keeps its own Save. A `badge` mark stored in `bjj_save_lines` (a browser key,
+not a setting) is dropped at its next write.
+
+**Specs.** New: reader-index-band.spec.ts (band top, pitch, heading air, no scrollbar, fades none/b/tb/t, the foot's seam with
+a fixture control carrying `data-map-foot`, the last row's press),
+reader-wheel.spec.ts (vertical wheel scrolls the reader and leaves the row; across wheel glides it and leaves the reader).
+Rewritten to the new contracts: legend-search.spec.ts (legend: place, alignment, 3 s, gone for the visit on the map alone and after
+a resize; the key's rule inside the 3 s; the film's seat row keeps the figure; since PR #513's M3 the 3 s are the key's alone), pane-law.spec.ts (a real-mouse click on the map
+closes the drawer and the page; a drag, the drawer, the article and the account menu do not), save-lines.spec.ts (the ✕ test; no
+line over the badge on a later day), article-sections.spec.ts (the heading's text, faces and subtitle line; the drawn role rows),
+winbar-fold.spec.ts, free-roam-article.spec.ts, sidebar.spec.ts, option-overflow.spec.ts, choice-row-ends.spec.ts. A premise
+restated: map-names.spec.ts's drag pulls back 1.4x, not 2x. With the seat's label grown (#87), every name whose orb left the
+canvas in the 2x recording was refused beside the larger label on its way back, so "follows its orb back" had no subject (0 of 0;
+dev's build 2 of 2, measured; 1.4x: 2 of 3). The file's drag mutants (M21, M24, M26, M28) were not re-run at 1.4x.
+
+**Tests and mutants.** Each mutant alone on the served bundle (built, its source put back before the specs ran), each red at
+the named claim against a green run of the same specs:
+- reader-index-band.spec.ts: the rows back to 44px ("row 1 is 34px under row 0"); the scrollbar back ("no scrollbar"); the
+  fade always on ("no fade with nothing to scroll"); the scroll listener removed ("both edges fade in the middle"); the foot's
+  seam ignored ("12px over a control at its foot"). Not red: the band's top back at the reader's own top (the same 74px today).
+- reader-wheel.spec.ts: the ancestor test removed ("a vertical wheel over the moves scrolls the page"); only deltaY read ("an
+  across wheel glides the row (the app's glide ...)": the first version of that claim stayed green, the browser scrolling the
+  unhandled row itself, so the spec now counts `_trayGlideBy`'s calls).
+- legend-search.spec.ts: the flag never set ("past 3 s the key is hidden", three tests); the flag cleared in free roam ("the
+  map alone does not bring the key back"); `left:38px` back ("the legend stands 38px from the right"); the key's
+  align-items dropped ("right-aligned", once its rows' words were measured: the rows themselves stretch to the edge).
+- pane-law.spec.ts: the close removed ("a click on the map closes the drawer"); the 6px rule dropped ("a drag pans the map and
+  leaves the drawer open"); the reader not inside ("a press on the article leaves the drawer open"); the pointerup stopped ("the
+  map keeps its press"); the drawer's box not read ("a press on a box laid over the drawer leaves it open").
+- save-lines.spec.ts: a ✕ for 1 day ("six days on: none"); #81's five hunks reverted, the badge line back ("a later day: no
+  line", the belt and ✕ tests).
+
+**Runs** (port 8491, `--workers=2`, load 14 to 17; each batch on the bundle built from its tree). Targeted batches, passed of
+run: 126 of 131, 170 of 179 (1 skipped), 25 of 28, 252 of 257, 59 of 64, 21 of 21, 220 of 222. Every red settled: two new
+specs' premises, pane-law's and the legend in sidebar's swipe test fixed; seat-star's star press closing the drawer, fixed by
+`aria-haspopup`; the reward card's ✕ made a notice's control; a fixture moved off the root plane; map-names' drag, pane-law's
+"resumes the game" (the drawer's latch let go), early-presses, map-cloze-look and map-cloze-place restated; sidebar's fog ease
+and practice-order's 50 ms slice (4x throttle, gameplan.js untouched) green alone; game-value-live (the MDP worker's re-solve
+inside 45 s) red on origin/dev's own sources built here too. `@curated` 63 of 64: bundle-version, the served postscript.js the
+coordinator's 1.357.0 site build (no full build here, by the brief). The three new or rewritten specs after the mutant rounds:
+8 of 8. `npm run ci:validate -- --keep-going`: 27 of 29 steps (the actionlint pair: no binary here); its units 2,161 of 2,161
+(an earlier `npm run test:units` 2,160: verify_clips' deadline test, red under load, green alone).
+
+**This round (v1.395.0, 7 Dec 2026): the owner's answers U258 to U261, and the trim to the lab's payload share.** Merged with
+origin/dev v1.363.0 (a merge, no rebase); renumbered from v1.358.0, whose number dev's EXPO1 took; merged again with origin/dev v1.369.0
+(c3c358d44) and renumbered from v1.366.0.
+- **U258 a (Master the game keeps its drawer).** During Master the game a press on the bare map leaves the drawer and its
+  session, by dev's own predicate (`_practiceInDrawer`). The map's tap router closes the drawer only when that predicate is
+  false (read after the press); a press on a place is a press on the map too, since U258-R1 below (the first cut let it go on
+  to the place, whose roll ended the session and shut the drawer); on a phone the strip's tap stays the drawer's,
+  consumed, and `closeDeckIfStudying` no longer closes it during Master the game. It answers the first round's open question (its
+  "no exception for practice" is withdrawn: the drawer opened again is Master the game, not its home).
+- **U259 a (the bare map's first click closes only the drawer).** With the drawer and a page open on a computer, the first click
+  on the bare map closes the drawer and does nothing else; a second closes the page (BGCLOSE). With the drawer shut the first
+  click closes the page, as on dev. The close is the router's (`attachInput`'s `end`); the first round's document pair no longer
+  sees a press on the map (the canvas).
+- **U260 a (rows that look 34px apart; the press zones).** This round's cut gave each link a `::before` 5px past its box both
+  ways: 44px for a row alone, but with its neighbours live a middle row answered 34px shifted 5px up and a press from 4px under
+  its words opened the row below (PR #513's M4, below). Since M4 each row answers its own box, the boundary midway between two
+  rows' words, the first and last 5px past the list (inside the index's 5px foot: no overflow, no fade). Zones that do not
+  overlap cannot be 44px at a 34px pitch.
+- **U261 a (a phone's name: 22.5px where it fits).** `nameFontPx(n)` is the node's on a phone: 22.5px (`NG_NAME_FIT`) where
+  `_labelWidthPx` at 22.5 fits the room the phone's framing leaves it (the screen less `NG_LABEL_LEFT_MIN`, the pair's wider orb
+  at the roll's zoom: its focus mark to its middle as `rollCamTarget` holds it and, since U261-R1 below, its widest ring past it;
+  the 11px gap and the 12px edge), else 18. Every draw site and `_labelWidthPx` pass their node. Measured on this build, every
+  place's name: 2,578 at 22.5 and 284 at 18 at 390px; 2,094 and 768 at 320px (after U261-R1: 2,548 and 314; 2,044 and 818). A
+  computer's stays 30px.
+- **The trim (the share: eager at most +150 B gzip, deferred at most +2,000 B raw, over dev v1.363.0).** On the merge the branch
+  stood at +679 B eager and +1,393 B deferred. Each move measured: the press-outside pair left the app for reader.js (installed
+  with the first page; before it nothing outside the drawer can be pressed but the map, probed at 1440x900 on arrival; a press on
+  the map is the router's, read by the canvas as target); the moves' wheel rule moved into the reader (a capture listener on its
+  root; dev's app handler restored); the legend's flag became its first frame's time and its give-way to the cue one comparison;
+  `_saveHeld` became `_saveLater`, one boolean; #87's constants became module constants; the index's three fade masks one;
+  `[aria-modal=true]` (always beside `role=dialog` here) left the reader's inside list; the band's two `map`s folded into one.
+- **The figures (check_payload_budget.py on a clean dev:neural:app build, stale worker cores removed first).** Eager 399,334 B
+  gzip (dev v1.363.0: 399,196 B; +138 B of the 150; on the way +679, +476, +156, each step measured by a gzip probe of
+  neural.js and neural.css), deferred 592,460 B raw (dev: 590,461 B; +1,999 B of the 2,000: reader.js +1,369 B, reading.css
+  +630 B; the ceiling set to it in its own commit).
+- **Stored keys.** `bjj_save_lines` (a browser key, never a setting, never synced; `_saveMarksRead`, `_saveMarksFlush`) keeps three
+  kinds since #81 took `badge` (a stored badge pair is dropped at its next write); this round changes no stored key.
+- **Specs.** New: practice-map-press.spec.ts (U258 a, by mouse at 1440x900 and by touch at 390x844: the press with the drawer on
+  its list closes it, the premise; with Master the game open the drawer, the view and the session stay, twice);
+  phone-name-fit.spec.ts (U261 a: at 390 "Mount" and "Reverse De La Riva Guard" drawn at 22.5px, "Long Step Around Ringworm" at
+  18, each ending on the screen; at 320 "Mount" 22.5, "Reverse De La Riva Guard" 18); reader-index-band.spec.ts's second test
+  (U260 a: each row alone answers 4.5px past its box and not 6px; live, 4px above a row is that row; 4px under the last is the
+  last; no dead point down the list; rewritten by PR #513's M4 to the zones a player gets, every row live); legend-search.spec.ts's shared-link pair (as PR #513's M3 left it: at 1440 the legend
+  12px above the cue and its bar staying, past the key's 3 s and after the first landing; at 390 the cue above the legend); tests/neural_type_scale.test.mjs's U261 rule (22.5 1px inside the room, 18 1px past it,
+  the pair's wider orb counted). Rewritten: pane-law.spec.ts (U259 a: the first bare-map click closes only the drawer, the page
+  stays, a second closes it; a box beside the drawer, the reader's pair's: a 7px drag leaves the drawer, a click closes it).
+  Back to dev's claims: map-cloze-place.spec.ts (U258 a: Master the game's drawer stays on a bare-map click, the page closing).
+  Steadied: free-roam-article.spec.ts's legend check waits out the fade's .6s of real time before it holds the legend hidden
+  (one run at 390 read the box mid-fade; 40 of 40 since).
+- **Mutants (each alone at its claim, on the served bundle built with it, sources put back before the specs ran; red against
+  this round's green runs).** practice-map-press.spec.ts: the router's close without `_practiceInDrawer` ("by mouse: the drawer
+  stays"); `closeDeckIfStudying` without it ("by touch: the drawer stays"). pane-law.spec.ts: the bare map's `_tapBackground`
+  run with the close ("and only the drawer: the page stays (U259 a)"); the pair's pointerup not installed ("a click on a box
+  beside the drawer closes it"); the pair's 6px rule dropped ("a drag on a box beside the drawer leaves it open").
+  reader-index-band.spec.ts: the link's zone at -3px ("alone, row 0 answers 44px"; that claim went with M4).
+  phone-name-fit.spec.ts: 22.5px whatever the length ("390px: Long Step Around Ringw… is drawn at 18px"). reader-wheel.spec.ts: the reader's wheel listener not installed
+  ("a vertical wheel over the moves scrolls the page"). legend-search.spec.ts: the give-way dropped, in the served bundle's
+  response (a throwaway copy of the test routing it; on its own build the claim's premise had failed first: a computer's arrival
+  opens the drawer, and the test now shuts it by its ✕) ("1440x900: the legend is away while the cue is in its corner"; that claim
+  went with PR #513's M3: the legend now stands above the cue, and legend-cue-unread pins it). The
+  unit: the fit's orb term without the partner ("a name 1px past its room").
+
+**The reader's two findings (v1.395.0, 7 Dec 2026; U258-R1 and U261-R1).** An independent reader found two answers built short;
+both fixed, each with the test that would have caught it.
+- **U258-R1 (a press on a place during Master the game).** The first cut built U258 a for the bare map only: on a computer one
+  click on a PLACE beside Master the game's drawer went on to that place (`stageRollAt`), whose roll ended the session
+  (`rollFromPosition`, as on dev) and so, read after the press, shut the drawer too: the card, its session and the drawer went in
+  one click and the place's page opened (the reader, at 1440x900: Backstep from Reverse Half). His words have no exception for a
+  place ("a click on the map leaves the sidebar and its card alone; the card folds only from the dimmed sidebar, its head or the
+  slab"), so during Master the game the router reads a press on a place as a press on the map (`attachInput`'s `end`: the node
+  branch asks `_practiceInDrawer`), which does what the bare map does beside the session (`_tapBackground`: the page closing, the
+  session kept), as during a roll a press on a node leaves it the way the bare map does (ESC2). Nothing is staged, the place is
+  not selected and its page does not open; it opens once the card is folded. A phone's press there is the strip's, consumed at
+  pointerdown, as before. REVERSED, with its reason in the spec: early-presses.spec.ts's map test (REFSEARCH-R1's settling (b): a
+  press on a node ended a kept or late session and staged a roll there; UXLAB #25 had added the panel's close) now reads that the
+  press leaves a kept session exactly as it leaves a late one: nothing staged, the session, its view and the drawer kept.
+- **U261-R1 (a name near the bound).** `nameFontPx(n)` counted the orb's focus mark (x1.28, `rollCamTarget`'s `rDrawn`) on both
+  sides of the orb, but the label starts past whatever ring the orb wears (`halfW`, `_nodeHalfW`: x2.4 for a dealt move, x2.7 for a
+  page's or a list's light, x3 for a session's ring). On a technique's page a phone deals the hand, which rings the technique
+  x2.4, so its label started 3.9px past the room the rule gave it (measured at 390: label at x 73.7 against the rule's 69.8), and
+  names the rule passed by under 4px were drawn at 22.5 and cut: "High Guard to Rubber Gu…" (0.7px to spare by the rule) and
+  "Russian Lasso to De La R…", where 18 holds each whole. The reader's other case (Straight Ankle Lock, its label 33px right of
+  the rule's assumption) is a framing that CENTRES the orb and its label, which fits by construction. Now the room counts the focus
+  mark to the orb's middle and the WIDEST ring past it (x3; 1.28 + 3 = 4.28 radii, 1.712 at the roll's node scale of 0.4), so a
+  name is 22.5 only where it fits whatever its orb wears. NOT decided from each frame's room, as the reader suggested: that room
+  moves with the camera through every flight and arrival, and with every ring dealt or lifted, so a name near the bound would
+  change size in mid-flight or as its hand is dealt; the rule's room is the framing's at rest, which the probe matched to the
+  draw's to the tenth of a pixel (orb at 50 + rDrawn, label at the orb plus its x2.4 ring plus 11). Every place's name after it:
+  2,548 at 22.5px and 314 at 18 at 390 (30 moved to 18); 2,044 and 818 at 320 (50 moved). A computer's stays 30px.
+- **Specs.** practice-map-press.spec.ts: a new test by mouse at 1440x900, a press on a place beside Master the game's drawer (the
+  map names the place under the pointer first): the drawer, its view and its session stay, no roll staged, the place not selected,
+  its page not opened. phone-name-fit.spec.ts: a new test at 390, the two names the reader found cut, drawn whole at 18px, and the
+  four technique names the rule draws at 22.5 with the widest names (read from the app's own rule and width over the whole
+  corpus), each on its page with its hand dealt, drawn at 22.5, whole, ending on the screen (clean: "50-50 Guard to Outside
+  Ashi" and "X-Guard Technical Stand Up", both seats, ending at 369.7 to 375.1 of 378). tests/neural_type_scale.test.mjs: the
+  rule's room with the widest ring. early-presses.spec.ts: the map test restated (above).
+- **Mutants (each alone, on the served bundle built with it, the source put back and rebuilt after; red against the clean green
+  runs).** The router's place branch without `_practiceInDrawer` → practice-map-press.spec.ts red at "a press on a place: the
+  drawer stays, on Master the game, the session is the one that was open, nothing staged, the place not opened". The rule's first
+  cut (1.024 for 1.712) → phone-name-fit.spec.ts red at "390px: High Guard to Rubber Guard is drawn at 18px"; with the two named
+  cases taken out of a throwaway copy, the widest names alone → red at "390px: Russian Lasso to De La R… is drawn whole", so the
+  sweep would have caught it without knowing the cases. The unit: the first cut's constant → red at "a name 1px past its room".
+- **The figures (check_payload_budget.py on a clean dev:neural:app build, stale worker cores removed first; payload-first-hand.spec.ts
+  at one worker).** Eager 399,336 B gzip (dev v1.363.0: 399,196 B; +140 B of the 150: +14 B for the two fixes, less 12 from folding `nodeK`'s
+  floor into the constant); deferred 592,460 B raw, as before (+1,999 B of the 2,000; neither fix touches reader.js or
+  reading.css); first hand 451,904 B gzip, core 418,855 B (dev: 451,789 and 418,740; +115 each, under the step cap).
+- **Stored keys.** None read, written or changed by these fixes (the branch's one, `bjj_save_lines`, is as above).
+- **Runs.** 27 specs that read the map's press, the drawer or the label (the round's 25, practice-card-first and master-cloze):
+  346 passed, 1 skipped, 0 failed; `npm run test:units` 2,167 of 2,167; `@curated` 63 of 64, the one red the copied site build's
+  stale 1.357.0 stamp in /postscript.js (bundle-version.spec.ts, as before: `npm run build` is not run here).
+
+**The independent reader's findings on PR #513 (v1.395.0, 7-8 Dec 2026).** The PR's independent reader read its code (no browser)
+and found one high (H1), four medium (M1-M4), three low (L1-L3) and a wrong constant's name; the orchestrator ruled on each. One
+bullet per finding, each fixed (none refuted): what was wrong, measured on the build before its fix (H1, M1, M2: c86c6e24a; M3,
+M4, L1-L3: b71d58ad2), compared with dev v1.369.0 (c3c358d44, served read-only, probed by mouse), and the journey red there and
+green after, and the mutant red at its claim. Four checkers then read the fixes (each reproduced here on 7b3239693, the build
+before this round, and fixed or recorded); what they found closes each finding's bullet ("The checkers").
+- **H1 (a press on a lit place beside the drawer wiped what lit it): fixed.** UXLAB #25 made a press on the map close the drawer on a
+  computer, and that close (`applyDeckVisibility`) ran `clearFocus`: the System, the Principle or the list that lit the map
+  (`_systemId`, `_conceptId`, `_listFocusId`), the focus set and the System's preview went with it, so the walk a System offers
+  (press a lit place, read it, press the next) ended at its first step. Dev, probed at 1440x900 on a System of 40 places (Side
+  Crucifix and Arm Isolation): the press stages the place, and the drawer stays on the guide, its 40 lit, its preview kept; a
+  second press the same. Now `setDeckOpen(open, keepLit)` passes `keepLit` to `applyDeckVisibility`, which skips `clearFocus` for a close that
+  comes from a press on the map: the tap router's (`attachInput`'s `end`) and `openDossier`'s on the orb you stand on, which with
+  `keepLit` also keeps the preview and the Principle's film. Every other close (the ✕, Esc, the toggle, the reader's pair off the
+  map) clears as before, and a phone's close keeps a lit list as it did (`keepList`). The drawer opened again is on what lit the
+  map, one press from the walk. Journey: map-press-keeps-lit.spec.ts (new), at 1440x900 by mouse, a System (its preview the same
+  element), a Principle and a list of the player's own: a lit place pressed beside the drawer stages there and the light stays; the
+  place's page put away by the bare map (BGCLOSE, the light kept, as on dev); a second lit place the same; the drawer opened again
+  on its page; the orb you stand on pressed beside it, the same. Red on the pre-fix build in all three at "the drawer closes, and
+  what lit the map stays" (the set empty; the System, Principle or list null). Mutants: `clearFocus` on every close → red in all three at that claim;
+  `openDossier` stopping the preview on a map press → red at "system: the orb you stand on: the drawer closes, and what lit the map
+  stays". The checkers: a shared class's link (`/l/<code>`) opens the drawer at arrival, before the intro has chosen a place, so
+  M2's test read the drawer's pause as a live roll's: the first press on a lit place only closed the drawer, and the intro then
+  started a roll elsewhere (7b3239693 at 1440: nothing staged, a roll at Open Guard, played; dev: the place staged and held, the
+  drawer open). The drawer's pause makes a live roll only once the roll has a place (`currentPos`), and the close after a staging
+  gives back no pause the drawer took (the staged board holds its own clock). Now Half Guard Top is staged and held there, the
+  class still lit (six places), the drawer shut (the System's walk pins the second step). map-press-keeps-lit.spec.ts's
+  shared-class test, red on 7b3239693 at "a shared class: the press stages the roll there, as on dev"; mutants: `currentPos`
+  unread → red there; the close's latch line dropped → red at "a shared class: the board holds its clock there". Recorded, not
+  reproduced: a System's preview playing while hidden (the test harness blocks YouTube, so the player never mounts).
+- **M1 (a checkpoint, or a session's deck, lost to a click outside): fixed.** U258 a asked `_practiceInDrawer`, which is false during a
+  checkpoint and over a deck, so the first click beside such a drawer closed it, and the close cancelled the quiz
+  (`_cancelCheckpoint`, `checkpoint_abandoned`) and its progress. Dev kept the drawer and the quiz through a press on the bare map
+  (its map press never closed the drawer on a computer); a press on a place there staged the place, whose roll cancels the
+  checkpoint (`rollFromPosition`), the drawer kept. Now one predicate, `_keepDrawer()` (Master the game's session, any checkpoint,
+  a deck opened while a session is open: `studyFromSession`), stands at every closer a press outside reaches: the tap router's
+  close and its place branch (a place there is a press on the map, as U258-R1 has it), the reader's press-outside pair
+  (reader.src.js) and `closeDeckIfStudying`. ON A PHONE this means a strip tap during a checkpoint or a session's deck is consumed
+  and leaves them, as during Master the game (dev closed the drawer there and abandoned the quiz); the ways out are the drawer's
+  own, its ✕, ‹ Back and Esc. Journey: practice-map-press.spec.ts, two new tests: a checkpoint started from Master the game, one
+  answer in; by mouse at 1440x900 a click on the bare map, on a place and on a box beside the drawer, by touch at 390x844 a tap on
+  the strip, each leaving the drawer, the quiz and its progress; the next answer counts; the ✕ still cancels it. Red on the
+  pre-fix build at "by mouse: a click on the bare map leaves the drawer, the quiz and its progress" and "by touch: a tap on the
+  strip leaves ...". Mutants, each predicate alone back to `_practiceInDrawer`: the router's → red at "by mouse: a click on the
+  bare map ..."; the pair's → red at "by mouse: a click on a box beside the drawer ..."; `closeDeckIfStudying`'s → red at "by
+  touch: a tap on the strip ...". The checkers: the first cut kept the drawer for any deck while a session was open (the Mastered
+  deck opened from the badge over a unit's lessons, a deck like any other on dev), and read the keep with the drawer shut, so a
+  session's deck or Master the game shut by Esc left a press on a place staging nothing (dev stages it: Closed Guard Bottom, Knee
+  on Belly Top). `_keepDrawer` is now a checkpoint, Master the game or the session's own deck (`_inSession`: set by
+  `studyFromSession` and a checkpoint, cleared by `openStudy`), and the router's place branch reads it only while the drawer shows.
+  practice-map-press.spec.ts, four tests: a session's deck keeps its drawer through a click on the bare map (green on 7b3239693:
+  a pin); shut by Esc, a session's deck and Master the game each let a press on a place stage there (red on 7b3239693); the
+  Mastered deck over a session's: a click on the bare map closes the drawer (red on 7b3239693). Mutants: `practice` alone → red at
+  "a session's deck: a click on the bare map leaves the drawer and its deck"; the `deckShown` gate dropped → red at both "shut by
+  Esc"; any deck (`this.deck`, the first cut) and `openStudy` leaving `_inSession` set → each red at "the Mastered deck over a
+  session". Kept as ruled: a phone's strip tap keeps a session's deck ("a click outside does not abandon it" has no width).
+  Recorded, outside the rulings: `_exitStudyTo` restores a closed page's address (dev does the same).
+- **M2 (a click meant to close the drawer ended the live roll): fixed.** With the drawer open the router routed a press on a place as dev
+  did ("the drawer holds the game": `stageRollAt`, or `openDossier` on the orb you stand on, a fresh roll) and, since UXLAB #25,
+  closed the drawer after; at the roll's zoom the orb you stand on is about 150 px across, so a click meant to dismiss the drawer
+  often filed the roll and staged another (on the pre-fix build: the roll filed, a new one staged, the clock stopped). Dev, probed,
+  did the same on that orb (its press closed the drawer too, through `openDossier`); on another place, by its code, it staged the
+  place with the drawer left open. A LIVE ROLL is ESC2's roll read with the drawer's own pause discounted: `!_roam && !(paused && !_paneAutoPaused &&
+  !_played)`, i.e. not free roam or a reference page, and not a board held before its first move, where the pause the drawer took
+  does not count as holding it. In one, with the drawer open, the first press, bare or on a place, does only the close (no
+  `_tapBackground`, nothing staged or filed; the pane law gives the clock back), and the next, the drawer shut, is ESC2's, as on
+  dev. ESC2's exception stands, by the ruling's "the next press does what it does on dev" read with L3's: the place the drawer
+  showed (`_shownNode`, "Show on the map") opens in one press (last-rolls-places.spec.ts, "a submission a roll passed through has
+  Show on the map alone", green), and so does a press already SPENT beside the open drawer (a film ended, a menu shut; no close of
+  the drawer follows it), which on a place goes on to the place as it always did (BGCLOSE-R1's F6, map-press-closes-page.spec.ts:
+  the first cut, without this, went red there at "during a film, a press on a node ends the film, and the node is staged" at 1074
+  and 1440, the film's board being a fresh roll the drawer had stopped). A board staged before the drawer opened routes as before,
+  the close keeping the light (H1).
+  Journey: live-roll-drawer-press.spec.ts (new), at 1440x900 by mouse, a roll in play on Mount and the drawer opened by its icon: a
+  press on the orb you stand on, on another place and on the bare map each closes the drawer and the same roll goes on (the place,
+  its log, nothing staged or filed, the clock running); then, the drawer shut, a press on a place leaves the roll (ESC2: free
+  roam, the address "/"), and the next stages the place. Red on the pre-fix build at "the orb you stand on: the drawer closes, and
+  the same roll goes on". Mutants: dev's test back (`!this.deckShown`, the drawer's pause counted) → red at that claim; the spent
+  press's exemption dropped → map-press-closes-page.spec.ts red at F6's "during a film, a press on a node ends the film, and the
+  node is staged". The checkers: (a) a press that shut a menu (the badge's) beside the open drawer was "spent", and the exemption
+  sent it on to the place: the live roll filed and a fresh one staged (7b3239693 and dev alike). Only a film's spent press goes on
+  now (`spent` 2); a menu's shuts the menu and nothing else. (b) This round's probe: a mouse resting 0.4 s on a place beside the
+  drawer names it (`ngHoverLook`, which runs only while the game is held, here by the drawer), and the named place counted as L3's
+  shown place, so a press on it filed the roll and staged there; a hover's look (by 2) is no longer exempt.
+  live-roll-drawer-press.spec.ts gains the two, red on 7b3239693 at "a press that shuts the menu shuts it, and the same roll goes
+  on" and "the place a resting mouse named: the drawer closes, and the same roll goes on". Mutants: every spent press exempt →
+  red at the menu's claim; the hover's look exempt → red at the resting mouse's. Five specs pressed a place beside the open drawer in a live roll
+  and claimed it staged, red since M2 (esc-leaves-roll's since U259); rewritten to the close, and each mutant they killed moved to
+  a road that still stages: restart-notice (the verdict and the countdown: the first press only closes the drawer; a URL board's
+  round end, held, then a press on a place: M2, M2a; a technique's ▶ in the drawer's Explore with "New roll in N…" up: M2, M2c),
+  announcer-coherence (a Decide countdown: the close; Explore's ▶: R10), content-capstone (the capstone goes on; Explore's ▶:
+  C1), esc-leaves-roll (beside a session's list the close, the rings kept; beside Master the game, which keeps its drawer, the
+  roll left and framed beside it: R9, R5b). Each re-run in its new place, red there: M2 at "S Mount Top is framed close" (2.9px
+  against 5.3 at the press) and at "+100 ms: its roll begun elsewhere, no countdown line, the verdict gone"; M2a at the first,
+  M2c at the second; R10 at "the countdown is gone" (opacity 1, "Answer"); C1 at "a technique's roll from Explore, lost: a roll,
+  not the capstone"; R9 at "every place of the map beside the drawer" (346..1454 against the edge at 360); R5b at "its rings
+  stay". M2b stays the named non-kill (`rollFromPosition` hides the centre itself).
+- **M3 (the Win/Lose bar went with the legend's 3 s): fixed.** The first cut put the whole legend box away (`data-away` on `.ng-legend`)
+  once its 3 s were up or where it met the share cue, so the live bar, information rather than legend, was gone for the visit.
+  Ruling: the bar stays for the whole roll under dev's own rules (WINBAR1: away under the column, back on the map alone or with room
+  again; OFF1: away for a study); only the key shows its 3 s, then fades and stays away. `updateUiShift` now writes the key's own
+  `data-gone` (`.ng-legendkey[data-gone]`, its .6s fade) and the bar's `data-away` from dev's rules alone; the box is never put away.
+  Kept, the bar would meet a share cue on a computer (measured at 1440x900 on a shared link: bar 1237-1402 x 845-870, cue
+  1290-1416 x 832-876), so the legend stands 12px above a showing cue (the writer sets the box's `bottom`, 30px otherwise; a
+  phone's cue stands above the legend, as before; the first cut stood it left of the cue, below). Claims restored at the bar's bottom-right place: legend-search "past the key's 3
+  s the win bar stays", "the map alone keeps the win bar", and a 1440 / 1024 / 1440 test ("where the column takes its room, the bar
+  steps aside", the film's seat row keeping the figure; "with room again, the bar comes back"); winbar-fold's "a resize that brings
+  it back shows it" test back; sidebar "the Win/Lose bar stays"; free-roam-article reads the key's `data-gone`; the shared-link test
+  "the legend stands 12px above the share cue, clear of it". Every bar read waits 0.7 s of real time first (a bar being put away
+  is visible through its fade). Red on the pre-fix build at each of those (legend-search 1440 and 768 at "past the key's 3 s the win
+  bar stays", the 1440 test at "with room, past the key's 3 s, the bar shows", the shared link at "the legend stands 12px above",
+  winbar-fold at "shown at 1440, past the key's 3 s", sidebar at "the Win/Lose bar stays"). Mutant, the bar put away with the key
+  (`winbar-hidden-with-key`, -fold, -sidebar): red at "past the key's 3 s the win bar stays", "shown at 1440, past the key's 3 s" and "the Win/Lose bar stays".
+  The checkers: the first cut stood the legend 12px LEFT of the cue (its `right`), which on a shared link carried the bar under
+  the reader's column: from the first landing it was away, then hidden, for the rest of the roll (7b3239693 at 1440: bar
+  1113-1278 x 845-870, under the column from +6 s, hidden from +10.5 s). Standing 12px above the cue, the bar is at 1237-1402 x
+  795-820, clear of the cue and the column, shown through +12 s. The shared-link test claims "the legend stands 12px above the
+  share cue, clear of it" (red on 7b3239693 there, the gap 12px across, -38px up) and "after the first landing the bar stays over
+  the cue". legend-cue-unread and legend-right-lost retargeted to the writer's `bottom` and re-run: red at "the legend stands 12px
+  above the share cue, clear of it" and at "the legend stands 38px from the right, 30px from the bottom".
+- **M4 (a press just under a row's words opened the row below): fixed.** Measured at 1440x900, every row live, y in 1px steps down three
+  real indexes (Side Control bottom, Mount top: 14 rows; Closed Guard bottom: 13): a middle row answered [box top - 5, box top + 29)
+  (34px, shifted 5px up), its words at [top + 9, top + 24], so from 4px under a row's words to its box's foot a press opened the
+  row below (real presses: 3px under, the row; 6px under, the next, on rows 1 to 5 of each). Now each row's `::before` is its own
+  box (`inset:0`), the boundary midway between two rows' words, and only the first row reaches 5px above the list and the last 5px
+  below (reading.css). reader-index-band.spec.ts's second test rewritten to the zone a player gets (0.5px steps): no dead point,
+  a press on a row's words opens it, each middle row answers exactly its 34px box, the first and last 39px, the boundaries midway,
+  real presses 3px and 6px under rows 1 to 3 open that row. Red on the pre-fix build at "row 1 answers its own 34px box" (zone
+  [130.5, 164.5] for box [136, 170]). Mutant, the old `inset:-5px 0` on every row: red at "row 1 answers its own 34px box". The archive's U260 a and the PR body's
+  44px line (wording supplied for the push) now give the measured zones.
+- **L1 (a phone's single label: the name crowded its role): fixed.** Measured at 390x844, the camera pulled back to the single label (scale
+  1.58), the ink gap between the role's baseline and the name's top: dev 5px (Mount and Long Step Around Ringworm, both 18px); the
+  pre-fix build 3px on Mount (22.5px) and 5px on the 18px name. `richLabel`'s drop now counts a phone's growth from its own 18px
+  (`NG_NAME_PX_NARROW`), not a computer's 24, and its comment says so. Journey: phone-name-fit.spec.ts, "on a phone the single
+  label's name stands about 5px under its role" (4.5 to 6.5px, Mount at 22.5px and Long Step at 18px). Red on the pre-fix build at
+  "Mount: about 5px under its role" (gap 3). Mutant, the growth from 24 again: red at "Mount: about 5px under its role" (gap 3).
+- **L2 (mutant labels re-pointed, not re-run): fixed.** Every legend row of neural_app_mutants.mjs re-run on the fixed build,
+  retargeted where the minifier had renamed its locals, its grep and claim set to a test and a claim that exist: 26 of 26 killed
+  at their claims, each against a green baseline (the key's rules four, its 3 s three, its place three, M3's three
+  winbar-hidden-with-key, the column's step-aside three, the search icon's four, WINBAR1's six); legend-search's footer lists each
+  with its claim. Retired, with their reasons in the harness: key-away-sticks, bar-clearance-lost, bar-never-away-touch. The
+  Principle case is back ("an article on screen is a node revealed: the key stays away on a page", /Principles/Microing, read
+  inside the key's 3 s; green on both builds): `_mapAlone` without its article clause (key-shows-over-article) is red there, and
+  SURVIVES the Mount page test (the card and the film keep the key away), as the reader expected; the footer says so.
+- **L3 (three untested cases): fixed.** (1) practice-map-press: during Master the game a click on a box beside the drawer (a fixture outside it, not the canvas)
+  leaves the drawer and the session (a new test; reader.js is unchanged by these fixes); mutant, the pair without its `_keepDrawer()`
+  guard:
+  red at "by mouse: a click on a box beside the drawer leaves Master the game's drawer and its session". The pair is
+  deferred with the reader, so the test lands a page first; on the map alone, before any page, the same press proved nothing (the
+  mutant survived there, measured). (2) reader-wheel: where the page cannot scroll a vertical wheel over the row glides it (dev's v1.123.0 path). No real page
+  is that short (measured at 1440 wide: Closed Guard bottom still scrolls 4,147px at 900 tall and 3,061px at 3,200; the map alone has
+  no hand), so a fixture hides everything in the reader but the row's line. Green on the pre-fix build; mutants, the reader's scroll
+  test dropped and the row's handler reading deltaX only: both red at "where the page cannot scroll, a vertical wheel over the moves glides the row". (3) legend-search's touch test reaches the index's end by a
+  finger's drag (CDP touch events) instead of setting `scrollTop`; at 1366x768 Mount's index no longer overflows (34px rows; the
+  premise red on the pre-fix build), so the test stands at 1366x560. Mutant, the index's `touch-action:pan-y` made none: red at "a finger's drag scrolls the index to its end".
+- **NG_NAME_PX (a constant's name): fixed.** The archive said `NG_NAME_K` for the 30px step; the code's constant is `NG_NAME_PX`
+  (30). Corrected.
+- **Docs.** Neural.md: the pane law says a press on the map keeps the light (H1; a click off the drawer elsewhere clears it), a
+  live roll's first press only closes the drawer (U259, M2), and a session's deck keeps it (U258, M1); the index's rows "each its
+  own box" (no 44px); the legend's line names the key's 3 s and the bar staying; the reader and the legend end above the share
+  cue. This branch's own lines trimmed to fit (74,016 of 74,017).
+- **Mutants**, each alone in the served bundle against a clean control (H1's, M1's and M2's first rounds: neural.js or reader.js
+  patched and copied back; the checkers' round: a Playwright project per variant through a scratch proxy, beside the clean and
+  the pre-fix 7b3239693 builds): seventeen there, each red at the claim its bullet names (H1 two, M1 four, M2 two, the seven
+  moved with its rewritten specs, M3's two legend rows).
+- **The figures (check_payload_budget.py on a clean dev:neural:app build, stale worker cores removed first).** After H1, M1 and
+  M2: eager 399,392 B gzip, deferred 592,454 B raw. After M3-L3: 399,425 and 592,551 (+91, reading.css; the ceiling set to it in
+  its own commit). After the checkers: eager 399,459 B gzip (dev v1.369.0 399,197; under 399,700), deferred
+  592,551 B raw (unchanged, at its ceiling); the first hand 452,032 B gzip (1,712,560 B raw), its core 418,983 B gzip.
+- **Stored keys.** None read, written or changed.
+- **Runs** (`--workers=2`). H1-M2 (port 8491, 6fe75e261's build): 13 journey files, 259 of 259; units 2,167 of 2,167. M3-L3: 12
+  files, 133 of 133. After the checkers (port 8491, this build): every spec this branch touches (the 21
+  files of `git diff --name-only c3c358d44...HEAD -- e2e/journeys`, with map-press-closes-page and last-rolls-places, which read the spent and the
+  shown exemptions): 429 passed, 2 failed, 8 skipped. The two, this branch's own (live-roll-drawer-press's resting mouse aimed
+  during the drawer's glide; map-press-keeps-lit's row re-rendered under it), steadied: 21 of 21 over three repeats, the hover's
+  mutant still red. Units 2,167 of 2,167. `npm run ci:validate -- --keep-going`: 27 of 29 (the actionlint pair: no
+  binary here).
+- **The syncs (8 Dec 2026).** Merged dev 5da7a4322 (PR #516) and e76171105 (PR #518, SLEEP1); renumbered 1.385.0, then 1.390.0. CI
+  run 47898072344's five reds on c86c6e24a, all green on this head: esc-leaves-roll:618 STALE SPEC (lab #25, U259 a, M2; the old
+  assertion's red is the run itself), restated to both presses; content-capstone:527 REAL BREAK (Master the game shut by Esc left
+  every place dead), fixed by the router's `deckShown` gate and pinned by practice-map-press by mouse and by touch;
+  opening-camera:311, :543, :576 STALE SPEC (U261 a), the old `px > rest + 4` false at 390 (26 vs 26.5), true at 1440 (38 vs 34),
+  now the heading's size. SLEEP1: each mover here checked against THE INVENTORY; only the key's 3 s had no waker, now asked through
+  `_within` (a `due`); the bar and the step above the cue ride `dom`, the drawer's close input then `pane`, the index's band and
+  fade write only a change, the labels are still at rest. map-sleeps claims 11 to 13 (the key on a sleeping map, the bar staying; a
+  map press closing the drawer, the slide back; an article and its index at rest), red under MK, MBAR, MPANE, MC, M14, MB and MF;
+  22 of 22. The sweep of e615af55e (every journey and the generated suite): 2,450 passed, 2 failed, 13 skipped; bundle-version:68
+  DEV RED (the local site's stamp, 1.383.0; green with it corrected), sidebar:395 a FLAKE of the test's (its wall-time wait let the
+  first landing put the bar away under WINBAR1), now read in one task, 10 of 10, its mutant red. The audit's silent four:
+  legend-search's wheel and mouse press at 1440x560 and its ghost-press claim back, seven harness rows retargeted and run (six red,
+  ghost-press-reopens-card its recorded non-kill), one new (red); its weaker four's old assertions run, outcomes in the specs.
+  Figures (dev e76171105): eager 395,689
+  B gzip (395,456), deferred 575,661 B raw (573,571; its ceiling set to it), first hand 448,068 B, core 414,998 B (447,794,
+  414,724). Units 2,188 of 2,188; `npm run ci:validate -- --keep-going` 27 of 29 (the actionlint pair).
+- **LAB ANSWER 9 a (8 Dec 2026).** A list run (either control) keeps its drawer as a session's deck does (M1), from the press that
+  opens it to an exit, its loading and end card included: a press on the bare map, a place or beside the drawer, or a phone's
+  strip tap, leaves it, nothing staged or filed; Esc, ✕ and ‹ Back end it; a deck opened over it (Mastered) keeps nothing. One
+  term in `_keepDrawer`: `s.deckList && !this._studyOpen`; the first cut's `asking` (rows drawn only) let a press beside
+  "Loading cards…" or the end card close it, where a session's cold deck and "Session complete" keep. practice-map-press: 9 of
+  10 red on f38d36686 at their keep claims; both loading tests (decks held) red on dc69d4bae; "a finished list run keeps
+  nothing" red on the fix, restated, M1's graded deck pinned; 72 of 72 (x3). Red under the term gone (11 of 13), `asking` back
+  (loading, end card), no `_studyOpen`, the place branch without `deckShown`; the setup waits for the Principles' redraw. R9x
+  killed (map W / 1.3: 1108 px; R9x 830). Sweep from the root (87 files; 2 new, reading `_studyOpen`): 1,220 passed, 0 red, 9
+  skipped; map-sleeps 13 waits for its band at 520 (red 5 of 25 before), 22 of 22 alone. Eager 395,696, deferred 575,661,
+  first hand 448,076 / core 415,006 B; units 2,202; ci:validate 27 of 29.
+- **The sync with dev v1.393.0 and Re-check 2's three lows (v1.395.0, 8 Dec 2026).** Merged dev 6644f4317 (PR #519, MORE2: a
+  technique's Related principles land when the concepts index does); five files by hand, each hunk in the merge's message
+  (package.json, the lockfile, budget_site.json and build_fingerprint.json dev's, the fingerprint re-seeded last; this archive
+  both entries whole, dev's first), six auto-merged; renumbered 1.390.0 to 1.395.0 (33 lines in 17 files; "renumbered 1.385.0,
+  then 1.390.0" kept as history). D-316 (LAB ANSWER 10 a): merged, the archive stood 470 over this PR's 2,363,038, so its cap
+  rose +50,000 to 2,413,038 in its own commit, by hand, its reason in budget_docs.json's note; Neural.md 74,018 after the merge,
+  this branch's own line trimmed (74,015 of 74,017). THE LATE SECTION: no fix needed; reader-index-band's new test holds the
+  concepts index until the band and its held line are set, then: the row right after Essential principles, the band 12px under
+  its search and 12px over its foot, 34px rows each answering its own words, the fade ("b") written by the layout the section
+  brought (the index not scrolled), the held line moved under 1px; red under MLATE (`indexFade` out of `layoutNow`'s band) and
+  MHELD (no held-line scroll). map-sleeps claim 14: the late landing, then the map asleep again and the slept map the map; no
+  mutant of its own (its writers are 13's). N1: the reader's pair asks `_practiceInDrawer` where an app from before the deploy
+  has no `_keepDrawer` (MN1 red: the drawer shown, "a._keepDrawer is not a function"). N2: `_onChoiceFonts` clears
+  `_labelWCache` (a real face landed under Space Grotesk's name; MN2 red: 378 names on the fallback's verdict). N3: a preview
+  kept by H1's close is paused (`pause()` on the handle), and one that comes ready in the shut drawer is paused as it arrives
+  (MN3, MN3b: each half red alone). 9 a's two cases in practice-map-press: a received class's run ("Drill these" on `/l/<code>`)
+  keeps its drawer by mouse (bare map, a place, beside) and by touch (the strip; "Class ▸" opens it on a phone); a played roll
+  under a keeping drawer: the first press closes the page and files the roll once, nothing staged, the same session, the second
+  nothing more, the four drawers alike (dev staged at a place and ended the run, probed). MA (the list-run term out) red at 8 of
+  12. content-capstone's foot: C1 red at 4b only (16 green). CI run 48113124005 on 5f6f80373: green, no reds. The sweep on
+  9143a1d2d (port 8491; every journey but map-sleeps in five chunks at `--workers=2`, map-sleeps alone at 1, the generated
+  suite): 2,495 passed, 1 red, 13 skipped; the red bundle-version:68 DEV RED (the local site's stamp, 1.383.0; green 2 of 2 with
+  it corrected, the file restored by sha256). map-sleeps 23 of 23, claim 1 green 3 of 3 (red 3 of 3 on dev 6644f4317 here: a
+  frame at rest, woken by boot and dom).
+  Figures (dev 6644f4317 in brackets): eager 395,776 B gzip (395,456), deferred 583,099 B raw (580,963; its ceiling set to it),
+  first hand 448,163 B, core 415,093 B (447,794, 414,724). Units 2,202 of 2,202 (the late comments quoted two of the reader's
+  mangled names: 1 red, unquoted); `npm run ci:validate -- --keep-going` 27 of 29 (the actionlint pair: no binary here).
+- **The sync's verifiers (9 Dec 2026).** Three checked the sync; each finding was reproduced first. N1 IN AN OLD APP: the pair's
+  `_practiceInDrawer` fallback (the reader's suggested fix) kept Master the game alone, so in dev 6644f4317's app with this
+  reader a click on a box beside a list's drawer closed it and one beside a checkpoint's abandoned the quiz, where dev's reader,
+  which has no pair, keeps both (probed in scratch, port 8491). Now the fallback keeps (`: true`): in such an app the pair never
+  arms, as on dev (probed: the list and the checkpoint kept). N1's list claim, run first on the new reader, went red as it must
+  and is restated; a checkpoint test is added; MN1 (a bare call) and MN1P (the first cut) red at both. map-sleeps CLAIM 14: red
+  20 of 20 here at its first window (dom 2 to 4: the page's own hand settling after the map's first sleep, its win chances, then
+  its films' thumbnails, each aborted by the hermetic route). That window now waits for the hand (the value line done, the
+  films' queue empty, every thumbnail done, a quiet second asleep): 20 of 20, then 20 of 20 again in another session; the file
+  whole 23 passed. MWAKE (the landing leaves a waker running) red at the window after the release (dom 20). THE HARNESS'S TWO
+  STALE READER ROWS, this branch's: index-role-after-name (its target gone since UXLAB #92) is retired, and
+  index-role-before-name turns the heading round instead (red at "Loop Choke Escaping from Half Guard");
+  winbar-under-unpublished is retargeted after UXLAB #35 (red at "the win bar is not visible"). Each was killed by the harness
+  itself against a green baseline and again built alone; dev's six stale rows are left to dev. MLAYOUT (lateLinks' own
+  `layoutNow` out) stays green, as found: reader-index-band's header records it UNGUARDED. Not this branch's: a late card
+  landing while the reader sits at its very end moves the held line (1440x560, scrollTop at its 4,750 maximum: 123 -> 254.55 px,
+  the reader only 73 px longer where 205 were needed to hold it), the same numbers on dev 6644f4317 (lateLinks byte-identical):
+  PR #519's, for dev. CORRECTIONS: the merge's message says ten hunks; its own list and a fresh merge (`git merge-tree`, no
+  rerere) give eleven (1, 2, 1, 2, 5). 10e498941's message calls neural.js's 822,024 B dev's row: it is this branch's own
+  (5f6f80373's re-seed), merged clean; dev's is 821,695. N1 was one test of two cases; it is now two tests. CI run 48113124005
+  predates this round's tests: none has run on CI yet (N2's premise needs a local monospace face; CI's `playwright install
+  --with-deps` should bring Liberation Mono, unproven).
+  Runs (port 8491, this round's build, served by sha256): the 25 specs other than map-sleeps that grep names for `_keepDrawer`,
+  the press-outside pair or the drawer's closers, and reader-index-band, at `--workers=2`: 515 passed, 8 skipped (the specs' own
+  touch skips), 0 red; map-sleeps whole at `--workers=1`, 23 passed; `npm run test:units` 2,202 of 2,202. Figures: eager 395,776
+  B gzip (unchanged), deferred 583,080 B raw (-19: reader.js 54,970 -> 54,951; its ceiling set to it), first hand 448,163 B,
+  core 415,093 B (unchanged). `npm run ci:validate -- --keep-going`: 27 of 29 replayed, the two red the actionlint pair (no
+  binary here), as before.
+- **The sync's last round (9 Dec 2026, LAB ANSWER 11 a).** THE SETTLE WAIT, ONE HELPER: claim 14's wait for the page's own hand
+  (the value line done, the films' queue empty, every thumbnail done, a quiet second asleep) is now `handSettles`, beside
+  `staysAsleep`: the same code, its comment moved with it. Claim 14 calls it, and so do claim 1, "due", `_again` and 13 before
+  their first window at rest (nothing else in them waits for the hand), each in the same two lines (the call and the premise's
+  expect): within the three lines 11 a allows. Left as they were: "a move played", the legend's key and the press beside the
+  drawer, whose first window opens 13 to 18 s in, after a whole move, Esc to free roam or the drawer's round trip. Stock claim 1
+  x20 at `--workers=1` (production mode): 20 passed, 0 red; the stock file once, instrumented (never committed): every window
+  opened on a settled hand and drew 0 frames, 23 passed. With the helper: claim 1 x20, 20 passed; the file whole twice, 23 and
+  23 passed. So beyond claim 14 it is a premise for a slower machine, not a fix of a red seen here. A mover waking the map more
+  than once a second (M14) now goes red at the premise, not the window (reasoned, not re-run). THE MERGE of dev e1560422d:
+  PR #520 v1.393.1 (SITEMAP1, each page's last commit as its sitemap date), PR #521 v1.393.2 (INDEXNOW1, the key file at the
+  site root and a refused ping failing its job; the census one file more) and PR #522 v1.393.3 (REDIR1, `_redirects` walked
+  sorted). Five files, six hunks, rerere replaying none: the version stays 1.395.0 (dev's new validate:sitemap-dates script
+  kept), the archive dev's three entries then this one, the census dev's with this branch's app rows, the archive's ceiling
+  2,413,038. D-316: dev's 2,363,038 is PR #520's own +50,000, the figure this PR had taken at v1.370.0, so 2,413,038 is now this
+  PR's ONE raise over dev's (budget_docs.json's note says so, after dev's note whole); the merged archive stood at 2,387,578
+  before this bullet and stands at 2,391,422 with it. Nothing under neural/ or e2e/ came from dev: the clean build is
+  byte-identical to the last (neural/dist and the served app, by sha256). Runs (port 8491): `npm run test:units` 2,234 of 2,234;
+  the Python tests CI runs (postprocessor_contract 51, redirect_limits 36, agent_discovery 2) OK; check_build_chains PASS;
+  `npm run ci:validate -- --keep-going` 27 of 29 (the actionlint pair: no binary here); validate:claudemd OK; the 19 other spec
+  files changed since 5f6f80373 at `--workers=2`, in three holds of the lock (A; BC; D): A 157 passed; BC 227 passed, 4 skipped
+  (esc-leaves-roll's own touch skips), 1 red; D 53 passed. THE ONE RED, legend-search's legend test at 768 by touch, at "past
+  the key's 3 s the win bar stays" (away, hidden): TIMING, in this branch's own claim (PR #513 M3, v1.370.0). Its screenshot has
+  the first landing's article column (Also known as, Often confused with, the card's question) on screen at the read, under the
+  bar, which WINBAR1 puts away there, as it must. The read is on the pumped clock (3.2 s of frames; the first reveal at 2.117 s
+  of them every time), and the column was laid out by then in the red run and not in the green ones (the bar not away), so its
+  arrival races the read under load. The test alone, instrumented (the spec back by sha256), 10 of 10 at each width at
+  `--workers=2`: the reveal at 2.117 s every time, the card on screen, the bar not away. Not fixed here: holding the reader to
+  make the read deterministic also moves the opening's landing (OPEN2's wait for its rows), so that hold wants its own round;
+  open. Figures, unchanged against 55a37d1fa: eager 395,776 B gzip, deferred 583,080 B raw (its ceiling), first hand 448,163 B,
+  core 415,093 B; CLAUDE.md 39,592 (dev's), docs/Neural.md 74,015.
+
+## v1.398.0 — Every pick of your next new technique prepares for a roll that starts standing, day one included; the scramble start shows in Settings as Coming soon (PLAN2; the owner's U270 a, 9 Dec 2026)
+
+**The owner, 9 Dec:** "can we do all ubiquitously now 'Rolls that start standing, as in a match / What it does now: takedowns
+and guard pulls first, then side control, closed guard and the back.' first and mark 'b / Rolls that start in a scramble on the
+ground / Side control, half guard and closed guard first; standing moves to the end. About 2 points better in a scramble, 1 to 2
+worse from standing.' as a coming soon tagged feature switch in settings? will that make it easier for caching algorithms, etc?"
+
+**What changed** (VISION1 had found one gap and one surface the value order did not reach):
+- DAY ONE. A record with no answer was `fail("empty")` in `ngPracticeItems`, so a brand-new player's first plan was today's
+  order, the weak spots (a roll from Anywhere, a loss counted double), and the plan said so (`practice_order_fallback` "empty").
+  It is now a session of new things like anyone's, priced by FLOW from standing at win chance only. The master list reads the same
+  builder, so such a record now owes 0 at every place instead of "not known".
+- "MORE NEW CARDS". With no comparison of the player's own it added the weak spots, "weakest first". It now adds decks by what
+  one new card adds to the chance of winning a roll from standing (`order.deckValue`, the solve today's new things were priced
+  by: no solve of its own), best first, worth more than nothing, none of today's; the button reads "More new cards · for rolls
+  that start standing". A comparison the player ran keeps its own ranking and words. On a DAY OF REVIEWS the open still prices
+  nothing (v1.340.0's rule; practice-order.spec.ts "opening with due cards never prices the value"), the button says the same
+  words (`morePrice`), and the player's press plans again with `more`: ONE solve, inside the press, then the decks by value.
+- SETTINGS → Practice (the group whose id is `flashcards`), after Answer mode: "New techniques prepare you for", two choice cards: "Rolls that start standing, as in a match" (chosen)
+  and "Rolls that start in a scramble on the ground", tagged "Coming soon", `aria-disabled`, reached by the arrows and never
+  chosen by a press, Space, Enter or an arrow; a press says why in a polite line. It reads nothing and writes nothing. The
+  owner's "About 2 points better…" is left out of the copy (a number that would need its own measurement on the day it ships),
+  and the row is not titled "Rolls start" (the Rolling group already has "Where the roll starts", a different setting).
+
+**Not changed:** My weak spots (U268 b), the comparison and its worker (the player declares its start), belt lessons (authored),
+what is due and when, any stored key. The weak-spots acceptance journey read the ranking off a fresh player's plan (D1); it
+now reads the ranking the plan holds, with its claims unchanged.
+
+**Measured:** tests/artifacts/plan_value_first20.json re-pinned: only "gi fresh" and "nogi fresh" moved (order oldest → worth, value
+none → ok, first Standing Position|Bottom, then Closed Guard|Bottom, Standing Position|Top); the other 12 sample players are
+byte-identical. "More new cards" with every deck worth something kept (~2,600 rows; gi 2,648, no-gi 2,420 for a new player) made
+a plan 5 to 7 times slower to build (28 to 46 ms against 5 to 6 ms, ~0.6 MB of rows, node, real wire), so it keeps 100 (ten
+presses), ranked once per order: 6 to 10 ms. Browser, gi, 390x631, three runs each (normal CPU / 4× slowed): a new player's
+value warm-up 366–446 ms in 10–11 slices / 1,443–1,580 ms in 28–34 slices, the longest 26 ms; the Practice tap to its plan
+150–164 / 609–684 ms; a review day's "More new cards" press, one solve in one task, 90–98 / 397–466 ms. Offline per single start
+(node, 5 solves, warm): standing gi 106 / no-gi 79 ms, side control 146 / 133, half guard 121 / 160, closed guard 135 / 100.
+The first full run of the 48 touched journey files: 670 passed, 5 red, all five specs pinning the old rule or reading the wrong
+line, corrected (and one real fault found by them: the count line's clause for the cards "More new cards" added still said
+"weakest first"; it now says "for rolls that start standing").
+
+**Specs that pinned the old rule, rewritten:** gameplan-learning-loop D1 (the owner's 30 Sep rule keeps its first half, "every
+player, a new one included, always has a plan"; "from the weak spots" gave way to U270 a), its no-gi defender test (the
+comparison's defender row led a no-answer plan only through the fallback; it is now reached through "More new cards", which keeps
+the comparison's ranking and opens the first deck it adds; the claim, role and reason kept, is unchanged), practice-mix claim 1
+(waits for the value, as a press that comes after it does), practice-order's no-answer case, practice-tap-plan (both presses wait
+for the value; the count line it reads is the value plan's), weak-spots-acceptance (reads the ranking the plan holds).
+
+**Found on the way, not changed:** at 1440x900 with a short list, "More new cards" stands about 220 px tall: `drillBtn` gives every
+button `flex:1`, and in Master the game's column it grows into the spare height. Read from source and seen on the PLAN2 sheet;
+not run on dev (PLAN2 changes only the button's words). One line would fix it (`more.style.flex = "none"`); a layout call.
+
+**Payload:** against dev's build of the same sources (`node neural/build/build.mjs` on a copy of dev's four files, gzip -9): neural.js
+(eager) +149 B raw, +38 B gzip; gameplan.js (deferred) +1,286 / +434; settings-ui.js (deferred, loads with Settings) +1,321 /
++389. The four MDP-bound game bundles differ by 1 or 2 gzip bytes (the manifest hash they carry), nothing else. The payload
+gate's eager and deferred figures: reports/planner.md, PLAN2.
+
+**Mutants:** each against a green control, the file restored byte for byte after (cmp), the clean bundle rebuilt.
+P1, the "empty" gate back in ngPracticeItems: 3 units red (the frozen first 20, More new cards by value, a record with no answer
+is a session) and the day-one journeys red at their premise, the value never priced for a record with no answer
+(plan-start-standing day one at both sizes, gameplan-learning-loop D1). P2, "More new cards" back to the weak spots: the
+plan_blend unit red (not run against a journey). P3, the scramble an ordinary choice (choiceCards' soon guards gone, the row
+storing like Answer mode): the Settings unit red, the journey red at "the press chooses nothing" by mouse and by touch. P3b, the
+arrows' guard alone gone, the row storing: the unit red, the journey red at "an arrow reaches the scramble and does not choose
+it" (the touch size presses no key and stays green). P4, the row writing its choice when drawn: 7 Settings units red, the
+journey red at "no setting's write stamp moved" at both sizes. A first P3 went red at "a press says why", before the claim it
+was aimed at; the journey now reads what a press chose before what it says, and P3b was added for the keyboard.
+
+**Round 2 (PR #523's independent reader: MERGE AFTER FIXES, four mediums; the orchestrator's rulings, 9 Dec 2026).**
+- **M1, a fast tapper's day one.** A press on Practice before the value was priced opened on the traffic order and kept it, so
+  "day one starts at standing" held only for a tap after the warm-up. Now, when the value lands, a session nobody has touched
+  takes the priced plan (`_practiceValueLanded`). Touched (`_practiceTouched`), the ruling's list: a card answered, shown or
+  skipped, a move shown or confirmed (the face at mount, `moved`, today's answers, the cloze's `shown`/`done`/`had`). ≡ or a
+  look through the list is not a touch. It takes the plan whole, and the card that card first had opened is drawn again at
+  the priced plan's first place, its moves first (L2; `renderSession`). It does not keep the open row as `_practiceGuard`'s
+  keepOpen does: the guard re-plans only when the open card survives into the new plan, and the open card here is the
+  traffic order's, which card first opened by itself (STAGE3-R1 keeps an open deck only when the PLAYER moved to it). A
+  touched session keeps its rows and the plan it opened with. A journey that acts on the page in the swap's window waits for
+  it: `planSettled` (e2e/dsl.ts), asked by `startMaster` and `masterList`, and by practice-page's door and the learning
+  loop's retry. The first 49-file sweep found 21 journeys red that act on the page while it is still being re-planned
+  (master-cloze, practice-page, practice-drawer PD4, answer-mode, srs-due, the learning loop's retry; the value's swap or
+  More's price landing, not told apart one by one); with these waits they pass.
+  Two wrong turns, undone. I sent the page back to the list to re-open it there, believing the in-place draw skipped the
+  moves; its mutant (the return taken away) stayed green twice, so the in-place draw already asks them, and the block went.
+  And I widened "touched" twice, to the player's own opens and then to any press on the page (a capture listener), to fix
+  practice-card-first R1-1; neither fixed it, and a probe then showed the swap never runs there (a review day: the value is
+  "unused"). Both went; the cause is the next entry.
+- **Card first after a corridor door and a fold (found by the sweep, R1-1 at 390x631).** Card first stays away from a list the
+  player came for: a corridor door or a press on Belt lessons, read as `s.beltsOpen`. A fold made the page its own again, and
+  the next paint of the list opened a card by itself. On dev nothing paints after the fold in that journey; here More's price,
+  started when its button first comes into view (M2), does: at 390x631 the journey's scroll to Belt lessons brings the button
+  into view, and the price lands about 0.8 s later, after the fold (the probe, three runs: `_practiceMoreLanded` at 791 to
+  862 ms, `_masterStart` 40 ms after it, `__firsts` 1, the journey's Start button then hidden, a 240 s timeout; at 1440x900
+  the price lands before the fold and nothing opens). Now unfolding the shelf SPENDS card first (`s.auto` 2, as a door naming
+  its place does in `openMasterAt`), so the player who came for the list keeps it whatever paints later.
+- **M2, no solve inside a press (the 1 Dec rule).** More's one solve on a review day ran inside its press (0.40 to 0.47 s at 4x
+  CPU). It is now priced after the frame, in slices (`ngPqWarm` with `more`: `ngPqMoreSteps`), when the button is first in view
+  (an IntersectionObserver), and merged in its own task. A press before it is in says "More new cards · finding the best for
+  rolls that start standing…" (aria-busy) and is answered once when it lands; a second press while it waits adds nothing. A
+  failed solve is kept for that mastery (`moreFailed`, counted in `ngPracticeCounts().failed`): nothing is added, the button
+  stays usable and says "weakest first", and no later plan for that mastery promises standing again (`canPrice` false).
+- **M3.** Rows added by value carried the weak spots' tier sentence ("Worth polishing once the bigger leaks are closed"). They
+  now carry the value's own: "New cards, picked for how much they raise your chance of winning a roll from standing."
+- **M4.** TAP1's v1.256.6 mutant, re-run against round 1's spec: it SURVIVED at both viewports (the planner was already in, so the press never reached the hold); the new
+  held test is red at both, at "after a tap, Practice's count line is written by the plan". The defect's condition (a press with the planner not
+  yet loaded) is restored as its own test, the gameplan.js chunk held past the press; round 1's wait is kept as a second test.
+- **Lows.** L1: a cold FLOW (or a start the kernel lacks) says "weakest first" before the press (`canPrice`). L3:
+  `neural_find_more_weaknesses` sends `ranking: "worth"` when More adds by value. L4: the stale comments and headers. L5:
+  practice-mix claim 1 is a fresh player again (no known move). L6: not followed as asked: no page draws the weak-spots
+  ranking in order any more, so weak-spots-acceptance reads the app's ranking, and its header says why. L7: the Settings note
+  is checked in view, and a second press or Space writes it again (a no-break space toggled at its end) so a screen reader
+  hears it again. L9: after 100 decks the button says "A session adds at most 100 new techniques" ("That is every new
+  technique for now" when the list runs out first; "That is every technique your comparison ranked" for a comparison).
+- **One more fault, found by measuring M2:** `ready` handed both landings their plan INSIDE the warm-up's last slice (`_afterPress`
+  runs its job at once), the long task fix-plan-warmup took out: an early press's last slice 327 to 370 ms at 4x. Both now run
+  in a task of their own (setTimeout 0): the warm-up's longest slice is 10 to 37 ms. After dev's v1.395.0 merge practice-order's
+  bound on it ("no task of the warm-up runs over 50 ms", 4x CPU) read over in 4 of 32 runs on this branch (51 to 59 ms), dev 0
+  of 10 in a paired turn. `ready` itself still read the session inside that slice (`_practiceTouched`, today's answers), so its
+  whole body now runs in a task of its own too, and nothing of the app's runs in a timed slice. Paired again, 20 runs each,
+  sliceMax printed: this branch 25 to 48 ms, 0 of 20 over; dev's own neural/src at e572de552 23 to 55 ms, 2 of 20 over (52 and 55 ms). The bound sits in the tail of
+  both at this box's load; dev's gate, not changed here.
+- **Measured (4x CPU, gi, 390x631, the review-day fixture, three runs each; scratch probe, in-page):** the press's own task 135 to
+  170 ms (round 1: 397 to 466 ms, the solve inside it), no solve in it; pressed before the price, the ten rows land 1.6 s after
+  the press. The longest task in the 2.5 s after the press: 398 to 503 ms. It is NOT the press and not a solve: Chrome's
+  long-animation-frame entries and wrappers on the app's methods put it in `_refreshGameplanUI`'s `planSummary(1)`, after an
+  added deck's cards land (a knowledge change, "residency"), FLOW's weak spots scored again (`flowScore`, 209 to 264 ms of it),
+  once per deck the press opens. That code is unchanged by this PR and is the path a press that opens a deck took on dev too
+  (read from source; not measured on dev's build). Found, not changed: a hydration-only change could skip that re-score.
+- **Mutants** (each against a green control, the files restored byte for byte, the clean bundle rebuilt): M1R (`ready` never
+  takes the priced plan) red at "the priced plan is the session's", both sizes; M1T (`_practiceTouched` always false) red at
+  "and the plan it opened with", both; M2R (More's solve inside the call again) red in the unit and at the double press's "both
+  presses landed", both, while the journey's "no solve inside a press" STAYED GREEN (the solve then runs whole in the task that
+  first saw the button, not in a press); M2F (a failed solve not kept) red in the unit; M3R (the weak spots' reasons back) red
+  in the unit and at "the deck it opened says why", both; L10R (a later plan promising standing after a failure) and L1R
+  (`canPrice` ignored) red in the unit; L7R (a second press writes the same line) red in the unit and at "a second press says it
+  again", both; L9R (no stop words) red in the unit and at "it says why it stops" (mouse; the touch size skips that test); M4T
+  as above. The press-before-price and one-answer tests ran three times at both sizes, 12/12. On the merged tree (dev's
+  v1.395.0 in): M1R and M1T red again at the same assertions, both sizes; SB (unfolding the shelf no longer spends card first)
+  red at practice-card-first R1-1 at 390x631 ("Element is not attached to the DOM": card first opened a card under the
+  journey's press), its 1440 size green as expected (More's price lands before the fold there). LT (both landings back inside
+  `ready`) was red at practice-order's slices bound (472 and 467 ms) until `ready` moved out of the slice whole; it cannot be
+  now, so it is retired with the claim it pinned. RO (the re-open) and AC (the press listener) went with their code.
+- **Runs on the merged tree (local, under the build lock, in turns of at most 20 minutes):** the 11 files the sweep found red
+  and the round's own, 162 passed, 1 skipped by design, 1 red (the slices bound, above); the 13 other journey files that call
+  `startMaster` or `masterList`, 211 passed; the generated mid-locked-rows-inert, 1 passed; units 2,236 with one red, LEAK1's
+  listener gate (tests/page_listeners.test.mjs, new from dev) on the press listener, fixed through `_on` and then removed with it.
+- **Bytes, on dev v1.395.0 merged in:** deferred raw 586,531 B, +3,451 on dev's 583,080 (gameplan.js 75,499 -> 77,527, settings-ui.js
+  29,191 -> 30,614), the ceiling stepped to it in its own commit (13,469 B remain of the owner's 600,000); eager neural.js +2,363 B
+  raw, eager gzip 396,387 B (3,613 B under the action line); the build census's app rows re-seeded in their own commit.
+- **CI's shard 4, red on both rounds' heads (start-from.spec.ts, "the row ships in Settings → Rolling"):** its v1.165.0 promise
+  read "no 'coming soon' text anywhere in the modal", and since SET1 the modal draws every group at once, so Practice's new honest
+  "Coming soon" tripped it. A stale scope, not a break: it now reads the Rolling group (found, holding the row's three names, so
+  it cannot pass on nothing), every pill still live. Mutants on the scoped spec: SFL (v1.165.0's shape, the weak pill locked and
+  titled "Coming soon") red at "weak is not locked"; SFT (a "Coming soon" line back in Rolling, no pill locked) red at 'no "coming
+  soon" text in Rolling'. Why the survey missed it: it grepped the specs for the selectors and functions PLAN2 changes, never for
+  the words it adds; a spec asserting a phrase ABSENT across a shared surface names none of them. Round 1's CI run showed the
+  same red, unread before round 2. A change that adds visible words greps the specs for those words.
+
+## v1.399.0 — Hovering a node lights it as the selected node is lit (HOVER2), and a dashed pulse runs to it (HOVER3)
+
+**The asks.** The owner, 5 Dec 2026, on the v1.353.0 hover: "i dont see anything, maybe what you did was a miss, i was
+referring to the highlight of the current node, like the bloom around it and edges that light up" (a hover lit nothing
+outside the drawer, `NG_HOVER.drawerOnly`). Then 7 Dec, answering U256 with c on HOVER2's sheets: example 2 "is strange
+because they're comparing different things. The starting position from selected and the after are different"; "I don't
+really like the third example" (during a roll); "some animation, like a pulse of signals from the main position to this
+position ... every few seconds ... It differentiates, even though coloring is approximately the same ... this dashed line
+that moves from the inbound to the outbound node".
+
+**The light (HOVER2; `_hoverLit`, `_pressSelects`, `draw()`).** A resting mouse lights a node with the SAME edges pass and
+resting glow as the focus, and keeps its name while lit. Only a mouse (`_hover.m`), within the pick's 28 px of the orb as
+drawn, never the focus, and only where a press would select it, both at rest (`_hover.s`) and now: `_pressSelects` is the
+tap router's ESC2 rule as one method both ask. So nothing lights over a roll, and an Esc or a press that leaves one shows
+the bare map unlit. Where a press selects, an orb in reach wins over a label's seat-star box in `_updateHover` (the box
+starts 25 px left of the label and, zoomed in or beside an article, covered orbs). Over a roll the box keeps its old
+precedence (map-names.spec.ts). Never an article, a selection, a roll, an address, an event, or a camera move outside the
+drawer. Told apart from the selected node by the MARK (a solid, rimmed orb, 1.28x).
+
+**The pulse (HOVER3; `_hoverPath`, right after the active edges pass).** While a node is lit and a main node is lit (the
+selected one, or where you stand), a dash 30 % of the way long travels from the main node to it: first 0.35 s after the
+rest, then every 2.6 s, 1.1 s along. It runs on the edges pass's lines (stored y), in the hovered node's colour, 2.2 px,
+dashed 7/5, butt-capped (round caps closed the gaps to under 3 px). The way comes from the DIRECTED likelihoods
+(`_edgeW`): one edge, or one move between (the likeliest), never the pair's own tie, ruleset via `rsAllowsIdx` (a passed-in
+mask array was invisible to validate:surfaces). No way, no pulse, and nothing is computed while nothing is lit. Reduced
+motion draws the way still and dashed. The bare map has no main node, so it has no pulse. The roll was shot both ways and
+nothing was built: (a) as built; (b) by a page patch in the shoot script only.
+
+**Payload.** HOVER2 on dev v1.363.0: +183 B gzip (399,379 B). Both on dev v1.382.0 (ROOM1 in): eager 393,337 B against
+dev's 392,626 B, +711 B, the pulse about +540 B of it. On dev v1.388.0 (SLEEP1 in): eager 396,219 B against dev's 395,456 B
+(its deploy log), +763 B with the waker. Final, on dev v1.393.0: eager 396,218 B against dev's 395,456 B, +762 B, 3,782 B
+of room; deferred 580,963 B, dev's own (nothing deferred added).
+
+**Pinned by e2e/journeys/hover-lights.spec.ts** (13 tests). The light is read as pixels: the real frame drawn twice off
+screen, lit and with no pointer, on the glow's ring and along each edge, plus the mark from `shapePath`. The pulse is read
+along the way at one instant, moving only the rest time, which only the pulse reads while lit. The leave is read at 14 set
+instants against the same instants before the mouse came: the focus's own edges change with the clock (48), and two reads
+seconds apart differ by 1, so the threshold is a dash (24). Measured on Mount's page with the mouse on Mount Control: the
+dash sits at 0.12 / 0.50 / 0.87 of the way early, halfway and late in a pulse; nothing between pulses or after the leave;
+the still line lights 176 of 227 points. Mutants, each built into the bundle, each red on its named test:
+| mutant | what it breaks | red on |
+|---|---|---|
+| H1 / H2 | no glow / no edges for the hovered node | the bare map (ring 9 < 20; edges 0) |
+| H3 | `drawerOnly` false | "never selects…" |
+| H4 | no 28 px test | the bare map, the camera step |
+| H5 | the empty map keeps the last hover | the bare map, the leave |
+| H6 | `_hoverLit` without `_pressSelects` | the drawer shut again |
+| H7 | the hovered node wears the mark | an article open (1.255) |
+| H8 | `_hoverLit` without `m` | a phone |
+| H9 | `_pressSelects` without `deckShown` | the drawer open, during a roll |
+| H10 | the name goes 0.5 s after the stop | the bare map, the name step (and "zoomed in…", its premise) |
+| H11 | `_hoverLit` without `s` | Esc out of a roll (and esc-leaves-roll.spec.ts) |
+| H12 | the seat-star box wins over the orb | zoomed in |
+| P1 | the way never stroked | the pulse (0 of 227 lit); reduced motion |
+| P2 | a straight line to any lit node | none with no way (410) |
+| P3 | follows the rest, not the light | during a roll (402) |
+| P4 | keeps the last lit node after the leave | the pulse, the leave (407) |
+| P5 | travels under reduced motion | reduced motion, "nothing travels" |
+| P6 | reversed | the pulse (early dash at 0.867) |
+| P7 | no pause between pulses | the pulse (a dash between pulses) |
+
+P4 and P5 were proven twice. The first leave step was exact, and read 1 on code it does not touch. The second time, P5 was
+first caught by the publish check, which now comes after the pixels. Not covered: a pen (not a mouse); that nothing is
+computed while nothing is lit; the choice among several moves between. Seen, not changed: the edges pass starts at the
+STORED y, not `LY(n)`.
+
+**Runs** (local, under the lock). HOVER2: 55 files touching the hover, the press router or map pixels gave 854 passed and
+12 failed (esc-leaves-roll: a still mouse lit the bare map on leaving a roll, which `_hover.s` now stops). With both fixes,
+35 files gave 616 passed and 1 failed (map-names, which is why the star rule is scoped). HOVER3: 40 files reading map
+pixels or the hover gave 673 passed, 6 skipped, 0 failed; hover-lights passed 13 of 13 on the final bundle; `ci:validate`
+passed 29 of 29. The owner's sheets (local): /home/user/tmp-pw/hover2/ and /home/user/tmp-pw/hover3/, the preview against
+this build from the same seeded start, node and zoom, plus a pulse strip, both roll frames and a 9.8 s webm. Shooting them
+found the star-box and leave faults.
+
+**The map's sleep (SLEEP1, dev v1.388.0).** The map now stops drawing when nothing moves, and the pulse is an
+animation on a map that would otherwise sleep, so it is a waker by name (`hoverpulse`): `_live` while a pulse travels;
+between two the map sleeps with the pulse's own timer set for the next (`_due(t, why)`: `_due` now takes the name its timer
+wakes with, "due" by default); none under reduced motion. The hover-lights journeys run in test mode, where no loop runs,
+so they cannot see this. Pinned in PRODUCTION mode by map-sleeps.spec.ts, claim 15 (11 before dev v1.395.0 took 11 to 14). On Mount's page with the mouse on Mount
+Control, over 3 runs, pulses began at 0.36 to 0.38, 2.95 to 2.96 and 5.56 to 5.58 s after the rest. Each ran 43 to 54
+frames from k 0.01 to 0.99, with 3 or 4 calm frames between two and then sleep, and there were 3 `hoverpulse` wakes. After
+the leave, no pulse woke the map in 5.5 s, and once the pointer's own deadlines passed it stayed asleep for 3 s. Under reduced motion it sleeps with the still way lit. Mutants, each built:
+| mutant | what it breaks | red on |
+|---|---|---|
+| W1 | no `_live` in flight | "each pulse travels its whole way" (frozen at k 0.04) |
+| W2 | no `_due` between two | "a pulse every 2.6 s" (none) |
+| W3 | live between two as well | "asleep between two pulses" (71, 72 frames) |
+| W4 | the last lit node kept after the leave (P4) | "no pulse woke the map after the leave" |
+| W5 | the timer unnamed | "woken by its own name" (`due` 3) |
+| W6 | live under reduced motion | "asleep with the still way drawn" |
+
+W1 and W6 were proven twice: first red at the pulse count and at a bare wait, so the steps were reordered and named. The
+merge's one conflict (the hover label's 0.5 s, now `_within`) keeps HOVER2's rule (named while lit). map-sleeps 21 of 21
+and hover-lights 13 of 13 pass on the merged build.
+
+On dev v1.393.0, for about an hour on this box, the page landed card figures up to a second after the boot's first sleep,
+and each woke the map (a DOM change). That redded claim 1 3 of 3 on dev's own app.src.jsx as on this branch's. Later both
+passed claim 1 and "due" 6 of 6, and this branch both files 34 of 34. It is a timing race on this box, not a property of
+either build, and dev's CI passes it. The pulse's journeys are now proof against it. They start from a quiet page (no frame
+for 2 s), and after the leave and under reduced motion they assert the pulse's OWN reasons (no frame it kept going, no wake
+by its name), not "no frame at all". W4 and W6 were re-proved at those steps, and W1 to W6 are red on v1.393.0.
+
+**HOVER6 (9 Dec 2026): the independent reader's MERGE AFTER FIXES.** The owner answered U272 with b: ship the light, and
+the pulse during a roll comes later. The fixes:
+
+- **M1, a regression against dev: a hovered pair's star could not be reached from its orb.** HOVER2 let any orb within the
+  pick's 28 px win over a label's star box. On the way from a pair's orb to its own star (about 66 px right and 20 down),
+  the pointer passes within 28 px of other orbs, so the hover moved and the label and its star went before the pointer
+  arrived. Measured by walking to the star in 20 steps with a frame between each: 29 of 30 pairs lost on the bare map
+  zoomed in (dev: 0), and 2 of 7 on Mount's page (dev: 1, Elbow Escape from Back, which no version reaches). The reader's
+  rule on its own, that an orb wins only where the pointer is on its DRAWN shape (`_nodeHalfW`), still lost 21 of 30
+  zoomed in, where orbs are drawn large and the way crosses them. So a hover that came from the pair's own orb keeps its
+  box the whole way (`orb`, as dev's box always did), and that pair's box comes first where two boxes overlap. Anywhere
+  else the drawn-shape rule decides, so H12 holds. After the fix: 30 of 30, and 6 of 7.
+- **L1.** The box's hover carries the mouse's rest, and `_hoverLit` keeps the pair lit while the pointer is in its own box,
+  so the light no longer drops while the name stays.
+- **M2, the orchestrator's ruling (a).** At most three pulses per rest (`NG_HOVER_PULSES`). After that the way is drawn
+  still and the map sleeps with the mouse on the node. A new rest counts again, and a window that loses focus draws the
+  way still at once.
+- **L2.** `_hoverLit` re-checks the ruleset mask: flip the ruleset under a still pointer, and a node it no longer draws is
+  no longer lit.
+- **L3, measured in a real browser.** A box mounted under the still mouse left the node lit and pulsing beneath it for 3 s
+  with the map awake: no move comes, only the browser's own boundary events. The wrap's `pointerover` now ends the hover,
+  as a move onto it would; a label's star keeps its pair.
+- **L4.** Two held states over a roll. As measured on dev v1.393.3:
+  - The drawer open: the node lit at once and the first pulse started at 0.35 s. The drawer's look then flew the camera
+    from about 0.45 s, so the light lasted about 0.5 s and the pulse about 0.2 s.
+  - Show on the map: only the shown place (or its other half) lights, and it pulses from where you stand.
+
+  Merged with dev v1.395.0 (PR #513), the first state is gone. There, with the drawer open over a live roll, a press on the
+  map only closes the drawer. A hover's look is not a place shown, and beside a drawer that keeps (`_keepDrawer`) no press
+  selects. Dev's router test is now `_pressSelects`, and the light asks the same rule, so neither state lights any more. Show
+  on the map still lights its place. The test "the drawer open, during a roll" now reads nothing lit, and "the drawer shut
+  again over a roll" went at the merge: nothing is lit beside the drawer over a roll any more, so it has nothing to read. A
+  journey pins the kept drawer.
+
+Pinned by:
+- hover-lights.spec.ts: the walk to the star (20 steps, every step hovered and lit, then its list menu, and a pointer
+  arriving in the box from elsewhere keeps the pair) and the ruleset flip.
+- map-sleeps.spec.ts, in production mode: three pulses, then nothing for 3.3 s and asleep with the node lit; the window's
+  blur; an element under the still mouse.
+
+Mutants, each built:
+| mutant | what it breaks | red on |
+|---|---|---|
+| H9 | `_pressSelects` with `deckShown` again | "the drawer open, during a roll" (lit) |
+| K1 | `_pressSelects` without the kept drawer | "the bare map beside a session's deck" |
+| S1 | the old rule: an orb anywhere in the 28 px wins over the box | the walk, "arriving in its box from elsewhere" |
+| S2 | the box's hover never lit (L1) | the walk, "lit at every step" (0 of 20) |
+| S3 | no rest carried from the pair's own orb (the drawn-shape rule alone) | the walk, "hovered at every step" (lost at step 8) |
+| R1 | `_hoverLit` without the ruleset mask (L2) | "the ruleset flipped…" |
+| X1 | no cap | claim 15, "three pulses per rest" (51 frames after the third) |
+| X2 | the window's blur ignored | "after the blur: no dash" (142 frames) |
+| O1 | the wrap's `pointerover` ignored (L3) | "under the box: no rest, nothing lit, no pulse" |
+
+H6 (`_hoverLit` without `_pressSelects`) is NOT KILLED since the merge. Its pin read the light leaving as the drawer shut
+over a roll, and with the drawer open over a roll nothing lights any more. A rest also keeps its `s` (false where a press
+selects nothing). Every way found for the rule to turn under a still mouse moves the camera (a session deck's look flies
+it), so the 28 px test (H4) ends the light first. The re-check stays, and the spec's header records the non-kill. S1 first
+survived: at its step the nearest orb was the pair's own, so both rules agreed. The premise now asks for a step
+where the pick's nearest orb is another node's, off its drawn shape. P4, P5 and P6, whose text the cap's line rewrote, are
+red again on the pulse and reduced-motion journeys.
+
+**Payload.** On dev v1.393.3: eager gzip 396,524 B against dev's 395,455 B, +1,069 B for the PR, of which HOVER6 is +306 B.
+Merged with dev v1.395.0: eager 396,871 B against dev's 395,776 B (its deploy log), +1,095 B, with 3,129 B of room.
+Deferred 583,080 B is dev's own: its ceiling, 0 B spare, and nothing deferred added. **Runs** (local, under the lock),
+on dev v1.393.3:
+- the six direct files: 169 passed, 3 skipped;
+- the 36 files that read the hover or a seat star: 646 passed, 6 skipped, 0 failed.
+
+On dev v1.395.0, in lock turns of under 20 minutes:
+- hover-lights, map-sleeps and dev's three drawer-press journeys: 42 + 47 passed;
+- the other 35 files that read the hover, a seat star or `_pressSelects`: 629 passed, 9 skipped, 0 failed.
+
+**HOVER7 (9 Dec 2026): the reader's re-check of 765006c0d, MERGE AFTER FIXES.** The version moves to 1.399.0 (R2: dev took
+1.395.0 with PR #513, so 1.394.0 would have moved it back; PR #523's 1.398.0 merges first).
+- **R1 (Medium): in a label's star box the light named the pair while a press selected another node, or nothing.** HOVER6 lit
+  the pair anywhere in its box (L1), but a press picks again on its pointerup with no box: the nearest orb in 28 px, or none.
+  The reader's node probe, on the walk from a pair's orb to its star, found 14 of 21 steps lit where a press selected a
+  neighbour (11) or nothing (3); on a held page that nothing is `_tapBackground`, which closes the page. The ruling: a node is
+  lit only where a press would select it. The box's hover now carries the press's own pick (`p`), and `_hoverLit` gives
+  nothing unless it is the pair; on the star's own button it is (a press there opens the pair's list menu). The hover, the name
+  and the star are unchanged, so M1's reach holds; the label's stretch of the way is dark. A press on a lit label still does not
+  select the pair: that would be new behaviour, the owner's call. The sub-case: a box takes the orb's carry only from a mouse's
+  hover (a touch tap writes one too), and the star button's own `pointermove` keeps a hover already on its pair.
+- **R3 (Low): a 1 px jitter restarted the three pulses.** They count from `_hover.pt`, carried while the hover stays on its
+  node; leaving and coming back starts them again.
+- **R4 (Low), left as ruled:** a click into a clip's iframe blurs the window, so a hover's way is drawn still until the page
+  takes focus again. It errs toward sleeping.
+- **R5:** the stale paragraph above `_pressSelects` went. **R6:** H6 is red in a node unit, `tests/hover_light.test.mjs`.
+
+The reader's probe on this tree: 0 disagreements in each of its four walks (14 of 21, 14 of 18, 8 of 14 and 3 of 9 before),
+and the touch sub-case hovers, lights and presses the same node.
+
+Pinned by:
+- the walk journey, which asks the router at every step (the pick on a pointerup, then `_pressSelects`) and reads lit = press,
+  the star aside, on to a neighbour's orb in the box (the pair hovered, nothing lit, a press selects the neighbour);
+- "Mount's page (a board held)…", a step on the label with no orb in reach;
+- map-sleeps' jitter claim: 1 px every 500 ms for 10 s, then asleep;
+- the unit's four tests.
+
+Mutants, each built (the unit's in node):
+| mutant | what it breaks | red on |
+|---|---|---|
+| G1 | the box's press pick ignored | the walk, "lit only where a press selects it" (Guillotine Setup lit at three steps where a press selects another orb); the unit's walk |
+| L1o | HOVER6's rule back (G1, and the box lit anywhere) | both walks (Ezekiel Choke from Mount lit on its label, a press there selecting nothing); both unit walks |
+| S2 | the star's own button unlit | the walk, its star step |
+| S1, S3 | HOVER6's reach (as before) | "arriving in its box from elsewhere"; "hovered at every step" |
+| J1 | the pulses' clock not carried | the jitter claim (20 pulse starts in 10.7 s); the unit's jitter test |
+| H6 | `_hoverLit` without `_pressSelects` | the unit, "the rule turned under a still mouse" |
+| P4, W2, W3 | re-pointed at the new clock line | the pulse journey; claim 15 (and the jitter claim, W2) |
+
+G1 alone leaves "Mount's page…" green: its label is kept dark by the 28 px test, which now spares the box only on the star
+button. Both layers stay.
+
+**Payload.** Eager gzip 396,982 B: +111 B over 765006c0d's 396,871 B and +1,206 B over dev v1.395.0's 395,776 B, with
+3,018 B of room. Deferred 583,080 B is dev's own. neural.js raw 825,078 → 825,318 B. **Runs** (local, in lock turns under 20
+minutes): hover-lights 16 of 16, map-sleeps 28 of 28; the other 35 files that read the hover, a seat star or `_pressSelects`:
+629 passed, 9 skipped, 0 failed. The Mount's-page walk first failed its premise: Elbow Escape from Back had an orb in reach the
+whole way. It now picks a pair whose way crosses its label with nothing in reach.
+
+## v1.399.1 — legend-search reads the win bar's decision with its premise from one frame; map-sleeps' hand premise is bounded (LEGEND1; 9 Dec 2026)
+
+**The red.** Dev 64f06db2e's e2e-full, shard 2 re-run: legend-search.spec.ts:85 at 768 by touch, red at :102, "past the
+key's 3 s the win bar stays", received away and hidden. PR #513's reader had classified it (L-R3-2): WINBAR1 putting the
+bar away under the reader's column once a page is up, read by a claim that never re-read "the map alone".
+
+**Measured on dev's own build, 768 by touch (a scratch probe).**
+- **No app fault:** no read found the bar away while `_mapAlone()` was true (every probe read asserts it; 0 fired).
+- **At the :102 read the map is not alone, even unloaded.** The opening's card and article are on screen at 3.2 s in
+  every run, with the bar under the column. The bar still showed only because its decision (`updateUiShift`, at the top
+  of a frame) follows a page that came up by wall time one frame later.
+- **CI's red, by its mechanism:** a wall-time pause before the last pump (a loaded runner's gap between two evaluates)
+  lets the page come up first. Dev's read is then red with CI's exact values, 4 of 4; the fix is green, 4 of 4.
+- **The reader's fix as worded is red every time here.** Reading `_mapAlone()` beside the bar pairs a page-up premise
+  with the stale decision.
+
+**What ships (spec-only).**
+- **`barRead`** pumps one frame, then reads three things in ONE evaluate: the decision, "the map alone" and "under the
+  column". It reads the visibility 0.7 s later.
+  - The map alone: the bar STAYS (M3).
+  - A page up: WINBAR1 decides, away exactly where the bar falls under the column. At 1440 it never falls under the
+    column (asserted as a premise), so the 1440 read still demands that the bar stays.
+- **Both messages** carry "past the key's 3 s the win bar stays", the M3 mutant row's claim. No retry; no wait beyond the
+  one frame.
+- **Each run prints which branch ran.** In every run since, both widths took the page-up branch.
+- **`handSettles`** (map-sleeps) is bounded: from the hand first settled to the end of its quiet second takes at most
+  3,000 ms (L-R3-1). Measured 1.00 to 2.26 s over 25 calls, unloaded and loaded, on both builds.
+
+**Coverage kept: PR #513's M3 mutant (the bar away with the key).**
+- **The runner's row** is killed at its claim (1440, :102).
+- **At 768** the :102 read takes the page branch and passes; the free-roam claim "the map alone keeps the win bar" kills it.
+- **At 1440 the free-roam claim kills it too.** Shown in a proof-only copy with the two earlier reads made soft.
+
+**20 runs at 768 by touch under load** (map-cloze-place looping beside it), on the merged build:
+- dev's spec: 20 of 20 green; the branch's: 20 of 20 green, every run on the page-up branch. **The local load did not
+  reproduce CI's red,** so these counts show no regression, not the fix. The red is reproduced by its mechanism instead
+  (the wall-time pause above): dev's read red 4 of 4, the fix green 4 of 4.
+- map-sleeps under the same load: 28 of 28 green, the bound's premise held in every call.
+
+## v1.399.2 — A plan landing with a card open draws Practice again in place, and a mouse press holds the landing until its click (PLAN3; 9 Dec 2026)
+
+**The red.** Dev's own full run on v1.398.0 (64f06db2e) went red in gameplan-study-live.spec.ts :126, ≡ "not attached to the
+DOM" at the spec's `hit()` hop to the list; the re-run passed it; the hover PR's run (on the same dev) went red on :126, :219
+and :240 the same way. 4 reds in 3 runs of the file on CI.
+
+**Classified first (app × spec), by a real-time probe** (scratch: plan3/probe-taps.spec.ts; the study spec's own setup, the
+Mount review debt, the planner loaded first; CDP CPU 4x from the press on, no clock pumping):
+- the trace: PLAN2's value landing (`ready` → `_practiceValueLanded` → `_practiceAppend` with the plan taken back →
+  `renderSession`) came 1 to 9 s after the open (390x631: 2.4 to 4.7 s; 1440x900: about 9 s at 4x, 2 s at 1x) and made the
+  whole page again: Session details, the button and the refresh in `_masterSkeleton`, ≡ in `_masterMode`, 70 to 400 ms apart
+  inside one long task;
+- held presses, the landing let go mid-press (the "straddle"): a MOUSE press on ≡ lost its click 6 of 6 (1440x900): the latch
+  that owes a landing to a press in flight (`_panePress`) was false right after the press, because the press's own focus move
+  fired an element's `blur`, and the latch's lifters listen for `blur` in the window's capture phase, where every element's
+  blur passes (v1.230.1 added it for the window's blur). A FINGER moves focus at its click: 6 of 6 answered;
+- 100 ms taps spread over the landing window: 0 of 24 lost on dev, none of them straddling the landing; on e572de552 (before
+  PLAN2) 0 of 24 lost and ≡ never replaced: nothing drew the page again after the open.
+Verdict: APP FAULT (a mouse press on ≡ held across the landing is lost); the spec's multi-step read (visible, enabled, scroll,
+the point's element) meets the same redraw with no press at all, which is why CI saw it first.
+
+**The fix.**
+- `_practiceAppend`: a plan landing on the page draws it in place whenever the page is on screen: DRAW2's refill (v1.300.1,
+  until now only on the list as it opened) with a card open too, the card opened again by `_practiceReopen` (the L2 block
+  `_renderPractice` had, now one helper for both draws). ≡, the button, the belt, Belt lessons, More new cards and Session
+  details' summary stay the elements they were, and so do the place rows while the set of places is the same. New after a
+  landing: the session's cards and the queue, what Session details holds ("Why these decks?", Refresh plan, the study
+  panel, whose search loses its focus), the place rows when the set of places changes, and the open card's ‹ Show ›. A
+  press on those is kept by the press latch alone (PLAN4's correction, below: the first wording claimed more).
+- the press latch's `blur` lifter releases on the window's own blur only.
+
+**The journey** (e2e/journeys/practice-landing-press.spec.ts, new). Its first draft booted the order fixture and went red at its
+premise on dev: that player's plan never prices a value (`value.status` "unused"), so no landing comes. It now opens on the
+study spec's own player (a fresh record, two Mount cards due today, the planner loaded first), measured first: the value is
+"pending" at the open in all four cases (both sizes, moves known or not); a fresh player opens on the cloze, so the journey
+marks the plan's moves known (`knowsPlanMoves`) and answers classic, for a card with its Show. A held press ends on the
+landing itself: a count on `_practiceValueLanded` that calls straight through (no rail, no clock).
+- dev 8001486ec: 4 of 4 red, each at its claim (all six controls new elements at both sizes; no list; no answer)
+- the fix: 4 of 4 green
+
+**The study file, 20 times a size** (gameplan-study-live.spec.ts, 4 tests, `--repeat-each=20`, local, under the shared lock):
+
+| tree | 1440x900 (mouse) | 390x631 (touch) |
+|---|---|---|
+| e572de552 (before PLAN2), x10 | 0 of 40 red | (not run) |
+| dev 64f06db2e (PLAN2) | 63 of 80 red (:126 17, :219 13, :240 18, :254 15; 40 "reachable" false at :39, 23 "not attached" at the scroll) | 1 of 80 red (:254, "not attached") |
+| the fix (on dev 8001486ec) | 0 of 80 red | 0 of 80 red |
+
+A detached element measures a zero rect, so "reachable" false at :39 is the same redraw as "not attached" one step later.
+
+**Nearest files on the fix** (the latch, the redraw or ≡: plan-start-standing, practice-card-first, practice-tap-plan,
+practice-order, practice-mix: 66 passed, 1 skipped by the spec's own rule at 390 touch; practice-page,
+share-list-hydration-press, share-mobile, master-cloze, session-scroll, master-list, map-cloze-place: 119 passed). Units:
+practice_page, gameplan_study_host_app, page_listeners, gameplan_runtime, hover_light: 50 of 50. The unit harness stubbed
+`renderSession` alone as the page's layout, so 15 practice_page tests met the real `_practiceRefill` on a stub list
+(`s.rows.replaceChildren is not a function`): the harness now stubs the in-place draw as a layout too, and R409's
+"laid out again, once" also reads that it was in place.
+
+**Mutants** (scratch plan3/mutants_p3.py: each built into the bundle and run against the whole journey, the file restored byte
+for byte after each (cmp), the clean bundle rebuilt last, rc 0):
+
+| mutant | the journey | units |
+|---|---|---|
+| LA: a landing with a card open draws the whole page again (`s.list &&` back) | 1 red at both sizes; 2 and 3 green | practice_page R409 "laid out ... once" in place: red (1 of 16) |
+| LB: an element's blur lifts the press latch (the window's capture `blur` on any target) | 3 red; 1 and 2 green | (not run) |
+| dev 8001486ec (both) | 1 (both sizes), 2 and 3 red | |
+
+2 is red only with both faults, as on dev: with LA alone the latch owes the landing to the press, which lands first; with LB
+alone ≡ is kept in place.
+
+**PLAN4: the reader's lows on #525 (verdict MERGE, no High or Medium), one push.**
+- L1: the journey could pass without its hold (a landing in the 50 to 100 ms between the premise read and the press, or
+  between the premise and test 1's second evaluate). Now each held press asserts `landings` 0 right after `mouse.down()`,
+  test 1's controls are taken in the same evaluate as the premise read, and test 2 polls `value` to "ok": the plan is
+  taken after the press (≡ is not a touch). Mutants LA and LB re-run on the new journey, each red at its claim and never at the new hold checks: LA at test 1, both sizes
+  ("each control is the element it was before the landing"), and practice_page's R409; LB at test 3 ("the press on Show
+  showed the answer"); the fix 4 of 4 green.
+- L2: the latch has no expiry (v1.198.2's "a lost pointerup only defers the repaint to the next release anywhere; nothing is
+  dropped", deleted by v1.230.1, is back at the definition with every lifter and what waits). `dragstart` is a lifter now.
+  Probed (headless Chromium, 1440x900, a mouse, no throttle): a native drag of a Your-lists row: pointercancel 2 ms after
+  dragstart lifts the latch; the study panel's `<select>`: pointerup and click reach the page (latch down at 37 ms; a
+  keyboard choice then lands); the drawer's scrollbar (scrollbars shown): the press sets the latch, its pointerup lifts it
+  (126 ms). None stuck past the next press; a headed popup and other browsers not measured. Seen beside it: a job owed with
+  the pointer resting over Explore's list waits for the pointer to leave (`_afterPress`'s hover hold, by design). Chromium's
+  pointercancel makes a real drag unable to show the new lifter, so lists-drag's new test stops that pointercancel in the
+  window's capture phase (registered before the app's listeners) and counts it: the drag is real, and only dragstart can
+  lift the latch. Mutant LD (dragstart out): red at the claim ("the drag began: the press is over"), past both premises (the item in the
+  hand over Guard; the browser's pointercancel came and the app never heard it); lists-drag 7 of 7 green on the fix. Its first
+  draft ended the drag without lists-drag's two small moves at the target and went red at its premise on the fix too.
+- L3: the comments and the PR body named more elements as kept than are; they now say what stays, what is new, and that a
+  press on the new ones is the latch's to keep.
+- L4 (known, not this PR): `_practiceRefill` repeats `renderSession`'s card reset and `_renderPractice`'s empty line, a
+  question answered in two places (§6.5), since DRAW2.
+- L5 (known, not this PR): `ready` → `_refreshGameplanUI` on an empty session and `hydrateDecks().then(_paintGameplanProgress)`
+  rebuild the place rows through `ngMasterSync` without asking the latch; any landing in list mode moves the study form and
+  drops its focus (since DRAW2; since #523 it can come 1 to 9 s after the open).
+- DEV 2018450c0'S TWO SHARD-3 REDS (e2e-full, 10 Dec; the orchestrator's ask, 14 Dec): neither is #525's; both are SPEC faults,
+  and both specs are fixed here. Each red test 20 times at its size, dev 2018450c0 and this branch: plan-start-standing :321
+  (1074x796, mouse) 0 of 20 and 0 of 20; map-row-way :239 (1440x900, mouse) 0 of 20 and 0 of 20. Classified by forcing each
+  mechanism, the same on both trees (#525 touches neither a hand's order nor More's price):
+  - More twice (:321). More's price starts when ≡ shows the button. The spec pressed twice by two awaited presses, ~550 ms apart
+    at 20x CPU, and the price landed 78 to 114 ms after the second (10 runs, both trees). On a slower runner it lands between
+    them: the first press is answered (ten decks, the first open) and the second falls on the card ("both presses landed": 1).
+    Forced, 200 ms between the presses: 2 of 3 red by mouse, as in CI. A second press after the answer is lost 8 of 8 on both
+    trees (it lands on the belt line, inert); held down across the landing it is kept 8 of 8 on both (the latch holds the answer
+    to its release). Nothing in the app covers the gap between two presses, and nothing it does there is wrong. Fix:
+    `doublePress` sends one batch of input events: 0 of 6 red in the probe (the two presses 30 to 40 ms apart, both pending),
+    then :321 40 of 40 green (20 a size) and the whole file 13 passed (1 skipped by its own rule: the 100-decks test runs at one
+    size). What is left is the first press's own margin: a 300 ms wait before the batch loses it by mouse (3 of 3), at its named
+    premise, not silently.
+  - map-row-way (:239). The setup dealt each place's hand BEFORE staging the roll, so the order read wherever the root intro's
+    roll stood (`optionsFor` ranks by `moveEdge`/`moveChance`: the opponent at `currentPos`, momentum, the position bonus, the
+    roll's ai-skill draw), and the sixth at Mount, bottom, seeded "remembered", was Bridge and Roll from 115 to 133 of 133
+    stands and Trap and Roll from Mount from 0 to 18. The cloze opens the same each run, Trap and Roll third, under the press
+    that opened it; seeded remembered, the bar under the pointer is solid and the premise false (CI's page showed exactly that).
+    Probed with the intro's roll staged at Mount or Crucifix, bottom, before the deal: 4 of 4 red; Back Control 2 of 2 green.
+    Fix: staged first, then dealt: forced onto Mount, bottom and dealt there, the original 1 of 3 and 1 of 4 red (there the seed
+    also turns on the roll's ai-skill draw), the fix 3 of 3 and 4 of 4 green; at the staged stand the hand at Mount, bottom is
+    the same for every ai skill a roll can draw (0.06 to 0.20, 29 values, 3 runs: Bridge and Roll sixth); :239 20 of 20 and the
+    whole file 9 of 9. The cloze sorts by the ruleset's static hand table (`_ratingGame`), so its order never moved; only the
+    seed did.
+  - Not changed: map-cloze-look.spec.ts and map-cloze-place.spec.ts deal before staging the same way (nothing of theirs red;
+    which move they seed remembered varies the same way).
+
+## v1.399.3 — The app bundles build at esbuild target es2020 (ES2020, 14 Dec 2026)
+
+The build rewrote every `?.` and `??` into longer code because seven bundles were built at `es2019` (four in
+`neural/build/build.mjs`, three in `game-bundles.mjs`). Four builds were already at `es2020`: the model worker, the study host
+and worker, and the worker core. Now all eleven are at `es2020`, and `build.mjs` states the floor once at `NG_BUNDLE_TARGET`:
+Chrome and Edge 80, Firefox 74, Safari 13.1.
+
+**Nobody below that floor loses the app.** The app's loader, `variant.inline.ts`, shipped in `prescript.js` and bundled by
+Quartz with no target, has used optional chaining since v1.54.0, so such a browser cannot parse it and is shown the static
+article. In a browser, with them removed before boot:
+- `replaceAll` and `Object.hasOwn` are not needed to boot or to play a roll (`replaceAll` escapes the challenge reward card;
+  `hasOwn` serves a list's order and due rows, and the practice planner);
+- `replaceChildren` already runs at boot (the landing card's deck, and the reader).
+
+**Payload** (dev v1.399.1, then this): eager gzip 397,611 → 394,308 B (−3,303 B); eager raw 1,516,010 → 1,507,564 B;
+deferred raw 586,531 → 582,552 B (−3,979 B; its ceiling is unchanged). `tests/build_target.test.mjs` fails naming the file and
+line of any app build at another target or none, and below 11 builds read; four mutants (a target back to es2019, a target
+removed, the constant changed, the worker core's target) are red.
+
+## v1.400.0 — Master the game is a card laid over the sidebar: Show, then ›; the page follows the card (the owner's design lab, 3–4 Dec 2026, patches #38–#82); an empty frame before its first card, the ✕ folds it, and the trim
+
+**Its version.** v1.400.0, built in two rounds (after the reader, v1.366.0, and the belt branch, v1.367.0, on dev v1.363.0,
+merged in, never rebased), renumbered v1.372.0 on dev v1.369.0 and v1.400.0 on dev v1.399.0 (the lab released, 9 Dec 2026),
+each merged in the same way. Every round carries "v1.400.0" in the code, the specs and the paragraphs below (they said
+v1.372.0 until the second renumber): the paragraphs before the section "v1.400.0, on dev v1.363.0" are its first round, that
+section the second, and the section "v1.400.0, on dev v1.399.0" at its end the third.
+
+**His words.** "translate these changes into actual worktree implementation to PR into dev", then "make these effects actually
+work, not just mock data". The lab's patches (an old build, v1.303.0, with injected CSS/HTML/JS) are the visual spec; this
+entry is the practice card's area (build agent C). The goal slab and the account row are another agent's (B).
+
+**What a player sees.**
+- Opening Master the game no longer takes the sidebar over (#38, #71). The sidebar keeps the view it had (the list or a page,
+  its scroll, its search), dimmed to opacity .14 and saturate .3 (#66), and the card lies over its lower part. The head keeps
+  the BJJGraph logo (#65; "‹ Master the game" since v1.276.0). A press on the dimmed part, or on the head, folds the card.
+- The first card is open at once. No places list, no ≡ (#43, which takes PUX1's list button away; the list still shows where
+  a door asks for it, through `_masterList`), no belt block (#45), no peek of the next place (#55), no divider, no tallies (#76),
+  no "Shares cards with N other decks" (#74). A dark sheet, #0b0d18 (#58), with even 26 px sides (#79). "New" is quiet gold (#47).
+- Each card says what it is: "Multiple choice", "Flashcard" or "Guess the moves" (#53, #60).
+- Guess the moves (#50, #52, #72, #77, #78): the real answers are drawn from the start, blurred 5 px, out of the accessibility
+  tree and not selectable; the prompt is "Can you guess these N moves / from <place> <side>?". One action at a time: Show, then
+  ›. Space after Show is "Try again": the answers blur again and the card owes another look. › (or →) grades every asked move
+  had, through the app's one writer (`ngClozeDone` → `_gradeMoves`), unless Try again was pressed, then none had. A card never
+  shown is left ungraded. Show changes only the blur and the highlight. A card met again (←) is hidden again, with Show / Hide
+  on Space, a view that writes nothing. Retired with it: the bars, the "Had it?" toggles, Done, Next, the Undo line, the
+  "back on Tuesday" times (L2, U198–U204; `ngClozeBack`, `ngClozeSay` and their units).
+- Multiple choice (#54, #73, #75): no white frame, no dots; the question fits 2–3 lines and each answer one line, by measured
+  fitting (`ngFitCard`: the question 17 → 13 px, the answers one shared size 14 → 11 px, read from the laid-out boxes). Once
+  answered, the middle button goes and › leads (#59, #60: no "Next card").
+- The action is an outline pill (#69); the one solid action leads, the rest are quiet (#59).
+- Only ← → change the card (#61). ↑ ↓ no longer page practice (L2 item 12's ↑ ↓, newer word wins); a deck study keeps them.
+- The page follows the card (#48): the address and the title become the card's place (history replaced, not pushed), the
+  camera glides there (PUX1's `_cardLook`, already on dev), and the article and the landing are put away
+  (`_putReaderAway("practice")`, a new value of the free-roam latch; its backstop keeps it). On a computer a pill reads
+  "Show article ⌄" / "Hide article ⌃" (#49). After the fold the article stays away until you go somewhere else; the address
+  and title go back to where you were.
+- In article view the page behind dims too, all but the position in play (#82).
+- Adapted beyond the lab, where it never went: the card is alone from its first paint, before the planner's chunk lands
+  (`_masterMode` hides the belt block and the slim line in the drawer: P1-A at 390×631 found the answers under the bar);
+  the open place's row drops its gold tally with its count (#76); the session's end card stays, with "More new cards"
+  under it, compact (no 🎉, tighter pads) so both stand whole in the 390×631 card (P1-C); the hand is put away with the
+  landing, so the journeys of a move played beside an open card or cloze are retired (#48); a row in sight is a Tab stop,
+  so the keyboard still lights its way (L2b S4; its Had it? toggle went with #52).
+- Found and fixed on the way: the rules that reach outside the drawer (#48, #49, #82) first hung on an `html:has()`, which
+  re-styled the whole page on every map frame (a camera flight ran twenty times slower: early-presses.spec.ts); they hang
+  on one flag now, `<html data-practice-card>` (`ngCardFlag`, from `ngMasterCard` and `_layoutPane`). A tap on the map
+  that brings the drawer back no longer folds the card with its own click (only a press that began on the drawer folds).
+  A session kept across a page's own landing keeps the page's address for its fold (the card owns the address bar). The
+  article stays away after the card, its game does not: a page's reader holds the running roll's hand, so once no card is
+  open (Esc, the fold, the list) that hand is in sight and playable (`data-reader-practice`; the lab's latch hid it too).
+
+**The seam with the goal slab (agent B).** The card is anchored in ONE place: the drawer becomes a grid while practice is
+open (challenge-ui.css, `.ng-drill[data-practice-page]`), and the card's sheet and its navigation sit in the rows just above
+`.ng-acctwrap` (row 5). On dev that is the account row; on B's branch the slab lives inside it and marks itself
+`data-practice-slab`, and the card's foot then meets it square. A press on the slab folds the card through `drawerHome`: the
+drawer's own click, in its capture phase, takes it before the slab's own press (the lab's `.mxr7-go` fold, scoped to the
+drawer and to the named attribute). The slab's owner sets the attribute; on dev nothing carries it yet.
+
+**Owner decisions reversed (each cited at the code and in the pinning spec):** U135 a / U169 c (the brand names Practice) by
+#65; PUX1's ≡ and peek by #43 and #55; PUX1's belt line on top of a card (the owner, 1 Dec) by #45, on the card only (the
+list keeps it, v1.400.0's PRACTICE-R1 below); L2's bars, Had it? and
+Done (U198, U201 b) by #50 and #52; L2 item 12's ↑ ↓ by #61; v1.276.0's "‹ Master the game" by #65.
+
+**Runs and bytes.** `npm run test:units`: 2,160 passed, 0 failed. `@curated` (local config, 2 workers): 63 of 64; the one red
+is bundle-version's stamp, because the copied site's postscript.js was built at v1.357.0 (a site build of this branch stamps
+v1.400.0). The practice journeys were run file by file; their reds were adapted to the card, then rerun green. One exception:
+practice-order's "warms up in slices" (50 ms bound at 4× CPU) is red at 64 to 99 ms, and as red on dev's own bundle at the
+same hour (77 ms, load average 9 to 10). `npm run ci:validate`: 27 of 29 steps; the two reds are actionlint, which is not
+installed on this seat. Eager gzip 399,267 B (dev 398,693, +574); deferred raw 590,936 B (+1,051, all gameplan.js; the
+ceiling raised in its own commit).
+
+**v1.400.0, on dev v1.363.0 (7 Dec 2026).** dev v1.363.0 merged in (a merge commit, no rebase, no squash). Then the answers
+U266 a, U262 a and U264 a (the trim):
+- **The empty card frame (U266 a).** In the half second before the first card (the planner's chunk, then a new deck's cards)
+  the drawer showed the owed cards' list, then "Loading 8 cards…", then the card: three sizes in a row (346, 185, then 315 px
+  at 1440×900, read frame by frame). Now, at once, the card's own sheet and bar stand where the card will be, empty,
+  `aria-busy="true"` (app.src.jsx `_paintFrame`, `s.frame`); the first ask drawn whole fills them and nothing moves. To make
+  that possible THE CARD HAS ONE SIZE ON A SCREEN: the sheet is 452 px tall (the lab's six-move "Guess the moves" at
+  1440×900), or the whole room on a short phone; a longer card scrolls in it, a shorter one leaves its lower part empty (a
+  change of look the owner may want to see: one line of challenge-ui.css takes it back). The frame's lifters, the complete set:
+  the first ask drawn whole (`ngMasterCard`, which then gives the ask the focus its open gave, a cloze's host or a card's
+  row: it cannot land on a hidden frame, so Space worked only after a click, found by practice-card-over.spec.ts and
+  practice-page.spec.ts's P1-E), no card to open by itself (`ngMasterPaint`), the list asked for (`_masterList`), the planner
+  failing to load, and 3 s (`openPlanSession`; `_unframe`: then the page as it was, the list and its button). Pinned by
+  practice-card-frame.spec.ts: 1440×900 by mouse (a returning player, a cloze) and 390×844 by touch (a new player, a deck's
+  card), each box read at every change of the drawer from the press to the first ask, within 1 px, and no text before it,
+  then Space; and the 3 s lifter. Five mutants, each red where its header says. The journeys that hold the planner and pressed
+  the list at once (master-list.spec.ts DRAW2, practice-card-first.spec.ts R1-1, practice-page.spec.ts's door for P1-A cold,
+  P1-D and P1-F) now wait for the frame to give way first, 3 s, as a player does.
+- **The ✕ folds the card (U262 a).** While a card is up the drawer's ✕ is the dimmed part's fold, the same path
+  (`drawerHome` from the drawer's own click capture, `_foldDown` and the keyboard's detail 0 included): the card folds, the
+  session ends as the dimmed press ends it, and the drawer stays open on what it showed. Named "Fold the practice card" then,
+  "Close panel" otherwise. practice-card-over.spec.ts, test 6 (its mutant red). Six journeys closed the drawer with one ✕
+  over a card and now press it twice (practice-page.spec.ts P1-E, practice-order.spec.ts's goal dot, challenges-ui.spec.ts's
+  keyboard close, corridor-reach.spec.ts's View Collection, path-visit-telemetry.spec.ts's corridor visits; master-list.spec.ts
+  L1-R1b, whose ✕ no longer keeps the session behind a shut drawer: only Esc does, the finding's own path).
+- **The fold keeps the closed map's mark** (BGCLOSE-R1, F2). Since v1.400.0 the card makes its place the address (`ngCardPage`,
+  a replace on a new path), which drops the entry's `ngMap`, so the fold's way back (`_exitStudyTo`, a replace of the origin)
+  put "/" back without it: map-press-closes-page.spec.ts's "Master the game and its Back on the closed map keep it closed" was
+  red at both sizes on this branch. The session's origin now keeps the mark and the way back writes it again.
+- **The seam is `[data-goal-slab]`** (it was `[data-practice-slab]`): the belt branch's slab (v1.367.0) carries that
+  attribute, so a press on it folds the card, and the bar gives up its bottom corners over it. On this branch, with no slab,
+  practice-card-over.spec.ts test 7 lays a stand-in carrying the attribute in `.ng-acctwrap` (its mutant red).
+- **The trim (U264 a): eager back within this branch's share (+100 B gzip on dev v1.363.0's 399,196).** The frame put the
+  branch at +771 B eager (scratch builds of `neural/src`, gzip -9 of neural.js + neural.css, against dev v1.363.0's). Each
+  move measured alone, in order: (1) the confirm's Undo, which v1.400.0 took off the card (#52) and so left with no caller:
+  `_ungradeMoves`, the journal's `unjournal` and `journalMark` (progress-owner.src.js), and the cloud push's hold while an
+  Undo was offered (`_undoHold`, `_undoEnd`, `_undoRelease`, `_undoHeld`, read by `_pushCloud`, the drawer's close and a
+  hidden tab), with `_gradeMoves`'s bookkeeping for it: −627 B eager, −96 B deferred; a confirm's save now pushes as every
+  save does (tests/progress_owner.integration.test.mjs, a new test and its mutant; the Undo's own tests left, listed in that
+  file and in tests/master_cloze.test.mjs); (2) three lines the card had hidden since v1.400.0: the key legend under the card
+  (#54, #74), the drill head's belt line (`[data-practice-belt]`), and `.ng-mdock > button` (the ≡'s, #43): −151 B eager,
+  −21 B deferred (practice-page.spec.ts read the legend and the belt line hidden, and now pins that neither is drawn);
+  (3) eager rules the card's look overrides (`.ng-practice-cards`' rule and its `--practice-belt`, the practice page's
+  `[data-mini-deck]` and `[data-mini-q]`): −52 B of CSS, and +71 B of neural.js from the minifier's renaming, so +19 B in all;
+  kept, since what it takes away is dead. Not moved to the deferred bundle: that costs about three times the gzip it saves in raw bytes,
+  against 673 B of deferred room in this branch's share.
+- **Stored keys.** None new, none changed. The cloze's confirm writes the progress record's `moves` rows through the one
+  writer (`_gradeMoves`, as on dev), the journal of undelivered answers through `journal` (as on dev); what left is the Undo's
+  own rewrite and removal of that journal key (`unjournal`), which nothing called. Not storage: the card's place is the
+  address with a replace carrying `ngNode` (v1.400.0, `ngCardPage`), and the fold writes the closed map's `ngMap` back.
+
+**Runs and bytes (v1.400.0).** On the committed tree, built with `npm run dev:neural:app` (stale worker cores removed), every
+browser run under the build lock with the local config and two workers. Units (`npm run test:units`): 2,160 of 2,160.
+Playwright: the fourteen practice journeys (master-list, practice-card-first, practice-page, practice-card-frame,
+practice-card-over, practice-drawer, practice-mix, master-cloze, practice-order, srs-due, sidebar, gameplan-learning-loop,
+map-cloze-look, last-rolls-places, 238 tests) and the 32 other specs that open Master the game (340): every red above fixed
+and run again green, except last-rolls-places "back from Practise here to a past roll's state", red on dev v1.363.0's own build as
+often (2 of 6 there, 1 of 6 here, the same assertion: a deck's hydration redraws Last rolls after the fold, and the row the
+fold's own draw remembered is spent; not this branch's). practice-card-frame.spec.ts's F4 built and run: red at 1 and 2.
+`@curated`: 63 of 64; the red is bundle-version.spec.ts, whose stamp is the served postscript.js of the last full site build
+(1.357.0; a seat does not run `npm run build`). `npm run ci:validate -- --keep-going`: 27 of 29 steps; the two reds are
+actionlint, not installed on this seat. Eager gzip 399,197 B (dev v1.363.0 399,196, +1; this branch's share +100); deferred raw
+591,788 B (+1,327, all gameplan.js; the ceiling set to the measure in its own commit); the first hand 451,771 B gzip, its core
+418,722 B (the branch as merged, before these answers: 451,789 and 418,740).
+
+**PRACTICE-R1 (7 Dec 2026; the branch's independent reader, one finding fixed here).** THE LIST'S BELT LINE KEEPS PUX1'S
+LOOK. v1.400.0's rewrite of the card's look (`ngMasterLookCSS`, master-list.src.js) dropped every `[data-master-top]` rule
+with the belt line on top of a card (#45). The list still draws that line (a corridor door such as View Collection or Belt
+lessons, the day's goal met, the planner cold), so it fell back to the drawer row's inset (helmet.html `.ng-dr-rank`, 41 px
+left for an icon this page has not, 12 right): its box ran from 70 px against the button's 29 at 1440×900 and 390×844, the
+misfit the owner named on 1 Dec ("left and right margins or padding smaller than the next or previous elements which fits
+strange"). The rules are back, deferred with the rest of the look, at dev's PUX1 values: no side margin, 12 px under, the bar
+at .75, the number 12 px, the line 11.5 px and muted. Pinned by practice-card-first.spec.ts "as it opens…": on the list the
+belt line's left and right edges are the button block's (`[data-master-cta]`; the list shows no count line, so dev's
+reference, the count line, could not serve). Red at both sizes on ad23006b0 ([70, 301] against [29, 313] at 390×631;
+[70, 318] against [29, 330] at 1440×900), green after. NOT COVERED: the line's quieter type is not asserted.
+Runs: practice-card-first 21 of 21; master-list, master-cloze, practice-page, practice-card-over, practice-card-frame,
+belt-row, belt-meter, belt-worn, save-lines 114 of 114; units 2,160 of 2,160. Bytes: eager gzip 399,197 B (unchanged);
+deferred raw 592,086 B (+298 B, gameplan.js 74,614 → 74,912 B; +1,625 B on dev v1.363.0, the ceiling set to the measure in
+its own commit); the first hand 451,771 B gzip, its core 418,722 B (unchanged: gameplan.js is not in it).
+
+**v1.400.0, on dev v1.399.0 (9 Dec 2026).** The lab released (Cobbler, 9 Dec 2026: practice first, as v1.400.0). dev v1.399.0
+(8001486ec: the reader #513, the standing-start plan #523, the hover light #511) merged in (a merge commit, no rebase, no
+squash), the version renumbered in its own commit, then Cobbler's Q4 a, the merge's seams in the specs, route 4 and the inert
+sidebar:
+- **The merge.** Eight files in conflict, each resolved from both sides. app.src.jsx `setDeckOpen`: git rerere replayed a
+  recorded resolution, checked hunk by hunk against both sides: dev's `applyDeckVisibility(keepLit)` (a close from a press on
+  the map keeps what lit it) with this branch's `this._czSync()` alone (`_undoRelease` left with the confirm's Undo, U264 a).
+  practice-page.spec.ts's `door`: the frame's wait (U266 a), then dev's `planSettled` (#523 M1). The archive: dev's entries
+  v1.373.0 to v1.399.0 first, byte for byte, this entry last. budget_docs.json: dev's whole (Q4 a). budget_site.json: dev's
+  note and deferred ceiling, measured again below. build_fingerprint.json: dev's, re-seeded as the last commit. package.json
+  and the lockfile: dev's 1.399.0, then 1.400.0. No caller of the Undo's removed code (`_undoRelease`, `_undoEnd`,
+  `_undoHeld`, `_undoHold`, `_ungradeMoves`, `unjournal`, `journalMark`) is left in neural/src, e2e or tests, and dev's new
+  code names none of the identifiers this branch removed. #523's seams, read where both sides met: the late swap of an
+  untouched session (`_practiceValueLanded`) and More priced when first in view (`_practiceMoreLanded`) run beside the card
+  unchanged; the page's door waits for the frame, then for the plan to settle.
+- **Q4 a.** docs/Neural.md fits dev's 74,017 with no raise: this branch's +5,000 (to 79,017) and its note did not come
+  through the merge, and its own lines were trimmed: Practice's paragraph is two lines, the ≡ sentence it replaced is gone.
+  74,015 of 74,017 with route 4's words. CLAUDE.md 39,592 of 40,000.
+- **The served wire (found this round, no code).** `npm run dev:neural:app` refreshes the served app and its MDP, not the
+  wire beside them: `regenerate_neural_data.py` writes source/quartz/static/neural, and this worktree's source/public copy
+  was a site build of 4 Dec (689 files different, graph-data.json still `links`, before ROOM1's `linkRuns`). The first three
+  slices below ran on it, and the payload gate measured it (eager 401,807 B: graph-data.json alone +4,221 B gzip). Copied
+  across (`cp -a source/quartz/static/neural/. source/public/static/neural/`, no file on one side only); every run and figure
+  from slice C on is on the current wire.
+- **The merge's seams in the specs (STALE SPEC; each old claim run first on the merged build, red, then restated).** PLAN2's
+  journeys (v1.398.0) were written for PUX1's ≡ and the cloze's Done, which this branch took away (#43; #50, #52).
+  plan-start-standing.spec.ts: its press helper opened the list with ≡ (red at all four 1074x796 tests, 240 s waiting for a
+  button no longer drawn) and graded a cloze with Done; now the card's title (route 4: the place's row, a cloze's ⌄, or the
+  open deck's own row) and ›. gameplan-learning-loop.spec.ts "the defender row, opened" read the reason paragraph visible;
+  the row More opens is a card now, which draws its one ask and no reason line: the claim is that row opened (its card), its
+  role and the comparison's reason unchanged. challenges-ui.spec.ts's two keyboard tests reached the list through
+  `masterList`, which now waits for the plan to settle (PLAN2), under the test's paused clock: red at 240 s at both entries;
+  the keyboard's own way is back, as dev's ≡ was: Tab to the card's title, Enter. practice-card-frame.spec.ts test 2: since
+  PLAN2 a new player's day one opens on standing's moves (U270 a), so its first ask was "Guess the moves" (red at "the first
+  ask is a deck's card"); with standing's moves alone marked known the next place's moves came first; its player now knows
+  every seated move (as `knowsPlanMoves` marks them, without the planner, which the test holds), so a deck is asked and test
+  2 keeps the deck's own path (F3, F4).
+- **Route 4: the card's own title unfolds the list** (MEDAL-LAB's recommendation, from the routes critic's missed route;
+  Cobbler, 9 Dec 2026: "do not decide it and do not wait for it: build the route you recommend"). Since #43 an open card had
+  no way to its list (Compare practice choices, Session details & queue, the places, More new cards, Belt lessons) until the
+  day's goal was met. The open place's row, the card's header (#55), is now its disclosure: a quiet ⌄ (the › turned, 18 px)
+  after the place's name in the bar's ink #8f98b5, no border, `aria-expanded="false"`, named "<place>, <side>: show the
+  list". Its press (mouse, touch, Enter or Space) is `_masterList`: the card folds back into the list it came from, that row
+  in place, the session and every answer kept (a shown card stays ungraded and owed, the day's count unmoved), and the focus
+  is on the list's Start/Continue. A "Guess the moves" card hides the header (#78): its place line carries the same ⌄
+  (master-cloze.src.js `.mx-unfold`, drawn, so the line's words are unchanged and master-cloze.spec.ts's "from Mount Bottom?"
+  holds). A card no place row heads (a deck More new cards opened, a loose card) is headed by its deck's own open row, whose
+  › is already turned down and whose press did nothing in practice: it is that card's title (found by
+  plan-start-standing.spec.ts's "after 100 decks": the place's title alone left that card with no way back to More). One
+  capture listener on the drawer's list (`ngMasterUnfold`, master-list.src.js), ahead of the rows' own press, which would
+  open the same place again. The bar stays ‹ Show › (#43), the fold one press (U262 a). Presses from the open card: 1 to the
+  list; 3 to "Compare practice choices" (the title, Session details & queue, Refresh plan).
+- **The dimmed sidebar is inert while practising** (the routes critic's finding). It took no pointer (challenge-ui.css), but
+  its controls stayed Tab stops between the head and the card, a dead "Master the game" row among them. `ngCardFlag` sets
+  `inert` on the explorer's tools, its list and the dossier with the page's marker (asked from `_layoutPane` after each
+  toggle of it; written only on a change), and lifts it with the marker. `inert` hit-tests as pointer-events:none, so a press
+  on the dimmed part still lands on the drawer and folds the card; the head (the logo, the ✕) keeps its presses. From the ✕
+  the next Tab stop is the card's title; Shift+Tab from the card is the title, one press.
+- **Pinned** by practice-list-route.spec.ts (new, 9 tests): the title at 1440x900 by mouse and at 390x631 and 390x844 by
+  touch (its look, its name and state, the bar unchanged, one press to the list with the row in place and the focus on
+  Start/Continue, the session and records kept, then Compare in 3); a shown card left by its title stays ungraded and owed
+  and the fold is still one press on the dimmed (inert) part; the keyboard at 1440x900 (Enter) and 390x844 (Space): from the
+  ✕ the next stop is the title, the sidebar inert, Shift+Tab from the card is the title, the key lists, Enter on Start opens
+  a card, the fold gives the sidebar back; a "Guess the moves" card's ⌄. RED BEFORE: all 9 on the merged build without the
+  route, each at the route's own first claim, every premise before it green ("a disclosure, folded"; the title's press, a
+  <div> under the point; "the next Tab stop after the ✕ is the card's title"; the ⌄'s aria-expanded). Mutants, each alone on
+  the served bundle built with it (sha256), after a green control, the clean build back byte for byte: R4-M1 (the press taken
+  away) 9 of 9 red at "the list shows"; R4-M2 (`inert` dropped) both keyboard tests red at "the next Tab stop after the ✕";
+  R4-M3 (the focus not moved) 6 of 9 red at "the focus is on Start/Continue" (the three "unfolds", both keyboard tests, the
+  ⌄; the "left by its title" three claim no focus). NOT COVERED: the address on the list stays the last card's place (#48's
+  `ngCardPage`, the same for every route); a Belt-lessons shelf card's header (the same row). Still a seam: the journeys'
+  `masterListSeam` (dsl.ts) calls `_masterList` where their helpers met ≡; only this spec, plan-start-standing.spec.ts and
+  challenges-ui.spec.ts press the title.
+- **SLEEP1** (this branch's movers against THE INVENTORY, app.src.jsx). The card's DOM, its frame's `aria-busy`, the ⌄'s
+  list, the inert toggles and the aria written on the title: `dom` (the title's attributes are written with the value already
+  there at rest, which the observer ignores; `inert` only on a change). The sidebar's dim (.2 s) and the article's (.35 s):
+  `css`. The fold, the title's press, the ✕, the goal slab: `input`. The card's look (`_cardLook`), a cloze's flight to its
+  place, #523's late swap: `camera` (a flight's lease) and `dom`. The frame's 3 s lifter (a timer outside `after()`): its DOM
+  change, `dom`. Route 4 adds no transition and no timer. No new waker; map-sleeps.spec.ts at --workers=1 on the final build:
+  28 of 28.
+- **Triage of the other reds.** Every red of the first three slices (slice 1 on the merged build, A, R) is classified.
+  practice-list-route's 9 in slice 1 were its RED BEFORE (the merged build, no route yet). STALE SPEC: the four above. The
+  route's own gap (plan-start-standing's "after 100 decks", the deck's row), closed before its commit. The rest were the
+  seat, not the code (ENVIRONMENT, the stale served wire above): practice-map-press's 17 list-run tests and list-deck's no-gi
+  list (279), at "Element is not attached to the DOM", and gameplan-study-live's two (the plan's last poll); the same tests,
+  unchanged, on the current wire: practice-map-press 38 of 38, list-deck 5 of 5 (slice C), gameplan-study-live 4 of 4 (slice
+  C2). Timing: master-cloze:606 (the "Hover to reveal" premise, out of time while the unit suites ran beside slice A), 16 of
+  16 in slice A2. No REAL BREAK. Dev's own known reds (gameplan-study-live's hit(), #523; legend-search at 768 by touch) did
+  not show in these runs. last-rolls-places "back from Practise here to a past roll's state", looked at once: green in slice
+  A and again in slice A2 (36 of 36).
+- **Stored keys.** None new, none changed.
+
+**Runs and bytes (v1.400.0 on dev v1.399.0).** The unit suites (inside ci:validate): 2,234 of 2,234. One clean build (`npm
+run dev:neural:app`, stale worker cores removed first, the served wire copied from the emit): served neural.js 11a476a2,
+gameplan.js bf363707, neural.css c2902e24; the mutant turn's clean rebuild byte-identical. The practice journeys in slices at
+`--workers=2` on the local config, each its own lock turn under 20 minutes. On the stale wire: slice 1 (the merged build: 79
+passed, 32 red, 5 not run, 17.4 min), slice A (392 passed, 6 red, 13.6 min), slice R (the first route build: 62 passed, 4
+red, 1 skipped, 6.0 min). On the current wire and the final build: slice C (the route's spec, the restated four,
+practice-map-press, list-deck: 97 passed, 1 skipped by design, 2.9 min), slice A2 (29 files: 439 of 439, 10.9 min), slice C2
+(gameplan-study-live, practice-card-first, practice-card-over, practice-mix, practice-tap-plan, start-from,
+weak-spots-acceptance: 51 of 51, 1.5 min). Every spec file the branch changed (30) ran on the final build. map-sleeps.spec.ts
+at `--workers=1` on the final build: 28 of 28. `npm run ci:validate -- --keep-going`: 29 replayed, 27 passed; the two reds
+are the actionlint pair (no binary on this seat). `validate:claudemd` OK. check_payload_budget.py, exit 0: eager gzip 397,586
+B (dev's 397,612, -26; 2,414 B under the 400,000 stop and under the lab's 399,700 line); deferred raw 590,063 B (+3,532 B on
+586,531, all of it gameplan.js: 77,527 -> 79,162 B the card as merged, -> 81,059 B with route 4 and the inert sidebar; the
+ceiling set to the measure in its own commit; 9,937 B of the owner's 600,000 remain). The first hand
+(payload-first-hand.spec.ts, `--workers=1`): 449,958 B gzip, its core 416,888 B (limit 423,209), the artifact restored after.
+Route 4's two pictures (390x631 and 1440x900, the card and its list) were handed to MEDAL-LAB for PRACTICE LIST ROUTES. The
+archive 2,458,350 of 2,463,038, no raise.
+
+**LAB PARITY (10 Dec 2026; the owner: the lab page at 3987 "is what is intended").** One fix round on the parity probe's
+gaps. Each value is the lab's own, measured on its page as a client (its dock hidden, its channel blocked), at 1440x900 and
+390x631:
+- **Fixed.** G8: a "Guess the moves" place line on one line, stepped down 0.5 px at a time from 18 to no less than 12 (#50),
+  with route 4's ⌄ in its width; the ⌄ is 44x44 (was 40x32) and the line is no taller (15.5 px at 390 for "from Standing
+  Position Bottom?"). G11: the deck's own `0 8px 8px` back (the trim e5a0c8b65 took it for dead), so the answers run from
+  x 39 to 320 at 1440 and 39 to 303 at 390 (were 19 px in). G12: the header at x 21, its name at 49, 44 px tall (were 17
+  and 47). G13: the kind tag 11 px under it (was 2). G15: the foot's padding 12px 24px 16px, the bar 25 px in (was 13).
+  G16: a multiple choice's ‹ › 44x48, and once answered › the 64x44 pill (#60, #69; was 56 wide); the cloze keeps #72's.
+  G17: answered rows get a ring only, on the .045 fill (#58 over #54's tints). G18: the pill is "Show article" / "Hide
+  article", its chevron a drawn aria-hidden <i> (#49). G20: the list puts the address and title back to the session's
+  origin, as `_exitStudyTo` does. The map's page goes back with the card's look, so the origin is also the map's page (it
+  stayed on the last card's place). A card's own side (#48) is unchanged.
+- **Pinned** in practice-list-route.spec.ts (13 tests, was 9), each claim citing the lab's value. G12, G15 and G20 are in
+  "unfolds the list"; G11, G13, G16, G17 and G18 are in a new multiple-choice test (G18 at 1440 only). G8 is in the
+  ⌄ test, plus a new 390x631 test on a long place. RED BEFORE: the HEAD sources built, the claims run soft: every claim
+  red at every size (G12 17/47, G13 2, G15 13, G11 19, G16 56, G17 a .1 tint, G18 a glyph in its name, G20 the last
+  card's place, G8 cut). MUTANT: the deck's padding taken away again: G11 red at all three sizes, the other 10 tests green.
+- **Restated.** map-row-way's "a place opened under the pointer" (43f0d119f), red first. The old rules were put back one by
+  one, and only the lab's foot moves the bars: the cloze's bars sit 8 px higher over the list's row, which put the row's
+  centre on a bar's edge. The row is now pressed 8 px above its centre; the claims are unchanged.
+- **Runs** (`--workers=2`, local config, the final build gameplan.js bf854fba). A: the route's spec, practice-card-*,
+  practice-page, 71 of 71. B1: 8 files that grep the changed selectors, 157 of 157. B2: 18 files, 283 passed, 5 skipped by
+  design, 2 red: the premise above and gameplan-study-live. That spec reads neural/dist from the cwd and A to B2 ran from
+  e2e/; from the root it passed 4 of 4. B4: map-row-way restated, 9 of 9. B5: 15 more files that open the card, 195 of
+  195. 10:29 to 11:01, no turn over 12 minutes. `npm run ci:validate -- --keep-going`: 29 replayed, 27 passed, the reds the
+  actionlint pair (no binary on this seat); unit suites 2,234 of 2,234.
+- **Figures.** check_payload_budget.py exits 0: eager gzip 397,588 B (+2). Deferred raw 590,836 B (+773 B, all in
+  gameplan.js), the ceiling set to it in 2df52b5d6. Neural.md 74,015 (not touched), CLAUDE.md 39,592,
+  the archive 2,461,926 of 2,463,038.
+- **Left as is.** A picked trap keeps the plausible ring, the branch's own rule (#54 has none for trap). The multiple choice's
+  foot is 78 px to the lab's 77 (the lab's slab, the belt PR's, sits under it). gen/mid-locked-rows-inert was not run: its
+  config uses a shared fixed port.
+
+**Reader fixes (Cobbler's rulings on PR #526's reader, 10 Dec; practice-reader-fixes.spec.ts).**
+- H1: a flip within 400 ms is none, a held key one press, › after Try again "Not known ›". Before: a double click or tap
+  wrote 6 of 6 not had; a held ⏎ graded 4 unseen clozes. Mutants red.
+- M1: the last ask graded, › leads on. M2: the look scoped to the card. M3: `showN` is a touch.
+- L1: ← → on the list do nothing. L6: the ✕ keeps the session, as on dev. L8: no local address.
+- L2 left: `_masterKeyRow` dead for practice (#61).
+- L3 left: the mini-deck's words on every surface.
+- L4 left: Back with a card open skips the restore (#48).
+- L5 left: map-row-way's -8 press point.
+- L7 left: the dimmed head a Tab stop; the ✕ "Close panel" again.
+- U280 d (the owner): route 4 removed; no list from a card till the goal.
+- CI (last-rolls-places:728): a deck chunk's repaint folded the past roll; kept now. Dev 20/20, branch 13/20, after 20/20.
+- Deferred 589,837 B (-999), eager gzip 397,758 B.
+
+**v1.400.0, on dev v1.399.2 (14 Dec 2026; M4).** dev v1.399.2 (0ec117d02: LEGEND1 #524, PLAN3 and PLAN4 #525) merged in, a merge
+commit (c772f24ef), no rebase. Five files in conflict, rerere replayed none: plan-start-standing's `doublePress` (this branch's
+`unfold`, then dev's one-batch double press with the scroll in its evaluate); the archive (dev's v1.399.1 and v1.399.2 first,
+this entry last, each byte for byte, no line of either parent removed); build_fingerprint.json dev's (re-seeded last); the
+version 1.400.0. app.src.jsx merged clean: #525's in-place landing (`_practiceAppend` to `_practiceRefill` to `_practiceReopen`)
+and its latch (the window's own blur, dragstart) land on this card as they are, since the card draws through the same functions;
+no ≡ and nothing of route 4 came back. #525's comments that named ≡ name the dock and its bar (comments only: neural.js
+byte-identical).
+- **M4** (Cobbler's ruling, with the owner's U280 d). practice-landing-press.spec.ts, #525's file run first unchanged on the
+  built merge: 4 of 4 red at its premise "each control is on the page before the landing" ("≡": false; the value pending,
+  untouched, a card open and `landings` 0 held in all four). Measured across the landing at both sizes: the dock, its bar and
+  the page's controls under the card stay the same elements; the card, its ‹ Show › and the place row (the places changed) are
+  new. Restated: 1 keeps the dock, its bar, the button, the belt, Belt lessons, More new cards and Session details, and a card
+  opens again (both sizes); 2 presses the open card's › held across the landing (`landings` 0 at the press, let go after the
+  landing was called): the card steps to the next ask, the rows the player had; 3 as written. After: 4 of 4, then 12 of 12
+  (three repeats).
+- **LA and LB**, as #525 defines them, each built into the bundle from app.src.jsx, the whole file run under the lock, the
+  source restored byte for byte and rebuilt (neural.js 4a104ec8 again). LA (`s.list &&` back in `_practiceAppend`): red at 1,
+  both sizes, "each control is the element it was before the landing" (all seven new), and R409's "in place, its card open" (1
+  of 16). LB (the capture blur releases on any target): red at 2, "the press on › stepped to the next ask", and at 3, "the press
+  on Show showed the answer". Never at a hold check. LB reds 2 here and did not on dev: ≡ was kept in place, and › is new after
+  a landing. LA's first build failed on a bad replacement and is not counted.
+- **The archive's ceiling** 2,463,038 to 2,513,038 (+50,000, D-316 (2a)) in its own commit: the merge put the archive at
+  2,477,975, 14,937 over. Nothing shortened.
+- **Figures** (a clean build, the served wire current): eager gzip 397,779 B (+21; 1,921 under 399,700); deferred raw 589,837 B
+  (unchanged, and its ceiling); neural.js 4a104ec8, gameplan.js e93e98c6; the first hand 450,127 B gzip, its core 417,057 B
+  (limit 423,209). Neural.md 74,014 of 74,017, CLAUDE.md 39,592 of 40,000, the archive 2,481,591 of 2,513,038.
+- **Runs** (`--workers=2`, local config, each slice its own lock turn under 20 minutes): lists-drag 7, plan-start-standing 16 (1
+  skipped by design), map-row-way 9 and practice-reader-fixes 12, 43 passed; last-rolls-places 36 of 36 and its :728 alone 10 of
+  10; practice-card-over, master-cloze, map-cloze-place, corridor-reach, practice-card-first and gameplan-study-live 78 of 78.
+  Units 2,237 of 2,237. ci:validate: 29 replayed, 27 passed, the actionlint pair red (no binary here).
+- **ES2020** (v1.399.3) was not on dev at 07:47, 08:09 and 08:10 (14 Dec): not merged here.
+
+**v1.400.0, on dev v1.399.3 (14 Dec 2026; es2020).** dev v1.399.3 (2a6695db1, PR #528: the app bundles build at esbuild target
+es2020) merged in, a merge commit (07d1d0126), no rebase. Four files in conflict, rerere replayed none: the archive (dev's v1.399.3
+first, this entry last, each byte for byte, no line of either parent removed); build_fingerprint.json dev's (re-seeded last);
+package.json and the lockfile 1.400.0. build.mjs, game-bundles.mjs and tests/build_target.test.mjs are dev's, whole (this branch
+had not touched them).
+- **Figures** (a clean build, the served wire equal to the emit), f7b8c5f94's build, then this one: eager gzip 397,779 → 394,384 B
+  (−3,395; 5,316 under 399,700); deferred raw 589,837 → 585,858 B (−3,979: reader.js −2,233, game-values.js −821,
+  choice-values.js −815, gameplan.js −61, settings-ui.js −49), its ceiling stepped to it in its own commit (de43a874b), 14,142 B of
+  the owner's 600,000 left; first hand 450,127 → 446,769 B gzip, its core 417,057 → 413,699 B (limit 423,209); neural.js 827,494 →
+  818,895 B (fingerprint bytes), gameplan.js 80,833 → 80,772 B. Against dev's own: its entry's eager 394,308 (on v1.399.1's tree:
+  +76 here) and deferred 582,552 (+3,306 here, all gameplan.js); its fingerprint's neural.js 819,361 (−466 here), gameplan.js
+  77,466 (+3,306), neural.css 61,911 (+752), the other eleven rows equal in bytes.
+- **Comments** (f7acfb2f9, the last round's reader): practice-landing-press.spec.ts's NOT COVERED adds that a landing owed to a
+  held press still running after the release is no longer proven on this card (› and Show touch the session, so it returns early,
+  and `touched` passes after any landing, `_practiceValueLanded` clearing `s.valueFace`); plan-start-standing's `doublePress` says
+  More's price starts when its button is first in view, on this card through the list's seam, not ≡. A grep over the lines this
+  branch adds found one more naming ≡ as live, `_masterList`'s "≡ is the list", restated. Dev's own unchanged lines that still
+  name ≡ (PUX1 notes in the journeys, `_masterList`'s head) were left.
+- **Runs** (`--workers=2`, local config, each slice its own lock turn): practice-landing-press 4, practice-reader-fixes 12,
+  last-rolls-places 36, plan-start-standing 16 (1 skipped by design), map-row-way 9, lists-drag 7: 83 passed; practice-card-over,
+  master-cloze, map-cloze-place, corridor-reach, practice-card-first, gameplan-study-live and practice-list-route 91 of 91. Units
+  2,238 of 2,238 (dev's build_target test with them). ci:validate: 29 replayed, 26 passed; the actionlint pair (no binary here)
+  and the unit step, red at verify_clips' deadline test (a 0.1 s deadline against a 0.15 s sleep, under the step's load; 5 of 5
+  alone after, and green in the units run before).
+- **CI on f7b8c5f94** (run 49243864412): shard 3 red at practice-list-route.spec.ts:311 (G8, 390x631), the premise "the cloze asks
+  at Standing Position, bottom": "Leg Drag Control|Bottom", the traffic order's cloze, kept after `planSettled`. Not reproduced
+  here: a probe of that premise 243 runs (1x to 4x CPU, 2 to 8 workers, bundles held 2 s), Standing every time. Seen once here
+  instead, on :293: `planSettled` timed out (90 s) with the value still pending and the session untouched, 1 of 10. This branch's
+  spec (dev has no such file); not fixed this round, for want of a red reproduction.
+- **CI's shard-3 red, found** (the next round, same day). A race, by the clock: the drawer's own count starts pricing the value
+  as the drawer opens, so the price is in before the press on Master the game or lands after the card opened. Priced first (CI's
+  side), the page opens the priced plan's first place, as the button does: Leg Drag Control, bottom, where G8's moves were due.
+  Priced after, the late swap opened the place of the plan's first deck of cards instead (Standing Position, which G8 read, so
+  the paragraph above's "traffic order's cloze" was the other side); and a day of moves alone (no deck of cards) never took the
+  priced plan, so :293's `planSettled` waited out its 90 s: the same race. Forced on HEAD 86ab982d9's build (the price waited for
+  before the press; the planner held by route until after it): G8 red 3 of 3 with CI's words, :293 red 1 of 1. Fixed in the app
+  (51a4f3686): `ready` tries the landing before "still empty", the landing opens the priced plan's first place (`_masterStart`),
+  and a step from cloze to cloze is the player's move (`s.moved`; the landing fix alone took a stepped-to place back, and
+  practice-card-over's "→ moves on" went red once, 1 run of 1, 0 of 4 after). plan-start-standing: three journeys at both sizes,
+  red first; mutants KA, KC, KK, KM red. G8's moves now due at Standing Position, bottom, itself (61f915aac), its first place on
+  either side: forced late, forced early, unforced, 3 of 3 each, "18 px in 261 px". Runs on the fixed build: practice-list-route
+  39 of 39 (`--repeat-each=3`), plan-start-standing 21 (1 skipped by design), practice-landing-press 4, practice-reader-fixes 12,
+  last-rolls-places 36, practice-card-over 7 (and 28 of 28 at 4x), master-cloze 16, practice-tap-plan 4, practice-order 24,
+  practice-card-first 19, map-cloze-place 9, early-presses 51; units 2,238 of 2,238. Figures (a clean build, the wire equal to
+  the emit): eager gzip 394,384 → 394,440 B (+56; 5,260 under 399,700); deferred raw 585,858 B unchanged (gameplan.js 80,772 B,
+  no ceiling move); neural.js 818,805 → 819,058 B raw.
+- **The reader's re-check of 86ab982d9 (MERGE, no High, no Medium) and Cobbler's seven, in the same push** (the next round, same
+  day). L6 BACK TO THE OWNER'S U262 a, on Cobbler's re-check ruling (the owner's answer outranks the ruling of 10 Dec): L6's two
+  app.src.jsx hunks of 162f4f608 reversed by hand (no revert), the rest of it kept. While a card is up the ✕ is "Fold the
+  practice card" and folds it, the sidebar open on what it showed; with no card up it is "Close panel" and closes the drawer;
+  Esc unchanged (it shuts the drawer and keeps the session). U262 a's ✕ claims restored as they stood at b49e0d25e in
+  challenges-ui, corridor-reach, master-list, path-visit-telemetry, practice-card-over, practice-order and practice-page, and
+  practice-reader-fixes' L6 pair restated: 23 red first on 417f86355's build, each at its ✕ claim, Esc's tests green. The
+  phone's consequence, measured at 390x631: the ✕ over a card leaves the drawer up over 343 of 390 px (at 1440 a 360 px side
+  panel), and a second ✕ shuts it. R1: `czReg.enter` steps only 400 ms after the last flip; two separate ⏎ presses about 160 ms
+  apart showed a cloze and graded it, red on 417f86355's build and with the guard taken out of this build (gameplan.js 114423c0
+  served), green with it, a ⏎ 450 ms on still stepping. R2: the card's header `inert` while it heads a card (`ngMasterCard`) and
+  the rows' handler ignoring it then; neither alone holds both claims (an inert button still takes `el.click()`; the guard alone
+  leaves the button in Chrome's tree); red before at both (`s.moved` false to true; a button "Open Guard · Bottom"). With the
+  header out of the tree, the place's name on that card is heard only in the page's title. R4: practice-landing-press test 4: ›
+  held across the landing, slid off, let go after it: no click, the session untouched, the owed landing on the priced plan
+  ("ok"); green before, mutant LC (the release drops what the press owed) red at it. R5: the keyboard test's "Enter and Space on
+  the card" line pressed (⏎ on Show, then Space: no list, no list control, the card open); green before, a pin. R3 and R6 said
+  in the PR body, no code. Item 7 (G8): w20's logs record no hold time; its late forcing, re-run and timed on 86ab982d9's app
+  build, held the planner 187 ms, so the >3 s hold was run there (one build): gameplan.js held 3,681 to 3,699 ms, the empty
+  frame lifted with the planner absent: G8 3 of 3 green, :293 1 of 1 red at `planSettled`'s 90 s (the day of moves that never
+  took the priced plan, fixed by 51a4f3686). On the final build, held over 3 s (3,691 to 3,731 ms): G8 6 of 6, :293 3 of 3; the
+  value held until after the plan was built (the CPU at 20x from before the drawer, the plan mounted at the press with its value
+  pending; once 60x): G8 4 of 4, :293 2 of 2 (one more :293 run stopped at the forcing's own premise, the value landed inside
+  3.5 s). A route hold on game-values.js holds nothing: it is not asked for before the press, and the plan's value is its own
+  warm-up (`ngPqWarm`). Runs on the final build (neural.js d5375b06, gameplan.js 559fa0a8; `--workers=2`, local config):
+  practice-reader-fixes 13, practice-list-route 14, practice-landing-press 5, master-cloze 16, plan-start-standing 22 (1 skipped
+  by design), path-visit-telemetry 3, practice-order 24, corridor-reach 23, challenges-ui 18, master-list 39, practice-page 29,
+  last-rolls-places 36, all passed; practice-card-over 6 of 7 in its slice, its ✕ test red once at the scroll claim (3338 read
+  at the open, 3308 after the ✕), 58 of 58 alone after, the dimmed part's fold test 24 of 24. An instrumented copy failed 8 of
+  72, each with the list 30 px taller at the drawer's first paint (scrollHeight 4047, not 4017) before any card, and 3308 after
+  the ✕ as in every pass: a race in the opener, the restored test kept as it stood. Units 2,238 of 2,238. ci:validate: 29
+  replayed, 27 passed; red only the actionlint pair (no binary here). Figures (a clean build, the wire equal to the emit): eager
+  gzip 394,440 → 394,455 B (+15; 5,245 under 399,700; first hand not re-run, under 500 B); deferred raw 585,858 → 585,923 B
+  (+65, all gameplan.js, 80,772 → 80,837), its ceiling moved to it in its own commit (b9bd16ae6); neural.js 819,058 → 819,095 B
+  raw. App rows re-seeded last.
+- **CI's shard-2 red on 5430fbc89, and dev v1.399.4 merged** (the next round, same day). CI run 49286238908, shard 2:
+  gameplan-learning-loop.spec.ts:393 ("failed planner load keeps due cards actionable…") red at "the open card is titled by
+  its position": "3-4 Mount · Bottom · position 1 of 3" read, "Standing Position · Bottom · position 3 of 3" shown. Red 4 of 4
+  locally on the same build: not a race. It had been red since G8's late landing (51a4f3686), and neither round ran the file.
+  Cause, in the spec: the value lands after the retry's plan, so the untouched queue reopens on the priced plan's first place as
+  the button opens it (`_masterStart`, `s.first`). Here that is Standing Position, bottom, its moves as a cloze: dev's L2 list
+  puts a place asked for its moves before card-only places, and a probe read the list's rows Standing Position, 3-4 Mount, Mount
+  against the plan's visits 3-4 Mount, Mount, Standing Position. The test named the card at `s.idx` and ignored the open cloze.
+  Restated (1bd82d074, no assertion dropped): the title is read from what is open (the cloze, else the card), one claim is
+  added (what is open is the button's place), and "still answerable" reads the cloze's Show when a cloze is open. Green 3 of 3;
+  mutant G8-off (the late landing without its `_masterStart`, served neural.js fd68b714) red 2 of 2 at the new claim, then the
+  source was restored (cmp). Seen, not changed (dev's): the list's first place is titled "position 3 of 3", because the heading
+  numbers the plan's visits and the list puts a moves place first. Then origin/dev 799454eeb (v1.399.4, PR #527, the screens
+  gallery in the dev hub) was merged for real (5e9dafe5c). Three conflicts, no rerere replay: the version stays 1.400.0, dev's
+  new scripts are taken, the fingerprint is dev's whole (its _meta lost app_provenance in dev's census re-seed), and this
+  branch's app rows are re-seeded last. No app file changed: neural.js d5375b06 and gameplan.js 559fa0a8 are byte-identical to
+  5430fbc89's build. Runs on the merged build: gameplan-learning-loop, practice-list-route and plan-start-standing 46 passed (1
+  skipped by design). Units 2,242 of 2,242. validate:dev-hub OK once build:forward had rebuilt the built hub's two pages, which
+  lacked dev's noindex because they predated the merge. Figures unchanged: eager gzip 394,455 B, deferred raw 585,923 B.
+
+## v1.401.0 — You and your belt: the drawer's foot in two tiers, the belted avatar on the map, the days to the next step (YOU & YOUR BELT; the owner's design lab "medal", 3–4 Dec 2026; built, then trimmed to fit)
+
+**What the player sees.** The drawer's foot is two tiers (#10, #12). On top, the **goal slab**: a full-width button that reads
+"3 of 20 · reach today's goal" (#34) over a stitched thread in the belt's colour (green once the goal is met), with an outline
+play (#29); it opens Master the game (`openPlanSession("due")`), so the list's own Master the game row is gone. Under it, the
+drawer's last row, **you**: the belted avatar and the name (the badge: it opens the account menu), "Log in" for a guest with
+nothing here yet and a gold "Save" once he has something (the lab's #2 rule), and a cog that opens the same menu (#12). With
+the drawer shut, **the player** sits in the map's bottom-left corner on the very spot of the foot's avatar (#11, #13), and a
+press opens the drawer; an outline play above it, at the height of the slab's play (#26, #29, #30), opens Master the game. The
+map's search icon moved under the drawer button, at the drawer's search box row (top 62, #30). **The belt** (#89) is an SVG
+round the bottom of the avatar only: a shaded band, a knot and two tails in an X, the right one carrying the rank bar (black,
+red on black) with up to four stripes as white tape and the empty slots a ghost. A black belt wears no stripes; its number sits
+on a red tag inside the 48 px box, 8.5 px tabular figures (#37). **While Master the game is open** the slab stays (it was
+hidden in practice since v1.248.0), takes the practice bar's background (#46), and reads "3 of 20 today's goal · 12 days to
+1st stripe" (#44); with no number there is no days part, and the line steps its size down to 10.5 px rather than cut.
+
+**Where each piece lives.**
+- `neural/src/belt-avatar.src.js` (new, pure, in the eager bundle after rating.src.js): `ngBeltAvatarState` (what an avatar
+  wears, from the belt row's own reading), written on the first frame as attributes.
+- `neural/src/belt-art.src.js` (new in v1.401.0, pure, the deferred `app/belt-art.js`, esbuild ESM like mastery-gold.js): THE
+  KNOT as ONE constant (`NG_BELT_KNOT`, a one-line swap for any of the lab's knots.json candidates, which keep the same
+  drawing contract: a 48x56 viewBox, `.cl` the belt colour, `.slv` the bar, `.sp1`–`.sp4` the slots, ids written `ID-…`);
+  `ngBeltArtSVG` (ids made unique per avatar, the generator's blur filter only when the knot uses it), `ngBeltArtHTML` (what
+  a host receives: the drawing and the tag), `ngBeltNextStep`, `ngBeltPace`, `ngBeltPaceOf` (the pace from the app's own
+  state, the old `_beltPace`), `ngBeltDays`.
+- app.src.jsx: `_paintYou` (one painter for both avatars, at every reading, `_syncBelt` and `updateAccountUI`; it adds the
+  drawing to a host once `belt-art.js` is in); `_ensureBeltArt` (the deferred load);
+  `_paintTrain` / `_paintGoal` / `_fitGoalLine` (the slab, painted in place, written only when it changed);
+  `_mapPlayer`, `_mapPlay`, `_paintMapYou`; `_paintBadge` (the drawer's dot), `_paintBadgeCta`, `_badgeCta`.
+  The drawer list's `_renderTrain` and its belt row are gone; Master the game keeps its own belt row and number.
+- xdc-template.html: the cluster `[data-map-you]` (`data-map-foot`, the reading index's seam; siblings of `.ng-logo` / `.ng-search`, z 7 under the drawer's 8, the
+  §6.1 pointerdown guard on both buttons, hidden with the logo while the drawer is open), and the two-tier foot.
+- helmet.html: one set of tokens (`--ng-you-x`, `--ng-you-pb`, `--ng-you-row`, `--ng-you-gap`, `--ng-slab`) places the foot and
+  the map's cluster, so opening the drawer leaves you in place. `[data-crowd]` takes the cluster out of reach at once and
+  fades it while the reading column, its index, the landing card or film, the replay bar or the hand's cards come within
+  8 px of its seat (`_paintMapYou`, from measured rects, every frame of `updateUiShift`). The legend (the key and the win
+  bar) shares the corner until the reader's own patches move it bottom right (the lab's #9 / #35, READER & CHROME
+  v1.390.0); the interim seat right of the player went in this round (below). Where the index runs down to the player's
+  seat the player gives way to it (the owner, v1.254.0: the index "is way more important").
+
+**Real data, nothing assumed.** Today's count is `practiceToday()` (app.src.jsx `practiceToday`, distinct graded questions and
+asked moves, mistakes included) against `practiceGoal()`. The belt is the belt row's reading: `ngRatingRow(beltWorn().level,
+_beltReading)` (rating.src.js), the number only once its live check landed (asked when the drawer opens, never on boot), the
+colour from `NG_BELT_ROW_COLORS`. THE PACE (the lab assumed 20 points a day): the points to the next step, from the same
+reading, over the player's own points a day = his worth per item now, `(rating().points − 1000) / counts.weighted`, times his
+recent cards a day, from the stored, synced per-day count (`_days`, the blob's `days`) over the completed days of the last 14
+from his first active one. A player with no completed day in the window is read at today's goal instead (THE FALLBACK: goal ×
+his own points per item). Not covered, and said at the code: `days` counts a review answered right as a card, so a veteran's
+pace is an upper bound; the number is never stored by day, so the pace is derived, not measured.
+
+**Hooks for the two other bakes.** For the reading index (agent A): `[data-map-you]`, the corner's seat, which keeps its box
+whether it shows or not, carries `data-map-foot` (v1.401.0: the index's band reads every bottom-left control by that
+attribute, its rect and its computed visibility; `mapYouSeat()` went) and calls `this._reader?.layout()` when `data-crowd`
+shows or hides it; and, in the meantime,
+the index's top (reader.src.js `layout`): where the search icon now stands in the index's column, the index starts 12 px under
+it (at 1440 it was drawn over the icon). The index's whole fit, its end included, is A's. For the practice card
+that grows from the slab (agent C, #38): `[data-goal-slab]` (the box; its button keeps the old row's `[data-explore-stats]`
+and `[data-b="due"]`), its `data-practicing` (the predicate of the panel's `data-practice-page`, written by `_layoutPane`),
+`app.practiceOpen()`, and `app._goalPress()` (the slab's door, one place to change).
+
+**The trim (v1.401.0, the owner's U264 a: "trim to fit"; this branch's share: eager at most 399,446 B gzip, +250 on dev
+v1.363.0's 399,196; deferred at most 594,961 B raw, +4,500 on 590,461).** The belt's DRAWING and the slab's PACE left the
+eager bundle for `app/belt-art.js` (4,340 B raw), asked by `_ensureBeltArt` from dev's own start of the game values
+(`_ensureGameValues`' activation task: a playable hand painted, one frame, one task; no schedule of its own, so
+tests/game_value_app.test.mjs's frame and import counts hold), at the first press or key, or when the drawer opens, whichever
+comes first; it never starts before the first hand (payload-first-hand.spec.ts bans it on boot). Until it lands each avatar shows its disc (now the
+template's, so the first frame has it) and already wears its belt and stripes as attributes, so the drawing that lands can
+only be the right one, and the slab reads its count without the days. The knot was compacted losslessly (the gradients' and
+stops' default attributes dropped, `width` / `height` / `focusable` left to the stylesheet; byte-equal screenshots before and
+after), its unused blur filter is written only for a knot that uses it, and the dead `practice` glyph of the drawer's old row
+went. Removed from the CSS: three declarations that change nothing (a default, and two the global `*` rule already sets). Measured (dev:neural:app, check_payload_budget.py,
+stale worker cores removed first): eager 404,396 -> 402,876 B gzip (+3,680 on dev's 399,196, so 3,430 B over the share),
+deferred 594,934 B raw (+4,473, 27 B under the share). THE SHARE IS NOT MET on eager: what is left is the two-tier foot's and
+the map player's markup, styles and painters (neural.js +2,427 B gzip: the foot's template about 500, the player's 135; neural.css
++1,328 B: the foot's rules about 765, the avatar's 444, the player's 250), which a first frame shows and so cannot wait for a
+deferred file; moving the avatar's drawing CSS too (363 B gzip, 1,615 B raw) would cost the deferred share.
+
+**The independent reader's findings (v1.401.0) and their fixes.**
+- 1 (the eager share): confirmed to the byte, and NOT MET after the fixes either. On the final tree (stale worker cores removed,
+  check_payload_budget.py, payload-first-hand): eager 402,934 B gzip (+3,738 on dev's 399,196; the share is +250, so 3,488 B
+  over; +5,251 on the v1.344.0 baseline, so validate:payload is red on both its step cap and the 400,000 B action line);
+  deferred 594,934 B raw (+4,473, unchanged; the share's ceiling holds); first hand 455,572 B, core 422,523 B (+3,783 on
+  dev's 418,740; 686 B under the together cap of 423,209). The two fixes below cost 58 B gzip. Nothing of this branch's own
+  is left that a first frame does not show (the drawing and the pace are already deferred) and no deferred room is left to
+  move more: the foot's own rules (3,720 B raw, 683 B gzip) or the drawing's (1,615 B raw, 363 B gzip) would each break the
+  deferred share. Measured, not applied: the cog (the foot's third control; it opens the menu the badge opens) is 299 B
+  gzip; the generator-only knot rules (`.ksh .kl .kd .kin .ke`, kept so a U265 swap needs no CSS) 40 B. The rest is the
+  owner's or the orchestrator's call (the report names dev's own candidates).
+- 2 (the drawing's retry): a failed load of `app/belt-art.js` was asked again under the SAME URL, which the browser answers
+  from its module map, failed, with no request at all, so one dropped request left the belt undrawn (and the slab without
+  its days) for the visit. `_ensureBeltArt` now asks a retry under its own URL (`&retry=N`, as `_readArticle` asks for
+  reader.js again), at most 3 retries a visit (`_beltArtTries`: Master the game's paints are triggers too, so a browser that
+  stays offline asks 4 times in all). Pinned by belt-avatar.spec.ts ("a failed load of the drawing is asked again"); its
+  mutant E10 (the retry without its own URL) is red there.
+- 3 (a save line spent unseen): the foot stays on Master the game's page since v1.401.0, but its save line is hidden there
+  (challenge-ui.css), so a drawer opened straight onto that page (the map's play) placed the guest's badge line hidden,
+  marked its day in `bjj_save_lines` and sent `neural_save_line_shown`; the list showed none that day. One predicate now,
+  `_footLineSeen` (the foot on screen, and not Master the game's page), asked by both lines that stand in the foot (the
+  badge's, and the belt's over the badge). Pinned by save-lines.spec.ts ("a drawer opened straight into Master the game
+  spends no line it cannot show", 1440 by mouse and 390x631 by touch: no line, nothing counted, no day written, and the
+  list's next open shows it); its mutant M5 (the predicate without the page) is red there at both sizes.
+
+**Patches.** Built: #10, #11, #12, #13, #26, #29, #30, #34, #37, #44, #46, #89. Adapted: #2 (only what #10 keeps of it: the
+guest's "Log in" or "Save" by stake; its pill, its map twin and the C3 foot are superseded); #42 (its rule, the real pace, is
+built and shown on the slab; Master the game's own belt line keeps its points, as the brief's composite reads it);
+#14, #18, #27, #28, #31, #32, #33, #36 (the CSS belts, superseded by #89's drawing). Not built: #19 (the lab's faked 4-stripe
+preview). The cluster hides while the drawer is open (the lab left it lit behind the drawer): the drawer's foot is then the
+same avatar on the same spot, and two buttons of one name in the tab order would be one too many.
+
+**Owner decisions this reverses** (each spec says what it pinned before):
+- v1.254.0's search icon "next to the open drawer icon" (6 px right of it, at its top) → under it, in its column (#30;
+  legend-search.spec.ts).
+- U46 b's badge line "Today: 12 of 20 cards · 2 rolls" → gone: the slab says the cards, Last rolls the rolls; `rollDays` is
+  still kept, synced and read by the save offer (`_saveLater` since this round) (sidebar.spec.ts, save-lines.spec.ts; the badge's accessible
+  name is the player's name alone, no-identity-in-analytics.spec.ts).
+- U56 e / U60 b's Practice row in the drawer's list, and STAGE2's (U159 a, U162 a, U169 c) belt row under it → the goal slab
+  at the foot and the avatar's belt (sidebar.spec.ts, belt-row.spec.ts, belt-worn.spec.ts, belt-meter.spec.ts).
+- v1.248.0's foot hidden in practice (challenge-ui.css) → shown, the slab in the practice bar's colour (#44, #46); the guest's
+  save line stays hidden there. So on a phone Master the game's navigation sits on the foot, no longer within 110 px of the
+  screen's bottom; at 390x631 a cloze's last rows are a scroll away, the first card opens with the list scrolled by its own
+  `_masterShow` (45 px, never more than the foot's room; P1-A's "entry did not scroll" holds at 390x844 and 1440), and the end
+  card, now taller than the list, shows its foot with Keep practising (practice-drawer.spec.ts PD5, master-list.spec.ts,
+  master-cloze.spec.ts, practice-page.spec.ts P1-A and P1-C). The lab's own answer for that room (its "card on a phone" patch)
+  belongs to the practice card's bake (agent C), not this one.
+- The phone announcer's width (86vw) → also clear of the drawer button's column, which holds the search icon too now
+  (helmet.html; guest-join.spec.ts's "covers no control" is unchanged and holds).
+- SAVE1's belt line "under the belt row" → over the badge's row in the drawer, under the goal slab; under Master the game's
+  row as before (save-lines.spec.ts).
+- The guest's link: always "Save" (v1.242.0) → "Log in" until he has something here (#10; sidebar.spec.ts).
+
+**Tests and mutants.**
+- tests/belt_avatar.test.mjs (12 tests, new): the knot's contract, what an avatar wears, the next step, the pace and its
+  fallback, and (v1.401.0) the pace from the app's own state (`ngBeltPaceOf`: the 14 completed days before today). AV-M1 to
+  AV-M9 are each red on a named test; two equivalent mutants are recorded in its header.
+- e2e/journeys/belt-avatar.spec.ts (6 journeys since the reader's fix, 1440 by mouse, new): the player opens the drawer from the foot avatar's very
+  spot; the play opens Master the game; one card graded "again" in it moves the slab's "n of 20" with `practiceToday()`
+  (`cardsToday` does not move, so a slab reading first credits is caught); with a number, the days to the next step against
+  Master the game's own row at the documented pace; blue with two stripes and black with its tag, loaded as the app loads a
+  guest's record. E1 to E5 (the player's press, the play's §6.1 guard, the map avatar's seat, the count's source, the map
+  avatar's painter) are each red on the journey named in its header, on a build where it is green. v1.401.0: the blue
+  journey holds `app/belt-art.js` and checks the disc alone (blue and two stripes already written, nothing drawn, the file
+  not asked), the first key asking for it, and both avatars drawn blue with tape on exactly two slots once it lands; the
+  seat is read as the index's seam (`[data-map-foot]`, one, shown, holding the play and the avatar). E6 (the drawing asked
+  at mount), E7 (two stripes taped on the wrong slots), E8 (no first-press trigger) and E9 (`data-map-foot` dropped) are
+  each red on a rebuilt tree, the sources restored after.
+- tests/gameplan_stats_repaint.test.mjs re-pinned on the slab (5 tests: painted in place, a repaint that changes nothing
+  writes nothing; its mutant, an unconditional write, is red). tests/analytics_exploration.test.mjs drops the gone
+  `_renderTrain`. tests/artifacts/deploy_gate.json: the renamed @curated sidebar row.
+- Specs re-pinned on the new foot, each citing what it pinned before: sidebar, belt-row, belt-worn, belt-meter, save-lines,
+  master-list, master-cloze, practice-order, practice-drawer (PD5), practice-page (P1-C), practice-mix, legend-search,
+  challenges-ui, opponent-off, no-identity-in-analytics. Three specs read the page more as a player does: map-cloze-look's free
+  map point keeps a thumb's distance from controls (Chromium's touch adjustment took a tap 4 px from the search icon to it),
+  signin-intent finds the sheet's own "Log in" (the foot has one too), and reading-meter pumps one app frame after its scroll
+  (the player reads the corner every frame; the harness runs frames only when advanced). map-names' drag runs as the mirror
+  of its old one: the index's new top took the strip where its names left with their orbs (2 such names at the old top, 0 at
+  the new, measured), and rightwards there are 3.
+
+**Runs.** All from the worktree's root with a local copy of the e2e config (its own port), two workers; the host ran
+two other bakes' suites at the same time (load average 10 to 11 on six cores).
+- The 74 spec files this touches or that read the drawer, its foot, the map's corner, the legend or practice: 1,003 tests,
+  989 passed, 4 skipped, 10 failed. Each was read: signin-intent (twice: the foot's own "Log in"), practice-mix, practice-page
+  P1-C, practice-drawer PD5 and no-identity-in-analytics pinned the old foot (re-pinned above); winbar-fold's measured premise
+  met the docked win bar (its width, above); reading-meter's wall met a crowded player still in reach through its 0.2 s fade
+  (out of reach at once now); map-names' drag lost its subject (mirrored, above); defending-landing D-352 passed run again.
+- Run again after the fixes: 96 tests, 89 passed (P1-A at 390x631 met the foot's 45 px, re-stated above; P1-E and
+  reading-meter's 248, 319 and 523 failed under the load and pass alone: 523 three times in three); practice-page whole 29
+  of 29; map-names' drag three of three alike; the legend's and the corner's readers (winbar-fold, sidebar, opponent-off,
+  reader-fold, land-layers, state-win, roll-execution, share-camera, game-value-live, free-roam-article, coldstart-probe,
+  map-names, reading-meter, belt-avatar) 150 tests, 145 passed, 4 skipped, 1 failed (the fade, then fixed); reading-meter's
+  wall and belt-avatar three times each, 18 of 18.
+- `npm run test:units`: 2,172 of 2,172.
+- `--grep @curated`: 62 of 64. bundle-version wants the site build's stamp on postscript.js (this seat serves the v1.357.0
+  site build; `npm run build` is not a seat's); payload-first-hand is the bytes below (first hand +6,260 B on its baseline,
+  over the 6,000 B step cap).
+
+**Bytes (as first built; the trim's are in "The trim" above).** Eager +5,203 B gzip on GI1's build (398,693 → 403,896; about 3.8 kB of it neural.js, 1.3 kB neural.css): the
+two-tier foot, the map's player and play, the belt drawing (the knot alone is about 780 B) and their styles. That is over
+the 5,000 B step cap and over the owner's 400,000 B action line: the gate (e2e-full) stops this build, and the coordinator
+holds the decision. Deferred +133 B raw (589,885 → 590,018), all of it reader.js (the index's top); the ceiling is set to
+that measure in its own commit (ruling A).
+
+**Stored data.** No key is added, renamed or reshaped; the avatar and the slab read what is stored (the pace reads the
+progress blob's `days`, already loaded as `_days`; the guest's link reads `srs`, `moves` and the lists in memory; the save
+offer still reads `rollDays`). One existing key is written at new moments: `bjj_save_lines` (SAVE1's browser mark), by the
+belt's line, which stands in the foot over the badge now (the badge's own line went with UXLAB #81, this round) and by the guest's "Log in"
+(`_badgeCta` flushes the mark before the dialog, as a Save does). The reader of v1.401.0 found its MEANING changed (a day
+marked for a line nobody saw, finding 3 above); fixed, so a mark again means a line shown.
+
+
+**This round (8 Dec 2026): renumbered to v1.401.0 on dev v1.388.0; the owner's Q5 a and Q8 a; what the reader replaces, dropped; SLEEP1.**
+- **Merged** origin/dev e76171105 (v1.388.0: PR #516 list decks, PR #518 SLEEP1, ROOM1's deferrals) as a real merge: five
+  bookkeeping conflicts (package.json and its lockfile, budget_site.json, build_fingerprint.json, this archive), each to dev's
+  side or both (the archive), none replayed by rerere; app.src.jsx and helmet.html merged clean, no hunk within 15 lines of the
+  other side's. The wire regenerated (5 unit files read dev's new wire shapes: learning content, dossiers, link runs, concepts,
+  search rank; 24 of 24 green after). Renumbered v1.371.0 -> v1.401.0 in its own commit (136 names in 36 files).
+- **Q5 a** (a short phone while a card is open shows the goal slab alone): under 700 px tall (APTS-R4: the real p10 is 631)
+  at a phone's width (640 px, `isMobile`), while a card is open on Master the game's page (the page wears
+  `data-master-card`, PUX1), the you row hides (helmet.html, one rule, `:has()` as reading.css uses it); it is back when the
+  card folds (≡, back to the list). The first cut keyed it on the slab's `data-practicing` (the whole page) and folded by
+  the drawer's back only: on the list behind ≡ the you row stayed hidden, and the practice branch's slab press, which folds
+  the card to that list, would have left it so (int-uxlab pins that press; here the slab's press is Master the game's door).
+  belt-avatar.spec.ts, by touch: 390x631, a card open: the you row hidden, the foot the slab alone, on screen, its last row;
+  ≡: back, the page still up; the drawer's back: both tiers; 390x844: it stays. Red on the build before at "the you row
+  hides while the card is open" (844 green); the first cut's rule RED at "the you row is back once the card folds" (390x631; 844 green). Q5-M1 (the short line at 600 px)
+  RED at "the you row hides while the card is open"; Q5-M2 (the rule without `:has([data-master-card])`) RED at "the you row is back once the card folds". master-list.spec.ts's "the badge's avatar, on
+  screen in practice" (the first round's) was RED at 390x631 in the sweep (Q5 a hides it there): restated, hidden on a short
+  phone while the card is open, holding the number, and on screen again once the card folds (on the first cut's build RED at "the card folded: the badge's avatar on screen, holding it").
+- **Q8 a** (a black belt's number from the start; the label back to 11 px): a black belt (`_beltBlack`, level >= 20, the one
+  `ngBeltAvatarState` gives a tag) asks its row when the belt's drawing lands (`_ensureBeltArt`: after the first hand, the
+  first press or key, never on the boot path; payload-first-hand: neither belt-art.js nor a live deck on boot), once more from
+  `_syncBelt` if asked before the game was in, so the map's player wears its number with the drawer never opened. The tag
+  stays at 24/38, 8.5 px on an 11 px line, and is 11 px tall again. Measured (Chromium, the tag's own face): the digits' ink is
+  6 px tall on a whole-pixel baseline, so in the 11 px box its centre is 0.5 px high (the best an odd box allows) and in the
+  12 px box 1.0 px high. belt-avatar.spec.ts: the number on the map's player, drawer never opened (1440, 390x844); the label
+  11 px, at 24/38, its digits' centre within 0.5 px (read to 0.01 px). Red on the build before at "the number on the map's
+  player, the drawer never opened" (both: "" for the number) and at "the label is 11 px". Q8-M1 (no black ask when the
+  drawing lands) RED at the first; Q8-M2 (12 px) RED at "the digits' centre within 0.5 px" (1.000 px high).
+- **Dropped, as READER & CHROME's v1.390.0 has them** (its hunks taken verbatim where they meet this code): the legend stepped
+  right of the map's player and its win bar cut to the index's column (helmet.html: until the reader lands, the legend is
+  back at dev's own seat, so on this branch alone it shares the bottom-left corner with the player); `_placeBadgeLine` and
+  `_saveHeld` (UXLAB #81: no line over the badge on a later day; the reader's `_saveLater()` takes `_saveHeld`'s place in
+  `_placeBeltLine`; NG_SAVE_LINE_KINDS belt, list, done). `_footLineSeen` kept. The old save-lines assertions were run first
+  on the rebuilt tree (7 red, 3 green), and restated, each saying why: the belt's later day (no line, the belt's or the
+  badge's), the ✕ week on the belt's line (M4 still its mutant), the signed-in browser's control on the belt's first day, and
+  the foot's: a drawer opened straight into Master the game shows the belt's line under Master the game's own belt row (on top
+  of its card, PUX1), never in the foot where the page hides it, the day marked for a line seen. Its first restatement read
+  "no belt row on screen": false at both sizes, measured; M5 (`_footLineSeen` without the page) is EQUIVALENT on that flow
+  (2 of 2 green: the row takes the line first); M5b (the belt's line reading no belt row) RED at "the belt's line, on Master the game's page" (2 of 2).
+- **SLEEP1, what the belt animates or changes over time, against THE INVENTORY.** No mover of its own: nothing of the belt
+  calls `_live`, `after()` or a frame. The thread's width (.4 s), the map player's fade (.25 / .2 s) and the hovers are CSS
+  transitions (the browser runs them; "css" wakes the map for them); the drawing landing, a black belt's number arriving, the
+  slab's line and its fit, the you row's hiding (Q5 a) are DOM writes outside a frame ("dom", once, then sleep; a write of
+  the value already there counts for nothing). The one per-frame reader is `_paintMapYou` (the crowd test, in
+  `updateUiShift`): whatever can crowd the corner arrives by "dom", "css", "input" (a scroll too) or "resize", and its own
+  toggle is an in-frame write, taken back. So no waker is added and no claim: map-sleeps.spec.ts already holds the belt's
+  resting corner (claim 1, the player and its play on screen at boot). map-sleeps.spec.ts on this branch (production mode, one worker): 17 of 19 in its first run, claim 1 ("asleep at rest") and
+  "a move played ... then the map sleeps" red at "a frame was drawn at rest" (woken by "dom"); then 42 of 42 (the file twice,
+  and those two twice more). On bake-base's dev e76171105 build the same day: 19 of 19. What woke it, read by a
+  MutationObserver over the rest on both builds (scratch): the hand's choice-value cards rewriting their stats ("Calculating…",
+  the odds, the threat's win) about 60 to 170 ms into the rest, once in two runs on EACH build, the belt's drawing landed before
+  it on this one and absent on dev's; nothing of the belt's. So the red is dev's own wake at rest on this machine, not the
+  belt's.
+- **Runs.** From the worktree's root, the local config (8492), two workers (map-sleeps and payload-first-hand one), each
+  under the build lock, other bakes' suites between. THE SWEEP: every spec that reads what the touched code renders (the
+  foot, its slab and you row, the avatars and their tag, the map's player, the legend and win bar, the save lines, practice
+  at a phone), 58 files in three chunks (one and two on the first cut's build, three on the open-card rule's): 742 passed,
+  7 skipped (their own), 4 failed, each read.
+  esc-leaves-roll 390x631 "another place at your turn": STALE SPEC, the place picked 9 px under the search icon's new seat
+  (#30) and Chromium's touch adjustment gave the tap to it (the old pick red 3 of 3); it now keeps a thumb's distance, as
+  map-cloze-look does (the file 95 passed, 3 skipped; that test 3 of 3). master-list 390x631 "the badge's avatar, on screen
+  in practice": STALE SPEC, Q5 a (above). map-row-way 1440 "a place opened under the pointer": its premise (the press that opened
+  the place left the pointer on one of its bars) false, the row under it not an ask: 2 red in 31 runs here (the chunk, then 1
+  of 3 alone), none in the 26 since (10 of them with a probe, all traced on failure), 0 of 32 on dev's build; the rows and
+  the pointer measured the same on both (the pointer 2.7 px into the third of six rows, all asks but the fifth). Not
+  reproduced, so not explained: an open item. map-press-closes-page 390x631 "two nodes, a roll, Back":
+  RED 3 of 3 alone, green 3 of 3 on dev's build. Traced: for "a node again" dev picks Williams-Guard at (66,84); here the
+  search icon's seat is inside `someNode`'s 14 px ring there, so the pick was Overhook-Control at (54,397); the tap staged it,
+  the hand's first card dealt under the finger (x 12-185, y 265-438, 38 ms later), and the click the browser sends after a
+  tap played it ("You go for Darce Choke"): the board not held, the next press on a place left the roll (ESC2). On dev's
+  build with that pick forced: the same red, 2 of 2. DEV'S OWN (a tap on a place where the hand then deals plays its first
+  card; reported, not fixed here); the spec's touch is now taken above where the hand deals (y < 224 at 390x631), which keeps
+  the places dev picks there (y 84 to 220): that test 3 of 3, the file 29 of 29, its 390x631 tests twice 22 of 22.
+  The grep's hits outside those files (`data-belt` is the belt ladder's attribute too): e2e/gen's five (the gen config
+  on this worktree's port, one worker) 5 of 5; challenge-curriculum and recall-badge 18 of 18. On the open-card rule's build: belt-avatar, save-lines and master-list 64 of 64; the practice-at-a-phone files (13) 202 of 202; the practice files of chunks 1 and 2 with map-row-way 82 of 82.
+  `npm run test:units`: 2,213 of 2,213, and its Python cases. `npm run ci:validate -- --keep-going`: 29 steps replayed, 26 passed; red: the actionlint pair (no actionlint on this machine, as every round) and the CLAUDE.md budget gate, at this archive alone (below).
+- **Bytes** (check_payload_budget.py and payload-first-hand on the open-card rule's build, the last): eager 398,910 B gzip
+  (+3,454 on dev e76171105's 395,456; this round's limit 399,700, 790 B of room); deferred 578,044 B raw (+4,473 on 573,571:
+  belt-art.js 4,340, reader.js +133; the ceiling set to it in its own commit, ruling A; 21,956 B under the owner's 600,000);
+  first hand 451,305 B gzip, core 418,235 B (+3,511 on dev's 447,794 / 414,724; the core 4,974 B under 423,209).
+- **What could still leave the first download** (each built on a scratch worktree, not committed): the bundles rebuilt from this tree with one candidate each (mdp regenerated,
+  build.mjs; gzip -9 of neural.js + neural.css against the same build without it, 276,819 B). D1, the avatar's drawing and
+  tag CSS (20 rules) moved into belt-art.js and written as a style sheet when it lands: -321 B gzip eager, +1,753 B raw
+  deferred (belt-art.js 6,093); low risk (the drawing and the tag exist only once the file lands, so nothing shows unstyled).
+  D2, the drawer foot's CSS (30 rules: slab, you row, chip, link, cog) as a sheet asked at the drawer's first open (as
+  reading.css): -583 B gzip, about +3.3 kB raw deferred and one request; risk: the foot shows the moment the drawer opens, so
+  it is unstyled until the sheet lands unless the first open waits for it. D3, the slab's painter and fit into belt-art.js
+  (an upper bound): -434 B gzip; risk high, the slab's count must show at the first open, which can come before the file. D4,
+  the cog's icon out of the template: -250 B gzip; the cog would be an empty button until it lands, or go (the badge opens
+  the same menu): the owner's call. None is needed for the 399,700 limit (790 B of room); D1 is the one that costs nothing a
+  player sees.
+- **Docs.** docs/Neural.md 74,017 chars (its ceiling 74,017: at it; never raised). This archive 2,482,218 chars with this section,
+  +19,180 over dev v1.399.3's ceiling 2,463,038 and 30,820 under the 2,513,038 this branch raised it to, once, by +50,000 in its own
+  commit (D-316, the orchestrator's ruling: the merge with dev v1.399.3 put it at 2,478,319). On 8 Dec, at 2,345,667 against dev's
+  ceiling then, 2,313,038 (2,333,756 before that round's section, +20,718: the v1.401.0 entry as the first round left it, with that
+  round's three corrections), no docs ceiling was raised, as ruled: the over was this entry's own narrative, the orchestrator's call.
+
+**This round (14 Dec 2026): merged with dev v1.399.3; D2's fall-through; the figures and the runs on that dev.** Merged origin/dev
+2a6695db1 (v1.399.3: PR #528, every app bundle at esbuild target es2020; PR #525, v1.399.2, practice landings) as a real merge,
+cde838ba7: five conflicts, none replayed by rerere. package.json and its lockfile keep 1.401.0; build.mjs and game-bundles.mjs
+take dev's es2020 (`NG_BUNDLE_TARGET`) on every build, this branch's belt-art.js build included (tests/build_target.test.mjs
+green), with this branch's charset utf8 kept (mastery-gold, belt-art, reader, game-bundles' common); this archive takes dev's
+v1.399.2 and v1.399.3 entries, then this entry whole; app.src.jsx, dev's four specs (one new), the units and the fingerprint
+merged clean (its app rows re-seeded last); the archive's ceiling +50,000 in its own commit (Docs, above). D2'S FALL-THROUGH (LAB BELT
+SEARCH, item 3): the drawer waiting for its sheet took no press by giving the drawer itself `pointer-events:none` as well as its
+contents, so a press inside its box went through to the map, whose press shuts an open drawer (UXLAB #25). Measured on the
+merge, belt-art.js held: e2e/journeys/foot-wait-press.spec.ts (new) red at 1440x900 by mouse and 390x844 by touch, at "the
+drawer stays open" (elementFromPoint: the <canvas>). The shield (helmet.html: the waiting drawer keeps its own pointer events,
+its contents take none, and its pointerdown stops at it, `attachInput`'s overlay stop): green at both. The mutant (the shield
+removed in helmet.html, built, the served neural.css sha256 94670c0a…, the unshielded build's own): red at the same claim, the
+source restored (cmp). The shield costs −26 B raw / −4 B gzip (neural.css; neural.js byte-identical). Three comments in
+app.src.jsx that still named fields d69fb8efa removed (`_paneTransition`, `_bgAutoPaused`, `_currentDeckKey`) say they are
+gone. The stopped run's answer-mode and gameplan-study-live edits (a wait for `data-foot-wait` before a press) are dropped:
+dev's two files ran 66 of 66 on the shielded build (once, then twice over), so the cause they named was not measured here;
+gameplan-study-live :126/:219 (dev's PLAN3 intermittent) did not show. belt-avatar's "the player opens the sidebar" read the
+open foot inside D2's wait (its press on the player is the boot's first, which asks for belt-art.js): 1 red in 7, the disc at
+(13, 834), not (17, 840); it now reads the foot once the drawer shows (belt-art.js 1.5 s late: the old read red 2 of 2, the new
+green 2 of 2). FIGURES (check_payload_budget.py on clean builds, `npm run dev:neural:app`, the served wire equal to neural/dist;
+dev 2a6695db1 built the same way beside it): eager 396,696 B gzip (dev 394,327: +2,369; 3,004 B under this round's 399,700),
+eager raw 1,515,143 B (dev 1,507,688); deferred 592,410 B raw (dev 582,552: +9,858, belt-art.js 9,974, reader.js +14, the
+charset −130), the ceiling stepped to it in its own commit, 7,590 B under the owner's 600,000; payload-first-hand core
+416,073 B (dev 413,617: +2,456; 7,136 B under 423,209), its total 449,143 B gzip (dev 446,687). RUNS (the local config on its
+own port, one worker, each under the build lock): the 26 spec files this branch changes against dev (foot-wait-press among
+them) in four slices, 463 tests: 458 passed, 4 skipped (esc-leaves-roll's own, at 390x631), 1 red (belt-avatar's, above; the
+file 11 of 11 after); answer-mode and gameplan-study-live 66 of 66; `npm run test:units` 2,253 of 2,253; `npm run ci:validate
+-- --keep-going` 29 replayed, 27 passed, red only the actionlint pair (no actionlint binary on this machine).
+
+**The archive's list of what was replaced, for this entry.** These lines stood in that list near this file's head until the
+merge with dev v1.400.0 (PR #526), whose own lines went in at the same place; they are kept here whole, word for word, so
+dev's text stays this file's untouched prefix:
+- **The search icon "next to the open drawer icon"** (owner, v1.254.0: 6 px right of it, at its top) — **moved v1.401.0**
+  under it, in its column, at the drawer's search box row (the owner's lab "medal" #30). legend-search.spec.ts says both.
+- **The badge's "Today: 12 of 20 cards · 2 rolls"** (owner U46 b, v1.242.0) — **left v1.401.0** with the two-tier foot (lab
+  #10): the goal slab says the cards, Last rolls the rolls; `rollDays` is still kept and synced (the save offer reads it).
+- **Practice as a row of the drawer's list, with the belt row under it** (U56 e, U60 b; STAGE2's one belt in the drawer,
+  v1.276.0) — **moved v1.401.0** to the foot as the goal slab, the belt worn by the badge's avatar (lab #10, #89); Master the
+  game keeps its own belt row and number.
+- **The drawer's foot hidden in practice** (challenge-ui.css, v1.248.0) — **shown v1.401.0**, the slab in the practice
+  bar's colour (lab #44, #46); the guest's save line still hidden there. At 390x631 the list is that much shorter (the
+  v1.401.0 entry lists the specs re-stated).
+- **The guest's badge link always "Save"** (v1.242.0) — **"Log in" v1.401.0** until he has something here, then "Save" (lab #10).
+
+**This round, the second of 14 Dec 2026: merged with dev v1.400.0 (PR #526, the practice card); D2 on the card; LAB PARITY against 3987; the figures and the runs.** MERGE: origin/dev e0f61c6ba (v1.400.0, PR #526; v1.399.4, PR #527, the screens gallery) as a real merge, b30b16729: 13 files in conflict, rerere replayed none. app.src.jsx keeps both sides (`applyDeckVisibility`: practice's grid display on the belt's D2 line; `_layoutPane`: practice's block, then `_paintGoal()`); challenge-ui.css takes practice's card-over-the-sidebar block whole, then the belt's rule hiding the guest's save line under the card; docs/Neural.md the belt's foot with practice's removal of its PUX1/≡ sentence (74,016 of 74,017, not raised); this archive dev's text byte for byte, then this entry whole, the belt's 11 lines of the replaced-surfaces list carried into its end (above); budget_docs.json dev's, +50,000 as the number alone in its own commit (94600a84f); budget_site.json and the fingerprint dev's (the deferred steps and the app rows after); 1.401.0. The (A) removals of LAB BELT SEARCH stand. Restated (STALE SPEC, each old claim run first on the merged build, red, no assertion dropped): the five specs in conflict (belt-row, master-cloze, master-list, practice-drawer PD5, practice-page P1-F); belt-avatar's brand ("BJJGraph", lab #65) and Q5 a's fold through `masterListSeam` (≡ gone, U280 d) (fac103dcb); practice-card-over's list scroll (Master the game's row is the foot's slab here) and save-lines' one ✕ (U262 a folds the card first) (b3807ba49). Dev's screens recipe flash-browser-due called the removed `openDueSession`; it now calls `openFlashBrowser("due", "Due Today")` (6eac2d586). D2 ON THE CARD (4c26cab53): the map's play opens the drawer straight on the practice card, and that open can be in D2's wait; the shield gives the press to the drawer, and practice's fold capture folded the card on a press that began on the drawer, so a card the player had not seen was folded and the session dropped (4 of 4 on the merge, 1440x900 mouse and 390x631 touch). The fold now takes no press that began while the drawer waits (`data-foot-wait`). foot-wait-press.spec.ts's new journey: red on the merge at both sizes at "the practice card is still up", green with the guard; mutant F2 (the guard out, served neural.js bb1622c8, the merge's own) red at that claim; mutant F1 (the shield's old rule back, neural.css 80dce37a) red in all four: practice did not change the fall-through, the shield holds it; belt-avatar's foot-wait read holds. LAB PARITY (the lab on 3987 read as a client only: its dock hidden in my page, its event and API calls blocked, no uxai command, nothing started or stopped there; the same seeded player signed in as player@example.com, white belt 0 of 20, a black belt 1003 with 11 of 20, and a guest; 1440x900 by mouse, 390x631 by touch; sheets belt-1440.jpg and belt-390.jpg, and their -after): two gaps, fixed to the lab's computed values, each claim red first (2b1e47bbd): the open card's goal slab is the card's own bottom (#38; #58 over #46: #0b0d18, the card's sides and a hairline, corners 0 0 12 12, no gap under the bar, a ⌄ for the play; hovered, only the ⌄ lights), and the account menu stands 10 px over the slab, its right edge on the you row's (it covered the slab); belt-sheet D2's one-look predicate restated for the practising slab. The rest have a reason: the lab's mock (Guest while signed in), the belt's own (a black belt's number on the map before the drawer's first open), a ruling (Q5 a: the phone's you row under a card), dev moved (#523's first card, the map); no gap left. FIGURES (check_payload_budget.py on clean builds, neural/dist and both served app dirs emptied, the served wire equal to neural/dist; dev e0f61c6ba's own clean build beside it on the same data files): eager 396,887 B gzip (dev 394,455: +2,432; 3,113 B under 400,000, 2,813 under 399,700; −796 B on the delta cap's baseline 397,683, cap +5,000), eager raw 1,515,919 B (dev 1,508,264); deferred 596,190 B raw (dev 585,923: +10,267, belt-art.js 10,385), the ceiling stepped to it twice in its own commits (a3b09f21b, 7d7366837), 3,810 B under 600,000; first-hand core 416,271 B (dev 413,774: +2,497; 6,938 B under 423,209), its total 449,341 B gzip (dev 446,844). RUNS (the local config on its own port, each slice under the build lock, under 20 minutes, on the final build): the 28 spec files this branch changes against dev, with practice-list-route and corridor-reach (the merge reaches them), in six slices: 41 of 42 (the red, belt-sheet D2's "the map's play", made stale by the parity fix and restated: the file 20 of 20 after), 90 of 94 (the 4 red were red on fac103dcb's build too: the merge's stale premises above, restated), 120 of 120 (those two files among them), 176 passed and 4 skipped (esc-leaves-roll's own, at 390x631), 87 of 87, and payload-first-hand alone 1 of 1; `npm run test:units` 2,253 of 2,254 (1 skipped); `npm run ci:validate -- --keep-going` 30 replayed, 28 passed, red only the actionlint pair (no actionlint binary on this machine); `npm run build:forward`, then `npm run validate:dev-hub` OK. The app rows are re-seeded last.
+
+**This round, the third of 14 Dec 2026: LAB PARITY for the phone's map player at 390x631; five gaps fixed to the lab's computed values.** On 075ee76af (dev v1.400.1, PR #529, merged in). The lab on 3987 read as a client only, as before (its dock hidden in my page, its event and API calls blocked, no uxai command, nothing started or stopped there). The landing put aside on both pages the way a player does: one tap on the bare map closes the page whole and the address goes to "/" (BGCLOSE; the lab runs v1.303.0), which frees the corner on both (last round's closes left a section or a notice holding it). The same seeded player signed in as player@example.com (white belt 0 of 20, then black belt 1003 with 11 of 20) and a guest; the computed boxes and styles of the drawer button, the search under it, the play, the belted avatar, the slab and the card, and each one's tap, compared. SAME: every box and gap of the rail (10,16 and 10,62 at 44x44; the play 14,520 44x44; the player 12,571 48x56, 7 px under the play), the belt's drawing, the player's press and hover, the slab and its runs, and every tap (the player and the drawer button open the drawer on its list, the search opens it with the field focused, the play opens Master the game with the slab as the card's own bottom, the slab's tap folds the card). GAPS, each claimed red first (belt-avatar "LAB PARITY", 390x631 by touch and 1440x900 by mouse, c2f038230), fixed in its own commit, each mutant red at its own claim only and its source restored (cmp): the map's play without the icons' drop shadow, lit .06, pressed .95 (#26, #29; 3dcbdaca6); the map's disc with the 1 px ring alone (#11; e5a70a9b9); the map's tag with one soft shadow (#11; 9cc15e6b7, belt-sheet D1 restated as STALE SPEC: alike but for the tag's shadow, 6 of 6); the foot's band as the lab's gradient, .2 to .6 (#2; ba0401564); no band while practising (#38; ccaaa482a). Not gaps: the lab's mock (the white cloth #e9e6dc against the belt row's #e6e2d6; the guest's purple disc and "Guest / Log in" for a signed-in player; "50 days" from its 20 points a day), rulings (Q5 a: the slab alone under a card on a short phone; Q8 a: a black belt's number on the map from the start, the 11 px label; the cog's 44 px ring, Neural.md's Control sizes), and dev moved (the camera, ESC1 v1.343.0; the legend, v1.395.0; the card's content, #523; the drill's background, #526). Sheets: belt-390-map.jpg and belt-390-map-after.jpg. FIGURES (check_payload_budget.py exit 0 on a clean build of bed41c259, neural/dist and both served app dirs emptied, the served wire equal to neural/dist): eager 396,903 B gzip (+16; 3,097 B under 400,000; −780 B on the delta cap's baseline 397,683, cap +5,000), eager raw 1,515,988 B; deferred 596,298 B raw (+108, all belt-art.js, 10,493 B), the ceiling stepped to it in its own commit (bed41c259), 3,702 B under 600,000; first-hand core 416,289 B (6,920 B under 423,209), its total 449,359 B gzip. RUNS (the local config on its own port, under the build lock, on that build): belt-avatar, belt-sheet, foot-wait-press, account-menu, practice-card-over and save-lines 61 of 61; practice-card-frame, practice-drawer, practice-page, master-list, master-cloze, sidebar and history-replay 154 of 154; payload-first-hand 1 of 1. tests/artifacts/build_fingerprint.json is not touched by this round's commits.
+
+**This round, the fourth of 14 Dec 2026: the fix round of PR #530 (D2 re-ruled, the 14 CI reds of run 49346119723, practice-card-frame:191, the independent reader's M1 to M3 and Lows).** On 3e8435319. The parity agent for the phone's map player was stopped on the owner's word, its committed work kept (the third round, above); what it did not compare is in the PR body's Known not-done. D2, MEASURED FIRST on clean app dirs: the foot's rules back in helmet.html's eager sheet, only the belt's drawing deferred (D1 kept), eager gzip 397,672 B (2,328 B under 400,000; -11 B on the delta cap's baseline 397,683, cap +5,000), so option 1 is built (62ccda905): the wait, its shield, `data-foot-wait`, `NG_FOOT_WAIT_MS` and `_footShow` gone, the drawer drawn and pressable on the press that opens it. The foot's look did not move: every computed property of every element of the map's corner (shut), the foot (open) and the practising foot, at 1440x900 and 390x631, a white and a black belt, 0 differences between 3e8435319's build and option 1's. D2's 12 CI reds (reference-search:155, early-presses:234, practice-reader-fixes' 10) green with their specs unchanged. D2's own claims run first on option 1's build: 16 of 17 red, restated (foot-wait-press: drawn at once, a press at the open is the drawer's and folds no practice card; belt-sheet D2: shown on the press by every way, never unstyled, the drawing landing into the open drawer; ABORTED, the reader's M2 as reduced: the foot's icons 20 and 18 px, every foot control pressed, the disc without its belt until the drawing lands, 1440 and 390x631; belt-avatar's foot read, with the drawing held, 906fc35fd), the 17th ("landed before the press") kept; the removed claims named in each file's header and the PR body. Red-proof: W2 (3e8435319's own clean build) red on 20 of the 21 new claims (the 21st, the kept "landed before the press", green on both builds as it should be); W1 (the wait brought back alone, the rules still eager) red on 20 of 21 (the same kept claim green). M1 (93e461914): the slab outside the menu's own press; mutant M1 red at both sizes at "the slab's press shut the menu". M3 (5c776ee63): belt-row's two dropped claims restated on Master the game's own row; mutant M3 red at both sizes at "a quiet placeholder". L1 (ae9257855): a line spent only while the drawer is drawn (W2 red at both sizes). L2 (c039b222c): no days part past 3,650 days, tests/belt_avatar.test.mjs at 3,650 and 3,651 (AV-M10, AV-M11 red; 13 of 13). L4 (legend-search's header), L7 (this entry's local paths out) and the NOTEs (L3, L5, L6, the provenance hash: e9d614da2 is 085fff4cd, the same tree bcca98bbe; the screens tool's names) in 30211facd. HOVER-LIGHTS:666 (1440), APP: dev be49ca270's app green 3 of 3; on the belt the player's corner box was one of the boxes a pointer's name keeps clear of, so Elbow Escape from Back's name had no clear side and kept its usual one, on the article, its star under the page's text (dev: the mirror side, its star on the map, so the test walks the next pair). Fixed (456346f29): the player's box not counted against a hovered pair's name, and the player steps out while that name stands on its corner (`data-yield`); belt-avatar claims it (red before at "its star is the press under its centre"); H1 (the player's box counted again) red there and in hover-lights:666, H2 (the player never yields) red at "the player steps out". LISTS-MENU:367 (390x631), APP: dev green 3 of 3 (its 75 px foot, the ⋮ at 337, the 281 px menu above at 8..289); the belt's 119 px foot put the ⋮ at 293, 4 px short of the 8 px gap, and the menu flipped below over the hand's cards. Fixed (dbd41ad76): above while it fits under the 8 px inset; LM1 (the old rule) red at "the menu covers no card of the hand". PRACTICE-CARD-FRAME:191, TEST TIMING over an APP RACE: under a slow profile (CPU 5x by CDP, deck chunks +1.5 s, --repeat-each 10) red 10 of 10 on dev's app and on the belt's at "no text before the ask" ("Loading 10 cards…" after the 3 s lifter), plain 6 of 6 green on both; restated inside the lifter's 3 s (STALE SPEC, no assertion dropped), test 2 then red 6 of 6 slow at "the card holds the focus" (a lift by the lifter between the card's open and its deck gave no focus). Fixed (30b70442d): `_unframe` gives the focus as the ask's lift does; new 2b (the deck held past 3 s: the frame gives way to "Loading N cards…" in its box, the card that lands holds the focus, Space answers), red before, green plain and slow (12 of 12); F5 (the focus line out) red at "the card holds the focus", on the guarded code too. UNITS on the first final build found two reds: tests/gameplan_study_host_app.test.mjs (the new `_unframe` threw in the stand-in app that draws no page; guarded, c02620f34, red on 30b70442d's source, 12 of 12 after) and tests/neural_dossier_content.test.mjs (a clip dev v1.400.1 took out of the source still in this worktree's generated content: not code, 9 of 9 after scripts/regenerate_neural_data.py); the final build was made again after that regeneration (game-model.worker.js, game-study.js, game-study.worker.js and game-values.js the same size, new bytes) and every final run repeated on it. Each mutant built into the bundle, its served sha256 checked, the source restored (cmp). FIGURES (check_payload_budget.py exit 0 on a clean build of c02620f34, neural/dist and both served app dirs emptied, the served wire equal to neural/dist): eager 397,749 B gzip (+846 on the third round's; 2,251 B under 400,000, 1,951 under 399,700; +66 B on the delta cap's baseline 397,683, 4,934 B of the cap's +5,000 left), eager raw 1,520,561 B; deferred 591,901 B raw (-4,397, all belt-art.js, 6,096 B), the ceiling stepped DOWN to it in its own commit (13b7ae479; its note's eager 397,750 B was measured before the guard), 8,099 B under 600,000; first-hand core 417,146 B (6,063 B under 423,209), its total 450,216 B gzip. RUNS (the local config on its own port, under the build lock, on that build): the five CI-red files (reference-search, early-presses, practice-reader-fixes, hover-lights, lists-menu) 126 of 126; practice-card-frame --repeat-each 5 20 of 20; belt-avatar, belt-sheet, foot-wait-press, belt-row, account-menu, sidebar, save-lines and legend-search 102 of 102; practice-card-over, practice-drawer, practice-page, master-list, master-cloze, map-press-closes-page, esc-leaves-roll and map-cloze-look 236 passed, 4 skipped (esc-leaves-roll's own at 390x631); payload-first-hand 1 of 1; `npm run test:units` 2,255 of 2,255. No local full suite.
+
+**Then, the same evening: practice-card-frame:191 out of this PR, by the orchestrator's order.** Its fix is its own PR (v1.400.2, seat practiceux), which this belt takes by merging dev. So 30b70442d and c02620f34 are reverted in d032a6b5b: the spec is dev's byte for byte and `_unframe` is dev's again. The round's findings went to that seat through the orchestrator: under the slow profile (CPU 5x, decks +1.5 s) test 2 was red 10 of 10 on dev be49ca270's app and on the belt's alike, at "no text before the ask" (the 3 s lifter lifts the frame onto the card's own "Loading N cards…" before the first ask); with that claim bounded to the frame's 3 s, the belt's app was red 6 of 6 at "the card holds the focus" (a lift by the lifter before the deck lands gives no focus; dev's `_unframe` is the same code). FIGURES on a clean build of d032a6b5b (check_payload_budget.py exit 0; neural/dist and both served app dirs emptied, the served wire equal to neural/dist): eager 397,687 B gzip (+4 B on the delta cap's baseline 397,683, cap +5,000; 2,313 B under 400,000), eager raw 1,520,318 B; deferred 591,901 B at its ceiling; first-hand core 417,083 B. RUNS on that build, under the build lock: practice-card-frame (dev's spec) 9 of 9; practice-card-over, practice-page, master-list, practice-reader-fixes and practice-drawer 100 of 100; payload-first-hand 1 of 1; `npm run test:units` 2,255 of 2,255.
+
+## v1.401.2 — A study earns no coin: Tap and Carry On waits for the next Normal staging, a coin tied to a challenge for the next real roll (OFF6; 14–15 Dec 2026)
+
+**The fault** (found by OFF5, the opponent-Off tests, PR #531). A study (Settings' Opponent at Off, `_studyRoll`) keeps the
+roll's beats from the challenge engine (NG_STUDY_UNCOUNTED, OFF1), but `roll_staged` counts in a study (the Roam challenge is a
+staged roll anywhere). The coin Tap and Carry On is a sequence in the engine (`ngRewardChanges`): a lost `roll_end` arms
+`afterLoss`, and the next `roll_staged` pays it. So a Normal roll lost in a defender's seat, then Opponent set to Off and a roll
+staged from the map, paid the coin during the study (measured 14 Dec: `_studyRoll` true, then roll_staged, then coin_earned
+tap-and-carry-on, stored in `coins`). In Off alone, a lost belt test (a belt test always plays the opponent) armed it the same way.
+**The second fault, the independent reader's H1 on the first fix:** the coins tied to a challenge (Houdini, Pulled Guard Again,
+Oss and Found) are paid on any beat once their challenge is done, and `sheet_opened` counts in a study, so twelve videos in a
+study paid Oss and Found; a coin whose challenge was done but never paid was paid on a study's first counted beat, and a snapshot
+(`_refreshChallengeEvidence`, which does not pass through `fx`) could pay one mid-study. Ruled 15 Dec: nothing pays a coin on a
+beat marked study; every coin waits for the next real roll's beat, with no new stored key and nothing lost.
+
+**The fix.** `noteChallenges`, the one funnel `fx` and the snapshot share, marks every beat while `_studyRoll` is latched
+(`study: true`; the logged beat keeps its own props). On a marked beat `ngRewardChanges` pays no coin of any kind. A coin tied to
+a challenge is read from the challenge state on every call, so it is paid on the first beat without the mark, once: the next real
+roll's first beat (`_studyRoll` stays latched until a roll starts; closing a study does not clear it), or a later load's snapshot
+taken before any study starts. The event coins fire on beats a study never sends. Tap and Carry On keeps its own term: a marked
+`roll_staged` neither pays nor clears `afterLoss`, and a study never clears it either (its `roll_end` never reaches the engine),
+so the coin waits for the next roll staged with the opponent on, played or not (pressing a place on the map stages one). New roll
+(`startRoll`) and a belt test (`startBeltTest`) send no `roll_staged`: such a roll pays nothing, and its `roll_end` re-arms the coin
+on a loss and clears it unpaid otherwise, as before OFF6 (the reader's L2 and L3: the first wording said "the next real roll, a
+belt test included"). Left as it was and noted at `stageRollAt` (L4): a staging the ruleset refuses still sends `roll_staged` under
+the board's previous roll. No stored key changes: `afterLoss` lives in `_challengeRuntime`, which is not stored; no list of owed
+coins is kept; `coins` keeps its shape (a coin paid late carries the paying beat's technique as `context`, which no surface shows).
+
+**Pinned.** tests/study_no_coins.test.mjs (the app's own `fx` and `noteChallenges` with the engine and the catalogue loaded):
+test 1, both sequences across a lost roll, a study and the next Normal staging; test 2, a study's beats and a mid-study snapshot
+pay neither Houdini (done before, never paid) nor Oss and Found (twelve videos in the study), and the next real roll's first beat
+pays both, once. e2e/journeys/off-no-coins.spec.ts (the lost roll in a defender's seat, a study staged from the map, then Normal;
+its own file, so PR #531's helpers in opponent-off.spec.ts are not declared twice when both land). Mutants, each alone, the bundle
+rebuilt for the journey, against a green run (15 Dec): Tap and Carry On's `!study` term removed -> the unit and the journey at "the
+armed coin waits" / "the next Normal staging" (the skip still stops the payment; the coin is lost); a study's `roll_staged`
+clearing `afterLoss` -> the same; the skip of every coin removed -> the unit's test 2 at "a study: no coin (Houdini, ...)", the
+journey green (recorded); the mark put back in `fx` only -> test 2 at "a study's snapshot: no coin"; no mark -> both files at "no
+coin"; dev's code -> both. "commit" dropped from NG_STUDY_UNCOUNTED is now green in study_no_coins (the skip covers Research
+Position too) and red in tests/study_uncounted.test.mjs test 1. Synced with dev v1.401.0 (the belt, PR #530) first; the belt
+touches no coin path.
+
+## v1.401.3 — The practice card's frame spec reads up to the first ask, and a late deck no longer takes the keys from the card on the page (FRAME191, 14 Dec 2026)
+
+`e2e/journeys/practice-card-frame.spec.ts` test 2 ("a new player…") went red on CI three times on PRs that changed no app
+code: #529 once, #531 twice, all in shard 3. Crossing app × spec found two causes. Both happen on a new player's late swap
+(`_practiceValueLanded`, round 2's M1). The value is priced after the first card is drawn, and the page, untouched, then opens
+the priced plan's first place, whose deck is often still on its way.
+
+- **Test timing** (#529, #531's first run: "no text before the ask, and no wait lifted before it"). The read took every reading
+  up to the poll's success. When the poll first looked after the swap, the swap's "Loading 4 cards…" (drawn after the first
+  ask, the frame long lifted) read as an early lift. The text read now stops at the first ask, as the spec's header always
+  said; the boxes are still read through the whole log. Test 2 reads its focus in the batch the frame lifts in, and presses
+  Space once the page has settled (the value priced and taken, the card drawn). Before, a Space between the swap and its card
+  reached no card.
+- **An app race** (#531's second run: "Space: the answer", 0 shown). Row ids are positions (`"s0"`), so the redrawn first row
+  has the old row's id. A chunk landing after the swap ran the old, detached row's deck callback: its `build` registered
+  `_miniReg["s0"]` over the card on the page, and Space, ⏎ and ← → (`_focusedMini`) acted on a card off the page. A keyboard
+  player on a slow network met it too; touch did not (the bar's buttons are the card's own). The callback now returns for a
+  row out of the document. The sheet is never moved, so such a row never comes back, and the row that replaced it asks for
+  the same chunk and draws it. New test 4 pins it. No stored data is touched.
+
+**Classification.** An instrumented copy of test 2 ran 8 times on CI (run 49393524204, a throwaway branch). All 8 were green
+and none swapped: the value landed after Space there, which ends the swap. Locally, holding the poll until the swap
+reproduced the first cause 8 of 8 with CI's record ("Other cards / Armbar from Armbar Control … Loading", the frame lifted).
+Delaying the first deck chunk the page asked for (1.5 to 2 s) reproduced the second cause 8 of 8 whenever Space came after
+that chunk landed, and 0 of 4 when Space came before it. Test 4 holds exactly the first card's chunk.
+
+**Proof.** A scratch copy of the spec (never committed) held `landed`'s poll until the swap. Under it the old read was red
+8 of 8, and the new read was green 30 of 30 with Chromium's CPU slowed 4x. At full speed the file ran 5 times over (20 of 20)
+and test 4 alone 10 of 10. Mutants, each red where named, 3 of 3:
+- S (the guard removed) → 4;
+- F3 (the lift without its loading test) → 2;
+- F4 (no focus at the lift) → 2.
+
+**The independent reader (MERGE AFTER FIXES; the app change judged correct and minimal).**
+- M1: test 4 now asserts that the swapped card keeps the replaced row's id. That id is content's choice, and without it S
+  has nothing to act on.
+- L1: test 1 reads the cloze's focus as the frame lifts. F4 now turns both tests red 3 of 3; test 1 was 2 of 3.
+- L2: the read before the ask checks the bar's wait too. Mutant B (the bar's wait lifted once the planner is in) is red 3 of 3
+  in tests 1 and 2, and green 6 of 6 under the read before.
+- L4, recorded as a non-kill: in multiple-choice mode the replaced row's late `render()` also spent the page's choices block.
+  The guard stops that too, but test 4 answers in classic mode.
+- After these changes the file ran 20 of 20, and the slow profile 30 of 30 again. The version moved to v1.401.3 (the belt PR
+  took v1.401.0).
+
+**study-story.spec.ts:26 red once on this PR's CI (a5bd18505), not this PR's.** "the corridor is drawn in Master the game"
+(`openCorridor`): the press measured on the row opened nothing.
+- An instrumented bundle counted the session row's deck callback, with the guard in and out, at full speed and at 4x CPU. In
+  20 study-story runs the callback ran 0 times, while a control (test 4) saw its one detached callback.
+- The likely cause is v1.401.0's guest belt line (`_placeBeltLine`). A belt reading landing late places the line under the
+  row and lifts the row between `clickByMouse`'s measurement and its press.
+- The next head was green on every shard.
+
+## v1.401.4 — The reader's Lows on #530 (R1-R3) and the account row under the card (R4)
+
+The independent reader's re-check of aefc28853 (MERGE; three Lows) and one finding on the v1.401.0 preview, each pinned red first on dev v1.401.0's build and by a named mutant (built into the bundle, the served sha256 checked, run, restored with cmp). R1: Enter on the goal slab left the account menu open over Master the game's card (no pointerdown, so `_acctMenuAway` never ran); `_goalPress` shuts it (account-menu.spec.ts claim 9; R1m). R3: the cog had `aria-haspopup="menu"` and no `aria-expanded`, and closing the menu by a key sent focus to the badge whatever opened it; both openers say open or shut and focus goes back to the opener (claim 10; R3b). R2: zoomed out (`_lodK` under 0.5) a hovered pair is named by the single label, which never asked the map player to step out; it does now (`onYou`, belt-avatar.spec.ts claim 8; R2a). Two faults of v1.401.0's own step-aside came with it. The test read the controls' boxes, which drop the player once it fades, so while frames ran it flickered (out and back every 0.2-0.3 s; claim 7 "every frame"; R2b): it reads the corner's own box (`_nameBlocks().you`). And the yield was written before the draw that decides it, so on the bare map, asleep once the mouse rests, it never came (claim 8; R2c): `_paintMapYield` follows `draw()`. R4: `[data-practice-page] button { min-height: 44px }` reached the foot, so with the card open "Log in" grew 16 -> 44 px (text 14 px lower, box to 909.5 of 900) and the cog 34 -> 44; the you row keeps its rest sizes, as the lab's does (`min-height: 0`, its link 36x16 at 865.5 in both states, read as a client) (claim 11; R4m). A 390x631 phone shows no account row under the card. FIGURES (clean build): eager 397,892 B gzip (+209 on 397,683; 2,108 under 400,000), neural.js 825,894 -> 826,685 B, neural.css 67,918 -> 67,967 B; deferred 591,901 B unchanged; first-hand core 417,293 B (+210; 5,916 under 423,209). RUNS on that build: account-menu and belt-avatar 27 of 27; 14 nearby files (hover-lights, map-names, seat-star, known-move-seal, map-press-closes-page, save-lines, foot-wait-press, practice-map-press, master-list, sidebar, belt-sheet, guest-join, pane-law, live-roll-drawer-press) 242 of 242; payload-first-hand 1 of 1; `npm run test:units` 2,254 of 2,255 (verify_clips' deadline case red once under load, 3 of 3 alone; untouched here).
+
+## v1.401.5 — Beside any section of a node's page the win bar fades 3 s after its last value; the map alone keeps it (WINFADE, 15 Dec 2026)
+
+**The rule** (owner, before the release: "fade out after 3s when other elements are shown like any article things", then "any
+article sections"). With any section of a node's page on screen (`_mapAlone` false), the bar shows for 3 s after its last new value
+or its coming into view, then fades (`data-faded`: .3 s of opacity, then `visibility:hidden`). A new value brings it back at once;
+the map alone keeps it; away (`data-away`: under the column, a study) wins, so opponent Off never shows it. The brief's name,
+WINBAR1, is the 11 Nov rule's, so the code says WINFADE.
+
+**The code.** One timer, one owner: `updateUiShift` stamps `_winAt` on a new value (`_winVer`, bumped by `_paintWinThermometer`
+when the text or hand changes) or when the bar turns live, and writes `data-faded` from `_within(_winAt, NG_WINBAR_FADE_S)`.
+`_mapAlone` counts the dealt hand only once the reader holds it as Moves (the first cut counted a hand on the bare map;
+sidebar.spec.ts:479 went red). At 390 a page up already has the bar away; the legend was already `pointer-events:none`.
+
+**Pinned** by e2e/journeys/winbar-fade.spec.ts; its header lists the mutants (never armed, not re-armed, a new value not bringing
+it back, the fade with the article away, the CSS rule gone: each red where named) and the hand term of `_mapAlone`, NOT KILLED.
+Specs that read the bar past 3 s beside a page (legend-search, winbar-fold, opponent-off OFF5, map-sleeps) read it as shown or
+faded; where one claims it AWAY it now reads `data-away` too (land-layers, legend-search, reader-fold, winbar-fold), since a faded
+bar is hidden as well: read by visibility alone, the harness's bar-never-away survived. All twelve win-bar rows of
+tests/artifacts/neural_app_mutants.mjs are killed at their claims (eight retargeted; four had matched nothing since v1.399.3).
+Eager gzip 398,347 B with dev v1.401.4 merged: +194 B over #536's 398,153 B, 1,653 B under the action line.

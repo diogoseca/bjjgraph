@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { journey, masterListSeam } from "../dsl"
 
 /**
  * A PHONE'S LOOK FROM THE CLOZE (L2b S3, v1.297.0). The orchestrator's ruling (b) on L2b Part A, 19 Nov 2026: "A 'Map'
@@ -64,7 +64,7 @@ const PLACES = ["Mount|Bottom", "Side Control|Bottom", "Closed Guard|Bottom"]
 async function press(page: Page, selector: string, what: string, touch: boolean, scroll = true) {
   // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
   // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
-  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await press(page, "[data-master-list]", "≡, the list", touch, false)
+  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await masterListSeam(page)
   if (scroll) await page.locator(selector).first().scrollIntoViewIfNeeded()
   const at = await page.evaluate((sel) => {
     const el = document.querySelector(sel) as HTMLElement | null
@@ -176,7 +176,7 @@ const look = (page: Page) => page.evaluate((seat) => {
     light: L ? { k: L.k, place: L.place, holes: L.holes.map((h: W) => h.i), marks: L.marks.map((m: W) => ({ i: m.i, gold: m.gold, pale: !!m.pale })) } : null,
     hidden, names: (a._lastNameBoxes || []).map((b: W) => ({ w: b.w as string, i: b.i as number })),
     pill: pr ? { x: pr.left + pr.width / 2, y: pr.top + pr.height / 2, h: pr.height, top: pr.top, bottom: pr.bottom, inMap: pr.top >= cv.top + R.top && pr.bottom <= cv.top + R.top + R.height && pr.left >= cv.left + R.left && pr.right <= cv.left + R.left + R.width, hit: document.elementFromPoint(pr.left + pr.width / 2, pr.top + pr.height / 2) === pill } : null,
-    bars: document.querySelectorAll(`[data-cloze="${seat}"] [data-cz-row="ask"] .br`).length, shown: !!(c && c.shown), place: a._seatMember(a.nodeForKey(seat), "bottom") }
+    bars: document.querySelectorAll(`[data-cloze="${seat}"] [data-cz-row="ask"][data-hid]`).length /* its hidden answers, blurred since v1.400.0 (#50) */, shown: !!(c && c.shown), place: a._seatMember(a.nodeForKey(seat), "bottom") }
 }, SEAT)
 /** the place and its moves on screen against the look's calm area (`NG_LIGHT.lookCalm`: 34 / 38 / 34 / 64, its foot clear of
  *  the pill), through the frame's own camera */
@@ -215,10 +215,12 @@ const theRoll = (page: Page) => page.evaluate(() => {
     card: a._landEl && a._landEl.isConnected ? (a._landIdx as number) : null, url: location.pathname }
 })
 /** a point of the visible map with nothing under it (the app's own hover test), or with a node under it (`node`) */
+// A thumb's distance (24 px) from every control as well (v1.401.0): the search icon now stands in the map band's left column
+// (the owner's lab "medal" #30), and a touch's own adjustment takes a tap 4 px from it to it (Chromium's touch adjustment)
 const mapPoint = (page: Page, node: boolean) => page.evaluate((node) => {
   const a = (window as W).__neural, c = a.canvas.getBoundingClientRect(), R = a._viewRect()
   for (let y = c.top + R.top + 14; y < c.top + R.top + R.height - 60; y += 9) for (let x = c.left + R.left + 14; x < c.left + R.left + R.width - 14; x += 11) {
-    if (document.elementFromPoint(x, y) !== a.canvas) continue
+    if ([[0, 0], [24, 0], [-24, 0], [0, 24], [0, -24]].some(([dx, dy]) => document.elementFromPoint(x + dx, y + dy) !== a.canvas)) continue
     a._updateHover({ clientX: x, clientY: y, type: "pointerup", target: a.canvas }); const h = a._hover ? a._hover.idx : -1; a._hover = null
     if (node ? h >= 0 : h < 0) return { x, y, node: h }
   }
@@ -237,8 +239,9 @@ test.describe("390x631, touch", () => {
     // the press: small to the eye, a thumb's size to the touch, and clear of the day's goal line under the heading
     const mp = await page.evaluate(() => {
       const m = document.querySelector("[data-cz-map]") as HTMLElement, r = m.getBoundingClientRect(), g = document.querySelector("[data-master-slim] [data-plan-goal]") as HTMLElement
+      // (since v1.400.0 the card shows no goal line, the owner's lab #45 and #76: the day's goal lives under the card; clear of it then)
       const gr = g.getBoundingClientRect(), hit = (x: number, y: number) => m.contains(document.elementFromPoint(x, y))
-      return { h: r.height, overGoal: r.bottom > gr.top + 1, edges: [hit(r.left + r.width / 2, r.top + r.height / 2 - 20), hit(r.left + r.width / 2, r.top + r.height / 2 + 20)] }
+      return { h: r.height, overGoal: g.getClientRects().length > 0 && r.bottom > gr.top + 1, edges: [hit(r.left + r.width / 2, r.top + r.height / 2 - 20), hit(r.left + r.width / 2, r.top + r.height / 2 + 20)] }
     })
     expect([mp.h <= 24, mp.overGoal], "the Map press is small and clear of the day's goal line").toEqual([true, false])
     expect(mp.edges, "and a thumb's press 40 px tall around it is still on it").toEqual([true, true])
@@ -328,9 +331,11 @@ test.describe("390x631, touch", () => {
     v = await look(page)
     expect([v.drawer, v.on, v.same, v.shown], "the pill brings the drawer back on the same shown cloze").toEqual([true, false, true, true])
     expect(await pillGone(page, pill3), "and the pill is gone, nothing of it over the drawer (M18)").toBe(true)
-    await press(page, "[data-master-bar] [data-cz-done]", "Done", true, false)
+    // v1.400.0 (the owner's lab #52): › grades the shown card and moves on; the place's Map goes with its cloze, and a graded
+    // cloze met again draws none
+    await press(page, "[data-master-bar] [data-cz-step]", "›", true, false)
     await j.advance(400)
-    expect(await page.evaluate(() => { const m = document.querySelector("[data-cz-map]") as HTMLElement | null; return !!m && !m.hidden }), "after Done there is no Map").toBe(false)
+    expect(await page.evaluate((seat) => !!document.querySelector(`[data-cloze="${seat}"] [data-cz-map]`), SEAT), "after the grade there is no Map for this place").toBe(false)
   })
 })
 

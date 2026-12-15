@@ -248,7 +248,7 @@
     ],
     "flashcards": [
       {
-        "question": "What must you establish before clearing the legs in the double under pass?",
+        "question": "Double under pass: what must you get before clearing the legs?",
         "answer": "The most critical element is establishing heavy, constant chest-to-chest pressure while maintaining deep bilateral underhooks. Without this consolidated pressure, the opponent can easily create space with frames, recover guard, or execute sweeps. The pressure must be so dominant that the opponent's mobility is severely restricted before you begin the lateral movement to clear legs.",
         "answer_line": "Chest pressure + deep underhooks",
         "distractors": {
@@ -259,10 +259,11 @@
           "trap": [
             "Clear legs immediately, no pressure"
           ]
-        }
+        },
+        "id": "b118c07b"
       },
       {
-        "question": "Why is lateral movement preferred over forward movement when clearing legs in the double under pass?",
+        "question": "Double Under Pass: why move sideways, not forward, to clear the legs?",
         "answer": "Lateral movement is preferred because it allows you to maintain constant chest pressure throughout the pass while methodically clearing one leg at a time. Forward movement tends to create vertical stacking pressure that can allow the opponent to invert, granby, or create scrambles. Lateral stepping keeps the opponent flat and controlled while systematically removing their defensive frames and leg barriers.",
         "answer_line": "Keeps them flat, avoids stacking",
         "distractors": {
@@ -273,10 +274,11 @@
           "trap": [
             "Stack up for maximum pressure"
           ]
-        }
+        },
+        "id": "5c8daa09"
       },
       {
-        "question": "They frame on your head and make distance during the double under pass: what do you do?",
+        "question": "Double under pass, they frame on your head: what do you do?",
         "answer": "Drive through their frames by lowering your head position and increasing downward chest pressure while circling toward the side of the frame. Do not allow vertical space to develop—instead, continuously drop your weight onto them. If necessary, transition your head to the opposite side of their body while maintaining underhook control, negating the mechanical advantage of their frame.",
         "answer_line": "Lower head, drive through frame",
         "distractors": {
@@ -287,10 +289,11 @@
           "trap": [
             "Rise up to create more space"
           ]
-        }
+        },
+        "id": "b9ce7e76"
       },
       {
-        "question": "At what point in the double under pass sequence is it safe to release your underhook grips?",
+        "question": "Double under pass: when is it safe to release your underhooks?",
         "answer": "You should only release your underhook grips when both of the opponent's legs are completely cleared and you are perpendicular to their body in a position to immediately establish traditional side control controls (cross-face and far arm control). Releasing the grips prematurely is one of the most common errors and often results in immediate guard recovery by the opponent.",
         "answer_line": "After both legs fully cleared",
         "distractors": {
@@ -301,10 +304,11 @@
           "trap": [
             "Release early to grab the collar"
           ]
-        }
+        },
+        "id": "17c115c3"
       },
       {
-        "question": "They insert a knee for half guard as you step laterally in the double under pass: how do you adjust?",
+        "question": "Double under pass, they insert a knee as you step: how do you adjust?",
         "answer": "Immediately stop the lateral movement and drive your hips back down onto their hips to prevent the knee from penetrating further. Lower your chest pressure and use your near-side underhook to control their bottom leg, pinning it to the mat. If the knee is already partially inserted, transition to a half guard passing sequence by maintaining your underhook control, establishing crossface, and working to clear the half guard hook before resuming the pass.",
         "answer_line": "Stop, drive hips down, pin leg",
         "distractors": {
@@ -315,10 +319,11 @@
           "trap": [
             "Back off to reset your position"
           ]
-        }
+        },
+        "id": "ac209486"
       },
       {
-        "question": "Which hand grip behind their back gives the most control in the double under position?",
+        "question": "Double Under Pass: which grip behind their back gives most control?",
         "answer": "A gable grip (palm-to-palm with fingers interlocked) provides the strongest connection and is preferred for maximum control. This grip allows you to squeeze your elbows together, tightening the underhooks and preventing the opponent from creating any space. The gable grip also facilitates the stacking variation when needed and provides better control when lifting or manipulating the opponent's hips during the pass.",
         "answer_line": "Gable grip, palms interlocked",
         "distractors": {
@@ -329,7 +334,8 @@
           "trap": [
             "Loose grip to save energy"
           ]
-        }
+        },
+        "id": "a2ee7c94"
       },
       {
         "question": "When should you abandon the double under pass for a back take instead?",
@@ -346,7 +352,7 @@
         }
       },
       {
-        "question": "Where should your hips be relative to theirs in the double under pass, and why?",
+        "question": "Double under pass: where are your hips relative to theirs?",
         "answer": "Your hips should be positioned at or below the level of your opponent's hips throughout the pass. This low hip position maximizes your weight distribution onto them, prevents them from elevating you for sweeps, and eliminates the space needed for guard recovery. If your hips rise above theirs, they can insert frames, create angles, and potentially execute hip bump sweeps or reguard attempts.",
         "answer_line": "Hips level or below theirs",
         "distractors": {
@@ -357,10 +363,11 @@
           "trap": [
             "Rise hips to drive weight down"
           ]
-        }
+        },
+        "id": "8994af6b"
       },
       {
-        "question": "How do you switch from double unders to side control grips without giving them guard recovery?",
+        "question": "Double Under Pass: how do you switch to side control grips safely?",
         "answer": "Release your grips sequentially rather than simultaneously. First establish crossface control with your lead arm while maintaining the far-side underhook. Your chest pressure must remain constant throughout—do not lift your weight during the grip transition. Only after crossface is secure should you release the second underhook to establish hip control or far-arm underhook. This sequential release ensures continuous control and prevents any window for the opponent to recover guard.",
         "answer_line": "Crossface first, release grips slow",
         "distractors": {
@@ -371,10 +378,11 @@
           "trap": [
             "Drop both grips immediately"
           ]
-        }
+        },
+        "id": "789c75ec"
       },
       {
-        "question": "What alignment stops a granby or inversion during your double under pass?",
+        "question": "Double under pass: what head alignment stops a granby or inversion?",
         "answer": "Position your head on the opposite side of their body from your passing direction, with your ear driving into their chest or shoulder. This head position combined with chest pressure pins their upper body flat and prevents the rotation needed for a granby. Your weight should be distributed diagonally across their body rather than straight down, making it mechanically impossible for them to generate the rotational momentum required to invert or roll.",
         "answer_line": "Head opposite side, ear driving in",
         "distractors": {
@@ -385,10 +393,11 @@
           "trap": [
             "Head up for better visibility"
           ]
-        }
+        },
+        "id": "91768d1a"
       },
       {
-        "question": "They get both feet on your hips before you get underhooks: what is your entry?",
+        "question": "Double Under Pass, feet on your hips: what's your entry?",
         "answer": "Control both of their ankles or pants at the knees to prevent them from straightening their legs and creating distance. Pin one leg to the mat by pushing the knee to the side while stepping your same-side leg forward to crowd the space. As the first leg is pinned, immediately swim your arm underneath for the first underhook while dropping your chest onto their remaining leg. The key is collapsing the distance between their feet-on-hips defense and your chest before they can extend fully.",
         "answer_line": "Control ankles, pin one leg first",
         "distractors": {
@@ -399,10 +408,11 @@
           "trap": [
             "Back away to circle around"
           ]
-        }
+        },
+        "id": "2e859282"
       },
       {
-        "question": "Which defensive tools do they lose once double unders are properly established?",
+        "question": "Double under pass: which defensive tools do they lose?",
         "answer": "Once double under position is established with proper pressure, the opponent loses the ability to create effective frames with their legs, significantly restricted hip mobility and movement, the ability to sit up or create upward pressure, and the mechanical advantage to create meaningful distance. Their arms alone cannot generate enough force to overcome the chest pressure, and their legs are controlled beneath your underhooks, leaving them in a highly compromised defensive position.",
         "answer_line": "Leg frames and hip mobility",
         "distractors": {
@@ -413,7 +423,8 @@
           "trap": [
             "Still free to invert and recover"
           ]
-        }
+        },
+        "id": "3528f31d"
       }
     ],
     "safety_considerations": "The double under pass is generally a safe technique for both practitioners when executed properly, but several safety considerations should be observed. When driving pressure onto the opponent, ensure you are using chest and shoulder pressure rather than driving your head into vulnerable areas like the neck or throat, which could cause injury. Be mindful of the opponent's spine and neck when stacking—avoid excessive forward pressure that hyperextends the cervical spine, particularly when using the stack variation. When training with less experienced partners, moderate your pressure to allow them to develop defensive capabilities without being overwhelmed. Always respect the tap if the pressure becomes uncomfortable or if breathing is compromised. For the person being passed, do not panic or use explosive bridging movements that could strain your own neck or spine—instead, focus on technical defensive responses. Both practitioners should communicate about pressure levels during training, especially when learning the technique, ensuring that the passer develops proper control without injuring their training partner.",

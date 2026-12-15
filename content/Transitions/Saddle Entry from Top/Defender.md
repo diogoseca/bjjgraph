@@ -62,7 +62,7 @@ description: "How to defend against Saddle Entry from Top in BJJ. Recognition cu
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "When is the best moment to defend the saddle entry from top, and what do you do then?",
+      "name": "Saddle Entry, defending from top: how do you stop it early?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most effective moment is when the attacker first establishes two-handed control on your near leg, before any step-over has begun. At this moment, immediately retract your knee to your chest while turning your hip away from the attacker and use your hands to strip the ankle grip. This denies the fundamental requirement for the entry. Every subsequent defensive opportunity is progressively harder because the attacker gains mechanical advantages with each phase of the entry they complete."
@@ -70,7 +70,7 @@ description: "How to defend against Saddle Entry from Top in BJJ. Recognition cu
     },
     {
       "@type": "Question",
-      "name": "They have stepped over your leg but not locked their feet: what is your best defense?",
+      "name": "Saddle Entry, stepped over, feet not locked: how do you defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Bring your far leg over the attacker's body and head to clear your knee past their leg configuration. This prevents the saddle from locking because the attacker cannot create the triangle entanglement if your knee clears their hip line. Simultaneously, push on their hips with your far foot to create separation. This requires hip mobility and timing, but it is the highest-percentage defense at this specific stage of the entry because it addresses the mechanical requirement of the lock itself."
@@ -78,7 +78,7 @@ description: "How to defend against Saddle Entry from Top in BJJ. Recognition cu
     },
     {
       "@type": "Question",
-      "name": "Why is extending your leg to fight the step-over a common but dangerous defensive mistake?",
+      "name": "Saddle Entry: what does extending your leg open up for them?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Extending the leg creates the exact space the attacker needs to thread their inside leg under yours for the entanglement. A straight leg provides a clear channel for the attacker's thigh to slide under, while also exposing the ankle to straight ankle lock attacks if the saddle entry fails. The correct response is the opposite: pull the knee to the chest and turn the hip away. A bent, retracted leg denies the threading space and the step-over angle simultaneously, addressing the root mechanics of the entry rather than fighting it linearly."
@@ -86,7 +86,7 @@ description: "How to defend against Saddle Entry from Top in BJJ. Recognition cu
     },
     {
       "@type": "Question",
-      "name": "How should you use your far leg throughout the saddle entry defense sequence?",
+      "name": "Saddle Entry defense: what does your far leg do throughout?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your far leg is your most important defensive tool and should be actively framing on the attacker's hip throughout the entire defense sequence. The frame prevents the attacker from closing distance to complete the step-over and creates separation that enables your near leg retraction. If the entry progresses despite the frame, the far leg can be brought over the attacker's body to clear the knee line. At no point should the far leg be passive on the mat, as this removes your primary barrier against the entry's completion and allows the attacker to progress unimpeded."
@@ -94,7 +94,7 @@ description: "How to defend against Saddle Entry from Top in BJJ. Recognition cu
     },
     {
       "@type": "Question",
-      "name": "The saddle is locked and they are attacking your heel: what is your priority sequence?",
+      "name": "Locked Saddle, they attack your heel: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Priority one: protect the heel by rotating your knee inward toward your centerline and keeping your foot flexed. This makes the heel inaccessible for hook attacks. Priority two: fight the opponent's grips on your ankle and foot with both hands using two-on-one grip breaks. Priority three: frame on their hips with your free leg to reduce their ability to tighten the position. Priority four: only after grips are addressed and hip pressure is reduced, begin moving your body toward the opponent to extract your leg. Never pull away explosively as this magnifies joint stress and submission effectiveness."

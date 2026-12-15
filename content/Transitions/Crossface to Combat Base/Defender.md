@@ -56,7 +56,7 @@ description: "How to defend against Crossface to Combat Base in BJJ. Recognition
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest and most effective defensive action against this transition?",
+      "name": "Crossface to Combat Base: what is the earliest defense you use?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest and most effective defense is winning the underhook battle on the trapped-leg side before the crossface is established. The underhook prevents flattening, enables you to turn into your opponent, and provides the offensive pathway for sweeps and back takes. Once the crossface is secured and you are flattened, all subsequent defensive actions become significantly harder and lower percentage."
@@ -64,7 +64,7 @@ description: "How to defend against Crossface to Combat Base in BJJ. Recognition
     },
     {
       "@type": "Question",
-      "name": "Why is maintaining your side angle critical when defending this transition?",
+      "name": "Crossface to Combat Base: why keep your side angle?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintaining your side angle prevents the crossface from achieving maximum effectiveness and keeps your hips mobile for following opponent's movement. When flat on your back, the crossface pins your head and shoulders to the mat with gravity assisting, making it nearly impossible to create frames or follow the extraction. On your side, you can generate hip escape motion, maintain frame structure, and threaten sweeps that force the top player to address your offense."
@@ -72,7 +72,7 @@ description: "How to defend against Crossface to Combat Base in BJJ. Recognition
     },
     {
       "@type": "Question",
-      "name": "What should you do if you recognize the leg extraction has already begun?",
+      "name": "Crossface to Combat Base, they start the leg extraction: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If extraction has started, immediately hip escape in the same direction as your opponent's movement to follow their hips and prevent separation. Simultaneously tighten your leg clamp and try to re-entangle their leg by hooking your top foot behind their knee. If the leg clears despite your efforts, immediately insert your feet on their hips or establish butterfly hooks to prevent combat base consolidation and recover to an open guard position."
@@ -80,7 +80,7 @@ description: "How to defend against Crossface to Combat Base in BJJ. Recognition
     },
     {
       "@type": "Question",
-      "name": "When is lockdown the appropriate defensive response versus fighting for the underhook?",
+      "name": "Crossface to Combat Base: how does lockdown compare to the underhook?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Lockdown is appropriate when you have already lost the underhook battle and are partially flattened, making it impossible to recover the underhook in time. The lockdown serves as a last-resort entanglement that prevents leg extraction entirely and gives you time to work back to a better position. However, if you still have the ability to fight for the underhook, that is always the superior choice because underhook provides offensive options while lockdown is primarily a stalling mechanism that delays rather than reverses the position."
@@ -88,7 +88,7 @@ description: "How to defend against Crossface to Combat Base in BJJ. Recognition
     },
     {
       "@type": "Question",
-      "name": "They have crossface and walk their free foot toward your head. What is this, and how do you answer?",
+      "name": "Crossface, they walk a foot toward your head: how do you answer?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "They are creating the extraction angle by shifting their body position to generate mechanical advantage for pulling their trapped leg free. Respond by immediately tightening your leg clamp, hip escaping toward them to close the angle they are creating, and using your far arm to frame on their bicep or shoulder to prevent them from driving forward. If possible, use the angle change to sneak your near-side knee in as a shield. The foot walk is the clearest signal that extraction is imminent."

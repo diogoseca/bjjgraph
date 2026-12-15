@@ -56,7 +56,7 @@ description: "Defend the S Mount Armbar Setup in BJJ. Recognition cues, escape t
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that your opponent is initiating the S Mount Armbar Setup?",
+      "name": "S Mount, defending: what is the earliest sign of the armbar setup?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is when the attacker shifts from single-hand or positional control to a deliberate two-on-one grip on your wrist. This grip change signals commitment to the arm attack rather than general S Mount maintenance. The moment you feel both hands securing your wrist, immediately reinforce your collar grip and prepare your free hand for defensive framing."
@@ -64,7 +64,7 @@ description: "Defend the S Mount Armbar Setup in BJJ. Recognition cues, escape t
     },
     {
       "@type": "Question",
-      "name": "Why defend during the S-mount to armbar transition rather than after the lock is set?",
+      "name": "S Mount to armbar, defending: why act during the transition?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "During the transition from S Mount to armbar control, the attacker must shift weight backward and change body position. This creates a brief moment of reduced stability where pressure on your shoulder decreases and their leg positions are adjusting. Once all five armbar control points are locked in, escape becomes exponentially more difficult because every defensive avenue is simultaneously blocked."
@@ -72,7 +72,7 @@ description: "Defend the S Mount Armbar Setup in BJJ. Recognition cues, escape t
     },
     {
       "@type": "Question",
-      "name": "They have two-on-one on your arm and lean back from S-mount—what escape sequence?",
+      "name": "S Mount, they have two-on-one and lean back: what is your escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First, reinforce your collar grip to prevent arm extension. Second, bridge explosively toward the attacker's legs to disrupt their base during the fall-back. Third, hip escape in the same direction to create lateral space. Fourth, use your free hand to push their leg off your head. Fifth, extract your arm and immediately recover to half guard. This sequence must execute as one fluid motion during the transition window."
@@ -80,7 +80,7 @@ description: "Defend the S Mount Armbar Setup in BJJ. Recognition cues, escape t
     },
     {
       "@type": "Question",
-      "name": "How should you manage energy when trapped in S Mount with the armbar setup imminent?",
+      "name": "S Mount, armbar coming, defending: how do you manage your energy?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use structural defense rather than muscular resistance. Maintain your collar grip through hand and forearm positioning rather than bicep strength. Breathe steadily to prevent panic-induced energy depletion. Conserve explosive effort for one well-timed escape attempt during the transition window rather than multiple desperate movements that exhaust you without creating meaningful positional change."
@@ -88,7 +88,7 @@ description: "Defend the S Mount Armbar Setup in BJJ. Recognition cues, escape t
     },
     {
       "@type": "Question",
-      "name": "When should you tap rather than continue defending the S Mount Armbar Setup?",
+      "name": "S Mount Armbar, defending: when do you tap instead of keep defending?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately if your arm reaches full extension with the attacker's hips tight against your shoulder and their legs controlling your upper body. At that point, the armbar is mechanically complete and further resistance risks serious elbow ligament damage. Also tap if you feel any sharp pain or popping sensation in the elbow joint. Training safety always takes absolute priority over positional survival."
@@ -96,7 +96,7 @@ description: "Defend the S Mount Armbar Setup in BJJ. Recognition cues, escape t
     },
     {
       "@type": "Question",
-      "name": "How should you prioritize your free arm's defensive functions during the setup?",
+      "name": "S Mount, defending: what jobs does your free arm do, in order?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The free arm serves three defensive functions in priority order: first, reinforce the collar grip on the trapped arm if it is weakening under the attacker's grip-breaking attempts; second, frame against the attacker's hip to resist the fall-back transition and maintain defensive distance; third, control the attacker's leg over your head to prevent full step-over completion. Avoid using the free arm to push randomly or reach across your body, which can expose it to a second arm attack or mounted triangle entry."

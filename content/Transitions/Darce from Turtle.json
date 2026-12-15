@@ -475,7 +475,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest cue of a darce from turtle, and what do you do immediately?",
+        "question": "Darce from Turtle, defending: what do you do at the earliest cue?",
         "answer": "The earliest cue is feeling opponent's arm begin to swim under your armpit while their chest pressure increases on your back. The immediate response is to tuck your chin hard to your chest, clamp your elbows tight to your knees to prevent deeper penetration, and begin pulling your far-side arm toward your centerline to prevent it from being trapped. Early recognition and response dramatically increases escape probability because the threading has not yet achieved the depth needed for an effective choke.",
         "answer_line": "Tuck chin, clamp elbows tight",
         "distractors": {
@@ -486,10 +486,11 @@
           "trap": [
             "Relax and wait to see depth"
           ]
-        }
+        },
+        "id": "cacf69a0"
       },
       {
-        "question": "Why should you move toward the Darce choke rather than pulling away from it?",
+        "question": "Darce from Turtle: why move toward the choke instead of pulling away?",
         "answer": "Moving toward the choke (turning your body into the opponent) reduces the angle of compression on your carotid arteries because it closes the space that the figure-four configuration needs to create bilateral pressure. Pulling away stretches your neck into the choke and actually improves opponent's choking angle by creating more space for their arm to compress. Turning in also creates the possibility of establishing inside position where you face your opponent, which eliminates the Darce angle entirely and creates scramble opportunities.",
         "answer_line": "Turning in kills the angle",
         "distractors": {
@@ -500,10 +501,11 @@
           "trap": [
             "Pull away hard to create space"
           ]
-        }
+        },
+        "id": "e293e557"
       },
       {
-        "question": "Their darce is locked and they're walking their hips. Which escape do you prioritize?",
+        "question": "Darce from Turtle, locked, hips walking: which escape do you pick?",
         "answer": "When the grip is already locked, your best option is to move with their hip walk in the same direction while working to extract your trapped arm. Use your free hand to grip your own wrist and pull the trapped arm toward your centerline. As they walk around, the movement can create momentary looseness in the grip that aids extraction. If extraction fails, attempt a granby roll in the direction of their hip movement to create a scramble before they settle into finishing position. Time is critical - every second they adjust brings you closer to submission.",
         "answer_line": "Move with hips, extract arm",
         "distractors": {
@@ -514,10 +516,11 @@
           "trap": [
             "Pull away from the rotation"
           ]
-        }
+        },
+        "id": "587a2366"
       },
       {
-        "question": "How should you manage breathing when caught in a partially locked Darce control?",
+        "question": "Darce from Turtle, partly locked: how do you breathe while defending?",
         "answer": "Breathe slowly and deliberately through your nose in controlled cycles to conserve oxygen and maintain mental composure. Avoid mouth breathing which accelerates panic and oxygen depletion. Take controlled inhales during moments when the compression slightly lessens, such as when opponent adjusts position. Never hold your breath as this depletes oxygen faster and triggers a panic response. Calm breathing allows you to think clearly and execute systematic escape sequences rather than explosive movements that waste energy and may tighten the choke.",
         "answer_line": "Slow nasal breaths, stay calm",
         "distractors": {
@@ -528,10 +531,11 @@
           "trap": [
             "Explosive breathing to escape"
           ]
-        }
+        },
+        "id": "b7767133"
       },
       {
-        "question": "What is the primary defensive objective against the Darce from turtle and why?",
+        "question": "Darce from Turtle, defending: what is your main objective?",
         "answer": "The primary defensive objective is extracting your trapped far-side arm from the choke configuration. The Darce choke requires your arm trapped against your neck to create compression on one carotid artery while opponent's forearm compresses the other. Without the trapped arm, the choke mechanics fail entirely - it becomes a loose headlock with no bilateral compression. Once the arm is free, opponent is left with a simple front headlock that you can defend through standard turtle escapes, sit-throughs, or guard recovery movements.",
         "answer_line": "Extract the trapped far arm",
         "distractors": {
@@ -542,7 +546,8 @@
           "trap": [
             "Push into the choking arm"
           ]
-        }
+        },
+        "id": "9662d119"
       }
     ],
     "training_progressions": [

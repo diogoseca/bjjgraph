@@ -74,7 +74,7 @@ description: "Learn to attack the belly down armbar from side control. Step-by-s
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What anatomical structure does the belly down armbar from side control primarily attack?",
+      "name": "Belly down armbar from side control: which joint does it attack?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The technique primarily attacks the elbow joint through hyperextension, targeting the ulnar collateral ligament and the joint capsule. The belly down position creates a fulcrum at the elbow by positioning the hip bones directly against the elbow crease while pulling the wrist in the opposite direction, generating extension force that exceeds the joint's physiological range of motion."
@@ -82,7 +82,7 @@ description: "Learn to attack the belly down armbar from side control. Step-by-s
     },
     {
       "@type": "Question",
-      "name": "Why is the belly down position more difficult to escape than a standard supine armbar?",
+      "name": "Belly Down Armbar: why is it harder to escape than a supine armbar?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The belly down position eliminates the two primary armbar escapes: stacking (driving forward over the attacker) is impossible because the attacker is prone with their weight driving downward, and the hitchhiker escape (rotating the thumb toward the mat to relieve pressure) is neutralized because the attacker's body weight pins the arm in place. Additionally, the prone position uses gravity to assist the hyperextension rather than fighting against it."
@@ -90,7 +90,7 @@ description: "Learn to attack the belly down armbar from side control. Step-by-s
     },
     {
       "@type": "Question",
-      "name": "What must be fully accomplished before committing to the step-over rotation?",
+      "name": "Belly Down Armbar: what must you have before the step-over rotation?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The target arm must be completely isolated from the opponent's defensive grip structure with secure two-on-one wrist control established. Premature rotation before full isolation allows the opponent to retract the arm during the transition, leaving the attacker in an unstable position straddling the opponent's head with no submission control and high vulnerability to guard recovery."
@@ -98,7 +98,7 @@ description: "Learn to attack the belly down armbar from side control. Step-by-s
     },
     {
       "@type": "Question",
-      "name": "Where exactly should the opponent's elbow be positioned relative to your body once belly down?",
+      "name": "Belly Down Armbar: where is their elbow relative to your hips?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The opponent's elbow crease must sit directly against your hip bones, with the elbow joint centered on the hip line. This positioning creates the fulcrum necessary for hyperextension. If the elbow is above the hip line, the force applies to the forearm ineffectively. If below, the leverage is diminished and the opponent can bend the arm to create an escape angle."
@@ -106,7 +106,7 @@ description: "Learn to attack the belly down armbar from side control. Step-by-s
     },
     {
       "@type": "Question",
-      "name": "What is the correct application speed for the belly down armbar finish and why?",
+      "name": "Belly down armbar finish: how fast should you apply the extension?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Extension must be applied slowly and progressively, never jerked or spiked. The belly down position creates extreme mechanical advantage that amplifies force far beyond what the attacker may realize. Rapid application can cause catastrophic elbow ligament damage before the opponent has time to process the pain and deliver a tap signal. Gradual pressure gives the defender time to tap safely."

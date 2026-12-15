@@ -249,7 +249,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal timing window to initiate the far side armbar from knee on belly?",
+        "question": "Far Side Armbar from KOB: when do you start the attack?",
         "answer": "The optimal timing is when the opponent extends their far arm to push against your knee or reaches across their body to frame. This defensive reaction exposes the far wrist and momentarily commits their arm away from their torso. Initiating before this reaction means the arm is tucked and inaccessible. Waiting too long allows the opponent to retract the arm after relieving pressure. The window is typically one to two seconds of arm extension.",
         "answer_line": "When far arm extends to frame",
         "distractors": {
@@ -260,10 +260,11 @@
           "trap": [
             "Wait until they go fully limp"
           ]
-        }
+        },
+        "id": "20586ab7"
       },
       {
-        "question": "What conditions must exist before attempting the far side armbar from knee on belly?",
+        "question": "Far Side Armbar from KOB: what must be true before you start it?",
         "answer": "You need established knee on belly with your knee on the solar plexus and a stable base, a collar or upper body grip with your near hand to prevent turning, the opponent's far arm extended or accessible rather than tucked tight, and sufficient balance to release your far hand and reach across without losing the position. If the opponent is already turned significantly to their side, the far arm angle makes this attack very difficult to execute.",
         "answer_line": "Stable KOB, collar grip, arm exposed",
         "distractors": {
@@ -274,10 +275,11 @@
           "trap": [
             "Release collar grip first"
           ]
-        }
+        },
+        "id": "18a8a0d0"
       },
       {
-        "question": "What is the most critical hip movement during the transition from knee on belly to armbar control?",
+        "question": "KOB to armbar: where must your hips land when you sit back?",
         "answer": "The most critical movement is using the knee on belly as a pivot point while swinging the leg over the head, then dropping your hips directly next to the opponent's shoulder with zero gap. Your hip bone should contact their deltoid immediately upon sitting back. If your hips land even a few inches away from the shoulder, the opponent can retract their arm or create enough space to begin an escape sequence that compromises the entire position.",
         "answer_line": "Hips land tight on the shoulder",
         "distractors": {
@@ -288,10 +290,11 @@
           "trap": [
             "Sit back with a gap to space"
           ]
-        }
+        },
+        "id": "1694684b"
       },
       {
-        "question": "What is the most common reason practitioners fail the far side armbar from knee on belly?",
+        "question": "Far Side Armbar from KOB: what is the most common reason it fails?",
         "answer": "The most common failure is initiating the leg swing before establishing secure wrist control on the far arm. Without the wrist locked down, the leg swing becomes a positional sacrifice — you abandon knee on belly's dominant pressure without securing the submission pathway. The opponent can easily turn, recover guard, or scramble during the transition when their arm remains free and they have no reason to stay flat.",
         "answer_line": "Swinging leg before wrist control",
         "distractors": {
@@ -302,10 +305,11 @@
           "trap": [
             "Swinging leg fast to rush it"
           ]
-        }
+        },
+        "id": "ee38fe40"
       },
       {
-        "question": "What specific grips are required at each phase of the far side armbar execution?",
+        "question": "Far Side Armbar from KOB: which grips do you use, in order?",
         "answer": "Phase one requires a collar grip with the near hand and belt or hip grip with the far hand for KOB stability. Phase two requires the near hand to release the collar and reach across to capture the far wrist while the far hand can briefly post for balance. Phase three requires both hands on the captured arm — one at the wrist and one supporting above the elbow — as you sit back into armbar control. The grip transitions must be smooth and deliberate to avoid creating defensive windows.",
         "answer_line": "Collar, then wrist, then wrist+elbow",
         "distractors": {
@@ -316,10 +320,11 @@
           "trap": [
             "Release both grips to swing leg"
           ]
-        }
+        },
+        "id": "334760ca"
       },
       {
-        "question": "Finishing the far side armbar from KOB, in which directions do you apply force?",
+        "question": "Far Side Armbar from KOB, finish: which directions do you apply force?",
         "answer": "In the finishing position, force is applied in two coordinated vectors: hips drive upward against the back of the elbow while both hands pull the wrist downward toward your sternum. These opposing forces create the hyperextension leverage across the elbow joint. During the initial wrist capture, pull the far arm toward your body and across the opponent's centerline to begin isolation. During the leg swing, rotational momentum carries you perpendicular to the opponent's body.",
         "answer_line": "Hips up, wrist pulled to sternum",
         "distractors": {
@@ -330,10 +335,11 @@
           "trap": [
             "Twist the wrist like a keylock"
           ]
-        }
+        },
+        "id": "10363478"
       },
       {
-        "question": "They grab their own wrist to defend your far side armbar from KOB: how do you adjust?",
+        "question": "Far Side Armbar from KOB, they clasp own wrist: what do you do?",
         "answer": "When the opponent links their hands defensively, you have several options. First, attempt a two-on-one break by controlling their defensive wrist and peeling it away. Second, switch to an Americana by keeping their arms bent and rotating the wrist toward the mat. Third, maintain armbar control and wait patiently — the defensive grip is energy-intensive and will fatigue, creating an opening. Fourth, use the arm connection as a handle to adjust your angle and break the grip through hip pressure and repositioning.",
         "answer_line": "Break grip, or switch to Americana",
         "distractors": {
@@ -344,10 +350,11 @@
           "trap": [
             "Release the arm to reset"
           ]
-        }
+        },
+        "id": "9958dd3d"
       },
       {
-        "question": "If your far side armbar from KOB is defended, what chain attacks are available?",
+        "question": "Far Side Armbar from KOB, they defend: what can you chain next?",
         "answer": "If the armbar is blocked, you can transition to a triangle by releasing the arm and threading your leg under their neck. The Americana becomes available if their arm is bent in a defensive clasp. You can switch to a mounted triangle if you maintain leg control over their head. You can also abandon the submission entirely and return to knee on belly to re-establish pressure and attack again from a position of control. Reconsolidating to side control is the safest fallback option.",
         "answer_line": "Triangle, Americana, or back to KOB",
         "distractors": {
@@ -358,10 +365,11 @@
           "trap": [
             "Let go and stand up"
           ]
-        }
+        },
+        "id": "f67301ad"
       },
       {
-        "question": "Why is the far side armbar from KOB better as a secondary attack than a first option?",
+        "question": "Far Side Armbar from KOB: which attack first exposes their far arm?",
         "answer": "The far side armbar is most effective as a secondary attack because it exploits the defensive patterns created by primary threats. When the opponent focuses on defending the baseball bat choke or near-side armbar, they often extend or expose their far arm without realizing the danger. As a first option, the far arm is typically tucked and well-protected. The element of surprise and the opponent's divided attention between multiple threats creates the opening that makes this technique high-percentage when used in combination.",
         "answer_line": "Baseball choke exposes the far arm",
         "distractors": {
@@ -372,10 +380,11 @@
           "trap": [
             "Always attack it first for surprise"
           ]
-        }
+        },
+        "id": "431a7ede"
       },
       {
-        "question": "How does your knee angle on their torso affect availability of the far side armbar from KOB?",
+        "question": "Far Side Armbar from KOB: how should your knee point on their torso?",
         "answer": "Your knee should be positioned perpendicular to the opponent's centerline with your body angled slightly toward their far side. If your knee points toward their head, reaching across for the far wrist becomes difficult. If your knee points toward their hips, you lose the diaphragm pressure that forces the defensive arm reactions you need. The perpendicular angle provides the optimal balance between maintaining intense pressure and having the reach to capture the far arm without losing your base.",
         "answer_line": "Knee perpendicular to centerline",
         "distractors": {
@@ -386,10 +395,11 @@
           "trap": [
             "Knee flat along their sternum"
           ]
-        }
+        },
+        "id": "869d167d"
       },
       {
-        "question": "They post a straight far arm on your knee in KOB: what is your immediate response?",
+        "question": "KOB, they post a straight far arm on your knee: what do you do first?",
         "answer": "This is the ideal trigger for the far side armbar. The straight arm pushing against your knee is fully exposed and isolated from their body. Immediately release your collar grip and reach across to capture that extended wrist before they can retract it. Their straight arm position means wrist control is easier to establish, and the arm is already partially isolated from their torso. Maintain knee pressure throughout the capture to prevent them from pulling the arm back once they recognize the threat.",
         "answer_line": "Release collar, capture that wrist",
         "distractors": {
@@ -400,10 +410,11 @@
           "trap": [
             "Grab the near arm instead"
           ]
-        }
+        },
+        "id": "c2efb5c1"
       },
       {
-        "question": "How do you maintain balance during the grip transition from collar control to far wrist capture?",
+        "question": "Far Side Armbar from KOB, switching grips: how do you keep balance?",
         "answer": "The grip transition is the most vulnerable moment for your base. Keep your weight driven downward through the knee throughout the switch. Your far hand can briefly post on the mat or on the opponent's hip for stability as your near hand releases the collar and reaches across. Avoid lifting your center of gravity during the reach — stay low and heavy. The posting leg should remain wide throughout, and your core engagement keeps you stable as you extend across the opponent's body to capture the far wrist.",
         "answer_line": "Stay low, weight down through knee",
         "distractors": {
@@ -414,7 +425,8 @@
           "trap": [
             "Rise up to generate momentum"
           ]
-        }
+        },
+        "id": "68bb824d"
       }
     ],
     "safety_considerations": "The far side armbar applies significant hyperextension force to the elbow joint. Always apply the finish progressively, giving your training partner time to recognize the threat and tap. Release immediately upon feeling a tap or hearing a verbal submission. In training, emphasize reaching armbar control position rather than cranking through full extension. Be especially cautious during the leg swing transition phase, as the opponent's arm can be caught at an awkward angle if the grip shifts unexpectedly. Never apply explosive force to the elbow — use steady, controlled pressure. Both partners should communicate clearly about comfort and tap early when caught.",
@@ -521,7 +533,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that indicates a far side armbar attempt from knee on belly?",
+        "question": "Far Side Armbar from KOB, defending: what is the earliest cue?",
         "answer": "The earliest cue is the attacker releasing their collar grip with their near hand and reaching across your body. This grip transition happens before the leg swing and represents the point where prevention is easiest. If you see the attacker's hand leave your collar and cross your centerline toward your far arm, immediately tuck your far elbow and begin your defensive response before they can establish wrist control.",
         "answer_line": "Near hand off collar, crosses body",
         "distractors": {
@@ -532,10 +544,11 @@
           "trap": [
             "Turn belly-down to escape"
           ]
-        }
+        },
+        "id": "55f77914"
       },
       {
-        "question": "Why does bridging toward the attacker work as a defense during the leg swing phase?",
+        "question": "Far Side Armbar, mid leg swing: what makes bridging into them work?",
         "answer": "During the leg swing, the attacker is balanced on their knee with one leg in the air and their weight shifting. This is their most unstable moment in the entire technique sequence. Bridging toward them puts force directly into their compromised base, disrupting their balance before they can establish the armbar control position. The bridge must be timed during the swing — too early and they have not committed yet, too late and they have already secured the position.",
         "answer_line": "Attacker's base is weakest mid-swing",
         "distractors": {
@@ -546,10 +559,11 @@
           "trap": [
             "Bridge away to create space"
           ]
-        }
+        },
+        "id": "4c34255b"
       },
       {
-        "question": "They've captured your far wrist from KOB and are sitting back: what do you prioritize?",
+        "question": "KOB, they capture your far wrist and sit back: what do you do first?",
         "answer": "If the attacker is sitting back with your wrist captured, immediately bend your elbow and rotate your thumb toward the ceiling to strengthen the joint structure. Simultaneously reach your free hand to grip your own wrist, creating a two-hand defensive connection. Then focus on controlling the leg across your face by pushing it toward the attacker's body. Finally, bridge your hips and begin turning toward the trapped arm to initiate a stack defense or hitchhiker escape sequence.",
         "answer_line": "Bend elbow, thumb up, grip own wrist",
         "distractors": {
@@ -560,10 +574,11 @@
           "trap": [
             "Let the arm go limp to slip out"
           ]
-        }
+        },
+        "id": "3c11c9dc"
       },
       {
-        "question": "How does keeping your elbows tight to your body prevent the far side armbar from developing?",
+        "question": "Far Side Armbar defense: how do tight elbows stop it?",
         "answer": "Elbows-tight positioning eliminates the first requirement of the far side armbar: arm accessibility. The attacker needs your far arm extended or away from your body to capture the wrist and begin isolation. With your elbows pinned to your ribs and hands near your chest or gripping your own gi, the attacker cannot establish the wrist control needed to initiate the transition. They must either force your arm out through pressure changes, wasting time and energy, or abandon this attack for a different option.",
         "answer_line": "Denies far wrist accessibility",
         "distractors": {
@@ -574,10 +589,11 @@
           "trap": [
             "Extend arms to frame on hips"
           ]
-        }
+        },
+        "id": "a6263bf6"
       },
       {
-        "question": "You blocked the far side armbar but are still under KOB: what escapes open up?",
+        "question": "KOB, you blocked the far side armbar: what escapes open up?",
         "answer": "After blocking the armbar attempt, the attacker's grip structure has been disrupted and they need to re-establish collar and belt control. This grip transition creates a window for standard knee on belly escapes: frame on the knee and hip escape to recover guard, turn into the attacker for an underhook, or use the momentary instability to initiate a technical stand-up. The failed armbar attempt actually improves your escape chances because the attacker must rebuild their entire control framework from scratch.",
         "answer_line": "Frame, hip escape, or underhook turn",
         "distractors": {
@@ -588,7 +604,8 @@
           "trap": [
             "Grab their far arm to counter"
           ]
-        }
+        },
+        "id": "de26b7f1"
       }
     ],
     "training_progressions": [

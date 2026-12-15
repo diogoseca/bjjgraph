@@ -455,7 +455,7 @@
     ],
     "flashcards": [
       {
-        "question": "When is the optimal moment to attempt your escape during the Cross Ashi Transition?",
+        "question": "Cross Ashi Transition, defending: when is the best moment to escape?",
         "answer": "The optimal escape window occurs during the 1-2 seconds when the attacker's outside leg disengages from the Ushiro configuration and before it crosses into the Cross Ashi position. During this phase, the attacker has only their inside hook and grip controlling you. This is when their leg control is at its absolute weakest, making leg extraction most likely to succeed.",
         "answer_line": "As outside leg disengages",
         "distractors": {
@@ -466,10 +466,11 @@
           "trap": [
             "Wait for the heel hook attempt"
           ]
-        }
+        },
+        "id": "382e5ab1"
       },
       {
-        "question": "What foot position must you maintain throughout your defense against this transition?",
+        "question": "Cross Ashi Transition, defending: what foot position do you keep?",
         "answer": "Maintain dorsiflexion (foot flexed with toes pulled toward shin) on your trapped leg throughout the entire defensive sequence. This position pulls the heel closer to your calf, making it significantly harder for the attacker to establish the grip needed for heel hook finishing mechanics. Never point your toes or relax your foot, as even momentary relaxation creates heel exposure.",
         "answer_line": "Dorsiflex foot, toes to shin",
         "distractors": {
@@ -480,10 +481,11 @@
           "trap": [
             "Point the toes, expose the heel"
           ]
-        }
+        },
+        "id": "2e77376a"
       },
       {
-        "question": "Your attacker tightens their heel grip before the leg switch. What does it mean and what do you do?",
+        "question": "Cross Ashi Transition, heel grip tightens: what does it signal?",
         "answer": "The grip tightening signals the attacker is about to begin the transition and is securing their submission control as insurance before loosening leg position. Respond by immediately engaging aggressive hand fighting to strip or weaken their heel grip before the leg switch begins. If you can compromise their grip before the transition starts, the escape window becomes significantly larger when their legs reconfigure.",
         "answer_line": "Signals switch; strip the grip",
         "distractors": {
@@ -494,10 +496,11 @@
           "trap": [
             "Signals to stay still and wait"
           ]
-        }
+        },
+        "id": "537f91f3"
       },
       {
-        "question": "Why is rotating your hips away from the attacker an effective defense, and what risk does it carry?",
+        "question": "Cross Ashi Transition: what does turning hips away gain and risk?",
         "answer": "Hip rotation away from the attacker denies them the perpendicular alignment they need for Cross Ashi-Garami. Without this angle, they cannot achieve optimal finishing leverage even if they complete the leg cross. The risk is that your rotation may expose a different heel angle that the attacker can exploit from an intermediate position between Ushiro and Cross Ashi, potentially creating a submission opportunity that did not exist before.",
         "answer_line": "Denies angle, risks new exposure",
         "distractors": {
@@ -508,10 +511,11 @@
           "trap": [
             "Turn hips in, feed them the heel"
           ]
-        }
+        },
+        "id": "1154401a"
       },
       {
-        "question": "Your escape fails and they complete Cross Ashi. What is your immediate priority?",
+        "question": "Cross Ashi, your escape failed: what is your first priority?",
         "answer": "Immediately shift to Cross Ashi-Garami defensive positioning: keep your trapped knee bent with heel toward your hip, sit up to create frames on the attacker's body, and begin aggressive hand fighting to prevent them from locking a heel hook grip. Do not continue attempting the same escape that just failed. Instead, settle into proper defensive structure and look for the next escape opportunity when the attacker adjusts their position or attempts a submission.",
         "answer_line": "Bend knee, sit up, hand fight",
         "distractors": {
@@ -522,7 +526,8 @@
           "trap": [
             "Straighten the leg for space"
           ]
-        }
+        },
+        "id": "e2be485c"
       }
     ],
     "training_progressions": [

@@ -56,7 +56,7 @@ description: "How to defend against the Spinning Armbar from Closed Guard in BJJ
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest and most effective point to defend against a spinning armbar attempt?",
+      "name": "Spinning Armbar, defending: what is the earliest defense that works?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest and most effective defensive point is during the arm isolation phase, before any rotation begins. When you feel the opponent securing a two-handed grip on your arm and attempting to pull it across their centerline, immediately retract your elbow to your hip and posture up aggressively. This denies the arm separation that the entire spinning armbar depends on. Prevention at this stage requires minimal energy and carries almost no positional risk, whereas every subsequent defensive stage becomes progressively harder and more dangerous. Developing sensitivity to recognize the initial grip patterns is the most important defensive skill against this submission."
@@ -64,7 +64,7 @@ description: "How to defend against the Spinning Armbar from Closed Guard in BJJ
     },
     {
       "@type": "Question",
-      "name": "Why is it dangerous to remain motionless when you recognize a spinning armbar has been initiated?",
+      "name": "Spinning Armbar defense: what does staying motionless give them?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Remaining motionless provides the attacker with a fixed pivot point around which they can generate maximum rotational momentum. The spinning armbar relies on creating angular velocity around the defender's arm, and a stationary defender allows the full spin to complete unimpeded. Movement in any direction - following the spin, posturing up, or driving forward - disrupts the attacker's rotational mechanics and reduces the effectiveness of the technique. Additionally, standing still means you are not defending during the critical 2-3 second window where the spin occurs, allowing the attacker to land in optimal finishing position without resistance. Active movement during the spin phase is essential even if you are unsure which specific defense to apply."
@@ -72,7 +72,7 @@ description: "How to defend against the Spinning Armbar from Closed Guard in BJJ
     },
     {
       "@type": "Question",
-      "name": "How should you hold your arm against a spinning armbar, and why is extending it risky?",
+      "name": "Spinning Armbar, defending: how should you hold your arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep your elbow bent at 90 degrees or less and pinned tightly against your ribcage with your forearm across your body. An extended arm during a spinning armbar creates two dangers: it provides the attacker with the isolation and leverage they need to complete the submission, and it places the elbow joint in a position where rotational forces during the spin can cause lateral ligament damage even before the finishing extension is applied. The bent arm position makes the spin significantly less effective because the attacker cannot generate the lever arm needed for the finish. Additionally, a bent arm allows you to use your entire body weight to resist rather than relying solely on bicep and grip strength against the attacker's two-handed control."
@@ -80,7 +80,7 @@ description: "How to defend against the Spinning Armbar from Closed Guard in BJJ
     },
     {
       "@type": "Question",
-      "name": "After they land the spinning armbar, what stacking mechanics kill the finishing pressure?",
+      "name": "Spinning Armbar caught: how do you stack to kill the finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive your weight forward by stepping your far leg up and pressing your shoulder into the attacker's thigh or hip area while keeping your trapped arm bent. The goal is to flatten their hips to the mat, which removes the hip elevation they need to generate extension pressure on your elbow. Walk your body around toward their head in small steps while maintaining forward pressure, which progressively worsens their armbar angle. Clasp your hands together in a gable grip to prevent arm extension while you work the stack. The key mechanical principle is that an armbar cannot finish if the attacker's hips are flat on the mat - all finishing pressure comes from hip elevation against the arm, so eliminating that elevation neutralizes the submission even if they maintain arm control."
@@ -88,7 +88,7 @@ description: "How to defend against the Spinning Armbar from Closed Guard in BJJ
     },
     {
       "@type": "Question",
-      "name": "What tap protocol applies in an inescapable spinning armbar, and why tap early here?",
+      "name": "Spinning Armbar defense, it is locked in: when do you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately using any available method - verbal tap, hand tap on opponent or mat, or foot tap on mat - as soon as you feel extension pressure approaching your elbow's range of motion limit. Early tapping is especially critical for the spinning armbar because the rotational momentum from the spin can cause the attacker to apply finishing pressure faster than they intend, and the dynamic nature of the technique makes fine pressure control more difficult than in static armbars. Do not wait until you feel pain to tap, as the elbow joint can sustain ligament damage before pain signals fully register. If you cannot physically tap due to arm position, use a loud verbal tap immediately. The spinning armbar's injury potential is amplified by the momentum involved, making the margin between a controlled tap and an injury significantly smaller than with conventional armbars."

@@ -74,7 +74,7 @@ description: "How to execute the Transition to Z-Guard from Knee Shield Half Gua
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for initiating the knee shield elevation to Z-Guard?",
+      "name": "Knee Shield to Z-Guard: when do you elevate the knee?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal window occurs when the opponent is transitioning between passing strategies, adjusting grips, or shifting their weight distribution. Specifically, look for the moment when they release one grip to establish another, when they shift from pressure passing to standing, or when they reposition their base. These transitions create brief periods of reduced pressure where the knee can travel upward without meeting full resistance."
@@ -82,7 +82,7 @@ description: "How to execute the Transition to Z-Guard from Knee Shield Half Gua
     },
     {
       "@type": "Question",
-      "name": "What conditions must exist in knee shield half guard before attempting the Z-guard transition?",
+      "name": "Knee Shield Half Guard: what must be true before you go to Z-Guard?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your hips must retain mobility and not be flattened to the mat. You need at least one controlling grip (underhook preferred) on the opponent's upper body. The opponent's crossface must be neutralized or absent so your head and shoulders can move. Your bottom leg hook must be secure on the opponent's trapped leg. Your current knee shield must have enough structural integrity to survive the momentary instability during elevation."
@@ -90,7 +90,7 @@ description: "How to execute the Transition to Z-Guard from Knee Shield Half Gua
     },
     {
       "@type": "Question",
-      "name": "Z-guard elevation: what mechanical detail separates a successful attempt from a failed one?",
+      "name": "Knee Shield to Z-Guard: what detail makes the elevation work?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The coordination between hip elevation and knee travel is the critical mechanical detail. The hip bridge or hip escape must create vertical space before the knee begins its upward journey. If you try to drive the knee upward without first lifting the opponent's weight off the shield through hip movement, the knee meets direct resistance and the transition stalls or gets stuffed. The hip moves first, the knee follows into the created space."
@@ -98,7 +98,7 @@ description: "How to execute the Transition to Z-Guard from Knee Shield Half Gua
     },
     {
       "@type": "Question",
-      "name": "Why is the underhook so important during the Z-Guard transition specifically?",
+      "name": "Knee Shield to Z-Guard: what does your underhook do in the gap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The underhook provides structural support that prevents the opponent from collapsing the knee shield during the vulnerable transition phase. When the knee is traveling from mid-torso to shoulder height, there is a brief moment where the frame is neither in its old stable position nor its new one. The underhook creates an upper body connection that maintains distance during this gap, essentially serving as a backup frame while the primary frame is being repositioned."
@@ -106,7 +106,7 @@ description: "How to execute the Transition to Z-Guard from Knee Shield Half Gua
     },
     {
       "@type": "Question",
-      "name": "Your opponent grabs your knee shield leg at the ankle as you begin elevating. How do you adjust?",
+      "name": "Knee Shield to Z-Guard, they grab your ankle as you elevate: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use your far hand to strip their grip on your ankle by peeling their fingers or slapping their hand away. Maintain your underhook with your near arm throughout the grip fight. Once the grip is broken, immediately continue the elevation before they can re-grip. If the grip is too strong to strip, use the grip fighting exchange as a distraction to deepen your underhook, then attempt the elevation with the enhanced upper body control that makes their leg grip less effective."
@@ -114,7 +114,7 @@ description: "How to execute the Transition to Z-Guard from Knee Shield Half Gua
     },
     {
       "@type": "Question",
-      "name": "What direction of force should the knee shield apply once it reaches the shoulder position?",
+      "name": "Knee Shield to Z-Guard: at what angle does the knee hit the shoulder?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The knee should drive outward and slightly upward into the opponent's shoulder at approximately a 45-degree angle relative to the mat. This direction creates maximum distance by pushing the opponent's upper body away while simultaneously loading the frame like a spring. Pure horizontal pressure is less effective because it does not address the opponent's ability to drive downward. The upward component prevents them from settling their weight onto the frame."

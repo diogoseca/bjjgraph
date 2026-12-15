@@ -92,7 +92,7 @@ description: "How to execute Counter-entangle to 50-50 Guard in BJJ. Attacking p
     },
     {
       "@type": "Question",
-      "name": "How do you counter the Counter-entangle to 50-50 Guard as the top player?",
+      "name": "Counter-entangle to 50-50, top: how do you counter it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "As the top player, the most effective counter is recognizing the attempt early and sprawling your hips back while using your hand to block the threading leg. You can also accelerate your transition to Saddle before the counter is initiated, or attack the heel hook aggressively during the threading motion when the heel becomes briefly exposed."
@@ -108,7 +108,7 @@ description: "How to execute Counter-entangle to 50-50 Guard in BJJ. Attacking p
     },
     {
       "@type": "Question",
-      "name": "They sprawl their hips back as you thread for 50-50 from Leg Knot bottom. How do you adjust?",
+      "name": "Leg Knot bottom, they sprawl as you thread 50-50: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use their sprawl as a lever point by hip escaping away from them while continuing the threading motion. The additional space their sprawl creates can actually help complete the thread from a different angle. If the sprawl completely blocks the thread, abandon the 50-50 and transition to Single Leg X-Guard recovery using the space created."

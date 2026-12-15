@@ -68,7 +68,7 @@ description: "How to execute Inside Ashi Entry in BJJ. Attacking perspective wit
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the defining characteristic of the 'inside' position in inside ashi garami?",
+      "name": "Inside ashi: where does your inside shin sit on their hips?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The inside position is defined by having your outside leg positioned between your opponent's legs, creating a wedge across their far hip. This inside leg acts as a blocking mechanism that prevents hip rotation and escape, distinguishing inside ashi from outside ashi where your legs are positioned on the outside of their leg."
@@ -76,7 +76,7 @@ description: "How to execute Inside Ashi Entry in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Why is creating an off-angle position (45-90 degrees) critical for inside ashi control?",
+      "name": "Inside Ashi: what does the 45-90 degree off-angle do for your control?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The off-angle position prevents your opponent from driving forward pressure, jumping over your guard, or stacking you. When you're square to your opponent, they can use their weight and posture to pass or escape. The angle gives you mechanical leverage for control and creates the proper alignment for heel hook and ankle lock finishing mechanics while maintaining defensive integrity."
@@ -84,7 +84,7 @@ description: "How to execute Inside Ashi Entry in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "They start counter-entangling your free leg during your inside ashi entry: your response?",
+      "name": "Inside ashi, they counter-entangle your free leg: what comes first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You must immediately prioritize clearing your trapped leg and establishing defensive frames, even if it means temporarily releasing your attack. Never ignore counter leg attacks in favor of your own offensive attempts. Pull your free leg back, use your outside leg to block their advancement, and if necessary, accept a neutral 50-50 position rather than allowing them to secure a dominant entanglement on your leg."
@@ -92,7 +92,7 @@ description: "How to execute Inside Ashi Entry in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "What is the optimal timing for initiating an inside ashi entry from open guard?",
+      "name": "Open Guard to Inside Ashi: when is the best moment to enter?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing is when your opponent's weight is committed forward or they step toward you with the leg you're attacking. This forward weight commitment prevents them from easily stepping back and extracting their leg. If opponent is too far back, you should use techniques like collar drags, ankle picks, or off-balancing to create forward momentum first before entering."
@@ -100,7 +100,7 @@ description: "How to execute Inside Ashi Entry in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "What are the two primary leg controls in inside ashi and what function does each serve?",
+      "name": "Inside Ashi: what do your inside leg and your outside leg each do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The inside leg (shin across opponent's far hip) serves as the primary wedge that prevents hip rotation and escape, creating the defining inside position. The outside leg (hooked behind opponent's near thigh or calf) acts as a secondary control that prevents circular escape and creates a pinching effect. Together they trap the leg between two points of control, making escape very difficult."

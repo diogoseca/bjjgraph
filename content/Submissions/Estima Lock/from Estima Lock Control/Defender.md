@@ -56,7 +56,7 @@ description: "Learn to defend against the Estima Lock finish from Estima Lock co
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the earliest cues that an Estima Lock finish is starting on you?",
+      "name": "Estima Lock, defending: what are the earliest cues the finish starts?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cues include the attacker tightening their figure-four grip with increased pressure on your heel as a fixed point, their forearm blade pressing more firmly across the top of your foot, increased hip drive against your calf establishing the finishing fulcrum, and attempts to control or pin your free leg. The grip tightening and hip pressure increase typically precede the actual dorsiflexion finishing motion by 2-3 seconds, providing a critical defensive window."
@@ -64,7 +64,7 @@ description: "Learn to defend against the Estima Lock finish from Estima Lock co
     },
     {
       "@type": "Question",
-      "name": "When should you tap to the Estima Lock rather than continuing to defend?",
+      "name": "Estima Lock, defending: when do you tap instead of defending?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately when you experience sharp pain in the ankle joint or Achilles tendon area, when you can no longer effectively counter-rotate against the lock angle, when your free leg has been controlled and you have no remaining escape tools, or when you feel the distinctive sensation of ligaments being loaded beyond their comfortable range. In training, tap early and tap often—the Estima Lock can transition from uncomfortable to damaging within 2-3 seconds, and no training submission is worth an ankle injury."
@@ -72,7 +72,7 @@ description: "Learn to defend against the Estima Lock finish from Estima Lock co
     },
     {
       "@type": "Question",
-      "name": "Why is it a mistake to grab the attacker's hands directly as your first defensive action?",
+      "name": "Estima Lock, defending: why is grabbing their hands first a mistake?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Grabbing the attacker's hands without first addressing their body position wastes energy on grip fighting while the attacker maintains superior positional control through their hip fulcrum and base. They can simply re-grip while maintaining the same structural advantage because you have not changed the fundamental positional dynamic. The correct priority is creating frames on their hips or torso to displace the fulcrum first, then systematically addressing grips while maintaining the defensive structure you have created."
@@ -80,7 +80,7 @@ description: "Learn to defend against the Estima Lock finish from Estima Lock co
     },
     {
       "@type": "Question",
-      "name": "How does maintaining a slight knee bend in the trapped leg protect the ankle during defense?",
+      "name": "Estima Lock, defending: how does a bent knee protect your ankle?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A bent knee creates an angle in the force chain between the attacker's grip and your ankle joint, absorbing a portion of the dorsiflexion force through the larger knee joint rather than concentrating it entirely on the smaller ankle ligaments. A fully straightened leg transmits all force directly through the ankle without absorption, dramatically amplifying the submission pressure and accelerating the rate at which dangerous load levels are reached on the ligament structures."
@@ -88,7 +88,7 @@ description: "Learn to defend against the Estima Lock finish from Estima Lock co
     },
     {
       "@type": "Question",
-      "name": "What is the correct sequence of defensive priorities when caught in an established Estima Lock?",
+      "name": "Estima Lock, defending: in what order do you defend once caught?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The correct sequence is: first, counter-rotate the ankle to reduce immediate strain and buy time; second, activate the free leg to push the attacker's hips and break the fulcrum connection; third, establish frames on the attacker's torso to generate extraction space; fourth, systematically address the grip while maintaining frames; fifth, extract the trapped leg through the space created. Attempting later steps before earlier ones are addressed results in wasted energy and continued vulnerability to the finish."

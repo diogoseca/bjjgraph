@@ -56,7 +56,7 @@ description: "Defend against guard pull attempts from combat base in BJJ. Postur
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "You feel their heels hooking behind your lower back. Highest-priority defensive action?",
+      "name": "Combat Base, their heels hook behind your back: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately drive your hips backward while posting one hand on the opponent's hip to create space. The critical window is before the ankles cross — once ankles are locked, breaking the guard requires significantly more effort and a full guard opening sequence. If their heels are just starting to hook, push their near-side knee down with your hand while retreating your hips to prevent the ankle crossing that completes guard closure. Speed of response in this one-to-two-second window determines whether you maintain combat base or get pulled into closed guard."
@@ -64,7 +64,7 @@ description: "Defend against guard pull attempts from combat base in BJJ. Postur
     },
     {
       "@type": "Question",
-      "name": "How should combat base weight distribution differ when defending a guard pull versus passing?",
+      "name": "Combat Base, defending a guard pull: how do you set your weight?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When defending a guard pull, shift your weight slightly more toward your posted knee in approximately a sixty-five to thirty-five ratio and lower your center of gravity by dropping your hips. This anchors you against forward pulling forces. In contrast, passing preparation requires more weight toward the planted foot with a fifty-fifty distribution and higher hip positioning for mobility. The guard pull defense priority is resisting forward collapse, whereas passing requires dynamic lateral movement. Recognize the opponent's intent and adjust your weight distribution accordingly before they commit."
@@ -72,7 +72,7 @@ description: "Defend against guard pull attempts from combat base in BJJ. Postur
     },
     {
       "@type": "Question",
-      "name": "They have a deep cross-collar grip and are breaking your posture. Systematic response?",
+      "name": "Combat Base, deep cross-collar grip: what's your response sequence?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First, post your same-side hand on their hip bone to create a structural brace against the pull. Second, use your free hand to execute a two-on-one grip break on their collar-gripping wrist, circling your wrist inside their grip and peeling their fingers. Third, once the grip is broken, immediately re-establish your own controlling grip on their bicep or sleeve to prevent them from re-gripping. Fourth, restore your full combat base posture by driving your chest forward and head up. Never attempt to simply power through a deep collar grip as the leverage heavily favors the bottom player."
@@ -80,7 +80,7 @@ description: "Defend against guard pull attempts from combat base in BJJ. Postur
     },
     {
       "@type": "Question",
-      "name": "When is standing up the best defensive option versus staying in combat base and fighting grips?",
+      "name": "Combat Base, defending a guard pull: when do you stand up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Standing is the best option when the opponent has established multiple controlling grips such as collar plus sleeve and your combat base posture is significantly compromised, meaning your head is at or below your hip level and you cannot recover posture from the kneeling position. Standing creates maximum distance and breaks the bottom player's leverage chain entirely. However, stay in combat base and fight when you have at least equal grip control and your posture remains intact, as standing unnecessarily resets the position and surrenders the proximity advantage you need for effective passing sequences."

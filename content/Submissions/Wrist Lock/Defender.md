@@ -50,7 +50,7 @@ description: "Defend the Wrist Lock (mão de vaca): recognize the flexion attack
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the single most reliable way to escape a wrist lock once your hand is trapped?",
+      "name": "Wrist Lock, hand trapped: what is your most reliable escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Bend your elbow and retract the whole arm toward your body. The wrist lock dies when the elbow bends, because your forearm then follows your hand and the joint unloads instead of reaching end range."
@@ -58,7 +58,7 @@ description: "Defend the Wrist Lock (mão de vaca): recognize the flexion attack
     },
     {
       "@type": "Question",
-      "name": "Why is leaving a straight, planted hand on a closed-guard opponent dangerous?",
+      "name": "Closed Guard, defending: why is a straight posting hand risky?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A stiff, posting hand is the exact lever the wrist lock attacks. Your own pushing pressure pre-loads the wrist, so the opponent only has to pin the palm and fold it toward your forearm to reach the finish quickly."
@@ -66,7 +66,7 @@ description: "Defend the Wrist Lock (mão de vaca): recognize the flexion attack
     },
     {
       "@type": "Question",
-      "name": "Why must you recognize the wrist lock early rather than waiting to feel pain?",
+      "name": "Wrist Lock, defending: why recognize it before you feel any pain?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The wrist and carpal joints have almost no range before injury, so by the time you feel sharp pain you are essentially at the finish. Early recognition of the palm pin and fold is what gives you time to escape."
@@ -74,7 +74,7 @@ description: "Defend the Wrist Lock (mão de vaca): recognize the flexion attack
     },
     {
       "@type": "Question",
-      "name": "How can changing the shape of your hand disrupt a developing wrist lock?",
+      "name": "Wrist Lock, defending: how does changing your hand shape stop it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Splaying your fingers and gripping disperses the flat palm pin, so the wrist cannot fold as a single rigid unit. Breaking up that pin buys time to bend the elbow and retract the arm before the lock develops."
@@ -82,7 +82,7 @@ description: "Defend the Wrist Lock (mão de vaca): recognize the flexion attack
     },
     {
       "@type": "Question",
-      "name": "If your hand is genuinely pinned and the wrist is folded to end range, what should you do?",
+      "name": "Wrist Lock, hand pinned and wrist folded to end range: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap early — no grip, posture, or position is worth a wrist sprain or fracture from a joint with so little margin. Tap with the free hand, foot, or voice, and reset rather than fighting a sealed lock."

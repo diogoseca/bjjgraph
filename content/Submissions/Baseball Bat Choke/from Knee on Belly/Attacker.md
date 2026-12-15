@@ -74,7 +74,7 @@ description: "Complete attacking guide for the Baseball Bat Choke from Knee on B
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What anatomical structures does the Baseball Bat Choke from Knee on Belly attack?",
+      "name": "Baseball Bat Choke from Knee on Belly: what does it attack?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Baseball Bat Choke targets bilateral carotid artery compression through rotational tightening of the gi collar. When the grips are deep and the spin is complete, the collar fabric cinches around both sides of the neck, compressing the carotid arteries and jugular veins simultaneously. This produces a blood choke that causes unconsciousness within 5-8 seconds of full engagement. A shallow grip shifts pressure to the trachea, which is painful but less effective and more dangerous to training partners."
@@ -82,7 +82,7 @@ description: "Complete attacking guide for the Baseball Bat Choke from Knee on B
     },
     {
       "@type": "Question",
-      "name": "Why is Knee on Belly particularly effective as a launching position for the Baseball Bat Choke?",
+      "name": "Knee on Belly: why does it set up the Baseball Bat Choke so well?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Knee on Belly creates a dual threat that the opponent cannot solve simultaneously. The crushing diaphragm pressure forces them to use their hands to push the knee or frame on the hip, which temporarily abandons collar defense and opens a window for grip insertion. This pressure-to-grip pipeline does not exist from side control or mount where the opponent's hands are typically positioned to defend the collar. The KOB pressure also prevents the opponent from sitting up or turning, keeping them flat and vulnerable."
@@ -90,7 +90,7 @@ description: "Complete attacking guide for the Baseball Bat Choke from Knee on B
     },
     {
       "@type": "Question",
-      "name": "They push your knee with both hands from knee on belly — how do you get the collar grip?",
+      "name": "Knee on Belly, they push your knee with both hands: how do you grip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent commits both hands to pushing your knee, their collar is completely undefended. Maintain knee pressure through your core while using your near hand to thread deep into the far-side collar with a palm-up grip. Their two-hand push means they cannot contest the grip insertion. Once the first grip is deep, secure the second grip quickly before they realize the collar is compromised. Their own defensive reaction to the knee has created the exact opening you need."
@@ -98,7 +98,7 @@ description: "Complete attacking guide for the Baseball Bat Choke from Knee on B
     },
     {
       "@type": "Question",
-      "name": "What are the key safety considerations when applying the Baseball Bat Choke in training?",
+      "name": "Baseball Bat Choke in training: how do you apply it safely?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The spin must be controlled and progressive, never explosive or jerking. Apply the choke over 3-5 seconds minimum in training. Because this is a blood choke, unconsciousness can occur within seconds of full engagement — monitor your partner's responsiveness continuously. Release immediately upon any tap signal including verbal tap, hand tap, foot tap, or any loss of muscle tension. After release, allow your partner to recover in a side-lying position and confirm verbal responsiveness before continuing training."
@@ -114,7 +114,7 @@ description: "Complete attacking guide for the Baseball Bat Choke from Knee on B
     },
     {
       "@type": "Question",
-      "name": "What is the correct grip configuration for the Baseball Bat Choke and why does grip depth matter?",
+      "name": "Baseball Bat Choke: how do you set the grip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The first grip enters the far-side collar palm-up, threading deep so the knuckles sit behind the opponent's neck past the collar seam. The second grip secures the near-side collar palm-down at approximately collarbone level. Both hands face the same direction, like gripping a baseball bat. Grip depth determines whether the choke compresses the carotid arteries (deep = correct) or the trachea (shallow = dangerous and ineffective). A shallow grip creates a painful windpipe crank that experienced opponents can endure while working escapes."

@@ -68,7 +68,7 @@ description: "The bottom Hindu Control holder uses the taught kick-through respo
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Hindu Control to Triangle: what does confirm hindu control require?",
+      "name": "Hindu Control to Triangle: what do you hold at the start?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin as the bottom Hindu Control holder with the leg-in head enclosure established."
@@ -76,7 +76,7 @@ description: "The bottom Hindu Control holder uses the taught kick-through respo
     },
     {
       "@type": "Question",
-      "name": "Hindu Control to Triangle: what does unload the neck require?",
+      "name": "Hindu Control to Triangle: when do you release the neck pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Remove finishing pressure before changing the head-and-leg arrangement."
@@ -84,7 +84,7 @@ description: "The bottom Hindu Control holder uses the taught kick-through respo
     },
     {
       "@type": "Question",
-      "name": "Hindu Control to Triangle: what does keep the exchange controlled require?",
+      "name": "Hindu Control to Triangle: how do you support the raised knee?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Support the raised knee through the hip angle as the enclosure changes."
@@ -92,7 +92,7 @@ description: "The bottom Hindu Control holder uses the taught kick-through respo
     },
     {
       "@type": "Question",
-      "name": "Hindu Control to Triangle: what does use the kick-through response require?",
+      "name": "Hindu Control to Triangle: what moves in the kick-through response?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use the taught kick-through response to bring the leg into the triangle-control arrangement."
@@ -100,7 +100,7 @@ description: "The bottom Hindu Control holder uses the taught kick-through respo
     },
     {
       "@type": "Question",
-      "name": "Hindu Control to Triangle: what does confirm the triangle require?",
+      "name": "Hindu Control to Triangle: what must your legs catch to confirm it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Establish the leg triangle around the neck and one arm as Triangle Control/Bottom."
@@ -108,7 +108,7 @@ description: "The bottom Hindu Control holder uses the taught kick-through respo
     },
     {
       "@type": "Question",
-      "name": "Hindu Control to Triangle: what does pause at control require?",
+      "name": "Hindu Control to Triangle: what must you have before you finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Stop at the control checkpoint; a submission finish requires its own separate action."

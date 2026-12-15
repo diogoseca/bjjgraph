@@ -44,7 +44,9 @@ const WIRE_TEXT = readFileSync(REPO + "/source/quartz/static/neural/graph-data.j
 const JOIN = JSON.parse(readFileSync(JOIN_PATH, "utf8"));
 const fail = (msg) => { console.error("[wire_semantics] FAIL " + msg); process.exit(1); };
 
-const Component = new Function("DCLogic", "React", `${SRC}\nreturn Component;`)(
+// wire-keys.src.js leads the source as in the bundle: ingest decodes the wire's `linkRuns` with it (ROOM1, v1.373.0).
+const WIRE_KEYS = readFileSync(REPO + "/neural/src/wire-keys.src.js", "utf8").replace(/^export /gm, "");
+const Component = new Function("DCLogic", "React", `${WIRE_KEYS}\n${SRC}\nreturn Component;`)(
   class DCLogic {}, { createRef: () => ({ current: null }) },
 );
 const T0 = performance.now();

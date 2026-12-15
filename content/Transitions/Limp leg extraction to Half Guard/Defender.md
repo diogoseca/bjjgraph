@@ -56,7 +56,7 @@ description: "How to defend against Limp Leg Extraction to Half Guard in BJJ. Ma
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Their trapped leg suddenly goes limp in your leg knot: what does it mean and what do you do?",
+      "name": "Leg Knot, their trapped leg goes limp: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This signals the initiation of a limp leg extraction attempt. The opponent is deliberately removing muscle tension to make their leg harder to grip. Respond by immediately shifting from grip-dependent control to structural control—increase hip pressure into their leg, tighten your leg entanglement, and prepare to follow their impending hip escape. Do not try to squeeze harder with your hands as this wastes energy against a relaxed limb. Instead, consider whether to advance to Saddle during this brief vulnerability window before their hip escape begins."
@@ -64,7 +64,7 @@ description: "How to defend against Limp Leg Extraction to Half Guard in BJJ. Ma
     },
     {
       "@type": "Question",
-      "name": "What is the most critical body positioning adjustment to prevent successful limp leg extraction?",
+      "name": "Leg Knot, defending the limp leg: which body adjustment matters most?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintaining constant hip pressure into the opponent's trapped thigh is the most critical adjustment. Unlike hand grips which lose effectiveness against a limp leg, hip pressure creates structural control that works regardless of the trapped leg's tension state. Your hips should act as a wedge against their thigh, and you must follow any lateral hip movement they make to maintain this pressure point. This single adjustment counters the core mechanic of the limp leg extraction."
@@ -72,7 +72,7 @@ description: "How to defend against Limp Leg Extraction to Half Guard in BJJ. Ma
     },
     {
       "@type": "Question",
-      "name": "They get a foot-on-hip frame before you strip it: how do you adapt from the leg knot?",
+      "name": "Leg Knot, their foot-on-hip frame is already set: how do you adapt?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the frame is already established, avoid trying to remove it with your hands as this compromises your leg control. Instead, angle your body to reduce the effectiveness of their push by moving offline from the pushing direction. You can also drive your weight forward into a stacking position that pins their hips before the push generates full force. If neither option works, accept that they will create some distance but focus on following their movement to maintain entanglement rather than losing the position entirely."
@@ -80,7 +80,7 @@ description: "How to defend against Limp Leg Extraction to Half Guard in BJJ. Ma
     },
     {
       "@type": "Question",
-      "name": "How does the defender convert a failed extraction attempt into an offensive opportunity?",
+      "name": "Leg Knot, they start extracting: what do you attack as they escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "During extraction attempts, the bottom player temporarily compromises their heel protection because hip escape movement can rotate the foot and expose the heel. If you recognize that the extraction is failing and the opponent has committed to the hip escape, use that moment to advance your grip toward heel control or transition to Saddle. Their defensive priorities shift from joint protection to positional escape during extraction, creating a window where submission threats become significantly higher percentage."
@@ -88,7 +88,7 @@ description: "How to defend against Limp Leg Extraction to Half Guard in BJJ. Ma
     },
     {
       "@type": "Question",
-      "name": "How does the Granby-assisted limp leg differ from the standard, and how should defense change?",
+      "name": "Leg Knot, they use a Granby limp leg: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Granby-assisted variant adds rotational momentum to the extraction, making it faster and harder to follow with lateral hip movement alone. Recognize the Granby variant when you see the opponent begin inverting or curling their shoulders rather than simply hip escaping laterally. Against the Granby variant, drive forward with stacking pressure before the rotation develops momentum rather than trying to follow the rotational path. Your hip pressure should pin them before inversion begins, because once the Granby roll has momentum, following it becomes significantly more difficult."

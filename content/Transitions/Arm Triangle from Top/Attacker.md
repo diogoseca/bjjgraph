@@ -74,7 +74,7 @@ description: "How to execute Arm Triangle from Top in BJJ. Attacking perspective
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the correct head position when setting up the arm triangle from side control?",
+      "name": "Arm Triangle: where does your head go on the choking side?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your temple should press directly into the pocket between the opponent's shoulder and neck on the choking side, with zero space between your head and their body. Your ear should be in contact with their shoulder or neck. This position creates one side of the choking V, while the opponent's own trapped bicep compresses the other carotid artery. Any gap allows the opponent to extract their arm or reduces compression effectiveness."
@@ -82,7 +82,7 @@ description: "How to execute Arm Triangle from Top in BJJ. Attacking perspective
     },
     {
       "@type": "Question",
-      "name": "From side control top, they push your head with their near arm; how do you enter the arm triangle?",
+      "name": "Side Control top, they push your head: how do you enter arm triangle?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Swim your head underneath their pushing arm by dipping your chin and threading your head to the opposite side of their forearm, trapping their arm against their own neck with your shoulder. As their arm crosses their centerline, immediately press your temple into the shoulder-neck pocket and begin locking the gable grip behind their head. Their defensive push has created the exact arm configuration you need—capitalize before they recognize the danger and retract."
@@ -90,7 +90,7 @@ description: "How to execute Arm Triangle from Top in BJJ. Attacking perspective
     },
     {
       "@type": "Question",
-      "name": "Why is the walk-around to the opposite side critical for finishing the arm triangle?",
+      "name": "Arm Triangle: what does walking to the opposite side give you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Walking to the opposite side creates the diagonal body angle necessary for proper carotid compression. From perpendicular side control, your squeeze generates downward pressure but lacks the inward angle needed to close both carotid arteries. By sprawling on the finishing side at a 45-degree angle, your shoulder drives forward and inward while your hips create downward pressure, producing a V-shaped compression that occludes both arteries simultaneously. Without the walk-around, you get a pressure squeeze rather than a blood choke."
@@ -98,7 +98,7 @@ description: "How to execute Arm Triangle from Top in BJJ. Attacking perspective
     },
     {
       "@type": "Question",
-      "name": "You have the arm triangle locked and they bridge toward the choking side; what adjustment?",
+      "name": "Arm Triangle locked, they bridge toward the choke: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Absorb the bridge by widening your base slightly and dropping your hips heavier into the mat. Do not release the grip or abandon the position. Their bridge toward the choking side actually helps tighten the configuration by driving their own shoulder deeper into the choke. As they return to the mat after the bridge, increase your squeeze angle by driving your choking shoulder forward and pulling your elbow tighter to your ribs. The bridge is the lowest-percentage counter precisely because it assists the choke mechanics."
@@ -106,7 +106,7 @@ description: "How to execute Arm Triangle from Top in BJJ. Attacking perspective
     },
     {
       "@type": "Question",
-      "name": "How does the arm triangle from top differ mechanically from a darce choke setup?",
+      "name": "Arm Triangle vs Darce: what sets the arm triangle's finish apart?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The arm triangle traps the opponent's arm and head within a loop formed by your arms, with your shoulder providing one compression point and their own bicep providing the other. You finish by sprawling to the side. The darce choke threads your arm under the opponent's armpit and behind their neck, creating compression between your bicep and their own shoulder from the front. The darce works best when the opponent is on their side or turtled with their arm forward, while the arm triangle works best when the opponent is flat on their back with their arm pushed across their neck. The force vectors are approximately 90 degrees different."
@@ -114,7 +114,7 @@ description: "How to execute Arm Triangle from Top in BJJ. Attacking perspective
     },
     {
       "@type": "Question",
-      "name": "What grip should you use behind the opponent's head, and why does it matter?",
+      "name": "Arm Triangle: which grip do you use behind their head?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use a gable grip (palm-to-palm with fingers wrapped over the back of the opposite hand) or an S-grip. Interlocked fingers create a structurally weaker connection that can be broken by explosive bridging or head movement, and the finger interlock risks injury when force is applied laterally. The gable grip distributes force across the entire hand surface and allows you to adjust squeeze angle by rotating your wrists without releasing pressure. The grip placement should sit at the base of the opponent's skull, pulling their head slightly forward to tighten the neck-arm seal."

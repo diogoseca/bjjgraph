@@ -261,7 +261,7 @@
     ],
     "flashcards": [
       {
-        "question": "Which two grips must you have before snapping down to a front headlock?",
+        "question": "Snap Down to Front Headlock: which two grips do you need first?",
         "answer": "The two critical grips are: (1) Primary head/neck control with hand positioned behind opponent's skull or neck with firm pressure, and (2) Secondary control point on opponent's tricep, lat, or overhook on near arm. This two-point control system prevents opponent from posting or creating defensive frames while providing the leverage to direct their descent and maintain control throughout the transition.",
         "answer_line": "Head control plus tricep grip",
         "distractors": {
@@ -272,10 +272,11 @@
           "trap": [
             "Dive for a leg, head down"
           ]
-        }
+        },
+        "id": "7efd716f"
       },
       {
-        "question": "In the snap down, why drive your hips forward instead of just pulling with your arms?",
+        "question": "Snap Down: how do you generate the power instead of just arm pulling?",
         "answer": "Hip drive is essential because arm strength alone generates insufficient force to overcome an opponent's structural base and postural resistance. By driving hips forward while pulling downward, you engage larger muscle groups including lats, core, and hips, creating significantly more power. Forward hip drive also positions your body weight over the opponent as they descend, establishing the dominant angle necessary for front headlock control and preventing posture recovery.",
         "answer_line": "Drive hips forward as you pull",
         "distractors": {
@@ -286,10 +287,11 @@
           "trap": [
             "Lean back to pull, lose your base"
           ]
-        }
+        },
+        "id": "0ac492fe"
       },
       {
-        "question": "Your opponent sprawls and drives forward as you start the snap down: what do you do?",
+        "question": "Snap Down, they sprawl and drive forward: what do you do?",
         "answer": "When opponent sprawls and drives forward, redirect to alternative techniques rather than forcing the snap. Use their forward drive to change levels and attack their legs with single or double leg takedowns since they have committed their weight forward. Alternatively, execute an arm drag to access their back, or redirect to guillotine if their head is exposed during the sprawl. The key is recognizing the failed snap early and immediately transitioning rather than continuing against their momentum.",
         "answer_line": "Chain to a leg attack takedown",
         "distractors": {
@@ -300,7 +302,8 @@
           "trap": [
             "Keep pulling, they take your back"
           ]
-        }
+        },
+        "id": "50115c60"
       },
       {
         "question": "Why snap down and across your centerline rather than straight down?",
@@ -317,7 +320,7 @@
         }
       },
       {
-        "question": "Which submissions open up immediately once you establish front headlock control?",
+        "question": "Front Headlock: which submissions open up right after the snap down?",
         "answer": "Front headlock control immediately opens the guillotine, anaconda, and darce chokes, plus various neck cranks, depending on the opponent's reactions. The guillotine uses your existing head control to secure the choking grip, the anaconda transitions your grip to trap their arm against their neck, and the darce threads under the far arm with the opposite-side grip configuration. The specific submission selected depends on the opponent's defensive reactions, their body positioning, and which grips were established during the snap down.",
         "distractors": {
           "plausible": [
@@ -328,10 +331,11 @@
             "Let the head go and stand up"
           ]
         },
-        "answer_line": "Guillotine, anaconda, or darce"
+        "answer_line": "Guillotine, anaconda, or darce",
+        "id": "55ff3197"
       },
       {
-        "question": "Your opponent posts their hand to the mat after the snap - how do you adjust your attack?",
+        "question": "Snap Down, they post a hand on the mat: how do you adjust?",
         "answer": "When opponent posts to the mat, their posted arm becomes vulnerable. Attack the posted arm with a kimura grip by controlling their wrist and threading behind the elbow. Alternatively, circle toward the posted side while maintaining head control to collapse the structural frame by driving your shoulder into their tricep. You can also use the post as a cue to transition to anaconda or darce choke, as the posted arm creates the arm-in configuration these submissions require.",
         "answer_line": "Attack the posted arm with kimura",
         "distractors": {
@@ -342,10 +346,11 @@
           "trap": [
             "Dive across for the far leg"
           ]
-        }
+        },
+        "id": "eefd9e48"
       },
       {
-        "question": "What is the most common timing error when attempting snap downs, and how should it be corrected?",
+        "question": "Snap Down: when exactly do you snap?",
         "answer": "The most common timing error is attempting the snap when opponent has already created distance or pulled their head back defensively. The correction involves proper setup timing: establish grips when opponent is within range, create a loading phase by pulling them slightly forward causing them to either resist or commit weight, then execute the snap during this reaction window. The snap must occur when opponent's weight is forward or they are resisting backward, never when they have successfully created distance.",
         "answer_line": "Snap during the loading window",
         "distractors": {
@@ -356,10 +361,11 @@
           "trap": [
             "Chase them, overextend, lose base"
           ]
-        }
+        },
+        "id": "bef52f92"
       },
       {
-        "question": "How does the snap down create a dilemma when chained with leg attack entries?",
+        "question": "Snap Down: how does it create a dilemma with leg attack entries?",
         "answer": "The snap down attacks the opponent's posture at the head level, forcing them to defend upward by maintaining upright position and resisting downward force. This defense requires them to keep their weight high and their head position strong. However, this defensive posture directly exposes them to level-change takedowns such as double legs and single legs that attack below the waist. Conversely, if they crouch low to defend leg attacks, their bent posture becomes ideal for the snap down. This high-low dilemma is the foundation of effective chain wrestling.",
         "answer_line": "Posture defense opens leg attacks",
         "distractors": {
@@ -370,10 +376,11 @@
           "trap": [
             "Shoot legs only, get sprawled on"
           ]
-        }
+        },
+        "id": "bb419770"
       },
       {
-        "question": "What are the key differences in grip strategy between gi and no-gi snap down execution?",
+        "question": "Snap Down: how does grip choice differ between gi and no-gi?",
         "answer": "No-gi snap downs rely on transient grips like cupping the skull or a collar tie, while gi collar and lapel grips give far more lasting security. In no-gi, the primary grip is a cupping hand behind the skull or a collar tie with fingers interlocked behind the neck, relying on friction and hand positioning for security. In gi, a deep cross-collar or lapel grip behind the neck resists being stripped and allows sustained control with repeated snap attempts, whereas no-gi grips demand faster execution since sweat and head movement let the opponent shed them more easily.",
         "distractors": {
           "plausible": [
@@ -384,10 +391,11 @@
             "Pull their fingers to break grips"
           ]
         },
-        "answer_line": "Gi lapel grip, no-gi skull cup"
+        "answer_line": "Gi lapel grip, no-gi skull cup",
+        "id": "54857a3f"
       },
       {
-        "question": "They stand back up right after your snap down: what went wrong and how do you fix it?",
+        "question": "Snap Down, they stand back up: what do you do right after the pull?",
         "answer": "The failure occurred in the follow-through phase. After the initial snap, you must immediately chase the opponent's descent with your chest and hips, establishing heavy downward pressure on their upper back before they can rebuild their base. The correction is to drive your body weight forward and down as the snap occurs, getting your chest over their shoulders within the same beat as the pull. If there is a gap between the snap and the chest pressure, the opponent has a window to recover. Think of it as one continuous motion: pull, drive, settle.",
         "answer_line": "Chase descent with chest and hips",
         "distractors": {
@@ -398,7 +406,8 @@
           "trap": [
             "Step back to create space"
           ]
-        }
+        },
+        "id": "981057f1"
       }
     ],
     "safety_considerations": "When practicing snap downs, both partners must maintain awareness of the training surface and surrounding space to prevent head or neck contact with the mat or other obstacles. The executing partner should control the speed and force of the snap, particularly during initial learning phases, to prevent neck strain or injury to training partners. Never release control abruptly - maintain connection throughout the descent to ensure partner can safely post or protect themselves. Partners should communicate about resistance levels, especially when learning, and tap immediately if experiencing neck discomfort or inability to support their weight. In competition contexts, be aware that overly aggressive snap downs can be penalized in some rule sets if they endanger opponent's neck or spine. Beginners should practice on padded surfaces and build neck strength through progressive resistance before training this technique at full intensity.",
@@ -509,7 +518,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest and most effective point to defend against a snap down attempt?",
+        "question": "Snap Down, defending: how do you stop it at the earliest point?",
         "answer": "The earliest and most effective defense point is during grip establishment, before the attacker secures their hand behind your head. Active hand fighting that denies the initial head control grip eliminates the snap down threat entirely. Once the attacker has both a head grip and secondary control point, defending becomes significantly harder. The principle is that preventing the setup is always easier than defending the execution.",
         "answer_line": "Deny the grip with hand fighting",
         "distractors": {
@@ -520,10 +529,11 @@
           "trap": [
             "Let them grip, then power out"
           ]
-        }
+        },
+        "id": "f7afaf69"
       },
       {
-        "question": "You feel them loading your weight forward just before the snap down: what do you do?",
+        "question": "Snap down, they load your weight forward: what do you do first?",
         "answer": "The loading phase is your critical reaction window. Immediately recover posture by driving your hips underneath you and pulling your head back while simultaneously stripping their grip with a two-on-one break. Alternatively, use their forward pull as timing for a level change and shoot a takedown, since their weight commitment forward compromises their ability to sprawl. The worst response is to simply resist the pull with muscular tension, as this gives them the resistance they need to time the explosive snap.",
         "answer_line": "Recover posture, strip the grip",
         "distractors": {
@@ -534,10 +544,11 @@
           "trap": [
             "Lean back and muscle the pull"
           ]
-        }
+        },
+        "id": "beef7258"
       },
       {
-        "question": "After being snapped down, why is standing up dangerous without controlling their choking arm?",
+        "question": "Snap down: why is standing before controlling their arm dangerous?",
         "answer": "Standing up without controlling the choking arm is dangerous because the upward extension of your body tightens any neck control the attacker has, particularly guillotine-style grips. As you drive upward, your neck extends against their forearm, essentially finishing the choke for them. You must first secure the choking arm at the wrist or elbow, pulling it away from your neck to create space, before attempting to stand. Controlling the arm neutralizes the submission threat during your posture recovery.",
         "answer_line": "Standing tightens the guillotine",
         "distractors": {
@@ -548,10 +559,11 @@
           "trap": [
             "Just muscle straight up and out"
           ]
-        }
+        },
+        "id": "791182ab"
       },
       {
-        "question": "Which direction should you circle when escaping a partially successful snap down, and why?",
+        "question": "Snap Down, partly caught: which way do you circle to escape?",
         "answer": "Circle away from the attacker's choking arm side. If their right arm is around your head, circle to your left. This direction creates the maximum angle displacement from their submission grips, makes it harder for them to maintain head control, and positions you to recover guard or re-establish the clinch. Circling toward the choking arm side compresses your neck into their grip and makes guillotine, anaconda, and darce submissions significantly easier to finish.",
         "answer_line": "Circle away from the choking arm",
         "distractors": {
@@ -562,10 +574,11 @@
           "trap": [
             "Circle toward the choking arm"
           ]
-        }
+        },
+        "id": "d18a5eb4"
       },
       {
-        "question": "How can you use the attacker's commitment to the snap down as a counter-wrestling opportunity?",
+        "question": "Snap down defense: how do you turn their commitment into offense?",
         "answer": "When the attacker commits to the snap, their weight shifts forward and their hips drive toward you. This forward commitment creates an opening for counter-takedowns because their base is temporarily compromised. As you feel the snap initiate, change levels and shoot for a single or double leg takedown. Their forward momentum makes it difficult for them to sprawl, and the level change removes your head from their grip trajectory. This transforms a defensive situation into an offensive one, but requires confident timing and willingness to shoot during the pressure of being attacked.",
         "answer_line": "Shoot a takedown as they commit",
         "distractors": {
@@ -576,7 +589,8 @@
           "trap": [
             "Drop to your knees to stop it"
           ]
-        }
+        },
+        "id": "788aaa21"
       }
     ],
     "training_progressions": [

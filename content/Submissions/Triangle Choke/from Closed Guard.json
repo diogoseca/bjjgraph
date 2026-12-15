@@ -324,7 +324,7 @@
     ],
     "flashcards": [
       {
-        "question": "Why does the triangle need a 90-degree angle, and what happens if you stay square underneath?",
+        "question": "Triangle: what does the 90-degree angle do for your choke?",
         "answer": "The 90-degree angle prevents the opponent from stacking you and driving forward with their weight to break the triangle's structure. When you're directly underneath them, they can use gravity and forward pressure to compress you, making it impossible to maintain the triangle configuration or extend your hips for the finish, and their driving pressure can lead to a guard pass. The perpendicular angle also optimizes the choking geometry by ensuring their neck is properly positioned relative to your leg and their own trapped shoulder.",
         "safety_critical": false,
         "distractors": {
@@ -336,10 +336,11 @@
             "Stay square underneath them"
           ]
         },
-        "answer_line": "Stops stacking, aligns the choke"
+        "answer_line": "Stops stacking, aligns the choke",
+        "id": "972e1ce4"
       },
       {
-        "question": "What actually causes the tap in a triangle choke, and which structures are compressed?",
+        "question": "Triangle choke: what actually causes the tap?",
         "answer": "The triangle choke creates unconsciousness by compressing both carotid arteries and jugular veins simultaneously, cutting off blood flow to the brain. One side of the neck is compressed by your choking knee/shin, while the other side is compressed by the opponent's own trapped shoulder being driven into their neck. This bilateral compression of the vascular structures (not the trachea/airway) causes rapid loss of consciousness typically within 5-10 seconds if not defended. The shoulder wedge is critical - without the opponent's shoulder trapped inside, the choke cannot compress both sides of the neck effectively.",
         "safety_critical": true,
         "answer_line": "Knee + shoulder compress both sides",
@@ -351,10 +352,11 @@
           "trap": [
             "Crank the spine like a neck crank"
           ]
-        }
+        },
+        "id": "c562e13c"
       },
       {
-        "question": "Why should triangle pressure come from hip extension rather than squeezing your legs together?",
+        "question": "Triangle: what should your choking pressure come from?",
         "answer": "Hip extension generates more sustainable choking pressure because it uses the large glutes, hamstrings, and core rather than the small adductors. When you extend your hips toward the ceiling while pulling the opponent's head down, you create a lever system where your entire body weight and structural alignment generate the choking force. Squeezing your legs together laterally exhausts the smaller inner-thigh adductor muscles quickly without creating proper bilateral compression of the neck. The hip extension method lets you maintain pressure much longer with far less fatigue.",
         "safety_critical": false,
         "distractors": {
@@ -366,10 +368,11 @@
             "Clamp knees hard till you gas out"
           ]
         },
-        "answer_line": "Hip extension, not leg squeeze"
+        "answer_line": "Hip extension, not leg squeeze",
+        "id": "7c73ca7a"
       },
       {
-        "question": "What are the release-timing and pressure rules for drilling triangle chokes in training?",
+        "question": "Triangle drilling: what is the release rule when your partner taps?",
         "answer": "You must release the triangle immediately upon any tap signal - verbal, physical tap with hand or foot, or any distress signal. If your partner goes limp or stops resisting, release immediately even without tap and check their awareness. During application, pressure must be applied progressively over minimum 5-7 seconds in training, never jerking or spiking the choke at full speed. Partner must always have clear access to tap with at least one arm. After release, push opponent's head away gently and allow them to recover posture slowly. Never maintain any pressure after tap or loss of consciousness, and never use competition finishing speed during drilling or positional training.",
         "safety_critical": true,
         "answer_line": "Release instantly on any tap",
@@ -381,10 +384,11 @@
           "trap": [
             "Keep pressure until they go limp"
           ]
-        }
+        },
+        "id": "583629d2"
       },
       {
-        "question": "Triangle: they turn toward your choking leg. How do you switch to the armbar and why does it work?",
+        "question": "Triangle, they turn toward your choking leg: what does it expose?",
         "answer": "When opponent turns toward the choking leg to relieve pressure on their neck, they naturally expose their trapped arm to armbar. To transition: maintain your triangle lock initially, pivot your body to follow their turn while releasing your top leg from across their back, swing that leg over their face and fall back for armbar on the trapped arm. This works because their defensive turn extends and straightens the trapped arm while removing it from defending their neck - they must choose between defending the triangle (keeping arm bent and close) or defending the armbar (keeping arm straight and away). This creates a true submission dilemma where defending one attack opens the other.",
         "safety_critical": false,
         "answer_line": "Turn toward leg exposes armbar",
@@ -396,10 +400,11 @@
           "trap": [
             "Release the lock, chase the arm"
           ]
-        }
+        },
+        "id": "a0bacdb3"
       },
       {
-        "question": "Triangle: your partner sounds distressed or seems to be fading. What do you do immediately?",
+        "question": "Triangle, your partner sounds distressed or fades: what do you do?",
         "answer": "Immediately open your legs and release the triangle completely without waiting for a tap. Push their head away gently, allow them to recover their posture, and check their awareness by speaking to them. If they appear unconscious or unresponsive, ensure they're breathing, position them safely (recovery position if needed), and monitor them until they're fully aware. Never continue training until they've confirmed they're okay. This is critical because loss of consciousness can occur rapidly (within seconds) and continuing pressure after unconsciousness can cause serious brain injury. Unusual breathing, gurgling sounds, or sudden loss of resistance are emergency signals requiring immediate release.",
         "safety_critical": true,
         "answer_line": "Open legs, release immediately",
@@ -411,10 +416,11 @@
           "trap": [
             "Finish choke, then check them"
           ]
-        }
+        },
+        "id": "6aa9d375"
       },
       {
-        "question": "What three control elements create the triangle's point of no escape from closed guard?",
+        "question": "Closed Guard triangle: which three elements make escape unlikely?",
         "answer": "The point of no escape is when the 90-degree angle, the ankle locked behind the opposite knee, and fully broken posture all exist at once. Specifically: your angle is perpendicular to the opponent's centerline, your ankle is locked behind the opposite knee with the choking knee tight against the neck, and their head is pulled below the level of your hips with their arm trapped across their centerline. Once all three are established, the structural mechanics make escape nearly impossible regardless of the opponent's strength or technical ability. Before this point they can still posture up, turn out, or extract their arm; after it, even stalling or chin tucking merely delays the finish.",
         "safety_critical": false,
         "distractors": {
@@ -426,10 +432,11 @@
             "Any angle works if squeezed hard"
           ]
         },
-        "answer_line": "Angle, locked ankle, broken posture"
+        "answer_line": "Angle, locked ankle, broken posture",
+        "id": "d1981355"
       },
       {
-        "question": "Triangle: they tuck the chin hard to defend. How do you adjust your finishing mechanics?",
+        "question": "Triangle, they tuck the chin hard: how do you adjust your finish?",
         "answer": "Chin tucking is a stalling tactic that does not address the underlying structural problem of the triangle. To overcome it: first ensure your angle is correct at 90 degrees to their centerline. Second, pull their head even lower using grips behind the head or their collar - their chin cannot protect them if their face is pointing at your belly button. Third, increase hip elevation and extension rather than squeezing harder. Fourth, grab your own shin with both hands and pull to close any remaining space. The bilateral compression from your leg and their shoulder will eventually overcome the chin defense as long as your structure is correct.",
         "safety_critical": false,
         "answer_line": "Fix angle, then pull head low",
@@ -441,10 +448,11 @@
           "trap": [
             "Drop the angle to squeeze harder"
           ]
-        }
+        },
+        "id": "60b3d532"
       },
       {
-        "question": "What grip adjustments maximize triangle pressure while keeping control of a defending opponent?",
+        "question": "Triangle: which grip adjustment maximizes pressure on a defender?",
         "answer": "For maximum finishing pressure, grab your own shin with both hands, pulling the choking leg toward your body while extending your hips. If the opponent is still defending, use one hand to pull their head down while the other controls their trapped arm at the wrist, pulling it across their centerline to deepen the shoulder wedge effect. In gi, grip their opposite collar behind their neck and pull; in no-gi, use a palm-to-palm grip behind their head or gable grip your hands behind their neck. Never release head control completely — if they posture even slightly, the finish becomes significantly harder.",
         "safety_critical": false,
         "distractors": {
@@ -456,10 +464,11 @@
             "Release head control to grab shin"
           ]
         },
-        "answer_line": "Grab own shin, pull and extend hips"
+        "answer_line": "Grab own shin, pull and extend hips",
+        "id": "0118137b"
       },
       {
-        "question": "What signs show a triangle is locked and your opponent is close to going unconscious?",
+        "question": "Triangle: what signs show they are close to going unconscious?",
         "answer": "A locked triangle shows facial reddening or purpling, labored breathing, weakening uncoordinated defense, and a limp trapped arm. Other indicators include the opponent stopping active defense and becoming still, and their free arm's movements becoming frantic or desperate rather than technical. In training, you should begin releasing at the first signs of these indicators rather than waiting for a tap, as some practitioners may be too stubborn to tap or may lose consciousness before they can signal. These signs indicate the choke is effective and requires immediate attention to safety.",
         "safety_critical": true,
         "distractors": {
@@ -471,10 +480,11 @@
             "Wait until they finally tap"
           ]
         },
-        "answer_line": "Purple face, limp arm, defense fades"
+        "answer_line": "Purple face, limp arm, defense fades",
+        "id": "9ae0c015"
       },
       {
-        "question": "Triangle from closed guard: which opponent reactions lead to which follow-up submissions?",
+        "question": "Closed Guard triangle: which turn leads to which follow-up submission?",
         "answer": "The triangle creates a three-way dilemma connecting to armbar and omoplata. When opponent turns toward your choking leg, their trapped arm straightens and extends - transition to armbar by swinging your leg over their face and falling back. When opponent turns away from your choking leg, their shoulder rotates into omoplata position - release the triangle and rotate your hips to lock the shoulder. When opponent postures aggressively, both arms become exposed - release to armbar on whichever arm is more extended. When opponent stacks forward, use their momentum for omoplata sweep or transition to gogoplata if their posture is completely broken. This systematic approach means every defense creates a new opportunity.",
         "safety_critical": false,
         "answer_line": "Toward = armbar, away = omoplata",
@@ -486,10 +496,11 @@
           "trap": [
             "Release triangle if they defend"
           ]
-        }
+        },
+        "id": "0c8a7f7f"
       },
       {
-        "question": "What competition strategies raise your triangle finishing rate against high-level opponents?",
+        "question": "Closed Guard triangle, vs top opponents: what raises your finish rate?",
         "answer": "Control the far arm early to stop posting and stacking, and create your angle before locking the triangle rather than adjusting after. Other high-percentage strategies: use misdirection by threatening armbar or omoplata first to open the triangle opportunity, underhook their far leg to control their hips and prevent standing escapes, grip behind your own knee rather than just crossing ankles for a tighter initial lock, and commit fully to the finish once locked rather than relaxing and allowing recovery. Additionally, practice triangles from positions opponents don't expect — off failed sweeps, from overhook, or after deliberately inviting guard passes that expose their arms.",
         "safety_critical": false,
         "distractors": {
@@ -501,7 +512,8 @@
             "Relax once the triangle locks"
           ]
         },
-        "answer_line": "Control far arm, set angle early"
+        "answer_line": "Control far arm, set angle early",
+        "id": "9dd930b8"
       }
     ],
     "clips": [

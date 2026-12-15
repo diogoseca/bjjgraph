@@ -74,7 +74,7 @@ description: "How to execute Rolling Back Take in BJJ. Attacking perspective wit
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most critical element to maintain throughout the rolling back take?",
+      "name": "Rolling Back Take: what is the most critical thing to keep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most critical element is maintaining constant upper body connection with the opponent throughout the entire rotation. If you release your grips or allow separation during the roll, the opponent can easily escape and the technique fails. Your arms should remain locked around their shoulder/head throughout the 180-degree rotation."
@@ -90,7 +90,7 @@ description: "How to execute Rolling Back Take in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "How should you respond if the opponent posts their far arm wide to prevent the roll?",
+      "name": "Rolling Back Take, far arm posts wide: what do you switch to?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the opponent posts their far arm, you should abandon the rolling back take and switch to alternative attacks. Options include transitioning to a traditional back take by removing their posted arm and inserting your near hook, attacking the extended arm with an armbar, or transitioning to a crucifix position by controlling their posted arm while maintaining back pressure."
@@ -98,7 +98,7 @@ description: "How to execute Rolling Back Take in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "What is the purpose of loading your weight onto the opponent before initiating the roll?",
+      "name": "Rolling Back Take: what does loading your weight on them achieve?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Loading your weight drives the opponent slightly backward and creates the momentum and connection needed for a smooth roll. It also prevents the opponent from standing up and establishes the heavy chest pressure needed to maintain connection during the roll."
@@ -106,7 +106,7 @@ description: "How to execute Rolling Back Take in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "Why is it important to begin hooking during the landing phase rather than after you've fully landed?",
+      "name": "Rolling Back Take: why start hooking while landing instead of after?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Hooking during the landing phase denies the opponent any window to turn back into you or escape to turtle. If you land first and then attempt to hook, the opponent can use that 1-2 second gap to defend, turn, or scramble. Threading the hook during landing ensures immediate control and prevents defensive reactions."
@@ -114,7 +114,7 @@ description: "How to execute Rolling Back Take in BJJ. Attacking perspective wit
     },
     {
       "@type": "Question",
-      "name": "What adjustment should you make when attempting the rolling back take in no-gi situations?",
+      "name": "Rolling Back Take, turtle top, no-gi: which grip do you use?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In no-gi situations, you must adapt your grips to use a seat belt or harness control instead of collar and shoulder grips. Your forearms and biceps create connection rather than hands gripping fabric. The core mechanics remain the same, but you need tighter body connection and may need to execute the roll more explosively due to reduced grip security."

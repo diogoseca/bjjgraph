@@ -267,7 +267,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the correct priority sequence when escaping New York Control from top?",
+        "question": "New York Control, top: what do you escape first?",
         "answer": "The overhook must be escaped before attempting to remove the leg control. Attempting to extract the leg while the overhook remains engaged leaves your arm trapped and allows the bottom player to transition between gogoplata, triangle, and omoplata threats freely. Only after the overhook is compromised can you safely address the leg control without exposing yourself to chain submissions.",
         "answer_line": "Escape overhook before the leg",
         "distractors": {
@@ -278,10 +278,11 @@
           "trap": [
             "Post hands to sit up"
           ]
-        }
+        },
+        "id": "d72d74bf"
       },
       {
-        "question": "Why does driving forward with pressure increase submission danger in New York Control?",
+        "question": "New York Control top: how does driving forward help their subs?",
         "answer": "Forward pressure drives the opponent's controlling leg deeper across your back and shoulder, tightening their structure and improving their angle for gogoplata and triangle submissions. It also loads your weight forward, making sweeps easier. Lateral movement and base widening provide safer escape vectors that don't feed into their submission chains.",
         "answer_line": "Forward pressure feeds their subs",
         "distractors": {
@@ -292,10 +293,11 @@
           "trap": [
             "Stack hard and drive through"
           ]
-        }
+        },
+        "id": "996fcb88"
       },
       {
-        "question": "In New York Control, they shoot a shin across your neck for a gogoplata: what do you do?",
+        "question": "New York Control, they shoot a shin across your neck: what do you do?",
         "answer": "Immediately tuck your chin firmly to your chest while simultaneously driving your head toward the mat on the side away from the incoming shin. Keep elbows tight to prevent arm isolation for triangle backup. If possible, stand up explosively to create distance and eliminate the angle, or stack their hips to reduce the shin pressure across your throat.",
         "answer_line": "Tuck chin, turn head away",
         "distractors": {
@@ -306,10 +308,11 @@
           "trap": [
             "Posture up and look forward"
           ]
-        }
+        },
+        "id": "a596c711"
       },
       {
-        "question": "How should you distribute your weight when stuck in New York Control from top?",
+        "question": "New York Control, top: how do you set your base and weight?",
         "answer": "Maintain a wide, low base with weight distributed laterally rather than forward. Keep hips close to the mat and spread knees wide for stability against sweeps. Avoid loading weight forward into the opponent, as this feeds their submission chains. Weight should feel centered over your knees with the ability to shift laterally quickly for escape attempts.",
         "answer_line": "Wide low base, weight lateral",
         "distractors": {
@@ -320,10 +323,11 @@
           "trap": [
             "Drive weight straight down"
           ]
-        }
+        },
+        "id": "aa958fbc"
       },
       {
-        "question": "What makes standard posture recovery ineffective against New York Control?",
+        "question": "New York Control, top: what stops a normal posture recovery?",
         "answer": "The leg wrapped over your shoulder and across your back mechanically prevents vertical posture establishment. Attempting to straighten up only tightens their leg control and often drives your trapped arm deeper into their overhook. Instead, use circular base distribution and lateral movement to reduce leg effectiveness before any vertical posture attempts.",
         "answer_line": "Leg blocks vertical posture",
         "distractors": {
@@ -334,10 +338,11 @@
           "trap": [
             "Force straight up through leg"
           ]
-        }
+        },
+        "id": "f763f62a"
       },
       {
-        "question": "Your opponent adjusts their overhook grip - what window does this create for escape?",
+        "question": "New York Control, they adjust their overhook grip: what do you do?",
         "answer": "Grip adjustments temporarily reduce overhook control depth and pulling pressure. This creates a brief window for arm extraction. Immediately rotate your shoulder forward and pull your elbow toward your hip while their grip is compromised. Time your extraction to coincide with their grip transition, then establish defensive hand positioning before they can re-engage the overhook.",
         "answer_line": "Rotate shoulder, free elbow",
         "distractors": {
@@ -348,10 +353,11 @@
           "trap": [
             "Yank the arm straight back"
           ]
-        }
+        },
+        "id": "8dde5699"
       },
       {
-        "question": "How do you prevent the bottom player from transitioning to triangle when defending their overhook?",
+        "question": "New York Control top: how do you stop the triangle off the overhook?",
         "answer": "Keep elbows pinned tightly to your ribs with hands protecting your neck at all times. Never extend your arms to post or push away, as extended arms provide the isolation needed for triangle setup. When escaping the overhook, rotate your shoulder while keeping the elbow connected to your body, denying the space needed for leg entry around your neck.",
         "answer_line": "Pin elbows, never extend arms",
         "distractors": {
@@ -362,10 +368,11 @@
           "trap": [
             "Extend arm to frame the neck"
           ]
-        }
+        },
+        "id": "4433629c"
       },
       {
-        "question": "What is the relationship between base widening and successful New York Control defense?",
+        "question": "New York Control, top: what does a wider base do for your defense?",
         "answer": "Base widening spreads your weight across a larger area, making sweeps mechanically more difficult while providing stability for systematic escape attempts. It also lowers your center of gravity, reducing the effectiveness of the opponent's leg pressure. Wide base combined with low hips creates the defensive platform needed to execute patient overhook escape without being swept during the process.",
         "answer_line": "Wide base blocks sweeps",
         "distractors": {
@@ -376,7 +383,8 @@
           "trap": [
             "Raise hips for leverage"
           ]
-        }
+        },
+        "id": "a35ab44a"
       }
     ],
     "clips": []
@@ -790,7 +798,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What configuration defines New York Control versus an ordinary high guard?",
+      "question": "New York Control: what setup sets it apart from a plain high guard?",
       "answer": "New York Control is a rubber guard variation where the bottom player's leg is wrapped over the opponent's shoulder and driven across the back, with the foot positioned near or on the opposite shoulder, while the same-side arm secures a deep overhook. Unlike a generic high guard, the defining feature is the simultaneous leg-over-shoulder and overhook connection on the same side, which locks the opponent's near arm and posture into one controlled unit. This shared skeleton exists regardless of who is winning the exchange, and it is what converts a retention frame into a submission-loaded structure. The configuration collapses if either the leg depth or the overhook connection is lost.",
       "answer_line": "Leg-over-shoulder + same-side hook",
       "distractors": {
@@ -801,7 +809,8 @@
         "trap": [
           "Overhook with legs on the hips"
         ]
-      }
+      },
+      "id": "c80a8a8a"
     },
     {
       "question": "Why is the same-side pairing of leg and overhook the mechanical heart of the position?",

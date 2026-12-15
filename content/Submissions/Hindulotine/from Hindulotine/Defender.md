@@ -56,7 +56,7 @@ description: "Hindulotine from Hindulotine (defender): An elbow passing over the
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Hindulotine defense: which approach of the opponent's arm signals the leg-in guillotine?",
+      "name": "Hindulotine defense: which arm movement signals the leg-in guillotine?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Elbow over their raised foot toward your shoulder. An elbow passing over the raised foot toward your shoulder signals the leg-in guillotine setup."
@@ -64,7 +64,7 @@ description: "Hindulotine from Hindulotine (defender): An elbow passing over the
     },
     {
       "@type": "Question",
-      "name": "Hindulotine defense: which action completes the choke's upper-body connection?",
+      "name": "Hindulotine defense: what completes the choke's upper-body connection?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The two hands joining around the neck enclosure. Use an early inside frame before both hands close around the neck enclosure."
@@ -72,7 +72,7 @@ description: "Hindulotine from Hindulotine (defender): An elbow passing over the
     },
     {
       "@type": "Question",
-      "name": "Hindulotine defense: why should you avoid a sharp head turn against the secured grip?",
+      "name": "Hindulotine: what fixes your neck if you turn your head sharply?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The fixed leg and forearm restrain the neck during a turn. Avoid turning the head sharply against the fixed leg and forearm."
@@ -80,7 +80,7 @@ description: "Hindulotine from Hindulotine (defender): An elbow passing over the
     },
     {
       "@type": "Question",
-      "name": "Hindulotine defense: does clearing the lower leg alone establish that the choke has opened?",
+      "name": "Hindulotine defense: does clearing the lower leg open the choke?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No; the upper enclosure can remain closed. The hands and raised leg may retain the head even after a lower-body pass. Continue to recognize that enclosure and tap if it is secured."
@@ -88,7 +88,7 @@ description: "Hindulotine from Hindulotine (defender): An elbow passing over the
     },
     {
       "@type": "Question",
-      "name": "Hindulotine defense: what must the partner do after your tap before you move away?",
+      "name": "Hindulotine, after your tap: what must they open before you move away?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Open both hands and lower the raised leg. The whole enclosure must open before the bodies turn or separate. A positional pass is not itself evidence that the neck has been released."

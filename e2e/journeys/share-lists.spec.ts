@@ -530,6 +530,14 @@ test("a student opens the WhatsApp link with NO Function deployed and the graph 
   expect(fog.pathDim).toBe(false);
 
   // …and they can DRILL them, which is the point of the whole link
+  await page.evaluate(() => {
+    const a = (window as any).__neural, t = a.track.bind(a);
+    (window as any).__tracked = [];
+    a.track = (e: string, p: unknown) => {
+      (window as any).__tracked.push([e, p]);
+      return t(e, p);
+    };
+  });
   await page.locator("[data-shared-drill]").click();
   expect(
     await page.evaluate(() => {
@@ -538,6 +546,19 @@ test("a student opens the WhatsApp link with NO Function deployed and the graph 
     }),
     "one click from a shared link into studying the class",
   ).toMatchObject({ studying: true });
+  // the share funnel's event is a received class's, with the props it always had (LISTDECK1; the reader of PR #516, M2: an
+  // own list's practice fires `neural_list_practice_opened` instead, list-deck.spec.ts)...
+  const drillEvents = await page.evaluate(() =>
+    (window as any).__tracked.filter(([e]: [string]) => /list_drill|list_practice/.test(e)),
+  );
+  expect(drillEvents.map(([e]: [string]) => e), "Drill these is the share funnel's event").toEqual(["neural_share_list_drill"]);
+  expect(drillEvents[0][1]).toMatchObject({ list: "__shared", shared: true });
+  // ...and "Go through every card" is offered on a received class in every state, so Drill these can still ask every card
+  // whatever is due (the orchestrator's ruling of 7 Dec 2026 on M1)
+  await expect(
+    page.locator("[data-list-deck-all]"),
+    "Drill these can still ask every card whatever is due",
+  ).toHaveCount(1, { timeout: 20_000 });
 
   // keeping it is one deliberate click, and then it is an ordinary list of theirs
   await page.evaluate(() => (window as any).__neural.openPane("explore"));

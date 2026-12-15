@@ -56,7 +56,7 @@ description: "Learn to maintain clamp guard and counter arm extraction attempts 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest cue your opponent is about to extract their arm from your clamp guard?",
+      "name": "Clamp Guard: what is the first cue they will extract their arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the opponent addressing your wrist grip with their free hand. Before any successful extraction, they must break this grip because it anchors their hand and prevents the internal rotation needed to reduce their arm profile. When you see their free hand move toward your gripping hand rather than toward your body or legs, an extraction attempt is imminent. This is your trigger to either re-grip preemptively or immediately begin transitioning to a submission entry."
@@ -64,7 +64,7 @@ description: "Learn to maintain clamp guard and counter arm extraction attempts 
     },
     {
       "@type": "Question",
-      "name": "They wedge a knee in and your clamp is loosening. What is your best response?",
+      "name": "Clamp Guard, they wedge a knee in and it loosens: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Rather than fighting the wedge with muscular leg squeeze, immediately hip escape away from the trapped arm to change the angle of the knee wedge. This adjustment redirects the wedge force from effective leg separation to ineffective lateral pressure. Simultaneously, threaten the armbar by extending your hips — even if you do not fully commit, the armbar threat forces the opponent to retract their posture and abandon the knee wedge to defend, giving you time to re-establish optimal clamp positioning."
@@ -72,7 +72,7 @@ description: "Learn to maintain clamp guard and counter arm extraction attempts 
     },
     {
       "@type": "Question",
-      "name": "As they start extracting, how do you decide between keeping the clamp and going to a submission?",
+      "name": "Clamp Guard, they start extracting: what decides re-grip or submit?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Assess the clamp depth and the extraction progress. If the shin is still on the bicep and the extraction has not progressed past the initial grip-stripping phase, fight to maintain the clamp by re-gripping and re-angling your hips. If the clamp has already slid to the forearm or the opponent has significant angle change established, transition immediately to the submission that corresponds to their extraction direction — armbar for backward pulls, triangle for outward circles. Holding a deteriorating clamp is worse than committing to a submission entry with partial control."
@@ -80,7 +80,7 @@ description: "Learn to maintain clamp guard and counter arm extraction attempts 
     },
     {
       "@type": "Question",
-      "name": "They strip your wrist grip on the trapped arm. What is your defensive priority?",
+      "name": "Clamp Guard, they strip your wrist grip: what is your priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately re-grip the wrist before they can complete the internal rotation that reduces their arm profile. You have approximately one to two seconds between grip break and completed rotation. If you cannot re-grip in time, shift your priority to posture control with that hand by grabbing behind their head or collar to prevent them from sitting up. The posture control partially compensates for the lost wrist grip by denying them the upright leverage needed for extraction."
@@ -88,7 +88,7 @@ description: "Learn to maintain clamp guard and counter arm extraction attempts 
     },
     {
       "@type": "Question",
-      "name": "How should you use the opponent's extraction attempts to set up sweeps from clamp guard?",
+      "name": "Clamp Guard: how do you use their extraction attempts to sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent shifts their weight laterally for angle change or drives their knee forward for the wedge, they compromise their base in predictable directions. The lateral shift opens scissor sweep opportunities on the opposite side because their weight moves away from that base point. The knee drive forward removes one base point and loads their weight over your hips, creating hip bump sweep openings. Time your sweep attempt to coincide with their maximum commitment to the extraction motion, when their base is most compromised and their attention is focused on the arm rather than on balance."

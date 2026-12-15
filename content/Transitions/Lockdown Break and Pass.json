@@ -496,7 +496,7 @@
     ],
     "flashcards": [
       {
-        "question": "As the lockdown player, what's your main goal when they start breaking and passing?",
+        "question": "Lockdown, they start breaking and passing: what's your main goal?",
         "answer": "Your primary goal is to maintain the lockdown's figure-four configuration by keeping the foot triangle tight and hip extension active, while simultaneously threatening sweeps and submissions that force the opponent to abandon their extraction attempt. If the lockdown cannot be maintained, transitioning to Deep Half Guard before the leg fully clears is the secondary objective.",
         "answer_line": "Keep triangle tight, threaten subs",
         "distractors": {
@@ -507,10 +507,11 @@
           "trap": [
             "Release grip to attack faster"
           ]
-        }
+        },
+        "id": "ce68168b"
       },
       {
-        "question": "They fully relax their trapped leg in your lockdown: what does it mean and how do you respond?",
+        "question": "Lockdown, they fully relax their trapped leg: how do you respond?",
         "answer": "This indicates they are employing the limp leg concept to reduce the lockdown's grip effectiveness. Respond by increasing your hip extension to compensate for the reduced rigidity. Pull your heel down harder and actively squeeze the foot triangle tighter. Immediately threaten the Old School sweep to force them to re-engage their leg muscles for base, which restores the lockdown's control.",
         "answer_line": "Extend hips, threaten Old School",
         "distractors": {
@@ -521,10 +522,11 @@
           "trap": [
             "Open lockdown and scramble up"
           ]
-        }
+        },
+        "id": "2aa5dcc6"
       },
       {
-        "question": "They reach down to separate your foot triangle: what's your counter from the lockdown?",
+        "question": "Lockdown Break, they reach for your foot triangle: what do you attack?",
         "answer": "When they release upper body control to reach for the foot triangle, immediately capitalize by threatening the Old School sweep or pulling their far ankle for the Electric Chair submission. Their hand being committed downward means they cannot defend the sweep or maintain crossface. This creates a dilemma: abandon the foot break to defend the sweep, or risk being swept while breaking the lock.",
         "answer_line": "Attack Old School or Electric Chair",
         "distractors": {
@@ -535,10 +537,11 @@
           "trap": [
             "Chase their hand with yours"
           ]
-        }
+        },
+        "id": "67a3d071"
       },
       {
-        "question": "How do you know the lockdown is past saving and you must go to deep half?",
+        "question": "Lockdown, they break and pass: what tells you to go to deep half?",
         "answer": "The critical indicator is when the foot triangle opens and the opponent's knee begins driving successfully toward your hip. At this point, re-engaging the lockdown becomes increasingly unlikely. Additionally, if the opponent has established strong forward pressure with crossface control and you feel their heel clearing your legs, the lockdown is mechanically compromised. Transition to Deep Half Guard immediately by diving under toward their far hip.",
         "answer_line": "Triangle opens, knee clears hip",
         "distractors": {
@@ -549,10 +552,11 @@
           "trap": [
             "Wait until leg fully clears"
           ]
-        }
+        },
+        "id": "570ba1f0"
       },
       {
-        "question": "What role does the underhook play in defending against the Lockdown Break and Pass?",
+        "question": "Lockdown Break and Pass, defending: what does your underhook do?",
         "answer": "The underhook is essential for maintaining offensive pressure that deters the escape. It controls the opponent's posture, prevents them from settling full forward pressure, and provides the leverage needed for sweep threats. Without the underhook, you can only passively hold the lockdown without threatening attacks, which allows the opponent to work the break sequence methodically and unopposed.",
         "answer_line": "Controls posture, enables sweeps",
         "distractors": {
@@ -563,10 +567,11 @@
           "trap": [
             "Release it to grip legs instead"
           ]
-        }
+        },
+        "id": "1342f52c"
       },
       {
-        "question": "Your foot triangle is broken but their leg hasn't cleared: what's your best option?",
+        "question": "Lockdown Break, foot triangle broken, leg not cleared: what do you do?",
         "answer": "Immediately transition to Deep Half Guard by releasing the compromised lockdown, diving underneath toward their far hip, and securing a deep underhook around their far thigh. This must happen before their leg fully clears—the partially extracted position actually facilitates the Deep Half entry because their leg is already loosened from your control. Waiting any longer results in a completed pass to side control.",
         "answer_line": "Dive to Deep Half immediately",
         "distractors": {
@@ -577,7 +582,8 @@
           "trap": [
             "Release all contact to reset"
           ]
-        }
+        },
+        "id": "b4f8d6c2"
       }
     ],
     "training_progressions": [

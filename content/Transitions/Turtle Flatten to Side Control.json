@@ -230,7 +230,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal angle of force application when flattening an opponent from turtle?",
+        "question": "Turtle flatten, top: what is the best angle to drive at?",
         "answer": "The optimal angle is approximately 45 degrees lateral, driving diagonally toward the mat through the opponent's near hip. This 45-degree lateral angle attacks the weakest structural axis of the four-point turtle base, causing it to collapse sideways, rather than driving straight down onto their back. Straight downward pressure is absorbed by the base structure and rarely collapses the turtle effectively.",
         "distractors": {
           "plausible": [
@@ -241,10 +241,11 @@
             "Reach across for their far arm"
           ]
         },
-        "answer_line": "45° lateral into near hip"
+        "answer_line": "45° lateral into near hip",
+        "id": "721ae762"
       },
       {
-        "question": "They hold a tight turtle with elbows to knees. How do you create the opening to flatten them?",
+        "question": "Turtle Flatten, tight turtle: how do you open them up to flatten?",
         "answer": "Use upper body pressure to force a reaction. Drive your chest weight onto their shoulders at an angle, forcing them to post a hand or shift weight to one side to maintain balance. The moment they post or shift, they create a structural asymmetry that makes lateral flattening effective. Alternatively, threaten a back take or choke to force them to defend with their arms, which opens the hip line for the flatten grip. The key is making them react rather than trying to force the flatten against a perfectly set defensive structure.",
         "answer_line": "Chest pressure to force a post",
         "distractors": {
@@ -255,7 +256,8 @@
           "trap": [
             "Reach under for the far arm"
           ]
-        }
+        },
+        "id": "1f1924fb"
       },
       {
         "question": "What grip configuration do you need before initiating the flatten?",
@@ -272,7 +274,7 @@
         "answer_line": "Hip grip plus upper body control"
       },
       {
-        "question": "Your opponent initiates a granby roll as you begin the flatten — how do you adjust?",
+        "question": "Turtle flatten, they start a granby roll: how do you adjust?",
         "answer": "Immediately abandon the flatten and follow the roll by maintaining your upper body grip (seatbelt or harness). As they invert, their back becomes exposed and you can follow their rotation to establish back control with hooks. The granby actually works in your favor if you maintain connection — their defensive roll exposes them to the exact back take they were trying to prevent. The critical mistake is continuing the flatten attempt while they roll, which causes you to lose all control and end up in their guard.",
         "answer_line": "Follow the roll, take the back",
         "distractors": {
@@ -283,10 +285,11 @@
           "trap": [
             "Release the harness mid-roll"
           ]
-        }
+        },
+        "id": "2a910c37"
       },
       {
-        "question": "Why must there be no pause between flattening the turtle and sliding to side control?",
+        "question": "Turtle flatten to side control: why must you not pause before sliding?",
         "answer": "Any pause gives the opponent a recovery window. A flattened opponent can immediately re-turtle by posting their elbows and knees, hip escape into half guard, or create frames to push you away. The flat-on-belly position is not inherently controllable — it only becomes dominant when you consolidate side control with crossface and underhook. The transition from flatten to side control must be one continuous motion because the opponent's escape options multiply with every second they have to reorganize their defensive structure.",
         "answer_line": "Pausing lets them re-turtle",
         "distractors": {
@@ -297,10 +300,11 @@
           "trap": [
             "Settle on top before passing"
           ]
-        }
+        },
+        "id": "306cc396"
       },
       {
-        "question": "Your opponent posts their far arm as you drive the flatten — what opportunities does this create?",
+        "question": "Turtle Flatten, they post the far arm: which attack do you take?",
         "answer": "A posted far arm opens several high-percentage attacks. First, the kimura becomes available on the posting arm since their shoulder is exposed and their hand is on the mat — secure wrist control and begin the figure-four grip. Second, you can collapse through their posted arm with increased crossface pressure, using their post as a lever to flatten them faster. Third, a posted arm can be trapped between your legs for a crucifix entry if you can thread your near leg over their arm. The post is a defensive error that creates more problems than it solves.",
         "answer_line": "Kimura on the posted arm",
         "distractors": {
@@ -311,10 +315,11 @@
           "trap": [
             "Release the crossface to grab it"
           ]
-        }
+        },
+        "id": "256f2450"
       },
       {
-        "question": "What is the most critical mechanical detail during the drive phase of the flatten?",
+        "question": "Turtle flatten, drive phase: what is the most critical detail?",
         "answer": "The critical detail is wedging your near knee against their near hip while your chest drives through their shoulder at 45 degrees. The knee and chest must drive in the same direction simultaneously — the knee provides structural force against their base while the chest provides upper body control and weight transfer. If only the knee drives without chest, the opponent turns in; if only the chest drives without the knee wedge, the opponent can hip escape away from the pressure.",
         "distractors": {
           "plausible": [
@@ -325,7 +330,8 @@
             "Hips back, push with both arms"
           ]
         },
-        "answer_line": "Knee wedge plus chest drive"
+        "answer_line": "Knee wedge plus chest drive",
+        "id": "c5f6ce8e"
       },
       {
         "question": "When should you choose the turtle flatten over attempting a back take?",
@@ -342,7 +348,7 @@
         "answer_line": "When seatbelt control keeps failing"
       },
       {
-        "question": "How does the direction of force application differ between gi and no-gi turtle flatten?",
+        "question": "Turtle Flatten: how does no-gi force differ from gi?",
         "answer": "In gi the belt grip creates a pulling, rotational flatten, while no-gi relies on more linear pushing through hip cupping and chest drive. No-gi requires tighter body-to-body contact throughout the flatten because grips are less secure and the opponent can slip away more easily. The core mechanic remains the same — lateral 45-degree drive — but no-gi demands more chest pressure and body positioning to compensate for reduced grip strength.",
         "distractors": {
           "plausible": [
@@ -353,10 +359,11 @@
             "Break contact to reposition"
           ]
         },
-        "answer_line": "No-gi: push via chest, not pull"
+        "answer_line": "No-gi: push via chest, not pull",
+        "id": "589dead6"
       },
       {
-        "question": "Your turtle flatten stalls because they base wide with their knees. What adjustment do you make?",
+        "question": "Turtle Flatten, they base wide: how do you adjust your drive?",
         "answer": "A wide-based turtle is actually more vulnerable to a different flatten angle. Instead of driving laterally into their near hip, shift your angle to drive more forward and down at their shoulder line while your knee blocks behind their near knee. A wide base sacrifices height for stability — by attacking their upper structure (shoulders down to the mat) rather than their hip line, you collapse their arms and they cannot maintain the wide base once their shoulders hit the mat. Alternatively, you can kick their far knee out to destroy the wide base before re-initiating the standard lateral flatten.",
         "answer_line": "Drive down through the shoulders",
         "distractors": {
@@ -367,7 +374,8 @@
           "trap": [
             "Reach back to pull their knees"
           ]
-        }
+        },
+        "id": "7eb6dca7"
       }
     ],
     "safety_considerations": "When drilling the turtle flatten, control the speed and force of the lateral drive to avoid slamming your partner's hip or ribs into the mat. The sudden lateral collapse can strain the opponent's shoulders if their arm is trapped underneath during the flatten — always allow your partner to clear their arms. In live training, be aware that the crossface can apply significant pressure to the jaw and neck; use measured force and release immediately if your partner signals discomfort. Avoid using the flatten on partners with pre-existing shoulder, rib, or neck injuries, as the lateral compression forces can aggravate these conditions. During the drive phase, keep your own base stable to prevent your knee from sliding into your partner's spine or kidney area.",

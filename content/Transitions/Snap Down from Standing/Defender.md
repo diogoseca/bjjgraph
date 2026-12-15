@@ -56,7 +56,7 @@ description: "Defend the snap down from standing in BJJ. Recognition cues, postu
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the earliest indicators that a snap down is being set up from standing?",
+      "name": "Snap Down defense: what earliest signs show a snap is coming?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest indicators are the opponent deliberately establishing a collar tie with focused cupping grip on the back of your head rather than casual contact, their free hand stripping your defensive grips or posting on your shoulder, and their rear foot stepping backward to create pulling distance. The transition from neutral grip fighting to intentional head control with a specific pulling angle is the key recognition pattern. By the time you feel strong downward pressure, the snap is already mid-execution."
@@ -64,7 +64,7 @@ description: "Defend the snap down from standing in BJJ. Recognition cues, postu
     },
     {
       "@type": "Question",
-      "name": "You feel sudden downward pressure from their collar tie standing. Immediate response?",
+      "name": "Standing, they pull a collar tie down hard: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive your hips forward and extend your spine upward while simultaneously beginning to circle laterally. Do not pull your head straight back against the force. Your hips moving forward counteracts the forward weight shift the opponent is trying to exploit, while the lateral circle moves you perpendicular to their pulling direction. Simultaneously, your hands should address the grip: one hand fights the collar tie at the wrist while the other maintains your own offensive grip or frames on their shoulder."
@@ -72,7 +72,7 @@ description: "Defend the snap down from standing in BJJ. Recognition cues, postu
     },
     {
       "@type": "Question",
-      "name": "Snapped down and they're starting a front headlock: what are your immediate priorities?",
+      "name": "Front headlock, you're snapped down: what are your first priorities?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First priority is protecting your neck by tucking your chin to your chest to prevent guillotine access. Second priority is getting one hand on their choking arm at the wrist or elbow to prevent them from locking up a submission grip. Third priority is movement: either drive forward to stand up if their weight is high, or circle to the side to prevent them from settling their chest on your back. Speed is critical because every second in transition favors the opponent's control consolidation."
@@ -80,7 +80,7 @@ description: "Defend the snap down from standing in BJJ. Recognition cues, postu
     },
     {
       "@type": "Question",
-      "name": "How do you prevent an opponent from establishing the collar tie grip needed for a snap down?",
+      "name": "Snap Down defense: how do you stop them getting the collar tie?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Proactive hand fighting is the primary prevention tool. Keep your hands active in the inside position, controlling the opponent's wrists and biceps before they can reach the back of your head. When they attempt to swim their hand inside for the collar tie, immediately pummel with your elbow to block the path. If they do establish contact, strip the grip immediately with a two-on-one peel before they can set their fingers. Maintaining inside position with active elbows makes collar tie establishment extremely difficult."
@@ -88,7 +88,7 @@ description: "Defend the snap down from standing in BJJ. Recognition cues, postu
     },
     {
       "@type": "Question",
-      "name": "Snapped down with their arm around your head: stand back up or accept the position?",
+      "name": "Snap Down, arm around your head: what decides if you stand up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The decision depends on how deep their control is. If their arm is loosely around your head and they have not yet established chest pressure on your back, explosively drive upward by extending your hips and posting your hands on their body to create separation. Standing removes most front headlock submissions. However, if they have deep arm control with chest-to-back connection and far shoulder control, attempting to stand will likely result in a tighter guillotine or choke. In that case, accept the position change and immediately begin proper front headlock bottom defense: chin tucked, hand fighting the choking arm, and working to circle or sit to guard."

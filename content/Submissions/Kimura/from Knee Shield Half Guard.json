@@ -514,7 +514,7 @@
     ],
     "flashcards": [
       {
-        "question": "How do you recognize that a Kimura from Knee Shield Half Guard is being set up?",
+        "question": "Knee Shield top: what tells you a Kimura is coming?",
         "answer": "Watch for the opponent's near hand releasing their standard guard grips to reach for your wrist or forearm. Hip escape movement while maintaining the knee shield indicates they are creating the angle needed for the attack. If you feel your arm being pulled toward their hip or sense their far arm threading under your tricep, the attack sequence is already in progress and you must respond immediately.",
         "safety_critical": false,
         "answer_line": "Their hand reaches for your wrist",
@@ -526,10 +526,11 @@
           "trap": [
             "Ignore it, keep driving the pass"
           ]
-        }
+        },
+        "id": "11939f7d"
       },
       {
-        "question": "What is the safest way to tap to the Kimura from Knee Shield Half Guard?",
+        "question": "Kimura from Knee Shield Half Guard: when is the safest time to tap?",
         "answer": "Tap early and clearly before the rotation reaches your shoulder's end range of motion. Use multiple rapid hand taps with your free hand on the opponent's body or the mat where they can feel it. If your free hand is trapped, tap with your feet on the mat or verbally say 'tap' loudly and clearly. Never attempt to tough out the pressure with shoulder locks—the joint can sustain permanent structural damage before the acute pain becomes severe enough to force the tap.",
         "safety_critical": true,
         "answer_line": "Tap early, before shoulder end range",
@@ -541,10 +542,11 @@
           "trap": [
             "Power out and ride the crank"
           ]
-        }
+        },
+        "id": "65ade43d"
       },
       {
-        "question": "What defensive options are available at each stage of the Kimura attack from Knee Shield Half Guard?",
+        "question": "Knee Shield top, their Kimura: what defense fits each stage?",
         "answer": "In the early stage before the figure-four locks, immediately retract the arm and tuck the elbow tight to the body. In the mid stage after the grip is established, clasp hands in a gable grip and drive forward with heavy pressure to prevent the finishing angle. In the late stage when rotation begins, roll toward the kimura direction to relieve pressure while working to separate the attacker's grip. Prevention is always easier than late-stage escape.",
         "safety_critical": false,
         "answer_line": "Retract early, gable mid, roll late",
@@ -556,10 +558,11 @@
           "trap": [
             "Straighten the arm and rip free"
           ]
-        }
+        },
+        "id": "72e04895"
       },
       {
-        "question": "What arm positioning discipline prevents the Kimura setup from Knee Shield Half Guard?",
+        "question": "Knee Shield top: what arm discipline stops their Kimura setup?",
         "answer": "Never post your hand on the mat within the opponent's reach when facing an active knee shield player. Keep both hands on the opponent's body—gripping collar, bicep, or lapel—rather than extending them to the mat for base. When reaching for grips or passing angles, keep elbows tight to the torso. The Kimura setup requires an exposed and extended arm, so disciplined arm positioning eliminates the primary entry opportunity entirely.",
         "safety_critical": false,
         "answer_line": "Keep hands off mat, elbows tight",
@@ -571,7 +574,8 @@
           "trap": [
             "Post hand flat inside their reach"
           ]
-        }
+        },
+        "id": "019043a1"
       }
     ],
     "training_progressions": [

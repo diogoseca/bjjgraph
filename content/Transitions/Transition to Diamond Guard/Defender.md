@@ -64,7 +64,7 @@ description: "Master defending the transition to Diamond Guard. Recognize overho
     },
     {
       "@type": "Question",
-      "name": "You feel them swimming an arm over your bicep for the overhook — immediate response?",
+      "name": "Diamond Guard, they swim for the overhook: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Pull your arm straight back immediately before the overhook deepens past your tricep. The critical window is the first two seconds before the opponent's elbow clears your arm and the hook locks against their ribs. Simultaneously drive your hips back to create distance and begin posture recovery. If the arm strip succeeds, immediately establish both hands on the opponent's hips and sit tall to prevent a re-attempt. Speed of recognition and reaction determines success — a two-second delay typically means the overhook is already too deep to strip without a more complex escape."
@@ -72,7 +72,7 @@ description: "Master defending the transition to Diamond Guard. Recognize overho
     },
     {
       "@type": "Question",
-      "name": "Caught in a partial diamond, why address head control before stripping the overhook?",
+      "name": "Partial Diamond, defending: why free your head before the overhook?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Head control maintains broken posture by pulling your head and spine into a compressed, rounded position. In this posture-broken state, your arm has almost no leverage for stripping the overhook because the pulling angle is compromised and your muscular force is fighting both the overhook grip and the postural compression simultaneously. Breaking head control first allows partial posture recovery, which restores your arm leverage and pulling angle, making the subsequent overhook strip significantly more effective. Additionally, pulling your arm backward against head control can inadvertently deepen the overhook by driving your arm further into the hook."
@@ -80,7 +80,7 @@ description: "Master defending the transition to Diamond Guard. Recognize overho
     },
     {
       "@type": "Question",
-      "name": "They have a full diamond with deep overhook and head control — what escape order?",
+      "name": "Full Diamond, overhook and head control: what is your escape order?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First, circle your head to the outside of the head-controlling hand to break the diamond geometry and begin relieving postural compression. Second, use your free hand to peel or fight the head control grip while your head circles. Third, once head control is weakened and you begin recovering posture, drive your hips back and strip the overhook by pulling your arm toward your body rather than straight backward. If grip stripping is unsuccessful, stand up to change the force dynamics entirely — standing breaks the closed guard simultaneously and transitions to open guard where the diamond grips are significantly less effective."
@@ -88,7 +88,7 @@ description: "Master defending the transition to Diamond Guard. Recognize overho
     },
     {
       "@type": "Question",
-      "name": "How does standing up change the defensive dynamics when the opponent is establishing diamond guard?",
+      "name": "Diamond Guard setup, defending: what does standing up do for you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Standing changes the force geometry from a ground-based horizontal pull against vertical posture into a fully vertical alignment where gravity assists your posture recovery. From standing, your full body weight works to straighten your spine rather than fighting the diamond pull from a kneeling position. Standing also begins breaking the closed guard by stretching the opponent's legs, which weakens their heel pressure and reduces the reinforcing effect the legs provide to the diamond frame. The combination of postural recovery through standing and guard opening through leg stretch addresses both components of the diamond system simultaneously."

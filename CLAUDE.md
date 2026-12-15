@@ -232,7 +232,8 @@ byte ratchet at once; `--set-floors --reason` moves one, `--update` never touche
 `validate:build-shape` the committed build census + bundle hashes + the distinct-value collapse
 detector (PR only, via `e2e-full.yml`: a content edit legitimately moves it, so re-seed in the same
 PR with `validate:build-shape:update`) · `validate:seo`
-crawlable-surface ratchet ·
+crawlable-surface ratchet · `validate:sitemap-dates` the built sitemap's `<lastmod>`: none after the
+built commit or the clock, ≥5 UTC days, ≥99% dated (both deploys, e2e-full) ·
 `validate:headers` cache/security headers · `validate:redirect-limits` the built `_redirects`
 through an exact port of Cloudflare's parser (it loads 100 wildcard rules, and every rule after
 the first wildcard counts as one), plus the category table the middleware bundles and answers first;
@@ -507,7 +508,7 @@ content are inputs to what the bots write, and a change here changes their outpu
 | `ci-validate.yml` | PR, push to dev | schemas, units, ordinals, MC viability, graph ratchet, **this file's budget + refs** |
 | `e2e-full.yml` | PR, push to dev, weekly, manual | the core suite in four shards, plus `e2e:gen` vs its ledger |
 | `e2e-gen.yml` | weekly, manual | `e2e:gen` on **dev**, judged by its ledger |
-| `deploy.yaml` / `deploy-dev.yaml` | push | build, stamp deploy-time values, all gates, Cloudflare Pages, the gate's time, Lighthouse, IndexNow |
+| `deploy.yaml` / `deploy-dev.yaml` | push | build, stamp deploy-time values, all gates, Cloudflare Pages, the gate's time; production also runs Lighthouse and submits to IndexNow, the preview only checks its key |
 | `content-improvement-bot.yml` † | Sat 18:00 UTC | improves 2 content files: select by git age → validate → Claude fills TODOs → revalidate (3 tries) → regenerate → PR |
 | `analytics-content-improvement.yml` † | Sun 06:00 UTC | PostHog-driven content work |
 | `proofread-bot.yml` | Sun 18:00 UTC | LLM audit of graph edges and probabilities |
@@ -569,8 +570,8 @@ checks every path, `npm run` script and symbol citation resolves, in the same fi
 | Schema.org validator | https://validator.schema.org/ |
 
 Analytics dashboards, schema markup and keyword strategy: `docs/SEO.md`.
-Hosting is Cloudflare Pages; deploys run Lighthouse CI and IndexNow submission
-(`.github/workflows/deploy.yaml`, `deploy-dev.yaml`).
+Hosting is Cloudflare Pages; the production deploy runs Lighthouse CI and submits changed pages to IndexNow, and
+the preview only checks its IndexNow key (`.github/workflows/deploy.yaml`, `deploy-dev.yaml`).
 
 ---
 

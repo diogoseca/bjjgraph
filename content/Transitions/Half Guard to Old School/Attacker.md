@@ -76,7 +76,7 @@ description: "How to execute the Transition to Old School from half guard bottom
     },
     {
       "@type": "Question",
-      "name": "Your opponent establishes a deep whizzer as you attempt the underhook - how do you adjust?",
+      "name": "Old School, they get a deep whizzer: what do you switch to?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain the lockdown and assess the depth of their whizzer. If the whizzer is shallow, continue pumping and re-attempt the underhook during the next forward weight shift by driving your shoulder deeper under their armpit. If the whizzer is deep and well-established, abandon the underhook attempt and transition to Deep Half Guard entry by diving under their hips using the lockdown extension as your entry mechanism. Fighting a losing underhook battle against a deep whizzer wastes energy and flattens you."
@@ -92,7 +92,7 @@ description: "How to execute the Transition to Old School from half guard bottom
     },
     {
       "@type": "Question",
-      "name": "Which three controls define complete Old School, and in what order do you establish them?",
+      "name": "Old School: in what order do you set the three controls?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The three controls are: 1) Lockdown figure-four on the trapped leg for base disruption and anchoring, 2) Deep underhook on the near side with elbow tight to ribs and hand gripping high on opponent's back for sweep leverage, 3) Head control with far arm wrapping behind opponent's neck and pulling their posture down. The order is critical because lockdown enables underhook entry, and underhook must be secure before reaching for head control to avoid exposing the arm to attacks."
@@ -100,7 +100,7 @@ description: "How to execute the Transition to Old School from half guard bottom
     },
     {
       "@type": "Question",
-      "name": "How do you use lockdown pumps to create the window for the underhook entry?",
+      "name": "Old School, lockdown pumps: when do you thread the underhook?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Lockdown pumps are rhythmic extensions of your legs that pull the top player's hips forward, disrupting their weight distribution and forcing them to post their hands for balance. During the forward weight shift, the top player's near-side arm lifts off your body to catch their balance, creating a brief window to thread your arm underneath their armpit. Vary the pump rhythm between short sharp jolts and longer extensions to prevent the top player from timing their defensive adjustments to your pumping pattern."
@@ -108,7 +108,7 @@ description: "How to execute the Transition to Old School from half guard bottom
     },
     {
       "@type": "Question",
-      "name": "They crossface to flatten you before you secure the Old School underhook — your response?",
+      "name": "Old School, they crossface before your underhook: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First, frame against the crossface shoulder with your far arm to prevent being completely flattened. Simultaneously, increase lockdown extension to maintain hip angle and create space to stay on your side. If the crossface is overwhelming, accept the temporary setback by recovering to Knee Shield Half Guard for distance management, then re-establish lockdown when the pressure lightens. Never fight for the underhook while flat on your back, as this guarantees failure and accelerates the top player's pass."

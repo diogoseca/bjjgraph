@@ -398,14 +398,16 @@ for (const v of VIEWS) test.describe(v.name + ", the clock held during the round
     await expect.poll(async () => { await j.advance(200); return (await articleOf(page)).vis }, { message: "the article is back with the new roll" }).toBe("visible")
   })
 
-  // ESC2: claim 2's staging in one press, where it stays. With the drawer open the roll is held under a page, so a press on the
-  // map beside it is not a press in a roll: it stages the place (`stageRollAt`), and `clearTimers` ends the round's end there
-  // (its framing, its verdict, its countdown line). The map's own presses now close instead (`_bareMap`), so this is the test
-  // that keeps M2 (all three of `clearTimers`' end-screen lines) red.
-  test("with the drawer open while the verdict is up, a press on a place beside it stages it framed close: the verdict and the countdown line gone", async ({ page }) => {
+  // PR #513's M2 (the orchestrator's ruling, 7 Dec 2026: during a live roll "the first press on the map, bare OR on a place, only
+  // closes the drawer: it starts no new roll and throws nothing away"). A round's end is still the roll's: the verdict and its
+  // countdown are what it shows, the restart its own. These two pressed a place beside the drawer and claimed it staged there
+  // (ESC2, the pane law); they now claim the close alone, and the writers they killed (`clearTimers`' end-screen lines, M2 and
+  // M2a-c at the foot) are pinned by the two roads after them, each of which still stages.
+  test("with the drawer open while the verdict is up, the first press on a place beside it only closes the drawer: the verdict stays, the restart its own", async ({ page }) => {
     test.skip(v.touch, "at 390 the drawer owns the screen: a press on the strip beside it closes the drawer and does nothing else (SIDE-R2 P1)")
     const j = journey(page)
     await landed(page, j)
+    const seat = await page.evaluate(() => (window as W).__neural.currentPos as number)
     const t0 = await endRound(page)
     await at(j, page, t0, 700)
     await press(page, j, ".ng-logo", "open the drawer")
@@ -415,22 +417,19 @@ for (const v of VIEWS) test.describe(v.name + ", the clock held during the round
     const hit = await nearOrb(page)
     expect(hit.idx, `a pressable position orb beside the drawer (${hit.offered} on screen)`).toBeGreaterThanOrEqual(0)
     await page.mouse.click(hit.x, hit.y)
-    await j.advance(3000); await page.evaluate(() => document.body.getBoundingClientRect().top)
-    const f = await framed(page, hit.idx), s = await state(page)
-    expect(f.focus, `the press staged ${hit.t}`).toBe(hit.idx)
-    expect(s.verdict, "the verdict is gone").toBe(false)
-    expect(s.countdown, "no countdown line").toBe(false)
-    expect(f.r, `${hit.t} is framed close: its drawn radius ${f.r.toFixed(1)} px against ${hit.r.toFixed(1)} px at the press`).toBeGreaterThan(hit.r * 2)
+    await j.advance(300); await page.evaluate(() => document.body.getBoundingClientRect().top)
+    const s = await state(page), here = await page.evaluate(() => { const a = (window as W).__neural; return { drawer: !!a.deckShown, stands: a.currentPos as number, focus: a.focusIdx as number } })
+    expect({ drawer: here.drawer, stands: here.stands, focus: here.focus === hit.idx, rolls: s.rolls }, `the press closes the drawer and stages nothing (${hit.t} not staged)`)
+      .toEqual({ drawer: false, stands: seat, focus: false, rolls: s0.rolls })
+    expect({ verdict: s.verdict, paused: s.paused }, "the verdict stays, the clock given back").toEqual({ verdict: true, paused: false })
+    await expect.poll(async () => { await j.advance(500); const q = await state(page); return q.landed && q.rolls === s0.rolls + 1 }, { timeout: 30000, message: "the round's own restart lands" }).toBe(true)
   })
 
-  // ESC2-R3 (the reader of PR #508's R2-2): the test above presses at the verdict, before the countdown line exists, so M2c
-  // (`clearTimers`' line for it) stayed green there. This one presses beside the open drawer with "New roll in N…" up. On this
-  // road (`stageRollAt` -> `rollFromPosition`) no reference teardown runs, so `clearTimers`' end-screen lines are the only
-  // writers that end the round's end: M2c is red here.
-  test("with the drawer open while the countdown is up, a press on a place beside it stages it: the countdown line and the verdict gone", async ({ page }) => {
+  test("with the drawer open while the countdown is up, the first press on a place beside it only closes the drawer: the countdown goes on to its new roll", async ({ page }) => {
     test.skip(v.touch, "at 390 the drawer owns the screen: a press on the strip beside it closes the drawer and does nothing else (SIDE-R2 P1)")
     const j = journey(page)
     await landed(page, j)
+    const seat = await page.evaluate(() => (window as W).__neural.currentPos as number)
     const t0 = await endRound(page)
     await at(j, page, t0, 5000)
     expect((await state(page)).countdown, "premise: the countdown line is up").toBe(true)
@@ -442,12 +441,69 @@ for (const v of VIEWS) test.describe(v.name + ", the clock held during the round
     const hit = await nearOrb(page)
     expect(hit.idx, `a pressable position orb beside the drawer (${hit.offered} on screen)`).toBeGreaterThanOrEqual(0)
     await page.mouse.click(hit.x, hit.y)
+    await j.advance(100); await page.evaluate(() => document.body.getBoundingClientRect().top)
+    const s = await state(page), here = await page.evaluate(() => { const a = (window as W).__neural; return { drawer: !!a.deckShown, stands: a.currentPos as number, focus: a.focusIdx as number } })
+    expect({ drawer: here.drawer, stands: here.stands, focus: here.focus === hit.idx, rolls: s.rolls }, `the press closes the drawer and stages nothing (${hit.t} not staged)`)
+      .toEqual({ drawer: false, stands: seat, focus: false, rolls: s0.rolls })
+    expect({ countdown: s.countdown, paused: s.paused }, "the countdown line stays, the clock given back").toEqual({ countdown: true, paused: false })
+    await expect.poll(async () => { await j.advance(500); const q = await state(page); return q.landed && q.rolls === s0.rolls + 1 }, { timeout: 30000, message: "the countdown goes on to its new roll" }).toBe(true)
+  })
+
+  // THE ROADS THAT STILL STAGE, for `clearTimers`' end-screen lines (M2 at the foot). A board staged by its URL holds its clock
+  // before its first move, so it is not a live roll: beside the drawer a press on a place stages there as before (the round
+  // ended on it through its seam, as in "a round ended with the clock held…" below), and only `clearTimers` ends its framing.
+  test("a board held before its first move, its round ended and the drawer open: a press on a place beside it stages it framed close, the verdict gone", async ({ page }) => {
+    test.skip(v.touch, "at 390 the drawer owns the screen: a press on the strip beside it closes the drawer and does nothing else (SIDE-R2 P1)")
+    const j = journey(page)
+    await j.boot("/Positions/Mount/Top")
+    await expect(page.locator(READY)).toBeVisible({ timeout: 15000 })
+    await j.advance(6500); await j.readerLayoutSettled(); await j.advance(100)
+    if (await page.locator("[data-reward-close]").isVisible()) { await j.clickByMouse("[data-reward-close]", "dismiss the earned patch"); await j.advance(300) }
+    expect(await page.evaluate(() => { const a = (window as W).__neural; return { paused: !!a.paused, played: !!a._played } }), "premise: the staged board holds its clock, no move yet").toEqual({ paused: true, played: false })
+    const t0 = await endRound(page)
+    await at(j, page, t0, 700)
+    await press(page, j, ".ng-logo", "open the drawer")
+    await j.advance(300); await page.evaluate(() => document.body.getBoundingClientRect().top)
+    expect((await state(page)).verdict, "premise: the verdict is up").toBe(true)
+    const hit = await nearOrb(page)
+    expect(hit.idx, `a pressable position orb beside the drawer (${hit.offered} on screen)`).toBeGreaterThanOrEqual(0)
+    await page.mouse.click(hit.x, hit.y)
     await j.advance(3000); await page.evaluate(() => document.body.getBoundingClientRect().top)
-    const f = await framed(page, hit.idx), s = await state(page), endZoom = await page.evaluate(() => !!(window as W).__neural.endZoom)
+    const f = await framed(page, hit.idx), s = await state(page)
     expect(f.focus, `the press staged ${hit.t}`).toBe(hit.idx)
-    expect(s.countdown, "no countdown line").toBe(false)
     expect(s.verdict, "the verdict is gone").toBe(false)
-    expect(endZoom, "the round's end framing is over").toBe(false)
+    expect(f.r, `${hit.t} is framed close: its drawn radius ${f.r.toFixed(1)} px against ${hit.r.toFixed(1)} px at the press`).toBeGreaterThan(hit.r * 2)
+  })
+
+  // ...and with "New roll in N…" up, a technique's ▶ in the drawer's Explore (its sheet's Start roll: `playFrom`, straight to
+  // `rollFromPosition`, no reference teardown): `clearTimers`' countdown line is the only writer that takes it (M2c).
+  test("with the countdown up, a technique's ▶ in the drawer's Explore starts its roll: the countdown line and the verdict gone", async ({ page }) => {
+    test.skip(v.touch, "the Explore rows' ▶ at 1440 (one road is enough for the writer it pins)")
+    const j = journey(page)
+    await landed(page, j)
+    const t0 = await endRound(page)
+    await at(j, page, t0, 5000)
+    expect((await state(page)).countdown, "premise: the countdown line is up").toBe(true)
+    await press(page, j, ".ng-logo", "open the drawer")
+    await page.evaluate(() => (window as W).__neural.openPane("explore")); await j.advance(300)
+    const head = page.locator("[data-explore-section]", { hasText: /^Transitions/ }).first()
+    let hb = await head.boundingBox()
+    for (let k = 0; k < 30 && !hb; k++) { await j.advance(100); hb = await head.boundingBox() }   // the section drawn
+    expect(hb, "premise: Explore's Transitions section").not.toBeNull()
+    await page.mouse.click(hb!.x + 20, hb!.y + hb!.height / 2); await j.advance(300)
+    const row = page.locator("[data-play-from]").first()
+    await row.scrollIntoViewIfNeeded()
+    const id = await row.getAttribute("data-play-from")
+    await j.clickByMouse(`[data-play-from="${id}"]`, "a technique's ▶ in Explore")
+    await j.advance(100)
+    const s0 = await state(page), seat = await page.evaluate(() => (window as W).__neural.currentPos as number)
+    expect(s0.countdown, "premise: the line still up as the sheet asks").toBe(true)
+    await j.clickByMouse(".ng-cf-yes", "the sheet's Start roll")
+    for (const ms of [100, 1500]) {
+      await j.advance(ms); await page.evaluate(() => document.body.getBoundingClientRect().top)
+      const s = await state(page), moved = await page.evaluate((k) => (window as W).__neural.currentPos !== k, seat)
+      expect({ moved, countdown: s.countdown, verdict: s.verdict }, `+${ms} ms: its roll begun elsewhere, no countdown line, the verdict gone`).toEqual({ moved: true, countdown: false, verdict: false })
+    }
   })
 
   // ESC2-R2 (the reader of PR #508, F5): staging from the DRAWER's search while "New roll in N…" is up, a road that never
@@ -624,3 +680,11 @@ for (const vp of [{ width: 390, height: 631 }, { width: 390, height: 844 }, { wi
 //  M2c  red ("no countdown line"): the kill the verdict-time test above could not make
 //  M2b  green, NON-KILL, named: `rollFromPosition` hides the centre itself (`hideCenter()` before it holds the clock), a
 //       second writer of the verdict on every staging road
+// PR #513's M2 (7 Dec 2026): during a live roll the first press beside the open drawer only closes it, so the two ESC2-R3 roads
+// above (a round's end is the roll's) now claim the close alone. Their kills moved, each mutant rebuilt into the served bundle
+// alone and run against a clean control:
+//  M2   red at "a board held before its first move, its round ended…" (the framing) and at "with the countdown up, a
+//       technique's ▶ in the drawer's Explore…" ("no countdown line")
+//  M2a  red at "a board held before its first move…" (endZoom kept: the place drawn small)
+//  M2c  red at "with the countdown up, a technique's ▶…" (+100 ms: the line up, "New roll in 2s…")
+//  M2b  green, NON-KILL, named, as above (`rollFromPosition` hides the centre itself)

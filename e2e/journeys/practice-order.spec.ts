@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test"
 import { resolve } from "node:path"
-import { journey } from "../dsl"
+import { journey, masterListSeam, stepTechnique } from "../dsl"
 // v1.282.0 (rulings R2, SET1-GO; the reader of #423, D3): written when nothing stored meant Classic recall in the sidebar;
 // since then nothing stored is Auto (a new card asks multiple choice). A test whose claim is about what a player with nothing
 // stored meets runs on the DEFAULT (`boot(…, DEFAULT)`): "the planner's first position comes first … nothing is stored" and
@@ -27,7 +27,8 @@ const DEFAULT = {} as const
  *   · one answer short of the goal, the one card left is the one due longest, not the position worth most (the guard);
  *   · paging the queue and "Keep practising" without answering store NOTHING: every localStorage key and value is
  *     byte-identical (the pattern of rating-reader.spec.ts);
- *   · a record with no answer in it is never read as a worth session: today's order serves it, and says so once.
+ *   · a record with no answer in it is dealt by the order like anyone's, naming no fallback (PLAN2, v1.398.0; until then today's
+ *     order served it, the weak spots, and said so once).
  * MUTANTS (v1.278.0), each built into the bundle (`npm run dev:neural:app`) and run against this file under the lock; the
  * table is in docs/Changelog-Archive.md (v1.278.0):
  *   P1 the cold oldest-first queue kept in front of the worth plan (`_practiceAppend`)   → "the session is the plan's queue"
@@ -61,7 +62,7 @@ const DEFAULT = {} as const
  *     untouched, the session takes its plan again (the 3 due longest in the 20, the same first row); touched (a card turned),
  *     the plan is unchanged and one `neural_practice_unguarded` says so. The session's arithmetic, the failed and ended
  *     cases and the once rule are tests/practice_page.test.mjs's (mutants G3 to G6 there).
- *   · R409-6: "a record with no answer…" pins the fold's button reading "More new cards · …" in today's order too.
+ *   · R409-6: "a record with no answer…" pins the fold's button reading "More new cards · …" (until PLAN2, in today's order).
  *   · item 4 (the Path band's chip and reason line at 390x631, 360x740, 320x568 and on a web font, R409-R1): RETIRED with the
  *     band in v1.287.0, its three width tests and its font test with it.
  * NOT COVERED here: the order's arithmetic (the unit suite and its 15 mutants), no-gi on a page (the unit reads both
@@ -75,18 +76,20 @@ const SERVED = resolve(__dirname, "../../source/public/static/neural")
 async function press(page: Page, selector: string, what: string, touch: boolean) {
   // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
   // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
-  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await press(page, "[data-master-list]", "≡, the list", touch)
+  if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await masterListSeam(page)
   await page.locator(selector).first().scrollIntoViewIfNeeded()
-  const at = await page.evaluate((sel) => {
-    const el = document.querySelector(sel) as HTMLElement | null
+  // the drawer's ✕ over a practice card is dimmed with the head (v1.400.0, the owner's lab #66: .14) and still its own press
+  const floor = selector === ".ng-explorer-close" && await page.locator(".ng-drill[data-practice-page]").count() > 0 ? 0.1 : 0.5
+  const at = await page.evaluate(([sel, floor]) => {
+    const el = document.querySelector(sel as string) as HTMLElement | null
     if (!el) return { ok: false, why: "no element matches", x: 0, y: 0 }
     const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2
     const top = document.elementFromPoint(x, y)
     let alpha = 1
     for (let n: HTMLElement | null = el; n; n = n.parentElement) alpha *= Number(getComputedStyle(n).opacity)
-    if (alpha < 0.5) return { ok: false, why: "effective opacity " + alpha.toFixed(2), x, y }
+    if (alpha < (floor as number)) return { ok: false, why: "effective opacity " + alpha.toFixed(2), x, y }
     return { ok: !!top && (top === el || el.contains(top)), why: top ? "<" + top.tagName.toLowerCase() + " " + (top as HTMLElement).className + ">" : "nothing", x, y }
-  }, selector)
+  }, [selector, floor] as const)
   expect(at.ok, `${what}: the point under the press is the control (${at.why})`).toBe(true)
   if (touch) await page.touchscreen.tap(at.x, at.y)
   else await page.mouse.click(at.x, at.y)
@@ -159,11 +162,12 @@ for (const touch of [true, false]) {
       const fx = orderFixture(SERVED)
       await boot(page, fx.day, fx.blob, {}, DEFAULT)
       await press(page, ".ng-logo", "open the drawer", touch)
-      // the row: today's count, no due
+      // the row: today's count, no due (v1.401.0: the goal slab at the drawer's foot, the lab's #10 and #34; until then the
+      // list's row, its tail "0/20")
       const row = '[data-explore-stats] [data-b="due"]'
       await expect(page.locator(row), "the Practice row").toBeVisible()
-      await expect(page.locator(row + " .ng-dr-pill"), "no due pill on the row").toHaveCount(0)
-      await expect(page.locator(row + " .ng-dr-tail"), "today's count against the goal").toHaveText("0/20")
+      await expect(page.locator(row), "no due count on the slab").not.toContainText("due")
+      await expect(page.locator(row + " [data-goal-line]"), "today's count against the goal").toHaveText("0 of 20 · reach today's goal")
       const title = await page.locator(row).getAttribute("title")
       expect(title, "the tooltip names no due count").not.toMatch(/due/)
       // since the merge with v1.276.0 the tooltip opens with what a tap does (#412, STAGE2-GO 7); before, "0 answered today · "
@@ -208,7 +212,7 @@ for (const touch of [true, false]) {
       await expect(page.locator("[data-master-dock]"), "the card is back").toBeVisible()
       // paging the queue moves the heading with the open card, and stores nothing
       for (let i = 1; i < Math.min(4, s.keys.length); i++) {
-        await page.keyboard.press("ArrowDown")   // L1-R0: "Next technique" is a key now (↓); the foot's › walks cards and crosses decks
+        await stepTechnique(page, 1)   // v1.400.0, the owner's lab #61: ↓ ↑ no longer page Master the game; → walks to the next technique
         await expect.poll(() => page.evaluate(() => (window as W).__neural._session.idx), { message: "the queue moves on" }).toBe(i)
         const r = s.rows.find((x: W) => x.key === s.keys[i])
         await expect(page.locator("[data-practice-section]")).toHaveText(`${r.seat ? dot(r.seat) : "Other cards"} · position ${r.visit + 1} of ${s.visits.length}`)
@@ -218,7 +222,9 @@ for (const touch of [true, false]) {
       // day's positions; a row it adds is named apart, never numbered (STAGE3-R1, finding 3)
       const more = await page.evaluate(() => Math.min(10, (window as W).__neural._session.plan.more.length))
       expect(more, "there is more to add").toBeGreaterThan(0)
-      await expect(page.locator("[data-plan-more]"), "its label says what it adds").toHaveText(/^More new cards · (weakest first|ranked by your study comparison.*)$/)
+      // PLAN2 (v1.398.0): this day of reviews priced nothing, and its button says the press prepares for rolls from standing
+      // (the press prices them then: plan-start-standing.spec.ts); a comparison names itself
+      await expect(page.locator("[data-plan-more]"), "its label says what it adds").toHaveText(/^More new cards · (for rolls that start standing|ranked by your study comparison.*)$/)
       await journey(page).masterList()   // PUX1: it is on the list, behind ≡
       await press(page, "[data-plan-more]", "More new cards", touch)
       await expect.poll(() => page.evaluate(() => (window as W).__neural._session.keys.length)).toBe(s.keys.length + more)
@@ -448,7 +454,8 @@ for (const touch of [true, false]) {
       // held only because the belt row's check happened to land before the tap. Now the journey waits for what a player can
       // see when it lands: the belt row's reading, final (`data-belt-state="ok"`). The set landing AFTER the tap is the test
       // "the guard holds when the live set lands after the tap" below.
-      await expect(page.locator("[data-belt-row]"), "the live set is in: the belt row's reading is final").toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
+      // (v1.401.0: the badge's avatar wears the reading, the drawer list's belt row having left with the lab's #10)
+      await expect(page.locator(".ngAcctChip .ng-you-av"), "the live set is in: the belt row's reading is final").toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
       // (the Path's band followed the dot's rule here, with its chip's words, until it left with the Path in v1.287.0)
       await press(page, '[data-explore-stats] [data-b="due"]', "the Practice row", touch)
       await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.plan?.order || null), { timeout: 30_000, message: "the worth plan lands" }).toBe("worth")
@@ -482,28 +489,34 @@ for (const touch of [true, false]) {
       expect((await state()).owed, "premise: cards still owed at the end").toBeGreaterThan(0)
       await expect(page.locator("[data-session-complete]"), "the end card names what was done today").toContainText(/You reviewed \d+ of \d+ cards today\./)
       await expect(page.locator("[data-session-complete]"), "the end card names no owed count").not.toContainText(/due/)
+      // v1.400.0 (U262 a): over the card the ✕ folds it, as the dimmed part's press does; a second ✕ closes the drawer
+      await press(page, ".ng-explorer-close", "fold the card", touch)
+      await expect(page.locator("[data-practice-page]"), "the ✕ folds the card").toHaveCount(0)
       await press(page, ".ng-explorer-close", "close the drawer", touch)
       await expect(page.locator(".ng-logo"), "the drawer is closed").toBeVisible()
       await expect(dot, "and the closed drawer's icon wears no dot past the goal").toBeHidden()
     })
 
-    test(`a record with no answer is today's order, and says so once (${touch ? "touch" : "mouse"})`, async ({ page }) => {
-      await boot(page, 20770)
+    // PLAN2 (v1.398.0, the owner's U270 a): a record with no answer is dealt by the order like anyone's, never "empty" and the weak
+    // spots (VISION1's one gap). Its player knows no move ("asked": `knowsPlanMoves` would mark every move the plan asks, and the
+    // record would hold answers). plan-start-standing.spec.ts pins what that order is (from standing, standing first)
+    test(`a record with no answer is the order's, and names no fallback (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+      await boot(page, 20770, undefined, {}, CLASSIC, "asked")
       await press(page, ".ng-logo", "open the drawer", touch)
       await press(page, '[data-explore-stats] [data-b="due"]', "the Practice row", touch)
-      await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.plan?.orderStatus || null), { timeout: 30_000, message: "the plan lands" }).toBe("empty")
+      await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.plan?.orderStatus || null), { timeout: 30_000, message: "the plan lands" }).toBe("ok")
       const r = await page.evaluate(() => {
         const a = (window as W).__neural
         return { order: a._session.plan.order, beats: a.beats.filter((b: W) => b.beat === "practice_order_fallback").map((b: W) => b.reason),
           rows: [...document.querySelectorAll("[data-session] [data-session-row]")].map((x) => x.getAttribute("data-practice-kind")) }
       })
-      expect(r.order).toBe("oldest")
-      expect(r.beats, "the fallback is named, once").toEqual(["empty"])
+      expect(r.order).toBe("worth")
+      expect(r.beats, "no fallback is named").toEqual([])
       expect(r.rows.length, "and it still serves a session").toBeGreaterThan(0)
       expect(r.rows.every((k: string) => k === "new"), "of new cards").toBe(true)
       // R409-6 (the orchestrator, seen live on the preview at 10:40, 14 Nov): the fold's button is one button with one label
       // in both orders; here it read "Keep practising · more new cards" while the worth session read "More new cards · …"
-      await expect(page.locator("[data-plan-more]"), "the fold's button, as in a worth session").toHaveText(/^More new cards \u00b7 (weakest first|ranked by your study comparison)/)
+      await expect(page.locator("[data-plan-more]"), "the fold's button, as in a worth session").toHaveText(/^More new cards \u00b7 (for rolls that start standing|weakest first|ranked by your study comparison)/)
     })
 
     // THE GUARD AND THE LIVE SET (R409, the reader's finding 1). The rating's live files are HELD by the harness until after
@@ -524,7 +537,7 @@ for (const touch of [true, false]) {
       const held = () => j.payloadTimeline().filter((e) => e.url.includes(LIVE))
       await press(page, ".ng-logo", "open the drawer", touch)
       await expect.poll(() => held().length, { message: "the drawer asks for the live files, and the harness holds them" }).toBeGreaterThan(0)
-      await expect(page.locator("[data-belt-row]"), "so the belt row's reading waits").toHaveAttribute("data-belt-state", "wait")
+      await expect(page.locator(".ngAcctChip .ng-you-av"), "so the belt row's reading waits").toHaveAttribute("data-belt-state", "wait")
       await press(page, '[data-explore-stats] [data-b="due"]', "the Practice row", touch)
       await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.plan?.order || null), { timeout: 30_000, message: "the worth plan lands" }).toBe("worth")
       await start(page, touch)
@@ -602,12 +615,14 @@ for (const touch of [true, false]) {
         // …and that check can see a move (the reader's control for K7a, PUX1-R2): the list's top padding 16 px more, the card
         // goes with it. (`!important`: a rule of the list's own holds its padding-top at 10 px, so an inline padding is never
         // applied; that is why K7a's mutant, an inline 16 px, moved nothing: the mutant was inert, not this check blind)
+        // Since v1.400.0 the sheet stands at the foot of the drawer (the owner's lab #38: `align-self:end`, its height capped), so
+        // a padding moves its card by less than itself; the control moves the sheet whole, 16 px down
         const pad = (px: number) => page.evaluate((v) => { const L = (window as W).__neural.drillListRef.current as HTMLElement
-          if (v) L.style.setProperty("padding-top", parseFloat(getComputedStyle(L).paddingTop) + v + "px", "important"); else L.style.removeProperty("padding-top") }, px)
+          if (v) L.style.setProperty("translate", "0 " + v + "px", "important"); else L.style.removeProperty("translate") }, px)
         await pad(16)
         const shifted = await cardTop()
         await pad(0)
-        expect(Math.abs((shifted ?? 0) - (topBefore ?? 0)), "control: the list's top 16 px lower moves the card's top 16 px").toBeCloseTo(16, 0)
+        expect(Math.abs((shifted ?? 0) - (topBefore ?? 0)), "control: the sheet 16 px lower moves the card's top 16 px").toBeCloseTo(16, 0)
       } else {
         await expect.poll(async () => (await read()).events.length, { message: "one event" }).toBe(1)
         const after = await read()

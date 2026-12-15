@@ -56,7 +56,7 @@ description: "How to defend against Kimura from Back in BJJ. Recognition cues, d
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "You feel them reaching for your trapped wrist for a Kimura from the back — what do you do first?",
+      "name": "Kimura from Back, they reach for your wrist: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately use your free hand to strip or block the attacker's C-grip on your wrist before they can thread their other arm to complete the figure-four. The window for prevention is small but far easier than escaping a fully locked kimura. Simultaneously pull your trapped arm tight to your body to reduce the attacker's access to the wrist."
@@ -64,7 +64,7 @@ description: "How to defend against Kimura from Back in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "Why is straightening your arm a dangerous response to the kimura from back?",
+      "name": "Kimura from Back: what danger comes from straightening your arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Straightening the arm creates the exact configuration needed for an armbar finish. The attacker already controls your wrist through the kimura grip, so straightening your elbow gives them a direct armbar by simply extending their hips against the back of your elbow. You must keep the arm bent at all times, using elbow-to-ribcage pinning and grip anchors as your primary defense rather than arm extension."
@@ -72,7 +72,7 @@ description: "How to defend against Kimura from Back in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "How do you defend the kimura without exposing yourself to the triangle choke?",
+      "name": "Kimura from Back, defending: what do your chin and free hand do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain your chin tucked to your chest as the baseline posture throughout all kimura defense. Use your free hand for grip fighting against the kimura rather than reaching to defend your neck, since your chin tuck provides passive choke defense. If you must rotate, turn your face toward the non-choking leg. The key principle is that your legs and chin handle choke defense while your free hand handles kimura defense."
@@ -80,7 +80,7 @@ description: "How to defend against Kimura from Back in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "The attacker has a fully locked figure-four on your trapped arm - what is your escape sequence?",
+      "name": "Kimura from Back, figure-four locked on your arm: how do you escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "First, anchor your trapped arm by gripping your own lapel, belt, or waistband to prevent rotation. Second, use your free hand to attack the weakest link in the figure-four, which is the attacker's wrist-to-wrist connection. Third, simultaneously rotate your body toward the attacker to reduce shoulder torque while working grip strips. Fourth, once the grip loosens, pull your elbow tight and work to extract the trapped arm from the triangle entirely."
@@ -88,7 +88,7 @@ description: "How to defend against Kimura from Back in BJJ. Recognition cues, d
     },
     {
       "@type": "Question",
-      "name": "When the attacker shifts from triangle choke to kimura, what defensive window does this create?",
+      "name": "Choke to kimura switch, defending: what do you do during the switch?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The transition from choke to kimura requires the attacker to release seatbelt or harness control to establish the kimura grip, momentarily reducing their upper body control. During this window, the triangle legs still control your torso, but the attacker's hands are occupied with grip work rather than choking. This is the optimal moment to attempt rotation or bridging escapes, as the attacker cannot simultaneously establish the new grip and resist your movement."

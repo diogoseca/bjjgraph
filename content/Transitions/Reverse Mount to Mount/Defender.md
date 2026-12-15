@@ -56,7 +56,7 @@ description: "Learn to defend and counter the reverse mount to standard mount ro
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What proprioceptive cue tells you the attacker is about to initiate the rotation from reverse mount?",
+      "name": "Reverse Mount, defending: what do you feel just before they rotate?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary cue is a weight shift to one side of your chest as the attacker posts their hand in the rotation direction. You will feel increased pressure from one knee against your ribs while the other knee lightens slightly. This asymmetric pressure change is the earliest detectable indicator that the spin is imminent and provides the maximum defensive reaction window."
@@ -64,7 +64,7 @@ description: "Learn to defend and counter the reverse mount to standard mount ro
     },
     {
       "@type": "Question",
-      "name": "Why is the midpoint of the attacker's rotation the optimal moment for your defensive action?",
+      "name": "Reverse Mount, defending: why act at the midpoint of their spin?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "At the midpoint, the attacker is perpendicular to your body with their narrowest possible base. Their weight is distributed along their body's shortest axis, making them maximally vulnerable to any lateral force from bridging or hip movement. Before this point, they can easily abort the spin. After this point, they are nearly in standard mount. The midpoint provides the best ratio of attacker vulnerability to defensive leverage."
@@ -72,7 +72,7 @@ description: "Learn to defend and counter the reverse mount to standard mount ro
     },
     {
       "@type": "Question",
-      "name": "You insert a knee shield during their reverse mount rotation. What is your immediate follow-up?",
+      "name": "Reverse Mount to Mount, knee shield in: what do you do next?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately fight for the underhook on the trapped leg side to establish offensive half guard rather than defensive half guard. The attacker will attempt to flatten you with crossface pressure, so establishing the underhook quickly converts the position from a survival situation into an offensive platform. Begin threatening sweeps and back takes immediately to prevent them from re-establishing a passing campaign from top half guard."
@@ -80,7 +80,7 @@ description: "Learn to defend and counter the reverse mount to standard mount ro
     },
     {
       "@type": "Question",
-      "name": "What makes bridging too early against this transition a critical tactical error?",
+      "name": "Reverse Mount to Mount, defending: why does bridging too early fail?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Bridging before the attacker commits to the rotation means you are bridging against a stable reverse mount base where their weight is centered and their knees are wide. The bridge will be easily absorbed and you expend significant energy without effect. Worse, you will be flatter and more exhausted when they subsequently initiate the actual rotation, reducing your ability to counter at the critical moment. Patience in timing the bridge to the rotation's vulnerable midpoint is essential."
@@ -88,7 +88,7 @@ description: "Learn to defend and counter the reverse mount to standard mount ro
     },
     {
       "@type": "Question",
-      "name": "Your frame fails and they complete the rotation to mount. What is your immediate priority?",
+      "name": "Reverse Mount to Mount, they reach mount: what is your first priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately establish defensive frames before the attacker settles their weight and consolidates control. Get your elbows connected to your knees, maintain a slight angle rather than lying flat, and protect your neck from choke entries. Begin the standard mount escape hierarchy: prevent advancement to high mount, create incremental space through hip escapes, and work toward knee insertion for half guard recovery. The key is not to freeze after the failed defense but to immediately transition to mount escape protocol."

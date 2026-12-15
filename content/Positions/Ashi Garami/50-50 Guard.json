@@ -507,7 +507,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the absolute first priority when you find yourself in 50-50 Guard Bottom?",
+        "question": "50-50 Guard, bottom: what is the first priority?",
         "answer": "Heel protection is the absolute first priority. Before attempting any escape, reversal, or counter-attack, you must hide your heel by rotating your knee inward and establishing defensive grips on opponent's hands. A heel hook can finish in under two seconds once opponent establishes proper control, making heel defense non-negotiable.",
         "answer_line": "Protect your heel first",
         "distractors": {
@@ -518,10 +518,11 @@
           "trap": [
             "Straighten leg for distance"
           ]
-        }
+        },
+        "id": "489008c5"
       },
       {
-        "question": "In 50-50, they get two hands on your heel - what immediate defense stops the finish?",
+        "question": "50-50 bottom, they get two hands on your heel: what is your defense?",
         "answer": "Immediately rotate your knee inward toward your opposite hip while simultaneously attacking their grip with both hands. The knee rotation takes tension off the heel hook mechanism. Use your hands to strip their grip on your heel - prioritize breaking the cupping hand first. If grip breaks fail, consider tapping early rather than risking knee damage.",
         "answer_line": "Rotate knee in, strip their grip",
         "distractors": {
@@ -532,10 +533,11 @@
           "trap": [
             "Wait it out, stay passive"
           ]
-        }
+        },
+        "id": "71bcce73"
       },
       {
-        "question": "How do you assess whether to fight for reversal versus extract and escape to standing?",
+        "question": "50-50 bottom: what do you check to choose reversal or standing escape?",
         "answer": "Assess inside position within the first 3-5 seconds. If you have inside position parity or advantage, fight for reversal using sweeping mechanics. If opponent has clear inside control that you cannot quickly match, immediately shift strategy to leg extraction and escape to standing. Fighting for reversal without inside position wastes energy and increases submission risk.",
         "answer_line": "Check inside position in 3-5 sec",
         "distractors": {
@@ -546,10 +548,11 @@
           "trap": [
             "Fight on despite no inside pos"
           ]
-        }
+        },
+        "id": "656c8be9"
       },
       {
-        "question": "From 50-50 bottom, what hip movements stop them settling weight into dominant control?",
+        "question": "50-50 bottom: what hip movement stops them settling their weight?",
         "answer": "Maintain constant hip mobility through shrimping away to create angle, bridging to disrupt their balance, and directional hip changes that prevent them from aligning their pressure. Never remain static - even small hip adjustments of a few inches prevent opponent from fully settling and create micro-opportunities for escape or reversal.",
         "answer_line": "Constant hip movement, never static",
         "distractors": {
@@ -560,10 +563,11 @@
           "trap": [
             "Stay still to save energy"
           ]
-        }
+        },
+        "id": "35ef3798"
       },
       {
-        "question": "Your opponent overextends reaching for your heel - what counter-attack opportunity does this create?",
+        "question": "50-50 Guard, bottom, they overextend for your heel: what do you do?",
         "answer": "When opponent overextends for heel hooks, they often sacrifice their own heel defense and inside position control. This creates opportunity for counter heel hook by attacking their exposed heel, or sweep to top position by exploiting their compromised base. Wait for their weight to shift forward during the attack attempt before executing the counter.",
         "answer_line": "Counter-attack their exposed heel",
         "distractors": {
@@ -574,10 +578,11 @@
           "trap": [
             "Retreat and reset position"
           ]
-        }
+        },
+        "id": "b7987ff4"
       },
       {
-        "question": "What are the key grip fighting priorities to prevent opponent from attacking your legs?",
+        "question": "50-50 bottom: what grip priority stops them attacking your legs?",
         "answer": "Fight grips aggressively before opponent establishes control - breaking grips early is far easier than after they've secured position. Prioritize controlling their hands to prevent heel access. Establish your own controlling grips on their ankle or heel when possible, as this enables counter-attacks while defending. Two-on-one grip fighting to strip their control is highly effective.",
         "answer_line": "Fight grips early, control hands",
         "distractors": {
@@ -588,10 +593,11 @@
           "trap": [
             "Let them grip, defend after"
           ]
-        }
+        },
+        "id": "7d6a73cc"
       },
       {
-        "question": "How should you manage energy when stuck in 50-50 Guard Bottom for extended periods?",
+        "question": "50-50 bottom, stuck for a long time: how do you manage your energy?",
         "answer": "Work in bursts of intelligent movement rather than continuous struggling. Defend in relaxed but ready state between attack attempts, only explosively engaging when escaping or countering. Rest briefly between escape attempts. Conserve energy for high-percentage opportunities rather than wasting it on low-probability escapes. Strategic extraction to standing may be more energy-efficient than prolonged reversal attempts.",
         "answer_line": "Burst energy, rest between tries",
         "distractors": {
@@ -602,10 +608,11 @@
           "trap": [
             "Burn out on low-% escapes"
           ]
-        }
+        },
+        "id": "5bac081b"
       },
       {
-        "question": "After stripping one heel hook grip in 50-50, how do you finish the defense and get safe?",
+        "question": "50-50 bottom, one heel grip stripped: what finishes the defense?",
         "answer": "After stripping the first grip, immediately strip the second grip using two-on-one hand fighting before opponent can re-establish control. Simultaneously rotate your knee inward to remove remaining rotational tension on the joint. Once both grips are broken, create immediate distance through hip escape and either re-establish your heel defense position with knee rotated inward, initiate a planned escape sequence to standing, or counter-attack opponent's now-exposed heel. The window between breaking the first and second grip is your highest vulnerability moment.",
         "answer_line": "Strip second grip, rotate knee",
         "distractors": {
@@ -616,7 +623,8 @@
           "trap": [
             "Pause to assess your options"
           ]
-        }
+        },
+        "id": "3b2c0eb3"
       }
     ],
     "decision_tree": [

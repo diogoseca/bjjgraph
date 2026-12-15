@@ -500,7 +500,7 @@
         }
       },
       {
-        "question": "Why is sitting your hips down effective against this sweep but also potentially dangerous?",
+        "question": "Heel Grab Sweep defense: what is the risk of sitting your hips down?",
         "answer": "Sitting your hips down and back is effective because it lowers your center of gravity below the elevation point where the opponent's leg extension generates sweeping force, essentially nullifying the mechanics of the sweep. However, it is dangerous because sitting brings your leg deeper into the opponent's entanglement and exposes you to transitions to Ashi Garami, Outside Ashi-Garami, or direct heel hook attacks. You must be prepared to immediately address leg lock threats if you choose this defensive option.",
         "answer_line": "Sit hips down, but risk leg locks",
         "distractors": {
@@ -511,10 +511,11 @@
           "trap": [
             "Sit deep and stop defending the leg"
           ]
-        }
+        },
+        "id": "64571a72"
       },
       {
-        "question": "How should you position your free leg to resist the diagonal sweeping forces of this technique?",
+        "question": "Heel Grab Sweep, defending: how do you set your free leg?",
         "answer": "Position your free leg wide and diagonally behind you, creating a triangular base with your feet spread apart. The leg should be placed opposite the direction the opponent is trying to sweep you, which you can determine by observing which side they have shifted their hips toward. Keep your knee bent and maintain the ability to quickly reposition if the opponent changes their sweeping angle. A wide diagonal base resists forces from multiple directions, which is essential against the two-force sweep mechanics.",
         "answer_line": "Base free leg wide and diagonal",
         "distractors": {
@@ -525,10 +526,11 @@
           "trap": [
             "Tuck free leg underneath you"
           ]
-        }
+        },
+        "id": "0919c120"
       },
       {
-        "question": "They have both hands on your heel and extend explosively — what is your emergency defense?",
+        "question": "Heel Grab Sweep, they extend hard: what is your emergency defense?",
         "answer": "If the sweep has already been initiated with the explosive extension, your emergency response is to immediately post your hand on the mat behind you in the direction you are falling to prevent a full sweep completion. Simultaneously try to turn your body toward the opponent rather than falling flat backward, which can allow you to establish a scramble position rather than conceding full top control. This is a last-resort option, as effective defense should prevent reaching this stage through earlier grip fighting and base management.",
         "answer_line": "Post hand, turn toward opponent",
         "distractors": {
@@ -539,10 +541,11 @@
           "trap": [
             "Yank leg free mid-sweep"
           ]
-        }
+        },
+        "id": "b6f41f78"
       },
       {
-        "question": "What is the relationship between this sweep's counter-defense and leg lock vulnerability?",
+        "question": "Heel Grab Sweep, defending: what risk comes with defending the sweep?",
         "answer": "Many effective defenses against the Heel Grab Sweep, particularly sitting down and lowering your base, bring your trapped leg deeper into the opponent's control and closer to leg entanglement configurations. The opponent can smoothly transition from a failed sweep attempt into Ashi Garami, Outside Ashi-Garami, or heel hook entries. Effective defenders must balance their anti-sweep positioning with leg lock awareness, being prepared to immediately address leg entanglement threats when they shut down the sweep. This creates the fundamental dilemma of the Single Leg X position.",
         "answer_line": "Anti-sweep defense risks leg locks",
         "distractors": {
@@ -553,7 +556,8 @@
           "trap": [
             "Sit deep and feed them your heel"
           ]
-        }
+        },
+        "id": "4acb2b00"
       }
     ],
     "training_progressions": [

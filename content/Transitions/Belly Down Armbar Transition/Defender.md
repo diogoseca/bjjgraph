@@ -56,7 +56,7 @@ description: "Defend against the belly down armbar transition. Recognition cues,
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the earliest recognition cues that the attacker is following your roll to belly-down?",
+      "name": "Belly Down Armbar: what earliest cues show they follow your roll?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cues are the attacker's grip tightening on your wrist just as you initiate your roll and their legs loosening from across your face and chest. If you feel their hips tracking your shoulder instead of separating as you turn, they have committed to following. These cues occur within the first half-second of the roll and represent your best defensive window."
@@ -64,7 +64,7 @@ description: "Defend against the belly down armbar transition. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "When is the best defensive window during the belly-down armbar transition?",
+      "name": "Belly Down Armbar transition: when is your best window to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The best window is during the mid-transition moment when the attacker is shifting from supine to prone. During this phase, their leg control is temporarily reduced because they must reposition their legs from the standard armbar configuration to the belly-down clamp. This window lasts approximately one to two seconds and represents the point where the attacker has the least structural control over your body."
@@ -72,7 +72,7 @@ description: "Defend against the belly down armbar transition. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "What is the most critical hand position to prevent the belly-down finish?",
+      "name": "Belly Down Armbar: what hand position best stops the finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Clasped hands with fingers interlocked or one hand gripping the opposite wrist, with the trapped elbow bent to maximum flexion. This two-handed defensive structure prevents the attacker from straightening your arm, which is the prerequisite for the belly-down finish. The clasp must be tight against your chest or shoulder, not extended away from your body where the attacker can more easily break it."
@@ -80,7 +80,7 @@ description: "Defend against the belly down armbar transition. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "Why is turning into the attacker sometimes better than continuing the belly-down roll?",
+      "name": "Belly Down Armbar: what does turning into them give you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turning into the attacker reverses the transition and returns you to the standard supine armbar position where you have access to established defensive techniques like the hitchhiker escape, stack defense, and hip escape to guard. The belly-down position has fewer proven escape routes and the attacker has gravity working in their favor. Returning to supine gives you more options and better-understood defensive mechanics."
@@ -88,7 +88,7 @@ description: "Defend against the belly down armbar transition. Recognition cues,
     },
     {
       "@type": "Question",
-      "name": "How should you signal a tap when caught belly-down and unable to use your trapped hand?",
+      "name": "Belly Down Armbar, trapped hand unusable: how do you signal a tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use your free hand to tap the attacker's body, leg, or the mat repeatedly and clearly. Verbal taps by saying 'tap' loudly are essential when your free hand is also compromised. You can also stomp your feet on the mat. In training, always have multiple tap signals ready and communicate them to your training partner before beginning. Never rely solely on the trapped hand for signaling."

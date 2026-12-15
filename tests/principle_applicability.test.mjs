@@ -161,7 +161,7 @@ by_name = {c['name']: c for c in index['concepts'] if c['cat'] == 'Principle'}
 for path in files:
     data = json.loads(path.read_text())
     concept = by_name[data['name']]
-    body = bodies[concept['key']]
+    body = bodies[concept['name'] + '|' + concept['cat']]   # the dossier key; the index row ships none since ROOM1
     assert concept['summary'] == data['summary'], path
     assert body['overview'] == data['overview'], path
     assert body['points'] == data['key_principles'], path

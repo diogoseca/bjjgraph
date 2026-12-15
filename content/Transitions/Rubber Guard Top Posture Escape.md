@@ -36,27 +36,6 @@ description: "Escape Rubber Guard from top by recovering posture and extracting 
 
 
 
-<!-- Schema Markup - VideoObject (curated film-study clips) -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  "name": "Rubber Guard Top Posture Escape \u2014 Film Study",
-  "itemListElement": [
-    {
-      "@type": "VideoObject",
-      "position": 1,
-      "name": "Passing Rubber Guard: Posture Preservation",
-      "description": "Rubber Guard Top Posture Escape film study: Passing Rubber Guard: Posture Preservation.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/3RAXSx1a4OA/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/3RAXSx1a4OA",
-      "url": "https://www.youtube.com/watch?v=3RAXSx1a4OA",
-      "duration": "PT411S"
-    }
-  ]
-}
-</script>
-
 
 
 <script type="application/ld+json">
@@ -93,24 +72,6 @@ Strategically, this escape must be executed before the bottom player progresses 
 
 </section>
 
-
-<section id="film-study" class="content-section">
-
-## Film Study
-
-<p class="section-subtitle">Watch Rubber Guard Top Posture Escape in action — curated instructionals</p>
-
-
-<div class="film-clip">
-
-![](https://www.youtube.com/watch?v=3RAXSx1a4OA)
-
-<p class="clip-credit"><strong>Passing Rubber Guard: Posture Preservation</strong> · 6:51 · <a href="https://www.youtube.com/watch?v=3RAXSx1a4OA" rel="noopener">Watch on YouTube</a></p>
-
-</div>
-
-
-</section>
 
 
 <section id="possible-outcomes" class="content-section">

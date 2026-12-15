@@ -427,7 +427,7 @@
     ],
     "flashcards": [
       {
-        "question": "Crackhead to Mission (top): As the second leg lowers, how should your elbow recover?",
+        "question": "Crackhead to Mission, top: where does your elbow go as leg lowers?",
         "answer": "Use the changing leg configuration to recover an inside elbow while the shoulder is still free to move.",
         "answer_line": "Inward toward ribs through the gap",
         "distractors": {
@@ -438,10 +438,11 @@
           "trap": [
             "Pull elbow against a fixed shoulder"
           ]
-        }
+        },
+        "id": "2ee92b2f"
       },
       {
-        "question": "Crackhead to Mission (top): Why can lowering one high leg leave posture restricted?",
+        "question": "Crackhead to Mission, top: what keeps you low after one leg drops?",
         "answer": "Removal of the second leg does not remove the original Mission Control connection.",
         "answer_line": "First shin and hand hold you low",
         "distractors": {
@@ -452,10 +453,11 @@
           "trap": [
             "Second foot alone holds the head"
           ]
-        }
+        },
+        "id": "b7ceb916"
       },
       {
-        "question": "Crackhead to Mission (top): Which opening lets an early frame check the hip line as a leg lowers?",
+        "question": "Crackhead to Mission, top: where is the early frame as a leg lowers?",
         "answer": "Use early inside space at the hip or thigh while preserving a balanced base.",
         "answer_line": "Inside at the hip or thigh",
         "distractors": {
@@ -466,10 +468,11 @@
           "trap": [
             "Behind the hand holding the shin"
           ]
-        }
+        },
+        "id": "011d821c"
       },
       {
-        "question": "Crackhead to Mission (top): What must release before you stand tall after the leg lowers?",
+        "question": "Crackhead to Mission, leg lowered: what releases before you stand?",
         "answer": "Clear the retained high connection before lifting the head and chest through it.",
         "answer_line": "Remaining high shin at the shoulder",
         "distractors": {
@@ -480,10 +483,11 @@
           "trap": [
             "Only their grip on your free wrist"
           ]
-        }
+        },
+        "id": "f7389ec5"
       },
       {
-        "question": "Crackhead to Mission (top): What can forward pressure do while the first leg still traps your arm?",
+        "question": "Crackhead to Mission, arm still trapped: what does pushing forward do?",
         "answer": "Retained arm control must be addressed directly; stacking the partner is not evidence that the high connection has opened.",
         "answer_line": "Neck folds; your arm stays caught",
         "distractors": {
@@ -494,7 +498,8 @@
           "trap": [
             "Tight knee lets arm follow the chest"
           ]
-        }
+        },
+        "id": "afd03f67"
       }
     ],
     "training_progressions": [

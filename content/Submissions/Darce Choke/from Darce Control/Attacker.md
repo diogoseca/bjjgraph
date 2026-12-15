@@ -74,7 +74,7 @@ description: "Learn to finish the Darce Choke from established Darce Control. St
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What does the Darce choke target, and how does the arm-in position create compression?",
+      "name": "Darce Choke: what does it compress to finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Darce Choke targets both carotid arteries simultaneously through bilateral compression. The choking arm's forearm blade presses against the near-side carotid, while opponent's own trapped shoulder is driven into the far-side carotid by the figure-four grip and shoulder pressure. The arm-in configuration is essential because the opponent's trapped arm acts as a spacer that wedges their shoulder into the far-side artery—without the trapped arm, the choke loses half its compression mechanism."
@@ -82,7 +82,7 @@ description: "Learn to finish the Darce Choke from established Darce Control. St
     },
     {
       "@type": "Question",
-      "name": "They start pulling their trapped arm free as you set the Darce finish—what adjustment?",
+      "name": "Darce finish, they start pulling the trapped arm free: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately pinch your elbows tighter together and increase chest-to-back connection to eliminate the space needed for extraction. Drive your shoulder pressure deeper into the side of their head to flatten them and reduce their mechanical ability to pull. If the arm is partially extracted, quickly transition to an anaconda grip by re-threading your arm over instead of under, or switch to a standard arm triangle if you can capture their arm on the other side of their neck."
@@ -90,7 +90,7 @@ description: "Learn to finish the Darce Choke from established Darce Control. St
     },
     {
       "@type": "Question",
-      "name": "Why is the hip drop critical to the Darce finish, and what happens if you skip it?",
+      "name": "Darce Choke: what does the hip drop give your finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The hip drop converts the choke from an arm-strength squeeze into a structural compression using your entire body weight. When your hip contacts the mat on the choking side, your body becomes a wedge that drives the choking structure closed through gravitational force and skeletal alignment rather than muscular effort. Without the hip drop, you rely solely on arm strength, which fatigues within 15-20 seconds and produces insufficient pressure against opponents with strong necks and good chin-tuck defense."
@@ -98,7 +98,7 @@ description: "Learn to finish the Darce Choke from established Darce Control. St
     },
     {
       "@type": "Question",
-      "name": "What are the safety concerns with the Darce choke, and how fast does unconsciousness occur?",
+      "name": "Darce: how fast does it knock out, and how should you apply pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Darce Choke compresses both carotid arteries simultaneously, which can cause unconsciousness in as little as 4-6 seconds once the choke is fully locked. Apply pressure progressively over 3-5 seconds to allow tap recognition. Never jerk or spike the choke. Watch for all tap signals including verbal, hand tap, foot tap, and body going limp. Release immediately upon any signal by unclamping hands first, then removing shoulder pressure. If a training partner loses consciousness, place them in recovery position and monitor breathing."
@@ -106,7 +106,7 @@ description: "Learn to finish the Darce Choke from established Darce Control. St
     },
     {
       "@type": "Question",
-      "name": "How should you release the Darce Choke after your training partner taps?",
+      "name": "Darce Choke, partner taps: how do you release it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Release by first unclamping your hands to break the figure-four grip structure, then removing shoulder pressure from the neck. Extract your choking arm slowly—do not yank it out, as sudden removal can jerk the cervical spine. Allow your partner to recover in a seated or supine position. Monitor them for 30 seconds for signs of dizziness, disorientation, or delayed effects. If unconsciousness occurred at any point, keep their airway clear and seek medical evaluation even if they appear to recover quickly."
@@ -114,7 +114,7 @@ description: "Learn to finish the Darce Choke from established Darce Control. St
     },
     {
       "@type": "Question",
-      "name": "Your opponent tucks their chin hard and the Darce stalls — how do you finish?",
+      "name": "Darce, they tuck their chin and it stalls: what do you do to finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A committed chin tuck blocks forearm penetration to the carotid arteries. First, verify your grip depth—if shallow, re-swim the arm deeper before re-attempting. If depth is correct, increase shoulder pressure perpendicular to their spine to force the head to turn, which opens the neck. Walk your hips further around toward their head to change the compression angle. If the chin tuck holds, transition to positional advancement (mount or north-south) rather than forcing a stalled choke, then re-attack from the improved position."

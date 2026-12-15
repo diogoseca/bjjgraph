@@ -8,17 +8,20 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  * markers, their rects) or what the frame PUBLISHED (`_fogLow`), never recomputed here:
  *   1. One drawer icon opens it, and nothing on screen is labelled "Menu".
  *   2. The order: Search, Explore (expandable: Positions, Transitions, Submissions, Systems,
- *      Principles, Learning), Practice (U60 b: no Train header; the Path row under it left in v1.287.0, owner 15 Nov,
- *      SET1 slice B), Your lists, Last rolls, the badge.
+ *      Principles, Learning), Your lists, Last rolls; at the foot, the goal slab over the badge. Until v1.401.0 Practice
+ *      (U60 b: no Train header; the Path row under it left in v1.287.0, owner 15 Nov, SET1 slice B) was the list's third
+ *      row; the owner's lab "medal" (#10, #34) moved it to the foot as the goal slab, the same door.
  *   3. It draws over the map, the legend included, and the legend never moves.
- *   4. The badge shows today's cards and rolls before it is opened, a real grade moves it, and the
- *      day's rolls survive a reload (SIDE-R2 M4).
- *   5. Practice's row carries the day's goal and the worn belt under it; it and Last rolls open their views, and the
- *      brand leads back to the list (Path's row and its units words left with the Path, v1.287.0).
+ *   4. The goal slab shows today's cards before it is pressed, a real grade moves it, and the day's rolls survive a reload
+ *      (SIDE-R2 M4). Until v1.401.0 the badge said both ("Today: 3 of 20 cards · 1 roll", owner U46 b); the lab's two-tier
+ *      foot (#10) gave the cards to the slab and the line left, so the rolls are read as the kept count (`rollDays`).
+ *   5. Practice (the goal slab, v1.401.0) carries the day's goal and the badge's avatar the worn belt; it and Last rolls
+ *      open their views, and the brand leads back to the list (Path's row and its units words left with the Path, v1.287.0).
  *   6. A lit page (a principle) fades the rest of the map to ~20%, smoothly, not at once.
  *   7. Keyboard: real Tab presses reach the badge, Enter opens its menu WITH focus inside it, the arrows
  *      walk its items to a small link that works by key, and Esc hands focus back (SIDE-R2 M7).
- *   8. A guest's badge offers to save; a signed-in player gets neither it nor the save toast.
+ *   8. A guest's badge offers to log in, and to save once he has something here (the lab's #10; until v1.401.0 always
+ *      "Save"); a signed-in player gets neither it nor the save toast.
  *   9. On a phone, a left swipe closes the drawer — but never mid-study (SIDE-R2 S1), never from a
  *      horizontal scroller, a vertical drag or a pinch, and a swipe is never a tap (the retired pager's
  *      guards, re-pinned on the gesture that replaced it).
@@ -68,7 +71,7 @@ for (const width of [390, 1440]) test.describe(`index landing ${width}`, () => {
       if (width === 390) await page.touchscreen.tap(x, y)
       else await page.mouse.click(x, y)
       // v1.261.0 (owner U135 a): Practice is a view in the drawer and the brand names it, as it names Path
-      await expect(page.locator(".ng-drawer-brand"), "the press aimed before landing opens Master the game (before: ‹ Practice)").toHaveText("‹ Master the game")
+      await expect(page.locator(".ng-drill[data-practice-page]"), "the press aimed before landing opens Master the game (before: the brand read ‹ Master the game; v1.400.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card; the card names the view)").toHaveCount(1)
     } finally { release() }
   })
 })
@@ -117,7 +120,7 @@ test("an open that names no view lands on the drawer's list, never on Path", asy
   await expect(page.locator(".ng-track-card")).toHaveCount(0)
 })
 
-test("the drawer lists Search, Explore, Practice, your lists and Last rolls, in that order, and no Path row @curated", async ({ page }) => {
+test("the drawer lists Search, Explore, your lists and Last rolls, in that order, the goal slab and the badge at its foot, and no Path row @curated", async ({ page }) => {
   const j = journey(page)
   await j.boot("/")
   await openDrawer(j, page)
@@ -127,9 +130,9 @@ test("the drawer lists Search, Explore, Practice, your lists and Last rolls, in 
     "Explore's categories, in the owner's order").toEqual(["Positions", "Transitions", "Submissions", "Systems", "Principles", "Learning"])
   const order = await page.evaluate(() => {
     const pane = document.querySelector(".ng-drill")!
+    // v1.401.0 (the lab's #10): Practice left the list for the foot, the goal slab over the badge
     const marks: [string, string][] = [["search", ".ng-explorer-search"], ["explore", "[data-drawer-explore]"],
-      ["practice", '[data-explore-stats] [data-b="due"]'],
-      ["lists", '[data-explore-section="Your lists"]'], ["rolls", 'button[data-view="history"]'], ["badge", ".ngAcctChip"]]
+      ["lists", '[data-explore-section="Your lists"]'], ["rolls", 'button[data-view="history"]']]
     return marks.map(([k, sel]) => {
       const els = pane.querySelectorAll(sel)
       return { k, n: els.length, top: els.length ? (els[0] as HTMLElement).getBoundingClientRect().top : -1 }
@@ -137,8 +140,16 @@ test("the drawer lists Search, Explore, Practice, your lists and Last rolls, in 
   })
   for (const m of order) expect(m.n, m.k + " is there exactly once").toBe(1)
   for (let i = 1; i < order.length; i++) expect(order[i].top, order[i].k + " sits below " + order[i - 1].k).toBeGreaterThan(order[i - 1].top)
-  // v1.287.0 (owner 15 Nov: "it's time to remove the Path section from the sidebar"): Practice was one of two rows here
-  await expect(page.locator("[data-explore-stats] .ng-dr-row"), "Practice is the only row").toHaveCount(1)
+  const foot = await page.evaluate(() => {
+    const top = (s: string) => document.querySelectorAll(s).length === 1 ? document.querySelector(s)!.getBoundingClientRect().top : -1
+    return { slab: top('.ng-acctwrap [data-explore-stats] [data-b="due"]'), badge: top(".ng-acctwrap .ngAcctChip"), inList: document.querySelectorAll('.ng-learning-list [data-b="due"]').length }
+  })
+  expect(foot.slab, "Practice is the goal slab, once, at the foot").toBeGreaterThan(0)
+  expect(foot.badge, "the badge under it, the drawer's last row").toBeGreaterThan(foot.slab)
+  expect(foot.inList, "no Practice row left in the list").toBe(0)
+  // v1.287.0 (owner 15 Nov: "it's time to remove the Path section from the sidebar"): Practice was one of two rows here;
+  // v1.401.0: it is the goal slab (until then "Practice is the only row", `[data-explore-stats] .ng-dr-row`)
+  await expect(page.locator("[data-explore-stats]"), "Practice is one door, the goal slab").toHaveAttribute("data-goal-slab", "1")
   await expect(page.locator('[data-view="challenges"], [data-tab-sub]'), "no Path row anywhere in the drawer").toHaveCount(0)
   await expect(page.locator("[data-explore-stats] .ng-dr-label"), "U60 b: no Train header").toHaveCount(0)
   // THE WORD GAP (orchestrator SIDE-R1): Plus Jakarta Sans draws its space at 0.143em, so "Your lists"
@@ -166,19 +177,24 @@ test("the drawer lists Search, Explore, Practice, your lists and Last rolls, in 
   await expect(cats).toHaveCount(6)
 })
 
-test("the drawer draws over the map and the legend, and the legend never moves", async ({ page }) => {
+// CLAIM CHANGED (UXLAB #35, owner 2026-12-04): the legend stands at the bottom right now, out of the drawer's side (its key shows
+// only its first 3 s, legend-search.spec.ts); "the drawer is on top of the legend" has nothing left to cover. What stays: the
+// legend never moves for the drawer. Dev's assertion run on v1.395.0's merged build (8 Dec 2026, after a landing on Mount Top):
+// red at "the drawer is on top of the legend", the legend's point (8px into its box at 1237, 765 of 1440x900) the map's canvas.
+test("the drawer draws over the map, and the legend never moves", async ({ page }) => {
   const j = journey(page)
   await j.boot("/")
-  await j.land("Mount Top")
-  const before = await page.locator(".ng-legend").boundingBox()
+  const box = () => page.evaluate(() => { const e = document.querySelector(".ng-legend")!, r = e.getBoundingClientRect(); return { x: r.x, y: r.y, w: r.width, h: r.height, shown: getComputedStyle(e).visibility } })
+  const before = await box()
+  expect(before.shown, "premise: the legend shows, inside its first 3 s").toBe("visible")
   await openDrawer(j, page)
-  const after = await page.locator(".ng-legend").boundingBox()
-  expect(after, "the legend did not move").toEqual(before)
-  const covered = await page.evaluate(({ x, y }) => !!document.elementFromPoint(x, y)?.closest(".ng-drill"), { x: before!.x + 8, y: before!.y + 8 })
-  expect(covered, "the drawer is on top of the legend").toBe(true)
+  const after = await box()
+  expect({ ...after, shown: 0 }, "the legend did not move").toEqual({ ...before, shown: 0 })
+  const drawer = await page.locator(".ng-explorer").evaluate(e => e.getBoundingClientRect().right)
+  expect(drawer, "the drawer opens on the other side of the screen").toBeLessThan(before.x)
 })
 
-test("the badge shows today's cards and rolls before it is opened, a real grade moves it, and the rolls survive a reload", async ({ page }) => {
+test("the goal slab shows today's cards before it is pressed, a real grade moves it, and the day's rolls survive a reload", async ({ page }) => {
   const j = journey(page)
   await j.boot("/")
   await j.answerMode("classic")   // v1.282.0: written under Classic recall; Reveal and Got it below are its front and back
@@ -196,8 +212,11 @@ test("the badge shows today's cards and rolls before it is opened, a real grade 
     a.updateAccountUI()
   })
   await openDrawer(j, page)
-  const today = page.locator(".ngAcctChip [data-badge-today]")
-  await expect(today, "today, on the badge, unopened").toHaveText("Today: 3 of 20 cards · 1 roll")
+  // v1.401.0: the slab's line (until then the badge's, "Today: 3 of 20 cards · 1 roll", owner U46 b; the lab's #10 and #34)
+  const today = page.locator("[data-goal-slab] [data-goal-line]")
+  const rolls = () => page.evaluate(() => { const a = (window as W).__neural; return (a._rollDays || {})[a._dayKey()] || 0 })
+  await expect(today, "today, on the slab, unpressed").toHaveText("3 of 20 · reach today's goal")
+  expect(await rolls(), "the day's roll, counted").toBe(1)
   expect(await page.evaluate(() => document.querySelector(".ng-account-menu")!.getAttribute("data-open")), "the menu is shut").toBeNull()
   // Practice: grade the owed review, then come home by the brand
   await j.knowsPlanMoves()   // L2 (v1.292.0): a place's moves come before its cards; this journey is about the cards
@@ -207,14 +226,16 @@ test("the badge shows today's cards and rolls before it is opened, a real grade 
   await pressDeck(page, j, "[data-master-bar] [data-mini-got]", "Got it")
   await j.clickByMouse(".ng-drawer-brand", "the brand, home")
   await expect(page.locator("[data-drawer-explore]")).toBeVisible()
-  await expect(today, "the grade moved the badge").toHaveText("Today: 4 of 20 cards · 1 roll")
+  await expect(today, "the grade moved the slab").toHaveText("4 of 20 · reach today's goal")
   // THE DAY'S ROLLS SURVIVE A RELOAD (SIDE-R2 M4): the shelf of past rolls is this visit's, the count is not
   await page.evaluate(() => sessionStorage.setItem("__ng_keep", "1"))   // the app's own save, no flush of ours
   await page.reload()
   await page.waitForFunction(() => !!(window as W).__neural?.nodes?.length)
   expect(await page.evaluate(() => ((window as W).__neural._pastRolls || []).length), "premise: the shelf itself did not survive").toBe(0)
   await openDrawer(j, page)
-  await expect(today, "the day's roll survived the reload").toHaveText(/ · 1 roll$/)
+  await expect(today, "the day's cards survived the reload").toHaveText("4 of 20 · reach today's goal")
+  // the rolls no longer show in the foot (v1.401.0); the count is still kept and synced, and the save offer reads it (`_saveLater`)
+  expect(await rolls(), "the day's roll survived the reload").toBe(1)
 })
 
 test("@curated Practice and Last rolls open their views, and the brand leads back", async ({ page }) => {
@@ -230,12 +251,15 @@ test("@curated Practice and Last rolls open their views, and the brand leads bac
   await openDrawer(j, page)
   const practice = page.locator('[data-explore-stats] [data-b="due"]')
   // until v1.278.0 the row also carried the owed reviews ("2 due"); the owner took that count out of the drawer (U171 a)
-  await expect(practice.locator(".ng-dr-pill"), "no due count on the row (U171 a)").toHaveCount(0)
-  await expect(practice.locator(".ng-dr-tail"), "the day's goal, up front").toHaveText("1/20")
-  // v1.276.0 (ruled STAGE2-GO 3, one belt in the drawer): the worn belt is the "Master the game" row's (before:
+  await expect(practice, "no due count on the slab (U171 a)").not.toContainText("due")
+  // v1.401.0: the goal slab's line (until then the row's tail, "1/20"; the lab's #34)
+  await expect(practice.locator("[data-goal-line]"), "the day's goal, up front").toHaveText("1 of 20 · reach today's goal")
+  // v1.276.0 (ruled STAGE2-GO 3, one belt in the drawer): the worn belt was the "Master the game" row's (before:
   // `[data-path-belt] .ng-tab-belt[data-tab-belt='white'][data-tab-stripes='0']`). v1.287.0: the Path row that said its
-  // course's units in words ("0 of 6 units") left the drawer with the Path (the first small loss, accepted)
-  await expect(page.locator("[data-belt-row] .ng-belt[data-belt='white'][data-stripes='0']"), "the worn belt, on the Master the game row").toHaveCount(1)
+  // course's units in words ("0 of 6 units") left the drawer with the Path (the first small loss, accepted). v1.401.0 (the
+  // lab's #10, #89): the badge's avatar wears it (before: `[data-belt-row] .ng-belt[data-belt='white'][data-stripes='0']`)
+  await expect(page.locator(".ngAcctChip .ng-you-av[data-belt='white'][data-stripes='0']"), "the worn belt, on the badge's avatar").toHaveCount(1)
+  await expect(page.locator(".ng-learning-list [data-belt-row]"), "no belt row in the list").toHaveCount(0)
   await expect(page.locator("[data-path-belt], .ng-tab-belt"), "one belt in the drawer").toHaveCount(0)
 
   await j.clickByMouse('button[data-view="history"]', "Last rolls")
@@ -249,7 +273,7 @@ test("@curated Practice and Last rolls open their views, and the brand leads bac
   // titled by what it holds: the compact head carries the belt, so the owed reviews head the card
   // section instead (practice-mix.spec pins the mix). v1.261.0 (owner U135 a): Practice is a view in the
   // drawer, as Path was, so "Practice" is in the brand ("‹ Practice"), no longer in the study head.
-  await expect(page.locator(".ng-drawer-brand"), "the row opens the session (before: ‹ Practice; v1.276.0, owner U169 c)").toHaveText("‹ Master the game")
+  await expect(page.locator(".ng-drill[data-practice-page]"), "the row opens the session (before: the brand read ‹ Master the game; v1.400.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card; the card names the view)").toHaveCount(1)
   // until v1.278.0 titled by the owed reviews ("Due reviews · 2 cards"); Practice now goes position by position (U171 a),
   // so the card section is titled by the open card's position, the first of the plan's
   await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.plan?.order || null), { message: "the worth plan lands" }).toBe("worth")
@@ -263,7 +287,7 @@ test("@curated Practice and Last rolls open their views, and the brand leads bac
   await page.keyboard.press("Enter")
   await expect(page.locator("[data-drawer-explore]"), "Enter on ‹ Back leaves the session").toBeVisible()
   await j.clickByMouse('[data-explore-stats] [data-b="due"]', "Practice, again")
-  await expect(page.locator(".ng-drawer-brand"), "before: ‹ Practice").toHaveText("‹ Master the game")
+  await expect(page.locator(".ng-drill[data-practice-page]"), "Master the game open (before: the brand read ‹ Master the game; v1.400.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card; the card names the view)").toHaveCount(1)
   await j.clickByMouse(".ng-drawer-brand", "the brand, out of the session")
   await expect(page.locator("[data-drawer-explore]")).toBeVisible()
 })
@@ -272,7 +296,11 @@ test("@curated Practice and Last rolls open their views, and the brand leads bac
 // refresh repaints the Practice row in place, and a tail rewritten between pointerdown and pointerup
 // leaves the browser no common target, so no click is dispatched at all. Nothing changed, nothing is written.
 // Until v1.278.0 the press landed on the "N due" pill; the pill left the drawer (U171 a), so it lands on the row's
-// count, the part `_paintTrain` rewrites.
+// count, the part `_paintTrain` rewrites (v1.401.0: the goal slab's line, `_paintGoal`; until then the row's tail).
+// THE SEEDED ROW'S KEY (this test and two below, the same seed): a card's progress is keyed by `cardKey(c)` (CARD1-S2), which
+// is its `k` once its question was reworded, NOT `qhash(c.q)`. They keyed by `qhash(q)` until WORD1 B4 (v1.369.0) reworded
+// 3-4 Mount Top's first card (k 4515ff4a, qhash 90a1ccaa): the row then sat under a key no card has, nothing was owed, and
+// "the closed drawer's icon wears an amber dot" went red (dueCount 0; 1 under cardKey, measured on that wire).
 test("a repaint between pressing Practice and releasing it does not swallow the press", async ({ page }) => {
   const j = journey(page)
   await j.boot("/")
@@ -280,15 +308,15 @@ test("a repaint between pressing Practice and releasing it does not swallow the 
     const a = (window as W).__neural, day = a._epochDay()
     const key = Object.keys(a.flashcards.decks).find((k: string) => k.endsWith("|Top") && a._deckCardCount(a.flashcards.decks[k]) >= 2)
     await a.hydrateDecks([key])
-    a.srs = { [key]: { [a.qhash(a._cardsOf(a.flashcards.decks[key])[0].q)]: [day - 1, 3, day - 4] } }
+    a.srs = { [key]: { [a.cardKey(a._cardsOf(a.flashcards.decks[key])[0])]: [day - 1, 3, day - 4] } }
   })
   await openDrawer(j, page)
-  const pill = (await j.boxOf('[data-explore-stats] [data-b="due"] .ng-dr-tail', "Practice's count, the part a repaint rewrites"))
+  const pill = (await j.boxOf('[data-explore-stats] [data-b="due"] [data-goal-line]', "Practice's count, the part a repaint rewrites"))
   await page.mouse.move(pill.x + pill.width / 2, pill.y + pill.height / 2)
   await page.mouse.down()
   await page.evaluate(() => (window as W).__neural._paintTrain())
   await page.mouse.up()
-  await expect(page.locator(".ng-drawer-brand"), "the press opened the session").toHaveText("‹ Master the game") // v1.261.0: the brand names the view; v1.276.0: "Master the game" (before: ‹ Practice)
+  await expect(page.locator(".ng-drill[data-practice-page]"), "the press opened the session (v1.400.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card; the card names the view)").toHaveCount(1) // v1.261.0: the brand names the view; v1.276.0: "Master the game" (before: ‹ Practice)
 })
 
 test("a principle lights its places and fades the rest of the map to ~20%, smoothly", async ({ page }) => {
@@ -365,12 +393,28 @@ test("keyboard: Tab reaches the badge, Enter opens its menu with focus inside it
 
 // The save toast's halves left with the toast (v1.301.3, SAVE1-R0): "a guest still gets the one save toast" and "no save
 // toast for a signed-in player". The save lines that replace it are pinned by save-lines.spec.ts, the signed-in half included.
-test("a guest's badge offers to save; a signed-in player does not get it", async ({ page }) => {
+// v1.401.0 (the owner's lab "medal" #10, the lab's #2 rule): a guest with nothing here is offered "Log in", and "Save" (gold)
+// once he has something at stake (an answer today, a number, a list, a card or a move stored); until then always "Save".
+test("a guest's badge offers to log in, and to save once he has something here; a signed-in player gets neither", async ({ page }) => {
   const j = journey(page)
   await j.boot("/", { beforeNavigate: beforeNeuralAuthNavigate })
   await waitNeuralAuthOwner(page, null)
   await openDrawer(j, page)
   await expect(page.locator(".ngAcctChip")).toContainText("Guest")
+  await expect(page.locator("[data-badge-save]"), "nothing here yet: log in").toHaveText("Log in")
+  await j.clickByMouse("[data-badge-save]", "the guest's Log in")
+  await expect(page.locator("body")).toContainText("Welcome back")
+  await page.evaluate(() => (window as W).__neural.closeModal())
+  // a card stored, through the app's own seam: now there is something to save
+  await page.evaluate(async () => {
+    const a = (window as W).__neural, day = a._epochDay()
+    const key = Object.keys(a.flashcards.decks).find((k: string) => k.endsWith("|Top") && a._deckCardCount(a.flashcards.decks[k]) >= 1)
+    await a.hydrateDecks([key])
+    a.srs = { [key]: { [a.cardKey(a._cardsOf(a.flashcards.decks[key])[0])]: [day + 1, 1, day - 1] } }
+    a.updateAccountUI()
+  })
+  await expect(page.locator("[data-badge-save]")).toHaveText("Save")
+  await expect(page.locator("[data-badge-save]")).toHaveAttribute("data-cta", "save")
   await j.clickByMouse("[data-badge-save]", "the guest's Save")
   await expect(page.locator("body")).toContainText("Create your account")
   await page.evaluate(() => (window as W).__neural.closeModal())
@@ -410,9 +454,30 @@ test("on a phone, a left swipe closes the drawer", async ({ page }) => {
   await openDrawer(j, page)
   await page.mouse.click(386, 420)
   await expect.poll(() => drawer(page), { message: "a tap on the exposed strip closes the drawer" }).toBe(false)
-  // the legend's key is hidden on a phone (row 144); the Win/Lose bar stays
+  // the legend's key is hidden on a phone (row 144); the Win/Lose bar stays, past the key's 3 s too (UXLAB #9/#35 took the whole
+  // legend away after them; PR #513's M3: "the live Win/Lose bar is information, not legend: it stays for the whole roll") on the
+  // map alone. MUTANT (harness row winbar-hidden-with-key-sidebar, the bar put away with the key): red here at "the Win/Lose bar stays"
+  // STEADIED (the sweep of 8 Dec 2026, red once in 2,362: "the Win/Lose bar stays" read a hidden bar). It pumped the 3.2 s, then
+  // waited 0.7 s of wall time for the legend's fades; in that wait the roll's first landing (pumped inside the 3.2 s, published
+  // by the reader in wall time) put its card and article on screen, where WINBAR1 rightly puts the bar away at 390 (`barUnder`),
+  // and the bar was hidden whenever a layout pass wrote that before the read (probed: the map alone in 11 of 11 runs right after
+  // the pump, not alone in 11 of 11 after the wait; written away in 2 of 8 under load). The instability was the test's: it read
+  // its claim in a state its premise no longer held. Now the pump, the premises (past the key's 3 s, the map alone) and the claim
+  // are read in ONE task, so nothing published in wall time can come between them, and the bar's transitions are finished in
+  // place of the wall-time wait (a bar being put away is visible through them): its decision and what a player sees once any
+  // fade has run.
   await expect(page.locator(".ng-legendkey")).toBeHidden()
-  await expect(page.locator(".ng-winbar")).toBeVisible()
+  const past = await page.evaluate(() => {
+    const a = (window as W).__neural, bar = document.querySelector(".ng-winbar") as HTMLElement
+    a.advance(3200)
+    getComputedStyle(bar).visibility   // a style pass: a transition the frames' writes started exists from here
+    for (let el: HTMLElement | null = bar; el; el = el.parentElement) for (const x of el.getAnimations()) { try { x.finish() } catch {} }
+    const r = bar.getBoundingClientRect()
+    return { t: a.now - a._legendAt, alone: a._mapAlone(), away: bar.hasAttribute("data-away"), visibility: getComputedStyle(bar).visibility, box: r.width > 0 && r.height > 0 }
+  })
+  expect(past.t, "premise: past the key's 3 s").toBeGreaterThan(3)
+  expect(past.alone, "premise: the map alone (no landing's card or article on screen yet)").toBe(true)
+  expect({ away: past.away, visibility: past.visibility, box: past.box }, "the Win/Lose bar stays").toEqual({ away: false, visibility: "visible", box: true })
 })
 
 /** A touch drag dispatched on `sel`, bubbling to the drawer (the retired pager spec's idiom). Two
@@ -455,7 +520,7 @@ test.describe("phone 390x844", () => {
       const a = (window as W).__neural, day = a._epochDay()
       const key = Object.keys(a.flashcards.decks).find((k: string) => k.endsWith("|Top") && a._deckCardCount(a.flashcards.decks[k]) >= 2)
       await a.hydrateDecks([key])
-      a.srs = { [key]: { [a.qhash(a._cardsOf(a.flashcards.decks[key])[0].q)]: [day - 1, 3, day - 4] } }
+      a.srs = { [key]: { [a.cardKey(a._cardsOf(a.flashcards.decks[key])[0])]: [day - 1, 3, day - 4] } }
     })
     await openDrawer(j, page)
       await j.knowsPlanMoves()   // L2 (v1.292.0): a place's moves come before its cards; this journey is about the cards
@@ -645,7 +710,7 @@ test.describe("phone 390x844", () => {
       const a = (window as W).__neural, day = a._epochDay()
       const key = Object.keys(a.flashcards.decks).find((k: string) => k.endsWith("|Top") && a._deckCardCount(a.flashcards.decks[k]) >= 2)
       await a.hydrateDecks([key])
-      a.srs = { [key]: { [a.qhash(a._cardsOf(a.flashcards.decks[key])[0].q)]: [day - 1, 3, day - 4] } }
+      a.srs = { [key]: { [a.cardKey(a._cardsOf(a.flashcards.decks[key])[0])]: [day - 1, 3, day - 4] } }
       a.updateAccountUI()
     })
     await expect(dot, "a review owed: the dot").toBeVisible()

@@ -56,7 +56,7 @@ description: "Recognize Crackhead Control to Dead Orchard and interrupt its requ
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Against Crackhead Control to Dead Orchard, what connection do you address first?",
+      "name": "Crackhead to Dead Orchard, defending: what connection comes first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep your elbows compact before both arms enter the high legs."
@@ -72,7 +72,7 @@ description: "Recognize Crackhead Control to Dead Orchard and interrupt its requ
     },
     {
       "@type": "Question",
-      "name": "Against Crackhead Control to Dead Orchard, does interrupting one grip guarantee a new position?",
+      "name": "Crackhead Control to Dead Orchard: one grip broken, what do you check?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."

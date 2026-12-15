@@ -68,7 +68,7 @@ description: "Posture Recovery from Carni (attacker): A leg clearing the head wi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Posture Recovery from Carni (top): Which structure must be freed before you lift the chest?",
+      "name": "Carni, top: what must you free before you lift your chest?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Carni threatens the shoulder; free the triceps and head-side leg connection before raising posture."
@@ -76,7 +76,7 @@ description: "Posture Recovery from Carni (attacker): A leg clearing the head wi
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery from Carni (top): Where should the elbow stay before triceps control closes?",
+      "name": "Carni, top: where should your elbow stay before triceps control?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep the elbow compact early rather than reaching into the developing shoulder clamp."
@@ -84,7 +84,7 @@ description: "Posture Recovery from Carni (attacker): A leg clearing the head wi
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery from Carni (top): What forms an inside barrier before the shoulder clamp closes?",
+      "name": "Carni, top: what forms an inside barrier before the clamp closes?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use early inside frames while the shoulder can still move; a completed shoulder lock requires release."
@@ -92,7 +92,7 @@ description: "Posture Recovery from Carni (attacker): A leg clearing the head wi
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery from Carni (top): How do you move while creating slack around the clamp?",
+      "name": "Carni, top: how do you move while creating slack around the clamp?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep the head and captured arm aligned while opening space at the hip and thigh, rather than twisting through the clamp."
@@ -100,7 +100,7 @@ description: "Posture Recovery from Carni (attacker): A leg clearing the head wi
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery from Carni (top): When should the elbow withdraw from the high leg?",
+      "name": "Carni, top: when should you withdraw your elbow from their high leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Free the upper-body connection before withdrawing the shoulder and elbow together."
@@ -108,7 +108,7 @@ description: "Posture Recovery from Carni (attacker): A leg clearing the head wi
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery from Carni (top): What confirms successful posture recovery?",
+      "name": "Carni, top: what confirms you recovered posture?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Posture recovery requires actual shoulder release, not merely getting the head higher."

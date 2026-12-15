@@ -88,7 +88,7 @@
     ],
     "flashcards": [
       {
-        "question": "In saddle, they push your hips with their free leg - what adjustment do you make?",
+        "question": "Saddle, they push your hips with their free leg: what do you do?",
         "answer": "Increase hip pressure into their trapped leg while using your top leg to pin or control their free leg. If they create significant space with their push, you may need to momentarily release some control to address the free leg, either by hooking it or by transitioning to a position where their pushing leg cannot generate effective force. The key is preventing them from using that free leg to create rotation angles.",
         "answer_line": "Pin free leg, hold hip pressure",
         "distractors": {
@@ -99,10 +99,11 @@
           "trap": [
             "Ignore leg, rush the heel hook"
           ]
-        }
+        },
+        "id": "be254b0b"
       },
       {
-        "question": "What are the essential grips for maintaining saddle position before attempting submissions?",
+        "question": "Saddle, top: which grips do you hold before you attempt a submission?",
         "answer": "The primary structural grips include controlling the opponent's ankle with your outside arm to prevent them from rotating their knee, using your inside arm to frame on their hip or control their pants/belt, and maintaining leg configuration pressure. These positional grips differ from finishing grips—establish control grips first, only transition to heel control when ready to submit.",
         "answer_line": "Ankle and hip control before heel",
         "distractors": {
@@ -113,7 +114,8 @@
           "trap": [
             "Grab heel immediately, finish"
           ]
-        }
+        },
+        "id": "271bf18f"
       },
       {
         "question": "How do you shut down an opponent's primary escape of turning into you?",
@@ -130,7 +132,7 @@
         }
       },
       {
-        "question": "What is the correct grip sequence when transitioning from positional control to submission finish?",
+        "question": "Saddle: what grip order takes you from control to the finish?",
         "answer": "First establish structural control with leg configuration and hip pressure. Next, control the ankle with your outside arm to prevent knee rotation. Then clear any frames the opponent has on your hips. Only after these controls are established should you transition to heel grip—use your inside hand to cup the heel while your outside arm maintains ankle control. The figure-four finishing grip comes last.",
         "answer_line": "Control, ankle, clear frame, heel",
         "distractors": {
@@ -141,10 +143,11 @@
           "trap": [
             "Jump straight to figure-four"
           ]
-        }
+        },
+        "id": "c991d1ee"
       },
       {
-        "question": "How should you apply pressure with your hips to maximize control effectiveness?",
+        "question": "Saddle, top: how do you apply hip pressure to keep control?",
         "answer": "Drive your hips into the opponent's trapped thigh at approximately a 45-degree angle toward their hip. This pressure prevents them from rotating either direction and maintains the perpendicular alignment that gives you mechanical advantage. Your hips should feel like a wedge that gets tighter when they move, not looser.",
         "answer_line": "45-degree wedge into trapped thigh",
         "distractors": {
@@ -155,10 +158,11 @@
           "trap": [
             "Pressure away from their hip"
           ]
-        }
+        },
+        "id": "c813bd00"
       },
       {
-        "question": "Your opponent begins framing on your shoulder while hiding their heel—what's your tactical response?",
+        "question": "Saddle, they frame your shoulder and hide the heel: what do you do?",
         "answer": "Address the threat hierarchy: frames before submissions. Use your free hand to strip or redirect their frame while maintaining hip pressure and leg configuration. Once the frame is cleared, recognize that their heel hiding has exposed their ankle—transition to straight ankle lock or toe hold threat. This forces them to choose between maintaining the frame or protecting the ankle, creating a new dilemma.",
         "answer_line": "Clear frame, then attack ankle",
         "distractors": {
@@ -169,10 +173,11 @@
           "trap": [
             "Release grips to fight the frame"
           ]
-        }
+        },
+        "id": "098090b3"
       },
       {
-        "question": "How do you manage energy expenditure when an opponent is actively resisting but not escaping?",
+        "question": "Saddle, top, they resist but don't escape: how do you save energy?",
         "answer": "Avoid the trap of constantly attacking submissions against strong defense. Instead, maintain positional control with minimal energy by relying on structural mechanics rather than muscular effort. Let your leg configuration and hip pressure do the work. Wait for defensive errors that open attack opportunities rather than forcing submissions against solid defense. The position should feel sustainable for extended periods.",
         "answer_line": "Rely on structure, wait for errors",
         "distractors": {
@@ -183,10 +188,11 @@
           "trap": [
             "Abandon position to force a finish"
           ]
-        }
+        },
+        "id": "0b94ff1f"
       },
       {
-        "question": "What recovery protocol do you use if the opponent partially clears your hip pressure?",
+        "question": "Saddle, they partly clear your hip pressure: what do you fix first?",
         "answer": "Immediately re-engage hip pressure before attempting to reestablish other controls. If they've created significant space, you may need to temporarily transition to Inside Ashi-Garami and rebuild to saddle. Never try to skip steps in re-establishing control—the hierarchy is perpendicular alignment, then hip pressure, then inside position, then grips. Forcing submissions from a compromised position leads to escapes.",
         "answer_line": "Re-engage hip pressure first",
         "distractors": {
@@ -197,7 +203,8 @@
           "trap": [
             "Force submission from bad angle"
           ]
-        }
+        },
+        "id": "3d00cf50"
       }
     ],
     "decision_tree": [

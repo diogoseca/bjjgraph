@@ -76,7 +76,7 @@ description: "Complete Leg Weave Pass (attacker): Thread the arm through the ava
     },
     {
       "@type": "Question",
-      "name": "Complete Leg Weave Pass (top): What pressure direction reduces the shield?",
+      "name": "Leg Weave Pass, top: which pressure direction collapses their shield?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use aligned shoulder pressure and chest pressure to bring the knees together without twisting the knee joint."
@@ -84,7 +84,7 @@ description: "Complete Leg Weave Pass (attacker): Thread the arm through the ava
     },
     {
       "@type": "Question",
-      "name": "Complete Leg Weave Pass (top): What arm exposure invites a kimura counter?",
+      "name": "Leg Weave Pass, top: which arm position invites a kimura counter?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Avoid leaving the weaving arm extended where the bottom player can sit up into a kimura."
@@ -92,7 +92,7 @@ description: "Complete Leg Weave Pass (attacker): Thread the arm through the ava
     },
     {
       "@type": "Question",
-      "name": "Complete Leg Weave Pass (top): What lets you move without tipping over the woven arm?",
+      "name": "Leg Weave Pass, top: what lets you move without tipping over the arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Move the hips and feet without collapsing all weight over the woven arm."
@@ -100,7 +100,7 @@ description: "Complete Leg Weave Pass (attacker): Thread the arm through the ava
     },
     {
       "@type": "Question",
-      "name": "Complete Leg Weave Pass (top): A half-guard hook still catches your foot. What remains?",
+      "name": "Leg Weave Pass, top, a hook still catches your foot: what remains?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Remove the remaining foot or half-guard hook before establishing side control."
@@ -108,7 +108,7 @@ description: "Complete Leg Weave Pass (attacker): Thread the arm through the ava
     },
     {
       "@type": "Question",
-      "name": "Complete Leg Weave Pass (top): The opponent turns their hips and adds a frame. What now?",
+      "name": "Leg Weave Pass, top, they turn their hips and add a frame: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the bottom player turns or inserts a frame, keep control of distance and reset the pass rather than forcing a fixed angle."

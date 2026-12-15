@@ -46,13 +46,13 @@ document.querySelector("#app").innerHTML = `<div class="hub">
   <section class="hub-hero">
     <small>NEURAL DESIGN SYSTEM</small>
     <h1>From one control<br />to a complete roll.</h1>
-    <p>Four composition libraries map the gameplay hierarchy without booting the production runtime. A separate production sound lab makes every electrical and starflight cue audible in its real gameplay context.</p>
+    <p>Four composition libraries map the gameplay hierarchy without booting the production runtime. They are hand-built MOCKS with no parity gate, so they can drift from the app; the real app is shot below, in Every screen. A separate production sound lab makes every electrical and starflight cue audible in its real gameplay context.</p>
   </section>
   <section class="hub-flow" aria-label="Forward library hierarchy">
     ${compositionLibraries
       .map(
         (library, index) => `<a class="hub-card" href="${library.path}">
-          <div class="hub-card-top"><span>${library.index}</span><i>${library.count}</i></div>
+          <div class="hub-card-top"><span>${library.index} · MOCK</span><i>${library.count}</i></div>
           <h2>${library.title}</h2>
           <p>${library.description}</p>
           <footer><span>${library.count} ${library.unit}</span><b>Open library →</b></footer>
@@ -86,6 +86,9 @@ document.querySelector("#app").innerHTML = `<div class="hub">
   </section>
   <section class="hub-tools" aria-labelledby="development-tools">
     <div class="hub-tools-copy"><small>DEVELOPMENT TOOL</small><h2 id="development-tools">Hear the graph think.</h2><p>The sound lab runs the same synthesized cue catalog as Neural. Preview outcomes, progression, defense, learning, and interface signals without manufacturing demo-only audio.</p></div>
+    <a class="hub-tool-card" href="/dev/every-screen/">
+      <div><span>THE REAL BUILD, NOT A MOCK</span><h3>Every screen (from the real build)</h3><p>Every surface a player can reach, found in the app's source and shot from the built site at phone and desktop size, with the ones no journey reaches and the ones with no route marked.</p><b>Open the gallery →</b></div>
+    </a>
     <a class="hub-tool-card" href="/dev/sounds/">
       <div class="hub-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
       <div><span>PRODUCTION AUDIO</span><h3>Neural Sound Lab</h3><p>Context, trigger, duration, and live synthesis for every mapped signal.</p><b>Open sound lab →</b></div>

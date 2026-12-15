@@ -82,7 +82,7 @@ description: "Learn to attack with the belly down armbar finish from armbar cont
     },
     {
       "@type": "Question",
-      "name": "They clasp their hands as you rotate belly-down — how do you beat that defense?",
+      "name": "Belly Down Armbar, they clasp hands as you rotate: how do you beat it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Complete the rotation to prone position even with their hands clasped, because the belly-down body weight creates far more grip-breaking force than the supine position. Once prone, wedge your forearm between their clasped hands and lever them apart, or attack the top hand by peeling individual fingers. The gravity-assisted pressure of the prone position makes hand clasping a temporary delay rather than a permanent defense."
@@ -90,7 +90,7 @@ description: "Learn to attack with the belly down armbar finish from armbar cont
     },
     {
       "@type": "Question",
-      "name": "What grip configuration must you maintain throughout the rotational transition?",
+      "name": "Belly Down Armbar: which wrist grip do you keep during the rotation?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain a strong two-on-one wrist grip where both hands wrap around the opponent's wrist with thumbs overlapping on the inside. Forearms should squeeze together creating a vise around the wrist. This grip must never release during the rotation, as any momentary slack allows arm retraction. The monkey grip variation with interlocking fingers around the wrist provides the most secure hold during dynamic movement."
@@ -98,7 +98,7 @@ description: "Learn to attack with the belly down armbar finish from armbar cont
     },
     {
       "@type": "Question",
-      "name": "At what point during the belly down armbar sequence does the defender pass the point of no escape?",
+      "name": "Belly Down Armbar, top: at what point can they no longer escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The point of no escape occurs when the attacker completes the prone rotation with knees pinched and hips tight to the shoulder. Once the attacker's body weight is driving downward through the arm with knees clamped, the defender cannot generate sufficient force to retract the arm or rotate out. The transition window is the last reliable escape opportunity, which is why defenders must act before the rotation completes."
@@ -106,7 +106,7 @@ description: "Learn to attack with the belly down armbar finish from armbar cont
     },
     {
       "@type": "Question",
-      "name": "What is the most common finishing error that reduces belly down armbar effectiveness?",
+      "name": "Belly Down Armbar: what is the most common finishing error?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most common error is landing with hips too far from the opponent's shoulder after the rotation. This displaces the fulcrum point from the elbow joint and forces the attacker to rely on arm strength rather than body weight for the finish. The correction is to actively scoot hips toward the shoulder during and after the rotation, ensuring the elbow sits directly in the hip crease with zero gap."
@@ -114,7 +114,7 @@ description: "Learn to attack with the belly down armbar finish from armbar cont
     },
     {
       "@type": "Question",
-      "name": "Your opponent starts bridging explosively during your belly-down rotation - how do you adjust?",
+      "name": "Belly Down Armbar, they bridge hard as you rotate: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Absorb the bridge momentum by following the opponent's hip movement rather than fighting against it. Tighten your wrist grip and use their upward energy to assist your rotation. As they bridge, their arm extends slightly which actually helps your finishing position. Once they return to the mat, immediately pinch knees and establish the prone control. Their bridge energy is wasted against the rotational transition."

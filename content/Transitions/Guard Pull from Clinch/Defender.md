@@ -56,7 +56,7 @@ description: "Defend the guard pull from clinch in BJJ. Recognition cues, sprawl
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the earliest recognition cues that your opponent is about to pull guard from the clinch?",
+      "name": "Clinch, they may pull guard: what are the earliest cues you see?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cues are a sudden change in grip configuration — opponent shifts from wrestling ties to collar and sleeve grips — combined with their hips beginning to drop backward while upper body connection is maintained through pulling grips. You may also notice their lead foot stepping outside your stance to create the angular path for sitting. Recognizing these cues within the first half-second provides enough time to sprawl, strip grips, or drive forward to counter effectively."
@@ -64,7 +64,7 @@ description: "Defend the guard pull from clinch in BJJ. Recognition cues, sprawl
     },
     {
       "@type": "Question",
-      "name": "They sit for a guard pull while you have an underhook — what's your best counter?",
+      "name": "Guard Pull, you have an underhook: what is your best counter?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drive forward immediately with your underhook side, pushing your chest into their shoulder while circling to the underhook side. This forward pressure combined with lateral angle prevents them from achieving a square guard closure. Your goal is to arrive at their hip before they can lock their ankles, allowing you to establish a passing position from knee slide or headquarters. The underhook gives you inside position that makes their guard pull significantly harder to complete cleanly."
@@ -72,7 +72,7 @@ description: "Defend the guard pull from clinch in BJJ. Recognition cues, sprawl
     },
     {
       "@type": "Question",
-      "name": "How do you adjust your stance against a guard pull to avoid ending up in closed guard?",
+      "name": "Clinch, they pull guard: how do you adjust your stance?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately lower your hips and widen your base while driving your hands to their hips or biceps to create distance and prevent being pulled forward. Do not follow them down by bending at the waist, as this feeds directly into closed guard with broken posture. If they complete the sit, immediately establish combat base with one knee up and one knee down rather than dropping both knees between their legs, preserving your mobility options for standing guard break."
@@ -80,7 +80,7 @@ description: "Defend the guard pull from clinch in BJJ. Recognition cues, sprawl
     },
     {
       "@type": "Question",
-      "name": "What is the critical window where the guard puller is most vulnerable and how do you exploit it?",
+      "name": "Guard Pull: what do you do in the window before they lock ankles?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The critical window is the 1-2 seconds between when their hips contact the mat and when they lock their ankles behind your back. During this transition, their legs are in motion and cannot generate the squeezing pressure needed for full closed guard control. Exploit this window by immediately driving a knee through the centerline of their guard, wedging it between their thighs before closure. This knee wedge prevents guard closure and gives an immediate passing advantage from inside their open guard."
@@ -88,7 +88,7 @@ description: "Defend the guard pull from clinch in BJJ. Recognition cues, sprawl
     },
     {
       "@type": "Question",
-      "name": "They close guard on you after pulling — what is your priority in the first five seconds?",
+      "name": "Closed Guard, they just pulled: what is your first priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your immediate priority is establishing strong defensive posture before they can break you down and begin attacking. Place both hands on their hips, straighten your spine, and drive your chest up while keeping your head elevated above your hips. Do not reach for grips or attempt to pass yet — first establish the structural posture that prevents triangles, armbars, and cross collar chokes. Once posture is secured, begin systematic grip fighting to work toward guard opening sequences."

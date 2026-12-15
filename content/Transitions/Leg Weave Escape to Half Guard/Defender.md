@@ -72,7 +72,7 @@ description: "Recognize Leg Weave Escape to Half Guard and interrupt its require
     },
     {
       "@type": "Question",
-      "name": "Against Leg Weave Escape to Half Guard, does interrupting one grip guarantee a new position?",
+      "name": "Leg Weave Escape to Half Guard: one grip broken, what do you check?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."

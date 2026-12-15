@@ -451,7 +451,6 @@ ACTIONS = {
     "actions/upload-artifact": "uploads files",
     "actions/download-artifact": "downloads this run's files",
     "treosh/lighthouse-ci-action": "runs the Lighthouse CLI committed in the pinned action's own node_modules",
-    "bojieyang/indexnow-action": "runs its committed dist bundle",
     "anthropics/claude-code-action": "runs the Claude Code CLI its pinned commit names (its grant: test_model_bots_hold_only_their_jobs_tools)",
     "cloudflare/wrangler-action": "runs the Wrangler its probe finds; checked below against .github/tools/wrangler",
 }

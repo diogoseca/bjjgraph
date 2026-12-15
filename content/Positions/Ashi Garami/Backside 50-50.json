@@ -102,7 +102,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the primary mechanism for maintaining dominant pressure in Backside 50-50 Top?",
+        "question": "Backside 50-50 top: what keeps your dominant pressure on them?",
         "answer": "The inside foot across the stomach and the leg clamp around the knee line prevent the opponent from freely turning back in. Stay on your hip behind the trapped leg, guide the knee forward and down, and capture the heel as it appears. Rebuild that connection if the knee starts slipping free.",
         "answer_line": "Inside foot and knee-line control",
         "distractors": {
@@ -113,10 +113,11 @@
           "trap": [
             "Muscle through with arm strength"
           ]
-        }
+        },
+        "id": "0a7f635e"
       },
       {
-        "question": "In Backside 50-50 top, they start bridging and moving their hips - what do you adjust?",
+        "question": "Backside 50-50 Top, they bridge and turn hips: what do you adjust?",
         "answer": "Follow the opponent's hip movement with your leg clamp and keep the inside foot in front of their stomach. Protect the knee line while adjusting your base on your hip. If they clear the frame, recover control before attacking; pursuing a back take requires a separate release and transition.",
         "answer_line": "Follow hips; keep foot and knee line",
         "distractors": {
@@ -127,10 +128,11 @@
           "trap": [
             "Release pressure to reposition"
           ]
-        }
+        },
+        "id": "32cef062"
       },
       {
-        "question": "What are the essential grips for maintaining Backside 50-50 Top position?",
+        "question": "Backside 50-50 Top: which grips do you need to hold it?",
         "answer": "Your legs contain the knee line and your inside foot limits the turn back in. This lets your hands capture the heel or manage the foot as the opponent moves. Maintain the leg connection during grip changes; a strong hand grip alone cannot replace a lost knee line.",
         "answer_line": "Grips free hands, structure holds",
         "distractors": {
@@ -141,10 +143,11 @@
           "trap": [
             "Muscle grip to hold position"
           ]
-        }
+        },
+        "id": "01e13dfb"
       },
       {
-        "question": "How do you shut down the bottom player's primary escape attempts from Backside 50-50 Top?",
+        "question": "Backside 50-50 top: how do you shut down their main escapes?",
         "answer": "Their main escapes involve hip movement and turning to face you. Counter by maintaining heavy forward pressure that pins their hips. When they try to turn, walk your hips toward back control - their turn actually helps your advancement. Keep your legs active in the entanglement to prevent them from extracting. If they frame with their arms, use their frames against them by driving through them toward back control.",
         "answer_line": "Pin hips, walk up as they turn",
         "distractors": {
@@ -155,10 +158,11 @@
           "trap": [
             "Back off pressure to reset"
           ]
-        }
+        },
+        "id": "a2ef01a2"
       },
       {
-        "question": "What determines whether you should attack legs or advance to back control from Backside 50-50 Top?",
+        "question": "Backside 50-50 Top: what decides between a leg attack and the back?",
         "answer": "Read opponent's defensive focus. If they're creating frames to prevent back control advancement, their leg defense is compromised - attack the heel. If they're hiding their heel and defending leg attacks well, abandon legs and take the back. The position's power comes from this dilemma - they cannot defend both optimally. Take what they give you rather than forcing your preferred attack.",
         "answer_line": "Take what they leave open",
         "distractors": {
@@ -169,10 +173,11 @@
           "trap": [
             "Force your favorite attack"
           ]
-        }
+        },
+        "id": "87b15550"
       },
       {
-        "question": "Your opponent grabs your foot and starts working to clear your leg entanglement. How do you respond?",
+        "question": "Backside 50-50 Top, they grab your foot to clear: what do you do?",
         "answer": "This defense exposes them to back control. As they focus on leg clearing, walk your hips up their body and establish seat belt grip. Alternatively, if their heel becomes exposed during the clearing attempt, immediately attack the heel hook. Their focus on one threat opens the other. Maintain pressure throughout - if you lighten up, they'll successfully clear and create distance.",
         "answer_line": "Walk up while they clear legs",
         "distractors": {
@@ -183,10 +188,11 @@
           "trap": [
             "Lighten pressure to reset grips"
           ]
-        }
+        },
+        "id": "59a7530d"
       },
       {
-        "question": "How do you manage energy expenditure to maintain Backside 50-50 Top for extended periods?",
+        "question": "Backside 50-50 Top: how do you save energy when holding it long?",
         "answer": "Use a connected leg clamp and the inside-foot frame to control the opponent's turn while staying balanced on your hip. Adjust with their movement rather than trying to hold their torso down with your arms. Relax unnecessary tension without letting the knee line slip free.",
         "answer_line": "Let structure work, not muscle",
         "distractors": {
@@ -197,10 +203,11 @@
           "trap": [
             "Grip hard and hold your breath"
           ]
-        }
+        },
+        "id": "2a8fa234"
       },
       {
-        "question": "In Backside 50-50 top, they frame on your shoulder - how do you recover full control?",
+        "question": "Backside 50-50 Top, they frame your shoulder: how do you recover?",
         "answer": "Don't fight the frame directly - redirect around it. Circle your pressure to the side away from their frame while maintaining leg entanglement. Alternatively, swim your arm under their frame while driving forward to collapse it. If the frame is too strong, use it as an opportunity to transition - either advance to back control by going around the frame, or drop to a leg attack while they're committed to the upper body frame.",
         "answer_line": "Circle around, don't fight frame",
         "distractors": {
@@ -211,7 +218,8 @@
           "trap": [
             "Muscle the frame down with arms"
           ]
-        }
+        },
+        "id": "814ee9a7"
       }
     ],
     "decision_tree": [
@@ -536,7 +544,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the single most important thing to prevent when playing Backside 50-50 Bottom?",
+        "question": "Backside 50-50 bottom: what matters most to protect?",
         "answer": "Protect your exposed heel while keeping track of the trapped knee line. Work against the inside-foot frame to recover a facing angle or extract the knee. Do not force a turn while the heel is captured.",
         "answer_line": "Protect heel; recover knee line",
         "distractors": {
@@ -547,10 +555,11 @@
           "trap": [
             "Turn flat to relieve pressure"
           ]
-        }
+        },
+        "id": "6c7769f9"
       },
       {
-        "question": "In Backside 50-50 bottom, the inside foot blocks your turn back in; what do you address?",
+        "question": "Backside 50-50 bottom, their inside foot blocks your turn: what now?",
         "answer": "Protect the heel, then manage the foot across your stomach and the leg clamp around your knee. Recover a facing angle only as those controls loosen. Forcing rotation against an established heel grip can load the trapped knee.",
         "answer_line": "Protect heel, clear the foot frame",
         "distractors": {
@@ -561,10 +570,11 @@
           "trap": [
             "Relax and absorb the pressure"
           ]
-        }
+        },
+        "id": "23788007"
       },
       {
-        "question": "What are the essential frames for maintaining defensive structure in Backside 50-50 Bottom?",
+        "question": "Backside 50-50 bottom: what do your frames manage?",
         "answer": "Use your hands and free leg to manage the opponent's controlling foot and leg where you can reach them. Keep the heel protected while making room to recover the knee line or a facing angle. Do not assume you can reach their upper torso from this orientation.",
         "answer_line": "Manage the controlling foot and leg",
         "distractors": {
@@ -575,10 +585,11 @@
           "trap": [
             "Push palms flat on the mat"
           ]
-        }
+        },
+        "id": "89cc7614"
       },
       {
-        "question": "How do you defend against the primary back control threat from Backside 50-50 Bottom?",
+        "question": "Backside 50-50, bottom: how do you defend their back take threat?",
         "answer": "Monitor opponent's hands constantly - if they reach toward your neck or release leg control, immediately work to face them by turning into the pressure. Keep your chin tucked and elbows tight. When they abandon leg entanglement for back control, this creates opportunity to extract your legs and either stand or recover guard. The moment you feel them walk their hips up your body, accelerate your escape.",
         "answer_line": "Turn to face when hands go high",
         "distractors": {
@@ -589,10 +600,11 @@
           "trap": [
             "Turn away to hide your neck"
           ]
-        }
+        },
+        "id": "187027fa"
       },
       {
-        "question": "In Backside 50-50 bottom, they attack an inside heel hook - what is your defense order?",
+        "question": "Backside 50-50 bottom, inside heel hook: what is your defense order?",
         "answer": "First, hide your heel by turning your knee inward and pulling your toes toward your shin. Second, fight their grip - strip their hands from your foot if possible. Third, if grip is locked, create rotational movement with your hips to relieve pressure on the knee. Fourth, consider counter-attacking their leg if they've committed heavily to the heel hook, as their defense may be compromised.",
         "answer_line": "Hide heel, strip grip, rotate hips",
         "distractors": {
@@ -603,10 +615,11 @@
           "trap": [
             "Straighten leg to pull free"
           ]
-        }
+        },
+        "id": "67c40da1"
       },
       {
-        "question": "When is the appropriate time to attempt leg attacks from Backside 50-50 Bottom?",
+        "question": "Backside 50-50 bottom: when do you attack their legs?",
         "answer": "Only attack legs opportunistically when opponent makes mistakes or overcommits. If they extend their leg while attacking or passing, attack it. If they release upper body pressure to work on your legs, use that opening for your own attack. Never force leg attacks from bottom - position improvement should be primary goal. Leg attacks from bottom are counters to opponent's actions, not proactive strategies.",
         "answer_line": "Only counter their overcommits",
         "distractors": {
@@ -617,10 +630,11 @@
           "trap": [
             "Force a heel hook immediately"
           ]
-        }
+        },
+        "id": "2ad0ae5c"
       },
       {
-        "question": "How do you manage energy when stuck in Backside 50-50 Bottom for extended periods?",
+        "question": "Backside 50-50, bottom: how do you manage energy when stuck long?",
         "answer": "Move efficiently rather than constantly. Use frames to hold space rather than constantly fighting pressure. Make decisive movements when opportunities arise rather than constantly scrambling. Breathe steadily and stay calm - panic leads to exhaustion. Recognize that constant small movements drain you faster than waiting for right moment to make bigger escape attempts.",
         "answer_line": "Frame to hold, move decisively",
         "distractors": {
@@ -631,10 +645,11 @@
           "trap": [
             "Panic and explode every second"
           ]
-        }
+        },
+        "id": "e2802568"
       },
       {
-        "question": "In Backside 50-50 bottom, they lighten pressure to reposition - how do you capitalize?",
+        "question": "Backside 50-50 bottom, they lighten pressure: what do you do?",
         "answer": "The moment pressure releases, immediately work to face them or extract your legs. Stand up in base if leg extraction is possible. Rotate your hips to face them and recover guard. If they've maintained leg entanglement but lightened pressure, use hip movement to create angles for sweeps. Any reduction in their pressure is your opportunity - don't wait for them to settle again.",
         "answer_line": "Move immediately, face or extract",
         "distractors": {
@@ -645,7 +660,8 @@
           "trap": [
             "Relax since pressure is gone"
           ]
-        }
+        },
+        "id": "e0875a3f"
       }
     ],
     "decision_tree": [
@@ -932,7 +948,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What leg configuration defines Backside 50-50 and distinguishes it from standard 50-50?",
+      "question": "Backside 50-50: what leg setup sets it apart from standard 50-50?",
       "answer": "In standard 50-50 the players generally face each other. In Backside 50-50, one player turns away while the other lies on a hip behind the trapped leg, with an inside foot across the stomach. The changed angle exposes the heel and restricts the turn back in.",
       "answer_line": "Mirrored 50-50 legs, backs turned",
       "distractors": {
@@ -943,7 +959,8 @@
         "trap": [
           "Legs fully free, no entanglement"
         ]
-      }
+      },
+      "id": "0c27176c"
     },
     {
       "question": "Why does the back-facing orientation create a positional hierarchy when the legs remain symmetric?",

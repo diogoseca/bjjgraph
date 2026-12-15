@@ -269,7 +269,7 @@
         }
       },
       {
-        "question": "Why must you roll toward the free arm side rather than the controlled arm side?",
+        "question": "Rodeo Ride, bottom: which direction do you roll?",
         "answer": "Rolling toward the free arm side allows you to post with that arm to guide the rotation's direction and speed, while the absence of opponent control on that side provides the path of least resistance for your body to rotate through. Rolling toward the controlled arm means fighting against both the opponent's grip and their established weight pressure simultaneously, which dramatically reduces success probability and often results in the opponent following you directly into back control with positional advantage.",
         "answer_line": "Roll toward the free-arm side",
         "distractors": {
@@ -280,7 +280,8 @@
           "trap": [
             "Roll into the controlled arm"
           ]
-        }
+        },
+        "id": "ef4d4eab"
       },
       {
         "question": "Your opponent sprawls their hips back as you initiate the roll—how should you adjust?",

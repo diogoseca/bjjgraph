@@ -68,7 +68,7 @@ description: "The bottom holder opens the second Invisible Collar leg while reta
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Invisible Collar to Chill Dog: what does confirm the starting enclosure require?",
+      "name": "Invisible Collar to Chill Dog: what confirms the starting enclosure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Begin as the bottom holder with the two-leg Invisible Collar enclosure established."
@@ -76,7 +76,7 @@ description: "The bottom holder opens the second Invisible Collar leg while reta
     },
     {
       "@type": "Question",
-      "name": "Invisible Collar to Chill Dog: what does remove finishing pressure require?",
+      "name": "Invisible Collar to Chill Dog: what must you release first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Remove any finishing pressure before opening the high-leg arrangement."
@@ -84,7 +84,7 @@ description: "The bottom holder opens the second Invisible Collar leg while reta
     },
     {
       "@type": "Question",
-      "name": "Invisible Collar to Chill Dog: what does retain the first connection require?",
+      "name": "Invisible Collar to Chill Dog: what stays intact when opening leg two?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Preserve the first neck-cleared knee-hug connection as you prepare to open the second leg."
@@ -92,7 +92,7 @@ description: "The bottom holder opens the second Invisible Collar leg while reta
     },
     {
       "@type": "Question",
-      "name": "Invisible Collar to Chill Dog: what does open the reinforcing leg require?",
+      "name": "Invisible Collar to Chill Dog: how do you open the reinforcing leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Open the second leg through a comfortable hip angle without wrenching the foot or knee."
@@ -100,7 +100,7 @@ description: "The bottom holder opens the second Invisible Collar leg while reta
     },
     {
       "@type": "Question",
-      "name": "Invisible Collar to Chill Dog: what does confirm chill dog require?",
+      "name": "Invisible Collar to Chill Dog: what connection stays when you reset?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The completed reset is Chill Dog/Bottom with the neck-cleared connection retained."
@@ -108,7 +108,7 @@ description: "The bottom holder opens the second Invisible Collar leg while reta
     },
     {
       "@type": "Question",
-      "name": "Invisible Collar to Chill Dog: what does recognize full release require?",
+      "name": "Invisible Collar to Chill Dog: what do you have if both legs lower?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If the first connection also releases, recognize ordinary closed guard before attempting another high-leg entry."

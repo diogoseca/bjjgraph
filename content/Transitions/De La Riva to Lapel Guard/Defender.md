@@ -50,7 +50,7 @@ description: "How to defend the De La Riva to Lapel Guard entry in BJJ. Recognit
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is preventing the lapel extraction more important than escaping a completed wrap?",
+      "name": "De La Riva lapel: why stop the feed rather than escape the wrap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Once the lapel is wrapped behind your knee, your own gi traps the leg independently of the opponent's hand grip, so the control persists even when you break their grips and your escape options narrow to specialized lapel-clearing sequences. Denying the extraction at its source - by protecting your lapel and stripping their feeding hand - is dramatically easier and faster than dismantling a finished worm-guard configuration."
@@ -58,7 +58,7 @@ description: "How to defend the De La Riva to Lapel Guard entry in BJJ. Recognit
     },
     {
       "@type": "Question",
-      "name": "What weight management denies the opponent the window they need for this entry?",
+      "name": "De La Riva, defending the lapel entry: how do you manage your weight?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep your weight balanced or slightly back off the committed lead leg rather than posturing forward over the De La Riva hook. The entry depends on your lead-leg weight being committed forward so the leg is fixed in place for the wrap. By staying off that leg you keep it mobile, deny them the committed-leg window, and preserve your ability to circle the leg out and backstep to safety."
@@ -66,7 +66,7 @@ description: "How to defend the De La Riva to Lapel Guard entry in BJJ. Recognit
     },
     {
       "@type": "Question",
-      "name": "When you feel the lapel freed but not yet wrapped, what is your best response?",
+      "name": "De La Riva, lapel freed but not yet wrapped: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Strip the loose lapel and drive forward to pass while the fabric is still unsecured. At this stage the wrap is incomplete, so clearing the half-formed configuration frees your leg and converts the opponent's incomplete entry into a passing opportunity against their disrupted open guard. The key is acting decisively before the far-side re-grip locks the wrap - hesitation lets the configuration complete and tightens the entanglement."

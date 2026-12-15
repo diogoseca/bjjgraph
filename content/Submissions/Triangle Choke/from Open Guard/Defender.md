@@ -56,7 +56,7 @@ description: "Defend and escape the Triangle Choke from Open Guard. Recognition 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "In open guard, what are the earliest signs your opponent is setting up a triangle?",
+      "name": "Open Guard: what is the most reliable early sign of a triangle setup?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest indicators are: opponent secures a deep collar grip and begins pulling your posture down, opponent controls one of your sleeves and begins pulling it across their centerline, opponent's hips start shifting laterally to create an angle off your centerline, and one foot rises from hip control toward your shoulder or bicep. The most reliable single indicator is the hip escape to create angle—this almost always precedes a triangle attempt. Recognizing these cues allows you to address the setup before the legs even shoot."
@@ -64,7 +64,7 @@ description: "Defend and escape the Triangle Choke from Open Guard. Recognition 
     },
     {
       "@type": "Question",
-      "name": "Caught in a fully locked triangle with the angle cut, what is your top defensive priority and why?",
+      "name": "Locked Triangle, angle cut: what is your top defensive priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your highest priority is immediate posture recovery—driving your hips back, extending your spine, and elevating your head above the choking pressure. Posture addresses the choking mechanism directly by creating space between the attacker's thigh and your neck, reducing compression on the carotid arteries. Without posture, all other escapes become significantly harder because the squeeze tightens with every degree of forward bend. Posture also prevents the attacker from pulling your head down to complete the choke while giving you the base needed to attempt stacking or standing escapes."
@@ -72,7 +72,7 @@ description: "Defend and escape the Triangle Choke from Open Guard. Recognition 
     },
     {
       "@type": "Question",
-      "name": "How does maintaining proper posture in open guard prevent triangle setups before they begin?",
+      "name": "Open Guard, stopping a triangle early: how do you hold your posture?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Proper posture—head over hips, spine straight, elbows tight to ribs—prevents triangle setups in three ways. First, it makes posture breaking extremely difficult because the opponent must overcome your structural alignment rather than pulling a compromised frame. Second, tight elbows prevent arm isolation across the centerline, eliminating the one-arm-in configuration triangles require. Third, upright posture keeps your head high and out of range for leg shots over your shoulder. The triangle requires broken posture, arm isolation, and proximity—good posture denies all three simultaneously."
@@ -80,7 +80,7 @@ description: "Defend and escape the Triangle Choke from Open Guard. Recognition 
     },
     {
       "@type": "Question",
-      "name": "What is the difference between a stack escape and a posture escape, and when should each be used?",
+      "name": "Locked Triangle defense: in what order do you use posture and stack?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A posture escape uses structural alignment—driving hips back, spine straight, head up—to create distance and reduce choking pressure while remaining in the guard engagement. Use this as the first response when the triangle first locks. A stack escape uses forward pressure—driving your shoulder into the opponent and walking your feet forward—to compress their spine and neutralize their squeeze by folding them. Use this when the posture escape alone is insufficient because the lock is too tight, typically when the angle has already been cut. The stack escape carries more risk of tightening the choke momentarily but creates a passing opportunity to side control."
@@ -88,7 +88,7 @@ description: "Defend and escape the Triangle Choke from Open Guard. Recognition 
     },
     {
       "@type": "Question",
-      "name": "You feel lightheaded defending a triangle in training: what should you do immediately?",
+      "name": "Triangle, you feel lightheaded in training: what do you do right away?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately. Lightheadedness indicates the carotid arteries are being compressed and blood flow to your brain is restricted. Unconsciousness can follow within seconds. There is no benefit to toughing through a blood choke in training—the technique is working correctly and continuing to resist risks going unconscious, which carries risks of injury from uncontrolled falling and potential cumulative neurological effects. Tap early, analyze what allowed the triangle to lock, and work the defense in your next repetition with better awareness."

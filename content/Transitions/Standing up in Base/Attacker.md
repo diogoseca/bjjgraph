@@ -74,7 +74,7 @@ description: "How to execute Standing up in Base from turtle bottom in BJJ. Step
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "In the technical standup, why does posting base matter more than explosive speed?",
+      "name": "Technical Standup: what matters more than explosive speed?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A proper posting base creates structural integrity that allows you to support your body weight and resist opponent's pressure during the vulnerable transition from bottom to standing. Explosive speed without solid base results in unstable balance that opponents can easily disrupt, causing you to fall back to bottom position or worse. The sequential base-building approach (hand post, foot plant, hip elevation, step through) distributes your weight properly and provides checkpoints where you can react to opponent interference. Speed matters only after base quality is established, as proper structure multiplies the effectiveness of explosive power."
@@ -82,7 +82,7 @@ description: "How to execute Standing up in Base from turtle bottom in BJJ. Step
     },
     {
       "@type": "Question",
-      "name": "What is the primary function of the defensive frame during the technical standup sequence?",
+      "name": "Technical Standup: what is the main job of your frame?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The defensive frame serves to create and maintain distance between your torso and the opponent's center of mass, preventing them from collapsing their weight onto you during the standup. This distance is essential because it provides the space necessary for hip elevation and leg positioning. The frame also allows you to redirect opponent's pressure rather than absorbing it directly, using your skeletal structure to manage their force while your base-building sequence progresses. Without proper framing, opponent's pressure can nullify the standup attempt before it begins by preventing proper posting or hip mobility."
@@ -90,7 +90,7 @@ description: "How to execute Standing up in Base from turtle bottom in BJJ. Step
     },
     {
       "@type": "Question",
-      "name": "How do you adjust the technical standup when they have grips on your upper body?",
+      "name": "Technical standup, they grip your upper body: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When opponent has strong upper body grips, you must address the grips before initiating the standup sequence through hand fighting, grip breaking, or strategic repositioning. Attempting standup with opponent controlling your posture through grips allows them to use your upward momentum against you, pulling you forward into worse positions or using the movement to take your back. Alternatively, you can use their grips strategically by changing direction suddenly, pulling them off-balance forward, or creating angles that compromise their base. Only proceed with standup once grips are neutralized or can be used to your advantage."
@@ -98,7 +98,7 @@ description: "How to execute Standing up in Base from turtle bottom in BJJ. Step
     },
     {
       "@type": "Question",
-      "name": "How does technical standup from turtle differ from technical standup from seated guard?",
+      "name": "Technical Standup: how does the turtle version differ from seated?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "From turtle, you start with more compact posture and typically face less immediate pressure on your upper body, allowing focus on sequential base-building. From seated guard, you are more exposed to standing opponent's pressure and must establish frames immediately while posting, often requiring more aggressive distance creation. Seated guard standup typically involves facing opponent throughout the sequence, while turtle standup may involve turning to face them as you rise. The foot positioning from seated guard is also typically more forward, creating immediate defensive posture, while from turtle your initial base is more lateral before rotating to face opponent."
@@ -114,7 +114,7 @@ description: "How to execute Standing up in Base from turtle bottom in BJJ. Step
     },
     {
       "@type": "Question",
-      "name": "Your opponent posts their hand on your far hip during your standup attempt - how do you adjust?",
+      "name": "Technical Standup, they post on your far hip: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When opponent posts on your far hip, they are attempting to control your hip rotation and prevent you from completing the standup by pinning your hips to the mat. Adjust by redirecting your standup direction away from the posted hand, pivoting your base so that their hand loses its blocking angle. You can also use your framing arm to target their posting elbow, collapsing their structure to remove the hip control. If their hand is deep, consider switching to the opposite side standup or chaining into a sit-through escape that uses their committed hand position against them. The key is not fighting their hand directly but changing the angle to make their post ineffective."

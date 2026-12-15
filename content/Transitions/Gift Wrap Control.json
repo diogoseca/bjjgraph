@@ -225,7 +225,7 @@
         }
       },
       {
-        "question": "What grip do you secure after threading the opponent's arm across their throat?",
+        "question": "Gift Wrap, arm threaded across their throat: what grip do you secure?",
         "answer": "After threading their arm, you reach under their tricep and grab your own bicep (creating a figure-four lock) or grip their far shoulder for deeper control. This secures the wrapped arm and prevents them from straightening or recovering it.",
         "answer_line": "Figure-four: bicep grip",
         "distractors": {
@@ -236,10 +236,11 @@
           "trap": [
             "Release wrap to grab collar"
           ]
-        }
+        },
+        "id": "bd7ec8c6"
       },
       {
-        "question": "Your opponent posts their far hand on your hip as you attempt the wrap—what adjustment do you make?",
+        "question": "Gift Wrap, they post their far hand on your hip: what do you do?",
         "answer": "When they post on your hip, the wrap is not available. Maintain Kuzure Kesa Gatame pressure and wait. Their posting arm will eventually tire or they will reach toward you to attempt an escape. That reaching motion creates the wrap opportunity. Alternatively, attack the posted arm with americana or kimura pressure.",
         "answer_line": "Hold pressure, wait it out",
         "distractors": {
@@ -250,10 +251,11 @@
           "trap": [
             "Release pressure, reset up"
           ]
-        }
+        },
+        "id": "a5470ae6"
       },
       {
-        "question": "Why must the wrapped arm cross the opponent's throat rather than their chest?",
+        "question": "Gift Wrap: what does crossing their throat do that the chest does not?",
         "answer": "Crossing the throat maximizes control by restricting breathing and creating discomfort that limits defensive movement. Chest placement allows relatively free breathing and space to work frames. The throat position also sets up collar chokes and adds psychological pressure that makes opponents more likely to give up position.",
         "answer_line": "Restricts breath, limits defense",
         "distractors": {
@@ -264,7 +266,8 @@
           "trap": [
             "Wrap arm across their chest"
           ]
-        }
+        },
+        "id": "875ca017"
       },
       {
         "question": "What is the critical hip movement during the wrapping sequence?",
@@ -281,7 +284,7 @@
         }
       },
       {
-        "question": "Your opponent straightens their far arm explosively as you begin the wrap—how do you respond?",
+        "question": "Gift Wrap, they explosively straighten their far arm: what do you do?",
         "answer": "Convert immediately to armbar or americana. Their defensive straightening exposes the arm for submission. Do not chase the wrap against an extended arm—the straightening is actually a mistake that creates a better opportunity. Secure the extended wrist and transition to the submission appropriate for their arm angle.",
         "answer_line": "Convert to armbar/americana",
         "distractors": {
@@ -292,10 +295,11 @@
           "trap": [
             "Chase the wrap, muscle it"
           ]
-        }
+        },
+        "id": "03a4e327"
       },
       {
-        "question": "What head position prevents the opponent from turning into you during and after the wrap?",
+        "question": "Gift Wrap, top: what head position stops them turning into you?",
         "answer": "Your head must be past their far shoulder with your ear on the mat on their far side. This position redirects any turning force across your body harmlessly. Head positioned above them or on their near side creates a pivot point they can use to roll you over.",
         "answer_line": "Ear on mat, past far shoulder",
         "distractors": {
@@ -306,10 +310,11 @@
           "trap": [
             "Lift head up to see better"
           ]
-        }
+        },
+        "id": "b2e3d653"
       },
       {
-        "question": "How do you chain from Gift Wrap to back take when the opponent turns away?",
+        "question": "Gift Wrap, they turn away: how do you chain to the back take?",
         "answer": "As they turn away from you (exposing their back), maintain the wrap grip and follow their rotation. Your wrap arm becomes the seatbelt grip as you insert hooks. Their own turning motion combined with their trapped arm pulling across their body facilitates the back take—they essentially roll themselves into your back control.",
         "answer_line": "Wrap becomes seatbelt, hooks in",
         "distractors": {
@@ -320,10 +325,11 @@
           "trap": [
             "Let go and reset to mount"
           ]
-        }
+        },
+        "id": "99ca5a92"
       },
       {
-        "question": "What creates the mechanical leverage to fold a resistant opponent's arm across their body?",
+        "question": "Gift Wrap: what order folds a resistant arm across their body?",
         "answer": "Pin their elbow to the mat using your chest weight before pulling on their wrist. This creates a lever where the pinned elbow is the fulcrum. Without elbow control, you're trying to muscle their entire arm—with elbow pinned, you only need to move their forearm, which requires far less force.",
         "answer_line": "Pin elbow first, then pull wrist",
         "distractors": {
@@ -334,10 +340,11 @@
           "trap": [
             "Muscle the whole arm at once"
           ]
-        }
+        },
+        "id": "78643c68"
       },
       {
-        "question": "When transitioning from Gift Wrap to mount, what maintains arm control during the transition?",
+        "question": "Gift Wrap to mount: what keeps arm control during the transition?",
         "answer": "Keep the wrap grip secured on your bicep throughout the mount transition. Slide your knee across their belly while squeezing your elbows together to maintain arm immobilization. Only adjust your grip after mount is fully established and you've resettled your weight.",
         "answer_line": "Keep bicep grip, squeeze elbows",
         "distractors": {
@@ -348,7 +355,8 @@
           "trap": [
             "Let go to switch base quickly"
           ]
-        }
+        },
+        "id": "b7594605"
       }
     ],
     "safety_considerations": "Gift Wrap Control applies pressure across the opponent's throat through their own arm, creating potential breathing restriction and neck strain. Always allow training partners to tap immediately when discomfort occurs. The shoulder of the wrapped arm experiences rotational stress—release pressure if partner indicates shoulder pain. In training, establish the wrap with controlled pressure rather than explosive force to avoid inadvertent throat compression. Partners with neck injuries or cervical spine issues should communicate before drilling this position. When transitioning from Gift Wrap to submissions, maintain awareness that the wrap itself may cause tap-worthy discomfort before the actual submission is locked.",
@@ -441,7 +449,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest point at which you can prevent the Gift Wrap from being established?",
+        "question": "Kesa Gatame bottom: when is the earliest you can stop the Gift Wrap?",
         "answer": "The earliest prevention point is before the attacker secures wrist control on your far arm. By posting your far hand on the attacker's hip or keeping your elbow bent tight to your ribs, you deny access to the wrist they need to initiate the threading sequence. Once they grip your wrist, the defense becomes significantly more difficult.",
         "answer_line": "Deny wrist grip early",
         "distractors": {
@@ -452,10 +460,11 @@
           "trap": [
             "Wait for figure-four, then fight"
           ]
-        }
+        },
+        "id": "0213218f"
       },
       {
-        "question": "Your arm is being threaded but has not crossed your throat yet: what is your best response?",
+        "question": "Gift Wrap, arm threaded but not across your throat: what do you do?",
         "answer": "Explosively straighten the arm before it crosses your throat. The fold requires a bent elbow—a straight arm cannot be wrapped across the throat. This straightening carries risk of armbar exposure, but it denies the wrap. Simultaneously bridge to create space and disrupt the attacker's elbow pin that creates the folding leverage.",
         "answer_line": "Straighten arm, bridge hard",
         "distractors": {
@@ -466,10 +475,11 @@
           "trap": [
             "Let it wrap, escape later"
           ]
-        }
+        },
+        "id": "262fa25d"
       },
       {
-        "question": "Why is the grip transition moment the most vulnerable point in the attacker's Gift Wrap sequence?",
+        "question": "Gift Wrap: why is their grip transition the best moment to bridge?",
         "answer": "During the grip transition, the attacker must release their wrist grip and reach under your tricep to secure the figure-four or bicep grip. For a brief moment, both of their hands are occupied with grip change rather than control—their base is temporarily compromised because they cannot post or adjust. This is the optimal window for an explosive bridge.",
         "answer_line": "Base is open, bridge now",
         "distractors": {
@@ -480,10 +490,11 @@
           "trap": [
             "Wait for full lock, then move"
           ]
-        }
+        },
+        "id": "ecbe3ae4"
       },
       {
-        "question": "Gift Wrap locked with their head past your far shoulder: what is your escape priority?",
+        "question": "Gift Wrap locked, head past your far shoulder: what do you do first?",
         "answer": "Once fully locked, stop fighting the arm grip and focus entirely on hip movement and base disruption. Bridge toward the attacker's posting leg to attack their base structure. Use any space created to shrimp and insert a knee between your bodies. The goal shifts from preventing the wrap to escaping the position entirely—recovering half guard or turtle.",
         "answer_line": "Attack base, bridge their post",
         "distractors": {
@@ -494,10 +505,11 @@
           "trap": [
             "Yank arm free with strength"
           ]
-        }
+        },
+        "id": "8d8f4a5e"
       },
       {
-        "question": "How does your far arm position under kesa gatame decide your Gift Wrap vulnerability?",
+        "question": "Kesa Gatame bottom: which far arm position lowers your Gift Wrap risk?",
         "answer": "If your far arm is relaxed at your side or extended toward the mat, the attacker has free access to your wrist for the wrap initiation. If your far arm frames on the attacker's hip, it blocks their reaching path. If your elbow is bent tight with hand near your chin, they cannot easily grip and thread. Arm positioning is the single biggest factor in Gift Wrap vulnerability.",
         "answer_line": "Frame hip, keep elbow tight",
         "distractors": {
@@ -508,7 +520,8 @@
           "trap": [
             "Post hand flat on the mat"
           ]
-        }
+        },
+        "id": "ea6e3256"
       }
     ],
     "training_progressions": [

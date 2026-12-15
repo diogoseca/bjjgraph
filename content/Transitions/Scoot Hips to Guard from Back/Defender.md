@@ -56,7 +56,7 @@ description: "Counter the hip scoot escape from back control. Learn to maintain 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that your opponent is initiating a hip scoot escape?",
+      "name": "Back Control: what earliest cue shows their hip scoot starting?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling small alternating shoulder movements against your chest as they begin walking their shoulders toward your feet. This shoulder walking motion precedes any visible hip movement and represents the initial phase of the escape before hooks are directly threatened. Responding at this stage with body adjustment is far easier than waiting for noticeable hip displacement."
@@ -64,7 +64,7 @@ description: "Counter the hip scoot escape from back control. Learn to maintain 
     },
     {
       "@type": "Question",
-      "name": "Your opponent clears your bottom hook during the scoot - what is your best immediate response?",
+      "name": "Back Control, they clear your bottom hook: what is your best move?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately transition to mount by driving your hips forward over their hip and establishing mount position before they can insert their knee for half guard. The moment between hook clearance and guard establishment is a brief window where mount is highly achievable. If mount is not available, re-insert the hook immediately or lock a body triangle with the remaining hook."
@@ -80,7 +80,7 @@ description: "Counter the hip scoot escape from back control. Learn to maintain 
     },
     {
       "@type": "Question",
-      "name": "When should you attack the neck instead of holding your hooks during their scoot escape?",
+      "name": "Back Control, they scoot: when do you attack the neck over hooks?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Attack the neck when your hooks are still secure and the opponent shifts their hands away from neck defense to initiate the scooting motion. This forces them to choose between continuing the escape with an undefended neck or aborting to re-establish neck defense. Never sacrifice hook position to chase the neck, as losing hooks during a choke attempt typically results in complete position loss."

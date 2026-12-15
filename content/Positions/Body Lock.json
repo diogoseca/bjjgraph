@@ -366,7 +366,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the most critical body connection point for maintaining body lock control?",
+        "question": "Body Lock, top: what is the most important body connection point?",
         "answer": "The chest-to-back connection is the most critical control point. Your chest must be pressed firmly against your opponent's back or upper torso, eliminating all space between bodies. This connection transfers your weight directly into their center of gravity and prevents them from creating frames, turning to face you, or establishing distance for escape. The locked hands become secondary insurance once proper chest connection is established.",
         "answer_line": "Chest-to-back connection",
         "distractors": {
@@ -377,10 +377,11 @@
           "trap": [
             "Lean back to create room"
           ]
-        }
+        },
+        "id": "a559c7ef"
       },
       {
-        "question": "They post hands on your hips to break your body lock—what adjustment do you make?",
+        "question": "Body Lock, they post hands on your hips: what adjustment do you make?",
         "answer": "Immediately increase forward hip pressure while maintaining your locked grip and chest connection. Drive your hips forward with progressive pressure to collapse their arm posts. If they successfully create distance, transition to a single leg or double leg entry before they can fully disengage. The key is not allowing them time to establish strong frames by attacking their structure before their posts become load-bearing.",
         "answer_line": "Drive forward, collapse posts",
         "distractors": {
@@ -391,10 +392,11 @@
           "trap": [
             "Step back to reset"
           ]
-        }
+        },
+        "id": "bc7fda3f"
       },
       {
-        "question": "Why must attacks be executed within 1-2 seconds of establishing the body lock?",
+        "question": "Body Lock: what happens to the position if you wait to attack?",
         "answer": "The body lock is an inherently transitional position that cannot be sustained indefinitely. Hesitation allows opponents to establish defensive measures including hand fighting to break your grip, lowering their base to resist throws, or positioning to sit to guard. The position's value lies in the immediate offensive pressure it creates - the dilemma of multiple threats that cannot all be defended. Delaying transforms a dominant control into a stalemate where the opponent has time to neutralize your advantages.",
         "answer_line": "Position decays without attack",
         "distractors": {
@@ -405,10 +407,11 @@
           "trap": [
             "Wait for better opening"
           ]
-        }
+        },
+        "id": "aa8da5c0"
       },
       {
-        "question": "What are the essential grip configurations for the body lock and when should each be used?",
+        "question": "Body Lock: which grip do you use for maximum power?",
         "answer": "The three primary grip configurations are: gable grip (palm-to-palm with fingers interlocked) which provides the strongest connection for mat returns and throws; rear naked choke grip (one hand gripping the opposite bicep with that arm securing the wrist) which allows quick transition to back control attacks; and butterfly grip (hands clasped with thumbs on top) which offers a balance of strength and transition ability. Use gable grip for immediate powerful finishes, RNC grip when anticipating back control, and butterfly grip when you need flexibility to adjust.",
         "answer_line": "Gable grip for max power",
         "distractors": {
@@ -419,7 +422,8 @@
           "trap": [
             "Cross grip on both wrists"
           ]
-        }
+        },
+        "id": "ea5d47c8"
       },
       {
         "question": "How should your head be positioned during body lock control and why?",
@@ -436,7 +440,7 @@
         }
       },
       {
-        "question": "They sit down to pull guard while you have the body lock—what is your response?",
+        "question": "Body Lock, they sit down to pull guard: what is your response?",
         "answer": "Follow their descent immediately while maintaining your locked grip and chest connection. As they sit, you have two high-percentage options: follow them into closed guard top position with your body lock intact to immediately begin passing, or use their downward movement to transition to back control by driving through them as they sit and inserting hooks. The critical error is releasing your grip as they sit, which allows them to establish guard with defensive frames. Keep driving forward pressure throughout their guard pull attempt.",
         "answer_line": "Follow down, keep grip locked",
         "distractors": {
@@ -447,10 +451,11 @@
           "trap": [
             "Release grip as they sit"
           ]
-        }
+        },
+        "id": "587e828d"
       },
       {
-        "question": "What stance fundamentals must be maintained throughout body lock control?",
+        "question": "Body Lock, top: what stance do you keep throughout?",
         "answer": "Maintain an athletic stance with knees bent, weight distributed through the balls of your feet, and center of gravity low. This stance provides a stable base resistant to counter throws while enabling explosive movement for your own throws, mat returns, and transitions. Standing too upright with straight legs compromises your base, reduces hip driving power, and limits your ability to react to opponent's defensive movements. Your stance should allow instant level changes in any direction.",
         "answer_line": "Low athletic stance, bent knees",
         "distractors": {
@@ -461,7 +466,8 @@
           "trap": [
             "Stand tall for reach advantage"
           ]
-        }
+        },
+        "id": "11ed2d7d"
       },
       {
         "question": "When should you break your grip during the body lock sequence?",
@@ -788,7 +794,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the most effective timing for preventing the body lock from being established?",
+        "question": "Body Lock, bottom: when is the best moment to stop it forming?",
         "answer": "The most effective defense occurs before the grip is locked - hand fight aggressively the moment you feel your opponent attempting to connect their hands around your torso. Prevention requires significantly less energy than escape. Position one or both hands inside their arms to create a wedge that blocks their hands from meeting. Once the grip is fully locked, breaking it becomes exponentially more difficult because you must overcome the combined strength of both their arms working as a unified structure.",
         "answer_line": "Hand fight before grip locks",
         "distractors": {
@@ -799,10 +805,11 @@
           "trap": [
             "Let hands lock, then escape"
           ]
-        }
+        },
+        "id": "0fd81b3f"
       },
       {
-        "question": "Your opponent has locked their grip and is driving forward hip pressure - how do you respond?",
+        "question": "Body Lock, bottom, they lock up and drive hips forward: what first?",
         "answer": "With forward pressure already established, prioritize base maintenance first: bend your knees deeply, widen your stance, and lower your center of gravity to resist being driven backward. If you can maintain base for 2-3 seconds while hand fighting, continue working for grip separation. If their pressure is overwhelming and you cannot maintain upright posture, sit to guard proactively with a controlled guard pull. Control your descent and immediately close your guard around their torso rather than waiting to be thrown into a worse position.",
         "answer_line": "Widen base, lower center first",
         "distractors": {
@@ -813,10 +820,11 @@
           "trap": [
             "Stand tall, brace with arms"
           ]
-        }
+        },
+        "id": "1829642f"
       },
       {
-        "question": "Why is turning to face your opponent a critical error when they have a locked body lock?",
+        "question": "Body Lock, defending: what happens when you turn to face them?",
         "answer": "Turning into the lock exposes your back immediately and actually assists your opponent's back take. When you turn, you rotate your hips toward them while they maintain their grip, which means their hands end up perfectly positioned across your centerline for optimal back control. Instead, create distance first by posting hands on their hips and driving them away, or create angles by explosive lateral movement. Only attempt to turn and face after you have successfully broken or significantly loosened their grip connection.",
         "answer_line": "Turning exposes back to takes",
         "distractors": {
@@ -827,10 +835,11 @@
           "trap": [
             "Turn in and shoot a takedown"
           ]
-        }
+        },
+        "id": "0058a0f3"
       },
       {
-        "question": "What base fundamentals help you resist throws and lifts from body lock bottom?",
+        "question": "Body Lock bottom: what base helps you resist throws and lifts?",
         "answer": "Maintain a wide stance with feet approximately shoulder-width apart or wider, with knees bent at least 30-45 degrees to lower your center of gravity. Keep your weight distributed through the balls of your feet to enable quick adjustments. Drive your hips toward the ground rather than allowing them to be lifted. If you feel a lift attempt, immediately hook one of their legs with your foot to prevent them from completing the throw. An upright stance with locked knees makes you easy to unbalance and lift.",
         "answer_line": "Wide stance, knees bent, hips down",
         "distractors": {
@@ -841,10 +850,11 @@
           "trap": [
             "Stand tall to avoid the lift"
           ]
-        }
+        },
+        "id": "107e5b2f"
       },
       {
-        "question": "How do you break a gable grip body lock using proper mechanics rather than arm strength alone?",
+        "question": "Body Lock, defending: how do you break the gable grip with technique?",
         "answer": "Target the thumb-side of their grip which is biomechanically the weakest point. Use both hands together against their single gripping arm, creating a two-on-one advantage. Combine this with explosive hip movement - drive your hips away while simultaneously attacking the grip. The hip movement adds momentum and whole-body power to the break. Rotate your torso while peeling their grip to add rotational force. Never try to simply pull their locked hands apart with arm strength alone, as their grip structure will always be stronger than your pulling strength.",
         "answer_line": "Attack thumb side with hip drive",
         "distractors": {
@@ -855,10 +865,11 @@
           "trap": [
             "Yank hands apart with strength"
           ]
-        }
+        },
+        "id": "b4ff3478"
       },
       {
-        "question": "Under a body lock, when should you sit to guard instead of fighting to stay standing?",
+        "question": "Body Lock, defending: when do you sit to guard instead of standing?",
         "answer": "Sit to guard when: your standing escapes have failed for 2-3 seconds, your posture is breaking backward under their pressure, you feel them beginning to lift for a throw, or when their grip is too strong to break before they execute an attack. The key is recognizing the point of no return and making a proactive choice. A controlled guard pull where you close your guard around their torso is far better than being thrown or mat-returned into a dominant position. However, if you can maintain strong base and their grip shows signs of weakening, continue fighting standing as guard recovery from body lock often leads to immediate passing pressure.",
         "answer_line": "When base fails 2-3 seconds",
         "distractors": {
@@ -869,10 +880,11 @@
           "trap": [
             "Never, always fight standing"
           ]
-        }
+        },
+        "id": "9cd56c01"
       },
       {
-        "question": "What hand fighting strategy should you use once opponent's grip is established?",
+        "question": "Body Lock, defending, grip locked: what do you do with your hands?",
         "answer": "Work to get at least one hand inside their lock to wedge between their arms and your body. This hand serves as a frame to create separation and prevents them from tightening their grip further. Use your other hand to attack the weakest point of their grip - typically where their fingers or thumb connect. Fight their grip continuously rather than making one attempt and stopping. Chain multiple grip break attempts together, attacking from different angles. Combine hand fighting with hip movement to add force to each breaking attempt rather than relying on arm strength in isolation.",
         "answer_line": "Wedge one hand in as a frame",
         "distractors": {
@@ -883,10 +895,11 @@
           "trap": [
             "Pull their arms in tighter"
           ]
-        }
+        },
+        "id": "20fc0599"
       },
       {
-        "question": "What is the correct response if you feel yourself being lifted for a suplex or throw?",
+        "question": "Body Lock, bottom, they lift you for a throw: what do you do first?",
         "answer": "Immediately hook one of their legs with your foot to prevent them from completing the lift - this removes their ability to generate lifting power from the ground. Simultaneously drive your hips toward the mat and make your body as heavy as possible. If the lift continues, tuck your chin to protect your neck and roll with the throw rather than fighting it, using the momentum to transition into guard as you land. The worst outcome is being lifted and thrown while rigid, potentially landing in a dominated position. The controlled fall into guard preserves your ability to continue defending.",
         "answer_line": "Hook their leg with your foot",
         "distractors": {
@@ -897,7 +910,8 @@
           "trap": [
             "Go rigid and fight the throw"
           ]
-        }
+        },
+        "id": "49df3e88"
       }
     ],
     "clips": [
@@ -913,7 +927,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structural configuration defines the body lock and distinguishes it from a generic clinch?",
+      "question": "Body Lock: what sets it apart from a generic clinch?",
       "answer": "The body lock is defined by both arms encircling the opponent's torso with the hands clasped together, forming a closed loop around their center of mass rather than gripping cloth, wrists, or a single limb. This locked ring converts two independent arms into a single unified structure, so the controlling player defends one connection point instead of two separate grips that could each be peeled off. Unlike an open clinch where every hand fights for its own attachment, the clasped hands make the connection far harder to strip, though not impossible. The result is a unified chest-to-torso attachment that fuses both players into one kinetic unit.",
       "answer_line": "Hands clasped around torso",
       "distractors": {
@@ -924,10 +938,11 @@
         "trap": [
           "Gripping cloth at the collar"
         ]
-      }
+      },
+      "id": "e4ded21d"
     },
     {
-      "question": "In the body lock, why is chest-to-torso contact the real control rather than the locked hands?",
+      "question": "Body Lock: what makes the control real beyond the locked hands?",
       "answer": "Once the hands are clasped, the loop is a boundary condition, but the actual force transfer happens through the chest pressed flat against the opponent's back or torso. This connection eliminates the air gap that a defender needs to insert frames, turn, or create distance, and it lets the controlling player load their body weight directly onto the opponent's spine and hips. The clasped hands become redundant insurance that simply prevents the ring from opening, while the compression does the controlling work. This is why an experienced player can maintain the position even with a relatively weak grip, and why the defender's escape must attack the chest connection, not just the hands.",
       "answer_line": "Chest compression transfers force",
       "distractors": {
@@ -938,7 +953,8 @@
         "trap": [
           "Lean back, let hands carry load"
         ]
-      }
+      },
+      "id": "a6f60afe"
     },
     {
       "question": "How does forward hip drive govern the balance of the position for both players?",

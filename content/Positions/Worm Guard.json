@@ -100,7 +100,7 @@
     ],
     "flashcards": [
       {
-        "question": "Why is driving forward pressure into an intact worm guard lapel wrap a strategic error?",
+        "question": "Worm Guard top: why is forward pressure into the lapel wrap an error?",
         "answer": "Forward pressure into an active lapel wrap creates perfect mechanical leverage for the bottom player to execute sweeps. The lapel acts as a lever that amplifies any forward weight commitment, converting your passing energy directly into sweep momentum. The correct approach is to first address and neutralize the lapel entanglement through systematic grip stripping or leg extraction before applying any forward pressure.",
         "answer_line": "Pressuring before lapel is cleared",
         "distractors": {
@@ -111,10 +111,11 @@
           "trap": [
             "Being too patient before driving"
           ]
-        }
+        },
+        "id": "2c2bb286"
       },
       {
-        "question": "How should you position your base and weight distribution when facing an established worm guard?",
+        "question": "Worm Guard top: how do you set your base and weight against it?",
         "answer": "Maintain a wide athletic base with hips back and weight distributed evenly between both legs. Keep your center of gravity low enough to resist off-balancing attempts but high enough to maintain mobility for grip fighting. Avoid narrow stances or excessive forward lean, as these create easy sweep targets. Your weight should never commit forward until the lapel control is completely neutralized.",
         "answer_line": "Wide base, hips back, low",
         "distractors": {
@@ -125,10 +126,11 @@
           "trap": [
             "Drive chest-first into the wrap"
           ]
-        }
+        },
+        "id": "cc2a2da7"
       },
       {
-        "question": "Their worm guard lapel is tight and they start rotating for a sweep—what adjustment do you make?",
+        "question": "Worm Guard top, tight lapel, they rotate to sweep: what do you do?",
         "answer": "Immediately establish control of their far side collar or far shoulder to counter-act the rotation. Drop your base lower and widen your stance to increase stability. If rotation continues, step in the direction of the rotation to neutralize their momentum rather than fighting against it. Consider temporarily disengaging to reset your position rather than fighting through an active sweep attempt.",
         "answer_line": "Control far side, widen base",
         "distractors": {
@@ -139,7 +141,8 @@
           "trap": [
             "Stand tall and resist the turn"
           ]
-        }
+        },
+        "id": "f23d6c90"
       },
       {
         "question": "Why is patience more important than speed when passing worm guard?",
@@ -156,7 +159,7 @@
         }
       },
       {
-        "question": "Passing worm guard, how do you sequence breaking the lapel wrap and their collar and sleeve grips?",
+        "question": "Passing Worm Guard: how do you sequence the lapel wrap and grips?",
         "answer": "Prioritize breaking one control system completely before addressing the other. Typically, start by either removing the lapel wrap or stripping the most threatening grip that's enabling their attacks. Attempting to address everything simultaneously divides your attention and allows them to maintain at least one strong control point. Once one system is cleared, the remaining grips become much easier to manage.",
         "answer_line": "Clear one control system fully",
         "distractors": {
@@ -167,10 +170,11 @@
           "trap": [
             "Chase the pass with grips still on"
           ]
-        }
+        },
+        "id": "53d16ad6"
       },
       {
-        "question": "Against a well-established worm guard, when should you disengage and reset instead of engaging?",
+        "question": "Worm Guard top, they have it set: when do you disengage and reset?",
         "answer": "Disengage and reset when you're caught in a sweep attempt you cannot counter, when the lapel control has been reinforced after a failed passing attempt, or when you find yourself in a stalemate burning excessive energy. However, complete disengagement allows them to reset and strengthen their guard structure. The ideal approach is maintaining engagement with strategic grips while systematically working through positional problems.",
         "answer_line": "Disengage when caught in sweep",
         "distractors": {
@@ -181,10 +185,11 @@
           "trap": [
             "Ride out sweeps you cannot stop"
           ]
-        }
+        },
+        "id": "5a9075bd"
       },
       {
-        "question": "How do you recognize that worm guard's lapel tension is broken enough to start passing?",
+        "question": "Worm Guard top: what tells you the lapel is broken enough to pass?",
         "answer": "The lapel tension is sufficiently broken when you can move your trapped leg freely without feeling the pulling resistance that creates off-balancing leverage. Visual indicators include the lapel hanging slack rather than taut, and your leg moving independently of their hip movements. At this point, traditional passes like leg drag or toreando become viable because the mechanical connection between their lapel control and your movement is severed.",
         "answer_line": "Leg moves free, lapel goes slack",
         "distractors": {
@@ -195,10 +200,11 @@
           "trap": [
             "Test it by driving forward hard"
           ]
-        }
+        },
+        "id": "d5512490"
       },
       {
-        "question": "What passing techniques are most effective once you've neutralized the lapel wrap?",
+        "question": "Worm Guard top, lapel wrap neutralized: which passes work best?",
         "answer": "Once lapel tension is broken, leg drag pass becomes highly effective as their compromised leg control creates easy access to drag the leg across their body. Toreando pass works well since they can no longer use the lapel to prevent lateral movement. Knee slice pass is viable if you can establish inside position before they re-establish control. The key is executing your chosen pass immediately before they can re-feed the lapel.",
         "answer_line": "Leg drag, toreando, knee slice",
         "distractors": {
@@ -209,7 +215,8 @@
           "trap": [
             "Wait and re-engage the lapel"
           ]
-        }
+        },
+        "id": "f2b7dcc4"
       }
     ],
     "decision_tree": [
@@ -503,7 +510,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the most critical element for maintaining worm guard retention against passing attempts?",
+        "question": "Worm Guard: what is the most critical thing for retention?",
         "answer": "Constant tension on the lapel wrap is the most critical element. The moment tension is lost, the entire mechanical advantage of worm guard disappears and the position degrades to a standard open guard. Maintain pulling pressure on the lapel throughout all movements and transitions. If tension loosens, immediately re-tighten or transition to an alternative guard before the opponent can capitalize on the momentary weakness.",
         "answer_line": "Constant tension on the lapel",
         "distractors": {
@@ -514,10 +521,11 @@
           "trap": [
             "Drop the wrap to chase a sweep"
           ]
-        }
+        },
+        "id": "23a32ed9"
       },
       {
-        "question": "How do you properly feed the lapel to establish the worm guard configuration?",
+        "question": "Worm Guard: how do you feed the lapel to get the setup?",
         "answer": "Pull ample lapel from the opponent's gi, feed it deep under their leg outside-to-inside, and wrap the free end around your shin or foot. The lapel must travel a complete path under their thigh rather than sitting shallow across the surface — shallow feeds create weak control that collapses under pressure. Practice extracting sufficient material and feeding at proper depth to create a tight, secure connection.",
         "distractors": {
           "plausible": [
@@ -528,10 +536,11 @@
             "Open your guard to dig two-handed"
           ]
         },
-        "answer_line": "Feed lapel deep, wrap the shin"
+        "answer_line": "Feed lapel deep, wrap the shin",
+        "id": "42e48c63"
       },
       {
-        "question": "In worm guard, your opponent closes distance for a smash pass—what adjustment do you make?",
+        "question": "Worm Guard, they close in for a smash pass: what do you do?",
         "answer": "Immediately engage your free leg to create frames against their hip or shoulder, pushing them back to optimal distance. If they continue advancing, extend your legs and use the lapel connection as a lever to off-balance them forward into a sweep opportunity. Never allow them to collapse distance without resistance, as close-range negates worm guard's off-balancing mechanics and enables smash passing sequences.",
         "answer_line": "Frame legs, push back to range",
         "distractors": {
@@ -542,7 +551,8 @@
           "trap": [
             "Let them close and bridge later"
           ]
-        }
+        },
+        "id": "6d6a60f1"
       },
       {
         "question": "Why is opposite side sleeve or pant control essential in worm guard?",
@@ -559,7 +569,7 @@
         }
       },
       {
-        "question": "In worm guard, how should you adjust your hip angle as they build passing pressure?",
+        "question": "Worm Guard, they build passing pressure: how do your hips move?",
         "answer": "Continuously adjust hip angles relative to the opponent to create off-balancing forces. Move hips perpendicular, at angles, or in circular motions to generate momentum for sweeps and keep them off-balance. Static hip positioning makes your sweeps predictable and allows opponents to anchor their base. Dynamic hip movement is what transforms worm guard from a stalling position into an attacking platform.",
         "answer_line": "Keep hips moving, never static",
         "distractors": {
@@ -570,10 +580,11 @@
           "trap": [
             "Flatten hips to conserve energy"
           ]
-        }
+        },
+        "id": "6f7e7217"
       },
       {
-        "question": "When should you transition away from worm guard to an alternative guard system?",
+        "question": "Worm Guard: when do you switch to another guard?",
         "answer": "Transition immediately when you recognize the lapel control is truly compromised rather than temporarily loosened. Signs include significant slack in the lapel, inability to generate off-balancing pressure, or feeling the opponent's leg moving independently of your control. Forcing a broken worm guard wastes energy and allows position advancement. Common transitions include spider guard, lasso guard, or De La Riva guard depending on the grips you can maintain.",
         "answer_line": "When lapel control is truly gone",
         "distractors": {
@@ -584,10 +595,11 @@
           "trap": [
             "Keep attacking off the slack grip"
           ]
-        }
+        },
+        "id": "fdddf712"
       },
       {
-        "question": "What grip endurance strategies help maintain worm guard effectiveness during extended exchanges?",
+        "question": "Worm Guard: how do you keep your grips going in long exchanges?",
         "answer": "Alternate between maximum tension when attacking and slightly reduced tension during neutral moments to prevent grip fatigue. Use your shin and foot to share the load rather than relying purely on hand strength. Train specific grip endurance exercises like dead hangs, farmer's carries, and gi pull-ups. During exchanges, if grip fatigue becomes critical, immediately transition to an alternative guard rather than fighting with compromised grips.",
         "answer_line": "Vary tension, share load with shin",
         "distractors": {
@@ -598,10 +610,11 @@
           "trap": [
             "Fight through fatigued grips"
           ]
-        }
+        },
+        "id": "307c6908"
       },
       {
-        "question": "How do you create sweep opportunities when the opponent maintains a stable, wide base?",
+        "question": "Worm Guard: how do you create sweeps against a stable, wide base?",
         "answer": "Use the lapel to keep off-balancing them in the direction their trapped leg cannot recover, chaining sweep threats until their base degrades. Create angles with hip movement that expose gaps in their base structure, and chain multiple threats together so their defensive reaction to one opens them to another. The key is persistent pressure that gradually forces them to narrow their base rather than relying on single explosive attempts.",
         "distractors": {
           "plausible": [
@@ -612,7 +625,8 @@
             "Ditch the lapel to gamble a sweep"
           ]
         },
-        "answer_line": "Chain threats to erode their base"
+        "answer_line": "Chain threats to erode their base",
+        "id": "3a88af9f"
       }
     ],
     "decision_tree": [
@@ -914,7 +928,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structural configuration defines the Worm Guard and distinguishes it from other open guards?",
+      "question": "Worm Guard: what setup sets it apart from other open guards?",
       "answer": "Worm Guard feeds the opponent's lapel under their own near leg, outside to inside, and wraps it around your shin or foot, forming a closed loop. This mechanical loop links their trapped leg directly to your leg, converting the gi itself into a rigid tether. Unlike spider, lasso, or De La Riva, where control runs through the bottom player's limbs alone, worm guard borrows the opponent's own garment as the primary anchor. This lapel-leg linkage is what makes the position gi-exclusive and impossible to replicate in no-gi.",
       "distractors": {
         "plausible": [
@@ -925,10 +939,11 @@
           "Feed the wrap loose and slack"
         ]
       },
-      "answer_line": "Lapel fed under leg onto your shin"
+      "answer_line": "Lapel fed under leg onto your shin",
+      "id": "522096ad"
     },
     {
-      "question": "Why is constant lapel tension the load-bearing element of worm guard for both players?",
+      "question": "Worm Guard: what happens to the loop if the lapel loses tension?",
       "answer": "The lapel wrap only immobilizes the trapped leg while pulled taut; any slack opens the loop and degrades worm guard into ordinary open guard. For the bottom player, maintaining that tension preserves the entire control mechanism, while for the top player, creating slack is the doorway to freeing the leg and passing. This is why tension is the single variable both athletes fight over above all others — the position effectively lives or dies on whether the lapel stays tight around the trapped leg and the wrapping shin.",
       "distractors": {
         "plausible": [
@@ -939,7 +954,8 @@
           "Loosen briefly to save energy"
         ]
       },
-      "answer_line": "Slack collapses the whole loop"
+      "answer_line": "Slack collapses the whole loop",
+      "id": "9af59827"
     },
     {
       "question": "How does the lapel-leg linkage act as a lever to compromise the top player's base?",

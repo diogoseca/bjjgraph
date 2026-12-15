@@ -56,7 +56,7 @@ description: "How to defend against Inside Position Recovery in BJJ. Maintain le
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that your opponent is attempting Inside Position Recovery?",
+      "name": "Leg Drag, top: what's the earliest cue they're starting to recover?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is when they place their far-side forearm against your shoulder or neck to establish a frame. This is the prerequisite for their entire escape sequence—without this frame, they cannot generate the hip escape needed for leg extraction. Responding at this stage is far more effective than waiting for the hip movement or leg extraction."
@@ -64,7 +64,7 @@ description: "How to defend against Inside Position Recovery in BJJ. Maintain le
     },
     {
       "@type": "Question",
-      "name": "They create hip angle but haven't freed the leg from your leg drag. What is your best response?",
+      "name": "Leg Drag, top, they get an angle but the leg is stuck: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Backstep to follow their hip movement while maintaining tight leg control, re-angling your position to close the space they created. Simultaneously increase your crossface or shoulder pressure to prevent them from continuing the extraction. If the angle is too great, abandon the leg drag and immediately consolidate to side control with a strong crossface before they can insert hooks."
@@ -72,7 +72,7 @@ description: "How to defend against Inside Position Recovery in BJJ. Maintain le
     },
     {
       "@type": "Question",
-      "name": "Why is advancing position better than fighting statically against their frames from leg drag?",
+      "name": "Leg Drag, top: why advance instead of fighting their frames?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Fighting statically against frames becomes an energy war that you will eventually lose because the bottom player can generate structural force through skeletal alignment while you must use muscular effort to resist. Advancing position changes the problem entirely—instead of holding them down, you threaten new attacks that force them to abandon their recovery sequence and address the new threat."
@@ -80,7 +80,7 @@ description: "How to defend against Inside Position Recovery in BJJ. Maintain le
     },
     {
       "@type": "Question",
-      "name": "Your opponent frees their trapped leg and is about to insert a butterfly hook—what can you still do?",
+      "name": "Leg Drag, top: they free the leg for a butterfly hook: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You have a narrow window to prevent the hook by immediately pinning their freed leg to the mat with your near knee or shin, then driving your weight forward to consolidate side control. Alternatively, if you can control their upper body with a strong crossface, you can attempt to backstep around their hook attempt and re-establish a passing position from headquarters."
@@ -88,7 +88,7 @@ description: "How to defend against Inside Position Recovery in BJJ. Maintain le
     },
     {
       "@type": "Question",
-      "name": "How do you balance holding leg drag control against advancing to side control?",
+      "name": "Leg Drag, top: how do you balance holding it against advancing?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Leg drag is inherently transitional and should not be held longer than necessary. If your opponent is actively working recovery, you should be advancing rather than maintaining. The decision point is when they establish a frame—if you can collapse the frame with pressure, maintain the drag. If they create any hip angle, immediately transition to side control consolidation rather than fighting a losing battle for leg control."

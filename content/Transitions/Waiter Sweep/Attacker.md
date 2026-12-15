@@ -68,7 +68,7 @@ description: "Waiter Sweep (attacker): Bring the shoulder under the hip while co
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Waiter Sweep (bottom): Where should your shoulder go to establish deep half?",
+      "name": "Waiter Sweep: where does your shoulder go to get deep half?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Bring the shoulder under the hip while controlling the leg and protecting the exposed arm."
@@ -76,7 +76,7 @@ description: "Waiter Sweep (attacker): Bring the shoulder under the hip while co
     },
     {
       "@type": "Question",
-      "name": "Waiter Sweep (bottom): Why shift the opponent's weight before lifting the leg?",
+      "name": "Waiter Sweep: why shift their weight before lifting the leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Shift the opponent's weight enough to make the controlled leg available for elevation."
@@ -92,7 +92,7 @@ description: "Waiter Sweep (attacker): Bring the shoulder under the hip while co
     },
     {
       "@type": "Question",
-      "name": "Waiter Sweep (bottom): In the gi version, which grip captures the posting arm?",
+      "name": "Waiter Sweep, gi: which grip captures the posting arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use an appropriate sleeve grip in gi or a suitable arm connection without assuming the same grip exists in no-gi."
@@ -108,7 +108,7 @@ description: "Waiter Sweep (attacker): Bring the shoulder under the hip while co
     },
     {
       "@type": "Question",
-      "name": "Waiter Sweep (bottom): You come on top with a leg still caught. What next?",
+      "name": "Waiter Sweep, you come up on top, leg still caught: what next?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Follow the hips to a stable top position; pass the remaining leg only if that separate opening exists."

@@ -14,6 +14,8 @@ import math
 import re
 from collections import Counter
 
+from _wire_links import link_pairs
+
 VERSION = 1
 PRODUCER_VERSION = "mdp-metadata-1"
 ROLES = ("top", "bottom")
@@ -313,7 +315,9 @@ class Projection:
             if not one_way:
                 self.adj[b].append(a)
 
-        for link in self.wire.get("links", []):
+        # The emitted wire carries `linkRuns` since ROOM1 (v1.373.0); link_pairs decodes them to the same pairs, in
+        # order, and passes a fixture's `links` through (scripts/_wire_links.py).
+        for link in link_pairs(self.wire, missing=[]):
             if not isinstance(link, list) or len(link) < 2 or any(not isinstance(i, int) or isinstance(i, bool) or not 0 <= i < len(self.src) for i in link[:2]):
                 raise ValueError("invalid-wire-link")
             a, b = (self.src[i] for i in link[:2])

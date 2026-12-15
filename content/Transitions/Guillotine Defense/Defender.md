@@ -56,7 +56,7 @@ description: "How to maintain your guillotine choke against defensive escape att
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most dangerous moment for the guillotine attacker during the defender's escape sequence?",
+      "name": "Guillotine attacker: when in their escape are you most at risk?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most dangerous moment is when the defender begins circling toward the choking arm side with forward shoulder pressure. This is the final phase before head extraction, and if the attacker does not adjust their angle or switch grips at this point, the escape will succeed within seconds. The attacker must either follow the circling motion to maintain alignment, switch to a high-elbow configuration that is harder to circle out of, or pull guard to add leg leverage before the structural breakdown is complete."
@@ -64,7 +64,7 @@ description: "How to maintain your guillotine choke against defensive escape att
     },
     {
       "@type": "Question",
-      "name": "When the defender creates hip distance, why is pulling guard key for the guillotine attacker?",
+      "name": "Guillotine, they create hip distance: what does pulling guard restore?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Pulling guard restores the attacker's hip connection to the defender's body, re-establishing the body-as-fulcrum leverage that makes the guillotine mechanically sound. Without hip connection, the choke relies solely on arm strength which is insufficient against a properly framed defense. Closed guard also prevents the defender from completing the circling motion that breaks the choke's structural alignment, and hip elevation from guard adds upward force that drives the forearm deeper into the defender's neck."
@@ -72,7 +72,7 @@ description: "How to maintain your guillotine choke against defensive escape att
     },
     {
       "@type": "Question",
-      "name": "When should the guillotine attacker abandon the choke and transition to alternative attacks?",
+      "name": "Guillotine, bottom: when should you abandon the choke?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The attacker should abandon the guillotine when the defender has extracted their head past the forearm fulcrum point, when the defender has established rigid upright posture from top position with the attacker's guard open, or when the attacker's arms are significantly fatigued from sustained squeezing. Holding a dead guillotine from bottom is particularly dangerous as it invites the Von Flue choke and prevents effective guard retention. Better alternatives include transitioning to closed guard, working for underhooks, or switching to anaconda or darce grips if the arm position allows."
@@ -80,7 +80,7 @@ description: "How to maintain your guillotine choke against defensive escape att
     },
     {
       "@type": "Question",
-      "name": "How does the arm-in guillotine transition help counter the defender's primary frame?",
+      "name": "Guillotine: how does going arm-in beat their main frame?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The defender's primary frame involves inserting their near-side hand between their neck and the attacker's forearm. By transitioning to an arm-in guillotine, the attacker traps this defending arm inside the choke, removing the very tool the defender uses to control the fulcrum point. This forces the defender to switch to a completely different escape strategy (circling away from the trapped arm side rather than toward the choking arm side), and many defenders are not prepared for this mid-escape variation change, creating a window for the finish."

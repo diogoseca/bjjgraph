@@ -457,7 +457,7 @@
     ],
     "flashcards": [
       {
-        "question": "What early cues show a toreando rather than a knee cut is coming from headquarters?",
+        "question": "Headquarters, defending: what early cues show a toreando coming?",
         "answer": "The key differentiator is the grip transition from single-leg headquarters control to bilateral grips on both legs at the knee line. The passer's weight shifts upward and backward to create upright posture for lateral movement rather than driving forward for a knee cut. You will feel downward pressure on both legs simultaneously as the passer attempts to flatten your hips, and their head lifts away from your centerline rather than driving across it. A knee cut setup drives the passer's shoulder forward into crossface position, while a toreando setup pulls the passer's upper body away.",
         "answer_line": "Bilateral grips, upright weight",
         "distractors": {
@@ -468,10 +468,11 @@
           "trap": [
             "Watch hip movement, ignore grips"
           ]
-        }
+        },
+        "id": "acc6999e"
       },
       {
-        "question": "They have both your knees gripped and push laterally — your immediate defensive response?",
+        "question": "Headquarters, they grip both knees and push sideways: what do you do?",
         "answer": "Hip escape toward the passing direction, not away from it, while inserting your near knee between your bodies to intercept the passer's lateral path. Your hips must follow the passer's movement to close the gap and catch their trailing leg for half guard. Simultaneously, fight to break or weaken at least one grip by cupping the passer's wrist and peeling their hand off your knee. If you can break the near-side grip, retract that leg immediately and establish a knee shield to arrest the passing motion.",
         "answer_line": "Hip escape toward the pass",
         "distractors": {
@@ -482,10 +483,11 @@
           "trap": [
             "Hip escape away from the pressure"
           ]
-        }
+        },
+        "id": "3f559a96"
       },
       {
-        "question": "Why does pushing the passer away with feet on hips sometimes backfire against the Toreando?",
+        "question": "Toreando, defending: why does pushing with feet on hips backfire?",
         "answer": "Feet on hips with straight legs is exactly the position the toreando exploits because it gives the passer bilateral grip access at the extended knees or ankles and creates maximum lever arm for lateral redirection. The distance created by the push helps the speed pass rather than hindering it. This is the fundamental defensive paradox of the toreando from headquarters: the distance-creation strategies that defend against pressure passes actually enable speed passes. The correct response to a recognized toreando setup is leg retraction with knees to chest rather than leg extension with feet on hips.",
         "answer_line": "It gives bilateral grip access",
         "distractors": {
@@ -496,10 +498,11 @@
           "trap": [
             "Push harder to create more space"
           ]
-        }
+        },
+        "id": "27ca7c4e"
       },
       {
-        "question": "They cleared your legs with the toreando but have no crossface yet — how do you defend?",
+        "question": "Headquarters, legs cleared, no crossface yet: what do you do first?",
         "answer": "Immediately frame with your near forearm across the passer's neck and shoulder to prevent the crossface from being established, while simultaneously hip escaping to create enough space to insert your near knee for guard recovery. This narrow window between leg clearance and crossface establishment is your last realistic opportunity to prevent full side control consolidation. If you focus only on your legs at this point, the crossface will pin you flat and make all subsequent recovery attempts dramatically harder. Upper body frame defense takes absolute priority over leg recovery in this critical moment.",
         "answer_line": "Frame arm across neck first",
         "distractors": {
@@ -510,7 +513,8 @@
           "trap": [
             "Focus on retracting your legs"
           ]
-        }
+        },
+        "id": "71b3612e"
       }
     ],
     "training_progressions": [

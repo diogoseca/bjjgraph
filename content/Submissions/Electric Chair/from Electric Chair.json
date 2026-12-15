@@ -345,7 +345,7 @@
         }
       },
       {
-        "question": "What three control points must be established before initiating the Electric Chair?",
+        "question": "Electric Chair: which three control points do you set up first?",
         "answer": "The three essential control points are: first, a tight lockdown figure-four on the opponent's trapped leg with ankles crossed and heel pulling down on their thigh; second, a deep underhook reaching across the opponent's back to their far lat or belt area for extension leverage; third, capture of the opponent's near ankle or foot with the free hand to direct the splitting force. All three must be simultaneously maintained throughout the finishing sequence.",
         "answer_line": "Lockdown, underhook, ankle grip",
         "distractors": {
@@ -356,7 +356,8 @@
           "trap": [
             "Release lockdown to grab ankle"
           ]
-        }
+        },
+        "id": "900b2130"
       },
       {
         "question": "When does the Electric Chair become effectively inescapable for the defender?",
@@ -444,7 +445,7 @@
         }
       },
       {
-        "question": "What conditions must exist before you can attempt the Electric Chair?",
+        "question": "Electric Chair: what must you have before you attempt the finish?",
         "answer": "Three conditions must be met: a secure lockdown with no slack in the figure-four configuration, a deep underhook reaching across the opponent's back to their far lat or belt, and control of the opponent's near ankle with your far hand. Additionally, your hips should be angled approximately 45 degrees to create perpendicular splitting force. Attempting the finish without any of these components reduces effectiveness dramatically.",
         "answer_line": "Lockdown, underhook, ankle grip",
         "distractors": {
@@ -455,7 +456,8 @@
           "trap": [
             "Attempt without hip angle set"
           ]
-        }
+        },
+        "id": "b15de3d6"
       },
       {
         "question": "What is the critical mechanical detail that makes the Electric Chair effective?",

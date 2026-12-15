@@ -186,7 +186,7 @@
     ],
     "flashcards": [
       {
-        "question": "Carni defense: what does a high leg clearing your head beside an overhook threaten?",
+        "question": "Carni, high leg over your head plus overhook: what does it threaten?",
         "answer": "A leg clearing the head with an overhook is an upper-body trap, even if a butterfly hook remains below.",
         "answer_line": "A shoulder and upper-arm clamp",
         "distractors": {
@@ -197,10 +197,11 @@
           "trap": [
             "Straight elbow over their hips"
           ]
-        }
+        },
+        "id": "84953ad0"
       },
       {
-        "question": "Carni defense: before triceps control is set, which arm habit limits the attacker's lever?",
+        "question": "Carni, before triceps control: which arm habit limits their lever?",
         "answer": "Avoid reaching away while the opponent sets the triceps control.",
         "answer_line": "Keep the elbow close to your body",
         "distractors": {
@@ -211,10 +212,11 @@
           "trap": [
             "Post the hand beyond their shoulder"
           ]
-        }
+        },
+        "id": "df01aa32"
       },
       {
-        "question": "Carni defense: how can you deny the turn before the shoulder clamp is secure?",
+        "question": "Carni defense: how do you stop the turn before the shoulder clamp?",
         "answer": "Maintain a balanced base and a safe inside frame before the shoulder becomes clamped.",
         "answer_line": "Maintain base and an inside frame",
         "distractors": {
@@ -225,10 +227,11 @@
           "trap": [
             "Pull shoulder through the high leg"
           ]
-        }
+        },
+        "id": "237cfe7c"
       },
       {
-        "question": "Carni defense: what should you obtain before moving your hips past the guard?",
+        "question": "Carni: what do you get before moving your hips past the guard?",
         "answer": "Create slack around the shoulder and elbow before moving the hips past the legs.",
         "answer_line": "Slack around shoulder and elbow",
         "distractors": {
@@ -239,10 +242,11 @@
           "trap": [
             "Far-knee grip, arm still trapped"
           ]
-        }
+        },
+        "id": "18478fd2"
       },
       {
-        "question": "Carni defense: why is a forward roll unsafe when both wrist and triceps are fixed?",
+        "question": "Carni defense, wrist and triceps fixed: why is a forward roll unsafe?",
         "answer": "Do not force a forward roll when the triceps and wrist are fixed; tap if pressure has already engaged.",
         "answer_line": "Body rotation loads a fixed shoulder",
         "distractors": {
@@ -253,7 +257,8 @@
           "trap": [
             "The high leg lifts as you roll"
           ]
-        }
+        },
+        "id": "211ece01"
       },
       {
         "question": "Carni defense: when can you rebuild head and chest posture?",
@@ -270,7 +275,7 @@
         }
       },
       {
-        "question": "Carni defense: which early connection lets the guard player bring your shoulder into the attack?",
+        "question": "Carni, defending: what early setup lets them bring your shoulder in?",
         "answer": "The guard player has a high leg and an overhook-side shoulder connection.",
         "answer_line": "An overhook with a high guard leg",
         "distractors": {
@@ -281,10 +286,11 @@
           "trap": [
             "Head pull with shoulders outside"
           ]
-        }
+        },
+        "id": "643bd698"
       },
       {
-        "question": "Carni defense: why does a remaining butterfly hook not make this a leg-lock attack?",
+        "question": "Carni defense, butterfly hook still in: why is this not a leg lock?",
         "answer": "The demonstration shows the configuration from Z guard through Jersey. The legs help anchor the upper body, but the submission target is the shoulder; a calf slicer, heel hook, or kneebar requires a separate lower-body capture.",
         "answer_line": "Wrist and triceps fix the shoulder",
         "distractors": {
@@ -295,7 +301,8 @@
           "trap": [
             "Clearing the low hook frees the arm"
           ]
-        }
+        },
+        "id": "b82d7b81"
       }
     ],
     "clips": [
@@ -479,7 +486,7 @@
     ],
     "flashcards": [
       {
-        "question": "Carni attack: what should your guard and shoulder connection do before the high leg moves?",
+        "question": "Carni, bottom: what do guard and shoulder connection do to them first?",
         "answer": "Use the guard and shoulder connection to bring the opponent close before moving the high leg.",
         "answer_line": "Bring their upper body close",
         "distractors": {
@@ -490,10 +497,11 @@
           "trap": [
             "Straighten leg toward a distant head"
           ]
-        }
+        },
+        "id": "e4dd72fa"
       },
       {
-        "question": "Carni attack: what helps manage the head-side space as your leg clears?",
+        "question": "Carni, as your leg clears: what manages the head-side space?",
         "answer": "Manage the shoulder and neck line with a forearm frame as the leg clears the head.",
         "answer_line": "Forearm along shoulder and neck",
         "distractors": {
@@ -504,7 +512,8 @@
           "trap": [
             "Push chest on a long, collapsing arm"
           ]
-        }
+        },
+        "id": "b745f1c0"
       },
       {
         "question": "Carni attack: how do you anchor after the leg clears the head?",
@@ -521,7 +530,7 @@
         }
       },
       {
-        "question": "Carni attack: where does your hand close to stop the isolated elbow sliding away?",
+        "question": "Carni, bottom: where does your hand close to trap their elbow?",
         "answer": "Use the triceps grip to keep the isolated upper arm connected while establishing the shoulder clamp. The opponent must not freely withdraw or roll that arm.",
         "answer_line": "Around the back of their upper arm",
         "distractors": {
@@ -532,7 +541,8 @@
           "trap": [
             "On your knee, their elbow free"
           ]
-        }
+        },
+        "id": "1ea1ae4b"
       },
       {
         "question": "Carni attack: what should be held before adding shoulder pressure?",
@@ -563,7 +573,7 @@
         }
       },
       {
-        "question": "Carni attack: which upper-body attachment accompanies the high guard leg at entry?",
+        "question": "Carni, bottom: which upper-body connection goes with the high leg?",
         "answer": "The guard player has a high leg and an overhook-side shoulder connection.",
         "answer_line": "An overhook-side shoulder connection",
         "distractors": {
@@ -574,10 +584,11 @@
           "trap": [
             "Two-hand head tie, no arm captured"
           ]
-        }
+        },
+        "id": "3a64cf92"
       },
       {
-        "question": "Carni attack: what new capture would a switch to a calf slicer require?",
+        "question": "Carni, switching to a calf slicer: what new capture do you need?",
         "answer": "The demonstration shows the configuration from Z guard through Jersey. The legs help anchor the upper body, but the submission target is the shoulder; a calf slicer, heel hook, or kneebar requires a separate lower-body capture.",
         "answer_line": "Bent-leg capture over a fulcrum",
         "distractors": {
@@ -588,7 +599,8 @@
           "trap": [
             "Turn further around that shoulder"
           ]
-        }
+        },
+        "id": "7c9beeae"
       }
     ],
     "clips": [

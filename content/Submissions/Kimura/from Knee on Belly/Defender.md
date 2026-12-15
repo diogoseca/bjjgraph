@@ -56,7 +56,7 @@ description: "Defend the Kimura from Knee on Belly in BJJ. Recognition cues, gri
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that a Kimura from KOB is being set up?",
+      "name": "Knee on Belly, defending: what is the earliest cue of a Kimura setup?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the attacker releasing their far-side pants or belt grip while maintaining KOB pressure. This frees their hand for the wrist capture. Additional cues include the attacker's eyes shifting toward your far arm and increased knee pressure designed to provoke a pushing reaction. Recognizing the setup before the grip is captured is the highest-percentage defense because prevention is far easier than escape."
@@ -72,7 +72,7 @@ description: "Defend the Kimura from Knee on Belly in BJJ. Recognition cues, gri
     },
     {
       "@type": "Question",
-      "name": "Why is pushing the knee with extended arms the worst defensive response to KOB pressure?",
+      "name": "Kimura from Knee on Belly, defending: why is pushing the knee worst?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Extended arms are the exact target the attacker needs for the kimura. Pushing against the knee with hands exposes the far arm for figure-four capture and creates a straight-line path for the attacker's grip. This response also wastes energy without creating escape angles because it fights pressure vertically rather than creating lateral hip movement. The correct response is to frame with elbows tight while shrimping."

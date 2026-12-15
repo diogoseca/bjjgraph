@@ -56,7 +56,7 @@ description: "Complete defensive guide for stopping the knee slice pass from kne
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the earliest recognition cues that a knee slice from knee shield is being initiated?",
+      "name": "Knee Slice, defending: what is the first sign they are starting it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cues are the passer angling their body to approximately 45 degrees (no longer square to you) and reaching for your knee shield ankle with their free hand. The body angle change is the first indicator because it shifts their force vector from the shield's strong axis to its weak axis. Secondary cues include increased crossface pressure, the passer's knee positioning at your hip crease, and their free leg posting wide for base. Recognizing these cues early gives you a 1-2 second defensive window before the pass reaches its critical phase."
@@ -64,7 +64,7 @@ description: "Complete defensive guide for stopping the knee slice pass from kne
     },
     {
       "@type": "Question",
-      "name": "They control your shield-leg ankle and angle for the knee slice: what is your response?",
+      "name": "Knee Slice, they grip your shield ankle and angle in: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately use your far hand to strip or peel their ankle grip while simultaneously framing on their bicep with your near arm to prevent crossface establishment. Hip escape away to create distance and re-angle your shield. If you cannot strip the ankle grip, transition your defensive priority to preventing the crossface—without both controls, the pass cannot succeed. If both grips are established, begin transitioning to deep half guard or another alternative guard rather than fighting a losing battle for shield retention."
@@ -72,7 +72,7 @@ description: "Complete defensive guide for stopping the knee slice pass from kne
     },
     {
       "@type": "Question",
-      "name": "When is the optimal moment to attempt a counter sweep against the knee slice?",
+      "name": "Knee Slice, defending: when do you time your counter sweep?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal sweep window is during the passer's forward weight commitment as they drive their knee across your thigh. At this moment, their weight is shifted over their passing knee and their base is narrowed, making them maximally vulnerable to the underhook sweep or hip bump reversal. The key is timing—attempting the sweep too early (before they commit) allows them to post and recover, while too late (after the knee has cleared) means they have already passed. The sweet spot is when you feel their chest pressure increase and their posting leg lifts or lightens."
@@ -80,7 +80,7 @@ description: "Complete defensive guide for stopping the knee slice pass from kne
     },
     {
       "@type": "Question",
-      "name": "Your knee shield is partly collapsed and unrecoverable: how do you transition your defense?",
+      "name": "Knee Slice, your knee shield is lost: how do you switch defenses?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the knee shield is partially collapsed, immediately evaluate whether deep half guard entry is available by checking if you can get your head underneath their chest as they drive forward. If deep half is not available, use a strong hip escape combined with both hands framing on their shoulder to create enough space to either recover closed guard by inserting your bottom leg across their hips, or establish butterfly guard by inserting a hook under their thigh. The critical principle is to never fight to maintain a compromised structure—transition to a functional alternative guard immediately."

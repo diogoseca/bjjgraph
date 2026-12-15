@@ -74,7 +74,7 @@ description: "Master the attacker perspective for Technical Stand Up from Open G
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the optimal timing window for initiating a technical stand up from open guard?",
+      "name": "Technical Stand Up from open guard: when do you start it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal timing is immediately after creating distance with your leg frames, when your opponent is momentarily retreating or resetting their grips. The worst time is when they are actively advancing with forward pressure or have established controlling grips. Look for the moment between their passing attempts when they are recalibrating, as this provides the largest window before they can react to your initial posting movement."
@@ -82,7 +82,7 @@ description: "Master the attacker perspective for Technical Stand Up from Open G
     },
     {
       "@type": "Question",
-      "name": "Why must at least one foot remain on the opponent's body throughout most of the stand-up sequence?",
+      "name": "Technical Stand Up: what does the foot on their body give you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The foot on the opponent's hip or knee serves as your primary distance control mechanism during the transition. Without it, the opponent can immediately close the gap and re-engage before you complete standing, resulting in a scramble from a compromised position. The foot frame also provides pushing force that aids your hip elevation and gives you sensory feedback about the opponent's forward movement or shot attempts."
@@ -90,7 +90,7 @@ description: "Master the attacker perspective for Technical Stand Up from Open G
     },
     {
       "@type": "Question",
-      "name": "Your opponent grabs your near-side ankle as you begin elevating your hips - how do you respond?",
+      "name": "Technical Stand Up, they grab your ankle as you lift hips: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Circle your ankle outward in a small rotational motion to break the grip, as straight pulling against a grip is much weaker than rotational breaking. If the grip persists, use your free foot to push on their gripping-side shoulder to create separation, or apply pressure to their wrist to force a release. Never continue the stand-up with a controlled ankle, as your opponent will use it to run the pipe or initiate a single leg entry."
@@ -98,7 +98,7 @@ description: "Master the attacker perspective for Technical Stand Up from Open G
     },
     {
       "@type": "Question",
-      "name": "In the technical stand up, how does posting too far back differ from correct posting distance?",
+      "name": "Technical Stand Up: where should your posting hand land behind you?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the posting hand is too far behind your body, the distance between your hand and feet creates a flat, weak tripod that requires more muscular effort to elevate the hips and generates less upward force. The correct posting distance is approximately six inches directly behind your hip, which creates a steep, powerful tripod angle. This close posting position allows your arm to act as a strong piston that drives your hips up efficiently rather than supporting your weight at a mechanical disadvantage."
@@ -106,7 +106,7 @@ description: "Master the attacker perspective for Technical Stand Up from Open G
     },
     {
       "@type": "Question",
-      "name": "How does the presence of a credible technical stand-up threat improve your overall open guard game?",
+      "name": "Open Guard: what does a real stand-up threat force them to do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When your opponent knows you can and will stand up, they must maintain engagement and forward pressure rather than backing away to reset or disengage. This committed forward pressure paradoxically creates better conditions for sweeps like butterfly hooks, collar drags, and scissor sweeps that exploit forward momentum. The stand-up threat forces opponents to address your hip movement, which opens up angle-based attacks and creates a strategic dilemma where stopping your stand-up exposes them to guard attacks."
@@ -114,7 +114,7 @@ description: "Master the attacker perspective for Technical Stand Up from Open G
     },
     {
       "@type": "Question",
-      "name": "What are the key grip management priorities before initiating the stand-up in gi versus no-gi?",
+      "name": "Technical Stand Up in gi: which grips do you handle before standing?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In gi, you must strip or neutralize the opponent's collar and sleeve grips before standing, as these grips give them tremendous pulling power to drag you back down or redirect you into a snap-down. Maintaining your own collar grip during the stand-up provides distance control. In no-gi, the primary concern is preventing wrist and ankle grips. Without gi friction, you can push off the opponent's body more effectively with your feet, but their underhooks become more dangerous as you approach standing because they facilitate body lock takedowns."

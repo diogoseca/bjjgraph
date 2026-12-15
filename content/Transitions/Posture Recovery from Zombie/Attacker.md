@@ -68,7 +68,7 @@ description: "Posture Recovery from Zombie (attacker): Keep a useful forearm bet
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Posture Recovery from Zombie (top): What should block their hand-clearing path early?",
+      "name": "Zombie top: what should block their hand-clearing path early?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep a useful forearm between the bodies so the free hand cannot easily lift yours outside into New York."
@@ -76,7 +76,7 @@ description: "Posture Recovery from Zombie (attacker): Keep a useful forearm bet
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery from Zombie (top): How should the hand return to the inside?",
+      "name": "Zombie, top, posture recovery: how does the hand return to the inside?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Recover hand and elbow together through available space, rather than leaving the wrist exposed outside a fixed elbow."
@@ -84,7 +84,7 @@ description: "Posture Recovery from Zombie (attacker): Keep a useful forearm bet
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery from Zombie (top): What should you do if the shoulder is already locked?",
+      "name": "Zombie, top, shoulder already locked: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Early pummel defense requires free movement; when a shoulder lock is loaded, signal and obtain release before trying to posture."
@@ -92,7 +92,7 @@ description: "Posture Recovery from Zombie (attacker): Keep a useful forearm bet
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery from Zombie (top): Where should the high-leg connection loosen?",
+      "name": "Zombie top: where should the high-leg connection loosen?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Open space at the high-leg connection while keeping head and arm aligned, then recover posture through the slack."
@@ -100,7 +100,7 @@ description: "Posture Recovery from Zombie (attacker): Keep a useful forearm bet
     },
     {
       "@type": "Question",
-      "name": "Posture Recovery from Zombie (top): When should you withdraw a captured shoulder?",
+      "name": "Zombie top: when should you withdraw a captured shoulder?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use the slack to retrieve shoulder and elbow before lifting upright, rather than dragging an arm through the enclosure."
@@ -108,7 +108,7 @@ description: "Posture Recovery from Zombie (attacker): Keep a useful forearm bet
     },
     {
       "@type": "Question",
-      "name": "Zombie posture recovery (top): Chest up, their knees still inside: what have you regained?",
+      "name": "Zombie top, chest up, their knees inside: what have you regained?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "With the upper-body enclosure cleared, you can face the guard from a stable posture; the remaining legs still need assessment."

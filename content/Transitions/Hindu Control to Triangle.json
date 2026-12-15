@@ -174,7 +174,7 @@
     ],
     "flashcards": [
       {
-        "question": "Hindu Control to Triangle: what does confirm hindu control require?",
+        "question": "Hindu Control to Triangle: what do you hold at the start?",
         "answer": "Begin as the bottom Hindu Control holder with the leg-in head enclosure established.",
         "answer_line": "Bottom holds the leg-in enclosure",
         "distractors": {
@@ -185,10 +185,11 @@
           "trap": [
             "A rear seatbelt with both hooks"
           ]
-        }
+        },
+        "id": "79515df1"
       },
       {
-        "question": "Hindu Control to Triangle: what does unload the neck require?",
+        "question": "Hindu Control to Triangle: when do you release the neck pressure?",
         "answer": "Remove finishing pressure before changing the head-and-leg arrangement.",
         "answer_line": "Pressure released before exchange",
         "distractors": {
@@ -199,10 +200,11 @@
           "trap": [
             "A neck twist through resistance"
           ]
-        }
+        },
+        "id": "ca6ada73"
       },
       {
-        "question": "Hindu Control to Triangle: what does keep the exchange controlled require?",
+        "question": "Hindu Control to Triangle: how do you support the raised knee?",
         "answer": "Support the raised knee through the hip angle as the enclosure changes.",
         "answer_line": "Hip angle supports the raised knee",
         "distractors": {
@@ -213,10 +215,11 @@
           "trap": [
             "A finished choke on leg entry"
           ]
-        }
+        },
+        "id": "2e878e2f"
       },
       {
-        "question": "Hindu Control to Triangle: what does use the kick-through response require?",
+        "question": "Hindu Control to Triangle: what moves in the kick-through response?",
         "answer": "Use the taught kick-through response to bring the leg into the triangle-control arrangement.",
         "answer_line": "Leg moves through the opening",
         "distractors": {
@@ -227,10 +230,11 @@
           "trap": [
             "A top sweep without a reversal"
           ]
-        }
+        },
+        "id": "6c915791"
       },
       {
-        "question": "Hindu Control to Triangle: what does confirm the triangle require?",
+        "question": "Hindu Control to Triangle: what must your legs catch to confirm it?",
         "answer": "Establish the leg triangle around the neck and one arm as Triangle Control/Bottom.",
         "answer_line": "Neck and one arm within the legs",
         "distractors": {
@@ -241,10 +245,11 @@
           "trap": [
             "A rear seatbelt with both hooks"
           ]
-        }
+        },
+        "id": "71b253e1"
       },
       {
-        "question": "Hindu Control to Triangle: what does pause at control require?",
+        "question": "Hindu Control to Triangle: what must you have before you finish?",
         "answer": "Stop at the control checkpoint; a submission finish requires its own separate action.",
         "answer_line": "Triangle control before finishing",
         "distractors": {
@@ -255,7 +260,8 @@
           "trap": [
             "A neck twist through resistance"
           ]
-        }
+        },
+        "id": "11bb7a70"
       }
     ],
     "safety_considerations": "Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route."
@@ -335,16 +341,19 @@
     ],
     "flashcards": [
       {
-        "question": "Against Hindu Control to Triangle, what connection do you address first?",
-        "answer": "Recognize the leg exchange before the triangle closes."
+        "question": "Hindu Control to Triangle, defending: what do you address first?",
+        "answer": "Recognize the leg exchange before the triangle closes.",
+        "id": "c93b4531"
       },
       {
         "question": "Against Hindu Control to Triangle, when must you stop moving?",
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Hindu Control to Triangle, does interrupting one grip guarantee a new position?",
-        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."
+        "question": "Hindu Control to Triangle: one grip broken, what do you check?",
+        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
+        "answer_line": "The remaining body and leg controls",
+        "id": "816a4d53"
       }
     ],
     "training_progressions": [

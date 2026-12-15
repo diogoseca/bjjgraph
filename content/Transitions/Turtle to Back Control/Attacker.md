@@ -74,7 +74,7 @@ description: "How to execute Turtle to Back Control in BJJ. Attacking perspectiv
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why must the seatbelt be set before inserting hooks on the turtle to back transition?",
+      "name": "Turtle back take: what does the seatbelt do before the hooks go in?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Seatbelt control provides upper body connection and prevents opponent from sitting to guard, standing, or rolling away during the vulnerable hook insertion phase. Without upper body control first, the opponent can use their hip mobility to escape before you establish dominant position. The seatbelt creates a steering mechanism that allows you to control their upper body orientation while your legs work to secure hooks. This top-down control progression is fundamental to successful back takes from turtle."
@@ -82,7 +82,7 @@ description: "How to execute Turtle to Back Control in BJJ. Attacking perspectiv
     },
     {
       "@type": "Question",
-      "name": "What is the primary purpose of blocking opponent's near hip with your knee during the transition?",
+      "name": "Turtle top: what does your knee on their near hip stop?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Blocking the near hip prevents the two highest-percentage turtle escapes: sitting back to guard and executing granby rolls toward your grip. The hip is the center of rotational movement, and by controlling this point with your knee, you eliminate the opponent's ability to generate the hip momentum necessary for these defensive movements. This single point of control dramatically increases your success rate by removing escape options before they can be initiated."
@@ -90,7 +90,7 @@ description: "How to execute Turtle to Back Control in BJJ. Attacking perspectiv
     },
     {
       "@type": "Question",
-      "name": "Your opponent begins standing up from turtle before you secure hooks. How should you adjust?",
+      "name": "Turtle, they stand before your hooks are in: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain your seatbelt grip and allow them to carry your weight upward rather than fighting their standing motion. As they stand, immediately work to insert your hooks while both of you are upright, or transition to body lock position around their waist for a mat return. You can also drag them backward using your weight or transition to standing back control. The key is maintaining upper body connection through the seatbelt grip. Never release this grip as it is your primary control point regardless of whether you are on the ground or standing."
@@ -98,7 +98,7 @@ description: "How to execute Turtle to Back Control in BJJ. Attacking perspectiv
     },
     {
       "@type": "Question",
-      "name": "What is the proper sequence for inserting hooks and why does it matter?",
+      "name": "Turtle back take: which hook goes in first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Insert the near-side hook first, followed by the far-side hook, while maintaining seatbelt control and chest pressure throughout. The near-side hook is inserted first because your knee is already blocking that hip, making insertion easier and more stable. This sequential approach maintains your base and prevents giving opponent space to escape. Attempting both hooks simultaneously compromises your stability and often results in losing position entirely. The systematic near-then-far progression ensures positional security at each step of the transition."
@@ -106,7 +106,7 @@ description: "How to execute Turtle to Back Control in BJJ. Attacking perspectiv
     },
     {
       "@type": "Question",
-      "name": "They granby roll toward your grip during your back take. What is your optimal response?",
+      "name": "Turtle, they granby roll toward your grip: what is your best response?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Follow their rolling motion while maintaining your seatbelt grip, allowing yourself to roll with them rather than resisting their rotation. As you complete the rotation together, you often end up in truck position or can continue the roll to complete the back take from a new angle. The key is maintaining connection through your grips and staying heavy on their back throughout the movement. If your hip control with your knee was properly positioned, this roll should not have been possible in the first place."
@@ -114,7 +114,7 @@ description: "How to execute Turtle to Back Control in BJJ. Attacking perspectiv
     },
     {
       "@type": "Question",
-      "name": "What weight distribution principle decides whether your turtle breakdown works?",
+      "name": "Turtle top: in which direction should your chest weight drive?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your weight must be distributed forward and downward through your chest onto their upper back, not sitting back on their hips or buttocks. The pressure point is between their shoulder blades with your sternum, creating a collapsing force on their postural structure. This forward weight distribution breaks their turtle frame and prevents explosive forward or upward movement. Sitting too far back allows them to maintain their base and creates space for escapes. The angle of pressure should be approximately 45 degrees forward and down, combining horizontal and vertical force vectors."

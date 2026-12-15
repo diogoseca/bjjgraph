@@ -68,7 +68,7 @@ description: "The bottom Chill Dog holder uses the cleared-neck angle to establi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Chill Dog to Gogoplata Control: what does confirm chill dog require?",
+      "name": "Chill Dog: which player holds the guard with the neck cleared?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Start as the bottom player after the neck has been cleared into the Chill Dog configuration."
@@ -76,7 +76,7 @@ description: "The bottom Chill Dog holder uses the cleared-neck angle to establi
     },
     {
       "@type": "Question",
-      "name": "Chill Dog to Gogoplata Control: what does support the raised leg require?",
+      "name": "Chill Dog to Gogoplata Control: what supports the raised leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain a comfortable hip angle to support the raised leg throughout the exchange."
@@ -84,7 +84,7 @@ description: "The bottom Chill Dog holder uses the cleared-neck angle to establi
     },
     {
       "@type": "Question",
-      "name": "Chill Dog to Gogoplata Control: what does keep the cleared path require?",
+      "name": "Chill Dog to Gogoplata Control: what keeps the cleared path?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Preserve the space created by neck clearance before bringing the shin toward the chin."
@@ -92,7 +92,7 @@ description: "The bottom Chill Dog holder uses the cleared-neck angle to establi
     },
     {
       "@type": "Question",
-      "name": "Chill Dog to Gogoplata Control: what does place the shin require?",
+      "name": "Chill Dog to Gogoplata: what control do you establish with the shin?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Establish the shin-under-chin connection without forcing the knee or adding uncontrolled neck pressure."
@@ -100,7 +100,7 @@ description: "The bottom Chill Dog holder uses the cleared-neck angle to establi
     },
     {
       "@type": "Question",
-      "name": "Chill Dog to Gogoplata Control: what does confirm the enclosure require?",
+      "name": "Chill Dog to Gogoplata Control: what confirms the enclosure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The destination is Gogoplata Control/Bottom only when that distinct enclosure is present."
@@ -108,7 +108,7 @@ description: "The bottom Chill Dog holder uses the cleared-neck angle to establi
     },
     {
       "@type": "Question",
-      "name": "Chill Dog to Gogoplata Control: what does pause before finishing require?",
+      "name": "Chill Dog to Gogoplata Control: what must be set before you finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Stop at the control checkpoint; finishing pressure belongs to the separate submission action."

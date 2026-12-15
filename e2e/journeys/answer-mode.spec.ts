@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { journey, foldPractice } from "../dsl"
 
 /** ANSWER MODE: ONE SWITCH, ONE MEANING, EVERYWHERE A CARD IS ASKED (v1.282.0, the owner 15 Nov; rulings R1/R2, SET1-GO).
  * Owner: "by default we use the Auto, not Classic (which should be called Front Back cards, or the Multiple Choice). after
@@ -189,7 +189,7 @@ test("Practice: a stored Recall asks a new card front and back; a stored Multipl
   await j.startMaster()   // L1 (v1.290.0): Master the game opens as a list with one button; its press opens the day's first card, as the row did by itself before
   const open = '[data-session-row][aria-expanded="true"] + div'
   await expect(page.locator(open + " [data-mini-q]"), "the first card is up").toHaveCount(1, { timeout: 20_000 })
-  await expect(page.locator("[data-master-bar] [data-mini-reveal]"), "Recall: a new card asks front and back").toHaveText(/Reveal/)
+  await expect(page.locator("[data-master-bar] [data-mini-reveal]"), "Recall: a new card asks front and back").toHaveText(/Show/)   // v1.400.0 (lab #52): Reveal is Show
   await expect(page.locator(open + " [data-practice-mc-opt]")).toHaveCount(0)
   const { key, q } = await practiceCard(page)
   await page.evaluate(([k, qq]) => { const a = (window as W).__neural, c = (a._cardsOf(a.flashcards.decks[k]) || []).find((x: W) => x.q === qq) || qq; a.set("mcMode", "mc"); a._bumpStage(k, c, 2, 2); a.renderSession() }, [key, q])
@@ -326,12 +326,16 @@ for (const touch of [false, true]) {
 // their load FAILS the card asks front and back and can be answered.
 // THE REQUEST IS REAL, held (or failed) at the route. Every card carries its own authored wrong answers, so for most cards the
 // options need no other deck and are ready a microtask after the card is drawn: nothing to hold. 141 of 21,269 cards
-// (both rulesets, measured on this wire) need another deck's answers; COLD_DECK holds such cards, and the journey finds one
-// with the app's own dry pass (`mcDistractors` under `_mcNeed`, as `_warmMcPool` runs it), then holds exactly the chunks
-// that pass asked for. If content moves the deck off that list, the premise fails by name.
+// (both rulesets, measured on the wire of v1.355.0's time, before WORD1 B4) need another deck's answers; COLD_DECK holds such
+// cards, and the journey finds one with the app's own dry pass (`mcDistractors` under `_mcNeed`, as `_warmMcPool` runs it),
+// then holds exactly the chunks that pass asked for. If content moves the deck off that list, the premise fails by name.
+// It was Backstep from Leg Weave Defender until WORD1 B4 (v1.369.0) gave that deck's bare "No." card an answer line of its
+// own, which fills its options from its own deck. Carni Shoulder Lock Defender has the same shape (three cards, one answered
+// "No."), and its "No." stays: graph.json carries answer lines for submission decks only in the 30 reviewed ones
+// (scripts/regenerate_graph.py, REVIEWED_SUBMISSION_MC_DECKS, D-321).
 // Mutants: the old footer (Reveal drawn while loading, setting `revealed` itself) → red at "no reveal control while they
 // load"; a failed load left loading → red at "a failed load asks front and back".
-const COLD_DECK = "Backstep from Leg Weave|Defender"
+const COLD_DECK = "Carni Shoulder Lock|Defender"
 for (const touch of [false, true]) {
   test.describe(touch ? "touch 390x631, options on their way" : "mouse 1440x900, options on their way", () => {
     test.use(touch ? { hasTouch: true, isMobile: true, viewport: { width: 390, height: 631 } } : { viewport: { width: 1440, height: 900 } })
@@ -478,7 +482,7 @@ for (const touch of [false, true]) {
       // (v1.293.0: Settings is reached from the badge, and Master the game's foot is its own navigation, so the player goes
       // back by the brand, to Last rolls, chooses Auto there, and presses Practise here again. The place then opens on its
       // first card not answered today, the rule of every door into a place: the "next card" this step used to page to.)
-      await press(page, ".ng-drawer-brand", "‹ Master the game", touch)
+      await foldPractice(page, touch)   // v1.400.0 (lab #65): the dimmed head folds the card, back where it was opened from
       await expect(page.locator(".ng-drawer-brand")).toHaveText("‹ Last rolls")
       await settings()
       await shown('[data-mode-pick="auto"]')

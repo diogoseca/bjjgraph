@@ -47,6 +47,7 @@ for (const [width, height, under] of [[1440, 900, false], [1100, 900, true], [10
       // The legend's writer runs on a pumped frame (test mode arms no rAF loop), and `visibility` turns 0.3s after `data-away`.
       await j.advance(50)
       await expect.poll(() => page.evaluate(() => getComputedStyle(document.querySelector(".ng-winbar")!).visibility), { message: "the win bar under the grid is away (WINBAR1)" }).toBe("hidden")
+      expect(await page.locator(".ng-winbar").getAttribute("data-away"), "the win bar under the grid is away (WINBAR1) (its decision, `data-away`: since WINFADE a faded bar is hidden too, so visibility alone no longer tells)").toBe("")
     } else {
       expect(m.H - m.barBottom, "the legend keeps the template's 30px").toBeCloseTo(30, 0)
     }

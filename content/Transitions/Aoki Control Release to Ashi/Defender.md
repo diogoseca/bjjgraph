@@ -56,7 +56,7 @@ description: "Recognize Aoki Control Release to Ashi and interrupt its required 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Against Aoki Control Release to Ashi, what connection do you address first?",
+      "name": "Aoki Control Release to Ashi, defending: what do you address first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Wait for joint pressure to release before moving the foot."
@@ -72,7 +72,7 @@ description: "Recognize Aoki Control Release to Ashi and interrupt its required 
     },
     {
       "@type": "Question",
-      "name": "Against Aoki Control Release to Ashi, does interrupting one grip guarantee a new position?",
+      "name": "Aoki Control Release to Ashi: one grip broken, what do you check?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."

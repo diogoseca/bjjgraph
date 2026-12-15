@@ -343,7 +343,7 @@
         }
       },
       {
-        "question": "With a heavy crossface driving your head away, should you still attempt the deep half entry?",
+        "question": "Deep Half entry, heavy crossface on you: still go for it?",
         "answer": "No — once a strong crossface is driving your head away, the deep half entry window has closed and you must not attempt the rotation. Rotating against an established crossface will result in being flattened and having your back exposed. Instead, prioritize breaking the crossface first by using your frames to create space and recover a knee shield or transition to lockdown. Once you have neutralized the crossface and reestablished your defensive frames, look for the deep half entry window when they next commit forward pressure.",
         "distractors": {
           "plausible": [
@@ -354,7 +354,8 @@
             "Force the rotation anyway"
           ]
         },
-        "answer_line": "No — break crossface first"
+        "answer_line": "No — break crossface first",
+        "id": "1628bc4a"
       },
       {
         "question": "Deep Half: which way do you move their leg with your underhook?",

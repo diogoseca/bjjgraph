@@ -72,7 +72,7 @@ description: "Recognize Sweep from Leg Weave and interrupt its required connecti
     },
     {
       "@type": "Question",
-      "name": "Against Sweep from Leg Weave, does interrupting one grip guarantee a new position?",
+      "name": "Sweep from Leg Weave: one grip broken, what do you check?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."

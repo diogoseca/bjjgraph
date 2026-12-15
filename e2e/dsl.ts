@@ -135,6 +135,47 @@ type PageState = {
 /** One navigation the PAGE started (never the harness's own goto/reload), as the page saw it. */
 type NavEvent = { url: string; type: string; userInitiated: boolean; source: string | null; stack: string; allowed: string | null };
 
+/** Master the game's list through the app's one seam for it, `_masterList` (no button since v1.400.0, the owner's lab #43):
+ *  what the app's own doors call (a corridor door, a place the list does not hold, the last ask graded, the goal met). No press
+ *  of the open card leads to it (U280 d, the owner, 10 Dec 2026: route 4's title left). Exported for the journeys whose own
+ *  press helpers met ≡ before a target on the list. */
+export async function masterListSeam(page: Page) {
+  await page.evaluate(() => { const a = (window as W).__neural; if (a._session && !a._session.list) a._masterList(a._session) })
+}
+
+/** FOLD THE PRACTICE CARD (v1.400.0, the owner's lab #38 and #65): a press on the sidebar's head, which is dimmed behind the
+ *  card on purpose (opacity .14: "a press on it still folds the card, as on any dimmed part"), so the journeys' presses that
+ *  refuse a faint control are not used for it. Pressed at the head's measured centre, which must be the head under the point;
+ *  `touch`: a tap there. Returns once the card is folded (before v1.400.0 this was "‹ Master the game", the brand's Back). */
+export async function foldPractice(page: Page, touch = false) {
+  const at = await page.evaluate(() => {
+    const el = document.querySelector(".ng-drill[data-practice-page] .ng-drawer-brand") as HTMLElement | null
+    if (!el) return null
+    const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, top = document.elementFromPoint(x, y)
+    return { x, y, ok: !!top && el.contains(top) }
+  })
+  expect(at, "the practice card is open, the sidebar's head on screen behind it").not.toBeNull()
+  expect(at!.ok, "the point under the press is the dimmed head").toBe(true)
+  if (touch) await page.touchscreen.tap(at!.x, at!.y)
+  else await page.mouse.click(at!.x, at!.y)
+  await expect(page.locator(".ng-drill[data-practice-page]"), "the press folds the card").toHaveCount(0)
+}
+
+/** THE NEXT (OR PREVIOUS) TECHNIQUE IN MASTER THE GAME, BY KEY (v1.400.0, the owner's lab #61: only ← → change the card, so
+ *  ↓ ↑ no longer jump a technique, L1-R0's keys): → (or ←) pressed until the session's open technique changes, the way a
+ *  player walks a deck's cards into the next deck's (`_masterStep`), at most `max` presses. Returns the new index. */
+export async function stepTechnique(page: Page, dir: 1 | -1 = 1, max = 16) {
+  const idx = () => page.evaluate(() => (window as W).__neural._session.idx as number)
+  const from = await idx()
+  for (let n = 0; n < max && (await idx()) === from; n++) {
+    await page.keyboard.press(dir > 0 ? "ArrowRight" : "ArrowLeft")
+    await page.waitForTimeout(80)
+  }
+  const to = await idx()
+  expect(to, `${dir > 0 ? "→" : "←"} reaches the ${dir > 0 ? "next" : "previous"} technique`).not.toBe(from)
+  return to
+}
+
 export class Journey {
   /** `opts.answerMode`: the answer mode a FILE of journeys was written under (v1.282.0, see `answerMode` below), written
    *  after every boot that reaches a ready app, the way the Settings row writes it. */
@@ -717,8 +758,12 @@ export class Journey {
         const geometry = JSON.stringify(elements.map((el: HTMLElement) => el.getBoundingClientRect().toJSON()));
         const animating = elements.some((el: HTMLElement) => el.getAnimations({ subtree: true }).some(animation =>
           (animation.pending || animation.playState === "running") && Number.isFinite(animation.effect?.getComputedTiming().endTime)));
-        if (!r.layoutFrame && !r.laying && !animating && geometry === previous) return;
-        previous = !r.layoutFrame && !r.laying && !animating ? geometry : "";
+        // MORE2 (v1.393.0): a technique article is drawn without waiting for the concepts index, and its Related principles arrive
+        // when the index does (reader.src.js: the late section); until then the layout is not the page's own. A spec that HOLDS
+        // concepts.json on a technique page must not call this while it holds it (related-principles.spec.ts, test 6, does not).
+        const owed = !!r.linksOwed;
+        if (!r.layoutFrame && !r.laying && !owed && !animating && geometry === previous) return;
+        previous = !r.layoutFrame && !r.laying && !owed && !animating ? geometry : "";
       }
     });
     return this;
@@ -1076,6 +1121,29 @@ export class Journey {
   }
 
   /**
+   * THE OPEN PLAN SETTLED (PLAN2 round 2, PR #523's reader, M1). A session opened while the value was still pricing (lazy, after
+   * the frame: a brand-new player's first 0.4 s, or any open right after a new answer or a known move) is the traffic order,
+   * said, and when the value lands a session the player has not touched (no card answered, shown or skipped) takes the priced
+   * plan, the card card first had opened drawn again at its first place (app.src.jsx `_practiceValueLanded`): the list's rows
+   * and the open card or moves change under a journey that acts in that window. More new cards' price lands the same way, once
+   * its button is first in view (`_practiceMoreLanded`), and redraws the rows. `startMaster` and `masterList` ask this first,
+   * and a journey that acts on the page some other way right after opening asks it itself. Settled: no warm-up in flight (the
+   * value's or More's), and the plan needs no value, or its value is in, or the session keeps its plan (touched, or not on
+   * screen); then the landing's own task has run.
+   * Never a claim: e2e/journeys/plan-start-standing.spec.ts pins the swap itself.
+   */
+  async planSettled() {
+    await expect.poll(() => this.page.evaluate(() => {
+      const a = (window as W).__neural, s = a && a._session, v = s && s.plan && s.plan.value, rt = a && a._gameplanRuntime
+      const idle = !rt || !rt.ngPracticeCounts || !rt.ngPracticeCounts().pending   // no runtime yet: nothing can be warming
+      if (!v || v.status !== "pending") return idle && !(s && s.morePending)
+      return idle && !!rt && (a._practiceTouched(s) || !a._sessionInline())
+    }), { timeout: 90_000, message: "the open plan is settled (no warm-up in flight; its value in, none needed, or kept by a touched session)" }).toBe(true)
+    await this.page.evaluate(() => new Promise((r) => setTimeout(() => requestAnimationFrame(() => setTimeout(r, 0)), 0)))
+    return this
+  }
+
+  /**
    * MASTER THE GAME'S FIRST CARD. Since PUX1 the page opens ON its first card by itself, once the plan is in (master-list.src.js,
    * `ngMasterPaint`: the card its button would open); before that, or with the list shown (≡, a corridor door), its button
    * ("Start/Continue today's session", L1, v1.290.0) opens it. Journeys that open Practice and then answer its first card call
@@ -1083,12 +1151,15 @@ export class Journey {
    * at its measured centre). Retried whole, since the card can open by itself between a look and a press. Returns with a card open.
    */
   async startMaster(touch = false) {
+    await this.planSettled()   // PLAN2 round 2: the open plan settled first (a card the page opened can still be redrawn)
     const sel = "[data-master-start]", dock = "[data-master-dock]"
     await expect(async () => {
       if (await this.page.locator(dock).isVisible()) return
       await expect(this.page.locator(sel), "Master the game's button").toBeVisible({ timeout: 2_000 })
       await expect(this.page.locator(sel), "the button is ready").toBeEnabled({ timeout: 2_000 })
       if (await this.page.locator(dock).isVisible()) return
+      // the list in the card is shorter than the drawer (v1.400.0, the owner's lab #38): the button may be a scroll away, up
+      await this.page.locator(sel).scrollIntoViewIfNeeded()
       if (touch) {
         const b = await this.page.locator(sel).boundingBox()
         await this.page.touchscreen.tap(b!.x + b!.width / 2, b!.y + b!.height / 2)
@@ -1099,10 +1170,14 @@ export class Journey {
   }
 
   /** MASTER THE GAME'S LIST (PUX1): the page opens on a card, and its list (the places' rows, Belt lessons, More new cards,
-   *  Session details) waits behind ≡ in the navigation. Pressed by mouse when a card shows; a list already shown is taken. */
+   *  Session details) waits behind it. SINCE v1.400.0 THE CARD HAS NO LIST BUTTON (the owner's lab #43 took PUX1's ≡ away):
+   *  the list shows where one of the app's own doors asks for it (a corridor door, a place the list does not hold, the day's
+   *  goal met, the last ask graded), all through `_masterList`; no press of the card leads to it (U280 d). A journey that pins the
+   *  list's own rows reaches it through that same seam while a card shows (`masterListSeam`); a list already shown is taken. */
   async masterList() {
+    await this.planSettled()   // PLAN2 round 2: the open plan settled first (its rows can still be redrawn)
     await expect(async () => {
-      if (await this.page.locator("[data-master-dock]").isVisible()) await this.clickByMouse("[data-master-list]", "≡: Master the game's list")
+      if (await this.page.locator("[data-master-dock]").isVisible()) await masterListSeam(this.page)
       await expect(this.page.locator("[data-master-belts]"), "the list shows (Belt lessons on screen)").toBeVisible({ timeout: 2_000 })
     }, "Master the game's list shown").toPass({ timeout: 30_000 })
     return this
@@ -1144,7 +1219,7 @@ export class Journey {
     // can open by itself at any moment until the shelf is unfolded (an unfolded shelf is the player's choice, and no card opens
     // over it), so ≡ and the unfold are ONE retried step
     await expect(async () => {
-      if (await this.page.locator("[data-master-dock]").isVisible()) await this.clickByMouse("[data-master-list]", "≡: Master the game's list")
+      if (await this.page.locator("[data-master-dock]").isVisible()) await masterListSeam(this.page)   // (no ≡ since v1.400.0: `masterList`)
       const folded = this.page.locator('[data-master-belts][aria-expanded="false"]')
       if (await folded.count()) {
         await folded.first().scrollIntoViewIfNeeded({ timeout: 2_000 })

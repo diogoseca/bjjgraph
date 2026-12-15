@@ -450,7 +450,7 @@
     ],
     "flashcards": [
       {
-        "question": "Arm Extraction and Pass (bottom): What supports the clinch before adding your second leg?",
+        "question": "Arm Extraction: what holds the clinch before you add your second leg?",
         "answer": "Build the first high-leg and hand connection before adding the second leg behind the opponent's head.",
         "answer_line": "First high shin held by its hand",
         "distractors": {
@@ -461,10 +461,11 @@
           "trap": [
             "Low ankles crossed below shoulders"
           ]
-        }
+        },
+        "id": "37a2c94e"
       },
       {
-        "question": "Arm Extraction and Pass (bottom): How can the second high leg reinforce the clinch?",
+        "question": "Arm Extraction, bottom: how does the second high leg help clinch?",
         "answer": "The reinforcing leg should follow a comfortable hip angle; do not force the foot against a fixed knee to retain the top player.",
         "answer_line": "Lift with hip supporting the knee",
         "distractors": {
@@ -475,10 +476,11 @@
           "trap": [
             "Foot rises while the hips stay flat"
           ]
-        }
+        },
+        "id": "42e35fb5"
       },
       {
-        "question": "Arm Extraction and Pass (bottom): What must you check before treating the clinch as Dead Orchard?",
+        "question": "Arm Extraction and Pass, bottom: what makes the clinch Dead Orchard?",
         "answer": "Track both opposing elbows and the actual leg closure. Crackhead's reinforced clinch does not automatically become Dead Orchard.",
         "answer_line": "Both arms inside a high figure-four",
         "distractors": {
@@ -489,10 +491,11 @@
           "trap": [
             "Only the chin unable to rise"
           ]
-        }
+        },
+        "id": "abdf672d"
       },
       {
-        "question": "Arm Extraction and Pass (bottom): How do you retain space when the passer frees the arm?",
+        "question": "Arm Extraction, bottom: how do you keep space when they free the arm?",
         "answer": "As the clinch opens, frame the shoulder, make a short hip escape and reconnect elbow and knee before the passer fills the gap.",
         "answer_line": "Shoulder frame plus elbow-knee link",
         "distractors": {
@@ -503,10 +506,11 @@
           "trap": [
             "Frame shoulder; leave near knee out"
           ]
-        }
+        },
+        "id": "d632d907"
       },
       {
-        "question": "Arm Extraction and Pass (bottom): How do you return to Mission Control during the extraction?",
+        "question": "Arm Extraction and Pass: how do your legs return to Mission Control?",
         "answer": "Return to one-leg control by lowering the reinforcing leg while keeping the original high shin and hand connected.",
         "answer_line": "First shin held; second leg down",
         "distractors": {
@@ -517,7 +521,8 @@
           "trap": [
             "Second leg down; first shin loose"
           ]
-        }
+        },
+        "id": "4f05d234"
       }
     ],
     "training_progressions": [

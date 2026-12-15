@@ -548,7 +548,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that a Kimura from KOB is being set up?",
+        "question": "Knee on Belly, defending: what is the earliest cue of a Kimura setup?",
         "answer": "The earliest cue is the attacker releasing their far-side pants or belt grip while maintaining KOB pressure. This frees their hand for the wrist capture. Additional cues include the attacker's eyes shifting toward your far arm and increased knee pressure designed to provoke a pushing reaction. Recognizing the setup before the grip is captured is the highest-percentage defense because prevention is far easier than escape.",
         "safety_critical": false,
         "answer_line": "They release the far-side grip",
@@ -560,7 +560,8 @@
           "trap": [
             "Wait until your wrist is caught"
           ]
-        }
+        },
+        "id": "352cfb93"
       },
       {
         "question": "When should you tap to the Kimura from Knee on Belly?",
@@ -578,7 +579,7 @@
         }
       },
       {
-        "question": "Why is pushing the knee with extended arms the worst defensive response to KOB pressure?",
+        "question": "Kimura from Knee on Belly, defending: why is pushing the knee worst?",
         "answer": "Extended arms are the exact target the attacker needs for the kimura. Pushing against the knee with hands exposes the far arm for figure-four capture and creates a straight-line path for the attacker's grip. This response also wastes energy without creating escape angles because it fights pressure vertically rather than creating lateral hip movement. The correct response is to frame with elbows tight while shrimping.",
         "safety_critical": false,
         "answer_line": "Extends arm right into the grip",
@@ -590,7 +591,8 @@
           "trap": [
             "Push harder to make space"
           ]
-        }
+        },
+        "id": "e6eac70c"
       },
       {
         "question": "What direction should you bridge when caught in the Kimura from KOB?",

@@ -275,7 +275,7 @@
     ],
     "flashcards": [
       {
-        "question": "What anatomical structures does the Baseball Bat Choke from Knee on Belly attack?",
+        "question": "Baseball Bat Choke from Knee on Belly: what does it attack?",
         "answer": "The Baseball Bat Choke targets bilateral carotid artery compression through rotational tightening of the gi collar. When the grips are deep and the spin is complete, the collar fabric cinches around both sides of the neck, compressing the carotid arteries and jugular veins simultaneously. This produces a blood choke that causes unconsciousness within 5-8 seconds of full engagement. A shallow grip shifts pressure to the trachea, which is painful but less effective and more dangerous to training partners.",
         "safety_critical": false,
         "answer_line": "Bilateral carotid arteries",
@@ -287,10 +287,11 @@
           "trap": [
             "Cervical spine leverage"
           ]
-        }
+        },
+        "id": "8cd358ae"
       },
       {
-        "question": "Why is Knee on Belly particularly effective as a launching position for the Baseball Bat Choke?",
+        "question": "Knee on Belly: why does it set up the Baseball Bat Choke so well?",
         "answer": "Knee on Belly creates a dual threat that the opponent cannot solve simultaneously. The crushing diaphragm pressure forces them to use their hands to push the knee or frame on the hip, which temporarily abandons collar defense and opens a window for grip insertion. This pressure-to-grip pipeline does not exist from side control or mount where the opponent's hands are typically positioned to defend the collar. The KOB pressure also prevents the opponent from sitting up or turning, keeping them flat and vulnerable.",
         "safety_critical": false,
         "answer_line": "Pressure forces hands off collar",
@@ -302,10 +303,11 @@
           "trap": [
             "Lift the knee once grips are in"
           ]
-        }
+        },
+        "id": "2e78ea11"
       },
       {
-        "question": "They push your knee with both hands from knee on belly — how do you get the collar grip?",
+        "question": "Knee on Belly, they push your knee with both hands: how do you grip?",
         "answer": "When the opponent commits both hands to pushing your knee, their collar is completely undefended. Maintain knee pressure through your core while using your near hand to thread deep into the far-side collar with a palm-up grip. Their two-hand push means they cannot contest the grip insertion. Once the first grip is deep, secure the second grip quickly before they realize the collar is compromised. Their own defensive reaction to the knee has created the exact opening you need.",
         "safety_critical": false,
         "answer_line": "Thread far collar palm-up",
@@ -317,10 +319,11 @@
           "trap": [
             "Release knee to grip collar"
           ]
-        }
+        },
+        "id": "9672ad6b"
       },
       {
-        "question": "What are the key safety considerations when applying the Baseball Bat Choke in training?",
+        "question": "Baseball Bat Choke in training: how do you apply it safely?",
         "answer": "The spin must be controlled and progressive, never explosive or jerking. Apply the choke over 3-5 seconds minimum in training. Because this is a blood choke, unconsciousness can occur within seconds of full engagement — monitor your partner's responsiveness continuously. Release immediately upon any tap signal including verbal tap, hand tap, foot tap, or any loss of muscle tension. After release, allow your partner to recover in a side-lying position and confirm verbal responsiveness before continuing training.",
         "safety_critical": true,
         "answer_line": "Apply slow, release on any tap",
@@ -332,7 +335,8 @@
           "trap": [
             "Finish fast before they defend"
           ]
-        }
+        },
+        "id": "7834b768"
       },
       {
         "question": "How should you release the Baseball Bat Choke after your partner taps?",
@@ -350,7 +354,7 @@
         }
       },
       {
-        "question": "What is the correct grip configuration for the Baseball Bat Choke and why does grip depth matter?",
+        "question": "Baseball Bat Choke: how do you set the grip?",
         "answer": "The first grip enters the far-side collar palm-up, threading deep so the knuckles sit behind the opponent's neck past the collar seam. The second grip secures the near-side collar palm-down at approximately collarbone level. Both hands face the same direction, like gripping a baseball bat. Grip depth determines whether the choke compresses the carotid arteries (deep = correct) or the trachea (shallow = dangerous and ineffective). A shallow grip creates a painful windpipe crank that experienced opponents can endure while working escapes.",
         "safety_critical": false,
         "answer_line": "Deep palm-up/palm-down bat grip",
@@ -362,10 +366,11 @@
           "trap": [
             "Shallow grip crushing the windpipe"
           ]
-        }
+        },
+        "id": "cb843f2e"
       },
       {
-        "question": "Your elbows flare and the collar loosens during the spinning finish — what is the fix?",
+        "question": "Baseball Bat Choke, elbows flare and collar loosens: what is the fix?",
         "answer": "Flared elbows allow the collar fabric to develop slack during rotation, which dissipates the torsional force that creates the choke. The fix is to clamp both elbows tightly against your ribcage before initiating the spin and maintain that compression throughout the entire rotation. Your arms should move as a unit with your torso, not independently. Think of your forearms as welded to your ribs. Additionally, ensure you are spinning with your whole body rather than trying to rotate just your upper body, which naturally causes elbows to separate.",
         "safety_critical": false,
         "answer_line": "Clamp elbows to ribs, spin as one",
@@ -377,10 +382,11 @@
           "trap": [
             "Post a hand on the mat to spin"
           ]
-        }
+        },
+        "id": "20ff3d4e"
       },
       {
-        "question": "They tuck their chin against the baseball bat choke from knee on belly — how do you respond?",
+        "question": "Baseball Bat Choke from Knee on Belly, they tuck the chin: what now?",
         "answer": "A tucked chin is a passive defense that does not address the knee pressure. Maintain heavy KOB pressure while incrementally working the far-side grip deeper using small wrist rotations to feed the collar behind the neck. The chin tuck becomes unsustainable because the opponent must eventually use their hands to address the diaphragm compression, creating openings. You can also use your posting hand to gently redirect the chin upward before inserting the grip. Never force past the chin with aggressive pulling, which risks neck injury.",
         "safety_critical": false,
         "answer_line": "Keep knee pressure, feed grip in",
@@ -392,10 +398,11 @@
           "trap": [
             "Lean over to reach the far collar"
           ]
-        }
+        },
+        "id": "306456bf"
       },
       {
-        "question": "What is the point of no escape for the defender once the Baseball Bat Choke is applied from KOB?",
+        "question": "Baseball Bat Choke: when can they no longer escape?",
         "answer": "The point of no escape occurs once both collar grips are deep and the attacker has begun the spin with elbows locked tight. At this stage, the rotational tightening of the collar cannot be reversed by grip fighting because both grips are loaded by body weight during the spin. Before the spin, the defender can strip grips or close distance. After the spin initiates with deep grips, the only option is to tap. Recognizing this threshold is important for both safety and competitive strategy — the attacker should commit fully once past this point rather than hesitating.",
         "safety_critical": false,
         "answer_line": "Deep grips plus spin locked in",
@@ -407,10 +414,11 @@
           "trap": [
             "Not until you feel lightheaded"
           ]
-        }
+        },
+        "id": "2766df55"
       },
       {
-        "question": "What common finishing error causes the choke to fail even with correct grips and spin?",
+        "question": "Baseball Bat Choke: what finishing error fails it despite good grips?",
         "answer": "Staying upright after completing the spin instead of dropping the chest flat to the mat. The rotational torsion through the collar requires downward body weight to reach full compression. Without the chest-to-mat position, there is insufficient force to close both carotid arteries against a resisting opponent. After the spin, immediately sprawl your legs back and press your forehead and chest to the mat. Walking your hips slightly away from the opponent adds additional torsional pressure through the collar.",
         "safety_critical": false,
         "answer_line": "Staying upright, not chest down",
@@ -422,7 +430,8 @@
           "trap": [
             "Pull head up for more torque"
           ]
-        }
+        },
+        "id": "67362702"
       }
     ],
     "clips": [
@@ -525,7 +534,7 @@
     ],
     "flashcards": [
       {
-        "question": "How do you recognize that a Baseball Bat Choke is being set up from Knee on Belly?",
+        "question": "Baseball Bat Choke from Knee on Belly: what first shows it's coming?",
         "answer": "The primary recognition cue is the attacker's near hand releasing standard KOB control grips and reaching across your body toward the far-side collar with a palm-up orientation. They may also increase knee pressure immediately before the reach to provoke a hand reaction from you. A secondary cue is the attacker threading fingers behind your neck through the collar fabric. Early recognition at the first-grip stage is critical because defense becomes exponentially harder once both grips are established.",
         "safety_critical": false,
         "answer_line": "Hand leaves KOB for far collar",
@@ -537,10 +546,11 @@
           "trap": [
             "Ignore the hand, stare at knee"
           ]
-        }
+        },
+        "id": "60312359"
       },
       {
-        "question": "What is the safest way to tap to the Baseball Bat Choke from Knee on Belly?",
+        "question": "Baseball Bat Choke from Knee on Belly: how do you tap safely?",
         "answer": "Tap clearly and immediately using any available method: verbal tap saying 'tap' loudly, physical hand tap on the attacker's body or the mat with at least two distinct taps, or foot tap on the mat if hands are trapped. The critical safety principle is to tap early when you recognize the choke is locked — once both deep grips are set and the spin is complete, do not wait for the choke to fully engage before tapping. Blood chokes cause unconsciousness within seconds, so a delayed tap can result in going to sleep. If you cannot physically tap, going limp signals distress.",
         "safety_critical": true,
         "answer_line": "Tap early, don't wait it out",
@@ -552,10 +562,11 @@
           "trap": [
             "Ride it out until you fade"
           ]
-        }
+        },
+        "id": "41f60139"
       },
       {
-        "question": "What defensive options are available against the Baseball Bat Choke from Knee on Belly?",
+        "question": "Baseball Bat Choke from Knee on Belly: what is your main defense?",
         "answer": "The primary defense is two-on-one grip stripping on the first collar grip before the second grip is established. This requires recognizing the collar reach early and committing both hands to grip fighting despite the knee pressure. The secondary defense is turning into the attacker to close the collar access angle. The tertiary defense is hip escaping during the spin transition when the attacker lifts their knee, recovering guard before the spin completes. After the spin is complete with deep grips, there is no effective defense — only the tap.",
         "safety_critical": false,
         "answer_line": "Strip first grip before second",
@@ -567,10 +578,11 @@
           "trap": [
             "Turn away to protect collar"
           ]
-        }
+        },
+        "id": "cba9ef49"
       },
       {
-        "question": "Why is it a critical error to turn away from the attacker when defending the Baseball Bat Choke?",
+        "question": "Baseball Bat Choke defense: what does turning away expose?",
         "answer": "Turning away from the attacker exposes the far-side collar completely, making it effortless for them to thread a deep palm-up grip behind your neck. The natural instinct under knee pressure is to turn away from the pain, but this reaction directly enables the choke setup. The correct response is to turn toward the attacker, closing the collar angle and potentially establishing an underhook. Turning in reduces the available collar fabric and makes grip insertion significantly more difficult for the attacker.",
         "safety_critical": false,
         "answer_line": "Exposes far collar completely",
@@ -582,10 +594,11 @@
           "trap": [
             "Turn away and give up the back"
           ]
-        }
+        },
+        "id": "89eb4d51"
       },
       {
-        "question": "At what point should you abandon escape attempts and simply tap to this choke?",
+        "question": "Baseball Bat Choke, defending: when do you stop escaping and tap?",
         "answer": "You should tap immediately once both collar grips are deep (knuckles behind neck) and the attacker has completed the spin with their chest on the mat. At this stage, the torsional force through the collar is locked by the attacker's body position and gravity — no amount of grip fighting or bridging will release it. Continuing to fight past this point risks losing consciousness within 5-8 seconds. Training the discipline to tap at this recognition point is essential for long-term safety and allows you to reset and work on earlier defensive timing.",
         "safety_critical": true,
         "answer_line": "Deep grips plus chest-to-mat spin",
@@ -597,7 +610,8 @@
           "trap": [
             "Keep bridging till you slip out"
           ]
-        }
+        },
+        "id": "7e7268d2"
       }
     ],
     "training_progressions": [

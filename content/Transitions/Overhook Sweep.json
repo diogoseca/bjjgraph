@@ -251,7 +251,7 @@
         }
       },
       {
-        "question": "They post their right hand on the mat inside your closed guard: how do you capitalize?",
+        "question": "Closed Guard, they post their right hand: what do you do next?",
         "answer": "The posted right hand creates an immediate overhook opportunity. Thread your left arm over their right tricep and lock it tight against your body. Simultaneously, secure collar or head control with your right hand to prevent posture recovery. Their posted arm is now trapped and their base is compromised on that side. Shift your hips to create the angle, then execute the sweep toward the trapped arm side where their base is weakest.",
         "answer_line": "Overhook it, sweep to that side",
         "distractors": {
@@ -262,7 +262,8 @@
           "trap": [
             "Release grip, reset guard"
           ]
-        }
+        },
+        "id": "0b7fcd2f"
       },
       {
         "question": "They rip the trapped arm free mid overhook sweep: what do you do?",
@@ -307,7 +308,7 @@
         }
       },
       {
-        "question": "What is the primary function of the outside leg during the overhook sweep execution?",
+        "question": "Overhook Sweep: what does your outside leg do during the sweep?",
         "answer": "The outside leg hooks over the opponent's back and acts as the primary lever to elevate their hips while simultaneously off-balancing them toward the trapped arm side. This leg generates the actual sweeping power in combination with the inside foot pushing off the mat. Without this leg leverage, the sweep becomes purely arm-strength dependent, which is insufficient to roll a resisting opponent. The scissoring action between outside leg pulling and inside foot pushing creates the rotational force.",
         "answer_line": "Outside leg levers hips up",
         "distractors": {
@@ -318,10 +319,11 @@
           "trap": [
             "Outside leg stays flat, unused"
           ]
-        }
+        },
+        "id": "d8b77169"
       },
       {
-        "question": "They sprawl their hips back and drive low against your overhook sweep: what is your chain attack?",
+        "question": "Overhook Sweep, they sprawl back and drive low: what do you chain to?",
         "answer": "When the opponent sprawls back, follow their movement by sitting up while maintaining the overhook. Their backward weight commitment means they cannot resist forward pressure. From the sit-up position, you can transition to a technical stand-up, switch to an arm drag to take the back since their weight is committed in the wrong direction, or threaten the kimura on the trapped arm. The sprawl defense actually removes their ability to base forward, creating new vulnerabilities.",
         "answer_line": "Sit up, arm drag or kimura",
         "distractors": {
@@ -332,10 +334,11 @@
           "trap": [
             "Release overhook and reset"
           ]
-        }
+        },
+        "id": "454d958e"
       },
       {
-        "question": "Why hold the overhook until mount is set instead of releasing mid-sweep?",
+        "question": "Overhook Sweep: why keep the overhook until you reach mount?",
         "answer": "Releasing the overhook prematurely allows the opponent to recover their base, frame against your chest, or insert a knee to recover half guard during the rolling transition. The overhook provides both control of their arm and physical connection to their body throughout the sweep. Only once your knees are securely positioned on either side of their torso in mount do you have positional control through mount mechanics, making the grip control redundant. Premature release is one of the most common reasons sweeps fail during the follow-through.",
         "answer_line": "Release lets them recover base",
         "distractors": {
@@ -346,10 +349,11 @@
           "trap": [
             "Let go early, secure mount fast"
           ]
-        }
+        },
+        "id": "753018d6"
       },
       {
-        "question": "How do you set up the overhook against an opponent who keeps their elbows tight and refuses to post?",
+        "question": "Closed Guard: how do you get the overhook if they refuse to post?",
         "answer": "You must create the posting reaction through other attacks. Threaten a hip bump sweep by sitting up explosively - this forces them to post a hand to prevent being swept, exposing the arm for the overhook. Alternatively, off-balance them laterally with collar drags or sleeve pulls, which forces a posting response to maintain base. You can also attack with a cross collar choke attempt, which forces their hands up to defend the neck, creating arm extension opportunities. The overhook opportunity is manufactured through threatening other techniques.",
         "answer_line": "Threaten hip bump to force a post",
         "distractors": {
@@ -360,10 +364,11 @@
           "trap": [
             "Pull their arm out by strength"
           ]
-        }
+        },
+        "id": "c56f6bd9"
       },
       {
-        "question": "What overhook sweep adjustments work best against a much larger opponent?",
+        "question": "Overhook Sweep: how do you adjust against a much larger opponent?",
         "answer": "Against larger opponents, the angle becomes even more critical - increase it beyond 45 degrees toward 60 degrees to further reduce the weight you must overcome. Secure the overhook deeper by wrapping past the tricep toward the shoulder for maximum control. Use a collar grip as close to the back of the neck as possible for superior leverage in breaking posture. Time the sweep to coincide with their forward weight shift rather than trying to generate all the force yourself. Chain the sweep threat with submissions, as larger opponents are often easier to submit than sweep outright.",
         "answer_line": "Widen angle, deepen the overhook",
         "distractors": {
@@ -374,7 +379,8 @@
           "trap": [
             "Rely on raw power to lift them"
           ]
-        }
+        },
+        "id": "ad42e6cb"
       }
     ],
     "safety_considerations": "The overhook sweep is one of the safer techniques in Brazilian Jiu-Jitsu when executed properly. The primary safety concern is controlling the rolling motion to prevent either practitioner from landing awkwardly. When drilling, start slowly to develop proper mechanics before adding speed and power. Be mindful of your training partner's trapped shoulder during the sweep - maintain control but avoid cranking or applying sudden jerking motions that could stress the shoulder joint. When being swept, tuck your chin and roll through smoothly rather than posting with your free arm at an awkward angle, which can lead to wrist or elbow injuries. As the person executing the sweep, control the descent into mount rather than driving your partner's head into the mat. Practice on proper mats with adequate padding, and communicate with your training partner about pace and intensity.",

@@ -264,7 +264,7 @@
         }
       },
       {
-        "question": "Your opponent posts their free hand as you initiate the Peterson Roll - what should you do?",
+        "question": "Peterson Roll, they post their free hand: what do you do?",
         "answer": "If opponent successfully posts to stop your roll, immediately chain to an alternative escape. Switch to a granby roll in the opposite direction using their posting commitment against them, or if they've lifted their weight to post, explode into a technical standup. Never continue fighting for a Peterson Roll that has been defended - flow to the next option in your escape chain.",
         "answer_line": "Chain to granby or standup",
         "distractors": {
@@ -275,7 +275,8 @@
           "trap": [
             "Keep fighting the same roll"
           ]
-        }
+        },
+        "id": "30fd3f0c"
       },
       {
         "question": "What is the critical hip movement that makes the Peterson Roll work?",
@@ -292,7 +293,7 @@
         }
       },
       {
-        "question": "How does the Peterson Roll differ from the Granby Roll in purpose and execution?",
+        "question": "Peterson Roll: what sets it apart from the Granby Roll?",
         "answer": "The Granby Roll aims for guard recovery by rolling away from the opponent and creating separation, typically landing in closed or open guard. The Peterson Roll is an offensive reversal that brings you to top position by rolling with the opponent trapped. The Peterson requires capturing opponent's arm and uses their forward pressure, while the Granby uses explosive shoulder roll mechanics to create distance. Peterson scores points; Granby escapes to neutral.",
         "answer_line": "Peterson reverses to top position",
         "distractors": {
@@ -303,10 +304,11 @@
           "trap": [
             "Peterson escapes like granby"
           ]
-        }
+        },
+        "id": "7f476982"
       },
       {
-        "question": "They have seatbelt control and drive forward on your turtle: Peterson roll or another escape?",
+        "question": "Turtle, they have the seatbelt and drive: which escape do you pick?",
         "answer": "With seatbelt control established, the Peterson Roll becomes riskier because opponent can follow the roll and end up in back mount. Better options include hand fighting to break the seatbelt grip first, or executing a sit-through to the choking arm side. Only attempt Peterson Roll against seatbelt control if you can isolate and trap their arm during the capture phase, converting their control grip into your reversal grip.",
         "answer_line": "Break seatbelt or sit-through",
         "distractors": {
@@ -317,10 +319,11 @@
           "trap": [
             "Keep driving forward into it"
           ]
-        }
+        },
+        "id": "c1b028ed"
       },
       {
-        "question": "What adjustments should you make to the Peterson Roll in no-gi situations?",
+        "question": "Peterson Roll, no-gi: what grip adjustment do you make?",
         "answer": "In no-gi, wrist grips are less secure due to sweat. Use a two-on-one grip for additional control security, or trap opponent's arm in the crook of your elbow rather than relying on wrist grip alone. You can also use an overhook on their arm to secure the trap. Execute with even more explosive commitment since any slippage in grip will cause the technique to fail.",
         "answer_line": "Two-on-one grip or arm trap",
         "distractors": {
@@ -331,10 +334,11 @@
           "trap": [
             "Rely on wrist grip alone"
           ]
-        }
+        },
+        "id": "c1736dbb"
       },
       {
-        "question": "What direction of force must your hips generate during the Peterson Roll?",
+        "question": "Peterson Roll: in what direction must your hips drive?",
         "answer": "Your hips must generate force in a diagonal downward-and-through direction, threading your near hip underneath your torso toward the far side. The force direction is not purely lateral or purely forward - it is a combined motion that uses the ground as a surface to slide against while pulling the opponent's trapped arm across your center line. The hip drives perpendicular to the opponent's pressure vector, redirecting their forward energy into rotational momentum.",
         "answer_line": "Diagonal hip drive underneath",
         "distractors": {
@@ -345,10 +349,11 @@
           "trap": [
             "Push straight up and over"
           ]
-        }
+        },
+        "id": "e6561939"
       },
       {
-        "question": "Your Peterson roll stalls halfway through the rotation: what went wrong and how do you recover?",
+        "question": "Peterson Roll stalls halfway through: how do you recover?",
         "answer": "Getting stuck mid-roll typically results from insufficient explosive commitment, attempting without adequate forward pressure from the opponent, or losing wrist control during rotation. To recover, do not try to complete the stalled roll. Instead, immediately abandon the attempt and use the inverted position to either granby roll the rest of the way through to guard recovery, or post and scramble back to turtle. Staying stuck mid-roll exposes your back and neck to attacks.",
         "answer_line": "Abandon roll, granby or scramble",
         "distractors": {
@@ -359,7 +364,8 @@
           "trap": [
             "Force the roll to complete"
           ]
-        }
+        },
+        "id": "8cb4ce99"
       }
     ],
     "safety_considerations": "The Peterson Roll is generally a low-risk technique, but practitioners should be aware of several safety factors. During the rolling motion, protect your neck by keeping chin tucked tight to your shoulder - exposing the neck during rotation can allow guillotine or front headlock attacks. Practice the rolling mechanics slowly before adding speed to ensure you're not landing on your head or neck. When drilling with a partner, ensure they know to release grips if you get stuck mid-roll to prevent shoulder strain. Be cautious executing this technique near walls or other training pairs, as the roll requires space. If you have existing shoulder or neck injuries, modify training intensity and avoid this technique until cleared, as the rotation places stress on these areas.",
@@ -462,7 +468,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that a Peterson Roll is being attempted?",
+        "question": "Turtle top: what is the earliest cue of a Peterson Roll?",
         "answer": "The earliest cue is when the bottom player reaches back with their near arm to capture your wrist or sleeve instead of maintaining their standard defensive turtle posture with elbows tight to knees. This reaching motion indicates they are initiating the arm trap that is essential for the Peterson Roll. Recognizing this immediately allows you to either withdraw the targeted arm or post your free hand before the roll can develop.",
         "answer_line": "They reach back for your wrist",
         "distractors": {
@@ -473,10 +479,11 @@
           "trap": [
             "They relax grip, seems safe"
           ]
-        }
+        },
+        "id": "96e5cbc6"
       },
       {
-        "question": "Why is over-committing forward pressure the most common mistake when defending the Peterson Roll?",
+        "question": "Peterson Roll defense: why does overcommitting forward hurt you?",
         "answer": "The Peterson Roll specifically exploits forward weight commitment by channeling that momentum into rotational force for the reversal. When you drive straight forward into a turtled opponent, you provide exactly the energy they need to fuel the roll. The more you push forward, the easier the roll becomes. Instead, distribute weight at an angle through shoulder pressure while keeping hips back and low, maintaining the ability to sprawl instantly without providing rollable momentum.",
         "answer_line": "It fuels their roll momentum",
         "distractors": {
@@ -487,10 +494,11 @@
           "trap": [
             "Drive straight forward harder"
           ]
-        }
+        },
+        "id": "c2737edd"
       },
       {
-        "question": "Your opponent captures your wrist and you feel their hip begin to load - is it too late to defend?",
+        "question": "Peterson Roll, wrist caught and hip loading: too late to defend?",
         "answer": "Not if you respond immediately. The critical window between wrist capture and full roll initiation is approximately one to two seconds. In that window, you can either strip the grip by sharply pulling your arm toward your own hip while circling your hand, or sprawl your hips back forcefully while posting your free hand on the mat. If you feel full rotational momentum already carrying you, switch to the follow strategy - maintain chest-to-back connection and follow the roll to secure back control rather than fighting the physics.",
         "answer_line": "No, strip grip or sprawl fast",
         "distractors": {
@@ -501,10 +509,11 @@
           "trap": [
             "Freeze and hope they stop"
           ]
-        }
+        },
+        "id": "9f61ea23"
       },
       {
-        "question": "How should you modify your turtle top attacks to minimize Peterson Roll vulnerability?",
+        "question": "Turtle top: how do you attack while avoiding the Peterson Roll?",
         "answer": "Never extend a single arm for underhook or harness without maintaining a secondary post or control point with your other hand. Use sequential grips rather than diving both arms in simultaneously. Approach the seatbelt by first establishing one control point securely, then adding the second while the first provides your base. When attacking from turtle top against a Peterson Roll-aware opponent, consider using front headlock entries that control the head rather than reaching behind for harness, reducing the arm exposure that the Peterson Roll requires.",
         "answer_line": "Keep a secondary post always",
         "distractors": {
@@ -515,10 +524,11 @@
           "trap": [
             "Extend one arm with no post"
           ]
-        }
+        },
+        "id": "22489a2b"
       },
       {
-        "question": "When is following the Peterson Roll to maintain back control a better option than trying to stop it?",
+        "question": "Peterson Roll: when is following the roll better than stopping it?",
         "answer": "Following the roll is the better option when the roll has already developed significant rotational momentum that posting alone cannot stop, typically when your wrist has been captured and the bottom player's hip has already threaded underneath. At this point, fighting the roll wastes energy and usually fails. By maintaining tight chest-to-back connection, keeping your seatbelt grip, and threading your hooks during the rotation, you can convert their reversal attempt into your advancement to full back control with hooks.",
         "answer_line": "When momentum is already rolling",
         "distractors": {
@@ -529,7 +539,8 @@
           "trap": [
             "Always post and fight the roll"
           ]
-        }
+        },
+        "id": "2a68b795"
       }
     ],
     "training_progressions": [

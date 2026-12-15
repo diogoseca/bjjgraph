@@ -798,7 +798,7 @@
     ],
     "flashcards": [
       {
-        "question": "In Z-Guard, they drive heavy pressure into your knee shield—how do you keep the position?",
+        "question": "Z-Guard bottom, heavy pressure on your shield: how do you keep it?",
         "answer": "Rather than fighting the pressure head-on, use hip mobility to create an angle by escaping your hips slightly away from the pressure. Simultaneously extend your knee shield more forcefully into their shoulder while keeping your foot hooked on their hip for additional distance control. If pressure continues to increase, this is actually your cue to transition to deep half guard by allowing them to collapse your frame while you dive underneath them.",
         "answer_line": "Angle hips, extend shield harder",
         "distractors": {
@@ -809,7 +809,8 @@
           "trap": [
             "Straighten legs and go flat"
           ]
-        }
+        },
+        "id": "3321f337"
       },
       {
         "question": "What are the essential grips for maintaining Z-Guard effectively?",
@@ -826,7 +827,7 @@
         }
       },
       {
-        "question": "How do you shut down the opponent's primary passing attack - the knee slice?",
+        "question": "Z-Guard, bottom, they try the knee slice: how do you stop it?",
         "answer": "Prevent the knee slice by maintaining constant tension in your knee shield against their shoulder rather than letting it drop to their hip. Control their far arm to prevent them from establishing the crossface that enables the slice. Keep your hips angled rather than square - if they begin the slice motion, hip escape away while maintaining the underhook to create space. If they commit hard to the slice, use their forward momentum to enter deep half or execute an underhook sweep.",
         "answer_line": "Keep shield tension, hips angled",
         "distractors": {
@@ -837,7 +838,8 @@
           "trap": [
             "Let shield drop to their hip"
           ]
-        }
+        },
+        "id": "8ecd8d30"
       },
       {
         "question": "What grip priorities should you establish when first entering Z-Guard?",
@@ -854,7 +856,7 @@
         }
       },
       {
-        "question": "How should you apply the knee shield for maximum defensive effectiveness?",
+        "question": "Z-Guard bottom: where does your knee shield go, and at what angle?",
         "answer": "Position your knee directly into opponent's shoulder or collarbone rather than their chest or bicep. Angle your shin upward at approximately 45 degrees with your foot hooking their hip or thigh to create maximum distance. Maintain constant active pressure - think of it as a spring that must stay loaded. Your knee shield should feel like a barrier they cannot simply push through, redirecting their pressure rather than absorbing it.",
         "answer_line": "Knee on shoulder, 45-degree shin",
         "distractors": {
@@ -865,10 +867,11 @@
           "trap": [
             "Drop knee to their hip low"
           ]
-        }
+        },
+        "id": "d7138a0b"
       },
       {
-        "question": "Your opponent begins circling toward your back to avoid the knee shield - how should you react?",
+        "question": "Z-Guard bottom, they circle toward your back: how do you react?",
         "answer": "Recognize this as an offensive opportunity rather than a defensive problem. As they circle, use your underhook to follow their movement and begin climbing up their back. Convert your bottom hook to a back hook and look to establish seatbelt control. If they've overcommitted to the circle, you may be able to take their back directly. If they stop mid-circle, use the angle they've created to hit the old school sweep or transition to electric chair.",
         "answer_line": "Follow circle, climb to back",
         "distractors": {
@@ -879,10 +882,11 @@
           "trap": [
             "Release underhook, let them pass"
           ]
-        }
+        },
+        "id": "87f2719b"
       },
       {
-        "question": "In Z-Guard, how do you manage energy against a pressure passer collapsing your frames?",
+        "question": "Z-Guard bottom, passer collapsing your frames: how do you save energy?",
         "answer": "Conserve energy by using frames and leverage rather than muscular resistance. Let your skeletal structure bear the weight through proper knee shield positioning rather than holding them off with arm strength. Use opponent's pressure to load your sweeps - when they push, that energy can be redirected into sweep attempts. If position becomes too compromised, transition to deep half rather than exhausting yourself defending a deteriorating Z-Guard.",
         "answer_line": "Use frames, redirect pressure",
         "distractors": {
@@ -893,10 +897,11 @@
           "trap": [
             "Tense up and push back hard"
           ]
-        }
+        },
+        "id": "3af944d2"
       },
       {
-        "question": "Your Z-Guard knee shield partly collapses but you aren't passed—what's your recovery strategy?",
+        "question": "Z-Guard bottom, shield partly collapsed, not passed: what now?",
         "answer": "Immediately make a decision - either re-establish the knee shield or commit to a transition. To recover, hip escape aggressively while using your arms to frame and create space, then re-insert the knee shield before they can settle their weight. If recovery isn't possible, accept the collapse and dive into deep half guard using their forward momentum. The worst option is staying in the halfway position where you have neither good defense nor offensive options.",
         "answer_line": "Re-insert shield or go deep half",
         "distractors": {
@@ -907,7 +912,8 @@
           "trap": [
             "Stay in halfway position"
           ]
-        }
+        },
+        "id": "fec543d9"
       }
     ],
     "clips": [
@@ -928,7 +934,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structural configuration defines Z-Guard and distinguishes it from ordinary half guard?",
+      "question": "Z-Guard: what sets it apart from ordinary half guard?",
       "answer": "Z-Guard is a half guard variation where the bottom player's inside leg traps one of the top player's legs while the outside leg forms a high knee shield, with the shin angled across the top player's shoulder or upper chest. Viewed from the side, the trapped-leg and shielding-leg geometry resembles the letter 'Z', which gives the position its name. Unlike flat half guard where the bottom player accepts chest-to-chest pressure, Z-Guard interposes the shin as a wedge that holds the top player at distance. This shin barrier is the single feature that separates the configuration from a standard half guard entanglement.",
       "answer_line": "Shin wedge holds at distance",
       "distractors": {
@@ -939,10 +945,11 @@
         "trap": [
           "Drop shield, hug chest tight"
         ]
-      }
+      },
+      "id": "4e2327a4"
     },
     {
-      "question": "Why is the height of the knee shield on the torso such a critical variable in Z-Guard?",
+      "question": "Z-Guard: where on their torso should your knee shield sit?",
       "answer": "The knee shield's contact point directly determines how much leverage the frame generates against the top player's forward pressure. When the knee is placed high on the shoulder or collarbone, it sits far from the top player's hips and creates a long lever that makes weight consolidation mechanically disadvantageous. When the shield slides low toward the hip or belly, the lever shortens and the top player can begin driving chest-to-chest to flatten the frame. This height distinction is exactly what separates Z-Guard from standard knee shield half guard, where the knee rides lower on the hip.",
       "answer_line": "High shield creates longer lever",
       "distractors": {
@@ -953,7 +960,8 @@
         "trap": [
           "Drop knee low onto their hip"
         ]
-      }
+      },
+      "id": "ec9cc68d"
     },
     {
       "question": "Which contact and control points hold Z-Guard together for both players?",

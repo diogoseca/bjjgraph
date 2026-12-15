@@ -74,7 +74,7 @@ description: "Learn to execute the back take from armbar control in BJJ. Step-by
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary indicator that you should abandon the armbar and transition to the back take?",
+      "name": "Armbar top: what main sign tells you to switch to the back take?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary indicator is the opponent committing to turning their body toward you as a defensive response. This rotation, often accompanied by hand clasping and hip movement toward the trapped arm side, is the biomechanical precondition that exposes their back. You should initiate the transition when the opponent has committed enough rotation that they cannot easily reverse direction, but before they complete their escape to a stable position."
@@ -82,7 +82,7 @@ description: "Learn to execute the back take from armbar control in BJJ. Step-by
     },
     {
       "@type": "Question",
-      "name": "Which grip do you establish first when transitioning from armbar control to back control?",
+      "name": "Armbar to back control: which grip do you establish first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Shift your top hand from the wrist to the opponent's far shoulder or collar before releasing your bottom hand. This maintains upper body connection during the critical transition moment. The seatbelt grip is then established as the primary back control grip once you have threaded the first hook, with one arm over the shoulder and one under the armpit with hands clasped at chest level."
@@ -90,7 +90,7 @@ description: "Learn to execute the back take from armbar control in BJJ. Step-by
     },
     {
       "@type": "Question",
-      "name": "They clasp their hands and turn into you during your armbar: what's your immediate response?",
+      "name": "Armbar, they clasp hands and turn into you: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately begin the back take transition by shifting your top hand to their far shoulder while maintaining bottom hand contact on their hip. Lift your face-side leg to allow their rotation to continue, and thread your bottom leg as the first hook around their far hip as their back opens. The opponent's clasped hands and turning tell you the armbar is well-defended, making the back take the higher-percentage option."
@@ -98,7 +98,7 @@ description: "Learn to execute the back take from armbar control in BJJ. Step-by
     },
     {
       "@type": "Question",
-      "name": "What happens if you release the leg across the face before establishing upper body control?",
+      "name": "Armbar back take, leg off before upper body control: what happens?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You create a dangerous control gap where the opponent can complete their rotation to face you, sit up, or explode out of the position entirely. Without the leg across the face acting as a control point, and without a new upper body grip to replace it, the opponent has momentary freedom of movement that they can exploit to escape. Always establish shoulder or collar control before releasing the leg to ensure continuous connection throughout the transition."
@@ -106,7 +106,7 @@ description: "Learn to execute the back take from armbar control in BJJ. Step-by
     },
     {
       "@type": "Question",
-      "name": "How do you prevent the opponent from completing their escape during the transition window?",
+      "name": "Armbar to back take: how do you stop their escape mid-transition?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Maintain continuous physical contact by overlapping your old and new control points. Your bottom hand stays on their hip as an anchor while your top hand transitions to their shoulder. Thread the first hook immediately as the face-side leg lifts, replacing lower body control before it is lost. The key is eliminating dead time between releasing armbar grips and establishing back control grips so the opponent never has a moment of complete freedom."
@@ -114,7 +114,7 @@ description: "Learn to execute the back take from armbar control in BJJ. Step-by
     },
     {
       "@type": "Question",
-      "name": "What is the correct hook insertion order when taking the back from armbar control?",
+      "name": "Armbar to back take: which hook goes in first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Insert the bottom leg hook first because it is already positioned closest to the opponent's hip from the armbar position. As the opponent turns and their far hip becomes accessible, this leg naturally threads behind them. The second hook comes from the leg that was across their face, which swings over the opponent's body after the seatbelt grip is established. This sequence maintains constant lower body contact throughout the transition."

@@ -102,7 +102,7 @@
     ],
     "flashcards": [
       {
-        "question": "In Cross Ashi-Garami, why do you cross your outside leg over their trapped leg?",
+        "question": "Cross Ashi-Garami: what does crossing your outside leg over theirs do?",
         "answer": "The crossed leg creates a wedge effect that prevents the opponent from sitting up or rotating their hips effectively. This configuration generates superior mechanical advantage for heel hook applications by controlling both hip rotation and lower leg movement simultaneously, while also limiting the opponent's escape options by trapping the leg between two points of control.",
         "answer_line": "Blocks hip rotation for heel hook",
         "distractors": {
@@ -113,10 +113,11 @@
           "trap": [
             "Frees hips for back take"
           ]
-        }
+        },
+        "id": "18bc160e"
       },
       {
-        "question": "In Cross Ashi top, they sit up aggressively to frame - what adjustment holds the position?",
+        "question": "Cross Ashi top, they sit up to frame: what adjustment holds it?",
         "answer": "Drive your inside hook deeper behind their hip while pulling their heel tighter to your chest, creating increased tension that pulls them back down. Simultaneously, consider attacking with the heel hook to punish their attempt to sit up, as their upward movement often exposes the heel more clearly. The threat of immediate submission forces them to abandon the sit-up attempt.",
         "answer_line": "Deepen hook, tighten heel",
         "distractors": {
@@ -127,10 +128,11 @@
           "trap": [
             "Let them sit, follow up later"
           ]
-        }
+        },
+        "id": "add44f0b"
       },
       {
-        "question": "What are the essential grip configurations for maintaining Cross Ashi-Garami control?",
+        "question": "Cross Ashi-Garami top: which grips hold the control?",
         "answer": "The primary grip is a cup grip on the heel with both hands, palm across the Achilles tendon and fingers pointing toward the toes. This controls heel rotation completely. The elbows should stay tight to the body for maximum leverage. Secondary control comes from your legs - inside hook behind their hip and outside leg crossing at shin level create a pinching effect that traps the leg.",
         "answer_line": "Cup grip heel, elbows tight",
         "distractors": {
@@ -141,10 +143,11 @@
           "trap": [
             "Let go of heel, control knee only"
           ]
-        }
+        },
+        "id": "323f0de2"
       },
       {
-        "question": "How should you position your hips relative to your opponent's body for optimal control?",
+        "question": "Cross Ashi-Garami top: how do you angle your hips to their hips?",
         "answer": "Your hips should be perpendicular (90 degrees) to your opponent's hip line, creating an L-shape between your bodies. This angle maximizes your control over their hip rotation and provides optimal leverage for both maintaining the position and finishing submissions. Being square to them allows forward pressure and easier escape.",
         "answer_line": "Hips perpendicular, L-shape",
         "distractors": {
@@ -155,10 +158,11 @@
           "trap": [
             "Face opponent for pressure"
           ]
-        }
+        },
+        "id": "ec07e9ff"
       },
       {
-        "question": "In Cross Ashi-Garami, how do you counter them kicking their outside leg straight free?",
+        "question": "Cross Ashi-Garami, they kick the outside leg straight free: what now?",
         "answer": "Use their straightening motion as an opportunity to transition to Saddle by crossing your feet and securing deeper control. Their extension actually helps you enter a more dominant position. Alternatively, if your heel grip is strong, their straightening creates optimal finishing mechanics for the heel hook since full leg extension increases rotational force on the knee.",
         "answer_line": "Finish heel hook or enter saddle",
         "distractors": {
@@ -169,10 +173,11 @@
           "trap": [
             "Let leg go, reset guard"
           ]
-        }
+        },
+        "id": "dd206db3"
       },
       {
-        "question": "What is the correct weight distribution and body positioning for maintaining Cross Ashi-Garami?",
+        "question": "Cross Ashi-Garami top: how do you position your body and weight?",
         "answer": "Maintain an elevated upper body position by sitting up rather than lying flat - this provides better control and offensive options. Your weight should be centered over your hips with slight forward pressure toward the opponent. Keep your core engaged to prevent being pulled off-balance when the opponent attempts to create space or frame.",
         "answer_line": "Sit up, forward pressure",
         "distractors": {
@@ -183,10 +188,11 @@
           "trap": [
             "Drop flat to conserve energy"
           ]
-        }
+        },
+        "id": "03bb0456"
       },
       {
-        "question": "Your opponent turns their knee toward you to hide their heel - what is your response?",
+        "question": "Cross Ashi, they turn the knee in to hide the heel: what do you do?",
         "answer": "Their inward rotation exposes the opportunity to transition to Inside Ashi-Garami by adjusting your leg position to the inside. Follow their rotation by scooting your hips and maintaining constant pressure. You can also use the rotation to enter the Saddle position, which provides even greater control and submission options from their turned position.",
         "answer_line": "Follow rotation into saddle",
         "distractors": {
@@ -197,10 +203,11 @@
           "trap": [
             "Let go and reshoot takedown"
           ]
-        }
+        },
+        "id": "c60d8583"
       },
       {
-        "question": "How do you manage energy expenditure while maintaining Cross Ashi-Garami over extended periods?",
+        "question": "Cross Ashi-Garami top: how do you save energy while holding it long?",
         "answer": "Focus on structural control rather than muscular tension. Let your leg positioning and body angle do the work rather than gripping excessively hard. Maintain just enough tension to prevent escape while staying relaxed enough to flow between submission attempts. Attack in waves rather than constant pressure, using submission threats to keep opponent defensive without burning energy.",
         "answer_line": "Use structure, attack in waves",
         "distractors": {
@@ -211,7 +218,8 @@
           "trap": [
             "Release grip to rest fully"
           ]
-        }
+        },
+        "id": "eaabb198"
       }
     ],
     "decision_tree": [
@@ -517,7 +525,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the most critical defensive leg configuration when caught in Cross Ashi-Garami Bottom?",
+        "question": "Cross Ashi bottom: how do you position your trapped leg to defend?",
         "answer": "Keep your trapped leg's knee flexed with your heel pulled toward your hip rather than allowing full leg extension. This bent knee position reduces the opponent's leverage for heel hook finishes by limiting the rotational force they can generate. Additionally, point your toes away from the opponent and maintain foot flexion to make it harder for them to expose and grip your heel.",
         "answer_line": "Flex knee, heel to hip",
         "distractors": {
@@ -528,10 +536,11 @@
           "trap": [
             "Fully extend leg to kick free"
           ]
-        }
+        },
+        "id": "06e70de1"
       },
       {
-        "question": "They have cross ashi control but no heel grip yet - what is your immediate priority?",
+        "question": "Cross Ashi bottom, no heel grip yet: what do you do first?",
         "answer": "Immediately engage in aggressive hand fighting to prevent them from locking their grip on your heel. Use both hands to control their wrists and break any developing grips by pulling their hands apart at the thumbs. Simultaneously, sit up to create frames and establish upper body posture, as these defensive structures buy time and create escape opportunities before the submission threat becomes critical.",
         "answer_line": "Hand fight grip, sit up",
         "distractors": {
@@ -542,10 +551,11 @@
           "trap": [
             "Lie back and wait it out"
           ]
-        }
+        },
+        "id": "ba66b2c5"
       },
       {
-        "question": "What are the essential frames and body positioning for defending from Cross Ashi-Garami Bottom?",
+        "question": "Cross Ashi bottom: which frames and body positions defend best?",
         "answer": "Sit up or post on your elbows rather than lying flat on your back - this creates active defensive frames and improves your ability to manage distance. Use your free leg to push on opponent's hips, shoulders, or head to prevent them from settling into optimal finishing position. Your hands should actively control opponent's grips or push on their body. This elevated posture limits their submission leverage and creates escape opportunities.",
         "answer_line": "Post elbows, push with free leg",
         "distractors": {
@@ -556,10 +566,11 @@
           "trap": [
             "Relax flat to save energy"
           ]
-        }
+        },
+        "id": "b3551dc6"
       },
       {
-        "question": "Caught in cross ashi, they start rotating your heel with a secure grip - what do you do?",
+        "question": "Cross Ashi, they rotate your heel with a secure grip: what do you do?",
         "answer": "If the heel hook is locked in with figure-four configuration and rotation has begun, you must tap immediately to prevent serious knee injury. Heel hooks damage the knee ligaments (MCL, LCL, ACL) and can cause permanent injury within seconds of rotation. There is no shame in tapping early - recognizing tap-worthy positions is a fundamental safety skill in leg lock grappling. Never try to muscle out of a secured heel hook.",
         "answer_line": "Tap immediately",
         "distractors": {
@@ -570,10 +581,11 @@
           "trap": [
             "Try to spin out fast"
           ]
-        }
+        },
+        "id": "de576db5"
       },
       {
-        "question": "When is the optimal timing to attempt your escape from Cross Ashi-Garami Bottom?",
+        "question": "Cross Ashi bottom: when do you try to escape?",
         "answer": "The best escape windows occur when your opponent loosens their leg control to adjust grips, reposition their body, or transition to another position like Saddle. Watch for moments when their inside hook loses depth or their outside cross becomes less tight. These transitional moments create space for leg extraction or counter-entanglement entries. Attempting escape against tight control wastes energy and risks injury.",
         "answer_line": "Escape as control loosens",
         "distractors": {
@@ -584,10 +596,11 @@
           "trap": [
             "Thrash while heel is exposed"
           ]
-        }
+        },
+        "id": "6722f7a7"
       },
       {
-        "question": "From cross ashi bottom, their inside leg becomes exposed - what counter-attack opens up?",
+        "question": "Cross Ashi bottom, their inside leg is exposed: what counter opens?",
         "answer": "When their inside leg becomes available, you can enter your own Inside Ashi-Garami by threading your legs around their exposed leg. This counter-entanglement entry changes the dynamic from purely defensive to exchanging leg attacks. If successful, you may achieve a dominant position or at minimum create a neutral leg entanglement exchange where both players have submission threats.",
         "answer_line": "Enter inside ashi garami",
         "distractors": {
@@ -598,10 +611,11 @@
           "trap": [
             "Extend trapped leg fully"
           ]
-        }
+        },
+        "id": "d7873690"
       },
       {
-        "question": "What is the danger of attempting to spin or roll out of Cross Ashi-Garami without proper timing?",
+        "question": "Cross Ashi bottom: why is spinning out with bad timing dangerous?",
         "answer": "Rotational escape attempts without proper timing feed directly into the heel hook finish by creating rotation that the opponent can follow and amplify. Your spinning motion actually helps them apply the finishing mechanics of the submission. Only attempt rotational escapes when the opponent's leg control is clearly compromised and the escape path is open. Premature rotation dramatically increases injury risk.",
         "answer_line": "Rotation feeds the heel hook finish",
         "distractors": {
@@ -612,10 +626,11 @@
           "trap": [
             "Opponent takes your back"
           ]
-        }
+        },
+        "id": "7c48ed33"
       },
       {
-        "question": "How should you manage your energy expenditure while defending Cross Ashi-Garami Bottom?",
+        "question": "Cross Ashi bottom: how do you manage your energy while defending?",
         "answer": "Stay calm and move systematically rather than making explosive, panicked movements. Conserve energy by focusing on efficient hand fighting and frame maintenance rather than constant struggling. Attack escape opportunities decisively when they appear, but avoid wasting energy against tight control. Panicked movements can lead to self-inflicted injury and accelerate fatigue without improving your position.",
         "answer_line": "Stay calm, move systematically",
         "distractors": {
@@ -626,7 +641,8 @@
           "trap": [
             "Wrench your leg out in a panic"
           ]
-        }
+        },
+        "id": "f83f983a"
       }
     ],
     "decision_tree": [
@@ -872,7 +888,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What structure defines Cross Ashi-Garami versus standard parallel Ashi-Garami?",
+      "question": "Cross Ashi-Garami: what setup sets it apart from standard Ashi-Garami?",
       "answer": "In Cross Ashi-Garami the controlling player's legs cross over one another around the opponent's trapped leg, rather than running parallel to it as in standard Ashi. This crossing forms a figure-four-like wedge that pinches the isolated leg between two independent points of contact, one inside hook behind the hip and one outside leg crossing at shin level. The wedge converts the leg configuration into a rigid frame that resists being kicked apart, which is why the position generates more rotational control than parallel Ashi. The trade-off is that the crossed structure orients the trapped foot for heel exposure, raising the stakes for both players.",
       "answer_line": "Crossed legs form a wedge",
       "distractors": {
@@ -883,7 +899,8 @@
         "trap": [
           "Legs uncross for base"
         ]
-      }
+      },
+      "id": "ab3a047b"
     },
     {
       "question": "Why does the crossed-leg wedge give more rotational control than parallel legs?",

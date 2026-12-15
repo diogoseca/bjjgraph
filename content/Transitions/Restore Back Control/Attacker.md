@@ -74,7 +74,7 @@ description: "How to execute Restore Back Control in BJJ. Attacking perspective 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the recovery hierarchy when restoring back control, and why does this order matter?",
+      "name": "Restoring Back Control: what is the recovery order?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The hierarchy is: chest connection first, hooks second, grips third. Chest-to-back contact is the anchor that prevents the opponent from turning to face you—without it, hook position is irrelevant because they can complete the escape by rotating. Hooks prevent hip escape and maintain lower body control, providing the platform for upper body grip work. Grips create threats and fine control but cannot compensate for missing hooks or chest contact. Following this hierarchy ensures you address the most critical element first."
@@ -82,7 +82,7 @@ description: "How to execute Restore Back Control in BJJ. Attacking perspective 
     },
     {
       "@type": "Question",
-      "name": "They clear your bottom hook but your top hook and seat belt remain—what is your priority?",
+      "name": "Back Control, bottom hook out, top hook kept: what is your priority?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately drive your chest deeper into their back to prevent them from sliding their hips to the mat. Then follow their hip movement with your own hips and work to re-insert the bottom hook by curling your leg under their thigh. The bottom hook is priority because it prevents the most common escape completion—the hip slide to mat that allows them to turn into you. Do not sacrifice chest connection to chase the hook."
@@ -90,7 +90,7 @@ description: "How to execute Restore Back Control in BJJ. Attacking perspective 
     },
     {
       "@type": "Question",
-      "name": "Why is following the opponent's escape momentum more effective than static resistance?",
+      "name": "Back Control, they escape: what do you do with their momentum?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Static resistance creates a force-on-force battle that the escaping player can win by changing direction or using explosive movements. Following the escape momentum allows you to maintain contact without exhausting yourself, and the opponent's movement actually creates angles and openings for hook re-insertion. When you ride their movement, you can redirect their energy back into control rather than fighting against it. This also prevents the common scenario where the opponent feints one direction and escapes the other."
@@ -98,7 +98,7 @@ description: "How to execute Restore Back Control in BJJ. Attacking perspective 
     },
     {
       "@type": "Question",
-      "name": "When should you abandon the restoration attempt and transition to an alternative position?",
+      "name": "Restoring Back Control: when do you give up and switch positions?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Abandon restoration when: the opponent has fully turned to face you (transition to front headlock or turtle top), chest connection is completely broken and they have created significant distance (transition to turtle top and look for re-entry), or they have established a solid guard framework (accept the guard position and begin passing). The key indicator is whether you still have a realistic path to restoring chest contact—if not, transitioning to a strong secondary position preserves your advantage rather than fighting a lost battle."
@@ -106,7 +106,7 @@ description: "How to execute Restore Back Control in BJJ. Attacking perspective 
     },
     {
       "@type": "Question",
-      "name": "How does grip switching during restoration create offensive opportunities?",
+      "name": "Back Control, restoring: how does switching grips free your hooks?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When you switch from a compromised seat belt to a collar grip or gift wrap, the new grip creates a different submission threat that the opponent must address with a different defensive pattern. This forces them to stop their escape and redirect their hands to the new threat, creating a window for hook re-insertion. For example, switching to collar grip threatens a bow and arrow choke, which forces their hands to their neck, freeing your hooks from grip fighting. Each grip switch resets their defensive framework and interrupts escape momentum."
@@ -114,7 +114,7 @@ description: "How to execute Restore Back Control in BJJ. Attacking perspective 
     },
     {
       "@type": "Question",
-      "name": "What is the optimal timing window to begin restoring back control after a hook is cleared?",
+      "name": "Back Control, hook cleared: how soon do you start restoring?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal window is within the first one to two seconds after the hook is cleared, before the opponent can chain their hook clearance into a secondary escape action like turning or scooting hips away. During this brief window, the opponent is still committed to the clearing motion and has not yet redirected their energy toward the next phase of escape. Delaying beyond this window allows them to build momentum in a new escape direction, making restoration exponentially harder. Immediate recognition and response during the clearing motion itself produces the highest restoration success rate."

@@ -186,7 +186,7 @@
     ],
     "flashcards": [
       {
-        "question": "Dead Orchard defense: both arms are inside the high leg triangle; what is the immediate threat?",
+        "question": "Dead Orchard, defending, both arms trapped: what is the main threat?",
         "answer": "Treat a high leg triangle containing both your arms as an arm-lock threat even when the neck is not being choked.",
         "answer_line": "An isolated elbow can be extended",
         "distractors": {
@@ -197,10 +197,11 @@
           "trap": [
             "Elbow extension frees the shoulder"
           ]
-        }
+        },
+        "id": "60d3cd33"
       },
       {
-        "question": "Dead Orchard defense: what arm position avoids offering an easy straight-arm lever?",
+        "question": "Dead Orchard, defending: what arm position denies a straight arm?",
         "answer": "Keep the arms compact and avoid offering a straight arm while trying to force posture.",
         "answer_line": "Keep your elbows bent and compact",
         "distractors": {
@@ -211,10 +212,11 @@
           "trap": [
             "Lock both arms overhead and lift"
           ]
-        }
+        },
+        "id": "e158a578"
       },
       {
-        "question": "Dead Orchard defense: before the legs close high, where can an early frame interrupt the climb?",
+        "question": "Dead Orchard, defending: where can an early frame stop the climb?",
         "answer": "Maintain an early frame at the hip or thigh before the figure-four closes around the shoulders.",
         "answer_line": "Against the hip or approaching thigh",
         "distractors": {
@@ -225,10 +227,11 @@
           "trap": [
             "Across your chest, missing the thigh"
           ]
-        }
+        },
+        "id": "a88715cf"
       },
       {
-        "question": "Dead Orchard defense: what is the order for withdrawing a shoulder from the enclosure?",
+        "question": "Dead Orchard, defending: what comes first to withdraw your shoulder?",
         "answer": "Work on opening the leg enclosure before withdrawing the shoulder and elbow together; stop if an arm is already loaded.",
         "answer_line": "Open legs; clear shoulder and elbow",
         "distractors": {
@@ -239,10 +242,11 @@
           "trap": [
             "Twist the wrist, shoulders enclosed"
           ]
-        }
+        },
+        "id": "5fb6be63"
       },
       {
-        "question": "Dead Orchard defense: when can you safely begin rebuilding upright posture?",
+        "question": "Dead Orchard, defending: when do you start rebuilding upright posture?",
         "answer": "Only raise posture after the shoulder line is free; a sudden pull can extend a captured elbow.",
         "answer_line": "Once the shoulder line is free",
         "distractors": {
@@ -253,10 +257,11 @@
           "trap": [
             "Once a hand reaches their hip"
           ]
-        }
+        },
+        "id": "86521e47"
       },
       {
-        "question": "Dead Orchard defense: with both hands trapped, how can you signal the attacker to stop?",
+        "question": "Dead Orchard, both hands trapped: how do you signal them to stop?",
         "answer": "Use a verbal tap or foot tap if both hands are trapped, and do not rely on pain to judge remaining range.",
         "answer_line": "Give a clear verbal or foot tap",
         "distractors": {
@@ -267,10 +272,11 @@
           "trap": [
             "Use an unagreed head gesture alone"
           ]
-        }
+        },
+        "id": "c0bf5a6c"
       },
       {
-        "question": "Dead Orchard defense: what lets the bottom player keep your shoulders within leg reach?",
+        "question": "Dead Orchard, defending: what keeps your shoulders in their reach?",
         "answer": "The bottom player faces the opponent and keeps the hips close beneath the shoulders.",
         "answer_line": "Hips close beneath your shoulders",
         "distractors": {
@@ -281,10 +287,11 @@
           "trap": [
             "Straight knees as hips retreat"
           ]
-        }
+        },
+        "id": "317a3e0d"
       },
       {
-        "question": "Dead Orchard defense: what distinguishes this trap from an anaconda front headlock?",
+        "question": "Dead Orchard, defending: what sets it apart from an anaconda?",
         "answer": "The defining feature is both shoulders and arms enclosed by the legs. An anaconda instead uses an arm loop around the neck and one arm from a front headlock; the two controls require different body configurations.",
         "answer_line": "Legs enclose both shoulders and arms",
         "distractors": {
@@ -295,7 +302,8 @@
           "trap": [
             "High legs with both elbows free"
           ]
-        }
+        },
+        "id": "e7d095c3"
       }
     ],
     "clips": [
@@ -490,7 +498,7 @@
     ],
     "flashcards": [
       {
-        "question": "Dead Orchard control: what must happen before you climb the legs around the shoulders?",
+        "question": "Dead Orchard: what comes before climbing your legs to their shoulders?",
         "answer": "Bring the shoulders close before climbing the legs; reaching for a distant head leaves the guard loose.",
         "answer_line": "Bring their upper body close",
         "distractors": {
@@ -501,10 +509,11 @@
           "trap": [
             "Let posture rise, then cross ankles"
           ]
-        }
+        },
+        "id": "245d7a1d"
       },
       {
-        "question": "Dead Orchard control: how many opposing arms belong inside your high leg figure-four?",
+        "question": "Dead Orchard: how many of their arms belong inside your high legs?",
         "answer": "Confirm that both shoulders remain inside the high leg triangle rather than treating a one-arm triangle as Dead Orchard.",
         "answer_line": "Both arms and both shoulders",
         "distractors": {
@@ -515,10 +524,11 @@
           "trap": [
             "One wrist; shoulders below the knees"
           ]
-        }
+        },
+        "id": "22cc27fe"
       },
       {
-        "question": "Dead Orchard control: how do you bring the leg high without twisting a planted knee?",
+        "question": "Dead Orchard: how do you lift the leg without twisting a fixed knee?",
         "answer": "Turn the hips and bring the knee toward the torso instead of hauling the foot across a fixed knee.",
         "answer_line": "Turn hips; bring knee to your torso",
         "distractors": {
@@ -529,10 +539,11 @@
           "trap": [
             "Straighten knee, force toes inward"
           ]
-        }
+        },
+        "id": "f5d6185e"
       },
       {
-        "question": "Dead Orchard control: what should maintain posture control while your hands isolate an elbow?",
+        "question": "Dead Orchard: what controls posture while your hands isolate an elbow?",
         "answer": "Hold an exposed arm without straightening it to its limit; leg control should carry the posture work.",
         "answer_line": "The high legs around the shoulders",
         "distractors": {
@@ -543,10 +554,11 @@
           "trap": [
             "Both hands pulling only the head"
           ]
-        }
+        },
+        "id": "ec16b512"
       },
       {
-        "question": "Dead Orchard control: the opponent starts withdrawing a shoulder; how should you respond?",
+        "question": "Dead Orchard, they start pulling a shoulder out: what do you do?",
         "answer": "Adjust the hip angle if the opponent starts withdrawing a shoulder, and recover guard if the enclosure opens.",
         "answer_line": "Move hips to follow their shoulders",
         "distractors": {
@@ -557,10 +569,11 @@
           "trap": [
             "Extend the elbow to halt movement"
           ]
-        }
+        },
+        "id": "72900324"
       },
       {
-        "question": "Dead Orchard control: what releases the partner when they tap during arm isolation?",
+        "question": "Dead Orchard, they tap during arm isolation: what do you do?",
         "answer": "Uncross the legs and let the arm go immediately on a tap, pain, or unsafe stacking pressure.",
         "answer_line": "Uncross your legs and let the arm go",
         "distractors": {
@@ -571,10 +584,11 @@
           "trap": [
             "Pull shoulder in before opening legs"
           ]
-        }
+        },
+        "id": "fd13ac17"
       },
       {
-        "question": "Dead Orchard control: where should your pelvis be while you build the high guard?",
+        "question": "Dead Orchard: where is your pelvis while you build the high guard?",
         "answer": "The bottom player faces the opponent and keeps the hips close beneath the shoulders.",
         "answer_line": "Close beneath their shoulder line",
         "distractors": {
@@ -585,10 +599,11 @@
           "trap": [
             "Far away while hands pull the head"
           ]
-        }
+        },
+        "id": "fc6d4f59"
       },
       {
-        "question": "Dead Orchard control: what changes if one opposing shoulder escapes outside your legs?",
+        "question": "Dead Orchard, one shoulder escapes your legs: what is lost?",
         "answer": "The defining feature is both shoulders and arms enclosed by the legs. An anaconda instead uses an arm loop around the neck and one arm from a front headlock; the two controls require different body configurations.",
         "answer_line": "The two-arm enclosure is lost",
         "distractors": {
@@ -599,7 +614,8 @@
           "trap": [
             "A wrist grip keeps shoulders inside"
           ]
-        }
+        },
+        "id": "3a9f07e8"
       }
     ],
     "clips": [

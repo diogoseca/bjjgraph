@@ -186,7 +186,7 @@
     ],
     "flashcards": [
       {
-        "question": "Granby Roll to Guard: what does identify the starting base require?",
+        "question": "Granby Roll to Guard: what position do you start from?",
         "answer": "Begin on the knees and forearms in Turtle/Bottom, underneath or alongside the opponent's controlling ride.",
         "answer_line": "Turtle with a controlling opponent",
         "distractors": {
@@ -197,10 +197,11 @@
           "trap": [
             "A guard recovery without leg entry"
           ]
-        }
+        },
+        "id": "75881cfe"
       },
       {
-        "question": "Granby Roll to Guard: what does check free movement require?",
+        "question": "Granby Roll to Guard: what must be free before you start the recovery?",
         "answer": "Check that the head and rolling shoulder can move safely before beginning the recovery.",
         "answer_line": "Head and rolling shoulder are free",
         "distractors": {
@@ -211,10 +212,11 @@
           "trap": [
             "A standing finish from turtle"
           ]
-        }
+        },
+        "id": "de01ba25"
       },
       {
-        "question": "Granby Roll to Guard: what does use the shoulder path require?",
+        "question": "Granby Roll to Guard: what takes your weight as you roll?",
         "answer": "Roll diagonally across the shoulder and upper back rather than planting the head or loading the neck.",
         "answer_line": "Shoulder and upper back take weight",
         "distractors": {
@@ -225,10 +227,11 @@
           "trap": [
             "A roll supported on the neck"
           ]
-        }
+        },
+        "id": "e16ee611"
       },
       {
-        "question": "Granby Roll to Guard: what does bring the hips through require?",
+        "question": "Granby Roll to Guard: where do your hips go as you roll?",
         "answer": "Bring the hips through the available space while keeping the neck unloaded and the knees free to move.",
         "answer_line": "Hips follow the controlled roll",
         "distractors": {
@@ -239,10 +242,11 @@
           "trap": [
             "A Buggy loop held through the roll"
           ]
-        }
+        },
+        "id": "e4d5bd92"
       },
       {
-        "question": "Granby Roll to Guard: what does reinsert the legs require?",
+        "question": "Granby Roll to Guard: where do your knees go to reinsert the legs?",
         "answer": "Face the opponent and bring the knees back between the bodies as the rolling space opens.",
         "answer_line": "Knees return between the bodies",
         "distractors": {
@@ -253,10 +257,11 @@
           "trap": [
             "A guard recovery without leg entry"
           ]
-        }
+        },
+        "id": "303ce0e4"
       },
       {
-        "question": "Granby Roll to Guard: what does confirm the recovered guard require?",
+        "question": "Granby Roll to Guard: what confirms you recovered guard?",
         "answer": "Settle Closed Guard/Bottom when the ankles can close comfortably, or facing Open Guard/Bottom when they cannot.",
         "answer_line": "Closed or open guard is established",
         "distractors": {
@@ -267,7 +272,8 @@
           "trap": [
             "A standing finish from turtle"
           ]
-        }
+        },
+        "id": "e322e215"
       }
     ],
     "safety_considerations": "Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route.",
@@ -374,8 +380,10 @@
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Granby Roll to Guard, does interrupting one grip guarantee a new position?",
-        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."
+        "question": "Granby Roll to Guard: one grip broken, what do you check?",
+        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
+        "answer_line": "The remaining body and leg controls",
+        "id": "f29e5057"
       }
     ],
     "training_progressions": [

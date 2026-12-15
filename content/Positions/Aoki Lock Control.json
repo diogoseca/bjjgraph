@@ -35,7 +35,7 @@
     "overview": "The top player is responsible for recognizing and defending the control. The foot-lock player is seated or on the side facing the opponent's lower body. The opposing foot is turned outward and enclosed near the armpit, upper arm, and forearm. The attacker has a connection to the hip or leg that limits the opponent's free movement. The captured player must free the foot and leg control before attempting an uncontrolled turn.\n\nA turned-out foot enclosed beside the armpit is a rotational threat, not simply a straight ankle-lock grip. Prevent the foot enclosure and recover leg position while the opponent still lacks a secure connection. Do not spin the torso while the foot remains fixed.\n\nAddress the upper-body grip before withdrawing the leg through a tight entanglement. Tap early to a secure rotational lock rather than treating the absence of pain as safety. Separate the feet and restore a stable guard or standing base before resuming movement.\n\nThe captured limb is the foot and lower leg. This is distinct from an omoplata-style shoulder trap and from a bent-knee calf slicer. Either player can become the foot-lock attacker during an entanglement exchange. Rotational foot locks can injure the ankle or knee before pain provides useful warning. Use cooperative capture-and-release practice, no spinning escapes, and the event's actual division rules.",
     "flashcards": [
       {
-        "question": "Aoki defense: which foot position warns that this is more than a straight ankle lock?",
+        "question": "Aoki Lock: which foot position shows more than a straight ankle lock?",
         "answer": "A turned-out foot enclosed beside the armpit is a rotational threat, not simply a straight ankle-lock grip.",
         "answer_line": "Toes out beside their ribs",
         "distractors": {
@@ -46,10 +46,11 @@
           "trap": [
             "Heel free; only the calf squeezed"
           ]
-        }
+        },
+        "id": "79308289"
       },
       {
-        "question": "Aoki defense: what should your hands address before the opponent closes the grip?",
+        "question": "Aoki Lock: what do your hands address before they close the grip?",
         "answer": "Prevent the foot enclosure and recover leg position while the opponent still lacks a secure connection.",
         "answer_line": "The arm wrapping around your foot",
         "distractors": {
@@ -60,10 +61,11 @@
           "trap": [
             "Counterattack their far leg first"
           ]
-        }
+        },
+        "id": "f1df9123"
       },
       {
-        "question": "Aoki defense: why is turning your torso dangerous while the foot remains captured?",
+        "question": "Aoki Lock, foot captured: what makes turning your torso dangerous?",
         "answer": "Do not spin the torso while the foot remains fixed.",
         "answer_line": "The fixed foot loads knee rotation",
         "distractors": {
@@ -74,10 +76,11 @@
           "trap": [
             "The foot follows your shoulders"
           ]
-        }
+        },
+        "id": "13d37770"
       },
       {
-        "question": "Aoki defense: which connection must open before you pull the trapped leg away?",
+        "question": "Aoki Lock defense: which grip must open before you pull your leg out?",
         "answer": "Address the upper-body grip before withdrawing the leg through a tight entanglement.",
         "answer_line": "Their arm enclosure on your foot",
         "distractors": {
@@ -88,10 +91,11 @@
           "trap": [
             "Their far-leg hook alone"
           ]
-        }
+        },
+        "id": "23a377a8"
       },
       {
-        "question": "Aoki defense: the grip is secure but painless; what makes continuing risky?",
+        "question": "Aoki Lock, grip set but no pain: what makes continuing risky?",
         "answer": "Tap early to a secure rotational lock rather than treating the absence of pain as safety.",
         "answer_line": "Joint load can precede pain",
         "distractors": {
@@ -102,10 +106,11 @@
           "trap": [
             "No pain means the foot can rotate"
           ]
-        }
+        },
+        "id": "2fc6fe2e"
       },
       {
-        "question": "Aoki defense: after the opponent opens the lock, what precedes resuming the exchange?",
+        "question": "Aoki Lock defense, they open the lock: what comes before you resume?",
         "answer": "Separate the feet and restore a stable guard or standing base before resuming movement.",
         "answer_line": "Free both feet; rebuild your base",
         "distractors": {
@@ -116,10 +121,11 @@
           "trap": [
             "Pull back with the toes enclosed"
           ]
-        }
+        },
+        "id": "e55c6054"
       },
       {
-        "question": "Aoki defense: in the reviewed seated setup, where is the foot-locker relative to your legs?",
+        "question": "Aoki Lock, defending: where is their body relative to your legs?",
         "answer": "The foot-lock player is seated or on the side facing the opponent's lower body.",
         "answer_line": "Facing your legs, seated or side-on",
         "distractors": {
@@ -130,10 +136,11 @@
           "trap": [
             "Over your thighs, foot far from ribs"
           ]
-        }
+        },
+        "id": "8f7ce1d6"
       },
       {
-        "question": "Aoki defense: which restraint distinguishes this threat from an omoplata?",
+        "question": "Aoki Lock: what do they clamp that sets it apart from an omoplata?",
         "answer": "The captured limb is the foot and lower leg. This is distinct from an omoplata-style shoulder trap and from a bent-knee calf slicer. Either player can become the foot-lock attacker during an entanglement exchange.",
         "answer_line": "Foot clamped to their upper body",
         "distractors": {
@@ -144,7 +151,8 @@
           "trap": [
             "Elbow trapped between their knees"
           ]
-        }
+        },
+        "id": "21ae7882"
       }
     ],
     "state_properties": {
@@ -304,7 +312,7 @@
     "overview": "The bottom player is responsible for maintaining the control. The foot-lock player is seated or on the side facing the opponent's lower body. The opposing foot is turned outward and enclosed near the armpit, upper arm, and forearm. The attacker has a connection to the hip or leg that limits the opponent's free movement. The captured player must free the foot and leg control before attempting an uncontrolled turn.\n\nRecognize the foot orientation without twisting it into position against resistance. Hold the instep and heel region securely beside the upper body rather than relying on calf compression. Use the entanglement or foot-on-hip frame to manage distance before considering a finish.\n\nStop the drill at a secure capture; the control can become a damaging rotation with very little movement. Keep track of your own exposed feet while concentrating on the captured foot. Open the arm enclosure and remove leg pressure immediately on a tap, sudden movement, or pain.\n\nThe captured limb is the foot and lower leg. This is distinct from an omoplata-style shoulder trap and from a bent-knee calf slicer. Either player can become the foot-lock attacker during an entanglement exchange. Rotational foot locks can injure the ankle or knee before pain provides useful warning. Use cooperative capture-and-release practice, no spinning escapes, and the event's actual division rules.",
     "flashcards": [
       {
-        "question": "Aoki control: what orientation of the captured foot gives the lock its rotational character?",
+        "question": "Aoki Lock control: which foot orientation gives the lock its rotation?",
         "answer": "Recognize the foot orientation without twisting it into position against resistance.",
         "answer_line": "Foot turned outward inside the arms",
         "distractors": {
@@ -315,7 +323,8 @@
           "trap": [
             "Ankle free while the calf folds"
           ]
-        }
+        },
+        "id": "0a43e539"
       },
       {
         "question": "Aoki control: where should you secure the opponent's instep and heel?",
@@ -332,7 +341,7 @@
         }
       },
       {
-        "question": "Aoki control: what prevents the opponent moving the hip freely away from your grip?",
+        "question": "Aoki Lock: what stops their hip moving away from your grip?",
         "answer": "Use the entanglement or foot-on-hip frame to manage distance before considering a finish.",
         "answer_line": "Leg entanglement or hip foot-frame",
         "distractors": {
@@ -343,10 +352,11 @@
           "trap": [
             "Calf squeeze without a hip anchor"
           ]
-        }
+        },
+        "id": "f0f06808"
       },
       {
-        "question": "Aoki control: when should a cooperative capture drill stop adding load?",
+        "question": "Aoki Lock control, cooperative drill: when do you stop adding load?",
         "answer": "Stop the drill at a secure capture; the control can become a damaging rotation with very little movement.",
         "answer_line": "When the turned foot is enclosed",
         "distractors": {
@@ -357,10 +367,11 @@
           "trap": [
             "When calf pressure becomes painful"
           ]
-        }
+        },
+        "id": "035b953a"
       },
       {
-        "question": "Aoki control: which of your foot placements can feed the reciprocal counter?",
+        "question": "Aoki Lock control: which foot of yours can feed their counter?",
         "answer": "While controlling one leg, do not overlook your own hip-posting foot. The demonstration shows that exposed post being collected for an Aoki counter.",
         "answer_line": "The reachable foot on their hip",
         "distractors": {
@@ -371,10 +382,11 @@
           "trap": [
             "A distant mat post, toes turned away"
           ]
-        }
+        },
+        "id": "5a86b8a5"
       },
       {
-        "question": "Aoki control: what should open immediately when the partner signals a stop?",
+        "question": "Aoki Lock control: what do you open immediately when they tap?",
         "answer": "Open the arm enclosure and remove leg pressure immediately on a tap, sudden movement, or pain.",
         "answer_line": "The arm clamp and leg pressure",
         "distractors": {
@@ -385,10 +397,11 @@
           "trap": [
             "The elbows, with knees still turning"
           ]
-        }
+        },
+        "id": "0a76d5c7"
       },
       {
-        "question": "Aoki control: in the reviewed seated capture, what should your torso face?",
+        "question": "Aoki Lock control, seated capture: what should your torso face?",
         "answer": "The foot-lock player is seated or on the side facing the opponent's lower body.",
         "answer_line": "Toward the opponent's hips and legs",
         "distractors": {
@@ -399,7 +412,8 @@
           "trap": [
             "Down, with heel outside your arms"
           ]
-        }
+        },
+        "id": "c02f047e"
       },
       {
         "question": "Aoki control: what separates this capture from a calf slicer?",

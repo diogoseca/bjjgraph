@@ -837,7 +837,7 @@
     ],
     "flashcards": [
       {
-        "question": "Crushed under kesa gatame and struggling to breathe, what is your immediate priority?",
+        "question": "Kesa Gatame bottom, can't breathe: what is your first priority?",
         "answer": "Turn your head away from the pressure to create a small pocket of breathing space, and use your free arm to frame against their shoulder or face to create distance between their chest and your face. Do not panic or waste energy fighting the pressure directly. Establish controlled breathing through your nose if possible, and accept some discomfort while working methodically toward escape. Panic breathing and explosive struggling will exhaust you rapidly.",
         "answer_line": "Turn head, frame, breathe calm",
         "distractors": {
@@ -848,10 +848,11 @@
           "trap": [
             "Panic and explosively struggle"
           ]
-        }
+        },
+        "id": "16f1adf2"
       },
       {
-        "question": "What are the essential defensive frames you need to establish before attempting any escape?",
+        "question": "Kesa Gatame bottom: which defensive frames do you set before escaping?",
         "answer": "The primary frame is your free arm (far arm) pressing against opponent's face, neck, or shoulder to create distance and prevent smothering. Secondary is using your near elbow (if you can extract it) against their hip to prevent them from advancing. Tertiary is keeping your chin tucked to your chest to protect against chokes. These frames must be structural, using bone alignment rather than muscular pushing, so they don't exhaust you while you wait for escape opportunities.",
         "answer_line": "Frame arm, elbow, tuck chin",
         "distractors": {
@@ -862,10 +863,11 @@
           "trap": [
             "Push muscularly against chest"
           ]
-        }
+        },
+        "id": "96db7162"
       },
       {
-        "question": "Why is standard shrimping ineffective from Kesa Gatame and what should you do instead?",
+        "question": "Kesa Gatame, bottom: what escape works instead of a standard shrimp?",
         "answer": "Standard shrimping is ineffective because the opponent's perpendicular angle means your hip escape pushes you directly into their hips rather than creating usable space. Instead, use bridge-and-turn mechanics where you bridge toward them while turning your body to face them, or turn away to reach turtle position. The escape direction must account for their perpendicular positioning rather than the parallel alignment of traditional side control.",
         "answer_line": "Bridge and turn, not shrimp",
         "distractors": {
@@ -876,10 +878,11 @@
           "trap": [
             "Shrimp hard like normal side"
           ]
-        }
+        },
+        "id": "2f059d09"
       },
       {
-        "question": "Under kesa gatame they sit back heavily and expose their back: how do you exploit it?",
+        "question": "Kesa Gatame bottom, they sit back, exposing their back: what now?",
         "answer": "When opponent sits back heavily, immediately turn into them rather than away. Use your free arm to reach around their back while turning your hips to face them. Your goal is to get chest-to-chest facing them, which allows you to either take their back directly or transition to turtle and then attack their back from there. This is the highest-percentage escape unique to Kesa Gatame because their perpendicular positioning inherently exposes their back.",
         "answer_line": "Turn in, get chest-to-chest",
         "distractors": {
@@ -890,10 +893,11 @@
           "trap": [
             "Try to shrimp straight out"
           ]
-        }
+        },
+        "id": "7f9e8db8"
       },
       {
-        "question": "How do you apply pressure against opponent's base to set up the bridge-and-roll escape?",
+        "question": "Kesa Gatame bottom: what do you do before bridging to roll them?",
         "answer": "Before bridging, grab their far arm at the wrist or elbow to prevent them from posting when you bridge. If wearing gi, grip their far sleeve or lapel. Pull this arm across your body while simultaneously trapping their near leg with your legs. Then bridge explosively toward their trapped side at a 45-degree angle. Without controlling their posting arm first, they will simply base out and your bridge will be ineffective.",
         "answer_line": "Control far arm, then bridge",
         "distractors": {
@@ -904,10 +908,11 @@
           "trap": [
             "Bridge without controlling arm"
           ]
-        }
+        },
+        "id": "f0acf2d5"
       },
       {
-        "question": "Your opponent starts transitioning toward mount - what do you do to prevent advancement?",
+        "question": "Kesa Gatame bottom, they move toward mount: what do you do first?",
         "answer": "Use your legs actively to hook their near leg, creating a barrier that prevents them from stepping over to mount. Your knee should be between your bodies, and your foot should be hooking behind their knee or thigh. If they persist in trying to mount, this leg entanglement creates an opportunity to either recover half guard or execute a bridge-and-roll as they lift their leg. Never let them freely step over without resistance.",
         "answer_line": "Hook their leg, block the mount",
         "distractors": {
@@ -918,10 +923,11 @@
           "trap": [
             "Let them step over, then escape"
           ]
-        }
+        },
+        "id": "09c15c3d"
       },
       {
-        "question": "How do you manage your energy when you're unable to escape immediately?",
+        "question": "Kesa Gatame bottom, can't escape yet: how do you manage your energy?",
         "answer": "Accept that you're in a bad position and focus on survival rather than forcing escapes. Maintain your frames using structural alignment rather than muscular effort. Breathe through your nose in a controlled pattern. Wait for opponent to make a mistake - when they attempt submissions or transitions, that's when escape windows open. Conserve explosive effort for when opportunities arise rather than constantly fighting. Most people exhaust themselves within 30-60 seconds of panicked struggling.",
         "answer_line": "Survive, frame, wait for mistake",
         "distractors": {
@@ -932,10 +938,11 @@
           "trap": [
             "Panic and struggle nonstop"
           ]
-        }
+        },
+        "id": "431b778a"
       },
       {
-        "question": "You create space escaping kesa gatame but they re-engage: how do you finish the recovery?",
+        "question": "Kesa Gatame bottom, space made but they re-engage: how do you finish?",
         "answer": "Once you have space, commit fully to guard recovery rather than trying to maintain the intermediate position. Immediately bring your knees to your chest and insert your knee shield or closed guard before they can re-establish pressure. If they're driving forward, use their momentum to pull them into your closed guard. If going to turtle, complete the transition fully rather than stopping halfway where you can be flattened again. Partial positions are dangerous - commit to completing the escape.",
         "answer_line": "Commit fully, don't stop halfway",
         "distractors": {
@@ -946,7 +953,8 @@
           "trap": [
             "Stop halfway, catch your breath"
           ]
-        }
+        },
+        "id": "8c969101"
       }
     ],
     "clips": [

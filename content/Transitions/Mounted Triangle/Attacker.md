@@ -76,7 +76,7 @@ description: "How to execute Mounted Triangle in BJJ. Attacking perspective with
     },
     {
       "@type": "Question",
-      "name": "Why must you isolate exactly one arm inside the triangle before locking?",
+      "name": "Mounted Triangle: what does isolating exactly one arm inside do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Having exactly one arm inside is biomechanically essential for the choke. With no arms inside, there's nothing to block blood flow on one side of the neck. With two arms inside, the opponent can create space and relieve pressure by pushing against your legs. One arm creates the mechanical structure where your leg compresses one carotid while their own shoulder compresses the other."
@@ -84,7 +84,7 @@ description: "How to execute Mounted Triangle in BJJ. Attacking perspective with
     },
     {
       "@type": "Question",
-      "name": "Your opponent starts posturing up as you swing your leg over - how do you respond?",
+      "name": "Mounted Triangle, they posture up as you swing your leg: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately abandon the triangle and transition to an armbar on the isolated arm. Their posturing motion creates perfect conditions for the armbar—they're extending their arm and their head is moving away from you. Catch the arm in armbar grip, swing your leg over their face, and finish. Their defensive reaction to the triangle creates the armbar opening."
@@ -92,7 +92,7 @@ description: "How to execute Mounted Triangle in BJJ. Attacking perspective with
     },
     {
       "@type": "Question",
-      "name": "What angle should your body form relative to your opponent once the triangle is locked?",
+      "name": "Mounted Triangle, locked: what angle do you make to their body?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your body should form approximately a 90-degree angle perpendicular to their body for maximum choking efficiency. This angle positions the blade of your calf directly across the carotid arteries while their trapped shoulder compresses the opposite side. Remaining square reduces leverage by spreading pressure across the throat rather than focusing on the arteries."
@@ -100,7 +100,7 @@ description: "How to execute Mounted Triangle in BJJ. Attacking perspective with
     },
     {
       "@type": "Question",
-      "name": "They keep both elbows tight to their body — how do you isolate an arm for the mounted triangle?",
+      "name": "Mounted Triangle: they keep elbows tight, how do you isolate an arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Attack with collar chokes or cross-face pressure to force them to use their hands defensively. When they reach up to defend their neck, immediately capture the extended arm. Alternatively, use americana or kimura setups to force arm extension. The key principle is creating dilemmas—threaten something they must defend with their arms, then capitalize on the reaching motion."
@@ -108,7 +108,7 @@ description: "How to execute Mounted Triangle in BJJ. Attacking perspective with
     },
     {
       "@type": "Question",
-      "name": "During the transition, your opponent bridges and rolls you - what happens to your position?",
+      "name": "Mounted Triangle, they bridge and roll you: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If you maintain the triangle lock during the roll, you transition to a standard closed guard triangle position, which is still excellent. The roll actually helps finish the choke for many practitioners as gravity now assists the squeeze. Keep the lock tight, maintain arm control, and finish from the new position. This is why mounted triangle is relatively low risk—failed entries often lead to guard triangles."

@@ -56,7 +56,7 @@ description: "How to defend against Straight Footlock in BJJ. Recognition cues, 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "They seat the forearm behind your Achilles and start extending: what is your top defensive action?",
+      "name": "Straight Footlock, they start extending: what is your first defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "External hip rotation is the highest priority because it immediately changes the angle of dorsiflexion force, relieving Achilles pressure regardless of how strong the attacker's grip is. Rotate your hip outward aggressively while keeping your knee bent. If rotation is blocked by their leg control, explosively sit up to collapse their extension angle. Do not waste time on grip fighting once extension has begun, as the finishing window compresses to seconds."
@@ -64,7 +64,7 @@ description: "How to defend against Straight Footlock in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "Why set the boot defense before their extension starts rather than during the finish?",
+      "name": "Straight Footlock, defending: when do you set the boot defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The boot defense creates a structural barrier that prevents the forearm from seating behind the Achilles tendon. Once the forearm is already seated and extension begins, the boot becomes far less effective because the fulcrum is already established and dorsiflexion pressure is already being generated. Establishing the boot proactively forces the attacker to address it before they can initiate the finish, buying the defender time and creating opportunities for grip stripping or hip rotation escapes."
@@ -72,7 +72,7 @@ description: "How to defend against Straight Footlock in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "You rotate your hip but only partially escape the footlock: what danger does that create?",
+      "name": "Straight Footlock, hip rotation stalls halfway: what danger follows?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A partial hip rotation can transition the attacker directly into Outside Ashi-Garami or Inside Ashi-Garami depending on the rotation direction and their leg configuration. These advanced entanglements introduce heel hook threats that are far more dangerous than the original straight ankle lock. If your rotation stalls partway, you must either complete the full rotation to extract your foot or immediately reverse direction and try the sit-up counter instead. Staying in a half-rotated position is the worst outcome."
@@ -80,7 +80,7 @@ description: "How to defend against Straight Footlock in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "When should you tap to a Straight Footlock rather than continue defending?",
+      "name": "Straight Footlock defending: when do you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Tap immediately when: the forearm is properly seated behind your Achilles, your hip rotation is fully blocked by their leg control, and you feel progressive dorsiflexion pressure increasing with no defensive sequence available to relieve it. The transition from uncomfortable pressure to Achilles tendon rupture occurs in fractions of a second, and no positional advantage in training is worth a 4-6 month surgical recovery. If you cannot identify a specific escape that will work within the next 1-2 seconds, tap."
@@ -88,7 +88,7 @@ description: "How to defend against Straight Footlock in BJJ. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "How do you determine which direction to rotate your hip when defending the Straight Footlock?",
+      "name": "Straight Footlock, defending: which way do you rotate your hip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Assess the attacker's leg configuration around your thigh. If their inside leg is the primary control leg (behind your knee), rotating away from that leg may open Inside Ashi-Garami for them, so rotate toward it instead. If their outside leg dominates the control, the opposite applies. The general principle is to rotate in the direction that complicates the attacker's next transition rather than facilitating it. When in doubt, the sit-up counter avoids the rotation direction problem entirely."

@@ -107,7 +107,7 @@
         }
       },
       {
-        "question": "How do you prevent the bottom player from rotating to face you and recovering standard half guard?",
+        "question": "Reverse Half Guard, top: how do you stop them turning to face you?",
         "answer": "Maintain constant chest pressure directed toward their hips from behind, keeping your weight low and heavy. Establish crossface control from the reverse angle by driving your shoulder or arm into their head. This pressure freezes their upper body rotation and prevents them from re-establishing frames or the underhook battle.",
         "answer_line": "Chest pressure, crossface behind",
         "distractors": {
@@ -118,10 +118,11 @@
           "trap": [
             "Let them turn, then react"
           ]
-        }
+        },
+        "id": "f9502aec"
       },
       {
-        "question": "In reverse half guard top, your opponent turns their shoulders toward you — what do you do?",
+        "question": "Reverse Half Guard top, they turn their shoulders to you: what now?",
         "answer": "This is your cue to take the back. Their rotation exposes their back, so immediately transition to back control by inserting hooks and establishing seat belt grip. Do not fight to prevent their turn - instead, use their movement to secure the superior back control position.",
         "answer_line": "Take the back immediately",
         "distractors": {
@@ -132,10 +133,11 @@
           "trap": [
             "Chase a kimura instead"
           ]
-        }
+        },
+        "id": "2da6e16e"
       },
       {
-        "question": "What happens if you stay static in reverse half guard top without advancing?",
+        "question": "Reverse Half Guard, top: what should you do rather than stay static?",
         "answer": "The position favors movement, not static control. Staying static gives the bottom player time to identify escape routes, recover their guard structure, and potentially sweep you. The reverse half guard top is inherently unstable as a holding position - you must immediately advance to back take or pass completion.",
         "answer_line": "Advance now, don't stall",
         "distractors": {
@@ -146,10 +148,11 @@
           "trap": [
             "Sit back and rest"
           ]
-        }
+        },
+        "id": "a42d1383"
       },
       {
-        "question": "How do you adjust your weight when the bottom player shrimps in reverse half guard top?",
+        "question": "Reverse Half Guard, top, they shrimp: how do you adjust your weight?",
         "answer": "Keep your hips low and heavy, driving your weight into their hips rather than staying high. When they shrimp, follow their hip movement while maintaining chest pressure. Use the smash pass or pressure pass to cut off their space creation and complete the guard pass to side control.",
         "answer_line": "Follow hips low, pressure pass",
         "distractors": {
@@ -160,10 +163,11 @@
           "trap": [
             "Chase with your upper body"
           ]
-        }
+        },
+        "id": "7ff5b749"
       },
       {
-        "question": "What grip and pressure should you maintain to control the trapped leg while setting up your pass?",
+        "question": "Reverse Half Guard top: what controls their trapped leg for your pass?",
         "answer": "Control the trapped leg by maintaining hip pressure that pins it between your body and theirs. Your chest should drive toward their hips, creating a wedge effect. This allows you to work methodically on leg extraction while maintaining positional dominance. Don't rush the extraction - controlled pressure prevents their recovery.",
         "answer_line": "Hip pressure pins the leg",
         "distractors": {
@@ -174,10 +178,11 @@
           "trap": [
             "Release leg to free hips"
           ]
-        }
+        },
+        "id": "79b9857e"
       },
       {
-        "question": "In reverse half guard top, your opponent reaches for an underhook — how do you capitalize?",
+        "question": "Reverse Half Guard top, they reach for an underhook: what do you do?",
         "answer": "Their reaching arm exposes them to kimura attacks. Secure a kimura grip on their reaching arm and use it to either submit them or transition to kimura control position. Alternatively, use their extended arm as leverage to complete your pass by driving a crossface and sliding through to north-south or side control.",
         "answer_line": "Attack the kimura on that arm",
         "distractors": {
@@ -188,10 +193,11 @@
           "trap": [
             "Let them finish the underhook"
           ]
-        }
+        },
+        "id": "e138df10"
       },
       {
-        "question": "What distinguishes a successful back take attempt versus a failed one from reverse half guard top?",
+        "question": "Reverse Half Guard top: what sets good back takes apart from bad?",
         "answer": "Success depends on timing with the opponent's defensive movement. Successful back takes occur when the opponent turns toward you, exposing their back - you follow their rotation and insert hooks. Failed attempts happen when you force the back take against a flattened opponent who hasn't committed to turning. Read their defensive reaction first.",
         "answer_line": "Follow their turn, don't force it",
         "distractors": {
@@ -202,7 +208,8 @@
           "trap": [
             "Force hooks in regardless"
           ]
-        }
+        },
+        "id": "9955b356"
       }
     ],
     "decision_tree": [
@@ -477,7 +484,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the most critical element for maintaining the reverse half guard position?",
+        "question": "Reverse Half Guard: what is the most important thing to keep it?",
         "answer": "Secure leg control is the most critical element. You must maintain tight clamping on the opponent's trapped leg using both of your legs with constant active tension. Without strong leg control, the opponent extracts their leg and passes immediately. Use hip pressure and continuous squeezing to prevent any space for leg removal.",
         "answer_line": "Clamp the trapped leg tight",
         "distractors": {
@@ -488,10 +495,11 @@
           "trap": [
             "Loosen legs to stay mobile"
           ]
-        }
+        },
+        "id": "c0862f99"
       },
       {
-        "question": "How do you protect your back while in the inverted reverse half guard configuration?",
+        "question": "Inverted Reverse Half Guard: how do you protect your back and neck?",
         "answer": "Keep your chin tucked to your chest and maintain defensive hand positioning to protect your neck. Monitor the opponent's arm movements and immediately address any attempt to establish seat belt grips or hooks. One hand should always be ready to defend against neck attacks while the other controls the opponent's posture.",
         "answer_line": "Tuck chin, hand defends neck",
         "distractors": {
@@ -502,10 +510,11 @@
           "trap": [
             "Extend neck to look back"
           ]
-        }
+        },
+        "id": "b54b95b9"
       },
       {
-        "question": "Your opponent drives heavy forward pressure into you - what sweep opportunity does this create?",
+        "question": "Reverse Half Guard, they drive heavy pressure: what do you do with it?",
         "answer": "Heavy forward pressure creates the ideal timing for the rolling back take or momentum-based sweeps. Use their committed weight against them by timing your rotation or sweep to coincide with their forward drive. The more they commit forward, the easier it is to redirect their momentum into a sweep or back exposure.",
         "answer_line": "Redirect momentum into a sweep",
         "distractors": {
@@ -516,10 +525,11 @@
           "trap": [
             "Retreat to create distance"
           ]
-        }
+        },
+        "id": "15cad8ee"
       },
       {
-        "question": "When should you abandon your sweep attempt and recover to standard half guard?",
+        "question": "Reverse Half Guard: when do you give up the sweep for standard half?",
         "answer": "Recover to standard half guard when the opponent backs away, reduces forward pressure, or when you cannot find good timing for your sweep. If their weight is neutral or backward rather than forward, sweep attempts will fail. Also recover if they establish strong crossface control that prevents your rotation - address the control first.",
         "answer_line": "When their pressure backs off",
         "distractors": {
@@ -530,10 +540,11 @@
           "trap": [
             "Never - keep forcing the sweep"
           ]
-        }
+        },
+        "id": "6162181a"
       },
       {
-        "question": "What happens if you remain static in reverse half guard bottom without attacking?",
+        "question": "Reverse Half Guard bottom: what happens if you stay static?",
         "answer": "The opponent settles their weight, establishes controlling grips, and methodically passes or takes your back. Reverse half guard bottom is a transitional position requiring immediate offensive action. You must attack within 2-3 seconds of establishing the position. Static defense allows the opponent time to stabilize and advance.",
         "answer_line": "Attack fast or get passed",
         "distractors": {
@@ -544,7 +555,8 @@
           "trap": [
             "Turtle up and stall"
           ]
-        }
+        },
+        "id": "e2657e0f"
       },
       {
         "question": "How do you time your sweep attempt for maximum effectiveness?",
@@ -561,7 +573,7 @@
         }
       },
       {
-        "question": "Your opponent posts their hand to prevent your rotation - how do you capitalize on this?",
+        "question": "Reverse Half Guard, they post a hand to stop rotation: what opens?",
         "answer": "Their posting hand creates the perfect setup for the old school sweep. When they post to establish base, their weight shifts and they become vulnerable to being swept in the opposite direction. Use your underhook to lift and off-balance them over their posted hand while controlling their trapped leg.",
         "answer_line": "Old school sweep over the post",
         "distractors": {
@@ -572,10 +584,11 @@
           "trap": [
             "Push into their post directly"
           ]
-        }
+        },
+        "id": "d66ddcea"
       },
       {
-        "question": "What are the key differences between attacking from reverse half guard versus standard half guard?",
+        "question": "Reverse Half Guard: how do your attacks differ from standard half?",
         "answer": "Reverse half guard emphasizes momentum-based attacks using opponent's forward pressure, while standard half guard allows more methodical underhook-based sweeps. The inverted orientation creates unique rolling back take opportunities but increases back exposure risk. Attacks must be more explosive and timed with opponent's weight commitment rather than built through sustained control.",
         "answer_line": "Momentum-based, not underhook",
         "distractors": {
@@ -586,7 +599,8 @@
           "trap": [
             "Ignore back exposure risk"
           ]
-        }
+        },
+        "id": "f2beaee1"
       }
     ],
     "decision_tree": [
@@ -841,7 +855,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What orientation defines Reverse Half Guard compared to standard half guard?",
+      "question": "Reverse Half Guard: which way does the bottom player face?",
       "answer": "Reverse Half Guard inverts the standard chest-to-chest half guard so that the bottom player faces away, with their spine running roughly parallel to the top player's centerline while still trapping one of the top player's legs between their own. The defining feature is this reversed facing: instead of the two players' fronts squaring off across a shared centerline, the connection is worked from behind rather than in front. This single change of orientation relocates every frame, grip, and pressure vector, turning familiar half guard reference points inside out. The trapped leg remains the shared anchor, but every angle of attack and defense is inverted from the standard configuration.",
       "answer_line": "Bottom player faces away",
       "distractors": {
@@ -852,7 +866,8 @@
         "trap": [
           "Same facing as standard half guard"
         ]
-      }
+      },
+      "id": "94c5de41"
     },
     {
       "question": "Why is the trapped leg the central control point that both players fight over in Reverse Half Guard?",

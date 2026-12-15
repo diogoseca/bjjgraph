@@ -68,7 +68,7 @@ description: "How to execute the Sickle Sweep from De La Riva Guard in BJJ. Atta
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary mechanical difference between the Sickle Sweep and other De La Riva sweeps?",
+      "name": "Sickle Sweep: what sets its motion apart from other De La Riva sweeps?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Sickle Sweep uses a wide, arc-shaped sweeping motion with the hooking leg (resembling a sickle cutting) rather than a linear push or pull. This scything action combined with a diagonal angle creates a more powerful off-balancing effect that's harder to defend with posting. The wide arc removes the opponent's near leg entirely from their base structure, creating a rotational off-balance rather than a linear one."
@@ -76,7 +76,7 @@ description: "How to execute the Sickle Sweep from De La Riva Guard in BJJ. Atta
     },
     {
       "@type": "Question",
-      "name": "Why is creating a 45-degree angle with your hips crucial for the Sickle Sweep's success?",
+      "name": "Sickle Sweep: what does the 45-degree hip angle do to their defenses?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The 45-degree angle allows your De La Riva hook to function as an effective lever by positioning your body perpendicular to the opponent's primary base leg. This angle ensures that when you execute the sickle motion, you're sweeping the opponent diagonally backward where they have the weakest base structure. Sweeping straight backward allows them to easily post hands or step back with their far leg, but the diagonal angle compromises both defensive options simultaneously."
@@ -84,7 +84,7 @@ description: "How to execute the Sickle Sweep from De La Riva Guard in BJJ. Atta
     },
     {
       "@type": "Question",
-      "name": "Your opponent posts their hand on the mat as you initiate the Sickle Sweep - how do you adjust?",
+      "name": "Sickle Sweep, they post a hand as you start: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A hand post is your cue to switch attacks: follow the posted arm and climb to the back while keeping your De La Riva hook. Alternatively, attack an omoplata on the posted arm, or use the posting moment to transition to Single Leg X-Guard. The key is recognizing the post as an opportunity for a different attack rather than continuing to force the sweep against a stabilized base."
@@ -108,7 +108,7 @@ description: "How to execute the Sickle Sweep from De La Riva Guard in BJJ. Atta
     },
     {
       "@type": "Question",
-      "name": "They step their far leg back to widen base as you start the Sickle Sweep — best response?",
+      "name": "Sickle Sweep, they step the far leg back: what is your best response?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent widens their base by stepping back, the Sickle Sweep becomes very difficult to complete. The best response is to immediately transition to X-Guard or Single Leg X-Guard by collecting their near leg with your bottom leg, threading under their hips, and adjusting your hook position. Their widened stance actually makes these transitions easier because they've committed weight to the far leg, making the near leg lighter and easier to load onto your hooks."

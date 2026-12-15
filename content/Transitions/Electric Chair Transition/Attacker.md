@@ -74,7 +74,7 @@ description: "How to execute Electric Chair Transition in BJJ. Attacking perspec
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the primary mechanical driver of the Electric Chair Transition?",
+      "name": "Electric Chair Transition: what mainly drives the elevation?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Hip extension is the primary mechanical driver. While the underhook and ankle grip maintain control, powerful hip extension creates the elevation force that moves opponent's trapped leg into the Electric Chair position. Using arm strength instead of hip extension leads to rapid fatigue and weak positional pressure that opponents can easily resist."
@@ -82,7 +82,7 @@ description: "How to execute Electric Chair Transition in BJJ. Attacking perspec
     },
     {
       "@type": "Question",
-      "name": "Why must you maintain lockdown tension when reaching for the ankle grip?",
+      "name": "Electric Chair: what does lockdown tension do as you grab the ankle?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Releasing lockdown tension during the grip change allows the opponent to extract their trapped leg and pass to side control. The lockdown is the foundational control that enables all Electric Chair mechanics. Without constant lockdown pressure, there is no anchor point to generate leverage and no mechanism to prevent immediate escape."
@@ -90,7 +90,7 @@ description: "How to execute Electric Chair Transition in BJJ. Attacking perspec
     },
     {
       "@type": "Question",
-      "name": "They post their far hand as you start elevating for the Electric Chair — two best options?",
+      "name": "Electric Chair, they post their far hand: what are your two options?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Option one: Use your free hand to control their posting arm by grabbing their wrist and pulling it across their body, eliminating their base. Option two: Redirect to Old School sweep since their posting commits their weight, making them vulnerable to the backward roll. Choose based on which grip is more accessible and their weight distribution."
@@ -106,7 +106,7 @@ description: "How to execute Electric Chair Transition in BJJ. Attacking perspec
     },
     {
       "@type": "Question",
-      "name": "They windshield wiper the trapped leg to escape — which transition does that open?",
+      "name": "Electric Chair, they windshield wiper the leg: what transition opens?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The windshield wiper motion exposes the crab ride position and creates an immediate Truck entry opportunity. Rather than fighting to maintain the Electric Chair path against their rotation, follow their movement and transition to Truck. Their defensive rotation actually facilitates your entry to an equally dangerous attacking position."
@@ -114,7 +114,7 @@ description: "How to execute Electric Chair Transition in BJJ. Attacking perspec
     },
     {
       "@type": "Question",
-      "name": "What determines the correct timing to initiate the Electric Chair Transition?",
+      "name": "Electric Chair Transition: when is the best time to start it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Initiate when the opponent's weight is committed forward, making them light enough to elevate with the lockdown. Other prime windows are when they are distracted defending your underhook or upper-body attacks, or immediately after you break their posture. Attempting against a well-postured opponent with good base typically fails. The transition works best when the opponent is already reacting to your lockdown pressure rather than establishing defensive position."

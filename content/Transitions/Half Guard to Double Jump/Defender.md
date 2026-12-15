@@ -56,7 +56,7 @@ description: "How to defend against the Transition to Double Jump from Half Guar
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that a Transition to Double Jump is being attempted?",
+      "name": "Double Jump: what is the earliest cue that they are attempting it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the top player's chest pressure intensifying and closely following your rotation toward turtle rather than separating to consolidate side control. Additionally, feeling the trapped leg freed unusually quickly or a hip switch during your rotation signals that the top player is freeing both legs for hook insertion rather than continuing a conventional pass."
@@ -64,7 +64,7 @@ description: "How to defend against the Transition to Double Jump from Half Guar
     },
     {
       "@type": "Question",
-      "name": "Why is sitting to butterfly guard the most reliable defense against the Double Jump?",
+      "name": "Double Jump: why is sitting to butterfly guard your best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Sitting to butterfly guard removes the positional context entirely by changing the orientation from turtle to seated guard. This mechanically prevents bilateral hook insertion because your hips are no longer in the turtle position that exposes the thigh space needed for hooks. It also establishes your own offensive hooks that create sweep threats, forcing the opponent to address your attacks instead."
@@ -72,7 +72,7 @@ description: "How to defend against the Transition to Double Jump from Half Guar
     },
     {
       "@type": "Question",
-      "name": "They get one hook inside your thigh during the transition—what is your defensive priority?",
+      "name": "Double Jump, one hook inside your thigh: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your immediate priority is preventing the second hook from being inserted, as a single hook is manageable but bilateral hooks create the full Double Jump dilemma. Address the single hook by sitting to butterfly guard, which mechanically displaces the hook through hip repositioning, or squeeze your knees together forcefully to deny space for the second hook. Do not try to strip the established hook while leaving space for the second one."

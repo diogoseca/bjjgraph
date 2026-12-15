@@ -74,7 +74,7 @@ description: "Complete guide to executing guard recovery from leg entanglement. 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "They have inside ashi with a C-grip on your heel — what do you do before any extraction?",
+      "name": "Inside ashi, C-grip on your heel: what do you do before extracting?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Strip the C-grip on your heel immediately using both hands. Grab your own foot and pull it toward your buttock while peeling their fingers off the heel bone. Do not attempt any leg extraction or hip escape until the heel grip is completely broken, because any extraction movement with the heel exposed creates ideal finishing angles for ankle locks and heel hooks. Only after the heel is secured against your own body should you begin the extraction sequence."
@@ -82,7 +82,7 @@ description: "Complete guide to executing guard recovery from leg entanglement. 
     },
     {
       "@type": "Question",
-      "name": "Why is establishing a hip frame with your free foot critical before attempting leg extraction?",
+      "name": "Leg Entanglement: what does a free-foot hip frame do for extraction?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The hip frame prevents the opponent from following your extraction movement and immediately re-establishing the entanglement. Without this frame, every hip escape you perform allows the opponent to scoot forward and maintain the same distance, making extraction impossible. The free foot on their hip creates a fixed point of separation — as you hip escape away, their body stays pinned at the frame point, creating the incremental distance needed to strip hooks and clear the knee line."
@@ -90,7 +90,7 @@ description: "Complete guide to executing guard recovery from leg entanglement. 
     },
     {
       "@type": "Question",
-      "name": "They strip your hip frame and advance from ashi toward the saddle — how do you respond?",
+      "name": "Ashi, they strip your hip frame and go for saddle: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Stop the extraction sequence immediately and address the positional advancement as the new priority. The saddle is a significantly more dominant entanglement with multiple submission pathways, so preventing its establishment takes precedence over continuing your recovery. Re-establish your hip frame by fighting their advancing leg, use your hands to block their far leg from crossing over your trapped leg, and hip escape to create the angle needed to prevent the saddle configuration from completing."
@@ -98,7 +98,7 @@ description: "Complete guide to executing guard recovery from leg entanglement. 
     },
     {
       "@type": "Question",
-      "name": "What is the key mechanical detail when stripping their inside hook off your hip?",
+      "name": "Leg entanglement: what is the key detail when stripping their hook?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The strip must be coordinated with a hip escape in the direction away from the hook. Using hands alone to push the hook away is insufficient because the opponent can simply re-pummel with hip pressure. By hip escaping simultaneously, you add your entire body's lateral force to the hand strip, creating a directional mismatch the opponent cannot easily counter. Push their inside leg toward the mat with both hands while hip escaping in the opposite direction to create maximum separation force."
@@ -106,7 +106,7 @@ description: "Complete guide to executing guard recovery from leg entanglement. 
     },
     {
       "@type": "Question",
-      "name": "After extracting your leg, they shoot to re-entangle it — how do you block re-entry?",
+      "name": "Leg entanglement, leg freed and they shoot in: how do you block it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Insert your knee between you and the opponent immediately upon extraction, establishing half guard before they can secure any grip on your freed leg. If they have already grabbed the leg, sprawl your hips back to create distance while framing on their head or shoulder. Guard recovery is not complete when the leg comes free — it is complete when you have established a defensive guard structure that blocks re-entry. The knee shield or half guard hook creates this barrier."
@@ -114,7 +114,7 @@ description: "Complete guide to executing guard recovery from leg entanglement. 
     },
     {
       "@type": "Question",
-      "name": "When is standing recovery from leg entanglement appropriate versus hip escape recovery?",
+      "name": "Leg entanglement: when is standing recovery right over hip escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Standing recovery is appropriate after you have already cleared the opponent's inside hook and can post your free leg solidly with good base. Attempting to stand with hooks still engaged gives the opponent leverage for sweeps and transitions to dominant entanglements. Hip escape recovery is the default approach when the inside hook is still engaged or when your base is compromised. Standing offers advantages in competition where it may force a referee standup and in no-gi situations where the elevated position creates gravity-based advantages for final hook clearance."

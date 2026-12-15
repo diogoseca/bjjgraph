@@ -75,6 +75,9 @@ for (const stored of [false, true]) test(`Master the game's corridor telemetry: 
   await j.openCorridor({ allBelts: false })
   expect(await counts(page), "re-rendering and returning within one open drawer never double-counts").toEqual({ beats: 1, events: 0 })
 
+  // v1.400.0 (U262 a): over the corridor's card the ✕ folds it, the drawer staying open; the next ✕ closes the drawer
+  await j.clickByMouse(".ng-explorer-close", "fold the card")
+  await expect(page.locator("[data-practice-page]"), "the ✕ folds the card").toHaveCount(0)
   await j.clickByMouse(".ng-explorer-close", "close the drawer")
   await page.evaluate(() => (window as any).__neural.setGiMode("nogi"))
   expect(await counts(page), "a closed re-render cannot mint a second visit").toEqual({ beats: 1, events: 0 })

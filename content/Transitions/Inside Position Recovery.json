@@ -491,7 +491,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that your opponent is attempting Inside Position Recovery?",
+        "question": "Leg Drag, top: what's the earliest cue they're starting to recover?",
         "answer": "The earliest cue is when they place their far-side forearm against your shoulder or neck to establish a frame. This is the prerequisite for their entire escape sequence—without this frame, they cannot generate the hip escape needed for leg extraction. Responding at this stage is far more effective than waiting for the hip movement or leg extraction.",
         "answer_line": "Far-side forearm frame appears",
         "distractors": {
@@ -502,10 +502,11 @@
           "trap": [
             "Wait until leg is fully free"
           ]
-        }
+        },
+        "id": "a5f6d6f4"
       },
       {
-        "question": "They create hip angle but haven't freed the leg from your leg drag. What is your best response?",
+        "question": "Leg Drag, top, they get an angle but the leg is stuck: what do you do?",
         "answer": "Backstep to follow their hip movement while maintaining tight leg control, re-angling your position to close the space they created. Simultaneously increase your crossface or shoulder pressure to prevent them from continuing the extraction. If the angle is too great, abandon the leg drag and immediately consolidate to side control with a strong crossface before they can insert hooks.",
         "answer_line": "Backstep, tighten crossface",
         "distractors": {
@@ -516,10 +517,11 @@
           "trap": [
             "Square up and push straight down"
           ]
-        }
+        },
+        "id": "c92890dc"
       },
       {
-        "question": "Why is advancing position better than fighting statically against their frames from leg drag?",
+        "question": "Leg Drag, top: why advance instead of fighting their frames?",
         "answer": "Fighting statically against frames becomes an energy war that you will eventually lose because the bottom player can generate structural force through skeletal alignment while you must use muscular effort to resist. Advancing position changes the problem entirely—instead of holding them down, you threaten new attacks that force them to abandon their recovery sequence and address the new threat.",
         "answer_line": "Threaten new attacks, not hold",
         "distractors": {
@@ -530,10 +532,11 @@
           "trap": [
             "Grind harder against frames"
           ]
-        }
+        },
+        "id": "68e6a7f4"
       },
       {
-        "question": "Your opponent frees their trapped leg and is about to insert a butterfly hook—what can you still do?",
+        "question": "Leg Drag, top: they free the leg for a butterfly hook: what now?",
         "answer": "You have a narrow window to prevent the hook by immediately pinning their freed leg to the mat with your near knee or shin, then driving your weight forward to consolidate side control. Alternatively, if you can control their upper body with a strong crossface, you can attempt to backstep around their hook attempt and re-establish a passing position from headquarters.",
         "answer_line": "Pin freed leg, drive side control",
         "distractors": {
@@ -544,10 +547,11 @@
           "trap": [
             "Back away to create space"
           ]
-        }
+        },
+        "id": "2c69f876"
       },
       {
-        "question": "How do you balance holding leg drag control against advancing to side control?",
+        "question": "Leg Drag, top: how do you balance holding it against advancing?",
         "answer": "Leg drag is inherently transitional and should not be held longer than necessary. If your opponent is actively working recovery, you should be advancing rather than maintaining. The decision point is when they establish a frame—if you can collapse the frame with pressure, maintain the drag. If they create any hip angle, immediately transition to side control consolidation rather than fighting a losing battle for leg control.",
         "answer_line": "Advance to side control on angle",
         "distractors": {
@@ -558,7 +562,8 @@
           "trap": [
             "Release everything and reset"
           ]
-        }
+        },
+        "id": "58cef203"
       }
     ],
     "training_progressions": [

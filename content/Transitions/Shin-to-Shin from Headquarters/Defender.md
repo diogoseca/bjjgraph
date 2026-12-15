@@ -56,7 +56,7 @@ description: "Defend against Shin-to-Shin entry from Headquarters top. Learn to 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest recognition cue that the bottom player is preparing a shin-to-shin insertion?",
+      "name": "Top Headquarters: what is the earliest sign of a shin-to-shin entry?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is typically a grip change — the bottom player reaching for your posting-side sleeve, pant leg, or ankle. This grip precedes the hip escape and shin insertion because it provides the anchor point needed to pull themselves into position. Recognizing and stripping this grip before the hip escape begins is the most efficient defense because it removes the mechanical prerequisite for the insertion rather than fighting the insertion itself."
@@ -64,7 +64,7 @@ description: "Defend against Shin-to-Shin entry from Headquarters top. Learn to 
     },
     {
       "@type": "Question",
-      "name": "Why is the moment of passing initiation the most vulnerable time for shin-to-shin insertion?",
+      "name": "Top Headquarters: why is the start of your pass open to shin-to-shin?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When you initiate a specific pass from headquarters, you necessarily shift weight from your triangulated base toward the passing direction. This weight shift lightens pressure on your posting leg and often requires adjusting grips. Both of these changes create the exact window the bottom player needs — lighter posting leg pressure makes insertion easier, and grip adjustments remove upper body control that would otherwise prevent the hip escape. This is why maintaining consistent base pressure through passing transitions is critical for preventing shin-to-shin entries."
@@ -72,7 +72,7 @@ description: "Defend against Shin-to-Shin entry from Headquarters top. Learn to 
     },
     {
       "@type": "Question",
-      "name": "From top headquarters, they have inserted their shin across yours — best immediate response?",
+      "name": "Top Headquarters, they insert a shin across yours: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately control their upper body by establishing collar grip or cross-face before they can complete their grip sequence. A shin connection without upper body control is significantly weaker. Simultaneously begin circling your posting leg toward the outside rather than driving forward or lifting. The circle motion changes the angle of the shin contact and can break the perpendicular connection. Do not panic and abandon position — a partially established shin-to-shin is still manageable if you deny them upper body grips and begin systematic clearing."
@@ -80,7 +80,7 @@ description: "Defend against Shin-to-Shin entry from Headquarters top. Learn to 
     },
     {
       "@type": "Question",
-      "name": "How should you adapt top headquarters passing against a frequent shin-to-shin entry threat?",
+      "name": "Top Headquarters vs shin-to-shin threat: how do you adjust passing?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Against a shin-to-shin specialist, minimize the weight shift windows by using explosive, committed passing transitions rather than slow positional adjustments. Keep your posting leg further from their free leg by widening your base. Prioritize upper body grip control to deny them the preliminary grip that anchors the insertion. Consider leading with passes that move your posting leg away from their reach, such as backstep passes or far-side leg drags, rather than knee cuts that keep your posting leg within range."

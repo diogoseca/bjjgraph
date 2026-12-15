@@ -74,7 +74,7 @@ description: "Master executing the KOB to Side Control consolidation. Learn grip
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the most critical grip to establish before initiating the drop from KOB to side control?",
+      "name": "Knee on Belly, before the drop to side control: which grip first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The crossface grip or collar control on the near side is the most critical pre-transition grip. This grip controls the opponent's head position and prevents them from turning into you during the weight transfer. Without head control established before the drop, the opponent can create angles, insert frames, and begin escape sequences during the vulnerable transition window. The crossface must be in place before the knee leaves the belly."
@@ -82,7 +82,7 @@ description: "Master executing the KOB to Side Control consolidation. Learn grip
     },
     {
       "@type": "Question",
-      "name": "Your opponent frames against your hip as you begin the transition — how do you adjust?",
+      "name": "Knee on Belly to Side Control, they frame your hip: how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Follow their hip movement with your body rather than fighting their frames directly. Maintain chest or shoulder contact while driving your crossface to flatten them. If their frame is strong enough to create significant space, abort the transition and re-establish KOB rather than forcing a compromised side control. A solid KOB is superior to a loose side control where the opponent has frames established and space to work."
@@ -90,7 +90,7 @@ description: "Master executing the KOB to Side Control consolidation. Learn grip
     },
     {
       "@type": "Question",
-      "name": "Why must you block the far hip before removing your knee from the opponent's belly?",
+      "name": "Knee on Belly to Side Control: what does the far hip block stop?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The far hip block prevents the opponent from inserting their knee during the transition window when knee pressure is removed but chest pressure has not yet been established. Without the hip block, the opponent's natural defensive reaction is to shrimp and insert a knee shield or recover half guard through the space created as the knee lifts. The hip block eliminates this escape pathway and keeps the opponent flat for the chest drop."
@@ -98,7 +98,7 @@ description: "Master executing the KOB to Side Control consolidation. Learn grip
     },
     {
       "@type": "Question",
-      "name": "What is the primary vulnerability window during the KOB to side control transition?",
+      "name": "Knee on Belly to Side Control: when are they most able to escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The primary vulnerability window occurs during the moment between when the knee lifts off the opponent's belly and when the chest establishes perpendicular contact across their torso. During this brief phase, the focused downward pressure of KOB has been removed but the distributed pressure of side control has not yet been applied. The bottom player experiences a momentary reduction in pinning force that creates opportunity for framing, shrimping, and guard recovery."
@@ -106,7 +106,7 @@ description: "Master executing the KOB to Side Control consolidation. Learn grip
     },
     {
       "@type": "Question",
-      "name": "Your opponent inserts their knee during the transition and recovers half guard — what went wrong?",
+      "name": "Knee on Belly drop, they insert a knee: what did you skip?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The most likely error was failing to block the opponent's far hip before initiating the knee drop. Without the hip block, the opponent's knee had a clear path to insert between your bodies. The secondary error may have been transitioning too slowly, giving the opponent time to recognize the movement and react with a knee insertion. The fix is establishing the far hip block before the knee leaves the belly and completing the drop decisively."
@@ -114,7 +114,7 @@ description: "Master executing the KOB to Side Control consolidation. Learn grip
     },
     {
       "@type": "Question",
-      "name": "When is returning to side control better than advancing to mount from knee on belly?",
+      "name": "Knee on Belly: when is going back to side control better than mount?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Returning to side control is advantageous when the opponent's defensive activity makes KOB maintenance energy-expensive, when you want to access side control submission chains like americana and kimura that are unavailable from KOB, when you need to reset your attacking posture after a failed submission attempt, or when the opponent is actively threatening to reverse you from KOB through strong framing. Side control offers superior stability and sustainability compared to KOB."

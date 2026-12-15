@@ -481,7 +481,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that an arm triangle setup is being initiated from North-South?",
+        "question": "North-South arm triangle: what is the earliest cue it's starting?",
         "answer": "The earliest cue is the attacker underhooking your near-side arm at the elbow or bicep and beginning to drive it across your centerline toward your own neck. You will feel their arm snaking under yours combined with increased shoulder pressure designed to flatten you and pin the arm in position. This precedes the arm thread under the neck by several seconds, providing the widest defensive window.",
         "answer_line": "Underhook on arm, shoulder pressure",
         "distractors": {
@@ -492,10 +492,11 @@
           "trap": [
             "No cue until choke is locked"
           ]
-        }
+        },
+        "id": "baf945b4"
       },
       {
-        "question": "Caught in a developing arm triangle from north-south, why must you not turn away from the attacker?",
+        "question": "North-South, defending arm triangle: which way do you turn?",
         "answer": "Turning away from the attacker rotates your trapped arm deeper into your own neck, increasing the compression on your carotid artery. It also assists the attacker's hip walk by moving in the same direction they need to transition to side control. The instinct to turn away feels like escape but mechanically accelerates the choke. Instead, bridge and turn toward the attacker to create space on the near side and disrupt the arm-across-neck configuration.",
         "answer_line": "Turn toward attacker, not away",
         "distractors": {
@@ -506,10 +507,11 @@
           "trap": [
             "Turn away to escape"
           ]
-        }
+        },
+        "id": "d1be8e4c"
       },
       {
-        "question": "Your arm is across your neck and they are locking the grip; what is your best defense?",
+        "question": "North-South, arm across neck, grip locking: what's your best defense?",
         "answer": "At this late stage, your best option is inserting your near-side knee between your bodies during the hip walk phase to recover half guard. The half guard hook prevents the attacker from achieving the side control angle needed for maximum compression and creates enough positional disruption to work toward arm extraction. Fighting the grip directly at this stage has a very low success rate because the attacker has mechanical advantage through their locked hands and chest pressure.",
         "answer_line": "Insert knee, recover half guard",
         "distractors": {
@@ -520,10 +522,11 @@
           "trap": [
             "Turn face down to hide neck"
           ]
-        }
+        },
+        "id": "a7411d11"
       },
       {
-        "question": "How do you prevent the arm isolation that starts the entire arm triangle sequence?",
+        "question": "North-South: how do you stop the arm isolation for an arm triangle?",
         "answer": "Keep your near-side elbow pinched tight against your ribs as your default defensive posture in North-South. When you feel the attacker attempt to underhook your arm, swim your hand to inside position by circling it inward and pressing your forearm against their chest. The arm must never cross your own centerline—as long as your elbow stays connected to your ribs and your forearm stays between your bodies, the attacker cannot drive the arm across your neck to create the choke configuration.",
         "answer_line": "Pin elbow to ribs, frame forearm",
         "distractors": {
@@ -534,10 +537,11 @@
           "trap": [
             "Extend arm to create space"
           ]
-        }
+        },
+        "id": "2eee8588"
       },
       {
-        "question": "During which phase of the north-south arm triangle setup is the attacker's base weakest to a bridge?",
+        "question": "North-South arm triangle: which phase is weakest to your bridge?",
         "answer": "The attacker's base is most vulnerable during the hip walk phase when they are transitioning from perpendicular North-South alignment toward a lateral side control angle. During this movement their weight distribution shifts progressively to one side, their knees are in motion rather than planted, and they cannot post effectively because both hands are committed to the grip. A well-timed bridge during mid-walk catches them between positions where they have neither North-South stability nor side control stability.",
         "answer_line": "Mid hip-walk, weight shifting",
         "distractors": {
@@ -548,7 +552,8 @@
           "trap": [
             "Wait until side control is set"
           ]
-        }
+        },
+        "id": "df534b29"
       }
     ],
     "training_progressions": [

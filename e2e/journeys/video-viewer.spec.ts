@@ -2,6 +2,7 @@ import { expect, test, type Page } from "@playwright/test"
 import { existsSync, readFileSync } from "node:fs"
 import { resolve } from "node:path"
 import { journey } from "../dsl"
+import { ngWireConcepts } from "../../neural/src/wire-keys.src.js"
 import { bootVideoCards, CARD, installPlayerStub } from "../fixtures/video-cards"
 
 /** VID1 (owner, 15 Nov 2026): "when i click to see a video ... i'd rather show the video only on top of everything,
@@ -52,7 +53,9 @@ function base() {
   const file = ["../../source/public/static/neural/concepts.json", "../../source/quartz/static/neural/concepts.json"]
     .map(rel => resolve(__dirname, rel)).find(path => existsSync(path))
   if (!file) throw Error("concepts.json is in neither source/public nor source/quartz: build or emit the neural payload")
-  BASE_CONCEPT = JSON.parse(readFileSync(file, "utf8")).concepts.find((c: any) => c.id === "Principles/Base")
+  const rows = JSON.parse(readFileSync(file, "utf8")).concepts
+  ngWireConcepts(rows)   // url + key are rebuilt by the app's rule, not shipped (ROOM1, v1.373.0)
+  BASE_CONCEPT = rows.find((c: any) => c.id === "Principles/Base")
   if (!BASE_CONCEPT) throw Error("Principles/Base is not in concepts.json")
   return BASE_CONCEPT
 }

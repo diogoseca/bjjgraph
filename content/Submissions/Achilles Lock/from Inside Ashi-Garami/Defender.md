@@ -80,7 +80,7 @@ description: "Recognising the capture early, defending the blade, and escaping t
     },
     {
       "@type": "Question",
-      "name": "How do you tell an Achilles Lock from a heel hook, and why does it matter?",
+      "name": "Achilles Lock vs heel hook: what sets their forces apart?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "An Achilles Lock puts the blade of the forearm across the back of the ankle and compresses; a heel hook captures the heel and rotates. It matters because counter-rotating against a compression attack achieves nothing and can feed you straight into a real heel hook grip."

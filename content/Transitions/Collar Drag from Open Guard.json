@@ -250,7 +250,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal timing window for initiating the collar drag from open guard?",
+        "question": "Collar Drag: when is the best moment to start it?",
         "answer": "The optimal timing window is the moment when the opponent's weight shifts forward past their base, typically when they step in to initiate a pass, reach down to establish grips, or lean forward to apply pressure. The drag should be initiated at the peak of their forward commitment, not before they commit and not after they have re-established base. You can feel this moment through your collar grip as increased tension and through your feet as increased pressure against your frames.",
         "answer_line": "Peak of forward weight commitment",
         "distractors": {
@@ -261,10 +261,11 @@
           "trap": [
             "When you feel them post a hand"
           ]
-        }
+        },
+        "id": "14a924dd"
       },
       {
-        "question": "What entry requirements must exist before you can successfully attempt the collar drag?",
+        "question": "Collar Drag: what must be in place before you attempt it?",
         "answer": "Four conditions must be present: a deep collar grip with knuckles at the nape of the neck, forward weight commitment from the opponent, your hips must be mobile and unweighted so you can sit up, and you need at least one free foot to post and drive your body forward during the circular motion. Without the deep grip, the drag slides off. Without forward commitment, you are fighting a stable structure. Without hip mobility, you cannot generate the sit-up force.",
         "answer_line": "Deep grip, commitment, mobile hips",
         "distractors": {
@@ -275,10 +276,11 @@
           "trap": [
             "Weight pinned flat, hips loaded"
           ]
-        }
+        },
+        "id": "6d5a1cb2"
       },
       {
-        "question": "What pulling detail separates an effective collar drag from an ineffective one?",
+        "question": "Collar Drag: in what direction do you pull the collar grip?",
         "answer": "The diagonal pulling angle is the critical mechanical differentiator. The grip must be pulled toward the mat beside your opposite hip, not straight toward your chest. This diagonal vector combines downward force with lateral redirection, preventing the opponent from posting effectively because they would need to resist in two directions simultaneously. The torso rotation amplifies this diagonal force by recruiting your entire core rather than relying on isolated arm strength.",
         "answer_line": "Pull diagonally to opposite hip",
         "distractors": {
@@ -289,10 +291,11 @@
           "trap": [
             "Rotate away and expose the back"
           ]
-        }
+        },
+        "id": "4a4800cc"
       },
       {
-        "question": "What are the most common failure points that cause the collar drag to fail mid-execution?",
+        "question": "Collar Drag: what are the most common reasons it fails mid-move?",
         "answer": "The three most common failure points are: grip depth insufficient to maintain control under load, causing the hand to slide off the collar during the pull; failure to sit up before pulling, resulting in the drag being powered only by arm strength from a supine position; and failure to circle after the drag connects, allowing the opponent to recover posture because you remain directly in front of them rather than moving to a dominant angle.",
         "answer_line": "Weak grip, no sit-up, no circling",
         "distractors": {
@@ -303,10 +306,11 @@
           "trap": [
             "Releasing grip to grab far arm"
           ]
-        }
+        },
+        "id": "86a14c68"
       },
       {
-        "question": "What specific grip configuration provides maximum leverage for the collar drag?",
+        "question": "Collar Drag: which grip gives you the most leverage?",
         "answer": "The optimal grip is a deep cross-collar grip where the fingers thread inside the collar on the opposite side of the opponent's neck. Your four fingers should be inside the collar with your knuckles pressing against the nape of their neck, while your thumb remains outside the collar fabric for additional purchase. The cross-collar configuration creates a longer lever arm than a same-side grip, generating more rotational force during the diagonal pull.",
         "answer_line": "Cross-collar, knuckles at the nape",
         "distractors": {
@@ -317,10 +321,11 @@
           "trap": [
             "Grab the far lapel instead"
           ]
-        }
+        },
+        "id": "74a8b9f4"
       },
       {
-        "question": "What is the primary direction of force application during the collar drag execution?",
+        "question": "Collar Drag: in which direction do you pull the collar?",
         "answer": "The primary force direction is diagonal: downward and laterally across your body toward the mat beside your opposite hip. This is not a horizontal pull toward you or a vertical pull downward, but a combined vector at approximately forty-five degrees. The downward component uses gravity as an ally, while the lateral component prevents the opponent from posting directly against the force. Your torso rotation determines the lateral component while your sit-up determines the downward component.",
         "answer_line": "Diagonal, down and across the hip",
         "distractors": {
@@ -331,10 +336,11 @@
           "trap": [
             "Straight up and away from you"
           ]
-        }
+        },
+        "id": "dbfc4f29"
       },
       {
-        "question": "Your opponent posts their hand firmly on the mat as you initiate the collar drag - how do you adapt?",
+        "question": "Collar Drag, they post a hand hard on the mat: how do you adapt?",
         "answer": "A strong hand post indicates the opponent has recognized the drag and is defending effectively. Rather than fighting the post with more pulling force, transition to an arm drag on the posting arm since it is extended and weight-bearing, making it vulnerable to redirection. Alternatively, release the failed drag entirely and use the posting reaction to attack with a different open guard technique, since the opponent's hand is occupied with the post rather than grip fighting or passing.",
         "answer_line": "Arm drag the posting arm instead",
         "distractors": {
@@ -345,10 +351,11 @@
           "trap": [
             "Abandon grip, shoot a double leg"
           ]
-        }
+        },
+        "id": "b1c37d1e"
       },
       {
-        "question": "The collar drag is blocked and the opponent recovers posture - what chain attacks do you pursue?",
+        "question": "Collar Drag blocked, they recover posture: what do you chain into?",
         "answer": "If the drag fails but you maintain the collar grip, immediately threaten a sit-up sweep or transition to collar-sleeve guard where the grip becomes an offensive weapon. If you lose the grip entirely, use the sitting-up position to establish butterfly hooks for a butterfly sweep or to execute an arm drag on their near arm. The key principle is that the sit-up motion itself creates opportunities regardless of whether the collar drag succeeds, because you have changed your body angle and closed distance.",
         "answer_line": "Sit-up sweep or collar-sleeve guard",
         "distractors": {
@@ -359,10 +366,11 @@
           "trap": [
             "Release grip and pull half guard"
           ]
-        }
+        },
+        "id": "0deb389b"
       },
       {
-        "question": "How do you adjust the collar drag against an opponent who keeps their weight back?",
+        "question": "Collar Drag, they keep their weight back: how do you adjust?",
         "answer": "Against a weight-back opponent, you must create the forward commitment artificially. Push them away with your feet on their hips to create distance, then pull them back in with your collar grip and leg hooks. As they return toward you, their momentum provides the forward commitment you need. Alternatively, threaten other attacks that force them to engage forward, such as sit-up guard entries or technical stand-ups, then catch the collar drag when they close distance to prevent your escape.",
         "answer_line": "Push away, then pull back in",
         "distractors": {
@@ -373,10 +381,11 @@
           "trap": [
             "Kick them away and reset guard"
           ]
-        }
+        },
+        "id": "1d8751e1"
       },
       {
-        "question": "What role does the non-gripping hand play throughout the collar drag sequence?",
+        "question": "Collar Drag: what does your non-gripping hand do through the sequence?",
         "answer": "The non-gripping hand performs three distinct functions across the drag sequence. First, it posts behind your hip to power the explosive sit-up, providing the structural base your body rises from. Second, after the sit-up, it releases the post and begins reaching toward the opponent's far shoulder or over their back as you circle. Third, it secures the front headlock by wrapping over the opponent's near shoulder to establish the chest-to-back connection. The transition between these three functions must be fluid and continuous.",
         "answer_line": "Post, reach, then front headlock",
         "distractors": {
@@ -387,7 +396,8 @@
           "trap": [
             "Grabs your own collar for grip"
           ]
-        }
+        },
+        "id": "615aa637"
       }
     ],
     "safety_considerations": "The collar drag is a relatively low-risk technique for both practitioners. Primary safety concern is the transition to front headlock, where excessive rotational force on the neck can cause strain. During training, use controlled pulling force and avoid explosive head-snapping motions. Partners should communicate clearly about neck discomfort during front headlock entries. When drilling, allow the training partner to absorb the drag gradually rather than crashing them into the mat, particularly when working with less experienced practitioners who may not know how to fall safely from the bent-over position.",

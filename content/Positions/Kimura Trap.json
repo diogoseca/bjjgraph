@@ -258,7 +258,7 @@
     },
     "flashcards": [
       {
-        "question": "What is the optimal grip depth for maintaining Kimura Trap Top control?",
+        "question": "Kimura Trap top: where on their arm should your grip sit?",
         "answer": "The grip should be positioned as close to the opponent's elbow as possible, with your figure-four locked tight and your gripping arm threaded deep under their tricep. This deep positioning maximizes leverage for both control and finishing, while shallow grips near the wrist allow opponents to straighten their arm and escape. The elbow-deep grip also prevents them from turning their hand to break the configuration.",
         "answer_line": "Deep grip near their elbow",
         "distractors": {
@@ -269,10 +269,11 @@
           "trap": [
             "Shallow grip near their wrist"
           ]
-        }
+        },
+        "id": "44d5af9e"
       },
       {
-        "question": "Your opponent bridges explosively under your kimura trap top—what adjustment do you make?",
+        "question": "Kimura Trap top, they bridge hard: what adjustment do you make?",
         "answer": "Ride the bridge by maintaining your grip connection and keeping your chest heavy on their torso without fighting the upward force directly. As they bridge, their trapped arm often extends slightly, creating finishing opportunities. When they come back down, immediately walk your feet toward their head to create the finishing angle. The bridge wastes their energy while you conserve yours through patient pressure.",
         "answer_line": "Ride bridge, walk feet to head",
         "distractors": {
@@ -283,10 +284,11 @@
           "trap": [
             "Stand up to break the bridge"
           ]
-        }
+        },
+        "id": "c0001107"
       },
       {
-        "question": "How do you distribute weight to maintain Kimura Trap Top without losing mobility?",
+        "question": "Kimura Trap, top: how do you distribute weight and stay mobile?",
         "answer": "Keep your hips low with your weight concentrated through your shoulder into opponent's chest, but maintain light contact with your feet using a sprawled base. This allows you to shift weight quickly for transitions while keeping opponent pinned. Avoid sitting on your heels or putting weight on your knees, as this creates dead spots where opponent can escape. Your chest pressure should feel heavy to them while your legs remain mobile.",
         "answer_line": "Heavy shoulder, sprawled base",
         "distractors": {
@@ -297,7 +299,8 @@
           "trap": [
             "Sit back on your heels"
           ]
-        }
+        },
+        "id": "5c5ad29d"
       },
       {
         "question": "What are the essential grips for maintaining Kimura Trap Top position?",
@@ -314,7 +317,7 @@
         }
       },
       {
-        "question": "How do you shut down the opponent's primary escape from Kimura Trap Top?",
+        "question": "Kimura Trap top: how do you shut down their main escape?",
         "answer": "The primary escape is the opponent turning into you and rolling to relieve shoulder pressure. Prevent this by maintaining heavy shoulder pressure that pins their far shoulder to the mat, keeping your hips low and sprawled to create a wide base, and anticipating the roll by staying connected to their movement. When you feel them loading to turn, either tighten your chest pressure to pin them or flow with their roll to take the back.",
         "answer_line": "Pin shoulder, sprawl, ride roll",
         "distractors": {
@@ -325,10 +328,11 @@
           "trap": [
             "Stay high on your knees"
           ]
-        }
+        },
+        "id": "365956ea"
       },
       {
-        "question": "Your opponent successfully hides their elbow tight to their body - what is your response?",
+        "question": "Kimura Trap top, they hide their elbow tight: what do you do?",
         "answer": "When opponent tucks their elbow defensively, you have three high-percentage options: first, maintain the grip and transition to mount since their defensive focus on the arm opens positional advancement; second, spin to north-south where different angles often expose the elbow; third, use the shoulder pressure to gradually pry the elbow away from their body through progressive angle changes. Never release the grip - their defensive posture still limits their escape options.",
         "answer_line": "Keep grip, take mount or north-south",
         "distractors": {
@@ -339,10 +343,11 @@
           "trap": [
             "Rip the elbow out by force"
           ]
-        }
+        },
+        "id": "7d6ab833"
       },
       {
-        "question": "How do you manage energy when the opponent is stalling in Kimura Trap Top?",
+        "question": "Kimura Trap top, they stall: how do you use your energy?",
         "answer": "Use patient, pressure-based control rather than active pulling or cranking. Let your body weight do the work through proper positioning - heavy shoulder pressure, sprawled hips, and relaxed arms maintaining the grip configuration. Periodically create micro-adjustments by walking feet or shifting angle to prevent them from settling. The stalling opponent is expending energy defending while you conserve through efficient weight distribution.",
         "answer_line": "Patient weight, minimal effort",
         "distractors": {
@@ -353,10 +358,11 @@
           "trap": [
             "Crank the arm with pure strength"
           ]
-        }
+        },
+        "id": "4a1ccc2d"
       },
       {
-        "question": "Your opponent turns to their side under kimura trap top—how do you recover control?",
+        "question": "Kimura Trap top, they turn to their side: how do you recover control?",
         "answer": "Maintain your Kimura grip absolutely - this is your anchor point. Drive your shoulder into their back while walking your feet in an arc to re-establish perpendicular position. Use the Kimura grip itself to pull them back flat by driving their trapped arm toward the mat. If they continue turning away, follow them to back control. The grip ensures you maintain offensive threat regardless of their positional movement.",
         "answer_line": "Keep grip, walk feet, re-square",
         "distractors": {
@@ -367,7 +373,8 @@
           "trap": [
             "Let go to chase the back"
           ]
-        }
+        },
+        "id": "d974f5be"
       }
     ],
     "name": "Kimura Trap Top",
@@ -647,7 +654,7 @@
     },
     "flashcards": [
       {
-        "question": "What is the optimal hip positioning for maintaining offensive capability from Kimura Trap Bottom?",
+        "question": "Kimura Trap bottom: how should your hips sit to keep your offense?",
         "answer": "Keep your hips turned toward your opponent with your bottom hip slightly elevated off the mat, creating an angle that enables sweeping mechanics. Your hips should never be flat on the mat, as this eliminates leverage and allows opponent to settle their weight. The lockdown or butterfly hook connection with their trapped leg maintains this angle while preventing them from passing or flattening you.",
         "answer_line": "Hips angled, bottom hip elevated",
         "distractors": {
@@ -658,10 +665,11 @@
           "trap": [
             "Turn away and face the mat"
           ]
-        }
+        },
+        "id": "aeb47d4f"
       },
       {
-        "question": "Your opponent starts driving forward with heavy crossface pressure - what adjustment do you make?",
+        "question": "Kimura Trap, they drive forward with a crossface: what do you do?",
         "answer": "Redirect their forward drive by keeping the Kimura grip and either rolling them over or sliding underneath into deep half guard. Their forward pressure creates momentum you can use against them: the rolling Kimura brings you on top, while sliding under converts the drive into deep half guard. At the same time, use your free arm to frame on their shoulder or jaw to create distance and relieve the crossface pressure before they completely flatten you.",
         "distractors": {
           "plausible": [
@@ -672,10 +680,11 @@
             "Go flat to absorb the pressure"
           ]
         },
-        "answer_line": "Roll or slide to deep half"
+        "answer_line": "Roll or slide to deep half",
+        "id": "39d8279e"
       },
       {
-        "question": "What are the essential grips for maintaining Kimura Trap Bottom position?",
+        "question": "Kimura Trap bottom: which grips keep the position?",
         "answer": "The primary grip is the figure-four Kimura configuration with your outside hand gripping your own wrist after threading under opponent's tricep. This must be deep near their elbow, not their wrist. Your free hand should either frame on their shoulder/face or establish an underhook on their far side for additional control. Your legs provide the secondary grip through lockdown configuration or butterfly hook on their trapped leg.",
         "answer_line": "Figure-four deep + lockdown legs",
         "distractors": {
@@ -686,10 +695,11 @@
           "trap": [
             "Release legs to attack arm"
           ]
-        }
+        },
+        "id": "3808f114"
       },
       {
-        "question": "How do you shut down the opponent's primary counter from Kimura Trap Bottom?",
+        "question": "Kimura Trap, bottom: how do you stop them pulling their arm out?",
         "answer": "The primary counter is opponent pulling their arm back and extracting it from the grip. Prevent this by keeping constant inward pressure with the grip, positioning your elbows tight to your body, and using your hip angle to maintain the arm extended across their centerline. When you feel them pulling back, immediately increase submission pressure or initiate the Old School Sweep, making their extraction attempt work against them.",
         "answer_line": "Tight elbows, load Old School",
         "distractors": {
@@ -700,10 +710,11 @@
           "trap": [
             "Let arm extract, re-grip later"
           ]
-        }
+        },
+        "id": "98f8a8c9"
       },
       {
-        "question": "What is the correct base structure for generating sweeping power from Kimura Trap Bottom?",
+        "question": "Kimura Trap bottom: what base gives you sweeping power?",
         "answer": "Establish a tripod base with your posted outside foot flat on the mat, your shoulder blade on the mat, and your head driving into opponent's chest. This creates three stable contact points that allow powerful hip elevation for sweeps. Your lockdown leg controls their trapped leg while your hips bridge up and toward them. The sweeping motion comes from this unified base structure, not from pulling with the arms.",
         "answer_line": "Tripod base: foot, shoulder, head",
         "distractors": {
@@ -714,10 +725,11 @@
           "trap": [
             "Open lockdown to bridge higher"
           ]
-        }
+        },
+        "id": "36522450"
       },
       {
-        "question": "Your opponent widens their base and posts the far hand—how do you still finish the sweep?",
+        "question": "Kimura Trap, they widen base and post far hand: how do you sweep?",
         "answer": "Their base widening actually creates the setup for Old School Sweep by exposing their far leg for ankle hooking. Hook their far ankle with your outside leg while bridging toward them and pulling the Kimura grip across your body. Their wide base and posted hand cannot prevent this off-balancing angle. Alternatively, use their commitment to base defense to threaten the back take, as their focus on staying upright often exposes their back.",
         "answer_line": "Hook far ankle, bridge, pull grip",
         "distractors": {
@@ -728,10 +740,11 @@
           "trap": [
             "Release grip to reach ankle"
           ]
-        }
+        },
+        "id": "9b2aa8fe"
       },
       {
-        "question": "How do you manage energy when working the Kimura Trap Bottom system against a patient opponent?",
+        "question": "Kimura Trap bottom, patient opponent: how do you manage your energy?",
         "answer": "Use efficient grip maintenance by keeping elbows tight and letting the figure-four structure do the work rather than constantly squeezing. Cycle through threat sequences methodically - show the sweep, show the submission, show the back take - forcing them to constantly adjust and expend energy. Rest when opponent isn't actively attacking by maintaining the grip with minimal effort. The bottom player with the Kimura grip can afford patience because the top player's arm is compromised.",
         "answer_line": "Cycle threats, rest between",
         "distractors": {
@@ -742,10 +755,11 @@
           "trap": [
             "Release grip to save energy"
           ]
-        }
+        },
+        "id": "00dd2009"
       },
       {
-        "question": "Your opponent partially passes but you maintain the Kimura grip - what is your recovery sequence?",
+        "question": "Kimura Trap, they partly pass but you keep the grip: what do you do?",
         "answer": "Keep the Kimura grip as your anchor and shrimp your hips to recover half guard, re-inserting your knee shield or lockdown on their trapped leg. The grip prevents them from consolidating the pass because their arm is compromised. If they continue to advance, use the grip to pull yourself onto your side and threaten the back take as they pass, converting their positional advancement into back exposure.",
         "distractors": {
           "plausible": [
@@ -756,7 +770,8 @@
             "Let go and turtle up"
           ]
         },
-        "answer_line": "Keep grip, shrimp to half guard"
+        "answer_line": "Keep grip, shrimp to half guard",
+        "id": "c1c7cf10"
       }
     ],
     "name": "Kimura Trap Bottom",

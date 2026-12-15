@@ -257,7 +257,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the absolute first priority when attempting to pass from 50-50 Guard?",
+        "question": "50-50 Guard, top: what is your first priority when passing?",
         "answer": "Protecting your heel from inside heel hook attacks. You must control opponent's grip hand or hide your heel by keeping your knee line tight before attempting any passing movements. Heel safety always comes before offensive action in leg entanglements.",
         "answer_line": "Protect your heel first",
         "distractors": {
@@ -268,10 +268,11 @@
           "trap": [
             "Ignore heel, drive the pass"
           ]
-        }
+        },
+        "id": "f837357b"
       },
       {
-        "question": "Why must you create space at the hip connection before extracting your bottom leg?",
+        "question": "50-50 Pass: why create space at the hip before extracting your leg?",
         "answer": "The hip connection is where the entanglement is tightest. Without creating space first, your leg cannot physically move free from the entanglement. Attempting to extract without space wastes energy and keeps you trapped. The space allows your knee to move in a circular path out of the entanglement.",
         "answer_line": "Space frees knee's circular path",
         "distractors": {
@@ -282,7 +283,8 @@
           "trap": [
             "Skip space, yank leg free"
           ]
-        }
+        },
+        "id": "ef55ca61"
       },
       {
         "question": "Which leg do you extract first in the 50-50 pass and why?",
@@ -299,7 +301,7 @@
         }
       },
       {
-        "question": "How do you maintain passing pressure while extracting your legs from the entanglement?",
+        "question": "50-50 Pass: how do you keep pressure while pulling your legs out?",
         "answer": "By keeping heavy shoulder pressure on opponent's chest with a strong crossface throughout the entire sequence. Your upper body remains in constant contact and creates downward pressure while your lower body extracts. This prevents opponent from sitting up or creating angles to defend.",
         "answer_line": "Heavy crossface, constant contact",
         "distractors": {
@@ -310,10 +312,11 @@
           "trap": [
             "Release upper body to extract"
           ]
-        }
+        },
+        "id": "7a93660a"
       },
       {
-        "question": "They get a strong two-handed heel grip during your 50-50 pass—what do you do immediately?",
+        "question": "50-50 Pass, they get a two-handed heel grip: what do you do first?",
         "answer": "Immediately abandon the pass and address the heel hook threat. Use both hands to break their grip on your heel, starting with the hand cupping your heel. Only after successfully breaking their grips should you resume the passing sequence. Forcing the pass with a heel hook grip secured will result in submission or serious injury.",
         "answer_line": "Abandon pass, break heel grips",
         "distractors": {
@@ -324,10 +327,11 @@
           "trap": [
             "Force the extraction anyway"
           ]
-        }
+        },
+        "id": "653b4144"
       },
       {
-        "question": "Which way do you rotate your knee when they threaten an inside heel hook during extraction?",
+        "question": "50-50 Pass, inside heel hook threat: which way do you turn your knee?",
         "answer": "Rotate your knee inward toward your opposite hip. This takes tension off the heel hook mechanism by aligning your knee and heel, reducing the rotational torque that causes injury. The inward knee rotation is the primary defensive mechanism against inside heel hooks throughout the passing sequence.",
         "answer_line": "Rotate knee inward, toward hip",
         "distractors": {
@@ -338,10 +342,11 @@
           "trap": [
             "Rotate the knee outward"
           ]
-        }
+        },
+        "id": "2ad9529a"
       },
       {
-        "question": "After extracting your bottom leg, how do you stop them threading a leg back to re-entangle?",
+        "question": "50-50 Pass, bottom leg out: how do you stop them re-entangling?",
         "answer": "Immediately step your top leg over their body as one continuous motion with the bottom leg extraction. Do not pause between movements. Additionally, drive your crossface pressure harder to flatten them on their back, reducing their hip mobility. Keep your extracted leg wide and away from re-entanglement range while your top leg steps over.",
         "answer_line": "One motion: extract then step over",
         "distractors": {
@@ -352,10 +357,11 @@
           "trap": [
             "Slow down to check position"
           ]
-        }
+        },
+        "id": "4ec6efa8"
       },
       {
-        "question": "What grip adjustments are needed moving from leg extraction to side control in the 50-50 pass?",
+        "question": "50-50 Pass, leg out to side control: what rule applies to your grips?",
         "answer": "During extraction, your hands control opponent's hips and grips. As you step over, your near-side arm transitions to an underhook position on their far side while your crossface arm maintains head and shoulder control. Never release both grips simultaneously - one hand maintains control while the other transitions. This ensures continuous pressure throughout the passing sequence.",
         "answer_line": "Never release both grips at once",
         "distractors": {
@@ -366,10 +372,11 @@
           "trap": [
             "Release all grips to transition"
           ]
-        }
+        },
+        "id": "ea346f25"
       },
       {
-        "question": "How do you recognize the optimal timing window to initiate the 50-50 pass?",
+        "question": "50-50 Pass: when is the best moment to start the pass?",
         "answer": "The optimal window occurs when opponent is focused on their own offense rather than guard retention. Watch for them reaching for heel grips, adjusting their position, or transitioning between attack setups. These moments create brief lapses in their defensive frame. Additionally, when opponent's hip pressure lightens as they reset or adjust, immediately begin your extraction sequence.",
         "answer_line": "Strike when their offense lapses",
         "distractors": {
@@ -380,10 +387,11 @@
           "trap": [
             "Initiate mid heel hook setup"
           ]
-        }
+        },
+        "id": "f90ba42e"
       },
       {
-        "question": "When should you abandon the 50-50 pass and return to defensive positioning?",
+        "question": "50-50 Pass: when do you abandon it and return to defense?",
         "answer": "If opponent secures a strong inside heel hook grip that you cannot break, or if they successfully sit up and break your upper body control. In these situations, forcing the pass increases injury risk or allows sweeps. Return to neutral 50-50, re-establish defensive priorities, and wait for a better opportunity to pass. Patience and safety are more important than forcing a dangerous pass.",
         "answer_line": "Strong heel grip you can't break",
         "distractors": {
@@ -394,10 +402,11 @@
           "trap": [
             "Force through to finish pass"
           ]
-        }
+        },
+        "id": "adee280c"
       },
       {
-        "question": "They pump their hips to deny you space for extraction—how do you adapt the 50-50 pass?",
+        "question": "50-50 Pass, they pump their hips to deny space: how do you adapt?",
         "answer": "Match their rhythm and use their own hip return motion against them. As they pump their hips back toward you, use that moment of contact to re-establish your upper body pressure. When they extend again, immediately extract an inch further than before. Combine this with increasing crossface pressure each cycle to progressively flatten them and reduce their hip mobility over several pumping cycles.",
         "answer_line": "Match rhythm, extract inch by inch",
         "distractors": {
@@ -408,10 +417,11 @@
           "trap": [
             "Release crossface to reset"
           ]
-        }
+        },
+        "id": "43913297"
       },
       {
-        "question": "How does force direction differ between the bottom leg extraction and the top leg step-over?",
+        "question": "50-50 Pass: how does force direction differ between leg and step-over?",
         "answer": "The bottom leg extraction requires a circular pulling motion - knee draws toward your own chest first, then the leg extends rearward and laterally away from the entanglement. The top leg step-over uses a forward-and-over arc, driving the leg across opponent's torso toward the far hip with your weight following behind it. The extraction is a withdrawal; the step-over is an advance. Combining both as one fluid motion prevents re-entanglement.",
         "answer_line": "Withdrawal pull vs forward advance",
         "distractors": {
@@ -422,7 +432,8 @@
           "trap": [
             "Step over before leg is free"
           ]
-        }
+        },
+        "id": "1c10478a"
       }
     ],
     "safety_considerations": "The 50-50 Pass is performed from one of BJJ's most dangerous positions for leg injuries. Always protect your heel before attempting to pass - inside heel hooks can cause catastrophic knee and ankle damage if applied suddenly. When training this technique, partners must agree on submission threat levels and tap immediately to any heel pressure. Never force the pass if opponent has secured a heel hook grip; break the grip first or abandon the pass. During extraction, move smoothly without jerking motions that could damage your own knee. Build conditioning gradually as the position is physically demanding. In competition, be aware that some 50-50 positions may result in referee resets if neither player advances position. Practice with experienced leg lock practitioners who understand safety protocols.",
@@ -520,7 +531,7 @@
     ],
     "flashcards": [
       {
-        "question": "What first tells you they are passing from 50-50 rather than attacking a submission?",
+        "question": "50-50 Pass, defending: what first tells you they pass, not submit?",
         "answer": "The primary cue is shoulder pressure driving forward into your chest combined with a crossface. Submission attackers typically sit back or angle their hips for heel exposure, while passers drive their weight forward and up to establish control over your upper body. The crossface specifically indicates passing intent because it prevents you from sitting up, which is unnecessary for leg lock attacks.",
         "answer_line": "Forward crossface pressure = pass",
         "distractors": {
@@ -531,10 +542,11 @@
           "trap": [
             "Sitting back signals a pass"
           ]
-        }
+        },
+        "id": "e551b8f9"
       },
       {
-        "question": "They freed their bottom leg and are about to step over—when is your re-entanglement window?",
+        "question": "50-50 Pass, they free the bottom leg: when can you re-entangle?",
         "answer": "The window exists between bottom leg extraction and the moment the top leg clears your hip line. This is typically a half-second to one-second gap. Thread your freed leg back between their legs during this window, targeting the space between their thighs. If the top leg has already crossed your hip, the window has closed and you must transition to half guard retention or framing instead.",
         "answer_line": "Gap before top leg clears hip",
         "distractors": {
@@ -545,10 +557,11 @@
           "trap": [
             "Wait until side control is set"
           ]
-        }
+        },
+        "id": "eb0b88c3"
       },
       {
-        "question": "How does threatening submissions help you defend the pass even if you do not finish them?",
+        "question": "50-50 Pass, defending: what do submission threats do to the passer?",
         "answer": "Submission threats force the passer to divide their attention between heel defense and leg extraction. Every moment they spend breaking your grips or protecting their heel is a moment they are not progressing the pass. This creates a resource competition where the passer cannot simultaneously defend submissions and extract legs, buying you time to re-establish entanglement or sit up to break their control.",
         "answer_line": "Divides their attention",
         "distractors": {
@@ -559,10 +572,11 @@
           "trap": [
             "Ignore pass, chase the finish"
           ]
-        }
+        },
+        "id": "58c597b2"
       },
       {
-        "question": "When should you transition from 50-50 retention to half guard recovery during a pass defense?",
+        "question": "50-50 Pass, defending: when do you switch to half guard recovery?",
         "answer": "Transition to half guard recovery when the passer has freed their bottom leg and is actively stepping over with their top leg. At this point, re-entanglement probability drops below useful levels. Instead, use your inside leg to hook their stepping leg and establish a half guard frame. This is a controlled concession that preserves a guard position rather than accepting full side control.",
         "answer_line": "Once top leg is stepping over",
         "distractors": {
@@ -573,10 +587,11 @@
           "trap": [
             "Wait until side control locked"
           ]
-        }
+        },
+        "id": "c434e517"
       },
       {
-        "question": "They pump to progressively extract their leg in the 50-50 pass—how do you counter that?",
+        "question": "50-50 Pass, defending, they pump their leg out: how do you counter?",
         "answer": "Match their rhythm by following each pump with your own hip scoot toward them, never allowing the gap to widen. Additionally, use their forward pressure phase (when they drive back into you) as your window to secure deeper entanglement and grip their heel. The pumping motion temporarily lightens their hip pressure on the return phase, which is your best moment to sit up and break their upper body control.",
         "answer_line": "Sit up on their return phase",
         "distractors": {
@@ -587,7 +602,8 @@
           "trap": [
             "Release grips to reset position"
           ]
-        }
+        },
+        "id": "a3a04173"
       }
     ],
     "training_progressions": [

@@ -248,7 +248,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal timing window to initiate the turn into your opponent from back control?",
+        "question": "Turn into them from back control: when do you start the turn?",
         "answer": "The best timing is when your opponent loosens their seatbelt grip to attempt a choke entry or switches between grip configurations. During the transition between one grip and another, their control is momentarily weakened, creating a window where your rotation faces less resistance. Additionally, when they shift weight to attack your neck, their hook control often loosens as they commit their upper body to the choke attempt, opening the window for hip movement and hook clearing.",
         "answer_line": "When their grip loosens or shifts",
         "distractors": {
@@ -259,10 +259,11 @@
           "trap": [
             "While their hooks are fully set"
           ]
-        }
+        },
+        "id": "0fe64845"
       },
       {
-        "question": "What conditions must be established before attempting to turn into your opponent?",
+        "question": "Turn into them from back bottom: what must be set before you turn?",
         "answer": "You must have your neck defense secured with chin tucked and at least one hand controlling the opponent's choking arm in a two-on-one configuration. The bottom hook should be cleared or neutralized, and you should have created a hip angle by scooting toward the underhook side. Attempting to turn without these prerequisites exposes your neck during rotation and dramatically increases submission risk, making the escape attempt more dangerous than remaining in back control.",
         "answer_line": "Chin tucked, two-on-one, hip angle",
         "distractors": {
@@ -273,10 +274,11 @@
           "trap": [
             "Turn as soon as you feel space"
           ]
-        }
+        },
+        "id": "0f17744a"
       },
       {
-        "question": "What is the critical hip movement that enables successful rotation during this escape?",
+        "question": "Back escape turn: which way do you scoot your hips?",
         "answer": "The hip escape toward the underhook side is the foundational movement. You must scoot your hips toward the side where your opponent's arm passes under your armpit, creating an angle that allows your shoulders and torso to rotate toward them. Without this initial hip angle, your rotation is blocked by their chest-to-back connection and hook leverage, making the turn mechanically impossible against a connected opponent who maintains proper positioning.",
         "answer_line": "Scoot hips to underhook side",
         "distractors": {
@@ -287,10 +289,11 @@
           "trap": [
             "Push hips into their hooks"
           ]
-        }
+        },
+        "id": "2d11a9d3"
       },
       {
-        "question": "What is the most common reason this escape fails at the moment of rotation?",
+        "question": "Turn into them from back bottom: what most often makes it fail?",
         "answer": "Failing to clear the bottom hook before rotating is the primary failure point. When the bottom hook remains engaged inside your thigh during the turn attempt, it acts as an anchor that prevents your hips from completing the rotation and allows your opponent to follow your movement while maintaining back control. The hook must be stripped or bypassed through hip elevation before committing to the rotational turn to avoid this common mechanical failure.",
         "answer_line": "Not clearing the bottom hook",
         "distractors": {
@@ -301,10 +304,11 @@
           "trap": [
             "Forcing rotation through the hook"
           ]
-        }
+        },
+        "id": "b2468f74"
       },
       {
-        "question": "What grip configuration must you maintain throughout the turning sequence?",
+        "question": "Turn into them from back bottom: which grip do you keep throughout?",
         "answer": "Maintain two-on-one control on the opponent's choking arm throughout the entire rotation. Your top hand grips their wrist while your bottom hand controls their forearm or elbow. This grip prevents them from sinking a choke during the vulnerable rotation phase and provides a lever to assist your turn. Releasing this grip prematurely to post or frame is the most common error leading to submission during the escape attempt.",
         "answer_line": "Keep two-on-one on choking arm",
         "distractors": {
@@ -315,7 +319,8 @@
           "trap": [
             "Release the grip to post or frame"
           ]
-        }
+        },
+        "id": "970ab807"
       },
       {
         "question": "In which direction should you drive your rotation and why?",
@@ -332,7 +337,7 @@
         }
       },
       {
-        "question": "Turning in from back bottom, they tighten both hooks and drive their chest in. How do you adjust?",
+        "question": "Back control escape, they tighten both hooks: how do you adjust?",
         "answer": "Pause the rotation attempt and return to the hand fighting phase. Use your hips to create pressure against their top hook by bridging slightly, then work to strip the re-tightened hook with your foot or knee while maintaining your two-on-one grip. Do not force the rotation against tightened hooks as this wastes energy and may expose your neck. Wait for the next window when they loosen control to attack, then resume the sequence with fresh hip escape and hook clearing.",
         "answer_line": "Pause, hand fight, strip hook",
         "distractors": {
@@ -343,10 +348,11 @@
           "trap": [
             "Force the rotation faster"
           ]
-        }
+        },
+        "id": "613e7374"
       },
       {
-        "question": "Your turn-in fails and they re-secure back control. Which escape should you chain to next?",
+        "question": "Back escape, turn-in fails and they re-secure: what do you chain to?",
         "answer": "Immediately transition to a back door escape by sliding your hips down and away rather than turning. Your opponent will likely tighten their hooks and chest pressure anticipating another turn attempt, which paradoxically creates space below their control for the back door exit. Alternatively, transition to a shoulder walk escape on the opposite side from your initial turn attempt, using the direction change to exploit their defensive positioning and create unpredictability in your escape system.",
         "answer_line": "Slide hips down for back door",
         "distractors": {
@@ -357,7 +363,8 @@
           "trap": [
             "Fight to re-turn same direction"
           ]
-        }
+        },
+        "id": "d6c4256e"
       }
     ],
     "safety_considerations": "This escape involves rotational movement of the neck and spine under load from your opponent's body weight and control pressure. Never jerk your head or neck explosively during the turn; maintain controlled movement throughout the rotation. If you feel your opponent has a deep choking grip during the rotation, pause and return to hand fighting rather than forcing the turn with a partially locked choke. During training, communicate with your partner about resistance levels and tap immediately if any neck compression occurs during the rotation phase. Avoid this technique if you have existing cervical spine injuries without medical clearance.",
@@ -437,7 +444,7 @@
     ],
     "flashcards": [
       {
-        "question": "How do you recognize that your opponent is about to attempt a turn into you from back control?",
+        "question": "Back Control: what is the first sign they will turn into you?",
         "answer": "Key recognition cues include the opponent scooting their hips toward your underhook side, beginning to strip your seatbelt grip with a two-on-one hand configuration, attempting to clear your bottom hook with their foot or knee, and initiating shoulder rotation toward you. The hip scoot is typically the earliest indicator and provides the most reaction time for defensive adjustment before the escape gains momentum.",
         "answer_line": "Hips scooting to underhook side",
         "distractors": {
@@ -448,10 +455,11 @@
           "trap": [
             "They stop moving completely"
           ]
-        }
+        },
+        "id": "14615bd5"
       },
       {
-        "question": "What is the most effective response when you feel your opponent beginning to rotate toward you?",
+        "question": "Back Control, they rotate toward you: what is your best response?",
         "answer": "Immediately tighten your bottom hook by driving it deeper and clamping your knee against their hip. Simultaneously drive your chest forward into their back to eliminate the space needed for rotation. Re-establish your seatbelt grip if it has been partially stripped, prioritizing the choking arm control over the shoulder. The combination of tightened hooks and forward chest pressure makes the rotation mechanically impossible without first re-creating space.",
         "answer_line": "Tighten hook, drive chest forward",
         "distractors": {
@@ -462,10 +470,11 @@
           "trap": [
             "Loosen grip to let them turn"
           ]
-        }
+        },
+        "id": "ae0c82a8"
       },
       {
-        "question": "When their turn out of your back control is inevitable, what transition should you take?",
+        "question": "Back Control, their turn is unstoppable: what do you transition to?",
         "answer": "Follow the turn and transition to mount rather than fighting to maintain back control once hooks are lost. As they rotate toward you, swing your top leg over their body and establish mount position before they can close their guard. This requires releasing your hooks proactively and climbing to mount during the rotation rather than clinging to a back control position that is already compromised. Mount is still a dominant 4-point position and preserves your advantage.",
         "answer_line": "Follow the turn, climb to mount",
         "distractors": {
@@ -476,10 +485,11 @@
           "trap": [
             "Grip the seatbelt and hold on"
           ]
-        }
+        },
+        "id": "a9ec6120"
       },
       {
-        "question": "How does your defensive approach change when you have body triangle locked versus standard hooks?",
+        "question": "Back Control with body triangle: how does it stop their turn?",
         "answer": "With body triangle, the rotation escape is significantly harder for your opponent because the locked legs prevent the initial hip scoot and hook clearing that enables the turn. Focus on maintaining your body triangle lock and attacking the neck rather than worrying about hook defense. If they do begin to rotate despite the body triangle, the locked legs follow their rotation automatically, often maintaining back control through the turn attempt without requiring manual hook adjustment.",
         "answer_line": "Locked legs block the hip scoot",
         "distractors": {
@@ -490,10 +500,11 @@
           "trap": [
             "Loosen the triangle to reset hooks"
           ]
-        }
+        },
+        "id": "e78d0965"
       },
       {
-        "question": "What grip adjustments prevent the two-on-one strip that initiates this escape?",
+        "question": "Back Control: which grip adjustments stop their two-on-one strip?",
         "answer": "Keep your choking arm's elbow tight against their body rather than reaching loosely around their neck, which gives them a lever to grip. Establish a deep collar grip or chin strap rather than a loose neck wrap that is easily controlled with two hands. Use your free hand to cross-grip their wrist or forearm, preventing them from establishing the second hand on your choking arm. Active hand fighting that disrupts their grip establishment is more effective than static grip holding.",
         "answer_line": "Keep elbow tight, deep collar grip",
         "distractors": {
@@ -504,7 +515,8 @@
           "trap": [
             "Wrap loosely around their neck"
           ]
-        }
+        },
+        "id": "f5dbfc88"
       }
     ],
     "training_progressions": [

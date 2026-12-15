@@ -328,7 +328,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the primary grip configuration for controlling the opponent's far arm in Ushiro Kesa Gatame?",
+        "question": "Ushiro Kesa Gatame: how do you control their far arm?",
         "answer": "The far arm should be clamped tightly under your armpit with your elbow squeezed against your ribs, or controlled with a deep overhook grip. The armpit clamp creates a complete seal around the arm, preventing extraction. You should feel constant resistance if the opponent attempts to pull their arm free. This control is the foundation of the position's effectiveness.",
         "answer_line": "Armpit clamp, elbow to ribs",
         "distractors": {
@@ -339,10 +339,11 @@
           "trap": [
             "Underhook their near arm"
           ]
-        }
+        },
+        "id": "94d67562"
       },
       {
-        "question": "How should your weight be distributed to maximize chest pressure while maintaining stability?",
+        "question": "Ushiro Kesa Gatame top: how do you distribute your weight?",
         "answer": "Your weight should drive through your chest and sternum directly onto the opponent's upper torso, not supported by your arms. Shoulders should be lower than your hips, creating a forward lean. Your hips stay low and heavy against their near-side ribs. The far leg extends wide for base while the near leg bends for stability, forming a tripod with your hips.",
         "answer_line": "Chest weight, hips low",
         "distractors": {
@@ -353,10 +354,11 @@
           "trap": [
             "Post up high on your arms"
           ]
-        }
+        },
+        "id": "bb9aa1ac"
       },
       {
-        "question": "Your opponent begins a strong bridge attempt - what adjustment prevents them from creating space?",
+        "question": "Ushiro Kesa Gatame, they bridge hard: what do you do?",
         "answer": "Widen your base immediately by extending your far leg further and posting your near foot. Drop your hips even lower to increase the weight on their torso. Maintain your armpit clamp on their far arm - this prevents them from using that arm to aid the bridge. Ride the bridge by staying connected rather than tensing up, letting their energy dissipate as they return to the mat.",
         "answer_line": "Widen base, drop hips, ride it",
         "distractors": {
@@ -367,10 +369,11 @@
           "trap": [
             "Tense up and resist bridge"
           ]
-        }
+        },
+        "id": "385c6f9e"
       },
       {
-        "question": "What indicates your opponent is about to attempt an elbow escape, and how do you counter it?",
+        "question": "Ushiro Kesa Gatame, they start an elbow escape: how do you counter?",
         "answer": "Signs include the opponent turning slightly onto their far side, bringing their near elbow toward their hip, and beginning to shrimp their hips away. Counter by driving your hips forward to follow their movement, maintaining chest pressure. If they create significant space, transition immediately to mount or knee-on-belly rather than chasing the reverse kesa position.",
         "answer_line": "Drive hips forward, follow",
         "distractors": {
@@ -381,10 +384,11 @@
           "trap": [
             "Release pressure and reset"
           ]
-        }
+        },
+        "id": "af278b5e"
       },
       {
-        "question": "How do you manage energy expenditure while maintaining dominant control in this position?",
+        "question": "Ushiro Kesa Gatame, top: what do you use to save energy?",
         "answer": "Let your skeletal structure and gravity do the work rather than muscular effort. Your chest weight should rest naturally on their torso without active pushing. Arms remain light and ready for transitions, not supporting weight. Use your base from your legs rather than gripping intensely. Threatening submissions cyclically keeps the opponent defensive without requiring constant maximum pressure.",
         "answer_line": "Skeletal weight, not muscle",
         "distractors": {
@@ -395,10 +399,11 @@
           "trap": [
             "Constant max pressure always"
           ]
-        }
+        },
+        "id": "236f1a69"
       },
       {
-        "question": "Your opponent turns their body toward you attempting to face you - what is the optimal response?",
+        "question": "Ushiro Kesa Gatame, they turn to face you: what is your best response?",
         "answer": "This exposes their back and creates an excellent back take opportunity. Maintain your chest connection and begin circling toward their back as they turn. Your armpit control on their far arm makes it easy to establish a seatbelt grip as you transition. Alternatively, if they expose their neck, you can attack with an arm triangle by sliding your head-side arm under their neck.",
         "answer_line": "Circle to take the back",
         "distractors": {
@@ -409,10 +414,11 @@
           "trap": [
             "Sprawl out, lose the angle"
           ]
-        }
+        },
+        "id": "83a515bb"
       },
       {
-        "question": "What is the relationship between base width and submission threat in this position?",
+        "question": "Ushiro Kesa Gatame: how does your base change when you attack?",
         "answer": "Wider base provides stability against escapes but can limit submission mobility. When threatening submissions, you may temporarily narrow your base to create better angles for attacks like the kimura or americana. After the submission attempt concludes, immediately re-establish wide base. This creates a rhythm of base-narrow-attack, base-wide-control that keeps opponents guessing.",
         "answer_line": "Narrow base briefly to attack",
         "distractors": {
@@ -423,10 +429,11 @@
           "trap": [
             "Abandon base for the choke"
           ]
-        }
+        },
+        "id": "a7614251"
       },
       {
-        "question": "How do you recover position if your opponent partially escapes and inserts a knee shield?",
+        "question": "Ushiro Kesa Gatame, they insert a knee shield: what do you do?",
         "answer": "Don't fight the knee shield directly. Instead, transition to a different position that negates their defense. Options include: sliding to north-south by walking around their head, transitioning to knee-on-belly by posting your knee on their abdomen, or switching to standard side control and working to remove the knee shield. The key is recognizing when reverse kesa is compromised and flowing to the next position.",
         "answer_line": "Flow to a new position",
         "distractors": {
@@ -437,7 +444,8 @@
           "trap": [
             "Muscle through the knee"
           ]
-        }
+        },
+        "id": "928eaa22"
       }
     ],
     "clips": [
@@ -785,7 +793,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the first defensive priority when your opponent establishes Ushiro Kesa Gatame?",
+        "question": "Ushiro Kesa Gatame bottom, they settle in: what do you do first?",
         "answer": "Immediately establish a frame with your free arm against your opponent's hip or shoulder to prevent them from fully settling their weight. Simultaneously, turn slightly onto your side away from the opponent to create an angle for hip escape. This prevents position consolidation and protects your neck from choke attempts. Never remain flat on your back.",
         "answer_line": "Frame, turn onto your side",
         "distractors": {
@@ -796,10 +804,11 @@
           "trap": [
             "Stay flat and cover up"
           ]
-        }
+        },
+        "id": "f8f56e60"
       },
       {
-        "question": "How do you protect your trapped arm from Americana and Kimura attacks in this position?",
+        "question": "Ushiro Kesa Gatame bottom: how do you protect your trapped arm?",
         "answer": "Keep your trapped arm bent at approximately 90 degrees with your elbow tight to your body. Avoid extending the arm or allowing it to be pulled away from your torso. If the opponent begins isolating your arm, use your free hand to grab your own wrist or gi and defend the grip. Simultaneously work hip escapes to create space that relieves pressure on the trapped arm.",
         "answer_line": "Elbow tight, arm bent 90°",
         "distractors": {
@@ -810,10 +819,11 @@
           "trap": [
             "Straighten arm to frame"
           ]
-        }
+        },
+        "id": "6684e73c"
       },
       {
-        "question": "Your opponent's weight is high on your chest - what escape opportunity does this create?",
+        "question": "Ushiro Kesa Gatame, their weight high on your chest: what opens?",
         "answer": "When the opponent sits too high, their base is compromised and their weight is not properly distributed over your hips. This creates an excellent bridging opportunity. Execute an explosive bridge toward your trapped side while simultaneously turning - this can roll them over or create enough space for immediate guard recovery. The key is recognizing this window quickly before they adjust.",
         "answer_line": "Bridge toward trapped side",
         "distractors": {
@@ -824,10 +834,11 @@
           "trap": [
             "Wait for them to settle"
           ]
-        }
+        },
+        "id": "1a5f8ccf"
       },
       {
-        "question": "How should you sequence your escape from bottom Ushiro Kesa Gatame against a skilled opponent?",
+        "question": "Ushiro Kesa Gatame bottom: what is your escape sequence?",
         "answer": "Use a systematic approach: first establish frames to create breathing room and prevent position advancement. Then execute small hip escapes to incrementally create space - don't rely on one explosive movement. As space accumulates, work to extract your trapped arm by shrimping your shoulder free. Finally, insert your knee between your bodies to establish half guard or continue shrimping to recover full guard.",
         "answer_line": "Frame, then small hip escapes",
         "distractors": {
@@ -838,10 +849,11 @@
           "trap": [
             "Skip frames, shrimp hard"
           ]
-        }
+        },
+        "id": "ef69cf80"
       },
       {
-        "question": "What indicates your opponent is about to transition to Mount, and how do you prevent it?",
+        "question": "Ushiro Kesa Gatame, bottom: how do you stop them from going to Mount?",
         "answer": "Signs include the opponent shifting their weight toward your far hip, lifting their near knee, or releasing arm control to post for the transition. Counter by immediately framing against their far hip with your free arm, keeping your near knee high to block their leg, and shrimping your hips away. If they begin stepping over, pursue them with your hips to insert a knee shield before they can settle.",
         "answer_line": "Frame far hip, knee shield",
         "distractors": {
@@ -852,10 +864,11 @@
           "trap": [
             "Relax and let them settle"
           ]
-        }
+        },
+        "id": "63b2f5cb"
       },
       {
-        "question": "When is transitioning to Turtle a better option than fighting for guard recovery?",
+        "question": "Ushiro Kesa Gatame bottom: when is turtle better than guard recovery?",
         "answer": "Turtle becomes preferable when: the opponent is transitioning to North-South and you can't stop them with frames; when your trapped arm is deeply controlled and you need to change the dynamic; or when repeated shrimping has created distance but not enough for guard recovery. Turning to turtle can relieve chest pressure and reset the positional battle, though you must immediately work to stand or recover guard from turtle.",
         "answer_line": "When frames can't stop N-S",
         "distractors": {
@@ -866,10 +879,11 @@
           "trap": [
             "Turtle immediately every time"
           ]
-        }
+        },
+        "id": "99e20a2e"
       },
       {
-        "question": "How do you manage breathing and energy conservation when trapped in this position?",
+        "question": "Ushiro Kesa Gatame, bottom: how do you manage breathing and energy?",
         "answer": "Take short, controlled breaths using your diaphragm rather than chest breathing, which is restricted by the pressure. Don't waste energy on wild escape attempts - work methodically. Use frames to create micro-spaces for breathing rather than constantly pushing. Time your explosive escape attempts for when the opponent shifts weight or attacks submissions, conserving energy between windows.",
         "answer_line": "Diaphragm breathing, time bursts",
         "distractors": {
@@ -880,10 +894,11 @@
           "trap": [
             "Wild explosive attempts always"
           ]
-        }
+        },
+        "id": "7c927ab3"
       },
       {
-        "question": "What role does your far leg play in successful escapes from Ushiro Kesa Gatame?",
+        "question": "Ushiro Kesa Gatame, bottom: what does your far leg do in the escape?",
         "answer": "Your far leg provides the base and driving power for hip escapes. Keep it bent with the foot flat on the mat, ready to push. This leg drives your shrimping motion and prevents you from being flattened. Critically, do not bring this knee toward your opponent - this feeds them a path to mount. Instead, use it to push your hips away while keeping your near leg mobile for knee shield insertion.",
         "answer_line": "Base to push hips away",
         "distractors": {
@@ -894,7 +909,8 @@
           "trap": [
             "Bring knee toward opponent"
           ]
-        }
+        },
+        "id": "bc15775d"
       }
     ],
     "clips": [
@@ -915,7 +931,7 @@
   },
   "flashcards_position": [
     {
-      "question": "What body configuration distinguishes Ushiro Kesa Gatame from traditional Kesa-Gatame?",
+      "question": "Ushiro Kesa Gatame: where does the top player face?",
       "answer": "Both positions are perpendicular scarf holds where the top player's torso lies across the bottom player's chest at roughly a right angle to their spine. The defining difference is orientation: in Ushiro Kesa Gatame the top player faces toward the bottom player's legs and hips rather than toward the head. Because the facing is reversed, the top player's back and hips now occupy the head-side space while the chest and shoulder load down toward the opponent's far arm and lower torso instead of toward the neck. The result is a mechanically distinct pin that keeps the scarf-hold family's chest-across-chest connection but inverts where control and weight are concentrated.",
       "answer_line": "Top player faces the legs",
       "distractors": {
@@ -926,7 +942,8 @@
         "trap": [
           "Same as standard side control"
         ]
-      }
+      },
+      "id": "aa6aef2b"
     },
     {
       "question": "Why does Ushiro Kesa Gatame deny the bottom player the frames available in standard side control?",

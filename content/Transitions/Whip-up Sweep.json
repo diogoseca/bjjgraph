@@ -496,7 +496,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest recognition cue that your opponent is about to attempt the whip-up sweep?",
+        "question": "Whip-up Sweep, top: what's the earliest cue they're starting it?",
         "answer": "The earliest cue is feeling the opponent tighten their underhook while simultaneously beginning to extend the lockdown. The underhook tightening signals they are anchoring their upper-body drive, and the extension begins disrupting your base. This combination precedes the actual elevation by 1-2 seconds, giving you a narrow window to respond with crossface pressure, weight adjustment, or underhook strip before the sweep becomes difficult to stop.",
         "answer_line": "Underhook tightens plus leg extends",
         "distractors": {
@@ -507,10 +507,11 @@
           "trap": [
             "Wait until they reach your knees"
           ]
-        }
+        },
+        "id": "e1000d39"
       },
       {
-        "question": "Why does sitting on your heels stop the whip-up but still leave you in danger?",
+        "question": "Whip-up Sweep, top: what danger does sitting on your heels open?",
         "answer": "Sitting back removes the forward weight that the whip-up needs to exploit, making the sweep mechanically impossible because there is no momentum to redirect upward. However, sitting back creates the exact conditions needed for the Old School sweep and Electric Chair submission, both of which require the opponent's weight to shift backward. The lockdown system is built on this dilemma, so sitting back only works if you are simultaneously prepared to defend the counter-attacks it opens.",
         "answer_line": "Blocks whip-up, opens Old School",
         "distractors": {
@@ -521,10 +522,11 @@
           "trap": [
             "Sit back and relax pressure"
           ]
-        }
+        },
+        "id": "3a7a1bd8"
       },
       {
-        "question": "They reach their elbow in the whip-up with the underhook secured: best defensive option now?",
+        "question": "Whip-up Sweep, underhook in, elbow reached: what's your best defense?",
         "answer": "At this late stage, post your free hand far to the threatened side and sprawl your hips away to create a tripod base that prevents the sweep from completing to full reversal. Accept that you will likely end up in a dogfight scramble rather than preventing the elevation entirely. In dogfight, immediately fight for your own underhook and work to re-establish top control or circle to a dominant angle. Trying to flatten them back down at this point usually fails and wastes energy.",
         "answer_line": "Post hand wide, sprawl to tripod",
         "distractors": {
@@ -535,10 +537,11 @@
           "trap": [
             "Sit back onto your heels"
           ]
-        }
+        },
+        "id": "c3ed87d5"
       },
       {
-        "question": "How should you manage the underhook battle from lockdown top to prevent the whip-up setup?",
+        "question": "Lockdown top: how do you stop the underhook that sets up the whip-up?",
         "answer": "Proactively deny the underhook by driving heavy shoulder pressure into the bottom player's face and chest while keeping your near-side arm tight to your body. If they begin threading for the underhook, use an arm swim by circling your elbow inside their arm to re-establish inside position, or lock a whizzer overhook to control their underhook arm and prevent it from reaching deep enough to anchor the sweep. Never leave space between your armpit and hip where the underhook can be inserted freely.",
         "answer_line": "Arm swim or whizzer to deny it",
         "distractors": {
@@ -549,10 +552,11 @@
           "trap": [
             "Leave space to pass faster"
           ]
-        }
+        },
+        "id": "af11c5a8"
       },
       {
-        "question": "What weight distribution prevents the whip-up while still letting you work toward passing?",
+        "question": "Whip-up Sweep, top: where does your weight go to stop it and pass?",
         "answer": "Distribute weight forward through your chest and shoulder pressure onto their upper torso for control, but keep your hips relatively low and back with your center of gravity centered over your knees rather than loaded forward past them. Your free leg posts wide at approximately 45 degrees for lateral stability. This creates enough pressure to flatten the bottom player and restrict their hip mobility without committing the forward momentum that the whip-up exploits. Small adjustments allow you to shift between pressure and extraction work.",
         "answer_line": "Chest pressure, hips low and back",
         "distractors": {
@@ -563,7 +567,8 @@
           "trap": [
             "Drive hips forward past knees"
           ]
-        }
+        },
+        "id": "f583d72a"
       }
     ],
     "training_progressions": [

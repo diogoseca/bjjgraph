@@ -68,7 +68,7 @@ description: "How to execute the Half Guard Whizzer Counter in BJJ. Top-game per
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is the armpit seal more important than the hand grip when establishing the whizzer counter?",
+      "name": "Whizzer Counter: what do you set first to stop their underhook?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The armpit seal over the opponent's shoulder is what actually neutralizes their underhook and elevates their arm out of its power angle. Reaching for a hand grip behind their back without first sealing the armpit leaves a gap the opponent drives back through to re-establish the underhook. The clamped armpit with the elbow tight to your ribs creates the vice-like connection that makes the overhook control effective, while the hand grip is secondary."
@@ -76,7 +76,7 @@ description: "How to execute the Half Guard Whizzer Counter in BJJ. Top-game per
     },
     {
       "@type": "Question",
-      "name": "What is the danger of overhooking the underhook but failing to flatten the opponent?",
+      "name": "Whizzer Counter, they stay on their side: what must you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If you wrap the overhook but the bottom player stays on their side, they retain the platform for their entire underhook-based offense - the Old School sweep, coming up to take the back, and deep half entries remain available even with the arm elevated. The whizzer becomes a stalemate rather than a controlling position. You must use the elevated arm as a lever and drive chest and shoulder pressure to turn their shoulders flat to the mat, which removes that platform and converts the overhook into a passing or back-taking position."
@@ -84,7 +84,7 @@ description: "How to execute the Half Guard Whizzer Counter in BJJ. Top-game per
     },
     {
       "@type": "Question",
-      "name": "When should you overhook the opponent's underhook relative to its establishment?",
+      "name": "Whizzer Counter: when do you wrap the overhook on their underhook?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You should wrap the overhook as the underhook is being established - while their forearm is sliding under your armpit and before it locks deep and tight against your ribs. Early recognition and interception is far higher percentage than trying to overhook a fully settled underhook. If you are already late and the underhook is deep, do not force a late wrap into a gap; instead create space with a crossface and post first, then re-wrap the overhook."
@@ -92,7 +92,7 @@ description: "How to execute the Half Guard Whizzer Counter in BJJ. Top-game per
     },
     {
       "@type": "Question",
-      "name": "They drive up to their knees instead of staying flat under your whizzer—what do you do?",
+      "name": "Half Guard top whizzer, they drive to their knees: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use their upward momentum rather than fighting to flatten them back down. Maintain the armpit seal and keep their arm elevated, then ride the whizzer up with them and convert directly to a back take or a front headlock as they come to their knees. The whizzer that controls their arm in half guard transitions cleanly to back control or front-headlock attacks when the opponent stands up into it, so read the drive and flow into the standing follow-up instead of resisting it."
@@ -100,7 +100,7 @@ description: "How to execute the Half Guard Whizzer Counter in BJJ. Top-game per
     },
     {
       "@type": "Question",
-      "name": "With overhook control from the whizzer counter, how do you choose between passing and the back?",
+      "name": "Whizzer Counter: what decides whether you pass or take the back?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Read the opponent's reaction. If they stay flat and defensive under your pressure, free your trapped leg and pass to side control while keeping the overhook to prevent guard recovery. If they turn away from the whizzer to escape the shoulder pressure, follow their hips and take the back, using the elevated arm and your free hand to ride into back control. Overhook control is a transitional position, so commit to the correct follow-up within a few seconds based on which way they react rather than holding statically."
@@ -108,7 +108,7 @@ description: "How to execute the Half Guard Whizzer Counter in BJJ. Top-game per
     },
     {
       "@type": "Question",
-      "name": "What base and weight principles prevent you from being reversed while holding the whizzer counter?",
+      "name": "Whizzer Counter: how do you set your hips and base to avoid reversal?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep your hips heavy to maintain forward pressure through the overhook, but keep your base wide and reactive with your knees and feet positioned to absorb bridges and shrimps. Overcommitting your weight forward onto the overhook lets the bottom player use your momentum to roll you or recover guard underneath. The goal is constant forward pressure balanced with the mobility to instantly adjust if the opponent attempts to bridge, shrimp, or scramble out."

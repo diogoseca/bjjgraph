@@ -56,7 +56,7 @@ description: "How to defend against Kneebar entry in BJJ. Recognition cues, defe
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the earliest cue your opponent is switching from heel hook to kneebar entry?",
+      "name": "Heel hook to kneebar: what is the earliest cue they are switching?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is the grip change - when the attacker shifts from cupping your heel to controlling your ankle and lower shin, they are repositioning for the foot trap. Simultaneously, you will feel them shrimping their hips away to create a perpendicular angle. React to the grip change immediately by bending your knee."
@@ -64,7 +64,7 @@ description: "How to defend against Kneebar entry in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "They trapped your foot in their armpit but have not triangled their legs; best defense?",
+      "name": "Kneebar, foot in armpit, no leg triangle yet: what's your defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turn your hips aggressively toward the attacker while using your free hand to post on their hip and push. This combines hip rotation to collapse their angle with hand pressure to create space for foot extraction. The key is acting before the leg triangle closes above your knee, as once both controls are set, escape probability drops significantly."
@@ -72,7 +72,7 @@ description: "How to defend against Kneebar entry in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "Why is pulling your leg backward a dangerous defensive response to kneebar entry?",
+      "name": "Kneebar entry: what does pulling your leg backward add?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Pulling backward extends your knee joint toward the attacker's hips, which is exactly the direction of force they need for hyperextension. The attacker is positioned to use your rearward pull as additional force for the finish. Instead, drive forward toward the attacker to collapse the angle and reduce hyperextension leverage."
@@ -80,7 +80,7 @@ description: "How to defend against Kneebar entry in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "The kneebar is locked with foot trap and leg triangle; what emergency defense remains?",
+      "name": "Kneebar, foot trapped and leg triangle on: what is your last defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Clasp both hands around your own knee to resist the extension, then drive your hips forward toward the attacker to reduce the hyperextension angle. Simultaneously try to peel their top leg off your thigh by pushing at the knee. This is a survival position only - if you cannot create meaningful improvement within a few seconds, tap immediately to protect your knee ligaments."
@@ -88,7 +88,7 @@ description: "How to defend against Kneebar entry in BJJ. Recognition cues, defe
     },
     {
       "@type": "Question",
-      "name": "How does defending the kneebar entry affect your vulnerability to heel hook attacks?",
+      "name": "50-50, defending the kneebar: how does it change your heel hook risk?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Bending your knee to defend the kneebar often exposes your heel, which the attacker can exploit by switching back to heel hook. This creates the core dilemma of 50-50 defense: protecting the knee exposes the heel and vice versa. Manage this by maintaining a moderate knee bend rather than full flexion, and keep active grip fighting to prevent the attacker from capitalizing on either exposure."

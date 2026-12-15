@@ -193,7 +193,7 @@
     ],
     "flashcards": [
       {
-        "question": "Half Guard to Leg Weave (top): Which route should your arm take to establish the weave?",
+        "question": "Leg Weave, top: which route does your arm take for the weave?",
         "answer": "Thread the arm through the available leg gap and connect to the lower thigh or knee.",
         "answer_line": "Through gap to lower thigh or knee",
         "distractors": {
@@ -204,10 +204,11 @@
           "trap": [
             "Outside knees, without threading"
           ]
-        }
+        },
+        "id": "4ff49d63"
       },
       {
-        "question": "Half Guard to Leg Weave (top): How do you reduce the knee shield's separation?",
+        "question": "Half Guard Leg Weave, top: how do you close the knee shield's gap?",
         "answer": "Use aligned shoulder pressure and chest pressure to bring the knees together without twisting the knee joint.",
         "answer_line": "Chest/shoulder pressure folds knees",
         "distractors": {
@@ -218,10 +219,11 @@
           "trap": [
             "Press upper shin, release lower knee"
           ]
-        }
+        },
+        "id": "bc073cc6"
       },
       {
-        "question": "Half Guard to Leg Weave (top): Why should the weaving elbow avoid a long, exposed reach?",
+        "question": "Leg Weave, top: why keep your weaving elbow from reaching long?",
         "answer": "Avoid leaving the weaving arm extended where the bottom player can sit up into a kimura.",
         "answer_line": "They can sit up and kimura the arm",
         "distractors": {
@@ -232,10 +234,11 @@
           "trap": [
             "Wrist grip pins shoulders by itself"
           ]
-        }
+        },
+        "id": "b2fe6890"
       },
       {
-        "question": "Half Guard to Leg Weave (top): What supports movement around the joined knees?",
+        "question": "Leg Weave, top: what lets you move around their joined knees?",
         "answer": "Move the hips and feet without collapsing all weight over the woven arm.",
         "answer_line": "Mobile outside base of hips and feet",
         "distractors": {
@@ -246,10 +249,11 @@
           "trap": [
             "Knees together, torso past the arm"
           ]
-        }
+        },
+        "id": "ce9ab649"
       },
       {
-        "question": "Half Guard to Leg Weave (top): Why is the arm connection only an entry checkpoint?",
+        "question": "Leg Weave, top: why is the arm weave only an entry checkpoint?",
         "answer": "Remove the remaining foot or half-guard hook before establishing side control.",
         "answer_line": "A remaining hook can trap your leg",
         "distractors": {
@@ -260,10 +264,11 @@
           "trap": [
             "Torso pin replaces leg clearance"
           ]
-        }
+        },
+        "id": "066d038b"
       },
       {
-        "question": "Half Guard to Leg Weave (top): The opponent inserts a fresh frame. How should you respond?",
+        "question": "Half Guard Leg Weave, top, they insert a fresh frame: what do you do?",
         "answer": "If the bottom player turns or inserts a frame, keep control of distance and reset the pass rather than forcing a fixed angle.",
         "answer_line": "Adjust distance and passing angle",
         "distractors": {
@@ -274,7 +279,8 @@
           "trap": [
             "Withdraw weave before knee control"
           ]
-        }
+        },
+        "id": "c15c371e"
       }
     ],
     "safety_considerations": "Move through available space with a stable base. Stop and release any trapped neck, shoulder or knee before changing direction; do not force a roll or stack to preserve the route.",

@@ -56,7 +56,7 @@ description: "Recognize Hindu Control to Triangle and interrupt its required con
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Against Hindu Control to Triangle, what connection do you address first?",
+      "name": "Hindu Control to Triangle, defending: what do you address first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Recognize the leg exchange before the triangle closes."
@@ -72,7 +72,7 @@ description: "Recognize Hindu Control to Triangle and interrupt its required con
     },
     {
       "@type": "Question",
-      "name": "Against Hindu Control to Triangle, does interrupting one grip guarantee a new position?",
+      "name": "Hindu Control to Triangle: one grip broken, what do you check?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."

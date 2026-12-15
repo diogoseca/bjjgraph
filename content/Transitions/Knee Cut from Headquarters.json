@@ -261,7 +261,7 @@
     ],
     "flashcards": [
       {
-        "question": "Knee cut from headquarters: what opponent hip angle signals the moment to cut?",
+        "question": "Knee Cut from HQ: which hip turn from them tells you it's time to cut?",
         "answer": "The optimal timing is when the opponent turns their hips toward the trapped leg side, which naturally opens a passing lane across their thigh line. This hip turn creates a gap between their legs that the cutting knee can exploit. Cutting when the opponent's hips face you squarely meets maximum resistance because both legs can defend the passing lane simultaneously.",
         "answer_line": "Hips turn toward trapped leg",
         "distractors": {
@@ -272,10 +272,11 @@
           "trap": [
             "Hips squared straight at you"
           ]
-        }
+        },
+        "id": "2bd67f4c"
       },
       {
-        "question": "Knee cut from HQ: they frame strongly on your shoulder—what is your immediate adjustment?",
+        "question": "Knee Cut, they frame hard on your shoulder: what do you adjust first?",
         "answer": "Strip the shoulder frame by swimming your elbow inside their wrist and pinning their arm to their body, or change levels by dropping your shoulder below their frame to slip underneath it. If the frame is too strong to strip directly, consider switching to a toreando or leg drag pass that attacks the angle their frame creates rather than fighting through it directly.",
         "answer_line": "Swim elbow inside, pin arm",
         "distractors": {
@@ -286,10 +287,11 @@
           "trap": [
             "Post head down, force ahead"
           ]
-        }
+        },
+        "id": "1e608404"
       },
       {
-        "question": "Knee cut from HQ: what action most prevents them from recovering half guard?",
+        "question": "Knee Cut from HQ: what action best stops them recovering half guard?",
         "answer": "The hip drop is the most critical action. As the cutting knee crosses the thigh line, actively dropping your hip toward the mat on the passing side collapses all remaining space between your bodies. This prevents the opponent from re-inserting their knee because there is no gap between your hip and their body through which their leg can travel. Without the hip drop, space remains even after the knee crosses.",
         "answer_line": "Drop hip as knee crosses",
         "distractors": {
@@ -300,10 +302,11 @@
           "trap": [
             "Lift hip to clear the leg"
           ]
-        }
+        },
+        "id": "0b8eadd2"
       },
       {
-        "question": "Mid knee cut they get a deep underhook and sit up toward your back—how do you respond?",
+        "question": "Mid Knee Cut, they get a deep underhook and sit up: what do you do?",
         "answer": "Immediately increase crossface pressure to drive their head and shoulders back to the mat, countering their upward momentum. If the crossface alone cannot flatten them, apply a whizzer on their underhook arm by overhooking it and driving your shoulder into their armpit. From the whizzer position, you can threaten a darce choke that punishes the underhook attempt or use the whizzer to flatten them and resume the knee cut.",
         "answer_line": "Crossface, then whizzer",
         "distractors": {
@@ -314,10 +317,11 @@
           "trap": [
             "Post on the underhook arm"
           ]
-        }
+        },
+        "id": "6f55138d"
       },
       {
-        "question": "What grip or control must be established before initiating the knee cut from headquarters?",
+        "question": "Knee Cut from HQ: what upper body control do you get before you cut?",
         "answer": "Crossface or collar control must be established on the upper body before committing to the knee cut. The crossface forearm drives across the opponent's jaw and neck, turning their head away from the passing direction. Without this upper body control, the opponent can freely turn into the pass, establish their own underhook, and counter the knee cut with a sweep or guard recovery.",
         "answer_line": "Crossface or collar control",
         "distractors": {
@@ -328,10 +332,11 @@
           "trap": [
             "Grip the far pant leg"
           ]
-        }
+        },
+        "id": "41c3577c"
       },
       {
-        "question": "Knee cut from HQ blocked by a knee shield—what passes chain from that reaction?",
+        "question": "Knee Cut from HQ, they use a knee shield: which passes can you chain?",
         "answer": "The knee shield opens three natural chain passes: the smash pass by collapsing your weight laterally onto the knee shield and using it as a passing lane, the long step pass by stepping your free leg over their shield to the opposite side, or the toreando pass by disengaging the cutting knee and redirecting laterally around their legs. Each option exploits the defensive commitment the knee shield requires.",
         "answer_line": "Smash, long step, or toreando",
         "distractors": {
@@ -342,10 +347,11 @@
           "trap": [
             "Force the knee straight through"
           ]
-        }
+        },
+        "id": "b4fc47d2"
       },
       {
-        "question": "In which direction should force be applied through the cutting knee relative to the opponent's body?",
+        "question": "Knee Cut: in what direction do you drive the cutting knee?",
         "answer": "The cutting knee should drive diagonally at approximately forty-five degrees across the opponent's inner thigh, angling toward the mat on their far side. This diagonal angle creates a wedge effect that mechanically separates the legs through bodyweight pressure. A straight vertical cut slides off the thigh without creating separation, and a purely lateral cut lacks the downward pressure needed to pin through the thigh line.",
         "answer_line": "45° diagonal across thigh",
         "distractors": {
@@ -356,10 +362,11 @@
           "trap": [
             "Lean back, off the thigh line"
           ]
-        }
+        },
+        "id": "eb53bab9"
       },
       {
-        "question": "Your cutting knee crossed but they lock their legs on your shin—how do you extract it?",
+        "question": "Knee Cut, they lock your shin after it crosses: how do you extract it?",
         "answer": "Use the windshield-wiper shin extraction by rotating your foot outward in an arc while maintaining constant downward hip pressure. The rotation creates a circular motion that peels your shin through their leg lock without lifting your leg and creating space. If the leg lock is too tight, increase crossface pressure to distract them while you work the extraction, or accept the half guard top position and transition to a standard knee slice pass sequence from there.",
         "answer_line": "Windshield-wiper the shin out",
         "distractors": {
@@ -370,10 +377,11 @@
           "trap": [
             "Kick the leg to break free"
           ]
-        }
+        },
+        "id": "55b1c1a0"
       },
       {
-        "question": "Knee cut from HQ: why keep downward pressure on the trapped leg the whole sequence?",
+        "question": "Knee Cut: what does downward pressure on their trapped leg restrict?",
         "answer": "Continuous downward pressure on the trapped leg restricts the opponent's hip mobility, which is the foundation of all their defensive options. If pressure is released even momentarily, the opponent can use that window to hip escape, re-angle their hips, insert a knee shield, or recover full guard structure. The trapped leg pressure also serves as the anchor point from which the cutting knee generates its diagonal wedge force.",
         "answer_line": "Restricts hip mobility fully",
         "distractors": {
@@ -384,7 +392,8 @@
           "trap": [
             "Ease up once knee crosses"
           ]
-        }
+        },
+        "id": "95b4359f"
       }
     ],
     "safety_considerations": "The knee cut pass applies significant lateral pressure across the opponent's knee and hip joints during the cutting phase. Controlled application is essential—sudden explosive entries can cause MCL strain or hip flexor injury in training partners. When drilling, reduce speed during the cutting phase and allow the bottom player time to adjust their leg position. Avoid driving the knee through a fully locked defensive structure with maximum force, as this can injure both the knee joint of the bottom player and the hip of the passer. Communicate with training partners about knee sensitivity and tap immediately if any joint pain is felt during the extraction phase.",
@@ -487,7 +496,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest visual cue that a knee cut is being initiated from headquarters?",
+        "question": "Headquarters, defending: what first shows a knee cut is starting?",
         "answer": "The earliest cue is the passer's knee beginning to angle diagonally toward your far-side mat, shifting from vertical headquarters pressure to lateral cutting pressure. This is often accompanied by the passer repositioning their far hand from knee control to a crossface or collar grip, signaling they are transitioning from headquarters maintenance to active passing. Recognizing this weight shift before the knee crosses the thigh line is critical for effective defense.",
         "answer_line": "Knee angles diagonal, hand shifts",
         "distractors": {
@@ -498,10 +507,11 @@
           "trap": [
             "Wait for hip drop before reacting"
           ]
-        }
+        },
+        "id": "6f9a1aa1"
       },
       {
-        "question": "They start the knee cut and you have no knee shield—what is your best defensive action?",
+        "question": "Knee Cut starting, no knee shield: what is your best defense?",
         "answer": "Frame on the passer's hip on the cutting side with your near hand to physically block the knee's advance while simultaneously hip escaping away from the cutting direction to create distance. If there is enough space, insert your knee between your bodies to establish a late knee shield. If the knee is already too close, secure the underhook on the cutting side and sit up to threaten a sweep that exploits the passer's forward commitment.",
         "answer_line": "Frame hip, hip escape away",
         "distractors": {
@@ -512,10 +522,11 @@
           "trap": [
             "Turn your hips into the cut"
           ]
-        }
+        },
+        "id": "206661a3"
       },
       {
-        "question": "What are the consequences of pushing the opponent's head during a knee cut defense?",
+        "question": "Knee Cut defense: what happens when you push their head?",
         "answer": "Pushing the opponent's head with an extended arm exposes that arm to kimura, americana, and armbar submissions while providing no structural resistance against the knee cutting through the thigh line below. The head push also places your defensive effort above the actual threat, leaving the passing lane undefended. Effective defense requires framing against the hip and shoulder where the forces directly oppose the cutting motion.",
         "answer_line": "Exposes arm to kimura/armbar",
         "distractors": {
@@ -526,10 +537,11 @@
           "trap": [
             "Best way to stall the cut"
           ]
-        }
+        },
+        "id": "8217ce5d"
       },
       {
-        "question": "When is the optimal timing window to attempt an underhook sweep against a knee cut?",
+        "question": "Knee Cut defense: when is the best moment for an underhook sweep?",
         "answer": "The optimal window is the moment the passer commits their weight forward and laterally into the cutting direction but before the knee has fully crossed the thigh line and the hip has dropped. During this transition moment, the passer's base is compromised because their weight is in motion between headquarters stability and the cutting position. The underhook exploits this brief window of instability to redirect their momentum into a sweep.",
         "answer_line": "Weight committing, pre-hip-drop",
         "distractors": {
@@ -540,10 +552,11 @@
           "trap": [
             "Once headquarters is stable"
           ]
-        }
+        },
+        "id": "234391a2"
       },
       {
-        "question": "How do you prevent the crossface from being established during the knee cut setup?",
+        "question": "Knee Cut defense: how do you keep them from getting the crossface?",
         "answer": "Use your far-side hand to frame against the passer's bicep or shoulder on the crossface side, creating a barrier that prevents their forearm from crossing your jaw line. Alternatively, fight for the underhook on the cutting side early, which positions your shoulder underneath the passer's arm and makes the crossface geometrically impossible to establish. Maintaining an angle on your side rather than lying flat also reduces the surface area available for crossface pressure.",
         "answer_line": "Frame bicep, fight underhook",
         "distractors": {
@@ -554,7 +567,8 @@
           "trap": [
             "Lie flat and block with hands"
           ]
-        }
+        },
+        "id": "5e60aa57"
       }
     ],
     "training_progressions": [

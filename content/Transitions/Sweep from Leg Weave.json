@@ -180,7 +180,7 @@
     ],
     "flashcards": [
       {
-        "question": "Sweep from Leg Weave: what does identify the starting control require?",
+        "question": "Sweep from Leg Weave: what is your starting position?",
         "answer": "Begin underneath the passer's arm weave; retain enough space to establish the cloth grips used by this counter.",
         "answer_line": "Bottom against a woven-arm pass",
         "distractors": {
@@ -191,10 +191,11 @@
           "trap": [
             "A leg weave made with their leg"
           ]
-        }
+        },
+        "id": "52dec9c0"
       },
       {
-        "question": "Sweep from Leg Weave: what does control the posting arm require?",
+        "question": "Sweep from Leg Weave: how do you control their posting arm?",
         "answer": "Secure the sleeve so the passer cannot freely post that hand in the direction of the reversal.",
         "answer_line": "A sleeve grip on the posting arm",
         "distractors": {
@@ -205,10 +206,11 @@
           "trap": [
             "A reversal without either cloth grip"
           ]
-        }
+        },
+        "id": "81f1e456"
       },
       {
-        "question": "Sweep from Leg Weave: what does control the far leg require?",
+        "question": "Sweep from Leg Weave: how do you control their far leg?",
         "answer": "Establish the far-trouser connection. This cloth-dependent version has no modeled no-gi counterpart.",
         "answer_line": "A grip on the far trouser leg",
         "distractors": {
@@ -219,10 +221,11 @@
           "trap": [
             "A no-gi ankle-and-wrist version"
           ]
-        }
+        },
+        "id": "7da99129"
       },
       {
-        "question": "Sweep from Leg Weave: what does displace the base require?",
+        "question": "Sweep from Leg Weave: what do you use together to move their base?",
         "answer": "Coordinate the upper- and lower-body controls to move the passer's base while maintaining safe knee alignment.",
         "answer_line": "Sleeve and trouser control together",
         "distractors": {
@@ -233,10 +236,11 @@
           "trap": [
             "An automatic side-control pass"
           ]
-        }
+        },
+        "id": "b841d357"
       },
       {
-        "question": "Sweep from Leg Weave: what does follow the reversal require?",
+        "question": "Sweep from Leg Weave: how do you follow the reversal?",
         "answer": "Follow the turnover with a stable base rather than releasing the controls before your weight comes above the opponent.",
         "answer_line": "Come on top with the leg retained",
         "distractors": {
@@ -247,10 +251,11 @@
           "trap": [
             "A leg weave made with their leg"
           ]
-        }
+        },
+        "id": "14bc41fc"
       },
       {
-        "question": "Sweep from Leg Weave: what does stabilize the endpoint require?",
+        "question": "Sweep from Leg Weave: where do you end up?",
         "answer": "The approved completed destination is Half Guard/Top. Establishing side control would require a separate pass.",
         "answer_line": "Top half guard before passing",
         "distractors": {
@@ -261,7 +266,8 @@
           "trap": [
             "A reversal without either cloth grip"
           ]
-        }
+        },
+        "id": "31c66279"
       }
     ],
     "safety_considerations": "Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route.",
@@ -359,8 +365,10 @@
         "answer": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
       },
       {
-        "question": "Against Sweep from Leg Weave, does interrupting one grip guarantee a new position?",
-        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."
+        "question": "Sweep from Leg Weave: one grip broken, what do you check?",
+        "answer": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed.",
+        "answer_line": "The remaining body and leg controls",
+        "id": "6aaa6203"
       }
     ],
     "training_progressions": [

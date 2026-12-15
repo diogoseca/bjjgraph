@@ -472,7 +472,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the most critical defensive window for preventing the Clock Choke?",
+        "question": "Clock Choke, defending: what is your most important early defense?",
         "answer": "The most critical window is during initial collar grip establishment, before the attacker's thumb sinks deep inside the collar. At this stage, a two-on-one grip strip can completely nullify the attack. Once the grip is deep and the attacker begins walking perpendicular, escape probability drops significantly because the choking mechanism is already in place and only needs body weight to finish.",
         "answer_line": "Strip grip before it sinks deep",
         "distractors": {
@@ -483,10 +483,11 @@
           "trap": [
             "Ignore grip, defend the roll"
           ]
-        }
+        },
+        "id": "f5d9b9d2"
       },
       {
-        "question": "You feel the attacker's thumb entering your collar—what is your immediate response?",
+        "question": "Clock Choke, their thumb enters your collar: what do you do first?",
         "answer": "Immediately commit both hands to stripping the grip using a two-on-one configuration—grab their wrist and sleeve and peel their thumb out of the collar before it deepens. Simultaneously tuck your chin harder to your chest and clamp your shoulder to your ear on the threatened side to deny further neck access. Speed is essential because every second of delay allows the grip to set deeper and become exponentially harder to strip.",
         "answer_line": "Two-on-one strip, tuck chin",
         "distractors": {
@@ -497,10 +498,11 @@
           "trap": [
             "Wait and see how deep it gets"
           ]
-        }
+        },
+        "id": "dfb5643a"
       },
       {
-        "question": "Why must you roll toward the choking side rather than away from it when escaping?",
+        "question": "Clock Choke, escaping: which way do you roll, relative to the choke?",
         "answer": "Rolling toward the choking side creates slack in the collar grip by moving your neck in the direction that loosens the gi material wrapped around it. Rolling away from the choking side pulls the collar tighter across your neck, effectively helping the attacker finish the choke. This is counterintuitive but mechanically essential—always turn into the attacker's body to relieve rotational pressure on the collar.",
         "answer_line": "Roll toward choke, creates slack",
         "distractors": {
@@ -511,10 +513,11 @@
           "trap": [
             "Roll away from choking side"
           ]
-        }
+        },
+        "id": "8d7b0fa3"
       },
       {
-        "question": "They have a deep collar grip and are walking perpendicular: your remaining defenses?",
+        "question": "Clock Choke, deep collar grip and walk: what can you still do?",
         "answer": "With a deep grip and perpendicular walk underway, your primary options are: sit back explosively to collapse their rotational angle before they sprawl, or commit to a roll toward the choking side to relieve pressure and recover guard. Grip stripping becomes much harder at this stage. If the attacker has already sprawled their hips to the mat, your escape probability is very low and you should prioritize tapping safely rather than fighting a fully locked blood choke.",
         "answer_line": "Sit back or roll toward choke",
         "distractors": {
@@ -525,10 +528,11 @@
           "trap": [
             "Roll away from the choke"
           ]
-        }
+        },
+        "id": "be2d2b46"
       },
       {
-        "question": "How does monitoring the attacker's hip-control hand inform your defensive decisions?",
+        "question": "Clock Choke, defending: what does their hip-control hand tell you?",
         "answer": "The hip-control hand is the anchor that prevents your rolling escape. If the attacker loses or loosens their hip grip during the rotation, a roll toward the choking side becomes high-percentage because nothing is preventing you from turning. If the hip grip is strong, rolling is risky because they will follow your rotation and potentially end up in mount. Monitoring this grip tells you whether rolling or sitting back is the better defensive choice at any given moment.",
         "answer_line": "Loose hip hand = safe to roll",
         "distractors": {
@@ -539,7 +543,8 @@
           "trap": [
             "Always roll regardless of hip"
           ]
-        }
+        },
+        "id": "42dfeead"
       }
     ],
     "training_progressions": [

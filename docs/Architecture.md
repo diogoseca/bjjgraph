@@ -300,14 +300,14 @@ into `source/public/static/neural/`; the loader uses `/static/neural/` as the da
 | Payload, relative to the data base | Purpose | Loaded |
 | --- | --- | --- |
 | `app/neural.js`, `app/neural.css` | Browser runtime and styles | Boot |
-| `graph-data.json` | Compact nodes, links, rates, outcomes, availability and value tables | Boot |
+| `graph-data.json` | Compact nodes, links (as `linkRuns`, decoded by `ngWireLinks` / `scripts/_wire_links.py`), rates, outcomes, availability and value tables | Boot |
 | `flashcards/_index.json` | Deck inventory (keyed by share ordinal), card counts and shared-question credit index | Boot |
 | `curriculum.json` | Lessons, checkpoints, content tracks and modeled score weights | Boot |
 | `flashcards/<hash>.json` | Cards for a requested deck | On demand |
 | `content/<hash>.json` | Technique/position dossier or reference-page body | On demand |
 | `submission-details/<hash>.json` | Submission responses and explanations | On submission entry |
 | `systems.json`, `concepts.json` | Reference indexes, graph memberships, and compact System previews | On first use |
-| `aliases.json` | Exact site ID to own and family alias metadata | Explore/search intent |
+| `aliases.json` | Exact site ID to own and family alias metadata (each family's aliases written once; `ngWireAliases`) | Explore/search intent |
 
 Chunk addressing uses `fnv1a32` in [_neural_content.py](../scripts/_neural_content.py), matching
 the app's `qhash` over UTF-16 code units. Files contain key-to-value maps, so hash collisions can
@@ -364,7 +364,9 @@ themselves. The transparent labels use a one-pixel dark text halo against graph 
 page themes. There is no panel, background, border, box shadow or eye (D-338). Inline pointer events
 and `attachInput`'s explicit `_readerTocEl` early return protect real mouse clicks; TOC scrolling
 and keys own their input. Navigation/loading, Book hiding and teardown also hide/remove the TOC.
-Its heading reads role first, then technique and origin, as one phrase (D-338). Videos, Moves and
+Its heading reads the name, then the seat in the graph's word in italics, the origin as a subtitle under them
+(UXLAB #92, reversing D-338's role first). It is a band 12px under the search, its foot 12px over a `[data-map-foot]` control,
+with 34px rows, no scrollbar and an edge fade only toward more (UXLAB #88, #91). Videos, Moves and
 Questions have index entries but no header: each closes with its own ✕ and a closed one leaves a
 light label that reopens it. Their existing game preferences remain the source of visibility;
 the section controller never reconstructs a hand or grades a question. Where the index fits, the

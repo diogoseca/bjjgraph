@@ -202,7 +202,7 @@
     ],
     "flashcards": [
       {
-        "question": "Grip Strip from Buggy Choke (top): Which connection is the early grip-fighting target?",
+        "question": "Buggy Choke top: which connection do you grip-fight early?",
         "answer": "Watch for an arm reaching past your head and connecting to the same-side leg.",
         "answer_line": "Arm joins same-side leg around you",
         "distractors": {
@@ -213,10 +213,11 @@
           "trap": [
             "Free hand at waist after loop closes"
           ]
-        }
+        },
+        "id": "931793c7"
       },
       {
-        "question": "Grip Strip from Buggy Choke (top): Why keep your base on the mat during the strip?",
+        "question": "Buggy Choke top: what is the risk of lifting them during the strip?",
         "answer": "Maintain grounded support and address the early connection without lifting or using the linked knee as leverage.",
         "answer_line": "Lifting them risks an attached fall",
         "distractors": {
@@ -227,10 +228,11 @@
           "trap": [
             "Lifting removes all loop tension"
           ]
-        }
+        },
+        "id": "9f92ccbd"
       },
       {
-        "question": "Grip Strip from Buggy Choke (top): What is the useful timing for an inside frame?",
+        "question": "Buggy Choke top: when do you put in the inside frame?",
         "answer": "Use safe inside frames before the arm-to-leg loop fully closes; do not pull or twist the partner's knee.",
         "answer_line": "While the hand-leg loop forms",
         "distractors": {
@@ -241,10 +243,11 @@
           "trap": [
             "Once elbow presses into raised knee"
           ]
-        }
+        },
+        "id": "30c54ce0"
       },
       {
-        "question": "Grip Strip from Buggy Choke (top): The grip opens but the loop stays snug. What must you verify?",
+        "question": "Buggy Choke top, grip opens but loop stays snug: what must you check?",
         "answer": "A change in hand grip does not itself establish escape; verify release of the head-and-arm enclosure.",
         "answer_line": "Head and arm are free to withdraw",
         "distractors": {
@@ -255,10 +258,11 @@
           "trap": [
             "Clasp open, elbow still hooks knee"
           ]
-        }
+        },
+        "id": "faa10b6a"
       },
       {
-        "question": "Grip Strip from Buggy Choke (top): After clearance, where should side-control attachment act?",
+        "question": "Buggy Choke top, head free: where does your side control go?",
         "answer": "Establish Side Control only after the head is free. Keep the shoulders and hips controlled while moving outside the legs.",
         "answer_line": "Upper body and hips, outside legs",
         "distractors": {
@@ -269,10 +273,11 @@
           "trap": [
             "Near wrist, hip line turns freely"
           ]
-        }
+        },
+        "id": "5cff3a10"
       },
       {
-        "question": "Grip Strip from Buggy Choke (top): What should precede settling a crossface?",
+        "question": "Buggy Choke top: what must come before you settle the crossface?",
         "answer": "Chest and shoulder pressure belong to the new side pin after loop release, not to forcing the old choke apart.",
         "answer_line": "Full loop clearance, supported base",
         "distractors": {
@@ -283,10 +288,11 @@
           "trap": [
             "Hand open, elbow linked to knee"
           ]
-        }
+        },
+        "id": "1891c021"
       },
       {
-        "question": "Buggy grip strip (top): Why does an opened hand grip still require a head-and-arm clearance check?",
+        "question": "Buggy Choke top, hand grip opens: what may still trap the neck?",
         "answer": "A changed hand grip can leave the head-and-arm loop close around the neck. Verify that the whole enclosure is open before extracting the head or changing pins.",
         "answer_line": "Leg and upper arm may trap the neck",
         "distractors": {
@@ -297,10 +303,11 @@
           "trap": [
             "Hip turn frees neck before arm moves"
           ]
-        }
+        },
+        "id": "6b4613a7"
       },
       {
-        "question": "Grip Strip from Buggy Choke (top): Why is a new pin name insufficient proof of escape?",
+        "question": "Buggy Choke top, you changed pins: where may their head still be?",
         "answer": "Changing pins does not itself prove that the choke is gone. Clear the arm-and-leg loop first, and do not lift or slam the partner to escape.",
         "answer_line": "Head may remain inside the old loop",
         "distractors": {
@@ -311,7 +318,8 @@
           "trap": [
             "Hip circling proves loop clearance"
           ]
-        }
+        },
+        "id": "5fa1b63c"
       }
     ],
     "safety_considerations": "Move through available space with a stable base. Stop and release any trapped neck, shoulder or knee before changing direction; do not force a roll or stack to preserve the route.",
@@ -408,7 +416,7 @@
     ],
     "flashcards": [
       {
-        "question": "Grip Strip from Buggy Choke (bottom): What body angle makes your hand-leg connection easier?",
+        "question": "Buggy Choke, bottom: what body angle eases your hand-leg link?",
         "answer": "Use safe shoulder and hip frames to turn partly onto the side before reaching for the leg.",
         "answer_line": "Partly on ribs, hips shifted out",
         "distractors": {
@@ -419,10 +427,11 @@
           "trap": [
             "Flat, shoulder away from raised knee"
           ]
-        }
+        },
+        "id": "2692a0b6"
       },
       {
-        "question": "Grip Strip from Buggy Choke (bottom): What must remain enclosed for the Buggy threat to exist?",
+        "question": "Buggy Choke, bottom: what must stay inside the loop for the threat?",
         "answer": "The loop must contain the top player's head and one arm, not merely connect your hand to your leg.",
         "answer_line": "The opponent's head and one arm",
         "distractors": {
@@ -433,10 +442,11 @@
           "trap": [
             "Your thigh, wherever their head is"
           ]
-        }
+        },
+        "id": "46c3cf54"
       },
       {
-        "question": "Grip Strip from Buggy Choke (bottom): How should you preserve a compact elbow-knee connection?",
+        "question": "Buggy Choke, bottom: how do you keep the elbow-knee link compact?",
         "answer": "Shorten the connection through body position, not by pulling the foot hard toward the face.",
         "answer_line": "Use side angle, not foot pulling",
         "distractors": {
@@ -447,10 +457,11 @@
           "trap": [
             "Extend ribs away to tighten loop"
           ]
-        }
+        },
+        "id": "74009895"
       },
       {
-        "question": "Grip Strip from Buggy Choke (bottom): What action closes space as you hold the loop?",
+        "question": "Buggy Choke grip strip: what closes space as you hold the loop?",
         "answer": "Shoulder-to-hip shortening supplies closure while the arm and leg enclose the opponent.",
         "answer_line": "Shorten the shoulder-to-hip distance",
         "distractors": {
@@ -461,10 +472,11 @@
           "trap": [
             "Extend torso, tighten only hands"
           ]
-        }
+        },
+        "id": "39aea5e6"
       },
       {
-        "question": "Grip Strip from Buggy Choke (bottom): Your grip is stripped. What should replace the lost loop?",
+        "question": "Buggy Choke, bottom, grip stripped: what replaces the lost loop?",
         "answer": "Use a disengaging opponent's movement to insert frames and knees if the choke is lost.",
         "answer_line": "Inside shoulder frame, knee recovery",
         "distractors": {
@@ -475,7 +487,8 @@
           "trap": [
             "Shift hips, leave near knee outside"
           ]
-        }
+        },
+        "id": "5c892c9c"
       }
     ],
     "training_progressions": [

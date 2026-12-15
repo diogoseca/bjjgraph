@@ -10,6 +10,7 @@ import xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from regenerate_agent_discovery import generate, ROOT
+from _indexnow import key_file
 
 
 class DiscoveryTest(unittest.TestCase):
@@ -29,6 +30,9 @@ class DiscoveryTest(unittest.TestCase):
             (public / "sitemap.xml").write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>https://bjjgraph.org/{p}</loc></url>' for p in ('', 'Positions/Mount', 'Game-Over')) + '</urlset>')
             generate(public)
             self.assertIn('User-agent:', (public / 'robots.txt').read_text())
+            # INDEXNOW1 (v1.393.2): the key at the ROOT, byte for byte; a key under /static/ vouches for no page.
+            key = key_file(ROOT / 'source/quartz/static')
+            self.assertEqual((public / key.name).read_bytes(), key.read_bytes())
             article = (public / 'markdown/Positions/Mount.md').read_text()
             for part in ('## Escapes', 'https://bjjgraph.org/Learning', '**practice**', '| Option | Outcome |', '| Bridge | Guard |', 'Then move', 'Affiliate disclosure', 'https://example.com/course?ref=fixture'):
                 self.assertIn(part, article)
@@ -47,7 +51,7 @@ class DiscoveryTest(unittest.TestCase):
             self.assertEqual(schema['security'], [])
             self.assertTrue(all(set(item) == {'get'} for item in schema['paths'].values()))
             routes = json.loads((public / '_routes.json').read_text())
-            for path in ('/', '/Positions', '/Positions/*', '/l/*', '/ping', '/unsubscribe'):
+            for path in ('/', '/Positions', '/Positions/*', '/l/*', '/unsubscribe'):
                 self.assertIn(path, routes['include'])
             self.assertNotIn('/*', routes['include'])
             # A rerun cannot leave an old article available after it becomes noindex.
@@ -61,7 +65,7 @@ class DiscoveryTest(unittest.TestCase):
         for bot in ('Googlebot', 'bingbot', 'OAI-SearchBot', 'ChatGPT-User', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'unknown'):
             for path in ('/', '/Positions/Mount', '/markdown/Positions/Mount.md', '/static/neural/app/neural.js'):
                 self.assertTrue(robots.can_fetch(bot, path), (bot, path))
-            for path in ('/private/profile', '/dev/screens', '/l/abc', '/unsubscribe?token=x', '/ping'):
+            for path in ('/private/profile', '/dev/screens', '/l/abc', '/unsubscribe?token=x'):
                 self.assertFalse(robots.can_fetch(bot, path), (bot, path))
 
 

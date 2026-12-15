@@ -465,7 +465,7 @@
     ],
     "flashcards": [
       {
-        "question": "You feel them reaching for your trapped wrist for a Kimura from the back — what do you do first?",
+        "question": "Kimura from Back, they reach for your wrist: what do you do first?",
         "answer": "Immediately use your free hand to strip or block the attacker's C-grip on your wrist before they can thread their other arm to complete the figure-four. The window for prevention is small but far easier than escaping a fully locked kimura. Simultaneously pull your trapped arm tight to your body to reduce the attacker's access to the wrist.",
         "answer_line": "Strip the C-grip immediately",
         "distractors": {
@@ -476,10 +476,11 @@
           "trap": [
             "Post free hand on the mat"
           ]
-        }
+        },
+        "id": "f70d7e65"
       },
       {
-        "question": "Why is straightening your arm a dangerous response to the kimura from back?",
+        "question": "Kimura from Back: what danger comes from straightening your arm?",
         "answer": "Straightening the arm creates the exact configuration needed for an armbar finish. The attacker already controls your wrist through the kimura grip, so straightening your elbow gives them a direct armbar by simply extending their hips against the back of your elbow. You must keep the arm bent at all times, using elbow-to-ribcage pinning and grip anchors as your primary defense rather than arm extension.",
         "answer_line": "Sets up an armbar finish",
         "distractors": {
@@ -490,10 +491,11 @@
           "trap": [
             "Extend arm to create space"
           ]
-        }
+        },
+        "id": "685e3d58"
       },
       {
-        "question": "How do you defend the kimura without exposing yourself to the triangle choke?",
+        "question": "Kimura from Back, defending: what do your chin and free hand do?",
         "answer": "Maintain your chin tucked to your chest as the baseline posture throughout all kimura defense. Use your free hand for grip fighting against the kimura rather than reaching to defend your neck, since your chin tuck provides passive choke defense. If you must rotate, turn your face toward the non-choking leg. The key principle is that your legs and chin handle choke defense while your free hand handles kimura defense.",
         "answer_line": "Chin tucked, hand fights kimura",
         "distractors": {
@@ -504,10 +506,11 @@
           "trap": [
             "Drop chin to grip fight better"
           ]
-        }
+        },
+        "id": "503c3662"
       },
       {
-        "question": "The attacker has a fully locked figure-four on your trapped arm - what is your escape sequence?",
+        "question": "Kimura from Back, figure-four locked on your arm: how do you escape?",
         "answer": "First, anchor your trapped arm by gripping your own lapel, belt, or waistband to prevent rotation. Second, use your free hand to attack the weakest link in the figure-four, which is the attacker's wrist-to-wrist connection. Third, simultaneously rotate your body toward the attacker to reduce shoulder torque while working grip strips. Fourth, once the grip loosens, pull your elbow tight and work to extract the trapped arm from the triangle entirely.",
         "answer_line": "Anchor arm, strip weak grip link",
         "distractors": {
@@ -518,10 +521,11 @@
           "trap": [
             "Yank arm free by force"
           ]
-        }
+        },
+        "id": "169a1712"
       },
       {
-        "question": "When the attacker shifts from triangle choke to kimura, what defensive window does this create?",
+        "question": "Choke to kimura switch, defending: what do you do during the switch?",
         "answer": "The transition from choke to kimura requires the attacker to release seatbelt or harness control to establish the kimura grip, momentarily reducing their upper body control. During this window, the triangle legs still control your torso, but the attacker's hands are occupied with grip work rather than choking. This is the optimal moment to attempt rotation or bridging escapes, as the attacker cannot simultaneously establish the new grip and resist your movement.",
         "answer_line": "Rotate or bridge during transition",
         "distractors": {
@@ -532,7 +536,8 @@
           "trap": [
             "Stay still to conserve energy"
           ]
-        }
+        },
+        "id": "c6bd8eed"
       }
     ],
     "training_progressions": [

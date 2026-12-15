@@ -56,7 +56,7 @@ description: "Learn to counter the Frame Escape from High Mount in BJJ. Strategi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Earliest cue your opponent is attempting a frame escape from high mount?",
+      "name": "High Mount top: what is the earliest cue of their frame escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The earliest cue is feeling deliberate forearm bone pressure against your hip creases or inner thigh area, distinguishing it from general defensive arm flailing. The opponent's elbows shift from a passive tucked position to an active angled position directed outward at your pelvis. This forearm-to-hip contact precedes any hip movement and is your first opportunity to neutralize the escape before it gains momentum through combined frame-and-bump technique."
@@ -64,7 +64,7 @@ description: "Learn to counter the Frame Escape from High Mount in BJJ. Strategi
     },
     {
       "@type": "Question",
-      "name": "They set strong forearm frames and start hip bumping under your high mount: best counter?",
+      "name": "High Mount top, they frame and hip bump: what is your best counter?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Rather than fighting the frames directly with opposing force, transition to S Mount by stepping one leg over their arm that is most exposed by the frame commitment. Their dedicated framing position isolates at least one arm in an extended configuration, which is the ideal setup for S Mount entry and subsequent armbar attack. Alternatively, drive weight aggressively forward while walking knees higher to compress the available frame space, but only if the frames have not yet established full structural integrity."
@@ -72,7 +72,7 @@ description: "Learn to counter the Frame Escape from High Mount in BJJ. Strategi
     },
     {
       "@type": "Question",
-      "name": "How do you prevent the opponent from timing their frame insertion during your submission attempts?",
+      "name": "High Mount top: how do you stop them timing frames during submissions?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Minimize weight shifts during submission setups by establishing grips incrementally rather than reaching with your full body weight commitment. Use collar grips that keep your weight forward rather than wrist grips that require leaning laterally. When you must shift weight for a submission entry, do so quickly and decisively, committing fully rather than creating prolonged windows of reduced pressure. Pin the near-side arm before reaching for the submission grip to eliminate at least one potential frame."
@@ -80,7 +80,7 @@ description: "Learn to counter the Frame Escape from High Mount in BJJ. Strategi
     },
     {
       "@type": "Question",
-      "name": "They walk your hips back to their waist from high mount: what position do you go to?",
+      "name": "High Mount, they walk your hips back to their waist: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If you lose high mount and return to standard mount, immediately re-establish heavy hip pressure and begin walking your knees back up toward the armpits. If the opponent is actively chaining into mount escapes, consider transitioning to Technical Mount if they begin to turn to their side, or re-establishing high mount through grip-assisted knee advancement before they can execute a full escape. Standard mount is still extremely dominant, so maintaining composure and systematic re-advancement is more effective than panicking about the positional loss."

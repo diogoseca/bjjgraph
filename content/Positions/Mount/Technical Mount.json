@@ -508,7 +508,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the most critical defensive priority when you find yourself in Technical Mount Bottom?",
+        "question": "Technical Mount bottom: what is your top defensive priority?",
         "answer": "Protecting your arms from extension is the absolute priority. Keep both elbows tight to your ribs with arms bent—never extend to push or frame until you've established proper defensive structure. The stepped leg creates an immediate pathway to armbar if either arm straightens. Everything else—breathing, hip movement, escape attempts—is secondary to keeping your arms safe from isolation and extension.",
         "answer_line": "Keep both elbows tight to ribs",
         "distractors": {
@@ -519,10 +519,11 @@
           "trap": [
             "Extend arm to push them off"
           ]
-        }
+        },
+        "id": "287a89f5"
       },
       {
-        "question": "Technical Mount bottom: they shift forward to armbar - what window opens and how do you use it?",
+        "question": "Technical Mount bottom, they shift forward to armbar: what do you do?",
         "answer": "When they shift forward for the armbar, their weight comes off your hips, creating a brief window for hip escape. Immediately shrimp your hips away from them while keeping your threatened arm bent and tight. Use your free leg to push against their hip to generate additional space. Time the hip escape to coincide with their forward weight shift—this is your best chance to recover half guard or insert a knee shield before they complete the submission.",
         "answer_line": "Shrimp hips away as weight shifts",
         "distractors": {
@@ -533,10 +534,11 @@
           "trap": [
             "Straighten arm to push away"
           ]
-        }
+        },
+        "id": "7d6d3df9"
       },
       {
-        "question": "What is the correct head position in Technical Mount Bottom and why is it critical?",
+        "question": "Technical Mount bottom: which way do you turn your head?",
         "answer": "Keep your head turned away from the stepped leg (toward the side where their normal mount leg is). Turning toward the stepped leg exposes your neck to triangle attacks—they can thread their arm around your neck while maintaining the armbar threat on your arm, creating dual submission threats. The turned-away head position also helps you see and defend against back takes if you manage to turn to your side during escape attempts.",
         "answer_line": "Turn head away from stepped leg",
         "distractors": {
@@ -547,10 +549,11 @@
           "trap": [
             "Turn head toward the stepped leg"
           ]
-        }
+        },
+        "id": "0acf9bc9"
       },
       {
-        "question": "How do you frame from Technical Mount bottom without extending your arms into the armbar?",
+        "question": "Technical Mount bottom: how do you frame without extending your arms?",
         "answer": "Use your free arm (the one not threatened by the stepped leg) to create a frame against their hip or chest with your elbow bent at 90 degrees—forearm perpendicular to their body, elbow tight to your ribs. Never push with a straightened arm. For the threatened arm, keep it bent and glued to your chest, using your hand to grip your own collar or grab your opposite shoulder. Frames should be structural, not muscular pushing.",
         "answer_line": "Bent elbow frames, forearm across",
         "distractors": {
@@ -561,10 +564,11 @@
           "trap": [
             "Straighten arm to frame off hip"
           ]
-        }
+        },
+        "id": "ca6a9f30"
       },
       {
-        "question": "When should you attempt to escape Technical Mount versus simply surviving and defending?",
+        "question": "Technical Mount bottom: when do you attempt to escape?",
         "answer": "Attempt escapes only when the opponent commits to a submission attack or position transition—these moments shift their weight and create openings. When they commit forward for the armbar, their hip pressure decreases allowing hip escapes. When they adjust grips, brief windows open. Pure survival mode is appropriate when they're settled with heavy pressure and you're recovering breath or waiting for them to move. Never force escapes when they're stable—you'll burn energy and likely expose your arms.",
         "answer_line": "Escape only when they commit",
         "distractors": {
@@ -575,10 +579,11 @@
           "trap": [
             "Force escape while they're stable"
           ]
-        }
+        },
+        "id": "63358745"
       },
       {
-        "question": "How does bridge-and-roll direction and timing from Technical Mount bottom differ from mount?",
+        "question": "Technical Mount bottom: which side do you bridge toward to roll?",
         "answer": "The bridge and roll from Technical Mount is lower percentage than from regular mount because the asymmetric position compromises your bridging power on the stepped-leg side. Time the bridge when opponent's weight shifts toward the armbar setup—bridge toward the side of their normal mount leg (away from the stepped leg) where their base is weaker. The bridge must be more explosive than normal because you have less leverage. Often the bridge serves more to create hip escape opportunities than to complete a full reversal.",
         "answer_line": "Bridge toward their mount-leg side",
         "distractors": {
@@ -589,10 +594,11 @@
           "trap": [
             "Bridge toward the stepped-leg side"
           ]
-        }
+        },
+        "id": "ca82a022"
       },
       {
-        "question": "From Technical Mount bottom, they start the armbar swing-over - what is your last-ditch defense?",
+        "question": "Technical Mount, bottom: what is your last defense to the swing-over?",
         "answer": "Once the swing-over begins, your best option is to follow their rotation and turn with them, attempting to come up to your knees as they fall back. Grab your own hands together (gable grip) with the trapped arm to prevent extension. If you can get to your knees as they sit back, you can stack them and potentially free your arm. This requires committed explosive movement—half-measures at this stage result in finished armbars. The key is recognizing the swing-over early and immediately committing to the stack defense.",
         "answer_line": "Turn with them, gable grip, stack",
         "distractors": {
@@ -603,10 +609,11 @@
           "trap": [
             "Extend arm hard to break the grip"
           ]
-        }
+        },
+        "id": "689a928b"
       },
       {
-        "question": "How do you recover guard from Technical Mount Bottom once you've created space through hip escapes?",
+        "question": "Technical Mount bottom, after hip escapes: what guard do you recover?",
         "answer": "After creating space through hip escapes, immediately insert your knee between your bodies as a knee shield—aim to get your shin across their torso with your foot hooking their far hip. This is your half guard recovery. For full guard recovery, you need more space—continue shrimping until you can bring your far leg around their body and close your guard. Prioritize any guard recovery over staying flat—even quarter guard or butterfly hook gives you offensive options and removes immediate submission threats.",
         "answer_line": "Insert knee shield, then full guard",
         "distractors": {
@@ -617,7 +624,8 @@
           "trap": [
             "Push away with straight arms"
           ]
-        }
+        },
+        "id": "31cd2466"
       }
     ],
     "decision_tree": [

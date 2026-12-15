@@ -74,7 +74,7 @@ description: "How to execute Ashi Garami Escape in BJJ. Systematic leg extractio
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why must you clear the opponent's bottom leg before the top leg during the ashi garami escape?",
+      "name": "Ashi Garami escape: which of their legs do you clear first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The bottom leg provides the foundational structure for the opponent's ashi garami control and creates the primary barrier preventing your leg from extracting. If you attempt to clear the top leg first, the bottom leg still maintains the entanglement base and the opponent can easily recompose their position by re-triangling their legs. Clearing the bottom leg first removes the structural foundation, making the top leg much easier to address and preventing the opponent from maintaining effective control."
@@ -82,7 +82,7 @@ description: "How to execute Ashi Garami Escape in BJJ. Systematic leg extractio
     },
     {
       "@type": "Question",
-      "name": "What is the primary danger of straightening your trapped leg during an ashi garami escape attempt?",
+      "name": "Ashi Garami escape: what is the main danger of straightening the leg?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Straightening the trapped leg creates a direct line of force that makes heel hooks, kneebars, and ankle locks significantly more effective and dangerous. The straight leg provides optimal leverage for the opponent's rotational submissions and dramatically increases injury risk, particularly to the knee ligaments (ACL, MCL) and ankle. Keeping the leg slightly bent reduces submission leverage by preventing full extension of the knee joint. Only extend the leg during final extraction when the opponent's legs are completely cleared from the entanglement."
@@ -90,7 +90,7 @@ description: "How to execute Ashi Garami Escape in BJJ. Systematic leg extractio
     },
     {
       "@type": "Question",
-      "name": "Escaping ashi garami: bottom leg cleared but they get a heel hook grip — what do you do?",
+      "name": "Ashi Garami escape, bottom leg clear, they grip your heel: what now?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You must immediately stop all extraction movement and address the heel control with both hands using a two-on-one grip break. Even though you have cleared the bottom leg, continuing the escape with heel control secured creates catastrophic injury risk because any rotational movement of your body while the heel is controlled applies torque directly to the knee ligaments. Break the grip completely by peeling at the thumbs, then reassess whether the bottom leg has been recomposed before continuing the clearing sequence."
@@ -98,7 +98,7 @@ description: "How to execute Ashi Garami Escape in BJJ. Systematic leg extractio
     },
     {
       "@type": "Question",
-      "name": "How does maintaining upper body frames contribute to the success of the ashi garami escape?",
+      "name": "Ashi garami escape: what do your upper body frames do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Upper body frames posted on opponent's hips or knees control the distance between you and your opponent, preventing them from tightening their grip on your trapped leg and limiting their ability to generate rotational power for submissions. Frames prevent you from falling flat to your back, which would give the opponent superior angles for advancement to saddle or cross ashi. Frames also provide the stable base needed to execute hip rotation and leg clearing actions effectively. Without frames, the opponent can collapse the space, pull you into their hips, and nullify all escape attempts."
@@ -106,7 +106,7 @@ description: "How to execute Ashi Garami Escape in BJJ. Systematic leg extractio
     },
     {
       "@type": "Question",
-      "name": "What should you do immediately after successfully extracting your leg from ashi garami and why?",
+      "name": "Ashi Garami escape, leg just freed: what do you do right away?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately create distance by standing up using a technical stand-up or by establishing a guard position with your feet between you and the opponent. Do not remain seated within leg reach of the opponent. This is critical because remaining close after extraction allows the opponent to immediately re-enter on your legs with a new entanglement from close range, negating all the energy and work invested in the escape. Creating distance forces them to re-establish grips and entries from scratch, giving you time to recover and choose your re-engagement strategy."
@@ -114,7 +114,7 @@ description: "How to execute Ashi Garami Escape in BJJ. Systematic leg extractio
     },
     {
       "@type": "Question",
-      "name": "Escaping outside ashi: they backstep toward the saddle — how do you adjust your escape?",
+      "name": "Outside ashi, they backstep toward the saddle: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You must immediately abandon the standard ashi garami escape sequence and address the saddle position as the higher-priority threat. Saddle provides far superior heel exposure and finishing mechanics than outside ashi. Focus on preventing the position from fully establishing by controlling opponent's backstep leg and denying inside space through hip positioning. Address the new triangled leg configuration and defend the heel hook angle before returning to any extraction attempt. The urgency level escalates significantly because saddle has much higher finishing percentage than standard outside ashi."

@@ -245,7 +245,7 @@
     ],
     "flashcards": [
       {
-        "question": "Why do you climb the hips high toward the armpits before posting the leg in this transition?",
+        "question": "Modified Mount: what does climbing the hips high do before posting?",
         "answer": "Climbing the hips high places your weight over the opponent's chest rather than their belt line, which strips leverage from their bridge and sets the platform from which the posted leg operates. From the high position the across-body knee can pin the ribcage while the posted leg braces wide, and your pelvis ends up close to the near shoulder so the swing-over armbar is pre-loaded. Posting from a low, belt-line mount leaves you vulnerable to the very bridge the position is meant to defeat.",
         "answer_line": "Weight over chest kills bridge",
         "distractors": {
@@ -256,10 +256,11 @@
           "trap": [
             "Stay at belt line, then post leg"
           ]
-        }
+        },
+        "id": "a6371f96"
       },
       {
-        "question": "What is the single most common mistake when posting the leg, and what does it cost you?",
+        "question": "Modified Mount: what is the most common mistake when posting the leg?",
         "answer": "Posting the leg too far from the opponent's body in search of a feeling of stability. The gap that opens between the posted leg and the opponent is exactly the space a knee shield needs, so the opponent inserts a knee and recovers half guard or escapes underneath. The correction is to post the foot close to their hip with the shin angled out—wide enough to brace a bridge but tight enough that no knee-shield space exists. The base should feel like a buttress against their hip, not a leg planted far out to the side.",
         "answer_line": "Post too far, opens knee shield",
         "distractors": {
@@ -270,10 +271,11 @@
           "trap": [
             "Post wide for maximum stability"
           ]
-        }
+        },
+        "id": "ace4bc6b"
       },
       {
-        "question": "How should weight be distributed between the posted leg and the across-body knee, and why?",
+        "question": "Modified Mount: what share of weight goes on the across-body knee?",
         "answer": "The across-body knee should carry roughly 60-70% of your control pressure through bone-on-bone contact with the ribcage, while the posted leg carries only the stability load as a kickstand. The knee is the pin; the posted leg is the brace. If you let weight drain into the posted leg, the across-body knee lightens, the opponent frames and shrimps, and you lose the control that justified posting in the first place. The post defeats the bridge precisely because it lets you stay heavy on the knee without fear of being rolled.",
         "answer_line": "Knee bears 60-70%, post is brace",
         "distractors": {
@@ -284,10 +286,11 @@
           "trap": [
             "Load weight onto the posted leg"
           ]
-        }
+        },
+        "id": "5c353da7"
       },
       {
-        "question": "Your opponent is loading for a hard bridge-and-roll—on which side do you post and why?",
+        "question": "Mount, they load a hard bridge-and-roll: which side do you post on?",
         "answer": "Post on the side the opponent is bridging toward. The posted leg becomes a kickstand directly in the path of the roll, so the explosive escape spends itself against your braced foot instead of turning you over. Posting on the opposite side leaves your base away from the escape vector and accomplishes nothing. Reading the bridge direction—usually telegraphed by which way they turn their head and load their hips—lets you convert their most powerful escape into wasted energy and even use the momentum to deepen your armbar hip rotation.",
         "answer_line": "Post toward the bridge direction",
         "distractors": {
@@ -298,10 +301,11 @@
           "trap": [
             "Switch sides mid-roll to react"
           ]
-        }
+        },
+        "id": "5df50882"
       },
       {
-        "question": "After posting the leg in modified mount, which hip rotation makes it an attacking position?",
+        "question": "Modified Mount: after posting the leg, which way do hips open?",
         "answer": "You must open your hips toward the opponent's near-side shoulder so your pelvis faces the arm you intend to attack. This rotation pre-loads the swing-over armbar: your body arrives already aligned for the finish, requiring no second large base adjustment. Without it, modified mount is merely a bridge-proof hold and you would have to re-position to attack, giving the opponent time to rebuild frames. The whole point of the transition is to combine stability with a body that is one motion from a submission.",
         "answer_line": "Open hips toward near shoulder",
         "distractors": {
@@ -312,10 +316,11 @@
           "trap": [
             "Rotate hips toward far shoulder"
           ]
-        }
+        },
+        "id": "699eb376"
       },
       {
-        "question": "Your opponent frames on your near hip and starts to shrimp as you climb—how do you recover control?",
+        "question": "Modified Mount, they frame your hip and shrimp: how do you recover?",
         "answer": "Re-drive the across-body knee forward and downward to crush the frame while keeping your chest connection and cross-face intact, so you regain the heavy pin you lost during the climb. If the frame is already deep, treat the extended framing arm as an invitation: attack it with an Americana or wrist control to force its retraction, then re-settle your post. The error that caused the shrink was almost always lightening the across-body knee while raising the hips, so the fix is to climb without ever letting that knee float.",
         "answer_line": "Re-drive knee to crush the frame",
         "distractors": {
@@ -326,7 +331,8 @@
           "trap": [
             "Lighten the knee, chase the hips"
           ]
-        }
+        },
+        "id": "a3ca7224"
       }
     ],
     "safety_considerations": "This transition is low-risk for acute injury because it is positional rather than a joint or choke attack, but the posted leg places stress on the knee and ankle, especially on hard or slippery mats where the foot may slide—warm up the hips, knees, and ankles before heavy drilling. The bottom partner should tap or call out if cross-face pressure compresses the neck or if the across-body knee restricts breathing. When chaining into the armbar that this position pre-loads, apply the finish slowly and respect the early tap, as the swing-over can load the elbow quickly once the hips are already rotated.",

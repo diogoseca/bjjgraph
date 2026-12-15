@@ -234,7 +234,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the most critical element to maintain throughout the rolling back take?",
+        "question": "Rolling Back Take: what is the most critical thing to keep?",
         "answer": "The most critical element is maintaining constant upper body connection with the opponent throughout the entire rotation. If you release your grips or allow separation during the roll, the opponent can easily escape and the technique fails. Your arms should remain locked around their shoulder/head throughout the 180-degree rotation.",
         "answer_line": "Never break upper body connection",
         "distractors": {
@@ -245,7 +245,8 @@
           "trap": [
             "Release grips to roll faster"
           ]
-        }
+        },
+        "id": "1429fe24"
       },
       {
         "question": "When is the optimal timing to initiate the rolling back take?",
@@ -262,7 +263,7 @@
         "answer_line": "Weight neutral or slightly back"
       },
       {
-        "question": "How should you respond if the opponent posts their far arm wide to prevent the roll?",
+        "question": "Rolling Back Take, far arm posts wide: what do you switch to?",
         "answer": "If the opponent posts their far arm, you should abandon the rolling back take and switch to alternative attacks. Options include transitioning to a traditional back take by removing their posted arm and inserting your near hook, attacking the extended arm with an armbar, or transitioning to a crucifix position by controlling their posted arm while maintaining back pressure.",
         "answer_line": "Switch to armbar or crucifix",
         "distractors": {
@@ -273,10 +274,11 @@
           "trap": [
             "Force through, ignore the post"
           ]
-        }
+        },
+        "id": "593955d6"
       },
       {
-        "question": "What is the purpose of loading your weight onto the opponent before initiating the roll?",
+        "question": "Rolling Back Take: what does loading your weight on them achieve?",
         "answer": "Loading your weight drives the opponent slightly backward and creates the momentum and connection needed for a smooth roll. It also prevents the opponent from standing up and establishes the heavy chest pressure needed to maintain connection during the roll.",
         "distractors": {
           "plausible": [
@@ -287,10 +289,11 @@
             "Let up pressure to bait a stand"
           ]
         },
-        "answer_line": "Drive them back, build momentum"
+        "answer_line": "Drive them back, build momentum",
+        "id": "12add3b6"
       },
       {
-        "question": "Why is it important to begin hooking during the landing phase rather than after you've fully landed?",
+        "question": "Rolling Back Take: why start hooking while landing instead of after?",
         "answer": "Hooking during the landing phase denies the opponent any window to turn back into you or escape to turtle. If you land first and then attempt to hook, the opponent can use that 1-2 second gap to defend, turn, or scramble. Threading the hook during landing ensures immediate control and prevents defensive reactions.",
         "distractors": {
           "plausible": [
@@ -301,10 +304,11 @@
             "Land first, then insert hooks"
           ]
         },
-        "answer_line": "Denies window to turn or escape"
+        "answer_line": "Denies window to turn or escape",
+        "id": "94e74754"
       },
       {
-        "question": "What adjustment should you make when attempting the rolling back take in no-gi situations?",
+        "question": "Rolling Back Take, turtle top, no-gi: which grip do you use?",
         "answer": "In no-gi situations, you must adapt your grips to use a seat belt or harness control instead of collar and shoulder grips. Your forearms and biceps create connection rather than hands gripping fabric. The core mechanics remain the same, but you need tighter body connection and may need to execute the roll more explosively due to reduced grip security.",
         "answer_line": "Use seatbelt grip, not collar",
         "distractors": {
@@ -315,10 +319,11 @@
           "trap": [
             "Rely on friction, loosen grips"
           ]
-        }
+        },
+        "id": "87e8009a"
       },
       {
-        "question": "They shift laterally as you set up the rolling back take from turtle top — how do you adjust?",
+        "question": "Rolling Back Take, turtle top, they shift sideways: how do you adjust?",
         "answer": "When the opponent shifts laterally, you must realign your chest pressure to stay centered on their upper back before attempting the roll. Follow their lateral movement by adjusting your base, then re-load your weight. If they continue moving, use their lateral momentum to your advantage by timing the roll to coincide with their weight shift toward your intended rolling direction, converting their defensive movement into your offensive momentum.",
         "answer_line": "Follow, re-center, time the roll",
         "distractors": {
@@ -329,10 +334,11 @@
           "trap": [
             "Chase them across the mat"
           ]
-        }
+        },
+        "id": "e3deb52e"
       },
       {
-        "question": "What grip configuration provides the strongest connection during the rolling motion?",
+        "question": "Rolling Back Take: which grip setup gives the strongest connection?",
         "answer": "The strongest connection is an over-under grip: one arm under the far armpit gripping the far shoulder, the other over the near shoulder or head. This creates a clamp that locks your chest to their upper back. In gi, gripping the far collar with the under arm and controlling the near shoulder with the over arm provides maximum security. The key is that both arms create opposing pressure that prevents separation during rotation.",
         "distractors": {
           "plausible": [
@@ -343,10 +349,11 @@
             "Grip both wrists, no shoulder"
           ]
         },
-        "answer_line": "Over-under: clamp far shoulder"
+        "answer_line": "Over-under: clamp far shoulder",
+        "id": "1153d67d"
       },
       {
-        "question": "Your rolling back take from turtle top stalls and you land on your side — how do you recover?",
+        "question": "Rolling Back Take, roll stalls on your side: how do you recover?",
         "answer": "If the roll stalls midway, do not try to complete it from a compromised position. Instead, immediately use your top arm to maintain shoulder control and pull yourself back to top turtle position. Re-establish chest pressure and reset your grips. From there, you can either reattempt the roll with better momentum or switch to an alternative attack like a traditional hook insertion or front headlock transition. Forcing a stalled roll typically results in losing top position entirely.",
         "answer_line": "Pull back to top turtle",
         "distractors": {
@@ -357,10 +364,11 @@
           "trap": [
             "Force the stalled roll through"
           ]
-        }
+        },
+        "id": "c7a870b0"
       },
       {
-        "question": "How does the direction of your chin and head positioning affect the success of the roll?",
+        "question": "Rolling Back Take: what do you do with chin and head in the roll?",
         "answer": "Your chin must be tucked tight against the opponent's shoulder blade throughout the roll, with your head positioned on the side you intend to roll toward. If your head is too high or extended, you lose the tight connection needed for a smooth rotation and risk your head catching on the mat. The tucked chin also protects your own neck during the roll. Your head essentially leads the rotation, guiding your body through the arc while maintaining the chest-to-back seal that prevents separation.",
         "answer_line": "Chin tucked, head leads the roll",
         "distractors": {
@@ -371,7 +379,8 @@
           "trap": [
             "Head planted flat on the mat"
           ]
-        }
+        },
+        "id": "78511531"
       }
     ],
     "safety_considerations": "The rolling back take requires controlled execution to ensure safety for both practitioners. Apply smooth, progressive momentum rather than explosive jerking motions that could injure the neck or spine. Ensure adequate mat space exists on the side you intend to roll to prevent injury from hitting obstacles or mat edges. When practicing, gradually build up to full-speed execution, starting with slow-motion repetitions to develop proper mechanics. Partners should tap if they feel uncomfortable during the rotation or if neck pressure becomes excessive. The practitioner executing the roll should be aware of their landing and avoid driving their weight into the opponent's neck or head. Both practitioners should maintain awareness of other training partners to avoid collisions during the dynamic rolling motion.",

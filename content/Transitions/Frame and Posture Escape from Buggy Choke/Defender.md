@@ -56,7 +56,7 @@ description: "Recognize Frame and Posture Escape from Buggy Choke and interrupt 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Against Frame and Posture Escape from Buggy Choke, what connection do you address first?",
+      "name": "Buggy Choke, they frame and posture to escape: what do you address?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep the Buggy enclosure connected while respecting neck safety."
@@ -64,7 +64,7 @@ description: "Recognize Frame and Posture Escape from Buggy Choke and interrupt 
     },
     {
       "@type": "Question",
-      "name": "Against Frame and Posture Escape from Buggy Choke, when must you stop moving?",
+      "name": "Buggy Choke, frame and posture escape: when must you stop moving?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Stop at a tap, verbal signal, distress, or a loaded joint or neck. Release before changing direction."
@@ -72,7 +72,7 @@ description: "Recognize Frame and Posture Escape from Buggy Choke and interrupt 
     },
     {
       "@type": "Question",
-      "name": "Does interrupting one grip complete the escape from Buggy Choke?",
+      "name": "Buggy Choke escape: one grip broken, what do you check?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Confirm the remaining body and leg controls before claiming the guard, pin, or submission has changed."

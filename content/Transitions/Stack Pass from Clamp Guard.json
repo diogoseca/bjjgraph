@@ -441,7 +441,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the earliest cue they will stack pass rather than extract the arm from clamp guard?",
+        "question": "Clamp Guard bottom: what is the earliest cue they will stack pass?",
         "answer": "The earliest cue is the opponent's free hand moving to grip your far hip or thigh rather than working to create leverage against their trapped arm. This hip grip signals stack pass intent because arm extraction requires working against the clamp itself, not controlling your hip position. Additionally, the opponent begins dropping their head to one side and shifting their weight from upright posture to forward-leaning with toes engaged for driving force. Recognizing this shift gives you the critical seconds needed to pre-frame and prepare triangle or defensive responses before the drive begins.",
         "answer_line": "Free hand grips your hip/thigh",
         "distractors": {
@@ -452,10 +452,11 @@
           "trap": [
             "Opponent pulls your trapped arm"
           ]
-        }
+        },
+        "id": "b2418a1d"
       },
       {
-        "question": "When during their stack pass from clamp guard is your triangle counter most likely to work?",
+        "question": "Clamp Guard bottom, they stack: when does your triangle work best?",
         "answer": "The triangle counter has the highest success rate during the first two seconds of the opponent's forward drive, specifically when their head enters your leg territory but before their chest contacts your thighs and establishes compression. At this moment, you still have full hip mobility to angle for the triangle, the opponent's head is in the ideal position for your leg to pass over their neck, and their committed forward momentum prevents them from retreating. Once stack compression is established and your hips are folded past your shoulders, triangle entry becomes physically impossible due to complete loss of hip mobility and leg freedom.",
         "answer_line": "First two seconds of the drive",
         "distractors": {
@@ -466,10 +467,11 @@
           "trap": [
             "Once mounted after the pass"
           ]
-        }
+        },
+        "id": "d217ed70"
       },
       {
-        "question": "Stack pass has partial compression but no lateral walk yet: what do you prioritize?",
+        "question": "Clamp Guard bottom, stack but no walk yet: what do you prioritize?",
         "answer": "Prioritize creating a strong frame against the shoulder closest to the side the opponent needs to walk toward, blocking their lateral movement path. Simultaneously, fight to get one hip off the mat by turning slightly to one side, which partially decompresses your spine and recovers some leg mobility. If you can re-establish even partial hip angle before they begin the lateral walk, you can potentially reguard to clamp by reseating the shin on their bicep, or transition to closed guard by wrapping your legs around their torso while their weight is committed forward.",
         "answer_line": "Frame shoulder, turn hip off mat",
         "distractors": {
@@ -480,7 +482,8 @@
           "trap": [
             "Extend trapped arm to escape"
           ]
-        }
+        },
+        "id": "f63f26c5"
       },
       {
         "question": "In a deep stack you can't stop, how do you protect your spine?",

@@ -68,7 +68,7 @@ description: "Posture from Chill Dog (attacker): Keep the free hand available fo
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Posture from Chill Dog (top): How should your free hand help the trapped arm?",
+      "name": "Top Chill Dog: how does your free hand help the trapped arm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The free hand preserves inside space while you prevent the isolated elbow being drawn farther from your ribs."
@@ -76,7 +76,7 @@ description: "Posture from Chill Dog (attacker): Keep the free hand available fo
     },
     {
       "@type": "Question",
-      "name": "Posture from Chill Dog (top): Which cue identifies their neck-cleared control?",
+      "name": "Top Chill Dog: which cue shows their neck-cleared control?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Chill Dog changes the head-side hand and forearm position while retaining the New York arm isolation."
@@ -84,7 +84,7 @@ description: "Posture from Chill Dog (attacker): Keep the free hand available fo
     },
     {
       "@type": "Question",
-      "name": "Posture from Chill Dog (top): What should support the early escape attempt?",
+      "name": "Top Chill Dog: what should support your early escape attempt?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Use early inside space with stable supports while the neck and shoulder are still free enough to move."
@@ -92,7 +92,7 @@ description: "Posture from Chill Dog (attacker): Keep the free hand available fo
     },
     {
       "@type": "Question",
-      "name": "Posture from Chill Dog (top): Where should you seek slack before lifting posture?",
+      "name": "Top Chill Dog: where do you seek slack before lifting posture?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Open the high-leg attachment while keeping head and shoulder aligned before trying to lift the chest."
@@ -108,7 +108,7 @@ description: "Posture from Chill Dog (attacker): Keep the free hand available fo
     },
     {
       "@type": "Question",
-      "name": "Posture from Chill Dog (top): Head free, their ankles crossed behind your waist: what remains?",
+      "name": "Chill Dog, top, head free, ankles crossed at your waist: what remains?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Posture recovery changes upper-body control. With the opponent's ankles crossed behind your waist, closed guard still remains; a free head does not complete a pass. Check the actual leg relationship rather than inferring a destination from the posture change."

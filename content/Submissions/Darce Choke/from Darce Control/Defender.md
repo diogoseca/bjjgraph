@@ -56,7 +56,7 @@ description: "Learn to defend and escape the Darce Choke from Darce Control. Rec
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do you recognize that your opponent is initiating the Darce Choke finish from Darce Control?",
+      "name": "Darce Control, defending: what first shows they start the finish?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The key recognition cues are: opponent begins walking their hips toward the choking-arm side (moving from parallel to perpendicular), grip pressure increases noticeably as they pinch their elbows together, shoulder pressure intensifies as they drive weight forward into the side of your head, and their hip begins dropping toward the mat. The hip walk is usually the first detectable signal and provides the widest escape window—once the hip drops, your options narrow dramatically."
@@ -72,7 +72,7 @@ description: "Learn to defend and escape the Darce Choke from Darce Control. Rec
     },
     {
       "@type": "Question",
-      "name": "What is the highest-percentage defensive response when you feel the Darce grip tightening?",
+      "name": "Darce Control, you feel the grip tighten: what is your best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Arm extraction is the highest-percentage defense because it removes the structural element that makes the Darce choke functional. Use your free hand to grip your trapped arm at the wrist or forearm and pull it toward your centerline while simultaneously turning your body into the attacker. The turn reduces compression angle while the pull works to slide the arm out of the choke loop. This must be initiated before the hip drop—once the attacker's hip hits the mat, the compression makes arm extraction extremely difficult."
@@ -80,7 +80,7 @@ description: "Learn to defend and escape the Darce Choke from Darce Control. Rec
     },
     {
       "@type": "Question",
-      "name": "Why does moving away from the Darce Choke make it tighter, and what should you do instead?",
+      "name": "Darce Choke, defending: what do you do instead of moving away?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Moving away elongates your neck in the direction of maximum compression—the choking arm acts as an anchor while your body movement stretches the carotid arteries against the forearm blade. Instead, turn your body toward the attacker, which shortens the distance between your shoulder and head, reducing the space available for the forearm to compress. Simultaneously tuck your chin to block deeper forearm penetration. Moving into the choke feels counterintuitive but is biomechanically correct for reducing compression and creating extraction angles."

@@ -182,27 +182,6 @@ description: "Learn to execute posture recovery from Mission Control as the top 
 
 
 
-<!-- Schema Markup - VideoObject (curated film-study clips) -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  "name": "Posture Recovery from Mission Control (Attacker) \u2014 Film Study",
-  "itemListElement": [
-    {
-      "@type": "VideoObject",
-      "position": 1,
-      "name": "Passing Rubber Guard: Posture Preservation",
-      "description": "Posture Recovery from Mission Control (Attacker) film study: Passing Rubber Guard: Posture Preservation.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/3RAXSx1a4OA/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/3RAXSx1a4OA",
-      "url": "https://www.youtube.com/watch?v=3RAXSx1a4OA",
-      "duration": "PT411S"
-    }
-  ]
-}
-</script>
-
 
 
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
@@ -215,24 +194,6 @@ Executing posture recovery from Mission Control requires understanding that this
 
 </section>
 
-
-<section id="film-study" class="content-section">
-
-## Film Study
-
-<p class="section-subtitle">Watch Posture Recovery from Mission Control (Attacker) in action — curated instructionals</p>
-
-
-<div class="film-clip">
-
-![](https://www.youtube.com/watch?v=3RAXSx1a4OA)
-
-<p class="clip-credit"><strong>Passing Rubber Guard: Posture Preservation</strong> · 6:51 · <a href="https://www.youtube.com/watch?v=3RAXSx1a4OA" rel="noopener">Watch on YouTube</a></p>
-
-</div>
-
-
-</section>
 
 
 <section id="key-principles" class="content-section">

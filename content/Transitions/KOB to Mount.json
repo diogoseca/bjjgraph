@@ -248,7 +248,7 @@
     ],
     "flashcards": [
       {
-        "question": "What is the optimal timing window for initiating the KOB to Mount transition?",
+        "question": "Knee on Belly to Mount: when is the best moment to step over?",
         "answer": "The optimal window opens when the bottom player's arms are committed to defending KOB pressure rather than establishing positional frames. Specifically, when they push against your knee, bridge reactively, or retract their arms after a submission threat. These moments leave the transition path unobstructed and their hip escape mechanics compromised by their current defensive commitment.",
         "answer_line": "Arms committed, not framing",
         "distractors": {
@@ -259,10 +259,11 @@
           "trap": [
             "When they frame on your hip"
           ]
-        }
+        },
+        "id": "07a0c420"
       },
       {
-        "question": "What grip configuration provides the most control during the step-over?",
+        "question": "Knee on Belly step-over: which grips give you the most control?",
         "answer": "Near-side collar grip combined with far-side hip or pants grip provides optimal control. The collar grip anchors your upper body position and prevents the opponent from sitting up during the transition. The far-hip grip prevents defensive turning and shrimping that would create space for guard recovery. At least one grip must be maintained throughout the entire step-over movement.",
         "answer_line": "Near collar + far hip/pants",
         "distractors": {
@@ -273,10 +274,11 @@
           "trap": [
             "Underhook plus near hip"
           ]
-        }
+        },
+        "id": "e954e7a4"
       },
       {
-        "question": "Why is maintaining driving knee pressure throughout the transition critical for success?",
+        "question": "KOB to Mount: why keep driving knee pressure during the step-over?",
         "answer": "Lifting the knee before the step-over completes creates immediate space between your weight and the opponent's torso. This space allows frame insertion, knee shield recovery, or hip escape—all of which defeat the transition. Continuous knee pressure keeps the opponent pinned and their defensive options limited during the vulnerable weight transfer phase when your base is temporarily compromised.",
         "answer_line": "Keeps pressure through transfer",
         "distractors": {
@@ -287,10 +289,11 @@
           "trap": [
             "Release knee, drive hip only"
           ]
-        }
+        },
+        "id": "162f8fc0"
       },
       {
-        "question": "They push hard on your knee as you set up KOB to mount — how do you capitalize?",
+        "question": "Knee on Belly, they push hard on your knee: how do you capitalize?",
         "answer": "Their extended arms pushing against your knee are committed to vertical force rather than positional defense. This creates two opportunities: immediately initiate the step-over while their arms are occupied and unable to block the incoming leg, or attack the extended arms with a far-side armbar to punish the push and force them to retract, creating an even better transition window on the next attempt.",
         "answer_line": "Step over or attack the arm",
         "distractors": {
@@ -301,10 +304,11 @@
           "trap": [
             "Retreat and reset position"
           ]
-        }
+        },
+        "id": "5c0c1c5a"
       },
       {
-        "question": "What mechanical error in the KOB to mount step-over lets them recover half guard?",
+        "question": "KOB to Mount, top: what step-over error lets them recover half guard?",
         "answer": "The most common failure is swinging the leg too slowly or hesitantly, giving the bottom player time to insert a knee shield between your legs before mount is established. This slow swing creates an extended window where the opponent can thread their knee across your body and establish half guard. The correction is committing fully to the step-over with speed and clearing any knee insertion attempts with your swinging leg.",
         "answer_line": "Swinging leg too slow",
         "distractors": {
@@ -315,10 +319,11 @@
           "trap": [
             "Lifting knee to swing faster"
           ]
-        }
+        },
+        "id": "7d94a6ee"
       },
       {
-        "question": "How does the direction of your weight transfer affect the success of the transition?",
+        "question": "Knee on Belly step-over to mount: which way does your weight go?",
         "answer": "Weight must transfer forward and downward through the hips, never upward or backward. Forward hip drive maintains pressure on the opponent's torso during the transition and makes the mount landing heavy and immediate. Sitting upward or shifting weight backward during the step-over creates a tall center of gravity vulnerable to bridges and provides space for hip escapes underneath you.",
         "answer_line": "Forward and down through hips",
         "distractors": {
@@ -329,10 +334,11 @@
           "trap": [
             "Sit up tall for a clean base"
           ]
-        }
+        },
+        "id": "b06d982a"
       },
       {
-        "question": "Your opponent bridges explosively as your leg swings over their body—what adjustment do you make?",
+        "question": "KOB to Mount, they bridge as your leg swings over: what do you do?",
         "answer": "Post your free hand on the mat on the far side of the opponent to absorb the bridge force and stabilize your base. Keep your driving knee pressure and wait for the bridge to collapse before settling into mount. If the bridge is strong enough to truly threaten your balance, abort the mount entry and settle back to KOB rather than landing in a compromised mount position that can be immediately reversed.",
         "answer_line": "Post hand, wait, then settle",
         "distractors": {
@@ -343,10 +349,11 @@
           "trap": [
             "Force the mount through the bridge"
           ]
-        }
+        },
+        "id": "8f833d43"
       },
       {
-        "question": "Why control the far hip before the KOB step-over instead of relying on collar control?",
+        "question": "Knee on Belly to Mount: why grab the far hip before the step-over?",
         "answer": "The far-hip grip prevents the opponent's most effective counter: turning away during the step-over to recover guard or escape to turtle. Collar control alone anchors the upper body but leaves the opponent's hips free to rotate and create angles. Without far-hip control, the opponent can turn away as your leg swings over and thread their legs into half guard or turtle before you can consolidate mount. The hip grip eliminates this defensive rotation.",
         "answer_line": "Stops turning away/escape",
         "distractors": {
@@ -357,7 +364,8 @@
           "trap": [
             "Collar grip alone is enough"
           ]
-        }
+        },
+        "id": "71f76d85"
       }
     ],
     "safety_considerations": "This transition involves significant pressure on the bottom player's torso and diaphragm during the movement. In training, the top player should control the speed of the step-over to avoid accidentally driving a knee into the partner's face, ribs, or groin during the swing. The bottom player should communicate immediately if breathing becomes severely compromised during sustained KOB pressure before the transition. Be aware of the swinging leg's trajectory and ensure it clears the training partner's head safely.",

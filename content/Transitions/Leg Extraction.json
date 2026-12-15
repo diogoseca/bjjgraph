@@ -461,7 +461,7 @@
     ],
     "flashcards": [
       {
-        "question": "Holding the Estima lock, what are the stages of their leg extraction in order?",
+        "question": "Estima Lock escape: in what order do they free their leg?",
         "answer": "The stages are: (1) counter-rotation of the ankle to reduce submission pressure, (2) frame establishment on your hips with both hands, (3) free leg activation for push-off leverage, (4) hip escape to create angular separation, (5) knee retraction toward their chest, and (6) foot extraction and guard recovery. Disrupting any early stage resets the entire sequence.",
         "answer_line": "Rotate, frame, escape, retract, out",
         "distractors": {
@@ -472,10 +472,11 @@
           "trap": [
             "Skip frames, extract directly"
           ]
-        }
+        },
+        "id": "1cb69e75"
       },
       {
-        "question": "Your opponent establishes frames on your hips and begins pushing—what is your optimal response?",
+        "question": "Estima Lock, they frame on your hips and push: what do you do?",
         "answer": "Drive your hips forward aggressively to collapse the frames before they generate meaningful space. Simultaneously increase rotational pressure on their trapped ankle to re-establish submission threat. If their frames are structurally strong, address their free leg to remove their secondary lever while maintaining grip consolidation on the trapped foot.",
         "answer_line": "Drive hips forward, add rotation",
         "distractors": {
@@ -486,10 +487,11 @@
           "trap": [
             "Release ankle grip to reposition"
           ]
-        }
+        },
+        "id": "5a7e3e74"
       },
       {
-        "question": "Why is transitioning to toe hold or saddle preferable to holding a compromised Estima Lock?",
+        "question": "Estima Lock slipping: what does switching to toe hold or saddle do?",
         "answer": "A compromised Estima Lock where extraction is well advanced provides diminishing submission threat while consuming significant energy to maintain. Transitioning to toe hold or saddle converts the opponent's escape momentum into a new positional advantage, maintains offensive initiative, and exploits the grip transition moment when they expect to be escaping rather than defending a new attack.",
         "answer_line": "Convert escape into new attack",
         "distractors": {
@@ -500,10 +502,11 @@
           "trap": [
             "Let them escape, reset neutral"
           ]
-        }
+        },
+        "id": "11688cce"
       },
       {
-        "question": "How do you effectively follow an opponent's hip escape without losing your submission angle?",
+        "question": "Estima Lock: how do you follow their hip escape and keep your angle?",
         "answer": "Shift your entire body in the same direction as their hip escape rather than simply reaching with your arms. Keep your chest positioned over their trapped leg and adjust your hip pressure angle to match their new body position. The goal is maintaining the same relative relationship between your forearm fulcrum and their ankle despite their movement.",
         "answer_line": "Shift body, chest over leg",
         "distractors": {
@@ -514,10 +517,11 @@
           "trap": [
             "Hold position, let them move"
           ]
-        }
+        },
+        "id": "3cb2a6af"
       },
       {
-        "question": "Your opponent's free leg hooks behind your knee during their escape attempt—how do you address this?",
+        "question": "Estima Lock, their free leg hooks behind your knee: what do you do?",
         "answer": "The knee hook is one of the most effective extraction tools because it breaks your forward driving ability. Address it by posting your hooked leg wider to reduce the hook's leverage, driving your knee forward to strip the hook, or transitioning your body weight to your other leg while maintaining grip. Do not ignore this hook as it will progressively destabilize your entire control structure.",
         "answer_line": "Post wider, strip the hook",
         "distractors": {
@@ -528,7 +532,8 @@
           "trap": [
             "Ignore the hook, keep control"
           ]
-        }
+        },
+        "id": "e02ee7a9"
       }
     ],
     "training_progressions": [

@@ -68,7 +68,7 @@ description: "How to finish the Rear Naked Choke from Gift Wrap. Step-by-step gu
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which structures does the RNC from gift wrap compress to produce unconsciousness?",
+      "name": "Gift Wrap RNC: what does the choke compress to cause unconsciousness?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The choke compresses both carotid arteries simultaneously, restricting blood flow to the brain. The radial bone of the forearm presses against one carotid artery while the bicep muscle compresses the opposite carotid. The crook of the elbow aligns with the center of the throat to avoid tracheal pressure. This bilateral compression can produce unconsciousness within 6-10 seconds of a properly applied choke."
@@ -76,7 +76,7 @@ description: "How to finish the Rear Naked Choke from Gift Wrap. Step-by-step gu
     },
     {
       "@type": "Question",
-      "name": "Why does the gift wrap arm trap raise the RNC success rate over a standard back mount RNC?",
+      "name": "Gift Wrap RNC: what limits their neck defense versus a standard RNC?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Gift Wrap removes one of the defender's hands from the neck defense equation. Standard RNC defense relies on two-handed grip fighting to prevent the choking arm from seating under the chin. With one arm trapped across the body, the defender can only use a single hand for chin defense, which is fundamentally insufficient against a patient attacker. This reduction from two-handed to one-handed defense is what elevates the success rate from roughly 40% to 65%."
@@ -84,7 +84,7 @@ description: "How to finish the Rear Naked Choke from Gift Wrap. Step-by-step gu
     },
     {
       "@type": "Question",
-      "name": "From gift wrap, their free hand pushes your choking arm off the chin — what adjustment?",
+      "name": "Gift Wrap, they push your arm off the chin: what do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the defender pushes your choking arm outward, swim your hand inside their defending wrist and re-angle your approach from the opposite side of the chin. Alternatively, use your non-choking hand to peel their defending grip by controlling their wrist, then immediately return to threading the choking arm under the chin. The key insight is that they only have one hand to defend with, so any time they commit it to blocking one angle, the opposite angle opens."
@@ -92,7 +92,7 @@ description: "How to finish the Rear Naked Choke from Gift Wrap. Step-by-step gu
     },
     {
       "@type": "Question",
-      "name": "What are the key safety points when applying the RNC from gift wrap in training?",
+      "name": "RNC from Gift Wrap in training: how do you apply it safely?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Apply pressure progressively over 3-5 seconds minimum—never snap or jerk the choke. Ensure the forearm is positioned across the carotid arteries, not the trachea, by aligning the elbow crook with the throat center. Monitor your partner continuously for tap signals including verbal taps, hand taps, foot taps, or going limp. Release immediately on any tap signal and guide them to a side-lying recovery position. Never hold past the tap for any reason."
@@ -100,7 +100,7 @@ description: "How to finish the Rear Naked Choke from Gift Wrap. Step-by-step gu
     },
     {
       "@type": "Question",
-      "name": "How should you release the Rear Naked Choke from Gift Wrap after your partner taps?",
+      "name": "Rear Naked Choke from Gift Wrap, they tap: how do you release?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Immediately open the choking arm and remove it from the neck. Release the figure-four grip completely. Remove your hooks or body triangle. Gently guide your partner to a side-lying position. Monitor their consciousness and breathing for at least 30 seconds. If they lost consciousness, keep them lying down and do not allow them to stand until they are fully alert and oriented. Never re-engage or transition to another position after a tap."
@@ -108,7 +108,7 @@ description: "How to finish the Rear Naked Choke from Gift Wrap. Step-by-step gu
     },
     {
       "@type": "Question",
-      "name": "In the RNC from gift wrap, at what point can the defender no longer escape?",
+      "name": "Rear Naked Choke from Gift Wrap: when can they no longer escape?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The point of no return occurs when the figure-four configuration is fully locked—choking hand gripping the opposite bicep, support hand behind the head, and chest expansion begins. At this stage, single-hand defense cannot break the grip structure and the defender's trapped arm has been released too late to contribute meaningfully. Before this point, any disruption during the grip transition can prevent the finish. After the lock, the only defense is tapping."

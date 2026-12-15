@@ -564,7 +564,7 @@
     ],
     "flashcards": [
       {
-        "question": "Trapped in inside ashi with them hunting your heel - what is your top defensive priority?",
+        "question": "Inside Ashi-Garami, they hunt your heel: what do you do first?",
         "answer": "Hide the heel: keep the trapped knee bent and rotate the heel toward your own hip so the heel hook angle never exists. Denying the opponent the rotational finishing alignment is the first priority, because a bent, hidden heel is dramatically safer than an extended leg with the heel exposed. Only once the heel is protected do you begin working extraction. Never straighten the trapped leg against a secured grip, as full extension hands the opponent the exact mechanics they need to finish.",
         "distractors": {
           "plausible": [
@@ -575,10 +575,11 @@
             "Straighten leg to create distance"
           ]
         },
-        "answer_line": "Bend knee, hide the heel"
+        "answer_line": "Bend knee, hide the heel",
+        "id": "6fe2131a"
       },
       {
-        "question": "What is the role of your free leg when defending inside ashi-garami from the bottom?",
+        "question": "Inside Ashi-Garami, bottom: what is your free leg's job?",
         "answer": "Your free leg is your primary escape tool. Plant your free foot on the opponent's hip or inside thigh to frame and create the space you need to slide your trapped knee free. The frame also pushes the opponent's controlling inside leg off your hip, weakening their entanglement. Keep the free leg active and never let it go flat on the mat, because a passive free leg surrenders the only lever you have to manufacture distance and extract.",
         "answer_line": "Frame on hip to create space",
         "distractors": {
@@ -589,10 +590,11 @@
           "trap": [
             "Kick free to spin away fast"
           ]
-        }
+        },
+        "id": "66b5ab7c"
       },
       {
-        "question": "How do you defend the opponent's heel grip before it becomes a finishing threat?",
+        "question": "Inside Ashi-Garami, bottom: how do you stop their heel grip early?",
         "answer": "Use two-on-one hand fighting to strip or prevent their grip on your heel. Without a secure C-grip or figure-four behind your Achilles, the opponent cannot generate finishing rotation and their entire entanglement becomes far weaker. Peel one finger or break the connection at the wrist, then immediately work your leg out before they re-grip. Addressing the grip first or simultaneously with leg extraction gives you the cleanest escape.",
         "answer_line": "Two-on-one to strip the grip",
         "distractors": {
@@ -603,10 +605,11 @@
           "trap": [
             "Ignore grip, extract leg forcefully"
           ]
-        }
+        },
+        "id": "d110cb34"
       },
       {
-        "question": "Why is turning toward the entanglement safer than rolling away when caught in inside ashi-garami?",
+        "question": "Inside Ashi-Garami: what makes turning in safer than rolling away?",
         "answer": "Turning into the opponent (toward the trapped leg) reduces the heel hook's rotational leverage because it follows the direction your knee can safely move. Rolling or spinning away from the entanglement against a secured heel grip feeds the exact finishing rotation and can cause catastrophic knee ligament damage in fractions of a second. If you must rotate to escape, always rotate in toward the opponent, never out and away.",
         "answer_line": "Follows knee's safe rotation path",
         "distractors": {
@@ -617,10 +620,11 @@
           "trap": [
             "Spin away to escape quickly"
           ]
-        }
+        },
+        "id": "3e14cc08"
       },
       {
-        "question": "When should you commit to a technical stand-up to escape inside ashi-garami?",
+        "question": "Inside Ashi-Garami: when do you commit to a technical stand-up?",
         "answer": "Commit to standing when you have already protected your heel and can post your free foot to base up, ideally when the opponent's heel grip is loose or broken. Standing changes the angle on your trapped leg and lets you pull the knee free while driving your weight down and back. Do not attempt to stand while the heel grip is tight and your knee is exposed, because loading weight onto a compromised joint can worsen the position or injure your own knee.",
         "answer_line": "Heel protected, grip loose or broken",
         "distractors": {
@@ -631,10 +635,11 @@
           "trap": [
             "Stand with your knee still exposed"
           ]
-        }
+        },
+        "id": "fa4761d3"
       },
       {
-        "question": "They thread their leg from inside ashi toward honey hole - how do you intervene?",
+        "question": "Inside Ashi-Garami, they thread to honey hole: what do you do?",
         "answer": "Act during the threading window, not after. The instant you feel their outside leg unhook from behind your knee, kick your free leg over their withdrawing leg to block the thread, or explosively rotate your hips to deny the space. If the thread is already partway through and blocking is impossible, counter-thread your own leg to race them to 50-50, which is a far better outcome than arriving in honey hole bottom where finishing danger spikes.",
         "answer_line": "Block thread or counter to 50-50",
         "distractors": {
@@ -645,10 +650,11 @@
           "trap": [
             "Let them finish threading calmly"
           ]
-        }
+        },
+        "id": "7e7d39b2"
       },
       {
-        "question": "How do you manage energy and stay safe while defending a prolonged inside ashi-garami entanglement?",
+        "question": "Inside Ashi-Garami, bottom: how do you save energy in a long fight?",
         "answer": "Stay calm and systematic rather than thrashing, because uncontrolled movement burns energy and can feed the finish. Use structural frames - free foot on the hip, bent knee, hidden heel - to hold a safe defensive shell with minimal muscular tension. Reset between the opponent's advances and pick one committed escape rather than attempting several half-measures. Conserve effort for the decisive extraction window when their control momentarily loosens during a transition.",
         "answer_line": "Stay calm, frame, conserve energy",
         "distractors": {
@@ -659,10 +665,11 @@
           "trap": [
             "Spin hard to rip the heel out"
           ]
-        }
+        },
+        "id": "a7d7a0bb"
       },
       {
-        "question": "The opponent's grip momentarily loosens during their adjustment - what do you do?",
+        "question": "Inside Ashi-Garami, their grip loosens as they adjust: what do you do?",
         "answer": "Exploit the window immediately. Frame on their hip with your free leg, retract your trapped knee toward your chest, and pull your heel out along the path of least resistance while their control is weakest. If full extraction is not available, at minimum clear the knee line to a safer angle or counter-entangle into 50-50 to neutralize their offense. The brief loosening during any transition is your highest-percentage chance to escape, so commit fully when you feel it.",
         "answer_line": "Rip the trapped heel out now",
         "distractors": {
@@ -673,7 +680,8 @@
           "trap": [
             "Reach back and fight their hands"
           ]
-        }
+        },
+        "id": "236663f0"
       }
     ],
     "decision_tree": [

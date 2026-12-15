@@ -249,7 +249,7 @@
     ],
     "flashcards": [
       {
-        "question": "Escaping side control, why turn your hips toward them instead of only shrimping for space?",
+        "question": "Side Control bottom: why turn your hips in rather than only shrimp?",
         "answer": "Turning the hips toward the opponent is critical because guard recovery requires getting your knees between you and your opponent to insert knee shield or butterfly hooks. Simply creating linear space while remaining flat on your back allows the opponent to easily follow your movement and resettle their position, negating the space you created. By rotating the hips during the escape, you convert linear distance into the angular positioning needed for guard structure insertion. The hip rotation also changes the pressure dynamics - the opponent can no longer drive straight down through their chest onto yours, and must reorient their passing approach entirely.",
         "answer_line": "Turn hips to insert knee shield",
         "distractors": {
@@ -260,10 +260,11 @@
           "trap": [
             "Turn away, expose the back"
           ]
-        }
+        },
+        "id": "784683dc"
       },
       {
-        "question": "What is the proper timing relationship between the bridge and the hip escape?",
+        "question": "Side Control bottom: when do you shrimp relative to the bridge?",
         "answer": "The bridge and shrimp must be executed as a connected sequence with no pause between them. First, you bridge powerfully upward to momentarily disrupt the opponent's base and create initial space. The critical timing occurs when landing from the bridge - you must immediately execute the hip escape without resetting to flat position. This window lasts only 1-2 seconds before the opponent can resettle their weight. The bridge creates the opportunity by lifting the opponent's pressure, and the immediate shrimp capitalizes on it before they can react and close the space. Inserting any delay between bridge and shrimp wastes the window entirely.",
         "answer_line": "Shrimp instantly after bridge",
         "distractors": {
@@ -274,10 +275,11 @@
           "trap": [
             "Pause flat before shrimping"
           ]
-        }
+        },
+        "id": "35d989a7"
       },
       {
-        "question": "How should you adjust your escape strategy when the opponent has achieved deep crossface control?",
+        "question": "Side Control bottom, deep crossface: which escape do you switch to?",
         "answer": "When the opponent has deep crossface, continuing with the standard escape toward them becomes extremely difficult because the crossface prevents hip rotation in their direction. You should consider switching to ghost escape mechanics - turning away from opponent instead of toward them, creating space with far-side hip movement, then performing a granby roll or simply recovering to turtle before working back to guard. Alternatively, commit to intensive hand fighting using two-on-one grip breaks to strip the crossface before continuing the standard escape. Never fight directly against established crossface pressure with your neck; redirect your strategy to a different escape angle or remove the controlling grip first.",
         "answer_line": "Switch to ghost escape away",
         "distractors": {
@@ -288,10 +290,11 @@
           "trap": [
             "Fight crossface with your neck"
           ]
-        }
+        },
+        "id": "d6cd0db5"
       },
       {
-        "question": "What is the purpose of maintaining frames throughout the entire escape sequence?",
+        "question": "Side Control bottom: what kind of frame do you keep throughout?",
         "answer": "Frames serve multiple critical functions during side control escape: they prevent the opponent's weight from fully settling and crushing down on you, they maintain distance management creating the space necessary for hip movement, they provide structural leverage points for your bridges and shrimps, and they protect your neck from crossface and submission attempts. Importantly, frames are rigid skeletal structures using bone alignment, not muscular pushing efforts. Maintaining frames throughout the escape ensures you never give the opponent an opportunity to completely flatten you out and resettle. The transition between frames must be seamless - never remove one frame until the next structural barrier is already in place.",
         "answer_line": "Rigid bone frames, not muscle push",
         "distractors": {
@@ -302,10 +305,11 @@
           "trap": [
             "Drop frames to bridge harder"
           ]
-        }
+        },
+        "id": "54514ada"
       },
       {
-        "question": "They shift to knee on belly as you create space — how do you adjust your escape?",
+        "question": "Side Control bottom, they shift to knee on belly: what do you do?",
         "answer": "When the opponent transitions to knee on belly, immediately redirect your frames to address the new threat rather than continuing the side control escape against empty space. Push against their knee with both hands while shrimping your hips toward the direction of their posted leg. The knee on belly position is inherently less stable than settled side control, which creates better guard recovery opportunities. If they commit to maintaining knee on belly, the space created allows you to potentially take their back as they focus on balance. The key is recognizing the transition early through the weight shift off your chest and adapting your frames immediately to the new pressure vector.",
         "answer_line": "Push knee, shrimp toward it",
         "distractors": {
@@ -316,10 +320,11 @@
           "trap": [
             "Ignore knee, stay flat"
           ]
-        }
+        },
+        "id": "7cfd7053"
       },
       {
-        "question": "What indicators tell you the optimal moment to initiate your escape sequence?",
+        "question": "Side Control bottom: when do you start your escape?",
         "answer": "The optimal escape windows occur when the opponent's weight shifts or their attention diverts. Specific tactile and visual indicators include: opponent reaching for a submission grip which lightens their hip pressure momentarily, opponent adjusting their base or switching their leg positioning to set up a transition, opponent moving toward north-south or mount which creates momentary instability during the shift, or opponent raising their head to survey the mat. You should feel for weight distribution changes through your frames - when pressure lifts even slightly from your hips, that is the cue to bridge. Avoid initiating when opponent has fully settled their weight with active crossface drive, as these attempts waste energy and fail against a stable base.",
         "answer_line": "Bridge when pressure lightens",
         "distractors": {
@@ -330,10 +335,11 @@
           "trap": [
             "Escape during crossface drive"
           ]
-        }
+        },
+        "id": "b465a614"
       },
       {
-        "question": "What is the key mechanical detail for a powerful bridge in the side control escape?",
+        "question": "Side Control bottom: what do you drive through for a powerful bridge?",
         "answer": "Effective bridging power comes from driving through your feet and shoulder blades simultaneously while elevating your hips as the highest point. Plant both feet flat with heels close to your buttocks to maximize posterior chain engagement. Drive through your shoulder blades into the mat and thrust your hips upward toward the ceiling in one explosive movement. The force vector should be vertical initially to maximally disrupt the opponent's base, then angle toward your frames. The posterior chain - glutes, hamstrings, and lower back - generates the power, never the arms. Common failures include bridging with only hip movement while feet slide out losing traction, or pushing through hands instead of shoulders which wastes arm energy without generating meaningful displacement.",
         "answer_line": "Drive feet and shoulders, not arms",
         "distractors": {
@@ -344,10 +350,11 @@
           "trap": [
             "Push through your hands hard"
           ]
-        }
+        },
+        "id": "97d6a9ce"
       },
       {
-        "question": "How do you chain multiple escape attempts when your first attempt is defended?",
+        "question": "Side Control bottom, first escape stopped: how do you chain the next?",
         "answer": "Chaining escapes requires maintaining frames and partial hip angle even when the first attempt fails, never fully resetting to flat position between attempts. If your initial bridge-and-shrimp is stopped, immediately bridge again from your current position. If the opponent blocks your hip turn toward them, use that blocked momentum to switch to ghost escape by turning away instead. If they follow your shrimp and resettle, wait for their weight to commit again then re-attempt with a different variation. The key principle is cumulative progress - each escape attempt should leave you in a slightly better position than before, even if incomplete. Advanced practitioners flow between standard escape, ghost escape, underhook recovery, and knee push escape based on real-time tactile feedback from the opponent's defensive reactions.",
         "answer_line": "Keep frames, chain immediately",
         "distractors": {
@@ -358,10 +365,11 @@
           "trap": [
             "Fully reset to flat position"
           ]
-        }
+        },
+        "id": "e6e890bf"
       },
       {
-        "question": "They pin your near arm with shoulder pressure in side control — what are your options?",
+        "question": "Side Control bottom, near arm pinned: where do you escape first?",
         "answer": "When the near arm is pinned, do not waste energy trying to rip it free directly against the opponent's shoulder pressure. Instead, accept the trapped arm temporarily and shift your escape strategy to the far side. Use your free hand to frame against the opponent's hip and execute a far-side hip escape, creating space with your free side first. Once space exists, either extract the trapped arm by bridging to lift the opponent's shoulder off it, or commit to a ghost escape variation where you turn away from the opponent using the space created on the far side. If the opponent follows to maintain the pin, their weight shift often opens the near-side space, allowing you to pull the arm free and resume standard escape mechanics.",
         "answer_line": "Escape far side, free arm later",
         "distractors": {
@@ -372,10 +380,11 @@
           "trap": [
             "Yank arm against their pressure"
           ]
-        }
+        },
+        "id": "dd041897"
       },
       {
-        "question": "What role does breathing play in side control escape execution and how should you manage it?",
+        "question": "Side Control bottom: how do you time your breathing as you escape?",
         "answer": "Breathing management is critical because the opponent's chest pressure compresses your ribcage, and panic breathing or breath-holding rapidly leads to exhaustion that makes escape impossible. Breathe through your diaphragm in short, controlled exhales and inhales, timing your inhales during the momentary pressure relief that occurs during your bridges. Exhale forcefully during the bridge and shrimp to engage your core musculature and generate maximum power. Never hold your breath during escape attempts as this triggers the sympathetic fight-or-flight response that causes energy-wasting tension throughout your body. Controlled breathing also maintains mental clarity for recognizing timing windows and selecting appropriate escape variations, which is impossible when oxygen-deprived and panicking.",
         "answer_line": "Exhale on bridge, inhale at release",
         "distractors": {
@@ -386,7 +395,8 @@
           "trap": [
             "Hold breath to brace core"
           ]
-        }
+        },
+        "id": "1b2712e0"
       }
     ],
     "safety_considerations": "When practicing side control escapes, controlled application of pressure is essential to prevent injury to both training partners. The top player should apply steady, progressive pressure rather than explosive dropping weight, as sudden compression can cause rib injuries, breathing difficulties, or sternum contusions for the bottom player. The bottom player must communicate immediately by tapping or verbally signaling if pressure becomes painful or breathing is compromised beyond their tolerance. When executing bridges, ensure adequate mat space exists and be aware of nearby training pairs to avoid collisions during explosive movements. Hip escape movements should be controlled, especially when training with newer practitioners, to prevent knee or hip strain from unexpected directional forces. Build tolerance to pressure gradually over weeks rather than immediately drilling under maximum pressure. Both partners should maintain constant awareness of the other's safety and be prepared to release pressure or pause the drill at any sign of distress.",

@@ -50,7 +50,7 @@ description: "Master defending the armbar from knee on belly. Recognition cues, 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the single most effective way to prevent the armbar from knee on belly before it begins?",
+      "name": "Knee on Belly: how do you best stop the armbar before it starts?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Avoid extending your arm to push against the opponent's knee. The armbar from knee on belly relies entirely on the bottom player's pushing reaction as its entry point. Instead, address the knee pressure through hip escape mechanics — shrimp your hips away while framing on the opponent's hip bone with your near forearm, keeping elbows tight to your body. This creates space without exposing an isolated arm for the attacker to capture."
@@ -58,7 +58,7 @@ description: "Master defending the armbar from knee on belly. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "Why is it critical to tap early when caught in a fully locked armbar from knee on belly?",
+      "name": "Locked armbar from Knee on Belly: what risk makes you tap early?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The elbow joint provides very little tactile warning before structural failure. Unlike chokes where you may feel gradually increasing pressure, the elbow can transition from uncomfortable but manageable to ligament tear in a fraction of a second, especially when the attacker has tight hips and good knee squeeze. The rapid entry speed of this particular armbar means the attacker may have maximum leverage before you realize escape is impossible. Tapping early preserves your training longevity — elbow ligament injuries take 4-12 weeks minimum to heal and may require surgery."
@@ -66,7 +66,7 @@ description: "Master defending the armbar from knee on belly. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "Your arm is captured and their leg is swinging over your head from knee on belly — response?",
+      "name": "Knee on Belly, arm captured and their leg swings over: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your immediate priority is to sit up and turn toward the attacker before their leg completes the arc over your head. Use your free hand to post on the mat and drive your body upward and toward the attacker's hip. If you can get your captured elbow past their hip line before they sit back, the armbar cannot be finished. This window is extremely brief — typically less than one second — so the response must be reflexive rather than deliberative. If the leg clears your head and they begin sitting back, transition immediately to clasping your hands."
@@ -74,7 +74,7 @@ description: "Master defending the armbar from knee on belly. Recognition cues, 
     },
     {
       "@type": "Question",
-      "name": "When is bridging toward the attacker a safe escape option versus a dangerous one?",
+      "name": "Armbar from Knee on Belly: when is bridging toward them safe?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Bridging toward the attacker is safe when there is visible space between the attacker's hips and your shoulder — this gap means they have not fully secured the lever position and your bridge can collapse their structure. Bridging is dangerous when the attacker's hips are tight against your shoulder with knees squeezed and your arm nearly extended, because the bridge drives your shoulder into their hips and can actually accelerate the extension. The decision point is simple: if you can see or feel space at the hip-to-shoulder junction, bridge immediately. If their hips are sealed against you, clasp and turn instead."

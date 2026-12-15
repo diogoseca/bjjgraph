@@ -74,7 +74,7 @@ description: "Complete guide to executing the belly down armbar transition. Step
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "When is the optimal moment to initiate the belly down armbar transition?",
+      "name": "Belly-Down Armbar transition: when do you start it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The optimal moment is the instant you feel the opponent's hip bridge and shoulder rotation beginning, before their full body commits to the roll. Anticipating the roll allows you to follow smoothly rather than chase. If you wait until they are already halfway through the rotation, you will likely lose grip contact or arrive at the belly-down position with compromised control."
@@ -82,7 +82,7 @@ description: "Complete guide to executing the belly down armbar transition. Step
     },
     {
       "@type": "Question",
-      "name": "What grip configuration must be maintained throughout the entire belly-down transition?",
+      "name": "Belly-Down Armbar transition: which grip must you keep the whole time?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A two-handed wrist control where both hands lock around the opponent's wrist with thumbs wrapping the bone. For maximum security, use a figure-four grip where one hand controls the wrist and the other grips your own wrist to reinforce. The grip must never be released or loosened during any phase of the transition, as even momentary slack allows arm extraction."
@@ -90,7 +90,7 @@ description: "Complete guide to executing the belly down armbar transition. Step
     },
     {
       "@type": "Question",
-      "name": "What is the critical hip movement that enables you to follow the opponent's roll successfully?",
+      "name": "Belly-down armbar, they roll: what hip movement lets you follow?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your hips must rotate in the same direction and at the same speed as the opponent's shoulder. Think of your hip as attached to their shoulder by a short rope. As they turn, you pivot on your base hip to track their rotation, maintaining constant contact pressure. The hip leads the transition while your upper body follows, keeping the entire kinetic chain connected through the hip-to-shoulder point."
@@ -98,7 +98,7 @@ description: "Complete guide to executing the belly down armbar transition. Step
     },
     {
       "@type": "Question",
-      "name": "They clasp their hands to block arm extension in the belly-down armbar: how do you break it?",
+      "name": "Belly-Down Armbar, they clasp their hands: how do you break the clasp?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Wedge your knee between their forearms at the clasped point and use a prying motion to separate their hands. If the clasp is too strong, switch to a wrist lock threat by rotating the trapped wrist laterally, which forces them to release the defensive clasp to protect the smaller joint. You can also wait in the belly-down position with heavy pressure until fatigue forces them to release."
@@ -106,7 +106,7 @@ description: "Complete guide to executing the belly down armbar transition. Step
     },
     {
       "@type": "Question",
-      "name": "What direction should force be applied when finishing the belly-down armbar?",
+      "name": "Belly-Down Armbar finish: in what direction do you apply force?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Force should be directed in two simultaneous vectors: your hips drive downward toward the mat while your hands pull the wrist toward your chest. The mat provides the backstop against the opponent's body, and gravity assists both vectors. Your back arches slightly to increase the distance between your hips and hands, maximizing the lever arm across the elbow joint."
