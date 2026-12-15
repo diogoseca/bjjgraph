@@ -27123,6 +27123,98 @@ dev's text stays this file's untouched prefix:
 
 **Then, the same evening: practice-card-frame:191 out of this PR, by the orchestrator's order.** Its fix is its own PR (v1.400.2, seat practiceux), which this belt takes by merging dev. So 30b70442d and c02620f34 are reverted in d032a6b5b: the spec is dev's byte for byte and `_unframe` is dev's again. The round's findings went to that seat through the orchestrator: under the slow profile (CPU 5x, decks +1.5 s) test 2 was red 10 of 10 on dev be49ca270's app and on the belt's alike, at "no text before the ask" (the 3 s lifter lifts the frame onto the card's own "Loading N cards…" before the first ask); with that claim bounded to the frame's 3 s, the belt's app was red 6 of 6 at "the card holds the focus" (a lift by the lifter before the deck lands gives no focus; dev's `_unframe` is the same code). FIGURES on a clean build of d032a6b5b (check_payload_budget.py exit 0; neural/dist and both served app dirs emptied, the served wire equal to neural/dist): eager 397,687 B gzip (+4 B on the delta cap's baseline 397,683, cap +5,000; 2,313 B under 400,000), eager raw 1,520,318 B; deferred 591,901 B at its ceiling; first-hand core 417,083 B. RUNS on that build, under the build lock: practice-card-frame (dev's spec) 9 of 9; practice-card-over, practice-page, master-list, practice-reader-fixes and practice-drawer 100 of 100; payload-first-hand 1 of 1; `npm run test:units` 2,255 of 2,255.
 
+## v1.401.2 — A study earns no coin: Tap and Carry On waits for the next Normal staging, a coin tied to a challenge for the next real roll (OFF6; 14–15 Dec 2026)
+
+**The fault** (found by OFF5, the opponent-Off tests, PR #531). A study (Settings' Opponent at Off, `_studyRoll`) keeps the
+roll's beats from the challenge engine (NG_STUDY_UNCOUNTED, OFF1), but `roll_staged` counts in a study (the Roam challenge is a
+staged roll anywhere). The coin Tap and Carry On is a sequence in the engine (`ngRewardChanges`): a lost `roll_end` arms
+`afterLoss`, and the next `roll_staged` pays it. So a Normal roll lost in a defender's seat, then Opponent set to Off and a roll
+staged from the map, paid the coin during the study (measured 14 Dec: `_studyRoll` true, then roll_staged, then coin_earned
+tap-and-carry-on, stored in `coins`). In Off alone, a lost belt test (a belt test always plays the opponent) armed it the same way.
+**The second fault, the independent reader's H1 on the first fix:** the coins tied to a challenge (Houdini, Pulled Guard Again,
+Oss and Found) are paid on any beat once their challenge is done, and `sheet_opened` counts in a study, so twelve videos in a
+study paid Oss and Found; a coin whose challenge was done but never paid was paid on a study's first counted beat, and a snapshot
+(`_refreshChallengeEvidence`, which does not pass through `fx`) could pay one mid-study. Ruled 15 Dec: nothing pays a coin on a
+beat marked study; every coin waits for the next real roll's beat, with no new stored key and nothing lost.
+
+**The fix.** `noteChallenges`, the one funnel `fx` and the snapshot share, marks every beat while `_studyRoll` is latched
+(`study: true`; the logged beat keeps its own props). On a marked beat `ngRewardChanges` pays no coin of any kind. A coin tied to
+a challenge is read from the challenge state on every call, so it is paid on the first beat without the mark, once: the next real
+roll's first beat (`_studyRoll` stays latched until a roll starts; closing a study does not clear it), or a later load's snapshot
+taken before any study starts. The event coins fire on beats a study never sends. Tap and Carry On keeps its own term: a marked
+`roll_staged` neither pays nor clears `afterLoss`, and a study never clears it either (its `roll_end` never reaches the engine),
+so the coin waits for the next roll staged with the opponent on, played or not (pressing a place on the map stages one). New roll
+(`startRoll`) and a belt test (`startBeltTest`) send no `roll_staged`: such a roll pays nothing, and its `roll_end` re-arms the coin
+on a loss and clears it unpaid otherwise, as before OFF6 (the reader's L2 and L3: the first wording said "the next real roll, a
+belt test included"). Left as it was and noted at `stageRollAt` (L4): a staging the ruleset refuses still sends `roll_staged` under
+the board's previous roll. No stored key changes: `afterLoss` lives in `_challengeRuntime`, which is not stored; no list of owed
+coins is kept; `coins` keeps its shape (a coin paid late carries the paying beat's technique as `context`, which no surface shows).
+
+**Pinned.** tests/study_no_coins.test.mjs (the app's own `fx` and `noteChallenges` with the engine and the catalogue loaded):
+test 1, both sequences across a lost roll, a study and the next Normal staging; test 2, a study's beats and a mid-study snapshot
+pay neither Houdini (done before, never paid) nor Oss and Found (twelve videos in the study), and the next real roll's first beat
+pays both, once. e2e/journeys/off-no-coins.spec.ts (the lost roll in a defender's seat, a study staged from the map, then Normal;
+its own file, so PR #531's helpers in opponent-off.spec.ts are not declared twice when both land). Mutants, each alone, the bundle
+rebuilt for the journey, against a green run (15 Dec): Tap and Carry On's `!study` term removed -> the unit and the journey at "the
+armed coin waits" / "the next Normal staging" (the skip still stops the payment; the coin is lost); a study's `roll_staged`
+clearing `afterLoss` -> the same; the skip of every coin removed -> the unit's test 2 at "a study: no coin (Houdini, ...)", the
+journey green (recorded); the mark put back in `fx` only -> test 2 at "a study's snapshot: no coin"; no mark -> both files at "no
+coin"; dev's code -> both. "commit" dropped from NG_STUDY_UNCOUNTED is now green in study_no_coins (the skip covers Research
+Position too) and red in tests/study_uncounted.test.mjs test 1. Synced with dev v1.401.0 (the belt, PR #530) first; the belt
+touches no coin path.
+
+## v1.401.3 — The practice card's frame spec reads up to the first ask, and a late deck no longer takes the keys from the card on the page (FRAME191, 14 Dec 2026)
+
+`e2e/journeys/practice-card-frame.spec.ts` test 2 ("a new player…") went red on CI three times on PRs that changed no app
+code: #529 once, #531 twice, all in shard 3. Crossing app × spec found two causes. Both happen on a new player's late swap
+(`_practiceValueLanded`, round 2's M1). The value is priced after the first card is drawn, and the page, untouched, then opens
+the priced plan's first place, whose deck is often still on its way.
+
+- **Test timing** (#529, #531's first run: "no text before the ask, and no wait lifted before it"). The read took every reading
+  up to the poll's success. When the poll first looked after the swap, the swap's "Loading 4 cards…" (drawn after the first
+  ask, the frame long lifted) read as an early lift. The text read now stops at the first ask, as the spec's header always
+  said; the boxes are still read through the whole log. Test 2 reads its focus in the batch the frame lifts in, and presses
+  Space once the page has settled (the value priced and taken, the card drawn). Before, a Space between the swap and its card
+  reached no card.
+- **An app race** (#531's second run: "Space: the answer", 0 shown). Row ids are positions (`"s0"`), so the redrawn first row
+  has the old row's id. A chunk landing after the swap ran the old, detached row's deck callback: its `build` registered
+  `_miniReg["s0"]` over the card on the page, and Space, ⏎ and ← → (`_focusedMini`) acted on a card off the page. A keyboard
+  player on a slow network met it too; touch did not (the bar's buttons are the card's own). The callback now returns for a
+  row out of the document. The sheet is never moved, so such a row never comes back, and the row that replaced it asks for
+  the same chunk and draws it. New test 4 pins it. No stored data is touched.
+
+**Classification.** An instrumented copy of test 2 ran 8 times on CI (run 49393524204, a throwaway branch). All 8 were green
+and none swapped: the value landed after Space there, which ends the swap. Locally, holding the poll until the swap
+reproduced the first cause 8 of 8 with CI's record ("Other cards / Armbar from Armbar Control … Loading", the frame lifted).
+Delaying the first deck chunk the page asked for (1.5 to 2 s) reproduced the second cause 8 of 8 whenever Space came after
+that chunk landed, and 0 of 4 when Space came before it. Test 4 holds exactly the first card's chunk.
+
+**Proof.** A scratch copy of the spec (never committed) held `landed`'s poll until the swap. Under it the old read was red
+8 of 8, and the new read was green 30 of 30 with Chromium's CPU slowed 4x. At full speed the file ran 5 times over (20 of 20)
+and test 4 alone 10 of 10. Mutants, each red where named, 3 of 3:
+- S (the guard removed) → 4;
+- F3 (the lift without its loading test) → 2;
+- F4 (no focus at the lift) → 2.
+
+**The independent reader (MERGE AFTER FIXES; the app change judged correct and minimal).**
+- M1: test 4 now asserts that the swapped card keeps the replaced row's id. That id is content's choice, and without it S
+  has nothing to act on.
+- L1: test 1 reads the cloze's focus as the frame lifts. F4 now turns both tests red 3 of 3; test 1 was 2 of 3.
+- L2: the read before the ask checks the bar's wait too. Mutant B (the bar's wait lifted once the planner is in) is red 3 of 3
+  in tests 1 and 2, and green 6 of 6 under the read before.
+- L4, recorded as a non-kill: in multiple-choice mode the replaced row's late `render()` also spent the page's choices block.
+  The guard stops that too, but test 4 answers in classic mode.
+- After these changes the file ran 20 of 20, and the slow profile 30 of 30 again. The version moved to v1.401.3 (the belt PR
+  took v1.401.0).
+
+**study-story.spec.ts:26 red once on this PR's CI (a5bd18505), not this PR's.** "the corridor is drawn in Master the game"
+(`openCorridor`): the press measured on the row opened nothing.
+- An instrumented bundle counted the session row's deck callback, with the guard in and out, at full speed and at 4x CPU. In
+  20 study-story runs the callback ran 0 times, while a control (test 4) saw its one detached callback.
+- The likely cause is v1.401.0's guest belt line (`_placeBeltLine`). A belt reading landing late places the line under the
+  row and lifts the row between `clickByMouse`'s measurement and its press.
+- The next head was green on every shard.
+
 ## v1.401.4 — The reader's Lows on #530 (R1-R3) and the account row under the card (R4)
 
 The independent reader's re-check of aefc28853 (MERGE; three Lows) and one finding on the v1.401.0 preview, each pinned red first on dev v1.401.0's build and by a named mutant (built into the bundle, the served sha256 checked, run, restored with cmp). R1: Enter on the goal slab left the account menu open over Master the game's card (no pointerdown, so `_acctMenuAway` never ran); `_goalPress` shuts it (account-menu.spec.ts claim 9; R1m). R3: the cog had `aria-haspopup="menu"` and no `aria-expanded`, and closing the menu by a key sent focus to the badge whatever opened it; both openers say open or shut and focus goes back to the opener (claim 10; R3b). R2: zoomed out (`_lodK` under 0.5) a hovered pair is named by the single label, which never asked the map player to step out; it does now (`onYou`, belt-avatar.spec.ts claim 8; R2a). Two faults of v1.401.0's own step-aside came with it. The test read the controls' boxes, which drop the player once it fades, so while frames ran it flickered (out and back every 0.2-0.3 s; claim 7 "every frame"; R2b): it reads the corner's own box (`_nameBlocks().you`). And the yield was written before the draw that decides it, so on the bare map, asleep once the mouse rests, it never came (claim 8; R2c): `_paintMapYield` follows `draw()`. R4: `[data-practice-page] button { min-height: 44px }` reached the foot, so with the card open "Log in" grew 16 -> 44 px (text 14 px lower, box to 909.5 of 900) and the cog 34 -> 44; the you row keeps its rest sizes, as the lab's does (`min-height: 0`, its link 36x16 at 865.5 in both states, read as a client) (claim 11; R4m). A 390x631 phone shows no account row under the card. FIGURES (clean build): eager 397,892 B gzip (+209 on 397,683; 2,108 under 400,000), neural.js 825,894 -> 826,685 B, neural.css 67,918 -> 67,967 B; deferred 591,901 B unchanged; first-hand core 417,293 B (+210; 5,916 under 423,209). RUNS on that build: account-menu and belt-avatar 27 of 27; 14 nearby files (hover-lights, map-names, seat-star, known-move-seal, map-press-closes-page, save-lines, foot-wait-press, practice-map-press, master-list, sidebar, belt-sheet, guest-join, pane-law, live-roll-drawer-press) 242 of 242; payload-first-hand 1 of 1; `npm run test:units` 2,254 of 2,255 (verify_clips' deadline case red once under load, 3 of 3 alone; untouched here).
