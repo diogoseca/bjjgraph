@@ -27162,3 +27162,55 @@ journey green (recorded); the mark put back in `fx` only -> test 2 at "a study's
 coin"; dev's code -> both. "commit" dropped from NG_STUDY_UNCOUNTED is now green in study_no_coins (the skip covers Research
 Position too) and red in tests/study_uncounted.test.mjs test 1. Synced with dev v1.401.0 (the belt, PR #530) first; the belt
 touches no coin path.
+
+## v1.401.3 — The practice card's frame spec reads up to the first ask, and a late deck no longer takes the keys from the card on the page (FRAME191, 14 Dec 2026)
+
+`e2e/journeys/practice-card-frame.spec.ts` test 2 ("a new player…") went red on CI three times on PRs that changed no app
+code: #529 once, #531 twice, all in shard 3. Crossing app × spec found two causes. Both happen on a new player's late swap
+(`_practiceValueLanded`, round 2's M1). The value is priced after the first card is drawn, and the page, untouched, then opens
+the priced plan's first place, whose deck is often still on its way.
+
+- **Test timing** (#529, #531's first run: "no text before the ask, and no wait lifted before it"). The read took every reading
+  up to the poll's success. When the poll first looked after the swap, the swap's "Loading 4 cards…" (drawn after the first
+  ask, the frame long lifted) read as an early lift. The text read now stops at the first ask, as the spec's header always
+  said; the boxes are still read through the whole log. Test 2 reads its focus in the batch the frame lifts in, and presses
+  Space once the page has settled (the value priced and taken, the card drawn). Before, a Space between the swap and its card
+  reached no card.
+- **An app race** (#531's second run: "Space: the answer", 0 shown). Row ids are positions (`"s0"`), so the redrawn first row
+  has the old row's id. A chunk landing after the swap ran the old, detached row's deck callback: its `build` registered
+  `_miniReg["s0"]` over the card on the page, and Space, ⏎ and ← → (`_focusedMini`) acted on a card off the page. A keyboard
+  player on a slow network met it too; touch did not (the bar's buttons are the card's own). The callback now returns for a
+  row out of the document. The sheet is never moved, so such a row never comes back, and the row that replaced it asks for
+  the same chunk and draws it. New test 4 pins it. No stored data is touched.
+
+**Classification.** An instrumented copy of test 2 ran 8 times on CI (run 49393524204, a throwaway branch). All 8 were green
+and none swapped: the value landed after Space there, which ends the swap. Locally, holding the poll until the swap
+reproduced the first cause 8 of 8 with CI's record ("Other cards / Armbar from Armbar Control … Loading", the frame lifted).
+Delaying the first deck chunk the page asked for (1.5 to 2 s) reproduced the second cause 8 of 8 whenever Space came after
+that chunk landed, and 0 of 4 when Space came before it. Test 4 holds exactly the first card's chunk.
+
+**Proof.** A scratch copy of the spec (never committed) held `landed`'s poll until the swap. Under it the old read was red
+8 of 8, and the new read was green 30 of 30 with Chromium's CPU slowed 4x. At full speed the file ran 5 times over (20 of 20)
+and test 4 alone 10 of 10. Mutants, each red where named, 3 of 3:
+- S (the guard removed) → 4;
+- F3 (the lift without its loading test) → 2;
+- F4 (no focus at the lift) → 2.
+
+**The independent reader (MERGE AFTER FIXES; the app change judged correct and minimal).**
+- M1: test 4 now asserts that the swapped card keeps the replaced row's id. That id is content's choice, and without it S
+  has nothing to act on.
+- L1: test 1 reads the cloze's focus as the frame lifts. F4 now turns both tests red 3 of 3; test 1 was 2 of 3.
+- L2: the read before the ask checks the bar's wait too. Mutant B (the bar's wait lifted once the planner is in) is red 3 of 3
+  in tests 1 and 2, and green 6 of 6 under the read before.
+- L4, recorded as a non-kill: in multiple-choice mode the replaced row's late `render()` also spent the page's choices block.
+  The guard stops that too, but test 4 answers in classic mode.
+- After these changes the file ran 20 of 20, and the slow profile 30 of 30 again. The version moved to v1.401.3 (the belt PR
+  took v1.401.0).
+
+**study-story.spec.ts:26 red once on this PR's CI (a5bd18505), not this PR's.** "the corridor is drawn in Master the game"
+(`openCorridor`): the press measured on the row opened nothing.
+- An instrumented bundle counted the session row's deck callback, with the guard in and out, at full speed and at 4x CPU. In
+  20 study-story runs the callback ran 0 times, while a control (test 4) saw its one detached callback.
+- The likely cause is v1.401.0's guest belt line (`_placeBeltLine`). A belt reading landing late places the line under the
+  row and lifts the row between `clickByMouse`'s measurement and its press.
+- The next head was green on every shard.
