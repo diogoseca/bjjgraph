@@ -24,6 +24,24 @@ import { journey } from "../dsl";
  * move completes "Execute a move") -> "a new guest's first study move" red (OFF1-R2); `tensionSweep`'s study branch removed (a move rolls
  * dice in Off) -> "every move lands" red; rollFromPosition's latch set to false (a staged roll plays the opponent) -> "a roll
  * staged from the map" red; the belt-test exemption removed from that latch (a capstone at skill 0) -> "a belt test" red.
+ * OFF5 (14 Dec 2026, the rules OFF1's reader left unpinned; spec only). Each claim has a Normal control in this file, and each named
+ * mutant was applied alone to a scratch copy of app.src.jsx (never committed), the bundle rebuilt, against a green baseline:
+ *  6. an escape picked in a defender's seat staged from the map lands at its own landing, with no `escape` draw and no tap-out
+ *     (`enterDefense`'s pick). The control: the same seat and rig in Normal tap out. MUTANT the study's term removed
+ *     (`if (this.rng("escape") < chance)`) -> "the escape landed" red at 1440 and 390;
+ *  7. a study's moves write nothing to the weak-spots ledger (`_noteFlow`, whose one caller is `resolve`). The control: one Normal
+ *     move writes one row. MUTANTS `_studyLand` calling `_noteFlow(act, true)`, and a study routed through `resolve(opt, true)` ->
+ *     both "the ledger is as it was" red. A move is read from a position: `_noteFlow` skips other seats, so the first form of this
+ *     test (a submission's entry and finish) let the first mutant SURVIVE;
+ *  8. at the moment the Off test reads the win bar away, Normal shows it, and it gets the state's Win % (1440). MUTANTS the bar away
+ *     in every mode (legend writer) -> "the win bar is not away" red; Normal's Win % never painted (`_paintWinThermometer` returning
+ *     for a roll) -> "the bar gets the state's Win %" red. NOT NEW COVERAGE for Normal: the first mutant is also red in
+ *     sidebar.spec.ts ("on a phone, a left swipe closes the drawer") and land-layers.spec.ts ("... strands nobody"), the second in
+ *     choice-value.spec.ts; what this adds is the control for test 2's "the win bar is away". At 390x631 Normal has the bar away at
+ *     that moment too (WINBAR1, the phone's column), so test 2's "away" at 390 cannot tell a study from a roll: recorded, unchanged.
+ * The drawer's roll count (a closed study is never counted) is tests/study_uncounted.test.mjs's test 4, a unit.
+ * NOT PINNED, a finding (reports/escapekey.md, OFF5): a study can earn the coin Tap and Carry On after a lost Normal roll (the
+ * engine pays it on the next `roll_staged`, a beat a study counts). No test pins that fault; the fix is the owner's call.
  */
 
 const CURRICULUM = JSON.parse(readFileSync(resolve(__dirname, "../../source/public/static/neural/curriculum.json"), "utf8"));
@@ -61,6 +79,34 @@ const dealt = (page: Page, kind: "transitions" | "submissions") => page.evaluate
 
 const beatsSince = (page: Page, n: number) => page.evaluate((k) => ((window as any).__neural.beats || []).slice(k).map((b: any) => b.beat), n);
 const beatCount = (page: Page) => page.evaluate(() => ((window as any).__neural.beats || []).length);
+
+// OFF5: a defender's seat, staged from the map as a player stages one (`stageRollAt`, the map's own entry), in a submission whose
+// escapes all land outside a submission. Returns what the seat dealt, read from the app (`_optList`, `choiceLabel`, and the landing
+// the pick itself computes, `canonicalState(res, destinationRole)`), never recomputed here.
+const SUB = "Loop Choke from Half Guard";
+async function defenderSeat(page: Page, j: ReturnType<typeof journey>) {
+  await W(page)((t) => {
+    const a = (window as any).__neural, i = a.nodes.findIndex((n: any) => n.ty === "submissions" && n.t === t);
+    if (i < 0) throw new Error("not on the wire: " + t);
+    const fr = String(a.nodes[i].fromRole || "").toLowerCase();
+    a.stageRollAt(i, fr === "top" ? "bottom" : "top");
+  }, SUB);
+  for (let i = 0; i < 12 && !(await W(page)(() => (window as any).__neural._defendSub != null)); i++) await j.advance(1000);
+  return W(page)(() => {
+    const a = (window as any).__neural, list = a._optList || [];
+    const out = list.map((o: any) => ({ o, at: a.canonicalState(o.res, o.destinationRole) })).find((x: any) => !a.submissionNode(a.nodes[x.at]));
+    return { study: a._studyRoll, sub: a._defendSub != null ? a.nodes[a._defendSub].t : null, n: list.length,
+      escapes: list.length > 0 && list.every((o: any) => o.action === "escape"), label: out ? a.choiceLabel(out.o) : null, landed: out ? out.at : null };
+  });
+}
+// an escape card's own press, by its execute button's name (the four escapes share their card's data-tech, the submission's name).
+// The button's label is the name, a period, then the card's figures (painted later), so the name is matched as that prefix.
+const escapeSel = (label: string) => `[data-choice-action="escape"] [data-choice-execute][aria-label^="${label.replace(/"/g, '\\"')}."] .ng-choice-title-button`;
+async function pressEscape(page: Page, j: ReturnType<typeof journey>, label: string, touch: boolean) {
+  await expect(page.locator(escapeSel(label)), `premise: one escape card is named ${label}`).toHaveCount(1);
+  await press(page, j, escapeSel(label), touch, "Escape: " + label);
+}
+const flowRead = (page: Page) => page.evaluate(() => { const a = (window as any).__neural; return { ver: a._flowVer || 0, flow: JSON.stringify(a.flow || {}) }; });
 
 for (const [w, h, touch] of [[1440, 900, false], [390, 631, true]] as [number, number, boolean][])
   test.describe(`${w}x${h}`, () => {
@@ -207,7 +253,106 @@ for (const [w, h, touch] of [[1440, 900, false], [390, 631, true]] as [number, n
       expect(seen).toContain("study_land");
       expect([s.study, s.ai], "a staged roll in Off is a study").toEqual([true, 0]);
     });
+
+    // OFF5 rule 1 (app.src.jsx `enterDefense`'s pick: `if (this._studyRoll || this.rng("escape") < chance)`). The escape is rigged
+    // to fail (0.999, above any escape's chance): the Normal control below taps out on it, so a study that drew would tap out here.
+    test(`at ${w}x${h}: OFF5: Off: an escape picked in a defender's seat staged from the map lands, with no dice and no tap-out`, async ({ page }) => {
+      const j = journey(page);
+      await j.boot("/", { initialState: OFF });
+      await j.land("Mount Top");
+      const s = await defenderSeat(page, j);
+      expect({ study: s.study, sub: s.sub, escapes: s.escapes }, "premise: a study, in the submission's defense, its escapes dealt").toEqual({ study: true, sub: SUB, escapes: true });
+      expect(s.label, "premise: an escape that lands outside a submission").not.toBeNull();
+      await j.rig("escape", [0.999]);
+      const n = await beatCount(page);
+      await pressEscape(page, j, s.label!, touch);
+      await j.nextHand(20000);
+      const seen = await beatsSince(page, n);
+      expect(seen, "the escape landed").toContain("escape");
+      for (const b of ["roll_end", "defeat_drain", "ladder_down", "roll_archived", ...OPPONENT_BEATS]) expect(seen, `no ${b}: no tap-out, no opponent`).not.toContain(b);
+      const st = await W(page)(() => { const a = (window as any).__neural; return { at: a.currentPos, study: a._studyRoll, defending: a._defendSub != null, left: ((a._rig || {}).escape || []).length }; });
+      expect(st, "on the escape's own landing, still the same study, out of the defense, and the rigged dice never drawn").toEqual({ at: s.landed, study: true, defending: false, left: 1 });
+    });
   });
+
+// OFF5 rule 3 (app.src.jsx, the legend's writer: `bar.toggleAttribute("data-away", !!this._studyRoll || !alone && ...)`, and
+// `_paintWinThermometer`, which names the bar's Win %). The Off test above reads the bar away at this moment (land, then 200 ms); here
+// Normal, at the same moment, has it shown, so that "away" is the study's, and Normal's bar gets the state's Win %. 1440 only: at
+// 390x631 Normal has the bar away at that moment too (WINBAR1: under the phone's column), so the Off test's "away" there cannot tell
+// a study from a roll. Recorded, not changed: that phone assertion is not evidence of the latch.
+test("OFF5: Normal control: at the moment Off has the win bar away, Normal shows it, and it gets the state's Win %", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  const j = journey(page);
+  await j.boot("/");
+  await j.land("Mount Top");
+  expect(await W(page)(() => (window as any).__neural._studyRoll), "premise: a Normal roll").toBe(false);
+  await j.advance(200);
+  const bar = page.locator(".ng-winbar");
+  expect(await bar.getAttribute("data-away"), "the win bar is not away").toBeNull();
+  await expect(bar, "and it shows").toBeVisible();
+  await expect.poll(async () => { await j.advance(500); return page.locator(".ng-winbar [data-legend-win]").getAttribute("data-win-chance"); },
+    { message: "the bar gets the state's Win %", timeout: 30000 }).toMatch(/%/);
+});
+
+// OFF5 rule 1's control: the same seat and the same rigged escape in Normal tap out, so the rig bites.
+test("OFF5: Normal control: in a defender's seat staged from the map, the rigged escape taps out", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  const j = journey(page);
+  await j.boot("/");
+  await j.land("Mount Top");
+  const s = await defenderSeat(page, j);
+  expect({ study: s.study, sub: s.sub, escapes: s.escapes }, "premise: a Normal roll, in the submission's defense").toEqual({ study: false, sub: SUB, escapes: true });
+  await j.rig("escape", [0.999]);
+  const n = await beatCount(page);
+  await pressEscape(page, j, s.label!, false);
+  await j.advanceUntil("roll_end", 16000);
+  const ends = await page.evaluate((k) => ((window as any).__neural.beats || []).slice(k).filter((b: any) => b.beat === "roll_end").map((b: any) => b.outcome), n);
+  expect(ends, "tapped: the roll is lost").toEqual(["lose"]);
+  expect(await beatsSince(page, n), "no escape").not.toContain("escape");
+});
+
+// OFF5 rule 2: nothing reaches the weak-spots ledger in a study. Its one writer is `resolve` (app.src.jsx `_noteFlow`, called from
+// `resolve` only); a study's moves and its finish go through `_studyLand` instead, which never calls it. `_noteFlow` itself skips a
+// seat that is not a position (a submission's finish writes nothing in either mode), so the claim is read on moves made from a
+// position. The control: one Normal move from Mount writes one row.
+test("OFF5: Normal control: a move rolled in Normal writes its exchange to the weak-spots ledger", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  const j = journey(page);
+  await j.boot("/");
+  await j.land("Mount Top");
+  const move = (await dealt(page, "transitions"))!;
+  expect(move, "premise: a transition is dealt at Mount, top").not.toBeNull();
+  const f0 = await flowRead(page);
+  await j.rig("resolve", [0.001]);
+  await j.rig("outcome", [0.001]);
+  await press(page, j, `[data-tech="${move.t}"] .ng-choice-title-button`, false, "Choose " + move.t);
+  await j.nextHand(20000);
+  const f1 = await flowRead(page);
+  expect(f1.ver - f0.ver, "one exchange, one ledger write").toBe(1);
+  expect(f1.flow, "the ledger changed").not.toBe(f0.flow);
+});
+
+test("OFF5: Off: a study's moves write nothing to the weak-spots ledger", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  const j = journey(page);
+  await j.boot("/", { initialState: OFF });
+  await j.land("Mount Top");
+  const f0 = await flowRead(page);
+  // two moves from a position (the ledger keeps a row per position and move: `_noteFlow` skips any other seat), each rigged to
+  // miss, as the Normal control above would write
+  const start = await beatCount(page);
+  for (let i = 0; i < 2; i++) {
+    const move = (await dealt(page, "transitions"))!;
+    expect(move, `premise: move ${i + 1}, a transition is dealt`).not.toBeNull();
+    expect(await W(page)(() => { const a = (window as any).__neural; return a.nodes[a.currentPos]?.ty; }), `premise: move ${i + 1} is made from a position`).toBe("positions");
+    await j.rig("resolve", [0.999]);
+    await j.rig("outcome", [0.999]);
+    await press(page, j, `[data-tech="${move.t}"] .ng-choice-title-button`, false, "Choose " + move.t);
+    await j.nextHand(20000);
+  }
+  expect(await flowRead(page), "the ledger is as it was").toEqual(f0);
+  expect((await beatsSince(page, start)).filter((b) => b === "study_land"), "and both moves were the study's landings").toHaveLength(2);
+});
 
 test("Off: a belt test plays the opponent at a sampled skill, whatever the setting", async ({ page }) => {
   const prep: Record<string, number> = {}, units: Record<string, any> = {};
