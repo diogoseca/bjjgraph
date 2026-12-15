@@ -8,7 +8,6 @@ Disallow: /l/
 Disallow: /l.html
 Disallow: /l-manifest.json
 Disallow: /unsubscribe
-Disallow: /ping
 Allow: /
 
 # Search/retrieval agents share these rules, including the exclusions above.
@@ -25,7 +24,6 @@ Disallow: /l/
 Disallow: /l.html
 Disallow: /l-manifest.json
 Disallow: /unsubscribe
-Disallow: /ping
 Allow: /
 
 Sitemap: https://bjjgraph.org/sitemap.xml

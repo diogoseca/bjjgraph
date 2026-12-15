@@ -13977,6 +13977,42 @@ class Component extends DCLogic {
     head.style.cssText = "font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#7ee0a8;";
     head.innerHTML = 'Shared with you · <span data-shared-count="' + inc.ids.length + '">' + inc.ids.length + ' technique' + (inc.ids.length === 1 ? "" : "s") + '</span>';
     box.appendChild(head);
+    // THE CLASS'S ACTIONS SIT UNDER ITS TITLE, ABOVE ITS TECHNIQUES (GALLERY2, v1.401.1; SCREENS1's finding 1). They closed the
+    // block, after every technique, so where Save landed grew with the class: at 390x631 (a tenth of real phones are that short
+    // or shorter) a stranger's 5-technique class, opened from "Class ▸", drew Save at y 523-551 under the drawer's two-tier foot
+    // (`.ng-acctwrap`, 512-631), and 0 px of it could be pressed until the list was scrolled. A scroll on open cannot hold it:
+    // `renderExplorer` rebuilds the list from scroll 0 on every re-render. Under the title, Save sits ~24 px below the block's top
+    // whatever the class's size (y ~370 on that phone). "Not for me" keeps its own row at the block's foot, further from Save
+    // than ever. Pinned by e2e/journeys/share-save-reach.spec.ts.
+    const acts = document.createElement("div");
+    acts.style.cssText = "display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:9px 0 4px;";
+    // RE-LIGHT. Every other focus source in the app can be lit again (a System from its row, a
+    // list from its row); the received set had no way back, so once the fog cleared — which the
+    // pane's own close does, by design — the recipient had permanently lost the one visual that
+    // made the link worth opening. Reuses the same setFocusIdxSet path via focusList().
+    const light = document.createElement("button");
+    light.type = "button";
+    light.setAttribute("data-shared-relight", "1");
+    light.textContent = this._listFocusId === "__shared" ? "◉ On graph" : "Show on graph";
+    light.title = "Light these techniques on the graph again";
+    light.style.cssText = "flex:none;pointer-events:auto;cursor:pointer;font-family:inherit;font-size:11px;font-weight:700;padding:7px 10px;border-radius:8px;border:1px solid rgba(150,170,210," + (this._listFocusId === "__shared" ? ".5" : ".28") + ");background:rgba(255,255,255," + (this._listFocusId === "__shared" ? ".09" : ".04") + ");color:#c4cde0;";
+    light.addEventListener("click", () => this.focusList("__shared"));
+    acts.appendChild(light);
+    const drill = document.createElement("button");
+    drill.type = "button";
+    drill.setAttribute("data-shared-drill", "1");
+    drill.textContent = "Drill these";
+    drill.style.cssText = "flex:1;pointer-events:auto;cursor:pointer;font-family:inherit;font-size:11.5px;font-weight:700;padding:7px 9px;border-radius:8px;border:1px solid rgba(110,160,255,.4);background:linear-gradient(135deg,rgba(74,108,255,.32),rgba(74,108,255,.15));color:#eef1f6;";
+    drill.addEventListener("click", () => this.openListSession("__shared"));
+    acts.appendChild(drill);
+    const save = document.createElement("button");
+    save.type = "button";
+    save.setAttribute("data-shared-save", "1");
+    save.textContent = "Save";
+    save.style.cssText = "flex:none;pointer-events:auto;cursor:pointer;font-family:inherit;font-size:11.5px;font-weight:700;padding:7px 11px;border-radius:8px;border:1px solid rgba(126,224,168,.4);background:rgba(126,224,168,.12);color:#cdebd9;";
+    save.addEventListener("click", () => this.saveSharedList());
+    acts.appendChild(save);
+    box.appendChild(acts);
     for (const id of inc.ids) {
       const i = this._idIndex ? this._idIndex.get(id) : null;
       const n = i != null ? this.nodes[i] : null;
@@ -14014,35 +14050,6 @@ class Component extends DCLogic {
         (many ? "aren’t" : "isn’t") + " in this version of the graph yet.";
       box.appendChild(un);
     }
-    const acts = document.createElement("div");
-    acts.style.cssText = "display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:9px;";
-    // RE-LIGHT. Every other focus source in the app can be lit again (a System from its row, a
-    // list from its row); the received set had no way back, so once the fog cleared — which the
-    // pane's own close does, by design — the recipient had permanently lost the one visual that
-    // made the link worth opening. Reuses the same setFocusIdxSet path via focusList().
-    const light = document.createElement("button");
-    light.type = "button";
-    light.setAttribute("data-shared-relight", "1");
-    light.textContent = this._listFocusId === "__shared" ? "◉ On graph" : "Show on graph";
-    light.title = "Light these techniques on the graph again";
-    light.style.cssText = "flex:none;pointer-events:auto;cursor:pointer;font-family:inherit;font-size:11px;font-weight:700;padding:7px 10px;border-radius:8px;border:1px solid rgba(150,170,210," + (this._listFocusId === "__shared" ? ".5" : ".28") + ");background:rgba(255,255,255," + (this._listFocusId === "__shared" ? ".09" : ".04") + ");color:#c4cde0;";
-    light.addEventListener("click", () => this.focusList("__shared"));
-    acts.appendChild(light);
-    const drill = document.createElement("button");
-    drill.type = "button";
-    drill.setAttribute("data-shared-drill", "1");
-    drill.textContent = "Drill these";
-    drill.style.cssText = "flex:1;pointer-events:auto;cursor:pointer;font-family:inherit;font-size:11.5px;font-weight:700;padding:7px 9px;border-radius:8px;border:1px solid rgba(110,160,255,.4);background:linear-gradient(135deg,rgba(74,108,255,.32),rgba(74,108,255,.15));color:#eef1f6;";
-    drill.addEventListener("click", () => this.openListSession("__shared"));
-    acts.appendChild(drill);
-    const save = document.createElement("button");
-    save.type = "button";
-    save.setAttribute("data-shared-save", "1");
-    save.textContent = "Save";
-    save.style.cssText = "flex:none;pointer-events:auto;cursor:pointer;font-family:inherit;font-size:11.5px;font-weight:700;padding:7px 11px;border-radius:8px;border:1px solid rgba(126,224,168,.4);background:rgba(126,224,168,.12);color:#cdebd9;";
-    save.addEventListener("click", () => this.saveSharedList());
-    acts.appendChild(save);
-    box.appendChild(acts);
     // DISMISS SITS ON ITS OWN ROW, WELL AWAY FROM SAVE. It used to be the next flex child after
     // Save, 6px from it: on a phone that is inside one thumb's contact patch, and a mis-tap does
     // not merely close a card — it discards the class AND records the code `dismissed`, so the
@@ -16801,6 +16808,27 @@ class Component extends DCLogic {
     if (!deck) {
       const ph = document.createElement("div");
       ph.style.cssText = "margin-top:auto;background:rgba(30,34,54,.5);border:1px dashed rgba(150,170,210,.22);border-radius:12px;padding:18px 16px;";
+      // NO CARDS IN HAND IS THREE TRUTHS, NOT ONE (GALLERY2, v1.401.1; the gallery's row study-deck-placeholder). Every
+      // opener (`openStudy`, `studyFromSession`) asks for the deck before this paints and repaints through `_restudy` when
+      // it lands or fails, so with no cards here the deck is on its way, or it did not arrive, or it really has no cards.
+      // This branch said "being authored" for all three: a full study deck opened on a cold deck told the player its
+      // cards were not written yet, while they were downloading. `_miniDeckEmpty` has told them apart since long before;
+      // this is its rule, and "being authored" is left for a deck the manifest gives no cards ("empty") or does not list.
+      const st = this.deckStatus(info.key);
+      ph.setAttribute("data-drill-deck-state", st);
+      if (st === "pending" || st === "loading" || st === "failed") {
+        const n = this._deckCardCount(((this.flashcards && this.flashcards.decks) || {})[info.key]), failed = st === "failed";
+        ph.innerHTML =
+          '<div style="margin-bottom:12px;">' + chipLabel + '</div>' +
+          '<div style="font-size:13.5px;font-weight:600;color:#cdd5e6;line-height:1.45;margin-bottom:8px;">' +
+            (failed ? "Couldn’t load these cards" : "Loading " + n + (n === 1 ? " card" : " cards") + "…") + '</div>' +
+          '<div style="font-size:11.5px;color:#8b97b0;line-height:1.5;">' +
+            (failed
+              ? "Your connection dropped mid-download. Nothing is lost — close and reopen this deck to try again."
+              : "This deck is on its way. Your progress on it is already counted.") + '</div>';
+        list.appendChild(ph);
+        return;
+      }
       ph.innerHTML =
         '<div style="margin-bottom:12px;">' + chipLabel + '</div>' +
         '<div style="font-size:13.5px;font-weight:600;color:#cdd5e6;line-height:1.45;margin-bottom:8px;">Flashcards for this ' + info.cat.toLowerCase() + ' are being authored.</div>' +
