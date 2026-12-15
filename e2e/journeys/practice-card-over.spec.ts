@@ -72,7 +72,10 @@ async function openPractice(page: Page, j: ReturnType<typeof journey>, scroll = 
   if (scroll) {
     await j.clickByMouse('[data-explore-section="Positions"]', "Positions")
     await expect(page.locator('[data-explore-section="Positions"]')).toHaveAttribute("aria-expanded", "true")
-    await page.locator(row).evaluate((el) => el.scrollIntoView({ block: "center" }))
+    // MASTER THE GAME'S ROW IS THE FOOT'S GOAL SLAB on the belt (v1.401.0, the owner's lab #10, #12: the row moved to the
+    // drawer's foot, always in view), so bringing it into view scrolls no list; the list's own view is scrolled instead, by
+    // half its height. STALE SPEC: the row's scrollIntoView ran first on the merge's build (fac103dcb), red at this premise (0)
+    await page.locator(".ng-learning-list").evaluate((el) => { el.scrollTop = Math.round(el.scrollHeight / 2) })
     expect(await page.evaluate(() => document.querySelector(".ng-learning-list")!.scrollTop), "premise: the list is scrolled").toBeGreaterThan(100)
   }
   await j.clickByMouse(row, "Master the game")

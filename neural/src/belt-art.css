@@ -1,0 +1,34 @@
+/* THE BELT DRAWN, DEFERRED (v1.401.0, D1; the BELT BYTES ruling, 9 Dec, D1 kept by the orchestrator's D2 re-ruling, 14 Dec).
+   These rules left helmet.html's eager <style>: the build (neural/build/build.mjs) strips this file's comments, minifies it and
+   writes it INTO app/belt-art.js (`NG_BELT_CSS`, an esbuild `define`), and the app writes it once as
+   `<style id="ng-belt-css" spa-preserve>` the moment that module lands (`_ensureBeltArt`), before it draws anything. Everything
+   here styles the drawing and its tag (`ngBeltArtHTML`), which exist only once belt-art.js has landed, so nothing they style is
+   ever on screen without them. The build checks both halves (these selectors in belt-art.js, none of them in neural.css), as it
+   does for reading.css; e2e/journeys/belt-sheet.spec.ts compares their computed styles with the build before the move.
+   THE DRAWER'S FOOT IS EAGER AGAIN (D2 re-ruled, 14 Dec: "a drawer that a player opened must be drawn and take presses at
+   once"): its rules are back in helmet.html, and no open waits for this module. */
+/* THE BELT DRAWN (#89; D1): the belt round the disc's bottom, in SVG over it, and a black belt's number on a red tag inside the
+   48 px box (#37). Both class vocabularies are styled, #89's and the knot generator's, so swapping the knot needs no CSS. The
+   stripes are one attribute (`data-stripes`): the slots up to it are white tape, the rest a ghost; black has no slots. */
+  .ng-belt-art{position:absolute;z-index:3;left:0;top:0;width:48px;height:56px;overflow:visible;pointer-events:none;filter:drop-shadow(0 1.1px 1.1px rgba(0,0,0,.6)) drop-shadow(0 0 .4px rgba(0,0,0,.45));}
+  .ng-belt-art .cl{fill:var(--belt,#e6e2d6);}
+  .ng-belt-art .st{fill:none;stroke:rgba(0,0,0,.17);stroke-width:.32;stroke-dasharray:.85 .55;}
+  .ng-you-av:not([data-belt="white"]) .ng-belt-art .st{stroke:rgba(255,255,255,.15);}
+  .ng-belt-art .bk{fill:rgba(0,0,0,.2);}
+  .ng-belt-art :is(.hl,.khl){fill:none;stroke:rgba(255,255,255,.55);stroke-width:.45;stroke-linecap:round;}
+  .ng-belt-art .cr{fill:none;stroke:rgba(0,0,0,.3);stroke-width:.5;stroke-linecap:round;}
+  .ng-belt-art .ksh{fill:#000;opacity:.42;}
+  .ng-belt-art .kl{fill:#fff;opacity:.26;}
+  .ng-you-av:not([data-belt="white"]) .ng-belt-art .kl{opacity:.16;}
+  .ng-belt-art .kd{fill:#000;opacity:.2;}
+  .ng-belt-art .kin{fill:#000;}
+  .ng-belt-art .ke{fill:none;stroke:rgba(0,0,0,.42);stroke-width:.32;stroke-linejoin:round;}
+  .ng-belt-art .slv{fill:#141418;}
+  .ng-you-av[data-belt="black"] .ng-belt-art .slv{fill:#b3262d;}
+  .ng-belt-art .sp{fill:rgba(241,237,226,.1);}
+  .ng-you-av[data-stripes="1"] .sp1,.ng-you-av[data-stripes="2"] :is(.sp1,.sp2),.ng-you-av[data-stripes="3"] :is(.sp1,.sp2,.sp3),.ng-you-av[data-stripes="4"] .sp{fill:#f1ede2;}
+  .ng-you-av[data-belt="black"] .ng-belt-art .sp{display:none;}
+  .ng-belt-tag{display:none;position:absolute;z-index:5;left:24px;top:38px;height:11px;padding:0 2px;border-radius:2.5px;background:#b8282f;color:#fff;font:700 8.5px/11px "Plus Jakarta Sans",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;box-shadow:0 1px 2px rgba(0,0,0,.55),inset 0 0 0 .5px rgba(255,255,255,.2);pointer-events:none;}
+  .ng-you-av[data-tag] .ng-belt-tag{display:block;}
+  /* the map's tag wears the lab's own shadow (#11's `.mxp-elo`, placed by #37; LAB PARITY at 390x631, v1.401.0); the foot's keeps #10's */
+  .ng-mapyou-me .ng-belt-tag{box-shadow:0 1px 3px rgba(0,0,0,.55);}

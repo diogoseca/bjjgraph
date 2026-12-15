@@ -368,9 +368,9 @@
     },
     {
       "file": "sidebar.spec.ts",
-      "title": "the drawer lists Search, Explore, Practice, your lists and Last rolls, in that order, and no Path row @curated",
+      "title": "the drawer lists Search, Explore, your lists and Last rolls, in that order, the goal slab and the badge at its foot, and no Path row @curated",
       "tier": "S",
-      "reason": "smoke, the drawer lists its views in order",
+      "reason": "smoke, the drawer lists its views in order, its foot under them",
       "ci_s": 0.893
     },
     {

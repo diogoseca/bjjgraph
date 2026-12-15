@@ -2928,10 +2928,10 @@
    "needs": "-",
    "drawnBy": "app.src.jsx:renderFlashBrowser",
    "openers": [
-    "app.src.jsx:openDueSession"
+    "app.src.jsx:openFlashBrowser"
    ],
    "route": "none",
-   "routeNote": "openDueSession has zero callers; its 'due' bucket is the only door to this bucket.",
+   "routeNote": "openDueSession, the one door to this bucket, had zero callers and left in v1.401.0 (dead code); nothing asks openFlashBrowser for the 'due' bucket.",
    "viewport": "both",
    "notes": "Dead.",
    "proof": "no data-* marker"
