@@ -27,11 +27,9 @@ const NG_CHALLENGE_FEEDBACK_METHODS = {
       this.renderChallengeCue();
       return;
     }
-    this._challengeCueAck = id;
     clearTimeout(this._challengeCueTimer);
     this.renderChallengeCue();
     this._challengeCueTimer = setTimeout(() => {
-      this._challengeCueAck = null;
       this.renderChallengeCue();
     }, 2800);
   },
