@@ -808,7 +808,8 @@ class Component extends DCLogic {
     if (this._cs) this._csBeat(beat, props || {}); // cold-start funnel rides the SAME beat stream
     if (this.beats.length > 4000) this.beats.splice(0, 1000);
     // Challenges are completed by doing. The guard matters because acknowledgements emit beats. A study's roll beats are
-    // not doing it (NG_STUDY_UNCOUNTED); the beat itself is still logged and sounded above.
+    // not doing it (NG_STUDY_UNCOUNTED); the beat itself is still logged and sounded above. Every beat a study does send is
+    // marked `study` by `noteChallenges`, so it pays no coin (OFF6); the beat in the log keeps the props it was emitted with.
     if (!this._inChallenges && !(this._studyRoll && NG_STUDY_UNCOUNTED.has(beat))) {
       this._inChallenges = true;
       try {
@@ -21392,6 +21393,14 @@ class Component extends DCLogic {
     }
   }
   noteChallenges(beat, props) {
+    // A STUDY'S BEAT IS MARKED HERE, AT THE ONE FUNNEL (OFF6, v1.401.2; the reader's H1 on PR #534): `fx` and
+    // `_refreshChallengeEvidence`'s snapshot both arrive here, and a snapshot lands mid-study whenever the flashcards, a sign-in
+    // merge, a guest join or the curriculum arrive then. Marked `study`, a beat pays no coin of any kind (`ngRewardChanges`);
+    // the coin waits, as the challenge state it is read from does, for the first beat without the mark. `_studyRoll` stays
+    // latched until the next roll starts (closing a study does not clear it), so that beat is the next real roll's first, or
+    // a later load's snapshot taken before any study starts (the flag is unset at boot). Challenges and patches still count
+    // as OFF1 has them. Pinned by tests/study_no_coins.test.mjs.
+    if (this._studyRoll) props = Object.assign({}, props, { study: true });
     this.challenges = this.challenges || {};
     this.badges = this.badges || {};
     this.coins = this.coins || {};
@@ -21750,6 +21759,10 @@ class Component extends DCLogic {
     }
   }
   stageRollAt(nodeIdx, roleOverride) {
+    // LEFT AS IT WAS, NOTED (the reader's L4 on PR #534, OFF6): when `rollFromPosition` refuses the seat for the ruleset it
+    // returns false before latching `_studyRoll`, and this (and Last rolls' "Roll from", `_pastRollRow`) still sends
+    // `roll_staged` under the board's previous roll: marked a study if that one was, and otherwise able to pay an armed Tap and
+    // Carry On (`ngRewardChanges`) for a roll that never started. A rare edge (a gi-only place pressed in no-gi, after a loss).
     this.rollFromPosition(nodeIdx, true, roleOverride);
     this._staged = this.currentPos;
     this.fx("roll_staged", { position: this.nodes[this.currentPos] ? this.nodes[this.currentPos].t : null, technique: this._stagedTech && this.nodes[this._stagedTech.idx] ? this.nodes[this._stagedTech.idx].t : null });
