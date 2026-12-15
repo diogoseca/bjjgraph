@@ -27373,3 +27373,17 @@ reads the move %'s box by a retrying poll that retries a null read only; the bou
 tests/artifacts/neural_app_mutants.mjs, on the served neural.js against a green baseline: off-fold-odds-below (the move % 700 px
 down) is killed at "the move % is on screen", on the one-shot form and on the poll alike; off-fold-odds-unlaid (never laid out) is
 killed at the poll. The fixed test x60 at 390x631: 60 passed; the whole spec 18 of 18.
+
+**Synced with dev v1.401.6** (15 Dec 2026; PR #537, dev a996eaefd; on the orchestrator's word, once), a real merge at 8e2db0875.
+Four conflicts, all bookkeeping: the version and the lockfile keep 1.402.0; the fingerprint is dev's whole, this branch's app
+rows re-seeded last; this archive takes dev's v1.401.2-v1.401.6 entries first, then this one whole, at 2,576,117 characters of
+the 2,613,038 cap dev raised today under D-316. Every source file auto-merged; dev's opponent-off change (WINFADE, Normal's win
+bar) is in another test, so the fold poll stands as tested. On the merge, both served app dirs deleted first, then dev:neural:app:
+the fold mutants' minified target is still unique in neural.js (count 1, nothing retargeted), and both are killed again at their
+claims against a green baseline (off-fold-odds-below at "the move % is on screen at 390x631 (1164..1184)", off-fold-odds-unlaid
+at the poll's "the move % has a box"); the served neural.js and neural.css restored byte for byte. The fold test x30 at 390x631:
+30 passed; opponent-off whole 18 of 18; gameplan-learning-loop, gameplan-study-live, loss-aversion, plan-start-standing and
+practice-tap-plan 42 passed, 1 skipped by its own rule (390x631 "after 100 decks"); plan_blend, practice_queue,
+gameplan_stats_repaint, belt_avatar, study_uncounted, study_no_coins, agent_discovery, corpus_census and deploy_gate 131 / 131.
+Payload: deferred raw 591,893 B of dev's 591,901 B ceiling (gameplan.js 80,764 -> 80,756 B, the two sentences, the only app row
+this PR moves); eager gzip 398,348 B, dev's own level (no eager file changed here). No ceiling moved.
