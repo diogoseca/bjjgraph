@@ -21474,11 +21474,20 @@ class Component extends DCLogic {
         this.track("neural_patch_earned", { patch_id: id });
         if (this.queueChallengeReward) this.queueChallengeReward("patch", id);
       }
-      for (const id of rewards.newCoins) {
-        this.fx("coin_earned", { id });
-        this.track("neural_coin_earned", { coin_id: id });
-        if (this.queueChallengeReward) this.queueChallengeReward("coin", id);
-      }
+    }
+    // A COIN IS ANNOUNCED ON EVERY BEAT THAT PAYS IT, A SNAPSHOT INCLUDED (COIN5, v1.401.6; the reader's L5 on PR #534). The
+    // block above stays silent on `challenge_snapshot` because a snapshot re-measures evidence the player already has (a
+    // reload, a sign-in merge, the curriculum arriving): its challenges and patches are not news, and the generated specs
+    // pin that (endgame-score-demotes, mid-roll-counter, endgame-collectibles). A coin is different since OFF6 (v1.401.2): one
+    // earned in a study waits for the first beat without the study mark, and that beat can be a snapshot (a study's twelfth
+    // video, a reload, the flashcards arriving before the first roll). Inside the guard it was stored with no beat, no Mat
+    // Coin card and no `neural_coin_earned`, where before OFF6 the same coin was announced at the video. A snapshot pays
+    // only a coin the player does not hold (`ngRewardChanges`), so a coin merged in from another device is never
+    // re-announced; one owed from before its coin existed is announced once. Pinned by tests/study_no_coins.test.mjs.
+    for (const id of rewards.newCoins) {
+      this.fx("coin_earned", { id });
+      this.track("neural_coin_earned", { coin_id: id });
+      if (this.queueChallengeReward) this.queueChallengeReward("coin", id);
     }
     if (
       compatibilityChanged ||

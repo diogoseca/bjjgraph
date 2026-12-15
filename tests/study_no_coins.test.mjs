@@ -19,6 +19,14 @@
 // NON-KILL, recorded: "commit" dropped from NG_STUDY_UNCOUNTED (U4) is green here, because the skip also stops Research Position
 // in a study; tests/study_uncounted.test.mjs test 1 kills it ("an event in neither list"). The journey half is
 // e2e/journeys/off-no-coins.spec.ts (Tap and Carry On through the real map and Settings).
+// Test 3 (COIN5, v1.401.6; the reader's L5 on PR #534): a coin earned in a study can be paid by a snapshot (a reload whose
+// flashcards arrive before the first roll), and `noteChallenges` kept every announcement off a snapshot, so it was stored with
+// no beat, no Mat Coin card and no `neural_coin_earned`. The claim: that snapshot announces the coin (its beat, its card, its
+// event) once, while the challenge it completes and the patch it gives in the same call stay silent, as a snapshot's always
+// have. MUTANTS (each alone, against a green run; test 3 red, tests 1-2 green): dev's code (the coin loop inside the
+// snapshot guard) -> "a snapshot's coin: its beat, and nothing else spoken"; the guard dropped (everything announced on a
+// snapshot) -> the same assertion; the coin's card dropped -> "a snapshot's coin: its Mat Coin card"; its event dropped ->
+// "a snapshot's coin: neural_coin_earned".
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -82,7 +90,7 @@ test("OFF6 (H1): a study's beat pays no coin of any kind; one finished in the st
     const seen = [], note = a.noteChallenges;
     a.noteChallenges = function (beat, props) { seen.push(beat); return note.call(this, beat, props); };
     const paid = () => a.beats.filter((b) => b.beat === "coin_earned").map((b) => b.id).sort();
-    const held = () => Object.keys(a.coins).sort();   // a snapshot mints with no `coin_earned` beat: read the store too
+    const held = () => Object.keys(a.coins).sort();   // the store is this claim (test 3 holds what a snapshot's coin says)
     // a study staged (the opponent's Off): its first beats reach the engine
     a._studyRoll = true;
     a.fx("land", {});
@@ -108,6 +116,46 @@ test("OFF6 (H1): a study's beat pays no coin of any kind; one finished in the st
     a._refreshChallengeEvidence();
     assert.deepEqual(paid(), ["houdini", "oss-and-found"], "once");
     assert.deepEqual(held(), ["houdini", "oss-and-found"], "once, stored");
+    assert.deepEqual(warns, [], "no engine error was swallowed");
+  } finally {
+    console.warn = warn;
+  }
+});
+
+test("COIN5 (L5): a coin a snapshot pays is announced (its beat, its Mat Coin card, neural_coin_earned), once; the snapshot's challenge and patch stay silent", () => {
+  const warns = [], warn = console.warn;
+  console.warn = (...m) => warns.push(m.map(String).join(" "));
+  try {
+    const a = Object.create(Engined.prototype);
+    const tracked = [], cards = [];
+    Object.assign(a, { beats: [], now: 0, challenges: {}, badges: {}, coins: {}, _challengeRuntime: {}, _progressLoaded: true, tut: { done: {} },
+      requestFrame() {}, renderTutorial() {}, _syncWhiteChallengeCompatibility: () => false, _saveProgress() {},
+      track(name, props) { tracked.push([name, props]); }, queueChallengeReward(kind, id) { cards.push([kind, id]); } });
+    // the reader's case: twelve videos in a study finish Oss and Found's challenge and pay nothing (OFF6)
+    a._studyRoll = true;
+    for (let i = 0; i < 12; i++) a.fx("sheet_opened", {});
+    assert.equal(a.challenges["reward.sheet-twelve"] && a.challenges["reward.sheet-twelve"].done, true, "premise: twelve videos finish Oss and Found's challenge");
+    assert.deepEqual(Object.keys(a.coins), [], "premise: the study paid nothing");
+    // a reload: the flag is unset at boot, and the first beat without the mark is a snapshot (the flashcards arrive before the
+    // first roll). The same snapshot also measures a checkpoint passed (blue.checkpoint completes) and finds Thirty From Memory's
+    // challenge done with its patch never given: both are re-measured evidence, silent as ever
+    a._studyRoll = undefined;
+    a.units = { "blue/guard-retention": { checkpoint: true, t: 1 } };
+    a.challenges["brown.recall-thirty"] = { progress: 30, done: true, t: 1 };
+    const n = a.beats.length, t0 = tracked.length;
+    a._refreshChallengeEvidence();
+    const since = a.beats.slice(n).map((b) => b.beat + (b.id ? ":" + b.id : ""));
+    assert.equal(a.challenges["blue.checkpoint"] && a.challenges["blue.checkpoint"].done, true, "premise: the snapshot completed a challenge");
+    assert.ok(a.badges["thirty-from-memory"], "premise: the snapshot gave a patch");
+    assert.deepEqual(Object.keys(a.coins), ["oss-and-found"], "premise: the snapshot paid the coin");
+    assert.deepEqual(since, ["coin_earned:oss-and-found"], "a snapshot's coin: its beat, and nothing else spoken (no challenge, no patch)");
+    assert.deepEqual(tracked.slice(t0), [["neural_coin_earned", { coin_id: "oss-and-found" }]], "a snapshot's coin: neural_coin_earned, and no challenge or patch event");
+    assert.deepEqual(cards, [["coin", "oss-and-found"]], "a snapshot's coin: its Mat Coin card, and no patch card");
+    // once: a second snapshot and a real roll's beat pay and say nothing more
+    a._refreshChallengeEvidence();
+    a.fx("land", {});
+    assert.deepEqual(a.beats.filter((b) => b.beat === "coin_earned").map((b) => b.id), ["oss-and-found"], "once");
+    assert.deepEqual(cards, [["coin", "oss-and-found"]], "one card");
     assert.deepEqual(warns, [], "no engine error was swallowed");
   } finally {
     console.warn = warn;
