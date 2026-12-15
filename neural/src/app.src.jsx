@@ -8811,9 +8811,16 @@ class Component extends DCLogic {
       detail.appendChild(explanation);
       // authored but not here yet: opening the row IS the request for it (and, after a dropped
       // chunk, the retry) — same contract as the roll history's rows.
+      // A ROW THE PAGE DREW AGAIN DRAWS NOTHING (FRAME191, v1.401.3). Row ids are positions ("s0"), so after a redraw
+      // (`_practiceRefill`: the late swap, a guard landing, `renderSession`) the new row at a place has the old row's id. A
+      // chunk that lands after that ran this callback for the old, detached row: its `build` registered `_miniReg["s0"]` again,
+      // over the card on the page, and Space, ⏎ and ← → (`_focusedMini`) acted on a card nobody could see (CI: "Space: the
+      // answer", 0 shown, on PR #531's run). The sheet is never moved, so a row out of the document never comes back; the row
+      // that replaced it asks for the same chunk (`hydrateDeck` hands it the same promise) and draws it. Pinned by
+      // e2e/journeys/practice-card-frame.spec.ts (4; mutant S)
       if (ncards && !resident) {
         this.hydrateDeck(key).then(() => {
-          if (detail.style.display === "none") return;
+          if (!detail.isConnected || detail.style.display === "none") return;
           if (!this._cardsOf(((this.flashcards && this.flashcards.decks) || {})[key])) return;
           if (s.plan || s.review) this._gameplanProgress(s);
           if (s.practice) this._masterUnanswered(s, key);   // its cards have landed: the same rule, now that they can be read (L1-R3)
