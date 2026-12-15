@@ -289,7 +289,12 @@ test("OFF5: Normal control: at the moment Off has the win bar away, Normal shows
   await j.advance(200);
   const bar = page.locator(".ng-winbar");
   expect(await bar.getAttribute("data-away"), "the win bar is not away").toBeNull();
-  await expect(bar, "and it shows").toBeVisible();
+  // WINFADE (owner, 2026-12-15; winbar-fade.spec.ts): beside the page the bar fades 3 s after its own last value or its coming into
+  // view, and `j.land` pumps past them, so it is read as shown unless that count faded it (the decision, then the computed
+  // visibility past the fade's 0.3 s). What this control is about is unchanged: at this moment Normal's bar is not AWAY.
+  const faded = (await bar.getAttribute("data-faded")) != null;
+  await page.waitForTimeout(400);
+  expect(await bar.evaluate((b) => getComputedStyle(b).visibility), `and it shows, unless its own 3 s faded it (faded: ${faded})`).toBe(faded ? "hidden" : "visible");
   await expect.poll(async () => { await j.advance(500); return page.locator(".ng-winbar [data-legend-win]").getAttribute("data-win-chance"); },
     { message: "the bar gets the state's Win %", timeout: 30000 }).toMatch(/%/);
 });
