@@ -27219,3 +27219,12 @@ plan_blend, practice_queue, gameplan_stats_repaint and belt_avatar 80 / 80; game
 practice-order and practice-mix 61 passed, 1 skipped by its own rule (390x631 "after 100 decks"). Payload (both served app dirs
 deleted first): deferred raw 591,893 B of dev's 591,901 B ceiling (−8 B, gameplan.js 80,764 → 80,756 B: the belt's charset
 utf8 is dev's −73 B, the two sentences this PR's −8 B); eager gzip 397,687 B, no eager file changed by this PR. No ceiling moved.
+
+**Shard 3's red at 388360ff5, classified, and dev e5871112f merged** (15 Dec 2026). opponent-off :85 at 390x631 threw on its fold
+check (`boundingBox()` null) while the shard ran out of its 45 minutes (595 of 628 tests). It is test timing, not this PR and not
+the belt: `paintChoiceValues` rewrites each card's stats by innerHTML (since bfdfad39d), so the `.ngodds` label is a new node on
+every paint with the same text, and the check reads its box once. Crossed at 390x631: this branch 8 / 105 red, dev's own
+gameplan.js in its place 7 / 45, the pre-belt branch 9630d021d rebuilt 3 / 30, both at 4x CPU 0 / 10; on CI 1 red in 43 over the
+last 40 e2e-full runs. A diagnostic copy saw the label connected, unhidden and on screen (y=464) 17–24 ms either side of each
+null. The spec is not changed here (its owner's call: a retrying read keeps the same claim). Then dev e5871112f (PR #531, spec
+and unit only) merged at f7837de9f with no conflict; no app file moved.
