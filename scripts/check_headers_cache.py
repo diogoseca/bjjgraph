@@ -233,7 +233,7 @@ def check(path: Path) -> list[str]:
 
 
 def function_route(path: Path) -> str:
-    """functions/l/[[path]].js -> "/l/*"   ·   functions/ping.js -> "/ping".
+    """functions/l/[[path]].js -> "/l/*"   ·   functions/unsubscribe.js -> "/unsubscribe".
 
     Cloudflare Pages routing: a file's path IS its route; `[[name]]` is a catch-all and
     `[name]` is a single segment.
@@ -360,7 +360,7 @@ def check_functions(headers_path: Path, warnings: list[str] | None = None) -> li
 
         # (8) the site-wide security headers, re-applied by hand (see the module docstring).
         # Scoped to Functions that return a DOCUMENT: X-Frame-Options, CSP and friends protect
-        # HTML. A JSON endpoint (functions/ping.js) is not a framing or script-injection target.
+        # HTML. A JSON or plain-text endpoint is not a framing or script-injection target.
         if "text/html" not in src:
             continue
         declared = js_object(src, "SHARE_STATIC_HEADERS")

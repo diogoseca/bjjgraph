@@ -15,12 +15,13 @@
  *
  * Two placement facts this file depends on (both verified in this repo, the hard way):
  *   · A `functions/` directory at the REPO ROOT *is* picked up by
- *     `wrangler pages deploy source/public` — proven live by functions/ping.js.
+ *     `wrangler pages deploy source/public` — proven live by the v1.77.0 spike functions/ping.js
+ *     (its answer recorded here, the spike removed in v1.401.1).
  *   · It must NOT live in `source/public/functions/`: Quartz's build rimrafs source/public,
  *     wrangler resolves `functions` from cwd, and Pages' uploader excludes a `functions`
  *     directory from the asset upload. Three silent deaths, no warning.
  *
- * Plain .js (like ping.js), not .ts: this repo has no @cloudflare/workers-types, and the pure
+ * Plain .js (like unsubscribe.js), not .ts: this repo has no @cloudflare/workers-types, and the pure
  * helpers are imported by `node --test` (tests/share_lists_store.test.mjs) from the SAME source
  * the browser bundle uses — one codec, one og-text implementation, no drift.
  */
