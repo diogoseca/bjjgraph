@@ -27210,3 +27210,12 @@ in plan_blend.test.mjs's header; each file put back from its copy.
 **Payload** (both served app dirs deleted first, then dev:neural:app): eager gzip 394,455 B, dev's own figure to the byte;
 deferred raw 585,915 B of its 585,923 B ceiling (−8 B, gameplan.js 80,837 → 80,829 B: the two sentences). The ceiling is not
 moved here.
+
+**Synced with dev v1.401.0** (15 Dec 2026; PR #530, YOU & YOUR BELT, dev 5630630a2), a real merge at 53cf8d365. Four conflicts,
+all bookkeeping: the version keeps 1.402.0; the fingerprint is dev's whole, this branch's app rows re-seeded last; this archive
+takes dev's v1.401.0 entry first, then this one whole; the lockfile keeps 1.402.0. Every source file auto-merged. On the merge:
+the measure gives the same tables to the digit (the harness and app.src.jsx moved on dev; the plan's order did not);
+plan_blend, practice_queue, gameplan_stats_repaint and belt_avatar 80 / 80; gameplan-learning-loop, plan-start-standing,
+practice-order and practice-mix 61 passed, 1 skipped by its own rule (390x631 "after 100 decks"). Payload (both served app dirs
+deleted first): deferred raw 591,893 B of dev's 591,901 B ceiling (−8 B, gameplan.js 80,764 → 80,756 B: the belt's charset
+utf8 is dev's −73 B, the two sentences this PR's −8 B); eager gzip 397,687 B, no eager file changed by this PR. No ceiling moved.
