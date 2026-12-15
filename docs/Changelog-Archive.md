@@ -26784,6 +26784,345 @@ had not touched them).
   skipped by design). Units 2,242 of 2,242. validate:dev-hub OK once build:forward had rebuilt the built hub's two pages, which
   lacked dev's noindex because they predated the merge. Figures unchanged: eager gzip 394,455 B, deferred raw 585,923 B.
 
+## v1.401.0 — You and your belt: the drawer's foot in two tiers, the belted avatar on the map, the days to the next step (YOU & YOUR BELT; the owner's design lab "medal", 3–4 Dec 2026; built, then trimmed to fit)
+
+**What the player sees.** The drawer's foot is two tiers (#10, #12). On top, the **goal slab**: a full-width button that reads
+"3 of 20 · reach today's goal" (#34) over a stitched thread in the belt's colour (green once the goal is met), with an outline
+play (#29); it opens Master the game (`openPlanSession("due")`), so the list's own Master the game row is gone. Under it, the
+drawer's last row, **you**: the belted avatar and the name (the badge: it opens the account menu), "Log in" for a guest with
+nothing here yet and a gold "Save" once he has something (the lab's #2 rule), and a cog that opens the same menu (#12). With
+the drawer shut, **the player** sits in the map's bottom-left corner on the very spot of the foot's avatar (#11, #13), and a
+press opens the drawer; an outline play above it, at the height of the slab's play (#26, #29, #30), opens Master the game. The
+map's search icon moved under the drawer button, at the drawer's search box row (top 62, #30). **The belt** (#89) is an SVG
+round the bottom of the avatar only: a shaded band, a knot and two tails in an X, the right one carrying the rank bar (black,
+red on black) with up to four stripes as white tape and the empty slots a ghost. A black belt wears no stripes; its number sits
+on a red tag inside the 48 px box, 8.5 px tabular figures (#37). **While Master the game is open** the slab stays (it was
+hidden in practice since v1.248.0), takes the practice bar's background (#46), and reads "3 of 20 today's goal · 12 days to
+1st stripe" (#44); with no number there is no days part, and the line steps its size down to 10.5 px rather than cut.
+
+**Where each piece lives.**
+- `neural/src/belt-avatar.src.js` (new, pure, in the eager bundle after rating.src.js): `ngBeltAvatarState` (what an avatar
+  wears, from the belt row's own reading), written on the first frame as attributes.
+- `neural/src/belt-art.src.js` (new in v1.401.0, pure, the deferred `app/belt-art.js`, esbuild ESM like mastery-gold.js): THE
+  KNOT as ONE constant (`NG_BELT_KNOT`, a one-line swap for any of the lab's knots.json candidates, which keep the same
+  drawing contract: a 48x56 viewBox, `.cl` the belt colour, `.slv` the bar, `.sp1`–`.sp4` the slots, ids written `ID-…`);
+  `ngBeltArtSVG` (ids made unique per avatar, the generator's blur filter only when the knot uses it), `ngBeltArtHTML` (what
+  a host receives: the drawing and the tag), `ngBeltNextStep`, `ngBeltPace`, `ngBeltPaceOf` (the pace from the app's own
+  state, the old `_beltPace`), `ngBeltDays`.
+- app.src.jsx: `_paintYou` (one painter for both avatars, at every reading, `_syncBelt` and `updateAccountUI`; it adds the
+  drawing to a host once `belt-art.js` is in); `_ensureBeltArt` (the deferred load);
+  `_paintTrain` / `_paintGoal` / `_fitGoalLine` (the slab, painted in place, written only when it changed);
+  `_mapPlayer`, `_mapPlay`, `_paintMapYou`; `_paintBadge` (the drawer's dot), `_paintBadgeCta`, `_badgeCta`.
+  The drawer list's `_renderTrain` and its belt row are gone; Master the game keeps its own belt row and number.
+- xdc-template.html: the cluster `[data-map-you]` (`data-map-foot`, the reading index's seam; siblings of `.ng-logo` / `.ng-search`, z 7 under the drawer's 8, the
+  §6.1 pointerdown guard on both buttons, hidden with the logo while the drawer is open), and the two-tier foot.
+- helmet.html: one set of tokens (`--ng-you-x`, `--ng-you-pb`, `--ng-you-row`, `--ng-you-gap`, `--ng-slab`) places the foot and
+  the map's cluster, so opening the drawer leaves you in place. `[data-crowd]` takes the cluster out of reach at once and
+  fades it while the reading column, its index, the landing card or film, the replay bar or the hand's cards come within
+  8 px of its seat (`_paintMapYou`, from measured rects, every frame of `updateUiShift`). The legend (the key and the win
+  bar) shares the corner until the reader's own patches move it bottom right (the lab's #9 / #35, READER & CHROME
+  v1.390.0); the interim seat right of the player went in this round (below). Where the index runs down to the player's
+  seat the player gives way to it (the owner, v1.254.0: the index "is way more important").
+
+**Real data, nothing assumed.** Today's count is `practiceToday()` (app.src.jsx `practiceToday`, distinct graded questions and
+asked moves, mistakes included) against `practiceGoal()`. The belt is the belt row's reading: `ngRatingRow(beltWorn().level,
+_beltReading)` (rating.src.js), the number only once its live check landed (asked when the drawer opens, never on boot), the
+colour from `NG_BELT_ROW_COLORS`. THE PACE (the lab assumed 20 points a day): the points to the next step, from the same
+reading, over the player's own points a day = his worth per item now, `(rating().points − 1000) / counts.weighted`, times his
+recent cards a day, from the stored, synced per-day count (`_days`, the blob's `days`) over the completed days of the last 14
+from his first active one. A player with no completed day in the window is read at today's goal instead (THE FALLBACK: goal ×
+his own points per item). Not covered, and said at the code: `days` counts a review answered right as a card, so a veteran's
+pace is an upper bound; the number is never stored by day, so the pace is derived, not measured.
+
+**Hooks for the two other bakes.** For the reading index (agent A): `[data-map-you]`, the corner's seat, which keeps its box
+whether it shows or not, carries `data-map-foot` (v1.401.0: the index's band reads every bottom-left control by that
+attribute, its rect and its computed visibility; `mapYouSeat()` went) and calls `this._reader?.layout()` when `data-crowd`
+shows or hides it; and, in the meantime,
+the index's top (reader.src.js `layout`): where the search icon now stands in the index's column, the index starts 12 px under
+it (at 1440 it was drawn over the icon). The index's whole fit, its end included, is A's. For the practice card
+that grows from the slab (agent C, #38): `[data-goal-slab]` (the box; its button keeps the old row's `[data-explore-stats]`
+and `[data-b="due"]`), its `data-practicing` (the predicate of the panel's `data-practice-page`, written by `_layoutPane`),
+`app.practiceOpen()`, and `app._goalPress()` (the slab's door, one place to change).
+
+**The trim (v1.401.0, the owner's U264 a: "trim to fit"; this branch's share: eager at most 399,446 B gzip, +250 on dev
+v1.363.0's 399,196; deferred at most 594,961 B raw, +4,500 on 590,461).** The belt's DRAWING and the slab's PACE left the
+eager bundle for `app/belt-art.js` (4,340 B raw), asked by `_ensureBeltArt` from dev's own start of the game values
+(`_ensureGameValues`' activation task: a playable hand painted, one frame, one task; no schedule of its own, so
+tests/game_value_app.test.mjs's frame and import counts hold), at the first press or key, or when the drawer opens, whichever
+comes first; it never starts before the first hand (payload-first-hand.spec.ts bans it on boot). Until it lands each avatar shows its disc (now the
+template's, so the first frame has it) and already wears its belt and stripes as attributes, so the drawing that lands can
+only be the right one, and the slab reads its count without the days. The knot was compacted losslessly (the gradients' and
+stops' default attributes dropped, `width` / `height` / `focusable` left to the stylesheet; byte-equal screenshots before and
+after), its unused blur filter is written only for a knot that uses it, and the dead `practice` glyph of the drawer's old row
+went. Removed from the CSS: three declarations that change nothing (a default, and two the global `*` rule already sets). Measured (dev:neural:app, check_payload_budget.py,
+stale worker cores removed first): eager 404,396 -> 402,876 B gzip (+3,680 on dev's 399,196, so 3,430 B over the share),
+deferred 594,934 B raw (+4,473, 27 B under the share). THE SHARE IS NOT MET on eager: what is left is the two-tier foot's and
+the map player's markup, styles and painters (neural.js +2,427 B gzip: the foot's template about 500, the player's 135; neural.css
++1,328 B: the foot's rules about 765, the avatar's 444, the player's 250), which a first frame shows and so cannot wait for a
+deferred file; moving the avatar's drawing CSS too (363 B gzip, 1,615 B raw) would cost the deferred share.
+
+**The independent reader's findings (v1.401.0) and their fixes.**
+- 1 (the eager share): confirmed to the byte, and NOT MET after the fixes either. On the final tree (stale worker cores removed,
+  check_payload_budget.py, payload-first-hand): eager 402,934 B gzip (+3,738 on dev's 399,196; the share is +250, so 3,488 B
+  over; +5,251 on the v1.344.0 baseline, so validate:payload is red on both its step cap and the 400,000 B action line);
+  deferred 594,934 B raw (+4,473, unchanged; the share's ceiling holds); first hand 455,572 B, core 422,523 B (+3,783 on
+  dev's 418,740; 686 B under the together cap of 423,209). The two fixes below cost 58 B gzip. Nothing of this branch's own
+  is left that a first frame does not show (the drawing and the pace are already deferred) and no deferred room is left to
+  move more: the foot's own rules (3,720 B raw, 683 B gzip) or the drawing's (1,615 B raw, 363 B gzip) would each break the
+  deferred share. Measured, not applied: the cog (the foot's third control; it opens the menu the badge opens) is 299 B
+  gzip; the generator-only knot rules (`.ksh .kl .kd .kin .ke`, kept so a U265 swap needs no CSS) 40 B. The rest is the
+  owner's or the orchestrator's call (the report names dev's own candidates).
+- 2 (the drawing's retry): a failed load of `app/belt-art.js` was asked again under the SAME URL, which the browser answers
+  from its module map, failed, with no request at all, so one dropped request left the belt undrawn (and the slab without
+  its days) for the visit. `_ensureBeltArt` now asks a retry under its own URL (`&retry=N`, as `_readArticle` asks for
+  reader.js again), at most 3 retries a visit (`_beltArtTries`: Master the game's paints are triggers too, so a browser that
+  stays offline asks 4 times in all). Pinned by belt-avatar.spec.ts ("a failed load of the drawing is asked again"); its
+  mutant E10 (the retry without its own URL) is red there.
+- 3 (a save line spent unseen): the foot stays on Master the game's page since v1.401.0, but its save line is hidden there
+  (challenge-ui.css), so a drawer opened straight onto that page (the map's play) placed the guest's badge line hidden,
+  marked its day in `bjj_save_lines` and sent `neural_save_line_shown`; the list showed none that day. One predicate now,
+  `_footLineSeen` (the foot on screen, and not Master the game's page), asked by both lines that stand in the foot (the
+  badge's, and the belt's over the badge). Pinned by save-lines.spec.ts ("a drawer opened straight into Master the game
+  spends no line it cannot show", 1440 by mouse and 390x631 by touch: no line, nothing counted, no day written, and the
+  list's next open shows it); its mutant M5 (the predicate without the page) is red there at both sizes.
+
+**Patches.** Built: #10, #11, #12, #13, #26, #29, #30, #34, #37, #44, #46, #89. Adapted: #2 (only what #10 keeps of it: the
+guest's "Log in" or "Save" by stake; its pill, its map twin and the C3 foot are superseded); #42 (its rule, the real pace, is
+built and shown on the slab; Master the game's own belt line keeps its points, as the brief's composite reads it);
+#14, #18, #27, #28, #31, #32, #33, #36 (the CSS belts, superseded by #89's drawing). Not built: #19 (the lab's faked 4-stripe
+preview). The cluster hides while the drawer is open (the lab left it lit behind the drawer): the drawer's foot is then the
+same avatar on the same spot, and two buttons of one name in the tab order would be one too many.
+
+**Owner decisions this reverses** (each spec says what it pinned before):
+- v1.254.0's search icon "next to the open drawer icon" (6 px right of it, at its top) → under it, in its column (#30;
+  legend-search.spec.ts).
+- U46 b's badge line "Today: 12 of 20 cards · 2 rolls" → gone: the slab says the cards, Last rolls the rolls; `rollDays` is
+  still kept, synced and read by the save offer (`_saveLater` since this round) (sidebar.spec.ts, save-lines.spec.ts; the badge's accessible
+  name is the player's name alone, no-identity-in-analytics.spec.ts).
+- U56 e / U60 b's Practice row in the drawer's list, and STAGE2's (U159 a, U162 a, U169 c) belt row under it → the goal slab
+  at the foot and the avatar's belt (sidebar.spec.ts, belt-row.spec.ts, belt-worn.spec.ts, belt-meter.spec.ts).
+- v1.248.0's foot hidden in practice (challenge-ui.css) → shown, the slab in the practice bar's colour (#44, #46); the guest's
+  save line stays hidden there. So on a phone Master the game's navigation sits on the foot, no longer within 110 px of the
+  screen's bottom; at 390x631 a cloze's last rows are a scroll away, the first card opens with the list scrolled by its own
+  `_masterShow` (45 px, never more than the foot's room; P1-A's "entry did not scroll" holds at 390x844 and 1440), and the end
+  card, now taller than the list, shows its foot with Keep practising (practice-drawer.spec.ts PD5, master-list.spec.ts,
+  master-cloze.spec.ts, practice-page.spec.ts P1-A and P1-C). The lab's own answer for that room (its "card on a phone" patch)
+  belongs to the practice card's bake (agent C), not this one.
+- The phone announcer's width (86vw) → also clear of the drawer button's column, which holds the search icon too now
+  (helmet.html; guest-join.spec.ts's "covers no control" is unchanged and holds).
+- SAVE1's belt line "under the belt row" → over the badge's row in the drawer, under the goal slab; under Master the game's
+  row as before (save-lines.spec.ts).
+- The guest's link: always "Save" (v1.242.0) → "Log in" until he has something here (#10; sidebar.spec.ts).
+
+**Tests and mutants.**
+- tests/belt_avatar.test.mjs (12 tests, new): the knot's contract, what an avatar wears, the next step, the pace and its
+  fallback, and (v1.401.0) the pace from the app's own state (`ngBeltPaceOf`: the 14 completed days before today). AV-M1 to
+  AV-M9 are each red on a named test; two equivalent mutants are recorded in its header.
+- e2e/journeys/belt-avatar.spec.ts (6 journeys since the reader's fix, 1440 by mouse, new): the player opens the drawer from the foot avatar's very
+  spot; the play opens Master the game; one card graded "again" in it moves the slab's "n of 20" with `practiceToday()`
+  (`cardsToday` does not move, so a slab reading first credits is caught); with a number, the days to the next step against
+  Master the game's own row at the documented pace; blue with two stripes and black with its tag, loaded as the app loads a
+  guest's record. E1 to E5 (the player's press, the play's §6.1 guard, the map avatar's seat, the count's source, the map
+  avatar's painter) are each red on the journey named in its header, on a build where it is green. v1.401.0: the blue
+  journey holds `app/belt-art.js` and checks the disc alone (blue and two stripes already written, nothing drawn, the file
+  not asked), the first key asking for it, and both avatars drawn blue with tape on exactly two slots once it lands; the
+  seat is read as the index's seam (`[data-map-foot]`, one, shown, holding the play and the avatar). E6 (the drawing asked
+  at mount), E7 (two stripes taped on the wrong slots), E8 (no first-press trigger) and E9 (`data-map-foot` dropped) are
+  each red on a rebuilt tree, the sources restored after.
+- tests/gameplan_stats_repaint.test.mjs re-pinned on the slab (5 tests: painted in place, a repaint that changes nothing
+  writes nothing; its mutant, an unconditional write, is red). tests/analytics_exploration.test.mjs drops the gone
+  `_renderTrain`. tests/artifacts/deploy_gate.json: the renamed @curated sidebar row.
+- Specs re-pinned on the new foot, each citing what it pinned before: sidebar, belt-row, belt-worn, belt-meter, save-lines,
+  master-list, master-cloze, practice-order, practice-drawer (PD5), practice-page (P1-C), practice-mix, legend-search,
+  challenges-ui, opponent-off, no-identity-in-analytics. Three specs read the page more as a player does: map-cloze-look's free
+  map point keeps a thumb's distance from controls (Chromium's touch adjustment took a tap 4 px from the search icon to it),
+  signin-intent finds the sheet's own "Log in" (the foot has one too), and reading-meter pumps one app frame after its scroll
+  (the player reads the corner every frame; the harness runs frames only when advanced). map-names' drag runs as the mirror
+  of its old one: the index's new top took the strip where its names left with their orbs (2 such names at the old top, 0 at
+  the new, measured), and rightwards there are 3.
+
+**Runs.** All from the worktree's root with a local copy of the e2e config (its own port), two workers; the host ran
+two other bakes' suites at the same time (load average 10 to 11 on six cores).
+- The 74 spec files this touches or that read the drawer, its foot, the map's corner, the legend or practice: 1,003 tests,
+  989 passed, 4 skipped, 10 failed. Each was read: signin-intent (twice: the foot's own "Log in"), practice-mix, practice-page
+  P1-C, practice-drawer PD5 and no-identity-in-analytics pinned the old foot (re-pinned above); winbar-fold's measured premise
+  met the docked win bar (its width, above); reading-meter's wall met a crowded player still in reach through its 0.2 s fade
+  (out of reach at once now); map-names' drag lost its subject (mirrored, above); defending-landing D-352 passed run again.
+- Run again after the fixes: 96 tests, 89 passed (P1-A at 390x631 met the foot's 45 px, re-stated above; P1-E and
+  reading-meter's 248, 319 and 523 failed under the load and pass alone: 523 three times in three); practice-page whole 29
+  of 29; map-names' drag three of three alike; the legend's and the corner's readers (winbar-fold, sidebar, opponent-off,
+  reader-fold, land-layers, state-win, roll-execution, share-camera, game-value-live, free-roam-article, coldstart-probe,
+  map-names, reading-meter, belt-avatar) 150 tests, 145 passed, 4 skipped, 1 failed (the fade, then fixed); reading-meter's
+  wall and belt-avatar three times each, 18 of 18.
+- `npm run test:units`: 2,172 of 2,172.
+- `--grep @curated`: 62 of 64. bundle-version wants the site build's stamp on postscript.js (this seat serves the v1.357.0
+  site build; `npm run build` is not a seat's); payload-first-hand is the bytes below (first hand +6,260 B on its baseline,
+  over the 6,000 B step cap).
+
+**Bytes (as first built; the trim's are in "The trim" above).** Eager +5,203 B gzip on GI1's build (398,693 → 403,896; about 3.8 kB of it neural.js, 1.3 kB neural.css): the
+two-tier foot, the map's player and play, the belt drawing (the knot alone is about 780 B) and their styles. That is over
+the 5,000 B step cap and over the owner's 400,000 B action line: the gate (e2e-full) stops this build, and the coordinator
+holds the decision. Deferred +133 B raw (589,885 → 590,018), all of it reader.js (the index's top); the ceiling is set to
+that measure in its own commit (ruling A).
+
+**Stored data.** No key is added, renamed or reshaped; the avatar and the slab read what is stored (the pace reads the
+progress blob's `days`, already loaded as `_days`; the guest's link reads `srs`, `moves` and the lists in memory; the save
+offer still reads `rollDays`). One existing key is written at new moments: `bjj_save_lines` (SAVE1's browser mark), by the
+belt's line, which stands in the foot over the badge now (the badge's own line went with UXLAB #81, this round) and by the guest's "Log in"
+(`_badgeCta` flushes the mark before the dialog, as a Save does). The reader of v1.401.0 found its MEANING changed (a day
+marked for a line nobody saw, finding 3 above); fixed, so a mark again means a line shown.
+
+
+**This round (8 Dec 2026): renumbered to v1.401.0 on dev v1.388.0; the owner's Q5 a and Q8 a; what the reader replaces, dropped; SLEEP1.**
+- **Merged** origin/dev e76171105 (v1.388.0: PR #516 list decks, PR #518 SLEEP1, ROOM1's deferrals) as a real merge: five
+  bookkeeping conflicts (package.json and its lockfile, budget_site.json, build_fingerprint.json, this archive), each to dev's
+  side or both (the archive), none replayed by rerere; app.src.jsx and helmet.html merged clean, no hunk within 15 lines of the
+  other side's. The wire regenerated (5 unit files read dev's new wire shapes: learning content, dossiers, link runs, concepts,
+  search rank; 24 of 24 green after). Renumbered v1.371.0 -> v1.401.0 in its own commit (136 names in 36 files).
+- **Q5 a** (a short phone while a card is open shows the goal slab alone): under 700 px tall (APTS-R4: the real p10 is 631)
+  at a phone's width (640 px, `isMobile`), while a card is open on Master the game's page (the page wears
+  `data-master-card`, PUX1), the you row hides (helmet.html, one rule, `:has()` as reading.css uses it); it is back when the
+  card folds (≡, back to the list). The first cut keyed it on the slab's `data-practicing` (the whole page) and folded by
+  the drawer's back only: on the list behind ≡ the you row stayed hidden, and the practice branch's slab press, which folds
+  the card to that list, would have left it so (int-uxlab pins that press; here the slab's press is Master the game's door).
+  belt-avatar.spec.ts, by touch: 390x631, a card open: the you row hidden, the foot the slab alone, on screen, its last row;
+  ≡: back, the page still up; the drawer's back: both tiers; 390x844: it stays. Red on the build before at "the you row
+  hides while the card is open" (844 green); the first cut's rule RED at "the you row is back once the card folds" (390x631; 844 green). Q5-M1 (the short line at 600 px)
+  RED at "the you row hides while the card is open"; Q5-M2 (the rule without `:has([data-master-card])`) RED at "the you row is back once the card folds". master-list.spec.ts's "the badge's avatar, on
+  screen in practice" (the first round's) was RED at 390x631 in the sweep (Q5 a hides it there): restated, hidden on a short
+  phone while the card is open, holding the number, and on screen again once the card folds (on the first cut's build RED at "the card folded: the badge's avatar on screen, holding it").
+- **Q8 a** (a black belt's number from the start; the label back to 11 px): a black belt (`_beltBlack`, level >= 20, the one
+  `ngBeltAvatarState` gives a tag) asks its row when the belt's drawing lands (`_ensureBeltArt`: after the first hand, the
+  first press or key, never on the boot path; payload-first-hand: neither belt-art.js nor a live deck on boot), once more from
+  `_syncBelt` if asked before the game was in, so the map's player wears its number with the drawer never opened. The tag
+  stays at 24/38, 8.5 px on an 11 px line, and is 11 px tall again. Measured (Chromium, the tag's own face): the digits' ink is
+  6 px tall on a whole-pixel baseline, so in the 11 px box its centre is 0.5 px high (the best an odd box allows) and in the
+  12 px box 1.0 px high. belt-avatar.spec.ts: the number on the map's player, drawer never opened (1440, 390x844); the label
+  11 px, at 24/38, its digits' centre within 0.5 px (read to 0.01 px). Red on the build before at "the number on the map's
+  player, the drawer never opened" (both: "" for the number) and at "the label is 11 px". Q8-M1 (no black ask when the
+  drawing lands) RED at the first; Q8-M2 (12 px) RED at "the digits' centre within 0.5 px" (1.000 px high).
+- **Dropped, as READER & CHROME's v1.390.0 has them** (its hunks taken verbatim where they meet this code): the legend stepped
+  right of the map's player and its win bar cut to the index's column (helmet.html: until the reader lands, the legend is
+  back at dev's own seat, so on this branch alone it shares the bottom-left corner with the player); `_placeBadgeLine` and
+  `_saveHeld` (UXLAB #81: no line over the badge on a later day; the reader's `_saveLater()` takes `_saveHeld`'s place in
+  `_placeBeltLine`; NG_SAVE_LINE_KINDS belt, list, done). `_footLineSeen` kept. The old save-lines assertions were run first
+  on the rebuilt tree (7 red, 3 green), and restated, each saying why: the belt's later day (no line, the belt's or the
+  badge's), the ✕ week on the belt's line (M4 still its mutant), the signed-in browser's control on the belt's first day, and
+  the foot's: a drawer opened straight into Master the game shows the belt's line under Master the game's own belt row (on top
+  of its card, PUX1), never in the foot where the page hides it, the day marked for a line seen. Its first restatement read
+  "no belt row on screen": false at both sizes, measured; M5 (`_footLineSeen` without the page) is EQUIVALENT on that flow
+  (2 of 2 green: the row takes the line first); M5b (the belt's line reading no belt row) RED at "the belt's line, on Master the game's page" (2 of 2).
+- **SLEEP1, what the belt animates or changes over time, against THE INVENTORY.** No mover of its own: nothing of the belt
+  calls `_live`, `after()` or a frame. The thread's width (.4 s), the map player's fade (.25 / .2 s) and the hovers are CSS
+  transitions (the browser runs them; "css" wakes the map for them); the drawing landing, a black belt's number arriving, the
+  slab's line and its fit, the you row's hiding (Q5 a) are DOM writes outside a frame ("dom", once, then sleep; a write of
+  the value already there counts for nothing). The one per-frame reader is `_paintMapYou` (the crowd test, in
+  `updateUiShift`): whatever can crowd the corner arrives by "dom", "css", "input" (a scroll too) or "resize", and its own
+  toggle is an in-frame write, taken back. So no waker is added and no claim: map-sleeps.spec.ts already holds the belt's
+  resting corner (claim 1, the player and its play on screen at boot). map-sleeps.spec.ts on this branch (production mode, one worker): 17 of 19 in its first run, claim 1 ("asleep at rest") and
+  "a move played ... then the map sleeps" red at "a frame was drawn at rest" (woken by "dom"); then 42 of 42 (the file twice,
+  and those two twice more). On bake-base's dev e76171105 build the same day: 19 of 19. What woke it, read by a
+  MutationObserver over the rest on both builds (scratch): the hand's choice-value cards rewriting their stats ("Calculating…",
+  the odds, the threat's win) about 60 to 170 ms into the rest, once in two runs on EACH build, the belt's drawing landed before
+  it on this one and absent on dev's; nothing of the belt's. So the red is dev's own wake at rest on this machine, not the
+  belt's.
+- **Runs.** From the worktree's root, the local config (8492), two workers (map-sleeps and payload-first-hand one), each
+  under the build lock, other bakes' suites between. THE SWEEP: every spec that reads what the touched code renders (the
+  foot, its slab and you row, the avatars and their tag, the map's player, the legend and win bar, the save lines, practice
+  at a phone), 58 files in three chunks (one and two on the first cut's build, three on the open-card rule's): 742 passed,
+  7 skipped (their own), 4 failed, each read.
+  esc-leaves-roll 390x631 "another place at your turn": STALE SPEC, the place picked 9 px under the search icon's new seat
+  (#30) and Chromium's touch adjustment gave the tap to it (the old pick red 3 of 3); it now keeps a thumb's distance, as
+  map-cloze-look does (the file 95 passed, 3 skipped; that test 3 of 3). master-list 390x631 "the badge's avatar, on screen
+  in practice": STALE SPEC, Q5 a (above). map-row-way 1440 "a place opened under the pointer": its premise (the press that opened
+  the place left the pointer on one of its bars) false, the row under it not an ask: 2 red in 31 runs here (the chunk, then 1
+  of 3 alone), none in the 26 since (10 of them with a probe, all traced on failure), 0 of 32 on dev's build; the rows and
+  the pointer measured the same on both (the pointer 2.7 px into the third of six rows, all asks but the fifth). Not
+  reproduced, so not explained: an open item. map-press-closes-page 390x631 "two nodes, a roll, Back":
+  RED 3 of 3 alone, green 3 of 3 on dev's build. Traced: for "a node again" dev picks Williams-Guard at (66,84); here the
+  search icon's seat is inside `someNode`'s 14 px ring there, so the pick was Overhook-Control at (54,397); the tap staged it,
+  the hand's first card dealt under the finger (x 12-185, y 265-438, 38 ms later), and the click the browser sends after a
+  tap played it ("You go for Darce Choke"): the board not held, the next press on a place left the roll (ESC2). On dev's
+  build with that pick forced: the same red, 2 of 2. DEV'S OWN (a tap on a place where the hand then deals plays its first
+  card; reported, not fixed here); the spec's touch is now taken above where the hand deals (y < 224 at 390x631), which keeps
+  the places dev picks there (y 84 to 220): that test 3 of 3, the file 29 of 29, its 390x631 tests twice 22 of 22.
+  The grep's hits outside those files (`data-belt` is the belt ladder's attribute too): e2e/gen's five (the gen config
+  on this worktree's port, one worker) 5 of 5; challenge-curriculum and recall-badge 18 of 18. On the open-card rule's build: belt-avatar, save-lines and master-list 64 of 64; the practice-at-a-phone files (13) 202 of 202; the practice files of chunks 1 and 2 with map-row-way 82 of 82.
+  `npm run test:units`: 2,213 of 2,213, and its Python cases. `npm run ci:validate -- --keep-going`: 29 steps replayed, 26 passed; red: the actionlint pair (no actionlint on this machine, as every round) and the CLAUDE.md budget gate, at this archive alone (below).
+- **Bytes** (check_payload_budget.py and payload-first-hand on the open-card rule's build, the last): eager 398,910 B gzip
+  (+3,454 on dev e76171105's 395,456; this round's limit 399,700, 790 B of room); deferred 578,044 B raw (+4,473 on 573,571:
+  belt-art.js 4,340, reader.js +133; the ceiling set to it in its own commit, ruling A; 21,956 B under the owner's 600,000);
+  first hand 451,305 B gzip, core 418,235 B (+3,511 on dev's 447,794 / 414,724; the core 4,974 B under 423,209).
+- **What could still leave the first download** (each built on a scratch worktree, not committed): the bundles rebuilt from this tree with one candidate each (mdp regenerated,
+  build.mjs; gzip -9 of neural.js + neural.css against the same build without it, 276,819 B). D1, the avatar's drawing and
+  tag CSS (20 rules) moved into belt-art.js and written as a style sheet when it lands: -321 B gzip eager, +1,753 B raw
+  deferred (belt-art.js 6,093); low risk (the drawing and the tag exist only once the file lands, so nothing shows unstyled).
+  D2, the drawer foot's CSS (30 rules: slab, you row, chip, link, cog) as a sheet asked at the drawer's first open (as
+  reading.css): -583 B gzip, about +3.3 kB raw deferred and one request; risk: the foot shows the moment the drawer opens, so
+  it is unstyled until the sheet lands unless the first open waits for it. D3, the slab's painter and fit into belt-art.js
+  (an upper bound): -434 B gzip; risk high, the slab's count must show at the first open, which can come before the file. D4,
+  the cog's icon out of the template: -250 B gzip; the cog would be an empty button until it lands, or go (the badge opens
+  the same menu): the owner's call. None is needed for the 399,700 limit (790 B of room); D1 is the one that costs nothing a
+  player sees.
+- **Docs.** docs/Neural.md 74,017 chars (its ceiling 74,017: at it; never raised). This archive 2,482,218 chars with this section,
+  +19,180 over dev v1.399.3's ceiling 2,463,038 and 30,820 under the 2,513,038 this branch raised it to, once, by +50,000 in its own
+  commit (D-316, the orchestrator's ruling: the merge with dev v1.399.3 put it at 2,478,319). On 8 Dec, at 2,345,667 against dev's
+  ceiling then, 2,313,038 (2,333,756 before that round's section, +20,718: the v1.401.0 entry as the first round left it, with that
+  round's three corrections), no docs ceiling was raised, as ruled: the over was this entry's own narrative, the orchestrator's call.
+
+**This round (14 Dec 2026): merged with dev v1.399.3; D2's fall-through; the figures and the runs on that dev.** Merged origin/dev
+2a6695db1 (v1.399.3: PR #528, every app bundle at esbuild target es2020; PR #525, v1.399.2, practice landings) as a real merge,
+cde838ba7: five conflicts, none replayed by rerere. package.json and its lockfile keep 1.401.0; build.mjs and game-bundles.mjs
+take dev's es2020 (`NG_BUNDLE_TARGET`) on every build, this branch's belt-art.js build included (tests/build_target.test.mjs
+green), with this branch's charset utf8 kept (mastery-gold, belt-art, reader, game-bundles' common); this archive takes dev's
+v1.399.2 and v1.399.3 entries, then this entry whole; app.src.jsx, dev's four specs (one new), the units and the fingerprint
+merged clean (its app rows re-seeded last); the archive's ceiling +50,000 in its own commit (Docs, above). D2'S FALL-THROUGH (LAB BELT
+SEARCH, item 3): the drawer waiting for its sheet took no press by giving the drawer itself `pointer-events:none` as well as its
+contents, so a press inside its box went through to the map, whose press shuts an open drawer (UXLAB #25). Measured on the
+merge, belt-art.js held: e2e/journeys/foot-wait-press.spec.ts (new) red at 1440x900 by mouse and 390x844 by touch, at "the
+drawer stays open" (elementFromPoint: the <canvas>). The shield (helmet.html: the waiting drawer keeps its own pointer events,
+its contents take none, and its pointerdown stops at it, `attachInput`'s overlay stop): green at both. The mutant (the shield
+removed in helmet.html, built, the served neural.css sha256 94670c0a…, the unshielded build's own): red at the same claim, the
+source restored (cmp). The shield costs −26 B raw / −4 B gzip (neural.css; neural.js byte-identical). Three comments in
+app.src.jsx that still named fields d69fb8efa removed (`_paneTransition`, `_bgAutoPaused`, `_currentDeckKey`) say they are
+gone. The stopped run's answer-mode and gameplan-study-live edits (a wait for `data-foot-wait` before a press) are dropped:
+dev's two files ran 66 of 66 on the shielded build (once, then twice over), so the cause they named was not measured here;
+gameplan-study-live :126/:219 (dev's PLAN3 intermittent) did not show. belt-avatar's "the player opens the sidebar" read the
+open foot inside D2's wait (its press on the player is the boot's first, which asks for belt-art.js): 1 red in 7, the disc at
+(13, 834), not (17, 840); it now reads the foot once the drawer shows (belt-art.js 1.5 s late: the old read red 2 of 2, the new
+green 2 of 2). FIGURES (check_payload_budget.py on clean builds, `npm run dev:neural:app`, the served wire equal to neural/dist;
+dev 2a6695db1 built the same way beside it): eager 396,696 B gzip (dev 394,327: +2,369; 3,004 B under this round's 399,700),
+eager raw 1,515,143 B (dev 1,507,688); deferred 592,410 B raw (dev 582,552: +9,858, belt-art.js 9,974, reader.js +14, the
+charset −130), the ceiling stepped to it in its own commit, 7,590 B under the owner's 600,000; payload-first-hand core
+416,073 B (dev 413,617: +2,456; 7,136 B under 423,209), its total 449,143 B gzip (dev 446,687). RUNS (the local config on its
+own port, one worker, each under the build lock): the 26 spec files this branch changes against dev (foot-wait-press among
+them) in four slices, 463 tests: 458 passed, 4 skipped (esc-leaves-roll's own, at 390x631), 1 red (belt-avatar's, above; the
+file 11 of 11 after); answer-mode and gameplan-study-live 66 of 66; `npm run test:units` 2,253 of 2,253; `npm run ci:validate
+-- --keep-going` 29 replayed, 27 passed, red only the actionlint pair (no actionlint binary on this machine).
+
+**The archive's list of what was replaced, for this entry.** These lines stood in that list near this file's head until the
+merge with dev v1.400.0 (PR #526), whose own lines went in at the same place; they are kept here whole, word for word, so
+dev's text stays this file's untouched prefix:
+- **The search icon "next to the open drawer icon"** (owner, v1.254.0: 6 px right of it, at its top) — **moved v1.401.0**
+  under it, in its column, at the drawer's search box row (the owner's lab "medal" #30). legend-search.spec.ts says both.
+- **The badge's "Today: 12 of 20 cards · 2 rolls"** (owner U46 b, v1.242.0) — **left v1.401.0** with the two-tier foot (lab
+  #10): the goal slab says the cards, Last rolls the rolls; `rollDays` is still kept and synced (the save offer reads it).
+- **Practice as a row of the drawer's list, with the belt row under it** (U56 e, U60 b; STAGE2's one belt in the drawer,
+  v1.276.0) — **moved v1.401.0** to the foot as the goal slab, the belt worn by the badge's avatar (lab #10, #89); Master the
+  game keeps its own belt row and number.
+- **The drawer's foot hidden in practice** (challenge-ui.css, v1.248.0) — **shown v1.401.0**, the slab in the practice
+  bar's colour (lab #44, #46); the guest's save line still hidden there. At 390x631 the list is that much shorter (the
+  v1.401.0 entry lists the specs re-stated).
+- **The guest's badge link always "Save"** (v1.242.0) — **"Log in" v1.401.0** until he has something here, then "Save" (lab #10).
+
+**This round, the second of 14 Dec 2026: merged with dev v1.400.0 (PR #526, the practice card); D2 on the card; LAB PARITY against 3987; the figures and the runs.** MERGE: origin/dev e0f61c6ba (v1.400.0, PR #526; v1.399.4, PR #527, the screens gallery) as a real merge, b30b16729: 13 files in conflict, rerere replayed none. app.src.jsx keeps both sides (`applyDeckVisibility`: practice's grid display on the belt's D2 line; `_layoutPane`: practice's block, then `_paintGoal()`); challenge-ui.css takes practice's card-over-the-sidebar block whole, then the belt's rule hiding the guest's save line under the card; docs/Neural.md the belt's foot with practice's removal of its PUX1/≡ sentence (74,016 of 74,017, not raised); this archive dev's text byte for byte, then this entry whole, the belt's 11 lines of the replaced-surfaces list carried into its end (above); budget_docs.json dev's, +50,000 as the number alone in its own commit (94600a84f); budget_site.json and the fingerprint dev's (the deferred steps and the app rows after); 1.401.0. The (A) removals of LAB BELT SEARCH stand. Restated (STALE SPEC, each old claim run first on the merged build, red, no assertion dropped): the five specs in conflict (belt-row, master-cloze, master-list, practice-drawer PD5, practice-page P1-F); belt-avatar's brand ("BJJGraph", lab #65) and Q5 a's fold through `masterListSeam` (≡ gone, U280 d) (fac103dcb); practice-card-over's list scroll (Master the game's row is the foot's slab here) and save-lines' one ✕ (U262 a folds the card first) (b3807ba49). Dev's screens recipe flash-browser-due called the removed `openDueSession`; it now calls `openFlashBrowser("due", "Due Today")` (6eac2d586). D2 ON THE CARD (4c26cab53): the map's play opens the drawer straight on the practice card, and that open can be in D2's wait; the shield gives the press to the drawer, and practice's fold capture folded the card on a press that began on the drawer, so a card the player had not seen was folded and the session dropped (4 of 4 on the merge, 1440x900 mouse and 390x631 touch). The fold now takes no press that began while the drawer waits (`data-foot-wait`). foot-wait-press.spec.ts's new journey: red on the merge at both sizes at "the practice card is still up", green with the guard; mutant F2 (the guard out, served neural.js bb1622c8, the merge's own) red at that claim; mutant F1 (the shield's old rule back, neural.css 80dce37a) red in all four: practice did not change the fall-through, the shield holds it; belt-avatar's foot-wait read holds. LAB PARITY (the lab on 3987 read as a client only: its dock hidden in my page, its event and API calls blocked, no uxai command, nothing started or stopped there; the same seeded player signed in as player@example.com, white belt 0 of 20, a black belt 1003 with 11 of 20, and a guest; 1440x900 by mouse, 390x631 by touch; sheets belt-1440.jpg and belt-390.jpg, and their -after): two gaps, fixed to the lab's computed values, each claim red first (2b1e47bbd): the open card's goal slab is the card's own bottom (#38; #58 over #46: #0b0d18, the card's sides and a hairline, corners 0 0 12 12, no gap under the bar, a ⌄ for the play; hovered, only the ⌄ lights), and the account menu stands 10 px over the slab, its right edge on the you row's (it covered the slab); belt-sheet D2's one-look predicate restated for the practising slab. The rest have a reason: the lab's mock (Guest while signed in), the belt's own (a black belt's number on the map before the drawer's first open), a ruling (Q5 a: the phone's you row under a card), dev moved (#523's first card, the map); no gap left. FIGURES (check_payload_budget.py on clean builds, neural/dist and both served app dirs emptied, the served wire equal to neural/dist; dev e0f61c6ba's own clean build beside it on the same data files): eager 396,887 B gzip (dev 394,455: +2,432; 3,113 B under 400,000, 2,813 under 399,700; −796 B on the delta cap's baseline 397,683, cap +5,000), eager raw 1,515,919 B (dev 1,508,264); deferred 596,190 B raw (dev 585,923: +10,267, belt-art.js 10,385), the ceiling stepped to it twice in its own commits (a3b09f21b, 7d7366837), 3,810 B under 600,000; first-hand core 416,271 B (dev 413,774: +2,497; 6,938 B under 423,209), its total 449,341 B gzip (dev 446,844). RUNS (the local config on its own port, each slice under the build lock, under 20 minutes, on the final build): the 28 spec files this branch changes against dev, with practice-list-route and corridor-reach (the merge reaches them), in six slices: 41 of 42 (the red, belt-sheet D2's "the map's play", made stale by the parity fix and restated: the file 20 of 20 after), 90 of 94 (the 4 red were red on fac103dcb's build too: the merge's stale premises above, restated), 120 of 120 (those two files among them), 176 passed and 4 skipped (esc-leaves-roll's own, at 390x631), 87 of 87, and payload-first-hand alone 1 of 1; `npm run test:units` 2,253 of 2,254 (1 skipped); `npm run ci:validate -- --keep-going` 30 replayed, 28 passed, red only the actionlint pair (no actionlint binary on this machine); `npm run build:forward`, then `npm run validate:dev-hub` OK. The app rows are re-seeded last.
+
+**This round, the third of 14 Dec 2026: LAB PARITY for the phone's map player at 390x631; five gaps fixed to the lab's computed values.** On 075ee76af (dev v1.400.1, PR #529, merged in). The lab on 3987 read as a client only, as before (its dock hidden in my page, its event and API calls blocked, no uxai command, nothing started or stopped there). The landing put aside on both pages the way a player does: one tap on the bare map closes the page whole and the address goes to "/" (BGCLOSE; the lab runs v1.303.0), which frees the corner on both (last round's closes left a section or a notice holding it). The same seeded player signed in as player@example.com (white belt 0 of 20, then black belt 1003 with 11 of 20) and a guest; the computed boxes and styles of the drawer button, the search under it, the play, the belted avatar, the slab and the card, and each one's tap, compared. SAME: every box and gap of the rail (10,16 and 10,62 at 44x44; the play 14,520 44x44; the player 12,571 48x56, 7 px under the play), the belt's drawing, the player's press and hover, the slab and its runs, and every tap (the player and the drawer button open the drawer on its list, the search opens it with the field focused, the play opens Master the game with the slab as the card's own bottom, the slab's tap folds the card). GAPS, each claimed red first (belt-avatar "LAB PARITY", 390x631 by touch and 1440x900 by mouse, c2f038230), fixed in its own commit, each mutant red at its own claim only and its source restored (cmp): the map's play without the icons' drop shadow, lit .06, pressed .95 (#26, #29; 3dcbdaca6); the map's disc with the 1 px ring alone (#11; e5a70a9b9); the map's tag with one soft shadow (#11; 9cc15e6b7, belt-sheet D1 restated as STALE SPEC: alike but for the tag's shadow, 6 of 6); the foot's band as the lab's gradient, .2 to .6 (#2; ba0401564); no band while practising (#38; ccaaa482a). Not gaps: the lab's mock (the white cloth #e9e6dc against the belt row's #e6e2d6; the guest's purple disc and "Guest / Log in" for a signed-in player; "50 days" from its 20 points a day), rulings (Q5 a: the slab alone under a card on a short phone; Q8 a: a black belt's number on the map from the start, the 11 px label; the cog's 44 px ring, Neural.md's Control sizes), and dev moved (the camera, ESC1 v1.343.0; the legend, v1.395.0; the card's content, #523; the drill's background, #526). Sheets: belt-390-map.jpg and belt-390-map-after.jpg. FIGURES (check_payload_budget.py exit 0 on a clean build of bed41c259, neural/dist and both served app dirs emptied, the served wire equal to neural/dist): eager 396,903 B gzip (+16; 3,097 B under 400,000; −780 B on the delta cap's baseline 397,683, cap +5,000), eager raw 1,515,988 B; deferred 596,298 B raw (+108, all belt-art.js, 10,493 B), the ceiling stepped to it in its own commit (bed41c259), 3,702 B under 600,000; first-hand core 416,289 B (6,920 B under 423,209), its total 449,359 B gzip. RUNS (the local config on its own port, under the build lock, on that build): belt-avatar, belt-sheet, foot-wait-press, account-menu, practice-card-over and save-lines 61 of 61; practice-card-frame, practice-drawer, practice-page, master-list, master-cloze, sidebar and history-replay 154 of 154; payload-first-hand 1 of 1. tests/artifacts/build_fingerprint.json is not touched by this round's commits.
+
+**This round, the fourth of 14 Dec 2026: the fix round of PR #530 (D2 re-ruled, the 14 CI reds of run 49346119723, practice-card-frame:191, the independent reader's M1 to M3 and Lows).** On 3e8435319. The parity agent for the phone's map player was stopped on the owner's word, its committed work kept (the third round, above); what it did not compare is in the PR body's Known not-done. D2, MEASURED FIRST on clean app dirs: the foot's rules back in helmet.html's eager sheet, only the belt's drawing deferred (D1 kept), eager gzip 397,672 B (2,328 B under 400,000; -11 B on the delta cap's baseline 397,683, cap +5,000), so option 1 is built (62ccda905): the wait, its shield, `data-foot-wait`, `NG_FOOT_WAIT_MS` and `_footShow` gone, the drawer drawn and pressable on the press that opens it. The foot's look did not move: every computed property of every element of the map's corner (shut), the foot (open) and the practising foot, at 1440x900 and 390x631, a white and a black belt, 0 differences between 3e8435319's build and option 1's. D2's 12 CI reds (reference-search:155, early-presses:234, practice-reader-fixes' 10) green with their specs unchanged. D2's own claims run first on option 1's build: 16 of 17 red, restated (foot-wait-press: drawn at once, a press at the open is the drawer's and folds no practice card; belt-sheet D2: shown on the press by every way, never unstyled, the drawing landing into the open drawer; ABORTED, the reader's M2 as reduced: the foot's icons 20 and 18 px, every foot control pressed, the disc without its belt until the drawing lands, 1440 and 390x631; belt-avatar's foot read, with the drawing held, 906fc35fd), the 17th ("landed before the press") kept; the removed claims named in each file's header and the PR body. Red-proof: W2 (3e8435319's own clean build) red on 20 of the 21 new claims (the 21st, the kept "landed before the press", green on both builds as it should be); W1 (the wait brought back alone, the rules still eager) red on 20 of 21 (the same kept claim green). M1 (93e461914): the slab outside the menu's own press; mutant M1 red at both sizes at "the slab's press shut the menu". M3 (5c776ee63): belt-row's two dropped claims restated on Master the game's own row; mutant M3 red at both sizes at "a quiet placeholder". L1 (ae9257855): a line spent only while the drawer is drawn (W2 red at both sizes). L2 (c039b222c): no days part past 3,650 days, tests/belt_avatar.test.mjs at 3,650 and 3,651 (AV-M10, AV-M11 red; 13 of 13). L4 (legend-search's header), L7 (this entry's local paths out) and the NOTEs (L3, L5, L6, the provenance hash: e9d614da2 is 085fff4cd, the same tree bcca98bbe; the screens tool's names) in 30211facd. HOVER-LIGHTS:666 (1440), APP: dev be49ca270's app green 3 of 3; on the belt the player's corner box was one of the boxes a pointer's name keeps clear of, so Elbow Escape from Back's name had no clear side and kept its usual one, on the article, its star under the page's text (dev: the mirror side, its star on the map, so the test walks the next pair). Fixed (456346f29): the player's box not counted against a hovered pair's name, and the player steps out while that name stands on its corner (`data-yield`); belt-avatar claims it (red before at "its star is the press under its centre"); H1 (the player's box counted again) red there and in hover-lights:666, H2 (the player never yields) red at "the player steps out". LISTS-MENU:367 (390x631), APP: dev green 3 of 3 (its 75 px foot, the ⋮ at 337, the 281 px menu above at 8..289); the belt's 119 px foot put the ⋮ at 293, 4 px short of the 8 px gap, and the menu flipped below over the hand's cards. Fixed (dbd41ad76): above while it fits under the 8 px inset; LM1 (the old rule) red at "the menu covers no card of the hand". PRACTICE-CARD-FRAME:191, TEST TIMING over an APP RACE: under a slow profile (CPU 5x by CDP, deck chunks +1.5 s, --repeat-each 10) red 10 of 10 on dev's app and on the belt's at "no text before the ask" ("Loading 10 cards…" after the 3 s lifter), plain 6 of 6 green on both; restated inside the lifter's 3 s (STALE SPEC, no assertion dropped), test 2 then red 6 of 6 slow at "the card holds the focus" (a lift by the lifter between the card's open and its deck gave no focus). Fixed (30b70442d): `_unframe` gives the focus as the ask's lift does; new 2b (the deck held past 3 s: the frame gives way to "Loading N cards…" in its box, the card that lands holds the focus, Space answers), red before, green plain and slow (12 of 12); F5 (the focus line out) red at "the card holds the focus", on the guarded code too. UNITS on the first final build found two reds: tests/gameplan_study_host_app.test.mjs (the new `_unframe` threw in the stand-in app that draws no page; guarded, c02620f34, red on 30b70442d's source, 12 of 12 after) and tests/neural_dossier_content.test.mjs (a clip dev v1.400.1 took out of the source still in this worktree's generated content: not code, 9 of 9 after scripts/regenerate_neural_data.py); the final build was made again after that regeneration (game-model.worker.js, game-study.js, game-study.worker.js and game-values.js the same size, new bytes) and every final run repeated on it. Each mutant built into the bundle, its served sha256 checked, the source restored (cmp). FIGURES (check_payload_budget.py exit 0 on a clean build of c02620f34, neural/dist and both served app dirs emptied, the served wire equal to neural/dist): eager 397,749 B gzip (+846 on the third round's; 2,251 B under 400,000, 1,951 under 399,700; +66 B on the delta cap's baseline 397,683, 4,934 B of the cap's +5,000 left), eager raw 1,520,561 B; deferred 591,901 B raw (-4,397, all belt-art.js, 6,096 B), the ceiling stepped DOWN to it in its own commit (13b7ae479; its note's eager 397,750 B was measured before the guard), 8,099 B under 600,000; first-hand core 417,146 B (6,063 B under 423,209), its total 450,216 B gzip. RUNS (the local config on its own port, under the build lock, on that build): the five CI-red files (reference-search, early-presses, practice-reader-fixes, hover-lights, lists-menu) 126 of 126; practice-card-frame --repeat-each 5 20 of 20; belt-avatar, belt-sheet, foot-wait-press, belt-row, account-menu, sidebar, save-lines and legend-search 102 of 102; practice-card-over, practice-drawer, practice-page, master-list, master-cloze, map-press-closes-page, esc-leaves-roll and map-cloze-look 236 passed, 4 skipped (esc-leaves-roll's own at 390x631); payload-first-hand 1 of 1; `npm run test:units` 2,255 of 2,255. No local full suite.
+
+**Then, the same evening: practice-card-frame:191 out of this PR, by the orchestrator's order.** Its fix is its own PR (v1.400.2, seat practiceux), which this belt takes by merging dev. So 30b70442d and c02620f34 are reverted in d032a6b5b: the spec is dev's byte for byte and `_unframe` is dev's again. The round's findings went to that seat through the orchestrator: under the slow profile (CPU 5x, decks +1.5 s) test 2 was red 10 of 10 on dev be49ca270's app and on the belt's alike, at "no text before the ask" (the 3 s lifter lifts the frame onto the card's own "Loading N cards…" before the first ask); with that claim bounded to the frame's 3 s, the belt's app was red 6 of 6 at "the card holds the focus" (a lift by the lifter before the deck lands gives no focus; dev's `_unframe` is the same code). FIGURES on a clean build of d032a6b5b (check_payload_budget.py exit 0; neural/dist and both served app dirs emptied, the served wire equal to neural/dist): eager 397,687 B gzip (+4 B on the delta cap's baseline 397,683, cap +5,000; 2,313 B under 400,000), eager raw 1,520,318 B; deferred 591,901 B at its ceiling; first-hand core 417,083 B. RUNS on that build, under the build lock: practice-card-frame (dev's spec) 9 of 9; practice-card-over, practice-page, master-list, practice-reader-fixes and practice-drawer 100 of 100; payload-first-hand 1 of 1; `npm run test:units` 2,255 of 2,255.
+
 ## v1.401.2 — A study earns no coin from the built-in sequences: Tap and Carry On waits for the next real roll (OFF6; 14 Dec 2026)
 
 **The fault** (found by OFF5, the opponent-Off tests, PR #531). A study (Settings' Opponent at Off, `_studyRoll`) keeps the
@@ -26800,7 +27139,7 @@ Research Position, the other sequence (three videos, then a move), needs a `comm
 landing resets its count. No stored key changes: `afterLoss` lives in `_challengeRuntime`, which is not stored; `coins` keeps its
 shape.
 
-**Pinned.** tests/study_uncounted.test.mjs test 5 (the app's own `fx` with the engine and the catalogue loaded) and
+**Pinned.** tests/study_no_coins.test.mjs (the app's own `fx` with the engine and the catalogue loaded) and
 e2e/journeys/off-no-coins.spec.ts (the lost roll in a defender's seat, a study staged from the map, then Normal; its own file, so
 PR #531's helpers in opponent-off.spec.ts are not declared twice when both land). Mutants, each alone, the bundle rebuilt for the
 journey, against a green run: the engine paying a study's `roll_staged` -> both red at "no coin"; `fx` not marking a study's

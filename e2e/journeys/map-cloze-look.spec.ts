@@ -215,10 +215,12 @@ const theRoll = (page: Page) => page.evaluate(() => {
     card: a._landEl && a._landEl.isConnected ? (a._landIdx as number) : null, url: location.pathname }
 })
 /** a point of the visible map with nothing under it (the app's own hover test), or with a node under it (`node`) */
+// A thumb's distance (24 px) from every control as well (v1.401.0): the search icon now stands in the map band's left column
+// (the owner's lab "medal" #30), and a touch's own adjustment takes a tap 4 px from it to it (Chromium's touch adjustment)
 const mapPoint = (page: Page, node: boolean) => page.evaluate((node) => {
   const a = (window as W).__neural, c = a.canvas.getBoundingClientRect(), R = a._viewRect()
   for (let y = c.top + R.top + 14; y < c.top + R.top + R.height - 60; y += 9) for (let x = c.left + R.left + 14; x < c.left + R.left + R.width - 14; x += 11) {
-    if (document.elementFromPoint(x, y) !== a.canvas) continue
+    if ([[0, 0], [24, 0], [-24, 0], [0, 24], [0, -24]].some(([dx, dy]) => document.elementFromPoint(x + dx, y + dy) !== a.canvas)) continue
     a._updateHover({ clientX: x, clientY: y, type: "pointerup", target: a.canvas }); const h = a._hover ? a._hover.idx : -1; a._hover = null
     if (node ? h >= 0 : h < 0) return { x, y, node: h }
   }

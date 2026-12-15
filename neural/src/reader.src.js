@@ -1435,7 +1435,7 @@ class Reader {
     };
     for (const el of [a._execution.card, a.evRef.current, this.articleEl, this.body, this.contents, this.head, this.tools,
       ...this.gameSections.map(s => s.card), a._landEl, a._landFilmEl, a._handCloseEl,
-      a.accountRef.current, a.shareCueRef.current, a._challengeRewardEl, ...a.wrapRef.current.querySelectorAll(".ng-logo,.ng-search,.ng-winbar")]) {
+      a.accountRef.current, a.shareCueRef.current, a._challengeRewardEl, ...a.wrapRef.current.querySelectorAll(".ng-logo,.ng-search,.ng-winbar,[data-map-you] button")]) {
       const r = visible(el); if (r && r.bottom > r.top) occupied.push(r);
     }
     const card = visible(a._execution.card), toast = visible(a.evRef.current);

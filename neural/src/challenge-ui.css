@@ -96,6 +96,12 @@
 .ng-drill[data-practice-page] .ng-mdock { min-height: 46px; }
 .ng-drill[data-practice-page] > [aria-busy] { overflow: hidden !important; }
 .ng-drill[data-practice-page] > [aria-busy] > * { visibility: hidden; }
+/* The drawer's foot stays under the practice card (v1.401.0, the owner's lab "medal" #44 / #46): its goal slab closes the card from
+   below and reads the day's goal and the days to the next step (belt-art.css, `.ng-goal[data-practicing]`). The guest's save
+   line in the foot does not show there, so a phone's card keeps that room (app.src.jsx `_footLineSeen` reads this). */
+[data-practice-page] .ng-acctwrap [data-save-line] {
+  display: none !important;
+}
 [data-practice-section] {
   color: #c4cfe2;
   font-size: 12px;

@@ -112,12 +112,21 @@ const someNode = (page: Page, touch = false) => page.evaluate((touch) => {
   // tap went to the card's ✕ (Chromium's touch adjustment gives a near miss to the control), and nothing on the page had moved.
   // A touch press is therefore taken only where `bare` takes one: its 14 px ring all map. Which node lies there depends on the
   // camera's framing at that moment, which is why it came and went (PR #474 x2, PR #475, DRAW2's CI once before OPEN1).
+  // AND ABOVE WHERE THE HAND DEALS (v1.401.0). A tap stages the place on its pointerup and the hand deals at once; the click
+  // the browser sends after the tap goes to whatever is under the finger by then. At 390x631 the hand's first card stands at
+  // x 12-185, y 265-438 38 ms after the tap (traced), so a place pressed there ("a node again", Overhook-Control at (54,397))
+  // played that card ("You go for Darce Choke"): the board was not held, and the next press on a place left the roll (ESC2)
+  // instead of opening it. The same on dev's own build with that place's pick forced (scratch, 2 of 2): dev's, reported; this
+  // branch met it because the search icon's seat (#30) put the place dev picks (Williams-Guard, (66,84)) inside its ring. The
+  // file's one touch size is 390x631: a touch is taken above y 224 there (the hand's card from y 248, less a thumb's 24 px),
+  // which keeps the places dev picks in the two-nodes test (y 84 to 220).
   const ring = touch ? [[0, 0], [14, 0], [-14, 0], [0, 14], [0, -14], [10, 10], [-10, 10], [10, -10], [-10, -10]] : [[0, 0]]
+  const below = touch ? innerHeight * 224 / 631 : Infinity
   try {
     for (const kind of ["positions", "transitions", "submissions"]) for (const n of a.nodes) {
       if (n.ty !== kind || (here && (n.idx === here.idx || n.idx === here.pi))) continue
       const x = rect.left + a.W / 2 + (n.x - a.cam.cx) * s, y = rect.top + a.H / 2 + (ly(n) - a.cam.cy) * s
-      if (x < 20 || y < 46 || x > innerWidth - 20 || y > innerHeight - 20 || !ring.every(([dx, dy]) => document.elementFromPoint(x + dx, y + dy) === a.canvas)) continue
+      if (x < 20 || y < 46 || x > innerWidth - 20 || y > innerHeight - 20 || y > below || !ring.every(([dx, dy]) => document.elementFromPoint(x + dx, y + dy) === a.canvas)) continue
       a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
       // `pending`: the reader had a layout frame still to run when this point was measured (CLAUDE.md 6.3); `whole` settles it
       if (a._hover?.idx === n.idx) return { x, y, idx: n.idx as number, id: n.id as string, pending: !!a._reader?.layoutFrame }

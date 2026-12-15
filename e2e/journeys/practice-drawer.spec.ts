@@ -18,7 +18,8 @@ const CLASSIC = { answerMode: "classic" } as const
  *  PD4  every answer button is at least 44 px tall, inside the drawer and on screen with the corpus's longest answer
  *       (160 characters, the ceiling `mcClip` allows a choice) and its longest explanation, at 390x631 too; and the
  *       choices of a recognition card
- *  PD5  Practice keeps its own solid background, and the badge stays hidden while practising
+ *  PD5  Practice keeps its own solid background, and the drawer's foot stays while practising, its goal slab marked so
+ *       (v1.401.0, the owner's lab "medal" #44 / #46; from v1.248.0 the foot, badge and all, was hidden while practising)
  *
  * Presses are a player's: `j.clickByMouse` (measured centre, `elementFromPoint` names the target, no scrolling); a
  * control below the fold is first scrolled to as a player scrolls the drawer. The harness serves the real
@@ -308,7 +309,7 @@ for (const vp of [{ width: 390, height: 631 }, { width: 390, height: 844 }, { wi
 // PD5 SINCE v1.400.0 (the owner's lab #38, #58 and #71; before: the drawer turned opaque, #111522, and the badge hid while
 // practising): the sidebar keeps its own background behind the card, the card is a solid dark sheet, and the foot's row stays,
 // the seam the day's goal slab stands on
-test("PD5: the card is a solid dark sheet over the sidebar, which keeps its background; the foot's row stays", async ({ page }) => {
+test("PD5: the card is a solid dark sheet over the sidebar, which keeps its background; the foot's row stays, its goal slab marked practising", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   const j = journey(page, CLASSIC); await j.boot("/");
   await page.waitForFunction(() => !!(window as any).__neural.curriculum);
@@ -317,7 +318,8 @@ test("PD5: the card is a solid dark sheet over the sidebar, which keeps its back
   const look = () => page.evaluate(() => {
     const card = document.querySelector(".ng-drill[data-practice-page] > .ng-pane-drillhead + div") as HTMLElement | null;
     return { bg: getComputedStyle(document.querySelector(".ng-drill")!).backgroundColor, card: card ? getComputedStyle(card).backgroundColor : null,
-      badge: getComputedStyle(document.querySelector(".ng-acctwrap")!).display !== "none" };
+      badge: getComputedStyle(document.querySelector(".ng-acctwrap")!).display !== "none",
+      practising: document.querySelector("[data-goal-slab]")!.hasAttribute("data-practicing") };
   });
   const home = await look();
   expect(home.badge, "the badge shows at the foot of the list (control)").toBe(true);
@@ -326,6 +328,9 @@ test("PD5: the card is a solid dark sheet over the sidebar, which keeps its back
   expect(practising.bg, "PD5: the sidebar's own background, unchanged behind the card").toBe(home.bg);
   expect(practising.card, "PD5: the card is a solid dark sheet (#58)").toBe("rgb(11, 13, 24)");
   expect(practising.badge, "PD5: the foot's row stays under the card").toBe(true);
+  // v1.401.0 (#44 / #46): the foot's goal slab, the card's seam, says the day's goal and the days to the next step
+  expect(practising.practising, "PD5: its goal slab is marked practising").toBe(true);
   await j.clickByMouse("[data-pane-back]", "the dimmed head: fold");
-  expect((await look()).badge, "the badge is there with the list").toBe(true);
+  const back = await look();
+  expect([back.badge, back.practising], "the foot is there with the list, its slab no longer practising").toEqual([true, false]);
 });
