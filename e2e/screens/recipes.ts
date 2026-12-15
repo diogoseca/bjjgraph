@@ -209,7 +209,6 @@ Object.assign(recipes, {
   "unsub-invalid": { via: "render", run: (c) => fnRender(c, "functions/unsubscribe.js", { url: "https://bjjgraph.org/unsubscribe" }, UNSUB_ENV) },
   "unsub-error": { via: "render", run: async (c) => fnRender(c, "functions/unsubscribe.js", { url: await unsubUrl(), method: "POST", form: { confirm: "1" } }, UNSUB_ENV,
     () => new Response("down", { status: 503 })) },
-  "ping-json": { via: "render", run: (c) => fnRender(c, "functions/ping.js", { url: "https://bjjgraph.org/ping" }, {}) },
   // the digest email, through the module the Worker sends with
   "digest-first-day": digest("first-day"),
   "digest-typical": digest("typical"),
