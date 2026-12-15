@@ -281,6 +281,10 @@ const NG_INTRO_HANDOVER = 3.2;     // s: the intro hands a URL arrival (and a bo
 // THE SLEEP (SLEEP1, `startLoop`): calm frames in a row before the loop stops asking for frames. Three, not one: a change
 // measured on the frame after it (a docked card's rect, a band the camera then frames) gets its frame before the sleep.
 const NG_SLEEP_CALM = 3;
+// THE WIN BAR FADES BESIDE A PAGE (WINFADE, owner, 2026-12-15): with any section of a node's page on screen (`_mapAlone` false),
+// the bar goes this long after it last showed a new value or last came into view (`updateUiShift`, the fade's one writer).
+// Seconds of the frame clock (`this.now`: the page's real time, paused game or not; the pumped clock in test mode).
+const NG_WINBAR_FADE_S = 3;
 // THE HOVER'S PULSES PER REST (HOVER6, the orchestrator's ruling on the reader's M2 of PR #511): a dash every 2.6 s while a
 // mouse rests on a lit node woke the map ~44% of the frames it drew before SLEEP1, for as long as the mouse stayed. So at
 // most this many per rest; then the way is drawn still (as under reduced motion) and the map sleeps. A new rest (any move,
@@ -653,7 +657,7 @@ class Component extends DCLogic {
       shareCueRef: this.shareCueRef,
       closeDeck: () => this.setDeckOpen(false), drawerHome: () => this.drawerHome(), openSignup: () => this._badgeCta(),
       legendMarkRef: this.legendMarkRef,
-      accountRef: this.accountRef, acctChipRef: this.acctChipRef, acctMenuRef: this.acctMenuRef, acctCtaRef: this.acctCtaRef, toggleAccountMenu: () => this.toggleAccountMenu(),
+      accountRef: this.accountRef, acctChipRef: this.acctChipRef, acctMenuRef: this.acctMenuRef, acctCtaRef: this.acctCtaRef, toggleAccountMenu: (e) => this.toggleAccountMenu(e),
       goalSlabRef: this.goalSlabRef, openGoal: () => this._goalPress(),
       mapYouRef: this.mapYouRef, mapPlay: () => this._mapPlay(), mapPlayer: () => this._mapPlayer(),
       modalRef: this.modalRef, modalCardRef: this.modalCardRef,
@@ -8811,9 +8815,16 @@ class Component extends DCLogic {
       detail.appendChild(explanation);
       // authored but not here yet: opening the row IS the request for it (and, after a dropped
       // chunk, the retry) — same contract as the roll history's rows.
+      // A ROW THE PAGE DREW AGAIN DRAWS NOTHING (FRAME191, v1.401.3). Row ids are positions ("s0"), so after a redraw
+      // (`_practiceRefill`: the late swap, a guard landing, `renderSession`) the new row at a place has the old row's id. A
+      // chunk that lands after that ran this callback for the old, detached row: its `build` registered `_miniReg["s0"]` again,
+      // over the card on the page, and Space, ⏎ and ← → (`_focusedMini`) acted on a card nobody could see (CI: "Space: the
+      // answer", 0 shown, on PR #531's run). The sheet is never moved, so a row out of the document never comes back; the row
+      // that replaced it asks for the same chunk (`hydrateDeck` hands it the same promise) and draws it. Pinned by
+      // e2e/journeys/practice-card-frame.spec.ts (4; mutant S)
       if (ncards && !resident) {
         this.hydrateDeck(key).then(() => {
-          if (detail.style.display === "none") return;
+          if (!detail.isConnected || detail.style.display === "none") return;
           if (!this._cardsOf(((this.flashcards && this.flashcards.decks) || {})[key])) return;
           if (s.plan || s.review) this._gameplanProgress(s);
           if (s.practice) this._masterUnanswered(s, key);   // its cards have landed: the same rule, now that they can be read (L1-R3)
@@ -9743,10 +9754,15 @@ class Component extends DCLogic {
   // latch, never freezes the roll clock. Esc closes it FIRST (before any gameplay overlay),
   // and any outside tap closes it — the closer is a CAPTURE-phase pointerdown, so surfaces
   // that stop propagation (the pane, the option cards, the logo) still count as "outside".
-  toggleAccountMenu() { if (this._acctMenuOpen) this.closeAccountMenu(); else this.openAccountMenu(); }
-  openAccountMenu() {
+  // TWO CONTROLS OPEN IT (v1.401.0: the badge and the cog; v1.401.4, the reader's R3): both say whether it is open
+  // (`aria-expanded`, `_acctOpeners`), and closing it hands focus back to the one that opened it (`_acctOpener`), not always to
+  // the badge (account-menu.spec.ts claim 10)
+  toggleAccountMenu(e) { if (this._acctMenuOpen) this.closeAccountMenu(); else this.openAccountMenu(e && e.currentTarget); }
+  _acctOpeners() { return [...(this.accountRef.current?.querySelectorAll('[data-you-row] [aria-haspopup="menu"]') || [])]; }
+  openAccountMenu(opener) {
     const m = this.acctMenuRef.current; if (!m || this._acctMenuOpen) return;
     this._acctMenuOpen = true;
+    this._acctOpener = opener && this._acctOpeners().includes(opener) ? opener : this.acctChipRef.current;
     this.renderAccountMenu();
     // PORTAL to the app root: the fixed wrap div is its own stacking context, so root-level
     // overlays (the landing card at z5, the combo pop at z72) paint over ANYTHING inside it —
@@ -9766,7 +9782,7 @@ class Component extends DCLogic {
     m.style.zIndex = "90"; // Z LADDER (helmet.html): deliberate band — above combo 72, under the modal 95
     m.style.display = "flex";
     m.setAttribute("data-open", "1");
-    if (chip) chip.setAttribute("aria-expanded", "true");
+    for (const b of this._acctOpeners()) b.setAttribute("aria-expanded", "true");
     // THE GOAL SLAB IS OUTSIDE IT (the independent reader of v1.401.0, M1): the slab shares the menu's wrap (the foot), but its
     // press opens Master the game (or folds its card), and the menu left open stood over the card; a press there closes it as
     // any press outside does (account-menu.spec.ts)
@@ -9779,7 +9795,7 @@ class Component extends DCLogic {
     this._on(document, "pointerdown", this._acctMenuAway, true);
     // THE MENU IS REACHED BY KEYS (SIDE-R2 M7): it is portaled out of the drawer, so Tab from the badge
     // never arrived in it. Opening moves focus to its first item; the arrows, Home and End walk the items
-    // (`role=menu`'s own keys), Tab leaves it, and closing hands focus back to the badge.
+    // (`role=menu`'s own keys), Tab leaves it, and closing hands focus back to the control that opened it (R3).
     if (!m._ngKeys) {
       m._ngKeys = true;
       m.addEventListener("keydown", (e) => {
@@ -9798,10 +9814,11 @@ class Component extends DCLogic {
   closeAccountMenu() {
     if (!this._acctMenuOpen) return false;
     this._acctMenuOpen = false;
-    const m = this.acctMenuRef.current, chip = this.acctChipRef.current;
-    if (m && chip && m.contains(document.activeElement)) chip.focus({ preventScroll: true });
+    const m = this.acctMenuRef.current, back = this._acctOpener?.isConnected ? this._acctOpener : this.acctChipRef.current;
+    this._acctOpener = null;
+    if (m && back && m.contains(document.activeElement)) back.focus({ preventScroll: true });
     if (m) { m.style.display = "none"; m.removeAttribute("data-open"); }
-    if (chip) chip.setAttribute("aria-expanded", "false");
+    for (const b of this._acctOpeners()) b.setAttribute("aria-expanded", "false");
     if (this._acctMenuAway) { document.removeEventListener("pointerdown", this._acctMenuAway, true); this._acctMenuAway = null; }
     return true;
   }
@@ -10109,8 +10126,10 @@ class Component extends DCLogic {
    * same predicate as the panel's `data-practice-page`, written by `_layoutPane`), and `practiceOpen()`.
    */
   _goalSlab() { return this.goalSlabRef?.current || null; }
-  /** the slab's press: Master the game's door (one method, so the card that grows from it has one place to change) */
-  _goalPress() { this.openPlanSession("due"); }
+  /** the slab's press: Master the game's door (one method, so the card that grows from it has one place to change). It shuts the
+   *  account menu first (v1.401.4, the reader's R1): a press there already did (`_acctMenuAway`, a pointerdown), but Enter on
+   *  the focused slab is no pointerdown, so the menu stayed over the card it opened (account-menu.spec.ts claim 9) */
+  _goalPress() { this.closeAccountMenu(); this.openPlanSession("due"); }
   /** IS MASTER THE GAME OPEN in the drawer, on screen: the slab's `data-practicing`, the panel's `data-practice-page` while shown */
   practiceOpen() { return !!this.deckShown && this._practiceInDrawer(); }
   // PAINTED IN PLACE (FGD13's rule for the stat row this replaces): `_refreshGameplanUI` lands whenever
@@ -10268,13 +10287,20 @@ class Component extends DCLogic {
    * three calm frames) and not measured. If it shows in a profile: test only when a listed surface's rect changed, or every Nth
    * frame.
    */
+  /** a pointer's name standing on the corner in the frame last drawn (the name pass, `onYou`): the player steps out without moving
+   *  the index's seam (`data-yield`, not `data-crowd`: the index keeps its place, so the name keeps its own). WRITTEN IN THE FRAME
+   *  THAT DECIDES IT (v1.401.4, R2): the loop calls it right after `draw()`, as well as `_paintMapYou` (`updateUiShift`, which
+   *  runs BEFORE the draw, so it read the frame before): on a map that sleeps once the mouse rests (the bare map) the frame that
+   *  drew the name was the last, and the player never stepped out (belt-avatar.spec.ts claim 8) */
+  _paintMapYield() {
+    const el = this.mapYouRef?.current; if (!el || this.deckShown) return;
+    const give = !!this._nameOnYou;
+    if (el.hasAttribute("data-yield") !== give) el.toggleAttribute("data-yield", give);
+  }
   _paintMapYou() {
     const el = this.mapYouRef?.current; if (!el || this.deckShown) return;
     const me = el.getBoundingClientRect(); if (!me.width) return;
-    // a hovered pair's name standing on the corner in the frame last drawn (the name pass, `clear`): the player steps out
-    // without moving the index's seam (`data-yield`, not `data-crowd`: the index keeps its place, so the name keeps its own)
-    const give = !!this._nameOnYou;
-    if (el.hasAttribute("data-yield") !== give) el.toggleAttribute("data-yield", give);
+    this._paintMapYield();
     const H = this.H || window.innerHeight, op = this.optionsRef.current;
     const hits = (node) => {
       if (!node?.isConnected) return false;
@@ -17153,7 +17179,26 @@ class Component extends DCLogic {
     const gone = !this._within(this._legendAt, 3);
     if (leg) { leg.toggleAttribute("data-gone", gone); leg.toggleAttribute("data-away", !alone); leg.parentElement.style.bottom = (cue.height ? this.H - cue.top + 12 : 30) + "px"; }
     // OFF1: a study has no Win %, so the bar is away for the whole study
-    if (bar) bar.toggleAttribute("data-away", !!this._studyRoll || !alone && !!this._reader?.barUnder);
+    const away = !!this._studyRoll || !alone && !!this._reader?.barUnder;
+    if (bar) {
+      bar.toggleAttribute("data-away", away);
+      // THE BAR FADES BESIDE A PAGE (WINFADE, owner, 2026-12-15, before the release: "remove the win lose bar, it should fade out
+      // after 3s when other elements are shown like any article things"; then "any article sections"). With any section of a node's
+      // page on screen (`!alone`: Moves, Questions, the film, the article's sections) and the bar not away by the rules above, it
+      // shows for NG_WINBAR_FADE_S and then fades (`data-faded`, helmet.html: .3s, then hidden: out of hit-testing and the
+      // accessibility tree, as away is). The map alone keeps it, as before. ONE TIMER, ONE OWNER (§6.5): this writer, every frame,
+      // holds `_winAt` (when the count began) and the attribute. Its lifters, all named here: a new value (`_winVer`, which only
+      // `_paintWinThermometer` moves: another number, or a new decision's), and the bar coming into view with a page up (`live`
+      // turning true: the page opening over the map alone, or the bar back from away). Nothing else writes either. Not an `after()`
+      // timer (`startRoll` clears those) and not the game clock (a paused roll still fades): the frame clock, asked through
+      // `_within`, so a map asleep before the 3 s end wakes at them (SLEEP1). Opponent Off stays away (OFF1): a fade never shows a bar.
+      // Pinned by e2e/journeys/winbar-fade.spec.ts. This writer also runs off a frame (the pane, the layers, a resize): `now` is
+      // then the present while the map sleeps (`get now`), so a page opened on a map asleep for minutes starts its count there.
+      const live = !alone && !away, v = this._winVer | 0;
+      if (v !== this._winSeen || live && !this._winLive) this._winAt = this.now;
+      this._winSeen = v; this._winLive = live;
+      bar.toggleAttribute("data-faded", live && !this._within(this._winAt, NG_WINBAR_FADE_S));
+    }
     // fade the key out only while option cards actually overlap it; fade back in otherwise
     if (leg && op && !gone) {
       let overlap = false;
@@ -17934,6 +17979,11 @@ class Component extends DCLogic {
     this.adv.shown = true; this.adv.stale = false;
     if (prev != null && Math.abs(win - prev) >= 0.02) { this.adv.glow = 1; this.adv.sign = win > prev ? 1 : -1; this.adv.glowMag = Math.min(1, Math.abs(win - prev) * 2.8); }
     this._winView = { text, handId: snapshot.handId };
+    // WINFADE: another number, or a new decision's (a move landed, a new roll), brings a faded bar back (`updateUiShift`, the
+    // fade's one writer, reads `_winVer`). Compared with the last NUMBER painted, not `_winView` (blank between decisions), so the
+    // same hand re-solved to the same number is no change.
+    const last = this._winLast;
+    if (!last || last.text !== text || last.handId !== snapshot.handId) { this._winVer = (this._winVer | 0) + 1; this._winLast = this._winView; }
     if (label) { label.textContent = "Win " + text; label.setAttribute("data-win-chance", text); }
   }
   // The state's own Win %, V(s), exactly as the win bar prints it: _paintWinThermometer is the one place it is worked out, and this
@@ -20562,10 +20612,17 @@ class Component extends DCLogic {
    *  (updateUiShift). Read from the screen, not from game state: at "/" that is the boot before the first landing, and free roam,
    *  which puts the left node's article and its index away (U123, `_putReaderAway`: hidden, not collapsed, so the article keeps its
    *  box and only the computed visibility below tells) until the next landing or an article opened on purpose. A page (Principle,
-   *  Learning, System) is never put away, so the key stays away while one is open. */
+   *  Learning, System) is never put away, so the key stays away while one is open. WINFADE (2026-12-15): and the reader's Moves (the
+   *  hand it adopted), so the answer is "no section of a node's page on screen", the one test the key, WINBAR1 and the fade read. */
   _mapAlone() {
-    const H = this.H || window.innerHeight;
-    return ![this._landEl, this._landFilmEl, this._reader?.articleEl].some((el) => {
+    const H = this.H || window.innerHeight, row = this.optionsRef.current;
+    // WINFADE (owner, 2026-12-15: "any article sections"): the dealt hand, once the reader holds it as its Moves section, counts as
+    // the others do: in the reader's column on a phone the article can start below the fold while Moves alone shows (its card closed,
+    // no film), and with the practice card's article put away the column's Moves stays playable. A hand still on the bare map, before
+    // the reader adopts it (the opening's first hand, for a moment), is the roll's tray, not a section: the map stays alone, as before
+    // (sidebar.spec.ts reads it so, past the key's 3 s at 390).
+    const moves = row?.children.length && this._handShown() && this._reader?.root.contains(row) ? row : null;
+    return ![this._landEl, this._landFilmEl, this._reader?.articleEl, moves].some((el) => {
       if (!el?.isConnected) return false;
       const r = el.getBoundingClientRect();
       return r.width > 0 && r.height > 0 && r.bottom > 0 && r.top < H && getComputedStyle(el).visibility !== "hidden";
@@ -25523,7 +25580,7 @@ class Component extends DCLogic {
         this.trail = this.trail.filter((e) => this.now - e.time < 2.8);
         if (this.trail.length) this._live("trail");
         if (this.now - (this._litT ?? -99) < 3.2) this._live("flare");   // a lit node's bloom (1.9 s) and its name (3.2 s) fade
-        if (!this._noDraw) this.draw();
+        if (!this._noDraw) { this.draw(); this._paintMapYield(); }
       }
     }
   }
@@ -26095,7 +26152,13 @@ class Component extends DCLogic {
       // other paint) is still removed with its menu, so a menu is never left open over a position that is no longer the seat.
       if (r.width > 0 && r.height > 0 && cs.display !== "none" && cs.visibility !== "hidden" && o >= 0.05) blocks.push({ l: r.left - cv.left, r: r.right - cv.left, t: r.top - cv.top, b: r.bottom - cv.top, el, o, cv, pick: el === this._pickEl && !!this._pickAnchor?.hasAttribute("data-seat-star"), you: el === this.mapYouRef?.current });
     }
-    return { blocks, l: this._paneLayout().left, r: this.W, b: this.H, v: blocks.map((b) => [b.l, b.t, b.r, b.b].map(Math.round)).join(";") };
+    // THE PLAYER'S CORNER, SHOWN OR NOT (`you`; v1.401.4, the reader's R2): the step-aside test (`_nameOnYou`) reads it where it
+    // is laid out. `blocks` drops the player once it fades (opacity under 5%, then visibility), and the test read `blocks`: the
+    // next frame drawn put it back, so while frames ran it flickered (out, back, out, every 0.2-0.3 s), and once they stopped it
+    // stood over the name (belt-avatar.spec.ts claims 7 and 8, "every frame")
+    const ye = this.deckShown ? null : this.mapYouRef?.current, yr = ye?.isConnected ? ye.getBoundingClientRect() : null;
+    const you = yr && yr.width > 0 && yr.height > 0 ? { l: yr.left - cv.left, r: yr.right - cv.left, t: yr.top - cv.top, b: yr.bottom - cv.top } : null;
+    return { blocks, you, l: this._paneLayout().left, r: this.W, b: this.H, v: blocks.map((b) => [b.l, b.t, b.r, b.b].map(Math.round)).join(";") };
   }
   // DOES CONTROL `q` HIDE THE ORB whose silhouette box is `o` (canvas px, already wholly inside `q`)? Only where it PAINTS
   // over it (v1.278.1, NEXT1 part 2; the reader's last check of #410: a box alone hid orbs the player sees, 17 names lost at
@@ -26895,6 +26958,9 @@ class Component extends DCLogic {
       // page, Elbow Escape from Back's name had been mirrored onto the article, its star under the page's text), and the
       // player steps out while that name stands within 8 px of it (`_nameOnYou`, read by `_paintMapYou`: `data-yield`)
       const clear = (l, r, t, b, own) => l >= NB.l + 4 && r <= W - 4 && t >= 4 && b <= H - 4 && !claims.concat(NB.blocks).some((q) => !(q.pick && own) && !q.you && l < q.r + 3 && r > q.l - 3 && t < q.b + 3 && b > q.t - 3);
+      // ...and BOTH pointer names make it step out (v1.401.4, the reader's R2): the pair's group and the single label (a node
+      // named alone: zoomed out, `pairGroup` declines under kLOD 0.5), each by its planned box against the corner, shown or not
+      const onYou = (l, r, t, b) => !!NB.you && l < NB.you.r + 8 && r > NB.you.l - 8 && t < NB.you.b + 8 && b > NB.you.t - 8;
       const side = (x0, w, t, b, x1, own) => clear(x0, x0 + w, t, b, own) || !clear(x1 - w, x1, t, b, own) ? x0 : x1 - w;
       // THE POSITION'S OWN NAME (v1.280.0, POSNAME; narrowed by GOLD1-R1, ruled: "refused ONLY where it would be under paint
       // that hides it (the rule `_hides` already knows, from #414) or cut by the screen. A control's box that paints nothing
@@ -27168,7 +27234,7 @@ class Component extends DCLogic {
         // else stands in for it); the pointer's group mirrors once as before (`side`)
         const ox = focused ? place(sx + hw2 + 11, Math.min(gw, Math.max(60, W - sx - hw2 - 23)), gt, gb, sx - hw2 - 11) : side(sx + hw2 + 11, gw, gt, gb, sx - hw2 - 11, this._pickAnchor?.getAttribute("data-seat-star") === String(act.idx));
         if (ox == null) { this._lastPairLabel = null; return true; }
-        if (!focused && NB.blocks.some((q) => q.you && ox < q.r + 8 && ox + gw > q.l - 8 && gt < q.b + 8 && gb > q.t - 8)) this._nameOnYou = true;
+        if (!focused && onYou(ox, ox + gw, gt, gb)) this._nameOnYou = true;
         const gMaxW = Math.max(60, ox > sx ? W - ox - 12 : sx - hw2 - 11 - ox);
         // in flight (OPEN1): laid out and claimed here, as always; drawn by `drawTravel`, on its way here
         const tr = focused && trav, put = (t, x, y) => { if (!tr) ctx.fillText(t, x, y); };
@@ -27272,7 +27338,9 @@ class Component extends DCLogic {
         const hLift = qual ? this.NG_LABEL_LEAD / 2 : 0;
         const hNameY = sy - 8 - hLift;
         // right of the orb, or the other side when that is not clear (v1.275.0, `side`)
-        const P = "px 'Plus Jakarta Sans', sans-serif", hx = side(sx + halfW(n) + 10, Math.max(wid("700 10" + P, isOpt && "YOUR MOVE"), wid("600 13" + P, main), wid("600 10.5" + P, qual)), (isOpt ? sy - 22 : hNameY) - 13, hNameY + (qual ? this.NG_LABEL_LEAD : 0), sx - halfW(n) - 10);
+        const P = "px 'Plus Jakarta Sans', sans-serif", hw = Math.max(wid("700 10" + P, isOpt && "YOUR MOVE"), wid("600 13" + P, main), wid("600 10.5" + P, qual));
+        const ht = (isOpt ? sy - 22 : hNameY) - 13, hb = hNameY + (qual ? this.NG_LABEL_LEAD : 0), hx = side(sx + halfW(n) + 10, hw, ht, hb, sx - halfW(n) - 10);
+        if (onYou(hx, hx + hw, ht, hb)) this._nameOnYou = true;
         ctx.textBaseline = "bottom";
         ctx.shadowColor = "rgba(0,0,0,0.9)"; ctx.shadowBlur = 7;
         if (isOpt) { ctx.font = "700 10px 'Plus Jakarta Sans', sans-serif"; ctx.fillStyle = this.rgba(n.col, A); ctx.fillText("YOUR MOVE", hx, sy - 22); ink("YOUR MOVE", hx, sy - 22); }

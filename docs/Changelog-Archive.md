@@ -27163,6 +27163,83 @@ coin"; dev's code -> both. "commit" dropped from NG_STUDY_UNCOUNTED is now green
 Position too) and red in tests/study_uncounted.test.mjs test 1. Synced with dev v1.401.0 (the belt, PR #530) first; the belt
 touches no coin path.
 
+## v1.401.3 — The practice card's frame spec reads up to the first ask, and a late deck no longer takes the keys from the card on the page (FRAME191, 14 Dec 2026)
+
+`e2e/journeys/practice-card-frame.spec.ts` test 2 ("a new player…") went red on CI three times on PRs that changed no app
+code: #529 once, #531 twice, all in shard 3. Crossing app × spec found two causes. Both happen on a new player's late swap
+(`_practiceValueLanded`, round 2's M1). The value is priced after the first card is drawn, and the page, untouched, then opens
+the priced plan's first place, whose deck is often still on its way.
+
+- **Test timing** (#529, #531's first run: "no text before the ask, and no wait lifted before it"). The read took every reading
+  up to the poll's success. When the poll first looked after the swap, the swap's "Loading 4 cards…" (drawn after the first
+  ask, the frame long lifted) read as an early lift. The text read now stops at the first ask, as the spec's header always
+  said; the boxes are still read through the whole log. Test 2 reads its focus in the batch the frame lifts in, and presses
+  Space once the page has settled (the value priced and taken, the card drawn). Before, a Space between the swap and its card
+  reached no card.
+- **An app race** (#531's second run: "Space: the answer", 0 shown). Row ids are positions (`"s0"`), so the redrawn first row
+  has the old row's id. A chunk landing after the swap ran the old, detached row's deck callback: its `build` registered
+  `_miniReg["s0"]` over the card on the page, and Space, ⏎ and ← → (`_focusedMini`) acted on a card off the page. A keyboard
+  player on a slow network met it too; touch did not (the bar's buttons are the card's own). The callback now returns for a
+  row out of the document. The sheet is never moved, so such a row never comes back, and the row that replaced it asks for
+  the same chunk and draws it. New test 4 pins it. No stored data is touched.
+
+**Classification.** An instrumented copy of test 2 ran 8 times on CI (run 49393524204, a throwaway branch). All 8 were green
+and none swapped: the value landed after Space there, which ends the swap. Locally, holding the poll until the swap
+reproduced the first cause 8 of 8 with CI's record ("Other cards / Armbar from Armbar Control … Loading", the frame lifted).
+Delaying the first deck chunk the page asked for (1.5 to 2 s) reproduced the second cause 8 of 8 whenever Space came after
+that chunk landed, and 0 of 4 when Space came before it. Test 4 holds exactly the first card's chunk.
+
+**Proof.** A scratch copy of the spec (never committed) held `landed`'s poll until the swap. Under it the old read was red
+8 of 8, and the new read was green 30 of 30 with Chromium's CPU slowed 4x. At full speed the file ran 5 times over (20 of 20)
+and test 4 alone 10 of 10. Mutants, each red where named, 3 of 3:
+- S (the guard removed) → 4;
+- F3 (the lift without its loading test) → 2;
+- F4 (no focus at the lift) → 2.
+
+**The independent reader (MERGE AFTER FIXES; the app change judged correct and minimal).**
+- M1: test 4 now asserts that the swapped card keeps the replaced row's id. That id is content's choice, and without it S
+  has nothing to act on.
+- L1: test 1 reads the cloze's focus as the frame lifts. F4 now turns both tests red 3 of 3; test 1 was 2 of 3.
+- L2: the read before the ask checks the bar's wait too. Mutant B (the bar's wait lifted once the planner is in) is red 3 of 3
+  in tests 1 and 2, and green 6 of 6 under the read before.
+- L4, recorded as a non-kill: in multiple-choice mode the replaced row's late `render()` also spent the page's choices block.
+  The guard stops that too, but test 4 answers in classic mode.
+- After these changes the file ran 20 of 20, and the slow profile 30 of 30 again. The version moved to v1.401.3 (the belt PR
+  took v1.401.0).
+
+**study-story.spec.ts:26 red once on this PR's CI (a5bd18505), not this PR's.** "the corridor is drawn in Master the game"
+(`openCorridor`): the press measured on the row opened nothing.
+- An instrumented bundle counted the session row's deck callback, with the guard in and out, at full speed and at 4x CPU. In
+  20 study-story runs the callback ran 0 times, while a control (test 4) saw its one detached callback.
+- The likely cause is v1.401.0's guest belt line (`_placeBeltLine`). A belt reading landing late places the line under the
+  row and lifts the row between `clickByMouse`'s measurement and its press.
+- The next head was green on every shard.
+
+## v1.401.4 — The reader's Lows on #530 (R1-R3) and the account row under the card (R4)
+
+The independent reader's re-check of aefc28853 (MERGE; three Lows) and one finding on the v1.401.0 preview, each pinned red first on dev v1.401.0's build and by a named mutant (built into the bundle, the served sha256 checked, run, restored with cmp). R1: Enter on the goal slab left the account menu open over Master the game's card (no pointerdown, so `_acctMenuAway` never ran); `_goalPress` shuts it (account-menu.spec.ts claim 9; R1m). R3: the cog had `aria-haspopup="menu"` and no `aria-expanded`, and closing the menu by a key sent focus to the badge whatever opened it; both openers say open or shut and focus goes back to the opener (claim 10; R3b). R2: zoomed out (`_lodK` under 0.5) a hovered pair is named by the single label, which never asked the map player to step out; it does now (`onYou`, belt-avatar.spec.ts claim 8; R2a). Two faults of v1.401.0's own step-aside came with it. The test read the controls' boxes, which drop the player once it fades, so while frames ran it flickered (out and back every 0.2-0.3 s; claim 7 "every frame"; R2b): it reads the corner's own box (`_nameBlocks().you`). And the yield was written before the draw that decides it, so on the bare map, asleep once the mouse rests, it never came (claim 8; R2c): `_paintMapYield` follows `draw()`. R4: `[data-practice-page] button { min-height: 44px }` reached the foot, so with the card open "Log in" grew 16 -> 44 px (text 14 px lower, box to 909.5 of 900) and the cog 34 -> 44; the you row keeps its rest sizes, as the lab's does (`min-height: 0`, its link 36x16 at 865.5 in both states, read as a client) (claim 11; R4m). A 390x631 phone shows no account row under the card. FIGURES (clean build): eager 397,892 B gzip (+209 on 397,683; 2,108 under 400,000), neural.js 825,894 -> 826,685 B, neural.css 67,918 -> 67,967 B; deferred 591,901 B unchanged; first-hand core 417,293 B (+210; 5,916 under 423,209). RUNS on that build: account-menu and belt-avatar 27 of 27; 14 nearby files (hover-lights, map-names, seat-star, known-move-seal, map-press-closes-page, save-lines, foot-wait-press, practice-map-press, master-list, sidebar, belt-sheet, guest-join, pane-law, live-roll-drawer-press) 242 of 242; payload-first-hand 1 of 1; `npm run test:units` 2,254 of 2,255 (verify_clips' deadline case red once under load, 3 of 3 alone; untouched here).
+
+## v1.401.5 — Beside any section of a node's page the win bar fades 3 s after its last value; the map alone keeps it (WINFADE, 15 Dec 2026)
+
+**The rule** (owner, before the release: "fade out after 3s when other elements are shown like any article things", then "any
+article sections"). With any section of a node's page on screen (`_mapAlone` false), the bar shows for 3 s after its last new value
+or its coming into view, then fades (`data-faded`: .3 s of opacity, then `visibility:hidden`). A new value brings it back at once;
+the map alone keeps it; away (`data-away`: under the column, a study) wins, so opponent Off never shows it. The brief's name,
+WINBAR1, is the 11 Nov rule's, so the code says WINFADE.
+
+**The code.** One timer, one owner: `updateUiShift` stamps `_winAt` on a new value (`_winVer`, bumped by `_paintWinThermometer`
+when the text or hand changes) or when the bar turns live, and writes `data-faded` from `_within(_winAt, NG_WINBAR_FADE_S)`.
+`_mapAlone` counts the dealt hand only once the reader holds it as Moves (the first cut counted a hand on the bare map;
+sidebar.spec.ts:479 went red). At 390 a page up already has the bar away; the legend was already `pointer-events:none`.
+
+**Pinned** by e2e/journeys/winbar-fade.spec.ts; its header lists the mutants (never armed, not re-armed, a new value not bringing
+it back, the fade with the article away, the CSS rule gone: each red where named) and the hand term of `_mapAlone`, NOT KILLED.
+Specs that read the bar past 3 s beside a page (legend-search, winbar-fold, opponent-off OFF5, map-sleeps) read it as shown or
+faded; where one claims it AWAY it now reads `data-away` too (land-layers, legend-search, reader-fold, winbar-fold), since a faded
+bar is hidden as well: read by visibility alone, the harness's bar-never-away survived. All twelve win-bar rows of
+tests/artifacts/neural_app_mutants.mjs are killed at their claims (eight retargeted; four had matched nothing since v1.399.3).
+Eager gzip 398,347 B with dev v1.401.4 merged: +194 B over #536's 398,153 B, 1,653 B under the action line.
+
 ## v1.401.6 — A coin a snapshot pays is announced: its beat, its Mat Coin card, its event (COIN5; the reader's L5 on PR #534; 15 Dec 2026)
 
 **The fault.** `noteChallenges` speaks nothing on a `challenge_snapshot` beat (a reload, a sign-in merge, a guest join, the

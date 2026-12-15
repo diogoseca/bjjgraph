@@ -135,6 +135,22 @@ export const recipes: Record<string, Recipe> = {
         if (live.away && !/\d/.test(roam.label)) unreachable(`at 390x631 the live decision's bar is away under the reader's column (${JSON.stringify(live)}); `
           + `on the map alone it is back but the decision is closed with the page, so it reads "${roam.label}" with no number (${JSON.stringify(roam)})`)
       }
+      // WINFADE (owner, 2026-12-15; winbar-fade.spec.ts): beside the page the bar shows for 3 s after its value (or its coming into
+      // view), then fades. A bar the landing's pumps already faded comes back with the next decision's number: one move to another
+      // position, every draw that could end the exchange early rigged (CLAUDE.md 6.3); the shot is then taken inside its 3 s.
+      if (!c.touch && await c.page.evaluate(() => document.querySelector(".ng-winbar")!.hasAttribute("data-faded"))) {
+        await j.rig("resolve", [0]); await j.rig("outcome", Array(32).fill(0)); await j.rig("opp-finish", [0.99])
+        const was = await c.page.locator(".ng-winbar [data-legend-win]").getAttribute("data-win-chance")
+        const move = await c.page.evaluate(() => {
+          const a = (window as W).__neural, dealt = (a.optionIdxs || []).map((i: number) => a.nodes[i].t)
+          return ["Mount to Knee on Belly", "Mount to 3-4 Mount", "Mount to S-Mount"].find(t => dealt.includes(t)) ?? null
+        })
+        if (!move) throw new Error("no move to another position in the hand")
+        await j.pick(move); await j.nextHand(30000)
+        await expect.poll(async () => { await j.advance(50); return c.page.locator(".ng-winbar [data-legend-win]").getAttribute("data-win-chance") },
+          { timeout: 60_000, message: "the next decision's number is worked out" }).not.toBe(was)
+        await dismissRewards(c)
+      }
       await expect.poll(async () => { await j.advance(50); return c.page.evaluate(() => { const b = document.querySelector(".ng-winbar") as HTMLElement; return !b.hasAttribute("data-away") && getComputedStyle(b).visibility === "visible" && /\d/.test(b.querySelector("[data-legend-win]")?.getAttribute("data-win-chance") || "") }) },
         { timeout: 30_000, message: "the bar shows, with its number" }).toBe(true)
     },

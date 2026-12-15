@@ -52,6 +52,9 @@
      the rule above, so its .6s wins). PR #513's M3: only the key. The win bar is information, not legend, and keeps its own rules */
   .ng-legendkey[data-gone]{opacity:0!important;visibility:hidden;transition:opacity .6s ease-in,visibility 0s .6s!important;}
   .ng-winbar[data-away]{opacity:0;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s;}
+  /* WINFADE (owner, 2026-12-15): beside any section of a node's page the bar fades 3 s after its last new value or its coming into view
+     (updateUiShift, the one writer). The same fade as away, and the same hidden: no press, no screen reader. */
+  .ng-winbar[data-faded]{opacity:0;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s;}
   @keyframes ngSpin{to{transform:rotate(360deg);}}
   @keyframes ngCardIn{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
   /* ngCardIn overrides `transform` outright, which silently drops the translateX(-50%) that
