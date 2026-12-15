@@ -27239,3 +27239,25 @@ faded; where one claims it AWAY it now reads `data-away` too (land-layers, legen
 bar is hidden as well: read by visibility alone, the harness's bar-never-away survived. All twelve win-bar rows of
 tests/artifacts/neural_app_mutants.mjs are killed at their claims (eight retargeted; four had matched nothing since v1.399.3).
 Eager gzip 398,347 B with dev v1.401.4 merged: +194 B over #536's 398,153 B, 1,653 B under the action line.
+
+## v1.401.6 — A coin a snapshot pays is announced: its beat, its Mat Coin card, its event (COIN5; the reader's L5 on PR #534; 15 Dec 2026)
+
+**The fault.** `noteChallenges` speaks nothing on a `challenge_snapshot` beat (a reload, a sign-in merge, a guest join, the
+curriculum arriving): a snapshot re-measures evidence the player already has, so the challenges it completes and the patches it
+gives are not news (the generated specs endgame-score-demotes, mid-roll-counter and endgame-collectibles pin that). The coin loop
+sat inside the same guard. Since OFF6 (v1.401.2) a coin earned in a study waits for the first beat without the study mark, and
+that beat can be a snapshot: an Off-only player opens a twelfth video in a study, reloads, and the flashcards arrive before the
+first roll, so Oss and Found was stored with no `coin_earned` beat, no Mat Coin card and no `neural_coin_earned` (the reader's
+probe: stored `["oss-and-found"]`, card `[]`, analytics `[]`). Before OFF6 the same coin was announced at the video.
+
+**The fix.** The coin loop moves out of the snapshot guard: a coin is announced on every beat that pays it, a snapshot
+included; a snapshot's challenges and patches stay silent. A snapshot pays only a coin the player does not hold
+(`ngRewardChanges`), so a coin merged in from another device is never re-announced, and one owed from before its coin existed
+is announced once. On every other beat the calls and their order are unchanged (challenges, tracks, patches, then coins). No
+stored key changes.
+
+**Pinned.** tests/study_no_coins.test.mjs test 3 (the reader's case on the app's own `noteChallenges`: twelve videos in a study,
+then a reload's snapshot that also completes blue.checkpoint and gives Thirty From Memory; the coin is announced once, the
+challenge and the patch stay silent). Mutants, each alone, against a green run (test 3 red, tests 1-2 green): dev's code ->
+"a snapshot's coin: its beat, and nothing else spoken"; the snapshot guard dropped (everything announced) -> the same; the
+coin's card dropped -> "its Mat Coin card"; its event dropped -> "neural_coin_earned".
