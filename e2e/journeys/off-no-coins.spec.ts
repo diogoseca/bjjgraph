@@ -2,21 +2,23 @@ import { expect, test, type Page } from "@playwright/test";
 import { journey } from "../dsl";
 
 /**
- * A STUDY EARNS NO COIN FROM THE BUILT-IN SEQUENCES (OFF6, v1.401.2; the OFF5 finding, 14 Dec 2026).
+ * A STUDY EARNS NO COIN (OFF6, v1.401.2; the OFF5 finding, 14 Dec 2026; widened to every coin by the reader's H1 on PR #534, 15 Dec).
  * A study is the opponent's Off (`_studyRoll`, OFF1; opponent-off.spec.ts). Tap and Carry On is a sequence in the challenge engine
  * (`ngRewardChanges`): a lost roll arms it and the next staged roll pays it. Before OFF6 a study staged after a lost Normal roll
  * paid it (measured 14 Dec: `_studyRoll` true, then roll_staged, then coin_earned tap-and-carry-on, stored in `coins`): a coin for
  * a roll nobody played. The claim, as a player gets there: a Normal roll lost in a defender's seat (the escape rigged to fail);
  * Settings' Opponent at Off, then a roll staged from the map: a study, which pays no coin and stores none; Opponent back to
- * Normal, then a roll staged: the coin that waited is paid, once. Research Position, the other sequence, needs a commit a study
- * never sends: tests/study_no_coins.test.mjs holds both sequences on the app's own `fx`.
+ * Normal, then a roll staged: the coin that waited is paid, once (it waits for the next Normal staging; New roll and a belt test
+ * send no `roll_staged`). Research Position, the coins tied to a challenge and a snapshot taken mid-study are
+ * tests/study_no_coins.test.mjs's, on the app's own `fx` and `noteChallenges`.
  * The seat is staged from the map (`stageRollAt`, the map's own entry) in a submission whose escapes land outside a submission;
  * the escape is pressed with a real mouse at 1440x900 (`clickByMouse`), its card read from the app (`_optList`, `choiceLabel`).
  * The setting is written with the app's own `set` (the Settings card that writes it is opponent-off.spec.ts's claim).
- * MUTANTS (each alone on a scratch copy of the source, the bundle rebuilt, against a green run; this test red, at): the engine
- * paying a study's staged roll (its `props.study` term removed) -> "the study: no coin"; `fx` no longer marking a study's beats ->
- * "the study: no coin"; a study's staged roll clearing the armed coin (lost, not waiting) -> "the next real roll: Tap and Carry
- * On"; dev's code (both halves out) -> "the study: no coin".
+ * MUTANTS (each alone on a scratch copy of the source, the bundle rebuilt, against a green run, 15 Dec; this test red, at):
+ * Tap and Carry On's `!study` term removed (the skip of every coin on a study's beat still stops the payment; the armed coin is
+ * cleared, lost) -> "the next Normal staging: Tap and Carry On"; a study's staged roll clearing the armed coin -> the same; no
+ * study mark (`noteChallenges`) -> "the study: no coin"; dev's code -> "the study: no coin". NON-KILL, recorded: the skip of
+ * every coin removed alone is green here (Tap and Carry On's own term still holds it); the unit's test 2 kills it.
  */
 
 const W = (page: Page) => page.evaluate.bind(page);
@@ -88,6 +90,6 @@ test("OFF6: a study staged after a lost roll earns no Tap and Carry On; the coin
   await stageFromMap(page, "Side Control Top");
   await j.advance(300);
   expect(await W(page)(() => (window as any).__neural._studyRoll), "premise: a Normal roll").toBe(false);
-  expect(await coinsPaid(page, n), "the next real roll: Tap and Carry On").toEqual(["tap-and-carry-on"]);
+  expect(await coinsPaid(page, n), "the next Normal staging: Tap and Carry On").toEqual(["tap-and-carry-on"]);
   expect(await coinsHeld(page), "and it is held").toContain("tap-and-carry-on");
 });
