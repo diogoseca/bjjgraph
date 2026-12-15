@@ -27228,3 +27228,9 @@ gameplan.js in its place 7 / 45, the pre-belt branch 9630d021d rebuilt 3 / 30, b
 last 40 e2e-full runs. A diagnostic copy saw the label connected, unhidden and on screen (y=464) 17–24 ms either side of each
 null. The spec is not changed here (its owner's call: a retrying read keeps the same claim). Then dev e5871112f (PR #531, spec
 and unit only) merged at f7837de9f with no conflict; no app file moved.
+
+**The fold check fixed in the spec** (15 Dec 2026, the orchestrator's ruling; no app change). opponent-off's FOLD at 390x631 now
+reads the move %'s box by a retrying poll that retries a null read only; the bound is unchanged. Two controls in
+tests/artifacts/neural_app_mutants.mjs, on the served neural.js against a green baseline: off-fold-odds-below (the move % 700 px
+down) is killed at "the move % is on screen", on the one-shot form and on the poll alike; off-fold-odds-unlaid (never laid out) is
+killed at the poll. The fixed test x60 at 390x631: 60 passed; the whole spec 18 of 18.

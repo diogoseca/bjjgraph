@@ -42,6 +42,12 @@ import { journey } from "../dsl";
  * The drawer's roll count (a closed study is never counted) is tests/study_uncounted.test.mjs's test 4, a unit.
  * NOT PINNED, a finding (reports/escapekey.md, OFF5): a study can earn the coin Tap and Carry On after a lost Normal roll (the
  * engine pays it on the next `roll_staged`, a beat a study counts). No test pins that fault; the fix is the owner's call.
+ * THE FOLD AT 390x631, READ BY A RETRYING POLL (PR #532, 15 Dec 2026, the orchestrator's ruling; spec only). Test 1's fold check
+ * read the move %'s box once; `paintChoiceValues` replaces that node at every paint, so the read could land on a detached node
+ * (null: 8 in 105 locally, 1 in 43 on CI). The poll retries a null read only, and the bound is unchanged. MUTANTS
+ * (tests/artifacts/neural_app_mutants.mjs, on the served neural.js, against a green baseline): off-fold-odds-below (the move %
+ * 700 px down) -> "the move % is on screen" red, on the one-shot form and on the poll alike; off-fold-odds-unlaid (the move %
+ * never laid out) -> the poll's "the move % has a box" red. The fixed test x60 at 390x631: 60 passed.
  */
 
 const CURRICULUM = JSON.parse(readFileSync(resolve(__dirname, "../../source/public/static/neural/curriculum.json"), "utf8"));
@@ -146,9 +152,18 @@ for (const [w, h, touch] of [[1440, 900, false], [390, 631, true]] as [number, n
       await expect(page.locator("[data-choice-value-status]"), "the value line says nothing").toHaveText("");
       await j.advance(200);
       await expect(page.locator(".ng-winbar"), "the win bar is away").toHaveAttribute("data-away", "");
-      // FOLD (390x631): the first card's move % is on screen, under the fold line
+      // FOLD (390x631): the first card's move % is on screen, under the fold line. READ BY A RETRYING POLL (PR #532, 15 Dec 2026):
+      // `paintChoiceValues` rewrites each card's stats by innerHTML (app.src.jsx), so the `.ngodds` label is a new node at every
+      // paint, with the same text, and a one-shot `boundingBox()` that resolved the old node measured a detached one: null, and
+      // `r.y` threw (shard 3 of 388360ff5; locally 8 in 105 at 390x631, none at 4x CPU, dev's own bundle and the pre-belt one alike).
+      // The poll retries a null read only; the first real box is held to the same bound as before. A label that never lays out
+      // still fails, at the poll (MUTANTS off-fold-odds-below and off-fold-odds-unlaid, tests/artifacts/neural_app_mutants.mjs).
       if (touch) {
-        const r = (await page.locator('[data-choice-group="you"] .ngodds').first().boundingBox())!;
+        const odds = page.locator('[data-choice-group="you"] .ngodds').first();
+        const seen: { r: { x: number; y: number; width: number; height: number } | null } = { r: null };
+        await expect.poll(async () => (seen.r = await odds.boundingBox()) !== null,
+          { message: "the move % has a box (a paint replaces its node: a null read is read again)", timeout: 5000 }).toBe(true);
+        const r = seen.r!;
         expect(r.y + r.height <= h && r.y >= 0, `the move % is on screen at ${w}x${h} (${r.y.toFixed(0)}..${(r.y + r.height).toFixed(0)})`).toBe(true);
       }
       // a budget of two, then three moves, each rigged to miss: every one lands at one of its own success places

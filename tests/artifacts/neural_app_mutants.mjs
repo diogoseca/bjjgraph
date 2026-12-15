@@ -417,6 +417,14 @@ const controls = [
   ['winbar-paint-skips-away', 'winbar-fold.spec.ts', 'keeps today',
     [['_paintWinThermometer(t){if(!this.adv)return;', '_paintWinThermometer(t){if(!this.adv||this.legendMarkRef.current?.closest(".ng-winbar")?.hasAttribute("data-away"))return;']],
     'not the one it went away with'],
+  // OFF1's FOLD at 390x631 (opponent-off "Off: every move lands"), read by a retrying poll since PR #532 (15 Dec 2026): the move %
+  // under the fold must still fail it (the claim), and a move % that never lays out must fail the poll rather than pass it.
+  ['off-fold-odds-below', 'opponent-off.spec.ts', 'at 390x631: Off: every move lands',
+    [["t.immediate,'class=\"ngodds\"',t.immediateStale", "t.immediate,'class=\"ngodds\" style=\"position:relative;top:700px\"',t.immediateStale"]],
+    'the move % is on screen at 390x631'],
+  ['off-fold-odds-unlaid', 'opponent-off.spec.ts', 'at 390x631: Off: every move lands',
+    [["t.immediate,'class=\"ngodds\"',t.immediateStale", "t.immediate,'class=\"ngodds\" style=\"display:none\"',t.immediateStale"]],
+    'the move % has a box'],
 ]
 const only = process.env.NEURAL_MUTANT_ONLY ? new RegExp(process.env.NEURAL_MUTANT_ONLY) : null
 const hash = bytes => createHash('sha256').update(bytes).digest('hex')
