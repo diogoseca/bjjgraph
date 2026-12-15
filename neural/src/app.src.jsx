@@ -482,7 +482,7 @@ const NG_PANE_TABS = ["explore", "history"];
 // The drawer's glyphs (owner board E1 / T-b): stroked 24px paths, drawn by `ngIcon`.
 const NG_IC = {
   explore: '<circle cx="12" cy="12" r="8.5"/><path d="M15.4 8.6l-2.1 4.7-4.7 2.1 2.1-4.7z"/>',
-  practice: '<rect x="4.5" y="5" width="15" height="14.5" rx="2.5"/><path d="M4.5 9.5h15M9 3v3.5M15 3v3.5M9.5 14.2l1.8 1.8 3.4-3.6"/>',
+  // (`practice`, the Practice row's glyph, left with that row in v1.401.0: Master the game's door is the foot's goal slab)
 };
 function ngIcon(d) { return '<svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + d + '</svg>'; }
 const NG_DRAWER_LOGO = '<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M6.5 16.5l5-9 6 7" stroke="#9ea3ff" stroke-width="1.8" fill="none" stroke-linecap="round"/><circle cx="6.5" cy="16.5" r="2.6" fill="#9ea3ff"/><path d="M11.5 4.6l2.6 2.9-2.6 2.9-2.6-2.9z" fill="#d5d9ea"/><path d="M17.5 11.9l3 5.1h-6z" fill="#e8c070"/></svg>';
@@ -583,6 +583,8 @@ class Component extends DCLogic {
   acctChipRef = React.createRef();
   acctMenuRef = React.createRef();
   acctCtaRef = React.createRef();
+  goalSlabRef = React.createRef();   // the drawer foot's goal slab (v1.401.0): `[data-goal-slab]`, the old Master the game row's handles
+  mapYouRef = React.createRef();     // the map's bottom-left player and play (v1.401.0): `[data-map-you]`, the index's `[data-map-foot]`
   acctCloseRef = React.createRef();
   acctSpacerRef = React.createRef();
   menuRef = React.createRef();
@@ -649,9 +651,11 @@ class Component extends DCLogic {
       optionsRef: this.optionsRef, fxRef: this.fxRef,
       drillRef: this.drillRef, drillHeadRef: this.drillHeadRef, drillListRef: this.drillListRef, drillFootRef: this.drillFootRef, drillCountRef: this.drillCountRef,
       shareCueRef: this.shareCueRef,
-      closeDeck: () => this.setDeckOpen(false), drawerHome: () => this.drawerHome(), openSignup: () => this._saveLineSave(),
+      closeDeck: () => this.setDeckOpen(false), drawerHome: () => this.drawerHome(), openSignup: () => this._badgeCta(),
       legendMarkRef: this.legendMarkRef,
       accountRef: this.accountRef, acctChipRef: this.acctChipRef, acctMenuRef: this.acctMenuRef, acctCtaRef: this.acctCtaRef, toggleAccountMenu: () => this.toggleAccountMenu(),
+      goalSlabRef: this.goalSlabRef, openGoal: () => this._goalPress(),
+      mapYouRef: this.mapYouRef, mapPlay: () => this._mapPlay(), mapPlayer: () => this._mapPlayer(),
       modalRef: this.modalRef, modalCardRef: this.modalCardRef,
       explorerListRef: this.explorerListRef, explorerSearchRef: this.explorerSearchRef, explorerSearchWrapRef: this.explorerSearchWrapRef, explorerToolsRef: this.explorerToolsRef, dossierRef: this.dossierRef,  viewToggleRef: this.viewToggleRef,
       toggleExplorer: () => this.toggleExplorer(), openSearchPane: () => this.openSearchPane("icon"),
@@ -1023,7 +1027,6 @@ class Component extends DCLogic {
    * inverted. A deliberate pause/resume clears the pane, dossier and background claims. */
   _clearPauseLatches() {
     this._paneAutoPaused = false;
-    this._bgAutoPaused = false;
   }
   /**
    * SHOW ON THE MAP IS A LOOK, NOT A RETURN TO PLAY (L3 ruling 1, v1.293.0). A Last rolls row's "Show on the map" frames the
@@ -1410,7 +1413,8 @@ class Component extends DCLogic {
     // re-check, 14 Dec: the owner's answer outranks the ruling. On a phone the ✕ over a card leaves the drawer up, over 343 of a
     // 390 px screen, and a second ✕ shuts it; Esc shuts it and keeps the session). The head keeps its own press (the brand folds too). Only a press that BEGAN
     // there: a tap on the map that brings the drawer back (S3's look) has its click land on the drawer it just showed
-    // (map-cloze-look.spec.ts); a key's click (detail 0) on the slab or the ✕ folds
+    // (map-cloze-look.spec.ts); a key's click (detail 0) on the slab or the ✕ folds. (The drawer opens drawn and pressable at once,
+    // its foot's rules eager: D2 re-ruled, 14 Dec, so no open waits and no press needs telling apart; foot-wait-press.spec.ts)
     const dr = this.drillRef.current, fold = (t) => t === dr || !!t.closest?.("[data-goal-slab],.ng-explorer-close");
     dr?.addEventListener("pointerdown", (e) => { this._foldDown = fold(e.target); }, true);
     dr?.addEventListener("click", (e) => {
@@ -1516,7 +1520,12 @@ class Component extends DCLogic {
     // Listeners above survive the move; the account menu portals the same way when opened.
     if (this.modalRef.current && this.__ngRoot && this.modalRef.current.parentElement !== this.__ngRoot) this.__ngRoot.appendChild(this.modalRef.current);
     // The drawer button and the search icon beside it (v1.254.0): a press must not reach attachInput's capture on the wrap (§6.1).
-    for (const logoEl of this.wrapRef.current.querySelectorAll(".ng-logo,.ng-search")) {
+    // The map's player and play (v1.401.0) are the same kind of control, so they take the same guard.
+    this._paintYou();
+    // THE BELT DRAWN COMES AT THE FIRST PRESS OR KEY TOO (v1.401.0), if the first hand has not brought it (`_ensureBeltArt`): a
+    // visit that holds the board or reads, or that left the roll before its hand, still sees its belt once it touches anything
+    for (const type of ["pointerdown", "keydown"]) this._on(window, type, () => this._ensureBeltArt(), { capture: true, once: true });
+    for (const logoEl of this.wrapRef.current.querySelectorAll(".ng-logo,.ng-search,[data-map-you] button")) {
       logoEl.addEventListener("pointerdown", (e) => e.stopPropagation());
       logoEl.addEventListener("wheel", (e) => e.stopPropagation(), { passive: false });
     }
@@ -2367,7 +2376,6 @@ class Component extends DCLogic {
     // Measured on the iso build: 1170 ties + 2505 lower-layer segments = 62% of 5969 removed, and
     // what remains is a single sheet at one height — which is itself a depth cue, for free.
     const _isLower = (n) => !!n.pairId && n.role !== "top" && n.role !== "attacker";
-    let nTie = 0, nLower = 0;
     for (const l of data.links) {
       const a = Array.isArray(l) ? l[0] : idIndex.get(l.source), b = Array.isArray(l) ? l[1] : idIndex.get(l.target);
       if (a == null || b == null || a === b || !nodes[a] || !nodes[b]) continue;
@@ -2381,11 +2389,10 @@ class Component extends DCLogic {
       // deg is deliberately counted BEFORE the filter: radii must not move in this step, so the
       // change is provably render-only (same geometry, fewer strokes).
       adj[a].push(b); adj[b].push(a); na.deg++; nb.deg++;
-      if (tie) { nTie++; continue; }
-      if (_isLower(na) || _isLower(nb)) { nLower++; continue; }
+      if (tie) continue;
+      if (_isLower(na) || _isLower(nb)) continue;
       links.push([a, b]);
     }
-    if (nTie || nLower) this._webTrim = { ties: nTie, lower: nLower, drawn: links.length };
     for (const n of nodes) n.r = 2.0 + Math.min(5.5, Math.sqrt(n.deg) * 0.62);
     // ── THE LIFT IS EDGE-ANCHORED, NOT A BAKED CONSTANT (v1.113.1) ──────────────────────────────
     // The emitter baked z into y as a flat ±4.0. That cannot work, for two measured reasons:
@@ -2650,7 +2657,7 @@ class Component extends DCLogic {
     // RULESET MASK — built here so the very first frame already honours the stored ruleset.
     this._rebuildRulesetMask();
     this.gcx = cx; this.gcy = cy;
-    this.graphW = maxX - minX; this.graphH = maxY - minY; this.graphR = r;
+    this.graphW = maxX - minX; this.graphR = r;
     this.trail = []; this.pulse = null;
     this.focusIdx = -1; this.optionIdxs = [];
     this.camFocus = { x: cx, y: cy };
@@ -2660,7 +2667,6 @@ class Component extends DCLogic {
     const vw0 = this.graphW * 2.3;
     this.cam = { cx, cy, vw: vw0, lvw: Math.log(vw0) };
     this.camTarget = { cx, cy, vw: vw0 };
-    this.phaseVW = this.graphW * 0.34;
     this._rebuildMapPaint();
   }
 
@@ -3099,21 +3105,29 @@ class Component extends DCLogic {
   // with the sentence's, and the step is set on the FIRST line shown, so both clear the targets and the kicker stays above
   // the sentence. Pinned by e2e/journeys/opponent-turn-chain.spec.ts ("no line of the banner on a control", the corpus's
   // ten longest titles, at 390x631, 360x640 and 1048).
+  // THE COLUMN HOLDS TWO NOW (v1.401.0): the search icon sits under the drawer button since the owner's lab "medal" #30 (x 10-54,
+  // y 62-106 at 390). One step below the drawer button put the sentence on it, and the next below it on the landed node's name
+  // row: so on a phone the box keeps clear of that column (helmet.html, `.ng-evtoast`) and the sentence stays at the top. A step
+  // can still land on the next control down, so it is measured again from where it landed, at most three times.
   _evStepBelowControls(t, k) {
     try {
       const lineRects = (el) => { if (!el || !(el.textContent || "").trim()) return []; const r = document.createRange(); r.selectNodeContents(el); return [...r.getClientRects()].filter((q) => q.width > 0 && q.height > 0); };
-      const kl = lineRects(k), lines = kl.concat(lineRects(t)), first = kl.length ? k : t;
-      if (!lines.length) return;
-      const top = Math.min(...lines.map((r) => r.top)), box = this.evRef.current;
-      let low = -Infinity;
-      for (const el of document.querySelectorAll('button, a[href], [role="button"], [role="menuitem"], [role="tab"], input, select, textarea')) {
-        if (box && box.contains(el)) continue;
-        const b = el.getBoundingClientRect();
-        if (b.width > 0 && b.height > 0 && lines.some((r) => r.left < b.right && r.right > b.left && r.top < b.bottom && r.bottom > b.top)) low = Math.max(low, b.bottom);
+      const first = lineRects(k).length ? k : t, box = this.evRef.current;
+      for (let pass = 0; pass < 3; pass++) {
+        const lines = lineRects(k).concat(lineRects(t));
+        if (!lines.length) return;
+        const top = Math.min(...lines.map((r) => r.top));
+        let low = -Infinity;
+        for (const el of document.querySelectorAll('button, a[href], [role="button"], [role="menuitem"], [role="tab"], input, select, textarea')) {
+          if (box && box.contains(el)) continue;
+          const b = el.getBoundingClientRect();
+          if (b.width > 0 && b.height > 0 && lines.some((r) => r.left < b.right && r.right > b.left && r.top < b.bottom && r.bottom > b.top)) low = Math.max(low, b.bottom);
+        }
+        // PADDING, not margin: a margin collapses with the kicker's 7px margin-bottom, and the first build stepped the
+        // sentence 8px for a 15px ask, leaving it 3px over the targets (measured at 360, 390 and 430)
+        if (!(low > top)) return;
+        first.style.paddingTop = Math.ceil((parseFloat(first.style.paddingTop) || 0) + low - top + 4) + "px";
       }
-      // PADDING, not margin: a margin collapses with the kicker's 7px margin-bottom, and the first build stepped the
-      // sentence 8px for a 15px ask, leaving it 3px over the targets (measured at 360, 390 and 430)
-      if (low > top) first.style.paddingTop = Math.ceil(low - top + 4) + "px";
     } catch (e) { /* no layout (unit harness): the sentence stays where it is */ }
   }
   // ---------- drill deck (flashcards) + dominance flash ----------
@@ -3180,7 +3194,7 @@ class Component extends DCLogic {
     let restore = own ? own.onClose : null;
     if (!own && card.closest(".ng-landfilm")) { const was = this.paused; this._choiceLearn(); restore = () => this.setPaused(was === true); }
     card._expanded = true; card._mediaPaused = false; card._mediaStale = false; card._mediaClip = clip;
-    card._playerReady = false; this._expandedClip = card;
+    this._expandedClip = card;
     const generation = card._mediaGeneration = (card._mediaGeneration || 0) + 1;
     const live = () => card.isConnected && card._expanded && card._mediaGeneration === generation;
     const launch = card.querySelector("[data-film-play]"); if (launch) launch.hidden = true;
@@ -3213,7 +3227,6 @@ class Component extends DCLogic {
         events: {
           onReady: e => {
             if (!live()) return;
-            card._playerReady = true;
             const iframe = e.target.getIframe?.();
             if (iframe) { iframe.title = clip.title || "Technique video"; iframe.setAttribute("allow", "autoplay; encrypted-media; picture-in-picture; fullscreen"); }
             if (card._mediaPaused || card.closest("[hidden],[inert]")) e.target.pauseVideo();
@@ -3294,7 +3307,7 @@ class Component extends DCLogic {
   }
   collapseClip(card) {
     if (!card) return;
-    card._mediaGeneration = (card._mediaGeneration || 0) + 1; card._playerReady = false;
+    card._mediaGeneration = (card._mediaGeneration || 0) + 1;
     card.querySelector("[data-film-resume]")?.remove();
     const launch = card.querySelector("[data-film-play]"); if (launch) launch.hidden = false;
     let restore = null;
@@ -4266,11 +4279,8 @@ class Component extends DCLogic {
     // `_paneAutoPaused`'S LIFTERS, the complete set (§6.5): the close branch below (it resumes, or hands the pause to a film
     // that is running); `_showPlace` (hands it to a look, on a phone); `_clearPauseLatches` (a reference page takes the roll
     // away); and `setPaused(false)`, any other hand that starts the clock (FOLLOW1: a clock that runs is nobody's).
-    // _paneTransition: the open/close beats run challenge-evidence processing, whose refresh
-    // tail re-renders the pane body — mid-transition that's a double render that eats one-shot
-    // state (migration notice, shelf scroll). The flag makes the refresh skip it; the caller's
-    // own render is the one that lands.
-    this._paneTransition = true;
+    // (`_paneTransition`, the flag that kept the Path row's refresh from rendering the pane body a second time mid-transition,
+    // is gone: its reader left with the Path row in v1.284.0, and the flag, written and never read since, in v1.401.0.)
     if (open && !wasShown) {
       this._csStep("pane_opened"); // marked HERE, not in setDeckOpen: study entry points assign deckOpen directly
       // EVERY open path wires the pane's static controls exactly once (v1.93.0). The tab bar,
@@ -4345,6 +4355,10 @@ class Component extends DCLogic {
       if (this._kbNav) setTimeout(() => { try { if (restore && restore.focus) restore.focus(); } catch (e) {} }, 0);
     }
     const panel = this.drillRef.current;
+    // THE DRAWER OPENS DRAWN AND PRESSABLE AT ONCE (v1.401.0, D2 re-ruled, 14 Dec: its foot's rules are eager, helmet.html): the
+    // open asks for the belt's drawing (the foot's avatar wears it too, D1), and nothing waits for it; until it lands the avatars
+    // show their disc without the belt
+    if (open) this._ensureBeltArt();
     if (panel) { panel.style.display = !open ? "none" : this._practiceInDrawer() ? "grid" : "flex"; panel.style.pointerEvents = open ? "auto" : "none"; }   // a grid under the practice card (`_layoutPane`)
     // a phone's drawer takes the screen: its star goes with the names (`covered` in draw()); a desktop's keeps it (`_syncSeatStars`)
     if (open && this.isMobile()) this._syncSeatStars([]);
@@ -4355,16 +4369,17 @@ class Component extends DCLogic {
     // share a corner, so the chip keeps its normal look. On a phone the drawer takes the screen
     // and the chip fades (updateUiShift) — close its menu so it can't linger over the drawer.
     if (!open) this.closeAccountMenu();   // the badge's menu lives in the drawer (v1.242.0)
-    for (const o of this.wrapRef.current?.querySelectorAll(".ng-logo,.ng-search") || []) o.style.visibility = open ? "hidden" : "";   // the drawer's head owns the corner while open
+    for (const o of this.wrapRef.current?.querySelectorAll(".ng-logo,.ng-search,[data-map-you]") || []) o.style.visibility = open ? "hidden" : "";   // the drawer's head owns the corner while open; its foot, the player's (v1.401.0)
     // Landing surfaces share the wrap's stacking context with the pane. They remain readable
     // and interactive beside it; at narrow widths the pane covers the overlap naturally.
     if (open && !wasShown) this._declineLandQ("pane"); // studying instead of answering = declining (v1.134.0)
     if (open !== wasShown && this.renderChallengeCue) this.renderChallengeCue(); // cue removal hook (the cue itself is retired)
-    if (open) this._paintBadge(); // today's numbers, fresh on every open
+    // today's numbers, fresh on every open: the dot, the guest's link and the slab's line (only the line: the slab's plan status
+    // is `_paintTrain`'s, from the list's render and `_refreshGameplanUI`, so reopening on a study surface asks the planner nothing)
+    if (open) { this._paintBadge(); this._paintGoal(); }   // (the foot's belt drawing was asked above, v1.401.0)
     this._layoutPane();
     this.updateUiShift(0);
     this.forceUpdate();
-    this._paneTransition = false;
     // SAVE1: a save line lives while the drawer shows. Closing drops it (one of the slot's lifters) and writes the day it
     // was shown; opening asks for the one a guest is owed on screen now, the belt's on his first day (`_saveLinesOnOpen`)
     if (open && !wasShown) this._saveLinesOnOpen();
@@ -4465,6 +4480,7 @@ class Component extends DCLogic {
     panel.toggleAttribute("data-practice-page", card);   // the marker every Practice spec waits on
     if (panel.style.display !== "none") panel.style.display = card ? "grid" : "flex";
     this._gameplanRuntime?.ngCardFlag?.(this);   // <html data-practice-card>: the card's look outside the drawer (master-list.src.js)
+    this._paintGoal();   // the goal slab's line and `data-practicing` follow the same predicate (v1.401.0, #44)
     if (study) panel.setAttribute("data-pane-study", "1"); else panel.removeAttribute("data-pane-study");
     this._paintDrawerHead();
     this._syncExploreTools(study);
@@ -4508,7 +4524,7 @@ class Component extends DCLogic {
   _renderPaneBody() {
     this._layoutPane();
     if (!this.deckShown || this._paneStudyActive()) return;
-    this._paintBadge(); // exiting a study surface repaints today's numbers
+    this._paintBadge(); this._paintTrain(); // exiting a study surface repaints today's numbers
     if (this._viewMode === "history") { this._pathDim = false; this.clearFocus(); this.renderDrillHome(); }
     else { this.renderExplorer(); this._showFilmDoor(); }
   }
@@ -4597,7 +4613,7 @@ class Component extends DCLogic {
       // master-list.src.js `ngCardPage`, v1.400.0) is a new path, which drops `ngMap`, so the origin keeps it (v1.400.0)
       this._writeUrl(origin.path, origin.mark ? { ngMap: true } : {}, true, origin.title);
       this.explorerListRef.current.scrollTop = origin.scroll;
-      const focus = origin.focus?.isConnected ? origin.focus : this.explorerListRef.current?.querySelector('[data-b="due"], [data-track]');
+      const focus = origin.focus?.isConnected ? origin.focus : this._goalSlab()?.querySelector('[data-b="due"]') || this.explorerListRef.current?.querySelector("[data-track]");
       focus?.focus({ preventScroll: true });
     }
   }
@@ -4743,15 +4759,27 @@ class Component extends DCLogic {
   _saveLinesOnOpen() {
     if (this._saveLineOk()) this._placeBeltLine();
   }
-  /** the line under the belt row on screen, once its number shows, on his first day only */
+  /**
+   * CAN A LINE IN THE FOOT BE SEEN: the foot on screen, and not on Master the game's page, where challenge-ui.css hides the
+   * foot's line (`[data-practice-page] .ng-acctwrap [data-save-line]`, so a phone's card keeps that room). Since v1.401.0 the
+   * foot itself stays there, so "on screen" alone let a drawer opened straight into Master the game (the map's play) spend
+   * the day's line unseen: its day marked and `neural_save_line_shown` sent for a line nobody saw (the independent reader of
+   * v1.401.0, finding 3). The line that stands in the foot asks this: the belt's, over the badge (the badge's own line over
+   * it went with UXLAB #81; `_footLineSeen` stays for the belt's).
+   */
+  _footLineSeen() { return !!this.accountRef.current?.getClientRects().length && !this._practiceInDrawer(); }
+  /** the line under the belt row on screen, once its number shows, on his first day only; with no belt row on screen (the
+   *  drawer's list: its row left in v1.401.0), over the badge, whose avatar wears the belt */
   _placeBeltLine() {
     if (!this._beltNumShown || !this._saveLineOk()) return;
     // the stored mark and the day first: a line spent today reads no layout at all (this runs at every repaint of the row)
     if (!(this._saveLine && this._saveLine.kind === "belt") && (!this._saveLineFree("belt") || this._saveLater())) return;
     const row = [...(this.drillRef?.current?.querySelectorAll("[data-belt-row]") || [])].find((r) => r.getClientRects().length);
-    if (!row) return;
+    const you = !row && this._footLineSeen() ? this.acctChipRef.current?.closest("[data-you-row]") : null;
+    if (!row && !you) return;
     const el = this._saveLineFor("belt", "Your belt lives in this browser only.", false);
-    if (el && el.previousElementSibling !== row) row.after(el);
+    if (el && row && el.previousElementSibling !== row) row.after(el);
+    else if (el && you && el.nextElementSibling !== you) you.before(el);
   }
   // (v1.94.0) the chip's old toggleMenu — open the pane / close the pane — is gone: the chip
   // opens the ACCOUNT MENU now (toggleAccountMenu), and the pane opener is the top-left logo.
@@ -5374,7 +5402,6 @@ class Component extends DCLogic {
       }
     } else this.setFocusIdxSet(idxs, noFrame);
   }
-  closeConcept() { this.clearFocus(); this.showExplorerList(); }
   /** ESC'S PULL-BACK TO THE WHOLE MAP (ESC1; `_onKey`, after `_closePage`). The Principle map's own fit (`focusConcept`, above):
    *  every node the map shows, padding 1.3, under the top row (64, as there). Its own box, because `_viewRect` still answers
    *  the hidden reader's band in free roam (measured 74..386 px of 900 at 1440x900: the map press's framing), and the map is
@@ -5582,7 +5609,7 @@ class Component extends DCLogic {
     this._challengeRuntime = this._challengeRuntime || {};
       this.prep = Object.assign({}, p.prep || {});
       this._days = Object.assign({}, p.days || {});
-      this._rollDays = Object.assign({}, p.rollDays || {});   // rolls a day: the badge's "Today" (SIDE-R2 M4)
+      this._rollDays = Object.assign({}, p.rollDays || {});   // rolls a day (SIDE-R2 M4): `_saveLater`'s later day
       this.dayLog = Object.assign({}, p.dayLog || {});
       if (p.settings) this.settings = Object.assign({}, this.settings || {}, p.settings);
       this._settingsAt = Object.assign({}, p.settingsAt || {});
@@ -7655,10 +7682,6 @@ class Component extends DCLogic {
     // already open (above), a corridor door opens nothing and sends nothing.
     this.openPlanSession("due", undefined, "corridor");
   }
-  openDueSession() {
-    if (!this.dueCount()) { this.openFlashBrowser("due", "Due Today"); return; }
-    this.openPlanSession("due");   // v1.138.0: one surface, anchored on Maintenance
-  }
   /**
    * ONE STUDY SURFACE, TWO DOORS (v1.138.0). Owner: "when we click to show them, it should show
    * the same interface as if clicking the weak spots… 1. The maintenance ones: techniques we
@@ -9691,20 +9714,23 @@ class Component extends DCLogic {
   updateAccountUI() {
     this._renderLocalOnly();
     const chip = this.acctChipRef.current; if (!chip) return;
-    const cta = this.acctCtaRef.current;
-    const name = chip.querySelector("b"), av = chip.querySelector(".ng-badge-av");
+    const name = chip.querySelector("b");
     // An account's progress, played unverified: never "Guest", and no create-account nudge.
     const offline = !this.user && this._progressLocalOnly;
     // marked while they print the identity, BEFORE it is written (NG_NO_CAPTURE); "Guest" and "Offline" stay readable to analytics
-    name.classList.toggle(NG_NO_CAPTURE, !!this.user); av.classList.toggle(NG_NO_CAPTURE, !!this.user);
+    name.classList.toggle(NG_NO_CAPTURE, !!this.user);
     name.textContent = offline ? "Offline" : this.user ? this.user.name : "Guest";
-    av.textContent = offline ? "!" : this.user ? this.user.initial : "G";
-    av.style.background = this.user ? "linear-gradient(135deg,#1f8a5b,#2a6fdb)" : "";
-    // THE GUEST'S SAVE OFFER (round 4's calmer one, after G7 e): the pill coded since v1.99 and never
-    // placed (the U49 inventory found it) sits in the guest's badge, beside today's numbers.
-    if (cta) cta.style.display = this.user || offline ? "none" : "";
+    // BOTH AVATARS' LETTER (v1.401.0): the badge's and the map's player (`_paintYou`), each marked the same way
+    for (const av of this.wrapRef.current?.querySelectorAll(".ng-you-av .ng-badge-av") || []) {
+      av.classList.toggle(NG_NO_CAPTURE, !!this.user);
+      av.textContent = offline ? "!" : this.user ? this.user.initial : "G";
+      av.style.background = this.user ? "linear-gradient(135deg,#1f8a5b,#2a6fdb)" : "";
+    }
+    // THE GUEST'S LINK (round 4's calmer save offer, after G7 e; the lab's "Log in" / "Save", v1.401.0): `_paintBadgeCta`,
+    // from `_paintBadge`; none for an account or one played offline
     if (this.user) this._saveLinesGone();   // SAVE1: signed in here, the save lines are gone for good
     this._paintBadge();
+    this._paintYou();
     if (this._acctMenuOpen) this.renderAccountMenu(); // …and the menu's auth rows, if it's up
   }
   /** Settings' training-day line names the address inside the analytics mark (NG_NO_CAPTURE). The markup is built HERE, in the
@@ -9727,19 +9753,25 @@ class Component extends DCLogic {
     // root-level overlay family while open, fixed-anchored to the chip's measured corner.
     const root = this.__ngRoot || document.body;
     if (m.parentElement !== root) root.appendChild(m);
-    const chip = this.acctChipRef.current;
-    const r = chip ? chip.getBoundingClientRect() : null;
+    // OVER THE WHOLE FOOT (v1.401.0, LAB PARITY against 3987): the goal slab sits over the badge, so the menu stands 10 px over
+    // the slab while it is laid out, its right edge on the you row's (the cog's), as the lab's; never on today's goal
+    const chip = this.acctChipRef.current, slab = this._goalSlab();
+    const r = chip ? chip.parentElement.getBoundingClientRect() : null, s = slab && slab.getBoundingClientRect();
+    const top = r ? (s && s.height ? Math.min(r.top, s.top) : r.top) : 0;
     m.style.position = "fixed";
     m.style.left = "auto"; m.style.top = "auto";
     m.style.right = (r ? Math.max(8, window.innerWidth - r.right) : 24) + "px";
-    m.style.bottom = ((r ? window.innerHeight - r.top : 64) + 10) + "px";
+    m.style.bottom = (r ? window.innerHeight - top + 10 : 74) + "px";
     m.style.zIndex = "90"; // Z LADDER (helmet.html): deliberate band — above combo 72, under the modal 95
     m.style.display = "flex";
     m.setAttribute("data-open", "1");
     if (chip) chip.setAttribute("aria-expanded", "true");
+    // THE GOAL SLAB IS OUTSIDE IT (the independent reader of v1.401.0, M1): the slab shares the menu's wrap (the foot), but its
+    // press opens Master the game (or folds its card), and the menu left open stood over the card; a press there closes it as
+    // any press outside does (account-menu.spec.ts)
     this._acctMenuAway = (e) => {
       const wrap = this.accountRef.current;
-      if ((wrap && wrap.contains(e.target)) || m.contains(e.target)) return;
+      if ((wrap && wrap.contains(e.target) && !e.target.closest?.("[data-goal-slab]")) || m.contains(e.target)) return;
       this._pressAway = e.timeStamp;   // this press closed the menu: on the bare map it does nothing more (`attachInput`, `spent`)
       this.closeAccountMenu();
     };
@@ -9999,7 +10031,7 @@ class Component extends DCLogic {
    * THE EXPLORE ROOT: the top-level list, un-drilled and unfiltered. A Principle, a Learning entry
    * or a System is a PAGE rendered in the list's place (reference law, CLAUDE.md §5): `_conceptId`
    * / `_systemId` own the list while set and `renderExplorer` hands it back the moment they are
-   * null. This is what the pages' own "‹ Back" does (`closeConcept`, `closeSystem`: clear the
+   * null. This is what the pages' own "‹ Back" does (`closeSystem`, for both kinds of page: clear the
    * selection, re-list) plus the search rail, because a query also hides the root
    * (`_exploreDetailOwnsList` defers to it). The address bar is left where ‹ Back leaves it.
    * It STARTS NOTHING — no seat, no hand, no roll: a reference page closed is still not a place,
@@ -10063,54 +10095,241 @@ class Component extends DCLogic {
     return b;
   }
   /**
-   * PRACTICE (owner U56 e, U60 b): one row, without a Train header (the Path row beside it left in v1.287.0). Practice is the
-   * mixed session (openPlanSession: reviews + new gap cards); its row carries today's goal and what is
-   * owed. It keeps the stat row's handles (`data-explore-stats`, `data-b="due"`) because it IS that
-   * row's due cell, grown up; "N new" and "Mastered" moved (into Practice, and onto the badge).
+   * PRACTICE (owner U56 e, U60 b) WAS ONE ROW OF THE DRAWER'S LIST until v1.401.0, with the belt row under it. THE OWNER'S LAB
+   * ("medal", 3-4 Dec 2026: #10, #12, #29, #34) moved it to the drawer's foot as the GOAL SLAB, over the badge: today's count
+   * against the goal, a stitched thread of it in the belt's colour, and the play. It is still Master the game's door
+   * (`openPlanSession("due")`, `_goalPress`) and it keeps the row's handles (`[data-explore-stats]`, `[data-b="due"]`, `data-new`,
+   * `data-gameplan-status`) because it IS that row, moved; the template draws it once and it is painted in place (FGD13: a
+   * rebuild between a press and its release swallows the click). The drawer's belt row went with it (#10: the belt is worn by
+   * the avatar now, `_paintYou`); Master the game keeps its own belt row and number.
+   * WHILE MASTER THE GAME IS OPEN (#44, #46) the slab stays on screen (challenge-ui.css hid the whole foot there from v1.248.0),
+   * takes the drill foot's background, and reads "n of 20 today's goal · d days to <the next step>" (`_paintGoal`).
+   * ITS HOOKS (for the practice card that grows from it, #38): `[data-goal-slab]` (the box), `data-practicing` on it (the
+   * same predicate as the panel's `data-practice-page`, written by `_layoutPane`), and `practiceOpen()`.
    */
-  // ONE BLOCK FOR THE SESSION (FGD13): every list render re-appends the SAME element and repaints it in
-  // place. _afterPress protects pointer presses; renderExplorer restores its focus across reattachment.
-  _renderTrain(list) {
-    let box = this._trainBox;
-    if (!box) {
-      box = this._trainBox = document.createElement("div"); box.setAttribute("data-explore-stats", "1");
-      // Practice is both old doors, and it opens the way dev's due door did: WITHOUT asking for the study
-      // comparison (SIDE-R2 M9, measured at 390x844 under a 4x CPU throttle: asking fetched game-study.js,
-      // 78,719 B, and added one or two long tasks, ~160 ms, while the comparison had not started 8 s later,
-      // so the first session ranked new cards by weak spots either way). "Open study plan" still asks.
-      const pr = this._drawerRow(ngIcon(NG_IC.practice), NG_PRACTICE_NAME, "", () => this.openPlanSession("due"));
-      pr.className += " ngStat"; pr.setAttribute("data-b", "due");
-      // THE BELT YOU WEAR (v1.276.0): under the row, beside it in the list and not inside it, so the row's hit target and
-      // what a tap opens are unchanged. The Path's own woven bar went (ruled, STAGE2-GO 3: one belt in the drawer).
-      const rank = document.createElement("div"); rank.className = "ng-dr-rank"; rank.setAttribute("data-belt-row", "1");
-      // THE PATH ROW LEFT HERE (v1.287.0, owner 15 Nov: "it's time to remove the Path section from the sidebar"; SET1
-      // slice B, his four small losses accepted 16 Nov): its corridor lives in Master the game, the row above
-      box.append(pr, rank);
-    }
-    list.appendChild(box);
-    this._paintTrain(box);
-    this._paintBeltRow(box);
-  }
+  _goalSlab() { return this.goalSlabRef?.current || null; }
+  /** the slab's press: Master the game's door (one method, so the card that grows from it has one place to change) */
+  _goalPress() { this.openPlanSession("due"); }
+  /** IS MASTER THE GAME OPEN in the drawer, on screen: the slab's `data-practicing`, the panel's `data-practice-page` while shown */
+  practiceOpen() { return !!this.deckShown && this._practiceInDrawer(); }
   // PAINTED IN PLACE (FGD13's rule for the stat row this replaces): `_refreshGameplanUI` lands whenever
   // a payload or a grade does, and a rebuild between a press and its release would swallow the click.
-  _paintTrain(box) {
-    box = box || this.drillRef?.current?.querySelector("[data-explore-stats]");
-    const pr = box && box.querySelector('[data-b="due"]'); if (!pr) return;
+  _paintTrain() {
+    const box = this._goalSlab(), pr = box && box.querySelector('[data-b="due"]'); if (!pr) return;
     this._ensureGameplanClock();
     const plan = this.planSummary(1), t = this.practiceToday();
     box.setAttribute("data-gameplan-status", this._gameStudyState?.phase || (plan ? plan.status : this._gameplanLoadState || "not-loaded"));
     if (plan) pr.setAttribute("data-new", plan.fresh.length); else pr.removeAttribute("data-new");
-    // "N DUE" LEFT THE DRAWER (owner U171 a, 13 Nov): the owed pile is no longer the day's debt, so the row and its tooltip
-    // say what was answered against today's goal and the plan's state, never a due count; and the row says what a tap does
-    // (v1.276.0, ruled STAGE2-GO 7): "Start today's session", in the name the view now has, "Master the game"
+    // "N DUE" LEFT THE DRAWER (owner U171 a, 13 Nov): the owed pile is no longer the day's debt, so the slab and its tooltip
+    // say what was answered against today's goal and the plan's state, never a due count; and it says what a press does
+    // (v1.276.0, ruled STAGE2-GO 7): "Start today's session", in the name the view has, "Master the game"
     const tip = t.done + " answered today \u00b7 " + this._gameStudyStatText(plan, (v) => v);
     pr.title = NG_PRACTICE_START + " \u00b7 " + tip;
     pr.setAttribute("aria-label", NG_PRACTICE_NAME + ": " + NG_PRACTICE_START + ", daily goal " + this._practiceGoalText(t) + ": " + tip);
-    // WRITTEN ONLY WHEN IT CHANGED (SIDE-R2 M10): a residency refresh rewrote the pill under a pointer,
-    // and a press whose target is replaced before its release dispatches no click (FGD13's class).
-    const tail = pr.querySelector(".ng-dr-tail"), html = '<span class="ng-dr-bar"><i style="width:' + Math.min(100, Math.round(100 * t.done / Math.max(1, t.goal))) + '%"></i></span>' + t.done + '/' + t.goal;
-    if (tail._ngHtml !== html) { tail._ngHtml = html; tail.innerHTML = html; }
+    this._paintGoal(t);
   }
+  /**
+   * THE SLAB'S LINE AND THREAD. Shut: "<n> of <goal> · reach today's goal" (#34). While Master the game is open (#44): "<n> of
+   * <goal> today's goal · <d> days to <next>", the next step being the belt line's first ("1st stripe", or a belt, "blue"), and
+   * the days that step's points at this player's own pace (belt-art.src.js `ngBeltPaceOf`, `ngBeltPace`); with no number (or
+   * no pace) there is no "· days" part. THE PACE IS DEFERRED (v1.401.0, U264 a): it comes with the belt's drawing
+   * (`_ensureBeltArt`), which the drawer's opening already asked for, so the days join the count when it lands and never
+   * stand in for anything before. THE LINE NEVER CUTS: it steps its size down, half a pixel at a time, to 10.5 px at most
+   * (#44), measured only when its text or width changed. Written only when it changed (SIDE-R2 M10).
+   * NOTE (v1.401.0, the independent reader's L3; no change in that PR): the belt is computed in three places that agree today.
+   * `ngRatingRow(this.beltWorn().level, reading-if-its-frame)` is written out here, in `_paintYou` and in `_paintBeltRow`;
+   * `ngBeltNextStep` (belt-art.src.js) re-derives the next step that `_beltRowHTML` writes; and `ngBeltAvatarState`
+   * (belt-avatar.src.js) re-derives belt and stripes from the level rather than reading the row's. belt-avatar.spec.ts ("against
+   * Master the game's own belt row") and tests/belt_avatar.test.mjs hold them together; a change to `ngRatingBeltOf` (a new black
+   * threshold, say) must change all three. The fix named: one `_beltRowNow()` seam, the avatar reading `row.belt`/`row.stripes`.
+   */
+  _paintGoal(t) {
+    const box = this._goalSlab(); if (!box) return;
+    t = t || this.practiceToday();
+    const on = this.practiceOpen(), line = box.querySelector("[data-goal-line]"), b = (x) => "<b>" + x + "</b>";
+    let html = b(t.done) + " of " + b(t.goal) + (on ? " today's goal" : " \u00b7 reach today's goal"), step = null;
+    const A = on && this._beltArt;
+    if (A) {
+      const r = this._beltReading, frame = this._giMode === "nogi" ? "nogi" : "gi";
+      step = A.ngBeltNextStep(ngRatingRow(this.beltWorn().level, r && r.frame === frame ? r : null), NG_BELT_IDS);
+      const d = step && A.ngBeltDays(step.to, A.ngBeltPaceOf(r, this._days, this.practiceGoal(), (x) => this._dayKey(x)));
+      if (d) html += " \u00b7 " + b(d + (d === 1 ? " day" : " days")) + " to " + step.label;
+    } else if (on) this._ensureBeltArt();
+    // the points behind the days, on the line itself (the button's own tooltip says what a press does)
+    const tip = on && step ? step.to + " points to " + step.label : "";
+    if (line && line.title !== tip) line.title = tip;
+    box.toggleAttribute("data-practicing", on);
+    box.toggleAttribute("data-met", t.done >= t.goal);
+    const pct = Math.min(100, Math.round(100 * t.done / Math.max(1, t.goal))) + "%";
+    if (box.style.getPropertyValue("--goal") !== pct) box.style.setProperty("--goal", pct);
+    if (line && line._ngHtml !== html) { line._ngHtml = html; line.innerHTML = html; }
+    if (line) this._fitGoalLine(line);
+  }
+  _fitGoalLine(line) {
+    const w = line.clientWidth; if (!w) return;
+    const key = w + "|" + line._ngHtml; if (line._ngFit === key) return;
+    line.style.fontSize = "";
+    let px = parseFloat(getComputedStyle(line).fontSize) || 13;
+    while (px > 10.5 && line.scrollWidth > line.clientWidth + 1) { px -= 0.5; line.style.fontSize = px + "px"; }
+    line._ngFit = key;
+  }
+  /**
+   * YOU (v1.401.0, the owner's lab "medal" #10, #11, #13, #37, #89): the two avatars, the badge's at the drawer's foot and the
+   * map's in its corner, are ONE markup (the template's `[data-you-av]` hosts, each with its disc) and ONE painter
+   * (`_paintYou`), so they can never wear two belts. What they wear is the belt row's own reading: `ngRatingRow` of the level
+   * worn (`beltWorn()`) and the drawer's reading (`_beltReading`, the same frame only), so the colour, the stripes and, on a
+   * black belt, the number on its red tag are Master the game's belt row's. Painted wherever the belt can move: the row's
+   * paint (`_paintBeltRow`, every reading), `_syncBelt` (every grade, load, merge and ruleset flip) and `updateAccountUI`.
+   * THE BELT IS DRAWN A MOMENT LATER (v1.401.0, U264 a): the drawing is the deferred belt-art.js (`_ensureBeltArt`); once it is
+   * here, the first paint puts it in each host (`ngBeltArtHTML`, ids unique per host), under the attributes written below.
+   */
+  _paintYou(v) {
+    const root = this.wrapRef?.current; if (!root) return;   // nothing drawn yet: nothing to paint
+    const A = this._beltArt;
+    if (A) for (const host of root.querySelectorAll("[data-you-av]")) if (!host.querySelector(".ng-belt-art")) host.insertAdjacentHTML("beforeend", A.ngBeltArtHTML("ngyou-" + host.getAttribute("data-you-av")));
+    if (!v) { const r = this._beltReading, frame = this._giMode === "nogi" ? "nogi" : "gi"; v = ngRatingRow(this.beltWorn().level, r && r.frame === frame ? r : null); }
+    const w = ngBeltAvatarState(v, NG_BELT_IDS, NG_BELT_ROW_COLORS);
+    for (const el of root.querySelectorAll(".ng-you-av[data-belt]")) {
+      if (el.getAttribute("data-belt") !== w.belt) el.setAttribute("data-belt", w.belt);
+      if (el.getAttribute("data-stripes") !== String(w.stripes)) el.setAttribute("data-stripes", String(w.stripes));
+      if (el.style.getPropertyValue("--belt") !== w.color) el.style.setProperty("--belt", w.color);
+      // the number as Master the game's row prints it, or "" before there is one (every belt; only black shows its tag)
+      const num = v.number == null ? "" : String(v.number);
+      if (el.getAttribute("data-belt-number") !== num) el.setAttribute("data-belt-number", num);
+      if (el.getAttribute("data-belt-state") !== v.state) el.setAttribute("data-belt-state", v.state);
+      const tag = el.querySelector("[data-belt-tag]");
+      if (tag && tag.textContent !== w.tag) tag.textContent = w.tag;
+      el.toggleAttribute("data-tag", !!w.tag);
+    }
+    const me = this.mapYouRef?.current?.querySelector("[data-map-player]");
+    if (me) me.setAttribute("aria-label", "You, " + w.label + ": open the sidebar");
+    const chip = this.acctChipRef?.current;
+    if (chip && chip.title !== w.label) chip.title = w.label;
+    const slab = this._goalSlab();
+    if (slab && slab.style.getPropertyValue("--belt") !== w.color) { slab.style.setProperty("--belt", w.color); slab.setAttribute("data-belt", w.belt); }
+  }
+  /** the map's player: a press opens the drawer, on its list, as the drawer button does */
+  _mapPlayer() { if (!this.deckShown) this.toggleExplorer(); }
+  /** the map's play: Master the game, as the slab opens it (a session already under way is shown again) */
+  _mapPlay() {
+    this.closeAccountMenu();   // (M1: the menu never stands over the card a door opens; it lives with the open drawer, so moot here)
+    if (this._session?.practice && !this.deckShown) { this.deckReady = true; this.deckOpen = true; this.applyDeckVisibility(); }
+    this.openPlanSession("due", undefined, "map");
+  }
+  /**
+   * THE BELT DRAWN AND THE SLAB'S PACE, AFTER THE FIRST HAND (v1.401.0, the owner's U264 a: the boot payload trimmed to fit
+   * under his 400,000 B line). belt-art.src.js is a deferred module (`app/belt-art.js`), never on the boot path (the first-hand
+   * gate bans it by name). It is imported, once, at the first of:
+   *   - the value modules' own start after the first playable hand (`_ensureGameValues`' activation task: the hand painted,
+   *     one frame and a task later, `_gameValuePlayable` asked again), so it rides their schedule and adds none of its own;
+   *   - intent: the drawer opened (its foot wears the belt), Master the game open (the slab's days), the first press or key
+   *     anywhere (a visit that never deals a hand: a held board, an article, a roll left before its hand).
+   * Until it lands the avatars wear their disc and the slab its count; then `_paintYou` draws the belt from the attributes
+   * already written and `_paintGoal` adds the days, so it comes late, never wrong. Nothing is asked before the app is drawn
+   * (no wrapper, nothing to draw into). A failed import is dropped, so the next trigger asks again (a named warning, never a
+   * silent fallback).
+   * A RETRY ASKS UNDER ITS OWN URL (`&retry=N`, as `_readArticle` asks for reader.js again): the browser keeps a module whose
+   * fetch failed in its module map, so the same URL imported again rejects at once with no request at all, and one dropped
+   * request left the belt undrawn, and the slab without its days, for the rest of the visit (the independent reader of
+   * v1.401.0, finding 2). At most 3 retries a visit (`_beltArtTries`): Master the game's paints are triggers too, so a browser
+   * that stays offline asks 4 times in all, never once a paint.
+   */
+  /** a black belt: the one whose avatar wears its number (`ngBeltAvatarState`'s tag), so its row is read from the start */
+  _beltBlack() { return this.beltWorn().level >= NG_RATING_BLACK; }
+  _ensureBeltArt() {
+    const n = this._beltArtTries || 0;
+    if (this._beltArtLoad || n > 3 || this.__ngDestroyed || typeof window === "undefined" || !this.wrapRef?.current) return;
+    this._beltArtLoad = import(this._appAsset("belt-art.js") + (n ? "&retry=" + n : "")).then((m) => {
+      if (this.__ngDestroyed) return;
+      // ITS STYLESHEET FIRST (D1, belt-art.css): written once a page (a remounted app finds it; `spa-preserve` keeps it
+      // through Quartz's head patch), before the drawing goes in, so the belt and its tag are never drawn unstyled
+      // NOTE (v1.401.0, the independent reader's L6; no change): once per DOCUMENT, by its id: a newer belt-art.js landing in
+      // the same document (a deploy between two SPA navigations, the module asked again) keeps the older sheet. Harmless while
+      // belt-art.css keeps its shape; if it changes shape between deploys, write the sheet by the module's own version.
+      if (!document.getElementById("ng-belt-css")) { const st = document.createElement("style"); st.id = "ng-belt-css"; st.setAttribute("spa-preserve", ""); st.textContent = m.NG_BELT_CSS; document.head.appendChild(st); }
+      this._beltArt = m; this._paintYou(); this._paintGoal();
+      // A BLACK BELT'S NUMBER FROM THE START (the owner's Q8 a, 8 Dec): black wears its number on the tag, so its row is read
+      // now, the drawing's moment (after the first hand, or the first press or key: never on the boot path), not only when the
+      // drawer first opens; a reading already in hand is kept. Early (the game not in yet), `_syncBelt` asks once more.
+      if (this._beltBlack() && !this._beltReading) this._askBeltRow();
+    }).catch((error) => { this._beltArtLoad = null; this._beltArtTries = n + 1; console.warn("[belt] the drawing could not load", error); });
+  }
+  /**
+   * THE CORNER IS ITS OWN UNLESS SOMETHING ELSE TAKES IT (#11): every frame (`updateUiShift`), with the drawer shut, the seat is
+   * compared with what can lie over the map's bottom-left (the reading column, its index, the landing card, its film and
+   * stack, the hand's cards, the replay bar), by their measured rects; any of them within 8 px of it hides the player and the
+   * play (`data-crowd`, visibility: no layout moves, so nothing feeds back). The drawer open keeps the last answer.
+   * THE LEGEND IS NOT ITS NEIGHBOUR: the interim seat that stood it right of the player (helmet.html, the legend and its win bar
+   * beside him) is dropped in v1.401.0 for the reader's own (the lab's #9 / #35, READER & CHROME v1.390.0: the legend in the
+   * map's bottom right, its key gone a few seconds after its first frame), which this branch lands after. The seat reads no legend.
+   * NOTE (v1.401.0, the independent reader's L5; no change): the crowd test measures every frame the map moves (a
+   * getBoundingClientRect for each listed surface, a getComputedStyle for some), paid only in motion (the loop sleeps after
+   * three calm frames) and not measured. If it shows in a profile: test only when a listed surface's rect changed, or every Nth
+   * frame.
+   */
+  _paintMapYou() {
+    const el = this.mapYouRef?.current; if (!el || this.deckShown) return;
+    const me = el.getBoundingClientRect(); if (!me.width) return;
+    // a hovered pair's name standing on the corner in the frame last drawn (the name pass, `clear`): the player steps out
+    // without moving the index's seam (`data-yield`, not `data-crowd`: the index keeps its place, so the name keeps its own)
+    const give = !!this._nameOnYou;
+    if (el.hasAttribute("data-yield") !== give) el.toggleAttribute("data-yield", give);
+    const H = this.H || window.innerHeight, op = this.optionsRef.current;
+    const hits = (node) => {
+      if (!node?.isConnected) return false;
+      const r = node.getBoundingClientRect();
+      if (!r.width || !r.height || r.top >= H || r.bottom <= 0) return false;
+      if (!(r.left < me.right + 8 && r.right > me.left - 8 && r.top < me.bottom + 8 && r.bottom > me.top - 8)) return false;
+      const cs = getComputedStyle(node);
+      return cs.visibility !== "hidden" && cs.display !== "none" && cs.opacity !== "0";
+    };
+    let crowd = [this._reader?.articleEl, this._readerTocEl, ...this._landSurfaces(), this._replayEl].some(hits);
+    if (!crowd && op && op.children.length && this._handShown()) for (const c of op.children) if (hits(c)) { crowd = true; break; }
+    // THE READING INDEX'S SEAM (`data-map-foot` on the box): it ends 12 px above the player while he holds the corner; told at
+    // once here, and its every-frame layout (`_layoutLandHorizontal`) sees the fade's hidden land 0.2 s later
+    if (el.hasAttribute("data-crowd") !== crowd) { el.toggleAttribute("data-crowd", crowd); this._reader?.layout(); }
+  }
+  /**
+   * THE DRAWER'S DOT (owner U46 b's badge line, "Today: 12 of 20 cards · 2 rolls", left with the two-tier foot in v1.401.0:
+   * the goal slab says the cards, Last rolls the rolls). The closed drawer's dot is lit while there is practice left for
+   * today, i.e. cards are owed AND today's goal is not met (the orchestrator's decision, 13 Nov, after the owner's U171 a took
+   * the "N due" count out of the drawer: a dot lit while anything is owed would be lit nearly always, the same growing figure
+   * with no number). With the goal met it goes out, owed cards or not; Practice still opens and deals (goals, never limits).
+   * A player with nothing stored owes nothing, so it stays dark, as before. And the guest's link under his name (`_badgeCta`).
+   */
+  _paintBadge() {
+    if (!this.acctChipRef?.current) return;   // no drawer drawn (a headless construction): nothing to paint, nothing read
+    const t = this.practiceToday();
+    const dot = this.wrapRef?.current?.querySelector("[data-drawer-dot]");
+    if (dot) dot.style.display = t.done < t.goal && this.dueCount() ? "block" : "none";
+    this._paintBadgeCta(t);
+  }
+  /**
+   * THE GUEST'S LINK UNDER HIS NAME (the lab's #2 / #10): "Log in" while he has nothing at stake here, "Save" (gold, the save
+   * offer of round 4, after G7 e) once he has: a number, an answer today, or anything stored (a card, a move, a list). None for
+   * an account, or one played offline. `data-cta` says which; the press is `_badgeCta`.
+   */
+  _paintBadgeCta(t) {
+    const cta = this.acctCtaRef?.current; if (!cta) return;
+    const offline = !this.user && this._progressLocalOnly;
+    const row = cta.closest("[data-you-row]");
+    if (this.user || offline) { cta.style.display = "none"; if (row) row.removeAttribute("data-cta"); return; }
+    t = t || this.practiceToday();
+    const stake = t.done > 0 || !!this._beltNumShown || this.listsArray().length > 0 ||
+      Object.values(this.srs || {}).some((d) => d && Object.keys(d).length) || Object.values(this.moves || {}).some((d) => d && Object.keys(d).length);
+    const kind = stake ? "save" : "login", label = stake ? "Save" : "Log in";
+    if (cta.getAttribute("data-cta") !== kind) cta.setAttribute("data-cta", kind);
+    if (cta.textContent !== label) cta.textContent = label;
+    cta.setAttribute("aria-label", stake ? "Save your progress: create an account" : "Log in");
+    cta.style.display = "";
+    if (row) row.setAttribute("data-cta", "");
+  }
+  /** the guest's link: "Save" is the save lines' own Save (`_saveLineSave`, the sign-in there is), "Log in" the log-in */
+  _badgeCta() {
+    if (this.acctCtaRef?.current?.getAttribute("data-cta") === "save") this._saveLineSave();
+    else { this._saveMarksFlush(); this.openAuth("login"); }
+  }
+
   /** LAST ROLLS on the home list: this roll and the three before it, each opening the full view. */
   _renderRollsHome(list) {
     const cur = this._studyRoll ? [] : this.rollLog || [], past = this._pastRolls || [], n = past.length + (cur.length ? 1 : 0);   // OFF1
@@ -10129,25 +10348,6 @@ class Component extends DCLogic {
       row({ win: "#7ee0a8", lose: "#e8889e" }[roll.outcome] || "#7e8aa3", this.escHTML(e.from + (e.to ? " \u2192 " + e.to : "")), { win: "won", lose: "tapped" }[roll.outcome] || "reset");
     }
     if (!n) { const none = document.createElement("div"); none.className = "ng-dr-none"; none.textContent = "No rolls yet"; list.appendChild(none); }
-  }
-  /**
-   * THE BADGE SHOWS TODAY BEFORE IT IS OPENED (owner U46 b: "before I even click on my badge, I want to
-   * see my progress today… 12 out of 20 cards, 2 rolls"). Cards are the goal's own count; rolls are the
-   * day's, kept per local day beside `days` (`_rollDays`, SIDE-R2 M4), plus the roll in progress. The closed
-   * drawer's dot is the same refresh: lit while there is practice left for today, i.e. cards are owed AND today's goal
-   * is not met (the orchestrator's decision, 13 Nov, after the owner's U171 a took the "N due" count out of the drawer: a
-   * dot lit while anything is owed would be lit nearly always, the same growing figure with no number). With the goal met
-   * it goes out, owed cards or not; Practice still opens and deals (goals, never limits). A player with nothing stored
-   * owes nothing, so it stays dark, as before.
-   */
-  _paintBadge() {
-    const chip = this.acctChipRef?.current; if (!chip) return;
-    const t = this.practiceToday();
-    const rolls = ((this._rollDays || {})[this._dayKey()] || 0) + (!this._studyRoll && (this.rollLog || []).length ? 1 : 0);   // OFF1-R1: a study is no roll
-    const line = chip.querySelector("[data-badge-today]");
-    if (line) line.textContent = "Today: " + t.done + " of " + t.goal + " cards \u00b7 " + rolls + (rolls === 1 ? " roll" : " rolls");
-    const dot = this.wrapRef?.current?.querySelector("[data-drawer-dot]");
-    if (dot) dot.style.display = t.done < t.goal && this.dueCount() ? "block" : "none";
   }
 
   // A deck's lesson goal is min(3, its card count) — and the manifest's `n` is that count even
@@ -10292,7 +10492,8 @@ class Component extends DCLogic {
   }
   /**
    * THE ROW'S READING. Opening the drawer asks (`applyDeckVisibility`), and so does coming back to the list
-   * (`drawerHome`); nothing else moves it, so the number on screen never moves by itself. The number is shown only when
+   * (`drawerHome`); a black belt's is asked once more, when the belt's drawing lands (`_ensureBeltArt`, Q8 a: its number is on
+   * the map's player); nothing else moves it, so the number on screen never moves by itself. The number is shown only when
    * the reading is FINAL (`ratingCheck()`, the live check of v1.273.0): until then the row wears the belt held and a quiet
    * placeholder of the number's width. A reading in hand is used at once (a check that landed is never fetched again);
    * otherwise the row waits, asks, and paints what lands. A check that failed (offline) is asked once more at the next
@@ -10328,14 +10529,20 @@ class Component extends DCLogic {
     // when the page opened: after a card's answer as after a cloze's, on dev since v1.290.0 (measured by a probe,
     // L2-R2: the number 1009.21 → 1004.44, the list's row still "1009"). "WHICH ROW?" WAS ANSWERED IN TWO PLACES (a
     // caller's `box`, this default; §6.5): it is answered once now, and the answer is all of them.
-    // `box`: a row built a moment ago that may not be in the panel yet (`_renderTrain`, `_masterBuild`).
+    // `box`: a row built a moment ago that may not be in the panel yet (`_masterBuild`). Since v1.401.0 the drawer's own row
+    // is gone (the avatars wear the belt, `_paintYou`), so the rows are Master the game's; the avatars and the goal slab take
+    // the same reading here, row or no row, so a reading that lands with Master the game shut still reaches them.
     const rows = new Set(this.drillRef?.current?.querySelectorAll("[data-belt-row]") || []);
     const own = box && box.querySelector("[data-belt-row]");
     if (own) rows.add(own);
-    if (!rows.size) return;
     // a reading taken in the other ruleset is never painted: the row wears the belt held and waits (R1, finding 1)
     const r = this._beltReading, frame = this._giMode === "nogi" ? "nogi" : "gi";
-    const v = ngRatingRow(this.beltWorn().level, r && r.frame === frame ? r : null), html = this._beltRowHTML(v);
+    const v = ngRatingRow(this.beltWorn().level, r && r.frame === frame ? r : null);
+    this._paintYou(v);
+    this._beltNumShown = v.number != null;
+    this._paintGoal();
+    if (!rows.size) { this._paintBadgeCta(); this._placeBeltLine(); return; }
+    const html = this._beltRowHTML(v);
     for (const el of rows) {
       el.setAttribute("data-belt-state", v.state);
       // written only when it changed (SIDE-R2 M10, as the row's tail): a rewrite under a pointer swallows a press
@@ -10343,7 +10550,7 @@ class Component extends DCLogic {
     }
     // SAVE1: the first time his number shows, the row on screen carries the save line under it (a sibling, so the row's
     // own markup and its rewrite rule are untouched)
-    this._beltNumShown = v.number != null;
+    this._paintBadgeCta();
     this._placeBeltLine();
   }
   /** The row's markup for an `ngRatingRow` result: the belt, its stripes, the next slot, the number, the line(s). */
@@ -10429,11 +10636,13 @@ class Component extends DCLogic {
     // did not change: e2e/gen/holder-passive-boot-blob-fixpoint.spec.ts); a belt raised above saves at once and carries it.
     // It fires nothing: only the number's own rise is a promotion (`_noteRatingLevel`).
     const lifted = this._raiseLevel(this._pathLevel());
-    // the drawer opened before the game was in: it asks once more now that an input landed (`_askBeltRow`)
-    if (this._beltAskLater && this.deckShown) { this._beltAskLater = false; this._askBeltRow(); }
+    // the drawer opened before the game was in: it asks once more now that an input landed (`_askBeltRow`); so does a black
+    // belt's early ask, the drawer shut or not (Q8 a: its number is on the map's player too, `_ensureBeltArt`)
+    if (this._beltAskLater && (this.deckShown || this._beltBlack())) { this._beltAskLater = false; this._askBeltRow(); }
     if (dirty) this._saveProgress();
     if (lifted) this._paintBeltRow();
     this._noteBlackBelt();
+    this._paintYou();   // the avatars wear what this call held (v1.401.0): every grade, load, merge and ruleset flip
   }
   /**
    * THE BELTS A PLAYER COULD SEE BEFORE v1.211.0 — read by the grandfather and by nothing else.
@@ -11029,7 +11238,6 @@ class Component extends DCLogic {
     let off = 0;
     for (const n of ns) { const ok = this.giAllows(n) && !(n.cal && n.cal.stateAlias); mask[n.idx] = ok ? 1 : 0; if (!ok) off++; }
     this._rsOk = mask;
-    this._rsOff = off;
     this._rsFrame = this._giMode;
     return mask;
   }
@@ -11080,9 +11288,6 @@ class Component extends DCLogic {
       return;
     }
     const list = this.explorerListRef.current; if (!list) return;
-    // A cold index rebuild detaches even the cached Practice block. Retain a keyboard user's
-    // chosen row across that synchronous rebuild; the next Enter must still activate that row.
-    const trainFocus = this._trainBox?.contains(document.activeElement) ? document.activeElement : null;
     // a System page's re-render keeps its scroll (the Path's corridor kept its own here too until v1.287.0)
     const keepSystem = this._viewMode === "explore" && !this._exQ && this._systemId &&
       this._systemMedia && this._systemMedia.key === this._systemId && this._systemMedia.el.parentNode === list;
@@ -11370,8 +11575,6 @@ class Component extends DCLogic {
       renderConcepts("Learning", "Learning");
       ex = list;
     }
-    this._renderTrain(list);
-    if (trainFocus && document.activeElement === document.body) trainFocus.focus({ preventScroll: true });
     this.renderLists(list);
     this._renderRollsHome(list);
     // AN ADD IS SEEN WHERE IT LANDS (the older rule, v1.196.1): Your lists sits below Explore now (owner
@@ -11490,7 +11693,7 @@ class Component extends DCLogic {
     this.currentPos = null; this.focusIdx = -1; this.activeMove = null; this.pulse = null;
     this.trail = []; this.ripples = [];
     this._session = null; this._sessionNodes = null; this._inSession = false;
-    this._lastActor = null; this._currentDeckKey = null;
+    this._lastActor = null;
     this._combo = 0; this._landPending = false; this._updateComboChip();
     this.hideCenter(); this.setEvent("", "", "muted");
     this.setPaused(true);
@@ -11704,20 +11907,14 @@ class Component extends DCLogic {
     this._saveProgress();
     this._expandList(toId);
     this._landList = { id: toId, node: nodeId };   // the next render brings the moved item into view
-    this._armMoveUndo(undo);
+    this._armItemUndo(undo);
     this.track("neural_list_item_moved", { via: via === "drag" ? "drag" : "menu", count: to.items.length });
     return { moved: true, already: had, count: to.items.length, emptied: !m[fromId] };
   }
-  /** The move's Undo (the one slot `_undoList` the delete uses: the newest offer wins and the row names what it undoes).
+  /** The move's Undo (the one slot `_undoList` the delete uses: the newest offer wins and the row names what it undoes;
+   *  armed by `_armItemUndo`, as a removal's is: the move's own copy of it was the same 90 s, line for line).
    *  It writes NEWER cells, so it syncs like the move: back into the source at its old place, out of the target unless
    *  the target held it before; a source the move emptied comes back whole. */
-  _armMoveUndo(rec) {
-    this._undoList = Object.assign({ t: Date.now() }, rec);
-    if (this._undoT) clearTimeout(this._undoT);
-    const mine = this._undoList;
-    // real setTimeout, not the sim clock: this is UI patience, not game time (the delete's 90 s)
-    this._undoT = setTimeout(() => { if (this._undoList === mine) { this._undoList = null; this._refreshListSurfaces(); } }, 90000);
-  }
   undoMoveListItem() {
     const u = this._undoList; if (!u || u.kind !== "move") return false;
     this._undoList = null;
@@ -11890,7 +12087,7 @@ class Component extends DCLogic {
     const l = this._listsMap()[listId];
     const count = l ? l.items.length : 0;
     const shareId = ngListShareId(code);
-    this._lastShareUrl = url; this._lastShareId = shareId;
+    this._lastShareUrl = url;
     this.fx("list_shared", { share_id: shareId, items: count, chars: url.length });
     // canonical encoding => the creator's share_id and every recipient's are the same string,
     // so this joins into a real viral funnel with no server state.
@@ -12808,7 +13005,10 @@ class Component extends DCLogic {
     let left = Math.round(r.left + r.width / 2 - w / 2);
     left = Math.max(8, Math.min(left, vw - w - 8));
     let top = Math.round(r.top - h - 8);           // prefer ABOVE: the + often sits low on screen
-    if (top < 8) top = Math.round(r.bottom + 8);   // no room -> below
+    // ABOVE WHILE IT FITS UNDER THE INSET, the 8 px gap to the anchor giving way first (v1.401.0: the drawer's two-tier foot
+    // left a long list's last row, scrolled to the list's middle at 390x631, 4 px short of the 8 px gap, and the menu flipped
+    // below over the hand's cards; lists-menu.spec.ts "the menu ends whole on screen for a long list's LAST row")
+    if (top < 8) top = r.top - h >= 8 ? 8 : Math.round(r.bottom + 8);   // no room -> below
     // IT MUST NOT COVER THE OPTION HAND. The + it hangs off is often ON an option card, and a
     // menu over the tray does not merely look wrong: at z:90 it OWNS those taps, so the card the
     // user reaches for next delivers its click to a "New list" row instead. (Caught by
@@ -14582,7 +14782,7 @@ class Component extends DCLogic {
     const body = this._conceptBody(c);
     this._conceptPaint = { id, body: ((window.NG_CONTENT && window.NG_CONTENT.decks) || {})[c.key], retry: !!(this._docRetried || {})[c.key], failures: (this._contentFails || {})[c.key] || 0 };
     const idxs = this.conceptNodeIdxs(c);
-    const back = mk('<span style="color:#9ab0e0;font-size:12.5px;font-weight:600;">\u2039 ' + (c.cat === "Learning" ? "All learning" : "All principles") + '</span>', 12, () => this.closeConcept());
+    const back = mk('<span style="color:#9ab0e0;font-size:12.5px;font-weight:600;">\u2039 ' + (c.cat === "Learning" ? "All learning" : "All principles") + '</span>', 12, () => this.closeSystem());
     back.setAttribute("data-concept-back", c.cat);
     back.style.pointerEvents = "auto";
     list.appendChild(back);
@@ -14842,7 +15042,8 @@ class Component extends DCLogic {
    *    `_suppressLand` that `applyDeckVisibility` and `stopReplay` already observe.
    *  · ITS OWN LATCH. Each surface owns a boolean so closing it can only give back a clock it
    *    took; reusing `_paneAutoPaused` here would make the next pane close release a pause it
-   *    never took. Hence `_bgAutoPaused`.
+   *    never took. Hence `_bgAutoPaused` (its reader since gone with that latch; the field, left written
+   *    and never read, removed in v1.401.0).
    *  · THE PANE IS NOT TOUCHED ON DESKTOP. The old branch called `closeExplorerIfOpen()`, which
    *    has no width guard — so a desktop background tap closed the pane, contradicting PANE LAW
    *    ("desktop graph clicks leave it alone"). `closeDeckIfStudying()` is the guarded helper
@@ -15420,18 +15621,6 @@ class Component extends DCLogic {
       return true;
     } catch (e) { document.title = before; this._urlFault("push", path, e); }
   }
-  /** the node a path names, or -1. Used by boot-seeding and by Back/Forward. */
-  _nodeForPath(path) {
-    if (!path || !this._idIndex) return -1;
-    const id = this._decodePath(path);
-    if (!id) return -1;
-    const raw = this._idIndex.get(id);
-    const i = raw == null ? raw : this.canonicalState(raw);
-    // same rule as `_nodeAndRoleForPath`: a Back/Forward pop onto a node the ruleset removed
-    // resolves to nothing, so the caller falls through rather than seating an absent state.
-    if (i != null && this.nodes[i] && !this.rsAllows(this.nodes[i])) return -1;
-    return i == null ? -1 : i;
-  }
   /**
    * The node a path names AND the ROLE it asks for, or `{idx:-1}`.
    *
@@ -15916,12 +16105,7 @@ class Component extends DCLogic {
     this.revealed = true; this.renderDrill();
   }
   // ═══ P2: MC flashcards graduating to recall (owner's fusion rule) ═══
-  qhash(q) { // FNV-1a over the question text — the per-card stage key
-    let h = 0x811c9dc5;
-    const s = String(q || "");
-    for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
-    return ("0000000" + h.toString(16)).slice(-8);
-  }
+  qhash(q) { return ngKnowledgeQuestionHash(q); }   // FNV-1a over the question text — the per-card stage key (knowledge-profile.src.js, the same function)
   /** A CARD'S KEY (CARD1-S2, v1.303.0; the owner's U220 a, "a short unique hash key"): the one identity a card's progress is
    *  filed under (`stage`, `srs`, the undelivered-answer journal, the manifest's shared index, the live files). Its stable
    *  key `k` when the wire carries one: a card whose question was reworded keeps the key of the text it replaced (the
@@ -16954,6 +17138,8 @@ class Component extends DCLogic {
     // 6.8 s, an article at 3.7 s), so the deadline is the key's own, not a lucky neighbour's. Pinned by map-sleeps.spec.ts ("the
     // legend's key goes 3 s after its first frame, on a map asleep when they end"). Everything else here is written in the frame
     // that changes it: the bar's and the key's away (the DOM they read wakes the map, `dom`), the step above the cue (its display).
+    // THE MAP'S PLAYER (v1.401.0): does something else hold the corner, from what is on screen this frame (`_paintMapYou`)
+    this._paintMapYou();
     const leg = this.legendRef.current, bar = this.legendMarkRef.current?.closest(".ng-winbar"), alone = this._mapAlone(), cue = this.shareCueRef.current.getBoundingClientRect();
     this._legendAt ||= this.now;   // the first frame's time (a 0 is taken again: one frame later)
     const gone = !this._within(this._legendAt, 3);
@@ -17461,6 +17647,7 @@ class Component extends DCLogic {
       this._gameValueActivationTask = setTimeout(() => {
         this._gameValueActivationTask = null;
         if (!this._gameValuePlayable()) { if (!this.__ngDestroyed) this._gameValueState = "idle"; return; }
+        this._ensureBeltArt();   // the belt drawn and the slab's pace ride this start (v1.401.0, `_ensureBeltArt`)
         this._gameValueActivationAt = performance.now();
         this._gameValueContextRevision = this._gameValueContextRevision || 0;
         this._gameValueRollRevision = this._gameValueRollRevision || 0;
@@ -21445,7 +21632,7 @@ class Component extends DCLogic {
     this._closeRoll();
     this._roam = false; // any fresh roll leaves free roam
     this._noticesBack();   // ...and its held notice shows (ESC2, `_bareMap`)
-    this._lastActor = null; this._currentDeckKey = null;
+    this._lastActor = null;
     if (!(pageArrival && this._sessionShown())) { this._sessionNodes = null; this._session = null; this._inSession = false; }   // REFSEARCH-2
     this.moveCount = 0; this.maxMoves = 9 + ((this.rng("max-moves") * 4) | 0);
     // THE OPPONENT'S "OFF" IS A STUDY, NOT A WEAKER OPPONENT (OFF1, v1.302.0; the owner's U218 b, 25 Nov 2026: "Two choices:
@@ -21499,9 +21686,7 @@ class Component extends DCLogic {
     this.currentPos = this.nodes[chosen].ty === "submissions" ? chosen : posIdx; this.focusIdx = chosen; this.pulse = null; this.activeMove = null;
     this.camFocus = this.pairMid(this.nodes[chosen]);
     this.releaseCamera();
-    this.prevPosVal = this.myVal(this.nodes[posIdx]);
     this._syncUrl(chosen);                     // the address bar follows the CHOSEN node — a
-    this._lastChosenIdx = chosen;              // technique URL is never rewritten to its origin
     this._played = false;                        // nothing counts until it runs unpaused
     this._prefetchLandDeck(chosen);              // the flight is the deck's runway (v1.106.6)
     this.hideCenter(); this.setPaused(!!staged); // staged: land here, but hold the clock
@@ -22119,7 +22304,7 @@ class Component extends DCLogic {
    * same thing — `roll_archived` carries the state count and the shelf depth, `roll_discarded`
    * carries the reason it was not a roll.
    *
-   * Callers keep their own per-roll resets (`_lastActor`, `_currentDeckKey`, `_played`, `_roam`):
+   * Callers keep their own per-roll resets (`_lastActor`, `_played`, `_roam`; `_currentDeckKey`, never read, went in v1.401.0):
    * this owns the archived RECORD and nothing else.
    */
   _closeRoll() {
@@ -22130,8 +22315,9 @@ class Component extends DCLogic {
       this._pastRolls = this._pastRolls || [];
       this._pastRolls.unshift({ log: log.slice(), outcome: this._lastOutcome || "reset", ts: Date.now(), finish: this._lastFinish || null });
       if (this._pastRolls.length > 40) this._pastRolls.pop();
-      // THE DAY'S ROLLS SURVIVE A RELOAD (SIDE-R2 M4): the shelf above is this visit's, so the badge's
-      // "Today: … rolls" counts here, per local day beside `days`, on the roll ledger's own debounce.
+      // THE DAY'S ROLLS SURVIVE A RELOAD (SIDE-R2 M4): the shelf above is this visit's, so the day's rolls count here, per
+      // local day beside `days`, on the roll ledger's own debounce. Read by the save lines (`_saveLater`, a later day); the badge's
+      // "Today: … rolls" that also read it left with the two-tier foot (v1.401.0). Kept and synced as it was.
       const dk = this._dayKey(), rd = (this._rollDays = this._rollDays || {});
       rd[dk] = (rd[dk] || 0) + 1; this._saveFlowSoon();
       this.fx("roll_archived", { states: log.length, outcome: this._lastOutcome || "reset", shelf: this._pastRolls.length });
@@ -22302,7 +22488,6 @@ class Component extends DCLogic {
     this._openHandOff = false;
     this.focusIdx = -1; this.pulse = null;
     this.camFocus = this.pairMid(this.nodes[this.currentPos]);
-    this.prevPosVal = this.myVal(this.nodes[this.currentPos]);
     this._played = false;
     // WHEN THE BOARD MOUNTS (`kick`): the kicker's time after the pick, or a restart's longer breath out (`_openRestartPath`,
     // decided here from the camera at its pick, now that the new node is drawn)
@@ -25879,7 +26064,7 @@ class Component extends DCLogic {
       // and `_syncSeatStars` closed the menu with the star (a press opened it, the next frame shut it; v1.279.0 kept it open).
       // Every other name still keeps clear of the menu, and a star whose label goes for any other reason (the seat changing,
       // other paint) is still removed with its menu, so a menu is never left open over a position that is no longer the seat.
-      if (r.width > 0 && r.height > 0 && cs.display !== "none" && cs.visibility !== "hidden" && o >= 0.05) blocks.push({ l: r.left - cv.left, r: r.right - cv.left, t: r.top - cv.top, b: r.bottom - cv.top, el, o, cv, pick: el === this._pickEl && !!this._pickAnchor?.hasAttribute("data-seat-star") });
+      if (r.width > 0 && r.height > 0 && cs.display !== "none" && cs.visibility !== "hidden" && o >= 0.05) blocks.push({ l: r.left - cv.left, r: r.right - cv.left, t: r.top - cv.top, b: r.bottom - cv.top, el, o, cv, pick: el === this._pickEl && !!this._pickAnchor?.hasAttribute("data-seat-star"), you: el === this.mapYouRef?.current });
     }
     return { blocks, l: this._paneLayout().left, r: this.W, b: this.H, v: blocks.map((b) => [b.l, b.t, b.r, b.b].map(Math.round)).join(";") };
   }
@@ -26032,6 +26217,7 @@ class Component extends DCLogic {
   draw() {
     const ctx = this.ctx; if (!ctx || !this.nodes) return;
     this._frameN = (this._frameN || 0) + 1;   // (what is asked once a frame: `_czWay`)
+    this._nameOnYou = false;   // set by this frame's name pass when a hovered pair's name stands on the player's corner
     this._warmMapPaint();
     const W = this.W, H = this.H, dpr = this.dpr;
     // A directed arrival lights the chosen seat from the pick, without focusing or dealing it before enterLand.
@@ -26675,7 +26861,11 @@ class Component extends DCLogic {
       const widRole = (f, s, on) => { spaced(on); const w = wid(f, s); spaced(false); return w; };
       // `own` (v1.281.1, STAR3, the reader of #422's D1, ruled): only the group whose OWN star opened the list menu does not count
       // the menu (STAR2's `pick`); every other pointer label keeps clear of it, as move names do
-      const clear = (l, r, t, b, own) => l >= NB.l + 4 && r <= W - 4 && t >= 4 && b <= H - 4 && !claims.concat(NB.blocks).some((q) => !(q.pick && own) && l < q.r + 3 && r > q.l - 3 && t < q.b + 3 && b > q.t - 3);
+      // THE MAP'S PLAYER GIVES WAY TO THE POINTER'S NAME (v1.401.0, hover-lights.spec.ts "Mount's page…"): its corner box is not
+      // counted here (`you`), so a hovered pair beside it keeps the side that is clear of everything else (at 1440 on Mount's
+      // page, Elbow Escape from Back's name had been mirrored onto the article, its star under the page's text), and the
+      // player steps out while that name stands within 8 px of it (`_nameOnYou`, read by `_paintMapYou`: `data-yield`)
+      const clear = (l, r, t, b, own) => l >= NB.l + 4 && r <= W - 4 && t >= 4 && b <= H - 4 && !claims.concat(NB.blocks).some((q) => !(q.pick && own) && !q.you && l < q.r + 3 && r > q.l - 3 && t < q.b + 3 && b > q.t - 3);
       const side = (x0, w, t, b, x1, own) => clear(x0, x0 + w, t, b, own) || !clear(x1 - w, x1, t, b, own) ? x0 : x1 - w;
       // THE POSITION'S OWN NAME (v1.280.0, POSNAME; narrowed by GOLD1-R1, ruled: "refused ONLY where it would be under paint
       // that hides it (the rule `_hides` already knows, from #414) or cut by the screen. A control's box that paints nothing
@@ -26949,6 +27139,7 @@ class Component extends DCLogic {
         // else stands in for it); the pointer's group mirrors once as before (`side`)
         const ox = focused ? place(sx + hw2 + 11, Math.min(gw, Math.max(60, W - sx - hw2 - 23)), gt, gb, sx - hw2 - 11) : side(sx + hw2 + 11, gw, gt, gb, sx - hw2 - 11, this._pickAnchor?.getAttribute("data-seat-star") === String(act.idx));
         if (ox == null) { this._lastPairLabel = null; return true; }
+        if (!focused && NB.blocks.some((q) => q.you && ox < q.r + 8 && ox + gw > q.l - 8 && gt < q.b + 8 && gb > q.t - 8)) this._nameOnYou = true;
         const gMaxW = Math.max(60, ox > sx ? W - ox - 12 : sx - hw2 - 11 - ox);
         // in flight (OPEN1): laid out and claimed here, as always; drawn by `drawTravel`, on its way here
         const tr = focused && trav, put = (t, x, y) => { if (!tr) ctx.fillText(t, x, y); };

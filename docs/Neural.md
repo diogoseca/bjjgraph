@@ -685,9 +685,9 @@ drawn inside a node at any zoom; zoom changes how many nodes you can see, never 
 One pane, anchored left, 360px: **the drawer** (v1.242.0, owner A5 / E1 / T-b), opened by one
 drawer icon with no label (an amber dot while reviews are owed). It is ONE list, in the owner's
 order: Search, **Explore** (an expandable list: Positions, Transitions, Submissions, Systems,
-Principles, Learning — the category folds below), **Master the game** (U60 b: no Train header; the Path row left in
-v1.287.0), **Your lists**, **Last rolls**, and the **badge** at the foot, which shows today ("Today: 12
-of 20 cards · 2 rolls"; the day's rolls persist as `rollDays`) before it is opened and opens a short menu (Settings,
+Principles, Learning — the category folds below), **Your lists**, **Last rolls**. Its foot (v1.401.0; drawn at once, belt later): the goal
+slab (Master the game's door, with days to the next step) over the **badge**
+(not on a short phone, card up), a belted avatar (the map's, black's numbered), a cog: a short menu (Settings,
 Feedback, sign in/out; Terms · Privacy · GitHub small). A card or a settled hover is the map's one look (`_lookAt`).
 Last rolls: the roll history.
 The view ids are `explore` · `history`; a request for `challenges` (or `collection`) opens Master the game
@@ -695,7 +695,7 @@ The view ids are `explore` · `history`; a request for `challenges` (or `collect
 map to 20%, easing on the wall clock. The icon stays reachable during a catch (U16 b, U66 a);
 opening the drawer pauses the roll through the same pane law.
 
-Desktop opening, "/" and the search icon by it (`openSearchPane`, phones too) focus Search. Cold index arrivals
+Desktop opening, "/" and the search icon under it (`openSearchPane`, phones too) focus Search. Cold index arrivals
 preserve Practice focus; closing returns focus to the opener (`challenges-ui.spec.ts`).
 
 Master the game's corridor emits `challenges_opened` (the White objective "Open Challenges") once per open drawer, on

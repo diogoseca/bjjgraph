@@ -57,7 +57,7 @@ test("100% Sweep: its address is its built page, the address resolves back, and 
   assert.ok(sweep && sweep.id.includes("%"), "the corpus still has a node whose id carries %");
   a._syncUrl(sweep.idx);
   assert.equal(b.location.pathname, "/Transitions/100-percent-Sweep", "the page Quartz builds for it");
-  assert.equal(a._nodeForPath(b.location.pathname), sweep.idx, "and it resolves back to the node");
+  assert.equal(a._nodeAndRoleForPath(b.location.pathname).idx, sweep.idx, "and it resolves back to the node");
   assert.equal(a._nodeAndRoleForPath("/Transitions/100-percent-Sweep/Defender").idx, sweep.pi, "its Defender page resolves to the partner");
   const next = a.nodes.find((n) => n.t === "Knee Slice Pass" && n.rep);
   a._syncUrl(next.idx);
@@ -96,7 +96,7 @@ test("a raw % already in the address: decoding never throws, the next push lands
   const b = browser("/Transitions/100%-Sweep");   // an old link, a typed address, the pre-fix app's own push
   const a = app();
   const sweep = a.nodes.find((n) => n.t === "100% Sweep" && n.rep);
-  assert.equal(a._nodeForPath(b.location.pathname), sweep.idx, "the raw spelling still resolves (lenient decode)");
+  assert.equal(a._nodeAndRoleForPath(b.location.pathname).idx, sweep.idx, "the raw spelling still resolves (lenient decode)");
   const next = a.nodes.find((n) => n.t === "Knee Slice Pass" && n.rep);
   a._syncUrl(next.idx);
   assert.equal(b.location.pathname, "/Transitions/Knee-Slice-Pass", "the push landed instead of freezing");
