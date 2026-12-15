@@ -281,6 +281,10 @@ const NG_INTRO_HANDOVER = 3.2;     // s: the intro hands a URL arrival (and a bo
 // THE SLEEP (SLEEP1, `startLoop`): calm frames in a row before the loop stops asking for frames. Three, not one: a change
 // measured on the frame after it (a docked card's rect, a band the camera then frames) gets its frame before the sleep.
 const NG_SLEEP_CALM = 3;
+// THE WIN BAR FADES BESIDE A PAGE (WINFADE, owner, 2026-12-15): with any section of a node's page on screen (`_mapAlone` false),
+// the bar goes this long after it last showed a new value or last came into view (`updateUiShift`, the fade's one writer).
+// Seconds of the frame clock (`this.now`: the page's real time, paused game or not; the pumped clock in test mode).
+const NG_WINBAR_FADE_S = 3;
 // THE HOVER'S PULSES PER REST (HOVER6, the orchestrator's ruling on the reader's M2 of PR #511): a dash every 2.6 s while a
 // mouse rests on a lit node woke the map ~44% of the frames it drew before SLEEP1, for as long as the mouse stayed. So at
 // most this many per rest; then the way is drawn still (as under reduced motion) and the map sleeps. A new rest (any move,
@@ -17153,7 +17157,26 @@ class Component extends DCLogic {
     const gone = !this._within(this._legendAt, 3);
     if (leg) { leg.toggleAttribute("data-gone", gone); leg.toggleAttribute("data-away", !alone); leg.parentElement.style.bottom = (cue.height ? this.H - cue.top + 12 : 30) + "px"; }
     // OFF1: a study has no Win %, so the bar is away for the whole study
-    if (bar) bar.toggleAttribute("data-away", !!this._studyRoll || !alone && !!this._reader?.barUnder);
+    const away = !!this._studyRoll || !alone && !!this._reader?.barUnder;
+    if (bar) {
+      bar.toggleAttribute("data-away", away);
+      // THE BAR FADES BESIDE A PAGE (WINFADE, owner, 2026-12-15, before the release: "remove the win lose bar, it should fade out
+      // after 3s when other elements are shown like any article things"; then "any article sections"). With any section of a node's
+      // page on screen (`!alone`: Moves, Questions, the film, the article's sections) and the bar not away by the rules above, it
+      // shows for NG_WINBAR_FADE_S and then fades (`data-faded`, helmet.html: .3s, then hidden: out of hit-testing and the
+      // accessibility tree, as away is). The map alone keeps it, as before. ONE TIMER, ONE OWNER (§6.5): this writer, every frame,
+      // holds `_winAt` (when the count began) and the attribute. Its lifters, all named here: a new value (`_winVer`, which only
+      // `_paintWinThermometer` moves: another number, or a new decision's), and the bar coming into view with a page up (`live`
+      // turning true: the page opening over the map alone, or the bar back from away). Nothing else writes either. Not an `after()`
+      // timer (`startRoll` clears those) and not the game clock (a paused roll still fades): the frame clock, asked through
+      // `_within`, so a map asleep before the 3 s end wakes at them (SLEEP1). Opponent Off stays away (OFF1): a fade never shows a bar.
+      // Pinned by e2e/journeys/winbar-fade.spec.ts. This writer also runs off a frame (the pane, the layers, a resize): `now` is
+      // then the present while the map sleeps (`get now`), so a page opened on a map asleep for minutes starts its count there.
+      const live = !alone && !away, v = this._winVer | 0;
+      if (v !== this._winSeen || live && !this._winLive) this._winAt = this.now;
+      this._winSeen = v; this._winLive = live;
+      bar.toggleAttribute("data-faded", live && !this._within(this._winAt, NG_WINBAR_FADE_S));
+    }
     // fade the key out only while option cards actually overlap it; fade back in otherwise
     if (leg && op && !gone) {
       let overlap = false;
@@ -17934,6 +17957,11 @@ class Component extends DCLogic {
     this.adv.shown = true; this.adv.stale = false;
     if (prev != null && Math.abs(win - prev) >= 0.02) { this.adv.glow = 1; this.adv.sign = win > prev ? 1 : -1; this.adv.glowMag = Math.min(1, Math.abs(win - prev) * 2.8); }
     this._winView = { text, handId: snapshot.handId };
+    // WINFADE: another number, or a new decision's (a move landed, a new roll), brings a faded bar back (`updateUiShift`, the
+    // fade's one writer, reads `_winVer`). Compared with the last NUMBER painted, not `_winView` (blank between decisions), so the
+    // same hand re-solved to the same number is no change.
+    const last = this._winLast;
+    if (!last || last.text !== text || last.handId !== snapshot.handId) { this._winVer = (this._winVer | 0) + 1; this._winLast = this._winView; }
     if (label) { label.textContent = "Win " + text; label.setAttribute("data-win-chance", text); }
   }
   // The state's own Win %, V(s), exactly as the win bar prints it: _paintWinThermometer is the one place it is worked out, and this
@@ -20562,10 +20590,17 @@ class Component extends DCLogic {
    *  (updateUiShift). Read from the screen, not from game state: at "/" that is the boot before the first landing, and free roam,
    *  which puts the left node's article and its index away (U123, `_putReaderAway`: hidden, not collapsed, so the article keeps its
    *  box and only the computed visibility below tells) until the next landing or an article opened on purpose. A page (Principle,
-   *  Learning, System) is never put away, so the key stays away while one is open. */
+   *  Learning, System) is never put away, so the key stays away while one is open. WINFADE (2026-12-15): and the reader's Moves (the
+   *  hand it adopted), so the answer is "no section of a node's page on screen", the one test the key, WINBAR1 and the fade read. */
   _mapAlone() {
-    const H = this.H || window.innerHeight;
-    return ![this._landEl, this._landFilmEl, this._reader?.articleEl].some((el) => {
+    const H = this.H || window.innerHeight, row = this.optionsRef.current;
+    // WINFADE (owner, 2026-12-15: "any article sections"): the dealt hand, once the reader holds it as its Moves section, counts as
+    // the others do: in the reader's column on a phone the article can start below the fold while Moves alone shows (its card closed,
+    // no film), and with the practice card's article put away the column's Moves stays playable. A hand still on the bare map, before
+    // the reader adopts it (the opening's first hand, for a moment), is the roll's tray, not a section: the map stays alone, as before
+    // (sidebar.spec.ts reads it so, past the key's 3 s at 390).
+    const moves = row?.children.length && this._handShown() && this._reader?.root.contains(row) ? row : null;
+    return ![this._landEl, this._landFilmEl, this._reader?.articleEl, moves].some((el) => {
       if (!el?.isConnected) return false;
       const r = el.getBoundingClientRect();
       return r.width > 0 && r.height > 0 && r.bottom > 0 && r.top < H && getComputedStyle(el).visibility !== "hidden";

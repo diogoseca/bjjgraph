@@ -111,9 +111,14 @@ test("WINBAR1: a win bar that is away keeps today's number, and a resize that br
   await settle(j)
   await expect.poll(async () => { const f = await figures(page); return !!f.best && /\d/.test(f.best) && f.bar?.replace(/%/g, "") === f.best }, { message: "premise: the bar shows the first decision's number", timeout: 60_000 }).toBe(true)
   expect(await page.evaluate(() => { const a = (window as any).__neural; return a.now - a._legendAt }), "premise: past the key's 3 s").toBeGreaterThan(3)
-  // read after the slowest of the legend's fades (0.6 s): a bar being put away is still visible through it
+  // read after the slowest of the legend's fades (0.6 s): a bar being put away is still visible through it. WINFADE (owner,
+  // 2026-12-15; winbar-fade.spec.ts): beside the page the bar fades 3 s after its own last value or its coming into view, so here,
+  // past the key's 3 s, it is read as not AWAY (M3) and shown unless that count faded it (its decision, then the computed
+  // visibility). The resize back to 1440 below brings it into view again, and there it is read as shown, as before.
+  const faded = await page.evaluate(() => document.querySelector(".ng-winbar")!.hasAttribute("data-faded"))
   await page.waitForTimeout(700)
-  expect(await page.evaluate(() => getComputedStyle(document.querySelector(".ng-winbar")!).visibility), "shown at 1440, past the key's 3 s (PR #513 M3)").toBe("visible")
+  expect(await page.evaluate(() => { const b = document.querySelector(".ng-winbar")!; return [b.hasAttribute("data-away"), getComputedStyle(b).visibility] }),
+    `shown at 1440, past the key's 3 s (PR #513 M3): not away, and hidden only if its own 3 s faded it (faded: ${faded})`).toEqual([false, faded ? "hidden" : "visible"])
   const first = await figures(page)
   await page.setViewportSize({ width: 390, height: 844 }); await settle(j)
   await expect(page.locator(".ng-winbar"), "premise: away at 390").toBeHidden()
