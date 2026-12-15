@@ -159,7 +159,10 @@ for (const [width, height, touch] of [[1440, 900, false], [768, 1024, true]] as 
       const landed = await legend(page)
       expect(landed.card || landed.article, `premise: the node's card or article is on screen ${JSON.stringify(landed)}`).toBe(true)
       expect(await under(page), "premise: the bar falls under the grid at 768 and not at 1440").toBe(width < 1000)
-      if (width < 1000) await expect(page.locator(".ng-winbar"), "under the column the win bar is away").toBeHidden()
+      if (width < 1000) {
+        await expect.poll(async () => { await frame(j); return page.locator(".ng-winbar").getAttribute("data-away") }, { message: "under the column the win bar is away (its decision, `data-away`: since WINFADE a faded bar is hidden too, so visibility alone no longer tells)" }).toBe("")
+        await expect(page.locator(".ng-winbar"), "under the column the win bar is away").toBeHidden()
+      }
       else {
         const b = await besidePage(page)
         console.log(`[legend-search] landed at ${width}: WINFADE faded ${b.faded}`)
@@ -247,7 +250,9 @@ test.describe("1440, by mouse", () => {
     expect({ away: roomy.away, visibility: roomy.visibility }, `with room, past the key's 3 s, the bar shows: not away, shown unless its own 3 s faded it (WINFADE: faded ${roomy.faded})`).toEqual(shownOrFaded(roomy))
     await page.setViewportSize({ width: 1024, height: 900 }); await settle(j)
     expect(await under(page), "premise: at 1024x900 the bar falls under the grid").toBe(true)
-    await expect.poll(async () => { await frame(j); return bar(page) }, { message: "where the column takes its room, the bar steps aside" }).toBe("hidden")
+    // WINFADE: past its 3 s beside the page the bar is faded already, so the step aside is read as its decision (`data-away`) with
+    // the visibility; read by visibility alone, bar-never-away survived the replay on the WINFADE build
+    await expect.poll(async () => { await frame(j); return [await page.locator(".ng-winbar").getAttribute("data-away"), await bar(page)] }, { message: "where the column takes its room, the bar steps aside" }).toEqual(["", "hidden"])
     await expect.poll(() => page.locator(".ng-winbar [data-legend-win]").getAttribute("data-win-chance"), { message: "premise: the bar's number is worked out", timeout: 60_000 }).toMatch(/\d/)
     const fig = await seatFigure(page)
     expect(fig.seat, "the film's seat row keeps the figure while the bar is away").toBe(fig.bar.replace(/%/g, ""))

@@ -61,6 +61,7 @@ for (const [width, height, touch] of [[390, 844, true], [390, 631, true], [574, 
       expect(m.under, `premise: the win bar's box falls under the grid ${JSON.stringify(m)}`).toBe(true)
       expect(m.tiles, "premise: the real article, several sections").toBeGreaterThanOrEqual(3)
       await expect.poll(async () => (await fold(page)).visibility, { message: "the win bar is not visible (visibility, not opacity)" }).toBe("hidden")
+      expect(await page.locator(".ng-winbar").getAttribute("data-away"), "the win bar is not visible: put away under the column (its decision, `data-away`: since WINFADE a faded bar is hidden too, so visibility alone no longer tells)").toBe("")
       await expect(page.locator(".ng-winbar"), "and out of the accessibility tree").toBeHidden()
       expect(Math.abs(m.H - m.rootBottom), `the column's bottom is the viewport's bottom ${JSON.stringify(m)}`).toBeLessThanOrEqual(0.5)
       await toEnd(page, j)
@@ -122,6 +123,7 @@ test("WINBAR1: a win bar that is away keeps today's number, and a resize that br
   const first = await figures(page)
   await page.setViewportSize({ width: 390, height: 844 }); await settle(j)
   await expect(page.locator(".ng-winbar"), "premise: away at 390").toBeHidden()
+  expect(await page.locator(".ng-winbar").getAttribute("data-away"), "premise: away at 390, its decision (WINFADE's fade hides it too)").toBe("")
   // A move that leaves Mount for another position; every draw that could end the exchange early is rigged (CLAUDE.md 6.3).
   await j.rig("resolve", [0]); await j.rig("outcome", Array(32).fill(0)); await j.rig("opp-finish", [0.99])
   const move = await page.evaluate(() => {

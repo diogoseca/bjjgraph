@@ -366,7 +366,7 @@ const controls = [
     [['let h=!!this._studyRoll||', 'let h=!!r?.hasAttribute("data-away")||!!this._studyRoll||']],
     'with room again, the bar comes back'],
   ['bar-away-css-lost', 'legend-search.spec.ts', 'win bar steps aside', [], 'where the column takes its room, the bar steps aside',
-    [['.ng-winbar[data-away]{opacity:0;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s}', '']]],
+    [['.ng-winbar[data-away],.ng-winbar[data-faded]{', '.ng-winbar[data-faded]{']]],   // WINFADE: the minifier merges the two identical rules
   // v1.254.0: the search icon beside the drawer button: its own press path (§6.1), hidden with the drawer open, one seam with "/".
   ['search-icon-capture', 'legend-search.spec.ts', 'search icon.*1440x900',
     [['querySelectorAll(".ng-logo,.ng-search"))n.addEventListener', 'querySelectorAll(".ng-logo"))n.addEventListener']], 'a press opens the drawer'],

@@ -197,5 +197,15 @@ for (const [width, height, touch] of [[1440, 900, false], [390, 631, true]] as [
   })
 }
 
-// MUTANTS (WINFADE, 2026-12-15; each built into the served bundle, the MDP pin re-hashed, this file run against each under the lock):
-//   TBD
+// MUTANTS (WINFADE, 2026-12-15; each built into the served bundle, the MDP pin re-hashed, this file run against each under the lock,
+// on the tree merged with dev v1.401.3; the clean build 5 of 5 green, and so the neutral control C0, the value's version bumped by 2):
+//   M1  the timer never armed (`data-faded` never written true) ................. red: "1: 3 s after its value, beside the article, the bar fades"
+//   M2  not re-armed on a value (only the bar coming into view starts the count) . red: "1: 2.5 s after its value it still shows ..."
+//   M2b a new value does not bring back a bar already faded ...................... red: "2: a new value brings the bar back at once"
+//   M3  the fade applied with the article away (`live = !away`) .................. red at 1440 and 390: "3: the map alone, 3.5 s on: ..."
+//   M5  the stylesheet's `.ng-winbar[data-faded]` rule removed .................... red: "1: faded: opacity 0 and hidden ..."
+// NOT KILLED, recorded so nobody reads this file as covering it: M4, the hand term of `_mapAlone` removed (the reader's Moves not
+// counted as a section of the page). Every page these journeys open has its card or its article on screen too, so the hand alone
+// never decides here; the state where it would (the practice pill's "Hide article" with the card closed and the hand up) is NOT
+// COVERED. The bar put away with the key at 3 s (PR #513's M3, the first cut) is map-sleeps.spec.ts's: red there at "the Win/Lose
+// bar is not put away with the key (M3)".
