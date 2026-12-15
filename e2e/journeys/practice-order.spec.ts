@@ -162,11 +162,12 @@ for (const touch of [true, false]) {
       const fx = orderFixture(SERVED)
       await boot(page, fx.day, fx.blob, {}, DEFAULT)
       await press(page, ".ng-logo", "open the drawer", touch)
-      // the row: today's count, no due
+      // the row: today's count, no due (v1.401.0: the goal slab at the drawer's foot, the lab's #10 and #34; until then the
+      // list's row, its tail "0/20")
       const row = '[data-explore-stats] [data-b="due"]'
       await expect(page.locator(row), "the Practice row").toBeVisible()
-      await expect(page.locator(row + " .ng-dr-pill"), "no due pill on the row").toHaveCount(0)
-      await expect(page.locator(row + " .ng-dr-tail"), "today's count against the goal").toHaveText("0/20")
+      await expect(page.locator(row), "no due count on the slab").not.toContainText("due")
+      await expect(page.locator(row + " [data-goal-line]"), "today's count against the goal").toHaveText("0 of 20 · reach today's goal")
       const title = await page.locator(row).getAttribute("title")
       expect(title, "the tooltip names no due count").not.toMatch(/due/)
       // since the merge with v1.276.0 the tooltip opens with what a tap does (#412, STAGE2-GO 7); before, "0 answered today · "
@@ -453,7 +454,8 @@ for (const touch of [true, false]) {
       // held only because the belt row's check happened to land before the tap. Now the journey waits for what a player can
       // see when it lands: the belt row's reading, final (`data-belt-state="ok"`). The set landing AFTER the tap is the test
       // "the guard holds when the live set lands after the tap" below.
-      await expect(page.locator("[data-belt-row]"), "the live set is in: the belt row's reading is final").toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
+      // (v1.401.0: the badge's avatar wears the reading, the drawer list's belt row having left with the lab's #10)
+      await expect(page.locator(".ngAcctChip .ng-you-av"), "the live set is in: the belt row's reading is final").toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
       // (the Path's band followed the dot's rule here, with its chip's words, until it left with the Path in v1.287.0)
       await press(page, '[data-explore-stats] [data-b="due"]', "the Practice row", touch)
       await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.plan?.order || null), { timeout: 30_000, message: "the worth plan lands" }).toBe("worth")
@@ -535,7 +537,7 @@ for (const touch of [true, false]) {
       const held = () => j.payloadTimeline().filter((e) => e.url.includes(LIVE))
       await press(page, ".ng-logo", "open the drawer", touch)
       await expect.poll(() => held().length, { message: "the drawer asks for the live files, and the harness holds them" }).toBeGreaterThan(0)
-      await expect(page.locator("[data-belt-row]"), "so the belt row's reading waits").toHaveAttribute("data-belt-state", "wait")
+      await expect(page.locator(".ngAcctChip .ng-you-av"), "so the belt row's reading waits").toHaveAttribute("data-belt-state", "wait")
       await press(page, '[data-explore-stats] [data-b="due"]', "the Practice row", touch)
       await expect.poll(() => page.evaluate(() => (window as W).__neural._session?.plan?.order || null), { timeout: 30_000, message: "the worth plan lands" }).toBe("worth")
       await start(page, touch)

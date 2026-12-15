@@ -212,6 +212,8 @@ const tabAway = (page: Page) => page.evaluate(() => {
 })
 /** the tops of the cloze's rows, to a tenth of a pixel */
 const rowTops = (page: Page) => page.locator("[data-cz-row]").evaluateAll((els) => els.map((e) => Math.round(e.getBoundingClientRect().top * 10) / 10))
+/** the same tops, from the cloze's own top: what a scroll of the drawer leaves as it was */
+const rowOffsets = (page: Page) => page.locator("[data-cz-row]").evaluateAll((els) => els.map((e) => Math.round((e.getBoundingClientRect().top - e.closest("[data-cloze]")!.getBoundingClientRect().top) * 10) / 10))
 
 /** a transition's authored success outcomes, from the content source (NOT the wire): [to, probability] best first, ties in authored order.
  *  `title`: the move's full title (the row shows its own name, without the "from <position>" tail). null: not a transition */
@@ -288,7 +290,8 @@ for (const touch of [true, false]) {
       expect(after.done - before.done, "six answers are six of the day's 20").toBe(6)
       expect(JSON.parse(after.journal).length - JSON.parse(before.journal).length, "one journal line an answer").toBe(6)
       await expect(page.locator("[data-plan-goal]"), "the day's count reads the six").toContainText("6 of 20 today")
-      await expect(page.locator("[data-badge-today]"), "and the badge's today counts the six moves").toContainText("Today: 6 of 20")
+      // v1.401.0: the goal slab's line (until then the badge's "Today: 6 of 20 cards", `[data-badge-today]`; the lab's #10, #34)
+      await expect(page.locator("[data-goal-slab] [data-goal-line]"), "and the goal slab counts the six moves").toContainText("6 of 20")
       // › moved on: the place is left, and its row counts what is left
       await expect(page.locator('[data-cloze="Mount|Bottom"]'), "the place is left").toBeHidden()
       await expect(page.locator('[data-master-row="Mount|Bottom"] small')).not.toHaveText(/^6 due/)

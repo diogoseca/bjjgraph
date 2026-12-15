@@ -641,6 +641,10 @@ def update_app_assets(baseline: Path, root: Path = ROOT, build: tuple = APP_BUIL
     esbuild = root / "source" / "node_modules" / "esbuild" / "package.json"
     new = json.loads(json.dumps(base))
     new["app_assets"] = {"count": len(rows), "files": rows}
+    # NOTE (v1.401.0, the independent reader's L7; no change): `git_head` names the commit this re-seed ran on, and nothing checks
+    # it against history. A branch whose commit MESSAGES are later rewritten (trees, parents and dates kept) leaves it naming a
+    # commit no ref reaches (v1.401.0's first push: e9d614da2, the same tree as 085fff4cd). `inputs.tree` names the tree and
+    # survives such a rewrite: compare that.
     new["_meta"] = {**base["_meta"], "format": FORMAT, "app_provenance": {
         "schema": "app-assets-rebuild-v2", "git_head": head, "package_version": version,
         "inputs": {"tree": git(root, "rev-parse", "HEAD^{tree}").strip()},

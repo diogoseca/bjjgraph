@@ -20,6 +20,11 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  *   6. On a 390x844 phone the badge and its menu sit in thumb reach and on screen; the main rows are
  *      44px targets, the small line's at least 24px.
  *   7. Under prefers-reduced-motion the menu appears static.
+ *   8. THE GOAL SLAB PRESSED WITH THE MENU OPEN (the independent reader of v1.401.0, M1): the slab sits in the menu's own wrap
+ *      (the drawer's foot), so a press on it did not count as outside, and Master the game opened with the menu still over its
+ *      card. At 1440x900 by mouse and 390x631 by touch: the menu opened by the cog, the slab pressed, the menu shut, and Master
+ *      the game open with no menu over its card. Mutant M1 (the slab's exception taken out of `_acctMenuAway`, rebuilt, this
+ *      claim run, restored with cmp) → red at "the slab's press shut the menu".
  * Keyboard reach (Tab to the badge, Enter, the small links by key) is sidebar.spec.ts's claim 7.
  * U61 c / U67 a red-proof (SIDECX2): restoring About or the separate Request a technique row
  * each fails its named absence assertion in the signed-out claim (1 test ran per control).
@@ -48,6 +53,15 @@ test("the badge sits in the drawer and opens its menu above itself", async ({ pa
   const m = await j.boxOf(".ng-account-menu", "the account menu")
   const badge = await j.boxOf(".ngAcctChip", "the badge")
   expect(m.y + m.height, "menu sits above the badge").toBeLessThanOrEqual(badge.y + 1)
+  // ABOVE THE WHOLE FOOT (v1.401.0, LAB PARITY against 3987): the goal slab sits over the badge, and the menu stands over the
+  // slab, 10 px above it, its right edge on the you row's (the cog's), as the lab's does at 1440x900 and 390x631 (menu
+  // 111..347 x 463..780 over a slab at 790); before, it covered the slab, anchored on the badge alone (67..303 x ..830)
+  // (read once the menu's own entrance has settled: it rises a few px as it fades in)
+  const foot = () => page.evaluate(() => {
+    const r = (s: string) => document.querySelector(s)!.getBoundingClientRect()
+    return { over: Math.round(r("[data-goal-slab]").top - r(".ng-account-menu").bottom), right: Math.round(r(".ng-account-menu").right - r("[data-you-row]").right) }
+  })
+  await expect.poll(foot, { message: "the menu stands 10 px over the goal slab, never on it, its right edge on the you row's, the cog's (the lab's)" }).toEqual({ over: 10, right: 0 })
   await j.clickByMouse(".ngAcctChip", "the badge again")
   expect(await menuOpen(page), "the badge toggles the menu shut").toBe(false)
   await expect(page.locator(".ngAcctChip")).toHaveAttribute("aria-expanded", "false")
@@ -213,3 +227,42 @@ test("reduced motion: the menu appears static", async ({ page }) => {
   expect(await menuOpen(page)).toBe(true)
   expect(await page.locator(".ng-account-menu").evaluate((el) => getComputedStyle(el).animationName), "no entry animation under reduced motion").toBe("none")
 })
+
+/** 8. the goal slab pressed while the menu is open: the menu shuts, and Master the game's card opens with no menu over it (M1) */
+for (const [label, viewport, touch] of [["1440x900 by mouse", { width: 1440, height: 900 }, false], ["390x631 by touch", { width: 390, height: 631 }, true]] as const) {
+  test.describe(`the slab with the menu open, ${label}`, () => {
+    test.use(touch ? { viewport, hasTouch: true, isMobile: true } : { viewport })
+    test(`the goal slab pressed with the menu open shuts the menu and opens Master the game with no menu over it (${label})`, async ({ page }) => {
+      const j = journey(page)
+      await j.boot("/")
+      await page.waitForFunction(() => !!(window as any).__neural?._progressLoaded)
+      /** a press where a player presses, at the control's measured centre, which must be the control */
+      const press = async (sel: string, what: string) => {
+        const at = await page.evaluate((s) => {
+          const el = document.querySelector(s) as HTMLElement | null
+          if (!el) return null
+          const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, top = document.elementFromPoint(x, y)
+          return top && (top === el || el.contains(top)) ? { x, y } : null
+        }, sel)
+        expect(at, `${what}: its centre is on screen and nothing covers it`).not.toBeNull()
+        if (touch) await page.touchscreen.tap(at!.x, at!.y); else await page.mouse.click(at!.x, at!.y)
+      }
+      await press(".ng-logo", "the drawer icon")
+      await expect.poll(() => paneShown(page), { message: "premise: the drawer is open" }).toBe(true)
+      await press(".ng-you-cog", "the cog")
+      await expect.poll(() => menuOpen(page), { message: "premise: the cog opened the menu" }).toBe(true)
+      await press('[data-goal-slab] [data-b="due"]', "the goal slab, under the open menu")
+      await expect(page.locator(".ng-drill[data-practice-page]"), "the slab's press opened Master the game").toHaveCount(1)
+      expect(await page.evaluate(() => ({ open: !!(window as any).__neural._acctMenuOpen, shown: (() => { const m = document.querySelector(".ng-account-menu") as HTMLElement | null; return !!m && m.style.display !== "none" })() })),
+        "the slab's press shut the menu").toEqual({ open: false, shown: false })
+      // nothing of the menu over the card: the card's sheet takes the press at its centre and at its four inner corners
+      const over = await page.evaluate(() => {
+        const sheet = (window as any).__neural.drillListRef.current as HTMLElement, r = sheet.getBoundingClientRect(), m = document.querySelector(".ng-account-menu") as HTMLElement
+        const pts: [number, number][] = [[r.left + r.width / 2, r.top + r.height / 2], [r.left + 8, r.top + 8], [r.right - 8, r.top + 8], [r.left + 8, r.bottom - 8], [r.right - 8, r.bottom - 8]]
+        return { card: r.width > 0 && r.height > 0, menuHits: pts.filter(([x, y]) => { const t = document.elementFromPoint(x, y); return !!t && m.contains(t) }).length }
+      })
+      expect(over, "Master the game's card is on screen, and no point of it is the menu's").toEqual({ card: true, menuHits: 0 })
+      await expect(page.locator(".ngAcctChip"), "the badge says its menu is shut").toHaveAttribute("aria-expanded", "false")
+    })
+  })
+}
