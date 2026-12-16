@@ -1,5 +1,5 @@
 {
- "note": "LOSS4 (v1.402.0): tests/artifacts/_loss4_measure.mjs --write. Each player's first 20 new things at λ 3 (production's weight), λ 0 (dev's since 7 Dec) and λ 1 (the owner's), for a new white belt and players whose past was dealt at λ 3 or λ 0, and FLOW's win / loss / runs-out (H 11) after learning them, from standing and two ground starts. Content edits move it: run the script again and say what moved.",
+ "note": "LOSS4 (v1.402.0): tests/artifacts/_loss4_measure.mjs --write. Each player's first 20 new things at λ 3 (production's until 15 Dec), λ 0 (dev's since 7 Dec, production's since 15 Dec) and λ 1 (the owner's), for a new white belt and players whose past was dealt at λ 3 or λ 0, and FLOW's win / loss / runs-out (H 11) after learning them, from standing and two ground starts. Content edits move it: run the script again and say what moved.",
  "constant": 1,
  "players": {
   "gi new": {

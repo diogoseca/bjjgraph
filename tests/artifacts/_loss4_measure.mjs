@@ -1,8 +1,9 @@
 // LOSS4 (v1.402.0; the owner, 14 Dec 2026: "a loss is like -1 and a win is +1"): what moving Master the game's loss weight
 // to 1 (win minus loss) does to the first 20 NEW things a player is asked, and to the chance to win and to lose a roll after
-// learning them, FROM BOTH WEIGHTS IT REPLACES: 3 ("a loss counting as 3 wins", U229 c), which PRODUCTION runs (v1.363.0, live
-// since 7 Dec), and 0 (win chance only, U267 a, v1.382.0), which dev has run since 7 Dec and production never ran (PR #532's
-// reader, M2: the first version measured from 0 alone and called it today's players). The numbers ship in
+// learning them, FROM BOTH WEIGHTS IT REPLACES: 3 ("a loss counting as 3 wins", U229 c), which production ran until 15 Dec (v1.363.0),
+// and 0 (win chance only, U267 a, v1.382.0), which dev has run since 7 Dec and production since 15 Dec (v1.401.5). So a
+// production player moves 0 → 1 as a dev player does, with a past dealt mostly at 3: the `past λ3` players, column `to1[0]`
+// (PR #532's reader: M2, the first version measured from 0 alone; then M1 of its re-check, this said production runs 3). The numbers ship in
 // tests/artifacts/loss4_measure.json and in the v1.402.0 archive entry; this script recomputes them. Not a test:
 // `node --test tests/*.test.mjs` does not collect it.
 //
@@ -12,14 +13,14 @@
 // THE PLAYERS, gi and no-gi, each built by rule from the worktree's own wire (source/quartz/static/neural), never by a typed key:
 //   new            a new white belt: nothing answered, nothing rolled
 //   2w, 6w         REAL-SHAPED: a player who did Master the game for 14 (2w) or 42 (6w) days, 20 new things a day, every one
-//   past λ3/λ0     answered right, from the plan THIS tree's planner dealt them at the weight the name gives: λ 3 (production's)
-//                  or λ 0 (dev's), so the pasts are the same whatever the constant in the source. Each answer is stored the way
+//   past λ3/λ0     answered right, from the plan THIS tree's planner dealt them at the weight the name gives: λ 3 (production's to
+//                  15 Dec) or λ 0 (dev's, production's since), so the pasts are the same whatever the constant in the source. Each answer is stored the way
 //                  the app stores it (a card: its deck's `prep` + 1, a row and a stage; a move: its seat's row, answered Yes) and
 //                  nothing is due today (every row [today + 25, 30, today − 5]), so today's plan is new things only, as it is
 //                  once a day's reviews are done. No rolls are recorded: every player plays the authored attempt shares (`pi` null)
-// PRODUCTION'S PLANNER DIFFERS BESIDE THE WEIGHT: there a record with no answer, and "More new cards", get My weak spots (the
-// value order reaches both at PLAN2, v1.398.0). So for a production player WITH answers the λ 3 → 1 figures are the weight's
-// share of what the promotion changes; a new white belt on production is not dealt the λ 3 list at all.
+// PRODUCTION'S PLANNER until 15 Dec differed beside the weight: there a record with no answer, and "More new cards", got My
+// weak spots (the value order reaches both at PLAN2, v1.398.0). Production's v1.401.5 has PLAN2 at λ 0 and differs from v1.402.0
+// by the weight and two sentences of reasons alone, so the λ 0 → 1 columns are what the promotion changes in a production plan.
 // THE PLAN at λ 3, λ 0 and λ 1: the order the app builds (`ngPracticeOrder`, the very input `planSummary` hands it, captured),
 // not lazy, its first 20 new things in the order the law visits them. `appLam` lists the λ whose order the app's own plan equals.
 // THE MEASURE: FLOW's backward pass (flow.src.js, H 11 plies: the plan's own roll) at the mastery after learning the first 20
@@ -114,11 +115,11 @@ function nameOf(a, it) {
 }
 const STARTS = ["standing-position", "closed-guard", "side-control"];
 const DAYS = { "2w": 14, "6w": 42 };
-const PASTS = [3, 0];                  // production's weight (v1.363.0), dev's since 7 Dec (v1.382.0)
+const PASTS = [3, 0];                  // production's to 15 Dec (v1.363.0); dev's since 7 Dec (v1.382.0), production's since 15 Dec
 const LAMS = [3, 0, 1];                // the two it replaces, then the owner's
 const DEF = /\|(Bottom|Defender)$/;
 const out = { note: "LOSS4 (v1.402.0): tests/artifacts/_loss4_measure.mjs --write. Each player's first 20 new things at λ 3 (production's " +
-  "weight), λ 0 (dev's since 7 Dec) and λ 1 (the owner's), for a new white belt and players whose past was dealt at λ 3 or λ 0, and FLOW's " +
+  "until 15 Dec), λ 0 (dev's since 7 Dec, production's since 15 Dec) and λ 1 (the owner's), for a new white belt and players whose past was dealt at λ 3 or λ 0, and FLOW's " +
   "win / loss / runs-out (H 11) after learning them, from standing and two ground starts. Content edits move it: run the script again and say what moved.",
   constant: RT.LOSS, players: {} };
 const t0 = Date.now();
