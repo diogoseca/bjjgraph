@@ -80,7 +80,9 @@ import { journey } from "../dsl"
  *   RP4 (the clock held ignored), RP6 (the seat's star box asks its own pair), RP7 (no clock carried through the roll's
  *   pulse), RP8 (any pointer): red in tests/hover_light.test.mjs, "over a running roll…"
  * NOT COVERED: RP9 (the pulse from the frame's main node, `drawFocus`, not where you stand) SURVIVES "the roll's pulse: a
- * resting mouse…": over a running roll the main node is where you stand, so no journey here tells them apart. And no pixel read
+ * resting mouse…": every roll here starts from a landing (`j.land`), where the main node is where you stand. They differ over
+ * the first hand of a roll staged from a TECHNIQUE (the land keeps `focusIdx` on `_stagedTech` after play is pressed,
+ * app.src.jsx's `land`; the reader's L1 of PR #540, by reading), and no journey here stages one. And no pixel read
  * of RP2 along a way: at the roll's framing the nodes a way leads to that the hand does not deal (its moves' landings) are off
  * screen, so "none to a node…" reads what the frame published.
  * THE PULSE AND THE MAP'S SLEEP (SLEEP1, dev v1.388.0): these journeys run in TEST MODE, where no loop runs and nothing

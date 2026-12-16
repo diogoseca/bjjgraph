@@ -27280,6 +27280,14 @@ from an old rest that had spent them. Q2: the star button's light tests the butt
 `_syncSeatStars` sizes it), not its label's whole box, so a star the camera carried from under a still mouse no longer leaves its
 pair lit over the label, where a press is the map's.
 
+**The reader's M1 (PR #540's independent read).** In the seat's star box over a roll, the hover keeps the pair's `idx` and the
+pulse goes to `p`, the orb a press there picks; the clock was carried by `idx` and `lit(idx)`, and over a roll nothing is lit and
+the seat is never pulsed, so every mouse move restarted it (the reader's probe: 10 -> 12 -> 18), and a jitter after the three pulses
+brought three more. Now one carry rule, `was(j)` in `_updateHover`: the old clock is kept when the old hover was on `j` (its `idx`, or
+its box's `p`) and the last frame lit or roll-pulsed `j`. The box asks it for `p` when the last frame pulsed `p` (and only for an orb:
+`best >= 0`, or -1 would count as pulsed where nothing was); the plain hover asks it for its own node, so leaving the box on that orb
+and coming back keep the clock too.
+
 **Pinned.** hover-lights.spec.ts: three journeys replace "the pulse: during a roll… sends none" (the dash from where you stand to
 a dealt move, nothing lit, gone on the leave; spent and under reduced motion nothing drawn; none to a node the hand does not deal
 though a way leads there). map-sleeps.spec.ts claim 16 ("rollpulse: …", production mode): three pulses woken by `hoverpulse`,
@@ -27302,15 +27310,20 @@ the unit's in node):
 | RP8 any pointer, not only a mouse | the unit, "a touch over Z: none" |
 | Q1 the clock carried while unlit | the unit, "a jitter on the unlit node: a new clock" |
 | Q2 the star tested on its whole box | the unit, "the button 20 px off… nothing lit" |
+| M1 in the box over a roll, the clock carried by the pair (the head before the reader's M1) | the unit, "a jitter in the box: Y's pulses' clock kept" |
+| M1b out of the box on its pick's orb, the clock carried by `idx` alone | the unit, "out of the box, still on Y's orb" |
+| G `best >= 0` dropped from the box's carry | the unit, "in the box with no orb in reach… no clock carried" |
 
 NOT KILLED, recorded in the spec's header: RP9, the pulse from the frame's main node (`drawFocus`) instead of where you
-stand: over a running roll they are the same node. Not read as pixels: RP2 along a way, since at the roll's framing the nodes a
+stand: every roll the journeys play starts from a landing, where the two are the same node. They differ over the first hand of
+a roll staged from a technique (the land keeps `focusIdx` on `_stagedTech` after play is pressed: the reader's L1 of PR #540,
+by reading), and no journey stages one. Not read as pixels: RP2 along a way, since at the roll's framing the nodes a
 way leads to that the hand does not deal (the moves' landings) are all off screen (11 of 11, measured); the journey reads what
 the frame published.
 
 **Bytes.** Eager gzip, measured locally on clean app dirs with the same site: 398,348 B with dev v1.401.6's app (its own deploy log
 says 398,348 B), 398,508 B with this change at 1.403.0: **+160 B**, 1,492 B under the 400,000 B action line (the estimate was +350 B: the
-hand on the table, `optionIdxs`, replaced the draft's memoised second deal). neural.js raw 827,952 -> 828,405 B (+453). Deferred
+hand on the table, `optionIdxs`, replaced the draft's memoised second deal). neural.js raw +453 B (827,952 -> 828,405 as dev:neural:app builds it; 828,042 -> 828,495 as the census rebuild counts it). Deferred
 591,901 B, its ceiling, unchanged.
 
 ## v1.403.1 — A node drawn within a finger of the question card's ✕ takes its own tap: a touch the browser moved onto a control is the map's where its own point picks a node a press selects (XTAP: the OPEN work's finding T; the orchestrator's ruling (a), "the point decides"; 16 Dec 2026)
