@@ -269,11 +269,18 @@ _settingsTabRow(row, tab, refocus, tabs, panel) {
     // light: the spy below must not re-light the groups the glide passes, nor, once it has arrived, the next group whose heading
     // shares the top of the panel with a short one ("Your odds", "Email"). The hold ends at the player's own next scroll, or
     // 900 ms after a glide that never arrived (one the player's wheel interrupted).
+    // EMAILTAB (v1.403.4): THE HOLD ALSO STANDS WHILE THE GLIDE IS STILL CLOSING ON ITS GROUP, however long the browser takes.
+    // A clock alone guessed the glide: Chromium's programmatic smooth glide lasts up to ~1.14 s, so every glide over ~3,200 px
+    // outlasted the 900 ms (41 of 88 presses in a 4-size matrix), and its last scroll events lit by position. Email, a short group,
+    // pressed from the top then ended with KEYBOARD lit, its label and the redraw's `_settingsTab` too, at 1440x900 and 390x844
+    // (Keyboard's heading rests 191 / 231 px down, inside the third, 209 / 233). `d` is the distance still to go: a scroll that
+    // brings the panel closer keeps the hold; one that turns away or stops short falls to the 900 ms, as before.
+    // Pinned by settings-tabs.spec.ts's "every group pressed from the top and from the bottom".
     const jump = (id, smooth) => {
       light(id);
       if (!panel) return;
       const y = Math.max(0, Math.min(groupTop(id), (panel.scrollHeight || 0) - (panel.clientHeight || 0)));
-      this._settingsHold = { id, y, until: Date.now() + 900, arrived: false };
+      this._settingsHold = { id, y, until: Date.now() + 900, arrived: false, d: Math.abs((panel.scrollTop || 0) - y) };
       if (smooth && panel.scrollTo && !this._reducedMotion()) panel.scrollTo({ top: y, behavior: "smooth" }); else panel.scrollTop = y;
     };
     this._settingsJump = jump;
@@ -300,6 +307,7 @@ _settingsTabRow(row, tab, refocus, tabs, panel) {
     if (panel) panel.addEventListener("scroll", () => {
       const h = this._settingsHold, top = panel.scrollTop || 0, there = h && Math.abs(top - h.y) <= 2;
       if (h && there) { h.arrived = true; return; }
+      if (h && !h.arrived && Math.abs(top - h.y) < h.d) { h.d = Math.abs(top - h.y); return; }
       if (h && !h.arrived && Date.now() < h.until) return;
       this._settingsHold = null;
       const groups = panel.querySelectorAll("[data-settings-group]");

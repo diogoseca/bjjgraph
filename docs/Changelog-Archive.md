@@ -27661,3 +27661,40 @@ conclusion, and the weekly promotion runbook already treats a red `indexnow` job
 **Proof.** On dev, deploy-dev.yaml's `--check-key-only` step proves the new key answers 200 at the preview's root.
 Whether Bing accepts it can only be read from the next production run's `indexnow` job; nothing is submitted before that.
 If Bing refuses a key that has answered at the root since its first ping, do not rotate again: check the verification first.
+
+## v1.403.4 — A pressed Settings group stays lit until its glide arrives: Email pressed from the top no longer ends on Keyboard (EMAILTAB, 16 Dec 2026)
+
+**The fault (an app finding of NOTIF284's, ruled its own job).** An account whose training-day email is on sees seven Settings
+groups. Pressing Email from the top of the panel lit Email at the press, glided about 1.1 s, and at about 0.94 s the light jumped
+to KEYBOARD and stayed there: the panel's `aria-labelledby` and `_settingsTab` (what a redraw keeps) said Keyboard while
+Email's heading was the one at the top. 0 of 6 at 1440x900 and 0 of 6 at 390x844 on dev cfc47d49b, an idle box, CPU 1x, the
+browser's own glide; 6 of 6 right at 1024x768 and 390x631. No stored value changed. Once `NG_DIGEST_LIVE` is true every player
+sees the group: every desktop at least ~850 px tall and every phone at least ~840 px tall.
+
+**Why.** A press holds its light for 900 ms by the clock (`_settingsHold.until`). Chromium's programmatic smooth glide lasts up
+to ~1.14 s: in a 4-size matrix (guest 6 groups and account 7, every group pressed from the top and from the bottom, 88 presses)
+every glide over ~3,200 px outlasted the hold, 41 of 88. The glide's last scroll events then lit by position, the last group whose
+heading had passed a third of the panel. Email is short (175 px from its heading to Keyboard's): at rest Keyboard's heading sits
+191 px down at 1440x900 (third 209) and 231 px on the phone (third 233), so Keyboard won; at 1024x768 (165) and 390x631 (162) it
+sits below the line. The other 39 lapsed holds ended right only because the position agreed with the press. settings-tabs'
+press loop goes from each group to its neighbour, so its glides are short and arrive inside 900 ms; nothing pressed from the
+far end. recipes-pane-a.ts:93 logged it as a FINDING in the screens capture, which no workflow runs.
+
+**The fix.** `jump` records the distance still to go (`d`), and the spy keeps the hold on any scroll that brings the panel closer
+to the pressed group, however long the browser's glide takes. A scroll that turns away (the player's wheel) or a glide that stops
+short falls to the 900 ms, as before; arrival, and the player's next scroll after it, are unchanged. Two lines in
+settings-ui.src.js plus the comment, which carries this post-mortem. The DSL's `settingsGlideDone` reads `until` and `arrived`
+only, so it needed no change.
+
+**The pin.** settings-tabs.spec.ts, "EMAILTAB at <size>: every group pressed from the top / the bottom ends at its group, lit", at
+1440x900 (a real mouse) and 390x844 (a measured tap): each target pressed after its end's group was pressed back, assertAt (at
+the panel's top, lit), assertList, `_settingsTab`, and a floor that the longest glide is at least 3,200 px. The press code of the
+neighbour loop moved into one helper, `pressGroup`, used by both, unchanged. MUTANTS, each alone, on its own rebuilt bundle:
+dev's rule back (the `d` clause removed) -> red at "notifications pressed from the top: notifications is lit", received
+"shortcuts", at both sizes, the from-the-bottom tests green; the hold removed altogether -> red in the neighbour loop at 1440x900
+and 800x900, the same claim and the same Keyboard. On the fix: the file 19 of 19, the new tests x2 8 of 8; the fix's bundle,
+rebuilt after the mutants, sha256-identical to the first. The scratch matrix before the build (the same two lines): 88 of 88 lit
+at rest, 0 holds lapsed, 0 lights changed after a press; Email from the top 20 of 20.
+
+**Not covered.** Browsers other than Chromium (only it is installed; Firefox's and Safari's glide durations are unmeasured). A
+wheel that interrupts a glide still lapses 900 ms after the press, as before, and no test pins that.

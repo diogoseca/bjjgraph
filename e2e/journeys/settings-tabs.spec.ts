@@ -278,6 +278,35 @@ const settled = async (page: Page) => {
     .toBe(true);
 };
 
+/** A PRESS ON A GROUP AS A PLAYER MAKES IT: a real mouse (`clickByMouse`, §6.3), or on a touch screen a tap at the chip's measured
+ *  centre, which must own that point; a chip off the row is first brought in by a real horizontal wheel over the row. */
+async function pressGroup(page: Page, j: ReturnType<typeof journey>, id: string, touch: boolean) {
+  let g = await geo(page);
+  if (touch) {
+    // the chip may be off the row: a real horizontal wheel over the row brings it in first
+    let t = g.tabs.find((x) => x.id === id)!;
+    if (!insideX(t.btn, g.list)) {
+      await page.mouse.move((g.list.l + g.list.r) / 2, (g.list.t + g.list.b) / 2);
+      await page.mouse.wheel(t.btn.l < g.list.l ? -800 : 800, 0);
+      await settled(page);
+      g = await geo(page);
+      t = g.tabs.find((x) => x.id === id)!;
+    }
+    expect(insideX(t.btn, g.list), `${id}'s chip is in view to tap`).toBe(true);
+    const x = (t.btn.l + t.btn.r) / 2,
+      y = (t.btn.t + t.btn.b) / 2;
+    const own = await page.evaluate(([px, py, tid]) => {
+      const el = document.elementFromPoint(px, py);
+      const tab = document.querySelector(`[data-settings-tab="${tid}"]`)!;
+      return !!el && (el === tab || tab.contains(el));
+    }, [x, y, id] as [number, number, string]);
+    expect(own, `the chip owns its centre (${x.toFixed(0)}, ${y.toFixed(0)})`).toBe(true);
+    await page.touchscreen.tap(x, y);
+  } else {
+    await j.clickByMouse(`[data-settings-tab="${id}"]`, `the ${id} group`);
+  }
+}
+
 for (const [w, h, touch] of SIZES) {
   test.describe(`${w}x${h}`, () => {
     test.use({ viewport: { width: w, height: h }, hasTouch: touch });
@@ -334,30 +363,7 @@ for (const [w, h, touch] of SIZES) {
       await settled(page);
       const ids = (await geo(page)).tabs.map((t) => t.id);
       for (const id of [...ids.slice(1).reverse(), ids[0], "reading"]) {
-        let g = await geo(page);
-        if (touch) {
-          // the chip may be off the row: a real horizontal wheel over the row brings it in first
-          let t = g.tabs.find((x) => x.id === id)!;
-          if (!insideX(t.btn, g.list)) {
-            await page.mouse.move((g.list.l + g.list.r) / 2, (g.list.t + g.list.b) / 2);
-            await page.mouse.wheel(t.btn.l < g.list.l ? -800 : 800, 0);
-            await settled(page);
-            g = await geo(page);
-            t = g.tabs.find((x) => x.id === id)!;
-          }
-          expect(insideX(t.btn, g.list), `${id}'s chip is in view to tap`).toBe(true);
-          const x = (t.btn.l + t.btn.r) / 2,
-            y = (t.btn.t + t.btn.b) / 2;
-          const own = await page.evaluate(([px, py, tid]) => {
-            const el = document.elementFromPoint(px, py);
-            const tab = document.querySelector(`[data-settings-tab="${tid}"]`)!;
-            return !!el && (el === tab || tab.contains(el));
-          }, [x, y, id] as [number, number, string]);
-          expect(own, `the chip owns its centre (${x.toFixed(0)}, ${y.toFixed(0)})`).toBe(true);
-          await page.touchscreen.tap(x, y);
-        } else {
-          await j.clickByMouse(`[data-settings-tab="${id}"]`, `the ${id} group`);
-        }
+        await pressGroup(page, j, id, touch);
         await settled(page);
         const after = await geo(page);
         assertAt(after, id, `pressed ${id}`);
@@ -466,9 +472,10 @@ for (const [w, h, touch] of [
 /** NOTIF284 (16 Dec 2026): A GROUP'S GLIDE THAT STARTS LATE IS STILL WAITED FOR. On e2e-full's slow shard a press's glide began after
  *  the 150 ms stillness window had passed, and notifications-tab.spec.ts:284 pressed On at y=4015 with the panel unmoved. Here the
  *  press's glide is held back 300 ms (`lateSettingsGlide`, e2e/dsl.ts), that slow start made certain, and `settled()` must still read
- *  the frame where the glide ends: Articles at the panel's top, and lit. Articles, not Email: a glide to a group at the panel's foot
- *  ends with the LAST group lit (the app's 900 ms press hold lapses before a ~1 s glide arrives: an app finding of NOTIF284's, not
- *  this wait's, left for its own ruling). MUTANTS, each alone, against a green run: `settingsGlideDone` made a no-op -> red here at
+ *  the frame where the glide ends: Articles at the panel's top, and lit. (Articles, not Email, was chosen while a long glide to a
+ *  short group at the panel's foot still ended with the LAST group lit: the app's 900 ms press hold lapsed before a ~1.1 s glide
+ *  arrived. That app finding was fixed by EMAILTAB, v1.403.4, and is pinned by "every group pressed from the top / the bottom"
+ *  below; this test stays on Articles, its own claim being the late START.) MUTANTS, each alone, against a green run: `settingsGlideDone` made a no-op -> red here at
  *  "the reading heading is at the panel's top (it is 2637.0 px down, scrollTop 0)" and in notifications-tab.spec.ts's NOTIF284 test;
  *  its call dropped from `settled()` only -> red here only; the app's `_settingsHold` renamed -> red here at the same heading claim;
  *  the app's press never gliding -> red here at "the press's own glide was the one held back, once" (nothing was held). */
@@ -484,6 +491,54 @@ test("NOTIF284: a group's glide that starts 300 ms late is waited for, and the f
   expect(await page.evaluate(() => (window as any).__lateGlides), "the press's own glide was the one held back, once").toBe(1);
   assertAt(await geo(page), "reading", "pressed, its glide 300 ms late");
 });
+
+/** EMAILTAB (v1.403.4): EVERY GROUP PRESSED FROM THE TOP AND FROM THE BOTTOM ENDS AT ITS GROUP, LIT. The press loop above goes from
+ *  each group to its neighbour, so every glide was short and arrived inside the app's 900 ms press hold; nothing pressed a group
+ *  from the far end. There, Chromium's smooth glide (up to ~1.14 s over ~3,200 px) outlasted the hold, its last scroll events lit by
+ *  position, and Email, a short group whose next heading (Keyboard) rests inside the panel's top third at these two sizes, ended
+ *  with KEYBOARD lit: 0 of 6 at 1440x900 and at 390x844 on dev, by a real mouse and a tap alike (1024x768 and 390x631 were 6 of 6:
+ *  their third is shorter). The fix keeps the hold while the glide is still closing on its group (settings-ui.src.js's `jump`).
+ *  Each press starts from the group at that end, pressed back first, so every target's glide is the longest it can be.
+ *  MUTANTS, each alone, against a green run: dev's rule back (the `d` clause removed) -> red here at "notifications pressed from
+ *  the top: notifications is lit" (Keyboard lit), at both sizes; the press hold removed altogether -> red in the neighbour loop
+ *  above (a short group's neighbour lit). NOT covered: a browser other than Chromium (only it is installed; Firefox's and Safari's
+ *  glide durations are unmeasured), and a wheel that interrupts a glide (it still lapses 900 ms after the press, as before). */
+const FAR: [number, number, boolean][] = [
+  [1440, 900, false],
+  [390, 844, true],
+];
+for (const [w, h, touch] of FAR) {
+  test.describe(`${w}x${h}, far presses`, () => {
+    test.use({ viewport: { width: w, height: h }, hasTouch: touch });
+    for (const from of ["top", "bottom"] as const) {
+      test(`EMAILTAB at ${w}x${h}: every group pressed from the ${from} ends at its group, lit`, async ({ page }) => {
+        const j = journey(page);
+        await j.boot("/");
+        await openSettings(page, "app");
+        await settled(page);
+        const ids = (await geo(page)).tabs.map((t) => t.id);
+        expect(ids, "the Email group is shown (the account's email is on): the short group this is about").toContain("notifications");
+        const start = from === "top" ? ids[0] : ids[ids.length - 1];
+        let longest = 0;
+        for (const id of ids.filter((x) => x !== start)) {
+          await pressGroup(page, j, start, touch);
+          await settled(page);
+          const g0 = await geo(page);
+          assertAt(g0, start, `back at the ${from} (${start}) before pressing ${id}`);
+          await pressGroup(page, j, id, touch);
+          await settled(page);
+          const g = await geo(page);
+          assertAt(g, id, `${id} pressed from the ${from}`);
+          assertList(g, `after pressing ${id} from the ${from}`);
+          expect(await page.evaluate(() => (window as any).__neural._settingsTab), `${id} is what a redraw keeps`).toBe(id);
+          longest = Math.max(longest, Math.abs(g.panel.scrollTop - g0.panel.scrollTop));
+        }
+        // non-trivial: at least one glide as long as the ones that outlast the 900 ms hold on dev
+        expect(longest, `the longest glide here is ${longest.toFixed(0)} px`).toBeGreaterThanOrEqual(3200);
+      });
+    }
+  });
+}
 
 test("a resize with Settings open re-derives the list: a rail at 1440, chips with an honest fade at 390, a rail again", async ({ page }) => {
   const j = journey(page);
