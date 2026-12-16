@@ -434,6 +434,11 @@ const controls = [
   ['practice-append-undrawn', 'gameplan-learning-loop.spec.ts', 'a deck shown and left, then owed',
     [["this._practiceRows(t),t.goal&&this._paintGameplanProgress(t)", "this._practiceRows(t),this._paintGameplanProgress(t)"]],
     'Master the game draws its page'],
+  // PR #532's re-check, L3 (16 Dec 2026): the wrong fix for the same fault, a session engaged and not drawn yet returning before
+  // the append, still draws a page and its corridor; the pin must fail at the plan it lacks.
+  ['practice-append-undrawn-bare', 'gameplan-learning-loop.spec.ts', 'a deck shown and left, then owed',
+    [["practiceToday().done!==t.started,a=(n?n.due", "practiceToday().done!==t.started;if(o&&!t.goal)return;let a=(n?n.due"]],
+    'the session holds the plan'],
 ]
 const only = process.env.NEURAL_MUTANT_ONLY ? new RegExp(process.env.NEURAL_MUTANT_ONLY) : null
 const hash = bytes => createHash('sha256').update(bytes).digest('hex')

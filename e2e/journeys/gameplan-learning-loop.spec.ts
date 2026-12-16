@@ -257,8 +257,8 @@ test("capped due deck requires real reviews, one failure clears today's debt and
 // 36, and 1 of 12 on dev's own gameplan.js). Here the first way is made with no clock: a card of the open deck shown and left
 // unanswered, the session ended (the drawer shut and opened on its list, `_exitStudyTo`, the way study-story left its study),
 // that deck made the day's oldest debt (a fixture write, as this file's other tests seed `srs`), and Master the game pressed
-// again. MUTANT practice-append-undrawn (tests/artifacts/neural_app_mutants.mjs: the fix taken out, its two paints alone) ->
-// red at "Master the game draws its page".
+// again. MUTANT practice-append-undrawn (tests/artifacts/neural_app_mutants.mjs: the guard taken out, the paint into a page not
+// there) -> red at "Master the game draws its page".
 test("a deck shown and left, then owed: Master the game opened again draws its page", async ({ page, isMobile }) => {
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(String(e)));
@@ -279,6 +279,11 @@ test("a deck shown and left, then owed: Master the game opened again draws its p
   await hit(page, '[data-explore-stats] [data-b="due"]', isMobile);
   await expect(page.locator(".ng-drill[data-practice-page]"), "Master the game draws its page").toHaveCount(1);
   await expect(page.locator(".ng-drill[data-practice-page] .ng-corridor"), "with its corridor").toHaveCount(1);
+  // ...and it is the PLAN's page, not a bare queue drawn whole (L3 of PR #532's re-check, 16 Dec): the plan on the session and
+  // its rows laid. MUTANT practice-append-undrawn-bare (neural_app_mutants.mjs: a session engaged and not drawn yet returns
+  // before the append, the wrong fix that still draws a page and its corridor) -> red at "the session holds the plan".
+  await expect.poll(() => page.evaluate(() => !!(window as any).__neural._session?.plan), { message: "the session holds the plan" }).toBe(true);
+  await expect(page.locator(".ng-drill[data-practice-page] [data-master-rows] [data-master-row]"), "and the plan's rows").not.toHaveCount(0);
   expect(errors, "and no page error").toEqual([]);
 });
 
