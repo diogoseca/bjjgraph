@@ -23,6 +23,8 @@ import { journey } from "../dsl"
  *                                                                              34 px or more off its stored point: the pick misses it)
  *   X4 `_pressSelects` dropped from `_mapTouch`                               → "over a running roll…"
  *   X5 the finger's own point not asked (`elementFromPoint`)                  → "a tap on the ✕ itself…"
+ *   X6 the no-map guard dropped (`!this.cam || !this.nodes`)               → not this file: esc-leaves-roll's "before the map
+ *                                                                              exists…" at 390x631 (CI's red at cc68f5395)
  * NOT COVERED, by the census (390x631, a held page, every control in the wrap): the seam covers the controls whose pointerdown
  * reaches the wrap (the question card, its ✕ and its answer; the hand's ✕; the seat star; the dock; the reader's game part), and
  * no journey presses any but the card's ✕. It does not reach: the reader ARTICLE's own controls (the reader's root stops every

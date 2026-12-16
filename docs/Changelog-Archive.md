@@ -27580,11 +27580,13 @@ finger by what the frame published (`_LY`), never by the pick under test, zoomed
 | X3 the pick on the stored `n.y` | "a node 1 or 5 px beside…": the pick misses the zoomed place, so the ✕ keeps it |
 | X4 `_pressSelects` dropped from `_mapTouch` | "over a running roll…" |
 | X5 the finger's own point not asked | "a tap on the ✕ itself…" |
+| X6 the no-map guard dropped from `_mapTouch` (after CI's red) | esc-leaves-roll's "before the map exists…" at 390x631, with CI's own error ("reading 'vw'"); this file has no test before the map exists |
 
-**Bytes.** Eager gzip, measured locally on clean app dirs with the same site, on #540's head synced onto dev v1.402.0 (53e1006ed):
-398,543 B with #540's app, 398,654 B with this change at 1.403.1: **+111 B**, 1,346 B under the 400,000 B action line, +971 B since
-the baseline (cap 5,000). (Before #540's sync, on its first head: 398,508 -> 398,619 B, the same +111.) neural.js raw, as the census
-rebuild counts it (the app rows re-seeded last, at the merge 02f406816): 828,538 -> 828,870 B (+332). Deferred 591,893 B of its
-591,901 B ceiling, unchanged by this change.
+**Bytes.** Eager gzip, measured locally on clean app dirs with the same site, on dev v1.403.0 (e19843a46, #540 merged):
+398,543 B with dev's app, 398,658 B with this change at 1.403.1: **+115 B** (the seam's +111 and the guard's +4), 1,342 B under the
+400,000 B action line, +975 B since the baseline (cap 5,000). neural.js raw, as the census rebuild counts it (the app rows re-seeded
+last, at e5494bb24): 828,538 -> 828,894 B (+356). Deferred 591,893 B of its 591,901 B ceiling, unchanged by this change.
 
-**Runs, local and proportionate.** The new journey 4 of 4 (twice clean before the mutants, once at the end); the touch-sized tests of map-press-closes-page, card-close-gap, seat-star, practice-map-press and land-layers, 30 of 30; live-roll-drawer-press and hover-lights whole, 21 of 21; the two units that drive `_updateHover` (hover_light, ruleset_availability), 17 of 17. CI runs the whole suite.
+**Runs, local and proportionate.** The new journey 4 of 4 (twice clean before the mutants, once at the end); the touch-sized tests of map-press-closes-page, card-close-gap, seat-star, practice-map-press and land-layers, 30 of 30; live-roll-drawer-press and hover-lights whole, 21 of 21; the two units that drive `_updateHover` (hover_light, ruleset_availability), 17 of 17. After CI's red, on dev v1.403.0 with the guard: X6 red at esc-leaves-roll's "before the
+map exists" at 390x631 with CI's own error, and that test 2 of 2 clean at both sizes; the journey 4 of 4, the touch subset 30 of 30,
+live-roll-drawer-press and hover-lights 21 of 21, the units 17 of 17. CI runs the whole suite.
