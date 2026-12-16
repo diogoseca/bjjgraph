@@ -27589,4 +27589,6 @@ last, at e5494bb24): 828,538 -> 828,894 B (+356). Deferred 591,893 B of its 591,
 
 **Runs, local and proportionate.** The new journey 4 of 4 (twice clean before the mutants, once at the end); the touch-sized tests of map-press-closes-page, card-close-gap, seat-star, practice-map-press and land-layers, 30 of 30; live-roll-drawer-press and hover-lights whole, 21 of 21; the two units that drive `_updateHover` (hover_light, ruleset_availability), 17 of 17. After CI's red, on dev v1.403.0 with the guard: X6 red at esc-leaves-roll's "before the
 map exists" at 390x631 with CI's own error, and that test 2 of 2 clean at both sizes; the journey 4 of 4, the touch subset 30 of 30,
-live-roll-drawer-press and hover-lights 21 of 21, the units 17 of 17. CI runs the whole suite.
+live-roll-drawer-press and hover-lights 21 of 21, the units 17 of 17. Based then on dev 0303fa206 (#544, spec only:
+reading-meter.spec.ts): reading-meter whole 24 of 24 on this bundle (it taps at 390x631); the app rows re-seeded last at that merge
+(25193f126) move only their provenance, the head and the inputs tree, no bundle row. CI runs the whole suite.
