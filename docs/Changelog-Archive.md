@@ -27418,3 +27418,46 @@ guard taken out) killed at "Master the game draws its page" against a green base
 spec only): the pin 3 / 3, the midnight copy 12 / 12 (it was 4 / 48 red before the fix), study-story 2 / 2, gameplan-learning-loop
 12 / 12, master-list, practice-page, practice-order, practice-landing-press, practice-card-first and corridor-reach
 139 / 139. Payload: eager gzip 398,352 B (+4 B, the guard), deferred raw 591,893 B of 591,901 B. No ceiling moved.
+
+## v1.402.1 — LOSS4's words say what production runs, 0 since 15 Dec, and its pin checks the plan (LOSS5; PR #532's re-check)
+
+**M1, wording only (no app byte moves).** Production was promoted to v1.401.5 on 15 Dec: `NG_PQ_LOSS` 0, PLAN2's value order for
+More and for records with no answer, and no loss words. The v1.402.0 entry, the constant's comment (practice-queue.src.js), the
+measure script's header and its JSON note still said production runs 3 and its players move 3 → 1. All four now say what LOSS4
+moves from production's real base, 0 → 1, for a player whose past was dealt mostly at 3. The v1.402.0 entry is corrected in
+place and marked so. `_loss4_measure.mjs --write` reproduces tests/artifacts/loss4_measure.json byte for byte with the new note,
+so no number moved. The figures are the λ 0 → 1 columns of the `past λ3` players (FLOW's 11-ply roll after the plan's first
+20, in points; "defence" counts picks on a bottom seat or a Defender deck):
+- two weeks, gi: 4 of the first 20 change place, 2 are new; defence 0 → 0; standing win −0.014, loss −0.016; closed guard
+  −0.014 / −0.009; side control −0.014 / −0.009. No-gi: 4 / 4; defence 0 → 4; standing +0.021 / −0.031; closed guard
+  +0.139 / −0.077; side control +0.031 / −0.028;
+- six weeks, gi: 8 / 0, the same 20 in a new order, so every roll is unchanged (exactly 0); defence 0 → 0. No-gi: 8 / 4;
+  defence 0 → 4; standing −0.015 / +0.000; closed guard −0.021 / +0.001; side control −0.001 / −0.003;
+- More new cards, first 10 decks: 5 to 8 change place, 2 or 3 are new;
+- a new white belt: the v1.402.0 entry's "from λ 0" figures (gi 16 / 4, defence 8 → 12; no-gi 13 / 5, defence 8 → 8).
+
+So for today's production players the promotion moves a few places: defence picks stay the same in gi, no-gi gains 4, and no
+start moves by more than a fifth of a point. The gi two-week fall in defence picks (8 → 0) that the v1.402.0 entry put on this
+change shipped with v1.401.5.
+
+**L1, recorded.** The fault v1.402.0 fixed (`_practiceAppend` painting a session not drawn yet) has been live since v1.300.1
+(24 Nov) and is on production v1.401.5. The next promotion fixes it.
+
+**L3, the pin checks the plan.** gameplan-learning-loop.spec.ts "a deck shown and left, then owed" now also asserts that the
+session holds its plan and that the page lays the plan's rows. A new mutant, practice-append-undrawn-bare
+(neural_app_mutants.mjs), makes a session engaged and not drawn yet return before the append. That is the wrong fix that still
+draws a page and its corridor; it is killed at "the session holds the plan". practice-append-undrawn is still killed at "Master
+the game draws its page".
+
+**L2, a ruling, no code here.** A card left face up in an earlier session marks a new Master the game session engaged
+(`_deckState` outlives sessions), so it keeps the oldest-first queue and the priced plan never replaces it. Midnight during the
+plan's build does the same through today's count. The options and the planner's pick ("engaged" read from this session only,
+both readers together) are in the planner's report, for a later PR.
+
+**Proved:**
+- the pin 3 / 3; gameplan-learning-loop 12 / 12; both mutants killed against a green baseline;
+- units 2,259 / 2,259. One earlier run had 1 red and 15 tests never registered. My own rebuild, in the same worktree under the
+  lock, deleted the served payload while rating.test.mjs was reading it at module load: `ENOENT`, so `FIX` stayed in its
+  temporal dead zone. The rerun, on a quiet tree, was green;
+- payload gate rc 0: eager gzip 398,352 B, deferred 591,893 / 591,901 B;
+- the re-seed moves only the version and the head: the build strips the comment, so no bundle row moves. No ceiling moved.
