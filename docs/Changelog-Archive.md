@@ -27792,6 +27792,8 @@ tile's own in the same state sending one. `tests/meter.test.mjs` 9 (names, slot,
 missing or throws). `tests/allowance_edge.test.mjs`: the count on the wall for the connection's, the device's and the
 account's verdicts, and the held real pages' scripts.
 
+**Found by `ci:validate`, not by the tests above:** the link hook first called `link.closest` on every link press, and `tests/analytics_exploration.test.mjs` drives `link()` with a stub link that has none. It now looks up the tile only while a wall is up, so an unwalled page does no extra work; every unit file that loads the reader, the meter or the edge (115 tests) and the journey pass, and the link mutant is red again on the fixed line.
+
 **Mutants: 19 of 19 red** (one edit each, the file restored from git; app mutants rebuilt and served the bundle):
 
 | | mutant | red at |
@@ -27816,4 +27818,4 @@ account's verdicts, and the held real pages' scripts.
 | E01 | the edge's wall without its count | page; 16 edge tests |
 | E02 | a held page drops postscript.js | the held real pages' scripts (14) |
 
-**Payload.** Deferred 591,990 → 593,009 B (+1,019, all of it `reader.js`, 52,732 → 53,751 B), the ceiling to exact measured use in its own commit; 6,991 B remain of the owner's 600,000. The eager bundle does not move (`neural.js` is dev's but its version); eager gzip 398,769 B.
+**Payload.** Deferred 591,990 → 593,022 B (+1,032, all of it `reader.js`, 52,732 → 53,764 B), the ceiling to exact measured use in its own commits; 6,978 B remain of the owner's 600,000. The eager bundle does not move (`neural.js` is dev's but its version); eager gzip 398,769 B.
