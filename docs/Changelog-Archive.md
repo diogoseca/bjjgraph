@@ -27312,3 +27312,50 @@ the frame published.
 says 398,348 B), 398,508 B with this change at 1.403.0: **+160 B**, 1,492 B under the 400,000 B action line (the estimate was +350 B: the
 hand on the table, `optionIdxs`, replaced the draft's memoised second deal). neural.js raw 827,952 -> 828,405 B (+453). Deferred
 591,901 B, its ceiling, unchanged.
+
+## v1.403.1 — A node drawn within a finger of the question card's ✕ takes its own tap: a touch the browser moved onto a control is the map's where its own point picks a node a press selects (XTAP: the OPEN work's finding T; the orchestrator's ruling (a), "the point decides"; 16 Dec 2026)
+
+**The fault.** A touch is an area, and Chromium gives a tap near a control to the control (its touch adjustment: the nearest
+element that answers taps, the innermost first). The map's canvas has no listener of its own, so it never competes: a node drawn
+1 to 5 px right of the collapsed question card's ✕ could not be tapped there at any finger size (radius 1 to 20, measured at
+390x631); the tap hid the card instead. CI met it three times in map-press-closes-page (PR #474 twice, PR #475), whose `someNode`
+has kept a 14 px ring clear since. Measured on the same page: the touch's `pointerdown`, `pointerup`, `touchstart` and `touchend`
+carry the finger's own point; only its `click` carries the moved one. So the app can tell.
+
+**The change (app.src.jsx).** `_pickAt(cx, cy)` is the map's pick at a point of the page (the 28 px reach, the ruleset mask, `_LY`),
+moved out of `_updateHover` unchanged so the tap router, the hover and the new seam ask one function. `_mapTouch(e)` is true for a
+touch whose own point is the canvas (`elementFromPoint`) where `_pickAt` finds a node a press there selects (`_pressSelects`).
+attachInput's pointerdown asks it first: a moved touch it answers goes on to the map as a tap there would (the seat-star return and
+the overlay loop are skipped; the wrap captures the pointer, so the pointerup and the click come to the wrap). Measured: the ✕'s
+own click does not fire after the capture, so no click consumer was needed; `end`'s `_landTarget` return reads the pointerup's
+target, which the capture makes the wrap, so it needed no change either. Anywhere else the control keeps the browser's help: a near
+miss of the ✕ on bare map, or over a running roll (where a press on the map leaves the roll), still hides the card and nothing else.
+A tap on the ✕ itself is the ✕'s, whatever is drawn under it. No stored data.
+
+**The census (390x631, a held page, every control in the wrap).** The seam covers the controls whose pointerdown reaches the wrap:
+the question card (its ✕ and its answer), the hand's ✕, the seat star, the dock, the reader's game part. It does not reach the
+reader ARTICLE's own controls: the reader's root stops every pointerdown from the article (`reader.src.js`, the `listen(this.root,
+…)` loop), so the wrap never sees it. Measured: a place drawn 3 px under the card, the "Also known as" section's ✕ 3.5 px below took
+the touch and nothing happened. Covering those means editing reader.src.js, whose deferred bytes are at their ceiling; left as
+found. The hand's cards (`optionsRef`), the logo and the search stop their own presses; also left as found.
+
+**Pinned.** e2e/journeys/touch-beside-control.spec.ts, 390x631 touch, four tests: a place drawn 1 and 5 px right of the ✕ (Playwright's
+tap and a CDP touch of radius 12) is staged and the ✕ does not fire; a tap on the ✕ itself with a place under it is the ✕'s; a near
+miss on bare map is the ✕'s and the page and its held board stay; over a running roll a place beside the ✕ leaves the ✕ the tap and
+the roll goes on. Each premise asserts the browser gave the touch to the ✕ (its pointerdown's target). The place is put under the
+finger by what the frame published (`_LY`), never by the pick under test, zoomed in (to the wheel's floor at most) until it is drawn
+34 px or more off its stored point.
+
+**Mutants** (scratch/practice-ux/xtap/build/mutate-xt.py; each built into the bundle alone, against two clean runs, 4 of 4 each):
+
+| mutant | red on |
+|---|---|
+| X1 the seam off | "a node 1 or 5 px beside…": the ✕ fired, nothing staged |
+| X2 the map always wins a moved touch | "a near miss of the ✕ on bare map…" |
+| X3 the pick on the stored `n.y` | "a node 1 or 5 px beside…": the pick misses the zoomed place, so the ✕ keeps it |
+| X4 `_pressSelects` dropped from `_mapTouch` | "over a running roll…" |
+| X5 the finger's own point not asked | "a tap on the ✕ itself…" |
+
+**Bytes.** Eager gzip, measured locally on clean app dirs with the same site: 398,508 B on #540's head (v1.403.0), 398,619 B with this change at 1.403.1: **+111 B**, 1,381 B under the 400,000 B action line, +936 B since the baseline (cap 5,000). neural.js raw 828,495 -> 828,735 B (+240). Deferred 591,901 B, its ceiling, unchanged.
+
+**Runs, local and proportionate.** The new journey 4 of 4 (twice clean before the mutants, once at the end); the touch-sized tests of map-press-closes-page, card-close-gap, seat-star, practice-map-press and land-layers, 30 of 30; live-roll-drawer-press and hover-lights whole, 21 of 21; the two units that drive `_updateHover` (hover_light, ruleset_availability), 17 of 17. CI runs the whole suite.
