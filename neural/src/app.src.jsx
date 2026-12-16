@@ -25673,25 +25673,7 @@ class Component extends DCLogic {
       if (star) star = { idx: star.idx, t: this.now, m: e.pointerType == "mouse", x, y, s: this._pressSelects(star.idx), star: 1, orb: h && h.idx === star.idx && h.orb && h.m ? 1 : 0, pt: was(star.idx) };
       if (star && e.target !== this.canvas) { star.p = star.idx; star.btn = 1; this._hover = star; return; }   // on the star's own button: a press there is the pair's own
     }
-    const scale = this.W / this.cam.vw;
-    const wx = this.cam.cx + (e.clientX - rect.left - this.W / 2) / scale;
-    const wy = this.cam.cy + (e.clientY - rect.top - this.H / 2) / scale;
-    // HIT-TEST WHERE THE ORB IS DRAWN, NOT WHERE IT IS STORED (v1.114.3). `LY` lifts each member
-    // of a dual pair off its shared ground point, so `n.y` is ~37px from the circle you can see at
-    // roll zoom — further than this 28px pick radius. The consequence was not just a dead hover:
-    // the TAP handler runs through this same function, so clicking a visible orb in `?dual` matched
-    // NOTHING and fell through to `_tapBackground()`. Production is untouched by construction —
-    // no node carries `z`, so `LY(n) === n.y`.
-    const ly = this._LY || ((q) => q.y);
-    let best = -1, bd = (28 / scale) * (28 / scale);
-    const rsOk = this._rulesetMask();
-    for (const n of this.nodes) {
-      // an orb the ruleset removed is not drawn, so it must not be pickable either — otherwise it
-      // is an invisible 28px hit target that opens a dossier for a state you cannot reach.
-      if (!rsOk[n.idx]) continue;
-      const dx = n.x - wx, dy = ly(n) - wy, d2 = dx * dx + dy * dy;
-      if (d2 < bd) { bd = d2; best = n.idx; }
-    }
+    const scale = this.W / this.cam.vw, [best, bd] = this._pickAt(e.clientX, e.clientY);
     // ...and WHERE A PRESS SELECTS, AN ORB IN REACH ON THE MAP WINS OVER A LABEL'S STAR BOX (HOVER2): the box starts 25 px left
     // of the label, so it reaches back over its own orb and, zoomed in, over its neighbours', where a press picks the orb; a
     // mouse resting on an orb there named another node and lit nothing. The box keeps its label's hover where no orb is in
@@ -25713,6 +25695,51 @@ class Component extends DCLogic {
     // (`m`, `x`, `y`: a MOUSE's rest, and where on the map it rests; `s`: a press there selected it when it came to rest. All
     // read by the hover's light, `_hoverLit`)
     this._hover = best >= 0 ? { idx: best, t: this.now, m: e.pointerType == "mouse", x: e.clientX - rect.left, y: e.clientY - rect.top, s: this._pressSelects(best), orb: 1, pt: was(best) } : null;
+  }
+  // THE MAP'S PICK AT A POINT OF THE PAGE (client px; XTAP moved it out of `_updateHover`): the nearest orb the ruleset draws
+  // within 28 px of where it is drawn, and its squared distance in world units (`[-1, …]` for none). The tap router, the hover
+  // and a touch the browser moved onto a control (`_mapTouch`) all ask this one function, never a copy (CLAUDE.md 6.5).
+  _pickAt(cx, cy) {
+    const rect = this.canvas.getBoundingClientRect(), scale = this.W / this.cam.vw;
+    const wx = this.cam.cx + (cx - rect.left - this.W / 2) / scale;
+    const wy = this.cam.cy + (cy - rect.top - this.H / 2) / scale;
+    // HIT-TEST WHERE THE ORB IS DRAWN, NOT WHERE IT IS STORED (v1.114.3). `LY` lifts each member
+    // of a dual pair off its shared ground point, so `n.y` is ~37px from the circle you can see at
+    // roll zoom — further than this 28px pick radius. The consequence was not just a dead hover:
+    // the TAP handler runs through this same function, so clicking a visible orb in `?dual` matched
+    // NOTHING and fell through to `_tapBackground()`. Production is untouched by construction —
+    // no node carries `z`, so `LY(n) === n.y`.
+    const ly = this._LY || ((q) => q.y);
+    let best = -1, bd = (28 / scale) * (28 / scale);
+    const rsOk = this._rulesetMask();
+    for (const n of this.nodes) {
+      // an orb the ruleset removed is not drawn, so it must not be pickable either — otherwise it
+      // is an invisible 28px hit target that opens a dossier for a state you cannot reach.
+      if (!rsOk[n.idx]) continue;
+      const dx = n.x - wx, dy = ly(n) - wy, d2 = dx * dx + dy * dy;
+      if (d2 < bd) { bd = d2; best = n.idx; }
+    }
+    return [best, bd];
+  }
+  // A TOUCH THE BROWSER MOVED ONTO A CONTROL IS THE MAP'S WHERE ITS OWN POINT PICKS A NODE A PRESS SELECTS (XTAP; the OPEN
+  // work's finding T, reports of 29 Nov 2026; Cobbler's ruling (a), 16 Dec 2026). A touch is an area: Chromium gives a tap near a
+  // control to the control (its touch adjustment: the nearest element that answers taps, the innermost first), and the canvas,
+  // with no listener of its own, never competes, so a node drawn within a finger of a control in the wrap (the question card's
+  // ✕ first: 1 and 5 px right of it, every finger size; CI met it 3 times) took no tap. Measured on 390x631 (scratch/practice-
+  // ux/xtap): the touch's pointerdown and pointerup carry the FINGER'S OWN point, only its click the moved one. So: a touch whose
+  // own point is the canvas (`elementFromPoint`), where the map's tap pick (`_pickAt`) finds a node a press there selects
+  // (`_pressSelects`), goes on to the map as a tap there would (attachInput's pointerdown: the wrap captures it, so its pointerup
+  // and its click come to the wrap, and the control's own click never fires). Anywhere else the control keeps the browser's
+  // help: a near miss of the ✕ on bare map, or over a roll (where a press on the map leaves it), still hides the card and
+  // closes nothing else. A mouse and a pen are never moved, so never asked. Returns the node the touch is the map's for, or -1:
+  // attachInput keeps it for the whole gesture (`mtap`: the lift presses that node, XTAP-R1's M1; its touch events are not the
+  // control's, M2)
+  _mapTouch(e) {
+    // before the map exists (the canvas takes a press before ingest) there is no camera to pick with: no map touch, as the
+    // hover's own guard says (XTAP's CI red, esc-leaves-roll's "before the map exists" at 390x631: `_pickAt` read `cam.vw`)
+    if (e.pointerType !== "touch" || !this.cam || !this.nodes || document.elementFromPoint(e.clientX, e.clientY) !== this.canvas) return -1;
+    const i = this._pickAt(e.clientX, e.clientY)[0];
+    return i >= 0 && this._pressSelects(i) ? i : -1;
   }
   // WHERE A PRESS ON THE MAP SELECTS (ESC2, and PR #513's M2, merged at v1.395.0): never beside a drawer that keeps (a session's
   // deck, a checkpoint, a list run: `_keepDrawer`); else free roam and a reference page; the place the drawer showed, either
@@ -25789,11 +25816,12 @@ class Component extends DCLogic {
     }
     const el = this.wrapRef.current;
     let dragging = false, lx = 0, ly = 0, dsx = 0, dsy = 0, moved = 0, closing = false, spent = false, czTap = false, aside = false;   // czTap: a press that may be a cloze look's way back (S3); aside: below
+    let mtap = -1;   // the node a touch the map took from a control was taken for (`_mapTouch`, XTAP), for its whole gesture
     const ptrs = new Map();
     let pinch = null;
     this._cancelGraphInput = () => {
       for (const id of ptrs.keys()) { try { el.releasePointerCapture(id); } catch (err) {} }
-      ptrs.clear(); pinch = null; dragging = false; moved = 0; czTap = false;
+      ptrs.clear(); pinch = null; dragging = false; moved = 0; czTap = false; mtap = -1;
       this._hover = null; el.style.cursor = "grab";
     };
     const dist = () => { const a = [...ptrs.values()]; return Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y); };
@@ -25803,12 +25831,16 @@ class Component extends DCLogic {
       // A control inside an overlay must not hand its press to the capture below (§6.1): setPointerCapture retargets pointerup,
       // the click resolves on the wrap, and the control is dead to the mouse while keys and scripts still work. v1.255.1: the
       // in-node dossier card and the dossier sheet, the first two surfaces that taught this, are retired with the dossier.
-      if (e.target && e.target.closest && e.target.closest("[data-seat-star]")) return;
+      // ...UNLESS IT IS A TOUCH THE BROWSER MOVED THERE FROM A NODE OF THE MAP (`_mapTouch`, XTAP): then it is the map's press
+      // at the finger's own point, and the controls below never see it
+      const mi = this._mapTouch(e), mt = mi >= 0;
+      if (ptrs.size === 0) mtap = mi;
+      if (!mt && e.target && e.target.closest && e.target.closest("[data-seat-star]")) return;
       // ...AND EVERY GAME-CARD SIBLING. `_landSurfaces()` is the one list for the
       // timed card and film; a new sibling cannot fix suppression while remaining
       // dead to a real mouse. The option sheet, minimized-layer dock and hand ✕ complete the
       // current fixed-control set.
-      for (const ov of [...this._landSurfaces(),
+      if (!mt) for (const ov of [...this._landSurfaces(),
         this._layerDockEl, this._handCloseEl, this._readerEl, this._readerTocEl]) {
         if (ov && e.target && ov.contains(e.target)) return;
       }
@@ -25866,6 +25898,12 @@ class Component extends DCLogic {
       }
       this.lastInteract = this.now;
     });
+    // ...AND ITS TOUCH EVENTS ARE NOT THE CONTROL'S (XTAP-R1, the reader of PR #542, M2). The capture retargets the pointer events
+    // only: the touch's touchstart, touchmove and touchend stay on the control the browser moved it to, so a drag begun beside the
+    // ✕ over a place panned the map AND paged the card (its swipe) or scrolled its column (`_readTouch`). Measured at 390x631: an
+    // 80 px drag left from 5 px right of the ✕ moved the camera and called `_landPageTo`. Pointer events come first, so the gesture
+    // is known here: its touchstart stops at the wrap, and the controls' own touch handlers never start
+    el.addEventListener("touchstart", (e) => { if (mtap >= 0) e.stopPropagation(); }, { capture: true, passive: true });
     el.addEventListener("pointermove", (e) => {
       if (!this._graphInputOn()) { this._cancelGraphInput(); return; }
       if (ptrs.has(e.pointerId)) ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY });
@@ -25915,7 +25953,7 @@ class Component extends DCLogic {
         // never a press on a place nor the press on the bare map that closes the page). A drag or a pinch is not a tap.
         if (czTap) {
           czTap = false;
-          if (dragging && moved < 5 && e && e.type === "pointerup" && !aside && this._czLookBack("map")) { dragging = false; closing = false; spent = false; el.style.cursor = "grab"; return; }
+          if (dragging && moved < 5 && e && e.type === "pointerup" && !aside && this._czLookBack("map")) { dragging = false; closing = false; spent = false; mtap = -1; el.style.cursor = "grab"; return; }
         }
         // ── A TAP IS ROUTED BY WHAT YOU TAPPED (v1.129.1) ──────────────────────────────────
         // Owner: "Can't seem to be able to click any submissions or transitions in the graph. When
@@ -25963,6 +26001,14 @@ class Component extends DCLogic {
           // the capstone, then Master the game, then a place"; practice-map-press.spec.ts, a session's deck shut by Esc).
           const pane = () => !spent && this.deckShown && !this._keepDrawer(), bare = pane();
           this._updateHover(e);
+          // A TOUCH THE MAP TOOK FROM A CONTROL PRESSES THE PLACE IT WAS TAKEN FOR (XTAP-R1, the reader of PR #542, M1; the
+          // orchestrator's ruling, 16 Dec 2026). The pick at the lift reads the camera of that moment, and while the camera eases
+          // (an arrival's, a stage's flight) the place moves from under a still finger (measured at 390x631: 66 px in 200 ms of
+          // frames): the lift staged another place, or found none and took the bare map's step, closing the page and its roll,
+          // where the browser would only have hidden the card. The gesture keeps its pointerdown's decision, and never takes that
+          // step (below: `mtap < 0`): a place no longer pressable at the lift leaves the tap to the control the browser gave it,
+          // whose click still comes while nothing has replaced it (measured: such a touch over a roll hid the card, as on dev)
+          if (mtap >= 0) { const r = this.canvas.getBoundingClientRect(); this._hover = { idx: mtap, t: this.now, m: false, x: e.clientX - r.left, y: e.clientY - r.top, s: this._pressSelects(mtap), orb: 1, pt: this.now }; }
           if (this._hover?.idx >= 0 && !(this.deckShown && this._keepDrawer())) {
             // ── TAPPING A NODE IS COMING BACK (v1.129.5) ─────────────────────────────────────
             // Owner: "sometimes when i click techniques like Float Passing … nothing happens, no
@@ -26020,17 +26066,17 @@ class Component extends DCLogic {
             // a press on the orb a resting mouse had named filed the roll (live-roll-drawer-press.spec.ts).
             // (dev's test, the same terms: `_pressSelects` is ESC2's rule as one method, which the hover's light asks too, HOVER2;
             // a film's spent press beside the drawer is the press's own and stays here)
-            if (!(spent > 1 && this.deckShown) && !this._pressSelects(this._hover.idx)) { if (!spent && !this.deckShown) this._tapBackground(); }
+            if (!(spent > 1 && this.deckShown) && !this._pressSelects(this._hover.idx)) { if (!spent && !this.deckShown && mtap < 0) this._tapBackground(); }
             else {
               if (e.type === "pointerup") this._trackExplore(this._hover.idx, "graph");
               if (pane()) this._paneAutoPaused = false;
               if (this._hover.idx === this.currentPos) this.openDossier(this._hover.idx, 0, 0, 1);
               else this.stageRollAt(this._hover.idx);
             }
-          } else if (!spent && !bare) { this._tapBackground(); }
+          } else if (!spent && !bare && mtap < 0) { this._tapBackground(); }
           if (pane()) this.setDeckOpen(false, 1);   // a close from a press on the map keeps what lit it (H1, `applyDeckVisibility`)
         }
-        dragging = false; closing = false; spent = false; aside = false; el.style.cursor = "grab";
+        dragging = false; closing = false; spent = false; aside = false; mtap = -1; el.style.cursor = "grab";
       }
       this.lastInteract = this.now;
     };
