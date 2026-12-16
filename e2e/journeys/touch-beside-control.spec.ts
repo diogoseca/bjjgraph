@@ -1,5 +1,6 @@
 import { expect, test, type Page } from "@playwright/test"
 import { journey } from "../dsl"
+import { boxes, place, tapAt } from "../beside-x"   // the place drawn beside the ✕ and the touch there (moved at XTAP2, v1.403.3)
 
 /** A NODE DRAWN WITHIN A FINGER OF THE QUESTION CARD'S ✕ TAKES ITS OWN TAP (XTAP, v1.403.1; the OPEN work's finding T, CI met it
  * three times in map-press-closes-page; Cobbler's ruling (a), 16 Dec 2026: "the point decides"). A touch is an area: Chromium
@@ -33,6 +34,10 @@ import { journey } from "../dsl"
  *      TAP is no longer told apart: the lift then selects nothing, `mtap < 0` bars the bare map's step, and the browser's click
  *      still reaches the ✕, so the tap ends as the ✕'s (X4 alone passed "over a running roll…")
  *   X48 X4 with the bare map's step allowed                                   → "over a running roll…" (the roll left)
+ *   (XTAP2, v1.403.3, the reader's N1: the halves of `_mapTouch`'s guard for a press the map consumes at its pointerdown, so the
+ *   ✕'s click came too; scratch/practice-ux/xtap2/mutate-xt2.py) X12 the drawer's half → "with a phone's drawer open…" (the
+ *   drawer shut as well); X10 the look's half → last-rolls-places' "…beside the question card's ✕ during the look…"; X11 the
+ *   cloze's half → map-cloze-look's "…during a cloze's look…"; X1012 the whole guard → all three
  * NOT KILLED: X8, the bare map's step allowed for a map touch alone (`mtap < 0` dropped from both `_tapBackground` calls in
  * `end`): with the lift pressing the place taken, the step is reached only if a press there stops selecting between the press
  * and the lift (`_pressSelects`: the board starts a roll, a drawer that keeps opens), and no journey here changes it mid-touch.
@@ -64,77 +69,6 @@ async function heldPage(page: Page, j: J) {
 async function rolling(page: Page, j: J) {
   await j.boot("/"); await j.land("Mount Top"); await j.readerLayoutSettled(); await j.advance(100)
   expect(await page.evaluate(() => { const a = (window as W).__neural; return [!a.paused, !!a._played, !a._roam, !!document.querySelector("[data-land-close]")] }), "premise: a roll in play, the question card's ✕ up").toEqual([true, true, true, true])
-}
-
-/** the ✕'s box and the card's, page px */
-const boxes = (page: Page) => page.evaluate(() => {
-  const a = (window as W).__neural, b = (el: Element) => { const r = el.getBoundingClientRect(); return { l: r.left, t: r.top, r: r.right, b: r.bottom } }
-  return { x: b(document.querySelector("[data-land-close]")!), card: b(a._landEl) }
-})
-
-/** Moves the camera (no frame runs in test mode, so nothing moves it back before the tap) so that a place is DRAWN at `p`, by what
- *  the frame published (`_LY`, the lift it drew with), never by asking the app's pick, which is what the journey tests: a position
- *  role node (not where you stand nor its other half), the nearest orb to `p` by 8 px or more (the pick takes the nearest; a
- *  place's other half is drawn beside it), the most lifted
- *  first (a lifted orb's stored point lies off where it is drawn, so a pick on the stored point misses it: `lift`, px). `on`:
- *  what must own `p` (`elementFromPoint`): the canvas, or the ✕ itself. `bare`: instead, a point of map with no orb drawn within
- *  3x the pick's reach is brought under `p`. Returns what is there, or null. */
-const place = (page: Page, p: { x: number; y: number }, on: "canvas" | "x", bare = false, minLift = 0) => page.evaluate(([p, on, bare, minLift]) => {
-  const a = (window as W).__neural, c = a.canvas.getBoundingClientRect(), here = a.nodes[a.currentPos], keep = { cx: a.cam.cx, cy: a.cam.cy, vw: a.cam.vw }
-  const sc = () => a.W / a.cam.vw, own = () => { const el = document.elementFromPoint(p.x, p.y); return on === "x" ? !!el?.closest("[data-land-close]") : el === a.canvas }
-  const at = (wx: number, wy: number) => { a.cam.cx = wx - (p.x - c.left - a.W / 2) / sc(); a.cam.cy = wy - (p.y - c.top - a.H / 2) / sc(); a.draw() }
-  const drawnNear = (wx: number, wy: number, r: number, but = -1) => a.nodes.some((m: W) => m.idx !== but && a.rsAllowsIdx(m.idx) && Math.hypot(m.x - wx, a._LY(m) - wy) * sc() < r)
-  if (bare) {
-    const xs = a.nodes.map((n: W) => n.x), ys = a.nodes.map((n: W) => n.y)
-    for (let wy = Math.min(...ys); wy < Math.max(...ys); wy += 40 / sc()) for (let wx = Math.min(...xs); wx < Math.max(...xs); wx += 40 / sc()) {
-      if (drawnNear(wx, wy, 3 * 28)) continue
-      at(wx, wy)
-      if (own()) return { idx: -1, id: null as string | null, lift: 0, zoom: 1 }
-    }
-  } else {
-    // zoomed in as a pinch can (down to the wheel's floor, graphW x 0.006) until the lift is `minLift` px: the drawn lift grows with the zoom
-    const ok = a.nodes.filter((n: W) => n.ty === "positions" && n.role && a.rsAllowsIdx(n.idx) && !(here && (n.idx === here.idx || n.idx === here.pi || n.pi === here.idx)))
-    const lift = (n: W) => Math.abs(a._LY(n) - n.y) * sc()
-    for (const f of [1, 0.6, 0.4, 0.25, 0.15]) {
-      a.cam.vw = Math.max(a.graphW * 0.006, keep.vw * f); a.cam.lvw = Math.log(a.cam.vw); a.draw()   // draw() publishes the lift at this zoom
-      ok.sort((m: W, n: W) => lift(n) - lift(m))
-      for (const n of ok.slice(0, 60)) {
-        if (lift(n) < minLift) break
-        at(n.x, a._LY(n))
-        if (own() && !drawnNear(n.x, a._LY(n), 8, n.idx)) return { idx: n.idx as number, id: n.id as string, lift: +lift(n).toFixed(1), zoom: f }
-      }
-    }
-  }
-  a.cam.cx = keep.cx; a.cam.cy = keep.cy; a.cam.vw = keep.vw; a.cam.lvw = Math.log(keep.vw); a.draw()
-  return null
-}, [p, on, bare, minLift] as const)
-
-/** a tap at `p`: Playwright's (`r` 0) or a CDP touch of radius `r`; what the browser gave its pointerdown, and the beats after.
- *  `hold`: run between the press and the lift (a CDP touch; frames run there only if it advances the clock) */
-async function tapAt(page: Page, j: J, p: { x: number; y: number }, r = 0, hold?: () => Promise<unknown>) {
-  const n0 = await page.evaluate(() => {
-    const w = window as W, a = w.__neural
-    w.__xt = null
-    document.addEventListener("pointerdown", (e) => {
-      const t = e.target as Element
-      if (w.__xt == null) w.__xt = { x: !!t.closest?.("[data-land-close]"), canvas: t === a.canvas, el: t.tagName + "." + String((t as W).className || "").slice(0, 24), type: e.pointerType, px: e.clientX, py: e.clientY }
-    }, { capture: true, once: true })
-    return (a.beats || []).length
-  })
-  if (!r && !hold) await page.touchscreen.tap(p.x, p.y)
-  else {
-    const cdp = await page.context().newCDPSession(page)
-    await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x: p.x, y: p.y, ...(r ? { radiusX: r, radiusY: r } : {}), force: 1, id: 1 }] })
-    if (hold) await hold()
-    await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] })
-    await cdp.detach()
-  }
-  await j.advance(600)
-  return page.evaluate((n0) => {
-    const w = window as W, a = w.__neural, b = (a.beats || []).slice(n0)
-    return { down: w.__xt, xBeat: b.some((e: W) => e.beat === "land_layer" && e.layer === "card" && e.on === false && e.src === "x"),
-      staged: b.some((e: W) => e.beat === "roll_staged"), at: a.currentPos as number, beats: b.map((e: W) => e.beat + (e.src ? ":" + e.src : "")).slice(0, 12), path: location.pathname }
-  }, n0)
 }
 
 test("a node 1 or 5 px beside the question card's ✕ takes its own tap: the node is staged, the ✕ does not fire", async ({ page }) => {
@@ -288,3 +222,29 @@ test("a drag begun beside the ✕ over a place is the map's alone: the map pans,
   expect({ heard: beside.heard, paged: beside.paged, panned: beside.panPx >= 40 }, "beside the ✕ over a place: the map pans with the finger, and the card hears nothing and does not page").toEqual({ heard: 0, paged: 0, panned: true })
 })
 
+// XTAP2 (the reader's N1 on PR #542's re-check; Cobbler's ruling, 16 Dec 2026): a press the map consumes at its pointerdown
+// never reaches the router, so nothing replaces the card, and the browser's click still reaches the ✕: one tap did both. The
+// open drawer is the third such press (the reader's "not checked"): on a phone the press beside it only shuts it (SIDE-R2 P1),
+// and the ✕ stays up under it with the map 5 px right of it (measured). The looks' own halves are in last-rolls-places.spec.ts
+// ("…beside the question card's ✕ during the look…") and map-cloze-look.spec.ts ("…beside the question card's ✕ during a cloze's
+// look…"). Mutant X12 (the drawer's half of `_mapTouch`'s guard dropped) → this test (the drawer shut as well)
+test("with a phone's drawer open over a held page, a place beside the ✕ leaves the touch to the ✕ (a press on the map there only shuts the drawer): the card goes, the drawer stays", async ({ page }) => {
+  const j = journey(page)
+  await heldPage(page, j)
+  const lg = await page.evaluate(() => {
+    const el = document.querySelector(".ng-logo") as HTMLElement, r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2
+    return { x, y, ok: el.contains(document.elementFromPoint(x, y)) }
+  })
+  expect(lg.ok, "premise: the point pressed is the logo").toBe(true)
+  await page.touchscreen.tap(lg.x, lg.y)
+  await j.advance(800)
+  expect(await page.evaluate(() => { const a = (window as W).__neural; return [!!a.deckShown, a.sbOffset(), !!a.paused, !!a._played] }), "premise: the drawer open over the page's held board, a phone's (it covers the map: a press beside it shuts it)").toEqual([true, 0, true, false])
+  const B = await boxes(page), p = { x: B.x.r + 5, y: B.x.t + (B.x.b - B.x.t) / 2 }
+  const n = await place(page, p, "canvas")
+  expect(n, "premise: a place drawn 5 px right of the ✕, the canvas owning that point").not.toBeNull()
+  expect(await page.evaluate((i) => (window as W).__neural._pressSelects(i), n!.idx), "premise: a press there selects it (the board held), so only the drawer keeps the map from taking the touch").toBe(true)
+  const t = await tapAt(page, j, p)
+  test.info().annotations.push({ type: "measured", description: JSON.stringify({ p, node: n!.id, down: t.down, beats: t.beats }) })
+  expect(t.down && t.down.x && t.down.type === "touch", `premise: the browser gave the touch to the ✕ (${JSON.stringify(t.down)})`).toBe(true)
+  expect([t.xBeat, t.staged, await page.evaluate(() => !!(window as W).__neural.deckShown)], "the ✕ fired (the card off), nothing staged, and the drawer stays open: one tap, one thing").toEqual([true, false, true])
+})

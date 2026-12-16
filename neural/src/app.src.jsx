@@ -25729,15 +25729,26 @@ class Component extends DCLogic {
   // ux/xtap): the touch's pointerdown and pointerup carry the FINGER'S OWN point, only its click the moved one. So: a touch whose
   // own point is the canvas (`elementFromPoint`), where the map's tap pick (`_pickAt`) finds a node a press there selects
   // (`_pressSelects`), goes on to the map as a tap there would (attachInput's pointerdown: the wrap captures it, so its pointerup
-  // and its click come to the wrap, and the control's own click never fires). Anywhere else the control keeps the browser's
-  // help: a near miss of the ✕ on bare map, or over a roll (where a press on the map leaves it), still hides the card and
-  // closes nothing else. A mouse and a pen are never moved, so never asked. Returns the node the touch is the map's for, or -1:
+  // comes to the wrap). THE CAPTURE DOES NOT STOP THE CONTROL'S CLICK (XTAP2, the reader's N3 on PR #542's re-check: this line said
+  // it did): the browser still sends it to the control the touch was moved to, and what keeps the ✕ from firing too is that the
+  // press replaces the card (a place staged); a press that replaces nothing leaves the tap to the ✕ as well (measured, XTAP-R1's
+  // X4: a touch over a roll taken by the map hid the card). Anywhere else the control keeps the browser's help: a near miss of the
+  // ✕ on bare map, or over a roll (where a press on the map leaves it), still hides the card and closes nothing else. A mouse and
+  // a pen are never moved, so never asked. IT ASKS EVERY TOUCH WHOSE OWN POINT IS THE CANVAS, not only one the browser moved
+  // (the reader's N2): an ordinary tap on a node a press selects is taken the same way, its lift presses the node its pointerdown
+  // named, it never takes the bare map's step, and its touchstart stops at the wrap (nothing above the wrap listens for one).
+  // NOT WHERE THE MAP'S NEXT PRESS IS CONSUMED BEFORE THE ROUTER (XTAP2, the reader's N1): a phone's look (`_lookAutoPaused`,
+  // "Show on the map": the press ends it), a cloze's (`_czLookOn`: the press is its way back) and a phone's open drawer (the press
+  // that shuts it, SIDE-R2 P1; the ✕ stays up and takes a touch under it, with the map 5 px right of it: measured at 390x631 over
+  // a held page). Such a press never reaches the router, so nothing replaced the card and the ✕'s click came too: one tap ended
+  // the look, brought the drawer back or shut it, AND hid the card. The ✕ keeps that touch, as before XTAP. The drawer's test is
+  // the one attachInput's pointerdown makes (`shown`). Returns the node the touch is the map's for, or -1:
   // attachInput keeps it for the whole gesture (`mtap`: the lift presses that node, XTAP-R1's M1; its touch events are not the
   // control's, M2)
   _mapTouch(e) {
     // before the map exists (the canvas takes a press before ingest) there is no camera to pick with: no map touch, as the
     // hover's own guard says (XTAP's CI red, esc-leaves-roll's "before the map exists" at 390x631: `_pickAt` read `cam.vw`)
-    if (e.pointerType !== "touch" || !this.cam || !this.nodes || document.elementFromPoint(e.clientX, e.clientY) !== this.canvas) return -1;
+    if (e.pointerType !== "touch" || !this.cam || !this.nodes || this._lookAutoPaused || this._czLookOn() || this.deckShown && !this.sbOffset() || document.elementFromPoint(e.clientX, e.clientY) !== this.canvas) return -1;
     const i = this._pickAt(e.clientX, e.clientY)[0];
     return i >= 0 && this._pressSelects(i) ? i : -1;
   }
@@ -25816,7 +25827,7 @@ class Component extends DCLogic {
     }
     const el = this.wrapRef.current;
     let dragging = false, lx = 0, ly = 0, dsx = 0, dsy = 0, moved = 0, closing = false, spent = false, czTap = false, aside = false;   // czTap: a press that may be a cloze look's way back (S3); aside: below
-    let mtap = -1;   // the node a touch the map took from a control was taken for (`_mapTouch`, XTAP), for its whole gesture
+    let mtap = -1;   // the node a touch the map took was taken for (`_mapTouch`, XTAP: moved onto a control or not), for its whole gesture
     const ptrs = new Map();
     let pinch = null;
     this._cancelGraphInput = () => {
@@ -26001,7 +26012,7 @@ class Component extends DCLogic {
           // the capstone, then Master the game, then a place"; practice-map-press.spec.ts, a session's deck shut by Esc).
           const pane = () => !spent && this.deckShown && !this._keepDrawer(), bare = pane();
           this._updateHover(e);
-          // A TOUCH THE MAP TOOK FROM A CONTROL PRESSES THE PLACE IT WAS TAKEN FOR (XTAP-R1, the reader of PR #542, M1; the
+          // A TOUCH THE MAP TOOK (`mtap`) PRESSES THE PLACE IT WAS TAKEN FOR (XTAP-R1, the reader of PR #542, M1; the
           // orchestrator's ruling, 16 Dec 2026). The pick at the lift reads the camera of that moment, and while the camera eases
           // (an arrival's, a stage's flight) the place moves from under a still finger (measured at 390x631: 66 px in 200 ms of
           // frames): the lift staged another place, or found none and took the bare map's step, closing the page and its roll,
