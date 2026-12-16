@@ -27261,3 +27261,54 @@ then a reload's snapshot that also completes blue.checkpoint and gives Thirty Fr
 challenge and the patch stay silent). Mutants, each alone, against a green run (test 3 red, tests 1-2 green): dev's code ->
 "a snapshot's coin: its beat, and nothing else spoken"; the snapshot guard dropped (everything announced) -> the same; the
 coin's card dropped -> "its Mat Coin card"; its event dropped -> "neural_coin_earned".
+
+## v1.403.0 — Over a running roll a resting mouse on a dealt move is sent the hover's pulse from where you stand; the pulses' clock and the star's light tightened (ROLLPULSE: U272 b, and the reader's Q1 and Q2 on PR #511; 16 Dec 2026)
+
+**What changed.** HOVER3 (v1.399.0) sent a dashed pulse from the main node to a node a resting mouse lights, and only where
+a press selects (`_pressSelects`), so over a running roll nothing was sent (ESC2: a press there leaves the roll). The owner's
+pick on U272 was (b): over a roll the pulse is sent too, to the moves the hand deals. Now `_rollPulseIdx` (app.src.jsx, under
+`_hoverLit`) answers, each frame where nothing is lit: a mouse (`m`), the clock running (not `paused`), the node under it one of
+the hand on the table (`optionIdxs`, never a second deal), not where you stand, on its orb as the frame draws it (`_hoverOn`, the
+pick's 28 px, now one helper shared with `_hoverLit`); in the seat's star box, the orb a press there picks (`p`). draw() sends the
+pulse along `_hoverPath(currentPos, …)`, with the hover's timing, cap and waker, and publishes `_lastRollPulse`. Nothing is lit,
+named or looked at, and nothing is selected; once the three pulses are spent, under reduced motion and in a window that lost focus,
+nothing is drawn across the hand (k -1, not the still way), so the map sleeps. No stored data.
+
+**The reader's Q1 and Q2 (PR #511).** Q1: the pulses' clock (`pt`) is carried on a jitter only while the last frame lit that node
+or sent it the roll's pulse (`lit` in `_updateHover`), so a mouse that rested unlit and then lights starts its pulses there, not
+from an old rest that had spent them. Q2: the star button's light tests the button's own square (half 14 px, 22 on a phone, as
+`_syncSeatStars` sizes it), not its label's whole box, so a star the camera carried from under a still mouse no longer leaves its
+pair lit over the label, where a press is the map's.
+
+**Pinned.** hover-lights.spec.ts: three journeys replace "the pulse: during a roll… sends none" (the dash from where you stand to
+a dealt move, nothing lit, gone on the leave; spent and under reduced motion nothing drawn; none to a node the hand does not deal
+though a way leads there). map-sleeps.spec.ts claim 16 ("rollpulse: …", production mode): three pulses woken by `hoverpulse`,
+nothing lit, nothing left drawn once spent, asleep, no wake after the leave. tests/hover_light.test.mjs: Q1, Q2 and the roll
+pulse's clauses on the app's own `_updateHover`, `_hoverLit` and `_rollPulseIdx` (the R3 test now publishes a frame's
+`_lastHoverLit` between moves, as draw() does).
+
+**Mutants** (scratch/practice-ux/rp/mutate-rp.py; the journeys' ones built into the bundle, each alone, against a clean run;
+the unit's in node):
+
+| mutant | red on |
+|---|---|
+| RP1 the roll's pulse off | hover-lights "a resting mouse…" ("the frame lit nothing and sent the roll's pulse"); map-sleeps claim 16 |
+| RP2 sent to any node under the mouse | hover-lights "none to a node the hand does not deal" (on what the frame published); the unit, "Z not dealt… none" |
+| RP3 the still way drawn once spent | hover-lights "after its three…" ("no still way drawn over the hand"); map-sleeps claim 16 ("nothing left drawn") |
+| RP4 the clock held ignored | the unit, "the clock held… none" |
+| RP5 the roll's pulse lights its node | hover-lights "a resting mouse…" ("the frame lit nothing and sent the roll's pulse") |
+| RP6 the seat's star box asks its own pair | the unit, "Y in X's star box…" |
+| RP7 no clock carried through the roll's pulse | the unit, "a jitter on it: its pulses' clock kept" |
+| RP8 any pointer, not only a mouse | the unit, "a touch over Z: none" |
+| Q1 the clock carried while unlit | the unit, "a jitter on the unlit node: a new clock" |
+| Q2 the star tested on its whole box | the unit, "the button 20 px off… nothing lit" |
+
+NOT KILLED, recorded in the spec's header: RP9, the pulse from the frame's main node (`drawFocus`) instead of where you
+stand: over a running roll they are the same node. Not read as pixels: RP2 along a way, since at the roll's framing the nodes a
+way leads to that the hand does not deal (the moves' landings) are all off screen (11 of 11, measured); the journey reads what
+the frame published.
+
+**Bytes.** Eager gzip, measured locally on clean app dirs with the same site: 398,348 B with dev v1.401.6's app (its own deploy log
+says 398,348 B), 398,508 B with this change at 1.403.0: **+160 B**, 1,492 B under the 400,000 B action line (the estimate was +350 B: the
+hand on the table, `optionIdxs`, replaced the draft's memoised second deal). neural.js raw 827,952 -> 828,405 B (+453). Deferred
+591,901 B, its ceiling, unchanged.
