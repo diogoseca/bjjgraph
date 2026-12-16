@@ -27269,9 +27269,10 @@ is like -1 and a win is +1, challenge me fi you think there's a better way to go
 setting to the user pls". No setting, no Settings row, no stored key, nothing synced. It replaces U267 a (7 Dec, v1.382.0: win
 chance only) and the Settings row U281 asked about.
 
-**What changed:** `NG_PQ_LOSS` → 1 (practice-queue.src.js). On dev it was 0 (win chance only, U267 a, v1.382.0); PRODUCTION
-(v1.363.0) runs 3 ("a loss counting as 3 wins", U229 c): 0 never reached it. So a production player moves 3 → 1 and a dev player
-0 → 1, in OPPOSITE directions (PR #532's reader, M2: the first measure took 0 for today's players). Checked in the code first: a
+**What changed:** `NG_PQ_LOSS` → 1 (practice-queue.src.js). On dev it was 0 (win chance only, U267 a, v1.382.0), and so it
+has been on production since 15 Dec (v1.401.5); production ran 3 before ("a loss counting as 3 wins", U229 c, v1.363.0). So
+every player moves 0 → 1, and a production player's past was dealt mostly at 3. (Corrected at v1.402.1: this entry first said
+production runs 3 and its players move 3 → 1, which stopped being true at the 15 Dec promotion; PR #532's re-check, M1.) Checked in the code first: a
 new thing's value is FLOW's `win − λ·loss` over a roll from standing (`ngFlowV0` / `ngFlowAdjointSteps`, read by
 `ngPqValueSteps`), and a roll still undecided at FLOW's horizon (`NG_FLOW_H`, 11 plies) counts 0. So λ 1 is exactly "a win +1,
 a loss −1, a roll that runs out 0". Read by `ngPracticeOrder` alone: the plan's new things and its More new cards (`deckValue`,
@@ -27285,8 +27286,9 @@ days of Master the game, 20 new things a day answered right, nothing due, their 
 (production's weight) or at λ 0 (dev's). FLOW's 11-ply roll after the plan's first 20, from standing (the plan's start) and two
 ground starts (half on each seat), in points. "Defence" is a set, not a verdict: picks on a bottom seat or a Defender deck.
 
-PRODUCTION, 3 → 1 (players with answers; production's planner differs beside the weight: a record with no answer, and More new
-cards, get My weak spots there until PLAN2, v1.398.0, so its new white belt is never dealt the λ 3 list, and More is not compared):
+FROM λ 3, 3 → 1, as measured (what production ran until 15 Dec, no longer any player's step: today's production player moves
+0 → 1, in the v1.402.1 entry; production's planner then differed beside the weight: a record with no answer, and More new
+cards, got My weak spots there until PLAN2, v1.398.0, so its new white belt was never dealt the λ 3 list, and More is not compared):
 - two weeks, gi: 16 of the first 20 change place, 12 are new things; defence 8 → 0. Standing win 78.81 → 79.07 (+0.268), loss
   7.01 → 7.15 (+0.141); closed guard +0.305 / +0.070; side control −0.011 / +0.385. No-gi: 16 / 8; defence 10 → 4; standing
   +0.123 / +0.085; closed guard +0.222 / +0.050; side control −0.011 / +0.159. What goes: escapes from under side control, the
@@ -27294,10 +27296,10 @@ cards, get My weak spots there until PLAN2, v1.398.0, so its new white belt is n
   high mount, back control and technical mount (no-gi: high mount, the mounted triangle, S mount);
 - six weeks, gi: 20 / 16; defence 10 → 0; standing +0.070 / +0.016; closed guard +0.142 / −0.012; side control +0.083 / +0.009.
   No-gi: 20 / 16; defence 11 → 4; standing +0.002 / +0.051; closed guard +0.032 / +0.010; side control +0.038 / +0.020.
-So for production mostly a little more winning and a little more losing: λ 3 bought less losing with less winning, and 1
-trades part of it back.
+So against λ 3 mostly a little more winning and a little more losing: λ 3 bought less losing with less winning, and 1 trades
+part of it back.
 
-DEV, 0 → 1 (players since 7 Dec, and every new white belt after the promotion):
+FROM λ 0, 0 → 1 (dev's players since 7 Dec, production's since 15 Dec, and every new white belt):
 - new white belt, gi: 16 / 4; defence 8 → 12. Standing win +0.046, loss −1.383; closed guard +0.150 / −1.192; side control
   +1.760 / −3.383. No-gi: 13 / 5; defence 8 → 8; standing −0.157 / −0.940; closed guard +0.025 / −0.991; side control +1.465 /
   −2.873. The escapes under side control (Elbow Escape to Guard, Shrimp Escape and the deck) come forward to places 5 to 8;
