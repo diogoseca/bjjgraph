@@ -27617,7 +27617,7 @@ R1's mutants were run against two clean runs of 7 of 7, X1 to X6 again on R1's c
 **Bytes.** Eager gzip, measured locally on clean app dirs with the same site, on dev v1.403.0 (e19843a46, #540 merged):
 398,543 B with dev's app, 398,756 B with this change at 1.403.1: **+213 B** (the seam's +111, the guard's +4, XTAP-R1's +98),
 1,244 B under the 400,000 B action line, +1,073 B since the baseline (cap 5,000). neural.js raw, as the census rebuild counts it
-(the app rows re-seeded last, after XTAP-R1): in the rows commit that follows. Deferred 591,893 B of its 591,901 B ceiling, unchanged by this change.
+(the app rows re-seeded last, after XTAP-R1, at c310aa105): 828,538 -> 829,212 B (+674). Deferred 591,893 B of its 591,901 B ceiling, unchanged by this change.
 
 **Runs, local and proportionate.** The new journey 4 of 4 (twice clean before the mutants, once at the end); the touch-sized tests of map-press-closes-page, card-close-gap, seat-star, practice-map-press and land-layers, 30 of 30; live-roll-drawer-press and hover-lights whole, 21 of 21; the two units that drive `_updateHover` (hover_light, ruleset_availability), 17 of 17. After CI's red, on dev v1.403.0 with the guard: X6 red at esc-leaves-roll's "before the
 map exists" at 390x631 with CI's own error, and that test 2 of 2 clean at both sizes; the journey 4 of 4, the touch subset 30 of 30,
