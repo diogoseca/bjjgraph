@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
-import { journey } from "../dsl";
+import { journey, lateSettingsGlide } from "../dsl";
 import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-auth-sdk";
 
 /**
@@ -26,6 +26,8 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  *  4. Flipped (the constant true, served by rewriting the built bundle): v1.259.1's Settings. Seven
  *     tabs for a signed-in player with the setting off, the row without the not-sent sentence, and On
  *     stores true. The rewrite must match exactly once, or the test fails naming it.
+ *  5. NOTIF284: the flipped case again with the Email press's glide held back 300 ms (a slow runner's late start, made certain):
+ *     `j.settingsAtRest()` waits for the press's glide, and On is pressed where it rests (its mutants are above the test).
  *
  * The same rules over the real app and Settings code, without a browser, are in
  * tests/settings_presentation.test.mjs (the U139 a and "flipped" tests), including a check that the
@@ -281,21 +283,23 @@ test("U139 a: a guest whose device stored the switch on gets no tab either", asy
   expect((await stored(page)).value, "and nothing stored changes").toBe(true);
 });
 
-test("flipped: with NG_DIGEST_LIVE true, a signed-in player's Settings are v1.259.1's", async ({ page }) => {
-  // Serve this build's own bundle with the one constant flipped. The pattern is the minified
-  // `NG_DIGEST_LIVE = false` that follows the tab list; it must match exactly once, or this test is
-  // about the shipped constant and would pass on nothing.
-  const swaps: number[] = [];
-  const j = await bootSignedIn(page, "digest-live-user", undefined, async (p) => {
-    await p.route(/\/app\/neural\.js(?:\?|$)/, async (route) => {
-      const res = await route.fetch();
-      const body = await res.text();
-      const re = /(\["shortcuts","Keyboard"\]\],)([\w$]+)=!1([,;])/g;
-      const n = (body.match(re) || []).length;
-      swaps.push(n);
-      await route.fulfill({ response: res, body: n === 1 ? body.replace(re, "$1$2=!0$3") : body });
-    });
+/** Serve this build's own bundle with the one constant flipped. The pattern is the minified `NG_DIGEST_LIVE = false` that follows
+ *  the tab list; it must match exactly once (each serving's count is pushed to `swaps`, and the tests assert [1]), or a test is about
+ *  the shipped constant and would pass on nothing. */
+async function serveDigestLive(p: Page, swaps: number[]) {
+  await p.route(/\/app\/neural\.js(?:\?|$)/, async (route) => {
+    const res = await route.fetch();
+    const body = await res.text();
+    const re = /(\["shortcuts","Keyboard"\]\],)([\w$]+)=!1([,;])/g;
+    const n = (body.match(re) || []).length;
+    swaps.push(n);
+    await route.fulfill({ response: res, body: n === 1 ? body.replace(re, "$1$2=!0$3") : body });
   });
+}
+
+test("flipped: with NG_DIGEST_LIVE true, a signed-in player's Settings are v1.259.1's", async ({ page }) => {
+  const swaps: number[] = [];
+  const j = await bootSignedIn(page, "digest-live-user", undefined, (p) => serveDigestLive(p, swaps));
   expect(swaps, "the bundle was served once, with the constant flipped exactly once").toEqual([1]);
   await openSettingsFromMenu(page, j);
   expect(await tabIds(page), "seven groups, setting off").toEqual(["app", "flashcards", "rolling", "reading", "modifiers", "notifications", "shortcuts"]);
@@ -307,4 +311,30 @@ test("flipped: with NG_DIGEST_LIVE true, a signed-in player's Settings are v1.25
   await expect(page.locator(ON)).toHaveText("On");
   await j.clickByMouse(ON, "On");
   expect((await stored(page)).value, "On stores true under the key the worker reads").toBe(true);
+});
+
+// NOTIF284 (16 Dec 2026): the test above went red once on e2e-full's slow shard 3 (39.2 min against ~20): "On is reachable by mouse
+// where it sits: centre (995,4015) is OUTSIDE the 1440x900 viewport". The Email press's glide had not started when
+// `j.settingsAtRest()`'s 150 ms stillness window passed (its first movement comes 98-134 ms after the press here), and 4015 is where
+// On sits with the panel unmoved. The app was right (it glides and arrives); the wait now holds a pending press first
+// (`settingsGlideDone`, e2e/dsl.ts). This test makes that slow start certain: the press's glide is held back 300 ms
+// (`lateSettingsGlide`) and On must still be pressed where it rests. MUTANTS, each alone, against a green run (the PR has the runs):
+// `settingsGlideDone` made a no-op (the old wait) -> red at "On is reachable by mouse where it sits: centre (995,4015) is OUTSIDE the
+// 1440x900 viewport", CI's own message; the app's `_settingsHold` renamed (settings-ui.src.js; the wait then reads nothing) -> the
+// same red; the app's press never gliding -> the test above red at that same On message (the wait does not hide an app fault), and
+// this one red earlier, at "the press's own glide was the one held back, once" (nothing glided, so nothing was held).
+test("NOTIF284: flipped, with the Email press's glide starting 300 ms late, On is still pressed where it rests", async ({ page }) => {
+  const swaps: number[] = [];
+  const j = await bootSignedIn(page, "digest-late-glide", undefined, async (p) => {
+    await serveDigestLive(p, swaps);
+    await lateSettingsGlide(p);
+  });
+  expect(swaps, "the bundle was served once, with the constant flipped exactly once").toEqual([1]);
+  await openSettingsFromMenu(page, j);
+  await page.evaluate(() => { (window as any).__lateGlideMs = 300; });
+  await j.clickByMouse("#ng-stab-notifications", "Notifications");
+  await j.settingsAtRest();
+  expect(await page.evaluate(() => (window as any).__lateGlides), "the press's own glide was the one held back, once").toBe(1);
+  await j.clickByMouse(ON, "On");
+  expect((await stored(page)).value, "On stores true").toBe(true);
 });

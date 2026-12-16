@@ -7850,7 +7850,17 @@ class Component extends DCLogic {
       for (const k of order) if (keys.has(k) && !s.keys.includes(k)) s.keys.push(k);
       s.required = s.keys.length;
       this._practiceRows(s);
-      this._paintGameplanProgress(s);
+      // A SESSION NOT DRAWN YET IS NOT PAINTED (PR #532, 16 Dec 2026; study-story.spec.ts:26 red on CI twice, 2 in 50): a press on
+      // Master the game makes the session, then appends the plan BEFORE drawing it (`openPlanSession`), and a session `engaged`
+      // as it opened came here and painted its progress into a page not there: `_paintPractice` read `s.goal.children` of
+      // undefined and threw, so `openPlanSession` never reached its own draw, and the press left Master the game open with
+      // nothing drawn (no corridor, no card) until a reload. Engaged as it opens: its first owed deck already shown in this page
+      // (`_deckState`, kept across sessions), or today's count moving under the plan's build (a press at the stroke of
+      // midnight, CI's second red). Now its opener draws it whole right after this append, as it does every session; a session
+      // on screen (its goal line drawn with its rows, `renderSession`) is painted as before, never rebuilt (P1-D, unit
+      // gameplan_runtime). Pinned by e2e/journeys/gameplan-learning-loop.spec.ts ("a deck shown and left, then owed"); its
+      // mutant, practice-append-undrawn (tests/artifacts/neural_app_mutants.mjs), is the guard taken out.
+      if (s.goal) this._paintGameplanProgress(s);
     }
     // a plan mounted while its value is pending: the open card as it was, for `_practiceTouched` (round 2's M1)
     if (s.plan.value && s.plan.value.status === "pending") s.valueFace ??= this._practiceFace(s);
