@@ -3,11 +3,11 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "4c1f277ab81d2109148eaa694be2610a41e5c082",
+   "git_head": "1bc8617d1f1069cd887ce50191a8fa05cf37dbf1",
    "inputs": {
-    "tree": "7520b641654f0d31e6c610d6b7a020d6bd9e6a27"
+    "tree": "c41114117423d52e506d1966a02168ec4c8567a8"
    },
-   "package_version": "1.403.3",
+   "package_version": "1.403.4",
    "rows_from": "neural/dist",
    "schema": "app-assets-rebuild-v2"
   },
@@ -105,7 +105,7 @@
    },
    "static/neural/app/neural.js": {
     "bytes": 829286,
-    "sha256": "c256ba1e618da9fe687e55128d94b314b197de5f83d1a1e9960fa808e92127bc",
+    "sha256": "11ac6a5bda41495f4df864fc68a833b9a3d4abc9eaeb0e4622687eca9539565c",
     "version_token": "normalised"
    },
    "static/neural/app/reader.js": {
@@ -121,8 +121,8 @@
     "sha256": "fdf760b6a9a136ef78ab78a8133e1b77e0a1d0376046c88c1b75502b45fad374"
    },
    "static/neural/app/settings-ui.js": {
-    "bytes": 30565,
-    "sha256": "fb519b55dcbbf519361c51fb4de2aa2d169707a99518a567e37178b9f6aa9fe5",
+    "bytes": 30662,
+    "sha256": "2e9b9ad5f934b5f1b09ca2238b3aa1498d5a0bd8b1996844cc4cde610ae6b6c1",
     "version_token": "normalised"
    }
   }
