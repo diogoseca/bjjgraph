@@ -27543,11 +27543,17 @@ carry the finger's own point; only its `click` carries the moved one. So the app
 moved out of `_updateHover` unchanged so the tap router, the hover and the new seam ask one function. `_mapTouch(e)` is true for a
 touch whose own point is the canvas (`elementFromPoint`) where `_pickAt` finds a node a press there selects (`_pressSelects`).
 attachInput's pointerdown asks it first: a moved touch it answers goes on to the map as a tap there would (the seat-star return and
-the overlay loop are skipped; the wrap captures the pointer, so the pointerup and the click come to the wrap). Measured: the ✕'s
-own click does not fire after the capture, so no click consumer was needed; `end`'s `_landTarget` return reads the pointerup's
-target, which the capture makes the wrap, so it needed no change either. Anywhere else the control keeps the browser's help: a near
+the overlay loop are skipped; the wrap captures the pointer, so the pointerup comes to the wrap). It said here that the ✕'s own
+click did not fire after the capture, so no click consumer was needed: WRONG AS A MECHANISM (corrected at XTAP2, v1.403.3, the
+reader's N3 on the re-check of PR #542): the browser still sends the click to the ✕, and what kept it from acting in that
+measurement was that the press had staged a place and replaced the card. XTAP-R1's X4 measured it firing, and XTAP2's N1 follows
+from it. `end`'s `_landTarget` return reads the pointerup's target, which the capture makes the wrap, so it needed no change. Anywhere else the control keeps the browser's help: a near
 miss of the ✕ on bare map, or over a running roll (where a press on the map leaves the roll), still hides the card and nothing else.
-A tap on the ✕ itself is the ✕'s, whatever is drawn under it. No stored data.
+A tap on the ✕ itself is the ✕'s, whatever is drawn under it. No stored data. ITS SCOPE IS WIDER THAN "A MOVED TOUCH" (stated at
+XTAP2, v1.403.3, the reader's N2): `_mapTouch` never asks the pointerdown's target, so every touch whose own point is the canvas
+over a node a press selects is taken the same way, an ordinary tap on a node too. Since XTAP-R1 that means its lift presses the node
+its pointerdown named, it never takes the bare map's step, and its touchstart stops at the wrap (nothing above the wrap listens
+for one: none in `neural/src`, none in `source/quartz`; rrweb listens in capture). The comments at `mtap` say so now.
 
 **CI's red at cc68f5395, and the guard.** Shard 2 failed one test, esc-leaves-roll's "before the map exists, a press on it and Esc
 do nothing" at 390x631: the canvas takes a press before ingest, the touch's own point is the canvas, and `_pickAt` read
@@ -27626,3 +27632,45 @@ reading-meter.spec.ts): reading-meter whole 24 of 24 on this bundle (it taps at 
 (25193f126) move only their provenance, the head and the inputs tree, no bundle row. XTAP-R1, on the same base: the spec 7 of 7
 twice before the mutants; X1 to X9, X78 and X48 as above; esc-leaves-roll's "before the map exists" 2 of 2; the touch subset 30 of
 30; live-roll-drawer-press and hover-lights 21 of 21; the units 17 of 17. CI runs the whole suite.
+
+## v1.403.3 — One tap, one thing: a press the map consumes at its pointerdown leaves a touch beside the question card's ✕ to the ✕ (XTAP2: the reader's N1, N2 and N3 on the re-check of PR #542; the orchestrator's ruling; 16 Dec 2026)
+
+**The fault (N1).** XTAP (v1.403.1) gave the map a touch the browser moved onto the ✕ when the finger's own point picks a node a
+press selects. The capture does not stop the ✕'s click (N3, below): the browser still sends it, and only a press that replaces the
+card keeps it from acting. Three presses on the map are consumed at attachInput's pointerdown and never reach the router, so nothing
+replaced the card and one tap did two things: during a phone's look ("Show on the map", `_lookAutoPaused`) it ended the look and
+resumed the roll AND hid the card (which declines the question); during a cloze's look (`_czLookOn`) it brought the drawer back AND
+hid the card; with a phone's drawer open over a held page (the reader's "not checked") it shut the drawer AND hid the card. Before
+XTAP only the ✕ acted. Measured at 390x631 before the fix: the ✕ is up and takes a touch at its centre during both looks and under
+the open drawer, and the point 5 px right of it is the canvas in all three. Only the shown place selects during a phone's look
+(over a live roll); every place selects during a cloze's look on a staged board and under the drawer over a held page (over a live
+roll none does, so the cloze's case is reachable on a staged board only, and the drawer's over a held page only).
+
+**The change (app.src.jsx).** `_mapTouch` returns -1 while such a press is pending: `this._lookAutoPaused || this._czLookOn() ||
+this.deckShown && !this.sbOffset()` (the last is the test attachInput's pointerdown makes for the drawer's own `shown`). The ✕ then
+keeps the touch, as before XTAP. No stored data. N2 and N3 corrected at the code (`_mapTouch`'s comment, the two comments at `mtap`)
+and in v1.403.1's entry above.
+
+**Pinned** (each at 390x631 touch, a place drawn 5 px right of the ✕ by `place()`, each premise asserting the browser gave the
+touch to the ✕ and that a press at that place selects it, so only the guard keeps the map from taking it): last-rolls-places'
+"a place beside the question card's ✕ during the look…" (the ✕ fired, nothing staged, no `look_ended`, the clock still held by
+the look); map-cloze-look's "…during a cloze's look on a staged board…" (the ✕ fired, nothing staged, the look still on, the drawer
+shut); touch-beside-control's "with a phone's drawer open over a held page…" (the ✕ fired, nothing staged, the drawer still open).
+`place()`, `boxes()` and `tapAt()` moved from touch-beside-control.spec.ts to `e2e/beside-x.ts` so the three specs press the same
+point the same way (`place()` takes an `only` list for the look's shown place).
+
+**Mutants** (scratch/practice-ux/xtap2/mutate-xt2.py; each built into the bundle alone, against the three tests 3 of 3 clean):
+
+| mutant | red on |
+|---|---|
+| X10 the look's half of the guard dropped | last-rolls-places' test: `look_ended` 1 (the look ended, and the ✕ fired too) |
+| X11 the cloze's half dropped | map-cloze-look's test: the look off, the drawer back (and the ✕ fired too) |
+| X12 the drawer's half dropped | touch-beside-control's test: the drawer shut (and the ✕ fired too) |
+| X1012 the whole guard: v1.403.1's code | all three |
+
+**Bytes.** Eager gzip on clean app dirs: 398,756 B (dev v1.403.1) -> 398,770 B, **+14 B**, 1,230 B under the 400,000 B action
+line, +1,087 B since the baseline (cap 5,000). Deferred unchanged, 591,893 B of 591,901 B.
+
+**Runs, local and proportionate.** The three tests 3 of 3; touch-beside-control whole 8 of 8; last-rolls-places and map-cloze-look
+whole (they host two of the tests, and every press in their phone halves passes `_mapTouch`) 46 of 46; the mutants above. CI runs
+the whole suite.
