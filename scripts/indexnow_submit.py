@@ -44,6 +44,10 @@ WHAT A RUN CHECKS, IN ORDER. Each check prints a line; a failure prints `FAIL <C
            followed: urllib would replay a POST as a body-less GET). The job runs after the site is live, so a
            failure blocks nothing and rolls nothing back; it turns the run red, and the next deploy's base reaches
            back past it. `--dry-run` prints what it would submit and posts nothing.
+           A 403 `UserForbiddedToAccessSite` after KEY_URL passed means the engine refuses this key for the site,
+           not that the file is wrong: v1.403.2 (KEYROT) rotated the key once for exactly that, and
+           scripts/_indexnow.py says what to check before rotating again. The job stays red on it, deliberately:
+           a green run would move the next deploy's base past the refused pages, and they would never be sent.
 
 RETRIES. The runs API, the sitemap and the POST retry a network error, a 429 and a 5xx up to --retries times with
 exponential backoff (--retry-wait, doubling), then fail with one `FAIL <CHECK>` line naming the last answer: never a
