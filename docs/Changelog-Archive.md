@@ -27527,3 +27527,5 @@ the frame published.
 PR #532): 398,352 B with dev's app (its own entry says the same), 398,543 B with this change: **+191 B**, 1,457 B under the
 400,000 B action line, +860 B since the baseline (cap 5,000). neural.js raw, as the census rebuild counts it (the app rows re-seeded
 last, at the sync's merge 7da99d315): 828,050 -> 828,538 B (+488). Deferred 591,893 B of its 591,901 B ceiling, unchanged by this change.
+Synced again onto dev v1.402.1 (73b206d29, PR #541, a comment in practice-queue.src.js): the same 398,543 B and 828,538 B, the app
+rows re-seeded last at that merge (02d1152ec); hover-lights 18 / 18 and map-sleeps' pulse claims 6 / 6 again.
