@@ -27387,3 +27387,32 @@ practice-tap-plan 42 passed, 1 skipped by its own rule (390x631 "after 100 decks
 gameplan_stats_repaint, belt_avatar, study_uncounted, study_no_coins, agent_discovery, corpus_census and deploy_gate 131 / 131.
 Payload: deferred raw 591,893 B of dev's 591,901 B ceiling (gameplan.js 80,764 -> 80,756 B, the two sentences, the only app row
 this PR moves); eager gzip 398,348 B, dev's own level (no eager file changed here). No ceiling moved.
+
+**Shard 4's red at 363c8d490, an app fault found and fixed** (16 Dec 2026; the orchestrator's order: classify by a cross, say
+app or timing, fix what it is on this branch). study-story.spec.ts:26 failed at its third `openCorridor` (after the reload): 30 s,
+`[data-practice-page] .ng-corridor` 0 of 1, the drawer on Explore's list with no practice card. It is not this PR's: the cross
+under the lock gave this branch's gameplan.js 20 / 20 and dev's own (sha adfd7c6e) 20 / 20, 4x CPU 5 / 5; the last 40 e2e-full
+runs held 1 earlier red of it in 49 attempts, a5bd18505 (#535's run, `NG_PQ_LOSS` 0, before #534), the same assertion at the
+second `openCorridor`. Not reproduced plainly in 101 local runs (x40 and x16 at 4 workers, 4x CPU too, an instrumented copy).
+The lead was in the page: the second red's press fell at 00:00:00.3Z, the CI browser's local midnight, and its slab read
+"0 answered today". An uncommitted copy of the test whose page Date strikes midnight X s in (X 2-20 s) went red 3 / 36 on this
+branch and, at X 12-15 s, 1 / 12 on dev's gameplan.js; every red traced `_goalPress` > `openPlanSession` > the session made and
+the 3 s frame armed, then no `renderSession`, no `applyDeckVisibility`, and a page error: `TypeError: Cannot read properties of
+undefined (reading 'children')` at `_paintPractice` < `_paintGameplanProgress` < `_practiceAppend` < `openPlanSession`.
+THE FAULT (dev's app.src.jsx): a press makes the session and appends the plan BEFORE drawing it; a session `engaged` as it
+opened (its first owed deck already shown in this page, `_deckState`, kept across sessions; or today's count moving under the
+plan's build, the midnight press) took the append's in-place branch, which painted progress into a page not there, threw, and so
+never reached `openPlanSession`'s own draw: Master the game open with nothing drawn until a reload. A player meets it by showing
+a card and leaving, then pressing Master the game while that deck is the day's first debt, or by pressing at midnight.
+THE FIX: that branch paints only a session whose page is drawn (`if (s.goal)`); a session not drawn yet is drawn by its opener
+right after, as every session is. The first form (draw it whole there, `renderSession`) broke three units that pin "an engaged
+surface is never rebuilt" (gameplan_runtime P1-C and P1-D, gameplan_study_host_app's active queue): their sessions are not drawn,
+and the plan's landing must not rebuild a page under the player; the guard keeps that, 105 / 105 on those files and 2,259 /
+2,259 units. PIN: gameplan-learning-loop.spec.ts "a deck shown and left, then owed: Master the game opened again draws its page"
+(a card of the open deck shown, the session ended by the drawer shut and opened, that deck made the oldest debt, the press: the
+page, its corridor, no page error); two earlier drafts of it failed at their own preconditions (Again advances the card; the
+seeded deck was not the open one), read by a probe of `_deckState`. MUTANT practice-append-undrawn (neural_app_mutants.mjs, the
+guard taken out) killed at "Master the game draws its page" against a green baseline. On the merge with dev cfc47d49b (PR #539,
+spec only): the pin 3 / 3, the midnight copy 12 / 12 (it was 4 / 48 red before the fix), study-story 2 / 2, gameplan-learning-loop
+12 / 12, master-list, practice-page, practice-order, practice-landing-press, practice-card-first and corridor-reach
+139 / 139. Payload: eager gzip 398,352 B (+4 B, the guard), deferred raw 591,893 B of 591,901 B. No ceiling moved.
