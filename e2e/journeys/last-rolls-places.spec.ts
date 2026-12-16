@@ -1,5 +1,6 @@
 import { expect, test, type Page } from "@playwright/test"
 import { journey, recordDiff, masterListSeam, foldPractice } from "../dsl"
+import { boxes, place, tapAt } from "../beside-x"
 
 /**
  * LAST ROLLS IS THE PLACES YOU WENT THROUGH (L3, v1.293.0).
@@ -1069,5 +1070,25 @@ test.describe("on a phone, Show on the map is a look: the hold and every way it 
     expect((await state(page)).paused, "a pan of the map does not start a clock the look never held").toBe(true)
     expect((await beats(page, "look_held")).length, "the look took nothing").toBe(0)
     expect((await state(page)).look).toBe(false)
+  })
+
+  // XTAP2 (the reader's N1 on PR #542's re-check; Cobbler's ruling, 16 Dec 2026): the map's press during the look ends it AND NOTHING
+  // ELSE (consumed at its pointerdown, so it never reaches the router and nothing replaces the card); a touch beside the ✕ that the
+  // map took was that press, and the browser's click still reached the ✕: one tap ended the look and hid the card. Only the shown
+  // place selects during the look (`_pressSelects`), so it is the place drawn there. Mutant X10 (the look's half of `_mapTouch`'s
+  // guard dropped) → this test (the look ended, the roll resumed). The drawer's half is in touch-beside-control.spec.ts
+  test("a place beside the question card's ✕ during the look leaves the touch to the ✕ (XTAP2): the card goes, the look and its hold stay", async ({ page }) => {
+    const { j } = await looking(page)
+    const sh = await page.evaluate(() => { const s = (window as W).__neural._shownNode(); return s ? [s.idx, s.pi].filter((i: number) => i >= 0) as number[] : null })
+    expect(sh, "premise: the look names its place").not.toBeNull()
+    const B = await boxes(page), p = { x: B.x.r + 5, y: B.x.t + (B.x.b - B.x.t) / 2 }
+    const n = await place(page, p, "canvas", false, 0, sh)
+    expect(n, "premise: the shown place drawn 5 px right of the ✕, the canvas owning that point").not.toBeNull()
+    expect(await page.evaluate((i) => (window as W).__neural._pressSelects(i), n!.idx), "premise: a press there selects it (the shown place), so only the look keeps the map from taking the touch").toBe(true)
+    const t = await tapAt(page, j, p)
+    test.info().annotations.push({ type: "measured", description: JSON.stringify({ p, node: n!.id, down: t.down, beats: t.beats }) })
+    expect(t.down && t.down.x && t.down.type === "touch", `premise: the browser gave the touch to the ✕ (${JSON.stringify(t.down)})`).toBe(true)
+    expect([t.xBeat, t.staged, (await beats(page, "look_ended")).length], "the ✕ fired (the card off), nothing staged, and the look did not end").toEqual([true, false, 0])
+    expect(await state(page), "the clock still held by the look: one tap, one thing").toMatchObject({ paused: true, look: true, drawer: false })
   })
 })
