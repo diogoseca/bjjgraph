@@ -27549,6 +27549,14 @@ target, which the capture makes the wrap, so it needed no change either. Anywher
 miss of the ✕ on bare map, or over a running roll (where a press on the map leaves the roll), still hides the card and nothing else.
 A tap on the ✕ itself is the ✕'s, whatever is drawn under it. No stored data.
 
+**CI's red at cc68f5395, and the guard.** Shard 2 failed one test, esc-leaves-roll's "before the map exists, a press on it and Esc
+do nothing" at 390x631: the canvas takes a press before ingest, the touch's own point is the canvas, and `_pickAt` read
+`this.cam.vw` with no camera yet ("Cannot read properties of undefined (reading 'vw')"). An app fault of this change, not timing:
+deterministic for any touch on the canvas before the map's data lands. `_mapTouch` now returns false without a camera or nodes,
+the same guard `_updateHover` has always had. Missed locally because the per-file spec survey took the specs that press near the
+question card; `attachInput`'s pointerdown is reached by every press, and five journeys press before the map exists (esc-leaves-roll,
+early-presses, belt-sheet, legal-pages, coldstart-spine; only esc-leaves-roll presses the canvas itself there).
+
 **The census (390x631, a held page, every control in the wrap).** The seam covers the controls whose pointerdown reaches the wrap:
 the question card (its ✕ and its answer), the hand's ✕, the seat star, the dock, the reader's game part. It does not reach the
 reader ARTICLE's own controls: the reader's root stops every pointerdown from the article (`reader.src.js`, the `listen(this.root,

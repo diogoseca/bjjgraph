@@ -25733,7 +25733,9 @@ class Component extends DCLogic {
   // help: a near miss of the ✕ on bare map, or over a roll (where a press on the map leaves it), still hides the card and
   // closes nothing else. A mouse and a pen are never moved, so never asked.
   _mapTouch(e) {
-    if (e.pointerType !== "touch" || document.elementFromPoint(e.clientX, e.clientY) !== this.canvas) return false;
+    // before the map exists (the canvas takes a press before ingest) there is no camera to pick with: no map touch, as the
+    // hover's own guard says (XTAP's CI red, esc-leaves-roll's "before the map exists" at 390x631: `_pickAt` read `cam.vw`)
+    if (e.pointerType !== "touch" || !this.cam || !this.nodes || document.elementFromPoint(e.clientX, e.clientY) !== this.canvas) return false;
     const i = this._pickAt(e.clientX, e.clientY)[0];
     return i >= 0 && this._pressSelects(i);
   }
