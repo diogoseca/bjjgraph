@@ -3,11 +3,11 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "bb3e4dea0f3f9bf843fab98d69b8721d0ea86d7c",
+   "git_head": "db38c34b621c4c422351076af090fd64abd5fdc8",
    "inputs": {
-    "tree": "2dbb6a044cca046395c5bd834cf3f1cd52bca5f3"
+    "tree": "7577572312906ea29b7572c4deda42eea92be661"
    },
-   "package_version": "1.402.0",
+   "package_version": "1.402.1",
    "rows_from": "neural/dist",
    "schema": "app-assets-rebuild-v2"
   },
