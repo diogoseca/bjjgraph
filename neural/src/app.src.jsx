@@ -25642,7 +25642,11 @@ class Component extends DCLogic {
     // itself. Never the tap's pointerup: the wrap holds the pointer captured then, so its target is the wrap (attachInput).
     if (!this._graphInputOn() || e.type === "pointermove" && e.target !== this.canvas && !e.target.closest?.("[data-seat-star]")) { this._hover = null; return; }
     if (!this.cam || !this.nodes) return;
-    const rect = this.canvas.getBoundingClientRect(), lit = (j) => this._lastHoverLit === j || this._lastRollPulse === j;
+    const rect = this.canvas.getBoundingClientRect(), lit = (j) => this._lastHoverLit === j || this._lastRollPulse === j,
+      // ...and kept for the node it was for (the reader's M1 of PR #540): a box's hover pulses its pair when lit, but over a roll
+      // its press pick `p`, so the old hover was on `j` by its `idx` or by its box's `p`; leaving the box on that orb, or coming
+      // back into it, keeps the clock too
+      was = (j) => { const o = this._hover; return o && o.pt != null && (o.idx === j || o.star && o.p === j) && lit(j) ? o.pt : this.now; };
     let star = null;
     if (e.type === "pointermove") {
       const x = e.clientX - rect.left, y = e.clientY - rect.top;
@@ -25656,7 +25660,7 @@ class Component extends DCLogic {
       // reader's Q1 of PR #511: a mouse that rested unlit, then lit, starts its pulses from the light, not from the old rest, which
       // had spent them). `orb` passes on only from a MOUSE's hover (a touch tap writes one too: R1's sub-case). `p` (below): the
       // node a press here selects, which the light must agree with (`_hoverLit`)
-      if (star) star = { idx: star.idx, t: this.now, m: e.pointerType == "mouse", x, y, s: this._pressSelects(star.idx), star: 1, orb: h && h.idx === star.idx && h.orb && h.m ? 1 : 0, pt: h && h.idx === star.idx && h.pt != null && lit(star.idx) ? h.pt : this.now };
+      if (star) star = { idx: star.idx, t: this.now, m: e.pointerType == "mouse", x, y, s: this._pressSelects(star.idx), star: 1, orb: h && h.idx === star.idx && h.orb && h.m ? 1 : 0, pt: was(star.idx) };
       if (star && e.target !== this.canvas) { star.p = star.idx; star.btn = 1; this._hover = star; return; }   // on the star's own button: a press there is the pair's own
     }
     const scale = this.W / this.cam.vw;
@@ -25695,11 +25699,10 @@ class Component extends DCLogic {
     // (HOVER7, the reader's R1: in the box a press picks again, on its pointerup, with no box: the nearest orb in the 28 px, or
     // none. That pick rides on the box's hover as `p`, and the pair is lit only where it is the pair: a node is lit only where a
     // press would select it)
-    if (star && (star.orb || !onOrb || !this._pressSelects(best))) { star.p = best; this._hover = star; return; }
+    if (star && (star.orb || !onOrb || !this._pressSelects(best))) { star.p = best; if (best >= 0 && this._lastRollPulse === best) star.pt = was(best); this._hover = star; return; }
     // (`m`, `x`, `y`: a MOUSE's rest, and where on the map it rests; `s`: a press there selected it when it came to rest. All
     // read by the hover's light, `_hoverLit`)
-    const h0 = this._hover;
-    this._hover = best >= 0 ? { idx: best, t: this.now, m: e.pointerType == "mouse", x: e.clientX - rect.left, y: e.clientY - rect.top, s: this._pressSelects(best), orb: 1, pt: h0 && h0.idx === best && h0.pt != null && lit(best) ? h0.pt : this.now } : null;
+    this._hover = best >= 0 ? { idx: best, t: this.now, m: e.pointerType == "mouse", x: e.clientX - rect.left, y: e.clientY - rect.top, s: this._pressSelects(best), orb: 1, pt: was(best) } : null;
   }
   // WHERE A PRESS ON THE MAP SELECTS (ESC2, and PR #513's M2, merged at v1.395.0): never beside a drawer that keeps (a session's
   // deck, a checkpoint, a list run: `_keepDrawer`); else free roam and a reference page; the place the drawer showed, either
