@@ -27269,9 +27269,10 @@ is like -1 and a win is +1, challenge me fi you think there's a better way to go
 setting to the user pls". No setting, no Settings row, no stored key, nothing synced. It replaces U267 a (7 Dec, v1.382.0: win
 chance only) and the Settings row U281 asked about.
 
-**What changed:** `NG_PQ_LOSS` → 1 (practice-queue.src.js). On dev it was 0 (win chance only, U267 a, v1.382.0); PRODUCTION
-(v1.363.0) runs 3 ("a loss counting as 3 wins", U229 c): 0 never reached it. So a production player moves 3 → 1 and a dev player
-0 → 1, in OPPOSITE directions (PR #532's reader, M2: the first measure took 0 for today's players). Checked in the code first: a
+**What changed:** `NG_PQ_LOSS` → 1 (practice-queue.src.js). On dev it was 0 (win chance only, U267 a, v1.382.0), and so it
+has been on production since 15 Dec (v1.401.5); production ran 3 before ("a loss counting as 3 wins", U229 c, v1.363.0). So
+every player moves 0 → 1, and a production player's past was dealt mostly at 3. (Corrected at v1.402.1: this entry first said
+production runs 3 and its players move 3 → 1, which stopped being true at the 15 Dec promotion; PR #532's re-check, M1.) Checked in the code first: a
 new thing's value is FLOW's `win − λ·loss` over a roll from standing (`ngFlowV0` / `ngFlowAdjointSteps`, read by
 `ngPqValueSteps`), and a roll still undecided at FLOW's horizon (`NG_FLOW_H`, 11 plies) counts 0. So λ 1 is exactly "a win +1,
 a loss −1, a roll that runs out 0". Read by `ngPracticeOrder` alone: the plan's new things and its More new cards (`deckValue`,
@@ -27285,8 +27286,9 @@ days of Master the game, 20 new things a day answered right, nothing due, their 
 (production's weight) or at λ 0 (dev's). FLOW's 11-ply roll after the plan's first 20, from standing (the plan's start) and two
 ground starts (half on each seat), in points. "Defence" is a set, not a verdict: picks on a bottom seat or a Defender deck.
 
-PRODUCTION, 3 → 1 (players with answers; production's planner differs beside the weight: a record with no answer, and More new
-cards, get My weak spots there until PLAN2, v1.398.0, so its new white belt is never dealt the λ 3 list, and More is not compared):
+FROM λ 3, 3 → 1, as measured (what production ran until 15 Dec, no longer any player's step: today's production player moves
+0 → 1, in the v1.402.1 entry; production's planner then differed beside the weight: a record with no answer, and More new
+cards, got My weak spots there until PLAN2, v1.398.0, so its new white belt was never dealt the λ 3 list, and More is not compared):
 - two weeks, gi: 16 of the first 20 change place, 12 are new things; defence 8 → 0. Standing win 78.81 → 79.07 (+0.268), loss
   7.01 → 7.15 (+0.141); closed guard +0.305 / +0.070; side control −0.011 / +0.385. No-gi: 16 / 8; defence 10 → 4; standing
   +0.123 / +0.085; closed guard +0.222 / +0.050; side control −0.011 / +0.159. What goes: escapes from under side control, the
@@ -27294,10 +27296,10 @@ cards, get My weak spots there until PLAN2, v1.398.0, so its new white belt is n
   high mount, back control and technical mount (no-gi: high mount, the mounted triangle, S mount);
 - six weeks, gi: 20 / 16; defence 10 → 0; standing +0.070 / +0.016; closed guard +0.142 / −0.012; side control +0.083 / +0.009.
   No-gi: 20 / 16; defence 11 → 4; standing +0.002 / +0.051; closed guard +0.032 / +0.010; side control +0.038 / +0.020.
-So for production mostly a little more winning and a little more losing: λ 3 bought less losing with less winning, and 1
-trades part of it back.
+So against λ 3 mostly a little more winning and a little more losing: λ 3 bought less losing with less winning, and 1 trades
+part of it back.
 
-DEV, 0 → 1 (players since 7 Dec, and every new white belt after the promotion):
+FROM λ 0, 0 → 1 (dev's players since 7 Dec, production's since 15 Dec, and every new white belt):
 - new white belt, gi: 16 / 4; defence 8 → 12. Standing win +0.046, loss −1.383; closed guard +0.150 / −1.192; side control
   +1.760 / −3.383. No-gi: 13 / 5; defence 8 → 8; standing −0.157 / −0.940; closed guard +0.025 / −0.991; side control +1.465 /
   −2.873. The escapes under side control (Elbow Escape to Guard, Shrimp Escape and the deck) come forward to places 5 to 8;
@@ -27416,3 +27418,46 @@ guard taken out) killed at "Master the game draws its page" against a green base
 spec only): the pin 3 / 3, the midnight copy 12 / 12 (it was 4 / 48 red before the fix), study-story 2 / 2, gameplan-learning-loop
 12 / 12, master-list, practice-page, practice-order, practice-landing-press, practice-card-first and corridor-reach
 139 / 139. Payload: eager gzip 398,352 B (+4 B, the guard), deferred raw 591,893 B of 591,901 B. No ceiling moved.
+
+## v1.402.1 — LOSS4's words say what production runs, 0 since 15 Dec, and its pin checks the plan (LOSS5; PR #532's re-check)
+
+**M1, wording only (no app byte moves).** Production was promoted to v1.401.5 on 15 Dec: `NG_PQ_LOSS` 0, PLAN2's value order for
+More and for records with no answer, and no loss words. The v1.402.0 entry, the constant's comment (practice-queue.src.js), the
+measure script's header and its JSON note still said production runs 3 and its players move 3 → 1. All four now say what LOSS4
+moves from production's real base, 0 → 1, for a player whose past was dealt mostly at 3. The v1.402.0 entry is corrected in
+place and marked so. `_loss4_measure.mjs --write` reproduces tests/artifacts/loss4_measure.json byte for byte with the new note,
+so no number moved. The figures are the λ 0 → 1 columns of the `past λ3` players (FLOW's 11-ply roll after the plan's first
+20, in points; "defence" counts picks on a bottom seat or a Defender deck):
+- two weeks, gi: 4 of the first 20 change place, 2 are new; defence 0 → 0; standing win −0.014, loss −0.016; closed guard
+  −0.014 / −0.009; side control −0.014 / −0.009. No-gi: 4 / 4; defence 0 → 4; standing +0.021 / −0.031; closed guard
+  +0.139 / −0.077; side control +0.031 / −0.028;
+- six weeks, gi: 8 / 0, the same 20 in a new order, so every roll is unchanged (exactly 0); defence 0 → 0. No-gi: 8 / 4;
+  defence 0 → 4; standing −0.015 / +0.000; closed guard −0.021 / +0.001; side control −0.001 / −0.003;
+- More new cards, first 10 decks: 5 to 8 change place, 2 or 3 are new;
+- a new white belt: the v1.402.0 entry's "from λ 0" figures (gi 16 / 4, defence 8 → 12; no-gi 13 / 5, defence 8 → 8).
+
+So for today's production players the promotion moves a few places: defence picks stay the same in gi, no-gi gains 4, and no
+start moves by more than a fifth of a point. The gi two-week fall in defence picks (8 → 0) that the v1.402.0 entry put on this
+change shipped with v1.401.5.
+
+**L1, recorded.** The fault v1.402.0 fixed (`_practiceAppend` painting a session not drawn yet) has been live since v1.300.1
+(24 Nov) and is on production v1.401.5. The next promotion fixes it.
+
+**L3, the pin checks the plan.** gameplan-learning-loop.spec.ts "a deck shown and left, then owed" now also asserts that the
+session holds its plan and that the page lays the plan's rows. A new mutant, practice-append-undrawn-bare
+(neural_app_mutants.mjs), makes a session engaged and not drawn yet return before the append. That is the wrong fix that still
+draws a page and its corridor; it is killed at "the session holds the plan". practice-append-undrawn is still killed at "Master
+the game draws its page".
+
+**L2, a ruling, no code here.** A card left face up in an earlier session marks a new Master the game session engaged
+(`_deckState` outlives sessions), so it keeps the oldest-first queue and the priced plan never replaces it. Midnight during the
+plan's build does the same through today's count. The options and the planner's pick ("engaged" read from this session only,
+both readers together) are in the planner's report, for a later PR.
+
+**Proved:**
+- the pin 3 / 3; gameplan-learning-loop 12 / 12; both mutants killed against a green baseline;
+- units 2,259 / 2,259. One earlier run had 1 red and 15 tests never registered. My own rebuild, in the same worktree under the
+  lock, deleted the served payload while rating.test.mjs was reading it at module load: `ENOENT`, so `FIX` stayed in its
+  temporal dead zone. The rerun, on a quiet tree, was green;
+- payload gate rc 0: eager gzip 398,352 B, deferred 591,893 / 591,901 B;
+- the re-seed moves only the version and the head: the build strips the comment, so no bundle row moves. No ceiling moved.
