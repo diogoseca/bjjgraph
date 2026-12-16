@@ -27529,3 +27529,38 @@ PR #532): 398,352 B with dev's app (its own entry says the same), 398,543 B with
 last, at the sync's merge 7da99d315): 828,050 -> 828,538 B (+488). Deferred 591,893 B of its 591,901 B ceiling, unchanged by this change.
 Synced again onto dev v1.402.1 (73b206d29, PR #541, a comment in practice-queue.src.js): the same 398,543 B and 828,538 B, the app
 rows re-seeded last at that merge (02d1152ec); hover-lights 18 / 18 and map-sleeps' pulse claims 6 / 6 again.
+
+## v1.403.2 — The IndexNow key is rotated: Bing refused the old one for the site although it answered at the root (KEYROT; INDEXNOW403's plan, 16 Dec 2026)
+
+**The fault.** The first production run of scripts/indexnow_submit.py (run 49645870631, v1.401.5, 15 Dec 2026) failed its
+`indexnow` job on all three attempts (21:14, 21:27 and 16 Dec 06:36 UTC), identically: KEY_URL `https://bjjgraph.org/<key>.txt`
+200 with the key on the first try, BASE c92a80bc6 (run 47746508955), 4,547 sitemap URLs, 481 changed pages, then
+`www.bing.com/indexnow` answered 403 `UserForbiddedToAccessSite`, "Please verify the site using the key and try again".
+
+**What was ruled out, by GETs only (nothing was submitted from a seat).** The root key file answered 200,
+`text/plain; charset=utf-8`, exactly 32 bytes (no newline, no BOM), no redirect and no challenge (`cf-mitigated` absent) as
+the script's agent, two bingbot strings, YandexBot, a browser, curl and no agent; robots.txt allows the path; www has no DNS
+record and nothing names it; http 301s to the https keyLocation; the body is the protocol's `{host, key, keyLocation, urlList}`
+on the same https apex; 481 URLs is far under the 10,000 limit; the deploy job ended 21:12:53 and the ping ran 21:13:50.
+
+**The cause, most likely.** The key was committed in Dec 2025 under /static/ only, and the old action (bojieyang/indexnow-action)
+pinged Bing with it on every production deploy while its root location answered the 404 page, refused 403 and ignored (proven
+back to run 37591783268, 7 Oct 2026). Bing holds that failed verification against the key. Two public sites with the same
+history and the same 403 body were accepted after a new key (nykon1293.github.io PR #27, 13 Oct; coast-and-marsh PR #28,
+27 Nov; their later runs read bing.com HTTP 200). Not excluded: the site's Bing Webmaster Tools verification, and what
+Cloudflare answers Bing's own fetches (Microsoft's ASN 8075); both are the owner's dashboards.
+
+**The change.** One file: the old `source/quartz/static/<key>.txt` removed (so it leaves the root and /static/ alike) and a
+new random 32-hex `<key>.txt` committed in its place, the body exactly the key with no newline, as before.
+regenerate_agent_discovery.py publishes it at the root through scripts/_indexnow.py's `key_file()`, which every consumer
+uses. Survey, all tracked files: the old name appeared in 1 (the key file itself) and appears in 0; the new name appears
+in 1. No script, workflow, header, redirect, census row or spec names a key. The static-file count is unchanged
+(one file for one). The post-mortem sits at the code, in scripts/_indexnow.py and indexnow_submit.py's SUBMIT note.
+
+**Kept red on purpose.** The job still fails the run on a refusal. A warning would make the run successful, `--base auto`
+would then start the next submission after it, and the refused pages would never be sent. Nothing automated reads the run's
+conclusion, and the weekly promotion runbook already treats a red `indexnow` job as a follow-up, not a rollback.
+
+**Proof.** On dev, deploy-dev.yaml's `--check-key-only` step proves the new key answers 200 at the preview's root.
+Whether Bing accepts it can only be read from the next production run's `indexnow` job; nothing is submitted before that.
+If Bing refuses a key that has answered at the root since its first ping, do not rotate again: check the verification first.
