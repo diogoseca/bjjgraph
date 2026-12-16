@@ -25,6 +25,22 @@ import { journey } from "../dsl"
  *   X5 the finger's own point not asked (`elementFromPoint`)                  → "a tap on the ✕ itself…"
  *   X6 the no-map guard dropped (`!this.cam || !this.nodes`)               → not this file: esc-leaves-roll's "before the map
  *                                                                              exists…" at 390x631 (CI's red at cc68f5395)
+ *   X7 the lift re-picks a map touch with the camera of that moment (`mtap`'s → "…while the camera eases…" (another place staged)
+ *      hover dropped in `end`; the bare map's step still barred)               and "…flies onto bare map…" (nothing staged)
+ *   X78 X7 with the bare map's step allowed (the code before XTAP-R1's M1)   → both; the bare one with the page closed, M1 itself
+ *   X9 the wrap's touchstart stop dropped (its touch events left to the ✕)   → "a drag begun beside the ✕…" (the card paged)
+ *   X4 (again since XTAP-R1) → "a drag begun beside the ✕…", over a running roll: the map panned, the card heard nothing. Its
+ *      TAP is no longer told apart: the lift then selects nothing, `mtap < 0` bars the bare map's step, and the browser's click
+ *      still reaches the ✕, so the tap ends as the ✕'s (X4 alone passed "over a running roll…")
+ *   X48 X4 with the bare map's step allowed                                   → "over a running roll…" (the roll left)
+ * NOT KILLED: X8, the bare map's step allowed for a map touch alone (`mtap < 0` dropped from both `_tapBackground` calls in
+ * `end`): with the lift pressing the place taken, the step is reached only if a press there stops selecting between the press
+ * and the lift (`_pressSelects`: the board starts a roll, a drawer that keeps opens), and no journey here changes it mid-touch.
+ * X4 and X8 each back the other for a tap: X48 is red.
+ * XTAP-R1 (the reader of PR #542; Cobbler's ruling, 16 Dec 2026): M1, the two ends of a press decided apart, the lift re-picking
+ * with the camera of its moment (test mode runs no frame between a tap's down and up, so the first four tests cannot see it:
+ * "…while the camera eases…" and "…flies onto bare map…" run frames between them); M2, the touch's own events (touchstart,
+ * touchmove, touchend) stay on the control the browser moved it to, which the capture does not retarget ("a drag begun…").
  * NOT COVERED, by the census (390x631, a held page, every control in the wrap): the seam covers the controls whose pointerdown
  * reaches the wrap (the question card, its ✕ and its answer; the hand's ✕; the seat star; the dock; the reader's game part), and
  * no journey presses any but the card's ✕. It does not reach: the reader ARTICLE's own controls (the reader's root stops every
@@ -93,8 +109,9 @@ const place = (page: Page, p: { x: number; y: number }, on: "canvas" | "x", bare
   return null
 }, [p, on, bare, minLift] as const)
 
-/** a tap at `p`: Playwright's (`r` 0) or a CDP touch of radius `r`; what the browser gave its pointerdown, and the beats after */
-async function tapAt(page: Page, j: J, p: { x: number; y: number }, r = 0) {
+/** a tap at `p`: Playwright's (`r` 0) or a CDP touch of radius `r`; what the browser gave its pointerdown, and the beats after.
+ *  `hold`: run between the press and the lift (a CDP touch; frames run there only if it advances the clock) */
+async function tapAt(page: Page, j: J, p: { x: number; y: number }, r = 0, hold?: () => Promise<unknown>) {
   const n0 = await page.evaluate(() => {
     const w = window as W, a = w.__neural
     w.__xt = null
@@ -104,10 +121,11 @@ async function tapAt(page: Page, j: J, p: { x: number; y: number }, r = 0) {
     }, { capture: true, once: true })
     return (a.beats || []).length
   })
-  if (!r) await page.touchscreen.tap(p.x, p.y)
+  if (!r && !hold) await page.touchscreen.tap(p.x, p.y)
   else {
     const cdp = await page.context().newCDPSession(page)
-    await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x: p.x, y: p.y, radiusX: r, radiusY: r, force: 1, id: 1 }] })
+    await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x: p.x, y: p.y, ...(r ? { radiusX: r, radiusY: r } : {}), force: 1, id: 1 }] })
+    if (hold) await hold()
     await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] })
     await cdp.detach()
   }
@@ -132,7 +150,7 @@ test("a node 1 or 5 px beside the question card's ✕ takes its own tap: the nod
     const path0 = await page.evaluate(() => location.pathname)
     const t = await tapAt(page, j, p, s.r)
     test.info().annotations.push({ type: "measured", description: JSON.stringify({ at: s.at, p, node: n!.id, lift: n!.lift, zoom: n!.zoom, down: t.down, beats: t.beats, path: [path0, t.path] }) })
-    expect(t.down && !t.down.canvas && t.down.type === "touch", `premise (${s.at}): the browser gave the touch to a control (${JSON.stringify(t.down)}), not to the map under the finger`).toBe(true)
+    expect(t.down && t.down.x && t.down.type === "touch", `premise (${s.at}): the browser gave the touch to the ✕ itself (${JSON.stringify(t.down)}), not to the map under the finger`).toBe(true)
     expect([t.xBeat, t.staged, t.at], `${s.at}: the ✕ did not fire (no land_layer card off by "x"), and the tap staged ${n!.id}, the place under the finger`).toEqual([false, true, n!.idx])
   }
 })
@@ -173,3 +191,100 @@ test("over a running roll a node beside the ✕ leaves the ✕ the browser's hel
   expect(t.down && t.down.x, "premise: the browser gave the touch to the ✕").toBe(true)
   expect([t.xBeat, t.staged, await page.evaluate(() => { const a = (window as W).__neural; return [!a.paused, !a._roam, !!a._played] })], "the ✕ fired (the card off), nothing staged, and the roll goes on").toEqual([true, false, [true, true, true]])
 })
+
+/** at the lift: how far from the finger the place pressed is DRAWN (by what the frame published, `_LY`), and what the map's tap
+ *  pick names there now (the pick the lift used to ask, with the camera of this moment) */
+const atLift = (page: Page, p: { x: number; y: number }, idx: number) => page.evaluate(([p, idx]) => {
+  const a = (window as W).__neural, c = a.canvas.getBoundingClientRect(), sc = a.W / a.cam.vw, n = a.nodes[idx]
+  const d = Math.hypot(c.left + a.W / 2 + (n.x - a.cam.cx) * sc - p.x, c.top + a.H / 2 + (a._LY(n) - a.cam.cy) * sc - p.y)
+  return { d: +d.toFixed(1), pick: a._pickAt(p.x, p.y)[0] as number, cam: [+a.cam.cx.toFixed(1), +a.cam.cy.toFixed(1), +a.cam.vw.toFixed(1)] }
+}, [p, idx] as const)
+
+test("a touch the map took beside the ✕ presses the place it was taken for while the camera eases between the press and the lift: that place is staged, never the one that drifted under the finger", async ({ page }) => {
+  const j = journey(page)
+  await heldPage(page, j)
+  const B = await boxes(page), p = { x: B.x.r + 5, y: B.x.t + (B.x.b - B.x.t) / 2 }
+  // the camera moved to draw the place at `p` (`place`) eases back toward the page's own framing as soon as frames run
+  const n = await place(page, p, "canvas")
+  expect(n, "premise: a place drawn 5 px right of the ✕").not.toBeNull()
+  let lift: Awaited<ReturnType<typeof atLift>> | null = null
+  const t = await tapAt(page, j, p, 0, async () => { await j.advance(400); lift = await atLift(page, p, n!.idx) })
+  test.info().annotations.push({ type: "measured", description: JSON.stringify({ p, node: n!.id, lift, down: t.down, beats: t.beats, path: t.path }) })
+  expect(t.down && t.down.x, "premise: the browser gave the touch to the ✕").toBe(true)
+  expect(lift!.d >= 28 && lift!.pick >= 0 && lift!.pick !== n!.idx, `premise: frames ran between the press and the lift, ${n!.id} is drawn 28 px or more from the finger, and the pick there names another place (${JSON.stringify(lift)})`).toBe(true)
+  expect([t.xBeat, t.staged, t.at], `the ✕ did not fire and the tap staged ${n!.id}, the place it was taken for`).toEqual([false, true, n!.idx])
+})
+
+test("a touch the map took beside the ✕ whose camera flies onto bare map before the lift: the place pressed is staged, and the page is not closed", async ({ page }) => {
+  const j = journey(page)
+  await heldPage(page, j)
+  const B = await boxes(page), p = { x: B.x.r + 5, y: B.x.t + (B.x.b - B.x.t) / 2 }
+  const n = await place(page, p, "canvas")
+  expect(n, "premise: a place drawn 5 px right of the ✕").not.toBeNull()
+  // the camera's target, at the same zoom, puts under the finger a point of map with no orb drawn within 3x the pick's reach
+  const dest = await page.evaluate((p) => {
+    const a = (window as W).__neural, c = a.canvas.getBoundingClientRect(), sc = a.W / a.cam.vw
+    const xs = a.nodes.map((n: W) => n.x), ys = a.nodes.map((n: W) => n.y)
+    for (let wy = Math.min(...ys); wy < Math.max(...ys); wy += 40 / sc) for (let wx = Math.min(...xs); wx < Math.max(...xs); wx += 40 / sc) {
+      if (a.nodes.some((m: W) => a.rsAllowsIdx(m.idx) && Math.hypot(m.x - wx, a._LY(m) - wy) * sc < 3 * 28)) continue
+      Object.assign(a.camTarget, { cx: wx - (p.x - c.left - a.W / 2) / sc, cy: wy - (p.y - c.top - a.H / 2) / sc, vw: a.cam.vw })
+      return { wx: +wx.toFixed(1), wy: +wy.toFixed(1) }
+    }
+    return null
+  }, p)
+  expect(dest, "premise: a point of bare map to fly to").not.toBeNull()
+  const path0 = await page.evaluate(() => location.pathname)
+  let lift: Awaited<ReturnType<typeof atLift>> | null = null
+  const t = await tapAt(page, j, p, 0, async () => { for (let i = 0; i < 40; i++) { await j.advance(100); lift = await atLift(page, p, n!.idx); if (lift.pick < 0 && lift.d > 3 * 28) break } })
+  test.info().annotations.push({ type: "measured", description: JSON.stringify({ p, node: n!.id, dest, lift, down: t.down, beats: t.beats, path: [path0, t.path] }) })
+  expect(t.down && t.down.x, "premise: the browser gave the touch to the ✕").toBe(true)
+  expect(lift!.pick, `premise: the camera flew while the finger was down, and the pick at the lift finds no place there (${JSON.stringify(lift)})`).toBe(-1)
+  expect([t.xBeat, t.staged, t.at, t.path === "/"], `the ✕ did not fire, the tap staged ${n!.id}, the place it was taken for, and the page was not closed (${path0} -> ${t.path})`).toEqual([false, true, n!.idx, false])
+})
+
+test("a drag begun beside the ✕ over a place is the map's alone: the map pans, and the card's own touch gestures never start; the same drag begun on the ✕ itself, or over a running roll, is the card's", async ({ page }) => {
+  const j = journey(page)
+  const drag = async (p: { x: number; y: number }) => {
+    const n0 = await page.evaluate(() => {
+      const w = window as W, a = w.__neural
+      w.__dr = { heard: 0, paged: 0, down: null, cam0: [a.cam.cx, a.cam.cy, a.W / a.cam.vw] }
+      // what the card's own touch handlers would hear (bound on the card, as its swipe and `_readTouch` are), and its paging
+      a._landEl.addEventListener("touchstart", () => { w.__dr.heard++ }, { passive: true })
+      const pg = a._landPageTo.bind(a); a._landPageTo = (...r: W[]) => { w.__dr.paged++; return pg(...r) }
+      document.addEventListener("pointerdown", (e) => { const t = e.target as Element; if (!w.__dr.down) w.__dr.down = { x: !!t.closest?.("[data-land-close]"), canvas: t === a.canvas } }, { capture: true, once: true })
+      return 0
+    })
+    const cdp = await page.context().newCDPSession(page)
+    await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x: p.x, y: p.y, id: 1 }] })
+    for (let i = 1; i <= 8; i++) await cdp.send("Input.dispatchTouchEvent", { type: "touchMove", touchPoints: [{ x: p.x - 10 * i, y: p.y, id: 1 }] })
+    await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] })
+    await cdp.detach()
+    return page.evaluate((n0) => {
+      const w = window as W, a = w.__neural, d = w.__dr
+      return { down: d.down, heard: d.heard, paged: d.paged, panPx: +(Math.hypot(a.cam.cx - d.cam0[0], a.cam.cy - d.cam0[1]) * d.cam0[2]).toFixed(1), path: location.pathname, n0 }
+    }, n0)
+  }
+  await heldPage(page, j)
+  let B = await boxes(page)
+  const p = { x: B.x.r + 5, y: B.x.t + (B.x.b - B.x.t) / 2 }
+  const n = await place(page, p, "canvas")
+  expect(n, "premise: a place drawn 5 px right of the ✕").not.toBeNull()
+  const beside = await drag(p)
+  // control: the same drag from the ✕'s own centre (the ✕'s by its own point), on a fresh held page
+  await heldPage(page, j)
+  B = await boxes(page)
+  const onX = await drag({ x: (B.x.l + B.x.r) / 2, y: (B.x.t + B.x.b) / 2 })
+  // over a running roll a place beside the ✕ is not the map's (a press there would leave the roll): the drag is the card's
+  await rolling(page, j)
+  B = await boxes(page)
+  const pr = { x: B.x.r + 5, y: B.x.t + (B.x.b - B.x.t) / 2 }, nr = await place(page, pr, "canvas")
+  expect(nr, "premise: over a roll, a place drawn 5 px right of the ✕").not.toBeNull()
+  expect(await page.evaluate((i) => (window as W).__neural._pressSelects(i), nr!.idx), "premise: over the roll a press on it would not select it").toBe(false)
+  const roll = await drag(pr)
+  test.info().annotations.push({ type: "measured", description: JSON.stringify({ p, node: n!.id, beside, onX, roll: { node: nr!.id, ...roll } }) })
+  expect([beside.down?.x, onX.down?.x, roll.down?.x], "premise: the browser gave the three drags' pointerdown to the ✕").toEqual([true, true, true])
+  expect({ heard: onX.heard > 0, paged: onX.paged > 0, panned: onX.panPx >= 40 }, "control: from the ✕'s own centre the drag is the card's (it hears it and pages), not the map's").toEqual({ heard: true, paged: true, panned: false })
+  expect({ heard: roll.heard > 0, panned: roll.panPx >= 40 }, "over a running roll, beside the ✕ over a place: the drag is the card's (it hears it), the map does not pan").toEqual({ heard: true, panned: false })
+  expect({ heard: beside.heard, paged: beside.paged, panned: beside.panPx >= 40 }, "beside the ✕ over a place: the map pans with the finger, and the card hears nothing and does not page").toEqual({ heard: 0, paged: 0, panned: true })
+})
+

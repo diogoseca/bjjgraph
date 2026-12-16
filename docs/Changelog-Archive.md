@@ -27557,6 +27557,26 @@ the same guard `_updateHover` has always had. Missed locally because the per-fil
 question card; `attachInput`'s pointerdown is reached by every press, and five journeys press before the map exists (esc-leaves-roll,
 early-presses, belt-sheet, legal-pages, coldstart-spine; only esc-leaves-roll presses the canvas itself there).
 
+**XTAP-R1: the independent reader of PR #542, and the orchestrator's ruling FIX FIRST on M1 (16 Dec 2026).** M1: the two ends
+of a moved touch decided apart. `_mapTouch` took it at pointerdown, and the lift re-picked at its own point with the camera of
+that moment; while the camera eases (an arrival's or a stage's flight) the place moves from under a still finger. Measured at
+390x631 (a held page, the place drawn 5 px right of the ✕, frames run between the press and the lift): 66 px in 200 ms, and in
+four of four trials (50 to 400 ms of frames) the lift staged ANOTHER place (the pair's other half; at 400 ms a transition the
+finger never touched). Where the pick at the lift finds none, it took the bare map's step and closed the page and its roll, where
+the browser would only have hidden the card (mutant X78 below: `/Positions/Mount -> /`). The fix keeps the gesture's decision:
+`_mapTouch` returns the node it took (or -1), attachInput keeps it for the gesture (`mtap`), the lift presses that node, and a
+map touch never takes the bare map's step (`mtap < 0` on both `_tapBackground` calls in `end`). A place no longer pressable at
+the lift leaves the tap to the ✕, whose click still comes while nothing has replaced the card (measured: X4 alone, a touch over
+a roll taken by the map, hid the card). M2, proven: the capture retargets pointer events only, and the touch's own events stay
+on the control the browser moved it to; an 80 px drag left from 5 px right of the ✕ over a place panned the map AND called the
+card's `_landPageTo` (its swipe; its column's `_readTouch` hangs on the same touchstart, though that card had no overflow to
+scroll). Pointer events come first, so the wrap now stops a map touch's touchstart in its capture phase, and the controls' own
+touch handlers never start (the reader's window shield is above the wrap and unaffected). L2: test 1's premise asserts the
+pointerdown went to the ✕ itself (it asserted only "not the canvas"). L1 and L3, by the ruling, are recorded and left: a node
+whose orb is drawn 20 to 27 px off still beats a ✕ 1 px away (the 28 px reach is the tap pick's, as plan (a) has it); the ✕'s
+touch reach over a pressable node is its own 24 px box; the plan's mouse control and 1440x900 census, and a right-edge element
+that took taps 11 px right of the ✕, were not done.
+
 **The census (390x631, a held page, every control in the wrap).** The seam covers the controls whose pointerdown reaches the wrap:
 the question card (its ✕ and its answer), the hand's ✕, the seat star, the dock, the reader's game part. It does not reach the
 reader ARTICLE's own controls: the reader's root stops every pointerdown from the article (`reader.src.js`, the `listen(this.root,
@@ -27564,12 +27584,16 @@ reader ARTICLE's own controls: the reader's root stops every pointerdown from th
 the touch and nothing happened. Covering those means editing reader.src.js, whose deferred bytes are at their ceiling; left as
 found. The hand's cards (`optionsRef`), the logo and the search stop their own presses; also left as found.
 
-**Pinned.** e2e/journeys/touch-beside-control.spec.ts, 390x631 touch, four tests: a place drawn 1 and 5 px right of the ✕ (Playwright's
+**Pinned.** e2e/journeys/touch-beside-control.spec.ts, 390x631 touch, seven tests (the last three XTAP-R1's): a place drawn 1 and 5 px right of the ✕ (Playwright's
 tap and a CDP touch of radius 12) is staged and the ✕ does not fire; a tap on the ✕ itself with a place under it is the ✕'s; a near
 miss on bare map is the ✕'s and the page and its held board stay; over a running roll a place beside the ✕ leaves the ✕ the tap and
 the roll goes on. Each premise asserts the browser gave the touch to the ✕ (its pointerdown's target). The place is put under the
 finger by what the frame published (`_LY`), never by the pick under test, zoomed in (to the wheel's floor at most) until it is drawn
-34 px or more off its stored point.
+34 px or more off its stored point. XTAP-R1: a touch beside the ✕ held while 400 ms of frames ease the camera back (the place
+drawn 28 px or more from the finger at the lift, the pick there naming another) stages the place pressed; one held while the
+camera flies onto bare map (the pick at the lift empty) stages the place pressed and the page is not closed; an 80 px drag from
+beside the ✕ over a place pans the map and the card hears no touch and does not page, against two controls in the same test: the
+drag from the ✕'s own centre, and the drag beside it over a running roll, are the card's (it hears them; the map does not pan).
 
 **Mutants** (scratch/practice-ux/xtap/build/mutate-xt.py; each built into the bundle alone, against two clean runs, 4 of 4 each):
 
@@ -27581,14 +27605,24 @@ finger by what the frame published (`_LY`), never by the pick under test, zoomed
 | X4 `_pressSelects` dropped from `_mapTouch` | "over a running roll…" |
 | X5 the finger's own point not asked | "a tap on the ✕ itself…" |
 | X6 the no-map guard dropped from `_mapTouch` (after CI's red) | esc-leaves-roll's "before the map exists…" at 390x631, with CI's own error ("reading 'vw'"); this file has no test before the map exists |
+| X7 (R1, M1) the lift re-picks a map touch (the bare map's step still barred) | "…while the camera eases…" (another place staged) and "…flies onto bare map…" (nothing staged) |
+| X78 X7 with the bare map's step allowed: the code before M1's fix | both; the bare one with the page closed (`/Positions/Mount -> /`), M1 itself |
+| X9 (R1, M2) the wrap's touchstart stop dropped | "a drag begun beside the ✕…": the card paged |
+| X4 again, after R1 | "a drag begun beside the ✕…", over a running roll: the map panned, the card heard nothing. Its tap alone no longer tells it apart (the ✕'s click comes), so the roll drag was added |
+| X48 X4 with the bare map's step allowed | "over a running roll…": the roll left |
+| X8 the bare map's step allowed for a map touch alone | NOT KILLED: reached only if a press stops selecting between the press and the lift, which no journey here does; X4 and X8 back each other for a tap (X48 is red). Recorded in the spec's header |
+
+R1's mutants were run against two clean runs of 7 of 7, X1 to X6 again on R1's code (each red where it was, X4 aside).
 
 **Bytes.** Eager gzip, measured locally on clean app dirs with the same site, on dev v1.403.0 (e19843a46, #540 merged):
-398,543 B with dev's app, 398,658 B with this change at 1.403.1: **+115 B** (the seam's +111 and the guard's +4), 1,342 B under the
-400,000 B action line, +975 B since the baseline (cap 5,000). neural.js raw, as the census rebuild counts it (the app rows re-seeded
-last, at e5494bb24): 828,538 -> 828,894 B (+356). Deferred 591,893 B of its 591,901 B ceiling, unchanged by this change.
+398,543 B with dev's app, 398,756 B with this change at 1.403.1: **+213 B** (the seam's +111, the guard's +4, XTAP-R1's +98),
+1,244 B under the 400,000 B action line, +1,073 B since the baseline (cap 5,000). neural.js raw, as the census rebuild counts it
+(the app rows re-seeded last, after XTAP-R1): in the rows commit that follows. Deferred 591,893 B of its 591,901 B ceiling, unchanged by this change.
 
 **Runs, local and proportionate.** The new journey 4 of 4 (twice clean before the mutants, once at the end); the touch-sized tests of map-press-closes-page, card-close-gap, seat-star, practice-map-press and land-layers, 30 of 30; live-roll-drawer-press and hover-lights whole, 21 of 21; the two units that drive `_updateHover` (hover_light, ruleset_availability), 17 of 17. After CI's red, on dev v1.403.0 with the guard: X6 red at esc-leaves-roll's "before the
 map exists" at 390x631 with CI's own error, and that test 2 of 2 clean at both sizes; the journey 4 of 4, the touch subset 30 of 30,
 live-roll-drawer-press and hover-lights 21 of 21, the units 17 of 17. Based then on dev 0303fa206 (#544, spec only:
 reading-meter.spec.ts): reading-meter whole 24 of 24 on this bundle (it taps at 390x631); the app rows re-seeded last at that merge
-(25193f126) move only their provenance, the head and the inputs tree, no bundle row. CI runs the whole suite.
+(25193f126) move only their provenance, the head and the inputs tree, no bundle row. XTAP-R1, on the same base: the spec 7 of 7
+twice before the mutants; X1 to X9, X78 and X48 as above; esc-leaves-roll's "before the map exists" 2 of 2; the touch subset 30 of
+30; live-roll-drawer-press and hover-lights 21 of 21; the units 17 of 17. CI runs the whole suite.
