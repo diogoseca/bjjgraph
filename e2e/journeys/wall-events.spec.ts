@@ -21,8 +21,10 @@ import { journey } from "../dsl"
  *  2. App: one neural_wall_shown with its properties; a re-render of the same page sends nothing; every control on the wall is
  *     a named one (Keep playing, a link), and each press sends one neural_wall_action naming it; the next walled page is a new
  *     view with its own neural_wall_shown, `signed_in` read from the auth façade at that moment.
- *  3. Page: the same for the edge's wall: its count is the edge's verdict's, its controls are the tile's show/hide and the
- *     opening paragraph's links.
+ *  3. Page: the same for the edge's wall: its count is the edge's verdict's; its controls are the reader's tile's ✕, the hidden
+ *     message's Undo and Settings, and the opening paragraph's links. A press off the wall (the index's row) sends nothing.
+ *  4. Page: a press on another tile beside the wall (Related principles: its ✕, its Undo) sends nothing; the wall tile's own ✕,
+ *     in the same state, sends one.
  * HARNESS: the DSL aborts every remote request, so the SDK's delivery is outside these claims. The spy is the PostHog queue, an
  * array (path-visit-telemetry.spec.ts says why: keyed and keyless builds alike). The harness has no edge, hence the route.
  * The day is the app's own seam (`__NG_EPOCH_DAY__`), 15 Dec 2026, and the edge's clock is the same day.
@@ -41,6 +43,8 @@ const CONTROLS = "a[href],button,summary,input,select,textarea,[role=button],[ta
 // the pages: each one's opening paragraph links to another place (checked below, so a content change fails loudly). Few do:
 // 3 of the 5,870 built article pages carry a link in the paragraph the edge keeps (16 Dec 2026)
 const APP_PAGE = "/Transitions/Half-Guard-to-Demi-Guard/Attacker", PAGE_PAGE = "/Transitions/Open-Guard-to-Demi-Guard/Attacker"
+// a technique page with a Related principles tile (related-principles.spec.ts reads it): a tile beside the wall
+const HELD_BESIDE = "/Transitions/Hip-Bump-Sweep/Attacker"
 
 /** Every neural_wall_* call the page made, in order: the event and its properties. */
 const walls = (page: Page) => page.evaluate(() => [...(window as W).posthog]
@@ -226,5 +230,30 @@ test("page: the edge's wall in the reader is reported once with the edge's count
   expect((await walls(page)).slice(5), "the ✕ and Settings: one action each").toEqual([
     { event: "neural_wall_action", ...next, action: "section_toggle" }, { event: "neural_wall_action", ...next, action: "section_settings" }])
   expect(e.state.held, "every article request was the edge's to hold").toBeGreaterThan(1)
+  await e.settle()
+})
+
+test("page: a press on another tile beside the wall is not a wall action; the wall's own, in the same state, is", async ({ page }) => {
+  const j = journey(page)
+  let e!: Awaited<ReturnType<typeof edge>>
+  // a technique's page carries its Related principles tile (from the concepts index, not the article), held or not
+  await j.boot(HELD_BESIDE, { beforeNavigate: async (p) => { await spy(p); e = await edge(p) } })
+  const wall = page.locator("[data-reader] [data-allowance-wall]"), other = '[data-reader] .ng-section-card[data-section-type="principle-links"]'
+  await expect(wall.first(), "the edge held the page").toBeVisible({ timeout: 20_000 })
+  await expect(page.locator(other), "the tile beside the wall").toBeVisible({ timeout: 20_000 })
+  await j.readerLayoutSettled()
+  expect((await walls(page)).map((w) => w.event), "the wall, reported once").toEqual(["neural_wall_shown"])
+
+  await onScreen(page, `${other} [data-section-toggle]`)
+  await j.clickByMouse(`${other} [data-section-toggle]`, "the other tile's ✕")
+  await expect(page.locator(`${other} [data-hidesec-undo]`), "its message").toBeVisible()
+  await j.clickByMouse(`${other} [data-hidesec-undo]`, "its Undo")
+  await j.readerLayoutSettled()
+  expect((await walls(page)).length, "the other tile's ✕ and Undo are not wall actions").toBe(1)
+
+  const tile = "[data-reader] .ng-section-card:has([data-allowance-wall])"
+  await onScreen(page, `${tile} [data-section-toggle]`)
+  await j.clickByMouse(`${tile} [data-section-toggle]`, "the wall tile's ✕")
+  expect((await walls(page)).slice(1).map((w) => w.action), "the control: the wall tile's own ✕ is one").toEqual(["section_toggle"])
   await e.settle()
 })
