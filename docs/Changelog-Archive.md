@@ -27476,7 +27476,9 @@ by reading), and no journey stages one. Not read as pixels: RP2 along a way, sin
 way leads to that the hand does not deal (the moves' landings) are all off screen (11 of 11, measured); the journey reads what
 the frame published.
 
-**Bytes.** Eager gzip, measured locally on clean app dirs with the same site: 398,348 B with dev v1.401.6's app (its own deploy log
-says 398,348 B), 398,508 B with this change at 1.403.0: **+160 B**, 1,492 B under the 400,000 B action line (the estimate was +350 B: the
-hand on the table, `optionIdxs`, replaced the draft's memoised second deal). neural.js raw +453 B (827,952 -> 828,405 as dev:neural:app builds it; 828,042 -> 828,495 as the census rebuild counts it). Deferred
-591,901 B, its ceiling, unchanged.
+**Bytes.** Eager gzip, measured locally on clean app dirs with the same site. Built on dev v1.401.6: 398,348 B with dev's app
+(its own deploy log says the same), 398,508 B with this change at 1.403.0, +160 B (the estimate was +350 B: the hand on the table,
+`optionIdxs`, replaced the draft's memoised second deal); the reader's M1 fix then +28 B. Synced onto dev v1.402.0 (4dd30584a,
+PR #532): 398,352 B with dev's app (its own entry says the same), 398,543 B with this change: **+191 B**, 1,457 B under the
+400,000 B action line, +860 B since the baseline (cap 5,000). neural.js raw, as the census rebuild counts it (the app rows re-seeded
+last, at the sync's merge 7da99d315): 828,050 -> 828,538 B (+488). Deferred 591,893 B of its 591,901 B ceiling, unchanged by this change.
