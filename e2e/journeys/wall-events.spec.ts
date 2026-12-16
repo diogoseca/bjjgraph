@@ -1,0 +1,230 @@
+import { expect, test, type Page, type Route } from "@playwright/test"
+import { resolve } from "node:path"
+import { journey } from "../dsl"
+
+/**
+ * WALLEV1 (v1.404.0): the allowance's wall says what happens at it, through the app's one capture path (`track`, app.src.jsx)
+ * and its `neural_<noun>_<verb>` naming. neural/src/meter.src.js ("WALLEV1") says what is sent and why; the reader sends it
+ * (neural/src/reader.src.js, `wallSeen` and `wallPress`).
+ *   neural_wall_shown   once per page the reader opens and shows walled; a re-render of the same open sends nothing
+ *   neural_wall_action  once per press of a control on the wall, `action` naming the control
+ * Both carry exactly: variant "neural" (every app event's), surface, signed_in, section, used, limit; the action adds `action`.
+ * TWO SURFACES:
+ *   app   the app's own wall (`wallUp`): `?meter=on` for one visit and a spent month stored, as reading-meter.spec.ts does;
+ *   page  the wall the edge serves: site/allowance-edge.mjs's OWN code runs here, in the test's process, on every article
+ *         request the browser makes (the navigation and the reader's own fetches), with the hold on, over the D1 stand-in
+ *         (tests/_fake_d1.mjs) and a connection whose one page is spent (METER_VISITOR_LIMIT 1 × METER_NET_FACTOR 1). The app
+ *         boots on the held page and shows the edge's wall in its reader, in the tile that holds the opening paragraph.
+ * THE CLAIMS:
+ *  1. With the hold off, on both, nothing is sent, read off the same queue that the hold switched on fills in the same state
+ *     (one switch at a time: each sends one neural_wall_shown of its own surface), so the 0 is a reading.
+ *  2. App: one neural_wall_shown with its properties; a re-render of the same page sends nothing; every control on the wall is
+ *     a named one (Keep playing, a link), and each press sends one neural_wall_action naming it; the next walled page is a new
+ *     view with its own neural_wall_shown, `signed_in` read from the auth façade at that moment.
+ *  3. Page: the same for the edge's wall: its count is the edge's verdict's, its controls are the tile's show/hide and the
+ *     opening paragraph's links.
+ * HARNESS: the DSL aborts every remote request, so the SDK's delivery is outside these claims. The spy is the PostHog queue, an
+ * array (path-visit-telemetry.spec.ts says why: keyed and keyless builds alike). The harness has no edge, hence the route.
+ * The day is the app's own seam (`__NG_EPOCH_DAY__`), 15 Dec 2026, and the edge's clock is the same day.
+ * Mutants: the foot.
+ */
+
+type W = any
+const READY = '[data-reader][data-reader-ready="true"]'
+const DAY = Date.UTC(2026, 11, 15) / 864e5, MONTH = "2026-12", NOW = new Date("2026-12-15T12:00:00Z")
+const SPENT = JSON.stringify({ m: MONTH, p: Array.from({ length: 30 }, (_, i) => "/Positions/Seed-" + i) })
+const IP = "203.0.113.7"
+const ARTICLE = /^\/(Positions|Transitions|Submissions)\//
+// every control a wall could carry; each one found must be a named kind (`kind`), so a control added later without its own
+// event fails here rather than going unreported
+const CONTROLS = "a[href],button,summary,input,select,textarea,[role=button],[tabindex]:not([tabindex='-1'])"
+// the pages: each one's opening paragraph links to another place (checked below, so a content change fails loudly). Few do:
+// 3 of the 5,870 built article pages carry a link in the paragraph the edge keeps (16 Dec 2026)
+const APP_PAGE = "/Transitions/Half-Guard-to-Demi-Guard/Attacker", PAGE_PAGE = "/Transitions/Open-Guard-to-Demi-Guard/Attacker"
+
+/** Every neural_wall_* call the page made, in order: the event and its properties. */
+const walls = (page: Page) => page.evaluate(() => [...(window as W).posthog]
+  .filter((c: any) => c[0] === "capture" && /^neural_wall_/.test(c[1])).map((c: any) => ({ event: c[1], ...c[2] })))
+/** The wall's region (the app's wall, or the reader's tile holding the edge's) and each control in it a reader can reach, by kind. */
+const controls = (page: Page, surface: "app" | "page") => page.evaluate(([surface, sel]) => {
+  const region = surface === "app" ? document.querySelector("[data-meter-wall]")
+    : [...document.querySelectorAll("[data-reader] .ng-section-card")].find((c) => c.querySelector("[data-allowance-wall]"))
+  if (!region) return null
+  // the controls a reader can reach: laid out and painted
+  const shown = (c: Element) => { const r = c.getBoundingClientRect(); return r.width > 0 && r.height > 0 && getComputedStyle(c).visibility !== "hidden" }
+  return [...region.querySelectorAll(sel!)].filter(shown).map((c) => c.matches("[data-meter-action]") ? "keep_playing"
+    : c.matches("[data-section-toggle]") ? "section_toggle" : c.matches("[data-hidesec-undo]") ? "section_undo" : c.matches("[data-hidesec-settings]") ? "section_settings"
+    : c.matches("a[href]") ? "link" : "UNNAMED " + c.outerHTML.slice(0, 120))
+}, [surface, CONTROLS] as const)
+/** Put a control's centre on screen (the reader scrolls), so the press is a real mouse at a measured point. */
+const onScreen = (page: Page, sel: string) => page.evaluate((s) => document.querySelector(s)?.scrollIntoView({ block: "center" }), sel)
+const readerAt = (page: Page) => page.evaluate(() => { const r = (window as W).__neural?._reader; return r?.root.dataset.readerReady === "true" ? r.path as string : null })
+
+test.beforeEach(async ({ page }) => {
+  await page.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d }, DAY)
+})
+
+/** The PostHog queue as the spy (an init script, so the boot is seen too). */
+const spy = async (page: Page) => page.addInitScript(() => {
+  const queue: any = (window as any).posthog = []
+  queue.capture = (...args: any[]) => queue.push(["capture", ...args])
+})
+
+/** The edge, in this process, on every article request: `on` is the hold. One page per connection, spent before the first.
+ *  Install it AFTER the harness's own routes (a first boot's `beforeNavigate`, or after a first boot): Playwright asks the last
+ *  registered route first, and the harness's catch-all, registered at the first boot, passes a local request straight on. */
+async function edge(page: Page) {
+  const { makeAllowance, countNetwork, networkOf } = await import(resolve(__dirname, "../../site/allowance-edge.mjs"))
+  const { fakeD1 } = await import(resolve(__dirname, "../../tests/_fake_d1.mjs"))
+  const db = fakeD1(), kept: Promise<unknown>[] = []
+  await countNetwork(db, NOW, networkOf(IP), "/Positions/Seed-0", 1)
+  const state = { on: true, held: 0, served: 0 }
+  const mw = makeAllowance({ fetch: async () => { throw new Error("the journey's edge makes no subrequest") }, now: () => NOW })
+  await page.route((url) => ARTICLE.test(url.pathname), async (route: Route) => {
+    const req = route.request(), url = new URL(req.url())
+    const res: Response = await mw({
+      request: new Request("https://bjjgraph.org" + url.pathname + url.search, { method: req.method(), headers: {
+        "user-agent": "Mozilla/5.0 (journey)", "CF-Connecting-IP": IP, "sec-fetch-mode": req.isNavigationRequest() ? "navigate" : "cors" } }),
+      env: state.on ? { METER_HOLD: "on", METER_DB: db, METER_VISITOR_LIMIT: "1", METER_NET_FACTOR: "1" } : {},
+      next: async () => {
+        const r = await route.fetch(), headers = r.headers()
+        for (const h of ["content-encoding", "content-length", "transfer-encoding"]) delete headers[h]
+        return new Response(await r.body(), { status: r.status(), headers })
+      },
+      waitUntil: (p: Promise<unknown>) => { kept.push(p) },
+    })
+    const body = Buffer.from(await res.arrayBuffer())
+    if (/state=over/.test(res.headers.get("x-bjj-allowance") || "")) state.held++; else state.served++
+    await route.fulfill({ status: res.status, headers: Object.fromEntries(res.headers), body })
+  })
+  return { state, settle: () => Promise.all(kept) }
+}
+
+test("with the hold off nothing is sent; switched on alone, each surface sends its one neural_wall_shown", async ({ page }) => {
+  const j = journey(page)
+  const arrive = async (path: string, meter: boolean) => {
+    await j.boot(path + (meter ? "?meter=on" : ""), { preserveStorage: true, beforeNavigate: spy })
+    await expect(page.locator(READY), `${path} renders`).toBeVisible({ timeout: 20_000 })
+    await j.readerLayoutSettled()
+    await j.advance(500)
+  }
+  await j.boot("/")
+  await page.evaluate((v) => localStorage.setItem("bjj_meter", v), SPENT)
+  const e = await edge(page)
+
+  e.state.on = false
+  await arrive(APP_PAGE, false)
+  expect(await page.locator("[data-meter-wall],[data-allowance-wall]").count(), "both off: no wall").toBe(0)
+  expect(await walls(page), "both off, a spent month stored and a spent connection: nothing sent").toEqual([])
+  expect(e.state.served, "both off: the article requests went through the edge").toBeGreaterThan(0)
+  expect(e.state.held, "both off: the edge held nothing").toBe(0)
+
+  await arrive(APP_PAGE, true)
+  expect((await walls(page)).map((w) => [w.event, w.surface]), "the app's hold on alone: its one wall, reported once").toEqual([["neural_wall_shown", "app"]])
+
+  e.state.on = true
+  await arrive(PAGE_PAGE, false)
+  expect(e.state.held, "the edge's hold on alone: it held the page").toBeGreaterThan(0)
+  expect((await walls(page)).map((w) => [w.event, w.surface]), "the edge's hold on alone: its one wall, reported once").toEqual([["neural_wall_shown", "page"]])
+  await e.settle()
+})
+
+test("app: the wall is reported once with its properties, and each control on it once when pressed", async ({ page }) => {
+  const j = journey(page)
+  await j.boot("/")
+  await page.evaluate((v) => localStorage.setItem("bjj_meter", v), SPENT)
+  await j.boot(APP_PAGE + "?meter=on", { preserveStorage: true, beforeNavigate: spy })
+  await expect(page.locator("[data-meter-wall]"), "the page is walled").toBeVisible({ timeout: 20_000 })
+  await j.readerLayoutSettled()
+  const props = { variant: "neural", surface: "app", signed_in: false, section: "Transitions", used: 30, limit: 30 }
+  expect(await walls(page), "one neural_wall_shown, exactly these properties").toEqual([{ event: "neural_wall_shown", ...props }])
+
+  // a re-render of the same open (the reader renders its records again: a setting, a grade's count, a late index) sends nothing
+  await page.evaluate(() => { const r = (window as W).__neural._reader; r.render(...r.last); r.sync() })
+  await j.advance(300)
+  expect(await page.locator("[data-meter-wall]").count(), "the re-render built the wall again").toBe(1)
+  expect((await walls(page)).length, "a re-render is not a new view").toBe(1)
+
+  const found = await controls(page, "app")
+  expect(found?.filter((k) => k !== "link"), "the wall's controls: Keep playing, and the opening paragraph's links").toEqual(["keep_playing"])
+  expect(found?.filter((k) => k === "link").length, `${APP_PAGE}'s opening paragraph links on (the next view needs one)`).toBeGreaterThan(0)
+
+  await onScreen(page, '[data-meter-action="play"]')
+  await j.clickByMouse('[data-meter-action="play"]', "Keep playing")
+  expect(await walls(page), "Keep playing: one action").toEqual([{ event: "neural_wall_shown", ...props }, { event: "neural_wall_action", ...props, action: "keep_playing" }])
+
+  // the next walled page is a new view, and `signed_in` is the façade's answer when it is shown
+  await page.evaluate(() => { const w = window as W; w.__wallAuth = w.__bjjAuth; w.__bjjAuth = { ...(w.__bjjAuth || {}), isAuthenticated: () => true } })
+  const link = "[data-meter-wall] .ng-meter-lead a[href]"
+  const target = await page.evaluate((s) => new URL((document.querySelector(s) as HTMLAnchorElement).href).pathname, link)
+  await onScreen(page, link)
+  await j.clickByMouse(link, "a link in the wall's opening paragraph")
+  await expect.poll(async () => { await j.advance(100); return readerAt(page) }, { timeout: 20_000, message: "the link opens its page" }).toBe(decodeURI(target).replace(/\/$/, ""))
+  await j.readerLayoutSettled()
+  await page.evaluate(() => { const w = window as W; w.__bjjAuth = w.__wallAuth })
+  const after = await walls(page)
+  expect(after.slice(0, 3), "the link: one action, then the next page's own wall").toEqual([
+    { event: "neural_wall_shown", ...props }, { event: "neural_wall_action", ...props, action: "keep_playing" },
+    { event: "neural_wall_action", ...props, action: "link" }])
+  expect(after.slice(3), "the next page: walled, reported once, signed in by the façade").toEqual([
+    { event: "neural_wall_shown", ...props, signed_in: true, section: ARTICLE.exec(target)![1] }])
+})
+
+test("page: the edge's wall in the reader is reported once with the edge's count, and each control on its tile once when pressed", async ({ page }) => {
+  const j = journey(page)
+  let e!: Awaited<ReturnType<typeof edge>>
+  await j.boot(PAGE_PAGE, { beforeNavigate: async (p) => { await spy(p); e = await edge(p) } })
+  const wall = page.locator("[data-reader] [data-allowance-wall]")
+  await expect(wall.first(), "the edge held the page, and the reader shows its wall").toBeVisible({ timeout: 20_000 })
+  await j.readerLayoutSettled()
+  await j.advance(500)
+  expect(await wall.count(), "one wall in the reader (the page's own article, hidden under the app, holds the other copy)").toBe(1)
+  const props = { variant: "neural", surface: "page", signed_in: false, section: "Transitions", used: 1, limit: 1 }
+  expect(await walls(page), "one neural_wall_shown, exactly these properties").toEqual([{ event: "neural_wall_shown", ...props }])
+  expect(await page.locator("[data-meter-wall]").count(), "the app's own meter is off here").toBe(0)
+
+  const found = await controls(page, "page")
+  expect(found?.filter((k) => k !== "link"), "the tile's controls: its ✕, and the opening paragraph's links").toEqual(["section_toggle"])
+  expect(found?.filter((k) => k === "link").length, `${PAGE_PAGE}'s opening paragraph links on (the next view needs one)`).toBeGreaterThan(0)
+
+  // the ✕ hides the tile, wall and all, and leaves its message in its place: Settings and Undo, both on the wall's tile
+  const tile = "[data-reader] .ng-section-card:has([data-allowance-wall])"
+  await onScreen(page, `${tile} [data-section-toggle]`)
+  await j.clickByMouse(`${tile} [data-section-toggle]`, "the tile's ✕")
+  await expect(wall.first(), "the ✕ hides the wall").toBeHidden()
+  expect(await controls(page, "page"), "hidden, the tile's controls are its message's").toEqual(["section_settings", "section_undo"])
+  await j.clickByMouse(`${tile} [data-hidesec-undo]`, "Undo")
+  await expect(wall.first(), "Undo shows it again").toBeVisible()
+  await j.readerLayoutSettled()
+  expect((await walls(page)).slice(1), "the ✕ and Undo: one action each").toEqual([
+    { event: "neural_wall_action", ...props, action: "section_toggle" }, { event: "neural_wall_action", ...props, action: "section_undo" }])
+
+  // a control OFF the wall sends nothing: the reader's index row for this very tile (a link, through the same handler)
+  const row = "#reader-contents a[data-section-link]"
+  await expect(page.locator(row).first(), "the index lists the tile").toBeVisible()
+  await j.clickByMouse(row, "the index's row")
+  await j.advance(300)
+  expect((await walls(page)).length, "a press off the wall is not a wall action").toBe(3)
+
+  const link = `${tile} a[href]`
+  const target = await page.evaluate((s) => new URL((document.querySelector(s) as HTMLAnchorElement).href).pathname, link)
+  await onScreen(page, link)
+  await j.clickByMouse(link, "a link in the opening paragraph")
+  await expect.poll(async () => { await j.advance(100); return readerAt(page) }, { timeout: 20_000, message: "the link opens its page" }).toBe(decodeURI(target).replace(/\/$/, ""))
+  await expect(wall.first(), "held too: the connection is spent").toBeVisible()
+  await j.readerLayoutSettled()
+  const next = { ...props, section: ARTICLE.exec(target)![1] }
+  expect((await walls(page)).slice(3), "the link: one action, then the next page's own wall").toEqual([
+    { event: "neural_wall_action", ...props, action: "link" }, { event: "neural_wall_shown", ...next }])
+
+  // the message's other control, on the next page's wall
+  await onScreen(page, `${tile} [data-section-toggle]`)
+  await j.clickByMouse(`${tile} [data-section-toggle]`, "the tile's ✕")
+  await expect(wall.first()).toBeHidden()
+  await j.clickByMouse(`${tile} [data-hidesec-settings]`, "Settings")
+  await expect.poll(() => page.evaluate(() => !!document.querySelector("[data-settings-card]")), { message: "Settings opens" }).toBe(true)
+  expect((await walls(page)).slice(5), "the ✕ and Settings: one action each").toEqual([
+    { event: "neural_wall_action", ...next, action: "section_toggle" }, { event: "neural_wall_action", ...next, action: "section_settings" }])
+  expect(e.state.held, "every article request was the edge's to hold").toBeGreaterThan(1)
+  await e.settle()
+})

@@ -208,6 +208,25 @@ guard: a session replaced by a new one before the set lands, a session still ope
 drawer shut, the Path open), and a page closed before it lands send nothing. Pinned by `tests/practice_page.test.mjs` and
 `e2e/journeys/practice-order.spec.ts` (the touched case).
 
+### The allowance's wall (v1.404.0, WALLEV1)
+
+While a monthly allowance of new pages is held (the app's own, `NG_METER` in `neural/src/meter.src.js`, or the edge's,
+`METER_HOLD` in `site/allowance-edge.mjs`; both off today), the wall says what happens at it. Sent by the reader
+(`wallSeen`, `wallPress` in `neural/src/reader.src.js`) through `app.track()`; with both holds off nothing is sent.
+
+| Event | When |
+|-------|------|
+| `neural_wall_shown` | Once per page the reader opens and shows walled; a re-render of the same page sends nothing |
+| `neural_wall_action` | Once per press of a control on the wall, from the control's own handler |
+
+Both carry `surface` (`app`: the app's own wall; `page`: the wall the edge served, which the app shows in its reader, on a
+plain navigation or a fetched page), `signed_in` (a stored session, the auth façade's answer at the wall), `section`
+(`Positions`, `Transitions`, `Submissions`), `used` and `limit` (the wall's own count: the app's, or the edge's verdict,
+which the edge writes on its wall; null when not a whole number), and `variant: neural`. `neural_wall_action` adds `action`:
+`keep_playing` (the app's wall), `link` (a link in the wall's opening paragraph), and on the reader's tile that holds the
+edge's wall, `section_toggle` (its ✕), `section_undo` and `section_settings` (the hidden message's Undo and Settings). No
+page text, address or account id. Pinned by `e2e/journeys/wall-events.spec.ts` and `tests/meter.test.mjs`.
+
 ### Cold-start funnel (v1.82.0)
 
 The first-visit path is measured by an OBSERVER of the `fx()` beat stream (`_cs*` in
