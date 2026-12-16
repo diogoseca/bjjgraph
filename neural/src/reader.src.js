@@ -1023,7 +1023,7 @@ class Reader {
 
   link(event) {
     const link = event.target.closest("a[href]");
-    if (link) this.wallPress(link.closest(".ng-section-card"), "link");   // WALLEV1
+    if (link && this.wallAt) this.wallPress(link.closest(".ng-section-card"), "link");   // WALLEV1: only while a wall is up
     // Quartz's global handler ignores defaultPrevented. Stop propagation even for
     // modified clicks, while leaving the browser's new-tab behavior untouched.
     event.stopPropagation();
