@@ -429,6 +429,11 @@ const controls = [
   ['off-fold-odds-unlaid', 'opponent-off.spec.ts', 'at 390x631: Off: every move lands',
     [["t.immediate,'class=\"ngodds\"',t.immediateStale", "t.immediate,'class=\"ngodds\" style=\"display:none\"',t.immediateStale"]],
     'the move % has a box'],
+  // PR #532 (16 Dec 2026, study-story:26's CI red): `_practiceAppend` no longer paints a session not drawn yet (its opener draws
+  // it right after); the guard taken out (dev's code before: the paint into a page not there, which threw) must fail the pin.
+  ['practice-append-undrawn', 'gameplan-learning-loop.spec.ts', 'a deck shown and left, then owed',
+    [["this._practiceRows(t),t.goal&&this._paintGameplanProgress(t)", "this._practiceRows(t),this._paintGameplanProgress(t)"]],
+    'Master the game draws its page'],
 ]
 const only = process.env.NEURAL_MUTANT_ONLY ? new RegExp(process.env.NEURAL_MUTANT_ONLY) : null
 const hash = bytes => createHash('sha256').update(bytes).digest('hex')

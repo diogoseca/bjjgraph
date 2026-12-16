@@ -248,6 +248,40 @@ test("capped due deck requires real reviews, one failure clears today's debt and
   await expect(page.locator('[data-gameplan-current]')).toContainText("A new day");
 });
 
+// A SESSION NOT DRAWN YET IS DRAWN WHOLE (PR #532, 16 Dec 2026; app.src.jsx `_practiceAppend`). study-story.spec.ts:26 went red on
+// CI twice in 50 runs, "the corridor is drawn in Master the game" (0 of 1): a press on Master the game made a session that was
+// `engaged` as it opened, the plan's append painted that session before it was drawn, and `_paintPractice` threw (`s.goal`
+// undefined), leaving Master the game open with nothing drawn. A session is engaged as it opens when its first owed deck was
+// already shown in this page (`_deckState`, kept across sessions), or when today's count moves under the plan's build (a press
+// at the stroke of midnight: CI's second red); reproduced locally only with the page's midnight struck inside the story (3 of
+// 36, and 1 of 12 on dev's own gameplan.js). Here the first way is made with no clock: a card of the open deck shown and left
+// unanswered, the session ended (the drawer shut and opened on its list, `_exitStudyTo`, the way study-story left its study),
+// that deck made the day's oldest debt (a fixture write, as this file's other tests seed `srs`), and Master the game pressed
+// again. MUTANT practice-append-undrawn (tests/artifacts/neural_app_mutants.mjs: the fix taken out, its two paints alone) ->
+// red at "Master the game draws its page".
+test("a deck shown and left, then owed: Master the game opened again draws its page", async ({ page, isMobile }) => {
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(String(e)));
+  const { fixture } = await setup(page, false);
+  await noNewMaterial(page);
+  await openPractice(page, isMobile);
+  await hit(page, '[data-master-bar] [data-mini-reveal]', isMobile);
+  const shown = await page.evaluate(() => { const a = (window as any).__neural, s = a._session, k = s.keys[s.idx]; return a._deckState?.[k]?.revealed ? k : null; });
+  expect(shown, "a card of the open deck is shown, not answered").toBeTruthy();
+  await page.evaluate(() => { const a = (window as any).__neural; a.toggleExplorer(); a.toggleExplorer(); });
+  expect(await page.evaluate(() => (window as any).__neural._session), "the session is over").toBeNull();
+  await page.evaluate(({ k, day }: { k: string, day: number }) => {
+    const a = (window as any).__neural, c = a._cardsOf(a.flashcards.decks[k])[0];
+    a.srs[k] = { ...(a.srs[k] || {}), [a.cardKey(c)]: [day - 10, 3, day - 14] };
+  }, { k: shown as string, day: fixture.day });
+  const owed = await page.evaluate(() => (window as any).__neural.bucketTechniques("due"));   // the day's owed decks, the order Master the game opens on
+  expect(owed[0], "the shown deck is the first owed").toBe(shown);
+  await hit(page, '[data-explore-stats] [data-b="due"]', isMobile);
+  await expect(page.locator(".ng-drill[data-practice-page]"), "Master the game draws its page").toHaveCount(1);
+  await expect(page.locator(".ng-drill[data-practice-page] .ng-corridor"), "with its corridor").toHaveCount(1);
+  expect(errors, "and no page error").toEqual([]);
+});
+
 test("live debt changes without reranking; missing provider remains visible through refresh", async ({ page, isMobile }) => {
   await setup(page, false);
   await openPractice(page, isMobile);
