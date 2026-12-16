@@ -257,3 +257,15 @@ test("page: a press on another tile beside the wall is not a wall action; the wa
   expect((await walls(page)).slice(1).map((w) => w.action), "the control: the wall tile's own ✕ is one").toEqual(["section_toggle"])
   await e.settle()
 })
+
+/*
+ * MUTANTS (v1.404.0; 19 of 19 red, each one edit to one file, the app's rebuilt and served): the shown event never sent (all
+ * four); sent on every render (app); sent for every page (hold off); Keep playing, a link, the tile's ✕, Undo and Settings each
+ * silent (app; app and page; page and beside; page; page); `signed_in` not read from the façade (app); the app's count not
+ * carried (app); the edge's wall not seen (hold off, page, beside); any press a wall action (page's index row, beside); a press
+ * on any tile a wall action (beside); and in meter.src.js the slot misnamed, the address sent, no section, `signed_in` ignored
+ * (app, page; tests/meter.test.mjs 9); in the edge, its wall without its count (page; tests/allowance_edge.test.mjs) and a held
+ * page without postscript.js (tests/allowance_edge.test.mjs only: the harness here serves the analytics as a stand-in queue).
+ * NOT COVERED: an app that does not boot sends nothing (no JavaScript, a failed bundle), by design: the page has no capture of
+ * its own. Browsers other than Chromium.
+ */
