@@ -91,12 +91,21 @@ const NG_PQ_BEST = 6;         // a position's owed worth is its six best
 const NG_PQ_NEW = 0.75;       // what an answer to a never-answered thing brings back
 const NG_PQ_GUARD = 3;        // the owed things due longest, asked every session whatever their worth
 const NG_PQ_SLOTS = 4;        // new cards a deck can give in one day: its visit's 4
-// WIN CHANCE ONLY, NO SETTING (U267 a, the owner, 7 Dec): a new thing is worth what it adds to your chance of winning the roll,
-// the number every card shows. A loss and a roll that runs out are both "not a win" ("if i want to win the tournament, i gotta
-// increase the win chance every time"), so there is no loss weight to choose. It was 3 from 1 Dec (his U229 c) and LOSS1's
-// setting (PR #507) closed unmerged. The weight only ever acted through rolls that run out: with every roll decided on points,
-// weights 0 to 5 gave the same order (reports/planner.md, LOSS2). The λ parameter stays for the units; nothing else reads this
-export const NG_PQ_LOSS = 0;
+// A WIN IS +1, A LOSS IS -1, NO SETTING (LOSS4, v1.402.0; the owner, 14 Dec 2026, answering U281 "the loss weight as a
+// setting: what is the default?"): "all available options are bad - a loss is like -1 and a win is +1, challenge me fi you think
+// there's a better way to go about this that doesnt involve showing an extra setting to the user pls". So a new thing is worth
+// what a right answer adds to the chance to WIN a roll from standing, minus what it adds to the chance to LOSE it: FLOW's
+// `win − λ·loss` at λ 1. A roll that runs out (FLOW's horizon, `NG_FLOW_H` plies) counts 0, between the two. No setting, no
+// Settings row, no stored key, nothing synced, and the number every card shows stays the chance to win (29 Sep: one card
+// number). It replaces U267 a (7 Dec: win chance only, λ 0, "if i want to win the tournament, i gotta increase the win chance
+// every time") and the Settings row U281 asked about; before that it was 3 (U229 c, 1 Dec), and LOSS1's setting (PR #507)
+// closed unmerged. 0 never reached production: PRODUCTION (v1.363.0) runs 3, so a production player moves 3 → 1 and a dev
+// player 0 → 1 (PR #532's reader, M2). The weight acts only through rolls that run out: were every roll decided, win − loss
+// would be 2·win − 1, the order of win alone (LOSS2). What it moves, from 3 and from 0, for a new white belt and players two
+// and six weeks into Master the game: tests/artifacts/loss4_measure.json, recomputed by tests/artifacts/_loss4_measure.mjs. Read by `ngPracticeOrder` alone (the
+// plan's new things and its More new cards); the λ parameter stays for the units. NOT this constant: My weak spots rank at
+// FLOW's own 2 (`flowScore`, `NG_EDGE_LAM` in app.src.jsx), and the cards and the hand rank win first, losses only on a tie
+export const NG_PQ_LOSS = 1;
 // where the value is measured from: standing (his note, and U80 b, 30 Oct: Practice gains from a standardized standing start)
 export const NG_PQ_START = "standing-position";
 // HOW OFTEN THE PLAN PRICES AGAIN while it picks today's new things (the owner's U244, "then the next, then the next"): "item",
@@ -465,8 +474,8 @@ export function ngPracticeOrder({ day, goal, srs, stage, decks, game, seats, liv
           const c = { valued: 0, zero: 0, negative: 0, unmatched: 0 }, p0 = memo.solves.get(""), seen = new Set();
           for (const it of built.items) if (it.row == null && !seen.has(it.id)) { seen.add(it.id); p0(it, c); }
           value = { status: "ok", lam, start, counts: c, solves: memo.solves.size };
-          // ONE NEW CARD OF A DECK, AT THE SAME PRICE (PLAN2): what a card of any deck adds to the chance of winning a roll from
-          // the same start, from the solve before today's new things (no solve of its own). "More new cards" reads it
+          // ONE NEW CARD OF A DECK, AT THE SAME PRICE (PLAN2): what a card of any deck adds to the value of a roll from the same
+          // start (win − λ·loss, `NG_PQ_LOSS`), from the solve before today's new things (no solve of its own). "More new cards" reads it
           // (gameplan.src.js, `ngGameplanWorth`), so the decks it adds prepare for the same roll as today's
           deckValue = (dk) => p0({ kind: "card", deck: dk });
         }
@@ -657,7 +666,8 @@ function ngPqTech(K) {
  * roll from `start`, from FLOW's exact adjoint at the player's mastery. Pure. `flow` is the app's FLOW score ({kernel,
  * personal}: the kernel of this ruleset's game, and the player's own policy once they have rolled), `mastery` the app's
  * `mastery(deckKey)` (the game's: answers and known moves, 0..0.15), `game` the rating's game (a seat's dealt hand, for a
- * move's share of its seat). `lam` 0 prices the chance of winning alone. Returns {status, g: Map(id → value), counts}:
+ * move's share of its seat). `lam` 0 prices the chance of winning alone; 1 (`NG_PQ_LOSS`, LOSS4) a win +1, a loss -1.
+ * Returns {status, g: Map(id → value), counts}:
  * status "ok", "no-flow" (no kernel yet) or "no-start" (the kernel holds no seat of `start`); counts (positive, so a join
  * that met nothing cannot pass for a world of zero values): `valued` things priced above 0, `zero`, `negative` (FLOW's
  * backfiring class: they count 0 in the order), `unmatched` (a card's deck or a move's technique the kernel does not hold).
