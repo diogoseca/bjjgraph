@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
-import { journey } from "../dsl";
+import { journey, lateSettingsGlide, settingsGlideDone } from "../dsl";
 
 /**
  * SETTINGS IS ONE PAGE OF GROUPS, WITH ITS GROUP LIST ALWAYS IN VIEW, IN A FRAME THAT BREATHES (SET1, v1.295.3).
@@ -239,8 +239,12 @@ function assertHeads(g: Geo, where: string) {
  *  scroll events delivered. SET1-RED (PR #451's first CI run): this waited for the scroll alone, so on CI the frame was read
  *  while the card's entrance (ngCardIn, 0.28 s, an 8 px slide) was still moving it: 30.68 px from the bottom at 800x900 and
  *  [0, 1, 390, 632] at 390x631. Seeking that animation to 150 ms reproduces both to the hundredth (30.69, [0, 1, 390, 632]);
- *  finished, the card rests at exactly 32 and [0, 0, 390, 631]. The tolerance is unchanged: the frame is read where it rests. */
+ *  finished, the card rests at exactly 32 and [0, 0, 390, 631]. The tolerance is unchanged: the frame is read where it rests.
+ *  NOTIF284 (16 Dec 2026): the 150 ms below is also passed by a group press whose glide has not STARTED yet (its first movement
+ *  comes 98-134 ms after the press here, later on a slow runner), so a press is first waited for until its glide arrives or lapses
+ *  (`settingsGlideDone`, e2e/dsl.ts, which `j.settingsAtRest()` uses too). Pinned by "a group's glide that starts 300 ms late" below. */
 const settled = async (page: Page) => {
+  await settingsGlideDone(page);
   await expect
     .poll(
       () =>
@@ -458,6 +462,28 @@ for (const [w, h, touch] of [
       expect(own, "each of them lit by its own heading's arrival").toBe(tall);
     });
   });
+
+/** NOTIF284 (16 Dec 2026): A GROUP'S GLIDE THAT STARTS LATE IS STILL WAITED FOR. On e2e-full's slow shard a press's glide began after
+ *  the 150 ms stillness window had passed, and notifications-tab.spec.ts:284 pressed On at y=4015 with the panel unmoved. Here the
+ *  press's glide is held back 300 ms (`lateSettingsGlide`, e2e/dsl.ts), that slow start made certain, and `settled()` must still read
+ *  the frame where the glide ends: Articles at the panel's top, and lit. Articles, not Email: a glide to a group at the panel's foot
+ *  ends with the LAST group lit (the app's 900 ms press hold lapses before a ~1 s glide arrives: an app finding of NOTIF284's, not
+ *  this wait's, left for its own ruling). MUTANTS, each alone, against a green run: `settingsGlideDone` made a no-op -> red here at
+ *  "the reading heading is at the panel's top (it is 2637.0 px down, scrollTop 0)" and in notifications-tab.spec.ts's NOTIF284 test;
+ *  its call dropped from `settled()` only -> red here only; the app's `_settingsHold` renamed -> red here at the same heading claim;
+ *  the app's press never gliding -> red here at "the press's own glide was the one held back, once" (nothing was held). */
+test("NOTIF284: a group's glide that starts 300 ms late is waited for, and the frame is read where it ends", async ({ page }) => {
+  const j = journey(page);
+  await j.boot("/", { beforeNavigate: (p) => lateSettingsGlide(p) });
+  await openSettings(page, "app");
+  await settled(page);
+  assertAt(await geo(page), "app", "opened");
+  await page.evaluate(() => { (window as any).__lateGlideMs = 300; });
+  await j.clickByMouse('[data-settings-tab="reading"]', "the Articles group");
+  await settled(page);
+  expect(await page.evaluate(() => (window as any).__lateGlides), "the press's own glide was the one held back, once").toBe(1);
+  assertAt(await geo(page), "reading", "pressed, its glide 300 ms late");
+});
 
 test("a resize with Settings open re-derives the list: a rail at 1440, chips with an honest fade at 390, a rail again", async ({ page }) => {
   const j = journey(page);

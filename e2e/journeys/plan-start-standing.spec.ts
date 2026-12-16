@@ -9,8 +9,9 @@ import { journey, masterListSeam } from "../dsl";
  *
  * THE CLAIMS, pressed as a player does (a real mouse at 1074x796, a touch tap at 390x631, each at a measured point the control
  * owns; the keyboard at 1074x796):
- *  1. DAY ONE: a player with no answer at all opens Practice on the value order from standing, win chance only (the plan's
- *     `value`: start standing-position, weight 0), with no fallback named. Its first visit is a standing seat (takedowns and guard
+ *  1. DAY ONE: a player with no answer at all opens Practice on the value order from standing, a win +1 and a loss -1 (the
+ *     plan's `value`: start standing-position, weight 1 since v1.402.0, LOSS4; 0, win chance only, until then), with no fallback
+ *     named. Its first visit is a standing seat (takedowns and guard
  *     pulls first). Until v1.398.0 this player got the weak spots (`orderStatus` "empty", order "oldest"): VISION1's one gap.
  *     A FAST TAPPER TOO (round 2, PR #523's reader, M1): the planner's chunk is held past the press (the warm-up lives in it, so
  *     the press lands before any price, by construction) and then let through. The plan the session opens with is the traffic
@@ -309,7 +310,7 @@ for (const [w, h, touch] of [
           kinds: [...document.querySelectorAll("[data-session] [data-session-row]")].map((x) => x.getAttribute("data-practice-kind")) };
       });
       expect(r.orderStatus, "the value order, not a fallback").toBe("ok");
-      expect(r.value, "priced for a roll from standing, win chance only").toEqual(["ok", "standing-position", 0]);
+      expect(r.value, "priced for a roll from standing, a win +1 and a loss -1 (LOSS4)").toEqual(["ok", "standing-position", 1]);
       expect(r.beats, "no fallback named").toEqual([]);
       expect(r.due, "nothing is owed").toBe(0);
       expect(r.kinds.length, "a session is served").toBeGreaterThan(0);

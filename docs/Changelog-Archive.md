@@ -27262,6 +27262,161 @@ challenge and the patch stay silent). Mutants, each alone, against a green run (
 "a snapshot's coin: its beat, and nothing else spoken"; the snapshot guard dropped (everything announced) -> the same; the
 coin's card dropped -> "its Mat Coin card"; its event dropped -> "neural_coin_earned".
 
+## v1.402.0 — Master the game picks new things by a win +1 and a loss −1: no setting (LOSS4; the owner's answer to U281, 14 Dec 2026)
+
+**The owner, 14 Dec**, on U281 ("the loss weight as a setting: what is the default?"): "all available options are bad - a loss
+is like -1 and a win is +1, challenge me fi you think there's a better way to go about this that doesnt involve showing an extra
+setting to the user pls". No setting, no Settings row, no stored key, nothing synced. It replaces U267 a (7 Dec, v1.382.0: win
+chance only) and the Settings row U281 asked about.
+
+**What changed:** `NG_PQ_LOSS` → 1 (practice-queue.src.js). On dev it was 0 (win chance only, U267 a, v1.382.0); PRODUCTION
+(v1.363.0) runs 3 ("a loss counting as 3 wins", U229 c): 0 never reached it. So a production player moves 3 → 1 and a dev player
+0 → 1, in OPPOSITE directions (PR #532's reader, M2: the first measure took 0 for today's players). Checked in the code first: a
+new thing's value is FLOW's `win − λ·loss` over a roll from standing (`ngFlowV0` / `ngFlowAdjointSteps`, read by
+`ngPqValueSteps`), and a roll still undecided at FLOW's horizon (`NG_FLOW_H`, 11 plies) counts 0. So λ 1 is exactly "a win +1,
+a loss −1, a roll that runs out 0". Read by `ngPracticeOrder` alone: the plan's new things and its More new cards (`deckValue`,
+the same solve). What a player sees: the order of new things and of More new cards' decks, and two sentences of the plan's
+reasons (below). No number changes: every card's number stays the chance to win (29 Sep). The weight acts only through rolls
+that run out: were every roll decided, win − loss = 2·win − 1, the order of win alone (LOSS2).
+
+**Measured** (tests/artifacts/_loss4_measure.mjs, numbers in tests/artifacts/loss4_measure.json; two runs print the same table;
+the app's own plan equals the λ 1 order for all 10 players). A new white belt, and real-shaped players built by rule: 14 and 42
+days of Master the game, 20 new things a day answered right, nothing due, their past dealt by this tree's planner at λ 3
+(production's weight) or at λ 0 (dev's). FLOW's 11-ply roll after the plan's first 20, from standing (the plan's start) and two
+ground starts (half on each seat), in points. "Defence" is a set, not a verdict: picks on a bottom seat or a Defender deck.
+
+PRODUCTION, 3 → 1 (players with answers; production's planner differs beside the weight: a record with no answer, and More new
+cards, get My weak spots there until PLAN2, v1.398.0, so its new white belt is never dealt the λ 3 list, and More is not compared):
+- two weeks, gi: 16 of the first 20 change place, 12 are new things; defence 8 → 0. Standing win 78.81 → 79.07 (+0.268), loss
+  7.01 → 7.15 (+0.141); closed guard +0.305 / +0.070; side control −0.011 / +0.385. No-gi: 16 / 8; defence 10 → 4; standing
+  +0.123 / +0.085; closed guard +0.222 / +0.050; side control −0.011 / +0.159. What goes: escapes from under side control, the
+  turtle, Defender cards of side-control finishes (no-gi: guard recovery and sweeps from the bottom); what comes: attacks from
+  high mount, back control and technical mount (no-gi: high mount, the mounted triangle, S mount);
+- six weeks, gi: 20 / 16; defence 10 → 0; standing +0.070 / +0.016; closed guard +0.142 / −0.012; side control +0.083 / +0.009.
+  No-gi: 20 / 16; defence 11 → 4; standing +0.002 / +0.051; closed guard +0.032 / +0.010; side control +0.038 / +0.020.
+So for production mostly a little more winning and a little more losing: λ 3 bought less losing with less winning, and 1
+trades part of it back.
+
+DEV, 0 → 1 (players since 7 Dec, and every new white belt after the promotion):
+- new white belt, gi: 16 / 4; defence 8 → 12. Standing win +0.046, loss −1.383; closed guard +0.150 / −1.192; side control
+  +1.760 / −3.383. No-gi: 13 / 5; defence 8 → 8; standing −0.157 / −0.940; closed guard +0.025 / −0.991; side control +1.465 /
+  −2.873. The escapes under side control (Elbow Escape to Guard, Shrimp Escape and the deck) come forward to places 5 to 8;
+- two weeks, gi: 20 / 16; defence 10 → 20; standing −0.213 / −0.412; closed guard −0.318 / −0.274; side control +0.484 / −1.195.
+  No-gi: 20 / 17; defence 8 → 20; standing −0.068 / −0.412; closed guard −1.070 / +0.375; side control +0.517 / −1.063. Escapes
+  come first: gi from side control, mount, the back and the mounted triangle (for De La Riva and high-mount attacks), no-gi from
+  side control, mount, the front headlock and the back (for high-mount attacks and sweeps);
+- six weeks, gi: 20 / 20; defence 2 → 20; standing +0.013 / −0.094; closed guard +0.023 / −0.099; side control +0.035 / −0.139.
+  No-gi: 16 / 16; defence 4 → 19; standing +0.002 / −0.110; closed guard +0.030 / −0.115; side control +0.150 / −0.268;
+- More new cards, first 10 decks: 5 to 10 change place, 1 to 6 are new (Side Control|Bottom comes in fourth for the new player).
+The plan optimises from standing only; from closed guard the no-gi two-week player loses on both (−1.070 / +0.375). For the
+new white belt λ 3 would have dealt 16 and 12 defence picks of 20 (gi, no-gi). All of it is inside the model: the λ 1 list is
+chosen by FLOW and judged by FLOW, and these players never rolled (`pi` null).
+
+**Not changed, each with a recommendation** (the survey, counted on dev's tree: `NG_PQ_LOSS` 3 lines in neural/src, its definition and two
+defaults; `lam` 49 lines in 5 files; `LAM` or `_evLam` 21 lines in 7; the lexicographic objective 7 lines in 2):
+- My weak spots rank at FLOW's 2 (`flowScore`, `NG_EDGE_LAM`), and so does the plan's ranking while FLOW is cold. +1/−1 would
+  change it; one rule everywhere argues for 1. Ruled (the orchestrator, 14 Dec): yes, as its own measured PR after this one
+  (LOSS5, measured as LOSS3 measured 2 → 0).
+- EDGE (`NG_EDGE_LAM` 2; the wire ships `evLam` [2] only): the hand's order before Win % arrives, FLOW's e0 feature, and the MDP
+  variant's `lossAversion` key. EDGE is drawn nowhere (`edgeMark` has no caller). Moving it means re-emitting the wire and the MDP
+  variants. Ruled: EDGE stays.
+- Win % and the hand: max win, then min loss, then min unfinished (mdp-model.src.js, choice-value.src.js). The card shows the
+  chance to win; unchanged by his 29 Sep rule.
+- The opponent: positional counters by the authored strength pair (`oppVal`), finishes sampled; FLOW's opponent samples the
+  authored shares. No weight. The rank ladder already counts a win +1 and a loss −1. The belt test decides a roll that runs out on
+  points. The Python `lam` values are FLOW's and EDGE's 2 (`solve_flow.py`, `solve_edge_values.py`); no twin of this constant.
+
+**The words** (the reader's M1). Six sentences in gameplan.src.js said new things come by how much they raise the chance of
+winning. Two said "the ones that MOST raise your chance of winning a roll from standing first": false at λ 1, since a win-only
+order raises it more for three of the six dev players above. Both now say the rule as it is: "first what most improves a roll
+from standing: more wins, fewer losses" (in the plan's reasons, after "the way you play"; and for More new cards), 4 bytes
+shorter each because the deferred bundle sat at its ceiling. The four "picked for how much they raise your chance of winning"
+stay, the shorter truth (the orchestrator's ruling): 0 of the 80 λ 1 picks the reader checked has a negative win gain of its own.
+
+**Pins:** tests/artifacts/plan_value_first20.json re-pinned (PLAN_VALUE_UPDATE=1; plan_blend.test.mjs passed 20 / 20 on dev's
+source and the same wire first): gi fresh 16 places / 4 new, one 16 / 4, white 12 / 4, top 8 / 0, guard 10 / 2, chink 2 / 0;
+no-gi fresh 13 / 5, one 13 / 5, white 12 / 4, top 16 / 1, guard and chink 0; a day of reviews 0 (it prices nothing). Restated,
+none deleted: tests 5 and 7 at λ 1; test 7's and test 17's reason text and gameplan-learning-loop's (the new words);
+plan-start-standing's day-one value [ok, standing, 1]; test 9 loops λ 0 and 1 (it looped `[0, NG_PQ_LOSS]`, which W3 makes λ 0
+twice: the reader's L1) and now also checks that the plan's order beats the win-only order on win − loss. The app rows re-seeded
+twice (validate:build-shape:app). No MDP-bound file changed (app.src.jsx untouched).
+
+**Mutants:** W3, the weight back at 0: plan_blend tests 5, 7, 8 and 9 red (9 at the win-only comparison, "the plan's order
+0.3779, the win-only order 0.3779": its loop alone stays green). W4, the two old sentences back: tests 7 and 17 red. W1 re-run at
+production's 3: tests 5, 7 and 8 red. Both recorded
+in plan_blend.test.mjs's header; each file put back from its copy.
+
+**Payload** (both served app dirs deleted first, then dev:neural:app): eager gzip 394,455 B, dev's own figure to the byte;
+deferred raw 585,915 B of its 585,923 B ceiling (−8 B, gameplan.js 80,837 → 80,829 B: the two sentences). The ceiling is not
+moved here.
+
+**Synced with dev v1.401.0** (15 Dec 2026; PR #530, YOU & YOUR BELT, dev 5630630a2), a real merge at 53cf8d365. Four conflicts,
+all bookkeeping: the version keeps 1.402.0; the fingerprint is dev's whole, this branch's app rows re-seeded last; this archive
+takes dev's v1.401.0 entry first, then this one whole; the lockfile keeps 1.402.0. Every source file auto-merged. On the merge:
+the measure gives the same tables to the digit (the harness and app.src.jsx moved on dev; the plan's order did not);
+plan_blend, practice_queue, gameplan_stats_repaint and belt_avatar 80 / 80; gameplan-learning-loop, plan-start-standing,
+practice-order and practice-mix 61 passed, 1 skipped by its own rule (390x631 "after 100 decks"). Payload (both served app dirs
+deleted first): deferred raw 591,893 B of dev's 591,901 B ceiling (−8 B, gameplan.js 80,764 → 80,756 B: the belt's charset
+utf8 is dev's −73 B, the two sentences this PR's −8 B); eager gzip 397,687 B, no eager file changed by this PR. No ceiling moved.
+
+**Shard 3's red at 388360ff5, classified, and dev e5871112f merged** (15 Dec 2026). opponent-off :85 at 390x631 threw on its fold
+check (`boundingBox()` null) while the shard ran out of its 45 minutes (595 of 628 tests). It is test timing, not this PR and not
+the belt: `paintChoiceValues` rewrites each card's stats by innerHTML (since bfdfad39d), so the `.ngodds` label is a new node on
+every paint with the same text, and the check reads its box once. Crossed at 390x631: this branch 8 / 105 red, dev's own
+gameplan.js in its place 7 / 45, the pre-belt branch 9630d021d rebuilt 3 / 30, both at 4x CPU 0 / 10; on CI 1 red in 43 over the
+last 40 e2e-full runs. A diagnostic copy saw the label connected, unhidden and on screen (y=464) 17–24 ms either side of each
+null. The spec is not changed here (its owner's call: a retrying read keeps the same claim). Then dev e5871112f (PR #531, spec
+and unit only) merged at f7837de9f with no conflict; no app file moved.
+
+**The fold check fixed in the spec** (15 Dec 2026, the orchestrator's ruling; no app change). opponent-off's FOLD at 390x631 now
+reads the move %'s box by a retrying poll that retries a null read only; the bound is unchanged. Two controls in
+tests/artifacts/neural_app_mutants.mjs, on the served neural.js against a green baseline: off-fold-odds-below (the move % 700 px
+down) is killed at "the move % is on screen", on the one-shot form and on the poll alike; off-fold-odds-unlaid (never laid out) is
+killed at the poll. The fixed test x60 at 390x631: 60 passed; the whole spec 18 of 18.
+
+**Synced with dev v1.401.6** (15 Dec 2026; PR #537, dev a996eaefd; on the orchestrator's word, once), a real merge at 8e2db0875.
+Four conflicts, all bookkeeping: the version and the lockfile keep 1.402.0; the fingerprint is dev's whole, this branch's app
+rows re-seeded last; this archive takes dev's v1.401.2-v1.401.6 entries first, then this one whole, at 2,576,117 characters of
+the 2,613,038 cap dev raised today under D-316. Every source file auto-merged; dev's opponent-off change (WINFADE, Normal's win
+bar) is in another test, so the fold poll stands as tested. On the merge, both served app dirs deleted first, then dev:neural:app:
+the fold mutants' minified target is still unique in neural.js (count 1, nothing retargeted), and both are killed again at their
+claims against a green baseline (off-fold-odds-below at "the move % is on screen at 390x631 (1164..1184)", off-fold-odds-unlaid
+at the poll's "the move % has a box"); the served neural.js and neural.css restored byte for byte. The fold test x30 at 390x631:
+30 passed; opponent-off whole 18 of 18; gameplan-learning-loop, gameplan-study-live, loss-aversion, plan-start-standing and
+practice-tap-plan 42 passed, 1 skipped by its own rule (390x631 "after 100 decks"); plan_blend, practice_queue,
+gameplan_stats_repaint, belt_avatar, study_uncounted, study_no_coins, agent_discovery, corpus_census and deploy_gate 131 / 131.
+Payload: deferred raw 591,893 B of dev's 591,901 B ceiling (gameplan.js 80,764 -> 80,756 B, the two sentences, the only app row
+this PR moves); eager gzip 398,348 B, dev's own level (no eager file changed here). No ceiling moved.
+
+**Shard 4's red at 363c8d490, an app fault found and fixed** (16 Dec 2026; the orchestrator's order: classify by a cross, say
+app or timing, fix what it is on this branch). study-story.spec.ts:26 failed at its third `openCorridor` (after the reload): 30 s,
+`[data-practice-page] .ng-corridor` 0 of 1, the drawer on Explore's list with no practice card. It is not this PR's: the cross
+under the lock gave this branch's gameplan.js 20 / 20 and dev's own (sha adfd7c6e) 20 / 20, 4x CPU 5 / 5; the last 40 e2e-full
+runs held 1 earlier red of it in 49 attempts, a5bd18505 (#535's run, `NG_PQ_LOSS` 0, before #534), the same assertion at the
+second `openCorridor`. Not reproduced plainly in 101 local runs (x40 and x16 at 4 workers, 4x CPU too, an instrumented copy).
+The lead was in the page: the second red's press fell at 00:00:00.3Z, the CI browser's local midnight, and its slab read
+"0 answered today". An uncommitted copy of the test whose page Date strikes midnight X s in (X 2-20 s) went red 3 / 36 on this
+branch and, at X 12-15 s, 1 / 12 on dev's gameplan.js; every red traced `_goalPress` > `openPlanSession` > the session made and
+the 3 s frame armed, then no `renderSession`, no `applyDeckVisibility`, and a page error: `TypeError: Cannot read properties of
+undefined (reading 'children')` at `_paintPractice` < `_paintGameplanProgress` < `_practiceAppend` < `openPlanSession`.
+THE FAULT (dev's app.src.jsx): a press makes the session and appends the plan BEFORE drawing it; a session `engaged` as it
+opened (its first owed deck already shown in this page, `_deckState`, kept across sessions; or today's count moving under the
+plan's build, the midnight press) took the append's in-place branch, which painted progress into a page not there, threw, and so
+never reached `openPlanSession`'s own draw: Master the game open with nothing drawn until a reload. A player meets it by showing
+a card and leaving, then pressing Master the game while that deck is the day's first debt, or by pressing at midnight.
+THE FIX: that branch paints only a session whose page is drawn (`if (s.goal)`); a session not drawn yet is drawn by its opener
+right after, as every session is. The first form (draw it whole there, `renderSession`) broke three units that pin "an engaged
+surface is never rebuilt" (gameplan_runtime P1-C and P1-D, gameplan_study_host_app's active queue): their sessions are not drawn,
+and the plan's landing must not rebuild a page under the player; the guard keeps that, 105 / 105 on those files and 2,259 /
+2,259 units. PIN: gameplan-learning-loop.spec.ts "a deck shown and left, then owed: Master the game opened again draws its page"
+(a card of the open deck shown, the session ended by the drawer shut and opened, that deck made the oldest debt, the press: the
+page, its corridor, no page error); two earlier drafts of it failed at their own preconditions (Again advances the card; the
+seeded deck was not the open one), read by a probe of `_deckState`. MUTANT practice-append-undrawn (neural_app_mutants.mjs, the
+guard taken out) killed at "Master the game draws its page" against a green baseline. On the merge with dev cfc47d49b (PR #539,
+spec only): the pin 3 / 3, the midnight copy 12 / 12 (it was 4 / 48 red before the fix), study-story 2 / 2, gameplan-learning-loop
+12 / 12, master-list, practice-page, practice-order, practice-landing-press, practice-card-first and corridor-reach
+139 / 139. Payload: eager gzip 398,352 B (+4 B, the guard), deferred raw 591,893 B of 591,901 B. No ceiling moved.
+
 ## v1.403.0 — Over a running roll a resting mouse on a dealt move is sent the hover's pulse from where you stand; the pulses' clock and the star's light tightened (ROLLPULSE: U272 b, and the reader's Q1 and Q2 on PR #511; 16 Dec 2026)
 
 **What changed.** HOVER3 (v1.399.0) sent a dashed pulse from the main node to a node a resting mouse lights, and only where

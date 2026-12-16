@@ -1,7 +1,8 @@
 // THE VALUE ORDER (v1.340.0, BLEND1; the owner's U230 c and U243, 1 Dec 2026) — what Master the game's NEW material comes by:
 // the gain a right answer brings to `win − λ·loss` over a roll from standing, the way the player plays (FLOW's exact adjoint),
-// traffic ordering only equal values. λ is 0 since v1.382.0 (U267 a, 7 Dec: win chance only, no setting): the gain in the
-// chance to WIN; until then 3 (U229 c). neural/src/practice-queue.src.js (`ngPracticeValue`, `ngPracticeVisits({value})`,
+// traffic ordering only equal values. λ is 1 since v1.402.0 (LOSS4; the owner, 14 Dec: "a loss is like -1 and a win is +1", no
+// setting): the gain in the chance to win less the gain in the chance to lose; 0 from v1.382.0 (U267 a, win chance only), and 3
+// until then (U229 c). neural/src/practice-queue.src.js (`ngPracticeValue`, `ngPracticeVisits({value})`,
 // `ngPracticeOrder({flow, mastery})`), the planner's words (neural/src/gameplan.src.js) and the app's join (`planSummary`).
 //
 // Part 1 pins the law on worlds priced by hand. Part 2 pins the value against FLOW itself on the real wire. Part 3 pins the
@@ -56,6 +57,13 @@
 //                                                                             players' first 20 new things are frozen"
 //   W2  the words back (", a loss counting as 3 wins" after "the way you play") → "the app prices new things by value, and says so"
 //                                                                             and e2e/journeys/gameplan-learning-loop.spec.ts
+// MUTANTS (v1.402.0, LOSS4: a win +1, a loss -1, the owner's answer to U281, 14 Dec), the same way:
+//   W3  the weight back at 0 (v1.382.0's win chance only)                    → "a card's value is FLOW's gain from standing…", "the app
+//                                                                             prices new things by value, and says so", "the six
+//                                                                             players' first 20 new things are frozen" and (since the
+//                                                                             reader's L1) "the value order raises the chance of winning…"
+//   W4  the two sentences back to "the ones that most raise your chance of     → "the app prices new things by value, and says so" and "More new
+//       winning a roll from standing first" (false at λ 1: the reader's M1)       cards come by value from standing…"
 // NOT COVERED here: the page in a browser (the Master-the-game journeys read the plan's words: e2e/journeys/srs-due.spec.ts,
 // practice-page.spec.ts, gameplan-learning-loop.spec.ts); how long one solve takes on a phone (16 ms in node on the build box).
 //
@@ -195,22 +203,23 @@ test("a card's value is FLOW's gain from standing, at its λ", () => {
   assert.equal(decks.length, 4, "the sample decks are in the kernel");
   const items = decks.map((dk) => ({ id: dk + "#0", kind: "card", deck: dk, seat: dk, row: null }));
   const d0 = ngFlowStart(K, { posId: NG_PQ_START }).d0, m = new Float64Array(K.deckKeys.length);
-  for (const lam of [NG_PQ_LOSS, 1]) {
+  for (const lam of [0, NG_PQ_LOSS]) {
     const v = ngPracticeValue({ items, flow: F, mastery: (k) => a.mastery(k), game, lam });
     assert.equal(v.status, "ok");
     const grad = ngFlowAdjoint(K, m, lam, NG_FLOW_H, null, d0).grad;
     for (const it of items) assert.equal(v.g.get(it.id), grad[K.deckIdx.get(it.deck)] * 0.03, `λ ${lam}: ${it.deck}`);
   }
-  // WIN CHANCE ONLY (U267 a, the owner, 7 Dec): with no λ given, a card is worth its gain in the chance to WIN alone, FLOW at λ 0.
-  // A loss and a roll that runs out are both "not a win". Until v1.382.0 the weight was 3 (U229 c); LOSS1's setting never shipped
-  assert.equal(NG_PQ_LOSS, 0, "no loss weight: \"if i want to win the tournament, i gotta increase the win chance every time\"");
-  const vd = ngPracticeValue({ items, flow: F, mastery: (k) => a.mastery(k), game }), g0 = ngFlowAdjoint(K, m, 0, NG_FLOW_H, null, d0).grad;
+  // A WIN IS +1, A LOSS IS -1 (LOSS4, the owner, 14 Dec): with no λ given, a card is worth its gain in (the chance to win) minus
+  // (the chance to lose), FLOW at λ 1; a roll that runs out counts 0. Until v1.402.0 it was the win alone (λ 0, U267 a, 7 Dec), and
+  // until v1.382.0 a loss counted 3 (U229 c); LOSS1's setting never shipped, and U281's Settings row is not made
+  assert.equal(NG_PQ_LOSS, 1, "no setting: \"a loss is like -1 and a win is +1\"");
+  const vd = ngPracticeValue({ items, flow: F, mastery: (k) => a.mastery(k), game }), g1 = ngFlowAdjoint(K, m, 1, NG_FLOW_H, null, d0).grad;
   assert.equal(vd.status, "ok");
-  for (const it of items) assert.equal(vd.g.get(it.id), g0[K.deckIdx.get(it.deck)] * 0.03, `win only, no λ given: ${it.deck}`);
+  for (const it of items) assert.equal(vd.g.get(it.id), g1[K.deckIdx.get(it.deck)] * 0.03, `a win +1, a loss -1, no λ given: ${it.deck}`);
   assert.equal(NG_PQ_START, "standing-position", "the value is measured from standing (his note; U80 b)");
   // the start and the weight are each read: another start or another weight prices the same card differently
   const at = (o) => ngPracticeValue({ items, flow: F, mastery: () => 0, game, ...o }).g.get(items[2].id);
-  assert.notEqual(at({}), at({ lam: 1 }), "the loss weight moves the value");
+  assert.notEqual(at({}), at({ lam: 0 }), "the loss weight moves the value");
   assert.notEqual(at({}), at({ start: "mount" }) ?? null, "the start moves the value");
   // a card past the cap is worth nothing to winning; a cold FLOW prices nothing and says why
   assert.equal(ngPracticeValue({ items, flow: F, mastery: () => NG_FLOW_MCAP, game }).g.get(items[0].id), 0);
@@ -238,12 +247,13 @@ test("the app prices new things by value, and says so; a cold FLOW is today's or
   const a = app("gi", players(app("gi")).one), plan = await settled(a);
   assert.equal(plan.order, "worth");
   assert.equal(plan.value && plan.value.status, "ok", "the plan's new things came by value");
-  assert.deepEqual([plan.value.lam, plan.value.start], [0, "standing-position"], "win chance only (U267 a)");
+  assert.deepEqual([plan.value.lam, plan.value.start], [1, "standing-position"], "a win +1, a loss -1 (LOSS4), from standing");
   const fresh = plan.fresh.filter((r) => r.kind === "new");
   assert.ok(fresh.length > 0);
   for (const r of fresh) assert.equal(r.reason, "New cards, picked for how much they raise your chance of winning a roll from standing.");
-  // the clause ends at "the way you play": no loss weight is named (until v1.382.0 ", a loss counting as 3 wins" followed)
-  assert.match(plan.why, /the ones that most raise your chance of winning a roll from standing first, the way you play; a card due in a deck/);
+  // no loss weight is named (until v1.382.0 ", a loss counting as 3 wins" followed "the way you play")
+  // v1.402.0 (LOSS4, the reader's M1): the clause says the rule as it is, a win +1 and a loss -1 ("raise your chance of winning" was false)
+  assert.match(plan.why, /first what most improves a roll from standing, the way you play: more wins, fewer losses; a card due in a deck/);
   assert.doesNotMatch(plan.why, /loss counting|counting as/);
   // FLOW cold (a boot before the payload): the order is the traffic order, field for field, and the plan says why
   const b = app("gi", players(app("gi")).one); b.flowScore = () => null;
@@ -292,21 +302,29 @@ test("the six players' first 20 new things are frozen; what is due never moves",
 
 test("the value order raises the chance of winning from standing more than traffic does, in the first round", () => {
   // the claim the owner chose it for, on the real wire: after the plan's first 20 (one player who answered one card), FLOW's
-  // win chance from standing has risen more than traffic's first 20 raise it
+  // win chance from standing has risen more than traffic's first 20 raise it; and since LOSS4 (v1.402.0) so has the plan's own
+  // measure, win − loss (λ 1, the owner's +1 / −1). And the plan's order raises win − loss more than the win-only order (λ 0)
+  // would for this player: the reason the weight moved (PR #532's reader, L1: mutant W3, the weight back at 0, makes the two
+  // orders one and turns this test red; the loop alone would stay green, a win-only order beating traffic on win − loss too)
   const a = app("gi", players(app("gi")).one), F = a.flowScore(), K = F.kernel, game = a._ratingGame("gi");
   const d0 = ngFlowStart(K, { posId: NG_PQ_START }).d0;
-  const run = (flow) => ngPracticeOrder({ day: a._epochDay(), goal: 20, srs: a.srs, stage: a.stage, decks: a._gameplanDecks(true), game,
-    seats: a._practiceSeats(game), moves: {}, moveSeats: a._practiceSeatsAt.mseats, ...(flow ? { flow, mastery: (k) => a.mastery(k) } : {}) });
-  const win = (order) => {
+  const run = (flow, lam) => ngPracticeOrder({ day: a._epochDay(), goal: 20, srs: a.srs, stage: a.stage, decks: a._gameplanDecks(true), game,
+    seats: a._practiceSeats(game), moves: {}, moveSeats: a._practiceSeatsAt.mseats, ...(flow ? { flow, mastery: (k) => a.mastery(k) } : {}),
+    ...(lam != null ? { lam } : {}) });
+  const win = (order, lam) => {
     const cnt = new Map();
     for (const r of order.rows) cnt.set(r.key, (cnt.get(r.key) || 0) + r.count);
     for (const mv of order.moves || []) { const n = a.nodes[a._idIndex.get(a._ordToId.get(+mv.move))]; if (n) cnt.set(n.t + "|Attacker", 5); }
     const m = new Float64Array(K.deckKeys.length);
     for (let k = 0; k < m.length; k++) m[k] = Math.min(NG_FLOW_MCAP, a.mastery(K.deckKeys[k]) + 0.03 * (cnt.get(K.deckKeys[k]) || 0));
-    return ngFlowV0(K, m, 0, NG_FLOW_H, null, d0);
+    return ngFlowV0(K, m, lam, NG_FLOW_H, null, d0);
   };
-  const byValue = win(run(F)), byTraffic = win(run(null));
-  assert.ok(byValue > byTraffic, `win chance from standing after 20: by value ${byValue.toFixed(4)}, by traffic ${byTraffic.toFixed(4)}`);
+  const v = run(F), t = run(null), winOnly = run(F, 0);
+  for (const lam of [0, 1]) {
+    const byValue = win(v, lam), byTraffic = win(t, lam);
+    assert.ok(byValue > byTraffic, `${lam ? "win − loss" : "win chance"} from standing after 20: by value ${byValue.toFixed(4)}, by traffic ${byTraffic.toFixed(4)}`);
+  }
+  assert.ok(win(v, 1) > win(winOnly, 1), `win − loss from standing after 20: the plan's order ${win(v, 1).toFixed(4)}, the win-only order ${win(winOnly, 1).toFixed(4)}`);
 });
 
 test("your defence is priced in FLOW: a finish's and a positional move's Defender deck carry value, and the adjoint is its derivative", () => {
@@ -558,7 +576,7 @@ test("More new cards come by value from standing (on a day of reviews, after the
       assert.equal(r.reason, WORTH_WHY, `${frame} ${who}: ${r.key} says why it is here in the value's words (round 2, M3)`);
     }
     if (p.more.length === 100) { capped++; assert.equal(p.moreEnd, "A session adds at most 100 new techniques", `${frame} ${who}: why it stops (L9)`); }
-    assert.match(p.why, /More new cards\u201d adds whole new techniques, the ones that most raise your chance of winning a roll from standing first\.$/, `${frame} ${who}: the plan says it`);
+    assert.match(p.why, /More new cards\u201d adds whole new techniques, first what most improves a roll from standing: more wins, fewer losses\.$/, `${frame} ${who}: the plan says it`);
   }
   assert.ok(capped >= 2, `the 100-row list met (${capped} of 6)`);
   // A DAY OF REVIEWS prices nothing at its open (v1.340.0's rule, kept), yet its button promises the roll from standing; the app
