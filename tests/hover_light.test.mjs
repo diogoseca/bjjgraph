@@ -9,6 +9,18 @@
 //   G1  `_hoverLit` without the star box's press pick (`p`)      → "every step of the way…" (lit where a neighbour is pressed)
 //   L1o HOVER6's rule back: G1, and the box lit anywhere in it    → both of the first two (on a held page, the label lit too)
 //   J1  the pulses' clock not carried (`pt` stamped on every move) → "a 1 px jitter…"
+//   Q1  the clock carried while the node was unlit (`_updateHover` without `lit`)  → "a rest that was unlit…"
+//   Q2  the star's light tested on its whole box again (`_hoverLit`)               → "on the star's own button…"
+//   RP2 over a roll, the pulse to any node under the mouse (no `optionIdxs`)       → "over a running roll…"
+//   RP4 over a roll, the pulse with the clock held (no `paused`)                   → "over a running roll…"
+//   RP6 in the seat's star box, the box's own pair asked (`h.idx` for `p`)        → "over a running roll…"
+//   RP7 the roll's pulse carries no clock (`lit` without `_lastRollPulse`)         → "over a running roll…"
+//   RP8 a pointer that is not a mouse sent the roll's pulse (no `m`)              → "over a running roll…"
+//   M1  in the box over a roll, the clock carried by the pair (`star.idx`), not by `p` → "over a running roll…" (a jitter in the box)
+//   M1b out of the box on its pick's orb, the clock carried by `idx` alone            → "over a running roll…" (out of the box)
+//   G   `best >= 0` dropped from the box's carry (-1, nothing pulsed, counts as pulsed) → "over a running roll…" (no orb in reach)
+// `frame` publishes what draw() publishes for the next move to read (`_lastHoverLit`, then `_lastRollPulse` where nothing is
+// lit), with no canvas: the two lines of draw() that write them, asked of the app's own `_hoverLit` and `_rollPulseIdx`.
 // The journeys (hover-lights.spec.ts, map-sleeps.spec.ts) read the same claims as pixels and frames in a browser.
 import { test, after } from "node:test";
 import nodeAssert from "node:assert/strict";
@@ -41,6 +53,8 @@ function app({ held = false } = {}) {
 const STAR = { closest: () => ({}) };   // the star's own button (`[data-seat-star]`), not the canvas
 const move = (a, x, y, target = a.canvas) => a._updateHover({ type: "pointermove", target, clientX: x, clientY: y, pointerType: "mouse" });
 const lit = (a) => a._hoverLit(-1, a._LY, SC);
+const frame = (a) => { a._lastHoverLit = lit(a); a._lastRollPulse = a._lastHoverLit < 0 ? a._rollPulseIdx(a._LY, SC) : -1; };
+const rolling = (a, dealt) => { a._roam = false; a.paused = false; a._played = true; a.currentPos = 0; a.optionIdxs = dealt; };   // a roll in play at X
 function press(a, x, y) {
   const keep = a._hover;
   try { a._updateHover({ type: "pointerup", target: a.canvas, clientX: x, clientY: y, pointerType: "mouse" }); const i = a._hover ? a._hover.idx : -1; return i >= 0 && a._pressSelects(i) ? i : -1; }
@@ -85,14 +99,70 @@ test("the rule turned under a still mouse: the rest's light goes with it (H6)", 
 
 test("a 1 px jitter on the same node keeps the pulses' clock; leaving and coming back starts it again (R3)", () => {
   const a = app();
-  move(a, 400, 400);
-  assert.equal(a._hover.pt, 10, "premise: the rest's clock");
-  a.now = 17; move(a, 401, 400);
+  move(a, 400, 400); frame(a);
+  assert.deepEqual([a._hover.pt, a._lastHoverLit], [10, 0], "premise: the rest's clock, the node lit");
+  a.now = 17; move(a, 401, 400); frame(a);
   assert.deepEqual([a._hover.idx, a._hover.pt, a._hover.t], [0, 10, 17], "a jitter: the same node, its pulses' clock kept (the name's rest moves)");
-  a.now = 17.5; move(a, 420, 410);
+  a.now = 17.5; move(a, 420, 410); frame(a);
   assert.deepEqual([a._hover.idx, !!a._hover.star, a._hover.pt], [0, true, 10], "into its star box: the same pair, the clock kept");
-  a.now = 18; move(a, 530, 470);
+  a.now = 18; move(a, 530, 470); frame(a);
   assert.deepEqual([a._hover.idx, a._hover.pt], [2, 18], "another node: its own clock");
-  a.now = 19; move(a, 400, 400);
+  a.now = 19; move(a, 400, 400); frame(a);
   assert.deepEqual([a._hover.idx, a._hover.pt], [0, 19], "back on the first: a new rest, a new clock");
+});
+
+test("a rest that was unlit carries no clock: once lit, its pulses count from the light (Q1)", () => {
+  const a = app();
+  rolling(a, []);   // a roll in play, nothing dealt under the mouse: no light, no roll's pulse
+  move(a, 400, 400); frame(a);
+  assert.deepEqual([a._hover.idx, a._hover.pt, a._lastHoverLit, a._lastRollPulse], [0, 10, -1, -1], "premise: the mouse rests on X, nothing lit, no pulse");
+  a.now = 17; move(a, 401, 400); frame(a);
+  assert.equal(a._hover.pt, 17, "a jitter on the unlit node: a new clock (the old rest's pulses would be spent when it lights)");
+  a._roam = true;   // the roll left: a press on X selects it
+  a.now = 18; move(a, 401, 401); frame(a);
+  assert.deepEqual([a._hover.pt, a._lastHoverLit], [18, 0], "the first move where it lights: its clock from there");
+  a.now = 25; move(a, 400, 400); frame(a);
+  assert.equal(a._hover.pt, 18, "lit, a jitter keeps it (R3)");
+});
+
+test("on the star's own button: lit only while the button is under the mouse, its own square, not the label's box (Q2)", () => {
+  const a = app();
+  move(a, 466, 420, STAR);
+  assert.equal(lit(a), 0, "premise: on the star's own button, the pair lit");
+  a._seatStarAnchors = [{ idx: 0, roleX: 421, x: 476, y: 420 }];   // the camera carried the label 10 px right: the button still under the mouse
+  assert.equal(lit(a), 0, "the button 10 px off, still under the mouse (its half is 14 px): lit");
+  a._seatStarAnchors = [{ idx: 0, roleX: 431, x: 486, y: 420 }];   // 20 px: the mouse on the label, inside its box, off the button
+  assert.equal(lit(a), -1, "the button 20 px off, the mouse on the label's box (a press there is the map's): nothing lit");
+});
+
+test("over a running roll: a dealt move under the mouse is sent the roll's pulse, nothing lit; none to a move not dealt, with the clock held, or for a touch", () => {
+  const a = app();
+  rolling(a, [2]);   // Z dealt
+  move(a, 530, 470); frame(a);
+  assert.deepEqual([a._hover.idx, a._lastHoverLit, a._lastRollPulse], [2, -1, 2], "a mouse on Z, dealt: nothing lit, the roll's pulse to Z");
+  a.now = 12; move(a, 531, 470); frame(a);
+  assert.deepEqual([a._lastRollPulse, a._hover.pt], [2, 10], "a jitter on it: its pulses' clock kept (Q1's `lit` counts the roll's pulse)");
+  a.optionIdxs = [1]; frame(a);
+  assert.equal(a._lastRollPulse, -1, "Z not dealt (the hand is Y): none");
+  a.optionIdxs = [2]; a.paused = true; frame(a);
+  assert.equal(a._lastRollPulse, -1, "the clock held (the drawer open over the roll): none");
+  a.paused = false;
+  a._updateHover({ type: "pointermove", target: a.canvas, clientX: 530, clientY: 470, pointerType: "touch" }); frame(a);
+  assert.deepEqual([a._hover.idx, a._lastRollPulse], [2, -1], "a touch over Z: none");
+  a._hover = null; a.optionIdxs = [1];
+  move(a, 433, 428); frame(a);
+  assert.deepEqual([a._hover.idx, a._hover.p, a._lastHoverLit, a._lastRollPulse], [0, 1, -1, 1], "Y in X's star box (X where you stand): the box keeps X's hover, and Y, the orb a press there picks, is sent the pulse");
+  const pt = a._hover.pt;
+  a.now = 14; move(a, 434, 428); frame(a);
+  assert.deepEqual([a._hover.idx, a._hover.p, a._lastRollPulse, a._hover.pt], [0, 1, 1, pt], "a jitter in the box: Y's pulses' clock kept (the reader's M1 of PR #540)");
+  a.now = 16; move(a, 433, 444); frame(a);
+  assert.deepEqual([!!a._hover.star, a._hover.idx, a._lastRollPulse, a._hover.pt], [false, 1, 1, pt], "out of the box, still on Y's orb: Y's clock kept");
+  a.now = 18; move(a, 433, 440); frame(a);
+  assert.deepEqual([!!a._hover.star, a._hover.p, a._lastRollPulse, a._hover.pt], [true, 1, 1, pt], "back into the box on Y: Y's clock kept");
+  a._hover = null; a.now = 20; a.optionIdxs = [2];
+  move(a, 433, 428); frame(a); a.now = 22; move(a, 434, 428); frame(a);
+  assert.deepEqual([a._hover.p, a._lastRollPulse, a._hover.pt], [1, -1, 22], "Y in the box but not dealt: no pulse, so no clock carried (Q1)");
+  a._hover = null; a.now = 30;
+  move(a, 480, 440); frame(a); a.now = 32; move(a, 481, 440); frame(a);
+  assert.deepEqual([a._hover.p, a._lastHoverLit, a._lastRollPulse, a._hover.pt], [-1, -1, -1, 32], "in the box with no orb in reach: nothing lit or pulsed, so no clock carried (Q1)");
 });
