@@ -17,9 +17,11 @@
 --   allowance_grants    what opens pages: (account, until, reason 'plan' | 'early', ref, env). A plan
 --                       grant's ref is its subscription; the early grant's ref is 'early'.
 --   plan_testers        the accounts a SANDBOX plan counts for (below).
---   plan_settings       one row: the days below (change them with an UPDATE in this editor).
+--   plan_settings       one row: the days below (change them with an UPDATE in this editor). A grant's
+--                       end is computed when an event is applied, so a changed day count reaches each
+--                       subscription at ITS next event; the grants already written keep their dates.
 --
--- THE ONE WRITER. public.apply_plan_event(env, event), SECURITY DEFINER, executable by the service
+-- THE ONE WRITER. public.apply_plan_event(env, account, event), SECURITY DEFINER, executable by the service
 -- role ONLY (the webhook Function and the Settings Function call it; a browser never can). It writes
 -- the ledger, the subscription and the grant in ONE transaction. The rules, in its body:
 --   · more than once: the ledger's key; a repeat changes nothing and answers "seen".
@@ -38,10 +40,21 @@
 --     does. The answer then names the subscription to CANCEL through the provider's API (a refund
 --     need not end the subscription by itself, and the webhook Function does it); it keeps naming
 --     it on every repeat until a "canceled" status is stored, so a failed cancel is retried.
---   · the account comes from the subscription's custom data, once: a later event cannot move a plan
---     to another account. An account that does not exist is stored as none ("no_account").
+--   · WHOSE PLAN IT IS is never read from the event. The event's custom data is written by the buyer's
+--     browser, so the Function passes the account as its own argument, and only after checking the
+--     proof that custom data carries: a keyed hash of the environment and the account, which only
+--     that account's own signed-in session can obtain. Without a valid proof the event is recorded,
+--     the subscription is stored with no account and nothing opens ("unbound"). An account is bound
+--     once: a later event cannot move a plan to another one. An account that does not exist binds
+--     nothing.
 --   · the environment: a row made by one environment is never changed by the other.
 -- The dates end a plan by themselves: a lost "cancelled" event cannot leave anyone open for ever.
+--
+-- CANCELS STILL OWED. A refunded subscription is owed a cancel until a "canceled" status is stored.
+-- public.plan_pending_cancels(env, account, n) names up to n of them, oldest refund first (service
+-- role only): every webhook delivery retries a few of its environment's after its own work, and every
+-- Settings call retries the caller's own, so the cancel never waits on one event being redelivered.
+-- The weekly check reads only their number: SELECT public.plan_cancels_pending_count();
 --
 -- A SANDBOX PLAN COUNTS ONLY FOR A TESTER. The preview and the live site share this database, and
 -- anyone can pay on the preview with the provider's test card. A grant of env 'sandbox' therefore
@@ -52,11 +65,13 @@
 --
 -- WHAT A PLAYER MAY ASK. public.plan_status(), signed in only (an anonymous sign-in is refused),
 -- about ITS OWN account: {"state": free | paid | late | cancelled | refunded | ended | early,
--- "until", "renews", "refund_until"}. paid = open; late = open while a payment is retried;
+-- "until", "renews", "refund_until", "running"}. paid = open; late = open while a payment is retried;
 -- cancelled = open until its end, not renewing; refunded / ended = was open, is not; early = open by
 -- the early grant. "until" is when access ends; "renews" the next charge (paid only);
 -- "refund_until" the end of the refund days counted from the current period's start, shown only
--- while it runs and only once refund_days is set (it starts unset: no date is shown).
+-- while it runs and only once refund_days is set (it starts unset: no date is shown). "running" is how
+-- many of the account's subscriptions the provider is still running (active, trialing or past_due, not
+-- refunded): more than one is a double purchase, and the app says so rather than acting on one.
 --
 -- THE OWNER'S LINE: SELECT public.grant_early('<the end, a timestamp>'); — an 'early' grant until
 -- that instant for every account with an address that exists when it runs. Only `postgres` may run
@@ -91,7 +106,7 @@ CREATE TABLE IF NOT EXISTS public.plan_events (
   type             text        NOT NULL CHECK (type ~ '^[a-z_]{1,40}\.[a-z_.]{1,60}$'),
   occurred_at      timestamptz NOT NULL,
   subscription_id  text        CHECK (subscription_id ~ '^[A-Za-z0-9_]{1,64}$'),
-  outcome          text        NOT NULL CHECK (outcome IN ('pending', 'applied', 'stale', 'no_account',
+  outcome          text        NOT NULL CHECK (outcome IN ('pending', 'applied', 'stale', 'unbound',
                      'env_mismatch', 'refunded', 'recorded', 'ignored')),
   received_at      timestamptz NOT NULL DEFAULT now(),
   PRIMARY KEY (env, event_id)
@@ -171,7 +186,9 @@ RETURNS text LANGUAGE sql STABLE SET search_path = '' AS $$
      AND s.refunded_at IS NOT NULL AND s.status IS DISTINCT FROM 'canceled'
 $$;
 
-CREATE OR REPLACE FUNCTION public.apply_plan_event(p_env text, p_event jsonb)
+-- p_account: the account the CALLING FUNCTION proved (header: whose plan it is), or NULL. Nothing in
+-- p_event is ever read as an account.
+CREATE OR REPLACE FUNCTION public.apply_plan_event(p_env text, p_account uuid, p_event jsonb)
 RETURNS jsonb LANGUAGE plpgsql SECURITY DEFINER SET search_path = '' AS $$
 DECLARE
   cfg       public.plan_settings;
@@ -182,7 +199,6 @@ DECLARE
   sub_id    text;
   sub       public.plan_subscriptions;
   acct      uuid;
-  acct_txt  text;
   new_status text;
   result    text;
   n         integer;
@@ -219,13 +235,7 @@ BEGIN
     IF new_status IS NULL OR new_status !~ '^[a-z_]{1,30}$' THEN
       RAISE EXCEPTION 'apply_plan_event: a subscription event without a status' USING ERRCODE = '22023';
     END IF;
-    acct_txt := d #>> '{custom_data,account}';
-    IF acct_txt ~* '^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$' THEN
-      acct := acct_txt::uuid;
-      IF NOT EXISTS (SELECT 1 FROM auth.users u WHERE u.id = acct) THEN
-        acct := NULL;
-      END IF;
-    END IF;
+    SELECT u.id INTO acct FROM auth.users u WHERE u.id = p_account;   -- NULL: none proved, or none exists
     INSERT INTO public.plan_subscriptions (subscription_id, env) VALUES (sub_id, p_env)
     ON CONFLICT (subscription_id) DO NOTHING;
     SELECT * INTO sub FROM public.plan_subscriptions WHERE subscription_id = sub_id FOR UPDATE;
@@ -252,7 +262,7 @@ BEGIN
         applied_at     = ev_at
       WHERE s.subscription_id = sub_id
       RETURNING * INTO sub;
-      result := CASE WHEN sub.account IS NULL THEN 'no_account' ELSE 'applied' END;
+      result := CASE WHEN sub.account IS NULL THEN 'unbound' ELSE 'applied' END;
     END IF;
 
   ELSIF ev_type LIKE 'adjustment.%' THEN
@@ -291,16 +301,52 @@ BEGIN
 END
 $$;
 
--- The Settings Function's lookup: the account's subscription in this environment, a running one
--- first. Service role only. The account is the one the Function verified from the session token.
+-- Is the provider still running this subscription (it may charge again)? THE ONE PLACE "running" lives.
+CREATE OR REPLACE FUNCTION public.plan_is_running(p_status text, p_refunded_at timestamptz)
+RETURNS boolean LANGUAGE sql IMMUTABLE SET search_path = '' AS $$
+  SELECT coalesce(p_status IN ('active', 'trialing', 'past_due') AND p_refunded_at IS NULL, false)
+$$;
+
+-- The Settings Function's lookup, service role only, for the account the Function verified from the
+-- session token: its subscription in this environment (a running one first), how many are running,
+-- the running ones that share that subscription's customer, and every customer the account has used
+-- (so "check again" can look for a plan the database has not heard of yet). NULL: no subscription.
 CREATE OR REPLACE FUNCTION public.plan_manage_target(p_account uuid, p_env text)
 RETURNS jsonb LANGUAGE sql STABLE SECURITY DEFINER SET search_path = '' AS $$
-  SELECT jsonb_build_object('subscription_id', s.subscription_id, 'customer_id', s.customer_id,
-                            'status', s.status, 'cancel_at', s.cancel_at)
-    FROM public.plan_subscriptions s
-   WHERE s.account = p_account AND s.env = p_env AND s.customer_id IS NOT NULL
-   ORDER BY (s.status IN ('active', 'trialing', 'past_due')) DESC, s.applied_at DESC NULLS LAST
-   LIMIT 1
+  WITH mine AS (
+    SELECT s.* FROM public.plan_subscriptions s
+     WHERE s.account = p_account AND s.env = p_env AND s.customer_id IS NOT NULL
+  ), top AS (
+    SELECT m.* FROM mine m
+     ORDER BY public.plan_is_running(m.status, m.refunded_at) DESC, m.applied_at DESC NULLS LAST, m.subscription_id
+     LIMIT 1
+  )
+  SELECT jsonb_build_object('subscription_id', t.subscription_id, 'customer_id', t.customer_id,
+    'status', t.status, 'cancel_at', t.cancel_at,
+    'running', (SELECT count(*) FROM mine m WHERE public.plan_is_running(m.status, m.refunded_at)),
+    'running_ids', (SELECT coalesce(jsonb_agg(m.subscription_id ORDER BY m.subscription_id), '[]')
+                      FROM mine m WHERE public.plan_is_running(m.status, m.refunded_at) AND m.customer_id = t.customer_id),
+    'customer_ids', (SELECT jsonb_agg(DISTINCT m.customer_id) FROM mine m))
+    FROM top t
+$$;
+
+-- Cancels still owed in this environment (header), oldest refund first, at most p_limit (1 to 10);
+-- only the account's own when p_account is given. Service role only.
+CREATE OR REPLACE FUNCTION public.plan_pending_cancels(p_env text, p_account uuid, p_limit integer)
+RETURNS jsonb LANGUAGE sql STABLE SECURITY DEFINER SET search_path = '' AS $$
+  SELECT coalesce(jsonb_agg(q.subscription_id ORDER BY q.refunded_at, q.subscription_id), '[]')
+    FROM (SELECT s.subscription_id, s.refunded_at FROM public.plan_subscriptions s
+           WHERE s.env = p_env AND s.refunded_at IS NOT NULL AND s.status IS DISTINCT FROM 'canceled'
+             AND (p_account IS NULL OR s.account = p_account)
+           ORDER BY s.refunded_at, s.subscription_id
+           LIMIT greatest(1, least(coalesce(p_limit, 1), 10))) q
+$$;
+
+-- For the weekly check, in this editor: only the NUMBER of cancels still owed, both environments.
+CREATE OR REPLACE FUNCTION public.plan_cancels_pending_count()
+RETURNS integer LANGUAGE sql STABLE SET search_path = '' AS $$
+  SELECT count(*)::integer FROM public.plan_subscriptions s
+   WHERE s.refunded_at IS NOT NULL AND s.status IS DISTINCT FROM 'canceled'
 $$;
 
 CREATE OR REPLACE FUNCTION public.plan_status()
@@ -313,6 +359,7 @@ DECLARE
   early    timestamptz;
   st       text;
   refund   timestamptz;
+  running  integer;
 BEGIN
   IF NOT coalesce((claims ->> 'is_anonymous')::boolean, false) THEN
     me := auth.uid();
@@ -330,6 +377,8 @@ BEGIN
    LIMIT 1;
   SELECT max(g.until) INTO early FROM public.allowance_grants g
    WHERE g.account = me AND g.reason = 'early' AND public.plan_grant_counts(g.env, g.account);
+  SELECT count(*) INTO running FROM public.plan_subscriptions s
+   WHERE s.account = me AND public.plan_is_running(s.status, s.refunded_at) AND public.plan_grant_counts(s.env, s.account);
 
   IF best.subscription_id IS NOT NULL AND best.g_until > now() THEN
     st := CASE WHEN best.status = 'past_due' THEN 'late'
@@ -340,14 +389,16 @@ BEGIN
       refund := best.period_start + make_interval(days => cfg.refund_days);
     END IF;
     RETURN jsonb_build_object('state', st, 'until', best.g_until,
-      'renews', CASE WHEN st = 'paid' THEN best.ends_at END, 'refund_until', refund);
+      'renews', CASE WHEN st = 'paid' THEN best.ends_at END, 'refund_until', refund, 'running', running);
   ELSIF early > now() THEN
-    RETURN jsonb_build_object('state', 'early', 'until', early, 'renews', NULL, 'refund_until', NULL);
+    RETURN jsonb_build_object('state', 'early', 'until', early, 'renews', NULL, 'refund_until', NULL,
+      'running', running);
   ELSIF best.subscription_id IS NOT NULL THEN
     RETURN jsonb_build_object('state', CASE WHEN best.refunded_at IS NOT NULL THEN 'refunded' ELSE 'ended' END,
-      'until', best.g_until, 'renews', NULL, 'refund_until', NULL);
+      'until', best.g_until, 'renews', NULL, 'refund_until', NULL, 'running', running);
   END IF;
-  RETURN jsonb_build_object('state', 'free', 'until', NULL, 'renews', NULL, 'refund_until', NULL);
+  RETURN jsonb_build_object('state', 'free', 'until', NULL, 'renews', NULL, 'refund_until', NULL,
+    'running', running);
 END
 $$;
 
@@ -368,14 +419,15 @@ END
 $$;
 
 -- Supabase grants EXECUTE on a new function to every API role by default: take it all back, then
--- give exactly two to the service role and one to signed-in readers. CREATE OR REPLACE keeps grants.
+-- give exactly three to the service role and one to signed-in readers. CREATE OR REPLACE keeps grants.
 REVOKE EXECUTE ON FUNCTION public.plan_grant_counts(text, uuid), public.plan_open_until(uuid),
   public.plan_until(public.plan_subscriptions, public.plan_settings), public.plan_cancel_pending(text, text),
-  public.apply_plan_event(text, jsonb), public.plan_manage_target(uuid, text), public.plan_status(),
-  public.grant_early(timestamptz)
+  public.plan_is_running(text, timestamptz), public.plan_cancels_pending_count(),
+  public.apply_plan_event(text, uuid, jsonb), public.plan_manage_target(uuid, text),
+  public.plan_pending_cancels(text, uuid, integer), public.plan_status(), public.grant_early(timestamptz)
   FROM PUBLIC, anon, authenticated, service_role;
-GRANT EXECUTE ON FUNCTION public.apply_plan_event(text, jsonb), public.plan_manage_target(uuid, text)
-  TO service_role;
+GRANT EXECUTE ON FUNCTION public.apply_plan_event(text, uuid, jsonb), public.plan_manage_target(uuid, text),
+  public.plan_pending_cancels(text, uuid, integer) TO service_role;
 GRANT EXECUTE ON FUNCTION public.plan_status() TO authenticated;
 
 DO $assert$
@@ -385,11 +437,13 @@ DECLARE
   api       text;
   privs     text := 'SELECT, INSERT, UPDATE, DELETE, TRUNCATE, REFERENCES, TRIGGER'
                     || CASE WHEN current_setting('server_version_num')::int >= 170000 THEN ', MAINTAIN' ELSE '' END;
-  definers  regprocedure[] := ARRAY['public.apply_plan_event(text,jsonb)', 'public.plan_manage_target(uuid,text)',
-                    'public.plan_status()', 'public.grant_early(timestamptz)']::regprocedure[];
+  service   regprocedure[] := ARRAY['public.apply_plan_event(text,uuid,jsonb)', 'public.plan_manage_target(uuid,text)',
+                    'public.plan_pending_cancels(text,uuid,integer)']::regprocedure[];
+  definers  regprocedure[] := service || ARRAY['public.plan_status()', 'public.grant_early(timestamptz)']::regprocedure[];
   helpers   regprocedure[] := ARRAY['public.plan_grant_counts(text,uuid)', 'public.plan_open_until(uuid)',
                     'public.plan_until(public.plan_subscriptions,public.plan_settings)',
-                    'public.plan_cancel_pending(text,text)']::regprocedure[];
+                    'public.plan_cancel_pending(text,text)', 'public.plan_is_running(text,timestamptz)',
+                    'public.plan_cancels_pending_count()']::regprocedure[];
 BEGIN
   FOREACH tbl IN ARRAY ARRAY['public.plan_settings'::regclass, 'public.plan_events'::regclass,
       'public.plan_subscriptions'::regclass, 'public.allowance_grants'::regclass, 'public.plan_testers'::regclass] LOOP
@@ -420,6 +474,11 @@ BEGIN
         'closed_at:timestamp with time zone,refunded_at:timestamp with time zone,applied_at:timestamp with time zone' THEN
     RAISE EXCEPTION 'plan: public.plan_subscriptions exists with another shape';
   END IF;
+  -- the ledger's key is the PAIR: one id seen from both environments is two events
+  IF (SELECT pg_get_constraintdef(c.oid) FROM pg_constraint c
+        WHERE c.conrelid = 'public.plan_events'::regclass AND c.contype = 'p') IS DISTINCT FROM 'PRIMARY KEY (env, event_id)' THEN
+    RAISE EXCEPTION 'plan: public.plan_events must be keyed (env, event_id)';
+  END IF;
   IF (SELECT count(*) FROM public.plan_settings) <> 1 THEN
     RAISE EXCEPTION 'plan: plan_settings must hold exactly one row';
   END IF;
@@ -439,8 +498,7 @@ BEGIN
     IF has_function_privilege('authenticated', fn, 'EXECUTE') <> (fn = 'public.plan_status()'::regprocedure) THEN
       RAISE EXCEPTION 'plan: authenticated has the wrong EXECUTE on %', fn;
     END IF;
-    IF has_function_privilege('service_role', fn, 'EXECUTE')
-       <> (fn IN ('public.apply_plan_event(text,jsonb)'::regprocedure, 'public.plan_manage_target(uuid,text)'::regprocedure)) THEN
+    IF has_function_privilege('service_role', fn, 'EXECUTE') <> (fn = ANY (service)) THEN
       RAISE EXCEPTION 'plan: service_role has the wrong EXECUTE on %', fn;
     END IF;
   END LOOP;
@@ -466,7 +524,7 @@ BEGIN
     RESET ROLE;
     SET LOCAL ROLE authenticated;
     BEGIN
-      PERFORM public.apply_plan_event('live', '{}'::jsonb);
+      PERFORM public.apply_plan_event('live', NULL, '{}'::jsonb);
       RAISE EXCEPTION 'plan probe: authenticated could call apply_plan_event';
     EXCEPTION WHEN insufficient_privilege THEN NULL;
     END;
@@ -501,6 +559,11 @@ BEGIN
     BEGIN
       PERFORM public.grant_early(now() + interval '1 day');
       RAISE EXCEPTION 'plan probe: the service role could call grant_early';
+    EXCEPTION WHEN insufficient_privilege THEN NULL;
+    END;
+    BEGIN
+      PERFORM public.plan_cancels_pending_count();
+      RAISE EXCEPTION 'plan probe: the service role could read the pending count';
     EXCEPTION WHEN insufficient_privilege THEN NULL;
     END;
     RESET ROLE;

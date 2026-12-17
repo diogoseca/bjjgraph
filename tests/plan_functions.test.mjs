@@ -20,21 +20,29 @@ const { PGlite } = await deps.setup(() => deps.require("@electric-sql/pglite"));
 
 // Test-only values. The key prefixes are assembled at run time so no scanner reads a key-shaped literal here.
 const SECRET = "webhook-secret-for-tests-only";
+const BIND = "bind-secret-for-tests-only";
 const SERVICE = "service-key-for-tests-only";
 const SUPA = "https://project.supabase.test";
 const apiKey = (env) => ["pdl", env === "live" ? "live" : "sdbx", "apikey", "testsonly"].join("_");
 const settings = (env = "live", over = {}) => ({
   PLAN_ON: "on", PADDLE_ENV: env, PADDLE_CLIENT_TOKEN: "client-token-tests", PADDLE_PRICE_ID: "pri_tests",
   PLAN_PRICE_TEXT: "price-text-tests", PADDLE_API_KEY: apiKey(env), PADDLE_WEBHOOK_SECRET: SECRET,
-  SUPABASE_URL: SUPA, SUPABASE_SERVICE_ROLE_KEY: SERVICE, ...over,
+  PLAN_BIND_SECRET: BIND, SUPABASE_URL: SUPA, SUPABASE_SERVICE_ROLE_KEY: SERVICE, ...over,
 });
+/** The binding proof, computed HERE (the contract between manage's "begin" and the webhook): HMAC-SHA256, keyed by
+ *  PLAN_BIND_SECRET, over a labelled string naming the environment and the account. */
+const proofFor = (env, account, key = BIND) =>
+  createHmac("sha256", key).update(`bjjgraph plan binding v1\n${env}\n${account}`).digest("hex");
+const bound = (env, account) => ({ account, proof: proofFor(env, account) });
 const API = { live: "https://api.paddle.com", sandbox: "https://sandbox-api.paddle.com" };
 const NEVER_NEXT = () => { throw new Error("next() must not be called while the plan is on"); };
 
 // ── the world: PostgreSQL behind a fake PostgREST + auth, and a fake provider ────────────────────────────────────
+// One database for most worlds (a boot costs about a second). A test about cancels still OWED takes a fresh one: the
+// retries are environment-wide, so another test's leftovers would be its business.
 let sharedDb;
-async function world({ env = "live", dbFails = false, cancelFails = false } = {}) {
-  const db = (sharedDb ??= await boot(PGlite));
+async function world({ env = "live", dbFails = false, cancelFails = false, fresh = false } = {}) {
+  const db = fresh ? await boot(PGlite) : (sharedDb ??= await boot(PGlite));
   const A = crypto.randomUUID(), B = crypto.randomUUID();
   await db.query("INSERT INTO auth.users (id, email) VALUES ($1, $2), ($3, $4)",
     [A, `a-${A.slice(0, 8)}@example.com`, B, `b-${B.slice(0, 8)}@example.com`]);
@@ -44,7 +52,7 @@ async function world({ env = "live", dbFails = false, cancelFails = false } = {}
     ["token-anon-" + "x".repeat(21), { id: crypto.randomUUID(), is_anonymous: true }],
   ]);
   const w = { db, A, B, env, users, tokenA: [...users.keys()][0], tokenB: [...users.keys()][1], tokenAnon: [...users.keys()][2],
-    calls: [], rpc: [], provider: [], subs: new Map(), customers: [], dbFails, cancelFails, logs: [] };
+    calls: [], rpc: [], provider: [], subs: new Map(), customers: [], dbFails, cancelFails, logs: [], later: [] };
   w.fetch = async (url, init = {}) => {
     const u = new URL(url), method = init.method || "GET", h = new Headers(init.headers);
     w.calls.push(method + " " + u.href);
@@ -108,13 +116,19 @@ async function world({ env = "live", dbFails = false, cancelFails = false } = {}
   };
   return w;
 }
-/** Run fn with the world's fetch and a console that records every line; the log rules are checked after. */
+/** Run fn with the world's fetch and a console that records every line, then let the work a handler left for after
+ *  its answer (context.waitUntil) finish inside the same world. The log rules are checked after. */
 async function within(w, fn) {
   const realFetch = globalThis.fetch, realLog = console.log;
   globalThis.fetch = w.fetch;
   console.log = (...a) => w.logs.push(a.join(" "));
-  try { return await fn(); } finally { globalThis.fetch = realFetch; console.log = realLog; }
+  try {
+    const out = await fn();
+    while (w.later.length) await Promise.allSettled(w.later.splice(0));
+    return out;
+  } finally { globalThis.fetch = realFetch; console.log = realLog; }
 }
+const ctx = (w, request, env) => ({ request, env, next: NEVER_NEXT, waitUntil: (p) => { w.later.push(p); } });
 /** A provider delivery, signed here. */
 function signed(raw, { secret = SECRET, ts = Math.floor(Date.now() / 1000), extraH1 = [] } = {}) {
   const h1 = createHmac("sha256", secret).update(`${ts}:${raw}`).digest("hex");
@@ -124,18 +138,19 @@ function deliver(w, event, opts = {}) {
   const raw = opts.raw ?? JSON.stringify(event);
   const request = new Request("https://bjjgraph.org/api/plan/webhook", { method: "POST",
     headers: { "Content-Type": "application/json", "Paddle-Signature": opts.header ?? signed(opts.signRaw ?? raw, opts) }, body: raw });
-  return within(w, () => webhook({ request, env: settings(w.env, opts.env), next: NEVER_NEXT }));
+  return within(w, () => webhook(ctx(w, request, settings(w.env, opts.env))));
 }
 function ask(w, token, body, env) {
   const request = new Request("https://bjjgraph.org/api/plan/manage", { method: "POST",
     headers: { "Content-Type": "application/json", ...(token ? { Authorization: "Bearer " + token } : {}) },
     body: typeof body === "string" ? body : JSON.stringify(body) });
-  return within(w, () => manage({ request, env: settings(w.env, env), next: NEVER_NEXT }));
+  return within(w, () => manage(ctx(w, request, settings(w.env, env))));
 }
-/** A subscription the fake provider knows, and its event. */
+/** A subscription the fake provider knows, and its event; its custom data carries the account's valid proof unless
+ *  the test gives its own. */
 function sub(w, account, over = {}) {
-  const id = uid("sub"), customer = uid("ctm");
-  const ev = subEvent({ sub: id, account, customer, ...over });
+  const id = uid("sub"), customer = over.customer ?? uid("ctm");
+  const ev = subEvent({ sub: id, customer, customData: account ? bound(w.env, account) : null, ...over });
   w.subs.set(id, ev.data);
   return { id, customer, ev };
 }
@@ -144,14 +159,18 @@ const status = async (w, account) => {
   assert.ok(r.ok, r.message);
   return r.rows[0].v;
 };
+const owed = async (w, account) =>
+  (await request(w.db, "service_role", null, "SELECT public.plan_pending_cancels($1, $2, 10) AS v", [w.env, account])).rows[0].v;
 const ledger = async (w, eventId) =>
   (await w.db.query("SELECT outcome FROM public.plan_events WHERE event_id = $1", [eventId])).rows.map((r) => r.outcome);
 const ms = (d) => (d instanceof Date ? d.getTime() : Date.parse(d));
 /** The log rule: one line per request, never a body, an address, a name, a token or a key. */
 function logIsClean(w, ...extra) {
-  const forbidden = [SECRET, SERVICE, apiKey("live"), apiKey("sandbox"), w.tokenA, w.tokenB, "@", "custom_data", "{", ...extra];
+  const forbidden = [SECRET, BIND, SERVICE, apiKey("live"), apiKey("sandbox"), w.tokenA, w.tokenB, w.A, w.B, "@", "custom_data",
+    "{", ...extra];
   for (const line of w.logs) {
     assert.match(line, /^\[plan\/(webhook|config|manage)\] /, line);
+    assert.doesNotMatch(line, /[0-9a-f]{64}/, `the log carries a proof or a hash: ${line}`);
     for (const f of forbidden) assert.ok(!line.includes(f), `the log carries ${JSON.stringify(f)}: ${line}`);
   }
 }
@@ -160,7 +179,7 @@ function logIsClean(w, ...extra) {
 
 test("switched off, each Function returns next()'s own answer and reads nothing but PLAN_ON", async () => {
   for (const [name, fn] of [["webhook", webhook], ["config", config], ["manage", manage]]) {
-    for (const value of [undefined, "", "off", "ON", "on ", "true", "1"]) {
+    for (const value of [undefined, "", "off", "ON", "o n", "true", "1"]) {
       const read = [];
       const env = new Proxy(value === undefined ? {} : { PLAN_ON: value, ...settings("live", { PLAN_ON: value }) },
         { get(t, k) { read.push(k); return t[k]; } });
@@ -269,7 +288,7 @@ test("more than once: the same delivery twice answers 200 both times and is appl
   assert.equal((await deliver(w, s.ev)).status, 200);
   assert.equal((await deliver(w, s.ev)).status, 200);
   assert.deepEqual(await ledger(w, s.ev.event_id), ["applied"]);
-  assert.match(w.logs.at(-1), /^\[plan\/webhook\] seen subscription\.updated evt_/);
+  assert.ok(w.logs.some((l) => /^\[plan\/webhook\] seen subscription\.updated evt_/.test(l)), w.logs.join("\n"));
   assert.equal((await status(w, w.A)).state, "paid");
   logIsClean(w);
 });
@@ -277,8 +296,8 @@ test("more than once: the same delivery twice answers 200 both times and is appl
 test("out of order: an older event after a newer one changes nothing", async () => {
   const w = await world();
   const id = uid("sub"), t = Date.now();
-  await deliver(w, subEvent({ sub: id, account: w.A, at: t, status: "canceled" }));
-  const older = subEvent({ sub: id, account: w.A, at: t - 60000, end: t + 300 * DAY });
+  await deliver(w, subEvent({ sub: id, customData: bound(w.env, w.A), at: t, status: "canceled" }));
+  const older = subEvent({ sub: id, customData: bound(w.env, w.A), at: t - 60000, end: t + 300 * DAY });
   assert.equal((await deliver(w, older)).status, 200);
   assert.deepEqual(await ledger(w, older.event_id), ["stale"]);
   const s = await status(w, w.A);
@@ -316,7 +335,7 @@ test("a refund whose cancel fails answers 500; the provider's retry is 'seen' an
   assert.equal(w.provider.filter((p) => p.path.endsWith("/cancel")).length, 2);
   // the canceled event arrives: nothing left to cancel on any later repeat
   w.provider.length = 0;
-  await deliver(w, subEvent({ sub: s.id, account: w.A, at: t, status: "canceled" }));
+  await deliver(w, subEvent({ sub: s.id, customData: bound(w.env, w.A), at: t, status: "canceled" }));
   assert.equal((await deliver(w, refund)).status, 200);
   assert.deepEqual(w.provider, []);
 });
@@ -402,7 +421,7 @@ test("a type the plan does not use is stored and answered 200", async () => {
 test("a missing or malformed setting fails closed and names the SETTING in the log, never its value", async () => {
   const w = await world();
   for (const name of ["PADDLE_ENV", "PADDLE_CLIENT_TOKEN", "PADDLE_PRICE_ID", "PLAN_PRICE_TEXT", "PADDLE_API_KEY",
-    "PADDLE_WEBHOOK_SECRET", "SUPABASE_URL", "SUPABASE_SERVICE_ROLE_KEY"]) {
+    "PADDLE_WEBHOOK_SECRET", "PLAN_BIND_SECRET", "SUPABASE_URL", "SUPABASE_SERVICE_ROLE_KEY"]) {
     w.logs.length = 0;
     const env = settings("live", { [name]: undefined });
     const r = await within(w, () => config({ request: new Request("https://x/api/plan/config"), env, next: NEVER_NEXT }));
@@ -452,7 +471,7 @@ test("manage asked for someone else's plan reaches only the caller's own: the bo
   assert.deepEqual(w.provider, [], "nothing of A's was asked of the provider");
   const own = await ask(w, w.tokenA, { action: "card", subscription_id: "sub_someoneelse" });
   assert.equal(own.status, 200);
-  assert.deepEqual(await own.json(), { url: `https://portal.example/${a.customer}/${a.id}/card` });
+  assert.deepEqual(await own.json(), { url: `https://portal.example/${a.customer}/${a.id}/card`, running: 1 });
   assert.deepEqual(w.provider.at(-1), { method: "POST", path: `/customers/${a.customer}/portal-sessions`, body: { subscription_ids: [a.id] } });
   logIsClean(w);
 });
@@ -502,7 +521,7 @@ test("manage check, with no row yet: finds the caller's subscription by address 
   notMine.ev.data.customer_id = customer;   // same address at the provider, another account's plan
   const r = await ask(w, w.tokenA, { action: "check" });
   assert.equal(r.status, 200);
-  assert.deepEqual(await r.json(), { ok: true, found: 1 });
+  assert.deepEqual(await r.json(), { ok: true, found: 1, running: 1 });
   assert.equal((await status(w, w.A)).state, "paid");
   assert.equal((await status(w, w.B)).state, "free");
   // and with a row: asked again by id, the same state applied twice is "seen"
@@ -521,4 +540,177 @@ test("manage: a database error answers 500, a provider error 502", async () => {
   w.fetch = (url, init) => (new URL(url).origin === API.live ? new Response("{}", { status: 503 }) : realFetch(url, init));
   assert.equal((await ask(w, w.tokenA, { action: "card" })).status, 502);
   logIsClean(w);
+});
+
+// ── whose plan it is: the binding proof ─────────────────────────────────────────────────────────────────────────
+
+test("begin answers the signed-in caller's own account and its proof, whatever the body names; never to anyone else", async () => {
+  const w = await world();
+  const r = await ask(w, w.tokenA, { action: "begin", account: w.B });
+  assert.equal(r.status, 200);
+  assert.equal(r.headers.get("Cache-Control"), "no-store");
+  assert.deepEqual(await r.json(), { account: w.A, proof: proofFor("live", w.A) });
+  assert.equal((await ask(w, null, { action: "begin" })).status, 401);
+  assert.equal((await ask(w, w.tokenAnon, { action: "begin" })).status, 401);
+  assert.equal((await ask(w, "not-a-known-token-" + "y".repeat(20), { action: "begin" })).status, 401);
+  const sandbox = await ask(w, w.tokenA, { action: "begin" }, { PADDLE_ENV: "sandbox", PADDLE_API_KEY: apiKey("sandbox") });
+  assert.equal((await sandbox.json()).proof, proofFor("sandbox", w.A), "the proof names its environment");
+  logIsClean(w);
+});
+
+test("a payer who names another account binds nothing: no proof, a forged one, the payer's own, another environment's", async () => {
+  const w = await world();
+  const t = Date.now();
+  const mine = sub(w, w.A, { at: t - 9000, end: t + 300 * DAY });
+  await deliver(w, mine.ev);
+  const target = async () => (await request(w.db, "service_role", null, "SELECT public.plan_manage_target($1, 'live') AS v", [w.A])).rows[0].v;
+  const before = { target: await target(), status: await status(w, w.A) };
+  // proofs a payer can really hold: its own (from begin, as B) and one minted on the other deployment (as A)
+  const payersOwn = (await (await ask(w, w.tokenB, { action: "begin" })).json()).proof;
+  const otherEnv = (await (await ask(w, w.tokenA, { action: "begin" }, { PADDLE_ENV: "sandbox", PADDLE_API_KEY: apiKey("sandbox") })).json()).proof;
+  for (const customData of [
+    { account: w.A },
+    { account: w.A, proof: proofFor("live", w.A, "a-guessed-key") },
+    { account: w.A, proof: payersOwn },
+    { account: w.A, proof: otherEnv },
+    { account: w.A, proof: "0".repeat(64) },
+    { proof: proofFor("live", w.A) },
+  ]) {
+    const payer = sub(w, null, { at: t, end: t + 400 * DAY, customData });
+    w.logs.length = 0;
+    assert.equal((await deliver(w, payer.ev)).status, 200);
+    assert.ok(w.logs.some((l) => /^\[plan\/webhook\] unbound subscription\.updated evt_/.test(l)), w.logs.join("\n"));
+    assert.equal((await w.db.query("SELECT account FROM public.plan_subscriptions WHERE subscription_id = $1", [payer.id])).rows[0].account,
+      null, JSON.stringify(Object.keys(customData)));
+    assert.deepEqual(await ledger(w, payer.ev.event_id), ["unbound"]);
+  }
+  assert.deepEqual(await target(), before.target, "the named account's Settings still act on its own plan");
+  assert.deepEqual(await status(w, w.A), before.status);
+  const portal = await ask(w, w.tokenA, { action: "card" });
+  assert.deepEqual(await portal.json(), { url: `https://portal.example/${mine.customer}/${mine.id}/card`, running: 1 });
+  logIsClean(w);
+});
+
+test("two running plans on one account: Settings says so and never acts on one silently", async () => {
+  const w = await world();
+  const t = Date.now(), customer = uid("ctm");
+  const one = sub(w, w.A, { at: t - 9000, end: t + 300 * DAY, customer });
+  const two = sub(w, w.A, { at: t - 8000, end: t + 30 * DAY, customer });
+  await deliver(w, one.ev);
+  await deliver(w, two.ev);
+  assert.equal((await status(w, w.A)).running, 2);
+  for (const action of ["card", "cancel"]) {
+    const r = await ask(w, w.tokenA, { action });
+    assert.deepEqual(await r.json(), { url: `https://portal.example/${customer}/overview`, running: 2 }, action);
+  }
+  const portal = w.provider.filter((p) => p.path.endsWith("/portal-sessions")).at(-1);
+  assert.deepEqual(portal.body.subscription_ids, [one.id, two.id].sort(), "the portal shows both");
+  const keep = await ask(w, w.tokenA, { action: "keep" });
+  assert.equal(keep.status, 409);
+  assert.deepEqual(await keep.json(), { error: "several", running: 2 });
+  assert.ok(!w.provider.some((p) => p.method === "PATCH"), "nothing changed at the provider");
+});
+
+// ── "check again" ────────────────────────────────────────────────────────────────────────────────────────────────
+
+test("check again finds a new plan under a customer the account used before, though the provider has it at another address", async () => {
+  const w = await world();
+  const t = Date.now(), customer = uid("ctm");
+  const old = sub(w, w.A, { at: t - 400 * DAY, status: "canceled", customer });
+  await deliver(w, old.ev);
+  assert.equal((await status(w, w.A)).state, "ended");
+  sub(w, w.A, { at: t - 1000, end: t + 300 * DAY, customer });   // bought again; its events never arrived
+  w.customers.push({ id: customer, email: "another-address@example.org" });
+  const r = await ask(w, w.tokenA, { action: "check" });
+  assert.equal(r.status, 200);
+  assert.deepEqual(await r.json(), { ok: true, found: 2, running: 1 });
+  assert.equal((await status(w, w.A)).state, "paid");
+  logIsClean(w);
+});
+
+test("check again finds a new plan under a new customer at the account's address while an older one is stored", async () => {
+  const w = await world();
+  const t = Date.now();
+  const old = sub(w, w.A, { at: t - 400 * DAY, status: "canceled" });
+  await deliver(w, old.ev);
+  const customer = uid("ctm");
+  w.customers.push({ id: customer, email: w.users.get(w.tokenA).email });
+  sub(w, w.A, { at: t - 1000, end: t + 300 * DAY, customer });
+  const r = await ask(w, w.tokenA, { action: "check" });
+  assert.deepEqual(await r.json(), { ok: true, found: 2, running: 1 });
+  assert.equal((await status(w, w.A)).state, "paid");
+});
+
+test("check again applies only subscriptions proving the caller: an unproved one under the caller's address opens nothing", async () => {
+  const w = await world();
+  const customer = uid("ctm");
+  w.customers.push({ id: customer, email: w.users.get(w.tokenA).email });
+  const unproved = sub(w, null, { end: Date.now() + 300 * DAY, customer, customData: { account: w.A } });
+  const r = await ask(w, w.tokenA, { action: "check" });
+  assert.deepEqual(await r.json(), { ok: true, found: 0, running: 0 });
+  assert.equal((await status(w, w.A)).state, "free");
+  assert.equal((await w.db.query("SELECT count(*) AS c FROM public.plan_subscriptions WHERE subscription_id = $1", [unproved.id])).rows[0].c, 0);
+});
+
+// ── cancels still owed ───────────────────────────────────────────────────────────────────────────────────────────
+
+async function owedWorld() {
+  const w = await world({ fresh: true, cancelFails: true });
+  const t = Date.now();
+  const s = sub(w, w.A, { at: t - 9000, end: t + 300 * DAY });
+  await deliver(w, s.ev);
+  assert.equal((await deliver(w, adjEvent({ sub: s.id, at: t - 5000 }))).status, 500, "the refund's own cancel failed");
+  assert.deepEqual(await owed(w, w.A), [s.id]);
+  return { w, s };
+}
+
+test("a cancel still owed is ended by the next unrelated delivery, after its answer, and stored", async () => {
+  const { w, s } = await owedWorld();
+  w.cancelFails = false;   // the provider recovers, and never redelivers the refund
+  const other = sub(w, w.B, { end: Date.now() + 300 * DAY });
+  assert.equal((await deliver(w, other.ev)).status, 200);
+  assert.equal(w.subs.get(s.id).status, "canceled");
+  assert.deepEqual(await owed(w, w.A), [], "stored as canceled: no longer owed");
+  assert.equal((await w.db.query("SELECT public.plan_cancels_pending_count() AS n")).rows[0].n, 0);
+  assert.ok(w.logs.includes("[plan/webhook] owed cancels: 1 tried, 1 done"), w.logs.join("\n"));
+  assert.equal((await status(w, w.A)).state, "refunded");
+  logIsClean(w);
+});
+
+test("a cancel still owed is ended by the account's own Settings call", async () => {
+  const { w, s } = await owedWorld();
+  w.cancelFails = false;
+  assert.equal((await ask(w, w.tokenA, { action: "receipts" })).status, 200);
+  assert.equal(w.subs.get(s.id).status, "canceled");
+  assert.deepEqual(await owed(w, w.A), []);
+  assert.ok(w.logs.includes("[plan/manage] owed cancels: 1 tried, 1 done"), w.logs.join("\n"));
+});
+
+test("a cancel still owed that fails again never changes the answer of the delivery that retried it", async () => {
+  const { w, s } = await owedWorld();
+  assert.equal((await deliver(w, sub(w, w.B, { end: Date.now() + 300 * DAY }).ev)).status, 200);
+  assert.equal((await ask(w, w.tokenB, { action: "begin" })).status, 200);
+  assert.deepEqual(await owed(w, w.A), [s.id], "still owed, still counted");
+  assert.equal((await w.db.query("SELECT public.plan_cancels_pending_count() AS n")).rows[0].n, 1);
+  assert.ok(w.logs.includes("[plan/webhook] owed cancels: 1 tried, 0 done"), w.logs.join("\n"));
+});
+
+// ── settings ─────────────────────────────────────────────────────────────────────────────────────────────────────
+
+test("settings are trimmed: a pasted newline still verifies; whitespace alone is missing; PADDLE_ENV is exactly one of two", async () => {
+  const w = await world();
+  const a = sub(w, w.A, { end: Date.now() + 300 * DAY });
+  const pasted = { PADDLE_WEBHOOK_SECRET: SECRET + "\n", PLAN_BIND_SECRET: " " + BIND + "\r\n", PADDLE_ENV: " live\n", PLAN_ON: "on\n" };
+  assert.equal((await deliver(w, a.ev, { env: pasted })).status, 200);
+  assert.equal((await status(w, w.A)).state, "paid", "the proof verified under the trimmed key");
+  for (const bad of ["constructor", "toString", "__proto__", "Live", "production"]) {
+    w.logs.length = 0;
+    assert.equal((await deliver(w, sub(w, w.A).ev, { env: { PADDLE_ENV: bad } })).status, 500, bad);
+    assert.match(w.logs[0] ?? "", /missing or malformed setting PADDLE_ENV/, bad);
+  }
+  const blank = await within(w, () => config(ctx(w, new Request("https://x/api/plan/config"), settings("live", { PLAN_BIND_SECRET: " \n\t" }))));
+  assert.deepEqual(await blank.json(), { on: false });
+  const on = await within(w, () => config(ctx(w, new Request("https://x/api/plan/config"), settings("live", { PLAN_ON: " on\n" }))));
+  assert.equal((await on.json()).on, true, "a pasted newline on the switch still means on");
+  logIsClean(w, "client-token-tests", "pri_tests", "price-text-tests");
 });

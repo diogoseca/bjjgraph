@@ -2,19 +2,31 @@
  * THE PLAN'S SERVER SIDE (v1.408.0): three Pages Functions share this file.
  *   functions/api/plan/config.js   GET   whether the plan is offered here, and the public values the form needs
  *   functions/api/plan/webhook.js  POST  the provider's signed events -> public.apply_plan_event (supabase/plan_v1.sql)
- *   functions/api/plan/manage.js   POST  Settings: a portal link, "keep", or "check again", for the SIGNED-IN account
+ *   functions/api/plan/manage.js   POST  Settings, for the SIGNED-IN account: the binding proof, a portal link, "keep",
+ *                                        or "check again"
  * The provider is Paddle Billing; its pages were read on 17 Dec 2026 and are cited where a rule comes from them.
  *
- * SWITCHED OFF UNLESS the Pages variable PLAN_ON is exactly "on". Off, every handler returns `context.next()` ITSELF,
- * before it reads the method, the headers or the body, and makes no request: the path answers exactly as it did
- * before these Functions existed (the static 404, or 405 to a POST), which is what tests/plan_functions.test.mjs pins.
+ * SWITCHED OFF UNLESS the Pages variable PLAN_ON is "on". Off, every handler returns `context.next()` ITSELF, before
+ * it reads the method, the headers or the body, and makes no request: the path answers exactly as it did before
+ * these Functions existed (the static 404, or 405 to a POST), which is what tests/plan_functions.test.mjs pins.
  *
- * SETTINGS are read from the deployment's environment by name (never a value in this repository). A missing or
- * malformed one fails CLOSED: config offers nothing, the webhook answers 500 (the provider retries and lists the
- * failure), manage answers 503. The log line names the SETTING, never its value.
+ * SETTINGS are read from the deployment's environment by name (never a value in this repository), each TRIMMED of
+ * surrounding whitespace first: a pasted newline on a secret would otherwise make every signature a mismatch. A
+ * missing, empty or malformed one fails CLOSED: config offers nothing, the webhook answers 500 (the provider retries
+ * and lists the failure), manage answers 503. The log line names the SETTING, never its value.
  *
- * THE LOG never carries a request body, an address, a name, a token or a key: one line per request with the
- * outcome, the event's type and its id (the provider's own opaque identifier).
+ * THE LOG never carries a request body, an address, a name, a token, a proof or a key: one line per request with
+ * the outcome, the event's type and its id (the provider's own opaque identifier), or counts.
+ *
+ * WHOSE PLAN IT IS. A subscription's custom data is written by the buyer's browser, so it can name any account. The
+ * server therefore binds a subscription only to an account it can PROVE: manage's "begin" answers the signed-in
+ * caller's account id and a proof, HMAC-SHA256 over a labelled string naming this environment and that account,
+ * keyed by PLAN_BIND_SECRET (its own key: one derived from the webhook secret would change exactly when a wrong
+ * webhook secret is corrected, the lost-events case "check again" exists to repair). The checkout carries both in its
+ * custom data; the webhook recomputes the proof, compares it in constant time, and hands the database the VERIFIED
+ * account as an argument of its own. No valid proof: the event is recorded, the subscription is stored with no
+ * account, nothing opens. The proof does not expire: only the account's own session can obtain it, and it is
+ * checked once, when a subscription is first bound (an account is never moved afterwards).
  *
  * THE WEBHOOK, in order (each rule is a test):
  *   1. the RAW body, at most 256 kB, read as bytes and never re-serialised before the check;
@@ -22,52 +34,65 @@
  *      in constant time; ANY of several h1 values may match (the provider sends two while a secret rotates). A ts more
  *      than 5 minutes from now is refused. Wrong: 400 and nothing written
  *      (https://developer.paddle.com/webhooks/about/signature-verification);
- *   3. ONE database call, apply_plan_event. Stored, already seen, or a type we do not use: 200. The database failed:
- *      500, so the provider tries again (live: up to 60 times over about two days; sandbox: 3 times in two minutes;
- *      an answer is due within 5 seconds: https://developer.paddle.com/webhooks/about/respond-to-webhooks);
+ *   3. ONE database call, apply_plan_event, with the account the event PROVES (above) or none. Stored, already seen,
+ *      unbound, or a type we do not use: 200. The database failed: 500, so the provider tries again (live: up to 60
+ *      times over about two days; sandbox: 3 times in two minutes; an answer is due within 5 seconds:
+ *      https://developer.paddle.com/webhooks/about/respond-to-webhooks);
  *   4. when the answer names a subscription to cancel (a full refund or chargeback), it is cancelled through the API
  *      at once. A refund need not end the subscription by itself, and without this a refunded person could be charged
- *      again at the next renewal. A failed cancel answers 500: the retried delivery is "seen" by the ledger and still
- *      names the cancel, until the subscription is stored as canceled.
+ *      again at the next renewal. A failed cancel answers 500, so the provider's redelivery retries it;
+ *   5. AFTER the answer (context.waitUntil), a few cancels still owed in this environment are retried, oldest refund
+ *      first, and every result is stored. Best effort: it never changes the answer. Every manage call does the same
+ *      for the caller's own. So a cancel never depends on one event being redelivered before the next renewal.
  */
 import { safeEqual } from "../workers/digest/safe-equal.js";
 
 export const MAX_BODY = 256 * 1024;
 export const MAX_MANAGE_BODY = 4096;
 export const SIGNATURE_TOLERANCE_S = 300;
+export const OWED_PER_DELIVERY = 3;
 // Pinned API version (https://developer.paddle.com/api-reference/about/versioning). The sandbox host is named on the
 // provider's pages only inside a Postman link: confirm it with the first sandbox call.
 const PADDLE_VERSION = "1";
-const API_BASE = { live: "https://api.paddle.com", sandbox: "https://sandbox-api.paddle.com" };
-const API_KEY_PREFIX = { live: "pdl_live_apikey_", sandbox: "pdl_sdbx_apikey_" };
-// Time budget inside the provider's 5 seconds: the database, then at most two API calls.
+const apiBase = (e) => (e === "live" ? "https://api.paddle.com" : e === "sandbox" ? "https://sandbox-api.paddle.com" : null);
+const KEY_PREFIX = { live: "pdl_live_apikey_", sandbox: "pdl_sdbx_apikey_" };
+// Time budget inside the provider's 5 seconds: the database, then at most two API calls. Owed cancels run after.
 const DB_TIMEOUT_MS = 2000;
 const API_TIMEOUT_MS = 1200;
+const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+const BIND_LABEL = "bjjgraph plan binding v1";
 
-export const ACTIONS = new Set(["card", "receipts", "cancel", "keep", "check"]);
+export const ACTIONS = new Set(["begin", "card", "receipts", "cancel", "keep", "check"]);
+const ALL = ["PADDLE_ENV", "PADDLE_CLIENT_TOKEN", "PADDLE_PRICE_ID", "PLAN_PRICE_TEXT", "PADDLE_API_KEY",
+  "PADDLE_WEBHOOK_SECRET", "PLAN_BIND_SECRET", "SUPABASE_URL", "SUPABASE_SERVICE_ROLE_KEY"];
 const NAMES = {
-  config: ["PADDLE_ENV", "PADDLE_CLIENT_TOKEN", "PADDLE_PRICE_ID", "PLAN_PRICE_TEXT", "PADDLE_API_KEY",
-    "PADDLE_WEBHOOK_SECRET", "SUPABASE_URL", "SUPABASE_SERVICE_ROLE_KEY"],
-  webhook: ["PADDLE_ENV", "PADDLE_WEBHOOK_SECRET", "PADDLE_API_KEY", "SUPABASE_URL", "SUPABASE_SERVICE_ROLE_KEY"],
-  manage: ["PADDLE_ENV", "PADDLE_API_KEY", "SUPABASE_URL", "SUPABASE_SERVICE_ROLE_KEY"],
+  config: ALL,
+  webhook: ["PADDLE_ENV", "PADDLE_WEBHOOK_SECRET", "PLAN_BIND_SECRET", "PADDLE_API_KEY", "SUPABASE_URL",
+    "SUPABASE_SERVICE_ROLE_KEY"],
+  manage: ["PADDLE_ENV", "PLAN_BIND_SECRET", "PADDLE_API_KEY", "SUPABASE_URL", "SUPABASE_SERVICE_ROLE_KEY"],
 };
 
-export const planIsOn = (env) => !!env && env.PLAN_ON === "on";
+const trimmed = (v) => (typeof v === "string" ? v.trim() : "");
+export const planIsOn = (env) => trimmed(env?.PLAN_ON) === "on";
 
-/** The settings a handler needs that are missing or malformed, BY NAME. Config needs all of them: offering a plan the
- *  server cannot record is the failure this prevents. An API key carrying the OTHER environment's prefix counts as
- *  malformed (the provider's keys name their environment; a key without a prefix is not refused, since older keys
- *  may carry none). */
-export function missingSettings(env, which) {
-  const out = [];
+/** The settings, each trimmed, and the names of those `which` needs that are missing, empty or malformed. Config
+ *  needs all of them: offering a plan the server cannot record is the failure this prevents. PADDLE_ENV is exactly
+ *  "live" or "sandbox". An API key carrying the OTHER environment's prefix is malformed (a key with no prefix is not
+ *  refused: I found no page saying every key has one). */
+export function readSettings(env, which) {
+  const s = {};
+  for (const name of ALL) s[name] = trimmed(env?.[name]);
+  s.SUPABASE_URL = s.SUPABASE_URL.replace(/\/$/, "");
+  const missing = [];
   for (const name of NAMES[which]) {
-    const v = env?.[name];
-    if (typeof v !== "string" || !v.trim()) { out.push(name); continue; }
-    if (name === "PADDLE_ENV" && !(v in API_BASE)) out.push(name);
-    if (name === "PADDLE_API_KEY" && Object.entries(API_KEY_PREFIX).some(([e, p]) => e !== env.PADDLE_ENV && v.startsWith(p))) out.push(name);
-    if (name === "SUPABASE_URL" && !/^https:\/\/[^/\s]+$/.test(v.replace(/\/$/, ""))) out.push(name);
+    const v = s[name];
+    if (!v) { missing.push(name); continue; }
+    if (name === "PADDLE_ENV" && v !== "live" && v !== "sandbox") missing.push(name);
+    if (name === "PADDLE_API_KEY" && ((s.PADDLE_ENV === "live" && v.startsWith(KEY_PREFIX.sandbox))
+      || (s.PADDLE_ENV === "sandbox" && v.startsWith(KEY_PREFIX.live)))) missing.push(name);
+    if (name === "SUPABASE_URL" && !/^https:\/\/[^/\s]+$/.test(v)) missing.push(name);
   }
-  return out;
+  return { s, missing };
 }
 
 const log = (fn, line) => console.log(`[plan/${fn}] ${line}`);
@@ -134,14 +159,25 @@ export async function readBody(request, max) {
   return out;
 }
 
+/** The binding proof for an account in an environment (header: whose plan it is). */
+export const bindProof = (secret, env, account) =>
+  hmacHex(secret, new TextEncoder().encode(BIND_LABEL + "\n" + env + "\n" + account));
+
+/** The account a subscription's custom data PROVES in this environment, or null. */
+async function provenAccount(s, customData) {
+  const account = customData?.account, proof = customData?.proof;
+  if (typeof account !== "string" || !UUID.test(account) || typeof proof !== "string" || !/^[0-9a-f]{64}$/.test(proof)) return null;
+  return safeEqual(await bindProof(s.PLAN_BIND_SECRET, s.PADDLE_ENV, account), proof) ? account : null;
+}
+
 /** One database function through PostgREST, as the service role. {ok, status, value}; never throws. */
-async function rpc(env, fn, args, fetcher) {
+async function rpc(s, fn, args, fetcher) {
   try {
-    const r = await fetcher(env.SUPABASE_URL.replace(/\/$/, "") + "/rest/v1/rpc/" + fn, {
+    const r = await fetcher(s.SUPABASE_URL + "/rest/v1/rpc/" + fn, {
       method: "POST",
       headers: {
-        apikey: env.SUPABASE_SERVICE_ROLE_KEY,
-        Authorization: "Bearer " + env.SUPABASE_SERVICE_ROLE_KEY,
+        apikey: s.SUPABASE_SERVICE_ROLE_KEY,
+        Authorization: "Bearer " + s.SUPABASE_SERVICE_ROLE_KEY,
         "Content-Type": "application/json",
         Accept: "application/json",
       },
@@ -156,12 +192,12 @@ async function rpc(env, fn, args, fetcher) {
 }
 
 /** One provider API call. {ok, status, data}; never throws. */
-async function paddle(env, method, path, body, fetcher) {
+async function paddle(s, method, path, body, fetcher) {
   try {
-    const r = await fetcher(API_BASE[env.PADDLE_ENV] + path, {
+    const r = await fetcher(apiBase(s.PADDLE_ENV) + path, {
       method,
       headers: {
-        Authorization: "Bearer " + env.PADDLE_API_KEY,
+        Authorization: "Bearer " + s.PADDLE_API_KEY,
         "Paddle-Version": PADDLE_VERSION,
         ...(body ? { "Content-Type": "application/json" } : {}),
       },
@@ -175,29 +211,77 @@ async function paddle(env, method, path, body, fetcher) {
   }
 }
 
+/** A subscription the provider returned, as an event of its own: its id comes from the subscription and its
+ *  updated_at, so the same state applied twice is "seen". */
+function asEvent(kind, sub) {
+  return { event_id: kind + "_" + sub.id + "_" + sub.updated_at, event_type: "subscription.updated",
+    occurred_at: sub.updated_at, data: sub };
+}
+const isSub = (x) => x && typeof x === "object" && typeof x.id === "string" && /^sub_[a-z\d]{1,60}$/.test(x.id)
+  && typeof x.updated_at === "string" && typeof x.status === "string";
+const isCustomer = (id) => typeof id === "string" && /^ctm_[a-z\d]{1,60}$/.test(id);
+
+/** Store what the provider now says about a subscription, bound to the account its custom data PROVES, if any. */
+async function applyEntity(s, kind, sub, fetcher) {
+  if (!isSub(sub)) return { ok: false, status: "not a subscription" };
+  return rpc(s, "apply_plan_event",
+    { p_env: s.PADDLE_ENV, p_account: await provenAccount(s, sub.custom_data), p_event: asEvent(kind, sub) }, fetcher);
+}
+
 /** Cancel now (https://developer.paddle.com/api-reference/subscriptions/cancel-subscription). A subscription that is
- *  already canceled counts as done: the provider's error for that case is not documented, so it is asked. */
-async function cancelNow(env, subscription, fetcher) {
+ *  already canceled counts as done: the provider's error for that case is not documented, so it is asked. Answers the
+ *  subscription as the provider now has it, to be stored. */
+async function cancelNow(s, subscription, fetcher) {
   const path = "/subscriptions/" + encodeURIComponent(subscription);
-  const r = await paddle(env, "POST", path + "/cancel", { effective_from: "immediately" }, fetcher);
-  if (r.ok) return { ok: true };
-  const now = await paddle(env, "GET", path, null, fetcher);
-  if (now.ok && now.data?.status === "canceled") return { ok: true };
+  const r = await paddle(s, "POST", path + "/cancel", { effective_from: "immediately" }, fetcher);
+  if (r.ok) return { ok: true, sub: r.data };
+  const now = await paddle(s, "GET", path, null, fetcher);
+  if (now.ok && now.data?.status === "canceled") return { ok: true, sub: now.data };
   return { ok: false, status: r.status };
+}
+
+/** Retry cancels still owed (the database names them, oldest refund first): this environment's few, or the given
+ *  account's own. Each success is stored, so it stops being owed. Never throws; one log line of counts. */
+async function retryOwed(fn, s, fetcher, account = null, skip = null) {
+  try {
+    const r = await rpc(s, "plan_pending_cancels",
+      { p_env: s.PADDLE_ENV, p_account: account, p_limit: account ? 10 : OWED_PER_DELIVERY }, fetcher);
+    if (!r.ok || !Array.isArray(r.value)) { log(fn, "owed cancels: database failed (" + (r.ok ? "no answer" : r.status) + ")"); return; }
+    const ids = r.value.filter((id) => typeof id === "string" && id !== skip);
+    if (!ids.length) return;
+    let done = 0;
+    for (const id of ids) {
+      const c = await cancelNow(s, id, fetcher);
+      if (!c.ok) continue;
+      done++;
+      await applyEntity(s, "cancel", c.sub, fetcher);
+    }
+    log(fn, "owed cancels: " + ids.length + " tried, " + done + " done");
+  } catch {
+    log(fn, "owed cancels: failed");
+  }
+}
+
+/** Answer now, and let the work after the answer finish (Pages keeps the request alive for it). */
+async function respond(context, res, tasks) {
+  const all = Promise.allSettled(tasks);
+  if (typeof context.waitUntil === "function") context.waitUntil(all);
+  else await all;
+  return res;
 }
 
 export async function handleWebhook(context, { headers, fetch: fetcher = globalThis.fetch, now = Date.now } = {}) {
   const { request, env } = context;
   if (!planIsOn(env)) return context.next();
   if (request.method !== "POST") return text(405, "Method not allowed.", headers, { Allow: "POST" });
-  const missing = missingSettings(env, "webhook");
+  const { s, missing } = readSettings(env, "webhook");
   if (missing.length) {
     log("webhook", "refused: missing or malformed setting " + missing.join(", "));
     return text(500, "Not configured.", headers);
   }
   const body = await readBody(request, MAX_BODY);
   if (!body) { log("webhook", "refused: body over 256 kB"); return text(413, "Too large.", headers); }
-  const sig = await verifySignature(request.headers.get("Paddle-Signature"), body, env.PADDLE_WEBHOOK_SECRET, now());
+  const sig = await verifySignature(request.headers.get("Paddle-Signature"), body, s.PADDLE_WEBHOOK_SECRET, now());
   if (!sig.ok) { log("webhook", "refused: signature (" + sig.reason + ")"); return text(400, "Bad signature.", headers); }
   let event;
   try { event = JSON.parse(new TextDecoder("utf-8", { fatal: true }).decode(body)); } catch { event = null; }
@@ -206,51 +290,51 @@ export async function handleWebhook(context, { headers, fetch: fetcher = globalT
     return text(400, "Not an event.", headers);
   }
   const what = typeOf(event.event_type) + " " + idOf(event.event_id);
-  const r = await rpc(env, "apply_plan_event", { p_env: env.PADDLE_ENV, p_event: event }, fetcher);
+  const account = event.event_type.startsWith("subscription.") ? await provenAccount(s, event.data?.custom_data) : null;
+  const r = await rpc(s, "apply_plan_event", { p_env: s.PADDLE_ENV, p_account: account, p_event: event }, fetcher);
   if (!r.ok || !r.value || typeof r.value.outcome !== "string") {
     log("webhook", "database failed (" + (r.ok ? "no answer" : r.status) + ") " + what);
     return text(500, "Not stored.", headers);
   }
-  if (typeof r.value.cancel === "string" && r.value.cancel) {
-    const c = await cancelNow(env, r.value.cancel, fetcher);
-    if (!c.ok) {
+  const cancel = typeof r.value.cancel === "string" && r.value.cancel ? r.value.cancel : null;
+  const tasks = [];
+  let res;
+  if (cancel) {
+    const c = await cancelNow(s, cancel, fetcher);
+    if (c.ok) {
+      log("webhook", r.value.outcome + ", cancelled through the API " + what);
+      tasks.push(applyEntity(s, "cancel", c.sub, fetcher));
+      res = text(200, "ok", headers);
+    } else {
       log("webhook", r.value.outcome + ", cancel failed (" + c.status + ") " + what);
-      return text(500, "Cancel pending.", headers);
+      res = text(500, "Cancel pending.", headers);
     }
-    log("webhook", r.value.outcome + ", cancelled through the API " + what);
-    return text(200, "ok", headers);
+  } else {
+    log("webhook", r.value.outcome + " " + what);
+    res = text(200, "ok", headers);
   }
-  log("webhook", r.value.outcome + " " + what);
-  return text(200, "ok", headers);
+  tasks.push(retryOwed("webhook", s, fetcher, null, cancel));
+  return respond(context, res, tasks);
 }
 
 export async function handleConfig(context, { headers } = {}) {
   const { request, env } = context;
   if (!planIsOn(env)) return context.next();
   if (request.method !== "GET" && request.method !== "HEAD") return text(405, "Method not allowed.", headers, { Allow: "GET, HEAD" });
-  const missing = missingSettings(env, "config");
+  const { s, missing } = readSettings(env, "config");
   const value = missing.length
     ? { on: false }
-    : { on: true, env: env.PADDLE_ENV, token: env.PADDLE_CLIENT_TOKEN, price_id: env.PADDLE_PRICE_ID, price_text: env.PLAN_PRICE_TEXT };
+    : { on: true, env: s.PADDLE_ENV, token: s.PADDLE_CLIENT_TOKEN, price_id: s.PADDLE_PRICE_ID, price_text: s.PLAN_PRICE_TEXT };
   if (missing.length) log("config", "no offer: missing or malformed setting " + missing.join(", "));
   const res = json(200, value, headers);
   return request.method === "HEAD" ? new Response(null, { status: 200, headers: res.headers }) : res;
 }
 
-/** A subscription the provider returned, applied as an event: the "check again" repair, and "keep"'s result. Its id
- *  is derived from the subscription and its updated_at, so the same state applied twice is "seen". */
-function asEvent(kind, sub) {
-  return { event_id: kind + "_" + sub.id + "_" + sub.updated_at, event_type: "subscription.updated",
-    occurred_at: sub.updated_at, data: sub };
-}
-const isSub = (s) => s && typeof s === "object" && typeof s.id === "string" && /^sub_[a-z\d]{1,60}$/.test(s.id)
-  && typeof s.updated_at === "string" && typeof s.status === "string";
-
 export async function handleManage(context, { headers, fetch: fetcher = globalThis.fetch } = {}) {
   const { request, env } = context;
   if (!planIsOn(env)) return context.next();
   if (request.method !== "POST") return text(405, "Method not allowed.", headers, { Allow: "POST" });
-  const missing = missingSettings(env, "manage");
+  const { s, missing } = readSettings(env, "manage");
   if (missing.length) {
     log("manage", "refused: missing or malformed setting " + missing.join(", "));
     return json(503, { error: "unavailable" }, headers);
@@ -263,79 +347,92 @@ export async function handleManage(context, { headers, fetch: fetcher = globalTh
   if (typeof action !== "string" || !ACTIONS.has(action)) return json(400, { error: "action" }, headers);
 
   // WHO: the session token, verified by Supabase. Nothing in the body names an account or a subscription: the only
-  // subscription this request can reach is the one the database files under the token's own account.
+  // subscriptions this request can reach are the ones the database files under the token's own account.
   let user = null;
   try {
-    const u = await fetcher(env.SUPABASE_URL.replace(/\/$/, "") + "/auth/v1/user", {
-      headers: { apikey: env.SUPABASE_SERVICE_ROLE_KEY, Authorization: "Bearer " + bearer[1] },
+    const u = await fetcher(s.SUPABASE_URL + "/auth/v1/user", {
+      headers: { apikey: s.SUPABASE_SERVICE_ROLE_KEY, Authorization: "Bearer " + bearer[1] },
       signal: AbortSignal.timeout(DB_TIMEOUT_MS),
     });
     if (u.ok) user = await u.json();
     else await u.body?.cancel();
   } catch { user = null; }
   const account = user?.id;
-  if (typeof account !== "string" || !/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(account)
-      || user.is_anonymous === true) {
+  if (typeof account !== "string" || !UUID.test(account) || user.is_anonymous === true) {
     return json(401, { error: "sign_in" }, headers);
   }
-  const t = await rpc(env, "plan_manage_target", { p_account: account, p_env: env.PADDLE_ENV }, fetcher);
-  if (!t.ok) { log("manage", action + ": database failed (" + t.status + ")"); return json(500, { error: "database" }, headers); }
-  const target = t.value && typeof t.value === "object" && typeof t.value.subscription_id === "string" ? t.value : null;
+  // every answer to a verified account retries the cancels that account is still owed, after the answer
+  const done = (res) => respond(context, res, [retryOwed("manage", s, fetcher, account)]);
 
-  if (action === "check") {
-    // the account's own row if there is one; else the provider's customers under the account's address, keeping ONLY
-    // subscriptions whose custom data names THIS account (an address is not proof of whose a plan is)
-    let subs = [];
-    if (target) {
-      const g = await paddle(env, "GET", "/subscriptions/" + encodeURIComponent(target.subscription_id), null, fetcher);
-      if (!g.ok) { log("manage", "check: provider failed (" + g.status + ")"); return json(502, { error: "provider" }, headers); }
-      subs = [g.data];
-    } else if (typeof user.email === "string" && user.email) {
-      const c = await paddle(env, "GET", "/customers?email=" + encodeURIComponent(user.email), null, fetcher);
-      if (!c.ok) { log("manage", "check: provider failed (" + c.status + ")"); return json(502, { error: "provider" }, headers); }
-      for (const customer of (Array.isArray(c.data) ? c.data : []).slice(0, 5)) {
-        if (typeof customer?.id !== "string" || !/^ctm_[a-z\d]{1,60}$/.test(customer.id)) continue;
-        const l = await paddle(env, "GET", "/subscriptions?customer_id=" + encodeURIComponent(customer.id), null, fetcher);
-        if (!l.ok) { log("manage", "check: provider failed (" + l.status + ")"); return json(502, { error: "provider" }, headers); }
-        subs.push(...(Array.isArray(l.data) ? l.data : []).filter((s) => s?.custom_data?.account === account));
-      }
-    }
-    let applied = 0;
-    for (const sub of subs.filter(isSub)) {
-      const r = await rpc(env, "apply_plan_event", { p_env: env.PADDLE_ENV, p_event: asEvent("check", sub) }, fetcher);
-      if (!r.ok) { log("manage", "check: database failed (" + r.status + ")"); return json(500, { error: "database" }, headers); }
-      if (r.value?.outcome === "applied") applied++;
-    }
-    log("manage", "check: " + subs.length + " found, " + applied + " applied");
-    return json(200, { ok: true, found: subs.length }, headers);
+  if (action === "begin") {
+    log("manage", "begin: proof made");
+    return done(json(200, { account, proof: await bindProof(s.PLAN_BIND_SECRET, s.PADDLE_ENV, account) }, headers));
   }
 
-  if (!target) return json(404, { error: "no_plan" }, headers);
+  const t = await rpc(s, "plan_manage_target", { p_account: account, p_env: s.PADDLE_ENV }, fetcher);
+  if (!t.ok) { log("manage", action + ": database failed (" + t.status + ")"); return done(json(500, { error: "database" }, headers)); }
+  const target = t.value && typeof t.value === "object" && typeof t.value.subscription_id === "string" ? t.value : null;
+  const running = Number(target?.running) || 0;
+
+  if (action === "check") {
+    // every customer the account has used AND every customer under the session's address: a plan the database has
+    // not heard of may sit under either. Only subscriptions whose custom data PROVES this account are applied.
+    const customers = new Set((Array.isArray(target?.customer_ids) ? target.customer_ids : []).filter(isCustomer));
+    if (typeof user.email === "string" && user.email) {
+      const c = await paddle(s, "GET", "/customers?email=" + encodeURIComponent(user.email), null, fetcher);
+      if (!c.ok) { log("manage", "check: provider failed (" + c.status + ")"); return done(json(502, { error: "provider" }, headers)); }
+      for (const customer of Array.isArray(c.data) ? c.data : []) if (isCustomer(customer?.id)) customers.add(customer.id);
+    }
+    const subs = new Map();
+    for (const customer of [...customers].slice(0, 5)) {
+      const l = await paddle(s, "GET", "/subscriptions?customer_id=" + encodeURIComponent(customer), null, fetcher);
+      if (!l.ok) { log("manage", "check: provider failed (" + l.status + ")"); return done(json(502, { error: "provider" }, headers)); }
+      for (const sub of Array.isArray(l.data) ? l.data : []) if (isSub(sub)) subs.set(sub.id, sub);
+    }
+    let found = 0, applied = 0;
+    for (const sub of subs.values()) {
+      if ((await provenAccount(s, sub.custom_data)) !== account) continue;
+      found++;
+      const r = await rpc(s, "apply_plan_event", { p_env: s.PADDLE_ENV, p_account: account, p_event: asEvent("check", sub) }, fetcher);
+      if (!r.ok) { log("manage", "check: database failed (" + r.status + ")"); return done(json(500, { error: "database" }, headers)); }
+      if (r.value?.outcome === "applied") applied++;
+    }
+    const after = found ? await rpc(s, "plan_manage_target", { p_account: account, p_env: s.PADDLE_ENV }, fetcher) : t;
+    const nowRunning = after.ok ? Number(after.value?.running) || 0 : running;
+    log("manage", "check: " + subs.size + " listed, " + found + " proved, " + applied + " applied");
+    return done(json(200, { ok: true, found, running: nowRunning }, headers));
+  }
+
+  if (!target) return done(json(404, { error: "no_plan" }, headers));
 
   if (action === "keep") {
-    const p = await paddle(env, "PATCH", "/subscriptions/" + encodeURIComponent(target.subscription_id), { scheduled_change: null }, fetcher);
-    if (!p.ok) { log("manage", "keep: provider failed (" + p.status + ")"); return json(502, { error: "provider" }, headers); }
+    // with more than one running, which to keep is the player's choice, not ours: say so instead
+    if (running > 1) { log("manage", "keep: refused, " + running + " running"); return done(json(409, { error: "several", running }, headers)); }
+    const p = await paddle(s, "PATCH", "/subscriptions/" + encodeURIComponent(target.subscription_id), { scheduled_change: null }, fetcher);
+    if (!p.ok) { log("manage", "keep: provider failed (" + p.status + ")"); return done(json(502, { error: "provider" }, headers)); }
     if (isSub(p.data)) {
-      const r = await rpc(env, "apply_plan_event", { p_env: env.PADDLE_ENV, p_event: asEvent("keep", p.data) }, fetcher);
-      if (!r.ok) { log("manage", "keep: database failed (" + r.status + ")"); return json(500, { error: "database" }, headers); }
+      const r = await applyEntity(s, "keep", p.data, fetcher);
+      if (!r.ok) { log("manage", "keep: database failed (" + r.status + ")"); return done(json(500, { error: "database" }, headers)); }
     }
     log("manage", "keep: done");
-    return json(200, { ok: true }, headers);
+    return done(json(200, { ok: true, running }, headers));
   }
 
   // card, receipts, cancel: a fresh portal session every time; its links are temporary and never cached
-  // (https://developer.paddle.com/build/customers/integrate-customer-portal)
-  const s = await paddle(env, "POST", "/customers/" + encodeURIComponent(target.customer_id) + "/portal-sessions",
-    { subscription_ids: [target.subscription_id] }, fetcher);
-  if (!s.ok) { log("manage", action + ": provider failed (" + s.status + ")"); return json(502, { error: "provider" }, headers); }
-  const forSub = (Array.isArray(s.data?.urls?.subscriptions) ? s.data.urls.subscriptions : [])
+  // (https://developer.paddle.com/build/customers/integrate-customer-portal). With more than one running, the
+  // portal's overview (it lists each one) rather than one subscription's page, and the answer says how many.
+  const ids = (Array.isArray(target.running_ids) ? target.running_ids : []).filter((id) => typeof id === "string");
+  const s2 = await paddle(s, "POST", "/customers/" + encodeURIComponent(target.customer_id) + "/portal-sessions",
+    { subscription_ids: ids.length ? ids : [target.subscription_id] }, fetcher);
+  if (!s2.ok) { log("manage", action + ": provider failed (" + s2.status + ")"); return done(json(502, { error: "provider" }, headers)); }
+  const forSub = (Array.isArray(s2.data?.urls?.subscriptions) ? s2.data.urls.subscriptions : [])
     .find((x) => x?.id === target.subscription_id);
-  const url = action === "receipts" ? s.data?.urls?.general?.overview
+  const url = action === "receipts" || running > 1 ? s2.data?.urls?.general?.overview
     : action === "card" ? forSub?.update_subscription_payment_method
     : forSub?.cancel_subscription;
   let ok = false;
   try { ok = typeof url === "string" && new URL(url).protocol === "https:"; } catch { ok = false; }
-  if (!ok) { log("manage", action + ": provider gave no link"); return json(502, { error: "provider" }, headers); }
+  if (!ok) { log("manage", action + ": provider gave no link"); return done(json(502, { error: "provider" }, headers)); }
   log("manage", action + ": link made");
-  return json(200, { url }, headers);
+  return done(json(200, { url, running }, headers));
 }

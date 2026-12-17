@@ -6,7 +6,9 @@
 // the one tests/allowance_sql.test.mjs builds, read from that file (tests/_plan_fixtures.mjs) so the two cannot drift.
 //
 // One request = one transaction with the role and claims the API gateway would set. The webhook and Settings Functions
-// call apply_plan_event / plan_manage_target as the SERVICE ROLE; a player calls plan_status as `authenticated`.
+// call apply_plan_event / plan_manage_target / plan_pending_cancels as the SERVICE ROLE; a player calls plan_status as
+// `authenticated`. apply_plan_event's account is an ARGUMENT, the one the Function proved; `apply` below stands in for
+// that proof by passing the account the test's event names (or one given explicitly). The SQL itself never reads it.
 // Every rule of the header has a test here, and tests/plan_functions.test.mjs drives the same file through the Functions.
 //
 // NOT PINNED HERE: two deliveries of different events for one subscription at the same instant. PGlite has one
@@ -29,8 +31,10 @@ async function project() {
   await db.query("INSERT INTO auth.users (id, email) VALUES ($1, 'a@example.invalid'), ($2, 'b@example.invalid')", [A, B]);
   return { db, A, B };
 }
-const apply = async (db, event, env = "live") => {
-  const r = await request(db, "service_role", null, "SELECT public.apply_plan_event($1, $2) AS v", [env, event]);
+const UUID = /^[0-9a-f-]{36}$/;
+const named = (event) => (UUID.test(event?.data?.custom_data?.account ?? "") ? event.data.custom_data.account : null);
+const apply = async (db, event, env = "live", account = named(event)) => {
+  const r = await request(db, "service_role", null, "SELECT public.apply_plan_event($1, $2, $3) AS v", [env, account, event]);
   return r.ok ? r.rows[0].v : r;
 };
 const status = async (db, account, claims) => {
@@ -56,13 +60,19 @@ test("the file applies twice; no API role reaches a table, and only the designed
   const A = crypto.randomUUID();
   await db.query("INSERT INTO auth.users (id, email) VALUES ($1, 'x@example.invalid')", [A]);
   assert.equal((await request(db, "anon", null, "SELECT public.plan_status()")).code, "42501");
-  assert.equal((await request(db, "authenticated", A, "SELECT public.apply_plan_event('live', '{}')")).code, "42501");
+  assert.equal((await request(db, "authenticated", A, "SELECT public.apply_plan_event('live', NULL, '{}')")).code, "42501");
+  assert.equal((await request(db, "authenticated", A, "SELECT public.plan_pending_cancels('live', NULL, 3)")).code, "42501");
   assert.equal((await request(db, "authenticated", A, "SELECT public.plan_manage_target($1, 'live')", [A])).code, "42501");
   assert.equal((await request(db, "service_role", null, "SELECT public.plan_status()")).code, "42501");
   for (const role of ["authenticated", "service_role"]) {
     assert.equal((await request(db, role, A, "SELECT public.grant_early(now() + interval '1 day')")).code, "42501", `${role} must not grant`);
   }
   assert.ok((await request(db, "service_role", null, "SELECT public.plan_manage_target($1, 'live')", [A])).ok);
+  assert.ok((await request(db, "service_role", null, "SELECT public.plan_pending_cancels('live', NULL, 3)")).ok);
+  for (const role of ["anon", "authenticated", "service_role"]) {
+    assert.equal((await request(db, role, A, "SELECT public.plan_cancels_pending_count()")).code, "42501", `${role} must not count`);
+  }
+  assert.equal((await db.query("SELECT public.plan_cancels_pending_count() AS n")).rows[0].n, 0, "postgres reads the number");
 });
 
 test("a file without the table revokes is refused by its own assertion, and the project is left as it was", async () => {
@@ -252,7 +262,7 @@ test("a row made by one environment is never changed by the other", async () => 
   assert.equal(r.refunded_at, null);
 });
 
-test("the account comes from the first event that names one; a later one cannot move the plan", async () => {
+test("the account is bound by the first event that proves one; a later one cannot move the plan", async () => {
   const { db, A, B } = await project();
   const sub = uid("sub");
   await apply(db, subEvent({ sub, account: A, at: NOW - 10, end: NOW + 300 * DAY }));
@@ -262,13 +272,52 @@ test("the account comes from the first event that names one; a later one cannot 
   assert.equal((await status(db, A)).state, "paid");
 });
 
-test("no account, a malformed one or an unknown one: stored as 'no_account', nothing opens", async () => {
+test("whose plan it is comes only from the argument: custom data naming an account binds nothing", async () => {
+  const { db, A } = await project();
+  const sub = uid("sub");
+  const ev = subEvent({ sub, account: A, at: NOW - 10, end: NOW + 300 * DAY });
+  assert.deepEqual(await apply(db, ev, "live", null), { outcome: "unbound", cancel: null });
+  assert.equal((await row(db, sub)).account, null);
+  assert.equal((await status(db, A)).state, "free", "the event's own custom data opened nothing");
+  // the first event that arrives with a proved account binds it
+  assert.equal((await apply(db, subEvent({ sub, account: A, at: NOW, end: NOW + 300 * DAY }), "live", A)).outcome, "applied");
+  assert.equal((await status(db, A)).state, "paid");
+});
+
+test("no proved account, or one that does not exist: stored as 'unbound', nothing opens", async () => {
   const { db } = await project();
-  for (const customData of [null, {}, { account: "not-a-uuid" }, { account: crypto.randomUUID() }, { account: 7 }]) {
+  for (const account of [null, crypto.randomUUID()]) {
     const sub = uid("sub");
-    assert.equal((await apply(db, subEvent({ sub, customData, end: NOW + 300 * DAY }))).outcome, "no_account", JSON.stringify(customData));
+    assert.equal((await apply(db, subEvent({ sub, end: NOW + 300 * DAY }), "live", account)).outcome, "unbound", String(account));
     assert.equal(Number((await db.query("SELECT count(*) AS c FROM public.allowance_grants WHERE ref = $1", [sub])).rows[0].c), 0);
   }
+});
+
+test("one event id seen from sandbox and from live is two events: the ledger's key is the pair", async () => {
+  const { db, A } = await project();
+  await db.query("INSERT INTO public.plan_testers (account) VALUES ($1)", [A]);
+  const id = uid("evt");
+  const fromSandbox = subEvent({ id, sub: uid("sub"), account: A, end: NOW + 100 * DAY });
+  const fromLive = subEvent({ id, sub: uid("sub"), account: A, end: NOW + 200 * DAY });
+  assert.equal((await apply(db, fromSandbox, "sandbox")).outcome, "applied");
+  assert.equal((await apply(db, fromLive, "live")).outcome, "applied", "not 'seen': the other environment's event");
+  assert.deepEqual((await db.query("SELECT env FROM public.plan_events WHERE event_id = $1 ORDER BY env", [id])).rows.map((r) => r.env),
+    ["live", "sandbox"]);
+  assert.equal((await apply(db, fromLive, "live")).outcome, "seen");
+});
+
+test("running: plan_status counts the account's subscriptions the provider still runs, refunded or uncounted ones aside", async () => {
+  const { db, A, B } = await project();
+  const one = uid("sub"), two = uid("sub");
+  await apply(db, subEvent({ sub: one, account: A, end: NOW + 300 * DAY }));
+  assert.equal((await status(db, A)).running, 1);
+  await apply(db, subEvent({ sub: two, account: A, status: "past_due", end: NOW + 300 * DAY }));
+  assert.equal((await status(db, A)).running, 2, "a double purchase is visible");
+  await apply(db, adjEvent({ sub: two }));
+  assert.equal((await status(db, A)).running, 1, "a refunded one no longer counts");
+  await apply(db, subEvent({ sub: uid("sub"), account: B, end: NOW + 300 * DAY }), "sandbox");
+  assert.equal((await status(db, B)).running, 0, "a sandbox plan of an ordinary account");
+  assert.equal((await status(db, B)).state, "free");
 });
 
 test("a type this file does not use is recorded as 'ignored'; a malformed event is refused (22023), nothing written", async () => {
@@ -333,9 +382,44 @@ test("plan_manage_target: the account's own subscription in this environment, a 
   await apply(db, subEvent({ sub: cur, account: A, at: NOW - 60 * DAY, end: NOW + 300 * DAY, customer: "ctm_cur" }));
   await apply(db, subEvent({ sub: other, account: B, end: NOW + 300 * DAY, customer: "ctm_b" }));
   const t = async (acct, env = "live") => (await request(db, "service_role", null, "SELECT public.plan_manage_target($1, $2) AS v", [acct, env])).rows[0].v;
-  assert.deepEqual(await t(A), { subscription_id: cur, customer_id: "ctm_cur", status: "active", cancel_at: null });
+  assert.deepEqual(await t(A), { subscription_id: cur, customer_id: "ctm_cur", status: "active", cancel_at: null,
+    running: 1, running_ids: [cur], customer_ids: ["ctm_cur", "ctm_old"] });
   assert.equal(await t(A, "sandbox"), null);
   assert.equal((await t(B)).subscription_id, other);
+  // a refunded subscription the provider still shows active is not the one Settings acts on
+  await apply(db, adjEvent({ sub: cur }));
+  const after = await t(A);
+  assert.equal(after.running, 0);
+  assert.deepEqual(after.running_ids, []);
+  const third = uid("sub");
+  await apply(db, subEvent({ sub: third, account: A, at: NOW - 70 * DAY, end: NOW + 300 * DAY, customer: "ctm_cur" }));
+  assert.equal((await t(A)).subscription_id, third, "a running one first, over a refunded one");
+});
+
+test("plan_pending_cancels: refunded and not stored canceled, oldest refund first, bounded, by environment and account", async () => {
+  const { db, A, B } = await project();
+  const before = await (async () => (await request(db, "service_role", null, "SELECT public.plan_pending_cancels('live', NULL, 10) AS v")).rows[0].v)();
+  const subs = [uid("sub"), uid("sub"), uid("sub"), uid("sub")];
+  for (const [i, sub] of subs.entries()) {
+    await apply(db, subEvent({ sub, account: i < 3 ? A : B, at: NOW - 9000, end: NOW + 300 * DAY }));
+  }
+  await apply(db, adjEvent({ sub: subs[2], at: NOW - 300 }));
+  await apply(db, adjEvent({ sub: subs[0], at: NOW - 200 }));
+  await apply(db, adjEvent({ sub: subs[3], at: NOW - 100 }));
+  const owed = async (account, limit, env = "live") =>
+    (await request(db, "service_role", null, "SELECT public.plan_pending_cancels($1, $2, $3) AS v", [env, account, limit])).rows[0].v;
+  assert.deepEqual((await owed(null, 10)).filter((id) => !before.includes(id)), [subs[2], subs[0], subs[3]]);
+  assert.deepEqual(await owed(A, 10), [subs[2], subs[0]]);
+  assert.deepEqual(await owed(B, 10), [subs[3]]);
+  assert.deepEqual(await owed(A, 1), [subs[2]], "the oldest refund first");
+  assert.deepEqual(await owed(null, 1).then((ids) => ids.length), 1);
+  assert.deepEqual(await owed(A, 0), [subs[2]], "at least one");
+  assert.ok((await owed(null, 50)).length <= 10, "at most ten");
+  assert.deepEqual(await owed(A, 10, "sandbox"), []);
+  const count = Number((await db.query("SELECT public.plan_cancels_pending_count() AS n")).rows[0].n);
+  await apply(db, subEvent({ sub: subs[2], account: A, at: NOW, status: "canceled" }));
+  assert.deepEqual(await owed(A, 10), [subs[0]], "canceled: no longer owed");
+  assert.equal(Number((await db.query("SELECT public.plan_cancels_pending_count() AS n")).rows[0].n), count - 1);
 });
 
 test("deleting the account deletes its subscriptions, grants and tester row; the ledger stays", async () => {
@@ -349,5 +433,5 @@ test("deleting the account deletes its subscriptions, grants and tester row; the
   assert.equal(Number((await db.query("SELECT count(*) AS c FROM public.plan_testers WHERE account = $1", [A])).rows[0].c), 0);
   assert.equal(Number((await db.query("SELECT count(*) AS c FROM public.plan_events WHERE event_id = $1", [ev.event_id])).rows[0].c), 1);
   // a later event for that subscription finds no account and opens nothing
-  assert.equal((await apply(db, subEvent({ sub, account: A, at: NOW + 5, end: NOW + 300 * DAY }))).outcome, "no_account");
+  assert.equal((await apply(db, subEvent({ sub, account: A, at: NOW + 5, end: NOW + 300 * DAY }))).outcome, "unbound");
 });
