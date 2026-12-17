@@ -28171,6 +28171,21 @@ that case green on the merged tree (5 of 5), so reader-index-band pins it with a
 Mutants, each red at its claim: first-press and first-press-ask (runner); signout-event, -refused, -stale, -overtaken,
 -reopen, -line, -over, -lift and offline-back (units, by hand). gh-at-boot is retired: a call at boot now asks nothing.
 
+**Round 2, the same reader on 3dbf275db: MERGE AFTER FIXES.** Each fix's test was red on 3dbf275db first.
+- The first press is an activation: a tap, a mouse click, a key's or an assistive tool's activation of a control. A pan, a
+  scroll, a scroll key, a lone modifier and a script's click are not. The app reads a trusted `click` on the window
+  (`_firstPress`); a mouse that drags still ends in one, so a click a pointer made counts only under the map's own tap
+  travel (`moved < 5`). Round 1 counted any pointer down or key: a finger that scrolled the list asked, and so did Space.
+- A failed sign-out opens Account again only on the page as the press left it (`_pageStamp`: every trusted pointer down
+  or new key since, every modal opened or shut, the address); otherwise the announcer alone says it. The request has no
+  time limit, and its failure could land over a roll begun since.
+- The failure's line belongs to the opening the failure made (`from` "signout_failed"); no other opening draws it.
+- Every opening of Settings says where it came from: `cog`, `account`, `reader`, `signout_failed`.
+Mutants, each red at its claim: press-trusted, press-click, press-drag and first-press-shut (runner; first-press and
+first-press-ask again on the round's bundle); signout-stamp (units, and claim 15), signout-tab (units, and claim 14's read
+at 390), signout-line-sticky, signout-line, signout-reopen, and round 1's unit mutants again. signout-over and
+signout-lift are retired with the code they mutated.
+
 **Mutants** (tests/artifacts/neural_app_mutants.mjs, each against a green baseline of the same spec and grep):
 
 | mutant | what it does | spec, test | red at |
