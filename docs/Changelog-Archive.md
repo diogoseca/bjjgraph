@@ -27864,6 +27864,28 @@ does); the address inside the no-capture mark (and nowhere outside it in Account
 **The checklist is the spec.** Every row the menu held has a home, one `test.step` a row, guest and signed in, 1440x900 by
 mouse and 390x631 by touch. Losses: none in function.
 
+**12 px of air above the last line (the orchestrator's ruling, after save-lines.spec.ts went red).** The design stood the
+line flush under the 48 px row and let it take the guest's Save / Log in's bottom 7.5 px (its 44 px target reaches 22 px
+under its middle, which sits 33.5 px into the row; the design's `z-index:1` was there for that). The ruling: the Save stays
+a whole 44 px target and no gate is relaxed; the air is the foot's own 12 px inset, so `--ng-you-pb` is 48 (4 x 12), not 36,
+and the map's player, on the same token, now stands 36 px above dev's seat, not 24. The `z-index` went with its reason. The
+line's targets do not grow up into the 4.5 px the Save leaves free. sidebar-foot.spec.ts claim 7 samples both targets at
+their edges on the real foot, as Log in and as Save, at 1440x900, 390x631 and 360x640; claim 9 proves the open sidebar at
+390x631 still holds everything at full size, guest and signed in (head 58 px, search 58, foot 155, every control whole and
+its own at its middle; the list keeps 360 px and shows Explore's heading and six kinds whole, unscrolled), so the 8 px
+fall-back the ruling allowed was not needed.
+
+**The film's bar over the risen player.** At 390x631 with the page closed the film's bar, put back on the map when a phone's
+drawer shuts, docks at the reader's tray bottom (131 px) and now meets the player's box (history-replay.spec.ts, "the
+page closed (631)": his play lay under the bar, pressable). He is meant to step aside (`_paintMapYou`, `data-crowd`, which
+already listed the bar), and did not: a probe that wrapped `_paintMapYou` showed its last call read the bar 8 px low at
+opacity 0, the first frame of `ngCardInX`, which the check let through as absent, and no later frame of the test's pump
+asked again (a call made at the moment the spec measured said crowd). Asked whether the app could decide in the dock's own
+frame at no real cost: yes, two changes. The check counts an arriving surface (opacity 0 with a finite animation running;
+a surface faded out has none, an endless pulse is not an entry), and the dock's `requestAnimationFrame` asks once (one rect
+pass per dock, a handful a film). The spec's assertion is unchanged; a new test there measures with the map's pump standing
+still, so only the dock's frame can have decided.
+
 **Mutants** (tests/artifacts/neural_app_mutants.mjs, each against a green baseline of the same spec and grep):
 
 | mutant | what it does | spec, test | red at |
