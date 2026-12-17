@@ -27900,8 +27900,15 @@ still, so only the dock's frame can have decided.
 | foot-pb | the map's player keeps the old 12 px seat (`.ng-mapyou` bottom) | belt-avatar, claim 1 | "on the very spot of the foot's avatar (#13)" |
 | foot-false-zero | a failed deal counts as 0 (both guards) | sidebar-foot, a hand that cannot be dealt | "no moves row: never 'Moves known 0 of …'" |
 | foot-gi-repaint | `setGiMode` no longer repaints the card | sidebar-foot, the gi / no-gi flip | "the card counts no-gi's moves at once" |
+| foot-air | the last line flush under the row again (the design's first cut) | sidebar-foot, claim 7 (1440) | "all nine points of its …" |
+| crowd-arrive | the crowd check reads an arriving surface (opacity 0) as absent | history-replay, the dock's own frame (390x631) | "in the dock's own frame: the player stepped aside" |
+| crowd-dock | the dock's frame no longer asks the player | history-replay, the dock's own frame (390x631) | "in the dock's own frame: the player stepped aside" |
 
-Ten of ten killed, each against a green unmutated baseline of the same spec and grep (the runner's receipt: restored true).
+Thirteen of thirteen killed, each against a green unmutated baseline of the same spec and grep (the runner's receipts:
+restored true; the first ten re-run on the final bundle). crowd-arrive SURVIVED its first row, run on "the page closed
+(631)": that test pumps 1.5 s of the map's frames after the shut and a later frame reads the bar opaque, so it is blind to a
+player left under the bar for those frames; the row moved to the dock-frame test, which also holds an entry at its start by
+hand (a second pin that does not depend on which frame the dock lands in).
 foot-signout-order is not a runner row: Settings' presentation is the deferred ES module app/settings-ui.js, which the
 runner's Script check refuses; it was applied to the served file by hand, run once, and the file put back (byte-compared),
 and its unit mutant (BJJ_SETTINGS_UI_SOURCE) is killed too.
@@ -27916,6 +27923,7 @@ forward-components.spec.ts: a design mock with no parity gate, CLAUDE.md §6.8),
 next capture, which re-shoots the three renamed rows), and traps-neural.md's z-ladder instance (history).
 No deploy-gate row's title changed; `deploy_gate.mjs check --listed`: 64 rows, Playwright lists 64, set-equal.
 
-**Size** (clean served app dirs, check_payload_budget.py): eager gzip 398,769 → 397,688 B (−1,081: neural.js −4,474 B raw,
-−1,110 B gzip; neural.css +312 B raw, +29 B gzip). Deferred raw 593,022 → 595,131 B (+2,109, all app/settings-ui.js), the
-ceiling stepped to measured use in its own commit (the orchestrator's go); 4,869 B remain of the owner's 600,000.
+**Size** (clean served app dirs, check_payload_budget.py): eager gzip 398,769 → 397,768 B (−1,001; it was −1,081 before
+the ruling's air and the crowd's arrival rule, +80 B gzip between them). Deferred raw 593,022 → 595,131 B (+2,109, all
+app/settings-ui.js, which the ruling did not move), the ceiling stepped to measured use in its own commit (the
+orchestrator's go); 4,869 B remain of the owner's 600,000.
