@@ -27819,3 +27819,77 @@ account's verdicts, and the held real pages' scripts.
 | E02 | a held page drops postscript.js | the held real pages' scripts (14) |
 
 **Payload.** Deferred 591,990 → 593,022 B (+1,032, all of it `reader.js`, 52,732 → 53,764 B), the ceiling to exact measured use in its own commits; 6,978 B remain of the owner's 600,000. The eager bundle does not move (`neural.js` is dev's but its version); eager gzip 398,769 B.
+
+## v1.404.1 — In Master the game the map rings only the open card's place (RINGS1; the owner, 17 Dec 2026)
+
+**The fault.** The owner, on a frame of a "Guess the moves" card at Side Control Bottom with six other places ringed around it:
+"what are these other techniques that show this aureola? I assumed it'd be just side control and the 2 moves out of side control
+bot no? why not? ... fix". The rings were `_sessionNodes`: `_practiceRows` fills it with the node of every deck in the day's
+session, and `draw()` rang each one (three times the orb, pulsing, with a faint fill), so a card at one place wore the rings of
+every other place of the day, techniques included, each on the half `nodeForKey` registers first (the top one, for a "|Bottom"
+card too). Measured on dev v1.404.0 at 1440x900, a cloze open at Mount, bottom: three rings (Mount's top half, Kesa Gatame's,
+3-4 Mount's) and none on the card's own half. A session that held the deck of a move the cloze hides rang that move's orb before
+Show, which law L2 forbids (a hidden move is never named, marked or singled out).
+
+**The change (app.src.jsx).** `_sessionRings()`, read once a frame by `draw()`, says what a session rings. `_sessionNodes` stays
+the session's places with every lifter it had (F9, `_bareMap`, each way out), and a session that shows a SET on purpose rings it
+whole as before. MASTER THE GAME rings ONE place, the open card's: the orb its look names and its cloze holds (`_cardNode`, on the
+card's side, shared with `_cardLook`), and only while that card is on screen: the drawer showing the page (`_sessionInline`: no
+checkpoint and no deck over it), not the list, a card open (a cloze, or the deck row its opener opened), no end card painted; or a
+phone's look at its cloze. Between cards, on the list, at the checkpoint and at the session's end: none; and, as before, none for a
+session of no places (an empty `_sessionNodes`: a day of moves only, whose cloze's place is named, and lit after Show, unringed;
+the first cut rang it, which turned map-cloze-place's K9 red, since K9 empties the list to draw a frame without the session's
+rings, so the rule went back to dev's on that edge rather than K9 being changed). Before Show a cloze's place
+is ringed alone; after Show it is lit, and the light draws it and its moves (its ring is not drawn while lit, L2b S2 (c), as
+before). The frame publishes `_lastSessionRings` ({set, drawn}: what the session rings and weighs; which of them it stroked), and
+the session's weight in `_nodeHalfW` (the x3 width a name keeps clear of) reads `drawn`, so the other places carry none and a lit
+place none either (the first cut read `set`: the lit place's name kept a berth for a ring not drawn and moved, 225 in K9's frame
+difference, so a name now clears what a node wears that frame). Derived
+every frame, so a card change, the list or the end has no lifter to forget (§6.5). No stored data.
+
+**Which sessions changed.** Changed: Master the game (its plan, "Everything owed", a lesson or a free review taken into it;
+"Suggested for you" opens it too). Unchanged: a bucket opened by `openSession` (a System's study), a lesson studied from the Path
+outside Master the game (`openLessonStudy`), a list's drill (`openListSession`).
+
+**The camera, checked.** At a card change nothing frames the session in Master the game: a deck's card frames its place at
+select's framing (`_cardLook` → `_lookAt`, its one owner; pinned by practice-drawer PD2), a cloze frames its place and its moves
+(`ngClozeMap`, L2b S2 ruling (d), and S3 for a phone's look; pinned by map-cloze-place and map-cloze-look). Only a bucket's and a
+list's drill's openings frame a whole set (`frameNodes`), unchanged. The brief's "(and its moves once shown)" would have undone
+ruling (d), which frames a cloze's hidden moves' orbs at its opening (nothing names, rings or marks them there on a computer); the
+orchestrator ruled to keep it (17 Dec).
+
+**Pinned.** e2e/journeys/practice-rings.spec.ts (new), at 1440x900 (a real mouse) and 390x631 (a measured touch), read from the
+frame's published set: a session of several places holding the deck of a move the open cloze hides; before Show the cloze's place
+alone, on the card's side, its ring drawn; at 1440 the other places carry no session weight and are not named; a phone's look
+before Show (the place lit, its ring not drawn, still the one); after Show the place alone (lit at 1440, its ring not drawn); each
+card in turn as › walks on, its place alone and the previous card's gone; the list, nothing; a list's drill still rings its whole
+list. practice-page P1-F and practice-drawer PD2 now read the frame's set ("…and only it"); P1-C adds "the session's end rings
+nothing", the last card still open above the end card. Not pinned: the checkpoint (it ends `_sessionInline`).
+
+**The survey** (`grep -rniE "session('s)? rings?|sessionRing|ringed|queue's rings|_sessionNodes" e2e tests`, 50 lines, every one
+read): practice-page (P1-F, now the frame's set), practice-drawer (PD2, the same), map-cloze-place (K9 swaps `_sessionNodes` to
+compare frames with the place lit: still true, the lit place is the session's one ring and it is not drawn), esc-leaves-roll (F9's
+three tests, the lifters of `_sessionNodes`: unchanged), map-sleeps (seven wakers set `_sessionNodes` with no session open, which
+still rings it), graph-naming (clears it for a clean frame), and tests/artifacts/ladder_p1_fix_mutants.json (S5-no-rings, a record
+of an old mutant on the `_practiceRows` line, which is unchanged; P1-F keeps its message's prefix).
+
+**Mutants**, each built into the bundle alone; every one red:
+
+| mutant | red at |
+|---|---|
+| R1 every session place ringed in Master the game too (the old rule) | practice-rings at both sizes, "before Show: the cloze's place alone"; P1-F and PD2, "…and only it" |
+| R2 the previous card's place left ringed | practice-rings at both sizes, "<card>: its place alone" |
+| R3 the cloze's hidden moves ringed before Show | practice-rings at both sizes, "before Show: the cloze's place alone" |
+| R4 the ring on the half `nodeForKey` registers | practice-rings at both sizes, "before Show: the cloze's place alone" |
+| R5 the other places keep the session's weight (`_nodeHalfW` reading `_sessionNodes`) | practice-rings at 1440, "the other places carry no session weight" |
+| R6 the end card does not end it | P1-C at both sizes, "the session's end rings nothing" |
+
+**Bytes.** Eager gzip on clean app dirs: 398,769 B (dev v1.404.0) -> 399,002 B, **+233 B**, 998 B under the 400,000 B action
+line, +1,319 B since the baseline (cap 5,000). Eager raw 1,523,692 -> 1,524,237 B. Deferred unchanged, 593,022 B of 593,022 B.
+
+**Runs, local and proportionate**, all on the final code: practice-rings 4 of 4; the four cloze map specs whole
+(map-cloze-place, map-cloze-look, map-row-way, master-cloze) with it, 47 of 47; practice-page, practice-drawer and belt-avatar
+whole, 56 of 56; esc-leaves-roll's three F9 tests, 4 of 4 (their two computer-only tests skip at 390, as before); map-sleeps'
+seven ring wakers, 7 of 7; the mutants above. The first cut turned map-cloze-place's K9 red twice (the empty session it rang,
+then the lit place's name moved by the weight read from `set`); both are the rule's edges named in The change. Based on dev
+v1.404.0 (ba131c470); the app rows re-seeded last. CI runs the whole suite.

@@ -142,7 +142,7 @@ test("PD2: 1440×900 each card's technique is flown to the free map beside the d
     const key = s.keys[s.idx], m = a._seatMember(i, key.endsWith("|Bottom") ? "bottom" : "top"), p = a.pairMid(a.nodes[m]), t = a.rollCamTarget(p, false, m), kt = a.W / t.vw;
     const off = Math.round(Math.hypot((p.x - t.cx) * kt - (p.x - a.cam.cx) * k, (p.y - t.cy) * kt - (p.y - a.cam.cy) * k));
     return { key, idx: s.idx, x, y, W: innerWidth, H: innerHeight, right: Math.round(d.right), off,
-      map: !!top && top === a.canvasRef.current, ringed: (a._sessionNodes || []).includes(i), node: i };
+      map: !!top && top === a.canvasRef.current, ringed: a._lastSessionRings ? a._lastSessionRings.set : null, m, node: i };   // (RINGS1: the frame's own set)
   });
   const seen: number[] = [];
   for (const step of [0, 1]) {
@@ -168,7 +168,7 @@ test("PD2: 1440×900 each card's technique is flown to the free map beside the d
     // PUX1-R1 K7b (the look centred across, as `locateNode` did) → red here
     expect(at.off, `PD2: the orb where select's framing puts it ${where}`).toBeLessThanOrEqual(24);
     expect(at.map, `PD2: the topmost thing at the orb is the map itself ${where}`).toBe(true);
-    expect(at.ringed, "PD2: the technique carries the session's ring").toBe(true);
+    expect(at.ringed, "PD2: the technique carries the session's ring, and no other place does (RINGS1)").toEqual([at.m]);
   }
   await stepTechnique(page, -1);   // ← back across (v1.400.0, #61: ↑ no longer pages)
   await expect.poll(() => page.evaluate(() => (window as any).__neural._session.idx), { message: "Previous technique pages back" }).toBe(0);

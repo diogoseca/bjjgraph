@@ -622,11 +622,16 @@ for (const viewport of [{ width: 390, height: 631 }, { width: 1440, height: 900 
     await j.clickByMouse('[data-master-bar] [data-mini-reveal]', "reveal");
     await page.locator('[data-mini-got]:visible').scrollIntoViewIfNeeded();
     await page.evaluate(() => { (window as any).__endCard = document.querySelector('[data-session-row][aria-expanded="true"]'); });
+    // RINGS1: before the end, the open card's place is the session's one ring (the frame's own set, a frame pumped now)
+    if (i === held - 1) { await j.advance(100); expect(await page.evaluate(() => (window as any).__neural._lastSessionRings?.set?.length ?? 0), "premise (RINGS1): the open card's place is ringed before the end").toBe(1); }
     await j.clickByMouse('[data-master-bar] [data-mini-got]', i === held - 1 ? "grade the last card" : "grade");
     if (i < held - 1) await page.waitForTimeout(700);
   }
   await expect(page.locator("[data-session-complete]")).toHaveCount(1);
   await page.locator("[data-session-complete]").evaluate(el => Promise.all(el.getAnimations().map(a => a.finished)));   // it rises in on a transform
+  // RINGS1: the session's end rings nothing, the last card still open above the end card (a frame pumped now: the draw's own set)
+  await j.advance(100);
+  expect(await page.evaluate(() => (window as any).__neural._lastSessionRings), "RINGS1: the session's end rings nothing").toBeNull();
   const view = await page.evaluate(() => {
     // the drawer's scrolling list (L1, v1.290.0: `[data-session]`'s parent is now the open card's own block, under its row)
     const list = (document.querySelector("[data-session]") as HTMLElement).closest(".ng-pane-drillhead + div") as HTMLElement, box = list.getBoundingClientRect();
@@ -731,14 +736,16 @@ test("P1-F: the graph follows the queue beside the page, and rings it", async ({
   // §6.2: the node's measured place on the glass, through draw()'s own transform, never camTarget.
   const glass = () => page.evaluate(() => {
     const a = (window as any).__neural, s = a._session, idx = a.nodeForKey(s.keys[s.idx]), p = a.pairMid(a.nodes[idx]), k = a.W / a.cam.vw;
-    return { key: s.keys[s.idx], x: a.W / 2 + (p.x - a.cam.cx) * k, y: a.H / 2 + (p.y - a.cam.cy) * k, W: a.W, H: a.H,
-      edge: document.querySelector(".ng-drill")!.getBoundingClientRect().right, ringed: (a._sessionNodes || []).includes(idx) };
+    // RINGS1: what the frame rang (`_lastSessionRings`, the draw's own set), against the card's place on its side (`_seatMember`)
+    const key = s.keys[s.idx], m = a._seatMember(idx, key.endsWith("|Bottom") ? "bottom" : "top"), R = a._lastSessionRings;
+    return { key, x: a.W / 2 + (p.x - a.cam.cx) * k, y: a.H / 2 + (p.y - a.cam.cy) * k, W: a.W, H: a.H,
+      edge: document.querySelector(".ng-drill")!.getBoundingClientRect().right, ringed: R ? R.set : null, m };
   });
   const beside = (g: any, what: string) => {
     expect(g.x, what + ": the open card's node sits beside the page").toBeGreaterThan(g.edge);
     expect(g.x, what + ": and on the glass").toBeLessThan(g.W);
     expect(g.y, what).toBeGreaterThan(0); expect(g.y, what).toBeLessThan(g.H);
-    expect(g.ringed, what + ": the queue's rings include it").toBe(true);
+    expect(g.ringed, what + ": the queue's rings include it, and only it (RINGS1: the open card's place alone)").toEqual([g.m]);
   };
   await j.advance(3500);
   const first = await glass(); beside(first, "on arrival");
