@@ -1,13 +1,13 @@
-// ── THE RAW WIKILINK GATE (LINK1, v1.404.4) ─────────────────────────────────────────────────────
+// ── THE RAW WIKILINK GATE (LINK1, v1.408.1) ─────────────────────────────────────────────────────
 //
 // scripts/check_raw_wikilinks.py ends `npm run build` and runs in BOTH deploys, against the built site and the payload
-// it serves. Until v1.404.4, 56 built pages printed `[[Submissions/Kimura|Kimura]]` as text in their "Often confused
+// it serves. Until v1.408.1, 56 built pages printed `[[Submissions/Kimura|Kimura]]` as text in their "Often confused
 // with" line (a wikilink inside raw HTML, which Quartz never resolves), and 9 dossier chunks carried 16 wikilinks. This
 // file drives the real CLI over synthetic sites, one per shape: each place a reader can meet the brackets must fail on
 // its own, the honest shapes beside it (a nested JSON array in a data script or in the payload) must pass, and a scan
 // that saw nothing must fail rather than pass.
 //
-// MUTANTS THAT MUST TURN THIS FILE RED (each run on v1.404.4, see docs/Changelog-Archive.md):
+// MUTANTS THAT MUST TURN THIS FILE RED (each run on v1.408.1, see docs/Changelog-Archive.md):
 //   - drop the floor loop in main()                                   … kills "a site with no pages"
 //   - handle_data ignores SILENT (script text counts as shown text)  … kills "a nested array in a data script"
 //   - _ldjson returns at once                                         … kills "JSON-LD"

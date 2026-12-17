@@ -741,7 +741,7 @@ def fnv1a32(s: str) -> str:
     return f"{h:08x}"
 
 
-# LINK1 (v1.404.4): THE LINK STEP FOR A DOSSIER. Authored prose may carry Obsidian wikilinks
+# LINK1 (v1.408.1): THE LINK STEP FOR A DOSSIER. Authored prose may carry Obsidian wikilinks
 # ("Begin in [[Positions/Open Guard]] bottom", "[[Submissions/Kimura|Kimura]]"). The site's Markdown pass turns them
 # into links, but a dossier is plain text, so they used to ship as written: 16 in 9 chunks on dev v1.404.0, all in the
 # `context` and `perspectives.attacker.summary` of 9 Demi Guard techniques (from their authored `overview`). Each

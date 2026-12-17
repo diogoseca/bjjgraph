@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """check_raw_wikilinks.py — no reader is shown link code: the built pages and the served app payload carry no `[[`.
 
-LINK1 (v1.404.4). Until then 56 built pages printed `[[Submissions/Kimura|Kimura]]` as text in their "Often confused
+LINK1 (v1.408.1). Until then 56 built pages printed `[[Submissions/Kimura|Kimura]]` as text in their "Often confused
 with" line, on production and on the preview. Eleven templates wrote that line as raw HTML with a wikilink inside it,
 and Quartz resolves a wikilink only in Markdown (`enableInHtmlEmbed: false` in source/quartz.config.ts), so the
 brackets reached the page. The app's reader hid them in its own tile with a bracket-stripping patch, which is why
