@@ -316,7 +316,9 @@ test("the device's own count, sent by the app, can only hold a page back", async
   assert.equal(wallTag(r.body), '<section class="bjj-allowance-wall" data-allowance-wall="" data-allowance-used="30" data-allowance-limit="30">', "the device's count on the wall");
   // nothing counted or listed (a fresh store still mints the month's salt, as any read of it does)
   assert.equal(env.METER_DB.calls.filter((c) => /^INSERT[\s\S]*\bINTO (reads|free|tally)_/.test(c)).length, 0, "nothing counted: the store is only read");
-  assert.ok(env.METER_DB.calls.some((c) => /^SELECT COUNT\(\*\) AS n, COALESCE\(SUM\(page = \?2\), 0\) AS seen FROM reads_/.test(c)), "the connection's count was read");
+  // v1.410.3: a hold asks only whether the connection counted the place: the key read, never the count
+  assert.ok(env.METER_DB.calls.some((c) => /^SELECT 1 AS x FROM reads_\d+ WHERE net = \?1 AND page = \?2$/.test(c)), "the connection was asked whether it counted the place");
+  assert.ok(!env.METER_DB.calls.some((c) => /^SELECT COUNT\(\*\) AS n, COALESCE/.test(c)), "and its count was not read");
   assert.equal((await hit(mw, page(1), { env, headers: { "x-bjj-device": "used=29" } })).verdict.state, "open");
   assert.equal((await hit(mw, page(2), { env, headers: { "x-bjj-device": "used=30", "sec-fetch-mode": "navigate" } })).verdict.state, "open", "not read on a navigation");
   // no address or no store: the device's count still holds the page (it can only hold)
@@ -332,7 +334,9 @@ test("WALL2 round 1: a place the connection has counted this month is served who
   assert.deepEqual([nav.verdict.state, nav.verdict.scope, nav.verdict.used], ["open", "network", "1"]);
   for (const p of ["/Positions/Mount/Top", "/Positions/Mount/Bottom", "/Positions/Mount"]) {
     const r = await hit(mw, p, { env, headers: { "x-bjj-device": "used=30", "sec-fetch-mode": "cors" } });
-    assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.used], ["counted", "network", "1"], p + ": the connection's own verdict");
+    // v1.410.3: a held request asks only whether the place is counted (one key read), so its verdict carries no count;
+    // nothing reads one on a page served whole (the reader takes the header as "judged")
+    assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.used], ["counted", "network", undefined], p + ": the connection's own verdict");
     assert.ok(r.body.includes("HELD-BODY"), p + " whole");
   }
   // a place the connection has not counted: the device's count holds it, and counts nothing
@@ -500,7 +504,9 @@ test("WALL2 round 2: a signed-in reader is never held on a place the connection 
   assert.equal(f.calls.length, 1, "the account was asked first, as before");
   assert.equal(rowsOf(env.METER_DB), rows, "the connection counted nothing more");
   assert.deepEqual(reads(env.METER_DB, from).filter((c) => /^INSERT/.test(c) && /\breads_/.test(c)), [], "the account's hold inserts nothing into the count");
-  assert.equal(reads(env.METER_DB, from).filter((c) => /^SELECT COUNT\(\*\) AS n, COALESCE/.test(c)).length, 1, "ONE read of the connection's count, the one a page the connection judges costs");
+  // v1.410.3: the hold's one read is the key read (whether the place is counted), no longer the connection's count
+  assert.equal(reads(env.METER_DB, from).filter((c) => /^SELECT 1 AS x FROM reads_\d+ WHERE net = \?1 AND page = \?2$/.test(c)).length, 1, "ONE key read: whether the connection counted this place");
+  assert.equal(reads(env.METER_DB, from).filter((c) => /^SELECT COUNT\(\*\) AS n, COALESCE/.test(c)).length, 0, "never the connection's count");
   const again = await hit(mw, P, { env, headers: { "sec-fetch-mode": "navigate" } });
   assert.deepEqual([again.verdict.state, again.verdict.scope], ["counted", "network"], "and a plain visit straight after");
 });
@@ -529,7 +535,7 @@ test("WALL2 round 2: account over, the connection under its limit, a place it ha
 test("WALL2 round 2: a hold (the device's or the account's) meets a store that fails: the page is served whole, never held, its reason noted", async () => {
   for (const [who, headers, extra] of [["the device", { "x-bjj-device": "used=30" }, {}], ["the account", { authorization: "Bearer tok" }, SIGNED]]) {
     const env = ON(extra), mw = makeAllowance({ fetch: accountSays(OVER) });
-    env.METER_DB.failing = /^SELECT COUNT\(\*\) AS n, COALESCE/;
+    env.METER_DB.failing = /^SELECT 1 AS x FROM reads_/;   // the hold's one statement (v1.410.3: the key read)
     const r = await hit(mw, "/Positions/Back-Control/Top", { env, headers: { ...headers, "sec-fetch-mode": "cors" } });
     assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.reason], ["unknown", "network", "store-error"], who);
     assert.ok(r.body.includes("HELD-BODY") && !wallTag(r.body), who + ": whole");
@@ -540,7 +546,7 @@ test("WALL2 round 2: a hold (the device's or the account's) meets a store slower
   t.mock.timers.reset();   // the store's bound is this test's subject: the real clock (FLAKE1, the hook above)
   for (const [who, headers, extra] of [["the device", { "x-bjj-device": "used=30" }, {}], ["the account", { authorization: "Bearer tok" }, SIGNED]]) {
     const env = ON(extra), mw = makeAllowance({ fetch: accountSays(OVER) });
-    env.METER_DB.latency = (sql) => (/^SELECT COUNT\(\*\) AS n, COALESCE/.test(sql) ? 700 : 0);
+    env.METER_DB.latency = (sql) => (/^SELECT 1 AS x FROM reads_/.test(sql) ? 700 : 0);   // the hold's one statement (v1.410.3)
     const t0 = Date.now(), r = await hit(mw, "/Positions/Back-Control/Top", { env, headers: { ...headers, "sec-fetch-mode": "cors" } });
     assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.reason], ["unknown", "network", "store-timeout"], who);
     assert.ok(r.body.includes("HELD-BODY") && !wallTag(r.body), who + ": whole");
@@ -861,8 +867,12 @@ test("signed in, one call whichever way the database answers: on time nothing mo
 
 // WALLFIX: A TOKEN NEVER BUYS MORE THAN A PLAIN VISIT. An account that cannot be judged (an unexpected status, any error, no
 // answer within its bound) leaves the request to the device's count and the connection's, exactly as a plain visit: the same
-// numbers, the same scope, its reason noted, the call ended at the bound, so the account is charged nothing for it. Five ways
-// it cannot be judged; `charged` counts what the database would have charged (a verdict it gives, on time or late).
+// numbers, the same scope, its reason noted, the call ended at the bound. Five ways it cannot be judged; `charged` counts what
+// the database would have charged (a verdict it gives, on time or late).
+// A NON-KILL, RECORDED (v1.410.3): these fakes, and fakeAccounts above, charge only after their latency AND a check for the
+// abort, so "nothing charged to the account" is true of them by construction. A database that committed the call just before
+// the bound has charged the account, and the request is then counted on the connection too (the LIMIT in the edge's header):
+// no unit here can see that.
 const BROKEN = ["400", "431", "500", "network", "timeout"];
 const BROKEN_NOTE = { 400: "account-400", 431: "account-431", 500: "account-500", network: "account-unreachable", timeout: "account-timeout" };
 function brokenAccount(way) {
@@ -938,6 +948,8 @@ test("WALLFIX: a spent connection, a valid token, an account that cannot be judg
   }
 });
 
+// The sum leaves out two things: the crawler check, which runs first for a user-agent that claims a crawler (1,500 ms a range
+// file, 800 ms a DNS look-up, at most four look-ups; memoised per isolate), and the origin's own time (v1.410.3).
 test("WALLFIX: the worst wait: a refused claim, an account that does not answer, then the connection's count: inside the sum of the three bounds (300 + 800 + 300 ms), never more", { timeout: 15000 }, async (t) => {
   const acc = brokenAccount("timeout"), db = fakeD1(), env = ON({ ...SIGNED_CONFIG, METER_DB: db, METER_VISITOR_LIMIT: "1", METER_FREE_FACTOR: "1" });
   const mw = makeAllowance({ fetch: acc.fetch }), ask = { "x-bjj-free": "landing", "sec-fetch-mode": "cors", authorization: "Bearer tok" };
@@ -954,6 +966,69 @@ test("WALLFIX: a token and a device count together (the app never sends both): t
   const env = ON({ ...SIGNED_CONFIG }), mw = makeAllowance({ fetch: accountSays({ state: "over", used: 100, limit: 100 }) });
   const r = await hit(mw, page(1), { env, headers: { authorization: "Bearer tok", "x-bjj-device": "used=30" } });
   assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.used, r.verdict.limit], ["over", "account", "100", "100"]);
+});
+
+// v1.410.3: A VERDICT IS ONLY WHAT `open_page` WRITES (supabase/allowance_v1.sql): one of its three states, `used` a whole number,
+// `limit` a whole number or null (no limit), and an "over" always with a limit. Any other answer of 200 cannot be judged: the
+// request is judged as a plain visit, noted `account-answer`. Each verdict below is compared with the plain fetch of the same
+// page on a spent connection (held by it), and asked with room (counted on the connection, whole).
+const NOT_A_STATE = [{}, { state: "free", used: 1, limit: 100 }, { state: "OPEN", used: 1, limit: 100 }, { state: "", used: 1, limit: 100 }];
+const ILL_TYPED = [
+  { state: "open", used: "3", limit: 100 }, { state: "open", limit: 100 }, { state: "open", used: -1, limit: 100 }, { state: "open", used: 1.5, limit: 100 },
+  { state: "over", used: 100, limit: {} }, { state: "over", used: 100, limit: "100" }, { state: "counted", used: 7 }, { state: "over", used: 100, limit: null },
+];
+// a store the request never touched has no notes table: nothing noted
+const notedOf = (db) => db.db.prepare("SELECT 1 FROM sqlite_master WHERE name = 'meter_daily'").get() ? notes(db)["account-answer"] ?? 0 : 0;
+async function judgedAsAPlainVisit(says) {
+  const spent = ON({ ...SIGNED_CONFIG, ...SPENT1 }), mw = makeAllowance({ fetch: accountSays(says) }), tok = { authorization: "Bearer tok" };
+  await hit(mw, page(1), { env: spent });
+  const plain = plainOf(await hit(mw, page(2), { env: spent }));
+  const held = plainOf(await hit(mw, page(2), { env: spent, headers: tok }));
+  const room = ON(SIGNED_CONFIG), r = await hit(makeAllowance({ fetch: accountSays(says) }), page(1), { env: room, headers: tok });
+  return { plain, held, room: [r.verdict.state, r.verdict.scope, r.verdict.used, !!r.body?.includes("HELD-BODY"), countedRows(room.METER_DB)],
+    noted: notedOf(spent.METER_DB) + notedOf(room.METER_DB) };
+}
+
+test("v1.410.3: an answer of 200 whose state is not one of open_page's three is not a verdict: judged as a plain visit, noted", async () => {
+  for (const says of NOT_A_STATE) {
+    const j = await judgedAsAPlainVisit(says), what = JSON.stringify(says);
+    assert.deepEqual(j.held, j.plain, `${what}: held as the plain fetch is`);
+    assert.deepEqual(j.room, ["open", "network", "1", true, 1], `${what}: with room, counted on the connection, whole`);
+    assert.equal(j.noted, 2, `${what}: noted`);
+  }
+});
+
+test("v1.410.3: a verdict of the wrong shape (used not a whole number, limit neither a whole number nor null, an over with no limit) cannot be judged: judged as a plain visit, noted; open_page's own shapes stand", async () => {
+  for (const says of ILL_TYPED) {
+    const j = await judgedAsAPlainVisit(says), what = JSON.stringify(says);
+    assert.deepEqual(j.held, j.plain, `${what}: held as the plain fetch is`);
+    assert.deepEqual(j.room, ["open", "network", "1", true, 1], `${what}: with room, counted on the connection, whole`);
+    assert.equal(j.noted, 2, `${what}: noted`);
+  }
+  // the control: what open_page writes is a verdict, an unlimited account's (limit null) and a first page's included
+  for (const [says, want] of [[{ state: "open", used: 3, limit: null, renews: "2027-01-01" }, ["open", "account", "3", "none"]],
+    [{ state: "open", used: 1, limit: 100, renews: "2027-01-01" }, ["open", "account", "1", "100"]],
+    [{ state: "over", used: 100, limit: 100, renews: "2027-01-01" }, ["over", "account", "100", "100"]]]) {
+    const r = await hit(makeAllowance({ fetch: accountSays(says) }), page(1), { env: ON(SIGNED_CONFIG), headers: { authorization: "Bearer tok" } });
+    assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.used, r.verdict.limit], want, JSON.stringify(says) + " stands");
+  }
+});
+
+test("v1.410.3: a hold asks the connection one thing, whether it counted this place: one key read, never its count; a counted place is served whole and its verdict carries no count", async () => {
+  const env = ON(), db = env.METER_DB, mw = makeAllowance({ fetch: stubFetch() });
+  for (let i = 1; i <= 5; i++) await hit(mw, page(i), { env });   // the connection counts five places
+  const asked = (from) => db.calls.slice(from).filter((c) => /\breads_\d+\b/.test(c));
+  const KEY_READ = /^SELECT 1 AS x FROM reads_\d+ WHERE net = \?1 AND page = \?2$/;
+  let from = db.calls.length;
+  const counted = await hit(mw, page(3), { env, headers: { "x-bjj-device": "used=30" } });
+  assert.deepEqual([counted.verdict.state, counted.verdict.scope, counted.verdict.used], ["counted", "network", undefined], "whole, and no count (nothing reads one)");
+  assert.ok(counted.body.includes("HELD-BODY"));
+  assert.equal(asked(from).length, 1, "one statement"); assert.match(asked(from)[0], KEY_READ);
+  from = db.calls.length;
+  const other = await hit(mw, page(9), { env, headers: { "x-bjj-device": "used=30" } });
+  assert.deepEqual([other.verdict.state, other.verdict.scope], ["over", "device"], "a place it has not counted: held by the device");
+  assert.equal(asked(from).length, 1, "one statement"); assert.match(asked(from)[0], KEY_READ);
+  assert.equal(rowsOf(db), 5, "nothing counted");
 });
 
 test("the address is never stored and never logged; the network is the IPv4 address or the IPv6 /64", async () => {

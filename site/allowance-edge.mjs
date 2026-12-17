@@ -64,8 +64,10 @@
 // UTC day in the store's `meter_daily` (no identifiers).
 //
 // A database that fails or does not answer in 800 ms is not a fail-open: the request is judged as a
-// plain visit (the device's count and the connection's), and the call is ended at the bound, so the
-// account is never charged late for a page the connection judged (WALLFIX).
+// plain visit (the device's count and the connection's), and the call is ended at the bound (WALLFIX).
+// LIMIT: ending it stops the edge waiting, not the database, so a call the database committed just
+// before the bound has charged the account, and the request is then counted on the connection too:
+// rarely, one page charged twice (nothing cheap prevents it: the rule needs the connection's count).
 //
 // A SLOW STORE STILL COUNTS THE PAGE (v1.377.0). The verdict waits for the store at most 300 ms;
 // past that the page is served whole at once, and the count already on its way is handed to the
@@ -289,16 +291,21 @@ async function monthSalt(db, month) {
   return row.salt;
 }
 // `wanted` is asked once the insert is done: a count that is late (its reader served already) skips
-// the verdict's read, which nobody would use. `held` (the device's own count is at its limit): nothing is inserted, and the
-// page is served whole only when the connection counted its place already this month (-> "counted"), else -> null.
+// the verdict's read, which nobody would use. `held` (a hold, the device's or the account's): nothing is inserted, and the
+// page is served whole only when the connection counted its place already this month (-> "counted", with no count: one key
+// read, whatever the connection holds; nothing reads a count on a page served whole), else -> null (v1.410.3).
 export async function countNetwork(db, now, network, site, limit, wanted = () => true, held = false) {
   const month = monthOf(now), table = tableOf(month);
   const salt = await monthSalt(db, month);
   const net = (await hmac(salt, "net|" + network)).slice(0, 32);
   const page = (await hmac(salt, "page|" + site)).slice(0, 16);
+  if (held) {
+    if (!wanted()) return null;
+    return (await db.prepare(`SELECT 1 AS x FROM ${table} WHERE net = ?1 AND page = ?2`).bind(net, page).first()) ? { state: "counted" } : null;
+  }
   // ONE statement admits a new page only while the network is under its limit: concurrent requests
   // are serialised by the store, so the limit holds exactly.
-  const ins = held ? null : await db.prepare(`INSERT OR IGNORE INTO ${table} (net, page) SELECT ?1, ?2 WHERE (SELECT COUNT(*) FROM ${table} WHERE net = ?1) < ?3`)
+  const ins = await db.prepare(`INSERT OR IGNORE INTO ${table} (net, page) SELECT ?1, ?2 WHERE (SELECT COUNT(*) FROM ${table} WHERE net = ?1) < ?3`)
     .bind(net, page, limit).run();
   const added = Number(ins?.meta?.changes ?? 0) > 0;
   if (!wanted()) return null;
@@ -306,7 +313,7 @@ export async function countNetwork(db, now, network, site, limit, wanted = () =>
   const used = Number(r?.n) || 0;
   if (added) return { state: "open", used };
   if (Number(r?.seen) > 0) return { state: "counted", used };
-  return held ? null : { state: "over", used };
+  return { state: "over", used };
 }
 // A FREE CLAIM, BOUNDED (WALL2): admitted into the connection's free list for the month while the list holds fewer than
 // `limit` pages. -> true (free) | false (the list is full: judged as if unclaimed) | null (late: nobody reads it). The page is
@@ -368,8 +375,12 @@ async function countAccount(env, token, path, fetcher, signal) {
   }
   if (!res.ok) throw late("account-" + res.status);
   const v = await res.json().catch(() => null);
+  // A VERDICT IS ONLY WHAT open_page WRITES (supabase/allowance_v1.sql): one of its three states, `used` a whole number,
+  // `limit` a whole number or null (no limit), and an "over" always with a limit. Anything else cannot be judged (v1.410.3).
+  const whole = (n) => Number.isInteger(n) && n >= 0;
   if (!v || !["open", "counted", "over"].includes(v.state)) throw late("account-answer");
-  return { state: v.state, used: Number(v.used) || 0, limit: v.limit ?? "none" };
+  if (!whole(v.used) || !(v.limit === null || whole(v.limit)) || (v.state === "over" && v.limit === null)) throw late("account-answer");
+  return { state: v.state, used: v.used, limit: v.limit ?? "none" };
 }
 const within = (ms, p, reason) => Promise.race([p, new Promise((_, no) => setTimeout(() => no(late(reason)), ms))]);
 
@@ -469,7 +480,8 @@ async function respond(res, verdict, renews, wall) {
     const links = headers.get("link").split(/,(?=\s*<)/).filter((l) => !/type="text\/markdown"/.test(l)).map((l) => l.trim());
     links.length ? headers.set("link", links.join(", ")) : headers.delete("link");
   }
-  headers.set("X-Bjj-Allowance", [`state=${state}`, `scope=${verdict.scope}`, `used=${verdict.used ?? 0}`,
+  // `used` only when the verdict has a count (v1.410.3: a hold's counted place has none, and is never said to be 0)
+  headers.set("X-Bjj-Allowance", [`state=${state}`, `scope=${verdict.scope}`, ...(verdict.used != null ? [`used=${verdict.used}`] : []),
     `limit=${verdict.limit ?? "none"}`, `renews=${renews}`, ...(reason ? [`reason=${reason}`] : [])].join("; "));
   return { response: new Response(body, { status: res.status, statusText: res.statusText, headers }), reason: reason || null };
 }
@@ -532,8 +544,7 @@ export function makeAllowance(deps = {}) {
     // count, which then inserts nothing. With no address or no store the account's verdict stands.
     // A TOKEN NEVER BUYS MORE THAN A PLAIN VISIT (WALLFIX): an account that cannot be judged (an answer that is not a verdict,
     // 401, 403 or 22023; any error; no answer within its bound) leaves the request to the device's count and the connection's,
-    // exactly as a plain visit, its reason noted. The call is ended there, so no late answer charges the account for a page the
-    // connection judged.
+    // exactly as a plain visit, its reason noted. The call is ended there, never kept for a late answer (its LIMIT: the header).
     let hold = null;
     if (token) {
       if (!env.SUPABASE_URL || !env.SUPABASE_ANON_KEY) await later(note(env, now, "account-config"));

@@ -28596,7 +28596,42 @@ Both holds stay off; with them off nothing changes for any visitor. Edge only (`
 
 **Proof.** Units 72/72 on the fix; this version's units on v1.410.0's edge: 8 of 72 red (the four new rule units, the worst wait among them, and the four changed ones; the token-and-device-count pin green). Journeys on a clean bundle: `wall-proof` (17), `wall-events`, `reading-meter`: 46/46. Payload: deferred 599,293 B on a clean build, unchanged (edge only). Census: the app rows do not move and are not re-seeded. The archive takes the standing raise (D-316) in its own commit.
 
-## v1.410.2 — The tag pages show each listed page's own last-changed date, newest first: every listing printed the day the site was built (TAGDATE; one line in quartz.config.ts, 17 Dec 2026)
+## v1.410.3 — A verdict is only what the database writes; a hold asks the connection one key read (the orchestrator's brief, 17 Dec 2026)
+
+Both holds stay off; with them off nothing changes for any visitor. Edge and units only (`site/allowance-edge.mjs`); the app's bundle does not move.
+
+**A verdict is only what `open_page` writes** (`supabase/allowance_v1.sql`): one of its three states, `used` a whole number, `limit` a whole number or null (no limit), and an over always with a limit. Any other answer of 200 cannot be judged, so the request is judged as a plain visit and noted `account-answer` (v1.410.1's rule).
+
+**A hold asks the connection one thing**, whether it counted this place this month: one key read (`SELECT 1 … WHERE net = ?1 AND page = ?2`), the same cost whatever the connection holds, never its count. A place it counted is served whole and its verdict carries no count: `X-Bjj-Allowance` names `used` only when the verdict has one, since nothing reads a count on a page served whole (the reader takes the header as "judged"). A verdict with no count (a claim, a crawler, a fail-open) no longer says `used=0`.
+
+**A limit, stated.** Ending the account's call at its bound stops the edge waiting, not the database: a call the database committed just before the bound has charged the account, and the request is then counted on the connection too, so rarely one page is charged twice. Nothing cheap prevents it, because the rule needs the connection's count. The units cannot see it: their fakes charge only after their latency and a check for the abort, so "nothing charged to the account" is true of them by construction (recorded in the units' header).
+
+**With v1.410.1's rule**, an account the database answers 409, 429 or 5xx for is held on a spent connection and, with room, is counted on the connection instead of the account.
+
+**The worst wait** pinned at 300 + 800 + 300 ms leaves out the crawler check, which runs first for a user-agent that claims a crawler (1,500 ms a range file, 800 ms a DNS look-up, at most four look-ups; memoised per isolate), and the origin's own time. Said where the sum is pinned.
+
+**Tests** (`tests/allowance_edge.test.mjs`, red first on v1.410.1 unless a pin). An answer whose state is not one of the three (`{}`, `free`, `OPEN`, empty), well typed otherwise: held as the plain fetch is on a spent connection, counted on the connection with room, noted (a pin: it kills "any state accepted"). A verdict of the wrong shape, eight of them (`used` a string, missing, negative or fractional; `limit` an object, a string or missing; an over with no limit): the same; and `open_page`'s own shapes stand (an unlimited account's open, an open, an over). A hold's one key read, on a place the connection counted (whole, no count) and on one it has not (held by the device, nothing counted). FIVE UNITS CHANGED, each run against the fix first: four aimed at the hold's statement by its text, which is now the key read (the device's-count unit and round 2's signed-in unit, which now also assert that the count is never read; the store-fails and store-slow units, the same claims); round 1's counted-place unit no longer expects a count on a held page the connection counted.
+
+**Mutants: 10 of 10 red** on the units (one edit each to `site/allowance-edge.mjs`, the file restored from git and compared; a clean control of 75 green first).
+
+| | mutant | red at |
+|---|---|---|
+| P1 | any answer a verdict (both checks gone) | the state unit; the shape unit |
+| P2 | any state accepted, the types still checked | the state unit |
+| P3 | `used` of any type | the shape unit |
+| P4 | `limit` of any type | the shape unit |
+| P5 | an over with no limit accepted | the shape unit |
+| P6 | a negative `used` accepted | the shape unit |
+| P7 | the key read without the place (any counted page of the connection) | the key-read unit; the device's-count unit; round 1's counted-place unit; round 2's signed-in unit |
+| P8 | a held counted place said to have a count of 0 | the key-read unit; round 1's counted-place unit |
+| P9 | a verdict with no count said to be `used=0` again | the key-read unit; round 1's counted-place unit |
+| P10 | a hold counts the place (the held path skipped) | 13 units |
+
+**Proof.** Units 75/75 on the fix (`allowance_edge` and `meter`); this version's units on v1.410.1's edge: 7 of 75 red (the shape and key-read units, and the five changed ones; the state pin green). Journeys `wall-proof`, `wall-events`, `reading-meter`: 46/46 (the edge runs in the test process). No payload or census change.
+
+## v1.410.4 — The tag pages show each listed page's own last-changed date, newest first: every listing printed the day the site was built (TAGDATE; one line in quartz.config.ts, 17 Dec 2026)
+
+*Built and captured as v1.410.2 (b12f1043c); it ships as v1.410.4, after the sync merge of dev v1.410.3 (552a80db0, PR #564: the edge and its units only, nothing under `source/` or `content/`).*
 
 **What readers see now.** The 73 tag pages (72 tags and the all-tags page) list pages with a date. Until this version every one of the 266 listed dates was the day the site was built, and each list was in the order the build's checkout happened to write the files, so the order changed from build to build. Each listed date is now the page's own last change, the same date as its "Last updated" line, its JSON-LD `dateModified` and its sitemap `<lastmod>`. Each list is newest first; pages changed at the same moment are in the order of their source file names. At this version all 26 tagged pages (every one a Learning page) last changed in one commit, on 21 Sep 2026, so every listing reads "Sep 21, 2026", in file-name order. That is true, and it stays put until a Learning page is next committed.
 
