@@ -112,7 +112,7 @@ test("a starred position: synced to the same account in another browser, never t
 })
 
 // A SHARED COMPUTER (STAR1-R1, the reader's I7): the test above never holds A's data in a browser before another owner looks
-// there. Here one browser, owners in turn: A signs in and stars Mount; A signs out through the account menu; the guest looks;
+// there. Here one browser, owners in turn: A signs in and stars Mount; A signs out through Settings' Account (the account menu until v1.409.0); the guest looks;
 // B signs in (the backend holds A's row); then A again, the positive control (the star reads saved: A's lists were kept).
 // Red-proof (v1.280.4): MF3, an account's save also writing its lists into the guest's slot through a valid owner record
 // (`progress-owner.src.js`, the store's `write`), keeps every sign-in working and is red AT the first must-not, "the guest
@@ -128,9 +128,8 @@ test("a shared computer: A's star is not the guest's after A signs out, nor B's 
     await saveMount(X.page, X.j, "A practice")
     await expect.poll(async () => (await fixture(X.page)).writes.filter((r: W) => r.user_id === A && Object.values(r.neural.lists || {}).some((l: W) => l.name === "A practice")).length,
       { message: "A's row in the backend carries the star" }).toBeGreaterThan(0)
-    // A signs out, as a player does: the account menu's sign-out
-    await X.j.openAccountMenu()
-    await X.j.clickByMouse("[data-menu-logout]", "sign out")
+    // A signs out, as a player does: Settings' Account, from the badge (the account menu's sign-out until v1.409.0)
+    await X.j.signOut("sign out")
     await waitNeuralAuthOwner(X.page, null)
     await atMount(X.page, X.j)
     await expect(X.page.locator(SEAT), "the guest after A signed out: not saved").toHaveAttribute("data-list-saved", "false")

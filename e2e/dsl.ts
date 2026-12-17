@@ -1161,17 +1161,53 @@ export class Journey {
   }
 
   /**
-   * THE BADGE LIVES IN THE DRAWER (v1.242.0, owner U46 b): the account menu opens from the badge at
-   * the drawer's foot, so a shut drawer is opened first, by its icon, the way a player does it.
+   * THE FOOT OF THE SIDEBAR (SIDE2, v1.409.0; the owner, 17 Dec 2026: "settings make no sense, it should go straight to
+   * settings, and the terms, privacy, stars, and feedback should be a final line under the user card"). The account menu is
+   * gone: the cog opens Settings on General, the badge opens it on Account, and the last line under the card carries
+   * Feedback, Terms, Privacy and GitHub (e2e/journeys/sidebar-foot.spec.ts). A shut drawer is opened first, by its icon, the
+   * way a player does it; on a view without the badge (Master the game, a deck) by the brand, the way back to the list,
+   * since the drawer icon sits under it then.
    */
-  async openAccountMenu(what = "the badge") {
-    if (!(await this.page.locator(".ngAcctChip").isVisible())) {
-      // shut: the drawer icon; shown on a view without the badge (Master the game, which holds the corridor since v1.287.0, a
-      // deck): the brand, the way back to the list, since the drawer icon sits under it then
-      if (await this.page.evaluate(() => !!(window as W).__neural.deckShown)) await this.clickByMouse(".ng-drawer-brand", "back to the drawer's list");
-      else await this.clickByMouse(".ng-logo", "the drawer icon");
-    }
-    await this.clickByMouse(".ngAcctChip", what);
+  async openFoot() {
+    if (await this.page.locator(".ngAcctChip").isVisible()) return;
+    if (await this.page.evaluate(() => !!(window as W).__neural.deckShown)) await this.clickByMouse(".ng-drawer-brand", "back to the drawer's list");
+    else await this.clickByMouse(".ng-logo", "the drawer icon");
+  }
+  /** Settings from the foot, by mouse: the cog (General), or the badge for "account" */
+  async openSettings(group?: "account", what?: string) {
+    await this.openFoot();
+    if (group === "account") await this.clickByMouse(".ngAcctChip", what || "the badge");
+    else await this.clickByMouse(".ng-you-cog", what || "the cog");
+  }
+  /** Settings' Account group from the badge, at rest (its controls take a press where they stand), by mouse */
+  async openAccount(what?: string) {
+    await this.openSettings("account", what);
+    await expect(this.page.locator('[data-settings-group="account"]'), "Settings' Account group is drawn").toBeVisible();
+    await this.settingsAtRest();
+  }
+  /** sign out as a player does since v1.409.0 (SIDE2): the badge, Settings' Account, its Sign out (the badge's menu until then) */
+  async signOut(what = "Sign out") {
+    await this.openAccount();
+    await this.clickByMouse('[data-settings-group="account"] [data-account="signout"]', what);
+  }
+  /** an item of the last line under the card, by mouse: Feedback, Terms or Privacy */
+  async pressLast(item: "feedback" | "terms" | "privacy", what?: string) {
+    await this.openFoot();
+    await this.clickByMouse(`[data-last="${item}"]`, what || item);
+  }
+  /**
+   * A MENU UP BESIDE THE OPEN DRAWER, for a claim about the press that closes one: "a press that closes a menu does only that"
+   * (`_pressAway`, read as `spent` in `attachInput`). The badge's menu played this part until v1.409.0 (SIDE2); the list picker
+   * is the one menu left that marks its outside press, so it opens here for the place stood on, anchored on the badge at the
+   * drawer's foot: it stands over the drawer, never over the map the claim presses. Its real openers (the seat's star, an item's
+   * "Move to…") are pinned by seat-star.spec.ts and lists-move.spec.ts.
+   */
+  async openListMenu() {
+    await this.page.evaluate(() => {
+      const a = (window as W).__neural
+      a.openListPicker((a.nodes[a.currentPos] || a.nodes[0]).id, "spec", document.querySelector(".ngAcctChip"))
+    })
+    await expect(this.page.locator("[data-list-picker]"), "premise: a list menu is up").toHaveCount(1)
   }
 
   /**

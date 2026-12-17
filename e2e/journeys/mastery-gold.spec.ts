@@ -60,8 +60,7 @@ test.beforeAll(async ({ request }) => {
 // its recall row, the "Show flashcards on pages" words and Focus, all gone since), so the absence is a claim about the tab,
 // not about a panel that never drew (CLAUDE.md 6.4)
 async function openSettings(page: Page, j: ReturnType<typeof journey>) {
-  await j.openAccountMenu();
-  await j.clickByMouse("[data-menu-settings]", "Settings");
+  await j.openSettings();
   await expect(page.locator(".ng-modal [data-answer-mode]")).toHaveCount(1);
   await expect(page.locator(".ng-modal")).toContainText("Daily goal");
   await expect(page.locator("[data-mastery-gold]"), "the switch's row is gone").toHaveCount(0);

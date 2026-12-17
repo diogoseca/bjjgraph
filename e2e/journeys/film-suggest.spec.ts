@@ -94,9 +94,8 @@ for (const vp of [{ width: 1440, height: 900 }, { width: 390, height: 844 }]) {
     // A technique half reports "attacker" or "defender" through the same film role (_ngMediaRole).
     expect(sent[0].p, "a video suggestion about the shown move").toMatchObject({ kind: "video", node: shown.id, seat: "top", text: "https://youtu.be/ddddddddddd?t=42" })
 
-    await j.openAccountMenu()
-    await j.clickByMouse("[data-menu-feedback]", "the menu's Feedback")
-    await expect(page.locator("[data-feedback-text]"), "the menu opens the ordinary form").toHaveAttribute("placeholder", ISSUE_PLACEHOLDER)
+    await j.pressLast("feedback", "the sidebar's Feedback")
+    await expect(page.locator("[data-feedback-text]"), "the sidebar's Feedback opens the ordinary form").toHaveAttribute("placeholder", ISSUE_PLACEHOLDER)
     await j.clickByMouse("[data-feedback-text]", "the Feedback text box")
     await page.keyboard.type("An ordinary report")
     await j.clickByMouse("[data-feedback-send]", "send the report")

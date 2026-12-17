@@ -141,9 +141,9 @@ test.describe("Game Knowledge", () => {
     // the score belt visual is retired (v1.98.1) — the score's one exposure is the
     // Explore tab subtitle, and it reads the SAME gameScore()
     await expect(page.locator(".ng-knowledge-meter")).toHaveCount(0);
-    // v1.242.0: the Explore subtitle moved to the badge's menu, the score's one exposure
-    await j.openAccountMenu();
-    await expect(page.locator("[data-menu-mastered]")).toHaveText(
+    // v1.242.0: the Explore subtitle moved to the badge's menu, the score's one exposure; v1.409.0 (SIDE2): to Settings' Account
+    await j.openAccount();
+    await expect(page.locator('[data-settings-group="account"] [data-account-mastered] .ng-set-t')).toHaveText(
       new RegExp(" · " + Math.round(game.score * 100) + "%$"),
     );
   });
@@ -168,8 +168,8 @@ test.describe("Game Knowledge", () => {
     await openChallenges(page);
     await expect(page.locator(".ng-belt-section")).toHaveCount(5);
     // no meter visual anymore (v1.98.1) — the subtitle reads the lowered score
-    await j.openAccountMenu();
-    await expect(page.locator("[data-menu-mastered]")).toHaveText(
+    await j.openAccount();
+    await expect(page.locator('[data-settings-group="account"] [data-account-mastered] .ng-set-t')).toHaveText(
       new RegExp(" · " + Math.round(lower.score * 100) + "%$"),
     );
   });

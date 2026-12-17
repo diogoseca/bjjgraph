@@ -148,8 +148,7 @@ for (const touch of [false, true]) {
     test(`a white belt chooses its answer mode in Settings, with no locked row (${touch ? "touch" : "mouse"})`, async ({ page }) => {
       await boot(page)
       await press(page, ".ng-logo", "open the drawer", touch)
-      await press(page, ".ngAcctChip", "the badge", touch)
-      await press(page, "[data-menu-settings]", "Settings", touch)
+      await press(page, ".ng-you-cog", "the cog: Settings", touch)
       await press(page, '[data-settings-tab="flashcards"]', "the Flashcards tab", touch)
       await expect(page.locator("[data-answer-mode]"), "the Answer mode row").toHaveCount(1)
       await expect(page.locator("[data-recall-locked]")).toHaveCount(0)

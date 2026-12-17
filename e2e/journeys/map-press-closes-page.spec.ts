@@ -29,7 +29,7 @@ import { journey } from "../dsl"
  *     up; what is stored is the roll's own filing and nothing else.
  *  3. What is not a press on the bare map does not close the page: a pan, a wheel, a press on a node (it opens that
  *     node's page), the tap that shuts the drawer on a phone, and a press that has closed something else: the one that
- *     ends a film, the one outside the account's menu.
+ *     ends a film, the one outside a menu over the drawer (the account's menu until v1.409.0; a list menu since, SIDE2).
  *  4. The fine controls stay: the question's ✕ (and Undo on its message), the videos' ✕, the hand's ✕, a section's ✕ each
  *     close their own part and nothing else, and the address stays. THE "QUESTIONS" LABEL WITH THE STRUCK EYE IS GONE: it
  *     showed only for a card the first press had taken away (closed while its preference was on), which was the half
@@ -54,11 +54,11 @@ import { journey } from "../dsl"
  *      and closes nothing"
  *   C7 a press that closed something else goes on to close the page (`spent` not read) → "a press that ends a film…" at
  *      "the film is over and the page is whole", and "a press outside the account's menu…" at "the menu is shut and the
- *      page is whole"
+ *      page is whole" (a list menu over the drawer since v1.409.0, SIDE2: the account's menu is gone)
  *   C8 the roll is not filed by the close → "a roll two moves in…" at "it is filed under Previous rolls with its states"
  *   C9 a reload on the closed entry stands the map alone too (any boot, not only a remount) → "a reload on the closed
  *      entry…" at "a reload on the closed entry deals the root's own roll"
- *   C10 the press outside the account's menu is not marked as spent → "a press that has closed something else…" at "the
+ *   C10 the press outside a menu over the drawer (the account's until v1.409.0; a list menu since, `j.openListMenu`) is not marked as spent → "a press that has closed something else…" at "the
  *      menu is shut and the page is whole" (the two mouse sizes; on a phone that tap is the drawer's own and is consumed)
  *   C11 the press outside a list menu is not marked → seat-star.spec.ts, "…outside…" at "a press outside closes the menu,
  *      and the page stays"
@@ -66,7 +66,7 @@ import { journey } from "../dsl"
  *      page is whole"
  * NOT COVERED: a Principle's, a Learning entry's and a System's page, which stay under a press on the map (reference law:
  * free-roam-article.spec.ts pins it); the press that ends a LOOK (last-rolls-places.spec.ts) and the one outside a LIST
- * menu (seat-star.spec.ts; the same line as the account's menu); a share preview (/l/), whose address stays for every
+ * menu (seat-star.spec.ts; the same line as the one over the drawer); a share preview (/l/), whose address stays for every
  * push; a RELOAD on the closed entry, and a first load that lands on it (coming back from another site): the root's own
  * boot, as ruled, by reading (`ngBoots`: only a remount stands the map alone); the old app's last moment before the
  * remount (on Forward it does what it did at any "/" entry); the tutorial (it has no hold on the map's presses); a real
@@ -98,7 +98,7 @@ const seen = (page: Page) => page.evaluate(() => {
     index: on(document.querySelector(".ng-reader-toc")),
     address: location.pathname, title: document.title, entries: history.length, mark: !!history.state?.ngMap,
     roam: !!a._roam, states: (a.rollLog || []).length as number, stands: (a.nodes[a.currentPos]?.id || null) as string | null,
-    film: !!a._replay, menu: !!document.querySelector('.ng-account-menu[data-open="1"]'), drawer: !!a.deckShown, intro: !a.introDone,
+    film: !!a._replay, menu: !!document.querySelector("[data-list-picker]"), drawer: !!a.deckShown, intro: !a.introDone,
   }
 })
 /** frames, for whichever app is mounted now (Back and Forward mount a new one; it is skipped while it boots) */
@@ -592,7 +592,7 @@ for (const size of SIZES) {
       expect([opened.address !== "/", opened.address !== PAGE, opened.roam, opened.entries], "a press on a node opens that node's page: an address of its own (not the root), one new entry").toEqual([true, true, false, was.entries + 1])
     })
 
-    test(`a press that has closed something else does not also close the page: the one that ends a film, and the one outside the account's menu (${size.width})`, async ({ page }) => {
+    test(`a press that has closed something else does not also close the page: the one that ends a film, and the one outside a menu over the drawer (${size.width})`, async ({ page }) => {
       const { j, was } = await arrived(page)
       // a film needs a filed roll: one move, then the board put back on the page (the fixture; the film and the press are the claim)
       await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01])
@@ -620,7 +620,8 @@ for (const size of SIZES) {
         .toEqual([false, true, true, live.hand, false, false])
       expect(after.entries, "and wrote no entry").toBe(live.entries)
 
-      // the account's menu: opened from the drawer's foot, shut by a press on the bare map, which does nothing more. BY MOUSE ONLY
+      // a menu over the drawer (the account's menu until v1.409.0, SIDE2; a list menu since, the one menu left whose outside press
+      // is spent): shut by a press on the bare map, which does nothing more. BY MOUSE ONLY
       // (BGCLOSE-R1): on a phone the drawer is the screen, the menu's outside is the 46 px strip beside it, and a tap there is the
       // drawer's own way out, pinned by "the tap that shuts the drawer shuts the drawer and nothing else" below; after a film the
       // article fills most of that strip, and the neutral control found no point of bare map there on 3 runs of 75. Mutant C10 was
@@ -628,8 +629,8 @@ for (const size of SIZES) {
       if (size.touch) { void was; return }
       if (!(await seen(page)).drawer) await pressOn(page, ".ng-logo", "the logo")
       await j.advance(600)
-      await pressOn(page, ".ngAcctChip", "the account's badge")
-      await expect.poll(async () => (await seen(page)).menu, { message: "premise: the account's menu is open" }).toBe(true)
+      await j.openListMenu()
+      await expect.poll(async () => (await seen(page)).menu, { message: "premise: the menu is open" }).toBe(true)
       const before = await seen(page)
       const out = await bare(page, 360)
       expect(out, "premise: a point of bare map beside the drawer").not.toBeNull()
@@ -656,17 +657,17 @@ for (const size of SIZES) {
         const own = await page.evaluate((i) => (window as W).__neural._nodeUrlPath(i) as string, node.idx)
         expect([place(s.address), s.roam], `${what}: the node is staged, its page open at its own address`).toEqual([place(own), false])
       }
-      // THE ACCOUNT'S MENU
+      // A MENU OVER THE DRAWER (the account's until v1.409.0, SIDE2; a list menu since, `j.openListMenu`)
       await pressOn(page, ".ng-logo", "the logo")
       await frames(page, 600)
-      await pressOn(page, ".ngAcctChip", "the account's badge")
-      await expect.poll(async () => (await seen(page)).menu, { message: "premise: the account's menu is open" }).toBe(true)
+      await j.openListMenu()
+      await expect.poll(async () => (await seen(page)).menu, { message: "premise: the menu over the drawer is open" }).toBe(true)
       let node = await someNode(page, size.touch)
       expect(node, "premise: a node is drawn beside the drawer and pressable").not.toBeNull()
       await press(page, node!)
       await frames(page, 800)
-      expect((await seen(page)).menu, "with the account's menu open, a press on a node shuts the menu").toBe(false)
-      await staged("with the account's menu open, a press on a node shuts the menu, and the node is staged", node!)
+      expect((await seen(page)).menu, "with a menu open over the drawer, a press on a node shuts the menu").toBe(false)
+      await staged("with a menu open over the drawer, a press on a node shuts the menu, and the node is staged", node!)
       // A LIST MENU, from the seat's star
       if ((await seen(page)).drawer) { await pressOn(page, ".ng-explorer-close", "shut the drawer"); await frames(page, 1500) }
       await expect(page.locator("[data-seat-star]").first(), "premise: the seat's star is on the map").toBeVisible()

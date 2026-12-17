@@ -14,6 +14,8 @@ const { parseFragment } = await import(parseURL.href);
 const source = readFileSync(appPath, "utf8"), moduleSource = readFileSync(modulePath, "utf8"), build = "test-settings-build";
 const runtime = await import("data:text/javascript;base64," + Buffer.from(`const NG_SETTINGS_UI_BUILD = ${JSON.stringify(build)};\n` + moduleSource).toString("base64"));
 const flush = async () => { for (let i = 0; i < 12; i++) await Promise.resolve(); };
+// The page's address, which a sign-out's stamp reads (`_pageStamp`); node has no `location`.
+globalThis.location ??= { href: "https://example.test/Positions/Mount" };
 const deferred = () => { let resolve, reject; const promise = new Promise((a,b) => { resolve = a; reject = b; }); return { promise, resolve, reject }; };
 
 class Element {
@@ -212,8 +214,10 @@ const panelOf = (card) => card.querySelector('[role="tabpanel"]').getAttribute("
 const key = (card, k) => card.querySelector('[role="tablist"]').fire("keydown", { key: k });
 // SET1 (v1.295.3): seven groups of one page, the five old ids kept and `reading` and `app` added (NG_SETTINGS_TABS).
 // SETH2 A (v1.298.2, the owner): General (`app`) first; the others keep their order, and Settings opens on the first.
-const FIVE = ["app", "flashcards", "rolling", "reading", "modifiers", "notifications", "shortcuts"];
-const FOUR = ["app", "flashcards", "rolling", "reading", "modifiers", "shortcuts"];
+// SIDE2 (v1.409.0, the owner, 17 Dec): Account second, what the badge opens; General stays first. (The names FIVE and FOUR are
+// the DIGEST2 claims' own, kept: with and without Email.)
+const FIVE = ["app", "account", "flashcards", "rolling", "reading", "modifiers", "notifications", "shortcuts"];
+const FOUR = ["app", "account", "flashcards", "rolling", "reading", "modifiers", "shortcuts"];
 const digest = (card) => card.querySelector("[data-digest-setting]");
 // v1.259.1's own words, copied from that version's settings-ui.src.js, so "to the letter" has a fixed oracle.
 const V1259_ROW = "After a day you reviewed something: your techniques, your Game Knowledge, your streak — mailed to player@example.com.";
@@ -354,7 +358,7 @@ test("SET1: one page of groups in their order, each old id lighting its own; art
   assert.equal(inGroup("[data-settings-shows]"), "rolling"); assert.equal(inGroup('[data-layer-toggle="hand"]'), "rolling");
   assert.equal(card.querySelector('[data-layer-toggle="card"]'), null, "the card's tick left for the row of three (SETH2 B)");
   assert.equal(card.querySelector('[data-layer-toggle="film"]'), null, "the film's own row is gone: Video is the one switch");
-  assert.deepEqual(card.querySelectorAll('[role="tab"]').map((t) => t.textContent), ["General", "Practice", "Rolling", "Articles", "Your odds", "Keyboard"]);
+  assert.deepEqual(card.querySelectorAll('[role="tab"]').map((t) => t.textContent), ["General", "Account", "Practice", "Rolling", "Articles", "Your odds", "Keyboard"]);
   const notes = card.querySelectorAll(".ng-set-note").map((n) => n.textContent);
   assert.deepEqual(notes, [NOTE, NOTE], "the owner's note, word for word: the head's copy and the phone's, which scrolls");
   assert.ok(!/⚠/.test(card.textContent), "no emoji");
@@ -548,4 +552,188 @@ test("the modifiers' quiet line says where they are kept: on this device for a g
   const host = card.querySelector(".ng-set-mods");
   assert.ok(host.children[0].contains(host.querySelector("[data-mods-saved]")), "inside the head");
   assert.ok(host.children[1].querySelector("input"), "the search box is still the second block");
+});
+
+// SIDE2 (v1.409.0; the owner, 17 Dec: "settings make no sense, it should go straight to settings"): the badge opens Settings on
+// ACCOUNT, the group that holds what the badge's menu did. A guest is offered Create account (filled) and Log in; an account sees
+// its address only inside the analytics mark and Sign out, which CLOSES SETTINGS BEFORE IT SIGNS OUT (the owner's swap remounts the
+// app under an open modal otherwise). The browser half, with a stand-in cloud that holds the account's progress, is
+// e2e/journeys/sidebar-foot.spec.ts; the mutant foot-signout-order (closeModal after signOut) turns this test red.
+test("Account: a guest's Create account and Log in; an account's address inside the mark, and Sign out closes Settings before it signs out", async () => {
+  const { app, card } = fixture(), asked = [];
+  app.openAuth = (mode) => asked.push(mode);
+  assert.equal(await app.openSettings("account"), true);
+  assert.equal(selectedTab(card), "account", "the badge's group is lit");
+  const g = card.querySelector('[data-settings-group="account"]');
+  assert.ok(g, "Account is drawn");
+  assert.equal(g.querySelector(".ng-set-t").textContent, "Guest");
+  assert.deepEqual(g.querySelectorAll("[data-account]").map((b) => [b.getAttribute("data-account"), b.textContent]),
+    [["create", "Create account"], ["login", "Log in"], ["mastered", "Show them"]]);
+  g.querySelector('[data-account="create"]').click(); g.querySelector('[data-account="login"]').click();
+  assert.deepEqual(asked, ["create", "login"]);
+  assert.equal(g.querySelector("[data-account-moves]"), null, "no graph in: no moves row, never a false 0");
+
+  const { app: acct, card: c2, modal: m2 } = fixture(), order = [];
+  acct.user = { name: "Player", initial: "P", email: "player@example.com" };
+  acct._auth = () => ({ signOut: async () => { order.push("signOut while Settings is " + m2.style.display); return {}; } });
+  acct._clearAuthUser = () => order.push("cleared");
+  assert.equal(await acct.openSettings("account"), true);
+  const g2 = c2.querySelector('[data-settings-group="account"]');
+  const mark = g2.querySelector(".ng-set-t").querySelector(".ph-no-capture");
+  assert.ok(mark, "the address is inside the analytics mark");
+  assert.equal(mark.textContent, "player@example.com");
+  assert.equal(g2.querySelector('[data-account="create"]'), null, "no Create account for an account");
+  g2.querySelector('[data-account="signout"]').click(); await flush();
+  assert.deepEqual(order, ["signOut while Settings is none", "cleared"], "Settings is shut before the sign-out is asked");
+});
+
+// A SIGN-OUT THAT FAILS, OR THAT ANOTHER OWNER OVERTAKES (the orchestrator's round 1 on PR #554). Refused (`{ error }`) or thrown, it
+// says "Sign-out failed" and leaves the account signed in here: a refused sign-out that went on to `_clearAuthUser` would show
+// Guest while the session lives, and the next load would sign the person back in. Answered after another owner took the page, it
+// clears nothing, opens nothing and says nothing; pressed on a page another owner already took, it asks nothing and closes
+// nothing. The e2e fixture's sign-out always succeeds, so this level holds these. Mutants (by hand, BJJ_SETTINGS_UI_SOURCE;
+// the archive's v1.409.0): signout-event (no "Sign-out failed"), signout-refused (a refused answer not thrown), signout-stale
+// (the press's `_progressCurrent` check gone), signout-overtaken (the answer's check gone): each red here.
+test("Sign out refused or thrown says so, opens Account again and stays signed in; answered after another owner took the page it does nothing; pressed on such a page it asks nothing", async () => {
+  const run = async (answer, current = () => true) => {
+    const { app, card, modal } = fixture(), seen = { asked: 0, cleared: 0, said: [] };
+    app.user = { name: "Player", initial: "P", email: "player@example.com" };
+    app._auth = () => ({ signOut: async () => { seen.asked++; return answer(); } });
+    app._clearAuthUser = () => { seen.cleared++; };
+    app.setEvent = (kicker, text) => seen.said.push([kicker, text]);
+    assert.equal(await app.openSettings("account"), true);
+    app._progressCurrent = current;
+    card.querySelector('[data-settings-group="account"]').querySelector('[data-account="signout"]').click(); await flush();   // (the adapter takes one compound selector a call)
+    const g = card.querySelector('[data-settings-group="account"]'), shut = modal.style.display === "none";
+    return { ...seen, settings: shut ? "shut" : "open", line: shut || !g ? null : g.querySelector("[data-signout-err]")?.textContent ?? null };
+  };
+  const failed = { asked: 1, cleared: 0, said: [["Sign-out failed", "Please try again"]], settings: "open", line: "Sign-out failed. Please try again." };
+  assert.deepEqual(await run(() => ({ error: { message: "refused" } })), failed, "refused: it says so, and the account stays signed in here");
+  assert.deepEqual(await run(() => { throw new Error("no connection"); }), failed, "thrown: the same");
+  let mine = true;
+  assert.deepEqual(await run(() => { mine = false; return {}; }, () => mine), { asked: 1, cleared: 0, said: [], settings: "shut", line: null },
+    "answered after another owner took the page: nothing cleared, nothing said");
+  mine = true;
+  assert.deepEqual(await run(() => { mine = false; return { error: "refused" }; }, () => mine), { asked: 1, cleared: 0, said: [], settings: "shut", line: null },
+    "and refused then: nothing said, nothing opened again");
+  assert.deepEqual(await run(() => ({}), () => false), { asked: 0, cleared: 0, said: [], settings: "open", line: null },
+    "pressed on a page another owner already took: nothing asked, Settings left as it is");
+});
+
+// THE SIGN-OUT'S FAILURE LINE BELONGS TO THE OPENING THE FAILURE MADE (the orchestrator's rulings on PR #554, rounds 1 and 2). A
+// failure opens Account again with its status line ABOVE Sign out, and the announcer says it once (a wide screen's); Sign out
+// takes the retry and a second failure says it again. Only that opening draws the line (`from` "signout_failed", read through
+// `_settingsFrom`): the next Sign out press, a success, a close, and any other opening (the badge pressed behind Settings; another
+// modal, as Mastered's "Show them" opens, and the badge behind it) leave it behind. Mutants (by hand; the archive's v1.409.0):
+// signout-reopen (no opening again), signout-line (the reopen not named), signout-line-sticky (a failure's origin kept by later
+// openings: the round-1 line), signout-tab (the reopen on the first group, the tab dropped; red at its event here, and at
+// sidebar-foot.spec.ts claim 14's read at 390): each red here.
+test("a sign-out's failure line: above Sign out, said once a failure and again on a second; only the opening the failure made draws it, never a later one", async () => {
+  const { app, card, modal, calls } = fixture(), said = [], LINE = "Sign-out failed. Please try again.";
+  let answer = () => ({ error: "refused" }), asked = 0, cleared = 0;
+  app.user = { name: "Player", initial: "P", email: "player@example.com" };
+  app._auth = () => ({ signOut: async () => { asked++; return answer(); } });
+  app._clearAuthUser = () => { cleared++; };
+  app.setEvent = (kicker) => said.push(kicker);
+  const group = () => card.querySelector('[data-settings-group="account"]');
+  const line = () => modal.style.display === "none" ? "Settings shut" : group().querySelector("[data-signout-err]")?.textContent ?? null;
+  const press = async () => { group().querySelector('[data-account="signout"]').click(); await flush(); };
+  const badge = async () => { assert.equal(await app.openSettings("account", "account"), true); };
+  await badge();
+  assert.equal(line(), null, "premise: no line before a failure");
+  await press();
+  assert.equal(line(), LINE, "a failure opens Account again with its line");
+  const kids = group().children, at = kids.findIndex((c) => c.matches("[data-signout-err]")), row = kids.findIndex((c) => !!c.querySelector('[data-account="signout"]'));
+  assert.ok(at >= 0 && at < row, `the line stands above Sign out's row (${at} < ${row})`);
+  assert.equal(group().querySelector("[data-signout-err]").getAttribute("role"), "status", "a status line");
+  assert.deepEqual(said, ["Sign-out failed"], "the announcer says it once");
+  await press();
+  assert.deepEqual([line(), said.length, asked], [LINE, 2, 2], "Sign out takes the retry, and a second failure says it again");
+  await badge();
+  assert.equal(line(), null, "ANOTHER OPENING over the line's own (the badge behind Settings, a Tab and Enter): no line");
+  await press();
+  assert.equal(line(), LINE, "premise: a third failure, the line again");
+  app.openModal(); await badge();
+  assert.equal(line(), null, "ANOTHER MODAL (Mastered's Show them), then the badge behind it: no line");
+  await press();
+  assert.equal(line(), LINE, "premise: a fourth failure, the line again");
+  app.closeModal(); await badge();
+  assert.equal(line(), null, "A CLOSE, then the badge: no line");
+  let release; answer = () => new Promise((r) => { release = r; });
+  await press();
+  assert.equal(line(), "Settings shut", "premise: the next press shut Settings, its sign-out out");
+  await badge();
+  assert.equal(line(), null, "THE NEXT PRESS: an opening while its sign-out is out shows no line");
+  release({}); await flush();
+  assert.equal(cleared, 1, "premise: that sign-out succeeded");
+  app.closeModal(); await badge();
+  assert.equal(line(), null, "A SUCCESS: no line on a later opening");
+  const reopens = calls.events.filter((x) => x.event === "neural_settings_opened" && x.p.from === "signout_failed");
+  assert.deepEqual([reopens.length, reopens[0]?.p.tab], [4, "account"], "each failure's reopen says so: neural_settings_opened {tab: account, from: signout_failed}");
+});
+
+// A LATE FAILURE OPENS NOTHING OVER WHAT THE PERSON DID SINCE (the orchestrator's round 2 on PR #554). The sign-out request has
+// no time limit, so its failure can land after the person went back to the map and started a roll. Account opens again only on
+// the page as the press left it (`_pageStamp`, taken after the press shut Settings): an input since (the window's listeners
+// count each trusted pointer down and new key in `_inputs`; set here by hand, as the units mount no listeners), a modal opened
+// or shut since, or another address, and the announcer alone says it. sidebar-foot.spec.ts claim 15 plays the roll itself.
+// Mutant signout-stamp (the reopen not asking the stamp): red here.
+test("a failed sign-out opens Account again only on the page as the press left it: after an input, a modal or another address since, the announcer alone says it", async () => {
+  const run = async (meanwhile) => {
+    const { app, card, modal, calls } = fixture(), said = [];
+    let release;
+    app.user = { name: "Player", initial: "P", email: "player@example.com" };
+    app._auth = () => ({ signOut: () => new Promise((r) => { release = r; }) });
+    app._clearAuthUser = () => {};
+    app.setEvent = (kicker) => said.push(kicker);
+    assert.equal(await app.openSettings("account", "account"), true);
+    card.querySelector('[data-settings-group="account"]').querySelector('[data-account="signout"]').click(); await flush();
+    meanwhile(app);
+    const n0 = calls.events.length;
+    release({ error: { message: "refused" } }); await flush();
+    const reopened = calls.events.slice(n0).filter((x) => x.event === "neural_settings_opened").length;   // any opening the answer made
+    return { said, reopened };
+  };
+  assert.deepEqual(await run(() => {}), { said: ["Sign-out failed"], reopened: 1 }, "nothing since: Account again");
+  assert.deepEqual(await run((a) => { a._inputs = (a._inputs || 0) + 1; }), { said: ["Sign-out failed"], reopened: 0 },
+    "a press or a key since (a roll, a move, the reader, a list picker): the announcer alone");
+  assert.deepEqual(await run((a) => { a.openModal(); a.closeModal(); }), { said: ["Sign-out failed"], reopened: 0 }, "a modal opened and shut since: the same");
+  assert.deepEqual(await run((a) => { a.openModal(); }), { said: ["Sign-out failed"], reopened: 0 }, "a modal up: nothing opened over it");
+  const was = globalThis.location.href;
+  assert.deepEqual(await run(() => { globalThis.location.href = "https://example.test/Positions/Side-Control"; }), { said: ["Sign-out failed"], reopened: 0 },
+    "another address since (the browser's back): the same");
+  globalThis.location.href = was;
+});
+
+// SETTINGS OPEN ON ACCOUNT WHILE OFFLINE, THEN THE ACCOUNT BACK (the orchestrator's round 1 on PR #554): the connection returns
+// (`_retryOnline`), the same account is verified (`_applyUser`: the account set, then `updateAccountUI`), and Account, drawn as
+// "Offline" with Create account and Log in, names the account at once with Sign out: `updateAccountUI` draws Settings again
+// because WHO it names changed (`_acctWho`). This drives `updateAccountUI` with the state `_applyUser` leaves; the chip and the
+// avatars are stand-ins. Mutant (by hand, BJJ_SETTINGS_APP_SOURCE): offline-back, that `renderSettings()` call gone, red here.
+test("Settings open on Account while offline, then the account back: Account names the account at once, with Sign out", async () => {
+  const { app, card } = fixture(), name = { classList: { toggle() {} }, textContent: "" };
+  Object.assign(app, { user: null, _progressLocalOnly: true, _renderLocalOnly() {}, _saveLinesGone() {}, _paintBadge() {}, _paintYou() {},
+    acctChipRef: { current: { querySelector: () => name } }, wrapRef: { current: { querySelectorAll: () => [] } } });
+  app.updateAccountUI();
+  assert.equal(name.textContent, "Offline", "premise: the card says Offline");
+  assert.equal(await app.openSettings("account"), true);
+  const group = () => card.querySelector('[data-settings-group="account"]');
+  const who = () => [group().querySelector(".ng-set-t").textContent, group().querySelectorAll("[data-account]").map((b) => b.getAttribute("data-account"))];
+  assert.deepEqual(who(), ["Offline", ["create", "login", "mastered"]], "premise: Account says Offline, with Create account and Log in");
+  Object.assign(app, { _progressLocalOnly: false, _authUserId: "foot-player", user: { name: "Player", initial: "P", email: "player@example.com" } });
+  app.updateAccountUI(); await flush();
+  assert.equal(name.textContent, "Player", "premise: the card names the account");
+  assert.deepEqual(who(), ["player@example.com", ["signout", "mastered"]], "Account names the account at once, with Sign out");
+});
+
+// AN ACCOUNT WITH NO ADDRESS (the orchestrator's round 1 on PR #554): the badge's menu showed the account's NAME; Account shows it
+// where the address goes, inside the same analytics mark. The training-day line keeps "your account email" (`_addressMarkup()`).
+test("an account with no address: Account names it by its name, inside the analytics mark; the training-day words keep 'your account email'", async () => {
+  const { app, card } = fixture();
+  app.user = { name: "Player Example", initial: "P", email: "" };
+  assert.equal(await app.openSettings("account"), true);
+  const mark = card.querySelector('[data-settings-group="account"]').querySelector(".ng-set-t").querySelector(".ph-no-capture");
+  assert.ok(mark, "inside the analytics mark");
+  assert.equal(mark.textContent, "Player Example", "the account's name, as the menu showed it");
+  assert.match(app._addressMarkup(), />your account email</, "the training-day line's words stay");
 });

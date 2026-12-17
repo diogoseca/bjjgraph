@@ -472,6 +472,94 @@ const controls = [
   ['practice-append-undrawn-bare', 'gameplan-learning-loop.spec.ts', 'a deck shown and left, then owed',
     [["practiceToday().done!==t.started,a=(n?n.due", "practiceToday().done!==t.started;if(o&&!t.goal)return;let a=(n?n.due"]],
     'the session holds the plan'],
+  // SIDE2 (v1.409.0, 17 Dec 2026; the owner: "settings make no sense, it should go straight to settings"): the badge's menu is gone,
+  // the cog opens Settings on General, the badge on Account, the card says what you know, a last line holds Feedback · Terms ·
+  // Privacy · GitHub. One row per new claim (the brief's six, two of them in halves) and two for what the prototype left out.
+  // foot-signout-order is not here: Settings' presentation is the deferred ES module app/settings-ui.js, which this runner's
+  // Script check refuses; its unit (tests/settings_presentation.test.mjs, BJJ_SETTINGS_UI_SOURCE) and a one-off e2e run kill it.
+  ['foot-tabs', 'sidebar-foot.spec.ts', 'the checklist, guest, 1440x900 by mouse',
+    [['openYou:t=>this._footPress(t,"account"),openCog:t=>this._footPress(t)', 'openYou:t=>this._footPress(t),openCog:t=>this._footPress(t,"account")']],
+    'the cog opened General'],
+  ['foot-tabs-badge', 'sidebar-foot.spec.ts', 'the checklist, guest, 1440x900 by mouse',
+    [['openYou:t=>this._footPress(t,"account")', 'openYou:t=>this._footPress(t)']], 'the badge opened Account'],
+  // the card reads N alone; Account's "of M" walks every seat of the ruleset, and only Account may ask for it
+  ['foot-total', 'sidebar-foot.spec.ts', 'the card counts what you know without the corpus total',
+    [['s=this._movesKnown(),i=!!this._progressStorageError', 's=this._movesKnownLine()?.known,i=!!this._progressStorageError']], 'no corpus walk'],
+  // gh-at-boot (`updateAccountUI` asking for the star count at boot) is RETIRED (round 1 on PR #554): `_refreshGhChip` now waits
+  // for the person's first press, so a call at boot asks nothing and the mutant changes nothing. first-press and
+  // first-press-ask below take the rule.
+  // the star count waits for the person's first press on the page (`_refreshGhChip`'s gate, `_firstPress`; round 1 on PR #554)
+  ['first-press', 'footer-feedback.spec.ts', 'the star count waits for the first press',
+    [['if(this._pressed){this._ghTried=!0;try{fetch(', 'if(!0){this._ghTried=!0;try{fetch(']], '/Positions: no request before a press'],
+  ['first-press-ask', 'footer-feedback.spec.ts', 'the star count waits for the first press',
+    [['(this._pressed=!0,this.deckShown&&this._refreshGhChip())', '(this._pressed=!0)']], '/Positions: the first press, the sidebar up, asks once'],
+  // WHAT A PRESS IS (round 2 on PR #554): an activation, a trusted click under the map's own tap travel (`_firstPress`). gh-at-boot,
+  // retired above, is equivalent at boot only: first-press-shut is the same drop of the sidebar's condition at a later press.
+  ['first-press-shut', 'footer-feedback.spec.ts', 'what a press is, 1440x900 by mouse',
+    [['(this._pressed=!0,this.deckShown&&this._refreshGhChip())', '(this._pressed=!0,this._refreshGhChip())']], '/: a tap on the map, the sidebar shut, asks nothing'],
+  ['press-trusted', 'footer-feedback.spec.ts', 'what a press is, 390x631 by touch',
+    [['if(this._pressed||!t.isTrusted)return;let e=this._pressAt;', 'if(this._pressed)return;let e=this._pressAt;']], "a script's click: no request"],
+  ['press-click', 'footer-feedback.spec.ts', 'what a press is, 390x631 by touch',
+    [['this._on(window,"click",o=>this._firstPress(o),!0),', '']], 'a tap on a control, the sidebar up: asks once'],
+  ['press-drag', 'footer-feedback.spec.ts', 'what a press is, 1440x900 by mouse',
+    [['!(t.detail&&e&&Math.abs(t.clientX-e[0])+Math.abs(t.clientY-e[1])>=5)&&', '!0&&']], 'a drag of the map: no request'],
+  // focus goes back to the opener after a KEY press only (`_modalBack`, set when the click's detail is 0): kept after a tap too,
+  // then never handed back
+  ['foot-focus', 'sidebar.spec.ts', 'a finger on the badge opens Settings on Account',
+    [['_footPress(t,e){this._modalBack=t.detail?null:t.currentTarget,', '_footPress(t,e){this._modalBack=t.currentTarget,']],
+    "a tap's Settings hands no focus back to the badge"],
+  ['foot-focus-key', 'sidebar.spec.ts', 'keyboard: Tab walks the foot in reading order',
+    [['this._modalBack?.focus({preventScroll:!0}),this._modalBack=null}closeModalIfOpen', 'this._modalBack=null}closeModalIfOpen']],
+    'focus is back on the cog'],
+  // the foot grew 24 px under the card for the last line (`--ng-you-pb` 12 -> 48: 36 in the design, and 12 of air above the line by the orchestrator's ruling); the map's player must follow it, not keep 12
+  ['foot-pb', 'belt-avatar.spec.ts', 'the player opens the sidebar: on the foot avatar', [], 'on the very spot of the foot',
+    [['bottom:calc(var(--ng-you-pb) - 8px);width:var(--ng-you-row)', 'bottom:calc(12px - 8px);width:var(--ng-you-row)']]],
+  // ruling 5: a seat whose hand cannot be dealt is unknown, never 0 (both guards, the card's count and Account's total)
+  ['foot-false-zero', 'sidebar-foot.spec.ts', 'a known seat whose hand fails to deal',
+    [['if(!o)return null;for(let a of o)n.has(a)&&s++', 'if(!o)continue;for(let a of o)n.has(a)&&s++'], ['if(!n)return null;e[this._giMode]=i}', 'e[this._giMode]=i}']],
+    'no moves row'],
+  // ruling 5: a gi / no-gi flip in Settings with the drawer open repaints the card at once (`setGiMode` -> `_paintKnown`)
+  ['foot-gi-repaint', 'sidebar-foot.spec.ts', 'the flip, made in Settings over the open drawer',
+    [['this._refreshHistoryRows(),this._paintKnown();let s=this.explorerListRef', 'this._refreshHistoryRows();let s=this.explorerListRef']],
+    "the card counts no-gi"],
+  // the orchestrator's ruling on the last line's air: the line flush under the row again (the design's first cut), so it takes the
+  // guest's Log in / Save's bottom 7.5 px; red at whichever target loses those points first (the line's words or the link)
+  ['foot-air', 'sidebar-foot.spec.ts', "the last line's targets, 1440x900", [],
+    'all nine points of its',
+    [['max-width:260px;top:calc(100% + 12px);height:24', 'max-width:260px;top:100%;height:24']]],
+  // the map's player steps aside for a surface that is arriving (its entry starts at opacity 0): read as absent again, the dock's
+  // frame, which reads the bar at its entry's first frame, finds the corner free. (Its first row ran "the page closed (631)" and
+  // SURVIVED: that test pumps 1.5 s of frames after the shut and a later one reads the bar opaque; see the test's header.)
+  ['crowd-arrive', 'history-replay.spec.ts', "the player steps aside in the dock's own frame",
+    [['l.display!=="none"&&(l.opacity!=="0"||h())', 'l.display!=="none"&&(l.opacity!=="0")']],
+    "in the dock's own frame: the player stepped aside"],
+  // ...and decides in the dock's own frame. crowd-dock (the dock's frame no longer asks: '(this._dockLandCard(h),this._paintMapYou())})}
+  // _clearReplayBar' -> '(this._dockLandCard(h))})}_clearReplayBar') is no row here since the PR's e2e-full fixes: the reader's
+  // layout pass asks too (crowd-reader, below), so either removed ALONE leaves this test green (each run by hand, 17 Dec 2026), and
+  // the two TOGETHER turn it red at "in the dock's own frame: the player stepped aside" (by hand: the runner serves no mutated
+  // reader.js). Two guards for one claim, pinned as a pair; crowd-reader alone is killed by card-section at 1024x768.
+  // the independent reader of PR #554: Settings drawn again on every account report (a tab's return, a token refresh), which took a
+  // goal half typed and its focus
+  ['foot-who', 'sidebar-foot.spec.ts', 'the same account reported again leaves Settings as it is',
+    [['i!==this._acctWho&&(this._acctWho=i,this.renderSettings())', '(this._acctWho=i,this.renderSettings())']],
+    'the account reported again: the field is the same'],
+  // ...and the card's "Not saving on this device" waiting for the next badge paint after a write the device refused
+  ['foot-err-now', 'sidebar-foot.spec.ts', 'a write that fails says so on the card at once',
+    [['return t!==!!this._progressStorageError&&this._paintKnown(),e}', 'return e}']],
+    'the write refused: the card says so at once'],
+  // the PR's e2e-full (the foot 36 px up): the crowd check blind to the card's arrows, which hang outside their nav's box
+  ['crowd-arrows', 'card-section.spec.ts', 'its arrows tight in their lanes .1024x768.',
+    [['...this._landSurfaces(),...this._landNavEl?.children||[],this._replayEl', '...this._landSurfaces(),this._replayEl']],
+    "every point of Previous's target is Previous's"],
+  // ...and the list not making room above a row whose menu fits neither above nor below clear of the hand (390x631)
+  ['list-room', 'lists-menu.spec.ts', "the menu ends whole on screen for a long list's LAST row",
+    [['a.scrollTop>=p&&n.bottom+p<=b.bottom&&(a.scrollTop-=p,n=e.getBoundingClientRect())', '!1']],
+    'the menu covers no card of the hand'],
+  // crowd-reader (the reader's pass not asking the player) is applied BY HAND: reader.js is its own artifact, which this runner
+  // does not serve mutated; card-section 1024x768 red at "every point of Previous's target is Previous's" (the archive's v1.409.0)
+  // index-crowd (the reading index reads a `data-crowd` control by its visibility alone, 0.2 s late) is BY HAND too, for the same
+  // reason: reader-index-band red at "the pass its toggle asks for runs the band on". It leaves reading-media-placement's 390
+  // case, where CI found it, green on the merged tree (5 of 5), so that case is not its pin.
 ]
 const only = process.env.NEURAL_MUTANT_ONLY ? new RegExp(process.env.NEURAL_MUTANT_ONLY) : null
 const hash = bytes => createHash('sha256').update(bytes).digest('hex')

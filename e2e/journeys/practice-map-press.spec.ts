@@ -323,8 +323,8 @@ test.describe("a session's deck and a deck that is not one, by mouse, 1440x900",
     await freeRoam(page, j, { v: 2, prep, rec: { ...prep }, stage: {}, units: {}, belts: { won: {} }, days: {}, settings: {} })
     await lessonDeck(page, j)
     expect((await deckOf(page)).inSession, "premise: the session's own deck open").toBe(true)
-    await j.clickByMouse(".ngAcctChip", "the badge"); await j.advance(200)
-    await j.clickByMouse("[data-menu-mastered]", "Mastered"); await j.advance(300)
+    await j.openAccount("the badge: Settings, Account"); await j.advance(200)   // SIDE2 (v1.409.0): the badge's menu until then
+    await j.clickByMouse('[data-settings-group="account"] [data-account="mastered"]', "Mastered: Show them"); await j.advance(300)
     const row = await page.evaluate(() => {
       const card = (window as W).__neural.modalCardRef.current as HTMLElement
       const r = [...card.querySelectorAll("div")].find((d) => (d as HTMLElement).style.cursor === "pointer") as HTMLElement | undefined
@@ -743,8 +743,8 @@ test.describe("a list run that has finished, and a deck over a run, by mouse, 14
     for (const l of UNIT1.lessons) prep[l.deckKey] = 3
     const L = await listReady(page, j, false, { v: 2, prep, rec: { ...prep }, stage: {}, units: {}, belts: { won: {} }, days: {}, settings: {} })
     await startRun(page, j, L, "Practice this list", false)
-    await j.clickByMouse(".ngAcctChip", "the badge"); await j.advance(200)
-    await j.clickByMouse("[data-menu-mastered]", "Mastered"); await j.advance(300)
+    await j.openAccount("the badge: Settings, Account"); await j.advance(200)   // SIDE2 (v1.409.0): the badge's menu until then
+    await j.clickByMouse('[data-settings-group="account"] [data-account="mastered"]', "Mastered: Show them"); await j.advance(300)
     const row = await page.evaluate(() => {
       const card = (window as W).__neural.modalCardRef.current as HTMLElement
       const r = [...card.querySelectorAll("div")].find((d) => (d as HTMLElement).style.cursor === "pointer") as HTMLElement | undefined

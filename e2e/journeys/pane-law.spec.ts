@@ -143,7 +143,7 @@ test("answering cards never opens the pane, and nothing outside it asks to save"
  * document listener, so no seam can stand in for it):
  *  - a drag on the map pans the map and leaves the drawer open; a drag on a box beside the drawer (neither the map nor the
  *    reader) leaves it open too, and a click there closes it;
- *  - a press on the drawer, on the article, or while the account menu is up (that press is the menu's) leaves it open (and a
+ *  - a press on the drawer, on the article, or while a menu is up over it (that press is the menu's; the account menu until v1.409.0, a list menu since) leaves it open (and a
  *    press on a menu's opener, the seat's star beside an open drawer: seat-star.spec.ts, "the press keeps the drawer open"),
  *    and a press on a box laid over the drawer (a toast over its top) is the drawer's;
  *  - a click on the bare map closes it and lets go of the pause the drawer took (`_paneAutoPaused`), and that is ALL it does
@@ -158,7 +158,7 @@ test("answering cards never opens the pane, and nothing outside it asks to save"
  * it"); the reader not "inside" ("a press on the article"); the drawer's column not read ("a press on a box laid over the
  * drawer leaves it open").
  */
-test("a click on the map closes the pane on desktop; a drag, the drawer, the article and the account menu do not", async ({ page }) => {
+test("a click on the map closes the pane on desktop; a drag, the drawer, the article and a menu over it do not", async ({ page }) => {
   const j = journey(page)
   await j.boot("/")
   await j.land("Mount Top")
@@ -243,12 +243,12 @@ test("a click on the map closes the pane on desktop; a drag, the drawer, the art
   await page.evaluate(() => document.getElementById("pl-beside")!.remove())
   await j.clickByMouse(".ng-logo", "the drawer icon")
   expect(await shown(page), "premise: the drawer is open again").toBe(true)
-  // THE ACCOUNT MENU UP: a press outside it closes the menu, and only the menu
-  await j.openAccountMenu()
-  await expect(page.locator('.ng-account-menu[data-open="1"]'), "premise: the account menu is up").toBeVisible()
+  // A MENU UP OVER THE DRAWER (the account menu until v1.409.0, SIDE2; a list menu since, `j.openListMenu`): a press outside it
+  // closes the menu, and only the menu
+  await j.openListMenu()
   await page.mouse.click(x, y); await j.advance(100)
-  await expect(page.locator('.ng-account-menu[data-open="1"]'), "premise: that press closed the menu").toHaveCount(0)
-  expect(await shown(page), "the press that closes the account menu leaves the drawer open").toBe(true)
+  await expect(page.locator("[data-list-picker]"), "premise: that press closed the menu").toHaveCount(0)
+  expect(await shown(page), "the press that closes a menu leaves the drawer open").toBe(true)
   // A CLICK ON THE BARE MAP: the drawer, and only the drawer (U259 a)
   const path0 = await page.evaluate(() => location.pathname)
   expect(path0, "premise: the page of a place is open").not.toBe("/")

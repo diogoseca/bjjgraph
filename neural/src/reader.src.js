@@ -284,7 +284,7 @@ export async function installReader(app) {
   // the reward card on a phone, is the drawer's too), its toggle
   // (`.ng-logo` closes it itself), the reader and its index, a menu or a dialog and what opens one (`aria-haspopup`: the seat star,
   // whose list menu works beside an open drawer, STAR1), a notice's own controls (`role=status`/`alert`: the reward card's ✕, the
-  // account banner, the replay bar), the z ladder's deliberate screens (90-99: the modal, the account menu, the play sheet), and a
+  // account banner, the replay bar), the z ladder's deliberate screens (90-99: the modal, a list's menu, the play sheet; the account menu until v1.409.0), and a
   // press that closed a menu (`_pressAway`, as on the map: that press is the menu's). NOT WHILE THE DRAWER KEEPS (`_keepDrawer`,
   // the one predicate of every closer): Master the game (U258 a, owner 2026-12-07), a checkpoint and a session's deck (M1, PR
   // #513's independent reader, 7 Dec 2026), a list run (LAB ANSWER 9 a): its drawer stays, whatever is pressed outside it.
@@ -1179,7 +1179,7 @@ class Reader {
     // SET1: Settings opens on the group that holds this part's switch: the moves and the question card are the roll's, every
     // section (the video too) is the article's.
     line.append(element("b", {}, title), " hidden. You can show it again in ",
-      button("Settings", () => { a._settingsAim = key; a.openSettings(part ? "rolling" : "reading"); }, { "data-hidesec-settings": key, "aria-label": "Open Settings at " + title }), ".");
+      button("Settings", () => { a._settingsAim = key; a.openSettings(part ? "rolling" : "reading", "reader"); }, { "data-hidesec-settings": key, "aria-label": "Open Settings at " + title }), ".");
     const undo = button("Undo", () => this.undoNotice(key), { "data-hidesec-undo": key, "aria-label": "Undo: show " + title + " again" });
     box.append(line, undo);
     const n = { key, home, box, hold: {} };
@@ -1942,6 +1942,10 @@ class Reader {
       if (hold <= 0) card?.removeAttribute("data-reader-pending");
       for (const [el] of this.gameHomes) if (!el.isConnected) { this.resize.unobserve(el); this.gameHomes.delete(el); }
       this.syncIndex();
+      // the map's player asks, in this pass, whether the card or its arrows now take his corner (SIDE2, v1.409.0): the pass that
+      // places them decides, not the map's next frame (card-section.spec.ts at 1024x768; mutant crowd-reader). A change there asks
+      // for one more pass (`layout()`, a frame later), which finds it settled.
+      a._paintMapYou?.();
     } finally {
       if (this.placeTop > root.scrollTop) root.scrollTop = this.placeTop;
       // After the clamp's restore, and it is the new place at once: the pane slides open over many

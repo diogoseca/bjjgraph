@@ -28264,3 +28264,197 @@ None was left unkilled; the spec's header records all of it. Payload unchanged: 
 - Eager gzip: 399,056 B, 944 B under the owner's 400,000 B.
 
 **Four local reds, environment.** `article-order:79` and `article-sections:54` (Mount, Mount/Top, Mount/Bottom) failed on this worktree's site build of 5 Dec, which predates the link fix's templates: the "Often confused with" line is still raw wikilink text there. Dev's own tree (dev's bundle and dev's two specs) fails the same four ways on the same site. CI builds the site fresh.
+
+## v1.409.0 — The sidebar's foot goes straight to Settings: the cog opens General, the badge opens Account, and Feedback · Terms · Privacy · GitHub ★ N are a last line under the card (SIDE2; the owner, 17 Dec 2026)
+
+**What the owner asked.** "settings make no sense, it should go straight to settings, and the terms, privacy, stars, and
+feedback should be a final line under the user card in side bar or something". The design seat's report chose variant A
+(the orchestrator's ruling 1): the badge's menu (v1.94.0 to v1.408.x) is gone.
+
+**What ships.**
+
+| control | before | now |
+|---|---|---|
+| the cog | opened the badge's menu | opens Settings on General, one press (`_footPress`) |
+| the badge | opened the badge's menu | opens Settings on **Account**, a new group placed second (General stays first; no stored key added, renamed or deleted) |
+| the card under the name | nothing but the name and the guest's link | `small[data-you-known]`: "N mastered · N moves", each part only above 0; "Not saving on this device" in amber (`data-err`) on a storage error |
+| Feedback, Terms, Privacy, GitHub | the menu's rows and its small line | `.ng-last`, a last line under the card: four real controls, each a 36 px target (24 of line, 12 under it, 6 either side); under 380 px the word "GitHub" goes and its star stays |
+| GitHub ★ N | asked at the menu's first render | asked when the sidebar opens, never before the person's first press on the page; once a page, cached a day; "GitHub ★" when it fails |
+
+Account holds what the menu held: who you are (the address only inside the analytics mark, `_addressMarkup`), Create
+account and Log in for a guest or an unverified account (Offline), Sign out for an account, the storage error's full
+sentence, "Mastered N · P%" with its list (Show them), and "Moves known N of M" in this ruleset. Sign out closes Settings
+before it signs out (an owner change remounts the app; Settings belongs to the account that opened it). Focus goes back to
+the opener after a key press only (`_modalBack`, set when the click's `detail` is 0; `closeModal` focuses it once).
+
+**The card never asks for the corpus total.** `_movesKnown(fresh)` is split out of `_movesKnownLine`: N alone, cached on
+`_movesIdx`'s object as `known`, null (never 0) when a known seat's hand cannot be dealt. Account's line passes
+`fresh` so it deals again each time (tests/moves_account_safety.test.mjs requires it); only Account walks every seat for M.
+
+**Events.** `neural_account_menu_opened` ended with the menu (its `signed_in` property has no successor);
+`neural_settings_opened` carries the group (`tab`: `app` from the cog, `account` from the badge) and where (`from`: `cog`, `account`). docs/SEO.md has the table.
+**Privacy page: not in this PR.** content/privacy.md still says the GitHub star count is "shown in the account menu". The
+one-sentence fix was made and taken out again: the census's content receipt covers all of content/** (golden_provenance's
+ContentGuard; tests/quartz_dates_contract.test.mjs went red with "no current-content verdict"), so even a word in a table
+cell needs a guarded capture. The orchestrator's (b): the LINK1 content PR carries the sentence with its own capture.
+
+**What the prototype did not cover, proven here** (the orchestrator's ruling 5; e2e/journeys/sidebar-foot.spec.ts, the
+old account-menu.spec.ts renamed and rewritten): offline (the session check fails on a reload: the card says Offline,
+Account explains it and keeps Create account and Log in); a hand that cannot be dealt (the card leaves the moves out,
+Account prints no row); a gi / no-gi flip made in Settings with the drawer open (the card and Account count the new
+ruleset at once); a real sign-out through the auth facade, the stand-in cloud holding the account's list and the sign-out
+held open (Settings shut before it is asked; Guest after; the guest holds none of the account's lists, the cloud still
+does); the address inside the no-capture mark (and nowhere outside it in Account).
+
+**The checklist is the spec.** Every row the menu held has a home, one `test.step` a row, guest and signed in, 1440x900 by
+mouse and 390x631 by touch. Lost in function: the address row's tooltip (Account prints the whole address, wrapped).
+
+**12 px of air above the last line (the orchestrator's ruling, after save-lines.spec.ts went red).** The design stood the
+line flush under the 48 px row, taking the guest's Save / Log in's bottom 7.5 px. The Save stays a whole 44 px target and no
+gate is relaxed: `--ng-you-pb` is 48 (4 x the foot's 12 px inset), so the map's player, on the same token, stands 36 px above
+dev's seat. sidebar-foot.spec.ts claim 7 samples both targets at their edges on the real foot (1440x900, 390x631, 360x640,
+as Log in and as Save); claim 9 proves the open sidebar at 390x631 holds everything at full size, guest and signed in (the
+list keeps 360 px), so the 8 px fall-back was not needed.
+
+**The film's bar over the risen player.** At 390x631 with the page closed the film's bar, docked at the reader's tray
+bottom, met the player's box (history-replay.spec.ts, "the page closed (631)"). He is meant to step aside (`_paintMapYou`,
+`data-crowd`) and did not: its last call read the bar at opacity 0, the first frame of `ngCardInX`, as absent. The check now
+counts an arriving surface (opacity 0 with a finite animation running; an endless pulse is not an entry), and the dock's
+`requestAnimationFrame` asks once. A new test there measures with the map's pump standing still, so only the dock's frame
+can have decided.
+
+**The independent reader (Opus, tier 3), PR #554.** Twelve invariants put to it, none broken; verdict MERGE. Of its six
+follow-ups, four were fixed here, each at the code:
+1. `updateAccountUI` drew Settings again on every call (this PR added the call, so Account names who you are). auth-js
+   reports the same account again on a tab's return and on every token refresh (`_applyUser`), so a daily goal half typed
+   in Settings (it commits on `change`) and its focus went. Now drawn again only when the account, its address or offline
+   changes (sidebar-foot.spec.ts claim 10, through `_applyUser` with the same account; mutant foot-who).
+2. The card's "Not saving on this device" waited for the next badge paint: `_persistNow` repaints the card when a write's
+   result flips the flag (claim 11, a real refused `setItem`; mutant foot-err-now).
+3. `_footPress` kept the opener when `openSettings` refused to open (`!_progressCurrent()`), for a later unrelated close to
+   focus: cleared on a refusal.
+4. `_addressMarkup` escapes the address it writes as HTML (it did not since before this PR; Account now shows it to every
+   signed-in player).
+Left, named: Settings' render deals every known seat again for Account's "Moves known" (`_movesKnownLine(true)`), and the
+card re-deals on a grade (cost, not a fault, measured nowhere); the link's 44 px target meets the first 3 px of the card's
+text (not a control); `foot-gi-repaint` may also be killed by `_refreshGameplanUI`'s own later repaint (it was killed at
+its claim three times).
+
+**The PR's own e2e-full went red three times, all from the foot's 36 px** (the full suite on the PR's
+build at bea16be2d: one red in each of three shards). Each was a real consequence of the risen foot, not a flake, and none was found locally: the survey ran every spec that
+names the foot, the player or the menu, not every spec whose geometry the foot moves. Fixed at the code:
+1. card-section, 1024x768, "every point of Previous's target is Previous's": the risen player's play stood over the card's
+   Previous arrow. The crowd check measured the arrows' nav, whose box is the face's width; the arrows hang outside it
+   (`right:100%`), so the corner never saw them. It measures each arrow now, and the reader's layout pass that places them asks
+   the player in that pass (test mode pumps no map frame after it; on a device the map's next frame would have decided, a frame
+   late). Mutants crowd-arrows (runner) and crowd-reader (by hand: reader.js is its own artifact).
+2. lists-menu, 390x631, "the menu covers no card of the hand": a long list's last row scrolled to the list's middle stood 15 px
+   short of room above for its five-row menu, which hung below over the hand. (Measured: the hand's tray 274..498, the row
+   274..318, the menu 281 px; of the cards it covered, the first two lie under the drawer, the third shows 12 px beside it.)
+   The drawer's list now scrolls the row down by what it lacks (the 8 px gap and the inset), only when the menu fits neither
+   above nor below clear of the hand, and only while the row stays in the list's box. Mutant list-room.
+3. master-list, 1440x900, "which ends at the screen's bottom, the slab and the you row": a literal 130 px for the foot; the
+   bound now follows `--ng-you-pb` (130 + pb - 12), as tight as before (146 of 166).
+
+**The second e2e-full (1b9846ba8) went red once, from that fix:** reading-media-placement 390, "…without fixed overlap or
+resize loops", one write in a settled pass. The reader's pass now asks the player, so `data-crowd` toggles inside it; the
+index read its foot's controls (`[data-map-foot]`) by computed `visibility`, which helmet.html's fade hides 0.2 s after the
+attribute, so that pass still saw him and a later one moved the band. It now drops a `data-crowd` control at once. 15 runs
+each, no retries: that build 12 red, dev ba131c470 8 red (the same write; FLAKY1's), the fix 0. Mutant index-crowd leaves
+that case green on the merged tree (5 of 5), so reader-index-band pins it with a fixture. Dev v1.405.0 and v1.408.0 merged in.
+
+**Round 1, the orchestrator's reader on 768143412: MERGE AFTER FIXES.** Each fix's test was red on 768143412 first.
+- No request for the star count before the person's first press on the page. Boot opens the sidebar itself on a category
+  page and on a share-link arrival, and the first cut asked there (red first: `/` 0 requests, /Positions 1, a share-link
+  arrival 1). `_refreshGhChip` waits for a press this app saw (`_firstPress`, from the two page-wide
+  listeners; not `navigator.userActivation`, which Chromium carries over a same-origin navigation); a stored count paints
+  at once; the link's name carries the count.
+- A failed or refused sign-out opens Account again, its status line above Sign out (the announcer's line stood under a
+  phone's open drawer, unread); `closeModal` lifts it, so the next press, a success and a close each take it away.
+- An account with no address is named by its name; a long address wraps (60 characters ran 72 px past its row at 390);
+  `neural_settings_opened` carries `from`.
+- Units now hold a refused, thrown or overtaken sign-out, and Settings open on Account while offline, then back.
+Mutants, each red at its claim: first-press and first-press-ask (runner); signout-event, -refused, -stale, -overtaken,
+-reopen, -line, -over, -lift and offline-back (units, by hand). gh-at-boot is retired: a call at boot now asks nothing.
+
+**Round 2, the same reader on 3dbf275db: MERGE AFTER FIXES.** Each fix's test was red on 3dbf275db first.
+- The first press is an activation: a tap, a mouse click, a key's or an assistive tool's activation of a control. A pan, a
+  scroll, a scroll key, a lone modifier and a script's click are not. The app reads a trusted `click` on the window
+  (`_firstPress`); a mouse that drags still ends in one, so a click a pointer made counts only under the map's own tap
+  travel (`moved < 5`). Round 1 counted any pointer down or key: a finger that scrolled the list asked, and so did Space.
+- A failed sign-out opens Account again only on the page as the press left it (`_pageStamp`: every trusted pointer down
+  or new key since, every modal opened or shut, the address); otherwise the announcer alone says it. The request has no
+  time limit, and its failure could land over a roll begun since.
+- The failure's line belongs to the opening the failure made (`from` "signout_failed"); no other opening draws it.
+- Every opening of Settings says where it came from: `cog`, `account`, `reader`, `signout_failed`.
+Mutants, each red at its claim: press-trusted, press-click, press-drag and first-press-shut (runner; first-press and
+first-press-ask again on the round's bundle); signout-stamp (units, and claim 15), signout-tab (units, and claim 14's read
+at 390), signout-line-sticky, signout-line, signout-reopen, and round 1's unit mutants again. signout-over and
+signout-lift are retired with the code they mutated.
+
+**Mutants** (tests/artifacts/neural_app_mutants.mjs, each against a green baseline of the same spec and grep):
+
+| mutant | what it does | spec, test | red at |
+|---|---|---|---|
+| foot-tabs | the cog opens Account, the badge General | sidebar-foot, the checklist (guest, 1440) | "the cog opened General" |
+| foot-tabs-badge | the badge opens General | sidebar-foot, the checklist (guest, 1440) | "the badge opened Account" |
+| foot-total | the card reads `_movesKnownLine()` (the corpus walk) | sidebar-foot, the card's count | "no corpus walk: `_movesTotals` was never counted" |
+| gh-at-boot | `updateAccountUI` asks for the star count (boot) | footer-feedback, the GitHub link | "no request before the sidebar opens" |
+| foot-signout-order | Sign out asks the facade first, closes Settings after | sidebar-foot, sign out (1440); tests/settings_presentation.test.mjs 22 | "Settings was shut BEFORE the sign-out was asked" |
+| foot-focus | `_footPress` keeps the opener after a tap too | sidebar, N3 (a finger on the badge) | "a tap's Settings hands no focus back to the badge" |
+| foot-focus-key | `closeModal` never focuses the opener | sidebar, the keyboard walk | "focus is back on the cog" |
+| foot-pb | the map's player keeps the old 12 px seat (`.ng-mapyou` bottom) | belt-avatar, claim 1 | "on the very spot of the foot's avatar (#13)" |
+| foot-false-zero | a failed deal counts as 0 (both guards) | sidebar-foot, a hand that cannot be dealt | "no moves row: never 'Moves known 0 of …'" |
+| foot-gi-repaint | `setGiMode` no longer repaints the card | sidebar-foot, the gi / no-gi flip | "the card counts no-gi's moves at once" |
+| foot-air | the last line flush under the row again (the design's first cut) | sidebar-foot, claim 7 (1440) | "all nine points of its …" |
+| crowd-arrive | the crowd check reads an arriving surface (opacity 0) as absent | history-replay, the dock's own frame (390x631) | "in the dock's own frame: the player stepped aside" |
+| crowd-dock | the dock's frame no longer asks the player | history-replay, the dock's own frame (390x631) | killed until the CI fixes; SURVIVES alone since (see below) |
+| foot-who | Settings drawn again on every account report | sidebar-foot, claim 10 | "the account reported again: the field is the same" |
+| foot-err-now | the card no longer follows a write's result | sidebar-foot, claim 11 | "the write refused: the card says so at once" |
+| crowd-arrows | the crowd check blind to the card's arrows again | card-section, 1024x768 | "every point of Previous's target is Previous's" |
+| list-room | the list makes no room above a row's menu | lists-menu, a long list's last row (390x631) | "the menu covers no card of the hand" |
+| crowd-reader | the reader's layout pass no longer asks the player (by hand) | card-section, 1024x768 | "every point of Previous's target is Previous's" |
+| crowd-dock + crowd-reader | neither the dock's frame nor the reader's pass asks (by hand) | history-replay, the dock's own frame | "in the dock's own frame: the player stepped aside" |
+| index-crowd | the index reads a crowded control by its visibility alone, 0.2 s late (by hand) | reader-index-band, a control told to step aside | "the pass its toggle asks for runs the band on" |
+
+Nineteen of twenty killed at their claims, each against a green unmutated baseline of the same spec and grep (the runner's
+receipt for its fifteen rows, all run together on the merged bundle: restored true; gh-at-boot retargeted to
+`updateAccountUI`'s new end). The one survivor is crowd-dock ALONE, since the CI fixes: the reader's layout pass asks the
+player too, so with either call removed the other decides within the test's two frames (crowd-reader alone also leaves
+that test green); removed together they turn it red. Two guards for one claim, pinned as a pair; the runner row became a
+note, as the runner serves no mutated reader.js. crowd-arrive SURVIVED its first row, run on "the page closed
+(631)": that test pumps 1.5 s of the map's frames after the shut and a later frame reads the bar opaque, so it is blind to a
+player left under the bar for those frames; the row moved to the dock-frame test, which also holds an entry at its start by
+hand (a second pin that does not depend on which frame the dock lands in).
+foot-signout-order is not a runner row: Settings' presentation is the deferred ES module app/settings-ui.js, which the
+runner's Script check refuses; it was applied to the served file by hand, run once, and the file put back (byte-compared),
+and its unit mutant (BJJ_SETTINGS_UI_SOURCE) is killed too.
+
+**The survey.** 45 tracked files named the menu (`git grep`, the archive and the capture-generated
+forward/every-screen/manifest.json left out), all read and moved: 33 journeys, the DSL, the auth fixture, the screens
+recipes and inventory, the app's four sources, two units, two probe scripts, the capability table (25 rows), the mutant
+records, the Forward handle. Left as they are, named: source/quartz/components/scripts/authUI.inline.ts's
+comment ("account menu"; a frozen surface, D-01), the Forward catalog's own menu scenes (forward/shared/components-core.js,
+forward-components.spec.ts: a design mock with no parity gate, CLAUDE.md §6.8), the every-screen manifest (written by the
+next capture, which re-shoots the three renamed rows), and traps-neural.md's z-ladder instance (history).
+No deploy-gate row's title changed; `deploy_gate.mjs check --listed`: 64 rows, Playwright lists 64, set-equal.
+
+**Size** (clean served app dirs, check_payload_budget.py): eager gzip 398,769 → 397,962 B before the merges (−807; −1,081
+before the ruling's air and the fixes), 398,373 B after round 1, 398,523 B after round 2, 398,536 B on the sync with dev
+v1.408.4 (1,464 B under the action line). Deferred raw 595,879 B after round 1, +2,450 on dev's 593,429 (+2,399
+app/settings-ui.js, +51 app/reader.js: its pass asks the player, the index's crowd rule); 595,983 B on the sync, +2,425 on
+dev v1.408.4's 593,558 (+2,397 app/settings-ui.js, +28 app/reader.js: dev now carries the crowd rule itself). The ceiling
+stepped to measured use five times, each in its own commit (the orchestrator's go); 4,017 B remain of the owner's 600,000.
+
+**The sync with dev v1.408.4** (TOCR1, FLAKY1 and FLAKY2 together). By hand: the version (1.409.0 kept), this archive (both
+sides whole, under the one raise both carry), reader.src.js's column line taken from dev exactly (in range or `any`, and not
+`data-crowd`; this branch carried the same `data-crowd` read), budget_site.json and the build fingerprint taken from dev,
+then the ceiling stepped and the app rows re-seeded last. Both mutant files merged with both sides' rows. The meeting
+points on the merge's clean build (sidebar-foot, footer-feedback, toc-right, reader-index-band, reading-media-placement at
+390 and 280, winbar-states): 93 passed, 1 skipped by design (a computer's "Show article" pill at 390), 1 red, classified
+before any rerun. It was dev's new 280px pin, at its premise ("the shown player ends the band"): where the two branches
+meet, not an app fault. This branch's reader pass ends by asking the player, so the pass that counts the shown player also
+tells him to step aside, and the pass it asks for runs a frame later; read two frames after `layout()`, the premise saw the
+fade's band. It is now read straight after `layoutNow()`, the claim unchanged. Dev's original: red 3 of 3 at the premise on
+the merge, green 5 of 5 on the merge with crowd-reader applied (the ask is the whole cause). The read-at-once test: green
+10 of 10 on the merge and 5 of 5 with crowd-reader; index-crowd-late still red 10 of 10 at its claim; the file 24 passed.

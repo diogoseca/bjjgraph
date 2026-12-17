@@ -185,9 +185,10 @@ test('@curated A to B to signout: each account keeps its own lists, both receive
   await expect.poll(async () => (await fixture(page)).writes.filter((r: any) => r.user_id === B).length).toBeGreaterThan(0)
   await j.land('Mount Top')
   await j.decksSettled()
-  await j.openAccountMenu();
-  await expect(page.locator('[data-menu-email]')).toContainText(B + '@example.invalid')
-  await j.clickByMouse('[data-menu-logout]', 'real facade signout')
+  // SIDE2 (v1.409.0): the badge opens Settings on Account, which names the account inside the no-capture mark and signs out
+  await j.openAccount('the badge: Settings, Account')
+  await expect(page.locator('[data-settings-group="account"] .ph-no-capture')).toContainText(B + '@example.invalid')
+  await j.clickByMouse('[data-settings-group="account"] [data-account="signout"]', 'real facade signout')
   await waitOwner(page, null)
   await expect(page.locator('.ngAcctChip')).toContainText('Guest')
   expect(await names(page)).toEqual(['Guest practice'])

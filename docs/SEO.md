@@ -228,6 +228,18 @@ and `link` (a link in the wall's opening paragraph). `section_toggle`, `section_
 v1.404.0 only: since v1.405.0 the reader's tile that holds the edge's wall always shows and carries no ✕, so they cannot
 happen. No page text, address or account id. Pinned by `e2e/journeys/wall-events.spec.ts` and `tests/meter.test.mjs`.
 
+### Settings and the sidebar's foot (v1.409.0, SIDE2)
+
+| Event | When |
+|-------|------|
+| `neural_settings_opened` | Once per opening of Settings (`openSettings` in `app.src.jsx`), with `tab`: the group it opens on. `app` from the cog at the sidebar's foot, `account` from the badge, or `rolling` / `reading` from the reader's notice on a hidden part (its Settings button). And `from`, where it was opened (v1.409.0): `cog` or `account` (the badge: its avatar and its name) from the sidebar's foot, `reader` from the reader's notice, or `signout_failed` when a failed sign-out opens Account again by itself (no press: an opening nobody asked for) |
+| `neural_account_menu_opened` | **Ended in v1.409.0.** The badge's menu is gone; the badge opens Settings on Account, so a press on it is now `neural_settings_opened` with `tab: account`. Its `signed_in` property has no successor |
+
+A plain opening has said `tab: app` since v1.298.2 (General first; `flashcards` before it), and the cog's opening still
+does; `tab: account` is new in v1.409.0. Before it, the badge's presses were `neural_account_menu_opened` and the menu's
+Settings row a second `neural_settings_opened` with `tab: app`; a funnel across the change counts the badge by both. From v1.409.0 on,
+`from: account` reads the badge's presses apart, and `from: cog` the cog's; every opening carries a `from`.
+
 ### Cold-start funnel (v1.82.0)
 
 The first-visit path is measured by an OBSERVER of the `fx()` beat stream (`_cs*` in

@@ -25,7 +25,6 @@
   .ng-acctwrap{flex:none;display:flex;align-items:center;gap:8px;padding:8px 10px 12px;border-top:1px solid rgba(150,170,210,.1);background:rgba(15,17,30,.35);}
   .ngAcctChip{flex:1;min-width:0;min-height:54px;display:flex;align-items:center;gap:12px;padding:0 8px;border:0;border-radius:12px;background:transparent;color:inherit;font-family:"Plus Jakarta Sans",sans-serif;text-align:left;cursor:pointer;}
   .ngAcctChip:hover{background:rgba(255,255,255,.05);}
-  .ng-account-menu{position:absolute;right:0;bottom:calc(100% + 10px);width:236px;flex-direction:column;background:linear-gradient(180deg,rgba(26,30,52,.99),rgba(18,21,38,.99));border:1px solid rgba(130,150,190,.22);border-radius:14px;box-shadow:0 14px 44px rgba(0,0,0,.55);padding:5px;animation:ngCardIn .18s ease both;}
   .ngSignupCta{flex:none;min-height:34px;padding:0 14px;cursor:pointer;font:700 12px/1 "Plus Jakarta Sans",sans-serif;color:#dce4ff;background:rgba(110,140,255,.12);border:1px solid rgba(140,165,255,.36);border-radius:999px;}
   .ngSignupCta:hover{background:rgba(110,140,255,.22);}
   *{scrollbar-width:thin;scrollbar-color:rgba(120,150,210,.32) transparent;}
@@ -89,7 +88,7 @@
     <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"></circle><path d="m20 20-4.35-4.35"></path></svg>
   </button>
   <!-- YOU, ON THE MAP (v1.401.0, the owner's lab "medal" #11, #13, #26, #29, #30): the belted avatar in the map's bottom-left corner,
-       on the very spot of the drawer foot's own avatar (left 12, its disc's top 60 px up), and the play above it at the height of
+       on the very spot of the drawer foot's own avatar (left 12, its disc's top 96 px up since v1.409.0), and the play above it at the height of
        the foot's play. The avatar opens the drawer; the play opens Master the game (`openPlanSession("due")`). The box is the
        corner's seat: `data-map-foot` (v1.401.0) is the reading index's seam (it ended 12 px above it; since TOCR1 the index stands
        in the right margin, over the legend's seam, so it no longer meets this one); `data-crowd` hides both
@@ -168,14 +167,15 @@
     <div ref="{{ drillHeadRef }}" class="ng-pane-drillhead" style="display:none;padding:4px 24px 16px;border-bottom:1px solid rgba(150,170,210,.1);flex:none;"></div>
     <div ref="{{ drillListRef }}" style="display:none;flex:1;overflow-y:auto;padding:14px 24px 14px;flex-direction:column;gap:10px;"></div>
     <div ref="{{ drillFootRef }}" style="display:none;flex:none;padding:12px 24px 16px;border-top:1px solid rgba(150,170,210,.1);background:rgba(15,17,30,.55);flex-direction:column;gap:9px;"></div>
-    <!-- THE BADGE (owner U46 b, v1.242.0): inside the drawer. Its menu is short (renderAccountMenu); the stat row, the guest save
-         block and the feedback/legal foot that lived here moved into it. TWO TIERS (v1.401.0, the owner's lab "medal" #10, #12,
-         #29, #34): today's goal on top, a full-width slab ("n of 20 · reach today's goal", a stitched thread, the play) that opens
-         Master the game, so the drawer's own Master the game row is gone; and you, the drawer's last row: the belted avatar and
-         your name (the badge, which opens the menu), "Log in" or "Save" for a guest, and the cog (the same menu). The slab keeps
-         the old row's handles (`data-explore-stats`, `data-b="due"`): it IS that row, moved to the foot. -->
+    <!-- THE BADGE (owner U46 b, v1.242.0): inside the drawer. TWO TIERS (v1.401.0, the owner's lab "medal" #10, #12, #29, #34):
+         today's goal on top, a full-width slab ("n of 20 · reach today's goal", a stitched thread, the play) that opens Master the
+         game, so the drawer's own Master the game row is gone; and you, the drawer's last row: the belted avatar, your name and
+         what you know (the badge, which opens Settings on Account), "Log in" or "Save" for a guest, and the cog (Settings, on
+         General). Under it THE LAST LINE: Feedback, Terms, Privacy, GitHub ★ N (SIDE2, v1.409.0; the owner, 17 Dec: "the terms,
+         privacy, stars, and feedback should be a final line under the user card"). Its home is inside `.ng-you`, so the rules
+         that hide you on a short phone hide it too. The badge's menu (v1.94.0 to v1.408.x) is gone (app.src.jsx `_footPress`).
+         The slab keeps the old row's handles (`data-explore-stats`, `data-b="due"`): it IS that row, moved to the foot. -->
     <div ref="{{ accountRef }}" class="ng-acctwrap">
-      <div ref="{{ acctMenuRef }}" class="ng-account-menu" role="menu" aria-label="Account" style="display:none;pointer-events:auto;"></div>
       <div ref="{{ goalSlabRef }}" class="ng-goal" data-goal-slab="1" data-explore-stats="1">
         <button type="button" class="ng-goal-go ngStat" data-b="due" onClick="{{ openGoal }}" style="pointer-events:auto;">
           <span class="ng-goal-txt"><span class="ng-goal-line" data-goal-line="1"></span><span class="ng-goal-thr" aria-hidden="true"><i></i></span></span>
@@ -183,13 +183,14 @@
         </button>
       </div>
       <div class="ng-you" data-you-row="1">
-        <button ref="{{ acctChipRef }}" type="button" class="ngAcctChip" aria-haspopup="menu" aria-expanded="false" onClick="{{ toggleAccountMenu }}">
-          <span class="ng-you-av" data-you-av="foot" data-belt="white" data-stripes="0"><span class="ng-badge-av" aria-hidden="true">G</span></span><span class="ng-badge-who"><b>Guest</b></span>
+        <button ref="{{ acctChipRef }}" type="button" class="ngAcctChip" onClick="{{ openYou }}">
+          <span class="ng-you-av" data-you-av="foot" data-belt="white" data-stripes="0"><span class="ng-badge-av" aria-hidden="true">G</span></span><span class="ng-badge-who"><b>Guest</b><small data-you-known="1"></small></span>
         </button>
         <button ref="{{ acctCtaRef }}" type="button" class="ngSignupCta" data-badge-save="1" onClick="{{ openSignup }}" style="display:none;">Log in</button>
-        <button type="button" class="ng-you-cog" data-you-cog="1" aria-label="Account and settings" title="Account and settings" aria-haspopup="menu" aria-expanded="false" onClick="{{ toggleAccountMenu }}">
+        <button type="button" class="ng-you-cog" data-you-cog="1" aria-label="Settings" title="Settings" onClick="{{ openCog }}">
           <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"></path><circle cx="12" cy="12" r="3"></circle></svg>
         </button>
+        <div class="ng-last" data-last-line="1" onClick="{{ openLast }}"><button type="button" data-last="feedback">Feedback</button><button type="button" data-last="terms">Terms</button><button type="button" data-last="privacy">Privacy</button><a ref="{{ ghChipRef }}" data-gh-chip="1" href="https://github.com/diogoseca/bjjgraph" target="_blank" rel="noopener" aria-label="GitHub: star the project"><i>GitHub </i><span data-gh-label="1">★</span></a></div>
       </div>
     </div>
   </div>

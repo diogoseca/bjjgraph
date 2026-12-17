@@ -9,10 +9,11 @@ import { journey } from "../dsl"
  * +15 on its technique deck, and up to +15 on its seat by the share of the seat's dealt moves you know, under the one
  * 0.15 cap with the flashcards. The card's Works %, the dice and the Win % worker read the same figure; a No takes it
  * back. Gold: thin on a move you know, twice as thick once its deck's flashcards are learned too, on the card and on
- * the map. "Moves known N of M" sits under "Mastered N · X%" in the account menu.
+ * the map. "Moves known N of M" sits under "Mastered N · X%" in Settings' Account, which the badge opens, and the card at the
+ * sidebar's foot says "N moves" once N is above 0 (SIDE2, v1.409.0; the badge's menu held the line until then).
  *
  * THE NUMBERS ARE READ WHERE THEY ARE PAINTED, after the hand's values settle (`settled`, the predicate of
- * landing-deck-answers.spec.ts): the card's Works % text, the seat's Win % (`data-win-chance`), the menu line's text.
+ * landing-deck-answers.spec.ts): the card's Works % text, the seat's Win % (`data-win-chance`), Account's line and the card's.
  * The seat's flashcards are maxed in the seed (Mount|Top prep 5), so a Yes moves only the graded card's own deck and
  * every other card's Works % must stay EXACTLY where it was: the seat part is already at the cap. The Win % is
  * asserted as a direction only; `j.land` rigs `ai-skill` and `max-moves` (STAGE2D: three rigged boots of Mount Top read
@@ -129,17 +130,20 @@ const read = (page: Page) => page.evaluate(() => {
 })
 const by = (r: W, hk: string) => r.cards.find((c: W) => c.hk === hk)
 
-/** the account menu's line, as painted */
+/** Settings' Account line, as painted, and the card's figure at the sidebar's foot, which must agree (SIDE2, v1.409.0) */
 async function line(page: Page, j: ReturnType<typeof journey>) {
-  await j.openAccountMenu()
-  const t = await page.locator(".ng-account-menu [data-menu-moves]").innerText()
-  const under = await page.evaluate(() => { const m = document.querySelector(".ng-account-menu [data-menu-moves]")!; return m.previousElementSibling?.hasAttribute("data-menu-mastered") || false })
-  await page.evaluate(() => (window as W).__neural.closeAccountMenu())
+  await j.openAccount()
+  const t = await page.locator('[data-settings-group="account"] [data-account-moves] .ng-set-t').innerText()
+  const under = await page.evaluate(() => { const m = document.querySelector('[data-settings-group="account"] [data-account-moves]')!; return m.previousElementSibling?.hasAttribute("data-account-mastered") || false })
+  await page.evaluate(() => (window as W).__neural.closeModal())
+  const card = (await page.locator("[data-you-known]").textContent()) || ""
   await j.clickByMouse(".ng-explorer-close", "close the drawer")
   const m = t.match(/^Moves known (\d[\d,]*) of (\d[\d,]*)$/)
   expect(m, `the line reads "Moves known N of M": ${t}`).not.toBeNull()
   expect(under, "...directly under Mastered").toBe(true)
-  return { known: +m![1].replace(/,/g, ""), total: +m![2].replace(/,/g, "") }
+  const known = +m![1].replace(/,/g, ""), onCard = card.match(/(\d[\d,]*) moves?\b/)
+  expect(onCard ? +onCard[1].replace(/,/g, "") : 0, `the card at the foot says the same count, or nothing at 0: "${card}"`).toBe(known)
+  return { known, total: +m![2].replace(/,/g, "") }
 }
 
 /** A point on the card's title row that a real pointer reaches (§6.1) */

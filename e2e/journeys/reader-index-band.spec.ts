@@ -267,3 +267,52 @@ test("a section that arrives late: the index gains its row, the band still fits 
   const free = await band(page)
   expect({ fits: free.over <= 0, fade: free.fade }, "the control gone: the band runs to the rows' end again, no fade").toEqual({ fits: true, fade: null })
 })
+
+/**
+ * A CONTROL TOLD TO STEP ASIDE LEAVES THE BAND AT ONCE (SIDE2, v1.409.0). The map's player carries `data-map-foot`, and when a
+ * surface takes his corner he is told to step aside (`data-crowd`, `_paintMapYou`), which asks the reader for a pass; his fade
+ * (helmet.html: `visibility 0s .2s`) hides him only 0.2 s later. The band read the column by computed visibility alone, so the
+ * pass the toggle asked for still saw him, and a later pass moved the band: a write in a settled page (reading-media-placement
+ * .spec.ts at 390 went red on it, 12 of 15 runs, once the reader's pass asked the player). The column now drops a control that
+ * carries `data-crowd` at once. Claimed with a fixture that joins the foot's seam as the player does (the first test's
+ * pattern), told to step aside with a fade like his but 1 s long (his is 0.2 s: the longer one keeps a slow machine's two
+ * frames inside it): the pass the toggle asks for runs the band on, and a pass after the fade writes nothing. MUTANT (by hand, reader.js; the archive's v1.409.0): index-crowd, the 0.2 s back, red here.
+ */
+test("a control told to step aside leaves the band in the pass its toggle asks for, and a pass after its fade writes nothing", async ({ page }) => {
+  const j = journey(page)
+  await j.boot("/Positions/Side-Control/Bottom", { beforeNavigate: async () => { await page.route("**/static/neural/content/*.json", route => route.continue()) } })
+  await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
+  await expect(page.locator(".ng-reader-toc"), "premise: the index stands beside the grid").toBeVisible()
+  await j.readerLayoutSettled(); await j.advance(50)
+  const tall = await band(page)
+  const footTop = Math.round(tall.rows[tall.rows.length - 1][0] - 40)
+  await page.evaluate((footTop) => {
+    const a = (window as any).__neural, wrap = a.wrapRef.current as HTMLElement, wr = wrap.getBoundingClientRect(), t = a._readerTocEl.getBoundingClientRect()
+    const d = document.createElement("div"); d.id = "rib-crowd"; d.setAttribute("data-map-foot", "")
+    Object.assign(d.style, { position: "absolute", left: t.left - wr.left + "px", top: footTop - wr.top + "px", width: "120px", height: "36px", pointerEvents: "none", transition: "visibility 0s 1s" })
+    wrap.appendChild(d); a._reader.layout()
+  }, footTop)
+  await j.readerLayoutSettled(); await j.advance(50)
+  expect((await band(page)).bottom, "premise: the band ends 12px over the control").toBeCloseTo(footTop - 12, 0)
+  // told to step aside, as `_paintMapYou` tells the player: the attribute, his fade starting, and a pass asked for
+  const first = await page.evaluate(async () => {
+    const a = (window as any).__neural, d = document.getElementById("rib-crowd")!, t0 = performance.now()
+    d.setAttribute("data-crowd", ""); d.style.visibility = "hidden"; a._reader.layout()
+    await new Promise(requestAnimationFrame); await new Promise(requestAnimationFrame)
+    return { bottom: a._readerTocEl.getBoundingClientRect().bottom, seen: getComputedStyle(d).visibility, ms: performance.now() - t0 }
+  })
+  expect([first.seen, first.ms < 1000], `premise: the pass ran inside the fade, the control still visible ${JSON.stringify(first)}`).toEqual(["visible", true])
+  expect(first.bottom, `the pass its toggle asks for runs the band on to the rows' end ${JSON.stringify(first)}`).toBeCloseTo(tall.bottom, 0)
+  await page.waitForTimeout(1200)
+  const after = await page.evaluate(async () => {
+    const a = (window as any).__neural, toc = a._readerTocEl as HTMLElement, set = CSSStyleDeclaration.prototype.setProperty
+    let sets = 0, calls = 0; const now = a._reader.layoutNow
+    a._reader.layoutNow = function () { calls++; return now.call(this) }
+    CSSStyleDeclaration.prototype.setProperty = function (this: CSSStyleDeclaration, ...args: Parameters<typeof set>) { if (this === toc.style) sets++; return set.apply(this, args) }
+    try { a._reader.layout(); await new Promise(requestAnimationFrame); await new Promise(requestAnimationFrame) }
+    finally { CSSStyleDeclaration.prototype.setProperty = set; a._reader.layoutNow = now }
+    return { calls, sets, seen: getComputedStyle(document.getElementById("rib-crowd")!).visibility }
+  })
+  expect([after.calls, after.seen], "premise: one pass, after the fade").toEqual([1, "hidden"])
+  expect(after.sets, "a pass after the fade writes nothing on the index").toBe(0)
+})
