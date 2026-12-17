@@ -28105,6 +28105,13 @@ names the foot, the player or the menu, not every spec whose geometry the foot m
 3. master-list, 1440x900, "which ends at the screen's bottom, the slab and the you row": a literal 130 px for the foot; the
    bound now follows `--ng-you-pb` (130 + pb - 12), as tight as before (146 of 166).
 
+**The second e2e-full (1b9846ba8) went red once, from that fix:** reading-media-placement 390, "…without fixed overlap or
+resize loops", one write in a settled pass. The reader's pass now asks the player, so `data-crowd` toggles inside it; the
+index read its foot's controls (`[data-map-foot]`) by computed `visibility`, which helmet.html's fade hides 0.2 s after the
+attribute, so that pass still saw him and a later one moved the band. It now drops a `data-crowd` control at once. 15 runs
+each, no retries: that build 12 red, dev ba131c470 8 red (the same write; FLAKY1's), the fix 0. Mutant index-crowd leaves
+that case green on the merged tree (5 of 5), so reader-index-band pins it with a fixture. Dev v1.405.0 and v1.408.0 merged in.
+
 **Mutants** (tests/artifacts/neural_app_mutants.mjs, each against a green baseline of the same spec and grep):
 
 | mutant | what it does | spec, test | red at |
@@ -28128,9 +28135,10 @@ names the foot, the player or the menu, not every spec whose geometry the foot m
 | list-room | the list makes no room above a row's menu | lists-menu, a long list's last row (390x631) | "the menu covers no card of the hand" |
 | crowd-reader | the reader's layout pass no longer asks the player (by hand) | card-section, 1024x768 | "every point of Previous's target is Previous's" |
 | crowd-dock + crowd-reader | neither the dock's frame nor the reader's pass asks (by hand) | history-replay, the dock's own frame | "in the dock's own frame: the player stepped aside" |
+| index-crowd | the index reads a crowded control by its visibility alone, 0.2 s late (by hand) | reader-index-band, a control told to step aside | "the pass its toggle asks for runs the band on" |
 
-Eighteen of nineteen killed at their claims, each against a green unmutated baseline of the same spec and grep (the runner's
-receipt for its sixteen rows, all run together on the final bundle: restored true; gh-at-boot retargeted to
+Nineteen of twenty killed at their claims, each against a green unmutated baseline of the same spec and grep (the runner's
+receipt for its fifteen rows, all run together on the merged bundle: restored true; gh-at-boot retargeted to
 `updateAccountUI`'s new end). The one survivor is crowd-dock ALONE, since the CI fixes: the reader's layout pass asks the
 player too, so with either call removed the other decides within the test's two frames (crowd-reader alone also leaves
 that test green); removed together they turn it red. Two guards for one claim, pinned as a pair; the runner row became a
@@ -28152,7 +28160,7 @@ forward-components.spec.ts: a design mock with no parity gate, CLAUDE.md §6.8),
 next capture, which re-shoots the three renamed rows), and traps-neural.md's z-ladder instance (history).
 No deploy-gate row's title changed; `deploy_gate.mjs check --listed`: 64 rows, Playwright lists 64, set-equal.
 
-**Size** (clean served app dirs, check_payload_budget.py): eager gzip 398,769 → 397,962 B (−807; it was −1,081 before
-the ruling's air, the crowd's arrival rule, the reader's four fixes and the CI fixes, +274 B gzip between them). Deferred raw 593,022 → 595,150 B (+2,109
-app/settings-ui.js, +19 app/reader.js for its pass asking the player), the ceiling stepped to measured use twice, each in
-its own commit (the orchestrator's go); 4,850 B remain of the owner's 600,000.
+**Size** (clean served app dirs, check_payload_budget.py): eager gzip 398,769 → 397,962 B before the merges (−807; −1,081
+before the ruling's air and the fixes), 398,218 B merged with dev v1.408.0. Deferred raw, merged: 595,589 B, +2,160 on dev's
+593,429 (+2,109 app/settings-ui.js, +51 app/reader.js: its pass asks the player, the index's crowd rule), the ceiling stepped
+to measured use three times, each in its own commit (the orchestrator's go); 4,411 B remain of the owner's 600,000.

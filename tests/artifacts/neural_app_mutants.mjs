@@ -536,6 +536,9 @@ const controls = [
     'the menu covers no card of the hand'],
   // crowd-reader (the reader's pass not asking the player) is applied BY HAND: reader.js is its own artifact, which this runner
   // does not serve mutated; card-section 1024x768 red at "every point of Previous's target is Previous's" (the archive's v1.409.0)
+  // index-crowd (the reading index reads a `data-crowd` control by its visibility alone, 0.2 s late) is BY HAND too, for the same
+  // reason: reader-index-band red at "the pass its toggle asks for runs the band on". It leaves reading-media-placement's 390
+  // case, where CI found it, green on the merged tree (5 of 5), so that case is not its pin.
 ]
 const only = process.env.NEURAL_MUTANT_ONLY ? new RegExp(process.env.NEURAL_MUTANT_ONLY) : null
 const hash = bytes => createHash('sha256').update(bytes).digest('hex')
