@@ -183,7 +183,9 @@ const mutants = [
   // FLAKY1 (v1.408.3): the 0.2 s delay put back: the index counts a player told to step aside (`data-crowd`) until his fade hides him,
   // so the band is written late, at the next pass after the fade. A PARTIAL kill by nature (one run here, no repeat): red at 390 in 15
   // of 20 runs measured, because when the fade ends before the settle's last layout pass that pass corrects the band. Never at 1366.
-  ['index-crowd-late', seam, '390px the current card sits in the game\'s stage', s => replace(s, ' && !el.hasAttribute("data-crowd") ? [r[edge] + gap] : [];', ' ? [r[edge] + gap] : [];')],
+  // INTEG3 (v1.408.4): with TOCR1's index on the right the player stands over its column only under 284px, so the 390 case can no
+  // longer reach the read (0 of 10). Retargeted to the 280px case, which drives the toggle itself: red 10 of 10, at its claim.
+  ['index-crowd-late', seam, '280px the reading index lets a player told to step aside go', s => replace(s, ' && !el.hasAttribute("data-crowd") ? [r[edge] + gap] : [];', ' ? [r[edge] + gap] : [];')],
   ['chrome-hook-ignored', sections, 'optional chrome frame', s => replace(s, 'typeof a.readerChromeFrame === "function"', 'false')],
   ['chrome-node-band-lost', sections, 'optional chrome frame', s => replace(s, 'let y = band + Math.max(headHeight, step) + (chrome?.offset || 0);', 'let y = Math.max(headHeight, step) + (chrome?.offset || 0);')],
   ['chrome-bottom-reserve-ignored', sections, 'optional chrome frame', s => replace(s, 'chrome?.bottomReserve ??', 'undefined ??')],

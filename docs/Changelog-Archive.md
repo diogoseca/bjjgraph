@@ -28242,3 +28242,25 @@ A competing wake is now a named red (the premise, or the wakers that grew), neve
 - The forced fade, re-run against the fixed case: red 3 of 3 at "the map sleeps with the name still up".
 
 None was left unkilled; the spec's header records all of it. Payload unchanged: eager gzip 399,040 B, deferred 593,429 B.
+
+## v1.408.4 (integration) — INTEG3: TOCR1, FLAKY1 and FLAKY2 on one branch from dev v1.408.1; FLAKY1's read pinned at 280 px once the index stands on the right (the orchestrator's brief and ruling, 17 Dec 2026)
+
+**What the combination changed for FLAKY1.** The reader's index band reads every `[data-map-foot]` box over its column. FLAKY1 (v1.408.3) made a control told to step aside (`data-crowd`: only the map's player gets it, `_paintMapYou`) leave that column at once. TOCR1 (v1.408.2) moved the index into the right margin. Its column is now `W-224` to `W-24`, because `_paneLayout` makes the free area end at the window's edge, drawer open or shut. The player stands at x 12 to 60.
+- Measured at 390x844 on the combination: the index's column starts at 166 px. The player never falls in it (20 of 20 runs), and the band's foot is the legend's box (x 272 to 376).
+- With the read reverted (the mutant `index-crowd-late`, rebuilt and served): a probe stayed green 5 of 5 plain and 5 of 5 with the late arrival forced, and the 390 case 10 of 10. It is a non-kill there.
+- The read is reached only under 284 px wide. There the index is hidden but its band is still laid out, and the player's top (H-111) is over the legend's (H-52), so he ends the band.
+
+**The pin (the orchestrator's option (a)).** A new case in `reading-media-placement.spec.ts` at 280x653, a Galaxy Fold's cover screen.
+- It drives the toggle itself: it shows the player, lays out (the band ends over him: 118/412 px), then calls the app's own `_paintMapYou`. That finds the corner taken, tells him to step aside and asks for the layout.
+- That pass must write the band his fade leaves (118/471 px).
+- Proof: green 10 of 10 on the combination; with the read reverted, red 10 of 10 at its claim.
+- `index-crowd-late` is retargeted to it in `tests/artifacts/article_sections_mutants.mjs`. The 390 non-kill is in the spec's header.
+
+**Merges.** The conflicts and how each was resolved are in the PR. The reader's one shared line keeps TOCR1's `any` and FLAKY1's `data-crowd` read.
+
+**Ceilings, each in its own commit.**
+- The archive's ceiling: +50,000 (D-316).
+- The deferred ceiling: 593,601 -> 593,558 B, the combination's measured use. `reader.js` is 54,143 B: TOCR1's 54,186 B, less the link fix's 75 B, plus FLAKY1's 32 B.
+- Eager gzip: 399,056 B, 944 B under the owner's 400,000 B.
+
+**Four local reds, environment.** `article-order:79` and `article-sections:54` (Mount, Mount/Top, Mount/Bottom) failed on this worktree's site build of 5 Dec, which predates the link fix's templates: the "Often confused with" line is still raw wikilink text there. Dev's own tree (dev's bundle and dev's two specs) fails the same four ways on the same site. CI builds the site fresh.
