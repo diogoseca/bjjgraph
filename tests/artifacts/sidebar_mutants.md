@@ -93,15 +93,15 @@ App (one named spec per mutant, rebuilt each time, the named test only; ran-coun
 | R8 the suppressor's threshold drops to 6 px (a 10 px wobble eaten) | KILLED | "the left swipe's guards…" |
 | R9 P1: the closing tap reaches the tap router | KILLED | sidebar.spec "the tap on the exposed strip that closes the drawer does only that" |
 | R10 the amber dot never shows | KILLED | sidebar.spec "the closed drawer's icon wears an amber dot…" |
-| R11 the badge menu takes no focus on open | KILLED | sidebar.spec "keyboard: Tab reaches the badge, Enter opens its menu with focus inside it…" |
-| R12 the badge menu has no arrow keys | KILLED | "keyboard: …" |
-| R13 Account preferences opens Settings' first tab | KILLED | account-menu.spec "signed in with legacy progress…" |
+| R11 the badge menu takes no focus on open (the menu went in v1.409.0, SIDE2; the keyboard walk is the foot's now) | KILLED | sidebar.spec "keyboard: Tab reaches the badge, Enter opens its menu with focus inside it…" |
+| R12 the badge menu has no arrow keys (retired with the menu, v1.409.0) | KILLED | "keyboard: …" |
+| R13 Account preferences opens Settings' first tab | KILLED | account-menu.spec "signed in with legacy progress…" (retired with the menu in v1.409.0, SIDE2: the badge opens Settings' Account itself, sidebar-foot.spec.ts) |
 | R14 Explore's fold written to memory only (no `set`) | SURVIVED | — any later save carries the in-memory settings map, so the mutant changes nothing a reload can see: not a claim. R14b is. |
 | R14b Explore's fold left out of the saved blob | KILLED | sidebar.spec "Explore's fold survives a reload" |
 | R15 the day's rolls are not saved (`rollDays` out of the blob) | KILLED | sidebar.spec "the badge shows today's cards and rolls… survive a reload" |
 | R16 M10: the Practice tail rewritten on every repaint | KILLED | sidebar.spec "a repaint between pressing Practice and releasing it does not swallow the press" |
 | R17 P2: the study head's Back is a span again | KILLED | sidebar.spec "Practice, Path and Last rolls open their views…" |
-| R18 M5: the star count re-fetched on every menu render | KILLED | account-menu.spec "rows open the real surfaces" (nine renders, one request) |
+| R18 M5: the star count re-fetched on every menu render | KILLED | account-menu.spec "rows open the real surfaces" (nine renders, one request); since v1.409.0 (SIDE2) footer-feedback.spec.ts's star claim (asked when the sidebar opens, once a page; mutant gh-at-boot) |
 | R19 M6: the reader reserves no room for the share cue | KILLED | defending-landing.spec "D-433: at 390x631…" |
 | R20 the phone share cue back in the chip's old seat (bottom 28), against land-layers | SURVIVED | — the dock clears the cue wherever it sits; the seat is dev's, restored, and not a claim |
 | R20b the same, against layer-dock-centre's phone claim, ×6 | SURVIVED | — 6/6 green: with the same-task layout the seat cannot collide |

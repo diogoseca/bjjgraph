@@ -227,6 +227,17 @@ which the edge writes on its wall; null when not a whole number), and `variant: 
 edge's wall, `section_toggle` (its ✕), `section_undo` and `section_settings` (the hidden message's Undo and Settings). No
 page text, address or account id. Pinned by `e2e/journeys/wall-events.spec.ts` and `tests/meter.test.mjs`.
 
+### Settings and the sidebar's foot (v1.409.0, SIDE2)
+
+| Event | When |
+|-------|------|
+| `neural_settings_opened` | Once per opening of Settings (`openSettings` in `app.src.jsx`), with `tab`: the group it opens on. `app` from the cog at the sidebar's foot, `account` from the badge, or `rolling` / `reading` from the reader's notice on a hidden part (its Settings button) |
+| `neural_account_menu_opened` | **Ended in v1.409.0.** The badge's menu is gone; the badge opens Settings on Account, so a press on it is now `neural_settings_opened` with `tab: account`. Its `signed_in` property has no successor |
+
+A plain opening has said `tab: app` since v1.298.2 (General first; `flashcards` before it), and the cog's opening still
+does; `tab: account` is new in v1.409.0. Before it, the badge's presses were `neural_account_menu_opened` and the menu's
+Settings row a second `neural_settings_opened` with `tab: app`; a funnel across the change counts the badge by both.
+
 ### Cold-start funnel (v1.82.0)
 
 The first-visit path is measured by an OBSERVER of the `fx()` beat stream (`_cs*` in

@@ -44,8 +44,8 @@ test("@curated v1.255.2: Continue with Google writes the sign-in intent its SIGN
   await page.setViewportSize({ width: 1440, height: 900 })
   const j = await boot(page)
   await j.clickByMouse(".ng-logo", "the drawer button")
-  await j.clickByMouse(".ngAcctChip", "the badge")
-  await j.clickByMouse("[data-menu-login]", "Log in")
+  await j.openAccount("the badge: Settings, Account")
+  await j.clickByMouse('[data-settings-group="account"] [data-account="login"]', "Log in")
   await page.evaluate(() => {
     const b = [...document.querySelectorAll("button")].find(x => /Continue with Google/.test(x.textContent || ""))
     if (!b) throw Error("no Google button"); b.setAttribute("data-spec-google", "")
@@ -59,8 +59,8 @@ test("@curated v1.255.2: Continue with Google writes the sign-in intent its SIGN
 
 async function openLogin(page: Page, j: ReturnType<typeof journey>) {
   await j.clickByMouse(".ng-logo", "the drawer button")
-  await j.clickByMouse(".ngAcctChip", "the badge")
-  await j.clickByMouse("[data-menu-login]", "Log in")
+  await j.openAccount("the badge: Settings, Account")   // SIDE2 (v1.409.0): the badge's menu until then
+  await j.clickByMouse('[data-settings-group="account"] [data-account="login"]', "Log in")
 }
 // the sign-in sheet's own buttons (v1.401.0: the drawer's foot has a guest's "Log in" too, the owner's lab "medal" #10, so a
 // button found by its words alone, document-wide, was that one; until then the sheet's was the page's only "Log in")

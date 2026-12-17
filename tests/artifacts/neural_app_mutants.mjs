@@ -439,6 +439,41 @@ const controls = [
   ['practice-append-undrawn-bare', 'gameplan-learning-loop.spec.ts', 'a deck shown and left, then owed',
     [["practiceToday().done!==t.started,a=(n?n.due", "practiceToday().done!==t.started;if(o&&!t.goal)return;let a=(n?n.due"]],
     'the session holds the plan'],
+  // SIDE2 (v1.409.0, 17 Dec 2026; the owner: "settings make no sense, it should go straight to settings"): the badge's menu is gone,
+  // the cog opens Settings on General, the badge on Account, the card says what you know, a last line holds Feedback · Terms ·
+  // Privacy · GitHub. One row per new claim (the brief's six, two of them in halves) and two for what the prototype left out.
+  // foot-signout-order is not here: Settings' presentation is the deferred ES module app/settings-ui.js, which this runner's
+  // Script check refuses; its unit (tests/settings_presentation.test.mjs, BJJ_SETTINGS_UI_SOURCE) and a one-off e2e run kill it.
+  ['foot-tabs', 'sidebar-foot.spec.ts', 'the checklist, guest, 1440x900 by mouse',
+    [['openYou:t=>this._footPress(t,"account"),openCog:t=>this._footPress(t)', 'openYou:t=>this._footPress(t),openCog:t=>this._footPress(t,"account")']],
+    'the cog opened General'],
+  ['foot-tabs-badge', 'sidebar-foot.spec.ts', 'the checklist, guest, 1440x900 by mouse',
+    [['openYou:t=>this._footPress(t,"account")', 'openYou:t=>this._footPress(t)']], 'the badge opened Account'],
+  // the card reads N alone; Account's "of M" walks every seat of the ruleset, and only Account may ask for it
+  ['foot-total', 'sidebar-foot.spec.ts', 'the card counts what you know without the corpus total',
+    [['s=this._movesKnown(),i=!!this._progressStorageError', 's=this._movesKnownLine()?.known,i=!!this._progressStorageError']], 'no corpus walk'],
+  ['gh-at-boot', 'footer-feedback.spec.ts', 'the GitHub link paints a day-cached star count',
+    [['this._paintYou(),this.renderSettings()}_addressMarkup', 'this._paintYou(),this.renderSettings(),this._refreshGhChip()}_addressMarkup']],
+    'no request before the sidebar opens'],
+  // focus goes back to the opener after a KEY press only (`_modalBack`, set when the click's detail is 0): kept after a tap too,
+  // then never handed back
+  ['foot-focus', 'sidebar.spec.ts', 'a finger on the badge opens Settings on Account',
+    [['_footPress(t,e){this._modalBack=t.detail?null:t.currentTarget,', '_footPress(t,e){this._modalBack=t.currentTarget,']],
+    "a tap's Settings hands no focus back to the badge"],
+  ['foot-focus-key', 'sidebar.spec.ts', 'keyboard: Tab walks the foot in reading order',
+    [['this._modalBack?.focus({preventScroll:!0}),this._modalBack=null}closeModalIfOpen', 'this._modalBack=null}closeModalIfOpen']],
+    'focus is back on the cog'],
+  // the foot grew 24 px under the card for the last line (`--ng-you-pb` 12 -> 36); the map's player must follow it, not keep 12
+  ['foot-pb', 'belt-avatar.spec.ts', 'the player opens the sidebar: on the foot avatar', [], 'on the very spot of the foot',
+    [['bottom:calc(var(--ng-you-pb) - 8px);width:var(--ng-you-row)', 'bottom:calc(12px - 8px);width:var(--ng-you-row)']]],
+  // ruling 5: a seat whose hand cannot be dealt is unknown, never 0 (both guards, the card's count and Account's total)
+  ['foot-false-zero', 'sidebar-foot.spec.ts', 'a known seat whose hand fails to deal',
+    [['if(!o)return null;for(let a of o)n.has(a)&&s++', 'if(!o)continue;for(let a of o)n.has(a)&&s++'], ['if(!n)return null;e[this._giMode]=i}', 'e[this._giMode]=i}']],
+    'no moves row'],
+  // ruling 5: a gi / no-gi flip in Settings with the drawer open repaints the card at once (`setGiMode` -> `_paintKnown`)
+  ['foot-gi-repaint', 'sidebar-foot.spec.ts', 'the flip, made in Settings over the open drawer',
+    [['this._refreshHistoryRows(),this._paintKnown();let s=this.explorerListRef', 'this._refreshHistoryRows();let s=this.explorerListRef']],
+    "the card counts no-gi"],
 ]
 const only = process.env.NEURAL_MUTANT_ONLY ? new RegExp(process.env.NEURAL_MUTANT_ONLY) : null
 const hash = bytes => createHash('sha256').update(bytes).digest('hex')

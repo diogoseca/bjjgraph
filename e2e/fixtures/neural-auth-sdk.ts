@@ -127,7 +127,7 @@ export async function waitNeuralAuthOwner(page: Page, id: string | null) {
   await expect(page.locator('#neural-progress-recovery')).toHaveCount(0)
 }
 
-// A real in-page sign-in goes through the facade (account menu -> signIn / Google), which loads
+// A real in-page sign-in goes through the facade (Settings' Account or the badge's link -> signIn / Google), which loads
 // the SDK first. Since QREV7 M1 a guest boot creates no client, so an SDK event fired with no
 // client has no listener: initialise through the REAL facade, exactly as signIn does, then emit.
 export async function signInNeuralAuthSDK(page: Page, id: string, profile?: { email?: string, name?: string | null }) {

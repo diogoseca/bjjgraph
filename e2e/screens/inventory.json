@@ -1872,13 +1872,13 @@
    "id": "settings-loading",
    "area": "Settings",
    "name": "Settings while its deferred module loads",
-   "reach": "Badge › Settings (first open of the tab).",
+   "reach": "Drawer › the cog at its foot (first open of the tab).",
    "needs": "settings-ui.js not cached.",
    "drawnBy": "app.src.jsx:_renderSettingsLoadState",
    "openers": [
     "app.src.jsx:openSettings",
     "app.src.jsx:renderSettings",
-    "[data-menu-settings]",
+    "[data-you-cog] (_footPress)",
     "app.src.jsx:openModal",
     "z90-99@xdc-template.html:72"
    ],
@@ -1892,13 +1892,13 @@
    "id": "settings-error",
    "area": "Settings",
    "name": "Settings failed to load, with Retry",
-   "reach": "Badge › Settings with the module fetch failing.",
+   "reach": "Drawer › the cog at its foot with the module fetch failing.",
    "needs": "settings-ui.js fetch fails.",
    "drawnBy": "app.src.jsx:_renderSettingsLoadState",
    "openers": [
     "app.src.jsx:openSettings",
     "app.src.jsx:renderSettings",
-    "[data-menu-settings]",
+    "[data-you-cog] (_footPress)",
     "app.src.jsx:openModal",
     "z90-99@xdc-template.html:72"
    ],
@@ -1912,13 +1912,13 @@
    "id": "settings-general",
    "area": "Settings",
    "name": "Settings › General",
-   "reach": "Badge › Settings, scroll or pick 'General' in the section rail.",
+   "reach": "Drawer › the cog at its foot, scroll or pick 'General' in the section rail.",
    "needs": "None.",
    "drawnBy": "settings-ui.src.js:renderSettings",
    "openers": [
     "app.src.jsx:openSettings",
     "app.src.jsx:renderSettings",
-    "[data-menu-settings]",
+    "[data-you-cog] (_footPress)",
     "app.src.jsx:openModal",
     "z90-99@xdc-template.html:72"
    ],
@@ -1932,13 +1932,13 @@
    "id": "settings-practice",
    "area": "Settings",
    "name": "Settings › Practice",
-   "reach": "Badge › Settings, scroll or pick 'Practice' in the section rail.",
+   "reach": "Drawer › the cog at its foot, scroll or pick 'Practice' in the section rail.",
    "needs": "None.",
    "drawnBy": "settings-ui.src.js:renderSettings",
    "openers": [
     "app.src.jsx:openSettings",
     "app.src.jsx:renderSettings",
-    "[data-menu-settings]",
+    "[data-you-cog] (_footPress)",
     "app.src.jsx:openModal",
     "z90-99@xdc-template.html:72"
    ],
@@ -1952,13 +1952,13 @@
    "id": "settings-rolling",
    "area": "Settings",
    "name": "Settings › Rolling",
-   "reach": "Badge › Settings, scroll or pick 'Rolling' in the section rail.",
+   "reach": "Drawer › the cog at its foot, scroll or pick 'Rolling' in the section rail.",
    "needs": "None.",
    "drawnBy": "settings-ui.src.js:renderSettings",
    "openers": [
     "app.src.jsx:openSettings",
     "app.src.jsx:renderSettings",
-    "[data-menu-settings]",
+    "[data-you-cog] (_footPress)",
     "app.src.jsx:openModal",
     "z90-99@xdc-template.html:72"
    ],
@@ -1972,13 +1972,13 @@
    "id": "settings-articles",
    "area": "Settings",
    "name": "Settings › Articles",
-   "reach": "Badge › Settings, scroll or pick 'Articles' in the section rail.",
+   "reach": "Drawer › the cog at its foot, scroll or pick 'Articles' in the section rail.",
    "needs": "None.",
    "drawnBy": "settings-ui.src.js:renderSettings",
    "openers": [
     "app.src.jsx:openSettings",
     "app.src.jsx:renderSettings",
-    "[data-menu-settings]",
+    "[data-you-cog] (_footPress)",
     "app.src.jsx:openModal",
     "z90-99@xdc-template.html:72"
    ],
@@ -1992,13 +1992,13 @@
    "id": "settings-your-odds",
    "area": "Settings",
    "name": "Settings › Your odds (modifiers)",
-   "reach": "Badge › Settings, scroll or pick 'Your odds (modifiers)' in the section rail.",
+   "reach": "Drawer › the cog at its foot, scroll or pick 'Your odds (modifiers)' in the section rail.",
    "needs": "None.",
    "drawnBy": "app.src.jsx:buildModifiers",
    "openers": [
     "app.src.jsx:openSettings",
     "app.src.jsx:renderSettings",
-    "[data-menu-settings]",
+    "[data-you-cog] (_footPress)",
     "app.src.jsx:openModal",
     "z90-99@xdc-template.html:72"
    ],
@@ -2012,13 +2012,13 @@
    "id": "settings-email-signed-in",
    "area": "Settings",
    "name": "Settings › Email (training-day digest)",
-   "reach": "Badge › Settings, scroll or pick 'Email (training-day digest)' in the section rail.",
+   "reach": "Drawer › the cog at its foot, scroll or pick 'Email (training-day digest)' in the section rail.",
    "needs": "Signed in AND stored emailDigest true.",
    "drawnBy": "settings-ui.src.js:renderSettings",
    "openers": [
     "app.src.jsx:openSettings",
     "app.src.jsx:renderSettings",
-    "[data-menu-settings]",
+    "[data-you-cog] (_footPress)",
     "app.src.jsx:openModal",
     "z90-99@xdc-template.html:72"
    ],
@@ -2048,13 +2048,13 @@
    "id": "settings-keyboard",
    "area": "Settings",
    "name": "Settings › Keyboard",
-   "reach": "Badge › Settings, scroll or pick 'Keyboard' in the section rail.",
+   "reach": "Drawer › the cog at its foot, scroll or pick 'Keyboard' in the section rail.",
    "needs": "None.",
    "drawnBy": "settings-ui.src.js:renderSettings",
    "openers": [
     "app.src.jsx:openSettings",
     "app.src.jsx:renderSettings",
-    "[data-menu-settings]",
+    "[data-you-cog] (_footPress)",
     "app.src.jsx:openModal",
     "z90-99@xdc-template.html:72"
    ],
@@ -2152,12 +2152,12 @@
    "id": "auth-create",
    "area": "Account and sign-in",
    "name": "Sign-in modal, create mode: 'Create your account' (email, password, Continue with Google)",
-   "reach": "Drawer › badge › Create account, or the badge's Save, or a save line's Save.",
+   "reach": "Drawer › badge (Settings › Account) › Create account, or the badge's Save, or a save line's Save.",
    "needs": "Signed out.",
    "drawnBy": "app.src.jsx:renderAuth",
    "openers": [
     "app.src.jsx:openAuth",
-    "[data-menu-create]",
+    "[data-account=\"create\"] in Settings › Account",
     "[data-badge-save] (openSignup)",
     "[data-save-line-save]",
     "app.src.jsx:openModal",
@@ -2173,12 +2173,12 @@
    "id": "auth-login",
    "area": "Account and sign-in",
    "name": "Sign-in modal, log-in mode: 'Welcome back'",
-   "reach": "Drawer › badge › Log in (or the .sw switch link).",
+   "reach": "Drawer › badge (Settings › Account) › Log in (or the .sw switch link).",
    "needs": "Signed out.",
    "drawnBy": "app.src.jsx:renderAuth",
    "openers": [
     "app.src.jsx:openAuth",
-    "[data-menu-login]",
+    "[data-account=\"login\"] in Settings › Account",
     "app.src.jsx:openModal",
     "z90-99@xdc-template.html:72"
    ],
@@ -2905,12 +2905,12 @@
    "id": "flash-browser-mastered",
    "area": "Progress",
    "name": "Flash browser 'Mastered' list (modal) with rows that open a deck",
-   "reach": "Drawer › badge › Mastered N · P%.",
+   "reach": "Drawer › badge (Settings › Account) › Mastered N · P%: Show them.",
    "needs": "Mastered decks for a populated list; empty text 'Nothing here yet — drill some cards to fill this list.'",
    "drawnBy": "app.src.jsx:renderFlashBrowser",
    "openers": [
     "app.src.jsx:openFlashBrowser",
-    "[data-menu-mastered]",
+    "[data-account=\"mastered\"] in Settings › Account",
     "app.src.jsx:openModal",
     "z90-99@xdc-template.html:72"
    ],
@@ -3020,71 +3020,71 @@
    "marker": "section[data-game-study-controls]"
   },
   {
-   "id": "account-menu-guest",
+   "id": "settings-account-guest",
    "area": "Menus and dialogs",
-   "name": "Account menu, guest: Create account, Log in, Mastered N · P%, Moves known, Settings, Feedback, Terms/Privacy/GitHub",
+   "name": "Settings › Account, guest: Guest, Create account and Log in, Mastered N · P% with Show them, Moves known N of M",
    "reach": "Open the drawer, press the badge.",
    "needs": "Signed out.",
-   "drawnBy": "app.src.jsx:renderAccountMenu",
+   "drawnBy": "settings-ui.src.js:renderSettings",
    "openers": [
-    "app.src.jsx:openAccountMenu",
-    "toggleAccountMenu (.ngAcctChip)",
-    "z90-99@app.src.jsx:9608",
-    "role=menu@xdc-template.html:160"
+    "app.src.jsx:openSettings",
+    ".ngAcctChip (_footPress, 'account')",
+    "app.src.jsx:openModal",
+    "z90-99@xdc-template.html:72"
    ],
    "route": "visible",
    "routeNote": "",
    "viewport": "both",
-   "notes": "Outside tap (capture-phase) and Esc close it; never touches the pause latch.",
-   "marker": ".ng-account-menu[data-open] [data-menu-create]"
+   "notes": ".ngAcctChip opens Settings on Account (SIDE2, v1.409.0; until then the badge's own menu, row account-menu-guest).",
+   "marker": "[data-settings-card] [data-settings-group=\"account\"] [data-account=\"create\"]"
   },
   {
-   "id": "account-menu-signed-in",
+   "id": "settings-account-signed-in",
    "area": "Menus and dialogs",
-   "name": "Account menu, signed in: address and Sign out, plus the common rows",
+   "name": "Settings › Account, signed in: the address (inside ph-no-capture) and Sign out, plus the rows above",
    "reach": "Sign in, open the drawer, press the badge.",
    "needs": "Signed in.",
-   "drawnBy": "app.src.jsx:renderAccountMenu",
+   "drawnBy": "settings-ui.src.js:renderSettings",
    "openers": [
-    "app.src.jsx:openAccountMenu",
-    "toggleAccountMenu (.ngAcctChip)",
-    "z90-99@app.src.jsx:9608",
-    "role=menu@xdc-template.html:160"
+    "app.src.jsx:openSettings",
+    ".ngAcctChip (_footPress, 'account')",
+    "app.src.jsx:openModal",
+    "z90-99@xdc-template.html:72"
    ],
    "route": "visible",
    "routeNote": "",
    "viewport": "both",
-   "notes": "[data-menu-logout].",
-   "marker": ".ng-account-menu[data-open] [data-menu-email]"
+   "notes": "[data-account=\"signout\"] closes Settings, then signs out.",
+   "marker": "[data-settings-card] [data-settings-group=\"account\"] [data-account=\"signout\"]"
   },
   {
-   "id": "account-menu-storage-error",
+   "id": "settings-account-storage-error",
    "area": "Menus and dialogs",
-   "name": "Account menu with 'Progress could not be saved on this device…' status",
-   "reach": "Open the account menu after a progress write failed.",
+   "name": "Settings › Account with 'Progress could not be saved on this device…' status; the card at the foot says 'Not saving on this device'",
+   "reach": "Press the badge after a progress write failed.",
    "needs": "_progressStorageError (storage full or blocked).",
-   "drawnBy": "app.src.jsx:renderAccountMenu",
+   "drawnBy": "settings-ui.src.js:renderSettings",
    "openers": [
-    "app.src.jsx:openAccountMenu",
-    "toggleAccountMenu (.ngAcctChip)",
-    "z90-99@app.src.jsx:9608",
-    "role=menu@xdc-template.html:160"
+    "app.src.jsx:openSettings",
+    ".ngAcctChip (_footPress, 'account')",
+    "app.src.jsx:openModal",
+    "z90-99@xdc-template.html:72"
    ],
    "route": "internal-only",
    "routeNote": "Failure state (fill or block localStorage).",
    "viewport": "both",
-   "notes": "",
-   "marker": ".ng-account-menu[data-open] p[role=\"status\"]"
+   "notes": "The card's line is [data-you-known][data-err].",
+   "marker": "[data-settings-group=\"account\"] p[role=\"status\"]"
   },
   {
    "id": "feedback-modal",
    "area": "Menus and dialogs",
    "name": "Feedback modal (text box, Send)",
-   "reach": "Drawer › badge › Feedback.",
+   "reach": "Drawer › the foot's last line › Feedback.",
    "needs": "None.",
    "drawnBy": "app.src.jsx:openFeedback",
    "openers": [
-    "[data-menu-feedback]",
+    "[data-last=\"feedback\"] (_lastPress)",
     "app.src.jsx:openModal",
     "z90-99@xdc-template.html:72"
    ],
@@ -3121,8 +3121,8 @@
    "drawnBy": "app.src.jsx:openLegal",
    "openers": [
     "app.src.jsx:openLegal",
-    "[data-menu-terms]",
-    "[data-menu-privacy]",
+    "[data-last=\"terms\"] (_lastPress)",
+    "[data-last=\"privacy\"] (_lastPress)",
     "[data-settings-legal] [data-legal]",
     "role=dialog@app.src.jsx:6737",
     "app.src.jsx:openModal",
@@ -3143,8 +3143,8 @@
    "drawnBy": "app.src.jsx:openLegal",
    "openers": [
     "app.src.jsx:openLegal",
-    "[data-menu-terms]",
-    "[data-menu-privacy]",
+    "[data-last=\"terms\"] (_lastPress)",
+    "[data-last=\"privacy\"] (_lastPress)",
     "[data-settings-legal] [data-legal]",
     "role=dialog@app.src.jsx:6737",
     "app.src.jsx:openModal",
@@ -3808,11 +3808,11 @@
    "id": "terms-box",
    "area": "Legal",
    "name": "Terms box over the app (short version)",
-   "reach": "Open /terms with JS, or account menu -> Terms",
+   "reach": "Open /terms with JS, or the sidebar's last line -> Terms",
    "needs": "JS on, app working",
    "drawnBy": "neural/src/app.src.jsx openLegal('terms') (reads the page's own article)",
    "openers": [
-    "[data-menu-terms]",
+    "[data-last=\"terms\"]",
     "URL /terms"
    ],
    "route": "visible",
@@ -3826,11 +3826,11 @@
    "id": "privacy-box",
    "area": "Legal",
    "name": "Privacy box over the app (short version)",
-   "reach": "Open /privacy with JS, or account menu -> Privacy, or a link inside the terms box",
+   "reach": "Open /privacy with JS, or the sidebar's last line -> Privacy, or a link inside the terms box",
    "needs": "JS on, app working",
    "drawnBy": "neural/src/app.src.jsx openLegal('privacy')",
    "openers": [
-    "[data-menu-privacy]",
+    "[data-last=\"privacy\"]",
     "URL /privacy",
     "[data-legal-link] in the terms box"
    ],

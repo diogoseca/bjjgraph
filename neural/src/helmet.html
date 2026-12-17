@@ -67,7 +67,7 @@
   /* THE WORD GAP (SIDE-R1): Plus Jakarta Sans draws its space at 0.143em (2px at 14px; Arial's is
      0.278em), so "Your lists" read as one word. The drawer adds a tenth of an em to every space; its
      buttons are named too, because the UA stylesheet resets `word-spacing` on every button. */
-  .ng-learning-list,.ng-drawer-head,.ng-acctwrap,.ng-account-menu,:is(.ng-learning-list,.ng-drawer-head,.ng-acctwrap,.ng-account-menu) button{word-spacing:.1em;}
+  .ng-learning-list,.ng-drawer-head,.ng-acctwrap,:is(.ng-learning-list,.ng-drawer-head,.ng-acctwrap) button{word-spacing:.1em;}
   .ng-dr-row{width:100%;min-height:40px;display:flex;align-items:center;gap:11px;padding:0 10px;border:0;border-radius:10px;background:transparent;color:#d5d9ea;font:500 14.5px/1.25 "Plus Jakarta Sans",sans-serif;text-align:left;cursor:pointer;}
   .ng-dr-row:hover{background:rgba(255,255,255,.05);}
   .ng-dr-row>svg{flex:none;}
@@ -103,8 +103,10 @@
      tiers, the goal slab over you (the drawer's last row); the map's player and play sit on the same spot with the drawer shut.
      ONE SET OF TOKENS places both, so opening the drawer leaves you where you were: the foot's side and bottom padding, its row,
      the gap between the tiers and the slab's height. The map's play is centred on the slab's play (89 px up), the player's disc
-     on the badge's (its top 60 px up). */
-  :root{--ng-you-x:12px;--ng-you-pb:12px;--ng-you-row:48px;--ng-you-gap:6px;--ng-slab:44px;}
+     on the badge's (its top 60 px up). THE FOOT'S BOTTOM PADDING IS 36 PX since v1.409.0 (SIDE2; 12 until then): 3 × the
+     foot's 12 px inset, the room of the last line under you. Its height changes only through this token: the map's player and
+     play read it too, and belt-avatar.spec.ts pins them to the foot's spot (mutant foot-pb). */
+  :root{--ng-you-x:12px;--ng-you-pb:36px;--ng-you-row:48px;--ng-you-gap:6px;--ng-slab:44px;}
   /* THE FOOT'S OWN RULES (the slab, you, the badge's name, the guest's link, the cog) ARE EAGER (v1.401.0, D2 re-ruled, 14 Dec:
      "a drawer that a player opened must be drawn and take presses at once"). D2 had deferred them into app/belt-art.js, with the
      drawer's first open waiting for them; that wait and its shield are gone, so the drawer opens drawn and pressable on the press
@@ -142,7 +144,8 @@
      `data-master-card`, PUX1's `ngMasterCard`; its list behind ≡ is no card), and you come back when it folds (≡, or the
      slab's press, which is the practice branch's) */
   @media (max-width:640px) and (max-height:699px){[data-practice-page]:has([data-master-card]) [data-you-row]{display:none;}}
-  /* you, the drawer's last row: the badge (the belted avatar and the name; it opens the menu), the guest's link, the cog */
+  /* you, the drawer's last row: the badge (the belted avatar, the name and what you know; it opens Settings on Account), the guest's
+     link, the cog (Settings, on General), and the last line under it (SIDE2, v1.409.0) */
   .ng-you{position:relative;display:flex;align-items:center;gap:10px;height:var(--ng-you-row);min-width:0;}
   .ngAcctChip{flex:1;min-width:0;height:var(--ng-you-row);display:flex;align-items:center;gap:10px;padding:0;border:0;border-radius:12px;background:transparent;color:inherit;text-align:left;cursor:pointer;}
   .ngAcctChip:hover .ng-badge-av{filter:brightness(1.1);}
@@ -159,7 +162,26 @@
   .ng-you-cog::after{content:"";position:absolute;inset:-5px;}
   .ng-you-cog:hover{background:rgba(255,255,255,.06);color:#f0f2fa;}
   .ng-you-cog svg{width:18px;height:18px;display:block;}
-  :is(.ng-goal-go,.ngAcctChip,.ngSignupCta,.ng-you-cog):focus-visible{outline:2px solid #9ea3ff;outline-offset:2px;}
+  :is(.ng-goal-go,.ngAcctChip,.ngSignupCta,.ng-you-cog,.ng-last>*):focus-visible{outline:2px solid #9ea3ff;outline-offset:2px;}
+  /* THE LAST LINE (SIDE2, v1.409.0; the owner, 17 Dec: "the terms, privacy, stars, and feedback should be a final line under the
+     user card"): Feedback, Terms, Privacy, GitHub ★ N, under the name's column, in the foot's 36 px bottom padding. Each target is
+     the word and 6 px either side, down to the foot's edge (`::after`: 36 px tall, 24 of line and the 12 under it; 44 would cost
+     8 px more of foot); sampled at nine points each, every point is its own control at 1440, 1280, 390 and 360. `z-index:1`:
+     the guest's "Log in" reaches 7 px down over the line's top with its 44 px target. Under 380 px the word GitHub goes, its ★
+     and count stay. A short phone hiding you (above) keeps 12 px under the slab, not the line's room. */
+  .ng-last{position:absolute;z-index:1;left:58px;right:0;max-width:260px;top:100%;height:24px;display:flex;justify-content:space-between;}
+  .ng-last>*{position:relative;padding:0;border:0;background:none;font:500 12px/24px "Plus Jakarta Sans",sans-serif;color:#7e8aa3;text-decoration:none;white-space:nowrap;cursor:pointer;}
+  .ng-last>:after{content:"";position:absolute;inset:0 -6px -12px;}
+  .ng-last>:hover{color:#cbd4e6;}
+  .ng-last i{font-style:normal;}
+  @media (max-width:379px){.ng-last a>i{display:none;}}
+  @media (max-width:640px) and (max-height:699px){[data-practice-page]:has([data-master-card]) .ng-acctwrap{padding-bottom:12px;}}
+  /* what you know, under your name (`_paintKnown`): "N mastered · N moves", nothing for a new player, amber while nothing saves */
+  .ng-badge-who small{display:block;margin-top:1px;font:500 12px/16px "Plus Jakarta Sans",sans-serif;color:#9aa2bd;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .ng-badge-who small:empty{display:none;}
+  .ng-badge-who small[data-err]{color:#e9bd70;}
+  .ng-you[data-cta] .ng-badge-who:has(small:not(:empty)){padding-bottom:0;}
+  .ng-you[data-cta] small{padding-left:36px;}
   .ng-mapyou-play path{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;}
   .ng-mapyou-me:hover .ng-badge-av{filter:brightness(1.1);}
   :is(.ng-mapyou-play,.ng-mapyou-me):focus-visible{outline:2px solid #9ea3ff;outline-offset:2px;}
@@ -202,8 +224,6 @@
   [data-save-line="list"]{margin:2px 12px 8px 22px;}
   [data-save-line="done"]{margin:0 0 14px;}
   .ng-acctwrap>[data-save-line]{margin:0;}
-  /* the badge's menu, portaled to the root above the badge; the small line carries the secondary links */
-  .ng-account-menu{position:absolute;right:0;bottom:calc(100% + 10px);width:236px;flex-direction:column;background:linear-gradient(180deg,rgba(26,30,52,.99),rgba(18,21,38,.99));border:1px solid rgba(130,150,190,.22);border-radius:14px;box-shadow:0 14px 44px rgba(0,0,0,.55);padding:5px;animation:ngCardIn .18s ease both;}
   /* LEGAL3 (v1.264.0): the legal boxes (openLegal). Head, text, footer: the text scrolls between them, so "Extended version" and the
      close stay on screen on any phone (390x631 pinned). Every rule names its element under .ng-legal, because Quartz styles bare
      h2/p/ul/table site-wide (CLAUDE.md 6.1) and these come from the page's own article. */
@@ -231,9 +251,6 @@
   [data-legal-more]{min-height:48px;color:#a9b8ff;font-weight:600!important;}
   [data-legal-more] span{display:inline-block;transition:transform .15s;}
   .ng-legal[data-open] [data-legal-more] span{transform:rotate(90deg);}
-  .ng-menu-small{display:flex;flex-wrap:wrap;gap:0 12px;padding:6px 13px 7px;border-top:1px solid rgba(150,170,210,.1);margin-top:4px;}
-  .ng-menu-small>*{min-height:30px;padding:0;border:0;background:none;cursor:pointer;font:600 11px/30px "Plus Jakarta Sans",sans-serif;color:#7e8aa3;text-decoration:none;}
-  .ng-menu-small>*:hover{color:#cbd4e6;}
   /* ---------- Explore "Your lists" header + (v1.99.3) ----------
      the deliberate list-creation control: a 44px hit target wrapped around a COMPACT chip
      drawn in the pane's own token family (segBtn / list-row palette), proportionate to the
@@ -468,7 +485,7 @@
                                                         replay bar 8
         10-49  ambient attention fx                   — reward toast 14 · vignette 44
         50-79  coaching                               — coach 70 · combo pop 72
-        90-99  DELIBERATE temporary screens           — account menu 90 ·
+        90-99  DELIBERATE temporary screens           — a list's menu 90 (the account menu's too, until v1.409.0) ·
                modal (settings/legal/auth/search) + roll-from confirm 95
      Principle (third stacking bug of this family — menu-under-landcard, coach-over-card,
      landcard-over-Settings): a screen the user asked for must NEVER be underdrawn by an
@@ -638,9 +655,9 @@
      so it does not run here. The inline `left` and `bottom` the dock wrote while it stood on the map mean nothing to a
      static box. NO `z-index` IS SET HERE, ON PURPOSE: a `z-index:auto` stood in this rule "so the bar would not paint over
      the drawer's menus", and its mutant survived twice (the reader of PR #441, then mine): the account's menu, the one
-     thing that opens over this row, is drawn on the root plane (`renderAccountMenu` moves it there) and stands over the
-     bar whatever the bar's own z is. A declaration nothing can read is gone; that the menu's items are reached over the
-     bar is pinned by history-replay.spec.ts. */
+     thing that opened over this row until v1.409.0, was drawn on the root plane and stood over the bar whatever the bar's
+     own z was. A declaration nothing can read is gone; the menu went with SIDE2, and that every item of the foot (the slab,
+     you, the cog, the last line) takes a touch with the film running is pinned by history-replay.spec.ts. */
   .ng-replaybar[data-in-drawer]{position:static;transform:none;animation:none;flex:none;width:auto!important;margin:0 12px 8px;box-shadow:none;}
   .ng-replaybar .ng-replay-dot{flex:none;width:8px;height:8px;border-radius:50%;background:#7ee0a8;box-shadow:0 0 8px rgba(126,224,168,.7);animation:ngReplayPulse 1.6s ease-in-out infinite;}
   @keyframes ngReplayPulse{0%,100%{opacity:1;}50%{opacity:.35;}}
@@ -679,8 +696,8 @@
      "how does it know what list?" (owner). An anchored chooser, portalled to the app root and
      placed at MEASURED coordinates by _placeListPicker — never a drop-down positioned by CSS,
      because the + it hangs off can sit on an option card at the bottom of a 390px phone, inside
-     an 88vw drawer, above the thumb band. It lives in the z 90-99 deliberate-screen band with
-     the account menu; it is chrome, so it never pauses the roll. */
+     an 88vw drawer, above the thumb band. It lives in the z 90-99 deliberate-screen band (with
+     the account menu, until v1.409.0); it is chrome, so it never pauses the roll. */
   /* the background is an OPAQUE COLOR with the gradient on top of it, not a gradient alone: the
      picker's band on a phone is exactly where .ng-landcard sits, and a translucent menu over a
      dark card reads as a rendering fault even when the stacking is correct */
@@ -710,6 +727,6 @@
   .ng-clip{isolation:isolate;}
   .ng-clip::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.13) 50%,transparent 58%);background-size:230% 100%;background-position:120% 0;animation:ngShimmer 2.2s ease-out .4s 2;pointer-events:none;}
   @keyframes ngShimmer{to{background-position:-130% 0}}
-  @media (prefers-reduced-motion: reduce){.ng-beacon,.ng-vignette,.ng-clip::after,.ng-landcard,.ng-combo-pop,.ng-momentum,.ng-challenge-lesson[data-frontier],.ng-account-menu,.ng-replaybar,.ng-replaybar .ng-replay-dot{animation:none!important}}
+  @media (prefers-reduced-motion: reduce){.ng-beacon,.ng-vignette,.ng-clip::after,.ng-landcard,.ng-combo-pop,.ng-momentum,.ng-challenge-lesson[data-frontier],.ng-replaybar,.ng-replaybar .ng-replay-dot{animation:none!important}}
 </style>
 <script src="technique-content.js"></script>

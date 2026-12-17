@@ -393,7 +393,7 @@ test("scrolling lights the group in view; an old id opens on its own group; a re
   await settled(page);
   g = await geo(page);
   expect(g.tabs.find((t) => t.selected)?.id, "at the bottom, the last group").toBe(g.tabs[g.tabs.length - 1].id);
-  // EVERY OLD ID STILL OPENS ON ITS GROUP (the badge menu, the reader's notice, a saved tab), and so do the two new ones
+  // EVERY OLD ID STILL OPENS ON ITS GROUP (the cog and the badge, the reader's notice, a saved tab; the badge's menu until v1.409.0), and so do the two new ones
   for (const id of ["rolling", "modifiers", "notifications", "shortcuts", "reading", "app", "flashcards"]) {
     await page.evaluate(() => (window as any).__neural.closeModal());
     await openSettings(page, id);

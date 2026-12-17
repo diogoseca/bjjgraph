@@ -61,6 +61,7 @@ background:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' wi
 .ng-set-grp>h3::after{content:'';position:absolute;left:0;bottom:-1px;width:32px;height:2px;border-radius:1px;background:#96b4ff}\
 .ng-set-grp>p,.ng-set-sub>p{margin:4px 0 12px;font-size:13px;line-height:1.5;color:#8b97b0;max-width:60ch}\
 .ng-set-grp>h3+p{margin-top:8px}\
+.ng-set-err{color:#e9bd70!important}\
 .ng-set-grp>h3+:not(p),.ng-set-grp>h3+:not(p)>:first-child,.ng-set-grp>h3+p+*,.ng-set-grp>h3+p+*>:first-child{border-top:0}\
 .ng-set-sub{padding-top:16px;border-top:1px solid rgba(150,170,210,.09)}\
 .ng-set-sub>div{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#7f8aa6}\
@@ -131,6 +132,7 @@ const NG_SETTINGS_LINES = {
   rolling: "The game against the opponent: how a roll starts, plays and is timed.",
   reading: "What an article shows, whether you opened it to read or landed on it in a roll. A section you hide with its ✕ comes back here. Your choices carry across pages and sync when signed in.",
   app: "Acts everywhere: the map, a roll, Practice, Master the game and every article.",
+  account: "Who you are here, and what you know so far.",
   shortcuts: "Keys for a keyboard; nothing to set.",
 };
 // ANSWER MODE'S THREE CHOICES: [stored value, name, its one line] (SETH3, v1.298.2; the owner, 24 Nov: "instead of Auto, Front Back
@@ -642,6 +644,51 @@ renderSettings() {
       // changed the dealt SET in 16, while re-ordering 223 of them. `cardOrder` is now DORMANT —
       // written by no one, read by no one, and deliberately NOT pruned from stored blobs; see the
       // tombstone on orderScore for why a settings key cannot be deleted at all.)
+    } else if (id === "account") {
+      // ACCOUNT (SIDE2, v1.409.0; the owner, 17 Dec: "settings make no sense, it should go straight to settings"): what the
+      // badge's menu held, as Settings' second group, and what the badge opens. Who you are (the address only inside the
+      // analytics mark, `_addressMarkup`), signing in or out, Mastered with the list behind it, and the moves you know.
+      // SIGN OUT CLOSES SETTINGS FIRST, then signs out: the owner's swap remounts the app under the open modal otherwise
+      // (sidebar-foot.spec.ts pins the order with a stand-in cloud that holds the account's progress). The failure keeps the
+      // menu's own words, and both `_progressCurrent` checks: a sign-out that lands after another owner took over does nothing.
+      const u = this.user, offline = !u && this._progressLocalOnly;
+      if (this._progressStorageError) {
+        const p = el("p", "ng-set-err"); p.setAttribute("role", "status");
+        p.textContent = "Progress could not be saved on this device. Keep this page open and free some browser storage.";
+        sec.appendChild(p);
+      }
+      const who = words(el("div", "ng-set-row side stack"), u ? this._addressMarkup() : offline ? "Offline" : "Guest",
+        u ? "Signed in. Your progress is saved to this account."
+          : offline ? "Your account can’t be reached. What you do is kept on this device until you’re back online."
+          : "Your progress is kept in this browser only. An account takes it to your other devices.");
+      const seg = el("div", "ng-set-seg ng-set-ctl");
+      const act = (key, label, filled, fn) => { const b = this.segBtn(label, filled, false, fn); b.type = "button"; b.setAttribute("data-account", key); seg.appendChild(b); };
+      if (u) act("signout", "Sign out", false, async () => {
+        const A = this._auth(); if (!A || !A.signOut || !this._progressCurrent()) return;
+        this.closeModal();
+        try {
+          const result = await A.signOut();
+          if (result && result.error) throw new Error(result.error);
+          if (this._progressCurrent()) this._clearAuthUser();
+        } catch (e) {
+          if (this._progressCurrent()) this.setEvent("Sign-out failed", "Please try again", "muted");
+        }
+      });
+      else { act("create", "Create account", true, () => this.openAuth("create")); act("login", "Log in", false, () => this.openAuth("login")); }
+      who.appendChild(seg); sec.appendChild(who);
+      const gs = this.gameScore();
+      const mastered = words(el("div", "ng-set-row side"), "Mastered " + this.masteredCount() + " · " + Math.round((gs && gs.score || 0) * 100) + "%",
+        "Techniques with three cards answered from memory, and your share of the whole game.");
+      mastered.setAttribute("data-account-mastered", "1");
+      const show = el("div", "ng-set-seg ng-set-ctl"), sb = this.segBtn("Show them", false, false, () => this.openFlashBrowser("mastered", "Mastered"));
+      sb.type = "button"; sb.setAttribute("data-account", "mastered"); show.appendChild(sb); mastered.appendChild(show); sec.appendChild(mastered);
+      // "Moves known N of M" (U124), under Mastered; no row at all when a hand cannot be dealt (`_movesKnownLine` null): never a false 0
+      const l = this._movesKnownLine();
+      if (l) {
+        const mk = words(el("div", "ng-set-row"), "Moves known " + l.known.toLocaleString("en") + " of " + l.total.toLocaleString("en"),
+          "Moves you answered right the last time, in " + (this._giMode === "nogi" ? "no-gi." : "gi."));
+        mk.setAttribute("data-account-moves", "1"); sec.appendChild(mk);
+      }
     } else if (id === "modifiers") {
       const host = el("div", "ng-set-row ng-set-mods");
       sec.appendChild(host);

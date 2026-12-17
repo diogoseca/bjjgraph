@@ -383,7 +383,8 @@ test.describe("on the phone", () => {
  * `z-index:auto` stood in the drawer's rule "so the bar would not paint over the drawer's menus", and its mutant survived
  * twice (the reader's M6, then mine): the account's menu, the one thing that opens over the bar's row, is drawn on the
  * root plane and stands over the bar whatever the bar's own z. The declaration is gone and the claim with it. What a
- * player needs there IS asserted: the menu's items over the bar's row are each reached by a touch.
+ * player needs there IS asserted: the menu's items over the bar's row were each reached by a touch. The menu went in v1.409.0
+ * (SIDE2); what stands there now is the foot itself, and every item of it is reached by a touch with the film running.
  *
  * Mutants (each alone, in the served bundle, a clean control first):
  *   B1 the bar back under the drawer's head (`_seatReplayBar`) → "…no row moves…" at "the film's start moved no row: the
@@ -553,7 +554,7 @@ test.describe("on a phone with the drawer open, 390x631 by touch", () => {
     expect(end.paused, "the drawer holds the clock, as before the film").toBe(true)
   })
 
-  test("no control of an open row lies under the bar; its own ✕ is whole; the account's menu opens over it", async ({ page }) => {
+  test("no control of an open row lies under the bar; its own ✕ is whole; every item of the foot takes a touch with the film running", async ({ page }) => {
     const j = journey(page)
     const past = await archivedRoll(j, page)
     await lastRollsByTouch(page)
@@ -591,17 +592,14 @@ test.describe("on a phone with the drawer open, 390x631 by touch", () => {
     expect(label.text.length, "its words are written").toBeGreaterThan(3)
     expect(label.left, "and start on the screen").toBeGreaterThanOrEqual(0)
 
-    // THE ACCOUNT'S MENU OPENS UPWARD FROM THE FOOT, RIGHT OVER THE BAR'S ROW: over it, not under it. (It is the root
-    // plane's, so this holds whatever the bar's own z; the step is here for what a player needs, not as a z-index pin.)
-    await tapOn(page, ".ngAcctChip", "the badge at the drawer's foot")
-    await expect(page.locator(".ng-account-menu")).toBeVisible()
-    await page.waitForTimeout(350) // the menu's own entry
-    const menu = await reach(page, ".ng-account-menu button, .ng-account-menu a[href]", { left: 0, top: 0, right: 390, bottom: 631, width: 390, height: 631 })
-    const overBar = menu.filter((m) => m.underBar) // (`underBar`: its box and the bar's meet)
-    expect(overBar.length, "premise: the menu's items stand over the bar's row").toBeGreaterThan(0)
-    expect(overBar.filter((m) => !m.hit).map((m) => m.what), "the account's menu opens over the film's bar: every item of it there is reached by a touch").toEqual([])
-    await tapOn(page, ".ngAcctChip", "the badge again, to put the menu away")
-    await expect(page.locator(".ng-account-menu")).toBeHidden()
+    // EVERY ITEM OF THE FOOT TAKES A PRESS WITH THE FILM RUNNING (SIDE2, v1.409.0): the goal slab, the badge, the guest's link,
+    // the cog and the last line (Feedback, Terms, Privacy, GitHub), each whole on the screen and what a touch at its middle, both
+    // ends and top and bottom reaches. Until v1.409.0 this step opened the account's menu upward over the bar's row and pressed its
+    // items; the menu is gone, and the foot's own items are what stand there now.
+    const foot = await reach(page, ".ng-acctwrap button, .ng-acctwrap a[href]", { left: 0, top: 0, right: 390, bottom: 631, width: 390, height: 631 })
+    expect(foot.map((c) => c.what), "premise: the foot's items, the last line's four among them").toEqual(expect.arrayContaining(["Feedback", "Terms", "Privacy", "GitHub ★"]))
+    expect(foot.length, "premise: the slab, the badge, the cog and the last line's four at least").toBeGreaterThanOrEqual(7)
+    for (const c of foot) expect(c, `the foot's "${c.what}": whole on the screen and reached by a touch, the film running`).toMatchObject({ whole: true, hit: true })
     expect((await barGeo(page)).film, "premise: the film is still running").toBe(true)
 
     // the drawer shut (how a phone watches the film): the bar is on the map again, docked as before; opened, it is back

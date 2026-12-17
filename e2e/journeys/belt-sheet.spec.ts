@@ -22,7 +22,7 @@ import { journey } from "../dsl"
  *       its own URL and draws the belt. ABORTED (the independent reader's M2, as the re-ruling reduced it): with every request
  *       for app/belt-art.js aborted, at 1440x900 by mouse and 390x631 by touch, the drawer opens at once, the foot's two icons are
  *       their intended size (the slab's play 20 px, the cog 18 px), every control of the foot takes a press (the cog and the
- *       badge open the menu, the guest's link its dialog, the slab Master the game), and the avatar shows its disc without its
+ *       badge open Settings, on General and on Account since v1.409.0 (SIDE2; one menu until then), the guest's link its dialog, the slab Master the game), and the avatar shows its disc without its
  *       belt until the drawing lands (the slab's own ask, let through).
  * REMOVED BY THE RE-RULING (each named in the PR body with what replaced it): "the open waits for the foot's rules (not shown while
  * they are held)" and "premise, the drawer was open and waiting" (now: shown on the press, no frame open and not shown);
@@ -355,7 +355,8 @@ for (const [label, viewport, touch] of [["1440x900 by mouse", { width: 1440, hei
         expect(at.ok, `${what}: the point under the press is the control (${at.why})`).toBe(true)
         if (touch) await page.touchscreen.tap(at.x, at.y); else await page.mouse.click(at.x, at.y)
       }
-      const menuOpen = () => page.evaluate(() => !!(window as W).__neural._acctMenuOpen)
+      /** the Settings group up, or null: the cog opens General and the badge Account (SIDE2, v1.409.0; one menu until then) */
+      const settingsOn = () => page.evaluate(() => { const a = (window as W).__neural, m = a.modalRef.current as HTMLElement; return m && m.style.display === "flex" ? a._settingsTab : null })
       await press(".ng-logo", "the drawer icon")
       await expect.poll(() => page.evaluate(() => !!(window as W).__neural.deckShown), { message: "the press opens the drawer" }).toBe(true)
       expect(await shownNow(page), "the drawer opens at once, the drawing's request aborted").toBe(true)
@@ -373,13 +374,13 @@ for (const [label, viewport, touch] of [["1440x900 by mouse", { width: 1440, hei
       expect({ disc: look.disc, shown: look.discShown, belt: look.belt, landed: look.landed }, "the avatar shows its disc without its belt").toEqual({ disc: [38, 38], shown: true, belt: 0, landed: false })
       // every control of the foot takes a press
       await press(".ng-you-cog", "the cog")
-      await expect.poll(menuOpen, { message: "the cog opens the menu" }).toBe(true)
+      await expect.poll(settingsOn, { message: "the cog opens Settings on General" }).toBe("app")
       await page.keyboard.press("Escape")
-      await expect.poll(menuOpen, { message: "Esc shuts the menu" }).toBe(false)
+      await expect.poll(settingsOn, { message: "Esc shuts Settings" }).toBe(null)
       await press(".ngAcctChip", "the badge")
-      await expect.poll(menuOpen, { message: "the badge opens the menu" }).toBe(true)
+      await expect.poll(settingsOn, { message: "the badge opens Settings on Account" }).toBe("account")
       await page.keyboard.press("Escape")
-      await expect.poll(menuOpen, { message: "Esc shuts the menu" }).toBe(false)
+      await expect.poll(settingsOn, { message: "Esc shuts Settings" }).toBe(null)
       const cta = await page.evaluate(() => { const c = document.querySelector(".ngSignupCta") as HTMLElement; return { shown: c.getClientRects().length > 0 && getComputedStyle(c).display !== "none", kind: c.getAttribute("data-cta") } })
       expect(cta.shown, "premise: the guest's link is shown (a guest with a record here)").toBe(true)
       await press(".ngSignupCta", "the guest's link")

@@ -1,0 +1,420 @@
+import { test, expect, type Page } from "@playwright/test"
+import { readFileSync } from "node:fs"
+import { resolve } from "node:path"
+import { journey } from "../dsl"
+import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-auth-sdk"
+
+/**
+ * THE SIDEBAR'S FOOT (SIDE2, v1.409.0). The owner, 17 Dec 2026: "settings make no sense, it should go straight to settings, and
+ * the terms, privacy, stars, and feedback should be a final line under the user card in side bar or something". The badge's menu
+ * (v1.94.0 to v1.408.x; this file was account-menu.spec.ts and pinned it) is GONE. The cog opens Settings on General, the badge
+ * opens Settings on Account (a new group, second), the card under the name says what you know, and the last line under it holds
+ * Feedback, Terms, Privacy and GitHub ★ N.
+ *
+ * THE CAPABILITY CHECKLIST IS THIS SPEC (the design report's §1): every row the menu held has a home, one claim a row, for a guest
+ * and for an account, at 1440x900 by mouse and 390x631 by a real touch (claim 1; each row is a `test.step` named for it):
+ *   Settings · Feedback · Terms · Privacy · GitHub ★ N · Mastered N (the card) · Mastered's share X% (Account) · Mastered's list
+ *   (Account's Show them) · Moves known N (the card) · Moves known "of M" (Account) · Create account and Log in (a guest: Account,
+ *   and the card's own link, "Log in" before progress, "Save" after) · the address (an account: Account, inside the no-capture mark)
+ *   · Sign out (an account: Account's own button; the real path is claim 5) · the storage error (the card's "Not saving on this
+ *   device" in amber, Account's full sentence) · Offline (claim 2).
+ * LOSSES: none in function. A guest with nothing yet sees no "Mastered 0" or "Moves known 0" unless they open Account (the card
+ * stays empty until a number is above 0), and the event `neural_account_menu_opened` ended; `neural_settings_opened` carries
+ * the group (`tab`: "account" from the badge, "app" from the cog).
+ *
+ * WHAT THE PROTOTYPE DID NOT COVER (the orchestrator's ruling 5), each a claim here:
+ *   2. OFFLINE (the account's session check fails on a reload, so this device's copy plays unverified): the card says Offline, and
+ *      Account explains it and keeps Create account and Log in, as the menu did.
+ *   3. A HAND THAT CANNOT BE DEALT: the card leaves the moves out and Account prints no moves row: never a false 0.
+ *   4. A GI / NO-GI FLIP IN SETTINGS WITH THE SIDEBAR OPEN: the card and Account count the new ruleset's moves at once.
+ *   5. A REAL SIGN-OUT through the auth facade, with a stand-in cloud that HOLDS the account's list and a sign-out HELD open:
+ *      Settings is shut before the sign-out is asked (it is tied to the account that opened it), the badge says Guest after, the
+ *      guest holds none of the account's lists, and the cloud still does.
+ *   (the address inside the no-capture mark is claim 1's row; no-identity-in-analytics.spec.ts scans the whole page)
+ * THE SIX NEW CLAIMS, each with its named mutant (tests/artifacts/neural_app_mutants.mjs; the table is in the archive, v1.409.0):
+ *   a. the cog opens General and the badge opens Account: claim 1's rows "Settings" and "Mastered's share"        [foot-tabs]
+ *   b. the card never triggers the full corpus count: claim 6                                                      [foot-total]
+ *   c. no GitHub request before the sidebar opens: footer-feedback.spec.ts                                         [gh-at-boot]
+ *   d. sign out closes Settings before it signs out: claim 5, and tests/settings_presentation.test.mjs   [foot-signout-order]
+ *   e. focus returns after a keyboard press and not after a mouse press: sidebar.spec.ts (the keyboard walk, and N3) [foot-focus]
+ *   f. the map's avatar still sits on the foot's: belt-avatar.spec.ts claim 1                                          [foot-pb]
+ * Kept from the menu's spec: its claim 11 (the account row keeps its rest boxes under Master the game's card), now with the last
+ * line's four (claim 8). Gone with the menu: its toggling, its place over the slab, its separator and row counts, its outside
+ * tap, its Esc step (the ladder lost the menu's step and nothing else: Esc shuts Settings, then the drawer, claim 1's
+ * "Settings" row), its reduced-motion entry, the slab pressed or Entered under it (claims 8 and 9: nothing opens over the foot
+ * but a modal), and the cog's `aria-expanded` (claim 10: the cog opens Settings, a dialog, and is named for it).
+ */
+
+type W = any
+const PLAYER = { id: "foot-player", email: "player@example.com", name: "Player Example" }
+const DAY = 20402
+const ORD = JSON.parse(readFileSync(resolve(__dirname, "../../node_ordinals.json"), "utf8")).ordinals as Record<string, number>
+/** one move known (a Yes; moves-mastery.spec.ts's seed: Mount top's Knee on Belly, dealt there) and one deck mastered */
+const SEAT = ORD["Positions/Mount"] + "/top", MOVE = ORD["Transitions/Mount-to-Knee-on-Belly"]
+const SIZES = [["1440x900 by mouse", { width: 1440, height: 900 }, false], ["390x631 by touch", { width: 390, height: 631 }, true]] as const
+const ACCT = '[data-settings-group="account"]'
+
+/** a press where a player presses: the control scrolled into its own scroller's view, at its measured centre, which must be it */
+async function press(page: Page, sel: string, what: string, touch: boolean) {
+  const at = await page.evaluate((s) => {
+    const el = [...document.querySelectorAll(s)].find((e) => (e as HTMLElement).getClientRects().length) as HTMLElement | undefined
+    if (!el) return null
+    el.scrollIntoView({ block: "nearest" })
+    const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, top = document.elementFromPoint(x, y)
+    return top && (top === el || el.contains(top)) ? { x, y } : null
+  }, sel)
+  expect(at, `${what}: on the screen, and what a press at its centre reaches`).not.toBeNull()
+  if (touch) await page.touchscreen.tap(at!.x, at!.y); else await page.mouse.click(at!.x, at!.y)
+}
+/** the Settings group up (its `_settingsTab`), or null when Settings is not the open modal */
+const settingsOn = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, m = a.modalRef.current as HTMLElement; return m && m.style.display === "flex" ? a._settingsTab : null })
+const shut = (page: Page) => page.evaluate(() => (window as W).__neural.closeModal())
+const card = (page: Page) => page.evaluate(() => { const s = document.querySelector("[data-you-known]") as HTMLElement; return { text: s.textContent, shown: s.getClientRects().length > 0, err: s.hasAttribute("data-err"), color: getComputedStyle(s).color } })
+const listNames = (page: Page) => page.evaluate(() => Object.values((window as W).__neural.lists || {}).map((r: W) => r.name))
+
+async function openDrawer(page: Page, touch: boolean) {
+  if (!(await page.evaluate(() => !!(window as W).__neural.deckShown))) await press(page, ".ng-logo", "the drawer icon", touch)
+  await expect(page.locator(".ngAcctChip"), "the foot is drawn").toBeVisible()
+}
+/** the badge: Settings, on Account, at rest */
+async function account(page: Page, touch: boolean) {
+  await openDrawer(page, touch)
+  await press(page, ".ngAcctChip", "the badge", touch)
+  await expect(page.locator(ACCT), "the badge opened Settings on Account").toBeVisible({ timeout: 30_000 })
+  await journey(page).settingsAtRest()
+}
+async function guest(page: Page) {
+  await page.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d }, DAY)
+  await journey(page).boot("/")
+  await page.waitForFunction(() => !!(window as W).__neural?._progressLoaded && !!(window as W).__neural?.nodes?.length)
+}
+async function signedIn(page: Page) {
+  await page.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d }, DAY)
+  await journey(page).boot("/", { beforeNavigate: beforeNeuralAuthNavigate })
+  await waitNeuralAuthOwner(page, null)
+  await signInNeuralAuthSDK(page, PLAYER.id, { email: PLAYER.email, name: PLAYER.name })
+}
+/** what the card counts, written as a player's record holds it: Mount|Top's deck recalled three times (mastered) and one Yes */
+const seedKnown = (page: Page) => page.evaluate(({ seat, move, day }) => {
+  const a = (window as W).__neural
+  a.rec = { ...(a.rec || {}), "Mount|Top": 3 }
+  a.moves = { ...(a.moves || {}), [seat]: { [move]: [day - 1, 3, day - 4, 1] } }
+  a._movesRev = (a._movesRev || 0) + 1
+  a._paintBadge()
+  return { mastered: a.masteredCount(), known: a._movesKnown() }
+}, { seat: SEAT, move: String(MOVE), day: DAY })
+
+// ── 1. THE CHECKLIST ─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+for (const who of ["guest", "signed in"] as const) {
+  for (const [label, viewport, touch] of SIZES) {
+    test.describe(`the checklist, ${who}, ${label}`, () => {
+      test.use(touch ? { viewport, hasTouch: true, isMobile: true } : { viewport })
+      test(`every row the badge's menu held has its home, one claim a row (${who}, ${label})`, async ({ page }) => {
+        if (who === "guest") await guest(page); else await signedIn(page)
+        await openDrawer(page, touch)
+        expect(await page.locator(".ngAcctChip").evaluate((el) => !!el.closest(".ng-drill")), "the badge is in the drawer").toBe(true)
+        await expect(page.locator(".ng-account-menu"), "no menu anywhere").toHaveCount(0)
+
+        await test.step("the card says nothing while nothing is above 0", async () => {
+          expect(await card(page), "a new player's card is empty").toMatchObject({ text: "", shown: false, err: false })
+        })
+        if (who === "guest") await test.step("Log in: the card's own link, before there is progress", async () => {
+          await expect(page.locator(".ngSignupCta"), "the guest's link says Log in").toHaveAttribute("data-cta", "login")
+          await press(page, ".ngSignupCta", "Log in on the card", touch)
+          await expect(page.locator("body")).toContainText("Welcome back")
+          await shut(page)
+        })
+        await test.step("Settings: the cog opens Settings on General, one press", async () => {
+          await press(page, ".ng-you-cog", "the cog", touch)
+          await expect.poll(() => settingsOn(page), { message: "the cog opened General" }).toBe("app")
+          await expect(page.locator(".ng-you-cog"), "the cog is named for what it opens").toHaveAttribute("aria-label", "Settings")
+          if (!touch) {
+            await page.keyboard.press("Escape")
+            await expect.poll(() => settingsOn(page), { message: "Esc shuts Settings first" }).toBe(null)
+            expect(await page.evaluate(() => !!(window as W).__neural.deckShown), "...and leaves the drawer").toBe(true)
+          } else await shut(page)
+        })
+        for (const [item, what, opened] of [["feedback", "Feedback", "[data-feedback-title]"], ["terms", "Terms", '.ng-legal[data-legal="terms"] [data-legal-short]'], ["privacy", "Privacy", '.ng-legal[data-legal="privacy"] [data-legal-short]']] as const) {
+          await test.step(`${what}: the last line's ${what} opens it, one press`, async () => {
+            await expect(page.locator(`.ng-last [data-last="${item}"]`)).toHaveText(what)
+            await press(page, `[data-last="${item}"]`, what, touch)
+            if (item === "feedback") await expect(page.locator(opened)).toHaveText("Feedback")
+            else await expect(page.locator(opened), `the ${what} box read its page`).not.toBeEmpty({ timeout: 20_000 })
+            await shut(page)
+          })
+        }
+        await test.step("GitHub ★ N: the last line's link to the repository, in a new tab; 'GitHub ★' while no count has landed", async () => {
+          const gh = page.locator(".ng-last [data-gh-chip]")
+          await expect(gh).toHaveAttribute("href", "https://github.com/diogoseca/bjjgraph")
+          await expect(gh).toHaveAttribute("target", "_blank")
+          await expect(gh, "the harness answers no request: the word and the star, no count").toHaveText("GitHub ★")
+        })
+        expect(await seedKnown(page), "premise: one deck mastered and one move known").toEqual({ mastered: 1, known: 1 })
+        await test.step("Mastered N and Moves known N: on the card, each once above 0", async () => {
+          expect(await card(page)).toMatchObject({ text: "1 mastered · 1 move", shown: true, err: false })
+        })
+        if (who === "guest") await test.step("Create account: the card's link says Save once there is progress, and opens the form", async () => {
+          await expect(page.locator(".ngSignupCta")).toHaveAttribute("data-cta", "save")
+          await press(page, ".ngSignupCta", "Save on the card", touch)
+          await expect(page.locator("body")).toContainText("Create your account")
+          await shut(page)
+        })
+        await account(page, touch)
+        await test.step("Mastered's share of the game: Settings, Account (the badge's group)", async () => {
+          expect(await settingsOn(page), "the badge opened Account").toBe("account")
+          await expect(page.locator(`${ACCT} [data-account-mastered] .ng-set-t`)).toHaveText(/^Mastered 1 · \d+%$/)
+        })
+        await test.step("Moves known, of M: Settings, Account, under Mastered", async () => {
+          await expect(page.locator(`${ACCT} [data-account-moves] .ng-set-t`)).toHaveText(/^Moves known 1 of \d[\d,]*$/)
+          await expect(page.locator(`${ACCT} [data-account-moves] .ng-set-h`)).toHaveText("Moves you answered right the last time, in gi.")
+        })
+        if (who === "guest") {
+          await test.step("Create account and Log in: Account's own buttons", async () => {
+            await expect(page.locator(`${ACCT} .ng-set-t`).first()).toHaveText("Guest")
+            await press(page, `${ACCT} [data-account="create"]`, "Create account", touch)
+            await expect(page.locator("body")).toContainText("Create your account")
+            await shut(page); await account(page, touch)
+            await press(page, `${ACCT} [data-account="login"]`, "Log in", touch)
+            await expect(page.locator("body")).toContainText("Welcome back")
+            await shut(page); await account(page, touch)
+          })
+        } else {
+          await test.step("the address: Account prints it, inside the no-capture mark and nowhere outside it", async () => {
+            await expect(page.locator(`${ACCT} .ng-set-t .ph-no-capture`)).toHaveText(PLAYER.email)
+            const outside = await page.evaluate(({ sel, email }) => {
+              const w = document.createTreeWalker(document.querySelector(sel)!, NodeFilter.SHOW_TEXT), hits: string[] = []
+              for (let n = w.nextNode(); n; n = w.nextNode()) if ((n.textContent || "").includes(email) && !n.parentElement!.closest(".ph-no-capture")) hits.push(n.textContent!)
+              return hits
+            }, { sel: ACCT, email: PLAYER.email })
+            expect(outside, "no text of Account outside the mark names the address").toEqual([])
+          })
+          await test.step("Sign out: Account's own button, and no Create account or Log in", async () => {
+            await expect(page.locator(`${ACCT} [data-account="signout"]`)).toHaveText("Sign out")
+            await expect(page.locator(`${ACCT} [data-account="create"], ${ACCT} [data-account="login"]`)).toHaveCount(0)
+          })
+        }
+        await test.step("Mastered's list: Account's Show them opens it", async () => {
+          await press(page, `${ACCT} [data-account="mastered"]`, "Show them", touch)
+          await expect(page.locator(ACCT), "Settings gave way to the list").toHaveCount(0)
+          await expect(page.locator(".ng-modal"), "the Mastered list, its one deck counted").toContainText("1 technique")
+          await shut(page)
+        })
+        await test.step("the storage error: the card says Not saving on this device, in amber; Account says why", async () => {
+          await page.evaluate(() => { const a = (window as W).__neural; a._progressStorageError = "storage-unwritable"; a._paintBadge() })
+          expect(await card(page)).toMatchObject({ text: "Not saving on this device", shown: true, err: true, color: "rgb(233, 189, 112)" })
+          await account(page, touch)
+          await expect(page.locator(`${ACCT} p[role="status"]`)).toHaveText("Progress could not be saved on this device. Keep this page open and free some browser storage.")
+          await shut(page)
+        })
+      })
+    })
+  }
+}
+
+// ── 2. OFFLINE ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+for (const [label, viewport, touch] of SIZES) {
+  test.describe(`offline, ${label}`, () => {
+    test.use(touch ? { viewport, hasTouch: true, isMobile: true } : { viewport })
+    test(`offline: the card says Offline, and Account explains it and keeps Create account and Log in (${label})`, async ({ page }) => {
+      await signedIn(page)
+      // auth-owner.spec.ts "local-only D3": the account's session check fails on the next load, so this device's copy plays unverified
+      await page.evaluate(() => {
+        const w = window as W, a = w.__neural
+        a.setPaused(true); a.clearTimers(); a._flushSave()
+        w.__authOwnerFixture.failSessions(true)
+        sessionStorage.setItem("__ng_keep", "1")
+      })
+      await page.reload({ waitUntil: "domcontentloaded" })
+      await expect.poll(() => page.evaluate(() => {
+        const a = (window as W).__neural
+        return { mounted: !!a && !a.__ngDestroyed && !!a._progressLoaded && !!(a.nodes || []).length, owner: a?._progressOwner?.id || null, localOnly: !!a?._progressLocalOnly }
+      }), { timeout: 60_000, message: "this device's copy of the account plays, unverified" }).toEqual({ mounted: true, owner: PLAYER.id, localOnly: true })
+      await openDrawer(page, touch)
+      await expect(page.locator(".ngAcctChip b"), "the card still says Offline").toHaveText("Offline")
+      await account(page, touch)
+      await expect(page.locator(`${ACCT} .ng-set-t`).first()).toHaveText("Offline")
+      await expect(page.locator(`${ACCT} .ng-set-h`).first()).toHaveText("Your account can’t be reached. What you do is kept on this device until you’re back online.")
+      await expect(page.locator(`${ACCT} [data-account]`).filter({ hasNotText: "Show them" })).toHaveText(["Create account", "Log in"])
+      await expect(page.locator(`${ACCT} .ph-no-capture`), "no address is printed for an unverified account").toHaveCount(0)
+    })
+  })
+}
+
+// ── 3. A HAND THAT CANNOT BE DEALT ───────────────────────────────────────────────────────────────────────────────────────────────
+test.describe("a hand that cannot be dealt, 1440x900", () => {
+  test.use({ viewport: { width: 1440, height: 900 } })
+  test("a known seat whose hand fails to deal: the card leaves the moves out and Account prints no moves row, never a false 0", async ({ page }) => {
+    await guest(page)
+    await openDrawer(page, false)
+    expect(await seedKnown(page), "premise").toEqual({ mastered: 1, known: 1 })
+    expect((await card(page)).text, "premise: the card counts the move").toBe("1 mastered · 1 move")
+    await page.evaluate(() => {
+      const a = (window as W).__neural
+      a.__realOptionsFor = a.optionsFor
+      a.optionsFor = function () { throw new Error("the known seat's hand fails") }
+      a._movesRev++; a._paintBadge()
+    })
+    expect(await card(page), "the moves left out, the mastered kept: no '0 moves'").toMatchObject({ text: "1 mastered", shown: true })
+    await account(page, false)
+    await expect(page.locator(`${ACCT} [data-account-mastered]`), "Mastered is still there").toHaveCount(1)
+    await expect(page.locator(`${ACCT} [data-account-moves]`), "no moves row: never 'Moves known 0 of …'").toHaveCount(0)
+    await page.evaluate(() => { const a = (window as W).__neural; a.optionsFor = a.__realOptionsFor })
+  })
+})
+
+// ── 4. A GI / NO-GI FLIP WITH THE SIDEBAR OPEN ───────────────────────────────────────────────────────────────────────────────────
+test.describe("a gi / no-gi flip with the sidebar open, 1440x900", () => {
+  test.use({ viewport: { width: 1440, height: 900 } })
+  test("the flip, made in Settings over the open drawer, repaints the card and Account for the new ruleset at once", async ({ page }) => {
+    await guest(page)
+    await openDrawer(page, false)
+    // a move known in gi that no no-gi hand deals: a seat dealt in gi, and a technique of its hand that no-gi does not have
+    const seeded = await page.evaluate((day) => {
+      const a = (window as W).__neural
+      if (a._giMode !== "gi") return null
+      for (const n of a.nodes) {
+        if (n.ty !== "positions" || !a.rsAllowsIdx(n.idx)) continue
+        const o = a._ordById.get(a.siteIdOf(n.id)); if (o == null) continue
+        for (const role of ["top", "bottom"]) {
+          // the dealt hand's own option nodes (`_dealtOpts`, what `_dealtOrds` files by), and the corpus's verdict on each
+          const only = (a._dealtOpts(n.idx, role) || []).find((d: W) => a.nodes[d.idx]?.cal?.avail?.nogi === false)
+          if (only) {
+            const ord = String(a._ordById.get(a.siteIdOf(a.nodes[only.idx].id)))
+            a.moves = { [o + "/" + role]: { [ord]: [day - 1, 3, day - 4, 1] } }; a._movesRev = (a._movesRev || 0) + 1; a._paintBadge()
+            return { seat: n.id + "/" + role, move: a.nodes[only.idx].id, known: a._movesKnown() }
+          }
+        }
+      }
+      return null
+    }, DAY)
+    expect(seeded, "premise: a gi-only move is known").toMatchObject({ known: 1 })
+    expect((await card(page)).text, "premise: the card counts it in gi").toBe("1 move")
+    await press(page, ".ng-you-cog", "the cog", false)
+    await journey(page).settingsAtRest()
+    await press(page, "[data-settings-gi] button:nth-child(2)", "No-gi", false)
+    await expect.poll(() => page.evaluate(() => (window as W).__neural._giMode), { message: "premise: the ruleset is no-gi" }).toBe("nogi")
+    expect(await page.evaluate(() => !!(window as W).__neural.deckShown), "premise: the drawer is open under Settings").toBe(true)
+    expect(await card(page), "the card counts no-gi's moves at once: none known, so it says nothing").toMatchObject({ text: "", shown: false })
+    await press(page, "#ng-stab-account", "Account in Settings", false)
+    await expect(page.locator(`${ACCT} [data-account-moves] .ng-set-h`)).toHaveText("Moves you answered right the last time, in no-gi.")
+    await expect(page.locator(`${ACCT} [data-account-moves] .ng-set-t`)).toHaveText(/^Moves known 0 of \d[\d,]*$/)
+  })
+})
+
+// ── 5. A REAL SIGN-OUT, THE STAND-IN CLOUD HOLDING THE ACCOUNT'S LIST ────────────────────────────────────────────────────────────
+for (const [label, viewport, touch] of SIZES) {
+  test.describe(`sign out, ${label}`, () => {
+    test.use(touch ? { viewport, hasTouch: true, isMobile: true } : { viewport })
+    test(`Sign out shuts Settings before it signs out; the guest holds none of the account's lists, the cloud still does (${label})`, async ({ page }) => {
+      await signedIn(page)
+      await page.evaluate(() => {
+        const a = (window as W).__neural, node = a.nodes.find((n: W) => n.o != null && n.ty === "positions")
+        const id = a.newList("Account practice"); a.addToList(node.id, id); a._flushSave()
+      })
+      expect(await listNames(page), "premise: the account holds its list").toContain("Account practice")
+      const cloudNames = () => page.evaluate((id) => Object.values(((window as W).__authOwnerFixture.cloudOf(id) || {}).lists || {}).map((r: W) => r.name), PLAYER.id)
+      await expect.poll(cloudNames, { message: "premise: the stand-in cloud holds the account's list", timeout: 20_000 }).toContain("Account practice")
+      // the facade's sign-out, HELD until released, recording what was up when it was asked
+      await page.evaluate(() => {
+        const w = window as W, A = w.__bjjAuth, real = A.signOut
+        w.__so = { calls: [] as W[] }
+        A.signOut = (...x: unknown[]) => {
+          const m = w.__neural.modalRef.current as HTMLElement
+          w.__so.calls.push({ modal: m.style.display, account: !!document.querySelector('[data-settings-group="account"]') && m.style.display === "flex" })
+          return new Promise((res) => { w.__so.release = () => res(real.apply(A, x)) })
+        }
+      })
+      await account(page, touch)
+      await press(page, `${ACCT} [data-account="signout"]`, "Sign out", touch)
+      await expect.poll(() => page.evaluate(() => (window as W).__so.calls.length), { message: "the sign-out was asked once" }).toBe(1)
+      expect(await page.evaluate(() => (window as W).__so.calls[0]), "Settings was shut BEFORE the sign-out was asked").toEqual({ modal: "none", account: false })
+      expect(await settingsOn(page), "and stays shut while the sign-out is held").toBe(null)
+      await expect(page.locator(".ngAcctChip b"), "still the account while it is held").toHaveText(PLAYER.name)
+      await page.evaluate(() => (window as W).__so.release())
+      await waitNeuralAuthOwner(page, null)
+      await expect(page.locator(".ngAcctChip"), "back to Guest").toContainText("Guest")
+      expect(await listNames(page), "the guest holds none of the account's lists").not.toContain("Account practice")
+      expect(await cloudNames(), "and the cloud still holds them").toContain("Account practice")
+      expect(await settingsOn(page), "no Settings over the guest").toBe(null)
+    })
+  })
+}
+
+// ── 6. THE CARD NEVER ASKS FOR THE CORPUS TOTAL ──────────────────────────────────────────────────────────────────────────────────
+test.describe("the card's count, 1440x900", () => {
+  test.use({ viewport: { width: 1440, height: 900 } })
+  test("the card counts what you know without the corpus total: M is counted only when Account asks for it", async ({ page }) => {
+    await page.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d }, DAY)
+    await journey(page).boot("/", { initialState: { v: 2, rec: { "Mount|Top": 3 }, moves: { [SEAT]: { [MOVE]: [DAY - 1, 3, DAY - 4, 1] } } } })
+    await page.waitForFunction(() => !!(window as W).__neural?._progressLoaded && !!(window as W).__neural?.nodes?.length)
+    await openDrawer(page, false)
+    await expect.poll(async () => (await card(page)).text, { message: "the card says what the record holds" }).toBe("1 mastered · 1 move")
+    // shut and opened again: the card repaints on every open, and still never asks for M
+    await page.evaluate(() => (window as W).__neural.setDeckOpen(false)); await openDrawer(page, false)
+    expect(await page.evaluate(() => (window as W).__neural._movesTotals ?? null), "no corpus walk: `_movesTotals` was never counted").toBe(null)
+    await account(page, false)
+    await expect(page.locator(`${ACCT} [data-account-moves] .ng-set-t`)).toHaveText(/^Moves known 1 of \d[\d,]*$/)
+    expect(await page.evaluate(() => Object.keys((window as W).__neural._movesTotals || {})), "Account's line counts M, once, for its ruleset").toEqual(["gi"])
+  })
+})
+
+// ── 7. THE LAST LINE'S TARGETS ───────────────────────────────────────────────────────────────────────────────────────────────────
+for (const [label, viewport] of [["1440x900", { width: 1440, height: 900 }], ["390x631", { width: 390, height: 631 }], ["360x640", { width: 360, height: 640 }]] as const) {
+  test.describe(`the last line's targets, ${label}`, () => {
+    test.use({ viewport })
+    test(`every word of the last line is its own target at nine points, under the name's column, inside the drawer (${label})`, async ({ page }) => {
+      await guest(page)
+      await openDrawer(page, false)
+      const read = await page.evaluate(() => {
+        const line = document.querySelector(".ng-last") as HTMLElement, name = (document.querySelector(".ngAcctChip b") as HTMLElement).getBoundingClientRect()
+        const L = line.getBoundingClientRect(), D = (document.querySelector(".ng-drill") as HTMLElement).getBoundingClientRect()
+        const items = [...line.children].map((el) => {
+          // the target is the word and 6 px either side, down to the foot's edge (`.ng-last>:after`, inset 0 -6px -12px); a point 1 px in
+          const r = el.getBoundingClientRect(), x0 = r.left - 6 + 1, x1 = r.right + 6 - 1, y0 = r.top + 1, y1 = r.bottom + 12 - 1
+          const pts: [number, number][] = []
+          for (const fx of [0, 0.5, 1]) for (const fy of [0, 0.5, 1]) pts.push([x0 + (x1 - x0) * fx, y0 + (y1 - y0) * fy])
+          const own = pts.filter(([x, y]) => { const t = document.elementFromPoint(x, y); return !!t && (t === el || el.contains(t)) }).length
+          const word = el.querySelector("i")
+          return { what: el.getAttribute("data-last") || "github", own, h: Math.round(r.height + 12), word: word ? getComputedStyle(word).display !== "none" : null }
+        })
+        return { items, left: Math.round(L.left - name.left), inside: L.left >= D.left && L.right <= D.right + 0.5 && L.bottom + 12 <= Math.min(D.bottom, innerHeight) + 0.5 }
+      })
+      expect(read.items.map((i) => i.what), "Feedback, Terms, Privacy, GitHub").toEqual(["feedback", "terms", "privacy", "github"])
+      for (const i of read.items) expect(i.own, `${i.what}: all nine points of its target are its own`).toBe(9)
+      for (const i of read.items) expect(i.h, `${i.what}: a 36 px target (24 of line, 12 under it)`).toBe(36)
+      expect(read.left, "the line starts under the name").toBe(0)
+      expect(read.inside, "whole inside the drawer and the screen").toBe(true)
+      expect(read.items[3].word, viewport.width < 380 ? "under 380 px the word GitHub goes, its star stays" : "the word GitHub shows").toBe(viewport.width >= 380)
+    })
+  })
+}
+
+// ── 8. THE ACCOUNT ROW UNDER MASTER THE GAME'S CARD KEEPS ITS REST BOXES (account-menu.spec.ts claim 11, R4) ──────────────────────
+for (const [label, viewport, touch] of [["1440x900 by mouse", { width: 1440, height: 900 }, false]] as const) {
+  test.describe(`the account row under the card, ${label}`, () => {
+    test.use(touch ? { viewport, hasTouch: true, isMobile: true } : { viewport })
+    test(`the account row keeps its rest boxes with Master the game's card open from the slab (${label})`, async ({ page }) => {
+      await journey(page).boot("/")
+      await page.waitForFunction(() => !!(window as W).__neural?._progressLoaded)
+      /** the row's boxes to a tenth of a pixel: the badge, the guest's link and its text (a range over it), the cog, the last line's four */
+      const row = () => page.evaluate(() => {
+        const b = (r: DOMRect) => [r.left, r.top, r.width, r.height].map((v) => Math.round(v * 10) / 10)
+        const cta = document.querySelector(".ngSignupCta") as HTMLElement, rg = document.createRange(); rg.selectNodeContents(cta)
+        return { badge: b(document.querySelector(".ngAcctChip")!.getBoundingClientRect()), link: b(cta.getBoundingClientRect()), text: b(rg.getBoundingClientRect()),
+          cog: b(document.querySelector(".ng-you-cog")!.getBoundingClientRect()), last: [...document.querySelectorAll(".ng-last>*")].map((e) => b(e.getBoundingClientRect())) }
+      })
+      await press(page, ".ng-logo", "the drawer icon", touch)
+      await expect.poll(() => page.evaluate(() => !!(window as W).__neural.deckShown), { message: "premise: the drawer is open" }).toBe(true)
+      await expect(page.locator(".ngSignupCta"), "premise: a guest's link in the account row").toBeVisible()
+      const rest = await row()
+      expect([rest.link[3], rest.cog[3], ...rest.last.map((l) => l[3])], "premise: at rest the link is 16 px tall, the cog 34, the last line's words 24").toEqual([16, 34, 24, 24, 24, 24])
+      await press(page, '[data-goal-slab] [data-b="due"]', "the goal slab", touch)
+      await expect(page.locator(".ng-drill[data-practice-page]"), "premise: the slab opened Master the game").toHaveCount(1)
+      await expect(page.locator(".ngSignupCta"), "premise: the link is still there").toBeVisible()
+      const open = await row()
+      test.info().annotations.push({ type: "measured", description: JSON.stringify({ rest, open }) })
+      expect(open, "the badge, the link, its text, the cog and the last line where they were at rest").toEqual(rest)
+      expect(Math.max(...open.last.map((l) => l[1] + l[3])), "the last line inside the screen").toBeLessThanOrEqual(viewport.height)
+    })
+  })
+}

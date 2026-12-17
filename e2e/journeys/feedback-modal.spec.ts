@@ -13,7 +13,8 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  * exactly one column gap below whatever control is above it (the "about:" row when a state is
  * current, the technique selector otherwise), which is the same distance as the technique selector -> "about:" (U67 a).
  *
- * U67 a merges both entry points into the badge menu's single `[data-menu-feedback]` row.
+ * U67 a merges both entry points into one Feedback entry: the badge menu's `[data-menu-feedback]` row until v1.409.0, the
+ * sidebar's last line, `[data-last="feedback"]`, since (SIDE2, the owner's 17 Dec).
  * `openFeedback()` has one textarea and an optional technique-request checkbox; footer-feedback
  * pins reachability from every tab. Every control
  * here is reached with `j.clickByMouse` — never `locator.click()`, which dispatches ON the element
@@ -106,8 +107,7 @@ test("U67 a: the merged form submits both feedback kinds with the current page",
     (x: any) => ["neural_issue_reported", "neural_technique_requested"].includes(x.e),
   ));
   for (const [index, technique] of [false, true, false].entries()) {
-    await j.openAccountMenu();
-    await j.clickByMouse("[data-menu-feedback]", "the single Feedback row");
+    await j.pressLast("feedback", "the single Feedback row");
     await expect(page.locator("[data-feedback-title]")).toHaveText("Feedback");
     await expect(page.locator(".ng-modal textarea"), "U67 a: one text box for both kinds").toHaveCount(1);
     const ctx = page.locator("[data-feedback-ctx]");
@@ -151,9 +151,9 @@ for (const vp of [
     });
 
     for (const entry of ENTRIES) {
-      await page.evaluate(() => (window as any).__neural.openPane("explore")); await j.openAccountMenu(); // U67 a: both kinds use the same badge-menu entry
+      await page.evaluate(() => (window as any).__neural.openPane("explore")); await j.openFoot(); // U67 a: both kinds use the same entry (the sidebar's last line since v1.409.0)
       await page.waitForTimeout(300);
-      const entryLink = page.locator("[data-menu-feedback]");
+      const entryLink = page.locator('[data-last="feedback"]');
       await expect(entryLink, `${entry.kind}: exactly one entry`).toHaveCount(1);
       if (entry.kind === "issue" && vp.width === 390) {
         const lines = await entryLink.evaluate(async (el) => {
@@ -167,7 +167,7 @@ for (const vp of [
       await expect.soft(entryLink, `${entry.kind}: entry copy`).toHaveText(
         "Feedback",
       );
-      await j.clickByMouse("[data-menu-feedback]", `the "${entry.title}" entry in the badge menu`);
+      await j.clickByMouse('[data-last="feedback"]', `the "${entry.title}" entry on the sidebar's last line`);
       await page.waitForTimeout(300);
       expect(await modalOpen(page), `${entry.kind}: the entry opens the modal`).toBe(true);
 
@@ -259,9 +259,9 @@ for (const vp of [
       });
 
       // and the close control by mouse: reopen, close, nothing captured
-      await page.evaluate(() => (window as any).__neural.openPane("explore")); await j.openAccountMenu(); // U67 a: both kinds use the same badge-menu entry
+      await page.evaluate(() => (window as any).__neural.openPane("explore")); await j.openFoot(); // U67 a: both kinds use the same entry (the sidebar's last line since v1.409.0)
       await page.waitForTimeout(300);
-      await j.clickByMouse("[data-menu-feedback]", `${entry.kind}: the entry, again`);
+      await j.clickByMouse('[data-last="feedback"]', `${entry.kind}: the entry, again`);
       await page.waitForTimeout(300);
       await j.clickByMouse("[data-feedback-close]", `${entry.kind}: the close control`);
       await page.waitForTimeout(150);
@@ -287,9 +287,9 @@ test("both feedback events carry signed_in true after the session user is applie
   await expect(page.locator(".ngAcctChip")).toContainText("Feedback Tester");
 
   for (const entry of ENTRIES) {
-    await page.evaluate(() => (window as any).__neural.openPane("explore")); await j.openAccountMenu(); // U67 a: both kinds use the same badge-menu entry
+    await page.evaluate(() => (window as any).__neural.openPane("explore")); await j.openFoot(); // U67 a: both kinds use the same entry (the sidebar's last line since v1.409.0)
     await page.waitForTimeout(300);
-    await j.clickByMouse("[data-menu-feedback]", `${entry.kind}: signed-in entry`);
+    await j.clickByMouse('[data-last="feedback"]', `${entry.kind}: signed-in entry`);
     await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur());
     await j.clickByMouse("[data-feedback-text]", `${entry.kind}: signed-in textarea`);
     const said = `Signed-in ${entry.kind} feedback`;

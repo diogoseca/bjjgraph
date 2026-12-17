@@ -212,8 +212,10 @@ const panelOf = (card) => card.querySelector('[role="tabpanel"]').getAttribute("
 const key = (card, k) => card.querySelector('[role="tablist"]').fire("keydown", { key: k });
 // SET1 (v1.295.3): seven groups of one page, the five old ids kept and `reading` and `app` added (NG_SETTINGS_TABS).
 // SETH2 A (v1.298.2, the owner): General (`app`) first; the others keep their order, and Settings opens on the first.
-const FIVE = ["app", "flashcards", "rolling", "reading", "modifiers", "notifications", "shortcuts"];
-const FOUR = ["app", "flashcards", "rolling", "reading", "modifiers", "shortcuts"];
+// SIDE2 (v1.409.0, the owner, 17 Dec): Account second, what the badge opens; General stays first. (The names FIVE and FOUR are
+// the DIGEST2 claims' own, kept: with and without Email.)
+const FIVE = ["app", "account", "flashcards", "rolling", "reading", "modifiers", "notifications", "shortcuts"];
+const FOUR = ["app", "account", "flashcards", "rolling", "reading", "modifiers", "shortcuts"];
 const digest = (card) => card.querySelector("[data-digest-setting]");
 // v1.259.1's own words, copied from that version's settings-ui.src.js, so "to the letter" has a fixed oracle.
 const V1259_ROW = "After a day you reviewed something: your techniques, your Game Knowledge, your streak — mailed to player@example.com.";
@@ -354,7 +356,7 @@ test("SET1: one page of groups in their order, each old id lighting its own; art
   assert.equal(inGroup("[data-settings-shows]"), "rolling"); assert.equal(inGroup('[data-layer-toggle="hand"]'), "rolling");
   assert.equal(card.querySelector('[data-layer-toggle="card"]'), null, "the card's tick left for the row of three (SETH2 B)");
   assert.equal(card.querySelector('[data-layer-toggle="film"]'), null, "the film's own row is gone: Video is the one switch");
-  assert.deepEqual(card.querySelectorAll('[role="tab"]').map((t) => t.textContent), ["General", "Practice", "Rolling", "Articles", "Your odds", "Keyboard"]);
+  assert.deepEqual(card.querySelectorAll('[role="tab"]').map((t) => t.textContent), ["General", "Account", "Practice", "Rolling", "Articles", "Your odds", "Keyboard"]);
   const notes = card.querySelectorAll(".ng-set-note").map((n) => n.textContent);
   assert.deepEqual(notes, [NOTE, NOTE], "the owner's note, word for word: the head's copy and the phone's, which scrolls");
   assert.ok(!/⚠/.test(card.textContent), "no emoji");
@@ -548,4 +550,37 @@ test("the modifiers' quiet line says where they are kept: on this device for a g
   const host = card.querySelector(".ng-set-mods");
   assert.ok(host.children[0].contains(host.querySelector("[data-mods-saved]")), "inside the head");
   assert.ok(host.children[1].querySelector("input"), "the search box is still the second block");
+});
+
+// SIDE2 (v1.409.0; the owner, 17 Dec: "settings make no sense, it should go straight to settings"): the badge opens Settings on
+// ACCOUNT, the group that holds what the badge's menu did. A guest is offered Create account (filled) and Log in; an account sees
+// its address only inside the analytics mark and Sign out, which CLOSES SETTINGS BEFORE IT SIGNS OUT (the owner's swap remounts the
+// app under an open modal otherwise). The browser half, with a stand-in cloud that holds the account's progress, is
+// e2e/journeys/sidebar-foot.spec.ts; the mutant foot-signout-order (closeModal after signOut) turns this test red.
+test("Account: a guest's Create account and Log in; an account's address inside the mark, and Sign out closes Settings before it signs out", async () => {
+  const { app, card } = fixture(), asked = [];
+  app.openAuth = (mode) => asked.push(mode);
+  assert.equal(await app.openSettings("account"), true);
+  assert.equal(selectedTab(card), "account", "the badge's group is lit");
+  const g = card.querySelector('[data-settings-group="account"]');
+  assert.ok(g, "Account is drawn");
+  assert.equal(g.querySelector(".ng-set-t").textContent, "Guest");
+  assert.deepEqual(g.querySelectorAll("[data-account]").map((b) => [b.getAttribute("data-account"), b.textContent]),
+    [["create", "Create account"], ["login", "Log in"], ["mastered", "Show them"]]);
+  g.querySelector('[data-account="create"]').click(); g.querySelector('[data-account="login"]').click();
+  assert.deepEqual(asked, ["create", "login"]);
+  assert.equal(g.querySelector("[data-account-moves]"), null, "no graph in: no moves row, never a false 0");
+
+  const { app: acct, card: c2, modal: m2 } = fixture(), order = [];
+  acct.user = { name: "Player", initial: "P", email: "player@example.com" };
+  acct._auth = () => ({ signOut: async () => { order.push("signOut while Settings is " + m2.style.display); return {}; } });
+  acct._clearAuthUser = () => order.push("cleared");
+  assert.equal(await acct.openSettings("account"), true);
+  const g2 = c2.querySelector('[data-settings-group="account"]');
+  const mark = g2.querySelector(".ng-set-t").querySelector(".ph-no-capture");
+  assert.ok(mark, "the address is inside the analytics mark");
+  assert.equal(mark.textContent, "player@example.com");
+  assert.equal(g2.querySelector('[data-account="create"]'), null, "no Create account for an account");
+  g2.querySelector('[data-account="signout"]').click(); await flush();
+  assert.deepEqual(order, ["signOut while Settings is none", "cleared"], "Settings is shut before the sign-out is asked");
 });

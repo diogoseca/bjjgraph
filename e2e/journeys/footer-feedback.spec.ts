@@ -2,7 +2,9 @@ import { expect, test } from "@playwright/test";
 import { journey } from "../dsl";
 
 /**
- * THE BADGE MENU'S MERGED FEEDBACK ROW (U67 a, v1.242.0; originally v1.105.5, owner): "Requesting a missing technique or
+ * THE MERGED FEEDBACK ROW, ON THE SIDEBAR'S LAST LINE (SIDE2, v1.409.0, the owner's 17 Dec: "the terms, privacy, stars, and
+ * feedback should be a final line under the user card"; the badge's menu held it from v1.242.0, U67 a, until then; originally
+ * v1.105.5, owner): "Requesting a missing technique or
  * reporting an issue should be done using post hoc [PostHog]. It should not be done using
  * GitHub. But there could be a GitHub icon in there... how many stars that project has."
  *
@@ -11,9 +13,11 @@ import { journey } from "../dsl";
  * to drag it 22.4px left of its own label.
  *
  * Submit is a plain `track()` capture with the text as a property — PostHog-native collection,
- * no backend. The GitHub chip is a link always; the star count paints only from a day-cached
- * value or a successful lazy fetch (the harness aborts non-localhost requests, so in test the
- * chip must stay a plain link and NEVER throw — the .catch is load-bearing).
+ * no backend. The GitHub link is a link always, "GitHub ★"; the star count paints after the star only from a day-cached
+ * value or a successful lazy fetch (the harness aborts non-localhost requests, so in test the link must stay "GitHub ★"
+ * and NEVER throw — the .catch is load-bearing). The count is asked for when the sidebar opens, never at boot, and once a
+ * page (SIDE2: until v1.409.0 when the menu first rendered); the second test pins both. Its mutant, gh-at-boot
+ * (tests/artifacts/neural_app_mutants.mjs), asks at boot and is red at "no request before the sidebar opens".
  */
 
 test("one Feedback row is reachable on every tab, and both kinds reach PostHog @curated", async ({
@@ -30,19 +34,17 @@ test("one Feedback row is reachable on every tab, and both kinds reach PostHog @
   await page.evaluate(() => (window as any).__neural.openPane("explore"));
   await page.waitForTimeout(400);
 
-  // v1.242.0: the pane foot's links moved into the badge's menu (owner U46 b), one press away from
-  // every view of the drawer
+  // v1.242.0: the pane foot's links moved into the badge's menu (owner U46 b); v1.409.0 (SIDE2): onto the last line under
+  // the card, in view on every view of the drawer that shows the foot
   for (const tab of ["explore", "challenges", "history"]) {
     await page.evaluate((t) => (window as any).__neural.openPane(t), tab);
-    await j.openAccountMenu();
-    await expect(page.locator('[data-menu-feedback]'), `row from ${tab}`).toBeVisible();
-    await expect(page.locator("[data-gh-chip]"), `chip from ${tab}`).toBeVisible();
-    await page.keyboard.press("Escape");
+    await j.openFoot();
+    await expect(page.locator('[data-last="feedback"]'), `row from ${tab}`).toBeVisible();
+    await expect(page.locator("[data-gh-chip]"), `link from ${tab}`).toBeVisible();
   }
-  await j.openAccountMenu();
 
   // request a technique: modal, typed text, send → ONE capture with the text + context node
-  await j.clickByMouse('[data-menu-feedback]', "the Feedback entry");
+  await j.pressLast("feedback", "the Feedback entry");
   await page.waitForTimeout(300);
   const ta = page.locator("[data-feedback-text]");
   await expect(ta).toBeVisible();
@@ -106,8 +108,7 @@ test("one Feedback row is reachable on every tab, and both kinds reach PostHog @
   await expect(page.locator(".ng-modal"), "Send closes the modal").toBeHidden();
 
   // report an issue: the OTHER event name, and an empty send goes nowhere
-  await j.openAccountMenu();
-  await j.clickByMouse('[data-menu-feedback]', "the same Feedback entry");
+  await j.pressLast("feedback", "the same Feedback entry");
   await page.waitForTimeout(300);
   await j.clickByMouse("[data-feedback-send]", "empty Send must not capture");
   await j.clickByMouse("[data-feedback-text]", "the issue textarea");
@@ -120,26 +121,39 @@ test("one Feedback row is reachable on every tab, and both kinds reach PostHog @
   expect(issues[0].p.text).toContain("escape tray");
 });
 
-test("the GitHub chip paints a day-cached star count, stays a plain link without one, and never throws", async ({
+test("the GitHub link paints a day-cached star count and reads GitHub ★ without one, asks once a page and only once the sidebar opens, and never throws", async ({
   page,
 }) => {
   const j = journey(page);
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(String(e)));
+  let gh = 0;
+  page.on("request", (r) => { if (r.url().startsWith("https://api.github.com/")) gh++; });
 
   await j.boot("/");
-  // no cache, fetch aborted by the harness → plain "GitHub" link, zero page errors
-  await page.evaluate(() => (window as any).__neural.openPane("explore"));
-  await j.openAccountMenu();
-  await expect(page.locator("[data-gh-label]")).toHaveText("GitHub");
+  await page.waitForFunction(() => !!(window as any).__neural?._progressLoaded);
+  await page.waitForTimeout(1500);   // boot's own idle work has run
+  expect(gh, "no request before the sidebar opens").toBe(0);
+  // no cache, fetch aborted by the harness → "GitHub ★", zero page errors
+  await j.openFoot();
+  await expect(page.locator("[data-gh-chip]"), "the link says where it goes").toHaveText("GitHub ★");
+  await expect(page.locator("[data-gh-label]")).toHaveText("★");
+  await expect(page.locator("[data-gh-chip]")).toHaveAttribute("aria-label", "GitHub: star the project");
+  await expect.poll(() => gh, { message: "the sidebar's first open asked once" }).toBe(1);
+  await j.clickByMouse(".ng-explorer-close", "the drawer's own close");
+  await j.openFoot();
+  await expect(page.locator("[data-gh-chip]")).toHaveText("GitHub ★");
+  await page.waitForTimeout(300);
+  expect(gh, "a second open the same page asks nothing more").toBe(1);
 
-  // seed the day cache, re-boot: the chip paints the count without any network
+  // seed the day cache, re-boot: the link paints the count without any network
   await page.evaluate(() => localStorage.setItem("gh-stars", JSON.stringify({ n: 1234, at: Date.now() })));
   await j.boot("/", { preserveStorage: true });
-  await page.evaluate(() => (window as any).__neural.openPane("explore"));
-  await j.openAccountMenu();
+  await j.openFoot();
   await expect(page.locator("[data-gh-label]")).toHaveText("★ 1.2k");
+  await expect(page.locator("[data-gh-chip]")).toHaveText("GitHub ★ 1.2k");
   await expect(page.locator("[data-gh-chip]")).toHaveAttribute("href", "https://github.com/diogoseca/bjjgraph");
+  expect(gh, "the day's cache: no request at all").toBe(1);
 
   expect(errors, "the aborted fetch never surfaced as a page error").toHaveLength(0);
 });
