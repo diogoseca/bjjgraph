@@ -6,11 +6,15 @@
 // v1.253.0 (owner, U114 a, 2026-11-09: "retire those 2 components"): the article's ✕ and the shelf were the only writers of readerBook,
 // landMap and landFeedback, so those three are never read again either: a saved "off" can strand nobody. The article-away map view,
 // hiding the map and hiding the game's feedback went with them (his call).
-import { NG_METER, NG_METER_PAGE, ngMeterYM, ngMeterMonth, ngMeterSite, ngMeterRead, ngMeterAdd, ngMeterHalf, ngMeterCounts, ngMeterCards, ngMeterCardsLine, NG_WALL_SHOWN, NG_WALL_ACTION, NG_WALL_ACTIONS, NG_WALL_HOST, ngWallProps } from "./meter.src.js";
+import { NG_METER, NG_METER_PAGE, ngMeterYM, ngMeterMonth, ngMeterSite, ngMeterRead, ngMeterAdd, ngMeterHalf, ngMeterCounts, ngMeterCards, ngMeterCardsLine, NG_WALL_SHOWN, NG_WALL_ACTION, NG_WALL_ACTIONS, NG_WALL_HOST, ngWallProps, NG_EDGE_MS } from "./meter.src.js";
 // METER1: the session replay and autocapture skip any element carrying the app's no-capture class (`NG_NO_CAPTURE` in app.src.jsx,
 // the same string; the eager constant cannot reach this bundle), so the meter's count line and its wall's panel are never recorded.
 const NO_CAPTURE = "ph-no-capture";
 let meterSaid = false;   // the meter's fail-open warning, said once a page (`meterFault`)
+// WALL2: an account's "is it unlimited?" answer, once per page load per account (`unlimited`); never stored
+const unlimitedOf = new Map();
+// a promise's answer, or null once `ms` have passed (the promise goes on; nobody reads it)
+const bounded = (ms, p) => Promise.race([p, new Promise(r => setTimeout(r, ms, null))]);
 const GAME_KEYS = { film: "landFilm", card: "landCard", hand: "landHand" };
 const CONTENT = /^\/(Positions|Transitions|Submissions|Principles|Learning|Systems)(?:\/|$)/i;
 const ROLES = /\/(Top|Bottom|Attacker|Defender)$/i;
@@ -203,7 +207,7 @@ export async function installReader(app) {
   // A grade, or a deck landing, can master a page: a walled one opens in place (`unwall`). A counted one gives its credit back by
   // itself: the count is read as the opened pages NOT mastered now (`meter`), so nothing needs writing when a deck is learned.
   app._meterCfg = NG_METER;
-  app._meterStat = app._meterStat || { decided: 0, counted: 0, walled: 0, free: 0, faults: 0 };
+  app._meterStat = app._meterStat || { decided: 0, counted: 0, walled: 0, free: 0, faults: 0, recorded: 0, proved: 0, asked: 0, unlimited: 0 };
   const knowledge = app._publishKnowledge;
   app._publishKnowledge = function (...args) { const result = knowledge.apply(this, args); reader.unwall(); return result; };
   const apply = app._applyLayers;
@@ -324,6 +328,9 @@ class Reader {
     // identifies this cached article; location.pathname would reuse the wrong page.
     const slug = document.body.dataset.slug;
     if (slug && document.querySelector("article")) this.cache.set(cleanPath("/" + slug), this.extract(document));
+    // WALL2: the edge holds when the page it served carries its paywall markup (every article while `METER_HOLD` is on), or a
+    // page the reader fetched answered with its verdict (`fetchPage`). Learned, never stored; until then nothing new is sent.
+    this.edgeOn = !!document.querySelector("article.bjj-metered");
     this.root = app._readerEl = element("section", { class: "ng-reader", "aria-label": "Reading", "data-reader": "", tabindex: "-1" });
     this.root.style.pointerEvents = "none";
     // Clicking question text gives subsequent keys to the game, rather than
@@ -405,24 +412,64 @@ class Reader {
   // the landing's question (`readingInteraction` -> `_declineLandQ`) on a page a map tap had walled: "Keep playing" spent the very
   // question that would earn the page.
   gameInput(event) { const path = event.composedPath(); return path.includes(this.game) || !!this.meterAction && path.includes(this.meterAction); }
-  extract(doc) {
+  // `judged`: the edge decided this page (its markup, or its verdict on the fetch); `held`: it served the page held, its wall in it
+  extract(doc, verdict) {
     const article = doc.querySelector("article");
     if (!article) throw new Error("This page has no article.");
     return {
       title: doc.querySelector("h1.article-title, .article-title, h1")?.textContent?.trim() || doc.title.split(" | ")[0],
       tab: doc.title,
       html: article.innerHTML,
+      judged: !!verdict || article.classList.contains("bjj-metered"),
+      held: !!article.querySelector("[data-allowance-wall]"),
     };
   }
-  async page(path, signal) {
-    if (this.cache.has(path)) return this.cache.get(path);
-    const response = await fetch(path, { signal, credentials: "same-origin" });
-    if (!response.ok) throw new Error("The article could not be loaded (" + response.status + ").");
-    const record = this.extract(new DOMParser().parseFromString(await response.text(), "text/html"));
-    this.cache.set(path, record);
-    // A small session cache, not a second copy of the corpus.
-    if (this.cache.size > 8) this.cache.delete(this.cache.keys().next().value);
+  // WALL2 (site/allowance-edge.mjs judges every article GET while its hold is on). `prove` gives what the app tells the edge
+  // about this page (`proof`), asked only once the app knows the edge holds. A HELD page is never kept: the navigation's own is
+  // shown as it came unless the app has what the navigation could not carry (a claim or a session), and then the edge is asked
+  // once more with it; a held answer to a fetch sent before the app knew is asked again the same way, once.
+  async page(path, signal, prove) {
+    const kept = this.cache.get(path), st = this.app._meterStat;
+    if (kept && !kept.held) return kept;
+    let proof = this.edgeOn && prove ? await prove() : null;
+    if (kept && !proof?.strong) return kept;
+    if (kept) st.asked++;
+    let record = await this.fetchPage(path, signal, proof);
+    if (record.held && !proof && this.edgeOn && prove && (proof = await prove())?.strong) { st.asked++; record = await this.fetchPage(path, signal, proof); }
+    if (record.held) this.cache.delete(path);
+    else {
+      this.cache.set(path, record);
+      // A small session cache, not a second copy of the corpus.
+      if (this.cache.size > 8) this.cache.delete(this.cache.keys().next().value);
+    }
     return record;
+  }
+  async fetchPage(path, signal, proof) {
+    if (proof) this.app._meterStat.proved++;
+    // no proof, no headers: the very request the app sent before WALL2
+    const response = await fetch(path, { signal, credentials: "same-origin", ...(proof && { headers: proof.headers }) });
+    if (!response.ok) throw new Error("The article could not be loaded (" + response.status + ").");
+    const verdict = response.headers.get("x-bjj-allowance");
+    if (verdict) this.edgeOn = true;
+    return this.extract(new DOMParser().parseFromString(await response.text(), "text/html"), verdict);
+  }
+  // WALL2: what the app tells the edge about one page: the device's count (`X-Bjj-Device`, which can only hold), a free claim
+  // when the page is free by the meter's own rules (`X-Bjj-Free`), and the session's token when signed in, asked for at most
+  // NG_EDGE_MS. Reads the device key and the session, writes nothing. `strong`: a claim or a token, what a navigation cannot carry.
+  async proof(path, intent, hit, pick) {
+    const a = this.app, headers = {};
+    try {
+      const site = ngMeterSite(path), s = ngMeterRead(window.localStorage, ngMeterMonth(a._epochDay()));
+      headers["X-Bjj-Device"] = "used=" + s.p.filter(x => ngMeterCounts(a, x)).length;
+      const claim = !ngMeterCounts(a, site) ? "answered" : s.p.includes(site) || path === this.whole ? "opened" : s.f.includes(site) || !this.meterChosen(intent, hit, pick) ? "landing" : "";
+      if (claim) headers["X-Bjj-Free"] = claim;
+    } catch (e) { this.meterFault("proof", e); }
+    const A = a._auth();
+    try {
+      const token = A?.isAuthenticated() && (await bounded(NG_EDGE_MS, A.getSession()))?.accessToken;
+      if (token) headers.Authorization = "Bearer " + token;
+    } catch (e) { /* no session: the page is asked for without one */ }
+    return { headers, strong: !!(headers["X-Bjj-Free"] || headers.Authorization) };
   }
   // The close of a page ends a request in flight (BGCLOSE-R1, F7: `_closePage`): no late render, no late address. A page
   // still loading leaves no path behind, so the next open of it loads it (`open`'s same-path return would keep the loading line).
@@ -476,25 +523,35 @@ class Reader {
     // keeps a failed fetch, which empties Explore's Principles and Learning lists for good, so the reader forgets the one it asked for,
     // once, and the next technique article (or Explore's next draw) asks again. Here and not in `_ensureConcepts`: the eager bundle.
     const a = this.app, concepts = TECHNIQUE.test(path) && a._ensureConcepts().then(list => { if (!list.length && a._conceptsMissing) a._conceptsWait = a._conceptsMissing = null; });
+    // WALL2: one proof per open, for the page and its hub or guide (one place, one answer)
+    let proved = null;
+    const prove = () => proved || (proved = this.proof(path, intent, hit, pick));
     try {
-      const record = await this.page(path, controller.signal);
+      const record = await this.page(path, controller.signal, prove);
       // A hub includes its context and the full default perspective below it. A
       // role arrival also carries the hub, including submission safety. Links to
       // the other perspective retain their own canonical URL and authored text.
       const hub = path.replace(ROLES, "");
       const pair = /^\/(Positions|Transitions|Submissions)\//i.test(path);
       let guidePath = path, context = null, guide = record;
-      if (pair && ROLES.test(path)) context = await this.page(hub, controller.signal);
+      if (pair && ROLES.test(path)) context = await this.page(hub, controller.signal, prove);
       else if (pair) {
         const roleLink = this.roleLinks(record.html, path)[0];
-        if (roleLink) { context = record; guidePath = roleLink.pathname; guide = await this.page(guidePath, controller.signal); }
+        if (roleLink) { context = record; guidePath = roleLink.pathname; guide = await this.page(guidePath, controller.signal, prove); }
       }
       if (serial !== this.renderSerial || this.app.__ngDestroyed) return;
-      // METER1: decided once, here, for the page about to be shown (never for one that failed to load or was overtaken)
-      this.metered = this.meter(path, intent, hit, pick);
+      // METER1: decided once, here, for the page about to be shown (never for one that failed to load or was overtaken).
+      // WALL2: ONE JUDGE PER PAGE. A page the edge judged is its verdict: the app's meter only records it.
+      this.metered = this.meter(path, intent, hit, pick, record.judged ? (record.held ? "held" : "whole") : null);
+      // WALL2: an unlimited account is never walled by the app's own meter
+      if (this.metered?.wall && await this.unlimited()) {
+        if (serial !== this.renderSerial || this.app.__ngDestroyed) return;
+        this.app._meterStat.unlimited++; this.metered = null;
+      }
       this.app._writeUrl(push ? url : undefined, push && { ngReading: true });
       this.render(...(this.last = [record.title, guide, guidePath, context, hub]));
-      this.whole = this.metered?.wall ? null : path;
+      // a held page is never "on screen whole": opening it again claims nothing
+      this.whole = this.metered?.wall || record.held ? null : path;
       this.root.dataset.readerReady = "true";
       this.wallSeen();
       this.sync();
@@ -524,13 +581,16 @@ class Reader {
   // site in it stays open all month, whatever its mastery later does, and the count against the limit is the number of its sites
   // NOT mastered NOW (ruling 2: 29 opened and one mastered are 29 used). Every throw, the storage's included, falls OPEN
   // through `meterFault`.
-  meter(path, intent, hit, pick) {
+  // WALL2, `edge`: the edge judged the page ("whole" or "held"), and its verdict is final. The meter then builds no wall: it
+  // RECORDS a page shown whole in its opened or free list (the same rules), so the count it sends next time is true, and a held
+  // page in neither; it reads and writes storage then even with its own switch off, since the edge holds.
+  meter(path, intent, hit, pick, edge) {
     const a = this.app, st = a._meterStat;
+    if (edge) return NG_METER_PAGE.test(path) && edge == "whole" ? this.meterRecord(path, intent, hit, pick) : null;
     if (!(NG_METER.on || window.__NG_METER_VISIT__) || !NG_METER_PAGE.test(path)) return null;
     try {
       st.decided++;
-      const node = a.nodes[hit.idx], half = ngMeterHalf(a, hit), picked = a.nodes[pick], site = ngMeterSite(path);
-      const chosen = intent || NG_METER.countRollLandings || !!(node && picked && a.siteIdOf(picked.id) === a.siteIdOf(node.id));
+      const half = ngMeterHalf(a, hit), site = ngMeterSite(path), chosen = this.meterChosen(intent, hit, pick);
       // ONE COUNT RULE (`ngMeterCounts`, P9): a page whose site adds nothing to the count (mastered, either half) is never walled
       if (path === this.whole || !ngMeterCounts(a, site)) { st.free++; return null; }
       const store = window.localStorage, month = ngMeterMonth(a._epochDay()), s = ngMeterRead(store, month);
@@ -543,6 +603,41 @@ class Reader {
       ngMeterAdd(store, month, site, "p"); st.counted++;
       return { used: used + 1 };
     } catch (e) { this.meterFault("decide", e); return null; }
+  }
+  // A chosen page (METER1's rule, one place): the reader's intent, a roll the player started from this place, or every landing
+  // while `countRollLandings` is on. Read by the decision and by the claim (`proof`).
+  meterChosen(intent, hit, pick) {
+    const a = this.app, node = a.nodes[hit.idx], picked = a.nodes[pick];
+    return !!(intent || NG_METER.countRollLandings || node && picked && a.siteIdOf(picked.id) === a.siteIdOf(node.id));
+  }
+  meterRecord(path, intent, hit, pick) {
+    const a = this.app, site = ngMeterSite(path);
+    try {
+      if (!ngMeterCounts(a, site)) return null;
+      const store = window.localStorage, month = ngMeterMonth(a._epochDay()), s = ngMeterRead(store, month);
+      if (!s.p.includes(site) && !s.f.includes(site)) { ngMeterAdd(store, month, site, this.meterChosen(intent, hit, pick) ? "p" : "f"); a._meterStat.recorded++; }
+    } catch (e) { this.meterFault("record", e); }
+    return null;
+  }
+  // WALL2: "is this account unlimited?", one question, one place that answers it: the database's `allowance_limit`
+  // (`subscription_tier = 'premium'`), read through `allowance_status()` (supabase/allowance_v1.sql, granted to signed-in
+  // readers), once per page load per account. Asked only before the app's own wall for a signed-in reader. No answer in
+  // NG_EDGE_MS, or no such function, FAILS OPEN (whole) and says so once.
+  async unlimited() {
+    const A = this.app._auth();
+    if (!A?.isAuthenticated?.()) return false;
+    try {
+      const s = await bounded(NG_EDGE_MS, A.getSession()), id = s?.user?.id, token = s?.accessToken, url = window.__SUPABASE_URL, key = window.__SUPABASE_ANON_KEY;
+      if (!id || !token || !url || !key) throw new Error("no session or no database");
+      if (!unlimitedOf.has(id)) {
+        const res = await bounded(NG_EDGE_MS, fetch(url.replace(/\/$/, "") + "/rest/v1/rpc/allowance_status", { method: "POST", body: "{}",
+          headers: { apikey: key, authorization: "Bearer " + token, "content-type": "application/json" } }));
+        const v = res?.ok ? await bounded(NG_EDGE_MS, res.json()) : null;
+        if (!v || typeof v !== "object" || !("limit" in v)) throw new Error("allowance_status " + (res ? res.status : "timed out"));
+        unlimitedOf.set(id, v.limit === null);
+      }
+      return unlimitedOf.get(id);
+    } catch (e) { this.meterFault("account", e); return true; }
   }
   // THE METER FAILS OPEN AND SAYS SO (traps §6.6): counted for journeys (`_meterStat.faults`), and one console line a page.
   meterFault(where, e) {

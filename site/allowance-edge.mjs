@@ -16,7 +16,11 @@
 //   · FREE (served whole, counted nowhere) when the app says so on its own fetch: the page's
 //     questions are answered, it was reached by a move in a roll, or the device opened it already
 //     this month (`X-Bjj-Free`). A navigation carries no such header, and one that claims to be a
-//     navigation is never read for it.
+//     navigation is never read for it. A CLAIM IS BOUNDED (WALL2, v1.410.0): it is admitted into its
+//     connection's free list for the month, at most METER_VISITOR_LIMIT × METER_FREE_FACTOR pages, by
+//     ONE conditional insert as the count is; a page already in the list is free again and spends
+//     nothing; past that the claim is not read and the page is judged as if none was made. A claim
+//     with no address or no store is judged as if none was made too.
 //   · A VERIFIED search crawler gets the whole article: its address must fall in the ranges its
 //     engine publishes, or (engines without published ranges) pass a reverse and forward DNS
 //     check of at most three names. A user-agent alone verifies nothing. Ranges that cannot be
@@ -35,7 +39,7 @@
 // Past the allowance the article is HELD BACK: the body, its headings, the contents list (it sits
 // outside the article) and the structured data are withheld; the response keeps the page's head
 // minus every structured-data block but the organisation and the breadcrumb, the title, the
-// article's opening paragraph and a short panel. The head's existing search description is kept
+// article's opening paragraph and a short panel. An embedded video is never charged for. The head's existing search description is kept
 // as today, by design: search results already show it. The inline graph slice (with the page's
 // flashcards) is dropped, and so is the page's alternate-format link. Every script outside the article
 // stays, so the app boots on a held page, shows the wall in its reader and reports it (WALLEV1,
@@ -71,10 +75,12 @@
 // `meter_daily` can undercount them; the log line is the complete record.
 //
 // THE NUMBERS are named Pages variables with defaults: a visitor's 30 new pages a month
-// (METER_VISITOR_LIMIT) and a factor of 3 for a connection (METER_NET_FACTOR), so a connection of
-// signed-out visitors is held at 90. A value that is not whole digits is the default.
+// (METER_VISITOR_LIMIT), a factor of 3 for a connection (METER_NET_FACTOR), so a connection of
+// signed-out visitors is held at 90, and a factor of 10 for a connection's free claims
+// (METER_FREE_FACTOR, WALL2), so a connection's free list holds at most 300 pages a month. A value
+// that is not whole digits is the default.
 
-export const METER_DEFAULTS = Object.freeze({ visitorLimit: 30, netFactor: 3 });
+export const METER_DEFAULTS = Object.freeze({ visitorLimit: 30, netFactor: 3, freeFactor: 10 });
 const ARTICLE_PAGE = /^\/(Positions|Transitions|Submissions)\/.+/;
 // a role in ANY case: the site publishes some role pages in lower case beside their capitalised twins
 const ROLE = /\/(Top|Bottom|Attacker|Defender)$/i;
@@ -96,7 +102,8 @@ const digits = (v, d) => (/^\d+$/.test(String(v ?? "").trim()) ? Number(String(v
 export function meterNumbers(env) {
   const visitorLimit = digits(env.METER_VISITOR_LIMIT, METER_DEFAULTS.visitorLimit);
   const netFactor = Math.max(1, digits(env.METER_NET_FACTOR, METER_DEFAULTS.netFactor));
-  return { visitorLimit, netFactor, networkLimit: visitorLimit * netFactor };
+  const freeFactor = digits(env.METER_FREE_FACTOR, METER_DEFAULTS.freeFactor);
+  return { visitorLimit, netFactor, networkLimit: visitorLimit * netFactor, freeFactor, freeLimit: visitorLimit * freeFactor };
 }
 
 // ── prefetches ──────────────────────────────────────────────────────────────────────────────
@@ -224,6 +231,7 @@ const monthOf = (now) => now.toISOString().slice(0, 7);
 const dayOf = (now) => now.toISOString().slice(0, 10);
 const renewsOf = (now) => new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() + 1, 1)).toISOString().slice(0, 10);
 const tableOf = (month) => "reads_" + month.replace("-", "");   // reads_YYYYMM, from a validated month only
+const freeOf = (month) => "free_" + month.replace("-", "");     // free_YYYYMM, a connection's free claims (WALL2), the same way
 const late = (reason) => Object.assign(new Error(reason), { reason });
 const salts = new WeakMap(); // the store -> Map(month -> salt), per isolate: a salt is only ever used for its own month
 async function monthSalt(db, month) {
@@ -237,6 +245,7 @@ async function monthSalt(db, month) {
   const table = tableOf(month);
   const tables = [
     db.prepare(`CREATE TABLE IF NOT EXISTS ${table} (net TEXT NOT NULL, page TEXT NOT NULL, PRIMARY KEY (net, page)) WITHOUT ROWID`),
+    db.prepare(`CREATE TABLE IF NOT EXISTS ${freeOf(month)} (net TEXT NOT NULL, page TEXT NOT NULL, PRIMARY KEY (net, page)) WITHOUT ROWID`),
     db.prepare("CREATE TABLE IF NOT EXISTS meter_daily (day TEXT NOT NULL, what TEXT NOT NULL, n INTEGER NOT NULL, PRIMARY KEY (day, what)) WITHOUT ROWID"),
   ];
   let row = await db.prepare("SELECT salt FROM salts WHERE month = ?").bind(month).first();
@@ -252,9 +261,11 @@ async function monthSalt(db, month) {
       .bind(month, hex(crypto.getRandomValues(new Uint8Array(32)))).run();
     row = await db.prepare("SELECT salt FROM salts WHERE month = ?").bind(month).first();
     if (!row) throw late("store-late-month");
-    const old = await db.prepare("SELECT name FROM sqlite_master WHERE type = 'table' AND name GLOB 'reads_[0-9][0-9][0-9][0-9][0-9][0-9]' AND name < ?")
-      .bind(table).all();
-    const drops = (old.results || []).map((r) => db.prepare(`DROP TABLE IF EXISTS ${tableOf(r.name.slice(6, 10) + "-" + r.name.slice(10))}`));
+    // the free lists go with the counts (WALL2): every EARLIER month's, never the current one or a later one
+    const old = await db.prepare("SELECT name FROM sqlite_master WHERE type = 'table' AND (name GLOB 'reads_[0-9][0-9][0-9][0-9][0-9][0-9]' AND name < ?1 OR name GLOB 'free_[0-9][0-9][0-9][0-9][0-9][0-9]' AND name < ?2)")
+      .bind(table, freeOf(month)).all();
+    const drops = (old.results || []).map((r) => /^(reads|free)_(\d{4})(\d{2})$/.exec(r.name)).filter(Boolean)
+      .map(([, kind, y, m]) => db.prepare(`DROP TABLE IF EXISTS ${(kind === "free" ? freeOf : tableOf)(y + "-" + m)}`));
     const [y, m] = month.split("-").map(Number);
     const keepFrom = new Date(Date.UTC(y, m - 2, 1)).toISOString().slice(0, 10);
     await db.batch([...tables, ...drops, db.prepare("DELETE FROM salts WHERE month < ?").bind(month),
@@ -286,6 +297,21 @@ export async function countNetwork(db, now, network, site, limit, wanted = () =>
   if (added) return { state: "open", used };
   if (Number(r?.seen) > 0) return { state: "counted", used };
   return { state: "over", used };
+}
+// A FREE CLAIM, BOUNDED (WALL2): admitted into the connection's free list for the month while the list holds fewer than
+// `limit` pages, by ONE conditional insert (concurrent claims are serialised by the store, so the bound holds exactly). A page
+// already in the list is free again and spends nothing. -> true (free) | false (the list is full: judged as if unclaimed) |
+// null (late: nobody reads it). The page is coded as the count codes it, so last month's list links to nothing either.
+export async function claimFree(db, now, network, site, limit, wanted = () => true) {
+  const month = monthOf(now), table = freeOf(month);
+  const salt = await monthSalt(db, month);
+  const net = (await hmac(salt, "net|" + network)).slice(0, 32);
+  const page = (await hmac(salt, "page|" + site)).slice(0, 16);
+  await db.prepare(`INSERT OR IGNORE INTO ${table} (net, page) SELECT ?1, ?2 WHERE (SELECT COUNT(*) FROM ${table} WHERE net = ?1) < ?3`)
+    .bind(net, page, limit).run();
+  if (!wanted()) return null;
+  const r = await db.prepare(`SELECT COUNT(*) AS n FROM ${table} WHERE net = ?1 AND page = ?2`).bind(net, page).first();
+  return Number(r?.n) > 0;
 }
 // A fail-open's reason, counted per UTC day: no address, no page, no account. Best effort and
 // bounded like the count itself: a note that cannot be written in time is dropped.
@@ -339,6 +365,14 @@ const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 const ARTICLE = /<article\b([^>]*)>([\s\S]*?)<\/article>/g;
 const LD = /<script type="application\/ld\+json">([\s\S]*?)<\/script>/g;
 const KEPT_LD = /^\s*\{"@context":"https:\/\/schema\.org","@type":"(Organization|BreadcrumbList)"/;
+// An embedded video is never charged for.
+const FILM = /<section\b[^>]*\bid="film-study"[^>]*>/;
+const videoList = (json) => {
+  try {
+    const v = JSON.parse(json);
+    return v?.["@type"] === "ItemList" && Array.isArray(v.itemListElement) && v.itemListElement.length > 0 && v.itemListElement.every((x) => x?.["@type"] === "VideoObject");
+  } catch { return false; }
+};
 const MD_LINK = /<link\b[^>]*type="text\/markdown"[^>]*>/gi;
 // the page's inline graph slice carries its flashcards (questions and answers); nothing the app boots from reads it
 const PAGE_DATA = /<script\b[^>]*\bid="page-graph-data"[^>]*>[\s\S]*?<\/script>/g;
@@ -372,11 +406,11 @@ const count = (name, v) => (/^\d+$/.test(String(v ?? "")) ? ` data-allowance-${n
 // `NG_WALL_HOST`, which this module cannot import: tests/meter.test.mjs 9 pins the two equal). A plain link, in a new tab.
 export const WALL_HOST = { href: "https://github.com/diogoseca/bjjgraph", text: "Or host your own copy of this site" };
 const HOST_LINE = `<p class="ng-wall-host"><a href="${WALL_HOST.href}" target="_blank" rel="noopener" data-wall-host="">${esc(WALL_HOST.text)}</a></p>`;
-function wallFor(inner, renews, verdict) {
+function wallFor(inner, renews, verdict, film = "") {
   const lead = [...inner.matchAll(/<p\b[^>]*>[\s\S]*?<\/p>/g)].map((m) => m[0])
     .find((p) => p.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim().length >= 80);
   const [y, m, d] = renews.split("-").map(Number);
-  return (lead || "") + '<section class="bjj-allowance-wall" data-allowance-wall=""' + count("used", verdict.used) + count("limit", verdict.limit) + ">" +
+  return (lead || "") + film + '<section class="bjj-allowance-wall" data-allowance-wall=""' + count("used", verdict.used) + count("limit", verdict.limit) + ">" +
     "<p>This page is part of this month's free pages.</p>" +
     `<p>New pages open again on ${d} ${esc(MONTHS[m - 1])} ${y}. Pages you've opened stay open, and so does every page whose questions are answered.</p>` +
     HOST_LINE + "</section>";
@@ -384,7 +418,7 @@ function wallFor(inner, renews, verdict) {
 /** The held page, or null when it cannot be held safely (then it is served whole: fail open). */
 function holdPage(marked, renews, verdict) {
   // every structured-data block but the organisation's and the breadcrumb repeats the article
-  let html = marked.html.replace(LD, (block, json) => (KEPT_LD.test(json) || json.includes('"isAccessibleForFree":false') ? block : ""));
+  let html = marked.html.replace(LD, (block, json) => (KEPT_LD.test(json) || json.includes('"isAccessibleForFree":false') || videoList(json) ? block : ""));
   html = html.replace(MD_LINK, "").replace(PAGE_DATA, "");
   // the table of contents sits OUTSIDE the article and lists every heading of it: empty it
   const toc = html.search(/<[a-zA-Z][a-zA-Z0-9-]*\b[^>]*\bid="toc-content"[^>]*>/);
@@ -396,7 +430,10 @@ function holdPage(marked, renews, verdict) {
     return null;   // a table of contents this code cannot find the body of
   }
   if (html.split(marked.all).length !== 2) return null;
-  return html.replace(marked.all, () => marked.tag + wallFor(marked.inner, renews, verdict) + "</article>");
+  const inner = marked.inner, at = inner.search(FILM), span = at < 0 ? null : elementAt(inner, at);
+  if (at >= 0 && !span) return null;
+  const film = span ? inner.slice(at, span[2]) : "", rest = span ? inner.slice(0, at) + inner.slice(span[2]) : inner;
+  return html.replace(marked.all, () => marked.tag + wallFor(rest, renews, verdict, film) + "</article>");
 }
 
 async function respond(res, verdict, renews, wall) {
@@ -458,8 +495,20 @@ export function makeAllowance(deps = {}) {
     if (crawler === "verified") return send({ state: "free", scope: "crawler" });
     if (crawler === "unknown") return send({ state: "unknown", scope: "crawler", reason: "ranges-unreachable" });
 
-    const claim = !navigation && request.headers.get("x-bjj-free");
-    if (claim && FREE_CLAIMS.has(claim.trim())) return send({ state: "free", scope: "device" });
+    const network = networkOf(ip);
+    // A FREE CLAIM, BOUNDED (WALL2): one insert into the connection's free list, raced against the store's bound like the
+    // count (late, the same insert is kept alive past the response). A full list reads on, as if no claim was made.
+    const claim = !navigation && (request.headers.get("x-bjj-free") || "").trim();
+    if (FREE_CLAIMS.has(claim) && network && env.METER_DB) {
+      let served = false;
+      const claiming = claimFree(env.METER_DB, now, network, site, numbers.freeLimit, () => !served);
+      try {
+        if (await within(STORE_MS, claiming, "store-timeout")) return send({ state: "free", scope: "device" });
+      } catch (e) {
+        if (e.reason === "store-timeout") { served = true; later(claiming.catch((f) => lateCountFailed(env, now, f))); }
+        return send({ state: "unknown", scope: "device", reason: e.reason || "store-error" });
+      }
+    }
 
     const token = !navigation && (request.headers.get("authorization") || "").match(/^Bearer\s+(\S+)$/i)?.[1];
     if (token) {
@@ -482,7 +531,6 @@ export function makeAllowance(deps = {}) {
     const device = !navigation && (request.headers.get("x-bjj-device") || "").match(/(?:^|;)\s*used=(\d+)/)?.[1];
     if (device != null && Number(device) >= numbers.visitorLimit) return send({ state: "over", scope: "device", used: Number(device), limit: numbers.visitorLimit });
 
-    const network = networkOf(ip);
     if (!network) return send({ state: "unknown", scope: "network", reason: "no-address" });
     if (!env.METER_DB) return send({ state: "unknown", scope: "network", reason: "store-missing" });
     // ONE count, raced against the bound. Late, the same count is kept alive past the response (A SLOW
