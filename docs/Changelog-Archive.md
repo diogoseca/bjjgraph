@@ -28101,3 +28101,32 @@ list moved, the notice moved left of it, and nothing else moved.
   neural.css +18 for the notice's `var(--toc-clear, 20px)`, neural.js +18 for the legend's ` data-map-foot="1"`).
 - Deferred raw: 593,022 → 593,194 B (+172), all of it reader.js (53,764 → 53,936 B). The ceiling steps to the measured use in
   its own commit, and 6,806 B remain of the owner's 600,000.
+
+
+**The ten reds of PR #553's CI (TOCR1-REDS, 17 Dec 2026).** e2e-full went red in three shards, on ten tests the survey above had
+not run. Each was reproduced on this branch's bundle at CI's own assertion and run green on dev's (the same spec file both ways;
+`article-sections`, which this PR edits, run 2x2: both spec versions red on this app, green on dev's). Verdict: ten STALE, no real
+break. The grid and the Moves tray did not move (`indexEdge`, `free.left + 36 + tocWidth`, is the left list's
+`lead + tocWidth + 12` to the pixel); the list took the other margin, and the right side's room with it.
+- `article-dashboard:254` (1366, 1440, 1600, 1920), `article-order:310`, `article-sections:497`: measured from the left list's right
+  edge. The grid and the tray now end 12px short of its left edge, at the same precision. Mutant (reader.js, the list 6px into its
+  clearance): red at all three.
+- `belt-avatar:108`: read the first `[data-map-foot]` and counted one, but the seam has two writers since this PR (the player's
+  corner, the legend). The app's reader reads every mark, by x. The spec reads the corner's box by its own mark and pins the set.
+  Mutants (the legend unmarked; a third writer, the legend key): red.
+- `graph-naming:541`: the reward notice, moved left of the list (904-1204 at 1440), stood where one of this journey's two cameras
+  put its pick's label (mirrored, by design), and its 4.8 s wall-clock timer raced the journey's pumped clock (1 red in 6 here).
+  The patch is dismissed, with the app's reward state as premise (none shown, active or queued), and the pick keeps its label clear
+  of every control (`_nameBlocks`): 8 of 8. Mutant (the hover label with its raw "… Top" title): red.
+- `map-names:873`: rightwards, the names that left with their orbs went under the list first (0 back while moving). Mirrored to
+  the left: 7 to 8 back. Its M21-M28 receipts were not re-run.
+- `opening-camera:493`: (1300,160) is a row of the list (`.ng-reader-toc-row`); the drag starts at (140,160), the canvas.
+- The survey owed before the push: every spec naming the list, the notice, the legend or anything `layoutNow` lays out, plus
+  the map's drag and wheel specs: 136 journeys (1,879 tests) and 3 generated specs. On this branch's own bundle with the fixes,
+  1,044 tests in 75 files: 1,034 passed, 10 skipped, none red. The rest ran on the merge with v1.405.0 (the orchestrator's
+  cheaper option, CI running the whole suite on the PR): 865 tests in 62 files: 860 passed, 4
+  skipped (`coldstart-probe`, opt-in) and 1 red, `bundle-version:68`: the local site carries an old build stamp (1.369.0), which
+  CI's own build does not. The 3 generated specs passed.
+- The sync (v1.408.2: merged with v1.405.0 and v1.408.0, never rebased). On the merge: `winbar-states`, `practice-rings`,
+  `toc-right`, `reader-index-band` and the ten fixed, 58 passed and 1 skipped by its own design; `graph-naming:541` 6 of 6.
+  Deferred raw 593,429 -> 593,601 B (+172, all reader.js, as alone); eager gzip 399,055 B, 945 B under the owner's 400,000.
