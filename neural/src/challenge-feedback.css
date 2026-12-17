@@ -1,8 +1,10 @@
+/* TOCR1: while the reader's index stands in the right margin, the notice steps left of it (`--toc-clear`, written by the index's
+   one writer, reader.src.js `layoutNow`); otherwise it keeps its 20px. */
 .ng-challenge-reward {
   pointer-events: none;
   position: fixed;
   top: 74px;
-  right: 20px;
+  right: var(--toc-clear, 20px);
   z-index: 14;
   width: min(300px, calc(100vw - 36px));
   display: grid;

@@ -91,7 +91,8 @@
   <!-- YOU, ON THE MAP (v1.401.0, the owner's lab "medal" #11, #13, #26, #29, #30): the belted avatar in the map's bottom-left corner,
        on the very spot of the drawer foot's own avatar (left 12, its disc's top 60 px up), and the play above it at the height of
        the foot's play. The avatar opens the drawer; the play opens Master the game (`openPlanSession("due")`). The box is the
-       corner's seat: `data-map-foot` (v1.401.0) is the reading index's seam, which ends 12 px above it; `data-crowd` hides both
+       corner's seat: `data-map-foot` (v1.401.0) is the reading index's seam (it ended 12 px above it; since TOCR1 the index stands
+       in the right margin, over the legend's seam, so it no longer meets this one); `data-crowd` hides both
        while something else takes the corner (`_paintMapYou`, every frame, from measured rects), and the drawer hides them as it
        hides the logo. The avatar is the foot's markup, its disc first; the belt is drawn into it once the deferred drawing lands
        (`_ensureBeltArt`, `_paintYou`), as the foot's is. -->
@@ -204,8 +205,10 @@
 
   <!-- legend (bottom right, right-aligned: UXLAB #35; the bottom-left is the player's). Its key shows for its first seconds on the
        page and is then gone for the visit; the win bar stays for the roll (`updateUiShift`, its one writer; helmet.html
-       `.ng-legendkey[data-gone]`). It stands above a share cue in its corner (the writer sets `bottom`; 30px is its own). -->
-  <div class="ng-legend" style="position:absolute;bottom:30px;right:38px;z-index:1;display:flex;flex-direction:column;align-items:flex-end;gap:16px;pointer-events:none;">
+       `.ng-legendkey[data-gone]`). It stands above a share cue in its corner (the writer sets `bottom`; 30px is its own). TOCR1: it is
+       the reading index's foot on the right (`data-map-foot`: the index ends 12 px above its box, which both keep shown or not; the
+       writer's frame lays the reader out after it steps, reader.src.js `layoutNow`). -->
+  <div class="ng-legend" data-map-foot="1" style="position:absolute;bottom:30px;right:38px;z-index:1;display:flex;flex-direction:column;align-items:flex-end;gap:16px;pointer-events:none;">
     <div ref="{{ legendRef }}" class="ng-legendkey" style="display:flex;flex-direction:column;align-items:flex-end;gap:11px;opacity:0;transition:opacity .6s ease;">
       <div style="display:flex;align-items:center;gap:11px;">
         <span style="width:13px;height:13px;border-radius:50%;background:#c9d2e3;"></span>

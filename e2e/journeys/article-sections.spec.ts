@@ -355,8 +355,9 @@ for (const viewport of [{ width: 1440, height: 900 }, { width: 1366, height: 768
       await expect(page.locator('.ng-reader-toc')).toBeVisible()
       await expect(page.locator('.ng-reader-toc button')).toHaveCount(0)
       const toc = await page.locator('.ng-reader-toc').boundingBox()
-      expect(column!.x - toc!.x - toc!.width, 'the index sits left of the column').toBeGreaterThanOrEqual(12)
-      expect(toc!.x, 'at the 24px inset').toBe(24)
+      // TOCR1 (owner, 2026-12-17: "move the toc right pls"). WAS (U9 b): left of the column, at the 24px inset from the left edge.
+      expect(toc!.x - column!.x - column!.width, 'the index sits right of the column').toBeGreaterThanOrEqual(12)
+      expect(viewport.width - toc!.x - toc!.width, 'at the 24px inset from the right edge').toBe(24)
       // WAS (U11): "no placeholder where the index carries it". NOW (U131 b2): its message stands in its place for five seconds here too.
       await expect(message, 'its message stands in its place').toBeVisible()
       await expect(page.locator('[data-toc-type=principles]'), 'the index shows the section closed').toHaveAttribute('data-collapsed', 'true')
@@ -490,7 +491,7 @@ for (const viewport of [{ width: 1440, height: 900 }, { width: 1152, height: 900
   // CLAIM CHANGED: UXLAB #92, #94, #95 (owner, 2026-12-04), reversing D-338's "role first, one phrase": the index heading reads the
   // NAME first, then its seat in the graph's own word (`seatWord`: Finishing/Escaping on a submission) as a quieter italic, and the
   // origin as a small subtitle line under both; an alias is not shown there.
-  // STALE CONTRACT (D-355, U9 b and U11): the index sits LEFT of the column; where it shows, a closed part
+  // STALE CONTRACT (D-355, U9 b and U11; TOCR1 moved the index to the RIGHT of the column): where it shows, a closed part
   // leaves no label in the content and its index row (closed, with its eye) reopens it. Without the index
   // the compact label keeps its 44px target, its contrast and the surface it names.
   test(`D-338 ${viewport.width}px Questions and Moves close with their own ✕ and the other node half changes role`, async ({ page }) => {
@@ -530,8 +531,11 @@ for (const viewport of [{ width: 1440, height: 900 }, { width: 1152, height: 900
       // also proves its ✕ is reachable, which it was not under an index link at 1152px).
       if (hasToc && part === 'hand') {
         const tray = await page.evaluate(() => { const a = (window as any).__neural, t = a.optionsRef.current.getBoundingClientRect(), c = a._reader.articleEl.getBoundingClientRect()
-          return { gap: t.left - a._reader.contents.getBoundingClientRect().right, off: (t.left + t.right) / 2 - (c.left + c.right) / 2 } })
-        expect(tray.gap, 'the Moves tray starts 12px past the index').toBeGreaterThanOrEqual(12)
+          return { gap: a._reader.contents.getBoundingClientRect().left - t.right, off: (t.left + t.right) / 2 - (c.left + c.right) / 2 } })
+        // TOCR1 (2026-12-17): the index stands right of the column, so the tray ENDS 12px short of it. WAS (U9 b): it started 12px
+        // past the left index (`t.left - contents.right`), measured from the side the index no longer stands on. MUTANT (reader.js,
+        // the index 6px into its clearance) → red here.
+        expect(tray.gap, 'the Moves tray ends 12px short of the index').toBeGreaterThanOrEqual(12)
         expect(Math.abs(tray.off), 'the Moves tray is centred on the article column').toBeLessThan(1)
       }
       await j.clickByMouse(close, `the ${part}'s own ✕`)
@@ -654,7 +658,7 @@ for (const theme of ['light', 'dark'] as const) {
       }
       const cs = getComputedStyle(toc), edge = a.accountRef.current.getBoundingClientRect(), box = toc.getBoundingClientRect()
       return { before, without, graphOn: a._graphInputOn(), sibling: toc.parentElement === wrap && !r.root.contains(toc),
-        position: cs.position, z: +cs.zIndex, pointer: toc.style.pointerEvents, inset: box.left, controlInset: innerWidth - edge.right,
+        position: cs.position, z: +cs.zIndex, pointer: toc.style.pointerEvents, inset: innerWidth - box.right, controlInset: innerWidth - edge.right,
         surfaces: [toc, ...toc.querySelectorAll('a,button')].map(e => {
           const s = getComputedStyle(e); return { bg: s.backgroundColor, image: s.backgroundImage, border: s.borderTopWidth, shadow: s.boxShadow }
         }), top: box.top }
@@ -663,7 +667,8 @@ for (const theme of ['light', 'dark'] as const) {
     expect(surface.before).toEqual(surface.without)
     expect(surface.before).toEqual({ left: 380, width: 680 })
     expect(surface).toMatchObject({ sibling: true, position: 'fixed', z: 6, pointer: 'auto' })
-    // STALE CONTRACT (D-355, U9 b): the index sits on the LEFT, at the 24px inset it had on the right.
+    // TOCR1 (owner, 2026-12-17): the index sits on the RIGHT, 24px inside the window's right edge. WAS (D-355, U9 b): on the LEFT,
+    // at the 24px inset it had on the right (`inset` read its left edge).
     expect(surface.inset).toBe(24)
     for (const s of surface.surfaces) expect(s).toEqual({ bg: 'rgba(0, 0, 0, 0)', image: 'none', border: '0px', shadow: 'none' })
     // STALE CONTRACT (D-338): the index lost its eyes; a section closes with its own ✕ in the

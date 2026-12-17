@@ -89,12 +89,12 @@
     "sha256": "ec8f567a6f736239dab612a393d9026a4a3770821fb42b572bf9523cadb58951"
    },
    "static/neural/app/neural.css": {
-    "bytes": 67990,
-    "sha256": "8a00855ebfc455bcdb500f255da8c8b567ba9dd78382a52efcb72ef4384ed43c"
+    "bytes": 68008,
+    "sha256": "50e8aaf6a316e7e245074c7d15b67b139bd644e11f12c4d13c21af676b53378f"
    },
    "static/neural/app/neural.js": {
-    "bytes": 829934,
-    "sha256": "7895bffcc19db2ccfde26f4e872ca7c4cc80751b6673488a88530a3b1320c0b7",
+    "bytes": 829952,
+    "sha256": "713f25bec1371037a2f725b4f8e6e4a80d8355c213cc503814957b6b88a12e97",
     "version_token": "normalised"
    },
    "static/neural/app/reader.js": {

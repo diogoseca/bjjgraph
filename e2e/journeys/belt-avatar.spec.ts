@@ -44,6 +44,11 @@ import { journey, masterListSeam } from "../dsl"
  *   E10 the retry asks the same URL again (`&retry=N` dropped from `_ensureBeltArt`)
  *                                                                      → "a failed load … is asked again" ("the drawer's opening asks
  *                                                                         again, and the request goes out")
+ * TOCR1 (v1.404.3) gave the seam a second writer, the legend (the index's foot on the right), and the read below now takes the
+ * corner's box by its own mark and pins the set; each applied to the built bundle, this test run, restored (PR #553's reds):
+ *   E11 the legend no longer the foot (`data-map-foot` off `.ng-legend`)  → "the player opens the sidebar" ("the corner's seat is the
+ *                                                                         index's seam": others [])
+ *   E12 a third writer (`data-map-foot` on `.ng-legendkey`)               → the same claim (others ["legend", "DIV.ng-legendkey"])
  *   7. THE PLAYER GIVES WAY TO A HOVERED PAIR'S NAME (v1.401.0's fix round; the orchestrator's ruling on hover-lights:666, "the
  *      map's player must give way"): at 1440 on Mount's page the mouse rests on Elbow Escape from Back's orb, next to the
  *      corner; its name keeps the side clear of the page (dev's side), its star is the press under its centre, and the player
@@ -113,13 +118,17 @@ test("the player opens the sidebar: on the foot avatar's very spot, and its pres
   await expect(page.locator("[data-map-player]"), "the player holds the map's corner").toBeVisible()
   const shut = await page.evaluate(() => {
     const r = (s: string) => { const b = document.querySelector(s)!.getBoundingClientRect(); return [b.left, b.top, b.width, b.height] }
-    // the reading index's seam (v1.401.0): ONE box carries `data-map-foot`, the player's, holding the play and the avatar
-    const foot = [...document.querySelectorAll("[data-map-foot]")], box = foot[0]?.getBoundingClientRect()
+    // the reading index's seam (v1.401.0): the corner's box, the player's, carries `data-map-foot`, holding the play and the avatar.
+    // TOCR1 (v1.404.3): the seam has TWO writers by design, one per corner the index can stand over: the player's (bottom left)
+    // and the legend's (bottom right, where the index stands since TOCR1). This read took the page's first (`foot[0]`, "ONE box"):
+    // it reads the corner's box by its own mark now, and pins the whole set, the player's and the legend's, so a third is caught.
+    const foot = [...document.querySelectorAll("[data-map-foot]")], you = foot.filter((e) => e.hasAttribute("data-map-you")), box = you[0]?.getBoundingClientRect()
     return { disc: r("[data-map-player] .ng-badge-av"), play: r("[data-map-play]"),
-      seam: { count: foot.length, isYou: foot[0]?.hasAttribute("data-map-you"), visibility: foot[0] ? getComputedStyle(foot[0]).visibility : null,
-        holds: !!box && r("[data-map-play]")[1] >= box.top && r("[data-map-player] .ng-badge-av")[1] + 38 <= box.bottom } }
+      seam: { count: you.length, isYou: !!you[0]?.matches(".ng-mapyou"), visibility: you[0] ? getComputedStyle(you[0]).visibility : null,
+        holds: !!box && r("[data-map-play]")[1] >= box.top && r("[data-map-player] .ng-badge-av")[1] + 38 <= box.bottom,
+        others: foot.filter((e) => !you.includes(e)).map((e) => (e.matches(".ng-legend") ? "legend" : e.tagName + "." + e.className)) } }
   })
-  expect(shut.seam, "the corner's seat is the index's seam, shown, and holds the play and the avatar").toEqual({ count: 1, isYou: true, visibility: "visible", holds: true })
+  expect(shut.seam, "the corner's seat is the index's seam, shown, and holds the play and the avatar").toEqual({ count: 1, isYou: true, visibility: "visible", holds: true, others: ["legend"] })
   await j.clickByMouse("[data-map-player]", "the player on the map")
   await expect.poll(() => page.evaluate(() => !!(window as W).__neural.deckShown), { message: "the press opens the drawer" }).toBe(true)
   await expect(page.locator(".ng-learning-list"), "on its list").toBeVisible()
