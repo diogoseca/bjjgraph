@@ -457,7 +457,17 @@ test.describe("820x1180, touch (a tablet)", () => {
     // v1.400.0 (the owner's lab #77): a card met again is hidden again
     expect(await page.evaluate((seat) => (window as W).__neural._session.cz.get(seat).shown, SEAT), "met again: hidden").toBe(false)
     expect(await way(), "the cloze left and opened again: not lit (W16)").toBeNull()
+    // A FLIP WITHIN 400 MS OF THE LAST IS NONE (H1, below), AND A CLOZE LEFT AND OPENED AGAIN KEEPS ITS LAST FLIP: `flipAt`,
+    // the Show at the top, which "met again" (#77) does not reset (ROWWAY427, 16 Dec 2026). With no wait, this Show came
+    // 548–665 ms after that one here, and about 300 ms after it on CI, which runs this test about twice as fast. There it
+    // was refused: the tap below found the cloze hidden, so no row was tapped, and the tap's own click did the Show (a press
+    // on a blurred answer is Show, #50). So "lit again" read null, on #536's and #540's e2e-full (shard 3), and "not lit"
+    // just below passed with no Show. Each flip from here waits 450 ms and must take: forced to 300 ms after the last
+    // (c.flipAt), the bare press is red at "lit again" and the waited one green
+    const shown = () => page.evaluate((seat) => (window as W).__neural._session.cz.get(seat).shown as boolean, SEAT)
+    await page.waitForTimeout(450)   // H1: a deliberate flip, 450 ms after the last (the Show at the top)
     await press(page, "[data-master-bar] [data-cz-show]", "Show", false, false)
+    expect(await shown(), "premise: the Show took (H1: 450 ms after the last flip)").toBe(true)
     await page.mouse.move(2, 2)
     expect(await way(), "and at its Show: not lit").toBeNull()
     // Try again and Show again, by the mouse
@@ -469,9 +479,11 @@ test.describe("820x1180, touch (a tablet)", () => {
     // was, on the fix's build: red at the flip
     await page.waitForTimeout(450)
     await press(page, "[data-master-bar] [data-cz-hide]", "Try again", false, false)
+    expect(await shown(), "premise: Try again took").toBe(false)
     expect(await way(), "Try again puts it out").toBeNull()
     await page.waitForTimeout(450)   // H1: a deliberate flip, 450 ms after the last
     await press(page, "[data-master-bar] [data-cz-show]", "Show", false, false)
+    expect(await shown(), "premise: the Show again took").toBe(true)
     await page.mouse.move(2, 2)
     expect(await way(), "Try again, and Show again: not lit (W11)").toBeNull()
     // ›, by the mouse (v1.400.0, #52: it grades and moves on)

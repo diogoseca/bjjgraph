@@ -3,14 +3,15 @@ import { journey } from "../dsl"
 
 /**
  * #346's review, finding 1 (reproduced at 1440x900 before the fix: the Previous arrow at x 184-228, 40 of its 44px inside the index
- * column, 24-224). From 1,350px free the reader's index stands 12px left of the grid. Until v1.262.10 the open face stood on the grid's
+ * column, 24-224). From 1,350px free the reader's index stood 12px left of the grid; since TOCR1 (owner, 2026-12-17: "move the toc right
+ * pls") it stands 12px RIGHT of it (1216-1416 at 1440), so the claim below is mirrored: both arrows lie LEFT of the index. Until v1.262.10 the open face stood on the grid's
  * left edge with Previous outside it, so beside the index Previous took the right lane, stacked one target above Next.
  * CARDWIDTH (owner, 2026-11-12, v1.263.1) put each arrow INSIDE the card's section, in a 32px lane beside the face, its 44px target
  * reaching 12px past the section's edge: on the left that is exactly the index's 12px clearance. So Previous is back on its own side,
  * and the right-lane rule (`.ng-landnav[data-index]`, and the flag the app set for it) is retired.
  *
  * THE CLAIMS, from the boxes the page emitted, after paging to card 2 and at two scroll positions (the top, and the last answer):
- *   - both deck arrows lie right of the index's box, never over it;
+ *   - both deck arrows lie left of the index's box, never over it (WAS right of it, the index on the left);
  *   - Previous sits in the face's left lane, Next in its right lane;
  *   - Previous, pressed by mouse where it sits, pages back.
  * card-section.spec.ts pins the lanes themselves at 1440 (and at four narrower sizes). Red-proof is at the foot of this file.
@@ -42,7 +43,7 @@ test("#346 review, finding 1: with the index beside the grid, the deck's arrows 
     const toc = await box(page, ".ng-reader-toc"), face = await box(page, "[data-landcard]")
     for (const sel of ["[data-land-prev]", "[data-land-next]"]) {
       const a = await box(page, sel)
-      expect(a.left, `${sel} lies right of the index ${at}`).toBeGreaterThanOrEqual(toc.right - 0.5)
+      expect(a.right, `${sel} lies left of the index ${at}`).toBeLessThanOrEqual(toc.left + 0.5)
       // CARDWIDTH (v1.263.1): each on its own side of the face, abutting it (WAS both past the face's right edge).
       if (sel === "[data-land-prev]") expect(a.right, `${sel} sits in the face's left lane ${at}`).toBeLessThanOrEqual(face.left + 0.5)
       else expect(a.left, `${sel} sits in the face's right lane ${at}`).toBeGreaterThanOrEqual(face.right - 0.5)
@@ -83,6 +84,11 @@ for (const height of [560, 520]) {
 //   deck-prev-home-flag-lost ... the app never sets data-index ............ killed: [data-land-prev] lies right of the index at the top
 // Both RETIRED in v1.263.1 with their subject (CARDWIDTH: the rule and the flag are gone). Replacement, same harness, v1.263.1:
 //   cardwidth-prev-over-index ... Previous pushed 32px out past its lane, over the index ... killed: [data-land-prev] lies right of the index at the top
+// TOCR1 (v1.404.3): that row is RETIRED with its subject (the index stands in the right margin; Previous is not on its side).
+// NON-KILL, not coverage: its mirror, Next pushed 32px out past its right lane, passes this test. The question's card is the grid's
+// left half here (268-676 at 1440x900, the film's home beside it), so Next stands 496px short of the index and the claim that it
+// lies left of the index cannot fail by any lane-sized push. The right side's real neighbour of the index is the column's right edge
+// (the film's More videos arrow, 12px short of it): tocr1-film-next-over-index, toc-right.spec.ts.
 // NOT KILLED (v1.263.1), recorded, not coverage: prev-climbs-over-choices (tests/artifacts/article_sections_mutants.mjs), the guide's 22px
 // floor removed. With Previous level with Next on its own side, neither short screen here shows less of the face than an arrow's
 // height, so the floor never binds; "Previous stays on the face" holds without it. The floor stays; no journey reaches its case.

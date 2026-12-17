@@ -198,9 +198,13 @@ test("dashboard and opened plan share counts, target overrun and keyboard-access
   await expect(reasons, "opening it shows the reasons").toContainText("Master the game asks the cards that are due first, position by position, starting where it is worth most");
   await expect(reasons, "and the owner's rule for new cards").toContainText("New cards come only when nothing due in this game is left");
   // v1.382.0 (U267 a, win chance only): the new cards' reason ends at "the way you play" and names no loss weight (until then
-  // ", a loss counting as 3 wins" followed, U229 c). POSITIVE on purpose: a "not.toContainText" alone would also pass on a plan
-  // that never reached its value order. Mutant W2 (the words back): red here and in tests/plan_blend.test.mjs
-  await expect(reasons, "win chance only: no loss weight named").toContainText("raise your chance of winning a roll from standing first, the way you play; a card due");
+  // ", a loss counting as 3 wins" followed, U229 c). v1.402.0 (LOSS4: a win +1, a loss -1, no setting) changes no word: the
+  // weight is still not named. POSITIVE on purpose: a "not.toContainText" alone would also pass on a plan that never reached its
+  // value order. Mutant W2 (the words back): red here and in tests/plan_blend.test.mjs
+  // v1.402.0 (the reader's M1): the clause says the rule, "first what most improves a roll from standing, the way you play: more
+  // wins, fewer losses"; until then "the ones that most raise your chance of winning a roll from standing first", false at a win +1
+  // and a loss -1
+  await expect(reasons, "no loss weight named; the rule said as it is").toContainText("first what most improves a roll from standing, the way you play: more wins, fewer losses; a card due");
   // v1.248.0: the owner's plain copy (item 9) ends on what the ranking is NOT. A compaction once cut it
   // while the sentence above was the only pin, so the caveat carries its own. Mutant: drop that sentence.
   await expect(reasons, "the ranking's own caveat stays").toContainText("that is not a measure of real grappling");
@@ -242,6 +246,45 @@ test("capped due deck requires real reviews, one failure clears today's debt and
   }, fixture.day);
   await expect(page.locator('[data-session-complete]')).toHaveCount(0);
   await expect(page.locator('[data-gameplan-current]')).toContainText("A new day");
+});
+
+// A SESSION NOT DRAWN YET IS DRAWN WHOLE (PR #532, 16 Dec 2026; app.src.jsx `_practiceAppend`). study-story.spec.ts:26 went red on
+// CI twice in 50 runs, "the corridor is drawn in Master the game" (0 of 1): a press on Master the game made a session that was
+// `engaged` as it opened, the plan's append painted that session before it was drawn, and `_paintPractice` threw (`s.goal`
+// undefined), leaving Master the game open with nothing drawn. A session is engaged as it opens when its first owed deck was
+// already shown in this page (`_deckState`, kept across sessions), or when today's count moves under the plan's build (a press
+// at the stroke of midnight: CI's second red); reproduced locally only with the page's midnight struck inside the story (3 of
+// 36, and 1 of 12 on dev's own gameplan.js). Here the first way is made with no clock: a card of the open deck shown and left
+// unanswered, the session ended (the drawer shut and opened on its list, `_exitStudyTo`, the way study-story left its study),
+// that deck made the day's oldest debt (a fixture write, as this file's other tests seed `srs`), and Master the game pressed
+// again. MUTANT practice-append-undrawn (tests/artifacts/neural_app_mutants.mjs: the guard taken out, the paint into a page not
+// there) -> red at "Master the game draws its page".
+test("a deck shown and left, then owed: Master the game opened again draws its page", async ({ page, isMobile }) => {
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(String(e)));
+  const { fixture } = await setup(page, false);
+  await noNewMaterial(page);
+  await openPractice(page, isMobile);
+  await hit(page, '[data-master-bar] [data-mini-reveal]', isMobile);
+  const shown = await page.evaluate(() => { const a = (window as any).__neural, s = a._session, k = s.keys[s.idx]; return a._deckState?.[k]?.revealed ? k : null; });
+  expect(shown, "a card of the open deck is shown, not answered").toBeTruthy();
+  await page.evaluate(() => { const a = (window as any).__neural; a.toggleExplorer(); a.toggleExplorer(); });
+  expect(await page.evaluate(() => (window as any).__neural._session), "the session is over").toBeNull();
+  await page.evaluate(({ k, day }: { k: string, day: number }) => {
+    const a = (window as any).__neural, c = a._cardsOf(a.flashcards.decks[k])[0];
+    a.srs[k] = { ...(a.srs[k] || {}), [a.cardKey(c)]: [day - 10, 3, day - 14] };
+  }, { k: shown as string, day: fixture.day });
+  const owed = await page.evaluate(() => (window as any).__neural.bucketTechniques("due"));   // the day's owed decks, the order Master the game opens on
+  expect(owed[0], "the shown deck is the first owed").toBe(shown);
+  await hit(page, '[data-explore-stats] [data-b="due"]', isMobile);
+  await expect(page.locator(".ng-drill[data-practice-page]"), "Master the game draws its page").toHaveCount(1);
+  await expect(page.locator(".ng-drill[data-practice-page] .ng-corridor"), "with its corridor").toHaveCount(1);
+  // ...and it is the PLAN's page, not a bare queue drawn whole (L3 of PR #532's re-check, 16 Dec): the plan on the session and
+  // its rows laid. MUTANT practice-append-undrawn-bare (neural_app_mutants.mjs: a session engaged and not drawn yet returns
+  // before the append, the wrong fix that still draws a page and its corridor) -> red at "the session holds the plan".
+  await expect.poll(() => page.evaluate(() => !!(window as any).__neural._session?.plan), { message: "the session holds the plan" }).toBe(true);
+  await expect(page.locator(".ng-drill[data-practice-page] [data-master-rows] [data-master-row]"), "and the plan's rows").not.toHaveCount(0);
+  expect(errors, "and no page error").toEqual([]);
 });
 
 test("live debt changes without reranking; missing provider remains visible through refresh", async ({ page, isMobile }) => {

@@ -27239,3 +27239,1222 @@ faded; where one claims it AWAY it now reads `data-away` too (land-layers, legen
 bar is hidden as well: read by visibility alone, the harness's bar-never-away survived. All twelve win-bar rows of
 tests/artifacts/neural_app_mutants.mjs are killed at their claims (eight retargeted; four had matched nothing since v1.399.3).
 Eager gzip 398,347 B with dev v1.401.4 merged: +194 B over #536's 398,153 B, 1,653 B under the action line.
+
+## v1.401.6 — A coin a snapshot pays is announced: its beat, its Mat Coin card, its event (COIN5; the reader's L5 on PR #534; 15 Dec 2026)
+
+**The fault.** `noteChallenges` speaks nothing on a `challenge_snapshot` beat (a reload, a sign-in merge, a guest join, the
+curriculum arriving): a snapshot re-measures evidence the player already has, so the challenges it completes and the patches it
+gives are not news (the generated specs endgame-score-demotes, mid-roll-counter and endgame-collectibles pin that). The coin loop
+sat inside the same guard. Since OFF6 (v1.401.2) a coin earned in a study waits for the first beat without the study mark, and
+that beat can be a snapshot: an Off-only player opens a twelfth video in a study, reloads, and the flashcards arrive before the
+first roll, so Oss and Found was stored with no `coin_earned` beat, no Mat Coin card and no `neural_coin_earned` (the reader's
+probe: stored `["oss-and-found"]`, card `[]`, analytics `[]`). Before OFF6 the same coin was announced at the video.
+
+**The fix.** The coin loop moves out of the snapshot guard: a coin is announced on every beat that pays it, a snapshot
+included; a snapshot's challenges and patches stay silent. A snapshot pays only a coin the player does not hold
+(`ngRewardChanges`), so a coin merged in from another device is never re-announced, and one owed from before its coin existed
+is announced once. On every other beat the calls and their order are unchanged (challenges, tracks, patches, then coins). No
+stored key changes.
+
+**Pinned.** tests/study_no_coins.test.mjs test 3 (the reader's case on the app's own `noteChallenges`: twelve videos in a study,
+then a reload's snapshot that also completes blue.checkpoint and gives Thirty From Memory; the coin is announced once, the
+challenge and the patch stay silent). Mutants, each alone, against a green run (test 3 red, tests 1-2 green): dev's code ->
+"a snapshot's coin: its beat, and nothing else spoken"; the snapshot guard dropped (everything announced) -> the same; the
+coin's card dropped -> "its Mat Coin card"; its event dropped -> "neural_coin_earned".
+
+## v1.402.0 — Master the game picks new things by a win +1 and a loss −1: no setting (LOSS4; the owner's answer to U281, 14 Dec 2026)
+
+**The owner, 14 Dec**, on U281 ("the loss weight as a setting: what is the default?"): "all available options are bad - a loss
+is like -1 and a win is +1, challenge me fi you think there's a better way to go about this that doesnt involve showing an extra
+setting to the user pls". No setting, no Settings row, no stored key, nothing synced. It replaces U267 a (7 Dec, v1.382.0: win
+chance only) and the Settings row U281 asked about.
+
+**What changed:** `NG_PQ_LOSS` → 1 (practice-queue.src.js). On dev it was 0 (win chance only, U267 a, v1.382.0), and so it
+has been on production since 15 Dec (v1.401.5); production ran 3 before ("a loss counting as 3 wins", U229 c, v1.363.0). So
+every player moves 0 → 1, and a production player's past was dealt mostly at 3. (Corrected at v1.402.1: this entry first said
+production runs 3 and its players move 3 → 1, which stopped being true at the 15 Dec promotion; PR #532's re-check, M1.) Checked in the code first: a
+new thing's value is FLOW's `win − λ·loss` over a roll from standing (`ngFlowV0` / `ngFlowAdjointSteps`, read by
+`ngPqValueSteps`), and a roll still undecided at FLOW's horizon (`NG_FLOW_H`, 11 plies) counts 0. So λ 1 is exactly "a win +1,
+a loss −1, a roll that runs out 0". Read by `ngPracticeOrder` alone: the plan's new things and its More new cards (`deckValue`,
+the same solve). What a player sees: the order of new things and of More new cards' decks, and two sentences of the plan's
+reasons (below). No number changes: every card's number stays the chance to win (29 Sep). The weight acts only through rolls
+that run out: were every roll decided, win − loss = 2·win − 1, the order of win alone (LOSS2).
+
+**Measured** (tests/artifacts/_loss4_measure.mjs, numbers in tests/artifacts/loss4_measure.json; two runs print the same table;
+the app's own plan equals the λ 1 order for all 10 players). A new white belt, and real-shaped players built by rule: 14 and 42
+days of Master the game, 20 new things a day answered right, nothing due, their past dealt by this tree's planner at λ 3
+(production's weight) or at λ 0 (dev's). FLOW's 11-ply roll after the plan's first 20, from standing (the plan's start) and two
+ground starts (half on each seat), in points. "Defence" is a set, not a verdict: picks on a bottom seat or a Defender deck.
+
+FROM λ 3, 3 → 1, as measured (what production ran until 15 Dec, no longer any player's step: today's production player moves
+0 → 1, in the v1.402.1 entry; production's planner then differed beside the weight: a record with no answer, and More new
+cards, got My weak spots there until PLAN2, v1.398.0, so its new white belt was never dealt the λ 3 list, and More is not compared):
+- two weeks, gi: 16 of the first 20 change place, 12 are new things; defence 8 → 0. Standing win 78.81 → 79.07 (+0.268), loss
+  7.01 → 7.15 (+0.141); closed guard +0.305 / +0.070; side control −0.011 / +0.385. No-gi: 16 / 8; defence 10 → 4; standing
+  +0.123 / +0.085; closed guard +0.222 / +0.050; side control −0.011 / +0.159. What goes: escapes from under side control, the
+  turtle, Defender cards of side-control finishes (no-gi: guard recovery and sweeps from the bottom); what comes: attacks from
+  high mount, back control and technical mount (no-gi: high mount, the mounted triangle, S mount);
+- six weeks, gi: 20 / 16; defence 10 → 0; standing +0.070 / +0.016; closed guard +0.142 / −0.012; side control +0.083 / +0.009.
+  No-gi: 20 / 16; defence 11 → 4; standing +0.002 / +0.051; closed guard +0.032 / +0.010; side control +0.038 / +0.020.
+So against λ 3 mostly a little more winning and a little more losing: λ 3 bought less losing with less winning, and 1 trades
+part of it back.
+
+FROM λ 0, 0 → 1 (dev's players since 7 Dec, production's since 15 Dec, and every new white belt):
+- new white belt, gi: 16 / 4; defence 8 → 12. Standing win +0.046, loss −1.383; closed guard +0.150 / −1.192; side control
+  +1.760 / −3.383. No-gi: 13 / 5; defence 8 → 8; standing −0.157 / −0.940; closed guard +0.025 / −0.991; side control +1.465 /
+  −2.873. The escapes under side control (Elbow Escape to Guard, Shrimp Escape and the deck) come forward to places 5 to 8;
+- two weeks, gi: 20 / 16; defence 10 → 20; standing −0.213 / −0.412; closed guard −0.318 / −0.274; side control +0.484 / −1.195.
+  No-gi: 20 / 17; defence 8 → 20; standing −0.068 / −0.412; closed guard −1.070 / +0.375; side control +0.517 / −1.063. Escapes
+  come first: gi from side control, mount, the back and the mounted triangle (for De La Riva and high-mount attacks), no-gi from
+  side control, mount, the front headlock and the back (for high-mount attacks and sweeps);
+- six weeks, gi: 20 / 20; defence 2 → 20; standing +0.013 / −0.094; closed guard +0.023 / −0.099; side control +0.035 / −0.139.
+  No-gi: 16 / 16; defence 4 → 19; standing +0.002 / −0.110; closed guard +0.030 / −0.115; side control +0.150 / −0.268;
+- More new cards, first 10 decks: 5 to 10 change place, 1 to 6 are new (Side Control|Bottom comes in fourth for the new player).
+The plan optimises from standing only; from closed guard the no-gi two-week player loses on both (−1.070 / +0.375). For the
+new white belt λ 3 would have dealt 16 and 12 defence picks of 20 (gi, no-gi). All of it is inside the model: the λ 1 list is
+chosen by FLOW and judged by FLOW, and these players never rolled (`pi` null).
+
+**Not changed, each with a recommendation** (the survey, counted on dev's tree: `NG_PQ_LOSS` 3 lines in neural/src, its definition and two
+defaults; `lam` 49 lines in 5 files; `LAM` or `_evLam` 21 lines in 7; the lexicographic objective 7 lines in 2):
+- My weak spots rank at FLOW's 2 (`flowScore`, `NG_EDGE_LAM`), and so does the plan's ranking while FLOW is cold. +1/−1 would
+  change it; one rule everywhere argues for 1. Ruled (the orchestrator, 14 Dec): yes, as its own measured PR after this one
+  (LOSS5, measured as LOSS3 measured 2 → 0).
+- EDGE (`NG_EDGE_LAM` 2; the wire ships `evLam` [2] only): the hand's order before Win % arrives, FLOW's e0 feature, and the MDP
+  variant's `lossAversion` key. EDGE is drawn nowhere (`edgeMark` has no caller). Moving it means re-emitting the wire and the MDP
+  variants. Ruled: EDGE stays.
+- Win % and the hand: max win, then min loss, then min unfinished (mdp-model.src.js, choice-value.src.js). The card shows the
+  chance to win; unchanged by his 29 Sep rule.
+- The opponent: positional counters by the authored strength pair (`oppVal`), finishes sampled; FLOW's opponent samples the
+  authored shares. No weight. The rank ladder already counts a win +1 and a loss −1. The belt test decides a roll that runs out on
+  points. The Python `lam` values are FLOW's and EDGE's 2 (`solve_flow.py`, `solve_edge_values.py`); no twin of this constant.
+
+**The words** (the reader's M1). Six sentences in gameplan.src.js said new things come by how much they raise the chance of
+winning. Two said "the ones that MOST raise your chance of winning a roll from standing first": false at λ 1, since a win-only
+order raises it more for three of the six dev players above. Both now say the rule as it is: "first what most improves a roll
+from standing: more wins, fewer losses" (in the plan's reasons, after "the way you play"; and for More new cards), 4 bytes
+shorter each because the deferred bundle sat at its ceiling. The four "picked for how much they raise your chance of winning"
+stay, the shorter truth (the orchestrator's ruling): 0 of the 80 λ 1 picks the reader checked has a negative win gain of its own.
+
+**Pins:** tests/artifacts/plan_value_first20.json re-pinned (PLAN_VALUE_UPDATE=1; plan_blend.test.mjs passed 20 / 20 on dev's
+source and the same wire first): gi fresh 16 places / 4 new, one 16 / 4, white 12 / 4, top 8 / 0, guard 10 / 2, chink 2 / 0;
+no-gi fresh 13 / 5, one 13 / 5, white 12 / 4, top 16 / 1, guard and chink 0; a day of reviews 0 (it prices nothing). Restated,
+none deleted: tests 5 and 7 at λ 1; test 7's and test 17's reason text and gameplan-learning-loop's (the new words);
+plan-start-standing's day-one value [ok, standing, 1]; test 9 loops λ 0 and 1 (it looped `[0, NG_PQ_LOSS]`, which W3 makes λ 0
+twice: the reader's L1) and now also checks that the plan's order beats the win-only order on win − loss. The app rows re-seeded
+twice (validate:build-shape:app). No MDP-bound file changed (app.src.jsx untouched).
+
+**Mutants:** W3, the weight back at 0: plan_blend tests 5, 7, 8 and 9 red (9 at the win-only comparison, "the plan's order
+0.3779, the win-only order 0.3779": its loop alone stays green). W4, the two old sentences back: tests 7 and 17 red. W1 re-run at
+production's 3: tests 5, 7 and 8 red. Both recorded
+in plan_blend.test.mjs's header; each file put back from its copy.
+
+**Payload** (both served app dirs deleted first, then dev:neural:app): eager gzip 394,455 B, dev's own figure to the byte;
+deferred raw 585,915 B of its 585,923 B ceiling (−8 B, gameplan.js 80,837 → 80,829 B: the two sentences). The ceiling is not
+moved here.
+
+**Synced with dev v1.401.0** (15 Dec 2026; PR #530, YOU & YOUR BELT, dev 5630630a2), a real merge at 53cf8d365. Four conflicts,
+all bookkeeping: the version keeps 1.402.0; the fingerprint is dev's whole, this branch's app rows re-seeded last; this archive
+takes dev's v1.401.0 entry first, then this one whole; the lockfile keeps 1.402.0. Every source file auto-merged. On the merge:
+the measure gives the same tables to the digit (the harness and app.src.jsx moved on dev; the plan's order did not);
+plan_blend, practice_queue, gameplan_stats_repaint and belt_avatar 80 / 80; gameplan-learning-loop, plan-start-standing,
+practice-order and practice-mix 61 passed, 1 skipped by its own rule (390x631 "after 100 decks"). Payload (both served app dirs
+deleted first): deferred raw 591,893 B of dev's 591,901 B ceiling (−8 B, gameplan.js 80,764 → 80,756 B: the belt's charset
+utf8 is dev's −73 B, the two sentences this PR's −8 B); eager gzip 397,687 B, no eager file changed by this PR. No ceiling moved.
+
+**Shard 3's red at 388360ff5, classified, and dev e5871112f merged** (15 Dec 2026). opponent-off :85 at 390x631 threw on its fold
+check (`boundingBox()` null) while the shard ran out of its 45 minutes (595 of 628 tests). It is test timing, not this PR and not
+the belt: `paintChoiceValues` rewrites each card's stats by innerHTML (since bfdfad39d), so the `.ngodds` label is a new node on
+every paint with the same text, and the check reads its box once. Crossed at 390x631: this branch 8 / 105 red, dev's own
+gameplan.js in its place 7 / 45, the pre-belt branch 9630d021d rebuilt 3 / 30, both at 4x CPU 0 / 10; on CI 1 red in 43 over the
+last 40 e2e-full runs. A diagnostic copy saw the label connected, unhidden and on screen (y=464) 17–24 ms either side of each
+null. The spec is not changed here (its owner's call: a retrying read keeps the same claim). Then dev e5871112f (PR #531, spec
+and unit only) merged at f7837de9f with no conflict; no app file moved.
+
+**The fold check fixed in the spec** (15 Dec 2026, the orchestrator's ruling; no app change). opponent-off's FOLD at 390x631 now
+reads the move %'s box by a retrying poll that retries a null read only; the bound is unchanged. Two controls in
+tests/artifacts/neural_app_mutants.mjs, on the served neural.js against a green baseline: off-fold-odds-below (the move % 700 px
+down) is killed at "the move % is on screen", on the one-shot form and on the poll alike; off-fold-odds-unlaid (never laid out) is
+killed at the poll. The fixed test x60 at 390x631: 60 passed; the whole spec 18 of 18.
+
+**Synced with dev v1.401.6** (15 Dec 2026; PR #537, dev a996eaefd; on the orchestrator's word, once), a real merge at 8e2db0875.
+Four conflicts, all bookkeeping: the version and the lockfile keep 1.402.0; the fingerprint is dev's whole, this branch's app
+rows re-seeded last; this archive takes dev's v1.401.2-v1.401.6 entries first, then this one whole, at 2,576,117 characters of
+the 2,613,038 cap dev raised today under D-316. Every source file auto-merged; dev's opponent-off change (WINFADE, Normal's win
+bar) is in another test, so the fold poll stands as tested. On the merge, both served app dirs deleted first, then dev:neural:app:
+the fold mutants' minified target is still unique in neural.js (count 1, nothing retargeted), and both are killed again at their
+claims against a green baseline (off-fold-odds-below at "the move % is on screen at 390x631 (1164..1184)", off-fold-odds-unlaid
+at the poll's "the move % has a box"); the served neural.js and neural.css restored byte for byte. The fold test x30 at 390x631:
+30 passed; opponent-off whole 18 of 18; gameplan-learning-loop, gameplan-study-live, loss-aversion, plan-start-standing and
+practice-tap-plan 42 passed, 1 skipped by its own rule (390x631 "after 100 decks"); plan_blend, practice_queue,
+gameplan_stats_repaint, belt_avatar, study_uncounted, study_no_coins, agent_discovery, corpus_census and deploy_gate 131 / 131.
+Payload: deferred raw 591,893 B of dev's 591,901 B ceiling (gameplan.js 80,764 -> 80,756 B, the two sentences, the only app row
+this PR moves); eager gzip 398,348 B, dev's own level (no eager file changed here). No ceiling moved.
+
+**Shard 4's red at 363c8d490, an app fault found and fixed** (16 Dec 2026; the orchestrator's order: classify by a cross, say
+app or timing, fix what it is on this branch). study-story.spec.ts:26 failed at its third `openCorridor` (after the reload): 30 s,
+`[data-practice-page] .ng-corridor` 0 of 1, the drawer on Explore's list with no practice card. It is not this PR's: the cross
+under the lock gave this branch's gameplan.js 20 / 20 and dev's own (sha adfd7c6e) 20 / 20, 4x CPU 5 / 5; the last 40 e2e-full
+runs held 1 earlier red of it in 49 attempts, a5bd18505 (#535's run, `NG_PQ_LOSS` 0, before #534), the same assertion at the
+second `openCorridor`. Not reproduced plainly in 101 local runs (x40 and x16 at 4 workers, 4x CPU too, an instrumented copy).
+The lead was in the page: the second red's press fell at 00:00:00.3Z, the CI browser's local midnight, and its slab read
+"0 answered today". An uncommitted copy of the test whose page Date strikes midnight X s in (X 2-20 s) went red 3 / 36 on this
+branch and, at X 12-15 s, 1 / 12 on dev's gameplan.js; every red traced `_goalPress` > `openPlanSession` > the session made and
+the 3 s frame armed, then no `renderSession`, no `applyDeckVisibility`, and a page error: `TypeError: Cannot read properties of
+undefined (reading 'children')` at `_paintPractice` < `_paintGameplanProgress` < `_practiceAppend` < `openPlanSession`.
+THE FAULT (dev's app.src.jsx): a press makes the session and appends the plan BEFORE drawing it; a session `engaged` as it
+opened (its first owed deck already shown in this page, `_deckState`, kept across sessions; or today's count moving under the
+plan's build, the midnight press) took the append's in-place branch, which painted progress into a page not there, threw, and so
+never reached `openPlanSession`'s own draw: Master the game open with nothing drawn until a reload. A player meets it by showing
+a card and leaving, then pressing Master the game while that deck is the day's first debt, or by pressing at midnight.
+THE FIX: that branch paints only a session whose page is drawn (`if (s.goal)`); a session not drawn yet is drawn by its opener
+right after, as every session is. The first form (draw it whole there, `renderSession`) broke three units that pin "an engaged
+surface is never rebuilt" (gameplan_runtime P1-C and P1-D, gameplan_study_host_app's active queue): their sessions are not drawn,
+and the plan's landing must not rebuild a page under the player; the guard keeps that, 105 / 105 on those files and 2,259 /
+2,259 units. PIN: gameplan-learning-loop.spec.ts "a deck shown and left, then owed: Master the game opened again draws its page"
+(a card of the open deck shown, the session ended by the drawer shut and opened, that deck made the oldest debt, the press: the
+page, its corridor, no page error); two earlier drafts of it failed at their own preconditions (Again advances the card; the
+seeded deck was not the open one), read by a probe of `_deckState`. MUTANT practice-append-undrawn (neural_app_mutants.mjs, the
+guard taken out) killed at "Master the game draws its page" against a green baseline. On the merge with dev cfc47d49b (PR #539,
+spec only): the pin 3 / 3, the midnight copy 12 / 12 (it was 4 / 48 red before the fix), study-story 2 / 2, gameplan-learning-loop
+12 / 12, master-list, practice-page, practice-order, practice-landing-press, practice-card-first and corridor-reach
+139 / 139. Payload: eager gzip 398,352 B (+4 B, the guard), deferred raw 591,893 B of 591,901 B. No ceiling moved.
+
+## v1.402.1 — LOSS4's words say what production runs, 0 since 15 Dec, and its pin checks the plan (LOSS5; PR #532's re-check)
+
+**M1, wording only (no app byte moves).** Production was promoted to v1.401.5 on 15 Dec: `NG_PQ_LOSS` 0, PLAN2's value order for
+More and for records with no answer, and no loss words. The v1.402.0 entry, the constant's comment (practice-queue.src.js), the
+measure script's header and its JSON note still said production runs 3 and its players move 3 → 1. All four now say what LOSS4
+moves from production's real base, 0 → 1, for a player whose past was dealt mostly at 3. The v1.402.0 entry is corrected in
+place and marked so. `_loss4_measure.mjs --write` reproduces tests/artifacts/loss4_measure.json byte for byte with the new note,
+so no number moved. The figures are the λ 0 → 1 columns of the `past λ3` players (FLOW's 11-ply roll after the plan's first
+20, in points; "defence" counts picks on a bottom seat or a Defender deck):
+- two weeks, gi: 4 of the first 20 change place, 2 are new; defence 0 → 0; standing win −0.014, loss −0.016; closed guard
+  −0.014 / −0.009; side control −0.014 / −0.009. No-gi: 4 / 4; defence 0 → 4; standing +0.021 / −0.031; closed guard
+  +0.139 / −0.077; side control +0.031 / −0.028;
+- six weeks, gi: 8 / 0, the same 20 in a new order, so every roll is unchanged (exactly 0); defence 0 → 0. No-gi: 8 / 4;
+  defence 0 → 4; standing −0.015 / +0.000; closed guard −0.021 / +0.001; side control −0.001 / −0.003;
+- More new cards, first 10 decks: 5 to 8 change place, 2 or 3 are new;
+- a new white belt: the v1.402.0 entry's "from λ 0" figures (gi 16 / 4, defence 8 → 12; no-gi 13 / 5, defence 8 → 8).
+
+So for today's production players the promotion moves a few places: defence picks stay the same in gi, no-gi gains 4, and no
+start moves by more than a fifth of a point. The gi two-week fall in defence picks (8 → 0) that the v1.402.0 entry put on this
+change shipped with v1.401.5.
+
+**L1, recorded.** The fault v1.402.0 fixed (`_practiceAppend` painting a session not drawn yet) has been live since v1.300.1
+(24 Nov) and is on production v1.401.5. The next promotion fixes it.
+
+**L3, the pin checks the plan.** gameplan-learning-loop.spec.ts "a deck shown and left, then owed" now also asserts that the
+session holds its plan and that the page lays the plan's rows. A new mutant, practice-append-undrawn-bare
+(neural_app_mutants.mjs), makes a session engaged and not drawn yet return before the append. That is the wrong fix that still
+draws a page and its corridor; it is killed at "the session holds the plan". practice-append-undrawn is still killed at "Master
+the game draws its page".
+
+**L2, a ruling, no code here.** A card left face up in an earlier session marks a new Master the game session engaged
+(`_deckState` outlives sessions), so it keeps the oldest-first queue and the priced plan never replaces it. Midnight during the
+plan's build does the same through today's count. The options and the planner's pick ("engaged" read from this session only,
+both readers together) are in the planner's report, for a later PR.
+
+**Proved:**
+- the pin 3 / 3; gameplan-learning-loop 12 / 12; both mutants killed against a green baseline;
+- units 2,259 / 2,259. One earlier run had 1 red and 15 tests never registered. My own rebuild, in the same worktree under the
+  lock, deleted the served payload while rating.test.mjs was reading it at module load: `ENOENT`, so `FIX` stayed in its
+  temporal dead zone. The rerun, on a quiet tree, was green;
+- payload gate rc 0: eager gzip 398,352 B, deferred 591,893 / 591,901 B;
+- the re-seed moves only the version and the head: the build strips the comment, so no bundle row moves. No ceiling moved.
+
+## v1.403.0 — Over a running roll a resting mouse on a dealt move is sent the hover's pulse from where you stand; the pulses' clock and the star's light tightened (ROLLPULSE: U272 b, and the reader's Q1 and Q2 on PR #511; 16 Dec 2026)
+
+**What changed.** HOVER3 (v1.399.0) sent a dashed pulse from the main node to a node a resting mouse lights, and only where
+a press selects (`_pressSelects`), so over a running roll nothing was sent (ESC2: a press there leaves the roll). The owner's
+pick on U272 was (b): over a roll the pulse is sent too, to the moves the hand deals. Now `_rollPulseIdx` (app.src.jsx, under
+`_hoverLit`) answers, each frame where nothing is lit: a mouse (`m`), the clock running (not `paused`), the node under it one of
+the hand on the table (`optionIdxs`, never a second deal), not where you stand, on its orb as the frame draws it (`_hoverOn`, the
+pick's 28 px, now one helper shared with `_hoverLit`); in the seat's star box, the orb a press there picks (`p`). draw() sends the
+pulse along `_hoverPath(currentPos, …)`, with the hover's timing, cap and waker, and publishes `_lastRollPulse`. Nothing is lit,
+named or looked at, and nothing is selected; once the three pulses are spent, under reduced motion and in a window that lost focus,
+nothing is drawn across the hand (k -1, not the still way), so the map sleeps. No stored data.
+
+**The reader's Q1 and Q2 (PR #511).** Q1: the pulses' clock (`pt`) is carried on a jitter only while the last frame lit that node
+or sent it the roll's pulse (`lit` in `_updateHover`), so a mouse that rested unlit and then lights starts its pulses there, not
+from an old rest that had spent them. Q2: the star button's light tests the button's own square (half 14 px, 22 on a phone, as
+`_syncSeatStars` sizes it), not its label's whole box, so a star the camera carried from under a still mouse no longer leaves its
+pair lit over the label, where a press is the map's.
+
+**The reader's M1 (PR #540's independent read).** In the seat's star box over a roll, the hover keeps the pair's `idx` and the
+pulse goes to `p`, the orb a press there picks; the clock was carried by `idx` and `lit(idx)`, and over a roll nothing is lit and
+the seat is never pulsed, so every mouse move restarted it (the reader's probe: 10 -> 12 -> 18), and a jitter after the three pulses
+brought three more. Now one carry rule, `was(j)` in `_updateHover`: the old clock is kept when the old hover was on `j` (its `idx`, or
+its box's `p`) and the last frame lit or roll-pulsed `j`. The box asks it for `p` when the last frame pulsed `p` (and only for an orb:
+`best >= 0`, or -1 would count as pulsed where nothing was); the plain hover asks it for its own node, so leaving the box on that orb
+and coming back keep the clock too.
+
+**Pinned.** hover-lights.spec.ts: three journeys replace "the pulse: during a roll… sends none" (the dash from where you stand to
+a dealt move, nothing lit, gone on the leave; spent and under reduced motion nothing drawn; none to a node the hand does not deal
+though a way leads there). map-sleeps.spec.ts claim 16 ("rollpulse: …", production mode): three pulses woken by `hoverpulse`,
+nothing lit, nothing left drawn once spent, asleep, no wake after the leave. tests/hover_light.test.mjs: Q1, Q2 and the roll
+pulse's clauses on the app's own `_updateHover`, `_hoverLit` and `_rollPulseIdx` (the R3 test now publishes a frame's
+`_lastHoverLit` between moves, as draw() does).
+
+**Mutants** (scratch/practice-ux/rp/mutate-rp.py; the journeys' ones built into the bundle, each alone, against a clean run;
+the unit's in node):
+
+| mutant | red on |
+|---|---|
+| RP1 the roll's pulse off | hover-lights "a resting mouse…" ("the frame lit nothing and sent the roll's pulse"); map-sleeps claim 16 |
+| RP2 sent to any node under the mouse | hover-lights "none to a node the hand does not deal" (on what the frame published); the unit, "Z not dealt… none" |
+| RP3 the still way drawn once spent | hover-lights "after its three…" ("no still way drawn over the hand"); map-sleeps claim 16 ("nothing left drawn") |
+| RP4 the clock held ignored | the unit, "the clock held… none" |
+| RP5 the roll's pulse lights its node | hover-lights "a resting mouse…" ("the frame lit nothing and sent the roll's pulse") |
+| RP6 the seat's star box asks its own pair | the unit, "Y in X's star box…" |
+| RP7 no clock carried through the roll's pulse | the unit, "a jitter on it: its pulses' clock kept" |
+| RP8 any pointer, not only a mouse | the unit, "a touch over Z: none" |
+| Q1 the clock carried while unlit | the unit, "a jitter on the unlit node: a new clock" |
+| Q2 the star tested on its whole box | the unit, "the button 20 px off… nothing lit" |
+| M1 in the box over a roll, the clock carried by the pair (the head before the reader's M1) | the unit, "a jitter in the box: Y's pulses' clock kept" |
+| M1b out of the box on its pick's orb, the clock carried by `idx` alone | the unit, "out of the box, still on Y's orb" |
+| G `best >= 0` dropped from the box's carry | the unit, "in the box with no orb in reach… no clock carried" |
+
+NOT KILLED, recorded in the spec's header: RP9, the pulse from the frame's main node (`drawFocus`) instead of where you
+stand: every roll the journeys play starts from a landing, where the two are the same node. They differ over the first hand of
+a roll staged from a technique (the land keeps `focusIdx` on `_stagedTech` after play is pressed: the reader's L1 of PR #540,
+by reading), and no journey stages one. Not read as pixels: RP2 along a way, since at the roll's framing the nodes a
+way leads to that the hand does not deal (the moves' landings) are all off screen (11 of 11, measured); the journey reads what
+the frame published.
+
+**Bytes.** Eager gzip, measured locally on clean app dirs with the same site. Built on dev v1.401.6: 398,348 B with dev's app
+(its own deploy log says the same), 398,508 B with this change at 1.403.0, +160 B (the estimate was +350 B: the hand on the table,
+`optionIdxs`, replaced the draft's memoised second deal); the reader's M1 fix then +28 B. Synced onto dev v1.402.0 (4dd30584a,
+PR #532): 398,352 B with dev's app (its own entry says the same), 398,543 B with this change: **+191 B**, 1,457 B under the
+400,000 B action line, +860 B since the baseline (cap 5,000). neural.js raw, as the census rebuild counts it (the app rows re-seeded
+last, at the sync's merge 7da99d315): 828,050 -> 828,538 B (+488). Deferred 591,893 B of its 591,901 B ceiling, unchanged by this change.
+Synced again onto dev v1.402.1 (73b206d29, PR #541, a comment in practice-queue.src.js): the same 398,543 B and 828,538 B, the app
+rows re-seeded last at that merge (02d1152ec); hover-lights 18 / 18 and map-sleeps' pulse claims 6 / 6 again.
+
+## v1.403.1 — A node drawn within a finger of the question card's ✕ takes its own tap: a touch the browser moved onto a control is the map's where its own point picks a node a press selects (XTAP: the OPEN work's finding T; the orchestrator's ruling (a), "the point decides"; 16 Dec 2026)
+
+**The fault.** A touch is an area, and Chromium gives a tap near a control to the control (its touch adjustment: the nearest
+element that answers taps, the innermost first). The map's canvas has no listener of its own, so it never competes: a node drawn
+1 to 5 px right of the collapsed question card's ✕ could not be tapped there at any finger size (radius 1 to 20, measured at
+390x631); the tap hid the card instead. CI met it three times in map-press-closes-page (PR #474 twice, PR #475), whose `someNode`
+has kept a 14 px ring clear since. Measured on the same page: the touch's `pointerdown`, `pointerup`, `touchstart` and `touchend`
+carry the finger's own point; only its `click` carries the moved one. So the app can tell.
+
+**The change (app.src.jsx).** `_pickAt(cx, cy)` is the map's pick at a point of the page (the 28 px reach, the ruleset mask, `_LY`),
+moved out of `_updateHover` unchanged so the tap router, the hover and the new seam ask one function. `_mapTouch(e)` is true for a
+touch whose own point is the canvas (`elementFromPoint`) where `_pickAt` finds a node a press there selects (`_pressSelects`).
+attachInput's pointerdown asks it first: a moved touch it answers goes on to the map as a tap there would (the seat-star return and
+the overlay loop are skipped; the wrap captures the pointer, so the pointerup comes to the wrap). It said here that the ✕'s own
+click did not fire after the capture, so no click consumer was needed: WRONG AS A MECHANISM (corrected at XTAP2, v1.403.3, the
+reader's N3 on the re-check of PR #542): the browser still sends the click to the ✕, and what kept it from acting in that
+measurement was that the press had staged a place and replaced the card. XTAP-R1's X4 measured it firing, and XTAP2's N1 follows
+from it. `end`'s `_landTarget` return reads the pointerup's target, which the capture makes the wrap, so it needed no change. Anywhere else the control keeps the browser's help: a near
+miss of the ✕ on bare map, or over a running roll (where a press on the map leaves the roll), still hides the card and nothing else.
+A tap on the ✕ itself is the ✕'s, whatever is drawn under it. No stored data. ITS SCOPE IS WIDER THAN "A MOVED TOUCH" (stated at
+XTAP2, v1.403.3, the reader's N2): `_mapTouch` never asks the pointerdown's target, so every touch whose own point is the canvas
+over a node a press selects is taken the same way, an ordinary tap on a node too. Since XTAP-R1 that means its lift presses the node
+its pointerdown named, it never takes the bare map's step, and its touchstart stops at the wrap (nothing above the wrap listens
+for one: none in `neural/src`, none in `source/quartz`; rrweb listens in capture). The comments at `mtap` say so now.
+
+**CI's red at cc68f5395, and the guard.** Shard 2 failed one test, esc-leaves-roll's "before the map exists, a press on it and Esc
+do nothing" at 390x631: the canvas takes a press before ingest, the touch's own point is the canvas, and `_pickAt` read
+`this.cam.vw` with no camera yet ("Cannot read properties of undefined (reading 'vw')"). An app fault of this change, not timing:
+deterministic for any touch on the canvas before the map's data lands. `_mapTouch` now returns false without a camera or nodes,
+the same guard `_updateHover` has always had. Missed locally because the per-file spec survey took the specs that press near the
+question card; `attachInput`'s pointerdown is reached by every press, and five journeys press before the map exists (esc-leaves-roll,
+early-presses, belt-sheet, legal-pages, coldstart-spine; only esc-leaves-roll presses the canvas itself there).
+
+**XTAP-R1: the independent reader of PR #542, and the orchestrator's ruling FIX FIRST on M1 (16 Dec 2026).** M1: the two ends
+of a moved touch decided apart. `_mapTouch` took it at pointerdown, and the lift re-picked at its own point with the camera of
+that moment; while the camera eases (an arrival's or a stage's flight) the place moves from under a still finger. Measured at
+390x631 (a held page, the place drawn 5 px right of the ✕, frames run between the press and the lift): 66 px in 200 ms, and in
+four of four trials (50 to 400 ms of frames) the lift staged ANOTHER place (the pair's other half; at 400 ms a transition the
+finger never touched). Where the pick at the lift finds none, it took the bare map's step and closed the page and its roll, where
+the browser would only have hidden the card (mutant X78 below: `/Positions/Mount -> /`). The fix keeps the gesture's decision:
+`_mapTouch` returns the node it took (or -1), attachInput keeps it for the gesture (`mtap`), the lift presses that node, and a
+map touch never takes the bare map's step (`mtap < 0` on both `_tapBackground` calls in `end`). A place no longer pressable at
+the lift leaves the tap to the ✕, whose click still comes while nothing has replaced the card (measured: X4 alone, a touch over
+a roll taken by the map, hid the card). M2, proven: the capture retargets pointer events only, and the touch's own events stay
+on the control the browser moved it to; an 80 px drag left from 5 px right of the ✕ over a place panned the map AND called the
+card's `_landPageTo` (its swipe; its column's `_readTouch` hangs on the same touchstart, though that card had no overflow to
+scroll). Pointer events come first, so the wrap now stops a map touch's touchstart in its capture phase, and the controls' own
+touch handlers never start (the reader's window shield is above the wrap and unaffected). L2: test 1's premise asserts the
+pointerdown went to the ✕ itself (it asserted only "not the canvas"). L1 and L3, by the ruling, are recorded and left: a node
+whose orb is drawn 20 to 27 px off still beats a ✕ 1 px away (the 28 px reach is the tap pick's, as plan (a) has it); the ✕'s
+touch reach over a pressable node is its own 24 px box; the plan's mouse control and 1440x900 census, and a right-edge element
+that took taps 11 px right of the ✕, were not done.
+
+**The census (390x631, a held page, every control in the wrap).** The seam covers the controls whose pointerdown reaches the wrap:
+the question card (its ✕ and its answer), the hand's ✕, the seat star, the dock, the reader's game part. It does not reach the
+reader ARTICLE's own controls: the reader's root stops every pointerdown from the article (`reader.src.js`, the `listen(this.root,
+…)` loop), so the wrap never sees it. Measured: a place drawn 3 px under the card, the "Also known as" section's ✕ 3.5 px below took
+the touch and nothing happened. Covering those means editing reader.src.js, whose deferred bytes are at their ceiling; left as
+found. The hand's cards (`optionsRef`), the logo and the search stop their own presses; also left as found.
+
+**Pinned.** e2e/journeys/touch-beside-control.spec.ts, 390x631 touch, seven tests (the last three XTAP-R1's): a place drawn 1 and 5 px right of the ✕ (Playwright's
+tap and a CDP touch of radius 12) is staged and the ✕ does not fire; a tap on the ✕ itself with a place under it is the ✕'s; a near
+miss on bare map is the ✕'s and the page and its held board stay; over a running roll a place beside the ✕ leaves the ✕ the tap and
+the roll goes on. Each premise asserts the browser gave the touch to the ✕ (its pointerdown's target). The place is put under the
+finger by what the frame published (`_LY`), never by the pick under test, zoomed in (to the wheel's floor at most) until it is drawn
+34 px or more off its stored point. XTAP-R1: a touch beside the ✕ held while 400 ms of frames ease the camera back (the place
+drawn 28 px or more from the finger at the lift, the pick there naming another) stages the place pressed; one held while the
+camera flies onto bare map (the pick at the lift empty) stages the place pressed and the page is not closed; an 80 px drag from
+beside the ✕ over a place pans the map and the card hears no touch and does not page, against two controls in the same test: the
+drag from the ✕'s own centre, and the drag beside it over a running roll, are the card's (it hears them; the map does not pan).
+
+**Mutants** (scratch/practice-ux/xtap/build/mutate-xt.py; each built into the bundle alone, against two clean runs, 4 of 4 each):
+
+| mutant | red on |
+|---|---|
+| X1 the seam off | "a node 1 or 5 px beside…": the ✕ fired, nothing staged |
+| X2 the map always wins a moved touch | "a near miss of the ✕ on bare map…" |
+| X3 the pick on the stored `n.y` | "a node 1 or 5 px beside…": the pick misses the zoomed place, so the ✕ keeps it |
+| X4 `_pressSelects` dropped from `_mapTouch` | "over a running roll…" |
+| X5 the finger's own point not asked | "a tap on the ✕ itself…" |
+| X6 the no-map guard dropped from `_mapTouch` (after CI's red) | esc-leaves-roll's "before the map exists…" at 390x631, with CI's own error ("reading 'vw'"); this file has no test before the map exists |
+| X7 (R1, M1) the lift re-picks a map touch (the bare map's step still barred) | "…while the camera eases…" (another place staged) and "…flies onto bare map…" (nothing staged) |
+| X78 X7 with the bare map's step allowed: the code before M1's fix | both; the bare one with the page closed (`/Positions/Mount -> /`), M1 itself |
+| X9 (R1, M2) the wrap's touchstart stop dropped | "a drag begun beside the ✕…": the card paged |
+| X4 again, after R1 | "a drag begun beside the ✕…", over a running roll: the map panned, the card heard nothing. Its tap alone no longer tells it apart (the ✕'s click comes), so the roll drag was added |
+| X48 X4 with the bare map's step allowed | "over a running roll…": the roll left |
+| X8 the bare map's step allowed for a map touch alone | NOT KILLED: reached only if a press stops selecting between the press and the lift, which no journey here does; X4 and X8 back each other for a tap (X48 is red). Recorded in the spec's header |
+
+R1's mutants were run against two clean runs of 7 of 7, X1 to X6 again on R1's code (each red where it was, X4 aside).
+
+**Bytes.** Eager gzip, measured locally on clean app dirs with the same site, on dev v1.403.0 (e19843a46, #540 merged):
+398,543 B with dev's app, 398,756 B with this change at 1.403.1: **+213 B** (the seam's +111, the guard's +4, XTAP-R1's +98),
+1,244 B under the 400,000 B action line, +1,073 B since the baseline (cap 5,000). neural.js raw, as the census rebuild counts it
+(the app rows re-seeded last, after XTAP-R1, at c310aa105): 828,538 -> 829,212 B (+674). Deferred 591,893 B of its 591,901 B ceiling, unchanged by this change.
+
+**Runs, local and proportionate.** The new journey 4 of 4 (twice clean before the mutants, once at the end); the touch-sized tests of map-press-closes-page, card-close-gap, seat-star, practice-map-press and land-layers, 30 of 30; live-roll-drawer-press and hover-lights whole, 21 of 21; the two units that drive `_updateHover` (hover_light, ruleset_availability), 17 of 17. After CI's red, on dev v1.403.0 with the guard: X6 red at esc-leaves-roll's "before the
+map exists" at 390x631 with CI's own error, and that test 2 of 2 clean at both sizes; the journey 4 of 4, the touch subset 30 of 30,
+live-roll-drawer-press and hover-lights 21 of 21, the units 17 of 17. Based then on dev 0303fa206 (#544, spec only:
+reading-meter.spec.ts): reading-meter whole 24 of 24 on this bundle (it taps at 390x631); the app rows re-seeded last at that merge
+(25193f126) move only their provenance, the head and the inputs tree, no bundle row. XTAP-R1, on the same base: the spec 7 of 7
+twice before the mutants; X1 to X9, X78 and X48 as above; esc-leaves-roll's "before the map exists" 2 of 2; the touch subset 30 of
+30; live-roll-drawer-press and hover-lights 21 of 21; the units 17 of 17. CI runs the whole suite.
+
+## v1.403.2 — The IndexNow key is rotated: Bing refused the old one for the site although it answered at the root (KEYROT; INDEXNOW403's plan, 16 Dec 2026)
+
+**The fault.** The first production run of scripts/indexnow_submit.py (run 49645870631, v1.401.5, 15 Dec 2026) failed its
+`indexnow` job on all three attempts (21:14, 21:27 and 16 Dec 06:36 UTC), identically: KEY_URL `https://bjjgraph.org/<key>.txt`
+200 with the key on the first try, BASE c92a80bc6 (run 47746508955), 4,547 sitemap URLs, 481 changed pages, then
+`www.bing.com/indexnow` answered 403 `UserForbiddedToAccessSite`, "Please verify the site using the key and try again".
+
+**What was ruled out, by GETs only (nothing was submitted from a seat).** The root key file answered 200,
+`text/plain; charset=utf-8`, exactly 32 bytes (no newline, no BOM), no redirect and no challenge (`cf-mitigated` absent) as
+the script's agent, two bingbot strings, YandexBot, a browser, curl and no agent; robots.txt allows the path; www has no DNS
+record and nothing names it; http 301s to the https keyLocation; the body is the protocol's `{host, key, keyLocation, urlList}`
+on the same https apex; 481 URLs is far under the 10,000 limit; the deploy job ended 21:12:53 and the ping ran 21:13:50.
+
+**The cause, most likely.** The key was committed in Dec 2025 under /static/ only, and the old action (bojieyang/indexnow-action)
+pinged Bing with it on every production deploy while its root location answered the 404 page, refused 403 and ignored (proven
+back to run 37591783268, 7 Oct 2026). Bing holds that failed verification against the key. Two public sites with the same
+history and the same 403 body were accepted after a new key (nykon1293.github.io PR #27, 13 Oct; coast-and-marsh PR #28,
+27 Nov; their later runs read bing.com HTTP 200). Not excluded: the site's Bing Webmaster Tools verification, and what
+Cloudflare answers Bing's own fetches (Microsoft's ASN 8075); both are the owner's dashboards.
+
+**The change.** One file: the old `source/quartz/static/<key>.txt` removed (so it leaves the root and /static/ alike) and a
+new random 32-hex `<key>.txt` committed in its place, the body exactly the key with no newline, as before.
+regenerate_agent_discovery.py publishes it at the root through scripts/_indexnow.py's `key_file()`, which every consumer
+uses. Survey, all tracked files: the old name appeared in 1 (the key file itself) and appears in 0; the new name appears
+in 1. No script, workflow, header, redirect, census row or spec names a key. The static-file count is unchanged
+(one file for one). The post-mortem sits at the code, in scripts/_indexnow.py and indexnow_submit.py's SUBMIT note.
+
+**Kept red on purpose.** The job still fails the run on a refusal. A warning would make the run successful, `--base auto`
+would then start the next submission after it, and the refused pages would never be sent. Nothing automated reads the run's
+conclusion, and the weekly promotion runbook already treats a red `indexnow` job as a follow-up, not a rollback.
+
+**Proof.** On dev, deploy-dev.yaml's `--check-key-only` step proves the new key answers 200 at the preview's root.
+Whether Bing accepts it can only be read from the next production run's `indexnow` job; nothing is submitted before that.
+If Bing refuses a key that has answered at the root since its first ping, do not rotate again: check the verification first.
+
+## v1.403.3 — One tap, one thing: a press the map consumes at its pointerdown leaves a touch beside the question card's ✕ to the ✕ (XTAP2: the reader's N1, N2 and N3 on the re-check of PR #542; the orchestrator's ruling; 16 Dec 2026)
+
+**The fault (N1).** XTAP (v1.403.1) gave the map a touch the browser moved onto the ✕ when the finger's own point picks a node a
+press selects. The capture does not stop the ✕'s click (N3, below): the browser still sends it, and only a press that replaces the
+card keeps it from acting. Three presses on the map are consumed at attachInput's pointerdown and never reach the router, so nothing
+replaced the card and one tap did two things: during a phone's look ("Show on the map", `_lookAutoPaused`) it ended the look and
+resumed the roll AND hid the card (which declines the question); during a cloze's look (`_czLookOn`) it brought the drawer back AND
+hid the card; with a phone's drawer open over a held page (the reader's "not checked") it shut the drawer AND hid the card. Before
+XTAP only the ✕ acted. Measured at 390x631 before the fix: the ✕ is up and takes a touch at its centre during both looks and under
+the open drawer, and the point 5 px right of it is the canvas in all three. Only the shown place selects during a phone's look
+(over a live roll); every place selects during a cloze's look on a staged board and under the drawer over a held page (over a live
+roll none does, so the cloze's case is reachable on a staged board only, and the drawer's over a held page only).
+
+**The change (app.src.jsx).** `_mapTouch` returns -1 while such a press is pending: `this._lookAutoPaused || this._czLookOn() ||
+this.deckShown && !this.sbOffset()` (the last is the test attachInput's pointerdown makes for the drawer's own `shown`). The ✕ then
+keeps the touch, as before XTAP. No stored data. N2 and N3 corrected at the code (`_mapTouch`'s comment, the two comments at `mtap`)
+and in v1.403.1's entry above.
+
+**Pinned** (each at 390x631 touch, a place drawn 5 px right of the ✕ by `place()`, each premise asserting the browser gave the
+touch to the ✕ and that a press at that place selects it, so only the guard keeps the map from taking it): last-rolls-places'
+"a place beside the question card's ✕ during the look…" (the ✕ fired, nothing staged, no `look_ended`, the clock still held by
+the look); map-cloze-look's "…during a cloze's look on a staged board…" (the ✕ fired, nothing staged, the look still on, the drawer
+shut); touch-beside-control's "with a phone's drawer open over a held page…" (the ✕ fired, nothing staged, the drawer still open).
+`place()`, `boxes()` and `tapAt()` moved from touch-beside-control.spec.ts to `e2e/beside-x.ts` so the three specs press the same
+point the same way (`place()` takes an `only` list for the look's shown place).
+
+**Mutants** (scratch/practice-ux/xtap2/mutate-xt2.py; each built into the bundle alone, against the three tests 3 of 3 clean):
+
+| mutant | red on |
+|---|---|
+| X10 the look's half of the guard dropped | last-rolls-places' test: `look_ended` 1 (the look ended, and the ✕ fired too) |
+| X11 the cloze's half dropped | map-cloze-look's test: the look off, the drawer back (and the ✕ fired too) |
+| X12 the drawer's half dropped | touch-beside-control's test: the drawer shut (and the ✕ fired too) |
+| X1012 the whole guard: v1.403.1's code | all three |
+
+**Bytes.** Eager gzip on clean app dirs: 398,756 B (dev v1.403.1) -> 398,770 B, **+14 B**, 1,230 B under the 400,000 B action
+line, +1,087 B since the baseline (cap 5,000). Deferred unchanged, 591,893 B of 591,901 B.
+
+**Runs, local and proportionate.** The three tests 3 of 3; touch-beside-control whole 8 of 8; last-rolls-places and map-cloze-look
+whole (they host two of the tests, and every press in their phone halves passes `_mapTouch`) 46 of 46; the mutants above. Based
+then on dev v1.403.2 (bc589ff18, #545: the IndexNow key file and comments in two scripts, no app change); the app rows re-seeded
+last at that merge. CI runs the whole suite.
+
+## v1.403.4 — A pressed Settings group stays lit until its glide arrives: Email pressed from the top no longer ends on Keyboard (EMAILTAB, 16 Dec 2026)
+
+**The fault (an app finding of NOTIF284's, ruled its own job).** An account whose training-day email is on sees seven Settings
+groups. Pressing Email from the top of the panel lit Email at the press, glided about 1.1 s, and at about 0.94 s the light jumped
+to KEYBOARD and stayed there: the panel's `aria-labelledby` and `_settingsTab` (what a redraw keeps) said Keyboard while
+Email's heading was the one at the top. 0 of 6 at 1440x900 and 0 of 6 at 390x844 on dev cfc47d49b, an idle box, CPU 1x, the
+browser's own glide; 6 of 6 right at 1024x768 and 390x631. No stored value changed. Once `NG_DIGEST_LIVE` is true every player
+sees the group: every desktop at least ~850 px tall and every phone at least ~840 px tall.
+
+**Why.** A press holds its light for 900 ms by the clock (`_settingsHold.until`). Chromium's programmatic smooth glide lasts up
+to ~1.14 s: in a 4-size matrix (guest 6 groups and account 7, every group pressed from the top and from the bottom, 88 presses)
+every glide over ~3,200 px outlasted the hold, 41 of 88. The glide's last scroll events then lit by position, the last group whose
+heading had passed a third of the panel. Email is short (175 px from its heading to Keyboard's): at rest Keyboard's heading sits
+191 px down at 1440x900 (third 209) and 231 px on the phone (third 233), so Keyboard won; at 1024x768 (165) and 390x631 (162) it
+sits below the line. The other 39 lapsed holds ended right only because the position agreed with the press. settings-tabs'
+press loop goes from each group to its neighbour, so its glides are short and arrive inside 900 ms; nothing pressed from the
+far end. recipes-pane-a.ts:93 logged it as a FINDING in the screens capture, which no workflow runs.
+
+**The fix.** `jump` records the distance still to go (`d`), and the spy keeps the hold on any scroll that brings the panel closer
+to the pressed group, however long the browser's glide takes. A scroll that turns away (the player's wheel) or a glide that stops
+short falls to the 900 ms, as before; arrival, and the player's next scroll after it, are unchanged. Two lines in
+settings-ui.src.js plus the comment, which carries this post-mortem. The DSL's `settingsGlideDone` reads `until` and `arrived`
+only, so it needed no change.
+
+**The pin.** settings-tabs.spec.ts, "EMAILTAB at <size>: every group pressed from the top / the bottom ends at its group, lit", at
+1440x900 (a real mouse) and 390x844 (a measured tap): each target pressed after its end's group was pressed back, assertAt (at
+the panel's top, lit), assertList, `_settingsTab`, and a floor that the longest glide is at least 3,200 px. The press code of the
+neighbour loop moved into one helper, `pressGroup`, used by both, unchanged. MUTANTS, each alone, on its own rebuilt bundle:
+dev's rule back (the `d` clause removed) -> red at "notifications pressed from the top: notifications is lit", received
+"shortcuts", at both sizes, the from-the-bottom tests green; the hold removed altogether -> red in the neighbour loop at 1440x900
+and 800x900, the same claim and the same Keyboard. On the fix: the file 19 of 19, the new tests x2 8 of 8; the fix's bundle,
+rebuilt after the mutants, sha256-identical to the first. The scratch matrix before the build (the same two lines): 88 of 88 lit
+at rest, 0 holds lapsed, 0 lights changed after a press; Email from the top 20 of 20.
+
+**Not covered.** Browsers other than Chromium (only it is installed; Firefox's and Safari's glide durations are unmeasured). A
+wheel that interrupts a glide still lapses 900 ms after the press, as before, and no test pins that.
+
+## v1.404.0 — The allowance's wall says what happens at it: `neural_wall_shown` and `neural_wall_action`, from the app's wall and from the edge's (WALLEV1; the orchestrator's brief, 16 Dec 2026)
+
+**What ships.** Both holds stay off (`NG_METER.on` false, `METER_HOLD` unset) and no number of the allowance moves; with
+either one on, the wall now reports itself through the app's one capture path (`app.track()`, `variant: "neural"`):
+
+| Event | When |
+|-------|------|
+| `neural_wall_shown` | once per page the reader opens and shows walled; a re-render of the same open (a setting, a grade's card count, a late index) sends nothing |
+| `neural_wall_action` | once per press of a control on the wall, from the control's own handler (a press the button ignores is not sent) |
+
+Both carry `surface`, `signed_in`, `section`, `used`, `limit`; the action adds `action`. `surface`: `app` (the app's own
+wall, `wallUp`) or `page` (the wall the edge served, which the app shows in its reader: the navigation's own article, which
+the reader reuses, or a page it fetched). `signed_in`: the auth façade's synchronous answer (a stored session). `section`:
+Positions, Transitions or Submissions. `used`, `limit`: the wall's own count, null when not a whole number. `action`:
+`keep_playing` (the app's wall's one slot, `NG_WALL_ACTIONS`), `link` (a link in the wall's opening paragraph), and on the
+reader's tile that holds the edge's wall, `section_toggle` (its ✕), `section_undo` and `section_settings` (the hidden
+message's Undo and Settings). No page text, address or account id. docs/SEO.md's event taxonomy has the table.
+
+**Where.** `neural/src/meter.src.js` (the names, `NG_WALL_ACTIONS`, `ngWallProps`) and `neural/src/reader.src.js`
+(`wallSeen` after the render in `open`, `wallPress` from Keep playing, `link`, the tile's toggle and the hidden message's two
+buttons). Only the deferred reader carries it; the eager bundle does not move. The edge writes its verdict's count on its
+wall (`data-allowance-used`, `data-allowance-limit`, whole numbers only), because a page cannot read its own navigation's
+`X-Bjj-Allowance`.
+
+**Does a held page load the analytics? Yes.** The edge replaces the article, empties the contents list and drops the
+structured data, the alternate-format link and the inline graph slice; everything else stays. On the seven real built pages
+`tests/allowance_edge.test.mjs` holds, a held page keeps all six scripts the page has (prescript, the theme and app loaders,
+`postscript.js`, which installs the analytics when the build has a key) byte for byte; that is now asserted there. The app
+boots on the held page and its reader shows the edge's wall, so the event comes from the app. A visitor whose app does not
+run (no JavaScript, a failed bundle) sends nothing: the static page has no capture of its own.
+
+**Not on either wall: a "create account" control.** The app's wall has one action slot (`NG_METER.action`, "play"); the
+edge's wall has no control. A slot added later needs its name in `NG_WALL_ACTIONS` (`tests/meter.test.mjs` 9 fails without).
+
+**Tests.** `e2e/journeys/wall-events.spec.ts` (4): with both holds off, a spent month stored and a spent connection, nothing
+is sent, read off the same queue each hold switched on alone fills with its one `neural_wall_shown`; the app's wall reported
+once with its exact properties, a re-render sending nothing, each control on it found by kind (an unnamed one fails) and
+pressed by mouse once, the next walled page a new view with `signed_in` read from the façade at that moment; the edge's wall
+the same, the edge's own code run in the test's process on every article request over the D1 stand-in, a press off the wall
+(the index's row) sending nothing; a press on another tile beside the wall (Related principles) sending nothing, the wall
+tile's own in the same state sending one. `tests/meter.test.mjs` 9 (names, slot, the five properties, a façade that is
+missing or throws). `tests/allowance_edge.test.mjs`: the count on the wall for the connection's, the device's and the
+account's verdicts, and the held real pages' scripts.
+
+**Found by `ci:validate`, not by the tests above:** the link hook first called `link.closest` on every link press, and `tests/analytics_exploration.test.mjs` drives `link()` with a stub link that has none. It now looks up the tile only while a wall is up, so an unwalled page does no extra work; every unit file that loads the reader, the meter or the edge (115 tests) and the journey pass, and the link mutant is red again on the fixed line.
+
+**Mutants: 19 of 19 red** (one edit each, the file restored from git; app mutants rebuilt and served the bundle):
+
+| | mutant | red at |
+|---|---|---|
+| R01 | the shown event never sent | all four journeys |
+| R02 | sent on every render instead of once per open | app (the re-render) |
+| R03 | sent for every page, walled or not | hold off (the zero) |
+| R04 | Keep playing silent | app |
+| R05 | a link silent | app, page |
+| R06 | the tile's ✕ silent | page, beside the wall |
+| R07 | Undo silent | page |
+| R08 | Settings silent | page |
+| R09 | `signed_in` not read from the façade | app (the next view) |
+| R10 | the app's count not carried | app |
+| R11 | the edge's wall not seen | hold off (the edge's control), page, beside the wall |
+| R12 | any press a wall action | page (the index's row), beside the wall |
+| R13 | a press on any tile a wall action | beside the wall |
+| T01 | the action slot misnamed | app; meter 9 |
+| T02 | the page's address sent | app, page; meter 9 |
+| T03 | no section | app, page; meter 9 |
+| T04 | `signed_in` ignored | app; meter 9 |
+| E01 | the edge's wall without its count | page; 16 edge tests |
+| E02 | a held page drops postscript.js | the held real pages' scripts (14) |
+
+**Payload.** Deferred 591,990 → 593,022 B (+1,032, all of it `reader.js`, 52,732 → 53,764 B), the ceiling to exact measured use in its own commits; 6,978 B remain of the owner's 600,000. The eager bundle does not move (`neural.js` is dev's but its version); eager gzip 398,769 B.
+
+## v1.404.1 — In Master the game the map rings only the open card's place (RINGS1; the owner, 17 Dec 2026)
+
+**The fault.** The owner, on a frame of a "Guess the moves" card at Side Control Bottom with six other places ringed around it:
+"what are these other techniques that show this aureola? I assumed it'd be just side control and the 2 moves out of side control
+bot no? why not? ... fix". The rings were `_sessionNodes`: `_practiceRows` fills it with the node of every deck in the day's
+session, and `draw()` rang each one (three times the orb, pulsing, with a faint fill), so a card at one place wore the rings of
+every other place of the day, techniques included, each on the half `nodeForKey` registers first (the top one, for a "|Bottom"
+card too). Measured on dev v1.404.0 at 1440x900, a cloze open at Mount, bottom: three rings (Mount's top half, Kesa Gatame's,
+3-4 Mount's) and none on the card's own half. A session that held the deck of a move the cloze hides rang that move's orb before
+Show, which law L2 forbids (a hidden move is never named, marked or singled out).
+
+**The change (app.src.jsx).** `_sessionRings()`, read once a frame by `draw()`, says what a session rings. `_sessionNodes` stays
+the session's places with every lifter it had (F9, `_bareMap`, each way out), and a session that shows a SET on purpose rings it
+whole as before. MASTER THE GAME rings ONE place, the open card's: the orb its look names and its cloze holds (`_cardNode`, on the
+card's side, shared with `_cardLook`), and only while that card is on screen: the drawer showing the page (`_sessionInline`: no
+checkpoint and no deck over it), not the list, a card open (a cloze, or the deck row its opener opened), no end card painted; or a
+phone's look at its cloze. Between cards, on the list, at the checkpoint and at the session's end: none; and, as before, none for a
+session of no places (an empty `_sessionNodes`: a day of moves only, whose cloze's place is named, and lit after Show, unringed;
+the first cut rang it, which turned map-cloze-place's K9 red, since K9 empties the list to draw a frame without the session's
+rings, so the rule went back to dev's on that edge rather than K9 being changed). Before Show a cloze's place
+is ringed alone; after Show it is lit, and the light draws it and its moves (its ring is not drawn while lit, L2b S2 (c), as
+before). The frame publishes `_lastSessionRings` ({set, drawn}: what the session rings and weighs; which of them it stroked), and
+the session's weight in `_nodeHalfW` (the x3 width a name keeps clear of) reads `drawn`, so the other places carry none and a lit
+place none either (the first cut read `set`: the lit place's name kept a berth for a ring not drawn and moved, 225 in K9's frame
+difference, so a name now clears what a node wears that frame). Derived
+every frame, so a card change, the list or the end has no lifter to forget (§6.5). No stored data.
+
+**Which sessions changed.** Changed: Master the game (its plan, "Everything owed", a lesson or a free review taken into it;
+"Suggested for you" opens it too). Unchanged: a bucket opened by `openSession` (a System's study), a lesson studied from the Path
+outside Master the game (`openLessonStudy`), a list's drill (`openListSession`).
+
+**The camera, checked.** At a card change nothing frames the session in Master the game: a deck's card frames its place at
+select's framing (`_cardLook` → `_lookAt`, its one owner; pinned by practice-drawer PD2), a cloze frames its place and its moves
+(`ngClozeMap`, L2b S2 ruling (d), and S3 for a phone's look; pinned by map-cloze-place and map-cloze-look). Only a bucket's and a
+list's drill's openings frame a whole set (`frameNodes`), unchanged. The brief's "(and its moves once shown)" would have undone
+ruling (d), which frames a cloze's hidden moves' orbs at its opening (nothing names, rings or marks them there on a computer); the
+orchestrator ruled to keep it (17 Dec).
+
+**Pinned.** e2e/journeys/practice-rings.spec.ts (new), at 1440x900 (a real mouse) and 390x631 (a measured touch), read from the
+frame's published set: a session of several places holding the deck of a move the open cloze hides; before Show the cloze's place
+alone, on the card's side, its ring drawn; at 1440 the other places carry no session weight and are not named; a phone's look
+before Show (the place lit, its ring not drawn, still the one); after Show the place alone (lit at 1440, its ring not drawn); each
+card in turn as › walks on, its place alone and the previous card's gone; the list, nothing; a list's drill still rings its whole
+list. practice-page P1-F and practice-drawer PD2 now read the frame's set ("…and only it"); P1-C adds "the session's end rings
+nothing", the last card still open above the end card. Not pinned: the checkpoint (it ends `_sessionInline`).
+
+**The survey** (`grep -rniE "session('s)? rings?|sessionRing|ringed|queue's rings|_sessionNodes" e2e tests`, 50 lines, every one
+read): practice-page (P1-F, now the frame's set), practice-drawer (PD2, the same), map-cloze-place (K9 swaps `_sessionNodes` to
+compare frames with the place lit: still true, the lit place is the session's one ring and it is not drawn), esc-leaves-roll (F9's
+three tests, the lifters of `_sessionNodes`: unchanged), map-sleeps (seven wakers set `_sessionNodes` with no session open, which
+still rings it), graph-naming (clears it for a clean frame), and tests/artifacts/ladder_p1_fix_mutants.json (S5-no-rings, a record
+of an old mutant on the `_practiceRows` line, which is unchanged; P1-F keeps its message's prefix).
+
+**Mutants**, each built into the bundle alone; every one red:
+
+| mutant | red at |
+|---|---|
+| R1 every session place ringed in Master the game too (the old rule) | practice-rings at both sizes, "before Show: the cloze's place alone"; P1-F and PD2, "…and only it" |
+| R2 the previous card's place left ringed | practice-rings at both sizes, "<card>: its place alone" |
+| R3 the cloze's hidden moves ringed before Show | practice-rings at both sizes, "before Show: the cloze's place alone" |
+| R4 the ring on the half `nodeForKey` registers | practice-rings at both sizes, "before Show: the cloze's place alone" |
+| R5 the other places keep the session's weight (`_nodeHalfW` reading `_sessionNodes`) | practice-rings at 1440, "the other places carry no session weight" |
+| R6 the end card does not end it | P1-C at both sizes, "the session's end rings nothing" |
+
+**Bytes.** Eager gzip on clean app dirs: 398,769 B (dev v1.404.0) -> 399,002 B, **+233 B**, 998 B under the 400,000 B action
+line, +1,319 B since the baseline (cap 5,000). Eager raw 1,523,692 -> 1,524,237 B. Deferred unchanged, 593,022 B of 593,022 B.
+
+**Runs, local and proportionate**, all on the final code: practice-rings 4 of 4; the four cloze map specs whole
+(map-cloze-place, map-cloze-look, map-row-way, master-cloze) with it, 47 of 47; practice-page, practice-drawer and belt-avatar
+whole, 56 of 56; esc-leaves-roll's three F9 tests, 4 of 4 (their two computer-only tests skip at 390, as before); map-sleeps'
+seven ring wakers, 7 of 7; the mutants above. The first cut turned map-cloze-place's K9 red twice (the empty session it rang,
+then the lit place's name moved by the weight read from `set`); both are the rule's edges named in The change. Based on dev
+v1.404.0 (ba131c470); the app rows re-seeded last. CI runs the whole suite.
+
+## v1.404.2 — The win bar is away in every practice state and whenever the drawer is open; a roll keeps it as before (WINPRAC: WINBAR2's part 1, the orchestrator's brief, 17 Dec 2026)
+
+**The owner's note.** "the win/lose shouldnt be shown when we're solving the daily practice / cards or wtv, it should only
+show when freely exploring and sidepanel is closed, no article visible nor even that 'show article' shows cos none is
+selected". Before building it, the brief asked for the states in which a roll meets all four of its conditions.
+
+**Measured on dev v1.404.0, his rule as said keeps the bar in no state of a roll.** A landing always has a section of its page
+on screen, and the article stays through each move: 0 frames of the map alone in 250 at 1440x900, or in 249 at 390x631. The
+bar would show only in the opening before its first landing, in free roam, and in a phone's "Show on the map", and none of
+them has a Win % in it. The opening has no number yet, and free roam's close clears the number on purpose (ESC2-R2). The
+orchestrator split the rule. Part 2, the roll, waits for his answer: a) retire the bar; b) keep it in a roll as today; c) his
+rule as said, plus the free map keeping the last Win %.
+
+**What ships (part 1).** One answer, `_winbarShown` (`neural/src/app.src.jsx`). Only the legend's writer (`updateUiShift`)
+asks it, beside OFF1's own term. It is read from the screen on every call, so it has no latch and nothing to lift. The bar is
+away when:
+- the drawer is open (`deckShown`), whatever it shows: its list, Master the game, a card, a cloze, a checkpoint, a deck, a
+  list's drill, or the search;
+- a cloze's look is on (`_czLookOn`, the one practice with the drawer shut on it);
+- the roll's own term says so, as before: WINBAR1's step aside under the reader's column. WINFADE's 3 s fade beside a page
+  is untouched, and the map alone keeps the bar.
+
+"Show article" is a computer's practice-card pill and shows only with the drawer open, so the drawer term covers it.
+
+Part 2 is the roll term's one line: a) `false`; b) as it stands; c) `alone`. Away is the existing `data-away` (.3s, then
+`visibility:hidden`): out of hit-testing and the accessibility tree.
+
+The drawer shut onto a page is the bar back from away, one of WINFADE's named lifters, so its 3 s start again there.
+"WINBAR2" is U137 a's name, so the code says WINPRAC.
+
+**Where a player reads the place's Win % in a roll with the bar away** (measured at Mount Top with real dossiers):
+- **The film's seat row** prints the same figure (90 and 90%), below the fold on arrival at both sizes (top 917 of 900 at
+  1440, 737 of 631 at 390).
+- **Each move card prints its own Win %**, the chance after that move. The first card, sorted by it, read 90. Of 18 cards,
+  7 are on screen at 1440 and 2 at 390.
+
+At 1440 the bar is not away in a roll under part 1; at 390 it already was (WINBAR1).
+
+**Proof.** `e2e/journeys/winbar-states.spec.ts` has one test per state at 1440x900 by mouse and 390x631 by touch: 29
+passed, and 1 skipped (a phone has no "Show article").
+- **Absent** means: away from the state's first read and 3.5 s on, hidden, out of the accessibility tree, and no press
+  reaches it. A sampler of the writer's every run counts none with the drawer open or a look on that left the bar shown.
+- **As today** means: the opening and free roam shown; a landing, its layers put away, a move, and a Principle fading at
+  1440 and away at 390; opponent Off away.
+- **The harness** (`tests/artifacts/neural_app_mutants.mjs`) has seven new WINPRAC rows, each red at its claim:
+  practice shown, the drawer term dropped, "Show article" exempted, an article in practice exempted, the look's term dropped, the roll's term set to the map alone (part 2 c), and set to true (no step aside). An article exempting the drawer term alone is an equivalent mutant at its state: the card's article stands under the bar at 1440, so the roll's term puts the bar away there too. It is recorded not killed; the row mutates both answers.
+- **Retargeted rows.** The five rows that mutated the column's term follow it into `_winbarShown`, with the same mutations:
+  bar-never-away, winbar-under-shown, winbar-away-everywhere and winbar-away-on-map-alone. With them, the three winbar-hidden-with-key rows and bar-away-sticks (whose target did not move) were replayed: 8 of 8 red at their claims. The four rows untouched by this change (bar-away-css-lost, the two reserve rows, winbar-paint-skips-away) were not replayed.
+- **Survey.** Every spec reading the bar ran on this build: 17 files, 268 passed and 4 skipped (legend-search, winbar-fold, map-sleeps, sidebar, land-layers, opponent-off, reader-fold, free-roam-article, esc-leaves-roll, roll-execution, choice-value, state-win, moves-mastery, submission-choices, game-value-live, article-grid, winbar-fade), plus the gallery's win-bar row (4 of 4). None of them changed.
+
+**Payload.** Eager gzip 398,769 → 398,799 B (+30), 1,201 B under the 400,000 action line. Deferred raw unchanged at
+593,022 B.
+
+## v1.405.0 — The edge's wall always shows in the reader, and both walls end with a quiet self-host line (WALL2, parts 1 and 4; the orchestrator's brief and ruling (a) on WALLEV1's finding 1, 17 Dec 2026)
+
+Both holds stay off (`NG_METER.on` false in `neural/src/meter.src.js`; the Pages variable `METER_HOLD` unset). No number of the allowance moves, nothing new is stored, no setting is added or rewritten.
+
+**The edge's wall always shows (ruling (a)).** The wall the edge serves is shown by the reader inside its "How it works" tile. A reader who had once closed that tile (`readerSection.overview` false) met a held page as an empty, zero-height tile while `neural_wall_shown` still counted it seen. The reader's `tile` now marks the tile that holds `[data-allowance-wall]` (`walled`): it is always shown, carries no ✕, and its index row reads open. One answer for a tile's look, `shown`, is read by the tile pass, the index row and the parts. The setting itself is never rewritten, so the same page served whole keeps the tile closed as the reader chose. With no ✕ on that tile, its hidden message cannot appear there either, so `section_toggle`, `section_undo` and `section_settings` can no longer happen: they were sent in v1.404.0 only (docs/SEO.md says so). The capability given up is closing the tile that holds the wall, by design.
+
+**The self-host line.** The owner, 17 Dec: "we may show an alternative way, like self-host, during the paywall. That's not a CTA, that's not even a secondary CTA ... a link, some link text, underlined or something subtle." Both walls end with one muted underlined 13px text link, "Or host your own copy of this site" (the orchestrator approved the wording from the frames), to the repository's page in a new tab: the app's wall (`hostLine` in `wallUp`) and the edge's (`HOST_LINE` in `wallFor`), which cannot import the app's constant, so `tests/meter.test.mjs` 9 pins `WALL_HOST` equal to `NG_WALL_HOST`. Its press is `neural_wall_action` with `action: "self_host"` (`NG_WALL_ACTIONS.host`), never also `link`.
+
+**Tests.** `e2e/journeys/wall-events.spec.ts`, now five: every control on the app's wall is a named one (Keep playing, the self-host line, a link), each pressed by mouse once; the edge's wall's tile has no ✕, and every control on it is a named one, on two held pages; beside the wall, another tile's ✕ and Undo send nothing while the wall's self-host line sends one; and the new fifth: with How it works closed, a held page shows the wall laid out in that tile, its index row open, the setting still false, and the same page served whole (the hold off, same session) keeps the tile closed. The self-host line is checked for its address, its new tab, its place at the foot and its look (underlined, 13px, the muted grey). Units: the action's name, the two lines equal, the edge's wall ending with the line and a whole page carrying none.
+
+**Mutants: 14 of 14 red** (one edit each, the file restored from git and compared; app mutants rebuilt and served the bundle; a clean control and the neighbouring reader specs, 136 tests, green first):
+
+| | mutant | red at |
+|---|---|---|
+| A01 | the wall's tile keeps its ✕ | page, beside the wall, How it works closed |
+| A02 | the tile shown by its setting alone | How it works closed |
+| A03 | the wall never found in its tile | page, beside the wall, How it works closed |
+| A04 | the setting rewritten when the wall shows | How it works closed |
+| A05 | the self-host line sent as `link` | app, page, beside the wall |
+| A06 | the self-host line sent as both | app, page, beside the wall |
+| A07 | the app's wall without the line | app |
+| A08 | the app's line in the same tab | app |
+| T05 | the action renamed | app, page, beside the wall; meter 9 |
+| T06 | the edge's line differs from the app's | meter 9 |
+| E03 | the edge's wall without the line | page, beside the wall; the edge's held-page unit |
+| E04 | the edge's line in the same tab | page, beside the wall; the edge's held-page unit |
+| C01 | the line not underlined | app, page, beside the wall |
+| C02 | the line not muted | app, page, beside the wall |
+
+**Payload.** Deferred 593,022 → 593,429 B (+407: `reader.js` and `reading.css`), the ceiling to exact measured use in its own commit; 6,571 B remain of the owner's 600,000. The eager bundle does not move; eager gzip 398,769 B.
+
+## v1.408.0 — A plan state on the account, set by a signed webhook, switched off (WALL3S; the orchestrator's brief, 17 Dec 2026)
+
+**What ships.** The server side only, and nothing of it runs: every new endpoint returns `context.next()` itself unless the Pages variable `PLAN_ON` is `on`, before it reads the method, a header or the body, so `/api/plan/*` answers as it did before (the static 404, 405 to a POST). No database change is applied by this commit; `supabase/plan_v1.sql` is applied by hand in the SQL Editor, and nothing reads its tables until a later step.
+
+| File | What |
+|------|------|
+| `supabase/plan_v1.sql` | the ledger (`plan_events`, keyed `(env, event_id)`), `plan_subscriptions`, `allowance_grants`, `plan_testers`, `plan_settings`; `apply_plan_event`, `plan_manage_target` and `plan_pending_cancels` (service role only), `plan_status` (signed in, not anonymous), `grant_early` and `plan_cancels_pending_count` (`postgres` only); closed like `allowance_v1.sql`, with its own assertion and probe. It applies over an earlier head of itself: an older writer is dropped, any other overload of a function it defines is refused, and the ledger's outcome list is stated again in the same transaction (an earlier name renamed) and compared with the outcomes the writer stores, read from the writer's own source |
+| `site/plan-server.mjs` | the three handlers; outside `functions/` so it adds no route |
+| `functions/api/plan/{config,webhook,manage}.js` | thin Functions, each with its own `SHARE_STATIC_HEADERS` copy |
+| `tests/_plan_fixtures.mjs`, `tests/plan_sql.test.mjs`, `tests/plan_functions.test.mjs` | the SQL in PGlite; the Functions against it, a fake PostgREST and a fake provider, with the webhook signature and the binding proof computed in the test by `node:crypto` |
+
+**The rules**, each pinned:
+- **The webhook's input.** The raw body is at most 256 kB. `Paddle-Signature` is HMAC-SHA256 over `ts:body`; any of several `h1` may match, and `ts` must be within 5 minutes. Anything else is a 400. Then one database call: stored, seen or unused → 200, a database failure → 500.
+- **Ordering and access.** A subscription event older than the last one applied changes nothing. `past_due` stays open from the FIRST failure, never to the period's end. A full approved refund or chargeback closes at its own time and wins over every later event, even when it arrives before its subscription; a partial one changes nothing. The ledger's key is the pair: one id from both environments is two events.
+- **Whose plan it is is proven by the server, never read from the event.** The checkout's custom data carries an account and a proof. The proof is an HMAC, keyed by its own setting `PLAN_BIND_SECRET`, over a label, the environment and the account, and only that account's signed-in session can obtain it (`manage` action `begin`). The webhook verifies it in constant time and passes the database the verified account as an argument; the SQL never reads custom data. Without a valid proof the event is recorded, the subscription is stored with no account, and nothing opens. An account is bound once, by whichever event first proves it, in any order: custom data never changes, so a stale event that proves an account binds a subscription stored with none, and the grant follows the stored row, never that event. A bound account never moves. A row of one environment is never changed by the other.
+- **Sandbox grants** count only for an account in `plan_testers` (one function, `plan_grant_counts`).
+- **Refunded subscriptions are cancelled through the provider's API** until a `canceled` status is stored. A failed cancel answers 500. After its answer, every delivery retries a few cancels still owed in its environment, and every Settings call retries the caller's own and no one else's. The environment's list starts one place further with each event the ledger records, and wraps, so cancels the provider refuses for good cannot hold every place. Either way the result is stored, and the retry never changes the answer. Their number alone is readable for the weekly check.
+- **`manage` acts only on what the database files under the verified session's account.** "Check again" lists the provider's subscriptions for every customer the account has used AND for the session's address, and applies only those proving the caller. Its answer says what is now true: `found` counts the subscriptions the database now files under the caller. A provider call that fails hides only what it would have listed, the answer then says it is partial, and it is a 502 only when a call failed and nothing could be listed. At most five customer records are listed per call, and past them the answer is partial too. With more than one running subscription, across every customer record of the account, `plan_status` and every `manage` answer carry the count: the portal opens on its overview, one session per customer record, and "keep" is refused rather than applied to one.
+- **Settings** are trimmed of surrounding whitespace before use. `PADDLE_ENV` must be exactly `live` or `sandbox`. A missing or malformed setting fails closed and is named in the log by name only.
+- **Day counts** reach each subscription's grant at its next event.
+- **Deleting an account** cascades its plan rows; the ledger keeps no account.
+
+**Not in this commit, on purpose.** The provider's CSP additions (they change every page's headers; the app-side step brings them, and they now need seven literal copies, of which the plan Functions' three are gated by `plan_functions.test.mjs` against `_headers` `/*` because `check_headers_cache.py` check 8 reads only Functions that answer HTML). `allowance_limit` reading `plan_open_until`, and the wall obeying the plan switch: the last step, after the allowance's own branch lands.
+
+**Mutants.** 69, each killed by the test that names its rule; one more, removing the ceiling on portal sessions per Settings answer (a limit on provider calls, not a rule a player meets), survives by design and is named as a non-kill in `plan_functions.test.mjs`'s header. On the handlers: the switch; the signature, its tolerance, rotation and body cap; a database failure answering 200; the refund's cancel, its 500, the retries of cancels still owed by a delivery and by Settings, their results stored, Settings retrying another account's, and the environment's list never rotating; the binding proof never compared, or not naming the environment or the account; "check again" without the stored customers, without the address, applying a plan not proven for the caller, counting what it sent rather than what is filed, failing whole on one provider error, answering 502 when nothing failed, listing past its ceiling, or never saying it is partial; the portal for one customer record of several; a body naming a subscription; the log carrying the body; a missing setting; untrimmed settings; `PADDLE_ENV` by membership; an anonymous session; an own 404 while off; no-store; two running plans acted on as one. On the SQL: a repeat; the ledger keyed on the id alone; order; a refund winning, arriving early, or partial; past_due's first failure; sandbox; the account moving; a stale event that proves an account binding nothing, applying its own data, moving a bound row, or binding without a grant, and one that proves nothing labelled as a binding; the ledger's outcome list not stated again over an earlier head, its earlier name kept, or never compared with the writer's; the environment crossing; custom data read again; an older writer left in place, or another overload accepted; running groups not limited to the account; a cancel named after `canceled`; owed cancels' status, order and environment; a refunded subscription counted as running; a scheduled cancel; grant_early's address filter; an anonymous plan_status; service-role table access; an unknown status.
+
+**CI.** `ci-validate.yml`'s path filter gains `supabase/**`: the SQL files are inputs of three unit suites, and a PR touching only one ran none of them.
+
+## v1.408.1 — The "Often confused with" line shows a link, not link code: 56 built pages printed `[[Submissions/Kimura|Kimura]]` as text (LINK1; the orchestrator's brief, 17 Dec 2026)
+
+**The class, counted on a built site (6,143 pages) and the payload it serves (4,986 JSON files).**
+
+| where | count | source |
+|---|---|---|
+| article text | 56 page files, one `[[` each: the 36 sources' `X.html` and 20 folder copies `X/index.html` | the "Often confused with" line of 34 generated pages (11 templates: Positions TOP, BOTTOM, DUAL, SINGLE; Submissions ATTACKER, DEFENDER, DUAL, FAMILY; Transitions ATTACKER, DEFENDER, DUAL) and of the two lowercase North-South orphans, `top.md` and `bottom.md` (no JSON: nothing regenerates them) |
+| app payload | 16 `[[` in 12 string fields of 9 dossier chunks (`context`, `perspectives.attacker.summary`) | authored prose in the technique JSON, copied as is by the dossier emitter |
+| agents' Markdown export | the same 36 lines | it is rendered from the built article |
+| title, meta, JSON-LD, alt, title and aria-label attributes | 0 | |
+
+**Cause.** The templates write that line as raw HTML (`<p class="often-confused-with"><em>Often confused with</em> <strong>[[target|name]]</strong> — …</p>`), and Quartz resolves a wikilink only in Markdown (`enableInHtmlEmbed: false`, source/quartz.config.ts), so the brackets reached the page. The app's reader hid them with a bracket-stripping patch in the position pages' own "confused" tile, which is why nothing failed. On the 13 submission pages the line sits inside "How it works", which the patch never reached, so the app printed the code too (the before frames, 1440x900 and 390x631); the static page, the crawlers and the agents' export read it everywhere.
+
+**Fix at the cause.**
+- The 11 templates write an ordinary anchor, `<a href="/{{ resolve(name) | quartz_url_slug }}">name</a>` (22 lines). Quartz's link crawler runs after the raw HTML is parsed, so the anchor becomes internal like every other link: relative href, `internal alias`, `data-slug`, the popover. The Family line (`[[Families/…]]`, the same raw-HTML shape, which no current page prints) is fixed the same way, so it cannot surface later.
+- `regenerate:md` rewrote the 34 generated pages, one line each. The two orphans took their twin's new line by a narrow script that first asserted each old line was its twin's old line.
+- The reader's patch is gone (`neural/src/reader.src.js`); the line arrives as a real link.
+- The dossier emitter (`scripts/_neural_content.py`, `wikilink_words`) turns a wikilink into its words (the label, else the last path segment; `game-over` reads "Game Over") and prints how many it resolved: 16.
+
+**The gate: `scripts/check_raw_wikilinks.py` (`validate:raw-wikilinks`).** No `[[` in a page's reader-visible text (outside script, style, template and noscript), its title, a meta `content`, an `alt`, `title` or `aria-label`, a JSON-LD string, or a string of the served payload. A page is parsed only when its bytes hold `[[`, so the whole site takes 16 s. It prints the pages, articles, JSON-LD blocks, payload files and payload strings it scanned and fails under each floor, and on a payload file that does not parse. It is the last step of `npm run build` and a step in both deploys after the names check (`check_build_chains.py`: the three chains agree). On the pre-fix site: FAIL, 56 page files and 16 payload `[[`.
+
+**Mutants: 5 of 5 red** (`tests/raw_wikilinks.test.mjs`, 8 cases over synthetic sites; the script restored byte for byte after each):
+
+| | mutant | red at |
+|---|---|---|
+| M1 | the floor loop dropped | a site with no pages |
+| M2 | script text counted as shown text | a nested array in a data script |
+| M3 | JSON-LD never read | JSON-LD, meta and alt |
+| M4 | the payload never compared | a payload string |
+| M5 | a payload parse error skipped | a payload file that does not parse |
+
+**Privacy, one sentence (the orchestrator's addition).** The GitHub row's "The star count shown in the account menu" reads "shown in the sidebar": the menu is being removed by another change, and the new words are true before and after it. Nothing else on the privacy or terms pages moves.
+
+**Left as they are, named.**
+- Darce Choke's line links the Transitions page "Anaconda Choke", not the submission: the resolver's order (Positions, then Transitions, then Submissions) predates this change and decides the target for every name.
+- The lowercase North-South orphans are still pages of their own; whether they should be is a separate question.
+- The payload's `context` and `summary` fields are read by no shipped code today. They also carry Markdown links (`[text](url)`), which this gate does not look for.
+- The agents' export renders the anchor as a Markdown link, which is what it is for.
+
+**Payload.** Measured by `check_payload_budget.py` on a served app dir emptied first, the candidate's emit made from an emptied directory: deferred raw 593,354 B against dev's 593,429 B (−75: `reader.js` without the patch), under the unchanged ceiling (no ceiling step); eager raw 1,524,340 B and eager gzip 399,039 B are dev v1.408.0's own (only `reader.js`, a deferred file, differs from dev's bundle), 961 B of room to the 400,000 action line. Measured at the merged tip; at the first base (v1.404.0) the same change read 593,022 → 592,947 B, eager unchanged. The emit's payload differs from belt's in the 9 dossier chunks that held the wikilinks, beside the app files dev changed since. A payload-wide scan after the emit: 0 `[[` in 339,844 strings of 4,986 files.
+
+**Capture.** The build census and the SEO baseline move with the pages: `article_links` 194,106 → 194,162 (+56, one anchor on each of the 56 page files), nothing else in the census; SEO: Positions/Mount 12,247 → 12,219 characters, Mount/Bottom 10,534 → 10,506 and Mount/Top 10,357 → 10,329 (each gains its Reverse Mount link), Submissions/Achilles-Lock 4,956 → 4,920 (its target was already linked), every floor kept. The two tag rows take the capture's values: tags/index 10,422 → 10,401 characters, tags/beginner its hash only. The re-seed is from the orchestrator's guarded capture of 938ef0eb1 (`pr-link1-938ef0eb1`), checked file by file against a package that predicted it without a site build on the seat's side (the belt capture as base, each rule first reproducing belt's own files).
+
+**The model's miss, and what it found.** The first seal predicted the 73 tag pages as belt's bytes, and the first verification refused all 73. A tag listing prints each page's `dates.created` (`defaultDateType: "created"`), and `lastmod.ts` fills `created` from frontmatter `date`, else from the source file's filesystem BIRTH time; the git source never sets it. In a capture's fresh checkout that is the moment the checkout was written. So every listed date is the build's day (belt: Dec 14 on all 266 listed dates; this capture: Dec 17 on all 266), and every list's order is the checkout's write order: 66 tag pages differ by the date alone, 6 are also reordered, and 3 of `tags/index.html`'s per-tag first-10 blocks changed members. None of the 26 listed pages is in LINK1's moved set. The amended rule passes on all 73 pages, 144 lists and 266 items, and catches 6 of 6 mutants:
+- T1: outside the lists, belt's bytes with the date replaced.
+- T2: each date is the birth day of its source in the build checkout.
+- T3: each list holds the same items, newest birth first.
+- T4: each index block is the first 10 of its tag page.
+
+It verified the SAME capture under a new seal, with no recapture. A second refusal was the verifier's own: its census expectation kept the old `capture_tree`, and it now requires this capture's. An earlier draft of this entry said content changes had moved the two tag rows. That was wrong: no Learning page changed between B4's capture and belt. What did move B4's committed rows is not established, since no build day or order reproduces B4's hash and its tree is gone.
+
+Left as it is, named: the live site's tag pages show the deploy's build day as every listed page's date, in the deploy checkout's write order.
+
+## v1.408.2 — The article's contents list stands on the right: in the grid's right margin, with the same top, rows, eyes, fade and scrolling (TOCR1: the owner's "move the toc right pls"; the orchestrator's brief, 17 Dec 2026; first numbered v1.404.3, renumbered at the sync with v1.405.0)
+
+**What a player sees.** On a computer, where the list shows (1,350px of free width or more, and more than 500px of height), the
+article's contents list (`.ng-reader-toc`, the reader's index) now stands in the grid's RIGHT margin, 24px inside the window's
+right edge. Since U9 b (2026-10-21) it had stood in the left margin. At 1440x900 on Mount's top page: x 1216-1416 (was 24-224),
+top 118 as before, 14 rows, 200px wide. Its rows, eyes, fade and scrolling are the same; row text stays left-aligned. The grid
+keeps its two equal margins, so the article, the question, the Moves row and the film do not move. The left rail keeps the drawer
+button, search, the session button and the account card. Where the margin is narrower than the list, the list stays hidden, as it
+did on the left: at 1280x720 and 1024x768 (drawer shut or open) and at 1440x900 with the drawer open, where the article takes the
+width, unchanged. A phone: unchanged (hidden). The list's name ("Table of contents"), its id (`reader-contents`) and its place
+in the page (the wrap's child, after the reader) are unchanged.
+
+**What else stands on the right, and what each does now.** Surveyed on dev ba131c470 at 1440x900, 1280x720 and 1024x768, drawer
+shut and open, film on: every positioned element reaching the right 260px, and the topmost element down three lines of it.
+- **The legend** (the win bar and its key's place, bottom right, `.ng-legend`, z 1) is the list's foot on the right. It carries
+  `data-map-foot`, the seam the bottom-left player box joined for the left (v1.401.0), so the list ends 12px over its box. The
+  box is kept whether the bar shows, fades or is away. Its one writer (`updateUiShift`) steps it up over a share cue. The same
+  frame asks for the reader's layout (`_layoutLandHorizontal`) and that layout runs on the next frame, so the foot follows the
+  step with no new call.
+- **The reward notice** (4.8s, top right, z 14) stood over the list's heading and first rows. While the list shows, the notice
+  steps left of it, its right edge on the grid's: `--toc-clear`, written by the list's one writer (`layoutNow`), and 20px
+  otherwise. For its 4.8s it then covers the map at the column's top right, as before it covered the column's right 84px. This
+  is the one change outside the list.
+- **The column's controls** (the question's ✕ and arrows, the Moves ✕, the film's ✕ and More videos) sit inside the grid,
+  12px or more left of the list. The overflow of the Moves row and of the film strip is clipped at the grid's edge.
+- **The share cue** (bottom right, z 6): the legend steps over it and the list ends 12px over the legend.
+- No minimap exists on these pages.
+
+**Where.**
+- `neural/src/reader.src.js`, in `layoutNow`:
+  - the list's `lead` is the free area's right edge, less 24 and less its width;
+  - the grid's margin is the same width as before, counted from the left edge;
+  - the band's top reads the drawer button and search wherever the list stands;
+  - it writes the notice's `--toc-clear`, which `destroy` clears.
+- `neural/src/xdc-template.html`: the legend's `data-map-foot`.
+- `neural/src/challenge-feedback.css`: the notice's `right`.
+- `app.src.jsx` is dev's byte for byte.
+
+**Proof.** `e2e/journeys/toc-right.spec.ts` (new, 9 tests, all green on the final bundle). On Mount's top page with its real
+article:
+- **1440x900 and 1440x560, by mouse.** On arrival, with the question taken up, and with a reward notice queued, the list:
+  - stands right of the column, 12px or more clear, and 24px inside the window;
+  - keeps the top (12px under search);
+  - has its foot 12px or more over the legend;
+  - is covered by nothing: more than 40 edge and row points per state, by `elementFromPoint`, own the list. Every fixed control near
+    it (the question's ✕ and arrows, the Moves ✕, the film's ✕ and arrow, the notice's ✕ and View Collection, the share cue)
+    stays clear of it and answers its own point.
+  - At 560, its rows scroll and reach the last.
+  - The notice stands 12px left of the list, and its ✕ is pressed by the mouse.
+- **1440x900, every row.** Each row is pressed by the mouse at its words and brings its section (or the question, the Moves
+  row, the film's home) into view. A section closed by its own ✕ shows its eye on its row, and the row's press opens it.
+- **1920x1080, the drawer open.** The list stands in the free area's right margin, at the reader's own top.
+- **Hidden where it was hidden.** At 1440x900 with the drawer open, and at 1280x720 and 1024x768 (shut and open), the list
+  stays hidden and the notice keeps its 20px corner.
+- **A phone (390x844).** Hidden; name, id and place unchanged.
+- **A share cue at 1440x560.** The legend steps up over the cue, and the list's foot follows it.
+
+Frames before and after at the three sizes, drawer shut, film on and drawer open, were compared by hand (not committed). The
+list moved, the notice moved left of it, and nothing else moved.
+
+**Mutants** (each built alone and served, run against a green control, the build back byte-identical after):
+- **M1**, the list left where it was (`lead` back to the free area's left + 24): red at "the list's box is right of the column".
+- **M2**, the legend not the foot (`data-map-foot` off it): red at "its foot 12px or more over the legend" (1440x560; its foot
+  ran to the window's bottom).
+- **M3**, the notice in its corner (`right: 20px`): red at "the notice stands left of the list".
+- **M4**, the top read only over the list's own x: red at "the same top".
+- **M5**, the explicit `_reader.layout()` this branch first added beside the legend's step: dropped, and the cue test stayed
+  green. That call was redundant by construction (see the legend above), so it is not shipped. A NON-KILL, recorded in the
+  spec's header.
+- **App-mutant rows** (`tests/artifacts/neural_app_mutants.mjs`, on the served bundle):
+  - `cardwidth-prev-over-index` (Previous pushed 32px out of its lane, over the left list) is RETIRED with its subject.
+  - Its mirror, Next pushed 32px right, was run against a green control and NOT KILLED. The question's card is the grid's left
+    half at 1440x900 (268-676, the film's home beside it), so Next stands at 676-720, 496px short of the list. No lane push reaches
+    the list, so `deck-arrows-index`' mirrored claim is true but cannot fail that way; its header records the non-kill, and
+    `landcard-deck`'s like claim says it is no gate against that push (not measured on its page).
+  - What stands beside the list on the right is the column's right edge: the film's More videos arrow ends 12px short of it. The
+    new row `tocr1-film-next-over-index` pushes that arrow 32px over the list: killed, against a green control, at "data-film-next is clear of the list
+    and answers its own point on arrival" (`toc-right`).
+
+**Specs moved with the side (mirrored, none loosened):**
+- `article-sections` ("contents and header targets at 1440x900": the list right of the column and 24px inside the right edge;
+  the surface's inset measured from the right; the same top).
+- `deck-arrows-index` (both deck arrows lie LEFT of the list: WAS right of it; its blind spot is above).
+- `landcard-deck` (1440px chevrons: Next left of the list: WAS Previous right of it; the same blind spot).
+- `reader-index-band`: the band's top reads the drawer button and search anywhere, and the row presses move to the list's x.
+- Green on the final bundle: `toc-right`, `legend-search`, `reader-index-band` and `deck-arrows-index`'s finding 1 (the
+  mutant runner's control). Green on the first cut, which differed only by M5's call: `article-sections`' and `landcard-deck`'s
+  moved tests, the rest of `deck-arrows-index`, the notice tests of `challenges-ui` and `opponent-turn-chain`, `winbar-fade`'s
+  and `map-sleeps`' legend and index tests, and `payload-first-hand`. CI runs the whole suite.
+
+**Payload** (check_payload_budget.py on clean builds: both served app dirs emptied, then `npm run dev:neural:app`):
+- Eager gzip: 398,769 → 398,784 B (+15), 1,216 B under the owner's 400,000. Eager raw: 1,523,692 → 1,523,728 B (+36:
+  neural.css +18 for the notice's `var(--toc-clear, 20px)`, neural.js +18 for the legend's ` data-map-foot="1"`).
+- Deferred raw: 593,022 → 593,194 B (+172), all of it reader.js (53,764 → 53,936 B). The ceiling steps to the measured use in
+  its own commit, and 6,806 B remain of the owner's 600,000.
+
+
+**The ten reds of PR #553's CI (TOCR1-REDS, 17 Dec 2026).** e2e-full went red in three shards, on ten tests the survey above had
+not run. Each was reproduced on this branch's bundle at CI's own assertion and run green on dev's (the same spec file both ways;
+`article-sections`, which this PR edits, run 2x2: both spec versions red on this app, green on dev's). Verdict: ten STALE, no real
+break. The grid and the Moves tray did not move (`indexEdge`, `free.left + 36 + tocWidth`, is the left list's
+`lead + tocWidth + 12` to the pixel); the list took the other margin, and the right side's room with it.
+- `article-dashboard:254` (1366, 1440, 1600, 1920), `article-order:310`, `article-sections:497`: measured from the left list's right
+  edge. The grid and the tray now end 12px short of its left edge, at the same precision. Mutant (reader.js, the list 6px into its
+  clearance): red at all three.
+- `belt-avatar:108`: read the first `[data-map-foot]` and counted one, but the seam has two writers since this PR (the player's
+  corner, the legend). The app's reader reads every mark, by x. The spec reads the corner's box by its own mark and pins the set.
+  Mutants (the legend unmarked; a third writer, the legend key): red.
+- `graph-naming:541`: the reward notice, moved left of the list (904-1204 at 1440), stood where one of this journey's two cameras
+  put its pick's label (mirrored, by design), and its 4.8 s wall-clock timer raced the journey's pumped clock (1 red in 6 here).
+  The patch is dismissed, with the app's reward state as premise (none shown, active or queued), and the pick keeps its label clear
+  of every control (`_nameBlocks`): 8 of 8. Mutant (the hover label with its raw "… Top" title): red.
+- `map-names:873`: rightwards, the names that left with their orbs went under the list first (0 back while moving). Mirrored to
+  the left: 7 to 8 back. Its M21-M28 receipts were not re-run.
+- `opening-camera:493`: (1300,160) is a row of the list (`.ng-reader-toc-row`); the drag starts at (140,160), the canvas.
+- The survey owed before the push: every spec naming the list, the notice, the legend or anything `layoutNow` lays out, plus
+  the map's drag and wheel specs: 136 journeys (1,879 tests) and 3 generated specs. On this branch's own bundle with the fixes,
+  1,044 tests in 75 files: 1,034 passed, 10 skipped, none red. The rest ran on the merge with v1.405.0 (the orchestrator's
+  cheaper option, CI running the whole suite on the PR): 865 tests in 62 files: 860 passed, 4
+  skipped (`coldstart-probe`, opt-in) and 1 red, `bundle-version:68`: the local site carries an old build stamp (1.369.0), which
+  CI's own build does not. The 3 generated specs passed.
+- The sync (v1.408.2: merged with v1.405.0 and v1.408.0, never rebased). On the merge: `winbar-states`, `practice-rings`,
+  `toc-right`, `reader-index-band` and the ten fixed, 58 passed and 1 skipped by its own design; `graph-naming:541` 6 of 6.
+  Deferred raw 593,429 -> 593,601 B (+172, all reader.js, as alone); eager gzip 399,055 B, 945 B under the owner's 400,000.
+
+## v1.408.3 — An app fault, not a flaky test: the reading index wrote its band late, once the map player's fade ended; it now lets a crowded player go at once (FLAKY1; the orchestrator's brief and ruling (a), 17 Dec 2026)
+
+**The fault, the app's; the test was right.** On dev the reader wrote the reading index's band a second time, late, once the map player's fade had ended, on a page that had settled. `e2e/journeys/reading-media-placement.spec.ts`, the 390 px case "the current card sits in the game's stage without fixed overlap or resize loops", exists to catch exactly that: its churn pass (twenty `reader.layout()` calls on a settled page) expects one call and no write, and it found `{ calls: 1, sets: 1, writes: 1 }` about one CI run in eight, on two PRs in one day, one of them changing nothing the app loads. It went red only sometimes because the late write waited for the next layout pass for any reason, and the test's own pass was that one only when it came after the fade.
+
+**What the write was.** One property on one element, every time: the reading index's `max-height` (`reader.contents`), 603 → 726 px at 390x844. The index's band ends 12 px above the map's player in the bottom-left corner (`[data-map-foot]`, the `.ng-mapyou` box). When something else holds that corner the player takes `data-crowd` (`_paintMapYou`), which asks the reader for a layout; but helmet.html's fade keeps its `visibility` until 0.2 s after the attribute (`visibility 0s .2s`), so the pass the toggle asked for still counted the player and ended the band over him. Nothing lays the reader out when the fade ends, so the band stayed 12 px over a player who had gone, until the next pass for any other reason moved it: in the test, its churn pass. A run whose churn pass came inside the 0.2 s was green with the band still wrong; at 390 the index is not shown, so nobody saw it.
+
+**Class: an app fault, not test timing (the orchestrator's ruling (a)).** Measured on dev's build with a copy of the case that names each write and times the player's toggle against every layout pass: red 5 of 20 plain, 7 of 10 at 4x CPU throttle, and 5 of 5 with the churn pass held until the fade had ended. A spec-side wait could only make it red more often, never green: the band was wrong, not early.
+
+**The fix.** `reader.src.js`, the index's band: a control told to step aside (`data-crowd`) leaves the column at once, so the pass its toggle asks for writes the band the fade will leave, and no later pass has anything to write. `data-yield` (a hovered pair's name over the corner) is untouched and still reads its visibility.
+
+The reader's lines, comment included, are SIDE2's byte for byte: the planner's commit 2112f56ab on feat-sidebar-foot, where the same red and the same mechanism were found the same day (there 12 of 15 red before, 15 of 15 green after; dev ba131c470 8 of 15 red). They were taken at the orchestrator's ask, once the measurements here showed dev had that mechanism alone and that change alone made it green, so the two branches merge cleanly in one integration. Its comment names SIDE2's case; this entry is FLAKY1's record.
+
+**The spec.** The claim is unchanged. Its churn pass now runs once the page is at rest: every finite animation in the document ended (bounded at 10 s, failing with the animations' names), so a layout input that changes when a fade ends is caught in most runs rather than one in four.
+
+**Proof.**
+- **Before the fix (dev's build):** the case's copy red 5 of 20, 7 of 10 throttled, 5 of 5 forced; the spec with the rest wait red at 390 in 15 of 20 runs (2 of 5, 5 of 5, 8 of 10).
+- **After:** the copy 20 of 20 plain, 10 of 10 throttled, 5 of 5 forced; the 390 case 50 of 50; both widths 10 of 10 twice; the spec file whole 23 of 23; `reader-index-band.spec.ts` and `belt-avatar.spec.ts` (the seam's owners) 18 of 18.
+- **Mutants** on `reader.src.js`, each rebuilt and served, both widths x5, the file restored and compared, a clean control after (10 of 10):
+
+| mutant | result |
+|---|---|
+| style()'s equality guard gone (the reader writes on every layout call) | red 10 of 10 |
+| the fix reverted (dev's read: the 0.2 s delay put back) | red at 390 in 15 of 20 runs; never at 1366 (0 of 10): recorded in the spec's header, and kept as `index-crowd-late` in `tests/artifacts/article_sections_mutants.mjs` |
+
+The partial kill is a property of the bug: when the fade ends before the settle's last layout pass, that pass already corrects the band, and dev's build is green too.
+
+**Payload.** Eager gzip 399,040 B, dev's own figure, unmoved. Deferred 593,429 → 593,461 B (+32, all `app/reader.js`, 54,014 → 54,046 B), the ceiling to exact measured use in its own commit; 6,539 B remain of the owner's 600,000.
+
+## v1.408.4 — map-sleeps' `due` case opens its window at rest and reads the label's end off a sleeping map (FLAKY2; the orchestrator's brief, 17 Dec 2026)
+
+**The red.** `e2e/journeys/map-sleeps.spec.ts`, "due: the pointer's label goes half a second after it stopped, with no event", went red once in dev's own push run at v1.408.0 (shard 3). It failed at its count, "Expected: > 1, Received: 1", on a tree its PR run had passed byte for byte. The poll before it passed (the name went); the frame that took the name away was not counted as a `due` wake.
+
+**What drew the frame: the Win/Lose bar's fade (WINFADE).**
+- Beside a page, the bar fades 3 s after its last value (`_winAt`, asked through `_within`, so the fade is a `due` of its own). The fade starts a CSS transition, and a transition keeps the map live for 0.6 s ("css", `_cssT`).
+- This case rested the pointer straight after `handSettles`. It was the one window of the file that did not ask `barRests` first.
+- Logged on dev's bundle, 10 of 10 runs: the bar was still counting down at the rest. The rest came 1.70 to 1.75 s into the bar's count, and its fade was due 1.25 to 1.30 s after the rest. In those runs the map slept on the rest's third frame, and the label went on a `due` wake at +510 to +524 ms.
+- On a slower runner the rest comes later in the bar's count, so the fade's frame and its 0.6 s of "css" frames fall across the label's half second. The label then goes on time, on a "css" frame that no deadline asked for.
+  - If the fade's own `due` came before the count was read, the count did not move: that red.
+  - If it came after, the case passed, though the bar's deadline, not the label's, had woken the map.
+- In CI's red run `handSettles` returned at its minimum (1,001 ms), and the count stood at 1 before the rest: a `due` had already woken the map.
+
+**Red on demand.** Forced by hand: the bar shown again (a new value, `_winVer`, its lifter), its 3 s spent, so it fades on the rest's first frame. The stock case went red 4 of 4 at the count, and the label went about 0.51 s after the rest on "css" frames.
+
+**The class: test timing.** The spec's "no event from here on" is not true beside a counting bar. The app's rule holds: a map asleep at a deadline wakes for it, and a map awake draws the change on its running frame (`_before`, `_within`). The label went on time in every run.
+
+**The fix, in the spec, on signals the app owns:**
+- the window opens as every other window of the file does (`barRests`, then `asleep`);
+- the map must be asleep with the name still up, so from there only a deadline can draw its end;
+- between that sleep and the name gone, only `due` may have woken the map.
+
+A competing wake is now a named red (the premise, or the wakers that grew), never a count that passes or fails by chance. No app code changed; the bundle and the payload are unchanged.
+
+**Proof.** The red on demand before the fix (4 of 4 at the count). After the fix, 50 plain runs of the case at --workers=1, retries off: 50 of 50. Mutants, each built alone into the served bundle after a green control (3 of 3):
+- M10h, the label's half second without its deadline (`_within` replaced by the bare subtraction): red 3 of 3 at "the name goes".
+- M10, no timer for any deadline: red 3 of 3 at `barRests`. The bar's fade is a deadline too, so the window never opens.
+- The forced fade, re-run against the fixed case: red 3 of 3 at "the map sleeps with the name still up".
+
+None was left unkilled; the spec's header records all of it. Payload unchanged: eager gzip 399,040 B, deferred 593,429 B.
+
+## v1.408.4 (integration) — INTEG3: TOCR1, FLAKY1 and FLAKY2 on one branch from dev v1.408.1; FLAKY1's read pinned at 280 px once the index stands on the right (the orchestrator's brief and ruling, 17 Dec 2026)
+
+**What the combination changed for FLAKY1.** The reader's index band reads every `[data-map-foot]` box over its column. FLAKY1 (v1.408.3) made a control told to step aside (`data-crowd`: only the map's player gets it, `_paintMapYou`) leave that column at once. TOCR1 (v1.408.2) moved the index into the right margin. Its column is now `W-224` to `W-24`, because `_paneLayout` makes the free area end at the window's edge, drawer open or shut. The player stands at x 12 to 60.
+- Measured at 390x844 on the combination: the index's column starts at 166 px. The player never falls in it (20 of 20 runs), and the band's foot is the legend's box (x 272 to 376).
+- With the read reverted (the mutant `index-crowd-late`, rebuilt and served): a probe stayed green 5 of 5 plain and 5 of 5 with the late arrival forced, and the 390 case 10 of 10. It is a non-kill there.
+- The read is reached only under 284 px wide. There the index is hidden but its band is still laid out, and the player's top (H-111) is over the legend's (H-52), so he ends the band.
+
+**The pin (the orchestrator's option (a)).** A new case in `reading-media-placement.spec.ts` at 280x653, a Galaxy Fold's cover screen.
+- It drives the toggle itself: it shows the player, lays out (the band ends over him: 118/412 px), then calls the app's own `_paintMapYou`. That finds the corner taken, tells him to step aside and asks for the layout.
+- That pass must write the band his fade leaves (118/471 px).
+- Proof: green 10 of 10 on the combination; with the read reverted, red 10 of 10 at its claim.
+- `index-crowd-late` is retargeted to it in `tests/artifacts/article_sections_mutants.mjs`. The 390 non-kill is in the spec's header.
+
+**Merges.** The conflicts and how each was resolved are in the PR. The reader's one shared line keeps TOCR1's `any` and FLAKY1's `data-crowd` read.
+
+**Ceilings, each in its own commit.**
+- The archive's ceiling: +50,000 (D-316).
+- The deferred ceiling: 593,601 -> 593,558 B, the combination's measured use. `reader.js` is 54,143 B: TOCR1's 54,186 B, less the link fix's 75 B, plus FLAKY1's 32 B.
+- Eager gzip: 399,056 B, 944 B under the owner's 400,000 B.
+
+**Four local reds, environment.** `article-order:79` and `article-sections:54` (Mount, Mount/Top, Mount/Bottom) failed on this worktree's site build of 5 Dec, which predates the link fix's templates: the "Often confused with" line is still raw wikilink text there. Dev's own tree (dev's bundle and dev's two specs) fails the same four ways on the same site. CI builds the site fresh.
+
+## v1.409.0 — The sidebar's foot goes straight to Settings: the cog opens General, the badge opens Account, and Feedback · Terms · Privacy · GitHub ★ N are a last line under the card (SIDE2; the owner, 17 Dec 2026)
+
+**What the owner asked.** "settings make no sense, it should go straight to settings, and the terms, privacy, stars, and
+feedback should be a final line under the user card in side bar or something". The design seat's report chose variant A
+(the orchestrator's ruling 1): the badge's menu (v1.94.0 to v1.408.x) is gone.
+
+**What ships.**
+
+| control | before | now |
+|---|---|---|
+| the cog | opened the badge's menu | opens Settings on General, one press (`_footPress`) |
+| the badge | opened the badge's menu | opens Settings on **Account**, a new group placed second (General stays first; no stored key added, renamed or deleted) |
+| the card under the name | nothing but the name and the guest's link | `small[data-you-known]`: "N mastered · N moves", each part only above 0; "Not saving on this device" in amber (`data-err`) on a storage error |
+| Feedback, Terms, Privacy, GitHub | the menu's rows and its small line | `.ng-last`, a last line under the card: four real controls, each a 36 px target (24 of line, 12 under it, 6 either side); under 380 px the word "GitHub" goes and its star stays |
+| GitHub ★ N | asked at the menu's first render | asked when the sidebar opens, never before the person's first press on the page; once a page, cached a day; "GitHub ★" when it fails |
+
+Account holds what the menu held: who you are (the address only inside the analytics mark, `_addressMarkup`), Create
+account and Log in for a guest or an unverified account (Offline), Sign out for an account, the storage error's full
+sentence, "Mastered N · P%" with its list (Show them), and "Moves known N of M" in this ruleset. Sign out closes Settings
+before it signs out (an owner change remounts the app; Settings belongs to the account that opened it). Focus goes back to
+the opener after a key press only (`_modalBack`, set when the click's `detail` is 0; `closeModal` focuses it once).
+
+**The card never asks for the corpus total.** `_movesKnown(fresh)` is split out of `_movesKnownLine`: N alone, cached on
+`_movesIdx`'s object as `known`, null (never 0) when a known seat's hand cannot be dealt. Account's line passes
+`fresh` so it deals again each time (tests/moves_account_safety.test.mjs requires it); only Account walks every seat for M.
+
+**Events.** `neural_account_menu_opened` ended with the menu (its `signed_in` property has no successor);
+`neural_settings_opened` carries the group (`tab`: `app` from the cog, `account` from the badge) and where (`from`: `cog`, `account`). docs/SEO.md has the table.
+**Privacy page: not in this PR.** content/privacy.md still says the GitHub star count is "shown in the account menu". The
+one-sentence fix was made and taken out again: the census's content receipt covers all of content/** (golden_provenance's
+ContentGuard; tests/quartz_dates_contract.test.mjs went red with "no current-content verdict"), so even a word in a table
+cell needs a guarded capture. The orchestrator's (b): the LINK1 content PR carries the sentence with its own capture.
+
+**What the prototype did not cover, proven here** (the orchestrator's ruling 5; e2e/journeys/sidebar-foot.spec.ts, the
+old account-menu.spec.ts renamed and rewritten): offline (the session check fails on a reload: the card says Offline,
+Account explains it and keeps Create account and Log in); a hand that cannot be dealt (the card leaves the moves out,
+Account prints no row); a gi / no-gi flip made in Settings with the drawer open (the card and Account count the new
+ruleset at once); a real sign-out through the auth facade, the stand-in cloud holding the account's list and the sign-out
+held open (Settings shut before it is asked; Guest after; the guest holds none of the account's lists, the cloud still
+does); the address inside the no-capture mark (and nowhere outside it in Account).
+
+**The checklist is the spec.** Every row the menu held has a home, one `test.step` a row, guest and signed in, 1440x900 by
+mouse and 390x631 by touch. Lost in function: the address row's tooltip (Account prints the whole address, wrapped).
+
+**12 px of air above the last line (the orchestrator's ruling, after save-lines.spec.ts went red).** The design stood the
+line flush under the 48 px row, taking the guest's Save / Log in's bottom 7.5 px. The Save stays a whole 44 px target and no
+gate is relaxed: `--ng-you-pb` is 48 (4 x the foot's 12 px inset), so the map's player, on the same token, stands 36 px above
+dev's seat. sidebar-foot.spec.ts claim 7 samples both targets at their edges on the real foot (1440x900, 390x631, 360x640,
+as Log in and as Save); claim 9 proves the open sidebar at 390x631 holds everything at full size, guest and signed in (the
+list keeps 360 px), so the 8 px fall-back was not needed.
+
+**The film's bar over the risen player.** At 390x631 with the page closed the film's bar, docked at the reader's tray
+bottom, met the player's box (history-replay.spec.ts, "the page closed (631)"). He is meant to step aside (`_paintMapYou`,
+`data-crowd`) and did not: its last call read the bar at opacity 0, the first frame of `ngCardInX`, as absent. The check now
+counts an arriving surface (opacity 0 with a finite animation running; an endless pulse is not an entry), and the dock's
+`requestAnimationFrame` asks once. A new test there measures with the map's pump standing still, so only the dock's frame
+can have decided.
+
+**The independent reader (Opus, tier 3), PR #554.** Twelve invariants put to it, none broken; verdict MERGE. Of its six
+follow-ups, four were fixed here, each at the code:
+1. `updateAccountUI` drew Settings again on every call (this PR added the call, so Account names who you are). auth-js
+   reports the same account again on a tab's return and on every token refresh (`_applyUser`), so a daily goal half typed
+   in Settings (it commits on `change`) and its focus went. Now drawn again only when the account, its address or offline
+   changes (sidebar-foot.spec.ts claim 10, through `_applyUser` with the same account; mutant foot-who).
+2. The card's "Not saving on this device" waited for the next badge paint: `_persistNow` repaints the card when a write's
+   result flips the flag (claim 11, a real refused `setItem`; mutant foot-err-now).
+3. `_footPress` kept the opener when `openSettings` refused to open (`!_progressCurrent()`), for a later unrelated close to
+   focus: cleared on a refusal.
+4. `_addressMarkup` escapes the address it writes as HTML (it did not since before this PR; Account now shows it to every
+   signed-in player).
+Left, named: Settings' render deals every known seat again for Account's "Moves known" (`_movesKnownLine(true)`), and the
+card re-deals on a grade (cost, not a fault, measured nowhere); the link's 44 px target meets the first 3 px of the card's
+text (not a control); `foot-gi-repaint` may also be killed by `_refreshGameplanUI`'s own later repaint (it was killed at
+its claim three times).
+
+**The PR's own e2e-full went red three times, all from the foot's 36 px** (the full suite on the PR's
+build at bea16be2d: one red in each of three shards). Each was a real consequence of the risen foot, not a flake, and none was found locally: the survey ran every spec that
+names the foot, the player or the menu, not every spec whose geometry the foot moves. Fixed at the code:
+1. card-section, 1024x768, "every point of Previous's target is Previous's": the risen player's play stood over the card's
+   Previous arrow. The crowd check measured the arrows' nav, whose box is the face's width; the arrows hang outside it
+   (`right:100%`), so the corner never saw them. It measures each arrow now, and the reader's layout pass that places them asks
+   the player in that pass (test mode pumps no map frame after it; on a device the map's next frame would have decided, a frame
+   late). Mutants crowd-arrows (runner) and crowd-reader (by hand: reader.js is its own artifact).
+2. lists-menu, 390x631, "the menu covers no card of the hand": a long list's last row scrolled to the list's middle stood 15 px
+   short of room above for its five-row menu, which hung below over the hand. (Measured: the hand's tray 274..498, the row
+   274..318, the menu 281 px; of the cards it covered, the first two lie under the drawer, the third shows 12 px beside it.)
+   The drawer's list now scrolls the row down by what it lacks (the 8 px gap and the inset), only when the menu fits neither
+   above nor below clear of the hand, and only while the row stays in the list's box. Mutant list-room.
+3. master-list, 1440x900, "which ends at the screen's bottom, the slab and the you row": a literal 130 px for the foot; the
+   bound now follows `--ng-you-pb` (130 + pb - 12), as tight as before (146 of 166).
+
+**The second e2e-full (1b9846ba8) went red once, from that fix:** reading-media-placement 390, "…without fixed overlap or
+resize loops", one write in a settled pass. The reader's pass now asks the player, so `data-crowd` toggles inside it; the
+index read its foot's controls (`[data-map-foot]`) by computed `visibility`, which helmet.html's fade hides 0.2 s after the
+attribute, so that pass still saw him and a later one moved the band. It now drops a `data-crowd` control at once. 15 runs
+each, no retries: that build 12 red, dev ba131c470 8 red (the same write; FLAKY1's), the fix 0. Mutant index-crowd leaves
+that case green on the merged tree (5 of 5), so reader-index-band pins it with a fixture. Dev v1.405.0 and v1.408.0 merged in.
+
+**Round 1, the orchestrator's reader on 768143412: MERGE AFTER FIXES.** Each fix's test was red on 768143412 first.
+- No request for the star count before the person's first press on the page. Boot opens the sidebar itself on a category
+  page and on a share-link arrival, and the first cut asked there (red first: `/` 0 requests, /Positions 1, a share-link
+  arrival 1). `_refreshGhChip` waits for a press this app saw (`_firstPress`, from the two page-wide
+  listeners; not `navigator.userActivation`, which Chromium carries over a same-origin navigation); a stored count paints
+  at once; the link's name carries the count.
+- A failed or refused sign-out opens Account again, its status line above Sign out (the announcer's line stood under a
+  phone's open drawer, unread); `closeModal` lifts it, so the next press, a success and a close each take it away.
+- An account with no address is named by its name; a long address wraps (60 characters ran 72 px past its row at 390);
+  `neural_settings_opened` carries `from`.
+- Units now hold a refused, thrown or overtaken sign-out, and Settings open on Account while offline, then back.
+Mutants, each red at its claim: first-press and first-press-ask (runner); signout-event, -refused, -stale, -overtaken,
+-reopen, -line, -over, -lift and offline-back (units, by hand). gh-at-boot is retired: a call at boot now asks nothing.
+
+**Round 2, the same reader on 3dbf275db: MERGE AFTER FIXES.** Each fix's test was red on 3dbf275db first.
+- The first press is an activation: a tap, a mouse click, a key's or an assistive tool's activation of a control. A pan, a
+  scroll, a scroll key, a lone modifier and a script's click are not. The app reads a trusted `click` on the window
+  (`_firstPress`); a mouse that drags still ends in one, so a click a pointer made counts only under the map's own tap
+  travel (`moved < 5`). Round 1 counted any pointer down or key: a finger that scrolled the list asked, and so did Space.
+- A failed sign-out opens Account again only on the page as the press left it (`_pageStamp`: every trusted pointer down
+  or new key since, every modal opened or shut, the address); otherwise the announcer alone says it. The request has no
+  time limit, and its failure could land over a roll begun since.
+- The failure's line belongs to the opening the failure made (`from` "signout_failed"); no other opening draws it.
+- Every opening of Settings says where it came from: `cog`, `account`, `reader`, `signout_failed`.
+Mutants, each red at its claim: press-trusted, press-click, press-drag and first-press-shut (runner; first-press and
+first-press-ask again on the round's bundle); signout-stamp (units, and claim 15), signout-tab (units, and claim 14's read
+at 390), signout-line-sticky, signout-line, signout-reopen, and round 1's unit mutants again. signout-over and
+signout-lift are retired with the code they mutated.
+
+**Mutants** (tests/artifacts/neural_app_mutants.mjs, each against a green baseline of the same spec and grep):
+
+| mutant | what it does | spec, test | red at |
+|---|---|---|---|
+| foot-tabs | the cog opens Account, the badge General | sidebar-foot, the checklist (guest, 1440) | "the cog opened General" |
+| foot-tabs-badge | the badge opens General | sidebar-foot, the checklist (guest, 1440) | "the badge opened Account" |
+| foot-total | the card reads `_movesKnownLine()` (the corpus walk) | sidebar-foot, the card's count | "no corpus walk: `_movesTotals` was never counted" |
+| gh-at-boot | `updateAccountUI` asks for the star count (boot) | footer-feedback, the GitHub link | "no request before the sidebar opens" |
+| foot-signout-order | Sign out asks the facade first, closes Settings after | sidebar-foot, sign out (1440); tests/settings_presentation.test.mjs 22 | "Settings was shut BEFORE the sign-out was asked" |
+| foot-focus | `_footPress` keeps the opener after a tap too | sidebar, N3 (a finger on the badge) | "a tap's Settings hands no focus back to the badge" |
+| foot-focus-key | `closeModal` never focuses the opener | sidebar, the keyboard walk | "focus is back on the cog" |
+| foot-pb | the map's player keeps the old 12 px seat (`.ng-mapyou` bottom) | belt-avatar, claim 1 | "on the very spot of the foot's avatar (#13)" |
+| foot-false-zero | a failed deal counts as 0 (both guards) | sidebar-foot, a hand that cannot be dealt | "no moves row: never 'Moves known 0 of …'" |
+| foot-gi-repaint | `setGiMode` no longer repaints the card | sidebar-foot, the gi / no-gi flip | "the card counts no-gi's moves at once" |
+| foot-air | the last line flush under the row again (the design's first cut) | sidebar-foot, claim 7 (1440) | "all nine points of its …" |
+| crowd-arrive | the crowd check reads an arriving surface (opacity 0) as absent | history-replay, the dock's own frame (390x631) | "in the dock's own frame: the player stepped aside" |
+| crowd-dock | the dock's frame no longer asks the player | history-replay, the dock's own frame (390x631) | killed until the CI fixes; SURVIVES alone since (see below) |
+| foot-who | Settings drawn again on every account report | sidebar-foot, claim 10 | "the account reported again: the field is the same" |
+| foot-err-now | the card no longer follows a write's result | sidebar-foot, claim 11 | "the write refused: the card says so at once" |
+| crowd-arrows | the crowd check blind to the card's arrows again | card-section, 1024x768 | "every point of Previous's target is Previous's" |
+| list-room | the list makes no room above a row's menu | lists-menu, a long list's last row (390x631) | "the menu covers no card of the hand" |
+| crowd-reader | the reader's layout pass no longer asks the player (by hand) | card-section, 1024x768 | "every point of Previous's target is Previous's" |
+| crowd-dock + crowd-reader | neither the dock's frame nor the reader's pass asks (by hand) | history-replay, the dock's own frame | "in the dock's own frame: the player stepped aside" |
+| index-crowd | the index reads a crowded control by its visibility alone, 0.2 s late (by hand) | reader-index-band, a control told to step aside | "the pass its toggle asks for runs the band on" |
+
+Nineteen of twenty killed at their claims, each against a green unmutated baseline of the same spec and grep (the runner's
+receipt for its fifteen rows, all run together on the merged bundle: restored true; gh-at-boot retargeted to
+`updateAccountUI`'s new end). The one survivor is crowd-dock ALONE, since the CI fixes: the reader's layout pass asks the
+player too, so with either call removed the other decides within the test's two frames (crowd-reader alone also leaves
+that test green); removed together they turn it red. Two guards for one claim, pinned as a pair; the runner row became a
+note, as the runner serves no mutated reader.js. crowd-arrive SURVIVED its first row, run on "the page closed
+(631)": that test pumps 1.5 s of the map's frames after the shut and a later frame reads the bar opaque, so it is blind to a
+player left under the bar for those frames; the row moved to the dock-frame test, which also holds an entry at its start by
+hand (a second pin that does not depend on which frame the dock lands in).
+foot-signout-order is not a runner row: Settings' presentation is the deferred ES module app/settings-ui.js, which the
+runner's Script check refuses; it was applied to the served file by hand, run once, and the file put back (byte-compared),
+and its unit mutant (BJJ_SETTINGS_UI_SOURCE) is killed too.
+
+**The survey.** 45 tracked files named the menu (`git grep`, the archive and the capture-generated
+forward/every-screen/manifest.json left out), all read and moved: 33 journeys, the DSL, the auth fixture, the screens
+recipes and inventory, the app's four sources, two units, two probe scripts, the capability table (25 rows), the mutant
+records, the Forward handle. Left as they are, named: source/quartz/components/scripts/authUI.inline.ts's
+comment ("account menu"; a frozen surface, D-01), the Forward catalog's own menu scenes (forward/shared/components-core.js,
+forward-components.spec.ts: a design mock with no parity gate, CLAUDE.md §6.8), the every-screen manifest (written by the
+next capture, which re-shoots the three renamed rows), and traps-neural.md's z-ladder instance (history).
+No deploy-gate row's title changed; `deploy_gate.mjs check --listed`: 64 rows, Playwright lists 64, set-equal.
+
+**Size** (clean served app dirs, check_payload_budget.py): eager gzip 398,769 → 397,962 B before the merges (−807; −1,081
+before the ruling's air and the fixes), 398,373 B after round 1, 398,523 B after round 2, 398,536 B on the sync with dev
+v1.408.4 (1,464 B under the action line). Deferred raw 595,879 B after round 1, +2,450 on dev's 593,429 (+2,399
+app/settings-ui.js, +51 app/reader.js: its pass asks the player, the index's crowd rule); 595,983 B on the sync, +2,425 on
+dev v1.408.4's 593,558 (+2,397 app/settings-ui.js, +28 app/reader.js: dev now carries the crowd rule itself). The ceiling
+stepped to measured use five times, each in its own commit (the orchestrator's go); 4,017 B remain of the owner's 600,000.
+
+**The sync with dev v1.408.4** (TOCR1, FLAKY1 and FLAKY2 together). By hand: the version (1.409.0 kept), this archive (both
+sides whole, under the one raise both carry), reader.src.js's column line taken from dev exactly (in range or `any`, and not
+`data-crowd`; this branch carried the same `data-crowd` read), budget_site.json and the build fingerprint taken from dev,
+then the ceiling stepped and the app rows re-seeded last. Both mutant files merged with both sides' rows. The meeting
+points on the merge's clean build (sidebar-foot, footer-feedback, toc-right, reader-index-band, reading-media-placement at
+390 and 280, winbar-states): 93 passed, 1 skipped by design (a computer's "Show article" pill at 390), 1 red, classified
+before any rerun. It was dev's new 280px pin, at its premise ("the shown player ends the band"): where the two branches
+meet, not an app fault. This branch's reader pass ends by asking the player, so the pass that counts the shown player also
+tells him to step aside, and the pass it asks for runs a frame later; read two frames after `layout()`, the premise saw the
+fade's band. It is now read straight after `layoutNow()`, the claim unchanged. Dev's original: red 3 of 3 at the premise on
+the merge, green 5 of 5 on the merge with crowd-reader applied (the ask is the whole cause). The read-at-once test: green
+10 of 10 on the merge and 5 of 5 with crowd-reader; index-crowd-late still red 10 of 10 at its claim; the file 24 passed.

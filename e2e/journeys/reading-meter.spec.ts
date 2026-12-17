@@ -106,12 +106,30 @@ test("off: today's article, nothing written and nothing decided, with or without
     expect((await stat(page)).decided, `off: the meter decides nothing on ${path}`).toBe(0)
   }
   // THE FOOTPRINT, as a differential (the review: no storage or DOM diff): the same page, the same stored month, read with the
-  // switch off and then on with the page already opened (so the meter decides it free): the article's DOM is the same, byte for
-  // byte once render-numbered ids are set aside, and the set of stored keys differs by nothing (the meter writes nothing then)
-  const footprint = () => page.evaluate(() => ({
-    article: (window as W).__neural._reader.articleEl.innerHTML.replace(/reader-(section-)?\d+-/g, "reader-$1N-"),
-    keys: Object.keys(localStorage).sort(),
-  }))
+  // switch off and then on with the page already opened (so the meter decides it free): the article's DOM is the same once
+  // render-numbered ids are set aside, and the set of stored keys differs by nothing (the meter writes nothing then).
+  // THE ARTICLE IS READ IN ONE CANONICAL FORM: each element's attributes in name order, and `style`'s declarations in name order
+  // (METER98, 16 Dec 2026). `innerHTML` writes attributes in the order they were first set, and that order is the history of
+  // the layout passes, not the page. A tile laid out on the left by one pass and on the right by the next has `data-right`
+  // removed and added again (reader.src.js's sortColumns pass toggles it), so it comes after `style`; a tile on the right from its first
+  // pass keeps it before. Dev v1.402.0's push run (e2e-full, shard 4) differed in exactly that, on "Injury risks". The
+  // elements, their order, every attribute's name and value, and the text are all still compared: each changed alone between
+  // the two reads is red here (an attribute's value, one added, one removed, a text, two items swapped), and a reorder alone is green
+  const footprint = () => page.evaluate(() => {
+    const esc = (t: string) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;")
+    const val = (a: Attr) => a.name === "style" ? a.value.split(";").map((d) => d.trim()).filter(Boolean).sort().join("; ") : a.value
+    const canon = (n: Node): string => {
+      if (n.nodeType === Node.TEXT_NODE) return esc((n as Text).data)
+      if (n.nodeType === Node.COMMENT_NODE) return "<!--" + (n as Comment).data + "-->"
+      if (n.nodeType !== Node.ELEMENT_NODE) return ""
+      const e = n as Element, at = [...e.attributes].map((a) => a.name + '="' + esc(val(a)) + '"').sort()
+      return "<" + e.localName + (at.length ? " " + at.join(" ") : "") + ">" + [...e.childNodes].map(canon).join("") + "</" + e.localName + ">"
+    }
+    return {
+      article: [...(window as W).__neural._reader.articleEl.childNodes].map(canon).join("").replace(/reader-(section-)?\d+-/g, "reader-$1N-"),
+      keys: Object.keys(localStorage).sort(),
+    }
+  })
   await seed(page, JSON.stringify({ m: MONTH, p: ["/Submissions/Americana"] }))
   await arrive(page, j, "/Submissions/Americana", false)
   const off = await footprint()

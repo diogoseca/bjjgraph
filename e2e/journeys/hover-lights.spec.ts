@@ -45,8 +45,8 @@ import { journey } from "../dsl"
  * THE PULSE (HOVER3). The owner, 7 Dec 2026 (U256 c): "some animation, like a pulse of signals from the main position to this
  * position ... every few seconds ... like this dashed line that moves from the inbound to the outbound node". While a node is
  * lit by the hover, a dash travels from the main node (the selected one, or where you stand) along the way to it: one edge of
- * the map's directed likelihoods, or one move between (`_hoverPath`); none where there is no way, none during a roll (no
- * light there), none once the mouse leaves; under reduced motion the way drawn still and dashed. Timed from the mouse's rest:
+ * the map's directed likelihoods, or one move between (`_hoverPath`); none where there is no way, none during a roll but the
+ * roll's own (below), none once the mouse leaves; under reduced motion the way drawn still and dashed. Timed from the mouse's rest:
  * first 0.35 s after it, then every 2.6 s, 1.1 s along (the specs set the rest time to put a frame at a phase: `along`).
  * WHAT IS READ: points every 3 px along the way where the edges pass and the pulse draw it (each node's STORED y), clear of
  * the orbs and the names, in frames drawn off screen at one instant with only the rest time moved (which only the pulse reads
@@ -57,7 +57,8 @@ import { journey } from "../dsl"
  * MUTANTS (built into the bundle, each run against the four pulse tests under the lock; scratch/practice-ux/hover3/):
  *   P1  the way computed and published, never stroked                                         → "the pulse: a resting mouse…"
  *   P2  no edge check: a straight line from the main node to any lit node                     → "the pulse: none to a node…"
- *   P3  the pulse follows the mouse's rest, not the light (`_hover.idx` for `hv`)             → "the pulse: during a roll…"
+ *   P3  the pulse follows the mouse's rest, not the light (`_hover.idx` for `hv`): its test, "the pulse: during a roll… sends
+ *       none", went with U272 b (below); its claim over a roll, no pulse to a node neither lit nor dealt, is RP2's
  *   P4  the pulse keeps the last lit node after the mouse leaves                              → "the pulse: a resting mouse…" (leave)
  *   P5  it travels under reduced motion                                                       → "the pulse under reduced motion…"
  *   P6  reversed: from the hovered node to the main one                                       → "the pulse: a resting mouse…"
@@ -65,6 +66,25 @@ import { journey } from "../dsl"
  * NOT COVERED: that nothing is computed when nothing is hovered (`_hoverPath` runs only when `hv >= 0`; a mutant computing it
  * every frame draws the same pixels); the bare map, which has no main node, so no pulse (no test needs one); the two-step
  * way's choice among several moves between (the likeliest product; a test reads only a one-edge way).
+ * THE ROLL'S PULSE (U272 b, v1.403.0; the owner's pick of (b) on HOVER3's Q3, the hover over a roll). Over a running roll
+ * nothing is lit (ESC2) and nothing was sent; now a mouse resting on one of the moves the hand deals from where you stand
+ * (`optionIdxs`, the hand on the table) is sent the same pulse, from there (`_rollPulseIdx`, published as `_lastRollPulse`):
+ * no light, no look, no selection, and once its three pulses are spent, or under reduced motion, nothing is left drawn across
+ * the hand. Read as the pulse above (`along`, `lit`, `moved`), the light as `lightOf`. MUTANTS (built into the bundle, each run
+ * against these three tests and tests/hover_light.test.mjs; scratch/practice-ux/rp/, mutate-rp.py):
+ *   RP1 the roll's pulse off (none over a roll, as before)                                   → "the roll's pulse: a resting mouse…"
+ *   RP2 sent to any node under the mouse over a roll (no `optionIdxs`)                      → "the roll's pulse: none to a node…"
+ *       (on what the frame published) and tests/hover_light.test.mjs
+ *   RP3 the still way drawn across the hand once spent, and under reduced motion             → "the roll's pulse: after its three…"
+ *   RP5 the roll's pulse lights its node too                                                 → "the roll's pulse: a resting mouse…"
+ *   RP4 (the clock held ignored), RP6 (the seat's star box asks its own pair), RP7 (no clock carried through the roll's
+ *   pulse), RP8 (any pointer): red in tests/hover_light.test.mjs, "over a running roll…"
+ * NOT COVERED: RP9 (the pulse from the frame's main node, `drawFocus`, not where you stand) SURVIVES "the roll's pulse: a
+ * resting mouse…": every roll here starts from a landing (`j.land`), where the main node is where you stand. They differ over
+ * the first hand of a roll staged from a TECHNIQUE (the land keeps `focusIdx` on `_stagedTech` after play is pressed,
+ * app.src.jsx's `land`; the reader's L1 of PR #540, by reading), and no journey here stages one. And no pixel read
+ * of RP2 along a way: at the roll's framing the nodes a way leads to that the hand does not deal (its moves' landings) are off
+ * screen, so "none to a node…" reads what the frame published.
  * THE PULSE AND THE MAP'S SLEEP (SLEEP1, dev v1.388.0): these journeys run in TEST MODE, where no loop runs and nothing
  * sleeps, so they are blind to it. That the pulse keeps the map awake while it travels, lets it sleep between two, wakes it for
  * the next by name (`hoverpulse`) and never again once the mouse leaves is pinned in PRODUCTION mode by map-sleeps.spec.ts
@@ -76,6 +96,12 @@ type J = ReturnType<typeof journey>
 
 /** a roll in play at Mount Top, its hand dealt (esc-leaves-roll.spec.ts's `yours`) */
 async function rolling(j: J) { await j.boot("/"); await j.land("Mount Top"); await j.readerLayoutSettled(); await j.advance(100) }
+/** where you stand and the hand dealt there (`optionIdxs`), the roll in play */
+async function dealt(page: Page) {
+  const s = await page.evaluate(() => { const a = (window as W).__neural; return { cur: a.currentPos as number, opts: (a.optionIdxs || []).slice() as number[], paused: !!a.paused, played: !!a._played, roam: !!a._roam } })
+  expect([s.opts.length > 0, s.paused, s.played, s.roam], "premise: a roll in play, its hand dealt").toEqual([true, false, true, false])
+  return s
+}
 /** the bare map: a roll, then Esc (ESC2: free roam, the camera pulled back to the whole map) */
 async function bare(page: Page, j: J) {
   await rolling(j)
@@ -237,18 +263,19 @@ async function mountArticle(page: Page, j: J) {
 /** A node the mouse can rest on, chosen by the map's DATA from the main node `from` (anywhere on the canvas 20 px in, where the
  *  canvas owns its point and the app's picker answers it: beside an article the map's band is short, and a move hangs below it): "edge", one with a
  *  directed edge from it (`_edgeW`: a position's move, a move's landing), the longest on screen first; "none", one with no
- *  way from it at all (no edge, and no node between with an edge in and an edge out); `only`, among these nodes. */
-const wayTarget = async (page: Page, kind: "edge" | "none", from: number, only: number[] | null = null) => {
-  const r = await page.evaluate(([kind, f, only]) => {
+ *  way from it at all (no edge, and no node between with an edge in and an edge out); "via", one with no edge from it but a
+ *  way through one node between; `only`, among these nodes; `not`, none of these. */
+const wayTarget = async (page: Page, kind: "edge" | "none" | "via", from: number, only: number[] | null = null, not: number[] = []) => {
+  const r = await page.evaluate(([kind, f, only, not]) => {
     const a = (window as W).__neural, c = a.canvas.getBoundingClientRect(), sc = a.W / a.cam.vw, NN = a.nodes.length, E = a._edgeW, keep = a._hover
     const w = (u: number, v: number) => E.get(u * NN + v) || 0
     const S = (q: W, y: number) => ({ x: a.W / 2 + (q.x - a.cam.cx) * sc, y: a.H / 2 + (y - a.cam.cy) * sc })
     const fn = a.nodes[f], f0 = S(fn, fn.y), out: W[] = [], why = { kind: 0, inView: 0, canvas: 0, picked: 0 }
     try {
       for (const n of a.nodes) {
-        if (n.idx === f || n.idx === fn.pi || n.pi === f || !a.rsAllowsIdx(n.idx) || (only && !(only as number[]).includes(n.idx))) continue
+        if (n.idx === f || n.idx === fn.pi || n.pi === f || !a.rsAllowsIdx(n.idx) || (only && !(only as number[]).includes(n.idx)) || (not as number[]).includes(n.idx)) continue
         const way = w(f, n.idx) > 0 || (a.adj[f] || []).some((k: number) => w(f, k) > 0 && w(k, n.idx) > 0)
-        if (kind === "edge" ? !(w(f, n.idx) > 0) : way) continue
+        if (kind === "edge" ? !(w(f, n.idx) > 0) : kind === "via" ? !way || w(f, n.idx) > 0 : way) continue
         why.kind++
         const p = S(n, a._LY(n)), m = 20
         if (p.x < m || p.x > a.W - m || p.y < m || p.y > a.H - m) continue
@@ -264,18 +291,18 @@ const wayTarget = async (page: Page, kind: "edge" | "none", from: number, only: 
     } finally { a._hover = keep }
     out.sort((p, q) => q.len - p.len)
     return { t: out.find((o) => o.len >= 160) || null, why }
-  }, [kind, from, only] as const)
-  expect(r.t, `premise: a node with ${kind === "edge" ? "an edge" : "no way"} from the main node, 160 px or more from it ` + JSON.stringify(r.why)).not.toBeNull()
+  }, [kind, from, only, not] as const)
+  expect(r.t, `premise: a node with ${kind === "edge" ? "an edge" : kind === "via" ? "a way through one node" : "no way"} from the main node, 160 px or more from it ` + JSON.stringify(r.why)).not.toBeNull()
   return r.t!
 }
 
-type Fr = { k?: number; gap?: boolean; rest?: boolean; at?: number }
+type Fr = { k?: number; gap?: boolean; rest?: boolean; spent?: boolean; at?: number }
 /** THE PULSE AS THE FRAME DRAWS IT (HOVER3), read along the way `path` (node indices) where the edges pass and the pulse draw it
  *  (each node's STORED y): a point every 3 px of its stretches, clear of each orb on it (its drawn radius + 8 px) and of every
  *  name (12 px out), and per frame asked the brightest RGB sum of a 3x3 at each point, drawn off screen at THIS instant
  *  (`draw()` into a scratch canvas). The frames move only the pulses' clock (`_hover.pt`, HOVER7: the rest, carried while the
  *  hover stays on its node), which only the pulse reads: `k`, the pulse k of its travel (0.1 to 0.9); `gap`, between two pulses;
- *  `rest`, the instant the mouse came to rest (before the first). `at`: the frame drawn at that instant of the clock instead,
+ *  `rest`, the instant the mouse came to rest (before the first); `spent`, past the third (NG_HOVER_PULSES). `at`: the frame drawn at that instant of the clock instead,
  *  for a map with no rest (the selected node's own edges change with the clock: compare two reads at the same instants). */
 const along = (page: Page, path: number[], frames: Fr[]) => page.evaluate(([path, frames]) => {
   const a = (window as W).__neural, live = a.ctx, dpr = a.dpr || 1, h = a._hover, t0 = h ? h.pt : 0, now0 = a.now
@@ -283,7 +310,7 @@ const along = (page: Page, path: number[], frames: Fr[]) => page.evaluate(([path
   const shots = (frames as W[]).map((fr) => {
     const c = document.createElement("canvas"); c.width = live.canvas.width; c.height = live.canvas.height
     const ctx = c.getContext("2d", { willReadFrequently: true })!
-    if (h) h.pt = fr.k != null ? now0 - 0.35 - 2.6 - fr.k * 1.1 : fr.gap ? now0 - 0.35 - 2.6 - 1.8 : fr.rest ? now0 + 0.2 : t0
+    if (h) h.pt = fr.k != null ? now0 - 0.35 - 2.6 - fr.k * 1.1 : fr.gap ? now0 - 0.35 - 2.6 - 1.8 : fr.rest ? now0 + 0.2 : fr.spent ? now0 - 0.35 - 3 * 2.6 : t0
     a.now = fr.at != null ? fr.at : now0
     a.ctx = ctx; ctx.save()
     try { a.draw() } finally { a.ctx = live; ctx.restore(); a.now = now0; if (h) h.pt = t0 }
@@ -779,20 +806,79 @@ test.describe("1440x900", () => {
     expect([r.pub, worst], "no pulse published, and nothing travels toward it at any moment of a pulse").toEqual([null, 0])
   })
 
-  test("the pulse: during a roll a resting mouse on one of your moves sends none (as the light, ESC2)", async ({ page }) => {
+  // THE ROLL'S PULSE (U272 b). Over a running roll nothing is lit (ESC2), but a mouse resting on one of the moves the hand
+  // deals from where you stand is sent the pulse from there: the dash, its timing and its way as the hover's, and nothing else
+  test("the roll's pulse: a resting mouse on one of your dealt moves is sent the dash from where you stand, every few seconds, nothing lit; it stops when the mouse leaves", async ({ page }) => {
     const j = journey(page)
     await rolling(j)
-    const s = await page.evaluate(() => { const a = (window as W).__neural; return { cur: a.currentPos, focus: a.focusIdx, opts: (a.optionIdxs || []).slice() } })
-    expect(s.opts.length, "premise: a hand dealt").toBeGreaterThan(0)
-    const from = s.focus >= 0 ? s.focus : s.cur
-    const t = await wayTarget(page, "edge", from, s.opts)
+    const s = await dealt(page)
+    const t = await wayTarget(page, "edge", s.cur, s.opts)
+    const way = [s.cur, t.idx]
+    // the way before the mouse comes, at 14 instants 0.2 s apart (a pulse's whole cycle), 20 s ahead of the clock
+    const T = await page.evaluate(() => (window as W).__neural.now + 20), ats = Array.from({ length: 14 }, (_, i) => ({ at: T + i * 0.2 }))
+    const before = await along(page, way, ats)
     await restOn(page, j, t)
-    expect(await page.evaluate((i) => { const a = (window as W).__neural; return [a._hover ? a._hover.idx : null, a._pressSelects(i), !a._roam] }, t.idx), "premise: the mouse rests on a dealt move, where a press would leave the roll").toEqual([t.idx, false, true])
-    const r = await along(page, [from, t.idx], [{ rest: true }, { k: 0.2 }, { k: 0.5 }, { k: 0.8 }])
-    const worst = Math.max(...[1, 2, 3].map((x) => moved(r, x, 0)))
-    test.info().annotations.push({ type: "measured", description: JSON.stringify({ node: t.id, from, focus: s.focus, points: r.f.length, worst, pub: r.pub }) })
-    expect(r.f.length, "premise: 40 or more points of the edge read on screen").toBeGreaterThanOrEqual(40)
-    expect([r.pub, worst], "no pulse published, and nothing travels along the edge at any moment of a pulse").toEqual([null, 0])
+    expect(await page.evaluate((i) => { const a = (window as W).__neural; return [a._hover ? a._hover.idx : null, a._pressSelects(i)] }, t.idx), "premise: the mouse rests on a dealt move, where a press would leave the roll").toEqual([t.idx, false])
+    expect(await page.evaluate(() => { const a = (window as W).__neural; return [a._lastHoverLit, a._lastRollPulse] }), "the frame lit nothing and sent the roll's pulse to it").toEqual([-1, t.idx])
+    const L = await lightOf(page, t.idx)
+    expect([L.hv, L.ring, L.litEdges], `nothing lit: no glow, no edge (edges read ${L.edges})`).toEqual([-1, 0, 0])
+    // frames: 0 the rest, 1 between two pulses, then the pulse 0.2, 0.5 and 0.8 of its travel
+    const r = await along(page, way, [{ rest: true }, { gap: true }, { k: 0.2 }, { k: 0.5 }, { k: 0.8 }])
+    const [early, mid, late] = [2, 3, 4].map((x) => lit(r, x, 0))
+    test.info().annotations.push({ type: "measured", description: JSON.stringify({ node: t.id, L: Math.round(r.L), points: r.f.length, early, mid, late, gap: moved(r, 1, 0), pub: r.pub }) })
+    expect(r.f.length, "premise: 40 or more points of the way read on screen").toBeGreaterThanOrEqual(40)
+    expect(r.pub && r.pub.path, "the frame published the way it pulses: where you stand to the dealt move").toEqual(way)
+    expect(mid.n, `halfway through a pulse, a dash lights the way (${JSON.stringify(mid)})`).toBeGreaterThanOrEqual(8)
+    expect([early.n >= 4, late.n >= 4], `and early and late in it (${JSON.stringify([early, late])})`).toEqual([true, true])
+    expect(early.at! < mid.at! && mid.at! < late.at!, `it travels from where you stand to the move (${[early.at, mid.at, late.at]})`).toBe(true)
+    expect(moved(r, 1, 0), "between two pulses the way is as it was the instant the mouse came to rest: nothing drawn").toBe(0)
+    const p = await emptyPoint(page)
+    expect(p, "premise: a point of empty map").not.toBeNull()
+    await page.mouse.move(p!.x, p!.y); await j.advance(100)
+    const after = await along(page, way, ats)
+    expect(after.f, "premise: the same points read").toEqual(before.f)
+    const worst = Math.max(...ats.map((_, i) => Math.max(0, ...after.v[i].map((q, k) => Math.abs(q - before.v[i][k])))))
+    test.info().annotations.push({ type: "measured", description: JSON.stringify({ leftWorst: worst, pub: after.pub }) })
+    expect([after.pub, worst < 24], `the mouse gone: no pulse published, and over a whole cycle no dash where there was none before the mouse came (${worst})`).toEqual([null, true])
+  })
+
+  test("the roll's pulse: after its three pulses nothing is left drawn across the hand, and under reduced motion nothing is drawn at all", async ({ page }) => {
+    const j = journey(page)
+    await rolling(j)
+    const s = await dealt(page)
+    const t = await wayTarget(page, "edge", s.cur, s.opts)
+    const way = [s.cur, t.idx]
+    await restOn(page, j, t)
+    expect(await page.evaluate(() => (window as W).__neural._lastRollPulse), "premise: the roll's pulse sent to the dealt move").toBe(t.idx)
+    const r = await along(page, way, [{ rest: true }, { spent: true }, { k: 0.5 }])
+    test.info().annotations.push({ type: "measured", description: JSON.stringify({ node: t.id, points: r.f.length, mid: lit(r, 2, 0), spent: moved(r, 1, 0) }) })
+    expect(r.f.length, "premise: 40 or more points of the way read on screen").toBeGreaterThanOrEqual(40)
+    expect(lit(r, 2, 0).n, "premise: halfway through a pulse, a dash").toBeGreaterThanOrEqual(8)
+    expect(moved(r, 1, 0), "its three pulses spent, the mouse still on it: the way as it was at the instant of rest, no still way drawn over the hand").toBe(0)
+    // the media query the app reads (`_reducedMotion`): emulateMedia, never the fixture option (CLAUDE.md 6.4)
+    await page.emulateMedia({ reducedMotion: "reduce" })
+    expect(await page.evaluate(() => matchMedia("(prefers-reduced-motion: reduce)").matches), "premise: reduced motion asked").toBe(true)
+    const rm = await along(page, way, [{ rest: true }, { k: 0.2 }, { k: 0.5 }, { k: 0.8 }, { gap: true }, { spent: true }])
+    const worst = Math.max(...[1, 2, 3, 4, 5].map((x) => moved(rm, x, 0)))
+    expect(rm.f, "premise: the same points read as with motion allowed").toEqual(r.f)
+    const still = moved({ v: [rm.v[0], r.v[0]] }, 0, 1)
+    test.info().annotations.push({ type: "measured", description: JSON.stringify({ worst, still, pub: rm.pub }) })
+    expect([worst, still], "under reduced motion: nothing travels, and the way is as it is with motion allowed at the instant of rest (no still way)").toEqual([0, 0])
+    expect(rm.pub, "the frame published the way, with no phase").toEqual({ path: way, k: null })
+  })
+
+  // (at the roll's framing every node a way leads to that the hand does not deal, its moves' landings, is off screen: measured,
+  // 11 of 11 on 16 Dec 2026, so this reads what the frame published, not pixels along a way; the header's NOT COVERED)
+  test("the roll's pulse: none to a node on the map the hand does not deal", async ({ page }) => {
+    const j = journey(page)
+    await rolling(j)
+    const s = await dealt(page)
+    const t = await target(page, [s.cur, ...s.opts], 20, true)
+    await restOn(page, j, t)
+    expect(await page.evaluate((i) => { const a = (window as W).__neural; return [a._hover ? a._hover.idx : null, (a.optionIdxs || []).includes(i), !!a._hover?.m] }, t.idx), "premise: a mouse rests on it, not dealt").toEqual([t.idx, false, true])
+    const r = await page.evaluate((i) => { const a = (window as W).__neural; a.draw(); return { lit: a._lastHoverLit, rp: a._lastRollPulse, pub: a._lastHoverPulse, way: a._hoverPath(a.currentPos, i) } }, t.idx)
+    test.info().annotations.push({ type: "measured", description: JSON.stringify({ node: t.id, way: r.way }) })
+    expect([r.lit, r.rp, r.pub], "nothing lit, no roll's pulse sent to it, no pulse published").toEqual([-1, -1, null])
   })
 
   test("the pulse under reduced motion: nothing travels; the way is drawn still, dashed", async ({ page }) => {

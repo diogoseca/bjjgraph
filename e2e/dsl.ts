@@ -176,6 +176,57 @@ export async function stepTechnique(page: Page, dir: 1 | -1 = 1, max = 16) {
   return to
 }
 
+/** A SETTINGS GROUP'S GLIDE MUST HAVE BEGUN BEFORE "STILL" CAN MEAN "AT REST" (NOTIF284, 16 Dec 2026). A press on a group glides the
+ *  panel there with one smooth `scrollTo` (settings-ui.src.js `jump`), and the glide's FIRST movement comes 98-134 ms after the press
+ *  (measured: three 42 ms frames, 1440x900, CPU throttle 1 and 6, 8 runs). A 150 ms stillness window is satisfied by a glide that
+ *  has not started yet, so 16-52 ms of slack was all that stood between it and a false "at rest"; on a runner at half speed
+ *  (e2e-full shard 3, 39.2 min against ~20) the window passed first, and notifications-tab.spec.ts:284 measured On with the panel
+ *  unmoved: "centre (995,4015) is OUTSIDE the 1440x900 viewport", 4015 being exactly where On sits at scrollTop 0. Not the app: its
+ *  glide starts and arrives (8 of 8), one panel element throughout, no redraw.
+ *  THE WAIT: while the app still holds a press (`_settingsHold`, which `jump` sets with the target `y` and a 900 ms lifetime), wait
+ *  until it has arrived (the spy's mark, or the panel within 2 px of `y`) or its own 900 ms have lapsed (a glide the player's wheel
+ *  interrupted; a hold left over from an earlier opening, which must never stall a later wait). No hold, nothing pending: an opening
+ *  (`openSettings(id)` sets scrollTop directly), a redraw, a wheel. Callers then wait for stillness as before; this only makes sure
+ *  the stillness they see is the glide's end and not its start.
+ *  ITS BLIND SPOTS, stated: a glide that starts more than 900 ms after its press still reads as at rest (the bound is the app's own
+ *  promise); a page that installs Playwright's clock and pauses it lapses no hold (none of the callers does). It reads an app
+ *  internal on purpose, and a rename of `_settingsHold` would quietly bring the 150 ms rule back: notifications-tab.spec.ts's
+ *  NOTIF284 test (a glide made to start 300 ms late) is red under that rename and under this wait removed (its header names them).
+ *  Used by `settingsAtRest()` below and by settings-tabs.spec.ts's own `settled()`. */
+export async function settingsGlideDone(page: Page) {
+  try {
+    await page.waitForFunction(() => {
+      const a = (window as any).__neural, h = a && a._settingsHold;
+      if (!h || h.arrived || Date.now() >= h.until) return true;
+      const p = a.modalCardRef && a.modalCardRef.current && a.modalCardRef.current.querySelector('[role="tabpanel"]');
+      return !p || Math.abs(p.scrollTop - h.y) <= 2;
+    }, null, { timeout: 5_000 });
+  } catch (e) {
+    const h = await page.evaluate(() => JSON.stringify((window as any).__neural?._settingsHold ?? null)).catch(() => "unreadable");
+    throw new Error(`a Settings group press neither arrived nor lapsed in 5 s (the hold: ${h}): ${(e as Error).message.split("\n")[0]}`);
+  }
+}
+
+/** A SLOW RUNNER'S LATE GLIDE, MADE CERTAIN (NOTIF284): pass as (or inside) `boot`'s `beforeNavigate`. The Settings panel's next
+ *  smooth `scrollTo` is held back by `window.__lateGlideMs` (a test arms it just before its press; one glide, then it disarms), and
+ *  each glide held is counted in `window.__lateGlides`, so a test asserts it held one and cannot pass on a build where nothing was
+ *  held (the panel renamed, the glide no longer a `scrollTo`). Only `#ng-stab-panel` is touched; every other scroll is the browser's. */
+export async function lateSettingsGlide(page: Page) {
+  await page.addInitScript(() => {
+    const w = window as any, own = Element.prototype.scrollTo;
+    w.__lateGlides = 0;
+    Element.prototype.scrollTo = function (this: Element, ...args: any[]) {
+      const ms = w.__lateGlideMs;
+      if (ms && (this as HTMLElement).id === "ng-stab-panel") {
+        w.__lateGlideMs = 0; w.__lateGlides++;
+        setTimeout(() => own.apply(this, args as any), ms);
+        return;
+      }
+      return own.apply(this, args as any);
+    } as typeof Element.prototype.scrollTo;
+  });
+}
+
 export class Journey {
   /** `opts.answerMode`: the answer mode a FILE of journeys was written under (v1.282.0, see `answerMode` below), written
    *  after every boot that reaches a ready app, the way the Settings row writes it. */
@@ -772,12 +823,15 @@ export class Journey {
   /** SETTINGS AT REST (SET1, v1.295.3). Settings is one page of groups: a press on a group GLIDES the panel to it, and the card
    *  itself enters with a 0.28 s fade that starts it 8 px low. A control measured before both have stopped is measured where no
    *  frame will leave it (the panel read a button at y=3,254 on a 900 px screen). This waits, as a player does, until the card's
-   *  entrance has finished and the panel's scroll has held still for 150 ms. Settings must be open: an absent panel is an error. */
+   *  entrance has finished, a group press's glide has arrived or lapsed (`settingsGlideDone`, NOTIF284: a glide that had not
+   *  started yet once passed the stillness window below), and the panel's scroll has held still for 150 ms. Settings must be
+   *  open: an absent panel is an error. */
   async settingsAtRest() {
     await this.page.waitForFunction(() => {
       const c = (window as any).__neural?.modalCardRef?.current as HTMLElement | undefined;
       return !!c && !!c.querySelector('[role="tabpanel"]') && c.getAnimations().every((a) => a.playState === "finished");
     }, null, { timeout: 10_000 });
+    await settingsGlideDone(this.page);
     await this.page.evaluate(() => new Promise<void>((res, rej) => {
       const p = (window as any).__neural.modalCardRef.current.querySelector('[role="tabpanel"]') as HTMLElement;
       const t0 = performance.now();
@@ -1107,17 +1161,53 @@ export class Journey {
   }
 
   /**
-   * THE BADGE LIVES IN THE DRAWER (v1.242.0, owner U46 b): the account menu opens from the badge at
-   * the drawer's foot, so a shut drawer is opened first, by its icon, the way a player does it.
+   * THE FOOT OF THE SIDEBAR (SIDE2, v1.409.0; the owner, 17 Dec 2026: "settings make no sense, it should go straight to
+   * settings, and the terms, privacy, stars, and feedback should be a final line under the user card"). The account menu is
+   * gone: the cog opens Settings on General, the badge opens it on Account, and the last line under the card carries
+   * Feedback, Terms, Privacy and GitHub (e2e/journeys/sidebar-foot.spec.ts). A shut drawer is opened first, by its icon, the
+   * way a player does it; on a view without the badge (Master the game, a deck) by the brand, the way back to the list,
+   * since the drawer icon sits under it then.
    */
-  async openAccountMenu(what = "the badge") {
-    if (!(await this.page.locator(".ngAcctChip").isVisible())) {
-      // shut: the drawer icon; shown on a view without the badge (Master the game, which holds the corridor since v1.287.0, a
-      // deck): the brand, the way back to the list, since the drawer icon sits under it then
-      if (await this.page.evaluate(() => !!(window as W).__neural.deckShown)) await this.clickByMouse(".ng-drawer-brand", "back to the drawer's list");
-      else await this.clickByMouse(".ng-logo", "the drawer icon");
-    }
-    await this.clickByMouse(".ngAcctChip", what);
+  async openFoot() {
+    if (await this.page.locator(".ngAcctChip").isVisible()) return;
+    if (await this.page.evaluate(() => !!(window as W).__neural.deckShown)) await this.clickByMouse(".ng-drawer-brand", "back to the drawer's list");
+    else await this.clickByMouse(".ng-logo", "the drawer icon");
+  }
+  /** Settings from the foot, by mouse: the cog (General), or the badge for "account" */
+  async openSettings(group?: "account", what?: string) {
+    await this.openFoot();
+    if (group === "account") await this.clickByMouse(".ngAcctChip", what || "the badge");
+    else await this.clickByMouse(".ng-you-cog", what || "the cog");
+  }
+  /** Settings' Account group from the badge, at rest (its controls take a press where they stand), by mouse */
+  async openAccount(what?: string) {
+    await this.openSettings("account", what);
+    await expect(this.page.locator('[data-settings-group="account"]'), "Settings' Account group is drawn").toBeVisible();
+    await this.settingsAtRest();
+  }
+  /** sign out as a player does since v1.409.0 (SIDE2): the badge, Settings' Account, its Sign out (the badge's menu until then) */
+  async signOut(what = "Sign out") {
+    await this.openAccount();
+    await this.clickByMouse('[data-settings-group="account"] [data-account="signout"]', what);
+  }
+  /** an item of the last line under the card, by mouse: Feedback, Terms or Privacy */
+  async pressLast(item: "feedback" | "terms" | "privacy", what?: string) {
+    await this.openFoot();
+    await this.clickByMouse(`[data-last="${item}"]`, what || item);
+  }
+  /**
+   * A MENU UP BESIDE THE OPEN DRAWER, for a claim about the press that closes one: "a press that closes a menu does only that"
+   * (`_pressAway`, read as `spent` in `attachInput`). The badge's menu played this part until v1.409.0 (SIDE2); the list picker
+   * is the one menu left that marks its outside press, so it opens here for the place stood on, anchored on the badge at the
+   * drawer's foot: it stands over the drawer, never over the map the claim presses. Its real openers (the seat's star, an item's
+   * "Move to…") are pinned by seat-star.spec.ts and lists-move.spec.ts.
+   */
+  async openListMenu() {
+    await this.page.evaluate(() => {
+      const a = (window as W).__neural
+      a.openListPicker((a.nodes[a.currentPos] || a.nodes[0]).id, "spec", document.querySelector(".ngAcctChip"))
+    })
+    await expect(this.page.locator("[data-list-picker]"), "premise: a list menu is up").toHaveCount(1)
   }
 
   /**

@@ -275,7 +275,7 @@ async function beltRow(c: Ctx, state: string) {
   await expect(c.page.locator("[data-belt-row]").first()).toHaveAttribute("data-belt-state", state, { timeout: 30_000 })
 }
 
-// ---- study decks (account-menu.spec.ts, practice-map-press.spec.ts) --------------------------------------------------------
+// ---- study decks (sidebar-foot.spec.ts, practice-map-press.spec.ts) --------------------------------------------------------
 /** A deck recall-proven in the record (`rec` 3: what Mastered lists), chosen from the manifest: `short`, the fewest cards
  *  (at least 3); `cold`, one whose cards have not been fetched yet. Returns its key. */
 const seedMastered = (c: Ctx, o: { short?: boolean; cold?: boolean } = {}) => c.page.evaluate(({ short, cold }) => {
@@ -286,11 +286,13 @@ const seedMastered = (c: Ctx, o: { short?: boolean; cold?: boolean } = {}) => c.
   a.rec = { [k]: 3 }; a.prep = { ...(a.prep || {}), [k]: 3 }
   return k as string
 }, o)
-/** the badge's menu › Mastered: the flash browser */
+/** the badge's Account › Mastered's Show them: the flash browser (the badge's menu › Mastered until v1.409.0, SIDE2) */
 async function mastered(c: Ctx) {
   await openDrawer(c)
   await tap(c, ".ngAcctChip", "the badge")
-  await tap(c, "[data-menu-mastered]", "Mastered")
+  await expect(c.page.locator('[data-settings-group="account"]'), "Settings is up on Account").toBeVisible({ timeout: 30_000 })
+  await c.j.settingsAtRest()
+  await tap(c, '[data-settings-group="account"] [data-account="mastered"]', "Mastered: Show them")
   await expect(c.page.locator(".ng-modal")).toBeVisible()
 }
 const MASTERED_ROW = '.ng-modal div[style*="cursor: pointer"]'

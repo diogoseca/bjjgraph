@@ -6,7 +6,7 @@
 // v1.253.0 (owner, U114 a, 2026-11-09: "retire those 2 components"): the article's ✕ and the shelf were the only writers of readerBook,
 // landMap and landFeedback, so those three are never read again either: a saved "off" can strand nobody. The article-away map view,
 // hiding the map and hiding the game's feedback went with them (his call).
-import { NG_METER, NG_METER_PAGE, ngMeterYM, ngMeterMonth, ngMeterSite, ngMeterRead, ngMeterAdd, ngMeterHalf, ngMeterCounts, ngMeterCards, ngMeterCardsLine } from "./meter.src.js";
+import { NG_METER, NG_METER_PAGE, ngMeterYM, ngMeterMonth, ngMeterSite, ngMeterRead, ngMeterAdd, ngMeterHalf, ngMeterCounts, ngMeterCards, ngMeterCardsLine, NG_WALL_SHOWN, NG_WALL_ACTION, NG_WALL_ACTIONS, NG_WALL_HOST, ngWallProps } from "./meter.src.js";
 // METER1: the session replay and autocapture skip any element carrying the app's no-capture class (`NG_NO_CAPTURE` in app.src.jsx,
 // the same string; the eager constant cannot reach this bundle), so the meter's count line and its wall's panel are never recorded.
 const NO_CAPTURE = "ph-no-capture";
@@ -131,6 +131,13 @@ function button(label, action, attrs = {}) {
   document.addEventListener("pointerdown", down, true);
   listen(node, "click", (event) => { event.stopPropagation(); if (!event.detail || node.contains(downOn)) action(event); });
   return node;
+}
+
+// WALL2: the self-host line at the foot of the app's wall (meter.src.js `NG_WALL_HOST`; the edge writes the same line on its own wall)
+function hostLine() {
+  const line = element("p", { class: "ng-wall-host" });
+  line.append(element("a", { href: NG_WALL_HOST.href, target: "_blank", rel: "noopener", "data-wall-host": "" }, NG_WALL_HOST.text));
+  return line;
 }
 
 export async function installReader(app) {
@@ -277,7 +284,7 @@ export async function installReader(app) {
   // the reward card on a phone, is the drawer's too), its toggle
   // (`.ng-logo` closes it itself), the reader and its index, a menu or a dialog and what opens one (`aria-haspopup`: the seat star,
   // whose list menu works beside an open drawer, STAR1), a notice's own controls (`role=status`/`alert`: the reward card's ✕, the
-  // account banner, the replay bar), the z ladder's deliberate screens (90-99: the modal, the account menu, the play sheet), and a
+  // account banner, the replay bar), the z ladder's deliberate screens (90-99: the modal, a list's menu, the play sheet; the account menu until v1.409.0), and a
   // press that closed a menu (`_pressAway`, as on the map: that press is the menu's). NOT WHILE THE DRAWER KEEPS (`_keepDrawer`,
   // the one predicate of every closer): Master the game (U258 a, owner 2026-12-07), a checkpoint and a session's deck (M1, PR
   // #513's independent reader, 7 Dec 2026), a list run (LAB ANSWER 9 a): its drawer stays, whatever is pressed outside it.
@@ -462,7 +469,7 @@ class Reader {
     this.root.dataset.readerReady = "false";
     if (this.contents) this.contents.hidden = true;
     this.place(this.mediaHome);
-    this.sections = []; this.mediaSlot = null; this.leadCells = 0;
+    this.sections = []; this.mediaSlot = null; this.leadCells = 0; this.wallAt = null;
     this.articleEl.replaceChildren(...(this.head.parentElement === this.articleEl ? [this.head] : []), element("p", { role: "status" }, "Loading the complete article…"));
     this.sync();
     // MORE2: with the page, never after it. A failed index is not the session's answer (the review's L2, Cobbler's ruling): the app
@@ -489,6 +496,7 @@ class Reader {
       this.render(...(this.last = [record.title, guide, guidePath, context, hub]));
       this.whole = this.metered?.wall ? null : path;
       this.root.dataset.readerReady = "true";
+      this.wallSeen();
       this.sync();
       // D-352: ready means laid out. A reference arrival's first layout moves the head (Study tools)
       // out of the game's header row; a frame later, a click aimed at "ready" hit the map instead.
@@ -531,7 +539,7 @@ class Reader {
       // a landing a played move reached: free, and free for the rest of the month (ruling 3)
       if (!chosen) { ngMeterAdd(store, month, site, "f"); st.free++; return null; }
       const used = s.p.filter(x => ngMeterCounts(a, x)).length;
-      if (used >= NG_METER.limit) { st.walled++; return { wall: 1, half, path }; }
+      if (used >= NG_METER.limit) { st.walled++; return { wall: 1, half, path, used }; }
       ngMeterAdd(store, month, site, "p"); st.counted++;
       return { used: used + 1 };
     } catch (e) { this.meterFault("decide", e); return null; }
@@ -542,6 +550,20 @@ class Reader {
     if (meterSaid) return;
     meterSaid = true;
     console.warn("[meter] fell open (" + where + "): the page is shown whole and nothing is counted", e || "");
+  }
+  // WALLEV1 (meter.src.js says what is sent, and why): once per open that shows a wall, after its render, so a re-render of the
+  // same open (a setting, a grade's card count, a late index) never sends again. The app's own wall (`metered.wall`) first, else
+  // the edge's in the article shown (`[data-allowance-wall]`, its numbers written on it). `wallAt` is this view's properties.
+  wallSeen() {
+    const m = this.metered, edge = !m?.wall && this.articleEl.querySelector("[data-allowance-wall]"), n = (v) => (/^\d+$/.test(v || "") ? +v : null);
+    this.wallAt = m?.wall ? ngWallProps("app", this.path, m.used, NG_METER.limit, this.app._auth())
+      : edge ? ngWallProps("page", this.path, n(edge.dataset.allowanceUsed), n(edge.dataset.allowanceLimit), this.app._auth()) : null;
+    if (this.wallAt) this.app.track(NG_WALL_SHOWN, this.wallAt);
+  }
+  // A press of a control on the wall, from the control's own handler (a press it ignores is not sent): `card` is the app's wall,
+  // or the tile that holds the edge's.
+  wallPress(card, action) {
+    if (this.wallAt && card && (card.matches("[data-meter-wall]") || card.querySelector("[data-allowance-wall]"))) this.app.track(NG_WALL_ACTION, { ...this.wallAt, action });
   }
   // The wall: the page's name, its opening paragraph, and one panel with one action. Every section goes (the article is the
   // allowance), the film stays in the game's home (it is not the article's: `mediaSlot` goes with the sections).
@@ -557,13 +579,13 @@ class Reader {
       element("p", {}, "New pages open again on " + day(1, { day: "numeric", month: "long" }) + ". Pages you've opened this month stay open, and so does every page whose questions are answered."));
     if (cards) panel.append(element("p", { class: "ng-meter-own", "data-meter-cards": cards.join("/") }, ngMeterCardsLine(cards)));
     // the game's input (`gameInput`): its press, its focus and its keys are play, never reading, and its keys stay its own
-    const act = this.meterAction = button(slot[0], slot[1], { "data-meter-action": NG_METER.action });
+    const act = this.meterAction = button(slot[0], () => { this.wallPress(wall, NG_WALL_ACTIONS[NG_METER.action]); slot[1](); }, { "data-meter-action": NG_METER.action });
     // its activation keys stay its own (the app reads Enter and Space as play); every other key, an answer's included, goes on
     listen(act, "keydown", event => { if (event.key === "Enter" || event.key === " ") event.stopPropagation(); });
     panel.append(act);
     if (lead) lead.className = "ng-meter-lead";
     wall.append(element("h2", { id: "ng-meter-title" }), element("div", { class: "ng-section-body" }, ""));
-    wall.lastChild.append(...(lead ? [lead] : []), panel);
+    wall.lastChild.append(...(lead ? [lead] : []), panel, hostLine());
     // built whole before a section goes, so a throw above (caught in `render`) leaves the article as it was
     for (const s of this.sections) this.tileSizer.unobserve(s.card);
     this.sections = []; this.mediaSlot = null; this.body.replaceChildren();
@@ -580,7 +602,7 @@ class Reader {
       if (this.metered !== m || this.path !== m.path || this.root.dataset.readerReady !== "true" || this.app.__ngDestroyed) return;
       try {
         // the same rule as the decision (`ngMeterCounts`): the page opens once its site adds nothing to the count
-        if (!ngMeterCounts(this.app, ngMeterSite(m.path))) { this.metered = null; this.whole = m.path; this.render(...this.last); this.sync(); this.layoutNow(); return; }
+        if (!ngMeterCounts(this.app, ngMeterSite(m.path))) { this.metered = this.wallAt = null; this.whole = m.path; this.render(...this.last); this.sync(); this.layoutNow(); return; }
         const cards = ngMeterCards(this.app, m.half), line = this.root.querySelector("[data-meter-cards]");
         if (cards && line) { line.dataset.meterCards = cards.join("/"); line.textContent = ngMeterCardsLine(cards); }
       } catch (e) { this.meterFault("unwall", e); }
@@ -857,9 +879,9 @@ class Reader {
       if (!type && n.nodeType === 1 && n.matches("[data-course-container]")) type = n.dataset.coursePlacement === "top" ? "overview" : "course";
       if (!type) type = heading ? "additional" : "overview";
       if (type === "prerequisites" && !position && /^\/(Submissions|Transitions)\//.test(path)) type = "setup";
-      // The template leaves a wikilink inside raw HTML, which Quartz never resolves: 36 published pages print the
-      // brackets. The name is what the tile needs until a content pass emits a real link.
-      if (type === "confused") n.innerHTML = n.innerHTML.replace(/\[\[.*?\|(.*?)]]/, "$1");
+      // LINK1 (v1.408.1): the "Often confused with" line arrives as a real link. The templates used to put a wikilink
+      // inside raw HTML, which Quartz never resolves, and a bracket-stripping patch here hid it in this tile only. The
+      // templates now write an anchor, and scripts/check_raw_wikilinks.py fails a build whose article text shows `[[`.
       const key = type === "additional" ? type + "-" + ordinal++ : type;
       title = type === "additional" ? heading.textContent.trim() : labels[type];
       if (!buckets.has(key)) buckets.set(key, { type, title, parts: [] });
@@ -948,9 +970,15 @@ class Reader {
       if (sourceHeading && group.parts.length === 1) sourceHeading.classList.add("ng-section-source-title");
       fragment.append(part.node); content.append(fragment);
     }
+    // WALL2 (ruling (a) on WALLEV1's finding 1): the tile that holds the edge's wall (site/allowance-edge.mjs, `[data-allowance-wall]`)
+    // is always shown, whatever its type's setting, and carries no ✕: a reader who once closed "How it works" met an empty, zero-height
+    // tile on a held page while the wall was reported seen. The setting is never rewritten (storage only adds), so every other page
+    // of that type stays closed as the reader chose. `walled` is read by `shown`, the one answer for a tile's look.
+    const walled = !!content.querySelector("[data-allowance-wall]");
+    if (walled) toggle.remove();
     if (!group.more) { card.setAttribute("aria-labelledby", heading.id); card.append(heading); }
     card.append(content);
-    this.sections.splice(at, 0, { ...group, id, card, body: content, toggle, control });
+    this.sections.splice(at, 0, { ...group, id, card, body: content, toggle, control, walled });
     this.tileSizer.observe(card);
     return card;
   }
@@ -980,7 +1008,7 @@ class Reader {
     let focus;
     for (const s of [...this.gameSections, ...this.sections]) {
       const body = s.part ? this.partEl(s.part) : s.body;
-      const shown = s.part ? this.on(s.part) : sectionShown(this.app, s.type), focused = !shown && (body?.contains(document.activeElement) || !s.part && s.card.dataset.collapsed !== "true" && s.card.contains(document.activeElement));
+      const shown = this.shown(s), focused = !shown && (body?.contains(document.activeElement) || !s.part && s.card.dataset.collapsed !== "true" && s.card.contains(document.activeElement));
       if (s.type === "videos" && !shown && !body.hidden) this.app.pauseLandFilm();
       // A game part's label, row and aria, and the Video row, read paintPart's one answer (an open part shows itself and its own ✕;
       // only a closed one, or one taken away with its landing, leaves its label). A tile's own look keeps its preference.
@@ -1007,6 +1035,8 @@ class Reader {
 
   link(event) {
     const link = event.target.closest("a[href]");
+    // WALLEV1: only while a wall is up. WALL2: the self-host line is its own action, never also "link"
+    if (link && this.wallAt) this.wallPress(link.closest(".ng-section-card"), link.hasAttribute("data-wall-host") ? NG_WALL_ACTIONS.host : "link");
     // Quartz's global handler ignores defaultPrevented. Stop propagation even for
     // modified clicks, while leaving the browser's new-tab behavior untouched.
     event.stopPropagation();
@@ -1024,7 +1054,7 @@ class Reader {
       // index row reopens it before going there. (BGCLOSE, v1.294.0: a card or film "the background tap took away" was
       // brought back here too, v1.253.0; a press on the map closes the whole page now, the index with it, so there is
       // no such card to bring back and that branch is gone.)
-      if (section && this.root.hasAttribute("data-indexed") && !(section.part ? this.on(section.part) : sectionShown(this.app, section.type))) {
+      if (section && this.root.hasAttribute("data-indexed") && !this.shown(section)) {
         if (section.part) this.toggle(section.part); else this.toggleSection(section.type, true);
         this.layoutNow();
       }
@@ -1149,7 +1179,7 @@ class Reader {
     // SET1: Settings opens on the group that holds this part's switch: the moves and the question card are the roll's, every
     // section (the video too) is the article's.
     line.append(element("b", {}, title), " hidden. You can show it again in ",
-      button("Settings", () => { a._settingsAim = key; a.openSettings(part ? "rolling" : "reading"); }, { "data-hidesec-settings": key, "aria-label": "Open Settings at " + title }), ".");
+      button("Settings", () => { a._settingsAim = key; a.openSettings(part ? "rolling" : "reading", "reader"); }, { "data-hidesec-settings": key, "aria-label": "Open Settings at " + title }), ".");
     const undo = button("Undo", () => this.undoNotice(key), { "data-hidesec-undo": key, "aria-label": "Undo: show " + title + " again" });
     box.append(line, undo);
     const n = { key, home, box, hold: {} };
@@ -1248,7 +1278,9 @@ class Reader {
   // label, the index row, aria-expanded and the Hide/Show text all read it, and every layout pass paints it, so none can go stale
   // when the landing's state moves without a sync (a commit). (BGCLOSE, v1.294.0: "or taken away with this landing by a
   // background tap" was its second clause, `_landAway`; a press on the map closes the whole page now, so the clause is gone.)
-  partClosed(s) { return !(s.part ? this.on(s.part) : sectionShown(this.app, s.type)); }
+  partClosed(s) { return !this.shown(s); }
+  // A tile's or a part's look: its preference, but a tile that holds the edge's wall always shows (WALL2, `tile`).
+  shown(s) { return s.part ? this.on(s.part) : s.walled || sectionShown(this.app, s.type); }
   paintPart(s) {
     const closed = this.partClosed(s);
     s.row?.setAttribute("data-collapsed", String(closed));
@@ -1548,17 +1580,22 @@ class Reader {
       const phoneCatch = !reference && a._phoneCatch();
       a.wrapRef.current.toggleAttribute("data-phone-catch", phoneCatch);
       const top = chrome ? chrome.headBottom : ownTop;
-      // U9 b (owner, 2026-10-21): the index sits on the LEFT, 24px inside the free area (the inset it had on the right).
-      const lead = free.left + 24;
+      // TOCR1 (owner, 2026-12-17: "move the toc right pls"): the index sits on the RIGHT, 24px inside the free area's right edge,
+      // which is the window's (the drawer docks left). WAS U9 b (owner, 2026-10-21): on the LEFT, 24px inside the free area, "the
+      // inset it had on the right". The grid's two margins stay equal (`indexEdge`, below), so the index stands in the right one,
+      // 12px clear of the grid, exactly as it stood in the left one; nothing else on the page moves. Where the index does not fit
+      // (`fits`: under 1,350px of free width, or 500px of height) it stays hidden, as it was on the left.
       const tocWidth = toc ? parseFloat(getComputedStyle(toc).width) : 200;
+      const lead = free.left + free.width - 24 - tocWidth;
       // U97 b (owner, 2026-11-06): the index shows only from about 1,350px of free width. With it the grid is 472px narrower,
       // and a line stops reading well: 45 characters is the floor, measured at 1,346 on five real pages (32 at 1,152). Below
       // this the grid is 902px, so the seam is 24px, not the 222 it was at 1,152.
       const fits = H > 500 && free.width >= 1350;
-      // Where the index fits, the Moves tray (which sits beside its rows, D-338) starts 12px past it
-      // and stays centred on the column. Decided by the fit, not by readiness, so a loading article
-      // never re-centres the hand.
-      const indexEdge = fits ? lead + tocWidth + 12 : null;
+      // Where the index fits, the Moves tray (which sits beside its rows, D-338) starts 12px past
+      // the index's width from the free area's left edge (its 24px inset, its width, its 12px clearance) and stays centred on the
+      // column, so the grid ends the same 12px short of the index on the right (TOCR1). Decided by the fit, not by readiness, so a
+      // loading article never re-centres the hand.
+      const indexEdge = fits ? free.left + 36 + tocWidth : null;
       // Grow only the article's inner grid, leaving the native column, hand and index homes alone.
       // The left index still has its 12px clearance; phone gutters leave the glow visible.
       // Owner (2026-11-01, replacing U55 b's run to the right edge): the choices row "should always have the same
@@ -1639,19 +1676,33 @@ class Reader {
       if (toc) {
         toc.hidden = root.dataset.readerReady !== "true" || !fits;
         root.toggleAttribute("data-indexed", !toc.hidden);
-        // UXLAB #88 (owner, 2026-12-04: "TOC fits between search and play"): the index is a band of the map's left column, 12px under
-        // the lowest control at its top (the sidebar button and search, `.ng-logo`/`.ng-search`) and 12px over the highest at its foot
-        // (`[data-map-foot]`: the map's own controls in that corner join by carrying the attribute, and call `_reader.layout()` when
-        // they show or hide). Only a control that is painted and stands over the index's x-range counts; with none, the band runs
-        // from the reader's own top to the article's end, as before. The rows scroll inside the band (reading.css: no scrollbar,
+        // UXLAB #88 (owner, 2026-12-04: "TOC fits between search and play"): the index is a band, 12px under the lowest control at the
+        // top of the map's left column (the sidebar button and search, `.ng-logo`/`.ng-search`) and 12px over the highest at its foot
+        // (`[data-map-foot]`: the map's own controls in a corner join by carrying the attribute, and call `_reader.layout()` when they
+        // show, hide or move). TOCR1 (2026-12-17): on the RIGHT it keeps that top ("the same top"): the drawer button and search are
+        // read wherever the index stands, when painted (the drawer, open, hides both, and the band then starts at the reader's own
+        // top, as it did on the left beside the open drawer). Its foot is the right corner's control: the legend (`.ng-legend`: the
+        // win bar, and its key's place, its box kept whether either shows or not), which steps up over a share cue (updateUiShift,
+        // its one writer, which asks for this layout through `_layoutLandHorizontal` before it steps the legend; the layout runs on
+        // the next animation frame, so it reads the step: an explicit call after the step changed nothing, TOCR1's mutant M5).
+        // Only a foot control that is painted and stands over the index's x-range counts (the bottom-left player no longer does);
+        // with none, the band runs from its top to the reader's end. The rows scroll inside the band (reading.css: no scrollbar,
         // a fade at an edge only while there is more that way, `indexFade`). THE ONE WRITER of the index's inline geometry is this
         // block: the lab's mock-up fought it from outside every 600ms and the index jumped each second.
-        const column = (selector, edge, gap) => [...a.wrapRef.current.querySelectorAll(selector)].flatMap(el => {
+        // A control TOLD to step aside (`data-crowd`, the map's player) is gone from the column at once: its `visibility` turns
+        // hidden only 0.2 s later (helmet.html's fade), so the pass its toggle asks for still saw it and a later pass moved the
+        // band, a write in a settled page (SIDE2, v1.409.0: reading-media-placement.spec.ts at 390, "without … resize loops",
+        // once the reader's pass asks the player; mutant index-crowd). `data-yield` keeps its seam, as it is meant to.
+        const column = (selector, edge, gap, any) => [...a.wrapRef.current.querySelectorAll(selector)].flatMap(el => {
           const r = rect(el);
-          return r.height && r.right > lead && r.left < lead + tocWidth && getComputedStyle(el).visibility != "hidden" ? [r[edge] + gap] : [];
+          return r.height && (any || r.right > lead && r.left < lead + tocWidth) && getComputedStyle(el).visibility != "hidden" && !el.hasAttribute("data-crowd") ? [r[edge] + gap] : [];
         });
-        const bandTop = Math.max(top, ...column(".ng-logo,.ng-search", "bottom", 12)), bandEnd = Math.min(end, ...column("[data-map-foot]", "top", -12));
+        const bandTop = Math.max(top, ...column(".ng-logo,.ng-search", "bottom", 12, 1)), bandEnd = Math.min(end, ...column("[data-map-foot]", "top", -12));
         for (const [key, value] of Object.entries({ left: lead, right: "auto", top: bandTop, "max-height": Math.max(44, bandEnd - bandTop) })) style(toc, key, value);
+        // TOCR1: the reward notice (challenge-feedback.css: 4.8s, the top right corner, z 14) would stand over the index's heading and
+        // first rows, so while the index shows the notice steps left of it, its right edge on the grid's (the index's 12px clearance).
+        // The notice reads `--toc-clear` from the host it is appended to; hidden, the index clears it and the notice keeps its 20px.
+        style(a.__ngRoot || document.body, "--toc-clear", toc.hidden ? "" : free.left + free.width - lead + 12);
         this.indexFade();
       }
       root.toggleAttribute("data-reference", reference);
@@ -1891,6 +1942,10 @@ class Reader {
       if (hold <= 0) card?.removeAttribute("data-reader-pending");
       for (const [el] of this.gameHomes) if (!el.isConnected) { this.resize.unobserve(el); this.gameHomes.delete(el); }
       this.syncIndex();
+      // the map's player asks, in this pass, whether the card or its arrows now take his corner (SIDE2, v1.409.0): the pass that
+      // places them decides, not the map's next frame (card-section.spec.ts at 1024x768; mutant crowd-reader). A change there asks
+      // for one more pass (`layout()`, a frame later), which finds it settled.
+      a._paintMapYou?.();
     } finally {
       if (this.placeTop > root.scrollTop) root.scrollTop = this.placeTop;
       // After the clamp's restore, and it is the new place at once: the pane slides open over many
@@ -1936,6 +1991,7 @@ class Reader {
     this.place(this.mediaOrigin); this.restoreGame();
     this.abort?.abort(); this.resize.disconnect(); this.tileSizer.disconnect(); this.root.remove(); this.contents?.remove();
     this.app._readerTocEl = null;
+    (this.app.__ngRoot || document.body).style.removeProperty("--toc-clear");   // TOCR1: the reward notice back in its corner
     document.removeEventListener("pointerup", this.selectionEnd);
     this.app.wrapRef.current?.classList.remove("ng-reader-dormant", "ng-reader-no-map", "ng-reader-no-feedback");
     this.app.__ngRoot?.classList.remove("ng-reader-no-feedback");

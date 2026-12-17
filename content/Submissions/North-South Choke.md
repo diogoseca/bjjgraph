@@ -118,7 +118,7 @@ description: "Master North-South Choke in BJJ. Complete guide with setup from to
 </div>
 
 <aside class="entity-relations">
-<p class="often-confused-with"><em>Often confused with</em> <strong>[[Positions/North-South|North-South]]</strong> — North-South is the control POSITION, not the choke finished from it</p>
+<p class="often-confused-with"><em>Often confused with</em> <strong><a href="/Positions/North-South">North-South</a></strong> — North-South is the control POSITION, not the choke finished from it</p>
 </aside>
 <section id="overview" class="content-section">
 

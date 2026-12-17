@@ -249,10 +249,9 @@ async function flip(page: Page, touch: boolean) {
   await press(page, ".ng-logo", "the drawer icon", touch)
   await expect(page.locator(".ngAcctChip .ng-you-av")).toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })
   expect((await youState(page)).number, "gi: the unit's gi number").toBe(gi)
-  // Settings over the open drawer: the badge, Settings, Rolling, No-gi, each pressed as a player does
-  await press(page, ".ngAcctChip", "the badge", touch)
-  await expect(page.locator("[data-menu-settings]")).toBeVisible()
-  await press(page, "[data-menu-settings]", "Settings, from the badge", touch)
+  // Settings over the open drawer: the cog (v1.409.0; the badge and its Settings row until then), Rolling, No-gi, each pressed as a player does
+  await expect(page.locator(".ng-you-cog")).toBeVisible()
+  await press(page, ".ng-you-cog", "Settings, from the cog", touch)
   await expect(page.locator('[data-settings-tab="rolling"]'), "the lazy Settings UI has loaded").toBeVisible()
   await press(page, '[data-settings-tab="rolling"]', "the Rolling tab", touch)
   await expect(page.locator("[data-settings-gi]")).toBeVisible()

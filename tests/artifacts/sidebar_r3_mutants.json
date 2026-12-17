@@ -24,7 +24,8 @@
     "b": "if (first) first.focus",
     "spec": "journeys/sidebar\\.spec",
     "grep": "a finger opens the badge",
-    "claim": "a touch never moves focus"
+    "claim": "a touch never moves focus",
+    "retired": "v1.409.0 (SIDE2): its anchor went with the badge's menu (`openAccountMenu`). The claim it guarded, a touch never leaves a focus ring on the badge, is sidebar.spec.ts's N3 still, and its mutant now is foot-focus (tests/artifacts/neural_app_mutants.mjs: `_footPress` keeping the opener after a tap)."
   },
   {
     "name": "n4-revealed-queue-replaced",
@@ -51,7 +52,8 @@
     "b": "m.appendChild(row(\"data-menu-settings\", \"Settings\", () => this.openSettings())); if (this.user) m.appendChild(row(\"data-menu-account\", \"Account preferences\", () => this.openSettings(\"notifications\")));",
     "spec": "journeys/account-menu\\.spec",
     "grep": "signed in with legacy progress",
-    "claim": "U60 b: only Settings remains"
+    "claim": "U60 b: only Settings remains",
+    "retired": "v1.409.0 (SIDE2): the badge's menu is gone, and with it this patch's anchor (`renderAccountMenu`) and its spec (account-menu.spec.ts, now sidebar-foot.spec.ts). The rule it guarded stands where the rows went: Settings' Account and the foot's last line (sidebar-foot.spec.ts's checklist)."
   },
   {
     "name": "u60-notifications-lost",
@@ -123,7 +125,8 @@
     "b": "small.append(sb(\"data-menu-request\", \"Request a technique\", () => this.openFeedback()), sb(\"data-menu-terms\", \"Terms\", () => this.openLegal(\"terms\")),",
     "spec": "journeys/account-menu\\.spec",
     "grep": "signed out: a short menu",
-    "claim": "U67 a: no separate technique row"
+    "claim": "U67 a: no separate technique row",
+    "retired": "v1.409.0 (SIDE2): the badge's menu is gone, and with it this patch's anchor (`renderAccountMenu`) and its spec (account-menu.spec.ts, now sidebar-foot.spec.ts). The rule it guarded stands where the rows went: Settings' Account and the foot's last line (sidebar-foot.spec.ts's checklist)."
   },
   {
     "name": "u61-about-restored",
@@ -132,6 +135,7 @@
     "b": "m.appendChild(row(\"data-menu-settings\", \"Settings\", () => this.openSettings())); m.appendChild(row(\"data-menu-about\", \"About\", () => {}));",
     "spec": "journeys/account-menu\\.spec",
     "grep": "signed out: a short menu",
-    "claim": "U61 c: About stays absent"
+    "claim": "U61 c: About stays absent",
+    "retired": "v1.409.0 (SIDE2): the badge's menu is gone, and with it this patch's anchor (`renderAccountMenu`) and its spec (account-menu.spec.ts, now sidebar-foot.spec.ts). The rule it guarded stands where the rows went: Settings' Account and the foot's last line (sidebar-foot.spec.ts's checklist)."
   }
 ]

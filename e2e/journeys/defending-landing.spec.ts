@@ -480,8 +480,7 @@ for (const width of [390, 1440]) test.describe(`catch drawer ${width}`, () => {
       'the drawer owns the catch pause').toEqual({ paused: true, owned: true })
     await j.advance(2000)
     expect(await page.evaluate(() => (window as any).__neural.__catchTimerFired), 'the roll timer is held while the drawer is open').toBe(false)
-    await j.openAccountMenu('the catch badge')
-    await j.clickByMouse('[data-menu-settings]', 'Settings during the catch')
+    await j.openSettings(undefined, 'Settings during the catch, by the cog')
     await expect(page.locator('#ng-stab-rolling')).toBeVisible()
     const backdrop = { x: width - 4, y: 4 }
     if (width === 390) {

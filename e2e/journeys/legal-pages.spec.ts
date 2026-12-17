@@ -19,7 +19,7 @@ import { journey, type Journey } from "../dsl"
  *   3. Closing the box on arrival starts the game as the home page does (a hand is dealt), the address moves on, and Back brings the box
  *      back on /privacy.
  *   4. A link to a section (/privacy#your-rights) opens the box extended, with that section's heading drawn inside it.
- *   5. From the account menu during a roll, the box opens in place over the paused game, the address does not change, and when it closes
+ *   5. From the sidebar's last line during a roll (the account menu until v1.409.0, SIDE2), the box opens in place over the paused game, the address does not change, and when it closes
  *      the roll is exactly where it was: same node, same hand, same pause, same clock readings within a tick (nothing archived or
  *      discarded).
  *   6. From Settings reached through a hidden section's message (drawer shut), the box changes nothing about the roll either, its pause
@@ -207,16 +207,16 @@ for (const vp of VIEWPORTS) {
       expect(new URL(page.url()).pathname, "on its own address").toBe("/privacy")
     })
 
-    test(`from the menu during a roll the box opens in place, and the roll is exactly where it was when it closes (${vp.width}x${vp.height})`, async ({ page }) => {
+    test(`from the sidebar's last line during a roll the box opens in place, and the roll is exactly where it was when it closes (${vp.width}x${vp.height})`, async ({ page }) => {
       const j = journey(page)
       await j.boot("/"); await j.land("Mount Top")
       const beats0 = (await j.beats()).length
-      for (const [sel, kind] of [["[data-menu-privacy]", "privacy"], ["[data-menu-terms]", "terms"]]) {
-        await j.openAccountMenu()
+      for (const [sel, kind] of [['[data-last="privacy"]', "privacy"], ['[data-last="terms"]', "terms"]]) {
+        await j.openFoot()
         const before = await roll(page)
         expect(before.pos, "premise: a roll is standing somewhere").not.toBeNull()
         await press(page, j, sel, vp.touch, sel)
-        await expectPageBox(page, "/" + kind, `${kind} from the menu`)
+        await expectPageBox(page, "/" + kind, `${kind} from the last line`)
         expect(new URL(page.url()).pathname, `${kind}: the address does not change`).toBe(before.path)
         await j.advance(3000)
         await press(page, j, "[data-legal-close]", vp.touch, "the ✕")

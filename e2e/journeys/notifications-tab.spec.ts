@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
-import { journey } from "../dsl";
+import { journey, lateSettingsGlide } from "../dsl";
 import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-auth-sdk";
 
 /**
@@ -23,9 +23,11 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  *  3. Signed out (DIGEST2, the orchestrator's correction of his own brief): no tab either. The guest's
  *     line, "Sign in … to turn it on", would send them to sign in for a switch that is not there; a link
  *     to the tab opens the first one. The tab shows for exactly one case: an account with it stored on.
- *  4. Flipped (the constant true, served by rewriting the built bundle): v1.259.1's Settings. Seven
- *     tabs for a signed-in player with the setting off, the row without the not-sent sentence, and On
+ *  4. Flipped (the constant true, served by rewriting the built bundle): v1.259.1's Settings. Eight
+ *     tabs (Account, second, since v1.409.0, SIDE2) for a signed-in player with the setting off, the row without the not-sent sentence, and On
  *     stores true. The rewrite must match exactly once, or the test fails naming it.
+ *  5. NOTIF284: the flipped case again with the Email press's glide held back 300 ms (a slow runner's late start, made certain):
+ *     `j.settingsAtRest()` waits for the press's glide, and On is pressed where it rests (its mutants are above the test).
  *
  * The same rules over the real app and Settings code, without a browser, are in
  * tests/settings_presentation.test.mjs (the U139 a and "flipped" tests), including a check that the
@@ -110,11 +112,10 @@ async function bootSignedIn(page: Page, id: string, cloudSetting?: boolean, befo
   return j;
 }
 
-/** Settings the way a player opens it: the badge, then its Settings row, by mouse. Settings is a
+/** Settings the way a player opens it: the cog at the sidebar's foot, by mouse (SIDE2, v1.409.0; the badge's menu until then). Settings is a
  *  deferred chunk, so nothing is read until its tab row is drawn. */
-async function openSettingsFromMenu(page: Page, j: ReturnType<typeof journey>, badge = "the signed-in badge") {
-  await j.openAccountMenu(badge);
-  await j.clickByMouse("[data-menu-settings]", "Settings");
+async function openSettingsFromMenu(page: Page, j: ReturnType<typeof journey>, what = "the cog") {
+  await j.openSettings(undefined, what);
   await expect(page.locator('[role="tablist"][data-settings-tabs]')).toBeVisible();
 }
 
@@ -155,21 +156,21 @@ test("U139 a: signed in with the email off, Settings has no Notifications tab an
   expect(await stored(page), "a fresh account has never stored the switch").toEqual({ value: undefined, at: undefined });
   await openSettingsFromMenu(page, j);
 
-  expect(await tabIds(page), "six groups: Email is not drawn").toEqual(["app", "flashcards", "rolling", "reading", "modifiers", "shortcuts"]);
+  expect(await tabIds(page), "seven groups: Email is not drawn").toEqual(["app", "account", "flashcards", "rolling", "reading", "modifiers", "shortcuts"]);
   await expect(page.locator("#ng-stab-notifications")).toHaveCount(0);
   await expect(page.locator(ROW)).toHaveCount(0);
   // every drawn group, pressed by mouse: none of them carries the switch
-  for (const t of ["flashcards", "rolling", "reading", "modifiers", "shortcuts", "app"]) {
+  for (const t of ["account", "flashcards", "rolling", "reading", "modifiers", "shortcuts", "app"]) {
     await j.clickByMouse(`#ng-stab-${t}`, t);
     expect(await selected(page)).toBe(t);
     await expect(page.locator(ROW), t).toHaveCount(0);
   }
-  // the arrow keys walk the six drawn groups: Your odds → Keyboard, never the hidden one
+  // the arrow keys walk the seven drawn groups: Your odds → Keyboard, never the hidden one
   await j.clickByMouse("#ng-stab-modifiers", "Modifiers");
   await page.keyboard.press("ArrowRight");
   expect(await selected(page), "ArrowRight from Modifiers skips the hidden tab").toBe("shortcuts");
   await page.keyboard.press("ArrowRight");
-  expect(await selected(page), "and wraps over six").toBe("app");
+  expect(await selected(page), "and wraps over seven").toBe("app");
   await closeSettings(page);
 
   // a link to the hidden tab opens the first tab, with its own panel
@@ -193,7 +194,7 @@ test("U139 a: an account with the email stored on keeps the tab and row to turn 
   const before = await stored(page);
   await openSettingsFromMenu(page, j);
 
-  expect(await tabIds(page), "seven groups while it is stored on").toEqual(["app", "flashcards", "rolling", "reading", "modifiers", "notifications", "shortcuts"]);
+  expect(await tabIds(page), "eight groups while it is stored on").toEqual(["app", "account", "flashcards", "rolling", "reading", "modifiers", "notifications", "shortcuts"]);
   // one page (SET1): the row is drawn, in the Email group and nowhere else
   await expect(page.locator(`[data-settings-group="notifications"] ${ROW}`), "the switch is in the Email group").toHaveCount(1);
   await expect(page.locator(ROW)).toHaveCount(1);
@@ -213,7 +214,7 @@ test("U139 a: an account with the email stored on keeps the tab and row to turn 
   await closeSettings(page);
 
   await openSettingsFromMenu(page, j);
-  expect(await tabIds(page), "reopened: the tab is gone").toEqual(["app", "flashcards", "rolling", "reading", "modifiers", "shortcuts"]);
+  expect(await tabIds(page), "reopened: the tab is gone").toEqual(["app", "account", "flashcards", "rolling", "reading", "modifiers", "shortcuts"]);
   await expect(page.locator(ROW)).toHaveCount(0);
 });
 
@@ -223,7 +224,7 @@ test.describe("at 390, by touch", () => {
   test("U139 a: a phone with the email stored on taps Notifications and Off; the next opening has no tab", async ({ page }) => {
     const j = await bootSignedIn(page, "digest-on-phone", true);
     await openSettingsFromMenu(page, j);
-    expect(await tabIds(page)).toEqual(["app", "flashcards", "rolling", "reading", "modifiers", "notifications", "shortcuts"]);
+    expect(await tabIds(page)).toEqual(["app", "account", "flashcards", "rolling", "reading", "modifiers", "notifications", "shortcuts"]);
     await bringChip(page, "notifications");
     await tap(page, "#ng-stab-notifications", "the Email chip", '[role="tablist"][data-settings-tabs]');
     await expect.poll(() => selected(page)).toBe("notifications");
@@ -236,13 +237,13 @@ test.describe("at 390, by touch", () => {
     await expect(page.locator(ROW)).toBeVisible();
     await closeSettings(page);
     await openSettingsFromMenu(page, j);
-    expect(await tabIds(page), "reopened on the phone: no tab").toEqual(["app", "flashcards", "rolling", "reading", "modifiers", "shortcuts"]);
+    expect(await tabIds(page), "reopened on the phone: no tab").toEqual(["app", "account", "flashcards", "rolling", "reading", "modifiers", "shortcuts"]);
   });
 
-  test("U139 a: a phone signed in with the email off sees six groups and no switch", async ({ page }) => {
+  test("U139 a: a phone signed in with the email off sees seven groups and no switch", async ({ page }) => {
     const j = await bootSignedIn(page, "digest-off-phone");
     await openSettingsFromMenu(page, j);
-    expect(await tabIds(page)).toEqual(["app", "flashcards", "rolling", "reading", "modifiers", "shortcuts"]);
+    expect(await tabIds(page)).toEqual(["app", "account", "flashcards", "rolling", "reading", "modifiers", "shortcuts"]);
     await bringChip(page, "modifiers");
     await tap(page, "#ng-stab-modifiers", "the Your odds chip", '[role="tablist"][data-settings-tabs]');
     await expect.poll(() => selected(page)).toBe("modifiers");
@@ -254,10 +255,10 @@ test("U139 a: a guest has no Notifications tab, and a link to it opens the first
   const j = journey(page);
   await j.boot("/");
   await j.land("Mount Top");
-  await openSettingsFromMenu(page, j, "the guest badge");
-  expect(await tabIds(page), "a guest sees six groups while the email is not live").toEqual(["app", "flashcards", "rolling", "reading", "modifiers", "shortcuts"]);
+  await openSettingsFromMenu(page, j, "the guest's cog");
+  expect(await tabIds(page), "a guest sees seven groups while the email is not live").toEqual(["app", "account", "flashcards", "rolling", "reading", "modifiers", "shortcuts"]);
   await expect(page.locator("#ng-stab-notifications")).toHaveCount(0);
-  // the arrow keys walk the six drawn groups
+  // the arrow keys walk the seven drawn groups
   await j.clickByMouse("#ng-stab-modifiers", "Modifiers");
   await page.keyboard.press("ArrowRight");
   expect(await selected(page), "ArrowRight from Modifiers skips the hidden tab").toBe("shortcuts");
@@ -276,29 +277,31 @@ test("U139 a: a guest whose device stored the switch on gets no tab either", asy
   await j.boot("/", { initialState: { v: 2, settings: { emailDigest: true }, settingsAt: {} } });
   await j.land("Mount Top");
   expect((await stored(page)).value, "this device stored it on").toBe(true);
-  await openSettingsFromMenu(page, j, "the guest badge");
-  expect(await tabIds(page), "still six groups: only an account sees the switch").toEqual(["app", "flashcards", "rolling", "reading", "modifiers", "shortcuts"]);
+  await openSettingsFromMenu(page, j, "the guest's cog");
+  expect(await tabIds(page), "still seven groups: only an account sees the switch").toEqual(["app", "account", "flashcards", "rolling", "reading", "modifiers", "shortcuts"]);
   expect((await stored(page)).value, "and nothing stored changes").toBe(true);
 });
 
-test("flipped: with NG_DIGEST_LIVE true, a signed-in player's Settings are v1.259.1's", async ({ page }) => {
-  // Serve this build's own bundle with the one constant flipped. The pattern is the minified
-  // `NG_DIGEST_LIVE = false` that follows the tab list; it must match exactly once, or this test is
-  // about the shipped constant and would pass on nothing.
-  const swaps: number[] = [];
-  const j = await bootSignedIn(page, "digest-live-user", undefined, async (p) => {
-    await p.route(/\/app\/neural\.js(?:\?|$)/, async (route) => {
-      const res = await route.fetch();
-      const body = await res.text();
-      const re = /(\["shortcuts","Keyboard"\]\],)([\w$]+)=!1([,;])/g;
-      const n = (body.match(re) || []).length;
-      swaps.push(n);
-      await route.fulfill({ response: res, body: n === 1 ? body.replace(re, "$1$2=!0$3") : body });
-    });
+/** Serve this build's own bundle with the one constant flipped. The pattern is the minified `NG_DIGEST_LIVE = false` that follows
+ *  the tab list; it must match exactly once (each serving's count is pushed to `swaps`, and the tests assert [1]), or a test is about
+ *  the shipped constant and would pass on nothing. */
+async function serveDigestLive(p: Page, swaps: number[]) {
+  await p.route(/\/app\/neural\.js(?:\?|$)/, async (route) => {
+    const res = await route.fetch();
+    const body = await res.text();
+    const re = /(\["shortcuts","Keyboard"\]\],)([\w$]+)=!1([,;])/g;
+    const n = (body.match(re) || []).length;
+    swaps.push(n);
+    await route.fulfill({ response: res, body: n === 1 ? body.replace(re, "$1$2=!0$3") : body });
   });
+}
+
+test("flipped: with NG_DIGEST_LIVE true, a signed-in player's Settings are v1.259.1's", async ({ page }) => {
+  const swaps: number[] = [];
+  const j = await bootSignedIn(page, "digest-live-user", undefined, (p) => serveDigestLive(p, swaps));
   expect(swaps, "the bundle was served once, with the constant flipped exactly once").toEqual([1]);
   await openSettingsFromMenu(page, j);
-  expect(await tabIds(page), "seven groups, setting off").toEqual(["app", "flashcards", "rolling", "reading", "modifiers", "notifications", "shortcuts"]);
+  expect(await tabIds(page), "eight groups, setting off").toEqual(["app", "account", "flashcards", "rolling", "reading", "modifiers", "notifications", "shortcuts"]);
   await j.clickByMouse("#ng-stab-notifications", "Notifications");
   await j.settingsAtRest();
   await expect(page.locator(ROW)).toBeVisible();
@@ -307,4 +310,30 @@ test("flipped: with NG_DIGEST_LIVE true, a signed-in player's Settings are v1.25
   await expect(page.locator(ON)).toHaveText("On");
   await j.clickByMouse(ON, "On");
   expect((await stored(page)).value, "On stores true under the key the worker reads").toBe(true);
+});
+
+// NOTIF284 (16 Dec 2026): the test above went red once on e2e-full's slow shard 3 (39.2 min against ~20): "On is reachable by mouse
+// where it sits: centre (995,4015) is OUTSIDE the 1440x900 viewport". The Email press's glide had not started when
+// `j.settingsAtRest()`'s 150 ms stillness window passed (its first movement comes 98-134 ms after the press here), and 4015 is where
+// On sits with the panel unmoved. The app was right (it glides and arrives); the wait now holds a pending press first
+// (`settingsGlideDone`, e2e/dsl.ts). This test makes that slow start certain: the press's glide is held back 300 ms
+// (`lateSettingsGlide`) and On must still be pressed where it rests. MUTANTS, each alone, against a green run (the PR has the runs):
+// `settingsGlideDone` made a no-op (the old wait) -> red at "On is reachable by mouse where it sits: centre (995,4015) is OUTSIDE the
+// 1440x900 viewport", CI's own message; the app's `_settingsHold` renamed (settings-ui.src.js; the wait then reads nothing) -> the
+// same red; the app's press never gliding -> the test above red at that same On message (the wait does not hide an app fault), and
+// this one red earlier, at "the press's own glide was the one held back, once" (nothing glided, so nothing was held).
+test("NOTIF284: flipped, with the Email press's glide starting 300 ms late, On is still pressed where it rests", async ({ page }) => {
+  const swaps: number[] = [];
+  const j = await bootSignedIn(page, "digest-late-glide", undefined, async (p) => {
+    await serveDigestLive(p, swaps);
+    await lateSettingsGlide(p);
+  });
+  expect(swaps, "the bundle was served once, with the constant flipped exactly once").toEqual([1]);
+  await openSettingsFromMenu(page, j);
+  await page.evaluate(() => { (window as any).__lateGlideMs = 300; });
+  await j.clickByMouse("#ng-stab-notifications", "Notifications");
+  await j.settingsAtRest();
+  expect(await page.evaluate(() => (window as any).__lateGlides), "the press's own glide was the one held back, once").toBe(1);
+  await j.clickByMouse(ON, "On");
+  expect((await stored(page)).value, "On stores true").toBe(true);
 });

@@ -9,6 +9,16 @@ import { journey, collectConsoleErrors } from '../dsl'
 // verification-{2,3}-mutants. Initial non-kill: identical CSSOM writes produced no
 // MutationObserver records. The owned-style call counter below rejects that
 // style-churn mutant (53 sets vs 0); both unmodified viewport cases pass.
+// FLAKY1 (v1.408.3; one CI run in eight, at 390): the one extra write was the reading index's max-height (603 -> 726px): the map
+// player's crowd fade ends 0.2 s after `data-crowd`, the reader had counted the player until then, and nothing laid out again.
+// Fixed in the reader (a crowded player leaves the band at once); this case's churn pass now waits for the page to rest.
+// Mutants on reader.src.js, each rebuilt and served, both widths x5: style()'s equality guard gone (a write on every layout
+// call) red 10 of 10. PARTIAL KILL on FLAKY1's tree (the index on the left), the fix reverted (dev's read): red at 390 in 15 of
+// 20 runs, not every run, because when the fade ends before the settle's last layout pass, that pass corrects the band and dev's
+// build is green too (without the rest wait, 5 of 20). NON-KILL at 1366: the fix reverted is never red there (0 of 10).
+// INTEG3 (v1.408.4, TOCR1's index on the right): NON-KILL at 390 too. The index's column starts at 166px there and the player ends
+// at 60, so the read is unreachable (the fix reverted: this case 10 of 10 green, a probe with the late arrival forced 5 of 5). The
+// 280px case below pins the read (index-crowd-late, in tests/artifacts/article_sections_mutants.mjs, retargeted to it).
 const PATH = '/Transitions/Knee-Slice-Pass/Attacker'
 const READY = '[data-reader][data-reader-ready="true"]'
 // D-338 retired Focus (its reading* overrides are no longer read). QUIET seeds the same closed
@@ -354,7 +364,20 @@ for (const width of [1366, 390]) {
     }
     expect(g.askGap, 'VIDEO1 the ask follows the visible Moves cards at the 6px section token').toBeCloseTo(6, 1)
     if (width <= 640) expect(g.media.top - g.card.bottom - g.backs, 'the current card follows the question (and its backs) at one gap').toBeCloseTo(g.gap, 1)
-    await page.evaluate(async () => { await new Promise(requestAnimationFrame); await new Promise(requestAnimationFrame) })
+    // FLAKY1 (v1.408.3): the churn pass runs on a page at REST, once every finite animation in the document has ended. The map
+    // player's crowd fade is one: its `visibility` turns hidden 0.2 s after `data-crowd`, and the reader read it in its band. The
+    // 0.2 s used to end after this pass on a slow runner only (one CI run in eight, 5 of 20 here), so the claim was a lottery; it
+    // is now asked after every such input has landed. The claim itself is unchanged. Bounded: a page that never rests fails here.
+    await page.evaluate(async () => {
+      const t = performance.now()
+      for (;;) {
+        const live = document.getAnimations().filter(an => (an.pending || an.playState === 'running') && Number.isFinite(an.effect?.getComputedTiming().endTime as number))
+        if (!live.length) break
+        if (performance.now() - t > 10_000) throw Error('the page never rests: ' + live.map(an => (an as CSSTransition).transitionProperty || (an as CSSAnimation).animationName).join())
+        await new Promise(requestAnimationFrame)
+      }
+      await new Promise(requestAnimationFrame); await new Promise(requestAnimationFrame)
+    })
     const churn = await page.evaluate(async () => {
       const a = (window as any).__neural, reader = a._reader, now = reader.layoutNow
       let calls = 0, writes = 0, sets = 0
@@ -410,6 +433,63 @@ for (const width of [1366, 390]) {
     expect([...errors, ...collected.errors.map(c => `${c.text} [${c.at}]`)]).toEqual([])
   })
 }
+
+// INTEG3 (v1.408.4): FLAKY1's read pinned where it can still be reached. With TOCR1's index in the right margin its column is
+// W-224 to W-24 (`_paneLayout`: free.left + free.width is the window's width, drawer open or shut), so the map player (x 12-60)
+// stands over it only under 284px wide. There the index is hidden but its band is still laid out, and the player's top
+// (H-111) is over the legend's (H-52), so he ends the band. 280x653 is a Galaxy Fold's cover screen. Deterministic, not timed:
+// the test shows the player itself (`data-crowd` lifted, a forced state), then calls the app's own toggle (`_paintMapYou`), which
+// finds the corner still taken, tells him to step aside and asks for the layout. That pass must write the band his fade leaves.
+// MUTANT (index-crowd-late, the read reverted): red 10 of 10, at the claim ("118px/412px" where the fade leaves "118px/471px").
+// SIDE2 (v1.409.0): the reader's own pass now ends by asking the player (`_paintMapYou`; mutant crowd-reader), so the pass that
+// counts the shown player also tells him to step aside, and the pass it asks for runs a frame later: the band the shown player
+// ends lives for one pass only. The premise is read straight after a pass run at once (`layoutNow`), before that next frame;
+// read two frames after `layout()`, it was already the fade's band. The same order holds on a reader that does not ask.
+test('280px the reading index lets a player told to step aside go in the pass his toggle asks for', async ({ page }) => {
+  await page.setViewportSize({ width: 280, height: 653 })
+  const j = journey(page)
+  await j.boot(PATH, { beforeNavigate: async () => {
+    await page.route('**/static/neural/content/*.json', route => route.continue())
+    await page.route(/https:\/\/(www\.)?youtube(-nocookie)?\.com\/embed\//, route => route.fulfill({ contentType: 'text/html', body: '<title>Source embed fixture</title>' }))
+    await page.route('**/i.ytimg.com/**', route => route.fulfill({ contentType: 'image/svg+xml', body: '<svg xmlns="http://www.w3.org/2000/svg" width="32" height="18"/>' }))
+    await page.route('**/__snapshot/ping', route => route.fulfill({ status: 204 }))
+  } })
+  await expect(page.locator('[data-land-film] .ng-clip').first()).toBeVisible()
+  await page.evaluate(() => { const a = (window as any).__neural; a._reader.leaveReading(); a._applyLayers() })
+  await j.advance(500)
+  await j.readerLayoutSettled()
+  const band = await page.evaluate(async () => {
+    const a = (window as any).__neural, reader = a._reader, toc = reader.contents as HTMLElement, you = a.mapYouRef.current as HTMLElement
+    const frames = async () => { await new Promise(requestAnimationFrame); await new Promise(requestAnimationFrame) }
+    // At rest: every finite animation in the document ended (the player's fade among them), as in the churn pass above.
+    const rest = async () => {
+      const t = performance.now()
+      for (;;) {
+        const live = document.getAnimations().filter(an => (an.pending || an.playState === 'running') && Number.isFinite(an.effect?.getComputedTiming().endTime as number))
+        if (!live.length) break
+        if (performance.now() - t > 10_000) throw Error('the page never rests: ' + live.map(an => (an as CSSTransition).transitionProperty || (an as CSSAnimation).animationName).join())
+        await new Promise(requestAnimationFrame)
+      }
+      await frames()
+    }
+    const read = () => toc.style.top + '/' + toc.style.maxHeight
+    await rest()
+    const crowded = you.hasAttribute('data-crowd'), lead = parseFloat(toc.style.left), me = you.getBoundingClientRect()
+    you.removeAttribute('data-crowd'); await frames()
+    const shown = getComputedStyle(you).visibility
+    reader.layoutNow(); const b0 = read()
+    a._paintMapYou(); await frames()
+    const b1 = read(), told = you.hasAttribute('data-crowd')
+    await rest(); reader.layout(); await frames()
+    return { crowded, lead, you: [Math.round(me.left), Math.round(me.right)], shown, told, b0, b1, b2: read() }
+  })
+  expect(band.crowded, 'premise: the article takes the corner, so the player is told to step aside').toBe(true)
+  expect(band.you[1] > band.lead && band.you[0] < band.lead + 200, `premise: the player stands over the index's column (from ${band.lead}px; the player ${band.you})`).toBe(true)
+  expect(band.shown, 'premise: shown again, the player is painted').toBe('visible')
+  expect(band.told, 'premise: the app\'s own toggle tells him to step aside').toBe(true)
+  expect(band.b0, 'premise: the shown player ends the band').not.toBe(band.b2)
+  expect(band.b1, 'the pass his toggle asks for writes the band his fade leaves').toBe(band.b2)
+})
 
 // D-368 + D-325 (orchestrator D-370 (2)): once a question is published, nothing may mount above it and move its
 // answers. Layout C puts a node's current card above the question on a phone and beside it on a desktop (which moves

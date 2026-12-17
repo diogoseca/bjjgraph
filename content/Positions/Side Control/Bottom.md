@@ -204,7 +204,7 @@ description: "Master escaping Side Control Bottom in BJJ. Systematic defensive f
 
 <aside class="entity-relations">
 <p class="also-known-as"><em>Also known as:</em> <strong>Side Mount</strong>, <strong>Yoko Shiho Gatame</strong>, <strong>100 Kilos</strong>, <strong>Cem Quilos</strong> <span class="role-hint">(bottom)</span></p>
-<p class="often-confused-with"><em>Often confused with</em> <strong>[[Positions/Shoulder of Justice|Shoulder of Justice]]</strong> — Shoulder of Justice is a high-pressure cross-face/jaw variant, not the general side-control position</p>
+<p class="often-confused-with"><em>Often confused with</em> <strong><a href="/Positions/Shoulder-of-Justice">Shoulder of Justice</a></strong> — Shoulder of Justice is a high-pressure cross-face/jaw variant, not the general side-control position</p>
 </aside>
 <section id="overview" class="content-section">
 

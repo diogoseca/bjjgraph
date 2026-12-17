@@ -37,7 +37,10 @@
 // minus every structured-data block but the organisation and the breadcrumb, the title, the
 // article's opening paragraph and a short panel. The head's existing search description is kept
 // as today, by design: search results already show it. The inline graph slice (with the page's
-// flashcards) is dropped, and so is the page's alternate-format link. It is never cached
+// flashcards) is dropped, and so is the page's alternate-format link. Every script outside the article
+// stays, so the app boots on a held page, shows the wall in its reader and reports it (WALLEV1,
+// v1.404.0: `neural_wall_shown`, surface "page", through the analytics postscript.js installs when
+// the build has a key; tests/allowance_edge.test.mjs pins the scripts on real pages). It is never cached
 // (`private, no-store`). A whole response stays reusable by this browser for five minutes
 // (`private, max-age=300`). Every metered response says what was decided in `X-Bjj-Allowance`,
 // which the app follows. While the hold is on, every article carries the paywalled-content markup
@@ -361,16 +364,25 @@ function markArticle(html) {
   const tag = /\bclass="/.test(attrs) ? "<article" + attrs.replace(/\bclass="/, 'class="bjj-metered ') + ">" : '<article class="bjj-metered"' + attrs + ">";
   return { html: html.replace("</head>", () => PAYWALL + "</head>"), tag, all, inner };
 }
-function wallFor(inner, renews) {
+// WALLEV1 (v1.404.0): the wall carries the count it was decided on, `data-allowance-used` and `data-allowance-limit`, whole
+// numbers only, because the app reports the wall it shows (neural_wall_shown, surface "page": neural/src/reader.src.js
+// `wallSeen`) and a page cannot read its own navigation's `X-Bjj-Allowance`. The same two numbers that header already says.
+const count = (name, v) => (/^\d+$/.test(String(v ?? "")) ? ` data-allowance-${name}="${v}"` : "");
+// WALL2 (v1.405.0): the self-host line at the foot of the wall, the same line the app's wall ends with (neural/src/meter.src.js
+// `NG_WALL_HOST`, which this module cannot import: tests/meter.test.mjs 9 pins the two equal). A plain link, in a new tab.
+export const WALL_HOST = { href: "https://github.com/diogoseca/bjjgraph", text: "Or host your own copy of this site" };
+const HOST_LINE = `<p class="ng-wall-host"><a href="${WALL_HOST.href}" target="_blank" rel="noopener" data-wall-host="">${esc(WALL_HOST.text)}</a></p>`;
+function wallFor(inner, renews, verdict) {
   const lead = [...inner.matchAll(/<p\b[^>]*>[\s\S]*?<\/p>/g)].map((m) => m[0])
     .find((p) => p.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim().length >= 80);
   const [y, m, d] = renews.split("-").map(Number);
-  return (lead || "") + '<section class="bjj-allowance-wall" data-allowance-wall="">' +
+  return (lead || "") + '<section class="bjj-allowance-wall" data-allowance-wall=""' + count("used", verdict.used) + count("limit", verdict.limit) + ">" +
     "<p>This page is part of this month's free pages.</p>" +
-    `<p>New pages open again on ${d} ${esc(MONTHS[m - 1])} ${y}. Pages you've opened stay open, and so does every page whose questions are answered.</p></section>`;
+    `<p>New pages open again on ${d} ${esc(MONTHS[m - 1])} ${y}. Pages you've opened stay open, and so does every page whose questions are answered.</p>` +
+    HOST_LINE + "</section>";
 }
 /** The held page, or null when it cannot be held safely (then it is served whole: fail open). */
-function holdPage(marked, renews) {
+function holdPage(marked, renews, verdict) {
   // every structured-data block but the organisation's and the breadcrumb repeats the article
   let html = marked.html.replace(LD, (block, json) => (KEPT_LD.test(json) || json.includes('"isAccessibleForFree":false') ? block : ""));
   html = html.replace(MD_LINK, "").replace(PAGE_DATA, "");
@@ -384,7 +396,7 @@ function holdPage(marked, renews) {
     return null;   // a table of contents this code cannot find the body of
   }
   if (html.split(marked.all).length !== 2) return null;
-  return html.replace(marked.all, () => marked.tag + wallFor(marked.inner, renews) + "</article>");
+  return html.replace(marked.all, () => marked.tag + wallFor(marked.inner, renews, verdict) + "</article>");
 }
 
 async function respond(res, verdict, renews, wall) {
@@ -394,7 +406,7 @@ async function respond(res, verdict, renews, wall) {
   for (const h of ["content-length", "content-encoding", "etag", "last-modified"]) headers.delete(h);
   let body = html, held = false, reason = verdict.reason;
   if (marked) {
-    const heldHtml = wall && holdPage(marked, renews);
+    const heldHtml = wall && holdPage(marked, renews, verdict);
     if (heldHtml) { body = heldHtml; held = true; }
     else body = marked.html.replace(marked.all, () => marked.tag + marked.inner + "</article>");   // function replacement: an article may hold `$&`
   }
