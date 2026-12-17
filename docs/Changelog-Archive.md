@@ -27819,3 +27819,46 @@ account's verdicts, and the held real pages' scripts.
 | E02 | a held page drops postscript.js | the held real pages' scripts (14) |
 
 **Payload.** Deferred 591,990 → 593,022 B (+1,032, all of it `reader.js`, 52,732 → 53,764 B), the ceiling to exact measured use in its own commits; 6,978 B remain of the owner's 600,000. The eager bundle does not move (`neural.js` is dev's but its version); eager gzip 398,769 B.
+
+## v1.404.4 — The "Often confused with" line shows a link, not link code: 56 built pages printed `[[Submissions/Kimura|Kimura]]` as text (LINK1; the orchestrator's brief, 17 Dec 2026)
+
+**The class, counted on a built site (6,143 pages) and the payload it serves (4,986 JSON files).**
+
+| where | count | source |
+|---|---|---|
+| article text | 56 page files, one `[[` each: the 36 sources' `X.html` and 20 folder copies `X/index.html` | the "Often confused with" line of 34 generated pages (11 templates: Positions TOP, BOTTOM, DUAL, SINGLE; Submissions ATTACKER, DEFENDER, DUAL, FAMILY; Transitions ATTACKER, DEFENDER, DUAL) and of the two lowercase North-South orphans, `top.md` and `bottom.md` (no JSON: nothing regenerates them) |
+| app payload | 16 `[[` in 12 string fields of 9 dossier chunks (`context`, `perspectives.attacker.summary`) | authored prose in the technique JSON, copied as is by the dossier emitter |
+| agents' Markdown export | the same 36 lines | it is rendered from the built article |
+| title, meta, JSON-LD, alt, title and aria-label attributes | 0 | |
+
+**Cause.** The templates write that line as raw HTML (`<p class="often-confused-with"><em>Often confused with</em> <strong>[[target|name]]</strong> — …</p>`), and Quartz resolves a wikilink only in Markdown (`enableInHtmlEmbed: false`, source/quartz.config.ts), so the brackets reached the page. The app's reader hid them with a bracket-stripping patch in the position pages' own "confused" tile, which is why nothing failed. On the 13 submission pages the line sits inside "How it works", which the patch never reached, so the app printed the code too (the before frames, 1440x900 and 390x631); the static page, the crawlers and the agents' export read it everywhere.
+
+**Fix at the cause.**
+- The 11 templates write an ordinary anchor, `<a href="/{{ resolve(name) | quartz_url_slug }}">name</a>` (22 lines). Quartz's link crawler runs after the raw HTML is parsed, so the anchor becomes internal like every other link: relative href, `internal alias`, `data-slug`, the popover. The Family line (`[[Families/…]]`, the same raw-HTML shape, which no current page prints) is fixed the same way, so it cannot surface later.
+- `regenerate:md` rewrote the 34 generated pages, one line each. The two orphans took their twin's new line by a narrow script that first asserted each old line was its twin's old line.
+- The reader's patch is gone (`neural/src/reader.src.js`); the line arrives as a real link.
+- The dossier emitter (`scripts/_neural_content.py`, `wikilink_words`) turns a wikilink into its words (the label, else the last path segment; `game-over` reads "Game Over") and prints how many it resolved: 16.
+
+**The gate: `scripts/check_raw_wikilinks.py` (`validate:raw-wikilinks`).** No `[[` in a page's reader-visible text (outside script, style, template and noscript), its title, a meta `content`, an `alt`, `title` or `aria-label`, a JSON-LD string, or a string of the served payload. A page is parsed only when its bytes hold `[[`, so the whole site takes 16 s. It prints the pages, articles, JSON-LD blocks, payload files and payload strings it scanned and fails under each floor, and on a payload file that does not parse. It is the last step of `npm run build` and a step in both deploys after the names check (`check_build_chains.py`: the three chains agree). On the pre-fix site: FAIL, 56 page files and 16 payload `[[`.
+
+**Mutants: 5 of 5 red** (`tests/raw_wikilinks.test.mjs`, 8 cases over synthetic sites; the script restored byte for byte after each):
+
+| | mutant | red at |
+|---|---|---|
+| M1 | the floor loop dropped | a site with no pages |
+| M2 | script text counted as shown text | a nested array in a data script |
+| M3 | JSON-LD never read | JSON-LD, meta and alt |
+| M4 | the payload never compared | a payload string |
+| M5 | a payload parse error skipped | a payload file that does not parse |
+
+**Privacy, one sentence (the orchestrator's addition).** The GitHub row's "The star count shown in the account menu" reads "shown in the sidebar": the menu is being removed by another change, and the new words are true before and after it. Nothing else on the privacy or terms pages moves.
+
+**Left as they are, named.**
+- Darce Choke's line links the Transitions page "Anaconda Choke", not the submission: the resolver's order (Positions, then Transitions, then Submissions) predates this change and decides the target for every name.
+- The lowercase North-South orphans are still pages of their own; whether they should be is a separate question.
+- The payload's `context` and `summary` fields are read by no shipped code today. They also carry Markdown links (`[text](url)`), which this gate does not look for.
+- The agents' export renders the anchor as a Markdown link, which is what it is for.
+
+**Payload.** Measured by `check_payload_budget.py` on a served app dir emptied first, the candidate's emit made from an emptied directory: deferred raw 593,022 → 592,947 B (−75: `reader.js` without the patch), under the unchanged ceiling (no ceiling step); eager raw 1,523,692 B and eager gzip 398,769 B do not move (1,231 B of room to the 400,000 action line). The emit's payload differs from belt's in the 9 dossier chunks that held the wikilinks, beside the app files dev changed since. A payload-wide scan after the emit: 0 `[[` in 339,844 strings of 4,986 files.
+
+**Capture.** The build census and the SEO baseline move with the pages: `article_links` 194,106 → 194,162 (+56, one anchor on each of the 56 page files), nothing else in the census; SEO: Positions/Mount 12,247 → 12,219 characters, Mount/Bottom 10,534 → 10,506 and Mount/Top 10,357 → 10,329 (each gains its Reverse Mount link), Submissions/Achilles-Lock 4,956 → 4,920 (its target was already linked), every floor kept. Two tag rows (tags/index, tags/beginner) also move in any re-seed now: content changes between the baseline's last capture (v1.369.0) and belt moved those listings. The package predicted every file of the capture without a site build on the seat's side (the belt capture as base, each rule first reproducing belt's own files); the re-seed follows the orchestrator's guarded capture.
