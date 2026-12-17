@@ -27819,3 +27819,56 @@ account's verdicts, and the held real pages' scripts.
 | E02 | a held page drops postscript.js | the held real pages' scripts (14) |
 
 **Payload.** Deferred 591,990 → 593,022 B (+1,032, all of it `reader.js`, 52,732 → 53,764 B), the ceiling to exact measured use in its own commits; 6,978 B remain of the owner's 600,000. The eager bundle does not move (`neural.js` is dev's but its version); eager gzip 398,769 B.
+
+## v1.404.2 — The win bar is away in every practice state and whenever the drawer is open; a roll keeps it as before (WINPRAC: WINBAR2's part 1, the orchestrator's brief, 17 Dec 2026)
+
+**The owner's note.** "the win/lose shouldnt be shown when we're solving the daily practice / cards or wtv, it should only
+show when freely exploring and sidepanel is closed, no article visible nor even that 'show article' shows cos none is
+selected". Before building it, the brief asked for the states in which a roll meets all four of its conditions.
+
+**Measured on dev v1.404.0, his rule as said keeps the bar in no state of a roll.** A landing always has a section of its page
+on screen, and the article stays through each move: 0 frames of the map alone in 250 at 1440x900, or in 249 at 390x631. The
+bar would show only in the opening before its first landing, in free roam, and in a phone's "Show on the map", and none of
+them has a Win % in it. The opening has no number yet, and free roam's close clears the number on purpose (ESC2-R2). The
+orchestrator split the rule. Part 2, the roll, waits for his answer: a) retire the bar; b) keep it in a roll as today; c) his
+rule as said, plus the free map keeping the last Win %.
+
+**What ships (part 1).** One answer, `_winbarShown` (`neural/src/app.src.jsx`). Only the legend's writer (`updateUiShift`)
+asks it, beside OFF1's own term. It is read from the screen on every call, so it has no latch and nothing to lift. The bar is
+away when:
+- the drawer is open (`deckShown`), whatever it shows: its list, Master the game, a card, a cloze, a checkpoint, a deck, a
+  list's drill, or the search;
+- a cloze's look is on (`_czLookOn`, the one practice with the drawer shut on it);
+- the roll's own term says so, as before: WINBAR1's step aside under the reader's column. WINFADE's 3 s fade beside a page
+  is untouched, and the map alone keeps the bar.
+
+"Show article" is a computer's practice-card pill and shows only with the drawer open, so the drawer term covers it.
+
+Part 2 is the roll term's one line: a) `false`; b) as it stands; c) `alone`. Away is the existing `data-away` (.3s, then
+`visibility:hidden`): out of hit-testing and the accessibility tree.
+
+The drawer shut onto a page is the bar back from away, one of WINFADE's named lifters, so its 3 s start again there.
+"WINBAR2" is U137 a's name, so the code says WINPRAC.
+
+**Where a player reads the place's Win % in a roll with the bar away** (measured at Mount Top with real dossiers):
+- **The film's seat row** prints the same figure (90 and 90%), below the fold on arrival at both sizes (top 917 of 900 at
+  1440, 737 of 631 at 390).
+- **Each move card prints its own Win %**, the chance after that move. The first card, sorted by it, read 90. Of 18 cards,
+  7 are on screen at 1440 and 2 at 390.
+
+At 1440 the bar is not away in a roll under part 1; at 390 it already was (WINBAR1).
+
+**Proof.** `e2e/journeys/winbar-states.spec.ts` has one test per state at 1440x900 by mouse and 390x631 by touch: 29
+passed, and 1 skipped (a phone has no "Show article").
+- **Absent** means: away from the state's first read and 3.5 s on, hidden, out of the accessibility tree, and no press
+  reaches it. A sampler of the writer's every run counts none with the drawer open or a look on that left the bar shown.
+- **As today** means: the opening and free roam shown; a landing, its layers put away, a move, and a Principle fading at
+  1440 and away at 390; opponent Off away.
+- **The harness** (`tests/artifacts/neural_app_mutants.mjs`) has seven new WINPRAC rows, each red at its claim:
+  practice shown, the drawer term dropped, "Show article" exempted, an article in practice exempted, the look's term dropped, the roll's term set to the map alone (part 2 c), and set to true (no step aside). An article exempting the drawer term alone is an equivalent mutant at its state: the card's article stands under the bar at 1440, so the roll's term puts the bar away there too. It is recorded not killed; the row mutates both answers.
+- **Retargeted rows.** The five rows that mutated the column's term follow it into `_winbarShown`, with the same mutations:
+  bar-never-away, winbar-under-shown, winbar-away-everywhere and winbar-away-on-map-alone. With them, the three winbar-hidden-with-key rows and bar-away-sticks (whose target did not move) were replayed: 8 of 8 red at their claims. The four rows untouched by this change (bar-away-css-lost, the two reserve rows, winbar-paint-skips-away) were not replayed.
+- **Survey.** Every spec reading the bar ran on this build: 17 files, 268 passed and 4 skipped (legend-search, winbar-fold, map-sleeps, sidebar, land-layers, opponent-off, reader-fold, free-roam-article, esc-leaves-roll, roll-execution, choice-value, state-win, moves-mastery, submission-choices, game-value-live, article-grid, winbar-fade), plus the gallery's win-bar row (4 of 4). None of them changed.
+
+**Payload.** Eager gzip 398,769 → 398,799 B (+30), 1,201 B under the 400,000 action line. Deferred raw unchanged at
+593,022 B.
