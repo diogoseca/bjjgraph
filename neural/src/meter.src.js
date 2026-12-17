@@ -104,17 +104,26 @@ export function ngMeterCards(app, half) {
 // (`track`, app.src.jsx: `window.posthog` as the page installed it; nothing when the build has no key or the visitor opted out), in
 // the app's `neural_<noun>_<verb>` naming. `neural_wall_shown`: once per page the reader opens and shows walled (`wallSeen`, after
 // the render; a re-render of the same open sends nothing). `neural_wall_action`: once per press of a control on the wall, its
-// `action` one of NG_WALL_ACTIONS' values, "link" (a link in the wall's opening paragraph), or, on the reader's tile that holds the
-// edge's wall, "section_toggle" (its ✕, which hides it) and its hidden message's "section_undo" and "section_settings" (Undo, and
-// Settings). Both events carry these five, and nothing else of the page: no text, no
+// `action` one of NG_WALL_ACTIONS' values ("keep_playing", "self_host") or "link" (a link in the wall's opening paragraph). WAS, in
+// v1.404.0 only: "section_toggle", "section_undo" and "section_settings" on the reader's tile that holds the edge's wall (its ✕, and
+// its hidden message's Undo and Settings). WALL2 (the orchestrator's ruling (a) on WALLEV1's finding 1) takes that tile's ✕ away:
+// the edge's wall always shows, whatever the reader's "How it works" setting, so those three can no longer happen and are never
+// sent; the setting itself is never rewritten (reader.src.js `tile`). Both events carry these five, and nothing else of the page: no text, no
 // address, no account id. `surface`: "app", this module's wall (`wallUp`), or "page", the wall the edge served
 // (site/allowance-edge.mjs, `[data-allowance-wall]`) inside the article the reader shows, the navigation's own or a fetched one.
 // `signed_in`: the auth façade's synchronous answer (a stored session). `section`: Positions, Transitions or Submissions.
 // `used`, `limit`: the wall's own numbers (the edge writes its verdict's on its wall), null when not whole numbers. With the hold
 // off no wall is built and nothing is sent (e2e/journeys/wall-events.spec.ts).
 export const NG_WALL_SHOWN = "neural_wall_shown", NG_WALL_ACTION = "neural_wall_action";
-/** The wall's action slot (`NG_METER.action`) -> its `action`. A slot added there needs its name here (tests/meter.test.mjs 9). */
-export const NG_WALL_ACTIONS = { play: "keep_playing" };
+/** The wall's action slot (`NG_METER.action`) -> its `action`. A slot added there needs its name here (tests/meter.test.mjs 9).
+ *  `host`: the self-host line at the foot of both walls (`NG_WALL_HOST`), sent as "self_host" instead of "link". */
+export const NG_WALL_ACTIONS = { play: "keep_playing", host: "self_host" };
+// WALL2 (v1.405.0, the owner, 17 Dec 2026: "we may show an alternative way, like self-host, during the paywall. That's not a CTA,
+// that's not even a secondary CTA ... a link, some link text, underlined or something subtle"): ONE muted underlined text line at
+// the foot of both walls, the app's (`wallUp`) and the edge's (site/allowance-edge.mjs `wallFor`, which cannot import this module:
+// tests/meter.test.mjs 9 pins the two equal), to the repository's own page, in a new tab. `data-wall-host` marks it for the
+// reader's link handler, which reports its press as `self_host`, never also as "link".
+export const NG_WALL_HOST = { href: "https://github.com/diogoseca/bjjgraph", text: "Or host your own copy of this site" };
 const whole = (v) => (Number.isInteger(v) && v >= 0 ? v : null);
 export function ngWallProps(surface, path, used, limit, auth) {
   let signedIn = false;
