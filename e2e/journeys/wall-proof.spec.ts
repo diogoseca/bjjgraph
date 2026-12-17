@@ -45,6 +45,9 @@ import { journey } from "../dsl"
  *    database settings.
  * 14. The account's question has ONE bound over the whole ask: a session and a database that each answer in about a second fall
  *    open at the bound, timed from the ask itself, never at their sum.
+ * 15. What the device believed WHEN IT ASKED decides where the page is recorded, not what it believes when the answer comes:
+ *    signed in between the ask and the record, the page was asked signed out, is counted once and lands in the opened list, and
+ *    nothing goes with a token for it; signed out between them, the page goes to the free list and nothing grows.
  * HARNESS: the edge runs in this process on every article request (the real module over a fake store, tests/_fake_d1.mjs), so
  * what it sees is what the browser sent; `on.config` takes its database settings away, and a database answer may carry its own
  * status. Every call for the session and every ready mark are timed on the page's clock. The DSL aborts every remote request: the session is a stub of the façade's two calls
@@ -161,6 +164,22 @@ const session = ([id, late]: readonly [string | null, number]) => {
   Object.defineProperty(w, "__bjjAuth", { configurable: true, get: () => made, set: (v) => { made = { ...(v || {}), ...stub } } })
 }
 const signIn = (page: Page, id: string | null, late = 0) => page.evaluate(session, [id, late] as const)
+/** Signed out from here: the façade says so, and has no session. */
+const signOut = (page: Page) => page.evaluate(() => {
+  const w = window as any, stub = { isAuthenticated: () => false, getSession: () => Promise.resolve(null) }
+  let made = { ...(w.__bjjAuth || {}), ...stub }
+  Object.defineProperty(w, "__bjjAuth", { configurable: true, get: () => made, set: (v) => { made = { ...(v || {}), ...stub } } })
+})
+/** Holds `path`'s next request after the app has sent it (its proof made) until `release()`; the edge then judges it as sent. */
+async function holdNext(page: Page, path: string) {
+  let release!: () => void, asked!: () => void
+  const gate = new Promise<void>((r) => { release = r }), sent = new Promise<void>((r) => { asked = r })
+  let once = false
+  await page.route((url) => !once && decodeURIComponent(url.pathname).replace(/\.html$/, "") === path, async (route: Route) => {
+    once = true; asked(); await gate; await route.fallback()
+  })
+  return { sent, release }
+}
 const signInAtBoot = (page: Page, id: string | null, late = 0) => page.addInitScript(session, [id, late] as const)
 
 test("with the hold off nothing new is sent, read or written; once the edge holds, the app learns so from its first answer and tells it", async ({ page }) => {
@@ -589,6 +608,45 @@ test("the account's question has ONE bound over the whole ask: a session and a d
   expect(took, `inside one bound and the margin (${took} ms; ${base} ms with nothing to wait for)`).toBeLessThan(BOUND + MARGIN)
 })
 
+// WALLFIX (claim 15): which belief records the page
+test("what the device believed when it asked decides where the page is recorded: signed in between the ask and the record, the page lands in the opened list, counted once, nothing sent with a token", async ({ page }) => {
+  const j = journey(page)
+  await j.boot(QUIET)
+  const db = charges(), e = await edge(page, { spent: false, visitor: "30", account: db.account })
+  await open(page, j, C1, true)   // the app learns that the edge holds
+  const held = await holdNext(page, C2)
+  const opening = open(page, j, C2, true)
+  await held.sent
+  await signIn(page, "u-mid")   // the answer is not back yet: the device believes it is signed in from here
+  held.release()
+  await opening
+  expect(e.of(C2).map(verdictOf), "asked once, signed out: the device's count went with it, no token").toEqual([[null, "used=1", null, "open"]])
+  expect(e.seen.filter((s) => s.path.startsWith(siteOf(C2)) && s.auth), "nothing for this page went with a token").toEqual([])
+  expect(db.asked, "nothing charged to the account").toEqual([])
+  const s = await stored(page)
+  expect(s.p, "the page asked signed out is in the opened list").toEqual(expect.arrayContaining([siteOf(C2)]))
+  expect(s.f, "not in the free list").not.toContain(siteOf(C2))
+})
+
+test("what the device believed when it asked decides where the page is recorded: signed out between the ask and the record, the page goes to the free list and nothing grows", async ({ page }) => {
+  const j = journey(page)
+  await j.boot(QUIET)
+  const db = charges(), e = await edge(page, { spent: false, visitor: "30", account: db.account })
+  await signIn(page, "u-1")
+  await open(page, j, C1, true)   // the app learns that the edge holds
+  const before = await stored(page)
+  const held = await holdNext(page, C2)
+  const opening = open(page, j, C2, true)
+  await held.sent
+  await signOut(page)   // signed out before the answer comes
+  held.release()
+  await opening
+  expect(e.of(C2).map(verdictOf), "asked once, signed in: the token went with it, no device's count").toEqual([["Bearer tok-u-1", null, null, "open"]])
+  const s = await stored(page)
+  expect(s.f, "the page asked signed in is in the free list").toEqual(expect.arrayContaining([siteOf(C2)]))
+  expect(s.p, "the opened list has not grown").toEqual(before?.p ?? [])
+})
+
 /*
  * MUTANTS (v1.410.0 with round 1; 47 of 47 red, each one edit to one file, the file restored from git and compared, the app's
  * rebuilt and served, origin/dev v1.408.0 merged; a clean control of this file, and the neighbouring reader specs, 141 tests,
@@ -611,6 +669,8 @@ test("the account's question has ONE bound over the whole ask: a session and a d
  * unit); the bound counting the list, a listed page not read first, a check before the insert (the cost unit; the slow-store
  * and concurrency units for the last two); a claim's store error held (the store-error and slow-store units); an unreadable
  * film held (the film unit).
+ * Round 2's (60 of 60) and v1.410.1's are tabled in docs/Changelog-Archive.md under their versions. v1.410.1's app mutant,
+ * the session's word now taken over the proof's `signed`, is red at 15 (both journeys).
  * NOT COVERED: a real database (the session, open_page and allowance_status() are stand-ins here; a late session is one that
  * answers after LATE). The edge's own journeys under the edge's mutants (the units are their tests). Browsers other than Chromium.
  */
