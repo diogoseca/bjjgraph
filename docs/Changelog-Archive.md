@@ -27886,6 +27886,23 @@ a surface faded out has none, an endless pulse is not an entry), and the dock's 
 pass per dock, a handful a film). The spec's assertion is unchanged; a new test there measures with the map's pump standing
 still, so only the dock's frame can have decided.
 
+**The independent reader (Opus, tier 3), PR #554.** Twelve invariants put to it, none broken; verdict MERGE. Of its six
+follow-ups, four were fixed here, each at the code:
+1. `updateAccountUI` drew Settings again on every call (this PR added the call, so Account names who you are). auth-js
+   reports the same account again on a tab's return and on every token refresh (`_applyUser`), so a daily goal half typed
+   in Settings (it commits on `change`) and its focus went. Now drawn again only when the account, its address or offline
+   changes (sidebar-foot.spec.ts claim 10, through `_applyUser` with the same account; mutant foot-who).
+2. The card's "Not saving on this device" waited for the next badge paint: `_persistNow` repaints the card when a write's
+   result flips the flag (claim 11, a real refused `setItem`; mutant foot-err-now).
+3. `_footPress` kept the opener when `openSettings` refused to open (`!_progressCurrent()`), for a later unrelated close to
+   focus: cleared on a refusal.
+4. `_addressMarkup` escapes the address it writes as HTML (it did not since before this PR; Account now shows it to every
+   signed-in player).
+Left, named: Settings' render deals every known seat again for Account's "Moves known" (`_movesKnownLine(true)`), and the
+card re-deals on a grade (cost, not a fault, measured nowhere); the link's 44 px target meets the first 3 px of the card's
+text (not a control); `foot-gi-repaint` may also be killed by `_refreshGameplanUI`'s own later repaint (it was killed at
+its claim three times).
+
 **Mutants** (tests/artifacts/neural_app_mutants.mjs, each against a green baseline of the same spec and grep):
 
 | mutant | what it does | spec, test | red at |
@@ -27903,9 +27920,11 @@ still, so only the dock's frame can have decided.
 | foot-air | the last line flush under the row again (the design's first cut) | sidebar-foot, claim 7 (1440) | "all nine points of its …" |
 | crowd-arrive | the crowd check reads an arriving surface (opacity 0) as absent | history-replay, the dock's own frame (390x631) | "in the dock's own frame: the player stepped aside" |
 | crowd-dock | the dock's frame no longer asks the player | history-replay, the dock's own frame (390x631) | "in the dock's own frame: the player stepped aside" |
+| foot-who | Settings drawn again on every account report | sidebar-foot, claim 10 | "the account reported again: the field is the same" |
+| foot-err-now | the card no longer follows a write's result | sidebar-foot, claim 11 | "the write refused: the card says so at once" |
 
-Thirteen of thirteen killed, each against a green unmutated baseline of the same spec and grep (the runner's receipts:
-restored true; the first ten re-run on the final bundle). crowd-arrive SURVIVED its first row, run on "the page closed
+Fifteen of fifteen killed, each against a green unmutated baseline of the same spec and grep (the runner's receipt for its
+fourteen rows, all run together on the final bundle: restored true; gh-at-boot retargeted to `updateAccountUI`'s new end). crowd-arrive SURVIVED its first row, run on "the page closed
 (631)": that test pumps 1.5 s of the map's frames after the shut and a later frame reads the bar opaque, so it is blind to a
 player left under the bar for those frames; the row moved to the dock-frame test, which also holds an entry at its start by
 hand (a second pin that does not depend on which frame the dock lands in).
@@ -27923,7 +27942,7 @@ forward-components.spec.ts: a design mock with no parity gate, CLAUDE.md §6.8),
 next capture, which re-shoots the three renamed rows), and traps-neural.md's z-ladder instance (history).
 No deploy-gate row's title changed; `deploy_gate.mjs check --listed`: 64 rows, Playwright lists 64, set-equal.
 
-**Size** (clean served app dirs, check_payload_budget.py): eager gzip 398,769 → 397,768 B (−1,001; it was −1,081 before
-the ruling's air and the crowd's arrival rule, +80 B gzip between them). Deferred raw 593,022 → 595,131 B (+2,109, all
+**Size** (clean served app dirs, check_payload_budget.py): eager gzip 398,769 → 397,842 B (−927; it was −1,081 before
+the ruling's air, the crowd's arrival rule and the reader's four fixes, +154 B gzip between them). Deferred raw 593,022 → 595,131 B (+2,109, all
 app/settings-ui.js, which the ruling did not move), the ceiling stepped to measured use in its own commit (the
 orchestrator's go); 4,869 B remain of the owner's 600,000.
