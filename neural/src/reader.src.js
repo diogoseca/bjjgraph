@@ -1005,9 +1005,9 @@ class Reader {
       if (!type && n.nodeType === 1 && n.matches("[data-course-container]")) type = n.dataset.coursePlacement === "top" ? "overview" : "course";
       if (!type) type = heading ? "additional" : "overview";
       if (type === "prerequisites" && !position && /^\/(Submissions|Transitions)\//.test(path)) type = "setup";
-      // The template leaves a wikilink inside raw HTML, which Quartz never resolves: 36 published pages print the
-      // brackets. The name is what the tile needs until a content pass emits a real link.
-      if (type === "confused") n.innerHTML = n.innerHTML.replace(/\[\[.*?\|(.*?)]]/, "$1");
+      // LINK1 (v1.408.1): the "Often confused with" line arrives as a real link. The templates used to put a wikilink
+      // inside raw HTML, which Quartz never resolves, and a bracket-stripping patch here hid it in this tile only. The
+      // templates now write an anchor, and scripts/check_raw_wikilinks.py fails a build whose article text shows `[[`.
       const key = type === "additional" ? type + "-" + ordinal++ : type;
       title = type === "additional" ? heading.textContent.trim() : labels[type];
       if (!buckets.has(key)) buckets.set(key, { type, title, parts: [] });

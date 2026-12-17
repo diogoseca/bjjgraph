@@ -741,6 +741,40 @@ def fnv1a32(s: str) -> str:
     return f"{h:08x}"
 
 
+# LINK1 (v1.408.1): THE LINK STEP FOR A DOSSIER. Authored prose may carry Obsidian wikilinks
+# ("Begin in [[Positions/Open Guard]] bottom", "[[Submissions/Kimura|Kimura]]"). The site's Markdown pass turns them
+# into links, but a dossier is plain text, so they used to ship as written: 16 in 9 chunks on dev v1.404.0, all in the
+# `context` and `perspectives.attacker.summary` of 9 Demi Guard techniques (from their authored `overview`). Each
+# becomes its words: the label when it has one, else the last path segment. The count is printed on every emit, and
+# scripts/check_raw_wikilinks.py fails a served payload that still carries `[[`.
+WIKILINK = re.compile(r"\[\[([^\[\]|]*?)(?:\|([^\[\]]*?))?\]\]")
+
+
+def wikilink_words(text: str) -> tuple[str, int]:
+    """Replace each wikilink in `text` with the words a reader should see; return (text, how many)."""
+    def words(m):
+        label = (m.group(2) or "").strip()
+        if label:
+            return label
+        name = m.group(1).split("#")[0].rstrip("/").split("/")[-1].strip()
+        return "Game Over" if name.lower() == "game-over" else name
+    return WIKILINK.subn(words, text)
+
+
+def _unlink(value, tally: list):
+    if isinstance(value, str):
+        if "[[" not in value:
+            return value
+        text, n = wikilink_words(value)
+        tally[0] += n
+        return text
+    if isinstance(value, list):
+        return [_unlink(v, tally) for v in value]
+    if isinstance(value, dict):
+        return {k: _unlink(v, tally) for k, v in value.items()}
+    return value
+
+
 def write_ng_chunks(graph, out_dir: Path, extra: dict | None = None) -> tuple[int, int, int]:
     """Write ONE dossier chunk per node, addressed by fnv1a32(key).
 
@@ -768,6 +802,9 @@ def write_ng_chunks(graph, out_dir: Path, extra: dict | None = None) -> tuple[in
                 f"{clash[:5]} — one dossier would silently overwrite the other."
             )
         decks = {**decks, **extra}
+    tally = [0]
+    decks = {key: _unlink(dossier, tally) for key, dossier in decks.items()}
+    print(f"[neural] dossier wikilinks resolved to words: {tally[0]}")
     if out_dir.exists():
         for old in out_dir.glob("*.json"):
             old.unlink()

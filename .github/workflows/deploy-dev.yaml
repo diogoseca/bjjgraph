@@ -191,6 +191,14 @@ jobs:
       - name: No person's name in clip credits, structured data or the served payload
         run: npm run validate:no-names:built
 
+      # NO LINK CODE SHOWN AS TEXT (LINK1, v1.408.1): no built page shows a reader `[[` (article and page text, meta
+      # content, alt/title/aria-label, JSON-LD strings), and no string in the served app payload carries one. Until
+      # v1.408.1, 56 pages printed `[[Submissions/Kimura|Kimura]]` in "Often confused with": a wikilink inside raw HTML,
+      # which Quartz never resolves. It prints the pages and payload fields it scanned and fails under its floors.
+      # A shared build step (also the last of `npm run build`), beside the no-names check (scripts/check_build_chains.py).
+      - name: No link code shown as text on a page or in the served payload
+        run: npm run validate:raw-wikilinks
+
       # SITEMAP1 (v1.393.1): the sitemap prints each page's modified date (its own last commit, what dateModified
       # prints), never this checkout's clock. Until v1.393.1 all 4,547 were the second this job's checkout wrote the
       # files, because the sitemap printed each file's birth time. The gate proves the dates spread over at least 5 UTC

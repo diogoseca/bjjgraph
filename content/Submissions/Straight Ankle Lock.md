@@ -118,7 +118,7 @@ description: "Master the Straight Ankle Lock in BJJ. Complete guide with safety 
 </div>
 
 <aside class="entity-relations">
-<p class="often-confused-with"><em>Often confused with</em> <strong>[[Submissions/Achilles Lock|Achilles Lock]]</strong> — the Achilles Lock compresses the Achilles tendon rather than hyperextending the ankle joint</p>
+<p class="often-confused-with"><em>Often confused with</em> <strong><a href="/Submissions/Achilles-Lock">Achilles Lock</a></strong> — the Achilles Lock compresses the Achilles tendon rather than hyperextending the ankle joint</p>
 </aside>
 <section id="overview" class="content-section">
 
