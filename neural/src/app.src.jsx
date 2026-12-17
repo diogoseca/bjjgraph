@@ -17190,8 +17190,9 @@ class Component extends DCLogic {
     this._legendAt ||= this.now;   // the first frame's time (a 0 is taken again: one frame later)
     const gone = !this._within(this._legendAt, 3);
     if (leg) { leg.toggleAttribute("data-gone", gone); leg.toggleAttribute("data-away", !alone); leg.parentElement.style.bottom = (cue.height ? this.H - cue.top + 12 : 30) + "px"; }
-    // OFF1: a study has no Win %, so the bar is away for the whole study
-    const away = !!this._studyRoll || !alone && !!this._reader?.barUnder;
+    // OFF1: a study has no Win %, so the bar is away for the whole study. WINPRAC (WINBAR2's part 1, 2026-12-17): and wherever
+    // `_winbarShown`, the bar's one answer, says no: practice on screen, the drawer open, and the roll's own term (WINBAR1, as it was)
+    const away = !!this._studyRoll || !this._winbarShown(alone);
     if (bar) {
       bar.toggleAttribute("data-away", away);
       // THE BAR FADES BESIDE A PAGE (WINFADE, owner, 2026-12-15, before the release: "remove the win lose bar, it should fade out
@@ -20639,6 +20640,30 @@ class Component extends DCLogic {
       const r = el.getBoundingClientRect();
       return r.width > 0 && r.height > 0 && r.bottom > 0 && r.top < H && getComputedStyle(el).visibility !== "hidden";
     });
+  }
+  /** WHERE THE WIN BAR MAY SHOW (WINPRAC, the orchestrator's brief WINBAR2, part 1, 2026-12-17). The owner: "the win/lose shouldnt
+   *  be shown when we're solving the daily practice / cards or wtv, it should only show when freely exploring and sidepanel is
+   *  closed, no article visible nor even that 'show article' shows cos none is selected". Measured on v1.404.0, his rule as said
+   *  leaves no state of a roll with the bar (a landing always has a section of its page on screen, and the article stays through
+   *  each move), and the states it keeps (the opening, free roam, a phone's "Show on the map") have no Win % in it; so the roll's
+   *  part waits for his answer, and part 1 ships the rest. (The code says WINPRAC: WINBAR2 is U137 a's name, legend-search.spec.ts.)
+   *  THE BAR'S ONE ANSWER (§6.5), asked only by the legend's writer (`updateUiShift`, beside OFF1's own term) on every frame and on
+   *  every change of the drawer, the layers and the size. Read from the screen on every call: no latch, so no lifter. Away when:
+   *   DRAWER    the drawer is open, whatever it shows: its list, Master the game, a card, a cloze, a checkpoint, a deck, a list's
+   *             drill, the search (`deckShown`). Every practice but one is in it, at both sizes; so is "Show article", a computer's
+   *             practice card's pill, which shows nowhere else.
+   *   LOOK      a cloze's look: the one practice with the drawer shut on it (`_czLookOn`, a phone's). A session kept behind a shut
+   *             drawer is not on screen, and does not count.
+   *   ROLL      THE ROLL'S TERM, as it was (WINBAR1, 11 Nov): a page up puts the bar away only where it falls under the reader's
+   *             column (`barUnder`); beside a page WINFADE fades it 3 s after its value (updateUiShift); the map alone keeps it. PART 2
+   *             IS THIS LINE, by his answer: a) retire the bar: `false`; b) a roll as today: as it stands; c) his rule as said:
+   *             `alone` (and free roam keeping the last Win %, which `_bareMap` clears today).
+   *  The drawer shut onto a page is the bar back from away, one of WINFADE's named lifters: its 3 s start again there (measured at
+   *  1440, Master the game shut onto the roll's landing: shown, then faded 3.5 s on).
+   *  Pinned by e2e/journeys/winbar-states.spec.ts, one test per state, at 1440x900 and 390x631. */
+  _winbarShown(alone = this._mapAlone()) {
+    const roll = alone || !this._reader?.barUnder;   // THE ROLL'S TERM (part 2): a) false · b) as it stands · c) alone
+    return !this.deckShown && !this._czLookOn() && roll;
   }
   /** WHICH PERSPECTIVE THIS CARD SPEAKS FROM — one seam, because two callers ask it (v1.173.0).
    *  The film picks its reel with it and the automatic article picks its guide; when
