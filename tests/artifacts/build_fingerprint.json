@@ -1,5 +1,16 @@
 {
  "_meta": {
+  "app_provenance": {
+   "command": "npm run regenerate:neural",
+   "esbuild": "0.27.0",
+   "git_head": "616ea9385c530fa68aa7654e0ab59150ca0f0c6a",
+   "inputs": {
+    "tree": "7536c41f6518bdfe2e9d103ea006b944c5f83f02"
+   },
+   "package_version": "1.410.0",
+   "rows_from": "neural/dist",
+   "schema": "app-assets-rebuild-v2"
+  },
   "capture_tree": "/home/user/bjj-orchestrator/golden/pr-link1-938ef0eb1/pr-link1-938ef0eb1",
   "content_provenance": {
    "capture_git_head": "938ef0eb1a4f52f45176a3286f26d5968749dcaf",
@@ -98,8 +109,8 @@
     "version_token": "normalised"
    },
    "static/neural/app/reader.js": {
-    "bytes": 53939,
-    "sha256": "b135ae9cceeeed02b3f614a50ac202fd2e2a0f98a56826da1fd619880cb9d3f8"
+    "bytes": 57235,
+    "sha256": "0599ce4ebf4889d32dc77d8c625379267d85a23ae94703f1013645c8a2d03c40"
    },
    "static/neural/app/reading.css": {
     "bytes": 13428,
