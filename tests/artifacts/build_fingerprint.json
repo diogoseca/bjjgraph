@@ -1,20 +1,9 @@
 {
  "_meta": {
-  "app_provenance": {
-   "command": "npm run regenerate:neural",
-   "esbuild": "0.27.0",
-   "git_head": "a08052ed4c8fea46eaf0a2fc98d04d0e9a492252",
-   "inputs": {
-    "tree": "4c547bc3b619b0c34f8ccb01f58d7222dcd1b1ab"
-   },
-   "package_version": "1.410.0",
-   "rows_from": "neural/dist",
-   "schema": "app-assets-rebuild-v2"
-  },
-  "capture_tree": "/home/user/bjj-orchestrator/golden/pr-link1-938ef0eb1/pr-link1-938ef0eb1",
+  "capture_tree": "/home/user/bjj-orchestrator/golden/pr-tagdate-b12f1043c/pr-tagdate-b12f1043c",
   "content_provenance": {
-   "capture_git_head": "938ef0eb1a4f52f45176a3286f26d5968749dcaf",
-   "capture_id": "7f3219c115f04e2c808eaf701e98c0fd",
+   "capture_git_head": "b12f1043c7ff4185e76e3b5b8a60e7bfbf699985",
+   "capture_id": "81e2171ea3c34dbfa41c33b8a63a0b54",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
    "content_files": 6331,
@@ -45,11 +34,11 @@
    },
    "output_identity": {
     "files": 16345,
-    "sha256": "1136311670f74175e1c7ff8b00ec85f2c46c3db44fedf97697c28a5abcbdb0e4"
+    "sha256": "0768682227da7a768c80baf83c5d9d903cb7bd2b3216ce7d5a26a4f176bdcfad"
    },
    "output_roots": [
-    "/home/user/bjj-orchestrator/qz/cap-link1/source/public",
-    "/home/user/bjj-orchestrator/golden/pr-link1-938ef0eb1/pr-link1-938ef0eb1"
+    "/home/user/bjj-orchestrator/qz/cap-tagdate/source/public",
+    "/home/user/bjj-orchestrator/golden/pr-tagdate-b12f1043c/pr-tagdate-b12f1043c"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"

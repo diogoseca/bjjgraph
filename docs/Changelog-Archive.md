@@ -28655,3 +28655,17 @@ Both holds stay off; with them off nothing changes for any visitor. Edge only (`
 **Not killable by a unit:** removing build.ts's `.sort()` of the Markdown paths. The listing test hands over the build's input order itself; on a built site TAG_ORDER checks the real order.
 
 **What a capture moves, and the standing rule.** Only the tag pages: each listed date and each list's order, each all-tags block's first ten, and the two SEO rows the tag pages hold (`tags/index`, `tags/beginner`). From this version on, a capture's tag pages no longer move with the build's day; they move only when a listed page is committed.
+
+**The capture.** `pr-tagdate-b12f1043c` captured the candidate b12f1043c and was accepted on 17 Dec 2026. The first verify refused 3 of its 16,345 files: privacy.html, sitemap.xml and index.xml. The capture caught a model assumption, not a build fault.
+- **The assumption.** The model read "no content file changed since the golden" as "every page keeps the golden's date". The build does not date a page by its newest commit. Its date walk (`source/quartz/util/publication.ts`) takes the FIRST record listing the page in `git log --topo-order --diff-merges=combined` from HEAD.
+- **What that walk found.** From the candidate, the first record for `content/privacy.md` is SIDE2's put-back of that file (merged as v1.409.0, 04:09:28Z), a net-zero edit. From the golden's commit it was LINK1's commit at 04:18:33Z.
+- **Why the model's guard missed it.** The guard "no commit since the golden touched content/" ran a plain `git log`, and git's history simplification hid both SIDE2 commits.
+- **The second revision of the model replays the walk.** On the golden's own commit it reproduces all 4,547 sitemap `<lastmod>`s (none from lastmod.ts's native fallback, 17 from a combined merge record), every page's two date tokens and "Last updated" day, and the feed byte for byte. At the candidate it predicts exactly one date move (privacy, 04:18:33Z → 04:09:28Z), that page's two date tokens, its one `<lastmod>`, and the feed's ten (Privacy out, North-South in).
+- **Its verify passed on all 16,345 files:**
+  - 73 tag pages and 3 re-dated files;
+  - 5,063 payload files and 566 dev-hub files;
+  - `_routes.json`;
+  - 10,639 files at the golden's bytes.
+
+  The gate passes on the captured site.
+- **The re-seeded baselines.** The census moves only its provenance. The SEO baseline moves `tags/index` (text 10,401 → 10,408 characters) and `tags/beginner` (hash only).
