@@ -167,11 +167,11 @@ description: "{{ data.description }}"
 <p class="also-known-as"><em>Also known as:</em> {% for alias in data.aliases %}<strong>{{ alias | e }}</strong>{{ ", " if not loop.last else "" }}{% endfor %}</p>
 {%- endif %}
 {%- if data.family is defined and data.family %}
-<p class="part-of-family"><em>Part of the</em> <strong>{% if resolve.family_exists(data.family) %}[[Families/{{ data.family }}|{{ data.family | e }}]]{% else %}{{ data.family | e }}{% endif %}</strong> <em>family</em></p>
+<p class="part-of-family"><em>Part of the</em> <strong>{% if resolve.family_exists(data.family) %}<a href="/Families/{{ data.family | quartz_url_slug | e }}">{{ data.family | e }}</a>{% else %}{{ data.family | e }}{% endif %}</strong> <em>family</em></p>
 {%- endif %}
 {%- if data.disambiguations is defined and data.disambiguations %}
 {%- for d in data.disambiguations %}
-<p class="often-confused-with"><em>Often confused with</em> <strong>{% if resolve.page_exists(d.name) %}[[{{ resolve(d.name) }}|{{ d.name | e }}]]{% else %}{{ d.name | e }}{% endif %}</strong> — {{ d.reason | e }}</p>
+<p class="often-confused-with"><em>Often confused with</em> <strong>{% if resolve.page_exists(d.name) %}<a href="/{{ resolve(d.name) | quartz_url_slug | e }}">{{ d.name | e }}</a>{% else %}{{ d.name | e }}{% endif %}</strong> — {{ d.reason | e }}</p>
 {%- endfor %}
 {%- endif %}
 </aside>

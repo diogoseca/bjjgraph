@@ -128,7 +128,7 @@ description: "Master the Heel Hook in BJJ. Complete safety-first guide covering 
 </div>
 
 <aside class="entity-relations">
-<p class="often-confused-with"><em>Often confused with</em> <strong>[[Submissions/Toe Hold|Toe Hold]]</strong> — the Toe Hold attacks the ankle/foot via rotation — a different joint</p>
+<p class="often-confused-with"><em>Often confused with</em> <strong><a href="/Submissions/Toe-Hold">Toe Hold</a></strong> — the Toe Hold attacks the ankle/foot via rotation — a different joint</p>
 </aside>
 <section id="overview" class="content-section">
 
