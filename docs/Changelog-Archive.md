@@ -27819,3 +27819,99 @@ account's verdicts, and the held real pages' scripts.
 | E02 | a held page drops postscript.js | the held real pages' scripts (14) |
 
 **Payload.** Deferred 591,990 → 593,022 B (+1,032, all of it `reader.js`, 52,732 → 53,764 B), the ceiling to exact measured use in its own commits; 6,978 B remain of the owner's 600,000. The eager bundle does not move (`neural.js` is dev's but its version); eager gzip 398,769 B.
+
+## v1.404.3 — The article's contents list stands on the right: in the grid's right margin, with the same top, rows, eyes, fade and scrolling (TOCR1: the owner's "move the toc right pls"; the orchestrator's brief, 17 Dec 2026)
+
+**What a player sees.** On a computer, where the list shows (1,350px of free width or more, and more than 500px of height), the
+article's contents list (`.ng-reader-toc`, the reader's index) now stands in the grid's RIGHT margin, 24px inside the window's
+right edge. Since U9 b (2026-10-21) it had stood in the left margin. At 1440x900 on Mount's top page: x 1216-1416 (was 24-224),
+top 118 as before, 14 rows, 200px wide. Its rows, eyes, fade and scrolling are the same; row text stays left-aligned. The grid
+keeps its two equal margins, so the article, the question, the Moves row and the film do not move. The left rail keeps the drawer
+button, search, the session button and the account card. Where the margin is narrower than the list, the list stays hidden, as it
+did on the left: at 1280x720 and 1024x768 (drawer shut or open) and at 1440x900 with the drawer open, where the article takes the
+width, unchanged. A phone: unchanged (hidden). The list's name ("Table of contents"), its id (`reader-contents`) and its place
+in the page (the wrap's child, after the reader) are unchanged.
+
+**What else stands on the right, and what each does now.** Surveyed on dev ba131c470 at 1440x900, 1280x720 and 1024x768, drawer
+shut and open, film on: every positioned element reaching the right 260px, and the topmost element down three lines of it.
+- **The legend** (the win bar and its key's place, bottom right, `.ng-legend`, z 1) is the list's foot on the right. It carries
+  `data-map-foot`, the seam the bottom-left player box joined for the left (v1.401.0), so the list ends 12px over its box. The
+  box is kept whether the bar shows, fades or is away. Its one writer (`updateUiShift`) steps it up over a share cue. The same
+  frame asks for the reader's layout (`_layoutLandHorizontal`) and that layout runs on the next frame, so the foot follows the
+  step with no new call.
+- **The reward notice** (4.8s, top right, z 14) stood over the list's heading and first rows. While the list shows, the notice
+  steps left of it, its right edge on the grid's: `--toc-clear`, written by the list's one writer (`layoutNow`), and 20px
+  otherwise. For its 4.8s it then covers the map at the column's top right, as before it covered the column's right 84px. This
+  is the one change outside the list.
+- **The column's controls** (the question's ✕ and arrows, the Moves ✕, the film's ✕ and More videos) sit inside the grid,
+  12px or more left of the list. The overflow of the Moves row and of the film strip is clipped at the grid's edge.
+- **The share cue** (bottom right, z 6): the legend steps over it and the list ends 12px over the legend.
+- No minimap exists on these pages.
+
+**Where.**
+- `neural/src/reader.src.js`, in `layoutNow`:
+  - the list's `lead` is the free area's right edge, less 24 and less its width;
+  - the grid's margin is the same width as before, counted from the left edge;
+  - the band's top reads the drawer button and search wherever the list stands;
+  - it writes the notice's `--toc-clear`, which `destroy` clears.
+- `neural/src/xdc-template.html`: the legend's `data-map-foot`.
+- `neural/src/challenge-feedback.css`: the notice's `right`.
+- `app.src.jsx` is dev's byte for byte.
+
+**Proof.** `e2e/journeys/toc-right.spec.ts` (new, 9 tests, all green on the final bundle). On Mount's top page with its real
+article:
+- **1440x900 and 1440x560, by mouse.** On arrival, with the question taken up, and with a reward notice queued, the list:
+  - stands right of the column, 12px or more clear, and 24px inside the window;
+  - keeps the top (12px under search);
+  - has its foot 12px or more over the legend;
+  - is covered by nothing: more than 40 edge and row points per state, by `elementFromPoint`, own the list. Every fixed control near
+    it (the question's ✕ and arrows, the Moves ✕, the film's ✕ and arrow, the notice's ✕ and View Collection, the share cue)
+    stays clear of it and answers its own point.
+  - At 560, its rows scroll and reach the last.
+  - The notice stands 12px left of the list, and its ✕ is pressed by the mouse.
+- **1440x900, every row.** Each row is pressed by the mouse at its words and brings its section (or the question, the Moves
+  row, the film's home) into view. A section closed by its own ✕ shows its eye on its row, and the row's press opens it.
+- **1920x1080, the drawer open.** The list stands in the free area's right margin, at the reader's own top.
+- **Hidden where it was hidden.** At 1440x900 with the drawer open, and at 1280x720 and 1024x768 (shut and open), the list
+  stays hidden and the notice keeps its 20px corner.
+- **A phone (390x844).** Hidden; name, id and place unchanged.
+- **A share cue at 1440x560.** The legend steps up over the cue, and the list's foot follows it.
+
+Frames before and after at the three sizes, drawer shut, film on and drawer open, were compared by hand (not committed). The
+list moved, the notice moved left of it, and nothing else moved.
+
+**Mutants** (each built alone and served, run against a green control, the build back byte-identical after):
+- **M1**, the list left where it was (`lead` back to the free area's left + 24): red at "the list's box is right of the column".
+- **M2**, the legend not the foot (`data-map-foot` off it): red at "its foot 12px or more over the legend" (1440x560; its foot
+  ran to the window's bottom).
+- **M3**, the notice in its corner (`right: 20px`): red at "the notice stands left of the list".
+- **M4**, the top read only over the list's own x: red at "the same top".
+- **M5**, the explicit `_reader.layout()` this branch first added beside the legend's step: dropped, and the cue test stayed
+  green. That call was redundant by construction (see the legend above), so it is not shipped. A NON-KILL, recorded in the
+  spec's header.
+- **App-mutant rows** (`tests/artifacts/neural_app_mutants.mjs`, on the served bundle):
+  - `cardwidth-prev-over-index` (Previous pushed 32px out of its lane, over the left list) is RETIRED with its subject.
+  - Its mirror, Next pushed 32px right, was run against a green control and NOT KILLED. The question's card is the grid's left
+    half at 1440x900 (268-676, the film's home beside it), so Next stands at 676-720, 496px short of the list. No lane push reaches
+    the list, so `deck-arrows-index`' mirrored claim is true but cannot fail that way; its header records the non-kill, and
+    `landcard-deck`'s like claim says it is no gate against that push (not measured on its page).
+  - What stands beside the list on the right is the column's right edge: the film's More videos arrow ends 12px short of it. The
+    new row `tocr1-film-next-over-index` pushes that arrow 32px over the list: killed, against a green control, at "data-film-next is clear of the list
+    and answers its own point on arrival" (`toc-right`).
+
+**Specs moved with the side (mirrored, none loosened):**
+- `article-sections` ("contents and header targets at 1440x900": the list right of the column and 24px inside the right edge;
+  the surface's inset measured from the right; the same top).
+- `deck-arrows-index` (both deck arrows lie LEFT of the list: WAS right of it; its blind spot is above).
+- `landcard-deck` (1440px chevrons: Next left of the list: WAS Previous right of it; the same blind spot).
+- `reader-index-band`: the band's top reads the drawer button and search anywhere, and the row presses move to the list's x.
+- Green on the final bundle: `toc-right`, `legend-search`, `reader-index-band` and `deck-arrows-index`'s finding 1 (the
+  mutant runner's control). Green on the first cut, which differed only by M5's call: `article-sections`' and `landcard-deck`'s
+  moved tests, the rest of `deck-arrows-index`, the notice tests of `challenges-ui` and `opponent-turn-chain`, `winbar-fade`'s
+  and `map-sleeps`' legend and index tests, and `payload-first-hand`. CI runs the whole suite.
+
+**Payload** (check_payload_budget.py on clean builds: both served app dirs emptied, then `npm run dev:neural:app`):
+- Eager gzip: 398,769 → 398,784 B (+15), 1,216 B under the owner's 400,000. Eager raw: 1,523,692 → 1,523,728 B (+36:
+  neural.css +18 for the notice's `var(--toc-clear, 20px)`, neural.js +18 for the legend's ` data-map-foot="1"`).
+- Deferred raw: 593,022 → 593,194 B (+172), all of it reader.js (53,764 → 53,936 B). The ceiling steps to the measured use in
+  its own commit, and 6,806 B remain of the owner's 600,000.
