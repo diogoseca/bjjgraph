@@ -182,7 +182,7 @@ description: "Master Half Guard Bottom with comprehensive sweeps, submissions, a
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 <aside class="entity-relations">
-<p class="often-confused-with"><em>Often confused with</em> <strong>[[Positions/Demi Guard|Demi Guard]]</strong> — Half Guard traps one leg between both legs; Demi Guard is a distinct gi lapel configuration with a foot on the lapel tail.</p>
+<p class="often-confused-with"><em>Often confused with</em> <strong><a href="/Positions/Demi-Guard">Demi Guard</a></strong> — Half Guard traps one leg between both legs; Demi Guard is a distinct gi lapel configuration with a foot on the lapel tail.</p>
 </aside>
 <section id="overview" class="content-section">
 

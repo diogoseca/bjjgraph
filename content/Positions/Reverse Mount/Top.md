@@ -164,7 +164,7 @@ description: "Master Reverse Mount position in BJJ. Learn transitional control m
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 <aside class="entity-relations">
-<p class="often-confused-with"><em>Often confused with</em> <strong>[[Positions/Mount|Mount]]</strong> — Mount faces toward your opponent, not away</p>
+<p class="often-confused-with"><em>Often confused with</em> <strong><a href="/Positions/Mount">Mount</a></strong> — Mount faces toward your opponent, not away</p>
 </aside>
 <section id="overview" class="content-section">
 

@@ -77,7 +77,7 @@ description: "Master the Achilles Lock leg submission in BJJ. Complete guide cov
 </div>
 
 <aside class="entity-relations">
-<p class="often-confused-with"><em>Often confused with</em> <strong>[[Submissions/Straight Ankle Lock|Straight Ankle Lock]]</strong> — the Straight Ankle Lock hyperextends the ankle joint rather than compressing the tendon</p>
+<p class="often-confused-with"><em>Often confused with</em> <strong><a href="/Submissions/Straight-Ankle-Lock">Straight Ankle Lock</a></strong> — the Straight Ankle Lock hyperextends the ankle joint rather than compressing the tendon</p>
 </aside>
 <section id="overview" class="content-section">
 

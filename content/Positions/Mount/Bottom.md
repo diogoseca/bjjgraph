@@ -204,7 +204,7 @@ description: "Master defensive strategies from bottom Mount in BJJ. Learn system
 
 <aside class="entity-relations">
 <p class="also-known-as"><em>Also known as:</em> <strong>Full Mount</strong>, <strong>Tate Shiho Gatame</strong> <span class="role-hint">(bottom)</span></p>
-<p class="often-confused-with"><em>Often confused with</em> <strong>[[Positions/Reverse Mount|Reverse Mount]]</strong> — Reverse Mount faces away from your opponent, not toward them</p>
+<p class="often-confused-with"><em>Often confused with</em> <strong><a href="/Positions/Reverse-Mount">Reverse Mount</a></strong> — Reverse Mount faces away from your opponent, not toward them</p>
 </aside>
 <section id="overview" class="content-section">
 

@@ -497,8 +497,8 @@
  "Positions/Mount.html": {
   "canonical": "https://bjjgraph.org/Positions/Mount",
   "content_floor": 10446,
-  "content_hash": "c853373c0067af6eecadf112ac18d496889b60144d73699dd450b124c2ae12fb",
-  "content_len": 12247,
+  "content_hash": "67b3f6af1ac4dfc4773010618b767513554656f270183a1a0f64356720ab8079",
+  "content_len": 12219,
   "ldjson": [
    "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/\", \"name\": \"Home\", \"position\": 1}, {\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/Positions/\", \"name\": \"Positions\", \"position\": 2}, {\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/Positions/Mount\", \"name\": \"Mount\", \"position\": 3}]}",
    "{\"@context\": \"https://schema.org\", \"@type\": \"DefinedTerm\", \"description\": \"Mount is the dominant top position where you straddle a supine opponent's midsection, worth 4 IBJJF points and prized as jiu-jitsu's best balance of stifling control and high-percentage submission access.\", \"inDefinedTermSet\": \"https://bjjgraph.org/Positions/\", \"name\": \"Mount\"}",
@@ -536,6 +536,7 @@
    "../../Positions/Mount/Technical-Mount",
    "../../Positions/Mount/Top",
    "../../Positions/North-South",
+   "../../Positions/Reverse-Mount",
    "../../Positions/Side-Control",
    "../../Submissions/Americana/from-Mount/Attacker",
    "../../Submissions/Armbar/Reverse-Armbar-from-Mount/Attacker",
@@ -582,8 +583,8 @@
  "Positions/Mount/Bottom.html": {
   "canonical": "https://bjjgraph.org/Positions/Mount/Bottom",
   "content_floor": 9015,
-  "content_hash": "4e0d6152ab67500ee8b97d1397e3818bd57c56023cef10fafdae0bded58e388b",
-  "content_len": 10534,
+  "content_hash": "5d44488f7de64bfe251023693945319a856b5f9339cf75e1750c0fb93a65bece",
+  "content_len": 10506,
   "ldjson": [
    "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/\", \"name\": \"Home\", \"position\": 1}, {\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/Positions/\", \"name\": \"Positions\", \"position\": 2}, {\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/Positions/Mount-Bottom\", \"name\": \"Mount Bottom\", \"position\": 3}]}",
    "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Allows opponent to distribute full weight making escape nearly impossible and exposing all submission targets The correct approach is: Immediately establish elbow-knee connection frames and maintain slight angle to prevent flat positioning\"}, \"name\": \"What happens if you lying completely flat on back with no defensive frames or angle established?\"}, {\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Opponent posts free hand easily maintaining base while wasting defender's energy and potentially exposing back The correct approach is: Only bridge explosively after properly trapping same-side arm and foot, or use bridge as setup for hip escape\"}, \"name\": \"What happens if you attempting explosive bridge without first trapping opponent's arm and corresponding leg?\"}, {\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Creates immediate vulnerability for Americana, Kimura, and armbar attacks on the extended limbs The correct approach is: Frame on hips and cross-face area using forearm frames rather than extended arm pushing\"}, \"name\": \"What happens if you pushing directly on opponent's chest or shoulders with extended straight arms?\"}, {\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Gives up back control to opponent who can insert hooks easily into the exposed space The correct approach is: Create space through shrimping first, then turn only when sufficient distance prevents hook insertion\"}, \"name\": \"What happens if you turning to side prematurely without creating sufficient space through hip escape first?\"}, {\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Rapid energy depletion with minimal position improvement as arms fatigue against body weight The correct approach is: Focus on hip escape mechanics and leg drive rather than arm strength for sustainable escape\"}, \"name\": \"What happens if you using only upper body strength for escape attempts without engaging hip escape mechanics?\"}]}",
@@ -617,6 +618,7 @@
    "../../../Positions/Half-Guard",
    "../../../Positions/Half-Guard/Deep-Half-Guard",
    "../../../Positions/Open-Guard",
+   "../../../Positions/Reverse-Mount",
    "../../../Positions/Turtle",
    "../../../Transitions/Bridge-and-Roll",
    "../../../Transitions/Bridge-and-Roll/Attacker",
@@ -652,8 +654,8 @@
  "Positions/Mount/Top.html": {
   "canonical": "https://bjjgraph.org/Positions/Mount/Top",
   "content_floor": 8828,
-  "content_hash": "c8c6a6f6d8043ee6e04e06e0f5423a993eb36a4a1d62e8d5af7f9e38535e492a",
-  "content_len": 10357,
+  "content_hash": "c36c93fbbed672dae704dbb889f152f6b06a4e2081e81069fa85f74d1b2b7bb0",
+  "content_len": 10329,
   "ldjson": [
    "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/\", \"name\": \"Home\", \"position\": 1}, {\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/Positions/\", \"name\": \"Positions\", \"position\": 2}, {\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/Positions/Mount-Top\", \"name\": \"Mount Top\", \"position\": 3}]}",
    "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Vulnerable to explosive upa or bridge escapes resulting in complete position reversal to closed guard The correct approach is: Maintain hips at solar plexus level with wide base until deliberately advancing to high mount with grips established\"}, \"name\": \"What happens if you sitting too high on opponent's chest without establishing proper base control first?\"}, {\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Creates space for opponent's hip escape and knee insertion leading to guard recovery The correct approach is: Keep hands close to opponent's body using tight grips and maintaining chest-to-chest pressure throughout\"}, \"name\": \"What happens if you posting hands too far from opponent's body during submission transitions?\"}, {\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Opponent escapes mount during overcommitted finish attempt, returning to neutral or guard position The correct approach is: Establish dominant grips and verify control before progressing methodically to submission finish\"}, \"name\": \"What happens if you committing to submissions prematurely without establishing dominant grip control?\"}, {\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Opponent builds progressively stronger frames and eventually creates enough space for guard recovery The correct approach is: Immediately advance to high mount or attack the framing arms when frames are established\"}, \"name\": \"What happens if you allowing opponent to establish frames without immediately transitioning or attacking?\"}, {\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Gives opponent time to develop effective defensive strategy and build frames for escape The correct approach is: Constantly threaten submissions or advance position to maintain offensive pressure and defensive uncertainty\"}, \"name\": \"What happens if you remaining static in low mount without threatening submissions or advancing position?\"}]}",
@@ -693,6 +695,7 @@
    "../../../Positions/Mount/Mounted-Triangle/Attacker",
    "../../../Positions/Mount/S-Mount",
    "../../../Positions/Mount/Technical-Mount",
+   "../../../Positions/Reverse-Mount",
    "../../../Post-and-re-settle/Attacker",
    "../../../Submissions/Americana",
    "../../../Submissions/Americana/Attacker",
@@ -1255,8 +1258,8 @@
  "Submissions/Achilles-Lock.html": {
   "canonical": "https://bjjgraph.org/Submissions/Achilles-Lock",
   "content_floor": 4212,
-  "content_hash": "6bc8689db42325195cbc6b3bd1bee9a1e40dd6fa67088b82c34baaac2979339b",
-  "content_len": 4956,
+  "content_hash": "13233a451796343d7556d0682b2d8d090172de018ca54ee4c1e23db80c66a467",
+  "content_len": 4920,
   "ldjson": [
    "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/\", \"name\": \"Home\", \"position\": 1}, {\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/Submissions/\", \"name\": \"Submissions\", \"position\": 2}, {\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/Submissions/Achilles-Lock\", \"name\": \"Achilles Lock\", \"position\": 3}]}",
    "{\"@context\": \"https://schema.org\", \"@type\": \"CollectionPage\", \"dateModified\": \"<volatile>\", \"datePublished\": \"<volatile>\", \"description\": \"Master the Achilles Lock leg submission in BJJ. Complete guide covering setup mechanics, finishing details, and safety protocols from Ashi Garami positions.\", \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"BJJ Graph\", \"url\": \"https://bjjgraph.org\"}, \"name\": \"Achilles Lock\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"BJJ Graph\", \"url\": \"https://bjjgraph.org\"}}",
@@ -1625,14 +1628,14 @@
  },
  "_meta": {
   "content_provenance": {
-   "capture_git_head": "d03c15e73db50b49aeaf9c8ccf003d962bed85b8",
-   "capture_id": "81f99641a8c54a17af891e18855bea2d",
+   "capture_git_head": "938ef0eb1a4f52f45176a3286f26d5968749dcaf",
+   "capture_id": "7f3219c115f04e2c808eaf701e98c0fd",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
    "content_files": 6331,
    "content_md": 4549,
    "content_scope": "content-excluding-obsidian-v1",
-   "content_tree": "2a58eee5707770d8384d21b7e1fbc827ab3c0662",
+   "content_tree": "2d30d80d52a45ac60606f46278248b12b4e36af0",
    "dirty_paths_end": [],
    "dirty_paths_start": [],
    "environment_assertions": {
@@ -1656,12 +1659,12 @@
     }
    },
    "output_identity": {
-    "files": 15836,
-    "sha256": "c7779a3c751ea3c19e843f29b661b6925293b1aaa07d21bcdbe09383b943cc9f"
+    "files": 16345,
+    "sha256": "1136311670f74175e1c7ff8b00ec85f2c46c3db44fedf97697c28a5abcbdb0e4"
    },
    "output_roots": [
-    "/home/user/bjj-orchestrator/qz/capture-origin-coherence-p2b/source/public",
-    "/home/user/bjj-orchestrator/scratch/wording/capture/capwb4-d03c15e73/pr-wordb4-d03c15e73"
+    "/home/user/bjj-orchestrator/qz/cap-link1/source/public",
+    "/home/user/bjj-orchestrator/golden/pr-link1-938ef0eb1/pr-link1-938ef0eb1"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"
@@ -1738,7 +1741,7 @@
  "tags/beginner.html": {
   "canonical": "https://bjjgraph.org/tags/beginner",
   "content_floor": 199,
-  "content_hash": "5c7ff939a8f93bf6b5c9d4f7a70aac6681dac04b2b8815d0dd2e0491a66c8710",
+  "content_hash": "18ce56b79bb544d804cb75a6ae5180bad68e3bd9c35b7f38b767a4e8a5c8b880",
   "content_len": 235,
   "ldjson": [
    "{\"@context\": \"https://schema.org\", \"@type\": \"Organization\", \"description\": \"Free Brazilian jiu-jitsu study app with an interactive technique map, flashcards, and simulated rolls\", \"logo\": \"https://bjjgraph.org/static/icon.png\", \"name\": \"BJJ Graph\", \"sameAs\": [\"https://github.com/diogoseca/bjjgraph\"], \"url\": \"https://bjjgraph.org\"}"
@@ -1765,8 +1768,8 @@
  "tags/index.html": {
   "canonical": "https://bjjgraph.org/tags/",
   "content_floor": 8858,
-  "content_hash": "2c75d2c49e93fd72ae35bd1acbe24ff8b136141f2e54e2a8eced0ca812ac86cb",
-  "content_len": 10422,
+  "content_hash": "41efa2c4d43dd428ea6c12fd043d796d8a02d62350230b92c1fd92e739f0d8eb",
+  "content_len": 10401,
   "ldjson": [
    "{\"@context\": \"https://schema.org\", \"@type\": \"Organization\", \"description\": \"Free Brazilian jiu-jitsu study app with an interactive technique map, flashcards, and simulated rolls\", \"logo\": \"https://bjjgraph.org/static/icon.png\", \"name\": \"BJJ Graph\", \"sameAs\": [\"https://github.com/diogoseca/bjjgraph\"], \"url\": \"https://bjjgraph.org\"}"
   ],
