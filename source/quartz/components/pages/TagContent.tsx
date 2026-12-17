@@ -93,7 +93,12 @@ export default ((opts?: Partial<TagContentOptions>) => {
                         </>
                       )}
                     </p>
-                    <PageList limit={options.numPages} {...listProps} sort={opts?.sort} />
+                    <PageList
+                      limit={options.numPages}
+                      {...listProps}
+                      sort={opts?.sort}
+                      dateType="modified"
+                    />
                   </div>
                 </div>
               )
@@ -114,7 +119,7 @@ export default ((opts?: Partial<TagContentOptions>) => {
           <div class="page-listing">
             <p>{i18n(cfg.locale).pages.tagContent.itemsUnderTag({ count: pages.length })}</p>
             <div>
-              <PageList {...listProps} />
+              <PageList {...listProps} dateType="modified" />
             </div>
           </div>
         </div>

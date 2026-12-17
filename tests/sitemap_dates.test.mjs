@@ -26,9 +26,33 @@
 //   - drop the URLS floor                                              … kills "empty"
 //   - head_time() answers the clock when git fails                     … kills "git cannot date HEAD"
 //   - drop the FUTURE check, or the INVALID check                      … kills "future / invalid"
+//
+// THE TAG LISTINGS (TAGDATE, v1.410.2). The same gate reads the tag pages beside the sitemap
+// (tags/*.html). Every case above gets an HONEST tag tree written beside its sitemap: each listed
+// date is its page's own <lastmod> day, in the comparator's order. So the sitemap cases keep their
+// own verdicts, and the TAG_* checks are proven by the cases at the end, one per failure shape:
+//   reads created again   every listed date the build's day       … TAG_SITEMAP_MATCH, TAG_DISTINCT_DAYS
+//   …on one commit's day  the same, where the truth is one day     … TAG_SITEMAP_MATCH alone
+//   tiebreak removed      one commit's pages in input order       … TAG_ORDER
+//   a day after HEAD      one listed date the day after the commit … TAG_SITEMAP_MATCH, TAG_AFTER_HEAD
+//   forced equal          every listed date one honest day        … TAG_SITEMAP_MATCH, TAG_DISTINCT_DAYS
+//   one commit            every listed page from one commit: ONE day, which is v1.410.2's honest
+//                         listing (all 26 tag-listed pages last changed on 21 Sep 2026) — must PASS
+//   no tag pages / not in the sitemap / undated / the build's zone
+// The real "reads created" build is the LINK1 capture of v1.408.1: red on TAG_SITEMAP_MATCH (266 of
+// 266) and TAG_ORDER (59 of 122 pairs), recorded in docs/Changelog-Archive.md (v1.410.2).
+// "Forced equal" is invisible on v1.410.2's real build, whose honest listing is already one day.
+//
+// MUTANTS OF THE TAG CHECKS (each run on v1.410.2):
+//   - drop the TAG_SITEMAP_MATCH comparison                            … kills "reads created", "a day after HEAD"
+//   - compare equal times without the title and slug                   … kills "tiebreak removed"
+//   - local_day() → the UTC day                                        … kills "the build's zone"
+//   - drop the TAG_PAGES / TAG_ITEMS floors                            … kills "no tag pages"
+//   - `day > head_day` → `day > now_day` in TAG_AFTER_HEAD             … kills "a day after HEAD"
+//   - TAG_DISTINCT_DAYS against a fixed floor of 2                     … kills "one commit"
 import test from "node:test"
 import assert from "node:assert/strict"
-import { mkdtempSync, rmSync, writeFileSync } from "node:fs"
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs"
 import { tmpdir } from "node:os"
 import { join, resolve } from "node:path"
 import { spawnSync } from "node:child_process"
@@ -48,15 +72,60 @@ function sitemap(dates) {
   return `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls}</urlset>`
 }
 
-function run(dates, extra = []) {
+// ── the tag tree beside each sitemap ──
+// TAGS tag pages of PER items, page k listing P/(k*PER) .. P/(k*PER+PER-1), plus tags/index.html
+// with each tag's block. A listed item prints its page's <lastmod> as the build prints a day
+// (en-US, short month, two-digit day) in the zone the gate runs in (TZ, UTC unless a case sets it).
+const TAGS = 72
+const PER = 4
+const day = (iso, timeZone = "UTC") => {
+  const d = new Date(iso)
+  return isNaN(d) ? "Invalid Date" : d.toLocaleDateString("en-US", { year: "numeric", month: "short", day: "2-digit", timeZone })
+}
+const title = (i) => `Page ${String.fromCharCode(65 + ((i * 7) % 26))}${i}`
+// One listed item: what PageList renders for a page (its date, its title, its link from tags/).
+const li = (i, shown) =>
+  `<li class="section-li"><div class="section"><div>${shown === undefined ? "" : `<p class="meta">${shown}</p>`}</div>` +
+  `<div class="desc"><h3><a href="../../P/${i}" class="internal">${title(i)}</a></h3></div></div></li>`
+// The comparator's order: newest first, then lower-case title, then slug (code point order).
+const ordered = (dates, idx) =>
+  [...idx].sort((a, b) => {
+    const ta = Date.parse(dates[a] ?? "") || -Infinity
+    const tb = Date.parse(dates[b] ?? "") || -Infinity
+    if (ta !== tb) return tb - ta
+    const x = title(a).toLowerCase(), y = title(b).toLowerCase()
+    return x < y ? -1 : x > y ? 1 : `P/${a}` < `P/${b}` ? -1 : 1
+  })
+// tags(dates) -> { "t0": [[i, shown], ...], ... }: the honest tree. A case edits it before writing.
+function honestTags(dates, timeZone = "UTC") {
+  const out = {}
+  for (let k = 0; k < TAGS; k++) {
+    const idx = Array.from({ length: PER }, (_, j) => k * PER + j).filter((i) => i < dates.length)
+    out[`t${k}`] = ordered(dates, idx).map((i) => [i, dates[i] === undefined ? undefined : day(dates[i], timeZone)])
+  }
+  return out
+}
+function writeTags(dir, tags) {
+  mkdirSync(join(dir, "tags"), { recursive: true })
+  const ul = (rows) => `<ul class="section-ul">${rows.map(([i, shown]) => li(i, shown)).join("")}</ul>`
+  let index = ""
+  for (const [tag, rows] of Object.entries(tags)) {
+    writeFileSync(join(dir, "tags", `${tag}.html`), `<div class="page-listing"><p>${rows.length} items with this tag.</p><div>${ul(rows)}</div></div>`)
+    index += `<div><h2><a class="internal tag-link" href="../tags/${tag}">${tag}</a></h2><div class="page-listing">${ul(rows.slice(0, 10))}</div></div>`
+  }
+  if (Object.keys(tags).length) writeFileSync(join(dir, "tags", "index.html"), `<div>${index}</div>`)
+}
+
+function run(dates, extra = [], { tags, tz = "UTC" } = {}) {
   const dir = mkdtempSync(join(tmpdir(), "sitemap-dates-"))
   try {
     const file = join(dir, "sitemap.xml")
     writeFileSync(file, sitemap(dates))
+    writeTags(dir, tags ?? honestTags(dates, tz))
     const r = spawnSync(
       "python3",
       [GATE, "--sitemap", file, "--head-time", HEAD, "--now", NOW, ...extra],
-      { encoding: "utf8" },
+      { encoding: "utf8", env: { ...process.env, TZ: tz } },
     )
     return { status: r.status, out: r.stdout + r.stderr }
   } finally {
@@ -136,13 +205,14 @@ test("without --head-time the gate reads HEAD from git and fails if it cannot", 
   try {
     const file = join(dir, "sitemap.xml")
     writeFileSync(file, sitemap(honest))
-    const r = spawnSync("python3", [GATE, "--sitemap", file], { encoding: "utf8" })
+    writeTags(dir, honestTags(honest))
+    const r = spawnSync("python3", [GATE, "--sitemap", file], { encoding: "utf8", env: { ...process.env, TZ: "UTC" } })
     assert.equal(r.status, 0, r.stdout + r.stderr)
     assert.match(r.stdout, /after HEAD \(20\d\d-/)
     // git cannot answer: a named FAIL and exit 1, never a skip, never a traceback.
     const broken = spawnSync("python3", [GATE, "--sitemap", file], {
       encoding: "utf8",
-      env: { ...process.env, GIT_DIR: join(dir, "no-such-repo") },
+      env: { ...process.env, TZ: "UTC", GIT_DIR: join(dir, "no-such-repo") },
     })
     assert.equal(broken.status, 1, broken.stdout + broken.stderr)
     assert.match(broken.stdout, /^FAIL HEAD_TIME git could not date HEAD/m)
@@ -150,4 +220,105 @@ test("without --head-time the gate reads HEAD from git and fails if it cannot", 
   } finally {
     rmSync(dir, { recursive: true, force: true })
   }
+})
+
+// ── THE TAG LISTINGS (TAGDATE, v1.410.2) ──
+const tagFails = (out) => fails(out).filter((t) => t.startsWith("TAG_"))
+const edit = (tags, fn) => Object.fromEntries(Object.entries(tags).map(([t, rows]) => [t, rows.map((r, n) => fn(r, t, n))]))
+
+test("honest tag listings pass and say what they counted", () => {
+  const r = run(honest)
+  assert.equal(r.status, 0, r.out)
+  assert.match(r.out, new RegExp(`Tag listings: ${TAGS + 1} tag pages, ${TAGS * 2} lists, ${TAGS * PER * 2} items; ` +
+    `${TAGS * PER * 2} compared with <lastmod> \\(0 not in the sitemap\\); (\\d+) listed day\\(s\\) against \\1; ` +
+    `${TAGS * (PER - 1) * 2} order pairs; days in zone UTC`), r.out)
+  assert.match(r.out, /^PASS tag listings/m)
+})
+
+test("one commit: every listed page from one commit is ONE honest day, and passes", () => {
+  // v1.410.2's real listing: all 26 tag-listed pages last changed in one commit (21 Sep 2026).
+  const listed = new Set(Array.from({ length: TAGS * PER }, (_, i) => i))
+  const one = honest.map((d, i) => (listed.has(i) ? "2026-09-21T13:20:40.000Z" : d))
+  const r = run(one)
+  assert.equal(r.status, 0, r.out)
+  assert.match(r.out, /1 listed day\(s\) against 1;/)
+})
+
+test("reads created again: every listed date the build's day is red on SITEMAP_MATCH and DISTINCT_DAYS", () => {
+  const r = run(honest, [], { tags: edit(honestTags(honest), ([i]) => [i, day(NOW)]) })
+  assert.equal(r.status, 1, r.out)
+  assert.deepEqual(tagFails(r.out), ["TAG_SITEMAP_MATCH", "TAG_DISTINCT_DAYS"], r.out)
+  assert.match(r.out, /TAG_DISTINCT_DAYS the listings span 1 day\(s\), their pages' <lastmod>s \d+/)
+})
+
+test("forced to the build's day when the truth is one commit: red on SITEMAP_MATCH alone", () => {
+  // v1.410.2's real shape (all 26 tag-listed pages from one commit, 21 Sep): both sides span ONE
+  // day, so the distinct-days count cannot see the collapse and the equality check must. The real
+  // build that did this is the LINK1 capture (266 of 266 listed dates on the build's day).
+  const one = honest.map((d, i) => (i < TAGS * PER ? "2026-09-21T13:20:40.000Z" : d))
+  const r = run(one, [], { tags: edit(honestTags(one), ([i]) => [i, day(NOW)]) })
+  assert.equal(r.status, 1, r.out)
+  assert.deepEqual(tagFails(r.out), ["TAG_SITEMAP_MATCH"], r.out)
+  assert.match(r.out, new RegExp(`TAG_SITEMAP_MATCH ${TAGS * PER * 2}: `))
+})
+
+test("tiebreak removed: one commit's pages left in input order are red on TAG_ORDER alone", () => {
+  // Two pages per tag share one commit's time; listed in index order, which is not title order.
+  const tie = honest.map((d, i) => (i % PER < 2 ? "2026-07-01T10:00:00.000Z" : "2026-06-01T10:00:00.000Z"))
+  const tags = honestTags(tie)
+  const byIndex = Object.fromEntries(Object.entries(tags).map(([t, rows]) => [t, [...rows].sort((a, b) => a[0] - b[0])]))
+  assert.notDeepEqual(byIndex, tags, "the fixture must put some tie out of title order")
+  const r = run(tie, [], { tags: byIndex })
+  assert.equal(r.status, 1, r.out)
+  assert.deepEqual(tagFails(r.out), ["TAG_ORDER"], r.out)
+  assert.ok(fails(r.out).every((t) => t.startsWith("TAG_") || t === "DISTINCT_DAYS"), r.out)
+})
+
+test("a listed date one day after the commit is red on SITEMAP_MATCH and AFTER_HEAD", () => {
+  const tags = edit(honestTags(honest), ([i, shown], t, n) => [i, t === "t3" && n === 0 ? "Dec 08, 2026" : shown])
+  const r = run(honest, ["--now", "2026-12-09T12:00:00Z"], { tags })
+  assert.equal(r.status, 1, r.out)
+  assert.deepEqual(tagFails(r.out), ["TAG_SITEMAP_MATCH", "TAG_AFTER_HEAD"], r.out)
+  // the page and its tags/index.html block both print it
+  assert.match(r.out, /TAG_AFTER_HEAD 2: 2026-12-08 at tags\/index\.html -> P\/15; 2026-12-08 at tags\/t3\.html -> P\/15/)
+})
+
+test("all dates forced equal (one honest day) is red on SITEMAP_MATCH and DISTINCT_DAYS", () => {
+  const r = run(honest, [], { tags: edit(honestTags(honest), ([i]) => [i, day(honest[0])]) })
+  assert.equal(r.status, 1, r.out)
+  assert.deepEqual(tagFails(r.out), ["TAG_SITEMAP_MATCH", "TAG_DISTINCT_DAYS"], r.out)
+})
+
+test("no tag pages is not clean", () => {
+  const r = run(honest, [], { tags: {} })
+  assert.equal(r.status, 1, r.out)
+  assert.deepEqual(tagFails(r.out), ["TAG_PAGES", "TAG_ITEMS", "TAG_COMPARED"], r.out)
+  assert.match(r.out, /Tag listings: 0 tag pages, 0 lists, 0 items/)
+})
+
+test("listed pages missing from the sitemap are counted, and above 1% they fail", () => {
+  const short = honest.slice(0, TAGS * PER - 20) // the last 20 listed pages have no <url>
+  const r = run(short, [], { tags: honestTags(honest) })
+  assert.equal(r.status, 1, r.out)
+  assert.deepEqual(tagFails(r.out), ["TAG_COMPARED"], r.out)
+  assert.match(r.out, /\(40 not in the sitemap\)/)
+})
+
+test("an undated or unreadable listed date is red", () => {
+  const undated = run(honest, [], { tags: edit(honestTags(honest), ([i, shown], t, n) => [i, t === "t1" && n === 1 ? undefined : shown]) })
+  assert.deepEqual(tagFails(undated.out), ["TAG_UNDATED"], undated.out)
+  const bad = run(honest, [], { tags: edit(honestTags(honest), ([i, shown], t, n) => [i, t === "t1" && n === 1 ? "Invalid Date" : shown]) })
+  assert.deepEqual(tagFails(bad.out), ["TAG_INVALID"], bad.out)
+})
+
+test("the build's zone: a day printed in Lisbon summer time matches there, and not in UTC", () => {
+  // 23:30 UTC on 1 Jul is 2 Jul in Lisbon (UTC+1): the listing prints the build zone's day, as the
+  // page's own "Last updated" line does, and the gate compares in the zone it runs in.
+  const late = honest.map((d, i) => (i < TAGS * PER ? "2026-07-01T23:30:00.000Z" : d))
+  const lisbon = honestTags(late, "Europe/Lisbon")
+  assert.equal(lisbon.t0[0][1], "Jul 02, 2026")
+  const there = run(late, [], { tags: lisbon, tz: "Europe/Lisbon" })
+  assert.equal(there.status, 0, there.out)
+  const utc = run(late, [], { tags: lisbon, tz: "UTC" })
+  assert.deepEqual(tagFails(utc.out), ["TAG_SITEMAP_MATCH"], utc.out)
 })

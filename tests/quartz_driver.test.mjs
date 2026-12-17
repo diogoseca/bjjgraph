@@ -1177,14 +1177,21 @@ test("shards retain cross-boundary heading, page and nested transclusion targets
 
 test("global main tag listings retain other pages' tags, titles, links and date ordering", (t) => {
   const f = fixture(t);
-  // This fixture alone gives Top a later created date; the shared parity fixture stays fixed.
-  // Without corpus-wide dates the alphabetical fallback would put Mount before Mount Top.
+  // TAGDATE (v1.410.2): a tag listing prints each page's MODIFIED date (frontmatter `lastmod`
+  // here; a page's last commit in the real build), newest first, equal times by title. This fixture
+  // alone gives Top a LATER modified date and an EARLIER created one than Mount, so the listing that
+  // read `created` (Mount Jan 02, 2024 above Top Jan 02, 2023) and the one that reads `modified`
+  // (Top Jan 02, 2025 above Mount Feb 03, 2024) differ in both the dates and the order. With equal
+  // modified dates the title tiebreak would put Mount before Mount Top. The shared parity fixture
+  // stays fixed.
   f.put(
     "content/Positions/Mount/Top.md",
-    `${frontmatter("Mount Top", "tags: [fixture]\n").replace(
-      "date: 2024-01-02T03:04:05Z",
-      "date: 2025-01-02T03:04:05Z",
-    )}\n# Top\n\n[[Positions/Mount]]\n`,
+    `${frontmatter("Mount Top", "tags: [fixture]\n")
+      .replace("date: 2024-01-02T03:04:05Z", "date: 2023-01-02T03:04:05Z")
+      .replace(
+        "lastmod: 2024-02-03T04:05:06Z",
+        "lastmod: 2025-01-02T03:04:05Z",
+      )}\n# Top\n\n[[Positions/Mount]]\n`,
   );
   const result = runBuild(f, 2);
   assert.equal(result.status, 0, result.log);
@@ -1211,7 +1218,7 @@ test("global main tag listings retain other pages' tags, titles, links and date 
     const link = markup.match(/<a\b[^>]*href="([^"]+)"[^>]*>([^<]*)<\/a>/);
     const date = markup.match(/<p class="meta">([^<]+)<\/p>/);
     assert.ok(link, "each listed page needs a title and link");
-    assert.ok(date, "each listed page needs its created date");
+    assert.ok(date, "each listed page needs its modified date");
     return { title: link[2], href: link[1], date: date[1] };
   });
   assert.deepEqual(rows, [
@@ -1220,7 +1227,7 @@ test("global main tag listings retain other pages' tags, titles, links and date 
       href: "../../Positions/Mount/Top",
       date: "Jan 02, 2025",
     },
-    { title: "Mount", href: "../../Positions/Mount", date: "Jan 02, 2024" },
+    { title: "Mount", href: "../../Positions/Mount", date: "Feb 03, 2024" },
   ]);
   console.log(
     "Other-page metadata coverage: 1 synthetic tag page lists 2 source pages with titles, links and distinct dates in descending order",
