@@ -102,11 +102,12 @@ const notes = (db) => Object.fromEntries(db.db.prepare("SELECT what, n FROM mete
 // both sides there (no sooner than 250 ms, so a bound cut to nothing cannot pass for one; within 1 s).
 beforeEach((t) => t.mock.timers.enable({ apis: ["setTimeout"] }));
 
-test("the numbers are named variables with defaults: a visitor's 30, a connection's 90 (factor 3); anything but digits is the default", () => {
-  assert.deepEqual(METER_DEFAULTS, { visitorLimit: 30, netFactor: 3 });
-  assert.deepEqual(meterNumbers({}), { visitorLimit: 30, netFactor: 3, networkLimit: 90 });
-  assert.deepEqual(meterNumbers({ METER_VISITOR_LIMIT: " 20 ", METER_NET_FACTOR: "2" }), { visitorLimit: 20, netFactor: 2, networkLimit: 40 });
-  for (const bad of ["", " ", "x", "-1", "1.5", "3e2"]) assert.deepEqual(meterNumbers({ METER_VISITOR_LIMIT: bad, METER_NET_FACTOR: bad }), { visitorLimit: 30, netFactor: 3, networkLimit: 90 }, JSON.stringify(bad));
+test("the numbers are named variables with defaults: a visitor's 30, a connection's 90 (factor 3), its free claims 300 (factor 10); anything but digits is the default", () => {
+  assert.deepEqual(METER_DEFAULTS, { visitorLimit: 30, netFactor: 3, freeFactor: 10 });
+  assert.deepEqual(meterNumbers({}), { visitorLimit: 30, netFactor: 3, networkLimit: 90, freeFactor: 10, freeLimit: 300 });
+  assert.deepEqual(meterNumbers({ METER_VISITOR_LIMIT: " 20 ", METER_NET_FACTOR: "2", METER_FREE_FACTOR: " 4 " }), { visitorLimit: 20, netFactor: 2, networkLimit: 40, freeFactor: 4, freeLimit: 80 });
+  assert.deepEqual(meterNumbers({ METER_FREE_FACTOR: "0" }).freeLimit, 0, "a factor of 0 admits no claim");
+  for (const bad of ["", " ", "x", "-1", "1.5", "3e2"]) assert.deepEqual(meterNumbers({ METER_VISITOR_LIMIT: bad, METER_NET_FACTOR: bad, METER_FREE_FACTOR: bad }), { visitorLimit: 30, netFactor: 3, networkLimit: 90, freeFactor: 10, freeLimit: 300 }, JSON.stringify(bad));
 });
 
 test("OFF (no switch, or anything but \"on\"): the very same response, zero store calls, zero subrequests, no log", async () => {
@@ -255,14 +256,149 @@ test("the app's free claims open a page on its own fetch, never on a navigation"
   assert.equal(odd.verdict.state, "over", "only the three claims exist");
 });
 
+// WALL2 (v1.410.0): a claim is admitted into the connection's free list, at most visitor limit × METER_FREE_FACTOR pages a month
+const FREE = (db, month = new Date().toISOString().slice(0, 7)) => {
+  const t = "free_" + month.replace("-", "");
+  return db.db.prepare("SELECT COUNT(*) AS n FROM sqlite_master WHERE type = 'table' AND name = ?").get(t).n ? db.db.prepare(`SELECT COUNT(*) AS n FROM ${t}`).get().n : 0;
+};
+const claimed = (mw, p, env, claim = "landing", ip = "203.0.113.7") => hit(mw, p, { env, headers: { "x-bjj-free": claim, "sec-fetch-mode": "cors", "CF-Connecting-IP": ip } });
+test("a free claim is bounded per connection: its list takes visitor limit × METER_FREE_FACTOR pages, then a claim is judged as if none was made", async () => {
+  const env = ON({ METER_VISITOR_LIMIT: "2", METER_NET_FACTOR: "1", METER_FREE_FACTOR: "3" }), mw = makeAllowance({ fetch: stubFetch() });
+  for (let i = 1; i <= 6; i++) {
+    const r = await claimed(mw, page(i), env, ["answered", "landing", "opened"][i % 3]);
+    assert.deepEqual([r.verdict.state, r.verdict.scope], ["free", "device"], `claim ${i} of 6 is free`);
+    assert.ok(r.body.includes("HELD-BODY"));
+  }
+  assert.equal(FREE(env.METER_DB), 6, "the list holds six pages");
+  assert.equal(rowsOf(env.METER_DB), 0, "a free claim counts nothing");
+  // the list is full: the next claims are read as if none was made, so the connection's own count decides
+  const seventh = await claimed(mw, page(7), env), eighth = await claimed(mw, page(8), env), ninth = await claimed(mw, page(9), env);
+  assert.deepEqual([seventh, eighth, ninth].map((r) => [r.verdict.state, r.verdict.scope]), [["open", "network"], ["open", "network"], ["over", "network"]]);
+  assert.match(ninth.body, /data-allowance-wall/, "past both, the page is held");
+  assert.equal(FREE(env.METER_DB), 6, "a full list takes nothing more");
+  // a page already in the list is free again and spends nothing
+  const again = await claimed(mw, page(3), env, "opened");
+  assert.deepEqual([again.verdict.state, again.verdict.scope], ["free", "device"]);
+  assert.equal(FREE(env.METER_DB), 6);
+  // another connection has a list of its own
+  const other = await claimed(mw, page(9), env, "landing", "198.51.100.23");
+  assert.deepEqual([other.verdict.state, other.verdict.scope], ["free", "device"]);
+  assert.equal(FREE(env.METER_DB), 7);
+  // a navigation's claim is never read, and only the three claims exist
+  assert.equal((await hit(mw, page(9), { env, headers: { "x-bjj-free": "landing", "sec-fetch-mode": "navigate" } })).verdict.state, "over");
+  assert.equal((await hit(mw, page(9), { env, headers: { "x-bjj-free": "because" } })).verdict.state, "over");
+  assert.equal(FREE(env.METER_DB), 7, "neither touched the list");
+});
+test("a factor of 0 admits no claim; a claim with no address or no store is judged as if none was made", async () => {
+  const off = ON({ METER_FREE_FACTOR: "0" }), mw = makeAllowance({ fetch: stubFetch() });
+  const r = await claimed(mw, page(1), off);
+  assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.used], ["open", "network", "1"], "counted, as an unclaimed page");
+  assert.equal(FREE(off.METER_DB), 0);
+  const env = ON();
+  const nowhere = await claimed(mw, page(1), env, "landing", "garbage");
+  assert.deepEqual([nowhere.verdict.state, nowhere.verdict.scope, nowhere.verdict.reason], ["unknown", "network", "no-address"]);
+  const nostore = await claimed(mw, page(1), { METER_HOLD: "on" });
+  assert.deepEqual([nostore.verdict.state, nostore.verdict.scope, nostore.verdict.reason], ["unknown", "network", "store-missing"]);
+  assert.equal(FREE(env.METER_DB), 0);
+});
+test("the free list's bound holds EXACTLY under concurrency: 20 new claims at once at one short of the bound admit one", async () => {
+  const env = ON({ METER_DB: fakeD1({ latency: 3 }), METER_VISITOR_LIMIT: "2", METER_NET_FACTOR: "1", METER_FREE_FACTOR: "5" }), mw = makeAllowance({ fetch: stubFetch() });
+  for (let i = 1; i <= 9; i++) assert.equal((await claimed(mw, page(i), env)).verdict.state, "free");
+  const burst = await Promise.all(Array.from({ length: 20 }, (_, k) => claimed(mw, page(1000 + k), env)));
+  assert.equal(burst.filter((r) => r.verdict.state === "free").length, 1, "one claim admitted");
+  assert.equal(FREE(env.METER_DB), 10, "the list holds exactly its bound");
+  assert.ok(burst.filter((r) => r.verdict.state !== "free").every((r) => r.verdict.scope === "network"), "the rest judged as unclaimed");
+});
 test("the device's own count, sent by the app, can only hold a page back", async () => {
   const env = ON(), mw = makeAllowance({ fetch: stubFetch() });
   const r = await hit(mw, page(1), { env, headers: { "x-bjj-device": "used=30" } });
   assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.limit], ["over", "device", "30"]);
   assert.equal(wallTag(r.body), '<section class="bjj-allowance-wall" data-allowance-wall="" data-allowance-used="30" data-allowance-limit="30">', "the device's count on the wall");
-  assert.equal(env.METER_DB.calls.length, 0, "decided without the store");
+  // nothing counted or listed (a fresh store still mints the month's salt, as any read of it does)
+  assert.equal(env.METER_DB.calls.filter((c) => /^INSERT[\s\S]*\bINTO (reads|free|tally)_/.test(c)).length, 0, "nothing counted: the store is only read");
+  assert.ok(env.METER_DB.calls.some((c) => /^SELECT COUNT\(\*\) AS n, COALESCE\(SUM\(page = \?2\), 0\) AS seen FROM reads_/.test(c)), "the connection's count was read");
   assert.equal((await hit(mw, page(1), { env, headers: { "x-bjj-device": "used=29" } })).verdict.state, "open");
   assert.equal((await hit(mw, page(2), { env, headers: { "x-bjj-device": "used=30", "sec-fetch-mode": "navigate" } })).verdict.state, "open", "not read on a navigation");
+  // no address or no store: the device's count still holds the page (it can only hold)
+  const nowhere = await hit(mw, page(3), { env, headers: { "x-bjj-device": "used=30", "CF-Connecting-IP": "garbage" } });
+  const nostore = await hit(mw, page(3), { env: { METER_HOLD: "on" }, headers: { "x-bjj-device": "used=30" } });
+  assert.deepEqual([nowhere, nostore].map((x) => [x.verdict.state, x.verdict.scope]), [["over", "device"], ["over", "device"]]);
+});
+
+test("WALL2 round 1: a place the connection has counted this month is served whole before the device's count is read: one open, one verdict", async () => {
+  const env = ON(), mw = makeAllowance({ fetch: stubFetch() });
+  // a navigation opens the hub; the app's own fetch of its role pages and the hub again carries the device's count at its limit
+  const nav = await hit(mw, "/Positions/Mount", { env, headers: { "sec-fetch-mode": "navigate" } });
+  assert.deepEqual([nav.verdict.state, nav.verdict.scope, nav.verdict.used], ["open", "network", "1"]);
+  for (const p of ["/Positions/Mount/Top", "/Positions/Mount/Bottom", "/Positions/Mount"]) {
+    const r = await hit(mw, p, { env, headers: { "x-bjj-device": "used=30", "sec-fetch-mode": "cors" } });
+    assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.used], ["counted", "network", "1"], p + ": the connection's own verdict");
+    assert.ok(r.body.includes("HELD-BODY"), p + " whole");
+  }
+  // a place the connection has not counted: the device's count holds it, and counts nothing
+  const other = await hit(mw, "/Positions/Back-Control/Top", { env, headers: { "x-bjj-device": "used=30" } });
+  assert.deepEqual([other.verdict.state, other.verdict.scope], ["over", "device"]);
+  assert.equal(rowsOf(env.METER_DB), 1, "only the navigation's page is counted");
+});
+
+test("WALL2 round 1: the device's count never judges a page the app claims is free; a claim the full list refuses is judged by the connection's count", async () => {
+  const env = ON({ METER_NET_FACTOR: "1", METER_FREE_FACTOR: "1" }), mw = makeAllowance({ fetch: stubFetch() });
+  const P = "/Positions/Mount/Top";
+  assert.equal((await hit(mw, P, { env, headers: { "x-bjj-device": "used=3" } })).verdict.state, "open", "the device opens a page the connection counts");
+  for (let i = 1; i <= 30; i++) assert.equal((await claimed(mw, page(i), env)).verdict.state, "free", `landing ${i} fills the list`);
+  assert.equal(FREE(env.METER_DB), 30, "premise: the list is full");
+  for (const claim of ["opened", "answered"]) {
+    const r = await hit(mw, P, { env, headers: { "x-bjj-free": claim, "x-bjj-device": "used=30", "sec-fetch-mode": "cors" } });
+    assert.deepEqual([r.verdict.state, r.verdict.scope], ["counted", "network"], claim + " with the device at its limit: the connection's verdict, whole");
+  }
+  const nav = await hit(mw, P, { env, headers: { "sec-fetch-mode": "navigate" } });
+  assert.deepEqual([nav.verdict.state, nav.verdict.scope], ["counted", "network"], "the same page by navigation");
+  // a page the connection has not counted, its claim refused: counted by the connection (under its limit), never the device's
+  const fresh = await hit(mw, "/Positions/Back-Control/Top", { env, headers: { "x-bjj-free": "landing", "x-bjj-device": "used=30", "sec-fetch-mode": "cors" } });
+  assert.deepEqual([fresh.verdict.state, fresh.verdict.scope], ["open", "network"]);
+  assert.equal(FREE(env.METER_DB), 30, "a full list takes nothing more");
+});
+
+test("WALL2 round 1: a claim's cost never grows with its list: a listed page is one key read and no write; a new one adds one conditional insert; a refused one one key read more", async () => {
+  const db = fakeD1(), env = ON({ METER_DB: db, METER_VISITOR_LIMIT: "30", METER_FREE_FACTOR: "1" }), mw = makeAllowance({ fetch: stubFetch() });
+  const statements = async (p, claim = "landing") => {
+    const before = db.calls.length, r = await claimed(mw, p, env, claim);
+    return [r.verdict.state, db.calls.slice(before)];
+  };
+  await claimed(mw, page(1), env);   // the isolate warm (the month's salt known)
+  for (let i = 2; i <= 29; i++) await claimed(mw, page(i), env);
+  const [listed, one] = await statements(page(5), "opened");
+  assert.equal(listed, "free");
+  assert.equal(one.length, 1, "a listed page: one statement");
+  assert.match(one[0], /^SELECT 1 AS x FROM free_\d+ WHERE net = \?1 AND page = \?2$/, "a primary-key read");
+  const [added, two] = await statements(page(30));
+  assert.equal(added, "free");
+  assert.equal(two.length, 2, "a new page: the key read and one insert");
+  assert.match(two[1], /^INSERT OR IGNORE INTO free_\d+ .* WHERE coalesce\(\(SELECT n FROM tally_\d+ WHERE net = \?1\), 0\) < \?3$/, "its bound reads the tally's one row");
+  const [refused, three] = await statements(page(31));
+  assert.equal(refused, "open", "the list is full: judged as if unclaimed");
+  assert.equal(three.filter((c) => /free_|tally_/.test(c)).length, 3, "a refused claim: two key reads and the insert that took nothing");
+  assert.ok(db.calls.every((c) => !/COUNT\(\*\)[^;]*FROM (free|tally)_/.test(c)), "no statement counts the list");
+  assert.equal(db.db.prepare("SELECT n FROM " + db.db.prepare("SELECT name FROM sqlite_master WHERE name GLOB 'tally_*'").get().name).get().n, 30, "the tally is the list's length");
+});
+
+test("WALL2 round 1: a claim that meets a failing store is served whole, its reason noted, never held", async () => {
+  const db = fakeD1(), env = ON({ METER_DB: db }), mw = makeAllowance({ fetch: stubFetch() });
+  await hit(mw, page(1), { env });   // the store ready
+  db.failing = /free_/;
+  const r = await claimed(mw, page(2), env);
+  assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.reason], ["unknown", "device", "store-error"]);
+  assert.ok(r.body.includes("HELD-BODY"), "whole");
+  assert.equal(notes(db)["store-error"], 1);
+});
+
+test("WALL2 round 1: a Film Study section this code cannot read to its end is never held with its film dropped: the page is served whole", async () => {
+  const env = ON({ METER_VISITOR_LIMIT: "1", METER_NET_FACTOR: "1" }), mw = makeAllowance({ fetch: stubFetch() });
+  await hit(mw, page(1), { env });
+  const open = PAGE("x").replace("</article>", '<section id="film-study"><h2>Film Study</h2><iframe src="https://www.youtube-nocookie.com/embed/abc"></iframe></article>');
+  const r = await hit(mw, page(2), { env, page: open });
+  assert.deepEqual([r.verdict.state, r.verdict.reason], ["unknown", "no-single-article"], "not held");
+  assert.ok(r.body.includes("HELD-BODY") && r.body.includes("embed/abc"), "whole, the film with it");
 });
 
 // What supabase/allowance_v1.sql's open_page answers through the API gateway (SQLSTATE -> HTTP, the gateway's mapping):
@@ -290,7 +426,9 @@ test("signed in: the database decides; 401/403 are a visitor; 'not a counted pag
   assert.equal(sent.init.headers.apikey, "public-key");
   assert.ok(sent.init.signal, "the call carries an abort signal");
   assert.deepEqual(JSON.parse(sent.init.body), { page: "/Positions/Mount/Top" });
-  assert.equal(env.METER_DB.calls.length, 0, "a signed-in open is not counted on the network");
+  // WALL2 round 2: the account's hold asks whether the connection counted this place (it did not), and counts nothing
+  assert.equal(countedRows(env.METER_DB), 0, "a signed-in open is not counted on the network");
+  assert.equal(env.METER_DB.calls.filter((c) => /^INSERT[\s\S]*\bINTO (reads|free|tally)_/.test(c)).length, 0, "nothing inserted into a count or a list");
   for (const m of ["401", "403"]) {
     mode = m;
     const r = await hit(mw, page(Number(m)), { env, headers: { authorization: "Bearer tok" } });
@@ -332,6 +470,76 @@ test("signed in: a database that does not answer in 800 ms: the page is served w
   assert.deepEqual([r.verdict.state, r.verdict.reason], ["unknown", "account-timeout"]);
   assert.ok(r.body.includes("HELD-BODY"));
   assert.equal(notes(env.METER_DB)["account-timeout"], 1);
+});
+
+// WALL2 round 2: A HOLD NEVER HOLDS A PLACE THE CONNECTION HAS COUNTED, the account's as the device's. With a token the account is
+// still the first judge and is charged as before; only a page the account would hold asks the store whether the connection has
+// counted this place this period, the same read a page the connection judges costs, and inserts nothing. A store that fails or
+// is slow then holds nobody: the page is served whole, its reason noted.
+const SIGNED = { SUPABASE_URL: "https://db.test/", SUPABASE_ANON_KEY: "public-key" };
+const accountSays = (v) => stubFetch({ [RPC]: () => json(v)() });
+const OVER = { state: "over", used: 100, limit: 100, renews: "2027-01-01" }, ROOM = { state: "open", used: 3, limit: 100, renews: "2027-01-01" };
+const reads = (db, from = 0) => db.calls.slice(from).filter((c) => /\b(reads|free|tally)_/.test(c));
+test("WALL2 round 2: a signed-in reader is never held on a place the connection has counted this period, its claim refused and its account over", async () => {
+  const env = ON({ METER_NET_FACTOR: "1", METER_FREE_FACTOR: "1", ...SIGNED }), f = accountSays(OVER), mw = makeAllowance({ fetch: f });
+  const P = "/Positions/Mount/Top";
+  const visit = await hit(mw, P, { env, headers: { "sec-fetch-mode": "navigate" } });
+  assert.deepEqual([visit.verdict.state, visit.verdict.scope], ["open", "network"], "a plain visit: counted by the connection, whole");
+  for (let i = 1; i <= 30; i++) assert.equal((await claimed(mw, page(i), env)).verdict.state, "free", `landing ${i} fills the list`);
+  const from = env.METER_DB.calls.length, rows = rowsOf(env.METER_DB);
+  const app = await hit(mw, P, { env, headers: { "x-bjj-free": "opened", authorization: "Bearer tok", "sec-fetch-mode": "cors" } });
+  assert.deepEqual([app.verdict.state, app.verdict.scope], ["counted", "network"], "the app's own request for the same page: whole, as the visit was");
+  assert.ok(app.body.includes("HELD-BODY") && !wallTag(app.body), "not held");
+  assert.equal(f.calls.length, 1, "the account was asked first, as before");
+  assert.equal(rowsOf(env.METER_DB), rows, "the connection counted nothing more");
+  assert.deepEqual(reads(env.METER_DB, from).filter((c) => /^INSERT/.test(c) && /\breads_/.test(c)), [], "the account's hold inserts nothing into the count");
+  assert.equal(reads(env.METER_DB, from).filter((c) => /^SELECT COUNT\(\*\) AS n, COALESCE/.test(c)).length, 1, "ONE read of the connection's count, the one a page the connection judges costs");
+  const again = await hit(mw, P, { env, headers: { "sec-fetch-mode": "navigate" } });
+  assert.deepEqual([again.verdict.state, again.verdict.scope], ["counted", "network"], "and a plain visit straight after");
+});
+test("WALL2 round 2: with a token the account judges first: room on the account is charged to it, the connection spent or not, the place counted or not", async () => {
+  const env = ON({ METER_NET_FACTOR: "1", METER_FREE_FACTOR: "1", ...SIGNED }), f = accountSays(ROOM), mw = makeAllowance({ fetch: f });
+  for (let i = 1; i <= 30; i++) assert.equal((await hit(mw, page(i), { env, headers: { "sec-fetch-mode": "navigate" } })).verdict.state, "open", `visit ${i} spends the connection`);
+  for (let i = 31; i <= 60; i++) assert.equal((await claimed(mw, page(i), env)).verdict.state, "free", `landing ${i} fills the list`);
+  const fresh = await hit(mw, "/Positions/Back-Control/Top", { env, headers: { "x-bjj-free": "landing", authorization: "Bearer tok", "sec-fetch-mode": "cors" } });
+  assert.deepEqual([fresh.verdict.state, fresh.verdict.scope], ["open", "account"], "a new place, its claim refused, the connection spent: whole, charged to the account");
+  assert.ok(fresh.body.includes("HELD-BODY"));
+  const counted = await hit(mw, page(1), { env, headers: { authorization: "Bearer tok", "sec-fetch-mode": "cors" } });
+  assert.deepEqual([counted.verdict.state, counted.verdict.scope], ["open", "account"], "a place the connection counted: still the account's, charged to it");
+  assert.equal(f.calls.length, 2, "the account asked for both");
+});
+test("WALL2 round 2: account over, the connection under its limit, a place it has NOT counted: held by the account (as before; awaiting the owner's answer)", async () => {
+  const env = ON(SIGNED), mw = makeAllowance({ fetch: accountSays(OVER) });
+  const r = await hit(mw, "/Positions/Back-Control/Top", { env, headers: { authorization: "Bearer tok", "sec-fetch-mode": "cors" } });
+  assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.used, r.verdict.limit], ["over", "account", "100", "100"]);
+  assert.equal(wallTag(r.body), '<section class="bjj-allowance-wall" data-allowance-wall="" data-allowance-used="100" data-allowance-limit="100">', "the account's wall");
+  assert.equal(countedRows(env.METER_DB), 0, "the connection counts nothing for it");
+  // no address or no store: the account's verdict stands, nothing asked of the store
+  const nowhere = await hit(mw, "/Positions/Back-Control/Top", { env, headers: { authorization: "Bearer tok", "CF-Connecting-IP": "garbage" } });
+  const nostore = await hit(mw, "/Positions/Back-Control/Top", { env: { METER_HOLD: "on", ...SIGNED }, headers: { authorization: "Bearer tok" } });
+  assert.deepEqual([nowhere, nostore].map((x) => [x.verdict.state, x.verdict.scope]), [["over", "account"], ["over", "account"]]);
+});
+test("WALL2 round 2: a hold (the device's or the account's) meets a store that fails: the page is served whole, never held, its reason noted", async () => {
+  for (const [who, headers, extra] of [["the device", { "x-bjj-device": "used=30" }, {}], ["the account", { authorization: "Bearer tok" }, SIGNED]]) {
+    const env = ON(extra), mw = makeAllowance({ fetch: accountSays(OVER) });
+    env.METER_DB.failing = /^SELECT COUNT\(\*\) AS n, COALESCE/;
+    const r = await hit(mw, "/Positions/Back-Control/Top", { env, headers: { ...headers, "sec-fetch-mode": "cors" } });
+    assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.reason], ["unknown", "network", "store-error"], who);
+    assert.ok(r.body.includes("HELD-BODY") && !wallTag(r.body), who + ": whole");
+    assert.deepEqual(notes(env.METER_DB), { "store-error": 1 }, who + ": noted");
+  }
+});
+test("WALL2 round 2: a hold (the device's or the account's) meets a store slower than its bound: the page is served whole at the bound, never held", { timeout: 10000 }, async (t) => {
+  t.mock.timers.reset();   // the store's bound is this test's subject: the real clock (FLAKE1, the hook above)
+  for (const [who, headers, extra] of [["the device", { "x-bjj-device": "used=30" }, {}], ["the account", { authorization: "Bearer tok" }, SIGNED]]) {
+    const env = ON(extra), mw = makeAllowance({ fetch: accountSays(OVER) });
+    env.METER_DB.latency = (sql) => (/^SELECT COUNT\(\*\) AS n, COALESCE/.test(sql) ? 700 : 0);
+    const t0 = Date.now(), r = await hit(mw, "/Positions/Back-Control/Top", { env, headers: { ...headers, "sec-fetch-mode": "cors" } });
+    assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.reason], ["unknown", "network", "store-timeout"], who);
+    assert.ok(r.body.includes("HELD-BODY") && !wallTag(r.body), who + ": whole");
+    assert.ok(Date.now() - t0 >= 250, `${who}: the store is given its bound first`);
+    assert.equal(countedRows(env.METER_DB), 0, who + ": nothing counted, on time or late");
+  }
 });
 
 test("a crawler is verified by its engine's published ranges, never by its user-agent alone; unreachable ranges fail open, noted", async () => {
@@ -482,6 +690,25 @@ test("a slow store still counts the page: served whole at once, and the count la
   nextRequest(db);
   const again = await hit(mw, page(6), { env });
   assert.deepEqual([again.verdict.state, again.verdict.used], ["counted", "6"], "the page is this connection's from now on");
+});
+
+test("a slow store still admits the claim: served whole at the bound, the claim lands afterwards, one insert, kept alive by waitUntil", { timeout: 10000 }, async (t) => {
+  const db = fakeD1(), env = ON({ METER_DB: db }), mw = makeAllowance({ fetch: stubFetch() });
+  assert.equal((await claimed(mw, page(1), env)).verdict.state, "free");
+  t.mock.timers.reset();   // the store's bound is this test's subject: the real clock from here
+  db.latency = 1000;
+  const inserts = () => db.calls.filter((c) => /^INSERT OR IGNORE INTO free_/.test(c)).length, before = inserts(), kept = [];
+  const t0 = Date.now(), r = await hit(mw, page(2), { env, kept, headers: { "x-bjj-free": "landing", "sec-fetch-mode": "cors" } }), took = Date.now() - t0;
+  assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.reason], ["unknown", "device", "store-timeout"]);
+  assert.ok(r.body.includes("HELD-BODY"), "served whole");
+  assert.ok(took >= 250 && took < 900, `served at the store's bound, not after the store (${took} ms)`);
+  assert.equal(FREE(db), 1, "not admitted yet when the page went out");
+  const settled = await finish(kept, db);
+  assert.ok(settled.every((x) => x.status === "fulfilled"), "nothing the request kept rejects");
+  assert.equal(FREE(db), 2, "the claim landed after the response");
+  assert.equal(inserts() - before, 1, "one insert: the late claim is the same claim, not a second one");
+  assert.equal(db.calls.filter((c) => /^SELECT 1 AS x FROM free_/.test(c)).length, 2, "one key read each, and an admitted claim reads nothing after its insert");
+  assert.equal(rowsOf(db), 0, "and it counted nothing");
 });
 
 test("the production entry hands the platform's waitUntil through: a slow store's late count is kept and lands", { timeout: 10000 }, async (t) => {
@@ -678,6 +905,18 @@ test("a new month drops only EARLIER months: a late request dated the old month 
   assert.notEqual(env.METER_DB.db.prepare("SELECT net FROM reads_202701 LIMIT 1").get().net, before, "and not last month's");
 });
 
+test("a new month drops every EARLIER month's free list with its counts, never the current one", async () => {
+  const env = ON();
+  const nov = new Date(Date.UTC(2026, 10, 20)), dec = new Date(Date.UTC(2026, 11, 2));
+  const via = (now) => makeAllowance({ fetch: stubFetch(), now: () => now });
+  assert.equal((await claimed(via(nov), page(1), env)).verdict.state, "free");
+  assert.equal(FREE(env.METER_DB, "2026-11"), 1);
+  assert.equal((await claimed(via(dec), page(1), env)).verdict.state, "free", "a new month, a new list");
+  const tables = env.METER_DB.db.prepare("SELECT name FROM sqlite_master WHERE type IN ('table', 'trigger') AND (name GLOB 'free_*' OR name GLOB 'reads_*' OR name GLOB 'tally_*') ORDER BY name").all().map((x) => x.name);
+  assert.deepEqual(tables, ["free_202612", "free_202612_n", "reads_202612", "tally_202612"], "November's list, its tally and its trigger went with November's counts");
+  assert.equal(env.METER_DB.db.prepare("SELECT n FROM tally_202612").get().n, 1, "December's tally starts again");
+});
+
 test("a rollover never drops the current month or a later one, even when the store holds a later table but no later salt", async () => {
   // a January request created its table, then could not mint January's salt (the store failed in between)
   const env = ON();
@@ -708,8 +947,21 @@ const decode = (s) => s.replace(/&(#\d+|#x[0-9a-f]+|amp|lt|gt|quot|apos|nbsp);/g
 }).replace(/\\u([0-9a-f]{4})/gi, (m, h) => String.fromCharCode(parseInt(h, 16))).replace(/\\"/g, '"').replace(/\s+/g, " ");
 const texts = (html) => html.replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, " ").split(/<[^>]+>/).map((t) => decode(t).trim()).filter(Boolean);
 const strings = (v, out = []) => { if (typeof v === "string") out.push(decode(v).trim()); else if (v && typeof v === "object") for (const x of Object.values(v)) strings(x, out); return out; };
+// WALL2 (v1.410.0): an embedded video is never charged for.
+function filmOf(art) {
+  const at = art.search(/<section\b[^>]*\bid="film-study"[^>]*>/);
+  if (at < 0) return "";
+  const tags = /<(\/?)section\b[^>]*>/g;
+  tags.lastIndex = at;
+  for (let depth = 0, m; (m = tags.exec(art));) if (m[1] ? --depth === 0 : (++depth, false)) return art.slice(at, tags.lastIndex);
+  throw new Error("a Film Study section with no end");
+}
+const isVideoList = (j) => j?.["@type"] === "ItemList" && Array.isArray(j.itemListElement) && j.itemListElement.length > 0 && j.itemListElement.every((x) => x?.["@type"] === "VideoObject");
+const videoLists = (html) => [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].filter((m) => isVideoList(JSON.parse(m[1]))).map((m) => m[0]);
+const iframes = (html) => html.match(/<iframe\b[^>]*>/g) || [];
+const filmsKept = { pages: 0, frames: 0 };
 function forbidden(html) {
-  const art = /<article\b[^>]*>([\s\S]*?)<\/article>/.exec(html)[1];
+  const whole = /<article\b[^>]*>([\s\S]*?)<\/article>/.exec(html)[1], film = filmOf(whole), art = film ? whole.replace(film, "") : whole;
   const title = decode(/<h1\b[^>]*>([\s\S]*?)<\/h1>/.exec(html)?.[1].replace(/<[^>]+>/g, "") || "").trim();
   const lead = [...art.matchAll(/<p\b[^>]*>[\s\S]*?<\/p>/g)].map((m) => m[0]).find((p) => p.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim().length >= 80) || "";
   const kept = decode(lead.replace(/<[^>]+>/g, " ")) + " " + title;
@@ -722,11 +974,11 @@ function forbidden(html) {
   // the page's own short search description (meta, og, twitter) stays: the plan keeps it, and structured data repeats it
   const described = [...html.matchAll(/<meta (?:name|property)="(?:description|og:description|twitter:description)" content="([^"]*)"/g)].map((m) => decode(m[1]).trim()).join("\n");
   const data = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]))
-    .filter((j) => !["Organization", "BreadcrumbList"].includes(j["@type"])).flatMap((j) => strings(j))
+    .filter((j) => !["Organization", "BreadcrumbList"].includes(j["@type"]) && !isVideoList(j)).flatMap((j) => strings(j))
     .filter((t) => t.length >= 25 && !kept.includes(t) && !t.startsWith("http") && !described.includes(t));
   const cards = JSON.parse(/<script\b[^>]*\bid="page-graph-data"[^>]*>([\s\S]*?)<\/script>/.exec(html)?.[1] || "{}").flashcards || [];
   data.push(...cards.flatMap((c) => [c.question, c.answer]).filter((t) => typeof t === "string" && t.length >= 25).map((t) => decode(t).trim()));
-  return { sentences, headings, data, lead };
+  return { sentences, headings, data, lead, film };
 }
 async function holdReal(html, p) {
   const env = ON({ METER_VISITOR_LIMIT: "1", METER_NET_FACTOR: "1" }), mw = makeAllowance({ fetch: stubFetch() });
@@ -759,6 +1011,17 @@ for (const [name, p, load, quotes] of realPages) {
     assert.deepEqual(left(f.headings), [], "article headings left (the table of contents included)");
     assert.deepEqual(left(f.data), [], "structured data left");
     assert.ok(f.lead && r.body.includes(f.lead), "the opening paragraph stays, as it was");
+    // WALL2: an embedded video is never charged for.
+    if (f.film) {
+      const at = r.body.indexOf(f.film);
+      assert.ok(at > r.body.indexOf(f.lead) && at < r.body.indexOf("data-allowance-wall"), "the film whole, between the opening paragraph and the wall");
+      filmsKept.pages++;
+    }
+    assert.deepEqual(iframes(r.body), iframes(html), "every embedded video the whole page has, and nothing more");
+    assert.equal(iframes(html).length > 0, !!f.film, "the sample's embeds are its film's");
+    filmsKept.frames += iframes(r.body).length;
+    assert.deepEqual(videoLists(r.body), videoLists(html), "the head's list of the page's videos, as it was");
+    assert.equal((r.body.match(/"@type":"VideoObject"/g) || []).length, (html.match(/"@type":"VideoObject"/g) || []).length, "no video entry lost or added");
     assert.match(r.body, /data-allowance-wall/);
     // WALLEV1: a held page still loads what the page loads (the app, and postscript.js, which installs the analytics when the
     // build has a key), so the app boots on it and reports the wall it shows; and its wall carries the count (limit 1 here)
@@ -776,6 +1039,12 @@ for (const [name, p, load, quotes] of realPages) {
     assert.deepEqual(f.headings.filter((t) => !all.includes(t)), [], "a whole page keeps its headings");
   });
 }
+
+test("the film rule ran on real pages: held pages that kept a Film Study section and its embeds", () => {
+  // the seven committed samples carry six films and 12 embeds (twice that with a local build beside them, v1.410.0): a floor,
+  // so a loop that stopped holding films, or samples that lost theirs, fails
+  assert.ok(filmsKept.pages >= 6 && filmsKept.frames >= 12, `${filmsKept.pages} films and ${filmsKept.frames} embeds kept`);
+});
 
 test("the no-count property ran on this file's requests: every one the store's count did not decide was checked, on time and late", () => {
   // hit() checks it on each request; a file that stopped sending them, or a property that stopped running, fails here

@@ -28458,3 +28458,108 @@ tells him to step aside, and the pass it asks for runs a frame later; read two f
 fade's band. It is now read straight after `layoutNow()`, the claim unchanged. Dev's original: red 3 of 3 at the premise on
 the merge, green 5 of 5 on the merge with crowd-reader applied (the ask is the whole cause). The read-at-once test: green
 10 of 10 on the merge and 5 of 5 with crowd-reader; index-crowd-late still red 10 of 10 at its claim; the file 24 passed.
+
+## v1.410.0 — The app tells the edge who is reading (WALL2, part 2; the orchestrator's brief and the design approved on 17 Dec 2026)
+
+Both holds stay off (`NG_METER.on` false in `neural/src/meter.src.js`; the Pages variable `METER_HOLD` unset). With them off nothing new is sent, read or written: no header on any page fetch, the device's key never read (`e2e/journeys/wall-proof.spec.ts`, the first journey).
+
+**The gap.** With `METER_HOLD` on, `site/allowance-edge.mjs` judges every article GET, and a navigation carries no proof of a device or an account. The app's own page fetch sent no header either, so every page it opened was judged by its connection alone: an account's allowance never applied, and an unlimited account was counted like a visitor.
+
+**What the app sends.** Once it knows the edge holds (the page it booted on carries the edge's paywall markup, or a fetched page answered with `X-Bjj-Allowance`), its own fetch of a page the meter judges (and only of one: a Principle, a Learning entry or a System carries nothing) carries a free claim when the page is free by the meter's own rules (`X-Bjj-Free`), and either the session's token when signed in (`Authorization`, which the database checks) or, signed out only, the device's count (`X-Bjj-Device`, which can only hold). Signed in, the device's count is never sent, token or not, and never grown: while the device believes it is signed in (its proof's word, or the session's when no proof went), a page shown whole goes to its free list, never its opened list, whatever judged it. The open's hub or guide goes with the same proof and never with the device's count. Every wait on the session or the database is bounded by `NG_EDGE_MS` (1,500 ms) and fails open.
+
+**A claim is bounded (the approved design).** The edge admits a claim into the connection's free list for the month, at most `METER_VISITOR_LIMIT` × `METER_FREE_FACTOR` pages, by one conditional insert that reads one row: a per-connection tally kept by a trigger on the list, so a claim's cost never grows with the list (a page already listed is one primary-key read and no write; a new one is that read and the insert; a refused one reads once more). The bound stays exact under concurrency and a slow store. Past the bound the page is judged as if no claim was made: by the connection's count (or the account's, with a token), never by the device's. The lists and tallies are dropped with the month's counts. `METER_FREE_FACTOR` is one setting; its default of 10 stands only until the owner rules on it.
+
+**The order the edge judges in.** A claim the list admits is free, and the device's count never judges a page the app claims is free. A place the connection has already counted this period, or one the account has, is served whole before the device's count is read; the device's count then holds only a place the connection has not counted, and counts nothing. With a token the account judges first and is charged as before; a page the account would hold is held only when the connection has not counted its place this period: a hold, the account's as the device's, never holds a counted place, and asking costs the one read any page the connection judges costs, inserting nothing. A store that fails, or answers later than its bound, holds nobody: the page is served whole and the reason noted.
+
+**One judge per page, one verdict per open.** A page the edge judged is its verdict: the reader shows its wall with the same events (`surface: "page"`), and the app's meter only records a page the edge served whole, so its next count is true; a page the edge charged to an account, or opened for one, goes to the device's free list and never uses up the device's own allowance. A held page fetches nothing more; a hub or guide not served whole fails the open as a failed fetch does (the page is not shown, and Retry is offered), so a whole role page is never shown without its hub's safety section. A held page is never kept in the reader's session cache, but one: the navigation's own record stays as it came until an ask that can change it. A held page, the navigation's own included, is asked again once when the app has a claim or a token to add; the device's count alone, which can only hold, never asks again.
+
+**A late session.** Signed in, a page asked for without the token because the session had not answered within the bound is asked again ONCE when the session answers with one, and that answer is shown. A signed-in reader's wall is reported (`neural_wall_shown`) only on a verdict the token was part of, or once the session answers that there is none; a session that never answers reports nothing for that open.
+
+**Only the site's own pages.** The reader opens only an address that resolves to the site's own origin, with the holds off too; any other is an ordinary link. The capability given up: with the edge holding, the app's meter builds no wall and shows no count line of its own.
+
+**An unlimited account.** The app's own meter never walls one: before it walls a signed-in reader it asks the database's `allowance_status()` once per page load per account whatever the outcome, under one bound of `NG_EDGE_MS` over the whole ask (the session and the database together); no limit means whole; no answer in time, or no such function (production has none yet), falls open for that load and is said once.
+
+**An embedded video is never charged for.**
+
+**Tests.** `e2e/journeys/wall-proof.spec.ts`, six journeys, the edge running in the test process on every article request (the real module over the fake store): the holds off and the control in the same session; a spent connection (a landing's claim, the full list, a held page asked again on a second open, a chosen page held); a held navigation asked again once, and its control with nothing to add; one judge (a page served whole past the device's own spent month) and the account's verdict with its token, then a session that does not answer in time; the unlimited account (asked once, a limit walls, a failed answer falls open, said once); and the video rule on an edge-held page with real content. `wall-events.spec.ts`'s signed-in reader is now answered by an account with a limit, since a signed-in reader with no answer falls open. Units in `tests/allowance_edge.test.mjs`: the factor and its defaults, the bounded list (per connection, exact under 20 concurrent claims, a slow store, the month's rollover, a factor of 0, no address, no store), and the video rule on the real pages of the build with a coverage floor. Round 1 adds six journeys (a late session, for an account under its limit and an unlimited one and for a held navigation; when a signed-in reader's wall is reported; one verdict per open, a hub arrival and a role arrival read whole, a submission role page with its hub's safety section, a hub not served whole; the proof only on a judged page and only the site's own origin, the holds off; the free list's claim and a mastered page's count) and five units (the order the edge judges in; the device's count against a claim, at all three ends; a claim's cost, its statements pinned; a claim's store error; a film section that cannot be read to its end).
+
+**Mutants: 26 of 26 red** (one edit each, the file restored from git and compared; app mutants rebuilt and served the bundle; a clean control and the neighbouring reader specs, 141 tests, green first; the journeys below by their claim: holds off, spent, navigation, one judge, unlimited, video):
+
+| | mutant | red at |
+|---|---|---|
+| E11 | a claim never bounded | spent; the bound, factor-0 and concurrency units |
+| E12 | one free list for every connection | the bound unit |
+| E13 | a navigation's claim read | the navigation unit |
+| E14 | the free lists never dropped | the rollover unit |
+| E15, E16 | the video rule broken, one mutant per piece it keeps | video (E15); the real-pages units (both) |
+| E17 | `METER_FREE_FACTOR` ignored | spent; the numbers, bound, factor-0 and concurrency units |
+| A11 | no proof sent | holds off, spent, navigation, one judge |
+| A12 | proof sent with the hold off | holds off, spent |
+| A13 | a held navigation never asked again | navigation |
+| A14 | asked again on the device's count alone | navigation |
+| A15 | a held page kept in the session cache | spent |
+| A16 | no second ask once the app has learned the edge holds | spent |
+| A17 | the edge's verdict not the page's | holds off, spent, one judge |
+| A18 | a held page recorded | spent, navigation, one judge |
+| A19 | a whole page not recorded | holds off, spent, one judge |
+| A20 | a chosen page claimed as a landing | holds off, spent, navigation, one judge, video |
+| A21 | no token | one judge |
+| A22 | the session's wait unbounded | one judge |
+| A23 | an unlimited account never asked | unlimited |
+| A24 | asked on every open | unlimited |
+| A25 | a failed answer walling | unlimited |
+| A26 | a held page taken as on screen whole | navigation |
+| A27 | no device count | holds off, spent, one judge |
+| A28 | the answered claim never made | holds off |
+| A29 | the opened claim never made | navigation |
+
+E16 is red in the units alone. A26 survived the first pass (the journey opened another page before reopening the held one) and the journey now reopens it straight away.
+
+**Round 1's mutants: 47 of 47 red**, on round 1's code with origin/dev v1.408.0 merged: the 25 above re-pointed (A24 is A41 below), and 22 more, one per rule this round states. The edge's ran on the units (`flock` on the units lock), the app's on the twelve journeys in build-lock batches; a clean control of each, and the neighbouring reader specs (141 tests), green first. E38's first edit broke the statement's binding and turned every fresh-store unit red; re-pointed to keep the binding, it is red on the rollover unit alone.
+
+| | mutant | red at |
+|---|---|---|
+| E31 | the device's count read before the connection's | the device unit; the one-verdict unit |
+| E32 | the device's count judging a claim the list refused | the claim-probe unit |
+| E33 | the claim's bound counting the list | the cost unit |
+| E34 | a listed page not read first | the cost unit; the slow-store unit |
+| E35 | a check before the insert, not one conditional insert | the concurrency unit; the cost unit |
+| E36 | a claim's store error held | the store-error unit; the slow-store unit |
+| E37 | a film section that cannot be read to its end held | the film unit |
+| E38 | the tallies never dropped | the rollover unit |
+| A31 | the device's count sent signed in | one judge; late session; reporting |
+| A32 | a late session's token dropped | late session (both); reporting |
+| A33 | a held page reported before the session answers | late session (both); reporting |
+| A34 | an account's page in the device's opened list | late session (an account and an unlimited one) |
+| A35 | the device's count on the hub or guide | one verdict per open |
+| A36 | a held page fetching its hub or guide | spent, navigation, one judge, video, late session, reporting |
+| A37 | a hub not served whole shown | one verdict per open |
+| A38 | the proof on every page | proof and origin |
+| A39 | another origin opened by the reader's entry | proof and origin |
+| A40 | another origin opened by a link | proof and origin |
+| A41 | the account's question asked again after a failed answer | unlimited |
+| A42 | the account's ask unbounded | unlimited |
+| A43 | a page in the free list not claimed | free list and mastered page |
+| A44 | a mastered page counted | free list and mastered page |
+
+**Round 2's tests** (each red first on round 1's code, unless named a pin). Units in `tests/allowance_edge.test.mjs`: a signed-in reader whose claim is refused and whose account is over, on a place the connection has counted, is served whole, nothing counted, nothing inserted, one read; with a token the account judges first and is charged, the connection spent or not, the place counted or not (a pin); account over, the connection under its limit, a place it has not counted: held by the account, as before, a pin awaiting the owner's answer; a hold, the device's or the account's, meeting a store that fails, and one slower than its bound: whole, the reason noted (the account's halves red first). The unit on the database's verdicts now asserts that a signed-in open counts no row and inserts nothing, since the account's hold reads the connection's count. Journeys in `wall-proof.spec.ts`: 12, signed in, a first page judged with no proof made for it or its hub (the session's word decides) and a late session on a page the connection serves whole, which is not asked again, charged nothing, and stays the same page on screen, read from storage; 13, the same when the database turns the token away or the edge has no database settings; 14, the account's question under one bound, timed from the ask (a pin: 1,523 to 1,535 ms at a 1,500 ms bound over five runs, the margin 250 ms; two answers of about a second each wall under stacked bounds).
+
+**Round 2's mutants: 60 of 60 red**, on round 2's code: the 15 edge mutants above re-run on the units, the 32 app mutants above re-run on the fifteen journeys (A11, A17 and A34 re-pointed), and 13 more. A52 survived its first run (no journey had a page with no proof at all); journey 12 gained one, and A52 is red on it, for that page alone. A clean control of each, and the neighbouring reader specs, first.
+
+| | mutant | red at |
+|---|---|---|
+| E41 | the token skipped when a claim goes with it | the counted-place unit; the account-first unit |
+| E42 | a hold kept when the store fails or is slow | the store-error unit; the slow-store unit |
+| E43 | the account's hold never asks the connection | the counted-place unit; both store units |
+| E44 | the connection asked before the account | the account-first unit; the slow-database unit |
+| E45 | a hold counting the place it asks about | nine units, the device's hold and the account's |
+| E46 | the account's hold asking with no address or store | the account-over unit |
+| E47 | a hold answered as the device's | the database unit; the account-over unit |
+| A52 | the session's word ignored when no proof went | journey 12 |
+| A53 | every reader taken as signed in | holds off; one judge (signed out, stored and counted as before) |
+| A54 | a late session's page recorded as signed out | late session (an account) |
+| A55 | a page served whole asked again when a late session answers | journey 12 (the page stays) |
+| A56 | a bound per step in the account's question | journey 14 |
+| A57 | the proof's signed state dropped | late session; journeys 12 and 13 |
+
+**Payload.** Deferred 593,429 → 595,958 B (+2,529, all of it `reader.js`, 54,014 → 56,543 B), the ceiling to exact measured use in its own commit; 4,042 B remain of the owner's 600,000. The eager bundle does not move but its version; eager gzip 398,768 B. Round 1: deferred 595,958 → 596,725 B (+767, all of it `reader.js`, 56,543 → 57,310 B), measured on a clean build with origin/dev v1.408.0 merged; with v1.408.1 merged, 596,650 B (`reader.js` 57,235 B, the line it removed); each ceiling step to exact measured use in its own commit; 3,350 B remain. Round 2: 596,664 B (+14, all of it `reader.js`, 57,235 → 57,249 B), measured on a clean build, the ceiling to exact measured use in its own commit; 3,336 B remain. With origin/dev v1.409.0 merged: 599,293 B (`reader.js` 57,481 B), the ceiling to it in its own commit; 707 B remain.

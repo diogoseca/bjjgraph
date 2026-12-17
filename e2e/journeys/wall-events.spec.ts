@@ -183,8 +183,14 @@ test("app: the wall is reported once with its properties, and each control on it
   await selfHost(page, j, "[data-meter-wall]")
   expect((await walls(page)).slice(2), "the self-host line: one action, not also a link").toEqual([{ event: "neural_wall_action", ...props, action: "self_host" }])
 
-  // the next walled page is a new view, and `signed_in` is the façade's answer when it is shown
-  await page.evaluate(() => { const w = window as W; w.__wallAuth = w.__bjjAuth; w.__bjjAuth = { ...(w.__bjjAuth || {}), isAuthenticated: () => true } })
+  // the next walled page is a new view, and `signed_in` is the façade's answer when it is shown. Since WALL2 part 2 (v1.410.0) the
+  // app's own meter walls a signed-in reader only when the account has a limit, so the account answers with one (an unlimited
+  // account, and an answer that fails, are wall-proof.spec.ts's)
+  await page.route("**/rest/v1/rpc/allowance_status", (r) => r.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ used: 0, limit: 30, renews: "2027-01-01" }) }))
+  await page.evaluate(() => {
+    const w = window as W; w.__wallAuth = w.__bjjAuth; w.__SUPABASE_URL = "https://db.test"; w.__SUPABASE_ANON_KEY = "anon"
+    w.__bjjAuth = { ...(w.__bjjAuth || {}), isAuthenticated: () => true, getSession: () => Promise.resolve({ user: { id: "u-limited" }, accessToken: "tok" }) }
+  })
   const link = "[data-meter-wall] .ng-meter-lead a[href]"
   const target = await page.evaluate((s) => new URL((document.querySelector(s) as HTMLAnchorElement).href).pathname, link)
   await onScreen(page, link)
