@@ -37,7 +37,8 @@ import { journey } from "../dsl"
  * 11. A page in the device's free list is claimed free when chosen; a mastered page in its opened list adds nothing to the count
  *    the edge is told.
  * 12. While the device believes it is signed in, its count is neither sent nor grown, whatever judged the page: a page shown
- *    whole goes to its free list, never its opened one. The first page before the app knows the edge holds; a late session on a
+ *    whole goes to its free list, never its opened one. The first page before the app knows the edge holds, with no proof made
+ *    for it or its hub (the session's word then decides); a late session on a
  *    page the connection serves whole, which is not asked again when the session answers (no second ask, no charge, the same
  *    page on screen, not rebuilt). Signed out, a page is stored and counted as before (claims 1 and 2).
  * 13. The same when the connection serves the page whole because the database turns the token away, or because the edge has no
@@ -512,10 +513,15 @@ const charges = () => { const asked: string[] = []; return { asked, account: (to
 test("signed in, the device's count is neither sent nor grown, whatever judged the page: a first page before the app knows; a late session on a page served whole (no second ask, no charge, the page stays)", async ({ page }) => {
   const j = journey(page)
   await j.boot(QUIET)
-  const db = charges(), e = await edge(page, { spent: false, visitor: "30", account: db.account })
+  // C1's hub is in the reader's cache before the edge holds (its other half opened, signed in, the app's own meter off: nothing
+  // stored), so C1, the first page the edge judges, makes no proof at all, its hub included: the session's word decides
   await signIn(page, "u-1")
+  await open(page, j, C1.replace(/Attacker$/, "Defender"), true)
+  expect(await stored(page), "premise: nothing stored before the edge holds").toBe(null)
+  const db = charges(), e = await edge(page, { spent: false, visitor: "30", account: db.account })
   await open(page, j, C1, true)   // the app does not know yet that the edge holds: sent as before, with nothing added
   expect(e.of(C1).map(verdictOf), "the first fetch: nothing added, the connection's verdict").toEqual([[null, null, null, "open"]])
+  expect(e.of(siteOf(C1)), "premise: its hub came from the cache, so no proof was made").toEqual([])
   await signIn(page, "u-late", LATE)
   await open(page, j, C2, true)
   expect(e.of(C2).map(verdictOf), "no token in time and no device's count: the connection serves it whole").toEqual([[null, null, null, "open"]])
