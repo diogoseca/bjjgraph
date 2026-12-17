@@ -28440,6 +28440,21 @@ next capture, which re-shoots the three renamed rows), and traps-neural.md's z-l
 No deploy-gate row's title changed; `deploy_gate.mjs check --listed`: 64 rows, Playwright lists 64, set-equal.
 
 **Size** (clean served app dirs, check_payload_budget.py): eager gzip 398,769 → 397,962 B before the merges (−807; −1,081
-before the ruling's air and the fixes), 398,373 B after round 1. Deferred raw 595,879 B, +2,450 on dev's 593,429 (+2,399
-app/settings-ui.js, +51 app/reader.js: its pass asks the player, the index's crowd rule), the ceiling stepped to measured
-use four times, each in its own commit (the orchestrator's go); 4,121 B remain of the owner's 600,000.
+before the ruling's air and the fixes), 398,373 B after round 1, 398,523 B after round 2, 398,536 B on the sync with dev
+v1.408.4 (1,464 B under the action line). Deferred raw 595,879 B after round 1, +2,450 on dev's 593,429 (+2,399
+app/settings-ui.js, +51 app/reader.js: its pass asks the player, the index's crowd rule); 595,983 B on the sync, +2,425 on
+dev v1.408.4's 593,558 (+2,397 app/settings-ui.js, +28 app/reader.js: dev now carries the crowd rule itself). The ceiling
+stepped to measured use five times, each in its own commit (the orchestrator's go); 4,017 B remain of the owner's 600,000.
+
+**The sync with dev v1.408.4** (TOCR1, FLAKY1 and FLAKY2 together). By hand: the version (1.409.0 kept), this archive (both
+sides whole, under the one raise both carry), reader.src.js's column line taken from dev exactly (in range or `any`, and not
+`data-crowd`; this branch carried the same `data-crowd` read), budget_site.json and the build fingerprint taken from dev,
+then the ceiling stepped and the app rows re-seeded last. Both mutant files merged with both sides' rows. The meeting
+points on the merge's clean build (sidebar-foot, footer-feedback, toc-right, reader-index-band, reading-media-placement at
+390 and 280, winbar-states): 93 passed, 1 skipped by design (a computer's "Show article" pill at 390), 1 red, classified
+before any rerun. It was dev's new 280px pin, at its premise ("the shown player ends the band"): where the two branches
+meet, not an app fault. This branch's reader pass ends by asking the player, so the pass that counts the shown player also
+tells him to step aside, and the pass it asks for runs a frame later; read two frames after `layout()`, the premise saw the
+fade's band. It is now read straight after `layoutNow()`, the claim unchanged. Dev's original: red 3 of 3 at the premise on
+the merge, green 5 of 5 on the merge with crowd-reader applied (the ask is the whole cause). The read-at-once test: green
+10 of 10 on the merge and 5 of 5 with crowd-reader; index-crowd-late still red 10 of 10 at its claim; the file 24 passed.
