@@ -47,7 +47,8 @@ import { expect, test, type Page } from "@playwright/test"
  *       flare      a node lit from outside a frame blooms                     M7   red: no frame is drawn
  *       setting    a setting written is drawn                                 M8   red: no frame is drawn
  *       knowledge  knowledge published (the gold outlines) is drawn           M9   red at the counter (a DOM change woke it too)
- *       due        the hover label goes 0.5 s after the pointer stopped       M10  red: the name stays
+ *       due        the hover label goes 0.5 s after the pointer stopped, on a map asleep with it up (FLAKY2: its test's own
+ *                  header)                                                    M10h red: the name stays; M10 red at the bar's rest
  *       camera     a flight started from a timer (`frameNodes`) is flown      M15  red: no frame is drawn
  *  3. A PULSE TRAVELS TO ITS END, NEVER FROZEN MID-FLIGHT: one leg sent from a plain timer (so only `startTravel`'s own
  *     wake sets it off), the camera held, nothing else moving; sampled every 10 ms, a pulse in flight on a sleeping map is
@@ -330,16 +331,41 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     await expect.poll(() => named(page, h), { message: "the orb under the pointer is named", timeout: 2_000 }).toBe(true)
   })
 
+  /** THE WINDOW OPENS AT REST, AND THE MAP SLEEPS WITH THE NAME UP (FLAKY2, v1.408.4, 17 Dec 2026). Red once in dev's own push
+   *  run at v1.408.0 (shard 3: "Expected: > 1, Received: 1" at the `due` count), on a tree its PR run had passed. WHAT DREW THE
+   *  FRAME: the Win/Lose bar's fade (WINFADE). This case rested the pointer straight after `handSettles`, the one window of this
+   *  file that did not ask `barRests` first, and the bar was always still counting down there: logged 10 of 10 at --workers=1,
+   *  the rest 1.70 to 1.75 s after its count began (`_winAt`), its fade due 1.25 to 1.30 s after the rest. A slower runner moves
+   *  the rest later in that count, and the fade's frame (a `due` of its own, `_within`) starts a CSS transition, which keeps
+   *  the map live for 0.6 s ("css", `_cssT`): across the label's half second, so the label went on time on a "css" frame and
+   *  no deadline drew it. If the fade's own `due` came before the count was read, the count did not move: that red. If after,
+   *  the count moved and the case passed, though the bar's deadline, not the label's, had woken the map. Forced by hand (the
+   *  bar shown, its 3 s spent, so it fades on the rest's first frame): the stock case red 4 of 4 at the count, the label going
+   *  about 0.51 s after the rest on "css" frames. THE CLASS: test timing, the spec's "no event from here on" not true beside a counting bar; the
+   *  app's rule holds (`_before`/`_within`: a map ASLEEP at a deadline wakes for it; one awake draws the change on its running
+   *  frame), and the label went on time in every run. THE FIX, on signals the app owns: the window opens as every other window
+   *  here does (`barRests`, then `asleep`), the map must be ASLEEP WITH THE NAME STILL UP (from there only a deadline can draw
+   *  its end), and between that sleep and the name gone ONLY `due` may have woken it. So a competing wake is now a named red
+   *  (the premise, or the wakers that grew), never a count that passes or fails by chance.
+   *  MUTANTS (built alone into the served bundle): M10h the label's half second without its deadline (`_within` replaced by the
+   *  bare subtraction) red at "the name goes"; M10 no timer for any deadline red at `barRests` (the bar's fade is a deadline
+   *  too, so the window never opens). NOT KILLED HERE: nothing (the forced bar fade above, re-run against this case, is red at
+   *  "the map sleeps with the name still up"). */
   test("due: the pointer's label goes half a second after it stopped, with no event", async ({ page }) => {
     await boot(page)
     const settled = await handSettles(page)
     expect(settled, "premise: the page's hand settles, the map asleep through a quiet second").toBeGreaterThanOrEqual(0)
+    await barRests(page)
+    await asleep(page)
     const h = await restOnOrb(page)
     await expect.poll(() => named(page, h), { timeout: 2_000 }).toBe(true)
-    const due0 = (await stats(page)).woke.due || 0
-    // the pointer stays: no event from here on, and the label's half second ends on the map's own timer
+    // the pointer stays: no event from here on. The map sleeps with the name up, so only a deadline can draw its end
+    await asleep(page)
+    const s0 = await stats(page)
+    expect(await named(page, h), "premise: the map sleeps with the name still up, inside its half second").toBe(true)
     await expect.poll(() => named(page, h), { message: "the name goes, drawn by a frame nothing but its deadline asked for", timeout: 3_000 }).toBe(false)
-    expect((await stats(page)).woke.due || 0).toBeGreaterThan(due0)
+    const s1 = await stats(page), grew = Object.keys(s1.woke).filter((k) => s1.woke[k] !== (s0.woke[k] || 0))
+    expect(grew, `between the sleep with the name up and the name gone only a deadline woke the map (woke ${JSON.stringify(s0.woke)} -> ${JSON.stringify(s1.woke)})`).toEqual(["due"])
     await staysAsleep(page, 1000)
   })
 

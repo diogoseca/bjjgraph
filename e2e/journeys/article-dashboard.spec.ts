@@ -268,11 +268,14 @@ for (const [width, height, wide] of [[1440, 900, false], [1920, 1080, true], [16
     const stage = Math.max(d.question?.bottom ?? 0, d.hand?.bottom ?? 0)
     expect(stage, 'the question and the Moves row are on screen').toBeGreaterThan(d.band!.bottom)
     expect(Math.min(...d.tiles.map(t => t.box.top)), 'the dashboard starts below the question and the Moves row').toBeGreaterThanOrEqual(stage)
-    // The width: from the index's 12px clearance, centred, so that margin mirrors on the right. U97 b: 1,350 and wider.
+    // The width: to the index's 12px clearance, centred, so that margin mirrors on the left. U97 b: 1,350 and wider.
+    // TOCR1 (owner, 2026-12-17: "move the toc right pls"): the index stands in the RIGHT margin, so the grid ENDS 12px short of
+    // it. WAS (U9 b): the left index, the grid starting 12px past it. The same grid, the claim on the index's new side.
+    // MUTANT (reader.js, the index 6px into its clearance: `lead` 30 for 24 inside the right edge) → red here at all four sizes.
     if (width < 1350) expect(d.toc, 'no index under 1,350px').toBeNull()
     else {
-      expect(d.toc, 'the left index shows').not.toBeNull()
-      expect(d.body.left).toBeCloseTo(d.toc!.right + 12, 0)
+      expect(d.toc, 'the right index shows').not.toBeNull()
+      expect(d.body.right).toBeCloseTo(d.toc!.left - 12, 0)
     }
     expect(d.body.right).toBeCloseTo(width - d.body.left, 0)
     expect(Math.max(...d.tiles.map(t => t.box.right))).toBeCloseTo(width - d.body.left, 0)

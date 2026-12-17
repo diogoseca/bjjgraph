@@ -251,8 +251,14 @@ const controls = [
   // #346's review (v1.252.1). Finding 1: the Previous arrow's home beside the index, by its rule and by the attribute the app sets.
   // Both RETIRED in v1.263.1 with their targets (CARDWIDTH: Previous sits in the face's left lane, inside the grid, so the right-lane
   // rule and its flag are gone). Their claim, Previous never over the index, keeps a control: Previous pushed back out past the lane.
-  ['cardwidth-prev-over-index', 'deck-arrows-index.spec.ts', 'finding 1', [],
-    '[data-land-prev] lies right of the index at the top', [['.ng-landnav [data-land-prev]{right:100%}', '.ng-landnav [data-land-prev]{right:calc(100% + 32px)}']]],
+  // TOCR1 (owner, 2026-12-17): the index moved to the RIGHT margin. cardwidth-prev-over-index (Previous pushed 32px out past its left
+  // lane, '[data-land-prev] lies right of the index at the top') is RETIRED with its subject: Previous no longer stands on the index's
+  // side. Its mirror (Next pushed 32px out past its right lane) was run against a green control and NOT KILLED: the question's card is
+  // the grid's left half at 1440x900 (268-676, the film's home beside it), so Next stands at 676-720, 496px short of the index (1216),
+  // and no lane push reaches it (deck-arrows-index.spec.ts records the blind spot). What stands beside the index on the right is the
+  // column's right edge: the film's More videos arrow ends 12px short of it. Pushed 32px out, over the index:
+  ['tocr1-film-next-over-index', 'toc-right.spec.ts', '1440x900: the list stands', [],
+    'is clear of the list and answers its own point', [['.ng-current-card [data-film-next]{right:0}', '.ng-current-card [data-film-next]{right:-32px}']]],
   // CARDWIDTH (owner, 2026-11-12, v1.263.1): the arrows' stylesheet half. Each target abuts the face, its glyph rides to its lane's
   // middle, and the targets stand beside the face (never up in the Moves band).
   // WIDTH4: on a phone the phone rule places the arrows, so the abutment rows run where the stylesheet's own rule does (1440).

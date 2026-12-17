@@ -316,14 +316,16 @@ test('the choices row and the grid share both edges and stay centred, 1024 to 19
       const a = (window as any).__neural, r = a._reader, g = r.body.getBoundingClientRect(), row = a.optionsRef.current, b = row.getBoundingClientRect(), s = getComputedStyle(row)
       const cards = [...row.querySelectorAll('[data-tech],[data-threat-tech]')].map((c: any) => c.getBoundingClientRect().left)
       return { left: g.left, right: g.right, rowLeft: b.left + parseFloat(s.paddingLeft), rowRight: b.right - parseFloat(s.paddingRight), first: Math.min(...cards), free: a._paneLayout().center,
-        index: r.contents.hidden ? null : r.contents.getBoundingClientRect().right }
+        index: r.contents.hidden ? null : r.contents.getBoundingClientRect().left }
     })
     expect(Math.abs(e.rowLeft - e.left), `left edges at ${width}`).toBeLessThanOrEqual(1)
     expect(Math.abs(e.rowRight - e.right), `right edges at ${width}`).toBeLessThanOrEqual(1)
     expect(Math.abs(e.first - e.left), `the first card sits on the edge at ${width}`).toBeLessThanOrEqual(1)
     expect(Math.abs((e.left + e.right) / 2 - e.free), `centred at ${width}`).toBeLessThanOrEqual(1)
     // Two edges can match and stay centred while the grid runs under the index, so the clearance is its own claim.
-    if (e.index != null) expect(Math.abs(e.left - (e.index + 12)), `the grid clears the index at ${width}`).toBeLessThanOrEqual(1)
+    // TOCR1 (owner, 2026-12-17): the index stands in the RIGHT margin, so the grid ends 12px short of its LEFT edge. WAS (U9 b):
+    // the left index, the grid starting 12px past its right edge. MUTANT (reader.js, the index 6px into its clearance) → red at 1350.
+    if (e.index != null) expect(Math.abs(e.right - (e.index - 12)), `the grid clears the index at ${width}`).toBeLessThanOrEqual(1)
     seen.push(width)
   }
   expect(seen, 'the sweep ran every width').toEqual(widths)

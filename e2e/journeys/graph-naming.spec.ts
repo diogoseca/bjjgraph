@@ -568,6 +568,20 @@ test("no position label the graph draws carries its role", async ({ page }) => {
   // and the roled width, ~27px. A first attempt swept 340px right of the orb and read 238px of
   // bright pixels against a 114px name: at merge scale the whole graph is on screen and that strip
   // was full of OTHER nodes' labels. Hence both the narrow window and the isolation filter.
+  // THE HARNESS VISITOR'S PATCH (TOCR1, v1.404.3): its notice goes by its own 4.8 s of WALL clock (`setTimeout`,
+  // challenge-feedback.src.js), which this journey's pumped clock does not drive, so whether it still stood over the map when the
+  // pick was read was a race. Not waited out: each one shown is dismissed by its ✕ (the next queued shows at once), and the
+  // premise is the app's own reward state, none shown, active or queued, so no notice can come over the map before the read,
+  // whichever way the timer fell. The pick (below) still keeps clear of every control. MUTANT (TOCR1-REDS, on the built bundle):
+  // the hover label drawn with the raw title (its `main` from `splitName`, " … Top" kept) → red at "nothing is drawn where
+  // " Top" would be" ({"name":513,"role":112}), 2 of 2.
+  for (let i = 0; i < 6 && (await page.locator("[data-reward-close]").isVisible()); i++) {
+    await j.clickByMouse("[data-reward-close]", "dismiss the harness visitor's patch")
+  }
+  expect(await page.evaluate(() => {
+    const a: any = (window as any).__neural
+    return { shown: !!document.querySelector(".ng-challenge-reward"), active: !!a._challengeRewardActive, queued: (a._challengeRewardQueue || []).length }
+  }), "premise: no reward notice is shown, active or queued").toEqual({ shown: false, active: false, queued: 0 })
   await page.mouse.move(page.viewportSize()!.width * 0.25, page.viewportSize()!.height * 0.18)
   for (let i = 0; i < 24; i++) {
     await page.mouse.wheel(0, 500)
@@ -583,6 +597,7 @@ test("no position label the graph draws carries its role", async ({ page }) => {
     })
     const c = document.createElement("canvas").getContext("2d")!
     c.font = "600 13px 'Plus Jakarta Sans', sans-serif"
+    const NB = a._nameBlocks()
     let best: any = null
     for (const n of a.nodes) {
       if (n.ty !== "positions" || !n.rep) continue
@@ -602,6 +617,13 @@ test("no position label the graph draws carries its role", async ({ page }) => {
       }
       const need = n.r * K * scale + 9 + wRoled + 40
       if (clear < need) continue
+      // THE LABEL STANDS RIGHT OF ITS ORB only where no control's box is there (the draw's `side`: else it is mirrored to the
+      // orb's left, by design, and the window below reads nothing). TOCR1 (v1.404.3) moved the reward notice left of the index
+      // (`--toc-clear`: 904-1204 at 1440, from 74 down), and in one of this journey's two cameras the one isolated position,
+      // Ushiro Ashi-Garami at (899,181), had its label there: mirrored, {"name":0,"role":0} (PR #553's shard 2). The app's own
+      // boxes (`_nameBlocks`, canvas px), never a copy: the label's box right of the orb must meet none.
+      const lx = p.sx + n.r * K * scale + 9
+      if (NB.blocks.some((q: any) => lx - 3 < q.r && lx + wRoled + 40 > q.l && p.sy - 32 < q.b && p.sy + 16 > q.t)) continue
       if (!best || clear > best.clear)
         best = { sx: p.sx, sy: p.sy, r: n.r * K * scale, wRoleless, wRoled, clear, name: a.graphName(n) }
     }
