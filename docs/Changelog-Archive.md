@@ -27977,3 +27977,29 @@ Both holds stay off (`NG_METER.on` false in `neural/src/meter.src.js`; the Pages
 | C02 | the line not muted | app, page, beside the wall |
 
 **Payload.** Deferred 593,022 → 593,429 B (+407: `reader.js` and `reading.css`), the ceiling to exact measured use in its own commit; 6,571 B remain of the owner's 600,000. The eager bundle does not move; eager gzip 398,769 B.
+
+## v1.408.3 — The reading index lets a crowded player go at once: no second layout writes in a settled page (FLAKY1; the orchestrator's brief, 17 Dec 2026)
+
+**The fault.** `e2e/journeys/reading-media-placement.spec.ts`, the 390 px case "the current card sits in the game's stage without fixed overlap or resize loops", went red about one CI run in eight with `{ calls: 1, sets: 1, writes: 1 }` where its churn pass (twenty `reader.layout()` calls on a settled page) expects one call and no write. Seen on two PRs in one day, one of them changing nothing the app loads, so the cause was on dev.
+
+**What the write was.** One property on one element, every time: the reading index's `max-height` (`reader.contents`), 603 → 726 px at 390x844. The index's band ends 12 px above the map's player in the bottom-left corner (`[data-map-foot]`, the `.ng-mapyou` box). When something else holds that corner the player takes `data-crowd` (`_paintMapYou`), which asks the reader for a layout; but helmet.html's fade keeps its `visibility` until 0.2 s after the attribute (`visibility 0s .2s`), so the pass the toggle asked for still counted the player and ended the band over him. Nothing lays the reader out when the fade ends, so the band stayed 12 px over a player who had gone, until the next pass for any other reason moved it: in the test, its churn pass. A run whose churn pass came inside the 0.2 s was green with the band still wrong; at 390 the index is not shown, so nobody saw it.
+
+**Class: an app fault, not test timing.** Measured on dev's build with a copy of the case that names each write and times the player's toggle against every layout pass: red 5 of 20 plain, 7 of 10 at 4x CPU throttle, and 5 of 5 with the churn pass held until the fade had ended. A spec-side wait could only make it red more often, never green: the band was wrong, not early.
+
+**The fix.** `reader.src.js`, the index's band: a control told to step aside (`data-crowd`) leaves the column at once, so the pass its toggle asks for writes the band the fade will leave, and no later pass has anything to write. `data-yield` (a hovered pair's name over the corner) is untouched and still reads its visibility.
+
+**The spec.** The claim is unchanged. Its churn pass now runs once the page is at rest: every finite animation in the document ended (bounded at 10 s, failing with the animations' names), so a layout input that changes when a fade ends is caught in most runs rather than one in four.
+
+**Proof.**
+- **Before the fix (dev's build):** the case's copy red 5 of 20, 7 of 10 throttled, 5 of 5 forced; the spec with the rest wait red at 390 in 15 of 20 runs (2 of 5, 5 of 5, 8 of 10).
+- **After:** the copy 20 of 20 plain, 10 of 10 throttled, 5 of 5 forced; the 390 case 50 of 50; both widths 10 of 10 twice; the spec file whole 23 of 23; `reader-index-band.spec.ts` and `belt-avatar.spec.ts` (the seam's owners) 18 of 18.
+- **Mutants** on `reader.src.js`, each rebuilt and served, both widths x5, the file restored and compared, a clean control after (10 of 10):
+
+| mutant | result |
+|---|---|
+| style()'s equality guard gone (the reader writes on every layout call) | red 10 of 10 |
+| the fix reverted (dev's read) | red at 390 in 15 of 20 runs; never at 1366 (0 of 10): recorded in the spec's header |
+
+The partial kill is a property of the bug: when the fade ends before the settle's last layout pass, that pass already corrects the band, and dev's build is green too.
+
+**Payload.** Eager gzip 399,040 B, dev's own figure, unmoved. Deferred 593,429 → 593,461 B (+32, all `app/reader.js`, 54,014 → 54,046 B), the ceiling to exact measured use in its own commit; 6,539 B remain of the owner's 600,000.
