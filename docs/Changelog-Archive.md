@@ -27946,3 +27946,34 @@ passed, and 1 skipped (a phone has no "Show article").
 
 **Payload.** Eager gzip 398,769 → 398,799 B (+30), 1,201 B under the 400,000 action line. Deferred raw unchanged at
 593,022 B.
+
+## v1.405.0 — The edge's wall always shows in the reader, and both walls end with a quiet self-host line (WALL2, parts 1 and 4; the orchestrator's brief and ruling (a) on WALLEV1's finding 1, 17 Dec 2026)
+
+Both holds stay off (`NG_METER.on` false in `neural/src/meter.src.js`; the Pages variable `METER_HOLD` unset). No number of the allowance moves, nothing new is stored, no setting is added or rewritten.
+
+**The edge's wall always shows (ruling (a)).** The wall the edge serves is shown by the reader inside its "How it works" tile. A reader who had once closed that tile (`readerSection.overview` false) met a held page as an empty, zero-height tile while `neural_wall_shown` still counted it seen. The reader's `tile` now marks the tile that holds `[data-allowance-wall]` (`walled`): it is always shown, carries no ✕, and its index row reads open. One answer for a tile's look, `shown`, is read by the tile pass, the index row and the parts. The setting itself is never rewritten, so the same page served whole keeps the tile closed as the reader chose. With no ✕ on that tile, its hidden message cannot appear there either, so `section_toggle`, `section_undo` and `section_settings` can no longer happen: they were sent in v1.404.0 only (docs/SEO.md says so). The capability given up is closing the tile that holds the wall, by design.
+
+**The self-host line.** The owner, 17 Dec: "we may show an alternative way, like self-host, during the paywall. That's not a CTA, that's not even a secondary CTA ... a link, some link text, underlined or something subtle." Both walls end with one muted underlined 13px text link, "Or host your own copy of this site" (the orchestrator approved the wording from the frames), to the repository's page in a new tab: the app's wall (`hostLine` in `wallUp`) and the edge's (`HOST_LINE` in `wallFor`), which cannot import the app's constant, so `tests/meter.test.mjs` 9 pins `WALL_HOST` equal to `NG_WALL_HOST`. Its press is `neural_wall_action` with `action: "self_host"` (`NG_WALL_ACTIONS.host`), never also `link`.
+
+**Tests.** `e2e/journeys/wall-events.spec.ts`, now five: every control on the app's wall is a named one (Keep playing, the self-host line, a link), each pressed by mouse once; the edge's wall's tile has no ✕, and every control on it is a named one, on two held pages; beside the wall, another tile's ✕ and Undo send nothing while the wall's self-host line sends one; and the new fifth: with How it works closed, a held page shows the wall laid out in that tile, its index row open, the setting still false, and the same page served whole (the hold off, same session) keeps the tile closed. The self-host line is checked for its address, its new tab, its place at the foot and its look (underlined, 13px, the muted grey). Units: the action's name, the two lines equal, the edge's wall ending with the line and a whole page carrying none.
+
+**Mutants: 14 of 14 red** (one edit each, the file restored from git and compared; app mutants rebuilt and served the bundle; a clean control and the neighbouring reader specs, 136 tests, green first):
+
+| | mutant | red at |
+|---|---|---|
+| A01 | the wall's tile keeps its ✕ | page, beside the wall, How it works closed |
+| A02 | the tile shown by its setting alone | How it works closed |
+| A03 | the wall never found in its tile | page, beside the wall, How it works closed |
+| A04 | the setting rewritten when the wall shows | How it works closed |
+| A05 | the self-host line sent as `link` | app, page, beside the wall |
+| A06 | the self-host line sent as both | app, page, beside the wall |
+| A07 | the app's wall without the line | app |
+| A08 | the app's line in the same tab | app |
+| T05 | the action renamed | app, page, beside the wall; meter 9 |
+| T06 | the edge's line differs from the app's | meter 9 |
+| E03 | the edge's wall without the line | page, beside the wall; the edge's held-page unit |
+| E04 | the edge's line in the same tab | page, beside the wall; the edge's held-page unit |
+| C01 | the line not underlined | app, page, beside the wall |
+| C02 | the line not muted | app, page, beside the wall |
+
+**Payload.** Deferred 593,022 → 593,429 B (+407: `reader.js` and `reading.css`), the ceiling to exact measured use in its own commit; 6,571 B remain of the owner's 600,000. The eager bundle does not move; eager gzip 398,769 B.

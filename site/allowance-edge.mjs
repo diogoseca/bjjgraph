@@ -368,13 +368,18 @@ function markArticle(html) {
 // numbers only, because the app reports the wall it shows (neural_wall_shown, surface "page": neural/src/reader.src.js
 // `wallSeen`) and a page cannot read its own navigation's `X-Bjj-Allowance`. The same two numbers that header already says.
 const count = (name, v) => (/^\d+$/.test(String(v ?? "")) ? ` data-allowance-${name}="${v}"` : "");
+// WALL2 (v1.405.0): the self-host line at the foot of the wall, the same line the app's wall ends with (neural/src/meter.src.js
+// `NG_WALL_HOST`, which this module cannot import: tests/meter.test.mjs 9 pins the two equal). A plain link, in a new tab.
+export const WALL_HOST = { href: "https://github.com/diogoseca/bjjgraph", text: "Or host your own copy of this site" };
+const HOST_LINE = `<p class="ng-wall-host"><a href="${WALL_HOST.href}" target="_blank" rel="noopener" data-wall-host="">${esc(WALL_HOST.text)}</a></p>`;
 function wallFor(inner, renews, verdict) {
   const lead = [...inner.matchAll(/<p\b[^>]*>[\s\S]*?<\/p>/g)].map((m) => m[0])
     .find((p) => p.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim().length >= 80);
   const [y, m, d] = renews.split("-").map(Number);
   return (lead || "") + '<section class="bjj-allowance-wall" data-allowance-wall=""' + count("used", verdict.used) + count("limit", verdict.limit) + ">" +
     "<p>This page is part of this month's free pages.</p>" +
-    `<p>New pages open again on ${d} ${esc(MONTHS[m - 1])} ${y}. Pages you've opened stay open, and so does every page whose questions are answered.</p></section>`;
+    `<p>New pages open again on ${d} ${esc(MONTHS[m - 1])} ${y}. Pages you've opened stay open, and so does every page whose questions are answered.</p>` +
+    HOST_LINE + "</section>";
 }
 /** The held page, or null when it cannot be held safely (then it is served whole: fail open). */
 function holdPage(marked, renews, verdict) {

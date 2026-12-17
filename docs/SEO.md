@@ -223,9 +223,10 @@ Both carry `surface` (`app`: the app's own wall; `page`: the wall the edge serve
 plain navigation or a fetched page), `signed_in` (a stored session, the auth façade's answer at the wall), `section`
 (`Positions`, `Transitions`, `Submissions`), `used` and `limit` (the wall's own count: the app's, or the edge's verdict,
 which the edge writes on its wall; null when not a whole number), and `variant: neural`. `neural_wall_action` adds `action`:
-`keep_playing` (the app's wall), `link` (a link in the wall's opening paragraph), and on the reader's tile that holds the
-edge's wall, `section_toggle` (its ✕), `section_undo` and `section_settings` (the hidden message's Undo and Settings). No
-page text, address or account id. Pinned by `e2e/journeys/wall-events.spec.ts` and `tests/meter.test.mjs`.
+`keep_playing` (the app's wall), `self_host` (the muted line at the foot of both walls, to the repository's page, v1.405.0),
+and `link` (a link in the wall's opening paragraph). `section_toggle`, `section_undo` and `section_settings` were sent in
+v1.404.0 only: since v1.405.0 the reader's tile that holds the edge's wall always shows and carries no ✕, so they cannot
+happen. No page text, address or account id. Pinned by `e2e/journeys/wall-events.spec.ts` and `tests/meter.test.mjs`.
 
 ### Cold-start funnel (v1.82.0)
 

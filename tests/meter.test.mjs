@@ -18,7 +18,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
-import { NG_METER, NG_METER_KEY, NG_METER_PAGE, ngMeterMonth, ngMeterYM, ngMeterSite, ngMeterRead, ngMeterWrite, ngMeterAdd, ngMeterCards, ngMeterHalf, ngMeterMastered, ngMeterCounts, NG_WALL_SHOWN, NG_WALL_ACTION, NG_WALL_ACTIONS, ngWallProps } from "../neural/src/meter.src.js";
+import { NG_METER, NG_METER_KEY, NG_METER_PAGE, ngMeterMonth, ngMeterYM, ngMeterSite, ngMeterRead, ngMeterWrite, ngMeterAdd, ngMeterCards, ngMeterHalf, ngMeterMastered, ngMeterCounts, NG_WALL_SHOWN, NG_WALL_ACTION, NG_WALL_ACTIONS, NG_WALL_HOST, ngWallProps } from "../neural/src/meter.src.js";
+import { WALL_HOST } from "../site/allowance-edge.mjs";
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 
 const day = (y, m, d) => Date.UTC(y, m - 1, d) / 864e5;
@@ -217,10 +218,15 @@ test("8. which roll starts are chosen: rollFromPosition's (the player's) mark, s
   assert.equal((rd("neural/src/reader.src.js").match(/[.]rollFromPosition\(/g) || []).length, 1, "the reader's one arrival");
 });
 
-test("9. the wall's events: two names, the action slot named, five properties and nothing of the page", () => {
+test("9. the wall's events: two names, the action slot and the self-host line named, five properties and nothing of the page", () => {
   assert.equal(NG_WALL_SHOWN, "neural_wall_shown");
   assert.equal(NG_WALL_ACTION, "neural_wall_action");
   assert.equal(NG_WALL_ACTIONS[NG_METER.action], "keep_playing", "the wall's action slot has its event name");
+  // WALL2: the self-host line is its own action, and both walls carry the same line (the edge cannot import this module)
+  assert.equal(NG_WALL_ACTIONS.host, "self_host");
+  assert.deepEqual(Object.values(NG_WALL_ACTIONS).sort(), ["keep_playing", "self_host"], "every named action, and no other");
+  assert.deepEqual(WALL_HOST, NG_WALL_HOST, "the edge's self-host line is the app's");
+  assert.equal(new URL(NG_WALL_HOST.href).href, "https://github.com/diogoseca/bjjgraph", "the repository's own page");
   const auth = (v) => ({ isAuthenticated: () => v });
   assert.deepEqual(ngWallProps("app", "/Positions/Mount/Top", 30, 30, auth(false)),
     { surface: "app", signed_in: false, section: "Positions", used: 30, limit: 30 });
