@@ -77,6 +77,9 @@ async function selfHost(page: Page, j: ReturnType<typeof journey>, scope: string
   await expect(page.locator(sel), "the repository's page, in a new tab").toHaveAttribute("href", REPO)
   await expect(page.locator(sel)).toHaveAttribute("target", "_blank")
   expect(await page.locator(sel).evaluate((a) => a.closest(".ng-wall-host")?.nextElementSibling ?? null), "the line is at the wall's foot").toBeNull()
+  // muted and underlined text, never a button: smaller than the wall's own words, in the muted grey
+  const look = await page.locator(sel).evaluate((a) => { const c = getComputedStyle(a); return [a.tagName, c.textDecorationLine, c.fontSize, c.color] })
+  expect(look, "a muted underlined text link").toEqual(["A", "underline", "13px", "rgb(139, 151, 176)"])
   await page.context().route((u) => u.hostname === "github.com", (r) => r.abort())
   await onScreen(page, sel)
   const tab = page.waitForEvent("popup")
