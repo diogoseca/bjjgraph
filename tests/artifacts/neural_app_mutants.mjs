@@ -479,11 +479,12 @@ const controls = [
   ['foot-air', 'sidebar-foot.spec.ts', "the last line's targets, 1440x900", [],
     'all nine points of its',
     [['max-width:260px;top:calc(100% + 12px);height:24', 'max-width:260px;top:100%;height:24']]],
-  // the map's player steps aside for a surface that is arriving (its entry starts at opacity 0): read as absent again, the film's
-  // bar docks over him at 390x631 with the page closed and no later frame of the pump asks again
-  ['crowd-arrive', 'history-replay.spec.ts', "the film's bar is whole on the screen over the page closed \\(631\\)",
+  // the map's player steps aside for a surface that is arriving (its entry starts at opacity 0): read as absent again, the dock's
+  // frame, which reads the bar at its entry's first frame, finds the corner free. (Its first row ran "the page closed (631)" and
+  // SURVIVED: that test pumps 1.5 s of frames after the shut and a later one reads the bar opaque; see the test's header.)
+  ['crowd-arrive', 'history-replay.spec.ts', "the player steps aside in the dock's own frame",
     [['l.display!=="none"&&(l.opacity!=="0"||h())', 'l.display!=="none"&&(l.opacity!=="0")']],
-    'it covers no control but the hand the film itself put away'],
+    "in the dock's own frame: the player stepped aside"],
   // ...and decides in the dock's own frame: the frame no longer asks, so only the map's next drawn frame could
   ['crowd-dock', 'history-replay.spec.ts', "the player steps aside in the dock's own frame",
     [['(this._dockLandCard(h),this._paintMapYou())})}_clearReplayBar', '(this._dockLandCard(h))})}_clearReplayBar']],

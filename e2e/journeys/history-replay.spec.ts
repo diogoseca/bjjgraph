@@ -1128,8 +1128,12 @@ for (const [vw, vh] of [[390, 631], [390, 844]] as const) {
  * asked again. The app now counts an arrival and asks in the dock's own frame (`_renderReplayBar`'s requestAnimationFrame).
  * Measured here with the map's pump standing still (test mode: the map draws only on `advance`), so only the dock's own frame
  * can have decided: two browser frames after the tap, no pump.
- * Mutants: crowd-arrive (the arrival read as absent again) → red at the claim above, "the page closed (631)"; crowd-dock (the
- * dock's frame no longer asks) → red here, at "in the dock's own frame".
+ * Mutants: crowd-dock (the dock's frame no longer asks) and crowd-arrive (the arrival read as absent again) → each red here, at
+ * "in the dock's own frame": the dock's frame reads the bar at the first frame of its entry, opacity 0, so without the arrival
+ * rule it asks and is told the corner is free. crowd-arrive SURVIVED its first row, which ran the claim above ("the page closed
+ * (631)"): that test pumps 1.5 s of the map's frames after the shut, and a later one reads the bar opaque, so it is blind to a
+ * player left under the bar for those frames. The step below holds an entry at its start by hand, a second pin that does not
+ * depend on which frame the dock lands in.
  */
 test.describe("on a phone the film's bar docks over the map's player, 390x631 by touch", () => {
   test.use({ viewport: { width: 390, height: 631 }, hasTouch: true, isMobile: true })
@@ -1151,6 +1155,20 @@ test.describe("on a phone the film's bar docks over the map's player, 390x631 by
     })
     expect([seen.drawer, seen.docked, seen.meets], "premise: the drawer shut, the bar docked on the map and meeting the player's box").toEqual([false, true, true])
     expect([seen.crowd, seen.play], "in the dock's own frame: the player stepped aside and his play takes no press").toEqual([true, "none"])
+    // AN ARRIVAL COUNTS, HELD BY HAND: the bar caught at the first frame of its entry (`ngCardInX` from opacity 0, the frame the
+    // probe found the map asking in, and the dock's own): the entry restarted and set to its start within one task (time does not
+    // move inside a task), running at opacity 0 while the player is asked.
+    const arrival = await page.evaluate(() => {
+      const a = (window as any).__neural, bar = document.querySelector("[data-replay-bar]") as HTMLElement, box = a.mapYouRef.current as HTMLElement
+      bar.style.animation = "none"; void bar.offsetWidth; bar.style.animation = ""
+      const entry = bar.getAnimations().find((x) => (x as any).animationName === "ngCardInX")
+      if (entry) entry.currentTime = 0
+      const read = { found: !!entry, opacity: getComputedStyle(bar).opacity, state: entry?.playState }
+      a._paintMapYou()
+      return { ...read, crowd: box.hasAttribute("data-crowd") }
+    })
+    expect([arrival.found, arrival.opacity, arrival.state], "premise: the bar's entry restarted, running, at opacity 0").toEqual([true, "0", "running"])
+    expect(arrival.crowd, "a bar at the first frame of its entry still takes the corner: the player stays aside").toBe(true)
   })
 })
 
