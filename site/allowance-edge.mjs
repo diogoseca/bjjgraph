@@ -523,6 +523,10 @@ export function makeAllowance(deps = {}) {
     }
 
     const token = !navigation && (request.headers.get("authorization") || "").match(/^Bearer\s+(\S+)$/i)?.[1];
+    // A HOLD (the account's or the device's) never holds a place the connection has counted already this month (WALL2 round 2):
+    // with a token the account still judges first and is charged as before; only a page it would hold asks the connection's
+    // count, which then inserts nothing. With no address or no store the account's verdict stands.
+    let hold = null;
     if (token) {
       if (!env.SUPABASE_URL || !env.SUPABASE_ANON_KEY) await later(note(env, now, "account-config"));
       else {
@@ -532,7 +536,10 @@ export function makeAllowance(deps = {}) {
         try {
           const v = await within(ACCOUNT_MS, asking, "account-timeout");
           if (v.notCounted) return send({ state: "free", scope: "account", reason: "not-a-counted-page" });
-          if (!v.signedOut) return send({ ...v, scope: "account" });
+          if (!v.signedOut) {
+            if (v.state !== "over" || !network || !env.METER_DB) return send({ ...v, scope: "account" });
+            hold = { ...v, scope: "account" };
+          }
         } catch (e) {
           if (e.reason === "account-timeout") later(asking.catch((f) => lateCountFailed(env, now, f)));
           return send({ state: "unknown", scope: "account", reason: e.reason || "account-error" });
@@ -546,16 +553,17 @@ export function makeAllowance(deps = {}) {
     const deviceOver = device != null && Number(device) >= numbers.visitorLimit;
     const overDevice = { state: "over", scope: "device", used: Number(device), limit: numbers.visitorLimit };
     if (deviceOver && (!network || !env.METER_DB)) return send(overDevice);
+    hold = hold || (deviceOver ? overDevice : null);
 
     if (!network) return send({ state: "unknown", scope: "network", reason: "no-address" });
     if (!env.METER_DB) return send({ state: "unknown", scope: "network", reason: "store-missing" });
     // ONE count, raced against the bound. Late, the same count is kept alive past the response (A SLOW
-    // STORE OR DATABASE), and it skips the verdict's read.
+    // STORE OR DATABASE), and it skips the verdict's read. A store that fails or is slow holds nobody: whole, its reason noted.
     let served = false;
-    const counting = countNetwork(env.METER_DB, now, network, site, numbers.networkLimit, () => !served, deviceOver);
+    const counting = countNetwork(env.METER_DB, now, network, site, numbers.networkLimit, () => !served, !!hold);
     try {
       const v = await within(STORE_MS, counting, "store-timeout");
-      if (!v) return send(overDevice);
+      if (!v) return send(hold);
       return send({ ...v, scope: "network", limit: numbers.networkLimit });
     } catch (e) {
       if (e.reason === "store-timeout") { served = true; later(counting.catch((f) => lateCountFailed(env, now, f))); }

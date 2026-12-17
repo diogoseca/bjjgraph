@@ -424,7 +424,6 @@ class Reader {
       html: article.innerHTML,
       judged: !!verdict || article.classList.contains("bjj-metered"),
       held: !!article.querySelector("[data-allowance-wall]"),
-      scope: /scope=(\w+)/.exec(verdict)?.[1],
     };
   }
   // WALL2 (site/allowance-edge.mjs judges every article GET while its hold is on). `prove` gives what the app tells the edge
@@ -459,7 +458,8 @@ class Reader {
   // WALL2: what the app tells the edge about one page: the device's count (`device`, sent as `X-Bjj-Device`, which can only hold)
   // while signed OUT only, a free claim when the page is free by the meter's own rules (`X-Bjj-Free`), and the session's token
   // when signed in, waited for at most NG_EDGE_MS (`late`: the same session, answering after that). Reads the device key and the
-  // session, writes nothing. `strong`: a claim or a token, what a navigation cannot carry.
+  // session, writes nothing. `strong`: a claim or a token, what a navigation cannot carry. `signed`: what the device believed when it
+  // asked, which decides where the page is recorded too (`meterRecord`).
   async proof(path, intent, hit, pick) {
     const a = this.app, headers = {}, A = a._auth(), signed = !!A?.isAuthenticated?.();
     let device = null, late = null;
@@ -473,7 +473,7 @@ class Reader {
       const session = A.getSession().then(s => s?.accessToken || "", () => ""), token = await bounded(NG_EDGE_MS, session);
       if (token) headers.Authorization = "Bearer " + token; else if (token == null) late = session;
     } catch (e) { /* no session: the page is asked for without one */ }
-    return { headers, device, late, strong: !!(headers["X-Bjj-Free"] || headers.Authorization) };
+    return { headers, device, late, signed, strong: !!(headers["X-Bjj-Free"] || headers.Authorization) };
   }
   // The close of a page ends a request in flight (BGCLOSE-R1, F7: `_closePage`): no late render, no late address. A page
   // still loading leaves no path behind, so the next open of it loads it (`open`'s same-path return would keep the loading line).
@@ -556,11 +556,13 @@ class Reader {
       this.whole = this.metered?.wall || record.held ? null : path;
     };
     try {
-      const [record, guide, guidePath, context] = await load(), late = record.held && (await proved)?.late;
+      // WALL2 round 2: signed in (the proof's word, or the session's now when no proof went), the device's count is neither sent
+      // nor grown, whatever judged the page
+      const [record, guide, guidePath, context] = await load(), p = await proved, late = record.held && p?.late, signed = p ? p.signed : !!a._auth()?.isAuthenticated?.();
       if (serial !== this.renderSerial || this.app.__ngDestroyed) return;
       // METER1: decided once, here, for the page about to be shown (never for one that failed to load or was overtaken).
       // WALL2: ONE JUDGE PER PAGE. A page the edge judged is its verdict: the app's meter only records it.
-      this.metered = this.meter(path, intent, hit, pick, record.judged && record);
+      this.metered = this.meter(path, intent, hit, pick, record.judged && record, signed);
       // WALL2: an unlimited account is never walled by the app's own meter
       if (this.metered?.wall && await this.unlimited()) {
         if (serial !== this.renderSerial || this.app.__ngDestroyed) return;
@@ -577,7 +579,7 @@ class Reader {
         proved = (async p => ({ headers: { ...p.headers, Authorization: "Bearer " + token }, strong: true }))(await proved);
         const [again, ...rest] = await load();
         if (serial !== this.renderSerial) return;
-        this.metered = this.meter(path, intent, hit, pick, again.judged && again);
+        this.metered = this.meter(path, intent, hit, pick, again.judged && again, signed);
         show(again, ...rest); this.wallSeen(); this.sync(); this.layoutNow();
       }).catch(() => {});
       else this.wallSeen();
@@ -611,9 +613,9 @@ class Reader {
   // WALL2, `edge`: the edge judged the page ("whole" or "held"), and its verdict is final. The meter then builds no wall: it
   // RECORDS a page shown whole in its opened or free list (the same rules), so the count it sends next time is true, and a held
   // page in neither; it reads and writes storage then even with its own switch off, since the edge holds.
-  meter(path, intent, hit, pick, edge) {
+  meter(path, intent, hit, pick, edge, signed) {
     const a = this.app, st = a._meterStat;
-    if (edge) return NG_METER_PAGE.test(path) && !edge.held ? this.meterRecord(path, intent, hit, pick, edge.scope == "account") : null;
+    if (edge) return NG_METER_PAGE.test(path) && !edge.held ? this.meterRecord(path, intent, hit, pick, signed) : null;
     if (!(NG_METER.on || window.__NG_METER_VISIT__) || !NG_METER_PAGE.test(path)) return null;
     try {
       st.decided++;
@@ -637,13 +639,13 @@ class Reader {
     const a = this.app, node = a.nodes[hit.idx], picked = a.nodes[pick];
     return !!(intent || NG_METER.countRollLandings || node && picked && a.siteIdOf(picked.id) === a.siteIdOf(node.id));
   }
-  // `free`: the edge charged the page to an account (or opened it for an unlimited one), never to this device's allowance
-  meterRecord(path, intent, hit, pick, free) {
+  // `signed`: the device believed it was signed in, so the page goes to its free list, never its opened one, whatever judged it
+  meterRecord(path, intent, hit, pick, signed) {
     const a = this.app, site = ngMeterSite(path);
     try {
       if (!ngMeterCounts(a, site)) return null;
       const store = window.localStorage, month = ngMeterMonth(a._epochDay()), s = ngMeterRead(store, month);
-      if (!s.p.includes(site) && !s.f.includes(site)) { ngMeterAdd(store, month, site, !free && this.meterChosen(intent, hit, pick) ? "p" : "f"); a._meterStat.recorded++; }
+      if (!s.p.includes(site) && !s.f.includes(site)) { ngMeterAdd(store, month, site, !signed && this.meterChosen(intent, hit, pick) ? "p" : "f"); a._meterStat.recorded++; }
     } catch (e) { this.meterFault("record", e); }
     return null;
   }

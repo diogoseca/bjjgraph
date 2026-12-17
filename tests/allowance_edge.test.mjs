@@ -426,7 +426,9 @@ test("signed in: the database decides; 401/403 are a visitor; 'not a counted pag
   assert.equal(sent.init.headers.apikey, "public-key");
   assert.ok(sent.init.signal, "the call carries an abort signal");
   assert.deepEqual(JSON.parse(sent.init.body), { page: "/Positions/Mount/Top" });
-  assert.equal(env.METER_DB.calls.length, 0, "a signed-in open is not counted on the network");
+  // WALL2 round 2: the account's hold asks whether the connection counted this place (it did not), and counts nothing
+  assert.equal(countedRows(env.METER_DB), 0, "a signed-in open is not counted on the network");
+  assert.equal(env.METER_DB.calls.filter((c) => /^INSERT[\s\S]*\bINTO (reads|free|tally)_/.test(c)).length, 0, "nothing inserted into a count or a list");
   for (const m of ["401", "403"]) {
     mode = m;
     const r = await hit(mw, page(Number(m)), { env, headers: { authorization: "Bearer tok" } });
@@ -468,6 +470,76 @@ test("signed in: a database that does not answer in 800 ms: the page is served w
   assert.deepEqual([r.verdict.state, r.verdict.reason], ["unknown", "account-timeout"]);
   assert.ok(r.body.includes("HELD-BODY"));
   assert.equal(notes(env.METER_DB)["account-timeout"], 1);
+});
+
+// WALL2 round 2: A HOLD NEVER HOLDS A PLACE THE CONNECTION HAS COUNTED, the account's as the device's. With a token the account is
+// still the first judge and is charged as before; only a page the account would hold asks the store whether the connection has
+// counted this place this period, the same read a page the connection judges costs, and inserts nothing. A store that fails or
+// is slow then holds nobody: the page is served whole, its reason noted.
+const SIGNED = { SUPABASE_URL: "https://db.test/", SUPABASE_ANON_KEY: "public-key" };
+const accountSays = (v) => stubFetch({ [RPC]: () => json(v)() });
+const OVER = { state: "over", used: 100, limit: 100, renews: "2027-01-01" }, ROOM = { state: "open", used: 3, limit: 100, renews: "2027-01-01" };
+const reads = (db, from = 0) => db.calls.slice(from).filter((c) => /\b(reads|free|tally)_/.test(c));
+test("WALL2 round 2: a signed-in reader is never held on a place the connection has counted this period, its claim refused and its account over", async () => {
+  const env = ON({ METER_NET_FACTOR: "1", METER_FREE_FACTOR: "1", ...SIGNED }), f = accountSays(OVER), mw = makeAllowance({ fetch: f });
+  const P = "/Positions/Mount/Top";
+  const visit = await hit(mw, P, { env, headers: { "sec-fetch-mode": "navigate" } });
+  assert.deepEqual([visit.verdict.state, visit.verdict.scope], ["open", "network"], "a plain visit: counted by the connection, whole");
+  for (let i = 1; i <= 30; i++) assert.equal((await claimed(mw, page(i), env)).verdict.state, "free", `landing ${i} fills the list`);
+  const from = env.METER_DB.calls.length, rows = rowsOf(env.METER_DB);
+  const app = await hit(mw, P, { env, headers: { "x-bjj-free": "opened", authorization: "Bearer tok", "sec-fetch-mode": "cors" } });
+  assert.deepEqual([app.verdict.state, app.verdict.scope], ["counted", "network"], "the app's own request for the same page: whole, as the visit was");
+  assert.ok(app.body.includes("HELD-BODY") && !wallTag(app.body), "not held");
+  assert.equal(f.calls.length, 1, "the account was asked first, as before");
+  assert.equal(rowsOf(env.METER_DB), rows, "the connection counted nothing more");
+  assert.deepEqual(reads(env.METER_DB, from).filter((c) => /^INSERT/.test(c) && /\breads_/.test(c)), [], "the account's hold inserts nothing into the count");
+  assert.equal(reads(env.METER_DB, from).filter((c) => /^SELECT COUNT\(\*\) AS n, COALESCE/.test(c)).length, 1, "ONE read of the connection's count, the one a page the connection judges costs");
+  const again = await hit(mw, P, { env, headers: { "sec-fetch-mode": "navigate" } });
+  assert.deepEqual([again.verdict.state, again.verdict.scope], ["counted", "network"], "and a plain visit straight after");
+});
+test("WALL2 round 2: with a token the account judges first: room on the account is charged to it, the connection spent or not, the place counted or not", async () => {
+  const env = ON({ METER_NET_FACTOR: "1", METER_FREE_FACTOR: "1", ...SIGNED }), f = accountSays(ROOM), mw = makeAllowance({ fetch: f });
+  for (let i = 1; i <= 30; i++) assert.equal((await hit(mw, page(i), { env, headers: { "sec-fetch-mode": "navigate" } })).verdict.state, "open", `visit ${i} spends the connection`);
+  for (let i = 31; i <= 60; i++) assert.equal((await claimed(mw, page(i), env)).verdict.state, "free", `landing ${i} fills the list`);
+  const fresh = await hit(mw, "/Positions/Back-Control/Top", { env, headers: { "x-bjj-free": "landing", authorization: "Bearer tok", "sec-fetch-mode": "cors" } });
+  assert.deepEqual([fresh.verdict.state, fresh.verdict.scope], ["open", "account"], "a new place, its claim refused, the connection spent: whole, charged to the account");
+  assert.ok(fresh.body.includes("HELD-BODY"));
+  const counted = await hit(mw, page(1), { env, headers: { authorization: "Bearer tok", "sec-fetch-mode": "cors" } });
+  assert.deepEqual([counted.verdict.state, counted.verdict.scope], ["open", "account"], "a place the connection counted: still the account's, charged to it");
+  assert.equal(f.calls.length, 2, "the account asked for both");
+});
+test("WALL2 round 2: account over, the connection under its limit, a place it has NOT counted: held by the account (as before; awaiting the owner's answer)", async () => {
+  const env = ON(SIGNED), mw = makeAllowance({ fetch: accountSays(OVER) });
+  const r = await hit(mw, "/Positions/Back-Control/Top", { env, headers: { authorization: "Bearer tok", "sec-fetch-mode": "cors" } });
+  assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.used, r.verdict.limit], ["over", "account", "100", "100"]);
+  assert.equal(wallTag(r.body), '<section class="bjj-allowance-wall" data-allowance-wall="" data-allowance-used="100" data-allowance-limit="100">', "the account's wall");
+  assert.equal(countedRows(env.METER_DB), 0, "the connection counts nothing for it");
+  // no address or no store: the account's verdict stands, nothing asked of the store
+  const nowhere = await hit(mw, "/Positions/Back-Control/Top", { env, headers: { authorization: "Bearer tok", "CF-Connecting-IP": "garbage" } });
+  const nostore = await hit(mw, "/Positions/Back-Control/Top", { env: { METER_HOLD: "on", ...SIGNED }, headers: { authorization: "Bearer tok" } });
+  assert.deepEqual([nowhere, nostore].map((x) => [x.verdict.state, x.verdict.scope]), [["over", "account"], ["over", "account"]]);
+});
+test("WALL2 round 2: a hold (the device's or the account's) meets a store that fails: the page is served whole, never held, its reason noted", async () => {
+  for (const [who, headers, extra] of [["the device", { "x-bjj-device": "used=30" }, {}], ["the account", { authorization: "Bearer tok" }, SIGNED]]) {
+    const env = ON(extra), mw = makeAllowance({ fetch: accountSays(OVER) });
+    env.METER_DB.failing = /^SELECT COUNT\(\*\) AS n, COALESCE/;
+    const r = await hit(mw, "/Positions/Back-Control/Top", { env, headers: { ...headers, "sec-fetch-mode": "cors" } });
+    assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.reason], ["unknown", "network", "store-error"], who);
+    assert.ok(r.body.includes("HELD-BODY") && !wallTag(r.body), who + ": whole");
+    assert.deepEqual(notes(env.METER_DB), { "store-error": 1 }, who + ": noted");
+  }
+});
+test("WALL2 round 2: a hold (the device's or the account's) meets a store slower than its bound: the page is served whole at the bound, never held", { timeout: 10000 }, async (t) => {
+  t.mock.timers.reset();   // the store's bound is this test's subject: the real clock (FLAKE1, the hook above)
+  for (const [who, headers, extra] of [["the device", { "x-bjj-device": "used=30" }, {}], ["the account", { authorization: "Bearer tok" }, SIGNED]]) {
+    const env = ON(extra), mw = makeAllowance({ fetch: accountSays(OVER) });
+    env.METER_DB.latency = (sql) => (/^SELECT COUNT\(\*\) AS n, COALESCE/.test(sql) ? 700 : 0);
+    const t0 = Date.now(), r = await hit(mw, "/Positions/Back-Control/Top", { env, headers: { ...headers, "sec-fetch-mode": "cors" } });
+    assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.reason], ["unknown", "network", "store-timeout"], who);
+    assert.ok(r.body.includes("HELD-BODY") && !wallTag(r.body), who + ": whole");
+    assert.ok(Date.now() - t0 >= 250, `${who}: the store is given its bound first`);
+    assert.equal(countedRows(env.METER_DB), 0, who + ": nothing counted, on time or late");
+  }
 });
 
 test("a crawler is verified by its engine's published ranges, never by its user-agent alone; unreachable ranges fail open, noted", async () => {

@@ -25,8 +25,7 @@ import { journey } from "../dsl"
  *    Video row is there; the same page whole is the control.
  * 7. Signed in with a session slower than the bound, an account under its limit and an unlimited one are never walled: the page
  *    held without the token is asked again ONCE when the token comes, and shown whole; so is a held navigation on a spent
- *    connection. A page the edge charged to an account never uses up the device's own allowance (its free list, not its
- *    opened one).
+ *    connection. Their pages never use up the device's own allowance (its free list, not its opened one: claim 12).
  * 8. A signed-in reader's wall is reported only on a verdict its token was part of, or once the session answers that there is
  *    none. A session that NEVER answers: the held page stays and nothing is reported for that open.
  * 9. One verdict per open, its own page's: with the device at its limit and the connection under its own, a hub arrival and a
@@ -37,8 +36,17 @@ import { journey } from "../dsl"
  *    address that resolves to its own origin, with the holds off too: any other is an ordinary link.
  * 11. A page in the device's free list is claimed free when chosen; a mastered page in its opened list adds nothing to the count
  *    the edge is told.
+ * 12. While the device believes it is signed in, its count is neither sent nor grown, whatever judged the page: a page shown
+ *    whole goes to its free list, never its opened one. The first page before the app knows the edge holds; a late session on a
+ *    page the connection serves whole, which is not asked again when the session answers (no second ask, no charge, the same
+ *    page on screen, not rebuilt). Signed out, a page is stored and counted as before (claims 1 and 2).
+ * 13. The same when the connection serves the page whole because the database turns the token away, or because the edge has no
+ *    database settings.
+ * 14. The account's question has ONE bound over the whole ask: a session and a database that each answer in about a second fall
+ *    open at the bound, timed from the ask itself, never at their sum.
  * HARNESS: the edge runs in this process on every article request (the real module over a fake store, tests/_fake_d1.mjs), so
- * what it sees is what the browser sent. The DSL aborts every remote request: the session is a stub of the façade's two calls
+ * what it sees is what the browser sent; `on.config` takes its database settings away, and a database answer may carry its own
+ * status. Every call for the session and every ready mark are timed on the page's clock. The DSL aborts every remote request: the session is a stub of the façade's two calls
  * the reader makes, and the database is a route. The harness serves `{}` for content chunks, so claim 6 serves the real ones.
  * The day is the app's seam and the edge's clock, 15 Dec 2026. A session "late" answers after 2.5 s (NG_EDGE_MS is 1.5 s). Pages open through the app's own entry (`_readArticle`): with no
  * intent, as a landing opens; with intent, as a search hit opens. The boot page is a Principle, which starts no roll, so no
@@ -81,26 +89,27 @@ test.beforeEach(async ({ page }) => {
   // serial is renamed by the build (READER_ONLY_PROPS, neural/build/build.mjs) and cannot be read here
   await page.addInitScript(() => {
     const w = window as W; w.__readerDone = 0
-    new MutationObserver((ms) => { for (const m of ms) if (m.oldValue === "false") w.__readerDone++ })
+    new MutationObserver((ms) => { for (const m of ms) if (m.oldValue === "false") { w.__readerDone++; w.__readerDoneAt = performance.now() } })
       .observe(document, { subtree: true, attributes: true, attributeFilter: ["data-reader-ready"], attributeOldValue: true })
   })
 })
 
 type Seen = { path: string; nav: boolean; device: string | null; free: string | null; auth: string | null; verdict: string }
-/** The edge on every article request: `on` is the hold, `spent` spends the connection's allowance first (`visitor` pages, the
- *  network factor 1), `free` is METER_FREE_FACTOR, `account` answers the database's open_page for a token. Every request is
- *  kept in `seen` with what the browser sent. Installed after the harness's own routes (wall-events.spec.ts says why). */
+/** The edge on every article request: `on.hold` is the hold, `on.config` its database settings, `spent` spends the connection's
+ *  allowance first (`visitor` pages, the network factor 1), `free` is METER_FREE_FACTOR, `account` answers the database's
+ *  open_page for a token (a Response answers with its own status). Every request is kept in `seen` with what the browser sent.
+ *  Installed after the harness's own routes (wall-events.spec.ts says why). */
 async function edge(page: Page, { spent = true, visitor = "1", free = "10", account, elsewhere }: { spent?: boolean; visitor?: string; free?: string; account?: (token: string, path: string) => object; elsewhere?: string } = {}) {
   const { makeAllowance, countNetwork, networkOf } = await import(resolve(__dirname, "../../site/allowance-edge.mjs"))
   const { fakeD1 } = await import(resolve(__dirname, "../../tests/_fake_d1.mjs"))
-  const db = fakeD1(), seen: Seen[] = [], on = { hold: true }
+  const db = fakeD1(), seen: Seen[] = [], on = { hold: true, config: true }
   if (spent) for (let i = 0; i < Number(visitor); i++) await countNetwork(db, NOW, networkOf(IP), "/Positions/Seed-" + i, Number(visitor))
   // `elsewhere`: this one path is judged as if from another connection, its allowance spent (so it is held)
   if (elsewhere) for (let i = 0; i < Number(visitor); i++) await countNetwork(db, NOW, networkOf(OTHER), "/Positions/Seed-" + i, Number(visitor))
   const database = async (url: string, init: any) => {
     if (!account || !String(url).endsWith("/rest/v1/rpc/open_page")) throw new Error("the journey's edge makes no other subrequest")
-    const token = String(init.headers.authorization).replace(/^Bearer /, "")
-    return new Response(JSON.stringify(account(token, JSON.parse(init.body).page)), { status: 200, headers: { "content-type": "application/json" } })
+    const token = String(init.headers.authorization).replace(/^Bearer /, ""), v = account(token, JSON.parse(init.body).page)
+    return v instanceof Response ? v : new Response(JSON.stringify(v), { status: 200, headers: { "content-type": "application/json" } })
   }
   const mw = makeAllowance({ fetch: database, now: () => NOW })
   await page.route((url) => ARTICLE.test(url.pathname), async (route: Route) => {
@@ -110,7 +119,7 @@ async function edge(page: Page, { spent = true, visitor = "1", free = "10", acco
     for (const h of ["x-bjj-device", "x-bjj-free", "authorization"]) if (sent[h]) headers[h] = sent[h]
     const res: Response = await mw({
       request: new Request("https://bjjgraph.org" + url.pathname + url.search, { method: req.method(), headers }),
-      env: on.hold ? { METER_HOLD: "on", METER_DB: db, METER_VISITOR_LIMIT: visitor, METER_NET_FACTOR: "1", METER_FREE_FACTOR: free, SUPABASE_URL: "https://db.test", SUPABASE_ANON_KEY: "anon" } : {},
+      env: on.hold ? { METER_HOLD: "on", METER_DB: db, METER_VISITOR_LIMIT: visitor, METER_NET_FACTOR: "1", METER_FREE_FACTOR: free, ...(on.config && { SUPABASE_URL: "https://db.test", SUPABASE_ANON_KEY: "anon" }) } : {},
       next: async () => {
         const r = await route.fetch(), h = r.headers()
         for (const k of ["content-encoding", "content-length", "transfer-encoding"]) delete h[k]
@@ -143,7 +152,8 @@ const masterTechnique = (page: Page, path: string) => page.evaluate(async (path)
  *  later it answers (`id` "" with no session at all). `boot`: installed before the app's first script, for a navigation. */
 const LATE = 2500
 const session = ([id, late]: readonly [string | null, number]) => {
-  const w = window as any, stub = { isAuthenticated: () => true, getSession: () => (id == null ? new Promise(() => {})
+  // every ask is timed (`__sessionAt`, the page's clock), so a bound is measured from the ask itself, not from the harness's polls
+  const w = window as any, stub = { isAuthenticated: () => true, getSession: () => ((w.__sessionAt ||= []).push(performance.now()), id == null ? new Promise(() => {})
     : new Promise((r) => setTimeout(r, late, id ? { user: { id }, accessToken: "tok-" + id } : null))) }
   // one object per façade the page installs: the app compares `_auth()` results by identity
   let made = { ...(w.__bjjAuth || {}), ...stub }
@@ -495,6 +505,82 @@ test("a page in the device's free list is claimed free when chosen; a mastered p
   await open(page, j, C1, true)
   expect(e2.of(C1).map(verdictOf), "30 opened, one mastered: the edge is told 29, under its limit").toEqual([[null, "used=29", null, "open"]])
   expect(await heldInReader(page)).toBe(false)
+})
+
+// WALL2 round 2 (claims 12 to 14)
+const charges = () => { const asked: string[] = []; return { asked, account: (token: string, p: string) => { asked.push(token + " " + p); return { state: "open", used: 3, limit: 100 } } } }
+test("signed in, the device's count is neither sent nor grown, whatever judged the page: a first page before the app knows; a late session on a page served whole (no second ask, no charge, the page stays)", async ({ page }) => {
+  const j = journey(page)
+  await j.boot(QUIET)
+  const db = charges(), e = await edge(page, { spent: false, visitor: "30", account: db.account })
+  await signIn(page, "u-1")
+  await open(page, j, C1, true)   // the app does not know yet that the edge holds: sent as before, with nothing added
+  expect(e.of(C1).map(verdictOf), "the first fetch: nothing added, the connection's verdict").toEqual([[null, null, null, "open"]])
+  await signIn(page, "u-late", LATE)
+  await open(page, j, C2, true)
+  expect(e.of(C2).map(verdictOf), "no token in time and no device's count: the connection serves it whole").toEqual([[null, null, null, "open"]])
+  const card = await page.evaluateHandle(() => document.querySelector("[data-reader] .ng-section-card"))
+  expect(await card.evaluate((c) => !!c), "premise: the page is on screen").toBe(true)
+  await page.waitForTimeout(LATE + 500)   // the session answers, with a token
+  await j.advance(300)
+  expect(e.of(C2).map(verdictOf), "a page served whole is not asked again").toEqual([[null, null, null, "open"]])
+  expect(db.asked.filter((a) => a.includes(siteOf(C2))), "nothing of this page or its hub charged to the account, before or after the session answers").toEqual([])
+  expect(await card.evaluate((c) => !!c?.isConnected), "the page stays: the same page, not rebuilt under the reader").toBe(true)
+  expect(await heldInReader(page) || await appWall(page), "no wall").toBe(false)
+  expect(await walls(page), "nothing reported").toEqual([])
+  const s = await stored(page)
+  expect(s.p, "the device's opened list: nothing").toEqual([])
+  expect(s.f, "both pages in its free list").toEqual(expect.arrayContaining([siteOf(C1), siteOf(C2)]))
+})
+
+test("signed in, a page the connection serves whole because the database turns the token away, or because the edge has no database settings, never grows the device's count", async ({ page }) => {
+  const j = journey(page)
+  await j.boot(QUIET)
+  const gone = () => new Response(JSON.stringify({ code: "42501", message: "open_page: sign in first" }), { status: 401, headers: { "content-type": "application/json" } })
+  const e = await edge(page, { spent: false, visitor: "30", account: (token) => (token === "tok-u-gone" ? gone() : { state: "open", used: 3, limit: 100 }) })
+  await open(page, j, L1)   // the app learns the edge holds (signed out, a landing)
+  await signIn(page, "u-gone")
+  await open(page, j, C1, true)
+  expect(e.of(C1).map((s) => [...verdictOf(s), /scope=(\w+)/.exec(s.verdict)?.[1]]), "the token turned away: the connection's verdict, whole").toEqual([["Bearer tok-u-gone", null, null, "open", "network"]])
+  e.on.config = false
+  await signIn(page, "u-1")
+  await open(page, j, C2, true)
+  expect(e.of(C2).map((s) => [...verdictOf(s), /scope=(\w+)/.exec(s.verdict)?.[1]]), "no database settings at the edge: the connection's verdict, whole").toEqual([["Bearer tok-u-1", null, null, "open", "network"]])
+  const s = await stored(page)
+  expect(s.p, "the device's opened list: nothing").toEqual([])
+  expect(s.f, "both pages in its free list, with the landing").toEqual(expect.arrayContaining([siteOf(L1), siteOf(C1), siteOf(C2)]))
+})
+
+test("the account's question has ONE bound over the whole ask: a session and a database that each answer in about a second fall open at the bound, never at their sum", async ({ page }) => {
+  const j = journey(page)
+  await j.boot(QUIET)
+  await seed(page, SPENT)
+  await j.boot(QUIET + "?meter=on", { preserveStorage: true })
+  // BOUND is NG_EDGE_MS. MARGIN: measured, the ask ends 23 to 35 ms after its bound (five runs, v1.410.0; an ask with nothing to
+  // wait for takes 8 to 13 ms); stacked bounds would end at 2 × STEP. Timed from the ask, not the open: an open polled from
+  // here carries the harness's own polls and layout waits (2,226 ms where the ask took about 1,530).
+  const STEP = 1000, BOUND = 1500, MARGIN = 250
+  let dbMs = 0
+  await page.route("**/rest/v1/rpc/allowance_status", async (r) => {
+    await new Promise((ok) => setTimeout(ok, dbMs))
+    return r.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ used: 3, limit: 100, renews: "2027-01-01" }) })
+  })
+  await page.evaluate(() => { const w = window as W; w.__SUPABASE_URL = "https://db.test"; w.__SUPABASE_ANON_KEY = "anon" })
+  // the ask's own time: from the reader's last call for the session to the page it then shows (the page's clock)
+  const timed = async (path: string) => { await open(page, j, path, true); return page.evaluate(() => { const w = window as W, at = w.__readerDoneAt; return Math.round(at - Math.max(...w.__sessionAt.filter((t: number) => t < at))) }) }
+  // CONTROL: both answer at once, and the account's limit walls; the time of an ask with nothing to wait for
+  await signIn(page, "u-prompt")
+  await timed(L1)
+  const base = await timed(L2)
+  expect(await appWall(page), "control: an account with a limit is walled").toBe(true)
+  const faults = (await stat(page)).faults
+  // each answers in about a second: the whole ask ends at the one bound and falls open, said as a fault
+  dbMs = STEP
+  await signIn(page, "u-slow", STEP)
+  const took = await timed(L3)
+  expect(await appWall(page), "no answer within the one bound: whole").toBe(false)
+  expect((await stat(page)).faults, "the fall said").toBe(faults + 1)
+  expect(took, `inside one bound and the margin (${took} ms; ${base} ms with nothing to wait for)`).toBeLessThan(BOUND + MARGIN)
 })
 
 /*
