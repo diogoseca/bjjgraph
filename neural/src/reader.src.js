@@ -6,7 +6,7 @@
 // v1.253.0 (owner, U114 a, 2026-11-09: "retire those 2 components"): the article's ✕ and the shelf were the only writers of readerBook,
 // landMap and landFeedback, so those three are never read again either: a saved "off" can strand nobody. The article-away map view,
 // hiding the map and hiding the game's feedback went with them (his call).
-import { NG_METER, NG_METER_PAGE, ngMeterYM, ngMeterMonth, ngMeterSite, ngMeterRead, ngMeterAdd, ngMeterHalf, ngMeterCounts, ngMeterCards, ngMeterCardsLine, NG_WALL_SHOWN, NG_WALL_ACTION, NG_WALL_ACTIONS, ngWallProps } from "./meter.src.js";
+import { NG_METER, NG_METER_PAGE, ngMeterYM, ngMeterMonth, ngMeterSite, ngMeterRead, ngMeterAdd, ngMeterHalf, ngMeterCounts, ngMeterCards, ngMeterCardsLine, NG_WALL_SHOWN, NG_WALL_ACTION, NG_WALL_ACTIONS, NG_WALL_HOST, ngWallProps } from "./meter.src.js";
 // METER1: the session replay and autocapture skip any element carrying the app's no-capture class (`NG_NO_CAPTURE` in app.src.jsx,
 // the same string; the eager constant cannot reach this bundle), so the meter's count line and its wall's panel are never recorded.
 const NO_CAPTURE = "ph-no-capture";
@@ -131,6 +131,13 @@ function button(label, action, attrs = {}) {
   document.addEventListener("pointerdown", down, true);
   listen(node, "click", (event) => { event.stopPropagation(); if (!event.detail || node.contains(downOn)) action(event); });
   return node;
+}
+
+// WALL2: the self-host line at the foot of the app's wall (meter.src.js `NG_WALL_HOST`; the edge writes the same line on its own wall)
+function hostLine() {
+  const line = element("p", { class: "ng-wall-host" });
+  line.append(element("a", { href: NG_WALL_HOST.href, target: "_blank", rel: "noopener", "data-wall-host": "" }, NG_WALL_HOST.text));
+  return line;
 }
 
 export async function installReader(app) {
@@ -578,7 +585,7 @@ class Reader {
     panel.append(act);
     if (lead) lead.className = "ng-meter-lead";
     wall.append(element("h2", { id: "ng-meter-title" }), element("div", { class: "ng-section-body" }, ""));
-    wall.lastChild.append(...(lead ? [lead] : []), panel);
+    wall.lastChild.append(...(lead ? [lead] : []), panel, hostLine());
     // built whole before a section goes, so a throw above (caught in `render`) leaves the article as it was
     for (const s of this.sections) this.tileSizer.unobserve(s.card);
     this.sections = []; this.mediaSlot = null; this.body.replaceChildren();
@@ -940,7 +947,6 @@ class Reader {
     card.toggleAttribute("data-media-control", control);
     const heading = element("h2", { id: id + "-title" });
     const toggle = button("", () => {
-      this.wallPress(card, "section_toggle");   // WALLEV1: on the tile that holds the edge's wall, a wall action
       const opening = !sectionShown(this.app, group.type);
       this.toggleSection(group.type);
       if (!opening) this.notice(group.type, card);
@@ -964,9 +970,15 @@ class Reader {
       if (sourceHeading && group.parts.length === 1) sourceHeading.classList.add("ng-section-source-title");
       fragment.append(part.node); content.append(fragment);
     }
+    // WALL2 (ruling (a) on WALLEV1's finding 1): the tile that holds the edge's wall (site/allowance-edge.mjs, `[data-allowance-wall]`)
+    // is always shown, whatever its type's setting, and carries no ✕: a reader who once closed "How it works" met an empty, zero-height
+    // tile on a held page while the wall was reported seen. The setting is never rewritten (storage only adds), so every other page
+    // of that type stays closed as the reader chose. `walled` is read by `shown`, the one answer for a tile's look.
+    const walled = !!content.querySelector("[data-allowance-wall]");
+    if (walled) toggle.remove();
     if (!group.more) { card.setAttribute("aria-labelledby", heading.id); card.append(heading); }
     card.append(content);
-    this.sections.splice(at, 0, { ...group, id, card, body: content, toggle, control });
+    this.sections.splice(at, 0, { ...group, id, card, body: content, toggle, control, walled });
     this.tileSizer.observe(card);
     return card;
   }
@@ -996,7 +1008,7 @@ class Reader {
     let focus;
     for (const s of [...this.gameSections, ...this.sections]) {
       const body = s.part ? this.partEl(s.part) : s.body;
-      const shown = s.part ? this.on(s.part) : sectionShown(this.app, s.type), focused = !shown && (body?.contains(document.activeElement) || !s.part && s.card.dataset.collapsed !== "true" && s.card.contains(document.activeElement));
+      const shown = this.shown(s), focused = !shown && (body?.contains(document.activeElement) || !s.part && s.card.dataset.collapsed !== "true" && s.card.contains(document.activeElement));
       if (s.type === "videos" && !shown && !body.hidden) this.app.pauseLandFilm();
       // A game part's label, row and aria, and the Video row, read paintPart's one answer (an open part shows itself and its own ✕;
       // only a closed one, or one taken away with its landing, leaves its label). A tile's own look keeps its preference.
@@ -1023,7 +1035,8 @@ class Reader {
 
   link(event) {
     const link = event.target.closest("a[href]");
-    if (link && this.wallAt) this.wallPress(link.closest(".ng-section-card"), "link");   // WALLEV1: only while a wall is up
+    // WALLEV1: only while a wall is up. WALL2: the self-host line is its own action, never also "link"
+    if (link && this.wallAt) this.wallPress(link.closest(".ng-section-card"), link.hasAttribute("data-wall-host") ? NG_WALL_ACTIONS.host : "link");
     // Quartz's global handler ignores defaultPrevented. Stop propagation even for
     // modified clicks, while leaving the browser's new-tab behavior untouched.
     event.stopPropagation();
@@ -1041,7 +1054,7 @@ class Reader {
       // index row reopens it before going there. (BGCLOSE, v1.294.0: a card or film "the background tap took away" was
       // brought back here too, v1.253.0; a press on the map closes the whole page now, the index with it, so there is
       // no such card to bring back and that branch is gone.)
-      if (section && this.root.hasAttribute("data-indexed") && !(section.part ? this.on(section.part) : sectionShown(this.app, section.type))) {
+      if (section && this.root.hasAttribute("data-indexed") && !this.shown(section)) {
         if (section.part) this.toggle(section.part); else this.toggleSection(section.type, true);
         this.layoutNow();
       }
@@ -1166,9 +1179,8 @@ class Reader {
     // SET1: Settings opens on the group that holds this part's switch: the moves and the question card are the roll's, every
     // section (the video too) is the article's.
     line.append(element("b", {}, title), " hidden. You can show it again in ",
-      button("Settings", () => { this.wallPress(home, "section_settings"); a._settingsAim = key; a.openSettings(part ? "rolling" : "reading"); }, { "data-hidesec-settings": key, "aria-label": "Open Settings at " + title }), ".");
-    // WALLEV1: in the tile that holds the edge's wall, both are wall actions (`wallPress`)
-    const undo = button("Undo", () => { this.wallPress(home, "section_undo"); this.undoNotice(key); }, { "data-hidesec-undo": key, "aria-label": "Undo: show " + title + " again" });
+      button("Settings", () => { a._settingsAim = key; a.openSettings(part ? "rolling" : "reading"); }, { "data-hidesec-settings": key, "aria-label": "Open Settings at " + title }), ".");
+    const undo = button("Undo", () => this.undoNotice(key), { "data-hidesec-undo": key, "aria-label": "Undo: show " + title + " again" });
     box.append(line, undo);
     const n = { key, home, box, hold: {} };
     this.noticeMap.set(key, n);
@@ -1266,7 +1278,9 @@ class Reader {
   // label, the index row, aria-expanded and the Hide/Show text all read it, and every layout pass paints it, so none can go stale
   // when the landing's state moves without a sync (a commit). (BGCLOSE, v1.294.0: "or taken away with this landing by a
   // background tap" was its second clause, `_landAway`; a press on the map closes the whole page now, so the clause is gone.)
-  partClosed(s) { return !(s.part ? this.on(s.part) : sectionShown(this.app, s.type)); }
+  partClosed(s) { return !this.shown(s); }
+  // A tile's or a part's look: its preference, but a tile that holds the edge's wall always shows (WALL2, `tile`).
+  shown(s) { return s.part ? this.on(s.part) : s.walled || sectionShown(this.app, s.type); }
   paintPart(s) {
     const closed = this.partClosed(s);
     s.row?.setAttribute("data-collapsed", String(closed));
