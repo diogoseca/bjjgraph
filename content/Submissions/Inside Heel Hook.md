@@ -128,7 +128,7 @@ description: "Master Inside Heel Hook in BJJ. Complete guide with safety protoco
 </div>
 
 <aside class="entity-relations">
-<p class="often-confused-with"><em>Often confused with</em> <strong>[[Submissions/Outside Heel Hook|Outside Heel Hook]]</strong> — the Outside Heel Hook uses the opposite leg configuration and finishing rotation</p>
+<p class="often-confused-with"><em>Often confused with</em> <strong><a href="/Submissions/Outside-Heel-Hook">Outside Heel Hook</a></strong> — the Outside Heel Hook uses the opposite leg configuration and finishing rotation</p>
 </aside>
 <section id="overview" class="content-section">
 

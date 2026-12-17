@@ -128,7 +128,7 @@ description: "Master the Bow and Arrow Choke in BJJ. Complete guide with safety 
 </div>
 
 <aside class="entity-relations">
-<p class="often-confused-with"><em>Often confused with</em> <strong>[[Submissions/Loop Choke|Loop Choke]]</strong> — the Loop Choke wraps the collar over the head from the front/side</p>
+<p class="often-confused-with"><em>Often confused with</em> <strong><a href="/Submissions/Loop-Choke">Loop Choke</a></strong> — the Loop Choke wraps the collar over the head from the front/side</p>
 </aside>
 <section id="overview" class="content-section">
 

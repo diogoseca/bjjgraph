@@ -28006,6 +28006,59 @@ Both holds stay off (`NG_METER.on` false in `neural/src/meter.src.js`; the Pages
 
 **CI.** `ci-validate.yml`'s path filter gains `supabase/**`: the SQL files are inputs of three unit suites, and a PR touching only one ran none of them.
 
+## v1.408.1 — The "Often confused with" line shows a link, not link code: 56 built pages printed `[[Submissions/Kimura|Kimura]]` as text (LINK1; the orchestrator's brief, 17 Dec 2026)
+
+**The class, counted on a built site (6,143 pages) and the payload it serves (4,986 JSON files).**
+
+| where | count | source |
+|---|---|---|
+| article text | 56 page files, one `[[` each: the 36 sources' `X.html` and 20 folder copies `X/index.html` | the "Often confused with" line of 34 generated pages (11 templates: Positions TOP, BOTTOM, DUAL, SINGLE; Submissions ATTACKER, DEFENDER, DUAL, FAMILY; Transitions ATTACKER, DEFENDER, DUAL) and of the two lowercase North-South orphans, `top.md` and `bottom.md` (no JSON: nothing regenerates them) |
+| app payload | 16 `[[` in 12 string fields of 9 dossier chunks (`context`, `perspectives.attacker.summary`) | authored prose in the technique JSON, copied as is by the dossier emitter |
+| agents' Markdown export | the same 36 lines | it is rendered from the built article |
+| title, meta, JSON-LD, alt, title and aria-label attributes | 0 | |
+
+**Cause.** The templates write that line as raw HTML (`<p class="often-confused-with"><em>Often confused with</em> <strong>[[target|name]]</strong> — …</p>`), and Quartz resolves a wikilink only in Markdown (`enableInHtmlEmbed: false`, source/quartz.config.ts), so the brackets reached the page. The app's reader hid them with a bracket-stripping patch in the position pages' own "confused" tile, which is why nothing failed. On the 13 submission pages the line sits inside "How it works", which the patch never reached, so the app printed the code too (the before frames, 1440x900 and 390x631); the static page, the crawlers and the agents' export read it everywhere.
+
+**Fix at the cause.**
+- The 11 templates write an ordinary anchor, `<a href="/{{ resolve(name) | quartz_url_slug }}">name</a>` (22 lines). Quartz's link crawler runs after the raw HTML is parsed, so the anchor becomes internal like every other link: relative href, `internal alias`, `data-slug`, the popover. The Family line (`[[Families/…]]`, the same raw-HTML shape, which no current page prints) is fixed the same way, so it cannot surface later.
+- `regenerate:md` rewrote the 34 generated pages, one line each. The two orphans took their twin's new line by a narrow script that first asserted each old line was its twin's old line.
+- The reader's patch is gone (`neural/src/reader.src.js`); the line arrives as a real link.
+- The dossier emitter (`scripts/_neural_content.py`, `wikilink_words`) turns a wikilink into its words (the label, else the last path segment; `game-over` reads "Game Over") and prints how many it resolved: 16.
+
+**The gate: `scripts/check_raw_wikilinks.py` (`validate:raw-wikilinks`).** No `[[` in a page's reader-visible text (outside script, style, template and noscript), its title, a meta `content`, an `alt`, `title` or `aria-label`, a JSON-LD string, or a string of the served payload. A page is parsed only when its bytes hold `[[`, so the whole site takes 16 s. It prints the pages, articles, JSON-LD blocks, payload files and payload strings it scanned and fails under each floor, and on a payload file that does not parse. It is the last step of `npm run build` and a step in both deploys after the names check (`check_build_chains.py`: the three chains agree). On the pre-fix site: FAIL, 56 page files and 16 payload `[[`.
+
+**Mutants: 5 of 5 red** (`tests/raw_wikilinks.test.mjs`, 8 cases over synthetic sites; the script restored byte for byte after each):
+
+| | mutant | red at |
+|---|---|---|
+| M1 | the floor loop dropped | a site with no pages |
+| M2 | script text counted as shown text | a nested array in a data script |
+| M3 | JSON-LD never read | JSON-LD, meta and alt |
+| M4 | the payload never compared | a payload string |
+| M5 | a payload parse error skipped | a payload file that does not parse |
+
+**Privacy, one sentence (the orchestrator's addition).** The GitHub row's "The star count shown in the account menu" reads "shown in the sidebar": the menu is being removed by another change, and the new words are true before and after it. Nothing else on the privacy or terms pages moves.
+
+**Left as they are, named.**
+- Darce Choke's line links the Transitions page "Anaconda Choke", not the submission: the resolver's order (Positions, then Transitions, then Submissions) predates this change and decides the target for every name.
+- The lowercase North-South orphans are still pages of their own; whether they should be is a separate question.
+- The payload's `context` and `summary` fields are read by no shipped code today. They also carry Markdown links (`[text](url)`), which this gate does not look for.
+- The agents' export renders the anchor as a Markdown link, which is what it is for.
+
+**Payload.** Measured by `check_payload_budget.py` on a served app dir emptied first, the candidate's emit made from an emptied directory: deferred raw 593,354 B against dev's 593,429 B (−75: `reader.js` without the patch), under the unchanged ceiling (no ceiling step); eager raw 1,524,340 B and eager gzip 399,039 B are dev v1.408.0's own (only `reader.js`, a deferred file, differs from dev's bundle), 961 B of room to the 400,000 action line. Measured at the merged tip; at the first base (v1.404.0) the same change read 593,022 → 592,947 B, eager unchanged. The emit's payload differs from belt's in the 9 dossier chunks that held the wikilinks, beside the app files dev changed since. A payload-wide scan after the emit: 0 `[[` in 339,844 strings of 4,986 files.
+
+**Capture.** The build census and the SEO baseline move with the pages: `article_links` 194,106 → 194,162 (+56, one anchor on each of the 56 page files), nothing else in the census; SEO: Positions/Mount 12,247 → 12,219 characters, Mount/Bottom 10,534 → 10,506 and Mount/Top 10,357 → 10,329 (each gains its Reverse Mount link), Submissions/Achilles-Lock 4,956 → 4,920 (its target was already linked), every floor kept. The two tag rows take the capture's values: tags/index 10,422 → 10,401 characters, tags/beginner its hash only. The re-seed is from the orchestrator's guarded capture of 938ef0eb1 (`pr-link1-938ef0eb1`), checked file by file against a package that predicted it without a site build on the seat's side (the belt capture as base, each rule first reproducing belt's own files).
+
+**The model's miss, and what it found.** The first seal predicted the 73 tag pages as belt's bytes, and the first verification refused all 73. A tag listing prints each page's `dates.created` (`defaultDateType: "created"`), and `lastmod.ts` fills `created` from frontmatter `date`, else from the source file's filesystem BIRTH time; the git source never sets it. In a capture's fresh checkout that is the moment the checkout was written. So every listed date is the build's day (belt: Dec 14 on all 266 listed dates; this capture: Dec 17 on all 266), and every list's order is the checkout's write order: 66 tag pages differ by the date alone, 6 are also reordered, and 3 of `tags/index.html`'s per-tag first-10 blocks changed members. None of the 26 listed pages is in LINK1's moved set. The amended rule passes on all 73 pages, 144 lists and 266 items, and catches 6 of 6 mutants:
+- T1: outside the lists, belt's bytes with the date replaced.
+- T2: each date is the birth day of its source in the build checkout.
+- T3: each list holds the same items, newest birth first.
+- T4: each index block is the first 10 of its tag page.
+
+It verified the SAME capture under a new seal, with no recapture. A second refusal was the verifier's own: its census expectation kept the old `capture_tree`, and it now requires this capture's. An earlier draft of this entry said content changes had moved the two tag rows. That was wrong: no Learning page changed between B4's capture and belt. What did move B4's committed rows is not established, since no build day or order reproduces B4's hash and its tree is gone.
+
+Left as it is, named: the live site's tag pages show the deploy's build day as every listed page's date, in the deploy checkout's write order.
+
 ## v1.409.0 — The sidebar's foot goes straight to Settings: the cog opens General, the badge opens Account, and Feedback · Terms · Privacy · GitHub ★ N are a last line under the card (SIDE2; the owner, 17 Dec 2026)
 
 **What the owner asked.** "settings make no sense, it should go straight to settings, and the terms, privacy, stars, and

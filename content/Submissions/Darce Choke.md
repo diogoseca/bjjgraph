@@ -128,7 +128,7 @@ description: "Master the Darce Choke in BJJ. Complete guide covering setup requi
 </div>
 
 <aside class="entity-relations">
-<p class="often-confused-with"><em>Often confused with</em> <strong>[[Transitions/Anaconda Choke|Anaconda Choke]]</strong> — the Anaconda threads through toward the far/neck side — opposite arm threading</p>
+<p class="often-confused-with"><em>Often confused with</em> <strong><a href="/Transitions/Anaconda-Choke">Anaconda Choke</a></strong> — the Anaconda threads through toward the far/neck side — opposite arm threading</p>
 </aside>
 <section id="overview" class="content-section">
 

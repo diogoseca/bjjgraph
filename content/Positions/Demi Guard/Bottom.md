@@ -145,7 +145,7 @@ description: "Maintain Demi Guard's collar and foot-on-lapel connections, recogn
 
 <aside class="entity-relations">
 <p class="also-known-as"><em>Also known as:</em> <strong>Demi-Guard</strong>, <strong>demi guard</strong> <span class="role-hint">(bottom)</span></p>
-<p class="often-confused-with"><em>Often confused with</em> <strong>[[Positions/Half Guard|Half Guard]]</strong> — Demi uses a collar grip and foot-on-lapel knee control; Half Guard traps one leg between both legs and also exists in no-gi.</p>
+<p class="often-confused-with"><em>Often confused with</em> <strong><a href="/Positions/Half-Guard">Half Guard</a></strong> — Demi uses a collar grip and foot-on-lapel knee control; Half Guard traps one leg between both legs and also exists in no-gi.</p>
 </aside>
 <section id="overview" class="content-section">
 

@@ -77,7 +77,7 @@ description: "Master the Mount position in BJJ. Complete guide to control, submi
 
 <aside class="entity-relations">
 <p class="also-known-as"><em>Also known as:</em> <strong>Full Mount</strong>, <strong>Tate Shiho Gatame</strong></p>
-<p class="often-confused-with"><em>Often confused with</em> <strong>[[Positions/Reverse Mount|Reverse Mount]]</strong> — Reverse Mount faces away from your opponent, not toward them</p>
+<p class="often-confused-with"><em>Often confused with</em> <strong><a href="/Positions/Reverse-Mount">Reverse Mount</a></strong> — Reverse Mount faces away from your opponent, not toward them</p>
 </aside>
 <div class="role-links">
 

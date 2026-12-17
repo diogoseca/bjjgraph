@@ -182,7 +182,7 @@ description: "Master Shoulder of Justice Top in BJJ. Complete offensive guide wi
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 <aside class="entity-relations">
-<p class="often-confused-with"><em>Often confused with</em> <strong>[[Positions/Side Control|Side Control]]</strong> — Side Control is the general position; Shoulder of Justice is its concentrated shoulder-pressure variant</p>
+<p class="often-confused-with"><em>Often confused with</em> <strong><a href="/Positions/Side-Control">Side Control</a></strong> — Side Control is the general position; Shoulder of Justice is its concentrated shoulder-pressure variant</p>
 </aside>
 <section id="overview" class="content-section">
 
