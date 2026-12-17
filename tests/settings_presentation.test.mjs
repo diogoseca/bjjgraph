@@ -14,6 +14,8 @@ const { parseFragment } = await import(parseURL.href);
 const source = readFileSync(appPath, "utf8"), moduleSource = readFileSync(modulePath, "utf8"), build = "test-settings-build";
 const runtime = await import("data:text/javascript;base64," + Buffer.from(`const NG_SETTINGS_UI_BUILD = ${JSON.stringify(build)};\n` + moduleSource).toString("base64"));
 const flush = async () => { for (let i = 0; i < 12; i++) await Promise.resolve(); };
+// The page's address, which a sign-out's stamp reads (`_pageStamp`); node has no `location`.
+globalThis.location ??= { href: "https://example.test/Positions/Mount" };
 const deferred = () => { let resolve, reject; const promise = new Promise((a,b) => { resolve = a; reject = b; }); return { promise, resolve, reject }; };
 
 class Element {
@@ -618,14 +620,16 @@ test("Sign out refused or thrown says so, opens Account again and stays signed i
     "pressed on a page another owner already took: nothing asked, Settings left as it is");
 });
 
-// THE SIGN-OUT'S FAILURE LINE AND ITS LIFTERS (the orchestrator's ruling on PR #554). A failure opens Account again with its status
-// line ABOVE Sign out, and the announcer says it once (a wide screen's); Sign out takes the retry and a second failure says it
-// again. The line goes on the next Sign out press, on a sign-out that succeeds, and when Settings closes (`_signOutFailed`'s one
-// writer of false, `closeModal`), and no later opening shows it. Over another modal opened meanwhile: nothing opens again. Mutants
-// (by hand; the archive's v1.409.0): signout-reopen (no opening again), signout-line (the flag never set), signout-lift (the
-// lifter in `closeModal` gone, BJJ_SETTINGS_APP_SOURCE): each red here.
-test("a sign-out's failure line: above Sign out, said once a failure and again on a second; gone on the next press, on a success and on a close; never on a later opening", async () => {
-  const { app, card, modal } = fixture(), said = [];
+// THE SIGN-OUT'S FAILURE LINE BELONGS TO THE OPENING THE FAILURE MADE (the orchestrator's rulings on PR #554, rounds 1 and 2). A
+// failure opens Account again with its status line ABOVE Sign out, and the announcer says it once (a wide screen's); Sign out
+// takes the retry and a second failure says it again. Only that opening draws the line (`from` "signout_failed", read through
+// `_settingsFrom`): the next Sign out press, a success, a close, and any other opening (the badge pressed behind Settings; another
+// modal, as Mastered's "Show them" opens, and the badge behind it) leave it behind. Mutants (by hand; the archive's v1.409.0):
+// signout-reopen (no opening again), signout-line (the reopen not named), signout-line-sticky (a failure's origin kept by later
+// openings: the round-1 line), signout-tab (the reopen on the first group, the tab dropped; red at its event here, and at
+// sidebar-foot.spec.ts claim 14's read at 390): each red here.
+test("a sign-out's failure line: above Sign out, said once a failure and again on a second; only the opening the failure made draws it, never a later one", async () => {
+  const { app, card, modal, calls } = fixture(), said = [], LINE = "Sign-out failed. Please try again.";
   let answer = () => ({ error: "refused" }), asked = 0, cleared = 0;
   app.user = { name: "Player", initial: "P", email: "player@example.com" };
   app._auth = () => ({ signOut: async () => { asked++; return answer(); } });
@@ -634,36 +638,71 @@ test("a sign-out's failure line: above Sign out, said once a failure and again o
   const group = () => card.querySelector('[data-settings-group="account"]');
   const line = () => modal.style.display === "none" ? "Settings shut" : group().querySelector("[data-signout-err]")?.textContent ?? null;
   const press = async () => { group().querySelector('[data-account="signout"]').click(); await flush(); };
-  assert.equal(await app.openSettings("account"), true);
+  const badge = async () => { assert.equal(await app.openSettings("account", "account"), true); };
+  await badge();
   assert.equal(line(), null, "premise: no line before a failure");
   await press();
-  assert.equal(line(), "Sign-out failed. Please try again.", "a failure opens Account again with its line");
+  assert.equal(line(), LINE, "a failure opens Account again with its line");
   const kids = group().children, at = kids.findIndex((c) => c.matches("[data-signout-err]")), row = kids.findIndex((c) => !!c.querySelector('[data-account="signout"]'));
   assert.ok(at >= 0 && at < row, `the line stands above Sign out's row (${at} < ${row})`);
   assert.equal(group().querySelector("[data-signout-err]").getAttribute("role"), "status", "a status line");
   assert.deepEqual(said, ["Sign-out failed"], "the announcer says it once");
   await press();
-  assert.deepEqual([line(), said.length, asked], ["Sign-out failed. Please try again.", 2, 2], "Sign out takes the retry, and a second failure says it again");
-  app.closeModal();
-  assert.equal(await app.openSettings("account"), true);
-  assert.equal(line(), null, "LIFTER, a close: Settings shut and opened again shows no line");
+  assert.deepEqual([line(), said.length, asked], [LINE, 2, 2], "Sign out takes the retry, and a second failure says it again");
+  await badge();
+  assert.equal(line(), null, "ANOTHER OPENING over the line's own (the badge behind Settings, a Tab and Enter): no line");
   await press();
-  assert.equal(line(), "Sign-out failed. Please try again.", "premise: a third failure, the line again");
+  assert.equal(line(), LINE, "premise: a third failure, the line again");
+  app.openModal(); await badge();
+  assert.equal(line(), null, "ANOTHER MODAL (Mastered's Show them), then the badge behind it: no line");
+  await press();
+  assert.equal(line(), LINE, "premise: a fourth failure, the line again");
+  app.closeModal(); await badge();
+  assert.equal(line(), null, "A CLOSE, then the badge: no line");
   let release; answer = () => new Promise((r) => { release = r; });
   await press();
   assert.equal(line(), "Settings shut", "premise: the next press shut Settings, its sign-out out");
-  assert.equal(await app.openSettings("account"), true);
-  assert.equal(line(), null, "LIFTER, the next press: an opening while its sign-out is out shows no line");
+  await badge();
+  assert.equal(line(), null, "THE NEXT PRESS: an opening while its sign-out is out shows no line");
   release({}); await flush();
   assert.equal(cleared, 1, "premise: that sign-out succeeded");
-  app.closeModal();
-  assert.equal(await app.openSettings("account"), true);
-  assert.equal(line(), null, "LIFTER, a success: no line on a later opening");
-  // over another modal the person opened meanwhile, nothing opens again (the announcer alone)
-  answer = () => { modal.style.display = "flex"; return { error: "refused" }; };
-  await press();
-  assert.equal(said.length, 4, "the announcer says it");
-  assert.equal(group().querySelector("[data-signout-err]"), null, "and no line is drawn over the other modal");
+  app.closeModal(); await badge();
+  assert.equal(line(), null, "A SUCCESS: no line on a later opening");
+  const reopens = calls.events.filter((x) => x.event === "neural_settings_opened" && x.p.from === "signout_failed");
+  assert.deepEqual([reopens.length, reopens[0]?.p.tab], [4, "account"], "each failure's reopen says so: neural_settings_opened {tab: account, from: signout_failed}");
+});
+
+// A LATE FAILURE OPENS NOTHING OVER WHAT THE PERSON DID SINCE (the orchestrator's round 2 on PR #554). The sign-out request has
+// no time limit, so its failure can land after the person went back to the map and started a roll. Account opens again only on
+// the page as the press left it (`_pageStamp`, taken after the press shut Settings): an input since (the window's listeners
+// count each trusted pointer down and new key in `_inputs`; set here by hand, as the units mount no listeners), a modal opened
+// or shut since, or another address, and the announcer alone says it. sidebar-foot.spec.ts claim 15 plays the roll itself.
+// Mutant signout-stamp (the reopen not asking the stamp): red here.
+test("a failed sign-out opens Account again only on the page as the press left it: after an input, a modal or another address since, the announcer alone says it", async () => {
+  const run = async (meanwhile) => {
+    const { app, card, modal, calls } = fixture(), said = [];
+    let release;
+    app.user = { name: "Player", initial: "P", email: "player@example.com" };
+    app._auth = () => ({ signOut: () => new Promise((r) => { release = r; }) });
+    app._clearAuthUser = () => {};
+    app.setEvent = (kicker) => said.push(kicker);
+    assert.equal(await app.openSettings("account", "account"), true);
+    card.querySelector('[data-settings-group="account"]').querySelector('[data-account="signout"]').click(); await flush();
+    meanwhile(app);
+    const n0 = calls.events.length;
+    release({ error: { message: "refused" } }); await flush();
+    const reopened = calls.events.slice(n0).filter((x) => x.event === "neural_settings_opened").length;   // any opening the answer made
+    return { said, reopened };
+  };
+  assert.deepEqual(await run(() => {}), { said: ["Sign-out failed"], reopened: 1 }, "nothing since: Account again");
+  assert.deepEqual(await run((a) => { a._inputs = (a._inputs || 0) + 1; }), { said: ["Sign-out failed"], reopened: 0 },
+    "a press or a key since (a roll, a move, the reader, a list picker): the announcer alone");
+  assert.deepEqual(await run((a) => { a.openModal(); a.closeModal(); }), { said: ["Sign-out failed"], reopened: 0 }, "a modal opened and shut since: the same");
+  assert.deepEqual(await run((a) => { a.openModal(); }), { said: ["Sign-out failed"], reopened: 0 }, "a modal up: nothing opened over it");
+  const was = globalThis.location.href;
+  assert.deepEqual(await run(() => { globalThis.location.href = "https://example.test/Positions/Side-Control"; }), { said: ["Sign-out failed"], reopened: 0 },
+    "another address since (the browser's back): the same");
+  globalThis.location.href = was;
 });
 
 // SETTINGS OPEN ON ACCOUNT WHILE OFFLINE, THEN THE ACCOUNT BACK (the orchestrator's round 1 on PR #554): the connection returns

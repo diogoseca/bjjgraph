@@ -653,11 +653,12 @@ renderSettings() {
       // menu's own words, and both `_progressCurrent` checks: a sign-out that lands after another owner took over does nothing.
       // A FAILED OR REFUSED SIGN-OUT OPENS ACCOUNT AGAIN, its status line saying so above Sign out (the orchestrator's ruling on
       // PR #554: the announcer's line stood under a phone's open drawer, unread); the announcer still says it once, for a wide
-      // screen. Not over another modal the person opened meanwhile (then the announcer alone). `_signOutFailed` has ONE writer of
-      // false, `closeModal`, and so three lifters: the next Sign out press (it shuts Settings first), a sign-out that succeeds
-      // (its press shut it), and any close of Settings; a later opening never shows it.
+      // screen. ONLY IF THE PAGE IS AS THE PRESS LEFT IT (`_pageStamp`, taken after the press shut Settings): the answer has no
+      // time limit, and one that lands after the person started a roll, a move, the reader or another modal opens nothing
+      // (the announcer alone). THE LINE BELONGS TO THE OPENING THE FAILURE MADE (`from` "signout_failed", `_settingsFrom`):
+      // no other opening draws it, so the next Sign out press, a success, a close and any later opening leave it behind.
       const u = this.user, offline = !u && this._progressLocalOnly;
-      for (const [on, say, mark] of [[this._progressStorageError, "Progress could not be saved on this device. Keep this page open and free some browser storage."], [this._signOutFailed, "Sign-out failed. Please try again.", "data-signout-err"]]) if (on) {
+      for (const [on, say, mark] of [[this._progressStorageError, "Progress could not be saved on this device. Keep this page open and free some browser storage."], [this._settingsFrom === "signout_failed", "Sign-out failed. Please try again.", "data-signout-err"]]) if (on) {
         const p = el("p", "ng-set-err"); p.setAttribute("role", "status"); if (mark) p.setAttribute(mark, "");
         p.textContent = say; sec.appendChild(p);
       }
@@ -670,14 +671,16 @@ renderSettings() {
       if (u) act("signout", "Sign out", false, async () => {
         const A = this._auth(); if (!A || !A.signOut || !this._progressCurrent()) return;
         this.closeModal();
+        const left = this._pageStamp();
         try {
           const result = await A.signOut();
           if (result && result.error) throw new Error(result.error);
           if (this._progressCurrent()) this._clearAuthUser();
         } catch (e) {
           if (!this._progressCurrent()) return;
+          const asLeft = this._pageStamp() === left;
           this.setEvent("Sign-out failed", "Please try again", "muted");
-          if (this.modalRef.current && this.modalRef.current.style.display !== "flex") { this._signOutFailed = true; this.openSettings("account"); }
+          if (asLeft) this.openSettings("account", "signout_failed");
         }
       });
       else { act("create", "Create account", true, () => this.openAuth("create")); act("login", "Log in", false, () => this.openAuth("login")); }

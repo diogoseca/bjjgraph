@@ -487,6 +487,16 @@ const controls = [
     [['if(this._pressed){this._ghTried=!0;try{fetch(', 'if(!0){this._ghTried=!0;try{fetch(']], '/Positions: no request before a press'],
   ['first-press-ask', 'footer-feedback.spec.ts', 'the star count waits for the first press',
     [['(this._pressed=!0,this.deckShown&&this._refreshGhChip())', '(this._pressed=!0)']], '/Positions: the first press, the sidebar up, asks once'],
+  // WHAT A PRESS IS (round 2 on PR #554): an activation, a trusted click under the map's own tap travel (`_firstPress`). gh-at-boot,
+  // retired above, is equivalent at boot only: first-press-shut is the same drop of the sidebar's condition at a later press.
+  ['first-press-shut', 'footer-feedback.spec.ts', 'what a press is, 1440x900 by mouse',
+    [['(this._pressed=!0,this.deckShown&&this._refreshGhChip())', '(this._pressed=!0,this._refreshGhChip())']], '/: a tap on the map, the sidebar shut, asks nothing'],
+  ['press-trusted', 'footer-feedback.spec.ts', 'what a press is, 390x631 by touch',
+    [['if(this._pressed||!t.isTrusted)return;let e=this._pressAt;', 'if(this._pressed)return;let e=this._pressAt;']], "a script's click: no request"],
+  ['press-click', 'footer-feedback.spec.ts', 'what a press is, 390x631 by touch',
+    [['this._on(window,"click",o=>this._firstPress(o),!0),', '']], 'a tap on a control, the sidebar up: asks once'],
+  ['press-drag', 'footer-feedback.spec.ts', 'what a press is, 1440x900 by mouse',
+    [['!(t.detail&&e&&Math.abs(t.clientX-e[0])+Math.abs(t.clientY-e[1])>=5)&&', '!0&&']], 'a drag of the map: no request'],
   // focus goes back to the opener after a KEY press only (`_modalBack`, set when the click's detail is 0): kept after a tap too,
   // then never handed back
   ['foot-focus', 'sidebar.spec.ts', 'a finger on the badge opens Settings on Account',

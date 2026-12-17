@@ -1697,16 +1697,22 @@ class Component extends DCLogic {
     // any keyup, so the flag is set only while a key is held and repeating.
     // ...and a key or a press anywhere ends Esc's pull-back where the camera is (`_pullStop`, ESC1). A held key's repeats are not
     // new input: a held Esc must not stop the pull-back its own first press began.
-    this._on(window, "keydown", (e) => { if (!e.repeat) this._pullStop(); this._kbNav = true; this._keyRepeat = !!e.repeat; this._firstPress(e); }, true);
+    // ...and every trusted pointer down or new key counts as input (`_inputs`, read by `_pageStamp`).
+    this._on(window, "keydown", (e) => { if (!e.repeat) { this._pullStop(); if (e.isTrusted) this._inputs = (this._inputs || 0) + 1; } this._kbNav = true; this._keyRepeat = !!e.repeat; }, true);
     this._on(window, "keyup", () => { this._keyRepeat = false; }, true);
     this._on(window, "pointerdown", (event) => {
       this._pullStop();
       this._kbNav = false;
-      this._firstPress(event);   // the star count waits for it (`_refreshGhChip`)
+      if (event.isTrusted) { this._inputs = (this._inputs || 0) + 1; this._pressAt = [event.clientX, event.clientY]; }   // `_firstPress` measures a click's travel from here
       // Track before the deferred reader exists too: adopting or resizing a
       // pressed control changes pointerup's target and loses the native click.
       this._readerPress = this._landEl?.contains(event.target) || this.optionsRef.current?.contains(event.target);
     }, true);
+    // THE PERSON'S FIRST PRESS IS AN ACTIVATION: a trusted click (`_firstPress`). A pan, a scroll, a scroll key or a lone modifier
+    // makes none; a key's activation of a control does (Enter on a button is a click with no pointer). A pan the browser took
+    // ends in pointercancel and no click, and leaves no start behind.
+    this._on(window, "click", (e) => this._firstPress(e), true);
+    this._on(window, "pointercancel", () => { this._pressAt = null; }, true);
     for (const type of ["pointerup", "pointercancel", "blur"]) this._on(window, type, () => {
       if (!this._readerPress) return;
       this._readerPress = false;
@@ -6832,11 +6838,13 @@ class Component extends DCLogic {
    *  re-asking on every open re-fetched after every miss), and NEVER throwing — the harness aborts non-localhost fetches and at
    *  least one spec collects pageerror. NO REQUEST BEFORE THE PERSON'S FIRST PRESS ON THE PAGE (the rule production holds): boot
    *  opens the sidebar on a category page (`_seedPageFromUrl`) and on a share-link arrival, so "when the sidebar opens" is not a
-   *  press; the request waits for one this app saw (`_firstPress`). NOT `navigator.userActivation`: Chromium carries it over a
+   *  press; the request waits for one this app saw (`_firstPress`: an activation, a tap, a click or a key's activation of a
+   *  control; never a pan, a scroll, a scroll key or a lone modifier). NOT `navigator.userActivation`: Chromium carries it over a
    *  same-origin navigation, so a page reached by a press asked at boot (footer-feedback.spec.ts went red on it). The listeners
    *  are added before boot's first await, so a press made before the data (EARLY1) is seen too. A stored count paints at once
    *  (storage is no request). Until a count lands, or when none does, the link reads "GitHub ★" (its
-   *  label's own "★"); with one, its name says it too. footer-feedback.spec.ts counts the requests (mutants gh-at-boot, first-press). */
+   *  label's own "★"); with one, its name says it too. footer-feedback.spec.ts counts the requests (mutants first-press,
+   *  first-press-ask, first-press-shut, press-trusted, press-click, press-drag). */
   _refreshGhChip() {
     const paint = (n) => {
       if (typeof n !== "number") return;
@@ -6863,9 +6871,24 @@ class Component extends DCLogic {
         .catch(() => { /* plain link is the fallback state */ });
     } catch (e) { /* fetch unavailable — plain link */ }
   }
-  /** THE PERSON'S FIRST PRESS ON THE PAGE (a pointer down or a key; `isTrusted`, so no script's event), from the two page-wide
-   *  listeners in boot. The star count waits for it (`_refreshGhChip`); the sidebar up at that press, it asks now. */
-  _firstPress(e) { if (this._pressed || !e.isTrusted) return; this._pressed = true; if (this.deckShown) this._refreshGhChip(); }
+  /** THE PERSON'S FIRST PRESS ON THE PAGE: an ACTIVATION, a trusted click (`isTrusted`, so no script's event), from the page-wide
+   *  listener in boot. A tap, a mouse click, and a key's or an assistive tool's activation of a control are clicks; a pan, a scroll,
+   *  a scroll key and a lone modifier are not. A mouse that drags still ends in a click, so a click a pointer made counts only if
+   *  it travelled under the map's own tap (`moved < 5` in `attachInput`, here from the pointer's down, `_pressAt`); a key's click
+   *  has no pointer (`detail` 0). The star count waits for it (`_refreshGhChip`); the sidebar up at that press, it asks now. */
+  _firstPress(e) {
+    if (this._pressed || !e.isTrusted) return;
+    const p = this._pressAt; this._pressAt = null;
+    if (e.detail && p && Math.abs(e.clientX - p[0]) + Math.abs(e.clientY - p[1]) >= 5) return;
+    this._pressed = true; if (this.deckShown) this._refreshGhChip();
+  }
+  /** THE PAGE AS A PRESS LEFT IT, for an answer that arrives later and would open something (a failed sign-out reopens Account
+   *  only on an equal stamp; settings-ui.src.js). One string of three generic counts, never a list of surfaces (a hand-kept list
+   *  misses its next member): every trusted pointer down or new key since (`_inputs`: whatever the person opened or started, a
+   *  roll, a move, the reader, a list picker, came from one), every modal opened or closed (`_modalGeneration`: one the app opened
+   *  on its own too), and the address (a navigation with no press here, the browser's back). A scroll by finger counts as input
+   *  too: then the announcer alone says it, never a modal over a page that may have moved on. */
+  _pageStamp() { return (this._inputs || 0) + "|" + (this._modalGeneration || 0) + "|" + location.href; }
   /** THE LEGAL BOXES (LEGAL3, v1.264.0). Owner, U140 b (12 Nov 2026): "i really much like the short versions. the /privacy page /
    *  terms page should be viewed with a toggle that reads 'Extended version [chevron icon >]' ... that reveals the extended versions
    *  with a click. users going to /privacy /terms land in the shortened version modal too with the bjjgraph as usual in the bg ... the
@@ -6963,8 +6986,7 @@ class Component extends DCLogic {
   // on the cog, the badge or a word of the last line (`_footPress`, `_lastPress`: a click whose `detail` is 0), and every close
   // hands focus to it once. A mouse or a finger leaves it null, so no focus ring lands on the badge after a tap (SIDE-R3 N3).
   // The badge's menu did this for itself until v1.409.0 (`_acctOpener`). sidebar.spec.ts presses both ways (mutant foot-focus).
-  // (`_signOutFailed` false: a failed sign-out's line in Account goes with Settings, and never shows on a later opening; settings-ui.src.js)
-  closeModal() { this._signOutFailed = false; this._modalGeneration = (this._modalGeneration || 0) + 1; if (this._settingsRowRO) this._settingsRowRO.disconnect(); const m = this.modalRef.current; if (m) m.style.display = "none"; if (this._legal) this._legalClosed(); this._modalBack?.focus({ preventScroll: true }); this._modalBack = null; }
+  closeModal() { this._modalGeneration = (this._modalGeneration || 0) + 1; if (this._settingsRowRO) this._settingsRowRO.disconnect(); const m = this.modalRef.current; if (m) m.style.display = "none"; if (this._legal) this._legalClosed(); this._modalBack?.focus({ preventScroll: true }); this._modalBack = null; }
   // Esc seam (v1.95.1): close the topmost deliberate screen and report. Pause state is
   // deliberately NOT touched here — if the pane (or the user's hand) froze the clock,
   // dismissing a modal ABOVE it must not resume anything (the backdrop-click path keeps
@@ -6992,7 +7014,11 @@ class Component extends DCLogic {
     const notif = NG_DIGEST_LIVE || !!this.user && !!this.get("emailDigest", false);
     this._settingsTabs = notif ? NG_SETTINGS_TABS : NG_SETTINGS_TABS.filter((t) => t[0] !== "notifications");
     this._settingsTab = tab && (notif || tab !== "notifications") ? tab : this._settingsTabs[0][0]; this._settingsRowX = null;
-    this.track("neural_settings_opened", Object.assign({ tab: this._settingsTab }, from && { from })); this.openModal();   // `from`: the foot's cog or account (`_footPress`)
+    // `from`, a constant at every caller: `cog` and `account` (the foot, `_footPress`), `reader` (the reader's hidden-part notice),
+    // `signout_failed` (a failed sign-out's reopen, settings-ui.src.js). It is also THIS OPENING'S ORIGIN (`_settingsFrom`, one
+    // writer): Account's "Sign-out failed" line belongs to the opening that failure made, and no other opening draws it.
+    this._settingsFrom = from || null;
+    this.track("neural_settings_opened", Object.assign({ tab: this._settingsTab }, from && { from })); this.openModal();
     this._settingsIntent = { owner: this._progressOwnerStamp, modal: this._modalGeneration,
       card: this.modalCardRef.current, focus: true };
     return this.renderSettings();

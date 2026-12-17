@@ -53,6 +53,10 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  *   m. a sign-out refused, thrown, or overtaken by another owner, Settings open on Account while offline then back, and an
  *      account with no address: tests/settings_presentation.test.mjs (units; the e2e fixture's sign-out always succeeds)
  *   n. a failed sign-out opens Account again, its line read over a phone's open drawer, Sign out taking the retry: claim 14
+ *   o. a late failure opens nothing over what the person did since (they played a move): claim 15; the line belongs to the
+ *      opening the failure made, and a modal or another address since: tests/settings_presentation.test.mjs
+ *   p. every opening says where it came from: cog and account (claim 12), signout_failed (claim 14), reader
+ *      (hidden-sections.spec.ts D2)
  * Kept from the menu's spec: its claim 11 (the account row keeps its rest boxes under Master the game's card), now with the last
  * line's four (claim 8). Gone with the menu: its toggling, its place over the slab, its separator and row counts, its outside
  * tap, its Esc step (the ladder lost the menu's step and nothing else: Esc shuts Settings, then the drawer, claim 1's
@@ -549,7 +553,8 @@ test.describe("a write that fails, 1440x900 by mouse", () => {
 
 // ── 12. WHERE SETTINGS WAS OPENED FROM (the orchestrator's round 1 on PR #554) ─────────────────────────────────────────────
 // `neural_settings_opened` counts the badge's presses too since the menu went (`tab: account`); `from` keeps the old reading
-// apart: `cog` from the cog, `account` from the badge (its avatar and name). docs/SEO.md records it beside the ended event.
+// apart: `cog` from the cog, `account` from the badge (its avatar and name); `signout_failed` (claim 14) and `reader`
+// (hidden-sections.spec.ts D2) are the other two openings. docs/SEO.md records it beside the ended event.
 test.describe("where Settings was opened from, 1440x900 by mouse", () => {
   test.use({ viewport: { width: 1440, height: 900 } })
   test("neural_settings_opened says where it was opened from: the cog (from cog, on General) and the badge (from account, on Account)", async ({ page }) => {
@@ -601,6 +606,7 @@ test.describe("a sign-out that fails, 390x631 by touch", () => {
   test("a refused sign-out opens Account again with its line, which the person can read over the open drawer; Sign out takes the retry, and a second failure says it again", async ({ page }) => {
     await signedIn(page)
     await page.evaluate(() => { const a = (window as W).__neural; a.__asked = 0; a._auth = () => ({ signOut: async () => { a.__asked++; return { error: { message: "refused" } } } }) })
+    await page.evaluate(() => { const w = window as W; w.__phEvents = []; w.posthog = { capture: (e: string, p: W) => w.__phEvents.push({ e, p }) } })
     await account(page, true)
     expect(await page.evaluate(() => !!(window as W).__neural.deckShown), "premise: the drawer is open under Settings").toBe(true)
     const line = () => page.evaluate((sel) => {
@@ -616,6 +622,56 @@ test.describe("a sign-out that fails, 390x631 by touch", () => {
       await journey(page).settingsAtRest()
     }
     expect(await page.evaluate(() => (window as W).__neural.__asked), "two presses, two sign-outs asked").toBe(2)
+    await expect(page.locator(".ngAcctChip b"), "still signed in here").toHaveText(PLAYER.name)
+    const sent = await page.evaluate(() => (window as W).__phEvents.filter((x: W) => x.e === "neural_settings_opened").map((x: W) => ({ tab: x.p.tab, from: x.p.from })))
+    expect(sent, "each failure's opening says so: from signout_failed, after the badge's own").toEqual([
+      { tab: "account", from: "account" }, { tab: "account", from: "signout_failed" }, { tab: "account", from: "signout_failed" }])
+  })
+})
+
+// ── 15. A LATE FAILURE, AFTER THE PERSON PLAYED ON, 1440x900 (the orchestrator's round 2 on PR #554) ─────────────────────────
+// The sign-out request has no time limit, so its failure can land after the person went back to the map and played. Account
+// opens again only on the page as the press left it (`_pageStamp`); here the person played a move with its key since, so the
+// announcer alone says it, no modal comes up over the roll, and the roll's keys still play. The move is let resolve before the
+// failure lands: a live move owns the announcer's one slot (`setEvent`), which is that slot's own rule, older than this PR.
+// The stamp's other counts (a modal, an address) are tests/settings_presentation.test.mjs's. Mutant signout-stamp: red here.
+test.describe("a late sign-out failure, 1440x900 by mouse", () => {
+  test.use({ viewport: { width: 1440, height: 900 } })
+  test("a sign-out failure that lands after the person played a move opens nothing over the roll: the announcer says it, and the roll's keys still play", async ({ page }) => {
+    test.setTimeout(150_000)
+    await signedIn(page)
+    const j = journey(page)
+    await j.land("Mount Top")
+    await page.evaluate(() => { const a = (window as W).__neural; a.__release = null; a._auth = () => ({ signOut: () => new Promise((r) => { a.__release = r }) }) })
+    await account(page, false)
+    await press(page, `${ACCT} [data-account="signout"]`, "Sign out", false)
+    await expect.poll(() => settingsOn(page), { message: "premise: the press shut Settings, its sign-out out" }).toBe(null)
+    const moves = () => page.evaluate(() => (window as W).__neural.moveCount as number)
+    // pane-law.spec.ts's road "its digit": the hand slides clear of the open drawer on the game's clock, then its first card is
+    // pressable and "1" plays it
+    const handUp = () => page.evaluate(() => {
+      const a = (window as W).__neural, oc = (a._optionCards || []).find((c: W) => !c.opt.threat), card = oc && (oc.card as HTMLElement)
+      if (!card) return false
+      const b = (card.querySelector(".ng-choice-title-button") as HTMLElement) || card, r = b.getBoundingClientRect(), top = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)
+      return !!top && (top === b || b.contains(top) || card.contains(top))
+    })
+    const playOne = async (what: string) => {
+      await j.advance(1500)
+      expect(await handUp(), `${what}: premise, a hand dealt and its first card pressable beside the drawer`).toBe(true)
+      await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01])
+      const m0 = await moves()
+      await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur())
+      await page.keyboard.press("1")
+      await j.advance(300)
+      expect(await page.evaluate((m) => { const a = (window as W).__neural; return a.moveCount > m || !!a._execution || !!a.pulse }, m0), what).toBe(true)
+    }
+    await playOne("premise: the person played a move with its key, the sign-out still out")
+    await j.nextHand()
+    await page.evaluate(() => (window as W).__neural.__release({ error: { message: "refused" } }))
+    await page.waitForTimeout(500)
+    expect.soft(await settingsOn(page), "no modal over the roll").toBe(null)
+    expect.soft(await page.evaluate(() => (window as W).__neural.evKickerRef.current?.textContent), "the announcer says it").toBe("Sign-out failed")
+    await playOne("the roll's keys still play")
     await expect(page.locator(".ngAcctChip b"), "still signed in here").toHaveText(PLAYER.name)
   })
 })
