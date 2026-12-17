@@ -321,14 +321,18 @@ for (const touch of [true, false]) {
       // top was within 110 px of the screen's bottom: at 390x631 it is now about 120 px higher)
       const dock = await page.locator("[data-master-dock]").evaluate((el) => {
         const r = el.getBoundingClientRect(), f = document.querySelector(".ng-acctwrap")!.getBoundingClientRect()
-        return { top: r.top, bottom: r.bottom, h: innerHeight, foot: { top: f.top, bottom: f.bottom }, sizes: [...el.querySelectorAll("button")].map((c) => Math.round(c.getBoundingClientRect().height)) }
+        const pb = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--ng-you-pb"))
+        return { top: r.top, bottom: r.bottom, h: innerHeight, pb, foot: { top: f.top, bottom: f.bottom }, sizes: [...el.querySelectorAll("button")].map((c) => Math.round(c.getBoundingClientRect().height)) }
       })
       expect(dock.bottom, "inside the screen").toBeLessThanOrEqual(dock.h)
       // (since v1.400.0 the foot's own row stands under it, the owner's lab #38: the card's bar meets it, in the screen's lower part)
       expect(dock.top, "at the foot, in thumb reach").toBeGreaterThan(dock.h * 0.6)
       const gap = Math.round(dock.foot.top - dock.bottom)
       expect(gap >= 0 && gap <= 16, `at the foot: on the drawer's own foot, nothing between but the pinned foot's 16 px ${JSON.stringify(dock)}`).toBe(true)
-      expect([Math.round(dock.foot.bottom), dock.foot.top > dock.h - 130], `which ends at the screen's bottom, the slab and the you row ${JSON.stringify(dock)}`).toEqual([dock.h, true])
+      // the slab and the you row: 130 px while the foot's bottom padding was 12; since v1.409.0 (SIDE2) the last line stands under the
+      // you row (its 24 px and 12 of air, the padding 48), so the bound follows the token, as tight as before (1440x900: 146 of 166)
+      expect(dock.pb, "premise: the foot's padding token is read").toBeGreaterThanOrEqual(12)
+      expect([Math.round(dock.foot.bottom), dock.foot.top > dock.h - 130 - (dock.pb - 12)], `which ends at the screen's bottom, the slab and the you row ${JSON.stringify(dock)}`).toEqual([dock.h, true])
       for (const h of dock.sizes) expect(h).toBeGreaterThanOrEqual(44)
       // L1-R0: ONE bar for the open ask, in the foot: ≡, then the card's own ‹ Reveal ›; the card keeps no button row
       const bar = "[data-master-dock] [data-master-bar]"

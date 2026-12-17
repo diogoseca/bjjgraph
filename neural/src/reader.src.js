@@ -1909,6 +1909,10 @@ class Reader {
       if (hold <= 0) card?.removeAttribute("data-reader-pending");
       for (const [el] of this.gameHomes) if (!el.isConnected) { this.resize.unobserve(el); this.gameHomes.delete(el); }
       this.syncIndex();
+      // the map's player asks, in this pass, whether the card or its arrows now take his corner (SIDE2, v1.409.0): the pass that
+      // places them decides, not the map's next frame (card-section.spec.ts at 1024x768; mutant crowd-reader). A change there asks
+      // for one more pass (`layout()`, a frame later), which finds it settled.
+      a._paintMapYou?.();
     } finally {
       if (this.placeTop > root.scrollTop) root.scrollTop = this.placeTop;
       // After the clamp's restore, and it is the new place at once: the pane slides open over many

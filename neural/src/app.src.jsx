@@ -10236,7 +10236,11 @@ class Component extends DCLogic {
       const arriving = () => node.getAnimations().some((a) => a.playState === "running" && Number.isFinite(a.effect?.getComputedTiming?.().endTime));
       return cs.visibility !== "hidden" && cs.display !== "none" && (cs.opacity !== "0" || arriving());
     };
-    let crowd = [this._reader?.articleEl, this._readerTocEl, ...this._landSurfaces(), this._replayEl].some(hits);
+    // THE CARD'S ARROWS, each by its own box (SIDE2, v1.409.0): they hang outside their nav (`.ng-landnav [data-land-prev]
+    // {right:100%}`), whose box is the face's width, so the nav's box never reached the corner. Since the player rose with the
+    // sidebar's foot (36 px), at 1024x768 his play stood over Previous's target and took its presses (card-section.spec.ts,
+    // "every point of Previous's target is Previous's"; mutant crowd-arrows). A hidden arrow (a question being asked) is display none.
+    let crowd = [this._reader?.articleEl, this._readerTocEl, ...this._landSurfaces(), ...(this._landNavEl?.children || []), this._replayEl].some(hits);
     if (!crowd && op && op.children.length && this._handShown()) for (const c of op.children) if (hits(c)) { crowd = true; break; }
     // THE READING INDEX'S SEAM (`data-map-foot` on the box): it ends 12 px above the player while he holds the corner; told at
     // once here, and its every-frame layout (`_layoutLandHorizontal`) sees the fade's hidden land 0.2 s later
@@ -12953,10 +12957,21 @@ class Component extends DCLogic {
    */
   _placeListPicker(el, anchor) {
     const vw = window.innerWidth, vh = window.innerHeight;
-    const r = anchor ? anchor.getBoundingClientRect() : { left: vw / 2, right: vw / 2, top: vh / 2, bottom: vh / 2 };
+    let r = anchor ? anchor.getBoundingClientRect() : { left: vw / 2, right: vw / 2, top: vh / 2, bottom: vh / 2 };
     const w = Math.min(272, vw - 16);
     el.style.width = w + "px";
     const h = el.offsetHeight || 220;
+    // THE LIST MAKES ROOM ABOVE ITS ROW (SIDE2, v1.409.0): a row's menu that fits neither above it nor below it clear of the hand
+    // has the drawer's list scroll the row down by what it lacks (the 8 px gap and the inset), while the row stays in the list's
+    // box. The sidebar's foot rose 36 px with the last line under the card, so at 390x631 a long list's last row scrolled to the
+    // list's middle stood 15 px short of the room even the gap giving way left, and the menu hung below over the hand's cards
+    // (lists-menu.spec.ts "the menu ends whole on screen for a long list's LAST row"; mutant list-room). A + on a card in the
+    // tray has no list to scroll, and keeps the rules below.
+    const sc = anchor && anchor.closest(".ng-learning-list"), tray0 = this.optionsRef?.current?.getBoundingClientRect();
+    if (sc && r.top - h < 8 && tray0 && tray0.height > 0 && r.bottom + 8 + h > tray0.top - 8) {
+      const need = Math.ceil(h + 16 - r.top), box = sc.getBoundingClientRect();
+      if (sc.scrollTop >= need && r.bottom + need <= box.bottom) { sc.scrollTop -= need; r = anchor.getBoundingClientRect(); }
+    }
     let left = Math.round(r.left + r.width / 2 - w / 2);
     left = Math.max(8, Math.min(left, vw - w - 8));
     let top = Math.round(r.top - h - 8);           // prefer ABOVE: the + often sits low on screen
