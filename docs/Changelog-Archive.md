@@ -28020,7 +28020,7 @@ feedback should be a final line under the user card in side bar or something". T
 | the badge | opened the badge's menu | opens Settings on **Account**, a new group placed second (General stays first; no stored key added, renamed or deleted) |
 | the card under the name | nothing but the name and the guest's link | `small[data-you-known]`: "N mastered · N moves", each part only above 0; "Not saving on this device" in amber (`data-err`) on a storage error |
 | Feedback, Terms, Privacy, GitHub | the menu's rows and its small line | `.ng-last`, a last line under the card: four real controls, each a 36 px target (24 of line, 12 under it, 6 either side); under 380 px the word "GitHub" goes and its star stays |
-| GitHub ★ N | asked at the menu's first render | asked when the sidebar opens (`setDeckOpen`), never at boot, once a page, cached a day; "GitHub ★" when it fails |
+| GitHub ★ N | asked at the menu's first render | asked when the sidebar opens, never before the person's first press on the page; once a page, cached a day; "GitHub ★" when it fails |
 
 Account holds what the menu held: who you are (the address only inside the analytics mark, `_addressMarkup`), Create
 account and Log in for a guest or an unverified account (Offline), Sign out for an account, the storage error's full
@@ -28033,7 +28033,7 @@ the opener after a key press only (`_modalBack`, set when the click's `detail` i
 `fresh` so it deals again each time (tests/moves_account_safety.test.mjs requires it); only Account walks every seat for M.
 
 **Events.** `neural_account_menu_opened` ended with the menu (its `signed_in` property has no successor);
-`neural_settings_opened` carries the group (`tab`: `app` from the cog, `account` from the badge). docs/SEO.md has the table.
+`neural_settings_opened` carries the group (`tab`: `app` from the cog, `account` from the badge) and where (`from`: `cog`, `account`). docs/SEO.md has the table.
 **Privacy page: not in this PR.** content/privacy.md still says the GitHub star count is "shown in the account menu". The
 one-sentence fix was made and taken out again: the census's content receipt covers all of content/** (golden_provenance's
 ContentGuard; tests/quartz_dates_contract.test.mjs went red with "no current-content verdict"), so even a word in a table
@@ -28048,29 +28048,21 @@ held open (Settings shut before it is asked; Guest after; the guest holds none o
 does); the address inside the no-capture mark (and nowhere outside it in Account).
 
 **The checklist is the spec.** Every row the menu held has a home, one `test.step` a row, guest and signed in, 1440x900 by
-mouse and 390x631 by touch. Losses: none in function.
+mouse and 390x631 by touch. Lost in function: the address row's tooltip (Account prints the whole address, wrapped).
 
 **12 px of air above the last line (the orchestrator's ruling, after save-lines.spec.ts went red).** The design stood the
-line flush under the 48 px row and let it take the guest's Save / Log in's bottom 7.5 px (its 44 px target reaches 22 px
-under its middle, which sits 33.5 px into the row; the design's `z-index:1` was there for that). The ruling: the Save stays
-a whole 44 px target and no gate is relaxed; the air is the foot's own 12 px inset, so `--ng-you-pb` is 48 (4 x 12), not 36,
-and the map's player, on the same token, now stands 36 px above dev's seat, not 24. The `z-index` went with its reason. The
-line's targets do not grow up into the 4.5 px the Save leaves free. sidebar-foot.spec.ts claim 7 samples both targets at
-their edges on the real foot, as Log in and as Save, at 1440x900, 390x631 and 360x640; claim 9 proves the open sidebar at
-390x631 still holds everything at full size, guest and signed in (head 58 px, search 58, foot 155, every control whole and
-its own at its middle; the list keeps 360 px and shows Explore's heading and six kinds whole, unscrolled), so the 8 px
-fall-back the ruling allowed was not needed.
+line flush under the 48 px row, taking the guest's Save / Log in's bottom 7.5 px. The Save stays a whole 44 px target and no
+gate is relaxed: `--ng-you-pb` is 48 (4 x the foot's 12 px inset), so the map's player, on the same token, stands 36 px above
+dev's seat. sidebar-foot.spec.ts claim 7 samples both targets at their edges on the real foot (1440x900, 390x631, 360x640,
+as Log in and as Save); claim 9 proves the open sidebar at 390x631 holds everything at full size, guest and signed in (the
+list keeps 360 px), so the 8 px fall-back was not needed.
 
-**The film's bar over the risen player.** At 390x631 with the page closed the film's bar, put back on the map when a phone's
-drawer shuts, docks at the reader's tray bottom (131 px) and now meets the player's box (history-replay.spec.ts, "the
-page closed (631)": his play lay under the bar, pressable). He is meant to step aside (`_paintMapYou`, `data-crowd`, which
-already listed the bar), and did not: a probe that wrapped `_paintMapYou` showed its last call read the bar 8 px low at
-opacity 0, the first frame of `ngCardInX`, which the check let through as absent, and no later frame of the test's pump
-asked again (a call made at the moment the spec measured said crowd). Asked whether the app could decide in the dock's own
-frame at no real cost: yes, two changes. The check counts an arriving surface (opacity 0 with a finite animation running;
-a surface faded out has none, an endless pulse is not an entry), and the dock's `requestAnimationFrame` asks once (one rect
-pass per dock, a handful a film). The spec's assertion is unchanged; a new test there measures with the map's pump standing
-still, so only the dock's frame can have decided.
+**The film's bar over the risen player.** At 390x631 with the page closed the film's bar, docked at the reader's tray
+bottom, met the player's box (history-replay.spec.ts, "the page closed (631)"). He is meant to step aside (`_paintMapYou`,
+`data-crowd`) and did not: its last call read the bar at opacity 0, the first frame of `ngCardInX`, as absent. The check now
+counts an arriving surface (opacity 0 with a finite animation running; an endless pulse is not an entry), and the dock's
+`requestAnimationFrame` asks once. A new test there measures with the map's pump standing still, so only the dock's frame
+can have decided.
 
 **The independent reader (Opus, tier 3), PR #554.** Twelve invariants put to it, none broken; verdict MERGE. Of its six
 follow-ups, four were fixed here, each at the code:
@@ -28112,6 +28104,20 @@ attribute, so that pass still saw him and a later one moved the band. It now dro
 each, no retries: that build 12 red, dev ba131c470 8 red (the same write; FLAKY1's), the fix 0. Mutant index-crowd leaves
 that case green on the merged tree (5 of 5), so reader-index-band pins it with a fixture. Dev v1.405.0 and v1.408.0 merged in.
 
+**Round 1, the orchestrator's reader on 768143412: MERGE AFTER FIXES.** Each fix's test was red on 768143412 first.
+- No request for the star count before the person's first press on the page. Boot opens the sidebar itself on a category
+  page and on a share-link arrival, and the first cut asked there (red first: `/` 0 requests, /Positions 1, a share-link
+  arrival 1). `_refreshGhChip` waits for a press this app saw (`_firstPress`, from the two page-wide
+  listeners; not `navigator.userActivation`, which Chromium carries over a same-origin navigation); a stored count paints
+  at once; the link's name carries the count.
+- A failed or refused sign-out opens Account again, its status line above Sign out (the announcer's line stood under a
+  phone's open drawer, unread); `closeModal` lifts it, so the next press, a success and a close each take it away.
+- An account with no address is named by its name; a long address wraps (60 characters ran 72 px past its row at 390);
+  `neural_settings_opened` carries `from`.
+- Units now hold a refused, thrown or overtaken sign-out, and Settings open on Account while offline, then back.
+Mutants, each red at its claim: first-press and first-press-ask (runner); signout-event, -refused, -stale, -overtaken,
+-reopen, -line, -over, -lift and offline-back (units, by hand). gh-at-boot is retired: a call at boot now asks nothing.
+
 **Mutants** (tests/artifacts/neural_app_mutants.mjs, each against a green baseline of the same spec and grep):
 
 | mutant | what it does | spec, test | red at |
@@ -28151,16 +28157,15 @@ runner's Script check refuses; it was applied to the served file by hand, run on
 and its unit mutant (BJJ_SETTINGS_UI_SOURCE) is killed too.
 
 **The survey.** 45 tracked files named the menu (`git grep`, the archive and the capture-generated
-forward/every-screen/manifest.json left out), all read: 33 journeys, the DSL, the auth fixture, the screens recipes and
-inventory (three rows renamed settings-account-*), the app's four sources, two units, two probe scripts, the capability
-table (25 rows moved), the mutant records (four R3 patches retired, R11 to R18 annotated), the Forward handle, the
-privacy page (taken out again, above). Left as they are, named: source/quartz/components/scripts/authUI.inline.ts's
+forward/every-screen/manifest.json left out), all read and moved: 33 journeys, the DSL, the auth fixture, the screens
+recipes and inventory, the app's four sources, two units, two probe scripts, the capability table (25 rows), the mutant
+records, the Forward handle. Left as they are, named: source/quartz/components/scripts/authUI.inline.ts's
 comment ("account menu"; a frozen surface, D-01), the Forward catalog's own menu scenes (forward/shared/components-core.js,
 forward-components.spec.ts: a design mock with no parity gate, CLAUDE.md §6.8), the every-screen manifest (written by the
 next capture, which re-shoots the three renamed rows), and traps-neural.md's z-ladder instance (history).
 No deploy-gate row's title changed; `deploy_gate.mjs check --listed`: 64 rows, Playwright lists 64, set-equal.
 
 **Size** (clean served app dirs, check_payload_budget.py): eager gzip 398,769 → 397,962 B before the merges (−807; −1,081
-before the ruling's air and the fixes), 398,218 B merged with dev v1.408.0. Deferred raw, merged: 595,589 B, +2,160 on dev's
-593,429 (+2,109 app/settings-ui.js, +51 app/reader.js: its pass asks the player, the index's crowd rule), the ceiling stepped
-to measured use three times, each in its own commit (the orchestrator's go); 4,411 B remain of the owner's 600,000.
+before the ruling's air and the fixes), 398,373 B after round 1. Deferred raw 595,879 B, +2,450 on dev's 593,429 (+2,399
+app/settings-ui.js, +51 app/reader.js: its pass asks the player, the index's crowd rule), the ceiling stepped to measured
+use four times, each in its own commit (the orchestrator's go); 4,121 B remain of the owner's 600,000.
