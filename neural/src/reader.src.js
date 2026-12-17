@@ -1678,13 +1678,10 @@ class Reader {
         // from the reader's own top to the article's end, as before. The rows scroll inside the band (reading.css: no scrollbar,
         // a fade at an edge only while there is more that way, `indexFade`). THE ONE WRITER of the index's inline geometry is this
         // block: the lab's mock-up fought it from outside every 600ms and the index jumped each second.
-        // FLAKY1 (v1.408.3): a control TOLD to step aside (`data-crowd`, the map's player, `_paintMapYou`) leaves the column at once.
-        // Its `visibility` turns hidden only 0.2 s after the attribute (helmet.html: `visibility 0s .2s`, under the fade), so the pass
-        // its toggle asks for still counted it, and nothing lays out when the fade ends: the band stayed 12px over a player gone,
-        // and the next pass for any other reason moved it (603 -> 726px at 390x844), a write in a settled page. Measured on dev's
-        // build with a copy of reading-media-placement.spec.ts's 390 case: red 5 of 20, 7 of 10 at 4x CPU throttle, 5 of 5 with its
-        // churn pass held until the fade had ended; with this line, 0 of 35 (and that case 50 of 50 green).
-        // (`data-yield` is untouched: it reads its visibility, as before.)
+        // A control TOLD to step aside (`data-crowd`, the map's player) is gone from the column at once: its `visibility` turns
+        // hidden only 0.2 s later (helmet.html's fade), so the pass its toggle asks for still saw it and a later pass moved the
+        // band, a write in a settled page (SIDE2, v1.409.0: reading-media-placement.spec.ts at 390, "without … resize loops",
+        // once the reader's pass asks the player; mutant index-crowd). `data-yield` keeps its seam, as it is meant to.
         const column = (selector, edge, gap) => [...a.wrapRef.current.querySelectorAll(selector)].flatMap(el => {
           const r = rect(el);
           return r.height && r.right > lead && r.left < lead + tocWidth && getComputedStyle(el).visibility != "hidden" && !el.hasAttribute("data-crowd") ? [r[edge] + gap] : [];

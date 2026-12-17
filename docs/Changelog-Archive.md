@@ -28016,6 +28016,8 @@ Both holds stay off (`NG_METER.on` false in `neural/src/meter.src.js`; the Pages
 
 **The fix.** `reader.src.js`, the index's band: a control told to step aside (`data-crowd`) leaves the column at once, so the pass its toggle asks for writes the band the fade will leave, and no later pass has anything to write. `data-yield` (a hovered pair's name over the corner) is untouched and still reads its visibility.
 
+The reader's lines, comment included, are SIDE2's byte for byte: the planner's commit 2112f56ab on feat-sidebar-foot, where the same red and the same mechanism were found the same day (there 12 of 15 red before, 15 of 15 green after; dev ba131c470 8 of 15 red). They were taken at the orchestrator's ask, once the measurements here showed dev had that mechanism alone and that change alone made it green, so the two branches merge cleanly in one integration. Its comment names SIDE2's case; this entry is FLAKY1's record.
+
 **The spec.** The claim is unchanged. Its churn pass now runs once the page is at rest: every finite animation in the document ended (bounded at 10 s, failing with the animations' names), so a layout input that changes when a fade ends is caught in most runs rather than one in four.
 
 **Proof.**
