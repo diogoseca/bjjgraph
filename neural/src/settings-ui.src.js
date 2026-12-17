@@ -69,7 +69,7 @@ background:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' wi
 .ng-set-row.side{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:24px;align-items:start}\
 .ng-set-row.side>*{grid-column:1}.ng-set-row.side>.ng-set-ctl{grid-column:2;grid-row:1/span 2}\
 .ng-set-row.side>.ng-set-wide{grid-column:1/-1}\
-.ng-set-t{font-size:14px;font-weight:600;color:#eef1f6}\
+.ng-set-t{font-size:14px;font-weight:600;color:#eef1f6;overflow-wrap:break-word}\
 .ng-set-h{margin-top:4px;font-size:13px;line-height:1.5;color:#93a0bd;max-width:60ch}\
 .ng-set-seg{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}\
 .ng-set-row.side>.ng-set-seg{margin-top:0;flex-wrap:nowrap}\
@@ -651,13 +651,17 @@ renderSettings() {
       // SIGN OUT CLOSES SETTINGS FIRST, then signs out: the owner's swap remounts the app under the open modal otherwise
       // (sidebar-foot.spec.ts pins the order with a stand-in cloud that holds the account's progress). The failure keeps the
       // menu's own words, and both `_progressCurrent` checks: a sign-out that lands after another owner took over does nothing.
+      // A FAILED OR REFUSED SIGN-OUT OPENS ACCOUNT AGAIN, its status line saying so above Sign out (the orchestrator's ruling on
+      // PR #554: the announcer's line stood under a phone's open drawer, unread); the announcer still says it once, for a wide
+      // screen. Not over another modal the person opened meanwhile (then the announcer alone). `_signOutFailed` has ONE writer of
+      // false, `closeModal`, and so three lifters: the next Sign out press (it shuts Settings first), a sign-out that succeeds
+      // (its press shut it), and any close of Settings; a later opening never shows it.
       const u = this.user, offline = !u && this._progressLocalOnly;
-      if (this._progressStorageError) {
-        const p = el("p", "ng-set-err"); p.setAttribute("role", "status");
-        p.textContent = "Progress could not be saved on this device. Keep this page open and free some browser storage.";
-        sec.appendChild(p);
+      for (const [on, say, mark] of [[this._progressStorageError, "Progress could not be saved on this device. Keep this page open and free some browser storage."], [this._signOutFailed, "Sign-out failed. Please try again.", "data-signout-err"]]) if (on) {
+        const p = el("p", "ng-set-err"); p.setAttribute("role", "status"); if (mark) p.setAttribute(mark, "");
+        p.textContent = say; sec.appendChild(p);
       }
-      const who = words(el("div", "ng-set-row side stack"), u ? this._addressMarkup() : offline ? "Offline" : "Guest",
+      const who = words(el("div", "ng-set-row side stack"), u ? this._addressMarkup(u.name) : offline ? "Offline" : "Guest",
         u ? "Signed in. Your progress is saved to this account."
           : offline ? "Your account can’t be reached. What you do is kept on this device until you’re back online."
           : "Your progress is kept in this browser only. An account takes it to your other devices.");
@@ -671,7 +675,9 @@ renderSettings() {
           if (result && result.error) throw new Error(result.error);
           if (this._progressCurrent()) this._clearAuthUser();
         } catch (e) {
-          if (this._progressCurrent()) this.setEvent("Sign-out failed", "Please try again", "muted");
+          if (!this._progressCurrent()) return;
+          this.setEvent("Sign-out failed", "Please try again", "muted");
+          if (this.modalRef.current && this.modalRef.current.style.display !== "flex") { this._signOutFailed = true; this.openSettings("account"); }
         }
       });
       else { act("create", "Create account", true, () => this.openAuth("create")); act("login", "Log in", false, () => this.openAuth("login")); }

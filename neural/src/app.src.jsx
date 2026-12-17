@@ -1697,11 +1697,12 @@ class Component extends DCLogic {
     // any keyup, so the flag is set only while a key is held and repeating.
     // ...and a key or a press anywhere ends Esc's pull-back where the camera is (`_pullStop`, ESC1). A held key's repeats are not
     // new input: a held Esc must not stop the pull-back its own first press began.
-    this._on(window, "keydown", (e) => { if (!e.repeat) this._pullStop(); this._kbNav = true; this._keyRepeat = !!e.repeat; }, true);
+    this._on(window, "keydown", (e) => { if (!e.repeat) this._pullStop(); this._kbNav = true; this._keyRepeat = !!e.repeat; this._firstPress(e); }, true);
     this._on(window, "keyup", () => { this._keyRepeat = false; }, true);
     this._on(window, "pointerdown", (event) => {
       this._pullStop();
       this._kbNav = false;
+      this._firstPress(event);   // the star count waits for it (`_refreshGhChip`)
       // Track before the deferred reader exists too: adopting or resizing a
       // pressed control changes pointerup's target and loses the native click.
       this._readerPress = this._landEl?.contains(event.target) || this.optionsRef.current?.contains(event.target);
@@ -4399,8 +4400,8 @@ class Component extends DCLogic {
     if (open !== wasShown && this.renderChallengeCue) this.renderChallengeCue(); // cue removal hook (the cue itself is retired)
     // today's numbers, fresh on every open: the dot, the guest's link and the slab's line (only the line: the slab's plan status
     // is `_paintTrain`'s, from the list's render and `_refreshGameplanUI`, so reopening on a study surface asks the planner nothing)
-    // THE STAR COUNT IS ASKED FOR HERE, when the sidebar opens, never at boot (SIDE2, v1.409.0; until then at the badge menu's
-    // first render): `_refreshGhChip` asks once a page, the count cached a day; footer-feedback.spec.ts counts the requests
+    // THE STAR COUNT IS ASKED FOR HERE, when the sidebar opens, and never before the person's first press on the page: boot opens
+    // the sidebar itself on a category page and a share-link arrival, and `_refreshGhChip` waits for the press (`_firstPress`)
     if (open) { this._paintBadge(); this._paintGoal(); this._refreshGhChip(); }   // (the foot's belt drawing was asked above, v1.401.0)
     this._layoutPane();
     this.updateUiShift(0);
@@ -6827,23 +6828,30 @@ class Component extends DCLogic {
     ta.focus();
   }
   /** GitHub star chip, the last item of the sidebar's last line ("GitHub ★ N"; SIDE2, v1.409.0, the owner's ruling 1: the live
-   *  count stays): lazy (asked for when the sidebar opens, `setDeckOpen`, never at boot; the badge menu's first render until
-   *  v1.409.0), day-cached, asked for ONCE per page (SIDE-R2 M5: re-asking on every open re-fetched after every miss), and NEVER
-   *  throwing — the harness aborts non-localhost fetches and at least one spec collects pageerror. Until a count lands, or when
-   *  none does, the link reads "GitHub ★" (its label's own "★"). footer-feedback.spec.ts counts the requests (mutant gh-at-boot). */
+   *  count stays): lazy (asked for when the sidebar opens, `setDeckOpen`), day-cached, asked for ONCE per page (SIDE-R2 M5:
+   *  re-asking on every open re-fetched after every miss), and NEVER throwing — the harness aborts non-localhost fetches and at
+   *  least one spec collects pageerror. NO REQUEST BEFORE THE PERSON'S FIRST PRESS ON THE PAGE (the rule production holds): boot
+   *  opens the sidebar on a category page (`_seedPageFromUrl`) and on a share-link arrival, so "when the sidebar opens" is not a
+   *  press; the request waits for one this app saw (`_firstPress`). NOT `navigator.userActivation`: Chromium carries it over a
+   *  same-origin navigation, so a page reached by a press asked at boot (footer-feedback.spec.ts went red on it). The listeners
+   *  are added before boot's first await, so a press made before the data (EARLY1) is seen too. A stored count paints at once
+   *  (storage is no request). Until a count lands, or when none does, the link reads "GitHub ★" (its
+   *  label's own "★"); with one, its name says it too. footer-feedback.spec.ts counts the requests (mutants gh-at-boot, first-press). */
   _refreshGhChip() {
     const paint = (n) => {
       if (typeof n !== "number") return;
       this._ghStars = n;
-      const l = this.ghChipRef.current && this.ghChipRef.current.querySelector("[data-gh-label]");
+      const c = this.ghChipRef.current, l = c && c.querySelector("[data-gh-label]");
       if (l) l.textContent = "\u2605 " + (n >= 1000 ? (n / 1000).toFixed(1) + "k" : n);
+      if (c) c.setAttribute("aria-label", "GitHub: star the project (" + n.toLocaleString("en") + (n === 1 ? " star)" : " stars)"));   // a screen reader hears the count shown
     };
     if (this._ghStars != null) { paint(this._ghStars); return; }
     if (!this.ghChipRef.current || this._ghTried) return;
-    this._ghTried = true;
     let cached = null;
     try { cached = JSON.parse(localStorage.getItem("gh-stars") || "null"); } catch (e) { /* fine */ }
     if (cached && Date.now() - cached.at < 86400000) { paint(cached.n); return; }
+    if (!this._pressed) return;   // no press on this page yet: the first press asks (`_firstPress`)
+    this._ghTried = true;
     try {
       fetch("https://api.github.com/repos/diogoseca/bjjgraph")
         .then((r) => (r.ok ? r.json() : null))
@@ -6855,6 +6863,9 @@ class Component extends DCLogic {
         .catch(() => { /* plain link is the fallback state */ });
     } catch (e) { /* fetch unavailable — plain link */ }
   }
+  /** THE PERSON'S FIRST PRESS ON THE PAGE (a pointer down or a key; `isTrusted`, so no script's event), from the two page-wide
+   *  listeners in boot. The star count waits for it (`_refreshGhChip`); the sidebar up at that press, it asks now. */
+  _firstPress(e) { if (this._pressed || !e.isTrusted) return; this._pressed = true; if (this.deckShown) this._refreshGhChip(); }
   /** THE LEGAL BOXES (LEGAL3, v1.264.0). Owner, U140 b (12 Nov 2026): "i really much like the short versions. the /privacy page /
    *  terms page should be viewed with a toggle that reads 'Extended version [chevron icon >]' ... that reveals the extended versions
    *  with a click. users going to /privacy /terms land in the shortened version modal too with the bjjgraph as usual in the bg ... the
@@ -6952,7 +6963,8 @@ class Component extends DCLogic {
   // on the cog, the badge or a word of the last line (`_footPress`, `_lastPress`: a click whose `detail` is 0), and every close
   // hands focus to it once. A mouse or a finger leaves it null, so no focus ring lands on the badge after a tap (SIDE-R3 N3).
   // The badge's menu did this for itself until v1.409.0 (`_acctOpener`). sidebar.spec.ts presses both ways (mutant foot-focus).
-  closeModal() { this._modalGeneration = (this._modalGeneration || 0) + 1; if (this._settingsRowRO) this._settingsRowRO.disconnect(); const m = this.modalRef.current; if (m) m.style.display = "none"; if (this._legal) this._legalClosed(); this._modalBack?.focus({ preventScroll: true }); this._modalBack = null; }
+  // (`_signOutFailed` false: a failed sign-out's line in Account goes with Settings, and never shows on a later opening; settings-ui.src.js)
+  closeModal() { this._signOutFailed = false; this._modalGeneration = (this._modalGeneration || 0) + 1; if (this._settingsRowRO) this._settingsRowRO.disconnect(); const m = this.modalRef.current; if (m) m.style.display = "none"; if (this._legal) this._legalClosed(); this._modalBack?.focus({ preventScroll: true }); this._modalBack = null; }
   // Esc seam (v1.95.1): close the topmost deliberate screen and report. Pause state is
   // deliberately NOT touched here — if the pane (or the user's hand) froze the clock,
   // dismissing a modal ABOVE it must not resume anything (the backdrop-click path keeps
@@ -6971,7 +6983,7 @@ class Component extends DCLogic {
     if (!locked) b.addEventListener("click", onClick);
     return b;
   }
-  openSettings(tab) {
+  openSettings(tab, from) {
     if (this.__ngDestroyed || !this._progressCurrent()) return false;
     // The tabs this opening shows, decided once here (NG_DIGEST_LIVE). The truthiness is noteCardDone's,
     // so an ACCOUNT whose setting is recording a day log always sees the switch that stops it (a guest's
@@ -6980,7 +6992,7 @@ class Component extends DCLogic {
     const notif = NG_DIGEST_LIVE || !!this.user && !!this.get("emailDigest", false);
     this._settingsTabs = notif ? NG_SETTINGS_TABS : NG_SETTINGS_TABS.filter((t) => t[0] !== "notifications");
     this._settingsTab = tab && (notif || tab !== "notifications") ? tab : this._settingsTabs[0][0]; this._settingsRowX = null;
-    this.track("neural_settings_opened", { tab: this._settingsTab }); this.openModal();
+    this.track("neural_settings_opened", Object.assign({ tab: this._settingsTab }, from && { from })); this.openModal();   // `from`: the foot's cog or account (`_footPress`)
     this._settingsIntent = { owner: this._progressOwnerStamp, modal: this._modalGeneration,
       card: this.modalCardRef.current, focus: true };
     return this.renderSettings();
@@ -9794,7 +9806,7 @@ class Component extends DCLogic {
   /** Settings' training-day line and Account's identity row (SIDE2) name the address inside the analytics mark (NG_NO_CAPTURE).
    *  The markup is built HERE, in the eager app, because the deferred Settings presentation sits at its byte ceiling (#378 left
    *  it 2 B of room, and the span cost 33 B there); Settings carries only this call. HTML, because settingRow writes its line as HTML, as it always has for the address. */
-  _addressMarkup() { return "<span class=" + NG_NO_CAPTURE + ">" + this.escHTML((this.user && this.user.email) || "your account email") + "</span>"; }   // escaped (the reader of PR #554): the address is the account's, written as HTML
+  _addressMarkup(alt) { return "<span class=" + NG_NO_CAPTURE + ">" + this.escHTML((this.user && this.user.email) || alt || "your account email") + "</span>"; }   // `alt`: Account's identity row passes the name, as the menu showed it   // escaped (the reader of PR #554): the address is the account's, written as HTML
   // ── THE SIDEBAR'S FOOT (SIDE2, v1.409.0) ── The owner, 17 Dec 2026: "settings make no sense, it should go straight to
   // settings, and the terms, privacy, stars, and feedback should be a final line under the user card in side bar". The badge's
   // menu (v1.94.0 to v1.408.x: Mastered, Moves known, Settings, Feedback, sign in or out, Terms · Privacy · GitHub) is GONE, and
@@ -9803,10 +9815,12 @@ class Component extends DCLogic {
   // GitHub ★ N. The card itself says what you know ("N mastered · N moves", `_paintKnown`). The event
   // `neural_account_menu_opened` ended with the menu; `neural_settings_opened` carries the group (`tab`).
   // The capability checklist, one claim a row, is e2e/journeys/sidebar-foot.spec.ts (account-menu.spec.ts until then).
-  _footPress(e, tab) { this._modalBack = e.detail ? null : e.currentTarget; if (this.openSettings(tab) === false) this._modalBack = null; }   // an opening refused keeps no opener for a later, unrelated close (the reader of PR #554)
+  _footPress(e, tab) { this._modalBack = e.detail ? null : e.currentTarget; if (this.openSettings(tab, tab ? "account" : "cog") === false) this._modalBack = null; }   // an opening refused keeps no opener for a later, unrelated close (the reader of PR #554)
   _lastPress(e) {
     const b = e.target.closest("[data-last]"), k = b && b.getAttribute("data-last");
     if (!k) return;   // the GitHub link opens its own tab, and the line's gaps do nothing
+    // (no refused-open reset, unlike `_footPress`: Feedback and the legal box refuse only with no modal card or a torn-down app,
+    // and then no modal can open or close to hand the focus back)
     this._modalBack = e.detail ? null : b;
     if (k === "feedback") this.openFeedback(); else this.openLegal(k);
   }

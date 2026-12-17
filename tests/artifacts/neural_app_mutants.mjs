@@ -479,9 +479,14 @@ const controls = [
   // the card reads N alone; Account's "of M" walks every seat of the ruleset, and only Account may ask for it
   ['foot-total', 'sidebar-foot.spec.ts', 'the card counts what you know without the corpus total',
     [['s=this._movesKnown(),i=!!this._progressStorageError', 's=this._movesKnownLine()?.known,i=!!this._progressStorageError']], 'no corpus walk'],
-  ['gh-at-boot', 'footer-feedback.spec.ts', 'the GitHub link paints a day-cached star count',
-    [['this._paintBadge(),this._paintYou();let i=(this.user?this._authUserId', 'this._paintBadge(),this._paintYou(),this._refreshGhChip();let i=(this.user?this._authUserId']],
-    'no request before the sidebar opens'],
+  // gh-at-boot (`updateAccountUI` asking for the star count at boot) is RETIRED (round 1 on PR #554): `_refreshGhChip` now waits
+  // for the person's first press, so a call at boot asks nothing and the mutant changes nothing. first-press and
+  // first-press-ask below take the rule.
+  // the star count waits for the person's first press on the page (`_refreshGhChip`'s gate, `_firstPress`; round 1 on PR #554)
+  ['first-press', 'footer-feedback.spec.ts', 'the star count waits for the first press',
+    [['if(this._pressed){this._ghTried=!0;try{fetch(', 'if(!0){this._ghTried=!0;try{fetch(']], '/Positions: no request before a press'],
+  ['first-press-ask', 'footer-feedback.spec.ts', 'the star count waits for the first press',
+    [['(this._pressed=!0,this.deckShown&&this._refreshGhChip())', '(this._pressed=!0)']], '/Positions: the first press, the sidebar up, asks once'],
   // focus goes back to the opener after a KEY press only (`_modalBack`, set when the click's detail is 0): kept after a tap too,
   // then never handed back
   ['foot-focus', 'sidebar.spec.ts', 'a finger on the badge opens Settings on Account',

@@ -584,3 +584,117 @@ test("Account: a guest's Create account and Log in; an account's address inside 
   g2.querySelector('[data-account="signout"]').click(); await flush();
   assert.deepEqual(order, ["signOut while Settings is none", "cleared"], "Settings is shut before the sign-out is asked");
 });
+
+// A SIGN-OUT THAT FAILS, OR THAT ANOTHER OWNER OVERTAKES (the orchestrator's round 1 on PR #554). Refused (`{ error }`) or thrown, it
+// says "Sign-out failed" and leaves the account signed in here: a refused sign-out that went on to `_clearAuthUser` would show
+// Guest while the session lives, and the next load would sign the person back in. Answered after another owner took the page, it
+// clears nothing, opens nothing and says nothing; pressed on a page another owner already took, it asks nothing and closes
+// nothing. The e2e fixture's sign-out always succeeds, so this level holds these. Mutants (by hand, BJJ_SETTINGS_UI_SOURCE;
+// the archive's v1.409.0): signout-event (no "Sign-out failed"), signout-refused (a refused answer not thrown), signout-stale
+// (the press's `_progressCurrent` check gone), signout-overtaken (the answer's check gone): each red here.
+test("Sign out refused or thrown says so, opens Account again and stays signed in; answered after another owner took the page it does nothing; pressed on such a page it asks nothing", async () => {
+  const run = async (answer, current = () => true) => {
+    const { app, card, modal } = fixture(), seen = { asked: 0, cleared: 0, said: [] };
+    app.user = { name: "Player", initial: "P", email: "player@example.com" };
+    app._auth = () => ({ signOut: async () => { seen.asked++; return answer(); } });
+    app._clearAuthUser = () => { seen.cleared++; };
+    app.setEvent = (kicker, text) => seen.said.push([kicker, text]);
+    assert.equal(await app.openSettings("account"), true);
+    app._progressCurrent = current;
+    card.querySelector('[data-settings-group="account"]').querySelector('[data-account="signout"]').click(); await flush();   // (the adapter takes one compound selector a call)
+    const g = card.querySelector('[data-settings-group="account"]'), shut = modal.style.display === "none";
+    return { ...seen, settings: shut ? "shut" : "open", line: shut || !g ? null : g.querySelector("[data-signout-err]")?.textContent ?? null };
+  };
+  const failed = { asked: 1, cleared: 0, said: [["Sign-out failed", "Please try again"]], settings: "open", line: "Sign-out failed. Please try again." };
+  assert.deepEqual(await run(() => ({ error: { message: "refused" } })), failed, "refused: it says so, and the account stays signed in here");
+  assert.deepEqual(await run(() => { throw new Error("no connection"); }), failed, "thrown: the same");
+  let mine = true;
+  assert.deepEqual(await run(() => { mine = false; return {}; }, () => mine), { asked: 1, cleared: 0, said: [], settings: "shut", line: null },
+    "answered after another owner took the page: nothing cleared, nothing said");
+  mine = true;
+  assert.deepEqual(await run(() => { mine = false; return { error: "refused" }; }, () => mine), { asked: 1, cleared: 0, said: [], settings: "shut", line: null },
+    "and refused then: nothing said, nothing opened again");
+  assert.deepEqual(await run(() => ({}), () => false), { asked: 0, cleared: 0, said: [], settings: "open", line: null },
+    "pressed on a page another owner already took: nothing asked, Settings left as it is");
+});
+
+// THE SIGN-OUT'S FAILURE LINE AND ITS LIFTERS (the orchestrator's ruling on PR #554). A failure opens Account again with its status
+// line ABOVE Sign out, and the announcer says it once (a wide screen's); Sign out takes the retry and a second failure says it
+// again. The line goes on the next Sign out press, on a sign-out that succeeds, and when Settings closes (`_signOutFailed`'s one
+// writer of false, `closeModal`), and no later opening shows it. Over another modal opened meanwhile: nothing opens again. Mutants
+// (by hand; the archive's v1.409.0): signout-reopen (no opening again), signout-line (the flag never set), signout-lift (the
+// lifter in `closeModal` gone, BJJ_SETTINGS_APP_SOURCE): each red here.
+test("a sign-out's failure line: above Sign out, said once a failure and again on a second; gone on the next press, on a success and on a close; never on a later opening", async () => {
+  const { app, card, modal } = fixture(), said = [];
+  let answer = () => ({ error: "refused" }), asked = 0, cleared = 0;
+  app.user = { name: "Player", initial: "P", email: "player@example.com" };
+  app._auth = () => ({ signOut: async () => { asked++; return answer(); } });
+  app._clearAuthUser = () => { cleared++; };
+  app.setEvent = (kicker) => said.push(kicker);
+  const group = () => card.querySelector('[data-settings-group="account"]');
+  const line = () => modal.style.display === "none" ? "Settings shut" : group().querySelector("[data-signout-err]")?.textContent ?? null;
+  const press = async () => { group().querySelector('[data-account="signout"]').click(); await flush(); };
+  assert.equal(await app.openSettings("account"), true);
+  assert.equal(line(), null, "premise: no line before a failure");
+  await press();
+  assert.equal(line(), "Sign-out failed. Please try again.", "a failure opens Account again with its line");
+  const kids = group().children, at = kids.findIndex((c) => c.matches("[data-signout-err]")), row = kids.findIndex((c) => !!c.querySelector('[data-account="signout"]'));
+  assert.ok(at >= 0 && at < row, `the line stands above Sign out's row (${at} < ${row})`);
+  assert.equal(group().querySelector("[data-signout-err]").getAttribute("role"), "status", "a status line");
+  assert.deepEqual(said, ["Sign-out failed"], "the announcer says it once");
+  await press();
+  assert.deepEqual([line(), said.length, asked], ["Sign-out failed. Please try again.", 2, 2], "Sign out takes the retry, and a second failure says it again");
+  app.closeModal();
+  assert.equal(await app.openSettings("account"), true);
+  assert.equal(line(), null, "LIFTER, a close: Settings shut and opened again shows no line");
+  await press();
+  assert.equal(line(), "Sign-out failed. Please try again.", "premise: a third failure, the line again");
+  let release; answer = () => new Promise((r) => { release = r; });
+  await press();
+  assert.equal(line(), "Settings shut", "premise: the next press shut Settings, its sign-out out");
+  assert.equal(await app.openSettings("account"), true);
+  assert.equal(line(), null, "LIFTER, the next press: an opening while its sign-out is out shows no line");
+  release({}); await flush();
+  assert.equal(cleared, 1, "premise: that sign-out succeeded");
+  app.closeModal();
+  assert.equal(await app.openSettings("account"), true);
+  assert.equal(line(), null, "LIFTER, a success: no line on a later opening");
+  // over another modal the person opened meanwhile, nothing opens again (the announcer alone)
+  answer = () => { modal.style.display = "flex"; return { error: "refused" }; };
+  await press();
+  assert.equal(said.length, 4, "the announcer says it");
+  assert.equal(group().querySelector("[data-signout-err]"), null, "and no line is drawn over the other modal");
+});
+
+// SETTINGS OPEN ON ACCOUNT WHILE OFFLINE, THEN THE ACCOUNT BACK (the orchestrator's round 1 on PR #554): the connection returns
+// (`_retryOnline`), the same account is verified (`_applyUser`: the account set, then `updateAccountUI`), and Account, drawn as
+// "Offline" with Create account and Log in, names the account at once with Sign out: `updateAccountUI` draws Settings again
+// because WHO it names changed (`_acctWho`). This drives `updateAccountUI` with the state `_applyUser` leaves; the chip and the
+// avatars are stand-ins. Mutant (by hand, BJJ_SETTINGS_APP_SOURCE): offline-back, that `renderSettings()` call gone, red here.
+test("Settings open on Account while offline, then the account back: Account names the account at once, with Sign out", async () => {
+  const { app, card } = fixture(), name = { classList: { toggle() {} }, textContent: "" };
+  Object.assign(app, { user: null, _progressLocalOnly: true, _renderLocalOnly() {}, _saveLinesGone() {}, _paintBadge() {}, _paintYou() {},
+    acctChipRef: { current: { querySelector: () => name } }, wrapRef: { current: { querySelectorAll: () => [] } } });
+  app.updateAccountUI();
+  assert.equal(name.textContent, "Offline", "premise: the card says Offline");
+  assert.equal(await app.openSettings("account"), true);
+  const group = () => card.querySelector('[data-settings-group="account"]');
+  const who = () => [group().querySelector(".ng-set-t").textContent, group().querySelectorAll("[data-account]").map((b) => b.getAttribute("data-account"))];
+  assert.deepEqual(who(), ["Offline", ["create", "login", "mastered"]], "premise: Account says Offline, with Create account and Log in");
+  Object.assign(app, { _progressLocalOnly: false, _authUserId: "foot-player", user: { name: "Player", initial: "P", email: "player@example.com" } });
+  app.updateAccountUI(); await flush();
+  assert.equal(name.textContent, "Player", "premise: the card names the account");
+  assert.deepEqual(who(), ["player@example.com", ["signout", "mastered"]], "Account names the account at once, with Sign out");
+});
+
+// AN ACCOUNT WITH NO ADDRESS (the orchestrator's round 1 on PR #554): the badge's menu showed the account's NAME; Account shows it
+// where the address goes, inside the same analytics mark. The training-day line keeps "your account email" (`_addressMarkup()`).
+test("an account with no address: Account names it by its name, inside the analytics mark; the training-day words keep 'your account email'", async () => {
+  const { app, card } = fixture();
+  app.user = { name: "Player Example", initial: "P", email: "" };
+  assert.equal(await app.openSettings("account"), true);
+  const mark = card.querySelector('[data-settings-group="account"]').querySelector(".ng-set-t").querySelector(".ph-no-capture");
+  assert.ok(mark, "inside the analytics mark");
+  assert.equal(mark.textContent, "Player Example", "the account's name, as the menu showed it");
+  assert.match(app._addressMarkup(), />your account email</, "the training-day line's words stay");
+});

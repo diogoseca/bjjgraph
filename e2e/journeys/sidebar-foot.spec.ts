@@ -18,9 +18,10 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  *   and the card's own link, "Log in" before progress, "Save" after) · the address (an account: Account, inside the no-capture mark)
  *   · Sign out (an account: Account's own button; the real path is claim 5) · the storage error (the card's "Not saving on this
  *   device" in amber, Account's full sentence) · Offline (claim 2).
- * LOSSES: none in function. A guest with nothing yet sees no "Mastered 0" or "Moves known 0" unless they open Account (the card
- * stays empty until a number is above 0), and the event `neural_account_menu_opened` ended; `neural_settings_opened` carries
- * the group (`tab`: "account" from the badge, "app" from the cog).
+ * LOSSES: the address row's tooltip (`title`: the address, or the name), and its assertion; Account prints the whole address,
+ * wrapped (claim 13), and an account with no address its name. A guest with nothing yet sees no "Mastered 0" or "Moves known 0"
+ * unless they open Account (the card stays empty until a number is above 0), and the event `neural_account_menu_opened` ended;
+ * `neural_settings_opened` carries the group (`tab`: "account" from the badge, "app" from the cog) and where (`from`, claim 12).
  *
  * WHAT THE PROTOTYPE DID NOT COVER (the orchestrator's ruling 5), each a claim here:
  *   2. OFFLINE (the account's session check fails on a reload, so this device's copy plays unverified): the card says Offline, and
@@ -34,7 +35,7 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  * THE SIX NEW CLAIMS, each with its named mutant (tests/artifacts/neural_app_mutants.mjs; the table is in the archive, v1.409.0):
  *   a. the cog opens General and the badge opens Account: claim 1's rows "Settings" and "Mastered's share"        [foot-tabs]
  *   b. the card never triggers the full corpus count: claim 6                                                      [foot-total]
- *   c. no GitHub request before the sidebar opens: footer-feedback.spec.ts                                         [gh-at-boot]
+ *   c. no GitHub request before the person's first press: footer-feedback.spec.ts             [first-press, first-press-ask]
  *   d. sign out closes Settings before it signs out: claim 5, and tests/settings_presentation.test.mjs   [foot-signout-order]
  *   e. focus returns after a keyboard press and not after a mouse press: sidebar.spec.ts (the keyboard walk, and N3) [foot-focus]
  *   f. the map's avatar still sits on the foot's: belt-avatar.spec.ts claim 1                                          [foot-pb]
@@ -46,6 +47,12 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  * AND THE INDEPENDENT READER'S FINDINGS ON PR #554:
  *   i. the same account reported again (a tab's return, a token refresh) leaves Settings as it is: claim 10           [foot-who]
  *   j. a write that fails says so on the card at once, and the next that succeeds clears it: claim 11             [foot-err-now]
+ * AND THE ORCHESTRATOR'S ROUND 1 ON PR #554:
+ *   k. `neural_settings_opened` says where Settings was opened from (`from`: cog, account): claim 12
+ *   l. a 60-character address wraps inside Account's row at 390 px: claim 13
+ *   m. a sign-out refused, thrown, or overtaken by another owner, Settings open on Account while offline then back, and an
+ *      account with no address: tests/settings_presentation.test.mjs (units; the e2e fixture's sign-out always succeeds)
+ *   n. a failed sign-out opens Account again, its line read over a phone's open drawer, Sign out taking the retry: claim 14
  * Kept from the menu's spec: its claim 11 (the account row keeps its rest boxes under Master the game's card), now with the last
  * line's four (claim 8). Gone with the menu: its toggling, its place over the slab, its separator and row counts, its outside
  * tap, its Esc step (the ladder lost the menu's step and nothing else: Esc shuts Settings, then the drawer, claim 1's
@@ -309,6 +316,8 @@ test.describe("a gi / no-gi flip with the sidebar open, 1440x900", () => {
   })
 })
 
+// NOT HERE: account-menu.spec.ts also asserted that sign-in, the menu's use and sign-out preserve every legacy byte on the device;
+// that has no e2e successor. tests/progress_owner.integration.test.mjs covers it at the data layer: do not take this test for it.
 // ── 5. A REAL SIGN-OUT, THE STAND-IN CLOUD HOLDING THE ACCOUNT'S LIST ────────────────────────────────────────────────────────────
 for (const [label, viewport, touch] of SIZES) {
   test.describe(`sign out, ${label}`, () => {
@@ -537,3 +546,77 @@ test.describe("a write that fails, 1440x900 by mouse", () => {
     expect(read.cleared, "the next write stored: the card says nothing again").toEqual({ text: "", err: false })
   })
 })
+
+// ── 12. WHERE SETTINGS WAS OPENED FROM (the orchestrator's round 1 on PR #554) ─────────────────────────────────────────────
+// `neural_settings_opened` counts the badge's presses too since the menu went (`tab: account`); `from` keeps the old reading
+// apart: `cog` from the cog, `account` from the badge (its avatar and name). docs/SEO.md records it beside the ended event.
+test.describe("where Settings was opened from, 1440x900 by mouse", () => {
+  test.use({ viewport: { width: 1440, height: 900 } })
+  test("neural_settings_opened says where it was opened from: the cog (from cog, on General) and the badge (from account, on Account)", async ({ page }) => {
+    await guest(page)
+    await page.evaluate(() => { const w = window as W; w.__phEvents = []; w.posthog = { capture: (e: string, p: W) => w.__phEvents.push({ e, p }) } })
+    await openDrawer(page, false)
+    await press(page, ".ng-you-cog", "the cog", false)
+    await expect.poll(() => settingsOn(page), { message: "the cog opened Settings" }).toBe("app")
+    await shut(page)
+    await press(page, ".ngAcctChip", "the badge", false)
+    await expect.poll(() => settingsOn(page), { message: "the badge opened Settings" }).toBe("account")
+    const sent = await page.evaluate(() => (window as W).__phEvents.filter((x: W) => x.e === "neural_settings_opened").map((x: W) => ({ tab: x.p.tab, from: x.p.from })))
+    expect(sent, "one event an opening, each saying where it came from").toEqual([{ tab: "app", from: "cog" }, { tab: "account", from: "account" }])
+  })
+})
+
+// ── 13. A LONG ADDRESS IN ACCOUNT, 390 px (the orchestrator's round 1 on PR #554) ──────────────────────────────────────────
+// A 60-character address (example.com) in Account's identity row: it wraps inside its row, and nothing runs past the card.
+const LONG = "player.with.a.very.long.name.for.testing.wrap.ok@example.com"
+test.describe("a long address, 390x631 by touch", () => {
+  test.use({ viewport: { width: 390, height: 631 }, hasTouch: true, isMobile: true })
+  test("a 60-character address wraps inside Account's row at 390 px: no line runs past the card, and the card does not scroll sideways", async ({ page }) => {
+    expect(LONG.length, "premise: the address is 60 characters").toBe(60)
+    await page.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d }, DAY)
+    await journey(page).boot("/", { beforeNavigate: beforeNeuralAuthNavigate })
+    await waitNeuralAuthOwner(page, null)
+    await signInNeuralAuthSDK(page, PLAYER.id, { email: LONG, name: PLAYER.name })
+    await account(page, true)
+    const m = await page.evaluate((sel) => {
+      const t = document.querySelector(sel + " .ng-set-t") as HTMLElement, mark = t.querySelector(".ph-no-capture") as HTMLElement
+      const c = (window as W).__neural.modalCardRef.current as HTMLElement, cr = c.getBoundingClientRect()
+      const rights = [...mark.getClientRects()].map((r) => r.right)
+      return { text: mark.textContent, lines: mark.getClientRects().length, over: t.scrollWidth - t.clientWidth, right: Math.max(t.getBoundingClientRect().right, ...rights),
+        rowRight: (t.parentElement as HTMLElement).getBoundingClientRect().right, card: cr.right, cardOver: c.scrollWidth - c.clientWidth }
+    }, ACCT)
+    expect(m.text, "premise: the long address is the one printed").toBe(LONG)
+    expect(m.over, `the address wraps in its row ${JSON.stringify(m)}`).toBeLessThanOrEqual(0)
+    expect(m.right, `no line of it runs past its row ${JSON.stringify(m)}`).toBeLessThanOrEqual(m.rowRight + 0.5)
+    expect(m.cardOver, `the card does not scroll sideways ${JSON.stringify(m)}`).toBeLessThanOrEqual(0)
+  })
+})
+
+// ── 14. A SIGN-OUT THAT FAILS, 390x631 (the orchestrator's ruling on PR #554) ─────────────────────────────────────────────
+// The announcer's "Sign-out failed" stood under a phone's open drawer, which takes the screen: unread. A failed or refused
+// sign-out now opens Account again, its status line saying so above Sign out, where the person reads it; Sign out takes the
+// retry, and a second failure says it again. The lifters and the counts are tests/settings_presentation.test.mjs's.
+test.describe("a sign-out that fails, 390x631 by touch", () => {
+  test.use({ viewport: { width: 390, height: 631 }, hasTouch: true, isMobile: true })
+  test("a refused sign-out opens Account again with its line, which the person can read over the open drawer; Sign out takes the retry, and a second failure says it again", async ({ page }) => {
+    await signedIn(page)
+    await page.evaluate(() => { const a = (window as W).__neural; a.__asked = 0; a._auth = () => ({ signOut: async () => { a.__asked++; return { error: { message: "refused" } } } }) })
+    await account(page, true)
+    expect(await page.evaluate(() => !!(window as W).__neural.deckShown), "premise: the drawer is open under Settings").toBe(true)
+    const line = () => page.evaluate((sel) => {
+      const g = document.querySelector(sel), p = g && g.querySelector("[data-signout-err]") as HTMLElement | null
+      if (!p || !p.getClientRects().length) return null
+      const r = p.getBoundingClientRect(), e = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)
+      return { text: p.textContent, role: p.getAttribute("role"), reached: !!e && p.contains(e) }
+    }, ACCT)
+    for (const n of [1, 2]) {
+      await press(page, `${ACCT} [data-account="signout"]`, n === 1 ? "Sign out" : "Sign out, the retry", true)
+      await expect.poll(line, { message: `failure ${n}: the person can read it, over the open drawer`, timeout: 15_000 })
+        .toEqual({ text: "Sign-out failed. Please try again.", role: "status", reached: true })
+      await journey(page).settingsAtRest()
+    }
+    expect(await page.evaluate(() => (window as W).__neural.__asked), "two presses, two sign-outs asked").toBe(2)
+    await expect(page.locator(".ngAcctChip b"), "still signed in here").toHaveText(PLAYER.name)
+  })
+})
+
