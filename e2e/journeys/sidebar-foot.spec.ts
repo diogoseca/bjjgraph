@@ -43,6 +43,9 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  *   g. both targets whole, sampled at their edges on the real foot, the link's ending before the line's: claim 7, at 1440x900,
  *      390x631 and 360x640, as Log in and as Save                                                                      [foot-air]
  *   h. at 390x631 the open sidebar holds everything at full size; only the list gives room: claim 9, guest and signed in
+ * AND THE INDEPENDENT READER'S FINDINGS ON PR #554:
+ *   i. the same account reported again (a tab's return, a token refresh) leaves Settings as it is: claim 10           [foot-who]
+ *   j. a write that fails says so on the card at once, and the next that succeeds clears it: claim 11             [foot-err-now]
  * Kept from the menu's spec: its claim 11 (the account row keeps its rest boxes under Master the game's card), now with the last
  * line's four (claim 8). Gone with the menu: its toggling, its place over the slab, its separator and row counts, its outside
  * tap, its Esc step (the ladder lost the menu's step and nothing else: Esc shuts Settings, then the drawer, claim 1's
