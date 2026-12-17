@@ -84,8 +84,11 @@ for (const height of [560, 520]) {
 //   deck-prev-home-flag-lost ... the app never sets data-index ............ killed: [data-land-prev] lies right of the index at the top
 // Both RETIRED in v1.263.1 with their subject (CARDWIDTH: the rule and the flag are gone). Replacement, same harness, v1.263.1:
 //   cardwidth-prev-over-index ... Previous pushed 32px out past its lane, over the index ... killed: [data-land-prev] lies right of the index at the top
-// TOCR1 (v1.404.3): the index in the right margin, that row is mirrored to cardwidth-next-over-index (Next pushed 32px out past its
-// right lane, over the index), claim "[data-land-next] lies left of the index at the top"; its kill is recorded in the PR.
+// TOCR1 (v1.404.3): that row is RETIRED with its subject (the index stands in the right margin; Previous is not on its side).
+// NON-KILL, not coverage: its mirror, Next pushed 32px out past its right lane, passes this test. The question's card is the grid's
+// left half here (268-676 at 1440x900, the film's home beside it), so Next stands 496px short of the index and the claim that it
+// lies left of the index cannot fail by any lane-sized push. The right side's real neighbour of the index is the column's right edge
+// (the film's More videos arrow, 12px short of it): tocr1-film-next-over-index, toc-right.spec.ts.
 // NOT KILLED (v1.263.1), recorded, not coverage: prev-climbs-over-choices (tests/artifacts/article_sections_mutants.mjs), the guide's 22px
 // floor removed. With Previous level with Next on its own side, neither short screen here shows less of the face than an arrow's
 // height, so the floor never binds; "Previous stays on the face" holds without it. The floor stays; no journey reaches its case.

@@ -557,6 +557,8 @@ for (const width of [1440, 390, 320]) {
       // grid, so Previous is back on its own side, in that lane, clear of the index (deck-arrows-index.spec.ts).
       // TOCR1 (owner, 2026-12-17): the index stands in the RIGHT margin now, so the arrow on that side is the one that must clear it:
       // Next's whole target stays left of the index (WAS "Previous right of the index", while the index held the left margin).
+      // Not a gate against Next pushed out of its lane: on deck-arrows-index's page Next stands mid-column, 496px short of the index,
+      // and a 32px push of it passed there (NON-KILL, recorded in that spec); not measured on this page.
       await expect(page.locator(".ng-reader-toc"), "premise: the index stands beside the grid at 1440").toBeVisible()
       const toc = await page.locator(".ng-reader-toc").boundingBox()
       expect(box!.x + box!.width, "Next left of the index").toBeLessThanOrEqual(toc!.x + 0.5)

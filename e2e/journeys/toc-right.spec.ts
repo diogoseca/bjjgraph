@@ -27,7 +27,9 @@ import { journey } from "../dsl"
  *  M1 the list left where it was (`lead` back to the free area's left + 24) → "the list's box is right of the column";
  *  M2 the legend not the foot (`data-map-foot` off it) → "its foot 12px or more over the legend" (1440x560);
  *  M3 the notice back in its corner (`right: 20px`) → "the notice stands left of the list";
- *  M4 the top read only over the list's own x (the controls' column filter kept) → "the same top".
+ *  M4 the top read only over the list's own x (the controls' column filter kept) → "the same top";
+ *  tocr1-film-next-over-index (tests/artifacts/neural_app_mutants.mjs, the served stylesheet): the film's More videos arrow pushed
+ *    32px out of the column, over the list → "data-film-next is clear of the list and answers its own point on arrival".
  * NON-KILL, not coverage: an explicit `_reader.layout()` beside the legend's step in `updateUiShift` was dropped and the cue test
  * stayed green: the writer already asks for the layout earlier in the same frame (`_layoutLandHorizontal`), so the call was
  * redundant and is not shipped. The cue test pins the foot following the legend, not which call lays it out.
