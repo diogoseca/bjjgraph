@@ -28006,13 +28006,13 @@ Both holds stay off (`NG_METER.on` false in `neural/src/meter.src.js`; the Pages
 
 **CI.** `ci-validate.yml`'s path filter gains `supabase/**`: the SQL files are inputs of three unit suites, and a PR touching only one ran none of them.
 
-## v1.408.3 — The reading index lets a crowded player go at once: no second layout writes in a settled page (FLAKY1; the orchestrator's brief, 17 Dec 2026)
+## v1.408.3 — An app fault, not a flaky test: the reading index wrote its band late, once the map player's fade ended; it now lets a crowded player go at once (FLAKY1; the orchestrator's brief and ruling (a), 17 Dec 2026)
 
-**The fault.** `e2e/journeys/reading-media-placement.spec.ts`, the 390 px case "the current card sits in the game's stage without fixed overlap or resize loops", went red about one CI run in eight with `{ calls: 1, sets: 1, writes: 1 }` where its churn pass (twenty `reader.layout()` calls on a settled page) expects one call and no write. Seen on two PRs in one day, one of them changing nothing the app loads, so the cause was on dev.
+**The fault, the app's; the test was right.** On dev the reader wrote the reading index's band a second time, late, once the map player's fade had ended, on a page that had settled. `e2e/journeys/reading-media-placement.spec.ts`, the 390 px case "the current card sits in the game's stage without fixed overlap or resize loops", exists to catch exactly that: its churn pass (twenty `reader.layout()` calls on a settled page) expects one call and no write, and it found `{ calls: 1, sets: 1, writes: 1 }` about one CI run in eight, on two PRs in one day, one of them changing nothing the app loads. It went red only sometimes because the late write waited for the next layout pass for any reason, and the test's own pass was that one only when it came after the fade.
 
 **What the write was.** One property on one element, every time: the reading index's `max-height` (`reader.contents`), 603 → 726 px at 390x844. The index's band ends 12 px above the map's player in the bottom-left corner (`[data-map-foot]`, the `.ng-mapyou` box). When something else holds that corner the player takes `data-crowd` (`_paintMapYou`), which asks the reader for a layout; but helmet.html's fade keeps its `visibility` until 0.2 s after the attribute (`visibility 0s .2s`), so the pass the toggle asked for still counted the player and ended the band over him. Nothing lays the reader out when the fade ends, so the band stayed 12 px over a player who had gone, until the next pass for any other reason moved it: in the test, its churn pass. A run whose churn pass came inside the 0.2 s was green with the band still wrong; at 390 the index is not shown, so nobody saw it.
 
-**Class: an app fault, not test timing.** Measured on dev's build with a copy of the case that names each write and times the player's toggle against every layout pass: red 5 of 20 plain, 7 of 10 at 4x CPU throttle, and 5 of 5 with the churn pass held until the fade had ended. A spec-side wait could only make it red more often, never green: the band was wrong, not early.
+**Class: an app fault, not test timing (the orchestrator's ruling (a)).** Measured on dev's build with a copy of the case that names each write and times the player's toggle against every layout pass: red 5 of 20 plain, 7 of 10 at 4x CPU throttle, and 5 of 5 with the churn pass held until the fade had ended. A spec-side wait could only make it red more often, never green: the band was wrong, not early.
 
 **The fix.** `reader.src.js`, the index's band: a control told to step aside (`data-crowd`) leaves the column at once, so the pass its toggle asks for writes the band the fade will leave, and no later pass has anything to write. `data-yield` (a hovered pair's name over the corner) is untouched and still reads its visibility.
 
@@ -28028,7 +28028,7 @@ The reader's lines, comment included, are SIDE2's byte for byte: the planner's c
 | mutant | result |
 |---|---|
 | style()'s equality guard gone (the reader writes on every layout call) | red 10 of 10 |
-| the fix reverted (dev's read) | red at 390 in 15 of 20 runs; never at 1366 (0 of 10): recorded in the spec's header |
+| the fix reverted (dev's read: the 0.2 s delay put back) | red at 390 in 15 of 20 runs; never at 1366 (0 of 10): recorded in the spec's header, and kept as `index-crowd-late` in `tests/artifacts/article_sections_mutants.mjs` |
 
 The partial kill is a property of the bug: when the fade ends before the settle's last layout pass, that pass already corrects the band, and dev's build is green too.
 

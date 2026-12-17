@@ -180,6 +180,10 @@ const mutants = [
   ['fixed-home', seam, '1366px the current card sits in the game\'s stage', s => replace(s, 'this.game.append(this.mediaHome);', 'app.wrapRef.current.append(this.mediaHome);')],
   ['layout-no-coalescing', seam, '1366px the current card sits in the game\'s stage', s => replace(s, 'if (this.layoutFrame || this.app.__ngDestroyed) return;', 'if (this.app.__ngDestroyed) return;')],
   ['layout-style-churn', seam, '1366px the current card sits in the game\'s stage', s => replace(s, 'if (!same || el.style.getPropertyPriority(key) !== priority)', 'if (true)')],
+  // FLAKY1 (v1.408.3): the 0.2 s delay put back: the index counts a player told to step aside (`data-crowd`) until his fade hides him,
+  // so the band is written late, at the next pass after the fade. A PARTIAL kill by nature (one run here, no repeat): red at 390 in 15
+  // of 20 runs measured, because when the fade ends before the settle's last layout pass that pass corrects the band. Never at 1366.
+  ['index-crowd-late', seam, '390px the current card sits in the game\'s stage', s => replace(s, ' && !el.hasAttribute("data-crowd") ? [r[edge] + gap] : [];', ' ? [r[edge] + gap] : [];')],
   ['chrome-hook-ignored', sections, 'optional chrome frame', s => replace(s, 'typeof a.readerChromeFrame === "function"', 'false')],
   ['chrome-node-band-lost', sections, 'optional chrome frame', s => replace(s, 'let y = band + Math.max(headHeight, step) + (chrome?.offset || 0);', 'let y = Math.max(headHeight, step) + (chrome?.offset || 0);')],
   ['chrome-bottom-reserve-ignored', sections, 'optional chrome frame', s => replace(s, 'chrome?.bottomReserve ??', 'undefined ??')],

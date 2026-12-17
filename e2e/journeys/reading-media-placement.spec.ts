@@ -13,9 +13,10 @@ import { journey, collectConsoleErrors } from '../dsl'
 // player's crowd fade ends 0.2 s after `data-crowd`, the reader had counted the player until then, and nothing laid out again.
 // Fixed in the reader (a crowded player leaves the band at once); this case's churn pass now waits for the page to rest.
 // Mutants on reader.src.js, each rebuilt and served, both widths x5: style()'s equality guard gone (a write on every layout
-// call) red 10 of 10. PARTIAL KILL, the fix reverted (dev's read): red at 390 in 15 of 20 runs, not every run, because when the
-// fade ends before the settle's last layout pass, that pass corrects the band and dev's build is green too (without the rest
-// wait, 5 of 20). NON-KILL at 1366: the fix reverted is never red there (0 of 10).
+// call) red 10 of 10. PARTIAL KILL, the fix reverted (dev's read; kept as index-crowd-late in
+// tests/artifacts/article_sections_mutants.mjs): red at 390 in 15 of 20 runs, not every run, because when the fade ends before
+// the settle's last layout pass, that pass corrects the band and dev's build is green too (without the rest wait, 5 of 20).
+// NON-KILL at 1366: the fix reverted is never red there (0 of 10).
 const PATH = '/Transitions/Knee-Slice-Pass/Attacker'
 const READY = '[data-reader][data-reader-ready="true"]'
 // D-338 retired Focus (its reading* overrides are no longer read). QUIET seeds the same closed
