@@ -165,9 +165,14 @@ test("ON, signed out: 90 new pages for a connection, then the article is held ba
     "the wall carries the connection's count and limit (WALLEV1)");
   assert.equal(over.body.match(/data-allowance-wall/g).length, 1, "one wall");
   assert.match(over.body, /New pages open again on 1 /);
+  // WALL2: the wall ends with the self-host line, a plain link in a new tab, and it is the wall's last child
+  assert.match(over.body, /<p class="ng-wall-host"><a href="https:\/\/github\.com\/diogoseca\/bjjgraph" target="_blank" rel="noopener" data-wall-host="">Or host your own copy of this site<\/a><\/p><\/section>/,
+    "the self-host line at the wall's foot (WALL2)");
+  assert.equal(over.body.match(/data-wall-host/g).length, 1, "one self-host line");
   const again = await hit(mw, page(1), { env, link });
   assert.equal(again.verdict.state, "counted");
   assert.ok(again.body.includes("HELD-BODY with $& and $1 in it.") && again.body.includes("HELD-TOC-LINE"), "whole, its text untouched by the rewrite");
+  assert.ok(!again.body.includes("data-wall-host"), "a whole page carries no self-host line");
   assert.equal(again.res.headers.get("link"), link, "a whole page keeps its links");
   assert.equal(again.res.headers.get("cache-control"), "private, max-age=300");
   for (const h of ["etag", "content-length"]) assert.equal(again.res.headers.get(h), null, `${h} described the old body`);

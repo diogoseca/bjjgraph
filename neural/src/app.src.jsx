@@ -1110,8 +1110,10 @@ class Component extends DCLogic {
   }
   // A Practice card's look, on the SIDE it asks about: a deck key names both halves of a position to one hub (`nodeForKey`),
   // and "Open Guard|Bottom" lit and named the top half (the first frames, 1 Dec); `_seatMember`, as the cloze's look does.
-  // One answer for the card's opener and the hover's way back to the card (`ngHoverLook`)
-  _cardLook(k) { const i = this.nodeForKey(k); if (i >= 0) this._lookAt(this._seatMember(i, k.endsWith("|Bottom") ? "bottom" : "top"), 1); }
+  // One answer for the card's opener and the hover's way back to the card (`ngHoverLook`), and, since RINGS1, for the one place
+  // Master the game rings (`_sessionRings`): the card's place is this orb wherever it is named, lit or ringed. -1: no node
+  _cardNode(k) { const i = k ? this.nodeForKey(k) : -1; return i >= 0 ? this._seatMember(i, k.endsWith("|Bottom") ? "bottom" : "top") : -1; }
+  _cardLook(k) { const i = this._cardNode(k); if (i >= 0) this._lookAt(i, 1); }
   // THE PLACE "SHOW ON THE MAP" SHOWED, NAMED ON THE MAP the way a node under the pointer is (`draw()`'s hover label reads this
   // when nothing is under the pointer). No lifters of its own to forget (§6.5): it lasts exactly as long as what it rides,
   // the look's hold on a phone (`_lookAutoPaused`: however long the player looks) and the camera's lease ON THIS FLIGHT
@@ -8388,7 +8390,7 @@ class Component extends DCLogic {
       jump.textContent = key.replace("|", " · ");
       jump.onclick = () => { s.moved = true; row.open(); this._scrollFocusedDeck(); }; s.queue.appendChild(jump);
     }
-    this._sessionNodes = s.keys.map((k) => this.nodeForKey(k)).filter((i) => i >= 0 && this.rsAllowsIdx(i));   // camera + rings: never aim at an orb this ruleset does not draw
+    this._sessionNodes = s.keys.map((k) => this.nodeForKey(k)).filter((i) => i >= 0 && this.rsAllowsIdx(i));   // the session's places (it rings the open card's alone, RINGS1: `_sessionRings`): never an orb this ruleset does not draw
     if (s.keys.length) s.rows.querySelector("[data-session-empty]")?.remove();
   }
 
@@ -15202,7 +15204,7 @@ class Component extends DCLogic {
    *    already (`clearEngagement`). NOT STOPPED, named: a sound already playing (≤2.5 s). The sound module has no stop for
    *    one cue; its only stop (`NGSound.stop`) closes the audio context, and its unlock is once, so the app would go silent.
    *  · THE RINGS OF A SESSION THE DRAWER DOES NOT SHOW (F9). `_sessionNodes` rings and names a drawer session's places (a
-   *    "Suggested for you" bucket, Practice, a lesson, a list's drill). Esc shuts the drawer first and keeps `_session`,
+   *    bucket, a lesson, a list's drill; Master the game only its open card's, RINGS1: `_sessionRings`). Esc shuts the drawer first and keeps `_session`,
    *    which every way back in retires (`_exitStudyTo`, `openMasterAt`), so with the drawer shut its rings are a mark of
    *    nothing open: they go. With the drawer showing it (a computer, beside a drawer that keeps: Master the game, U258 a,
    *    `_keepDrawer`; beside any other, since UXLAB #25, U259 a and M2, the first press only closes the drawer and this runs
@@ -17188,8 +17190,9 @@ class Component extends DCLogic {
     this._legendAt ||= this.now;   // the first frame's time (a 0 is taken again: one frame later)
     const gone = !this._within(this._legendAt, 3);
     if (leg) { leg.toggleAttribute("data-gone", gone); leg.toggleAttribute("data-away", !alone); leg.parentElement.style.bottom = (cue.height ? this.H - cue.top + 12 : 30) + "px"; }
-    // OFF1: a study has no Win %, so the bar is away for the whole study
-    const away = !!this._studyRoll || !alone && !!this._reader?.barUnder;
+    // OFF1: a study has no Win %, so the bar is away for the whole study. WINPRAC (WINBAR2's part 1, 2026-12-17): and wherever
+    // `_winbarShown`, the bar's one answer, says no: practice on screen, the drawer open, and the roll's own term (WINBAR1, as it was)
+    const away = !!this._studyRoll || !this._winbarShown(alone);
     if (bar) {
       bar.toggleAttribute("data-away", away);
       // THE BAR FADES BESIDE A PAGE (WINFADE, owner, 2026-12-15, before the release: "remove the win lose bar, it should fade out
@@ -20637,6 +20640,30 @@ class Component extends DCLogic {
       const r = el.getBoundingClientRect();
       return r.width > 0 && r.height > 0 && r.bottom > 0 && r.top < H && getComputedStyle(el).visibility !== "hidden";
     });
+  }
+  /** WHERE THE WIN BAR MAY SHOW (WINPRAC, the orchestrator's brief WINBAR2, part 1, 2026-12-17). The owner: "the win/lose shouldnt
+   *  be shown when we're solving the daily practice / cards or wtv, it should only show when freely exploring and sidepanel is
+   *  closed, no article visible nor even that 'show article' shows cos none is selected". Measured on v1.404.0, his rule as said
+   *  leaves no state of a roll with the bar (a landing always has a section of its page on screen, and the article stays through
+   *  each move), and the states it keeps (the opening, free roam, a phone's "Show on the map") have no Win % in it; so the roll's
+   *  part waits for his answer, and part 1 ships the rest. (The code says WINPRAC: WINBAR2 is U137 a's name, legend-search.spec.ts.)
+   *  THE BAR'S ONE ANSWER (§6.5), asked only by the legend's writer (`updateUiShift`, beside OFF1's own term) on every frame and on
+   *  every change of the drawer, the layers and the size. Read from the screen on every call: no latch, so no lifter. Away when:
+   *   DRAWER    the drawer is open, whatever it shows: its list, Master the game, a card, a cloze, a checkpoint, a deck, a list's
+   *             drill, the search (`deckShown`). Every practice but one is in it, at both sizes; so is "Show article", a computer's
+   *             practice card's pill, which shows nowhere else.
+   *   LOOK      a cloze's look: the one practice with the drawer shut on it (`_czLookOn`, a phone's). A session kept behind a shut
+   *             drawer is not on screen, and does not count.
+   *   ROLL      THE ROLL'S TERM, as it was (WINBAR1, 11 Nov): a page up puts the bar away only where it falls under the reader's
+   *             column (`barUnder`); beside a page WINFADE fades it 3 s after its value (updateUiShift); the map alone keeps it. PART 2
+   *             IS THIS LINE, by his answer: a) retire the bar: `false`; b) a roll as today: as it stands; c) his rule as said:
+   *             `alone` (and free roam keeping the last Win %, which `_bareMap` clears today).
+   *  The drawer shut onto a page is the bar back from away, one of WINFADE's named lifters: its 3 s start again there (measured at
+   *  1440, Master the game shut onto the roll's landing: shown, then faded 3.5 s on).
+   *  Pinned by e2e/journeys/winbar-states.spec.ts, one test per state, at 1440x900 and 390x631. */
+  _winbarShown(alone = this._mapAlone()) {
+    const roll = alone || !this._reader?.barUnder;   // THE ROLL'S TERM (part 2): a) false · b) as it stands · c) alone
+    return !this.deckShown && !this._czLookOn() && roll;
   }
   /** WHICH PERSPECTIVE THIS CARD SPEAKS FROM — one seam, because two callers ask it (v1.173.0).
    *  The film picks its reel with it and the automatic article picks its guide; when
@@ -24598,8 +24625,40 @@ class Component extends DCLogic {
     if (n.idx === this.focusIdx && !this.pulse) worn = Math.max(worn, 1.28);
     if (this.optionIdxs && this.optionIdxs.indexOf(n.idx) >= 0) worn = Math.max(worn, 2.4);
     if (this._focusIdxSet && this._focusIdxSet.has(n.idx)) worn = Math.max(worn, 2.7);
-    if (this._sessionNodes && this._sessionNodes.indexOf(n.idx) >= 0) worn = Math.max(worn, 3);
+    // the session's ring this frame DREW (`_lastSessionRings.drawn`, RINGS1): a lit place wears none, so its name keeps no 3x
+    // berth for a ring that is not there (the first cut read `set`, and map-cloze-place's K9 saw the lit place's name move)
+    const S = this._lastSessionRings;
+    if (S && S.drawn.indexOf(n.idx) >= 0) worn = Math.max(worn, 3);
     return rr * nodeK * worn * scale;
+  }
+  /**
+   * WHAT A SESSION RINGS (RINGS1, v1.404.1). The owner, 17 Dec 2026, on a frame of a "Guess the moves" card at Side Control
+   * Bottom with six other places ringed around it: "what are these other techniques that show this aureola? I assumed it'd be
+   * just side control and the 2 moves out of side control bot no? why not? ... fix". They were `_sessionNodes`: every place of
+   * every card in the day's session, ringed together, each on the half `nodeForKey` registers first (the top one, for a
+   * "|Bottom" card too).
+   * `_sessionNodes` stays what it was, the session's places, with every lifter it had (F9, `_bareMap`, each way out), and a
+   * session that shows a SET on purpose still rings it whole: a bucket (`openSession`, a System's), a lesson studied from the
+   * Path (`openLessonStudy`), a list's drill (`openListSession`). MASTER THE GAME (`s.practice`: its plan, "Everything owed",
+   * a lesson or a free review taken into it) rings ONE place: the open card's, the orb its look names and its cloze holds
+   * (`_cardNode`, on the card's side), and only while that card is on screen: the drawer showing the page (`_sessionInline`:
+   * no checkpoint and no deck over it), not the list, a card open (a cloze, `s.czOpen`, or the deck row the opener opened,
+   * `_openMini`), and no end card painted (`s.completion`: the session's end); or a phone's look at its cloze (`_czLookOn`).
+   * Between cards, at the checkpoint and at the end, none. Before Show a cloze's place is ringed alone (its hidden moves never:
+   * L2); after Show it is lit, and the light draws the place and its moves (its ring is not drawn while lit, L2b S2 (c)).
+   * A session whose `_sessionNodes` is empty rings nothing, as before (a day of moves only, no deck: its cloze's place is named,
+   * and lit after Show, unringed; map-cloze-place's K9 turns the rings off that way to compare frames).
+   * DERIVED EVERY FRAME (`draw()`, once: `_lastSessionRings`), so a card change, ‹ ›, the list or the end has no lifter to
+   * forget (§6.5): the previous card's place goes as the next opens. The session's weight (`worn`, `_nodeHalfW`) is the ring
+   * the frame drew, so the other places carry none. Never a node this ruleset does not draw (`rsAllowsIdx`, as `_czAt` asks).
+   */
+  _sessionRings() {
+    const all = this._sessionNodes, s = this._session;
+    if (!all || !all.length) return null;   // (none: its lifters' null, F9, or a session of no places, as before RINGS1)
+    if (!s || !s.practice) return all;
+    if (s.list || !(this._sessionInline() || this._czLookOn()) || (s.completion && s.completion.querySelector("[data-session-complete]"))) return null;
+    const m = this._openMini, i = s.czOpen != null ? this._cardNode(s.czOpen) : m && m.rid === "s" + s.idx && m.el.isConnected ? this._cardNode(s.keys[s.idx]) : -1;
+    return i >= 0 && this.rsAllowsIdx(i) ? [i] : null;
   }
   // THE WIDTH OF THE WIDEST ROW THE GRAPH IS ABOUT TO DRAW, in px, measured with that row's
   // actual font. Cached per node + headline size, because the follow-cam calls `rollCamTarget`
@@ -26699,12 +26758,17 @@ class Component extends DCLogic {
     // ring at 7.5x. Seen on screen: the owner's "bigger, wider circle" around every card in the
     // hand, not just under the node you stand on. At overview (nodeK = 1) nothing moves — these
     // are the authored proportions, now honoured at every camera.
-    // session highlight rings (from "Suggested for you" etc.)
-    if (this._sessionNodes && this._sessionNodes.length) {
+    // session highlight rings (a bucket's, a lesson's, a list's drill; in Master the game the open card's place alone, RINGS1).
+    // PUBLISHED (RINGS1): `_lastSessionRings`, what this frame's session rings (`set`) and which of them it drew (`drawn`: not
+    // the lit place; what `_nodeHalfW` weighs), null when none, so a spec reads the draw's own set
+    const ringSet = this._sessionRings();
+    this._lastSessionRings = ringSet ? { set: ringSet, drawn: [] } : null;
+    if (ringSet) {
       // (L2b S2, the ruling (c) point 2: the lit place wears no pulsing ring while the light is on: it would pulse in its hole)
       const pulse = 0.5 + 0.5 * Math.sin(this._amb() * 2.6), litN = this._lightOf();
-      for (const k of this._sessionNodes) {
+      for (const k of ringSet) {
         const n = this.nodes[k]; if (!n || (litN && (k === litN.idx || k === litN.pi))) continue;
+        this._lastSessionRings.drawn.push(k);
         ctx.strokeStyle = this.rgba(this._mapColor(n), (0.45 + 0.4 * pulse) * A);
         ctx.lineWidth = 2 / scale;
         ctx.beginPath(); ctx.arc(n.x, LY(n), n.r * nodeK * 3, 0, 6.2832); ctx.stroke();

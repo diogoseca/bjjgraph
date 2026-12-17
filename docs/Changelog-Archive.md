@@ -27820,6 +27820,164 @@ account's verdicts, and the held real pages' scripts.
 
 **Payload.** Deferred 591,990 → 593,022 B (+1,032, all of it `reader.js`, 52,732 → 53,764 B), the ceiling to exact measured use in its own commits; 6,978 B remain of the owner's 600,000. The eager bundle does not move (`neural.js` is dev's but its version); eager gzip 398,769 B.
 
+## v1.404.1 — In Master the game the map rings only the open card's place (RINGS1; the owner, 17 Dec 2026)
+
+**The fault.** The owner, on a frame of a "Guess the moves" card at Side Control Bottom with six other places ringed around it:
+"what are these other techniques that show this aureola? I assumed it'd be just side control and the 2 moves out of side control
+bot no? why not? ... fix". The rings were `_sessionNodes`: `_practiceRows` fills it with the node of every deck in the day's
+session, and `draw()` rang each one (three times the orb, pulsing, with a faint fill), so a card at one place wore the rings of
+every other place of the day, techniques included, each on the half `nodeForKey` registers first (the top one, for a "|Bottom"
+card too). Measured on dev v1.404.0 at 1440x900, a cloze open at Mount, bottom: three rings (Mount's top half, Kesa Gatame's,
+3-4 Mount's) and none on the card's own half. A session that held the deck of a move the cloze hides rang that move's orb before
+Show, which law L2 forbids (a hidden move is never named, marked or singled out).
+
+**The change (app.src.jsx).** `_sessionRings()`, read once a frame by `draw()`, says what a session rings. `_sessionNodes` stays
+the session's places with every lifter it had (F9, `_bareMap`, each way out), and a session that shows a SET on purpose rings it
+whole as before. MASTER THE GAME rings ONE place, the open card's: the orb its look names and its cloze holds (`_cardNode`, on the
+card's side, shared with `_cardLook`), and only while that card is on screen: the drawer showing the page (`_sessionInline`: no
+checkpoint and no deck over it), not the list, a card open (a cloze, or the deck row its opener opened), no end card painted; or a
+phone's look at its cloze. Between cards, on the list, at the checkpoint and at the session's end: none; and, as before, none for a
+session of no places (an empty `_sessionNodes`: a day of moves only, whose cloze's place is named, and lit after Show, unringed;
+the first cut rang it, which turned map-cloze-place's K9 red, since K9 empties the list to draw a frame without the session's
+rings, so the rule went back to dev's on that edge rather than K9 being changed). Before Show a cloze's place
+is ringed alone; after Show it is lit, and the light draws it and its moves (its ring is not drawn while lit, L2b S2 (c), as
+before). The frame publishes `_lastSessionRings` ({set, drawn}: what the session rings and weighs; which of them it stroked), and
+the session's weight in `_nodeHalfW` (the x3 width a name keeps clear of) reads `drawn`, so the other places carry none and a lit
+place none either (the first cut read `set`: the lit place's name kept a berth for a ring not drawn and moved, 225 in K9's frame
+difference, so a name now clears what a node wears that frame). Derived
+every frame, so a card change, the list or the end has no lifter to forget (§6.5). No stored data.
+
+**Which sessions changed.** Changed: Master the game (its plan, "Everything owed", a lesson or a free review taken into it;
+"Suggested for you" opens it too). Unchanged: a bucket opened by `openSession` (a System's study), a lesson studied from the Path
+outside Master the game (`openLessonStudy`), a list's drill (`openListSession`).
+
+**The camera, checked.** At a card change nothing frames the session in Master the game: a deck's card frames its place at
+select's framing (`_cardLook` → `_lookAt`, its one owner; pinned by practice-drawer PD2), a cloze frames its place and its moves
+(`ngClozeMap`, L2b S2 ruling (d), and S3 for a phone's look; pinned by map-cloze-place and map-cloze-look). Only a bucket's and a
+list's drill's openings frame a whole set (`frameNodes`), unchanged. The brief's "(and its moves once shown)" would have undone
+ruling (d), which frames a cloze's hidden moves' orbs at its opening (nothing names, rings or marks them there on a computer); the
+orchestrator ruled to keep it (17 Dec).
+
+**Pinned.** e2e/journeys/practice-rings.spec.ts (new), at 1440x900 (a real mouse) and 390x631 (a measured touch), read from the
+frame's published set: a session of several places holding the deck of a move the open cloze hides; before Show the cloze's place
+alone, on the card's side, its ring drawn; at 1440 the other places carry no session weight and are not named; a phone's look
+before Show (the place lit, its ring not drawn, still the one); after Show the place alone (lit at 1440, its ring not drawn); each
+card in turn as › walks on, its place alone and the previous card's gone; the list, nothing; a list's drill still rings its whole
+list. practice-page P1-F and practice-drawer PD2 now read the frame's set ("…and only it"); P1-C adds "the session's end rings
+nothing", the last card still open above the end card. Not pinned: the checkpoint (it ends `_sessionInline`).
+
+**The survey** (`grep -rniE "session('s)? rings?|sessionRing|ringed|queue's rings|_sessionNodes" e2e tests`, 50 lines, every one
+read): practice-page (P1-F, now the frame's set), practice-drawer (PD2, the same), map-cloze-place (K9 swaps `_sessionNodes` to
+compare frames with the place lit: still true, the lit place is the session's one ring and it is not drawn), esc-leaves-roll (F9's
+three tests, the lifters of `_sessionNodes`: unchanged), map-sleeps (seven wakers set `_sessionNodes` with no session open, which
+still rings it), graph-naming (clears it for a clean frame), and tests/artifacts/ladder_p1_fix_mutants.json (S5-no-rings, a record
+of an old mutant on the `_practiceRows` line, which is unchanged; P1-F keeps its message's prefix).
+
+**Mutants**, each built into the bundle alone; every one red:
+
+| mutant | red at |
+|---|---|
+| R1 every session place ringed in Master the game too (the old rule) | practice-rings at both sizes, "before Show: the cloze's place alone"; P1-F and PD2, "…and only it" |
+| R2 the previous card's place left ringed | practice-rings at both sizes, "<card>: its place alone" |
+| R3 the cloze's hidden moves ringed before Show | practice-rings at both sizes, "before Show: the cloze's place alone" |
+| R4 the ring on the half `nodeForKey` registers | practice-rings at both sizes, "before Show: the cloze's place alone" |
+| R5 the other places keep the session's weight (`_nodeHalfW` reading `_sessionNodes`) | practice-rings at 1440, "the other places carry no session weight" |
+| R6 the end card does not end it | P1-C at both sizes, "the session's end rings nothing" |
+
+**Bytes.** Eager gzip on clean app dirs: 398,769 B (dev v1.404.0) -> 399,002 B, **+233 B**, 998 B under the 400,000 B action
+line, +1,319 B since the baseline (cap 5,000). Eager raw 1,523,692 -> 1,524,237 B. Deferred unchanged, 593,022 B of 593,022 B.
+
+**Runs, local and proportionate**, all on the final code: practice-rings 4 of 4; the four cloze map specs whole
+(map-cloze-place, map-cloze-look, map-row-way, master-cloze) with it, 47 of 47; practice-page, practice-drawer and belt-avatar
+whole, 56 of 56; esc-leaves-roll's three F9 tests, 4 of 4 (their two computer-only tests skip at 390, as before); map-sleeps'
+seven ring wakers, 7 of 7; the mutants above. The first cut turned map-cloze-place's K9 red twice (the empty session it rang,
+then the lit place's name moved by the weight read from `set`); both are the rule's edges named in The change. Based on dev
+v1.404.0 (ba131c470); the app rows re-seeded last. CI runs the whole suite.
+
+## v1.404.2 — The win bar is away in every practice state and whenever the drawer is open; a roll keeps it as before (WINPRAC: WINBAR2's part 1, the orchestrator's brief, 17 Dec 2026)
+
+**The owner's note.** "the win/lose shouldnt be shown when we're solving the daily practice / cards or wtv, it should only
+show when freely exploring and sidepanel is closed, no article visible nor even that 'show article' shows cos none is
+selected". Before building it, the brief asked for the states in which a roll meets all four of its conditions.
+
+**Measured on dev v1.404.0, his rule as said keeps the bar in no state of a roll.** A landing always has a section of its page
+on screen, and the article stays through each move: 0 frames of the map alone in 250 at 1440x900, or in 249 at 390x631. The
+bar would show only in the opening before its first landing, in free roam, and in a phone's "Show on the map", and none of
+them has a Win % in it. The opening has no number yet, and free roam's close clears the number on purpose (ESC2-R2). The
+orchestrator split the rule. Part 2, the roll, waits for his answer: a) retire the bar; b) keep it in a roll as today; c) his
+rule as said, plus the free map keeping the last Win %.
+
+**What ships (part 1).** One answer, `_winbarShown` (`neural/src/app.src.jsx`). Only the legend's writer (`updateUiShift`)
+asks it, beside OFF1's own term. It is read from the screen on every call, so it has no latch and nothing to lift. The bar is
+away when:
+- the drawer is open (`deckShown`), whatever it shows: its list, Master the game, a card, a cloze, a checkpoint, a deck, a
+  list's drill, or the search;
+- a cloze's look is on (`_czLookOn`, the one practice with the drawer shut on it);
+- the roll's own term says so, as before: WINBAR1's step aside under the reader's column. WINFADE's 3 s fade beside a page
+  is untouched, and the map alone keeps the bar.
+
+"Show article" is a computer's practice-card pill and shows only with the drawer open, so the drawer term covers it.
+
+Part 2 is the roll term's one line: a) `false`; b) as it stands; c) `alone`. Away is the existing `data-away` (.3s, then
+`visibility:hidden`): out of hit-testing and the accessibility tree.
+
+The drawer shut onto a page is the bar back from away, one of WINFADE's named lifters, so its 3 s start again there.
+"WINBAR2" is U137 a's name, so the code says WINPRAC.
+
+**Where a player reads the place's Win % in a roll with the bar away** (measured at Mount Top with real dossiers):
+- **The film's seat row** prints the same figure (90 and 90%), below the fold on arrival at both sizes (top 917 of 900 at
+  1440, 737 of 631 at 390).
+- **Each move card prints its own Win %**, the chance after that move. The first card, sorted by it, read 90. Of 18 cards,
+  7 are on screen at 1440 and 2 at 390.
+
+At 1440 the bar is not away in a roll under part 1; at 390 it already was (WINBAR1).
+
+**Proof.** `e2e/journeys/winbar-states.spec.ts` has one test per state at 1440x900 by mouse and 390x631 by touch: 29
+passed, and 1 skipped (a phone has no "Show article").
+- **Absent** means: away from the state's first read and 3.5 s on, hidden, out of the accessibility tree, and no press
+  reaches it. A sampler of the writer's every run counts none with the drawer open or a look on that left the bar shown.
+- **As today** means: the opening and free roam shown; a landing, its layers put away, a move, and a Principle fading at
+  1440 and away at 390; opponent Off away.
+- **The harness** (`tests/artifacts/neural_app_mutants.mjs`) has seven new WINPRAC rows, each red at its claim:
+  practice shown, the drawer term dropped, "Show article" exempted, an article in practice exempted, the look's term dropped, the roll's term set to the map alone (part 2 c), and set to true (no step aside). An article exempting the drawer term alone is an equivalent mutant at its state: the card's article stands under the bar at 1440, so the roll's term puts the bar away there too. It is recorded not killed; the row mutates both answers.
+- **Retargeted rows.** The five rows that mutated the column's term follow it into `_winbarShown`, with the same mutations:
+  bar-never-away, winbar-under-shown, winbar-away-everywhere and winbar-away-on-map-alone. With them, the three winbar-hidden-with-key rows and bar-away-sticks (whose target did not move) were replayed: 8 of 8 red at their claims. The four rows untouched by this change (bar-away-css-lost, the two reserve rows, winbar-paint-skips-away) were not replayed.
+- **Survey.** Every spec reading the bar ran on this build: 17 files, 268 passed and 4 skipped (legend-search, winbar-fold, map-sleeps, sidebar, land-layers, opponent-off, reader-fold, free-roam-article, esc-leaves-roll, roll-execution, choice-value, state-win, moves-mastery, submission-choices, game-value-live, article-grid, winbar-fade), plus the gallery's win-bar row (4 of 4). None of them changed.
+
+**Payload.** Eager gzip 398,769 → 398,799 B (+30), 1,201 B under the 400,000 action line. Deferred raw unchanged at
+593,022 B.
+
+## v1.405.0 — The edge's wall always shows in the reader, and both walls end with a quiet self-host line (WALL2, parts 1 and 4; the orchestrator's brief and ruling (a) on WALLEV1's finding 1, 17 Dec 2026)
+
+Both holds stay off (`NG_METER.on` false in `neural/src/meter.src.js`; the Pages variable `METER_HOLD` unset). No number of the allowance moves, nothing new is stored, no setting is added or rewritten.
+
+**The edge's wall always shows (ruling (a)).** The wall the edge serves is shown by the reader inside its "How it works" tile. A reader who had once closed that tile (`readerSection.overview` false) met a held page as an empty, zero-height tile while `neural_wall_shown` still counted it seen. The reader's `tile` now marks the tile that holds `[data-allowance-wall]` (`walled`): it is always shown, carries no ✕, and its index row reads open. One answer for a tile's look, `shown`, is read by the tile pass, the index row and the parts. The setting itself is never rewritten, so the same page served whole keeps the tile closed as the reader chose. With no ✕ on that tile, its hidden message cannot appear there either, so `section_toggle`, `section_undo` and `section_settings` can no longer happen: they were sent in v1.404.0 only (docs/SEO.md says so). The capability given up is closing the tile that holds the wall, by design.
+
+**The self-host line.** The owner, 17 Dec: "we may show an alternative way, like self-host, during the paywall. That's not a CTA, that's not even a secondary CTA ... a link, some link text, underlined or something subtle." Both walls end with one muted underlined 13px text link, "Or host your own copy of this site" (the orchestrator approved the wording from the frames), to the repository's page in a new tab: the app's wall (`hostLine` in `wallUp`) and the edge's (`HOST_LINE` in `wallFor`), which cannot import the app's constant, so `tests/meter.test.mjs` 9 pins `WALL_HOST` equal to `NG_WALL_HOST`. Its press is `neural_wall_action` with `action: "self_host"` (`NG_WALL_ACTIONS.host`), never also `link`.
+
+**Tests.** `e2e/journeys/wall-events.spec.ts`, now five: every control on the app's wall is a named one (Keep playing, the self-host line, a link), each pressed by mouse once; the edge's wall's tile has no ✕, and every control on it is a named one, on two held pages; beside the wall, another tile's ✕ and Undo send nothing while the wall's self-host line sends one; and the new fifth: with How it works closed, a held page shows the wall laid out in that tile, its index row open, the setting still false, and the same page served whole (the hold off, same session) keeps the tile closed. The self-host line is checked for its address, its new tab, its place at the foot and its look (underlined, 13px, the muted grey). Units: the action's name, the two lines equal, the edge's wall ending with the line and a whole page carrying none.
+
+**Mutants: 14 of 14 red** (one edit each, the file restored from git and compared; app mutants rebuilt and served the bundle; a clean control and the neighbouring reader specs, 136 tests, green first):
+
+| | mutant | red at |
+|---|---|---|
+| A01 | the wall's tile keeps its ✕ | page, beside the wall, How it works closed |
+| A02 | the tile shown by its setting alone | How it works closed |
+| A03 | the wall never found in its tile | page, beside the wall, How it works closed |
+| A04 | the setting rewritten when the wall shows | How it works closed |
+| A05 | the self-host line sent as `link` | app, page, beside the wall |
+| A06 | the self-host line sent as both | app, page, beside the wall |
+| A07 | the app's wall without the line | app |
+| A08 | the app's line in the same tab | app |
+| T05 | the action renamed | app, page, beside the wall; meter 9 |
+| T06 | the edge's line differs from the app's | meter 9 |
+| E03 | the edge's wall without the line | page, beside the wall; the edge's held-page unit |
+| E04 | the edge's line in the same tab | page, beside the wall; the edge's held-page unit |
+| C01 | the line not underlined | app, page, beside the wall |
+| C02 | the line not muted | app, page, beside the wall |
+
+**Payload.** Deferred 593,022 → 593,429 B (+407: `reader.js` and `reading.css`), the ceiling to exact measured use in its own commit; 6,571 B remain of the owner's 600,000. The eager bundle does not move; eager gzip 398,769 B.
+
 ## v1.408.0 — A plan state on the account, set by a signed webhook, switched off (WALL3S; the orchestrator's brief, 17 Dec 2026)
 
 **What ships.** The server side only, and nothing of it runs: every new endpoint returns `context.next()` itself unless the Pages variable `PLAN_ON` is `on`, before it reads the method, a header or the body, so `/api/plan/*` answers as it did before (the static 404, 405 to a POST). No database change is applied by this commit; `supabase/plan_v1.sql` is applied by hand in the SQL Editor, and nothing reads its tables until a later step.
