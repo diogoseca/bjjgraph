@@ -28005,3 +28005,34 @@ Both holds stay off (`NG_METER.on` false in `neural/src/meter.src.js`; the Pages
 **Mutants.** 69, each killed by the test that names its rule; one more, removing the ceiling on portal sessions per Settings answer (a limit on provider calls, not a rule a player meets), survives by design and is named as a non-kill in `plan_functions.test.mjs`'s header. On the handlers: the switch; the signature, its tolerance, rotation and body cap; a database failure answering 200; the refund's cancel, its 500, the retries of cancels still owed by a delivery and by Settings, their results stored, Settings retrying another account's, and the environment's list never rotating; the binding proof never compared, or not naming the environment or the account; "check again" without the stored customers, without the address, applying a plan not proven for the caller, counting what it sent rather than what is filed, failing whole on one provider error, answering 502 when nothing failed, listing past its ceiling, or never saying it is partial; the portal for one customer record of several; a body naming a subscription; the log carrying the body; a missing setting; untrimmed settings; `PADDLE_ENV` by membership; an anonymous session; an own 404 while off; no-store; two running plans acted on as one. On the SQL: a repeat; the ledger keyed on the id alone; order; a refund winning, arriving early, or partial; past_due's first failure; sandbox; the account moving; a stale event that proves an account binding nothing, applying its own data, moving a bound row, or binding without a grant, and one that proves nothing labelled as a binding; the ledger's outcome list not stated again over an earlier head, its earlier name kept, or never compared with the writer's; the environment crossing; custom data read again; an older writer left in place, or another overload accepted; running groups not limited to the account; a cancel named after `canceled`; owed cancels' status, order and environment; a refunded subscription counted as running; a scheduled cancel; grant_early's address filter; an anonymous plan_status; service-role table access; an unknown status.
 
 **CI.** `ci-validate.yml`'s path filter gains `supabase/**`: the SQL files are inputs of three unit suites, and a PR touching only one ran none of them.
+
+## v1.408.4 — map-sleeps' `due` case opens its window at rest and reads the label's end off a sleeping map (FLAKY2; the orchestrator's brief, 17 Dec 2026)
+
+**The red.** `e2e/journeys/map-sleeps.spec.ts`, "due: the pointer's label goes half a second after it stopped, with no event", went red once in dev's own push run at v1.408.0 (shard 3). It failed at its count, "Expected: > 1, Received: 1", on a tree its PR run had passed byte for byte. The poll before it passed (the name went); the frame that took the name away was not counted as a `due` wake.
+
+**What drew the frame: the Win/Lose bar's fade (WINFADE).**
+- Beside a page, the bar fades 3 s after its last value (`_winAt`, asked through `_within`, so the fade is a `due` of its own). The fade starts a CSS transition, and a transition keeps the map live for 0.6 s ("css", `_cssT`).
+- This case rested the pointer straight after `handSettles`. It was the one window of the file that did not ask `barRests` first.
+- Logged on dev's bundle, 10 of 10 runs: the bar was still counting down at the rest. The rest came 1.70 to 1.75 s into the bar's count, and its fade was due 1.25 to 1.30 s after the rest. In those runs the map slept on the rest's third frame, and the label went on a `due` wake at +510 to +524 ms.
+- On a slower runner the rest comes later in the bar's count, so the fade's frame and its 0.6 s of "css" frames fall across the label's half second. The label then goes on time, on a "css" frame that no deadline asked for.
+  - If the fade's own `due` came before the count was read, the count did not move: that red.
+  - If it came after, the case passed, though the bar's deadline, not the label's, had woken the map.
+- In CI's red run `handSettles` returned at its minimum (1,001 ms), and the count stood at 1 before the rest: a `due` had already woken the map.
+
+**Red on demand.** Forced by hand: the bar shown again (a new value, `_winVer`, its lifter), its 3 s spent, so it fades on the rest's first frame. The stock case went red 4 of 4 at the count, and the label went about 0.51 s after the rest on "css" frames.
+
+**The class: test timing.** The spec's "no event from here on" is not true beside a counting bar. The app's rule holds: a map asleep at a deadline wakes for it, and a map awake draws the change on its running frame (`_before`, `_within`). The label went on time in every run.
+
+**The fix, in the spec, on signals the app owns:**
+- the window opens as every other window of the file does (`barRests`, then `asleep`);
+- the map must be asleep with the name still up, so from there only a deadline can draw its end;
+- between that sleep and the name gone, only `due` may have woken the map.
+
+A competing wake is now a named red (the premise, or the wakers that grew), never a count that passes or fails by chance. No app code changed; the bundle and the payload are unchanged.
+
+**Proof.** The red on demand before the fix (4 of 4 at the count). After the fix, 50 plain runs of the case at --workers=1, retries off: 50 of 50. Mutants, each built alone into the served bundle after a green control (3 of 3):
+- M10h, the label's half second without its deadline (`_within` replaced by the bare subtraction): red 3 of 3 at "the name goes".
+- M10, no timer for any deadline: red 3 of 3 at `barRests`. The bar's fade is a deadline too, so the window never opens.
+- The forced fade, re-run against the fixed case: red 3 of 3 at "the map sleeps with the name still up".
+
+None was left unkilled; the spec's header records all of it. Payload unchanged: eager gzip 399,040 B, deferred 593,429 B.
