@@ -406,13 +406,14 @@ test("WALL2 round 1: a Film Study section this code cannot read to its end is ne
 // (22023 -> 400); an account deleted under a still-valid token (23503 -> 409); and the gateway's own failures.
 const RPC = "https://db.test/rest/v1/rpc/open_page";
 const pgError = (code, message, status) => json({ code, details: null, hint: null, message }, status);
-test("signed in: the database decides; 401/403 are a visitor; 'not a counted page' is served uncounted; anything else fails open and is noted", async () => {
+test("signed in: the database decides; 401/403 are a visitor; 'not a counted page' is served uncounted; anything else is judged as a plain visit and noted", async () => {
   const answers = {
     over: json({ state: "over", used: 100, limit: 100, renews: "2027-01-01" }),
     401: pgError("42501", "open_page: sign in first", 401), 403: pgError("42501", "permission denied for function open_page", 403),
     notPage: pgError("22023", "open_page: not a counted page", 400), bad400: pgError("PGRST102", "Empty or invalid json", 400),
     409: pgError("23503", "insert or update on table \"page_allowance\" violates foreign key constraint", 409),
     500: json({ message: "upstream" }, 500), garbage: () => new Response("{not json", { status: 200 }),
+    counted: json({ state: "counted", used: 7, limit: 100 }),
   };
   let mode = "over";
   const f = stubFetch({ [RPC]: (url, init) => answers[mode](url, init) });
@@ -434,17 +435,23 @@ test("signed in: the database decides; 401/403 are a visitor; 'not a counted pag
     const r = await hit(mw, page(Number(m)), { env, headers: { authorization: "Bearer tok" } });
     assert.deepEqual([r.verdict.state, r.verdict.scope], ["open", "network"], m + ": a visitor, counted on the network");
   }
+  mode = "counted";
+  const had = await hit(mw, page(9), { env, headers: { authorization: "Bearer tok" } });
+  assert.deepEqual([had.verdict.state, had.verdict.scope, had.verdict.used, had.verdict.limit], ["counted", "account", "7", "100"], "a page the account holds already: its numbers");
+  assert.ok(had.body.includes("HELD-BODY"), "whole");
   mode = "notPage";
   const calls = env.METER_DB.calls.length;
   const np = await hit(mw, page(5), { env, headers: { authorization: "Bearer tok" } });
   assert.deepEqual([np.verdict.state, np.verdict.scope, np.verdict.reason], ["free", "account", "not-a-counted-page"]);
   assert.ok(np.body.includes("HELD-BODY"));
   assert.equal(env.METER_DB.calls.filter((c, i) => i >= calls && /reads_/.test(c)).length, 0, "counted nowhere");
-  for (const [m, reason] of [["bad400", "account-400"], ["409", "account-409"], ["500", "account-500"], ["garbage", "account-answer"]]) {
+  // WALLFIX: an answer that is not a verdict, 401, 403 or 22023 no longer serves the page whole on the token's word: the request
+  // is judged as a plain visit (here a connection with room: counted on it), its reason noted
+  for (const [i, [m, reason]] of [["bad400", "account-400"], ["409", "account-409"], ["500", "account-500"], ["garbage", "account-answer"]].entries()) {
     mode = m;
-    const r = await hit(mw, page(6), { env, headers: { authorization: "Bearer tok" } });
-    assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.reason], ["unknown", "account", reason], m);
-    assert.ok(r.body.includes("HELD-BODY"), m + ": fail open");
+    const r = await hit(mw, page(60 + i), { env, headers: { authorization: "Bearer tok" } });
+    assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.reason], ["open", "network", undefined], m + ": a plain visit");
+    assert.ok(r.body.includes("HELD-BODY"), m + ": whole, as a plain visit to a connection with room is");
   }
   assert.deepEqual(notes(env.METER_DB), { "not-a-counted-page": 1, "account-400": 1, "account-409": 1, "account-500": 1, "account-answer": 1 });
   const nav = await hit(mw, page(7), { env, headers: { authorization: "Bearer tok", "sec-fetch-mode": "navigate" } });
@@ -454,7 +461,7 @@ test("signed in: the database decides; 401/403 are a visitor; 'not a counted pag
   assert.equal(notes(env.METER_DB)["account-config"], 1);
 });
 
-test("signed in: a database that does not answer in 800 ms: the page is served whole at the bound and noted; the call goes on, kept", { timeout: 5000 }, async (t) => {
+test("signed in: a database that does not answer in 800 ms: at the bound the request is judged as a plain visit, the timeout noted, the call ended", { timeout: 5000 }, async (t) => {
   t.mock.timers.reset();   // a bound is this test's subject: the real clock (FLAKE1, the hook above)
   // this stub answers only by honouring the abort: without the signal the request never ends
   const hang = stubFetch({ [RPC]: (url, init) => new Promise((_, no) => init.signal?.addEventListener("abort", () => no(init.signal.reason))) });
@@ -464,10 +471,10 @@ test("signed in: a database that does not answer in 800 ms: the page is served w
   const took = Date.now() - t0;
   assert.ok(took >= 700 && took < 2000, `served whole after ${took} ms`);
   const call = hang.calls.at(-1).init.signal;
-  assert.ok(call && !call.aborted, "the call is not aborted at the bound: its late count is kept (its own abort comes at 25 s)");
-  assert.equal(kept.length, 2, "the late call and the note, handed to the platform");
-  await kept[1];   // the note; the late call itself never settles here
-  assert.deepEqual([r.verdict.state, r.verdict.reason], ["unknown", "account-timeout"]);
+  // WALLFIX: no late count: the account is not charged for a page the connection judged
+  assert.ok(call?.aborted, "the call is ended at the bound");
+  await Promise.all(kept);
+  assert.deepEqual([r.verdict.state, r.verdict.scope], ["open", "network"], "judged as a plain visit: a connection with room counts it");
   assert.ok(r.body.includes("HELD-BODY"));
   assert.equal(notes(env.METER_DB)["account-timeout"], 1);
 });
@@ -709,6 +716,10 @@ test("a slow store still admits the claim: served whole at the bound, the claim 
   assert.equal(inserts() - before, 1, "one insert: the late claim is the same claim, not a second one");
   assert.equal(db.calls.filter((c) => /^SELECT 1 AS x FROM free_/.test(c)).length, 2, "one key read each, and an admitted claim reads nothing after its insert");
   assert.equal(rowsOf(db), 0, "and it counted nothing");
+  // the same once more, settled by hit() itself, so the no-count property checks a late claim on time and late
+  nextRequest(db); db.latency = 400;
+  const late = await hit(mw, page(3), { env, headers: { "x-bjj-free": "landing", "sec-fetch-mode": "cors" } });
+  assert.deepEqual([late.verdict.state, late.verdict.scope, late.verdict.reason], ["unknown", "device", "store-timeout"]);
 });
 
 test("the production entry hands the platform's waitUntil through: a slow store's late count is kept and lands", { timeout: 10000 }, async (t) => {
@@ -798,7 +809,7 @@ test("a count kept past the month's end mints nothing and creates nothing once t
   assert.equal(notes(db)["late-count-failed"], 1);
 });
 
-test("a slow database still counts the signed-in reader's page: served whole at its bound, the count lands afterwards, one call", { timeout: 10000 }, async (t) => {
+test("WALLFIX: a slow database charges the signed-in reader nothing: at its bound the page is judged as a plain visit, counted on the connection once, the call ended", { timeout: 10000 }, async (t) => {
   const acc = fakeAccounts(), env = ON({ SUPABASE_URL: "https://db.test", SUPABASE_ANON_KEY: "k" }), mw = makeAllowance({ fetch: acc.fetch });
   const signedIn = { authorization: "Bearer tok" };
   for (let i = 1; i <= 5; i++) assert.equal((await hit(mw, page(i), { env, headers: signedIn })).verdict.state, "open");
@@ -808,21 +819,21 @@ test("a slow database still counts the signed-in reader's page: served whole at 
   const calls = acc.calls, kept = [];
   const t0 = Date.now(), r = await hit(mw, page(6), { env, kept, headers: signedIn });
   const took = Date.now() - t0;
-  assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.reason], ["unknown", "account", "account-timeout"]);
+  assert.deepEqual([r.verdict.state, r.verdict.scope], ["open", "network"], "judged as a plain visit: counted on the connection");
   assert.ok(r.body.includes("HELD-BODY"), "served whole");
-  assert.ok(took >= 700 && took < 1400, `served at the database's bound, not after it (${took} ms)`);
-  assert.equal(acc.count(), 5, "not counted yet when the page went out");
+  assert.ok(took >= 700 && took < 1400, `judged at the database's bound, not after it (${took} ms)`);
   const settled = await finish(kept, acc, env.METER_DB);
   assert.ok(settled.every((s) => s.status === "fulfilled"), "nothing the request kept rejects");
-  assert.equal(acc.count(), 6, "the database counted the page after the response");
-  assert.equal(acc.calls - calls, 1, "one call: the late count is the same call, not a second one");
-  assert.equal(env.METER_DB.db.prepare("SELECT COUNT(*) AS n FROM sqlite_master WHERE name GLOB 'reads_*'").get().n, 0, "never counted on the network too");
+  await new Promise((ok) => realSetTimeout(ok, 1000));   // past the database's own answer: nothing lands late
+  assert.equal(acc.count(), 5, "nothing charged to the account, on time or late");
+  assert.equal(acc.calls - calls, 1, "one call");
+  assert.equal(rowsOf(env.METER_DB), 1, "counted on the connection, once");
   acc.ended = false; acc.latency = 0;
   const again = await hit(mw, page(6), { env, headers: signedIn });
-  assert.deepEqual([again.verdict.state, again.verdict.used], ["counted", "6"], "the page is this reader's from now on");
+  assert.deepEqual([again.verdict.state, again.verdict.scope, again.verdict.used], ["open", "account", "6"], "the database back: the account judges first again, and charges it now");
 });
 
-test("signed in, one call whichever way the database answers: on time nothing more is asked; a late failure is logged and noted, never thrown", { timeout: 10000 }, async (t) => {
+test("signed in, one call whichever way the database answers: on time nothing more is asked; late, the call is ended at the bound, nothing logged late, nothing thrown", { timeout: 10000 }, async (t) => {
   const acc = fakeAccounts(), env = ON({ SUPABASE_URL: "https://db.test", SUPABASE_ANON_KEY: "k" }), mw = makeAllowance({ fetch: acc.fetch });
   const signedIn = { authorization: "Bearer tok", "CF-Connecting-IP": "198.51.100.45" };
   let kept = [];
@@ -839,13 +850,110 @@ test("signed in, one call whichever way the database answers: on time nothing mo
     r = await hit(mw, page(2), { env, kept, headers: signedIn });
     settled = await finish(kept, acc);
   } finally { warn.restore(); }
-  assert.deepEqual([r.verdict.state, r.verdict.reason], ["unknown", "account-timeout"]);
+  assert.deepEqual([r.verdict.state, r.verdict.scope], ["open", "network"], "judged as a plain visit at the bound");
   assert.ok(r.body.includes("HELD-BODY"), "served whole");
-  assert.ok(settled.every((s) => s.status === "fulfilled"), "the failure is never thrown, not even to the platform");
-  assert.deepEqual(warn.logs, ["[allowance] a late count did not land: account-500"]);
-  for (const needle of ["198.51.100", "Technique-2", "tok"]) assert.ok(!warn.logs.join("\n").includes(needle), `${needle} is not in the log line`);
-  assert.equal(notes(env.METER_DB)["late-count-failed"], 1);
-  assert.deepEqual([acc.calls, acc.count()], [2, 1], "one call, and nothing counted");
+  assert.ok(settled.every((s) => s.status === "fulfilled"), "nothing is thrown, not even to the platform");
+  assert.deepEqual(warn.logs, [], "the call ended at the bound: nothing late to log");
+  assert.equal(notes(env.METER_DB)["account-timeout"], 1);
+  assert.equal(notes(env.METER_DB)["late-count-failed"], undefined);
+  assert.deepEqual([acc.calls, acc.count()], [2, 1], "one call, and nothing counted on the account");
+});
+
+// WALLFIX: A TOKEN NEVER BUYS MORE THAN A PLAIN VISIT. An account that cannot be judged (an unexpected status, any error, no
+// answer within its bound) leaves the request to the device's count and the connection's, exactly as a plain visit: the same
+// numbers, the same scope, its reason noted, the call ended at the bound, so the account is charged nothing for it. Five ways
+// it cannot be judged; `charged` counts what the database would have charged (a verdict it gives, on time or late).
+const BROKEN = ["400", "431", "500", "network", "timeout"];
+const BROKEN_NOTE = { 400: "account-400", 431: "account-431", 500: "account-500", network: "account-unreachable", timeout: "account-timeout" };
+function brokenAccount(way) {
+  const me = { charged: 0, calls: 0 };
+  me.fetch = stubFetch({ [RPC]: async (url, init) => {
+    me.calls++;
+    if (way === "timeout") {
+      // answers after the bound unless the call is ended: then it is never charged
+      await new Promise((ok, no) => {
+        const t = realSetTimeout(ok, 1200);
+        init.signal?.addEventListener("abort", () => { realClearTimeout(t); no(init.signal.reason); });
+      });
+      me.charged++;
+      return json({ state: "open", used: 1, limit: 100 })();
+    }
+    if (way === "network") throw new TypeError("fetch failed");
+    if (way === "400") return pgError("PGRST102", "Empty or invalid json", 400)();
+    if (way === "431") return new Response("", { status: 431 });
+    return json({ message: "upstream" }, 500)();
+  } });
+  return me;
+}
+const SIGNED_CONFIG = { SUPABASE_URL: "https://db.test/", SUPABASE_ANON_KEY: "public-key" };
+const SPENT1 = { METER_VISITOR_LIMIT: "1", METER_NET_FACTOR: "1" };   // a connection of one page: the second is held
+const plainOf = (r) => [r.verdict.state, r.verdict.scope, r.verdict.used, r.verdict.limit, wallTag(r.body), !!r.body?.includes("HELD-BODY")];
+
+test("WALLFIX: a spent connection, signed out, a junk bearer of ordinary length and one of 6,000 characters, an account that cannot be judged five ways: held exactly as the plain fetch is, its reason noted", { timeout: 30000 }, async (t) => {
+  t.mock.timers.reset();   // the account's bound is part of this test: the real clock
+  for (const way of BROKEN) {
+    const acc = brokenAccount(way), env = ON({ ...SIGNED_CONFIG, ...SPENT1 }), mw = makeAllowance({ fetch: acc.fetch });
+    assert.equal((await hit(mw, page(1), { env })).verdict.state, "open", "premise: the connection's one page");
+    const plain = plainOf(await hit(mw, page(2), { env }));
+    assert.deepEqual(plain.slice(0, 2).concat(plain.slice(5)), ["over", "network", false], "premise: a plain fetch is held by the connection");
+    for (const bearer of ["junk", "j".repeat(6000)]) {
+      const r = await awake(() => hit(mw, page(2), { env, headers: { authorization: "Bearer " + bearer } }));
+      assert.deepEqual(plainOf(r), plain, `${way}, a bearer of ${bearer.length}: exactly the plain fetch's verdict, numbers and wall`);
+    }
+    assert.equal(notes(env.METER_DB)[BROKEN_NOTE[way]], 2, `${way}: its reason noted, once a request`);
+    // the device's count decides as for a plain fetch: a spent device on a connection with room
+    const roomy = ON(SIGNED_CONFIG), mw2 = makeAllowance({ fetch: acc.fetch }), spentDevice = { "x-bjj-device": "used=30" };
+    const plainDevice = plainOf(await hit(mw2, page(3), { env: roomy, headers: spentDevice }));
+    assert.deepEqual(plainDevice.slice(0, 2), ["over", "device"], "premise: a plain fetch with a spent device's count is held by it");
+    const r = await awake(() => hit(mw2, page(3), { env: roomy, headers: { ...spentDevice, authorization: "Bearer junk" } }));
+    assert.deepEqual(plainOf(r), plainDevice, `${way}: a junk bearer with the device's count: held by the device, as the plain fetch is`);
+    assert.equal(acc.charged, 0, `${way}: nothing charged to the account`);
+  }
+});
+
+test("WALLFIX: a connection with room, a valid token, an account that cannot be judged five ways: served whole, counted on the connection once, nothing charged to the account, nothing counted twice on a retry of the same place", { timeout: 30000 }, async (t) => {
+  t.mock.timers.reset();
+  for (const way of BROKEN) {
+    const acc = brokenAccount(way), env = ON(SIGNED_CONFIG), mw = makeAllowance({ fetch: acc.fetch }), signedIn = { authorization: "Bearer tok" };
+    const r = await awake(() => hit(mw, page(1), { env, headers: signedIn }));
+    assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.used], ["open", "network", "1"], `${way}: judged as a plain visit, counted on the connection`);
+    assert.ok(r.body.includes("HELD-BODY"), `${way}: served whole`);
+    const again = await awake(() => hit(mw, page(1), { env, headers: signedIn }));
+    assert.deepEqual([again.verdict.state, again.verdict.scope, again.verdict.used], ["counted", "network", "1"], `${way}: the same place again, counted once`);
+    assert.equal(rowsOf(env.METER_DB), 1, `${way}: one row on the connection`);
+    assert.equal(acc.charged, 0, `${way}: nothing charged to the account, on time or late`);
+    assert.equal(acc.calls, 2, `${way}: one call a request`);
+  }
+});
+
+test("WALLFIX: a spent connection, a valid token, an account that cannot be judged: held as a plain visit is (during an outage a signed-in reader is treated as a visitor)", { timeout: 30000 }, async (t) => {
+  t.mock.timers.reset();
+  for (const way of BROKEN) {
+    const acc = brokenAccount(way), env = ON({ ...SIGNED_CONFIG, ...SPENT1 }), mw = makeAllowance({ fetch: acc.fetch });
+    await hit(mw, page(1), { env });
+    const plain = plainOf(await hit(mw, page(2), { env }));
+    const r = await awake(() => hit(mw, page(2), { env, headers: { authorization: "Bearer tok" } }));
+    assert.deepEqual(plainOf(r), plain, `${way}: held as the plain fetch is`);
+    assert.equal(acc.charged, 0, `${way}: nothing charged`);
+  }
+});
+
+test("WALLFIX: the worst wait: a refused claim, an account that does not answer, then the connection's count: inside the sum of the three bounds (300 + 800 + 300 ms), never more", { timeout: 15000 }, async (t) => {
+  const acc = brokenAccount("timeout"), db = fakeD1(), env = ON({ ...SIGNED_CONFIG, METER_DB: db, METER_VISITOR_LIMIT: "1", METER_FREE_FACTOR: "1" });
+  const mw = makeAllowance({ fetch: acc.fetch }), ask = { "x-bjj-free": "landing", "sec-fetch-mode": "cors", authorization: "Bearer tok" };
+  assert.equal((await claimed(mw, page(1), env)).verdict.state, "free", "premise: the free list's one page");
+  t.mock.timers.reset();
+  db.latency = 70;   // every statement 70 ms: the claim is refused inside its bound, and the count lands inside its own
+  const t0 = Date.now(), r = await awake(() => hit(mw, page(2), { env, headers: ask }));
+  const took = Date.now() - t0;
+  assert.deepEqual([r.verdict.state, r.verdict.scope], ["open", "network"], "the claim refused, the account not judged: the connection counts it");
+  assert.ok(took < 300 + 800 + 300 + 150, `inside the sum of the bounds (${took} ms)`);
+});
+
+test("WALLFIX: a token and a device count together (the app never sends both): the account's hold answers, not the device's", async () => {
+  const env = ON({ ...SIGNED_CONFIG }), mw = makeAllowance({ fetch: accountSays({ state: "over", used: 100, limit: 100 }) });
+  const r = await hit(mw, page(1), { env, headers: { authorization: "Bearer tok", "x-bjj-device": "used=30" } });
+  assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.used, r.verdict.limit], ["over", "account", "100", "100"]);
 });
 
 test("the address is never stored and never logged; the network is the IPv4 address or the IPv6 /64", async () => {
@@ -1049,5 +1157,5 @@ test("the film rule ran on real pages: held pages that kept a Film Study section
 test("the no-count property ran on this file's requests: every one the store's count did not decide was checked, on time and late", () => {
   // hit() checks it on each request; a file that stopped sending them, or a property that stopped running, fails here
   assert.ok(swept.requests >= SWEPT_FLOOR.requests && swept.verdicts.size >= SWEPT_FLOOR.verdicts,
-    `${swept.requests} requests of ${swept.verdicts.size} kinds checked`);
+    `${swept.requests} requests of ${swept.verdicts.size} kinds checked: ${[...swept.verdicts].sort().join(" ")}`);
 });

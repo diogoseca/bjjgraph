@@ -28,7 +28,8 @@
 //   · SIGNED IN (the app's fetch carries the reader's token): the database decides
 //     (supabase/allowance_v1.sql, `open_page`), counted on the account. 401 and 403 mean "not
 //     signed in" (the visitor's count follows); a 400 with SQLSTATE 22023 means "not a counted
-//     page" (served whole, counted nowhere); anything else fails open and is noted.
+//     page" (served whole, counted nowhere); anything else, an error or no answer in 800 ms, and the
+//     request is judged as a plain visit (A TOKEN NEVER BUYS MORE THAN A PLAIN VISIT), its reason noted.
 //   · SIGNED OUT: the device's own count, when the app sends it (`X-Bjj-Device: used=N`, which can
 //     only ever restrict), then the network's: distinct new pages per network per UTC month,
 //     limit METER_VISITOR_LIMIT × METER_NET_FACTOR, admitted by ONE conditional insert, so the
@@ -56,20 +57,23 @@
 // check_headers_cache.py reads `functions/` only, so it does not see these values; they differ
 // from `_headers`'s page tier on purpose (a per-reader answer must be private), and only while on.
 //
-// FAIL OPEN, every case: a store that cannot be read or written in 300 ms, a database that fails or
-// does not answer in 800 ms (both bounds, not aborts), ranges that cannot be fetched, a request dated before the
+// FAIL OPEN, every case: a store that cannot be read or written in 300 ms (a bound, not an abort), ranges
+// that cannot be fetched, a request dated before the
 // store's newest month, a page whose article or table of contents cannot be read: the page is
 // served whole, the header says `state=unknown` with its `reason`, and the reason is counted per
 // UTC day in the store's `meter_daily` (no identifiers).
 //
-// A SLOW STORE OR DATABASE STILL COUNTS THE PAGE (v1.377.0). The verdict waits for the store at most
-// 300 ms, and for the account's database at most 800 ms; past that the page is served whole at once,
-// and the count already on its way is handed to the platform (`context.waitUntil`), so it still
-// lands after the response has gone. Without that the runtime may cancel it once the response is
-// sent. It is the SAME count, never a second one: the store's single conditional insert (a late one
-// skips the verdict's read), or the database's single call (aborted only at 25 s, inside the
-// platform's limit for kept work). So a page is counted once whichever way the answer comes, and
-// never past the limit. Only a timeout defers a count; an error ends it. A late count that fails is
+// A database that fails or does not answer in 800 ms is not a fail-open: the request is judged as a
+// plain visit (the device's count and the connection's), and the call is ended at the bound, so the
+// account is never charged late for a page the connection judged (WALLFIX).
+//
+// A SLOW STORE STILL COUNTS THE PAGE (v1.377.0). The verdict waits for the store at most 300 ms;
+// past that the page is served whole at once, and the count already on its way is handed to the
+// platform (`context.waitUntil`), so it still lands after the response has gone. Without that the
+// runtime may cancel it once the response is sent. It is the SAME count, never a second one: the
+// store's single conditional insert (a late one skips the verdict's read). So a page is counted once
+// whichever way the answer comes, and never past the limit. Only a timeout defers a count; an error
+// ends it. A late count that fails is
 // logged (its reason only: no address, no page) and noted as `late-count-failed`; the reader has
 // the page already and never sees it. Notes stay best effort (bounded at 300 ms), so on a slow store
 // `meter_daily` can undercount them; the log line is the complete record.
@@ -88,8 +92,7 @@ const ROLE = /\/(Top|Bottom|Attacker|Defender)$/i;
 export const siteOf = (path) => path.replace(ROLE, "");
 const FREE_CLAIMS = new Set(["answered", "landing", "opened"]);
 const STORE_MS = 300;
-const ACCOUNT_MS = 800;           // the verdict waits this long for the database (a bound, not an abort)
-const ACCOUNT_LATE_MS = 25000;    // the call's own abort: a late count kept alive past the response, inside the platform's limit for kept work
+const ACCOUNT_MS = 800;           // the verdict waits this long for the database; past it the call is ended (WALLFIX)
 const RANGES_MS = 1500;
 const DNS_MS = 800;
 const DNS_NAMES = 3;
@@ -344,15 +347,16 @@ function lateCountFailed(env, now, e) {
 }
 
 // ── the account count (Supabase) ────────────────────────────────────────────────────────────
-// -> a verdict, or { signedOut }, or { notCounted }, or throws { reason } (fail open, noted)
-async function countAccount(env, token, path, fetcher) {
+// -> a verdict, or { signedOut }, or { notCounted }, or throws { reason } (the request then judged as a plain visit, noted).
+// `signal` ends the call: the caller ends it at the account's bound.
+async function countAccount(env, token, path, fetcher, signal) {
   let res;
   try {
     res = await fetcher(env.SUPABASE_URL.replace(/\/$/, "") + "/rest/v1/rpc/open_page", {
       method: "POST",
       headers: { apikey: env.SUPABASE_ANON_KEY, authorization: "Bearer " + token, "content-type": "application/json" },
       body: JSON.stringify({ page: path }),
-      signal: AbortSignal.timeout(ACCOUNT_LATE_MS),
+      signal,
     });
   } catch (e) {
     throw late(e?.name === "TimeoutError" || e?.name === "AbortError" ? "account-timeout" : "account-unreachable");
@@ -526,23 +530,25 @@ export function makeAllowance(deps = {}) {
     // A HOLD (the account's or the device's) never holds a place the connection has counted already this month (WALL2 round 2):
     // with a token the account still judges first and is charged as before; only a page it would hold asks the connection's
     // count, which then inserts nothing. With no address or no store the account's verdict stands.
+    // A TOKEN NEVER BUYS MORE THAN A PLAIN VISIT (WALLFIX): an account that cannot be judged (an answer that is not a verdict,
+    // 401, 403 or 22023; any error; no answer within its bound) leaves the request to the device's count and the connection's,
+    // exactly as a plain visit, its reason noted. The call is ended there, so no late answer charges the account for a page the
+    // connection judged.
     let hold = null;
     if (token) {
       if (!env.SUPABASE_URL || !env.SUPABASE_ANON_KEY) await later(note(env, now, "account-config"));
       else {
-        // ONE call to the database, raced against the bound. Late, the same call is kept alive past the
-        // response (A SLOW STORE OR DATABASE): the database counts the page when it answers.
-        const asking = countAccount(env, token, path, fetcher);
-        try {
-          const v = await within(ACCOUNT_MS, asking, "account-timeout");
-          if (v.notCounted) return send({ state: "free", scope: "account", reason: "not-a-counted-page" });
-          if (!v.signedOut) {
-            if (v.state !== "over" || !network || !env.METER_DB) return send({ ...v, scope: "account" });
-            hold = { ...v, scope: "account" };
-          }
-        } catch (e) {
-          if (e.reason === "account-timeout") later(asking.catch((f) => lateCountFailed(env, now, f)));
-          return send({ state: "unknown", scope: "account", reason: e.reason || "account-error" });
+        // ONE call to the database, raced against the bound
+        const ask = new AbortController(), asking = countAccount(env, token, path, fetcher, ask.signal);
+        let v = null;
+        try { v = await within(ACCOUNT_MS, asking, "account-timeout"); } catch (e) {
+          ask.abort(); asking.catch(() => {});
+          await later(note(env, now, e.reason || "account-error"));
+        }
+        if (v?.notCounted) return send({ state: "free", scope: "account", reason: "not-a-counted-page" });
+        if (v && !v.signedOut) {
+          if (v.state !== "over" || !network || !env.METER_DB) return send({ ...v, scope: "account" });
+          hold = { ...v, scope: "account" };
         }
       }
     }
