@@ -18,8 +18,10 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  *   5. Practice (the goal slab, v1.401.0) carries the day's goal and the badge's avatar the worn belt; it and Last rolls
  *      open their views, and the brand leads back to the list (Path's row and its units words left with the Path, v1.287.0).
  *   6. A lit page (a principle) fades the rest of the map to ~20%, smoothly, not at once.
- *   7. Keyboard: real Tab presses reach the badge, Enter opens its menu WITH focus inside it, the arrows
- *      walk its items to a small link that works by key, and Esc hands focus back (SIDE-R2 M7).
+ *   7. Keyboard: real Tab presses walk the foot in reading order (the goal slab, the badge, the guest's link, the cog, then
+ *      the last line: Feedback, Terms, Privacy, GitHub); Enter on the cog opens Settings with focus on General, Esc closes
+ *      it and hands focus back to the cog with the drawer still open, and Terms works by key the same way. Until v1.409.0
+ *      (SIDE2, the owner's 17 Dec) the badge and the cog opened a menu with its own arrow keys (SIDE-R2 M7).
  *   8. A guest's badge offers to log in, and to save once he has something here (the lab's #10; until v1.401.0 always
  *      "Save"); a signed-in player gets neither it nor the save toast.
  *   9. On a phone, a left swipe closes the drawer — but never mid-study (SIDE-R2 S1), never from a
@@ -33,7 +35,8 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  *  12. Explore's fold survives a reload.
  *  13. SIDE-R3 N1: held concept headers reserve their height; Practice stays within 1px and a
  *      press aimed before the index lands still opens it (phone touch and desktop mouse).
- *  14. SIDE-R3 N3: a finger opens the badge without moving focus into its menu.
+ *  14. SIDE-R3 N3: a finger on the badge opens Settings on Account, and closing it leaves no focus ring on the badge
+ *      (focus goes back only after a key's press, SIDE2; until v1.409.0: "without moving focus into its menu").
  *  10 also covers N2: closing the drawer leaves a replay running; a subsequent graph input stops it.
  * Claims 2 and 5 are @curated: the deploy gate's quick tests of the drawer and of the views it opens (U147 a, v1.263.0;
  * claim 5 since GATE6). Claims 3, 4 and 7 were too until v1.263.0; every claim runs in e2e-full, on each PR and each merge to dev.
@@ -217,7 +220,7 @@ test("the goal slab shows today's cards before it is pressed, a real grade moves
   const rolls = () => page.evaluate(() => { const a = (window as W).__neural; return (a._rollDays || {})[a._dayKey()] || 0 })
   await expect(today, "today, on the slab, unpressed").toHaveText("3 of 20 · reach today's goal")
   expect(await rolls(), "the day's roll, counted").toBe(1)
-  expect(await page.evaluate(() => document.querySelector(".ng-account-menu")!.getAttribute("data-open")), "the menu is shut").toBeNull()
+  expect(await page.evaluate(() => (window as W).__neural.modalRef.current.style.display), "no dialog is up").not.toBe("flex")
   // Practice: grade the owed review, then come home by the brand
   await j.knowsPlanMoves()   // L2 (v1.292.0): a place's moves come before its cards; this journey is about the cards
   await j.clickByMouse('[data-explore-stats] [data-b="due"]', "Practice")
@@ -347,48 +350,46 @@ test("a principle lights its places and fades the rest of the map to ~20%, smoot
   expect(levels[levels.length - 1], "and settles at ~20%").toBeCloseTo(0.2, 2)
 })
 
-test("keyboard: Tab reaches the badge, Enter opens its menu with focus inside it, the arrows walk it, and its links work by key", async ({ page }) => {
+test("keyboard: Tab walks the foot in reading order, Enter on the cog opens Settings and Esc hands focus back, and the last line works by key", async ({ page }) => {
   const j = journey(page)
   await j.boot("/")
+  await page.waitForFunction(() => !!(window as W).__neural?._progressLoaded)
   await openDrawer(j, page)
   await page.locator(".ng-explorer-search input").focus()
-  let presses = 0
-  for (; presses < 80; presses++) {
-    if (await page.evaluate(() => !!document.activeElement?.classList.contains("ngAcctChip"))) break
-    await page.keyboard.press("Tab")
-  }
-  console.log("[sidebar] Tab presses from search to the badge: " + presses)
-  expect(await page.evaluate(() => !!document.activeElement?.classList.contains("ngAcctChip")), "real Tab presses reach the badge").toBe(true)
-  await page.keyboard.press("Enter")
-  await expect(page.locator(".ng-account-menu")).toHaveAttribute("data-open", "1")
-  // THE MENU IS PORTALED out of the drawer, so Tab from the badge never arrived in it (SIDE-R2 M7):
-  // opening moves focus to its first item, and the arrows walk the items (`role=menu`'s own keys)
+  /** the focused control of the foot, named; "outside" anywhere else */
   const focused = () => page.evaluate(() => {
-    const el = document.activeElement as HTMLElement | null
-    return el && el.closest(".ng-account-menu") ? [...el.attributes].map((x) => x.name).find((n) => n.startsWith("data-menu-") || n === "data-gh-chip") || el.tagName : "outside"
+    const e = document.activeElement as HTMLElement | null
+    if (!e || !e.closest(".ng-acctwrap")) return "outside"
+    return e.matches('[data-goal-slab] [data-b="due"]') ? "slab" : e.matches(".ngAcctChip") ? "badge" : e.matches(".ngSignupCta") ? "link"
+      : e.matches(".ng-you-cog") ? "cog" : e.getAttribute("data-last") || (e.hasAttribute("data-gh-chip") ? "github" : e.tagName)
   })
-  expect(await focused(), "focus moved into the menu, on its first item").toBe("data-menu-mastered")
-  for (const sel of ["[data-menu-settings]", "[data-menu-feedback]", "[data-menu-terms]", "[data-menu-privacy]", "[data-gh-chip]"]) {
-    const tag = await page.locator(".ng-account-menu " + sel).evaluate((el) => el.tagName)
-    expect(["BUTTON", "A"], sel + " is a real control").toContain(tag)
+  let presses = 0
+  for (; presses < 80 && (await focused()) !== "slab"; presses++) await page.keyboard.press("Tab")
+  console.log("[sidebar] Tab presses from search to the goal slab: " + presses)
+  const walk = [String(await focused())]
+  for (let i = 0; i < 7; i++) { await page.keyboard.press("Tab"); walk.push(String(await focused())) }
+  expect(walk, "real Tab presses walk the foot in reading order").toEqual(["slab", "badge", "link", "cog", "feedback", "terms", "privacy", "github"])
+  for (const sel of ['[data-last="feedback"]', '[data-last="terms"]', '[data-last="privacy"]', "[data-gh-chip]"]) {
+    expect(["BUTTON", "A"], sel + " is a real control").toContain(await page.locator(".ng-last " + sel).evaluate((el) => el.tagName))
   }
-  await page.keyboard.press("ArrowUp")
-  expect(await focused(), "ArrowUp from the first item wraps to the last").toBe("data-gh-chip")
-  await page.keyboard.press("Home")
-  const walked: string[] = []
-  for (let i = 0; i < 12 && (await focused()) !== "data-menu-terms"; i++) { await page.keyboard.press("ArrowDown"); walked.push(String(await focused())) }
-  expect(walked, "ArrowDown walks the items in order").toEqual(["data-menu-settings", "data-menu-feedback", "data-menu-create", "data-menu-login", "data-menu-terms"])
-  // Esc closes the menu and hands focus back to the badge
-  await page.keyboard.press("Escape")
-  await expect(page.locator(".ng-account-menu")).not.toHaveAttribute("data-open", "1")
-  expect(await page.evaluate(() => !!document.activeElement?.classList.contains("ngAcctChip")), "focus is back on the badge").toBe(true)
-  // and by key all the way to a small link that works
+  // Enter on the cog: Settings on General, focus on its group; Esc closes it, focus back on the cog, the drawer still open
+  await page.locator(".ng-you-cog").focus()
   await page.keyboard.press("Enter")
-  await page.keyboard.press("End"); await page.keyboard.press("ArrowUp"); await page.keyboard.press("ArrowUp")
-  expect(await focused()).toBe("data-menu-terms")
+  await expect(page.locator('[role="tab"][aria-selected="true"]'), "the cog opened Settings on General").toHaveAttribute("data-settings-tab", "app")
+  await expect.poll(() => page.evaluate(() => document.activeElement?.getAttribute("data-settings-tab") || null), { message: "focus on General" }).toBe("app")
+  await page.keyboard.press("Escape")
+  await expect.poll(() => page.evaluate(() => (window as W).__neural.modalRef.current.style.display)).not.toBe("flex")
+  expect(await focused(), "focus is back on the cog").toBe("cog")
+  expect(await drawer(page), "and the drawer is still open").toBe(true)
+  // and by key to a link of the last line that works, focus back on it after Esc
+  await page.keyboard.press("Tab"); await page.keyboard.press("Tab")
+  expect(await focused()).toBe("terms")
   await page.keyboard.press("Enter")
   // LEGAL3 (v1.264.0): this found the typed box's "Terms of Use"; the box now shows the Terms page's own short version
   await expect(page.locator('.ng-legal[data-legal="terms"] [data-legal-short]')).not.toBeEmpty()
+  await page.keyboard.press("Escape")
+  await expect.poll(focused, { message: "focus is back on Terms" }).toBe("terms")
+  expect(await drawer(page), "and the drawer is still open").toBe(true)
 })
 
 // The save toast's halves left with the toast (v1.301.3, SAVE1-R0): "a guest still gets the one save toast" and "no save
@@ -422,10 +423,10 @@ test("a guest's badge offers to log in, and to save once he has something here; 
   await signInNeuralAuthSDK(page, "sidebar-user", { email: "player@example.com", name: "Player" })
   await expect(page.locator(".ngAcctChip")).toContainText("Player")
   await expect(page.locator("[data-badge-save]"), "no save offer once signed in").toBeHidden()
-  await j.openAccountMenu("the signed-in badge")
-  await expect(page.locator(".ng-account-menu [data-menu-account]")).toHaveCount(0)
-  await expect(page.locator(".ng-account-menu [data-menu-settings]")).toHaveText("Settings")
-  await expect(page.locator(".ng-account-menu [data-menu-logout]")).toHaveText("Sign out")
+  await j.openSettings("account", "the signed-in badge")
+  const account = page.locator('[data-settings-group="account"]')
+  await expect(account.locator('[data-account="signout"]')).toHaveText("Sign out")
+  await expect(account.locator('[data-account="create"], [data-account="login"]'), "neither Create account nor Log in when signed in").toHaveCount(0)
 })
 
 test("on a phone, a left swipe closes the drawer", async ({ page }) => {
@@ -495,21 +496,23 @@ const swipe = (page: Page, sel: string, x1: number, y1: number, x2: number, y2: 
 test.describe("phone 390x844", () => {
   test.use({ viewport: { width: 390, height: 844 }, hasTouch: true })
 
-  test("a finger opens the badge without a scripted focus ring (SIDE-R3 N3)", async ({ page }) => {
+  test("a finger on the badge opens Settings on Account, and closing it leaves no focus ring on the badge (SIDE-R3 N3)", async ({ page }) => {
     const j = journey(page)
     await j.boot("/")
     await openDrawer(j, page)
     const badge = (await j.boxOf(".ngAcctChip", "the badge"))!
     await page.touchscreen.tap(badge.x + badge.width / 2, badge.y + badge.height / 2)
-    await expect(page.locator(".ng-account-menu")).toHaveAttribute("data-open", "1")
+    await expect(page.locator('[role="tab"][aria-selected="true"]'), "the badge opened Settings on Account").toHaveAttribute("data-settings-tab", "account")
+    const x = (await j.boxOf(".ng-set-x", "Settings' close"))!
+    await page.touchscreen.tap(x.x + x.width / 2, x.y + x.height / 2)
+    await expect.poll(() => page.evaluate(() => (window as W).__neural.modalRef.current.style.display)).not.toBe("flex")
     const focus = await page.evaluate(() => {
       const el = document.activeElement as HTMLElement
-      return { keyboard: !!(window as W).__neural._kbNav, menu: !!el.closest(".ng-account-menu"),
-        visible: el.matches(":focus-visible"), outline: getComputedStyle(el).outlineStyle }
+      return { keyboard: !!(window as W).__neural._kbNav, badge: el.matches(".ngAcctChip"), visible: el.matches(":focus-visible") }
     })
     console.log("[N3] touch focus " + JSON.stringify(focus))
     expect(focus.keyboard, "premise: a finger, not keyboard navigation").toBe(false)
-    expect(focus.menu, "a touch never moves focus into the menu").toBe(false)
+    expect(focus.badge, "a tap's Settings hands no focus back to the badge").toBe(false)
     expect(focus.visible, "no focus-visible ring after the touch").toBe(false)
   })
 

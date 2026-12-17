@@ -26,7 +26,7 @@ async function openChallenges(page: any, opts: { curriculum?: boolean } = {}) {
 test.describe("Challenge curriculum", () => {
   // v1.242.0 (owner A5 / E1 / T-b): the tabs became one drawer list, so there is no "default tab" any
   // more. The drawer always opens on its list; Path (the old Challenges tab) was one row away, and the
-  // stat band's cells moved to the Practice row and the badge's menu (sidebar.spec.ts pins those). v1.287.0 (SET1 slice B):
+  // stat band's cells moved to the Practice row and the badge's menu (Settings' Account since v1.409.0; sidebar.spec.ts and sidebar-foot.spec.ts pin those). v1.287.0 (SET1 slice B):
   // the Path row left the drawer; its corridor is Master the game's, the row that is now one press away.
   test("the drawer opens on its list, and the corridor is one row away from it, in Master the game", async ({
     page,

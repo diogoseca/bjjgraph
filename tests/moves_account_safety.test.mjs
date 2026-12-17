@@ -3,7 +3,7 @@
 // class with the bundle's prelude (the order neural/build/build.mjs concatenates) on a realistic saved account:
 //
 //   1. OLD BLOB, NEW APP: a blob saved before v1.255.0 (no `moves`) loads with every number unchanged — prep, stage,
-//      rec, srs, belts, units, the account menu's "Mastered N · X%", each deck's mastery and its odds bonus
+//      rec, srs, belts, units, Settings' Account's "Mastered N · X%" (the badge's menu until v1.409.0), each deck's mastery and its odds bonus
 //      (`stateBonus` = mastery + sharpness), the due count and today's Practice count. From v1.256.0 (stage 2, owner
 //      U124 a) a `moves` record ADDS odds and moves no flashcard figure; it never takes a point away.
 //   3. TWO NEW DEVICES: the app's own merge (`_mergeProgressBlobs`) of two `moves` records gives the same cells in
@@ -703,6 +703,27 @@ test("v1.256.1, the line: a known seat whose hand fails to deal prints no line",
   a.optionsFor = function () { throw new Error("the known seat's hand fails"); };
   assert.equal(a._movesKnownLine(), null, "a known seat that cannot be dealt: no line, never a short count");
   a.optionsFor = real;
+});
+
+// SIDE2 (v1.409.0): the card at the sidebar's foot says "N moves" on every drawer open (`_paintKnown`), so it reads N alone
+// (`_movesKnown`): it never walks the corpus for M (`_movesTotals`, whose first count deals every seat of the ruleset), a second
+// read deals nothing (kept on the index until a grade, a new record or a ruleset switch rebuilds it), and a known seat that cannot
+// be dealt makes it null, so the card leaves the moves out: never a false 0. Mutant foot-total (the card reads `_movesKnownLine`)
+// is sidebar-foot.spec.ts's; this pins the method.
+test("SIDE2, the card: N without the corpus total, kept on the index, and null (never 0) when a known seat cannot be dealt", () => {
+  const a = wireBoot({ v: 2 }), mount = seatsOf(a).find((x) => x.key === "Mount|Top");
+  a.moves = { [mount.st]: { [mount.dealt[0]]: row(true) } }; a._movesRev = (a._movesRev || 0) + 1;
+  a._movesTotals = null;
+  assert.equal(a._movesKnown(), 1, "the Yes is counted");
+  assert.equal(a._movesTotals, null, "and the corpus total was never counted");
+  const real = a.optionsFor; let deals = 0;
+  a.optionsFor = function (...x) { deals++; return real.apply(this, x); };
+  assert.equal(a._movesKnown(), 1); assert.equal(deals, 0, "a second read deals nothing");
+  a._movesRev++;
+  a.optionsFor = function () { throw new Error("the known seat's hand fails"); };
+  assert.equal(a._movesKnown(), null, "a known seat that cannot be dealt: null, the card omits the moves");
+  a.optionsFor = real;
+  assert.equal(a._movesKnown(), 1, "nothing was kept from the failed count: the next read counts again");
 });
 
 test("v1.256.2, Practice's count line reads the plan's own order: dev's text with no kept deck, the call's clause when mixed", async () => {

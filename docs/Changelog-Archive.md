@@ -28059,6 +28059,406 @@ It verified the SAME capture under a new seal, with no recapture. A second refus
 
 Left as it is, named: the live site's tag pages show the deploy's build day as every listed page's date, in the deploy checkout's write order.
 
+## v1.408.2 — The article's contents list stands on the right: in the grid's right margin, with the same top, rows, eyes, fade and scrolling (TOCR1: the owner's "move the toc right pls"; the orchestrator's brief, 17 Dec 2026; first numbered v1.404.3, renumbered at the sync with v1.405.0)
+
+**What a player sees.** On a computer, where the list shows (1,350px of free width or more, and more than 500px of height), the
+article's contents list (`.ng-reader-toc`, the reader's index) now stands in the grid's RIGHT margin, 24px inside the window's
+right edge. Since U9 b (2026-10-21) it had stood in the left margin. At 1440x900 on Mount's top page: x 1216-1416 (was 24-224),
+top 118 as before, 14 rows, 200px wide. Its rows, eyes, fade and scrolling are the same; row text stays left-aligned. The grid
+keeps its two equal margins, so the article, the question, the Moves row and the film do not move. The left rail keeps the drawer
+button, search, the session button and the account card. Where the margin is narrower than the list, the list stays hidden, as it
+did on the left: at 1280x720 and 1024x768 (drawer shut or open) and at 1440x900 with the drawer open, where the article takes the
+width, unchanged. A phone: unchanged (hidden). The list's name ("Table of contents"), its id (`reader-contents`) and its place
+in the page (the wrap's child, after the reader) are unchanged.
+
+**What else stands on the right, and what each does now.** Surveyed on dev ba131c470 at 1440x900, 1280x720 and 1024x768, drawer
+shut and open, film on: every positioned element reaching the right 260px, and the topmost element down three lines of it.
+- **The legend** (the win bar and its key's place, bottom right, `.ng-legend`, z 1) is the list's foot on the right. It carries
+  `data-map-foot`, the seam the bottom-left player box joined for the left (v1.401.0), so the list ends 12px over its box. The
+  box is kept whether the bar shows, fades or is away. Its one writer (`updateUiShift`) steps it up over a share cue. The same
+  frame asks for the reader's layout (`_layoutLandHorizontal`) and that layout runs on the next frame, so the foot follows the
+  step with no new call.
+- **The reward notice** (4.8s, top right, z 14) stood over the list's heading and first rows. While the list shows, the notice
+  steps left of it, its right edge on the grid's: `--toc-clear`, written by the list's one writer (`layoutNow`), and 20px
+  otherwise. For its 4.8s it then covers the map at the column's top right, as before it covered the column's right 84px. This
+  is the one change outside the list.
+- **The column's controls** (the question's ✕ and arrows, the Moves ✕, the film's ✕ and More videos) sit inside the grid,
+  12px or more left of the list. The overflow of the Moves row and of the film strip is clipped at the grid's edge.
+- **The share cue** (bottom right, z 6): the legend steps over it and the list ends 12px over the legend.
+- No minimap exists on these pages.
+
+**Where.**
+- `neural/src/reader.src.js`, in `layoutNow`:
+  - the list's `lead` is the free area's right edge, less 24 and less its width;
+  - the grid's margin is the same width as before, counted from the left edge;
+  - the band's top reads the drawer button and search wherever the list stands;
+  - it writes the notice's `--toc-clear`, which `destroy` clears.
+- `neural/src/xdc-template.html`: the legend's `data-map-foot`.
+- `neural/src/challenge-feedback.css`: the notice's `right`.
+- `app.src.jsx` is dev's byte for byte.
+
+**Proof.** `e2e/journeys/toc-right.spec.ts` (new, 9 tests, all green on the final bundle). On Mount's top page with its real
+article:
+- **1440x900 and 1440x560, by mouse.** On arrival, with the question taken up, and with a reward notice queued, the list:
+  - stands right of the column, 12px or more clear, and 24px inside the window;
+  - keeps the top (12px under search);
+  - has its foot 12px or more over the legend;
+  - is covered by nothing: more than 40 edge and row points per state, by `elementFromPoint`, own the list. Every fixed control near
+    it (the question's ✕ and arrows, the Moves ✕, the film's ✕ and arrow, the notice's ✕ and View Collection, the share cue)
+    stays clear of it and answers its own point.
+  - At 560, its rows scroll and reach the last.
+  - The notice stands 12px left of the list, and its ✕ is pressed by the mouse.
+- **1440x900, every row.** Each row is pressed by the mouse at its words and brings its section (or the question, the Moves
+  row, the film's home) into view. A section closed by its own ✕ shows its eye on its row, and the row's press opens it.
+- **1920x1080, the drawer open.** The list stands in the free area's right margin, at the reader's own top.
+- **Hidden where it was hidden.** At 1440x900 with the drawer open, and at 1280x720 and 1024x768 (shut and open), the list
+  stays hidden and the notice keeps its 20px corner.
+- **A phone (390x844).** Hidden; name, id and place unchanged.
+- **A share cue at 1440x560.** The legend steps up over the cue, and the list's foot follows it.
+
+Frames before and after at the three sizes, drawer shut, film on and drawer open, were compared by hand (not committed). The
+list moved, the notice moved left of it, and nothing else moved.
+
+**Mutants** (each built alone and served, run against a green control, the build back byte-identical after):
+- **M1**, the list left where it was (`lead` back to the free area's left + 24): red at "the list's box is right of the column".
+- **M2**, the legend not the foot (`data-map-foot` off it): red at "its foot 12px or more over the legend" (1440x560; its foot
+  ran to the window's bottom).
+- **M3**, the notice in its corner (`right: 20px`): red at "the notice stands left of the list".
+- **M4**, the top read only over the list's own x: red at "the same top".
+- **M5**, the explicit `_reader.layout()` this branch first added beside the legend's step: dropped, and the cue test stayed
+  green. That call was redundant by construction (see the legend above), so it is not shipped. A NON-KILL, recorded in the
+  spec's header.
+- **App-mutant rows** (`tests/artifacts/neural_app_mutants.mjs`, on the served bundle):
+  - `cardwidth-prev-over-index` (Previous pushed 32px out of its lane, over the left list) is RETIRED with its subject.
+  - Its mirror, Next pushed 32px right, was run against a green control and NOT KILLED. The question's card is the grid's left
+    half at 1440x900 (268-676, the film's home beside it), so Next stands at 676-720, 496px short of the list. No lane push reaches
+    the list, so `deck-arrows-index`' mirrored claim is true but cannot fail that way; its header records the non-kill, and
+    `landcard-deck`'s like claim says it is no gate against that push (not measured on its page).
+  - What stands beside the list on the right is the column's right edge: the film's More videos arrow ends 12px short of it. The
+    new row `tocr1-film-next-over-index` pushes that arrow 32px over the list: killed, against a green control, at "data-film-next is clear of the list
+    and answers its own point on arrival" (`toc-right`).
+
+**Specs moved with the side (mirrored, none loosened):**
+- `article-sections` ("contents and header targets at 1440x900": the list right of the column and 24px inside the right edge;
+  the surface's inset measured from the right; the same top).
+- `deck-arrows-index` (both deck arrows lie LEFT of the list: WAS right of it; its blind spot is above).
+- `landcard-deck` (1440px chevrons: Next left of the list: WAS Previous right of it; the same blind spot).
+- `reader-index-band`: the band's top reads the drawer button and search anywhere, and the row presses move to the list's x.
+- Green on the final bundle: `toc-right`, `legend-search`, `reader-index-band` and `deck-arrows-index`'s finding 1 (the
+  mutant runner's control). Green on the first cut, which differed only by M5's call: `article-sections`' and `landcard-deck`'s
+  moved tests, the rest of `deck-arrows-index`, the notice tests of `challenges-ui` and `opponent-turn-chain`, `winbar-fade`'s
+  and `map-sleeps`' legend and index tests, and `payload-first-hand`. CI runs the whole suite.
+
+**Payload** (check_payload_budget.py on clean builds: both served app dirs emptied, then `npm run dev:neural:app`):
+- Eager gzip: 398,769 → 398,784 B (+15), 1,216 B under the owner's 400,000. Eager raw: 1,523,692 → 1,523,728 B (+36:
+  neural.css +18 for the notice's `var(--toc-clear, 20px)`, neural.js +18 for the legend's ` data-map-foot="1"`).
+- Deferred raw: 593,022 → 593,194 B (+172), all of it reader.js (53,764 → 53,936 B). The ceiling steps to the measured use in
+  its own commit, and 6,806 B remain of the owner's 600,000.
+
+
+**The ten reds of PR #553's CI (TOCR1-REDS, 17 Dec 2026).** e2e-full went red in three shards, on ten tests the survey above had
+not run. Each was reproduced on this branch's bundle at CI's own assertion and run green on dev's (the same spec file both ways;
+`article-sections`, which this PR edits, run 2x2: both spec versions red on this app, green on dev's). Verdict: ten STALE, no real
+break. The grid and the Moves tray did not move (`indexEdge`, `free.left + 36 + tocWidth`, is the left list's
+`lead + tocWidth + 12` to the pixel); the list took the other margin, and the right side's room with it.
+- `article-dashboard:254` (1366, 1440, 1600, 1920), `article-order:310`, `article-sections:497`: measured from the left list's right
+  edge. The grid and the tray now end 12px short of its left edge, at the same precision. Mutant (reader.js, the list 6px into its
+  clearance): red at all three.
+- `belt-avatar:108`: read the first `[data-map-foot]` and counted one, but the seam has two writers since this PR (the player's
+  corner, the legend). The app's reader reads every mark, by x. The spec reads the corner's box by its own mark and pins the set.
+  Mutants (the legend unmarked; a third writer, the legend key): red.
+- `graph-naming:541`: the reward notice, moved left of the list (904-1204 at 1440), stood where one of this journey's two cameras
+  put its pick's label (mirrored, by design), and its 4.8 s wall-clock timer raced the journey's pumped clock (1 red in 6 here).
+  The patch is dismissed, with the app's reward state as premise (none shown, active or queued), and the pick keeps its label clear
+  of every control (`_nameBlocks`): 8 of 8. Mutant (the hover label with its raw "… Top" title): red.
+- `map-names:873`: rightwards, the names that left with their orbs went under the list first (0 back while moving). Mirrored to
+  the left: 7 to 8 back. Its M21-M28 receipts were not re-run.
+- `opening-camera:493`: (1300,160) is a row of the list (`.ng-reader-toc-row`); the drag starts at (140,160), the canvas.
+- The survey owed before the push: every spec naming the list, the notice, the legend or anything `layoutNow` lays out, plus
+  the map's drag and wheel specs: 136 journeys (1,879 tests) and 3 generated specs. On this branch's own bundle with the fixes,
+  1,044 tests in 75 files: 1,034 passed, 10 skipped, none red. The rest ran on the merge with v1.405.0 (the orchestrator's
+  cheaper option, CI running the whole suite on the PR): 865 tests in 62 files: 860 passed, 4
+  skipped (`coldstart-probe`, opt-in) and 1 red, `bundle-version:68`: the local site carries an old build stamp (1.369.0), which
+  CI's own build does not. The 3 generated specs passed.
+- The sync (v1.408.2: merged with v1.405.0 and v1.408.0, never rebased). On the merge: `winbar-states`, `practice-rings`,
+  `toc-right`, `reader-index-band` and the ten fixed, 58 passed and 1 skipped by its own design; `graph-naming:541` 6 of 6.
+  Deferred raw 593,429 -> 593,601 B (+172, all reader.js, as alone); eager gzip 399,055 B, 945 B under the owner's 400,000.
+
+## v1.408.3 — An app fault, not a flaky test: the reading index wrote its band late, once the map player's fade ended; it now lets a crowded player go at once (FLAKY1; the orchestrator's brief and ruling (a), 17 Dec 2026)
+
+**The fault, the app's; the test was right.** On dev the reader wrote the reading index's band a second time, late, once the map player's fade had ended, on a page that had settled. `e2e/journeys/reading-media-placement.spec.ts`, the 390 px case "the current card sits in the game's stage without fixed overlap or resize loops", exists to catch exactly that: its churn pass (twenty `reader.layout()` calls on a settled page) expects one call and no write, and it found `{ calls: 1, sets: 1, writes: 1 }` about one CI run in eight, on two PRs in one day, one of them changing nothing the app loads. It went red only sometimes because the late write waited for the next layout pass for any reason, and the test's own pass was that one only when it came after the fade.
+
+**What the write was.** One property on one element, every time: the reading index's `max-height` (`reader.contents`), 603 → 726 px at 390x844. The index's band ends 12 px above the map's player in the bottom-left corner (`[data-map-foot]`, the `.ng-mapyou` box). When something else holds that corner the player takes `data-crowd` (`_paintMapYou`), which asks the reader for a layout; but helmet.html's fade keeps its `visibility` until 0.2 s after the attribute (`visibility 0s .2s`), so the pass the toggle asked for still counted the player and ended the band over him. Nothing lays the reader out when the fade ends, so the band stayed 12 px over a player who had gone, until the next pass for any other reason moved it: in the test, its churn pass. A run whose churn pass came inside the 0.2 s was green with the band still wrong; at 390 the index is not shown, so nobody saw it.
+
+**Class: an app fault, not test timing (the orchestrator's ruling (a)).** Measured on dev's build with a copy of the case that names each write and times the player's toggle against every layout pass: red 5 of 20 plain, 7 of 10 at 4x CPU throttle, and 5 of 5 with the churn pass held until the fade had ended. A spec-side wait could only make it red more often, never green: the band was wrong, not early.
+
+**The fix.** `reader.src.js`, the index's band: a control told to step aside (`data-crowd`) leaves the column at once, so the pass its toggle asks for writes the band the fade will leave, and no later pass has anything to write. `data-yield` (a hovered pair's name over the corner) is untouched and still reads its visibility.
+
+The reader's lines, comment included, are SIDE2's byte for byte: the planner's commit 2112f56ab on feat-sidebar-foot, where the same red and the same mechanism were found the same day (there 12 of 15 red before, 15 of 15 green after; dev ba131c470 8 of 15 red). They were taken at the orchestrator's ask, once the measurements here showed dev had that mechanism alone and that change alone made it green, so the two branches merge cleanly in one integration. Its comment names SIDE2's case; this entry is FLAKY1's record.
+
+**The spec.** The claim is unchanged. Its churn pass now runs once the page is at rest: every finite animation in the document ended (bounded at 10 s, failing with the animations' names), so a layout input that changes when a fade ends is caught in most runs rather than one in four.
+
+**Proof.**
+- **Before the fix (dev's build):** the case's copy red 5 of 20, 7 of 10 throttled, 5 of 5 forced; the spec with the rest wait red at 390 in 15 of 20 runs (2 of 5, 5 of 5, 8 of 10).
+- **After:** the copy 20 of 20 plain, 10 of 10 throttled, 5 of 5 forced; the 390 case 50 of 50; both widths 10 of 10 twice; the spec file whole 23 of 23; `reader-index-band.spec.ts` and `belt-avatar.spec.ts` (the seam's owners) 18 of 18.
+- **Mutants** on `reader.src.js`, each rebuilt and served, both widths x5, the file restored and compared, a clean control after (10 of 10):
+
+| mutant | result |
+|---|---|
+| style()'s equality guard gone (the reader writes on every layout call) | red 10 of 10 |
+| the fix reverted (dev's read: the 0.2 s delay put back) | red at 390 in 15 of 20 runs; never at 1366 (0 of 10): recorded in the spec's header, and kept as `index-crowd-late` in `tests/artifacts/article_sections_mutants.mjs` |
+
+The partial kill is a property of the bug: when the fade ends before the settle's last layout pass, that pass already corrects the band, and dev's build is green too.
+
+**Payload.** Eager gzip 399,040 B, dev's own figure, unmoved. Deferred 593,429 → 593,461 B (+32, all `app/reader.js`, 54,014 → 54,046 B), the ceiling to exact measured use in its own commit; 6,539 B remain of the owner's 600,000.
+
+## v1.408.4 — map-sleeps' `due` case opens its window at rest and reads the label's end off a sleeping map (FLAKY2; the orchestrator's brief, 17 Dec 2026)
+
+**The red.** `e2e/journeys/map-sleeps.spec.ts`, "due: the pointer's label goes half a second after it stopped, with no event", went red once in dev's own push run at v1.408.0 (shard 3). It failed at its count, "Expected: > 1, Received: 1", on a tree its PR run had passed byte for byte. The poll before it passed (the name went); the frame that took the name away was not counted as a `due` wake.
+
+**What drew the frame: the Win/Lose bar's fade (WINFADE).**
+- Beside a page, the bar fades 3 s after its last value (`_winAt`, asked through `_within`, so the fade is a `due` of its own). The fade starts a CSS transition, and a transition keeps the map live for 0.6 s ("css", `_cssT`).
+- This case rested the pointer straight after `handSettles`. It was the one window of the file that did not ask `barRests` first.
+- Logged on dev's bundle, 10 of 10 runs: the bar was still counting down at the rest. The rest came 1.70 to 1.75 s into the bar's count, and its fade was due 1.25 to 1.30 s after the rest. In those runs the map slept on the rest's third frame, and the label went on a `due` wake at +510 to +524 ms.
+- On a slower runner the rest comes later in the bar's count, so the fade's frame and its 0.6 s of "css" frames fall across the label's half second. The label then goes on time, on a "css" frame that no deadline asked for.
+  - If the fade's own `due` came before the count was read, the count did not move: that red.
+  - If it came after, the case passed, though the bar's deadline, not the label's, had woken the map.
+- In CI's red run `handSettles` returned at its minimum (1,001 ms), and the count stood at 1 before the rest: a `due` had already woken the map.
+
+**Red on demand.** Forced by hand: the bar shown again (a new value, `_winVer`, its lifter), its 3 s spent, so it fades on the rest's first frame. The stock case went red 4 of 4 at the count, and the label went about 0.51 s after the rest on "css" frames.
+
+**The class: test timing.** The spec's "no event from here on" is not true beside a counting bar. The app's rule holds: a map asleep at a deadline wakes for it, and a map awake draws the change on its running frame (`_before`, `_within`). The label went on time in every run.
+
+**The fix, in the spec, on signals the app owns:**
+- the window opens as every other window of the file does (`barRests`, then `asleep`);
+- the map must be asleep with the name still up, so from there only a deadline can draw its end;
+- between that sleep and the name gone, only `due` may have woken the map.
+
+A competing wake is now a named red (the premise, or the wakers that grew), never a count that passes or fails by chance. No app code changed; the bundle and the payload are unchanged.
+
+**Proof.** The red on demand before the fix (4 of 4 at the count). After the fix, 50 plain runs of the case at --workers=1, retries off: 50 of 50. Mutants, each built alone into the served bundle after a green control (3 of 3):
+- M10h, the label's half second without its deadline (`_within` replaced by the bare subtraction): red 3 of 3 at "the name goes".
+- M10, no timer for any deadline: red 3 of 3 at `barRests`. The bar's fade is a deadline too, so the window never opens.
+- The forced fade, re-run against the fixed case: red 3 of 3 at "the map sleeps with the name still up".
+
+None was left unkilled; the spec's header records all of it. Payload unchanged: eager gzip 399,040 B, deferred 593,429 B.
+
+## v1.408.4 (integration) — INTEG3: TOCR1, FLAKY1 and FLAKY2 on one branch from dev v1.408.1; FLAKY1's read pinned at 280 px once the index stands on the right (the orchestrator's brief and ruling, 17 Dec 2026)
+
+**What the combination changed for FLAKY1.** The reader's index band reads every `[data-map-foot]` box over its column. FLAKY1 (v1.408.3) made a control told to step aside (`data-crowd`: only the map's player gets it, `_paintMapYou`) leave that column at once. TOCR1 (v1.408.2) moved the index into the right margin. Its column is now `W-224` to `W-24`, because `_paneLayout` makes the free area end at the window's edge, drawer open or shut. The player stands at x 12 to 60.
+- Measured at 390x844 on the combination: the index's column starts at 166 px. The player never falls in it (20 of 20 runs), and the band's foot is the legend's box (x 272 to 376).
+- With the read reverted (the mutant `index-crowd-late`, rebuilt and served): a probe stayed green 5 of 5 plain and 5 of 5 with the late arrival forced, and the 390 case 10 of 10. It is a non-kill there.
+- The read is reached only under 284 px wide. There the index is hidden but its band is still laid out, and the player's top (H-111) is over the legend's (H-52), so he ends the band.
+
+**The pin (the orchestrator's option (a)).** A new case in `reading-media-placement.spec.ts` at 280x653, a Galaxy Fold's cover screen.
+- It drives the toggle itself: it shows the player, lays out (the band ends over him: 118/412 px), then calls the app's own `_paintMapYou`. That finds the corner taken, tells him to step aside and asks for the layout.
+- That pass must write the band his fade leaves (118/471 px).
+- Proof: green 10 of 10 on the combination; with the read reverted, red 10 of 10 at its claim.
+- `index-crowd-late` is retargeted to it in `tests/artifacts/article_sections_mutants.mjs`. The 390 non-kill is in the spec's header.
+
+**Merges.** The conflicts and how each was resolved are in the PR. The reader's one shared line keeps TOCR1's `any` and FLAKY1's `data-crowd` read.
+
+**Ceilings, each in its own commit.**
+- The archive's ceiling: +50,000 (D-316).
+- The deferred ceiling: 593,601 -> 593,558 B, the combination's measured use. `reader.js` is 54,143 B: TOCR1's 54,186 B, less the link fix's 75 B, plus FLAKY1's 32 B.
+- Eager gzip: 399,056 B, 944 B under the owner's 400,000 B.
+
+**Four local reds, environment.** `article-order:79` and `article-sections:54` (Mount, Mount/Top, Mount/Bottom) failed on this worktree's site build of 5 Dec, which predates the link fix's templates: the "Often confused with" line is still raw wikilink text there. Dev's own tree (dev's bundle and dev's two specs) fails the same four ways on the same site. CI builds the site fresh.
+
+## v1.409.0 — The sidebar's foot goes straight to Settings: the cog opens General, the badge opens Account, and Feedback · Terms · Privacy · GitHub ★ N are a last line under the card (SIDE2; the owner, 17 Dec 2026)
+
+**What the owner asked.** "settings make no sense, it should go straight to settings, and the terms, privacy, stars, and
+feedback should be a final line under the user card in side bar or something". The design seat's report chose variant A
+(the orchestrator's ruling 1): the badge's menu (v1.94.0 to v1.408.x) is gone.
+
+**What ships.**
+
+| control | before | now |
+|---|---|---|
+| the cog | opened the badge's menu | opens Settings on General, one press (`_footPress`) |
+| the badge | opened the badge's menu | opens Settings on **Account**, a new group placed second (General stays first; no stored key added, renamed or deleted) |
+| the card under the name | nothing but the name and the guest's link | `small[data-you-known]`: "N mastered · N moves", each part only above 0; "Not saving on this device" in amber (`data-err`) on a storage error |
+| Feedback, Terms, Privacy, GitHub | the menu's rows and its small line | `.ng-last`, a last line under the card: four real controls, each a 36 px target (24 of line, 12 under it, 6 either side); under 380 px the word "GitHub" goes and its star stays |
+| GitHub ★ N | asked at the menu's first render | asked when the sidebar opens, never before the person's first press on the page; once a page, cached a day; "GitHub ★" when it fails |
+
+Account holds what the menu held: who you are (the address only inside the analytics mark, `_addressMarkup`), Create
+account and Log in for a guest or an unverified account (Offline), Sign out for an account, the storage error's full
+sentence, "Mastered N · P%" with its list (Show them), and "Moves known N of M" in this ruleset. Sign out closes Settings
+before it signs out (an owner change remounts the app; Settings belongs to the account that opened it). Focus goes back to
+the opener after a key press only (`_modalBack`, set when the click's `detail` is 0; `closeModal` focuses it once).
+
+**The card never asks for the corpus total.** `_movesKnown(fresh)` is split out of `_movesKnownLine`: N alone, cached on
+`_movesIdx`'s object as `known`, null (never 0) when a known seat's hand cannot be dealt. Account's line passes
+`fresh` so it deals again each time (tests/moves_account_safety.test.mjs requires it); only Account walks every seat for M.
+
+**Events.** `neural_account_menu_opened` ended with the menu (its `signed_in` property has no successor);
+`neural_settings_opened` carries the group (`tab`: `app` from the cog, `account` from the badge) and where (`from`: `cog`, `account`). docs/SEO.md has the table.
+**Privacy page: not in this PR.** content/privacy.md still says the GitHub star count is "shown in the account menu". The
+one-sentence fix was made and taken out again: the census's content receipt covers all of content/** (golden_provenance's
+ContentGuard; tests/quartz_dates_contract.test.mjs went red with "no current-content verdict"), so even a word in a table
+cell needs a guarded capture. The orchestrator's (b): the LINK1 content PR carries the sentence with its own capture.
+
+**What the prototype did not cover, proven here** (the orchestrator's ruling 5; e2e/journeys/sidebar-foot.spec.ts, the
+old account-menu.spec.ts renamed and rewritten): offline (the session check fails on a reload: the card says Offline,
+Account explains it and keeps Create account and Log in); a hand that cannot be dealt (the card leaves the moves out,
+Account prints no row); a gi / no-gi flip made in Settings with the drawer open (the card and Account count the new
+ruleset at once); a real sign-out through the auth facade, the stand-in cloud holding the account's list and the sign-out
+held open (Settings shut before it is asked; Guest after; the guest holds none of the account's lists, the cloud still
+does); the address inside the no-capture mark (and nowhere outside it in Account).
+
+**The checklist is the spec.** Every row the menu held has a home, one `test.step` a row, guest and signed in, 1440x900 by
+mouse and 390x631 by touch. Lost in function: the address row's tooltip (Account prints the whole address, wrapped).
+
+**12 px of air above the last line (the orchestrator's ruling, after save-lines.spec.ts went red).** The design stood the
+line flush under the 48 px row, taking the guest's Save / Log in's bottom 7.5 px. The Save stays a whole 44 px target and no
+gate is relaxed: `--ng-you-pb` is 48 (4 x the foot's 12 px inset), so the map's player, on the same token, stands 36 px above
+dev's seat. sidebar-foot.spec.ts claim 7 samples both targets at their edges on the real foot (1440x900, 390x631, 360x640,
+as Log in and as Save); claim 9 proves the open sidebar at 390x631 holds everything at full size, guest and signed in (the
+list keeps 360 px), so the 8 px fall-back was not needed.
+
+**The film's bar over the risen player.** At 390x631 with the page closed the film's bar, docked at the reader's tray
+bottom, met the player's box (history-replay.spec.ts, "the page closed (631)"). He is meant to step aside (`_paintMapYou`,
+`data-crowd`) and did not: its last call read the bar at opacity 0, the first frame of `ngCardInX`, as absent. The check now
+counts an arriving surface (opacity 0 with a finite animation running; an endless pulse is not an entry), and the dock's
+`requestAnimationFrame` asks once. A new test there measures with the map's pump standing still, so only the dock's frame
+can have decided.
+
+**The independent reader (Opus, tier 3), PR #554.** Twelve invariants put to it, none broken; verdict MERGE. Of its six
+follow-ups, four were fixed here, each at the code:
+1. `updateAccountUI` drew Settings again on every call (this PR added the call, so Account names who you are). auth-js
+   reports the same account again on a tab's return and on every token refresh (`_applyUser`), so a daily goal half typed
+   in Settings (it commits on `change`) and its focus went. Now drawn again only when the account, its address or offline
+   changes (sidebar-foot.spec.ts claim 10, through `_applyUser` with the same account; mutant foot-who).
+2. The card's "Not saving on this device" waited for the next badge paint: `_persistNow` repaints the card when a write's
+   result flips the flag (claim 11, a real refused `setItem`; mutant foot-err-now).
+3. `_footPress` kept the opener when `openSettings` refused to open (`!_progressCurrent()`), for a later unrelated close to
+   focus: cleared on a refusal.
+4. `_addressMarkup` escapes the address it writes as HTML (it did not since before this PR; Account now shows it to every
+   signed-in player).
+Left, named: Settings' render deals every known seat again for Account's "Moves known" (`_movesKnownLine(true)`), and the
+card re-deals on a grade (cost, not a fault, measured nowhere); the link's 44 px target meets the first 3 px of the card's
+text (not a control); `foot-gi-repaint` may also be killed by `_refreshGameplanUI`'s own later repaint (it was killed at
+its claim three times).
+
+**The PR's own e2e-full went red three times, all from the foot's 36 px** (the full suite on the PR's
+build at bea16be2d: one red in each of three shards). Each was a real consequence of the risen foot, not a flake, and none was found locally: the survey ran every spec that
+names the foot, the player or the menu, not every spec whose geometry the foot moves. Fixed at the code:
+1. card-section, 1024x768, "every point of Previous's target is Previous's": the risen player's play stood over the card's
+   Previous arrow. The crowd check measured the arrows' nav, whose box is the face's width; the arrows hang outside it
+   (`right:100%`), so the corner never saw them. It measures each arrow now, and the reader's layout pass that places them asks
+   the player in that pass (test mode pumps no map frame after it; on a device the map's next frame would have decided, a frame
+   late). Mutants crowd-arrows (runner) and crowd-reader (by hand: reader.js is its own artifact).
+2. lists-menu, 390x631, "the menu covers no card of the hand": a long list's last row scrolled to the list's middle stood 15 px
+   short of room above for its five-row menu, which hung below over the hand. (Measured: the hand's tray 274..498, the row
+   274..318, the menu 281 px; of the cards it covered, the first two lie under the drawer, the third shows 12 px beside it.)
+   The drawer's list now scrolls the row down by what it lacks (the 8 px gap and the inset), only when the menu fits neither
+   above nor below clear of the hand, and only while the row stays in the list's box. Mutant list-room.
+3. master-list, 1440x900, "which ends at the screen's bottom, the slab and the you row": a literal 130 px for the foot; the
+   bound now follows `--ng-you-pb` (130 + pb - 12), as tight as before (146 of 166).
+
+**The second e2e-full (1b9846ba8) went red once, from that fix:** reading-media-placement 390, "…without fixed overlap or
+resize loops", one write in a settled pass. The reader's pass now asks the player, so `data-crowd` toggles inside it; the
+index read its foot's controls (`[data-map-foot]`) by computed `visibility`, which helmet.html's fade hides 0.2 s after the
+attribute, so that pass still saw him and a later one moved the band. It now drops a `data-crowd` control at once. 15 runs
+each, no retries: that build 12 red, dev ba131c470 8 red (the same write; FLAKY1's), the fix 0. Mutant index-crowd leaves
+that case green on the merged tree (5 of 5), so reader-index-band pins it with a fixture. Dev v1.405.0 and v1.408.0 merged in.
+
+**Round 1, the orchestrator's reader on 768143412: MERGE AFTER FIXES.** Each fix's test was red on 768143412 first.
+- No request for the star count before the person's first press on the page. Boot opens the sidebar itself on a category
+  page and on a share-link arrival, and the first cut asked there (red first: `/` 0 requests, /Positions 1, a share-link
+  arrival 1). `_refreshGhChip` waits for a press this app saw (`_firstPress`, from the two page-wide
+  listeners; not `navigator.userActivation`, which Chromium carries over a same-origin navigation); a stored count paints
+  at once; the link's name carries the count.
+- A failed or refused sign-out opens Account again, its status line above Sign out (the announcer's line stood under a
+  phone's open drawer, unread); `closeModal` lifts it, so the next press, a success and a close each take it away.
+- An account with no address is named by its name; a long address wraps (60 characters ran 72 px past its row at 390);
+  `neural_settings_opened` carries `from`.
+- Units now hold a refused, thrown or overtaken sign-out, and Settings open on Account while offline, then back.
+Mutants, each red at its claim: first-press and first-press-ask (runner); signout-event, -refused, -stale, -overtaken,
+-reopen, -line, -over, -lift and offline-back (units, by hand). gh-at-boot is retired: a call at boot now asks nothing.
+
+**Round 2, the same reader on 3dbf275db: MERGE AFTER FIXES.** Each fix's test was red on 3dbf275db first.
+- The first press is an activation: a tap, a mouse click, a key's or an assistive tool's activation of a control. A pan, a
+  scroll, a scroll key, a lone modifier and a script's click are not. The app reads a trusted `click` on the window
+  (`_firstPress`); a mouse that drags still ends in one, so a click a pointer made counts only under the map's own tap
+  travel (`moved < 5`). Round 1 counted any pointer down or key: a finger that scrolled the list asked, and so did Space.
+- A failed sign-out opens Account again only on the page as the press left it (`_pageStamp`: every trusted pointer down
+  or new key since, every modal opened or shut, the address); otherwise the announcer alone says it. The request has no
+  time limit, and its failure could land over a roll begun since.
+- The failure's line belongs to the opening the failure made (`from` "signout_failed"); no other opening draws it.
+- Every opening of Settings says where it came from: `cog`, `account`, `reader`, `signout_failed`.
+Mutants, each red at its claim: press-trusted, press-click, press-drag and first-press-shut (runner; first-press and
+first-press-ask again on the round's bundle); signout-stamp (units, and claim 15), signout-tab (units, and claim 14's read
+at 390), signout-line-sticky, signout-line, signout-reopen, and round 1's unit mutants again. signout-over and
+signout-lift are retired with the code they mutated.
+
+**Mutants** (tests/artifacts/neural_app_mutants.mjs, each against a green baseline of the same spec and grep):
+
+| mutant | what it does | spec, test | red at |
+|---|---|---|---|
+| foot-tabs | the cog opens Account, the badge General | sidebar-foot, the checklist (guest, 1440) | "the cog opened General" |
+| foot-tabs-badge | the badge opens General | sidebar-foot, the checklist (guest, 1440) | "the badge opened Account" |
+| foot-total | the card reads `_movesKnownLine()` (the corpus walk) | sidebar-foot, the card's count | "no corpus walk: `_movesTotals` was never counted" |
+| gh-at-boot | `updateAccountUI` asks for the star count (boot) | footer-feedback, the GitHub link | "no request before the sidebar opens" |
+| foot-signout-order | Sign out asks the facade first, closes Settings after | sidebar-foot, sign out (1440); tests/settings_presentation.test.mjs 22 | "Settings was shut BEFORE the sign-out was asked" |
+| foot-focus | `_footPress` keeps the opener after a tap too | sidebar, N3 (a finger on the badge) | "a tap's Settings hands no focus back to the badge" |
+| foot-focus-key | `closeModal` never focuses the opener | sidebar, the keyboard walk | "focus is back on the cog" |
+| foot-pb | the map's player keeps the old 12 px seat (`.ng-mapyou` bottom) | belt-avatar, claim 1 | "on the very spot of the foot's avatar (#13)" |
+| foot-false-zero | a failed deal counts as 0 (both guards) | sidebar-foot, a hand that cannot be dealt | "no moves row: never 'Moves known 0 of …'" |
+| foot-gi-repaint | `setGiMode` no longer repaints the card | sidebar-foot, the gi / no-gi flip | "the card counts no-gi's moves at once" |
+| foot-air | the last line flush under the row again (the design's first cut) | sidebar-foot, claim 7 (1440) | "all nine points of its …" |
+| crowd-arrive | the crowd check reads an arriving surface (opacity 0) as absent | history-replay, the dock's own frame (390x631) | "in the dock's own frame: the player stepped aside" |
+| crowd-dock | the dock's frame no longer asks the player | history-replay, the dock's own frame (390x631) | killed until the CI fixes; SURVIVES alone since (see below) |
+| foot-who | Settings drawn again on every account report | sidebar-foot, claim 10 | "the account reported again: the field is the same" |
+| foot-err-now | the card no longer follows a write's result | sidebar-foot, claim 11 | "the write refused: the card says so at once" |
+| crowd-arrows | the crowd check blind to the card's arrows again | card-section, 1024x768 | "every point of Previous's target is Previous's" |
+| list-room | the list makes no room above a row's menu | lists-menu, a long list's last row (390x631) | "the menu covers no card of the hand" |
+| crowd-reader | the reader's layout pass no longer asks the player (by hand) | card-section, 1024x768 | "every point of Previous's target is Previous's" |
+| crowd-dock + crowd-reader | neither the dock's frame nor the reader's pass asks (by hand) | history-replay, the dock's own frame | "in the dock's own frame: the player stepped aside" |
+| index-crowd | the index reads a crowded control by its visibility alone, 0.2 s late (by hand) | reader-index-band, a control told to step aside | "the pass its toggle asks for runs the band on" |
+
+Nineteen of twenty killed at their claims, each against a green unmutated baseline of the same spec and grep (the runner's
+receipt for its fifteen rows, all run together on the merged bundle: restored true; gh-at-boot retargeted to
+`updateAccountUI`'s new end). The one survivor is crowd-dock ALONE, since the CI fixes: the reader's layout pass asks the
+player too, so with either call removed the other decides within the test's two frames (crowd-reader alone also leaves
+that test green); removed together they turn it red. Two guards for one claim, pinned as a pair; the runner row became a
+note, as the runner serves no mutated reader.js. crowd-arrive SURVIVED its first row, run on "the page closed
+(631)": that test pumps 1.5 s of the map's frames after the shut and a later frame reads the bar opaque, so it is blind to a
+player left under the bar for those frames; the row moved to the dock-frame test, which also holds an entry at its start by
+hand (a second pin that does not depend on which frame the dock lands in).
+foot-signout-order is not a runner row: Settings' presentation is the deferred ES module app/settings-ui.js, which the
+runner's Script check refuses; it was applied to the served file by hand, run once, and the file put back (byte-compared),
+and its unit mutant (BJJ_SETTINGS_UI_SOURCE) is killed too.
+
+**The survey.** 45 tracked files named the menu (`git grep`, the archive and the capture-generated
+forward/every-screen/manifest.json left out), all read and moved: 33 journeys, the DSL, the auth fixture, the screens
+recipes and inventory, the app's four sources, two units, two probe scripts, the capability table (25 rows), the mutant
+records, the Forward handle. Left as they are, named: source/quartz/components/scripts/authUI.inline.ts's
+comment ("account menu"; a frozen surface, D-01), the Forward catalog's own menu scenes (forward/shared/components-core.js,
+forward-components.spec.ts: a design mock with no parity gate, CLAUDE.md §6.8), the every-screen manifest (written by the
+next capture, which re-shoots the three renamed rows), and traps-neural.md's z-ladder instance (history).
+No deploy-gate row's title changed; `deploy_gate.mjs check --listed`: 64 rows, Playwright lists 64, set-equal.
+
+**Size** (clean served app dirs, check_payload_budget.py): eager gzip 398,769 → 397,962 B before the merges (−807; −1,081
+before the ruling's air and the fixes), 398,373 B after round 1, 398,523 B after round 2, 398,536 B on the sync with dev
+v1.408.4 (1,464 B under the action line). Deferred raw 595,879 B after round 1, +2,450 on dev's 593,429 (+2,399
+app/settings-ui.js, +51 app/reader.js: its pass asks the player, the index's crowd rule); 595,983 B on the sync, +2,425 on
+dev v1.408.4's 593,558 (+2,397 app/settings-ui.js, +28 app/reader.js: dev now carries the crowd rule itself). The ceiling
+stepped to measured use five times, each in its own commit (the orchestrator's go); 4,017 B remain of the owner's 600,000.
+
+**The sync with dev v1.408.4** (TOCR1, FLAKY1 and FLAKY2 together). By hand: the version (1.409.0 kept), this archive (both
+sides whole, under the one raise both carry), reader.src.js's column line taken from dev exactly (in range or `any`, and not
+`data-crowd`; this branch carried the same `data-crowd` read), budget_site.json and the build fingerprint taken from dev,
+then the ceiling stepped and the app rows re-seeded last. Both mutant files merged with both sides' rows. The meeting
+points on the merge's clean build (sidebar-foot, footer-feedback, toc-right, reader-index-band, reading-media-placement at
+390 and 280, winbar-states): 93 passed, 1 skipped by design (a computer's "Show article" pill at 390), 1 red, classified
+before any rerun. It was dev's new 280px pin, at its premise ("the shown player ends the band"): where the two branches
+meet, not an app fault. This branch's reader pass ends by asking the player, so the pass that counts the shown player also
+tells him to step aside, and the pass it asks for runs a frame later; read two frames after `layout()`, the premise saw the
+fade's band. It is now read straight after `layoutNow()`, the claim unchanged. Dev's original: red 3 of 3 at the premise on
+the merge, green 5 of 5 on the merge with crowd-reader applied (the ask is the whole cause). The read-at-once test: green
+10 of 10 on the merge and 5 of 5 with crowd-reader; index-crowd-late still red 10 of 10 at its claim; the file 24 passed.
+
 ## v1.410.0 — The app tells the edge who is reading (WALL2, part 2; the orchestrator's brief and the design approved on 17 Dec 2026)
 
 Both holds stay off (`NG_METER.on` false in `neural/src/meter.src.js`; the Pages variable `METER_HOLD` unset). With them off nothing new is sent, read or written: no header on any page fetch, the device's key never read (`e2e/journeys/wall-proof.spec.ts`, the first journey).

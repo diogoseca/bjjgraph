@@ -91,8 +91,7 @@ for (const touch of [false, true]) {
       const j = journey(page)
       await j.boot("/")
       await press(page, ".ng-logo", "open the drawer", touch)
-      await press(page, ".ngAcctChip", "the badge", touch)
-      await press(page, "[data-menu-settings]", "Settings", touch)
+      await press(page, ".ng-you-cog", "the cog: Settings", touch)
       await press(page, '[data-settings-tab="flashcards"]', "the Flashcards tab", touch)
       const row = page.locator("[data-answer-mode]")
       await expect(row, "the Answer mode row").toHaveCount(1)
@@ -439,7 +438,7 @@ for (const touch of [false, true]) {
       })
       const goal = () => page.evaluate(() => (window as W).__neural.challengeProgress("white.recall").done)
       expect(await goal(), "premise: not yet proven from memory").toBe(false)
-      // the account menu and Settings fade in, and `press` refuses a control under effective opacity 0.5 (the neutral
+      // Settings fades in (the cog opens it since v1.409.0; the badge's menu, which faded in too, until then), and `press` refuses a control under effective opacity 0.5 (the neutral
       // control met it once in two): wait until the control is fully shown, then press it where it is
       // A MISSING ELEMENT IS NOT SHOWN (SET1, v1.295.3): this read 1 for no element at all, so on Settings' first opening it passed
       // before the lazy Settings drawing existed, and the press that follows then met the group button mid-way through the card's
@@ -451,9 +450,8 @@ for (const touch of [false, true]) {
         return a
       }, sel), { message: sel + " is fully shown" }).toBeGreaterThan(0.99)
       const settings = async () => {
-        await press(page, ".ngAcctChip", "the badge", touch)
-        await shown("[data-menu-settings]")
-        await press(page, "[data-menu-settings]", "Settings", touch)
+        await shown(".ng-you-cog")
+        await press(page, ".ng-you-cog", "the cog: Settings", touch)
         await shown('[data-settings-tab="flashcards"]')
         await press(page, '[data-settings-tab="flashcards"]', "the Flashcards tab", touch)
       }
@@ -479,7 +477,7 @@ for (const touch of [false, true]) {
       expect(await page.evaluate(({ key, qh }) => (window as W).__neural.stage[key][qh], live!), "a right pick leaves the card at 2").toBe(2)
       expect(await goal(), "the from-memory goal waits").toBe(false)
       // how a player gets it back: choose Auto; the next card of the deck, at 2, asks front and back.
-      // (v1.293.0: Settings is reached from the badge, and Master the game's foot is its own navigation, so the player goes
+      // (v1.293.0: Settings is reached from the sidebar's foot, the cog since v1.409.0, and Master the game's foot is its own navigation, so the player goes
       // back by the brand, to Last rolls, chooses Auto there, and presses Practise here again. The place then opens on its
       // first card not answered today, the rule of every door into a place: the "next card" this step used to page to.)
       await foldPractice(page, touch)   // v1.400.0 (lab #65): the dimmed head folds the card, back where it was opened from

@@ -383,7 +383,8 @@ test.describe("on the phone", () => {
  * `z-index:auto` stood in the drawer's rule "so the bar would not paint over the drawer's menus", and its mutant survived
  * twice (the reader's M6, then mine): the account's menu, the one thing that opens over the bar's row, is drawn on the
  * root plane and stands over the bar whatever the bar's own z. The declaration is gone and the claim with it. What a
- * player needs there IS asserted: the menu's items over the bar's row are each reached by a touch.
+ * player needs there IS asserted: the menu's items over the bar's row were each reached by a touch. The menu went in v1.409.0
+ * (SIDE2); what stands there now is the foot itself, and every item of it is reached by a touch with the film running.
  *
  * Mutants (each alone, in the served bundle, a clean control first):
  *   B1 the bar back under the drawer's head (`_seatReplayBar`) → "…no row moves…" at "the film's start moved no row: the
@@ -553,7 +554,7 @@ test.describe("on a phone with the drawer open, 390x631 by touch", () => {
     expect(end.paused, "the drawer holds the clock, as before the film").toBe(true)
   })
 
-  test("no control of an open row lies under the bar; its own ✕ is whole; the account's menu opens over it", async ({ page }) => {
+  test("no control of an open row lies under the bar; its own ✕ is whole; every item of the foot takes a touch with the film running", async ({ page }) => {
     const j = journey(page)
     const past = await archivedRoll(j, page)
     await lastRollsByTouch(page)
@@ -591,17 +592,14 @@ test.describe("on a phone with the drawer open, 390x631 by touch", () => {
     expect(label.text.length, "its words are written").toBeGreaterThan(3)
     expect(label.left, "and start on the screen").toBeGreaterThanOrEqual(0)
 
-    // THE ACCOUNT'S MENU OPENS UPWARD FROM THE FOOT, RIGHT OVER THE BAR'S ROW: over it, not under it. (It is the root
-    // plane's, so this holds whatever the bar's own z; the step is here for what a player needs, not as a z-index pin.)
-    await tapOn(page, ".ngAcctChip", "the badge at the drawer's foot")
-    await expect(page.locator(".ng-account-menu")).toBeVisible()
-    await page.waitForTimeout(350) // the menu's own entry
-    const menu = await reach(page, ".ng-account-menu button, .ng-account-menu a[href]", { left: 0, top: 0, right: 390, bottom: 631, width: 390, height: 631 })
-    const overBar = menu.filter((m) => m.underBar) // (`underBar`: its box and the bar's meet)
-    expect(overBar.length, "premise: the menu's items stand over the bar's row").toBeGreaterThan(0)
-    expect(overBar.filter((m) => !m.hit).map((m) => m.what), "the account's menu opens over the film's bar: every item of it there is reached by a touch").toEqual([])
-    await tapOn(page, ".ngAcctChip", "the badge again, to put the menu away")
-    await expect(page.locator(".ng-account-menu")).toBeHidden()
+    // EVERY ITEM OF THE FOOT TAKES A PRESS WITH THE FILM RUNNING (SIDE2, v1.409.0): the goal slab, the badge, the guest's link,
+    // the cog and the last line (Feedback, Terms, Privacy, GitHub), each whole on the screen and what a touch at its middle, both
+    // ends and top and bottom reaches. Until v1.409.0 this step opened the account's menu upward over the bar's row and pressed its
+    // items; the menu is gone, and the foot's own items are what stand there now.
+    const foot = await reach(page, ".ng-acctwrap button, .ng-acctwrap a[href]", { left: 0, top: 0, right: 390, bottom: 631, width: 390, height: 631 })
+    expect(foot.map((c) => c.what), "premise: the foot's items, the last line's four among them").toEqual(expect.arrayContaining(["Feedback", "Terms", "Privacy", "GitHub ★"]))
+    expect(foot.length, "premise: the slab, the badge, the cog and the last line's four at least").toBeGreaterThanOrEqual(7)
+    for (const c of foot) expect(c, `the foot's "${c.what}": whole on the screen and reached by a touch, the film running`).toMatchObject({ whole: true, hit: true })
     expect((await barGeo(page)).film, "premise: the film is still running").toBe(true)
 
     // the drawer shut (how a phone watches the film): the bar is on the map again, docked as before; opened, it is back
@@ -1121,6 +1119,61 @@ for (const [vw, vh] of [[390, 631], [390, 844]] as const) {
     })
   })
 }
+
+/**
+ * THE MAP'S PLAYER STEPS ASIDE IN THE FRAME THE FILM'S BAR DOCKS OVER HIM (SIDE2, v1.409.0). The player rose with the
+ * sidebar's foot (`--ng-you-pb`), so at 390x631 with the page closed the bar, put back on the map when the drawer shuts, meets
+ * his box, and he must not stand pressable under it (the claim above, "it covers no control but the hand…"). Two faults hid
+ * him late: the crowd check read the arriving bar (`ngCardInX` starts it at opacity 0) as absent, and only the map's next frame
+ * asked again. The app now counts an arrival and asks in the dock's own frame (`_renderReplayBar`'s requestAnimationFrame).
+ * Measured here with the map's pump standing still (test mode: the map draws only on `advance`), so only the dock's own frame
+ * or the reader's layout pass (which asks the player too since the PR's e2e-full fixes) can have decided: two browser frames
+ * after the tap, no pump.
+ * Mutants: crowd-dock and crowd-reader (the dock's frame, the reader's pass no longer asking) TOGETHER → red here; either alone
+ * leaves it green, the other deciding in time (both by hand; the archive's v1.409.0 entry). crowd-arrive (the arrival read as
+ * absent again) → red here, at
+ * "in the dock's own frame": the frame that asks reads the bar at the first frame of its entry, opacity 0, so without the
+ * arrival rule it asks and is told the corner is free. crowd-arrive SURVIVED its first row, which ran the claim above ("the page closed
+ * (631)"): that test pumps 1.5 s of the map's frames after the shut, and a later one reads the bar opaque, so it is blind to a
+ * player left under the bar for those frames. The step below holds an entry at its start by hand, a second pin that does not
+ * depend on which frame the dock lands in.
+ */
+test.describe("on a phone the film's bar docks over the map's player, 390x631 by touch", () => {
+  test.use({ viewport: { width: 390, height: 631 }, hasTouch: true, isMobile: true })
+  test("the player steps aside in the dock's own frame, before the map draws again", async ({ page }) => {
+    const j = journey(page)
+    const past = await archivedRoll(j, page)
+    await PLACES["the page closed"](j, page)
+    await dismissRewards(page)
+    await tapOn(page, ".ng-logo", "the logo")
+    await tapOn(page, '[data-view="history"]', "Last rolls")
+    await tapOn(page, `[data-replay-roll="${past.ts}"]`, "the past roll's replay control")
+    await j.advance(300)
+    await tapOn(page, ".ng-explorer-close", "shut the drawer: how a phone watches the film")
+    const seen = await page.evaluate(async () => {
+      await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))
+      const a = (window as any).__neural, bar = document.querySelector("[data-replay-bar]") as HTMLElement, box = a.mapYouRef.current as HTMLElement
+      const b = bar.getBoundingClientRect(), m = box.getBoundingClientRect()
+      return { drawer: !!a.deckShown, docked: !bar.hasAttribute("data-in-drawer") && !!bar.style.bottom, meets: b.bottom > m.top - 8 && b.left < m.right + 8, crowd: box.hasAttribute("data-crowd"), play: getComputedStyle(box.querySelector("[data-map-play]") as HTMLElement).pointerEvents }
+    })
+    expect([seen.drawer, seen.docked, seen.meets], "premise: the drawer shut, the bar docked on the map and meeting the player's box").toEqual([false, true, true])
+    expect([seen.crowd, seen.play], "in the dock's own frame: the player stepped aside and his play takes no press").toEqual([true, "none"])
+    // AN ARRIVAL COUNTS, HELD BY HAND: the bar caught at the first frame of its entry (`ngCardInX` from opacity 0, the frame the
+    // probe found the map asking in, and the dock's own): the entry restarted and set to its start within one task (time does not
+    // move inside a task), running at opacity 0 while the player is asked.
+    const arrival = await page.evaluate(() => {
+      const a = (window as any).__neural, bar = document.querySelector("[data-replay-bar]") as HTMLElement, box = a.mapYouRef.current as HTMLElement
+      bar.style.animation = "none"; void bar.offsetWidth; bar.style.animation = ""
+      const entry = bar.getAnimations().find((x) => (x as any).animationName === "ngCardInX")
+      if (entry) entry.currentTime = 0
+      const read = { found: !!entry, opacity: getComputedStyle(bar).opacity, state: entry?.playState }
+      a._paintMapYou()
+      return { ...read, crowd: box.hasAttribute("data-crowd") }
+    })
+    expect([arrival.found, arrival.opacity, arrival.state], "premise: the bar's entry restarted, running, at opacity 0").toEqual([true, "0", "running"])
+    expect(arrival.crowd, "a bar at the first frame of its entry still takes the corner: the player stays aside").toBe(true)
+  })
+})
 
 test("on a desktop the film's bar stands in the middle of the map beside the drawer, and in the middle of the screen with it shut", async ({ page }) => {
   const j = journey(page)

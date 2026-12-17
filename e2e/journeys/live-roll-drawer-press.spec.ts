@@ -22,7 +22,8 @@ import { journey } from "../dsl"
  * press on a place does what dev does: it leaves the roll (ESC2: free roam, the address the site's root), and the press after
  * that, in free roam, stages the place.
  * THE CHECKERS OF THE FIXES (two more roads into the same press, each a live roll the first cut let through):
- *  - a press that shuts a menu (the badge's) over a live roll beside the open drawer: it was "spent", and a spent press went on
+ *  - a press that shuts a menu (the badge's until v1.409.0, SIDE2; a list menu over the drawer since, `j.openListMenu`) over a
+ *    live roll beside the open drawer: it was "spent", and a spent press went on
  *    to the place, filing the roll and staging a fresh one; now it shuts the menu and nothing else (only a film's spent press,
  *    which ended the film, goes on: map-press-closes-page.spec.ts, BGCLOSE-R1's F6);
  *  - a mouse resting on another place beside the drawer names it (the hover's look, `ngHoverLook`, while the drawer holds the
@@ -113,11 +114,10 @@ test("a press that shuts a menu over a live roll beside the open drawer shuts th
   await j.clickByMouse(".ng-logo", "the drawer icon")
   const p = await point(page, "own")
   expect(p, "premise: the orb you stand on, beside the drawer").not.toBeNull()
-  await j.clickByMouse(".ngAcctChip", "the badge")
-  await expect(page.locator("[data-menu-mastered]"), "premise: the badge's menu is open").toBeVisible()
+  await j.openListMenu()   // a menu over the drawer: the badge's until v1.409.0 (SIDE2), a list menu since, the one menu left that spends its press
   await page.mouse.move(p!.at[0] - 20, p!.at[1] - 20); await page.mouse.move(...p!.at)
   await page.mouse.click(...p!.at); await j.advance(300)
-  await expect(page.locator("[data-menu-mastered]"), "the press shuts the menu").toBeHidden()
+  await expect(page.locator("[data-list-picker]"), "the press shuts the menu").toHaveCount(0)
   expect(await roll(page), "a press that shuts the menu shuts it, and the same roll goes on").toEqual({ ...live, drawer: true, running: false })
   expect(errors, "no page error").toEqual([])
 })

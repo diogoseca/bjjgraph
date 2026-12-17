@@ -1,6 +1,7 @@
 /** EVERY SCREEN: recipes for the inventory slice "pane-a" (SCREENS1). Helpers and the rules for `via`: ./recipes.ts.
  *
- * The drawer, Settings, the badge and its menu, sign-in, Feedback, the legal box, Last rolls and the lists' menus. Every setup
+ * The drawer, Settings, the badge and Settings' Account (its menu until v1.409.0, SIDE2), sign-in, Feedback and the legal box
+ * from the foot's last line, Last rolls and the lists' menus. Every setup
  * is copied from the journey that already reaches the state (named beside each recipe), with the same seeds, rigs and payload
  * rules; a recipe adds the presses a player makes (a mouse click at 1440, a touch tap at 390, at the measured centre, after
  * the control is scrolled into its own scroller's view the way a thumb or a wheel brings it) and a proof that the state is on
@@ -61,16 +62,27 @@ async function openDrawer(c: Ctx) {
   if (!(await c.page.evaluate(() => !!(window as W).__neural.deckShown))) await press(c, ".ng-logo", "the drawer icon")
   await expect(c.page.locator(".ng-drawer-head"), "the drawer is open").toBeVisible()
 }
-/** The badge's menu: the drawer, then the badge at its foot (dsl.ts `openAccountMenu`, by touch on a phone). */
-async function openMenu(c: Ctx) {
+/** Settings' Account: the drawer, then the badge at its foot (dsl.ts `openAccount`, by touch on a phone). Until v1.409.0
+ *  (SIDE2) the badge opened its own menu, and these recipes pressed its rows. */
+async function openAccount(c: Ctx) {
   await openDrawer(c)
   await tap(c, ".ngAcctChip", "the badge")
-  await expect(c.page.locator(".ng-account-menu[data-open]"), "the badge's menu is open").toBeVisible()
+  await expect(c.page.locator('[data-settings-group="account"]'), "Settings is up on Account").toBeVisible({ timeout: 30_000 })
+  await c.j.settingsAtRest()
 }
-/** Settings the way a player opens it: the badge, then its Settings row (notifications-tab.spec.ts `openSettingsFromMenu`). */
+/** the foot's cog: Settings, without waiting for its module (the loading recipes hold it) */
+async function pressCog(c: Ctx) {
+  await openDrawer(c)
+  await tap(c, ".ng-you-cog", "the cog")
+}
+/** a word on the foot's last line: Feedback, Terms or Privacy (dsl.ts `pressLast`) */
+async function pressLast(c: Ctx, item: "feedback" | "terms" | "privacy") {
+  await openDrawer(c)
+  await tap(c, `[data-last="${item}"]`, item)
+}
+/** Settings the way a player opens it: the cog at the sidebar's foot (notifications-tab.spec.ts `openSettingsFromMenu`). */
 async function openSettings(c: Ctx) {
-  await openMenu(c)
-  await tap(c, "[data-menu-settings]", "Settings")
+  await pressCog(c)
   await expect(c.page.locator('[role="tablist"][data-settings-tabs]'), "Settings drew its group list").toBeVisible({ timeout: 30_000 })
   await c.j.settingsAtRest()
 }
@@ -330,8 +342,7 @@ export const recipes: Record<string, Recipe> = {
     via: "fault",
     run: async (c) => {
       await guest(c, "/", { payloads: { "**/app/settings-ui.js*": { never: true } } })
-      await openMenu(c)
-      await tap(c, "[data-menu-settings]", "Settings")
+      await pressCog(c)
     },
   },
   // settings-lazy.spec.ts: the module's fetch answers 503
@@ -341,8 +352,7 @@ export const recipes: Record<string, Recipe> = {
       await guest(c, "/", { beforeNavigate: async (p) => {
         await p.route(/\/static\/neural\/app\/settings-ui\.js(?:\?|$)/, (r) => r.fulfill({ status: 503, contentType: "text/javascript", body: "" }))
       } })
-      await openMenu(c)
-      await tap(c, "[data-menu-settings]", "Settings")
+      await pressCog(c)
     },
   },
   "settings-general": group("app"),
@@ -460,16 +470,16 @@ export const recipes: Record<string, Recipe> = {
       await scrollTo(c, '[data-save-line="belt"]')
     },
   },
-  // account-menu.spec.ts / sidebar.spec.ts: the badge's menu, Create account
+  // sidebar-foot.spec.ts / sidebar.spec.ts: the badge's Account, Create account
   "auth-create": {
     via: "presses",
     expectText: "Create your account",
-    run: async (c) => { await guest(c); await openMenu(c); await tap(c, "[data-menu-create]", "Create account") },
+    run: async (c) => { await guest(c); await openAccount(c); await tap(c, '[data-settings-group="account"] [data-account="create"]', "Create account") },
   },
   "auth-login": {
     via: "presses",
     expectText: "Welcome back",
-    run: async (c) => { await guest(c); await openMenu(c); await tap(c, "[data-menu-login]", "Log in") },
+    run: async (c) => { await guest(c); await openAccount(c); await tap(c, '[data-settings-group="account"] [data-account="login"]', "Log in") },
   },
   // The create form submitted with an address. The auth fixture stands in for the backend (no real network: the harness
   // aborts every off-origin request); its synthetic SDK has no sign-up, so one is added to its client here answering as a
@@ -496,8 +506,8 @@ export const recipes: Record<string, Recipe> = {
       } })
       await waitNeuralAuthOwner(c.page, null)
       await c.j.advance(1200)
-      await openMenu(c)
-      await tap(c, "[data-menu-create]", "Create account")
+      await openAccount(c)
+      await tap(c, '[data-settings-group="account"] [data-account="create"]', "Create account")
       await tap(c, '.ng-modal input[type="email"]', "the email field")
       await c.page.keyboard.type(PLAYER.email)
       await tap(c, '.ng-modal input[type="password"]', "the password field")
@@ -516,13 +526,14 @@ export const recipes: Record<string, Recipe> = {
     },
   },
 
-  // ---- the badge's menu and its dialogs ------------------------------------------------------------------------------
-  "account-menu-guest": { via: "presses", run: async (c) => { await guest(c); await openMenu(c) } },
-  "account-menu-signed-in": { via: "presses", run: async (c) => { await account(c); await openMenu(c) } },
+  // ---- Settings' Account, which the badge opens (the badge's menu until v1.409.0, SIDE2) ------------------------------
+  "settings-account-guest": { via: "presses", run: async (c) => { await guest(c); await openAccount(c) } },
+  "settings-account-signed-in": { via: "presses", run: async (c) => { await account(c); await openAccount(c) } },
   // A full or blocked browser storage: every write of this player's progress throws QuotaExceededError (injected), and the
-  // next save the app makes (a press on a category header stores Explore's folds) fails, so the menu says so
-  // (account-menu.spec.ts sets the flag itself; here the store's own failure path sets it).
-  "account-menu-storage-error": {
+  // next save the app makes (a press on a category header stores Explore's folds) fails, so the card at the foot says
+  // "Not saving on this device" and Account says why (sidebar-foot.spec.ts sets the flag itself; here the store's own
+  // failure path sets it).
+  "settings-account-storage-error": {
     via: "fault",
     run: async (c) => {
       await guest(c)
@@ -537,15 +548,16 @@ export const recipes: Record<string, Recipe> = {
       await tap(c, '[data-explore-section="Positions"]', "Positions (its fold is stored)")
       await expect.poll(() => c.page.evaluate(() => (window as W).__neural._progressStorageError || null), { message: "the save failed" }).toBe("storage-unwritable")
       await tap(c, '[data-explore-section="Positions"]', "Positions again, folded")
+      await expect(c.page.locator("[data-you-known][data-err]"), "the card at the foot says so").toHaveText("Not saving on this device")
       await tap(c, ".ngAcctChip", "the badge")
-      await expect(c.page.locator('.ng-account-menu[data-open] p[role="status"]')).toContainText("Progress could not be saved on this device")
+      await expect(c.page.locator('[data-settings-group="account"] p[role="status"]')).toContainText("Progress could not be saved on this device")
     },
   },
-  // account-menu.spec.ts / film-suggest.spec.ts: the menu's Feedback, the ordinary form
+  // sidebar-foot.spec.ts / film-suggest.spec.ts: the foot's last line, Feedback, the ordinary form
   "feedback-modal": {
     via: "presses",
     marker: '[data-feedback-text][placeholder^="What"]',
-    run: async (c) => { await guest(c); await openMenu(c); await tap(c, "[data-menu-feedback]", "Feedback") },
+    run: async (c) => { await guest(c); await pressLast(c, "feedback") },
   },
   // film-suggest.spec.ts: a position whose real dossier has no clip (Mounted Crucifix, top: none authored in the built content; on in gi and no-gi) shows
   // the no-video card, and its "Suggest a video" opens Feedback about that move, asking for the link
@@ -561,14 +573,13 @@ export const recipes: Record<string, Recipe> = {
       await tap(c, suggest, "Suggest a video")
     },
   },
-  // the badge's Terms, then Extended version (legal-pages.spec.ts presses the same button on the arrival box)
+  // the foot's Terms, then Extended version (legal-pages.spec.ts presses the same button on the arrival box)
   "legal-extended": {
     via: "presses",
     marker: ".ng-legal[data-open] [data-legal-ext]",
     run: async (c) => {
       await guest(c)
-      await openMenu(c)
-      await tap(c, "[data-menu-terms]", "Terms")
+      await pressLast(c, "terms")
       await expect(c.page.locator('.ng-legal[data-legal="terms"] [data-legal-short]'), "the box read its page").not.toBeEmpty({ timeout: 20_000 })
       await tap(c, "[data-legal-more]", "Extended version")
     },
@@ -580,8 +591,7 @@ export const recipes: Record<string, Recipe> = {
     run: async (c) => {
       await guest(c)
       await c.page.route((u) => u.pathname === "/terms", (r) => r.abort())
-      await openMenu(c)
-      await tap(c, "[data-menu-terms]", "Terms")
+      await pressLast(c, "terms")
     },
   },
   // history-replay.spec.ts: a past roll's ▶ in Last rolls asks before setting the board there

@@ -7,7 +7,7 @@
  * is player@example.com. Every request off localhost is aborted, so a shoot sends no analytics.
  *
  * A guest practises (four position decks learned and recall-proven, then the app's own save), signs in, and the
- * frames are: the moment of sign-in (after the first landing), then the badge menu.
+ * frames are: the moment of sign-in (after the first landing), then the badge menu (since v1.409.0: Settings on Account).
  *
  *   node tests/artifacts/_guestprog_shoot.mjs <outDir> <publicDir> <label> [port]
  *   label "before" names frames 01-02, "after" 03-04 (NN-what-WIDTH.jpg).
@@ -110,10 +110,11 @@ async function practise(page) {
   })
 }
 const facts = (page) => page.evaluate(() => {
-  const a = window.__neural, m = document.querySelector(".ng-account-menu"), box = a.evRef.current, t = a.evTextRef.current
+  // v1.409.0 (SIDE2): the badge's menu is gone; the badge opens Settings on Account, and "menu" reads that group's controls
+  const a = window.__neural, m = document.querySelector('[data-settings-group="account"]'), box = a.evRef.current, t = a.evTextRef.current
   const range = document.createRange(); range.selectNodeContents(t)
   const lines = [...range.getClientRects()].filter((r) => r.width > 0).map((r) => [Math.round(r.left), Math.round(r.top), Math.round(r.right), Math.round(r.bottom)])
-  return { owner: a._progressOwner.kind, menu: m && m.style.display !== "none" ? [...m.querySelectorAll("button,[data-menu-email],[data-menu-moves]")].map((b) => b.textContent.trim()).filter(Boolean) : null,
+  return { owner: a._progressOwner.kind, menu: m ? [...m.querySelectorAll("button,.ng-set-t")].map((b) => b.textContent.trim()).filter(Boolean) : null,
     line: box.style.opacity === "1" ? (t.textContent || "").trim() : "", lineRects: lines, mastered: a.masteredCount() }
 })
 

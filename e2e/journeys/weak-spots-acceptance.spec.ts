@@ -139,8 +139,7 @@ async function bootPlayer(page: Page, opts: { withoutGiHands?: boolean } = {}) {
 /** Settings, by mouse: the account chip → Settings → a group; act; Esc closes the modal (and only it). */
 async function inSettings(j: any, page: Page, tab: string | null, act: () => Promise<void>) {
   if (await page.locator("[data-practice-page]").count()) await j.clickByMouse("[data-pane-back]", "Back to drawer account controls");
-  await j.openAccountMenu();
-  await j.clickByMouse("[data-menu-settings]", "Settings in the account menu");
+  await j.openSettings(undefined, "Settings by the cog");
   if (tab) { await j.clickByMouse(`[data-settings-tab="${tab}"]`, `the ${tab} group`); await j.settingsAtRest(); }
   await act();
   await page.keyboard.press("Escape");

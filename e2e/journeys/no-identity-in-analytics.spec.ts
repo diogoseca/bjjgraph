@@ -9,15 +9,16 @@ import { installAutocaptureMirror, mirrorEvents, POSTHOG_JS_MIRRORED } from "../
  * replay read what is printed (the NG_NO_CAPTURE note in neural/src/app.src.jsx has the mechanism, quoted from posthog-js 1.447.12).
  *
  * What this pins, signed in as player@example.com / "Player Example" through the real façade and owner host (the SDK is the fixture):
- *  (a) THE REPLAY'S RULE, on the badge, the open account menu and Settings → Notifications: no text node and no attribute outside a
+ *  (a) THE REPLAY'S RULE, on the badge, Settings → Account (the badge's own press opens it since v1.409.0, SIDE2; the open account
+ *      menu, which printed the address, until then) and Settings → Notifications: no text node and no attribute outside a
  *      `ph-no-capture` element carries the address, the name, the local part or the initial. That is rrweb's blockClass as posthog-js
  *      configures it: a blocked element is recorded as its class and size only, nothing under it. The same identity IS on screen,
  *      asserted beside it, so a scan that found nothing because nothing was printed cannot pass.
- *  (b) WHAT AUTOCAPTURE READS for real presses: by mouse on the badge, on the name itself, on the avatar, on the menu's top row and in
- *      Settings; by a real touch tap on a phone. `e2e/fixtures/posthog-autocapture-mirror.ts` is posthog-js 1.447.12's click path,
+ *  (b) WHAT AUTOCAPTURE READS for real presses: by mouse on the badge, on the name itself, on the avatar, on the address in Account,
+ *      on Account's Sign out beside it, and in Settings; by a real touch tap on a phone. `e2e/fixtures/posthog-autocapture-mirror.ts` is posthog-js 1.447.12's click path,
  *      transcribed; every press must be SEEN by it (one event per press), and none of its properties may hold the identity. The badge
  *      press must still be COUNTED (captured, `button.ngAcctChip` in the chain), also when it lands on the name: the owner reads those.
- *  (c) An email-and-password account, whose name IS the address's local part ("player"), on the badge and the menu.
+ *  (c) An email-and-password account, whose name IS the address's local part ("player"), on the badge and in Account.
  *
  * NOT covered: the real posthog-js (the harness is keyless and offline; the mirror was checked against the real library once, locally,
  * see the archive), the import dialog (PR #375 deletes it), text a replay records that is not the identity, copied-text capture (off),
@@ -87,7 +88,14 @@ const counted = (ev: any, what: string) => {
   expect(ev.captured, what + ": the click is still counted: " + JSON.stringify(ev)).toBe(true);
   expect(ev.props.$elements_chain, what + ": counted as the badge").toMatch(/(^|;)button\.ngAcctChip[.:]/);
 };
-const menuOpen = (page: Page) => page.evaluate(() => !!(window as any).__neural._acctMenuOpen);
+/** Settings is up on its Account group: what the badge's press opens (SIDE2, v1.409.0) */
+const accountOpen = (page: Page) => page.evaluate(() => {
+  const a = (window as any).__neural, m = a.modalRef.current as HTMLElement | null;
+  return !!m && m.style.display === "flex" && !!document.querySelector('[data-settings-group="account"]') && a._settingsTab === "account";
+});
+const closeSettings = (page: Page) => page.evaluate(() => (window as any).__neural.closeModal());
+/** the address as Account prints it: the identity row's title, inside the mark */
+const ADDRESS = '[data-settings-group="account"] .ng-set-t .ph-no-capture';
 const centre = (page: Page, sel: string) => page.evaluate((s) => {
   const el = document.querySelector(s)!, r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
   const top = document.elementFromPoint(x, y), chip = document.querySelector(".ngAcctChip");
@@ -107,7 +115,7 @@ const signedIn = async (page: Page, profile: { email: string; name: string | nul
   return j;
 };
 
-test("signed in, the name, the initial and the address are printed only inside ph-no-capture marks: badge, menu, Settings", async ({ page }) => {
+test("signed in, the name, the initial and the address are printed only inside ph-no-capture marks: badge, Account, Settings", async ({ page }) => {
   const j = await signedIn(page, { email: EMAIL, name: NAME });
   if (!(await page.locator(".ngAcctChip").isVisible())) await j.clickByMouse(".ng-logo", "the drawer icon");
   await expect(page.locator(".ngAcctChip b")).toHaveText(NAME);
@@ -118,13 +126,10 @@ test("signed in, the name, the initial and the address are printed only inside p
   await expect(page.getByRole("button", { name: new RegExp("^" + NAME + "$") })).toHaveCount(1);
   await expectNothingOutsideMarks(page, "the badge", NAME);
 
-  await j.openAccountMenu("the signed-in badge");
-  const row = page.locator(".ng-account-menu [data-menu-email]");
-  await expect(row, "the menu's top row prints the address").toHaveText(EMAIL);
-  await expect(row, "and still shows it as a tooltip").toHaveAttribute("title", EMAIL);
-  await expectNothingOutsideMarks(page, "the open account menu", EMAIL);
+  await j.openAccount("the signed-in badge");
+  await expect(page.locator(ADDRESS), "Account's identity row prints the address, inside the mark").toHaveText(EMAIL);
+  await expectNothingOutsideMarks(page, "Settings, Account", EMAIL);
 
-  await j.clickByMouse("[data-menu-settings]", "Settings");
   await expect(page.locator("#ng-stab-notifications"), "Settings is up (its presentation loads on demand)").toBeVisible();
   await j.clickByMouse("#ng-stab-notifications", "Notifications in Settings");
   await j.settingsAtRest(); // SET1: the press glides the one page to the Email group
@@ -133,38 +138,38 @@ test("signed in, the name, the initial and the address are printed only inside p
   await expectNothingOutsideMarks(page, "Settings, Notifications", EMAIL);
 });
 
-test("what autocapture reads for a mouse press on the badge, the name, the avatar, the menu's top row and Settings holds none of the identity, and the badge press is still counted", async ({ page }) => {
+test("what autocapture reads for a mouse press on the badge, the name, the avatar, the address in Account, its Sign out and Settings holds none of the identity, and the badge press is still counted", async ({ page }) => {
   const j = await signedIn(page, { email: EMAIL, name: NAME });
   if (!(await page.locator(".ngAcctChip").isVisible())) await j.clickByMouse(".ng-logo", "the drawer icon");
 
   let n = (await mirrorEvents(page)).length;
   await j.clickByMouse(".ngAcctChip", "the badge");
   counted(await pressed(page, n, "the badge"), "the badge");
-  expect(await menuOpen(page)).toBe(true);
+  await expect.poll(() => accountOpen(page), { message: "the badge opened Settings on Account" }).toBe(true);
+  await j.settingsAtRest();
 
+  const at = await centre(page, ADDRESS);
+  expect(at.w, "the address in Account is laid out").toBeGreaterThan(4);
   n = (await mirrorEvents(page)).length;
-  await j.clickByMouse(".ng-account-menu [data-menu-email]", "the menu's top row");
-  const top = await pressed(page, n, "the menu's top row");
-  expect(top.captured, "a press on the address row, which is not a control, is not sent at all").toBe(false);
-  expect(await menuOpen(page), "the row is still not a control").toBe(true);
+  await page.mouse.click(at.x, at.y);
+  const top = await pressed(page, n, "the address in Account");
+  expect(top.captured, "a press on the address, which is not a control, is not sent at all").toBe(false);
+  expect(await accountOpen(page), "the address is still not a control").toBe(true);
 
   // the name and the avatar are inert to the pointer, so the press lands on the badge itself
   for (const [sel, what] of [[".ngAcctChip b", "the name itself"], [".ngAcctChip .ng-badge-av", "the avatar's letter"]]) {
+    await closeSettings(page);
     const c = await centre(page, sel);
     expect(c.w, what + " is laid out").toBeGreaterThan(4);
     expect(c.inChip && !c.onMark, what + ": the point belongs to the badge, not to the mark").toBe(true);
-    const was = await menuOpen(page);
     n = (await mirrorEvents(page)).length;
     await page.mouse.click(c.x, c.y);
     counted(await pressed(page, n, what), what);
-    expect(await menuOpen(page), what + ": the press worked the badge").toBe(!was);
+    await expect.poll(() => accountOpen(page), { message: what + ": the press worked the badge" }).toBe(true);
   }
-  if (!(await menuOpen(page))) await j.openAccountMenu("the badge, again");
 
-  // a row beside the address: the menu is in its chain, so nothing the menu itself carries may name the player
-  n = (await mirrorEvents(page)).length;
-  await j.clickByMouse("[data-menu-settings]", "Settings");
-  expect((await pressed(page, n, "the menu's Settings row")).captured, "the Settings row is counted").toBe(true);
+  // Settings' own groups: the address's group is in no press's chain but its own, and Settings' rows carry none of it
+  await j.settingsAtRest();
   await expect(page.locator("#ng-stab-notifications"), "Settings is up (its presentation loads on demand)").toBeVisible();
   await j.clickByMouse("#ng-stab-notifications", "Notifications in Settings");
   await j.settingsAtRest(); // SET1: the press glides the one page to the Email group
@@ -177,12 +182,20 @@ test("what autocapture reads for a mouse press on the badge, the name, the avata
   n = (await mirrorEvents(page)).length;
   await page.mouse.click(a.x, a.y);
   await pressed(page, n, "the address in Settings");
+
+  // Sign out, in the address's own row: counted, and nothing in its chain names the player
+  await j.clickByMouse("#ng-stab-account", "Account in Settings");
+  await j.settingsAtRest();
+  n = (await mirrorEvents(page)).length;
+  await j.clickByMouse('[data-settings-group="account"] [data-account="signout"]', "Account's Sign out");
+  expect((await pressed(page, n, "Account's Sign out")).captured, "Sign out is counted").toBe(true);
+  await waitNeuralAuthOwner(page, null);
 });
 
 test.describe("on a phone, by touch", () => {
   test.use({ viewport: { width: 390, height: 631 }, hasTouch: true });
 
-  test("a real touch tap on the badge, the name and the menu's top row sends none of the identity, and the badge tap is counted", async ({ page }) => {
+  test("a real touch tap on the badge, the name and the address in Account sends none of the identity, and the badge tap is counted", async ({ page }) => {
     const j = await signedIn(page, { email: EMAIL, name: NAME });
     const tap = async (sel: string) => { const c = await centre(page, sel); await page.touchscreen.tap(c.x, c.y); return c; };
     if (!(await page.locator(".ngAcctChip").isVisible())) await tap(".ng-logo");
@@ -195,13 +208,15 @@ test.describe("on a phone, by touch", () => {
     const ev = await pressed(page, n, "a tap on the name");
     expect(ev.pointerType, "a real touch tap").toBe("touch");
     counted(ev, "a tap on the name");
-    await expect.poll(() => menuOpen(page), "the tap opened the menu").toBe(true);
-    await expectNothingOutsideMarks(page, "the open menu at 390x631", EMAIL);
+    await expect.poll(() => accountOpen(page), { message: "the tap opened Settings on Account" }).toBe(true);
+    await journey(page).settingsAtRest();
+    await expectNothingOutsideMarks(page, "Settings, Account at 390x631", EMAIL);
 
     n = (await mirrorEvents(page)).length;
-    await tap(".ng-account-menu [data-menu-email]");
-    expect((await pressed(page, n, "a tap on the menu's top row")).pointerType).toBe("touch");
+    await tap(ADDRESS);
+    expect((await pressed(page, n, "a tap on the address in Account")).pointerType).toBe("touch");
 
+    await closeSettings(page);
     n = (await mirrorEvents(page)).length;
     await tap(".ngAcctChip");
     counted(await pressed(page, n, "a tap on the badge"), "a tap on the badge");
@@ -217,6 +232,7 @@ test("an email-and-password account, whose name is the address's local part, is 
   const n = (await mirrorEvents(page)).length;
   await page.mouse.click(c.x, c.y);
   counted(await pressed(page, n, "the local part itself", EMAIL_ONLY), "the local part itself");
-  await expect.poll(() => menuOpen(page), "the press opened the menu").toBe(true);
-  await expectNothingOutsideMarks(page, "the open account menu", ONLY_EMAIL, EMAIL_ONLY);
+  await expect.poll(() => accountOpen(page), { message: "the press opened Settings on Account" }).toBe(true);
+  await j.settingsAtRest();
+  await expectNothingOutsideMarks(page, "Settings, Account", ONLY_EMAIL, EMAIL_ONLY);
 });

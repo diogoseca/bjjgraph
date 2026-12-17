@@ -8,16 +8,18 @@ import { journey, type Journey } from "../dsl"
  *      row did until it left the drawer, v1.287.0), the brand ("‹ Master the game") leads back to the list and its search.
  *      The tabs are gone.
  *   2. The score belt is RETIRED as a visual: no .ng-knowledge-header, no [data-knowledge], no
- *      meter anywhere; the score's one exposure is the badge menu's "Mastered" line.
+ *      meter anywhere; the score's one exposure is the "Mastered" line, in Settings' Account since v1.409.0 (SIDE2; the
+ *      badge's menu until then).
  *   3. A study takeover owns the drawer body; its ‹ Back hands the list back.
- *   4. Settings (from the badge's menu) carries Terms · Privacy, and is the GI/NO-GI choice's one home.
+ *   4. Settings (from the cog at the sidebar's foot; the badge's menu until v1.409.0) carries Terms · Privacy, and is the GI/NO-GI
+ *      choice's one home.
  *   5. The drill pill stays DELETED; the share cue is a standalone conditional control.
  *   6. The drawer anchors the LEFT edge, and no account chip sits on the map: the badge is in the drawer.
- *   7. THE Z LADDER: deliberate temporary screens (the modal, the account menu) render above ambient
+ *   7. THE Z LADDER: deliberate temporary screens (the modal; the account menu until v1.409.0) render above ambient
  *      gameplay overlays; Esc closes the topmost deliberate screen first.
  *   8. The open drawer leaves a readable game card beside it at desktop widths.
- * The drawer's order, badge, Practice and swipe claims are sidebar.spec.ts's; the badge's menu is
- * account-menu.spec.ts's. Mouse claims go through clickByMouse (no scroll-into-view, no amnesty).
+ * The drawer's order, badge, Practice and swipe claims are sidebar.spec.ts's; the foot's cog, badge and last line are
+ * sidebar-foot.spec.ts's. Mouse claims go through clickByMouse (no scroll-into-view, no amnesty).
  */
 
 // The drawer icon is the one user-facing opener.
@@ -60,8 +62,7 @@ test("the GI/NO-GI choice lives in Settings → General and nowhere else", async
   await j.clickByMouse('[data-view="explore"]', "the Explore tab")
   await expect(page.locator(".ng-gi-toggle"), "no pill on Explore").toHaveCount(0)
 
-  await j.openAccountMenu()
-  await j.clickByMouse("[data-menu-settings]", "Settings, from the badge")
+  await j.openSettings(undefined, "Settings, from the cog")
   // Settings is a DEFERRED bundle since v1.207.0 (`app/settings-ui.js`, imported on first open;
   // settings-lazy.spec.ts owns the loading/late-completion contract). The gear first paints
   // "Loading settings…", so the tab exists only once the presentation installs. Wait for it —
@@ -115,8 +116,8 @@ test("no score belt anywhere: the drawer opens on its list, nothing else on top"
     return { head: head.bottom, explore: ex.top }
   })
   expect(g.explore, "Explore leads the list, right under the head and search").toBeLessThan(g.head + 90)
-  await j.openAccountMenu()
-  const sub = await page.locator("[data-menu-mastered]").innerText()
+  await j.openAccount()   // SIDE2 (v1.409.0): Settings' Account, from the badge; its menu until then
+  const sub = await page.locator('[data-settings-group="account"] [data-account-mastered] .ng-set-t').innerText()
   const score = await page.evaluate(() => (window as any).__neural.gameScore().score)
   expect(sub, "the score's one exposure").toMatch(new RegExp(" · " + Math.round(score * 100) + "%$"))
 })
@@ -129,8 +130,7 @@ test("settings carries Terms · Privacy — the Learn More submenu that never wa
   await j.land("Mount Top")
   await openViaLogo(page, j)
 
-  await j.openAccountMenu()
-  await j.clickByMouse("[data-menu-settings]", "Settings, from the badge")
+  await j.openSettings(undefined, "Settings, from the cog")
   await expect(page.locator("[data-settings-legal]"), "legal links in the first overlay").toBeVisible()
   await j.clickByMouse('[data-settings-legal] [data-legal="terms"]', "the Terms link")
   // LEGAL3 (v1.264.0): this found the typed box's "Terms of Use" and its "Safety first". The box now reads the Terms page itself:
@@ -223,9 +223,8 @@ test.describe("deliberate screens outrank ambient overlays", () => {
     await j.land("Mount Top")
     await expect(page.locator(".ng-landcard"), "an ambient overlay is up").toBeVisible()
 
-    // the user's own path: account chip → menu → Settings
-    await j.openAccountMenu()
-    await j.clickByMouse("[data-menu-settings]", "the Settings row")
+    // the user's own path: the cog at the sidebar's foot → Settings (the account chip's menu until v1.409.0)
+    await j.openSettings(undefined, "the cog")
     await expect(page.locator(".ng-modal"), "the modal is up").toBeVisible()
 
     let hit = await hitReport(page)
@@ -260,8 +259,7 @@ test.describe("deliberate screens outrank ambient overlays", () => {
       "pane law: open = the game stops",
     ).toBe(true)
 
-    await j.openAccountMenu()
-  await j.clickByMouse("[data-menu-settings]", "Settings, from the badge")
+    await j.openSettings(undefined, "Settings, from the cog")
     await expect(page.locator(".ng-modal")).toBeVisible()
 
     await page.keyboard.press("Escape")

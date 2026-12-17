@@ -12,7 +12,8 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  * 390x844 by touch:
  *   1. a guest who practised signs in: the account holds the practice, the board says "Your practice from before you
  *      signed in is saved", and that line COVERS NO CONTROL (its text's rects meet no visible control's rect, and the
- *      announcer takes no pointer events), and the badge menu has no import row;
+ *      announcer takes no pointer events), and the account (Settings' Account since v1.409.0, SIDE2; the badge's menu until
+ *      then) has no import row;
  *   2. ONCE: a reload of the same account keeps the practice and says nothing;
  *   3. a SECOND account signing in on the same browser receives the guest practice too, and is told once (the owner's
  *      pick, knowing it: not a leak to "fix").
@@ -24,7 +25,7 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  * MUTANTS (2026-11-12, run under the build lock on this green spec, each built and served alone):
  *   no step below the controls (`_evStepBelowControls` returns at once) → 390 red, "covers no control" (the sentence's
  *     first line on the top-left "Open the sidebar" and "Search" targets; the first build of v1.262.0 did exactly this)
- *   the menu row restored                                       → both widths red, "no import row"
+ *   the menu row restored (in the badge's menu, before v1.409.0) → both widths red, "no import row"
  *   the line printed through the name splitter (no `whole`)      → both widths red, the line's text ("Your practice" over
  *     a dim "from before you signed in is saved": the first build of v1.262.0 did exactly this, caught by its own shoot)
  *   the practice key counting the trail (REVIEW375 F4, on the v1.260.0 merge) → "a guest who only looked" red at "no line":
@@ -78,10 +79,12 @@ async function press(page: Page, sel: string, what: string, touch: boolean) {
   expect(at, what + ": its centre is on screen and nothing covers it").not.toBeNull()
   await page.touchscreen.tap(at!.x, at!.y)
 }
+/** Settings' Account, from the badge (SIDE2, v1.409.0; the badge's menu until then) */
 async function openMenu(page: Page, touch: boolean) {
   if (!(await page.locator(".ngAcctChip").isVisible())) await press(page, ".ng-logo", "the drawer icon", touch)
   await press(page, ".ngAcctChip", "the badge", touch)
-  await expect(page.locator(".ng-account-menu")).toBeVisible()
+  await expect(page.locator('[data-settings-group="account"]')).toBeVisible()
+  await journey(page).settingsAtRest()
 }
 
 async function story(page: Page, touch: boolean) {
@@ -104,10 +107,10 @@ async function story(page: Page, touch: boolean) {
   expect(c.controls, "controls were found to check against (positive coverage)").toBeGreaterThan(3)
   expect(c.hits, "covers no control").toEqual([])
   await openMenu(page, touch)
-  const menu = page.locator(".ng-account-menu")
-  await expect(menu.locator("[data-menu-email]")).toContainText("player@example.com")
-  await expect(menu.locator("[data-menu-import-guest]"), "no import row").toHaveCount(0)
+  const menu = page.locator('[data-settings-group="account"]')
+  await expect(menu.locator(".ph-no-capture")).toContainText("player@example.com")
   await expect(menu, "no import row").not.toContainText("guest progress")
+  await page.evaluate(() => (window as any).__neural.closeModal())
 
   // 2. once: the same account again, from a fresh page load, keeps the practice and is told nothing
   await j.boot("/", { preserveStorage: true, beforeNavigate: async (p) => { await p.route(/\/app\/game-values\.js(?:\?|$)/, (r) => r.abort("failed")) } })
@@ -120,7 +123,7 @@ async function story(page: Page, touch: boolean) {
 
   // 3. a second account on the same browser receives it too (the owner's pick), and is told once
   await openMenu(page, touch)
-  await press(page, "[data-menu-logout]", "Sign out", touch)
+  await press(page, '[data-settings-group="account"] [data-account="signout"]', "Sign out", touch)
   await waitNeuralAuthOwner(page, null)
   expect(await held(page), "signing out plays the guest copy, still there").toBe(3)
   await signInNeuralAuthSDK(page, "guest-join-b", { email: "player@example.com", name: "Player" })

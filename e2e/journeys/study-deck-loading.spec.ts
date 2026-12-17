@@ -52,8 +52,8 @@ const seedCold = (page: Page) => page.evaluate(() => {
 /** the drawer › the badge › Mastered › the one row, every press by mouse */
 async function openFromMastered(page: Page, j: ReturnType<typeof journey>, fam: string) {
   await j.clickByMouse(".ng-logo", "the drawer icon"); await j.advance(300)
-  await j.clickByMouse(".ngAcctChip", "the badge"); await j.advance(200)
-  await j.clickByMouse("[data-menu-mastered]", "Mastered"); await j.advance(300)
+  await j.openAccount("the badge: Settings, Account"); await j.advance(200)   // SIDE2 (v1.409.0): the badge's menu until then
+  await j.clickByMouse('[data-settings-group="account"] [data-account="mastered"]', "Mastered: Show them"); await j.advance(300)
   const rows = page.locator('.ng-modal div[style*="cursor: pointer"]')
   await expect(rows, "premise: Mastered lists the one deck seeded").toHaveCount(1)
   await expect(rows, "premise: and it is the cold deck").toContainText(fam)

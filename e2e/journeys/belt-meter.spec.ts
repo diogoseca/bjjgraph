@@ -9,7 +9,7 @@ import { journey } from "../dsl";
 // there is never 0% to white, always 0% to blue" (v1.95.0) — moved to the top of Explore
 // when the header died (v1.96.0), and was removed from Explore by the owner in v1.98.1
 // ("we should no longer see this"). The renderer lives in git history (v1.96.0's
-// _knowledgeBlock) if a home is ever wanted again (account menu? victory screen?).
+// _knowledgeBlock) if a home is ever wanted again (Settings' Account? victory screen?).
 //
 // What remains, and is pinned here:
 //   · NO score-belt visual anywhere — no .ng-knowledge-header, no [data-knowledge], no
@@ -49,10 +49,11 @@ test.describe("Score belt retired", () => {
     }
 
     // the one remaining exposure of the score, and it is live
-    // v1.242.0: the Explore tab's "Mastered N%" moved to the badge's menu, its one exposure
+    // v1.242.0: the Explore tab's "Mastered N%" moved to the badge's menu, its one exposure; v1.409.0 (SIDE2): to Settings'
+    // Account, which the badge opens
     await openTab(page, "explore");
-    await j.openAccountMenu();
-    const sub = await page.locator("[data-menu-mastered]").innerText();
+    await j.openAccount();
+    const sub = await page.locator('[data-settings-group="account"] [data-account-mastered] .ng-set-t').innerText();
     const score = await page.evaluate(
       () => (window as any).__neural.gameScore().score,
     );
@@ -85,8 +86,8 @@ test.describe("Score belt retired", () => {
         out: { score: 0.5, belt: "blue", next: "purple", stripes: 2 },
       };
     });
-    await j.openAccountMenu();
-    await expect(page.locator("[data-menu-mastered]")).toHaveText(/ · 50%$/);
+    await j.openAccount();
+    await expect(page.locator('[data-settings-group="account"] [data-account-mastered] .ng-set-t')).toHaveText(/ · 50%$/);
     await expect(page.locator(".ng-knowledge-meter")).toHaveCount(0);
   });
 });

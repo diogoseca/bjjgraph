@@ -239,8 +239,8 @@ async function run(vp) {
   written.push(await shot(page, "04-option-hand-side-control-top-uncapped", vp))
 
   // ── 5 · Settings → Rolling, the loss-aversion dial ────────────────────────────────────────
-  // Real path: the account chip opens the menu, the menu opens Settings, the Rolling tab is a
-  // click. Measured coordinates throughout.
+  // Real path: the cog at the drawer's foot opens Settings (v1.409.0: the badge's menu is gone),
+  // the Rolling tab is a click. Measured coordinates throughout.
   const clickCentre = async (sel) => {
     const box = await page.locator(sel).first().boundingBox()
     if (!box) throw new Error(`no box for ${sel}`)
@@ -249,8 +249,8 @@ async function run(vp) {
     await page.mouse.up()
     await sleep(420)
   }
-  await clickCentre(".ngAcctChip")
-  await clickCentre("[data-menu-settings]")
+  if (!(await page.locator(".ng-you-cog").isVisible())) await clickCentre(".ng-logo")
+  await clickCentre(".ng-you-cog")
   await clickCentre('[data-settings-tab="rolling"]')
   await sleep(700)
   // READ THE SELECTED RUNG THE WAY THE GATE DOES. `segBtn` marks the active choice with a filled

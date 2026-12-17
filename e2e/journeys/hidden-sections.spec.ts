@@ -386,8 +386,12 @@ test.describe("1440 review", () => {
     await expect.poll(() => page.evaluate(() => !!(window as any).__neural._readerPin), { message: "premise: the landing published pinned" }).toBe(true)
     await j.clickByMouse("[data-film-close]", "the film's ✕")
     await j.readerLayoutSettled()
+    await page.evaluate(() => { const w = window as any; w.__phEvents = []; w.posthog = { capture: (e: string, p: any) => w.__phEvents.push({ e, p }) } })
     await j.clickByMouse('[data-hidesec-notice="videos"] [data-hidesec-settings]', "the video message's Settings")
     await expect(page.locator('[data-settings-aimed] [data-section-setting="videos"]'), "Settings opens at the Video switch").toHaveCount(1, { timeout: 10000 })
+    // where it was opened from (sidebar-foot.spec.ts claim 12 holds the foot's two, claim 14 a failed sign-out's)
+    expect(await page.evaluate(() => (window as any).__phEvents.filter((x: any) => x.e === "neural_settings_opened").map((x: any) => x.p.from)),
+      "the reader's notice opens Settings from reader").toEqual(["reader"])
     // The premise the claim needs, read just before the press: the pin still holds the film's place empty (it is what a turn back on
     // must settle). Measured: 1 run in 2 under the mutant runner a pass had released it first, so the claim went untested.
     expect(await page.evaluate(() => { const p = (window as any).__neural._readerPin; return !!p && !!p.hid && !p.graded }), "premise: the pinned landing holds the film's place empty").toBe(true)
