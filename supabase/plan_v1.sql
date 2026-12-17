@@ -26,7 +26,10 @@
 -- the ledger, the subscription and the grant in ONE transaction. The rules, in its body:
 --   · more than once: the ledger's key; a repeat changes nothing and answers "seen".
 --   · out of order: a subscription event that occurred BEFORE the last one applied changes nothing
---     ("stale"). Ordering is by the event's occurred_at, as the provider recommends.
+--     ("stale"). Ordering is by the event's occurred_at, as the provider recommends. One thing is
+--     not a matter of order: custom data never changes, so a stale event that proves an account binds
+--     a subscription stored with none ("bound"), and its grant is written from the ROW, never from
+--     the stale event's data.
 --   · active / trialing: open until the billing period's end + grace_days.
 --   · past_due: open until the FIRST failure + past_due_days. Never the period's end: at a renewal it
 --     may already be a year ahead. The first failure is the occurred_at of the event that first
@@ -45,15 +48,18 @@
 --     proof that custom data carries: a keyed hash of the environment and the account, which only
 --     that account's own signed-in session can obtain. Without a valid proof the event is recorded,
 --     the subscription is stored with no account and nothing opens ("unbound"). An account is bound
---     once: a later event cannot move a plan to another one. An account that does not exist binds
---     nothing.
+--     once, by whichever event first proves it: no event can move a plan to another one. An account
+--     that does not exist binds nothing.
 --   · the environment: a row made by one environment is never changed by the other.
 -- The dates end a plan by themselves: a lost "cancelled" event cannot leave anyone open for ever.
 --
 -- CANCELS STILL OWED. A refunded subscription is owed a cancel until a "canceled" status is stored.
--- public.plan_pending_cancels(env, account, n) names up to n of them, oldest refund first (service
--- role only): every webhook delivery retries a few of its environment's after its own work, and every
--- Settings call retries the caller's own, so the cancel never waits on one event being redelivered.
+-- public.plan_pending_cancels(env, account, n) names up to n of them in the order of their refunds
+-- (service role only): every Settings call retries the caller's own, oldest first, and every webhook
+-- delivery retries a few of its environment's after its own work. The environment's list starts at a
+-- place that moves one step with each event the ledger records, and wraps, so cancels the provider
+-- refuses for good cannot keep the few places for ever: with nothing else writing the ledger, each
+-- owed cancel is tried within (owed - few + 1) deliveries. No state is kept for it.
 -- The weekly check reads only their number: SELECT public.plan_cancels_pending_count();
 --
 -- A SANDBOX PLAN COUNTS ONLY FOR A TESTER. The preview and the live site share this database, and
@@ -106,7 +112,7 @@ CREATE TABLE IF NOT EXISTS public.plan_events (
   type             text        NOT NULL CHECK (type ~ '^[a-z_]{1,40}\.[a-z_.]{1,60}$'),
   occurred_at      timestamptz NOT NULL,
   subscription_id  text        CHECK (subscription_id ~ '^[A-Za-z0-9_]{1,64}$'),
-  outcome          text        NOT NULL CHECK (outcome IN ('pending', 'applied', 'stale', 'unbound',
+  outcome          text        NOT NULL CHECK (outcome IN ('pending', 'applied', 'stale', 'bound', 'unbound',
                      'env_mismatch', 'refunded', 'recorded', 'ignored')),
   received_at      timestamptz NOT NULL DEFAULT now(),
   PRIMARY KEY (env, event_id)
@@ -187,7 +193,9 @@ RETURNS text LANGUAGE sql STABLE SET search_path = '' AS $$
 $$;
 
 -- p_account: the account the CALLING FUNCTION proved (header: whose plan it is), or NULL. Nothing in
--- p_event is ever read as an account.
+-- p_event is ever read as an account. An earlier form took the account from the event: it must not
+-- stay callable beside this one (the assertion below refuses any other overload of a function here).
+DROP FUNCTION IF EXISTS public.apply_plan_event(text, jsonb);
 CREATE OR REPLACE FUNCTION public.apply_plan_event(p_env text, p_account uuid, p_event jsonb)
 RETURNS jsonb LANGUAGE plpgsql SECURITY DEFINER SET search_path = '' AS $$
 DECLARE
@@ -242,7 +250,15 @@ BEGIN
     IF sub.env <> p_env THEN
       result := 'env_mismatch';
     ELSIF sub.applied_at IS NOT NULL AND ev_at < sub.applied_at THEN
-      result := 'stale';
+      -- custom data never changes: an older event proves an account as well as a newer one. Bind a row
+      -- that has none; nothing else of this event is read, and the grant below follows the row.
+      IF sub.account IS NULL AND acct IS NOT NULL THEN
+        UPDATE public.plan_subscriptions s SET account = acct WHERE s.subscription_id = sub_id
+        RETURNING * INTO sub;
+        result := 'bound';
+      ELSE
+        result := 'stale';
+      END IF;
     ELSE
       UPDATE public.plan_subscriptions s SET
         account        = coalesce(sub.account, acct),
@@ -290,7 +306,7 @@ BEGIN
   END IF;
 
   -- the grant follows the row, whatever the event was
-  IF result IN ('applied', 'refunded') AND sub.account IS NOT NULL THEN
+  IF result IN ('applied', 'bound', 'refunded') AND sub.account IS NOT NULL THEN
     INSERT INTO public.allowance_grants (account, until, reason, ref, env)
     VALUES (sub.account, public.plan_until(sub, cfg), 'plan', sub.subscription_id, sub.env)
     ON CONFLICT (account, reason, ref) DO UPDATE SET until = excluded.until, env = excluded.env;
@@ -308,9 +324,11 @@ RETURNS boolean LANGUAGE sql IMMUTABLE SET search_path = '' AS $$
 $$;
 
 -- The Settings Function's lookup, service role only, for the account the Function verified from the
--- session token: its subscription in this environment (a running one first), how many are running,
--- the running ones that share that subscription's customer, and every customer the account has used
--- (so "check again" can look for a plan the database has not heard of yet). NULL: no subscription.
+-- session token: its subscription in this environment (a running one first), how many are running
+-- and, per customer record, which (a second purchase typed with another address makes a second
+-- customer: both must be reachable), every customer the account has used (so "check again" can look
+-- for a plan the database has not heard of yet), and every subscription filed under the account.
+-- Only subscriptions bound to this account appear. NULL: no subscription.
 CREATE OR REPLACE FUNCTION public.plan_manage_target(p_account uuid, p_env text)
 RETURNS jsonb LANGUAGE sql STABLE SECURITY DEFINER SET search_path = '' AS $$
   WITH mine AS (
@@ -324,21 +342,36 @@ RETURNS jsonb LANGUAGE sql STABLE SECURITY DEFINER SET search_path = '' AS $$
   SELECT jsonb_build_object('subscription_id', t.subscription_id, 'customer_id', t.customer_id,
     'status', t.status, 'cancel_at', t.cancel_at,
     'running', (SELECT count(*) FROM mine m WHERE public.plan_is_running(m.status, m.refunded_at)),
-    'running_ids', (SELECT coalesce(jsonb_agg(m.subscription_id ORDER BY m.subscription_id), '[]')
-                      FROM mine m WHERE public.plan_is_running(m.status, m.refunded_at) AND m.customer_id = t.customer_id),
-    'customer_ids', (SELECT jsonb_agg(DISTINCT m.customer_id) FROM mine m))
+    'running_groups', (SELECT coalesce(jsonb_agg(jsonb_build_object('customer_id', g.customer_id,
+                         'subscription_ids', g.ids) ORDER BY g.customer_id), '[]')
+                         FROM (SELECT m.customer_id, jsonb_agg(m.subscription_id ORDER BY m.subscription_id) AS ids
+                                 FROM mine m WHERE public.plan_is_running(m.status, m.refunded_at)
+                                GROUP BY m.customer_id) g),
+    'customer_ids', (SELECT jsonb_agg(DISTINCT m.customer_id) FROM mine m),
+    'subscription_ids', (SELECT jsonb_agg(m.subscription_id ORDER BY m.subscription_id) FROM mine m))
     FROM top t
 $$;
 
--- Cancels still owed in this environment (header), oldest refund first, at most p_limit (1 to 10);
--- only the account's own when p_account is given. Service role only.
+-- Cancels still owed in this environment (header), at most p_limit (1 to 10), in the order of their
+-- refunds. The account's own when p_account is given, oldest first. The whole environment's otherwise,
+-- starting at the place the ledger's size in this environment names and wrapping: each new event moves
+-- the start one step, so no few of them can hold every place. Service role only.
 CREATE OR REPLACE FUNCTION public.plan_pending_cancels(p_env text, p_account uuid, p_limit integer)
 RETURNS jsonb LANGUAGE sql STABLE SECURITY DEFINER SET search_path = '' AS $$
-  SELECT coalesce(jsonb_agg(q.subscription_id ORDER BY q.refunded_at, q.subscription_id), '[]')
-    FROM (SELECT s.subscription_id, s.refunded_at FROM public.plan_subscriptions s
-           WHERE s.env = p_env AND s.refunded_at IS NOT NULL AND s.status IS DISTINCT FROM 'canceled'
-             AND (p_account IS NULL OR s.account = p_account)
-           ORDER BY s.refunded_at, s.subscription_id
+  WITH owed AS (
+    SELECT s.subscription_id, row_number() OVER (ORDER BY s.refunded_at, s.subscription_id) - 1 AS pos
+      FROM public.plan_subscriptions s
+     WHERE s.env = p_env AND s.refunded_at IS NOT NULL AND s.status IS DISTINCT FROM 'canceled'
+       AND (p_account IS NULL OR s.account = p_account)
+  ), turn AS (
+    SELECT CASE WHEN p_account IS NULL
+                THEN (SELECT count(*) FROM public.plan_events e WHERE e.env = p_env) ELSE 0 END AS k,
+           greatest((SELECT count(*) FROM owed), 1) AS n
+  )
+  SELECT coalesce(jsonb_agg(q.subscription_id ORDER BY q.r), '[]')
+    FROM (SELECT o.subscription_id, (o.pos - t.k % t.n + t.n) % t.n AS r
+            FROM owed o CROSS JOIN turn t
+           ORDER BY 2
            LIMIT greatest(1, least(coalesce(p_limit, 1), 10))) q
 $$;
 
@@ -481,6 +514,18 @@ BEGIN
   END IF;
   IF (SELECT count(*) FROM public.plan_settings) <> 1 THEN
     RAISE EXCEPTION 'plan: plan_settings must hold exactly one row';
+  END IF;
+  -- one definition per name: another argument list of a function here (an older writer above all)
+  -- would stay callable, with its own grants, beside the one this file defines
+  IF EXISTS (SELECT 1 FROM pg_proc p
+              WHERE p.pronamespace = 'public'::regnamespace
+                AND p.proname IN (SELECT q.proname FROM pg_proc q WHERE q.oid = ANY ((definers || helpers)::oid[]))
+                AND NOT p.oid = ANY ((definers || helpers)::oid[])) THEN
+    RAISE EXCEPTION 'plan: another overload of % exists beside this file''s',
+      (SELECT string_agg(p.oid::regprocedure::text, ', ') FROM pg_proc p
+        WHERE p.pronamespace = 'public'::regnamespace
+          AND p.proname IN (SELECT q.proname FROM pg_proc q WHERE q.oid = ANY ((definers || helpers)::oid[]))
+          AND NOT p.oid = ANY ((definers || helpers)::oid[]));
   END IF;
 
   FOREACH fn IN ARRAY definers || helpers LOOP

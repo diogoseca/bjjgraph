@@ -81,7 +81,9 @@ async function world({ env = "live", dbFails = false, cancelFails = false, fresh
       let m;
       if (method === "POST" && (m = /^\/subscriptions\/(\w+)\/cancel$/.exec(u.pathname))) {
         assert.deepEqual(body, { effective_from: "immediately" });
-        if (w.cancelFails) return new Response('{"error":{"type":"api_error"}}', { status: 500 });
+        if (w.cancelFails === true || (w.cancelFails instanceof Set && w.cancelFails.has(m[1]))) {
+          return new Response('{"error":{"type":"api_error"}}', { status: 500 });
+        }
         const s = w.subs.get(m[1]);
         if (!s) return new Response('{"error":{"code":"not_found"}}', { status: 404 });
         Object.assign(s, { status: "canceled", current_billing_period: null, updated_at: iso(Date.now()) });
@@ -521,7 +523,7 @@ test("manage check, with no row yet: finds the caller's subscription by address 
   notMine.ev.data.customer_id = customer;   // same address at the provider, another account's plan
   const r = await ask(w, w.tokenA, { action: "check" });
   assert.equal(r.status, 200);
-  assert.deepEqual(await r.json(), { ok: true, found: 1, running: 1 });
+  assert.deepEqual(await r.json(), { ok: true, found: 1, running: 1, partial: false });
   assert.equal((await status(w, w.A)).state, "paid");
   assert.equal((await status(w, w.B)).state, "free");
   // and with a row: asked again by id, the same state applied twice is "seen"
@@ -611,6 +613,30 @@ test("two running plans on one account: Settings says so and never acts on one s
   assert.ok(!w.provider.some((p) => p.method === "PATCH"), "nothing changed at the provider");
 });
 
+test("two running plans under two customer records: card, receipts and cancel reach both, one portal session per record", async () => {
+  const w = await world();
+  const t = Date.now(), c1 = uid("ctm"), c2 = uid("ctm");
+  const one = sub(w, w.A, { at: t - 9000, end: t + 300 * DAY, customer: c1 });
+  const two = sub(w, w.A, { at: t - 8000, end: t + 300 * DAY, customer: c2 });   // bought again, another address typed
+  const b = sub(w, w.B, { at: t - 7000, end: t + 300 * DAY });
+  for (const x of [one, two, b]) await deliver(w, x.ev);
+  assert.equal((await status(w, w.A)).running, 2);
+  for (const action of ["card", "receipts", "cancel"]) {
+    const from = w.provider.length;
+    const r = await ask(w, w.tokenA, { action });
+    assert.equal(r.status, 200, action);
+    const got = await r.json();
+    assert.deepEqual({ ...got, urls: [...(got.urls || [])].sort() },
+      { urls: [c1, c2].map((c) => `https://portal.example/${c}/overview`).sort(), running: 2 }, action);
+    const sessions = w.provider.slice(from).filter((p) => p.path.endsWith("/portal-sessions"))
+      .map((p) => p.path + " " + p.body.subscription_ids.join(",")).sort();
+    assert.deepEqual(sessions, [`/customers/${c1}/portal-sessions ${one.id}`, `/customers/${c2}/portal-sessions ${two.id}`].sort(), action);
+  }
+  assert.ok(!w.provider.some((p) => p.path.includes(b.customer)), "never another account's plan");
+  assert.equal((await ask(w, w.tokenA, { action: "keep" })).status, 409);
+  logIsClean(w);
+});
+
 // ── "check again" ────────────────────────────────────────────────────────────────────────────────────────────────
 
 test("check again finds a new plan under a customer the account used before, though the provider has it at another address", async () => {
@@ -623,7 +649,7 @@ test("check again finds a new plan under a customer the account used before, tho
   w.customers.push({ id: customer, email: "another-address@example.org" });
   const r = await ask(w, w.tokenA, { action: "check" });
   assert.equal(r.status, 200);
-  assert.deepEqual(await r.json(), { ok: true, found: 2, running: 1 });
+  assert.deepEqual(await r.json(), { ok: true, found: 2, running: 1, partial: false });
   assert.equal((await status(w, w.A)).state, "paid");
   logIsClean(w);
 });
@@ -637,7 +663,7 @@ test("check again finds a new plan under a new customer at the account's address
   w.customers.push({ id: customer, email: w.users.get(w.tokenA).email });
   sub(w, w.A, { at: t - 1000, end: t + 300 * DAY, customer });
   const r = await ask(w, w.tokenA, { action: "check" });
-  assert.deepEqual(await r.json(), { ok: true, found: 2, running: 1 });
+  assert.deepEqual(await r.json(), { ok: true, found: 2, running: 1, partial: false });
   assert.equal((await status(w, w.A)).state, "paid");
 });
 
@@ -647,15 +673,66 @@ test("check again applies only subscriptions proving the caller: an unproved one
   w.customers.push({ id: customer, email: w.users.get(w.tokenA).email });
   const unproved = sub(w, null, { end: Date.now() + 300 * DAY, customer, customData: { account: w.A } });
   const r = await ask(w, w.tokenA, { action: "check" });
-  assert.deepEqual(await r.json(), { ok: true, found: 0, running: 0 });
+  assert.deepEqual(await r.json(), { ok: true, found: 0, running: 0, partial: false });
   assert.equal((await status(w, w.A)).state, "free");
   assert.equal((await w.db.query("SELECT count(*) AS c FROM public.plan_subscriptions WHERE subscription_id = $1", [unproved.id])).rows[0].c, 0);
 });
 
+test("check again binds a plan its first delivery could not prove, though the provider's copy is older than that delivery", async () => {
+  const w = await world();
+  const t = Date.now(), customer = uid("ctm");
+  w.customers.push({ id: customer, email: w.users.get(w.tokenA).email });
+  const a = sub(w, w.A, { at: t - 1000, end: t + 300 * DAY, customer });   // the provider's copy, updated a second before...
+  const delivery = { ...a.ev, occurred_at: iso(t) };                         // ...the event that reported it
+  // the binding key was set wrong when it arrived: recorded, and nothing opens
+  assert.equal((await deliver(w, delivery, { env: { PLAN_BIND_SECRET: "a-key-set-wrong-at-the-time" } })).status, 200);
+  assert.deepEqual(await ledger(w, delivery.event_id), ["unbound"]);
+  assert.equal((await status(w, w.A)).state, "free");
+  // the key corrected, Settings checks again: the provider's copy is stale against the stored event, and still binds
+  const r = await ask(w, w.tokenA, { action: "check" });
+  assert.deepEqual(await r.json(), { ok: true, found: 1, running: 1, partial: false });
+  assert.equal((await status(w, w.A)).state, "paid");
+  assert.deepEqual(await ledger(w, `check_${a.id}_${a.ev.data.updated_at}`), ["bound"]);
+  logIsClean(w);
+});
+
+test("check again counts as found only what the database now files under the caller", async () => {
+  const w = await world();
+  const customer = uid("ctm");
+  w.customers.push({ id: customer, email: w.users.get(w.tokenA).email });
+  const a = sub(w, w.A, { end: Date.now() + 300 * DAY, customer });
+  // the database already holds this id for the other environment, so this one cannot file it
+  const held = await request(w.db, "service_role", null, "SELECT public.apply_plan_event('sandbox', NULL, $1) AS v", [a.ev]);
+  assert.equal(held.rows[0].v.outcome, "unbound");
+  const r = await ask(w, w.tokenA, { action: "check" });
+  assert.deepEqual(await r.json(), { ok: true, found: 0, running: 0, partial: false }, "proved, but not filed: not found");
+  assert.equal((await status(w, w.A)).state, "free");
+});
+
+test("check again: a failed search by address hides nothing the stored customers find; a 502 only when nothing could be listed", async () => {
+  const w = await world();
+  const t = Date.now(), customer = uid("ctm");
+  await deliver(w, sub(w, w.A, { at: t - 400 * DAY, status: "canceled", customer }).ev);
+  sub(w, w.A, { at: t - 1000, end: t + 300 * DAY, customer });   // bought again; its events never arrived
+  const realFetch = w.fetch;
+  const failing = (hit) => (url, init) => (hit(new URL(url)) ? new Response("{}", { status: 503 }) : realFetch(url, init));
+  w.fetch = failing((u) => u.pathname === "/customers");
+  const r = await ask(w, w.tokenA, { action: "check" });
+  assert.equal(r.status, 200);
+  assert.deepEqual(await r.json(), { ok: true, found: 2, running: 1, partial: true });
+  assert.equal((await status(w, w.A)).state, "paid");
+  // nothing could be listed: B has no stored customer and its address search fails; or every call fails
+  assert.equal((await ask(w, w.tokenB, { action: "check" })).status, 502);
+  w.fetch = failing((u) => u.origin === API.live);
+  assert.equal((await ask(w, w.tokenA, { action: "check" })).status, 502);
+  logIsClean(w);
+});
+
 // ── cancels still owed ───────────────────────────────────────────────────────────────────────────────────────────
 
-async function owedWorld() {
+async function owedWorld(tc) {
   const w = await world({ fresh: true, cancelFails: true });
+  tc.after(() => w.db.close());   // a fresh database each: closed when its test ends, so they never pile up
   const t = Date.now();
   const s = sub(w, w.A, { at: t - 9000, end: t + 300 * DAY });
   await deliver(w, s.ev);
@@ -664,8 +741,8 @@ async function owedWorld() {
   return { w, s };
 }
 
-test("a cancel still owed is ended by the next unrelated delivery, after its answer, and stored", async () => {
-  const { w, s } = await owedWorld();
+test("a cancel still owed is ended by the next unrelated delivery, after its answer, and stored", async (tc) => {
+  const { w, s } = await owedWorld(tc);
   w.cancelFails = false;   // the provider recovers, and never redelivers the refund
   const other = sub(w, w.B, { end: Date.now() + 300 * DAY });
   assert.equal((await deliver(w, other.ev)).status, 200);
@@ -677,22 +754,51 @@ test("a cancel still owed is ended by the next unrelated delivery, after its ans
   logIsClean(w);
 });
 
-test("a cancel still owed is ended by the account's own Settings call", async () => {
-  const { w, s } = await owedWorld();
+test("a cancel still owed is ended by the account's own Settings call, and by no other account's", async (tc) => {
+  const { w, s } = await owedWorld(tc);
   w.cancelFails = false;
+  const from = w.provider.length;
+  for (const action of ["begin", "check", "card"]) await ask(w, w.tokenB, { action });
+  assert.deepEqual(await owed(w, w.A), [s.id], "another account's Settings calls leave it owed");
+  assert.equal(w.subs.get(s.id).status, "active");
+  assert.deepEqual(w.provider.slice(from).filter((p) => p.path.endsWith("/cancel")), [], "and ask the provider to cancel nothing");
   assert.equal((await ask(w, w.tokenA, { action: "receipts" })).status, 200);
   assert.equal(w.subs.get(s.id).status, "canceled");
   assert.deepEqual(await owed(w, w.A), []);
   assert.ok(w.logs.includes("[plan/manage] owed cancels: 1 tried, 1 done"), w.logs.join("\n"));
 });
 
-test("a cancel still owed that fails again never changes the answer of the delivery that retried it", async () => {
-  const { w, s } = await owedWorld();
+test("a cancel still owed that fails again never changes the answer of the delivery that retried it", async (tc) => {
+  const { w, s } = await owedWorld(tc);
   assert.equal((await deliver(w, sub(w, w.B, { end: Date.now() + 300 * DAY }).ev)).status, 200);
   assert.equal((await ask(w, w.tokenB, { action: "begin" })).status, 200);
   assert.deepEqual(await owed(w, w.A), [s.id], "still owed, still counted");
   assert.equal((await w.db.query("SELECT public.plan_cancels_pending_count() AS n")).rows[0].n, 1);
   assert.ok(w.logs.includes("[plan/webhook] owed cancels: 1 tried, 0 done"), w.logs.join("\n"));
+});
+
+test("cancels the provider refuses for good cannot starve one it would accept: each delivery starts one place further", async (tc) => {
+  const w = await world({ fresh: true, cancelFails: true });
+  tc.after(() => w.db.close());
+  const t = Date.now();
+  const ids = [];
+  for (let i = 0; i < 4; i++) {
+    const s = sub(w, w.A, { at: t - 90000 + i, end: t + 300 * DAY });
+    await deliver(w, s.ev);
+    assert.equal((await deliver(w, adjEvent({ sub: s.id, at: t - 50000 + i * 1000 }))).status, 500);
+    ids.push(s.id);
+  }
+  assert.equal((await w.db.query("SELECT public.plan_cancels_pending_count() AS n")).rows[0].n, 4);
+  w.cancelFails = new Set(ids.slice(0, 3));   // the three oldest refused for good; the newest would go through
+  let deliveries = 0;
+  while (w.subs.get(ids[3]).status !== "canceled" && deliveries < 8) {
+    assert.equal((await deliver(w, sub(w, w.B, { end: Date.now() + 300 * DAY }).ev)).status, 200);
+    deliveries++;
+  }
+  assert.equal(w.subs.get(ids[3]).status, "canceled", "never reached in " + deliveries + " deliveries");
+  assert.ok(deliveries <= 2, `ended after ${deliveries} unrelated deliveries; the bound is owed - 3 + 1 = 2`);
+  assert.deepEqual(await owed(w, w.A), ids.slice(0, 3), "the refused three stay owed, and counted");
+  logIsClean(w);
 });
 
 // ── settings ─────────────────────────────────────────────────────────────────────────────────────────────────────

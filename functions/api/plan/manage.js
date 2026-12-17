@@ -1,9 +1,11 @@
 /**
  * POST /api/plan/manage (v1.408.0).
- * Settings' plan actions for the SIGNED-IN account (the Supabase session token in Authorization): card, receipts and
- * cancel answer a fresh customer-portal link (temporary, never stored or cached); keep removes a scheduled
- * cancellation; check asks the provider again and applies what it says. The body names only the action: the
- * account comes from the verified token and the subscription from the database, never from the request.
+ * Settings' plan actions for the SIGNED-IN account (the Supabase session token in Authorization): begin answers the
+ * account's own binding proof for the checkout's custom data; card, receipts and cancel answer a fresh customer-portal
+ * link, one per customer record when the running plans sit under several (temporary, never stored or cached); keep
+ * removes a scheduled cancellation; check asks the provider again and applies what proves the caller. The body names
+ * only the action: the account comes from the verified token and the subscription from the database, never from the
+ * request.
  *
  * SWITCHED OFF unless the Pages variable PLAN_ON is "on": the handler then returns context.next() before it reads
  * anything, so this path answers exactly as it did before the file existed.

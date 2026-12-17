@@ -377,30 +377,42 @@ export async function handleManage(context, { headers, fetch: fetcher = globalTh
   if (action === "check") {
     // every customer the account has used AND every customer under the session's address: a plan the database has
     // not heard of may sit under either. Only subscriptions whose custom data PROVES this account are applied.
+    // A provider call that fails hides only what it would have listed: the rest is used, the answer says it is
+    // partial, and it is a 502 only when no listing could be made at all.
     const customers = new Set((Array.isArray(target?.customer_ids) ? target.customer_ids : []).filter(isCustomer));
+    let failed = 0, listed = 0;
     if (typeof user.email === "string" && user.email) {
       const c = await paddle(s, "GET", "/customers?email=" + encodeURIComponent(user.email), null, fetcher);
-      if (!c.ok) { log("manage", "check: provider failed (" + c.status + ")"); return done(json(502, { error: "provider" }, headers)); }
-      for (const customer of Array.isArray(c.data) ? c.data : []) if (isCustomer(customer?.id)) customers.add(customer.id);
+      if (c.ok) { for (const customer of Array.isArray(c.data) ? c.data : []) if (isCustomer(customer?.id)) customers.add(customer.id); }
+      else failed++;
     }
     const subs = new Map();
     for (const customer of [...customers].slice(0, 5)) {
       const l = await paddle(s, "GET", "/subscriptions?customer_id=" + encodeURIComponent(customer), null, fetcher);
-      if (!l.ok) { log("manage", "check: provider failed (" + l.status + ")"); return done(json(502, { error: "provider" }, headers)); }
+      if (!l.ok) { failed++; continue; }
+      listed++;
       for (const sub of Array.isArray(l.data) ? l.data : []) if (isSub(sub)) subs.set(sub.id, sub);
     }
-    let found = 0, applied = 0;
+    if (failed && !listed) {
+      log("manage", "check: provider failed (" + failed + " calls)");
+      return done(json(502, { error: "provider" }, headers));
+    }
+    const proved = [];
     for (const sub of subs.values()) {
       if ((await provenAccount(s, sub.custom_data)) !== account) continue;
-      found++;
+      proved.push(sub.id);
       const r = await rpc(s, "apply_plan_event", { p_env: s.PADDLE_ENV, p_account: account, p_event: asEvent("check", sub) }, fetcher);
       if (!r.ok) { log("manage", "check: database failed (" + r.status + ")"); return done(json(500, { error: "database" }, headers)); }
-      if (r.value?.outcome === "applied") applied++;
     }
-    const after = found ? await rpc(s, "plan_manage_target", { p_account: account, p_env: s.PADDLE_ENV }, fetcher) : t;
-    const nowRunning = after.ok ? Number(after.value?.running) || 0 : running;
-    log("manage", "check: " + subs.size + " listed, " + found + " proved, " + applied + " applied");
-    return done(json(200, { ok: true, found, running: nowRunning }, headers));
+    // the answer says what is now TRUE: "found" counts the proved subscriptions the database now files under the
+    // caller, not the ones it was asked to apply
+    const after = proved.length ? await rpc(s, "plan_manage_target", { p_account: account, p_env: s.PADDLE_ENV }, fetcher) : t;
+    if (!after.ok) { log("manage", "check: database failed (" + after.status + ")"); return done(json(500, { error: "database" }, headers)); }
+    const filed = new Set(Array.isArray(after.value?.subscription_ids) ? after.value.subscription_ids : []);
+    const found = proved.filter((id) => filed.has(id)).length;
+    log("manage", "check: " + subs.size + " listed, " + proved.length + " proved, " + found + " filed"
+      + (failed ? ", " + failed + " provider calls failed" : ""));
+    return done(json(200, { ok: true, found, running: Number(after.value?.running) || 0, partial: failed > 0 }, headers));
   }
 
   if (!target) return done(json(404, { error: "no_plan" }, headers));
@@ -420,19 +432,31 @@ export async function handleManage(context, { headers, fetch: fetcher = globalTh
 
   // card, receipts, cancel: a fresh portal session every time; its links are temporary and never cached
   // (https://developer.paddle.com/build/customers/integrate-customer-portal). With more than one running, the
-  // portal's overview (it lists each one) rather than one subscription's page, and the answer says how many.
-  const ids = (Array.isArray(target.running_ids) ? target.running_ids : []).filter((id) => typeof id === "string");
-  const s2 = await paddle(s, "POST", "/customers/" + encodeURIComponent(target.customer_id) + "/portal-sessions",
-    { subscription_ids: ids.length ? ids : [target.subscription_id] }, fetcher);
-  if (!s2.ok) { log("manage", action + ": provider failed (" + s2.status + ")"); return done(json(502, { error: "provider" }, headers)); }
-  const forSub = (Array.isArray(s2.data?.urls?.subscriptions) ? s2.data.urls.subscriptions : [])
-    .find((x) => x?.id === target.subscription_id);
-  const url = action === "receipts" || running > 1 ? s2.data?.urls?.general?.overview
-    : action === "card" ? forSub?.update_subscription_payment_method
-    : forSub?.cancel_subscription;
-  let ok = false;
-  try { ok = typeof url === "string" && new URL(url).protocol === "https:"; } catch { ok = false; }
-  if (!ok) { log("manage", action + ": provider gave no link"); return done(json(502, { error: "provider" }, headers)); }
-  log("manage", action + ": link made");
-  return done(json(200, { url, running }, headers));
+  // portal's overview (it lists each one) rather than one subscription's page, and the answer says how many. The
+  // running ones may sit under several customer records (a second purchase typed with another address): one
+  // session per record, so every one is reachable, as {urls: [...]}; a single record keeps {url}. Every group comes
+  // from the database's own list for this account, so no plan bound elsewhere can appear.
+  const groups = running > 1
+    ? (Array.isArray(target.running_groups) ? target.running_groups : [])
+      .filter((g) => isCustomer(g?.customer_id) && Array.isArray(g.subscription_ids) && g.subscription_ids.length)
+      .slice(0, 5)
+    : [];
+  if (!groups.length) groups.push({ customer_id: target.customer_id, subscription_ids: [target.subscription_id] });
+  const urls = [];
+  for (const g of groups) {
+    const s2 = await paddle(s, "POST", "/customers/" + encodeURIComponent(g.customer_id) + "/portal-sessions",
+      { subscription_ids: g.subscription_ids }, fetcher);
+    if (!s2.ok) { log("manage", action + ": provider failed (" + s2.status + ")"); return done(json(502, { error: "provider" }, headers)); }
+    const forSub = (Array.isArray(s2.data?.urls?.subscriptions) ? s2.data.urls.subscriptions : [])
+      .find((x) => x?.id === target.subscription_id);
+    const url = action === "receipts" || running > 1 ? s2.data?.urls?.general?.overview
+      : action === "card" ? forSub?.update_subscription_payment_method
+      : forSub?.cancel_subscription;
+    let ok = false;
+    try { ok = typeof url === "string" && new URL(url).protocol === "https:"; } catch { ok = false; }
+    if (!ok) { log("manage", action + ": provider gave no link"); return done(json(502, { error: "provider" }, headers)); }
+    urls.push(url);
+  }
+  log("manage", action + ": " + (urls.length > 1 ? urls.length + " links made" : "link made"));
+  return done(json(200, urls.length > 1 ? { urls, running } : { url: urls[0], running }, headers));
 }
