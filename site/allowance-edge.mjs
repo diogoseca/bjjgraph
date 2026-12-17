@@ -76,9 +76,9 @@
 //
 // THE NUMBERS are named Pages variables with defaults: a visitor's 30 new pages a month
 // (METER_VISITOR_LIMIT), a factor of 3 for a connection (METER_NET_FACTOR), so a connection of
-// signed-out visitors is held at 90, and a factor of 10 for a connection's free claims
-// (METER_FREE_FACTOR, WALL2), so a connection's free list holds at most 300 pages a month. A value
-// that is not whole digits is the default.
+// signed-out visitors is held at 90, and a factor for a connection's free claims (METER_FREE_FACTOR,
+// WALL2; its default of 10, a free list of 300 pages a month, stands only until the owner rules on
+// it). A value that is not whole digits is the default.
 
 export const METER_DEFAULTS = Object.freeze({ visitorLimit: 30, netFactor: 3, freeFactor: 10 });
 const ARTICLE_PAGE = /^\/(Positions|Transitions|Submissions)\/.+/;
@@ -232,6 +232,7 @@ const dayOf = (now) => now.toISOString().slice(0, 10);
 const renewsOf = (now) => new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() + 1, 1)).toISOString().slice(0, 10);
 const tableOf = (month) => "reads_" + month.replace("-", "");   // reads_YYYYMM, from a validated month only
 const freeOf = (month) => "free_" + month.replace("-", "");     // free_YYYYMM, a connection's free claims (WALL2), the same way
+const tallyOf = (month) => "tally_" + month.replace("-", "");   // tally_YYYYMM, each connection's number of free claims, kept by free_'s trigger
 const late = (reason) => Object.assign(new Error(reason), { reason });
 const salts = new WeakMap(); // the store -> Map(month -> salt), per isolate: a salt is only ever used for its own month
 async function monthSalt(db, month) {
@@ -246,6 +247,9 @@ async function monthSalt(db, month) {
   const tables = [
     db.prepare(`CREATE TABLE IF NOT EXISTS ${table} (net TEXT NOT NULL, page TEXT NOT NULL, PRIMARY KEY (net, page)) WITHOUT ROWID`),
     db.prepare(`CREATE TABLE IF NOT EXISTS ${freeOf(month)} (net TEXT NOT NULL, page TEXT NOT NULL, PRIMARY KEY (net, page)) WITHOUT ROWID`),
+    // the list's tally, kept in the very statement that admits a claim (a trigger), so the bound reads one row, never the list
+    db.prepare(`CREATE TABLE IF NOT EXISTS ${tallyOf(month)} (net TEXT PRIMARY KEY, n INTEGER NOT NULL) WITHOUT ROWID`),
+    db.prepare(`CREATE TRIGGER IF NOT EXISTS ${freeOf(month)}_n AFTER INSERT ON ${freeOf(month)} BEGIN INSERT INTO ${tallyOf(month)} (net, n) VALUES (NEW.net, 1) ON CONFLICT (net) DO UPDATE SET n = n + 1; END`),
     db.prepare("CREATE TABLE IF NOT EXISTS meter_daily (day TEXT NOT NULL, what TEXT NOT NULL, n INTEGER NOT NULL, PRIMARY KEY (day, what)) WITHOUT ROWID"),
   ];
   let row = await db.prepare("SELECT salt FROM salts WHERE month = ?").bind(month).first();
@@ -261,11 +265,13 @@ async function monthSalt(db, month) {
       .bind(month, hex(crypto.getRandomValues(new Uint8Array(32)))).run();
     row = await db.prepare("SELECT salt FROM salts WHERE month = ?").bind(month).first();
     if (!row) throw late("store-late-month");
-    // the free lists go with the counts (WALL2): every EARLIER month's, never the current one or a later one
-    const old = await db.prepare("SELECT name FROM sqlite_master WHERE type = 'table' AND (name GLOB 'reads_[0-9][0-9][0-9][0-9][0-9][0-9]' AND name < ?1 OR name GLOB 'free_[0-9][0-9][0-9][0-9][0-9][0-9]' AND name < ?2)")
-      .bind(table, freeOf(month)).all();
-    const drops = (old.results || []).map((r) => /^(reads|free)_(\d{4})(\d{2})$/.exec(r.name)).filter(Boolean)
-      .map(([, kind, y, m]) => db.prepare(`DROP TABLE IF EXISTS ${(kind === "free" ? freeOf : tableOf)(y + "-" + m)}`));
+    // the free lists and their tallies go with the counts (WALL2): every EARLIER month's, never the current one or a later one
+    // (a list's trigger goes with its table)
+    const old = await db.prepare("SELECT name FROM sqlite_master WHERE type = 'table' AND (name GLOB 'reads_[0-9][0-9][0-9][0-9][0-9][0-9]' AND name < ?1 OR name GLOB 'free_[0-9][0-9][0-9][0-9][0-9][0-9]' AND name < ?2 OR name GLOB 'tally_[0-9][0-9][0-9][0-9][0-9][0-9]' AND name < ?3)")
+      .bind(table, freeOf(month), tallyOf(month)).all();
+    const named = { reads: tableOf, free: freeOf, tally: tallyOf };
+    const drops = (old.results || []).map((r) => /^(reads|free|tally)_(\d{4})(\d{2})$/.exec(r.name)).filter(Boolean)
+      .map(([, kind, y, m]) => db.prepare(`DROP TABLE IF EXISTS ${named[kind](y + "-" + m)}`));
     const [y, m] = month.split("-").map(Number);
     const keepFrom = new Date(Date.UTC(y, m - 2, 1)).toISOString().slice(0, 10);
     await db.batch([...tables, ...drops, db.prepare("DELETE FROM salts WHERE month < ?").bind(month),
@@ -280,15 +286,16 @@ async function monthSalt(db, month) {
   return row.salt;
 }
 // `wanted` is asked once the insert is done: a count that is late (its reader served already) skips
-// the verdict's read, which nobody would use.
-export async function countNetwork(db, now, network, site, limit, wanted = () => true) {
+// the verdict's read, which nobody would use. `held` (the device's own count is at its limit): nothing is inserted, and the
+// page is served whole only when the connection counted its place already this month (-> "counted"), else -> null.
+export async function countNetwork(db, now, network, site, limit, wanted = () => true, held = false) {
   const month = monthOf(now), table = tableOf(month);
   const salt = await monthSalt(db, month);
   const net = (await hmac(salt, "net|" + network)).slice(0, 32);
   const page = (await hmac(salt, "page|" + site)).slice(0, 16);
   // ONE statement admits a new page only while the network is under its limit: concurrent requests
   // are serialised by the store, so the limit holds exactly.
-  const ins = await db.prepare(`INSERT OR IGNORE INTO ${table} (net, page) SELECT ?1, ?2 WHERE (SELECT COUNT(*) FROM ${table} WHERE net = ?1) < ?3`)
+  const ins = held ? null : await db.prepare(`INSERT OR IGNORE INTO ${table} (net, page) SELECT ?1, ?2 WHERE (SELECT COUNT(*) FROM ${table} WHERE net = ?1) < ?3`)
     .bind(net, page, limit).run();
   const added = Number(ins?.meta?.changes ?? 0) > 0;
   if (!wanted()) return null;
@@ -296,22 +303,26 @@ export async function countNetwork(db, now, network, site, limit, wanted = () =>
   const used = Number(r?.n) || 0;
   if (added) return { state: "open", used };
   if (Number(r?.seen) > 0) return { state: "counted", used };
-  return { state: "over", used };
+  return held ? null : { state: "over", used };
 }
 // A FREE CLAIM, BOUNDED (WALL2): admitted into the connection's free list for the month while the list holds fewer than
-// `limit` pages, by ONE conditional insert (concurrent claims are serialised by the store, so the bound holds exactly). A page
-// already in the list is free again and spends nothing. -> true (free) | false (the list is full: judged as if unclaimed) |
-// null (late: nobody reads it). The page is coded as the count codes it, so last month's list links to nothing either.
+// `limit` pages. -> true (free) | false (the list is full: judged as if unclaimed) | null (late: nobody reads it). The page is
+// coded as the count codes it, so last month's list links to nothing either. WHAT A CLAIM COSTS never grows with the list:
+// a listed page is one primary-key read and no write; a new one, that read and ONE conditional insert whose condition reads
+// one row, the connection's tally (concurrent claims are serialised by the store, so the bound holds exactly); one refused
+// (a full list, or the same page admitted meanwhile by another request) reads its key once more.
 export async function claimFree(db, now, network, site, limit, wanted = () => true) {
   const month = monthOf(now), table = freeOf(month);
   const salt = await monthSalt(db, month);
   const net = (await hmac(salt, "net|" + network)).slice(0, 32);
   const page = (await hmac(salt, "page|" + site)).slice(0, 16);
-  await db.prepare(`INSERT OR IGNORE INTO ${table} (net, page) SELECT ?1, ?2 WHERE (SELECT COUNT(*) FROM ${table} WHERE net = ?1) < ?3`)
+  const listed = async () => !!(await db.prepare(`SELECT 1 AS x FROM ${table} WHERE net = ?1 AND page = ?2`).bind(net, page).first());
+  if (await listed()) return true;
+  const ins = await db.prepare(`INSERT OR IGNORE INTO ${table} (net, page) SELECT ?1, ?2 WHERE coalesce((SELECT n FROM ${tallyOf(month)} WHERE net = ?1), 0) < ?3`)
     .bind(net, page, limit).run();
+  if (Number(ins?.meta?.changes ?? 0) > 0) return true;
   if (!wanted()) return null;
-  const r = await db.prepare(`SELECT COUNT(*) AS n FROM ${table} WHERE net = ?1 AND page = ?2`).bind(net, page).first();
-  return Number(r?.n) > 0;
+  return listed();
 }
 // A fail-open's reason, counted per UTC day: no address, no page, no account. Best effort and
 // bounded like the count itself: a note that cannot be written in time is dropped.
@@ -497,9 +508,10 @@ export function makeAllowance(deps = {}) {
 
     const network = networkOf(ip);
     // A FREE CLAIM, BOUNDED (WALL2): one insert into the connection's free list, raced against the store's bound like the
-    // count (late, the same insert is kept alive past the response). A full list reads on, as if no claim was made.
-    const claim = !navigation && (request.headers.get("x-bjj-free") || "").trim();
-    if (FREE_CLAIMS.has(claim) && network && env.METER_DB) {
+    // count (late, the same insert is kept alive past the response). A full list reads on, as if no claim was made, and the
+    // device's count never judges a page the app claims is free.
+    const claim = !navigation && (request.headers.get("x-bjj-free") || "").trim(), claimed = FREE_CLAIMS.has(claim);
+    if (claimed && network && env.METER_DB) {
       let served = false;
       const claiming = claimFree(env.METER_DB, now, network, site, numbers.freeLimit, () => !served);
       try {
@@ -528,17 +540,22 @@ export function makeAllowance(deps = {}) {
       }
     }
 
-    const device = !navigation && (request.headers.get("x-bjj-device") || "").match(/(?:^|;)\s*used=(\d+)/)?.[1];
-    if (device != null && Number(device) >= numbers.visitorLimit) return send({ state: "over", scope: "device", used: Number(device), limit: numbers.visitorLimit });
+    // The device's count (the app's own word, never on a navigation, never with a claim) can only hold a page back, and never
+    // one whose place the connection has counted already this month: that one is served whole first.
+    const device = !navigation && !claimed && (request.headers.get("x-bjj-device") || "").match(/(?:^|;)\s*used=(\d+)/)?.[1];
+    const deviceOver = device != null && Number(device) >= numbers.visitorLimit;
+    const overDevice = { state: "over", scope: "device", used: Number(device), limit: numbers.visitorLimit };
+    if (deviceOver && (!network || !env.METER_DB)) return send(overDevice);
 
     if (!network) return send({ state: "unknown", scope: "network", reason: "no-address" });
     if (!env.METER_DB) return send({ state: "unknown", scope: "network", reason: "store-missing" });
     // ONE count, raced against the bound. Late, the same count is kept alive past the response (A SLOW
     // STORE OR DATABASE), and it skips the verdict's read.
     let served = false;
-    const counting = countNetwork(env.METER_DB, now, network, site, numbers.networkLimit, () => !served);
+    const counting = countNetwork(env.METER_DB, now, network, site, numbers.networkLimit, () => !served, deviceOver);
     try {
       const v = await within(STORE_MS, counting, "store-timeout");
+      if (!v) return send(overDevice);
       return send({ ...v, scope: "network", limit: numbers.networkLimit });
     } catch (e) {
       if (e.reason === "store-timeout") { served = true; later(counting.catch((f) => lateCountFailed(env, now, f))); }
