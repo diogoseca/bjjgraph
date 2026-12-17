@@ -27850,3 +27850,55 @@ Both holds stay off (`NG_METER.on` false in `neural/src/meter.src.js`; the Pages
 | C02 | the line not muted | app, page, beside the wall |
 
 **Payload.** Deferred 593,022 → 593,429 B (+407: `reader.js` and `reading.css`), the ceiling to exact measured use in its own commit; 6,571 B remain of the owner's 600,000. The eager bundle does not move; eager gzip 398,769 B.
+
+## v1.410.0 — The app tells the edge who is reading (WALL2, part 2; the orchestrator's brief and the design approved on 17 Dec 2026)
+
+Both holds stay off (`NG_METER.on` false in `neural/src/meter.src.js`; the Pages variable `METER_HOLD` unset). With them off nothing new is sent, read or written: no header on any page fetch, the device's key never read (`e2e/journeys/wall-proof.spec.ts`, the first journey).
+
+**The gap.** With `METER_HOLD` on, `site/allowance-edge.mjs` judges every article GET, and a navigation carries no proof of a device or an account. The app's own page fetch sent no header either, so every page it opened was judged by its connection alone: an account's allowance never applied, and an unlimited account was counted like a visitor.
+
+**What the app sends.** Once it knows the edge holds (the page it booted on carries the edge's paywall markup, or a fetched page answered with `X-Bjj-Allowance`), its own page fetch carries the device's count (`X-Bjj-Device`, which can only hold), a free claim when the page is free by the meter's own rules (`X-Bjj-Free`), and the session's token when signed in (`Authorization`, which the database checks). Every wait on the session or the database is bounded by `NG_EDGE_MS` (1,500 ms) and fails open.
+
+**A claim is bounded (the approved design).** The edge admits a claim into the connection's free list for the month, at most `METER_VISITOR_LIMIT` × `METER_FREE_FACTOR` pages (default 10, so 300), by one conditional insert, as the count is; a page already in the list spends nothing; past the bound the page is judged as if no claim was made. The lists are dropped with the month's counts. `METER_FREE_FACTOR` is one setting, the owner's number.
+
+**One judge per page.** A page the edge judged is its verdict: the reader shows its wall with the same events (`surface: "page"`), and the app's meter only records a page the edge served whole, so its next count is true. A held page is never kept in the reader's session cache. A held page, the navigation's own included, is asked again once when the app has a claim or a token to add; the device's count alone, which can only hold, never asks again. The capability given up: with the edge holding, the app's meter builds no wall and shows no count line of its own.
+
+**An unlimited account.** The app's own meter never walls one: before it walls a signed-in reader it asks the database's `allowance_status()` once per page load per account; no limit means whole; no answer in time, or no such function (production has none yet), falls open and is said once.
+
+**An embedded video is never charged for.**
+
+**Tests.** `e2e/journeys/wall-proof.spec.ts`, six journeys, the edge running in the test process on every article request (the real module over the fake store): the holds off and the control in the same session; a spent connection (a landing's claim, the full list, a held page asked again on a second open, a chosen page held); a held navigation asked again once, and its control with nothing to add; one judge (a page served whole past the device's own spent month) and the account's verdict with its token, then a session that does not answer in time; the unlimited account (asked once, a limit walls, a failed answer falls open, said once); and the video rule on an edge-held page with real content. `wall-events.spec.ts`'s signed-in reader is now answered by an account with a limit, since a signed-in reader with no answer falls open. Units in `tests/allowance_edge.test.mjs`: the factor and its defaults, the bounded list (per connection, exact under 20 concurrent claims, a slow store, the month's rollover, a factor of 0, no address, no store), and the video rule on the real pages of the build with a coverage floor.
+
+**Mutants: 26 of 26 red** (one edit each, the file restored from git and compared; app mutants rebuilt and served the bundle; a clean control and the neighbouring reader specs, 141 tests, green first; the journeys below by their claim: holds off, spent, navigation, one judge, unlimited, video):
+
+| | mutant | red at |
+|---|---|---|
+| E11 | a claim never bounded | spent; the bound, factor-0 and concurrency units |
+| E12 | one free list for every connection | the bound unit |
+| E13 | a navigation's claim read | the navigation unit |
+| E14 | the free lists never dropped | the rollover unit |
+| E15, E16 | the video rule broken, one mutant per piece it keeps | video (E15); the real-pages units (both) |
+| E17 | `METER_FREE_FACTOR` ignored | spent; the numbers, bound, factor-0 and concurrency units |
+| A11 | no proof sent | holds off, spent, navigation, one judge |
+| A12 | proof sent with the hold off | holds off, spent |
+| A13 | a held navigation never asked again | navigation |
+| A14 | asked again on the device's count alone | navigation |
+| A15 | a held page kept in the session cache | spent |
+| A16 | no second ask once the app has learned the edge holds | spent |
+| A17 | the edge's verdict not the page's | holds off, spent, one judge |
+| A18 | a held page recorded | spent, navigation, one judge |
+| A19 | a whole page not recorded | holds off, spent, one judge |
+| A20 | a chosen page claimed as a landing | holds off, spent, navigation, one judge, video |
+| A21 | no token | one judge |
+| A22 | the session's wait unbounded | one judge |
+| A23 | an unlimited account never asked | unlimited |
+| A24 | asked on every open | unlimited |
+| A25 | a failed answer walling | unlimited |
+| A26 | a held page taken as on screen whole | navigation |
+| A27 | no device count | holds off, spent, one judge |
+| A28 | the answered claim never made | holds off |
+| A29 | the opened claim never made | navigation |
+
+E16 is red in the units alone. A26 survived the first pass (the journey opened another page before reopening the held one) and the journey now reopens it straight away.
+
+**Payload.** Deferred 593,429 → 595,958 B (+2,529, all of it `reader.js`, 54,014 → 56,543 B), the ceiling to exact measured use in its own commit; 4,042 B remain of the owner's 600,000. The eager bundle does not move but its version; eager gzip 398,768 B.
