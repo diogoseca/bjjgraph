@@ -555,9 +555,11 @@ for (const width of [1440, 390, 320]) {
       // v1.252.1, #346's review (finding 1): from 1,350px free the reader's index holds the margin left of the face, and Previous sat
       // 40px inside it; it then took the right lane, one target above Next. CARDWIDTH (v1.263.1): the face stands one lane inside the
       // grid, so Previous is back on its own side, in that lane, clear of the index (deck-arrows-index.spec.ts).
+      // TOCR1 (owner, 2026-12-17): the index stands in the RIGHT margin now, so the arrow on that side is the one that must clear it:
+      // Next's whole target stays left of the index (WAS "Previous right of the index", while the index held the left margin).
       await expect(page.locator(".ng-reader-toc"), "premise: the index stands beside the grid at 1440").toBeVisible()
       const toc = await page.locator(".ng-reader-toc").boundingBox()
-      expect(left!.x, "Previous right of the index").toBeGreaterThanOrEqual(toc!.x + toc!.width - 0.5)
+      expect(box!.x + box!.width, "Next left of the index").toBeLessThanOrEqual(toc!.x + 0.5)
       expect(left!.x + left!.width, "Previous in the face's left lane").toBeLessThanOrEqual(face!.x + 0.5)
       expect(left!.y, "Previous level with Next").toBeCloseTo(box!.y, 0)
     } else {

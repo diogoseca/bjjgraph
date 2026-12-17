@@ -355,8 +355,9 @@ for (const viewport of [{ width: 1440, height: 900 }, { width: 1366, height: 768
       await expect(page.locator('.ng-reader-toc')).toBeVisible()
       await expect(page.locator('.ng-reader-toc button')).toHaveCount(0)
       const toc = await page.locator('.ng-reader-toc').boundingBox()
-      expect(column!.x - toc!.x - toc!.width, 'the index sits left of the column').toBeGreaterThanOrEqual(12)
-      expect(toc!.x, 'at the 24px inset').toBe(24)
+      // TOCR1 (owner, 2026-12-17: "move the toc right pls"). WAS (U9 b): left of the column, at the 24px inset from the left edge.
+      expect(toc!.x - column!.x - column!.width, 'the index sits right of the column').toBeGreaterThanOrEqual(12)
+      expect(viewport.width - toc!.x - toc!.width, 'at the 24px inset from the right edge').toBe(24)
       // WAS (U11): "no placeholder where the index carries it". NOW (U131 b2): its message stands in its place for five seconds here too.
       await expect(message, 'its message stands in its place').toBeVisible()
       await expect(page.locator('[data-toc-type=principles]'), 'the index shows the section closed').toHaveAttribute('data-collapsed', 'true')
@@ -654,7 +655,7 @@ for (const theme of ['light', 'dark'] as const) {
       }
       const cs = getComputedStyle(toc), edge = a.accountRef.current.getBoundingClientRect(), box = toc.getBoundingClientRect()
       return { before, without, graphOn: a._graphInputOn(), sibling: toc.parentElement === wrap && !r.root.contains(toc),
-        position: cs.position, z: +cs.zIndex, pointer: toc.style.pointerEvents, inset: box.left, controlInset: innerWidth - edge.right,
+        position: cs.position, z: +cs.zIndex, pointer: toc.style.pointerEvents, inset: innerWidth - box.right, controlInset: innerWidth - edge.right,
         surfaces: [toc, ...toc.querySelectorAll('a,button')].map(e => {
           const s = getComputedStyle(e); return { bg: s.backgroundColor, image: s.backgroundImage, border: s.borderTopWidth, shadow: s.boxShadow }
         }), top: box.top }
@@ -663,7 +664,8 @@ for (const theme of ['light', 'dark'] as const) {
     expect(surface.before).toEqual(surface.without)
     expect(surface.before).toEqual({ left: 380, width: 680 })
     expect(surface).toMatchObject({ sibling: true, position: 'fixed', z: 6, pointer: 'auto' })
-    // STALE CONTRACT (D-355, U9 b): the index sits on the LEFT, at the 24px inset it had on the right.
+    // TOCR1 (owner, 2026-12-17): the index sits on the RIGHT, 24px inside the window's right edge. WAS (D-355, U9 b): on the LEFT,
+    // at the 24px inset it had on the right (`inset` read its left edge).
     expect(surface.inset).toBe(24)
     for (const s of surface.surfaces) expect(s).toEqual({ bg: 'rgba(0, 0, 0, 0)', image: 'none', border: '0px', shadow: 'none' })
     // STALE CONTRACT (D-338): the index lost its eyes; a section closes with its own ✕ in the

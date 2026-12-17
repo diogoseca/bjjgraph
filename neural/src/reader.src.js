@@ -1566,17 +1566,22 @@ class Reader {
       const phoneCatch = !reference && a._phoneCatch();
       a.wrapRef.current.toggleAttribute("data-phone-catch", phoneCatch);
       const top = chrome ? chrome.headBottom : ownTop;
-      // U9 b (owner, 2026-10-21): the index sits on the LEFT, 24px inside the free area (the inset it had on the right).
-      const lead = free.left + 24;
+      // TOCR1 (owner, 2026-12-17: "move the toc right pls"): the index sits on the RIGHT, 24px inside the free area's right edge,
+      // which is the window's (the drawer docks left). WAS U9 b (owner, 2026-10-21): on the LEFT, 24px inside the free area, "the
+      // inset it had on the right". The grid's two margins stay equal (`indexEdge`, below), so the index stands in the right one,
+      // 12px clear of the grid, exactly as it stood in the left one; nothing else on the page moves. Where the index does not fit
+      // (`fits`: under 1,350px of free width, or 500px of height) it stays hidden, as it was on the left.
       const tocWidth = toc ? parseFloat(getComputedStyle(toc).width) : 200;
+      const lead = free.left + free.width - 24 - tocWidth;
       // U97 b (owner, 2026-11-06): the index shows only from about 1,350px of free width. With it the grid is 472px narrower,
       // and a line stops reading well: 45 characters is the floor, measured at 1,346 on five real pages (32 at 1,152). Below
       // this the grid is 902px, so the seam is 24px, not the 222 it was at 1,152.
       const fits = H > 500 && free.width >= 1350;
-      // Where the index fits, the Moves tray (which sits beside its rows, D-338) starts 12px past it
-      // and stays centred on the column. Decided by the fit, not by readiness, so a loading article
-      // never re-centres the hand.
-      const indexEdge = fits ? lead + tocWidth + 12 : null;
+      // Where the index fits, the Moves tray (which sits beside its rows, D-338) starts 12px past
+      // the index's width from the free area's left edge (its 24px inset, its width, its 12px clearance) and stays centred on the
+      // column, so the grid ends the same 12px short of the index on the right (TOCR1). Decided by the fit, not by readiness, so a
+      // loading article never re-centres the hand.
+      const indexEdge = fits ? free.left + 36 + tocWidth : null;
       // Grow only the article's inner grid, leaving the native column, hand and index homes alone.
       // The left index still has its 12px clearance; phone gutters leave the glow visible.
       // Owner (2026-11-01, replacing U55 b's run to the right edge): the choices row "should always have the same
@@ -1657,19 +1662,29 @@ class Reader {
       if (toc) {
         toc.hidden = root.dataset.readerReady !== "true" || !fits;
         root.toggleAttribute("data-indexed", !toc.hidden);
-        // UXLAB #88 (owner, 2026-12-04: "TOC fits between search and play"): the index is a band of the map's left column, 12px under
-        // the lowest control at its top (the sidebar button and search, `.ng-logo`/`.ng-search`) and 12px over the highest at its foot
-        // (`[data-map-foot]`: the map's own controls in that corner join by carrying the attribute, and call `_reader.layout()` when
-        // they show or hide). Only a control that is painted and stands over the index's x-range counts; with none, the band runs
-        // from the reader's own top to the article's end, as before. The rows scroll inside the band (reading.css: no scrollbar,
+        // UXLAB #88 (owner, 2026-12-04: "TOC fits between search and play"): the index is a band, 12px under the lowest control at the
+        // top of the map's left column (the sidebar button and search, `.ng-logo`/`.ng-search`) and 12px over the highest at its foot
+        // (`[data-map-foot]`: the map's own controls in a corner join by carrying the attribute, and call `_reader.layout()` when they
+        // show, hide or move). TOCR1 (2026-12-17): on the RIGHT it keeps that top ("the same top"): the drawer button and search are
+        // read wherever the index stands, when painted (the drawer, open, hides both, and the band then starts at the reader's own
+        // top, as it did on the left beside the open drawer). Its foot is the right corner's control: the legend (`.ng-legend`: the
+        // win bar, and its key's place, its box kept whether either shows or not), which steps up over a share cue (updateUiShift,
+        // its one writer, which asks for this layout through `_layoutLandHorizontal` before it steps the legend; the layout runs on
+        // the next animation frame, so it reads the step: an explicit call after the step changed nothing, TOCR1's mutant M5).
+        // Only a foot control that is painted and stands over the index's x-range counts (the bottom-left player no longer does);
+        // with none, the band runs from its top to the reader's end. The rows scroll inside the band (reading.css: no scrollbar,
         // a fade at an edge only while there is more that way, `indexFade`). THE ONE WRITER of the index's inline geometry is this
         // block: the lab's mock-up fought it from outside every 600ms and the index jumped each second.
-        const column = (selector, edge, gap) => [...a.wrapRef.current.querySelectorAll(selector)].flatMap(el => {
+        const column = (selector, edge, gap, any) => [...a.wrapRef.current.querySelectorAll(selector)].flatMap(el => {
           const r = rect(el);
-          return r.height && r.right > lead && r.left < lead + tocWidth && getComputedStyle(el).visibility != "hidden" ? [r[edge] + gap] : [];
+          return r.height && (any || r.right > lead && r.left < lead + tocWidth) && getComputedStyle(el).visibility != "hidden" ? [r[edge] + gap] : [];
         });
-        const bandTop = Math.max(top, ...column(".ng-logo,.ng-search", "bottom", 12)), bandEnd = Math.min(end, ...column("[data-map-foot]", "top", -12));
+        const bandTop = Math.max(top, ...column(".ng-logo,.ng-search", "bottom", 12, 1)), bandEnd = Math.min(end, ...column("[data-map-foot]", "top", -12));
         for (const [key, value] of Object.entries({ left: lead, right: "auto", top: bandTop, "max-height": Math.max(44, bandEnd - bandTop) })) style(toc, key, value);
+        // TOCR1: the reward notice (challenge-feedback.css: 4.8s, the top right corner, z 14) would stand over the index's heading and
+        // first rows, so while the index shows the notice steps left of it, its right edge on the grid's (the index's 12px clearance).
+        // The notice reads `--toc-clear` from the host it is appended to; hidden, the index clears it and the notice keeps its 20px.
+        style(a.__ngRoot || document.body, "--toc-clear", toc.hidden ? "" : free.left + free.width - lead + 12);
         this.indexFade();
       }
       root.toggleAttribute("data-reference", reference);
@@ -1954,6 +1969,7 @@ class Reader {
     this.place(this.mediaOrigin); this.restoreGame();
     this.abort?.abort(); this.resize.disconnect(); this.tileSizer.disconnect(); this.root.remove(); this.contents?.remove();
     this.app._readerTocEl = null;
+    (this.app.__ngRoot || document.body).style.removeProperty("--toc-clear");   // TOCR1: the reward notice back in its corner
     document.removeEventListener("pointerup", this.selectionEnd);
     this.app.wrapRef.current?.classList.remove("ng-reader-dormant", "ng-reader-no-map", "ng-reader-no-feedback");
     this.app.__ngRoot?.classList.remove("ng-reader-no-feedback");
