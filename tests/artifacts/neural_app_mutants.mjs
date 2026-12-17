@@ -474,6 +474,20 @@ const controls = [
   ['foot-gi-repaint', 'sidebar-foot.spec.ts', 'the flip, made in Settings over the open drawer',
     [['this._refreshHistoryRows(),this._paintKnown();let s=this.explorerListRef', 'this._refreshHistoryRows();let s=this.explorerListRef']],
     "the card counts no-gi"],
+  // the orchestrator's ruling on the last line's air: the line flush under the row again (the design's first cut), so it takes the
+  // guest's Log in / Save's bottom 7.5 px; red at whichever target loses those points first (the line's words or the link)
+  ['foot-air', 'sidebar-foot.spec.ts', "the last line's targets, 1440x900", [],
+    'all nine points of its',
+    [['max-width:260px;top:calc(100% + 12px);height:24', 'max-width:260px;top:100%;height:24']]],
+  // the map's player steps aside for a surface that is arriving (its entry starts at opacity 0): read as absent again, the film's
+  // bar docks over him at 390x631 with the page closed and no later frame of the pump asks again
+  ['crowd-arrive', 'history-replay.spec.ts', "the film's bar is whole on the screen over the page closed \\(631\\)",
+    [['l.display!=="none"&&(l.opacity!=="0"||h())', 'l.display!=="none"&&(l.opacity!=="0")']],
+    'it covers no control but the hand the film itself put away'],
+  // ...and decides in the dock's own frame: the frame no longer asks, so only the map's next drawn frame could
+  ['crowd-dock', 'history-replay.spec.ts', "the player steps aside in the dock's own frame",
+    [['(this._dockLandCard(h),this._paintMapYou())})}_clearReplayBar', '(this._dockLandCard(h))})}_clearReplayBar']],
+    "in the dock's own frame: the player stepped aside"],
 ]
 const only = process.env.NEURAL_MUTANT_ONLY ? new RegExp(process.env.NEURAL_MUTANT_ONLY) : null
 const hash = bytes => createHash('sha256').update(bytes).digest('hex')

@@ -10217,7 +10217,13 @@ class Component extends DCLogic {
       if (!r.width || !r.height || r.top >= H || r.bottom <= 0) return false;
       if (!(r.left < me.right + 8 && r.right > me.left - 8 && r.top < me.bottom + 8 && r.bottom > me.top - 8)) return false;
       const cs = getComputedStyle(node);
-      return cs.visibility !== "hidden" && cs.display !== "none" && cs.opacity !== "0";
+      // A SURFACE THAT IS ARRIVING TAKES THE CORNER FROM ITS FIRST FRAME (SIDE2, v1.409.0): an entry that starts at opacity 0
+      // (`ngCardInX`: the film's bar, put back on the map when a phone's drawer shuts) reads "0" in the frame that docks it, and
+      // was let through as absent, so the player stood under the bar until a later frame (at 390x631 the bar's foot meets his
+      // box since he rose with the sidebar's foot; history-replay.spec.ts, "the page closed (631)"). A FINITE animation running
+      // is an arrival; a surface faded out has none left running, and an endless one (a pulse) is not an entry.
+      const arriving = () => node.getAnimations().some((a) => a.playState === "running" && Number.isFinite(a.effect?.getComputedTiming?.().endTime));
+      return cs.visibility !== "hidden" && cs.display !== "none" && (cs.opacity !== "0" || arriving());
     };
     let crowd = [this._reader?.articleEl, this._readerTocEl, ...this._landSurfaces(), this._replayEl].some(hits);
     if (!crowd && op && op.children.length && this._handShown()) for (const c of op.children) if (hits(c)) { crowd = true; break; }
@@ -22106,7 +22112,9 @@ class Component extends DCLogic {
     if (inDrawer) { if (foot.previousElementSibling !== el) foot.before(el); }
     else if (el.parentNode !== root) root.appendChild(el);
     el.toggleAttribute("data-in-drawer", inDrawer);
-    if (!inDrawer) requestAnimationFrame(() => { const b = this._replayEl; if (b && !b.hasAttribute("data-in-drawer")) this._dockLandCard(b); });
+    // the map's player decides in the dock's own frame whether the bar takes his corner (SIDE2, v1.409.0): one rect pass per
+    // dock, a handful a film; the map's next frame (woken by the dock's style write) asked the same a frame later
+    if (!inDrawer) requestAnimationFrame(() => { const b = this._replayEl; if (b && !b.hasAttribute("data-in-drawer")) { this._dockLandCard(b); this._paintMapYou(); } });
   }
   _clearReplayBar() {
     if (!this._replayEl) return;

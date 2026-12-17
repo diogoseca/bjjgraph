@@ -38,6 +38,11 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  *   d. sign out closes Settings before it signs out: claim 5, and tests/settings_presentation.test.mjs   [foot-signout-order]
  *   e. focus returns after a keyboard press and not after a mouse press: sidebar.spec.ts (the keyboard walk, and N3) [foot-focus]
  *   f. the map's avatar still sits on the foot's: belt-avatar.spec.ts claim 1                                          [foot-pb]
+ * AND THE ORCHESTRATOR'S RULING ON THE LAST LINE'S AIR (save-lines.spec.ts went red: the line stood flush under the row and took
+ * the guest's Save / Log in's bottom 7.5 px): 12 px above the line, the foot's padding 48 px (4 x its 12 px inset).
+ *   g. both targets whole, sampled at their edges on the real foot, the link's ending before the line's: claim 7, at 1440x900,
+ *      390x631 and 360x640, as Log in and as Save                                                                      [foot-air]
+ *   h. at 390x631 the open sidebar holds everything at full size; only the list gives room: claim 9, guest and signed in
  * Kept from the menu's spec: its claim 11 (the account row keeps its rest boxes under Master the game's card), now with the last
  * line's four (claim 8). Gone with the menu: its toggling, its place over the slab, its separator and row counts, its outside
  * tap, its Esc step (the ladder lost the menu's step and nothing else: Esc shuts Settings, then the drawer, claim 1's
@@ -365,26 +370,45 @@ for (const [label, viewport] of [["1440x900", { width: 1440, height: 900 }], ["3
     test(`every word of the last line is its own target at nine points, under the name's column, inside the drawer (${label})`, async ({ page }) => {
       await guest(page)
       await openDrawer(page, false)
-      const read = await page.evaluate(() => {
-        const line = document.querySelector(".ng-last") as HTMLElement, name = (document.querySelector(".ngAcctChip b") as HTMLElement).getBoundingClientRect()
-        const L = line.getBoundingClientRect(), D = (document.querySelector(".ng-drill") as HTMLElement).getBoundingClientRect()
-        const items = [...line.children].map((el) => {
-          // the target is the word and 6 px either side, down to the foot's edge (`.ng-last>:after`, inset 0 -6px -12px); a point 1 px in
-          const r = el.getBoundingClientRect(), x0 = r.left - 6 + 1, x1 = r.right + 6 - 1, y0 = r.top + 1, y1 = r.bottom + 12 - 1
+      // BOTH TARGETS AT THEIR EDGES, ON THE REAL FOOT (the orchestrator's ruling, SIDE2): the line's words, and over them the guest's
+      // link (`[data-badge-save]`), a whole 44 px target that ends before the line's begins (the 12 px of air above the line; until
+      // the ruling the line stood flush and took the link's bottom 7.5 px, and save-lines.spec.ts went red). Read as "Log in" (nothing
+      // kept) and again as "Save" (something kept: the card's figures beside it).
+      for (const stake of [false, true]) {
+        if (stake) await seedKnown(page)
+        const read = await page.evaluate(() => {
+          const own = (el: Element, pts: [number, number][]) => pts.filter(([x, y]) => { const t = document.elementFromPoint(x, y); return !!t && (t === el || el.contains(t)) }).length
+          const line = document.querySelector(".ng-last") as HTMLElement, name = (document.querySelector(".ngAcctChip b") as HTMLElement).getBoundingClientRect()
+          const L = line.getBoundingClientRect(), D = (document.querySelector(".ng-drill") as HTMLElement).getBoundingClientRect()
+          const items = [...line.children].map((el) => {
+            // the target is the word and 6 px either side, down to the foot's edge (`.ng-last>:after`, inset 0 -6px -12px); a point 1 px in
+            const r = el.getBoundingClientRect(), x0 = r.left - 6 + 1, x1 = r.right + 6 - 1, y0 = r.top + 1, y1 = r.bottom + 12 - 1
+            const pts: [number, number][] = []
+            for (const fx of [0, 0.5, 1]) for (const fy of [0, 0.5, 1]) pts.push([x0 + (x1 - x0) * fx, y0 + (y1 - y0) * fy])
+            const word = el.querySelector("i")
+            return { what: el.getAttribute("data-last") || "github", own: own(el, pts), h: Math.round(r.height + 12), word: word ? getComputedStyle(word).display !== "none" : null }
+          })
+          // the link's target: its box's middle, max(its width + 8, 44) wide, 44 tall (`.ngSignupCta::after`); a point 1 px in
+          const cta = document.querySelector("[data-badge-save]") as HTMLElement, c = cta.getBoundingClientRect()
+          const cx = c.left + c.width / 2, cy = c.top + c.height / 2, hw = Math.max(c.width + 8, 44) / 2
           const pts: [number, number][] = []
-          for (const fx of [0, 0.5, 1]) for (const fy of [0, 0.5, 1]) pts.push([x0 + (x1 - x0) * fx, y0 + (y1 - y0) * fy])
-          const own = pts.filter(([x, y]) => { const t = document.elementFromPoint(x, y); return !!t && (t === el || el.contains(t)) }).length
-          const word = el.querySelector("i")
-          return { what: el.getAttribute("data-last") || "github", own, h: Math.round(r.height + 12), word: word ? getComputedStyle(word).display !== "none" : null }
+          for (const x of [cx - hw + 1, cx, cx + hw - 1]) for (const y of [cy - 21, cy, cy + 21]) pts.push([x, y])
+          return {
+            items, left: Math.round(L.left - name.left), inside: L.left >= D.left && L.right <= D.right + 0.5 && L.bottom + 12 <= Math.min(D.bottom, innerHeight) + 0.5,
+            cta: { kind: cta.getAttribute("data-cta"), text: (cta.textContent || "").trim(), shown: c.width > 0, own: own(cta, pts), air: Math.round((L.top - (cy + 22)) * 10) / 10 },
+          }
         })
-        return { items, left: Math.round(L.left - name.left), inside: L.left >= D.left && L.right <= D.right + 0.5 && L.bottom + 12 <= Math.min(D.bottom, innerHeight) + 0.5 }
-      })
-      expect(read.items.map((i) => i.what), "Feedback, Terms, Privacy, GitHub").toEqual(["feedback", "terms", "privacy", "github"])
-      for (const i of read.items) expect(i.own, `${i.what}: all nine points of its target are its own`).toBe(9)
-      for (const i of read.items) expect(i.h, `${i.what}: a 36 px target (24 of line, 12 under it)`).toBe(36)
-      expect(read.left, "the line starts under the name").toBe(0)
-      expect(read.inside, "whole inside the drawer and the screen").toBe(true)
-      expect(read.items[3].word, viewport.width < 380 ? "under 380 px the word GitHub goes, its star stays" : "the word GitHub shows").toBe(viewport.width >= 380)
+        const when = stake ? "with something kept" : "with nothing kept"
+        expect(read.items.map((i) => i.what), "Feedback, Terms, Privacy, GitHub").toEqual(["feedback", "terms", "privacy", "github"])
+        for (const i of read.items) expect(i.own, `${when}: ${i.what}: all nine points of its target are its own`).toBe(9)
+        for (const i of read.items) expect(i.h, `${i.what}: a 36 px target (24 of line, 12 under it)`).toBe(36)
+        expect(read.left, "the line starts under the name").toBe(0)
+        expect(read.inside, "whole inside the drawer and the screen").toBe(true)
+        expect(read.items[3].word, viewport.width < 380 ? "under 380 px the word GitHub goes, its star stays" : "the word GitHub shows").toBe(viewport.width >= 380)
+        expect([read.cta.kind, read.cta.shown], `premise (${when}): the guest's link is ${stake ? "Save" : "Log in"}`).toEqual([stake ? "save" : "login", true])
+        expect(read.cta.own, `${when}: the guest's ${read.cta.text}: all nine points of its 44 px target are its own`).toBe(9)
+        expect(read.cta.air, `${when}: and its target ends before the line's begins`).toBeGreaterThanOrEqual(0)
+      }
     })
   })
 }
@@ -415,6 +439,46 @@ for (const [label, viewport, touch] of [["1440x900 by mouse", { width: 1440, hei
       test.info().annotations.push({ type: "measured", description: JSON.stringify({ rest, open }) })
       expect(open, "the badge, the link, its text, the cog and the last line where they were at rest").toEqual(rest)
       expect(Math.max(...open.last.map((l) => l[1] + l[3])), "the last line inside the screen").toBeLessThanOrEqual(viewport.height)
+    })
+  })
+}
+
+// ── 9. AT 390x631 THE OPEN SIDEBAR HOLDS EVERYTHING AT FULL SIZE (the orchestrator's ruling on the 12 px above the last line) ──────
+// The foot is 48 px of bottom padding since that ruling (4 x the foot's 12 px inset; 36 in the design, 12 on dev). What pays for it is
+// the one part of the drawer that scrolls, the list; nothing else gives way. Claimed, at a real short phone (390x631) by touch, as a
+// guest with something kept (the link reads Save, the card its figures) and signed in: the head, the search and the foot are each
+// their full height (nothing clipped: client height >= scroll height), every control in them is whole on the screen and its own at
+// its middle (elementFromPoint), and the list still shows the Explore group whole, its heading and all six kinds, unscrolled.
+for (const who of ["guest", "signed in"] as const) {
+  test.describe(`the open sidebar at 390x631 by touch, ${who}`, () => {
+    test.use({ viewport: { width: 390, height: 631 }, hasTouch: true, isMobile: true })
+    test(`at 390x631 the open sidebar holds everything at full size; only the list gives room (${who})`, async ({ page }) => {
+      if (who === "guest") await guest(page)
+      else await signedIn(page)
+      await seedKnown(page)
+      await openDrawer(page, true)
+      await page.waitForTimeout(400) // the drawer's own entry
+      const read = await page.evaluate(() => {
+        const D = (document.querySelector(".ng-drill") as HTMLElement).getBoundingClientRect(), list = document.querySelector(".ng-learning-list") as HTMLElement, Lr = list.getBoundingClientRect()
+        const parts = [".ng-drawer-head", ".ng-explorer-tools", ".ng-acctwrap"].map((s) => { const el = document.querySelector(s) as HTMLElement; return { s, h: el.offsetHeight, clipped: el.scrollHeight > el.clientHeight + 0.5 } })
+        const controls = [...document.querySelectorAll(":is(.ng-drawer-head, .ng-explorer-tools, .ng-acctwrap) :is(button, a[href], input)")].filter((e) => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0 && getComputedStyle(e).visibility !== "hidden" }).map((e) => {
+          const r = e.getBoundingClientRect(), t = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)
+          return { what: (e.getAttribute("aria-label") || e.getAttribute("data-last") || e.textContent || e.tagName).trim().slice(0, 24), whole: r.left >= D.left - 0.5 && r.right <= D.right + 0.5 && r.top >= 0 && r.bottom <= innerHeight + 0.5, own: !!t && (t === e || e.contains(t)) }
+        })
+        const kinds = ["Explore", "Positions", "Transitions", "Submissions", "Systems", "Principles", "Learning"].map((n) => {
+          const w = document.createTreeWalker(list, NodeFilter.SHOW_TEXT); let t: Node | null
+          while ((t = w.nextNode())) if ((t.textContent || "").trim() === n) { const r = (t.parentElement as HTMLElement).getBoundingClientRect(); return { n, whole: r.top >= Lr.top - 0.5 && r.bottom <= Lr.bottom + 0.5 } }
+          return { n, whole: false }
+        })
+        return { drawer: [Math.round(D.top), Math.round(D.bottom)], parts, controls, kinds, list: Math.round(Lr.height), scrolled: list.scrollTop }
+      })
+      console.log(`SIDE2FIT 390x631 | ${who} | list ${read.list} px | ${read.parts.map((p) => `${p.s} ${p.h}`).join(", ")} | ${read.controls.length} controls`)
+      expect(read.drawer, "premise: the drawer stands the screen's full height").toEqual([0, 631])
+      for (const p of read.parts) expect(p.clipped, `${p.s}: its full height, nothing clipped`).toBe(false)
+      expect(read.controls.length, "premise: the head's, the search's and the foot's controls are found").toBeGreaterThanOrEqual(9)
+      for (const c of read.controls) expect(c, `${c.what}: whole on the screen and its own at its middle`).toMatchObject({ whole: true, own: true })
+      expect(read.scrolled, "premise: the list as it opens, unscrolled").toBe(0)
+      for (const k of read.kinds) expect(k.whole, `the list still shows "${k.n}" whole`).toBe(true)
     })
   })
 }

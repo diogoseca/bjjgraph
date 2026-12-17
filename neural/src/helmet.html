@@ -103,10 +103,12 @@
      tiers, the goal slab over you (the drawer's last row); the map's player and play sit on the same spot with the drawer shut.
      ONE SET OF TOKENS places both, so opening the drawer leaves you where you were: the foot's side and bottom padding, its row,
      the gap between the tiers and the slab's height. The map's play is centred on the slab's play (89 px up), the player's disc
-     on the badge's (its top 60 px up). THE FOOT'S BOTTOM PADDING IS 36 PX since v1.409.0 (SIDE2; 12 until then): 3 × the
-     foot's 12 px inset, the room of the last line under you. Its height changes only through this token: the map's player and
-     play read it too, and belt-avatar.spec.ts pins them to the foot's spot (mutant foot-pb). */
-  :root{--ng-you-x:12px;--ng-you-pb:36px;--ng-you-row:48px;--ng-you-gap:6px;--ng-slab:44px;}
+     on the badge's (its top 60 px up). THE FOOT'S BOTTOM PADDING IS 48 PX since v1.409.0 (SIDE2; 12 until then): 4 × the
+     foot's 12 px inset, the room of the last line under you: 12 of air, the line's 24, 12 of its target under it. The air is
+     what keeps the guest's Save / Log in a whole 44 px target (it reaches 22 px under its middle, 7.5 px past the row; the
+     line once stood flush and took them: save-lines.spec.ts, the orchestrator's ruling). Its height changes only through this
+     token: the map's player and play read it too, and belt-avatar.spec.ts pins them to the foot's spot (mutant foot-pb). */
+  :root{--ng-you-x:12px;--ng-you-pb:48px;--ng-you-row:48px;--ng-you-gap:6px;--ng-slab:44px;}
   /* THE FOOT'S OWN RULES (the slab, you, the badge's name, the guest's link, the cog) ARE EAGER (v1.401.0, D2 re-ruled, 14 Dec:
      "a drawer that a player opened must be drawn and take presses at once"). D2 had deferred them into app/belt-art.js, with the
      drawer's first open waiting for them; that wait and its shield are gone, so the drawer opens drawn and pressable on the press
@@ -164,12 +166,15 @@
   .ng-you-cog svg{width:18px;height:18px;display:block;}
   :is(.ng-goal-go,.ngAcctChip,.ngSignupCta,.ng-you-cog,.ng-last>*):focus-visible{outline:2px solid #9ea3ff;outline-offset:2px;}
   /* THE LAST LINE (SIDE2, v1.409.0; the owner, 17 Dec: "the terms, privacy, stars, and feedback should be a final line under the
-     user card"): Feedback, Terms, Privacy, GitHub ★ N, under the name's column, in the foot's 36 px bottom padding. Each target is
-     the word and 6 px either side, down to the foot's edge (`::after`: 36 px tall, 24 of line and the 12 under it; 44 would cost
-     8 px more of foot); sampled at nine points each, every point is its own control at 1440, 1280, 390 and 360. `z-index:1`:
-     the guest's "Log in" reaches 7 px down over the line's top with its 44 px target. Under 380 px the word GitHub goes, its ★
-     and count stay. A short phone hiding you (above) keeps 12 px under the slab, not the line's room. */
-  .ng-last{position:absolute;z-index:1;left:58px;right:0;max-width:260px;top:100%;height:24px;display:flex;justify-content:space-between;}
+     user card"): Feedback, Terms, Privacy, GitHub ★ N, under the name's column, in the foot's 48 px bottom padding, 12 px under
+     the row. Each target is the word and 6 px either side, down to the foot's edge (`::after`: 36 px tall, 24 of line and the 12
+     under it); sampled at nine points each, every point is its own control at 1440, 1280, 390 and 360. THE 12 PX ABOVE IT: the
+     guest's Save / Log in is a 44 px target reaching 7.5 px under the row, and the line stood flush until the orchestrator's
+     ruling (the design's `z-index:1` gave the line those 7.5 px, and save-lines.spec.ts went red): its target stays whole, and
+     the line's targets do not grow up into the 4.5 px it leaves free (sidebar-foot.spec.ts samples both at their edges). Under
+     380 px the word GitHub goes, its ★ and count stay. A short phone hiding you (above) keeps 12 px under the slab, not the
+     line's room. */
+  .ng-last{position:absolute;left:58px;right:0;max-width:260px;top:calc(100% + 12px);height:24px;display:flex;justify-content:space-between;}
   .ng-last>*{position:relative;padding:0;border:0;background:none;font:500 12px/24px "Plus Jakarta Sans",sans-serif;color:#7e8aa3;text-decoration:none;white-space:nowrap;cursor:pointer;}
   .ng-last>:after{content:"";position:absolute;inset:0 -6px -12px;}
   .ng-last>:hover{color:#cbd4e6;}

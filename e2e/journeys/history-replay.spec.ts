@@ -1120,6 +1120,40 @@ for (const [vw, vh] of [[390, 631], [390, 844]] as const) {
   })
 }
 
+/**
+ * THE MAP'S PLAYER STEPS ASIDE IN THE FRAME THE FILM'S BAR DOCKS OVER HIM (SIDE2, v1.409.0). The player rose with the
+ * sidebar's foot (`--ng-you-pb`), so at 390x631 with the page closed the bar, put back on the map when the drawer shuts, meets
+ * his box, and he must not stand pressable under it (the claim above, "it covers no control but the hand…"). Two faults hid
+ * him late: the crowd check read the arriving bar (`ngCardInX` starts it at opacity 0) as absent, and only the map's next frame
+ * asked again. The app now counts an arrival and asks in the dock's own frame (`_renderReplayBar`'s requestAnimationFrame).
+ * Measured here with the map's pump standing still (test mode: the map draws only on `advance`), so only the dock's own frame
+ * can have decided: two browser frames after the tap, no pump.
+ * Mutants: crowd-arrive (the arrival read as absent again) → red at the claim above, "the page closed (631)"; crowd-dock (the
+ * dock's frame no longer asks) → red here, at "in the dock's own frame".
+ */
+test.describe("on a phone the film's bar docks over the map's player, 390x631 by touch", () => {
+  test.use({ viewport: { width: 390, height: 631 }, hasTouch: true, isMobile: true })
+  test("the player steps aside in the dock's own frame, before the map draws again", async ({ page }) => {
+    const j = journey(page)
+    const past = await archivedRoll(j, page)
+    await PLACES["the page closed"](j, page)
+    await dismissRewards(page)
+    await tapOn(page, ".ng-logo", "the logo")
+    await tapOn(page, '[data-view="history"]', "Last rolls")
+    await tapOn(page, `[data-replay-roll="${past.ts}"]`, "the past roll's replay control")
+    await j.advance(300)
+    await tapOn(page, ".ng-explorer-close", "shut the drawer: how a phone watches the film")
+    const seen = await page.evaluate(async () => {
+      await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))
+      const a = (window as any).__neural, bar = document.querySelector("[data-replay-bar]") as HTMLElement, box = a.mapYouRef.current as HTMLElement
+      const b = bar.getBoundingClientRect(), m = box.getBoundingClientRect()
+      return { drawer: !!a.deckShown, docked: !bar.hasAttribute("data-in-drawer") && !!bar.style.bottom, meets: b.bottom > m.top - 8 && b.left < m.right + 8, crowd: box.hasAttribute("data-crowd"), play: getComputedStyle(box.querySelector("[data-map-play]") as HTMLElement).pointerEvents }
+    })
+    expect([seen.drawer, seen.docked, seen.meets], "premise: the drawer shut, the bar docked on the map and meeting the player's box").toEqual([false, true, true])
+    expect([seen.crowd, seen.play], "in the dock's own frame: the player stepped aside and his play takes no press").toEqual([true, "none"])
+  })
+})
+
 test("on a desktop the film's bar stands in the middle of the map beside the drawer, and in the middle of the screen with it shut", async ({ page }) => {
   const j = journey(page)
   const past = await archivedRoll(j, page)
