@@ -485,10 +485,11 @@ const controls = [
   ['crowd-arrive', 'history-replay.spec.ts', "the player steps aside in the dock's own frame",
     [['l.display!=="none"&&(l.opacity!=="0"||h())', 'l.display!=="none"&&(l.opacity!=="0")']],
     "in the dock's own frame: the player stepped aside"],
-  // ...and decides in the dock's own frame: the frame no longer asks, so only the map's next drawn frame could
-  ['crowd-dock', 'history-replay.spec.ts', "the player steps aside in the dock's own frame",
-    [['(this._dockLandCard(h),this._paintMapYou())})}_clearReplayBar', '(this._dockLandCard(h))})}_clearReplayBar']],
-    "in the dock's own frame: the player stepped aside"],
+  // ...and decides in the dock's own frame. crowd-dock (the dock's frame no longer asks: '(this._dockLandCard(h),this._paintMapYou())})}
+  // _clearReplayBar' -> '(this._dockLandCard(h))})}_clearReplayBar') is no row here since the PR's e2e-full fixes: the reader's
+  // layout pass asks too (crowd-reader, below), so either removed ALONE leaves this test green (each run by hand, 17 Dec 2026), and
+  // the two TOGETHER turn it red at "in the dock's own frame: the player stepped aside" (by hand: the runner serves no mutated
+  // reader.js). Two guards for one claim, pinned as a pair; crowd-reader alone is killed by card-section at 1024x768.
   // the independent reader of PR #554: Settings drawn again on every account report (a tab's return, a token refresh), which took a
   // goal half typed and its focus
   ['foot-who', 'sidebar-foot.spec.ts', 'the same account reported again leaves Settings as it is',

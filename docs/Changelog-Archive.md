@@ -27903,6 +27903,22 @@ card re-deals on a grade (cost, not a fault, measured nowhere); the link's 44 px
 text (not a control); `foot-gi-repaint` may also be killed by `_refreshGameplanUI`'s own later repaint (it was killed at
 its claim three times).
 
+**The PR's own e2e-full went red three times, all from the foot's 36 px** (the full suite on the PR's
+build at bea16be2d: one red in each of three shards). Each was a real consequence of the risen foot, not a flake, and none was found locally: the survey ran every spec that
+names the foot, the player or the menu, not every spec whose geometry the foot moves. Fixed at the code:
+1. card-section, 1024x768, "every point of Previous's target is Previous's": the risen player's play stood over the card's
+   Previous arrow. The crowd check measured the arrows' nav, whose box is the face's width; the arrows hang outside it
+   (`right:100%`), so the corner never saw them. It measures each arrow now, and the reader's layout pass that places them asks
+   the player in that pass (test mode pumps no map frame after it; on a device the map's next frame would have decided, a frame
+   late). Mutants crowd-arrows (runner) and crowd-reader (by hand: reader.js is its own artifact).
+2. lists-menu, 390x631, "the menu covers no card of the hand": a long list's last row scrolled to the list's middle stood 15 px
+   short of room above for its five-row menu, which hung below over the hand. (Measured: the hand's tray 274..498, the row
+   274..318, the menu 281 px; of the cards it covered, the first two lie under the drawer, the third shows 12 px beside it.)
+   The drawer's list now scrolls the row down by what it lacks (the 8 px gap and the inset), only when the menu fits neither
+   above nor below clear of the hand, and only while the row stays in the list's box. Mutant list-room.
+3. master-list, 1440x900, "which ends at the screen's bottom, the slab and the you row": a literal 130 px for the foot; the
+   bound now follows `--ng-you-pb` (130 + pb - 12), as tight as before (146 of 166).
+
 **Mutants** (tests/artifacts/neural_app_mutants.mjs, each against a green baseline of the same spec and grep):
 
 | mutant | what it does | spec, test | red at |
@@ -27919,12 +27935,20 @@ its claim three times).
 | foot-gi-repaint | `setGiMode` no longer repaints the card | sidebar-foot, the gi / no-gi flip | "the card counts no-gi's moves at once" |
 | foot-air | the last line flush under the row again (the design's first cut) | sidebar-foot, claim 7 (1440) | "all nine points of its …" |
 | crowd-arrive | the crowd check reads an arriving surface (opacity 0) as absent | history-replay, the dock's own frame (390x631) | "in the dock's own frame: the player stepped aside" |
-| crowd-dock | the dock's frame no longer asks the player | history-replay, the dock's own frame (390x631) | "in the dock's own frame: the player stepped aside" |
+| crowd-dock | the dock's frame no longer asks the player | history-replay, the dock's own frame (390x631) | killed until the CI fixes; SURVIVES alone since (see below) |
 | foot-who | Settings drawn again on every account report | sidebar-foot, claim 10 | "the account reported again: the field is the same" |
 | foot-err-now | the card no longer follows a write's result | sidebar-foot, claim 11 | "the write refused: the card says so at once" |
+| crowd-arrows | the crowd check blind to the card's arrows again | card-section, 1024x768 | "every point of Previous's target is Previous's" |
+| list-room | the list makes no room above a row's menu | lists-menu, a long list's last row (390x631) | "the menu covers no card of the hand" |
+| crowd-reader | the reader's layout pass no longer asks the player (by hand) | card-section, 1024x768 | "every point of Previous's target is Previous's" |
+| crowd-dock + crowd-reader | neither the dock's frame nor the reader's pass asks (by hand) | history-replay, the dock's own frame | "in the dock's own frame: the player stepped aside" |
 
-Fifteen of fifteen killed, each against a green unmutated baseline of the same spec and grep (the runner's receipt for its
-fourteen rows, all run together on the final bundle: restored true; gh-at-boot retargeted to `updateAccountUI`'s new end). crowd-arrive SURVIVED its first row, run on "the page closed
+Eighteen of nineteen killed at their claims, each against a green unmutated baseline of the same spec and grep (the runner's
+receipt for its sixteen rows, all run together on the final bundle: restored true; gh-at-boot retargeted to
+`updateAccountUI`'s new end). The one survivor is crowd-dock ALONE, since the CI fixes: the reader's layout pass asks the
+player too, so with either call removed the other decides within the test's two frames (crowd-reader alone also leaves
+that test green); removed together they turn it red. Two guards for one claim, pinned as a pair; the runner row became a
+note, as the runner serves no mutated reader.js. crowd-arrive SURVIVED its first row, run on "the page closed
 (631)": that test pumps 1.5 s of the map's frames after the shut and a later frame reads the bar opaque, so it is blind to a
 player left under the bar for those frames; the row moved to the dock-frame test, which also holds an entry at its start by
 hand (a second pin that does not depend on which frame the dock lands in).
@@ -27942,7 +27966,7 @@ forward-components.spec.ts: a design mock with no parity gate, CLAUDE.md §6.8),
 next capture, which re-shoots the three renamed rows), and traps-neural.md's z-ladder instance (history).
 No deploy-gate row's title changed; `deploy_gate.mjs check --listed`: 64 rows, Playwright lists 64, set-equal.
 
-**Size** (clean served app dirs, check_payload_budget.py): eager gzip 398,769 → 397,842 B (−927; it was −1,081 before
-the ruling's air, the crowd's arrival rule and the reader's four fixes, +154 B gzip between them). Deferred raw 593,022 → 595,131 B (+2,109, all
-app/settings-ui.js, which the ruling did not move), the ceiling stepped to measured use in its own commit (the
-orchestrator's go); 4,869 B remain of the owner's 600,000.
+**Size** (clean served app dirs, check_payload_budget.py): eager gzip 398,769 → 397,962 B (−807; it was −1,081 before
+the ruling's air, the crowd's arrival rule, the reader's four fixes and the CI fixes, +274 B gzip between them). Deferred raw 593,022 → 595,150 B (+2,109
+app/settings-ui.js, +19 app/reader.js for its pass asking the player), the ceiling stepped to measured use twice, each in
+its own commit (the orchestrator's go); 4,850 B remain of the owner's 600,000.

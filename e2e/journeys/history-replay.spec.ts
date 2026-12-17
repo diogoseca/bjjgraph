@@ -1127,10 +1127,13 @@ for (const [vw, vh] of [[390, 631], [390, 844]] as const) {
  * him late: the crowd check read the arriving bar (`ngCardInX` starts it at opacity 0) as absent, and only the map's next frame
  * asked again. The app now counts an arrival and asks in the dock's own frame (`_renderReplayBar`'s requestAnimationFrame).
  * Measured here with the map's pump standing still (test mode: the map draws only on `advance`), so only the dock's own frame
- * can have decided: two browser frames after the tap, no pump.
- * Mutants: crowd-dock (the dock's frame no longer asks) and crowd-arrive (the arrival read as absent again) → each red here, at
- * "in the dock's own frame": the dock's frame reads the bar at the first frame of its entry, opacity 0, so without the arrival
- * rule it asks and is told the corner is free. crowd-arrive SURVIVED its first row, which ran the claim above ("the page closed
+ * or the reader's layout pass (which asks the player too since the PR's e2e-full fixes) can have decided: two browser frames
+ * after the tap, no pump.
+ * Mutants: crowd-dock and crowd-reader (the dock's frame, the reader's pass no longer asking) TOGETHER → red here; either alone
+ * leaves it green, the other deciding in time (both by hand; the archive's v1.409.0 entry). crowd-arrive (the arrival read as
+ * absent again) → red here, at
+ * "in the dock's own frame": the frame that asks reads the bar at the first frame of its entry, opacity 0, so without the
+ * arrival rule it asks and is told the corner is free. crowd-arrive SURVIVED its first row, which ran the claim above ("the page closed
  * (631)"): that test pumps 1.5 s of the map's frames after the shut, and a later one reads the bar opaque, so it is blind to a
  * player left under the bar for those frames. The step below holds an entry at its start by hand, a second pin that does not
  * depend on which frame the dock lands in.
