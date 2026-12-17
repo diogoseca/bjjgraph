@@ -1177,12 +1177,14 @@ test("shards retain cross-boundary heading, page and nested transclusion targets
 
 test("global main tag listings retain other pages' tags, titles, links and date ordering", (t) => {
   const f = fixture(t);
-  // TAGDATE (v1.410.2): a tag listing prints each page's MODIFIED date (frontmatter `lastmod`
-  // here; a page's last commit in the real build), newest first, equal times by title. This fixture
+  // TAGDATE (v1.410.2): a tag listing prints each page's MODIFIED date (quartz.config.ts's
+  // defaultDateType; frontmatter `lastmod` here, a page's last commit in the real build), newest
+  // first, equal times in source path order. This fixture
   // alone gives Top a LATER modified date and an EARLIER created one than Mount, so the listing that
   // read `created` (Mount Jan 02, 2024 above Top Jan 02, 2023) and the one that reads `modified`
   // (Top Jan 02, 2025 above Mount Feb 03, 2024) differ in both the dates and the order. With equal
-  // modified dates the title tiebreak would put Mount before Mount Top. The shared parity fixture
+  // modified dates the path order would put Mount ("Positions/Mount.md") before Mount Top
+  // ("Positions/Mount/Top.md": "." sorts before "/"). The shared parity fixture
   // stays fixed.
   f.put(
     "content/Positions/Mount/Top.md",

@@ -34,11 +34,13 @@ measured the wrong set: today's pages, not the tree a deploy on that day would h
 
 THE TAG LISTINGS (TAGDATE, v1.410.2). The tag pages (tags/*.html, read from beside the sitemap) list
 pages with a date, and printed `created` until v1.410.2: the source file's birth time in the build's
-checkout, so all 266 listed dates were the build's day, in the checkout's write order. They now print
-the page's `modified` date, the value this sitemap's <lastmod> prints, newest first, ties by title
-then slug (source/quartz/components/PageList.tsx). The listing prints a DAY in the build's time zone
-(the same formatter as the page's "Last updated" line), so these checks compare days in this
-process's local zone, which is the build's when they run in the same job:
+checkout, so all 266 listed dates were the build's day, in the checkout's write order. Since
+v1.410.2 source/quartz.config.ts sets `defaultDateType: "modified"`, and PageList and TagContent are
+Quartz's own bytes: each listing prints the page's `modified` date, the value this sitemap's <lastmod>
+prints, newest first, and equal dates keep the build's input order, which is the SOURCE PATH order
+(build.ts sorts the Markdown paths; the comparator returns 0 on a tie under a stable sort). The listing
+prints a DAY in the build's time zone (the same formatter as the page's "Last updated" line), so these
+checks compare days in this process's local zone, which is the build's when they run in the same job:
 
   TAG_PAGES / TAG_ITEMS  at least MIN_TAG_PAGES tag pages and MIN_TAG_ITEMS listed items. A build
                  with no tag listing is not clean.
@@ -52,8 +54,11 @@ process's local zone, which is the build's when they run in the same job:
                  so the honest listing is ONE day, and one commit re-dating every Learning page makes
                  it one day again. A collapse is a listing narrower than its pages' own dates.
   TAG_AFTER_HEAD / TAG_FUTURE  no listed day after the built commit's day or this clock's day.
-  TAG_ORDER      each list is newest <lastmod> first, equal times by lower-case title then slug,
-                 compared by code point (the comparator's own order; no locale can reorder it).
+  TAG_UNMAPPED   every listed page maps to exactly ONE Markdown file under --content (default
+                 content/), by Quartz's own slugifyFilePath (quartz_slug below). Counted and printed;
+                 an unmapped or ambiguous page fails, because its tie position cannot be checked.
+  TAG_ORDER      each list is newest <lastmod> first, and equal times in source path order, compared
+                 by UTF-16 code unit as JavaScript's .sort() compares the paths in build.ts.
 
 The checks read git for HEAD's time (the deploys check out with fetch-depth 0). If git cannot
 answer, the gate FAILS with HEAD_TIME; it does not skip. --head-time and --now replay a past
@@ -90,6 +95,9 @@ TAG_LIST = re.compile(r'<ul class="section-ul">(.*?)</ul>', re.S)
 TAG_ITEM = re.compile(r'<li class="section-li">(.*?)</li>', re.S)
 TAG_META = re.compile(r'<p class="meta">([^<]*)</p>')
 TAG_LINK = re.compile(r'<h3><a href="([^"]*)" class="internal">([^<]*)</a></h3>')
+# Quartz's slugifyFilePath (source/quartz/util/path.ts, sluggify + the _index rule), for a path
+# relative to the content root: the build's slug for each Markdown file.
+SLUG_RULES = (("&", "-and-"), ("%", "-percent"), ("?", ""), ("#", ""))
 LISTED_DAY = re.compile(r"([A-Z][a-z]{2}) (\d{2}), (\d{4})")
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 
@@ -192,14 +200,49 @@ def sitemap_times(xml: str) -> dict[str, datetime | None]:
     return out
 
 
-def assess_tags(public: Path, xml: str, head: datetime, now: datetime) -> tuple[dict, list[str]]:
+def quartz_slug(rel: str) -> str:
+    """slugifyFilePath for a Markdown path relative to the content root ("Learning/A b.md" ->
+    "Learning/A-b"): every whitespace to "-", "&" to "-and-", "%" to "-percent", "?" and "#"
+    dropped, per segment; one trailing "/" dropped; a final "_index" segment read as "index"."""
+    stem = rel[:-3] if rel.endswith(".md") else rel
+    segments = []
+    for seg in stem.split("/"):
+        seg = re.sub(r"\s", "-", seg)
+        for a, b in SLUG_RULES:
+            seg = seg.replace(a, b)
+        segments.append(seg)
+    slug = "/".join(segments)
+    slug = slug[:-1] if slug.endswith("/") else slug
+    if slug == "_index" or slug.endswith("/_index"):
+        slug = slug[: -len("_index")] + "index"
+    return slug
+
+
+def source_paths(content: Path) -> dict[str, list[str]]:
+    """slug -> the Markdown paths (relative to the content root) that build to it."""
+    out: dict[str, list[str]] = {}
+    if content.is_dir():
+        for f in content.rglob("*.md"):
+            rel = f.relative_to(content).as_posix()
+            out.setdefault(quartz_slug(rel), []).append(rel)
+    return out
+
+
+def path_order(rel: str) -> bytes:
+    """JavaScript's default .sort() key: UTF-16 code units (build.ts sorts the paths this way)."""
+    return rel.encode("utf-16-be")
+
+
+def assess_tags(public: Path, xml: str, head: datetime, now: datetime,
+                content: Path) -> tuple[dict, list[str]]:
     """The tag listings against the sitemap. Every count is printed; nothing found is a failure."""
     issues: list[str] = []
     lastmod = sitemap_times(xml)
+    sources = source_paths(content)
     pages = sorted((public / "tags").rglob("*.html")) if (public / "tags").is_dir() else []
     head_day, now_day = local_day(head), local_day(now)
-    n_pages = n_lists = n_items = compared = pairs = 0
-    undated, invalid, mismatch, absent, after_head, future, disorder = [], [], [], [], [], [], []
+    n_pages = n_lists = n_items = compared = pairs = mapped = 0
+    undated, invalid, mismatch, absent, after_head, future, disorder, unmapped = [], [], [], [], [], [], [], []
     listed_days: set[date] = set()
     true_days: set[date] = set()
     for page in pages:
@@ -215,8 +258,14 @@ def assess_tags(public: Path, xml: str, head: datetime, now: datetime) -> tuple[
                 n_items += 1
                 link = TAG_LINK.search(li)
                 slug = re.sub(r"^(?:\.\./|\./)+", "", link.group(1)) if link else "?"
-                title = html.unescape(link.group(2)) if link else ""
                 where = f"{rel} -> {slug}"
+                found = sources.get(html.unescape(slug), [])
+                if len(found) == 1:
+                    mapped += 1
+                    src = found[0]
+                else:
+                    unmapped.append(f"{where} ({len(found)} source files: {found[:3]})")
+                    src = None
                 meta = TAG_META.search(li)
                 day = listed_day(meta.group(1)) if meta else None
                 if not meta:
@@ -231,30 +280,31 @@ def assess_tags(public: Path, xml: str, head: datetime, now: datetime) -> tuple[
                         future.append(f"{day} at {where}")
                 if slug not in lastmod:
                     absent.append(where)
-                    rows.append((None, title, slug))
+                    rows.append((None, src, slug))
                     continue
                 t = lastmod[slug]
                 if t is None:
                     mismatch.append(f"{where}: listed {day}, the sitemap prints no date")
-                    rows.append((None, title, slug))
+                    rows.append((None, src, slug))
                     continue
                 compared += 1
                 true_days.add(local_day(t))
                 if day is not None and day != local_day(t):
                     mismatch.append(f"{where}: listed {day}, <lastmod> {local_day(t)}")
-                rows.append((t, title, slug))
-            for (t1, a1, s1), (t2, a2, s2) in zip(rows, rows[1:]):
-                if t1 is None or t2 is None:
+                rows.append((t, src, slug))
+            for (t1, p1, s1), (t2, p2, s2) in zip(rows, rows[1:]):
+                if t1 is None or t2 is None or p1 is None or p2 is None:
                     continue
                 pairs += 1
-                if t1 < t2 or (t1 == t2 and (a1.lower(), s1) > (a2.lower(), s2)):
-                    disorder.append(f"{rel}: {s1} ({t1.isoformat()}) before {s2} ({t2.isoformat()})")
+                if t1 < t2 or (t1 == t2 and path_order(p1) > path_order(p2)):
+                    disorder.append(f"{rel}: {p1} ({t1.isoformat()}) before {p2} ({t2.isoformat()})")
     stats = {
         "tag_pages": n_pages,
         "tag_lists": n_lists,
         "tag_items": n_items,
         "tag_compared": compared,
         "tag_not_in_sitemap": len(absent),
+        "tag_mapped": mapped,
         "tag_listed_days": len(listed_days),
         "tag_lastmod_days": len(true_days),
         "tag_order_pairs": pairs,
@@ -266,7 +316,7 @@ def assess_tags(public: Path, xml: str, head: datetime, now: datetime) -> tuple[
         issues.append(f"TAG_ITEMS {n_items} listed items < {MIN_TAG_ITEMS}")
     for token, rows in (("TAG_UNDATED", undated), ("TAG_INVALID", invalid),
                         ("TAG_SITEMAP_MATCH", mismatch), ("TAG_AFTER_HEAD", after_head),
-                        ("TAG_FUTURE", future), ("TAG_ORDER", disorder)):
+                        ("TAG_FUTURE", future), ("TAG_UNMAPPED", unmapped), ("TAG_ORDER", disorder)):
         if rows:
             issues.append(f"{token} {len(rows)}: " + "; ".join(rows[:3]))
     share = compared / n_items if n_items else 0.0
@@ -285,6 +335,8 @@ def main() -> int:
     parser.add_argument("--sitemap", type=Path, default=ROOT / "source/public/sitemap.xml")
     parser.add_argument("--head-time", help="ISO time of the built commit (default: git HEAD)")
     parser.add_argument("--now", help="ISO time of the build (default: this clock)")
+    parser.add_argument("--content", type=Path, default=ROOT / "content",
+                        help="the Markdown root the build read (default: content/): the tie order's paths")
     parser.add_argument("--write-stats", type=Path)
     args = parser.parse_args()
     if args.head_time:
@@ -297,7 +349,7 @@ def main() -> int:
     now = parse_time(args.now) if args.now else datetime.now(timezone.utc)
     xml = args.sitemap.read_text(encoding="utf-8")
     stats, issues = assess(xml, head, now)
-    tag_stats, tag_issues = assess_tags(args.sitemap.parent, xml, head, now)
+    tag_stats, tag_issues = assess_tags(args.sitemap.parent, xml, head, now, args.content)
     stats.update(tag_stats)
     if args.write_stats:
         args.write_stats.write_text(json.dumps(stats, indent=2) + "\n")
@@ -308,7 +360,8 @@ def main() -> int:
           f"largest days {stats['largest_days']}")
     print(f"Tag listings: {stats['tag_pages']} tag pages, {stats['tag_lists']} lists, "
           f"{stats['tag_items']} items; {stats['tag_compared']} compared with <lastmod> "
-          f"({stats['tag_not_in_sitemap']} not in the sitemap); {stats['tag_listed_days']} listed "
+          f"({stats['tag_not_in_sitemap']} not in the sitemap); {stats['tag_mapped']} mapped to a "
+          f"source file; {stats['tag_listed_days']} listed "
           f"day(s) against {stats['tag_lastmod_days']}; {stats['tag_order_pairs']} order pairs; "
           f"days in zone {stats['tag_zone']}")
     for issue in issues + tag_issues:

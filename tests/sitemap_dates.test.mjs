@@ -28,25 +28,32 @@
 //   - drop the FUTURE check, or the INVALID check                      … kills "future / invalid"
 //
 // THE TAG LISTINGS (TAGDATE, v1.410.2). The same gate reads the tag pages beside the sitemap
-// (tags/*.html). Every case above gets an HONEST tag tree written beside its sitemap: each listed
-// date is its page's own <lastmod> day, in the comparator's order. So the sitemap cases keep their
-// own verdicts, and the TAG_* checks are proven by the cases at the end, one per failure shape:
+// (tags/*.html) and the Markdown tree the build read (--content). Every case above gets an HONEST
+// tree written beside its sitemap: each listed date is its page's own <lastmod> day, newest first,
+// equal times in SOURCE PATH order (what source/quartz.config.ts's defaultDateType "modified" and
+// Quartz's own PageList print: build.ts sorts the paths, a tie keeps that order). So the sitemap
+// cases keep their own verdicts, and the TAG_* checks are proven by the cases at the end:
 //   reads created again   every listed date the build's day       … TAG_SITEMAP_MATCH, TAG_DISTINCT_DAYS
 //   …on one commit's day  the same, where the truth is one day     … TAG_SITEMAP_MATCH alone
-//   tiebreak removed      one commit's pages in input order       … TAG_ORDER
+//   ties in title order   one commit's pages by title, not by path … TAG_ORDER alone
+//   path, not slug        "P/a b.md" (slug P/a-b) sorts before "P/a-a.md": the slugs' order is red
+//   unmapped              a listed page with no source file, or two … TAG_UNMAPPED alone
 //   a day after HEAD      one listed date the day after the commit … TAG_SITEMAP_MATCH, TAG_AFTER_HEAD
 //   forced equal          every listed date one honest day        … TAG_SITEMAP_MATCH, TAG_DISTINCT_DAYS
 //   one commit            every listed page from one commit: ONE day, which is v1.410.2's honest
 //                         listing (all 26 tag-listed pages last changed on 21 Sep 2026) — must PASS
 //   no tag pages / not in the sitemap / undated / the build's zone
 // The real "reads created" build is the LINK1 capture of v1.408.1: red on TAG_SITEMAP_MATCH (266 of
-// 266) and TAG_ORDER (59 of 122 pairs), recorded in docs/Changelog-Archive.md (v1.410.2).
+// 266) and TAG_ORDER (26 of 122 pairs), recorded in docs/Changelog-Archive.md (v1.410.2).
 // "Forced equal" is invisible on v1.410.2's real build, whose honest listing is already one day.
 //
 // MUTANTS OF THE TAG CHECKS (each run on v1.410.2):
 //   - drop the TAG_SITEMAP_MATCH comparison      … kills "reads created", "…on one commit's day",
 //                                                  "a day after HEAD", "forced equal", "the build's zone"
-//   - compare equal times without title and slug  … kills "tiebreak removed"
+//   - compare equal times without the path        … kills "ties in title order", "path, not slug"
+//   - order ties by the slug, not the source path … kills "path, not slug"
+//   - quartz_slug without its whitespace rule     … kills "path, not slug"
+//   - drop the TAG_UNMAPPED check                 … kills "unmapped"
 //   - local_day() → the UTC day                   … kills "the build's zone"
 //   - drop the TAG_PAGES / TAG_ITEMS floors       … kills "no tag pages"
 //   - `day > head_day` → `day > now_day`          … kills "a day after HEAD"
@@ -63,11 +70,15 @@ const HEAD = "2026-12-07T04:02:41Z"
 const NOW = "2026-12-07T04:14:00Z"
 const N = 4547
 
-function sitemap(dates) {
+// Page i's slug and its source file(s) under content/. A case may rename a few pages; `file` may
+// give null (no source file) or several paths (an ambiguous slug).
+const PLAIN = { slug: (i) => `P/${i}`, file: (i) => `P/${i}.md` }
+
+function sitemap(dates, names = PLAIN) {
   const urls = dates
     .map(
       (d, i) =>
-        `<url>\n    <loc>https://bjjgraph.org/P/${i}</loc>\n    ${d ? `<lastmod>${d}</lastmod>` : ""}\n  </url>`,
+        `<url>\n    <loc>https://bjjgraph.org/${names.slug(i)}</loc>\n    ${d ? `<lastmod>${d}</lastmod>` : ""}\n  </url>`,
     )
     .join("")
   return `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls}</urlset>`
@@ -85,30 +96,40 @@ const day = (iso, timeZone = "UTC") => {
 }
 const title = (i) => `Page ${String.fromCharCode(65 + ((i * 7) % 26))}${i}`
 // One listed item: what PageList renders for a page (its date, its title, its link from tags/).
-const li = (i, shown) =>
+const li = (i, shown, names = PLAIN) =>
   `<li class="section-li"><div class="section"><div>${shown === undefined ? "" : `<p class="meta">${shown}</p>`}</div>` +
-  `<div class="desc"><h3><a href="../../P/${i}" class="internal">${title(i)}</a></h3></div></div></li>`
-// The comparator's order: newest first, then lower-case title, then slug (code point order).
-const ordered = (dates, idx) =>
+  `<div class="desc"><h3><a href="../../${names.slug(i)}" class="internal">${title(i)}</a></h3></div></div></li>`
+// The build's order: newest first; a tie keeps the input order, which build.ts sorts by source
+// path with JavaScript's default .sort() (UTF-16 code units, as `<` compares strings here).
+const ordered = (dates, idx, names = PLAIN) =>
   [...idx].sort((a, b) => {
     const ta = Date.parse(dates[a] ?? "") || -Infinity
     const tb = Date.parse(dates[b] ?? "") || -Infinity
     if (ta !== tb) return tb - ta
-    const x = title(a).toLowerCase(), y = title(b).toLowerCase()
-    return x < y ? -1 : x > y ? 1 : `P/${a}` < `P/${b}` ? -1 : 1
+    return names.file(a) < names.file(b) ? -1 : 1
   })
 // tags(dates) -> { "t0": [[i, shown], ...], ... }: the honest tree. A case edits it before writing.
-function honestTags(dates, timeZone = "UTC") {
+function honestTags(dates, timeZone = "UTC", names = PLAIN) {
   const out = {}
   for (let k = 0; k < TAGS; k++) {
     const idx = Array.from({ length: PER }, (_, j) => k * PER + j).filter((i) => i < dates.length)
-    out[`t${k}`] = ordered(dates, idx).map((i) => [i, dates[i] === undefined ? undefined : day(dates[i], timeZone)])
+    out[`t${k}`] = ordered(dates, idx, names).map((i) => [i, dates[i] === undefined ? undefined : day(dates[i], timeZone)])
   }
   return out
 }
-function writeTags(dir, tags) {
+// The Markdown tree the build read: a source file for every listed page.
+function writeContent(dir, names = PLAIN) {
+  for (let i = 0; i < TAGS * PER; i++) {
+    const files = names.file(i)
+    for (const f of files === null ? [] : [files].flat()) {
+      mkdirSync(join(dir, "content", f, ".."), { recursive: true })
+      writeFileSync(join(dir, "content", f), `---\ntitle: ${title(i)}\n---\n`)
+    }
+  }
+}
+function writeTags(dir, tags, names = PLAIN) {
   mkdirSync(join(dir, "tags"), { recursive: true })
-  const ul = (rows) => `<ul class="section-ul">${rows.map(([i, shown]) => li(i, shown)).join("")}</ul>`
+  const ul = (rows) => `<ul class="section-ul">${rows.map(([i, shown]) => li(i, shown, names)).join("")}</ul>`
   let index = ""
   for (const [tag, rows] of Object.entries(tags)) {
     writeFileSync(join(dir, "tags", `${tag}.html`), `<div class="page-listing"><p>${rows.length} items with this tag.</p><div>${ul(rows)}</div></div>`)
@@ -117,15 +138,22 @@ function writeTags(dir, tags) {
   if (Object.keys(tags).length) writeFileSync(join(dir, "tags", "index.html"), `<div>${index}</div>`)
 }
 
-function run(dates, extra = [], { tags, tz = "UTC" } = {}) {
+// sitemap.xml, tags/ and content/ in a fresh directory; returns the gate's tree arguments.
+function writeTree(dir, dates, { tags, tz = "UTC", names = PLAIN } = {}) {
+  const file = join(dir, "sitemap.xml")
+  writeFileSync(file, sitemap(dates, names))
+  writeTags(dir, tags ?? honestTags(dates, tz, names), names)
+  writeContent(dir, names)
+  return ["--sitemap", file, "--content", join(dir, "content")]
+}
+
+function run(dates, extra = [], { tags, tz = "UTC", names = PLAIN } = {}) {
   const dir = mkdtempSync(join(tmpdir(), "sitemap-dates-"))
   try {
-    const file = join(dir, "sitemap.xml")
-    writeFileSync(file, sitemap(dates))
-    writeTags(dir, tags ?? honestTags(dates, tz))
+    const tree = writeTree(dir, dates, { tags, tz, names })
     const r = spawnSync(
       "python3",
-      [GATE, "--sitemap", file, "--head-time", HEAD, "--now", NOW, ...extra],
+      [GATE, ...tree, "--head-time", HEAD, "--now", NOW, ...extra],
       { encoding: "utf8", env: { ...process.env, TZ: tz } },
     )
     return { status: r.status, out: r.stdout + r.stderr }
@@ -204,14 +232,12 @@ test("a future date is red, and so is an unreadable one", () => {
 test("without --head-time the gate reads HEAD from git and fails if it cannot", () => {
   const dir = mkdtempSync(join(tmpdir(), "sitemap-dates-git-"))
   try {
-    const file = join(dir, "sitemap.xml")
-    writeFileSync(file, sitemap(honest))
-    writeTags(dir, honestTags(honest))
-    const r = spawnSync("python3", [GATE, "--sitemap", file], { encoding: "utf8", env: { ...process.env, TZ: "UTC" } })
+    const tree = writeTree(dir, honest)
+    const r = spawnSync("python3", [GATE, ...tree], { encoding: "utf8", env: { ...process.env, TZ: "UTC" } })
     assert.equal(r.status, 0, r.stdout + r.stderr)
     assert.match(r.stdout, /after HEAD \(20\d\d-/)
     // git cannot answer: a named FAIL and exit 1, never a skip, never a traceback.
-    const broken = spawnSync("python3", [GATE, "--sitemap", file], {
+    const broken = spawnSync("python3", [GATE, ...tree], {
       encoding: "utf8",
       env: { ...process.env, TZ: "UTC", GIT_DIR: join(dir, "no-such-repo") },
     })
@@ -231,7 +257,8 @@ test("honest tag listings pass and say what they counted", () => {
   const r = run(honest)
   assert.equal(r.status, 0, r.out)
   assert.match(r.out, new RegExp(`Tag listings: ${TAGS + 1} tag pages, ${TAGS * 2} lists, ${TAGS * PER * 2} items; ` +
-    `${TAGS * PER * 2} compared with <lastmod> \\(0 not in the sitemap\\); (\\d+) listed day\\(s\\) against \\1; ` +
+    `${TAGS * PER * 2} compared with <lastmod> \\(0 not in the sitemap\\); ${TAGS * PER * 2} mapped to a source file; ` +
+    `(\\d+) listed day\\(s\\) against \\1; ` +
     `${TAGS * (PER - 1) * 2} order pairs; days in zone UTC`), r.out)
   assert.match(r.out, /^PASS tag listings/m)
 })
@@ -263,16 +290,51 @@ test("forced to the build's day when the truth is one commit: red on SITEMAP_MAT
   assert.match(r.out, new RegExp(`TAG_SITEMAP_MATCH ${TAGS * PER * 2}: `))
 })
 
-test("tiebreak removed: one commit's pages left in input order are red on TAG_ORDER alone", () => {
-  // Two pages per tag share one commit's time; listed in index order, which is not title order.
+test("ties in title order (the comparator not taken): red on TAG_ORDER alone", () => {
+  // Two pages per tag share one commit's time. The build keeps them in source path order; a
+  // listing that broke the tie by title (option B's frozen-file comparator) is out of that order.
   const tie = honest.map((d, i) => (i % PER < 2 ? "2026-07-01T10:00:00.000Z" : "2026-06-01T10:00:00.000Z"))
   const tags = honestTags(tie)
-  const byIndex = Object.fromEntries(Object.entries(tags).map(([t, rows]) => [t, [...rows].sort((a, b) => a[0] - b[0])]))
-  assert.notDeepEqual(byIndex, tags, "the fixture must put some tie out of title order")
-  const r = run(tie, [], { tags: byIndex })
+  const byTitle = Object.fromEntries(Object.entries(tags).map(([t, rows]) => [t, [...rows].sort((a, b) => {
+    const ta = Date.parse(tie[a[0]]), tb = Date.parse(tie[b[0]])
+    return ta !== tb ? tb - ta : title(a[0]).toLowerCase() < title(b[0]).toLowerCase() ? -1 : 1
+  })]))
+  assert.notDeepEqual(byTitle, tags, "the fixture must put some tie's title order against its path order")
+  const control = run(tie) // two dates for all 4,547 URLs: the sitemap half's DISTINCT_DAYS fires, no TAG_ check
+  assert.deepEqual(tagFails(control.out), [], control.out)
+  const r = run(tie, [], { tags: byTitle })
   assert.equal(r.status, 1, r.out)
   assert.deepEqual(tagFails(r.out), ["TAG_ORDER"], r.out)
   assert.ok(fails(r.out).every((t) => t.startsWith("TAG_") || t === "DISTINCT_DAYS"), r.out)
+})
+
+test("the source PATH orders a tie, not the slug: 'P/a b.md' (slug P/a-b) comes before 'P/a-a.md'", () => {
+  // A space sorts before a hyphen, so the two orders disagree. Pages 0 and 1 (tag t0) share a time.
+  const names = {
+    slug: (i) => (i === 0 ? "P/a-b" : i === 1 ? "P/a-a" : `P/${i}`),
+    file: (i) => (i === 0 ? "P/a b.md" : i === 1 ? "P/a-a.md" : `P/${i}.md`),
+  }
+  const tie = honest.map((d, i) => (i < 2 ? "2026-07-01T10:00:00.000Z" : d))
+  const tags = honestTags(tie, "UTC", names)
+  assert.deepEqual(tags.t0.slice(0, 2).map(([i]) => i), [0, 1], "path order puts P/a b.md first")
+  const ok = run(tie, [], { tags, names })
+  assert.equal(ok.status, 0, ok.out)
+  const bySlug = { ...tags, t0: [tags.t0[1], tags.t0[0], ...tags.t0.slice(2)] }
+  const r = run(tie, [], { tags: bySlug, names })
+  assert.deepEqual(tagFails(r.out), ["TAG_ORDER"], r.out)
+  assert.match(r.out, /TAG_ORDER 2: tags\/index\.html: P\/a-a\.md \(2026-07-01T10:00:00\+00:00\) before P\/a b\.md/)
+})
+
+test("a listed page with no source file, or two, is red on TAG_UNMAPPED alone", () => {
+  const names = {
+    slug: (i) => (i === 6 ? "P/x-y" : `P/${i}`),
+    file: (i) => (i === 5 ? null : i === 6 ? ["P/x y.md", "P/x-y.md"] : `P/${i}.md`),
+  }
+  const r = run(honest, [], { names })
+  assert.equal(r.status, 1, r.out)
+  assert.deepEqual(tagFails(r.out), ["TAG_UNMAPPED"], r.out)
+  assert.match(r.out, new RegExp(`${TAGS * PER * 2 - 4} mapped to a source file;`))
+  assert.match(r.out, /TAG_UNMAPPED 4: .*P\/5 \(0 source files: \[\]\).*P\/x-y \(2 source files: \['P\/x y\.md', 'P\/x-y\.md'\]\)/)
 })
 
 test("a listed date one day after the commit is red on SITEMAP_MATCH and AFTER_HEAD", () => {
