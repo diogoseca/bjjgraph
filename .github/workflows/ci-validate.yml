@@ -21,6 +21,8 @@ on:
       - ".github/workflows/deploy.yaml"
       - ".github/workflows/deploy-dev.yaml"
       - "functions/**"
+      # the SQL files the unit suites apply in PGlite (tests/allowance_sql, tests/plan_sql, tests/plan_functions)
+      - "supabase/**"
       - "source/quartz/static/robots.txt"
       - "source/quartz/static/_headers"
       - "tests/agent_discovery_test.py"

@@ -51,7 +51,8 @@ class DiscoveryTest(unittest.TestCase):
             self.assertEqual(schema['security'], [])
             self.assertTrue(all(set(item) == {'get'} for item in schema['paths'].values()))
             routes = json.loads((public / '_routes.json').read_text())
-            for path in ('/', '/Positions', '/Positions/*', '/l/*', '/unsubscribe'):
+            # v1.408.0: the plan's three Functions are derived like every other route (switched off by PLAN_ON).
+            for path in ('/', '/Positions', '/Positions/*', '/l/*', '/unsubscribe', '/api/plan/config', '/api/plan/webhook', '/api/plan/manage'):
                 self.assertIn(path, routes['include'])
             self.assertNotIn('/*', routes['include'])
             # A rerun cannot leave an old article available after it becomes noindex.
