@@ -27819,3 +27819,22 @@ account's verdicts, and the held real pages' scripts.
 | E02 | a held page drops postscript.js | the held real pages' scripts (14) |
 
 **Payload.** Deferred 591,990 → 593,022 B (+1,032, all of it `reader.js`, 52,732 → 53,764 B), the ceiling to exact measured use in its own commits; 6,978 B remain of the owner's 600,000. The eager bundle does not move (`neural.js` is dev's but its version); eager gzip 398,769 B.
+
+## v1.408.0 — A plan state on the account, set by a signed webhook, switched off (WALL3S; the orchestrator's brief, 17 Dec 2026)
+
+**What ships.** The server side only, and nothing of it runs: every new endpoint returns `context.next()` itself unless the Pages variable `PLAN_ON` is exactly `on`, before it reads the method, a header or the body, so `/api/plan/*` answers as it did before (the static 404, 405 to a POST). No database change is applied by this commit; `supabase/plan_v1.sql` is applied by hand in the SQL Editor, and nothing reads its tables until a later step.
+
+| File | What |
+|------|------|
+| `supabase/plan_v1.sql` | the ledger (`plan_events`, keyed `(env, event_id)`), `plan_subscriptions`, `allowance_grants`, `plan_testers`, `plan_settings`; `apply_plan_event` (service role only), `plan_status` (signed in, not anonymous), `plan_manage_target` (service role), `grant_early` (`postgres` only); closed like `allowance_v1.sql`, with its own assertion and probe |
+| `site/plan-server.mjs` | the three handlers; outside `functions/` so it adds no route |
+| `functions/api/plan/{config,webhook,manage}.js` | thin Functions, each with its own `SHARE_STATIC_HEADERS` copy |
+| `tests/_plan_fixtures.mjs`, `tests/plan_sql.test.mjs`, `tests/plan_functions.test.mjs` | the SQL in PGlite; the Functions against it, a fake PostgREST and a fake provider, with the webhook signature computed in the test by `node:crypto` |
+
+**The webhook's rules**, each pinned: the raw body ≤256 kB; `Paddle-Signature` HMAC-SHA256 over `ts:body`, any of several `h1`, `ts` within 5 minutes, else 400 with nothing written; one database call; stored, seen or unused → 200, a database failure → 500. A subscription event older than the last one applied changes nothing; `past_due` stays open from the FIRST failure, never to the period's end; an approved FULL refund or chargeback closes at its own time, wins over every later event, may arrive before its subscription, and is cancelled through the provider's API (a failed cancel → 500, and the retried delivery, "seen" by the ledger, still names it until `canceled` is stored); a partial one changes nothing. The account comes from the subscription's custom data once and never moves. A sandbox grant counts only for an account in `plan_testers` (one function, `plan_grant_counts`). Deleting an account cascades its plan rows; the ledger keeps no account.
+
+**Not in this commit, on purpose.** The provider's CSP additions (they change every page's headers; the app-side step brings them, and they now need seven literal copies, of which the plan Functions' three are gated by `plan_functions.test.mjs` against `_headers` `/*` because `check_headers_cache.py` check 8 reads only Functions that answer HTML). `allowance_limit` reading `plan_open_until`, and the wall obeying the plan switch: the last step, after the allowance's own branch lands.
+
+**Mutants.** 31, each killed by the test that names its rule: 15 on the handlers (switch, signature, tolerance, rotation, body cap, database 500, cancel call, cancel 500, the body naming a subscription, the address filter on "check", the log carrying the body, a missing price setting, an anonymous session, an own 404 while off, no-store) and 16 on the SQL (repeat, order, refund wins, early refund, partial, period-end past_due, first failure, sandbox, account move, environment, cancel after canceled, scheduled cancel, address filter, anonymous status, service-role table access, an unknown status).
+
+**CI.** `ci-validate.yml`'s path filter gains `supabase/**`: the SQL files are inputs of three unit suites, and a PR touching only one ran none of them.
