@@ -36,7 +36,19 @@ const config: QuartzConfig = {
       "**/TEMPLATE.*",
       "**/!(bjj-graph).json",
     ],
-    defaultDateType: "created",
+    // TAGDATE (v1.410.2): "modified", not Quartz's "created". The setting has ONE reader in this
+    // build, getDate, called only by PageList, whose only rendering caller is TagContent: the tag
+    // pages and the all-tags page. FolderContent's listing is commented out, ContentMeta reads
+    // `modified ?? created` itself, and the sitemap and the feed left getDate in v1.393.1.
+    // `created` is the source file's birth time in the build's checkout, so every listed date was
+    // the build's day and every list its write order. `modified` is the page's last commit: the
+    // same date as its "Last updated" line, its JSON-LD dateModified and its sitemap <lastmod>.
+    // Lists run newest first, and equal dates keep the input order, which is the source PATH
+    // order on every machine: build.ts sorts the Markdown paths before parsing, the parse and the
+    // filters keep that order, and the default comparator returns 0 on a tie under a stable sort.
+    // PageList.tsx and TagContent.tsx stay byte-identical to Quartz (the D-01 keep-list).
+    // Gated by scripts/check_sitemap_dates.py's TAG_* checks and tests/tag_listing_dates.test.mjs.
+    defaultDateType: "modified",
     theme: {
       fontOrigin: "googleFonts",
       cdnCaching: true,

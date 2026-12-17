@@ -1628,8 +1628,8 @@
  },
  "_meta": {
   "content_provenance": {
-   "capture_git_head": "938ef0eb1a4f52f45176a3286f26d5968749dcaf",
-   "capture_id": "7f3219c115f04e2c808eaf701e98c0fd",
+   "capture_git_head": "b12f1043c7ff4185e76e3b5b8a60e7bfbf699985",
+   "capture_id": "81e2171ea3c34dbfa41c33b8a63a0b54",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
    "content_files": 6331,
@@ -1660,11 +1660,11 @@
    },
    "output_identity": {
     "files": 16345,
-    "sha256": "1136311670f74175e1c7ff8b00ec85f2c46c3db44fedf97697c28a5abcbdb0e4"
+    "sha256": "0768682227da7a768c80baf83c5d9d903cb7bd2b3216ce7d5a26a4f176bdcfad"
    },
    "output_roots": [
-    "/home/user/bjj-orchestrator/qz/cap-link1/source/public",
-    "/home/user/bjj-orchestrator/golden/pr-link1-938ef0eb1/pr-link1-938ef0eb1"
+    "/home/user/bjj-orchestrator/qz/cap-tagdate/source/public",
+    "/home/user/bjj-orchestrator/golden/pr-tagdate-b12f1043c/pr-tagdate-b12f1043c"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"
@@ -1741,7 +1741,7 @@
  "tags/beginner.html": {
   "canonical": "https://bjjgraph.org/tags/beginner",
   "content_floor": 199,
-  "content_hash": "18ce56b79bb544d804cb75a6ae5180bad68e3bd9c35b7f38b767a4e8a5c8b880",
+  "content_hash": "7a75ef352cbd54dd93354937585ef4f8dc4cfbcb7e45ea8d1363fb9b44b4a019",
   "content_len": 235,
   "ldjson": [
    "{\"@context\": \"https://schema.org\", \"@type\": \"Organization\", \"description\": \"Free Brazilian jiu-jitsu study app with an interactive technique map, flashcards, and simulated rolls\", \"logo\": \"https://bjjgraph.org/static/icon.png\", \"name\": \"BJJ Graph\", \"sameAs\": [\"https://github.com/diogoseca/bjjgraph\"], \"url\": \"https://bjjgraph.org\"}"
@@ -1768,8 +1768,8 @@
  "tags/index.html": {
   "canonical": "https://bjjgraph.org/tags/",
   "content_floor": 8858,
-  "content_hash": "41efa2c4d43dd428ea6c12fd043d796d8a02d62350230b92c1fd92e739f0d8eb",
-  "content_len": 10401,
+  "content_hash": "75db7326b63ff29834fbdad34742d79807109c022e5b79160a9cac6fc1cc180d",
+  "content_len": 10408,
   "ldjson": [
    "{\"@context\": \"https://schema.org\", \"@type\": \"Organization\", \"description\": \"Free Brazilian jiu-jitsu study app with an interactive technique map, flashcards, and simulated rolls\", \"logo\": \"https://bjjgraph.org/static/icon.png\", \"name\": \"BJJ Graph\", \"sameAs\": [\"https://github.com/diogoseca/bjjgraph\"], \"url\": \"https://bjjgraph.org\"}"
   ],

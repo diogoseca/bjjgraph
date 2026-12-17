@@ -28628,3 +28628,89 @@ Both holds stay off; with them off nothing changes for any visitor. Edge and uni
 | P10 | a hold counts the place (the held path skipped) | 13 units |
 
 **Proof.** Units 75/75 on the fix (`allowance_edge` and `meter`); this version's units on v1.410.1's edge: 7 of 75 red (the shape and key-read units, and the five changed ones; the state pin green). Journeys `wall-proof`, `wall-events`, `reading-meter`: 46/46 (the edge runs in the test process). No payload or census change.
+
+## v1.410.4 — The tag pages show each listed page's own last-changed date, newest first: every listing printed the day the site was built (TAGDATE; one line in quartz.config.ts, 17 Dec 2026)
+
+*Built and captured as v1.410.2 (b12f1043c); it ships as v1.410.4, after the sync merge of dev v1.410.3 (552a80db0, PR #564: the edge and its units only, nothing under `source/` or `content/`).*
+
+**What readers see now.** The 73 tag pages (72 tags and the all-tags page) list pages with a date. Until this version every one of the 266 listed dates was the day the site was built, and each list was in the order the build's checkout happened to write the files, so the order changed from build to build. Each listed date is now the page's own last change, the same date as its "Last updated" line, its JSON-LD `dateModified` and its sitemap `<lastmod>`. Each list is newest first; pages changed at the same moment are in the order of their source file names. At this version all 26 tagged pages (every one a Learning page) last changed in one commit, on 21 Sep 2026, so every listing reads "Sep 21, 2026", in file-name order. That is true, and it stays put until a Learning page is next committed.
+
+**Why it happened.** A listing printed `dates.created` (`defaultDateType: "created"` in quartz.config.ts). lastmod.ts fills `created` from a frontmatter `date`, else from the source file's filesystem birth time; the git source never sets it, and no tagged page has a frontmatter date. In a fresh checkout the birth time is the moment the checkout wrote the file. The sitemap and the feed had the same fault and were fixed in v1.393.1 (SITEMAP1); the tag listings were the sibling left unfixed. LINK1's capture found it (v1.408.1, the model's miss): every tag page moved with the build's day.
+
+**The change: one line.** `source/quartz.config.ts` sets `defaultDateType: "modified"`, with the reasoning in a comment at that line. The setting has one reader in this build, `getDate`, called only by PageList, whose only rendering caller is TagContent (FolderContent's listing is commented out; ContentMeta reads `modified ?? created` itself; the sitemap and the feed left `getDate` in v1.393.1). PageList.tsx and TagContent.tsx are Quartz's own bytes. On equal dates Quartz's comparator returns 0, so a tie keeps the input order, and the build's input order is the source path order: build.ts sorts the Markdown paths before parsing, the parse and the filters keep that order, and the sort is stable. The same on every machine.
+
+**The route not taken.** The first candidate edited PageList and TagContent (a `dateType` prop, ties by title). `validate:frozen-surfaces` refused it: both files are on the D-01 keep-list, and an acceptance there is the owner's word. The orchestrator ruled for the config line instead: the same dates, ties by file name, no frozen file touched.
+
+**The gate** (`scripts/check_sitemap_dates.py`: both deploys and e2e-full already run it, so no workflow step was added). It reads the tag pages beside the sitemap, and the Markdown tree the build read (`--content`, default `content/`), and prints what it counted:
+- TAG_PAGES / TAG_ITEMS: floors of 60 and 200 (73 and 266 at this version). A build with no tag listing fails.
+- TAG_UNDATED / TAG_INVALID: every listed item prints a date, and the date parses.
+- TAG_SITEMAP_MATCH: each listed date is the day of its page's `<lastmod>`. Days are compared in the zone the gate runs in, which is the build's: the listing prints a day in the build's zone, as the "Last updated" line does.
+- TAG_COMPARED: at least 99% of listed items have a dated `<url>` to compare with. The rest are counted and named.
+- TAG_DISTINCT_DAYS: the listings span as many days as the `<lastmod>`s of the same pages.
+- TAG_AFTER_HEAD / TAG_FUTURE: no listed day after the built commit's day or the clock's.
+- TAG_UNMAPPED: every listed page maps to exactly one Markdown file, by a port of Quartz's own `slugifyFilePath`. Counted; an unmapped or ambiguous page fails.
+- TAG_ORDER: newest `<lastmod>` first, and equal times in source path order, compared by UTF-16 code unit as JavaScript's `.sort()` compares the paths in build.ts.
+
+**A fixed floor of distinct days was measured, then dropped.** The brief asked the gate to fail below N distinct listed days, with N measured on the real build. The measurement is 1, because the honest listing is one day. One commit that re-dates every Learning page (a template change, regenerated) makes it one day again, which is the honest-bulk case SITEMAP1 removed its build-day cap for. The orchestrator agreed to the replacement: the count is relative to the sitemap's count for the same pages. So a collapse onto the build's day is red, and an honest single day is green.
+
+**Proof.**
+- **The real build that printed `created`.** The LINK1 capture of v1.408.1, run through this gate, is red at TAG_SITEMAP_MATCH on 266 of 266 items (Dec 17 against Sep 21) and at TAG_ORDER on 26 of 122 pairs; all 266 items map to a source file. Its sitemap checks pass.
+- **`tests/sitemap_dates.test.mjs`:** 13 tag cases beside the 8 sitemap cases. Each sitemap case writes an honest tree (sitemap, tag pages, Markdown files) and keeps its own verdict. The tag cases:
+  - honest
+  - one commit: one day, green
+  - reads created: every date the build's day
+  - the same, on one commit's day: red at TAG_SITEMAP_MATCH alone
+  - ties in title order (the comparator not taken): red at TAG_ORDER alone
+  - path, not slug: "P/a b.md" (slug P/a-b) sorts before "P/a-a.md", so the slugs' order is red
+  - unmapped: a listed page with no source file, or two: red at TAG_UNMAPPED alone
+  - a day after HEAD
+  - forced equal
+  - no tag pages
+  - pages missing from the sitemap
+  - undated and unreadable
+  - the build's zone: a day printed in Lisbon summer time matches there and not in UTC
+- **`tests/tag_listing_dates.test.mjs`** reads `defaultDateType` from the real quartz.config.ts (exactly one line) and renders Quartz's own TagContent, bundled the way the build bundles it, over 12 pages in the build's input order. In its 4-page tie, the path order, the slug order and the title order are three different orders. The expected order and dates are written out as literals.
+- **`tests/quartz_driver.test.mjs`:** its real fixture build reads the real config and pins the modified contract. In the fixture, Top has a later modified date and an earlier created date than Mount, so a listing that reads `created` differs in both the dates and the order.
+
+**Mutants: 10 of 10 red**, one edit each, with the file restored and compared after each.
+
+| | mutant | red at |
+|---|---|---|
+| G1 | the gate drops TAG_SITEMAP_MATCH's comparison | reads created; the same on one commit's day; a day after HEAD; forced equal; the build's zone |
+| G2 | equal times compared without the path | ties in title order; path, not slug |
+| G3 | ties ordered by the slug, not the source path | path, not slug |
+| G4 | the slug port without its whitespace rule | path, not slug; unmapped |
+| G5 | the TAG_UNMAPPED check dropped | unmapped |
+| G6 | the day taken in UTC, not the build's zone | the build's zone |
+| G7 | the TAG_PAGES / TAG_ITEMS floors dropped | no tag pages |
+| G8 | TAG_AFTER_HEAD against the clock | a day after HEAD |
+| G9 | TAG_DISTINCT_DAYS against a fixed floor of 2 (the brief's first form) | one commit, and 5 more |
+| C1 | quartz.config.ts back to `defaultDateType: "created"` | all four tag_listing_dates cases; quartz_driver's real build. On a real build, the gate's TAG_SITEMAP_MATCH (the LINK1 capture above) |
+
+**Not killable by a unit:** removing build.ts's `.sort()` of the Markdown paths. The listing test hands over the build's input order itself; on a built site TAG_ORDER checks the real order.
+
+**What a capture moves, and the standing rule.** Only the tag pages: each listed date and each list's order, each all-tags block's first ten, and the two SEO rows the tag pages hold (`tags/index`, `tags/beginner`). From this version on, a capture's tag pages no longer move with the build's day; they move only when a listed page is committed.
+
+**The capture.** `pr-tagdate-b12f1043c` captured the candidate b12f1043c and was accepted on 17 Dec 2026. The first verify refused 3 of its 16,345 files: privacy.html, sitemap.xml and index.xml. The capture caught a model assumption, not a build fault.
+- **The assumption.** The model read "no content file changed since the golden" as "every page keeps the golden's date". The build does not date a page by its newest commit. Its date walk (`source/quartz/util/publication.ts`) takes the FIRST record listing the page in `git log --topo-order --diff-merges=combined` from HEAD.
+- **What that walk found.** From the candidate, the first record for `content/privacy.md` is SIDE2's put-back of that file (merged as v1.409.0, 04:09:28Z), a net-zero edit. From the golden's commit it was LINK1's commit at 04:18:33Z.
+- **Why the model's guard missed it.** The guard "no commit since the golden touched content/" ran a plain `git log`, and git's history simplification hid both SIDE2 commits.
+- **The second revision of the model replays the walk.** On the golden's own commit it reproduces all 4,547 sitemap `<lastmod>`s (none from lastmod.ts's native fallback, 17 from a combined merge record), every page's two date tokens and "Last updated" day, and the feed byte for byte. At the candidate it predicts exactly one date move (privacy, 04:18:33Z → 04:09:28Z), that page's two date tokens, its one `<lastmod>`, and the feed's ten (Privacy out, North-South in).
+- **Its verify passed on all 16,345 files:**
+  - 73 tag pages and 3 re-dated files;
+  - 5,063 payload files and 566 dev-hub files;
+  - `_routes.json`;
+  - 10,639 files at the golden's bytes.
+
+  The gate passes on the captured site.
+- **The re-seeded baselines.** The census moves only its provenance. The SEO baseline moves `tags/index` (text 10,401 → 10,408 characters) and `tags/beginner` (hash only).
+
+**The first CI run.** On PR #565 one unit test was red on the runner and green on the seat's disk.
+- **What differed.** The TAG_UNMAPPED case printed a slug's two source files in the walk's order, which is the filesystem's: ext4 hashes names with a per-filesystem seed, and tmpfs lists newest first. The same unit file with its tree on tmpfs reproduced the runner's line byte for byte.
+- **Only the message moved; no verdict could.** A slug maps only when it has exactly one file, and TAG_ORDER compares that one path.
+- **The fix, in the gate.**
+  - It sorts the Markdown walk, each slug's files, and the examples every failure prints.
+  - The sitemap half's ties are broken by value instead of by first seen.
+  - The unmapped case's line is now exact.
+  - A new case runs the gate with `Path.rglob` reversed and requires the same bytes.
+- **Two mutants, each red on both disks.** Putting the walk's order back is red on the reversed-walk case, and on tmpfs also on the unmapped case, as on the runner. Printing the examples unsorted is red on the unmapped case.
