@@ -50,6 +50,8 @@ function stubFetch(routes = {}) {
 }
 const json = (v, status = 200) => () => new Response(JSON.stringify(v), { status, headers: { "content-type": "application/json" } });
 const ON = (over = {}) => ({ METER_HOLD: "on", METER_DB: fakeD1(), ...over });
+// WALLEV1: the wall carries the verdict's count, which the app reports (the one tag, its attributes exactly)
+const wallTag = (html) => /<section class="bjj-allowance-wall" data-allowance-wall=""[^>]*>/.exec(html)?.[0] ?? null;
 const verdictOf = (res) => Object.fromEntries((res.headers.get("x-bjj-allowance") || "").split(";").filter(Boolean).map((kv) => kv.trim().split("=")));
 
 // Every request runs as Pages runs it, with a `waitUntil`. A test that passes `kept` collects what the middleware hands the
@@ -159,7 +161,9 @@ test("ON, signed out: 90 new pages for a connection, then the article is held ba
   assert.ok(over.body.includes(LEAD), "the opening paragraph stays");
   assert.ok(over.body.includes('<h1 class="article-title">Technique-91</h1>'), "the title stays");
   assert.match(over.body, /<div id="toc-content"><\/div>/, "the table of contents is emptied, its frame kept");
-  assert.match(over.body, /data-allowance-wall/);
+  assert.equal(wallTag(over.body), '<section class="bjj-allowance-wall" data-allowance-wall="" data-allowance-used="90" data-allowance-limit="90">',
+    "the wall carries the connection's count and limit (WALLEV1)");
+  assert.equal(over.body.match(/data-allowance-wall/g).length, 1, "one wall");
   assert.match(over.body, /New pages open again on 1 /);
   const again = await hit(mw, page(1), { env, link });
   assert.equal(again.verdict.state, "counted");
@@ -250,6 +254,7 @@ test("the device's own count, sent by the app, can only hold a page back", async
   const env = ON(), mw = makeAllowance({ fetch: stubFetch() });
   const r = await hit(mw, page(1), { env, headers: { "x-bjj-device": "used=30" } });
   assert.deepEqual([r.verdict.state, r.verdict.scope, r.verdict.limit], ["over", "device", "30"]);
+  assert.equal(wallTag(r.body), '<section class="bjj-allowance-wall" data-allowance-wall="" data-allowance-used="30" data-allowance-limit="30">', "the device's count on the wall");
   assert.equal(env.METER_DB.calls.length, 0, "decided without the store");
   assert.equal((await hit(mw, page(1), { env, headers: { "x-bjj-device": "used=29" } })).verdict.state, "open");
   assert.equal((await hit(mw, page(2), { env, headers: { "x-bjj-device": "used=30", "sec-fetch-mode": "navigate" } })).verdict.state, "open", "not read on a navigation");
@@ -273,6 +278,7 @@ test("signed in: the database decides; 401/403 are a visitor; 'not a counted pag
   const env = ON({ SUPABASE_URL: "https://db.test/", SUPABASE_ANON_KEY: "public-key" }), mw = makeAllowance({ fetch: f });
   const over = await hit(mw, "/Positions/Mount/Top", { env, headers: { authorization: "Bearer tok" } });
   assert.deepEqual([over.verdict.state, over.verdict.scope, over.verdict.limit], ["over", "account", "100"]);
+  assert.equal(wallTag(over.body), '<section class="bjj-allowance-wall" data-allowance-wall="" data-allowance-used="100" data-allowance-limit="100">', "the account's count on the wall");
   assert.ok(!over.body.includes("HELD-BODY"));
   const sent = f.calls.at(-1);
   assert.equal(sent.init.headers.authorization, "Bearer tok");
@@ -749,6 +755,14 @@ for (const [name, p, load, quotes] of realPages) {
     assert.deepEqual(left(f.data), [], "structured data left");
     assert.ok(f.lead && r.body.includes(f.lead), "the opening paragraph stays, as it was");
     assert.match(r.body, /data-allowance-wall/);
+    // WALLEV1: a held page still loads what the page loads (the app, and postscript.js, which installs the analytics when the
+    // build has a key), so the app boots on it and reports the wall it shows; and its wall carries the count (limit 1 here)
+    const scripts = (h) => [...h.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g)].map((m) => m[0])
+      .filter((tag) => !/^<script type="application\/ld\+json">/.test(tag) && !/\bid="page-graph-data"/.test(tag));
+    assert.ok(scripts(html).some((tag) => /\bsrc="[^"]*\bpostscript\.js"/.test(tag)), "the page loads postscript.js (the sample is a real page)");
+    assert.ok(scripts(html).length >= 4, `the page has its scripts (${scripts(html).length})`);
+    assert.deepEqual(scripts(r.body), scripts(html), "a held page keeps every script but the structured data and the graph slice, byte for byte");
+    assert.equal(wallTag(r.body), '<section class="bjj-allowance-wall" data-allowance-wall="" data-allowance-used="1" data-allowance-limit="1">');
     assert.equal(r.res.headers.get("cache-control"), "private, no-store");
     // control: the same page served whole keeps all of it
     const whole = await hit(makeAllowance({ fetch: stubFetch() }), p, { env: ON(), page: html });

@@ -27747,3 +27747,75 @@ at rest, 0 holds lapsed, 0 lights changed after a press; Email from the top 20 o
 
 **Not covered.** Browsers other than Chromium (only it is installed; Firefox's and Safari's glide durations are unmeasured). A
 wheel that interrupts a glide still lapses 900 ms after the press, as before, and no test pins that.
+
+## v1.404.0 — The allowance's wall says what happens at it: `neural_wall_shown` and `neural_wall_action`, from the app's wall and from the edge's (WALLEV1; the orchestrator's brief, 16 Dec 2026)
+
+**What ships.** Both holds stay off (`NG_METER.on` false, `METER_HOLD` unset) and no number of the allowance moves; with
+either one on, the wall now reports itself through the app's one capture path (`app.track()`, `variant: "neural"`):
+
+| Event | When |
+|-------|------|
+| `neural_wall_shown` | once per page the reader opens and shows walled; a re-render of the same open (a setting, a grade's card count, a late index) sends nothing |
+| `neural_wall_action` | once per press of a control on the wall, from the control's own handler (a press the button ignores is not sent) |
+
+Both carry `surface`, `signed_in`, `section`, `used`, `limit`; the action adds `action`. `surface`: `app` (the app's own
+wall, `wallUp`) or `page` (the wall the edge served, which the app shows in its reader: the navigation's own article, which
+the reader reuses, or a page it fetched). `signed_in`: the auth façade's synchronous answer (a stored session). `section`:
+Positions, Transitions or Submissions. `used`, `limit`: the wall's own count, null when not a whole number. `action`:
+`keep_playing` (the app's wall's one slot, `NG_WALL_ACTIONS`), `link` (a link in the wall's opening paragraph), and on the
+reader's tile that holds the edge's wall, `section_toggle` (its ✕), `section_undo` and `section_settings` (the hidden
+message's Undo and Settings). No page text, address or account id. docs/SEO.md's event taxonomy has the table.
+
+**Where.** `neural/src/meter.src.js` (the names, `NG_WALL_ACTIONS`, `ngWallProps`) and `neural/src/reader.src.js`
+(`wallSeen` after the render in `open`, `wallPress` from Keep playing, `link`, the tile's toggle and the hidden message's two
+buttons). Only the deferred reader carries it; the eager bundle does not move. The edge writes its verdict's count on its
+wall (`data-allowance-used`, `data-allowance-limit`, whole numbers only), because a page cannot read its own navigation's
+`X-Bjj-Allowance`.
+
+**Does a held page load the analytics? Yes.** The edge replaces the article, empties the contents list and drops the
+structured data, the alternate-format link and the inline graph slice; everything else stays. On the seven real built pages
+`tests/allowance_edge.test.mjs` holds, a held page keeps all six scripts the page has (prescript, the theme and app loaders,
+`postscript.js`, which installs the analytics when the build has a key) byte for byte; that is now asserted there. The app
+boots on the held page and its reader shows the edge's wall, so the event comes from the app. A visitor whose app does not
+run (no JavaScript, a failed bundle) sends nothing: the static page has no capture of its own.
+
+**Not on either wall: a "create account" control.** The app's wall has one action slot (`NG_METER.action`, "play"); the
+edge's wall has no control. A slot added later needs its name in `NG_WALL_ACTIONS` (`tests/meter.test.mjs` 9 fails without).
+
+**Tests.** `e2e/journeys/wall-events.spec.ts` (4): with both holds off, a spent month stored and a spent connection, nothing
+is sent, read off the same queue each hold switched on alone fills with its one `neural_wall_shown`; the app's wall reported
+once with its exact properties, a re-render sending nothing, each control on it found by kind (an unnamed one fails) and
+pressed by mouse once, the next walled page a new view with `signed_in` read from the façade at that moment; the edge's wall
+the same, the edge's own code run in the test's process on every article request over the D1 stand-in, a press off the wall
+(the index's row) sending nothing; a press on another tile beside the wall (Related principles) sending nothing, the wall
+tile's own in the same state sending one. `tests/meter.test.mjs` 9 (names, slot, the five properties, a façade that is
+missing or throws). `tests/allowance_edge.test.mjs`: the count on the wall for the connection's, the device's and the
+account's verdicts, and the held real pages' scripts.
+
+**Found by `ci:validate`, not by the tests above:** the link hook first called `link.closest` on every link press, and `tests/analytics_exploration.test.mjs` drives `link()` with a stub link that has none. It now looks up the tile only while a wall is up, so an unwalled page does no extra work; every unit file that loads the reader, the meter or the edge (115 tests) and the journey pass, and the link mutant is red again on the fixed line.
+
+**Mutants: 19 of 19 red** (one edit each, the file restored from git; app mutants rebuilt and served the bundle):
+
+| | mutant | red at |
+|---|---|---|
+| R01 | the shown event never sent | all four journeys |
+| R02 | sent on every render instead of once per open | app (the re-render) |
+| R03 | sent for every page, walled or not | hold off (the zero) |
+| R04 | Keep playing silent | app |
+| R05 | a link silent | app, page |
+| R06 | the tile's ✕ silent | page, beside the wall |
+| R07 | Undo silent | page |
+| R08 | Settings silent | page |
+| R09 | `signed_in` not read from the façade | app (the next view) |
+| R10 | the app's count not carried | app |
+| R11 | the edge's wall not seen | hold off (the edge's control), page, beside the wall |
+| R12 | any press a wall action | page (the index's row), beside the wall |
+| R13 | a press on any tile a wall action | beside the wall |
+| T01 | the action slot misnamed | app; meter 9 |
+| T02 | the page's address sent | app, page; meter 9 |
+| T03 | no section | app, page; meter 9 |
+| T04 | `signed_in` ignored | app; meter 9 |
+| E01 | the edge's wall without its count | page; 16 edge tests |
+| E02 | a held page drops postscript.js | the held real pages' scripts (14) |
+
+**Payload.** Deferred 591,990 → 593,022 B (+1,032, all of it `reader.js`, 52,732 → 53,764 B), the ceiling to exact measured use in its own commits; 6,978 B remain of the owner's 600,000. The eager bundle does not move (`neural.js` is dev's but its version); eager gzip 398,769 B.

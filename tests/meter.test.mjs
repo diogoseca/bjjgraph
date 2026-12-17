@@ -11,12 +11,14 @@
 //      (tests/flow_device_per_browser.test.mjs's harness): two devices of one account, each with its own `bjj_meter`, signed
 //      in, pushed and pulled in both orders, signed out: the cloud never carries the key or a counted page, and neither
 //      device's key moves by a byte;
-//   7. the key is named in one module only.
+//   7. the key is named in one module only;
+//   9. the wall's events (WALLEV1): their two names, the action slot's name, and the five properties, nothing of the page;
+//      `signed_in` is the auth façade's answer, false when it has none or it throws; a count that is not a whole number is null.
 // The journeys (e2e/journeys/reading-meter.spec.ts) pin what a player sees.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
-import { NG_METER, NG_METER_KEY, NG_METER_PAGE, ngMeterMonth, ngMeterYM, ngMeterSite, ngMeterRead, ngMeterWrite, ngMeterAdd, ngMeterCards, ngMeterHalf, ngMeterMastered, ngMeterCounts } from "../neural/src/meter.src.js";
+import { NG_METER, NG_METER_KEY, NG_METER_PAGE, ngMeterMonth, ngMeterYM, ngMeterSite, ngMeterRead, ngMeterWrite, ngMeterAdd, ngMeterCards, ngMeterHalf, ngMeterMastered, ngMeterCounts, NG_WALL_SHOWN, NG_WALL_ACTION, NG_WALL_ACTIONS, ngWallProps } from "../neural/src/meter.src.js";
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 
 const day = (y, m, d) => Date.UTC(y, m - 1, d) / 864e5;
@@ -213,4 +215,25 @@ test("8. which roll starts are chosen: rollFromPosition's (the player's) mark, s
   assert.equal(callers("rollFromPosition"), 7, "rollFromPosition's callers in the app (the reader's arrival is the eighth)");
   assert.equal(callers("startRoll"), 4, "startRoll's callers");
   assert.equal((rd("neural/src/reader.src.js").match(/[.]rollFromPosition\(/g) || []).length, 1, "the reader's one arrival");
+});
+
+test("9. the wall's events: two names, the action slot named, five properties and nothing of the page", () => {
+  assert.equal(NG_WALL_SHOWN, "neural_wall_shown");
+  assert.equal(NG_WALL_ACTION, "neural_wall_action");
+  assert.equal(NG_WALL_ACTIONS[NG_METER.action], "keep_playing", "the wall's action slot has its event name");
+  const auth = (v) => ({ isAuthenticated: () => v });
+  assert.deepEqual(ngWallProps("app", "/Positions/Mount/Top", 30, 30, auth(false)),
+    { surface: "app", signed_in: false, section: "Positions", used: 30, limit: 30 });
+  assert.deepEqual(ngWallProps("page", "/Transitions/100-percent-Sweep/Defender", 91, 90, auth(true)),
+    { surface: "page", signed_in: true, section: "Transitions", used: 91, limit: 90 });
+  assert.equal(ngWallProps("page", "/Submissions/Americana", 0, 30, auth(true)).section, "Submissions");
+  for (const a of [null, undefined, {}, { isAuthenticated: () => { throw new Error("storage") } }]) {
+    assert.equal(ngWallProps("app", "/Positions/Mount", 30, 30, a).signed_in, false, "no façade, or one that throws, reads as signed out");
+  }
+  for (const bad of ["30", -1, 1.5, NaN, null, undefined]) {
+    const p = ngWallProps("page", "/Positions/Mount", bad, bad, auth(false));
+    assert.deepEqual([p.used, p.limit], [null, null], `${String(bad)} is not a count`);
+  }
+  assert.deepEqual(Object.keys(ngWallProps("app", "/Positions/Mount", 30, 30, auth(true))).sort(), ["limit", "section", "signed_in", "surface", "used"],
+    "five properties: no page text, no address, no account id");
 });

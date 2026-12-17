@@ -100,4 +100,25 @@ export function ngMeterCards(app, half) {
   for (const qh in s) if (!app._gradeGone(key, qh) && s[qh] >= 3) done++;
   return [Math.min(done, n), n];
 }
+// WALLEV1 (v1.404.0, the orchestrator's brief of 16 Dec 2026): THE WALL SAYS WHAT HAPPENS AT IT, through the app's one capture path
+// (`track`, app.src.jsx: `window.posthog` as the page installed it; nothing when the build has no key or the visitor opted out), in
+// the app's `neural_<noun>_<verb>` naming. `neural_wall_shown`: once per page the reader opens and shows walled (`wallSeen`, after
+// the render; a re-render of the same open sends nothing). `neural_wall_action`: once per press of a control on the wall, its
+// `action` one of NG_WALL_ACTIONS' values, "link" (a link in the wall's opening paragraph), or, on the reader's tile that holds the
+// edge's wall, "section_toggle" (its ✕, which hides it) and its hidden message's "section_undo" and "section_settings" (Undo, and
+// Settings). Both events carry these five, and nothing else of the page: no text, no
+// address, no account id. `surface`: "app", this module's wall (`wallUp`), or "page", the wall the edge served
+// (site/allowance-edge.mjs, `[data-allowance-wall]`) inside the article the reader shows, the navigation's own or a fetched one.
+// `signed_in`: the auth façade's synchronous answer (a stored session). `section`: Positions, Transitions or Submissions.
+// `used`, `limit`: the wall's own numbers (the edge writes its verdict's on its wall), null when not whole numbers. With the hold
+// off no wall is built and nothing is sent (e2e/journeys/wall-events.spec.ts).
+export const NG_WALL_SHOWN = "neural_wall_shown", NG_WALL_ACTION = "neural_wall_action";
+/** The wall's action slot (`NG_METER.action`) -> its `action`. A slot added there needs its name here (tests/meter.test.mjs 9). */
+export const NG_WALL_ACTIONS = { play: "keep_playing" };
+const whole = (v) => (Number.isInteger(v) && v >= 0 ? v : null);
+export function ngWallProps(surface, path, used, limit, auth) {
+  let signedIn = false;
+  try { signedIn = !!auth?.isAuthenticated?.(); } catch (e) { /* a façade that throws reads as signed out */ }
+  return { surface, signed_in: signedIn, section: NG_METER_PAGE.exec(path)?.[1] ?? null, used: whole(used), limit: whole(limit) };
+}
 export const ngMeterCardsLine = (c) => "This one opens for good when its questions are answered: " + c[0] + " of " + c[1] + " so far.";

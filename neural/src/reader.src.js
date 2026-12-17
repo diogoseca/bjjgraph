@@ -6,7 +6,7 @@
 // v1.253.0 (owner, U114 a, 2026-11-09: "retire those 2 components"): the article's ✕ and the shelf were the only writers of readerBook,
 // landMap and landFeedback, so those three are never read again either: a saved "off" can strand nobody. The article-away map view,
 // hiding the map and hiding the game's feedback went with them (his call).
-import { NG_METER, NG_METER_PAGE, ngMeterYM, ngMeterMonth, ngMeterSite, ngMeterRead, ngMeterAdd, ngMeterHalf, ngMeterCounts, ngMeterCards, ngMeterCardsLine } from "./meter.src.js";
+import { NG_METER, NG_METER_PAGE, ngMeterYM, ngMeterMonth, ngMeterSite, ngMeterRead, ngMeterAdd, ngMeterHalf, ngMeterCounts, ngMeterCards, ngMeterCardsLine, NG_WALL_SHOWN, NG_WALL_ACTION, NG_WALL_ACTIONS, ngWallProps } from "./meter.src.js";
 // METER1: the session replay and autocapture skip any element carrying the app's no-capture class (`NG_NO_CAPTURE` in app.src.jsx,
 // the same string; the eager constant cannot reach this bundle), so the meter's count line and its wall's panel are never recorded.
 const NO_CAPTURE = "ph-no-capture";
@@ -462,7 +462,7 @@ class Reader {
     this.root.dataset.readerReady = "false";
     if (this.contents) this.contents.hidden = true;
     this.place(this.mediaHome);
-    this.sections = []; this.mediaSlot = null; this.leadCells = 0;
+    this.sections = []; this.mediaSlot = null; this.leadCells = 0; this.wallAt = null;
     this.articleEl.replaceChildren(...(this.head.parentElement === this.articleEl ? [this.head] : []), element("p", { role: "status" }, "Loading the complete article…"));
     this.sync();
     // MORE2: with the page, never after it. A failed index is not the session's answer (the review's L2, Cobbler's ruling): the app
@@ -489,6 +489,7 @@ class Reader {
       this.render(...(this.last = [record.title, guide, guidePath, context, hub]));
       this.whole = this.metered?.wall ? null : path;
       this.root.dataset.readerReady = "true";
+      this.wallSeen();
       this.sync();
       // D-352: ready means laid out. A reference arrival's first layout moves the head (Study tools)
       // out of the game's header row; a frame later, a click aimed at "ready" hit the map instead.
@@ -531,7 +532,7 @@ class Reader {
       // a landing a played move reached: free, and free for the rest of the month (ruling 3)
       if (!chosen) { ngMeterAdd(store, month, site, "f"); st.free++; return null; }
       const used = s.p.filter(x => ngMeterCounts(a, x)).length;
-      if (used >= NG_METER.limit) { st.walled++; return { wall: 1, half, path }; }
+      if (used >= NG_METER.limit) { st.walled++; return { wall: 1, half, path, used }; }
       ngMeterAdd(store, month, site, "p"); st.counted++;
       return { used: used + 1 };
     } catch (e) { this.meterFault("decide", e); return null; }
@@ -542,6 +543,20 @@ class Reader {
     if (meterSaid) return;
     meterSaid = true;
     console.warn("[meter] fell open (" + where + "): the page is shown whole and nothing is counted", e || "");
+  }
+  // WALLEV1 (meter.src.js says what is sent, and why): once per open that shows a wall, after its render, so a re-render of the
+  // same open (a setting, a grade's card count, a late index) never sends again. The app's own wall (`metered.wall`) first, else
+  // the edge's in the article shown (`[data-allowance-wall]`, its numbers written on it). `wallAt` is this view's properties.
+  wallSeen() {
+    const m = this.metered, edge = !m?.wall && this.articleEl.querySelector("[data-allowance-wall]"), n = (v) => (/^\d+$/.test(v || "") ? +v : null);
+    this.wallAt = m?.wall ? ngWallProps("app", this.path, m.used, NG_METER.limit, this.app._auth())
+      : edge ? ngWallProps("page", this.path, n(edge.dataset.allowanceUsed), n(edge.dataset.allowanceLimit), this.app._auth()) : null;
+    if (this.wallAt) this.app.track(NG_WALL_SHOWN, this.wallAt);
+  }
+  // A press of a control on the wall, from the control's own handler (a press it ignores is not sent): `card` is the app's wall,
+  // or the tile that holds the edge's.
+  wallPress(card, action) {
+    if (this.wallAt && card && (card.matches("[data-meter-wall]") || card.querySelector("[data-allowance-wall]"))) this.app.track(NG_WALL_ACTION, { ...this.wallAt, action });
   }
   // The wall: the page's name, its opening paragraph, and one panel with one action. Every section goes (the article is the
   // allowance), the film stays in the game's home (it is not the article's: `mediaSlot` goes with the sections).
@@ -557,7 +572,7 @@ class Reader {
       element("p", {}, "New pages open again on " + day(1, { day: "numeric", month: "long" }) + ". Pages you've opened this month stay open, and so does every page whose questions are answered."));
     if (cards) panel.append(element("p", { class: "ng-meter-own", "data-meter-cards": cards.join("/") }, ngMeterCardsLine(cards)));
     // the game's input (`gameInput`): its press, its focus and its keys are play, never reading, and its keys stay its own
-    const act = this.meterAction = button(slot[0], slot[1], { "data-meter-action": NG_METER.action });
+    const act = this.meterAction = button(slot[0], () => { this.wallPress(wall, NG_WALL_ACTIONS[NG_METER.action]); slot[1](); }, { "data-meter-action": NG_METER.action });
     // its activation keys stay its own (the app reads Enter and Space as play); every other key, an answer's included, goes on
     listen(act, "keydown", event => { if (event.key === "Enter" || event.key === " ") event.stopPropagation(); });
     panel.append(act);
@@ -580,7 +595,7 @@ class Reader {
       if (this.metered !== m || this.path !== m.path || this.root.dataset.readerReady !== "true" || this.app.__ngDestroyed) return;
       try {
         // the same rule as the decision (`ngMeterCounts`): the page opens once its site adds nothing to the count
-        if (!ngMeterCounts(this.app, ngMeterSite(m.path))) { this.metered = null; this.whole = m.path; this.render(...this.last); this.sync(); this.layoutNow(); return; }
+        if (!ngMeterCounts(this.app, ngMeterSite(m.path))) { this.metered = this.wallAt = null; this.whole = m.path; this.render(...this.last); this.sync(); this.layoutNow(); return; }
         const cards = ngMeterCards(this.app, m.half), line = this.root.querySelector("[data-meter-cards]");
         if (cards && line) { line.dataset.meterCards = cards.join("/"); line.textContent = ngMeterCardsLine(cards); }
       } catch (e) { this.meterFault("unwall", e); }
@@ -925,6 +940,7 @@ class Reader {
     card.toggleAttribute("data-media-control", control);
     const heading = element("h2", { id: id + "-title" });
     const toggle = button("", () => {
+      this.wallPress(card, "section_toggle");   // WALLEV1: on the tile that holds the edge's wall, a wall action
       const opening = !sectionShown(this.app, group.type);
       this.toggleSection(group.type);
       if (!opening) this.notice(group.type, card);
@@ -1007,6 +1023,7 @@ class Reader {
 
   link(event) {
     const link = event.target.closest("a[href]");
+    if (link && this.wallAt) this.wallPress(link.closest(".ng-section-card"), "link");   // WALLEV1: only while a wall is up
     // Quartz's global handler ignores defaultPrevented. Stop propagation even for
     // modified clicks, while leaving the browser's new-tab behavior untouched.
     event.stopPropagation();
@@ -1149,8 +1166,9 @@ class Reader {
     // SET1: Settings opens on the group that holds this part's switch: the moves and the question card are the roll's, every
     // section (the video too) is the article's.
     line.append(element("b", {}, title), " hidden. You can show it again in ",
-      button("Settings", () => { a._settingsAim = key; a.openSettings(part ? "rolling" : "reading"); }, { "data-hidesec-settings": key, "aria-label": "Open Settings at " + title }), ".");
-    const undo = button("Undo", () => this.undoNotice(key), { "data-hidesec-undo": key, "aria-label": "Undo: show " + title + " again" });
+      button("Settings", () => { this.wallPress(home, "section_settings"); a._settingsAim = key; a.openSettings(part ? "rolling" : "reading"); }, { "data-hidesec-settings": key, "aria-label": "Open Settings at " + title }), ".");
+    // WALLEV1: in the tile that holds the edge's wall, both are wall actions (`wallPress`)
+    const undo = button("Undo", () => { this.wallPress(home, "section_undo"); this.undoNotice(key); }, { "data-hidesec-undo": key, "aria-label": "Undo: show " + title + " again" });
     box.append(line, undo);
     const n = { key, home, box, hold: {} };
     this.noticeMap.set(key, n);
