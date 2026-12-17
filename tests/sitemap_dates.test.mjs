@@ -37,7 +37,11 @@
 //   …on one commit's day  the same, where the truth is one day     … TAG_SITEMAP_MATCH alone
 //   ties in title order   one commit's pages by title, not by path … TAG_ORDER alone
 //   path, not slug        "P/a b.md" (slug P/a-b) sorts before "P/a-a.md": the slugs' order is red
-//   unmapped              a listed page with no source file, or two … TAG_UNMAPPED alone
+//   unmapped              a listed page with no source file, or two … TAG_UNMAPPED alone, its line exact
+//   reversed walk         the same tree with Path.rglob handing back its results REVERSED: the
+//                         gate's output must be the same bytes. PR #565's first CI run was red here:
+//                         the unsorted walk printed a slug's two files in the runner's directory order
+//                         (tmpfs lists newest first; ext4 hashes names with a per-filesystem seed)
 //   a day after HEAD      one listed date the day after the commit … TAG_SITEMAP_MATCH, TAG_AFTER_HEAD
 //   forced equal          every listed date one honest day        … TAG_SITEMAP_MATCH, TAG_DISTINCT_DAYS
 //   one commit            every listed page from one commit: ONE day, which is v1.410.2's honest
@@ -56,6 +60,10 @@
 //   - drop the TAG_UNMAPPED check                 … kills "unmapped"
 //   - local_day() → the UTC day                   … kills "the build's zone"
 //   - drop the TAG_PAGES / TAG_ITEMS floors       … kills "no tag pages"
+// MUTANTS OF THE REPORT'S ORDER (each run on v1.410.4):
+//   - source_paths in the walk's order (v1.410.2's code) … kills "reversed walk" on any disk, and
+//                                                  "unmapped" wherever the disk lists newest first
+//   - print the failures in the order they were met    … kills "unmapped" (its line is exact)
 //   - `day > head_day` → `day > now_day`          … kills "a day after HEAD"
 //   - TAG_DISTINCT_DAYS against a fixed floor of 2 … kills "one commit" and 5 more (the brief's first form)
 import test from "node:test"
@@ -106,7 +114,8 @@ const ordered = (dates, idx, names = PLAIN) =>
     const ta = Date.parse(dates[a] ?? "") || -Infinity
     const tb = Date.parse(dates[b] ?? "") || -Infinity
     if (ta !== tb) return tb - ta
-    return names.file(a) < names.file(b) ? -1 : 1
+    // as strings, so a page with no file (null) or several (an array) still sorts consistently
+    return String(names.file(a)) < String(names.file(b)) ? -1 : 1
   })
 // tags(dates) -> { "t0": [[i, shown], ...], ... }: the honest tree. A case edits it before writing.
 function honestTags(dates, timeZone = "UTC", names = PLAIN) {
@@ -334,7 +343,56 @@ test("a listed page with no source file, or two, is red on TAG_UNMAPPED alone", 
   assert.equal(r.status, 1, r.out)
   assert.deepEqual(tagFails(r.out), ["TAG_UNMAPPED"], r.out)
   assert.match(r.out, new RegExp(`${TAGS * PER * 2 - 4} mapped to a source file;`))
-  assert.match(r.out, /TAG_UNMAPPED 4: .*P\/5 \(0 source files: \[\]\).*P\/x-y \(2 source files: \['P\/x y\.md', 'P\/x-y\.md'\]\)/)
+  // exact: the gate sorts each slug's files and the examples it prints, so this line is the same
+  // bytes on every disk
+  assert.equal(
+    r.out.split("\n").find((line) => line.startsWith("FAIL TAG_UNMAPPED")),
+    "FAIL TAG_UNMAPPED 4: tags/index.html -> P/5 (0 source files: []); " +
+      "tags/index.html -> P/x-y (2 source files: ['P/x y.md', 'P/x-y.md']); " +
+      "tags/t1.html -> P/5 (0 source files: [])",
+    r.out,
+  )
+})
+
+// The gate under an adversarial walk: Path.rglob hands back its results in reverse, and the wrapper
+// prints how many each call returned (to stderr, beside the gate's own output).
+const REVERSED_WALK = [
+  "import pathlib, runpy, sys",
+  "orig = pathlib.Path.rglob",
+  "calls = []",
+  "def rglob(self, pattern):",
+  "    found = list(orig(self, pattern))",
+  "    calls.append(f'{pattern}={len(found)}')",
+  "    return iter(found[::-1])",
+  "pathlib.Path.rglob = rglob",
+  "sys.argv = sys.argv[1:]",
+  "try:",
+  "    runpy.run_path(sys.argv[0], run_name='__main__')",
+  "finally:",
+  "    print('REVERSED_WALK ' + ' '.join(calls), file=sys.stderr)",
+].join("\n")
+
+test("the report does not depend on the order the walk returns the Markdown tree: a reversed walk prints the same bytes", () => {
+  const names = {
+    slug: (i) => (i === 6 ? "P/x-y" : i === 9 ? "P/a-b" : `P/${i}`),
+    file: (i) => (i === 5 ? null : i === 6 ? ["P/x y.md", "P/x-y.md"] : i === 9 ? "P/a b.md" : `P/${i}.md`),
+  }
+  const dir = mkdtempSync(join(tmpdir(), "sitemap-dates-"))
+  try {
+    const args = [...writeTree(dir, honest, { names }), "--head-time", HEAD, "--now", NOW]
+    const env = { ...process.env, TZ: "UTC" }
+    const plain = spawnSync("python3", [GATE, ...args], { encoding: "utf8", env })
+    const reversed = spawnSync("python3", ["-c", REVERSED_WALK, GATE, ...args], { encoding: "utf8", env })
+    // the reversal ran, over every file of both walks: 288 Markdown files (287 pages, one of them
+    // twice) and 73 tag pages
+    assert.match(reversed.stderr, /^REVERSED_WALK \*\.md=288 \*\.html=73$/m, reversed.stderr)
+    assert.equal(plain.status, 1, plain.stdout)
+    assert.match(plain.stdout, /FAIL TAG_UNMAPPED 4: /)
+    assert.equal(reversed.status, plain.status, reversed.stdout)
+    assert.equal(reversed.stdout, plain.stdout)
+  } finally {
+    rmSync(dir, { recursive: true, force: true })
+  }
 })
 
 test("a listed date one day after the commit is red on SITEMAP_MATCH and AFTER_HEAD", () => {

@@ -60,6 +60,10 @@ checks compare days in this process's local zone, which is the build's when they
   TAG_ORDER      each list is newest <lastmod> first, and equal times in source path order, compared
                  by UTF-16 code unit as JavaScript's .sort() compares the paths in build.ts.
 
+The report is the same bytes on every machine. Nothing it prints follows the filesystem's order:
+the Markdown walk and each slug's files are sorted, and each failure prints its first three
+examples in sorted order (v1.410.4).
+
 The checks read git for HEAD's time (the deploys check out with fetch-depth 0). If git cannot
 answer, the gate FAILS with HEAD_TIME; it does not skip. --head-time and --now replay a past
 build, e.g. the production sitemap fetched on 7 Dec 2026 (the red proof in
@@ -147,7 +151,7 @@ def assess(xml: str, head: datetime, now: datetime) -> tuple[dict, list[str]]:
         "head_time": head.isoformat(),
         "after_head": len(after_head),
         "future": len(future),
-        "largest_days": days.most_common(3),
+        "largest_days": sorted(days.items(), key=lambda kv: (-kv[1], kv[0]))[:3],  # ties by day, not by first seen
     }
     if len(entries) < MIN_URLS:
         issues.append(f"URLS {len(entries)} < {MIN_URLS}")
@@ -158,11 +162,11 @@ def assess(xml: str, head: datetime, now: datetime) -> tuple[dict, list[str]]:
     if len(days) < MIN_DISTINCT_DAYS:
         issues.append(f"DISTINCT_DAYS {len(days)} < {MIN_DISTINCT_DAYS}")
     if after_head:
-        n, dt = max(after_head, key=lambda r: r[1])
+        n, dt = max(after_head, key=lambda r: (r[1], r[0]))
         issues.append(f"AFTER_HEAD {len(after_head)} dates later than HEAD's commit "
                       f"({head.isoformat()}), latest {dt.isoformat()} at {n}")
     if future:
-        n, dt = max(future, key=lambda r: r[1])
+        n, dt = max(future, key=lambda r: (r[1], r[0]))
         issues.append(f"FUTURE {len(future)} dates later than {now.isoformat()}, "
                       f"latest {dt.isoformat()} at {n}")
     return stats, issues
@@ -218,19 +222,26 @@ def quartz_slug(rel: str) -> str:
     return slug
 
 
-def source_paths(content: Path) -> dict[str, list[str]]:
-    """slug -> the Markdown paths (relative to the content root) that build to it."""
-    out: dict[str, list[str]] = {}
-    if content.is_dir():
-        for f in content.rglob("*.md"):
-            rel = f.relative_to(content).as_posix()
-            out.setdefault(quartz_slug(rel), []).append(rel)
-    return out
-
-
 def path_order(rel: str) -> bytes:
     """JavaScript's default .sort() key: UTF-16 code units (build.ts sorts the paths this way)."""
     return rel.encode("utf-16-be")
+
+
+def source_paths(content: Path) -> dict[str, list[str]]:
+    """slug -> the Markdown paths (relative to the content root) that build to it, in path order.
+
+    SORTED, never the walk's order: rglob returns a directory in the filesystem's own order (ext4
+    hashes names with a per-filesystem seed, tmpfs lists newest first), so an unsorted walk made
+    TAG_UNMAPPED print a slug's two files in one order on the seat's disk and the other on the
+    runner (v1.410.4, PR #565's first CI run). The verdicts never depended on it: a slug maps only
+    when it has exactly ONE file, and TAG_ORDER compares that file's path. Pinned by
+    tests/sitemap_dates.test.mjs's reversed-walk case."""
+    out: dict[str, list[str]] = {}
+    if content.is_dir():
+        rels = sorted((f.relative_to(content).as_posix() for f in content.rglob("*.md")), key=path_order)
+        for rel in rels:
+            out.setdefault(quartz_slug(rel), []).append(rel)
+    return out
 
 
 def assess_tags(public: Path, xml: str, head: datetime, now: datetime,
@@ -317,12 +328,12 @@ def assess_tags(public: Path, xml: str, head: datetime, now: datetime,
     for token, rows in (("TAG_UNDATED", undated), ("TAG_INVALID", invalid),
                         ("TAG_SITEMAP_MATCH", mismatch), ("TAG_AFTER_HEAD", after_head),
                         ("TAG_FUTURE", future), ("TAG_UNMAPPED", unmapped), ("TAG_ORDER", disorder)):
-        if rows:
-            issues.append(f"{token} {len(rows)}: " + "; ".join(rows[:3]))
+        if rows:  # sorted: the report names the same three examples whatever order they were met in
+            issues.append(f"{token} {len(rows)}: " + "; ".join(sorted(rows)[:3]))
     share = compared / n_items if n_items else 0.0
     if share < MIN_TAG_COMPARED:
         issues.append(f"TAG_COMPARED {compared}/{n_items} = {share:.2%} < {MIN_TAG_COMPARED:.0%}; "
-                      f"not in the sitemap: " + "; ".join(absent[:3]))
+                      f"not in the sitemap: " + "; ".join(sorted(absent)[:3]))
     if len(listed_days) < len(true_days):
         issues.append(f"TAG_DISTINCT_DAYS the listings span {len(listed_days)} day(s), their pages' "
                       f"<lastmod>s {len(true_days)}")

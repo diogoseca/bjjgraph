@@ -28704,3 +28704,13 @@ Both holds stay off; with them off nothing changes for any visitor. Edge and uni
 
   The gate passes on the captured site.
 - **The re-seeded baselines.** The census moves only its provenance. The SEO baseline moves `tags/index` (text 10,401 → 10,408 characters) and `tags/beginner` (hash only).
+
+**The first CI run.** On PR #565 one unit test was red on the runner and green on the seat's disk.
+- **What differed.** The TAG_UNMAPPED case printed a slug's two source files in the walk's order, which is the filesystem's: ext4 hashes names with a per-filesystem seed, and tmpfs lists newest first. The same unit file with its tree on tmpfs reproduced the runner's line byte for byte.
+- **Only the message moved; no verdict could.** A slug maps only when it has exactly one file, and TAG_ORDER compares that one path.
+- **The fix, in the gate.**
+  - It sorts the Markdown walk, each slug's files, and the examples every failure prints.
+  - The sitemap half's ties are broken by value instead of by first seen.
+  - The unmapped case's line is now exact.
+  - A new case runs the gate with `Path.rglob` reversed and requires the same bytes.
+- **Two mutants, each red on both disks.** Putting the walk's order back is red on the reversed-walk case, and on tmpfs also on the unmapped case, as on the runner. Printing the examples unsorted is red on the unmapped case.
