@@ -453,7 +453,7 @@ const controls = [
   ['foot-total', 'sidebar-foot.spec.ts', 'the card counts what you know without the corpus total',
     [['s=this._movesKnown(),i=!!this._progressStorageError', 's=this._movesKnownLine()?.known,i=!!this._progressStorageError']], 'no corpus walk'],
   ['gh-at-boot', 'footer-feedback.spec.ts', 'the GitHub link paints a day-cached star count',
-    [['this._paintYou(),this.renderSettings()}_addressMarkup', 'this._paintYou(),this.renderSettings(),this._refreshGhChip()}_addressMarkup']],
+    [['this._paintBadge(),this._paintYou();let i=(this.user?this._authUserId', 'this._paintBadge(),this._paintYou(),this._refreshGhChip();let i=(this.user?this._authUserId']],
     'no request before the sidebar opens'],
   // focus goes back to the opener after a KEY press only (`_modalBack`, set when the click's detail is 0): kept after a tap too,
   // then never handed back
@@ -489,6 +489,15 @@ const controls = [
   ['crowd-dock', 'history-replay.spec.ts', "the player steps aside in the dock's own frame",
     [['(this._dockLandCard(h),this._paintMapYou())})}_clearReplayBar', '(this._dockLandCard(h))})}_clearReplayBar']],
     "in the dock's own frame: the player stepped aside"],
+  // the independent reader of PR #554: Settings drawn again on every account report (a tab's return, a token refresh), which took a
+  // goal half typed and its focus
+  ['foot-who', 'sidebar-foot.spec.ts', 'the same account reported again leaves Settings as it is',
+    [['i!==this._acctWho&&(this._acctWho=i,this.renderSettings())', '(this._acctWho=i,this.renderSettings())']],
+    'the account reported again: the field is the same'],
+  // ...and the card's "Not saving on this device" waiting for the next badge paint after a write the device refused
+  ['foot-err-now', 'sidebar-foot.spec.ts', 'a write that fails says so on the card at once',
+    [['return t!==!!this._progressStorageError&&this._paintKnown(),e}', 'return e}']],
+    'the write refused: the card says so at once'],
 ]
 const only = process.env.NEURAL_MUTANT_ONLY ? new RegExp(process.env.NEURAL_MUTANT_ONLY) : null
 const hash = bytes => createHash('sha256').update(bytes).digest('hex')
