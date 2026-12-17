@@ -351,6 +351,9 @@ const controls = [
   // winbar-away-everywhere, winbar-away-on-map-alone) on its own build: the writer's away became a local (`h`), so the
   // `toggleAttribute("data-away",!!this._studyRoll||` target moved; and four of them had been stale on dev since v1.399.3 (esbuild
   // target es2020 keeps `?.`, so their `(p=this._reader)!=null&&p.barUnder` matched nothing). Replayed against green baselines.
+  // WINPRAC (v1.404.2) moved the column's term into `_winbarShown`, the bar's one answer (`let e=t||!this._reader?.barUnder`, its
+  // `t` the map alone): the five rows that mutated it there (bar-never-away, winbar-under-shown, winbar-away-everywhere,
+  // winbar-away-on-map-alone, and its new winprac-roll-* rows) are retargeted to that line, with the same mutations; replayed.
   ['winbar-hidden-with-key', 'legend-search.spec.ts', 'the legend shows at the bottom right.*1440, by mouse',
     [['let h=!!this._studyRoll||', 'let h=l||!!this._studyRoll||']], "past the key's 3 s the win bar stays"],
   ['winbar-hidden-with-key-fold', 'winbar-fold.spec.ts', 'resize that brings it back',
@@ -361,7 +364,7 @@ const controls = [
   // there is the reader's column (WINBAR1's `barUnder`). RETIRED by PR #513's L2 with the code they mutated (the bar's place in the
   // index's column and its 12px clearance): bar-clearance-lost, bar-never-away-touch.
   ['bar-never-away', 'legend-search.spec.ts', 'win bar steps aside',
-    [['let h=!!this._studyRoll||!o&&!!this._reader?.barUnder;', 'let h=!!this._studyRoll;']], 'where the column takes its room, the bar steps aside'],
+    [['let e=t||!this._reader?.barUnder;', 'let e=!0;']], 'where the column takes its room, the bar steps aside'],
   ['bar-away-sticks', 'legend-search.spec.ts', 'win bar steps aside',
     [['let h=!!this._studyRoll||', 'let h=!!r?.hasAttribute("data-away")||!!this._studyRoll||']],
     'with room again, the bar comes back'],
@@ -407,20 +410,44 @@ const controls = [
   // e76171105 renamed the reader's local again, f -> p; retargeted on v1.395.0's merged build, 8 Dec 2026, with bar-never-away.)
   // away, the reserve no longer counts it, and the one painter keeps writing it while away. One control per claim of winbar-fold.spec.ts.
   ['winbar-under-shown', 'winbar-fold.spec.ts', '574x760',
-    [['let h=!!this._studyRoll||!o&&!!this._reader?.barUnder;', 'let h=!!this._studyRoll;']], 'the win bar is not visible'],
+    [['let e=t||!this._reader?.barUnder;', 'let e=!0;']], 'the win bar is not visible'],
   ['winbar-reserve-bar-back', 'winbar-fold.spec.ts', '574x760',
     [['for(let s of[this.shareCueRef.current]){', 'for(let s of[this.shareCueRef.current,this.wrapRef.current.querySelector(".ng-winbar")]){']], "the column's bottom is the viewport's bottom"],
   ['winbar-reserve-floor', 'winbar-fold.spec.ts', '390x631',
     [['_readerReserve(t){let e=0;', '_readerReserve(t){let e=41;']], "the column's bottom is the viewport's bottom"],
   ['winbar-away-everywhere', 'winbar-fold.spec.ts', '1440x900',
-    [['||!o&&!!this._reader?.barUnder;if(r)', '||!o;if(r)']], 'the win bar shows'],
+    [['let e=t||!this._reader?.barUnder;', 'let e=t;']], 'the win bar shows'],
   // WINBAR2 (owner's pick U137 a): the other half of the rule, the bar is away only while the column is on screen; free roam is the
   // map alone and has it back (legend-search at 768, where it was away under the column).
   ['winbar-away-on-map-alone', 'legend-search.spec.ts', '768, by touch',
-    [['||!o&&!!this._reader?.barUnder;if(r)', '||!!this._reader?.barUnder;if(r)']], 'the map alone keeps the win bar'],
+    [['let e=t||!this._reader?.barUnder;', 'let e=!this._reader?.barUnder;']], 'the map alone keeps the win bar'],
   ['winbar-paint-skips-away', 'winbar-fold.spec.ts', 'keeps today',
     [['_paintWinThermometer(t){if(!this.adv)return;', '_paintWinThermometer(t){if(!this.adv||this.legendMarkRef.current?.closest(".ng-winbar")?.hasAttribute("data-away"))return;']],
     'not the one it went away with'],
+  // WINPRAC (WINBAR2's part 1, the orchestrator's brief from the owner's note of 2026-12-17): the bar is away in every practice state
+  // and whenever the drawer is open, at both sizes; a roll, a reference page and free roam as before (the roll's term). One row per
+  // way the one answer (`_winbarShown`) could let it show, each at its state's test in winbar-states.spec.ts (1440 first, then 390).
+  ['winprac-practice-shown', 'winbar-states.spec.ts', 'Master the game: a card',
+    [['return!this.deckShown&&!this._czLookOn()&&e}', 'return(!this.deckShown||this._paneStudyActive())&&e}']],
+    "Master the game, a card: the bar is away from the state's first frame"],
+  ['winprac-drawer-shown', 'winbar-states.spec.ts', 'the drawer open on its list',
+    [['return!this.deckShown&&!this._czLookOn()&&e}', 'return!this._czLookOn()&&e}']],
+    "the drawer open on its list: the bar is away from the state's first frame"],
+  ['winprac-pill-shown', 'winbar-states.spec.ts', 'Show article. on screen',
+    [['return!this.deckShown&&!this._czLookOn()&&e}', 'return(!this.deckShown||!!this._artPillEl?.offsetWidth)&&!this._czLookOn()&&e}']],
+    "Master the game, a card: the bar is away from the state's first frame"],
+  // The card's article stands under the bar at 1440, so the roll's term puts it away there too: an article exempting the drawer
+  // term ALONE is an equivalent mutant at this state (NOT KILLED, replayed: it passes). The row mutates both answers of the state.
+  ['winprac-article-shown', 'winbar-states.spec.ts', "card.s article shown",
+    [['return!this.deckShown&&!this._czLookOn()&&e}', 'return(!this.deckShown||!t)&&!this._czLookOn()&&(e||this.deckShown)}']],
+    "Master the game, the card's article shown: the bar is away from the state's first frame"],
+  ['winprac-look-shown', 'winbar-states.spec.ts', 'then its look',
+    [['return!this.deckShown&&!this._czLookOn()&&e}', 'return!this.deckShown&&e}']],
+    "a cloze's look: the bar is away from the state's first frame"],
+  ['winprac-roll-moved', 'winbar-states.spec.ts', 'a landing, its card, its moves and the article',
+    [['let e=t||!this._reader?.barUnder;', 'let e=t;']], 'a landing: as today beside the page, the bar is not put away'],
+  ['winprac-roll-never-under', 'winbar-states.spec.ts', 'a landing, its card, its moves and the article',
+    [['let e=t||!this._reader?.barUnder;', 'let e=!0;']], "a landing: the bar is away from the state's first frame"],
   // OFF1's FOLD at 390x631 (opponent-off "Off: every move lands"), read by a retrying poll since PR #532 (15 Dec 2026): the move %
   // under the fold must still fail it (the claim), and a move % that never lays out must fail the poll rather than pass it.
   ['off-fold-odds-below', 'opponent-off.spec.ts', 'at 390x631: Off: every move lands',

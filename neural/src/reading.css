@@ -222,3 +222,6 @@ article>:is(.also-known-as,.often-confused-with)>em { display:none; }
 .ng-meter-head { color:#f0f3fa;font-weight:600; }
 .ng-meter-own { color:#a8b0c2;font-size:14px; }
 .ng-meter-panel button { margin-top:calc(var(--reader-unit)/4);padding:8px var(--reader-unit); }
+/* WALL2: the self-host line at the foot of both walls (the app's, and the edge's in its tile): one muted underlined text link, never a button */
+.ng-wall-host { margin:var(--reader-unit) 0 0;font-size:13px;line-height:1.5; }
+.ng-wall-host a { color:#8b97b0;text-decoration:underline;text-underline-offset:2px; }
