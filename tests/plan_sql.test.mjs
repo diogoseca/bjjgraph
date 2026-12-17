@@ -101,6 +101,48 @@ test("an older writer that took the account from the event is dropped; any other
   await assert.rejects(refused.exec(another + PLAN), /another overload of plan_status\(uuid\) exists/);
 });
 
+// The ledger as the file's first head created it (its outcome list said "no_account" where the writer now says
+// "unbound", and had no "bound"), with one row it stored.
+const EARLIER_LEDGER = String.raw`CREATE TABLE IF NOT EXISTS public.plan_events (
+  env              text        NOT NULL CHECK (env IN ('sandbox', 'live')),
+  event_id         text        NOT NULL CHECK (event_id ~ '^[A-Za-z0-9_:.+-]{1,120}$'),
+  type             text        NOT NULL CHECK (type ~ '^[a-z_]{1,40}\.[a-z_.]{1,60}$'),
+  occurred_at      timestamptz NOT NULL,
+  subscription_id  text        CHECK (subscription_id ~ '^[A-Za-z0-9_]{1,64}$'),
+  outcome          text        NOT NULL CHECK (outcome IN ('pending', 'applied', 'stale', 'no_account',
+                     'env_mismatch', 'refunded', 'recorded', 'ignored')),
+  received_at      timestamptz NOT NULL DEFAULT now(),
+  PRIMARY KEY (env, event_id)
+);
+INSERT INTO public.plan_events (env, event_id, type, occurred_at, subscription_id, outcome)
+VALUES ('live', 'evt_earlier', 'subscription.created', now(), 'sub_earlier', 'no_account');
+`;
+
+test("the file applies over an earlier head of itself: the ledger's outcome list is stated again, and a stale event that binds is stored", async (t) => {
+  const db = await boot(EARLIER_LEDGER + PLAN);
+  t.after(() => db.close());
+  assert.deepEqual((await db.query("SELECT outcome FROM public.plan_events WHERE event_id = 'evt_earlier'")).rows, [{ outcome: "unbound" }],
+    "the earlier name, renamed");
+  const A = crypto.randomUUID();
+  await db.query("INSERT INTO auth.users (id, email) VALUES ($1, 'a@example.invalid')", [A]);
+  const sub = uid("sub");
+  assert.equal((await apply(db, subEvent({ sub, at: NOW, end: NOW + 300 * DAY }), "live", null)).outcome, "unbound");
+  assert.equal((await apply(db, subEvent({ sub, at: NOW - 1000, end: NOW + 300 * DAY }), "live", A)).outcome, "bound");
+  assert.equal((await status(db, A)).state, "paid");
+});
+
+test("a file whose ledger outcome list differs from what the writer stores is refused by its own assertion", async (t) => {
+  const anchor = "'recorded', 'ignored'));";
+  assert.equal(PLAN.split(anchor).length, 2, "the list's end, once");
+  for (const list of [PLAN.replace(anchor, "'recorded'));"), PLAN.replace(anchor, "'recorded', 'ignored', 'no_account'));")]) {
+    const db = new PGlite();
+    t.after(() => db.close());
+    await db.exec(SUPABASE_SHAPE);
+    await db.exec(read("supabase/schema.sql"));
+    await assert.rejects(db.exec(list), /does not list exactly the outcomes apply_plan_event stores/);
+  }
+});
+
 // ── the rules ──────────────────────────────────────────────────────────────────────────────────────────────────────
 
 test("active: open until the period's end plus the grace days; paid, renewing at the period's end", async () => {
@@ -153,6 +195,11 @@ test("a stale event that proves an account binds a subscription stored with none
   const sub = uid("sub");
   assert.equal((await apply(db, subEvent({ sub, at: NOW, end: NOW + 300 * DAY }), "live", null)).outcome, "unbound");
   assert.equal((await status(db, A)).state, "free");
+  // older and proving nothing: only stale, and the row stays unbound
+  const unproved = subEvent({ sub, at: NOW - 500, end: NOW + 300 * DAY });
+  assert.deepEqual(await apply(db, unproved, "live", null), { outcome: "stale", cancel: null });
+  assert.deepEqual((await db.query("SELECT outcome FROM public.plan_events WHERE event_id = $1", [unproved.event_id])).rows, [{ outcome: "stale" }]);
+  assert.equal((await row(db, sub)).account, null);
   // older, proving A, and saying other things: only the account is taken from it
   const older = subEvent({ sub, at: NOW - 1000, status: "past_due", end: NOW + 10 * DAY, customer: "ctm_other" });
   assert.deepEqual(await apply(db, older, "live", A), { outcome: "bound", cancel: null });

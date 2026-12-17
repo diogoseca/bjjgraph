@@ -51,6 +51,10 @@ export const MAX_BODY = 256 * 1024;
 export const MAX_MANAGE_BODY = 4096;
 export const SIGNATURE_TOLERANCE_S = 300;
 export const OWED_PER_DELIVERY = 3;
+/** Customer records "check again" lists per call, and portal sessions one Settings answer opens: ceilings on provider
+ *  calls per request. */
+export const CHECK_CUSTOMERS = 5;
+export const PORTAL_RECORDS = 5;
 // Pinned API version (https://developer.paddle.com/api-reference/about/versioning). The sandbox host is named on the
 // provider's pages only inside a Postman link: confirm it with the first sandbox call.
 const PADDLE_VERSION = "1";
@@ -378,7 +382,8 @@ export async function handleManage(context, { headers, fetch: fetcher = globalTh
     // every customer the account has used AND every customer under the session's address: a plan the database has
     // not heard of may sit under either. Only subscriptions whose custom data PROVES this account are applied.
     // A provider call that fails hides only what it would have listed: the rest is used, the answer says it is
-    // partial, and it is a 502 only when no listing could be made at all.
+    // partial, and it is a 502 only when no listing could be made at all. At most CHECK_CUSTOMERS customers are
+    // listed per call (a ceiling on provider calls); past it the answer is partial too.
     const customers = new Set((Array.isArray(target?.customer_ids) ? target.customer_ids : []).filter(isCustomer));
     let failed = 0, listed = 0;
     if (typeof user.email === "string" && user.email) {
@@ -387,7 +392,8 @@ export async function handleManage(context, { headers, fetch: fetcher = globalTh
       else failed++;
     }
     const subs = new Map();
-    for (const customer of [...customers].slice(0, 5)) {
+    const skipped = Math.max(0, customers.size - CHECK_CUSTOMERS);
+    for (const customer of [...customers].slice(0, CHECK_CUSTOMERS)) {
       const l = await paddle(s, "GET", "/subscriptions?customer_id=" + encodeURIComponent(customer), null, fetcher);
       if (!l.ok) { failed++; continue; }
       listed++;
@@ -411,8 +417,8 @@ export async function handleManage(context, { headers, fetch: fetcher = globalTh
     const filed = new Set(Array.isArray(after.value?.subscription_ids) ? after.value.subscription_ids : []);
     const found = proved.filter((id) => filed.has(id)).length;
     log("manage", "check: " + subs.size + " listed, " + proved.length + " proved, " + found + " filed"
-      + (failed ? ", " + failed + " provider calls failed" : ""));
-    return done(json(200, { ok: true, found, running: Number(after.value?.running) || 0, partial: failed > 0 }, headers));
+      + (failed ? ", " + failed + " provider calls failed" : "") + (skipped ? ", " + skipped + " customers not asked" : ""));
+    return done(json(200, { ok: true, found, running: Number(after.value?.running) || 0, partial: failed > 0 || skipped > 0 }, headers));
   }
 
   if (!target) return done(json(404, { error: "no_plan" }, headers));
@@ -439,7 +445,7 @@ export async function handleManage(context, { headers, fetch: fetcher = globalTh
   const groups = running > 1
     ? (Array.isArray(target.running_groups) ? target.running_groups : [])
       .filter((g) => isCustomer(g?.customer_id) && Array.isArray(g.subscription_ids) && g.subscription_ids.length)
-      .slice(0, 5)
+      .slice(0, PORTAL_RECORDS)
     : [];
   if (!groups.length) groups.push({ customer_id: target.customer_id, subscription_ids: [target.subscription_id] });
   const urls = [];

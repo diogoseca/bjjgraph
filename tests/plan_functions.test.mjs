@@ -7,6 +7,11 @@
 // come from its documentation pages; the sandbox is where the first real one is seen), PostgREST's own error bodies
 // (a failed call is a 500 here), timeouts (AbortSignal is accepted and ignored), and Cloudflare's asset server
 // (`next()` is a sentinel, so "switched off" is proved as "the handler returned next()'s own answer untouched").
+//
+// NOT KILLED, named so nobody reads these tests as covering it: PORTAL_RECORDS, the most portal sessions one Settings
+// answer opens. It is a ceiling on provider calls per request, not a rule a player meets; no test holds running plans
+// under six customer records, so a mutant that removes the cap survives this file. (CHECK_CUSTOMERS, the same kind of
+// ceiling for "check again", IS pinned: past it the answer says partial, and exactly that many listings leave.)
 import { depsPromised, SOURCE_DEPS } from "./_deps_promised.mjs";
 import { createHmac } from "node:crypto";
 import { boot, request, uid, iso, DAY, subEvent, adjEvent, read } from "./_plan_fixtures.mjs";
@@ -714,6 +719,10 @@ test("check again: a failed search by address hides nothing the stored customers
   const t = Date.now(), customer = uid("ctm");
   await deliver(w, sub(w, w.A, { at: t - 400 * DAY, status: "canceled", customer }).ev);
   sub(w, w.A, { at: t - 1000, end: t + 300 * DAY, customer });   // bought again; its events never arrived
+  // nothing to list and nothing failed (B: no stored customer, none at its address): an answer, never a 502
+  const none = await ask(w, w.tokenB, { action: "check" });
+  assert.equal(none.status, 200);
+  assert.deepEqual(await none.json(), { ok: true, found: 0, running: 0, partial: false });
   const realFetch = w.fetch;
   const failing = (hit) => (url, init) => (hit(new URL(url)) ? new Response("{}", { status: 503 }) : realFetch(url, init));
   w.fetch = failing((u) => u.pathname === "/customers");
@@ -725,6 +734,18 @@ test("check again: a failed search by address hides nothing the stored customers
   assert.equal((await ask(w, w.tokenB, { action: "check" })).status, 502);
   w.fetch = failing((u) => u.origin === API.live);
   assert.equal((await ask(w, w.tokenA, { action: "check" })).status, 502);
+  logIsClean(w);
+});
+
+test("check again lists at most five customer records per call, and past them says the answer is partial", async () => {
+  const w = await world();
+  const email = w.users.get(w.tokenA).email;
+  for (let i = 0; i < 6; i++) w.customers.push({ id: uid("ctm"), email });
+  const r = await ask(w, w.tokenA, { action: "check" });
+  assert.equal(r.status, 200);
+  assert.deepEqual(await r.json(), { ok: true, found: 0, running: 0, partial: true });
+  assert.equal(w.provider.filter((p) => p.path.startsWith("/subscriptions?customer_id=")).length, 5, "five listings, no more");
+  assert.ok(w.logs.some((l) => l.endsWith(", 1 customers not asked")), w.logs.join("\n"));
   logIsClean(w);
 });
 

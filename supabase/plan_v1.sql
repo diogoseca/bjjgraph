@@ -112,11 +112,18 @@ CREATE TABLE IF NOT EXISTS public.plan_events (
   type             text        NOT NULL CHECK (type ~ '^[a-z_]{1,40}\.[a-z_.]{1,60}$'),
   occurred_at      timestamptz NOT NULL,
   subscription_id  text        CHECK (subscription_id ~ '^[A-Za-z0-9_]{1,64}$'),
-  outcome          text        NOT NULL CHECK (outcome IN ('pending', 'applied', 'stale', 'bound', 'unbound',
-                     'env_mismatch', 'refunded', 'recorded', 'ignored')),
+  outcome          text        NOT NULL,                                  -- its list: below
   received_at      timestamptz NOT NULL DEFAULT now(),
   PRIMARY KEY (env, event_id)
 );
+
+-- The ledger's outcomes are stated again on every run, inside this transaction: IF NOT EXISTS keeps an earlier
+-- head's table, and with it an older list that would refuse what the writer stores now. The assertion below compares
+-- this list with the outcomes the writer can store. An earlier head called "unbound" "no_account".
+ALTER TABLE public.plan_events DROP CONSTRAINT IF EXISTS plan_events_outcome_check;
+UPDATE public.plan_events SET outcome = 'unbound' WHERE outcome = 'no_account';
+ALTER TABLE public.plan_events ADD CONSTRAINT plan_events_outcome_check CHECK (outcome IN ('pending', 'applied',
+  'stale', 'bound', 'unbound', 'env_mismatch', 'refunded', 'recorded', 'ignored'));
 
 CREATE TABLE IF NOT EXISTS public.plan_subscriptions (
   subscription_id  text        PRIMARY KEY CHECK (subscription_id ~ '^[A-Za-z0-9_]{1,64}$'),
@@ -514,6 +521,22 @@ BEGIN
   END IF;
   IF (SELECT count(*) FROM public.plan_settings) <> 1 THEN
     RAISE EXCEPTION 'plan: plan_settings must hold exactly one row';
+  END IF;
+  -- the ledger's outcome list is exactly what the writer can store: 'pending' (its first write of every event) and
+  -- each value it assigns to its result, read from its own source
+  IF (SELECT array_agg(DISTINCT q.m[1] ORDER BY q.m[1])
+        FROM pg_constraint c, regexp_matches(pg_get_constraintdef(c.oid), '''([a-z_]+)''', 'g') AS q(m)
+       WHERE c.conrelid = 'public.plan_events'::regclass AND c.conname = 'plan_events_outcome_check')
+     IS DISTINCT FROM
+     (SELECT array_agg(DISTINCT w ORDER BY w) FROM (
+        SELECT 'pending' AS w
+        UNION
+        SELECT q.m[1]
+          FROM pg_proc p,
+               regexp_matches(p.prosrc, 'result\s*:=([^;]*);', 'g') AS a(m),
+               regexp_matches(a.m[1], '''([a-z_]+)''', 'g') AS q(m)
+         WHERE p.oid = 'public.apply_plan_event(text,uuid,jsonb)'::regprocedure) x) THEN
+    RAISE EXCEPTION 'plan: plan_events_outcome_check does not list exactly the outcomes apply_plan_event stores';
   END IF;
   -- one definition per name: another argument list of a function here (an older writer above all)
   -- would stay callable, with its own grants, beside the one this file defines
