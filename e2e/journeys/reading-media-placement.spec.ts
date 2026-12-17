@@ -441,6 +441,10 @@ for (const width of [1366, 390]) {
 // the test shows the player itself (`data-crowd` lifted, a forced state), then calls the app's own toggle (`_paintMapYou`), which
 // finds the corner still taken, tells him to step aside and asks for the layout. That pass must write the band his fade leaves.
 // MUTANT (index-crowd-late, the read reverted): red 10 of 10, at the claim ("118px/412px" where the fade leaves "118px/471px").
+// SIDE2 (v1.409.0): the reader's own pass now ends by asking the player (`_paintMapYou`; mutant crowd-reader), so the pass that
+// counts the shown player also tells him to step aside, and the pass it asks for runs a frame later: the band the shown player
+// ends lives for one pass only. The premise is read straight after a pass run at once (`layoutNow`), before that next frame;
+// read two frames after `layout()`, it was already the fade's band. The same order holds on a reader that does not ask.
 test('280px the reading index lets a player told to step aside go in the pass his toggle asks for', async ({ page }) => {
   await page.setViewportSize({ width: 280, height: 653 })
   const j = journey(page)
@@ -471,8 +475,9 @@ test('280px the reading index lets a player told to step aside go in the pass hi
     const read = () => toc.style.top + '/' + toc.style.maxHeight
     await rest()
     const crowded = you.hasAttribute('data-crowd'), lead = parseFloat(toc.style.left), me = you.getBoundingClientRect()
-    you.removeAttribute('data-crowd'); reader.layout(); await frames()
-    const b0 = read(), shown = getComputedStyle(you).visibility
+    you.removeAttribute('data-crowd'); await frames()
+    const shown = getComputedStyle(you).visibility
+    reader.layoutNow(); const b0 = read()
     a._paintMapYou(); await frames()
     const b1 = read(), told = you.hasAttribute('data-crowd')
     await rest(); reader.layout(); await frames()
