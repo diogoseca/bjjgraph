@@ -27819,3 +27819,81 @@ account's verdicts, and the held real pages' scripts.
 | E02 | a held page drops postscript.js | the held real pages' scripts (14) |
 
 **Payload.** Deferred 591,990 → 593,022 B (+1,032, all of it `reader.js`, 52,732 → 53,764 B), the ceiling to exact measured use in its own commits; 6,978 B remain of the owner's 600,000. The eager bundle does not move (`neural.js` is dev's but its version); eager gzip 398,769 B.
+
+## v1.409.0 — The sidebar's foot goes straight to Settings: the cog opens General, the badge opens Account, and Feedback · Terms · Privacy · GitHub ★ N are a last line under the card (SIDE2; the owner, 17 Dec 2026)
+
+**What the owner asked.** "settings make no sense, it should go straight to settings, and the terms, privacy, stars, and
+feedback should be a final line under the user card in side bar or something". The design seat's report chose variant A
+(the orchestrator's ruling 1): the badge's menu (v1.94.0 to v1.408.x) is gone.
+
+**What ships.**
+
+| control | before | now |
+|---|---|---|
+| the cog | opened the badge's menu | opens Settings on General, one press (`_footPress`) |
+| the badge | opened the badge's menu | opens Settings on **Account**, a new group placed second (General stays first; no stored key added, renamed or deleted) |
+| the card under the name | nothing but the name and the guest's link | `small[data-you-known]`: "N mastered · N moves", each part only above 0; "Not saving on this device" in amber (`data-err`) on a storage error |
+| Feedback, Terms, Privacy, GitHub | the menu's rows and its small line | `.ng-last`, a last line under the card: four real controls, each a 36 px target (24 of line, 12 under it, 6 either side); under 380 px the word "GitHub" goes and its star stays |
+| GitHub ★ N | asked at the menu's first render | asked when the sidebar opens (`setDeckOpen`), never at boot, once a page, cached a day; "GitHub ★" when it fails |
+
+Account holds what the menu held: who you are (the address only inside the analytics mark, `_addressMarkup`), Create
+account and Log in for a guest or an unverified account (Offline), Sign out for an account, the storage error's full
+sentence, "Mastered N · P%" with its list (Show them), and "Moves known N of M" in this ruleset. Sign out closes Settings
+before it signs out (an owner change remounts the app; Settings belongs to the account that opened it). Focus goes back to
+the opener after a key press only (`_modalBack`, set when the click's `detail` is 0; `closeModal` focuses it once).
+
+**The card never asks for the corpus total.** `_movesKnown(fresh)` is split out of `_movesKnownLine`: N alone, cached on
+`_movesIdx`'s object as `known`, null (never 0) when a known seat's hand cannot be dealt. Account's line passes
+`fresh` so it deals again each time (tests/moves_account_safety.test.mjs requires it); only Account walks every seat for M.
+
+**Events.** `neural_account_menu_opened` ended with the menu (its `signed_in` property has no successor);
+`neural_settings_opened` carries the group (`tab`: `app` from the cog, `account` from the badge). docs/SEO.md has the table.
+**Privacy page: not in this PR.** content/privacy.md still says the GitHub star count is "shown in the account menu". The
+one-sentence fix was made and taken out again: the census's content receipt covers all of content/** (golden_provenance's
+ContentGuard; tests/quartz_dates_contract.test.mjs went red with "no current-content verdict"), so even a word in a table
+cell needs a guarded capture. The orchestrator's (b): the LINK1 content PR carries the sentence with its own capture.
+
+**What the prototype did not cover, proven here** (the orchestrator's ruling 5; e2e/journeys/sidebar-foot.spec.ts, the
+old account-menu.spec.ts renamed and rewritten): offline (the session check fails on a reload: the card says Offline,
+Account explains it and keeps Create account and Log in); a hand that cannot be dealt (the card leaves the moves out,
+Account prints no row); a gi / no-gi flip made in Settings with the drawer open (the card and Account count the new
+ruleset at once); a real sign-out through the auth facade, the stand-in cloud holding the account's list and the sign-out
+held open (Settings shut before it is asked; Guest after; the guest holds none of the account's lists, the cloud still
+does); the address inside the no-capture mark (and nowhere outside it in Account).
+
+**The checklist is the spec.** Every row the menu held has a home, one `test.step` a row, guest and signed in, 1440x900 by
+mouse and 390x631 by touch. Losses: none in function.
+
+**Mutants** (tests/artifacts/neural_app_mutants.mjs, each against a green baseline of the same spec and grep):
+
+| mutant | what it does | spec, test | red at |
+|---|---|---|---|
+| foot-tabs | the cog opens Account, the badge General | sidebar-foot, the checklist (guest, 1440) | "the cog opened General" |
+| foot-tabs-badge | the badge opens General | sidebar-foot, the checklist (guest, 1440) | "the badge opened Account" |
+| foot-total | the card reads `_movesKnownLine()` (the corpus walk) | sidebar-foot, the card's count | "no corpus walk: `_movesTotals` was never counted" |
+| gh-at-boot | `updateAccountUI` asks for the star count (boot) | footer-feedback, the GitHub link | "no request before the sidebar opens" |
+| foot-signout-order | Sign out asks the facade first, closes Settings after | sidebar-foot, sign out (1440); tests/settings_presentation.test.mjs 22 | "Settings was shut BEFORE the sign-out was asked" |
+| foot-focus | `_footPress` keeps the opener after a tap too | sidebar, N3 (a finger on the badge) | "a tap's Settings hands no focus back to the badge" |
+| foot-focus-key | `closeModal` never focuses the opener | sidebar, the keyboard walk | "focus is back on the cog" |
+| foot-pb | the map's player keeps the old 12 px seat (`.ng-mapyou` bottom) | belt-avatar, claim 1 | "on the very spot of the foot's avatar (#13)" |
+| foot-false-zero | a failed deal counts as 0 (both guards) | sidebar-foot, a hand that cannot be dealt | "no moves row: never 'Moves known 0 of …'" |
+| foot-gi-repaint | `setGiMode` no longer repaints the card | sidebar-foot, the gi / no-gi flip | "the card counts no-gi's moves at once" |
+
+Ten of ten killed, each against a green unmutated baseline of the same spec and grep (the runner's receipt: restored true).
+foot-signout-order is not a runner row: Settings' presentation is the deferred ES module app/settings-ui.js, which the
+runner's Script check refuses; it was applied to the served file by hand, run once, and the file put back (byte-compared),
+and its unit mutant (BJJ_SETTINGS_UI_SOURCE) is killed too.
+
+**The survey.** 45 tracked files named the menu (`git grep`, the archive and the capture-generated
+forward/every-screen/manifest.json left out), all read: 33 journeys, the DSL, the auth fixture, the screens recipes and
+inventory (three rows renamed settings-account-*), the app's four sources, two units, two probe scripts, the capability
+table (25 rows moved), the mutant records (four R3 patches retired, R11 to R18 annotated), the Forward handle, the
+privacy page (taken out again, above). Left as they are, named: source/quartz/components/scripts/authUI.inline.ts's
+comment ("account menu"; a frozen surface, D-01), the Forward catalog's own menu scenes (forward/shared/components-core.js,
+forward-components.spec.ts: a design mock with no parity gate, CLAUDE.md §6.8), the every-screen manifest (written by the
+next capture, which re-shoots the three renamed rows), and traps-neural.md's z-ladder instance (history).
+No deploy-gate row's title changed; `deploy_gate.mjs check --listed`: 64 rows, Playwright lists 64, set-equal.
+
+**Size** (clean served app dirs, check_payload_budget.py): eager gzip 398,769 → 397,688 B (−1,081: neural.js −4,474 B raw,
+−1,110 B gzip; neural.css +312 B raw, +29 B gzip). Deferred raw 593,022 → 595,131 B (+2,109, all app/settings-ui.js), the
+ceiling stepped to measured use in its own commit (the orchestrator's go); 4,869 B remain of the owner's 600,000.
