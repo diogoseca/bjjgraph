@@ -118,7 +118,7 @@ We rely on the following service providers, which may process data on our behalf
 | **YouTube (Google)** | Technique videos and their preview images | IP address and user-agent; YouTube may set cookies when a video loads |
 | **jsDelivr (CDN)** | Delivers the authentication SDK to your browser | IP address and user-agent |
 | **Bunny.net** | Course preview videos on System pages | IP address and user-agent |
-| **GitHub** | The star count shown in the sidebar | IP address and user-agent |
+| **GitHub** | The star count shown in the account menu | IP address and user-agent |
 | **PostHog** | Product analytics | Usage events, device/browser, IP address and approximate location |
 
 Some outbound links on the Service (for example to **BJJFanatics**) are affiliate links; clicking them takes you to a third-party site governed by its own privacy policy.
