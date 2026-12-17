@@ -499,7 +499,10 @@ test.describe("the directed arrival on desktop", () => {
     // beside the centred 902px article. The desktop dashboard now runs the sections to the right edge, so that
     // point is an article tile and the press was reading, not a drag. New: the right side of the node band,
     // which the reader keeps clear by design (article-dashboard.spec.ts pins that).
-    const at = { x: 1300, y: 160 };
+    // POINT MOVED AGAIN, CLAIM UNCHANGED (TOCR1, v1.404.3): the reading index stands in the RIGHT margin now (1216-1416 at 1440,
+    // from 118 down), so (1300,160) is the index (PR #553's shard 3: a DIV, not the canvas). The band's left side, which the
+    // index left, is the map.
+    const at = { x: 140, y: 160 };
     // DASH-R4 (review finding 9e): the premise names what the point IS, the map's canvas, not only what it is not.
     expect(await page.evaluate(({ x, y }) => document.elementFromPoint(x, y)?.tagName, at),
       "premise: the drag starts on the map (its canvas), not on an article tile or a game part").toBe("CANVAS");

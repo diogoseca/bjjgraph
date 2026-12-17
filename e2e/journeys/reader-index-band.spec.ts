@@ -3,7 +3,9 @@ import { journey } from "../dsl"
 
 /**
  * THE INDEX IS A BAND OF THE MAP'S LEFT COLUMN (UXLAB #88 and #91, owner 2026-12-04: "TOC fits between search and play",
- * "TOC: more room between items").
+ * "TOC: more room between items"). TOCR1 (owner, 2026-12-17: "move the toc right pls"): it stands in the RIGHT margin now, with the
+ * same top (12px under the drawer button and search, read wherever the index stands), width, rows, fade and scrolling; its foot is the
+ * right corner's legend (`.ng-legend`, `data-map-foot`). toc-right.spec.ts pins the side; the claims here are the band's own.
  *
  * The index stood at the reader's own top and ran to the article's end, its rows 44px apart (v1.228.0's 44px minimum) with a
  * scrollbar down its side. Now (the lab's #88 took the rows to 28px, its #91 back up to 34px):
@@ -14,7 +16,7 @@ import { journey } from "../dsl"
  *    44px areas opened the row below for a press just under a row's words; the second test);
  *  - it shows no scrollbar; it fades at an edge only while there is more to scroll that way (`data-toc-fade`: t, b, tb, or none);
  *  - its foot is the reader's bottom reserve, or 12px over a map control in that corner (`[data-map-foot]`, the seam the
- *    bottom-left controls join; none on dev today, so the reserve is the foot here).
+ *    corner's controls join: since TOCR1 the right corner's legend, whose box ends the band 12px above it at every size here).
  * The reader's layout (`layoutNow`) is the one writer of the index's geometry; the fade is `indexFade`, on its scroll.
  *
  * THE CLAIMS, at 1440x900 and 1440x520 by mouse, with the page's real article (its rows are its sections), and a control
@@ -27,10 +29,11 @@ import { journey } from "../dsl"
  */
 const band = (page: Page) => page.evaluate(() => {
   const a = (window as any).__neural, t = a._readerTocEl as HTMLElement, r = t.getBoundingClientRect(), cs = getComputedStyle(t)
-  const over = [...document.querySelectorAll(".ng-logo,.ng-search")].map(e => e.getBoundingClientRect()).filter(b => b.height && b.right > r.left && b.left < r.right)
+  // TOCR1: the drawer button and search, read wherever the index stands (WAS only over the index's x-range, while it stood under them)
+  const over = [...document.querySelectorAll(".ng-logo,.ng-search")].map(e => e.getBoundingClientRect()).filter(b => b.height)
   const rows = [...t.querySelectorAll(".ng-reader-toc-row a")].map(e => e.getBoundingClientRect())
   const h2 = t.querySelector("h2")!.getBoundingClientRect()
-  return { top: r.top, bottom: r.bottom, controls: Math.max(...over.map(b => b.bottom)), rows: rows.map(b => [b.top, b.height]), h2: h2.bottom,
+  return { left: r.left, top: r.top, bottom: r.bottom, controls: Math.max(...over.map(b => b.bottom)), rows: rows.map(b => [b.top, b.height]), h2: h2.bottom,
     bar: t.offsetWidth - t.clientWidth - parseFloat(cs.borderLeftWidth) - parseFloat(cs.borderRightWidth), barStyle: cs.scrollbarWidth,
     over: t.scrollHeight - t.clientHeight, scroll: t.scrollTop, fade: t.getAttribute("data-toc-fade"), mask: cs.maskImage || (cs as any).webkitMaskImage }
 })
@@ -80,7 +83,7 @@ test("the index sits 12px under the search, its rows 34px apart, no scrollbar, a
   expect([short.bar, short.barStyle], "no scrollbar, rows overflowing").toEqual([0, "none"])
   expect(short.fade, "at the top only the foot fades").toBe("b")
   expect(short.mask, "and the fade is painted").not.toBe("none")
-  await page.mouse.move(80, short.top + 120)
+  await page.mouse.move(short.left + 80, short.top + 120)   // over the index, wherever it stands (TOCR1: WAS x 80, the left margin)
   await page.mouse.wheel(0, 20)
   await expect.poll(async () => (await band(page)).fade, { message: "both edges fade in the middle" }).toBe("tb")
   for (let i = 0; i < 8; i++) { await page.mouse.wheel(0, 200); await page.waitForTimeout(40) }
