@@ -482,3 +482,55 @@ for (const who of ["guest", "signed in"] as const) {
     })
   })
 }
+
+// ── 10. THE SAME ACCOUNT REPORTED AGAIN DRAWS NOTHING (the reader of PR #554) ───────────────────────────────────────────────────────
+// Settings' Account names who you are, so `updateAccountUI` draws Settings again when that changes. auth-js reports the SAME account
+// again on a tab's return and on every token refresh (`_applyUser`), and a redraw each time took a number half typed in Settings (the
+// daily goal commits on `change`) and its focus. Claimed through the real path: the account reported again, Settings on Practice with
+// a goal typed and not committed, the field still the same element, still holding it, still focused. Mutant: foot-who.
+test.describe("the same account reported again, 1440x900 by mouse", () => {
+  test.use({ viewport: { width: 1440, height: 900 } })
+  test("the same account reported again leaves Settings as it is: a goal half typed stays, and its focus", async ({ page }) => {
+    await signedIn(page)
+    await page.evaluate(() => (window as W).__neural.openSettings("flashcards"))
+    await journey(page).settingsAtRest()
+    const goal = page.locator('input[aria-label="Daily goal"]')
+    await goal.click()
+    await goal.fill("37")
+    const after = await page.evaluate(() => {
+      const a = (window as W).__neural, el = document.querySelector('input[aria-label="Daily goal"]') as HTMLInputElement & { __typed?: number }
+      el.__typed = 1
+      let drawn = 0; const ui = a.updateAccountUI; a.updateAccountUI = function () { drawn++; return ui.apply(this, arguments) }
+      try { a._applyUser({ id: a._authUserId, email: a.user.email, user_metadata: { name: a.user.name } }) }   // what auth-js's repeat leads to
+      finally { a.updateAccountUI = ui }
+      const now = document.querySelector('input[aria-label="Daily goal"]') as HTMLInputElement & { __typed?: number }
+      return { premise: [!!a._authUserId && !!a.user, drawn], same: now === el && now.__typed === 1, value: now.value, focused: document.activeElement === now }
+    })
+    expect(after.premise, "premise: an account is signed in, and the repeat reached the account's paint once").toEqual([true, 1])
+    expect([after.same, after.value, after.focused], "the account reported again: the field is the same, holding 37, focused").toEqual([true, "37", true])
+  })
+})
+
+// ── 11. A WRITE THAT FAILS SAYS SO ON THE CARD AT ONCE (the reader of PR #554) ──────────────────────────────────────────────────────
+// The card's "Not saving on this device" waited for the next badge paint. Claimed on the real path: the device refuses the write
+// (`setItem` throws, as a full or blocked storage does), a save is made, and the card says so with nothing else painted; the next
+// write that succeeds clears it. Mutant: foot-err-now.
+test.describe("a write that fails, 1440x900 by mouse", () => {
+  test.use({ viewport: { width: 1440, height: 900 } })
+  test("a write that fails says so on the card at once, and the next that succeeds clears it", async ({ page }) => {
+    await guest(page)
+    await openDrawer(page, false)
+    const read = await page.evaluate(() => {
+      const a = (window as W).__neural, t = document.querySelector("[data-you-known]") as HTMLElement, put = Storage.prototype.setItem
+      const before = t.textContent
+      Storage.prototype.setItem = function () { throw new DOMException("full", "QuotaExceededError") }
+      try { a._flushSave() } finally { Storage.prototype.setItem = put }
+      const failed = { text: t.textContent, err: t.hasAttribute("data-err"), why: a._progressStorageError }
+      a._flushSave()
+      return { before, failed, cleared: { text: t.textContent, err: t.hasAttribute("data-err") } }
+    })
+    expect(read.before, "premise: a new guest's card says nothing").toBe("")
+    expect(read.failed, "the write refused: the card says so at once").toEqual({ text: "Not saving on this device", err: true, why: "storage-unwritable" })
+    expect(read.cleared, "the next write stored: the card says nothing again").toEqual({ text: "", err: false })
+  })
+})

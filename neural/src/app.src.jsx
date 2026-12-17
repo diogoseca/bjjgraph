@@ -5732,7 +5732,7 @@ class Component extends DCLogic {
     const write = () => {
       this._saveT = null;
       if (!this._progressCurrent()) return;
-      const saved = this._progressHost.persist(this, this._progressBlob());
+      const saved = this._persistNow();
       if (saved.status === "saved" && this._pushCloud) this._pushCloud();
     };
     if (this.isTest()) { write(); return; }
@@ -5741,8 +5741,15 @@ class Component extends DCLogic {
   _flushSave() {
     clearTimeout(this._saveT); this._saveT = null;
     if (!this._progressCurrent()) return;
-    const saved = this._progressHost.persist(this, this._progressBlob());
+    const saved = this._persistNow();
     if (saved.status === "saved" && this._pushCloud) this._pushCloud();
+  }
+  /** one write of the progress blob, and the card under your name follows its result at once: "Not saving on this device" when a
+   *  write fails, gone when one succeeds (SIDE2, the reader of PR #554: the card waited for the next badge paint) */
+  _persistNow() {
+    const was = !!this._progressStorageError, saved = this._progressHost.persist(this, this._progressBlob());
+    if (was !== !!this._progressStorageError) this._paintKnown();
+    return saved;
   }
   set(k, v) { this.requestFrame("setting"); this.settings = this.settings || {}; this.settings[k] = v; (this._settingsAt = this._settingsAt || {})[k] = Date.now(); this._saveProgress(); if (k === "dangerAnimation") this._syncDangerAnimation(); if (k === "hideMoves") { this._hideVia = this._hideViaNext || "settings"; this._hideViaNext = null; this._syncHideMoves(); } }
   // deferred-payload hooks: refresh whatever is open when the heavy files land post-boot
@@ -9776,12 +9783,16 @@ class Component extends DCLogic {
     if (this.user) this._saveLinesGone();   // SAVE1: signed in here, the save lines are gone for good
     this._paintBadge();
     this._paintYou();
-    this.renderSettings();   // Settings' Account, if it is up: who you are (a no-op when Settings is not the open modal)
+    // Settings' Account, if it is up, drawn again only when WHO it names changed (the reader of PR #554): auth-js reports the same
+    // account again on a tab's return and on every token refresh (`_applyUser`), and a redraw each time took a number half typed
+    // in Settings (the daily goal, which commits on `change`) and the focus with it. The account, its address, and offline.
+    const who = (this.user ? this._authUserId + "|" + (this.user.email || "") : "") + "|" + (offline ? 1 : 0);
+    if (who !== this._acctWho) { this._acctWho = who; this.renderSettings(); }   // (a no-op when Settings is not the open modal)
   }
   /** Settings' training-day line and Account's identity row (SIDE2) name the address inside the analytics mark (NG_NO_CAPTURE).
    *  The markup is built HERE, in the eager app, because the deferred Settings presentation sits at its byte ceiling (#378 left
    *  it 2 B of room, and the span cost 33 B there); Settings carries only this call. HTML, because settingRow writes its line as HTML, as it always has for the address. */
-  _addressMarkup() { return "<span class=" + NG_NO_CAPTURE + ">" + ((this.user && this.user.email) || "your account email") + "</span>"; }
+  _addressMarkup() { return "<span class=" + NG_NO_CAPTURE + ">" + this.escHTML((this.user && this.user.email) || "your account email") + "</span>"; }   // escaped (the reader of PR #554): the address is the account's, written as HTML
   // ── THE SIDEBAR'S FOOT (SIDE2, v1.409.0) ── The owner, 17 Dec 2026: "settings make no sense, it should go straight to
   // settings, and the terms, privacy, stars, and feedback should be a final line under the user card in side bar". The badge's
   // menu (v1.94.0 to v1.408.x: Mastered, Moves known, Settings, Feedback, sign in or out, Terms · Privacy · GitHub) is GONE, and
@@ -9790,7 +9801,7 @@ class Component extends DCLogic {
   // GitHub ★ N. The card itself says what you know ("N mastered · N moves", `_paintKnown`). The event
   // `neural_account_menu_opened` ended with the menu; `neural_settings_opened` carries the group (`tab`).
   // The capability checklist, one claim a row, is e2e/journeys/sidebar-foot.spec.ts (account-menu.spec.ts until then).
-  _footPress(e, tab) { this._modalBack = e.detail ? null : e.currentTarget; this.openSettings(tab); }
+  _footPress(e, tab) { this._modalBack = e.detail ? null : e.currentTarget; if (this.openSettings(tab) === false) this._modalBack = null; }   // an opening refused keeps no opener for a later, unrelated close (the reader of PR #554)
   _lastPress(e) {
     const b = e.target.closest("[data-last]"), k = b && b.getAttribute("data-last");
     if (!k) return;   // the GitHub link opens its own tab, and the line's gaps do nothing
