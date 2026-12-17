@@ -315,6 +315,12 @@ test("page: How it works closed by the reader still shows the edge's wall, and t
  * on any tile a wall action (beside); and in meter.src.js the slot misnamed, the address sent, no section, `signed_in` ignored
  * (app, page; tests/meter.test.mjs 9); in the edge, its wall without its count (page; tests/allowance_edge.test.mjs) and a held
  * page without postscript.js (tests/allowance_edge.test.mjs only: the harness here serves the analytics as a stand-in queue).
+ * WALL2 (v1.405.0; 14 of 14 red, the same method, a clean control and the neighbouring reader specs green first): the wall's tile
+ * keeps its ✕ (page, beside, closed); the tile shown by its setting alone (closed); the wall never found (page, beside, closed);
+ * the setting rewritten when the wall shows (closed); the self-host line sent as "link" and sent twice (app, page, beside); the
+ * app's wall without the line, and the line in the same tab (app); the action renamed (app, page, beside; meter 9); the edge's
+ * line differing from the app's (meter 9); the edge's wall without the line, and the line in the same tab (page, beside; the
+ * edge's held-page unit); the line not underlined, and not muted (app, page, beside).
  * NOT COVERED: an app that does not boot sends nothing (no JavaScript, a failed bundle), by design: the page has no capture of
  * its own. Browsers other than Chromium.
  */
