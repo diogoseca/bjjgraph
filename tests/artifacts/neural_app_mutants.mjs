@@ -498,6 +498,16 @@ const controls = [
   ['foot-err-now', 'sidebar-foot.spec.ts', 'a write that fails says so on the card at once',
     [['return t!==!!this._progressStorageError&&this._paintKnown(),e}', 'return e}']],
     'the write refused: the card says so at once'],
+  // the PR's e2e-full (the foot 36 px up): the crowd check blind to the card's arrows, which hang outside their nav's box
+  ['crowd-arrows', 'card-section.spec.ts', 'its arrows tight in their lanes .1024x768.',
+    [['...this._landSurfaces(),...this._landNavEl?.children||[],this._replayEl', '...this._landSurfaces(),this._replayEl']],
+    "every point of Previous's target is Previous's"],
+  // ...and the list not making room above a row whose menu fits neither above nor below clear of the hand (390x631)
+  ['list-room', 'lists-menu.spec.ts', "the menu ends whole on screen for a long list's LAST row",
+    [['a.scrollTop>=p&&n.bottom+p<=b.bottom&&(a.scrollTop-=p,n=e.getBoundingClientRect())', '!1']],
+    'the menu covers no card of the hand'],
+  // crowd-reader (the reader's pass not asking the player) is applied BY HAND: reader.js is its own artifact, which this runner
+  // does not serve mutated; card-section 1024x768 red at "every point of Previous's target is Previous's" (the archive's v1.409.0)
 ]
 const only = process.env.NEURAL_MUTANT_ONLY ? new RegExp(process.env.NEURAL_MUTANT_ONLY) : null
 const hash = bytes => createHash('sha256').update(bytes).digest('hex')
