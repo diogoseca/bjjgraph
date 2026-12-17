@@ -44,12 +44,13 @@
 // "Forced equal" is invisible on v1.410.2's real build, whose honest listing is already one day.
 //
 // MUTANTS OF THE TAG CHECKS (each run on v1.410.2):
-//   - drop the TAG_SITEMAP_MATCH comparison                            … kills "reads created", "a day after HEAD"
-//   - compare equal times without the title and slug                   … kills "tiebreak removed"
-//   - local_day() → the UTC day                                        … kills "the build's zone"
-//   - drop the TAG_PAGES / TAG_ITEMS floors                            … kills "no tag pages"
-//   - `day > head_day` → `day > now_day` in TAG_AFTER_HEAD             … kills "a day after HEAD"
-//   - TAG_DISTINCT_DAYS against a fixed floor of 2                     … kills "one commit"
+//   - drop the TAG_SITEMAP_MATCH comparison      … kills "reads created", "…on one commit's day",
+//                                                  "a day after HEAD", "forced equal", "the build's zone"
+//   - compare equal times without title and slug  … kills "tiebreak removed"
+//   - local_day() → the UTC day                   … kills "the build's zone"
+//   - drop the TAG_PAGES / TAG_ITEMS floors       … kills "no tag pages"
+//   - `day > head_day` → `day > now_day`          … kills "a day after HEAD"
+//   - TAG_DISTINCT_DAYS against a fixed floor of 2 … kills "one commit" and 5 more (the brief's first form)
 import test from "node:test"
 import assert from "node:assert/strict"
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs"
