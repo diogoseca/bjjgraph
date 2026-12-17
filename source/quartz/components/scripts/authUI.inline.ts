@@ -23,7 +23,7 @@
 // v1.80.0 deleted this file's UI half — the email/password modal (window.openAuthModal, whose
 // only callers were the legacy flashcard + victory screens) and the top-bar avatar slot
 // (renderTopBarAuth, which drew into #topbar-auth, a legacy chrome div that no longer exists).
-// The Neural app ships its own sign-in modal and account controls over the same façade, so those
+// The Neural app ships its own sign-in modal and account menu over the same façade, so those
 // were a second, hidden copy. The legacy localStorage sync (pullFromCloud/pushToCloud over
 // bjj-srs-cards + bjj-settings) went with them; Neural syncs its own progress blob through
 // pullNeural/pushNeural and registers its own onAuthChange listener.
