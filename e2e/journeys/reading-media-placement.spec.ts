@@ -9,6 +9,14 @@ import { journey, collectConsoleErrors } from '../dsl'
 // verification-{2,3}-mutants. Initial non-kill: identical CSSOM writes produced no
 // MutationObserver records. The owned-style call counter below rejects that
 // style-churn mutant (53 sets vs 0); both unmodified viewport cases pass.
+// FLAKY1 (v1.408.3; one CI run in eight, at 390): the one extra write was the reading index's max-height (603 -> 726px): the map
+// player's crowd fade ends 0.2 s after `data-crowd`, the reader had counted the player until then, and nothing laid out again.
+// Fixed in the reader (a crowded player leaves the band at once); this case's churn pass now waits for the page to rest.
+// Mutants on reader.src.js, each rebuilt and served, both widths x5: style()'s equality guard gone (a write on every layout
+// call) red 10 of 10. PARTIAL KILL, the fix reverted (dev's read; kept as index-crowd-late in
+// tests/artifacts/article_sections_mutants.mjs): red at 390 in 15 of 20 runs, not every run, because when the fade ends before
+// the settle's last layout pass, that pass corrects the band and dev's build is green too (without the rest wait, 5 of 20).
+// NON-KILL at 1366: the fix reverted is never red there (0 of 10).
 const PATH = '/Transitions/Knee-Slice-Pass/Attacker'
 const READY = '[data-reader][data-reader-ready="true"]'
 // D-338 retired Focus (its reading* overrides are no longer read). QUIET seeds the same closed
@@ -354,7 +362,20 @@ for (const width of [1366, 390]) {
     }
     expect(g.askGap, 'VIDEO1 the ask follows the visible Moves cards at the 6px section token').toBeCloseTo(6, 1)
     if (width <= 640) expect(g.media.top - g.card.bottom - g.backs, 'the current card follows the question (and its backs) at one gap').toBeCloseTo(g.gap, 1)
-    await page.evaluate(async () => { await new Promise(requestAnimationFrame); await new Promise(requestAnimationFrame) })
+    // FLAKY1 (v1.408.3): the churn pass runs on a page at REST, once every finite animation in the document has ended. The map
+    // player's crowd fade is one: its `visibility` turns hidden 0.2 s after `data-crowd`, and the reader read it in its band. The
+    // 0.2 s used to end after this pass on a slow runner only (one CI run in eight, 5 of 20 here), so the claim was a lottery; it
+    // is now asked after every such input has landed. The claim itself is unchanged. Bounded: a page that never rests fails here.
+    await page.evaluate(async () => {
+      const t = performance.now()
+      for (;;) {
+        const live = document.getAnimations().filter(an => (an.pending || an.playState === 'running') && Number.isFinite(an.effect?.getComputedTiming().endTime as number))
+        if (!live.length) break
+        if (performance.now() - t > 10_000) throw Error('the page never rests: ' + live.map(an => (an as CSSTransition).transitionProperty || (an as CSSAnimation).animationName).join())
+        await new Promise(requestAnimationFrame)
+      }
+      await new Promise(requestAnimationFrame); await new Promise(requestAnimationFrame)
+    })
     const churn = await page.evaluate(async () => {
       const a = (window as any).__neural, reader = a._reader, now = reader.layoutNow
       let calls = 0, writes = 0, sets = 0

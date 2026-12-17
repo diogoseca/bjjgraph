@@ -28183,3 +28183,31 @@ break. The grid and the Moves tray did not move (`indexEdge`, `free.left + 36 + 
 - The sync (v1.408.2: merged with v1.405.0 and v1.408.0, never rebased). On the merge: `winbar-states`, `practice-rings`,
   `toc-right`, `reader-index-band` and the ten fixed, 58 passed and 1 skipped by its own design; `graph-naming:541` 6 of 6.
   Deferred raw 593,429 -> 593,601 B (+172, all reader.js, as alone); eager gzip 399,055 B, 945 B under the owner's 400,000.
+
+## v1.408.3 — An app fault, not a flaky test: the reading index wrote its band late, once the map player's fade ended; it now lets a crowded player go at once (FLAKY1; the orchestrator's brief and ruling (a), 17 Dec 2026)
+
+**The fault, the app's; the test was right.** On dev the reader wrote the reading index's band a second time, late, once the map player's fade had ended, on a page that had settled. `e2e/journeys/reading-media-placement.spec.ts`, the 390 px case "the current card sits in the game's stage without fixed overlap or resize loops", exists to catch exactly that: its churn pass (twenty `reader.layout()` calls on a settled page) expects one call and no write, and it found `{ calls: 1, sets: 1, writes: 1 }` about one CI run in eight, on two PRs in one day, one of them changing nothing the app loads. It went red only sometimes because the late write waited for the next layout pass for any reason, and the test's own pass was that one only when it came after the fade.
+
+**What the write was.** One property on one element, every time: the reading index's `max-height` (`reader.contents`), 603 → 726 px at 390x844. The index's band ends 12 px above the map's player in the bottom-left corner (`[data-map-foot]`, the `.ng-mapyou` box). When something else holds that corner the player takes `data-crowd` (`_paintMapYou`), which asks the reader for a layout; but helmet.html's fade keeps its `visibility` until 0.2 s after the attribute (`visibility 0s .2s`), so the pass the toggle asked for still counted the player and ended the band over him. Nothing lays the reader out when the fade ends, so the band stayed 12 px over a player who had gone, until the next pass for any other reason moved it: in the test, its churn pass. A run whose churn pass came inside the 0.2 s was green with the band still wrong; at 390 the index is not shown, so nobody saw it.
+
+**Class: an app fault, not test timing (the orchestrator's ruling (a)).** Measured on dev's build with a copy of the case that names each write and times the player's toggle against every layout pass: red 5 of 20 plain, 7 of 10 at 4x CPU throttle, and 5 of 5 with the churn pass held until the fade had ended. A spec-side wait could only make it red more often, never green: the band was wrong, not early.
+
+**The fix.** `reader.src.js`, the index's band: a control told to step aside (`data-crowd`) leaves the column at once, so the pass its toggle asks for writes the band the fade will leave, and no later pass has anything to write. `data-yield` (a hovered pair's name over the corner) is untouched and still reads its visibility.
+
+The reader's lines, comment included, are SIDE2's byte for byte: the planner's commit 2112f56ab on feat-sidebar-foot, where the same red and the same mechanism were found the same day (there 12 of 15 red before, 15 of 15 green after; dev ba131c470 8 of 15 red). They were taken at the orchestrator's ask, once the measurements here showed dev had that mechanism alone and that change alone made it green, so the two branches merge cleanly in one integration. Its comment names SIDE2's case; this entry is FLAKY1's record.
+
+**The spec.** The claim is unchanged. Its churn pass now runs once the page is at rest: every finite animation in the document ended (bounded at 10 s, failing with the animations' names), so a layout input that changes when a fade ends is caught in most runs rather than one in four.
+
+**Proof.**
+- **Before the fix (dev's build):** the case's copy red 5 of 20, 7 of 10 throttled, 5 of 5 forced; the spec with the rest wait red at 390 in 15 of 20 runs (2 of 5, 5 of 5, 8 of 10).
+- **After:** the copy 20 of 20 plain, 10 of 10 throttled, 5 of 5 forced; the 390 case 50 of 50; both widths 10 of 10 twice; the spec file whole 23 of 23; `reader-index-band.spec.ts` and `belt-avatar.spec.ts` (the seam's owners) 18 of 18.
+- **Mutants** on `reader.src.js`, each rebuilt and served, both widths x5, the file restored and compared, a clean control after (10 of 10):
+
+| mutant | result |
+|---|---|
+| style()'s equality guard gone (the reader writes on every layout call) | red 10 of 10 |
+| the fix reverted (dev's read: the 0.2 s delay put back) | red at 390 in 15 of 20 runs; never at 1366 (0 of 10): recorded in the spec's header, and kept as `index-crowd-late` in `tests/artifacts/article_sections_mutants.mjs` |
+
+The partial kill is a property of the bug: when the fade ends before the settle's last layout pass, that pass already corrects the band, and dev's build is green too.
+
+**Payload.** Eager gzip 399,040 B, dev's own figure, unmoved. Deferred 593,429 → 593,461 B (+32, all `app/reader.js`, 54,014 → 54,046 B), the ceiling to exact measured use in its own commit; 6,539 B remain of the owner's 600,000.

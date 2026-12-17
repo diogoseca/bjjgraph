@@ -1689,9 +1689,13 @@ class Reader {
         // with none, the band runs from its top to the reader's end. The rows scroll inside the band (reading.css: no scrollbar,
         // a fade at an edge only while there is more that way, `indexFade`). THE ONE WRITER of the index's inline geometry is this
         // block: the lab's mock-up fought it from outside every 600ms and the index jumped each second.
+        // A control TOLD to step aside (`data-crowd`, the map's player) is gone from the column at once: its `visibility` turns
+        // hidden only 0.2 s later (helmet.html's fade), so the pass its toggle asks for still saw it and a later pass moved the
+        // band, a write in a settled page (SIDE2, v1.409.0: reading-media-placement.spec.ts at 390, "without … resize loops",
+        // once the reader's pass asks the player; mutant index-crowd). `data-yield` keeps its seam, as it is meant to.
         const column = (selector, edge, gap, any) => [...a.wrapRef.current.querySelectorAll(selector)].flatMap(el => {
           const r = rect(el);
-          return r.height && (any || r.right > lead && r.left < lead + tocWidth) && getComputedStyle(el).visibility != "hidden" ? [r[edge] + gap] : [];
+          return r.height && (any || r.right > lead && r.left < lead + tocWidth) && getComputedStyle(el).visibility != "hidden" && !el.hasAttribute("data-crowd") ? [r[edge] + gap] : [];
         });
         const bandTop = Math.max(top, ...column(".ng-logo,.ng-search", "bottom", 12, 1)), bandEnd = Math.min(end, ...column("[data-map-foot]", "top", -12));
         for (const [key, value] of Object.entries({ left: lead, right: "auto", top: bandTop, "max-height": Math.max(44, bandEnd - bandTop) })) style(toc, key, value);
