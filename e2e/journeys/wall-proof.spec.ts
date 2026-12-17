@@ -498,16 +498,27 @@ test("a page in the device's free list is claimed free when chosen; a mastered p
 })
 
 /*
- * MUTANTS (v1.410.0; 26 of 26 red, each one edit to one file, the file restored from git, the app's rebuilt and served; a clean
- * control, and the neighbouring reader specs, green first). Journeys by their claim's number above. The edge: a claim never
- * bounded (2; the bound, factor-0 and concurrency units); one free list for every connection (the bound unit); a navigation's
- * claim read (the navigation unit); the free lists never dropped (the rollover unit); the film dropped (6; the real-pages units);
- * the head's video list dropped (the real-pages unit); METER_FREE_FACTOR ignored (2; the numbers, bound, factor-0 and concurrency
- * units). The app: no proof sent (1, 2, 3, 4); proof sent with the hold off (1, 2); a held navigation never asked again (3);
- * asked again on the device's count alone (3); a held page kept (2); no second ask once the app has learned (2); the edge's
- * verdict not the page's (1, 2, 4); a held page recorded (2, 3, 4); a whole page not recorded (1, 2, 4); a chosen page claimed
- * as a landing (1, 2, 3, 4, 6); no token (4); the session's wait unbounded (4); an unlimited account never asked (5); asked on
- * every open (5); a failed answer walling (5); a held page taken as on screen whole (3); no device count (1, 2, 4); the answered
- * claim never made (1); the opened claim never made (3).
- * NOT COVERED: a real database (the session, open_page and allowance_status() are stand-ins here). Browsers other than Chromium.
+ * MUTANTS (v1.410.0 with round 1; 47 of 47 red, each one edit to one file, the file restored from git and compared, the app's
+ * rebuilt and served, origin/dev v1.408.0 merged; a clean control of this file, and the neighbouring reader specs, 141 tests,
+ * green first). The app's by the journeys above, by their claim's number; the edge's by the units in allowance_edge.test.mjs.
+ * The app: no proof sent (1, 2, 3, 4, 7, 8, 10, 11); proof sent with the hold off (1, 2); a held navigation never asked again
+ * (3, 7); asked again on the device's count alone (3, 7); a held page kept (2); no second ask once the app has learned (2, 7,
+ * 8); the edge's verdict not the page's (1, 2, 4); a held page recorded (2, 3, 7); a whole page not recorded (1, 2, 4, 7); a
+ * chosen page claimed as a landing (1-4, 6-9, 11); no token (4, 8); the session's wait unbounded (4, 7, 8); an unlimited
+ * account never asked (5); a failed answer walling (5); a held page taken as on screen whole (3); no device count (1, 2, 11);
+ * the answered claim never made (1); the opened claim never made (3); the device's count sent signed in (4, 7, 8); a late
+ * session's token dropped (7, 8); a held page reported before the session answers (7, 8); an account's page in the device's
+ * opened list (7); the device's count on the hub or guide (9); a held page fetching its hub or guide (2, 3, 4, 6, 7, 8); a hub
+ * not served whole shown (9); the proof on every page (10); another origin opened by the reader's entry (10), by a link (10);
+ * the account's question asked again after a failed answer (5); its ask unbounded (5); a page in the free list not claimed
+ * (11); a mastered page counted (11). The edge: a claim never bounded (the bound, factor-0, concurrency and claim-probe units);
+ * one free list for every connection (the bound and cost units); a navigation's claim read (the navigation unit); the free
+ * lists never dropped, the tallies never dropped (the rollover unit); the film dropped, the head's video list dropped (the
+ * real-pages units); METER_FREE_FACTOR ignored (the numbers, bound, factor-0 and concurrency units); the device's count read
+ * before the connection's (the device and one-verdict units); the device's count judging a refused claim (the claim-probe
+ * unit); the bound counting the list, a listed page not read first, a check before the insert (the cost unit; the slow-store
+ * and concurrency units for the last two); a claim's store error held (the store-error and slow-store units); an unreadable
+ * film held (the film unit).
+ * NOT COVERED: a real database (the session, open_page and allowance_status() are stand-ins here; a late session is one that
+ * answers after LATE). The edge's own journeys under the edge's mutants (the units are their tests). Browsers other than Chromium.
  */

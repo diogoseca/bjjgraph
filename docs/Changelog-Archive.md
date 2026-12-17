@@ -28028,7 +28028,7 @@ Both holds stay off (`NG_METER.on` false in `neural/src/meter.src.js`; the Pages
 
 **An embedded video is never charged for.**
 
-**Tests.** `e2e/journeys/wall-proof.spec.ts`, six journeys, the edge running in the test process on every article request (the real module over the fake store): the holds off and the control in the same session; a spent connection (a landing's claim, the full list, a held page asked again on a second open, a chosen page held); a held navigation asked again once, and its control with nothing to add; one judge (a page served whole past the device's own spent month) and the account's verdict with its token, then a session that does not answer in time; the unlimited account (asked once, a limit walls, a failed answer falls open, said once); and the video rule on an edge-held page with real content. `wall-events.spec.ts`'s signed-in reader is now answered by an account with a limit, since a signed-in reader with no answer falls open. Units in `tests/allowance_edge.test.mjs`: the factor and its defaults, the bounded list (per connection, exact under 20 concurrent claims, a slow store, the month's rollover, a factor of 0, no address, no store), and the video rule on the real pages of the build with a coverage floor.
+**Tests.** `e2e/journeys/wall-proof.spec.ts`, six journeys, the edge running in the test process on every article request (the real module over the fake store): the holds off and the control in the same session; a spent connection (a landing's claim, the full list, a held page asked again on a second open, a chosen page held); a held navigation asked again once, and its control with nothing to add; one judge (a page served whole past the device's own spent month) and the account's verdict with its token, then a session that does not answer in time; the unlimited account (asked once, a limit walls, a failed answer falls open, said once); and the video rule on an edge-held page with real content. `wall-events.spec.ts`'s signed-in reader is now answered by an account with a limit, since a signed-in reader with no answer falls open. Units in `tests/allowance_edge.test.mjs`: the factor and its defaults, the bounded list (per connection, exact under 20 concurrent claims, a slow store, the month's rollover, a factor of 0, no address, no store), and the video rule on the real pages of the build with a coverage floor. Round 1 adds six journeys (a late session, for an account under its limit and an unlimited one and for a held navigation; when a signed-in reader's wall is reported; one verdict per open, a hub arrival and a role arrival read whole, a submission role page with its hub's safety section, a hub not served whole; the proof only on a judged page and only the site's own origin, the holds off; the free list's claim and a mastered page's count) and five units (the order the edge judges in; the device's count against a claim, at all three ends; a claim's cost, its statements pinned; a claim's store error; a film section that cannot be read to its end).
 
 **Mutants: 26 of 26 red** (one edit each, the file restored from git and compared; app mutants rebuilt and served the bundle; a clean control and the neighbouring reader specs, 141 tests, green first; the journeys below by their claim: holds off, spent, navigation, one judge, unlimited, video):
 
@@ -28062,4 +28062,31 @@ Both holds stay off (`NG_METER.on` false in `neural/src/meter.src.js`; the Pages
 
 E16 is red in the units alone. A26 survived the first pass (the journey opened another page before reopening the held one) and the journey now reopens it straight away.
 
-**Payload.** Deferred 593,429 → 595,958 B (+2,529, all of it `reader.js`, 54,014 → 56,543 B), the ceiling to exact measured use in its own commit; 4,042 B remain of the owner's 600,000. The eager bundle does not move but its version; eager gzip 398,768 B.
+**Round 1's mutants: 47 of 47 red**, on round 1's code with origin/dev v1.408.0 merged: the 25 above re-pointed (A24 is A41 below), and 22 more, one per rule this round states. The edge's ran on the units (`flock` on the units lock), the app's on the twelve journeys in build-lock batches; a clean control of each, and the neighbouring reader specs (141 tests), green first. E38's first edit broke the statement's binding and turned every fresh-store unit red; re-pointed to keep the binding, it is red on the rollover unit alone.
+
+| | mutant | red at |
+|---|---|---|
+| E31 | the device's count read before the connection's | the device unit; the one-verdict unit |
+| E32 | the device's count judging a claim the list refused | the claim-probe unit |
+| E33 | the claim's bound counting the list | the cost unit |
+| E34 | a listed page not read first | the cost unit; the slow-store unit |
+| E35 | a check before the insert, not one conditional insert | the concurrency unit; the cost unit |
+| E36 | a claim's store error held | the store-error unit; the slow-store unit |
+| E37 | a film section that cannot be read to its end held | the film unit |
+| E38 | the tallies never dropped | the rollover unit |
+| A31 | the device's count sent signed in | one judge; late session; reporting |
+| A32 | a late session's token dropped | late session (both); reporting |
+| A33 | a held page reported before the session answers | late session (both); reporting |
+| A34 | an account's page in the device's opened list | late session (an account and an unlimited one) |
+| A35 | the device's count on the hub or guide | one verdict per open |
+| A36 | a held page fetching its hub or guide | spent, navigation, one judge, video, late session, reporting |
+| A37 | a hub not served whole shown | one verdict per open |
+| A38 | the proof on every page | proof and origin |
+| A39 | another origin opened by the reader's entry | proof and origin |
+| A40 | another origin opened by a link | proof and origin |
+| A41 | the account's question asked again after a failed answer | unlimited |
+| A42 | the account's ask unbounded | unlimited |
+| A43 | a page in the free list not claimed | free list and mastered page |
+| A44 | a mastered page counted | free list and mastered page |
+
+**Payload.** Deferred 593,429 → 595,958 B (+2,529, all of it `reader.js`, 54,014 → 56,543 B), the ceiling to exact measured use in its own commit; 4,042 B remain of the owner's 600,000. The eager bundle does not move but its version; eager gzip 398,768 B. Round 1: deferred 595,958 → 596,725 B (+767, all of it `reader.js`, 56,543 → 57,310 B), measured on a clean build with origin/dev v1.408.0 merged, the ceiling to exact measured use in its own commit; 3,275 B remain.
