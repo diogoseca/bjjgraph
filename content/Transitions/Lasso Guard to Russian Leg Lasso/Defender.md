@@ -160,6 +160,8 @@ Defending the transition to Russian Leg Lasso requires recognizing the bottom pl
 
 **Opponent's Starting Position**: [[Positions/Lasso Guard]] (Bottom)
 
+**Other side**: [[Transitions/Lasso Guard to Russian Leg Lasso/Attacker|Lasso Guard to Russian Leg Lasso as the attacker]] · **Both sides**: [[Transitions/Lasso Guard to Russian Leg Lasso|Lasso Guard to Russian Leg Lasso]]
+
 </section>
 
 

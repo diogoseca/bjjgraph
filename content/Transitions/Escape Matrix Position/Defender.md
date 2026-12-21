@@ -160,6 +160,8 @@ From the defender perspective, preventing the Matrix escape represents a critica
 
 **Opponent's Starting Position**: [[Positions/Matrix]] (Bottom)
 
+**Other side**: [[Transitions/Escape Matrix Position/Attacker|Escape Matrix Position as the attacker]] · **Both sides**: [[Transitions/Escape Matrix Position|Escape Matrix Position]]
+
 </section>
 
 

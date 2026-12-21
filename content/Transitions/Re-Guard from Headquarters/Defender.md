@@ -162,6 +162,8 @@ The fundamental defensive strategy against re-guard is maintaining heavy hip-to-
 
 **Opponent's Starting Position**: [[Positions/Headquarters Position]] (Bottom)
 
+**Other side**: [[Transitions/Re-Guard from Headquarters/Attacker|Re-Guard from Headquarters as the attacker]] · **Both sides**: [[Transitions/Re-Guard from Headquarters|Re-Guard from Headquarters]]
+
 </section>
 
 

@@ -209,6 +209,8 @@ This entry has become increasingly popular in modern competitive BJJ, particular
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/50-50 Entry from Standing/Defender|50-50 Entry from Standing as the defender]] · **Both sides**: [[Transitions/50-50 Entry from Standing|50-50 Entry from Standing]]
+
 </section>
 
 

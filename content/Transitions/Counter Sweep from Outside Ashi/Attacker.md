@@ -186,6 +186,8 @@ As the attacker executing the counter sweep from outside ashi-garami, your objec
 
 **From Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Counter Sweep from Outside Ashi/Defender|Counter Sweep from Outside Ashi as the defender]] · **Both sides**: [[Transitions/Counter Sweep from Outside Ashi|Counter Sweep from Outside Ashi]]
+
 </section>
 
 

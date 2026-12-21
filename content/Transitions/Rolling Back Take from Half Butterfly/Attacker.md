@@ -186,6 +186,8 @@ Executing the Rolling Back Take from Half Butterfly requires establishing precis
 
 **From Position**: [[Positions/Butterfly Guard/Half Butterfly]] (Bottom)
 
+**Other side**: [[Transitions/Rolling Back Take from Half Butterfly/Defender|Rolling Back Take from Half Butterfly as the defender]] · **Both sides**: [[Transitions/Rolling Back Take from Half Butterfly|Rolling Back Take from Half Butterfly]]
+
 </section>
 
 

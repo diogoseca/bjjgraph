@@ -175,6 +175,8 @@ The most effective defensive mindset is proactive rather than reactive. Rather t
 
 **Opponent's Starting Position**: [[Positions/Squid Guard]] (Top)
 
+**Other side**: [[Transitions/Pass Squid Guard/Attacker|Pass Squid Guard as the attacker]] · **Both sides**: [[Transitions/Pass Squid Guard|Pass Squid Guard]]
+
 </section>
 
 

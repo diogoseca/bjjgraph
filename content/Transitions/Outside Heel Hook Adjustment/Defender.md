@@ -164,6 +164,8 @@ Strategically, the defender should recognize that remaining in Ushiro Ashi-Garam
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Outside Heel Hook Adjustment/Attacker|Outside Heel Hook Adjustment as the attacker]] · **Both sides**: [[Transitions/Outside Heel Hook Adjustment|Outside Heel Hook Adjustment]]
+
 </section>
 
 

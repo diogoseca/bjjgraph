@@ -176,6 +176,8 @@ Defending the belly down armbar from Mission Control requires recognizing the tr
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Mission Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from Mission Control/Attacker|Belly Down Armbar from Mission Control as the attacker]] · **Both sides**: [[Submissions/Belly Down Armbar/from Mission Control|Belly Down Armbar from Mission Control]]
+
 </section>
 
 

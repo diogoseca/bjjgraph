@@ -194,6 +194,8 @@ The key to survival lies in prevention during the grip-setting phase rather than
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Loop Choke/from Closed Guard/Attacker|Loop Choke from Closed Guard as the attacker]] · **Both sides**: [[Submissions/Loop Choke/from Closed Guard|Loop Choke from Closed Guard]]
+
 </section>
 
 

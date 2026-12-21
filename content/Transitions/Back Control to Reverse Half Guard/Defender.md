@@ -160,6 +160,8 @@ As the defender, you are in the process of escaping back control when your oppon
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
 
+**Other side**: [[Transitions/Back Control to Reverse Half Guard/Attacker|Back Control to Reverse Half Guard as the attacker]] · **Both sides**: [[Transitions/Back Control to Reverse Half Guard|Back Control to Reverse Half Guard]]
+
 </section>
 
 

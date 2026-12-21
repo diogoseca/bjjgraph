@@ -188,6 +188,8 @@ The position is deceptive because the top player appears to be winning, but deep
 
 Success from top position requires understanding the sweep mechanics your opponent is attempting, maintaining proper weight distribution to counter these sweeps, and systematically working to extract your trapped leg and establish dominant passing pressure. Patience is essential, as rushing to pass without proper defensive positioning often results in sweeps or back exposure.
 
+**Other side**: [[Positions/Half Guard/Deep Half Guard/Bottom|Deep Half Guard from the bottom]] · **Both sides**: [[Positions/Half Guard/Deep Half Guard|Deep Half Guard]]
+
 </section>
 
 
@@ -263,11 +265,11 @@ Success from top position requires understanding the sweep mechanics your oppone
 
 **If opponent establishes waiter sweep grip on belt or pants with weight shifted forward:**
 - Execute **[[Transitions/Crossface Pass/Attacker|Crossface Pass]]** → [[Positions/Side Control]] (Probability: 60%)
-- Execute **[[Shift weight back and widen base/Attacker|Shift weight back and widen base]]** → [[Positions/Half Guard]] (Probability: 30%)
+- Execute **Shift weight back and widen base** → [[Positions/Half Guard]] (Probability: 30%)
 
 
 **If opponent's head is deep under hip attempting sweep mechanics:**
-- Execute **[[Shift weight forward and establish crossface/Attacker|Shift weight forward and establish crossface]]** → [[Positions/Half Guard]] (Probability: 50%)
+- Execute **Shift weight forward and establish crossface** → [[Positions/Half Guard]] (Probability: 50%)
 - Execute **[[Transitions/Smash Pass/Attacker|Smash Pass]]** → [[Positions/Side Control]] (Probability: 40%)
 
 

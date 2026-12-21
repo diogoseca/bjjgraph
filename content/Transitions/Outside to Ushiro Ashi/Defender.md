@@ -154,6 +154,8 @@ Defending against the Outside to Ushiro Ashi transition requires understanding t
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Outside to Ushiro Ashi/Attacker|Outside to Ushiro Ashi as the attacker]] · **Both sides**: [[Transitions/Outside to Ushiro Ashi|Outside to Ushiro Ashi]]
+
 </section>
 
 

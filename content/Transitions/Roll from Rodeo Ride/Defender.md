@@ -152,6 +152,8 @@ Defending against the Roll from Rodeo Ride requires the top player to maintain a
 
 **Opponent's Starting Position**: [[Positions/Rodeo Ride]] (Bottom)
 
+**Other side**: [[Transitions/Roll from Rodeo Ride/Attacker|Roll from Rodeo Ride as the attacker]] · **Both sides**: [[Transitions/Roll from Rodeo Ride|Roll from Rodeo Ride]]
+
 </section>
 
 

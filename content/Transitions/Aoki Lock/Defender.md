@@ -199,6 +199,8 @@ The early escape removes the hand enclosure and the leg entanglement while the f
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami]] (Bottom)
 
+**Other side**: [[Transitions/Aoki Lock/Attacker|Aoki Lock as the attacker]] · **Both sides**: [[Transitions/Aoki Lock|Aoki Lock]]
+
 </section>
 
 

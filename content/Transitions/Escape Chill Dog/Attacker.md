@@ -221,6 +221,8 @@ As the high leg comes down, place a forearm inside the approaching shoulder to p
 
 **From Position**: [[Positions/Rubber Guard/Chill Dog]] (Bottom)
 
+**Other side**: [[Transitions/Escape Chill Dog/Defender|Escape Chill Dog as the defender]] · **Both sides**: [[Transitions/Escape Chill Dog|Escape Chill Dog]]
+
 </section>
 
 

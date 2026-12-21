@@ -173,6 +173,8 @@ As the defender (top player in Knee Shield Half Guard), your goal is to prevent 
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Knee Shield Half Guard to Z-Guard/Attacker|Knee Shield Half Guard to Z-Guard as the attacker]] · **Both sides**: [[Transitions/Knee Shield Half Guard to Z-Guard|Knee Shield Half Guard to Z-Guard]]
+
 </section>
 
 

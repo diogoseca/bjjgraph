@@ -208,6 +208,8 @@ The Loop Choke from Side Control leverages the perpendicular body alignment to c
 **From Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Loop Choke/from Side Control/Defender|Loop Choke from Side Control as the defender]] · **Both sides**: [[Submissions/Loop Choke/from Side Control|Loop Choke from Side Control]]
+
 </section>
 
 

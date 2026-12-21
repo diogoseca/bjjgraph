@@ -181,6 +181,8 @@ Defending against seat belt establishment from back control is a critical skill 
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
 
+**Other side**: [[Transitions/Back Control to Seat Belt Control Back/Attacker|Back Control to Seat Belt Control Back as the attacker]] · **Both sides**: [[Transitions/Back Control to Seat Belt Control Back|Back Control to Seat Belt Control Back]]
+
 </section>
 
 

@@ -188,6 +188,8 @@ Quarter Guard Top is characterized by asymmetric control where the passer has es
 
 The key distinction from half guard top is that the bottom player's defensive capability is severely compromised—they cannot generate effective sweeps with sufficient leverage, their frames are breaking down under pressure, and they are one or two movements away from being completely passed. This makes quarter guard top a high-percentage position that should be capitalized on immediately rather than maintained statically. The position should be viewed as the final checkpoint before passing completion, where proper technique execution leads to dominant positions within five to ten seconds.
 
+**Other side**: [[Positions/Quarter Guard/Bottom|Quarter Guard from the bottom]] · **Both sides**: [[Positions/Quarter Guard|Quarter Guard]]
+
 </section>
 
 
@@ -284,7 +286,7 @@ The key distinction from half guard top is that the bottom player's defensive ca
 
 
 **If opponent exposes arm attempting to frame or recover guard structure:**
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 45%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 45%)
 - Execute **[[Transitions/Darce Setup/Attacker|Darce Setup]]** → [[Positions/Darce Control]] (Probability: 40%)
 
 

@@ -182,6 +182,8 @@ Defending the calf slicer from inside sankaku requires early recognition and imm
 **Opponent's Starting Position**: [[Positions/Inside Sankaku]] (Top)
 
 
+**Other side**: [[Submissions/Calf Slicer/from Inside Sankaku/Attacker|Calf Slicer from Inside Sankaku as the attacker]] · **Both sides**: [[Submissions/Calf Slicer/from Inside Sankaku|Calf Slicer from Inside Sankaku]]
+
 </section>
 
 

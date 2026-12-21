@@ -146,6 +146,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **Opponent's Starting Position**: [[Positions/Aoki Lock Control]] (Bottom)
 
+**Other side**: [[Transitions/Aoki Control Release to Ashi/Attacker|Aoki Control Release to Ashi as the attacker]] · **Both sides**: [[Transitions/Aoki Control Release to Ashi|Aoki Control Release to Ashi]]
+
 </section>
 
 

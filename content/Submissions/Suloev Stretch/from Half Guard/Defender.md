@@ -183,6 +183,8 @@ Before an ankle is captured, rebuilding base brings the elbows beside the ribs a
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
 
 
+**Other side**: [[Submissions/Suloev Stretch/from Half Guard/Attacker|Suloev Stretch from Half Guard as the attacker]] · **Both sides**: [[Submissions/Suloev Stretch/from Half Guard|Suloev Stretch from Half Guard]]
+
 </section>
 
 

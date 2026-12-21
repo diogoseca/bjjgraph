@@ -186,6 +186,8 @@ As the top player executing the Ushiro Kesa Gatame to Side Control transition, y
 
 **From Position**: [[Positions/Side Control/Ushiro Kesa Gatame]] (Top)
 
+**Other side**: [[Transitions/Ushiro Kesa Gatame to Side Control/Defender|Ushiro Kesa Gatame to Side Control as the defender]] · **Both sides**: [[Transitions/Ushiro Kesa Gatame to Side Control|Ushiro Kesa Gatame to Side Control]]
+
 </section>
 
 

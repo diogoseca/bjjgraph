@@ -186,6 +186,8 @@ As the bottom player executing the Escape from Russian Cowboy, your objective is
 
 **From Position**: [[Positions/Russian Cowboy]] (Bottom)
 
+**Other side**: [[Transitions/Escape from Russian Cowboy/Defender|Escape from Russian Cowboy as the defender]] · **Both sides**: [[Transitions/Escape from Russian Cowboy|Escape from Russian Cowboy]]
+
 </section>
 
 

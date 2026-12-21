@@ -207,6 +207,8 @@ Executing the transition to inverted lasso guard requires coordinating grip rete
 
 **From Position**: [[Positions/Lasso Guard]] (Bottom)
 
+**Other side**: [[Transitions/Lasso Guard to Inverted Lasso Guard/Defender|Lasso Guard to Inverted Lasso Guard as the defender]] · **Both sides**: [[Transitions/Lasso Guard to Inverted Lasso Guard|Lasso Guard to Inverted Lasso Guard]]
+
 </section>
 
 

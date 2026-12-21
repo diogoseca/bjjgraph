@@ -186,6 +186,8 @@ The entry rewards patience and timing over force. Rushing the figure-four agains
 
 **From Position**: [[Positions/Butterfly Guard]] (Bottom)
 
+**Other side**: [[Transitions/Butterfly Guard to Williams Guard/Defender|Butterfly Guard to Williams Guard as the defender]] · **Both sides**: [[Transitions/Butterfly Guard to Williams Guard|Butterfly Guard to Williams Guard]]
+
 </section>
 
 

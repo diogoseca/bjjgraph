@@ -139,6 +139,8 @@ The triangle entanglement remains in place while the attacker changes the active
 **Opponent's Starting Position**: [[Positions/Triangle Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Armbar/from Triangle Control/Attacker|Armbar from Triangle Control as the attacker]] · **Both sides**: [[Submissions/Armbar/from Triangle Control|Armbar from Triangle Control]]
+
 </section>
 
 

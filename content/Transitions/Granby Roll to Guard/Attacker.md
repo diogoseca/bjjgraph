@@ -217,6 +217,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **From Position**: [[Positions/Turtle]] (Bottom)
 
+**Other side**: [[Transitions/Granby Roll to Guard/Defender|Granby Roll to Guard as the defender]] · **Both sides**: [[Transitions/Granby Roll to Guard|Granby Roll to Guard]]
+
 </section>
 
 

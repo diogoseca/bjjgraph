@@ -186,6 +186,8 @@ From the extracting player's perspective, Leg Extraction is an active escape seq
 
 **From Position**: [[Positions/Estima Lock Control]] (Bottom)
 
+**Other side**: [[Transitions/Leg Extraction/Defender|Leg Extraction as the defender]] · **Both sides**: [[Transitions/Leg Extraction|Leg Extraction]]
+
 </section>
 
 

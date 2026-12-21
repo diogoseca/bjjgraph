@@ -212,6 +212,8 @@ Defending the Triangle from Open Guard requires early recognition of the setup c
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Triangle Choke/from Open Guard/Attacker|Triangle Choke from Open Guard as the attacker]] · **Both sides**: [[Submissions/Triangle Choke/from Open Guard|Triangle Choke from Open Guard]]
+
 </section>
 
 

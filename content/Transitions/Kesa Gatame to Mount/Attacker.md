@@ -207,6 +207,8 @@ Executing the Kesa Gatame to Mount transition requires precise coordination betw
 
 **From Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
 
+**Other side**: [[Transitions/Kesa Gatame to Mount/Defender|Kesa Gatame to Mount as the defender]] · **Both sides**: [[Transitions/Kesa Gatame to Mount|Kesa Gatame to Mount]]
+
 </section>
 
 

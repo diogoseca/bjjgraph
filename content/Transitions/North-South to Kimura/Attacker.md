@@ -211,6 +211,8 @@ The North-South to Kimura transition is executed from one of BJJ's most dominant
 
 **From Position**: [[Positions/North-South]] (Top)
 
+**Other side**: [[Transitions/North-South to Kimura/Defender|North-South to Kimura as the defender]] · **Both sides**: [[Transitions/North-South to Kimura|North-South to Kimura]]
+
 </section>
 
 

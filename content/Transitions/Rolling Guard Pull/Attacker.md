@@ -188,6 +188,8 @@ The rolling guard pull demands commitment and precise timing. Half-measures resu
 
 **From Position**: [[Positions/Standing Guard]] (Bottom)
 
+**Other side**: [[Transitions/Rolling Guard Pull/Defender|Rolling Guard Pull as the defender]] · **Both sides**: [[Transitions/Rolling Guard Pull|Rolling Guard Pull]]
+
 </section>
 
 

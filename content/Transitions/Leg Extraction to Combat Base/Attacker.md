@@ -186,6 +186,8 @@ Leg Extraction to Combat Base is the essential defensive transition when trapped
 
 **From Position**: [[Positions/Half Guard/Lockdown]] (Top)
 
+**Other side**: [[Transitions/Leg Extraction to Combat Base/Defender|Leg Extraction to Combat Base as the defender]] · **Both sides**: [[Transitions/Leg Extraction to Combat Base|Leg Extraction to Combat Base]]
+
 </section>
 
 

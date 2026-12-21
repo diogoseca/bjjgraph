@@ -192,6 +192,8 @@ Defending against the North-South Choke requires early recognition and immediate
 **Opponent's Starting Position**: [[Positions/North-South]] (Top)
 
 
+**Other side**: [[Submissions/North-South Choke/from North-South/Attacker|North-South Choke from North-South as the attacker]] · **Both sides**: [[Submissions/North-South Choke/from North-South|North-South Choke from North-South]]
+
 </section>
 
 

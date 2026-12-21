@@ -164,6 +164,8 @@ Advanced mounted crucifix controllers bait escape attempts by offering apparent 
 
 **Opponent's Starting Position**: [[Positions/Mount/Mounted Crucifix]] (Bottom)
 
+**Other side**: [[Transitions/Explosive Bridge to Turtle/Attacker|Explosive Bridge to Turtle as the attacker]] · **Both sides**: [[Transitions/Explosive Bridge to Turtle|Explosive Bridge to Turtle]]
+
 </section>
 
 

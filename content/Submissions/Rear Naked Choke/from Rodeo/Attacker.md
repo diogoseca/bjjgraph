@@ -208,6 +208,8 @@ Executing the Rear Naked Choke from Rodeo Ride requires integrating positional c
 **From Position**: [[Positions/Rodeo Ride]] (Top)
 
 
+**Other side**: [[Submissions/Rear Naked Choke/from Rodeo/Defender|Rear Naked Choke from Rodeo as the defender]] · **Both sides**: [[Submissions/Rear Naked Choke/from Rodeo|Rear Naked Choke from Rodeo]]
+
 </section>
 
 

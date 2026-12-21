@@ -186,6 +186,8 @@ Executing the turn into opponent escape from back control requires systematic di
 
 **From Position**: [[Positions/Back Control]] (Bottom)
 
+**Other side**: [[Transitions/Turn into Opponent from Back/Defender|Turn into Opponent from Back as the defender]] · **Both sides**: [[Transitions/Turn into Opponent from Back|Turn into Opponent from Back]]
+
 </section>
 
 

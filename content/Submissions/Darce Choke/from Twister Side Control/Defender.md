@@ -202,6 +202,8 @@ Defending the Darce Choke from Twister Side Control requires early recognition o
 **Opponent's Starting Position**: [[Positions/Twister Control/Twister Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Darce Choke/from Twister Side Control/Attacker|Darce Choke from Twister Side Control as the attacker]] · **Both sides**: [[Submissions/Darce Choke/from Twister Side Control|Darce Choke from Twister Side Control]]
+
 </section>
 
 

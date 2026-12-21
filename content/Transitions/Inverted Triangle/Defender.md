@@ -193,6 +193,8 @@ The defensive hierarchy mirrors standard triangle defense principles but with cr
 
 **Opponent's Starting Position**: [[Positions/Triangle Escape Position]] (Bottom)
 
+**Other side**: [[Transitions/Inverted Triangle/Attacker|Inverted Triangle as the attacker]] · **Both sides**: [[Transitions/Inverted Triangle|Inverted Triangle]]
+
 </section>
 
 

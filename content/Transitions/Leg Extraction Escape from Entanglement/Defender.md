@@ -173,6 +173,8 @@ As the defender (the person maintaining the leg entanglement while the opponent 
 
 **Opponent's Starting Position**: [[Positions/Leg Entanglement]] (Bottom)
 
+**Other side**: [[Transitions/Leg Extraction Escape from Entanglement/Attacker|Leg Extraction Escape from Entanglement as the attacker]] · **Both sides**: [[Transitions/Leg Extraction Escape from Entanglement|Leg Extraction Escape from Entanglement]]
+
 </section>
 
 

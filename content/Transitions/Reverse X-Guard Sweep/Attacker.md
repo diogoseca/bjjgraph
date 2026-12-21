@@ -190,6 +190,8 @@ Success with the Reverse X-Guard Sweep requires understanding the relationship b
 
 **From Position**: [[Positions/X-Guard/Reverse X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Reverse X-Guard Sweep/Defender|Reverse X-Guard Sweep as the defender]] · **Both sides**: [[Transitions/Reverse X-Guard Sweep|Reverse X-Guard Sweep]]
+
 </section>
 
 

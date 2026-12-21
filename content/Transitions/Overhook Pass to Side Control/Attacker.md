@@ -186,6 +186,8 @@ Executing the Overhook Pass to Side Control requires methodical progression thro
 
 **From Position**: [[Positions/Overhook Control]] (Top)
 
+**Other side**: [[Transitions/Overhook Pass to Side Control/Defender|Overhook Pass to Side Control as the defender]] · **Both sides**: [[Transitions/Overhook Pass to Side Control|Overhook Pass to Side Control]]
+
 </section>
 
 

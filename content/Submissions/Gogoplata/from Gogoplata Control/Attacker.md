@@ -222,6 +222,8 @@ While the Gogoplata has a reputation as a low-percentage submission due to its t
 **From Position**: [[Positions/Gogoplata Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Gogoplata/from Gogoplata Control/Defender|Gogoplata from Gogoplata Control as the defender]] · **Both sides**: [[Submissions/Gogoplata/from Gogoplata Control|Gogoplata from Gogoplata Control]]
+
 </section>
 
 

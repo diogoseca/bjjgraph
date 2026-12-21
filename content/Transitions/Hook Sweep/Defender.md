@@ -177,6 +177,8 @@ At the highest level, hook sweep defense transitions from pure survival into off
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard]] (Bottom)
 
+**Other side**: [[Transitions/Hook Sweep/Attacker|Hook Sweep as the attacker]] · **Both sides**: [[Transitions/Hook Sweep|Hook Sweep]]
+
 </section>
 
 

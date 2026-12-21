@@ -207,6 +207,8 @@ As the attacker executing the Roll Forward from Omoplata, you are converting you
 
 **From Position**: [[Positions/Omoplata Control]] (Bottom)
 
+**Other side**: [[Transitions/Roll Forward from Omoplata/Defender|Roll Forward from Omoplata as the defender]] · **Both sides**: [[Transitions/Roll Forward from Omoplata|Roll Forward from Omoplata]]
+
 </section>
 
 

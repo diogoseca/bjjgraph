@@ -160,6 +160,8 @@ From the defender's perspective (the person maintaining ankle lock control), the
 
 **Opponent's Starting Position**: [[Positions/Straight Ankle Lock Control]] (Top)
 
+**Other side**: [[Transitions/Knee Extraction/Attacker|Knee Extraction as the attacker]] · **Both sides**: [[Transitions/Knee Extraction|Knee Extraction]]
+
 </section>
 
 

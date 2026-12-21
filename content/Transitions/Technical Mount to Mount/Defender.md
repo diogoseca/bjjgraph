@@ -170,6 +170,8 @@ The primary defensive strategy involves using the weight shift moment to execute
 
 **Opponent's Starting Position**: [[Positions/Mount/Technical Mount]] (Top)
 
+**Other side**: [[Transitions/Technical Mount to Mount/Attacker|Technical Mount to Mount as the attacker]] · **Both sides**: [[Transitions/Technical Mount to Mount|Technical Mount to Mount]]
+
 </section>
 
 

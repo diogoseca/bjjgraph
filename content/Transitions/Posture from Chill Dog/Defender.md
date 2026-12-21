@@ -189,6 +189,8 @@ If the high control opens, switch to guard retention with an inside shoulder fra
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Chill Dog]] (Top)
 
+**Other side**: [[Transitions/Posture from Chill Dog/Attacker|Posture from Chill Dog as the attacker]] · **Both sides**: [[Transitions/Posture from Chill Dog|Posture from Chill Dog]]
+
 </section>
 
 

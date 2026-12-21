@@ -192,6 +192,8 @@ Executing the Kuzure Kesa Gatame to Mount transition requires coordinating leg c
 
 **From Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
+**Other side**: [[Transitions/Kuzure Kesa Gatame to Mount/Defender|Kuzure Kesa Gatame to Mount as the defender]] · **Both sides**: [[Transitions/Kuzure Kesa Gatame to Mount|Kuzure Kesa Gatame to Mount]]
+
 </section>
 
 

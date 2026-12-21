@@ -156,6 +156,8 @@ Successful Darce Setup defense operates on a timeline: early-phase defense focus
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
 
+**Other side**: [[Transitions/Darce Setup/Attacker|Darce Setup as the attacker]] · **Both sides**: [[Transitions/Darce Setup|Darce Setup]]
+
 </section>
 
 

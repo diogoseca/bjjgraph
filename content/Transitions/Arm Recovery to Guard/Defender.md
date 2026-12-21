@@ -164,6 +164,8 @@ Advanced defense involves reading the escape attempt before it develops and pree
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Arm Recovery to Guard/Attacker|Arm Recovery to Guard as the attacker]] · **Both sides**: [[Transitions/Arm Recovery to Guard|Arm Recovery to Guard]]
+
 </section>
 
 

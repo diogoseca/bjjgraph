@@ -217,6 +217,8 @@ As the attacker executing Rolling to Guard, your objective is to convert the def
 
 **From Position**: [[Positions/Turtle]] (Bottom)
 
+**Other side**: [[Transitions/Rolling to Guard/Defender|Rolling to Guard as the defender]] · **Both sides**: [[Transitions/Rolling to Guard|Rolling to Guard]]
+
 </section>
 
 

@@ -199,6 +199,8 @@ Release the failing high connection and make a short hip escape behind a shoulde
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Chill Dog]] (Top)
 
+**Other side**: [[Transitions/Guard Pass from Chill Dog/Attacker|Guard Pass from Chill Dog as the attacker]] · **Both sides**: [[Transitions/Guard Pass from Chill Dog|Guard Pass from Chill Dog]]
+
 </section>
 
 

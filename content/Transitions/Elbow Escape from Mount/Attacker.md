@@ -217,6 +217,8 @@ Executing the Elbow Escape from Mount requires systematic coordination of framin
 
 **From Position**: [[Positions/Mount]] (Bottom)
 
+**Other side**: [[Transitions/Elbow Escape from Mount/Defender|Elbow Escape from Mount as the defender]] · **Both sides**: [[Transitions/Elbow Escape from Mount|Elbow Escape from Mount]]
+
 </section>
 
 

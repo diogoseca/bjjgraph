@@ -198,6 +198,8 @@ From this perspective, the defender faces the unique challenge of being position
 
 The position demands sophisticated decision-making about when to prioritize survival over positional advancement, how to convert defensive frames into offensive passing opportunities, and how to recognize the optimal moments to execute escape techniques based on the opponent's triangle depth and angle optimization. Unlike bottom perspective escapes that can rely primarily on stacking mechanics, top perspective escapes often require more nuanced posture management and tactical awareness of the opponent's submission chain threats including armbars, omoplatas, and various sweep attempts that can reverse positional hierarchy entirely.
 
+**Other side**: [[Positions/Triangle Escape Position/Bottom|Triangle Escape Position from the bottom]] · **Both sides**: [[Positions/Triangle Escape Position|Triangle Escape Position]]
+
 </section>
 
 

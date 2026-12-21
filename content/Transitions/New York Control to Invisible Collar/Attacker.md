@@ -229,6 +229,8 @@ Keep the existing overhook and knee hug as hip movement brings the reinforcing l
 
 **From Position**: [[Positions/Rubber Guard/New York Control]] (Bottom)
 
+**Other side**: [[Transitions/New York Control to Invisible Collar/Defender|New York Control to Invisible Collar as the defender]] · **Both sides**: [[Transitions/New York Control to Invisible Collar|New York Control to Invisible Collar]]
+
 </section>
 
 

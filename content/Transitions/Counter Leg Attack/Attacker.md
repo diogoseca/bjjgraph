@@ -215,6 +215,8 @@ Strategically, the Counter Leg Attack should be viewed as a last-resort option w
 
 **From Position**: [[Positions/Inside Sankaku]] (Bottom)
 
+**Other side**: [[Transitions/Counter Leg Attack/Defender|Counter Leg Attack as the defender]] · **Both sides**: [[Transitions/Counter Leg Attack|Counter Leg Attack]]
+
 </section>
 
 

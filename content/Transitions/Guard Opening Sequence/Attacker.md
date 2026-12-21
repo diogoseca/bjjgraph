@@ -207,6 +207,8 @@ As the attacker executing the Guard Opening Sequence, your objective is to syste
 
 **From Position**: [[Positions/Closed Guard]] (Top)
 
+**Other side**: [[Transitions/Guard Opening Sequence/Defender|Guard Opening Sequence as the defender]] · **Both sides**: [[Transitions/Guard Opening Sequence|Guard Opening Sequence]]
+
 </section>
 
 

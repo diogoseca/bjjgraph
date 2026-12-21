@@ -162,6 +162,8 @@ The key defensive concept is weight management during transitions. Every time yo
 
 **Opponent's Starting Position**: [[Positions/Gift Wrap]] (Bottom)
 
+**Other side**: [[Transitions/Counter Roll to Top/Attacker|Counter Roll to Top as the attacker]] · **Both sides**: [[Transitions/Counter Roll to Top|Counter Roll to Top]]
+
 </section>
 
 

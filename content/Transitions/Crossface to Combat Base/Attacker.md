@@ -190,6 +190,8 @@ The strategic value of this transition lies in its versatility. Once combat base
 
 **From Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Crossface to Combat Base/Defender|Crossface to Combat Base as the defender]] · **Both sides**: [[Transitions/Crossface to Combat Base|Crossface to Combat Base]]
+
 </section>
 
 

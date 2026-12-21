@@ -171,6 +171,8 @@ This is a facing guard configuration. Unlike the basic Invisible Collar path, it
 
 Two high legs do not make the torso immune to chest pressure. Preserve space with the available inside arm and the supported knees; open the clinch before the passer can fold your shoulders and hips into a neck stack.
 
+**Other side**: [[Positions/Rubber Guard/Crackhead Control/Top|Crackhead Control from the top]] · **Both sides**: [[Positions/Rubber Guard/Crackhead Control|Crackhead Control]]
+
 </section>
 
 

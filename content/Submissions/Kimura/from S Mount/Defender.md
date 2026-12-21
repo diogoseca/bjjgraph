@@ -161,6 +161,8 @@ Defending against the Kimura from S Mount is one of the most challenging defensi
 **Opponent's Starting Position**: [[Positions/Mount/S Mount]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from S Mount/Attacker|Kimura from S Mount as the attacker]] · **Both sides**: [[Submissions/Kimura/from S Mount|Kimura from S Mount]]
+
 </section>
 
 

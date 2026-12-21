@@ -146,6 +146,8 @@ As the defender against the Escape Leg Hook, you are the top player working to m
 
 **Opponent's Starting Position**: [[Positions/Leg Hook]] (Bottom)
 
+**Other side**: [[Transitions/Escape Leg Hook/Attacker|Escape Leg Hook as the attacker]] · **Both sides**: [[Transitions/Escape Leg Hook|Escape Leg Hook]]
+
 </section>
 
 

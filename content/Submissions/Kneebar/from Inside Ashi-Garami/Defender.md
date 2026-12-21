@@ -168,6 +168,8 @@ Defending the kneebar from inside ashi-garami requires early recognition of the 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
 
 
+**Other side**: [[Submissions/Kneebar/from Inside Ashi-Garami/Attacker|Kneebar from Inside Ashi-Garami as the attacker]] · **Both sides**: [[Submissions/Kneebar/from Inside Ashi-Garami|Kneebar from Inside Ashi-Garami]]
+
 </section>
 
 

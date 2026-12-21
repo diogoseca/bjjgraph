@@ -205,6 +205,8 @@ From a game theory perspective, ringworm represents an investment position. The 
 
 **From Position**: [[Positions/Lapel Guard]] (Bottom)
 
+**Other side**: [[Transitions/Ringworm Guard Entry/Defender|Ringworm Guard Entry as the defender]] · **Both sides**: [[Transitions/Ringworm Guard Entry|Ringworm Guard Entry]]
+
 </section>
 
 

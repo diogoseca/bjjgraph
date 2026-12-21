@@ -208,6 +208,8 @@ The Calf Slicer from Truck is a high-level compression submission that targets t
 **From Position**: [[Positions/Twister Control/Truck]] (Top)
 
 
+**Other side**: [[Submissions/Calf Slicer/from Truck/Defender|Calf Slicer from Truck as the defender]] · **Both sides**: [[Submissions/Calf Slicer/from Truck|Calf Slicer from Truck]]
+
 </section>
 
 

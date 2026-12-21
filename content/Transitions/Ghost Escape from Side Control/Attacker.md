@@ -217,6 +217,8 @@ Executing the Ghost Escape from Side Control to open guard requires coordinating
 
 **From Position**: [[Positions/Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Ghost Escape from Side Control/Defender|Ghost Escape from Side Control as the defender]] · **Both sides**: [[Transitions/Ghost Escape from Side Control|Ghost Escape from Side Control]]
+
 </section>
 
 

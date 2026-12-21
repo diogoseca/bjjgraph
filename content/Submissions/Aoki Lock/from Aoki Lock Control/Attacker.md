@@ -240,6 +240,8 @@ Treat a switch to another leg lock as a new submission entry: release the Aoki r
 **From Position**: [[Positions/Aoki Lock Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Aoki Lock/from Aoki Lock Control/Defender|Aoki Lock from Aoki Lock Control as the defender]] · **Both sides**: [[Submissions/Aoki Lock/from Aoki Lock Control|Aoki Lock from Aoki Lock Control]]
+
 </section>
 
 

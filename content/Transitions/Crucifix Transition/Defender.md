@@ -164,6 +164,8 @@ If the crucifix entry progresses past the initial capture, your defensive priori
 
 **Opponent's Starting Position**: [[Positions/Back Control/Standing Back Control]] (Top)
 
+**Other side**: [[Transitions/Crucifix Transition/Attacker|Crucifix Transition as the attacker]] · **Both sides**: [[Transitions/Crucifix Transition|Crucifix Transition]]
+
 </section>
 
 

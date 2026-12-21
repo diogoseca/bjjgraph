@@ -204,6 +204,8 @@ Defending the paper cutter choke from kuzure kesa-gatame requires recognizing th
 **Opponent's Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/Paper Cutter Choke/from Kuzure Kesa Gatame/Attacker|Paper Cutter Choke from Kuzure Kesa Gatame as the attacker]] · **Both sides**: [[Submissions/Paper Cutter Choke/from Kuzure Kesa Gatame|Paper Cutter Choke from Kuzure Kesa Gatame]]
+
 </section>
 
 

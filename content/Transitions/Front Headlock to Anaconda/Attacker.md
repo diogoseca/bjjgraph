@@ -211,6 +211,8 @@ This transition has become a staple in modern no-gi grappling and MMA, where the
 
 **From Position**: [[Positions/Front Headlock]] (Top)
 
+**Other side**: [[Transitions/Front Headlock to Anaconda/Defender|Front Headlock to Anaconda as the defender]] · **Both sides**: [[Transitions/Front Headlock to Anaconda|Front Headlock to Anaconda]]
+
 </section>
 
 

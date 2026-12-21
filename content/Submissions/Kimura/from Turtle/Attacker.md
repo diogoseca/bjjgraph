@@ -238,6 +238,8 @@ The Kimura from Turtle is a powerful shoulder lock submission that capitalizes o
 **From Position**: [[Positions/Turtle]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Turtle/Defender|Kimura from Turtle as the defender]] · **Both sides**: [[Submissions/Kimura/from Turtle|Kimura from Turtle]]
+
 </section>
 
 

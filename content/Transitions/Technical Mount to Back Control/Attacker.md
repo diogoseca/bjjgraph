@@ -223,6 +223,8 @@ From the attacker's perspective, the Technical Mount to Back Control transition 
 
 **From Position**: [[Positions/Mount/Technical Mount]] (Top)
 
+**Other side**: [[Transitions/Technical Mount to Back Control/Defender|Technical Mount to Back Control as the defender]] · **Both sides**: [[Transitions/Technical Mount to Back Control|Technical Mount to Back Control]]
+
 </section>
 
 

@@ -162,6 +162,8 @@ The critical defensive window occurs during the setup phase before the bottom pl
 
 **Opponent's Starting Position**: [[Positions/Inverted Guard]] (Bottom)
 
+**Other side**: [[Transitions/Inverted Guard Elevation Sweep/Attacker|Inverted Guard Elevation Sweep as the attacker]] · **Both sides**: [[Transitions/Inverted Guard Elevation Sweep|Inverted Guard Elevation Sweep]]
+
 </section>
 
 

@@ -209,6 +209,8 @@ The technique requires reading the opponent's response at the half guard checkpo
 
 **From Position**: [[Positions/Mount]] (Bottom)
 
+**Other side**: [[Transitions/Mount Escape to Half Guard Back Take/Defender|Mount Escape to Half Guard Back Take as the defender]] · **Both sides**: [[Transitions/Mount Escape to Half Guard Back Take|Mount Escape to Half Guard Back Take]]
+
 </section>
 
 

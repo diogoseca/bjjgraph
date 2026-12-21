@@ -207,6 +207,8 @@ From the attacker's perspective, the pressure pass from Shin-to-Shin Guard requi
 
 **From Position**: [[Positions/Shin-to-Shin Guard]] (Top)
 
+**Other side**: [[Transitions/Pressure from Shin-to-Shin/Defender|Pressure from Shin-to-Shin as the defender]] · **Both sides**: [[Transitions/Pressure from Shin-to-Shin|Pressure from Shin-to-Shin]]
+
 </section>
 
 

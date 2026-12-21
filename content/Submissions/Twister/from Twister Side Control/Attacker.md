@@ -208,6 +208,8 @@ Attacking with the Twister from Twister Side Control requires methodical control
 **From Position**: [[Positions/Twister Control/Twister Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Twister/from Twister Side Control/Defender|Twister from Twister Side Control as the defender]] · **Both sides**: [[Submissions/Twister/from Twister Side Control|Twister from Twister Side Control]]
+
 </section>
 
 

@@ -189,6 +189,8 @@ Even when the throw is partially completed, defensive options remain available. 
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Sumi Gaeshi/Attacker|Sumi Gaeshi as the attacker]] · **Both sides**: [[Transitions/Sumi Gaeshi|Sumi Gaeshi]]
+
 </section>
 
 

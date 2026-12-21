@@ -194,6 +194,8 @@ Defending the Von Flue Choke requires understanding a fundamental paradox: the t
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Von Flue Choke/from Side Control/Attacker|Von Flue Choke from Side Control as the attacker]] · **Both sides**: [[Submissions/Von Flue Choke/from Side Control|Von Flue Choke from Side Control]]
+
 </section>
 
 

@@ -160,6 +160,8 @@ As the defender against the Overhook to Closed Guard transition, you are the top
 
 **Opponent's Starting Position**: [[Positions/Overhook Guard]] (Bottom)
 
+**Other side**: [[Transitions/Overhook to Closed Guard/Attacker|Overhook to Closed Guard as the attacker]] · **Both sides**: [[Transitions/Overhook to Closed Guard|Overhook to Closed Guard]]
+
 </section>
 
 

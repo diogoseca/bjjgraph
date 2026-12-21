@@ -152,6 +152,8 @@ As the top player in Reverse Half Guard, your opponent's escape attempt represen
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Reverse Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Escape Reverse Half Guard/Attacker|Escape Reverse Half Guard as the attacker]] · **Both sides**: [[Transitions/Escape Reverse Half Guard|Escape Reverse Half Guard]]
+
 </section>
 
 

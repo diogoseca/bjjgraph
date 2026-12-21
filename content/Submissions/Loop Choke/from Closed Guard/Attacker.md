@@ -228,6 +228,8 @@ The Loop Choke from Closed Guard is a deceptive and highly effective blood choke
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Loop Choke/from Closed Guard/Defender|Loop Choke from Closed Guard as the defender]] · **Both sides**: [[Submissions/Loop Choke/from Closed Guard|Loop Choke from Closed Guard]]
+
 </section>
 
 

@@ -208,6 +208,8 @@ Executing the calf slicer from twister side control leverages the position's inh
 **From Position**: [[Positions/Twister Control/Twister Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Calf Slicer/from Twister Side Control/Defender|Calf Slicer from Twister Side Control as the defender]] · **Both sides**: [[Submissions/Calf Slicer/from Twister Side Control|Calf Slicer from Twister Side Control]]
+
 </section>
 
 

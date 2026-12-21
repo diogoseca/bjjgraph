@@ -176,6 +176,8 @@ Defending the toe hold from leg entanglement begins with early recognition of th
 **Opponent's Starting Position**: [[Positions/Leg Entanglement]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from Leg Entanglement/Attacker|Toe Hold from Leg Entanglement as the attacker]] · **Both sides**: [[Submissions/Toe Hold/from Leg Entanglement|Toe Hold from Leg Entanglement]]
+
 </section>
 
 

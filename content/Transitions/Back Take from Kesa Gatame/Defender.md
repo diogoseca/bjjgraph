@@ -152,6 +152,8 @@ As the top player in Kesa Gatame, defending against the back take is a fundament
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Back Take from Kesa Gatame/Attacker|Back Take from Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Back Take from Kesa Gatame|Back Take from Kesa Gatame]]
+
 </section>
 
 

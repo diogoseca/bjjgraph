@@ -160,6 +160,8 @@ As the top player facing an opponent attempting to establish De La Riva guard fr
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Open Guard to De La Riva/Attacker|Open Guard to De La Riva as the attacker]] · **Both sides**: [[Transitions/Open Guard to De La Riva|Open Guard to De La Riva]]
+
 </section>
 
 

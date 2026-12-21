@@ -161,6 +161,8 @@ Defending the Short Choke from Cross Body requires immediate recognition of the 
 **Opponent's Starting Position**: [[Positions/Cross Body Ride]] (Top)
 
 
+**Other side**: [[Submissions/Short Choke/from Cross Body/Attacker|Short Choke from Cross Body as the attacker]] · **Both sides**: [[Submissions/Short Choke/from Cross Body|Short Choke from Cross Body]]
+
 </section>
 
 

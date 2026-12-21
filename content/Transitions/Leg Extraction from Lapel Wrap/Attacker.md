@@ -211,6 +211,8 @@ Strategically, this extraction must be completed before attempting any guard pas
 
 **From Position**: [[Positions/Ringworm Guard]] (Top)
 
+**Other side**: [[Transitions/Leg Extraction from Lapel Wrap/Defender|Leg Extraction from Lapel Wrap as the defender]] · **Both sides**: [[Transitions/Leg Extraction from Lapel Wrap|Leg Extraction from Lapel Wrap]]
+
 </section>
 
 

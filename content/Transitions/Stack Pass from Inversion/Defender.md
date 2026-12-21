@@ -158,6 +158,8 @@ Strategically, the best defense integrates into your overall inverted guard game
 
 **Opponent's Starting Position**: [[Positions/Inverted Guard]] (Top)
 
+**Other side**: [[Transitions/Stack Pass from Inversion/Attacker|Stack Pass from Inversion as the attacker]] · **Both sides**: [[Transitions/Stack Pass from Inversion|Stack Pass from Inversion]]
+
 </section>
 
 

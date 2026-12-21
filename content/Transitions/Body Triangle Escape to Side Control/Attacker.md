@@ -186,6 +186,8 @@ As the attacker executing this escape, you are trapped in your opponent's body t
 
 **From Position**: [[Positions/Back Control/Body Triangle]] (Bottom)
 
+**Other side**: [[Transitions/Body Triangle Escape to Side Control/Defender|Body Triangle Escape to Side Control as the defender]] · **Both sides**: [[Transitions/Body Triangle Escape to Side Control|Body Triangle Escape to Side Control]]
+
 </section>
 
 

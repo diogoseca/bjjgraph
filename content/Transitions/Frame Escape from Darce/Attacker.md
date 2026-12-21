@@ -186,6 +186,8 @@ The Frame Escape from Darce represents the primary systematic response when caug
 
 **From Position**: [[Positions/Darce Control]] (Bottom)
 
+**Other side**: [[Transitions/Frame Escape from Darce/Defender|Frame Escape from Darce as the defender]] · **Both sides**: [[Transitions/Frame Escape from Darce|Frame Escape from Darce]]
+
 </section>
 
 

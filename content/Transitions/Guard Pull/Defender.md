@@ -173,6 +173,8 @@ Defending the guard pull requires reading your opponent's grip intentions, recog
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Guard Pull/Attacker|Guard Pull as the attacker]] · **Both sides**: [[Transitions/Guard Pull|Guard Pull]]
+
 </section>
 
 

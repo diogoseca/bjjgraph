@@ -229,6 +229,8 @@ The two-leg clinch preserves posture control while you select a real submission 
 
 **From Position**: [[Positions/Rubber Guard]] (Bottom)
 
+**Other side**: [[Transitions/Crackhead Control Entry/Defender|Crackhead Control Entry as the defender]] · **Both sides**: [[Transitions/Crackhead Control Entry|Crackhead Control Entry]]
+
 </section>
 
 

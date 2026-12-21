@@ -175,6 +175,8 @@ The defensive approach centers on two strategies depending on timing: prevention
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Meathook]] (Bottom)
 
+**Other side**: [[Transitions/Baratoplata Setup/Attacker|Baratoplata Setup as the attacker]] · **Both sides**: [[Transitions/Baratoplata Setup|Baratoplata Setup]]
+
 </section>
 
 

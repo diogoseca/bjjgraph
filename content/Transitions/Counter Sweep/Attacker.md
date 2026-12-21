@@ -207,6 +207,8 @@ Counter sweeping from the attacker's perspective means you are the top player ne
 
 **From Position**: [[Positions/Open Guard]] (Top)
 
+**Other side**: [[Transitions/Counter Sweep/Defender|Counter Sweep as the defender]] · **Both sides**: [[Transitions/Counter Sweep|Counter Sweep]]
+
 </section>
 
 

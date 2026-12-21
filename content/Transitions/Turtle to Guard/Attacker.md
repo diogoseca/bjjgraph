@@ -201,6 +201,8 @@ The Turtle to Guard recovery is executed by the bottom player who is attempting 
 
 **From Position**: [[Positions/Turtle]] (Bottom)
 
+**Other side**: [[Transitions/Turtle to Guard/Defender|Turtle to Guard as the defender]] · **Both sides**: [[Transitions/Turtle to Guard|Turtle to Guard]]
+
 </section>
 
 

@@ -182,6 +182,8 @@ From this position, the top player must balance between defending the Electric C
 
 The Electric Chair Top position is particularly common in 10th Planet Jiu-Jitsu competition and no-gi grappling where the lockdown system is heavily utilized. Understanding this position is essential for any practitioner facing lockdown-based half guard players, as improper defense can lead to quick submissions or sweeps. The position demands both technical precision in escape mechanics and strategic patience in timing your counters against an opponent attempting to create the dilemma that defines the lockdown system.
 
+**Other side**: [[Positions/Half Guard/Electric Chair/Bottom|Electric Chair from the bottom]] · **Both sides**: [[Positions/Half Guard/Electric Chair|Electric Chair]]
+
 </section>
 
 
@@ -258,22 +260,22 @@ The Electric Chair Top position is particularly common in 10th Planet Jiu-Jitsu 
 <p class="section-subtitle">What should you do from Electric Chair (Top)?</p>
 
 **If opponent has strong lockdown with underhook and is attempting Electric Chair submission:**
-- Execute **[[Limp Leg Defense/Attacker|Limp Leg Defense]]** → [[Positions/Half Guard/Electric Chair]] (Probability: 70%)
-- Execute **[[Pressure Forward and Crossface/Attacker|Pressure Forward and Crossface]]** → [[Positions/Half Guard/Electric Chair]] (Probability: 60%)
+- Execute **Limp Leg Defense** → [[Positions/Half Guard/Electric Chair]] (Probability: 70%)
+- Execute **Pressure Forward and Crossface** → [[Positions/Half Guard/Electric Chair]] (Probability: 60%)
 
 
 **If opponent releases lockdown pressure to attempt sweep or transition:**
-- Execute **[[Immediate Leg Extraction/Attacker|Immediate Leg Extraction]]** → [[Positions/Half Guard]] (Probability: 65%)
+- Execute **Immediate Leg Extraction** → [[Positions/Half Guard]] (Probability: 65%)
 - Execute **[[Transitions/Knee Slice Pass/Attacker|Knee Slice Pass]]** → [[Positions/Side Control]] (Probability: 55%)
 
 
 **If opponent attempts Old School sweep by rolling backwards:**
-- Execute **[[Whizzer Counter/Attacker|Whizzer Counter]]** → [[Positions/Side Control]] (Probability: 60%)
-- Execute **[[Base Out and Sprawl/Attacker|Base Out and Sprawl]]** → [[Positions/Turtle]] (Probability: 50%)
+- Execute **Whizzer Counter** → [[Positions/Side Control]] (Probability: 60%)
+- Execute **Base Out and Sprawl** → [[Positions/Turtle]] (Probability: 50%)
 
 
 **If opponent exposes back while attempting lockdown attacks:**
-- Execute **[[Backstep to Back Take/Attacker|Backstep to Back Take]]** → [[Positions/Back Control]] (Probability: 55%)
+- Execute **Backstep to Back Take** → [[Positions/Back Control]] (Probability: 55%)
 - Execute **[[Transitions/Truck Entry/Attacker|Truck Entry]]** → [[Positions/Twister Control/Truck]] (Probability: 45%)
 
 

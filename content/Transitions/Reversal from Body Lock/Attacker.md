@@ -186,6 +186,8 @@ As the attacker executing the Reversal from Body Lock, your objective is to syst
 
 **From Position**: [[Positions/Body Lock]] (Bottom)
 
+**Other side**: [[Transitions/Reversal from Body Lock/Defender|Reversal from Body Lock as the defender]] · **Both sides**: [[Transitions/Reversal from Body Lock|Reversal from Body Lock]]
+
 </section>
 
 

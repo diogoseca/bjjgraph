@@ -201,6 +201,8 @@ The Leg Drag Pass is one of the most fundamental and high-percentage guard passi
 
 **From Position**: [[Positions/Open Guard]] (Top)
 
+**Other side**: [[Transitions/Leg Drag Pass/Defender|Leg Drag Pass as the defender]] · **Both sides**: [[Transitions/Leg Drag Pass|Leg Drag Pass]]
+
 </section>
 
 

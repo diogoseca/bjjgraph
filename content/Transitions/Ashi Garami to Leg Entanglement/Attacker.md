@@ -207,6 +207,8 @@ As the attacker executing this transition, you are the top player caught in your
 
 **From Position**: [[Positions/Ashi Garami]] (Top)
 
+**Other side**: [[Transitions/Ashi Garami to Leg Entanglement/Defender|Ashi Garami to Leg Entanglement as the defender]] · **Both sides**: [[Transitions/Ashi Garami to Leg Entanglement|Ashi Garami to Leg Entanglement]]
+
 </section>
 
 

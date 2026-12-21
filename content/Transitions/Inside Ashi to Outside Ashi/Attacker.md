@@ -213,6 +213,8 @@ As the attacker executing this transition, you are reconfiguring your leg entang
 
 **From Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Inside Ashi to Outside Ashi/Defender|Inside Ashi to Outside Ashi as the defender]] · **Both sides**: [[Transitions/Inside Ashi to Outside Ashi|Inside Ashi to Outside Ashi]]
+
 </section>
 
 

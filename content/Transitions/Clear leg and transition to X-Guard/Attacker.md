@@ -184,6 +184,8 @@ Strategically, this transition exemplifies modern leg lock defense philosophy: n
 
 **From Position**: [[Positions/Leg Knot]] (Bottom)
 
+**Other side**: [[Transitions/Clear leg and transition to X-Guard/Defender|Clear leg and transition to X-Guard as the defender]] · **Both sides**: [[Transitions/Clear leg and transition to X-Guard|Clear leg and transition to X-Guard]]
+
 </section>
 
 

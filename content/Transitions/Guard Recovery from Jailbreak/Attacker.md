@@ -186,6 +186,8 @@ As the bottom player in a failed Jailbreak position, you are in a compromised st
 
 **From Position**: [[Positions/Jailbreak]] (Bottom)
 
+**Other side**: [[Transitions/Guard Recovery from Jailbreak/Defender|Guard Recovery from Jailbreak as the defender]] · **Both sides**: [[Transitions/Guard Recovery from Jailbreak|Guard Recovery from Jailbreak]]
+
 </section>
 
 

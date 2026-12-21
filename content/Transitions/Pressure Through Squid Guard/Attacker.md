@@ -186,6 +186,8 @@ The attacker in Pressure Through Squid Guard is the top player who employs susta
 
 **From Position**: [[Positions/Squid Guard]] (Top)
 
+**Other side**: [[Transitions/Pressure Through Squid Guard/Defender|Pressure Through Squid Guard as the defender]] · **Both sides**: [[Transitions/Pressure Through Squid Guard|Pressure Through Squid Guard]]
+
 </section>
 
 

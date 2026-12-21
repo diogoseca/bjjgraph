@@ -218,6 +218,8 @@ Attacking with the kneebar from straight ankle lock control requires reading def
 **From Position**: [[Positions/Straight Ankle Lock Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Kneebar/from Straight Ankle Lock Control/Defender|Kneebar from Straight Ankle Lock Control as the defender]] · **Both sides**: [[Submissions/Kneebar/from Straight Ankle Lock Control|Kneebar from Straight Ankle Lock Control]]
+
 </section>
 
 

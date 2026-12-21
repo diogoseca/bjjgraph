@@ -198,6 +198,8 @@ Control comes from this leg configuration and the restriction on their rotation.
 
 Top is the role label for the controlling side here. It does not describe a torso pin. A back take becomes a separate option only after you deliberately change the leg configuration and establish upper-body control.
 
+**Other side**: [[Positions/Ashi Garami/Backside 50-50/Bottom|Backside 50-50 from the bottom]] · **Both sides**: [[Positions/Ashi Garami/Backside 50-50|Backside 50-50]]
+
 </section>
 
 
@@ -283,9 +285,9 @@ Top is the role label for the controlling side here. It does not describe a tors
 <p class="section-subtitle">What should you do from Backside 50-50 (Top)?</p>
 
 **If opponent is primarily defending their back and creating frames to prevent you from walking up their body:**
-- Execute **[[Submissions/Heel Hook/Attacker|Heel Hook]]** → [[game-over]] (Probability: 50%)
-- Execute **[[Submissions/Outside Heel Hook/Attacker|Outside Heel Hook]]** → [[game-over]] (Probability: 45%)
-- Execute **[[Submissions/Toe Hold/Attacker|Toe Hold]]** → [[game-over]] (Probability: 40%)
+- Execute **[[Submissions/Heel Hook|Heel Hook]]** → [[game-over]] (Probability: 50%)
+- Execute **[[Submissions/Outside Heel Hook|Outside Heel Hook]]** → [[game-over]] (Probability: 45%)
+- Execute **[[Submissions/Toe Hold|Toe Hold]]** → [[game-over]] (Probability: 40%)
 
 
 **If opponent is primarily defending leg attacks with good positioning and control of your legs:**
@@ -297,7 +299,7 @@ Top is the role label for the controlling side here. It does not describe a tors
 **If opponent attempts to sweep by inverting or creating angles with their hips:**
 - Execute **[[Transitions/Back Take from 50-50/Attacker|Back Take from 50-50]]** → [[Positions/Back Control]] (Probability: 60%)
 - Execute **[[Transitions/Saddle Entry from Top/Attacker|Saddle Entry from Top]]** → [[Positions/Ashi Garami/Saddle]] (Probability: 55%)
-- Execute **[[Submissions/Heel Hook/Attacker|Heel Hook]]** → [[game-over]] (Probability: 45%)
+- Execute **[[Submissions/Heel Hook|Heel Hook]]** → [[game-over]] (Probability: 45%)
 
 
 **If opponent exposes their near leg by straightening or extending it during escape attempts:**
@@ -307,7 +309,7 @@ Top is the role label for the controlling side here. It does not describe a tors
 
 **If opponent commits to turtle position to defend both back and legs simultaneously:**
 - Execute **[[Transitions/Back Take from 50-50/Attacker|Back Take from 50-50]]** → [[Positions/Back Control]] (Probability: 70%)
-- Execute **[[Submissions/Calf Slicer/Attacker|Calf Slicer]]** → [[game-over]] (Probability: 50%)
+- Execute **[[Submissions/Calf Slicer|Calf Slicer]]** → [[game-over]] (Probability: 50%)
 
 
 

@@ -192,6 +192,8 @@ From the attacker's perspective—you are the trapped player executing the escap
 
 **From Position**: [[Positions/Ashi Garami/Saddle]] (Bottom)
 
+**Other side**: [[Transitions/Boot Scoot Escape from Saddle/Defender|Boot Scoot Escape from Saddle as the defender]] · **Both sides**: [[Transitions/Boot Scoot Escape from Saddle|Boot Scoot Escape from Saddle]]
+
 </section>
 
 

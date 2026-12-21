@@ -152,6 +152,8 @@ When facing the Standing Switch Defense, you are the practitioner attempting to 
 
 **Opponent's Starting Position**: [[Positions/Standing Rear Clinch]] (Top)
 
+**Other side**: [[Transitions/Standing Switch Defense/Attacker|Standing Switch Defense as the attacker]] · **Both sides**: [[Transitions/Standing Switch Defense|Standing Switch Defense]]
+
 </section>
 
 

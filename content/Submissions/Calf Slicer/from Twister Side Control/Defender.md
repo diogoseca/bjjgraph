@@ -176,6 +176,8 @@ Defending the calf slicer from twister side control requires early recognition a
 **Opponent's Starting Position**: [[Positions/Twister Control/Twister Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Calf Slicer/from Twister Side Control/Attacker|Calf Slicer from Twister Side Control as the attacker]] · **Both sides**: [[Submissions/Calf Slicer/from Twister Side Control|Calf Slicer from Twister Side Control]]
+
 </section>
 
 

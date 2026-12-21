@@ -152,6 +152,8 @@ The Lapel Strip from Worm Guard Defender represents the worm guard bottom player
 
 **Opponent's Starting Position**: [[Positions/Worm Guard]] (Top)
 
+**Other side**: [[Transitions/Lapel Strip from Worm Guard/Attacker|Lapel Strip from Worm Guard as the attacker]] · **Both sides**: [[Transitions/Lapel Strip from Worm Guard|Lapel Strip from Worm Guard]]
+
 </section>
 
 

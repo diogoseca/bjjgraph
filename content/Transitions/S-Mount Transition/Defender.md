@@ -189,6 +189,8 @@ Defending the S-Mount Transition requires recognizing the technique during its e
 
 **Opponent's Starting Position**: [[Positions/Mount/Modified Mount]] (Top)
 
+**Other side**: [[Transitions/S-Mount Transition/Attacker|S-Mount Transition as the attacker]] · **Both sides**: [[Transitions/S-Mount Transition|S-Mount Transition]]
+
 </section>
 
 

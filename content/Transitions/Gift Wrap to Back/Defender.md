@@ -185,6 +185,8 @@ Defensive strategy centers on three priorities: preventing your arm from crossin
 
 **Opponent's Starting Position**: [[Positions/Mount/S Mount]] (Top)
 
+**Other side**: [[Transitions/Gift Wrap to Back/Attacker|Gift Wrap to Back as the attacker]] · **Both sides**: [[Transitions/Gift Wrap to Back|Gift Wrap to Back]]
+
 </section>
 
 

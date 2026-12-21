@@ -192,6 +192,8 @@ Defending the Darce Choke from Overhook Control demands early recognition of the
 **Opponent's Starting Position**: [[Positions/Overhook Control]] (Top)
 
 
+**Other side**: [[Submissions/Darce Choke/from Overhook Control/Attacker|Darce Choke from Overhook Control as the attacker]] · **Both sides**: [[Submissions/Darce Choke/from Overhook Control|Darce Choke from Overhook Control]]
+
 </section>
 
 

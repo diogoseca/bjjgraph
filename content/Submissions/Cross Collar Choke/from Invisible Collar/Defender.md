@@ -200,6 +200,8 @@ Protect the neck by addressing the first deep grip and keeping an inside frame b
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Invisible Collar]] (Bottom)
 
 
+**Other side**: [[Submissions/Cross Collar Choke/from Invisible Collar/Attacker|Cross Collar Choke from Invisible Collar as the attacker]] · **Both sides**: [[Submissions/Cross Collar Choke/from Invisible Collar|Cross Collar Choke from Invisible Collar]]
+
 </section>
 
 

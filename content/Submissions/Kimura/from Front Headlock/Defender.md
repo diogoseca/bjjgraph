@@ -182,6 +182,8 @@ Defending the Kimura from front headlock requires recognizing the moment your op
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Front Headlock/Attacker|Kimura from Front Headlock as the attacker]] · **Both sides**: [[Submissions/Kimura/from Front Headlock|Kimura from Front Headlock]]
+
 </section>
 
 

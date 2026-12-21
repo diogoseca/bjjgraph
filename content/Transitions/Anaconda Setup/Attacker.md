@@ -211,6 +211,8 @@ This technique exemplifies the modern front headlock system's emphasis on contro
 
 **From Position**: [[Positions/Front Headlock]] (Top)
 
+**Other side**: [[Transitions/Anaconda Setup/Defender|Anaconda Setup as the defender]] · **Both sides**: [[Transitions/Anaconda Setup|Anaconda Setup]]
+
 </section>
 
 

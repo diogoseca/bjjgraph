@@ -156,6 +156,8 @@ The critical defensive decision point is the leg extraction. If you feel the opp
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Bottom)
 
+**Other side**: [[Transitions/Mount Escape to Half Guard Back Take/Attacker|Mount Escape to Half Guard Back Take as the attacker]] · **Both sides**: [[Transitions/Mount Escape to Half Guard Back Take|Mount Escape to Half Guard Back Take]]
+
 </section>
 
 

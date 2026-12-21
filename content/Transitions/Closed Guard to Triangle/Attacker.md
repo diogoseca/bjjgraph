@@ -211,6 +211,8 @@ The transition from Closed Guard to Triangle represents one of the most fundamen
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Closed Guard to Triangle/Defender|Closed Guard to Triangle as the defender]] · **Both sides**: [[Transitions/Closed Guard to Triangle|Closed Guard to Triangle]]
+
 </section>
 
 

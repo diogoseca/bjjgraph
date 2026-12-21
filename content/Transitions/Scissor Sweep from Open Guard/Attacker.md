@@ -207,6 +207,8 @@ Executing the Scissor Sweep from Open Guard requires precise coordination betwee
 
 **From Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Scissor Sweep from Open Guard/Defender|Scissor Sweep from Open Guard as the defender]] · **Both sides**: [[Transitions/Scissor Sweep from Open Guard|Scissor Sweep from Open Guard]]
+
 </section>
 
 

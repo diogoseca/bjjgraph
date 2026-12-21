@@ -211,6 +211,8 @@ The Guillotine from Turtle is a high-percentage submission setup that capitalize
 
 **From Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Guillotine from Turtle/Defender|Guillotine from Turtle as the defender]] · **Both sides**: [[Transitions/Guillotine from Turtle|Guillotine from Turtle]]
+
 </section>
 
 

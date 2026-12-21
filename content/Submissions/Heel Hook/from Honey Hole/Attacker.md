@@ -228,6 +228,8 @@ The heel hook from Honey Hole is the premier finishing technique in modern leg l
 **From Position**: [[Positions/Ashi Garami/Honey Hole]] (Top)
 
 
+**Other side**: [[Submissions/Heel Hook/from Honey Hole/Defender|Heel Hook from Honey Hole as the defender]] · **Both sides**: [[Submissions/Heel Hook/from Honey Hole|Heel Hook from Honey Hole]]
+
 </section>
 
 

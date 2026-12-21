@@ -203,6 +203,8 @@ The attacker must read the defender's reactions in real time and adjust between 
 
 **From Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Turtle to Back Take/Defender|Turtle to Back Take as the defender]] · **Both sides**: [[Transitions/Turtle to Back Take|Turtle to Back Take]]
+
 </section>
 
 

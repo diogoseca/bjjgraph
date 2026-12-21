@@ -180,6 +180,8 @@ The S-Mount Transition represents a critical positional advancement from Modifie
 
 **From Position**: [[Positions/Mount/Modified Mount]] (Top)
 
+**Other side**: [[Transitions/S-Mount Transition/Defender|S-Mount Transition as the defender]] · **Both sides**: [[Transitions/S-Mount Transition|S-Mount Transition]]
+
 </section>
 
 

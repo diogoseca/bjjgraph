@@ -211,6 +211,8 @@ Mastery of the double leg finish is essential for any grappler's takedown game, 
 
 **From Position**: [[Positions/Clinch]] (Top)
 
+**Other side**: [[Transitions/Double Leg Finish/Defender|Double Leg Finish as the defender]] · **Both sides**: [[Transitions/Double Leg Finish|Double Leg Finish]]
+
 </section>
 
 

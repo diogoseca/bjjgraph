@@ -152,6 +152,8 @@ From the defender's (top player's) perspective, the Mission Control entry repres
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard]] (Bottom)
 
+**Other side**: [[Transitions/Mission Control Entry from Rubber Guard/Attacker|Mission Control Entry from Rubber Guard as the attacker]] · **Both sides**: [[Transitions/Mission Control Entry from Rubber Guard|Mission Control Entry from Rubber Guard]]
+
 </section>
 
 

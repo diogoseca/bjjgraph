@@ -204,6 +204,8 @@ The most critical window for successful defense is before the choking arm crosse
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
 
 
+**Other side**: [[Submissions/Rear Naked Choke/from Back Control/Attacker|Rear Naked Choke from Back Control as the attacker]] · **Both sides**: [[Submissions/Rear Naked Choke/from Back Control|Rear Naked Choke from Back Control]]
+
 </section>
 
 

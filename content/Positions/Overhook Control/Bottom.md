@@ -190,6 +190,8 @@ From bottom position, the overhook creates direct pathways to high-percentage sw
 
 Modern guard players have integrated overhook control into systematic approaches where the position serves as a central hub connecting multiple attacking sequences. The decision tree from bottom overhook parallels top position applications but with guard-specific contexts: when opponent postures back, pursue arm drags or triangle entries; when they drive forward, transition to front headlock or guillotine controls; when they try to circle away, follow with sweeping motions or back exposure. This systematic approach transforms the bottom overhook from a simple defensive grip into a comprehensive guard retention and attacking platform that works across multiple guard variations and skill levels.
 
+**Other side**: [[Positions/Overhook Control/Top|Overhook Control from the top]] · **Both sides**: [[Positions/Overhook Control|Overhook Control]]
+
 </section>
 
 

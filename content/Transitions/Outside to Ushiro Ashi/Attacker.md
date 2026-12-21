@@ -186,6 +186,8 @@ The Outside to Ushiro Ashi transition from the attacker's perspective centers on
 
 **From Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Outside to Ushiro Ashi/Defender|Outside to Ushiro Ashi as the defender]] · **Both sides**: [[Transitions/Outside to Ushiro Ashi|Outside to Ushiro Ashi]]
+
 </section>
 
 

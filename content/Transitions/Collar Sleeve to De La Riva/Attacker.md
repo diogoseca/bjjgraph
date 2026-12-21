@@ -207,6 +207,8 @@ As the attacker executing this transition, your objective is to smoothly convert
 
 **From Position**: [[Positions/Collar Sleeve Guard]] (Bottom)
 
+**Other side**: [[Transitions/Collar Sleeve to De La Riva/Defender|Collar Sleeve to De La Riva as the defender]] · **Both sides**: [[Transitions/Collar Sleeve to De La Riva|Collar Sleeve to De La Riva]]
+
 </section>
 
 

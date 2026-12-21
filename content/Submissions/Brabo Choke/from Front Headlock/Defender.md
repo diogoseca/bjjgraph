@@ -182,6 +182,8 @@ Defending the Brabo Choke requires early recognition and immediate action, as th
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
 
 
+**Other side**: [[Submissions/Brabo Choke/from Front Headlock/Attacker|Brabo Choke from Front Headlock as the attacker]] · **Both sides**: [[Submissions/Brabo Choke/from Front Headlock|Brabo Choke from Front Headlock]]
+
 </section>
 
 

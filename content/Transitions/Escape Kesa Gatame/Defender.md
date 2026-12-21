@@ -173,6 +173,8 @@ As the defender maintaining scarf hold against escape attempts, your primary obj
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Escape Kesa Gatame/Attacker|Escape Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Escape Kesa Gatame|Escape Kesa Gatame]]
+
 </section>
 
 

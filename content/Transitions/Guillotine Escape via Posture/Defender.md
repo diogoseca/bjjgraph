@@ -167,6 +167,8 @@ As the guillotine holder defending against a posture escape attempt, your object
 
 **Opponent's Starting Position**: [[Positions/Guillotine Control]] (Bottom)
 
+**Other side**: [[Transitions/Guillotine Escape via Posture/Attacker|Guillotine Escape via Posture as the attacker]] · **Both sides**: [[Transitions/Guillotine Escape via Posture|Guillotine Escape via Posture]]
+
 </section>
 
 

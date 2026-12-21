@@ -186,6 +186,8 @@ The Stack from Williams Guard is executed by the top player who has their arm tr
 
 **From Position**: [[Positions/Williams Guard]] (Top)
 
+**Other side**: [[Transitions/Stack from Williams Guard/Defender|Stack from Williams Guard as the defender]] · **Both sides**: [[Transitions/Stack from Williams Guard|Stack from Williams Guard]]
+
 </section>
 
 

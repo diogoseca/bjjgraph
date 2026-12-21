@@ -192,6 +192,8 @@ The attacker in the Toe Hold to Ashi Garami transition faces the challenge of re
 
 **From Position**: [[Positions/Toe Hold Control]] (Top)
 
+**Other side**: [[Transitions/Toe Hold to Ashi Garami/Defender|Toe Hold to Ashi Garami as the defender]] · **Both sides**: [[Transitions/Toe Hold to Ashi Garami|Toe Hold to Ashi Garami]]
+
 </section>
 
 

@@ -146,6 +146,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **Opponent's Starting Position**: [[Positions/Buggy Choke]] (Top)
 
+**Other side**: [[Transitions/Frame and Posture Escape from Buggy Choke/Attacker|Frame and Posture Escape from Buggy Choke as the attacker]] · **Both sides**: [[Transitions/Frame and Posture Escape from Buggy Choke|Frame and Posture Escape from Buggy Choke]]
+
 </section>
 
 

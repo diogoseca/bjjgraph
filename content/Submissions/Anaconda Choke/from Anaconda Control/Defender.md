@@ -186,6 +186,8 @@ The Anaconda's bilateral compression mechanism means that both your opponent's a
 **Opponent's Starting Position**: [[Positions/Anaconda Control]] (Top)
 
 
+**Other side**: [[Submissions/Anaconda Choke/from Anaconda Control/Attacker|Anaconda Choke from Anaconda Control as the attacker]] · **Both sides**: [[Submissions/Anaconda Choke/from Anaconda Control|Anaconda Choke from Anaconda Control]]
+
 </section>
 
 

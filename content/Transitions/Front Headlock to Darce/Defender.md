@@ -205,6 +205,8 @@ Successful defense requires understanding the biomechanics of the Darce. The cho
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
 
+**Other side**: [[Transitions/Front Headlock to Darce/Attacker|Front Headlock to Darce as the attacker]] · **Both sides**: [[Transitions/Front Headlock to Darce|Front Headlock to Darce]]
+
 </section>
 
 

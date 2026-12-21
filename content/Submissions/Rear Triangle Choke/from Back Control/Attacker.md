@@ -226,6 +226,8 @@ The Triangle Choke from Back Control requires precise leg positioning, hip mobil
 **From Position**: [[Positions/Back Control]] (Top)
 
 
+**Other side**: [[Submissions/Rear Triangle Choke/from Back Control/Defender|Rear Triangle Choke from Back Control as the defender]] · **Both sides**: [[Submissions/Rear Triangle Choke/from Back Control|Rear Triangle Choke from Back Control]]
+
 </section>
 
 

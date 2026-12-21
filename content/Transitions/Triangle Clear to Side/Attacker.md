@@ -190,6 +190,8 @@ Strategically, this escape pairs with neck defense as a dual-priority system. Yo
 
 **From Position**: [[Positions/Back Control/Body Triangle]] (Bottom)
 
+**Other side**: [[Transitions/Triangle Clear to Side/Defender|Triangle Clear to Side as the defender]] · **Both sides**: [[Transitions/Triangle Clear to Side|Triangle Clear to Side]]
+
 </section>
 
 

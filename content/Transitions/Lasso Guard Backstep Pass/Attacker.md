@@ -217,6 +217,8 @@ Executing the Lasso Guard Backstep Pass requires understanding rotational mechan
 
 **From Position**: [[Positions/Lasso Guard]] (Top)
 
+**Other side**: [[Transitions/Lasso Guard Backstep Pass/Defender|Lasso Guard Backstep Pass as the defender]] · **Both sides**: [[Transitions/Lasso Guard Backstep Pass|Lasso Guard Backstep Pass]]
+
 </section>
 
 

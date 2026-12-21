@@ -173,6 +173,8 @@ Defending the arm drag from clinch requires recognizing the setup before the dra
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Bottom)
 
+**Other side**: [[Transitions/Arm Drag from Clinch/Attacker|Arm Drag from Clinch as the attacker]] · **Both sides**: [[Transitions/Arm Drag from Clinch|Arm Drag from Clinch]]
+
 </section>
 
 

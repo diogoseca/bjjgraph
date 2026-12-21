@@ -186,6 +186,8 @@ The attacker in the RDLR Backstep Counter is the top player who uses a controlle
 
 **From Position**: [[Positions/De La Riva Guard/Reverse De La Riva Guard]] (Top)
 
+**Other side**: [[Transitions/RDLR Backstep Counter/Defender|RDLR Backstep Counter as the defender]] · **Both sides**: [[Transitions/RDLR Backstep Counter|RDLR Backstep Counter]]
+
 </section>
 
 

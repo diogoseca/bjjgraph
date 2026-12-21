@@ -223,6 +223,8 @@ The Lasso Guard Stack Pass represents the most direct pressure-based approach to
 
 **From Position**: [[Positions/Lasso Guard]] (Top)
 
+**Other side**: [[Transitions/Lasso Guard Stack Pass/Defender|Lasso Guard Stack Pass as the defender]] · **Both sides**: [[Transitions/Lasso Guard Stack Pass|Lasso Guard Stack Pass]]
+
 </section>
 
 

@@ -167,6 +167,8 @@ As the defender against the Bridge from Kuzure Kesa Gatame, you are the top play
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Bridge from Kuzure Kesa Gatame/Attacker|Bridge from Kuzure Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Bridge from Kuzure Kesa Gatame|Bridge from Kuzure Kesa Gatame]]
+
 </section>
 
 

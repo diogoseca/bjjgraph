@@ -194,6 +194,8 @@ The defensive hierarchy follows three priorities in strict order: first, protect
 **Opponent's Starting Position**: [[Positions/Clinch]] (Top)
 
 
+**Other side**: [[Submissions/Guillotine Choke/from Clinch/Attacker|Guillotine Choke from Clinch as the attacker]] · **Both sides**: [[Submissions/Guillotine Choke/from Clinch|Guillotine Choke from Clinch]]
+
 </section>
 
 

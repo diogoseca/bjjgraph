@@ -201,6 +201,8 @@ Defending the Underhook Sweep from Half Guard requires the top player to recogni
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Underhook Sweep from Half/Attacker|Underhook Sweep from Half as the attacker]] · **Both sides**: [[Transitions/Underhook Sweep from Half|Underhook Sweep from Half]]
+
 </section>
 
 

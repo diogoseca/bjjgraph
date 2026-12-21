@@ -167,6 +167,8 @@ The Double Jump Bottom position represents a modern approach to guard recovery t
 
 Successful execution of Double Jump Bottom requires precise timing, explosive hip mobility, and the ability to read your opponent's weight distribution. When executed properly, it bypasses traditional passing defenses and immediately places you in an advantageous deep half position with multiple offensive options including the old school sweep, electric chair, and waiter sweep sequences.
 
+**Other side**: [[Positions/Double Jump/Top|Double Jump from the top]] · **Both sides**: [[Positions/Double Jump|Double Jump]]
+
 </section>
 
 

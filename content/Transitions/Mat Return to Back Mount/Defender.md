@@ -183,6 +183,8 @@ The most common defensive error is passivity. Practitioners who accept the stand
 
 **Opponent's Starting Position**: [[Positions/Back Control/Standing Back Control]] (Top)
 
+**Other side**: [[Transitions/Mat Return to Back Mount/Attacker|Mat Return to Back Mount as the attacker]] · **Both sides**: [[Transitions/Mat Return to Back Mount|Mat Return to Back Mount]]
+
 </section>
 
 

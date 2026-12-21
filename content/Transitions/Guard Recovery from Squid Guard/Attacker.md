@@ -186,6 +186,8 @@ As the bottom player in Squid Guard, your guard configuration relies on a specif
 
 **From Position**: [[Positions/Squid Guard]] (Bottom)
 
+**Other side**: [[Transitions/Guard Recovery from Squid Guard/Defender|Guard Recovery from Squid Guard as the defender]] · **Both sides**: [[Transitions/Guard Recovery from Squid Guard|Guard Recovery from Squid Guard]]
+
 </section>
 
 

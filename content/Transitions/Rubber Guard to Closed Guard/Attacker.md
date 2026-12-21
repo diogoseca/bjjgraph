@@ -186,6 +186,8 @@ As the bottom player executing the Rubber Guard to Closed Guard transition, your
 
 **From Position**: [[Positions/Rubber Guard]] (Bottom)
 
+**Other side**: [[Transitions/Rubber Guard to Closed Guard/Defender|Rubber Guard to Closed Guard as the defender]] · **Both sides**: [[Transitions/Rubber Guard to Closed Guard|Rubber Guard to Closed Guard]]
+
 </section>
 
 

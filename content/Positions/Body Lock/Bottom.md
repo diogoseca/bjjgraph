@@ -188,6 +188,8 @@ From bottom, your primary objectives are breaking your opponent's locked grip, c
 
 The body lock bottom position appears frequently in no-gi competition when opponents establish dominant clinch control or when you're caught during scrambles and transitions. Developing competent defenses prevents opponents from consistently taking your back or scoring takedowns, which is essential for competitive success at all levels.
 
+**Other side**: [[Positions/Body Lock/Top|Body Lock from the top]] · **Both sides**: [[Positions/Body Lock|Body Lock]]
+
 </section>
 
 
@@ -264,18 +266,18 @@ The body lock bottom position appears frequently in no-gi competition when oppon
 <p class="section-subtitle">What should you do from Body Lock (Bottom)?</p>
 
 **If opponent has locked grip but hasn't yet driven hip pressure:**
-- Execute **[[Post on hips and create distance/Attacker|Post on hips and create distance]]** → [[Positions/Clinch]] (Probability: 45%)
+- Execute **Post on hips and create distance** → [[Positions/Clinch]] (Probability: 45%)
 - Execute **[[Transitions/Grip Break/Attacker|Grip Break]]** → [[Positions/Clinch]] (Probability: 40%)
 
 
 **Else if opponent is driving forward pressure and breaking posture:**
 - Execute **[[Transitions/Sitting Guard Pull/Attacker|Sitting Guard Pull]]** → [[Positions/Closed Guard]] (Probability: 55%)
-- Execute **[[Whizzer and sprawl to widen base/Attacker|Whizzer and sprawl to widen base]]** → [[Positions/Front Headlock]] (Probability: 35%)
+- Execute **Whizzer and sprawl to widen base** → [[Positions/Front Headlock]] (Probability: 35%)
 
 
 **Else if opponent is lifting or attempting throw:**
 - Execute **[[Transitions/Rolling to Guard/Attacker|Rolling to Guard]]** → [[Positions/Closed Guard]] (Probability: 50%)
-- Execute **[[Hook opponent's leg and block throw/Attacker|Hook opponent's leg and block throw]]** → [[Positions/Clinch]] (Probability: 30%)
+- Execute **Hook opponent's leg and block throw** → [[Positions/Clinch]] (Probability: 30%)
 
 
 **Else if opponent momentarily loosens grip or shifts weight:**

@@ -208,6 +208,8 @@ Attacking with the Short Choke from Gift Wrap leverages the position's fundament
 **From Position**: [[Positions/Gift Wrap]] (Top)
 
 
+**Other side**: [[Submissions/Short Choke/from Gift Wrap/Defender|Short Choke from Gift Wrap as the defender]] · **Both sides**: [[Submissions/Short Choke/from Gift Wrap|Short Choke from Gift Wrap]]
+
 </section>
 
 

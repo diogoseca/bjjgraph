@@ -186,6 +186,8 @@ As the attacker executing the Crossface from Dogfight, your primary objective is
 
 **From Position**: [[Positions/Dogfight Position]] (Top)
 
+**Other side**: [[Transitions/Crossface from Dogfight/Defender|Crossface from Dogfight as the defender]] · **Both sides**: [[Transitions/Crossface from Dogfight|Crossface from Dogfight]]
+
 </section>
 
 

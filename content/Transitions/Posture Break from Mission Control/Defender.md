@@ -160,6 +160,8 @@ As the bottom player in Mission Control, defending against the top player's post
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Mission Control]] (Top)
 
+**Other side**: [[Transitions/Posture Break from Mission Control/Attacker|Posture Break from Mission Control as the attacker]] · **Both sides**: [[Transitions/Posture Break from Mission Control|Posture Break from Mission Control]]
+
 </section>
 
 

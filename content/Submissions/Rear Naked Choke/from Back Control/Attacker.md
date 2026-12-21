@@ -228,6 +228,8 @@ Attacking with the rear naked choke from back control requires systematic progre
 **From Position**: [[Positions/Back Control]] (Top)
 
 
+**Other side**: [[Submissions/Rear Naked Choke/from Back Control/Defender|Rear Naked Choke from Back Control as the defender]] · **Both sides**: [[Submissions/Rear Naked Choke/from Back Control|Rear Naked Choke from Back Control]]
+
 </section>
 
 

@@ -146,6 +146,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **Opponent's Starting Position**: [[Positions/Leg Weave]] (Bottom)
 
+**Other side**: [[Transitions/Dogfight Position/Attacker|Dogfight Position as the attacker]] · **Both sides**: [[Transitions/Dogfight Position|Dogfight Position]]
+
 </section>
 
 

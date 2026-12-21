@@ -198,6 +198,8 @@ The position's strategic value derives from the combination of grip control, hoo
 
 Seat belt control excels when opponent is attempting to escape or defend, as their defensive movements often create submission opportunities rather than freedom. The position's sustainability allows practitioners to maintain control even when fatigued, making it ideal for competition scenarios where controlling position equals victory. The primary vulnerability occurs during submission attempts when control must be temporarily compromised, and when opponent uses explosive turning motions combined with grip breaking.
 
+**Other side**: [[Positions/Back Control/Seat Belt Control Back/Bottom|Seat Belt Control Back from the bottom]] · **Both sides**: [[Positions/Back Control/Seat Belt Control Back|Seat Belt Control Back]]
+
 </section>
 
 
@@ -282,8 +284,8 @@ Seat belt control excels when opponent is attempting to escape or defend, as the
 <p class="section-subtitle">What should you do from Seat Belt Control Back (Top)?</p>
 
 **If opponent's hands move high to defend neck or break seat belt grip at chest level:**
-- Execute **[[Submissions/Rear Naked Choke/Attacker|Rear Naked Choke]]** → [[game-over]] (Probability: 65%)
-- Execute **[[Submissions/Short Choke/Attacker|Short Choke]]** → [[game-over]] (Probability: 45%)
+- Execute **[[Submissions/Rear Naked Choke|Rear Naked Choke]]** → [[game-over]] (Probability: 65%)
+- Execute **[[Submissions/Short Choke|Short Choke]]** → [[game-over]] (Probability: 45%)
 
 
 **If opponent tucks chin and defends neck with hands protecting throat area:**
@@ -302,7 +304,7 @@ Seat belt control excels when opponent is attempting to escape or defend, as the
 
 
 **If opponent turns away and attempts to remove bottom hook by hip movement:**
-- Execute **[[Submissions/Bow and Arrow Choke/Attacker|Bow and Arrow Choke]]** → [[game-over]] (Probability: 55%)
+- Execute **[[Submissions/Bow and Arrow Choke|Bow and Arrow Choke]]** → [[game-over]] (Probability: 55%)
 
 
 

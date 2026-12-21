@@ -217,6 +217,8 @@ From the attacker perspective, the Sweep from Matrix transforms the bottom posit
 
 **From Position**: [[Positions/Matrix]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Matrix/Defender|Sweep from Matrix as the defender]] · **Both sides**: [[Transitions/Sweep from Matrix|Sweep from Matrix]]
+
 </section>
 
 

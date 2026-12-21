@@ -181,6 +181,8 @@ As the top player defending against the Sweep from Inverted Guard, your primary 
 
 **Opponent's Starting Position**: [[Positions/Inverted Guard]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Inverted Guard/Attacker|Sweep from Inverted Guard as the attacker]] · **Both sides**: [[Transitions/Sweep from Inverted Guard|Sweep from Inverted Guard]]
+
 </section>
 
 

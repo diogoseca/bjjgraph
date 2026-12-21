@@ -223,6 +223,8 @@ As the person executing the Complete Triangle Escape, your objective is converti
 
 **From Position**: [[Positions/Triangle Escape Position]] (Top)
 
+**Other side**: [[Transitions/Complete Triangle Escape/Defender|Complete Triangle Escape as the defender]] · **Both sides**: [[Transitions/Complete Triangle Escape|Complete Triangle Escape]]
+
 </section>
 
 

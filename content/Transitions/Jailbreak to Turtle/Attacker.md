@@ -180,6 +180,8 @@ The Jailbreak to Turtle escape converts the opponent's forward pressure into rot
 
 **From Position**: [[Positions/Jailbreak]] (Bottom)
 
+**Other side**: [[Transitions/Jailbreak to Turtle/Defender|Jailbreak to Turtle as the defender]] · **Both sides**: [[Transitions/Jailbreak to Turtle|Jailbreak to Turtle]]
+
 </section>
 
 

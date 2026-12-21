@@ -192,6 +192,8 @@ Defending the heel hook from 50-50 Guard requires immediate recognition and prio
 **Opponent's Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
 
+**Other side**: [[Submissions/Heel Hook/from 50-50 Guard/Attacker|Heel Hook from 50-50 Guard as the attacker]] · **Both sides**: [[Submissions/Heel Hook/from 50-50 Guard|Heel Hook from 50-50 Guard]]
+
 </section>
 
 

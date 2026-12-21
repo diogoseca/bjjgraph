@@ -244,6 +244,8 @@ Attacking the omoplata from De La Riva Guard requires reading the opponent's wei
 **From Position**: [[Positions/De La Riva Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Omoplata/from De La Riva Guard/Defender|Omoplata from De La Riva Guard as the defender]] · **Both sides**: [[Submissions/Omoplata/from De La Riva Guard|Omoplata from De La Riva Guard]]
+
 </section>
 
 

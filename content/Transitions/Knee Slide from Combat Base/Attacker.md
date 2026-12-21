@@ -207,6 +207,8 @@ Executing the Knee Slide from Combat Base requires understanding the biomechanic
 
 **From Position**: [[Positions/Combat Base]] (Top)
 
+**Other side**: [[Transitions/Knee Slide from Combat Base/Defender|Knee Slide from Combat Base as the defender]] · **Both sides**: [[Transitions/Knee Slide from Combat Base|Knee Slide from Combat Base]]
+
 </section>
 
 

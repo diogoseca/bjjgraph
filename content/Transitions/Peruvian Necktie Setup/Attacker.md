@@ -207,6 +207,8 @@ The Peruvian Necktie Setup is an advanced submission transition that exploits op
 
 **From Position**: [[Positions/Front Headlock]] (Top)
 
+**Other side**: [[Transitions/Peruvian Necktie Setup/Defender|Peruvian Necktie Setup as the defender]] · **Both sides**: [[Transitions/Peruvian Necktie Setup|Peruvian Necktie Setup]]
+
 </section>
 
 

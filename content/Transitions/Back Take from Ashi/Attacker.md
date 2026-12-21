@@ -190,6 +190,8 @@ The back take from ashi has become increasingly important in modern competition 
 
 **From Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Back Take from Ashi/Defender|Back Take from Ashi as the defender]] · **Both sides**: [[Transitions/Back Take from Ashi|Back Take from Ashi]]
+
 </section>
 
 

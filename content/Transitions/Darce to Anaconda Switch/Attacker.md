@@ -213,6 +213,8 @@ The Darce to Anaconda Switch from the attacker's perspective involves a calculat
 
 **From Position**: [[Positions/Darce Control]] (Top)
 
+**Other side**: [[Transitions/Darce to Anaconda Switch/Defender|Darce to Anaconda Switch as the defender]] · **Both sides**: [[Transitions/Darce to Anaconda Switch|Darce to Anaconda Switch]]
+
 </section>
 
 

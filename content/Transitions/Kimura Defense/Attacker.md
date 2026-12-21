@@ -211,6 +211,8 @@ The Kimura Defense attacker is the practitioner escaping from an opponent's kimu
 
 **From Position**: [[Positions/Kimura Trap]] (Bottom)
 
+**Other side**: [[Transitions/Kimura Defense/Defender|Kimura Defense as the defender]] · **Both sides**: [[Transitions/Kimura Defense|Kimura Defense]]
+
 </section>
 
 

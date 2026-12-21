@@ -208,6 +208,8 @@ Attacking with the Peruvian Necktie from front headlock requires precise grip po
 **From Position**: [[Positions/Front Headlock]] (Top)
 
 
+**Other side**: [[Submissions/Peruvian Necktie/from Front Headlock/Defender|Peruvian Necktie from Front Headlock as the defender]] · **Both sides**: [[Submissions/Peruvian Necktie/from Front Headlock|Peruvian Necktie from Front Headlock]]
+
 </section>
 
 

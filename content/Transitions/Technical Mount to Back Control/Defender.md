@@ -181,6 +181,8 @@ From the defender's perspective, preventing the Technical Mount to Back Control 
 
 **Opponent's Starting Position**: [[Positions/Mount/Technical Mount]] (Top)
 
+**Other side**: [[Transitions/Technical Mount to Back Control/Attacker|Technical Mount to Back Control as the attacker]] · **Both sides**: [[Transitions/Technical Mount to Back Control|Technical Mount to Back Control]]
+
 </section>
 
 

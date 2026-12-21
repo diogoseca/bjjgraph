@@ -191,6 +191,8 @@ The defensive hierarchy follows a strict sequence: first, recognize the mat retu
 
 **Opponent's Starting Position**: [[Positions/Standing Rear Clinch]] (Top)
 
+**Other side**: [[Transitions/Mat Return from Standing Rear Clinch/Attacker|Mat Return from Standing Rear Clinch as the attacker]] · **Both sides**: [[Transitions/Mat Return from Standing Rear Clinch|Mat Return from Standing Rear Clinch]]
+
 </section>
 
 

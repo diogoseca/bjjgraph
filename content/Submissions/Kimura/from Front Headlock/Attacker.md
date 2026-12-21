@@ -218,6 +218,8 @@ The Kimura from front headlock attacks the near arm when the opponent successful
 **From Position**: [[Positions/Front Headlock]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Front Headlock/Defender|Kimura from Front Headlock as the defender]] · **Both sides**: [[Submissions/Kimura/from Front Headlock|Kimura from Front Headlock]]
+
 </section>
 
 

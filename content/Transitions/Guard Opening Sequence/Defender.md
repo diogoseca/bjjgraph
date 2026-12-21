@@ -187,6 +187,8 @@ As the defender against the Guard Opening Sequence, you are the closed guard bot
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Top)
 
+**Other side**: [[Transitions/Guard Opening Sequence/Attacker|Guard Opening Sequence as the attacker]] · **Both sides**: [[Transitions/Guard Opening Sequence|Guard Opening Sequence]]
+
 </section>
 
 

@@ -189,6 +189,8 @@ Defending the Deep Half Entry requires the top player to recognize the attempt e
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Deep Half Entry/Attacker|Deep Half Entry as the attacker]] · **Both sides**: [[Transitions/Deep Half Entry|Deep Half Entry]]
+
 </section>
 
 

@@ -184,6 +184,8 @@ Successful attackers develop sensitivity for the defender's grip fighting rhythm
 
 **From Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Outside Heel Hook Adjustment/Defender|Outside Heel Hook Adjustment as the defender]] · **Both sides**: [[Transitions/Outside Heel Hook Adjustment|Outside Heel Hook Adjustment]]
+
 </section>
 
 

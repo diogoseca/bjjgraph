@@ -146,6 +146,8 @@ The highest-percentage defense prevents the entry entirely by stripping or limpi
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Half Guard to Jailbreak/Attacker|Half Guard to Jailbreak as the attacker]] · **Both sides**: [[Transitions/Half Guard to Jailbreak|Half Guard to Jailbreak]]
+
 </section>
 
 

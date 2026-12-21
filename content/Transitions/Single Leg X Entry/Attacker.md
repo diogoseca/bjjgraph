@@ -205,6 +205,8 @@ The Single Leg X position reached through this entry offers multiple offensive p
 
 **From Position**: [[Positions/Seated Guard]] (Bottom)
 
+**Other side**: [[Transitions/Single Leg X Entry/Defender|Single Leg X Entry as the defender]] · **Both sides**: [[Transitions/Single Leg X Entry|Single Leg X Entry]]
+
 </section>
 
 

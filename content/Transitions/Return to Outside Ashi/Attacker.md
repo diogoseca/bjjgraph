@@ -184,6 +184,8 @@ Strategically, this transition represents a positional improvement rather than a
 
 **From Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Return to Outside Ashi/Defender|Return to Outside Ashi as the defender]] · **Both sides**: [[Transitions/Return to Outside Ashi|Return to Outside Ashi]]
+
 </section>
 
 

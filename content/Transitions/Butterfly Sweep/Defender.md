@@ -183,6 +183,8 @@ The defender's strategic framework centers on disrupting the sweep's prerequisit
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard]] (Bottom)
 
+**Other side**: [[Transitions/Butterfly Sweep/Attacker|Butterfly Sweep as the attacker]] · **Both sides**: [[Transitions/Butterfly Sweep|Butterfly Sweep]]
+
 </section>
 
 

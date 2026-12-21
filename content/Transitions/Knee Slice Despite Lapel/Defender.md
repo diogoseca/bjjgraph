@@ -193,6 +193,8 @@ The critical defensive window occurs between the passer's partial lapel clear an
 
 **Opponent's Starting Position**: [[Positions/Lapel Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Slice Despite Lapel/Attacker|Knee Slice Despite Lapel as the attacker]] · **Both sides**: [[Transitions/Knee Slice Despite Lapel|Knee Slice Despite Lapel]]
+
 </section>
 
 

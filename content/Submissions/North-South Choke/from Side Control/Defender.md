@@ -184,6 +184,8 @@ Defending against the North-South Choke from Side Control requires early recogni
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/North-South Choke/from Side Control/Attacker|North-South Choke from Side Control as the attacker]] · **Both sides**: [[Submissions/North-South Choke/from Side Control|North-South Choke from Side Control]]
+
 </section>
 
 

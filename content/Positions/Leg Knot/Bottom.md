@@ -167,6 +167,8 @@ The strategic complexity of Leg Knot Bottom lies in managing the dual threats of
 
 Success in Leg Knot Bottom requires understanding the hierarchical threat assessment: preventing immediate submissions takes priority over positional escape, which in turn takes priority over offensive counters. The position demands constant vigilance regarding heel exposure, knee line maintenance, and hip positioning, as small adjustments can mean the difference between a safe defensive position and a match-ending submission. Advanced practitioners recognize Leg Knot Bottom as an opportunity to reverse the entanglement or transition to their own offensive leg attacks, transforming defensive crisis into offensive opportunity.
 
+**Other side**: [[Positions/Leg Knot/Top|Leg Knot from the top]] · **Both sides**: [[Positions/Leg Knot|Leg Knot]]
+
 </section>
 
 
@@ -225,28 +227,28 @@ Success in Leg Knot Bottom requires understanding the hierarchical threat assess
 <p class="section-subtitle">What should you do from Leg Knot (Bottom)?</p>
 
 **If opponent secures heel grip and begins heel hook rotation:**
-- Execute **[[Immediate Granby roll escape/Attacker|Immediate Granby roll escape]]** → [[Positions/Open Guard]] (Probability: 60%)
-- Execute **[[Hide heel and turn into opponent/Attacker|Hide heel and turn into opponent]]** → [[Positions/Ashi Garami/50-50 Guard]] (Probability: 30%)
+- Execute **Immediate Granby roll escape** → [[Positions/Open Guard]] (Probability: 60%)
+- Execute **Hide heel and turn into opponent** → [[Positions/Ashi Garami/50-50 Guard]] (Probability: 30%)
 
 
 **If opponent transitions toward Inside Ashi configuration:**
-- Execute **[[Block with free leg and reverse to Outside Ashi/Attacker|Block with free leg and reverse to Outside Ashi]]** → [[Positions/Ashi Garami/Outside Ashi-Garami]] (Probability: 45%)
-- Execute **[[Clear leg and establish Single Leg X/Attacker|Clear leg and establish Single Leg X]]** → [[Positions/X-Guard/Single Leg X-Guard]] (Probability: 40%)
+- Execute **Block with free leg and reverse to Outside Ashi** → [[Positions/Ashi Garami/Outside Ashi-Garami]] (Probability: 45%)
+- Execute **Clear leg and establish Single Leg X** → [[Positions/X-Guard/Single Leg X-Guard]] (Probability: 40%)
 
 
 **If opponent's grip loosens during transition:**
-- Execute **[[Extract leg immediately to Half Guard/Attacker|Extract leg immediately to Half Guard]]** → [[Positions/Half Guard]] (Probability: 55%)
-- Execute **[[Sit up and establish open guard/Attacker|Sit up and establish open guard]]** → [[Positions/Open Guard]] (Probability: 35%)
+- Execute **Extract leg immediately to Half Guard** → [[Positions/Half Guard]] (Probability: 55%)
+- Execute **Sit up and establish open guard** → [[Positions/Open Guard]] (Probability: 35%)
 
 
 **If opponent establishes strong cross-body control:**
-- Execute **[[Granby roll to reverse position/Attacker|Granby roll to reverse position]]** → [[Positions/Ashi Garami/Outside Ashi-Garami]] (Probability: 40%)
-- Execute **[[Counter-entangle to 50-50/Attacker|Counter-entangle to 50-50]]** → [[Positions/Ashi Garami/50-50 Guard]] (Probability: 45%)
+- Execute **Granby roll to reverse position** → [[Positions/Ashi Garami/Outside Ashi-Garami]] (Probability: 40%)
+- Execute **Counter-entangle to 50-50** → [[Positions/Ashi Garami/50-50 Guard]] (Probability: 45%)
 
 
 **If opponent attempts to stack or drive forward:**
-- Execute **[[Hip escape to create space/Attacker|Hip escape to create space]]** → [[Positions/Half Guard]] (Probability: 50%)
-- Execute **[[Use free leg to push and extract/Attacker|Use free leg to push and extract]]** → [[Positions/X-Guard/Single Leg X-Guard]] (Probability: 35%)
+- Execute **Hip escape to create space** → [[Positions/Half Guard]] (Probability: 50%)
+- Execute **Use free leg to push and extract** → [[Positions/X-Guard/Single Leg X-Guard]] (Probability: 35%)
 
 
 

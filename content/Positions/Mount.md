@@ -279,7 +279,7 @@ Understanding Mount from both perspectives is essential for complete grappling d
 
 - **[[Transitions/S-Mount Transition/Attacker|S-Mount Transition]]** (6% of attempts)
 
-- **[[Positions/Mount/Mounted Triangle/Attacker|Mounted Triangle]]** (4% of attempts)
+- **[[Transitions/Mounted Triangle/Attacker|Mounted Triangle]]** (4% of attempts)
 
 - **[[Transitions/Consolidate Mount/Attacker|Consolidate Mount]]** (11% of attempts)
 
@@ -307,7 +307,7 @@ Understanding Mount from both perspectives is essential for complete grappling d
 
 - **[[Transitions/Mount to Modified Mount/Attacker|Mount to Modified Mount]]** (3% of attempts)
 
-- **[[Positions/Gift Wrap/Attacker|Gift Wrap]]** (8% of attempts)
+- **[[Transitions/Gift Wrap/Attacker|Gift Wrap]]** (8% of attempts)
 
 
 ### Common Mistakes

@@ -222,6 +222,8 @@ Attacking the omoplata from established omoplata control is fundamentally differ
 **From Position**: [[Positions/Omoplata Control]] (Top)
 
 
+**Other side**: [[Submissions/Omoplata/from Omoplata Control/Defender|Omoplata from Omoplata Control as the defender]] · **Both sides**: [[Submissions/Omoplata/from Omoplata Control|Omoplata from Omoplata Control]]
+
 </section>
 
 

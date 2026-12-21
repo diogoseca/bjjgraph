@@ -211,6 +211,8 @@ The Single Leg Takedown is one of the most fundamental and high-percentage taked
 
 **From Position**: [[Positions/Clinch]] (Top)
 
+**Other side**: [[Transitions/Single Leg Takedown/Defender|Single Leg Takedown as the defender]] · **Both sides**: [[Transitions/Single Leg Takedown|Single Leg Takedown]]
+
 </section>
 
 

@@ -227,6 +227,8 @@ As the bottom player executing guard recovery from double unders, your primary o
 
 **From Position**: [[Positions/Double Unders]] (Bottom)
 
+**Other side**: [[Transitions/Guard Recovery from Double Unders/Defender|Guard Recovery from Double Unders as the defender]] · **Both sides**: [[Transitions/Guard Recovery from Double Unders|Guard Recovery from Double Unders]]
+
 </section>
 
 

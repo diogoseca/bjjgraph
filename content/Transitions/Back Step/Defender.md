@@ -181,6 +181,8 @@ Defending the back step requires the bottom player to recognize early that their
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Back Step/Attacker|Back Step as the attacker]] · **Both sides**: [[Transitions/Back Step|Back Step]]
+
 </section>
 
 

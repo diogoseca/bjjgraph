@@ -164,6 +164,8 @@ The most dangerous moment is when their inside leg clears and they plant their k
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
+**Other side**: [[Transitions/Pass to Side Control/Attacker|Pass to Side Control as the attacker]] · **Both sides**: [[Transitions/Pass to Side Control|Pass to Side Control]]
+
 </section>
 
 

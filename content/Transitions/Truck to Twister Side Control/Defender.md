@@ -160,6 +160,8 @@ Defending the Transition to Twister Side Control requires recognizing the attack
 
 **Opponent's Starting Position**: [[Positions/Twister Control/Truck]] (Top)
 
+**Other side**: [[Transitions/Truck to Twister Side Control/Attacker|Truck to Twister Side Control as the attacker]] · **Both sides**: [[Transitions/Truck to Twister Side Control|Truck to Twister Side Control]]
+
 </section>
 
 

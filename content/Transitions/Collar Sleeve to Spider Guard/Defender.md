@@ -152,6 +152,8 @@ As the defender facing the collar sleeve to spider guard transition, your object
 
 **Opponent's Starting Position**: [[Positions/Collar Sleeve Guard]] (Bottom)
 
+**Other side**: [[Transitions/Collar Sleeve to Spider Guard/Attacker|Collar Sleeve to Spider Guard as the attacker]] · **Both sides**: [[Transitions/Collar Sleeve to Spider Guard|Collar Sleeve to Spider Guard]]
+
 </section>
 
 

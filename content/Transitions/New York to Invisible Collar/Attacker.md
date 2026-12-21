@@ -229,6 +229,8 @@ Preserve the overhook around the isolated arm while the neck is cleared and the 
 
 **From Position**: [[Positions/Rubber Guard/New York]] (Bottom)
 
+**Other side**: [[Transitions/New York to Invisible Collar/Defender|New York to Invisible Collar as the defender]] · **Both sides**: [[Transitions/New York to Invisible Collar|New York to Invisible Collar]]
+
 </section>
 
 

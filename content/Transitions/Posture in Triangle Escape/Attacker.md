@@ -223,6 +223,8 @@ As the practitioner caught in the triangle, your primary objective is recovering
 
 **From Position**: [[Positions/Triangle Escape Position]] (Top)
 
+**Other side**: [[Transitions/Posture in Triangle Escape/Defender|Posture in Triangle Escape as the defender]] · **Both sides**: [[Transitions/Posture in Triangle Escape|Posture in Triangle Escape]]
+
 </section>
 
 

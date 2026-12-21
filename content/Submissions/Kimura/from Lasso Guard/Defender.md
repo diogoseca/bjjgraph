@@ -182,6 +182,8 @@ Defending against the Kimura from Lasso Guard requires understanding the specifi
 **Opponent's Starting Position**: [[Positions/Lasso Guard]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Lasso Guard/Attacker|Kimura from Lasso Guard as the attacker]] · **Both sides**: [[Submissions/Kimura/from Lasso Guard|Kimura from Lasso Guard]]
+
 </section>
 
 

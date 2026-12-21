@@ -212,6 +212,8 @@ The Armbar from Mount represents one of the most fundamental and high-percentage
 **From Position**: [[Positions/Mount]] (Top)
 
 
+**Other side**: [[Submissions/Armbar/from Mount/Defender|Armbar from Mount as the defender]] · **Both sides**: [[Submissions/Armbar/from Mount|Armbar from Mount]]
+
 </section>
 
 

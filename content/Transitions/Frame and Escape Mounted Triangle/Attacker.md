@@ -192,6 +192,8 @@ Executing the frame and escape from mounted triangle requires the bottom player 
 
 **From Position**: [[Positions/Mount/Mounted Triangle]] (Bottom)
 
+**Other side**: [[Transitions/Frame and Escape Mounted Triangle/Defender|Frame and Escape Mounted Triangle as the defender]] · **Both sides**: [[Transitions/Frame and Escape Mounted Triangle|Frame and Escape Mounted Triangle]]
+
 </section>
 
 

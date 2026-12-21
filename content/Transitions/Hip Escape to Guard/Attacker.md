@@ -190,6 +190,8 @@ Strategically, this escape represents your primary pathway out of a position tha
 
 **From Position**: [[Positions/Gift Wrap]] (Bottom)
 
+**Other side**: [[Transitions/Hip Escape to Guard/Defender|Hip Escape to Guard as the defender]] · **Both sides**: [[Transitions/Hip Escape to Guard|Hip Escape to Guard]]
+
 </section>
 
 

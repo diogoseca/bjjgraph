@@ -204,6 +204,8 @@ description: "Master Spider Guard Bottom in BJJ. Complete guide covering sleeve 
 
 Spider Guard Bottom is a fundamental gi-based open guard position where the bottom practitioner controls the opponent's sleeves with their grips while using their feet against the opponent's biceps or hips to create distance and control. This position is characterized by active foot placement on the opponent's arms, extended legs creating mechanical advantage, and strong collar or sleeve grips that prevent the opponent from establishing dominant posture. The guard creates a web-like control system that makes passing extremely difficult while offering numerous sweep and submission opportunities. Spider Guard is one of the most versatile positions in gi jiu-jitsu, allowing the bottom player to control distance, create angles, and launch attacks while maintaining a strong defensive framework. The position excels at neutralizing pressure passing attempts and creating opportunities for transitions to other guard variations or direct attacks. The core principle is using your legs against the opponent's arms, which creates a favorable strength asymmetry that allows smaller practitioners to control larger opponents effectively. When properly maintained, Spider Guard forces the top player into a reactive role where every grip break attempt can be converted into a sweep or submission entry.
 
+**Other side**: [[Positions/Spider Guard/Top|Spider Guard from the top]] · **Both sides**: [[Positions/Spider Guard|Spider Guard]]
+
 </section>
 
 

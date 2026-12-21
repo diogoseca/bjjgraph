@@ -209,6 +209,8 @@ The fundamental framework follows a strict hierarchy: address immediate submissi
 
 **From Position**: [[Positions/Ashi Garami]] (Top)
 
+**Other side**: [[Transitions/Ashi Garami Escape/Defender|Ashi Garami Escape as the defender]] · **Both sides**: [[Transitions/Ashi Garami Escape|Ashi Garami Escape]]
+
 </section>
 
 

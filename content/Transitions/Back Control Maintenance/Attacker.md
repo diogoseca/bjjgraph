@@ -211,6 +211,8 @@ Advanced back control maintenance integrates threat cycling—the continuous rot
 
 **From Position**: [[Positions/Back Control]] (Top)
 
+**Other side**: [[Transitions/Back Control Maintenance/Defender|Back Control Maintenance as the defender]] · **Both sides**: [[Transitions/Back Control Maintenance|Back Control Maintenance]]
+
 </section>
 
 

@@ -199,6 +199,8 @@ As the person shooting the takedown, having your attack met with a sprawl is one
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Sprawl Defense/Attacker|Sprawl Defense as the attacker]] · **Both sides**: [[Transitions/Sprawl Defense|Sprawl Defense]]
+
 </section>
 
 

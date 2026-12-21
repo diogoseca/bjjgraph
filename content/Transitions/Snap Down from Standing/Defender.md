@@ -191,6 +191,8 @@ Defending the snap down from standing demands constant postural awareness, activ
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Bottom)
 
+**Other side**: [[Transitions/Snap Down from Standing/Attacker|Snap Down from Standing as the attacker]] · **Both sides**: [[Transitions/Snap Down from Standing|Snap Down from Standing]]
+
 </section>
 
 

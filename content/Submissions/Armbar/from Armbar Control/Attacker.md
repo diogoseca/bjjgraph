@@ -222,6 +222,8 @@ The finish itself requires coordinated opposing vectors: hips drive toward the c
 **From Position**: [[Positions/Armbar Control]] (Top)
 
 
+**Other side**: [[Submissions/Armbar/from Armbar Control/Defender|Armbar from Armbar Control as the defender]] · **Both sides**: [[Submissions/Armbar/from Armbar Control|Armbar from Armbar Control]]
+
 </section>
 
 

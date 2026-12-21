@@ -208,6 +208,8 @@ The kneebar from Saddle represents a high-percentage secondary attack from one o
 **From Position**: [[Positions/Ashi Garami/Saddle]] (Top)
 
 
+**Other side**: [[Submissions/Kneebar/from Saddle/Defender|Kneebar from Saddle as the defender]] · **Both sides**: [[Submissions/Kneebar/from Saddle|Kneebar from Saddle]]
+
 </section>
 
 

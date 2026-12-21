@@ -193,6 +193,8 @@ The defender's strategy centers on three priorities in sequence: first, prevent 
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
 
+**Other side**: [[Transitions/Mount to Armbar/Attacker|Mount to Armbar as the attacker]] · **Both sides**: [[Transitions/Mount to Armbar|Mount to Armbar]]
+
 </section>
 
 

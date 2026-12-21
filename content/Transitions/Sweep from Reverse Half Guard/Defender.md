@@ -152,6 +152,8 @@ Defending the Sweep from Reverse Half Guard requires the top player to recognize
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Reverse Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Reverse Half Guard/Attacker|Sweep from Reverse Half Guard as the attacker]] · **Both sides**: [[Transitions/Sweep from Reverse Half Guard|Sweep from Reverse Half Guard]]
+
 </section>
 
 

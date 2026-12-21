@@ -217,6 +217,8 @@ As the attacker passing Double Sleeve Guard, your primary objective is to system
 
 **From Position**: [[Positions/Double Sleeve Guard]] (Top)
 
+**Other side**: [[Transitions/Pass Double Sleeve Guard/Defender|Pass Double Sleeve Guard as the defender]] · **Both sides**: [[Transitions/Pass Double Sleeve Guard|Pass Double Sleeve Guard]]
+
 </section>
 
 

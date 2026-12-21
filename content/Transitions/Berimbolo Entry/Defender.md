@@ -187,6 +187,8 @@ Defending the berimbolo entry requires the top player to recognize the attack ea
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard]] (Bottom)
 
+**Other side**: [[Transitions/Berimbolo Entry/Attacker|Berimbolo Entry as the attacker]] · **Both sides**: [[Transitions/Berimbolo Entry|Berimbolo Entry]]
+
 </section>
 
 

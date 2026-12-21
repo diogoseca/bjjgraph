@@ -186,6 +186,8 @@ The Stack Pass from Clamp Guard is executed by the top player whose arm is trapp
 
 **From Position**: [[Positions/Clamp Guard]] (Top)
 
+**Other side**: [[Transitions/Stack Pass from Clamp Guard/Defender|Stack Pass from Clamp Guard as the defender]] · **Both sides**: [[Transitions/Stack Pass from Clamp Guard|Stack Pass from Clamp Guard]]
+
 </section>
 
 

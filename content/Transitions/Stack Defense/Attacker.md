@@ -217,6 +217,8 @@ As the guard player executing stack defense, your objective is to prevent the to
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Stack Defense/Defender|Stack Defense as the defender]] · **Both sides**: [[Transitions/Stack Defense|Stack Defense]]
+
 </section>
 
 

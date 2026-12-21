@@ -214,6 +214,8 @@ Attacking with the Ezekiel Choke from side control exploits the perpendicular bo
 **From Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Ezekiel Choke/from Side Control/Defender|Ezekiel Choke from Side Control as the defender]] · **Both sides**: [[Submissions/Ezekiel Choke/from Side Control|Ezekiel Choke from Side Control]]
+
 </section>
 
 

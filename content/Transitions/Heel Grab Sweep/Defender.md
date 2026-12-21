@@ -160,6 +160,8 @@ Defending the Heel Grab Sweep requires the top player to recognize the threat ea
 
 **Opponent's Starting Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Heel Grab Sweep/Attacker|Heel Grab Sweep as the attacker]] · **Both sides**: [[Transitions/Heel Grab Sweep|Heel Grab Sweep]]
+
 </section>
 
 

@@ -213,6 +213,8 @@ As the person executing the Leg Extraction Escape, your objective is to systemat
 
 **From Position**: [[Positions/Leg Entanglement]] (Bottom)
 
+**Other side**: [[Transitions/Leg Extraction Escape from Entanglement/Defender|Leg Extraction Escape from Entanglement as the defender]] · **Both sides**: [[Transitions/Leg Extraction Escape from Entanglement|Leg Extraction Escape from Entanglement]]
+
 </section>
 
 

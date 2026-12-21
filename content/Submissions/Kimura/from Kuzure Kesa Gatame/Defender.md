@@ -168,6 +168,8 @@ Defending the Kimura from Kuzure Kesa Gatame requires early recognition and imme
 **Opponent's Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Kuzure Kesa Gatame/Attacker|Kimura from Kuzure Kesa Gatame as the attacker]] · **Both sides**: [[Submissions/Kimura/from Kuzure Kesa Gatame|Kimura from Kuzure Kesa Gatame]]
+
 </section>
 
 

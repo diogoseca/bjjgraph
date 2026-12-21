@@ -186,6 +186,8 @@ As the attacker executing Leg Extraction from Leg Knot, your objective is to met
 
 **From Position**: [[Positions/Leg Knot]] (Top)
 
+**Other side**: [[Transitions/Leg Extraction from Leg Knot/Defender|Leg Extraction from Leg Knot as the defender]] · **Both sides**: [[Transitions/Leg Extraction from Leg Knot|Leg Extraction from Leg Knot]]
+
 </section>
 
 

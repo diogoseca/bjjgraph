@@ -160,6 +160,8 @@ As the rear triangle top player, your opponent's posture defense represents the 
 
 **Opponent's Starting Position**: [[Positions/Triangle Control/Rear Triangle]] (Bottom)
 
+**Other side**: [[Transitions/Posture Defense from Rear Triangle/Attacker|Posture Defense from Rear Triangle as the attacker]] · **Both sides**: [[Transitions/Posture Defense from Rear Triangle|Posture Defense from Rear Triangle]]
+
 </section>
 
 

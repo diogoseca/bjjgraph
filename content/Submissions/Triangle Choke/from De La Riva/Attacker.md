@@ -212,6 +212,8 @@ The Triangle from De La Riva is a sophisticated blood choke that capitalizes on 
 **From Position**: [[Positions/De La Riva Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Triangle Choke/from De La Riva/Defender|Triangle Choke from De La Riva as the defender]] · **Both sides**: [[Submissions/Triangle Choke/from De La Riva|Triangle Choke from De La Riva]]
+
 </section>
 
 

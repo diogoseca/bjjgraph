@@ -207,6 +207,8 @@ Executing the Escape Seat Belt Control requires the bottom player to systematica
 
 **From Position**: [[Positions/Back Control/Seat Belt Control Back]] (Bottom)
 
+**Other side**: [[Transitions/Escape Seat Belt Control/Defender|Escape Seat Belt Control as the defender]] · **Both sides**: [[Transitions/Escape Seat Belt Control|Escape Seat Belt Control]]
+
 </section>
 
 

@@ -186,6 +186,8 @@ Lower your level against the elevated legs and control the hips without loading 
 
 **From Position**: [[Positions/Inverted Guard]] (Top)
 
+**Other side**: [[Transitions/Stack Pass from Inversion/Defender|Stack Pass from Inversion as the defender]] · **Both sides**: [[Transitions/Stack Pass from Inversion|Stack Pass from Inversion]]
+
 </section>
 
 

@@ -182,6 +182,8 @@ Defending the Triangle from De La Riva requires understanding the attack's progr
 **Opponent's Starting Position**: [[Positions/De La Riva Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Triangle Choke/from De La Riva/Attacker|Triangle Choke from De La Riva as the attacker]] · **Both sides**: [[Submissions/Triangle Choke/from De La Riva|Triangle Choke from De La Riva]]
+
 </section>
 
 

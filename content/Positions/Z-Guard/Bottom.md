@@ -202,6 +202,8 @@ The Z-Guard Bottom excels as a position that combines defensive soundness with o
 
 From a strategic perspective, Z-Guard Bottom represents a critical position in the modern guard retention hierarchy. It serves as an intermediary position between open guard and deep half guard, allowing practitioners to maintain distance against pressure passers while setting up transitions to more offensive positions. The position's effectiveness stems from its ability to nullify the opponent's weight advantage through proper framing and angle creation, while simultaneously threatening with sweeps that capitalize on the opponent's forward pressure. Understanding Z-Guard Bottom is essential for any serious competitor, as it addresses the fundamental problem of dealing with heavy top pressure while maintaining offensive capabilities.
 
+**Other side**: [[Positions/Z-Guard/Top|Z-Guard from the top]] · **Both sides**: [[Positions/Z-Guard|Z-Guard]]
+
 </section>
 
 
@@ -426,7 +428,7 @@ Start from flattened half guard or nearly-passed position. Bottom player must re
 
 ## Related Positions and Techniques
 
-- **[[Z-Guard Top]]** - Opponent's perspective - understanding top game helps improve bottom defense
+- **Z-Guard Top** - Opponent's perspective - understanding top game helps improve bottom defense
 - **[[Positions/Half Guard/Deep Half Guard]]** - Primary transition when knee shield is collapsed - critical backup position
 - **[[Positions/Half Guard/Lockdown]]** - Alternative half guard retention system when Z-Guard is compromised
 - **[[Positions/Half Guard]]** - Parent position category - Z-Guard is specialized variation

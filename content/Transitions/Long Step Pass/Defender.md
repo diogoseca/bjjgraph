@@ -183,6 +183,8 @@ The defensive hierarchy against the Long Step Pass follows three stages: prevent
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Top)
 
+**Other side**: [[Transitions/Long Step Pass/Attacker|Long Step Pass as the attacker]] · **Both sides**: [[Transitions/Long Step Pass|Long Step Pass]]
+
 </section>
 
 

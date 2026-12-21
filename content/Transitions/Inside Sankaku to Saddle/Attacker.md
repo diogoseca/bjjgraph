@@ -207,6 +207,8 @@ From the attacker perspective, the Inside Sankaku to Saddle transition represent
 
 **From Position**: [[Positions/Inside Sankaku]] (Top)
 
+**Other side**: [[Transitions/Inside Sankaku to Saddle/Defender|Inside Sankaku to Saddle as the defender]] · **Both sides**: [[Transitions/Inside Sankaku to Saddle|Inside Sankaku to Saddle]]
+
 </section>
 
 

@@ -192,6 +192,8 @@ The attacker perspective for the hip escape from front headlock focuses on the p
 
 **From Position**: [[Positions/Front Headlock]] (Bottom)
 
+**Other side**: [[Transitions/Hip Escape from Front Headlock/Defender|Hip Escape from Front Headlock as the defender]] · **Both sides**: [[Transitions/Hip Escape from Front Headlock|Hip Escape from Front Headlock]]
+
 </section>
 
 

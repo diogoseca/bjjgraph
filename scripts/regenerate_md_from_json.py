@@ -414,6 +414,11 @@ _AMBIGUITY_BASELINE = Path("tests/artifacts/wikilink_ambiguity_baseline.json")
 _ACCEPTING_AMBIGUITY = False   # set by --accept-ambiguity: the run rewrites the baseline instead
 
 
+# Where each move named on a position page leads (`resolve.move`). Printed every run, and a floor on a full one: with no
+# role page found, every move would print as plain words, and a page of plain words has no dead link to report.
+_LINK_STATS = {"role": 0, "page": 0, "words": 0}
+
+
 def _reset_family_stats():
     _FAMILY_RESOLVED.clear()
     _CROSS_FAMILY.clear()
@@ -472,6 +477,10 @@ def build_wikilink_resolver():
     # Pass" after it merged into Toreando Pass) should wikilink to the CANONICAL page,
     # not dangle. Map slugify(alias) -> canonical resolved path ("Category/Name").
     alias_to_canonical = {}
+    # LINKS1 (v1.411.0): the pages this run writes, and the techniques among them that have role pages. Read from the
+    # JSON, never from the .md on disk: a stale page, or one not written yet, must not decide a link.
+    page_paths, role_paths = {"game-over"}, set()
+    role_names = {}  # the file name of such a technique -> its path (`resolve.move`)
     for category, folder in CATEGORIES.items():
         folder_path = Path(folder)
         if not folder_path.exists():
@@ -487,6 +496,13 @@ def build_wikilink_resolver():
             rel = json_file.relative_to(folder_path).parent
             canonical_path = canonical_name if str(rel) == '.' else None
             cat_prefix = category if str(rel) == '.' else f"{category}/{rel}"
+            own_path = f"{cat_prefix}/{canonical_name}"
+            page_paths.add(own_path)
+            if category == "Positions" and detect_position_template_type(json_file, data) != "SINGLE":
+                page_paths.update((f"{own_path}/Top", f"{own_path}/Bottom"))
+            elif category in ("Transitions", "Submissions") and detect_transition_template_type(json_file, data) == "DUAL":
+                role_paths.add(own_path)
+                role_names.setdefault(canonical_name, own_path)
 
             # THE DISPLAY NAME IS ITS OWN ALIAS whenever it differs from the filename.
             # `index` is keyed by FILE STEM and `resolve()` renders f"{index[name]}/{name}", so the
@@ -559,6 +575,38 @@ def build_wikilink_resolver():
                 _CROSS_FAMILY.setdefault(bare, set()).add(page)
             return resolve(name)
 
+        # LINKS1 (v1.411.0). A position's data names its moves and their targets in free text ("Follow hips and
+        # re-center"), and `resolve` hands an unknown name back as it came. Written as a wikilink, that name became an
+        # address at the site root, and `/Attacker` after a submission family or a position named a page they do not
+        # have: 615 links to nowhere. So a position page writes both through these two, which link only a page that
+        # answers and otherwise print the bare words. scripts/check_internal_links.py checks the built site.
+        def move_link(name):
+            """A move a position names. THE RULE: a move is a technique first. Where a technique's file has this name
+            and the technique has role pages, the link is its Attacker page, whatever else carries the name. Only when
+            there is none does the name fall to the page it does have (a submission family), and then to its plain words.
+
+            `resolve` alone cannot decide this: it looks a name up in folder order, Positions first, so "Knee on Belly",
+            which Side Control lists as a move, led to the position it arrives in and not to the technique (29 links on 26
+            pages in the first draft of v1.411.0). Exact names only: a name that differs from a technique's by letter case
+            is a slip in the data, and stays plain words so that it is seen and corrected there."""
+            path = role_names.get(name) or resolve_here(name)
+            if path in role_paths:
+                _LINK_STATS["role"] += 1
+                return f"[[{path}/Attacker|{name}]]"
+            if path in page_paths:
+                _LINK_STATS["page"] += 1
+                return f"[[{path}|{name}]]"
+            _LINK_STATS["words"] += 1
+            return name
+
+        def page_link(name):
+            """Any other name: its page, else its words. "Half Guard/Top" (Demi Guard's data) names a role page."""
+            position, slash, role = name.partition("/")
+            path = resolve_here(position) + slash + role
+            return f"[[{path}]]" if path in page_paths else name
+
+        resolve_here.move = move_link
+        resolve_here.page = page_link
         resolve_here.page_exists = page_exists
         resolve_here.family_exists = family_exists
         resolve_here.for_page = for_page
@@ -821,6 +869,9 @@ def aggregate_submission_variants(data, json_path):
             sr = variant_data['success_rate']
             variants_comparison.append({
                 'variant_name': variant_ref['name'],
+                # Its page is the FILE's name, not the variation's: three families name one in full ("Armbar from
+                # Triangle Control") where the file is "from Triangle Control" (LINKS1, v1.411.0).
+                'page_name': variant_file.stem,
                 'from_position': from_pos,
                 # Seat the attacker plays from (Top/Bottom), parsed from "Position/Role".
                 'seat': from_pos.split('/')[1] if '/' in from_pos else '',
@@ -1102,10 +1153,12 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
 
         # Render bottom page
         position_name = data.get('name', json_path.stem)  # Use position name for clean URLs
+        content_path = str(json_path.relative_to(Path('content')).with_suffix(''))  # the hub's page, as techniques pass it
         bottom_template = load_template(category, "TEMPLATE-BOTTOM.md.jinja2")
         bottom_content = bottom_template.render(
             bottom=data['bottom'],
             position_name=position_name,
+            content_path=content_path,
             resolve=resolve_fn,
             **position_extras,
         )
@@ -1119,6 +1172,7 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
         top_content = top_template.render(
             top=data['top'],
             position_name=position_name,
+            content_path=content_path,
             resolve=resolve_fn,
             **position_extras,
         )
@@ -1195,6 +1249,8 @@ def _print_render_coverage(scope, framed_here=None):
     print(f"  family-aware wikilinks: {len(_FAMILY_RESOLVED)} resolved inside the linking page's own family;"
           f" {cross_pages} still cross-family across {len(_CROSS_FAMILY)} names (sorted-first fallback)"
           + (". Worst: " + "; ".join(f"{n!r} from {len(p)} pages" for n, p in worst) if worst else ""))
+    print(f"  moves named on position pages: {_LINK_STATS['role']} link an Attacker page,"
+          f" {_LINK_STATS['page']} the page they have instead, {_LINK_STATS['words']} have no page (plain words)")
     print(f"  family variant refs: {_VARIANT_STATS['found']} resolved"
           f" / {_VARIANT_STATS['missing']} unresolved / {_VARIANT_STATS['errors']} errored")
     print(f"  stale pages left by skipped files: {_STALE_STATS['pages']}"
@@ -1371,6 +1427,12 @@ def process_all_categories(dry_run=False):
                "templates. Refusing to report success")
         print(f"✗ {msg}")
         all_failures.append(("<render coverage floor>", msg))
+
+    if _LINK_STATS["role"] == 0:
+        msg = ("coverage floor: not one move on a position page was linked to its Attacker page — the resolver "
+               "found no role pages, so every move printed as plain words. Refusing to report success")
+        print(f"✗ {msg}")
+        all_failures.append(("<move link floor>", msg))
 
     # THE SWALLOW CHECK. Absences were minted at load and NONE of them reached a render
     # filter — so somewhere between the two a null was quietly turned back into a number or

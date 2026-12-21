@@ -222,6 +222,8 @@ The Choke from Crucifix is a devastating finishing technique that capitalizes on
 **From Position**: [[Positions/Crucifix]] (Top)
 
 
+**Other side**: [[Submissions/Choke from Crucifix/Defender|Choke from Crucifix as the defender]] · **Both sides**: [[Submissions/Choke from Crucifix|Choke from Crucifix]]
+
 </section>
 
 

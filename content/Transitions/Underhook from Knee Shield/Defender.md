@@ -167,6 +167,8 @@ As the defender (top player) against the Underhook from Knee Shield, your object
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Underhook from Knee Shield/Attacker|Underhook from Knee Shield as the attacker]] · **Both sides**: [[Transitions/Underhook from Knee Shield|Underhook from Knee Shield]]
+
 </section>
 
 

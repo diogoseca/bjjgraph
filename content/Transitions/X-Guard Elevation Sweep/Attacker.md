@@ -190,6 +190,8 @@ The sweep integrates into the broader inverted guard offensive system as the pri
 
 **From Position**: [[Positions/Inverted Guard]] (Bottom)
 
+**Other side**: [[Transitions/X-Guard Elevation Sweep/Defender|X-Guard Elevation Sweep as the defender]] · **Both sides**: [[Transitions/X-Guard Elevation Sweep|X-Guard Elevation Sweep]]
+
 </section>
 
 

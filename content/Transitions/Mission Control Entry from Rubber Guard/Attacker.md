@@ -207,6 +207,8 @@ From the attacker's perspective, entering Mission Control from Rubber Guard is a
 
 **From Position**: [[Positions/Rubber Guard]] (Bottom)
 
+**Other side**: [[Transitions/Mission Control Entry from Rubber Guard/Defender|Mission Control Entry from Rubber Guard as the defender]] · **Both sides**: [[Transitions/Mission Control Entry from Rubber Guard|Mission Control Entry from Rubber Guard]]
+
 </section>
 
 

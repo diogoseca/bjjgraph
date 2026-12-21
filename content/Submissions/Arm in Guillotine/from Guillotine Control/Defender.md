@@ -176,6 +176,8 @@ Defending the arm-in guillotine from guillotine control is one of the most urgen
 **Opponent's Starting Position**: [[Positions/Guillotine Control]] (Top)
 
 
+**Other side**: [[Submissions/Arm in Guillotine/from Guillotine Control/Attacker|Arm in Guillotine from Guillotine Control as the attacker]] · **Both sides**: [[Submissions/Arm in Guillotine/from Guillotine Control|Arm in Guillotine from Guillotine Control]]
+
 </section>
 
 

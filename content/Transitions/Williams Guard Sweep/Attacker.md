@@ -217,6 +217,8 @@ Executing the Williams Guard Sweep requires precise coordination between shoulde
 
 **From Position**: [[Positions/Williams Guard]] (Bottom)
 
+**Other side**: [[Transitions/Williams Guard Sweep/Defender|Williams Guard Sweep as the defender]] · **Both sides**: [[Transitions/Williams Guard Sweep|Williams Guard Sweep]]
+
 </section>
 
 

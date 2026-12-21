@@ -168,6 +168,8 @@ As the defender against Pull Guard from Ground, you are the top player whose opp
 
 **Opponent's Starting Position**: [[Positions/Standing Guard]] (Bottom)
 
+**Other side**: [[Transitions/Pull Guard from Ground/Attacker|Pull Guard from Ground as the attacker]] · **Both sides**: [[Transitions/Pull Guard from Ground|Pull Guard from Ground]]
+
 </section>
 
 

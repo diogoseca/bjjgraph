@@ -184,6 +184,8 @@ Timing is the critical factor that separates successful butterfly hook recoverie
 
 **From Position**: [[Positions/Double Unders]] (Bottom)
 
+**Other side**: [[Transitions/Butterfly Hook Recovery/Defender|Butterfly Hook Recovery as the defender]] · **Both sides**: [[Transitions/Butterfly Hook Recovery|Butterfly Hook Recovery]]
+
 </section>
 
 

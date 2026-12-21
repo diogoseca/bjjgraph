@@ -186,6 +186,8 @@ As the bottom player in Reverse Half Guard, you face a unique recovery challenge
 
 **From Position**: [[Positions/Half Guard/Reverse Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Guard Recovery from Reverse Half Guard/Defender|Guard Recovery from Reverse Half Guard as the defender]] · **Both sides**: [[Transitions/Guard Recovery from Reverse Half Guard|Guard Recovery from Reverse Half Guard]]
+
 </section>
 
 

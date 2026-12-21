@@ -186,6 +186,8 @@ From the attacker perspective, executing the Roll from Rodeo Ride requires readi
 
 **From Position**: [[Positions/Rodeo Ride]] (Bottom)
 
+**Other side**: [[Transitions/Roll from Rodeo Ride/Defender|Roll from Rodeo Ride as the defender]] · **Both sides**: [[Transitions/Roll from Rodeo Ride|Roll from Rodeo Ride]]
+
 </section>
 
 

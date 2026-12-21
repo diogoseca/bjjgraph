@@ -195,6 +195,8 @@ Successful defense also requires accepting that the front headlock itself is a c
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
 
+**Other side**: [[Transitions/Front Headlock to Back/Attacker|Front Headlock to Back as the attacker]] · **Both sides**: [[Transitions/Front Headlock to Back|Front Headlock to Back]]
+
 </section>
 
 

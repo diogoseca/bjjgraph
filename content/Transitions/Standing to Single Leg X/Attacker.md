@@ -221,6 +221,8 @@ The Standing to Single Leg X transition is a fundamental guard pull entry that c
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Standing to Single Leg X/Defender|Standing to Single Leg X as the defender]] · **Both sides**: [[Transitions/Standing to Single Leg X|Standing to Single Leg X]]
+
 </section>
 
 

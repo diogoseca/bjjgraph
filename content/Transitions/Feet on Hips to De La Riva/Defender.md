@@ -152,6 +152,8 @@ As the top player facing an opponent in feet on hips guard, your primary concern
 
 **Opponent's Starting Position**: [[Positions/Feet on Hips Guard]] (Bottom)
 
+**Other side**: [[Transitions/Feet on Hips to De La Riva/Attacker|Feet on Hips to De La Riva as the attacker]] · **Both sides**: [[Transitions/Feet on Hips to De La Riva|Feet on Hips to De La Riva]]
+
 </section>
 
 

@@ -192,6 +192,8 @@ As the attacker executing the Underhook Sweep from Pocket Half Guard, your objec
 
 **From Position**: [[Positions/Half Guard/Pocket Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Underhook Sweep from Pocket Half/Defender|Underhook Sweep from Pocket Half as the defender]] · **Both sides**: [[Transitions/Underhook Sweep from Pocket Half|Underhook Sweep from Pocket Half]]
+
 </section>
 
 

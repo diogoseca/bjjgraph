@@ -198,6 +198,8 @@ Defending the heel hook from ushiro ashi-garami requires immediate recognition o
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
 
+**Other side**: [[Submissions/Heel Hook/from Ushiro Ashi/Attacker|Heel Hook from Ushiro Ashi as the attacker]] · **Both sides**: [[Submissions/Heel Hook/from Ushiro Ashi|Heel Hook from Ushiro Ashi]]
+
 </section>
 
 

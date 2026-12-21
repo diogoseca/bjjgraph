@@ -228,6 +228,8 @@ Attacking with the Ezekiel Choke from inside closed guard requires precise timin
 **From Position**: [[Positions/Closed Guard]] (Top)
 
 
+**Other side**: [[Submissions/Ezekiel Choke/from Closed Guard/Defender|Ezekiel Choke from Closed Guard as the defender]] · **Both sides**: [[Submissions/Ezekiel Choke/from Closed Guard|Ezekiel Choke from Closed Guard]]
+
 </section>
 
 

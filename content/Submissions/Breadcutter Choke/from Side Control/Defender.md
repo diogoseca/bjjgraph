@@ -186,6 +186,8 @@ Defending the Breadcutter Choke from Side Control requires early recognition of 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Breadcutter Choke/from Side Control/Attacker|Breadcutter Choke from Side Control as the attacker]] · **Both sides**: [[Submissions/Breadcutter Choke/from Side Control|Breadcutter Choke from Side Control]]
+
 </section>
 
 

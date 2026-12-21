@@ -181,6 +181,8 @@ Defending Tai Otoshi requires understanding the throw's mechanical dependencies 
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Tai Otoshi/Attacker|Tai Otoshi as the attacker]] · **Both sides**: [[Transitions/Tai Otoshi|Tai Otoshi]]
+
 </section>
 
 

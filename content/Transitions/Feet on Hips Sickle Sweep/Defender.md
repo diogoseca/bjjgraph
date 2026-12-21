@@ -152,6 +152,8 @@ Defending the Feet on Hips Sickle Sweep requires understanding the sweep's mecha
 
 **Opponent's Starting Position**: [[Positions/Feet on Hips Guard]] (Bottom)
 
+**Other side**: [[Transitions/Feet on Hips Sickle Sweep/Attacker|Feet on Hips Sickle Sweep as the attacker]] · **Both sides**: [[Transitions/Feet on Hips Sickle Sweep|Feet on Hips Sickle Sweep]]
+
 </section>
 
 

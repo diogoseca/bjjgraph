@@ -197,6 +197,8 @@ The defender's primary tools are posture management to resist off-balancing, hip
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Ippon Seoi Nage/Attacker|Ippon Seoi Nage as the attacker]] · **Both sides**: [[Transitions/Ippon Seoi Nage|Ippon Seoi Nage]]
+
 </section>
 
 

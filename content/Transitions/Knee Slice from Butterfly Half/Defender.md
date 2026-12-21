@@ -191,6 +191,8 @@ Defending the knee slice from butterfly half guard bottom centers on preserving 
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Butterfly Half Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Slice from Butterfly Half/Attacker|Knee Slice from Butterfly Half as the attacker]] · **Both sides**: [[Transitions/Knee Slice from Butterfly Half|Knee Slice from Butterfly Half]]
+
 </section>
 
 

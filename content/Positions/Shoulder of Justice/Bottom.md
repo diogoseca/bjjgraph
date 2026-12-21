@@ -169,6 +169,8 @@ The Shoulder of Justice Bottom position represents one of the most uncomfortable
 
 From the bottom perspective, your primary objective is to relieve the shoulder pressure while preventing submissions and creating opportunities for escape or guard recovery. The psychological challenge of this position is significant - the pressure is designed to force reactive movements that open offensive pathways for your opponent. Understanding the dilemma structure inherent in this position is critical: attempting to push away with your near arm exposes you to kimuras, turning away opens north-south transitions, shrimping allows mount advancement, and bringing your far arm across creates arm triangle opportunities. Success from bottom requires patience, proper breathing techniques, systematic pressure relief, and recognition of genuine escape windows rather than reactive desperation movements that play into your opponent's control strategy.
 
+**Other side**: [[Positions/Shoulder of Justice/Top|Shoulder of Justice from the top]] · **Both sides**: [[Positions/Shoulder of Justice|Shoulder of Justice]]
+
 </section>
 
 

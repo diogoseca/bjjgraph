@@ -227,6 +227,8 @@ As the attacker executing the Deep Half Sweep, your objective is to leverage you
 
 **From Position**: [[Positions/Half Guard/Deep Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Deep Half Sweep/Defender|Deep Half Sweep as the defender]] · **Both sides**: [[Transitions/Deep Half Sweep|Deep Half Sweep]]
+
 </section>
 
 

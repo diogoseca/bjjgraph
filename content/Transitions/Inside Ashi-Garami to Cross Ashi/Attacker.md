@@ -227,6 +227,8 @@ Strategically, this transition serves as an essential response when opponents su
 
 **From Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Inside Ashi-Garami to Cross Ashi/Defender|Inside Ashi-Garami to Cross Ashi as the defender]] · **Both sides**: [[Transitions/Inside Ashi-Garami to Cross Ashi|Inside Ashi-Garami to Cross Ashi]]
+
 </section>
 
 

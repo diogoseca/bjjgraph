@@ -156,6 +156,8 @@ Advanced defenders treat the Grip Break and Face attempt as a predictable sequen
 
 **Opponent's Starting Position**: [[Positions/Back Control/Standing Back Control]] (Bottom)
 
+**Other side**: [[Transitions/Grip Break and Face/Attacker|Grip Break and Face as the attacker]] · **Both sides**: [[Transitions/Grip Break and Face|Grip Break and Face]]
+
 </section>
 
 

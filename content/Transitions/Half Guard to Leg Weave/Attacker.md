@@ -213,6 +213,8 @@ Pair the weaving arm with head position and control of the opposing elbow. This 
 
 **From Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Half Guard to Leg Weave/Defender|Half Guard to Leg Weave as the defender]] · **Both sides**: [[Transitions/Half Guard to Leg Weave|Half Guard to Leg Weave]]
+
 </section>
 
 

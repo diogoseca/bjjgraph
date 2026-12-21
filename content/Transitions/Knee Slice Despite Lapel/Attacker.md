@@ -215,6 +215,8 @@ Strategically, this pass is most effective when combined with systematic lapel c
 
 **From Position**: [[Positions/Lapel Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Slice Despite Lapel/Defender|Knee Slice Despite Lapel as the defender]] · **Both sides**: [[Transitions/Knee Slice Despite Lapel|Knee Slice Despite Lapel]]
+
 </section>
 
 

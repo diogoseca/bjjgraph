@@ -192,6 +192,8 @@ Defending the Short Choke from Seat Belt Control Back requires recognizing the c
 **Opponent's Starting Position**: [[Positions/Back Control/Seat Belt Control Back]] (Top)
 
 
+**Other side**: [[Submissions/Short Choke/from Seat Belt Control Back/Attacker|Short Choke from Seat Belt Control Back as the attacker]] · **Both sides**: [[Submissions/Short Choke/from Seat Belt Control Back|Short Choke from Seat Belt Control Back]]
+
 </section>
 
 

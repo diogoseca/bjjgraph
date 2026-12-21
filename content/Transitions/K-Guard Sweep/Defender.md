@@ -152,6 +152,8 @@ Defending the K-Guard Sweep requires understanding the mechanical sequence that 
 
 **Opponent's Starting Position**: [[Positions/K-Guard]] (Bottom)
 
+**Other side**: [[Transitions/K-Guard Sweep/Attacker|K-Guard Sweep as the attacker]] · **Both sides**: [[Transitions/K-Guard Sweep|K-Guard Sweep]]
+
 </section>
 
 

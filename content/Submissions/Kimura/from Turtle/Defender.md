@@ -182,6 +182,8 @@ Defending the Kimura from turtle requires immediate recognition and decisive act
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Turtle/Attacker|Kimura from Turtle as the attacker]] · **Both sides**: [[Submissions/Kimura/from Turtle|Kimura from Turtle]]
+
 </section>
 
 

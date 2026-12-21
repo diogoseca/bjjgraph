@@ -186,6 +186,8 @@ As the attacker executing the counter entangle, your objective is to transition 
 
 **From Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Counter Entangle to 50-50 from Ashi/Defender|Counter Entangle to 50-50 from Ashi as the defender]] · **Both sides**: [[Transitions/Counter Entangle to 50-50 from Ashi|Counter Entangle to 50-50 from Ashi]]
+
 </section>
 
 

@@ -186,6 +186,8 @@ As the attacker executing the Rear Clinch to Body Lock, your objective is to con
 
 **From Position**: [[Positions/Standing Rear Clinch]] (Top)
 
+**Other side**: [[Transitions/Rear Clinch to Body Lock/Defender|Rear Clinch to Body Lock as the defender]] · **Both sides**: [[Transitions/Rear Clinch to Body Lock|Rear Clinch to Body Lock]]
+
 </section>
 
 

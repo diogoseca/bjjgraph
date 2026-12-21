@@ -192,6 +192,8 @@ Defending the Bow and Arrow Choke from the Truck position requires addressing tw
 **Opponent's Starting Position**: [[Positions/Twister Control/Truck]] (Top)
 
 
+**Other side**: [[Submissions/Bow and Arrow Choke/from Truck/Attacker|Bow and Arrow Choke from Truck as the attacker]] · **Both sides**: [[Submissions/Bow and Arrow Choke/from Truck|Bow and Arrow Choke from Truck]]
+
 </section>
 
 

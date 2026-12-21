@@ -196,6 +196,8 @@ Successful escape from North-South bottom requires a combination of hip mobility
 
 The position demands mental toughness and technical precision. Panic and explosive scrambling typically fail against experienced top players who can ride out frantic movements and reestablish control. Instead, systematic escape sequences focusing on hip mobility, shoulder frames, and knee insertion create reliable pathways back to guard or neutral positions. Understanding your opponent's weight distribution and balance points allows you to time your escape attempts when they're most vulnerable during submission attacks or position transitions.
 
+**Other side**: [[Positions/North-South/Top|North-South from the top]] · **Both sides**: [[Positions/North-South|North-South]]
+
 </section>
 
 
@@ -269,23 +271,23 @@ The position demands mental toughness and technical precision. Panic and explosi
 <p class="section-subtitle">What should you do from North-South (Bottom)?</p>
 
 **If opponent maintains heavy chest pressure with arms controlled:**
-- Execute **[[Create frames with forearms/Attacker|Create frames with forearms]]** → [[Breathing space]] (Probability: 60%)
-- Execute **[[Small hip escapes/Attacker|Small hip escapes]]** → [[Cumulative space creation]] (Probability: 50%)
+- Execute **Create frames with forearms** → Breathing space (Probability: 60%)
+- Execute **Small hip escapes** → Cumulative space creation (Probability: 50%)
 
 
 **If opponent attempts North-South choke:**
-- Execute **[[Frame against chest/Attacker|Frame against chest]]** → [[Positions/Half Guard]] (Probability: 45%)
-- Execute **[[Hip escape to side/Attacker|Hip escape to side]]** → [[Positions/Open Guard]] (Probability: 40%)
+- Execute **Frame against chest** → [[Positions/Half Guard]] (Probability: 45%)
+- Execute **Hip escape to side** → [[Positions/Open Guard]] (Probability: 40%)
 
 
 **If opponent transitions toward mount:**
-- Execute **[[Insert knee shield/Attacker|Insert knee shield]]** → [[Positions/Half Guard]] (Probability: 55%)
-- Execute **[[Turn to turtle/Attacker|Turn to turtle]]** → [[Positions/Turtle]] (Probability: 50%)
+- Execute **Insert knee shield** → [[Positions/Half Guard]] (Probability: 55%)
+- Execute **Turn to turtle** → [[Positions/Turtle]] (Probability: 50%)
 
 
 **If opponent isolates one arm for kimura:**
-- Execute **[[Bridge and roll/Attacker|Bridge and roll]]** → [[Positions/Side Control]] (Probability: 35%)
-- Execute **[[Defend grip and frame/Attacker|Defend grip and frame]]** → [[Positions/Closed Guard]] (Probability: 30%)
+- Execute **Bridge and roll** → [[Positions/Side Control]] (Probability: 35%)
+- Execute **Defend grip and frame** → [[Positions/Closed Guard]] (Probability: 30%)
 
 
 

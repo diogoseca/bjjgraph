@@ -152,6 +152,8 @@ Defending against the hip escape from cross body ride requires the top player to
 
 **Opponent's Starting Position**: [[Positions/Cross Body Ride]] (Bottom)
 
+**Other side**: [[Transitions/Hip Escape from Cross Body Ride/Attacker|Hip Escape from Cross Body Ride as the attacker]] · **Both sides**: [[Transitions/Hip Escape from Cross Body Ride|Hip Escape from Cross Body Ride]]
+
 </section>
 
 

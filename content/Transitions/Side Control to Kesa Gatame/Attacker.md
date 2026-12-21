@@ -207,6 +207,8 @@ Executing the transition to Kesa Gatame from side control requires a coordinated
 
 **From Position**: [[Positions/Side Control]] (Top)
 
+**Other side**: [[Transitions/Side Control to Kesa Gatame/Defender|Side Control to Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Side Control to Kesa Gatame|Side Control to Kesa Gatame]]
+
 </section>
 
 

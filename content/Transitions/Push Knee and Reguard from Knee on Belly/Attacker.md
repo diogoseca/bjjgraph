@@ -207,6 +207,8 @@ Executing the Push Knee and Reguard escape requires coordinating three simultane
 
 **From Position**: [[Positions/Knee on Belly]] (Bottom)
 
+**Other side**: [[Transitions/Push Knee and Reguard from Knee on Belly/Defender|Push Knee and Reguard from Knee on Belly as the defender]] · **Both sides**: [[Transitions/Push Knee and Reguard from Knee on Belly|Push Knee and Reguard from Knee on Belly]]
+
 </section>
 
 

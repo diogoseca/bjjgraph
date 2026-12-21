@@ -186,6 +186,8 @@ As the person caught in straight ankle lock control, executing this counter requ
 
 **From Position**: [[Positions/Straight Ankle Lock Control]] (Top)
 
+**Other side**: [[Transitions/Counter from Ankle Lock/Defender|Counter from Ankle Lock as the defender]] · **Both sides**: [[Transitions/Counter from Ankle Lock|Counter from Ankle Lock]]
+
 </section>
 
 

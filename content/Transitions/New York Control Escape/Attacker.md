@@ -186,6 +186,8 @@ Executing the New York Control Escape requires the top player to override natura
 
 **From Position**: [[Positions/Rubber Guard/New York Control]] (Top)
 
+**Other side**: [[Transitions/New York Control Escape/Defender|New York Control Escape as the defender]] · **Both sides**: [[Transitions/New York Control Escape|New York Control Escape]]
+
 </section>
 
 

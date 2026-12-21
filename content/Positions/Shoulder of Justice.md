@@ -275,7 +275,7 @@ This position is particularly effective in both gi and no-gi contexts, as it com
 
 - **[[Submissions/North-South Choke/from Shoulder of Justice/Attacker|North-South Choke from Shoulder of Justice]]** (9% of attempts)
 
-- **[[Positions/Knee on Belly/Attacker|Knee on Belly]]** (9% of attempts)
+- **[[Transitions/Knee on Belly/Attacker|Knee on Belly]]** (9% of attempts)
 
 - **[[Transitions/Shoulder of Justice Kimura Setup/Attacker|Shoulder of Justice Kimura Setup]]** (10% of attempts)
 

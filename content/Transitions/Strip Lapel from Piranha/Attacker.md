@@ -186,6 +186,8 @@ As the top player executing the Strip Lapel from Piranha, your primary objective
 
 **From Position**: [[Positions/Piranha Guard]] (Top)
 
+**Other side**: [[Transitions/Strip Lapel from Piranha/Defender|Strip Lapel from Piranha as the defender]] · **Both sides**: [[Transitions/Strip Lapel from Piranha|Strip Lapel from Piranha]]
+
 </section>
 
 

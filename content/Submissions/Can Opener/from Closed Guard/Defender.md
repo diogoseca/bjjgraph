@@ -192,6 +192,8 @@ Defending the Can Opener is among the most safety-critical defensive skills in B
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Top)
 
 
+**Other side**: [[Submissions/Can Opener/from Closed Guard/Attacker|Can Opener from Closed Guard as the attacker]] · **Both sides**: [[Submissions/Can Opener/from Closed Guard|Can Opener from Closed Guard]]
+
 </section>
 
 

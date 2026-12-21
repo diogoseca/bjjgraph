@@ -217,6 +217,8 @@ This is a flexibility- and timing-dependent transition. The attacker must load w
 
 **From Position**: [[Positions/De La Riva Guard]] (Bottom)
 
+**Other side**: [[Transitions/De La Riva to Inverted Guard/Defender|De La Riva to Inverted Guard as the defender]] · **Both sides**: [[Transitions/De La Riva to Inverted Guard|De La Riva to Inverted Guard]]
+
 </section>
 
 

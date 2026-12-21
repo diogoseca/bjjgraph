@@ -192,6 +192,8 @@ As the bottom player executing the Elbow Escape from 3-4 Mount, your objective i
 
 **From Position**: [[Positions/Mount/3-4 Mount]] (Bottom)
 
+**Other side**: [[Transitions/Elbow Escape from 3-4 Mount/Defender|Elbow Escape from 3-4 Mount as the defender]] · **Both sides**: [[Transitions/Elbow Escape from 3-4 Mount|Elbow Escape from 3-4 Mount]]
+
 </section>
 
 

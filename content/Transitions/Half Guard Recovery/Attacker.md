@@ -184,6 +184,8 @@ Strategically, half guard recovery is preferred over other escape options when y
 
 **From Position**: [[Positions/Leg Drag Control]] (Bottom)
 
+**Other side**: [[Transitions/Half Guard Recovery/Defender|Half Guard Recovery as the defender]] · **Both sides**: [[Transitions/Half Guard Recovery|Half Guard Recovery]]
+
 </section>
 
 

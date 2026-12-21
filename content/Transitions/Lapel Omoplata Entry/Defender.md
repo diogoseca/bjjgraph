@@ -164,6 +164,8 @@ The defensive timing window is narrow but decisive. Early recognition—before t
 
 **Opponent's Starting Position**: [[Positions/Lapel Guard]] (Bottom)
 
+**Other side**: [[Transitions/Lapel Omoplata Entry/Attacker|Lapel Omoplata Entry as the attacker]] · **Both sides**: [[Transitions/Lapel Omoplata Entry|Lapel Omoplata Entry]]
+
 </section>
 
 

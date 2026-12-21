@@ -217,12 +217,12 @@ Strategically, this finish serves as the primary payoff for invisible collar pos
 
 ## Related Submissions
 
-- [[Submissions/Rear Naked Choke/Rear Naked Choke]]
-- [[Submissions/Bow and Arrow Choke/Bow and Arrow Choke]]
-- [[Submissions/Cross Collar Choke/Cross Collar Choke]]
-- [[Armbar Finish]]
-- [[Submissions/Body Triangle RNC/Body Triangle RNC]]
-- [[Submissions/Ezekiel Choke/Ezekiel Choke]]
+- [[Submissions/Rear Naked Choke]]
+- [[Submissions/Bow and Arrow Choke]]
+- [[Submissions/Cross Collar Choke]]
+- Armbar Finish
+- [[Submissions/Rear Naked Choke/from Body Triangle|Body Triangle RNC]]
+- [[Submissions/Ezekiel Choke]]
 
 
 </section>
@@ -233,12 +233,12 @@ Strategically, this finish serves as the primary payoff for invisible collar pos
 
 - [[Positions/Rubber Guard/Invisible Collar]] - Starting position for this finish
 - [[Positions/Back Control]] - Fallback position on failed attempt
-- [[Submissions/Rear Naked Choke/Rear Naked Choke]] - Primary alternative when collar grip is defended
+- [[Submissions/Rear Naked Choke]] - Primary alternative when collar grip is defended
 - [[Transitions/Armbar from Back Transition]] - Chain attack when opponent extends arms to defend collar
-- [[Submissions/Bow and Arrow Choke/Bow and Arrow Choke]] - Alternative collar finish variation from back control
+- [[Submissions/Bow and Arrow Choke]] - Alternative collar finish variation from back control
 - [[Positions/Back Control/Body Triangle]] - Enhanced control platform for finishing stability
 - [[Positions/Crucifix]] - Transition target when opponent turns into collar side
-- [[Submissions/Cross Collar Choke/Cross Collar Choke]] - Parent submission family with front-facing variations
+- [[Submissions/Cross Collar Choke]] - Parent submission family with front-facing variations
 
 
 </section>

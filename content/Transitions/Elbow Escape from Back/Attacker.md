@@ -213,6 +213,8 @@ Executing the elbow escape from back control requires systematic dismantling of 
 
 **From Position**: [[Positions/Back Control]] (Bottom)
 
+**Other side**: [[Transitions/Elbow Escape from Back/Defender|Elbow Escape from Back as the defender]] · **Both sides**: [[Transitions/Elbow Escape from Back|Elbow Escape from Back]]
+
 </section>
 
 

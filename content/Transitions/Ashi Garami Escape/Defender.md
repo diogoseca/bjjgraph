@@ -175,6 +175,8 @@ Effective ashi garami retention demands active grip management, constant hip fol
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami]] (Top)
 
+**Other side**: [[Transitions/Ashi Garami Escape/Attacker|Ashi Garami Escape as the attacker]] · **Both sides**: [[Transitions/Ashi Garami Escape|Ashi Garami Escape]]
+
 </section>
 
 

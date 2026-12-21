@@ -154,6 +154,8 @@ Successful collar drag defense operates on three timelines: prevention (denying 
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Collar Drag/Attacker|Collar Drag as the attacker]] · **Both sides**: [[Transitions/Collar Drag|Collar Drag]]
+
 </section>
 
 

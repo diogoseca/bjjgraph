@@ -160,6 +160,8 @@ Defending against the Transition to Quarter Guard requires recognizing the early
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Half Guard to Quarter Guard/Attacker|Half Guard to Quarter Guard as the attacker]] · **Both sides**: [[Transitions/Half Guard to Quarter Guard|Half Guard to Quarter Guard]]
+
 </section>
 
 

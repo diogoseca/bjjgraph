@@ -169,6 +169,8 @@ Defending the Gift Wrap Armbar requires recognizing the attack early and address
 **Opponent's Starting Position**: [[Positions/Gift Wrap]] (Top)
 
 
+**Other side**: [[Submissions/Gift Wrap Armbar/from Gift Wrap/Attacker|Gift Wrap Armbar from Gift Wrap as the attacker]] · **Both sides**: [[Submissions/Gift Wrap Armbar/from Gift Wrap|Gift Wrap Armbar from Gift Wrap]]
+
 </section>
 
 

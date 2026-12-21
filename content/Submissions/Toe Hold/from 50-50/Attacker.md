@@ -222,6 +222,8 @@ The toe hold from 50-50 has gained significant prominence in modern no-gi compet
 **From Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from 50-50/Defender|Toe Hold from 50-50 as the defender]] · **Both sides**: [[Submissions/Toe Hold/from 50-50|Toe Hold from 50-50]]
+
 </section>
 
 

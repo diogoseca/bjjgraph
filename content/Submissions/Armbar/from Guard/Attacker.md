@@ -212,6 +212,8 @@ The armbar from guard is one of the most fundamental and highest-percentage subm
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Armbar/from Guard/Defender|Armbar from Guard as the defender]] · **Both sides**: [[Submissions/Armbar/from Guard|Armbar from Guard]]
+
 </section>
 
 

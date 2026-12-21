@@ -227,6 +227,8 @@ At competition level, the mounted triangle is devastating because it combines po
 
 **From Position**: [[Positions/Mount/3-4 Mount]] (Top)
 
+**Other side**: [[Transitions/Triangle from Mount/Defender|Triangle from Mount as the defender]] · **Both sides**: [[Transitions/Triangle from Mount|Triangle from Mount]]
+
 </section>
 
 

@@ -209,6 +209,8 @@ The original Buggy entry works beneath side-control chest pressure. While its lo
 
 **Opponent's Starting Position**: [[Positions/Buggy Choke]] (Top)
 
+**Other side**: [[Transitions/Buggy Choke to Front Headlock/Attacker|Buggy Choke to Front Headlock as the attacker]] · **Both sides**: [[Transitions/Buggy Choke to Front Headlock|Buggy Choke to Front Headlock]]
+
 </section>
 
 

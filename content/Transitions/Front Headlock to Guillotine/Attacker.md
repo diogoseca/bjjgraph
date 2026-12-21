@@ -215,6 +215,8 @@ The Front Headlock to Guillotine is a cornerstone technique in no-gi grappling a
 
 **From Position**: [[Positions/Front Headlock]] (Top)
 
+**Other side**: [[Transitions/Front Headlock to Guillotine/Defender|Front Headlock to Guillotine as the defender]] · **Both sides**: [[Transitions/Front Headlock to Guillotine|Front Headlock to Guillotine]]
+
 </section>
 
 

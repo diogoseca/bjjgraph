@@ -186,6 +186,8 @@ The Shoulder of Justice to Mount transition from the attacker's perspective cent
 
 **From Position**: [[Positions/Shoulder of Justice]] (Top)
 
+**Other side**: [[Transitions/Shoulder of Justice to Mount/Defender|Shoulder of Justice to Mount as the defender]] · **Both sides**: [[Transitions/Shoulder of Justice to Mount|Shoulder of Justice to Mount]]
+
 </section>
 
 

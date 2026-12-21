@@ -207,6 +207,8 @@ Executing the transition to feet on hips guard requires precise coordination of 
 
 **From Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Open Guard to Feet on Hips Guard/Defender|Open Guard to Feet on Hips Guard as the defender]] · **Both sides**: [[Transitions/Open Guard to Feet on Hips Guard|Open Guard to Feet on Hips Guard]]
+
 </section>
 
 

@@ -154,6 +154,8 @@ As the top player against Squid Guard, the moment you strip the lapel grip or cl
 
 **Opponent's Starting Position**: [[Positions/Squid Guard]] (Bottom)
 
+**Other side**: [[Transitions/Guard Recovery from Squid Guard/Attacker|Guard Recovery from Squid Guard as the attacker]] · **Both sides**: [[Transitions/Guard Recovery from Squid Guard|Guard Recovery from Squid Guard]]
+
 </section>
 
 

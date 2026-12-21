@@ -152,6 +152,8 @@ As the defender in combat base facing sweep attempts, your primary objective is 
 
 **Opponent's Starting Position**: [[Positions/Combat Base]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Combat Base/Attacker|Sweep from Combat Base as the attacker]] · **Both sides**: [[Transitions/Sweep from Combat Base|Sweep from Combat Base]]
+
 </section>
 
 

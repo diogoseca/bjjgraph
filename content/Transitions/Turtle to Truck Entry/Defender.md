@@ -164,6 +164,8 @@ The most dangerous moment for the defender is the transition between recognizing
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Turtle to Truck Entry/Attacker|Turtle to Truck Entry as the attacker]] · **Both sides**: [[Transitions/Turtle to Truck Entry|Turtle to Truck Entry]]
+
 </section>
 
 

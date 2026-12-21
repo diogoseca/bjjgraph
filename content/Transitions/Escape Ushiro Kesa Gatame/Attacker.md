@@ -213,6 +213,8 @@ Executing the hip escape from Ushiro Kesa Gatame requires disciplined sequencing
 
 **From Position**: [[Positions/Side Control/Ushiro Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Escape Ushiro Kesa Gatame/Defender|Escape Ushiro Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Escape Ushiro Kesa Gatame|Escape Ushiro Kesa Gatame]]
+
 </section>
 
 

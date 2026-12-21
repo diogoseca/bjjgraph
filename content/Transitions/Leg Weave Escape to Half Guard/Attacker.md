@@ -207,6 +207,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **From Position**: [[Positions/Leg Weave]] (Bottom)
 
+**Other side**: [[Transitions/Leg Weave Escape to Half Guard/Defender|Leg Weave Escape to Half Guard as the defender]] · **Both sides**: [[Transitions/Leg Weave Escape to Half Guard|Leg Weave Escape to Half Guard]]
+
 </section>
 
 

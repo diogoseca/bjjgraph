@@ -184,6 +184,8 @@ Done well, the transition feels like the pass was never close. The lasso re-esta
 
 **From Position**: [[Positions/Lapel Guard]] (Bottom)
 
+**Other side**: [[Transitions/Lapel to Lasso Guard/Defender|Lapel to Lasso Guard as the defender]] · **Both sides**: [[Transitions/Lapel to Lasso Guard|Lapel to Lasso Guard]]
+
 </section>
 
 

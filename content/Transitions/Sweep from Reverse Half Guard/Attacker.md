@@ -207,6 +207,8 @@ Executing the Sweep from Reverse Half Guard requires precise timing and body coo
 
 **From Position**: [[Positions/Half Guard/Reverse Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Reverse Half Guard/Defender|Sweep from Reverse Half Guard as the defender]] · **Both sides**: [[Transitions/Sweep from Reverse Half Guard|Sweep from Reverse Half Guard]]
+
 </section>
 
 

@@ -173,6 +173,8 @@ Defending against the standing guard pass requires early recognition of the pass
 
 **Opponent's Starting Position**: [[Positions/Standing Guard]] (Top)
 
+**Other side**: [[Transitions/Guard Pass from Standing Guard/Attacker|Guard Pass from Standing Guard as the attacker]] · **Both sides**: [[Transitions/Guard Pass from Standing Guard|Guard Pass from Standing Guard]]
+
 </section>
 
 

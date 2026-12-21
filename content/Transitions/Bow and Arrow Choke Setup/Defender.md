@@ -164,6 +164,8 @@ Defenders must also recognize that the Bow and Arrow Setup exists within a broad
 
 **Opponent's Starting Position**: [[Positions/Gift Wrap]] (Top)
 
+**Other side**: [[Transitions/Bow and Arrow Choke Setup/Attacker|Bow and Arrow Choke Setup as the attacker]] · **Both sides**: [[Transitions/Bow and Arrow Choke Setup|Bow and Arrow Choke Setup]]
+
 </section>
 
 

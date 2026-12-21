@@ -218,6 +218,8 @@ Attacking the toe hold from Inside Sankaku requires maintaining your leg entangl
 **From Position**: [[Positions/Inside Sankaku]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from Inside Sankaku/Defender|Toe Hold from Inside Sankaku as the defender]] · **Both sides**: [[Submissions/Toe Hold/from Inside Sankaku|Toe Hold from Inside Sankaku]]
+
 </section>
 
 

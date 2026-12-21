@@ -223,6 +223,8 @@ As the attacker executing the Electric Chair Entry from Deep Half, your objectiv
 
 **From Position**: [[Positions/Half Guard/Deep Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Electric Chair Entry from Deep Half/Defender|Electric Chair Entry from Deep Half as the defender]] · **Both sides**: [[Transitions/Electric Chair Entry from Deep Half|Electric Chair Entry from Deep Half]]
+
 </section>
 
 

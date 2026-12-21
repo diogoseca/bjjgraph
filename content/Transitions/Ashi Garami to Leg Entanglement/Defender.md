@@ -144,6 +144,8 @@ As the defender against this transition, you are the bottom player who has estab
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami]] (Top)
 
+**Other side**: [[Transitions/Ashi Garami to Leg Entanglement/Attacker|Ashi Garami to Leg Entanglement as the attacker]] · **Both sides**: [[Transitions/Ashi Garami to Leg Entanglement|Ashi Garami to Leg Entanglement]]
+
 </section>
 
 

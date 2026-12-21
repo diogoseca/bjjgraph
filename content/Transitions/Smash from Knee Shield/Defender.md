@@ -160,6 +160,8 @@ Defending against the Smash from Knee Shield requires early recognition and proa
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Top)
 
+**Other side**: [[Transitions/Smash from Knee Shield/Attacker|Smash from Knee Shield as the attacker]] · **Both sides**: [[Transitions/Smash from Knee Shield|Smash from Knee Shield]]
+
 </section>
 
 

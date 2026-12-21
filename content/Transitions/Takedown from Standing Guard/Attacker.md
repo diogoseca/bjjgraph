@@ -213,6 +213,8 @@ As the attacker executing the Takedown from Standing Guard, your primary objecti
 
 **From Position**: [[Positions/Standing Guard]] (Top)
 
+**Other side**: [[Transitions/Takedown from Standing Guard/Defender|Takedown from Standing Guard as the defender]] · **Both sides**: [[Transitions/Takedown from Standing Guard|Takedown from Standing Guard]]
+
 </section>
 
 

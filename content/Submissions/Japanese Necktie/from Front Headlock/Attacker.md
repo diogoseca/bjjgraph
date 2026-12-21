@@ -218,6 +218,8 @@ The Japanese Necktie is a sophisticated blood choke that attacks from front head
 **From Position**: [[Positions/Front Headlock]] (Top)
 
 
+**Other side**: [[Submissions/Japanese Necktie/from Front Headlock/Defender|Japanese Necktie from Front Headlock as the defender]] · **Both sides**: [[Submissions/Japanese Necktie/from Front Headlock|Japanese Necktie from Front Headlock]]
+
 </section>
 
 

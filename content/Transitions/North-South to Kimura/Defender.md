@@ -191,6 +191,8 @@ Defending the North-South to Kimura transition requires early recognition and di
 
 **Opponent's Starting Position**: [[Positions/North-South]] (Top)
 
+**Other side**: [[Transitions/North-South to Kimura/Attacker|North-South to Kimura as the attacker]] · **Both sides**: [[Transitions/North-South to Kimura|North-South to Kimura]]
+
 </section>
 
 

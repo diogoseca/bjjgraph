@@ -211,6 +211,8 @@ Mastering shin shield recovery is critical for developing a robust half guard ga
 
 **From Position**: [[Positions/Leg Hook]] (Bottom)
 
+**Other side**: [[Transitions/Shin Shield Recovery/Defender|Shin Shield Recovery as the defender]] · **Both sides**: [[Transitions/Shin Shield Recovery|Shin Shield Recovery]]
+
 </section>
 
 

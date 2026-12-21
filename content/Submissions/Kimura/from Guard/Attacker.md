@@ -202,6 +202,8 @@ The Kimura from Guard is a fundamental shoulder lock that can be applied from mu
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Kimura/from Guard/Defender|Kimura from Guard as the defender]] · **Both sides**: [[Submissions/Kimura/from Guard|Kimura from Guard]]
+
 </section>
 
 

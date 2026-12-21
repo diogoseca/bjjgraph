@@ -186,6 +186,8 @@ As the attacker executing Reverse X to Single Leg X Entry, your objective is to 
 
 **From Position**: [[Positions/X-Guard/Reverse X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Reverse X to Single Leg X Entry/Defender|Reverse X to Single Leg X Entry as the defender]] · **Both sides**: [[Transitions/Reverse X to Single Leg X Entry|Reverse X to Single Leg X Entry]]
+
 </section>
 
 

@@ -160,6 +160,8 @@ Defending against the Russian Leg Lasso guard pass requires the bottom player to
 
 **Opponent's Starting Position**: [[Positions/Lasso Guard/Russian Leg Lasso]] (Top)
 
+**Other side**: [[Transitions/Pass Russian Leg Lasso/Attacker|Pass Russian Leg Lasso as the attacker]] · **Both sides**: [[Transitions/Pass Russian Leg Lasso|Pass Russian Leg Lasso]]
+
 </section>
 
 

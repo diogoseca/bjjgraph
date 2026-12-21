@@ -181,6 +181,8 @@ Defending the S Mount to Mounted Triangle transition requires recognizing the se
 
 **Opponent's Starting Position**: [[Positions/Mount/S Mount]] (Top)
 
+**Other side**: [[Transitions/S Mount to Mounted Triangle/Attacker|S Mount to Mounted Triangle as the attacker]] · **Both sides**: [[Transitions/S Mount to Mounted Triangle|S Mount to Mounted Triangle]]
+
 </section>
 
 

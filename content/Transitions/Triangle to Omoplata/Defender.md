@@ -160,6 +160,8 @@ Defending the triangle to omoplata transition requires understanding that you ar
 
 **Opponent's Starting Position**: [[Positions/Triangle Control]] (Bottom)
 
+**Other side**: [[Transitions/Triangle to Omoplata/Attacker|Triangle to Omoplata as the attacker]] · **Both sides**: [[Transitions/Triangle to Omoplata|Triangle to Omoplata]]
+
 </section>
 
 

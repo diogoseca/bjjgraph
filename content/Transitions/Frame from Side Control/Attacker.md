@@ -207,6 +207,8 @@ As the attacker executing this frame, you are the bottom player trapped under Si
 
 **From Position**: [[Positions/Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Frame from Side Control/Defender|Frame from Side Control as the defender]] · **Both sides**: [[Transitions/Frame from Side Control|Frame from Side Control]]
+
 </section>
 
 

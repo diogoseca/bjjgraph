@@ -167,6 +167,8 @@ The Piranha Guard excels at neutralizing pressure passing while simultaneously c
 
 From a tactical perspective, Piranha Guard represents the evolution of modern lapel guard systems, combining elements from Worm Guard, Squid Guard, and traditional De La Riva concepts. The position demands excellent grip fighting, spatial awareness, and understanding of leverage principles. While technically complex, mastery of Piranha Guard provides practitioners with a comprehensive attacking system that flows seamlessly between sweeps, back attacks, and guard retention scenarios.
 
+**Other side**: [[Positions/Piranha Guard/Top|Piranha Guard from the top]] · **Both sides**: [[Positions/Piranha Guard|Piranha Guard]]
+
 </section>
 
 
@@ -226,7 +228,7 @@ From a tactical perspective, Piranha Guard represents the evolution of modern la
 
 **If opponent establishes strong base and attempts to clear lapel with both hands:**
 - Execute **[[Transitions/Berimbolo Entry/Attacker|Berimbolo Entry]]** → [[Positions/Back Control]] (Probability: 55%)
-- Execute **[[Transition to Worm Guard/Attacker|Transition to Worm Guard]]** → [[Positions/Worm Guard]] (Probability: 40%)
+- Execute **Transition to Worm Guard** → [[Positions/Worm Guard]] (Probability: 40%)
 
 
 **If opponent drives forward with pressure attempting knee cut or smash pass:**
@@ -246,7 +248,7 @@ From a tactical perspective, Piranha Guard represents the evolution of modern la
 
 **If opponent maintains low posture attempting to control your legs and hips:**
 - Execute **[[Transitions/Triangle Setup/Attacker|Triangle Setup]]** → [[Positions/Triangle Control]] (Probability: 55%)
-- Execute **[[Omoplata Setup/Attacker|Omoplata Setup]]** → [[Positions/Omoplata Control]] (Probability: 50%)
+- Execute **Omoplata Setup** → [[Positions/Omoplata Control]] (Probability: 50%)
 
 
 

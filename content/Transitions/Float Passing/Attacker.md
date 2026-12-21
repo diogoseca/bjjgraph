@@ -211,6 +211,8 @@ Float passing from the attacker's perspective is about maintaining constant late
 
 **From Position**: [[Positions/Open Guard]] (Top)
 
+**Other side**: [[Transitions/Float Passing/Defender|Float Passing as the defender]] · **Both sides**: [[Transitions/Float Passing|Float Passing]]
+
 </section>
 
 

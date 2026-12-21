@@ -189,7 +189,7 @@ As one of the first submissions taught to beginners and one of the last perfecte
 | [[Submissions/Armbar/from Guard|Closed Guard]] | Bottom | 52% | [[Submissions/Armbar/from Guard/Attacker|Attack →]] | [[Submissions/Armbar/from Guard/Defender|Defend →]] |
 | [[Submissions/Armbar/from Armbar Control|Armbar Control]] | Top | 50% | [[Submissions/Armbar/from Armbar Control/Attacker|Attack →]] | [[Submissions/Armbar/from Armbar Control/Defender|Defend →]] |
 | [[Submissions/Armbar/from Side Control|Side Control]] | Top | 50% | [[Submissions/Armbar/from Side Control/Attacker|Attack →]] | [[Submissions/Armbar/from Side Control/Defender|Defend →]] |
-| [[Submissions/Armbar/Armbar from Triangle Control|Triangle Control]] | Bottom | 50% | [[Submissions/Armbar/Armbar from Triangle Control/Attacker|Attack →]] | [[Submissions/Armbar/Armbar from Triangle Control/Defender|Defend →]] |
+| [[Submissions/Armbar/from Triangle Control|Triangle Control]] | Bottom | 50% | [[Submissions/Armbar/from Triangle Control/Attacker|Attack →]] | [[Submissions/Armbar/from Triangle Control/Defender|Defend →]] |
 | [[Submissions/Armbar/from Mount|Mount]] | Top | 48% | [[Submissions/Armbar/from Mount/Attacker|Attack →]] | [[Submissions/Armbar/from Mount/Defender|Defend →]] |
 | [[Submissions/Armbar/from Technical Mount|Technical Mount]] | Top | 45% | [[Submissions/Armbar/from Technical Mount/Attacker|Attack →]] | [[Submissions/Armbar/from Technical Mount/Defender|Defend →]] |
 

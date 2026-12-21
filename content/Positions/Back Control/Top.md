@@ -194,6 +194,8 @@ Successful back control requires understanding the hierarchy of control points: 
 
 The attacking methodology from back control follows a layered approach. First, establish and maintain all three control points. Second, use hand fighting and positional adjustments to break down the opponent's defensive grips and posture. Third, create submission entries by transitioning between control variations such as gift wrap, crucifix, and body triangle. Fourth, commit to high-percentage finishes only when control is complete and the opponent's defense has been systematically compromised. This patient, methodical approach yields far higher finishing rates than aggressive but premature submission attempts.
 
+**Other side**: [[Positions/Back Control/Bottom|Back Control from the bottom]] · **Both sides**: [[Positions/Back Control|Back Control]]
+
 </section>
 
 
@@ -269,28 +271,28 @@ The attacking methodology from back control follows a layered approach. First, e
 <p class="section-subtitle">What should you do from Back Control (Top)?</p>
 
 **If opponent defends neck with both hands and maintains chin tucked with good hand fighting:**
-- Execute **[[Transition to crucifix to trap arms/Attacker|Transition to crucifix to trap arms]]** → [[Positions/Crucifix]] (Probability: 60%)
-- Execute **[[Attack armbar from back using legs/Attacker|Attack armbar from back using legs]]** → [[Positions/Armbar Control]] (Probability: 50%)
+- Execute **Transition to crucifix to trap arms** → [[Positions/Crucifix]] (Probability: 60%)
+- Execute **Attack armbar from back using legs** → [[Positions/Armbar Control]] (Probability: 50%)
 
 
 **If opponent attempts to remove hooks by attacking your feet with their hands:**
-- Execute **[[Switch to body triangle for superior leg control/Attacker|Switch to body triangle for superior leg control]]** → [[Positions/Back Control/Body Triangle]] (Probability: 70%)
-- Execute **[[Capitalize on exposed neck during hook defense/Attacker|Capitalize on exposed neck during hook defense]]** → [[game-over]] (Probability: 55%)
+- Execute **Switch to body triangle for superior leg control** → [[Positions/Back Control/Body Triangle]] (Probability: 70%)
+- Execute **Capitalize on exposed neck during hook defense** → [[game-over]] (Probability: 55%)
 
 
 **If opponent turns into you creating positional change opportunity:**
-- Execute **[[Follow turn to gift wrap position/Attacker|Follow turn to gift wrap position]]** → [[Positions/Gift Wrap]] (Probability: 75%)
-- Execute **[[Maintain back control and attack choke during turn/Attacker|Maintain back control and attack choke during turn]]** → [[game-over]] (Probability: 60%)
+- Execute **Follow turn to gift wrap position** → [[Positions/Gift Wrap]] (Probability: 75%)
+- Execute **Maintain back control and attack choke during turn** → [[game-over]] (Probability: 60%)
 
 
 **If opponent drives forward and tucks chin to mat defensively:**
-- Execute **[[Bow and arrow choke using collar access/Attacker|Bow and arrow choke using collar access]]** → [[game-over]] (Probability: 55%)
-- Execute **[[Transition to truck position via leg threading/Attacker|Transition to truck position via leg threading]]** → [[Positions/Twister Control]] (Probability: 50%)
+- Execute **Bow and arrow choke using collar access** → [[game-over]] (Probability: 55%)
+- Execute **Transition to truck position via leg threading** → [[Positions/Twister Control]] (Probability: 50%)
 
 
 **If opponent successfully strips one hook and begins turning to turtle:**
-- Execute **[[Re-establish hook and tighten seatbelt control/Attacker|Re-establish hook and tighten seatbelt control]]** → [[Positions/Back Control]] (Probability: 65%)
-- Execute **[[Follow to turtle and re-take back/Attacker|Follow to turtle and re-take back]]** → [[Positions/Turtle]] (Probability: 60%)
+- Execute **Re-establish hook and tighten seatbelt control** → [[Positions/Back Control]] (Probability: 65%)
+- Execute **Follow to turtle and re-take back** → [[Positions/Turtle]] (Probability: 60%)
 
 
 

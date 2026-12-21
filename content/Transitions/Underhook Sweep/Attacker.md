@@ -211,6 +211,8 @@ From butterfly guard bottom, the underhook sweep is the seated player's most con
 
 **From Position**: [[Positions/Butterfly Guard]] (Bottom)
 
+**Other side**: [[Transitions/Underhook Sweep/Defender|Underhook Sweep as the defender]] · **Both sides**: [[Transitions/Underhook Sweep|Underhook Sweep]]
+
 </section>
 
 

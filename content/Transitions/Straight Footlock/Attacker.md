@@ -211,6 +211,8 @@ The technique is legal at all belt levels under IBJJF rules and represents the f
 
 **From Position**: [[Positions/Straight Ankle Lock Control]] (Bottom)
 
+**Other side**: [[Transitions/Straight Footlock/Defender|Straight Footlock as the defender]] · **Both sides**: [[Transitions/Straight Footlock|Straight Footlock]]
+
 </section>
 
 

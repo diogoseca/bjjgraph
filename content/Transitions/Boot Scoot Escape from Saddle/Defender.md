@@ -160,6 +160,8 @@ From the defender's perspective—you are the saddle top player maintaining cont
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Saddle]] (Bottom)
 
+**Other side**: [[Transitions/Boot Scoot Escape from Saddle/Attacker|Boot Scoot Escape from Saddle as the attacker]] · **Both sides**: [[Transitions/Boot Scoot Escape from Saddle|Boot Scoot Escape from Saddle]]
+
 </section>
 
 

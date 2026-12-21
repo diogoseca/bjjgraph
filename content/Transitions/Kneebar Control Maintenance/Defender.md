@@ -183,6 +183,8 @@ As the defender trapped in bottom kneebar control, your immediate priority is pr
 
 **Opponent's Starting Position**: [[Positions/Kneebar Control]] (Top)
 
+**Other side**: [[Transitions/Kneebar Control Maintenance/Attacker|Kneebar Control Maintenance as the attacker]] · **Both sides**: [[Transitions/Kneebar Control Maintenance|Kneebar Control Maintenance]]
+
 </section>
 
 

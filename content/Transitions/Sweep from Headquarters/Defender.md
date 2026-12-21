@@ -152,6 +152,8 @@ As the top player in headquarters, defending against sweep attempts is essential
 
 **Opponent's Starting Position**: [[Positions/Headquarters Position]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Headquarters/Attacker|Sweep from Headquarters as the attacker]] · **Both sides**: [[Transitions/Sweep from Headquarters|Sweep from Headquarters]]
+
 </section>
 
 

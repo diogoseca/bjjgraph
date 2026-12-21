@@ -211,6 +211,8 @@ This sweep serves as a cornerstone technique in modern no-gi grappling and has b
 
 **From Position**: [[Positions/Seated Guard]] (Bottom)
 
+**Other side**: [[Transitions/Ankle Pick Sweep/Defender|Ankle Pick Sweep as the defender]] · **Both sides**: [[Transitions/Ankle Pick Sweep|Ankle Pick Sweep]]
+
 </section>
 
 

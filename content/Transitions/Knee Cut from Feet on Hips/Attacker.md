@@ -186,6 +186,8 @@ As the attacker executing the knee cut from feet on hips, your objective is to s
 
 **From Position**: [[Positions/Feet on Hips Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Cut from Feet on Hips/Defender|Knee Cut from Feet on Hips as the defender]] · **Both sides**: [[Transitions/Knee Cut from Feet on Hips|Knee Cut from Feet on Hips]]
+
 </section>
 
 

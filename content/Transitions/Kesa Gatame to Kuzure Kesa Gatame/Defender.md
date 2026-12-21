@@ -160,6 +160,8 @@ As the defender against this transition, you face a critical decision window. Th
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
 
+**Other side**: [[Transitions/Kesa Gatame to Kuzure Kesa Gatame/Attacker|Kesa Gatame to Kuzure Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Kesa Gatame to Kuzure Kesa Gatame|Kesa Gatame to Kuzure Kesa Gatame]]
+
 </section>
 
 

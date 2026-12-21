@@ -207,6 +207,8 @@ As the top player executing the backstep from worm guard, your primary objective
 
 **From Position**: [[Positions/Worm Guard]] (Top)
 
+**Other side**: [[Transitions/Backstep from Worm Guard/Defender|Backstep from Worm Guard as the defender]] · **Both sides**: [[Transitions/Backstep from Worm Guard|Backstep from Worm Guard]]
+
 </section>
 
 

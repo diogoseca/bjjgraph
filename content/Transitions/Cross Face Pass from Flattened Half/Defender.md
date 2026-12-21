@@ -181,6 +181,8 @@ Defending the cross face pass from flattened half guard requires immediate recog
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Flattened Half Guard]] (Top)
 
+**Other side**: [[Transitions/Cross Face Pass from Flattened Half/Attacker|Cross Face Pass from Flattened Half as the attacker]] · **Both sides**: [[Transitions/Cross Face Pass from Flattened Half|Cross Face Pass from Flattened Half]]
+
 </section>
 
 

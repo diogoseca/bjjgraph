@@ -161,6 +161,8 @@ Defending the Bicep Slicer requires early recognition and decisive action, as th
 **Opponent's Starting Position**: [[Positions/Crucifix]] (Top)
 
 
+**Other side**: [[Submissions/Bicep Slicer/from Crucifix/Attacker|Bicep Slicer from Crucifix as the attacker]] · **Both sides**: [[Submissions/Bicep Slicer/from Crucifix|Bicep Slicer from Crucifix]]
+
 </section>
 
 

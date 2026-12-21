@@ -190,6 +190,8 @@ New York supplies the arm isolation; clearing the neck changes the controlling h
 
 The knee-hugging arm maintains an overhook around the isolated upper arm as the neck is cleared. Keep the inside forearm between the bodies to manage incoming chest pressure; if that barrier fails, release the high leg before rebuilding an elbow-to-knee shield.
 
+**Other side**: [[Positions/Rubber Guard/Chill Dog/Top|Chill Dog from the top]] · **Both sides**: [[Positions/Rubber Guard/Chill Dog|Chill Dog]]
+
 </section>
 
 

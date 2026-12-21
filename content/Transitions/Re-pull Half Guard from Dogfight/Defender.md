@@ -144,6 +144,8 @@ As the top player in dogfight, your opponent's attempt to re-pull half guard rep
 
 **Opponent's Starting Position**: [[Positions/Dogfight Position]] (Bottom)
 
+**Other side**: [[Transitions/Re-pull Half Guard from Dogfight/Attacker|Re-pull Half Guard from Dogfight as the attacker]] · **Both sides**: [[Transitions/Re-pull Half Guard from Dogfight|Re-pull Half Guard from Dogfight]]
+
 </section>
 
 

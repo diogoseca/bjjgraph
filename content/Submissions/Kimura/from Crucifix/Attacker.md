@@ -208,6 +208,8 @@ The Kimura from Crucifix exploits the defining advantage of crucifix position: c
 **From Position**: [[Positions/Crucifix]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Crucifix/Defender|Kimura from Crucifix as the defender]] · **Both sides**: [[Submissions/Kimura/from Crucifix|Kimura from Crucifix]]
+
 </section>
 
 

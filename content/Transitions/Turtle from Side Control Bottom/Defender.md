@@ -152,6 +152,8 @@ As the top player in side control, preventing the bottom player's turtle turn is
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Turtle from Side Control Bottom/Attacker|Turtle from Side Control Bottom as the attacker]] · **Both sides**: [[Transitions/Turtle from Side Control Bottom|Turtle from Side Control Bottom]]
+
 </section>
 
 

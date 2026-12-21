@@ -213,6 +213,8 @@ Passing the Russian Leg Lasso from the attacker's perspective requires a discipl
 
 **From Position**: [[Positions/Lasso Guard/Russian Leg Lasso]] (Top)
 
+**Other side**: [[Transitions/Pass Russian Leg Lasso/Defender|Pass Russian Leg Lasso as the defender]] · **Both sides**: [[Transitions/Pass Russian Leg Lasso|Pass Russian Leg Lasso]]
+
 </section>
 
 

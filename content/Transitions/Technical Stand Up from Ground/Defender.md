@@ -152,6 +152,8 @@ From the defender's perspective, preventing the Technical Stand Up from Ground r
 
 **Opponent's Starting Position**: [[Positions/Seated Guard]] (Bottom)
 
+**Other side**: [[Transitions/Technical Stand Up from Ground/Attacker|Technical Stand Up from Ground as the attacker]] · **Both sides**: [[Transitions/Technical Stand Up from Ground|Technical Stand Up from Ground]]
+
 </section>
 
 

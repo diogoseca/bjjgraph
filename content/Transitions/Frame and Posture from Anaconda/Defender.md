@@ -160,6 +160,8 @@ As the anaconda control top player, defending against the Frame and Posture esca
 
 **Opponent's Starting Position**: [[Positions/Anaconda Control]] (Bottom)
 
+**Other side**: [[Transitions/Frame and Posture from Anaconda/Attacker|Frame and Posture from Anaconda as the attacker]] · **Both sides**: [[Transitions/Frame and Posture from Anaconda|Frame and Posture from Anaconda]]
+
 </section>
 
 

@@ -160,6 +160,8 @@ As the defender against the Sweep from Double Unders, you are the top player who
 
 **Opponent's Starting Position**: [[Positions/Double Unders]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Double Unders/Attacker|Sweep from Double Unders as the attacker]] · **Both sides**: [[Transitions/Sweep from Double Unders|Sweep from Double Unders]]
+
 </section>
 
 

@@ -223,6 +223,8 @@ Half Guard to Back Take represents an advanced positional transition that transf
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Half Guard to Back Take/Defender|Half Guard to Back Take as the defender]] · **Both sides**: [[Transitions/Half Guard to Back Take|Half Guard to Back Take]]
+
 </section>
 
 

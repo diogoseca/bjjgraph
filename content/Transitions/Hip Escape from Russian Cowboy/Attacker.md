@@ -192,6 +192,8 @@ Executing the hip escape from Russian Cowboy requires a disciplined, sequential 
 
 **From Position**: [[Positions/Russian Cowboy]] (Bottom)
 
+**Other side**: [[Transitions/Hip Escape from Russian Cowboy/Defender|Hip Escape from Russian Cowboy as the defender]] · **Both sides**: [[Transitions/Hip Escape from Russian Cowboy|Hip Escape from Russian Cowboy]]
+
 </section>
 
 

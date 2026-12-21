@@ -157,6 +157,8 @@ description: "Master defensive survival from Rear Triangle Bottom. Learn arm ext
 
 Rear Triangle Bottom is a highly compromised defensive position where the practitioner is caught in a triangle choke configuration applied from the opponent's back control position. This represents one of the most dangerous submission threats in BJJ, combining the control advantages of back mount with the finishing mechanics of the triangle choke. The bottom player faces significant constraints on mobility and breathing, with the opponent's legs creating a figure-four configuration around the neck and one arm while maintaining back control elements. This position typically occurs when an opponent successfully transitions from standard back control or seated back mount into a triangle configuration, often catching one arm inside the triangle while controlling the back. The defensive player must navigate multiple submission threats including the triangle choke itself, potential transitions to armbars, and the ever-present danger of the rear naked choke. Understanding the escape hierarchy and maintaining composure under extreme pressure are essential for survival and eventual escape from this precarious position.
 
+**Other side**: [[Positions/Triangle Control/Rear Triangle/Top|Rear Triangle from the top]] · **Both sides**: [[Positions/Triangle Control/Rear Triangle|Rear Triangle]]
+
 </section>
 
 
@@ -215,7 +217,7 @@ Rear Triangle Bottom is a highly compromised defensive position where the practi
 **If opponent's triangle is fully locked with ankle behind knee and tight pressure on carotid arteries:**
 - Execute **[[Transitions/Triangle Escape/Attacker|Triangle Escape]]** → [[Positions/Back Control]] (Probability: 25%)
 - Execute **[[Transitions/Arm Extraction/Attacker|Arm Extraction]]** → [[Positions/Turtle]] (Probability: 30%)
-- Execute **[[Tap Out/Attacker|Tap Out]]** → [[game-over]] (Probability: 45%)
+- Execute **Tap Out** → [[game-over]] (Probability: 45%)
 
 
 **If triangle is locked but defender maintains some posture and trapped arm has mobility:**

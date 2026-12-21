@@ -181,6 +181,8 @@ Defending the Knee Cut from Headquarters requires early recognition of the pass 
 
 **Opponent's Starting Position**: [[Positions/Headquarters Position]] (Top)
 
+**Other side**: [[Transitions/Knee Cut from Headquarters/Attacker|Knee Cut from Headquarters as the attacker]] · **Both sides**: [[Transitions/Knee Cut from Headquarters|Knee Cut from Headquarters]]
+
 </section>
 
 

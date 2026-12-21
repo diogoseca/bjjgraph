@@ -213,6 +213,8 @@ The armbar from clamp guard is a high-percentage submission setup that capitaliz
 
 **From Position**: [[Positions/Clamp Guard]] (Bottom)
 
+**Other side**: [[Transitions/Armbar from Clamp Guard/Defender|Armbar from Clamp Guard as the defender]] · **Both sides**: [[Transitions/Armbar from Clamp Guard|Armbar from Clamp Guard]]
+
 </section>
 
 

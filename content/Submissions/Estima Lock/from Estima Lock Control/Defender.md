@@ -182,6 +182,8 @@ Defending the Estima Lock finish from an established control position is signifi
 **Opponent's Starting Position**: [[Positions/Estima Lock Control]] (Top)
 
 
+**Other side**: [[Submissions/Estima Lock/from Estima Lock Control/Attacker|Estima Lock from Estima Lock Control as the attacker]] · **Both sides**: [[Submissions/Estima Lock/from Estima Lock Control|Estima Lock from Estima Lock Control]]
+
 </section>
 
 

@@ -211,6 +211,8 @@ The key to success lies in recognizing the correct timing window: when the oppon
 
 **From Position**: [[Positions/Back Control/Standing Back Control]] (Top)
 
+**Other side**: [[Transitions/Armbar from Back Transition/Defender|Armbar from Back Transition as the defender]] · **Both sides**: [[Transitions/Armbar from Back Transition|Armbar from Back Transition]]
+
 </section>
 
 

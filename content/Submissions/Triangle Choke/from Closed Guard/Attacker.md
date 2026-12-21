@@ -206,6 +206,8 @@ The technical execution of the triangle from closed guard requires precise angle
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Triangle Choke/from Closed Guard/Defender|Triangle Choke from Closed Guard as the defender]] · **Both sides**: [[Submissions/Triangle Choke/from Closed Guard|Triangle Choke from Closed Guard]]
+
 </section>
 
 

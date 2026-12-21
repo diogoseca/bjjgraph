@@ -173,6 +173,8 @@ As the defender (the person maintaining cross ashi-garami control while the oppo
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Leg Extraction from Cross Ashi/Attacker|Leg Extraction from Cross Ashi as the attacker]] · **Both sides**: [[Transitions/Leg Extraction from Cross Ashi|Leg Extraction from Cross Ashi]]
+
 </section>
 
 

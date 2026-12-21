@@ -218,6 +218,8 @@ The Kimura from Standing represents one of the most versatile shoulder lock appl
 **From Position**: [[Positions/Standing Position]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Standing/Defender|Kimura from Standing as the defender]] · **Both sides**: [[Submissions/Kimura/from Standing|Kimura from Standing]]
+
 </section>
 
 

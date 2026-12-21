@@ -212,6 +212,8 @@ Attacking with the Kimura from Kuzure Kesa Gatame leverages the position's built
 **From Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Kuzure Kesa Gatame/Defender|Kimura from Kuzure Kesa Gatame as the defender]] · **Both sides**: [[Submissions/Kimura/from Kuzure Kesa Gatame|Kimura from Kuzure Kesa Gatame]]
+
 </section>
 
 

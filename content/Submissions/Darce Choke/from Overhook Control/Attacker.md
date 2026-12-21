@@ -212,6 +212,8 @@ Executing the Darce Choke from Overhook Control requires converting your existin
 **From Position**: [[Positions/Overhook Control]] (Top)
 
 
+**Other side**: [[Submissions/Darce Choke/from Overhook Control/Defender|Darce Choke from Overhook Control as the defender]] · **Both sides**: [[Submissions/Darce Choke/from Overhook Control|Darce Choke from Overhook Control]]
+
 </section>
 
 

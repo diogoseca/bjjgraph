@@ -167,6 +167,8 @@ The strategic value of Guillotine Control Bottom lies in its ability to threaten
 
 From a positional hierarchy perspective, Guillotine Control Bottom represents a high-risk, high-reward position that can quickly transition to either submission victory or positional disadvantage if the opponent successfully defends. The position demands technical precision in grip management, hip positioning, and understanding of multiple finishing variations including arm-in guillotine, high elbow guillotine, and ten-finger variations. Modern guillotine systems emphasize the importance of guard retention and the ability to transition between different guillotine variations based on opponent reactions.
 
+**Other side**: [[Positions/Guillotine Control/Top|Guillotine Control from the top]] · **Both sides**: [[Positions/Guillotine Control|Guillotine Control]]
+
 </section>
 
 
@@ -235,7 +237,7 @@ From a positional hierarchy perspective, Guillotine Control Bottom represents a 
 
 **If opponent turns head and shoulders away from choking arm to escape:**
 - Execute **[[Transitions/Anaconda Choke/Attacker|Anaconda Choke]]** → [[game-over]] (Probability: 60%)
-- Execute **[[Submissions/Darce Choke/Attacker|Darce Choke]]** → [[game-over]] (Probability: 55%)
+- Execute **[[Submissions/Darce Choke|Darce Choke]]** → [[game-over]] (Probability: 55%)
 
 
 **If opponent successfully creates significant space and begins extracting head:**
@@ -244,7 +246,7 @@ From a positional hierarchy perspective, Guillotine Control Bottom represents a 
 
 
 **If opponent keeps head down and attempts to drive forward while defending neck:**
-- Execute **[[Submissions/Guillotine Choke/Attacker|Guillotine Choke]]** → [[game-over]] (Probability: 70%)
+- Execute **[[Submissions/Guillotine Choke|Guillotine Choke]]** → [[game-over]] (Probability: 70%)
 - Execute **[[Transitions/Hip Bump Sweep/Attacker|Hip Bump Sweep]]** → [[Positions/Mount]] (Probability: 45%)
 
 

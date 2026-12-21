@@ -222,6 +222,8 @@ The Monoplata from Guard is an advanced shoulder lock that combines elements of 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Monoplata/from Guard/Defender|Monoplata from Guard as the defender]] · **Both sides**: [[Submissions/Monoplata/from Guard|Monoplata from Guard]]
+
 </section>
 
 

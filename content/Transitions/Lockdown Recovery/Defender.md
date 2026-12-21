@@ -160,6 +160,8 @@ Defending against Lockdown Recovery from Modified Mount top requires understandi
 
 **Opponent's Starting Position**: [[Positions/Mount/Modified Mount]] (Bottom)
 
+**Other side**: [[Transitions/Lockdown Recovery/Attacker|Lockdown Recovery as the attacker]] · **Both sides**: [[Transitions/Lockdown Recovery|Lockdown Recovery]]
+
 </section>
 
 

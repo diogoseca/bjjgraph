@@ -201,6 +201,8 @@ The defender who masters duck under recognition can convert successful defenses 
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Bottom)
 
+**Other side**: [[Transitions/Duck Under from Clinch/Attacker|Duck Under from Clinch as the attacker]] · **Both sides**: [[Transitions/Duck Under from Clinch|Duck Under from Clinch]]
+
 </section>
 
 

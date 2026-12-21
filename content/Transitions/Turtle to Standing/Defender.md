@@ -183,6 +183,8 @@ As the top player in turtle, your objective when the bottom player attempts to s
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Bottom)
 
+**Other side**: [[Transitions/Turtle to Standing/Attacker|Turtle to Standing as the attacker]] · **Both sides**: [[Transitions/Turtle to Standing|Turtle to Standing]]
+
 </section>
 
 

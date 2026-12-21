@@ -185,6 +185,8 @@ Successful defense requires proactive recognition of the back take attempt befor
 
 **Opponent's Starting Position**: [[Positions/Leg Drag Control]] (Top)
 
+**Other side**: [[Transitions/Leg Drag to Back Take/Attacker|Leg Drag to Back Take as the attacker]] · **Both sides**: [[Transitions/Leg Drag to Back Take|Leg Drag to Back Take]]
+
 </section>
 
 

@@ -221,6 +221,8 @@ Strategically, this setup creates a powerful dilemma system. Opponents who postu
 
 **From Position**: [[Positions/Lapel Guard]] (Bottom)
 
+**Other side**: [[Transitions/Lapel Triangle Setup/Defender|Lapel Triangle Setup as the defender]] · **Both sides**: [[Transitions/Lapel Triangle Setup|Lapel Triangle Setup]]
+
 </section>
 
 

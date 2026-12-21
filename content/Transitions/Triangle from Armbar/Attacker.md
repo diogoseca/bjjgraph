@@ -213,6 +213,8 @@ As the attacker executing the Triangle from Armbar, your objective is to capital
 
 **From Position**: [[Positions/Armbar Control]] (Top)
 
+**Other side**: [[Transitions/Triangle from Armbar/Defender|Triangle from Armbar as the defender]] · **Both sides**: [[Transitions/Triangle from Armbar|Triangle from Armbar]]
+
 </section>
 
 

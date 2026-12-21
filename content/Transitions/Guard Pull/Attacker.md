@@ -221,6 +221,8 @@ The Guard Pull is a fundamental BJJ transition that allows practitioners to move
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Guard Pull/Defender|Guard Pull as the defender]] · **Both sides**: [[Transitions/Guard Pull|Guard Pull]]
+
 </section>
 
 

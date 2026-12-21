@@ -192,6 +192,8 @@ Defending the Rear Naked Choke from Harness demands constant vigilance and disci
 **Opponent's Starting Position**: [[Positions/Harness]] (Top)
 
 
+**Other side**: [[Submissions/Rear Naked Choke/from Harness/Attacker|Rear Naked Choke from Harness as the attacker]] · **Both sides**: [[Submissions/Rear Naked Choke/from Harness|Rear Naked Choke from Harness]]
+
 </section>
 
 

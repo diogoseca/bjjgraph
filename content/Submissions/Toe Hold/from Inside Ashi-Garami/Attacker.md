@@ -218,6 +218,8 @@ Attacking the toe hold from Inside Ashi-Garami requires establishing secure leg 
 **From Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from Inside Ashi-Garami/Defender|Toe Hold from Inside Ashi-Garami as the defender]] · **Both sides**: [[Submissions/Toe Hold/from Inside Ashi-Garami|Toe Hold from Inside Ashi-Garami]]
+
 </section>
 
 

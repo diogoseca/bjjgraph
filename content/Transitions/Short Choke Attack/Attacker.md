@@ -215,6 +215,8 @@ Strategically, the Short Choke represents the most direct submission threat from
 
 **From Position**: [[Positions/Gift Wrap]] (Top)
 
+**Other side**: [[Transitions/Short Choke Attack/Defender|Short Choke Attack as the defender]] · **Both sides**: [[Transitions/Short Choke Attack|Short Choke Attack]]
+
 </section>
 
 

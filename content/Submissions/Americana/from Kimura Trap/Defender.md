@@ -186,6 +186,8 @@ Defending the Americana from Kimura Trap requires recognizing the moment your op
 **Opponent's Starting Position**: [[Positions/Kimura Trap]] (Bottom)
 
 
+**Other side**: [[Submissions/Americana/from Kimura Trap/Attacker|Americana from Kimura Trap as the attacker]] · **Both sides**: [[Submissions/Americana/from Kimura Trap|Americana from Kimura Trap]]
+
 </section>
 
 

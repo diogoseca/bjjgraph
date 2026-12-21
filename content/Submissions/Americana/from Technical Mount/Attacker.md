@@ -228,6 +228,8 @@ The Americana from Technical Mount leverages the asymmetric leg positioning to c
 **From Position**: [[Positions/Mount/Technical Mount]] (Top)
 
 
+**Other side**: [[Submissions/Americana/from Technical Mount/Defender|Americana from Technical Mount as the defender]] · **Both sides**: [[Submissions/Americana/from Technical Mount|Americana from Technical Mount]]
+
 </section>
 
 

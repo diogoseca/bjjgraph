@@ -152,6 +152,8 @@ Defending the SLX to X-Guard transition requires the top player to recognize the
 
 **Opponent's Starting Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/SLX to X-Guard/Attacker|SLX to X-Guard as the attacker]] · **Both sides**: [[Transitions/SLX to X-Guard|SLX to X-Guard]]
+
 </section>
 
 

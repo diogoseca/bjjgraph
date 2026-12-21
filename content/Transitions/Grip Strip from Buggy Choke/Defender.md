@@ -199,6 +199,8 @@ When the grip is stripped, keep an inside shoulder frame and use a short hip esc
 
 **Opponent's Starting Position**: [[Positions/Buggy Choke]] (Top)
 
+**Other side**: [[Transitions/Grip Strip from Buggy Choke/Attacker|Grip Strip from Buggy Choke as the attacker]] · **Both sides**: [[Transitions/Grip Strip from Buggy Choke|Grip Strip from Buggy Choke]]
+
 </section>
 
 

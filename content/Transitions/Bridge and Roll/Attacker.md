@@ -217,6 +217,8 @@ The Bridge and Roll is executed by the bottom player trapped under mount, using 
 
 **From Position**: [[Positions/Mount]] (Bottom)
 
+**Other side**: [[Transitions/Bridge and Roll/Defender|Bridge and Roll as the defender]] · **Both sides**: [[Transitions/Bridge and Roll|Bridge and Roll]]
+
 </section>
 
 

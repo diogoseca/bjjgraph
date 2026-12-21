@@ -217,6 +217,8 @@ The Stack Pass from Double Unders represents one of the most dominant pressure p
 
 **From Position**: [[Positions/Double Unders]] (Top)
 
+**Other side**: [[Transitions/Stack Pass from Double Unders/Defender|Stack Pass from Double Unders as the defender]] · **Both sides**: [[Transitions/Stack Pass from Double Unders|Stack Pass from Double Unders]]
+
 </section>
 
 

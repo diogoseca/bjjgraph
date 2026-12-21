@@ -192,6 +192,8 @@ The primary objective is rapid escape to less compromising positions through sys
 
 Understanding the escape hierarchy and maintaining composure under pressure are critical for survival and eventual position improvement from this highly unfavorable state. The defender must balance immediate neck protection with continuous movement toward improved positions, never allowing the opponent to settle their weight and establish complete control.
 
+**Other side**: [[Positions/Reverse Mount/Top|Reverse Mount from the top]] · **Both sides**: [[Positions/Reverse Mount|Reverse Mount]]
+
 </section>
 
 

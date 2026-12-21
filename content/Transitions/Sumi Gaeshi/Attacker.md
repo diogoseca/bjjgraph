@@ -209,6 +209,8 @@ The beauty of Sumi Gaeshi lies in its versatility across different grip configur
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Sumi Gaeshi/Defender|Sumi Gaeshi as the defender]] · **Both sides**: [[Transitions/Sumi Gaeshi|Sumi Gaeshi]]
+
 </section>
 
 

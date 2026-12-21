@@ -207,6 +207,8 @@ The X-Guard Technical Stand Up requires precise coordination between your leg ho
 
 **From Position**: [[Positions/X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/X-Guard Technical Stand Up/Defender|X-Guard Technical Stand Up as the defender]] · **Both sides**: [[Transitions/X-Guard Technical Stand Up|X-Guard Technical Stand Up]]
+
 </section>
 
 

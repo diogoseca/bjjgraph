@@ -190,6 +190,8 @@ Defending the toe hold from Inside Ashi-Garami begins with recognizing the grip 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from Inside Ashi-Garami/Attacker|Toe Hold from Inside Ashi-Garami as the attacker]] · **Both sides**: [[Submissions/Toe Hold/from Inside Ashi-Garami|Toe Hold from Inside Ashi-Garami]]
+
 </section>
 
 

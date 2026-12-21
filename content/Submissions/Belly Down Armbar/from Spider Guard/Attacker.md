@@ -212,6 +212,8 @@ Executing the belly down armbar finish from Spider Guard requires converting you
 **From Position**: [[Positions/Spider Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from Spider Guard/Defender|Belly Down Armbar from Spider Guard as the defender]] · **Both sides**: [[Submissions/Belly Down Armbar/from Spider Guard|Belly Down Armbar from Spider Guard]]
+
 </section>
 
 

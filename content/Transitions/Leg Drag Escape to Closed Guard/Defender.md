@@ -164,6 +164,8 @@ Advanced defenders learn to weaponize the bottom player's escape attempts. When 
 
 **Opponent's Starting Position**: [[Positions/Leg Drag Control]] (Bottom)
 
+**Other side**: [[Transitions/Leg Drag Escape to Closed Guard/Attacker|Leg Drag Escape to Closed Guard as the attacker]] · **Both sides**: [[Transitions/Leg Drag Escape to Closed Guard|Leg Drag Escape to Closed Guard]]
+
 </section>
 
 

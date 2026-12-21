@@ -165,6 +165,8 @@ The highest-percentage defense is early: fight the upper-body grip and keep movi
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Turtle to Russian Cowboy/Attacker|Turtle to Russian Cowboy as the attacker]] · **Both sides**: [[Transitions/Turtle to Russian Cowboy|Turtle to Russian Cowboy]]
+
 </section>
 
 

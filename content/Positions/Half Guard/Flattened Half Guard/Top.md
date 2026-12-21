@@ -192,6 +192,8 @@ The trapped leg creates the position's central technical problem. While you main
 
 Understanding the position's relationship to the broader passing game is essential. Flattened Half Guard top should be viewed as a waypoint in the passing sequence, not a destination. Skilled bottom players will eventually create enough space to recover frames if you remain static. The position's value lies in the significant pressure advantage it provides, making opponent's defensive actions predictable and creating opportunities to advance. When your opponent shrimps to create space, you can time your knee slice. When they turn to prevent the pass, you can transition to back attacks. The position creates a pressure laboratory where your opponent's defensive responses become readable and exploitable.
 
+**Other side**: [[Positions/Half Guard/Flattened Half Guard/Bottom|Flattened Half Guard from the bottom]] · **Both sides**: [[Positions/Half Guard/Flattened Half Guard|Flattened Half Guard]]
+
 </section>
 
 
@@ -271,7 +273,7 @@ Understanding the position's relationship to the broader passing game is essenti
 
 
 **If opponent extends arm to establish underhook or create frame against crossface:**
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 40%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 40%)
 - Execute **[[Transitions/Arm Triangle Setup/Attacker|Arm Triangle Setup]]** → [[Submissions/Arm Triangle]] (Probability: 45%)
 
 

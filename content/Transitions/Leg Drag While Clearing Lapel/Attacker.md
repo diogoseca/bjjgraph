@@ -190,6 +190,8 @@ Strategically, this technique excels against opponents who rely heavily on lapel
 
 **From Position**: [[Positions/Lapel Guard]] (Top)
 
+**Other side**: [[Transitions/Leg Drag While Clearing Lapel/Defender|Leg Drag While Clearing Lapel as the defender]] · **Both sides**: [[Transitions/Leg Drag While Clearing Lapel|Leg Drag While Clearing Lapel]]
+
 </section>
 
 

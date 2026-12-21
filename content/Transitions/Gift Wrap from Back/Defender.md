@@ -160,6 +160,8 @@ As the defender against the Gift Wrap from Back, you face a critical moment wher
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
 
+**Other side**: [[Transitions/Gift Wrap from Back/Attacker|Gift Wrap from Back as the attacker]] · **Both sides**: [[Transitions/Gift Wrap from Back|Gift Wrap from Back]]
+
 </section>
 
 

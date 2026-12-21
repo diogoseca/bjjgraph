@@ -211,6 +211,8 @@ This transition exemplifies the principle that positional dominance sometimes ou
 
 **From Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
+**Other side**: [[Transitions/Pass to Side Control/Defender|Pass to Side Control as the defender]] · **Both sides**: [[Transitions/Pass to Side Control|Pass to Side Control]]
+
 </section>
 
 

@@ -190,6 +190,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Closed Guard to Hindulotine/Defender|Closed Guard to Hindulotine as the defender]] · **Both sides**: [[Transitions/Closed Guard to Hindulotine|Closed Guard to Hindulotine]]
+
 </section>
 
 

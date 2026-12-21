@@ -192,6 +192,8 @@ Executing the Roll Escape from Cross Body Ride demands precise timing, full comm
 
 **From Position**: [[Positions/Cross Body Ride]] (Bottom)
 
+**Other side**: [[Transitions/Roll Escape from Cross Body Ride/Defender|Roll Escape from Cross Body Ride as the defender]] · **Both sides**: [[Transitions/Roll Escape from Cross Body Ride|Roll Escape from Cross Body Ride]]
+
 </section>
 
 

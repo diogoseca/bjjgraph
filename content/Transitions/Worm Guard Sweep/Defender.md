@@ -160,6 +160,8 @@ Defending the Worm Guard Sweep demands early recognition of the sweep setup and 
 
 **Opponent's Starting Position**: [[Positions/Worm Guard]] (Bottom)
 
+**Other side**: [[Transitions/Worm Guard Sweep/Attacker|Worm Guard Sweep as the attacker]] · **Both sides**: [[Transitions/Worm Guard Sweep|Worm Guard Sweep]]
+
 </section>
 
 

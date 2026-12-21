@@ -186,6 +186,8 @@ As the person executing Inside Position Recovery, you are the bottom player caug
 
 **From Position**: [[Positions/Leg Drag Control]] (Bottom)
 
+**Other side**: [[Transitions/Inside Position Recovery/Defender|Inside Position Recovery as the defender]] · **Both sides**: [[Transitions/Inside Position Recovery|Inside Position Recovery]]
+
 </section>
 
 

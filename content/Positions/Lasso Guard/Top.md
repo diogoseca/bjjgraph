@@ -206,6 +206,8 @@ Advanced understanding involves recognizing the relationship between your postur
 
 Developing competency on top in lasso guard situations builds fundamental skills applicable across many guard passing scenarios: grip fighting under disadvantage, maintaining composure under constant pressure, and systematic problem-solving when faced with mechanical disadvantages. These attributes prove valuable far beyond this specific position.
 
+**Other side**: [[Positions/Lasso Guard/Bottom|Lasso Guard from the bottom]] · **Both sides**: [[Positions/Lasso Guard|Lasso Guard]]
+
 </section>
 
 
@@ -308,7 +310,7 @@ Developing competency on top in lasso guard situations builds fundamental skills
 
 
 **If opponent over-commits to lasso and exposes their non-lasso arm or neck:**
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 45%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 45%)
 - Execute **[[Transitions/Smash Pass/Attacker|Smash Pass]]** → [[Positions/Side Control]] (Probability: 50%)
 
 

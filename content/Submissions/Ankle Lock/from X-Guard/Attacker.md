@@ -224,6 +224,8 @@ Executing the ankle lock from X-Guard requires transitioning from sweep-based gu
 **From Position**: [[Positions/X-Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Ankle Lock/from X-Guard/Defender|Ankle Lock from X-Guard as the defender]] · **Both sides**: [[Submissions/Ankle Lock/from X-Guard|Ankle Lock from X-Guard]]
+
 </section>
 
 

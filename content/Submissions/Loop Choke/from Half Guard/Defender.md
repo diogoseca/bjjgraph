@@ -184,6 +184,8 @@ Once the collar is threaded under the chin and the attacker begins sprawling, th
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
 
 
+**Other side**: [[Submissions/Loop Choke/from Half Guard/Attacker|Loop Choke from Half Guard as the attacker]] · **Both sides**: [[Submissions/Loop Choke/from Half Guard|Loop Choke from Half Guard]]
+
 </section>
 
 

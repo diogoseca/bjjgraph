@@ -162,6 +162,8 @@ The defender must understand that allowing the transition to complete puts them 
 
 **Opponent's Starting Position**: [[Positions/Ringworm Guard]] (Bottom)
 
+**Other side**: [[Transitions/Ringworm Guard to Worm Guard/Attacker|Ringworm Guard to Worm Guard as the attacker]] · **Both sides**: [[Transitions/Ringworm Guard to Worm Guard|Ringworm Guard to Worm Guard]]
+
 </section>
 
 

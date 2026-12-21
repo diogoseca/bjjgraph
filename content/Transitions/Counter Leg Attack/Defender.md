@@ -162,6 +162,8 @@ Defending this counter requires balancing two competing priorities: maintaining 
 
 **Opponent's Starting Position**: [[Positions/Inside Sankaku]] (Bottom)
 
+**Other side**: [[Transitions/Counter Leg Attack/Attacker|Counter Leg Attack as the attacker]] · **Both sides**: [[Transitions/Counter Leg Attack|Counter Leg Attack]]
+
 </section>
 
 

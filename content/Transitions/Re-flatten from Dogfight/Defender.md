@@ -173,6 +173,8 @@ Defending the re-flatten from the dogfight bottom position requires understandin
 
 **Opponent's Starting Position**: [[Positions/Dogfight Position]] (Top)
 
+**Other side**: [[Transitions/Re-flatten from Dogfight/Attacker|Re-flatten from Dogfight as the attacker]] · **Both sides**: [[Transitions/Re-flatten from Dogfight|Re-flatten from Dogfight]]
+
 </section>
 
 

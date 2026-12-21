@@ -174,6 +174,8 @@ Defending the Americana from Ushiro Kesa Gatame demands immediate recognition of
 **Opponent's Starting Position**: [[Positions/Side Control/Ushiro Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/Americana/from Ushiro Kesa Gatame/Attacker|Americana from Ushiro Kesa Gatame as the attacker]] · **Both sides**: [[Submissions/Americana/from Ushiro Kesa Gatame|Americana from Ushiro Kesa Gatame]]
+
 </section>
 
 

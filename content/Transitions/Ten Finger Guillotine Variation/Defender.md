@@ -191,6 +191,8 @@ Defending the Ten Finger Guillotine Variation requires early recognition and pre
 
 **Opponent's Starting Position**: [[Positions/Guillotine Control]] (Top)
 
+**Other side**: [[Transitions/Ten Finger Guillotine Variation/Attacker|Ten Finger Guillotine Variation as the attacker]] · **Both sides**: [[Transitions/Ten Finger Guillotine Variation|Ten Finger Guillotine Variation]]
+
 </section>
 
 

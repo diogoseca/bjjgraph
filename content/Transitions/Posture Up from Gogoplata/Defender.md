@@ -160,6 +160,8 @@ As the defender in the Posture Up from Gogoplata scenario, you are the bottom pl
 
 **Opponent's Starting Position**: [[Positions/Gogoplata Control]] (Top)
 
+**Other side**: [[Transitions/Posture Up from Gogoplata/Attacker|Posture Up from Gogoplata as the attacker]] · **Both sides**: [[Transitions/Posture Up from Gogoplata|Posture Up from Gogoplata]]
+
 </section>
 
 

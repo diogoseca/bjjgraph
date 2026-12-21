@@ -164,6 +164,8 @@ Strategically, understanding when opponents are likely to attempt this entry - t
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/50-50 Entry from Standing/Attacker|50-50 Entry from Standing as the attacker]] · **Both sides**: [[Transitions/50-50 Entry from Standing|50-50 Entry from Standing]]
+
 </section>
 
 

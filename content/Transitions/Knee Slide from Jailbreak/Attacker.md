@@ -192,6 +192,8 @@ From the attacker's perspective, the Knee Slide from Jailbreak capitalizes on th
 
 **From Position**: [[Positions/Jailbreak]] (Top)
 
+**Other side**: [[Transitions/Knee Slide from Jailbreak/Defender|Knee Slide from Jailbreak as the defender]] · **Both sides**: [[Transitions/Knee Slide from Jailbreak|Knee Slide from Jailbreak]]
+
 </section>
 
 

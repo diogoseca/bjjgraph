@@ -201,6 +201,8 @@ Use the early escape from the hand pummel to recover an inside elbow and a usabl
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Zombie]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Zombie Guard/Attacker|Sweep from Zombie Guard as the attacker]] · **Both sides**: [[Transitions/Sweep from Zombie Guard|Sweep from Zombie Guard]]
+
 </section>
 
 

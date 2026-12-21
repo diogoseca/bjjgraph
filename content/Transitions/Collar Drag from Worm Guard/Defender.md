@@ -152,6 +152,8 @@ Defending the collar drag from worm guard requires recognizing the setup before 
 
 **Opponent's Starting Position**: [[Positions/Worm Guard]] (Bottom)
 
+**Other side**: [[Transitions/Collar Drag from Worm Guard/Attacker|Collar Drag from Worm Guard as the attacker]] · **Both sides**: [[Transitions/Collar Drag from Worm Guard|Collar Drag from Worm Guard]]
+
 </section>
 
 

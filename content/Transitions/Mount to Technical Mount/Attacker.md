@@ -207,6 +207,8 @@ The Mount to Technical Mount transition from the attacker's perspective is a del
 
 **From Position**: [[Positions/Mount]] (Top)
 
+**Other side**: [[Transitions/Mount to Technical Mount/Defender|Mount to Technical Mount as the defender]] · **Both sides**: [[Transitions/Mount to Technical Mount|Mount to Technical Mount]]
+
 </section>
 
 

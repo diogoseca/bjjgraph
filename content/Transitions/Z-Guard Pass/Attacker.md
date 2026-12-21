@@ -207,6 +207,8 @@ The Z-Guard Pass attacker is the top player who must systematically dismantle th
 
 **From Position**: [[Positions/Z-Guard]] (Top)
 
+**Other side**: [[Transitions/Z-Guard Pass/Defender|Z-Guard Pass as the defender]] · **Both sides**: [[Transitions/Z-Guard Pass|Z-Guard Pass]]
+
 </section>
 
 

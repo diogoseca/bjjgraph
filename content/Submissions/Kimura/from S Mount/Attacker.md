@@ -218,6 +218,8 @@ Attacking with the Kimura from S Mount leverages the perpendicular body angle an
 **From Position**: [[Positions/Mount/S Mount]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from S Mount/Defender|Kimura from S Mount as the defender]] · **Both sides**: [[Submissions/Kimura/from S Mount|Kimura from S Mount]]
+
 </section>
 
 

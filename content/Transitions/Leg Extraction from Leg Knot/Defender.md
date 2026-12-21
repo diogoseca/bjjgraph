@@ -144,6 +144,8 @@ As the defender against the Leg Extraction from Leg Knot, you occupy the bottom 
 
 **Opponent's Starting Position**: [[Positions/Leg Knot]] (Top)
 
+**Other side**: [[Transitions/Leg Extraction from Leg Knot/Attacker|Leg Extraction from Leg Knot as the attacker]] · **Both sides**: [[Transitions/Leg Extraction from Leg Knot|Leg Extraction from Leg Knot]]
+
 </section>
 
 

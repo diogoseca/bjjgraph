@@ -207,6 +207,8 @@ As the attacker executing the Underhook from Knee Shield, your objective is to c
 
 **From Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Underhook from Knee Shield/Defender|Underhook from Knee Shield as the defender]] · **Both sides**: [[Transitions/Underhook from Knee Shield|Underhook from Knee Shield]]
+
 </section>
 
 

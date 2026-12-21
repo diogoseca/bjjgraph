@@ -181,6 +181,8 @@ Defending the Trap and Roll from the top mount position requires awareness of th
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Bottom)
 
+**Other side**: [[Transitions/Trap and Roll from Mount/Attacker|Trap and Roll from Mount as the attacker]] · **Both sides**: [[Transitions/Trap and Roll from Mount|Trap and Roll from Mount]]
+
 </section>
 
 

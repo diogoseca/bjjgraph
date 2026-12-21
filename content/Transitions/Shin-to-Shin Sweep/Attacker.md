@@ -207,6 +207,8 @@ Executing the Shin-to-Shin Sweep requires precise coordination of three biomecha
 
 **From Position**: [[Positions/Shin-to-Shin Guard]] (Bottom)
 
+**Other side**: [[Transitions/Shin-to-Shin Sweep/Defender|Shin-to-Shin Sweep as the defender]] · **Both sides**: [[Transitions/Shin-to-Shin Sweep|Shin-to-Shin Sweep]]
+
 </section>
 
 

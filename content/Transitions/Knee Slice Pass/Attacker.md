@@ -219,6 +219,8 @@ The critical insight for the attacker is that the knee slice is not a single exp
 
 **From Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Slice Pass/Defender|Knee Slice Pass as the defender]] · **Both sides**: [[Transitions/Knee Slice Pass|Knee Slice Pass]]
+
 </section>
 
 

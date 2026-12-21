@@ -219,6 +219,8 @@ The attacker's strategic advantage lies in dictating the pace and direction of t
 
 **From Position**: [[Positions/Clinch]] (Top)
 
+**Other side**: [[Transitions/Snap Down to Front Headlock/Defender|Snap Down to Front Headlock as the defender]] · **Both sides**: [[Transitions/Snap Down to Front Headlock|Snap Down to Front Headlock]]
+
 </section>
 
 

@@ -225,6 +225,8 @@ This technique serves as a cornerstone of modern no-gi grappling and has proven 
 
 **From Position**: [[Positions/Front Headlock]] (Top)
 
+**Other side**: [[Transitions/Front Headlock to Back/Defender|Front Headlock to Back as the defender]] · **Both sides**: [[Transitions/Front Headlock to Back|Front Headlock to Back]]
+
 </section>
 
 

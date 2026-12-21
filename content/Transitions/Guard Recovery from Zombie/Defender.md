@@ -191,6 +191,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Zombie]] (Bottom)
 
+**Other side**: [[Transitions/Guard Recovery from Zombie/Attacker|Guard Recovery from Zombie as the attacker]] · **Both sides**: [[Transitions/Guard Recovery from Zombie|Guard Recovery from Zombie]]
+
 </section>
 
 

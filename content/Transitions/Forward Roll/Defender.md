@@ -181,6 +181,8 @@ As the defender (turtle top player), your goal when the bottom player attempts a
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Bottom)
 
+**Other side**: [[Transitions/Forward Roll/Attacker|Forward Roll as the attacker]] · **Both sides**: [[Transitions/Forward Roll|Forward Roll]]
+
 </section>
 
 

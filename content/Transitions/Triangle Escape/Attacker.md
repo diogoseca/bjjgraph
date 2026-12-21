@@ -211,6 +211,8 @@ The Triangle Escape is a critical defensive technique for escaping one of Brazil
 
 **From Position**: [[Positions/Triangle Control]] (Top)
 
+**Other side**: [[Transitions/Triangle Escape/Defender|Triangle Escape as the defender]] · **Both sides**: [[Transitions/Triangle Escape|Triangle Escape]]
+
 </section>
 
 

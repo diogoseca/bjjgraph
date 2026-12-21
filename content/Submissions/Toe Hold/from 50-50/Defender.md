@@ -192,6 +192,8 @@ The bilateral nature of 50-50 creates a unique defensive dynamic: your best defe
 **Opponent's Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from 50-50/Attacker|Toe Hold from 50-50 as the attacker]] · **Both sides**: [[Submissions/Toe Hold/from 50-50|Toe Hold from 50-50]]
+
 </section>
 
 

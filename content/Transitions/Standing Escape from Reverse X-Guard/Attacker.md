@@ -192,6 +192,8 @@ Executing the Standing Escape from Reverse X-Guard requires systematic dismantli
 
 **From Position**: [[Positions/X-Guard/Reverse X-Guard]] (Top)
 
+**Other side**: [[Transitions/Standing Escape from Reverse X-Guard/Defender|Standing Escape from Reverse X-Guard as the defender]] · **Both sides**: [[Transitions/Standing Escape from Reverse X-Guard|Standing Escape from Reverse X-Guard]]
+
 </section>
 
 

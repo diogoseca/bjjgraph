@@ -183,6 +183,8 @@ As the triangle holder, your primary defensive objective against the posture-up 
 
 **Opponent's Starting Position**: [[Positions/Triangle Control]] (Top)
 
+**Other side**: [[Transitions/Posture Up from Triangle/Attacker|Posture Up from Triangle as the attacker]] · **Both sides**: [[Transitions/Posture Up from Triangle|Posture Up from Triangle]]
+
 </section>
 
 

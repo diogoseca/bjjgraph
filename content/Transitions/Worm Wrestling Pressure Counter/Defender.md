@@ -138,6 +138,8 @@ You are the bottom player attempting to come up from Worm Guard. The passer's fo
 
 **Opponent's Starting Position**: [[Positions/Worm Guard]] (Top)
 
+**Other side**: [[Transitions/Worm Wrestling Pressure Counter/Attacker|Worm Wrestling Pressure Counter as the attacker]] · **Both sides**: [[Transitions/Worm Wrestling Pressure Counter|Worm Wrestling Pressure Counter]]
+
 </section>
 
 

@@ -218,6 +218,8 @@ Attacking the Kimura from Modified Mount gives you a structural advantage that s
 **From Position**: [[Positions/Mount/Modified Mount]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Modified Mount/Defender|Kimura from Modified Mount as the defender]] · **Both sides**: [[Submissions/Kimura/from Modified Mount|Kimura from Modified Mount]]
+
 </section>
 
 

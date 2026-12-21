@@ -173,6 +173,8 @@ The defender in the Escape Seat Belt Control context is the back controller work
 
 **Opponent's Starting Position**: [[Positions/Back Control/Seat Belt Control Back]] (Bottom)
 
+**Other side**: [[Transitions/Escape Seat Belt Control/Attacker|Escape Seat Belt Control as the attacker]] · **Both sides**: [[Transitions/Escape Seat Belt Control|Escape Seat Belt Control]]
+
 </section>
 
 

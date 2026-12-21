@@ -222,6 +222,8 @@ The Can Opener attack is documented here strictly for educational and defensive 
 **From Position**: [[Positions/Closed Guard]] (Top)
 
 
+**Other side**: [[Submissions/Can Opener/from Closed Guard/Defender|Can Opener from Closed Guard as the defender]] · **Both sides**: [[Submissions/Can Opener/from Closed Guard|Can Opener from Closed Guard]]
+
 </section>
 
 

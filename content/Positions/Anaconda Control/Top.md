@@ -190,6 +190,8 @@ From a strategic standpoint, Anaconda Control Top provides multiple finishing op
 
 The effectiveness of this position lies in its multi-layered control mechanisms: the arm-in configuration prevents the opponent from defending their neck effectively, the top player's weight restricts movement, and the grip itself creates immediate submission threat. Understanding the relationship between grip maintenance, body positioning, and finishing mechanics is essential for maximizing success from this powerful controlling position.
 
+**Other side**: [[Positions/Anaconda Control/Bottom|Anaconda Control from the bottom]] · **Both sides**: [[Positions/Anaconda Control|Anaconda Control]]
+
 </section>
 
 

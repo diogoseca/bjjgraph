@@ -152,6 +152,8 @@ As the defender against the Transition to Cross Body Ride, you are in a back con
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
 
+**Other side**: [[Transitions/Back Control to Cross Body Ride/Attacker|Back Control to Cross Body Ride as the attacker]] · **Both sides**: [[Transitions/Back Control to Cross Body Ride|Back Control to Cross Body Ride]]
+
 </section>
 
 

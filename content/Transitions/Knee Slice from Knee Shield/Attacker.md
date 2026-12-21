@@ -207,6 +207,8 @@ As the attacker executing the knee slice from knee shield, your primary objectiv
 
 **From Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Slice from Knee Shield/Defender|Knee Slice from Knee Shield as the defender]] · **Both sides**: [[Transitions/Knee Slice from Knee Shield|Knee Slice from Knee Shield]]
+
 </section>
 
 

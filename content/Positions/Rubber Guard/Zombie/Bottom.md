@@ -194,6 +194,8 @@ Zombie describes an action and its arm-clearing checkpoint. The high leg control
 
 Once the pummel puts the hand outside, wrap over the cleared upper arm and hug the knee to secure the New York overhook. Keep the inside barrier as the hand travels so the top player cannot replace the lost hand post with chest pressure.
 
+**Other side**: [[Positions/Rubber Guard/Zombie/Top|Zombie from the top]] · **Both sides**: [[Positions/Rubber Guard/Zombie|Zombie]]
+
 </section>
 
 

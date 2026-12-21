@@ -186,6 +186,8 @@ Defending the Bow and Arrow Choke from Rear Triangle requires addressing two sim
 **Opponent's Starting Position**: [[Positions/Triangle Control/Rear Triangle]] (Top)
 
 
+**Other side**: [[Submissions/Bow and Arrow Choke/from Rear Triangle/Attacker|Bow and Arrow Choke from Rear Triangle as the attacker]] · **Both sides**: [[Submissions/Bow and Arrow Choke/from Rear Triangle|Bow and Arrow Choke from Rear Triangle]]
+
 </section>
 
 

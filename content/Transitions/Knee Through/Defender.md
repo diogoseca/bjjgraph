@@ -181,6 +181,8 @@ Defending the Knee Through pass requires recognizing the attack early and disrup
 
 **Opponent's Starting Position**: [[Positions/Shin-to-Shin Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Through/Attacker|Knee Through as the attacker]] · **Both sides**: [[Transitions/Knee Through|Knee Through]]
+
 </section>
 
 

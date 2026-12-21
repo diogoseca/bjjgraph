@@ -171,6 +171,8 @@ The defensive hierarchy follows three priorities: first, protect the neck by tuc
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
 
 
+**Other side**: [[Submissions/Chin Strap Guillotine/from Front Headlock/Attacker|Chin Strap Guillotine from Front Headlock as the attacker]] · **Both sides**: [[Submissions/Chin Strap Guillotine/from Front Headlock|Chin Strap Guillotine from Front Headlock]]
+
 </section>
 
 

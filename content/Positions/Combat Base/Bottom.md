@@ -172,6 +172,8 @@ Defensively, your priority hierarchy is prevention before recovery. Fighting the
 
 Offensively, the bottom of Combat Base is more dangerous than it looks. The passer must commit weight forward to pass, and that commitment is exactly what fuels your sweeps. Threatening a sweep forces them to post and defend, which interrupts their passing rhythm and opens windows to recover guard, enter a leg entanglement, or take the back when they overreact. The best bottom players treat this position not as survival but as a launching point: the passer's need to advance creates the openings you weaponize, so you stay active, keep your hips mobile, and never let the engagement go static.
 
+**Other side**: [[Positions/Combat Base/Top|Combat Base from the top]] · **Both sides**: [[Positions/Combat Base|Combat Base]]
+
 </section>
 
 
@@ -247,27 +249,27 @@ Offensively, the bottom of Combat Base is more dangerous than it looks. The pass
 <p class="section-subtitle">What should you do from Combat Base (Bottom)?</p>
 
 **If the passer drives forward with a heavy crossface and tries to flatten your shoulders to the mat:**
-- Execute **[[Frame and Hip Escape/Attacker|Frame and Hip Escape]]** → [[Positions/Closed Guard]] (Probability: 55%)
-- Execute **[[Knee Shield Insertion/Attacker|Knee Shield Insertion]]** → [[Positions/Half Guard/Knee Shield Half Guard]] (Probability: 45%)
+- Execute **Frame and Hip Escape** → [[Positions/Closed Guard]] (Probability: 55%)
+- Execute **Knee Shield Insertion** → [[Positions/Half Guard/Knee Shield Half Guard]] (Probability: 45%)
 
 
 **If the passer's weight loads forward over the posted knee while you have a hook and collar control:**
-- Execute **[[Butterfly Hook Elevation Sweep/Attacker|Butterfly Hook Elevation Sweep]]** → [[Positions/Mount]] (Probability: 60%)
-- Execute **[[Collar Drag Reversal/Attacker|Collar Drag Reversal]]** → [[Positions/Back Control]] (Probability: 40%)
+- Execute **Butterfly Hook Elevation Sweep** → [[Positions/Mount]] (Probability: 60%)
+- Execute **Collar Drag Reversal** → [[Positions/Back Control]] (Probability: 40%)
 
 
 **If the passer sits back with weight settled on the planted foot and their hands occupied grip fighting:**
 - Execute **[[Transitions/Ankle Pick Sweep/Attacker|Ankle Pick Sweep]]** → [[Positions/Mount]] (Probability: 50%)
-- Execute **[[Guard Recovery/Attacker|Guard Recovery]]** → [[Positions/Open Guard]] (Probability: 50%)
+- Execute **Guard Recovery** → [[Positions/Open Guard]] (Probability: 50%)
 
 
 **If the passer commits to a knee slice and drives the cutting knee across your thigh:**
-- Execute **[[Knee Shield Recovery/Attacker|Knee Shield Recovery]]** → [[Positions/Half Guard/Knee Shield Half Guard]] (Probability: 60%)
-- Execute **[[Underhook and Turn In/Attacker|Underhook and Turn In]]** → [[Positions/Half Guard]] (Probability: 40%)
+- Execute **Knee Shield Recovery** → [[Positions/Half Guard/Knee Shield Half Guard]] (Probability: 60%)
+- Execute **Underhook and Turn In** → [[Positions/Half Guard]] (Probability: 40%)
 
 
 **If the passer stands up from combat base to reset and disengage from your legs:**
-- Execute **[[Feet on Hips and Re-engage/Attacker|Feet on Hips and Re-engage]]** → [[Positions/Open Guard]] (Probability: 55%)
+- Execute **Feet on Hips and Re-engage** → [[Positions/Open Guard]] (Probability: 55%)
 - Execute **[[Transitions/Pull Guard from Combat Base/Attacker|Pull Guard from Combat Base]]** → [[Positions/Closed Guard]] (Probability: 45%)
 
 

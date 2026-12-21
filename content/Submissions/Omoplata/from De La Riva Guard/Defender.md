@@ -212,6 +212,8 @@ Defending the omoplata from De La Riva Guard starts with recognizing the leg swi
 **Opponent's Starting Position**: [[Positions/De La Riva Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Omoplata/from De La Riva Guard/Attacker|Omoplata from De La Riva Guard as the attacker]] · **Both sides**: [[Submissions/Omoplata/from De La Riva Guard|Omoplata from De La Riva Guard]]
+
 </section>
 
 

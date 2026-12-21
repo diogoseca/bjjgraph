@@ -186,6 +186,8 @@ Defending the calf slicer from 50-50 Guard requires recognizing the transition f
 **Opponent's Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
 
+**Other side**: [[Submissions/Calf Slicer/from 50-50 Guard/Attacker|Calf Slicer from 50-50 Guard as the attacker]] · **Both sides**: [[Submissions/Calf Slicer/from 50-50 Guard|Calf Slicer from 50-50 Guard]]
+
 </section>
 
 

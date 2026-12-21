@@ -146,6 +146,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Crackhead Control]] (Bottom)
 
+**Other side**: [[Transitions/Crackhead Control to Dead Orchard/Attacker|Crackhead Control to Dead Orchard as the attacker]] · **Both sides**: [[Transitions/Crackhead Control to Dead Orchard|Crackhead Control to Dead Orchard]]
+
 </section>
 
 

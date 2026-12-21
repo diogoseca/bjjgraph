@@ -196,6 +196,8 @@ The technique requires precise sequencing: the shin must clear the shoulder line
 
 **From Position**: [[Positions/Rubber Guard/Meathook]] (Bottom)
 
+**Other side**: [[Transitions/Tarikoplata Setup/Defender|Tarikoplata Setup as the defender]] · **Both sides**: [[Transitions/Tarikoplata Setup|Tarikoplata Setup]]
+
 </section>
 
 

@@ -207,6 +207,8 @@ The most critical defensive window occurs before the passer's knee crosses the t
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Slice Pass/Attacker|Knee Slice Pass as the attacker]] · **Both sides**: [[Transitions/Knee Slice Pass|Knee Slice Pass]]
+
 </section>
 
 

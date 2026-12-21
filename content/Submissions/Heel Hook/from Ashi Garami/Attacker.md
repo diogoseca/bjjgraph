@@ -236,6 +236,8 @@ Attacking the heel hook from outside Ashi Garami requires understanding that thi
 **From Position**: [[Positions/Ashi Garami]] (Bottom)
 
 
+**Other side**: [[Submissions/Heel Hook/from Ashi Garami/Defender|Heel Hook from Ashi Garami as the defender]] · **Both sides**: [[Submissions/Heel Hook/from Ashi Garami|Heel Hook from Ashi Garami]]
+
 </section>
 
 

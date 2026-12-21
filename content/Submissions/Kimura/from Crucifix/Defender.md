@@ -161,6 +161,8 @@ Defending the Kimura from Crucifix presents a uniquely difficult challenge becau
 **Opponent's Starting Position**: [[Positions/Crucifix]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Crucifix/Attacker|Kimura from Crucifix as the attacker]] · **Both sides**: [[Submissions/Kimura/from Crucifix|Kimura from Crucifix]]
+
 </section>
 
 

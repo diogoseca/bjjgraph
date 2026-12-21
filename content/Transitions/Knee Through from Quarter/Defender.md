@@ -181,6 +181,8 @@ Defending the Knee Through from Quarter Guard demands immediate recognition and 
 
 **Opponent's Starting Position**: [[Positions/Quarter Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Through from Quarter/Attacker|Knee Through from Quarter as the attacker]] · **Both sides**: [[Transitions/Knee Through from Quarter|Knee Through from Quarter]]
+
 </section>
 
 

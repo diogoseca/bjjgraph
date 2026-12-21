@@ -207,6 +207,8 @@ Executing the turtle turn from side control bottom requires precise timing, disc
 
 **From Position**: [[Positions/Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Turtle from Side Control Bottom/Defender|Turtle from Side Control Bottom as the defender]] · **Both sides**: [[Transitions/Turtle from Side Control Bottom|Turtle from Side Control Bottom]]
+
 </section>
 
 

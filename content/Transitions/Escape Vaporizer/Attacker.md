@@ -192,6 +192,8 @@ Executing the Escape Vaporizer requires the bottom player to recognize when thei
 
 **From Position**: [[Positions/Vaporizer]] (Bottom)
 
+**Other side**: [[Transitions/Escape Vaporizer/Defender|Escape Vaporizer as the defender]] · **Both sides**: [[Transitions/Escape Vaporizer|Escape Vaporizer]]
+
 </section>
 
 

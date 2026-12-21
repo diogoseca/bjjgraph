@@ -193,6 +193,8 @@ Understanding the attacker's sequencing is your greatest defensive asset. The tr
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Lockdown]] (Bottom)
 
+**Other side**: [[Transitions/Electric Chair Transition/Attacker|Electric Chair Transition as the attacker]] · **Both sides**: [[Transitions/Electric Chair Transition|Electric Chair Transition]]
+
 </section>
 
 

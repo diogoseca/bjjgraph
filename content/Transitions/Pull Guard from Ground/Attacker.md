@@ -213,6 +213,8 @@ As the attacker executing Pull Guard from Ground, your objective is to transitio
 
 **From Position**: [[Positions/Standing Guard]] (Bottom)
 
+**Other side**: [[Transitions/Pull Guard from Ground/Defender|Pull Guard from Ground as the defender]] · **Both sides**: [[Transitions/Pull Guard from Ground|Pull Guard from Ground]]
+
 </section>
 
 

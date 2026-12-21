@@ -207,6 +207,8 @@ The Ten Finger Guillotine Variation from the attacker's perspective requires pre
 
 **From Position**: [[Positions/Guillotine Control]] (Top)
 
+**Other side**: [[Transitions/Ten Finger Guillotine Variation/Defender|Ten Finger Guillotine Variation as the defender]] · **Both sides**: [[Transitions/Ten Finger Guillotine Variation|Ten Finger Guillotine Variation]]
+
 </section>
 
 

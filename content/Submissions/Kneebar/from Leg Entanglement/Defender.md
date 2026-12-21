@@ -180,6 +180,8 @@ Critical safety awareness is paramount. Never attempt explosive rotational escap
 **Opponent's Starting Position**: [[Positions/Leg Entanglement]] (Top)
 
 
+**Other side**: [[Submissions/Kneebar/from Leg Entanglement/Attacker|Kneebar from Leg Entanglement as the attacker]] · **Both sides**: [[Submissions/Kneebar/from Leg Entanglement|Kneebar from Leg Entanglement]]
+
 </section>
 
 

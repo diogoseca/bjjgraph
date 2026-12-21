@@ -207,6 +207,8 @@ Knee Shield Retention from the attacker (bottom player) perspective is an active
 
 **From Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Knee Shield Retention/Defender|Knee Shield Retention as the defender]] · **Both sides**: [[Transitions/Knee Shield Retention|Knee Shield Retention]]
+
 </section>
 
 

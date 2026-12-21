@@ -152,6 +152,8 @@ From the defender's perspective, the opponent's decision to release body lock co
 
 **Opponent's Starting Position**: [[Positions/Body Lock]] (Top)
 
+**Other side**: [[Transitions/Body Lock to Standing/Attacker|Body Lock to Standing as the attacker]] · **Both sides**: [[Transitions/Body Lock to Standing|Body Lock to Standing]]
+
 </section>
 
 

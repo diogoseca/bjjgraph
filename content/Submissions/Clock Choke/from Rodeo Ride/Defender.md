@@ -206,6 +206,8 @@ The defender's primary strategic objective is to prevent the collar grip from be
 **Opponent's Starting Position**: [[Positions/Rodeo Ride]] (Top)
 
 
+**Other side**: [[Submissions/Clock Choke/from Rodeo Ride/Attacker|Clock Choke from Rodeo Ride as the attacker]] · **Both sides**: [[Submissions/Clock Choke/from Rodeo Ride|Clock Choke from Rodeo Ride]]
+
 </section>
 
 

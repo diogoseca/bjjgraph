@@ -154,6 +154,8 @@ As the person controlling Cross Ashi-Garami from top, your opponent's counter-en
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Counter Entangle from Cross Ashi/Attacker|Counter Entangle from Cross Ashi as the attacker]] · **Both sides**: [[Transitions/Counter Entangle from Cross Ashi|Counter Entangle from Cross Ashi]]
+
 </section>
 
 

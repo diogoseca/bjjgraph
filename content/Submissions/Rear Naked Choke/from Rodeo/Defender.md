@@ -161,6 +161,8 @@ Defending the Rear Naked Choke from Rodeo Ride requires immediate recognition of
 **Opponent's Starting Position**: [[Positions/Rodeo Ride]] (Top)
 
 
+**Other side**: [[Submissions/Rear Naked Choke/from Rodeo/Attacker|Rear Naked Choke from Rodeo as the attacker]] · **Both sides**: [[Submissions/Rear Naked Choke/from Rodeo|Rear Naked Choke from Rodeo]]
+
 </section>
 
 

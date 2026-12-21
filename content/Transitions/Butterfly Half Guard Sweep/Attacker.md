@@ -227,6 +227,8 @@ The Butterfly Half Guard Sweep requires precise coordination of butterfly hook e
 
 **From Position**: [[Positions/Half Guard/Butterfly Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Butterfly Half Guard Sweep/Defender|Butterfly Half Guard Sweep as the defender]] · **Both sides**: [[Transitions/Butterfly Half Guard Sweep|Butterfly Half Guard Sweep]]
+
 </section>
 
 

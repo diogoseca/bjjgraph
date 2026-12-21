@@ -160,6 +160,8 @@ Defending the Rolling Back Take from Half Butterfly requires early recognition o
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard/Half Butterfly]] (Bottom)
 
+**Other side**: [[Transitions/Rolling Back Take from Half Butterfly/Attacker|Rolling Back Take from Half Butterfly as the attacker]] · **Both sides**: [[Transitions/Rolling Back Take from Half Butterfly|Rolling Back Take from Half Butterfly]]
+
 </section>
 
 

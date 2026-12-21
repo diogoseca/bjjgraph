@@ -205,6 +205,8 @@ From a strategic perspective, Frame and Shrimp to Guard serves as your first lin
 
 **From Position**: [[Positions/Leg Drag Control]] (Bottom)
 
+**Other side**: [[Transitions/Frame and Shrimp to Guard/Defender|Frame and Shrimp to Guard as the defender]] · **Both sides**: [[Transitions/Frame and Shrimp to Guard|Frame and Shrimp to Guard]]
+
 </section>
 
 

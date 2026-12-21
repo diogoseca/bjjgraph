@@ -185,6 +185,8 @@ Defensive success requires discipline above all else. The natural instinct when 
 
 **Opponent's Starting Position**: [[Positions/Mount/S Mount]] (Top)
 
+**Other side**: [[Transitions/Mounted Crucifix Entry/Attacker|Mounted Crucifix Entry as the attacker]] · **Both sides**: [[Transitions/Mounted Crucifix Entry|Mounted Crucifix Entry]]
+
 </section>
 
 

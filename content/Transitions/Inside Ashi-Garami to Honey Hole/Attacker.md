@@ -211,6 +211,8 @@ The timing window for this transition typically opens when opponent commits weig
 
 **From Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Inside Ashi-Garami to Honey Hole/Defender|Inside Ashi-Garami to Honey Hole as the defender]] · **Both sides**: [[Transitions/Inside Ashi-Garami to Honey Hole|Inside Ashi-Garami to Honey Hole]]
+
 </section>
 
 

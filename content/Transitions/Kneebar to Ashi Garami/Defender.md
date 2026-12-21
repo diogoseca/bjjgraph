@@ -160,6 +160,8 @@ As the defender against the Kneebar to Ashi Garami transition, you are in a crit
 
 **Opponent's Starting Position**: [[Positions/Kneebar Control]] (Top)
 
+**Other side**: [[Transitions/Kneebar to Ashi Garami/Attacker|Kneebar to Ashi Garami as the attacker]] · **Both sides**: [[Transitions/Kneebar to Ashi Garami|Kneebar to Ashi Garami]]
+
 </section>
 
 

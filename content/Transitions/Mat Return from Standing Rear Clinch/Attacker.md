@@ -229,6 +229,8 @@ The key tactical advantage of the mat return over other takedown options from st
 
 **From Position**: [[Positions/Standing Rear Clinch]] (Top)
 
+**Other side**: [[Transitions/Mat Return from Standing Rear Clinch/Defender|Mat Return from Standing Rear Clinch as the defender]] · **Both sides**: [[Transitions/Mat Return from Standing Rear Clinch|Mat Return from Standing Rear Clinch]]
+
 </section>
 
 

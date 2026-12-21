@@ -225,6 +225,8 @@ Successful half guard passing requires a combination of technical precision, pre
 
 **From Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Half Guard Pass/Defender|Half Guard Pass as the defender]] · **Both sides**: [[Transitions/Half Guard Pass|Half Guard Pass]]
+
 </section>
 
 

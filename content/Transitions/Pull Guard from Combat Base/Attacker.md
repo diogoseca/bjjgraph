@@ -207,6 +207,8 @@ As the attacker executing the guard pull from combat base, your objective is to 
 
 **From Position**: [[Positions/Combat Base]] (Bottom)
 
+**Other side**: [[Transitions/Pull Guard from Combat Base/Defender|Pull Guard from Combat Base as the defender]] · **Both sides**: [[Transitions/Pull Guard from Combat Base|Pull Guard from Combat Base]]
+
 </section>
 
 

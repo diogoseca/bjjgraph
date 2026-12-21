@@ -218,6 +218,8 @@ Attacking with the Ezekiel Choke from mount combines the dominant position's cru
 **From Position**: [[Positions/Mount]] (Top)
 
 
+**Other side**: [[Submissions/Ezekiel Choke/from Mount/Defender|Ezekiel Choke from Mount as the defender]] · **Both sides**: [[Submissions/Ezekiel Choke/from Mount|Ezekiel Choke from Mount]]
+
 </section>
 
 

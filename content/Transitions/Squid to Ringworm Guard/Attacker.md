@@ -192,6 +192,8 @@ The Squid to Ringworm Guard transition from the attacker's perspective involves 
 
 **From Position**: [[Positions/Squid Guard]] (Bottom)
 
+**Other side**: [[Transitions/Squid to Ringworm Guard/Defender|Squid to Ringworm Guard as the defender]] · **Both sides**: [[Transitions/Squid to Ringworm Guard|Squid to Ringworm Guard]]
+
 </section>
 
 

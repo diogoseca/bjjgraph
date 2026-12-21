@@ -186,6 +186,8 @@ The Clinch Position represents a fundamental standing control scenario where pra
 
 In modern Brazilian Jiu-Jitsu, the clinch has evolved beyond simple takedown setups into a sophisticated control system that dictates the terms of engagement. Elite practitioners use the clinch to funnel opponents toward preferred positions, whether that's establishing dominant grips for takedowns or creating advantageous scenarios for guard pulls. The position demands constant grip awareness, precise weight distribution, and the ability to read and counter your opponent's intentions in real-time. Understanding clinch mechanics is essential for any complete BJJ game, as it bridges the gap between standing and ground engagement while offering numerous pathways to establish positional control.
 
+**Other side**: [[Positions/Clinch/Top|Clinch from the top]] · **Both sides**: [[Positions/Clinch|Clinch]]
+
 </section>
 
 
@@ -274,7 +276,7 @@ In modern Brazilian Jiu-Jitsu, the clinch has evolved beyond simple takedown set
 
 
 **If opponent secures body lock or double underhooks with head control:**
-- Execute **[[Principles/Frames/Attacker|Frames]]** → [[Positions/Standing Position]] (Probability: 45%)
+- Execute **[[Principles/Frames|Frames]]** → [[Positions/Standing Position]] (Probability: 45%)
 - Execute **[[Transitions/Guard Pull/Attacker|Guard Pull]]** → [[Positions/Open Guard]] (Probability: 60%)
 
 

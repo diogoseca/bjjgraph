@@ -213,6 +213,8 @@ As the bottom player executing the hip escape from back control, your primary ob
 
 **From Position**: [[Positions/Back Control]] (Bottom)
 
+**Other side**: [[Transitions/Hip Escape from Back Control/Defender|Hip Escape from Back Control as the defender]] · **Both sides**: [[Transitions/Hip Escape from Back Control|Hip Escape from Back Control]]
+
 </section>
 
 

@@ -186,6 +186,8 @@ As the bottom player releasing or losing guillotine control, your primary object
 
 **From Position**: [[Positions/Guillotine Control]] (Bottom)
 
+**Other side**: [[Transitions/Guard Recovery from Guillotine Control/Defender|Guard Recovery from Guillotine Control as the defender]] · **Both sides**: [[Transitions/Guard Recovery from Guillotine Control|Guard Recovery from Guillotine Control]]
+
 </section>
 
 

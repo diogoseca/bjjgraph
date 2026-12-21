@@ -207,6 +207,8 @@ As the attacker executing the collar sleeve to spider guard transition, your obj
 
 **From Position**: [[Positions/Collar Sleeve Guard]] (Bottom)
 
+**Other side**: [[Transitions/Collar Sleeve to Spider Guard/Defender|Collar Sleeve to Spider Guard as the defender]] · **Both sides**: [[Transitions/Collar Sleeve to Spider Guard|Collar Sleeve to Spider Guard]]
+
 </section>
 
 

@@ -186,6 +186,8 @@ As the attacker executing this escape, you are the top player trapped in your op
 
 **From Position**: [[Positions/Rubber Guard]] (Top)
 
+**Other side**: [[Transitions/Rubber Guard Top Posture Escape/Defender|Rubber Guard Top Posture Escape as the defender]] · **Both sides**: [[Transitions/Rubber Guard Top Posture Escape|Rubber Guard Top Posture Escape]]
+
 </section>
 
 

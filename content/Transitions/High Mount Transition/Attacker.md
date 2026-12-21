@@ -184,6 +184,8 @@ Strategically, this transition serves multiple purposes in a systematic game pla
 
 **From Position**: [[Positions/Gogoplata Control]] (Bottom)
 
+**Other side**: [[Transitions/High Mount Transition/Defender|High Mount Transition as the defender]] · **Both sides**: [[Transitions/High Mount Transition|High Mount Transition]]
+
 </section>
 
 

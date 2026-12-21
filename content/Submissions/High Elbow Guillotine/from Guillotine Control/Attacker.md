@@ -208,6 +208,8 @@ Attacking with the High Elbow Guillotine from Guillotine Control means you alrea
 **From Position**: [[Positions/Guillotine Control]] (Top)
 
 
+**Other side**: [[Submissions/High Elbow Guillotine/from Guillotine Control/Defender|High Elbow Guillotine from Guillotine Control as the defender]] · **Both sides**: [[Submissions/High Elbow Guillotine/from Guillotine Control|High Elbow Guillotine from Guillotine Control]]
+
 </section>
 
 

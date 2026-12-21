@@ -228,6 +228,8 @@ Attacking with the Kimura from flattened half guard top capitalizes on the signi
 **From Position**: [[Positions/Half Guard/Flattened Half Guard]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Flattened Half Guard/Defender|Kimura from Flattened Half Guard as the defender]] · **Both sides**: [[Submissions/Kimura/from Flattened Half Guard|Kimura from Flattened Half Guard]]
+
 </section>
 
 

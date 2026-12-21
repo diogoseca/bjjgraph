@@ -208,6 +208,8 @@ Attacking with the Baseball Bat Choke from Knee on Belly exploits the unique pre
 **From Position**: [[Positions/Knee on Belly]] (Top)
 
 
+**Other side**: [[Submissions/Baseball Bat Choke/from Knee on Belly/Defender|Baseball Bat Choke from Knee on Belly as the defender]] · **Both sides**: [[Submissions/Baseball Bat Choke/from Knee on Belly|Baseball Bat Choke from Knee on Belly]]
+
 </section>
 
 

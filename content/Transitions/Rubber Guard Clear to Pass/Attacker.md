@@ -196,6 +196,8 @@ This technique is essential for any practitioner facing opponents with flexible 
 
 **From Position**: [[Positions/Rubber Guard]] (Top)
 
+**Other side**: [[Transitions/Rubber Guard Clear to Pass/Defender|Rubber Guard Clear to Pass as the defender]] · **Both sides**: [[Transitions/Rubber Guard Clear to Pass|Rubber Guard Clear to Pass]]
+
 </section>
 
 

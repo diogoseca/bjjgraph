@@ -152,6 +152,8 @@ Defending against the Old School to Half Guard transition means capitalizing on 
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Old School]] (Bottom)
 
+**Other side**: [[Transitions/Old School to Half Guard/Attacker|Old School to Half Guard as the attacker]] · **Both sides**: [[Transitions/Old School to Half Guard|Old School to Half Guard]]
+
 </section>
 
 

@@ -223,6 +223,8 @@ Once the rotated foot and hip are connected, even a small bridging motion can lo
 
 **From Position**: [[Positions/Ashi Garami]] (Bottom)
 
+**Other side**: [[Transitions/Aoki Lock/Defender|Aoki Lock as the defender]] · **Both sides**: [[Transitions/Aoki Lock|Aoki Lock]]
+
 </section>
 
 

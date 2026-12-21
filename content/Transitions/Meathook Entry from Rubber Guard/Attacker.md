@@ -213,6 +213,8 @@ From the attacker's perspective, the Meathook Entry from Rubber Guard is a calcu
 
 **From Position**: [[Positions/Rubber Guard]] (Bottom)
 
+**Other side**: [[Transitions/Meathook Entry from Rubber Guard/Defender|Meathook Entry from Rubber Guard as the defender]] · **Both sides**: [[Transitions/Meathook Entry from Rubber Guard|Meathook Entry from Rubber Guard]]
+
 </section>
 
 

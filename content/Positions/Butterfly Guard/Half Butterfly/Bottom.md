@@ -188,6 +188,8 @@ The position is particularly effective in no-gi grappling and modern competitive
 
 This position represents an evolution in half guard theory, built on the recognition that adding the butterfly hook creates additional vectors of control and sweep mechanics that pure half guard lacks. The position excels in creating scrambles and forcing opponents into defensive postures, making it ideal for practitioners who favor dynamic, movement-based guard play.
 
+**Other side**: [[Positions/Butterfly Guard/Half Butterfly/Top|Half Butterfly from the top]] · **Both sides**: [[Positions/Butterfly Guard/Half Butterfly|Half Butterfly]]
+
 </section>
 
 

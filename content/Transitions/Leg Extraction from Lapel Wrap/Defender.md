@@ -164,6 +164,8 @@ Your most powerful tool is forcing the top player into a dilemma: if they commit
 
 **Opponent's Starting Position**: [[Positions/Ringworm Guard]] (Top)
 
+**Other side**: [[Transitions/Leg Extraction from Lapel Wrap/Attacker|Leg Extraction from Lapel Wrap as the attacker]] · **Both sides**: [[Transitions/Leg Extraction from Lapel Wrap|Leg Extraction from Lapel Wrap]]
+
 </section>
 
 

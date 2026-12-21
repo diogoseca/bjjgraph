@@ -207,6 +207,8 @@ The technical standup from base is a fundamental defensive movement that allows 
 
 **From Position**: [[Positions/Turtle]] (Bottom)
 
+**Other side**: [[Transitions/Standing up in Base/Defender|Standing up in Base as the defender]] · **Both sides**: [[Transitions/Standing up in Base|Standing up in Base]]
+
 </section>
 
 

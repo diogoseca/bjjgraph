@@ -177,6 +177,8 @@ Advanced defense treats the buggy as a reason to pass with discipline rather tha
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Buggy Choke from Bottom Side Control/Attacker|Buggy Choke from Bottom Side Control as the attacker]] · **Both sides**: [[Transitions/Buggy Choke from Bottom Side Control|Buggy Choke from Bottom Side Control]]
+
 </section>
 
 

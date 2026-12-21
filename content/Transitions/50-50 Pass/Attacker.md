@@ -207,6 +207,8 @@ The 50-50 Pass is a critical escape and passing sequence from one of Brazilian J
 
 **From Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
+**Other side**: [[Transitions/50-50 Pass/Defender|50-50 Pass as the defender]] · **Both sides**: [[Transitions/50-50 Pass|50-50 Pass]]
+
 </section>
 
 

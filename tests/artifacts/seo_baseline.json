@@ -521,7 +521,6 @@
    "#top-vs-bottom",
    "../../Positions/Back-Control",
    "../../Positions/Closed-Guard",
-   "../../Positions/Gift-Wrap/Attacker",
    "../../Positions/Half-Guard",
    "../../Positions/Knee-on-Belly",
    "../../Positions/Mount",
@@ -531,7 +530,6 @@
    "../../Positions/Mount/Modified-Mount",
    "../../Positions/Mount/Mounted-Crucifix",
    "../../Positions/Mount/Mounted-Triangle",
-   "../../Positions/Mount/Mounted-Triangle/Attacker",
    "../../Positions/Mount/S-Mount",
    "../../Positions/Mount/Technical-Mount",
    "../../Positions/Mount/Top",
@@ -551,6 +549,7 @@
    "../../Transitions/Elbow-Escape-from-Mount/Attacker",
    "../../Transitions/Explosive-Bridge-to-Turtle/Attacker",
    "../../Transitions/Gift-Wrap-to-Technical-Mount/Attacker",
+   "../../Transitions/Gift-Wrap/Attacker",
    "../../Transitions/Heel-Drag-Escape/Attacker",
    "../../Transitions/Mount-Control/Attacker",
    "../../Transitions/Mount-Escape-to-Half-Guard-Back-Take/Attacker",
@@ -559,6 +558,7 @@
    "../../Transitions/Mount-to-Knee-on-Belly/Attacker",
    "../../Transitions/Mount-to-Modified-Mount/Attacker",
    "../../Transitions/Mount-to-Technical-Mount/Attacker",
+   "../../Transitions/Mounted-Triangle/Attacker",
    "../../Transitions/S-Mount-Transition/Attacker",
    "../../Transitions/Trap-and-Roll-from-Mount/Attacker",
    "../../Transitions/Upa-Escape/Attacker",
@@ -583,8 +583,8 @@
  "Positions/Mount/Bottom.html": {
   "canonical": "https://bjjgraph.org/Positions/Mount/Bottom",
   "content_floor": 9015,
-  "content_hash": "5d44488f7de64bfe251023693945319a856b5f9339cf75e1750c0fb93a65bece",
-  "content_len": 10506,
+  "content_hash": "cd4c40486afce8ac54d46a4e57778905f3a38da95d9e72361f6f7f3d39721a11",
+  "content_len": 10559,
   "ldjson": [
    "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/\", \"name\": \"Home\", \"position\": 1}, {\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/Positions/\", \"name\": \"Positions\", \"position\": 2}, {\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/Positions/Mount-Bottom\", \"name\": \"Mount Bottom\", \"position\": 3}]}",
    "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Allows opponent to distribute full weight making escape nearly impossible and exposing all submission targets The correct approach is: Immediately establish elbow-knee connection frames and maintain slight angle to prevent flat positioning\"}, \"name\": \"What happens if you lying completely flat on back with no defensive frames or angle established?\"}, {\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Opponent posts free hand easily maintaining base while wasting defender's energy and potentially exposing back The correct approach is: Only bridge explosively after properly trapping same-side arm and foot, or use bridge as setup for hip escape\"}, \"name\": \"What happens if you attempting explosive bridge without first trapping opponent's arm and corresponding leg?\"}, {\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Creates immediate vulnerability for Americana, Kimura, and armbar attacks on the extended limbs The correct approach is: Frame on hips and cross-face area using forearm frames rather than extended arm pushing\"}, \"name\": \"What happens if you pushing directly on opponent's chest or shoulders with extended straight arms?\"}, {\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Gives up back control to opponent who can insert hooks easily into the exposed space The correct approach is: Create space through shrimping first, then turn only when sufficient distance prevents hook insertion\"}, \"name\": \"What happens if you turning to side prematurely without creating sufficient space through hip escape first?\"}, {\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Rapid energy depletion with minimal position improvement as arms fatigue against body weight The correct approach is: Focus on hip escape mechanics and leg drive rather than arm strength for sustainable escape\"}, \"name\": \"What happens if you using only upper body strength for escape attempts without engaging hip escape mechanics?\"}]}",
@@ -617,6 +617,8 @@
    "../../../Positions/Closed-Guard",
    "../../../Positions/Half-Guard",
    "../../../Positions/Half-Guard/Deep-Half-Guard",
+   "../../../Positions/Mount",
+   "../../../Positions/Mount/Top",
    "../../../Positions/Open-Guard",
    "../../../Positions/Reverse-Mount",
    "../../../Positions/Turtle",
@@ -654,8 +656,8 @@
  "Positions/Mount/Top.html": {
   "canonical": "https://bjjgraph.org/Positions/Mount/Top",
   "content_floor": 8828,
-  "content_hash": "c36c93fbbed672dae704dbb889f152f6b06a4e2081e81069fa85f74d1b2b7bb0",
-  "content_len": 10329,
+  "content_hash": "2ec9490cc61de93cbd133a579eef44ac43a5264063f062927fd5a7159930e2bf",
+  "content_len": 10385,
   "ldjson": [
    "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/\", \"name\": \"Home\", \"position\": 1}, {\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/Positions/\", \"name\": \"Positions\", \"position\": 2}, {\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/Positions/Mount-Top\", \"name\": \"Mount Top\", \"position\": 3}]}",
    "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Vulnerable to explosive upa or bridge escapes resulting in complete position reversal to closed guard The correct approach is: Maintain hips at solar plexus level with wide base until deliberately advancing to high mount with grips established\"}, \"name\": \"What happens if you sitting too high on opponent's chest without establishing proper base control first?\"}, {\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Creates space for opponent's hip escape and knee insertion leading to guard recovery The correct approach is: Keep hands close to opponent's body using tight grips and maintaining chest-to-chest pressure throughout\"}, \"name\": \"What happens if you posting hands too far from opponent's body during submission transitions?\"}, {\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Opponent escapes mount during overcommitted finish attempt, returning to neutral or guard position The correct approach is: Establish dominant grips and verify control before progressing methodically to submission finish\"}, \"name\": \"What happens if you committing to submissions prematurely without establishing dominant grip control?\"}, {\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Opponent builds progressively stronger frames and eventually creates enough space for guard recovery The correct approach is: Immediately advance to high mount or attack the framing arms when frames are established\"}, \"name\": \"What happens if you allowing opponent to establish frames without immediately transitioning or attacking?\"}, {\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Gives opponent time to develop effective defensive strategy and build frames for escape The correct approach is: Constantly threaten submissions or advance position to maintain offensive pressure and defensive uncertainty\"}, \"name\": \"What happens if you remaining static in low mount without threatening submissions or advancing position?\"}]}",
@@ -685,28 +687,24 @@
    "#submission-dilemma-chain-training",
    "#success-rates-and-statistics",
    "#training-drills-for-attacks",
-   "../../../Americana-on-framing-arm/Attacker",
-   "../../../Follow-hips-and-re-center/Attacker",
    "../../../Positions/Armbar-Control",
    "../../../Positions/Back-Control",
    "../../../Positions/Mount",
+   "../../../Positions/Mount/Bottom",
    "../../../Positions/Mount/High-Mount",
    "../../../Positions/Mount/Mounted-Triangle",
-   "../../../Positions/Mount/Mounted-Triangle/Attacker",
    "../../../Positions/Mount/S-Mount",
    "../../../Positions/Mount/Technical-Mount",
    "../../../Positions/Reverse-Mount",
-   "../../../Post-and-re-settle/Attacker",
    "../../../Submissions/Americana",
-   "../../../Submissions/Americana/Attacker",
    "../../../Submissions/Cross-Collar-Choke",
-   "../../../Submissions/Cross-Collar-Choke/Attacker",
    "../../../Submissions/Ezekiel-Choke",
-   "../../../Submissions/Kimura/Attacker",
+   "../../../Submissions/Kimura",
    "../../../Transitions/Gift-Wrap-to-Technical-Mount/Attacker",
    "../../../Transitions/High-Mount-Transition/Attacker",
    "../../../Transitions/Mount-to-Armbar",
    "../../../Transitions/Mount-to-Armbar/Attacker",
+   "../../../Transitions/Mounted-Triangle/Attacker",
    "../../../Transitions/S-Mount-Transition/Attacker",
    "../../../game-over",
    "https://www.youtube.com/watch?v=SGZ5wD3z73Q"
@@ -1579,8 +1577,8 @@
  "Transitions/Armbar-from-Back-Transition/Attacker.html": {
   "canonical": "https://bjjgraph.org/Transitions/Armbar-from-Back-Transition/Attacker",
   "content_floor": 9433,
-  "content_hash": "77158ca6d5a220cc17a9bea8a85d284323bdb422f8ac4c0c7a4f74b0b6644720",
-  "content_len": 10825,
+  "content_hash": "b2a32187e4e01b35b04b9d9647b22265061e04c54d6ff08163983e45618acd75",
+  "content_len": 10925,
   "ldjson": [
    "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/\", \"name\": \"Home\", \"position\": 1}, {\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/Transitions/\", \"name\": \"Transitions\", \"position\": 2}, {\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/Transitions/Armbar-from-Back-Transition\", \"name\": \"Armbar from Back Transition\", \"position\": 3}, {\"@type\": \"ListItem\", \"item\": \"https://bjjgraph.org/Transitions/Armbar-from-Back-Transition/Attacker\", \"name\": \"Attacker\", \"position\": 4}]}",
    "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"The primary goal is to transition from back control to a secured armbar position when the opponent defends the rear naked choke. This technique converts their defensive hand positioning into a submission opportunity by attacking the arms they commit to neck defense.\"}, \"name\": \"What is the primary goal of the Armbar from Back Transition?\"}, {\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"The optimal timing occurs when the opponent commits both hands to defending your choking arm, typically in a two-on-one grip configuration to prevent the rear naked choke. This defensive commitment exposes their arm structure and makes retraction difficult when you initiate the armbar transition.\"}, \"name\": \"Armbar from back: what defensive behavior gives you the best timing?\"}, {\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"The leg across the face serves multiple critical functions: it prevents the opponent from turning to face you, controls their posture to prevent stacking, acts as a pivot point for your rotation during descent, and ultimately controls their head position to prevent escape once the armbar is secured.\"}, \"name\": \"Armbar from back: what does your leg across their face do?\"}, {\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"If the arm retracts early in the transition, immediately return to rear naked choke attack since their arm retraction opens neck access. If you are mid-transition, consider switching to the opposite arm if exposed, or completing the transition and attacking the other arm from armbar position.\"}, \"name\": \"Armbar from the back, they pull their arm out: what do you do first?\"}, {\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"The wrist must be controlled with thumbs facing toward the ceiling (supinated grip). This orientation provides superior grip strength, prevents the hitchhiker escape where opponent rotates their thumb toward you, and positions the elbow correctly in your hip crease for proper breaking mechanics.\"}, \"name\": \"What grip orientation is required for the wrist control and why?\"}, {\"@type\": \"Question\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Maintain heavy leg pressure across the opponent's face throughout the descent and landing. If they begin stacking, use the leg to push their face away while scooting your hips out. Alternatively, continue rotation to belly-down armbar if they commit fully to the stack.\"}, \"name\": \"Armbar from back: how do you stop them stacking and driving forward?\"}]}",
@@ -1608,6 +1606,8 @@
    "../../../Positions/Armbar-Control",
    "../../../Positions/Back-Control/Standing-Back-Control",
    "../../../Positions/Turtle",
+   "../../../Transitions/Armbar-from-Back-Transition",
+   "../../../Transitions/Armbar-from-Back-Transition/Defender",
    "https://www.youtube.com/watch?v=zoVjp50nOFA"
   ],
   "meta": {
@@ -1628,14 +1628,14 @@
  },
  "_meta": {
   "content_provenance": {
-   "capture_git_head": "864039f668e672975e584c62fdfd704ace1eece2",
-   "capture_id": "c4f618f7a00d4c548d779d8e1ce41638",
+   "capture_git_head": "925fcb05996690c4928a0bbbc4dadb2d27343ffb",
+   "capture_id": "82de54388021452a9e2657fe89e06e38",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
    "content_files": 6323,
    "content_md": 4541,
    "content_scope": "content-excluding-obsidian-v1",
-   "content_tree": "28567f7084183844183a942347d1742b860e574f",
+   "content_tree": "9ab178d33756912b2d9494e82562fa046bbf2d88",
    "dirty_paths_end": [],
    "dirty_paths_start": [],
    "environment_assertions": {
@@ -1659,12 +1659,12 @@
     }
    },
    "output_identity": {
-    "files": 16329,
-    "sha256": "6ff90103ef1dea96d9947d2eedbbd01ae4c864f62c8847d51e5dd267278f7a08"
+    "files": 16340,
+    "sha256": "1144f9ef4fd2af387d642729b848629f111f7eee0e70aa865a84a2f5b3347c9b"
    },
    "output_roots": [
-    "/home/user/bjj-orchestrator/qz/cap-navcase/source/public",
-    "/home/user/bjj-orchestrator/golden/pr-navcase-864039f66/pr-navcase-864039f66"
+    "/home/user/bjj-orchestrator/qz/cap-sitemaps/source/public",
+    "/home/user/bjj-orchestrator/golden/pr-sitemaps-925fcb059/pr-sitemaps-925fcb059"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"

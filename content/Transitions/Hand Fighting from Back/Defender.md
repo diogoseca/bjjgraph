@@ -185,6 +185,8 @@ Advanced back controllers use hand fighting exchanges as opportunities rather th
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Bottom)
 
+**Other side**: [[Transitions/Hand Fighting from Back/Attacker|Hand Fighting from Back as the attacker]] · **Both sides**: [[Transitions/Hand Fighting from Back|Hand Fighting from Back]]
+
 </section>
 
 

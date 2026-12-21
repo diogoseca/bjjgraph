@@ -162,6 +162,8 @@ The defensive framework against the Stand and Circle Away operates on a timeline
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Bottom)
 
+**Other side**: [[Transitions/Stand and Circle Away/Attacker|Stand and Circle Away as the attacker]] · **Both sides**: [[Transitions/Stand and Circle Away|Stand and Circle Away]]
+
 </section>
 
 

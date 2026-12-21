@@ -208,6 +208,8 @@ The Rear Naked Choke from Russian Cowboy demands precise grip management during 
 **From Position**: [[Positions/Russian Cowboy]] (Top)
 
 
+**Other side**: [[Submissions/Rear Naked Choke/from Russian Cowboy/Defender|Rear Naked Choke from Russian Cowboy as the defender]] · **Both sides**: [[Submissions/Rear Naked Choke/from Russian Cowboy|Rear Naked Choke from Russian Cowboy]]
+
 </section>
 
 

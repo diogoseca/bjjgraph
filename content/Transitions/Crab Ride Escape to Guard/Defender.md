@@ -173,6 +173,8 @@ Defending against the Crab Ride Escape to Guard means maintaining your crab ride
 
 **Opponent's Starting Position**: [[Positions/Crab Ride]] (Bottom)
 
+**Other side**: [[Transitions/Crab Ride Escape to Guard/Attacker|Crab Ride Escape to Guard as the attacker]] · **Both sides**: [[Transitions/Crab Ride Escape to Guard|Crab Ride Escape to Guard]]
+
 </section>
 
 

@@ -193,6 +193,8 @@ As the defender maintaining the armbar against a hitchhiker escape attempt, your
 
 **Opponent's Starting Position**: [[Positions/Armbar Control]] (Bottom)
 
+**Other side**: [[Transitions/Hitchhiker Escape from Armbar/Attacker|Hitchhiker Escape from Armbar as the attacker]] · **Both sides**: [[Transitions/Hitchhiker Escape from Armbar|Hitchhiker Escape from Armbar]]
+
 </section>
 
 

@@ -160,6 +160,8 @@ As the deep half guard bottom player facing a knee slice pass attempt, your prim
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Deep Half Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Slice from Deep Half/Attacker|Knee Slice from Deep Half as the attacker]] · **Both sides**: [[Transitions/Knee Slice from Deep Half|Knee Slice from Deep Half]]
+
 </section>
 
 

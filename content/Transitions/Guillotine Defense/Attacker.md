@@ -217,6 +217,8 @@ As the person executing the Guillotine Defense, you are caught in a guillotine c
 
 **From Position**: [[Positions/Front Headlock]] (Bottom)
 
+**Other side**: [[Transitions/Guillotine Defense/Defender|Guillotine Defense as the defender]] · **Both sides**: [[Transitions/Guillotine Defense|Guillotine Defense]]
+
 </section>
 
 

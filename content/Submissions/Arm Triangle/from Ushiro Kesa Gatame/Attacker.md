@@ -208,6 +208,8 @@ The Arm Triangle from Ushiro Kesa Gatame exploits the natural arm isolation of t
 **From Position**: [[Positions/Side Control/Ushiro Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/Arm Triangle/from Ushiro Kesa Gatame/Defender|Arm Triangle from Ushiro Kesa Gatame as the defender]] · **Both sides**: [[Submissions/Arm Triangle/from Ushiro Kesa Gatame|Arm Triangle from Ushiro Kesa Gatame]]
+
 </section>
 
 

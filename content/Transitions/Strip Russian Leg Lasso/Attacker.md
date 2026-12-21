@@ -207,6 +207,8 @@ As the attacker executing Strip Russian Leg Lasso, your objective is to systemat
 
 **From Position**: [[Positions/Lasso Guard/Russian Leg Lasso]] (Top)
 
+**Other side**: [[Transitions/Strip Russian Leg Lasso/Defender|Strip Russian Leg Lasso as the defender]] · **Both sides**: [[Transitions/Strip Russian Leg Lasso|Strip Russian Leg Lasso]]
+
 </section>
 
 

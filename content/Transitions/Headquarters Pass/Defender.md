@@ -160,6 +160,8 @@ Defending the Headquarters Pass requires understanding that your opponent has re
 
 **Opponent's Starting Position**: [[Positions/Headquarters Position]] (Top)
 
+**Other side**: [[Transitions/Headquarters Pass/Attacker|Headquarters Pass as the attacker]] · **Both sides**: [[Transitions/Headquarters Pass|Headquarters Pass]]
+
 </section>
 
 

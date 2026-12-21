@@ -192,6 +192,8 @@ Defending the Kimura from Side Control requires immediate recognition and proact
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Side Control/Attacker|Kimura from Side Control as the attacker]] · **Both sides**: [[Submissions/Kimura/from Side Control|Kimura from Side Control]]
+
 </section>
 
 

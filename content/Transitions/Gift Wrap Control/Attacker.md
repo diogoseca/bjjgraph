@@ -184,6 +184,8 @@ In competition and training contexts, the Gift Wrap serves as a transitional hub
 
 **From Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
+**Other side**: [[Transitions/Gift Wrap Control/Defender|Gift Wrap Control as the defender]] · **Both sides**: [[Transitions/Gift Wrap Control|Gift Wrap Control]]
+
 </section>
 
 

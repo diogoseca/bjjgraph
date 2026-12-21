@@ -223,6 +223,8 @@ As the attacker executing the Collar Sleeve Sweep, your objective is to use your
 
 **From Position**: [[Positions/Collar Sleeve Guard]] (Bottom)
 
+**Other side**: [[Transitions/Collar Sleeve Sweep/Defender|Collar Sleeve Sweep as the defender]] · **Both sides**: [[Transitions/Collar Sleeve Sweep|Collar Sleeve Sweep]]
+
 </section>
 
 

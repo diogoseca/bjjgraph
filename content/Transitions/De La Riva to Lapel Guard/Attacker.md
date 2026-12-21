@@ -201,6 +201,8 @@ The transition rewards patience and timing over speed. Rushing the extraction be
 
 **From Position**: [[Positions/De La Riva Guard]] (Bottom)
 
+**Other side**: [[Transitions/De La Riva to Lapel Guard/Defender|De La Riva to Lapel Guard as the defender]] · **Both sides**: [[Transitions/De La Riva to Lapel Guard|De La Riva to Lapel Guard]]
+
 </section>
 
 

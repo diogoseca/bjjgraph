@@ -208,6 +208,8 @@ Attacking with the Bow and Arrow Choke from back control requires methodical gri
 **From Position**: [[Positions/Back Control]] (Top)
 
 
+**Other side**: [[Submissions/Bow and Arrow Choke/from Back Control/Defender|Bow and Arrow Choke from Back Control as the defender]] · **Both sides**: [[Submissions/Bow and Arrow Choke/from Back Control|Bow and Arrow Choke from Back Control]]
+
 </section>
 
 

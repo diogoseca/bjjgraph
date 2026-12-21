@@ -160,6 +160,8 @@ As the defender against the Cross Ashi to 50-50 transition, your primary objecti
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Cross Ashi to 50-50/Attacker|Cross Ashi to 50-50 as the attacker]] · **Both sides**: [[Transitions/Cross Ashi to 50-50|Cross Ashi to 50-50]]
+
 </section>
 
 

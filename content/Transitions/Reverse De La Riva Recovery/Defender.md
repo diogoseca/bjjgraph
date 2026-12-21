@@ -175,6 +175,8 @@ The defender's strategic framework centers on three pillars: pressure consolidat
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard/Reverse De La Riva Guard]] (Bottom)
 
+**Other side**: [[Transitions/Reverse De La Riva Recovery/Attacker|Reverse De La Riva Recovery as the attacker]] · **Both sides**: [[Transitions/Reverse De La Riva Recovery|Reverse De La Riva Recovery]]
+
 </section>
 
 

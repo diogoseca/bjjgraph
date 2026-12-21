@@ -190,6 +190,8 @@ Strategically, this technique is most effective when the bottom player commits t
 
 **From Position**: [[Positions/Ringworm Guard]] (Top)
 
+**Other side**: [[Transitions/Stack Pass with Lapel Control Negation/Defender|Stack Pass with Lapel Control Negation as the defender]] · **Both sides**: [[Transitions/Stack Pass with Lapel Control Negation|Stack Pass with Lapel Control Negation]]
+
 </section>
 
 

@@ -205,6 +205,8 @@ Kosoto Gake is a fundamental standing technique where you reap your opponent's w
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Kosoto Gake/Defender|Kosoto Gake as the defender]] · **Both sides**: [[Transitions/Kosoto Gake|Kosoto Gake]]
+
 </section>
 
 

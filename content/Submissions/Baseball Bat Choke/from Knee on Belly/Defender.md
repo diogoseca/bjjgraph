@@ -182,6 +182,8 @@ Defending the Baseball Bat Choke from Knee on Belly requires recognizing the thr
 **Opponent's Starting Position**: [[Positions/Knee on Belly]] (Top)
 
 
+**Other side**: [[Submissions/Baseball Bat Choke/from Knee on Belly/Attacker|Baseball Bat Choke from Knee on Belly as the attacker]] · **Both sides**: [[Submissions/Baseball Bat Choke/from Knee on Belly|Baseball Bat Choke from Knee on Belly]]
+
 </section>
 
 

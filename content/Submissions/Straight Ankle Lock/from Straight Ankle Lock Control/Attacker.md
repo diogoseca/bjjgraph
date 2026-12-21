@@ -208,6 +208,8 @@ Finishing the straight ankle lock from established control requires mastering th
 **From Position**: [[Positions/Straight Ankle Lock Control]] (Top)
 
 
+**Other side**: [[Submissions/Straight Ankle Lock/from Straight Ankle Lock Control/Defender|Straight Ankle Lock from Straight Ankle Lock Control as the defender]] · **Both sides**: [[Submissions/Straight Ankle Lock/from Straight Ankle Lock Control|Straight Ankle Lock from Straight Ankle Lock Control]]
+
 </section>
 
 

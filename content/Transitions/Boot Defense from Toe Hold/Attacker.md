@@ -186,6 +186,8 @@ The Boot Defense from Toe Hold requires the defending practitioner to combine me
 
 **From Position**: [[Positions/Toe Hold Control]] (Bottom)
 
+**Other side**: [[Transitions/Boot Defense from Toe Hold/Defender|Boot Defense from Toe Hold as the defender]] · **Both sides**: [[Transitions/Boot Defense from Toe Hold|Boot Defense from Toe Hold]]
+
 </section>
 
 

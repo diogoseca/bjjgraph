@@ -185,6 +185,8 @@ From a strategic perspective, the defender should view elevator sweep defense no
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard]] (Bottom)
 
+**Other side**: [[Transitions/Elevator Sweep/Attacker|Elevator Sweep as the attacker]] · **Both sides**: [[Transitions/Elevator Sweep|Elevator Sweep]]
+
 </section>
 
 

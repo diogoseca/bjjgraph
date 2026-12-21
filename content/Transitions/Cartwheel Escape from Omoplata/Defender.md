@@ -181,6 +181,8 @@ As the defender holding the omoplata, your primary objective is to prevent the c
 
 **Opponent's Starting Position**: [[Positions/Omoplata Control]] (Bottom)
 
+**Other side**: [[Transitions/Cartwheel Escape from Omoplata/Attacker|Cartwheel Escape from Omoplata as the attacker]] · **Both sides**: [[Transitions/Cartwheel Escape from Omoplata|Cartwheel Escape from Omoplata]]
+
 </section>
 
 

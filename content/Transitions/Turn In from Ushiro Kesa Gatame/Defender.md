@@ -138,6 +138,8 @@ As the defender (top player maintaining Ushiro Kesa Gatame), your goal is to pre
 
 **Opponent's Starting Position**: [[Positions/Side Control/Ushiro Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Turn In from Ushiro Kesa Gatame/Attacker|Turn In from Ushiro Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Turn In from Ushiro Kesa Gatame|Turn In from Ushiro Kesa Gatame]]
+
 </section>
 
 

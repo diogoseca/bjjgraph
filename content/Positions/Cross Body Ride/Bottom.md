@@ -188,6 +188,8 @@ From the bottom perspective, Cross Body Ride represents a critical juncture wher
 
 The fundamental challenge of Cross Body Ride Bottom is that passive defense guarantees position loss. The top player's perpendicular weight creates a collapsing force that steadily erodes the bottom player's structural integrity. Every second spent without active escape work allows the top player to advance grips, insert hooks, or transition to an even more dominant configuration. Successful defense requires continuous movement, intelligent framing, and the discipline to chain escape attempts rather than committing to single explosive efforts that waste energy when they fail.
 
+**Other side**: [[Positions/Cross Body Ride/Top|Cross Body Ride from the top]] · **Both sides**: [[Positions/Cross Body Ride|Cross Body Ride]]
+
 </section>
 
 

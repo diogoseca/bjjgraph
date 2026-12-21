@@ -228,6 +228,8 @@ Executing the Mounted Crucifix Armbar requires understanding how the crucifix's 
 **From Position**: [[Positions/Mount/Mounted Crucifix]] (Top)
 
 
+**Other side**: [[Submissions/Mounted Crucifix Armbar/from Mounted Crucifix/Defender|Mounted Crucifix Armbar from Mounted Crucifix as the defender]] · **Both sides**: [[Submissions/Mounted Crucifix Armbar/from Mounted Crucifix|Mounted Crucifix Armbar from Mounted Crucifix]]
+
 </section>
 
 

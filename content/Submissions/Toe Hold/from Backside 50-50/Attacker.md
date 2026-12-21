@@ -218,6 +218,8 @@ Attacking the toe hold from Backside 50-50 leverages your dominant knee-line and
 **From Position**: [[Positions/Ashi Garami/Backside 50-50]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from Backside 50-50/Defender|Toe Hold from Backside 50-50 as the defender]] · **Both sides**: [[Submissions/Toe Hold/from Backside 50-50|Toe Hold from Backside 50-50]]
+
 </section>
 
 

@@ -174,6 +174,8 @@ Defending the High Elbow Guillotine from Front Headlock requires early recogniti
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
 
 
+**Other side**: [[Submissions/High Elbow Guillotine/from Front Headlock/Attacker|High Elbow Guillotine from Front Headlock as the attacker]] · **Both sides**: [[Submissions/High Elbow Guillotine/from Front Headlock|High Elbow Guillotine from Front Headlock]]
+
 </section>
 
 

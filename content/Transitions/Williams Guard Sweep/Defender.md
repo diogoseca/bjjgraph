@@ -160,6 +160,8 @@ Defending the Williams Guard Sweep requires understanding the integrated threat 
 
 **Opponent's Starting Position**: [[Positions/Williams Guard]] (Bottom)
 
+**Other side**: [[Transitions/Williams Guard Sweep/Attacker|Williams Guard Sweep as the attacker]] · **Both sides**: [[Transitions/Williams Guard Sweep|Williams Guard Sweep]]
+
 </section>
 
 

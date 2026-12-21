@@ -191,6 +191,8 @@ The defender's strategic priority follows a clear hierarchy: first, prevent the 
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
 
+**Other side**: [[Transitions/Japanese Necktie Setup/Attacker|Japanese Necktie Setup as the attacker]] · **Both sides**: [[Transitions/Japanese Necktie Setup|Japanese Necktie Setup]]
+
 </section>
 
 

@@ -186,6 +186,8 @@ Defending the Breadcutter Choke from Kuzure Kesa Gatame demands early recognitio
 **Opponent's Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/Breadcutter Choke/from Kuzure Kesa Gatame/Attacker|Breadcutter Choke from Kuzure Kesa Gatame as the attacker]] · **Both sides**: [[Submissions/Breadcutter Choke/from Kuzure Kesa Gatame|Breadcutter Choke from Kuzure Kesa Gatame]]
+
 </section>
 
 

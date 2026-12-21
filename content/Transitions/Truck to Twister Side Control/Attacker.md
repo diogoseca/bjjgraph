@@ -186,6 +186,8 @@ Executing the Transition to Twister Side Control requires converting your perpen
 
 **From Position**: [[Positions/Twister Control/Truck]] (Top)
 
+**Other side**: [[Transitions/Truck to Twister Side Control/Defender|Truck to Twister Side Control as the defender]] · **Both sides**: [[Transitions/Truck to Twister Side Control|Truck to Twister Side Control]]
+
 </section>
 
 

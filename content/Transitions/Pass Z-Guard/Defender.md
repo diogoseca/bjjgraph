@@ -173,6 +173,8 @@ As the defender against the Z-Guard pass, your primary objective is maintaining 
 
 **Opponent's Starting Position**: [[Positions/Z-Guard]] (Top)
 
+**Other side**: [[Transitions/Pass Z-Guard/Attacker|Pass Z-Guard as the attacker]] · **Both sides**: [[Transitions/Pass Z-Guard|Pass Z-Guard]]
+
 </section>
 
 

@@ -188,6 +188,8 @@ The effectiveness of the body lock stems from its biomechanical superiority - by
 
 Modern no-gi competition has elevated the body lock to a primary offensive weapon, with elite competitors using systematic approaches to establish this control and transition to back control or dominant ground positions. The position requires proper execution of grip mechanics, hip pressure, chest connection, and immediate attack timing to maximize effectiveness before opponents can establish defensive measures.
 
+**Other side**: [[Positions/Body Lock/Bottom|Body Lock from the bottom]] · **Both sides**: [[Positions/Body Lock|Body Lock]]
+
 </section>
 
 
@@ -274,11 +276,11 @@ Modern no-gi competition has elevated the body lock to a primary offensive weapo
 
 
 **Else if opponent attempts to sit or pull guard:**
-- Execute **[[Follow to Closed Guard Top/Attacker|Follow to Closed Guard Top]]** → [[Positions/Closed Guard]] (Probability: 65%)
+- Execute **Follow to Closed Guard Top** → [[Positions/Closed Guard]] (Probability: 65%)
 
 
 **Else if opponent creates frames or attempts to break grip:**
-- Execute **[[Increase hip pressure and re-lock/Attacker|Increase hip pressure and re-lock]]** → [[Positions/Body Lock]] (Probability: 60%)
+- Execute **Increase hip pressure and re-lock** → [[Positions/Body Lock]] (Probability: 60%)
 - Execute **[[Transitions/Kosoto Gake/Attacker|Kosoto Gake]]** → [[Positions/Side Control]] (Probability: 50%)
 
 

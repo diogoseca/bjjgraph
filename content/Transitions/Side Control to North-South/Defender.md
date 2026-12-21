@@ -201,6 +201,8 @@ The critical defensive window is narrow. Once your opponent begins walking their
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
+**Other side**: [[Transitions/Side Control to North-South/Attacker|Side Control to North-South as the attacker]] · **Both sides**: [[Transitions/Side Control to North-South|Side Control to North-South]]
+
 </section>
 
 

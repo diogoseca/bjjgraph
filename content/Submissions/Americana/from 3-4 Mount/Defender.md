@@ -204,6 +204,8 @@ Keep your elbows tight to your ribs at all times, never allowing your near arm t
 **Opponent's Starting Position**: [[Positions/Mount/3-4 Mount]] (Top)
 
 
+**Other side**: [[Submissions/Americana/from 3-4 Mount/Attacker|Americana from 3-4 Mount as the attacker]] · **Both sides**: [[Submissions/Americana/from 3-4 Mount|Americana from 3-4 Mount]]
+
 </section>
 
 

@@ -227,6 +227,8 @@ As the attacker executing the guard pull from clinch, your objective is to use y
 
 **From Position**: [[Positions/Clinch]] (Bottom)
 
+**Other side**: [[Transitions/Guard Pull from Clinch/Defender|Guard Pull from Clinch as the defender]] · **Both sides**: [[Transitions/Guard Pull from Clinch|Guard Pull from Clinch]]
+
 </section>
 
 

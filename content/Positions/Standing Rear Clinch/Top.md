@@ -188,6 +188,8 @@ Strategically, Standing Rear Clinch provides multiple advancement pathways inclu
 
 The Standing Rear Clinch holds particular importance in no-gi grappling and MMA contexts where wrestling-based positions dominate the standing phase, though it remains highly relevant in gi competition where collar and sleeve grips integrate with traditional bodylock and seatbelt controls. Mastery allows practitioners to neutralize guard pullers, force action in stalling situations, and create scoring opportunities through takedowns and back exposure while maintaining offensive initiative throughout the standing phase.
 
+**Other side**: [[Positions/Standing Rear Clinch/Bottom|Standing Rear Clinch from the bottom]] · **Both sides**: [[Positions/Standing Rear Clinch|Standing Rear Clinch]]
+
 </section>
 
 

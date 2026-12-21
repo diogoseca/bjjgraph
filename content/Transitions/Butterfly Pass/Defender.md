@@ -173,6 +173,8 @@ Defending the butterfly pass requires understanding the passer's sequential pres
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard]] (Top)
 
+**Other side**: [[Transitions/Butterfly Pass/Attacker|Butterfly Pass as the attacker]] · **Both sides**: [[Transitions/Butterfly Pass|Butterfly Pass]]
+
 </section>
 
 

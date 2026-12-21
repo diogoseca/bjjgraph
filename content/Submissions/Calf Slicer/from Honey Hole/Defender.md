@@ -176,6 +176,8 @@ Defending the calf slicer from Honey Hole requires immediate recognition of the 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Honey Hole]] (Top)
 
 
+**Other side**: [[Submissions/Calf Slicer/from Honey Hole/Attacker|Calf Slicer from Honey Hole as the attacker]] · **Both sides**: [[Submissions/Calf Slicer/from Honey Hole|Calf Slicer from Honey Hole]]
+
 </section>
 
 

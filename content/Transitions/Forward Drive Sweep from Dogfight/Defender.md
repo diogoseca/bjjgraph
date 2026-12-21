@@ -183,6 +183,8 @@ Defending the Forward Drive Sweep requires the top player to recognize the sweep
 
 **Opponent's Starting Position**: [[Positions/Dogfight Position]] (Bottom)
 
+**Other side**: [[Transitions/Forward Drive Sweep from Dogfight/Attacker|Forward Drive Sweep from Dogfight as the attacker]] · **Both sides**: [[Transitions/Forward Drive Sweep from Dogfight|Forward Drive Sweep from Dogfight]]
+
 </section>
 
 

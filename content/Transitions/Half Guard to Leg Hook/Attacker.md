@@ -186,6 +186,8 @@ As the attacker executing the Transition to Leg Hook, your objective is to conve
 
 **From Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Half Guard to Leg Hook/Defender|Half Guard to Leg Hook as the defender]] · **Both sides**: [[Transitions/Half Guard to Leg Hook|Half Guard to Leg Hook]]
+
 </section>
 
 

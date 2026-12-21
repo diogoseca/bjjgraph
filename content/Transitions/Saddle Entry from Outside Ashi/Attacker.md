@@ -192,6 +192,8 @@ As the attacker executing the Saddle Entry from Outside Ashi, you begin in a dis
 
 **From Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Saddle Entry from Outside Ashi/Defender|Saddle Entry from Outside Ashi as the defender]] · **Both sides**: [[Transitions/Saddle Entry from Outside Ashi|Saddle Entry from Outside Ashi]]
+
 </section>
 
 

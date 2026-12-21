@@ -223,6 +223,8 @@ As the bottom player in Kesa Gatame, you hold a counterintuitive advantage: your
 
 **From Position**: [[Positions/Side Control/Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Back Take from Kesa Gatame/Defender|Back Take from Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Back Take from Kesa Gatame|Back Take from Kesa Gatame]]
+
 </section>
 
 

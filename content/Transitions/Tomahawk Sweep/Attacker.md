@@ -186,6 +186,8 @@ The Tomahawk Sweep is a dynamic and powerful technique executed from X-Guard tha
 
 **From Position**: [[Positions/X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Tomahawk Sweep/Defender|Tomahawk Sweep as the defender]] · **Both sides**: [[Transitions/Tomahawk Sweep|Tomahawk Sweep]]
+
 </section>
 
 

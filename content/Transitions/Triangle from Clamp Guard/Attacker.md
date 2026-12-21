@@ -207,6 +207,8 @@ The Triangle from Clamp Guard represents one of the highest-percentage triangle 
 
 **From Position**: [[Positions/Clamp Guard]] (Bottom)
 
+**Other side**: [[Transitions/Triangle from Clamp Guard/Defender|Triangle from Clamp Guard as the defender]] · **Both sides**: [[Transitions/Triangle from Clamp Guard|Triangle from Clamp Guard]]
+
 </section>
 
 

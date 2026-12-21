@@ -185,6 +185,8 @@ Successful defense also requires contingency planning. If the lapel is cleared a
 
 **Opponent's Starting Position**: [[Positions/Lapel Guard]] (Top)
 
+**Other side**: [[Transitions/Lapel Clear to Toreando Pass/Attacker|Lapel Clear to Toreando Pass as the attacker]] · **Both sides**: [[Transitions/Lapel Clear to Toreando Pass|Lapel Clear to Toreando Pass]]
+
 </section>
 
 

@@ -228,6 +228,8 @@ Attacking with the Americana from North-South requires capitalizing on the crush
 **From Position**: [[Positions/North-South]] (Top)
 
 
+**Other side**: [[Submissions/Americana/from North-South/Defender|Americana from North-South as the defender]] · **Both sides**: [[Submissions/Americana/from North-South|Americana from North-South]]
+
 </section>
 
 

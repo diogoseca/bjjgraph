@@ -161,6 +161,8 @@ Defending the Williams Shoulder Lock from Williams Guard requires immediate reco
 **Opponent's Starting Position**: [[Positions/Williams Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Williams Shoulder Lock/from Williams Guard/Attacker|Williams Shoulder Lock from Williams Guard as the attacker]] · **Both sides**: [[Submissions/Williams Shoulder Lock/from Williams Guard|Williams Shoulder Lock from Williams Guard]]
+
 </section>
 
 

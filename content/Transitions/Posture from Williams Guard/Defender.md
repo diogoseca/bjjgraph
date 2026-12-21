@@ -183,6 +183,8 @@ Defending against posture recovery from Williams Guard means maintaining the int
 
 **Opponent's Starting Position**: [[Positions/Williams Guard]] (Top)
 
+**Other side**: [[Transitions/Posture from Williams Guard/Attacker|Posture from Williams Guard as the attacker]] · **Both sides**: [[Transitions/Posture from Williams Guard|Posture from Williams Guard]]
+
 </section>
 
 

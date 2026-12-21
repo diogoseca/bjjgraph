@@ -185,6 +185,8 @@ The defender must recognize that static defense against Reverse X-Guard is a los
 
 **Opponent's Starting Position**: [[Positions/X-Guard/Reverse X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Reverse X-Guard Sweep/Attacker|Reverse X-Guard Sweep as the attacker]] · **Both sides**: [[Transitions/Reverse X-Guard Sweep|Reverse X-Guard Sweep]]
+
 </section>
 
 

@@ -217,6 +217,8 @@ The Basic Butterfly Sweep is a fundamental technique from Half Butterfly guard t
 
 **From Position**: [[Positions/Butterfly Guard/Half Butterfly]] (Bottom)
 
+**Other side**: [[Transitions/Basic Butterfly Sweep/Defender|Basic Butterfly Sweep as the defender]] · **Both sides**: [[Transitions/Basic Butterfly Sweep|Basic Butterfly Sweep]]
+
 </section>
 
 

@@ -173,6 +173,8 @@ As the defender against the Reversal from Triangle Escape, you are the triangle 
 
 **Opponent's Starting Position**: [[Positions/Triangle Escape Position]] (Top)
 
+**Other side**: [[Transitions/Reversal from Triangle Escape/Attacker|Reversal from Triangle Escape as the attacker]] · **Both sides**: [[Transitions/Reversal from Triangle Escape|Reversal from Triangle Escape]]
+
 </section>
 
 

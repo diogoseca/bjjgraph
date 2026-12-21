@@ -200,6 +200,8 @@ Strategically, escaping Ringworm Guard requires understanding the mechanical pri
 
 This position is primarily encountered in gi-based competition and training environments, particularly against opponents trained in lapel guard systems. Understanding Ringworm Guard Top defense is essential for complete guard passing skill development in modern BJJ.
 
+**Other side**: [[Positions/Ringworm Guard/Bottom|Ringworm Guard from the bottom]] · **Both sides**: [[Positions/Ringworm Guard|Ringworm Guard]]
+
 </section>
 
 
@@ -281,7 +283,7 @@ This position is primarily encountered in gi-based competition and training envi
 <p class="section-subtitle">What should you do from Ringworm Guard (Top)?</p>
 
 **If opponent has just established the lapel wrap and is still securing their grip:**
-- Execute **[[Immediate Posture and Grip Strip/Attacker|Immediate Posture and Grip Strip]]** → [[Positions/Open Guard]] (Probability: 50%)
+- Execute **Immediate Posture and Grip Strip** → [[Positions/Open Guard]] (Probability: 50%)
 - Execute **[[Transitions/Leg Extraction from Lapel Wrap/Attacker|Leg Extraction from Lapel Wrap]]** → [[Positions/Combat Base]] (Probability: 45%)
 
 
@@ -292,12 +294,12 @@ This position is primarily encountered in gi-based competition and training envi
 
 **If opponent begins sweeping motion or off-balancing attempts:**
 - Execute **[[Transitions/Stack Pass with Lapel Control Negation/Attacker|Stack Pass with Lapel Control Negation]]** → [[Positions/Side Control]] (Probability: 40%)
-- Execute **[[Pressure Pass to Half Guard/Attacker|Pressure Pass to Half Guard]]** → [[Positions/Half Guard]] (Probability: 45%)
+- Execute **Pressure Pass to Half Guard** → [[Positions/Half Guard]] (Probability: 45%)
 
 
 **If opponent establishes secondary grips and multiple control points:**
-- Execute **[[Standing Extraction with Distance/Attacker|Standing Extraction with Distance]]** → [[Positions/Standing Guard]] (Probability: 50%)
-- Execute **[[Systematic Grip Breaking Sequence/Attacker|Systematic Grip Breaking Sequence]]** → [[Positions/Combat Base]] (Probability: 35%)
+- Execute **Standing Extraction with Distance** → [[Positions/Standing Guard]] (Probability: 50%)
+- Execute **Systematic Grip Breaking Sequence** → [[Positions/Combat Base]] (Probability: 35%)
 
 
 

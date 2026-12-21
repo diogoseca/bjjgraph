@@ -162,6 +162,8 @@ The defender must understand that passive resistance from a flattened belly-down
 
 **Opponent's Starting Position**: [[Positions/Double Jump]] (Top)
 
+**Other side**: [[Transitions/Double Jump to Mount/Attacker|Double Jump to Mount as the attacker]] · **Both sides**: [[Transitions/Double Jump to Mount|Double Jump to Mount]]
+
 </section>
 
 

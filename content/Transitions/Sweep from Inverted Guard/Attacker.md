@@ -207,6 +207,8 @@ As the sweeper executing from inverted guard, your primary advantage lies in the
 
 **From Position**: [[Positions/Inverted Guard]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Inverted Guard/Defender|Sweep from Inverted Guard as the defender]] · **Both sides**: [[Transitions/Sweep from Inverted Guard|Sweep from Inverted Guard]]
+
 </section>
 
 

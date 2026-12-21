@@ -181,6 +181,8 @@ Defending the Honey Hole to Saddle transition requires recognizing the narrow wi
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Honey Hole]] (Top)
 
+**Other side**: [[Transitions/Honey Hole to Saddle/Attacker|Honey Hole to Saddle as the attacker]] · **Both sides**: [[Transitions/Honey Hole to Saddle|Honey Hole to Saddle]]
+
 </section>
 
 

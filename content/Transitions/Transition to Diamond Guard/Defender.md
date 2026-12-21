@@ -181,6 +181,8 @@ As the defender against the Transition to Diamond Guard, your objective is to pr
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Transition to Diamond Guard/Attacker|Transition to Diamond Guard as the attacker]] · **Both sides**: [[Transitions/Transition to Diamond Guard|Transition to Diamond Guard]]
+
 </section>
 
 

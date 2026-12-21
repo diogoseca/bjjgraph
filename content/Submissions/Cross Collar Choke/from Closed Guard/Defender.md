@@ -192,6 +192,8 @@ Defending the cross collar choke from closed guard demands constant awareness of
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Cross Collar Choke/from Closed Guard/Attacker|Cross Collar Choke from Closed Guard as the attacker]] · **Both sides**: [[Submissions/Cross Collar Choke/from Closed Guard|Cross Collar Choke from Closed Guard]]
+
 </section>
 
 

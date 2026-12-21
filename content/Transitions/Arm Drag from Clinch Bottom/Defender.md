@@ -173,6 +173,8 @@ As the defender against the arm drag from clinch bottom, your primary objective 
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Bottom)
 
+**Other side**: [[Transitions/Arm Drag from Clinch Bottom/Attacker|Arm Drag from Clinch Bottom as the attacker]] · **Both sides**: [[Transitions/Arm Drag from Clinch Bottom|Arm Drag from Clinch Bottom]]
+
 </section>
 
 

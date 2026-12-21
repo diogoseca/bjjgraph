@@ -172,6 +172,8 @@ You begin on top while the worm-guard player starts removing the foot from the w
 
 **From Position**: [[Positions/Worm Guard]] (Top)
 
+**Other side**: [[Transitions/Worm Wrestling Pressure Counter/Defender|Worm Wrestling Pressure Counter as the defender]] · **Both sides**: [[Transitions/Worm Wrestling Pressure Counter|Worm Wrestling Pressure Counter]]
+
 </section>
 
 

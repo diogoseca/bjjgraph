@@ -185,6 +185,8 @@ Successful defense relies on three pillars: early recognition of the transition 
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Inside Ashi-Garami to Cross Ashi/Attacker|Inside Ashi-Garami to Cross Ashi as the attacker]] · **Both sides**: [[Transitions/Inside Ashi-Garami to Cross Ashi|Inside Ashi-Garami to Cross Ashi]]
+
 </section>
 
 

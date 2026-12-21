@@ -207,6 +207,8 @@ Executing a takedown from a disadvantaged standing position requires superior ti
 
 **From Position**: [[Positions/Standing Position]] (Bottom)
 
+**Other side**: [[Transitions/Takedown from Bottom/Defender|Takedown from Bottom as the defender]] · **Both sides**: [[Transitions/Takedown from Bottom|Takedown from Bottom]]
+
 </section>
 
 

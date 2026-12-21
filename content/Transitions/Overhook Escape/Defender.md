@@ -164,6 +164,8 @@ Advanced defense integrates the threat of submission as a deterrent to extractio
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/New York Control]] (Top)
 
+**Other side**: [[Transitions/Overhook Escape/Attacker|Overhook Escape as the attacker]] · **Both sides**: [[Transitions/Overhook Escape|Overhook Escape]]
+
 </section>
 
 

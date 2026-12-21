@@ -162,6 +162,8 @@ The defender's advantage lies in understanding that the roll to guard requires s
 
 **Opponent's Starting Position**: [[Positions/Harness]] (Bottom)
 
+**Other side**: [[Transitions/Roll to Guard/Attacker|Roll to Guard as the attacker]] · **Both sides**: [[Transitions/Roll to Guard|Roll to Guard]]
+
 </section>
 
 

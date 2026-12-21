@@ -152,6 +152,8 @@ As the defender against the Bridge from Reverse Mount, you are the top player in
 
 **Opponent's Starting Position**: [[Positions/Reverse Mount]] (Bottom)
 
+**Other side**: [[Transitions/Bridge from Reverse Mount/Attacker|Bridge from Reverse Mount as the attacker]] · **Both sides**: [[Transitions/Bridge from Reverse Mount|Bridge from Reverse Mount]]
+
 </section>
 
 

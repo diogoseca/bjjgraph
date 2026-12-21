@@ -202,6 +202,8 @@ Defending the Americana from Kesa Gatame requires recognizing the submission thr
 **Opponent's Starting Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/Americana/from Kesa Gatame/Attacker|Americana from Kesa Gatame as the attacker]] · **Both sides**: [[Submissions/Americana/from Kesa Gatame|Americana from Kesa Gatame]]
+
 </section>
 
 

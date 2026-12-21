@@ -192,6 +192,8 @@ Passing Piranha Guard from the top position requires a systematic approach that 
 
 **From Position**: [[Positions/Piranha Guard]] (Top)
 
+**Other side**: [[Transitions/Pass Piranha Guard/Defender|Pass Piranha Guard as the defender]] · **Both sides**: [[Transitions/Pass Piranha Guard|Pass Piranha Guard]]
+
 </section>
 
 

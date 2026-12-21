@@ -162,6 +162,8 @@ The defender holds significant tactical advantage during distance creation attem
 
 **Opponent's Starting Position**: [[Positions/Lapel Guard]] (Top)
 
+**Other side**: [[Transitions/Distance Creation to Reset/Attacker|Distance Creation to Reset as the attacker]] · **Both sides**: [[Transitions/Distance Creation to Reset|Distance Creation to Reset]]
+
 </section>
 
 

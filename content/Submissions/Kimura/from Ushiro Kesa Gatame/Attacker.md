@@ -202,6 +202,8 @@ Attacking the Kimura from Ushiro Kesa Gatame leverages your dominant chest press
 **From Position**: [[Positions/Side Control/Ushiro Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Ushiro Kesa Gatame/Defender|Kimura from Ushiro Kesa Gatame as the defender]] · **Both sides**: [[Submissions/Kimura/from Ushiro Kesa Gatame|Kimura from Ushiro Kesa Gatame]]
+
 </section>
 
 

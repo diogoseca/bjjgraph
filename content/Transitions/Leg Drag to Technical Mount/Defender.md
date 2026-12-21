@@ -164,6 +164,8 @@ Understanding which phase of the transition the attacker is in determines your b
 
 **Opponent's Starting Position**: [[Positions/Leg Drag Control]] (Top)
 
+**Other side**: [[Transitions/Leg Drag to Technical Mount/Attacker|Leg Drag to Technical Mount as the attacker]] · **Both sides**: [[Transitions/Leg Drag to Technical Mount|Leg Drag to Technical Mount]]
+
 </section>
 
 

@@ -192,6 +192,8 @@ As the bottom player caught in a rear triangle, executing posture defense requir
 
 **From Position**: [[Positions/Triangle Control/Rear Triangle]] (Bottom)
 
+**Other side**: [[Transitions/Posture Defense from Rear Triangle/Defender|Posture Defense from Rear Triangle as the defender]] · **Both sides**: [[Transitions/Posture Defense from Rear Triangle|Posture Defense from Rear Triangle]]
+
 </section>
 
 

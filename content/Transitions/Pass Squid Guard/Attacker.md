@@ -223,6 +223,8 @@ As the passer facing Squid Guard, your primary challenge is the lapel entangleme
 
 **From Position**: [[Positions/Squid Guard]] (Top)
 
+**Other side**: [[Transitions/Pass Squid Guard/Defender|Pass Squid Guard as the defender]] · **Both sides**: [[Transitions/Pass Squid Guard|Pass Squid Guard]]
+
 </section>
 
 

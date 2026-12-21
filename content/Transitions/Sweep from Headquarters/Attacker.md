@@ -186,6 +186,8 @@ As the bottom player in headquarters, your primary objective is to disrupt the p
 
 **From Position**: [[Positions/Headquarters Position]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Headquarters/Defender|Sweep from Headquarters as the defender]] · **Both sides**: [[Transitions/Sweep from Headquarters|Sweep from Headquarters]]
+
 </section>
 
 

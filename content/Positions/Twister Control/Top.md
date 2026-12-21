@@ -161,6 +161,8 @@ The biomechanics of Twister Control require careful study. The leg control must 
 
 One critical aspect that differentiates elite-level Twister Control from intermediate level is the understanding of when to finish the Twister and when to transition to alternative attacks. The Twister submission itself requires specific circumstances - primarily that the opponent is still defending and creating resistance. If the opponent becomes defensive and stops moving, transitioning to a guillotine or arm attack may be more effective. This decision-making process requires experience and the ability to read the opponent's defensive reactions in real-time.
 
+**Other side**: [[Positions/Twister Control/Bottom|Twister Control from the bottom]] · **Both sides**: [[Positions/Twister Control|Twister Control]]
+
 </section>
 
 
@@ -215,23 +217,23 @@ One critical aspect that differentiates elite-level Twister Control from interme
 <p class="section-subtitle">What should you do from Twister Control (Top)?</p>
 
 **Opponent is stationary and defending with minimal movement:**
-- Execute **[[Hunt Twister Finish/Attacker|Hunt Twister Finish]]** → [[game-over]] (Probability: 45%)
-- Execute **[[Transition to Guillotine/Attacker|Transition to Guillotine]]** → [[Positions/Guillotine Control]] (Probability: 55%)
+- Execute **Hunt Twister Finish** → [[game-over]] (Probability: 45%)
+- Execute **Transition to Guillotine** → [[Positions/Guillotine Control]] (Probability: 55%)
 
 
 **Opponent is actively hand fighting and creating frames:**
-- Execute **[[Attack Extended Arm/Attacker|Attack Extended Arm]]** → [[Positions/Armbar Control]] (Probability: 50%)
-- Execute **[[Increase Rotation Pressure/Attacker|Increase Rotation Pressure]]** → [[Positions/Twister Control]] (Probability: 50%)
+- Execute **Attack Extended Arm** → [[Positions/Armbar Control]] (Probability: 50%)
+- Execute **Increase Rotation Pressure** → [[Positions/Twister Control]] (Probability: 50%)
 
 
 **Opponent is working to free trapped leg from entanglement:**
-- Execute **[[Recapture Leg Immediately/Attacker|Recapture Leg Immediately]]** → [[Positions/Twister Control]] (Probability: 60%)
-- Execute **[[Transition to Back Control/Attacker|Transition to Back Control]]** → [[Positions/Back Control]] (Probability: 40%)
+- Execute **Recapture Leg Immediately** → [[Positions/Twister Control]] (Probability: 60%)
+- Execute **Transition to Back Control** → [[Positions/Back Control]] (Probability: 40%)
 
 
 **Opponent turns into you sacrificing back to escape twist:**
-- Execute **[[Submissions/Guillotine Choke/Attacker|Guillotine Choke]]** → [[game-over]] (Probability: 55%)
-- Execute **[[Front Headlock Series/Attacker|Front Headlock Series]]** → [[Positions/Front Headlock]] (Probability: 45%)
+- Execute **[[Submissions/Guillotine Choke|Guillotine Choke]]** → [[game-over]] (Probability: 55%)
+- Execute **Front Headlock Series** → [[Positions/Front Headlock]] (Probability: 45%)
 
 
 

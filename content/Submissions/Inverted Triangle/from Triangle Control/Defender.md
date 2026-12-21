@@ -202,6 +202,8 @@ Defending the inverted triangle from triangle control requires recognizing the t
 **Opponent's Starting Position**: [[Positions/Triangle Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Inverted Triangle/from Triangle Control/Attacker|Inverted Triangle from Triangle Control as the attacker]] · **Both sides**: [[Submissions/Inverted Triangle/from Triangle Control|Inverted Triangle from Triangle Control]]
+
 </section>
 
 

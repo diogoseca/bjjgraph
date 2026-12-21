@@ -170,6 +170,8 @@ Modern defensive methodology emphasizes proactive leg management from bottom pos
 
 **Opponent's Starting Position**: [[Positions/Headquarters Position]] (Top)
 
+**Other side**: [[Transitions/Saddle Entry from Top/Attacker|Saddle Entry from Top as the attacker]] · **Both sides**: [[Transitions/Saddle Entry from Top|Saddle Entry from Top]]
+
 </section>
 
 

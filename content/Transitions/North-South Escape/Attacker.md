@@ -201,6 +201,8 @@ From the escapee's perspective, north-south bottom is a race against fatigue and
 
 **From Position**: [[Positions/North-South]] (Bottom)
 
+**Other side**: [[Transitions/North-South Escape/Defender|North-South Escape as the defender]] · **Both sides**: [[Transitions/North-South Escape|North-South Escape]]
+
 </section>
 
 

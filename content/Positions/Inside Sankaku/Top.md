@@ -198,6 +198,8 @@ description: "Master Inside Sankaku top perspective. Complete control mechanics,
 
 Inside Sankaku from the top perspective represents one of the most dominant and highly-controlled positions in modern leg lock systems, offering exceptional mechanical advantage for inside heel hook attacks while severely limiting the opponent's defensive and escape options. From this position, the top player has established a figure-four leg entanglement around the opponent's leg with the heel exposed toward their centerline, creating optimal biomechanical alignment for devastating submissions. The position's effectiveness derives from its multi-layered control system - hip-to-hip connection prevents the opponent from creating escape distance, knee line dominance prevents defensive rotation, and the leg configuration itself isolates the trapped limb from defensive resources. Understanding the systematic approach to this position is critical: first establish the fundamental entanglement structure, then secure hip connection, next dominate the knee line, and finally isolate heel exposure before attempting the submission. Many practitioners fail by rushing to the submission before establishing complete positional control, which allows skilled opponents to escape or counter-attack. The top player must also maintain awareness of their own leg positioning, as engagement in leg entanglements creates mutual vulnerability that must be managed through superior positioning and control. Modern competition has proven Inside Sankaku to be among the highest percentage finishing positions, with success rates climbing significantly as practitioners develop systematic understanding of the position's control mechanics. The strategic depth of the position extends beyond simple submission hunting - it can be used to force opponents into bad positions, drain their energy through defensive efforts, and create multiple attack pathways that form dilemmas where every defensive choice opens different offensive opportunities.
 
+**Other side**: [[Positions/Inside Sankaku/Bottom|Inside Sankaku from the bottom]] · **Both sides**: [[Positions/Inside Sankaku|Inside Sankaku]]
+
 </section>
 
 
@@ -284,32 +286,32 @@ Inside Sankaku from the top perspective represents one of the most dominant and 
 <p class="section-subtitle">What should you do from Inside Sankaku (Top)?</p>
 
 **If opponent maintains defensive posture and protects heel by keeping it hidden:**
-- Execute **[[Hip pressure application/Attacker|Hip pressure application]]** → [[Positions/Inside Sankaku]] (Probability: 70%)
-- Execute **[[Toe Hold transition/Attacker|Toe Hold transition]]** → [[game-over]] (Probability: 60%)
-- Execute **[[Kneebar attack/Attacker|Kneebar attack]]** → [[game-over]] (Probability: 55%)
+- Execute **Hip pressure application** → [[Positions/Inside Sankaku]] (Probability: 70%)
+- Execute **Toe Hold transition** → [[game-over]] (Probability: 60%)
+- Execute **Kneebar attack** → [[game-over]] (Probability: 55%)
 
 
 **If opponent attempts to clear knee line by rotating away from you:**
 - Execute **[[Transitions/Outside Ashi Entry/Attacker|Outside Ashi Entry]]** → [[Positions/Ashi Garami/Outside Ashi-Garami]] (Probability: 65%)
-- Execute **[[Position maintenance with leg adjustment/Attacker|Position maintenance with leg adjustment]]** → [[Positions/Inside Sankaku]] (Probability: 60%)
-- Execute **[[Submissions/Outside Heel Hook/Attacker|Outside Heel Hook]]** → [[game-over]] (Probability: 50%)
+- Execute **Position maintenance with leg adjustment** → [[Positions/Inside Sankaku]] (Probability: 60%)
+- Execute **[[Submissions/Outside Heel Hook|Outside Heel Hook]]** → [[game-over]] (Probability: 50%)
 
 
 **If opponent turns into you attempting to pass knee line and stack:**
-- Execute **[[Saddle Entry/Attacker|Saddle Entry]]** → [[Positions/Ashi Garami/Saddle]] (Probability: 70%)
-- Execute **[[Leg position adjustment/Attacker|Leg position adjustment]]** → [[Positions/Inside Sankaku]] (Probability: 60%)
+- Execute **Saddle Entry** → [[Positions/Ashi Garami/Saddle]] (Probability: 70%)
+- Execute **Leg position adjustment** → [[Positions/Inside Sankaku]] (Probability: 60%)
 - Execute **[[Transitions/Rolling Back Take/Attacker|Rolling Back Take]]** → [[Positions/Back Control]] (Probability: 55%)
 
 
 **If opponent attempts to stand up or create vertical distance:**
-- Execute **[[Hip elevation and entanglement maintenance/Attacker|Hip elevation and entanglement maintenance]]** → [[Positions/Inside Sankaku]] (Probability: 65%)
-- Execute **[[Single Leg X-Guard transition/Attacker|Single Leg X-Guard transition]]** → [[Positions/X-Guard/Single Leg X-Guard]] (Probability: 55%)
-- Execute **[[Sweep to top position/Attacker|Sweep to top position]]** → [[Positions/Mount]] (Probability: 50%)
+- Execute **Hip elevation and entanglement maintenance** → [[Positions/Inside Sankaku]] (Probability: 65%)
+- Execute **Single Leg X-Guard transition** → [[Positions/X-Guard/Single Leg X-Guard]] (Probability: 55%)
+- Execute **Sweep to top position** → [[Positions/Mount]] (Probability: 50%)
 
 
 **If opponent exposes heel and you have optimal submission angle established:**
-- Execute **[[Inside Heel Hook finish/Attacker|Inside Heel Hook finish]]** → [[game-over]] (Probability: 75%)
-- Execute **[[Toe Hold finish/Attacker|Toe Hold finish]]** → [[game-over]] (Probability: 50%)
+- Execute **Inside Heel Hook finish** → [[game-over]] (Probability: 75%)
+- Execute **Toe Hold finish** → [[game-over]] (Probability: 50%)
 
 
 

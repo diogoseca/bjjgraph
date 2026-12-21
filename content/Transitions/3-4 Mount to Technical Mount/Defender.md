@@ -168,6 +168,8 @@ From the defender's perspective, the 3-4 Mount to Technical Mount transition rep
 
 **Opponent's Starting Position**: [[Positions/Mount/3-4 Mount]] (Top)
 
+**Other side**: [[Transitions/3-4 Mount to Technical Mount/Attacker|3-4 Mount to Technical Mount as the attacker]] · **Both sides**: [[Transitions/3-4 Mount to Technical Mount|3-4 Mount to Technical Mount]]
+
 </section>
 
 

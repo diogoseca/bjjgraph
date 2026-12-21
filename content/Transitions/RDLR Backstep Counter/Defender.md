@@ -181,6 +181,8 @@ Defending against the RDLR Backstep Counter requires early recognition of the to
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard/Reverse De La Riva Guard]] (Top)
 
+**Other side**: [[Transitions/RDLR Backstep Counter/Attacker|RDLR Backstep Counter as the attacker]] · **Both sides**: [[Transitions/RDLR Backstep Counter|RDLR Backstep Counter]]
+
 </section>
 
 

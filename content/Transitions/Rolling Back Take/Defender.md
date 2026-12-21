@@ -181,6 +181,8 @@ Defending the Rolling Back Take requires early recognition and immediate defensi
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Rolling Back Take/Attacker|Rolling Back Take as the attacker]] · **Both sides**: [[Transitions/Rolling Back Take|Rolling Back Take]]
+
 </section>
 
 

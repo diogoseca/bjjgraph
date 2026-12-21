@@ -188,6 +188,8 @@ The execution demands a specific combination of timing, body mechanics, and grip
 
 **From Position**: [[Positions/Front Headlock]] (Bottom)
 
+**Other side**: [[Transitions/Roll Through to Reversal/Defender|Roll Through to Reversal as the defender]] · **Both sides**: [[Transitions/Roll Through to Reversal|Roll Through to Reversal]]
+
 </section>
 
 

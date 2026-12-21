@@ -162,6 +162,8 @@ The primary challenge is that your opponent retains agency during their descent 
 
 **Opponent's Starting Position**: [[Positions/Back Control/Standing Back Control]] (Bottom)
 
+**Other side**: [[Transitions/Controlled Descent/Attacker|Controlled Descent as the attacker]] · **Both sides**: [[Transitions/Controlled Descent|Controlled Descent]]
+
 </section>
 
 

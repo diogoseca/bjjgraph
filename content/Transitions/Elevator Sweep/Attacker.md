@@ -217,6 +217,8 @@ Strategically, the elevator sweep serves as a cornerstone technique in the butte
 
 **From Position**: [[Positions/Butterfly Guard]] (Bottom)
 
+**Other side**: [[Transitions/Elevator Sweep/Defender|Elevator Sweep as the defender]] · **Both sides**: [[Transitions/Elevator Sweep|Elevator Sweep]]
+
 </section>
 
 

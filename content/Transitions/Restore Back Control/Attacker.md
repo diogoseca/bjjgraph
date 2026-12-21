@@ -209,6 +209,8 @@ The restoration process follows a hierarchy: chest connection is the anchor, hoo
 
 **From Position**: [[Positions/Back Control]] (Top)
 
+**Other side**: [[Transitions/Restore Back Control/Defender|Restore Back Control as the defender]] · **Both sides**: [[Transitions/Restore Back Control|Restore Back Control]]
+
 </section>
 
 

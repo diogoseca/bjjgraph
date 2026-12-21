@@ -207,6 +207,8 @@ The Truck Entry from an attacking perspective requires systematic control establ
 
 **From Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Truck Entry/Defender|Truck Entry as the defender]] · **Both sides**: [[Transitions/Truck Entry|Truck Entry]]
+
 </section>
 
 

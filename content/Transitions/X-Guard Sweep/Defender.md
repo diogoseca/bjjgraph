@@ -183,6 +183,8 @@ The defensive hierarchy follows three priorities: first, prevent the sweeper fro
 
 **Opponent's Starting Position**: [[Positions/X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/X-Guard Sweep/Attacker|X-Guard Sweep as the attacker]] · **Both sides**: [[Transitions/X-Guard Sweep|X-Guard Sweep]]
+
 </section>
 
 

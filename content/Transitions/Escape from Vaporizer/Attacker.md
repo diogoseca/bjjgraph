@@ -213,6 +213,8 @@ Executing the Escape from Vaporizer requires the top player to systematically di
 
 **From Position**: [[Positions/Vaporizer]] (Top)
 
+**Other side**: [[Transitions/Escape from Vaporizer/Defender|Escape from Vaporizer as the defender]] · **Both sides**: [[Transitions/Escape from Vaporizer|Escape from Vaporizer]]
+
 </section>
 
 

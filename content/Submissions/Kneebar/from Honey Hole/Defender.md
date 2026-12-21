@@ -192,6 +192,8 @@ Defending the kneebar from Honey Hole requires recognizing the transition from h
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Honey Hole]] (Top)
 
 
+**Other side**: [[Submissions/Kneebar/from Honey Hole/Attacker|Kneebar from Honey Hole as the attacker]] · **Both sides**: [[Submissions/Kneebar/from Honey Hole|Kneebar from Honey Hole]]
+
 </section>
 
 

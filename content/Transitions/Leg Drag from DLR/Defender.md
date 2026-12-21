@@ -173,6 +173,8 @@ Defending the leg drag from DLR requires early recognition and proactive prevent
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard]] (Top)
 
+**Other side**: [[Transitions/Leg Drag from DLR/Attacker|Leg Drag from DLR as the attacker]] · **Both sides**: [[Transitions/Leg Drag from DLR|Leg Drag from DLR]]
+
 </section>
 
 

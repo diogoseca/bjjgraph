@@ -172,6 +172,8 @@ You begin in Demi Guard bottom and keep a useful lapel grip as the passer moves 
 
 **From Position**: [[Positions/Demi Guard]] (Bottom)
 
+**Other side**: [[Transitions/Demi Guard to Lapel Guard/Defender|Demi Guard to Lapel Guard as the defender]] · **Both sides**: [[Transitions/Demi Guard to Lapel Guard|Demi Guard to Lapel Guard]]
+
 </section>
 
 

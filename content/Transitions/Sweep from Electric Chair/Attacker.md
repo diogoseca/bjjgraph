@@ -213,6 +213,8 @@ The Sweep from Electric Chair is executed from bottom lockdown half guard, using
 
 **From Position**: [[Positions/Half Guard/Electric Chair]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Electric Chair/Defender|Sweep from Electric Chair as the defender]] · **Both sides**: [[Transitions/Sweep from Electric Chair|Sweep from Electric Chair]]
+
 </section>
 
 

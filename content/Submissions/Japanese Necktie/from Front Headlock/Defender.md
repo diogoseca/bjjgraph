@@ -184,6 +184,8 @@ The Japanese Necktie defense centers on three critical priorities: preventing th
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
 
 
+**Other side**: [[Submissions/Japanese Necktie/from Front Headlock/Attacker|Japanese Necktie from Front Headlock as the attacker]] · **Both sides**: [[Submissions/Japanese Necktie/from Front Headlock|Japanese Necktie from Front Headlock]]
+
 </section>
 
 

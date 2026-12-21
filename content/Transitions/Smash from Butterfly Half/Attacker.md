@@ -213,6 +213,8 @@ The attacker in the Smash from Butterfly Half is the top player who must solve t
 
 **From Position**: [[Positions/Half Guard/Butterfly Half Guard]] (Top)
 
+**Other side**: [[Transitions/Smash from Butterfly Half/Defender|Smash from Butterfly Half as the defender]] · **Both sides**: [[Transitions/Smash from Butterfly Half|Smash from Butterfly Half]]
+
 </section>
 
 

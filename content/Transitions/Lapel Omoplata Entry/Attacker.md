@@ -205,6 +205,8 @@ Strategically, this entry creates a true dilemma for the top player. When threat
 
 **From Position**: [[Positions/Lapel Guard]] (Bottom)
 
+**Other side**: [[Transitions/Lapel Omoplata Entry/Defender|Lapel Omoplata Entry as the defender]] · **Both sides**: [[Transitions/Lapel Omoplata Entry|Lapel Omoplata Entry]]
+
 </section>
 
 

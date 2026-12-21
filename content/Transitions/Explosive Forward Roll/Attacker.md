@@ -205,6 +205,8 @@ Strategically, the explosive forward roll serves as an alternative when traditio
 
 **From Position**: [[Positions/Back Control/Standing Back Control]] (Bottom)
 
+**Other side**: [[Transitions/Explosive Forward Roll/Defender|Explosive Forward Roll as the defender]] · **Both sides**: [[Transitions/Explosive Forward Roll|Explosive Forward Roll]]
+
 </section>
 
 

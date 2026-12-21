@@ -217,6 +217,8 @@ The Feet on Hips Sickle Sweep Attacker perspective focuses on executing one of t
 
 **From Position**: [[Positions/Feet on Hips Guard]] (Bottom)
 
+**Other side**: [[Transitions/Feet on Hips Sickle Sweep/Defender|Feet on Hips Sickle Sweep as the defender]] · **Both sides**: [[Transitions/Feet on Hips Sickle Sweep|Feet on Hips Sickle Sweep]]
+
 </section>
 
 

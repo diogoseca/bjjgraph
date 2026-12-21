@@ -183,6 +183,8 @@ Defending the transition to Kuzure Kesa Gatame depends almost entirely on protec
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
+**Other side**: [[Transitions/Side Control to Kuzure Kesa Gatame/Attacker|Side Control to Kuzure Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Side Control to Kuzure Kesa Gatame|Side Control to Kuzure Kesa Gatame]]
+
 </section>
 
 

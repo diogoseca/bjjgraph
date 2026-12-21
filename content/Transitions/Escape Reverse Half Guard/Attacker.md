@@ -207,6 +207,8 @@ As the bottom player trapped in Reverse Half Guard, your primary objective is re
 
 **From Position**: [[Positions/Half Guard/Reverse Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Escape Reverse Half Guard/Defender|Escape Reverse Half Guard as the defender]] · **Both sides**: [[Transitions/Escape Reverse Half Guard|Escape Reverse Half Guard]]
+
 </section>
 
 

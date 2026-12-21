@@ -173,6 +173,8 @@ When facing the tripod sweep from feet-on-hips guard, the defender must recogniz
 
 **Opponent's Starting Position**: [[Positions/Feet on Hips Guard]] (Bottom)
 
+**Other side**: [[Transitions/Feet on Hips Tripod Sweep/Attacker|Feet on Hips Tripod Sweep as the attacker]] · **Both sides**: [[Transitions/Feet on Hips Tripod Sweep|Feet on Hips Tripod Sweep]]
+
 </section>
 
 

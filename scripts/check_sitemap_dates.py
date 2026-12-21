@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Gate the built sitemap's <lastmod> dates (none after the built commit or the clock, spread over enough days), and the tag listings' dates against them.
+"""Gate the built sitemap's <lastmod> dates (none after the built commit or the clock, spread over enough days), the tag listings' dates against them, and the sitemap index's files against the one list.
 
 THE FAULT THIS GUARDS (SITEMAP1, v1.393.1). Until v1.393.1 the sitemap printed each page's
 `created` date, and `created` was only ever the file's birth time on disk. A deploy builds from a
@@ -60,6 +60,22 @@ checks compare days in this process's local zone, which is the build's when they
   TAG_ORDER      each list is newest <lastmod> first, and equal times in source path order, compared
                  by UTF-16 code unit as JavaScript's .sort() compares the paths in build.ts.
 
+THE INDEX AND ITS FILES (v1.412.0). scripts/split_sitemap.py publishes the same addresses a second time, as
+sitemap-index.xml and one file per family (sitemap-*.xml), read from beside the sitemap. Every other reader keeps
+reading sitemap.xml, so what it proves holds for the files only while they add up to it, entry for entry:
+
+  SPLIT_FILES    at least one file is written. A site with no split is not clean.
+  SPLIT_INDEX    sitemap-index.xml names exactly the files written, each once, on the site's own origin.
+  SPLIT_EMPTY    no file is empty.
+  SPLIT_SIZE     no file holds more than MAX_FILE_URLS addresses, what the protocol allows one file.
+  SPLIT_MISSING / SPLIT_EXTRA / SPLIT_TWICE  the files' union is sitemap.xml's list: no address in no file, none it does
+                 not list, none twice (in two files or in one).
+  SPLIT_DATE     each address prints the same <lastmod> text as in sitemap.xml, or none where it prints none. As text:
+                 the dates are copied, so another way of writing the same time is a date somebody computed.
+
+It prints how many addresses it compared, and they are all of them or it is red. It does NOT know which file an address
+belongs in: that rule is the splitter's, pinned by tests/split_sitemap.test.mjs.
+
 The report is the same bytes on every machine. Nothing it prints follows the filesystem's order:
 the Markdown walk and each slug's files are sorted, and each failure prints its first three
 examples in sorted order (v1.410.4).
@@ -89,6 +105,10 @@ MIN_DISTINCT_DAYS = 5
 URL = re.compile(r"<url>(.*?)</url>", re.S)
 LOC = re.compile(r"<loc>(.*?)</loc>", re.S)
 LASTMOD = re.compile(r"<lastmod>(.*?)</lastmod>", re.S)
+
+# The index and its files (v1.412.0). The protocol allows 50,000 addresses a file; the largest held 2,022 then.
+INDEX = "sitemap-index.xml"
+MAX_FILE_URLS = 50_000
 
 # The tag listings (TAGDATE, v1.410.2). Measured on the capture of v1.410.2: 73 tag pages
 # (72 tags and tags/index.html), 144 lists, 266 listed items.
@@ -340,6 +360,62 @@ def assess_tags(public: Path, xml: str, head: datetime, now: datetime,
     return stats, issues
 
 
+def assess_split(public: Path, xml: str) -> tuple[dict, list[str]]:
+    """sitemap-index.xml and the files it names, against sitemap.xml. Every count is printed; nothing found is a failure."""
+    issues: list[str] = []
+
+    def rows(text: str) -> list[tuple[str, str | None]]:
+        """(address, <lastmod> as printed or None) of every <url>, in order."""
+        out = []
+        for entry in URL.findall(text):
+            loc, mod = LOC.search(entry), LASTMOD.search(entry)
+            out.append((loc.group(1).strip() if loc else "?", mod.group(1) if mod else None))
+        return out
+
+    def report(token: str, found: list[str]) -> None:
+        if found:
+            issues.append(f"{token} {len(found)}: " + "; ".join(sorted(found)[:3]))
+
+    whole = dict(rows(xml))
+    files = {p.name: rows(p.read_text(encoding="utf-8")) for p in sorted(public.glob("sitemap-*.xml")) if p.name != INDEX}
+    if not files:
+        issues.append("SPLIT_FILES no sitemap-*.xml beside sitemap.xml (npm run regenerate:sitemaps writes them)")
+    index = public / INDEX
+    named = Counter(LOC.findall(index.read_text(encoding="utf-8"))) if index.is_file() else Counter()
+    if not index.is_file():
+        issues.append(f"SPLIT_INDEX no {INDEX} beside sitemap.xml")
+    else:
+        origins = {m.group(0) for loc in whole for m in [re.match(r"https?://[^/]+", loc)] if m}
+        address = {f"{origin}/{name}": name for origin in origins for name in files}
+        off = [f"written and not named: {name}" for name in files if not any(address.get(loc) == name for loc in named)]
+        off += [f"named and not written: {loc}" for loc in named if loc not in address]
+        off += [f"named twice: {loc}" for loc, n in named.items() if n > 1]
+        report("SPLIT_INDEX", off)
+    where: dict[str, list[str]] = {}
+    moved = []
+    for name, found in files.items():
+        if not found:
+            issues.append(f"SPLIT_EMPTY {name} holds no address")
+        if len(found) > MAX_FILE_URLS:
+            issues.append(f"SPLIT_SIZE {name} holds {len(found)} addresses; the protocol allows {MAX_FILE_URLS}")
+        for loc, mod in found:
+            where.setdefault(loc, []).append(name)
+            if loc in whole and mod != whole[loc]:
+                moved.append(f"{loc}: {mod or 'none'}, sitemap.xml {whole[loc] or 'none'} ({name})")
+    report("SPLIT_MISSING", [loc for loc in whole if loc not in where])
+    report("SPLIT_EXTRA", [f"{loc} ({', '.join(names)})" for loc, names in where.items() if loc not in whole])
+    report("SPLIT_TWICE", [f"{loc} ({', '.join(names)})" for loc, names in where.items() if len(names) > 1])
+    report("SPLIT_DATE", moved)
+    stats = {
+        "split_named": sum(named.values()),
+        "split_files": len(files),
+        "split_urls": sum(len(found) for found in files.values()),
+        "split_compared": sum(loc in where for loc in whole),
+        "split_largest": max((len(found) for found in files.values()), default=0),
+    }
+    return stats, issues
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -362,6 +438,8 @@ def main() -> int:
     stats, issues = assess(xml, head, now)
     tag_stats, tag_issues = assess_tags(args.sitemap.parent, xml, head, now, args.content)
     stats.update(tag_stats)
+    split_stats, split_issues = assess_split(args.sitemap.parent, xml)
+    stats.update(split_stats)
     if args.write_stats:
         args.write_stats.write_text(json.dumps(stats, indent=2) + "\n")
     print(f"Sitemap dates: {stats['urls']} URLs, {stats['dated']} dated ({stats['undated']} "
@@ -375,13 +453,17 @@ def main() -> int:
           f"source file; {stats['tag_listed_days']} listed "
           f"day(s) against {stats['tag_lastmod_days']}; {stats['tag_order_pairs']} order pairs; "
           f"days in zone {stats['tag_zone']}")
-    for issue in issues + tag_issues:
+    print(f"Sitemap index: {stats['split_named']} files named, {stats['split_files']} written; {stats['split_urls']} "
+          f"addresses in them, {stats['split_compared']} compared with sitemap.xml; largest file {stats['split_largest']}")
+    for issue in issues + tag_issues + split_issues:
         print("FAIL " + issue)
     if not issues:
         print("PASS sitemap dates: coverage, days, none after HEAD or in the future, all valid")
     if not tag_issues:
         print("PASS tag listings: each date is its page's <lastmod> day, in order, none after HEAD")
-    return int(bool(issues or tag_issues))
+    if not split_issues:
+        print("PASS sitemap index: it names every file, and the files add up to sitemap.xml, each address once with its date")
+    return int(bool(issues or tag_issues or split_issues))
 
 
 if __name__ == "__main__":

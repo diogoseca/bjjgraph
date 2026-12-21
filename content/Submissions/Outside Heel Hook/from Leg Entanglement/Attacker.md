@@ -218,6 +218,8 @@ Attacking with the outside heel hook from leg entanglement requires establishing
 **From Position**: [[Positions/Leg Entanglement]] (Top)
 
 
+**Other side**: [[Submissions/Outside Heel Hook/from Leg Entanglement/Defender|Outside Heel Hook from Leg Entanglement as the defender]] · **Both sides**: [[Submissions/Outside Heel Hook/from Leg Entanglement|Outside Heel Hook from Leg Entanglement]]
+
 </section>
 
 

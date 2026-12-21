@@ -208,6 +208,8 @@ Attacking with the outside heel hook from Honey Hole requires mastery of grip tr
 **From Position**: [[Positions/Ashi Garami/Honey Hole]] (Top)
 
 
+**Other side**: [[Submissions/Outside Heel Hook/from Honey Hole/Defender|Outside Heel Hook from Honey Hole as the defender]] · **Both sides**: [[Submissions/Outside Heel Hook/from Honey Hole|Outside Heel Hook from Honey Hole]]
+
 </section>
 
 

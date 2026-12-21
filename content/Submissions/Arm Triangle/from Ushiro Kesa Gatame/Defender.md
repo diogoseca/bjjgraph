@@ -202,6 +202,8 @@ Defending the Arm Triangle from Ushiro Kesa Gatame requires proactive management
 **Opponent's Starting Position**: [[Positions/Side Control/Ushiro Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/Arm Triangle/from Ushiro Kesa Gatame/Attacker|Arm Triangle from Ushiro Kesa Gatame as the attacker]] · **Both sides**: [[Submissions/Arm Triangle/from Ushiro Kesa Gatame|Arm Triangle from Ushiro Kesa Gatame]]
+
 </section>
 
 

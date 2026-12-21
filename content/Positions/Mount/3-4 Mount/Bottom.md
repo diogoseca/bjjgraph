@@ -188,6 +188,8 @@ The position occurs when the top player transitions between mount variations or 
 
 From a positional hierarchy perspective, 3-4 Mount Bottom is a high-risk defensive position requiring immediate defensive action to prevent submissions and create escape opportunities. Success in this position depends on recognizing the specific 3-4 configuration, establishing proper defensive frames, and exploiting the inherent instability in the top player's asymmetric base.
 
+**Other side**: [[Positions/Mount/3-4 Mount/Top|3-4 Mount from the top]] · **Both sides**: [[Positions/Mount/3-4 Mount|3-4 Mount]]
+
 </section>
 
 

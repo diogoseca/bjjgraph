@@ -182,6 +182,8 @@ Defending the loop choke from turtle requires immediate recognition and proactiv
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
 
+**Other side**: [[Submissions/Loop Choke/from Turtle/Attacker|Loop Choke from Turtle as the attacker]] · **Both sides**: [[Submissions/Loop Choke/from Turtle|Loop Choke from Turtle]]
+
 </section>
 
 

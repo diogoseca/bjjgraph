@@ -207,6 +207,8 @@ As the attacker executing the arm drag from clinch bottom, your objective is to 
 
 **From Position**: [[Positions/Clinch]] (Bottom)
 
+**Other side**: [[Transitions/Arm Drag from Clinch Bottom/Defender|Arm Drag from Clinch Bottom as the defender]] · **Both sides**: [[Transitions/Arm Drag from Clinch Bottom|Arm Drag from Clinch Bottom]]
+
 </section>
 
 

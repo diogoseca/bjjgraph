@@ -207,6 +207,8 @@ Executing the Turtle to Standing transition requires coordinating explosive hip 
 
 **From Position**: [[Positions/Turtle]] (Bottom)
 
+**Other side**: [[Transitions/Turtle to Standing/Defender|Turtle to Standing as the defender]] · **Both sides**: [[Transitions/Turtle to Standing|Turtle to Standing]]
+
 </section>
 
 

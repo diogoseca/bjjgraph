@@ -160,6 +160,8 @@ As the Russian Cowboy top player defending against the escape, your objective is
 
 **Opponent's Starting Position**: [[Positions/Russian Cowboy]] (Bottom)
 
+**Other side**: [[Transitions/Escape from Russian Cowboy/Attacker|Escape from Russian Cowboy as the attacker]] · **Both sides**: [[Transitions/Escape from Russian Cowboy|Escape from Russian Cowboy]]
+
 </section>
 
 

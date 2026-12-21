@@ -211,6 +211,8 @@ The Turtle to Truck Entry is a gateway to the entire Twister submission system. 
 
 **From Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Turtle to Truck Entry/Defender|Turtle to Truck Entry as the defender]] · **Both sides**: [[Transitions/Turtle to Truck Entry|Turtle to Truck Entry]]
+
 </section>
 
 

@@ -164,6 +164,8 @@ Successful Matrix defense integrates with your broader turtle escape system. The
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Turtle to Matrix/Attacker|Turtle to Matrix as the attacker]] · **Both sides**: [[Transitions/Turtle to Matrix|Turtle to Matrix]]
+
 </section>
 
 

@@ -202,6 +202,8 @@ Defending the Kimura from flattened half guard bottom is among the most difficul
 **Opponent's Starting Position**: [[Positions/Half Guard/Flattened Half Guard]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Flattened Half Guard/Attacker|Kimura from Flattened Half Guard as the attacker]] · **Both sides**: [[Submissions/Kimura/from Flattened Half Guard|Kimura from Flattened Half Guard]]
+
 </section>
 
 

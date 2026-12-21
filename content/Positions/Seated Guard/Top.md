@@ -188,6 +188,8 @@ The strategic challenge of passing Seated Guard lies in controlling opponent's m
 
 Seated Guard Top works best when you establish dominant grips (collar, sleeves, or pants) before closing distance. Maintaining standing posture gives you mobility to avoid sweeps but leaves you vulnerable to ankle picks and single leg attacks. Dropping to knees provides more pressure but allows opponent to insert butterfly hooks or transition to other guards. Most effective strategy involves constant stance switching and angle changes to keep opponent guessing while systematically limiting their offensive options.
 
+**Other side**: [[Positions/Seated Guard/Bottom|Seated Guard from the bottom]] · **Both sides**: [[Positions/Seated Guard|Seated Guard]]
+
 </section>
 
 
@@ -269,15 +271,15 @@ Seated Guard Top works best when you establish dominant grips (collar, sleeves, 
 
 
 **If opponent establishes sleeve or collar grips:**
-- Execute **[[Transitions/Grip Break/Attacker|Grip Break]]** → [[Seated Guard Top]] (Probability: 70%)
+- Execute **[[Transitions/Grip Break/Attacker|Grip Break]]** → Seated Guard Top (Probability: 70%)
 - Execute **[[Transitions/Knee Slice Pass/Attacker|Knee Slice Pass]]** → [[Positions/Side Control]] (Probability: 50%)
 - Execute **[[Transitions/Stack Pass/Attacker|Stack Pass]]** → [[Positions/Side Control]] (Probability: 45%)
 
 
 **If opponent attempts to stand or technical standup:**
-- Execute **[[Snap Down/Attacker|Snap Down]]** → [[Positions/Front Headlock]] (Probability: 60%)
+- Execute **Snap Down** → [[Positions/Front Headlock]] (Probability: 60%)
 - Execute **[[Transitions/Toreando Pass/Attacker|Toreando Pass]]** → [[Positions/Side Control]] (Probability: 55%)
-- Execute **[[Bodylock Pass/Attacker|Bodylock Pass]]** → [[Positions/Side Control]] (Probability: 50%)
+- Execute **Bodylock Pass** → [[Positions/Side Control]] (Probability: 50%)
 
 
 **If opponent tries to insert butterfly hooks or enter leg entanglements:**

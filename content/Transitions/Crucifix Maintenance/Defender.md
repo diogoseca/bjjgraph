@@ -160,6 +160,8 @@ Defending against Crucifix Maintenance means systematically dismantling the oppo
 
 **Opponent's Starting Position**: [[Positions/Crucifix]] (Top)
 
+**Other side**: [[Transitions/Crucifix Maintenance/Attacker|Crucifix Maintenance as the attacker]] · **Both sides**: [[Transitions/Crucifix Maintenance|Crucifix Maintenance]]
+
 </section>
 
 

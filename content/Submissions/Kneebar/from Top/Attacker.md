@@ -212,6 +212,8 @@ The Kneebar from Top represents a high-percentage leg attack opportunity that ar
 **From Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Kneebar/from Top/Defender|Kneebar from Top as the defender]] · **Both sides**: [[Submissions/Kneebar/from Top|Kneebar from Top]]
+
 </section>
 
 

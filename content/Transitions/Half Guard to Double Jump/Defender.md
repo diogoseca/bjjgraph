@@ -154,6 +154,8 @@ When caught mid-transition, the defender must act immediately. Once both hooks a
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Half Guard to Double Jump/Attacker|Half Guard to Double Jump as the attacker]] · **Both sides**: [[Transitions/Half Guard to Double Jump|Half Guard to Double Jump]]
+
 </section>
 
 

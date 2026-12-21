@@ -202,6 +202,8 @@ Defending the triangle choke from mounted triangle is among the most challenging
 **Opponent's Starting Position**: [[Positions/Mount/Mounted Triangle]] (Top)
 
 
+**Other side**: [[Submissions/Triangle Choke/from Mounted Triangle/Attacker|Triangle Choke from Mounted Triangle as the attacker]] · **Both sides**: [[Submissions/Triangle Choke/from Mounted Triangle|Triangle Choke from Mounted Triangle]]
+
 </section>
 
 

@@ -187,6 +187,8 @@ Defending Harai Goshi requires understanding the throw's sequential mechanics so
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Harai Goshi/Attacker|Harai Goshi as the attacker]] · **Both sides**: [[Transitions/Harai Goshi|Harai Goshi]]
+
 </section>
 
 

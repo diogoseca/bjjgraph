@@ -184,6 +184,8 @@ Strategically, the stack pass works best against opponents who rely heavily on t
 
 **From Position**: [[Positions/Lapel Guard]] (Top)
 
+**Other side**: [[Transitions/Stack Pass Over Lapel Barrier/Defender|Stack Pass Over Lapel Barrier as the defender]] · **Both sides**: [[Transitions/Stack Pass Over Lapel Barrier|Stack Pass Over Lapel Barrier]]
+
 </section>
 
 

@@ -221,6 +221,8 @@ The Sprawl is executed by the defender of a takedown attempt, making you the 'at
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Sprawl/Defender|Sprawl as the defender]] · **Both sides**: [[Transitions/Sprawl|Sprawl]]
+
 </section>
 
 

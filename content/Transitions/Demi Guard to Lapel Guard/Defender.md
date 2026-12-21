@@ -138,6 +138,8 @@ You are the passer as the bottom player changes the close Demi configuration int
 
 **Opponent's Starting Position**: [[Positions/Demi Guard]] (Bottom)
 
+**Other side**: [[Transitions/Demi Guard to Lapel Guard/Attacker|Demi Guard to Lapel Guard as the attacker]] · **Both sides**: [[Transitions/Demi Guard to Lapel Guard|Demi Guard to Lapel Guard]]
+
 </section>
 
 

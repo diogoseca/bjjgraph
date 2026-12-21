@@ -181,6 +181,8 @@ Defending the Bull Pass from Seated Guard requires early recognition of the pass
 
 **Opponent's Starting Position**: [[Positions/Seated Guard]] (Top)
 
+**Other side**: [[Transitions/Bull Pass from Seated/Attacker|Bull Pass from Seated as the attacker]] · **Both sides**: [[Transitions/Bull Pass from Seated|Bull Pass from Seated]]
+
 </section>
 
 

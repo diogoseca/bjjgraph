@@ -238,6 +238,8 @@ Attacking with the paper cutter choke from kuzure kesa-gatame requires precise s
 **From Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/Paper Cutter Choke/from Kuzure Kesa Gatame/Defender|Paper Cutter Choke from Kuzure Kesa Gatame as the defender]] · **Both sides**: [[Submissions/Paper Cutter Choke/from Kuzure Kesa Gatame|Paper Cutter Choke from Kuzure Kesa Gatame]]
+
 </section>
 
 

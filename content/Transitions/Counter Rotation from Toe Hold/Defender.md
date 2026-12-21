@@ -146,6 +146,8 @@ As the defender in this scenario, you are the practitioner who has established T
 
 **Opponent's Starting Position**: [[Positions/Toe Hold Control]] (Bottom)
 
+**Other side**: [[Transitions/Counter Rotation from Toe Hold/Attacker|Counter Rotation from Toe Hold as the attacker]] · **Both sides**: [[Transitions/Counter Rotation from Toe Hold|Counter Rotation from Toe Hold]]
+
 </section>
 
 

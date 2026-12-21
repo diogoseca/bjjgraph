@@ -160,6 +160,8 @@ Defending the chair sit to back take requires early recognition and immediate ac
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Chair Sit to Back/Attacker|Chair Sit to Back as the attacker]] · **Both sides**: [[Transitions/Chair Sit to Back|Chair Sit to Back]]
+
 </section>
 
 

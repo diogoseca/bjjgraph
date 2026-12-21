@@ -180,6 +180,8 @@ Safety awareness is paramount when defending kneebars. The knee joint has minima
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Backside 50-50]] (Top)
 
 
+**Other side**: [[Submissions/Kneebar/from Backside 50-50/Attacker|Kneebar from Backside 50-50 as the attacker]] · **Both sides**: [[Submissions/Kneebar/from Backside 50-50|Kneebar from Backside 50-50]]
+
 </section>
 
 

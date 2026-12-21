@@ -181,6 +181,8 @@ Defending the half guard to back take requires the top player to recognize early
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Half Guard to Back Take/Attacker|Half Guard to Back Take as the attacker]] · **Both sides**: [[Transitions/Half Guard to Back Take|Half Guard to Back Take]]
+
 </section>
 
 

@@ -186,6 +186,8 @@ From a strategic perspective, the most effective americana defense creates offen
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
 
 
+**Other side**: [[Submissions/Americana/from Mount/Attacker|Americana from Mount as the attacker]] · **Both sides**: [[Submissions/Americana/from Mount|Americana from Mount]]
+
 </section>
 
 

@@ -221,6 +221,8 @@ The Headquarters Pass is a fundamental position and passing sequence that establ
 
 **From Position**: [[Positions/Headquarters Position]] (Top)
 
+**Other side**: [[Transitions/Headquarters Pass/Defender|Headquarters Pass as the defender]] · **Both sides**: [[Transitions/Headquarters Pass|Headquarters Pass]]
+
 </section>
 
 

@@ -186,6 +186,8 @@ Executing the anaconda grip break requires calm, systematic hand fighting under 
 
 **From Position**: [[Positions/Anaconda Control]] (Bottom)
 
+**Other side**: [[Transitions/Anaconda Grip Break to Front Headlock/Defender|Anaconda Grip Break to Front Headlock as the defender]] · **Both sides**: [[Transitions/Anaconda Grip Break to Front Headlock|Anaconda Grip Break to Front Headlock]]
+
 </section>
 
 

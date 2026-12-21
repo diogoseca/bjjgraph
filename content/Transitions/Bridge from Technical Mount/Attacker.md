@@ -207,6 +207,8 @@ The bridge from technical mount is executed by the bottom player as a defensive 
 
 **From Position**: [[Positions/Mount/Technical Mount]] (Bottom)
 
+**Other side**: [[Transitions/Bridge from Technical Mount/Defender|Bridge from Technical Mount as the defender]] · **Both sides**: [[Transitions/Bridge from Technical Mount|Bridge from Technical Mount]]
+
 </section>
 
 

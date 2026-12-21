@@ -218,6 +218,8 @@ Executing the Rear Naked Choke from Harness requires patience and systematic gri
 **From Position**: [[Positions/Harness]] (Top)
 
 
+**Other side**: [[Submissions/Rear Naked Choke/from Harness/Defender|Rear Naked Choke from Harness as the defender]] · **Both sides**: [[Submissions/Rear Naked Choke/from Harness|Rear Naked Choke from Harness]]
+
 </section>
 
 

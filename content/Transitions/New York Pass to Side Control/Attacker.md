@@ -186,6 +186,8 @@ The attacker in the New York Pass to Side Control is the top player currently tr
 
 **From Position**: [[Positions/Rubber Guard/New York]] (Top)
 
+**Other side**: [[Transitions/New York Pass to Side Control/Defender|New York Pass to Side Control as the defender]] · **Both sides**: [[Transitions/New York Pass to Side Control|New York Pass to Side Control]]
+
 </section>
 
 

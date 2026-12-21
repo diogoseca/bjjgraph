@@ -227,6 +227,8 @@ Executing the Shin-to-Shin to Single Leg X-Guard transition requires understandi
 
 **From Position**: [[Positions/Shin-to-Shin Guard]] (Bottom)
 
+**Other side**: [[Transitions/Shin-to-Shin to Single Leg X/Defender|Shin-to-Shin to Single Leg X as the defender]] · **Both sides**: [[Transitions/Shin-to-Shin to Single Leg X|Shin-to-Shin to Single Leg X]]
+
 </section>
 
 

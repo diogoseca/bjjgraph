@@ -160,6 +160,8 @@ Defending the Reversal from Leg Knot requires the top player to maintain base aw
 
 **Opponent's Starting Position**: [[Positions/Leg Knot]] (Bottom)
 
+**Other side**: [[Transitions/Reversal from Leg Knot/Attacker|Reversal from Leg Knot as the attacker]] · **Both sides**: [[Transitions/Reversal from Leg Knot|Reversal from Leg Knot]]
+
 </section>
 
 

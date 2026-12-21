@@ -207,6 +207,8 @@ The Triangle Setup from De La Riva requires precise coordination between your DL
 
 **From Position**: [[Positions/De La Riva Guard]] (Bottom)
 
+**Other side**: [[Transitions/Triangle Setup from De La Riva/Defender|Triangle Setup from De La Riva as the defender]] · **Both sides**: [[Transitions/Triangle Setup from De La Riva|Triangle Setup from De La Riva]]
+
 </section>
 
 

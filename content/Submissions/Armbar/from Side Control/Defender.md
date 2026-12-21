@@ -212,6 +212,8 @@ Defending the Armbar from Side Control requires understanding the attack's seque
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Armbar/from Side Control/Attacker|Armbar from Side Control as the attacker]] · **Both sides**: [[Submissions/Armbar/from Side Control|Armbar from Side Control]]
+
 </section>
 
 

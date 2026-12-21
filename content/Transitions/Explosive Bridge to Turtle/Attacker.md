@@ -184,6 +184,8 @@ The technique requires precise timing and total commitment - half-hearted attemp
 
 **From Position**: [[Positions/Mount/Mounted Crucifix]] (Bottom)
 
+**Other side**: [[Transitions/Explosive Bridge to Turtle/Defender|Explosive Bridge to Turtle as the defender]] · **Both sides**: [[Transitions/Explosive Bridge to Turtle|Explosive Bridge to Turtle]]
+
 </section>
 
 

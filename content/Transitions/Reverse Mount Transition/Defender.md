@@ -172,6 +172,8 @@ Defense against this transition relies on three pillars: maintaining active arm 
 
 **Opponent's Starting Position**: [[Positions/North-South]] (Top)
 
+**Other side**: [[Transitions/Reverse Mount Transition/Attacker|Reverse Mount Transition as the attacker]] · **Both sides**: [[Transitions/Reverse Mount Transition|Reverse Mount Transition]]
+
 </section>
 
 

@@ -205,6 +205,8 @@ Advanced arm drag attacking integrates setups, feints, and chain reactions into 
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Arm Drag/Defender|Arm Drag as the defender]] · **Both sides**: [[Transitions/Arm Drag|Arm Drag]]
+
 </section>
 
 

@@ -212,6 +212,8 @@ The **Kimura from Half Guard** is one of the most versatile shoulder locks in Br
 **From Position**: [[Positions/Half Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Kimura/from Half Guard/Defender|Kimura from Half Guard as the defender]] · **Both sides**: [[Submissions/Kimura/from Half Guard|Kimura from Half Guard]]
+
 </section>
 
 

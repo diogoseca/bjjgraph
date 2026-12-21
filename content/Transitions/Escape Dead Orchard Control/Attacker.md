@@ -186,6 +186,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **From Position**: [[Positions/Dead Orchard Control]] (Top)
 
+**Other side**: [[Transitions/Escape Dead Orchard Control/Defender|Escape Dead Orchard Control as the defender]] · **Both sides**: [[Transitions/Escape Dead Orchard Control|Escape Dead Orchard Control]]
+
 </section>
 
 

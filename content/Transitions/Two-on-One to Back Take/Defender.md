@@ -181,6 +181,8 @@ Defending the two-on-one to back take requires immediate recognition that your a
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Top)
 
+**Other side**: [[Transitions/Two-on-One to Back Take/Attacker|Two-on-One to Back Take as the attacker]] · **Both sides**: [[Transitions/Two-on-One to Back Take|Two-on-One to Back Take]]
+
 </section>
 
 

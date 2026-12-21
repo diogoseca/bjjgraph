@@ -152,6 +152,8 @@ The Escape from Vaporizer Defender is the bottom player who maintains the Vapori
 
 **Opponent's Starting Position**: [[Positions/Vaporizer]] (Top)
 
+**Other side**: [[Transitions/Escape from Vaporizer/Attacker|Escape from Vaporizer as the attacker]] · **Both sides**: [[Transitions/Escape from Vaporizer|Escape from Vaporizer]]
+
 </section>
 
 

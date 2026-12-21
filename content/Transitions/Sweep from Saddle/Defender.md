@@ -152,6 +152,8 @@ Defending against sweeps from saddle requires the top player to maintain base aw
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Saddle]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Saddle/Attacker|Sweep from Saddle as the attacker]] · **Both sides**: [[Transitions/Sweep from Saddle|Sweep from Saddle]]
+
 </section>
 
 

@@ -192,6 +192,8 @@ As the top player trapped in Mission Control, executing the posture break requir
 
 **From Position**: [[Positions/Rubber Guard/Mission Control]] (Top)
 
+**Other side**: [[Transitions/Posture Break from Mission Control/Defender|Posture Break from Mission Control as the defender]] · **Both sides**: [[Transitions/Posture Break from Mission Control|Posture Break from Mission Control]]
+
 </section>
 
 

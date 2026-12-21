@@ -192,6 +192,8 @@ The K-Guard Top position is characterized by facing a dynamic retention system t
 
 Strategically, K-Guard Top represents a transitional position where the top player is working to consolidate passing pressure while the bottom player attempts to create offensive opportunities or recover full guard. Success from this position requires understanding how to redirect the bottom player's hook tension, flatten their defensive structure through shoulder pressure and hip positioning, and time passing sequences to coincide with moments when the bottom player's frames are compromised. The position demands patience and systematic pressure to overcome the bottom player's dynamic retention mechanics and advance to more dominant positions like side control or mount.
 
+**Other side**: [[Positions/K-Guard/Bottom|K-Guard from the bottom]] · **Both sides**: [[Positions/K-Guard|K-Guard]]
+
 </section>
 
 
@@ -284,7 +286,7 @@ Strategically, K-Guard Top represents a transitional position where the top play
 
 **If bottom player turns away or attempts to recover guard:**
 - Execute **[[Transitions/Leg Drag Pass/Attacker|Leg Drag Pass]]** → [[Positions/Side Control]] (Probability: 65%)
-- Execute **[[Back Take Generic/Attacker|Back Take Generic]]** → [[Positions/Back Control]] (Probability: 40%)
+- Execute **Back Take Generic** → [[Positions/Back Control]] (Probability: 40%)
 
 
 

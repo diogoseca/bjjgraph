@@ -203,6 +203,8 @@ When prevention fails and the attacker begins circling behind your shoulder line
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Arm Drag/Attacker|Arm Drag as the attacker]] · **Both sides**: [[Transitions/Arm Drag|Arm Drag]]
+
 </section>
 
 
