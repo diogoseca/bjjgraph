@@ -1,4 +1,4 @@
-import { test, expect } from "@playwright/test"
+import { test, expect, type Page } from "@playwright/test"
 import { mayFetch, parseRobots, rulesFor } from "../../tests/_robots.mjs"
 
 /**
@@ -21,19 +21,30 @@ import { mayFetch, parseRobots, rulesFor } from "../../tests/_robots.mjs"
  *               running for over 2 s, so the line also says WHICH way the article came back.)
  *   words       every text node of the raw response's <article>, against every DISPLAYED text node of the live one,
  *               word for word in order.
- *   contrast    WCAG, the h1 and EVERY displayed paragraph, against the backgrounds actually under each, laid over
+ *   reach       displayed is not reachable: checkVisibility() does not see clipping, and until this version the app's
+ *               stylesheet locked html and body to one screen here too, so 5 of the Mount page's 176 blocks could be
+ *               seen and every other line of this file was green. So: the document is as tall as the article reaches, a
+ *               real wheel moves it (a script can scroll a locked page, a wheel cannot), and at the end of the page the
+ *               point at the centre of the article's last block is that block.
+ *   contrast    WCAG, the h1 and EVERY displayed paragraph and list item, against the backgrounds actually under each, laid over
  *               the browser's own canvas colour. Every paragraph, because a position page's first one sits in a box
  *               with a dark ground of its own and reads well even when the page around it does not. The sum was
  *               checked against a screenshot's pixels: ground 26,26,46 with the stylesheet, 255,255,255 without.
  * THE CONTROL: the loader must have asked for the bundle and been refused. Without that line a page whose loader never
  * ran would pass everything else.
  *
- * WHAT IT CANNOT SEE: that a given search engine's renderer fires the script's error event for a file it will not
- * fetch, which is what puts the article back. Only that engine's own rendering report shows it.
+ * THE OTHER FALLBACK, last test: the app starts and gives up (its data refused on every try). It leaves the page with
+ * data-variant="legacy" where the loader leaves none, so an unlock written for "no attribute" would miss it.
+ * That a player's page is locked as before is legacy-gone.spec.ts, "the Neural app still boots and owns the screen".
+ *
+ * WHAT IT CANNOT SEE: a renderer that fails a refused script WITHOUT an error event. The article comes back on that
+ * event alone, and the loader has no timeout, so there the hide rule would stay on and the page would stay empty.
+ * Nothing in this repository can show which a given search engine does; only its own rendering test can.
  *
  * MUTANTS of the BUILT robots.txt, each alone, this file run, then put back (21 Dec 2026). Each was red on all four
  * pages, at the named expectation:
- *   the Allow line dropped                             → "the h1 and every paragraph can be read" (h1 1.48)
+ *   the Allow line dropped                             → "the h1 and every paragraph and list item can be read"
+ *                                                        (h1 1.48)
  *   the Disallow narrowed to content/ and flashcards/  → "the article is displayed within 1 s" (never: the app starts)
  *   both lines dropped, nothing refused                → "no data file is asked for" (the .json count)
  * Beyond those, each red on all four pages:
@@ -41,6 +52,13 @@ import { mayFetch, parseRobots, rulesFor } from "../../tests/_robots.mjs"
  *   and of the built page: prescript.js emptied        → the CONTROL
  *                          index.css + article ul{display:none} → "the displayed words are the raw article's"
  *                          prescript.js + a new title, canonical and address → those three expectations
+ * MUTANTS of the served neural.css (reachability, round 2), each alone:
+ *   the lock on html,body for everyone (v1.410.7's sheet) → all five tests: the document's height, the wheel, the end
+ *                                                           and the last block, and nothing else in this file
+ *   the lock keyed on html[data-variant] alone            → the last test only (the app that gives up)
+ *   no lock at all                                        → green here, by design; RED in legacy-gone.spec.ts
+ *   article li{color:#555}                                → "the h1 and every paragraph and list item can be read"
+ *   a fixed sheet over the page                           → "the centre of the article's last block shows that block"
  */
 
 const PAGES = [
@@ -51,6 +69,35 @@ const PAGES = [
 ] as const
 
 const FOLDER = "/static/neural/"
+
+/** Read the page to its end with a real wheel, as far as it will go, and say what is there. */
+async function readToTheEnd(page: Page) {
+  const settled = (what: string) => page.waitForFunction(what, null, { timeout: 3000 }).then(() => true, () => false)
+  const before = await page.evaluate(() => ({
+    documentHeight: document.scrollingElement!.scrollHeight,
+    articleBottom: Math.round(document.querySelector("article")!.getBoundingClientRect().bottom + scrollY),
+  }))
+  const { width, height } = page.viewportSize()!
+  await page.mouse.move(width / 2, height / 2)
+  await page.mouse.wheel(0, 600)
+  const moves = await settled("scrollY > 0")
+  await page.mouse.wheel(0, 1_000_000)
+  const atEnd = moves && (await settled("scrollY + innerHeight >= document.scrollingElement.scrollHeight - 1"))
+  const last = await page.evaluate(() => {
+    const blocks = [...document.querySelectorAll("article p, article li")].filter((e) => e.checkVisibility() && e.textContent!.trim())
+    const block = blocks[blocks.length - 1]
+    const box = block.getBoundingClientRect()
+    const hit = document.elementFromPoint(box.x + box.width / 2, box.y + box.height / 2)
+    return { blocks: blocks.length, isHit: !!hit && block.contains(hit) }
+  })
+  return { ...before, moves, atEnd, ...last }
+}
+function expectReachable(end: Awaited<ReturnType<typeof readToTheEnd>>) {
+  expect.soft(end.documentHeight, "the document is as tall as the article reaches").toBeGreaterThanOrEqual(end.articleBottom)
+  expect.soft(end.moves, "a real wheel moves the page").toBe(true)
+  expect.soft(end.atEnd, "the wheel reaches the end of the page").toBe(true)
+  expect.soft(end.isHit, "at the end, the centre of the article's last block shows that block").toBe(true)
+}
 
 test.use({ viewport: { width: 412, height: 732 }, isMobile: true, hasTouch: true })
 
@@ -132,17 +179,19 @@ for (const [kind, path] of PAGES) {
         builtWords: words(built.querySelector("article")!, false),
         shownWords: words(article, true),
         h1: [...document.querySelectorAll("h1")].filter((h) => h.checkVisibility()).map(contrast),
-        paragraphs: [...article.querySelectorAll("p")].filter((p) => p.checkVisibility() && p.textContent!.trim()).map(contrast),
+        blocks: [...article.querySelectorAll("p, li")].filter((e) => e.checkVisibility() && e.textContent!.trim()).map(contrast),
         title: [built.title, document.title],
         canonical: [canonical(built), canonical(document)],
       }
     }, raw)
 
+    const end = await readToTheEnd(page)
+
     const appFiles = fetched.filter((p) => p.startsWith(FOLDER))
     const json = [...fetched, ...refused].filter((p) => p.endsWith(".json"))
     console.log(
       `[robots-render] ${kind}: article back after ${seen.shownAfterMs} ms, ${seen.shownWords.length} of ${seen.builtWords.length} words, ` +
-        `h1 ${seen.h1.join("/")}, ${seen.paragraphs.length} paragraphs from ${Math.min(...seen.paragraphs)}, app files ${appFiles.length}, json ${json.length}, refused ${refused.length}`,
+        `h1 ${seen.h1.join("/")}, ${seen.blocks.length} blocks from ${Math.min(...seen.blocks)}, document ${end.documentHeight} for an article to ${end.articleBottom}, last block ${end.isHit ? "reached" : "NOT reached"}, app files ${appFiles.length}, json ${json.length}, refused ${refused.length}`,
     )
 
     // Soft, so one run names every claim a change breaks.
@@ -152,8 +201,9 @@ for (const [kind, path] of PAGES) {
     expect.soft(seen.builtWords.length, "the raw article carries words to compare").toBeGreaterThan(100)
     expect.soft(seen.shownWords, "the displayed words are the raw article's, in order").toEqual(seen.builtWords)
     expect.soft(seen.h1.length, "one h1 is displayed").toBe(1)
-    expect.soft(seen.paragraphs.length, "paragraphs are displayed").toBeGreaterThan(0)
-    expect.soft(Math.min(...seen.h1, ...seen.paragraphs), "the h1 and every paragraph can be read: contrast at least 4.5").toBeGreaterThanOrEqual(4.5)
+    expectReachable(end)
+    expect.soft(seen.blocks.length, "paragraphs and list items are displayed").toBeGreaterThan(0)
+    expect.soft(Math.min(...seen.h1, ...seen.blocks), "the h1 and every paragraph and list item can be read: contrast at least 4.5").toBeGreaterThanOrEqual(4.5)
     expect.soft(seen.title[1], "the title is the built one").toBe(seen.title[0])
     expect.soft(seen.canonical[0], "the built page names one canonical").toHaveLength(1)
     expect.soft(seen.canonical[1], "the canonical is the built one").toEqual(seen.canonical[0])
@@ -162,3 +212,17 @@ for (const [kind, path] of PAGES) {
     expect.soft(appFiles.length, `at most one request under ${FOLDER}, the stylesheet: ${appFiles.slice(0, 3).join(" ")}`).toBeLessThanOrEqual(1)
   })
 }
+
+test("an app that starts and gives up leaves an article that can be read to its end", async ({ page, baseURL }) => {
+  const origin = new URL(baseURL!).origin
+  await page.route("**/*", (route) => {
+    const url = new URL(route.request().url())
+    return url.origin !== origin || url.pathname === FOLDER + "graph-data.json" ? route.abort() : route.continue()
+  })
+  await page.goto("/Positions/Mount", { waitUntil: "load" })
+  // The app's own five tries at its data, 400 ms apart, then it takes itself off the page.
+  await expect(page.locator('html[data-variant="legacy"]')).toHaveCount(1, { timeout: 20_000 })
+  await expect(page.locator("#neural-root")).toHaveCount(0)
+  await expect(page.locator("article")).toBeVisible()
+  expectReachable(await readToTheEnd(page))
+})

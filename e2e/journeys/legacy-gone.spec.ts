@@ -145,6 +145,14 @@ test("@curated the Neural app still boots and owns the screen after the excision
     timeout: 30_000,
   }).toBe("function")
   expect(await page.evaluate(() => document.documentElement.dataset.variant)).toBe("neural")
+  // The page under the app is locked to one screen: a wheel or a drag over the map moves the map, never the document.
+  // Since v1.410.8 that lock is keyed on the attribute above (helmet.html), so that the article can scroll whenever the
+  // app is not there (robots-render.spec.ts). Mutant: the keyed rule removed from the served neural.css -> RED here.
+  const screen = await page.evaluate(() => innerHeight + "px hidden")
+  await expect.poll(() => page.evaluate(() => [document.documentElement, document.body].map((e) => {
+    const c = getComputedStyle(e)
+    return c.height + " " + c.overflowY
+  }))).toEqual([screen, screen])
 })
 
 test("@curated ?variant=legacy no longer resurrects the deleted UI", async ({ page }) => {

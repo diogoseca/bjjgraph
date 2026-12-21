@@ -353,7 +353,8 @@ crawlers can read public content. Private, development, share, and action routes
 are excluded, and so is the app's folder, `/static/neural/`, except its
 stylesheet, `app/neural.css`. A renderer that obeys the file is refused the app's
 bundle, so the loader puts the static article back, on the dark ground that
-stylesheet gives it; players are unaffected. `tests/robots_rules.test.mjs` holds
+stylesheet gives it, on a page that scrolls to the article's end; players are
+unaffected. `tests/robots_rules.test.mjs` holds
 the rule by the longest match, and `e2e/journeys/robots-render.spec.ts` replays
 the built file against a home, position, technique and role page. `Content-Signal: search=yes, ai-input=yes` welcomes search and
 answers grounded in public content. Training permission is left unspecified;
