@@ -5,17 +5,18 @@
 // (`_openSharedListFromUrl`, `_seedFromUrl`); stubbed are the browser's `location` / `history`, the network behind the two deferred
 // indexes, and `_readArticle` (it imports the reader's chunk). The built app's half, Google's return through a real page load, is
 // e2e/journeys/signin-return.spec.ts.
-// MUTANTS (21 Dec 2026, 26 run against this green file through scratch replacements of app.src.jsx; each turned the cases named red):
-//   the note written without the page                                → 1, 2, 3, 7, 8, 11, 12, 14, 15
+// MUTANTS (21 Dec 2026, round 2: 30 run against this green file through scratch replacements of app.src.jsx; each turned the
+// cases named red; no survivor):
+//   the note written without the page                                → 1, 2, 3, 7, 8, 11, 12, 14, 15, 16, 17
 //   the page keeps its search string / loses its section              → 1 / 1, 3
 //   a page written at the front door                                  → 1
-//   a class already answered written as the page                      → 12, 12b
+//   a class already answered written as the page                      → 12
 //   the note's write outside its try (private mode throws)            → 13
 //   any tab moved (no front-door check)                               → 4
 //   an older tab moved (no `performance.timeOrigin` check)            → 5
 //   the page's type unchecked                                         → 9
 //   a note past its time moves the tab                                → 7
-//   the count made to depend on the page                              → 2, 4, 7, 8, 9, 12, 12b, 14, 15
+//   the count made to depend on the page                              → 2, 4, 7, 8, 9, 12, 12b, 14, 15, 16
 //   the page not cleared once read (opened on every boot of the tab)  → 15
 //   the take never opens (only boot does)                             → 2, 3
 //   the page kept on the app instance, not the tab                    → 14
@@ -23,11 +24,14 @@
 //   an unknown page opened; any kind of path opened                   → 10 (each)
 //   a class that no longer opens, opened                              → 12b
 //   a family's unknown member opened (no node check)                  → 3
-//   the opening not held while an index loads; the hold never let go  → 11; 10, 11
+//   the front door held while an index loads (round 1's hold)          → 10, 11
 //   a tab moved while the index loaded, moved anyway                  → 11
-//   the front door kept behind the page in history (a push, not a replace) → 2
+//   the front door kept behind the page in history (a push, not a replace) → 2, 16
+//   the opening unguarded (a throw rejects) / the address not put back / the title not put back / the fault not logged → 16 (each)
+//   `_seedFromUrl` counted again by the return (`ngBoots`)            → 17
 //   ONLY THE BROWSER CAN KILL, in e2e/journeys/signin-return.spec.ts (a rebuilt bundle each): boot's own `_openReturn()`
-//   call removed → its tests 1 and 2; the note written without the page → 1, 2 and 3; the choices never offered → 1 and 2.
+//   call removed → its tests 1 and 2; the note written without the page → 1, 2 and 3; the choices never offered → 1 and 2 (in
+//   round 1 and again in round 2); the guest's own stamps carried → 1 and 2.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";

@@ -22,7 +22,9 @@ import { installNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-au
  * nothing held is the unit file's test 11, and the live app was measured with the index late (docs/Changelog-Archive.md, v1.414.0).
  * MUTANTS (21 Dec 2026, each in a rebuilt bundle): boot's own `_openReturn()` call removed → tests 1 and 2 (the page never opens when
  * the note is taken before the graph is in, which no unit can see: the unit harness calls boot's order itself); the note written
- * without the page → 1, 2, 3; the choices never offered → 1, 2 (the cloud never holds them). The rest: the unit file's header.
+ * without the page → 1, 2, 3; the choices never offered → 1, 2 (the cloud never holds them). Round 2: the choices never offered
+ * (`_joinGuestPractice(false)`) → 1, 2 again; the guest's own stamps carried → 1, 2 (the cloud's stamps are not 0). The rest: the
+ * unit files' headers.
  */
 
 const READY = '[data-reader][data-reader-ready="true"]'

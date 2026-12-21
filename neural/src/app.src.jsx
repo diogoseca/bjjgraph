@@ -9458,7 +9458,9 @@ class Component extends DCLogic {
    * HELD (round 2, R4): the front door deals meanwhile as on any load, so a fetch that stalls leaves it whole. The eager app has no
    * bound of its own on a fetch (`bounded` and NG_EDGE_MS live with the reader's deferred chunk), and none is needed: the front
    * door's first hand writes that hand's address when it lands (`enterLand`, `_syncUrl`), so an index that comes after it finds
-   * the tab no longer at "/" and opens nothing; the player stays on the hand, as before v1.414.0.
+   * the tab no longer at "/" and opens nothing; the player stays on the hand, as before v1.414.0. Measured in the built app (21 Dec
+   * 2026): dealt at ~1.6 s, landed at ~2.5 s; an index 2 s late opened the page over the hand just dealt, one 5 s late or stalled
+   * opened nothing, and nothing was held in any case.
    * A THROW while it opens is a logged fault, as boot's own two calls are, never an unhandled rejection: the address and the title
    * are put back, and the tab stays at the front door. It counts in `ngBoots` once, as the boot it is (`_seedFromUrl`'s `again`).
    * WHAT IT COUNTS (round 2, R6): the return is a new page load, and the page it reopens counts what a reload of that page counts

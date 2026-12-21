@@ -49,40 +49,52 @@
 //   joinGuest without its refusal of an unverified (local-only) account                   → 9 (a direct call)
 //   the mark written before the account's copy is saved                                   → 9
 //   the line overwrites a held arrival sentence                                           → 10
-// S1-S11. THE GUEST'S CHOICES (v1.414.0): an account with NO SETTINGS OF ITS OWN takes the settings the guest holds on this
-//   browser, with their stamps, at its first successful pull; an account holding any setting is untouched (`joinGuest`'s
-//   `bare`, `ngProgressGuestChoices`). Read from what the cloud returned (`_pullAndMerge`), never from local state. The cases:
-//   S1 four empty clouds take them, stamps kept · S2 an account with one setting (a `mod:` key or a `false` counts) is bit
-//   for bit the call without `bare` · S3 a local change made before the pull lands wins its key, the rest travel · S4 a pull
-//   that fails or is refused takes nothing · S5 a choice is not practice: no line, no trail, no answer taken · S6 a copy
-//   already taken: its mark and every hash unmoved, nothing joined twice · S7 a second device's guest changes nothing; a
-//   second account on the first browser takes them · S8 never carried: `email*`, `flowDevice`, `mod:` · S9 a choice with no
-//   stamp takes the copy's own `updatedAt`, else 0 · S10 the legacy import moves no setting · S11 a taken copy gives its
-//   choices and nothing else, a differential against the same account without them.
-// MUTANTS of S1-S11 (21 Dec 2026, 20 run against this green file through scratch replacements; each turned the tests named red):
-//   choices offered on every pull (`_joinGuestPractice(true)`)                           → S2, S4, S7
-//   choices offered only to an account with no row at all                                → S1, S6, S11
-//   "no settings of its own" read from the local copy, not the cloud                    → S3
-//   a `mod:` key not counted as the account's own                                       → S2
-//   a setting held as `false` not counted                                                → S2
-//   the guest wins a key the account holds                                               → S3
-//   the choices stamped now, not with the guest's stamps                                 → S1, S3, S9
-//   no fallback to the copy's `updatedAt`                                               → S9
+// S1-S17. THE GUEST'S CHOICES (v1.414.0, rewritten in its round 2 by the reader of PR 573): a BRAND-NEW account, one whose
+//   first successful pull returned nothing at all (no row, or the migration's {}), takes the settings the guest holds on this
+//   browser, written straight into `settings`/`settingsAt` (only keys it lacks, nothing else touched), each stamped 0 so it loses
+//   every clash. An account whose cloud holds anything is never given choices; a copy it took gives nothing again (`joinGuest`'s
+//   `bare`, `ngProgressGuestChoices`; read from what the cloud returned, `_pullAndMerge`'s `empty`). The cases:
+//   S1 the two empty shapes take them at 0; the two existing shapes (no settings, empty settings) take none, bit for bit
+//   v1.413.0 · S2 an account with one setting is untouched · S3 a local change made before the pull lands wins its key, the rest
+//   travel at 0 · S4 a pull that fails or is refused takes nothing · S5 a choice is not practice: no line, no trail · S6 a copy
+//   already taken gives nothing again, its later choices included, whether the cloud holds the record or has no row · S7 a second
+//   device's guest changes nothing; a second account on the first browser takes them · S8 never carried: `email*`, `flowDevice`,
+//   `mod:` · S9 every choice at 0, whatever its copy's stamp · S10 the legacy import moves no setting · S11 a taken copy gives
+//   nothing, a differential on a lost account journal · S12 a taken copy is passed over before the account's copy is built ·
+//   S13 a plain reload of an account made under v1.413.0 (empty settings) changes and pushes nothing · S14 a shared browser: an
+//   existing account takes nothing of another person's choices · S15 an account blob holding every key the app's save writes
+//   (read off `_progressBlob`), `belts.gf` among them, is what it was plus the added keys, in the join's output, the local copy
+//   and the push · S16 a two-device race: the account's own unpushed change ends everywhere · S17 a guest clock that ran ahead
+//   gains nothing. S1, S6 and S11 pinned round 1's rule ("no setting of its own"; a taken copy's choices still come) and now pin
+//   this one; S3 and S9 pinned the guest's own stamps. S13 to S17 were red on round 1's head (6157ad847).
+// MUTANTS of S1-S17 (21 Dec 2026, round 2: 24 run against this green file through scratch replacements of the sources; each
+//   turned the tests named red; the joins' cases share the file with the older numbered ones):
+//   choices to any account whose cloud holds no setting (round 1's rule)                 → S1, S14
+//   choices offered on every pull (`_joinGuestPractice(true)`)                           → S1, S2, S4, S7, S14
+//   choices never offered                                                                → S1, S3, S5, S7, S8, S9, S12, S15, S16, S17
+//   the migration's {} not read as new (`cloud === null`)                                → S1
+//   "new" read from the local copy, not the cloud                                       → S1, S3, S14, S15
+//   the guest wins a key the account holds                                               → S3, S15
+//   the choices stamped now                                                              → S1, S3, S9, S15, S16
+//   the guest's own stamps carried (round 1's rule)                                      → S1, S3, S9, S15, S16, S17
+//   the choices through the field merge (round 1's way)                                  → S15
+//   `belts.gf` dropped from the written blob                                             → S15
+//   `openAt` dropped from the written blob                                               → S15
+//   the account's two maps replaced, not added to                                        → S3, S8, S15
 //   `email*` consent inherited                                                           → S8
 //   `flowDevice` inherited                                                               → S8
 //   `mod:` keys carried beside the modifiers' own rule                                   → M4, S8
 //   settings left inside the hashed guest part                                           → M4, S6
-//   choices alone counted as practice (the line said)                                    → S5, S6, S11
-//   the bare visit's trail riding along with choices alone                               → S5
-//   a taken copy gives no choices                                                        → S6, S11
-//   a taken copy joined again                                                            → S6
+//   choices alone counted as practice (the line said)                                    → S5
+//   the bare visit's trail riding along with choices alone                               → S5, S15
+//   a taken copy gives choices (the seen return skipped when `bare`)                    → 5, S6, S12
+//   a taken copy joined again (no seen return)                                           → 3, 5, M3, M4, S6, S12
+//   the account's copy built before the seen return (it stamps `_progressAt`)            → S12
 //   the host's not-pulled refusal removed                                                → 12, S4
-//   the legacy import moving settings                                                    → 1, 7, 18, M2, M4, M5, M6, S2, S7, S8, S10
-//   the joined blob written back over the guest copy                                     → S1
-//   NOT KILLED, EQUIVALENT (recorded, not coverage): a taken copy's journal replayed again (`replayer` without its `seen`
-//   guard). S11's differential holds under it: every answer of a taken copy is on or before the account row's last answer
-//   (it was taken in), so the day rule sets the earlier ones aside, a same-day right answer earns nothing and a same-day miss
-//   already stands by the merge; measured with the account's journal lost and another device's 20-day row on the card.
+//   the legacy import moving settings                                                    → 1, 7, 18, M2, M4, M5, M6, S2, S7, S8, S10, S13
+//   the joined blob written back over the guest copy                                     → 5, M3, S1, S6, S12
+//   No survivor. Round 1's one equivalent mutant (a taken copy's journal replayed again) no longer exists: the seen return
+//   comes before any replay, as on v1.413.0.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
