@@ -198,6 +198,8 @@ Systematic defense requires addressing multiple threats simultaneously rather th
 **Opponent's Starting Position**: [[Positions/Triangle Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Triangle Choke/from Triangle Control/Attacker|Triangle Choke from Triangle Control as the attacker]] · **Both sides**: [[Submissions/Triangle Choke/from Triangle Control|Triangle Choke from Triangle Control]]
+
 </section>
 
 

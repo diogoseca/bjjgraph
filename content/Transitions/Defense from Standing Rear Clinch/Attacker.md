@@ -217,6 +217,8 @@ As the person trapped in the standing rear clinch, your immediate priorities are
 
 **From Position**: [[Positions/Standing Rear Clinch]] (Bottom)
 
+**Other side**: [[Transitions/Defense from Standing Rear Clinch/Defender|Defense from Standing Rear Clinch as the defender]] · **Both sides**: [[Transitions/Defense from Standing Rear Clinch|Defense from Standing Rear Clinch]]
+
 </section>
 
 

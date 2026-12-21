@@ -160,6 +160,8 @@ Defending the Kesa Gatame to Mount transition requires recognition of the specif
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
 
+**Other side**: [[Transitions/Kesa Gatame to Mount/Attacker|Kesa Gatame to Mount as the attacker]] · **Both sides**: [[Transitions/Kesa Gatame to Mount|Kesa Gatame to Mount]]
+
 </section>
 
 

@@ -217,6 +217,8 @@ The Butterfly Smash is a fundamental pressure passing technique designed to neut
 
 **From Position**: [[Positions/Butterfly Guard]] (Top)
 
+**Other side**: [[Transitions/Butterfly Smash/Defender|Butterfly Smash as the defender]] · **Both sides**: [[Transitions/Butterfly Smash|Butterfly Smash]]
+
 </section>
 
 

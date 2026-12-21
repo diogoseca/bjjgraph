@@ -191,6 +191,8 @@ Defending the Over-Under Pass requires early recognition of the passer's grip co
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Over-Under Pass/Attacker|Over-Under Pass as the attacker]] · **Both sides**: [[Transitions/Over-Under Pass|Over-Under Pass]]
+
 </section>
 
 

@@ -184,6 +184,8 @@ description: "Master Lockdown Bottom in BJJ. 10th Planet's signature half guard 
 
 Lockdown Bottom is 10th Planet's signature half guard variation where the bottom practitioner uses a triangled leg configuration to control the opponent's trapped leg. This 10th Planet system position transforms traditional half guard from a stalling position into a dynamic offensive platform. The lockdown prevents the top player from completing passes while creating leverage for sweeps and back takes. By extending and controlling the trapped leg, the bottom practitioner can off-balance opponents, create angles, and attack with the whip-up, Old School sweep, and Electric Chair submissions. The position emphasizes active offense over passive defense, using the leg triangle as both a retention mechanism and an attacking lever. This position revolutionized half guard play in no-gi grappling and has become a fundamental component of modern BJJ game plans.
 
+**Other side**: [[Positions/Half Guard/Lockdown/Top|Lockdown from the top]] · **Both sides**: [[Positions/Half Guard/Lockdown|Lockdown]]
+
 </section>
 
 
@@ -275,7 +277,7 @@ Lockdown Bottom is 10th Planet's signature half guard variation where the bottom
 
 **If opponent maintains neutral posture in half guard without committing:**
 - Execute **[[Transitions/Underhook Sweep from Half/Attacker|Underhook Sweep from Half]]** → [[Positions/Side Control]] (Probability: 60%)
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 55%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 55%)
 
 
 

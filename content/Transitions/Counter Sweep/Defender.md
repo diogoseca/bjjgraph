@@ -175,6 +175,8 @@ The Counter Sweep Defender is the bottom guard player whose sweep attempt has be
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Top)
 
+**Other side**: [[Transitions/Counter Sweep/Attacker|Counter Sweep as the attacker]] · **Both sides**: [[Transitions/Counter Sweep|Counter Sweep]]
+
 </section>
 
 

@@ -163,6 +163,8 @@ description: "Master Toe Hold Control Top position in BJJ. Complete guide coveri
 
 Toe Hold Control Top is an advanced leg entanglement position where the top practitioner controls the opponent's leg with the goal of executing a toe hold submission. This position is characterized by the top player securing the opponent's foot in their armpit while establishing control over the lower leg, creating a direct path to the toe hold finish. The position requires precise ankle isolation and proper grip configuration to prevent escapes while maintaining the structural integrity needed for submission application. As a top-side leg entanglement position, Toe Hold Control Top offers significant offensive advantages through the combination of postural control and isolated joint attack. The top player maintains superior leverage by controlling the opponent's leg across their body while using their bodyweight and arm configuration to create rotational pressure on the ankle joint. This position is frequently entered from various ashi garami variations, saddle positions, or during leg entanglement transitions when the opponent's foot becomes exposed. Success in this position depends on maintaining proper distance management to prevent the opponent from sitting up while simultaneously securing the mechanical advantage necessary for the toe hold finish. The position exemplifies modern leg lock methodology where control precedes submission, emphasizing positional dominance before attempting the finish.
 
+**Other side**: [[Positions/Toe Hold Control/Bottom|Toe Hold Control from the bottom]] · **Both sides**: [[Positions/Toe Hold Control|Toe Hold Control]]
+
 </section>
 
 
@@ -221,7 +223,7 @@ Toe Hold Control Top is an advanced leg entanglement position where the top prac
 <p class="section-subtitle">What should you do from Toe Hold Control (Top)?</p>
 
 **If opponent maintains flat posture and cannot sit up:**
-- Execute **[[Submissions/Toe Hold/Attacker|Toe Hold]]** → [[game-over]] (Probability: 75%)
+- Execute **[[Submissions/Toe Hold|Toe Hold]]** → [[game-over]] (Probability: 75%)
 - Execute **[[Transitions/Outside Ashi Entry/Attacker|Outside Ashi Entry]]** → [[Positions/Ashi Garami/Outside Ashi-Garami]] (Probability: 65%)
 
 
@@ -236,7 +238,7 @@ Toe Hold Control Top is an advanced leg entanglement position where the top prac
 
 **If opponent rotates knee outward and attempts to clear entanglement:**
 - Execute **[[Transitions/Outside Ashi Entry/Attacker|Outside Ashi Entry]]** → [[Positions/Ashi Garami/Outside Ashi-Garami]] (Probability: 70%)
-- Execute **[[Submissions/Toe Hold/Attacker|Toe Hold]]** → [[game-over]] (Probability: 55%)
+- Execute **[[Submissions/Toe Hold|Toe Hold]]** → [[game-over]] (Probability: 55%)
 
 
 
@@ -342,7 +344,7 @@ Partner in bottom position performs specific escape attempts including hip escap
 
 ## Related Positions and Techniques
 
-- **[[Toe Hold Control Bottom]]** - Sibling variant representing defensive perspective of same position
+- **Toe Hold Control Bottom** - Sibling variant representing defensive perspective of same position
 - **[[Submissions/Toe Hold]]** - Primary submission finish from this position
 - **[[Positions/Ashi Garami/Outside Ashi-Garami]]** - Common transition target when opponent rotates knee outward
 - **[[Positions/Ashi Garami/Inside Ashi-Garami]]** - Alternative ashi position accessed through knee line rotation

@@ -192,6 +192,8 @@ The strategic challenge of Z-Guard Top lies in overcoming the bottom player's su
 
 From a competitive perspective, mastering Z-Guard Top passing is essential for any serious practitioner, as this defensive structure has become ubiquitous in modern BJJ across all belt levels and competition formats. The position serves as a critical testing ground for passing principles including pressure application, base maintenance, and reaction-based technique chaining. Understanding how to efficiently pass Z-Guard separates competent grapplers from elite competitors, as the position requires technical sophistication rather than relying solely on physical attributes. For the top player, Z-Guard represents both challenge and opportunity - while the defensive frames create significant obstacles, successful passes from this position often lead directly to dominant control positions with excellent submission opportunities.
 
+**Other side**: [[Positions/Z-Guard/Bottom|Z-Guard from the bottom]] · **Both sides**: [[Positions/Z-Guard|Z-Guard]]
+
 </section>
 
 
@@ -388,7 +390,7 @@ Positional sparring starting from Z-Guard with emphasis on grip fighting. Top pl
 
 ## Related Positions and Techniques
 
-- **[[Z-Guard Bottom]]** - Opposite perspective - defensive position
+- **Z-Guard Bottom** - Opposite perspective - defensive position
 - **[[Positions/Half Guard/Knee Shield Half Guard]]** - Related position with similar mechanics
 - **[[Positions/Half Guard]]** - Parent position without knee shield frame
 - **[[Positions/Side Control]]** - Primary passing destination

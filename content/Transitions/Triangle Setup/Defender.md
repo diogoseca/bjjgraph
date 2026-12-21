@@ -209,6 +209,8 @@ Experienced defenders recognize that the triangle setup creates a decision tree 
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Triangle Setup/Attacker|Triangle Setup as the attacker]] · **Both sides**: [[Transitions/Triangle Setup|Triangle Setup]]
+
 </section>
 
 

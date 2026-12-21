@@ -228,6 +228,8 @@ The Tarikoplata is an advanced shoulder lock submission that combines the mechan
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Tarikoplata/from Closed Guard/Defender|Tarikoplata from Closed Guard as the defender]] · **Both sides**: [[Submissions/Tarikoplata/from Closed Guard|Tarikoplata from Closed Guard]]
+
 </section>
 
 

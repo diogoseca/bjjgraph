@@ -186,6 +186,8 @@ The attacker executing the Saddle Fallback to Inside Ashi is making a calculated
 
 **From Position**: [[Positions/Ashi Garami/Saddle]] (Top)
 
+**Other side**: [[Transitions/Saddle Fallback to Inside Ashi/Defender|Saddle Fallback to Inside Ashi as the defender]] · **Both sides**: [[Transitions/Saddle Fallback to Inside Ashi|Saddle Fallback to Inside Ashi]]
+
 </section>
 
 

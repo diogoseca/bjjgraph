@@ -233,6 +233,8 @@ The sprawl is the fundamental defensive response to takedown attempts in Brazili
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Sprawl Defense/Defender|Sprawl Defense as the defender]] · **Both sides**: [[Transitions/Sprawl Defense|Sprawl Defense]]
+
 </section>
 
 

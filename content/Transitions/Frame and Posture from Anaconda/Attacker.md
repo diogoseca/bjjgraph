@@ -186,6 +186,8 @@ Executing the Frame and Posture escape demands immediate structural framing agai
 
 **From Position**: [[Positions/Anaconda Control]] (Bottom)
 
+**Other side**: [[Transitions/Frame and Posture from Anaconda/Defender|Frame and Posture from Anaconda as the defender]] · **Both sides**: [[Transitions/Frame and Posture from Anaconda|Frame and Posture from Anaconda]]
+
 </section>
 
 

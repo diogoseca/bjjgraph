@@ -215,6 +215,8 @@ This technique has become increasingly important in high-level competition as le
 
 **From Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
+**Other side**: [[Transitions/Back Take from 50-50/Defender|Back Take from 50-50 as the defender]] · **Both sides**: [[Transitions/Back Take from 50-50|Back Take from 50-50]]
+
 </section>
 
 

@@ -152,6 +152,8 @@ If the spin is already underway, your goal shifts to denying the leg fold and pr
 
 **Opponent's Starting Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Single Leg X-Guard to Inside Sankaku/Attacker|Single Leg X-Guard to Inside Sankaku as the attacker]] · **Both sides**: [[Transitions/Single Leg X-Guard to Inside Sankaku|Single Leg X-Guard to Inside Sankaku]]
+
 </section>
 
 

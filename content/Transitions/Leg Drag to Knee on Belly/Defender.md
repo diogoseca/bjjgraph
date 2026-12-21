@@ -164,6 +164,8 @@ From a strategic standpoint, your defensive options scale with how early you rec
 
 **Opponent's Starting Position**: [[Positions/Leg Drag Control]] (Top)
 
+**Other side**: [[Transitions/Leg Drag to Knee on Belly/Attacker|Leg Drag to Knee on Belly as the attacker]] · **Both sides**: [[Transitions/Leg Drag to Knee on Belly|Leg Drag to Knee on Belly]]
+
 </section>
 
 

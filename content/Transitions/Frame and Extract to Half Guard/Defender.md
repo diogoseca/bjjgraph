@@ -154,6 +154,8 @@ As the Inside Sankaku top player, your opponent's Frame and Extract to Half Guar
 
 **Opponent's Starting Position**: [[Positions/Inside Sankaku]] (Bottom)
 
+**Other side**: [[Transitions/Frame and Extract to Half Guard/Attacker|Frame and Extract to Half Guard as the attacker]] · **Both sides**: [[Transitions/Frame and Extract to Half Guard|Frame and Extract to Half Guard]]
+
 </section>
 
 

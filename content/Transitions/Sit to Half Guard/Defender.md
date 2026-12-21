@@ -164,6 +164,8 @@ Successful defense requires reading the bottom player's body language and immedi
 
 **Opponent's Starting Position**: [[Positions/Buggy Choke]] (Bottom)
 
+**Other side**: [[Transitions/Sit to Half Guard/Attacker|Sit to Half Guard as the attacker]] · **Both sides**: [[Transitions/Sit to Half Guard|Sit to Half Guard]]
+
 </section>
 
 

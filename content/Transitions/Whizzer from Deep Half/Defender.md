@@ -160,6 +160,8 @@ As the defender against the whizzer from deep half guard, you are the bottom pla
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Deep Half Guard]] (Top)
 
+**Other side**: [[Transitions/Whizzer from Deep Half/Attacker|Whizzer from Deep Half as the attacker]] · **Both sides**: [[Transitions/Whizzer from Deep Half|Whizzer from Deep Half]]
+
 </section>
 
 

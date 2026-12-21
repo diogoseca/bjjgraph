@@ -153,6 +153,8 @@ Defending the Short Choke from Harness requires early recognition and systematic
 **Opponent's Starting Position**: [[Positions/Harness]] (Top)
 
 
+**Other side**: [[Submissions/Short Choke/from Harness/Attacker|Short Choke from Harness as the attacker]] · **Both sides**: [[Submissions/Short Choke/from Harness|Short Choke from Harness]]
+
 </section>
 
 

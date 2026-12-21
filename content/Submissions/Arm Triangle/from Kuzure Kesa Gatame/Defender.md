@@ -182,6 +182,8 @@ Defending the arm triangle from Kuzure Kesa Gatame requires recognizing the crit
 **Opponent's Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/Arm Triangle/from Kuzure Kesa Gatame/Attacker|Arm Triangle from Kuzure Kesa Gatame as the attacker]] · **Both sides**: [[Submissions/Arm Triangle/from Kuzure Kesa Gatame|Arm Triangle from Kuzure Kesa Gatame]]
+
 </section>
 
 

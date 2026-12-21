@@ -207,6 +207,8 @@ As the bottom player in half guard, preventing your opponent from flattening you
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Half Guard to Flattened Half Guard/Attacker|Half Guard to Flattened Half Guard as the attacker]] · **Both sides**: [[Transitions/Half Guard to Flattened Half Guard|Half Guard to Flattened Half Guard]]
+
 </section>
 
 

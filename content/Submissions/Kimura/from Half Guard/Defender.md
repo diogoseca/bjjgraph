@@ -200,6 +200,8 @@ Defending the **Kimura from Half Guard** requires early recognition, disciplined
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Kimura/from Half Guard/Attacker|Kimura from Half Guard as the attacker]] · **Both sides**: [[Submissions/Kimura/from Half Guard|Kimura from Half Guard]]
+
 </section>
 
 

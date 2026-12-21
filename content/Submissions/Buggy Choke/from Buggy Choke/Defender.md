@@ -168,6 +168,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 **Opponent's Starting Position**: [[Positions/Buggy Choke]] (Bottom)
 
 
+**Other side**: [[Submissions/Buggy Choke/from Buggy Choke/Attacker|Buggy Choke from Buggy Choke as the attacker]] · **Both sides**: [[Submissions/Buggy Choke/from Buggy Choke|Buggy Choke from Buggy Choke]]
+
 </section>
 
 

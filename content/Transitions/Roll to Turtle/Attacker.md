@@ -215,6 +215,8 @@ Timing is critical for this technique - the roll must be explosive enough to cre
 
 **From Position**: [[Positions/Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Roll to Turtle/Defender|Roll to Turtle as the defender]] · **Both sides**: [[Transitions/Roll to Turtle|Roll to Turtle]]
+
 </section>
 
 

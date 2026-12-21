@@ -184,6 +184,8 @@ Strategically, this technique should be deployed when you recognize squid guard 
 
 **From Position**: [[Positions/Lapel Guard]] (Top)
 
+**Other side**: [[Transitions/Pressure Pass Through Squid/Defender|Pressure Pass Through Squid as the defender]] · **Both sides**: [[Transitions/Pressure Pass Through Squid|Pressure Pass Through Squid]]
+
 </section>
 
 

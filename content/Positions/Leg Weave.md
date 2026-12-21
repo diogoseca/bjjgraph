@@ -145,7 +145,7 @@ Instructional sources: [Lachlan Giles — leg weave pass, no gi](https://www.you
 
 - **[[Transitions/Leg Weave Escape to Half Guard/Attacker|Leg Weave Escape to Half Guard]]** (60% of attempts)
 
-- **[[Positions/Dogfight Position/Attacker|Dogfight Position]]** (40% of attempts)
+- **[[Transitions/Dogfight Position/Attacker|Dogfight Position]]** (40% of attempts)
 
 - **[[Transitions/Sweep from Leg Weave/Attacker|Sweep from Leg Weave]]** (gi only)
 

@@ -218,6 +218,8 @@ Attacking the Americana from high mount gives you a structural advantage unmatch
 **From Position**: [[Positions/Mount/High Mount]] (Top)
 
 
+**Other side**: [[Submissions/Americana/from High Mount/Defender|Americana from High Mount as the defender]] · **Both sides**: [[Submissions/Americana/from High Mount|Americana from High Mount]]
+
 </section>
 
 

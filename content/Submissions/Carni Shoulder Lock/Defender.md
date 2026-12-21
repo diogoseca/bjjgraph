@@ -147,6 +147,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Carni]] (Bottom)
 
 
+**Other side**: [[Submissions/Carni Shoulder Lock/Attacker|Carni Shoulder Lock as the attacker]] · **Both sides**: [[Submissions/Carni Shoulder Lock|Carni Shoulder Lock]]
+
 </section>
 
 

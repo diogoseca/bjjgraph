@@ -192,6 +192,8 @@ Defending the Armbar from High Mount requires a layered approach that begins wit
 **Opponent's Starting Position**: [[Positions/Mount/High Mount]] (Top)
 
 
+**Other side**: [[Submissions/Armbar/from High Mount/Attacker|Armbar from High Mount as the attacker]] · **Both sides**: [[Submissions/Armbar/from High Mount|Armbar from High Mount]]
+
 </section>
 
 

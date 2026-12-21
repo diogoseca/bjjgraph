@@ -213,6 +213,8 @@ Executing the Overhook Control Sweep requires precise coordination between your 
 
 **From Position**: [[Positions/Overhook Control]] (Bottom)
 
+**Other side**: [[Transitions/Overhook Control Sweep/Defender|Overhook Control Sweep as the defender]] · **Both sides**: [[Transitions/Overhook Control Sweep|Overhook Control Sweep]]
+
 </section>
 
 

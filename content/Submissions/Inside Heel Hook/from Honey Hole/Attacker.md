@@ -218,6 +218,8 @@ Executing the Inside Heel Hook from Honey Hole requires systematic establishment
 **From Position**: [[Positions/Ashi Garami/Honey Hole]] (Top)
 
 
+**Other side**: [[Submissions/Inside Heel Hook/from Honey Hole/Defender|Inside Heel Hook from Honey Hole as the defender]] · **Both sides**: [[Submissions/Inside Heel Hook/from Honey Hole|Inside Heel Hook from Honey Hole]]
+
 </section>
 
 

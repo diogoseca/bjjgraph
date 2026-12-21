@@ -192,6 +192,8 @@ As the top player caught in deep half guard, the backstep offers a direct pathwa
 
 **From Position**: [[Positions/Half Guard/Deep Half Guard]] (Top)
 
+**Other side**: [[Transitions/Backstep from Deep Half/Defender|Backstep from Deep Half as the defender]] · **Both sides**: [[Transitions/Backstep from Deep Half|Backstep from Deep Half]]
+
 </section>
 
 

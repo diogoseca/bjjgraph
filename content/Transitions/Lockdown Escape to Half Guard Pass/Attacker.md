@@ -205,6 +205,8 @@ Strategically, this technique transforms a defensive predicament into offensive 
 
 **From Position**: [[Positions/Half Guard/Lockdown]] (Top)
 
+**Other side**: [[Transitions/Lockdown Escape to Half Guard Pass/Defender|Lockdown Escape to Half Guard Pass as the defender]] · **Both sides**: [[Transitions/Lockdown Escape to Half Guard Pass|Lockdown Escape to Half Guard Pass]]
+
 </section>
 
 

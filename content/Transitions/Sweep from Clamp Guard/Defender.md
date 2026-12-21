@@ -181,6 +181,8 @@ Defending the Sweep from Clamp Guard begins with recognizing that your compromis
 
 **Opponent's Starting Position**: [[Positions/Clamp Guard]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Clamp Guard/Attacker|Sweep from Clamp Guard as the attacker]] · **Both sides**: [[Transitions/Sweep from Clamp Guard|Sweep from Clamp Guard]]
+
 </section>
 
 

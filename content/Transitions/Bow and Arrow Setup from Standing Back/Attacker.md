@@ -213,6 +213,8 @@ The Bow and Arrow Setup from Standing Back Control represents an advanced gi-spe
 
 **From Position**: [[Positions/Back Control/Standing Back Control]] (Top)
 
+**Other side**: [[Transitions/Bow and Arrow Setup from Standing Back/Defender|Bow and Arrow Setup from Standing Back as the defender]] · **Both sides**: [[Transitions/Bow and Arrow Setup from Standing Back|Bow and Arrow Setup from Standing Back]]
+
 </section>
 
 

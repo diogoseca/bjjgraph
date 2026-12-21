@@ -208,6 +208,8 @@ Executing the guillotine choke from established guillotine control shifts the ch
 **From Position**: [[Positions/Guillotine Control]] (Top)
 
 
+**Other side**: [[Submissions/Guillotine Choke/from Guillotine Control/Defender|Guillotine Choke from Guillotine Control as the defender]] · **Both sides**: [[Submissions/Guillotine Choke/from Guillotine Control|Guillotine Choke from Guillotine Control]]
+
 </section>
 
 

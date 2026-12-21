@@ -175,6 +175,8 @@ Defending the Seat Belt Peel Escape means maintaining your seat belt grip integr
 
 **Opponent's Starting Position**: [[Positions/Back Control/Seat Belt Control Back]] (Bottom)
 
+**Other side**: [[Transitions/Seat Belt Peel Escape/Attacker|Seat Belt Peel Escape as the attacker]] · **Both sides**: [[Transitions/Seat Belt Peel Escape|Seat Belt Peel Escape]]
+
 </section>
 
 

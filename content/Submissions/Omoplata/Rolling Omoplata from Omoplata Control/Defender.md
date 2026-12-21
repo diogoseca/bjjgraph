@@ -202,6 +202,8 @@ Defending the Rolling Omoplata requires understanding that this submission devel
 **Opponent's Starting Position**: [[Positions/Omoplata Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Omoplata/Rolling Omoplata from Omoplata Control/Attacker|Rolling Omoplata from Omoplata Control as the attacker]] · **Both sides**: [[Submissions/Omoplata/Rolling Omoplata from Omoplata Control|Rolling Omoplata from Omoplata Control]]
+
 </section>
 
 

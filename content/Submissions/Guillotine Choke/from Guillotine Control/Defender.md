@@ -194,6 +194,8 @@ The most critical defensive principle is that prevention is vastly easier than e
 **Opponent's Starting Position**: [[Positions/Guillotine Control]] (Top)
 
 
+**Other side**: [[Submissions/Guillotine Choke/from Guillotine Control/Attacker|Guillotine Choke from Guillotine Control as the attacker]] · **Both sides**: [[Submissions/Guillotine Choke/from Guillotine Control|Guillotine Choke from Guillotine Control]]
+
 </section>
 
 

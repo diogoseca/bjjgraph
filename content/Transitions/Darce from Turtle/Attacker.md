@@ -201,6 +201,8 @@ The Darce choke from turtle position is one of the most high-percentage submissi
 
 **From Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Darce from Turtle/Defender|Darce from Turtle as the defender]] · **Both sides**: [[Transitions/Darce from Turtle|Darce from Turtle]]
+
 </section>
 
 

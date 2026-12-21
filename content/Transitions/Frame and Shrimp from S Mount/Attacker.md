@@ -192,6 +192,8 @@ Executing the Frame and Shrimp from S Mount requires combining disciplined arm p
 
 **From Position**: [[Positions/Mount/S Mount]] (Bottom)
 
+**Other side**: [[Transitions/Frame and Shrimp from S Mount/Defender|Frame and Shrimp from S Mount as the defender]] · **Both sides**: [[Transitions/Frame and Shrimp from S Mount|Frame and Shrimp from S Mount]]
+
 </section>
 
 

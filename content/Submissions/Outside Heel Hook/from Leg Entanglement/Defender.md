@@ -190,6 +190,8 @@ Defending against the outside heel hook from leg entanglement demands early reco
 **Opponent's Starting Position**: [[Positions/Leg Entanglement]] (Top)
 
 
+**Other side**: [[Submissions/Outside Heel Hook/from Leg Entanglement/Attacker|Outside Heel Hook from Leg Entanglement as the attacker]] · **Both sides**: [[Submissions/Outside Heel Hook/from Leg Entanglement|Outside Heel Hook from Leg Entanglement]]
+
 </section>
 
 

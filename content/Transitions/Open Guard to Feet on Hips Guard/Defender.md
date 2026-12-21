@@ -181,6 +181,8 @@ As the defender (top player), your objective is to prevent the bottom player fro
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Open Guard to Feet on Hips Guard/Attacker|Open Guard to Feet on Hips Guard as the attacker]] · **Both sides**: [[Transitions/Open Guard to Feet on Hips Guard|Open Guard to Feet on Hips Guard]]
+
 </section>
 
 

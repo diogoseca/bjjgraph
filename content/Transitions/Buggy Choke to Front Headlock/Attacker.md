@@ -219,6 +219,8 @@ Protect the neck until the Buggy loop is open; rising into a new headlock is con
 
 **From Position**: [[Positions/Buggy Choke]] (Top)
 
+**Other side**: [[Transitions/Buggy Choke to Front Headlock/Defender|Buggy Choke to Front Headlock as the defender]] · **Both sides**: [[Transitions/Buggy Choke to Front Headlock|Buggy Choke to Front Headlock]]
+
 </section>
 
 

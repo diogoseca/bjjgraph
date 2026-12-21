@@ -213,6 +213,8 @@ The entry demands precise coordination between hip elevation, grip transfer, and
 
 **From Position**: [[Positions/X-Guard/Reverse X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Reverse X to Ashi Garami Entry/Defender|Reverse X to Ashi Garami Entry as the defender]] · **Both sides**: [[Transitions/Reverse X to Ashi Garami Entry|Reverse X to Ashi Garami Entry]]
+
 </section>
 
 

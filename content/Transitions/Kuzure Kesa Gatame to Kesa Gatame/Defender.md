@@ -152,6 +152,8 @@ Defending the Kuzure Kesa Gatame to Kesa Gatame transition requires recognizing 
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
+**Other side**: [[Transitions/Kuzure Kesa Gatame to Kesa Gatame/Attacker|Kuzure Kesa Gatame to Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Kuzure Kesa Gatame to Kesa Gatame|Kuzure Kesa Gatame to Kesa Gatame]]
+
 </section>
 
 

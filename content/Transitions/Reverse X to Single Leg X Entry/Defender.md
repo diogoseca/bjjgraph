@@ -160,6 +160,8 @@ Defending against the Reverse X to Single Leg X Entry requires understanding the
 
 **Opponent's Starting Position**: [[Positions/X-Guard/Reverse X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Reverse X to Single Leg X Entry/Attacker|Reverse X to Single Leg X Entry as the attacker]] · **Both sides**: [[Transitions/Reverse X to Single Leg X Entry|Reverse X to Single Leg X Entry]]
+
 </section>
 
 

@@ -207,6 +207,8 @@ As the attacker executing the Suplex from Rear Clinch, your objective is to conv
 
 **From Position**: [[Positions/Standing Rear Clinch]] (Top)
 
+**Other side**: [[Transitions/Suplex from Rear Clinch/Defender|Suplex from Rear Clinch as the defender]] · **Both sides**: [[Transitions/Suplex from Rear Clinch|Suplex from Rear Clinch]]
+
 </section>
 
 

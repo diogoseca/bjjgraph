@@ -185,6 +185,8 @@ Defending Kosoto Gari requires a combination of early recognition, proper weight
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Kosoto Gari/Attacker|Kosoto Gari as the attacker]] · **Both sides**: [[Transitions/Kosoto Gari|Kosoto Gari]]
+
 </section>
 
 

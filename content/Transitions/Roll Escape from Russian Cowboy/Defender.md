@@ -146,6 +146,8 @@ Defending against the Roll Escape from Russian Cowboy requires the top player to
 
 **Opponent's Starting Position**: [[Positions/Russian Cowboy]] (Bottom)
 
+**Other side**: [[Transitions/Roll Escape from Russian Cowboy/Attacker|Roll Escape from Russian Cowboy as the attacker]] · **Both sides**: [[Transitions/Roll Escape from Russian Cowboy|Roll Escape from Russian Cowboy]]
+
 </section>
 
 

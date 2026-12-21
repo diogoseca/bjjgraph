@@ -160,6 +160,8 @@ When your arm is trapped in a clamp guard, the armbar is the primary threat you 
 
 **Opponent's Starting Position**: [[Positions/Clamp Guard]] (Bottom)
 
+**Other side**: [[Transitions/Armbar from Clamp Guard/Attacker|Armbar from Clamp Guard as the attacker]] · **Both sides**: [[Transitions/Armbar from Clamp Guard|Armbar from Clamp Guard]]
+
 </section>
 
 

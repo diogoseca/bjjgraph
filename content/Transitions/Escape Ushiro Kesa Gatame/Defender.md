@@ -152,6 +152,8 @@ Defending against the hip escape from Ushiro Kesa Gatame requires the top player
 
 **Opponent's Starting Position**: [[Positions/Side Control/Ushiro Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Escape Ushiro Kesa Gatame/Attacker|Escape Ushiro Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Escape Ushiro Kesa Gatame|Escape Ushiro Kesa Gatame]]
+
 </section>
 
 

@@ -230,6 +230,8 @@ Attacking the Kimura from Butterfly Guard requires coordinating upper body grip 
 **From Position**: [[Positions/Butterfly Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Kimura/from Butterfly Guard/Defender|Kimura from Butterfly Guard as the defender]] · **Both sides**: [[Submissions/Kimura/from Butterfly Guard|Kimura from Butterfly Guard]]
+
 </section>
 
 

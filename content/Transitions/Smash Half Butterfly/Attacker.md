@@ -207,6 +207,8 @@ As the attacker executing the Smash Half Butterfly, your objective is to use hea
 
 **From Position**: [[Positions/Butterfly Guard/Half Butterfly]] (Top)
 
+**Other side**: [[Transitions/Smash Half Butterfly/Defender|Smash Half Butterfly as the defender]] · **Both sides**: [[Transitions/Smash Half Butterfly|Smash Half Butterfly]]
+
 </section>
 
 

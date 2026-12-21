@@ -199,6 +199,8 @@ Make the early escape during the release of the shoulder clamp, before the shin 
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Carni]] (Bottom)
 
+**Other side**: [[Transitions/Carni to Gogoplata Setup/Attacker|Carni to Gogoplata Setup as the attacker]] · **Both sides**: [[Transitions/Carni to Gogoplata Setup|Carni to Gogoplata Setup]]
+
 </section>
 
 

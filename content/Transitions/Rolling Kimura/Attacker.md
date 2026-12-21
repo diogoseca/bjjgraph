@@ -207,6 +207,8 @@ The Rolling Kimura from Kimura Trap bottom converts the figure-four grip into a 
 
 **From Position**: [[Positions/Kimura Trap]] (Bottom)
 
+**Other side**: [[Transitions/Rolling Kimura/Defender|Rolling Kimura as the defender]] · **Both sides**: [[Transitions/Rolling Kimura|Rolling Kimura]]
+
 </section>
 
 

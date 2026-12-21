@@ -221,6 +221,8 @@ Strategically, the arm drag escape is most effective when your opponent commits 
 
 **From Position**: [[Positions/Front Headlock]] (Bottom)
 
+**Other side**: [[Transitions/Arm Drag Escape/Defender|Arm Drag Escape as the defender]] · **Both sides**: [[Transitions/Arm Drag Escape|Arm Drag Escape]]
+
 </section>
 
 

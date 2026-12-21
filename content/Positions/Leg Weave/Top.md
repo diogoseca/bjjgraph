@@ -166,6 +166,8 @@ Move the hips and feet without collapsing all weight over the woven arm. Remove 
 
 The weaving limb is the passer's arm. The passer still moves the feet and hips to clear the guard, but threading a shin through the legs is not the defining weave in this instruction. Apply gradual body pressure and move the hip with the leg. Avoid forcing a planted knee sideways or leaving the weaving arm extended under a sudden kimura counter.
 
+**Other side**: [[Positions/Leg Weave/Bottom|Leg Weave from the bottom]] · **Both sides**: [[Positions/Leg Weave|Leg Weave]]
+
 </section>
 
 

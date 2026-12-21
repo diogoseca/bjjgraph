@@ -184,6 +184,8 @@ The strategic value lies in maintaining offensive pressure throughout the transi
 
 **From Position**: [[Positions/Leg Drag Control]] (Top)
 
+**Other side**: [[Transitions/Leg Drag to Technical Mount/Defender|Leg Drag to Technical Mount as the defender]] · **Both sides**: [[Transitions/Leg Drag to Technical Mount|Leg Drag to Technical Mount]]
+
 </section>
 
 

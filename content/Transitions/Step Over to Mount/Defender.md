@@ -164,6 +164,8 @@ From a systems perspective, your defense against the step over should integrate 
 
 **Opponent's Starting Position**: [[Positions/Inverted Guard]] (Top)
 
+**Other side**: [[Transitions/Step Over to Mount/Attacker|Step Over to Mount as the attacker]] · **Both sides**: [[Transitions/Step Over to Mount|Step Over to Mount]]
+
 </section>
 
 

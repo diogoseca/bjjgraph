@@ -146,6 +146,8 @@ As the top player maintaining Kesa Gatame when your opponent attempts the frame 
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Frame to Guard from Kesa Gatame/Attacker|Frame to Guard from Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Frame to Guard from Kesa Gatame|Frame to Guard from Kesa Gatame]]
+
 </section>
 
 

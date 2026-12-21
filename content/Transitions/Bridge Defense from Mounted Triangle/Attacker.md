@@ -192,6 +192,8 @@ The bridge defense from mounted triangle is executed by the bottom player trappe
 
 **From Position**: [[Positions/Mount/Mounted Triangle]] (Bottom)
 
+**Other side**: [[Transitions/Bridge Defense from Mounted Triangle/Defender|Bridge Defense from Mounted Triangle as the defender]] · **Both sides**: [[Transitions/Bridge Defense from Mounted Triangle|Bridge Defense from Mounted Triangle]]
+
 </section>
 
 

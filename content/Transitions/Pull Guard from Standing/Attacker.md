@@ -217,6 +217,8 @@ As the attacker executing the guard pull from standing, your objective is to use
 
 **From Position**: [[Positions/Standing Position]] (Bottom)
 
+**Other side**: [[Transitions/Pull Guard from Standing/Defender|Pull Guard from Standing as the defender]] · **Both sides**: [[Transitions/Pull Guard from Standing|Pull Guard from Standing]]
+
 </section>
 
 

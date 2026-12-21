@@ -209,6 +209,8 @@ The early escape restores the hand and elbow inside before the knee hug fixes th
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Crackhead Control]] (Bottom)
 
+**Other side**: [[Transitions/Crackhead Control to New York/Attacker|Crackhead Control to New York as the attacker]] · **Both sides**: [[Transitions/Crackhead Control to New York|Crackhead Control to New York]]
+
 </section>
 
 

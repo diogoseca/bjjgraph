@@ -213,6 +213,8 @@ Playing as the attacker in the Smash from Knee Shield, your objective is to syst
 
 **From Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Top)
 
+**Other side**: [[Transitions/Smash from Knee Shield/Defender|Smash from Knee Shield as the defender]] · **Both sides**: [[Transitions/Smash from Knee Shield|Smash from Knee Shield]]
+
 </section>
 
 

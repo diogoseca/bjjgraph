@@ -222,6 +222,8 @@ Attacking the kneebar from Single Leg X-Guard Top requires a fundamental shift i
 **From Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Top)
 
 
+**Other side**: [[Submissions/Kneebar/from Single Leg X-Guard/Defender|Kneebar from Single Leg X-Guard as the defender]] · **Both sides**: [[Submissions/Kneebar/from Single Leg X-Guard|Kneebar from Single Leg X-Guard]]
+
 </section>
 
 

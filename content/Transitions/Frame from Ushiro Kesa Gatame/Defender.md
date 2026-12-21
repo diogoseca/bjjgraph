@@ -146,6 +146,8 @@ Defending against the frame escape from Ushiro Kesa Gatame means maintaining you
 
 **Opponent's Starting Position**: [[Positions/Side Control/Ushiro Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Frame from Ushiro Kesa Gatame/Attacker|Frame from Ushiro Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Frame from Ushiro Kesa Gatame|Frame from Ushiro Kesa Gatame]]
+
 </section>
 
 

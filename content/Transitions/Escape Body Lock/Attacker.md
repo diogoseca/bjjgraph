@@ -217,6 +217,8 @@ As the attacker executing the Escape Body Lock, your objective is to break your 
 
 **From Position**: [[Positions/Body Lock]] (Bottom)
 
+**Other side**: [[Transitions/Escape Body Lock/Defender|Escape Body Lock as the defender]] · **Both sides**: [[Transitions/Escape Body Lock|Escape Body Lock]]
+
 </section>
 
 

@@ -162,6 +162,8 @@ The most effective defensive approach is proactive rather than reactive. Maintai
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] (Bottom)
 
+**Other side**: [[Transitions/Position reversal sweep to top/Attacker|Position reversal sweep to top as the attacker]] · **Both sides**: [[Transitions/Position reversal sweep to top|Position reversal sweep to top]]
+
 </section>
 
 

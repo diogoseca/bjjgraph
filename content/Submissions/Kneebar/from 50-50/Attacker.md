@@ -232,6 +232,8 @@ This submission represents a critical component of modern leg lock systems and i
 **From Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
 
+**Other side**: [[Submissions/Kneebar/from 50-50/Defender|Kneebar from 50-50 as the defender]] · **Both sides**: [[Submissions/Kneebar/from 50-50|Kneebar from 50-50]]
+
 </section>
 
 

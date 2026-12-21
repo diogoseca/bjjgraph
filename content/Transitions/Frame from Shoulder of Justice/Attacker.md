@@ -217,6 +217,8 @@ As the bottom player executing the Frame from Shoulder of Justice, your immediat
 
 **From Position**: [[Positions/Shoulder of Justice]] (Bottom)
 
+**Other side**: [[Transitions/Frame from Shoulder of Justice/Defender|Frame from Shoulder of Justice as the defender]] · **Both sides**: [[Transitions/Frame from Shoulder of Justice|Frame from Shoulder of Justice]]
+
 </section>
 
 

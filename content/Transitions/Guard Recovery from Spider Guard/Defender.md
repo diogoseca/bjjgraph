@@ -160,6 +160,8 @@ As the top player passing spider guard, the bottom player's attempt to close gua
 
 **Opponent's Starting Position**: [[Positions/Spider Guard]] (Bottom)
 
+**Other side**: [[Transitions/Guard Recovery from Spider Guard/Attacker|Guard Recovery from Spider Guard as the attacker]] · **Both sides**: [[Transitions/Guard Recovery from Spider Guard|Guard Recovery from Spider Guard]]
+
 </section>
 
 

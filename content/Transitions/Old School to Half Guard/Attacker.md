@@ -186,6 +186,8 @@ Executing the Old School to Half Guard transition requires precise sequencing to
 
 **From Position**: [[Positions/Half Guard/Old School]] (Bottom)
 
+**Other side**: [[Transitions/Old School to Half Guard/Defender|Old School to Half Guard as the defender]] · **Both sides**: [[Transitions/Old School to Half Guard|Old School to Half Guard]]
+
 </section>
 
 

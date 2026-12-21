@@ -207,6 +207,8 @@ As the attacker (bottom guard player), your objective is to capture one of the o
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Closed Guard to Overhook Guard/Defender|Closed Guard to Overhook Guard as the defender]] · **Both sides**: [[Transitions/Closed Guard to Overhook Guard|Closed Guard to Overhook Guard]]
+
 </section>
 
 

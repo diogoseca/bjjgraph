@@ -192,6 +192,8 @@ Defending the kneebar from toe hold control demands recognition of the transitio
 **Opponent's Starting Position**: [[Positions/Toe Hold Control]] (Top)
 
 
+**Other side**: [[Submissions/Kneebar/from Toe Hold Control/Attacker|Kneebar from Toe Hold Control as the attacker]] · **Both sides**: [[Submissions/Kneebar/from Toe Hold Control|Kneebar from Toe Hold Control]]
+
 </section>
 
 

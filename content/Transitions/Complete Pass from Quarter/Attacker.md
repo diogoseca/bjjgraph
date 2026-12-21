@@ -217,6 +217,8 @@ Completing the pass from quarter guard is the top player's highest-priority acti
 
 **From Position**: [[Positions/Quarter Guard]] (Top)
 
+**Other side**: [[Transitions/Complete Pass from Quarter/Defender|Complete Pass from Quarter as the defender]] · **Both sides**: [[Transitions/Complete Pass from Quarter|Complete Pass from Quarter]]
+
 </section>
 
 

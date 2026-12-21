@@ -238,6 +238,8 @@ The Breadcutter Choke from Side Control rewards methodical grip establishment an
 **From Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Breadcutter Choke/from Side Control/Defender|Breadcutter Choke from Side Control as the defender]] · **Both sides**: [[Submissions/Breadcutter Choke/from Side Control|Breadcutter Choke from Side Control]]
+
 </section>
 
 

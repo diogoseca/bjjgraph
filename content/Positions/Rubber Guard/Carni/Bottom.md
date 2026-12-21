@@ -172,6 +172,8 @@ Keep the captured arm connected so the opponent cannot freely roll or withdraw t
 
 The demonstration shows the configuration from Z guard through Jersey. The legs help anchor the upper body, but the submission target is the shoulder; a calf slicer, heel hook, or kneebar requires a separate lower-body capture. Shoulder pressure can arrive before a large movement is visible. Stop at control during drills, tap early, and never combine a fixed wrist with an explosive roll or a forced stack.
 
+**Other side**: [[Positions/Rubber Guard/Carni/Top|Carni from the top]] · **Both sides**: [[Positions/Rubber Guard/Carni|Carni]]
+
 </section>
 
 

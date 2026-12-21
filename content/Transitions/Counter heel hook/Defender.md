@@ -185,6 +185,8 @@ Strategically, the best defense against a counter heel hook begins before it hap
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] (Bottom)
 
+**Other side**: [[Transitions/Counter heel hook/Attacker|Counter heel hook as the attacker]] · **Both sides**: [[Transitions/Counter heel hook|Counter heel hook]]
+
 </section>
 
 

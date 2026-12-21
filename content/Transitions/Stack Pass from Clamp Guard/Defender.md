@@ -167,6 +167,8 @@ Defending the Stack Pass from Clamp Guard requires recognizing the opponent's fo
 
 **Opponent's Starting Position**: [[Positions/Clamp Guard]] (Top)
 
+**Other side**: [[Transitions/Stack Pass from Clamp Guard/Attacker|Stack Pass from Clamp Guard as the attacker]] · **Both sides**: [[Transitions/Stack Pass from Clamp Guard|Stack Pass from Clamp Guard]]
+
 </section>
 
 

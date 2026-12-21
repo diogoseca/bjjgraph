@@ -163,6 +163,8 @@ description: "Master Williams Guard Top defense and passing strategies. Learn to
 
 Williams Guard Top represents the challenging defensive and passing position faced when an opponent secures Williams Guard Bottom control with a shoulder lock threat on your arm. This position requires technical understanding of shoulder lock defense mechanics combined with systematic guard passing principles. The top practitioner must simultaneously defend the shoulder lock submission threat while working to extract their trapped arm and establish guard passing control. Success in this position demands patience, proper defensive posture, and recognition of the opponent's transition triggers. Williams Guard Top exemplifies modern guard passing challenges where submission threats and positional control are integrated, requiring the passer to address multiple layers of offense while advancing their passing game. Understanding the mechanical relationship between shoulder lock defense and guard passing is essential for navigating this position effectively and preventing the bottom player from transitioning to more dominant attacking positions. The fundamental challenge lies in the mechanical hierarchy of defensive priorities—submission defense must take absolute precedence over passing advancement, as attempting to pass while your arm remains compromised virtually guarantees either submission or sweep. Systematic arm extraction combined with proper base maintenance and transition recognition transforms this challenging position into a manageable defensive problem with clear pathways to guard passing success.
 
+**Other side**: [[Positions/Williams Guard/Bottom|Williams Guard from the bottom]] · **Both sides**: [[Positions/Williams Guard|Williams Guard]]
+
 </section>
 
 

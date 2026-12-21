@@ -187,6 +187,8 @@ Defending the leg drag pass requires early recognition and immediate action beca
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Top)
 
+**Other side**: [[Transitions/Leg Drag Pass/Attacker|Leg Drag Pass as the attacker]] · **Both sides**: [[Transitions/Leg Drag Pass|Leg Drag Pass]]
+
 </section>
 
 

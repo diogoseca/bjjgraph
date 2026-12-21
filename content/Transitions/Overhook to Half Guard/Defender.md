@@ -160,6 +160,8 @@ As the top player defending against the Overhook to Half Guard transition, your 
 
 **Opponent's Starting Position**: [[Positions/Overhook Control]] (Bottom)
 
+**Other side**: [[Transitions/Overhook to Half Guard/Attacker|Overhook to Half Guard as the attacker]] · **Both sides**: [[Transitions/Overhook to Half Guard|Overhook to Half Guard]]
+
 </section>
 
 

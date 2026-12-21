@@ -207,6 +207,8 @@ The Whizzer is a fundamental overhook control position that serves as both a pow
 
 **From Position**: [[Positions/Overhook Control]] (Top)
 
+**Other side**: [[Transitions/Whizzer/Defender|Whizzer as the defender]] · **Both sides**: [[Transitions/Whizzer|Whizzer]]
+
 </section>
 
 

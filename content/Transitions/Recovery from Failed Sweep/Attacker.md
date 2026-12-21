@@ -207,6 +207,8 @@ As the attacker in the scramble from failed sweep, you are the guard player who 
 
 **From Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Recovery from Failed Sweep/Defender|Recovery from Failed Sweep as the defender]] · **Both sides**: [[Transitions/Recovery from Failed Sweep|Recovery from Failed Sweep]]
+
 </section>
 
 

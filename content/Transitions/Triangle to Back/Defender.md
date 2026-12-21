@@ -162,6 +162,8 @@ The defensive strategy centers on preventing the opponent from completing all th
 
 **Opponent's Starting Position**: [[Positions/Triangle Control]] (Bottom)
 
+**Other side**: [[Transitions/Triangle to Back/Attacker|Triangle to Back as the attacker]] · **Both sides**: [[Transitions/Triangle to Back|Triangle to Back]]
+
 </section>
 
 

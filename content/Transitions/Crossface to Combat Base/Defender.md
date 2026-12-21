@@ -164,6 +164,8 @@ The most favorable defensive outcome is maintaining half guard with improved pos
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Crossface to Combat Base/Attacker|Crossface to Combat Base as the attacker]] · **Both sides**: [[Transitions/Crossface to Combat Base|Crossface to Combat Base]]
+
 </section>
 
 

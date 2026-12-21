@@ -207,6 +207,8 @@ As the attacker executing the Rear Triangle to Armbar transition, your objective
 
 **From Position**: [[Positions/Triangle Control/Rear Triangle]] (Top)
 
+**Other side**: [[Transitions/Rear Triangle to Armbar/Defender|Rear Triangle to Armbar as the defender]] · **Both sides**: [[Transitions/Rear Triangle to Armbar|Rear Triangle to Armbar]]
+
 </section>
 
 

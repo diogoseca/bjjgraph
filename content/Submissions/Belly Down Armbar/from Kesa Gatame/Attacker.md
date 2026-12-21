@@ -218,6 +218,8 @@ Attacking with the belly down armbar from Kesa Gatame requires precise sequencin
 **From Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from Kesa Gatame/Defender|Belly Down Armbar from Kesa Gatame as the defender]] · **Both sides**: [[Submissions/Belly Down Armbar/from Kesa Gatame|Belly Down Armbar from Kesa Gatame]]
+
 </section>
 
 

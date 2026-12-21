@@ -144,6 +144,8 @@ Defending the Transition to 3-4 Mount requires recognizing the setup cues before
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
 
+**Other side**: [[Transitions/Mount to 3-4 Mount/Attacker|Mount to 3-4 Mount as the attacker]] · **Both sides**: [[Transitions/Mount to 3-4 Mount|Mount to 3-4 Mount]]
+
 </section>
 
 

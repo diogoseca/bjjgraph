@@ -172,6 +172,8 @@ You begin on top against established Demi Guard. Keep balance while removing the
 
 **From Position**: [[Positions/Demi Guard]] (Top)
 
+**Other side**: [[Transitions/Pass from Demi Guard/Defender|Pass from Demi Guard as the defender]] · **Both sides**: [[Transitions/Pass from Demi Guard|Pass from Demi Guard]]
+
 </section>
 
 

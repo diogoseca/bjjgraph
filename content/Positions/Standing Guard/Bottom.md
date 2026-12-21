@@ -176,6 +176,8 @@ The position is particularly critical in competition scenarios where understandi
 
 Modern guard players use Standing Guard Bottom as a tactical platform for entering their preferred guard systems with favorable grip configurations and positioning. Rather than viewing it as purely defensive, advanced practitioners treat this position as an offensive launching point where they control the pace, dictate engagement terms, and transition to ground fighting only when circumstances favor their game. The position demands both technical precision and strategic thinking about match flow and positional hierarchy.
 
+**Other side**: [[Positions/Standing Guard/Top|Standing Guard from the top]] · **Both sides**: [[Positions/Standing Guard|Standing Guard]]
+
 </section>
 
 
@@ -252,27 +254,27 @@ Modern guard players use Standing Guard Bottom as a tactical platform for enteri
 <p class="section-subtitle">What should you do from Standing Guard (Bottom)?</p>
 
 **If opponent drives forward aggressively trying to close distance:**
-- Execute **[[Pull guard/Attacker|Pull guard]]** → [[Positions/Closed Guard]] (Probability: 65%)
+- Execute **Pull guard** → [[Positions/Closed Guard]] (Probability: 65%)
 - Execute **[[Transitions/Sitting Guard Pull/Attacker|Sitting Guard Pull]]** → [[Positions/Seated Guard]] (Probability: 55%)
-- Execute **[[Circular footwork retreat/Attacker|Circular footwork retreat]]** → [[Positions/Standing Guard]] (Probability: 70%)
+- Execute **Circular footwork retreat** → [[Positions/Standing Guard]] (Probability: 70%)
 
 
 **If opponent establishes collar and sleeve grips in gi:**
 - Execute **[[Transitions/Grip Break/Attacker|Grip Break]]** → [[Positions/Standing Guard]] (Probability: 60%)
 - Execute **[[Transitions/Collar Drag/Attacker|Collar Drag]]** → [[Positions/Back Control]] (Probability: 45%)
-- Execute **[[Pull guard/Attacker|Pull guard]]** → [[Positions/Closed Guard]] (Probability: 70%)
+- Execute **Pull guard** → [[Positions/Closed Guard]] (Probability: 70%)
 
 
 **If opponent shoots for single or double leg takedown:**
 - Execute **[[Transitions/Sprawl Defense/Attacker|Sprawl Defense]]** → [[Positions/Front Headlock]] (Probability: 55%)
 - Execute **[[Transitions/Guillotine Setup/Attacker|Guillotine Setup]]** → [[Positions/Guillotine Control]] (Probability: 40%)
-- Execute **[[Wizzer defense/Attacker|Wizzer defense]]** → [[Positions/Standing Guard]] (Probability: 50%)
+- Execute **Wizzer defense** → [[Positions/Standing Guard]] (Probability: 50%)
 
 
 **If opponent attempts snap-down or front headlock control:**
-- Execute **[[Posture Up/Attacker|Posture Up]]** → [[Positions/Standing Guard]] (Probability: 65%)
+- Execute **Posture Up** → [[Positions/Standing Guard]] (Probability: 65%)
 - Execute **[[Transitions/Arm Drag to Back/Attacker|Arm Drag to Back]]** → [[Positions/Back Control]] (Probability: 45%)
-- Execute **[[Pull guard/Attacker|Pull guard]]** → [[Positions/Closed Guard]] (Probability: 60%)
+- Execute **Pull guard** → [[Positions/Closed Guard]] (Probability: 60%)
 
 
 **If opponent is passive or maintaining distance defensively:**
@@ -402,7 +404,7 @@ Start standing with grips engaged. Bottom player must successfully pull guard to
 - **[[Positions/Combat Base]]** - Related standing defensive posture concept
 - **[[Positions/Butterfly Guard]]** - Common guard type accessed from sitting pull
 - **[[Positions/De La Riva Guard]]** - Advanced guard entry from standing
-- **[[Pull guard]]** - Primary transition technique from this position
+- **Pull guard** - Primary transition technique from this position
 - **[[Transitions/Sitting Guard Pull]]** - Essential transition to seated guard positions
 - **[[Positions/Front Headlock]]** - Position to achieve after successful snap-down
 

@@ -152,6 +152,8 @@ As the top player defending against the Rubber Guard to Closed Guard transition,
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard]] (Bottom)
 
+**Other side**: [[Transitions/Rubber Guard to Closed Guard/Attacker|Rubber Guard to Closed Guard as the attacker]] · **Both sides**: [[Transitions/Rubber Guard to Closed Guard|Rubber Guard to Closed Guard]]
+
 </section>
 
 

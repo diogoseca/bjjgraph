@@ -193,6 +193,8 @@ Successful defense depends on maintaining composure and avoiding the common pani
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
 
+**Other side**: [[Transitions/Anaconda Setup/Attacker|Anaconda Setup as the attacker]] · **Both sides**: [[Transitions/Anaconda Setup|Anaconda Setup]]
+
 </section>
 
 

@@ -217,6 +217,8 @@ Executing the Lasso Sweep requires understanding the precise mechanical interact
 
 **From Position**: [[Positions/Lasso Guard]] (Bottom)
 
+**Other side**: [[Transitions/Lasso Sweep/Defender|Lasso Sweep as the defender]] · **Both sides**: [[Transitions/Lasso Sweep|Lasso Sweep]]
+
 </section>
 
 

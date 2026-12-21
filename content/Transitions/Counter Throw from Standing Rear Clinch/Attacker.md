@@ -207,6 +207,8 @@ As the attacker executing the counter throw, you are the bottom player in the st
 
 **From Position**: [[Positions/Standing Rear Clinch]] (Bottom)
 
+**Other side**: [[Transitions/Counter Throw from Standing Rear Clinch/Defender|Counter Throw from Standing Rear Clinch as the defender]] · **Both sides**: [[Transitions/Counter Throw from Standing Rear Clinch|Counter Throw from Standing Rear Clinch]]
+
 </section>
 
 

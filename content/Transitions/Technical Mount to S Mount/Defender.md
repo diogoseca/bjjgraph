@@ -160,6 +160,8 @@ Defending the Technical Mount to S Mount transition requires recognizing the opp
 
 **Opponent's Starting Position**: [[Positions/Mount/Technical Mount]] (Top)
 
+**Other side**: [[Transitions/Technical Mount to S Mount/Attacker|Technical Mount to S Mount as the attacker]] · **Both sides**: [[Transitions/Technical Mount to S Mount|Technical Mount to S Mount]]
+
 </section>
 
 

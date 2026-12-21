@@ -164,6 +164,8 @@ Defensive success depends on reading the top player's weight distribution and ti
 
 **Opponent's Starting Position**: [[Positions/Ringworm Guard]] (Top)
 
+**Other side**: [[Transitions/Lapel Grip Break and Posture Recovery/Attacker|Lapel Grip Break and Posture Recovery as the attacker]] · **Both sides**: [[Transitions/Lapel Grip Break and Posture Recovery|Lapel Grip Break and Posture Recovery]]
+
 </section>
 
 

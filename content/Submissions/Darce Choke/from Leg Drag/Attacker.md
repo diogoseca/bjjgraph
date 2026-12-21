@@ -238,6 +238,8 @@ Attacking the Darce choke from leg drag control requires precise timing and unde
 **From Position**: [[Positions/Leg Drag Control]] (Top)
 
 
+**Other side**: [[Submissions/Darce Choke/from Leg Drag/Defender|Darce Choke from Leg Drag as the defender]] · **Both sides**: [[Submissions/Darce Choke/from Leg Drag|Darce Choke from Leg Drag]]
+
 </section>
 
 

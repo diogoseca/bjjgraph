@@ -184,6 +184,8 @@ Defending the Americana from Kuzure Kesa Gatame requires immediate recognition a
 **Opponent's Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/Americana/from Kuzure Kesa Gatame/Attacker|Americana from Kuzure Kesa Gatame as the attacker]] · **Both sides**: [[Submissions/Americana/from Kuzure Kesa Gatame|Americana from Kuzure Kesa Gatame]]
+
 </section>
 
 

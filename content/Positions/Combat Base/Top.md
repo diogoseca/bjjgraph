@@ -188,6 +188,8 @@ Combat Base represents the critical transition point between simply being inside
 
 Mastery of Combat Base is essential for all guard passing systems, as it forms the foundation from which techniques like the Toreando Pass, Knee Slice Pass, and Long Step Pass are initiated. The position emphasizes proper weight distribution through the posted knee and planted foot, active hand positioning to control the opponent's hips and legs, and dynamic posture that can shift between offensive pressure and defensive structure. Understanding Combat Base mechanics is crucial for developing a well-rounded top game and effective guard passing strategy.
 
+**Other side**: [[Positions/Combat Base/Bottom|Combat Base from the bottom]] · **Both sides**: [[Positions/Combat Base|Combat Base]]
+
 </section>
 
 

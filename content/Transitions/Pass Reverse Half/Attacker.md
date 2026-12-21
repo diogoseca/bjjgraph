@@ -213,6 +213,8 @@ As the attacker in Pass Reverse Half, your objective is to convert the angular a
 
 **From Position**: [[Positions/Half Guard/Reverse Half Guard]] (Top)
 
+**Other side**: [[Transitions/Pass Reverse Half/Defender|Pass Reverse Half as the defender]] · **Both sides**: [[Transitions/Pass Reverse Half|Pass Reverse Half]]
+
 </section>
 
 

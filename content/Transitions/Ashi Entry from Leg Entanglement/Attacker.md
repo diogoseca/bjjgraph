@@ -192,6 +192,8 @@ The attacker's objective in the Ashi Entry from Leg Entanglement is to convert a
 
 **From Position**: [[Positions/Leg Entanglement]] (Top)
 
+**Other side**: [[Transitions/Ashi Entry from Leg Entanglement/Defender|Ashi Entry from Leg Entanglement as the defender]] · **Both sides**: [[Transitions/Ashi Entry from Leg Entanglement|Ashi Entry from Leg Entanglement]]
+
 </section>
 
 

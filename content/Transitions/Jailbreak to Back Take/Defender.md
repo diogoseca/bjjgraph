@@ -164,6 +164,8 @@ Understanding the biomechanics of this attack reveals its defensive vulnerabilit
 
 **Opponent's Starting Position**: [[Positions/Jailbreak]] (Bottom)
 
+**Other side**: [[Transitions/Jailbreak to Back Take/Attacker|Jailbreak to Back Take as the attacker]] · **Both sides**: [[Transitions/Jailbreak to Back Take|Jailbreak to Back Take]]
+
 </section>
 
 

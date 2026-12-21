@@ -184,6 +184,8 @@ Once the leg is free, the window for re-drag is extremely small—typically unde
 
 **From Position**: [[Positions/Leg Drag Control]] (Bottom)
 
+**Other side**: [[Transitions/Leg Recovery to De La Riva/Defender|Leg Recovery to De La Riva as the defender]] · **Both sides**: [[Transitions/Leg Recovery to De La Riva|Leg Recovery to De La Riva]]
+
 </section>
 
 

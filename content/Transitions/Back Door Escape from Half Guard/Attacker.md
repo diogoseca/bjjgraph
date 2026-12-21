@@ -217,6 +217,8 @@ The Back Door Escape from Half Guard is executed by the bottom half guard player
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Back Door Escape from Half Guard/Defender|Back Door Escape from Half Guard as the defender]] · **Both sides**: [[Transitions/Back Door Escape from Half Guard|Back Door Escape from Half Guard]]
+
 </section>
 
 

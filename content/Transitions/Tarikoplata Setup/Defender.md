@@ -164,6 +164,8 @@ Successful defense demands choosing a direction of movement rather than remainin
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Meathook]] (Bottom)
 
+**Other side**: [[Transitions/Tarikoplata Setup/Attacker|Tarikoplata Setup as the attacker]] · **Both sides**: [[Transitions/Tarikoplata Setup|Tarikoplata Setup]]
+
 </section>
 
 

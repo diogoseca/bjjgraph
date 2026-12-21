@@ -208,6 +208,8 @@ Attacking with the North-South Choke from the standard North-South position leve
 **From Position**: [[Positions/North-South]] (Top)
 
 
+**Other side**: [[Submissions/North-South Choke/from North-South/Defender|North-South Choke from North-South as the defender]] · **Both sides**: [[Submissions/North-South Choke/from North-South|North-South Choke from North-South]]
+
 </section>
 
 

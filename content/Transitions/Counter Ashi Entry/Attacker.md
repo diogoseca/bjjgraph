@@ -190,6 +190,8 @@ Strategically, Counter Ashi Entry represents the counter-attacking philosophy wi
 
 **From Position**: [[Positions/Ashi Garami]] (Top)
 
+**Other side**: [[Transitions/Counter Ashi Entry/Defender|Counter Ashi Entry as the defender]] · **Both sides**: [[Transitions/Counter Ashi Entry|Counter Ashi Entry]]
+
 </section>
 
 

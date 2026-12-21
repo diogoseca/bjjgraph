@@ -205,6 +205,8 @@ Strategically, this technique transforms what many consider a neutral exchange (
 
 **From Position**: [[Positions/Leg Drag Control]] (Top)
 
+**Other side**: [[Transitions/Leg Drag to Darce Setup/Defender|Leg Drag to Darce Setup as the defender]] · **Both sides**: [[Transitions/Leg Drag to Darce Setup|Leg Drag to Darce Setup]]
+
 </section>
 
 

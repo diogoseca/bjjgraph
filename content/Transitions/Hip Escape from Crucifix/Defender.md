@@ -152,6 +152,8 @@ As the crucifix controller defending against the hip escape, your objective is t
 
 **Opponent's Starting Position**: [[Positions/Crucifix]] (Bottom)
 
+**Other side**: [[Transitions/Hip Escape from Crucifix/Attacker|Hip Escape from Crucifix as the attacker]] · **Both sides**: [[Transitions/Hip Escape from Crucifix|Hip Escape from Crucifix]]
+
 </section>
 
 

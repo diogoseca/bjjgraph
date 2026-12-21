@@ -196,6 +196,8 @@ In competition, this entry has become increasingly relevant as practitioners dev
 
 **From Position**: [[Positions/Back Control/Standing Back Control]] (Top)
 
+**Other side**: [[Transitions/Truck Position Entry/Defender|Truck Position Entry as the defender]] · **Both sides**: [[Transitions/Truck Position Entry|Truck Position Entry]]
+
 </section>
 
 

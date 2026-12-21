@@ -222,6 +222,8 @@ The Armbar from Back Control represents one of the most devastating finishing se
 **From Position**: [[Positions/Back Control]] (Top)
 
 
+**Other side**: [[Submissions/Armbar/from Back/Defender|Armbar from Back as the defender]] · **Both sides**: [[Submissions/Armbar/from Back|Armbar from Back]]
+
 </section>
 
 

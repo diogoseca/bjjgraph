@@ -183,6 +183,8 @@ The defender's strategic framework operates on a timeline: before the roll begin
 
 **Opponent's Starting Position**: [[Positions/Inverted Guard]] (Bottom)
 
+**Other side**: [[Transitions/Rolling Kneebar/Attacker|Rolling Kneebar as the attacker]] · **Both sides**: [[Transitions/Rolling Kneebar|Rolling Kneebar]]
+
 </section>
 
 

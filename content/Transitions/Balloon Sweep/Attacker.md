@@ -217,6 +217,8 @@ The Balloon Sweep is executed from closed guard bottom by combining an explosive
 
 **From Position**: [[Positions/Feet on Hips Guard]] (Bottom)
 
+**Other side**: [[Transitions/Balloon Sweep/Defender|Balloon Sweep as the defender]] · **Both sides**: [[Transitions/Balloon Sweep|Balloon Sweep]]
+
 </section>
 
 

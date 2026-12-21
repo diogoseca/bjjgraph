@@ -186,6 +186,8 @@ Passing Williams Guard from the top requires a disciplined two-phase approach th
 
 **From Position**: [[Positions/Williams Guard]] (Top)
 
+**Other side**: [[Transitions/Guard Pass from Williams Guard/Defender|Guard Pass from Williams Guard as the defender]] · **Both sides**: [[Transitions/Guard Pass from Williams Guard|Guard Pass from Williams Guard]]
+
 </section>
 
 

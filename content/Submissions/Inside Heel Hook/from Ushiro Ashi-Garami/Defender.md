@@ -182,6 +182,8 @@ Defending the inside heel hook from ushiro ashi-garami requires immediate recogn
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
 
+**Other side**: [[Submissions/Inside Heel Hook/from Ushiro Ashi-Garami/Attacker|Inside Heel Hook from Ushiro Ashi-Garami as the attacker]] · **Both sides**: [[Submissions/Inside Heel Hook/from Ushiro Ashi-Garami|Inside Heel Hook from Ushiro Ashi-Garami]]
+
 </section>
 
 

@@ -152,6 +152,8 @@ As the defender against the Escape Body Lock, your objective is to maintain your
 
 **Opponent's Starting Position**: [[Positions/Body Lock]] (Bottom)
 
+**Other side**: [[Transitions/Escape Body Lock/Attacker|Escape Body Lock as the attacker]] · **Both sides**: [[Transitions/Escape Body Lock|Escape Body Lock]]
+
 </section>
 
 

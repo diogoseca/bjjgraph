@@ -185,6 +185,8 @@ From a positional hierarchy perspective, the defender should prioritize keeping 
 
 **Opponent's Starting Position**: [[Positions/Mount/High Mount]] (Top)
 
+**Other side**: [[Transitions/Gift Wrap Transition/Attacker|Gift Wrap Transition as the attacker]] · **Both sides**: [[Transitions/Gift Wrap Transition|Gift Wrap Transition]]
+
 </section>
 
 

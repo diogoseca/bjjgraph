@@ -185,6 +185,8 @@ Advanced defenders treat the knee slice attempt as an offensive opportunity rath
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Slice from Half/Attacker|Knee Slice from Half as the attacker]] · **Both sides**: [[Transitions/Knee Slice from Half|Knee Slice from Half]]
+
 </section>
 
 

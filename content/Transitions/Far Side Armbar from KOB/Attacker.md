@@ -217,6 +217,8 @@ The far side armbar from knee on belly targets the opponent's arm furthest from 
 
 **From Position**: [[Positions/Knee on Belly]] (Top)
 
+**Other side**: [[Transitions/Far Side Armbar from KOB/Defender|Far Side Armbar from KOB as the defender]] · **Both sides**: [[Transitions/Far Side Armbar from KOB|Far Side Armbar from KOB]]
+
 </section>
 
 

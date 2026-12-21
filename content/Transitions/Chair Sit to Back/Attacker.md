@@ -213,6 +213,8 @@ The Chair Sit to Back Take is a systematic transition from attacking turtle posi
 
 **From Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Chair Sit to Back/Defender|Chair Sit to Back as the defender]] · **Both sides**: [[Transitions/Chair Sit to Back|Chair Sit to Back]]
+
 </section>
 
 

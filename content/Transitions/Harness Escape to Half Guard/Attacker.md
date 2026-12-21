@@ -213,6 +213,8 @@ Executing the Harness Escape to Half Guard requires a disciplined sequence that 
 
 **From Position**: [[Positions/Harness]] (Bottom)
 
+**Other side**: [[Transitions/Harness Escape to Half Guard/Defender|Harness Escape to Half Guard as the defender]] · **Both sides**: [[Transitions/Harness Escape to Half Guard|Harness Escape to Half Guard]]
+
 </section>
 
 

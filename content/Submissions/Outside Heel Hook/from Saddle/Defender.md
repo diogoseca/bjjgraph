@@ -192,6 +192,8 @@ Defending against the outside heel hook from the Saddle is one of the most deman
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Saddle]] (Top)
 
 
+**Other side**: [[Submissions/Outside Heel Hook/from Saddle/Attacker|Outside Heel Hook from Saddle as the attacker]] · **Both sides**: [[Submissions/Outside Heel Hook/from Saddle|Outside Heel Hook from Saddle]]
+
 </section>
 
 

@@ -207,6 +207,8 @@ The Overhook Guard Sweep is executed from closed guard bottom by leveraging a de
 
 **From Position**: [[Positions/Overhook Guard]] (Bottom)
 
+**Other side**: [[Transitions/Overhook Guard Sweep/Defender|Overhook Guard Sweep as the defender]] · **Both sides**: [[Transitions/Overhook Guard Sweep|Overhook Guard Sweep]]
+
 </section>
 
 

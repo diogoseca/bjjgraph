@@ -190,6 +190,8 @@ Defending against the Rear Naked Choke from Body Triangle is among the most dema
 **Opponent's Starting Position**: [[Positions/Back Control/Body Triangle]] (Top)
 
 
+**Other side**: [[Submissions/Rear Naked Choke/from Body Triangle/Attacker|Rear Naked Choke from Body Triangle as the attacker]] · **Both sides**: [[Submissions/Rear Naked Choke/from Body Triangle|Rear Naked Choke from Body Triangle]]
+
 </section>
 
 

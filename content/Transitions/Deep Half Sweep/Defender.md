@@ -173,6 +173,8 @@ As the defender against the Deep Half Sweep, you are the top player in deep half
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Deep Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Deep Half Sweep/Attacker|Deep Half Sweep as the attacker]] · **Both sides**: [[Transitions/Deep Half Sweep|Deep Half Sweep]]
+
 </section>
 
 

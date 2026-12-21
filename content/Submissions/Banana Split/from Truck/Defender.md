@@ -186,6 +186,8 @@ Defending the Banana Split from the truck requires early recognition and immedia
 **Opponent's Starting Position**: [[Positions/Twister Control/Truck]] (Top)
 
 
+**Other side**: [[Submissions/Banana Split/from Truck/Attacker|Banana Split from Truck as the attacker]] · **Both sides**: [[Submissions/Banana Split/from Truck|Banana Split from Truck]]
+
 </section>
 
 

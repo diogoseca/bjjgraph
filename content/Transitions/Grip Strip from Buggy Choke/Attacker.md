@@ -219,6 +219,8 @@ Protect the neck as the hand-to-leg connection opens, then use hip control and a
 
 **From Position**: [[Positions/Buggy Choke]] (Top)
 
+**Other side**: [[Transitions/Grip Strip from Buggy Choke/Defender|Grip Strip from Buggy Choke as the defender]] · **Both sides**: [[Transitions/Grip Strip from Buggy Choke|Grip Strip from Buggy Choke]]
+
 </section>
 
 

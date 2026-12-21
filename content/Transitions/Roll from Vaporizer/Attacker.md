@@ -186,6 +186,8 @@ As the attacker executing the Roll from Vaporizer, your objective is to transiti
 
 **From Position**: [[Positions/Vaporizer]] (Bottom)
 
+**Other side**: [[Transitions/Roll from Vaporizer/Defender|Roll from Vaporizer as the defender]] · **Both sides**: [[Transitions/Roll from Vaporizer|Roll from Vaporizer]]
+
 </section>
 
 

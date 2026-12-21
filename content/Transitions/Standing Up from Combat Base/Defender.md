@@ -160,6 +160,8 @@ As the defender against the stand-up from combat base, your objective is to prev
 
 **Opponent's Starting Position**: [[Positions/Combat Base]] (Top)
 
+**Other side**: [[Transitions/Standing Up from Combat Base/Attacker|Standing Up from Combat Base as the attacker]] · **Both sides**: [[Transitions/Standing Up from Combat Base|Standing Up from Combat Base]]
+
 </section>
 
 

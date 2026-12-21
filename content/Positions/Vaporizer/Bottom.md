@@ -188,6 +188,8 @@ The Vaporizer serves as a gateway position within the 10th Planet methodology, o
 
 The effectiveness of the Vaporizer lies in its ability to force reactions from opponents. By creating an uncomfortable position with the whip-up motion and lockdown pressure, defenders are compelled to make defensive choices that often expose them to further attacks. Whether transitioning to the Electric Chair, advancing to the Truck position, or sweeping to dominant positions, the Vaporizer exemplifies the systematic approach to position advancement that defines modern no-gi BJJ strategy.
 
+**Other side**: [[Positions/Vaporizer/Top|Vaporizer from the top]] · **Both sides**: [[Positions/Vaporizer|Vaporizer]]
+
 </section>
 
 

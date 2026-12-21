@@ -192,6 +192,8 @@ As the top player caught in X-Guard, your objective is to systematically dismant
 
 **From Position**: [[Positions/X-Guard]] (Top)
 
+**Other side**: [[Transitions/Standing Escape from X-Guard/Defender|Standing Escape from X-Guard as the defender]] · **Both sides**: [[Transitions/Standing Escape from X-Guard|Standing Escape from X-Guard]]
+
 </section>
 
 

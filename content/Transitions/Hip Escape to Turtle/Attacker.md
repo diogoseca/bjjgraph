@@ -188,6 +188,8 @@ The key insight is that the body triangle has a specific structural weakness at 
 
 **From Position**: [[Positions/Back Control/Body Triangle]] (Bottom)
 
+**Other side**: [[Transitions/Hip Escape to Turtle/Defender|Hip Escape to Turtle as the defender]] · **Both sides**: [[Transitions/Hip Escape to Turtle|Hip Escape to Turtle]]
+
 </section>
 
 

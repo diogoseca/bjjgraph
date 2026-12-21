@@ -173,6 +173,8 @@ As the defender against the grip fight escape, you are the practitioner maintain
 
 **Opponent's Starting Position**: [[Positions/Triangle Control/Rear Triangle]] (Bottom)
 
+**Other side**: [[Transitions/Grip Fight Escape from Rear Triangle/Attacker|Grip Fight Escape from Rear Triangle as the attacker]] · **Both sides**: [[Transitions/Grip Fight Escape from Rear Triangle|Grip Fight Escape from Rear Triangle]]
+
 </section>
 
 

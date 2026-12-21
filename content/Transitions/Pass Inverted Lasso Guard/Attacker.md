@@ -192,6 +192,8 @@ Passing the inverted lasso guard from top position requires dismantling a mechan
 
 **From Position**: [[Positions/Lasso Guard/Inverted Lasso Guard]] (Top)
 
+**Other side**: [[Transitions/Pass Inverted Lasso Guard/Defender|Pass Inverted Lasso Guard as the defender]] · **Both sides**: [[Transitions/Pass Inverted Lasso Guard|Pass Inverted Lasso Guard]]
+
 </section>
 
 

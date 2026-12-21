@@ -207,6 +207,8 @@ As the attacker executing the Technical Stand Up from Open Guard, your objective
 
 **From Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Technical Stand Up from Open Guard/Defender|Technical Stand Up from Open Guard as the defender]] · **Both sides**: [[Transitions/Technical Stand Up from Open Guard|Technical Stand Up from Open Guard]]
+
 </section>
 
 

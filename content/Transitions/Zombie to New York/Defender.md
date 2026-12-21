@@ -146,6 +146,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Zombie]] (Bottom)
 
+**Other side**: [[Transitions/Zombie to New York/Attacker|Zombie to New York as the attacker]] · **Both sides**: [[Transitions/Zombie to New York|Zombie to New York]]
+
 </section>
 
 

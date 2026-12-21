@@ -152,6 +152,8 @@ As the defender in combat base against a guard pull attempt, your primary object
 
 **Opponent's Starting Position**: [[Positions/Combat Base]] (Bottom)
 
+**Other side**: [[Transitions/Pull Guard from Combat Base/Attacker|Pull Guard from Combat Base as the attacker]] · **Both sides**: [[Transitions/Pull Guard from Combat Base|Pull Guard from Combat Base]]
+
 </section>
 
 

@@ -156,6 +156,8 @@ The critical defensive principle is that leg drag control is inherently transiti
 
 **Opponent's Starting Position**: [[Positions/Leg Drag Control]] (Bottom)
 
+**Other side**: [[Transitions/Leg Drag Counter to Half Guard/Attacker|Leg Drag Counter to Half Guard as the attacker]] · **Both sides**: [[Transitions/Leg Drag Counter to Half Guard|Leg Drag Counter to Half Guard]]
+
 </section>
 
 

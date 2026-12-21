@@ -184,6 +184,8 @@ Strategically, the Sit Through Escape represents a high-percentage option when t
 
 **From Position**: [[Positions/Crab Ride]] (Bottom)
 
+**Other side**: [[Transitions/Sit Through Escape/Defender|Sit Through Escape as the defender]] · **Both sides**: [[Transitions/Sit Through Escape|Sit Through Escape]]
+
 </section>
 
 

@@ -192,6 +192,8 @@ As the attacker executing the Sweep from Inside Sankaku, you are the bottom play
 
 **From Position**: [[Positions/Inside Sankaku]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Inside Sankaku/Defender|Sweep from Inside Sankaku as the defender]] · **Both sides**: [[Transitions/Sweep from Inside Sankaku|Sweep from Inside Sankaku]]
+
 </section>
 
 

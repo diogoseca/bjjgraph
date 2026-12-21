@@ -207,6 +207,8 @@ As the attacker executing the Knee Slide from Flattened Half Guard, you are oper
 
 **From Position**: [[Positions/Half Guard/Flattened Half Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Slide from Flattened Half/Defender|Knee Slide from Flattened Half as the defender]] · **Both sides**: [[Transitions/Knee Slide from Flattened Half|Knee Slide from Flattened Half]]
+
 </section>
 
 

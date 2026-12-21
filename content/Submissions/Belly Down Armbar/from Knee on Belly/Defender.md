@@ -186,6 +186,8 @@ Defending the belly down armbar finish from knee on belly requires early recogni
 **Opponent's Starting Position**: [[Positions/Knee on Belly]] (Top)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from Knee on Belly/Attacker|Belly Down Armbar from Knee on Belly as the attacker]] · **Both sides**: [[Submissions/Belly Down Armbar/from Knee on Belly|Belly Down Armbar from Knee on Belly]]
+
 </section>
 
 

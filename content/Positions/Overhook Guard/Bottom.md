@@ -188,6 +188,8 @@ The position is characterized by the bottom player wrapping their arm over and a
 
 Overhook Guard is particularly effective against opponents who attempt to establish strong grips or posture in guard. It allows the bottom player to dictate the pace and direction of exchanges while maintaining a safe defensive structure. The position seamlessly integrates with various submission systems, including triangles, omoplatas, and kimuras, making it a versatile component of modern guard play.
 
+**Other side**: [[Positions/Overhook Guard/Top|Overhook Guard from the top]] · **Both sides**: [[Positions/Overhook Guard|Overhook Guard]]
+
 </section>
 
 

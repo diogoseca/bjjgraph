@@ -190,6 +190,8 @@ description: "Master Side Control Top in BJJ. Complete guide to submissions, tra
 
 Side Control Top is one of the most fundamental and dominant positions in Brazilian Jiu-Jitsu, achieved when the top player pins the opponent from the side with their chest perpendicular to the opponent's torso while controlling their hips and head. Worth 3 points in IBJJF competition for passing the guard, this position offers exceptional control with minimal energy expenditure when executed correctly. It provides numerous submission opportunities, transitions to even more dominant positions like mount or back control, and presents significant defensive challenges for the bottom player. Side control is often considered the home base of top position work, as it offers stability, control, and offensive options while maintaining relatively low risk of reversal. The position's effectiveness comes from the mechanical advantage of perpendicular body positioning combined with strategic weight distribution that limits the opponent's movement while preserving the top player's mobility. Mastery of side control is essential for all BJJ practitioners, as it represents a critical stage in the positional hierarchy between guard passing and mount. From this position, the top player can methodically work toward submissions, advance to more dominant positions, or simply maintain control to manage energy and score points. The psychological advantage is also significant - being trapped under side control is one of the most uncomfortable experiences in BJJ, and the constant threat of submissions and position advancement forces the bottom player into reactive, often desperate escape attempts that can be countered and capitalized upon.
 
+**Other side**: [[Positions/Side Control/Bottom|Side Control from the bottom]] · **Both sides**: [[Positions/Side Control|Side Control]]
+
 </section>
 
 
@@ -265,27 +267,27 @@ Side Control Top is one of the most fundamental and dominant positions in Brazil
 <p class="section-subtitle">What should you do from Side Control (Top)?</p>
 
 **If opponent's near arm is extended or pushing against your neck or head:**
-- Execute **[[Submissions/Americana/Attacker|Americana]]** → [[game-over]] (Probability: 50%)
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[game-over]] (Probability: 45%)
+- Execute **[[Submissions/Americana|Americana]]** → [[game-over]] (Probability: 50%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[game-over]] (Probability: 45%)
 
 
 **If opponent creates space by bridging or frames with both arms:**
 - Execute **[[Transitions/Side Control to Mount/Attacker|Side Control to Mount]]** → [[Positions/Mount]] (Probability: 60%)
-- Execute **[[Positions/Knee on Belly/Attacker|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 55%)
+- Execute **[[Transitions/Knee on Belly/Attacker|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 55%)
 
 
 **If opponent turns into you attempting to recover guard:**
 - Execute **[[Transitions/Side Control to North-South/Attacker|Side Control to North-South]]** → [[Positions/North-South]] (Probability: 70%)
-- Execute **[[Submissions/Darce Choke/Attacker|Darce Choke]]** → [[game-over]] (Probability: 35%)
+- Execute **[[Submissions/Darce Choke|Darce Choke]]** → [[game-over]] (Probability: 35%)
 
 
 **If opponent's far arm crosses their own neck while defending:**
-- Execute **[[Submissions/Arm Triangle/Attacker|Arm Triangle]]** → [[game-over]] (Probability: 55%)
-- Execute **[[Submissions/Breadcutter Choke/Attacker|Breadcutter Choke]]** → [[game-over]] (Probability: 40%)
+- Execute **[[Submissions/Arm Triangle|Arm Triangle]]** → [[game-over]] (Probability: 55%)
+- Execute **[[Submissions/Breadcutter Choke|Breadcutter Choke]]** → [[game-over]] (Probability: 40%)
 
 
 **If opponent attempts to insert knee for half guard recovery:**
-- Execute **[[Positions/Knee on Belly/Attacker|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 65%)
+- Execute **[[Transitions/Knee on Belly/Attacker|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 65%)
 - Execute **[[Transitions/Side Control to Mount/Attacker|Side Control to Mount]]** → [[Positions/Mount]] (Probability: 50%)
 
 

@@ -190,6 +190,8 @@ From a tactical perspective, butterfly guard bottom serves as a central hub in m
 
 The learning curve for butterfly guard involves developing several interconnected skills: maintaining upright posture under pressure, generating constant elevator pressure through hooks, establishing and maintaining dominant grips, timing sweeps with opponent weight shifts, and smoothly transitioning to alternative positions when primary attacks are defended. Success requires coordination between upper and lower body, understanding of leverage mechanics, and ability to read opponent's defensive reactions. When mastered, butterfly guard bottom becomes one of the most versatile and high-percentage positions in competitive Brazilian Jiu-Jitsu.
 
+**Other side**: [[Positions/Butterfly Guard/Top|Butterfly Guard from the top]] · **Both sides**: [[Positions/Butterfly Guard|Butterfly Guard]]
+
 </section>
 
 

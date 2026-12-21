@@ -173,6 +173,8 @@ Above all, manage risk. The toe hold injures fast, so you must distinguish betwe
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami]] (Bottom)
 
+**Other side**: [[Transitions/Ashi Garami to Toe Hold Control/Attacker|Ashi Garami to Toe Hold Control as the attacker]] · **Both sides**: [[Transitions/Ashi Garami to Toe Hold Control|Ashi Garami to Toe Hold Control]]
+
 </section>
 
 

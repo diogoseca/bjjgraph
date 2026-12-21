@@ -218,6 +218,8 @@ The Triangle from Spider Guard is a high-percentage finishing sequence that capi
 **From Position**: [[Positions/Spider Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Triangle Choke/from Spider Guard/Defender|Triangle Choke from Spider Guard as the defender]] · **Both sides**: [[Submissions/Triangle Choke/from Spider Guard|Triangle Choke from Spider Guard]]
+
 </section>
 
 

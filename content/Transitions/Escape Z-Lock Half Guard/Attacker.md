@@ -186,6 +186,8 @@ As the attacker executing this escape, you are the bottom player recognizing tha
 
 **From Position**: [[Positions/Half Guard/Z-Lock Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Escape Z-Lock Half Guard/Defender|Escape Z-Lock Half Guard as the defender]] · **Both sides**: [[Transitions/Escape Z-Lock Half Guard|Escape Z-Lock Half Guard]]
+
 </section>
 
 

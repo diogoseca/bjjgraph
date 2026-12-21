@@ -175,6 +175,8 @@ As the bottom player maintaining triangle control, your opponent's escape attemp
 
 **Opponent's Starting Position**: [[Positions/Triangle Control]] (Top)
 
+**Other side**: [[Transitions/Guard Recovery from Triangle Control/Attacker|Guard Recovery from Triangle Control as the attacker]] · **Both sides**: [[Transitions/Guard Recovery from Triangle Control|Guard Recovery from Triangle Control]]
+
 </section>
 
 

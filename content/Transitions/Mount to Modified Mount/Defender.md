@@ -169,6 +169,8 @@ Defending Mount to Modified Mount means disrupting the transition during the bri
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
 
+**Other side**: [[Transitions/Mount to Modified Mount/Attacker|Mount to Modified Mount as the attacker]] · **Both sides**: [[Transitions/Mount to Modified Mount|Mount to Modified Mount]]
+
 </section>
 
 

@@ -195,6 +195,8 @@ Defending Uchi Mata requires early recognition and decisive action because once 
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Top)
 
+**Other side**: [[Transitions/Uchi Mata/Attacker|Uchi Mata as the attacker]] · **Both sides**: [[Transitions/Uchi Mata|Uchi Mata]]
+
 </section>
 
 

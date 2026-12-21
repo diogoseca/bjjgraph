@@ -185,6 +185,8 @@ Advanced defenders recognize that aggressive butterfly sweep defense creates its
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard/Half Butterfly]] (Bottom)
 
+**Other side**: [[Transitions/Basic Butterfly Sweep/Attacker|Basic Butterfly Sweep as the attacker]] · **Both sides**: [[Transitions/Basic Butterfly Sweep|Basic Butterfly Sweep]]
+
 </section>
 
 

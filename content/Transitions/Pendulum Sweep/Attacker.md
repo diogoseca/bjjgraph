@@ -211,6 +211,8 @@ The Pendulum Sweep is a fundamental and highly effective attack from closed guar
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Pendulum Sweep/Defender|Pendulum Sweep as the defender]] · **Both sides**: [[Transitions/Pendulum Sweep|Pendulum Sweep]]
+
 </section>
 
 

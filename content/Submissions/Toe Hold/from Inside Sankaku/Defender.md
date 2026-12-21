@@ -176,6 +176,8 @@ Defending the toe hold from Inside Sankaku demands immediate recognition and pro
 **Opponent's Starting Position**: [[Positions/Inside Sankaku]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from Inside Sankaku/Attacker|Toe Hold from Inside Sankaku as the attacker]] · **Both sides**: [[Submissions/Toe Hold/from Inside Sankaku|Toe Hold from Inside Sankaku]]
+
 </section>
 
 

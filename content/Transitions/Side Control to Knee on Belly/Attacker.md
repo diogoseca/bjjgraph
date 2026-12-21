@@ -213,6 +213,8 @@ Executing the Side Control to Knee on Belly transition requires precise coordina
 
 **From Position**: [[Positions/Side Control]] (Top)
 
+**Other side**: [[Transitions/Side Control to Knee on Belly/Defender|Side Control to Knee on Belly as the defender]] · **Both sides**: [[Transitions/Side Control to Knee on Belly|Side Control to Knee on Belly]]
+
 </section>
 
 

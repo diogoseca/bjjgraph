@@ -209,6 +209,8 @@ Your escape sequence follows a strict priority hierarchy: protect the neck first
 
 **From Position**: [[Positions/Twister Control/Truck]] (Bottom)
 
+**Other side**: [[Transitions/Escape from Truck/Defender|Escape from Truck as the defender]] · **Both sides**: [[Transitions/Escape from Truck|Escape from Truck]]
+
 </section>
 
 

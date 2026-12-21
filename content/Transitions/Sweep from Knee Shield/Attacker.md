@@ -223,6 +223,8 @@ As the attacker executing the Sweep from Knee Shield, your objective is to trans
 
 **From Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Knee Shield/Defender|Sweep from Knee Shield as the defender]] · **Both sides**: [[Transitions/Sweep from Knee Shield|Sweep from Knee Shield]]
+
 </section>
 
 

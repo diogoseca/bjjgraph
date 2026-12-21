@@ -194,6 +194,8 @@ Defending the Peruvian Necktie from front headlock demands early recognition and
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
 
 
+**Other side**: [[Submissions/Peruvian Necktie/from Front Headlock/Attacker|Peruvian Necktie from Front Headlock as the attacker]] · **Both sides**: [[Submissions/Peruvian Necktie/from Front Headlock|Peruvian Necktie from Front Headlock]]
+
 </section>
 
 

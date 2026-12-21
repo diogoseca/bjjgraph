@@ -196,6 +196,8 @@ Defending the kneebar from top position requires a fundamentally different minds
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Kneebar/from Top/Attacker|Kneebar from Top as the attacker]] · **Both sides**: [[Submissions/Kneebar/from Top|Kneebar from Top]]
+
 </section>
 
 

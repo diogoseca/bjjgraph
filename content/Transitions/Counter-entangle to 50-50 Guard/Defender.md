@@ -164,6 +164,8 @@ The defender must balance between shutting down the counter-entangle and maintai
 
 **Opponent's Starting Position**: [[Positions/Leg Knot]] (Bottom)
 
+**Other side**: [[Transitions/Counter-entangle to 50-50 Guard/Attacker|Counter-entangle to 50-50 Guard as the attacker]] · **Both sides**: [[Transitions/Counter-entangle to 50-50 Guard|Counter-entangle to 50-50 Guard]]
+
 </section>
 
 

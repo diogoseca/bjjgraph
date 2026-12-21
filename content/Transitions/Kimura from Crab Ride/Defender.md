@@ -199,6 +199,8 @@ Defending the Kimura from Crab Ride requires immediate recognition and decisive 
 
 **Opponent's Starting Position**: [[Positions/Crab Ride]] (Top)
 
+**Other side**: [[Transitions/Kimura from Crab Ride/Attacker|Kimura from Crab Ride as the attacker]] · **Both sides**: [[Transitions/Kimura from Crab Ride|Kimura from Crab Ride]]
+
 </section>
 
 

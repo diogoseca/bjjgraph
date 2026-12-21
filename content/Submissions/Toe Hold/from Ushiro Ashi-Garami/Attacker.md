@@ -218,6 +218,8 @@ Executing the toe hold from ushiro ashi-garami requires precise grip placement o
 **From Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from Ushiro Ashi-Garami/Defender|Toe Hold from Ushiro Ashi-Garami as the defender]] · **Both sides**: [[Submissions/Toe Hold/from Ushiro Ashi-Garami|Toe Hold from Ushiro Ashi-Garami]]
+
 </section>
 
 

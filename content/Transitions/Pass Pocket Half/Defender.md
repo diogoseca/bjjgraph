@@ -181,6 +181,8 @@ Defending the Pocket Half Guard pass requires early recognition and proactive di
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Pocket Half Guard]] (Top)
 
+**Other side**: [[Transitions/Pass Pocket Half/Attacker|Pass Pocket Half as the attacker]] · **Both sides**: [[Transitions/Pass Pocket Half|Pass Pocket Half]]
+
 </section>
 
 

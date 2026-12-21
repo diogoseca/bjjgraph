@@ -186,6 +186,8 @@ As the attacker executing Kneebar to Ashi Garami, your objective is to convert a
 
 **From Position**: [[Positions/Kneebar Control]] (Top)
 
+**Other side**: [[Transitions/Kneebar to Ashi Garami/Defender|Kneebar to Ashi Garami as the defender]] · **Both sides**: [[Transitions/Kneebar to Ashi Garami|Kneebar to Ashi Garami]]
+
 </section>
 
 

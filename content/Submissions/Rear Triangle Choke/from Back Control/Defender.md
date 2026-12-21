@@ -165,6 +165,8 @@ Defense against this submission requires understanding both the prevention phase
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
 
 
+**Other side**: [[Submissions/Rear Triangle Choke/from Back Control/Attacker|Rear Triangle Choke from Back Control as the attacker]] · **Both sides**: [[Submissions/Rear Triangle Choke/from Back Control|Rear Triangle Choke from Back Control]]
+
 </section>
 
 

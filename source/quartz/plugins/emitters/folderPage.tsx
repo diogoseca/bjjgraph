@@ -77,6 +77,10 @@ export const FolderPage: QuartzEmitterPlugin<Partial<FolderPageOptions>> = (user
               frontmatter: {
                 title: `${i18n(cfg.locale).pages.folderContent.folder}: ${folder}`,
                 tags: [],
+                // A folder with no page of its own (a submission family without a hub) is a bare listing whose
+                // article is empty. It keeps answering readers; search engines are told not to index it
+                // (v1.410.9). An authored page replaces this whole entry below, so its copy never says so.
+                noindex: true,
               },
             }),
           ]),

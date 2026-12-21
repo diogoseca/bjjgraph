@@ -152,6 +152,8 @@ As the defender in the Transition to Z-Lock Half Guard, you are the bottom playe
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Lockdown]] (Top)
 
+**Other side**: [[Transitions/Lockdown to Z-Lock Half Guard/Attacker|Lockdown to Z-Lock Half Guard as the attacker]] · **Both sides**: [[Transitions/Lockdown to Z-Lock Half Guard|Lockdown to Z-Lock Half Guard]]
+
 </section>
 
 

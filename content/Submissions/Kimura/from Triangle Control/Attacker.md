@@ -194,6 +194,8 @@ Kimura from Triangle Control is a distinct submission state: the bottom player r
 **From Position**: [[Positions/Triangle Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Kimura/from Triangle Control/Defender|Kimura from Triangle Control as the defender]] · **Both sides**: [[Submissions/Kimura/from Triangle Control|Kimura from Triangle Control]]
+
 </section>
 
 

@@ -224,6 +224,8 @@ Attacking with the toe hold from Outside Ashi-Garami transforms a defensive leg 
 **From Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from Outside Ashi/Defender|Toe Hold from Outside Ashi as the defender]] · **Both sides**: [[Submissions/Toe Hold/from Outside Ashi|Toe Hold from Outside Ashi]]
+
 </section>
 
 

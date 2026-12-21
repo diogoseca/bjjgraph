@@ -186,6 +186,8 @@ As the attacker executing the Backstep from Leg Knot, your objective is to clean
 
 **From Position**: [[Positions/Leg Knot]] (Top)
 
+**Other side**: [[Transitions/Backstep from Leg Knot/Defender|Backstep from Leg Knot as the defender]] · **Both sides**: [[Transitions/Backstep from Leg Knot|Backstep from Leg Knot]]
+
 </section>
 
 

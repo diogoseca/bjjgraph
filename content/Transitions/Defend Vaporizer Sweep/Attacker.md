@@ -207,6 +207,8 @@ The Defend Vaporizer Sweep attacker is the top player caught in the Vaporizer po
 
 **From Position**: [[Positions/Vaporizer]] (Top)
 
+**Other side**: [[Transitions/Defend Vaporizer Sweep/Defender|Defend Vaporizer Sweep as the defender]] · **Both sides**: [[Transitions/Defend Vaporizer Sweep|Defend Vaporizer Sweep]]
+
 </section>
 
 

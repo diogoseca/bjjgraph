@@ -192,6 +192,8 @@ As the top player caught in clamp guard, your immediate priority is freeing your
 
 **From Position**: [[Positions/Clamp Guard]] (Top)
 
+**Other side**: [[Transitions/Arm Extraction from Clamp Guard/Defender|Arm Extraction from Clamp Guard as the defender]] · **Both sides**: [[Transitions/Arm Extraction from Clamp Guard|Arm Extraction from Clamp Guard]]
+
 </section>
 
 

@@ -214,6 +214,8 @@ Successful escape from bottom Kuzure Kesa Gatame requires understanding the posi
 
 The position also demands exceptional conditioning and mental resilience. The constant pressure, restricted breathing, and submission threats create significant psychological stress that can lead to panic and poor decision-making. Developing the ability to remain calm under pressure, maintain awareness of escape timing windows, and execute techniques precisely despite fatigue and discomfort represents a critical aspect of high-level defensive grappling. Training positional sparring from this position, gradually building tolerance for pressure and refining escape mechanics under realistic resistance, forms the foundation of effective defensive development.
 
+**Other side**: [[Positions/Side Control/Kuzure Kesa Gatame/Top|Kuzure Kesa Gatame from the top]] · **Both sides**: [[Positions/Side Control/Kuzure Kesa Gatame|Kuzure Kesa Gatame]]
+
 </section>
 
 

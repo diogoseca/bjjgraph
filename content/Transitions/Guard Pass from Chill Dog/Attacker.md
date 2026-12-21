@@ -219,6 +219,8 @@ Protect the neck and free the isolated shoulder before beginning the pass. After
 
 **From Position**: [[Positions/Rubber Guard/Chill Dog]] (Top)
 
+**Other side**: [[Transitions/Guard Pass from Chill Dog/Defender|Guard Pass from Chill Dog as the defender]] · **Both sides**: [[Transitions/Guard Pass from Chill Dog|Guard Pass from Chill Dog]]
+
 </section>
 
 

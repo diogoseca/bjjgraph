@@ -188,6 +188,8 @@ Protect the heel and manage the controlling foot and leg frame before trying to 
 
 The immediate problem is the leg entanglement and turn restriction. A back take is a separate threat if the opponent releases the entanglement and establishes upper-body control.
 
+**Other side**: [[Positions/Ashi Garami/Backside 50-50/Top|Backside 50-50 from the top]] · **Both sides**: [[Positions/Ashi Garami/Backside 50-50|Backside 50-50]]
+
 </section>
 
 
@@ -271,11 +273,11 @@ The immediate problem is the leg entanglement and turn restriction. A back take 
 
 **If opponent overcommits to leg attack and releases upper body control:**
 - Execute **[[Transitions/Counter-entangle to 50-50 Guard/Attacker|Counter-entangle to 50-50 Guard]]** → [[Positions/Ashi Garami/50-50 Guard]] (Probability: 55%)
-- Execute **[[Submissions/Heel Hook/Attacker|Heel Hook]]** → [[game-over]] (Probability: 40%)
+- Execute **[[Submissions/Heel Hook|Heel Hook]]** → [[game-over]] (Probability: 40%)
 
 
 **If opponent maintains tight leg entanglement but extends their attacking leg:**
-- Execute **[[Submissions/Heel Hook/Attacker|Heel Hook]]** → [[game-over]] (Probability: 50%)
+- Execute **[[Submissions/Heel Hook|Heel Hook]]** → [[game-over]] (Probability: 50%)
 - Execute **[[Transitions/Straight Ankle Lock Entry/Attacker|Straight Ankle Lock Entry]]** → [[game-over]] (Probability: 45%)
 
 

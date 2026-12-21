@@ -175,6 +175,8 @@ The defender's primary objective is to prevent the passer from achieving the fla
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Crossface Pass/Attacker|Crossface Pass as the attacker]] · **Both sides**: [[Transitions/Crossface Pass|Crossface Pass]]
+
 </section>
 
 

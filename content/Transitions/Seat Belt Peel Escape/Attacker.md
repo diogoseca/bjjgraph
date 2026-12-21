@@ -207,6 +207,8 @@ Executing the Seat Belt Peel Escape requires precise hand mechanics, strategic t
 
 **From Position**: [[Positions/Back Control/Seat Belt Control Back]] (Bottom)
 
+**Other side**: [[Transitions/Seat Belt Peel Escape/Defender|Seat Belt Peel Escape as the defender]] · **Both sides**: [[Transitions/Seat Belt Peel Escape|Seat Belt Peel Escape]]
+
 </section>
 
 

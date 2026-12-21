@@ -207,6 +207,8 @@ As the attacker executing the Bodylock Pass from Seated Guard, your objective is
 
 **From Position**: [[Positions/Seated Guard]] (Top)
 
+**Other side**: [[Transitions/Bodylock Pass from Seated/Defender|Bodylock Pass from Seated as the defender]] · **Both sides**: [[Transitions/Bodylock Pass from Seated|Bodylock Pass from Seated]]
+
 </section>
 
 

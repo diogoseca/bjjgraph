@@ -173,6 +173,8 @@ As the defender against the Roll Forward from Omoplata, you are the person caugh
 
 **Opponent's Starting Position**: [[Positions/Omoplata Control]] (Bottom)
 
+**Other side**: [[Transitions/Roll Forward from Omoplata/Attacker|Roll Forward from Omoplata as the attacker]] · **Both sides**: [[Transitions/Roll Forward from Omoplata|Roll Forward from Omoplata]]
+
 </section>
 
 

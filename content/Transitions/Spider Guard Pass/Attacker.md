@@ -207,6 +207,8 @@ The Spider Guard Pass requires the top player to systematically dismantle one of
 
 **From Position**: [[Positions/Spider Guard]] (Top)
 
+**Other side**: [[Transitions/Spider Guard Pass/Defender|Spider Guard Pass as the defender]] · **Both sides**: [[Transitions/Spider Guard Pass|Spider Guard Pass]]
+
 </section>
 
 

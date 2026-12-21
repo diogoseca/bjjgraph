@@ -211,6 +211,8 @@ The Inversion Escape is executed by the person trapped in Honey Hole bottom posi
 
 **From Position**: [[Positions/Ashi Garami/Honey Hole]] (Bottom)
 
+**Other side**: [[Transitions/Inversion Escape/Defender|Inversion Escape as the defender]] · **Both sides**: [[Transitions/Inversion Escape|Inversion Escape]]
+
 </section>
 
 

@@ -228,6 +228,8 @@ The Von Flue Choke is a devastating counter-submission that punishes opponents w
 **From Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Von Flue Choke/from Side Control/Defender|Von Flue Choke from Side Control as the defender]] · **Both sides**: [[Submissions/Von Flue Choke/from Side Control|Von Flue Choke from Side Control]]
+
 </section>
 
 

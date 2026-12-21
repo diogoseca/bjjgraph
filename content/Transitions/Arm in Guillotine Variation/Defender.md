@@ -181,6 +181,8 @@ Defending the arm-in guillotine from bottom position requires immediate recognit
 
 **Opponent's Starting Position**: [[Positions/Guillotine Control]] (Top)
 
+**Other side**: [[Transitions/Arm in Guillotine Variation/Attacker|Arm in Guillotine Variation as the attacker]] · **Both sides**: [[Transitions/Arm in Guillotine Variation|Arm in Guillotine Variation]]
+
 </section>
 
 

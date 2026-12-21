@@ -230,6 +230,8 @@ If the opponent clears your legs to the weak side, stop trying to finish the gui
 **From Position**: [[Positions/Hindulotine]] (Bottom)
 
 
+**Other side**: [[Submissions/Guillotine Choke/from Hindulotine/Defender|Guillotine Choke from Hindulotine as the defender]] · **Both sides**: [[Submissions/Guillotine Choke/from Hindulotine|Guillotine Choke from Hindulotine]]
+
 </section>
 
 

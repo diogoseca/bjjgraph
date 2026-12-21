@@ -162,6 +162,8 @@ The critical insight for the defender is that the Defensive Roll requires specif
 
 **Opponent's Starting Position**: [[Positions/Twister Control]] (Bottom)
 
+**Other side**: [[Transitions/Defensive Roll/Attacker|Defensive Roll as the attacker]] · **Both sides**: [[Transitions/Defensive Roll|Defensive Roll]]
+
 </section>
 
 

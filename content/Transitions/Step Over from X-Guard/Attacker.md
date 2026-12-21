@@ -207,6 +207,8 @@ As the attacker executing the Step Over from X-Guard, your objective is to clear
 
 **From Position**: [[Positions/X-Guard]] (Top)
 
+**Other side**: [[Transitions/Step Over from X-Guard/Defender|Step Over from X-Guard as the defender]] · **Both sides**: [[Transitions/Step Over from X-Guard|Step Over from X-Guard]]
+
 </section>
 
 

@@ -186,6 +186,8 @@ As the attacker executing the whizzer from deep half guard, your primary objecti
 
 **From Position**: [[Positions/Half Guard/Deep Half Guard]] (Top)
 
+**Other side**: [[Transitions/Whizzer from Deep Half/Defender|Whizzer from Deep Half as the defender]] · **Both sides**: [[Transitions/Whizzer from Deep Half|Whizzer from Deep Half]]
+
 </section>
 
 

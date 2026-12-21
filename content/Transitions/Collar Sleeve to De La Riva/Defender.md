@@ -144,6 +144,8 @@ As the defender facing this transition, your primary objective is to prevent the
 
 **Opponent's Starting Position**: [[Positions/Collar Sleeve Guard]] (Bottom)
 
+**Other side**: [[Transitions/Collar Sleeve to De La Riva/Attacker|Collar Sleeve to De La Riva as the attacker]] · **Both sides**: [[Transitions/Collar Sleeve to De La Riva|Collar Sleeve to De La Riva]]
+
 </section>
 
 

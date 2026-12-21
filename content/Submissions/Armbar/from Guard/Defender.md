@@ -192,6 +192,8 @@ Defending the armbar from guard requires understanding the attacker's sequential
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Armbar/from Guard/Attacker|Armbar from Guard as the attacker]] · **Both sides**: [[Submissions/Armbar/from Guard|Armbar from Guard]]
+
 </section>
 
 

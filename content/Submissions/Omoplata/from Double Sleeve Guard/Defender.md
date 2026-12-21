@@ -202,6 +202,8 @@ Defending the omoplata from double sleeve guard requires recognizing the attack 
 **Opponent's Starting Position**: [[Positions/Double Sleeve Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Omoplata/from Double Sleeve Guard/Attacker|Omoplata from Double Sleeve Guard as the attacker]] · **Both sides**: [[Submissions/Omoplata/from Double Sleeve Guard|Omoplata from Double Sleeve Guard]]
+
 </section>
 
 

@@ -160,6 +160,8 @@ Defending the X-Guard to Ashi Garami transition requires understanding the preci
 
 **Opponent's Starting Position**: [[Positions/X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/X-Guard to Ashi Garami/Attacker|X-Guard to Ashi Garami as the attacker]] · **Both sides**: [[Transitions/X-Guard to Ashi Garami|X-Guard to Ashi Garami]]
+
 </section>
 
 

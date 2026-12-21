@@ -199,6 +199,8 @@ Defending the S Mount Armbar Setup requires recognizing the transition from posi
 
 **Opponent's Starting Position**: [[Positions/Mount/S Mount]] (Top)
 
+**Other side**: [[Transitions/S Mount Armbar Setup/Attacker|S Mount Armbar Setup as the attacker]] · **Both sides**: [[Transitions/S Mount Armbar Setup|S Mount Armbar Setup]]
+
 </section>
 
 

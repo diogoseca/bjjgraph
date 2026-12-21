@@ -144,6 +144,8 @@ As the practitioner maintaining back control, your objective is to prevent the o
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Bottom)
 
+**Other side**: [[Transitions/Hand Fight to Turtle from Back/Attacker|Hand Fight to Turtle from Back as the attacker]] · **Both sides**: [[Transitions/Hand Fight to Turtle from Back|Hand Fight to Turtle from Back]]
+
 </section>
 
 

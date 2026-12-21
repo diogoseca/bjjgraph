@@ -207,6 +207,8 @@ As the attacker executing the Smash Pass from Knee Shield, your objective is to 
 
 **From Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Top)
 
+**Other side**: [[Transitions/Smash Pass from Knee Shield/Defender|Smash Pass from Knee Shield as the defender]] · **Both sides**: [[Transitions/Smash Pass from Knee Shield|Smash Pass from Knee Shield]]
+
 </section>
 
 

@@ -195,6 +195,8 @@ Defending Ouchi Gari requires recognizing the attack early and responding with t
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Ouchi Gari/Attacker|Ouchi Gari as the attacker]] · **Both sides**: [[Transitions/Ouchi Gari|Ouchi Gari]]
+
 </section>
 
 

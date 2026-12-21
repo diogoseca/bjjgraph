@@ -153,6 +153,8 @@ Defending the RNC from rear triangle is among the most challenging defensive sce
 **Opponent's Starting Position**: [[Positions/Triangle Control/Rear Triangle]] (Top)
 
 
+**Other side**: [[Submissions/Rear Naked Choke/from Rear Triangle/Attacker|Rear Naked Choke from Rear Triangle as the attacker]] · **Both sides**: [[Submissions/Rear Naked Choke/from Rear Triangle|Rear Naked Choke from Rear Triangle]]
+
 </section>
 
 

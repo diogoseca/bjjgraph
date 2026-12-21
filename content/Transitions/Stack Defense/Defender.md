@@ -173,6 +173,8 @@ As the top player attempting to complete a stack pass against an opponent who is
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Stack Defense/Attacker|Stack Defense as the attacker]] · **Both sides**: [[Transitions/Stack Defense|Stack Defense]]
+
 </section>
 
 

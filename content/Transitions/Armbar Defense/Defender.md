@@ -183,6 +183,8 @@ Maintaining the armbar requires constant adjustment to your opponent's escape at
 
 **Opponent's Starting Position**: [[Positions/Armbar Control]] (Bottom)
 
+**Other side**: [[Transitions/Armbar Defense/Attacker|Armbar Defense as the attacker]] · **Both sides**: [[Transitions/Armbar Defense|Armbar Defense]]
+
 </section>
 
 

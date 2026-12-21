@@ -207,6 +207,8 @@ As the attacker executing the Sweep from Quarter Guard, you are operating from a
 
 **From Position**: [[Positions/Quarter Guard]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Quarter Guard/Defender|Sweep from Quarter Guard as the defender]] · **Both sides**: [[Transitions/Sweep from Quarter Guard|Sweep from Quarter Guard]]
+
 </section>
 
 

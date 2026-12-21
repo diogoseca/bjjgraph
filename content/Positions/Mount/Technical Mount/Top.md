@@ -198,6 +198,8 @@ The posted leg in Technical Mount serves multiple functions: it provides base ag
 
 This position represents a critical junction in mount offense where the practitioner commits to finishing rather than controlling. The success of Technical Mount depends on timing, proper arm isolation, and the ability to read the opponent's defensive reactions. When executed correctly, it creates a high-percentage pathway to submission or dominant back control, making it one of the most important positions in the submission game from mount.
 
+**Other side**: [[Positions/Mount/Technical Mount/Bottom|Technical Mount from the bottom]] · **Both sides**: [[Positions/Mount/Technical Mount|Technical Mount]]
+
 </section>
 
 

@@ -202,6 +202,8 @@ Attacking with the Kimura from Lasso Guard top requires recognizing the moment w
 **From Position**: [[Positions/Lasso Guard]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Lasso Guard/Defender|Kimura from Lasso Guard as the defender]] · **Both sides**: [[Submissions/Kimura/from Lasso Guard|Kimura from Lasso Guard]]
+
 </section>
 
 

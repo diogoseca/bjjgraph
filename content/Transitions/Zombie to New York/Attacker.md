@@ -207,6 +207,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **From Position**: [[Positions/Rubber Guard/Zombie]] (Bottom)
 
+**Other side**: [[Transitions/Zombie to New York/Defender|Zombie to New York as the defender]] · **Both sides**: [[Transitions/Zombie to New York|Zombie to New York]]
+
 </section>
 
 

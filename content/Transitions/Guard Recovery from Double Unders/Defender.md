@@ -173,6 +173,8 @@ As the top player defending against guard recovery attempts from double unders, 
 
 **Opponent's Starting Position**: [[Positions/Double Unders]] (Bottom)
 
+**Other side**: [[Transitions/Guard Recovery from Double Unders/Attacker|Guard Recovery from Double Unders as the attacker]] · **Both sides**: [[Transitions/Guard Recovery from Double Unders|Guard Recovery from Double Unders]]
+
 </section>
 
 

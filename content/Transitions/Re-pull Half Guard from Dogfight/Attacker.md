@@ -186,6 +186,8 @@ As the bottom player executing the re-pull, your objective is a controlled desce
 
 **From Position**: [[Positions/Dogfight Position]] (Bottom)
 
+**Other side**: [[Transitions/Re-pull Half Guard from Dogfight/Defender|Re-pull Half Guard from Dogfight as the defender]] · **Both sides**: [[Transitions/Re-pull Half Guard from Dogfight|Re-pull Half Guard from Dogfight]]
+
 </section>
 
 

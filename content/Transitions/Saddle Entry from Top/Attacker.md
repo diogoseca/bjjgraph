@@ -211,6 +211,8 @@ The technique requires precise timing, spatial awareness, and the ability to rec
 
 **From Position**: [[Positions/Headquarters Position]] (Top)
 
+**Other side**: [[Transitions/Saddle Entry from Top/Defender|Saddle Entry from Top as the defender]] · **Both sides**: [[Transitions/Saddle Entry from Top|Saddle Entry from Top]]
+
 </section>
 
 

@@ -218,6 +218,8 @@ Executing the Standing RNC from Rear Clinch requires seamless transition from se
 **From Position**: [[Positions/Standing Rear Clinch]] (Top)
 
 
+**Other side**: [[Submissions/Rear Naked Choke/from Standing Rear Clinch/Defender|Rear Naked Choke from Standing Rear Clinch as the defender]] · **Both sides**: [[Submissions/Rear Naked Choke/from Standing Rear Clinch|Rear Naked Choke from Standing Rear Clinch]]
+
 </section>
 
 

@@ -152,6 +152,8 @@ As the top player in reverse mount facing an escape attempt, your role shifts fr
 
 **Opponent's Starting Position**: [[Positions/Reverse Mount]] (Bottom)
 
+**Other side**: [[Transitions/Escape Reverse Mount/Attacker|Escape Reverse Mount as the attacker]] · **Both sides**: [[Transitions/Escape Reverse Mount|Escape Reverse Mount]]
+
 </section>
 
 

@@ -160,6 +160,8 @@ As the top player in reverse half guard, you hold a significant positional advan
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Reverse Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Guard Recovery from Reverse Half Guard/Attacker|Guard Recovery from Reverse Half Guard as the attacker]] · **Both sides**: [[Transitions/Guard Recovery from Reverse Half Guard|Guard Recovery from Reverse Half Guard]]
+
 </section>
 
 

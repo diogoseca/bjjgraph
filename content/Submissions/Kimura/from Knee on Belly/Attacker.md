@@ -222,6 +222,8 @@ Attacking the Kimura from Knee on Belly requires understanding how to weaponize 
 **From Position**: [[Positions/Knee on Belly]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Knee on Belly/Defender|Kimura from Knee on Belly as the defender]] · **Both sides**: [[Submissions/Kimura/from Knee on Belly|Kimura from Knee on Belly]]
+
 </section>
 
 

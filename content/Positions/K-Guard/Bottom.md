@@ -200,6 +200,8 @@ K-Guard Bottom is a dynamic half guard variation characterized by an inverted bu
 
 The position excels as both a retention platform and an offensive launching point, particularly effective against pressure passers who attempt to flatten or smash through traditional half guard structures. The inverted hook configuration naturally creates angles that disrupt the top player's base while maintaining connection points that prevent disengagement. This makes K-Guard particularly valuable in modern no-gi competition where traditional half guard grips may be unavailable. The bottom practitioner can seamlessly transition between retention mode and explosive attack sequences, making it difficult for opponents to settle into effective passing positions while constantly threatening position advancement.
 
+**Other side**: [[Positions/K-Guard/Top|K-Guard from the top]] · **Both sides**: [[Positions/K-Guard|K-Guard]]
+
 </section>
 
 
@@ -300,7 +302,7 @@ The position excels as both a retention platform and an offensive launching poin
 
 **If opponent establishes strong crossface and begins knee slice pressure to flatten hooks:**
 - Execute **[[Transitions/Deep Half Entry/Attacker|Deep Half Entry]]** → [[Positions/Half Guard/Deep Half Guard]] (Probability: 65%)
-- Execute **[[Guard Replacement/Attacker|Guard Replacement]]** → [[Positions/Butterfly Guard]] (Probability: 45%)
+- Execute **Guard Replacement** → [[Positions/Butterfly Guard]] (Probability: 45%)
 
 
 

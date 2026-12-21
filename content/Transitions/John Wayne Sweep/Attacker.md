@@ -209,6 +209,8 @@ Keep the underhooking elbow outside your hip to deny the Darce choke, and use th
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/John Wayne Sweep/Defender|John Wayne Sweep as the defender]] · **Both sides**: [[Transitions/John Wayne Sweep|John Wayne Sweep]]
+
 </section>
 
 

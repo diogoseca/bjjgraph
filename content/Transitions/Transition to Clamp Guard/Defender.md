@@ -138,6 +138,8 @@ As the defender against the Transition to Clamp Guard, your primary objective is
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Transition to Clamp Guard/Attacker|Transition to Clamp Guard as the attacker]] · **Both sides**: [[Transitions/Transition to Clamp Guard|Transition to Clamp Guard]]
+
 </section>
 
 

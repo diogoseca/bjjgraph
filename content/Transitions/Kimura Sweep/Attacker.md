@@ -221,6 +221,8 @@ At higher levels, the Kimura Sweep integrates into broader attacking systems whe
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Kimura Sweep/Defender|Kimura Sweep as the defender]] · **Both sides**: [[Transitions/Kimura Sweep|Kimura Sweep]]
+
 </section>
 
 

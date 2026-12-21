@@ -182,6 +182,8 @@ Defending the toe hold from Backside 50-50 requires early recognition and immedi
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Backside 50-50]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from Backside 50-50/Attacker|Toe Hold from Backside 50-50 as the attacker]] · **Both sides**: [[Submissions/Toe Hold/from Backside 50-50|Toe Hold from Backside 50-50]]
+
 </section>
 
 

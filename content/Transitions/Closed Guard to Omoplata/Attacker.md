@@ -217,6 +217,8 @@ The transition to omoplata is a fundamental shoulder lock entry that exploits th
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Closed Guard to Omoplata/Defender|Closed Guard to Omoplata as the defender]] · **Both sides**: [[Transitions/Closed Guard to Omoplata|Closed Guard to Omoplata]]
+
 </section>
 
 

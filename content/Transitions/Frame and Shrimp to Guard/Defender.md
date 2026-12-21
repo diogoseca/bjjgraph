@@ -164,6 +164,8 @@ From a strategic standpoint, the best defense against Frame and Shrimp to Guard 
 
 **Opponent's Starting Position**: [[Positions/Leg Drag Control]] (Bottom)
 
+**Other side**: [[Transitions/Frame and Shrimp to Guard/Attacker|Frame and Shrimp to Guard as the attacker]] · **Both sides**: [[Transitions/Frame and Shrimp to Guard|Frame and Shrimp to Guard]]
+
 </section>
 
 

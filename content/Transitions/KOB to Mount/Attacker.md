@@ -213,6 +213,8 @@ The KOB to Mount transition from the attacker's perspective requires coordinatin
 
 **From Position**: [[Positions/Knee on Belly]] (Top)
 
+**Other side**: [[Transitions/KOB to Mount/Defender|KOB to Mount as the defender]] · **Both sides**: [[Transitions/KOB to Mount|KOB to Mount]]
+
 </section>
 
 

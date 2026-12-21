@@ -181,6 +181,8 @@ Defending the Double Sleeve to Spider Guard transition requires the top player t
 
 **Opponent's Starting Position**: [[Positions/Double Sleeve Guard]] (Bottom)
 
+**Other side**: [[Transitions/Double Sleeve to Spider Guard/Attacker|Double Sleeve to Spider Guard as the attacker]] · **Both sides**: [[Transitions/Double Sleeve to Spider Guard|Double Sleeve to Spider Guard]]
+
 </section>
 
 

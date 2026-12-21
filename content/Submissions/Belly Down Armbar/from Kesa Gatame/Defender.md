@@ -192,6 +192,8 @@ Defending the belly down armbar from Kesa Gatame demands early recognition and i
 **Opponent's Starting Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from Kesa Gatame/Attacker|Belly Down Armbar from Kesa Gatame as the attacker]] · **Both sides**: [[Submissions/Belly Down Armbar/from Kesa Gatame|Belly Down Armbar from Kesa Gatame]]
+
 </section>
 
 

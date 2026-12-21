@@ -190,6 +190,8 @@ The collar is a leg-based posture-control configuration; it does not require a j
 
 Use the reinforced leg connection to manage posture while an inside forearm prevents chest pressure from collapsing the space in front of you. If the partner starts to stack, release enough of the high clinch to recover safe frames instead of pulling the knees toward the head.
 
+**Other side**: [[Positions/Rubber Guard/Invisible Collar/Top|Invisible Collar from the top]] · **Both sides**: [[Positions/Rubber Guard/Invisible Collar|Invisible Collar]]
+
 </section>
 
 

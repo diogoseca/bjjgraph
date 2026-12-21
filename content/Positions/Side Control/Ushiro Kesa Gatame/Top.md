@@ -198,6 +198,8 @@ description: "Master Ushiro Kesa Gatame Top in BJJ. Complete guide covering cont
 
 Ushiro Kesa Gatame Top is a dominant pinning position where the top practitioner faces away from the opponent's head while maintaining chest-to-chest pressure and controlling the opponent's far arm. This position is particularly effective for shutting down common side control escapes while providing unique submission opportunities and transitions. The reverse orientation creates different mechanical advantages compared to traditional scarf hold positions, specifically eliminating the opponent's ability to frame against your face and neck. From this position, the top player can apply crushing chest pressure, isolate the far arm for submissions, and transition to mount, north-south, or back control. The position is especially valuable against defensive opponents who excel at creating frames from bottom side control.
 
+**Other side**: [[Positions/Side Control/Ushiro Kesa Gatame/Bottom|Ushiro Kesa Gatame from the bottom]] · **Both sides**: [[Positions/Side Control/Ushiro Kesa Gatame|Ushiro Kesa Gatame]]
+
 </section>
 
 
@@ -282,9 +284,9 @@ Ushiro Kesa Gatame Top is a dominant pinning position where the top practitioner
 <p class="section-subtitle">What should you do from Ushiro Kesa Gatame (Top)?</p>
 
 **If opponent remains flat and defensive with minimal movement:**
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 60%)
-- Execute **[[Submissions/Americana/Attacker|Americana]]** → [[Positions/Side Control]] (Probability: 55%)
-- Execute **[[Submissions/Arm Triangle/Attacker|Arm Triangle]]** → [[Positions/Side Control]] (Probability: 50%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 60%)
+- Execute **[[Submissions/Americana|Americana]]** → [[Positions/Side Control]] (Probability: 55%)
+- Execute **[[Submissions/Arm Triangle|Arm Triangle]]** → [[Positions/Side Control]] (Probability: 50%)
 
 
 **If opponent attempts to bridge and create space upward:**
@@ -293,7 +295,7 @@ Ushiro Kesa Gatame Top is a dominant pinning position where the top practitioner
 
 
 **If opponent shrimps away attempting elbow escape:**
-- Execute **[[Positions/Knee on Belly/Attacker|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 65%)
+- Execute **[[Transitions/Knee on Belly/Attacker|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 65%)
 - Execute **[[Transitions/Side Control to Mount/Attacker|Side Control to Mount]]** → [[Positions/Mount]] (Probability: 60%)
 
 

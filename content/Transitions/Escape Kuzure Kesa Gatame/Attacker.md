@@ -207,6 +207,8 @@ Executing the frame-and-hip escape from Kuzure Kesa Gatame requires disciplined,
 
 **From Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Escape Kuzure Kesa Gatame/Defender|Escape Kuzure Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Escape Kuzure Kesa Gatame|Escape Kuzure Kesa Gatame]]
+
 </section>
 
 

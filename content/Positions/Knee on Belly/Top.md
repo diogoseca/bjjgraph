@@ -188,6 +188,8 @@ description: "Master Knee on Belly Top control in BJJ. Dynamic offensive positio
 
 Knee on Belly Top is a highly effective transitional control position where the top practitioner places one knee across the opponent's torso while maintaining a wide base with the other leg extended. This position creates immense pressure on the bottom player's diaphragm and solar plexus, making it difficult to breathe and forcing defensive reactions. The top player maintains constant forward pressure while staying light on their feet, ready to transition to mount, side control, or submission attacks. From a strategic standpoint, Knee on Belly Top serves as an excellent position for consolidating control after passing the guard, scoring IBJJF points, and setting up a variety of attacks. The mobility inherent in this position allows the top player to quickly respond to escape attempts while maintaining dominant pressure. Unlike more static positions like mount or side control, Knee on Belly requires active weight distribution and constant micro-adjustments to maintain effectiveness. This position is particularly valuable in competition settings where maintaining pressure while remaining mobile is essential. The threat of submissions, transitions to mount, and back takes forces the bottom player into a reactive defensive posture, allowing the top player to dictate the pace and direction of the match.
 
+**Other side**: [[Positions/Knee on Belly/Bottom|Knee on Belly from the bottom]] · **Both sides**: [[Positions/Knee on Belly|Knee on Belly]]
+
 </section>
 
 
@@ -264,13 +266,13 @@ Knee on Belly Top is a highly effective transitional control position where the 
 <p class="section-subtitle">What should you do from Knee on Belly (Top)?</p>
 
 **If opponent remains flat and defensive without creating frames:**
-- Execute **[[Submissions/Baseball Bat Choke/Attacker|Baseball Bat Choke]]** → [[game-over]] (Probability: 55%)
+- Execute **[[Submissions/Baseball Bat Choke|Baseball Bat Choke]]** → [[game-over]] (Probability: 55%)
 - Execute **[[Transitions/KOB to Mount/Attacker|KOB to Mount]]** → [[Positions/Mount]] (Probability: 65%)
 
 
 **If opponent pushes against knee or creates frames with arms:**
 - Execute **[[Transitions/Far Side Armbar from KOB/Attacker|Far Side Armbar from KOB]]** → [[Positions/Armbar Control]] (Probability: 60%)
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 55%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 55%)
 
 
 **If opponent turns to side attempting to escape:**

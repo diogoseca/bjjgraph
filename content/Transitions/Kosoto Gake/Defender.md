@@ -185,6 +185,8 @@ Defending Kosoto Gake requires early recognition and immediate action because th
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Kosoto Gake/Attacker|Kosoto Gake as the attacker]] · **Both sides**: [[Transitions/Kosoto Gake|Kosoto Gake]]
+
 </section>
 
 

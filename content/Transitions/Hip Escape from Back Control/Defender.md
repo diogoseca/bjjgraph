@@ -160,6 +160,8 @@ As the back controller defending against the hip escape, your objective is to ma
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Bottom)
 
+**Other side**: [[Transitions/Hip Escape from Back Control/Attacker|Hip Escape from Back Control as the attacker]] · **Both sides**: [[Transitions/Hip Escape from Back Control|Hip Escape from Back Control]]
+
 </section>
 
 

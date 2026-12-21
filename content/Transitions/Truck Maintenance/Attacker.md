@@ -213,6 +213,8 @@ Maintaining the Truck from the top requires continuous management of three inter
 
 **From Position**: [[Positions/Twister Control/Truck]] (Top)
 
+**Other side**: [[Transitions/Truck Maintenance/Defender|Truck Maintenance as the defender]] · **Both sides**: [[Transitions/Truck Maintenance|Truck Maintenance]]
+
 </section>
 
 

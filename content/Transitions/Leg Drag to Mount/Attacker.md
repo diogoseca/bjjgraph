@@ -205,6 +205,8 @@ From a competitive standpoint, the leg drag to mount sequence scores points imme
 
 **From Position**: [[Positions/Leg Drag Control]] (Top)
 
+**Other side**: [[Transitions/Leg Drag to Mount/Defender|Leg Drag to Mount as the defender]] · **Both sides**: [[Transitions/Leg Drag to Mount|Leg Drag to Mount]]
+
 </section>
 
 

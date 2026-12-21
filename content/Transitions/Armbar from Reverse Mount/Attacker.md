@@ -207,6 +207,8 @@ Attacking the armbar from reverse mount requires a fundamentally different appro
 
 **From Position**: [[Positions/Reverse Mount]] (Top)
 
+**Other side**: [[Transitions/Armbar from Reverse Mount/Defender|Armbar from Reverse Mount as the defender]] · **Both sides**: [[Transitions/Armbar from Reverse Mount|Armbar from Reverse Mount]]
+
 </section>
 
 

@@ -213,6 +213,8 @@ As the attacker executing the pummeling escape, your objective is to systematica
 
 **From Position**: [[Positions/Body Lock]] (Bottom)
 
+**Other side**: [[Transitions/Pummeling Escape from Body Lock/Defender|Pummeling Escape from Body Lock as the defender]] · **Both sides**: [[Transitions/Pummeling Escape from Body Lock|Pummeling Escape from Body Lock]]
+
 </section>
 
 

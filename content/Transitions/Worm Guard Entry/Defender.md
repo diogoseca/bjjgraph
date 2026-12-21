@@ -183,6 +183,8 @@ When prevention fails and the bottom player begins threading, your options narro
 
 **Opponent's Starting Position**: [[Positions/Lapel Guard]] (Bottom)
 
+**Other side**: [[Transitions/Worm Guard Entry/Attacker|Worm Guard Entry as the attacker]] · **Both sides**: [[Transitions/Worm Guard Entry|Worm Guard Entry]]
+
 </section>
 
 

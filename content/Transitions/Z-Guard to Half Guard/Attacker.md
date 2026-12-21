@@ -207,6 +207,8 @@ As the bottom player executing the Z-Guard to Half Guard transition, your primar
 
 **From Position**: [[Positions/Z-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Z-Guard to Half Guard/Defender|Z-Guard to Half Guard as the defender]] · **Both sides**: [[Transitions/Z-Guard to Half Guard|Z-Guard to Half Guard]]
+
 </section>
 
 

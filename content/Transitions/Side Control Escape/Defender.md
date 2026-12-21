@@ -173,6 +173,8 @@ The Side Control Escape Defender is the top player working to maintain dominant 
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Side Control Escape/Attacker|Side Control Escape as the attacker]] · **Both sides**: [[Transitions/Side Control Escape|Side Control Escape]]
+
 </section>
 
 

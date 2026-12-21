@@ -217,6 +217,8 @@ Executing the Sweep from Clamp Guard requires understanding how arm isolation fu
 
 **From Position**: [[Positions/Clamp Guard]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Clamp Guard/Defender|Sweep from Clamp Guard as the defender]] · **Both sides**: [[Transitions/Sweep from Clamp Guard|Sweep from Clamp Guard]]
+
 </section>
 
 

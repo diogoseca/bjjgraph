@@ -217,6 +217,8 @@ As the player caught in the triangle, your primary objective is recovering spina
 
 **From Position**: [[Positions/Triangle Control]] (Top)
 
+**Other side**: [[Transitions/Posture Up from Triangle/Defender|Posture Up from Triangle as the defender]] · **Both sides**: [[Transitions/Posture Up from Triangle|Posture Up from Triangle]]
+
 </section>
 
 

@@ -228,6 +228,8 @@ Attacking with the standing guillotine from clinch requires understanding the pr
 **From Position**: [[Positions/Clinch]] (Top)
 
 
+**Other side**: [[Submissions/Guillotine Choke/from Clinch/Defender|Guillotine Choke from Clinch as the defender]] · **Both sides**: [[Submissions/Guillotine Choke/from Clinch|Guillotine Choke from Clinch]]
+
 </section>
 
 

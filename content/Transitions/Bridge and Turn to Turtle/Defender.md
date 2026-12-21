@@ -164,6 +164,8 @@ Understanding the biomechanics of the escape allows you to anticipate and counte
 
 **Opponent's Starting Position**: [[Positions/North-South]] (Bottom)
 
+**Other side**: [[Transitions/Bridge and Turn to Turtle/Attacker|Bridge and Turn to Turtle as the attacker]] · **Both sides**: [[Transitions/Bridge and Turn to Turtle|Bridge and Turn to Turtle]]
+
 </section>
 
 

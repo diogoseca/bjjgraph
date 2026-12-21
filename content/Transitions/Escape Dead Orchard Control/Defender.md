@@ -146,6 +146,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **Opponent's Starting Position**: [[Positions/Dead Orchard Control]] (Top)
 
+**Other side**: [[Transitions/Escape Dead Orchard Control/Attacker|Escape Dead Orchard Control as the attacker]] · **Both sides**: [[Transitions/Escape Dead Orchard Control|Escape Dead Orchard Control]]
+
 </section>
 
 

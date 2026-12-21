@@ -164,6 +164,8 @@ Strategically, the defender should view the opponent's stack attempt as a transi
 
 **Opponent's Starting Position**: [[Positions/Ringworm Guard]] (Top)
 
+**Other side**: [[Transitions/Stack Pass with Lapel Control Negation/Attacker|Stack Pass with Lapel Control Negation as the attacker]] · **Both sides**: [[Transitions/Stack Pass with Lapel Control Negation|Stack Pass with Lapel Control Negation]]
+
 </section>
 
 

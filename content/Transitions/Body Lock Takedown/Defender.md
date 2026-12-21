@@ -175,6 +175,8 @@ Defending the Body Lock Takedown requires recognizing the attacker's setup cues 
 
 **Opponent's Starting Position**: [[Positions/Body Lock]] (Top)
 
+**Other side**: [[Transitions/Body Lock Takedown/Attacker|Body Lock Takedown as the attacker]] · **Both sides**: [[Transitions/Body Lock Takedown|Body Lock Takedown]]
+
 </section>
 
 

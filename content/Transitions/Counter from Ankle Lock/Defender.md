@@ -181,6 +181,8 @@ As the person applying the straight ankle lock, defending against your opponent'
 
 **Opponent's Starting Position**: [[Positions/Straight Ankle Lock Control]] (Top)
 
+**Other side**: [[Transitions/Counter from Ankle Lock/Attacker|Counter from Ankle Lock as the attacker]] · **Both sides**: [[Transitions/Counter from Ankle Lock|Counter from Ankle Lock]]
+
 </section>
 
 

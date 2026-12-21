@@ -190,6 +190,8 @@ Critical safety awareness is paramount when defending kneebars. If your opponent
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Kneebar/from Guard/Attacker|Kneebar from Guard as the attacker]] · **Both sides**: [[Submissions/Kneebar/from Guard|Kneebar from Guard]]
+
 </section>
 
 

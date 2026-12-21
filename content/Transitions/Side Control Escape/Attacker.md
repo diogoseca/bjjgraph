@@ -221,6 +221,8 @@ The Side Control Escape from the attacker's perspective is a systematic defensiv
 
 **From Position**: [[Positions/Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Side Control Escape/Defender|Side Control Escape as the defender]] · **Both sides**: [[Transitions/Side Control Escape|Side Control Escape]]
+
 </section>
 
 

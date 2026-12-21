@@ -201,6 +201,8 @@ Executing the Transition to Old School requires methodical establishment of thre
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Half Guard to Old School/Defender|Half Guard to Old School as the defender]] · **Both sides**: [[Transitions/Half Guard to Old School|Half Guard to Old School]]
+
 </section>
 
 

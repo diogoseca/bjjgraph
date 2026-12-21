@@ -192,6 +192,8 @@ Headquarters offers a systematic approach to bypassing various guard configurati
 
 This position represents a fundamental evolution in guard passing theory, moving away from commitment-heavy explosive passes toward measured, reactive approaches that maintain safety while threatening multiple directions simultaneously. The passer can probe defenses methodically, returning to headquarters between attempts rather than overcommitting to single directions, creating grinding systematic pressure that exhausts defensive options over time.
 
+**Other side**: [[Positions/Headquarters Position/Bottom|Headquarters Position from the bottom]] · **Both sides**: [[Positions/Headquarters Position|Headquarters Position]]
+
 </section>
 
 

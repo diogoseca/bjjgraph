@@ -193,6 +193,8 @@ Once the shot is initiated, the defender's response must be immediate and mechan
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Double Leg Entry/Attacker|Double Leg Entry as the attacker]] · **Both sides**: [[Transitions/Double Leg Entry|Double Leg Entry]]
+
 </section>
 
 

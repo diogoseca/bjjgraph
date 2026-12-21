@@ -207,6 +207,8 @@ As the attacker executing the Transition to Diamond Guard, your objective is to 
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Transition to Diamond Guard/Defender|Transition to Diamond Guard as the defender]] · **Both sides**: [[Transitions/Transition to Diamond Guard|Transition to Diamond Guard]]
+
 </section>
 
 

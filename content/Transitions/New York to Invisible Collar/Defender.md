@@ -197,6 +197,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/New York]] (Bottom)
 
+**Other side**: [[Transitions/New York to Invisible Collar/Attacker|New York to Invisible Collar as the attacker]] · **Both sides**: [[Transitions/New York to Invisible Collar|New York to Invisible Collar]]
+
 </section>
 
 

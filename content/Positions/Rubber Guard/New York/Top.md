@@ -177,6 +177,8 @@ The psychological element of New York Top is significant. Many top players becom
 
 From a learning progression standpoint, developing effective New York Top defense requires 80-120 hours of specific positional training, significantly more than most guard defense positions. The position's complexity and the variety of submission threats make it one of the more time-intensive defensive skills to master in Brazilian Jiu-Jitsu.
 
+**Other side**: [[Positions/Rubber Guard/New York/Bottom|New York from the bottom]] · **Both sides**: [[Positions/Rubber Guard/New York|New York]]
+
 </section>
 
 

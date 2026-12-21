@@ -227,6 +227,8 @@ As the attacker executing the Pass Half Butterfly, your objective is to systemat
 
 **From Position**: [[Positions/Butterfly Guard/Half Butterfly]] (Top)
 
+**Other side**: [[Transitions/Pass Half Butterfly/Defender|Pass Half Butterfly as the defender]] · **Both sides**: [[Transitions/Pass Half Butterfly|Pass Half Butterfly]]
+
 </section>
 
 

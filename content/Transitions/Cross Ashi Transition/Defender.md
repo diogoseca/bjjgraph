@@ -164,6 +164,8 @@ Advanced defenders view the Cross Ashi Transition as one of the most exploitable
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Cross Ashi Transition/Attacker|Cross Ashi Transition as the attacker]] · **Both sides**: [[Transitions/Cross Ashi Transition|Cross Ashi Transition]]
+
 </section>
 
 

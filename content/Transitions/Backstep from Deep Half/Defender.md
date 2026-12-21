@@ -181,6 +181,8 @@ As the deep half guard bottom player, the backstep represents one of the most da
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Deep Half Guard]] (Top)
 
+**Other side**: [[Transitions/Backstep from Deep Half/Attacker|Backstep from Deep Half as the attacker]] · **Both sides**: [[Transitions/Backstep from Deep Half|Backstep from Deep Half]]
+
 </section>
 
 

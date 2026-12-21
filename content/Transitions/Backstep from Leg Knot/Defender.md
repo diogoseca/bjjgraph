@@ -160,6 +160,8 @@ As the defender against the Backstep from Leg Knot, your primary objective is to
 
 **Opponent's Starting Position**: [[Positions/Leg Knot]] (Top)
 
+**Other side**: [[Transitions/Backstep from Leg Knot/Attacker|Backstep from Leg Knot as the attacker]] · **Both sides**: [[Transitions/Backstep from Leg Knot|Backstep from Leg Knot]]
+
 </section>
 
 

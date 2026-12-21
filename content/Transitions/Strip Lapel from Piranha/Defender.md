@@ -152,6 +152,8 @@ As the bottom player defending against the Strip Lapel from Piranha, your goal i
 
 **Opponent's Starting Position**: [[Positions/Piranha Guard]] (Top)
 
+**Other side**: [[Transitions/Strip Lapel from Piranha/Attacker|Strip Lapel from Piranha as the attacker]] · **Both sides**: [[Transitions/Strip Lapel from Piranha|Strip Lapel from Piranha]]
+
 </section>
 
 

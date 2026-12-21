@@ -185,6 +185,8 @@ Defending Osoto Gari requires understanding the throw's mechanical sequence so y
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Osoto Gari/Attacker|Osoto Gari as the attacker]] · **Both sides**: [[Transitions/Osoto Gari|Osoto Gari]]
+
 </section>
 
 

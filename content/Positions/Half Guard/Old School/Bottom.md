@@ -167,6 +167,8 @@ The position represents a fundamental component of the 10th Planet half guard sy
 
 Old School Bottom is considered a transitional attacking position rather than a static control position. Practitioners typically enter this position with the specific intent of executing the Old School sweep, using the lockdown to prevent the opponent from establishing a strong base while the underhook and head control create the sweeping lever. Success depends on timing the sweep during the opponent's weight shift and maintaining tight connection throughout the rotation.
 
+**Other side**: [[Positions/Half Guard/Old School/Top|Old School from the top]] · **Both sides**: [[Positions/Half Guard/Old School|Old School]]
+
 </section>
 
 

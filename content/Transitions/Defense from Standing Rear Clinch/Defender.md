@@ -152,6 +152,8 @@ As the person maintaining the standing rear clinch, your role is to shut down th
 
 **Opponent's Starting Position**: [[Positions/Standing Rear Clinch]] (Bottom)
 
+**Other side**: [[Transitions/Defense from Standing Rear Clinch/Attacker|Defense from Standing Rear Clinch as the attacker]] · **Both sides**: [[Transitions/Defense from Standing Rear Clinch|Defense from Standing Rear Clinch]]
+
 </section>
 
 

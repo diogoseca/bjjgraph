@@ -193,6 +193,8 @@ The defender's primary strategic framework centers on posture maintenance and ar
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Closed Guard to Triangle/Attacker|Closed Guard to Triangle as the attacker]] · **Both sides**: [[Transitions/Closed Guard to Triangle|Closed Guard to Triangle]]
+
 </section>
 
 

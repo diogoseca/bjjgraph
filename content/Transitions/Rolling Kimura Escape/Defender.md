@@ -181,6 +181,8 @@ As the Kimura attacker (defender against the rolling escape), your primary conce
 
 **Opponent's Starting Position**: [[Positions/Kimura Trap]] (Bottom)
 
+**Other side**: [[Transitions/Rolling Kimura Escape/Attacker|Rolling Kimura Escape as the attacker]] · **Both sides**: [[Transitions/Rolling Kimura Escape|Rolling Kimura Escape]]
+
 </section>
 
 

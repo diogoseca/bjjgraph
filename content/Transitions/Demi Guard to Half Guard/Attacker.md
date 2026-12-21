@@ -172,6 +172,8 @@ You are underneath as Demi's lapel connection becomes unreliable. Recover a conv
 
 **From Position**: [[Positions/Demi Guard]] (Bottom)
 
+**Other side**: [[Transitions/Demi Guard to Half Guard/Defender|Demi Guard to Half Guard as the defender]] · **Both sides**: [[Transitions/Demi Guard to Half Guard|Demi Guard to Half Guard]]
+
 </section>
 
 

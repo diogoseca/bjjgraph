@@ -211,6 +211,8 @@ The mechanical foundation relies on posting, driving upward through the legs whi
 
 **From Position**: [[Positions/Front Headlock]] (Bottom)
 
+**Other side**: [[Transitions/Stand and Circle Away/Defender|Stand and Circle Away as the defender]] · **Both sides**: [[Transitions/Stand and Circle Away|Stand and Circle Away]]
+
 </section>
 
 

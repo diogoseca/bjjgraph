@@ -199,6 +199,8 @@ If posture control is lost, use a short hip escape behind your shoulder frame to
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Zombie]] (Top)
 
+**Other side**: [[Transitions/Posture Recovery from Zombie/Attacker|Posture Recovery from Zombie as the attacker]] · **Both sides**: [[Transitions/Posture Recovery from Zombie|Posture Recovery from Zombie]]
+
 </section>
 
 

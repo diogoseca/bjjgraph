@@ -180,6 +180,8 @@ Leg Knot Top Position represents an advanced leg entanglement configuration wher
 
 The strategic value of Leg Knot Top lies in its ability to create submission opportunities while neutralizing the opponent's defensive leg movements. Unlike simpler leg entanglements where the bottom player retains some freedom of movement, the leg knot configuration actively restricts hip rotation, knee extension, and ankle mobility through systematic crossing and pressure application. This position exemplifies modern leg lock methodology where control precedes finishing, allowing the top player to work methodically through their submission sequence without rushing or forcing techniques. The position requires sophisticated understanding of leg mechanics, pressure application, and systematic progression through defensive layers.
 
+**Other side**: [[Positions/Leg Knot/Bottom|Leg Knot from the bottom]] · **Both sides**: [[Positions/Leg Knot|Leg Knot]]
+
 </section>
 
 
@@ -256,8 +258,8 @@ The strategic value of Leg Knot Top lies in its ability to create submission opp
 <p class="section-subtitle">What should you do from Leg Knot (Top)?</p>
 
 **If opponent attempts to extract trapped leg by pulling knee toward chest:**
-- Execute **[[Submissions/Heel Hook/Attacker|Heel Hook]]** → [[Positions/Ashi Garami/Saddle]] (Probability: 65%)
-- Execute **[[Estima Lock Setup/Attacker|Estima Lock Setup]]** → [[Positions/Ashi Garami/Saddle]] (Probability: 70%)
+- Execute **[[Submissions/Heel Hook|Heel Hook]]** → [[Positions/Ashi Garami/Saddle]] (Probability: 65%)
+- Execute **Estima Lock Setup** → [[Positions/Ashi Garami/Saddle]] (Probability: 70%)
 
 
 **If opponent pushes away with free leg or attempts to sit up and create distance:**
@@ -267,12 +269,12 @@ The strategic value of Leg Knot Top lies in its ability to create submission opp
 
 **If opponent rotates hip outward or straightens trapped leg defensively:**
 - Execute **[[Transitions/Inside Heel Hook from Ushiro/Attacker|Inside Heel Hook from Ushiro]]** → [[Positions/Ashi Garami/Inside Ashi-Garami]] (Probability: 70%)
-- Execute **[[Submissions/Toe Hold/Attacker|Toe Hold]]** → [[Positions/Leg Entanglement]] (Probability: 50%)
+- Execute **[[Submissions/Toe Hold|Toe Hold]]** → [[Positions/Leg Entanglement]] (Probability: 50%)
 
 
 **If opponent maintains defensive posture with flexed knee and protected heel:**
 - Execute **[[Transitions/Kneebar/Attacker|Kneebar]]** → [[Positions/Kneebar Control]] (Probability: 55%)
-- Execute **[[Estima Lock Setup/Attacker|Estima Lock Setup]]** → [[Positions/Ashi Garami/Saddle]] (Probability: 65%)
+- Execute **Estima Lock Setup** → [[Positions/Ashi Garami/Saddle]] (Probability: 65%)
 
 
 

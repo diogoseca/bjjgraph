@@ -207,6 +207,8 @@ From turtle top, the flatten is your structural answer to an opponent who is shu
 
 **From Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Turtle Flatten to Side Control/Defender|Turtle Flatten to Side Control as the defender]] · **Both sides**: [[Transitions/Turtle Flatten to Side Control|Turtle Flatten to Side Control]]
+
 </section>
 
 

@@ -152,6 +152,8 @@ Defending the Rubber Guard Sweep from top position requires understanding the sw
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard]] (Bottom)
 
+**Other side**: [[Transitions/Rubber Guard Sweep/Attacker|Rubber Guard Sweep as the attacker]] · **Both sides**: [[Transitions/Rubber Guard Sweep|Rubber Guard Sweep]]
+
 </section>
 
 

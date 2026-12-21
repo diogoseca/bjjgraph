@@ -217,6 +217,8 @@ As the attacker executing the Hitchhiker Escape, your objective is to exploit th
 
 **From Position**: [[Positions/Armbar Control]] (Bottom)
 
+**Other side**: [[Transitions/Hitchhiker Escape from Armbar/Defender|Hitchhiker Escape from Armbar as the defender]] · **Both sides**: [[Transitions/Hitchhiker Escape from Armbar|Hitchhiker Escape from Armbar]]
+
 </section>
 
 

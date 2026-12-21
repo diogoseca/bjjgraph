@@ -160,6 +160,8 @@ Defending the Inside Ashi Entry requires early recognition and immediate action 
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Inside Ashi Entry/Attacker|Inside Ashi Entry as the attacker]] · **Both sides**: [[Transitions/Inside Ashi Entry|Inside Ashi Entry]]
+
 </section>
 
 

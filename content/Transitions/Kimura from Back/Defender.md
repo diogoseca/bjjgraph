@@ -164,6 +164,8 @@ Advanced defenders recognize that the best defense begins before the kimura is f
 
 **Opponent's Starting Position**: [[Positions/Triangle Control/Rear Triangle]] (Top)
 
+**Other side**: [[Transitions/Kimura from Back/Attacker|Kimura from Back as the attacker]] · **Both sides**: [[Transitions/Kimura from Back|Kimura from Back]]
+
 </section>
 
 

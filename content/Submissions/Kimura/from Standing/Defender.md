@@ -182,6 +182,8 @@ Defending the Kimura from Standing demands early recognition and immediate actio
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Standing/Attacker|Kimura from Standing as the attacker]] · **Both sides**: [[Submissions/Kimura/from Standing|Kimura from Standing]]
+
 </section>
 
 

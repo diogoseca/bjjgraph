@@ -183,6 +183,8 @@ Defending the Backstep Pass from Reverse X-Guard requires early recognition of t
 
 **Opponent's Starting Position**: [[Positions/X-Guard/Reverse X-Guard]] (Top)
 
+**Other side**: [[Transitions/Backstep Pass from Reverse X-Guard/Attacker|Backstep Pass from Reverse X-Guard as the attacker]] · **Both sides**: [[Transitions/Backstep Pass from Reverse X-Guard|Backstep Pass from Reverse X-Guard]]
+
 </section>
 
 

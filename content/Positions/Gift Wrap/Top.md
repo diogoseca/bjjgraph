@@ -212,6 +212,8 @@ The Gift Wrap requires technical precision in its establishment and maintenance.
 
 Understanding Gift Wrap Top requires recognizing it as part of a larger submission system rather than a destination position. The arm trap creates opportunities but also requires active pressure and offensive action. Maintaining the Gift Wrap indefinitely without attacking allows the defender time to develop defensive solutions or for the referee to intervene for stalling. The position demands a balance between patient control and aggressive submission hunting.
 
+**Other side**: [[Positions/Gift Wrap/Bottom|Gift Wrap from the bottom]] · **Both sides**: [[Positions/Gift Wrap|Gift Wrap]]
+
 </section>
 
 
@@ -302,32 +304,32 @@ Understanding Gift Wrap Top requires recognizing it as part of a larger submissi
 <p class="section-subtitle">What should you do from Gift Wrap (Top)?</p>
 
 **If opponent is passive and defending neck with free arm only:**
-- Execute **[[Rear Naked Choke Attack/Attacker|Rear Naked Choke Attack]]** → [[game-over]] (Probability: 60%)
+- Execute **Rear Naked Choke Attack** → [[game-over]] (Probability: 60%)
 - Execute **[[Transitions/Gift Wrap to Technical Mount/Attacker|Gift Wrap to Technical Mount]]** → [[Positions/Mount/Technical Mount]] (Probability: 30%)
-- Execute **[[Maintain control and set up body triangle/Attacker|Maintain control and set up body triangle]]** → [[Positions/Back Control/Body Triangle]] (Probability: 55%)
+- Execute **Maintain control and set up body triangle** → [[Positions/Back Control/Body Triangle]] (Probability: 55%)
 
 
 **If opponent is actively trying to recover trapped arm with explosive movements:**
-- Execute **[[Rear Naked Choke as Arm Recovery Creates Opening/Attacker|Rear Naked Choke as Arm Recovery Creates Opening]]** → [[game-over]] (Probability: 65%)
-- Execute **[[Transition to Crucifix/Attacker|Transition to Crucifix]]** → [[Positions/Crucifix]] (Probability: 50%)
-- Execute **[[Reinforce Gift Wrap and Reset Control/Attacker|Reinforce Gift Wrap and Reset Control]]** → [[Positions/Gift Wrap]] (Probability: 45%)
+- Execute **Rear Naked Choke as Arm Recovery Creates Opening** → [[game-over]] (Probability: 65%)
+- Execute **Transition to Crucifix** → [[Positions/Crucifix]] (Probability: 50%)
+- Execute **Reinforce Gift Wrap and Reset Control** → [[Positions/Gift Wrap]] (Probability: 45%)
 
 
 **If opponent overextends free arm attempting to create frames or break grips:**
 - Execute **[[Transitions/Armbar on Free Arm/Attacker|Armbar on Free Arm]]** → [[Positions/Armbar Control]] (Probability: 55%)
 - Execute **[[Transitions/Gift Wrap to Technical Mount/Attacker|Gift Wrap to Technical Mount]]** → [[Positions/Mount/Technical Mount]] (Probability: 45%)
-- Execute **[[Maintain Gift Wrap and Attack Neck/Attacker|Maintain Gift Wrap and Attack Neck]]** → [[game-over]] (Probability: 50%)
+- Execute **Maintain Gift Wrap and Attack Neck** → [[game-over]] (Probability: 50%)
 
 
 **If opponent attempts to turn into attacker or escape hips away:**
-- Execute **[[Follow to Technical Mount/Attacker|Follow to Technical Mount]]** → [[Positions/Mount/Technical Mount]] (Probability: 60%)
-- Execute **[[Transition to Crucifix/Attacker|Transition to Crucifix]]** → [[Positions/Crucifix]] (Probability: 50%)
-- Execute **[[Maintain Gift Wrap and Follow Movement/Attacker|Maintain Gift Wrap and Follow Movement]]** → [[Positions/Gift Wrap]] (Probability: 55%)
+- Execute **Follow to Technical Mount** → [[Positions/Mount/Technical Mount]] (Probability: 60%)
+- Execute **Transition to Crucifix** → [[Positions/Crucifix]] (Probability: 50%)
+- Execute **Maintain Gift Wrap and Follow Movement** → [[Positions/Gift Wrap]] (Probability: 55%)
 
 
 **If opponent rolls to belly exposing back of head and neck:**
-- Execute **[[Short Choke or Rear Naked Choke/Attacker|Short Choke or Rear Naked Choke]]** → [[game-over]] (Probability: 70%)
-- Execute **[[Transition to Crucifix with Arm Trap/Attacker|Transition to Crucifix with Arm Trap]]** → [[Positions/Crucifix]] (Probability: 60%)
+- Execute **Short Choke or Rear Naked Choke** → [[game-over]] (Probability: 70%)
+- Execute **Transition to Crucifix with Arm Trap** → [[Positions/Crucifix]] (Probability: 60%)
 - Execute **[[Transitions/Bow and Arrow Choke Setup/Attacker|Bow and Arrow Choke Setup]]** → [[game-over]] (Probability: 50%)
 
 

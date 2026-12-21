@@ -173,6 +173,8 @@ Defending against the frame and escape from mounted triangle requires the top pl
 
 **Opponent's Starting Position**: [[Positions/Mount/Mounted Triangle]] (Bottom)
 
+**Other side**: [[Transitions/Frame and Escape Mounted Triangle/Attacker|Frame and Escape Mounted Triangle as the attacker]] · **Both sides**: [[Transitions/Frame and Escape Mounted Triangle|Frame and Escape Mounted Triangle]]
+
 </section>
 
 

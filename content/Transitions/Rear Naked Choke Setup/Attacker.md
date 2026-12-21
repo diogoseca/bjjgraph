@@ -217,6 +217,8 @@ From a strategic perspective, the RNC setup integrates seamlessly with other bac
 
 **From Position**: [[Positions/Back Control]] (Top)
 
+**Other side**: [[Transitions/Rear Naked Choke Setup/Defender|Rear Naked Choke Setup as the defender]] · **Both sides**: [[Transitions/Rear Naked Choke Setup|Rear Naked Choke Setup]]
+
 </section>
 
 

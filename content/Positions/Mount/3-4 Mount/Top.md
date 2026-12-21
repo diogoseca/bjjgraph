@@ -167,6 +167,8 @@ This position emerged as practitioners recognized the tactical advantages of mai
 
 Strategically, 3-4 Mount Top excels as both a finishing position and a transitional control point. Advanced practitioners use this position to create submission dilemmas, particularly targeting armbars, Americanas, and collar chokes, while the asymmetric base provides resistance against the most common mount escapes. The position demands precise weight distribution and constant pressure adjustment to prevent the bottom player from recovering guard or escaping to less disadvantageous positions.
 
+**Other side**: [[Positions/Mount/3-4 Mount/Bottom|3-4 Mount from the bottom]] · **Both sides**: [[Positions/Mount/3-4 Mount|3-4 Mount]]
+
 </section>
 
 
@@ -227,12 +229,12 @@ Strategically, 3-4 Mount Top excels as both a finishing position and a transitio
 **If opponent remains flat and passive, accepting bottom position without immediate escape attempts:**
 - Execute **[[Transitions/Consolidate Mount/Attacker|Consolidate Mount]]** → [[Positions/Mount]] (Probability: 75%)
 - Execute **[[Transitions/Mount to Armbar/Attacker|Mount to Armbar]]** → [[Positions/Armbar Control]] (Probability: 60%)
-- Execute **[[Submissions/Americana/Attacker|Americana]]** → [[Positions/Kimura Trap]] (Probability: 50%)
+- Execute **[[Submissions/Americana|Americana]]** → [[Positions/Kimura Trap]] (Probability: 50%)
 
 
 **Else if opponent attempts to bridge explosively or turn into the mounted side to escape:**
-- Execute **[[Submissions/Americana/Attacker|Americana]]** → [[Positions/Kimura Trap]] (Probability: 65%)
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 60%)
+- Execute **[[Submissions/Americana|Americana]]** → [[Positions/Kimura Trap]] (Probability: 65%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 60%)
 - Execute **[[Transitions/Side Control to Mount/Attacker|Side Control to Mount]]** → [[Positions/Side Control]] (Probability: 70%)
 
 
@@ -243,7 +245,7 @@ Strategically, 3-4 Mount Top excels as both a finishing position and a transitio
 
 **Else if opponent successfully frames and begins creating space on the mounted side:**
 - Execute **[[Transitions/Mount to Armbar/Attacker|Mount to Armbar]]** → [[Positions/Armbar Control]] (Probability: 55%)
-- Execute **[[Positions/Mount/Mounted Triangle/Attacker|Mounted Triangle]]** → [[Positions/Mount/Mounted Triangle]] (Probability: 45%)
+- Execute **[[Transitions/Mounted Triangle/Attacker|Mounted Triangle]]** → [[Positions/Mount/Mounted Triangle]] (Probability: 45%)
 - Execute **[[Transitions/Consolidate Mount/Attacker|Consolidate Mount]]** → [[Positions/Mount]] (Probability: 60%)
 
 

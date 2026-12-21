@@ -206,6 +206,8 @@ From a strategic perspective, the best defense against the far side armbar is ne
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Far Side Armbar/from Side Control/Attacker|Far Side Armbar from Side Control as the attacker]] · **Both sides**: [[Submissions/Far Side Armbar/from Side Control|Far Side Armbar from Side Control]]
+
 </section>
 
 

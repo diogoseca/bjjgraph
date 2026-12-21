@@ -162,6 +162,8 @@ The defensive strategy centers on preventing the bottom player from completing t
 
 **Opponent's Starting Position**: [[Positions/Squid Guard]] (Bottom)
 
+**Other side**: [[Transitions/Squid Guard Sweep/Attacker|Squid Guard Sweep as the attacker]] · **Both sides**: [[Transitions/Squid Guard Sweep|Squid Guard Sweep]]
+
 </section>
 
 

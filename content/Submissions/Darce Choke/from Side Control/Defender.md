@@ -170,6 +170,8 @@ Respond as the arm threads under your armpit toward the neck. Keep room around t
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Darce Choke/from Side Control/Attacker|Darce Choke from Side Control as the attacker]] · **Both sides**: [[Submissions/Darce Choke/from Side Control|Darce Choke from Side Control]]
+
 </section>
 
 

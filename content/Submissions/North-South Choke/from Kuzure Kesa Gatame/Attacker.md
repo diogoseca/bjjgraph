@@ -202,6 +202,8 @@ Attacking with the North-South Choke from Kuzure Kesa Gatame requires understand
 **From Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/North-South Choke/from Kuzure Kesa Gatame/Defender|North-South Choke from Kuzure Kesa Gatame as the defender]] · **Both sides**: [[Submissions/North-South Choke/from Kuzure Kesa Gatame|North-South Choke from Kuzure Kesa Gatame]]
+
 </section>
 
 

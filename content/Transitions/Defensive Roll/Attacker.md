@@ -190,6 +190,8 @@ Strategically, this escape must be initiated at the correct moment in the Twiste
 
 **From Position**: [[Positions/Twister Control]] (Bottom)
 
+**Other side**: [[Transitions/Defensive Roll/Defender|Defensive Roll as the defender]] · **Both sides**: [[Transitions/Defensive Roll|Defensive Roll]]
+
 </section>
 
 

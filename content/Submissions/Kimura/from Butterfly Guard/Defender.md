@@ -182,6 +182,8 @@ Defending the Kimura from Butterfly Guard requires early recognition of the grip
 **Opponent's Starting Position**: [[Positions/Butterfly Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Kimura/from Butterfly Guard/Attacker|Kimura from Butterfly Guard as the attacker]] · **Both sides**: [[Submissions/Kimura/from Butterfly Guard|Kimura from Butterfly Guard]]
+
 </section>
 
 

@@ -187,6 +187,8 @@ Defending the Spider Guard Pass means you are the bottom player working to retai
 
 **Opponent's Starting Position**: [[Positions/Spider Guard]] (Top)
 
+**Other side**: [[Transitions/Spider Guard Pass/Attacker|Spider Guard Pass as the attacker]] · **Both sides**: [[Transitions/Spider Guard Pass|Spider Guard Pass]]
+
 </section>
 
 

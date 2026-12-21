@@ -162,6 +162,8 @@ The defensive framework operates on multiple layers: maintaining the ankle grip 
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard/Reverse De La Riva Guard]] (Top)
 
+**Other side**: [[Transitions/RDLR Pass/Attacker|RDLR Pass as the attacker]] · **Both sides**: [[Transitions/RDLR Pass|RDLR Pass]]
+
 </section>
 
 

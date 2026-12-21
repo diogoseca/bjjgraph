@@ -207,6 +207,8 @@ The transition to Truck is a fundamental movement within the 10th Planet Jiu-Jit
 
 **From Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Turtle to Truck/Defender|Turtle to Truck as the defender]] · **Both sides**: [[Transitions/Turtle to Truck|Turtle to Truck]]
+
 </section>
 
 

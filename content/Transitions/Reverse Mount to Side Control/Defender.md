@@ -160,6 +160,8 @@ When the opponent begins rotating from reverse mount toward side control, the de
 
 **Opponent's Starting Position**: [[Positions/Reverse Mount]] (Top)
 
+**Other side**: [[Transitions/Reverse Mount to Side Control/Attacker|Reverse Mount to Side Control as the attacker]] · **Both sides**: [[Transitions/Reverse Mount to Side Control|Reverse Mount to Side Control]]
+
 </section>
 
 

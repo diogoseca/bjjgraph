@@ -185,6 +185,8 @@ From a strategic perspective, consistent single leg defense relies on making the
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Single Leg Entry/Attacker|Single Leg Entry as the attacker]] · **Both sides**: [[Transitions/Single Leg Entry|Single Leg Entry]]
+
 </section>
 
 

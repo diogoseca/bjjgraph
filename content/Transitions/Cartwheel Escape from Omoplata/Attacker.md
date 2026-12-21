@@ -223,6 +223,8 @@ As the attacker executing the Cartwheel Escape, your objective is to exploit the
 
 **From Position**: [[Positions/Omoplata Control]] (Bottom)
 
+**Other side**: [[Transitions/Cartwheel Escape from Omoplata/Defender|Cartwheel Escape from Omoplata as the defender]] · **Both sides**: [[Transitions/Cartwheel Escape from Omoplata|Cartwheel Escape from Omoplata]]
+
 </section>
 
 

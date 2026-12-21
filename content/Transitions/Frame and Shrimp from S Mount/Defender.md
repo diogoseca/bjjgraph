@@ -152,6 +152,8 @@ As the S Mount top practitioner, defending against the Frame and Shrimp escape m
 
 **Opponent's Starting Position**: [[Positions/Mount/S Mount]] (Bottom)
 
+**Other side**: [[Transitions/Frame and Shrimp from S Mount/Attacker|Frame and Shrimp from S Mount as the attacker]] · **Both sides**: [[Transitions/Frame and Shrimp from S Mount|Frame and Shrimp from S Mount]]
+
 </section>
 
 

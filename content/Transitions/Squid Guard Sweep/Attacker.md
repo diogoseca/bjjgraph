@@ -223,6 +223,8 @@ The Squid Guard Sweep attacker operates from bottom position with established la
 
 **From Position**: [[Positions/Squid Guard]] (Bottom)
 
+**Other side**: [[Transitions/Squid Guard Sweep/Defender|Squid Guard Sweep as the defender]] · **Both sides**: [[Transitions/Squid Guard Sweep|Squid Guard Sweep]]
+
 </section>
 
 

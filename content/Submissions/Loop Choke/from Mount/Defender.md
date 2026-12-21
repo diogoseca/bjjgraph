@@ -182,6 +182,8 @@ Defending the Loop Choke from Mount requires immediate recognition and proactive
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
 
 
+**Other side**: [[Submissions/Loop Choke/from Mount/Attacker|Loop Choke from Mount as the attacker]] · **Both sides**: [[Submissions/Loop Choke/from Mount|Loop Choke from Mount]]
+
 </section>
 
 

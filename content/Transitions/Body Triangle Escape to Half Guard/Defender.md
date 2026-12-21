@@ -160,6 +160,8 @@ As the defender in the Body Triangle Escape to Half Guard, you are the back cont
 
 **Opponent's Starting Position**: [[Positions/Back Control/Body Triangle]] (Bottom)
 
+**Other side**: [[Transitions/Body Triangle Escape to Half Guard/Attacker|Body Triangle Escape to Half Guard as the attacker]] · **Both sides**: [[Transitions/Body Triangle Escape to Half Guard|Body Triangle Escape to Half Guard]]
+
 </section>
 
 

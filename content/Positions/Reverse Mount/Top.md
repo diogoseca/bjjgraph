@@ -174,6 +174,8 @@ The defining characteristic of reverse mount is the backward orientation: the to
 
 The position's main strategic value is as a stepping stone rather than a destination. Experienced practitioners recognize reverse mount immediately and flow smoothly to standard mount (simply turning to face forward) or back control (inserting hooks from the reverse position). Attempting to hold reverse mount for extended periods typically results in increased escape success for the opponent. The position's moderate risk level reflects its transitional nature - dominant enough to score points and create submissions, but vulnerable enough to require quick decision-making about which superior position to convert to.
 
+**Other side**: [[Positions/Reverse Mount/Bottom|Reverse Mount from the bottom]] · **Both sides**: [[Positions/Reverse Mount|Reverse Mount]]
+
 </section>
 
 

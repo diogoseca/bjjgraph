@@ -181,6 +181,8 @@ The Triangle Escape Defender perspective covers the bottom player's strategy for
 
 **Opponent's Starting Position**: [[Positions/Triangle Control]] (Top)
 
+**Other side**: [[Transitions/Triangle Escape/Attacker|Triangle Escape as the attacker]] · **Both sides**: [[Transitions/Triangle Escape|Triangle Escape]]
+
 </section>
 
 

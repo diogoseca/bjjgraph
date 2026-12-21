@@ -219,6 +219,8 @@ The New York overhook can control one posting arm after the pummel, but it does 
 
 **From Position**: [[Positions/Rubber Guard/Zombie]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Zombie Guard/Defender|Sweep from Zombie Guard as the defender]] · **Both sides**: [[Transitions/Sweep from Zombie Guard|Sweep from Zombie Guard]]
+
 </section>
 
 

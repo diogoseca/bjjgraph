@@ -152,6 +152,8 @@ As the top player in reverse half guard, your opponent's inversion attempt repre
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Reverse Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Invert from Reverse Half Guard/Attacker|Invert from Reverse Half Guard as the attacker]] · **Both sides**: [[Transitions/Invert from Reverse Half Guard|Invert from Reverse Half Guard]]
+
 </section>
 
 

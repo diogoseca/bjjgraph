@@ -211,6 +211,8 @@ Kosoto Gari (Minor Outer Reap) is a fundamental judo-derived foot sweep that has
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Kosoto Gari/Defender|Kosoto Gari as the defender]] · **Both sides**: [[Transitions/Kosoto Gari|Kosoto Gari]]
+
 </section>
 
 

@@ -215,6 +215,8 @@ The strategic value of this transition lies in its forcing function—the oppone
 
 **From Position**: [[Positions/Mount/S Mount]] (Top)
 
+**Other side**: [[Transitions/Gift Wrap to Back/Defender|Gift Wrap to Back as the defender]] · **Both sides**: [[Transitions/Gift Wrap to Back|Gift Wrap to Back]]
+
 </section>
 
 

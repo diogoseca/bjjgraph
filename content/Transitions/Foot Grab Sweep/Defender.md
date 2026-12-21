@@ -164,6 +164,8 @@ Defensive success depends on disciplined base management, active grip fighting, 
 
 **Opponent's Starting Position**: [[Positions/Seated Guard]] (Bottom)
 
+**Other side**: [[Transitions/Foot Grab Sweep/Attacker|Foot Grab Sweep as the attacker]] · **Both sides**: [[Transitions/Foot Grab Sweep|Foot Grab Sweep]]
+
 </section>
 
 

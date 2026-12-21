@@ -207,6 +207,8 @@ Executing the knee slice from butterfly half guard top requires a disciplined se
 
 **From Position**: [[Positions/Half Guard/Butterfly Half Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Slice from Butterfly Half/Defender|Knee Slice from Butterfly Half as the defender]] · **Both sides**: [[Transitions/Knee Slice from Butterfly Half|Knee Slice from Butterfly Half]]
+
 </section>
 
 

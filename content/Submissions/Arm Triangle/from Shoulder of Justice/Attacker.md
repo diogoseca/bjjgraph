@@ -238,6 +238,8 @@ Executing the Arm Triangle from Shoulder of Justice requires recognizing when th
 **From Position**: [[Positions/Shoulder of Justice]] (Top)
 
 
+**Other side**: [[Submissions/Arm Triangle/from Shoulder of Justice/Defender|Arm Triangle from Shoulder of Justice as the defender]] · **Both sides**: [[Submissions/Arm Triangle/from Shoulder of Justice|Arm Triangle from Shoulder of Justice]]
+
 </section>
 
 

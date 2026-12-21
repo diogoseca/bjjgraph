@@ -173,6 +173,8 @@ The Backstep from K-Guard Defender perspective addresses the bottom player's res
 
 **Opponent's Starting Position**: [[Positions/K-Guard]] (Top)
 
+**Other side**: [[Transitions/Backstep from K-Guard/Attacker|Backstep from K-Guard as the attacker]] · **Both sides**: [[Transitions/Backstep from K-Guard|Backstep from K-Guard]]
+
 </section>
 
 

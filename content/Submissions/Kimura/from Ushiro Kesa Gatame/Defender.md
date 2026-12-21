@@ -182,6 +182,8 @@ Defending the Kimura from Ushiro Kesa Gatame requires recognizing the grip trans
 **Opponent's Starting Position**: [[Positions/Side Control/Ushiro Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Ushiro Kesa Gatame/Attacker|Kimura from Ushiro Kesa Gatame as the attacker]] · **Both sides**: [[Submissions/Kimura/from Ushiro Kesa Gatame|Kimura from Ushiro Kesa Gatame]]
+
 </section>
 
 

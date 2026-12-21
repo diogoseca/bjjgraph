@@ -160,6 +160,8 @@ As the defender trapped in the opponent's Rubber Guard, your priority when they 
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard]] (Bottom)
 
+**Other side**: [[Transitions/New York Entry from Rubber Guard/Attacker|New York Entry from Rubber Guard as the attacker]] · **Both sides**: [[Transitions/New York Entry from Rubber Guard|New York Entry from Rubber Guard]]
+
 </section>
 
 

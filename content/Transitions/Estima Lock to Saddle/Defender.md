@@ -164,6 +164,8 @@ Successful defense requires balancing two competing demands: defending the origi
 
 **Opponent's Starting Position**: [[Positions/Estima Lock Control]] (Top)
 
+**Other side**: [[Transitions/Estima Lock to Saddle/Attacker|Estima Lock to Saddle as the attacker]] · **Both sides**: [[Transitions/Estima Lock to Saddle|Estima Lock to Saddle]]
+
 </section>
 
 

@@ -184,6 +184,8 @@ Strategically, Head Extraction to Posture represents more than simple survival. 
 
 **From Position**: [[Positions/Gogoplata Control]] (Top)
 
+**Other side**: [[Transitions/Head Extraction to Posture/Defender|Head Extraction to Posture as the defender]] · **Both sides**: [[Transitions/Head Extraction to Posture|Head Extraction to Posture]]
+
 </section>
 
 

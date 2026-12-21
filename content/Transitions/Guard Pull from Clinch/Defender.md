@@ -181,6 +181,8 @@ As the defender against a guard pull from clinch, your primary objective is to e
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Bottom)
 
+**Other side**: [[Transitions/Guard Pull from Clinch/Attacker|Guard Pull from Clinch as the attacker]] · **Both sides**: [[Transitions/Guard Pull from Clinch|Guard Pull from Clinch]]
+
 </section>
 
 

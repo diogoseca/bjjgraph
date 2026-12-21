@@ -192,6 +192,8 @@ Defending the short choke from body triangle presents a layered challenge that c
 **Opponent's Starting Position**: [[Positions/Back Control/Body Triangle]] (Top)
 
 
+**Other side**: [[Submissions/Short Choke/from Body Triangle/Attacker|Short Choke from Body Triangle as the attacker]] · **Both sides**: [[Submissions/Short Choke/from Body Triangle|Short Choke from Body Triangle]]
+
 </section>
 
 

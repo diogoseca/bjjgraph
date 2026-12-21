@@ -202,6 +202,8 @@ Attacking the Guillotine Choke from Butterfly Guard combines the sweeping threat
 **From Position**: [[Positions/Butterfly Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Guillotine Choke/from Butterfly Guard/Defender|Guillotine Choke from Butterfly Guard as the defender]] · **Both sides**: [[Submissions/Guillotine Choke/from Butterfly Guard|Guillotine Choke from Butterfly Guard]]
+
 </section>
 
 

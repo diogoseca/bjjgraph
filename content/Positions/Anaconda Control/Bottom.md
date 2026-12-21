@@ -198,6 +198,8 @@ The bottom player's primary objectives are to prevent the choke from being locke
 
 This position often occurs during scrambles from turtle, failed takedown attempts, or transitions from other front headlock positions, and represents one of the most dangerous control positions in modern no-gi grappling. The defensive hierarchy must prioritize survival over escape: first prevent the choke from tightening, then create breathing space, and finally work systematic escape to guard or neutral position. Time is critical - once the position is fully locked, escape becomes exponentially more difficult.
 
+**Other side**: [[Positions/Anaconda Control/Top|Anaconda Control from the top]] · **Both sides**: [[Positions/Anaconda Control|Anaconda Control]]
+
 </section>
 
 

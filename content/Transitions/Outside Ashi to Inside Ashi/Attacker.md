@@ -207,6 +207,8 @@ As the attacker executing the Outside Ashi to Inside Ashi transition, you are th
 
 **From Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Outside Ashi to Inside Ashi/Defender|Outside Ashi to Inside Ashi as the defender]] · **Both sides**: [[Transitions/Outside Ashi to Inside Ashi|Outside Ashi to Inside Ashi]]
+
 </section>
 
 

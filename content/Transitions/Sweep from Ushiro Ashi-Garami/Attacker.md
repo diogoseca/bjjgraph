@@ -192,6 +192,8 @@ Executing the Sweep from Ushiro Ashi-Garami demands precise timing to exploit th
 
 **From Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Ushiro Ashi-Garami/Defender|Sweep from Ushiro Ashi-Garami as the defender]] · **Both sides**: [[Transitions/Sweep from Ushiro Ashi-Garami|Sweep from Ushiro Ashi-Garami]]
+
 </section>
 
 

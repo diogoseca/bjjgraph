@@ -182,6 +182,8 @@ Defending the heel hook from Cross Ashi-Garami demands immediate recognition of 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Top)
 
 
+**Other side**: [[Submissions/Heel Hook/from Cross Ashi-Garami/Attacker|Heel Hook from Cross Ashi-Garami as the attacker]] · **Both sides**: [[Submissions/Heel Hook/from Cross Ashi-Garami|Heel Hook from Cross Ashi-Garami]]
+
 </section>
 
 

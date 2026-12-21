@@ -185,6 +185,8 @@ When prevention fails and the sweep is in motion, your defensive options narrow 
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Scissor Sweep/Attacker|Scissor Sweep as the attacker]] · **Both sides**: [[Transitions/Scissor Sweep|Scissor Sweep]]
+
 </section>
 
 

@@ -238,6 +238,8 @@ Attacking the omoplata from Russian Leg Lasso leverages the existing lasso confi
 **From Position**: [[Positions/Lasso Guard/Russian Leg Lasso]] (Bottom)
 
 
+**Other side**: [[Submissions/Omoplata/from Russian Leg Lasso/Defender|Omoplata from Russian Leg Lasso as the defender]] · **Both sides**: [[Submissions/Omoplata/from Russian Leg Lasso|Omoplata from Russian Leg Lasso]]
+
 </section>
 
 

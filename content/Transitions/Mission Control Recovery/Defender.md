@@ -164,6 +164,8 @@ Strategically, preventing Mission Control Recovery breaks the rubber guard cycle
 
 **Opponent's Starting Position**: [[Positions/Gogoplata Control]] (Bottom)
 
+**Other side**: [[Transitions/Mission Control Recovery/Attacker|Mission Control Recovery as the attacker]] · **Both sides**: [[Transitions/Mission Control Recovery|Mission Control Recovery]]
+
 </section>
 
 

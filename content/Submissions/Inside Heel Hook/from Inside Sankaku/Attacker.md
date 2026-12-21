@@ -208,6 +208,8 @@ Attacking the heel hook from Inside Sankaku requires methodical control establis
 **From Position**: [[Positions/Inside Sankaku]] (Top)
 
 
+**Other side**: [[Submissions/Inside Heel Hook/from Inside Sankaku/Defender|Inside Heel Hook from Inside Sankaku as the defender]] · **Both sides**: [[Submissions/Inside Heel Hook/from Inside Sankaku|Inside Heel Hook from Inside Sankaku]]
+
 </section>
 
 

@@ -200,6 +200,8 @@ The strategic value of leg drag control comes from the multiple high-percentage 
 
 From a competitive perspective, mastering leg drag control has become essential for any guard passing system. The position is particularly effective in no-gi grappling where traditional gi-based passing techniques are unavailable, though it remains highly effective in the gi as well. High-level competitors use the leg drag not just as a passing technique but as a complete position with its own retention principles, submission attacks, and counter sequences. The key to success is understanding that you must constantly be advancing—leg drag control is never a resting position, but rather a dynamic transition that you drive toward a dominant endpoint.
 
+**Other side**: [[Positions/Leg Drag Control/Bottom|Leg Drag Control from the bottom]] · **Both sides**: [[Positions/Leg Drag Control|Leg Drag Control]]
+
 </section>
 
 

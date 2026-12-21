@@ -180,6 +180,8 @@ As the attacker executing this transition, your objective is to convert the perp
 
 **From Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
 
+**Other side**: [[Transitions/Kesa Gatame to Kuzure Kesa Gatame/Defender|Kesa Gatame to Kuzure Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Kesa Gatame to Kuzure Kesa Gatame|Kesa Gatame to Kuzure Kesa Gatame]]
+
 </section>
 
 

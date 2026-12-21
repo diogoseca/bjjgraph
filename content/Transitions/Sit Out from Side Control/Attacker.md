@@ -207,6 +207,8 @@ The sit-out from side control is a wrestling-derived escape executed by the bott
 
 **From Position**: [[Positions/Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Sit Out from Side Control/Defender|Sit Out from Side Control as the defender]] · **Both sides**: [[Transitions/Sit Out from Side Control|Sit Out from Side Control]]
+
 </section>
 
 

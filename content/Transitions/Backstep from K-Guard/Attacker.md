@@ -186,6 +186,8 @@ The Backstep from K-Guard Attacker perspective focuses on the systematic extract
 
 **From Position**: [[Positions/K-Guard]] (Top)
 
+**Other side**: [[Transitions/Backstep from K-Guard/Defender|Backstep from K-Guard as the defender]] · **Both sides**: [[Transitions/Backstep from K-Guard|Backstep from K-Guard]]
+
 </section>
 
 

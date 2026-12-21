@@ -207,6 +207,8 @@ The inverted nature of this entry makes it particularly effective in no-gi compe
 
 **From Position**: [[Positions/Inverted Guard]] (Bottom)
 
+**Other side**: [[Transitions/Kneebar Entry from Inverted Guard/Defender|Kneebar Entry from Inverted Guard as the defender]] · **Both sides**: [[Transitions/Kneebar Entry from Inverted Guard|Kneebar Entry from Inverted Guard]]
+
 </section>
 
 

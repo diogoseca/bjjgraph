@@ -186,6 +186,8 @@ As the attacker maintaining kneebar control from top, your objective is to prese
 
 **From Position**: [[Positions/Kneebar Control]] (Top)
 
+**Other side**: [[Transitions/Kneebar Control Maintenance/Defender|Kneebar Control Maintenance as the defender]] · **Both sides**: [[Transitions/Kneebar Control Maintenance|Kneebar Control Maintenance]]
+
 </section>
 
 

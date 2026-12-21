@@ -181,6 +181,8 @@ Defending the Lumberjack Sweep requires the top player to recognize the setup ea
 
 **Opponent's Starting Position**: [[Positions/Seated Guard]] (Bottom)
 
+**Other side**: [[Transitions/Lumberjack Sweep/Attacker|Lumberjack Sweep as the attacker]] · **Both sides**: [[Transitions/Lumberjack Sweep|Lumberjack Sweep]]
+
 </section>
 
 

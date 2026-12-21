@@ -146,6 +146,8 @@ As the bottom player in Z-Lock Half Guard, defending the lockdown break is essen
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Z-Lock Half Guard]] (Top)
 
+**Other side**: [[Transitions/Lockdown Break from Z-Lock/Attacker|Lockdown Break from Z-Lock as the attacker]] · **Both sides**: [[Transitions/Lockdown Break from Z-Lock|Lockdown Break from Z-Lock]]
+
 </section>
 
 

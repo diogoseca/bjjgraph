@@ -202,6 +202,8 @@ Attacking with the Bow and Arrow Choke from Russian Cowboy leverages the pre-exi
 **From Position**: [[Positions/Russian Cowboy]] (Top)
 
 
+**Other side**: [[Submissions/Bow and Arrow Choke/from Russian Cowboy/Defender|Bow and Arrow Choke from Russian Cowboy as the defender]] · **Both sides**: [[Submissions/Bow and Arrow Choke/from Russian Cowboy|Bow and Arrow Choke from Russian Cowboy]]
+
 </section>
 
 

@@ -231,6 +231,8 @@ Execution requires maintaining constant pressure and connection throughout the t
 
 **From Position**: [[Positions/Leg Drag Control]] (Top)
 
+**Other side**: [[Transitions/Leg Drag to Back Take/Defender|Leg Drag to Back Take as the defender]] · **Both sides**: [[Transitions/Leg Drag to Back Take|Leg Drag to Back Take]]
+
 </section>
 
 

@@ -162,6 +162,8 @@ The defender's primary strategy centers on denying the space required for the in
 
 **Opponent's Starting Position**: [[Positions/X-Guard/Reverse X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Reverse X to Back Take/Attacker|Reverse X to Back Take as the attacker]] · **Both sides**: [[Transitions/Reverse X to Back Take|Reverse X to Back Take]]
+
 </section>
 
 

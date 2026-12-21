@@ -183,6 +183,8 @@ The escape relies on a specific sequence—chin tuck, elbow wedge insertion, hip
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Elbow Escape to Guard/Attacker|Elbow Escape to Guard as the attacker]] · **Both sides**: [[Transitions/Elbow Escape to Guard|Elbow Escape to Guard]]
+
 </section>
 
 

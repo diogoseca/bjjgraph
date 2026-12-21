@@ -199,6 +199,8 @@ Defending the knee slice from closed guard requires recognizing the pass attempt
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Slice from Closed Guard/Attacker|Knee Slice from Closed Guard as the attacker]] · **Both sides**: [[Transitions/Knee Slice from Closed Guard|Knee Slice from Closed Guard]]
+
 </section>
 
 

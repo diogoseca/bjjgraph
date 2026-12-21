@@ -207,6 +207,8 @@ As the attacker executing the sweep from combat base, your primary task is conve
 
 **From Position**: [[Positions/Combat Base]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Combat Base/Defender|Sweep from Combat Base as the defender]] · **Both sides**: [[Transitions/Sweep from Combat Base|Sweep from Combat Base]]
+
 </section>
 
 

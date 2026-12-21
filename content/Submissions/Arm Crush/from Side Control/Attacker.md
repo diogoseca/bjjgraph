@@ -212,6 +212,8 @@ The Arm Crush is a powerful shoulder lock submission that combines crushing pres
 **From Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Arm Crush/from Side Control/Defender|Arm Crush from Side Control as the defender]] · **Both sides**: [[Submissions/Arm Crush/from Side Control|Arm Crush from Side Control]]
+
 </section>
 
 

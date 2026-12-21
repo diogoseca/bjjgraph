@@ -218,6 +218,8 @@ The Kimura from Side Control is one of the most fundamental and high-percentage 
 **From Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Side Control/Defender|Kimura from Side Control as the defender]] · **Both sides**: [[Submissions/Kimura/from Side Control|Kimura from Side Control]]
+
 </section>
 
 

@@ -182,6 +182,8 @@ Defending the heel hook from saddle is among the most urgent and dangerous defen
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Saddle]] (Top)
 
 
+**Other side**: [[Submissions/Heel Hook/from Saddle/Attacker|Heel Hook from Saddle as the attacker]] · **Both sides**: [[Submissions/Heel Hook/from Saddle|Heel Hook from Saddle]]
+
 </section>
 
 

@@ -215,6 +215,8 @@ The shin-to-shin pull has become increasingly popular in modern competition BJJ 
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Shin to Shin Pull/Defender|Shin to Shin Pull as the defender]] · **Both sides**: [[Transitions/Shin to Shin Pull|Shin to Shin Pull]]
+
 </section>
 
 

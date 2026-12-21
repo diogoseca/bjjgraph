@@ -160,6 +160,8 @@ Defending the Technical Stand Up to Single Leg requires a two-phase approach tha
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Bottom)
 
+**Other side**: [[Transitions/Technical Stand Up to Single Leg/Attacker|Technical Stand Up to Single Leg as the attacker]] · **Both sides**: [[Transitions/Technical Stand Up to Single Leg|Technical Stand Up to Single Leg]]
+
 </section>
 
 

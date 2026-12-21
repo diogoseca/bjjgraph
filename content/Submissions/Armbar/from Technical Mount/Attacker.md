@@ -228,6 +228,8 @@ Attacking the Armbar from Technical Mount is among the most mechanically efficie
 **From Position**: [[Positions/Mount/Technical Mount]] (Top)
 
 
+**Other side**: [[Submissions/Armbar/from Technical Mount/Defender|Armbar from Technical Mount as the defender]] · **Both sides**: [[Submissions/Armbar/from Technical Mount|Armbar from Technical Mount]]
+
 </section>
 
 

@@ -283,7 +283,7 @@ In competition contexts, High Mount represents the culmination of successful pas
 
 - **[[Transitions/S-Mount Transition/Attacker|S-Mount Transition]]** (12% of attempts)
 
-- **[[Positions/Mount/Mounted Triangle/Attacker|Mounted Triangle]]** (7% of attempts)
+- **[[Transitions/Mounted Triangle/Attacker|Mounted Triangle]]** (7% of attempts)
 
 - **[[Transitions/Mounted Crucifix Entry/Attacker|Mounted Crucifix Entry]]** (4% of attempts)
 

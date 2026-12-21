@@ -184,6 +184,8 @@ From a systematic perspective, the Sprawl and Disengage represents intelligent r
 
 **From Position**: [[Positions/Inverted Guard]] (Top)
 
+**Other side**: [[Transitions/Sprawl and Disengage/Defender|Sprawl and Disengage as the defender]] · **Both sides**: [[Transitions/Sprawl and Disengage|Sprawl and Disengage]]
+
 </section>
 
 

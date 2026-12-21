@@ -186,6 +186,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **From Position**: [[Positions/Rubber Guard/Carni]] (Bottom)
 
+**Other side**: [[Transitions/Carni Release to Guard/Defender|Carni Release to Guard as the defender]] · **Both sides**: [[Transitions/Carni Release to Guard|Carni Release to Guard]]
+
 </section>
 
 

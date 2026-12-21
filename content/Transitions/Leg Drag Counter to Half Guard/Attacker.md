@@ -184,6 +184,8 @@ Strategically, this counter represents the middle path between complete guard re
 
 **From Position**: [[Positions/Leg Drag Control]] (Bottom)
 
+**Other side**: [[Transitions/Leg Drag Counter to Half Guard/Defender|Leg Drag Counter to Half Guard as the defender]] · **Both sides**: [[Transitions/Leg Drag Counter to Half Guard|Leg Drag Counter to Half Guard]]
+
 </section>
 
 

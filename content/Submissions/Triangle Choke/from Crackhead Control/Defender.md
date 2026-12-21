@@ -162,6 +162,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Crackhead Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Triangle Choke/from Crackhead Control/Attacker|Triangle Choke from Crackhead Control as the attacker]] · **Both sides**: [[Submissions/Triangle Choke/from Crackhead Control|Triangle Choke from Crackhead Control]]
+
 </section>
 
 

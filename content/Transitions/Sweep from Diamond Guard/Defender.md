@@ -160,6 +160,8 @@ Defending the Sweep from Diamond Guard requires recognizing the guard player's p
 
 **Opponent's Starting Position**: [[Positions/Closed Guard/Diamond Guard]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Diamond Guard/Attacker|Sweep from Diamond Guard as the attacker]] · **Both sides**: [[Transitions/Sweep from Diamond Guard|Sweep from Diamond Guard]]
+
 </section>
 
 

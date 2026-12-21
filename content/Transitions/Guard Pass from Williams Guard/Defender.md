@@ -181,6 +181,8 @@ Defending the guard pass from Williams Guard means you are the bottom player wor
 
 **Opponent's Starting Position**: [[Positions/Williams Guard]] (Top)
 
+**Other side**: [[Transitions/Guard Pass from Williams Guard/Attacker|Guard Pass from Williams Guard as the attacker]] · **Both sides**: [[Transitions/Guard Pass from Williams Guard|Guard Pass from Williams Guard]]
+
 </section>
 
 

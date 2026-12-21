@@ -196,6 +196,8 @@ This pass is particularly effective against opponents who rely heavily on lapel 
 
 **From Position**: [[Positions/Ringworm Guard]] (Top)
 
+**Other side**: [[Transitions/Standing Guard Pass with Distance Creation/Defender|Standing Guard Pass with Distance Creation as the defender]] · **Both sides**: [[Transitions/Standing Guard Pass with Distance Creation|Standing Guard Pass with Distance Creation]]
+
 </section>
 
 

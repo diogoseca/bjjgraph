@@ -168,6 +168,8 @@ Defending the Americana from Modified Mount requires early recognition and immed
 **Opponent's Starting Position**: [[Positions/Mount/Modified Mount]] (Top)
 
 
+**Other side**: [[Submissions/Americana/from Modified Mount/Attacker|Americana from Modified Mount as the attacker]] · **Both sides**: [[Submissions/Americana/from Modified Mount|Americana from Modified Mount]]
+
 </section>
 
 

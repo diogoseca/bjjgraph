@@ -188,6 +188,8 @@ From Standing Guard Top, the practitioner has numerous passing options including
 
 The position is particularly valuable in competition settings where maintaining an upright posture can prevent guard pulls, facilitate scoring through passing, and create opportunities for both guard passes and takedowns. Modern BJJ has seen an evolution in standing guard passing with increased emphasis on leg-based attacks, dynamic footwork, and combination passing sequences that chain multiple techniques together to overcome sophisticated guard retention systems.
 
+**Other side**: [[Positions/Standing Guard/Bottom|Standing Guard from the bottom]] · **Both sides**: [[Positions/Standing Guard|Standing Guard]]
+
 </section>
 
 
@@ -283,7 +285,7 @@ The position is particularly valuable in competition settings where maintaining 
 
 **If opponent inverts or attempts rolling attacks:**
 - Execute **[[Transitions/Stack Pass/Attacker|Stack Pass]]** → [[Positions/Side Control]] (Probability: 50%)
-- Execute **[[Front Headlock Series/Attacker|Front Headlock Series]]** → [[Positions/Front Headlock]] (Probability: 45%)
+- Execute **Front Headlock Series** → [[Positions/Front Headlock]] (Probability: 45%)
 
 
 

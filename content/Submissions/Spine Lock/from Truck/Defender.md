@@ -163,6 +163,8 @@ The defensive framework centers on three sequential priorities: first, prevent f
 **Opponent's Starting Position**: [[Positions/Twister Control/Truck]] (Top)
 
 
+**Other side**: [[Submissions/Spine Lock/from Truck/Attacker|Spine Lock from Truck as the attacker]] · **Both sides**: [[Submissions/Spine Lock/from Truck|Spine Lock from Truck]]
+
 </section>
 
 

@@ -160,6 +160,8 @@ As the defender against the Cross Body to Back Control transition, you are in tu
 
 **Opponent's Starting Position**: [[Positions/Cross Body Ride]] (Top)
 
+**Other side**: [[Transitions/Cross Body to Back Control/Attacker|Cross Body to Back Control as the attacker]] · **Both sides**: [[Transitions/Cross Body to Back Control|Cross Body to Back Control]]
+
 </section>
 
 

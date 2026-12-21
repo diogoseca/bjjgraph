@@ -167,6 +167,8 @@ The position gained prominence through the 10th Planet system and has been refin
 
 Pocket Half Guard Bottom is particularly effective against opponents who favor heavy pressure passing or who attempt to flatten you in half guard. The deep underhook and hip frame prevent them from establishing chest-to-chest pressure, while the leg configuration maintains enough space to generate hip movement and rotational power for sweeps. Advanced practitioners use this position as a launching point for the Old School Sweep, back-takes, and transitions to Deep Half Guard or X-Guard variations.
 
+**Other side**: [[Positions/Half Guard/Pocket Half Guard/Top|Pocket Half Guard from the top]] · **Both sides**: [[Positions/Half Guard/Pocket Half Guard|Pocket Half Guard]]
+
 </section>
 
 
@@ -235,8 +237,8 @@ Pocket Half Guard Bottom is particularly effective against opponents who favor h
 
 
 **If opponent establishes crossface and compromises underhook depth:**
-- Execute **[[Knee Shield Recovery/Attacker|Knee Shield Recovery]]** → [[Positions/Half Guard/Knee Shield Half Guard]] (Probability: 45%)
-- Execute **[[Guard Recovery/Attacker|Guard Recovery]]** → [[Positions/Open Guard]] (Probability: 40%)
+- Execute **Knee Shield Recovery** → [[Positions/Half Guard/Knee Shield Half Guard]] (Probability: 45%)
+- Execute **Guard Recovery** → [[Positions/Open Guard]] (Probability: 40%)
 
 
 **If opponent attempts to extract trapped leg by extending it:**

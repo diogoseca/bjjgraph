@@ -212,6 +212,8 @@ Attacking the neck crank from mounted crucifix gives you a finishing option that
 **From Position**: [[Positions/Mount/Mounted Crucifix]] (Top)
 
 
+**Other side**: [[Submissions/Neck Crank/from Mounted Crucifix/Defender|Neck Crank from Mounted Crucifix as the defender]] · **Both sides**: [[Submissions/Neck Crank/from Mounted Crucifix|Neck Crank from Mounted Crucifix]]
+
 </section>
 
 

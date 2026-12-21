@@ -152,6 +152,8 @@ As the bottom player, your opponent's attempt to consolidate from Leg Hook to Ha
 
 **Opponent's Starting Position**: [[Positions/Leg Hook]] (Top)
 
+**Other side**: [[Transitions/Leg Hook to Half Guard/Attacker|Leg Hook to Half Guard as the attacker]] · **Both sides**: [[Transitions/Leg Hook to Half Guard|Leg Hook to Half Guard]]
+
 </section>
 
 

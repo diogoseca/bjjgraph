@@ -186,6 +186,8 @@ Defending the belly down armbar from turtle requires maintaining the fundamental
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from Turtle/Attacker|Belly Down Armbar from Turtle as the attacker]] · **Both sides**: [[Submissions/Belly Down Armbar/from Turtle|Belly Down Armbar from Turtle]]
+
 </section>
 
 

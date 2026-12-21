@@ -207,6 +207,8 @@ Executing the Inverted Lasso Sweep requires precise coordination between the las
 
 **From Position**: [[Positions/Lasso Guard/Inverted Lasso Guard]] (Bottom)
 
+**Other side**: [[Transitions/Inverted Lasso Sweep/Defender|Inverted Lasso Sweep as the defender]] · **Both sides**: [[Transitions/Inverted Lasso Sweep|Inverted Lasso Sweep]]
+
 </section>
 
 

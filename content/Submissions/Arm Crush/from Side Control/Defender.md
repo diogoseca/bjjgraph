@@ -155,6 +155,8 @@ Defending the Arm Crush requires early recognition and immediate action because 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Arm Crush/from Side Control/Attacker|Arm Crush from Side Control as the attacker]] · **Both sides**: [[Submissions/Arm Crush/from Side Control|Arm Crush from Side Control]]
+
 </section>
 
 

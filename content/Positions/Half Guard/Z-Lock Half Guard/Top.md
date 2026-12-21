@@ -165,6 +165,8 @@ Z-Lock Half Guard Top represents a dominant controlling position where the top p
 
 From a strategic perspective, Z-Lock Half Guard Top serves as a transitional control position that bridges standard half guard passing with submission opportunities. The position allows the top player to methodically break down the bottom player's defensive structure through sustained pressure and systematic limb isolation. Unlike traditional half guard top positions where the bottom player maintains significant mobility and sweep threats, the Z-lock severely restricts movement options while creating immediate passing lanes to side control, mount, or back control. The position is especially valuable in no-gi grappling where the absence of gi grips makes maintaining positional control more challenging.
 
+**Other side**: [[Positions/Half Guard/Z-Lock Half Guard/Bottom|Z-Lock Half Guard from the bottom]] · **Both sides**: [[Positions/Half Guard/Z-Lock Half Guard|Z-Lock Half Guard]]
+
 </section>
 
 

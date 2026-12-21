@@ -186,6 +186,8 @@ From the attacker's perspective, the KOB to Side Control transition requires pre
 
 **From Position**: [[Positions/Knee on Belly]] (Top)
 
+**Other side**: [[Transitions/KOB to Side Control/Defender|KOB to Side Control as the defender]] · **Both sides**: [[Transitions/KOB to Side Control|KOB to Side Control]]
+
 </section>
 
 

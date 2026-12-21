@@ -160,6 +160,8 @@ Defending the Russian Cowboy to Back Control transition is a critical survival s
 
 **Opponent's Starting Position**: [[Positions/Russian Cowboy]] (Top)
 
+**Other side**: [[Transitions/Russian Cowboy to Back Control/Attacker|Russian Cowboy to Back Control as the attacker]] · **Both sides**: [[Transitions/Russian Cowboy to Back Control|Russian Cowboy to Back Control]]
+
 </section>
 
 

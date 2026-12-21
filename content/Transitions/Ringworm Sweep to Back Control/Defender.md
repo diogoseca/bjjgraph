@@ -164,6 +164,8 @@ Successful defense depends heavily on timing - early intervention through grip s
 
 **Opponent's Starting Position**: [[Positions/Ringworm Guard]] (Bottom)
 
+**Other side**: [[Transitions/Ringworm Sweep to Back Control/Attacker|Ringworm Sweep to Back Control as the attacker]] · **Both sides**: [[Transitions/Ringworm Sweep to Back Control|Ringworm Sweep to Back Control]]
+
 </section>
 
 

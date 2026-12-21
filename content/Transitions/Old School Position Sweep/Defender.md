@@ -173,6 +173,8 @@ As the defender against the Old School Position Sweep, you are the top player ca
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Old School]] (Bottom)
 
+**Other side**: [[Transitions/Old School Position Sweep/Attacker|Old School Position Sweep as the attacker]] · **Both sides**: [[Transitions/Old School Position Sweep|Old School Position Sweep]]
+
 </section>
 
 

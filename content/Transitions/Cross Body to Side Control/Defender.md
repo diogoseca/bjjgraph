@@ -152,6 +152,8 @@ As the defender against Cross Body to Side Control, your primary objective is to
 
 **Opponent's Starting Position**: [[Positions/Cross Body Ride]] (Top)
 
+**Other side**: [[Transitions/Cross Body to Side Control/Attacker|Cross Body to Side Control as the attacker]] · **Both sides**: [[Transitions/Cross Body to Side Control|Cross Body to Side Control]]
+
 </section>
 
 

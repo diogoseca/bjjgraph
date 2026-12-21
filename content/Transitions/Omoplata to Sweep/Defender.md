@@ -181,6 +181,8 @@ Defending the Omoplata to Sweep requires understanding that the sweep exploits y
 
 **Opponent's Starting Position**: [[Positions/Omoplata Control]] (Top)
 
+**Other side**: [[Transitions/Omoplata to Sweep/Attacker|Omoplata to Sweep as the attacker]] · **Both sides**: [[Transitions/Omoplata to Sweep|Omoplata to Sweep]]
+
 </section>
 
 

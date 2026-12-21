@@ -207,6 +207,8 @@ As the attacker executing this transition, your objective is to convert a neutra
 
 **From Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Open Guard to Double Sleeve Guard/Defender|Open Guard to Double Sleeve Guard as the defender]] · **Both sides**: [[Transitions/Open Guard to Double Sleeve Guard|Open Guard to Double Sleeve Guard]]
+
 </section>
 
 

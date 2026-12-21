@@ -181,6 +181,8 @@ As the defender against the stand up in closed guard, you are the bottom player 
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Top)
 
+**Other side**: [[Transitions/Stand Up in Closed Guard/Attacker|Stand Up in Closed Guard as the attacker]] · **Both sides**: [[Transitions/Stand Up in Closed Guard|Stand Up in Closed Guard]]
+
 </section>
 
 

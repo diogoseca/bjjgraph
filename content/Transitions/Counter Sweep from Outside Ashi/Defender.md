@@ -160,6 +160,8 @@ As the defender against the counter sweep, you are the top player in outside ash
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Counter Sweep from Outside Ashi/Attacker|Counter Sweep from Outside Ashi as the attacker]] · **Both sides**: [[Transitions/Counter Sweep from Outside Ashi|Counter Sweep from Outside Ashi]]
+
 </section>
 
 

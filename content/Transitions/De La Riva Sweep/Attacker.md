@@ -203,6 +203,8 @@ The highest-percentage entries come not from forcing the sweep but from reading 
 
 **From Position**: [[Positions/De La Riva Guard]] (Bottom)
 
+**Other side**: [[Transitions/De La Riva Sweep/Defender|De La Riva Sweep as the defender]] · **Both sides**: [[Transitions/De La Riva Sweep|De La Riva Sweep]]
+
 </section>
 
 

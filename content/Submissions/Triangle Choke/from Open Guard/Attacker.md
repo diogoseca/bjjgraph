@@ -218,6 +218,8 @@ The Triangle from Open Guard Attacker position focuses on systematically isolati
 **From Position**: [[Positions/Open Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Triangle Choke/from Open Guard/Defender|Triangle Choke from Open Guard as the defender]] · **Both sides**: [[Submissions/Triangle Choke/from Open Guard|Triangle Choke from Open Guard]]
+
 </section>
 
 

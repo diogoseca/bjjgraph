@@ -206,6 +206,8 @@ Defensive strategy follows a time-based hierarchy: prevent the initial arm isola
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Spinning Armbar/from Closed Guard/Attacker|Spinning Armbar from Closed Guard as the attacker]] · **Both sides**: [[Submissions/Spinning Armbar/from Closed Guard|Spinning Armbar from Closed Guard]]
+
 </section>
 
 

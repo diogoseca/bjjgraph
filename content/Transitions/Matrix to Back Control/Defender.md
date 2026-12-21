@@ -152,6 +152,8 @@ As the defender in this scenario, you are the bottom player whose Matrix rolling
 
 **Opponent's Starting Position**: [[Positions/Matrix]] (Top)
 
+**Other side**: [[Transitions/Matrix to Back Control/Attacker|Matrix to Back Control as the attacker]] · **Both sides**: [[Transitions/Matrix to Back Control|Matrix to Back Control]]
+
 </section>
 
 

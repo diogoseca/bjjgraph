@@ -190,6 +190,8 @@ Defending the cross collar choke from body triangle is one of the most demanding
 **Opponent's Starting Position**: [[Positions/Back Control/Body Triangle]] (Top)
 
 
+**Other side**: [[Submissions/Cross Collar Choke/from Body Triangle/Attacker|Cross Collar Choke from Body Triangle as the attacker]] · **Both sides**: [[Submissions/Cross Collar Choke/from Body Triangle|Cross Collar Choke from Body Triangle]]
+
 </section>
 
 

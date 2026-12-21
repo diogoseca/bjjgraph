@@ -167,6 +167,8 @@ The position is characterized by the bottom player having one leg creating a sta
 
 Developed primarily within the 10th Planet Jiu-Jitsu system and refined by lockdown specialists, the Z-Lock represents an evolution of half guard bottom concepts that prioritizes dynamic movement over static control. Success in this position requires excellent hip mobility, understanding of leverage angles, and the ability to chain multiple attacking sequences together to prevent the opponent from consolidating a passing position.
 
+**Other side**: [[Positions/Half Guard/Z-Lock Half Guard/Top|Z-Lock Half Guard from the top]] · **Both sides**: [[Positions/Half Guard/Z-Lock Half Guard|Z-Lock Half Guard]]
+
 </section>
 
 

@@ -202,6 +202,8 @@ The bottom player faces significant challenges in this position as their mobilit
 
 From a strategic perspective, Ushiro Kesa Gatame Bottom requires immediate defensive action to prevent the position from consolidating into more dominant pins like North-South or Mount. The bottom player must prioritize hip escape mechanics, frame construction with the free arm, and systematic space creation before attempting to recover guard or transition to a neutral position. Understanding the biomechanics of this pin and the specific vulnerabilities it creates is essential for developing an effective escape system.
 
+**Other side**: [[Positions/Side Control/Ushiro Kesa Gatame/Top|Ushiro Kesa Gatame from the top]] · **Both sides**: [[Positions/Side Control/Ushiro Kesa Gatame|Ushiro Kesa Gatame]]
+
 </section>
 
 

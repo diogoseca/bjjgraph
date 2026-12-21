@@ -212,6 +212,8 @@ Attacking with the Twister from Twister Control requires mastery of the sequenti
 **From Position**: [[Positions/Twister Control]] (Top)
 
 
+**Other side**: [[Submissions/Twister/from Twister Control/Defender|Twister from Twister Control as the defender]] · **Both sides**: [[Submissions/Twister/from Twister Control|Twister from Twister Control]]
+
 </section>
 
 

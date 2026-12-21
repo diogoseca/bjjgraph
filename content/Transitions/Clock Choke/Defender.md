@@ -213,6 +213,8 @@ The most effective defensive window is during grip establishment. Tucking the ch
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Clock Choke/Attacker|Clock Choke as the attacker]] · **Both sides**: [[Transitions/Clock Choke|Clock Choke]]
+
 </section>
 
 

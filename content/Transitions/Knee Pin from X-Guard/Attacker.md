@@ -192,6 +192,8 @@ As the attacker executing the Knee Pin from X-Guard, you are the top player faci
 
 **From Position**: [[Positions/X-Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Pin from X-Guard/Defender|Knee Pin from X-Guard as the defender]] · **Both sides**: [[Transitions/Knee Pin from X-Guard|Knee Pin from X-Guard]]
+
 </section>
 
 

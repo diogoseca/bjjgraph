@@ -144,6 +144,8 @@ As the top player whose leg is being released from Inside Ashi-Garami, the botto
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Guard Recovery from Inside Ashi-Garami/Attacker|Guard Recovery from Inside Ashi-Garami as the attacker]] · **Both sides**: [[Transitions/Guard Recovery from Inside Ashi-Garami|Guard Recovery from Inside Ashi-Garami]]
+
 </section>
 
 

@@ -207,6 +207,8 @@ The K-Guard Sweep from the attacker's perspective centers on mastering the coord
 
 **From Position**: [[Positions/K-Guard]] (Bottom)
 
+**Other side**: [[Transitions/K-Guard Sweep/Defender|K-Guard Sweep as the defender]] · **Both sides**: [[Transitions/K-Guard Sweep|K-Guard Sweep]]
+
 </section>
 
 

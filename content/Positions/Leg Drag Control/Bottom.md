@@ -190,6 +190,8 @@ The biomechanics of escaping leg drag control center on hip mobility and creatin
 
 Defensive success in this position requires recognizing the leg drag early in the passing sequence. Once the opponent has fully established the position with settled weight and multiple control points, escape becomes exponentially more difficult. Advanced practitioners develop sensitivity to the leg drag entry and begin their defensive responses before the position is fully locked in. This proactive defense involves grip fighting during the pass, maintaining proper distance management, and understanding which guard variations are most susceptible to leg drag entries.
 
+**Other side**: [[Positions/Leg Drag Control/Top|Leg Drag Control from the top]] · **Both sides**: [[Positions/Leg Drag Control|Leg Drag Control]]
+
 </section>
 
 
@@ -264,7 +266,7 @@ Defensive success in this position requires recognizing the leg drag early in th
 
 **If opponent has strong shoulder control and is driving toward back take:**
 - Execute **[[Transitions/Roll to Turtle/Attacker|Roll to Turtle]]** → [[Positions/Turtle]] (Probability: 60%)
-- Execute **[[Fight underhook and frame hip/Attacker|Fight underhook and frame hip]]** → [[Leg Drag Control Bottom]] (Probability: 40%)
+- Execute **Fight underhook and frame hip** → Leg Drag Control Bottom (Probability: 40%)
 
 
 **If opponent's weight shifts forward toward head control:**
@@ -279,7 +281,7 @@ Defensive success in this position requires recognizing the leg drag early in th
 
 **If opponent drops weight to attack leg entanglement:**
 - Execute **[[Transitions/Inside Position Recovery/Attacker|Inside Position Recovery]]** → [[Positions/Butterfly Guard]] (Probability: 50%)
-- Execute **[[Counter to Leg Entanglement/Attacker|Counter to Leg Entanglement]]** → [[Positions/X-Guard/Single Leg X-Guard]] (Probability: 50%)
+- Execute **Counter to Leg Entanglement** → [[Positions/X-Guard/Single Leg X-Guard]] (Probability: 50%)
 
 
 

@@ -191,6 +191,8 @@ Defending the Mount to Technical Mount transition requires recognizing the attac
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
 
+**Other side**: [[Transitions/Mount to Technical Mount/Attacker|Mount to Technical Mount as the attacker]] · **Both sides**: [[Transitions/Mount to Technical Mount|Mount to Technical Mount]]
+
 </section>
 
 

@@ -224,6 +224,8 @@ Attacking the North-South Choke from Ushiro Kesa Gatame Hold requires understand
 **From Position**: [[Positions/Side Control/Ushiro Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/North-South Choke/from Ushiro Kesa Gatame/Defender|North-South Choke from Ushiro Kesa Gatame as the defender]] · **Both sides**: [[Submissions/North-South Choke/from Ushiro Kesa Gatame|North-South Choke from Ushiro Kesa Gatame]]
+
 </section>
 
 

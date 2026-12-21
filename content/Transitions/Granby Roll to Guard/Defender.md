@@ -177,6 +177,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Bottom)
 
+**Other side**: [[Transitions/Granby Roll to Guard/Attacker|Granby Roll to Guard as the attacker]] · **Both sides**: [[Transitions/Granby Roll to Guard|Granby Roll to Guard]]
+
 </section>
 
 

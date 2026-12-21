@@ -192,6 +192,8 @@ The stack from inverted lasso guard is a pressure-based passing technique where 
 
 **From Position**: [[Positions/Lasso Guard/Inverted Lasso Guard]] (Top)
 
+**Other side**: [[Transitions/Stack from Inverted Lasso/Defender|Stack from Inverted Lasso as the defender]] · **Both sides**: [[Transitions/Stack from Inverted Lasso|Stack from Inverted Lasso]]
+
 </section>
 
 

@@ -144,6 +144,8 @@ The two highest-value defenses are early foot extraction - boot the foot free be
 
 **Opponent's Starting Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Single Leg X to Estima Lock/Attacker|Single Leg X to Estima Lock as the attacker]] · **Both sides**: [[Transitions/Single Leg X to Estima Lock|Single Leg X to Estima Lock]]
+
 </section>
 
 

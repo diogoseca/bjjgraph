@@ -217,6 +217,8 @@ The Knee Torque Sweep from half guard bottom uses rotational force applied to th
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Knee Torque Sweep/Defender|Knee Torque Sweep as the defender]] · **Both sides**: [[Transitions/Knee Torque Sweep|Knee Torque Sweep]]
+
 </section>
 
 

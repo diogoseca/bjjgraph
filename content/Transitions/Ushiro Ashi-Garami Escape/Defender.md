@@ -164,6 +164,8 @@ Defensive success against the escape requires understanding the sequential natur
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Ushiro Ashi-Garami Escape/Attacker|Ushiro Ashi-Garami Escape as the attacker]] · **Both sides**: [[Transitions/Ushiro Ashi-Garami Escape|Ushiro Ashi-Garami Escape]]
+
 </section>
 
 

@@ -152,6 +152,8 @@ Defending against the Ringworm to Spider Guard transition requires the top playe
 
 **Opponent's Starting Position**: [[Positions/Ringworm Guard]] (Bottom)
 
+**Other side**: [[Transitions/Ringworm to Spider Guard/Attacker|Ringworm to Spider Guard as the attacker]] · **Both sides**: [[Transitions/Ringworm to Spider Guard|Ringworm to Spider Guard]]
+
 </section>
 
 

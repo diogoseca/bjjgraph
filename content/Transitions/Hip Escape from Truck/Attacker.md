@@ -192,6 +192,8 @@ As the person executing the hip escape from truck, your objective is to systemat
 
 **From Position**: [[Positions/Twister Control/Truck]] (Bottom)
 
+**Other side**: [[Transitions/Hip Escape from Truck/Defender|Hip Escape from Truck as the defender]] · **Both sides**: [[Transitions/Hip Escape from Truck|Hip Escape from Truck]]
+
 </section>
 
 

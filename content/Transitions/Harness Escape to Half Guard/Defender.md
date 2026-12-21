@@ -152,6 +152,8 @@ Defending against the Harness Escape to Half Guard means you are the practitione
 
 **Opponent's Starting Position**: [[Positions/Harness]] (Bottom)
 
+**Other side**: [[Transitions/Harness Escape to Half Guard/Attacker|Harness Escape to Half Guard as the attacker]] · **Both sides**: [[Transitions/Harness Escape to Half Guard|Harness Escape to Half Guard]]
+
 </section>
 
 

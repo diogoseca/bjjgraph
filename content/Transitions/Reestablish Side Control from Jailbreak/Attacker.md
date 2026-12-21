@@ -186,6 +186,8 @@ As the top player in Jailbreak, your objective is to recognize and shut down the
 
 **From Position**: [[Positions/Jailbreak]] (Top)
 
+**Other side**: [[Transitions/Reestablish Side Control from Jailbreak/Defender|Reestablish Side Control from Jailbreak as the defender]] · **Both sides**: [[Transitions/Reestablish Side Control from Jailbreak|Reestablish Side Control from Jailbreak]]
+
 </section>
 
 

@@ -138,6 +138,8 @@ You are the passer whose forward weight is being loaded onto the guard player's 
 
 **Opponent's Starting Position**: [[Positions/Demi Guard]] (Bottom)
 
+**Other side**: [[Transitions/Demi Guard Elevation Sweep/Attacker|Demi Guard Elevation Sweep as the attacker]] · **Both sides**: [[Transitions/Demi Guard Elevation Sweep|Demi Guard Elevation Sweep]]
+
 </section>
 
 

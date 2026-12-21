@@ -178,6 +178,8 @@ Defending the belly down armbar finish from Spider Guard requires recognizing th
 **Opponent's Starting Position**: [[Positions/Spider Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from Spider Guard/Attacker|Belly Down Armbar from Spider Guard as the attacker]] · **Both sides**: [[Submissions/Belly Down Armbar/from Spider Guard|Belly Down Armbar from Spider Guard]]
+
 </section>
 
 

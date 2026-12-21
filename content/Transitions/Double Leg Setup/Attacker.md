@@ -223,6 +223,8 @@ The Double Leg Setup is a fundamental wrestling entry adapted for Brazilian Jiu-
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Double Leg Setup/Defender|Double Leg Setup as the defender]] · **Both sides**: [[Transitions/Double Leg Setup|Double Leg Setup]]
+
 </section>
 
 

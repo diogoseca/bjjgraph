@@ -173,6 +173,8 @@ Defending the body lock takedown requires a layered defensive approach that addr
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Top)
 
+**Other side**: [[Transitions/Body Lock Takedown from Clinch/Attacker|Body Lock Takedown from Clinch as the attacker]] · **Both sides**: [[Transitions/Body Lock Takedown from Clinch|Body Lock Takedown from Clinch]]
+
 </section>
 
 

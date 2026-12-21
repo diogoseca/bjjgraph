@@ -164,6 +164,8 @@ Successful defense requires layered responses: immediate heel protection through
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Inside Heel Hook from Ushiro/Attacker|Inside Heel Hook from Ushiro as the attacker]] · **Both sides**: [[Transitions/Inside Heel Hook from Ushiro|Inside Heel Hook from Ushiro]]
+
 </section>
 
 

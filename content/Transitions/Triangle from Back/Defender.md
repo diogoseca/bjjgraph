@@ -185,6 +185,8 @@ Successful defense against this technique demands a balance between defending th
 
 **Opponent's Starting Position**: [[Positions/Harness]] (Top)
 
+**Other side**: [[Transitions/Triangle from Back/Attacker|Triangle from Back as the attacker]] · **Both sides**: [[Transitions/Triangle from Back|Triangle from Back]]
+
 </section>
 
 

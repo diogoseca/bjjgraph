@@ -212,6 +212,8 @@ Attacking with the Cross Collar Choke from Modified Mount requires understanding
 **From Position**: [[Positions/Mount/Modified Mount]] (Top)
 
 
+**Other side**: [[Submissions/Cross Collar Choke/from Modified Mount/Defender|Cross Collar Choke from Modified Mount as the defender]] · **Both sides**: [[Submissions/Cross Collar Choke/from Modified Mount|Cross Collar Choke from Modified Mount]]
+
 </section>
 
 

@@ -196,6 +196,8 @@ The most critical defensive principle is urgency during the transition combined 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
 
 
+**Other side**: [[Submissions/Armbar/from Back with Legs/Attacker|Armbar from Back with Legs as the attacker]] · **Both sides**: [[Submissions/Armbar/from Back with Legs|Armbar from Back with Legs]]
+
 </section>
 
 

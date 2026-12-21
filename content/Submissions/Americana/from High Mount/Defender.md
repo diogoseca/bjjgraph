@@ -192,6 +192,8 @@ Defending the Americana from high mount requires early recognition and immediate
 **Opponent's Starting Position**: [[Positions/Mount/High Mount]] (Top)
 
 
+**Other side**: [[Submissions/Americana/from High Mount/Attacker|Americana from High Mount as the attacker]] · **Both sides**: [[Submissions/Americana/from High Mount|Americana from High Mount]]
+
 </section>
 
 

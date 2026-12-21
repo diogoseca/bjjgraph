@@ -212,6 +212,8 @@ Attacking with the RNC from rear triangle is fundamentally different from a stan
 **From Position**: [[Positions/Triangle Control/Rear Triangle]] (Top)
 
 
+**Other side**: [[Submissions/Rear Naked Choke/from Rear Triangle/Defender|Rear Naked Choke from Rear Triangle as the defender]] · **Both sides**: [[Submissions/Rear Naked Choke/from Rear Triangle|Rear Naked Choke from Rear Triangle]]
+
 </section>
 
 

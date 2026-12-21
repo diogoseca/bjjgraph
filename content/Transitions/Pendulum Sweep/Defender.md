@@ -154,6 +154,8 @@ Defending the Pendulum Sweep requires understanding its mechanical prerequisites
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Pendulum Sweep/Attacker|Pendulum Sweep as the attacker]] · **Both sides**: [[Transitions/Pendulum Sweep|Pendulum Sweep]]
+
 </section>
 
 

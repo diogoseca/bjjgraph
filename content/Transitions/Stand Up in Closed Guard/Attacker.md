@@ -223,6 +223,8 @@ As the attacker executing the stand up in closed guard, your objective is to tra
 
 **From Position**: [[Positions/Closed Guard]] (Top)
 
+**Other side**: [[Transitions/Stand Up in Closed Guard/Defender|Stand Up in Closed Guard as the defender]] · **Both sides**: [[Transitions/Stand Up in Closed Guard|Stand Up in Closed Guard]]
+
 </section>
 
 

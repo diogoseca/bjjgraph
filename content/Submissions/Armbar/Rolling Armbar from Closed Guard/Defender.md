@@ -194,6 +194,8 @@ The defender must understand that the rolling armbar attack typically emerges fr
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Armbar/Rolling Armbar from Closed Guard/Attacker|Rolling Armbar from Closed Guard as the attacker]] · **Both sides**: [[Submissions/Armbar/Rolling Armbar from Closed Guard|Rolling Armbar from Closed Guard]]
+
 </section>
 
 

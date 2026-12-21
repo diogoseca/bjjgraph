@@ -227,6 +227,8 @@ The Duck Under from Clinch is executed by the practitioner who uses a level chan
 
 **From Position**: [[Positions/Clinch]] (Bottom)
 
+**Other side**: [[Transitions/Duck Under from Clinch/Defender|Duck Under from Clinch as the defender]] · **Both sides**: [[Transitions/Duck Under from Clinch|Duck Under from Clinch]]
+
 </section>
 
 

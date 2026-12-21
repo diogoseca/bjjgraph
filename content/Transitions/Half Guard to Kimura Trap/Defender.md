@@ -167,6 +167,8 @@ As the top player your defence is decided before the grip closes, not after. Onc
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Half Guard to Kimura Trap/Attacker|Half Guard to Kimura Trap as the attacker]] · **Both sides**: [[Transitions/Half Guard to Kimura Trap|Half Guard to Kimura Trap]]
+
 </section>
 
 

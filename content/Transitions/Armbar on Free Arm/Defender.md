@@ -185,6 +185,8 @@ From a strategic perspective, the best defense begins before the armbar is attem
 
 **Opponent's Starting Position**: [[Positions/Gift Wrap]] (Top)
 
+**Other side**: [[Transitions/Armbar on Free Arm/Attacker|Armbar on Free Arm as the attacker]] · **Both sides**: [[Transitions/Armbar on Free Arm|Armbar on Free Arm]]
+
 </section>
 
 

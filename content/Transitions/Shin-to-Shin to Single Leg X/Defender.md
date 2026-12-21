@@ -181,6 +181,8 @@ Defending the Shin-to-Shin to Single Leg X-Guard entry requires recognizing the 
 
 **Opponent's Starting Position**: [[Positions/Shin-to-Shin Guard]] (Bottom)
 
+**Other side**: [[Transitions/Shin-to-Shin to Single Leg X/Attacker|Shin-to-Shin to Single Leg X as the attacker]] · **Both sides**: [[Transitions/Shin-to-Shin to Single Leg X|Shin-to-Shin to Single Leg X]]
+
 </section>
 
 

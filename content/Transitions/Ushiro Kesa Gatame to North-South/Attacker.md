@@ -186,6 +186,8 @@ Executing the Ushiro Kesa Gatame to North-South transition requires maintaining 
 
 **From Position**: [[Positions/Side Control/Ushiro Kesa Gatame]] (Top)
 
+**Other side**: [[Transitions/Ushiro Kesa Gatame to North-South/Defender|Ushiro Kesa Gatame to North-South as the defender]] · **Both sides**: [[Transitions/Ushiro Kesa Gatame to North-South|Ushiro Kesa Gatame to North-South]]
+
 </section>
 
 

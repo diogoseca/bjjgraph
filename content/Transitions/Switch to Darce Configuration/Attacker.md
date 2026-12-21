@@ -184,6 +184,8 @@ If they stay low and heavy, keep the Buggy. If they pull the head and arm free a
 
 **From Position**: [[Positions/Buggy Choke]] (Bottom)
 
+**Other side**: [[Transitions/Switch to Darce Configuration/Defender|Switch to Darce Configuration as the defender]] · **Both sides**: [[Transitions/Switch to Darce Configuration|Switch to Darce Configuration]]
+
 </section>
 
 

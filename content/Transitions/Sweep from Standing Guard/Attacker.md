@@ -213,6 +213,8 @@ Executing sweeps from Standing Guard requires understanding the biomechanical vu
 
 **From Position**: [[Positions/Standing Guard]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Standing Guard/Defender|Sweep from Standing Guard as the defender]] · **Both sides**: [[Transitions/Sweep from Standing Guard|Sweep from Standing Guard]]
+
 </section>
 
 

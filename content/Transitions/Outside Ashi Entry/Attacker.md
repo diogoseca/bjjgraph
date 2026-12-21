@@ -190,6 +190,8 @@ This technique has become increasingly prevalent in modern competition due to it
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Outside Ashi Entry/Defender|Outside Ashi Entry as the defender]] · **Both sides**: [[Transitions/Outside Ashi Entry|Outside Ashi Entry]]
+
 </section>
 
 

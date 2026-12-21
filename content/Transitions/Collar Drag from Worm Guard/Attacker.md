@@ -186,6 +186,8 @@ As the attacker executing the collar drag from worm guard, your objective is to 
 
 **From Position**: [[Positions/Worm Guard]] (Bottom)
 
+**Other side**: [[Transitions/Collar Drag from Worm Guard/Defender|Collar Drag from Worm Guard as the defender]] · **Both sides**: [[Transitions/Collar Drag from Worm Guard|Collar Drag from Worm Guard]]
+
 </section>
 
 

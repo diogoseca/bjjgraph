@@ -213,6 +213,8 @@ The Stack Pass is a fundamental pressure passing technique that uses vertical pr
 
 **From Position**: [[Positions/Closed Guard]] (Top)
 
+**Other side**: [[Transitions/Stack Pass/Defender|Stack Pass as the defender]] · **Both sides**: [[Transitions/Stack Pass|Stack Pass]]
+
 </section>
 
 

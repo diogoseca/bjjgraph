@@ -188,6 +188,8 @@ The position is characterized by the opponent having your leg trapped between th
 
 Cross Ashi-Garami Bottom is considered a medium-risk position because while heel hook submissions are available to the top player, the bottom practitioner has multiple pathways to escape, enter their own leg attacks, or transition to more favorable positions. Success in this position depends on remaining calm under pressure, maintaining proper defensive leg configuration, and capitalizing on the opponent's positional adjustments to create escape or counter-attack opportunities.
 
+**Other side**: [[Positions/Ashi Garami/Cross Ashi-Garami/Top|Cross Ashi-Garami from the top]] · **Both sides**: [[Positions/Ashi Garami/Cross Ashi-Garami|Cross Ashi-Garami]]
+
 </section>
 
 
@@ -262,7 +264,7 @@ Cross Ashi-Garami Bottom is considered a medium-risk position because while heel
 <p class="section-subtitle">What should you do from Cross Ashi-Garami (Bottom)?</p>
 
 **If opponent secures deep heel hook grip with figure-four configuration locked and begins external rotation:**
-- Execute **[[Tap Out/Attacker|Tap Out]]** → [[game-over]] (Probability: 95%)
+- Execute **Tap Out** → [[game-over]] (Probability: 95%)
 
 
 **If opponent has cross ashi control but hands are not yet secured in heel hook grip:**

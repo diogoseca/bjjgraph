@@ -186,6 +186,8 @@ As the attacker executing Recover Full Guard from Quarter Guard, you are the bot
 
 **From Position**: [[Positions/Quarter Guard]] (Bottom)
 
+**Other side**: [[Transitions/Recover Full Guard from Quarter Guard/Defender|Recover Full Guard from Quarter Guard as the defender]] · **Both sides**: [[Transitions/Recover Full Guard from Quarter Guard|Recover Full Guard from Quarter Guard]]
+
 </section>
 
 

@@ -201,6 +201,8 @@ As the top player, your objective is to convert a stable side control pin into m
 
 **From Position**: [[Positions/Side Control]] (Top)
 
+**Other side**: [[Transitions/Side Control to Mount/Defender|Side Control to Mount as the defender]] · **Both sides**: [[Transitions/Side Control to Mount|Side Control to Mount]]
+
 </section>
 
 

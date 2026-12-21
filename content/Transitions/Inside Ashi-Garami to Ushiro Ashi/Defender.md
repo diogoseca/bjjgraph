@@ -160,6 +160,8 @@ The defender in the Inside Ashi-Garami to Ushiro Ashi transition faces a critica
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Inside Ashi-Garami to Ushiro Ashi/Attacker|Inside Ashi-Garami to Ushiro Ashi as the attacker]] · **Both sides**: [[Transitions/Inside Ashi-Garami to Ushiro Ashi|Inside Ashi-Garami to Ushiro Ashi]]
+
 </section>
 
 

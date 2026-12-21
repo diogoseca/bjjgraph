@@ -164,6 +164,8 @@ The defender's primary advantage is that this transition requires the attacker t
 
 **Opponent's Starting Position**: [[Positions/Mount/Mounted Crucifix]] (Top)
 
+**Other side**: [[Transitions/Seat Belt Control Back/Attacker|Seat Belt Control Back as the attacker]] · **Both sides**: [[Transitions/Seat Belt Control Back|Seat Belt Control Back]]
+
 </section>
 
 

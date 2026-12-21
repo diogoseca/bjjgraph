@@ -194,6 +194,8 @@ Defending the Darce Choke from established Darce Control is one of the most urge
 **Opponent's Starting Position**: [[Positions/Darce Control]] (Top)
 
 
+**Other side**: [[Submissions/Darce Choke/from Darce Control/Attacker|Darce Choke from Darce Control as the attacker]] · **Both sides**: [[Submissions/Darce Choke/from Darce Control|Darce Choke from Darce Control]]
+
 </section>
 
 

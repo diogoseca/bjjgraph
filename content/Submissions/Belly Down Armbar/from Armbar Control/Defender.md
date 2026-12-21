@@ -186,6 +186,8 @@ Defending the belly down armbar from armbar control demands early recognition of
 **Opponent's Starting Position**: [[Positions/Armbar Control]] (Top)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from Armbar Control/Attacker|Belly Down Armbar from Armbar Control as the attacker]] · **Both sides**: [[Submissions/Belly Down Armbar/from Armbar Control|Belly Down Armbar from Armbar Control]]
+
 </section>
 
 

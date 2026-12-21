@@ -162,6 +162,8 @@ Your defensive strategy centers on maintaining the integrity of your control lay
 
 **Opponent's Starting Position**: [[Positions/Twister Control/Truck]] (Bottom)
 
+**Other side**: [[Transitions/Escape from Truck/Attacker|Escape from Truck as the attacker]] · **Both sides**: [[Transitions/Escape from Truck|Escape from Truck]]
+
 </section>
 
 

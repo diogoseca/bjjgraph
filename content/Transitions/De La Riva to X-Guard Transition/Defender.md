@@ -162,6 +162,8 @@ The fundamental defensive strategy centers on denying the bottom player the cond
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard]] (Bottom)
 
+**Other side**: [[Transitions/De La Riva to X-Guard Transition/Attacker|De La Riva to X-Guard Transition as the attacker]] · **Both sides**: [[Transitions/De La Riva to X-Guard Transition|De La Riva to X-Guard Transition]]
+
 </section>
 
 

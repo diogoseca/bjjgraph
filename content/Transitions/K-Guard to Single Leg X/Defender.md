@@ -160,6 +160,8 @@ As the top player in K-Guard facing the SLX transition attempt, your primary obj
 
 **Opponent's Starting Position**: [[Positions/K-Guard]] (Bottom)
 
+**Other side**: [[Transitions/K-Guard to Single Leg X/Attacker|K-Guard to Single Leg X as the attacker]] · **Both sides**: [[Transitions/K-Guard to Single Leg X|K-Guard to Single Leg X]]
+
 </section>
 
 

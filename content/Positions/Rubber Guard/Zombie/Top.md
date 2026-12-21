@@ -176,6 +176,8 @@ Retract the elbow toward your ribs through available space, stopping if the shou
 
 Zombie describes an action and its arm-clearing checkpoint. The high leg controls posture while the free arm works; a half-guard lockdown on an opposing leg is a different mechanism. Pummel slowly without finger manipulation or abrupt shoulder rotation. Support the high knee, and return to ordinary guard when the required angle is uncomfortable.
 
+**Other side**: [[Positions/Rubber Guard/Zombie/Bottom|Zombie from the bottom]] · **Both sides**: [[Positions/Rubber Guard/Zombie|Zombie]]
+
 </section>
 
 

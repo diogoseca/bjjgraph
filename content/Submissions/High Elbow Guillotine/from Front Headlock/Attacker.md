@@ -218,6 +218,8 @@ Executing the High Elbow Guillotine from Front Headlock requires precise coordin
 **From Position**: [[Positions/Front Headlock]] (Top)
 
 
+**Other side**: [[Submissions/High Elbow Guillotine/from Front Headlock/Defender|High Elbow Guillotine from Front Headlock as the defender]] · **Both sides**: [[Submissions/High Elbow Guillotine/from Front Headlock|High Elbow Guillotine from Front Headlock]]
+
 </section>
 
 

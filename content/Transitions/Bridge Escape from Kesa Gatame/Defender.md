@@ -183,6 +183,8 @@ As the top player defending against the bridge escape from Kesa Gatame, your obj
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Bridge Escape from Kesa Gatame/Attacker|Bridge Escape from Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Bridge Escape from Kesa Gatame|Bridge Escape from Kesa Gatame]]
+
 </section>
 
 

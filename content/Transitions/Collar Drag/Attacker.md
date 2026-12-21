@@ -201,6 +201,8 @@ The Collar Drag from the attacker's perspective is about converting grip advanta
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Collar Drag/Defender|Collar Drag as the defender]] · **Both sides**: [[Transitions/Collar Drag|Collar Drag]]
+
 </section>
 
 

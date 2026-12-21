@@ -202,6 +202,8 @@ Executing the short choke from body triangle requires patient lapel manipulation
 **From Position**: [[Positions/Back Control/Body Triangle]] (Top)
 
 
+**Other side**: [[Submissions/Short Choke/from Body Triangle/Defender|Short Choke from Body Triangle as the defender]] · **Both sides**: [[Submissions/Short Choke/from Body Triangle|Short Choke from Body Triangle]]
+
 </section>
 
 

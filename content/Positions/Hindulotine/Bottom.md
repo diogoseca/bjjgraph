@@ -169,6 +169,8 @@ Use the grip taught by your instructor; the later S-grip teaching differs from t
 
 Hindu Control is the holding configuration; Hindulotine names the choke applied from it. The raised leg contributes to head control, so an ordinary front-headlock guillotine does not by itself establish this position. A choke can impair consciousness quickly. Drill the entry without neck pressure, never add a neck twist, and release both hands and the high leg on any tap or loss of normal responsiveness.
 
+**Other side**: [[Positions/Hindulotine/Top|Hindulotine from the top]] · **Both sides**: [[Positions/Hindulotine|Hindulotine]]
+
 </section>
 
 

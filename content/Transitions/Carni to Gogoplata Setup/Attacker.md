@@ -231,6 +231,8 @@ As the shoulder clamp opens, keep the inside forearm between the bodies to manag
 
 **From Position**: [[Positions/Rubber Guard/Carni]] (Bottom)
 
+**Other side**: [[Transitions/Carni to Gogoplata Setup/Defender|Carni to Gogoplata Setup as the defender]] · **Both sides**: [[Transitions/Carni to Gogoplata Setup|Carni to Gogoplata Setup]]
+
 </section>
 
 

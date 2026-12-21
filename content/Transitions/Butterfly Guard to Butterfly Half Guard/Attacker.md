@@ -188,6 +188,8 @@ The key insight is that you are not simply removing a hook but replacing it with
 
 **From Position**: [[Positions/Butterfly Guard]] (Top)
 
+**Other side**: [[Transitions/Butterfly Guard to Butterfly Half Guard/Defender|Butterfly Guard to Butterfly Half Guard as the defender]] · **Both sides**: [[Transitions/Butterfly Guard to Butterfly Half Guard|Butterfly Guard to Butterfly Half Guard]]
+
 </section>
 
 

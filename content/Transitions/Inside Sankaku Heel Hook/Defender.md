@@ -181,6 +181,8 @@ Defending the Inside Sankaku Heel Hook is one of the most urgent and high-stakes
 
 **Opponent's Starting Position**: [[Positions/Inside Sankaku]] (Top)
 
+**Other side**: [[Transitions/Inside Sankaku Heel Hook/Attacker|Inside Sankaku Heel Hook as the attacker]] · **Both sides**: [[Transitions/Inside Sankaku Heel Hook|Inside Sankaku Heel Hook]]
+
 </section>
 
 

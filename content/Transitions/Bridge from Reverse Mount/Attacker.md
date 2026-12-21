@@ -192,6 +192,8 @@ As the attacker executing the Bridge from Reverse Mount, your objective is to ge
 
 **From Position**: [[Positions/Reverse Mount]] (Bottom)
 
+**Other side**: [[Transitions/Bridge from Reverse Mount/Defender|Bridge from Reverse Mount as the defender]] · **Both sides**: [[Transitions/Bridge from Reverse Mount|Bridge from Reverse Mount]]
+
 </section>
 
 

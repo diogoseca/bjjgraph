@@ -192,6 +192,8 @@ The psychological component of bottom Saddle cannot be understated. The position
 
 Understanding common submission mechanics from Saddle is essential for defensive strategy. The inside heel hook, outside heel hook, straight ankle lock, and kneebar all function differently and require position-specific defensive responses. A defense that successfully prevents inside heel hook mechanics might simultaneously expose the ankle to straight footlock attacks. This complexity demands comprehensive knowledge of submission pathways and their biomechanical requirements, allowing the defender to prioritize threats appropriately and select defensive actions that address multiple attacking options simultaneously.
 
+**Other side**: [[Positions/Ashi Garami/Saddle/Top|Saddle from the top]] · **Both sides**: [[Positions/Ashi Garami/Saddle|Saddle]]
+
 </section>
 
 
@@ -264,14 +266,14 @@ Understanding common submission mechanics from Saddle is essential for defensive
 <p class="section-subtitle">What should you do from Saddle (Bottom)?</p>
 
 **Opponent has established heel control with figure-four grip but hasn't yet extended the heel:**
-- Execute **[[Hide the heel by rotating knee inward/Attacker|Hide the heel by rotating knee inward]]** → [[Positions/Ashi Garami/Saddle]] (Probability: 40%)
-- Execute **[[Attack opponent's grips systematically/Attacker|Attack opponent's grips systematically]]** → [[Positions/Ashi Garami/Inside Ashi-Garami]] (Probability: 35%)
-- Execute **[[Tap if rotation begins/Attacker|Tap if rotation begins]]** → [[game-over]] (Probability: 25%)
+- Execute **Hide the heel by rotating knee inward** → [[Positions/Ashi Garami/Saddle]] (Probability: 40%)
+- Execute **Attack opponent's grips systematically** → [[Positions/Ashi Garami/Inside Ashi-Garami]] (Probability: 35%)
+- Execute **Tap if rotation begins** → [[game-over]] (Probability: 25%)
 
 
 **Opponent is actively extending the heel with rotation:**
-- Execute **[[Tap immediately to prevent injury/Attacker|Tap immediately to prevent injury]]** → [[game-over]] (Probability: 90%)
-- Execute **[[Emergency hip clear with frame/Attacker|Emergency hip clear with frame]]** → [[Positions/Ashi Garami/Outside Ashi-Garami]] (Probability: 10%)
+- Execute **Tap immediately to prevent injury** → [[game-over]] (Probability: 90%)
+- Execute **Emergency hip clear with frame** → [[Positions/Ashi Garami/Outside Ashi-Garami]] (Probability: 10%)
 
 
 **Opponent has loose control with space between your bodies:**
@@ -281,7 +283,7 @@ Understanding common submission mechanics from Saddle is essential for defensive
 
 **You have created frame with free leg on opponent's hip:**
 - Execute **[[Transitions/Hip Escape to Guard/Attacker|Hip Escape to Guard]]** → [[Positions/Half Guard]] (Probability: 50%)
-- Execute **[[Leg extraction to butterfly/Attacker|Leg extraction to butterfly]]** → [[Positions/Butterfly Guard]] (Probability: 40%)
+- Execute **Leg extraction to butterfly** → [[Positions/Butterfly Guard]] (Probability: 40%)
 - Execute **[[Transitions/Standing up in Base/Attacker|Standing up in Base]]** → [[Positions/Standing Position]] (Probability: 10%)
 
 

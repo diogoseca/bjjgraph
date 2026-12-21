@@ -160,6 +160,8 @@ As the top player defending against the Escape from Shoulder of Justice, your ob
 
 **Opponent's Starting Position**: [[Positions/Shoulder of Justice]] (Bottom)
 
+**Other side**: [[Transitions/Escape Shoulder of Justice/Attacker|Escape Shoulder of Justice as the attacker]] · **Both sides**: [[Transitions/Escape Shoulder of Justice|Escape Shoulder of Justice]]
+
 </section>
 
 

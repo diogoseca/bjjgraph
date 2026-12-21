@@ -164,6 +164,8 @@ At the competition level, the defender's goal is not merely survival but creatin
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Back Take from Ashi/Attacker|Back Take from Ashi as the attacker]] · **Both sides**: [[Transitions/Back Take from Ashi|Back Take from Ashi]]
+
 </section>
 
 

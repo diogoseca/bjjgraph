@@ -182,6 +182,8 @@ Defending the Kimura from Quarter Guard demands early recognition and immediate 
 **Opponent's Starting Position**: [[Positions/Quarter Guard]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Quarter Guard/Attacker|Kimura from Quarter Guard as the attacker]] · **Both sides**: [[Submissions/Kimura/from Quarter Guard|Kimura from Quarter Guard]]
+
 </section>
 
 

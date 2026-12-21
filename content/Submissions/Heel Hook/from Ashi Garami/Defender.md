@@ -200,6 +200,8 @@ Defending the heel hook from Ashi Garami demands early recognition and immediate
 **Opponent's Starting Position**: [[Positions/Ashi Garami]] (Bottom)
 
 
+**Other side**: [[Submissions/Heel Hook/from Ashi Garami/Attacker|Heel Hook from Ashi Garami as the attacker]] · **Both sides**: [[Submissions/Heel Hook/from Ashi Garami|Heel Hook from Ashi Garami]]
+
 </section>
 
 

@@ -207,6 +207,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Chill Dog]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Chill Dog/Attacker|Sweep from Chill Dog as the attacker]] · **Both sides**: [[Transitions/Sweep from Chill Dog|Sweep from Chill Dog]]
+
 </section>
 
 

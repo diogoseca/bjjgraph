@@ -213,6 +213,8 @@ As the top player caught in triangle control, you face one of the most dangerous
 
 **From Position**: [[Positions/Triangle Control]] (Top)
 
+**Other side**: [[Transitions/Guard Recovery from Triangle Control/Defender|Guard Recovery from Triangle Control as the defender]] · **Both sides**: [[Transitions/Guard Recovery from Triangle Control|Guard Recovery from Triangle Control]]
+
 </section>
 
 

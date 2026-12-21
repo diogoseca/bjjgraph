@@ -161,6 +161,8 @@ Defending the Kesa Gatame Arm Crush requires early recognition and immediate act
 **Opponent's Starting Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/Kesa Gatame Arm Crush/from Kesa Gatame/Attacker|Kesa Gatame Arm Crush from Kesa Gatame as the attacker]] · **Both sides**: [[Submissions/Kesa Gatame Arm Crush/from Kesa Gatame|Kesa Gatame Arm Crush from Kesa Gatame]]
+
 </section>
 
 

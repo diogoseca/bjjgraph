@@ -209,6 +209,8 @@ Use the opening between the two high-leg configurations as an early escape oppor
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Crackhead Control]] (Bottom)
 
+**Other side**: [[Transitions/Crackhead Control to Mission Control/Attacker|Crackhead Control to Mission Control as the attacker]] · **Both sides**: [[Transitions/Crackhead Control to Mission Control|Crackhead Control to Mission Control]]
+
 </section>
 
 

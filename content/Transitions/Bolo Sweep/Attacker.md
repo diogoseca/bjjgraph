@@ -213,6 +213,8 @@ The technique's strategic value comes from its dilemma-based structure: opponent
 
 **From Position**: [[Positions/De La Riva Guard]] (Bottom)
 
+**Other side**: [[Transitions/Bolo Sweep/Defender|Bolo Sweep as the defender]] · **Both sides**: [[Transitions/Bolo Sweep|Bolo Sweep]]
+
 </section>
 
 

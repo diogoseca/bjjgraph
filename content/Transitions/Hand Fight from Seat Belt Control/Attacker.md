@@ -213,6 +213,8 @@ The hand fight from seat belt back control is the bottom player's most essential
 
 **From Position**: [[Positions/Back Control/Seat Belt Control Back]] (Bottom)
 
+**Other side**: [[Transitions/Hand Fight from Seat Belt Control/Defender|Hand Fight from Seat Belt Control as the defender]] · **Both sides**: [[Transitions/Hand Fight from Seat Belt Control|Hand Fight from Seat Belt Control]]
+
 </section>
 
 

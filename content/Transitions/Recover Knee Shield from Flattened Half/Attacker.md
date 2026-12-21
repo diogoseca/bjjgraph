@@ -223,6 +223,8 @@ As the bottom player executing this recovery, you are operating from one of the 
 
 **From Position**: [[Positions/Half Guard/Flattened Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Recover Knee Shield from Flattened Half/Defender|Recover Knee Shield from Flattened Half as the defender]] · **Both sides**: [[Transitions/Recover Knee Shield from Flattened Half|Recover Knee Shield from Flattened Half]]
+
 </section>
 
 

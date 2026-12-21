@@ -198,6 +198,8 @@ From the top perspective, butterfly half guard presents a complex problem-solvin
 
 The strategic approach from top butterfly half guard involves several key considerations: controlling the bottom player's upper body to prevent them from establishing the upright posture necessary for effective sweeps, managing the butterfly hook by controlling its elevation potential through hip positioning and weight distribution, systematically working to free the trapped leg while defending against sweep attempts, and recognizing optimal timing to transition between different passing strategies. The position demands constant vigilance as the bottom player has multiple high-percentage sweeping options and seamless transitions to related guard systems, making it essential for the top player to maintain proactive pressure and strategic positioning rather than reactive defense.
 
+**Other side**: [[Positions/Half Guard/Butterfly Half Guard/Bottom|Butterfly Half Guard from the bottom]] · **Both sides**: [[Positions/Half Guard/Butterfly Half Guard|Butterfly Half Guard]]
+
 </section>
 
 

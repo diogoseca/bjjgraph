@@ -178,6 +178,8 @@ The entry is high-percentage because Single Leg X-Guard naturally exposes the fo
 
 **From Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Single Leg X to Estima Lock/Defender|Single Leg X to Estima Lock as the defender]] · **Both sides**: [[Transitions/Single Leg X to Estima Lock|Single Leg X to Estima Lock]]
+
 </section>
 
 

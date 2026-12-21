@@ -146,6 +146,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **Opponent's Starting Position**: [[Positions/Aoki Lock Control]] (Top)
 
+**Other side**: [[Transitions/Aoki Grip and Hip Release/Attacker|Aoki Grip and Hip Release as the attacker]] · **Both sides**: [[Transitions/Aoki Grip and Hip Release|Aoki Grip and Hip Release]]
+
 </section>
 
 

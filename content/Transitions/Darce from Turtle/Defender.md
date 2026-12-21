@@ -193,6 +193,8 @@ The defender must understand that the Darce works by trapping their own far-side
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Darce from Turtle/Attacker|Darce from Turtle as the attacker]] · **Both sides**: [[Transitions/Darce from Turtle|Darce from Turtle]]
+
 </section>
 
 

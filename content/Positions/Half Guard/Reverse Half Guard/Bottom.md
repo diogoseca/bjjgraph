@@ -188,6 +188,8 @@ The reverse half guard creates mechanical advantages through unexpected angles a
 
 This position is more common in advanced BJJ and no-gi grappling where mobility and dynamic movement are emphasized. It requires good body awareness, hip mobility, and understanding of sweep mechanics. The position serves as both a transitional state during scrambles and a deliberate attacking platform for practitioners who study its specific techniques. While riskier than standard half guard, reverse half guard offers surprising offensive opportunities when executed with proper timing and technique.
 
+**Other side**: [[Positions/Half Guard/Reverse Half Guard/Top|Reverse Half Guard from the top]] · **Both sides**: [[Positions/Half Guard/Reverse Half Guard|Reverse Half Guard]]
+
 </section>
 
 

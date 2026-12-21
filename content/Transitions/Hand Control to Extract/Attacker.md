@@ -190,6 +190,8 @@ Strategically, this escape works best when the gogoplata is not fully locked. Th
 
 **From Position**: [[Positions/Gogoplata Control]] (Top)
 
+**Other side**: [[Transitions/Hand Control to Extract/Defender|Hand Control to Extract as the defender]] · **Both sides**: [[Transitions/Hand Control to Extract|Hand Control to Extract]]
+
 </section>
 
 

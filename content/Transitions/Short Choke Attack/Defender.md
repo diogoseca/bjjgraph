@@ -172,6 +172,8 @@ Strategically, the defender should view Short Choke defense not as preventing a 
 
 **Opponent's Starting Position**: [[Positions/Gift Wrap]] (Top)
 
+**Other side**: [[Transitions/Short Choke Attack/Attacker|Short Choke Attack as the attacker]] · **Both sides**: [[Transitions/Short Choke Attack|Short Choke Attack]]
+
 </section>
 
 

@@ -158,6 +158,8 @@ Defensive success depends on maintaining the momentum you created during your in
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Return to Outside Ashi/Attacker|Return to Outside Ashi as the attacker]] · **Both sides**: [[Transitions/Return to Outside Ashi|Return to Outside Ashi]]
+
 </section>
 
 

@@ -152,6 +152,8 @@ Defending the Sweep from Meathook requires the top player to recognize sweep ini
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Meathook]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Meathook/Attacker|Sweep from Meathook as the attacker]] · **Both sides**: [[Transitions/Sweep from Meathook|Sweep from Meathook]]
+
 </section>
 
 

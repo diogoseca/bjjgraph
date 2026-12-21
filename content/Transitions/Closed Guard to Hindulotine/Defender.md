@@ -144,6 +144,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Closed Guard to Hindulotine/Attacker|Closed Guard to Hindulotine as the attacker]] · **Both sides**: [[Transitions/Closed Guard to Hindulotine|Closed Guard to Hindulotine]]
+
 </section>
 
 

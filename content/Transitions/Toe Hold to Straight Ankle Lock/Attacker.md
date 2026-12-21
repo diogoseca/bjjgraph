@@ -192,6 +192,8 @@ From the attacker's perspective, the Toe Hold to Straight Ankle Lock transition 
 
 **From Position**: [[Positions/Toe Hold Control]] (Top)
 
+**Other side**: [[Transitions/Toe Hold to Straight Ankle Lock/Defender|Toe Hold to Straight Ankle Lock as the defender]] · **Both sides**: [[Transitions/Toe Hold to Straight Ankle Lock|Toe Hold to Straight Ankle Lock]]
+
 </section>
 
 

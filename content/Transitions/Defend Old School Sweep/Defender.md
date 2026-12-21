@@ -183,6 +183,8 @@ The key insight for the defender is that the top player's defense is reactive an
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Old School]] (Top)
 
+**Other side**: [[Transitions/Defend Old School Sweep/Attacker|Defend Old School Sweep as the attacker]] · **Both sides**: [[Transitions/Defend Old School Sweep|Defend Old School Sweep]]
+
 </section>
 
 

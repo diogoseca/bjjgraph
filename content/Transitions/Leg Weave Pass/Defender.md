@@ -189,6 +189,8 @@ Use the upper-body frame and a small hip escape before the shield is fully folde
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Leg Weave Pass/Attacker|Leg Weave Pass as the attacker]] · **Both sides**: [[Transitions/Leg Weave Pass|Leg Weave Pass]]
+
 </section>
 
 

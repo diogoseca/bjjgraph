@@ -205,6 +205,8 @@ Strategically, the kneebar from ushiro functions as a chain attack within the le
 
 **From Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Kneebar from Ushiro/Defender|Kneebar from Ushiro as the defender]] · **Both sides**: [[Transitions/Kneebar from Ushiro|Kneebar from Ushiro]]
+
 </section>
 
 

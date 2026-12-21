@@ -152,6 +152,8 @@ As the defender against the Standing Switch, your objective is to maintain your 
 
 **Opponent's Starting Position**: [[Positions/Standing Rear Clinch]] (Bottom)
 
+**Other side**: [[Transitions/Standing Switch from Rear Clinch/Attacker|Standing Switch from Rear Clinch as the attacker]] · **Both sides**: [[Transitions/Standing Switch from Rear Clinch|Standing Switch from Rear Clinch]]
+
 </section>
 
 

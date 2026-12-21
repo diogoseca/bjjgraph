@@ -192,6 +192,8 @@ Defending the cross collar choke from knee on belly requires managing two simult
 **Opponent's Starting Position**: [[Positions/Knee on Belly]] (Top)
 
 
+**Other side**: [[Submissions/Cross Collar Choke/from Knee on Belly/Attacker|Cross Collar Choke from Knee on Belly as the attacker]] · **Both sides**: [[Submissions/Cross Collar Choke/from Knee on Belly|Cross Collar Choke from Knee on Belly]]
+
 </section>
 
 

@@ -186,6 +186,8 @@ As the top player executing the Overhook Strip from Diamond Guard, your objectiv
 
 **From Position**: [[Positions/Closed Guard/Diamond Guard]] (Top)
 
+**Other side**: [[Transitions/Overhook Strip from Diamond Guard/Defender|Overhook Strip from Diamond Guard as the defender]] · **Both sides**: [[Transitions/Overhook Strip from Diamond Guard|Overhook Strip from Diamond Guard]]
+
 </section>
 
 

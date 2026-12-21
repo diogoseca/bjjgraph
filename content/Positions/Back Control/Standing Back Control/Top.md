@@ -198,6 +198,8 @@ From a strategic perspective, Standing Back Control Top presents you with multip
 
 Success from Standing Back Control Top requires understanding several key mechanical principles. First, establishing and maintaining the harness or seat belt grip is paramount - without secure upper body control, the position collapses rapidly. Second, you must decide when to pursue submissions versus when to take the opponent down, a decision based on their defensive reactions, your skill level, and the match context. Third, you need to manage hooks and body positioning to prevent your opponent from turning into you or establishing defensive frames. Advanced practitioners excel at using this position dynamically, flowing between submission attempts, takedowns, and transitions to other dominant positions based on opponent reactions, while beginners often struggle with the instability and allow opponents to escape through hesitation or poor grip management.
 
+**Other side**: [[Positions/Back Control/Standing Back Control/Bottom|Standing Back Control from the bottom]] · **Both sides**: [[Positions/Back Control/Standing Back Control|Standing Back Control]]
+
 </section>
 
 
@@ -281,31 +283,31 @@ Success from Standing Back Control Top requires understanding several key mechan
 <p class="section-subtitle">What should you do from Standing Back Control (Top)?</p>
 
 **If opponent's posture is broken forward and neck is exposed:**
-- Execute **[[Rear Naked Choke attack/Attacker|Rear Naked Choke attack]]** → [[game-over]] (Probability: 55%)
-- Execute **[[Maintain control and break down to ground/Attacker|Maintain control and break down to ground]]** → [[Positions/Back Control]] (Probability: 60%)
+- Execute **Rear Naked Choke attack** → [[game-over]] (Probability: 55%)
+- Execute **Maintain control and break down to ground** → [[Positions/Back Control]] (Probability: 60%)
 
 
 **If opponent maintains strong upright posture and wide base:**
-- Execute **[[Take opponent down to grounded back control/Attacker|Take opponent down to grounded back control]]** → [[Positions/Back Control]] (Probability: 65%)
-- Execute **[[Establish body triangle to compromise base/Attacker|Establish body triangle to compromise base]]** → [[Positions/Back Control/Body Triangle]] (Probability: 50%)
-- Execute **[[Use hooks to break their base then attack/Attacker|Use hooks to break their base then attack]]** → [[Positions/Back Control/Standing Back Control]] (Probability: 55%)
+- Execute **Take opponent down to grounded back control** → [[Positions/Back Control]] (Probability: 65%)
+- Execute **Establish body triangle to compromise base** → [[Positions/Back Control/Body Triangle]] (Probability: 50%)
+- Execute **Use hooks to break their base then attack** → [[Positions/Back Control/Standing Back Control]] (Probability: 55%)
 
 
 **If opponent is fighting your harness grip aggressively:**
-- Execute **[[Transition to crucifix capturing arm/Attacker|Transition to crucifix capturing arm]]** → [[Positions/Crucifix]] (Probability: 40%)
-- Execute **[[Immediately take down before losing control/Attacker|Immediately take down before losing control]]** → [[Positions/Back Control]] (Probability: 60%)
+- Execute **Transition to crucifix capturing arm** → [[Positions/Crucifix]] (Probability: 40%)
+- Execute **Immediately take down before losing control** → [[Positions/Back Control]] (Probability: 60%)
 
 
 **If opponent attempts to turn into you:**
-- Execute **[[Follow the turn to front headlock/Attacker|Follow the turn to front headlock]]** → [[Positions/Front Headlock]] (Probability: 50%)
-- Execute **[[Force them down to side control/Attacker|Force them down to side control]]** → [[Positions/Side Control]] (Probability: 45%)
-- Execute **[[Maintain back and reset control/Attacker|Maintain back and reset control]]** → [[Positions/Back Control/Standing Back Control]] (Probability: 40%)
+- Execute **Follow the turn to front headlock** → [[Positions/Front Headlock]] (Probability: 50%)
+- Execute **Force them down to side control** → [[Positions/Side Control]] (Probability: 45%)
+- Execute **Maintain back and reset control** → [[Positions/Back Control/Standing Back Control]] (Probability: 40%)
 
 
 **If opponent drops to their knees defensively:**
-- Execute **[[Follow to grounded back control/Attacker|Follow to grounded back control]]** → [[Positions/Back Control]] (Probability: 70%)
-- Execute **[[Transition to truck position/Attacker|Transition to truck position]]** → [[Positions/Twister Control/Truck]] (Probability: 45%)
-- Execute **[[Attack choke during transition/Attacker|Attack choke during transition]]** → [[game-over]] (Probability: 50%)
+- Execute **Follow to grounded back control** → [[Positions/Back Control]] (Probability: 70%)
+- Execute **Transition to truck position** → [[Positions/Twister Control/Truck]] (Probability: 45%)
+- Execute **Attack choke during transition** → [[game-over]] (Probability: 50%)
 
 
 

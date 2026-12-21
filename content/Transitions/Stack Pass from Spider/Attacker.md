@@ -213,6 +213,8 @@ As the attacker executing the Stack Pass from Spider Guard, your role is to reco
 
 **From Position**: [[Positions/Spider Guard]] (Top)
 
+**Other side**: [[Transitions/Stack Pass from Spider/Defender|Stack Pass from Spider as the defender]] · **Both sides**: [[Transitions/Stack Pass from Spider|Stack Pass from Spider]]
+
 </section>
 
 

@@ -152,6 +152,8 @@ Defending against the frame escape from Kuzure Kesa Gatame means maintaining you
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Frame Escape from Kuzure Kesa Gatame/Attacker|Frame Escape from Kuzure Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Frame Escape from Kuzure Kesa Gatame|Frame Escape from Kuzure Kesa Gatame]]
+
 </section>
 
 

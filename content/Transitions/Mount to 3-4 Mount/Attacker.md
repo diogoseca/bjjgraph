@@ -186,6 +186,8 @@ Executing the Transition to 3-4 Mount requires coordinating weight transfer, gri
 
 **From Position**: [[Positions/Mount]] (Top)
 
+**Other side**: [[Transitions/Mount to 3-4 Mount/Defender|Mount to 3-4 Mount as the defender]] · **Both sides**: [[Transitions/Mount to 3-4 Mount|Mount to 3-4 Mount]]
+
 </section>
 
 

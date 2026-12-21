@@ -207,6 +207,8 @@ The K-Guard pass from the attacker's perspective demands a systematic, pressure-
 
 **From Position**: [[Positions/K-Guard]] (Top)
 
+**Other side**: [[Transitions/Pass K-Guard/Defender|Pass K-Guard as the defender]] · **Both sides**: [[Transitions/Pass K-Guard|Pass K-Guard]]
+
 </section>
 
 

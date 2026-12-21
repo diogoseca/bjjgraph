@@ -152,6 +152,8 @@ As the defender (the bottom guard player maintaining the triangle), your objecti
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Half Guard to Triangle Escape Position/Attacker|Half Guard to Triangle Escape Position as the attacker]] · **Both sides**: [[Transitions/Half Guard to Triangle Escape Position|Half Guard to Triangle Escape Position]]
+
 </section>
 
 

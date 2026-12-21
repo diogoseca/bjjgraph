@@ -211,6 +211,8 @@ Tomoe Nage from the attacker's perspective is a commitment-based sacrifice throw
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Tomoe Nage/Defender|Tomoe Nage as the defender]] · **Both sides**: [[Transitions/Tomoe Nage|Tomoe Nage]]
+
 </section>
 
 

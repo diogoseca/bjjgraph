@@ -194,6 +194,8 @@ description: "Master offensive strategies from Modified Mount. Learn stability m
 
 Modified Mount from the top perspective represents a strategic decision to trade some of the complete control of standard mount for enhanced base stability and direct submission access, particularly to armbars and triangles. The position involves posting one leg out to the side while maintaining the other knee across the opponent's torso, creating an asymmetric structure that functions as both a defensive anchor and an offensive launching point. This configuration emerged from high-level competition as a response to opponents with excellent mount escape mechanics - the posted leg provides a stability base that makes explosive bridge-and-roll escapes nearly impossible while maintaining dominant positioning. Modified Mount often appears as a transitional position when advancing from side control to mount, adjusting within mount variations, or deliberately establishing for specific submission attacks. The posted leg should be understood as a structural pillar that allows aggressive submission attempts without fear of position loss, functioning similarly to a kickstand that maintains balance during dynamic movements. The across-body knee maintains the primary control element, pinning the opponent's torso and limiting their movement options while the posted leg extends the base periphery for stability. From a strategic perspective, Modified Mount sacrifices the ability to apply even weight distribution across both sides in exchange for enhanced stability against specific escape attempts and improved angles for armbar entries. The position's effectiveness depends on understanding when to use it - against opponents with strong bridge-and-roll escapes, Modified Mount provides insurance, while against opponents with excellent hip escape mechanics, standard mount may offer better control. Modern competition increasingly shows Modified Mount as a deliberate attacking position rather than merely transitional, with high-level practitioners using it to set up armbar and triangle combinations that flow naturally from the asymmetric structure. Mastery requires recognizing the position not as inferior to standard mount but as a specialized tool optimized for specific tactical situations and submission setups.
 
+**Other side**: [[Positions/Mount/Modified Mount/Bottom|Modified Mount from the bottom]] · **Both sides**: [[Positions/Mount/Modified Mount|Modified Mount]]
+
 </section>
 
 
@@ -283,13 +285,13 @@ Modified Mount from the top perspective represents a strategic decision to trade
 
 
 **If opponent attempts hip escape toward posted leg:**
-- Execute **[[Base Posting Against Hip Escape/Attacker|Base Posting Against Hip Escape]]** → [[Positions/Mount/Modified Mount]] (Probability: 70%)
+- Execute **Base Posting Against Hip Escape** → [[Positions/Mount/Modified Mount]] (Probability: 70%)
 - Execute **[[Transitions/High Mount Transition/Attacker|High Mount Transition]]** → [[Positions/Mount/High Mount]] (Probability: 60%)
 
 
 **If opponent keeps arms tight and defends neck:**
-- Execute **[[Submissions/Cross Collar Choke/Attacker|Cross Collar Choke]]** → [[game-over]] (Probability: 55%)
-- Execute **[[Submissions/Americana/Attacker|Americana]]** → [[Americana Control]] (Probability: 50%)
+- Execute **[[Submissions/Cross Collar Choke|Cross Collar Choke]]** → [[game-over]] (Probability: 55%)
+- Execute **[[Submissions/Americana|Americana]]** → Americana Control (Probability: 50%)
 
 
 **If opponent turns to side or turtles:**
@@ -297,8 +299,8 @@ Modified Mount from the top perspective represents a strategic decision to trade
 
 
 **If opponent creates strong defensive frames:**
-- Execute **[[Positions/Mount/Mounted Triangle/Attacker|Mounted Triangle]]** → [[Positions/Mount/Mounted Triangle]] (Probability: 60%)
-- Execute **[[Positions/Gift Wrap/Attacker|Gift Wrap]]** → [[Positions/Gift Wrap]] (Probability: 50%)
+- Execute **[[Transitions/Mounted Triangle/Attacker|Mounted Triangle]]** → [[Positions/Mount/Mounted Triangle]] (Probability: 60%)
+- Execute **[[Transitions/Gift Wrap/Attacker|Gift Wrap]]** → [[Positions/Gift Wrap]] (Probability: 50%)
 
 
 

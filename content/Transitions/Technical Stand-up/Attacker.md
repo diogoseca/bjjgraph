@@ -207,6 +207,8 @@ Release the inverted hooks, uncurl through the hips into a seated base, and post
 
 **From Position**: [[Positions/Seated Guard]] (Bottom)
 
+**Other side**: [[Transitions/Technical Stand-up/Defender|Technical Stand-up as the defender]] · **Both sides**: [[Transitions/Technical Stand-up|Technical Stand-up]]
+
 </section>
 
 

@@ -228,6 +228,8 @@ Attacking the Armbar from High Mount is a systematic process that begins well be
 **From Position**: [[Positions/Mount/High Mount]] (Top)
 
 
+**Other side**: [[Submissions/Armbar/from High Mount/Defender|Armbar from High Mount as the defender]] · **Both sides**: [[Submissions/Armbar/from High Mount|Armbar from High Mount]]
+
 </section>
 
 

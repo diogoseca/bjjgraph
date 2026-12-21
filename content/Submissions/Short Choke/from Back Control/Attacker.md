@@ -228,6 +228,8 @@ Attacking with the Short Choke from Back Control requires methodical grip establ
 **From Position**: [[Positions/Back Control]] (Top)
 
 
+**Other side**: [[Submissions/Short Choke/from Back Control/Defender|Short Choke from Back Control as the defender]] · **Both sides**: [[Submissions/Short Choke/from Back Control|Short Choke from Back Control]]
+
 </section>
 
 

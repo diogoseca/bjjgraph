@@ -186,6 +186,8 @@ As the attacker executing the Toreando from Double Sleeve, your objective is to 
 
 **From Position**: [[Positions/Double Sleeve Guard]] (Top)
 
+**Other side**: [[Transitions/Toreando from Double Sleeve/Defender|Toreando from Double Sleeve as the defender]] · **Both sides**: [[Transitions/Toreando from Double Sleeve|Toreando from Double Sleeve]]
+
 </section>
 
 

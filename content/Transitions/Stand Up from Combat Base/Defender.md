@@ -160,6 +160,8 @@ As the guard player facing an opponent standing up from combat base, your primar
 
 **Opponent's Starting Position**: [[Positions/Combat Base]] (Top)
 
+**Other side**: [[Transitions/Stand Up from Combat Base/Attacker|Stand Up from Combat Base as the attacker]] · **Both sides**: [[Transitions/Stand Up from Combat Base|Stand Up from Combat Base]]
+
 </section>
 
 

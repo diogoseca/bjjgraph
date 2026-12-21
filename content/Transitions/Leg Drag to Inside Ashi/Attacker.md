@@ -215,6 +215,8 @@ Strategically, this option expands your threat matrix significantly. Opponents w
 
 **From Position**: [[Positions/Leg Drag Control]] (Top)
 
+**Other side**: [[Transitions/Leg Drag to Inside Ashi/Defender|Leg Drag to Inside Ashi as the defender]] · **Both sides**: [[Transitions/Leg Drag to Inside Ashi|Leg Drag to Inside Ashi]]
+
 </section>
 
 

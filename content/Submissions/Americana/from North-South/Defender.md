@@ -192,6 +192,8 @@ Defending the Americana from North-South requires early recognition and immediat
 **Opponent's Starting Position**: [[Positions/North-South]] (Top)
 
 
+**Other side**: [[Submissions/Americana/from North-South/Attacker|Americana from North-South as the attacker]] · **Both sides**: [[Submissions/Americana/from North-South|Americana from North-South]]
+
 </section>
 
 

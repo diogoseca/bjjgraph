@@ -185,6 +185,8 @@ Advanced defense integrates counter-attacking into the defensive sequence. Rathe
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
+**Other side**: [[Transitions/Back Take from 50-50/Attacker|Back Take from 50-50 as the attacker]] · **Both sides**: [[Transitions/Back Take from 50-50|Back Take from 50-50]]
+
 </section>
 
 

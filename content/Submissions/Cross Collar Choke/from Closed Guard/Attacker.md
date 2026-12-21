@@ -228,6 +228,8 @@ Executing the cross collar choke from closed guard requires establishing a deep 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Cross Collar Choke/from Closed Guard/Defender|Cross Collar Choke from Closed Guard as the defender]] · **Both sides**: [[Submissions/Cross Collar Choke/from Closed Guard|Cross Collar Choke from Closed Guard]]
+
 </section>
 
 

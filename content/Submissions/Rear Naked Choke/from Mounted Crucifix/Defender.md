@@ -161,6 +161,8 @@ Defending the rear naked choke from mounted crucifix is one of the most challeng
 **Opponent's Starting Position**: [[Positions/Mount/Mounted Crucifix]] (Top)
 
 
+**Other side**: [[Submissions/Rear Naked Choke/from Mounted Crucifix/Attacker|Rear Naked Choke from Mounted Crucifix as the attacker]] · **Both sides**: [[Submissions/Rear Naked Choke/from Mounted Crucifix|Rear Naked Choke from Mounted Crucifix]]
+
 </section>
 
 

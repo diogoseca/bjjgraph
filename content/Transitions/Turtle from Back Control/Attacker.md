@@ -217,6 +217,8 @@ As the person escaping back control, your goal is to systematically dismantle th
 
 **From Position**: [[Positions/Back Control]] (Bottom)
 
+**Other side**: [[Transitions/Turtle from Back Control/Defender|Turtle from Back Control as the defender]] · **Both sides**: [[Transitions/Turtle from Back Control|Turtle from Back Control]]
+
 </section>
 
 

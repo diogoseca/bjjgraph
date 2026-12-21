@@ -203,6 +203,8 @@ The berimbolo represents a paradigm shift in guard play, prioritizing movement a
 
 **From Position**: [[Positions/De La Riva Guard]] (Bottom)
 
+**Other side**: [[Transitions/Berimbolo Entry/Defender|Berimbolo Entry as the defender]] · **Both sides**: [[Transitions/Berimbolo Entry|Berimbolo Entry]]
+
 </section>
 
 

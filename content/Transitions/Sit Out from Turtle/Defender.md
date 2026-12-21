@@ -173,6 +173,8 @@ Defending the sit out from turtle top requires early recognition and immediate i
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Bottom)
 
+**Other side**: [[Transitions/Sit Out from Turtle/Attacker|Sit Out from Turtle as the attacker]] · **Both sides**: [[Transitions/Sit Out from Turtle|Sit Out from Turtle]]
+
 </section>
 
 

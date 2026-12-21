@@ -182,6 +182,8 @@ Defending the toe hold from Honey Hole requires recognizing the grip transition 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Honey Hole]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from Honey Hole/Attacker|Toe Hold from Honey Hole as the attacker]] · **Both sides**: [[Submissions/Toe Hold/from Honey Hole|Toe Hold from Honey Hole]]
+
 </section>
 
 

@@ -162,6 +162,8 @@ Defense against the Inversion Escape requires reading your opponent's preparator
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Honey Hole]] (Bottom)
 
+**Other side**: [[Transitions/Inversion Escape/Attacker|Inversion Escape as the attacker]] · **Both sides**: [[Transitions/Inversion Escape|Inversion Escape]]
+
 </section>
 
 

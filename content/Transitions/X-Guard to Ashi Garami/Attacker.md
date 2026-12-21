@@ -192,6 +192,8 @@ The X-Guard to Ashi Garami transition represents a fundamental connection betwee
 
 **From Position**: [[Positions/X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/X-Guard to Ashi Garami/Defender|X-Guard to Ashi Garami as the defender]] · **Both sides**: [[Transitions/X-Guard to Ashi Garami|X-Guard to Ashi Garami]]
+
 </section>
 
 

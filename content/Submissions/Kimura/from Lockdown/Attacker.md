@@ -208,6 +208,8 @@ Attacking the Kimura from Lockdown requires coordinating lower body lockdown con
 **From Position**: [[Positions/Half Guard/Lockdown]] (Bottom)
 
 
+**Other side**: [[Submissions/Kimura/from Lockdown/Defender|Kimura from Lockdown as the defender]] · **Both sides**: [[Submissions/Kimura/from Lockdown|Kimura from Lockdown]]
+
 </section>
 
 

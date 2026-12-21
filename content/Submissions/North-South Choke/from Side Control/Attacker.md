@@ -208,6 +208,8 @@ Attacking with the North-South Choke from Side Control requires mastering a seam
 **From Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/North-South Choke/from Side Control/Defender|North-South Choke from Side Control as the defender]] · **Both sides**: [[Submissions/North-South Choke/from Side Control|North-South Choke from Side Control]]
+
 </section>
 
 

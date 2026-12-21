@@ -207,6 +207,8 @@ As the attacker executing this transition, your objective is to convert a generi
 
 **From Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Open Guard to Collar Sleeve Guard/Defender|Open Guard to Collar Sleeve Guard as the defender]] · **Both sides**: [[Transitions/Open Guard to Collar Sleeve Guard|Open Guard to Collar Sleeve Guard]]
+
 </section>
 
 

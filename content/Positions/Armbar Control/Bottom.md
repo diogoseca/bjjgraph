@@ -208,6 +208,8 @@ From this position, the defender must balance multiple priorities: preventing th
 
 Mastery of armbar defense is essential for all practitioners, as the armbar is one of BJJ's most common and effective submissions. Proper defensive technique can transform a dangerous situation into an opportunity for escape and position recovery, making this knowledge crucial for competitive success and training safety.
 
+**Other side**: [[Positions/Armbar Control/Top|Armbar Control from the top]] · **Both sides**: [[Positions/Armbar Control|Armbar Control]]
+
 </section>
 
 

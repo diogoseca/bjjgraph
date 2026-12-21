@@ -160,6 +160,8 @@ Defending against the bridge escape from Modified Mount requires anticipating th
 
 **Opponent's Starting Position**: [[Positions/Mount/Modified Mount]] (Bottom)
 
+**Other side**: [[Transitions/Bridge Escape from Modified Mount/Attacker|Bridge Escape from Modified Mount as the attacker]] · **Both sides**: [[Transitions/Bridge Escape from Modified Mount|Bridge Escape from Modified Mount]]
+
 </section>
 
 

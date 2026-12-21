@@ -208,6 +208,8 @@ Attacking with the outside heel hook from the Saddle requires mastering the grip
 **From Position**: [[Positions/Ashi Garami/Saddle]] (Top)
 
 
+**Other side**: [[Submissions/Outside Heel Hook/from Saddle/Defender|Outside Heel Hook from Saddle as the defender]] · **Both sides**: [[Submissions/Outside Heel Hook/from Saddle|Outside Heel Hook from Saddle]]
+
 </section>
 
 

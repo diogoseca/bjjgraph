@@ -214,6 +214,8 @@ Attacking the belly down armbar from lasso guard leverages the pre-existing arm 
 **From Position**: [[Positions/Lasso Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from Lasso Guard/Defender|Belly Down Armbar from Lasso Guard as the defender]] · **Both sides**: [[Submissions/Belly Down Armbar/from Lasso Guard|Belly Down Armbar from Lasso Guard]]
+
 </section>
 
 

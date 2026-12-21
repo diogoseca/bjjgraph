@@ -186,6 +186,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **From Position**: [[Positions/Hindulotine]] (Bottom)
 
+**Other side**: [[Transitions/Hindulotine to Anaconda Choke/Defender|Hindulotine to Anaconda Choke as the defender]] · **Both sides**: [[Transitions/Hindulotine to Anaconda Choke|Hindulotine to Anaconda Choke]]
+
 </section>
 
 

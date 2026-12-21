@@ -186,6 +186,8 @@ As the top player trapped in Z-Lock Half Guard, breaking the lockdown configurat
 
 **From Position**: [[Positions/Half Guard/Z-Lock Half Guard]] (Top)
 
+**Other side**: [[Transitions/Lockdown Break from Z-Lock/Defender|Lockdown Break from Z-Lock as the defender]] · **Both sides**: [[Transitions/Lockdown Break from Z-Lock|Lockdown Break from Z-Lock]]
+
 </section>
 
 

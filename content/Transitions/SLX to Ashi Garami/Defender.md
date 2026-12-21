@@ -160,6 +160,8 @@ As the defender against the SLX to Ashi Garami transition, you are in Single Leg
 
 **Opponent's Starting Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/SLX to Ashi Garami/Attacker|SLX to Ashi Garami as the attacker]] · **Both sides**: [[Transitions/SLX to Ashi Garami|SLX to Ashi Garami]]
+
 </section>
 
 

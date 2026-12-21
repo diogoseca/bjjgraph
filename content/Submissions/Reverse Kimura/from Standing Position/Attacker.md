@@ -212,6 +212,8 @@ The Reverse Kimura is a shoulder lock variation that applies the same rotational
 **From Position**: [[Positions/Standing Position]] (Top)
 
 
+**Other side**: [[Submissions/Reverse Kimura/from Standing Position/Defender|Reverse Kimura from Standing Position as the defender]] · **Both sides**: [[Submissions/Reverse Kimura/from Standing Position|Reverse Kimura from Standing Position]]
+
 </section>
 
 

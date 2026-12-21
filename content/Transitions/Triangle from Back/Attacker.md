@@ -217,6 +217,8 @@ The Triangle from Back serves as a critical branch in the back attack decision t
 
 **From Position**: [[Positions/Harness]] (Top)
 
+**Other side**: [[Transitions/Triangle from Back/Defender|Triangle from Back as the defender]] · **Both sides**: [[Transitions/Triangle from Back|Triangle from Back]]
+
 </section>
 
 

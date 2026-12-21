@@ -227,6 +227,8 @@ The Omoplata to Sweep is a high-percentage transition that converts your opponen
 
 **From Position**: [[Positions/Omoplata Control]] (Top)
 
+**Other side**: [[Transitions/Omoplata to Sweep/Defender|Omoplata to Sweep as the defender]] · **Both sides**: [[Transitions/Omoplata to Sweep|Omoplata to Sweep]]
+
 </section>
 
 

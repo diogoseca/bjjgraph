@@ -213,6 +213,8 @@ Once the crossface is established and shoulder pressure is driving the opponent 
 
 **From Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Crossface Pass/Defender|Crossface Pass as the defender]] · **Both sides**: [[Transitions/Crossface Pass|Crossface Pass]]
+
 </section>
 
 

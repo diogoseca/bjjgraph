@@ -225,6 +225,8 @@ Success with this pass requires reading the guard player's weight distribution a
 
 **From Position**: [[Positions/De La Riva Guard/Reverse De La Riva Guard]] (Top)
 
+**Other side**: [[Transitions/RDLR Pass/Defender|RDLR Pass as the defender]] · **Both sides**: [[Transitions/RDLR Pass|RDLR Pass]]
+
 </section>
 
 

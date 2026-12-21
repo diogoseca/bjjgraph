@@ -194,6 +194,8 @@ Energy management favors the bottom player significantly once configurations are
 
 The learning curve for lapel guard is steep but rewarding. Initial sessions focus on reliably establishing basic configurations under resistance. Intermediate development adds sweeps and transitions between lapel variations. Advanced play involves reading opponent's weight distribution and creating submission opportunities from the control positions. The technical complexity creates significant competitive advantage against opponents unfamiliar with the system.
 
+**Other side**: [[Positions/Lapel Guard/Top|Lapel Guard from the top]] · **Both sides**: [[Positions/Lapel Guard|Lapel Guard]]
+
 </section>
 
 

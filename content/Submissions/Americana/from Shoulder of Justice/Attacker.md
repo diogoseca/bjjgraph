@@ -218,6 +218,8 @@ Attacking the Americana from Shoulder of Justice leverages the immense positiona
 **From Position**: [[Positions/Shoulder of Justice]] (Top)
 
 
+**Other side**: [[Submissions/Americana/from Shoulder of Justice/Defender|Americana from Shoulder of Justice as the defender]] · **Both sides**: [[Submissions/Americana/from Shoulder of Justice|Americana from Shoulder of Justice]]
+
 </section>
 
 

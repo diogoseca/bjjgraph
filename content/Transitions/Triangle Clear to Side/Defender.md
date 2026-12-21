@@ -164,6 +164,8 @@ Successful defense requires understanding when to prioritize re-locking the tria
 
 **Opponent's Starting Position**: [[Positions/Back Control/Body Triangle]] (Bottom)
 
+**Other side**: [[Transitions/Triangle Clear to Side/Attacker|Triangle Clear to Side as the attacker]] · **Both sides**: [[Transitions/Triangle Clear to Side|Triangle Clear to Side]]
+
 </section>
 
 

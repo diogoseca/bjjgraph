@@ -191,6 +191,8 @@ Defending the Takedown from Standing Guard requires anticipating the opponent's 
 
 **Opponent's Starting Position**: [[Positions/Standing Guard]] (Top)
 
+**Other side**: [[Transitions/Takedown from Standing Guard/Attacker|Takedown from Standing Guard as the attacker]] · **Both sides**: [[Transitions/Takedown from Standing Guard|Takedown from Standing Guard]]
+
 </section>
 
 

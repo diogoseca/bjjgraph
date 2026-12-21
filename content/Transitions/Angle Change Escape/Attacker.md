@@ -190,6 +190,8 @@ Strategically, the Angle Change Escape serves as a medium-resistance pathway bet
 
 **From Position**: [[Positions/Gogoplata Control]] (Top)
 
+**Other side**: [[Transitions/Angle Change Escape/Defender|Angle Change Escape as the defender]] · **Both sides**: [[Transitions/Angle Change Escape|Angle Change Escape]]
+
 </section>
 
 

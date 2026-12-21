@@ -164,6 +164,8 @@ Your most dangerous counter is the sit-up back take, which exploits the fact tha
 
 **Opponent's Starting Position**: [[Positions/Lapel Guard]] (Top)
 
+**Other side**: [[Transitions/Pressure Pass Through Squid/Attacker|Pressure Pass Through Squid as the attacker]] · **Both sides**: [[Transitions/Pressure Pass Through Squid|Pressure Pass Through Squid]]
+
 </section>
 
 

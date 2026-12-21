@@ -171,6 +171,8 @@ The main variations of bottom kneebar control include inside ashi garami (inside
 
 Defensively, the bottom practitioner must be aware that committing to a kneebar finish temporarily reduces their leg control, creating windows for the opponent to extract their leg or counter with their own attacks. Managing this risk-reward calculation based on the opponent's defensive skill level represents a crucial aspect of high-level leg lock games. The position also requires constant awareness of positional hierarchy - while leg locks can be powerful, giving up position to pursue them must be a calculated decision rather than a desperation move.
 
+**Other side**: [[Positions/Kneebar Control/Top|Kneebar Control from the top]] · **Both sides**: [[Positions/Kneebar Control|Kneebar Control]]
+
 </section>
 
 
@@ -228,11 +230,11 @@ Defensively, the bottom practitioner must be aware that committing to a kneebar 
 
 **If opponent maintains strong defensive posture with knee bent and leg pressure resisting extension:**
 - Execute **[[Transitions/Inside Ashi Entry/Attacker|Inside Ashi Entry]]** → [[Positions/Ashi Garami/Inside Ashi-Garami]] (Probability: 60%)
-- Execute **[[Submissions/Straight Ankle Lock/Attacker|Straight Ankle Lock]]** → [[Positions/Straight Ankle Lock Control]] (Probability: 45%)
+- Execute **[[Submissions/Straight Ankle Lock|Straight Ankle Lock]]** → [[Positions/Straight Ankle Lock Control]] (Probability: 45%)
 
 
 **If opponent's leg becomes straightened and defensive posture breaks under pulling pressure:**
-- Execute **[[Submissions/Heel Hook/Attacker|Heel Hook]]** → [[game-over]] (Probability: 45%)
+- Execute **[[Submissions/Heel Hook|Heel Hook]]** → [[game-over]] (Probability: 45%)
 
 
 **If opponent rotates hips away from kneebar pressure to defend knee joint:**

@@ -202,6 +202,8 @@ The Reverse Armbar is an advanced elbow hyperextension technique distinguished b
 **From Position**: [[Positions/Mount]] (Top)
 
 
+**Other side**: [[Submissions/Armbar/Reverse Armbar from Mount/Defender|Reverse Armbar from Mount as the defender]] · **Both sides**: [[Submissions/Armbar/Reverse Armbar from Mount|Reverse Armbar from Mount]]
+
 </section>
 
 

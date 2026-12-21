@@ -211,6 +211,8 @@ The Uchi Mata (inner thigh throw) is one of judo's most powerful and versatile t
 
 **From Position**: [[Positions/Clinch]] (Top)
 
+**Other side**: [[Transitions/Uchi Mata/Defender|Uchi Mata as the defender]] · **Both sides**: [[Transitions/Uchi Mata|Uchi Mata]]
+
 </section>
 
 

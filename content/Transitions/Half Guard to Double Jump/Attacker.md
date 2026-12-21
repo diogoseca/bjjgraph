@@ -188,6 +188,8 @@ Success depends on maintaining constant pressure throughout the transition phase
 
 **From Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Half Guard to Double Jump/Defender|Half Guard to Double Jump as the defender]] · **Both sides**: [[Transitions/Half Guard to Double Jump|Half Guard to Double Jump]]
+
 </section>
 
 

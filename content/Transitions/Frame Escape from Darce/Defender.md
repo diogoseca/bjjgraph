@@ -173,6 +173,8 @@ As the defender against the Frame Escape from Darce, you are the practitioner ho
 
 **Opponent's Starting Position**: [[Positions/Darce Control]] (Bottom)
 
+**Other side**: [[Transitions/Frame Escape from Darce/Attacker|Frame Escape from Darce as the attacker]] · **Both sides**: [[Transitions/Frame Escape from Darce|Frame Escape from Darce]]
+
 </section>
 
 

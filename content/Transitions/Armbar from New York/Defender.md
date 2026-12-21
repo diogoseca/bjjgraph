@@ -181,6 +181,8 @@ Defending the armbar from New York requires early recognition and immediate resp
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/New York]] (Bottom)
 
+**Other side**: [[Transitions/Armbar from New York/Attacker|Armbar from New York as the attacker]] · **Both sides**: [[Transitions/Armbar from New York|Armbar from New York]]
+
 </section>
 
 

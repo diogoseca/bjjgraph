@@ -167,6 +167,8 @@ The strategic value of Double Jump Top lies in its ability to bypass traditional
 
 Double Jump Top represents modern turtle attack methodology, emphasizing leg-based controls over purely upper-body attacks. The position creates a powerful dilemma: if the opponent attempts to address the leg hooks, they expose their back; if they defend their back, the leg hooks can be used to off-balance and sweep. This dual-threat nature makes Double Jump Top a high-percentage entry to back control against skilled defensive grapplers who excel at defending traditional turtle attacks.
 
+**Other side**: [[Positions/Double Jump/Bottom|Double Jump from the bottom]] · **Both sides**: [[Positions/Double Jump|Double Jump]]
+
 </section>
 
 

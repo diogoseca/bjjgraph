@@ -201,6 +201,8 @@ Defending against mount consolidation is one of the most urgent defensive tasks 
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
 
+**Other side**: [[Transitions/Consolidate Mount/Attacker|Consolidate Mount as the attacker]] · **Both sides**: [[Transitions/Consolidate Mount|Consolidate Mount]]
+
 </section>
 
 

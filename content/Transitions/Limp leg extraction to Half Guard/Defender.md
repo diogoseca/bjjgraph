@@ -164,6 +164,8 @@ Advanced defenders treat extraction attempts as offensive opportunities rather t
 
 **Opponent's Starting Position**: [[Positions/Leg Knot]] (Bottom)
 
+**Other side**: [[Transitions/Limp leg extraction to Half Guard/Attacker|Limp leg extraction to Half Guard as the attacker]] · **Both sides**: [[Transitions/Limp leg extraction to Half Guard|Limp leg extraction to Half Guard]]
+
 </section>
 
 

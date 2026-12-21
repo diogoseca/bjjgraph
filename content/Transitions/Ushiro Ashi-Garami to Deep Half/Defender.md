@@ -164,6 +164,8 @@ The key defensive principle is recognizing that the deep half entry happens duri
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Ushiro Ashi-Garami to Deep Half/Attacker|Ushiro Ashi-Garami to Deep Half as the attacker]] · **Both sides**: [[Transitions/Ushiro Ashi-Garami to Deep Half|Ushiro Ashi-Garami to Deep Half]]
+
 </section>
 
 

@@ -181,6 +181,8 @@ Defending the Lasso Guard Stack Pass requires early recognition of the passer's 
 
 **Opponent's Starting Position**: [[Positions/Lasso Guard]] (Top)
 
+**Other side**: [[Transitions/Lasso Guard Stack Pass/Attacker|Lasso Guard Stack Pass as the attacker]] · **Both sides**: [[Transitions/Lasso Guard Stack Pass|Lasso Guard Stack Pass]]
+
 </section>
 
 

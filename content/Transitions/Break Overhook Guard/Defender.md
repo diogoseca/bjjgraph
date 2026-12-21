@@ -152,6 +152,8 @@ As the defender against Break Overhook Guard, you are the bottom player whose ov
 
 **Opponent's Starting Position**: [[Positions/Overhook Guard]] (Top)
 
+**Other side**: [[Transitions/Break Overhook Guard/Attacker|Break Overhook Guard as the attacker]] · **Both sides**: [[Transitions/Break Overhook Guard|Break Overhook Guard]]
+
 </section>
 
 

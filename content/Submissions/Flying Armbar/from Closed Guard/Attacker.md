@@ -232,6 +232,8 @@ While spectacular when successful, the Flying Armbar carries significant risks i
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Flying Armbar/from Closed Guard/Defender|Flying Armbar from Closed Guard as the defender]] · **Both sides**: [[Submissions/Flying Armbar/from Closed Guard|Flying Armbar from Closed Guard]]
+
 </section>
 
 

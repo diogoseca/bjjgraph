@@ -191,6 +191,8 @@ The defender's primary objective is to remove the knee from the torso through co
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
+**Other side**: [[Transitions/Knee on Belly/Attacker|Knee on Belly as the attacker]] · **Both sides**: [[Transitions/Knee on Belly|Knee on Belly]]
+
 </section>
 
 

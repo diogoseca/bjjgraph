@@ -160,6 +160,8 @@ Defending the backstep from reverse half guard requires recognizing the attack e
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Reverse Half Guard]] (Top)
 
+**Other side**: [[Transitions/Backstep from Reverse Half/Attacker|Backstep from Reverse Half as the attacker]] · **Both sides**: [[Transitions/Backstep from Reverse Half|Backstep from Reverse Half]]
+
 </section>
 
 

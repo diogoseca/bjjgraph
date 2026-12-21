@@ -160,6 +160,8 @@ Defending the stack pass from spider guard requires awareness of your own vulner
 
 **Opponent's Starting Position**: [[Positions/Spider Guard]] (Top)
 
+**Other side**: [[Transitions/Stack Pass from Spider/Attacker|Stack Pass from Spider as the attacker]] · **Both sides**: [[Transitions/Stack Pass from Spider|Stack Pass from Spider]]
+
 </section>
 
 

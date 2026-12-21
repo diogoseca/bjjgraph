@@ -181,6 +181,8 @@ As the defender against the Underhook Sweep from Pocket Half Guard, you are in t
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Pocket Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Underhook Sweep from Pocket Half/Attacker|Underhook Sweep from Pocket Half as the attacker]] · **Both sides**: [[Transitions/Underhook Sweep from Pocket Half|Underhook Sweep from Pocket Half]]
+
 </section>
 
 

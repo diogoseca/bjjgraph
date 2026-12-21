@@ -185,6 +185,8 @@ Advanced defenders use the smash pass attempt as an opportunity rather than simp
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Smash Pass/Attacker|Smash Pass as the attacker]] · **Both sides**: [[Transitions/Smash Pass|Smash Pass]]
+
 </section>
 
 

@@ -213,6 +213,8 @@ The 100% Sweep is an advanced closed guard technique that reverses position from
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/100% Sweep/Defender|100% Sweep as the defender]] · **Both sides**: [[Transitions/100% Sweep|100% Sweep]]
+
 </section>
 
 

@@ -213,6 +213,8 @@ From the attacker's perspective, the kneebar to 50-50 transition is a calculated
 
 **From Position**: [[Positions/Kneebar Control]] (Top)
 
+**Other side**: [[Transitions/Kneebar to 50-50 Transition/Defender|Kneebar to 50-50 Transition as the defender]] · **Both sides**: [[Transitions/Kneebar to 50-50 Transition|Kneebar to 50-50 Transition]]
+
 </section>
 
 

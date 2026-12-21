@@ -152,6 +152,8 @@ As the defender against the fight to Inside Ashi, you are the Saddle top player 
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Saddle]] (Bottom)
 
+**Other side**: [[Transitions/Fight to Inside Ashi from Saddle/Attacker|Fight to Inside Ashi from Saddle as the attacker]] · **Both sides**: [[Transitions/Fight to Inside Ashi from Saddle|Fight to Inside Ashi from Saddle]]
+
 </section>
 
 

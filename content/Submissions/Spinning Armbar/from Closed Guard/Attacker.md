@@ -202,6 +202,8 @@ The Spinning Armbar from Closed Guard is a dynamic and versatile submission tech
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Spinning Armbar/from Closed Guard/Defender|Spinning Armbar from Closed Guard as the defender]] · **Both sides**: [[Submissions/Spinning Armbar/from Closed Guard|Spinning Armbar from Closed Guard]]
+
 </section>
 
 

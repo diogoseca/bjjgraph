@@ -211,6 +211,8 @@ Strategically, this transition should be attempted when the opponent demonstrate
 
 **From Position**: [[Positions/Back Control/Standing Back Control]] (Top)
 
+**Other side**: [[Transitions/Takedown to Grounded Back Control/Defender|Takedown to Grounded Back Control as the defender]] · **Both sides**: [[Transitions/Takedown to Grounded Back Control|Takedown to Grounded Back Control]]
+
 </section>
 
 

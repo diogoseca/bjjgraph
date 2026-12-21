@@ -186,6 +186,8 @@ Executing the Sweep from Saddle requires the bottom player to transform a defens
 
 **From Position**: [[Positions/Ashi Garami/Saddle]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Saddle/Defender|Sweep from Saddle as the defender]] · **Both sides**: [[Transitions/Sweep from Saddle|Sweep from Saddle]]
+
 </section>
 
 

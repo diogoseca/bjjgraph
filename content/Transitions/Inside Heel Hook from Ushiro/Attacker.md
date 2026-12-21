@@ -184,6 +184,8 @@ Strategically, this submission capitalizes on opponents who have partially escap
 
 **From Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Inside Heel Hook from Ushiro/Defender|Inside Heel Hook from Ushiro as the defender]] · **Both sides**: [[Transitions/Inside Heel Hook from Ushiro|Inside Heel Hook from Ushiro]]
+
 </section>
 
 

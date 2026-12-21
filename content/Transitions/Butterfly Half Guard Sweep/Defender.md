@@ -173,6 +173,8 @@ Defending the Butterfly Half Guard Sweep requires the top player to recognize th
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Butterfly Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Butterfly Half Guard Sweep/Attacker|Butterfly Half Guard Sweep as the attacker]] · **Both sides**: [[Transitions/Butterfly Half Guard Sweep|Butterfly Half Guard Sweep]]
+
 </section>
 
 

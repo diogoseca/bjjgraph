@@ -171,6 +171,8 @@ The offensive potential from Mission Control bottom is extensive and systematic.
 
 Success in Mission Control bottom requires specific physical attributes and technical understanding. Hip flexibility is paramount - practitioners must be able to maintain the high guard position without straining, allowing for sustained control and fluid transitions. Grip strength and endurance are critical for maintaining head and arm control against defensive attempts. Technical precision in shoulder isolation mechanics determines whether the position creates genuine submission threats or merely uncomfortable pressure. Most importantly, bottom practitioners must develop the systematic understanding of submission chains that makes Mission Control a true position of dominance rather than just a transitional control.
 
+**Other side**: [[Positions/Rubber Guard/Mission Control/Top|Mission Control from the top]] · **Both sides**: [[Positions/Rubber Guard/Mission Control|Mission Control]]
+
 </section>
 
 

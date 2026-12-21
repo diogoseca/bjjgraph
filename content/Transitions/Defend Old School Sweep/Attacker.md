@@ -225,6 +225,8 @@ Success depends on understanding that the Old School Sweep generates power throu
 
 **From Position**: [[Positions/Half Guard/Old School]] (Top)
 
+**Other side**: [[Transitions/Defend Old School Sweep/Defender|Defend Old School Sweep as the defender]] · **Both sides**: [[Transitions/Defend Old School Sweep|Defend Old School Sweep]]
+
 </section>
 
 

@@ -205,6 +205,8 @@ This attack does not exist in isolation—it is one branch of the Meathook dilem
 
 **From Position**: [[Positions/Rubber Guard/Meathook]] (Bottom)
 
+**Other side**: [[Transitions/Meathook to Gogoplata Control/Defender|Meathook to Gogoplata Control as the defender]] · **Both sides**: [[Transitions/Meathook to Gogoplata Control|Meathook to Gogoplata Control]]
+
 </section>
 
 

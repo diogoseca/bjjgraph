@@ -223,6 +223,8 @@ The Kimura from Diamond Guard Attacker converts the established overhook control
 
 **From Position**: [[Positions/Closed Guard/Diamond Guard]] (Bottom)
 
+**Other side**: [[Transitions/Kimura from Diamond Guard/Defender|Kimura from Diamond Guard as the defender]] · **Both sides**: [[Transitions/Kimura from Diamond Guard|Kimura from Diamond Guard]]
+
 </section>
 
 

@@ -173,6 +173,8 @@ Defending the level change takedown requires early recognition of the attack fol
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Bottom)
 
+**Other side**: [[Transitions/Level Change Takedown/Attacker|Level Change Takedown as the attacker]] · **Both sides**: [[Transitions/Level Change Takedown|Level Change Takedown]]
+
 </section>
 
 

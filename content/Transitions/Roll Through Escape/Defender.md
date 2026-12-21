@@ -158,6 +158,8 @@ Advanced defenders develop sensitivity to the subtle hip movements and frame adj
 
 **Opponent's Starting Position**: [[Positions/Twister Control]] (Bottom)
 
+**Other side**: [[Transitions/Roll Through Escape/Attacker|Roll Through Escape as the attacker]] · **Both sides**: [[Transitions/Roll Through Escape|Roll Through Escape]]
+
 </section>
 
 

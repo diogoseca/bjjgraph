@@ -164,6 +164,8 @@ The most successful defenders combine heavy pressure with positional awareness, 
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Arm Extraction/Attacker|Arm Extraction as the attacker]] · **Both sides**: [[Transitions/Arm Extraction|Arm Extraction]]
+
 </section>
 
 

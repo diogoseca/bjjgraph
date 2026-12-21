@@ -217,6 +217,8 @@ The attacker in the backstep from De La Riva is the top player attempting to pas
 
 **From Position**: [[Positions/De La Riva Guard]] (Top)
 
+**Other side**: [[Transitions/Backstep from De La Riva/Defender|Backstep from De La Riva as the defender]] · **Both sides**: [[Transitions/Backstep from De La Riva|Backstep from De La Riva]]
+
 </section>
 
 

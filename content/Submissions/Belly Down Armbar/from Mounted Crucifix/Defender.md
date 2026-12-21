@@ -174,6 +174,8 @@ Defending the belly down armbar from mounted crucifix requires recognizing the a
 **Opponent's Starting Position**: [[Positions/Mount/Mounted Crucifix]] (Top)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from Mounted Crucifix/Attacker|Belly Down Armbar from Mounted Crucifix as the attacker]] · **Both sides**: [[Submissions/Belly Down Armbar/from Mounted Crucifix|Belly Down Armbar from Mounted Crucifix]]
+
 </section>
 
 

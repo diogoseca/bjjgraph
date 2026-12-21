@@ -219,6 +219,8 @@ If the chosen sweep cannot be established, return to guard retention with a shou
 
 **From Position**: [[Positions/Rubber Guard/Chill Dog]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Chill Dog/Defender|Sweep from Chill Dog as the defender]] · **Both sides**: [[Transitions/Sweep from Chill Dog|Sweep from Chill Dog]]
+
 </section>
 
 

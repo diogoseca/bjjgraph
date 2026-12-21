@@ -218,6 +218,8 @@ Attacking with the toe hold from saddle requires understanding its role as a sec
 **From Position**: [[Positions/Ashi Garami/Saddle]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from Saddle/Defender|Toe Hold from Saddle as the defender]] · **Both sides**: [[Submissions/Toe Hold/from Saddle|Toe Hold from Saddle]]
+
 </section>
 
 

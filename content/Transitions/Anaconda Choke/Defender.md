@@ -193,6 +193,8 @@ The critical window for successful defense occurs before the attacker connects t
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
 
+**Other side**: [[Transitions/Anaconda Choke/Attacker|Anaconda Choke as the attacker]] · **Both sides**: [[Transitions/Anaconda Choke|Anaconda Choke]]
+
 </section>
 
 

@@ -223,6 +223,8 @@ Neutralize obstructing grips before securing both legs; release one hand deliber
 
 **From Position**: [[Positions/Open Guard]] (Top)
 
+**Other side**: [[Transitions/Toreando Pass/Defender|Toreando Pass as the defender]] · **Both sides**: [[Transitions/Toreando Pass|Toreando Pass]]
+
 </section>
 
 

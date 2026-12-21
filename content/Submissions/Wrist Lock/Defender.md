@@ -159,6 +159,8 @@ As the defender, you are usually the top player posturing inside closed guard wi
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Wrist Lock/Attacker|Wrist Lock as the attacker]] · **Both sides**: [[Submissions/Wrist Lock|Wrist Lock]]
+
 </section>
 
 

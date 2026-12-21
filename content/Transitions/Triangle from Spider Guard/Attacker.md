@@ -223,6 +223,8 @@ Executing the Triangle from Spider Guard requires mastering the push-pull mechan
 
 **From Position**: [[Positions/Spider Guard]] (Bottom)
 
+**Other side**: [[Transitions/Triangle from Spider Guard/Defender|Triangle from Spider Guard as the defender]] · **Both sides**: [[Transitions/Triangle from Spider Guard|Triangle from Spider Guard]]
+
 </section>
 
 

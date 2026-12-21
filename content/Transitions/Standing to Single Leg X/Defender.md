@@ -181,6 +181,8 @@ Defending the Standing to Single Leg X entry requires early recognition and deci
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Standing to Single Leg X/Attacker|Standing to Single Leg X as the attacker]] · **Both sides**: [[Transitions/Standing to Single Leg X|Standing to Single Leg X]]
+
 </section>
 
 

@@ -207,6 +207,8 @@ Executing the Twister Side Control to Back Take requires recognizing the precise
 
 **From Position**: [[Positions/Twister Control/Twister Side Control]] (Top)
 
+**Other side**: [[Transitions/Twister SC to Back Take/Defender|Twister SC to Back Take as the defender]] · **Both sides**: [[Transitions/Twister SC to Back Take|Twister SC to Back Take]]
+
 </section>
 
 

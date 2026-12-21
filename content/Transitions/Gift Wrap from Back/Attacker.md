@@ -186,6 +186,8 @@ As the attacker executing the Gift Wrap from Back, your objective is to upgrade 
 
 **From Position**: [[Positions/Back Control]] (Top)
 
+**Other side**: [[Transitions/Gift Wrap from Back/Defender|Gift Wrap from Back as the defender]] · **Both sides**: [[Transitions/Gift Wrap from Back|Gift Wrap from Back]]
+
 </section>
 
 

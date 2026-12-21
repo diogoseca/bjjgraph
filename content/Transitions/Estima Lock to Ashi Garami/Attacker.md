@@ -184,6 +184,8 @@ Strategically, this transition embodies the chain-attack philosophy central to e
 
 **From Position**: [[Positions/Estima Lock Control]] (Top)
 
+**Other side**: [[Transitions/Estima Lock to Ashi Garami/Defender|Estima Lock to Ashi Garami as the defender]] · **Both sides**: [[Transitions/Estima Lock to Ashi Garami|Estima Lock to Ashi Garami]]
+
 </section>
 
 

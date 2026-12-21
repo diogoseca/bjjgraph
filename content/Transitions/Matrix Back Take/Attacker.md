@@ -211,6 +211,8 @@ The Matrix Back Take integrates naturally with truck entries, crab ride transiti
 
 **From Position**: [[Positions/Matrix]] (Bottom)
 
+**Other side**: [[Transitions/Matrix Back Take/Defender|Matrix Back Take as the defender]] · **Both sides**: [[Transitions/Matrix Back Take|Matrix Back Take]]
+
 </section>
 
 

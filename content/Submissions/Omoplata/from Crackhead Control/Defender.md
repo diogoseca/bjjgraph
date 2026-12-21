@@ -172,6 +172,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Crackhead Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Omoplata/from Crackhead Control/Attacker|Omoplata from Crackhead Control as the attacker]] · **Both sides**: [[Submissions/Omoplata/from Crackhead Control|Omoplata from Crackhead Control]]
+
 </section>
 
 

@@ -205,6 +205,8 @@ The technique requires timing recognition and commitment to the back take pathwa
 
 **From Position**: [[Positions/Lapel Guard]] (Bottom)
 
+**Other side**: [[Transitions/Lapel Sweep to Back/Defender|Lapel Sweep to Back as the defender]] · **Both sides**: [[Transitions/Lapel Sweep to Back|Lapel Sweep to Back]]
+
 </section>
 
 

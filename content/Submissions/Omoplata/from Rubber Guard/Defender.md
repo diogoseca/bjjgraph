@@ -174,6 +174,8 @@ Defending the omoplata from Rubber Guard requires early recognition and interven
 **Opponent's Starting Position**: [[Positions/Rubber Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Omoplata/from Rubber Guard/Attacker|Omoplata from Rubber Guard as the attacker]] · **Both sides**: [[Submissions/Omoplata/from Rubber Guard|Omoplata from Rubber Guard]]
+
 </section>
 
 

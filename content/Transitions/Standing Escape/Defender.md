@@ -199,6 +199,8 @@ Your high Invisible Collar enclosure can still apply vascular choke pressure dur
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Invisible Collar]] (Top)
 
+**Other side**: [[Transitions/Standing Escape/Attacker|Standing Escape as the attacker]] · **Both sides**: [[Transitions/Standing Escape|Standing Escape]]
+
 </section>
 
 

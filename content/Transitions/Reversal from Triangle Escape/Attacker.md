@@ -207,6 +207,8 @@ As the attacker executing the Reversal from Triangle Escape, your objective is t
 
 **From Position**: [[Positions/Triangle Escape Position]] (Top)
 
+**Other side**: [[Transitions/Reversal from Triangle Escape/Defender|Reversal from Triangle Escape as the defender]] · **Both sides**: [[Transitions/Reversal from Triangle Escape|Reversal from Triangle Escape]]
+
 </section>
 
 

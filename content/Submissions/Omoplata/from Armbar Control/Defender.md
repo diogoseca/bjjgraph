@@ -196,6 +196,8 @@ Defending the omoplata from armbar control demands early recognition that the at
 **Opponent's Starting Position**: [[Positions/Armbar Control]] (Top)
 
 
+**Other side**: [[Submissions/Omoplata/from Armbar Control/Attacker|Omoplata from Armbar Control as the attacker]] · **Both sides**: [[Submissions/Omoplata/from Armbar Control|Omoplata from Armbar Control]]
+
 </section>
 
 

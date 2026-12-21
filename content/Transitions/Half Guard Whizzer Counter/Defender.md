@@ -167,6 +167,8 @@ The most common defensive mistakes are letting the underhook stay shallow so it 
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Half Guard Whizzer Counter/Attacker|Half Guard Whizzer Counter as the attacker]] · **Both sides**: [[Transitions/Half Guard Whizzer Counter|Half Guard Whizzer Counter]]
+
 </section>
 
 

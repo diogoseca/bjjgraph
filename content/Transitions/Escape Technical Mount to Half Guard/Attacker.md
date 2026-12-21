@@ -192,6 +192,8 @@ From the bottom of Technical Mount, the escaping player faces one of BJJ's most 
 
 **From Position**: [[Positions/Mount/Technical Mount]] (Bottom)
 
+**Other side**: [[Transitions/Escape Technical Mount to Half Guard/Defender|Escape Technical Mount to Half Guard as the defender]] · **Both sides**: [[Transitions/Escape Technical Mount to Half Guard|Escape Technical Mount to Half Guard]]
+
 </section>
 
 

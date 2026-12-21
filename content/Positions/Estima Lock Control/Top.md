@@ -182,6 +182,8 @@ This position is most commonly entered from leg entanglement positions like 50-5
 
 Success from the top position requires precise technical execution including proper figure-four grip configuration around the heel and forefoot, optimal hip positioning against the opponent's lower leg to create the necessary fulcrum, and body angle management that maximizes rotational pressure while preventing counter-attacks. The position integrates seamlessly into comprehensive leg lock systems, offering natural transitions to toe holds, straight ankle locks, and saddle positions when the opponent defends. Understanding the anatomical mechanics of the ankle joint and applying pressure gradually and safely ensures both submission effectiveness and training partner safety during practice and competition application.
 
+**Other side**: [[Positions/Estima Lock Control/Bottom|Estima Lock Control from the bottom]] · **Both sides**: [[Positions/Estima Lock Control|Estima Lock Control]]
+
 </section>
 
 
@@ -257,8 +259,8 @@ Success from the top position requires precise technical execution including pro
 <p class="section-subtitle">What should you do from Estima Lock Control (Top)?</p>
 
 **If opponent's foot is fully isolated and they are flat on their back:**
-- Execute **[[Submissions/Estima Lock/Attacker|Estima Lock]]** → [[game-over]] (Probability: 50%)
-- Execute **[[Submissions/Toe Hold/Attacker|Toe Hold]]** → [[game-over]] (Probability: 50%)
+- Execute **[[Submissions/Estima Lock|Estima Lock]]** → [[game-over]] (Probability: 50%)
+- Execute **[[Submissions/Toe Hold|Toe Hold]]** → [[game-over]] (Probability: 50%)
 
 
 **If opponent begins sitting up or establishing frames with their free leg:**

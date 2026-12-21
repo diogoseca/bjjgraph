@@ -191,6 +191,8 @@ As the defender against Rolling to Guard, you are the top player in turtle who m
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Bottom)
 
+**Other side**: [[Transitions/Rolling to Guard/Attacker|Rolling to Guard as the attacker]] · **Both sides**: [[Transitions/Rolling to Guard|Rolling to Guard]]
+
 </section>
 
 

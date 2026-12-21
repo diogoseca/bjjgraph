@@ -189,6 +189,8 @@ Defending the knee tap requires understanding the attacker's mechanical objectiv
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Knee Tap/Attacker|Knee Tap as the attacker]] · **Both sides**: [[Transitions/Knee Tap|Knee Tap]]
+
 </section>
 
 

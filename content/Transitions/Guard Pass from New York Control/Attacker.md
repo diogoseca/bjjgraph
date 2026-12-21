@@ -186,6 +186,8 @@ Executing the guard pass from New York Control requires abandoning standard pass
 
 **From Position**: [[Positions/Rubber Guard/New York Control]] (Top)
 
+**Other side**: [[Transitions/Guard Pass from New York Control/Defender|Guard Pass from New York Control as the defender]] · **Both sides**: [[Transitions/Guard Pass from New York Control|Guard Pass from New York Control]]
+
 </section>
 
 

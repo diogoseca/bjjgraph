@@ -190,6 +190,8 @@ Strategically, this technique is most valuable when grip prevention has failed a
 
 **From Position**: [[Positions/Buggy Choke]] (Bottom)
 
+**Other side**: [[Transitions/Sit to Half Guard/Defender|Sit to Half Guard as the defender]] · **Both sides**: [[Transitions/Sit to Half Guard|Sit to Half Guard]]
+
 </section>
 
 

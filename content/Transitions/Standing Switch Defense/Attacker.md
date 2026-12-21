@@ -186,6 +186,8 @@ As the attacker executing the Standing Switch Defense, you are the controlling p
 
 **From Position**: [[Positions/Standing Rear Clinch]] (Top)
 
+**Other side**: [[Transitions/Standing Switch Defense/Defender|Standing Switch Defense as the defender]] · **Both sides**: [[Transitions/Standing Switch Defense|Standing Switch Defense]]
+
 </section>
 
 

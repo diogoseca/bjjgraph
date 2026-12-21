@@ -192,6 +192,8 @@ As the attacker executing this transition, you are the practitioner caught in To
 
 **From Position**: [[Positions/Toe Hold Control]] (Bottom)
 
+**Other side**: [[Transitions/Counter Rotation from Toe Hold/Defender|Counter Rotation from Toe Hold as the defender]] · **Both sides**: [[Transitions/Counter Rotation from Toe Hold|Counter Rotation from Toe Hold]]
+
 </section>
 
 

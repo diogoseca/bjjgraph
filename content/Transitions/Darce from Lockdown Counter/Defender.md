@@ -164,6 +164,8 @@ From a strategic standpoint, awareness of this counter should inform how you att
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Electric Chair]] (Top)
 
+**Other side**: [[Transitions/Darce from Lockdown Counter/Attacker|Darce from Lockdown Counter as the attacker]] · **Both sides**: [[Transitions/Darce from Lockdown Counter|Darce from Lockdown Counter]]
+
 </section>
 
 

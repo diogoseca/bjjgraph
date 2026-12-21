@@ -222,6 +222,8 @@ Attacking the Omoplata from Butterfly Guard requires mastery of the transition f
 **From Position**: [[Positions/Butterfly Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Omoplata/from Butterfly Guard/Defender|Omoplata from Butterfly Guard as the defender]] · **Both sides**: [[Submissions/Omoplata/from Butterfly Guard|Omoplata from Butterfly Guard]]
+
 </section>
 
 

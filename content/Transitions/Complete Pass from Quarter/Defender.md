@@ -162,6 +162,8 @@ Success in this defensive position requires understanding that passivity guarant
 
 **Opponent's Starting Position**: [[Positions/Quarter Guard]] (Top)
 
+**Other side**: [[Transitions/Complete Pass from Quarter/Attacker|Complete Pass from Quarter as the attacker]] · **Both sides**: [[Transitions/Complete Pass from Quarter|Complete Pass from Quarter]]
+
 </section>
 
 

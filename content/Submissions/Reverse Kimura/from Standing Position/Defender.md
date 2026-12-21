@@ -161,6 +161,8 @@ Defending the Reverse Kimura requires understanding its unique grip mechanics an
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
 
+**Other side**: [[Submissions/Reverse Kimura/from Standing Position/Attacker|Reverse Kimura from Standing Position as the attacker]] · **Both sides**: [[Submissions/Reverse Kimura/from Standing Position|Reverse Kimura from Standing Position]]
+
 </section>
 
 

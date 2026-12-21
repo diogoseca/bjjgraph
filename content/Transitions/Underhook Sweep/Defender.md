@@ -181,6 +181,8 @@ Defending the underhook sweep from butterfly guard top is fundamentally a battle
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard]] (Bottom)
 
+**Other side**: [[Transitions/Underhook Sweep/Attacker|Underhook Sweep as the attacker]] · **Both sides**: [[Transitions/Underhook Sweep|Underhook Sweep]]
+
 </section>
 
 

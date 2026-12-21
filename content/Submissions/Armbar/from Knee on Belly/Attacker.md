@@ -212,6 +212,8 @@ Attacking the armbar from knee on belly requires converting the opponent's natur
 **From Position**: [[Positions/Knee on Belly]] (Top)
 
 
+**Other side**: [[Submissions/Armbar/from Knee on Belly/Defender|Armbar from Knee on Belly as the defender]] · **Both sides**: [[Submissions/Armbar/from Knee on Belly|Armbar from Knee on Belly]]
+
 </section>
 
 

@@ -207,6 +207,8 @@ As the person trapped in Cross Ashi-Garami bottom, the counter-entangle converts
 
 **From Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Counter Entangle from Cross Ashi/Defender|Counter Entangle from Cross Ashi as the defender]] · **Both sides**: [[Transitions/Counter Entangle from Cross Ashi|Counter Entangle from Cross Ashi]]
+
 </section>
 
 

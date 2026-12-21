@@ -212,6 +212,8 @@ Use a cooperative entry and stop at the aligned capture. Never drop onto the str
 **From Position**: [[Positions/Back Control]] (Top)
 
 
+**Other side**: [[Submissions/Suloev Stretch/from Half Guard/Defender|Suloev Stretch from Half Guard as the defender]] · **Both sides**: [[Submissions/Suloev Stretch/from Half Guard|Suloev Stretch from Half Guard]]
+
 </section>
 
 

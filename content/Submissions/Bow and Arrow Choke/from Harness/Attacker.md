@@ -218,6 +218,8 @@ Attacking with the Bow and Arrow Choke from Harness requires a seamless transiti
 **From Position**: [[Positions/Harness]] (Top)
 
 
+**Other side**: [[Submissions/Bow and Arrow Choke/from Harness/Defender|Bow and Arrow Choke from Harness as the defender]] · **Both sides**: [[Submissions/Bow and Arrow Choke/from Harness|Bow and Arrow Choke from Harness]]
+
 </section>
 
 

@@ -211,6 +211,8 @@ The Butterfly Sweep is a fundamental attacking technique from butterfly guard th
 
 **From Position**: [[Positions/Butterfly Guard]] (Bottom)
 
+**Other side**: [[Transitions/Butterfly Sweep/Defender|Butterfly Sweep as the defender]] · **Both sides**: [[Transitions/Butterfly Sweep|Butterfly Sweep]]
+
 </section>
 
 

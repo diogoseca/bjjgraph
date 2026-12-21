@@ -208,6 +208,8 @@ Attacking the kneebar from leg entanglement leverages pre-existing lower body co
 **From Position**: [[Positions/Leg Entanglement]] (Top)
 
 
+**Other side**: [[Submissions/Kneebar/from Leg Entanglement/Defender|Kneebar from Leg Entanglement as the defender]] · **Both sides**: [[Submissions/Kneebar/from Leg Entanglement|Kneebar from Leg Entanglement]]
+
 </section>
 
 

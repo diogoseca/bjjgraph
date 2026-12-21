@@ -192,6 +192,8 @@ Executing the bridge escape from 3-4 mount requires reading the asymmetric weigh
 
 **From Position**: [[Positions/Mount/3-4 Mount]] (Bottom)
 
+**Other side**: [[Transitions/Bridge Escape from 3-4 Mount/Defender|Bridge Escape from 3-4 Mount as the defender]] · **Both sides**: [[Transitions/Bridge Escape from 3-4 Mount|Bridge Escape from 3-4 Mount]]
+
 </section>
 
 

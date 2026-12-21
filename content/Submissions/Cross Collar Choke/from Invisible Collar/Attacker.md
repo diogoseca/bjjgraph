@@ -228,6 +228,8 @@ The collar must be used as a controlled choking surface, never to grind the face
 **From Position**: [[Positions/Rubber Guard/Invisible Collar]] (Bottom)
 
 
+**Other side**: [[Submissions/Cross Collar Choke/from Invisible Collar/Defender|Cross Collar Choke from Invisible Collar as the defender]] · **Both sides**: [[Submissions/Cross Collar Choke/from Invisible Collar|Cross Collar Choke from Invisible Collar]]
+
 </section>
 
 

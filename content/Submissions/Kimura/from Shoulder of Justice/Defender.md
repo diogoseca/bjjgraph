@@ -186,6 +186,8 @@ Defending the Kimura from Shoulder of Justice requires early recognition and dis
 **Opponent's Starting Position**: [[Positions/Shoulder of Justice]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Shoulder of Justice/Attacker|Kimura from Shoulder of Justice as the attacker]] · **Both sides**: [[Submissions/Kimura/from Shoulder of Justice|Kimura from Shoulder of Justice]]
+
 </section>
 
 

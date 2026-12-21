@@ -181,6 +181,8 @@ As the top player in Technical Mount facing an escape attempt to half guard, you
 
 **Opponent's Starting Position**: [[Positions/Mount/Technical Mount]] (Bottom)
 
+**Other side**: [[Transitions/Escape Technical Mount to Half Guard/Attacker|Escape Technical Mount to Half Guard as the attacker]] · **Both sides**: [[Transitions/Escape Technical Mount to Half Guard|Escape Technical Mount to Half Guard]]
+
 </section>
 
 

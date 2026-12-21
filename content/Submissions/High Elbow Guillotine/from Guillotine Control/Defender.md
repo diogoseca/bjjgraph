@@ -182,6 +182,8 @@ Defending the High Elbow Guillotine from Guillotine Control requires recognizing
 **Opponent's Starting Position**: [[Positions/Guillotine Control]] (Top)
 
 
+**Other side**: [[Submissions/High Elbow Guillotine/from Guillotine Control/Attacker|High Elbow Guillotine from Guillotine Control as the attacker]] · **Both sides**: [[Submissions/High Elbow Guillotine/from Guillotine Control|High Elbow Guillotine from Guillotine Control]]
+
 </section>
 
 

@@ -227,6 +227,8 @@ Executing the crucifix from turtle requires a methodical approach that prioritiz
 
 **From Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Crucifix from Turtle/Defender|Crucifix from Turtle as the defender]] · **Both sides**: [[Transitions/Crucifix from Turtle|Crucifix from Turtle]]
+
 </section>
 
 

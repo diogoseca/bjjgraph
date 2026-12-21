@@ -223,6 +223,8 @@ As the bottom player in flattened half guard, recovering the underhook is your h
 
 **From Position**: [[Positions/Half Guard/Flattened Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Underhook Recovery from Flattened/Defender|Underhook Recovery from Flattened as the defender]] · **Both sides**: [[Transitions/Underhook Recovery from Flattened|Underhook Recovery from Flattened]]
+
 </section>
 
 

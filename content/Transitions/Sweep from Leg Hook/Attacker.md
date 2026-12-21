@@ -213,6 +213,8 @@ Executing the Sweep from Leg Hook requires coordinated upper and lower body mech
 
 **From Position**: [[Positions/Leg Hook]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Leg Hook/Defender|Sweep from Leg Hook as the defender]] · **Both sides**: [[Transitions/Sweep from Leg Hook|Sweep from Leg Hook]]
+
 </section>
 
 

@@ -188,6 +188,8 @@ The collar is a leg-based posture-control configuration; it does not require a j
 
 The high leg-and-arm enclosure can create vascular choke pressure when it closes around the sides of the neck. Misplaced pressure against the windpipe or a sideways pull that becomes a neck crank is a reason to open the enclosure, not squeeze harder. Do not mistake the absence of a jacket grip for the absence of a choke: tap before neck compression develops, and wait for both legs and the controlling arm to release before lifting posture.
 
+**Other side**: [[Positions/Rubber Guard/Invisible Collar/Bottom|Invisible Collar from the bottom]] · **Both sides**: [[Positions/Rubber Guard/Invisible Collar|Invisible Collar]]
+
 </section>
 
 

@@ -186,6 +186,8 @@ As the attacker maintaining Darce Control, your primary objective is preserving 
 
 **From Position**: [[Positions/Darce Control]] (Top)
 
+**Other side**: [[Transitions/Darce Control Maintenance/Defender|Darce Control Maintenance as the defender]] · **Both sides**: [[Transitions/Darce Control Maintenance|Darce Control Maintenance]]
+
 </section>
 
 

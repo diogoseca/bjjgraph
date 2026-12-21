@@ -180,6 +180,8 @@ The Knee Through pass attacks from half guard top by driving the trapped knee fo
 
 **From Position**: [[Positions/Shin-to-Shin Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Through/Defender|Knee Through as the defender]] · **Both sides**: [[Transitions/Knee Through|Knee Through]]
+
 </section>
 
 

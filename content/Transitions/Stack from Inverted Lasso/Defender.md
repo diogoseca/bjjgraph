@@ -152,6 +152,8 @@ Defending the stack from inverted lasso guard requires early recognition of the 
 
 **Opponent's Starting Position**: [[Positions/Lasso Guard/Inverted Lasso Guard]] (Top)
 
+**Other side**: [[Transitions/Stack from Inverted Lasso/Attacker|Stack from Inverted Lasso as the attacker]] · **Both sides**: [[Transitions/Stack from Inverted Lasso|Stack from Inverted Lasso]]
+
 </section>
 
 

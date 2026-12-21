@@ -154,6 +154,8 @@ The most critical defensive concept is that your response to the arm drag direct
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Arm Drag Sweep/Attacker|Arm Drag Sweep as the attacker]] · **Both sides**: [[Transitions/Arm Drag Sweep|Arm Drag Sweep]]
+
 </section>
 
 

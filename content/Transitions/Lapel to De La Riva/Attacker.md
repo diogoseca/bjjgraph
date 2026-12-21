@@ -190,6 +190,8 @@ Strategically, this transition is most valuable against opponents who have learn
 
 **From Position**: [[Positions/Lapel Guard]] (Bottom)
 
+**Other side**: [[Transitions/Lapel to De La Riva/Defender|Lapel to De La Riva as the defender]] · **Both sides**: [[Transitions/Lapel to De La Riva|Lapel to De La Riva]]
+
 </section>
 
 

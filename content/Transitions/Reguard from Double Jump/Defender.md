@@ -152,6 +152,8 @@ As the defender against the reguard from Double Jump, your objective is to maint
 
 **Opponent's Starting Position**: [[Positions/Double Jump]] (Bottom)
 
+**Other side**: [[Transitions/Reguard from Double Jump/Attacker|Reguard from Double Jump as the attacker]] · **Both sides**: [[Transitions/Reguard from Double Jump|Reguard from Double Jump]]
+
 </section>
 
 

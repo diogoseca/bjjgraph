@@ -207,6 +207,8 @@ The Dogfight Sweep attacker is the bottom half guard player who has successfully
 
 **From Position**: [[Positions/Dogfight Position]] (Bottom)
 
+**Other side**: [[Transitions/Dogfight Sweep/Defender|Dogfight Sweep as the defender]] · **Both sides**: [[Transitions/Dogfight Sweep|Dogfight Sweep]]
+
 </section>
 
 

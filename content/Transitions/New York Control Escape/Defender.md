@@ -160,6 +160,8 @@ Defending against the New York Control Escape requires the bottom player to reco
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/New York Control]] (Top)
 
+**Other side**: [[Transitions/New York Control Escape/Attacker|New York Control Escape as the attacker]] · **Both sides**: [[Transitions/New York Control Escape|New York Control Escape]]
+
 </section>
 
 

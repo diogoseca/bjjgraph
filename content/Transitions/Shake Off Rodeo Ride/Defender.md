@@ -138,6 +138,8 @@ Defending against the Shake Off from Rodeo Ride requires the top player to maint
 
 **Opponent's Starting Position**: [[Positions/Rodeo Ride]] (Bottom)
 
+**Other side**: [[Transitions/Shake Off Rodeo Ride/Attacker|Shake Off Rodeo Ride as the attacker]] · **Both sides**: [[Transitions/Shake Off Rodeo Ride|Shake Off Rodeo Ride]]
+
 </section>
 
 

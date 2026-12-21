@@ -202,6 +202,8 @@ Executing the Loop Choke from Half Guard Top requires precise collar grip mechan
 **From Position**: [[Positions/Half Guard]] (Top)
 
 
+**Other side**: [[Submissions/Loop Choke/from Half Guard/Defender|Loop Choke from Half Guard as the defender]] · **Both sides**: [[Submissions/Loop Choke/from Half Guard|Loop Choke from Half Guard]]
+
 </section>
 
 

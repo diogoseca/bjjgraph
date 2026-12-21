@@ -146,6 +146,8 @@ As the defender against Kesa Gatame to Side Control, you face a critical decisio
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
 
+**Other side**: [[Transitions/Kesa Gatame to Side Control/Attacker|Kesa Gatame to Side Control as the attacker]] · **Both sides**: [[Transitions/Kesa Gatame to Side Control|Kesa Gatame to Side Control]]
+
 </section>
 
 

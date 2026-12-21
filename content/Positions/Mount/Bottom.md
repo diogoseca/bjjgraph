@@ -220,6 +220,8 @@ The fundamental escape principle involves creating a wedge of space between the 
 
 Energy management is the hidden variable in mount defense. The top player expends minimal energy maintaining position through gravity and hip pressure, while the bottom player must generate force against this weight. Explosive panic-driven movements deplete stamina rapidly, creating a death spiral where each failed escape leaves less energy for the next attempt. Controlled breathing, systematic movement selection, and patience between escape attempts preserve the energy reserves needed for successful escape execution.
 
+**Other side**: [[Positions/Mount/Top|Mount from the top]] · **Both sides**: [[Positions/Mount|Mount]]
+
 </section>
 
 

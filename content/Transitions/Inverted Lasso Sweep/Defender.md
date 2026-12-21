@@ -152,6 +152,8 @@ Defending the Inverted Lasso Sweep requires early recognition of the inversion a
 
 **Opponent's Starting Position**: [[Positions/Lasso Guard/Inverted Lasso Guard]] (Bottom)
 
+**Other side**: [[Transitions/Inverted Lasso Sweep/Attacker|Inverted Lasso Sweep as the attacker]] · **Both sides**: [[Transitions/Inverted Lasso Sweep|Inverted Lasso Sweep]]
+
 </section>
 
 

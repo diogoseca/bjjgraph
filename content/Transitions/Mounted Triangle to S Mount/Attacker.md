@@ -186,6 +186,8 @@ As the attacker executing this transition, you are making a strategic decision t
 
 **From Position**: [[Positions/Mount/Mounted Triangle]] (Top)
 
+**Other side**: [[Transitions/Mounted Triangle to S Mount/Defender|Mounted Triangle to S Mount as the defender]] · **Both sides**: [[Transitions/Mounted Triangle to S Mount|Mounted Triangle to S Mount]]
+
 </section>
 
 

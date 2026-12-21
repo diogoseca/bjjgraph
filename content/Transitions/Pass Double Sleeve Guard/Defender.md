@@ -173,6 +173,8 @@ As the defender in Double Sleeve Guard, your objective is to maintain your bilat
 
 **Opponent's Starting Position**: [[Positions/Double Sleeve Guard]] (Top)
 
+**Other side**: [[Transitions/Pass Double Sleeve Guard/Attacker|Pass Double Sleeve Guard as the attacker]] · **Both sides**: [[Transitions/Pass Double Sleeve Guard|Pass Double Sleeve Guard]]
+
 </section>
 
 

@@ -202,6 +202,8 @@ Attacking the Rear Naked Choke from Gift Wrap requires understanding a critical 
 **From Position**: [[Positions/Gift Wrap]] (Top)
 
 
+**Other side**: [[Submissions/Rear Naked Choke/from Gift Wrap/Defender|Rear Naked Choke from Gift Wrap as the defender]] · **Both sides**: [[Submissions/Rear Naked Choke/from Gift Wrap|Rear Naked Choke from Gift Wrap]]
+
 </section>
 
 

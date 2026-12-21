@@ -192,6 +192,8 @@ As the bottom player executing the Escape from Shoulder of Justice, you face one
 
 **From Position**: [[Positions/Shoulder of Justice]] (Bottom)
 
+**Other side**: [[Transitions/Escape Shoulder of Justice/Defender|Escape Shoulder of Justice as the defender]] · **Both sides**: [[Transitions/Escape Shoulder of Justice|Escape Shoulder of Justice]]
+
 </section>
 
 

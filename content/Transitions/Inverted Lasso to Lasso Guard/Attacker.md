@@ -186,6 +186,8 @@ As the attacker (bottom player), your objective is to return from the inverted l
 
 **From Position**: [[Positions/Lasso Guard/Inverted Lasso Guard]] (Bottom)
 
+**Other side**: [[Transitions/Inverted Lasso to Lasso Guard/Defender|Inverted Lasso to Lasso Guard as the defender]] · **Both sides**: [[Transitions/Inverted Lasso to Lasso Guard|Inverted Lasso to Lasso Guard]]
+
 </section>
 
 

@@ -205,6 +205,8 @@ From a strategic perspective, having this counter in your arsenal changes the dy
 
 **From Position**: [[Positions/Half Guard/Electric Chair]] (Top)
 
+**Other side**: [[Transitions/Darce from Lockdown Counter/Defender|Darce from Lockdown Counter as the defender]] · **Both sides**: [[Transitions/Darce from Lockdown Counter|Darce from Lockdown Counter]]
+
 </section>
 
 

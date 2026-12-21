@@ -181,6 +181,8 @@ Defending the Rolling Kimura means stopping a bottom player who has already secu
 
 **Opponent's Starting Position**: [[Positions/Kimura Trap]] (Bottom)
 
+**Other side**: [[Transitions/Rolling Kimura/Attacker|Rolling Kimura as the attacker]] · **Both sides**: [[Transitions/Rolling Kimura|Rolling Kimura]]
+
 </section>
 
 

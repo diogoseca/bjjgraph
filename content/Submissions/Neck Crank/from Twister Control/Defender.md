@@ -184,6 +184,8 @@ Defending the neck crank from Twister Control requires understanding that you ar
 **Opponent's Starting Position**: [[Positions/Twister Control]] (Top)
 
 
+**Other side**: [[Submissions/Neck Crank/from Twister Control/Attacker|Neck Crank from Twister Control as the attacker]] · **Both sides**: [[Submissions/Neck Crank/from Twister Control|Neck Crank from Twister Control]]
+
 </section>
 
 

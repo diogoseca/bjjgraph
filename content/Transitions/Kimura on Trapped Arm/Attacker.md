@@ -205,6 +205,8 @@ The Kimura on Trapped Arm serves as both a direct submission threat and a contro
 
 **From Position**: [[Positions/Gift Wrap]] (Top)
 
+**Other side**: [[Transitions/Kimura on Trapped Arm/Defender|Kimura on Trapped Arm as the defender]] · **Both sides**: [[Transitions/Kimura on Trapped Arm|Kimura on Trapped Arm]]
+
 </section>
 
 

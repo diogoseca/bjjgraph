@@ -192,6 +192,8 @@ The attacker executing the Back Take from Anaconda must develop the ability to r
 
 **From Position**: [[Positions/Anaconda Control]] (Top)
 
+**Other side**: [[Transitions/Back Take from Anaconda/Defender|Back Take from Anaconda as the defender]] · **Both sides**: [[Transitions/Back Take from Anaconda|Back Take from Anaconda]]
+
 </section>
 
 

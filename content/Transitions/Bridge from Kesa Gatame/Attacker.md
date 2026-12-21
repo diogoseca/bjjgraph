@@ -207,6 +207,8 @@ The bridge-and-roll reversal from scarf hold bottom is executed by the bottom pl
 
 **From Position**: [[Positions/Side Control/Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Bridge from Kesa Gatame/Defender|Bridge from Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Bridge from Kesa Gatame|Bridge from Kesa Gatame]]
+
 </section>
 
 

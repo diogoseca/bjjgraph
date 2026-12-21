@@ -218,6 +218,8 @@ Attacking with the belly down armbar finish from armbar control requires recogni
 **From Position**: [[Positions/Armbar Control]] (Top)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from Armbar Control/Defender|Belly Down Armbar from Armbar Control as the defender]] · **Both sides**: [[Submissions/Belly Down Armbar/from Armbar Control|Belly Down Armbar from Armbar Control]]
+
 </section>
 
 

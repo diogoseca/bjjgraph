@@ -217,6 +217,8 @@ The knee slice from closed guard top demands a seamless chain from posture estab
 
 **From Position**: [[Positions/Closed Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Slice from Closed Guard/Defender|Knee Slice from Closed Guard as the defender]] · **Both sides**: [[Transitions/Knee Slice from Closed Guard|Knee Slice from Closed Guard]]
+
 </section>
 
 

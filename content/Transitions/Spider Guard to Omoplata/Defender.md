@@ -160,6 +160,8 @@ Defending the Spider Guard to Omoplata requires a layered defensive approach tha
 
 **Opponent's Starting Position**: [[Positions/Spider Guard]] (Bottom)
 
+**Other side**: [[Transitions/Spider Guard to Omoplata/Attacker|Spider Guard to Omoplata as the attacker]] · **Both sides**: [[Transitions/Spider Guard to Omoplata|Spider Guard to Omoplata]]
+
 </section>
 
 

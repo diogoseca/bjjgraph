@@ -186,6 +186,8 @@ The execution requires precise timing and understanding of weight distribution. 
 
 **From Position**: [[Positions/Gogoplata Control]] (Bottom)
 
+**Other side**: [[Transitions/Mission Control Recovery/Defender|Mission Control Recovery as the defender]] · **Both sides**: [[Transitions/Mission Control Recovery|Mission Control Recovery]]
+
 </section>
 
 

@@ -152,6 +152,8 @@ As the defender facing the Collar Sleeve Sweep, your primary objective is to mai
 
 **Opponent's Starting Position**: [[Positions/Collar Sleeve Guard]] (Bottom)
 
+**Other side**: [[Transitions/Collar Sleeve Sweep/Attacker|Collar Sleeve Sweep as the attacker]] · **Both sides**: [[Transitions/Collar Sleeve Sweep|Collar Sleeve Sweep]]
+
 </section>
 
 

@@ -164,6 +164,8 @@ The key defensive principle is that 50-50 is a position of mutual threat, and yo
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
+**Other side**: [[Transitions/50-50 Guard to Outside Ashi/Attacker|50-50 Guard to Outside Ashi as the attacker]] · **Both sides**: [[Transitions/50-50 Guard to Outside Ashi|50-50 Guard to Outside Ashi]]
+
 </section>
 
 

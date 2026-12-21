@@ -192,6 +192,8 @@ Executing the Sweep from Honey Hole requires transforming the worst-case leg loc
 
 **From Position**: [[Positions/Ashi Garami/Honey Hole]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Honey Hole/Defender|Sweep from Honey Hole as the defender]] · **Both sides**: [[Transitions/Sweep from Honey Hole|Sweep from Honey Hole]]
+
 </section>
 
 

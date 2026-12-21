@@ -186,6 +186,8 @@ As the attacker executing the Sweep from Cross Ashi-Garami, you are the bottom p
 
 **From Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Cross Ashi-Garami/Defender|Sweep from Cross Ashi-Garami as the defender]] · **Both sides**: [[Transitions/Sweep from Cross Ashi-Garami|Sweep from Cross Ashi-Garami]]
+
 </section>
 
 

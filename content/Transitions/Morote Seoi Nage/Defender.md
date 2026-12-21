@@ -181,6 +181,8 @@ Defending Morote Seoi Nage requires early recognition, strong posture management
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Morote Seoi Nage/Attacker|Morote Seoi Nage as the attacker]] · **Both sides**: [[Transitions/Morote Seoi Nage|Morote Seoi Nage]]
+
 </section>
 
 

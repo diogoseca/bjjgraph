@@ -156,6 +156,8 @@ If they get there, you are bent forward on your knees in their front headlock wi
 
 **Opponent's Starting Position**: [[Positions/Buggy Choke]] (Bottom)
 
+**Other side**: [[Transitions/Switch to Darce Configuration/Attacker|Switch to Darce Configuration as the attacker]] · **Both sides**: [[Transitions/Switch to Darce Configuration|Switch to Darce Configuration]]
+
 </section>
 
 

@@ -172,6 +172,8 @@ Start from [[Positions/Worm Guard]] bottom and recognize the passer coming forwa
 
 **From Position**: [[Positions/Worm Guard]] (Bottom)
 
+**Other side**: [[Transitions/Worm Guard to Demi Guard/Defender|Worm Guard to Demi Guard as the defender]] · **Both sides**: [[Transitions/Worm Guard to Demi Guard|Worm Guard to Demi Guard]]
+
 </section>
 
 

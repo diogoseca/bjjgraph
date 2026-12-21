@@ -184,6 +184,8 @@ Defending the straight ankle lock from ankle lock control requires immediate rec
 **Opponent's Starting Position**: [[Positions/Straight Ankle Lock Control]] (Top)
 
 
+**Other side**: [[Submissions/Straight Ankle Lock/from Straight Ankle Lock Control/Attacker|Straight Ankle Lock from Straight Ankle Lock Control as the attacker]] · **Both sides**: [[Submissions/Straight Ankle Lock/from Straight Ankle Lock Control|Straight Ankle Lock from Straight Ankle Lock Control]]
+
 </section>
 
 

@@ -164,6 +164,8 @@ Strategically, the defender should view any escape attempt as an opportunity rat
 
 **Opponent's Starting Position**: [[Positions/Leg Knot]] (Bottom)
 
+**Other side**: [[Transitions/Clear leg and transition to X-Guard/Attacker|Clear leg and transition to X-Guard as the attacker]] · **Both sides**: [[Transitions/Clear leg and transition to X-Guard|Clear leg and transition to X-Guard]]
+
 </section>
 
 

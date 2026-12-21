@@ -192,6 +192,8 @@ Executing the Double Sleeve to Spider Guard transition requires the bottom playe
 
 **From Position**: [[Positions/Double Sleeve Guard]] (Bottom)
 
+**Other side**: [[Transitions/Double Sleeve to Spider Guard/Defender|Double Sleeve to Spider Guard as the defender]] · **Both sides**: [[Transitions/Double Sleeve to Spider Guard|Double Sleeve to Spider Guard]]
+
 </section>
 
 

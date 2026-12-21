@@ -165,6 +165,8 @@ Pocket Half Guard Top is a dominant pressure-passing position where the top play
 
 From this position, the top player enjoys significant control advantages, including the ability to flatten the opponent, prevent re-guard, and advance to side control or mount. The underhook provides a powerful control mechanism that nullifies many of the bottom player's defensive frames and sweep attempts. Modern BJJ practitioners have developed this position into a cornerstone of pressure-passing systems, particularly effective against defensive guard players who rely on distance management and frames. The position represents a critical junction in the half guard game where the top player has achieved sufficient control to begin finishing the pass with high percentage.
 
+**Other side**: [[Positions/Half Guard/Pocket Half Guard/Bottom|Pocket Half Guard from the bottom]] · **Both sides**: [[Positions/Half Guard/Pocket Half Guard|Pocket Half Guard]]
+
 </section>
 
 
@@ -227,9 +229,9 @@ From this position, the top player enjoys significant control advantages, includ
 
 
 **If opponent turns into underhook to defend:**
-- Execute **[[Submissions/Darce Choke/Attacker|Darce Choke]]** → [[Positions/Darce Control]] (Probability: 60%)
+- Execute **[[Submissions/Darce Choke|Darce Choke]]** → [[Positions/Darce Control]] (Probability: 60%)
 - Execute **[[Transitions/Back Step Pass/Attacker|Back Step Pass]]** → [[Positions/Back Control]] (Probability: 55%)
-- Execute **[[North-South Transition/Attacker|North-South Transition]]** → [[Positions/North-South]] (Probability: 65%)
+- Execute **North-South Transition** → [[Positions/North-South]] (Probability: 65%)
 
 
 **If opponent establishes frames with their free arm:**

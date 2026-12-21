@@ -186,6 +186,8 @@ As the attacker executing the Knee Slice from Reverse X-Guard, your objective is
 
 **From Position**: [[Positions/X-Guard/Reverse X-Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Slice from Reverse X-Guard/Defender|Knee Slice from Reverse X-Guard as the defender]] · **Both sides**: [[Transitions/Knee Slice from Reverse X-Guard|Knee Slice from Reverse X-Guard]]
+
 </section>
 
 

@@ -160,6 +160,8 @@ As the defender against the snap down from dogfight, your primary challenge is m
 
 **Opponent's Starting Position**: [[Positions/Dogfight Position]] (Top)
 
+**Other side**: [[Transitions/Snap Down from Dogfight/Attacker|Snap Down from Dogfight as the attacker]] · **Both sides**: [[Transitions/Snap Down from Dogfight|Snap Down from Dogfight]]
+
 </section>
 
 

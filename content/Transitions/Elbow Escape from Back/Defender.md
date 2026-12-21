@@ -154,6 +154,8 @@ Defending against your opponent's elbow escape requires early recognition and im
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Bottom)
 
+**Other side**: [[Transitions/Elbow Escape from Back/Attacker|Elbow Escape from Back as the attacker]] · **Both sides**: [[Transitions/Elbow Escape from Back|Elbow Escape from Back]]
+
 </section>
 
 

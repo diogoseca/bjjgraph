@@ -208,6 +208,8 @@ Attacking with the inside heel hook from ushiro ashi-garami requires adapting st
 **From Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
 
+**Other side**: [[Submissions/Inside Heel Hook/from Ushiro Ashi-Garami/Defender|Inside Heel Hook from Ushiro Ashi-Garami as the defender]] · **Both sides**: [[Submissions/Inside Heel Hook/from Ushiro Ashi-Garami|Inside Heel Hook from Ushiro Ashi-Garami]]
+
 </section>
 
 

@@ -208,6 +208,8 @@ The Cross Body Ride is a critical transitional position in no-gi grappling and s
 
 Modern approaches to the Cross Body Ride emphasize dynamic control rather than static holding, with practitioners constantly adjusting weight distribution and grip placement based on the opponent's reactions. This position represents the intersection of technical control and athletic adaptability, requiring practitioners to read and respond to defensive movements while maintaining dominant positioning throughout the engagement.
 
+**Other side**: [[Positions/Cross Body Ride/Bottom|Cross Body Ride from the bottom]] · **Both sides**: [[Positions/Cross Body Ride|Cross Body Ride]]
+
 </section>
 
 
@@ -320,8 +322,8 @@ Modern approaches to the Cross Body Ride emphasize dynamic control rather than s
 
 
 **If opponent flattens completely to belly exposing back:**
-- Execute **[[Submissions/Rear Naked Choke/Attacker|Rear Naked Choke]]** → [[Positions/Back Control]] (Probability: 65%)
-- Execute **[[Submissions/Bow and Arrow Choke/Attacker|Bow and Arrow Choke]]** → [[Positions/Back Control]] (Probability: 55%)
+- Execute **[[Submissions/Rear Naked Choke|Rear Naked Choke]]** → [[Positions/Back Control]] (Probability: 65%)
+- Execute **[[Submissions/Bow and Arrow Choke|Bow and Arrow Choke]]** → [[Positions/Back Control]] (Probability: 55%)
 
 
 

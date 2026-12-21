@@ -207,6 +207,8 @@ The Butterfly Guard to X-Guard transition exploits a fundamental defensive dilem
 
 **From Position**: [[Positions/Butterfly Guard]] (Bottom)
 
+**Other side**: [[Transitions/Butterfly Guard to X-Guard/Defender|Butterfly Guard to X-Guard as the defender]] · **Both sides**: [[Transitions/Butterfly Guard to X-Guard|Butterfly Guard to X-Guard]]
+
 </section>
 
 

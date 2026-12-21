@@ -182,6 +182,8 @@ Defending the Mir Lock requires early recognition and immediate preventive actio
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Mir Lock/from Side Control/Attacker|Mir Lock from Side Control as the attacker]] · **Both sides**: [[Submissions/Mir Lock/from Side Control|Mir Lock from Side Control]]
+
 </section>
 
 
