@@ -12,13 +12,14 @@ import { installNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-au
  *   2. at 390x844 by touch, the same from a technique's role page;
  *   3. a player who gives up at Google and comes back to the front door is moved nowhere and is still a guest.
  * The rules (untrusted and unknown addresses, a tab already on a page, an older tab, a note past its time, two tabs, private mode)
- * are tests/signin_return.test.mjs; what may and may not come with the choices is tests/guest_join_safety.test.mjs S1 to S10.
+ * are tests/signin_return.test.mjs; what may and may not come with the choices, and to which account, is
+ * tests/guest_join_safety.test.mjs S1 to S17 (the account here is brand-new: the fixture's cloud has no row for it).
  *
  * HARNESS: the synthetic SDK of e2e/fixtures/neural-auth-sdk.ts, with the two halves of a Google round trip added here: the press
  * navigates to the façade's own `redirectTo` with a `?code=`, and on that load the client signs the player in before it answers who
  * they are, then takes the code off the address, as auth-js does. NOT HERE: Google, PKCE, Supabase. Test mode starts no roll by
- * itself, so the race with the opening's own hand-over is not in this file: `_legalHold` is pinned by the unit file's test 11, and
- * was measured in the live app (docs/Changelog-Archive.md, v1.414.0).
+ * itself, so the race with the opening's own hand-over is not in this file: that a reference page's index is waited for with
+ * nothing held is the unit file's test 11, and the live app was measured with the index late (docs/Changelog-Archive.md, v1.414.0).
  * MUTANTS (21 Dec 2026, each in a rebuilt bundle): boot's own `_openReturn()` call removed → tests 1 and 2 (the page never opens when
  * the note is taken before the graph is in, which no unit can see: the unit harness calls boot's order itself); the note written
  * without the page → 1, 2, 3; the choices never offered → 1, 2 (the cloud never holds them). The rest: the unit file's header.
@@ -95,7 +96,7 @@ const google = async (page: Page, touch: boolean) => {
 async function story(page: Page, path: string, touch: boolean) {
   await guestReading(page, path)
   // one choice, through the app's own setter (which choice a row writes is settings-choices.spec.ts)
-  const said = await page.evaluate(() => { const a = (window as any).__neural; a.set("landQuestions", false); a.set("dailyGoal", 35); a._flushSave(); return a._settingsAt })
+  await page.evaluate(() => { const a = (window as any).__neural; a.set("landQuestions", false); a.set("dailyGoal", 35); a._flushSave() })
   await page.evaluate(() => { (window as any).__beforeGoogle = 1 })
   await google(page, touch)
   await page.waitForFunction(() => !(window as any).__beforeGoogle && !!(window as any).__neural, undefined, { timeout: 60_000 })
@@ -108,8 +109,8 @@ async function story(page: Page, path: string, touch: boolean) {
   expect(at.note, "the note is spent").toBeNull()
   await expect(page.locator(READY + " h1").first()).toBeVisible()
 
-  // the new account holds the choices, with the guest's stamps, on the device and in its cloud
-  await expect.poll(() => page.evaluate(id => { const s = (window as any).__authOwnerFixture.cloudOf(id); return s && [s.settings.landQuestions, s.settings.dailyGoal, s.settingsAt.dailyGoal] }, W), { timeout: 15_000 }).toEqual([false, 35, said.dailyGoal])
+  // the new account holds the choices on the device and in its cloud, each stamped 0 (it loses every clash with the account's own)
+  await expect.poll(() => page.evaluate(id => { const s = (window as any).__authOwnerFixture.cloudOf(id); return s && [s.settings.landQuestions, s.settings.dailyGoal, s.settingsAt.landQuestions, s.settingsAt.dailyGoal] }, W), { timeout: 15_000 }).toEqual([false, 35, 0, 0])
   expect(await page.evaluate(() => { const a = (window as any).__neural; return [a.get("landQuestions", true), a.get("dailyGoal", 20), a._arrivalSay || null] }), "read by the app, and nothing is said about practice").toEqual([false, 35, null])
   expect(await page.evaluate(() => { const g = JSON.parse(localStorage.getItem("bjj-neural-owner:guest:progress")!).blob; return [g.settings.landQuestions, g.settings.dailyGoal] }), "the guest's copy still holds its own").toEqual([false, 35])
 }

@@ -9429,8 +9429,12 @@ class Component extends DCLogic {
       } catch (e) { intent = null; }
       const age = intent && Date.now() - intent.at;
       if (intent && age >= 0 && age < (intent.mode === "create" ? NG_SIGNIN_CREATE_MS : NG_SIGNIN_INTENT_MS)) {
-        // the page is owed only to a page load that began AFTER the press: the tab that came back. An older tab standing at the front
-        // door (the map alone) that hears the sign-in first counts it, and is never moved under its player.
+        // the page is owed only to a page load that began AFTER the press (`performance.timeOrigin`), the criterion, not "the tab
+        // that came back": an older tab standing at the front door (the map alone) that hears the sign-in first counts it and is
+        // never moved under its player. ACCEPTED (round 2, R5): a tab at the front door whose page load began after the press may
+        // be the one moved. An e-mail sign-up pressed on a page in tab A; the player then opens tab B at "/" and plays as a guest;
+        // the confirmation opens tab C. If B takes the note first (it hears SIGNED_IN over the broadcast), B opens A's page and C
+        // stays at the front door. Still only a tab at the front door, still once.
         if (typeof intent.page === "string" && intent.at < performance.timeOrigin) ngReturn = intent.page;
         this.track("neural_signin_completed", { method: intent.method, mode: intent.mode, intent_at: intent.at });
       }
@@ -9450,8 +9454,15 @@ class Component extends DCLogic {
    * THE ADDRESS IS UNTRUSTED (localStorage): one leading "/", no second one beside another, no backslash, no space or control
    * character, so it can only be a path of this site. KNOWN = a category's list, a shared class whose code decodes, or a page the
    * graph or a reference index names. Anything else, the legal pages included, is no page: the front door, silently.
-   * A Principle, a Learning entry and a System are named by indexes boot does not load, so the opening's hand-over waits for that
-   * one file (`_legalHold`: nothing is dealt meanwhile) and goes on when it is in, whatever it said.
+   * A Principle, a Learning entry and a System are named by indexes boot does not load, so the page waits for that one file. NOT
+   * HELD (round 2, R4): the front door deals meanwhile as on any load, so a fetch that stalls leaves it whole. The eager app has no
+   * bound of its own on a fetch (`bounded` and NG_EDGE_MS live with the reader's deferred chunk), and none is needed: the front
+   * door's first hand writes that hand's address when it lands (`enterLand`, `_syncUrl`), so an index that comes after it finds
+   * the tab no longer at "/" and opens nothing; the player stays on the hand, as before v1.414.0.
+   * A THROW while it opens is a logged fault, as boot's own two calls are, never an unhandled rejection: the address and the title
+   * are put back, and the tab stays at the front door. It counts in `ngBoots` once, as the boot it is (`_seedFromUrl`'s `again`).
+   * WHAT IT COUNTS (round 2, R6): the return is a new page load, and the page it reopens counts what a reload of that page counts
+   * today, `neural_share_list_opened` among them; no event of its own (`neural_signin_completed` is the take's, above, unchanged).
    * tests/signin_return.test.mjs; e2e/journeys/signin-return.spec.ts.
    */
   async _openReturn() {
@@ -9464,16 +9475,17 @@ class Component extends DCLogic {
     if (code ? !ngListDecodeIds(code, this._ordinalIndex()).ok : !page) return;
     if (page?.[3]) {
       if (page[1]) {
-        this._legalHold = true;
         await (page[2] ? this._ensureSystems() : this._ensureConcepts()).catch(() => 0);
-        this._legalHold = false; this.requestFrame("return");
         if (!home()) return;
       }
       if (!this._pageTitle(path) && this._nodeAndRoleForPath(path).idx < 0) return;
     }
-    this._writeUrl(path + url.hash, {}, true, document.title);
-    this._openSharedListFromUrl();
-    this._urlSeeded = this._seedFromUrl();
+    const title = document.title;
+    try {
+      this._writeUrl(path + url.hash, {}, true, title);
+      this._openSharedListFromUrl();
+      this._urlSeeded = this._seedFromUrl(ngBoots > 1);
+    } catch (e) { console.warn("[neural] the way back failed:", e); this._writeUrl("/", {}, true); document.title = title; }
   }
   _applyUser(u) {
     if (!u || typeof u.id !== "string" || !u.id || !this._progressCurrent()) return;
@@ -9497,7 +9509,8 @@ class Component extends DCLogic {
   // (`_announceArrival`) and stays until the board's next sentence replaces it: the player's next move, the next
   // landing or the roll's end. It never overwrites another held arrival sentence (a shared link's): that visit's join
   // is silent.
-  // `bare` (v1.414.0): the account has no setting of its own, so the guest's choices come with it, quietly (`ngProgressGuestChoices`).
+  // `bare` (v1.414.0): the account is brand-new (its first pull returned nothing), so the guest's choices come with it, quietly
+  // (`ngProgressGuestChoices`).
   _joinGuestPractice(bare) {
     const host = this._progressHost;
     if (this._guestJoinTried || !this._progressCurrent() || !host || !host.joinGuest) return;
@@ -9736,8 +9749,10 @@ class Component extends DCLogic {
       // on a browser whose copy lacked the cloud's "Yes", then beat that Yes in this very merge and was pushed
       // (tests/guest_join_safety.test.mjs 11). A failed or offline pull therefore joins nothing, marks nothing and
       // pushes nothing of the guest's; the next successful pull joins. Below: the push carries the joined practice.
-      // v1.414.0: "no setting of its own" is what THIS pull returned: not one key, whatever its value.
-      this._joinGuestPractice(empty || !Object.keys(cloud.settings || {}).length);
+      // v1.414.0, round 2 (R1): the guest's choices go only to a BRAND-NEW account, one whose first successful pull returned
+      // nothing at all (`empty`: no row, or the migration's {}). A cloud holding anything, empty settings included, is an account
+      // that exists: it is given no choice at any mount or reload, so a plain reload never changes an account made before this.
+      this._joinGuestPractice(empty);
       this._saveProgress();         // persist verified merge; then push only if the merge differs from what the cloud gave
       // CARD1-S3: after the pull, never before it. A pull that brought in September rows this copy did not hold (another
       // device's, a guest's joined) makes the carry pending at once, so answers given before the next decision cannot hide it
@@ -15800,7 +15815,7 @@ class Component extends DCLogic {
    *
    * `/` is untouched, so the first-impression weighted draw (v1.82.3) still owns the front door.
    */
-  _seedFromUrl() {
+  _seedFromUrl(again = ++ngBoots > 1) {
     // THE CLOSED PAGE'S OWN ENTRY (BGCLOSE, v1.294.0): Forward, or Back, onto the entry a press on the bare map wrote
     // (`_closePage`: `ngMap`). A history step remounts the app (above, `ngBoots`), so it is THIS boot that answers it, and
     // by default it would do what the root does: deal a roll at a start position and push that position's address over
@@ -15808,7 +15823,7 @@ class Component extends DCLogic {
     // posture, `_refPage`: no seat, no hand, no roll until a node is pressed) and the board is in free roam.
     // ONLY ON A REMOUNT: history's state outlives a reload, and a reload at the root, like a first load that lands on
     // this entry, does what the root always did.
-    const again = ++ngBoots > 1;
+    // `again` is counted here, once a boot (`_openReturn` asks as the same boot, passing it)
     if (again && typeof history !== "undefined" && history.state?.ngMap) { this._refPage = true; this._roam = true; return false; }
     if (/^\/l\//.test(location.pathname)) return false;
     if (NG_LEGAL_PAGE.test(location.pathname)) return false;   // LEGAL3: the box owns this arrival (opened in boot, before the graph), not the reader
