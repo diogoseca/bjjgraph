@@ -8,6 +8,8 @@ Disallow: /l/
 Disallow: /l.html
 Disallow: /l-manifest.json
 Disallow: /unsubscribe
+Disallow: /static/neural/
+Allow: /static/neural/app/neural.css
 Allow: /
 
 # Search/retrieval agents share these rules, including the exclusions above.
@@ -24,6 +26,8 @@ Disallow: /l/
 Disallow: /l.html
 Disallow: /l-manifest.json
 Disallow: /unsubscribe
+Disallow: /static/neural/
+Allow: /static/neural/app/neural.css
 Allow: /
 
 Sitemap: https://bjjgraph.org/sitemap.xml

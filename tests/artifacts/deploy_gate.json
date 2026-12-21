@@ -456,6 +456,34 @@
       "tier": "S",
       "reason": "smoke, the /dev catalog the deploys build: its hub links all four libraries and the sound lab",
       "ci_s": 0.4
+    },
+    {
+      "file": "robots-render.spec.ts",
+      "title": "@curated a renderer that obeys robots.txt shows the static article: home /",
+      "tier": "S",
+      "reason": "what a renderer that obeys the built robots.txt sees (home): the static article, readable, and no app; the file, the loader and the app's stylesheet all ship in the deploy, re-run on the tree that ships",
+      "ci_s": null
+    },
+    {
+      "file": "robots-render.spec.ts",
+      "title": "@curated a renderer that obeys robots.txt shows the static article: position /Positions/Mount",
+      "tier": "S",
+      "reason": "what a renderer that obeys the built robots.txt sees (position): the static article, readable, and no app; the file, the loader and the app's stylesheet all ship in the deploy, re-run on the tree that ships",
+      "ci_s": null
+    },
+    {
+      "file": "robots-render.spec.ts",
+      "title": "@curated a renderer that obeys robots.txt shows the static article: technique /Transitions/Closed-Guard-to-Omoplata",
+      "tier": "S",
+      "reason": "what a renderer that obeys the built robots.txt sees (technique): the static article, readable, and no app; the file, the loader and the app's stylesheet all ship in the deploy, re-run on the tree that ships",
+      "ci_s": null
+    },
+    {
+      "file": "robots-render.spec.ts",
+      "title": "@curated a renderer that obeys robots.txt shows the static article: role page /Transitions/Closed-Guard-to-Omoplata/Attacker",
+      "tier": "S",
+      "reason": "what a renderer that obeys the built robots.txt sees (role page): the static article, readable, and no app; the file, the loader and the app's stylesheet all ship in the deploy, re-run on the tree that ships",
+      "ci_s": null
     }
   ]
 }

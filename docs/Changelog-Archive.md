@@ -28714,3 +28714,33 @@ Both holds stay off; with them off nothing changes for any visitor. Edge and uni
   - The unmapped case's line is now exact.
   - A new case runs the gate with `Path.rglob` reversed and requires the same bytes.
 - **Two mutants, each red on both disks.** Putting the walk's order back is red on the reversed-walk case, and on tmpfs also on the unmapped case, as on the runner. Printing the examples unsorted is red on the unmapped case.
+
+## v1.410.6 — A renderer that obeys robots.txt is shown the static article: the app's folder is refused to it, except its stylesheet (ROBOTS; the orchestrator's brief, 21 Dec 2026)
+
+**What changes.** robots.txt keeps rule-obeying renderers out of the app's folder except its stylesheet, so they show the static article; a journey replays the built file against four page kinds. Both groups of the file gain the same two lines, `Disallow: /static/neural/` and `Allow: /static/neural/app/neural.css`. Nothing changes for a player, the loader is not touched, and no byte differs by user agent.
+
+**Why.** The static article is the page's contract with search engines. A crawler that only reads the HTML always had it. One that also runs the page's scripts did not: the loader started the app, hid the article, and fetched the app and its data, over 60 files a page, and on the home page the app moved the address and the title to the position it rolled.
+
+**How it works.** The loader (`variant.inline.ts`) already puts the article back when the bundle cannot be had, by the script element's error event. A renderer that will not fetch the bundle meets the same path. Refusing only the data would work too, but only after the app's own retries: 2.15 to 2.18 s against under 0.2 s.
+
+**Why the stylesheet stays allowed.** The theme script gives the fallback pale text, and the dark ground under it comes only from `neural.css`. Without the file the article is pale on white: h1 contrast 1.48, paragraphs 2.38. With it, 11.51 and 7.17. A visitor whose copy of that one file fails to load still meets the pale page; that is older than this version and not changed here.
+
+**Measured** on the built pages at 412 x 732, every request the `*` group refuses aborted:
+
+| page | article back after (from the document parsed) | words displayed / built | under `/static/neural/` | `.json` |
+|---|---|---|---|---|
+| home `/` | 43 to 157 ms | 420 / 420 | 1 | 0 |
+| position `/Positions/Mount` | 49 to 66 ms | 1,772 / 1,772 | 1 | 0 |
+| technique `/Transitions/Closed-Guard-to-Omoplata` | 38 to 67 ms | 1,600 / 1,600 | 1 | 0 |
+| role page `…/Closed-Guard-to-Omoplata/Attacker` | 33 to 37 ms | 1,719 / 1,719 | 1 | 0 |
+
+With nothing refused, the last three pages asked for 62 to 65 files of that folder in the same time, 20 to 22 of them `.json`, and never displayed the article.
+
+**Tests.**
+- `tests/_robots.mjs`: a small matcher for the file (RFC 9309: groups joined by agent, the longest match wins, Allow at equal length). `tests/robots_rules.test.mjs` holds the rule with it: both groups carry the same rules, 14 addresses allowed and 14 refused for eight agents, and the matcher's own cases. Red on the file as it was, green with the two lines.
+- `e2e/journeys/robots-render.spec.ts`: reads the built file and replays it on the four pages. Every displayed paragraph's contrast is checked, not the first one's: a position page's first paragraph sits in a box with a dark ground of its own. Its four tests are rows of the deploy gate.
+- `tests/agent_discovery_test.py` said every bot may fetch `neural.js`; it now says none may. Its parser takes the first match in file order, so the stylesheet's Allow is judged in the unit test above.
+
+**Mutants.** Of the built robots.txt, each red on all four pages: the Allow dropped (contrast); the Disallow narrowed to `content/` and `flashcards/` (the app starts and the article is never displayed); nothing refused (the `.json` count); only the data refused (the 1 s line). Of the built page: the loader emptied (the control), the article's lists hidden (the words), a moved title, canonical and address (those three). Six more of the source file and the matcher, each red in the unit test. The lists are in the two files' headers.
+
+**What no test here can show:** that a given search engine's renderer fires the script's error event for a file it will not fetch. The way back is the two lines.
