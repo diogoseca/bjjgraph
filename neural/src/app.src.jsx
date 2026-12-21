@@ -10084,7 +10084,7 @@ class Component extends DCLogic {
    * rebuild between a press and its release swallows the click). The drawer's belt row went with it (#10: the belt is worn by
    * the avatar now, `_paintYou`); Master the game keeps its own belt row and number.
    * WHILE MASTER THE GAME IS OPEN (#44, #46) the slab stays on screen (challenge-ui.css hid the whole foot there from v1.248.0),
-   * takes the drill foot's background, and reads "n of 20 today's goal · d days to <the next step>" (`_paintGoal`).
+   * takes the drill foot's background, and reads "n of 20 a day · d days to <the next step>" (`_paintGoal`).
    * ITS HOOKS (for the practice card that grows from it, #38): `[data-goal-slab]` (the box), `data-practicing` on it (the
    * same predicate as the panel's `data-practice-page`, written by `_layoutPane`), and `practiceOpen()`.
    */
@@ -10113,12 +10113,13 @@ class Component extends DCLogic {
   }
   /**
    * THE SLAB'S LINE AND THREAD. Shut: "<n> of <goal> · reach today's goal" (#34). While Master the game is open (#44): "<n> of
-   * <goal> today's goal · <d> days to <next>", the next step being the belt line's first ("1st stripe", or a belt, "blue"), and
-   * the days that step's points at this player's own pace (belt-art.src.js `ngBeltPaceOf`, `ngBeltPace`); with no number (or
-   * no pace) there is no "· days" part. THE PACE IS DEFERRED (v1.401.0, U264 a): it comes with the belt's drawing
-   * (`_ensureBeltArt`), which the drawer's opening already asked for, so the days join the count when it lands and never
-   * stand in for anything before. THE LINE NEVER CUTS: it steps its size down, half a pixel at a time, to 10.5 px at most
-   * (#44), measured only when its text or width changed. Written only when it changed (SIDE-R2 M10).
+   * <goal> a day · <d> days to <next>", the next step being the belt line's first ("1st stripe", or a belt, "blue"), and the
+   * days the answers that step still needs at this player's pace, never under the goal (belt-art.src.js `ngBeltForecast`,
+   * v1.413.0: "a day" names the goal as the pace those days hold at; the line's own tooltip says whose pace it is); with no
+   * number (or under 20 things held) there is no "· days" part. THE PACE IS DEFERRED (v1.401.0, U264 a): it comes with the
+   * belt's drawing (`_ensureBeltArt`), which the drawer's opening already asked for, so the days join the count when it lands
+   * and never stand in for anything before. THE LINE NEVER CUTS: it steps its size down, half a pixel at a time, to 10.5 px at
+   * most (#44), measured only when its text or width changed. Written only when it changed (SIDE-R2 M10).
    * NOTE (v1.401.0, the independent reader's L3; no change in that PR): the belt is computed in three places that agree today.
    * `ngRatingRow(this.beltWorn().level, reading-if-its-frame)` is written out here, in `_paintYou` and in `_paintBeltRow`;
    * `ngBeltNextStep` (belt-art.src.js) re-derives the next step that `_beltRowHTML` writes; and `ngBeltAvatarState`
@@ -10130,16 +10131,23 @@ class Component extends DCLogic {
     const box = this._goalSlab(); if (!box) return;
     t = t || this.practiceToday();
     const on = this.practiceOpen(), line = box.querySelector("[data-goal-line]"), b = (x) => "<b>" + x + "</b>";
-    let html = b(t.done) + " of " + b(t.goal) + (on ? " today's goal" : " \u00b7 reach today's goal"), step = null;
+    let html = b(t.done) + " of " + b(t.goal) + (on ? " a day" : " \u00b7 reach today's goal"), tip = "";
     const A = on && this._beltArt;
     if (A) {
       const r = this._beltReading, frame = this._giMode === "nogi" ? "nogi" : "gi";
-      step = A.ngBeltNextStep(ngRatingRow(this.beltWorn().level, r && r.frame === frame ? r : null), NG_BELT_IDS);
-      const d = step && A.ngBeltDays(step.to, A.ngBeltPaceOf(r, this._days, this.practiceGoal(), (x) => this._dayKey(x)));
-      if (d) html += " \u00b7 " + b(d + (d === 1 ? " day" : " days")) + " to " + step.label;
+      const step = A.ngBeltNextStep(ngRatingRow(this.beltWorn().level, r && r.frame === frame ? r : null), NG_BELT_IDS);
+      if (step) {
+        const p = A.ngBeltPaceOf(r, this._days, t.goal, (x) => this._dayKey(x), t.done);
+        const d = A.ngBeltForecast({ to: step.to, points: r.points, items: r.counts.weighted, pace: p.pace, ...this._goalHeld(A, r) });
+        // the points behind the days, and whose pace they hold at, on the line itself (the button's own tooltip says what a press does)
+        tip = step.to + " points to " + step.label;
+        if (d) {
+          const days = d + (d === 1 ? " day" : " days");
+          html += " \u00b7 " + b(days) + " to " + step.label;
+          tip += " \u00b7 " + days + " at " + (p.source === "own" ? "your week's pace, " : "today's goal, ") + Math.round(p.pace) + " a day";
+        }
+      }
     } else if (on) this._ensureBeltArt();
-    // the points behind the days, on the line itself (the button's own tooltip says what a press does)
-    const tip = on && step ? step.to + " points to " + step.label : "";
     if (line && line.title !== tip) line.title = tip;
     box.toggleAttribute("data-practicing", on);
     box.toggleAttribute("data-met", t.done >= t.goal);
@@ -10148,12 +10156,28 @@ class Component extends DCLogic {
     if (line && line._ngHtml !== html) { line._ngHtml = html; line.innerHTML = html; }
     if (line) this._fitGoalLine(line);
   }
+  /**
+   * WHAT THE DAYS READ OF HIS RECORD, once per reading (v1.413.0), as the points on the line are the reading's: `kept`, his number
+   * with everything he holds read as just answered (the rating at day 0, before every row's last), and `due`, the reviews he
+   * owes by day (belt-art.src.js `ngBeltDue`). Only today's count, and the pace with it, moves between two readings. Made when
+   * first asked (the unit harness has no class fields).
+   */
+  _goalHeld(A, r) {
+    if (this._goalHeldOf?.r !== r) this._goalHeldOf = { r, due: A.ngBeltDue(this.srs, this.moves, r.day),
+      kept: ngRatingShare(this._ratingGame(r.frame), { srs: this.srs, stage: this.stage, moves: this.moves, gone: this.stageGone }, 0, this._ratingLiveNow()).points };
+    return this._goalHeldOf;
+  }
+  // ANY OVERFLOW DRAWS THE ELLIPSIS over the last letters, a part of a pixel too, and the slab's box is parts of a pixel wide on a
+  // phone (88% of the screen): so the words' exact width is held against the box's. `scrollWidth` and `clientWidth` round both; until
+  // v1.413.0 they decided it, and with a pixel let stand, which cut the line at about one width in eight (belt-avatar.spec.ts' sweep)
   _fitGoalLine(line) {
-    const w = line.clientWidth; if (!w) return;
+    if (!line.clientWidth) return;
+    const wide = (x) => x.getBoundingClientRect().width, w = wide(line);
     const key = w + "|" + line._ngHtml; if (line._ngFit === key) return;
     line.style.fontSize = "";
+    const words = document.createRange(); words.selectNodeContents(line);
     let px = parseFloat(getComputedStyle(line).fontSize) || 13;
-    while (px > 10.5 && line.scrollWidth > line.clientWidth + 1) { px -= 0.5; line.style.fontSize = px + "px"; }
+    while (px > 10.5 && wide(words) > wide(line)) { px -= 0.5; line.style.fontSize = px + "px"; }
     line._ngFit = key;
   }
   /**

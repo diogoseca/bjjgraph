@@ -28809,3 +28809,31 @@ With nothing refused, the last three pages asked for 62 to 65 files of that fold
 **The capture.** Label `pr-navcase-864039f66`, against `pr-tagdate-b12f1043c`: 16,345 files become 16,329. The package predicted every file by its bytes before the build, and all 16,329 came out as predicted, with no tolerated difference. The eight pages and their Markdown exports go. Exactly seven pages gain the robots tag (4 to 11 in all). The sitemap goes from 4,547 to 4,539 addresses, and no date of a page that stays moves. The same rules, run at the golden's own commit, give back every golden file outside the app payload and the developer pages; those two were predicted from clean emits of the candidate. One emitter changed, `folderPage.tsx`, which would normally ask for two captures: premerge = candidate for an emitter delta, by the orchestrator's ruling of 21 December 2026; the proof is the byte-exact model, conditions 1 to 3. The controls were red each time on the named file alone: each of the seven left out, an eighth page added, a dropped redirect, a moved date.
 
 **6,123 pages move by one list.** Every page also carried the eight in its inline list of role pages (`window.__rollPositions`, 274 entries, now 266), which nothing on the site has used since v1.80.0 took the roll button away; only the button's handler in `search.inline.ts` still reads it.
+
+## v1.413.0 — The goal slab's days are the days the plan really takes (FORECAST; the orchestrator's brief, 21 Dec 2026)
+
+**In one sentence.** The goal slab's days now come from the answers the next step needs (the reviews the held cards and moves come due for, plus new things each counted at a third of a held one, and their reviews) divided by the player's pace (a week's exponential average of answers a day, never under today's goal), replacing points ÷ (cards a day × average worth), which a replay of the plan measured three to ten times too short.
+
+**What a player sees.** While Master the game is open the slab reads "6 of 20 a day · 144 days to 1st stripe", where it read "6 of 20 today's goal · 16 days to 1st stripe". Its tooltip names the points and whose pace the days hold at: "… 144 days at today's goal, 20 a day", or "… 73 days at your week's pace, 32 a day" once his own average is over the goal. Under 20 things held it names no days, only the count, with the points on the tooltip. The shut slab's line is as it was.
+
+**Why the old line was short.** It took a day's cards as a day's new points. Most of a day's answers are reviews, which keep points and add few; a new thing goes where the plan wants breadth and adds about a third of what a held thing carries; and `days` counts right cards only, never moves.
+
+**The pace.** An average of answers a day in which each day weighs a seventh, started at the goal the day before his first stored day and never read under it. A stored day is multiplied by his own mix of cards and moves. Today enters only once it is over the average, so a morning never lowers the forecast and a big day shortens it at once.
+
+**Measured** with `tests/artifacts/_forecast_measure.mjs` (new; a probe, not a gate): a new player on the built wire, the app's own planner, schedule and rating, every answer right, until the first stripe.
+
+| answers a day | first stripe on day | things learned | forecast ÷ days truly left: middle (lowest to highest) | new things for one held thing's points, middle |
+|---|---|---|---|---|
+| 20 | 191 | 652 | 0.99 (0.59 to 2.50) | 3.30 |
+| 50 | 37 | 474 | 1.14 (0.83 to 1.50) | 3.01 |
+| 100 | 12 | 448 | 1.67 (0.86 to 5.00) | 2.47 |
+
+These are the forecast at the pace he really kept. The far ends are the last days, where a day or two is most of the figure (5 against 1). The line itself starts nearer the goal and catches up with a faster player over about two weeks: at 50 a day it says 100 on the second morning, 35 on the ninth, 25 on the twentieth, against 36, 29 and 18 truly left. `NG_BELT_NEW_COST` (3) is the last column's middle. It is a property of the plan's order, the rating and the ladder: change one of those and run the probe again.
+
+**The line cut its last letters at about one width in eight.** The fit let a pixel of overflow stand, and any overflow draws the ellipsis. Dropping the pixel was not enough: the box is parts of a pixel wide on a phone, `scrollWidth` and `clientWidth` round to the same number, and the ellipsis was still painted at 311, 320 and 329 px wide. The fit now holds the words' exact width against the box's, and a sweep of 120 widths holds it.
+
+**Tests.** 34 units in `tests/belt_avatar.test.mjs`, their expected values written as formulas; 28 mutants of the module and one of the app's own read, each red at the case that names it. Four journeys in `belt-avatar.spec.ts`, on records authored by rule (`forecastFixture`): one after ten days away, one on a big day after a good week, one under 20 things, and the sweep; six mutants of the app, each red at the test it is about. What no test here holds is how near the days come to the plan: that is the probe's, and it is run by hand.
+
+**Payload.** Later downloads 599,293 → 599,944 B raw (`belt-art.js` 6,096 → 6,747 B); the eager download 398,558 → 398,767 B gzip. Clean builds, both served app folders emptied first.
+
+**Unchanged, and how that is known.** Of the app's 1,116 methods, comments stripped, `_paintGoal` and `_fitGoalLine` changed and `_goalHeld` is new; `belt-art.src.js` is the only other source file. So nothing stored, the rating, the plan's order and the belt row's words run the same code. No stored key is added.
