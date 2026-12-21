@@ -20,6 +20,8 @@
 //   · never ask it as written                         -> "a wildcard whose source has no exact rule ..."
 //   · 302, another cache value, no X-Redirect-Source, a GET lookup -> "the slash form of a page ..."
 //   · look up on every request                        -> "a live page, an unknown page ..."; "a POST ..." (its last case)
+// "the gate looks a slash form up as the middleware does" (v1.410.7) holds check_redirect_limits.flat_first to the
+// middleware for every rule. Mutants of the gate: flat_first asking for the address as written only, or first.
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
 import { mkdtempSync, readFileSync, rmSync } from "node:fs";
@@ -50,6 +52,7 @@ function python(code, args = [], input = undefined) {
 const dir = mkdtempSync(join(tmpdir(), "redirect-fallback-"));
 let tableText;
 let expected;
+let slashExpected;
 let prefixes;
 const requests = [];
 try {
@@ -65,15 +68,18 @@ try {
     const paths = isWild(source) ? CHILDREN.map((child) => source.replace("*", child)) : [source];
     for (const path of paths) requests.push({ path, search: "", rule: source }, { path, search: "?utm_source=x", rule: source });
   }
-  expected = JSON.parse(
+  [expected, slashExpected] = JSON.parse(
     python(
       [
         "import sys, json",
         "sys.path.insert(0, 'scripts')",
         "import check_redirect_limits as c",
         "_, _, fallback = c.load_fallback(open(sys.argv[1]).read())",
-        "hits = [fallback.resolve(r['path'], r['search']) for r in json.load(sys.stdin)]",
-        "print(json.dumps([None if h is None else [h[0], h[1]] for h in hits]))",
+        "requests = json.load(sys.stdin)",
+        "hits = [fallback.resolve(r['path'], r['search']) for r in requests]",
+        // the gate's own lookup for the same addresses with a slash (v1.410.7)
+        "slash = [c.flat_first(fallback, r['path'].rstrip('/') + '/', r['search']) for r in requests]",
+        "print(json.dumps([[None if h is None else [h[0], h[1]] for h in hs] for hs in (hits, slash)]))",
       ].join("\n"),
       [tablePath],
       JSON.stringify(requests),
@@ -370,6 +376,17 @@ test("a retired address written with a slash lands on its new page in one hop, f
   assert.ok(landed > table.rules.length, `only ${landed} addresses were asked`);
   assert.ok(slashTargets > 0, "no rule sends the slash form to a slash address: this test's case is gone");
   console.log(`redirect fallback: ${landed} retired addresses with a slash land in one hop (${slashTargets} would need two)`);
+});
+
+test("the gate looks a slash form up as the middleware does, for every rule", async () => {
+  let compared = 0;
+  for (const [i, { path, search }] of requests.entries()) {
+    const slash = path.replace(/\/+$/, "") + "/";
+    const response = await middleware(hostContext(slash + search));
+    assert.deepEqual([response.status, response.headers.get("Location")], slashExpected[i], slash + search);
+    compared += 1;
+  }
+  assert.ok(compared > table.rules.length, `only ${compared} slash forms were compared`);
 });
 
 test("a wildcard whose source has no exact rule still answers its own slash form", async () => {

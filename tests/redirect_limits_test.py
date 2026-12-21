@@ -29,6 +29,7 @@ import unittest
 from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
 from types import SimpleNamespace
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -337,6 +338,53 @@ class Layers(unittest.TestCase):
         failures, _ = self.layers(["/Positions/Mount /Positions/Other 301"])  # an exact rule on a live page
         self.assertTrue(any("built page /Positions/Mount (" in f for f in failures), failures)
 
+    FOLDER_ONLY = "/Positions/Family"   # X/index.html alone: the host serves it at /X/ and sends /X there
+
+    def folder_only_layers(self, target: str):
+        """The gate over a table whose one rule retires the folder-only page's address without its slash."""
+        self.assets = crl.Assets({"/Positions/Mount.html", self.FOLDER_ONLY + "/index.html"}, "a folder-only page")
+        rule = f"{self.FOLDER_ONLY} {target} 301"
+        failures, counts = self.layers([rule])
+        _, _, fallback = crl.load_fallback(json.dumps({"version": 1, "rules": [[self.FOLDER_ONLY, target, 301]]}))
+        outcome = crl.layered_outcome(self.FOLDER_ONLY + "/", crl.construct(crl.parse_redirects("")), fallback,
+                                      self.assets, self.routes)
+        return [f for f in failures if f.startswith("SHADOW")], counts, outcome
+
+    # Mutants of the gate (v1.410.7), each red here or on the real tree (test_the_real_source_emit_passes_and_counts):
+    # shadowed_pages, layered_outcome or unified_outcome asking for a slash form as written; flat_first asking for it
+    # as written first, or never.
+    def test_a_rule_on_a_folder_only_page_hides_it_at_its_slash_form(self):
+        # The middleware asks the table for /X/ without its slash first (v1.410.5), so a rule on /X answers /X/ too:
+        # to /X/ itself it is a loop, to another page it hides the live folder page.
+        for name, target in (("a loop", self.FOLDER_ONLY + "/"), ("a hidden page", "/Positions/Mount")):
+            with self.subTest(name):
+                shadows, counts, outcome = self.folder_only_layers(target)
+                self.assertEqual(len(shadows), 1, shadows)
+                self.assertIn(f"the built page {self.FOLDER_ONLY}/ (row 1: {self.FOLDER_ONLY} -> {target})", shadows[0])
+                self.assertEqual(counts["shadowed"], 1)
+                self.assertEqual(outcome, ("redirect", 301, target))
+                # seeded mutant: the gate before v1.410.7, which asked for the slash form as written only
+                with mock.patch.object(crl, "flat_first", lambda redirects, path, search="": redirects.resolve(path, search)):
+                    blind, counts, outcome = self.folder_only_layers(target)
+                self.assertEqual((blind, counts["shadowed"], outcome), ([], 0, ("asset",)), "the mutant is not blind")
+        print("[redirect-limits] RED a rule on a folder-only page: a loop and a hidden page; as written only, 0 shadowed")
+
+    def test_the_slash_form_of_a_retired_address_lands_where_the_address_does(self):
+        rules = ["/Positions/Old /Positions/New 301", "/Positions/Old/* /Positions/New/:splat 301"]
+        failures, counts = self.layers(rules)
+        self.assertEqual(failures, [])
+        self.assertGreater(counts["compared"], 0)
+        _, _, fallback = crl.load_fallback(json.dumps({"version": 1, "rules": [r.split()[:2] + [301] for r in rules]}))
+        edge = crl.construct(crl.parse_redirects(""))
+        for path, location in (("/Positions/Old/", "/Positions/New"), ("/Positions/Old//", "/Positions/New"),
+                               ("/Positions/Old/Top/", "/Positions/New/Top"), ("/Positions/Old", "/Positions/New")):
+            self.assertEqual(crl.layered_outcome(path, edge, fallback, self.assets, self.routes),
+                             ("redirect", 301, location), path)
+        # a wildcard with no exact rule still answers its own slash form, as written
+        _, _, wild = crl.load_fallback(json.dumps({"version": 1, "rules": [["/Positions/Old/*", "/Positions/New", 301]]}))
+        self.assertEqual(crl.flat_first(wild, "/Positions/Old/", "?a=1")[1], "/Positions/New?a=1")
+        self.assertIsNone(crl.flat_first(wild, "/"))
+
     def test_no_page_to_inspect_is_not_a_clean_shadow_check(self):
         self.assets = crl.Assets({"/index.html"}, "no category pages")
         failures, _ = self.layers(["/Positions/Gone/* /Positions/Other 301"])
@@ -529,6 +577,14 @@ class LiveProbe(unittest.TestCase):
         one_form = crl.Assets({f for f in self.assets.files if not f.endswith("/index.html")}, "no folder pages")
         with self.assertRaisesRegex(ValueError, "no page of this build has two forms"):
             crl.slash_probes(self.fallback, one_form)
+        # that day the duplicate was removed at its source: whoever meets the red must read which side is out of date
+        requested = []
+        with mock.patch.object(self, "assets", one_form):
+            code, output = self.run_probe(lambda p: requested.append(p) or (200, {}))
+        self.assertEqual((code, requested), (1, []), output)
+        for words in ("no page of this build has two forms", "THE PROBE MUST CHANGE, NOT THE SITE",
+                      "slash_probes()", "Nothing was requested"):
+            self.assertIn(words, output)
         flat = {f[:-len("/index.html")] + ".html" for f in self.assets.files if f.endswith("/index.html")}
         out = io.StringIO()
         with redirect_stdout(out):
