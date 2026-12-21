@@ -405,6 +405,7 @@ class LiveProbe(unittest.TestCase):
         _, _, cls.edge = crl.audit("\n".join(edge_lines) + "\n", "edge")
         _, _, cls.fallback = crl.load_fallback(rr.fallback_json(table))
         cls.assets = crl.Assets.from_content()
+        cls.files = cls.assets.files | {"/index.html"}
 
     def run_probe(self, behaviour, edge=None, extra=()):
         server = serve(behaviour)
@@ -415,22 +416,42 @@ class LiveProbe(unittest.TestCase):
                              list(extra), attempts=1, wait=0, assets=self.assets)
         return code, out.getvalue() + err.getvalue()
 
-    def pages(self, path):
-        """Pages as served now: the category table first (the middleware), then _redirects, then pages."""
+    def host(self, path):
+        """The asset server's four cases for a page: X.html at /X, X/index.html at /X/, 308 between them
+        when only one exists."""
+        bare = path.rstrip("/")
+        flat, folder = (bare or "/index") + ".html" in self.files, bare + "/index.html" in self.files
+        if path.endswith("/") and path != "/":
+            return (200, {}) if folder else (308, {"Location": bare}) if flat else (404, {})
+        return (200, {}) if flat or path in self.files else (308, {"Location": bare + "/"}) if folder else (404, {})
+
+    def pages(self, target, slash=True):
+        """Pages as served now: the category table first (the middleware; the slash form of a retired URL asks
+        for the URL without it), then the slash redirect, then _redirects, then pages. slash=False is the
+        deployment before v1.410.5."""
+        path, _, query = target.partition("?")
+        query = "?" + query if query else ""
+        bare = path.rstrip("/") if slash else path
         if path.startswith(crl.CATEGORY_PREFIXES):
-            hit = self.fallback.resolve(path)
+            hit = self.fallback.resolve(bare) or self.fallback.resolve(path)
             if hit:
-                return hit[0], {"Location": hit[1], crl.FALLBACK_HEADER: "fallback"}
+                return hit[0], {"Location": hit[1] + query, crl.FALLBACK_HEADER: "fallback"}
+        if slash and bare != path and bare.split("/")[1:2] and bare.split("/")[1] in crl.middleware_categories() \
+                and self.host(bare)[0] == 200:
+            return 301, {"Location": bare + query, crl.FALLBACK_HEADER: "slash"}
         hit = self.edge.resolve(path)
         if hit:
-            return hit[0], {"Location": hit[1]}
-        return (200, {}) if self.assets.answers(path) else (404, {})
+            return hit[0], {"Location": hit[1] + query}
+        return self.host(path)
 
     def test_a_deployment_that_serves_both_layers_passes_every_probe(self):
         code, output = self.run_probe(self.pages)
         self.assertEqual(code, 0, output)
         for label in ("last static rule", "last dynamic rule", "alias rule", "last exact category rule",
-                      "last category wildcard", "live category page no rule covers", "unknown category path"):
+                      "last category wildcard", "live category page no rule covers", "unknown category path",
+                      "slash form of a category hub", "slash form of a page, with a query",
+                      "slash form of a folder-only page", "folder-only page without its slash", "the home page",
+                      "retired address written with a slash"):
             self.assertIn(label, output)
         self.assertRegex(output, r"live probe: (\d+) of \1 probes answered")
         print("[redirect-limits] probe control:", output.strip().splitlines()[-1])
@@ -462,6 +483,58 @@ class LiveProbe(unittest.TestCase):
         code, output = self.run_probe(lambda p: (self.pages(p)[0], {k: v for k, v in self.pages(p)[1].items()
                                                                    if k != crl.FALLBACK_HEADER}))
         self.assertEqual(code, 1, output)
+
+    def test_a_deployment_without_the_slash_redirect_fails(self):
+        code, output = self.run_probe(lambda p: self.pages(p, slash=False))
+        self.assertEqual(code, 1, output)
+        for label in ("slash form of a category hub", "slash form of a page, with a query",
+                      "retired address written with a slash"):
+            self.assertIn(f"FAIL {label}", output)
+        self.assertIn("ok   slash form of a folder-only page", output)
+        print("[redirect-limits] RED a deployment that serves both forms of a page")
+
+    def test_a_slash_redirect_that_breaks_its_own_rule_fails(self):
+        def always(target):  # no flat-page check: the folder-only page loops
+            path, _, query = target.partition("?")
+            if path != "/" and path.endswith("/") and self.pages(target)[0] == 200:
+                return 301, {"Location": path.rstrip("/"), crl.FALLBACK_HEADER: "slash"}
+            return self.pages(target)
+
+        def change(status=None, drop_query=False, header=True):
+            def behaviour(target):
+                got, headers = self.pages(target)
+                if headers.get(crl.FALLBACK_HEADER) != "slash":
+                    return got, headers
+                location = headers["Location"].partition("?")[0] if drop_query else headers["Location"]
+                return status or got, {"Location": location, **({crl.FALLBACK_HEADER: "slash"} if header else {})}
+            return behaviour
+
+        for name, behaviour, label in [
+                ("without the flat-page check", always, "slash form of a folder-only page"),
+                ("that drops the query", change(drop_query=True), "slash form of a page, with a query"),
+                ("that is temporary", change(status=302), "slash form of a category hub"),
+                ("that the host answered, a 308", change(status=308), "slash form of a category hub"),
+                ("that does not say which rule answered", change(header=False), "slash form of a category hub"),
+                ("of the home page", lambda t: (301, {"Location": "/Positions", crl.FALLBACK_HEADER: "slash"})
+                 if t == "/" else self.pages(t), "the home page")]:
+            with self.subTest(name):
+                code, output = self.run_probe(behaviour)
+                self.assertEqual(code, 1, output)
+                self.assertIn(f"FAIL {label}", output)
+        print("[redirect-limits] RED a slash redirect: no flat-page check, no query, 302, 308, unnamed, of the home page")
+
+    def test_the_slash_probes_come_from_the_build_and_never_silently_vanish(self):
+        probes = crl.slash_probes(self.fallback, self.assets)
+        self.assertEqual(len(probes), 6, probes)
+        one_form = crl.Assets({f for f in self.assets.files if not f.endswith("/index.html")}, "no folder pages")
+        with self.assertRaisesRegex(ValueError, "no page of this build has two forms"):
+            crl.slash_probes(self.fallback, one_form)
+        flat = {f[:-len("/index.html")] + ".html" for f in self.assets.files if f.endswith("/index.html")}
+        out = io.StringIO()
+        with redirect_stdout(out):
+            fewer = crl.slash_probes(self.fallback, crl.Assets(self.assets.files | flat, "no folder-only page"))
+        self.assertEqual(len(fewer), 4, fewer)
+        self.assertIn("0 folder-only category pages", out.getvalue())
 
     def test_mutant_a_probe_that_requests_nothing(self):
         original = crl.choose_probes

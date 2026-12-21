@@ -108,6 +108,11 @@ rule under the three categories, which the Pages middleware bundles and answers 
 lookup, because Cloudflare loads at most 100 wildcard rules. `npm run validate:redirect-limits`
 checks both against Cloudflare's own parser, and that no rule hides a live page.
 
+A page has one address, without a slash at its end. A page with sub-pages is also built as
+`X/index.html`, which the host serves at `/X/`; the middleware (`site/agent-response.mjs`) answers
+that form with a 301 to `/X`, the query kept, when `/X` itself is a page. A folder with no page of
+its own keeps its `/X/`. The local servers run no Function, so `/X/` still answers 200 there.
+
 ## Probabilities and Published Rates
 
 ### Source Contract

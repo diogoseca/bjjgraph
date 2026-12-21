@@ -28714,3 +28714,23 @@ Both holds stay off; with them off nothing changes for any visitor. Edge and uni
   - The unmapped case's line is now exact.
   - A new case runs the gate with `Path.rglob` reversed and requires the same bytes.
 - **Two mutants, each red on both disks.** Putting the walk's order back is red on the reversed-walk case, and on tmpfs also on the unmapped case, as on the runner. Printing the examples unsorted is red on the unmapped case.
+
+## v1.410.5 — The slash form of a category page answers a permanent redirect to the page's one address (SLASH; the orchestrator's brief, 21 Dec 2026)
+
+**The rule.** The edge answers the slash form of a category page with a permanent redirect to the page's one address, and leaves a folder that has no flat page alone. A page with sub-pages is built twice, `X.html` and `X/index.html`, and the host serves one at `/X` and the other at `/X/`: 1,500 pages answered 200 at two addresses (1,012 transitions, 351 submissions, 134 positions, 3 hubs). `_redirects` cannot say it: 196 static slots are free, and no wildcard there strips a slash.
+
+**The mechanism** (`site/agent-response.mjs`). A GET or HEAD under a category whose path ends in a slash asks the assets for the path without it and answers 301, the query kept, only when that is a 200. It carries the category redirects' cache value and `X-Redirect-Source: slash`. Everything else passes through as before: `/`, `/terms/`, `/tags/`, other methods, an address with no page.
+
+**Two traps, both found before the code.**
+- **A folder with no page of its own loops.** Seven submission families have only `X/index.html`: the host sends `/X` to `/X/` with a 308. The lookup must not follow it (`redirect: "manual"`), since followed it ends in the folder's 200 and reads as a flat page. On the deploy's own Wrangler version, run locally, the followed form looped until the client gave up.
+- **A retired address with a slash would have needed two redirects.** 72 of the table's 104 exact rules have a `/*` partner that keeps `:splat`; with nothing after the slash it lands on the new page's own slash form, which is now a redirect itself. So the table is asked for the address without the slash first, then as written. All 104, and two children of every wildcard, land in one hop (312 addresses). A POST still asks the table for the path as written.
+
+**One change to the Markdown form.** A request that prefers Markdown got it at `/X/` too. It is now redirected first, as a retired address already was, and gets it at `/X`. The unit that asserted the old mapping keeps its claim on a folder-only page.
+
+**What it costs.** A slash address: one internal HEAD to the assets, with none of the reader's headers. Measured on the local runtime, 300 requests each: p50 47.2 ms, against 43.6 ms for a redirect answered from the table and 46.6 ms for a page. An address without a slash: nothing; the unit asserts it makes no lookup.
+
+**Tests.** `tests/redirect_fallback.test.mjs` (7 new) on a fake host that answers the four cases of X.html and X/index.html and follows redirects as a real fetch does; `tests/agent_discovery.test.mjs` (2 new, 1 changed). Fourteen mutants, each red on a named test, are in the first file's header. No journey can see it: the local servers run no Function.
+
+**The deploys' live check** (`scripts/check_redirect_limits.py --probe`) now also asks six slash forms, chosen from the built tree: a hub, a page with a query, `/`, a folder-only page both ways, and a retired address with a slash. It fails when no page has two forms, and it wants a 301 from our layer (a 308 there is the host's). On the local runtime 14 of 14 probes pass, and all 1,500 pages redirect once to a 200. On the preview before this version it is red on exactly three: the hub, the page and the retired address.
+
+**Not seen by a gate:** `validate:headers` reads `functions/` only, so the redirect's cache value is pinned by the unit. No build, payload or census change.
