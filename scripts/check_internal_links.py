@@ -9,8 +9,8 @@ build stayed green. `resolve.move` and `resolve.page` in scripts/regenerate_md_f
 
 WHAT IT READS: every `<a href>` of every *.html under --site, outside <script>, <style>, <template> and comments.
   internal   a relative address, a root address, or an absolute one on the site's own host (--host): with or without
-             `www.`, in any letter case, with or without the scheme's own port. It is resolved the way a browser does,
-             from the address the page is served at: `a/b.html` is served at /a/b, and
+             `www.`, in any letter case, with or without the scheme's own port or a closing dot (`bjjgraph.org.`). It is
+             resolved the way a browser does, from the address the page is served at: `a/b.html` is served at /a/b, and
              `a/index.html` at /a/. It is alive when `<path>`, `<path>.html` or `<path>/index.html` is a file of the
              build, letter case included, as the host reads it.
   anchors    `#section` on the page itself: counted, not checked. The fragment of a longer link is not checked either.
@@ -50,9 +50,9 @@ def hrefs(raw: str):
 
 
 def on_site(url, host: str) -> bool:
-    """The site's own host, as a browser compares it: letter case, `www.` and the scheme's own port do not matter."""
+    """The site's own host: letter case, `www.`, a closing dot and the scheme's own port do not matter."""
     port = {"http": 80, "https": 443}.get(url.scheme)
-    return port is not None and (url.hostname or "").removeprefix("www.") == host and url.port in (None, port)
+    return port is not None and (url.hostname or "").removesuffix(".").removeprefix("www.") == host and url.port in (None, port)
 
 
 def served_at(rel: str) -> str:

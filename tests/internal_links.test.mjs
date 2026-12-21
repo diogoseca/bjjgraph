@@ -12,6 +12,7 @@
 //   - served_at() gives an index.html its flat address                 … "a folder page's relative links"
 //   - on_site() always false for an absolute address                   … "an absolute link on the site's own host"
 //   - on_site() compares `url.netloc` with the host as it is written   … "the site's own host is read as a browser"
+//   - on_site() does not drop a closing dot                            … "the site's own host is read as a browser"
 //   - the floors put back to 4,000 pages and 90,000 links              … "an empty folder"
 //   - SILENT not applied                                               … "a link in a script"
 //   - unquote() dropped                                                … "an escaped address"
@@ -90,8 +91,8 @@ test("an absolute link on the site's own host is internal; another host and anot
   assert.match(dead.out, /\/Nowhere x1/)
 })
 
-test("the site's own host is read as a browser reads it: www, letter case and the scheme's own port", () => {
-  for (const at of ["https://www.bjjgraph.org", "https://BJJGraph.org", "https://bjjgraph.org:443", "HTTP://WWW.bjjgraph.org:80", "//bjjgraph.org"]) {
+test("the site's own host is read as a browser reads it: www, letter case, a closing dot and the scheme's own port", () => {
+  for (const at of ["https://www.bjjgraph.org", "https://BJJGraph.org", "https://bjjgraph.org:443", "HTTP://WWW.bjjgraph.org:80", "//bjjgraph.org", "https://bjjgraph.org."]) {
     const dead = run(withTop(a(at + "/Nowhere") + a(at + "/Positions/Mount")))
     assert.equal(dead.code, 1, at + "\n" + dead.out)
     assert.match(dead.out, /FAIL: 1 links on 1 pages/, at)
