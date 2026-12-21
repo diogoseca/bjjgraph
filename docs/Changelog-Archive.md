@@ -28749,3 +28749,41 @@ Both holds stay off; with them off nothing changes for any visitor. Edge and uni
 **The live probe says which side is out of date.** It fails a build in which no page has two forms, which is what removing the duplicate at its source will look like. The message now says so: the probe must change, not the site, and nothing was requested.
 
 **Proof.** The gate and message units were red first; the two middleware pins were green from the start, as they should be, and their mutants are red. Twelve mutants, each red on a named test; the control is green.
+
+## v1.410.8 — A renderer that obeys robots.txt is shown the static article: the app's folder is refused to it, except its stylesheet (ROBOTS; the orchestrator's brief, 21 Dec 2026)
+
+*Built as v1.410.6; it ships as v1.410.8, after the sync merge of dev v1.410.7 (PRs #567 and #568: the edge and its gate, nothing under `source/`). A second round, before the merge, unlocked the page under the article.*
+
+**What changes.** robots.txt keeps rule-obeying renderers out of the app's folder except its stylesheet, so they show the static article; a journey replays the built file against four page kinds. Both groups of the file gain the same two lines, `Allow: /static/neural/app/neural.css` and `Disallow: /static/neural/`, in that order: by the longest match (RFC 9309) the order says nothing, but a parser that takes the first match in file order would otherwise refuse the stylesheet too. The app's stylesheet locks the page to one screen only while the app has it, so the article can be read to its end. Nothing changes for a player, the loader is not touched, and no byte differs by user agent.
+
+**Why.** The static article is the page's contract with search engines. A crawler that only reads the HTML always had it. One that also runs the page's scripts did not: the loader started the app, hid the article, and fetched the app and its data, over 60 files a page, and on the home page the app moved the address and the title to the position it rolled.
+
+**How it works.** The loader (`variant.inline.ts`) already puts the article back when the bundle cannot be had, by the script element's error event. A renderer that will not fetch the bundle meets the same path. Refusing only the data would work too, but only after the app's own retries: 2.15 to 2.18 s against under 0.2 s.
+
+**Why the stylesheet stays allowed.** The theme script gives the fallback pale text, and the dark ground under it comes only from `neural.css`. Without the file the article is pale on white: h1 contrast 1.48, paragraphs 2.38. With it, 11.51 and 7.17. A visitor whose copy of that one file fails to load still meets the pale page; that is older than this version and not changed here.
+
+**The page under the article was locked (round 2).** An independent reader found it: the article was displayed, every check was green, and the page could not be scrolled. `helmet.html` set `height:100%;overflow:hidden` on `html` and `body` for everyone, and that sheet is the one file a renderer may fetch: 5 of the Mount page's 176 blocks could be reached, 3 of 108 on the technique page, 5 of 17 on the home page. `checkVisibility()` does not see clipping by overflow, so "every word is displayed" was true and was not the point. A visitor whose bundle failed while the stylesheet loaded has met the same locked page.
+- **The fix.** The lock is keyed on `html[data-variant="neural"]`, the attribute the loader sets before it asks for the stylesheet. The ground colour stays unkeyed.
+- **Why that shape.** Every place these styles load was read first. The site's pages and the share shell run the app through the loader, always with the attribute; the `/dev` catalog takes the styles without it and already unlocks itself in `catalog.css`; no page of its own is left in `neural/dist`. The other shape, an unlock for "no attribute", would have missed a fallback: an app that starts and gives up sets `data-variant="legacy"`, and that page was locked too.
+- **Players.** The computed height, overflow, margin, padding and ground of `html` and `body` are the same before and after on 12 pages at 412 and 1440 wide (8 with the app, 4 of the catalog), and after a soft navigation. `legacy-gone.spec.ts`'s curated boot test now holds the lock.
+- **Payload.** `neural.css` 68,323 → 68,380 B raw, 14,633 → 14,655 B gzip; the eager download 398,535 → 398,557 B gzip and 1,521,672 → 1,521,729 B raw. No band or ceiling is passed. One app row of the census moves: `neural.css`.
+
+**Measured** on the built pages at 412 x 732, every request the `*` group refuses aborted:
+
+| page | article back after (from the document parsed) | words displayed / built | under `/static/neural/` | `.json` |
+|---|---|---|---|---|
+| home `/` | 39 to 157 ms | 420 / 420 | 1 | 0 |
+| position `/Positions/Mount` | 49 to 103 ms | 1,772 / 1,772 | 1 | 0 |
+| technique `/Transitions/Closed-Guard-to-Omoplata` | 38 to 84 ms | 1,600 / 1,600 | 1 | 0 |
+| role page `…/Closed-Guard-to-Omoplata/Attacker` | 33 to 79 ms | 1,719 / 1,719 | 1 | 0 |
+
+With nothing refused, the last three pages asked for 62 to 65 files of that folder in the same time, 20 to 22 of them `.json`, and never displayed the article. On CI's build of the current pages the article was back after 20 to 35 ms, every word displayed.
+
+**Tests.**
+- `tests/_robots.mjs`: a small matcher for the file (RFC 9309: groups joined by agent, the longest match wins, Allow at equal length). `tests/robots_rules.test.mjs` holds the rule with it: both groups carry the same rules, the Allow stands before the Disallow, 14 addresses allowed and 14 refused for eight agents, and the matcher's own cases. Red on the file as it was, green with the two lines.
+- `e2e/journeys/robots-render.spec.ts`: reads the built file and replays it on the four pages. Every displayed paragraph's and list item's contrast is checked, not the first one's: a position page's first paragraph sits in a box with a dark ground of its own. The document must be as tall as the article, a real wheel must move it, and at the end the article's last block must be what the point at its centre shows. A fifth test, not in the gate, reads the page of an app that starts and gives up. Its four tests are rows of the deploy gate.
+- `tests/agent_discovery_test.py` said every bot may fetch `neural.js`; it now says none may, and that every bot may fetch the stylesheet. Its parser takes the first match in file order, so it holds the order of the two lines as well.
+
+**Mutants.** Of the built robots.txt, each red on all four pages: the Allow dropped (contrast); the Disallow narrowed to `content/` and `flashcards/` (the app starts and the article is never displayed); nothing refused (the `.json` count); only the data refused (the 1 s line). Of the stylesheet: the lock back for everyone (all five tests), the lock keyed on the attribute merely being there (the app that gives up), no lock (the player's test), dim list items (contrast), a sheet over the page (the last block). Of the built page: the loader emptied (the control), the article's lists hidden (the words), a moved title, canonical and address (those three). Seven more of the source file and the matcher, each red in the unit test; the two lines swapped is also red in the Python reader. The lists are in the two files' headers.
+
+**What no test here can show:** that a given search engine's renderer fires the script's error event for a file it will not fetch. The article comes back on that event alone and the loader has no timeout, so a renderer that fails a refused script in silence would keep an empty page. Only that engine's own rendering test can say. The way back is the two lines.
