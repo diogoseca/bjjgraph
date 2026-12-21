@@ -35,6 +35,8 @@ def build(tmp: Path) -> Path:
         f.parent.mkdir(parents=True, exist_ok=True)
         f.write_text(f'<html><body><a href="/Positions/P{(i + 1) % PAGES}">next</a> <a href="https://dev.bjjgraph.pages.dev">preview</a></body></html>')
     (pub / "sitemap.xml").write_text("<urlset><url><loc>https://bjjgraph.org/Positions/P0</loc></url></urlset>")
+    (pub / "sitemap-index.xml").write_text("<sitemapindex><sitemap><loc>https://bjjgraph.org/sitemap-positions.xml</loc></sitemap></sitemapindex>")
+    (pub / "sitemap-positions.xml").write_text("<urlset><url><loc>https://bjjgraph.org/Positions/P0</loc></url></urlset>")
     (pub / "llms.txt").write_text("# BJJ Graph\n- [Positions](https://bjjgraph.org/Positions)\n")
     (pub / "l.html").write_text("<html><body>shared list</body></html>")
     (pub / "robots.txt").write_text("User-agent: *\nDisallow: /dev/\nDisallow: /l/\nAllow: /\n")
@@ -90,6 +92,18 @@ class Fixture(unittest.TestCase):
     def test_sitemap_lists_hub(self):
         (self.pub / "sitemap.xml").write_text("<urlset><url><loc>https://bjjgraph.org/dev/</loc></url></urlset>")
         self.red("the sitemap lists /dev/", "sitemap.xml:1")
+
+    def test_sitemap_family_file_lists_hub(self):
+        (self.pub / "sitemap-positions.xml").write_text("<urlset><url><loc>https://bjjgraph.org/dev/</loc></url></urlset>")
+        self.red("one of the index's files lists /dev/", "sitemap-positions.xml:1")
+
+    def test_sitemap_index_names_hub(self):
+        (self.pub / "sitemap-index.xml").write_text("<sitemapindex><sitemap><loc>https://bjjgraph.org/dev/sitemap.xml</loc></sitemap></sitemapindex>")
+        self.red("the sitemap index names a file under /dev/", "sitemap-index.xml:1")
+
+    def test_sitemap_index_missing(self):
+        (self.pub / "sitemap-index.xml").unlink()
+        self.red("no sitemap index", "NOT SCANNED sitemap-index.xml")
 
     def test_llms_lists_hub(self):
         (self.pub / "llms.txt").write_text("# BJJ Graph\n- [Dev](/dev/every-screen/)\n")

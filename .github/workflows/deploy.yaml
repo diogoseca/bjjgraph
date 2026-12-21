@@ -192,6 +192,14 @@ jobs:
           AFFILIATE_REF: ${{ secrets.AFFILIATE_REF }}
         run: python3 scripts/apply_affiliate_ref.py
 
+      # THE SITEMAP, ALSO AS AN INDEX WITH ONE FILE PER FAMILY (v1.412.0, scripts/split_sitemap.py): role pages in their
+      # own files, every address in exactly one, sitemap.xml untouched. Here because the export above is the last step that
+      # rewrites sitemap.xml and nothing may stand between it and the second affiliate pass; before the payload budget and
+      # the dev-hub check, which read the finished tree. A shared build step (scripts/check_build_chains.py). The sitemap
+      # gate below proves the files add up to sitemap.xml.
+      - name: Publish the sitemap index and its files
+        run: npm run regenerate:sitemaps
+
       # Every _redirects rule loads in Cloudflare's parser, and the two layers end every redirect where
       # the one list would (v1.237.2, RDR546). For months Cloudflare skipped rules #101-#1954: one
       # wildcard on line 1 made every later rule "dynamic", past its 100-rule cap. The targets gate
@@ -240,6 +248,7 @@ jobs:
       # days and that none is later than the built commit or the clock (a checkout's clock always is), with at least
       # 4,000 URLs and 99% dated; it needs the full history this job checks out (fetch-depth: 0). Deploy-only
       # (scripts/check_build_chains.py).
+      # Since v1.412.0 it also holds the sitemap index to its files, and the files to sitemap.xml, address by address.
       - name: Sitemap dates spread over days, none after the built commit (gate)
         run: python3 scripts/check_sitemap_dates.py
 

@@ -34,6 +34,7 @@ const AGENTS = ["Googlebot", "bingbot", ...NAMED];
 const ALLOWED = [
   "/", "/Positions/Mount", "/Transitions/Closed-Guard-to-Omoplata/Attacker", "/index.css", "/prescript.js", "/postscript.js",
   "/static/og-image.png", "/static/icon.png", "/markdown/Positions/Mount.md", "/sitemap.xml", "/llms.txt", "/robots.txt",
+  "/sitemap-index.xml", "/sitemap-positions-roles.xml",
   "/static/neural/app/neural.css", "/static/neural/app/neural.css?v=1.410.8",
 ];
 const REFUSED = [
@@ -67,6 +68,11 @@ test("a renderer may fetch every page, the site's own scripts and styles, and th
 
 test("the app and its data are refused, and so is everything refused before", () => {
   for (const agent of AGENTS) for (const path of REFUSED) assert.equal(mayFetch(rulesFor(GROUPS, agent), path), false, `${agent} ${path}`);
+});
+
+test("the file names the sitemap index and the one full list, each once (v1.412.0)", () => {
+  const named = TEXT.split("\n").filter((l) => /^sitemap:/i.test(l)).map((l) => l.replace(/^[^:]*:\s*/, ""));
+  assert.deepEqual(named, ["https://bjjgraph.org/sitemap-index.xml", "https://bjjgraph.org/sitemap.xml"]);
 });
 
 test("the longest match wins, whatever the order of the lines; at equal length Allow wins", () => {

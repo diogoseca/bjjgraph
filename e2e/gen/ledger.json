@@ -2751,7 +2751,7 @@
    "L": "fresh-visitor",
    "F": "share-lists",
    "B": "cross-feature",
-   "invariant": "The emitted _redirects carries `/l/* /l.html 200`; the served sitemap.xml (>4000 URLs) and llms.txt contain no /l URL at all; and the served shell is noindex,nofollow and canonicalises away from itself.",
+   "invariant": "The emitted _redirects carries `/l/* /l.html 200`; the served sitemap.xml (>4000 URLs), the sitemap index's files, which hold the same addresses, and llms.txt contain no /l URL at all; and the served shell is noindex,nofollow and canonicalises away from itself.",
    "origin": "core",
    "status": "accepted"
   },
