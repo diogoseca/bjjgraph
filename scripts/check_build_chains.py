@@ -2,7 +2,7 @@
 """NOT check_build_fingerprint.py (V's emitted-tree gate): compare the three step lists.
 
 Expand npm aliases/hooks and shell cwd changes, preserving order and duplicates. Compare
-root build with BOTH inline deploy chains; seven explicitly named deploy-only checks are
+root build with BOTH inline deploy chains; eight explicitly named deploy-only checks are
 required, not silently discarded. Unknown shell grammar fails closed. This is a static
 chain contract, not a shell interpreter, an Actions simulator, or proof of emitted bytes.
 
@@ -52,6 +52,8 @@ DEPLOY_ONLY = {
     # SITEMAP1 (v1.393.1): the sitemap's <lastmod> dates against the deploy's OWN checkout, whose
     # fresh files are what made every date the deploy time. Spec: tests/sitemap_dates.test.mjs.
     ('python3', 'scripts/check_sitemap_dates.py'): 'sitemap dates against the deploy checkout',
+    # LINKS1 (v1.411.0): every internal link of the deployed tree. Spec: tests/internal_links.test.mjs.
+    ('python3', 'scripts/check_internal_links.py'): 'internal links of the deployed tree',
     ('python3', 'scripts/check_systems_payload.py'): 'resolved Systems payload',
     ('python3', 'scripts/check_affiliate_surface.py', '--built'): 'deploy referral state',
     ('python3', 'scripts/check_analytics_surface.py'): 'deploy PostHog environment',
@@ -655,7 +657,11 @@ def baseline_deploy(local, deploy, context):
 # to the gate itself. Pinned by tests/build_chains.test.mjs.
 PR_BUILD_STEP = 'site-build'
 PR_BUILD_IF = "${{ !cancelled() && steps.site-build.outcome == 'success' }}"
-PR_BUILD_GATES = {('python3', 'scripts/check_sitemap_dates.py'): ('npm run validate:sitemap-dates', ('check_sitemap_dates', 'validate:sitemap-dates'))}
+PR_BUILD_GATES = {
+    ('python3', 'scripts/check_sitemap_dates.py'): ('npm run validate:sitemap-dates', ('check_sitemap_dates', 'validate:sitemap-dates')),
+    # LINKS1 (v1.411.0), held to the same terms
+    ('python3', 'scripts/check_internal_links.py'): ('npm run validate:internal-links', ('check_internal_links', 'validate:internal-links')),
+}
 
 
 def pr_build_gates(root):

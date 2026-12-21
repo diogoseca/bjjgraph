@@ -251,7 +251,7 @@ description: "{{ data.description }}"
 {% for node in data.decision_tree -%}
 **{{ node.condition }}:**
 {% for action in node.actions -%}
-- Execute **[[{{ resolve(action.technique) }}/Attacker|{{ action.technique }}]]** → [[{{ resolve(action.target) }}]] (Probability: {{ action.probability | pct }})
+- Execute **{{ resolve.move(action.technique) }}** → {{ resolve.page(action.target) }} (Probability: {{ action.probability | pct }})
 {% endfor %}
 
 {% endfor %}
@@ -314,7 +314,7 @@ description: "{{ data.description }}"
 ## Related Positions and Techniques
 
 {% for item in data.related_content -%}
-- **[[{{ resolve(item.name) }}]]** - {{ item.relationship }}
+- **{{ resolve.page(item.name) }}** - {{ item.relationship }}
 {% endfor %}
 
 </section>

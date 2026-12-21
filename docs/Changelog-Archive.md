@@ -28749,3 +28749,22 @@ Both holds stay off; with them off nothing changes for any visitor. Edge and uni
 **The live probe says which side is out of date.** It fails a build in which no page has two forms, which is what removing the duplicate at its source will look like. The message now says so: the probe must change, not the site, and nothing was requested.
 
 **Proof.** The gate and message units were red first; the two middleware pins were green from the start, as they should be, and their mutants are red. Twelve mutants, each red on a named test; the control is green.
+
+## v1.411.0 — Role pages link only to pages that exist, and to their own hub and other role; a gate counts every internal link of the built site (LINKS1; the orchestrator's brief, 21 Dec 2026)
+
+**What was wrong, measured on the built site.** 615 links on 172 pages led to 423 addresses where the build emitted no page, and nothing failed: Quartz prints a wikilink it cannot resolve as an ordinary link to the site root. And a technique's Attacker and Defender pages linked neither their hub nor each other, so about a thousand of them had one or two links in.
+
+**Where the dead links were made.** Four places, not one:
+- 556 on position Top and Bottom pages, 25 more on eight sourceless twins of them that differ only by letter case, and 16 on position hubs: `[[<name>/Attacker|<name>]]` for every move named in the position's data. A free-text move ("Follow hips and re-center") became an address at the site root; a submission family or a position was given an Attacker page it does not have. Free-text targets ("Breathing space") did the same.
+- 9 on three submission family tables, which linked a variation by its name ("Armbar from Triangle Control") where its file is "from Triangle Control".
+- 9 on `Submissions/Cross Collar Choke/Finish`, a page with no JSON, so no generator writes it: repaired by hand, as v1.288.0 did for its kind.
+
+**What decides now.** The resolver in `scripts/regenerate_md_from_json.py` learns from the JSON which pages the run writes and which techniques have role pages, never from the Markdown on disk. `resolve.move(name)` links a move's Attacker page, else the page it does have, else prints the words; `resolve.page(name)` does the same for a target or a related item. The run prints the three counts (4,151 linked to an Attacker page, 170 to the page they have, 380 words) and fails when the first is zero: a page of plain words has no dead link to report.
+
+**The role line.** The last line of every role page's overview: "**Other side**: Mount from the bottom · **Both sides**: Mount", or "100% Sweep as the defender" on a technique. 2,864 pages, 5,728 links. The app's reader shows the article, so it shows the line too, in the overview tile; on a position it sits under "Read more". No app file changed.
+
+**The gate.** `scripts/check_internal_links.py` (`validate:internal-links`) reads every anchor of every built page, resolves it as a browser does from the address the page is served at, letter case included, and wants a file of the build there. A redirect does not make a link alive. It names each dead address with the pages that carry it, prints what it checked, and fails under 90,000 links or 4,000 pages. It runs in both deploys and on every PR's own build, and `check_build_chains.py` holds all three call sites. On the build before this version it read 6,142 files and 132,969 links and named the same 423 addresses; it counts 649 links there, because it also reads each folder's own copy of a page.
+
+**No link that worked was lost.** Before any build, Quartz's own `transformLink` was run over every wikilink and anchor in `content/`: on the old tree it gave the built site's 615 dead links, pair for pair. On the new tree 63,261 links become 68,586 and no live one is gone. That comparison caught six in the first draft: Demi Guard's data names its targets as "Half Guard/Top", which is a role page.
+
+**Proof.** `tests/internal_links.test.mjs` drives the gate over synthetic sites; `tests/role_links_test.py` runs the real generator and reads what a missing link leaves behind, which the gate cannot see. Nineteen mutants, each red on a named test, with a green control: six of the gate, four of the resolver and the family table, the run's own floor, the role line taken out of each of the six templates in turn, and the gate dropped from each of the two tables that hold its call sites.
