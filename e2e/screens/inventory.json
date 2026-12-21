@@ -4197,7 +4197,7 @@
    "route": "url-only",
    "routeNote": "Machine-facing",
    "viewport": "both",
-   "notes": "4,547 files, one per sitemap URL.",
+   "notes": "4,539 files, one per sitemap URL.",
    "proof": "first line \"# Mount | BJJ Position Guide | BJJ Graph\" then \"Source: https://bjjgraph.org/Positions/Mount\"",
    "url": "/markdown/Positions/Mount.md"
   },
@@ -4212,7 +4212,7 @@
    "route": "url-only",
    "routeNote": "Machine-facing",
    "viewport": "both",
-   "notes": "4,547 entries, ~1.2 MB.",
+   "notes": "4,539 entries, ~1.2 MB.",
    "proof": "JSON {\"name\": \"BJJ Graph\", \"pages\": [...]}",
    "url": "/site-index.json"
   },
@@ -4242,7 +4242,7 @@
    "route": "url-only",
    "routeNote": "Machine-facing",
    "viewport": "both",
-   "notes": "4,547 <loc>: no folder copies, no tags, no Game-Over, includes the 8 lowercase role pages.",
+   "notes": "4,539 <loc>: no folder copies, no tags, no Game-Over.",
    "proof": "<urlset> with <loc>https://bjjgraph.org/terms</loc>",
    "url": "/sitemap.xml"
   },
