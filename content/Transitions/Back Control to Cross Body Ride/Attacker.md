@@ -201,6 +201,8 @@ As the attacker executing the Transition to Cross Body Ride, your objective is t
 
 **From Position**: [[Positions/Back Control]] (Top)
 
+**Other side**: [[Transitions/Back Control to Cross Body Ride/Defender|Back Control to Cross Body Ride as the defender]] · **Both sides**: [[Transitions/Back Control to Cross Body Ride|Back Control to Cross Body Ride]]
+
 </section>
 
 

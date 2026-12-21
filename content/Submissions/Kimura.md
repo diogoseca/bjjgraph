@@ -200,7 +200,7 @@ The Kimura is one of the most versatile and high-percentage shoulder locks in Br
 | [[Submissions/Kimura/from Lasso Guard|Lasso Guard]] | Top | 50% | [[Submissions/Kimura/from Lasso Guard/Attacker|Attack →]] | [[Submissions/Kimura/from Lasso Guard/Defender|Defend →]] |
 | [[Submissions/Kimura/from New York Control|New York Control]] | Bottom | 50% | [[Submissions/Kimura/from New York Control/Attacker|Attack →]] | [[Submissions/Kimura/from New York Control/Defender|Defend →]] |
 | [[Submissions/Kimura/from Side Control|Side Control]] | Top | 50% | [[Submissions/Kimura/from Side Control/Attacker|Attack →]] | [[Submissions/Kimura/from Side Control/Defender|Defend →]] |
-| [[Submissions/Kimura/Kimura from Triangle Control|Triangle Control]] | Bottom | 50% | [[Submissions/Kimura/Kimura from Triangle Control/Attacker|Attack →]] | [[Submissions/Kimura/Kimura from Triangle Control/Defender|Defend →]] |
+| [[Submissions/Kimura/from Triangle Control|Triangle Control]] | Bottom | 50% | [[Submissions/Kimura/from Triangle Control/Attacker|Attack →]] | [[Submissions/Kimura/from Triangle Control/Defender|Defend →]] |
 | [[Submissions/Kimura/from Mount|Mount]] | Top | 48% | [[Submissions/Kimura/from Mount/Attacker|Attack →]] | [[Submissions/Kimura/from Mount/Defender|Defend →]] |
 | [[Submissions/Kimura/from Twister Side Control|Twister Side Control]] | Top | 40% | [[Submissions/Kimura/from Twister Side Control/Attacker|Attack →]] | [[Submissions/Kimura/from Twister Side Control/Defender|Defend →]] |
 

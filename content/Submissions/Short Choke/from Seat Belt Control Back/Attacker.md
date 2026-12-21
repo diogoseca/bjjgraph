@@ -208,6 +208,8 @@ The Short Choke from Seat Belt Control Back attacks the carotid arteries using t
 **From Position**: [[Positions/Back Control/Seat Belt Control Back]] (Top)
 
 
+**Other side**: [[Submissions/Short Choke/from Seat Belt Control Back/Defender|Short Choke from Seat Belt Control Back as the defender]] · **Both sides**: [[Submissions/Short Choke/from Seat Belt Control Back|Short Choke from Seat Belt Control Back]]
+
 </section>
 
 

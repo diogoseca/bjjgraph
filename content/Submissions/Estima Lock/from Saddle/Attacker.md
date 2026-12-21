@@ -218,6 +218,8 @@ Attacking with the Estima Lock from Saddle requires precise transition from heel
 **From Position**: [[Positions/Ashi Garami/Saddle]] (Top)
 
 
+**Other side**: [[Submissions/Estima Lock/from Saddle/Defender|Estima Lock from Saddle as the defender]] · **Both sides**: [[Submissions/Estima Lock/from Saddle|Estima Lock from Saddle]]
+
 </section>
 
 

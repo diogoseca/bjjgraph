@@ -218,6 +218,8 @@ Attacking the Kimura from High Mount requires securing the figure-four grip on t
 **From Position**: [[Positions/Mount/High Mount]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from High Mount/Defender|Kimura from High Mount as the defender]] · **Both sides**: [[Submissions/Kimura/from High Mount|Kimura from High Mount]]
+
 </section>
 
 

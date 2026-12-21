@@ -160,6 +160,8 @@ Defending against the Estima Lock Counter Roll requires the Estima Lock holder t
 
 **Opponent's Starting Position**: [[Positions/Estima Lock Control]] (Bottom)
 
+**Other side**: [[Transitions/Estima Lock Counter Roll/Attacker|Estima Lock Counter Roll as the attacker]] · **Both sides**: [[Transitions/Estima Lock Counter Roll|Estima Lock Counter Roll]]
+
 </section>
 
 

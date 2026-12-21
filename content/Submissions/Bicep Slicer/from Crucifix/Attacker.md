@@ -208,6 +208,8 @@ The Bicep Slicer is a devastating compression lock that applies crushing pressur
 **From Position**: [[Positions/Crucifix]] (Top)
 
 
+**Other side**: [[Submissions/Bicep Slicer/from Crucifix/Defender|Bicep Slicer from Crucifix as the defender]] · **Both sides**: [[Submissions/Bicep Slicer/from Crucifix|Bicep Slicer from Crucifix]]
+
 </section>
 
 

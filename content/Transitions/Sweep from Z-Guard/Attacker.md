@@ -207,6 +207,8 @@ As the attacker executing the Sweep from Z-Guard, your objective is to convert t
 
 **From Position**: [[Positions/Z-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Z-Guard/Defender|Sweep from Z-Guard as the defender]] · **Both sides**: [[Transitions/Sweep from Z-Guard|Sweep from Z-Guard]]
+
 </section>
 
 

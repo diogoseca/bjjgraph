@@ -227,6 +227,8 @@ The Homer Simpson Sweep attacker operates from deep half guard bottom, using the
 
 **From Position**: [[Positions/Half Guard/Deep Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Homer Simpson Sweep/Defender|Homer Simpson Sweep as the defender]] · **Both sides**: [[Transitions/Homer Simpson Sweep|Homer Simpson Sweep]]
+
 </section>
 
 

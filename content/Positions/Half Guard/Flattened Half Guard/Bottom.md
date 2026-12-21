@@ -192,6 +192,8 @@ The actual escape process relies on micro-adjustments rather than explosive move
 
 Understanding the position's risks is equally important. The primary danger is not being passed directly from Flattened Half Guard, but rather exposing your back during poorly-timed escape attempts. When you turn away from your opponent to create space, you momentarily expose your back. Skilled competitors anticipate this and time their transition to back control to coincide with your turning motion. The technical solution involves creating space away from your opponent rather than turning toward them - shrimping toward your trapped leg side rather than the free leg side. This directional awareness prevents back exposure while still creating the space needed for frame recovery.
 
+**Other side**: [[Positions/Half Guard/Flattened Half Guard/Top|Flattened Half Guard from the top]] · **Both sides**: [[Positions/Half Guard/Flattened Half Guard|Flattened Half Guard]]
+
 </section>
 
 

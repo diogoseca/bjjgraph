@@ -217,6 +217,8 @@ As the attacker executing the Toreando Pass from Seated Guard, your objective is
 
 **From Position**: [[Positions/Seated Guard]] (Top)
 
+**Other side**: [[Transitions/Toreando Pass from Seated Guard/Defender|Toreando Pass from Seated Guard as the defender]] · **Both sides**: [[Transitions/Toreando Pass from Seated Guard|Toreando Pass from Seated Guard]]
+
 </section>
 
 

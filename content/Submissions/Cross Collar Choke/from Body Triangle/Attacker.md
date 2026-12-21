@@ -202,6 +202,8 @@ Attacking the cross collar choke from body triangle gives you an exceptionally s
 **From Position**: [[Positions/Back Control/Body Triangle]] (Top)
 
 
+**Other side**: [[Submissions/Cross Collar Choke/from Body Triangle/Defender|Cross Collar Choke from Body Triangle as the defender]] · **Both sides**: [[Submissions/Cross Collar Choke/from Body Triangle|Cross Collar Choke from Body Triangle]]
+
 </section>
 
 

@@ -218,6 +218,8 @@ Attacking the arm triangle from turtle requires a methodical approach that combi
 **From Position**: [[Positions/Turtle]] (Top)
 
 
+**Other side**: [[Submissions/Arm Triangle/from Turtle/Defender|Arm Triangle from Turtle as the defender]] · **Both sides**: [[Submissions/Arm Triangle/from Turtle|Arm Triangle from Turtle]]
+
 </section>
 
 

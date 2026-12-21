@@ -164,6 +164,8 @@ The key defensive framework involves recognizing which phase of the sprawl your 
 
 **Opponent's Starting Position**: [[Positions/Inverted Guard]] (Top)
 
+**Other side**: [[Transitions/Sprawl and Disengage/Attacker|Sprawl and Disengage as the attacker]] · **Both sides**: [[Transitions/Sprawl and Disengage|Sprawl and Disengage]]
+
 </section>
 
 

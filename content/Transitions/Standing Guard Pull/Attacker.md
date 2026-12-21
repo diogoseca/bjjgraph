@@ -207,6 +207,8 @@ As the attacker executing the Standing Guard Pull, your objective is to transiti
 
 **From Position**: [[Positions/Standing Position]] (Bottom)
 
+**Other side**: [[Transitions/Standing Guard Pull/Defender|Standing Guard Pull as the defender]] · **Both sides**: [[Transitions/Standing Guard Pull|Standing Guard Pull]]
+
 </section>
 
 

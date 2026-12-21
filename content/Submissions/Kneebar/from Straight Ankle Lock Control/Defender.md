@@ -184,6 +184,8 @@ Defending the kneebar from straight ankle lock control requires recognizing the 
 **Opponent's Starting Position**: [[Positions/Straight Ankle Lock Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Kneebar/from Straight Ankle Lock Control/Attacker|Kneebar from Straight Ankle Lock Control as the attacker]] · **Both sides**: [[Submissions/Kneebar/from Straight Ankle Lock Control|Kneebar from Straight Ankle Lock Control]]
+
 </section>
 
 

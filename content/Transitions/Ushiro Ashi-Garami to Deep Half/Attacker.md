@@ -180,6 +180,8 @@ From ushiro ashi-garami bottom, the player executing this escape treats the reve
 
 **From Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Ushiro Ashi-Garami to Deep Half/Defender|Ushiro Ashi-Garami to Deep Half as the defender]] · **Both sides**: [[Transitions/Ushiro Ashi-Garami to Deep Half|Ushiro Ashi-Garami to Deep Half]]
+
 </section>
 
 

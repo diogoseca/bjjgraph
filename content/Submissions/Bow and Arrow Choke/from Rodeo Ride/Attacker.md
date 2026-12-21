@@ -202,6 +202,8 @@ Executing the Bow and Arrow Choke from Rodeo Ride requires converting your perpe
 **From Position**: [[Positions/Rodeo Ride]] (Top)
 
 
+**Other side**: [[Submissions/Bow and Arrow Choke/from Rodeo Ride/Defender|Bow and Arrow Choke from Rodeo Ride as the defender]] · **Both sides**: [[Submissions/Bow and Arrow Choke/from Rodeo Ride|Bow and Arrow Choke from Rodeo Ride]]
+
 </section>
 
 

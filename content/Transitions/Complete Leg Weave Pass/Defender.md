@@ -199,6 +199,8 @@ Use a shoulder frame and a short shrimp to make an early escape before the last 
 
 **Opponent's Starting Position**: [[Positions/Leg Weave]] (Top)
 
+**Other side**: [[Transitions/Complete Leg Weave Pass/Attacker|Complete Leg Weave Pass as the attacker]] · **Both sides**: [[Transitions/Complete Leg Weave Pass|Complete Leg Weave Pass]]
+
 </section>
 
 

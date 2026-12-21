@@ -181,6 +181,8 @@ Defending the Lasso Guard Pass means you are the lasso guard player whose guard 
 
 **Opponent's Starting Position**: [[Positions/Lasso Guard]] (Top)
 
+**Other side**: [[Transitions/Lasso Guard Pass/Attacker|Lasso Guard Pass as the attacker]] · **Both sides**: [[Transitions/Lasso Guard Pass|Lasso Guard Pass]]
+
 </section>
 
 

@@ -190,6 +190,8 @@ Strategically, the Step Over to Mount functions as a high-reward option within t
 
 **From Position**: [[Positions/Inverted Guard]] (Top)
 
+**Other side**: [[Transitions/Step Over to Mount/Defender|Step Over to Mount as the defender]] · **Both sides**: [[Transitions/Step Over to Mount|Step Over to Mount]]
+
 </section>
 
 

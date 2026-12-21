@@ -154,6 +154,8 @@ Defending against the turn into opponent escape requires maintaining all three l
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Bottom)
 
+**Other side**: [[Transitions/Turn into Opponent from Back/Attacker|Turn into Opponent from Back as the attacker]] · **Both sides**: [[Transitions/Turn into Opponent from Back|Turn into Opponent from Back]]
+
 </section>
 
 

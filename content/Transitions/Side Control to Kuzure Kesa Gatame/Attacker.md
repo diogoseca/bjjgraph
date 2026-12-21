@@ -207,6 +207,8 @@ Executing the transition to Kuzure Kesa Gatame from side control centers on one 
 
 **From Position**: [[Positions/Side Control]] (Top)
 
+**Other side**: [[Transitions/Side Control to Kuzure Kesa Gatame/Defender|Side Control to Kuzure Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Side Control to Kuzure Kesa Gatame|Side Control to Kuzure Kesa Gatame]]
+
 </section>
 
 

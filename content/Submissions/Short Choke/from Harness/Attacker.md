@@ -222,6 +222,8 @@ Attacking with the Short Choke from Harness requires precise grip threading and 
 **From Position**: [[Positions/Harness]] (Top)
 
 
+**Other side**: [[Submissions/Short Choke/from Harness/Defender|Short Choke from Harness as the defender]] · **Both sides**: [[Submissions/Short Choke/from Harness|Short Choke from Harness]]
+
 </section>
 
 

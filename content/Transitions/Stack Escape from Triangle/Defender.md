@@ -185,6 +185,8 @@ Defending against the Stack Escape requires the triangle bottom player to mainta
 
 **Opponent's Starting Position**: [[Positions/Triangle Control]] (Top)
 
+**Other side**: [[Transitions/Stack Escape from Triangle/Attacker|Stack Escape from Triangle as the attacker]] · **Both sides**: [[Transitions/Stack Escape from Triangle|Stack Escape from Triangle]]
+
 </section>
 
 

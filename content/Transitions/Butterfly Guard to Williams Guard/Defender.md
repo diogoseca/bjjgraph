@@ -144,6 +144,8 @@ Your highest-percentage defense is prevention. Keep your posture, fight the over
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard]] (Bottom)
 
+**Other side**: [[Transitions/Butterfly Guard to Williams Guard/Attacker|Butterfly Guard to Williams Guard as the attacker]] · **Both sides**: [[Transitions/Butterfly Guard to Williams Guard|Butterfly Guard to Williams Guard]]
+
 </section>
 
 

@@ -198,6 +198,8 @@ Success in this position requires understanding the mechanical principles of spi
 
 The position emerged from wrestling's turk ride and was popularized in BJJ through the 10th Planet system, where it serves as a gateway to the Twister submission and various back attacks. Unlike more stable bottom positions, the Truck Bottom offers limited offensive options, making escape the primary tactical objective. The granby roll is the primary escape mechanism, but timing and setup are critical.
 
+**Other side**: [[Positions/Twister Control/Truck/Top|Truck from the top]] · **Both sides**: [[Positions/Twister Control/Truck|Truck]]
+
 </section>
 
 

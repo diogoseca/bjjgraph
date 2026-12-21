@@ -191,6 +191,8 @@ Defending against RDLR to Crab Ride requires recognizing inversion attempts earl
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard/Reverse De La Riva Guard]] (Bottom)
 
+**Other side**: [[Transitions/RDLR to Crab Ride/Attacker|RDLR to Crab Ride as the attacker]] · **Both sides**: [[Transitions/RDLR to Crab Ride|RDLR to Crab Ride]]
+
 </section>
 
 

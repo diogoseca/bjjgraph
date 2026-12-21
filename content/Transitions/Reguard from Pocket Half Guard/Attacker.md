@@ -186,6 +186,8 @@ Executing the reguard from pocket half guard requires the bottom player to make 
 
 **From Position**: [[Positions/Half Guard/Pocket Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Reguard from Pocket Half Guard/Defender|Reguard from Pocket Half Guard as the defender]] · **Both sides**: [[Transitions/Reguard from Pocket Half Guard|Reguard from Pocket Half Guard]]
+
 </section>
 
 

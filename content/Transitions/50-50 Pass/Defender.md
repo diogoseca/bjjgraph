@@ -160,6 +160,8 @@ Defending the 50-50 Pass requires maintaining the leg entanglement while prevent
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
+**Other side**: [[Transitions/50-50 Pass/Attacker|50-50 Pass as the attacker]] · **Both sides**: [[Transitions/50-50 Pass|50-50 Pass]]
+
 </section>
 
 

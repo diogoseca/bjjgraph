@@ -198,6 +198,8 @@ The quarter guard requires active defensive awareness combined with offensive in
 
 Success in quarter guard bottom depends on maintaining the underhook, creating angles with hip movement, and recognizing when to commit to sweeps versus recovering full guard. The position rewards technical precision over strength, making it accessible to practitioners of all sizes while offering multiple pathways to dominant positions. The bottom player must embrace the urgency of the situation—quarter guard bottom deteriorates within seconds under competent pressure, making immediate offensive action essential rather than optional.
 
+**Other side**: [[Positions/Quarter Guard/Top|Quarter Guard from the top]] · **Both sides**: [[Positions/Quarter Guard|Quarter Guard]]
+
 </section>
 
 

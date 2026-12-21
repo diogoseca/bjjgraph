@@ -178,6 +178,8 @@ The technique is timing-dependent. The best window appears when the opponent is 
 
 **From Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Outside Ashi to Leg Knot/Defender|Outside Ashi to Leg Knot as the defender]] · **Both sides**: [[Transitions/Outside Ashi to Leg Knot|Outside Ashi to Leg Knot]]
+
 </section>
 
 

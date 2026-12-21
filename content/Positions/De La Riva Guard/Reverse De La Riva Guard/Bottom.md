@@ -188,6 +188,8 @@ The position requires strong hip mobility and core strength to maintain the inve
 
 Strategically, Reverse De La Riva operates on the principle of creating rotational off-balancing that forces opponents into defensive dilemmas. The inverted hook structure naturally pulls the opponent's base in a circular pattern, making it difficult for them to establish stable posture or initiate effective passing sequences. This makes the position particularly effective in both gi and no-gi grappling, though gi grips on pants and ankles can enhance the control significantly. The position serves as a critical bridge between traditional open guards and modern leg entanglement systems, offering practitioners multiple pathways to dominant positions including back control, top position via sweeps, and transitions to X-Guard or Single Leg X variations. Understanding this position is essential for modern competitors, as it has become one of the highest-percentage pathways from guard to back control in contemporary grappling.
 
+**Other side**: [[Positions/De La Riva Guard/Reverse De La Riva Guard/Top|Reverse De La Riva Guard from the top]] · **Both sides**: [[Positions/De La Riva Guard/Reverse De La Riva Guard|Reverse De La Riva Guard]]
+
 </section>
 
 
@@ -287,7 +289,7 @@ Strategically, Reverse De La Riva operates on the principle of creating rotation
 
 **If opponent establishes strong grips and attempts to break hook structure systematically:**
 - Execute **[[Transitions/Turtle to Truck/Attacker|Turtle to Truck]]** → [[Positions/Twister Control/Truck]] (Probability: 50%)
-- Execute **[[Guard Recovery/Attacker|Guard Recovery]]** → [[Positions/Open Guard]] (Probability: 60%)
+- Execute **Guard Recovery** → [[Positions/Open Guard]] (Probability: 60%)
 
 
 

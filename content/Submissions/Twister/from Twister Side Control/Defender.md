@@ -176,6 +176,8 @@ Defending the Twister from Twister Side Control demands immediate attention to s
 **Opponent's Starting Position**: [[Positions/Twister Control/Twister Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Twister/from Twister Side Control/Attacker|Twister from Twister Side Control as the attacker]] · **Both sides**: [[Submissions/Twister/from Twister Side Control|Twister from Twister Side Control]]
+
 </section>
 
 

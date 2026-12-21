@@ -213,6 +213,8 @@ Executing the Crab Ride Escape to Guard requires systematic dismantling of the t
 
 **From Position**: [[Positions/Crab Ride]] (Bottom)
 
+**Other side**: [[Transitions/Crab Ride Escape to Guard/Defender|Crab Ride Escape to Guard as the defender]] · **Both sides**: [[Transitions/Crab Ride Escape to Guard|Crab Ride Escape to Guard]]
+
 </section>
 
 

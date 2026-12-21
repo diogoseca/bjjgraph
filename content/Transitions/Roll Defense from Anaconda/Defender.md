@@ -138,6 +138,8 @@ As the person holding the anaconda grip and attempting the roll-through finish, 
 
 **Opponent's Starting Position**: [[Positions/Anaconda Control]] (Bottom)
 
+**Other side**: [[Transitions/Roll Defense from Anaconda/Attacker|Roll Defense from Anaconda as the attacker]] · **Both sides**: [[Transitions/Roll Defense from Anaconda|Roll Defense from Anaconda]]
+
 </section>
 
 

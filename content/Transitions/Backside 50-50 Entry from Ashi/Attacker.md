@@ -207,6 +207,8 @@ As the attacker executing the Backside 50-50 Entry, your objective is to transit
 
 **From Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Backside 50-50 Entry from Ashi/Defender|Backside 50-50 Entry from Ashi as the defender]] · **Both sides**: [[Transitions/Backside 50-50 Entry from Ashi|Backside 50-50 Entry from Ashi]]
+
 </section>
 
 

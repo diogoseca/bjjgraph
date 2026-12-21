@@ -186,6 +186,8 @@ Executing the Transition to Body Lock requires converting your harness grip from
 
 **From Position**: [[Positions/Harness]] (Top)
 
+**Other side**: [[Transitions/Harness to Body Lock/Defender|Harness to Body Lock as the defender]] · **Both sides**: [[Transitions/Harness to Body Lock|Harness to Body Lock]]
+
 </section>
 
 

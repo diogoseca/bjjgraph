@@ -186,6 +186,8 @@ As the top player executing the Stack from Inverted, your objective is to collap
 
 **From Position**: [[Positions/Inverted Guard]] (Top)
 
+**Other side**: [[Transitions/Stack from Inverted/Defender|Stack from Inverted as the defender]] · **Both sides**: [[Transitions/Stack from Inverted|Stack from Inverted]]
+
 </section>
 
 

@@ -180,6 +180,8 @@ As the attacker executing Kesa Gatame to Side Control, your primary objective is
 
 **From Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
 
+**Other side**: [[Transitions/Kesa Gatame to Side Control/Defender|Kesa Gatame to Side Control as the defender]] · **Both sides**: [[Transitions/Kesa Gatame to Side Control|Kesa Gatame to Side Control]]
+
 </section>
 
 

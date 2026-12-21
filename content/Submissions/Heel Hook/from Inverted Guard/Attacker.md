@@ -218,6 +218,8 @@ Attacking with the heel hook from inverted guard requires precise timing of the 
 **From Position**: [[Positions/Inverted Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Heel Hook/from Inverted Guard/Defender|Heel Hook from Inverted Guard as the defender]] · **Both sides**: [[Submissions/Heel Hook/from Inverted Guard|Heel Hook from Inverted Guard]]
+
 </section>
 
 

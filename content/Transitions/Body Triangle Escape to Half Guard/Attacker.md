@@ -192,6 +192,8 @@ From the attacker's perspective, the Body Triangle Escape to Half Guard demands 
 
 **From Position**: [[Positions/Back Control/Body Triangle]] (Bottom)
 
+**Other side**: [[Transitions/Body Triangle Escape to Half Guard/Defender|Body Triangle Escape to Half Guard as the defender]] · **Both sides**: [[Transitions/Body Triangle Escape to Half Guard|Body Triangle Escape to Half Guard]]
+
 </section>
 
 

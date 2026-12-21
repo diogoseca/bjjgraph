@@ -200,6 +200,8 @@ Defending the Buggy Choke requires early recognition and immediate action, becau
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Buggy Choke/from Half Guard/Attacker|Buggy Choke from Half Guard as the attacker]] · **Both sides**: [[Submissions/Buggy Choke/from Half Guard|Buggy Choke from Half Guard]]
+
 </section>
 
 

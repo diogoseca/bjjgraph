@@ -165,6 +165,8 @@ Successful defense combines proactive arm management with reactive escape mechan
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Triangle Choke Side/from Side Control/Attacker|Triangle Choke Side from Side Control as the attacker]] · **Both sides**: [[Submissions/Triangle Choke Side/from Side Control|Triangle Choke Side from Side Control]]
+
 </section>
 
 

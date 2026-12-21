@@ -192,6 +192,8 @@ As the attacker executing the Truck to Back Control transition, your objective i
 
 **From Position**: [[Positions/Twister Control/Truck]] (Top)
 
+**Other side**: [[Transitions/Truck to Back Control/Defender|Truck to Back Control as the defender]] · **Both sides**: [[Transitions/Truck to Back Control|Truck to Back Control]]
+
 </section>
 
 

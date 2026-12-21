@@ -202,6 +202,8 @@ Defending the Arm Triangle from Shoulder of Justice begins with understanding th
 **Opponent's Starting Position**: [[Positions/Shoulder of Justice]] (Top)
 
 
+**Other side**: [[Submissions/Arm Triangle/from Shoulder of Justice/Attacker|Arm Triangle from Shoulder of Justice as the attacker]] · **Both sides**: [[Submissions/Arm Triangle/from Shoulder of Justice|Arm Triangle from Shoulder of Justice]]
+
 </section>
 
 

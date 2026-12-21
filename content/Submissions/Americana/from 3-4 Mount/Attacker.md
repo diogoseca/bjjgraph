@@ -214,6 +214,8 @@ The Americana from 3-4 Mount attacks the shoulder through forced external rotati
 **From Position**: [[Positions/Mount/3-4 Mount]] (Top)
 
 
+**Other side**: [[Submissions/Americana/from 3-4 Mount/Defender|Americana from 3-4 Mount as the defender]] · **Both sides**: [[Submissions/Americana/from 3-4 Mount|Americana from 3-4 Mount]]
+
 </section>
 
 

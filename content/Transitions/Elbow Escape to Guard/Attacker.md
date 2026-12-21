@@ -205,6 +205,8 @@ This technique is particularly valuable because it maintains a defensive posture
 
 **From Position**: [[Positions/Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Elbow Escape to Guard/Defender|Elbow Escape to Guard as the defender]] · **Both sides**: [[Transitions/Elbow Escape to Guard|Elbow Escape to Guard]]
+
 </section>
 
 

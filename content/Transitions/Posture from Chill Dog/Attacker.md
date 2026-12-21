@@ -219,6 +219,8 @@ Recover the elbow from the knee-hugging overhook before lifting posture. Hip con
 
 **From Position**: [[Positions/Rubber Guard/Chill Dog]] (Top)
 
+**Other side**: [[Transitions/Posture from Chill Dog/Defender|Posture from Chill Dog as the defender]] · **Both sides**: [[Transitions/Posture from Chill Dog|Posture from Chill Dog]]
+
 </section>
 
 

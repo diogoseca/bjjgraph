@@ -204,6 +204,8 @@ From a strategic perspective, Twister Side Control functions as a high-risk, hig
 
 The learning progression for Twister Side Control top is significant, with beginners often struggling to maintain the position while simultaneously pursuing submissions. The coordination required to manage leg hooks, shoulder pressure, and submission mechanics challenges practitioners accustomed to more static control positions. Intermediate practitioners develop better positional maintenance and can threaten submissions with moderate success, though finish rates remain lower than elite practitioners. Advanced players integrate Twister Side Control seamlessly into their overall top game, using it as both a finishing platform and a transitional tool to other dominant positions when submission attempts are defended.
 
+**Other side**: [[Positions/Twister Control/Twister Side Control/Bottom|Twister Side Control from the bottom]] · **Both sides**: [[Positions/Twister Control/Twister Side Control|Twister Side Control]]
+
 </section>
 
 
@@ -284,12 +286,12 @@ The learning progression for Twister Side Control top is significant, with begin
 <p class="section-subtitle">What should you do from Twister Side Control (Top)?</p>
 
 **If bottom player's spine is fully rotated and shoulder is driven to mat with secure leg entanglement:**
-- Execute **[[Twister Finish/Attacker|Twister Finish]]** → [[game-over]] (Probability: 65%)
-- Execute **[[Submissions/Calf Slicer/Attacker|Calf Slicer]]** → [[game-over]] (Probability: 45%)
+- Execute **Twister Finish** → [[game-over]] (Probability: 65%)
+- Execute **[[Submissions/Calf Slicer|Calf Slicer]]** → [[game-over]] (Probability: 45%)
 
 
 **If bottom player attempts to turn into top player to create frames or relieve pressure:**
-- Execute **[[Submissions/Darce Choke/Attacker|Darce Choke]]** → [[game-over]] (Probability: 70%)
+- Execute **[[Submissions/Darce Choke|Darce Choke]]** → [[game-over]] (Probability: 70%)
 - Execute **[[Transitions/Anaconda Choke/Attacker|Anaconda Choke]]** → [[game-over]] (Probability: 65%)
 
 
@@ -304,8 +306,8 @@ The learning progression for Twister Side Control top is significant, with begin
 
 
 **If bottom player extends near arm to frame or post during escape attempt:**
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[game-over]] (Probability: 68%)
-- Execute **[[Submissions/Arm Triangle/Attacker|Arm Triangle]]** → [[game-over]] (Probability: 55%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[game-over]] (Probability: 68%)
+- Execute **[[Submissions/Arm Triangle|Arm Triangle]]** → [[game-over]] (Probability: 55%)
 
 
 

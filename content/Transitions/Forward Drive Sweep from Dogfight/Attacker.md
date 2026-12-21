@@ -233,6 +233,8 @@ The Forward Drive Sweep is your primary direct offensive weapon from Dogfight. A
 
 **From Position**: [[Positions/Dogfight Position]] (Bottom)
 
+**Other side**: [[Transitions/Forward Drive Sweep from Dogfight/Defender|Forward Drive Sweep from Dogfight as the defender]] · **Both sides**: [[Transitions/Forward Drive Sweep from Dogfight|Forward Drive Sweep from Dogfight]]
+
 </section>
 
 

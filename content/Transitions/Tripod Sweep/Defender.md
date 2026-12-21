@@ -181,6 +181,8 @@ Defending the Tripod Sweep requires the standing player to maintain constant awa
 
 **Opponent's Starting Position**: [[Positions/Spider Guard]] (Bottom)
 
+**Other side**: [[Transitions/Tripod Sweep/Attacker|Tripod Sweep as the attacker]] · **Both sides**: [[Transitions/Tripod Sweep|Tripod Sweep]]
+
 </section>
 
 

@@ -207,6 +207,8 @@ Executing the Sweep from Meathook requires the bottom player to convert their ex
 
 **From Position**: [[Positions/Rubber Guard/Meathook]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Meathook/Defender|Sweep from Meathook as the defender]] · **Both sides**: [[Transitions/Sweep from Meathook|Sweep from Meathook]]
+
 </section>
 
 

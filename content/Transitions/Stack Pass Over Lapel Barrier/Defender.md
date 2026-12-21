@@ -164,6 +164,8 @@ Successful defense requires recognizing the stack attempt early through tactile 
 
 **Opponent's Starting Position**: [[Positions/Lapel Guard]] (Top)
 
+**Other side**: [[Transitions/Stack Pass Over Lapel Barrier/Attacker|Stack Pass Over Lapel Barrier as the attacker]] · **Both sides**: [[Transitions/Stack Pass Over Lapel Barrier|Stack Pass Over Lapel Barrier]]
+
 </section>
 
 

@@ -208,6 +208,8 @@ Attacking with the Darce Choke from Darce Control means you have already won the
 **From Position**: [[Positions/Darce Control]] (Top)
 
 
+**Other side**: [[Submissions/Darce Choke/from Darce Control/Defender|Darce Choke from Darce Control as the defender]] · **Both sides**: [[Submissions/Darce Choke/from Darce Control|Darce Choke from Darce Control]]
+
 </section>
 
 

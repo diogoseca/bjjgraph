@@ -167,6 +167,8 @@ In this position, your opponent has their legs configured in a figure-4 around y
 
 This position represents a defensive challenge where understanding leg lock mechanics, maintaining proper posture, and executing timely escapes are critical to preventing submission and recovering advantageous position. The key to success lies in maintaining calm composure under submission threat while systematically working through escape sequences that protect the heel and create extraction opportunities.
 
+**Other side**: [[Positions/Ashi Garami/Outside Ashi-Garami/Bottom|Outside Ashi-Garami from the bottom]] · **Both sides**: [[Positions/Ashi Garami/Outside Ashi-Garami|Outside Ashi-Garami]]
+
 </section>
 
 
@@ -225,7 +227,7 @@ This position represents a defensive challenge where understanding leg lock mech
 <p class="section-subtitle">What should you do from Outside Ashi-Garami (Top)?</p>
 
 **If opponent has strong heel grip and is threatening immediate heel hook finish:**
-- Execute **[[Saddle Defense/Attacker|Saddle Defense]]** → [[Positions/Ashi Garami/Outside Ashi-Garami]] (Probability: 50%)
+- Execute **Saddle Defense** → [[Positions/Ashi Garami/Outside Ashi-Garami]] (Probability: 50%)
 - Execute **[[Transitions/Ashi Garami Escape/Attacker|Ashi Garami Escape]]** → [[Positions/Standing Position]] (Probability: 40%)
 
 

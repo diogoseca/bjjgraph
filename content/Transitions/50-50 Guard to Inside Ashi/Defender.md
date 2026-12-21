@@ -164,6 +164,8 @@ The key defensive mindset is prevention over reaction. Once inside ashi is fully
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
+**Other side**: [[Transitions/50-50 Guard to Inside Ashi/Attacker|50-50 Guard to Inside Ashi as the attacker]] · **Both sides**: [[Transitions/50-50 Guard to Inside Ashi|50-50 Guard to Inside Ashi]]
+
 </section>
 
 

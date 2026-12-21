@@ -173,6 +173,8 @@ Defending against Jumping Guard requires early recognition, proper stance mainte
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Jumping Guard/Attacker|Jumping Guard as the attacker]] · **Both sides**: [[Transitions/Jumping Guard|Jumping Guard]]
+
 </section>
 
 

@@ -223,6 +223,8 @@ The S Mount Armbar Setup from the attacker's perspective is about converting sup
 
 **From Position**: [[Positions/Mount/S Mount]] (Top)
 
+**Other side**: [[Transitions/S Mount Armbar Setup/Defender|S Mount Armbar Setup as the defender]] · **Both sides**: [[Transitions/S Mount Armbar Setup|S Mount Armbar Setup]]
+
 </section>
 
 

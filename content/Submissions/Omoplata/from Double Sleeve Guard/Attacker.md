@@ -208,6 +208,8 @@ Attacking the omoplata from double sleeve guard leverages your existing bilatera
 **From Position**: [[Positions/Double Sleeve Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Omoplata/from Double Sleeve Guard/Defender|Omoplata from Double Sleeve Guard as the defender]] · **Both sides**: [[Submissions/Omoplata/from Double Sleeve Guard|Omoplata from Double Sleeve Guard]]
+
 </section>
 
 

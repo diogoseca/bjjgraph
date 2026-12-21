@@ -160,6 +160,8 @@ Defending against the Russian Lasso to De La Riva transition requires recognizin
 
 **Opponent's Starting Position**: [[Positions/Lasso Guard/Russian Leg Lasso]] (Bottom)
 
+**Other side**: [[Transitions/Russian Lasso to De La Riva/Attacker|Russian Lasso to De La Riva as the attacker]] · **Both sides**: [[Transitions/Russian Lasso to De La Riva|Russian Lasso to De La Riva]]
+
 </section>
 
 

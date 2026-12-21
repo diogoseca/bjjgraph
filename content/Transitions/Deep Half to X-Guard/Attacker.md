@@ -207,6 +207,8 @@ Executing the Deep Half to X-Guard transition requires precise timing and hip co
 
 **From Position**: [[Positions/Half Guard/Deep Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Deep Half to X-Guard/Defender|Deep Half to X-Guard as the defender]] · **Both sides**: [[Transitions/Deep Half to X-Guard|Deep Half to X-Guard]]
+
 </section>
 
 

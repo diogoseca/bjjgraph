@@ -221,6 +221,8 @@ The Overhook Sweep is a fundamental attacking technique from closed guard that c
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Overhook Sweep/Defender|Overhook Sweep as the defender]] · **Both sides**: [[Transitions/Overhook Sweep|Overhook Sweep]]
+
 </section>
 
 

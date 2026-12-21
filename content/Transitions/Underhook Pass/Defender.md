@@ -187,6 +187,8 @@ Defending the Underhook Pass from half guard bottom requires understanding the p
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Underhook Pass/Attacker|Underhook Pass as the attacker]] · **Both sides**: [[Transitions/Underhook Pass|Underhook Pass]]
+
 </section>
 
 

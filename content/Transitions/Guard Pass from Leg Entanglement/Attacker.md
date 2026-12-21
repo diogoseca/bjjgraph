@@ -207,6 +207,8 @@ As the attacker executing the Guard Pass from Leg Entanglement, your objective i
 
 **From Position**: [[Positions/Leg Entanglement]] (Top)
 
+**Other side**: [[Transitions/Guard Pass from Leg Entanglement/Defender|Guard Pass from Leg Entanglement as the defender]] · **Both sides**: [[Transitions/Guard Pass from Leg Entanglement|Guard Pass from Leg Entanglement]]
+
 </section>
 
 

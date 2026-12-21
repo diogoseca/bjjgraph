@@ -183,6 +183,8 @@ The critical defensive skill is reading which direction your opponent will rotat
 
 **Opponent's Starting Position**: [[Positions/Straight Ankle Lock Control]] (Top)
 
+**Other side**: [[Transitions/Hip Rotation Defense/Attacker|Hip Rotation Defense as the attacker]] · **Both sides**: [[Transitions/Hip Rotation Defense|Hip Rotation Defense]]
+
 </section>
 
 

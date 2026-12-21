@@ -173,6 +173,8 @@ As the bottom player attempting the jailbreak escape, your opponent's attempt to
 
 **Opponent's Starting Position**: [[Positions/Jailbreak]] (Top)
 
+**Other side**: [[Transitions/Reestablish Side Control from Jailbreak/Attacker|Reestablish Side Control from Jailbreak as the attacker]] · **Both sides**: [[Transitions/Reestablish Side Control from Jailbreak|Reestablish Side Control from Jailbreak]]
+
 </section>
 
 

@@ -217,6 +217,8 @@ The Triangle to Armbar transition represents one of the most fundamental and hig
 
 **From Position**: [[Positions/Triangle Control]] (Bottom)
 
+**Other side**: [[Transitions/Triangle to Armbar/Defender|Triangle to Armbar as the defender]] · **Both sides**: [[Transitions/Triangle to Armbar|Triangle to Armbar]]
+
 </section>
 
 

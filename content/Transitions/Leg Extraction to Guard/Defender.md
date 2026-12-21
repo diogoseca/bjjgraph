@@ -164,6 +164,8 @@ The most effective defenders treat leg extraction attempts as offensive opportun
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Leg Extraction to Guard/Attacker|Leg Extraction to Guard as the attacker]] · **Both sides**: [[Transitions/Leg Extraction to Guard|Leg Extraction to Guard]]
+
 </section>
 
 

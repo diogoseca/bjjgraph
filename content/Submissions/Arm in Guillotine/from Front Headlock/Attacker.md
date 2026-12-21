@@ -208,6 +208,8 @@ Executing the arm-in guillotine from front headlock requires recognizing the arm
 **From Position**: [[Positions/Front Headlock]] (Top)
 
 
+**Other side**: [[Submissions/Arm in Guillotine/from Front Headlock/Defender|Arm in Guillotine from Front Headlock as the defender]] · **Both sides**: [[Submissions/Arm in Guillotine/from Front Headlock|Arm in Guillotine from Front Headlock]]
+
 </section>
 
 

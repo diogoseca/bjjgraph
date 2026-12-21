@@ -168,6 +168,8 @@ Defending against leg extraction from lockdown bottom means maintaining the figu
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Lockdown]] (Top)
 
+**Other side**: [[Transitions/Leg Extraction to Combat Base/Attacker|Leg Extraction to Combat Base as the attacker]] · **Both sides**: [[Transitions/Leg Extraction to Combat Base|Leg Extraction to Combat Base]]
+
 </section>
 
 

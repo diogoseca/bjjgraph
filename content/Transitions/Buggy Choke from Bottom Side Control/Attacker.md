@@ -209,6 +209,8 @@ Technically, the buggy entry teaches the principle that defense and offense are 
 
 **From Position**: [[Positions/Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Buggy Choke from Bottom Side Control/Defender|Buggy Choke from Bottom Side Control as the defender]] · **Both sides**: [[Transitions/Buggy Choke from Bottom Side Control|Buggy Choke from Bottom Side Control]]
+
 </section>
 
 

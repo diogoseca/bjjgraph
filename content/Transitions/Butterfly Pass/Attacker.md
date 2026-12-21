@@ -217,6 +217,8 @@ The Butterfly Pass is a fundamental guard passing technique designed to neutrali
 
 **From Position**: [[Positions/Butterfly Guard]] (Top)
 
+**Other side**: [[Transitions/Butterfly Pass/Defender|Butterfly Pass as the defender]] · **Both sides**: [[Transitions/Butterfly Pass|Butterfly Pass]]
+
 </section>
 
 

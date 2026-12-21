@@ -239,6 +239,8 @@ The technique's strategic value extends beyond the takedown itself. Every ankle 
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Ankle Pick/Defender|Ankle Pick as the defender]] · **Both sides**: [[Transitions/Ankle Pick|Ankle Pick]]
+
 </section>
 
 

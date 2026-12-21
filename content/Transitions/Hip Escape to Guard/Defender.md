@@ -164,6 +164,8 @@ Your positional advantage is substantial but requires active maintenance. Static
 
 **Opponent's Starting Position**: [[Positions/Gift Wrap]] (Bottom)
 
+**Other side**: [[Transitions/Hip Escape to Guard/Attacker|Hip Escape to Guard as the attacker]] · **Both sides**: [[Transitions/Hip Escape to Guard|Hip Escape to Guard]]
+
 </section>
 
 

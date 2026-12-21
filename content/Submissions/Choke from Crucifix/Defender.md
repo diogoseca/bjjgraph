@@ -190,6 +190,8 @@ Energy management is paramount because the crucifix is inherently exhausting for
 **Opponent's Starting Position**: [[Positions/Crucifix]] (Top)
 
 
+**Other side**: [[Submissions/Choke from Crucifix/Attacker|Choke from Crucifix as the attacker]] · **Both sides**: [[Submissions/Choke from Crucifix|Choke from Crucifix]]
+
 </section>
 
 

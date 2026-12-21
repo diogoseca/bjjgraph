@@ -204,6 +204,8 @@ Americana from Triangle Control is a distinct submission state: the bottom playe
 **From Position**: [[Positions/Triangle Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Americana/from Triangle Control/Defender|Americana from Triangle Control as the defender]] · **Both sides**: [[Submissions/Americana/from Triangle Control|Americana from Triangle Control]]
+
 </section>
 
 

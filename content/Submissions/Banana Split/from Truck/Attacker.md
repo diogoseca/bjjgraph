@@ -222,6 +222,8 @@ The Banana Split from Truck requires establishing opposing forces on the opponen
 **From Position**: [[Positions/Twister Control/Truck]] (Top)
 
 
+**Other side**: [[Submissions/Banana Split/from Truck/Defender|Banana Split from Truck as the defender]] · **Both sides**: [[Submissions/Banana Split/from Truck|Banana Split from Truck]]
+
 </section>
 
 

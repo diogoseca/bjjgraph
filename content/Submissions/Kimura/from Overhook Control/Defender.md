@@ -192,6 +192,8 @@ Defending against the Kimura from Overhook Control demands early recognition of 
 **Opponent's Starting Position**: [[Positions/Overhook Control]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Overhook Control/Attacker|Kimura from Overhook Control as the attacker]] · **Both sides**: [[Submissions/Kimura/from Overhook Control|Kimura from Overhook Control]]
+
 </section>
 
 

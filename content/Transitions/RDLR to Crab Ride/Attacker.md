@@ -213,6 +213,8 @@ Executing RDLR to Crab Ride requires precise coordination of hip elevation, rota
 
 **From Position**: [[Positions/De La Riva Guard/Reverse De La Riva Guard]] (Bottom)
 
+**Other side**: [[Transitions/RDLR to Crab Ride/Defender|RDLR to Crab Ride as the defender]] · **Both sides**: [[Transitions/RDLR to Crab Ride|RDLR to Crab Ride]]
+
 </section>
 
 

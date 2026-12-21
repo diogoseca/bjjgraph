@@ -152,6 +152,8 @@ The defender perspective covers the person holding front headlock who must preve
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Bottom)
 
+**Other side**: [[Transitions/Hip Escape from Front Headlock/Attacker|Hip Escape from Front Headlock as the attacker]] · **Both sides**: [[Transitions/Hip Escape from Front Headlock|Hip Escape from Front Headlock]]
+
 </section>
 
 

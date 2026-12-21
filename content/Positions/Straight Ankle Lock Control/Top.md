@@ -194,6 +194,8 @@ Modern leg lock defense has evolved beyond simple reactive escape attempts towar
 
 The psychological dimension of defending straight ankle lock control cannot be understated. Many practitioners panic when their leg is controlled, making explosive uncontrolled movements that actually facilitate the attacker's transitions and tighten their control. Effective defense requires maintaining composure under submission threat, methodically executing escape sequences while remaining aware of the attacker's positioning and intention. This mental discipline develops through progressive exposure training where defenders gradually build tolerance for leg entanglement positions while practicing systematic escape protocols.
 
+**Other side**: [[Positions/Straight Ankle Lock Control/Bottom|Straight Ankle Lock Control from the bottom]] · **Both sides**: [[Positions/Straight Ankle Lock Control|Straight Ankle Lock Control]]
+
 </section>
 
 
@@ -270,7 +272,7 @@ The psychological dimension of defending straight ankle lock control cannot be u
 
 **If attacker has not yet completed leg triangle and grip security is moderate:**
 - Execute **[[Transitions/Ashi Garami Escape/Attacker|Ashi Garami Escape]]** → [[Positions/Standing Position]] (Probability: 65%)
-- Execute **[[Rotate hip away and extract knee/Attacker|Rotate hip away and extract knee]]** → [[Positions/Open Guard]] (Probability: 60%)
+- Execute **Rotate hip away and extract knee** → [[Positions/Open Guard]] (Probability: 60%)
 
 
 **If attacker has established strong grips but leg control remains incomplete:**
@@ -280,17 +282,17 @@ The psychological dimension of defending straight ankle lock control cannot be u
 
 **If attacker's leg configuration allows symmetrical entry to their far leg:**
 - Execute **[[Transitions/Counter Entry to Opponent's Leg/Attacker|Counter Entry to Opponent's Leg]]** → [[Positions/Ashi Garami/50-50 Guard]] (Probability: 65%)
-- Execute **[[Establish mutual ankle control/Attacker|Establish mutual ankle control]]** → [[Positions/Ashi Garami/50-50 Guard]] (Probability: 60%)
+- Execute **Establish mutual ankle control** → [[Positions/Ashi Garami/50-50 Guard]] (Probability: 60%)
 
 
 **If attacker commits heavily to submission attempt sacrificing upper body positioning:**
 - Execute **[[Transitions/Pass to Side Control/Attacker|Pass to Side Control]]** → [[Positions/Side Control]] (Probability: 55%)
-- Execute **[[Circle around attacker's guard/Attacker|Circle around attacker's guard]]** → [[Positions/Half Guard]] (Probability: 50%)
+- Execute **Circle around attacker's guard** → [[Positions/Half Guard]] (Probability: 50%)
 
 
 **If leg extraction proves impossible but attacker's control remains unstable:**
 - Execute **[[Transitions/Hip Rotation Defense/Attacker|Hip Rotation Defense]]** → [[Positions/Open Guard]] (Probability: 60%)
-- Execute **[[Prevent progression to inside or outside ashi/Attacker|Prevent progression to inside or outside ashi]]** → [[Positions/Straight Ankle Lock Control]] (Probability: 55%)
+- Execute **Prevent progression to inside or outside ashi** → [[Positions/Straight Ankle Lock Control]] (Probability: 55%)
 
 
 

@@ -215,6 +215,8 @@ Strategically, this pass should be executed when the opponent flattens out rathe
 
 **From Position**: [[Positions/Leg Drag Control]] (Top)
 
+**Other side**: [[Transitions/Leg Drag Pass to Side Control/Defender|Leg Drag Pass to Side Control as the defender]] · **Both sides**: [[Transitions/Leg Drag Pass to Side Control|Leg Drag Pass to Side Control]]
+
 </section>
 
 

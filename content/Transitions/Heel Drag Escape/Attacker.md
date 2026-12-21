@@ -207,6 +207,8 @@ The Heel Drag Escape from mount leverages precise foot mechanics to bypass the o
 
 **From Position**: [[Positions/Mount]] (Bottom)
 
+**Other side**: [[Transitions/Heel Drag Escape/Defender|Heel Drag Escape as the defender]] · **Both sides**: [[Transitions/Heel Drag Escape|Heel Drag Escape]]
+
 </section>
 
 

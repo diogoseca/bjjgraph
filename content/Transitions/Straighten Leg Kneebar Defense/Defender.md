@@ -152,6 +152,8 @@ When your opponent begins straightening their leg against your kneebar control, 
 
 **Opponent's Starting Position**: [[Positions/Kneebar Control]] (Bottom)
 
+**Other side**: [[Transitions/Straighten Leg Kneebar Defense/Attacker|Straighten Leg Kneebar Defense as the attacker]] · **Both sides**: [[Transitions/Straighten Leg Kneebar Defense|Straighten Leg Kneebar Defense]]
+
 </section>
 
 

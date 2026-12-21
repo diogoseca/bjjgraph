@@ -181,6 +181,8 @@ Defending against the Elbow Escape from Mount means maintaining your dominant mo
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Bottom)
 
+**Other side**: [[Transitions/Elbow Escape from Mount/Attacker|Elbow Escape from Mount as the attacker]] · **Both sides**: [[Transitions/Elbow Escape from Mount|Elbow Escape from Mount]]
+
 </section>
 
 

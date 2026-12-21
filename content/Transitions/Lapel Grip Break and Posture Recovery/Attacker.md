@@ -205,6 +205,8 @@ Strategically, this technique serves as the gateway to all other passing options
 
 **From Position**: [[Positions/Ringworm Guard]] (Top)
 
+**Other side**: [[Transitions/Lapel Grip Break and Posture Recovery/Defender|Lapel Grip Break and Posture Recovery as the defender]] · **Both sides**: [[Transitions/Lapel Grip Break and Posture Recovery|Lapel Grip Break and Posture Recovery]]
+
 </section>
 
 

@@ -184,6 +184,8 @@ description: "Master Double Unders Bottom defensive position in BJJ. Complete su
 
 Double Unders Bottom Position occurs when an opponent has established underhooks on both sides while attempting to pass your guard, creating significant pressure and control. This is a critical defensive position commonly encountered during pressure passing sequences, particularly from half guard or when defending knee slice attacks. The bottom player faces immense forward pressure as the top player drives their weight through the underhooks, collapsing posture and threatening to flatten the defender completely onto their back. This position represents a transitional crisis state in the guard passing hierarchy where the top player has gained significant control but hasn't yet achieved side control. The bottom practitioner must act quickly and decisively to recover frames, create space, and either re-establish guard or accept the pass to a more stable defensive position like deep half guard or turtle. Understanding defensive framing mechanics, hip movement patterns, and strategic position acceptance is crucial for survival. While extremely challenging, this position offers opportunities to transition to deep half guard, recover butterfly hooks, or execute granby rolls when timed correctly with the opponent's forward pressure momentum.
 
+**Other side**: [[Positions/Double Unders/Top|Double Unders from the top]] · **Both sides**: [[Positions/Double Unders|Double Unders]]
+
 </section>
 
 
@@ -275,8 +277,8 @@ Double Unders Bottom Position occurs when an opponent has established underhooks
 
 
 **If you successfully create any frame or space between your chest and opponent's chest:**
-- Execute **[[Knee Shield Recovery/Attacker|Knee Shield Recovery]]** → [[Positions/Half Guard/Knee Shield Half Guard]] (Probability: 70%)
-- Execute **[[Closed Guard Recovery/Attacker|Closed Guard Recovery]]** → [[Positions/Closed Guard]] (Probability: 35%)
+- Execute **Knee Shield Recovery** → [[Positions/Half Guard/Knee Shield Half Guard]] (Probability: 70%)
+- Execute **Closed Guard Recovery** → [[Positions/Closed Guard]] (Probability: 35%)
 
 
 
@@ -387,7 +389,7 @@ Partner continuously seeks double underhooks while you work to maintain frames, 
 
 ## Related Positions and Techniques
 
-- **[[Double Unders Top]]** - Opposite perspective - top player's offensive position
+- **Double Unders Top** - Opposite perspective - top player's offensive position
 - **[[Positions/Headquarters Position]]** - Common preceding position where double underhooks are established
 - **[[Positions/Half Guard/Deep Half Guard]]** - Primary escape target from this position
 - **[[Positions/Half Guard]]** - Related defensive position with better structure

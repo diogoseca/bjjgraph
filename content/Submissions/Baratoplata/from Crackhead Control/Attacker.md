@@ -208,6 +208,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 **From Position**: [[Positions/Rubber Guard/Crackhead Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Baratoplata/from Crackhead Control/Defender|Baratoplata from Crackhead Control as the defender]] · **Both sides**: [[Submissions/Baratoplata/from Crackhead Control|Baratoplata from Crackhead Control]]
+
 </section>
 
 

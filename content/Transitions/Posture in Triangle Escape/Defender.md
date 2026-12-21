@@ -191,6 +191,8 @@ As the triangle holder, your primary defensive objective against the posture rec
 
 **Opponent's Starting Position**: [[Positions/Triangle Escape Position]] (Top)
 
+**Other side**: [[Transitions/Posture in Triangle Escape/Attacker|Posture in Triangle Escape as the attacker]] · **Both sides**: [[Transitions/Posture in Triangle Escape|Posture in Triangle Escape]]
+
 </section>
 
 

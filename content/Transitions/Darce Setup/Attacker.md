@@ -201,6 +201,8 @@ The Darce Setup is a crucial transitional technique that transforms front headlo
 
 **From Position**: [[Positions/Front Headlock]] (Top)
 
+**Other side**: [[Transitions/Darce Setup/Defender|Darce Setup as the defender]] · **Both sides**: [[Transitions/Darce Setup|Darce Setup]]
+
 </section>
 
 

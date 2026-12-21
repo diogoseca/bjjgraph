@@ -228,6 +228,8 @@ Raise the elbow through available space, never by wrenching the shoulder or neck
 **From Position**: [[Positions/Hindulotine]] (Bottom)
 
 
+**Other side**: [[Submissions/High Elbow Guillotine/from Hindulotine/Defender|High Elbow Guillotine from Hindulotine as the defender]] · **Both sides**: [[Submissions/High Elbow Guillotine/from Hindulotine|High Elbow Guillotine from Hindulotine]]
+
 </section>
 
 

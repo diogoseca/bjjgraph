@@ -207,6 +207,8 @@ As the top player in deep half guard, the knee slice pass is your most direct ro
 
 **From Position**: [[Positions/Half Guard/Deep Half Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Slice from Deep Half/Defender|Knee Slice from Deep Half as the defender]] · **Both sides**: [[Transitions/Knee Slice from Deep Half|Knee Slice from Deep Half]]
+
 </section>
 
 

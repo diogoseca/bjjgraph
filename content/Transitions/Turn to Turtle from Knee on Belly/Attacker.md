@@ -186,6 +186,8 @@ As the bottom player under Knee on Belly, executing the Turn to Turtle requires 
 
 **From Position**: [[Positions/Knee on Belly]] (Bottom)
 
+**Other side**: [[Transitions/Turn to Turtle from Knee on Belly/Defender|Turn to Turtle from Knee on Belly as the defender]] · **Both sides**: [[Transitions/Turn to Turtle from Knee on Belly|Turn to Turtle from Knee on Belly]]
+
 </section>
 
 

@@ -160,6 +160,8 @@ The defender against the armbar setup from double sleeve guard is the top player
 
 **Opponent's Starting Position**: [[Positions/Double Sleeve Guard]] (Bottom)
 
+**Other side**: [[Transitions/Armbar Setup from Double Sleeve/Attacker|Armbar Setup from Double Sleeve as the attacker]] · **Both sides**: [[Transitions/Armbar Setup from Double Sleeve|Armbar Setup from Double Sleeve]]
+
 </section>
 
 

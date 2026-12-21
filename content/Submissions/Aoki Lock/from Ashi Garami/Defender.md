@@ -212,6 +212,8 @@ If the exchange remains seated after the rotated foot is released, keep an elbow
 **Opponent's Starting Position**: [[Positions/Ashi Garami]] (Bottom)
 
 
+**Other side**: [[Submissions/Aoki Lock/from Ashi Garami/Attacker|Aoki Lock from Ashi Garami as the attacker]] · **Both sides**: [[Submissions/Aoki Lock/from Ashi Garami|Aoki Lock from Ashi Garami]]
+
 </section>
 
 

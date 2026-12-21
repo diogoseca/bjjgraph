@@ -162,6 +162,8 @@ The most critical defensive window is the moment between your opponent establish
 
 **Opponent's Starting Position**: [[Positions/Seated Guard]] (Bottom)
 
+**Other side**: [[Transitions/Ankle Pick Sweep/Attacker|Ankle Pick Sweep as the attacker]] · **Both sides**: [[Transitions/Ankle Pick Sweep|Ankle Pick Sweep]]
+
 </section>
 
 

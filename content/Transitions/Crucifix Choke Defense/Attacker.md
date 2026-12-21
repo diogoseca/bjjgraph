@@ -186,6 +186,8 @@ As the bottom player caught in crucifix, your role as the attacker of the Crucif
 
 **From Position**: [[Positions/Crucifix]] (Bottom)
 
+**Other side**: [[Transitions/Crucifix Choke Defense/Defender|Crucifix Choke Defense as the defender]] · **Both sides**: [[Transitions/Crucifix Choke Defense|Crucifix Choke Defense]]
+
 </section>
 
 

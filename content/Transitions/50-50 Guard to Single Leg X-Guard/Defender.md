@@ -162,6 +162,8 @@ The defender's strategic framework centers on a simple principle: the transition
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] (Bottom)
 
+**Other side**: [[Transitions/50-50 Guard to Single Leg X-Guard/Attacker|50-50 Guard to Single Leg X-Guard as the attacker]] · **Both sides**: [[Transitions/50-50 Guard to Single Leg X-Guard|50-50 Guard to Single Leg X-Guard]]
+
 </section>
 
 

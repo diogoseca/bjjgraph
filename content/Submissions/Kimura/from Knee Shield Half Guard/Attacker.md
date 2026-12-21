@@ -232,6 +232,8 @@ Attacking the Kimura from Knee Shield Half Guard requires patience in grip estab
 **From Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Kimura/from Knee Shield Half Guard/Defender|Kimura from Knee Shield Half Guard as the defender]] · **Both sides**: [[Submissions/Kimura/from Knee Shield Half Guard|Kimura from Knee Shield Half Guard]]
+
 </section>
 
 

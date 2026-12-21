@@ -180,6 +180,8 @@ Work on opening the leg enclosure before withdrawing the shoulder and elbow toge
 
 The defining feature is both shoulders and arms enclosed by the legs. An anaconda instead uses an arm loop around the neck and one arm from a front headlock; the two controls require different body configurations. Both arms may be trapped, so agree on verbal and foot taps. Never stack the neck, wrench a knee into the leg triangle, or test a captured elbow by pulling hard.
 
+**Other side**: [[Positions/Dead Orchard Control/Bottom|Dead Orchard Control from the bottom]] · **Both sides**: [[Positions/Dead Orchard Control|Dead Orchard Control]]
+
 </section>
 
 

@@ -186,6 +186,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **From Position**: [[Positions/Rubber Guard/Invisible Collar]] (Bottom)
 
+**Other side**: [[Transitions/Invisible Collar to Chill Dog/Defender|Invisible Collar to Chill Dog as the defender]] · **Both sides**: [[Transitions/Invisible Collar to Chill Dog|Invisible Collar to Chill Dog]]
+
 </section>
 
 

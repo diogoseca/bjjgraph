@@ -164,6 +164,8 @@ Your positional advantage as the back controller with body triangle is substanti
 
 **Opponent's Starting Position**: [[Positions/Back Control/Body Triangle]] (Bottom)
 
+**Other side**: [[Transitions/Rolling Back Take Reversal/Attacker|Rolling Back Take Reversal as the attacker]] · **Both sides**: [[Transitions/Rolling Back Take Reversal|Rolling Back Take Reversal]]
+
 </section>
 
 

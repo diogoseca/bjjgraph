@@ -181,6 +181,8 @@ As the defender against the Smash Pass from Knee Shield, your objective is to pr
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Top)
 
+**Other side**: [[Transitions/Smash Pass from Knee Shield/Attacker|Smash Pass from Knee Shield as the attacker]] · **Both sides**: [[Transitions/Smash Pass from Knee Shield|Smash Pass from Knee Shield]]
+
 </section>
 
 

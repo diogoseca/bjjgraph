@@ -186,6 +186,8 @@ When defense fails to prevent the submission entry, the defender must recognize 
 **Opponent's Starting Position**: [[Positions/Half Guard/Deep Half Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Electric Chair/from Deep Half Guard/Attacker|Electric Chair from Deep Half Guard as the attacker]] · **Both sides**: [[Submissions/Electric Chair/from Deep Half Guard|Electric Chair from Deep Half Guard]]
+
 </section>
 
 

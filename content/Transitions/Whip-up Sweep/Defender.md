@@ -183,6 +183,8 @@ The critical defensive window occurs during the opponent's transition from flat 
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Lockdown]] (Bottom)
 
+**Other side**: [[Transitions/Whip-up Sweep/Attacker|Whip-up Sweep as the attacker]] · **Both sides**: [[Transitions/Whip-up Sweep|Whip-up Sweep]]
+
 </section>
 
 

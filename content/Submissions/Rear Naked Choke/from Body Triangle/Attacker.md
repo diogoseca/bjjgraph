@@ -208,6 +208,8 @@ Attacking with the Rear Naked Choke from Body Triangle represents the convergenc
 **From Position**: [[Positions/Back Control/Body Triangle]] (Top)
 
 
+**Other side**: [[Submissions/Rear Naked Choke/from Body Triangle/Defender|Rear Naked Choke from Body Triangle as the defender]] · **Both sides**: [[Submissions/Rear Naked Choke/from Body Triangle|Rear Naked Choke from Body Triangle]]
+
 </section>
 
 

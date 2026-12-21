@@ -154,6 +154,8 @@ The defensive framework operates on three levels: prevention through active hook
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard]] (Top)
 
+**Other side**: [[Transitions/Butterfly Guard to Butterfly Half Guard/Attacker|Butterfly Guard to Butterfly Half Guard as the attacker]] · **Both sides**: [[Transitions/Butterfly Guard to Butterfly Half Guard|Butterfly Guard to Butterfly Half Guard]]
+
 </section>
 
 

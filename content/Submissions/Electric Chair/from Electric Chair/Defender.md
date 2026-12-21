@@ -190,6 +190,8 @@ Defending the Electric Chair requires early recognition and immediate defensive 
 **Opponent's Starting Position**: [[Positions/Half Guard/Electric Chair]] (Bottom)
 
 
+**Other side**: [[Submissions/Electric Chair/from Electric Chair/Attacker|Electric Chair from Electric Chair as the attacker]] · **Both sides**: [[Submissions/Electric Chair/from Electric Chair|Electric Chair from Electric Chair]]
+
 </section>
 
 

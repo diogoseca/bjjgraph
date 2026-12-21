@@ -173,6 +173,8 @@ As the defender in X-Guard bottom when the top player attempts the Step Over pas
 
 **Opponent's Starting Position**: [[Positions/X-Guard]] (Top)
 
+**Other side**: [[Transitions/Step Over from X-Guard/Attacker|Step Over from X-Guard as the attacker]] · **Both sides**: [[Transitions/Step Over from X-Guard|Step Over from X-Guard]]
+
 </section>
 
 

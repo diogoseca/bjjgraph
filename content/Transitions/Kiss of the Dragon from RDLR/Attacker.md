@@ -227,6 +227,8 @@ The Kiss of the Dragon from RDLR is executed by the bottom guard player who init
 
 **From Position**: [[Positions/De La Riva Guard/Reverse De La Riva Guard]] (Bottom)
 
+**Other side**: [[Transitions/Kiss of the Dragon from RDLR/Defender|Kiss of the Dragon from RDLR as the defender]] · **Both sides**: [[Transitions/Kiss of the Dragon from RDLR|Kiss of the Dragon from RDLR]]
+
 </section>
 
 

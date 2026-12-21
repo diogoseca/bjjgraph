@@ -213,6 +213,8 @@ As the attacker executing the Sweep from Double Unders, you are the bottom playe
 
 **From Position**: [[Positions/Double Unders]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Double Unders/Defender|Sweep from Double Unders as the defender]] · **Both sides**: [[Transitions/Sweep from Double Unders|Sweep from Double Unders]]
+
 </section>
 
 

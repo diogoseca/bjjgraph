@@ -186,6 +186,8 @@ As the attacker executing the Sweep from New York, your primary advantage is the
 
 **From Position**: [[Positions/Rubber Guard/New York]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from New York/Defender|Sweep from New York as the defender]] · **Both sides**: [[Transitions/Sweep from New York|Sweep from New York]]
+
 </section>
 
 

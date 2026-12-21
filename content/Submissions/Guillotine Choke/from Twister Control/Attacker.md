@@ -208,6 +208,8 @@ Attacking with the guillotine from Twister Control requires reading the opponent
 **From Position**: [[Positions/Twister Control]] (Top)
 
 
+**Other side**: [[Submissions/Guillotine Choke/from Twister Control/Defender|Guillotine Choke from Twister Control as the defender]] · **Both sides**: [[Submissions/Guillotine Choke/from Twister Control|Guillotine Choke from Twister Control]]
+
 </section>
 
 

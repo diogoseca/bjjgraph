@@ -213,6 +213,8 @@ As the attacker executing the Standing Switch, your objective is to convert a di
 
 **From Position**: [[Positions/Standing Rear Clinch]] (Bottom)
 
+**Other side**: [[Transitions/Standing Switch from Rear Clinch/Defender|Standing Switch from Rear Clinch as the defender]] · **Both sides**: [[Transitions/Standing Switch from Rear Clinch|Standing Switch from Rear Clinch]]
+
 </section>
 
 

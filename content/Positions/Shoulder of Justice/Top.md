@@ -190,6 +190,8 @@ The Shoulder of Justice Top position represents the offensive perspective of thi
 
 The Shoulder of Justice Top is characterized by driving your shoulder blade deep into the opponent's jaw at an angle toward their far shoulder, creating a pressure vector that travels through their cervical spine and limits head mobility. Your chest remains heavy and perpendicular to their torso while your hips stay low and connected to their near hip, preventing shrimping movements. This position creates a powerful psychological effect where opponents must choose between enduring the relentless pressure or making defensive movements that expose them to kimuras, americanas, arm triangles, and position advancements to mount or north-south. The effectiveness of this position lies in its ability to simultaneously attack comfort and technical position, forcing opponents into defensive reactions that create offensive opportunities for the top player.
 
+**Other side**: [[Positions/Shoulder of Justice/Bottom|Shoulder of Justice from the bottom]] · **Both sides**: [[Positions/Shoulder of Justice|Shoulder of Justice]]
+
 </section>
 
 
@@ -267,13 +269,13 @@ The Shoulder of Justice Top is characterized by driving your shoulder blade deep
 <p class="section-subtitle">What should you do from Shoulder of Justice (Top)?</p>
 
 **If opponent attempts to create frames or push away with near-side arm to relieve pressure:**
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 72%)
-- Execute **[[Submissions/Americana/Attacker|Americana]]** → [[Positions/Armbar Control]] (Probability: 67%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 72%)
+- Execute **[[Submissions/Americana|Americana]]** → [[Positions/Armbar Control]] (Probability: 67%)
 
 
 **If opponent shrimps away or attempts to recover guard by creating distance:**
 - Execute **[[Transitions/Side Control to Mount/Attacker|Side Control to Mount]]** → [[Positions/Mount]] (Probability: 77%)
-- Execute **[[Positions/Knee on Belly/Attacker|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 70%)
+- Execute **[[Positions/Knee on Belly|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 70%)
 
 
 **If opponent turns toward you to escape shoulder pressure or go to turtle:**
@@ -281,13 +283,13 @@ The Shoulder of Justice Top is characterized by driving your shoulder blade deep
 
 
 **If opponent brings far arm across to defend face from shoulder pressure:**
-- Execute **[[Submissions/Arm Triangle/Attacker|Arm Triangle]]** → [[Positions/Armbar Control]] (Probability: 65%)
-- Execute **[[Submissions/North-South Choke/Attacker|North-South Choke]]** → [[Positions/North-South]] (Probability: 58%)
+- Execute **[[Submissions/Arm Triangle|Arm Triangle]]** → [[Positions/Armbar Control]] (Probability: 65%)
+- Execute **[[Submissions/North-South Choke|North-South Choke]]** → [[Positions/North-South]] (Probability: 58%)
 
 
 **If opponent flattens out completely and stops resisting to conserve energy:**
 - Execute **[[Transitions/Side Control to Mount/Attacker|Side Control to Mount]]** → [[Positions/Mount]] (Probability: 80%)
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 68%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 68%)
 
 
 

@@ -152,6 +152,8 @@ As the top player defending against the Push Knee and Reguard escape, your objec
 
 **Opponent's Starting Position**: [[Positions/Knee on Belly]] (Bottom)
 
+**Other side**: [[Transitions/Push Knee and Reguard from Knee on Belly/Attacker|Push Knee and Reguard from Knee on Belly as the attacker]] · **Both sides**: [[Transitions/Push Knee and Reguard from Knee on Belly|Push Knee and Reguard from Knee on Belly]]
+
 </section>
 
 

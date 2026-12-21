@@ -213,6 +213,8 @@ As the attacker executing the Deep Half Entry, you are the bottom player trapped
 
 **From Position**: [[Positions/Half Guard/Flattened Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Deep Half Entry from Flattened/Defender|Deep Half Entry from Flattened as the defender]] · **Both sides**: [[Transitions/Deep Half Entry from Flattened|Deep Half Entry from Flattened]]
+
 </section>
 
 

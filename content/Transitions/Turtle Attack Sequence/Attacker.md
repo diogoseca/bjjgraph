@@ -207,6 +207,8 @@ As the top player attacking turtle, your objective is converting positional adva
 
 **From Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Turtle Attack Sequence/Defender|Turtle Attack Sequence as the defender]] · **Both sides**: [[Transitions/Turtle Attack Sequence|Turtle Attack Sequence]]
+
 </section>
 
 

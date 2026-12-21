@@ -162,6 +162,8 @@ Your primary tools are squeeze pressure modulation, upper body attack timing, an
 
 **Opponent's Starting Position**: [[Positions/Back Control/Body Triangle]] (Bottom)
 
+**Other side**: [[Transitions/Hip Escape to Turtle/Attacker|Hip Escape to Turtle as the attacker]] · **Both sides**: [[Transitions/Hip Escape to Turtle|Hip Escape to Turtle]]
+
 </section>
 
 

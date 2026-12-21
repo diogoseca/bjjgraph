@@ -186,6 +186,8 @@ Defending the arm-in guillotine from front headlock is one of the most urgent de
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
 
 
+**Other side**: [[Submissions/Arm in Guillotine/from Front Headlock/Attacker|Arm in Guillotine from Front Headlock as the attacker]] · **Both sides**: [[Submissions/Arm in Guillotine/from Front Headlock|Arm in Guillotine from Front Headlock]]
+
 </section>
 
 

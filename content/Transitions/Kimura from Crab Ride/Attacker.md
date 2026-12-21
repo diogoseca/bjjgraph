@@ -186,6 +186,8 @@ From the attacker's perspective, the Kimura from Crab Ride is a calculated explo
 
 **From Position**: [[Positions/Crab Ride]] (Top)
 
+**Other side**: [[Transitions/Kimura from Crab Ride/Defender|Kimura from Crab Ride as the defender]] · **Both sides**: [[Transitions/Kimura from Crab Ride|Kimura from Crab Ride]]
+
 </section>
 
 

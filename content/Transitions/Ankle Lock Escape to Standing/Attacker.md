@@ -192,6 +192,8 @@ Executing the ankle lock escape to standing requires systematic coordination of 
 
 **From Position**: [[Positions/Straight Ankle Lock Control]] (Bottom)
 
+**Other side**: [[Transitions/Ankle Lock Escape to Standing/Defender|Ankle Lock Escape to Standing as the defender]] · **Both sides**: [[Transitions/Ankle Lock Escape to Standing|Ankle Lock Escape to Standing]]
+
 </section>
 
 

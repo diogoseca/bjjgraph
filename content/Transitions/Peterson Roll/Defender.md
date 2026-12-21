@@ -191,6 +191,8 @@ Defending the Peterson Roll requires the turtle top player to recognize the earl
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Bottom)
 
+**Other side**: [[Transitions/Peterson Roll/Attacker|Peterson Roll as the attacker]] · **Both sides**: [[Transitions/Peterson Roll|Peterson Roll]]
+
 </section>
 
 

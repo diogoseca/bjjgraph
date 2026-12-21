@@ -186,6 +186,8 @@ As the attacker executing this recovery, you are the bottom player in a compromi
 
 **From Position**: [[Positions/Quarter Guard]] (Bottom)
 
+**Other side**: [[Transitions/Knee Shield from Quarter Guard/Defender|Knee Shield from Quarter Guard as the defender]] · **Both sides**: [[Transitions/Knee Shield from Quarter Guard|Knee Shield from Quarter Guard]]
+
 </section>
 
 

@@ -190,6 +190,8 @@ Strategically, high mount serves as the final checkpoint before submission or ad
 
 From a biomechanical perspective, High Mount achieves dominance by positioning the top player's center of mass directly over the opponent's upper chest and sternum, compressing the torso and restricting breathing. This weight distribution, combined with high knee placement near the armpits, eliminates the angle required for effective bridging while maintaining mobility for transitions. The position exemplifies the principle of maximum efficiency with minimum effort, using body positioning rather than muscular strength to achieve control.
 
+**Other side**: [[Positions/Mount/High Mount/Bottom|High Mount from the bottom]] · **Both sides**: [[Positions/Mount/High Mount|High Mount]]
+
 </section>
 
 
@@ -268,12 +270,12 @@ From a biomechanical perspective, High Mount achieves dominance by positioning t
 
 **If opponent keeps arms extended for frames or defensive postures with straight arms:**
 - Execute **[[Transitions/Mount to Armbar/Attacker|Mount to Armbar]]** → [[Positions/Armbar Control]] (Probability: 75%)
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 60%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 60%)
 
 
 **If opponent tucks elbows tight to body and protects neck defensively with bent arms:**
-- Execute **[[Submissions/Cross Collar Choke/Attacker|Cross Collar Choke]]** → [[game-over]] (Probability: 65%)
-- Execute **[[Submissions/Americana/Attacker|Americana]]** → [[game-over]] (Probability: 55%)
+- Execute **[[Submissions/Cross Collar Choke|Cross Collar Choke]]** → [[game-over]] (Probability: 65%)
+- Execute **[[Submissions/Americana|Americana]]** → [[game-over]] (Probability: 55%)
 
 
 **If opponent attempts to bridge or turn to side for escape with explosive movement:**
@@ -287,8 +289,8 @@ From a biomechanical perspective, High Mount achieves dominance by positioning t
 
 
 **If opponent exposes neck while defending arms or attempting to protect upper body:**
-- Execute **[[Submissions/Cross Collar Choke/Attacker|Cross Collar Choke]]** → [[game-over]] (Probability: 70%)
-- Execute **[[Positions/Mount/Mounted Triangle/Attacker|Mounted Triangle]]** → [[Positions/Mount/Mounted Triangle]] (Probability: 65%)
+- Execute **[[Submissions/Cross Collar Choke|Cross Collar Choke]]** → [[game-over]] (Probability: 70%)
+- Execute **[[Positions/Mount/Mounted Triangle|Mounted Triangle]]** → [[Positions/Mount/Mounted Triangle]] (Probability: 65%)
 
 
 

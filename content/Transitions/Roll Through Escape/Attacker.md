@@ -184,6 +184,8 @@ Strategically, this escape requires precise timing and commitment. Attempting it
 
 **From Position**: [[Positions/Twister Control]] (Bottom)
 
+**Other side**: [[Transitions/Roll Through Escape/Defender|Roll Through Escape as the defender]] · **Both sides**: [[Transitions/Roll Through Escape|Roll Through Escape]]
+
 </section>
 
 

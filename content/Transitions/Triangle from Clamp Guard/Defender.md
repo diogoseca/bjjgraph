@@ -152,6 +152,8 @@ Defending the Triangle from Clamp Guard requires understanding that your arm is 
 
 **Opponent's Starting Position**: [[Positions/Clamp Guard]] (Bottom)
 
+**Other side**: [[Transitions/Triangle from Clamp Guard/Attacker|Triangle from Clamp Guard as the attacker]] · **Both sides**: [[Transitions/Triangle from Clamp Guard|Triangle from Clamp Guard]]
+
 </section>
 
 

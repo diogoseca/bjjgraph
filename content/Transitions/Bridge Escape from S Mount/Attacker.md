@@ -207,6 +207,8 @@ Executing the bridge escape from S Mount requires precise coordination of arm pr
 
 **From Position**: [[Positions/Mount/S Mount]] (Bottom)
 
+**Other side**: [[Transitions/Bridge Escape from S Mount/Defender|Bridge Escape from S Mount as the defender]] · **Both sides**: [[Transitions/Bridge Escape from S Mount|Bridge Escape from S Mount]]
+
 </section>
 
 

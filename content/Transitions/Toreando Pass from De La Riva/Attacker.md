@@ -217,6 +217,8 @@ The attacker in the Toreando Pass from De La Riva must execute a precise three-p
 
 **From Position**: [[Positions/De La Riva Guard]] (Top)
 
+**Other side**: [[Transitions/Toreando Pass from De La Riva/Defender|Toreando Pass from De La Riva as the defender]] · **Both sides**: [[Transitions/Toreando Pass from De La Riva|Toreando Pass from De La Riva]]
+
 </section>
 
 

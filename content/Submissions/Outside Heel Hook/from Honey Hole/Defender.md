@@ -182,6 +182,8 @@ Defending the outside heel hook from Honey Hole requires recognizing the grip tr
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Honey Hole]] (Top)
 
 
+**Other side**: [[Submissions/Outside Heel Hook/from Honey Hole/Attacker|Outside Heel Hook from Honey Hole as the attacker]] · **Both sides**: [[Submissions/Outside Heel Hook/from Honey Hole|Outside Heel Hook from Honey Hole]]
+
 </section>
 
 

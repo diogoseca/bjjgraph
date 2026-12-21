@@ -198,6 +198,8 @@ The strategic value of Seated Guard lies in its versatility and ease of entry/ex
 
 Seated Guard works best when opponent is standing or on knees with distance, but becomes vulnerable if opponent gets chest-to-chest pressure or establishes strong control grips. The position requires active movement and timing - staying static allows opponent to pass. Most effective for practitioners comfortable with wrestling-style attacks and technical standups.
 
+**Other side**: [[Positions/Seated Guard/Top|Seated Guard from the top]] · **Both sides**: [[Positions/Seated Guard|Seated Guard]]
+
 </section>
 
 
@@ -300,8 +302,8 @@ Seated Guard works best when opponent is standing or on knees with distance, but
 
 **If opponent establishes chest-to-chest pressure:**
 - Execute **[[Transitions/Shrimp Escape/Attacker|Shrimp Escape]]** → [[Positions/Half Guard]] (Probability: 55%)
-- Execute **[[Principles/Hip Escape Mechanics/Attacker|Hip Escape]]** → [[Positions/Half Guard]] (Probability: 50%)
-- Execute **[[Frame and Shrimp/Attacker|Frame and Shrimp]]** → [[Positions/Butterfly Guard]] (Probability: 45%)
+- Execute **[[Principles/Hip Escape Mechanics|Hip Escape]]** → [[Positions/Half Guard]] (Probability: 50%)
+- Execute **Frame and Shrimp** → [[Positions/Butterfly Guard]] (Probability: 45%)
 
 
 

@@ -232,6 +232,8 @@ Attacking the heel hook from Inside Sankaku demands systematic positional develo
 **From Position**: [[Positions/Inside Sankaku]] (Top)
 
 
+**Other side**: [[Submissions/Heel Hook/from Inside Sankaku/Defender|Heel Hook from Inside Sankaku as the defender]] · **Both sides**: [[Submissions/Heel Hook/from Inside Sankaku|Heel Hook from Inside Sankaku]]
+
 </section>
 
 

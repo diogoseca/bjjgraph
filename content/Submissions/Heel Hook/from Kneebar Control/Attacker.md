@@ -228,6 +228,8 @@ Attacking the heel hook from kneebar control requires reading your opponent's de
 **From Position**: [[Positions/Kneebar Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Heel Hook/from Kneebar Control/Defender|Heel Hook from Kneebar Control as the defender]] · **Both sides**: [[Submissions/Heel Hook/from Kneebar Control|Heel Hook from Kneebar Control]]
+
 </section>
 
 

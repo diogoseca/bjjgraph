@@ -213,6 +213,8 @@ The technique creates a fundamental dilemma for the turtled opponent: defending 
 
 **From Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Clock Choke/Defender|Clock Choke as the defender]] · **Both sides**: [[Transitions/Clock Choke|Clock Choke]]
+
 </section>
 
 

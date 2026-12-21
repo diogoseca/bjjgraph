@@ -212,6 +212,8 @@ Defending the Arm Triangle from Kesa Gatame requires recognizing the critical tr
 **Opponent's Starting Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/Arm Triangle/from Kesa Gatame/Attacker|Arm Triangle from Kesa Gatame as the attacker]] · **Both sides**: [[Submissions/Arm Triangle/from Kesa Gatame|Arm Triangle from Kesa Gatame]]
+
 </section>
 
 

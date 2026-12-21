@@ -184,6 +184,8 @@ Defending the Bow and Arrow Choke from Harness requires early recognition and im
 **Opponent's Starting Position**: [[Positions/Harness]] (Top)
 
 
+**Other side**: [[Submissions/Bow and Arrow Choke/from Harness/Attacker|Bow and Arrow Choke from Harness as the attacker]] · **Both sides**: [[Submissions/Bow and Arrow Choke/from Harness|Bow and Arrow Choke from Harness]]
+
 </section>
 
 

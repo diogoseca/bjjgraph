@@ -181,6 +181,8 @@ Defending the knee slice from knee shield requires early recognition and proacti
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Slice from Knee Shield/Attacker|Knee Slice from Knee Shield as the attacker]] · **Both sides**: [[Transitions/Knee Slice from Knee Shield|Knee Slice from Knee Shield]]
+
 </section>
 
 

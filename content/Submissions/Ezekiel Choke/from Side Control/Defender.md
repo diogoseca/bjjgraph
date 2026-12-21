@@ -176,6 +176,8 @@ Defending the Ezekiel Choke from side control bottom requires recognizing that t
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Ezekiel Choke/from Side Control/Attacker|Ezekiel Choke from Side Control as the attacker]] · **Both sides**: [[Submissions/Ezekiel Choke/from Side Control|Ezekiel Choke from Side Control]]
+
 </section>
 
 

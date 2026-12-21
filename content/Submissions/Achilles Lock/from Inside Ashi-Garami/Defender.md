@@ -182,6 +182,8 @@ Your defence lives entirely before the blade is seated. Once the forearm is on t
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
 
 
+**Other side**: [[Submissions/Achilles Lock/from Inside Ashi-Garami/Attacker|Achilles Lock from Inside Ashi-Garami as the attacker]] · **Both sides**: [[Submissions/Achilles Lock/from Inside Ashi-Garami|Achilles Lock from Inside Ashi-Garami]]
+
 </section>
 
 

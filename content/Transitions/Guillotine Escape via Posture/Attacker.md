@@ -192,6 +192,8 @@ As the person caught in a bottom guillotine, your primary objective is systemati
 
 **From Position**: [[Positions/Guillotine Control]] (Bottom)
 
+**Other side**: [[Transitions/Guillotine Escape via Posture/Defender|Guillotine Escape via Posture as the defender]] · **Both sides**: [[Transitions/Guillotine Escape via Posture|Guillotine Escape via Posture]]
+
 </section>
 
 

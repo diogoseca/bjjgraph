@@ -207,6 +207,8 @@ The Back Step is a fundamental leg entanglement escape and guard pass that creat
 
 **From Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Back Step/Defender|Back Step as the defender]] · **Both sides**: [[Transitions/Back Step|Back Step]]
+
 </section>
 
 

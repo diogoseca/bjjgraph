@@ -218,6 +218,8 @@ Attacking with the cross collar choke from 3-4 mount requires systematic grip in
 **From Position**: [[Positions/Mount/3-4 Mount]] (Top)
 
 
+**Other side**: [[Submissions/Cross Collar Choke/from 3-4 Mount/Defender|Cross Collar Choke from 3-4 Mount as the defender]] · **Both sides**: [[Submissions/Cross Collar Choke/from 3-4 Mount|Cross Collar Choke from 3-4 Mount]]
+
 </section>
 
 

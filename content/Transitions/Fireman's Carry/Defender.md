@@ -185,6 +185,8 @@ Defending the Fireman's Carry requires understanding the technique's sequential 
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Top)
 
+**Other side**: [[Transitions/Fireman's Carry/Attacker|Fireman's Carry as the attacker]] · **Both sides**: [[Transitions/Fireman's Carry|Fireman's Carry]]
+
 </section>
 
 

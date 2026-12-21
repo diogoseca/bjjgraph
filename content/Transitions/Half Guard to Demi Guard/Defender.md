@@ -138,6 +138,8 @@ You are the top player facing a bottom player who is changing guards. Recognize 
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Half Guard to Demi Guard/Attacker|Half Guard to Demi Guard as the attacker]] · **Both sides**: [[Transitions/Half Guard to Demi Guard|Half Guard to Demi Guard]]
+
 </section>
 
 

@@ -194,6 +194,8 @@ De La Riva Guard Bottom has become fundamental to competitive BJJ, particularly 
 
 The guard's strategic depth lies in the dilemma structure it creates. When the top player resists being pulled forward, the bottom player transitions underneath to X-Guard or Single Leg X. When they drive forward with pressure, berimbolo and kiss of the dragon entries become available. When they attempt to strip grips, basic sweeps catch them during the transition. This layered threat matrix is what separates intermediate DLR players from advanced ones - the ability to read reactions and flow between attack chains without resetting to neutral.
 
+**Other side**: [[Positions/De La Riva Guard/Top|De La Riva Guard from the top]] · **Both sides**: [[Positions/De La Riva Guard|De La Riva Guard]]
+
 </section>
 
 

@@ -184,6 +184,8 @@ Defending the Kimura from Kimura Trap requires early recognition that the attack
 **Opponent's Starting Position**: [[Positions/Kimura Trap]] (Bottom)
 
 
+**Other side**: [[Submissions/Kimura/from Kimura Trap/Attacker|Kimura from Kimura Trap as the attacker]] · **Both sides**: [[Submissions/Kimura/from Kimura Trap|Kimura from Kimura Trap]]
+
 </section>
 
 

@@ -202,6 +202,8 @@ Attacking the Darce Choke from Twister Side Control leverages existing positiona
 **From Position**: [[Positions/Twister Control/Twister Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Darce Choke/from Twister Side Control/Defender|Darce Choke from Twister Side Control as the defender]] · **Both sides**: [[Submissions/Darce Choke/from Twister Side Control|Darce Choke from Twister Side Control]]
+
 </section>
 
 

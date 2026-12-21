@@ -213,6 +213,8 @@ As the bottom player in back control, executing the hip scoot escape requires sy
 
 **From Position**: [[Positions/Back Control]] (Bottom)
 
+**Other side**: [[Transitions/Scoot Hips to Guard from Back/Defender|Scoot Hips to Guard from Back as the defender]] · **Both sides**: [[Transitions/Scoot Hips to Guard from Back|Scoot Hips to Guard from Back]]
+
 </section>
 
 

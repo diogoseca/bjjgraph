@@ -160,6 +160,8 @@ Defending the Piranha Guard Sweep requires understanding the unique mechanical t
 
 **Opponent's Starting Position**: [[Positions/Piranha Guard]] (Bottom)
 
+**Other side**: [[Transitions/Piranha Guard Sweep/Attacker|Piranha Guard Sweep as the attacker]] · **Both sides**: [[Transitions/Piranha Guard Sweep|Piranha Guard Sweep]]
+
 </section>
 
 

@@ -222,6 +222,8 @@ Executing the toe hold from Ashi Garami top position requires recognizing the na
 **From Position**: [[Positions/Ashi Garami]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from Ashi Garami/Defender|Toe Hold from Ashi Garami as the defender]] · **Both sides**: [[Submissions/Toe Hold/from Ashi Garami|Toe Hold from Ashi Garami]]
+
 </section>
 
 

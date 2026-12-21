@@ -186,6 +186,8 @@ As the attacker executing the Transition to Z-Guard, your objective is to upgrad
 
 **From Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Knee Shield Half Guard to Z-Guard/Defender|Knee Shield Half Guard to Z-Guard as the defender]] · **Both sides**: [[Transitions/Knee Shield Half Guard to Z-Guard|Knee Shield Half Guard to Z-Guard]]
+
 </section>
 
 

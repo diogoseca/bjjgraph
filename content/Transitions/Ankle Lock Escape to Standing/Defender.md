@@ -152,6 +152,8 @@ From the perspective of the ankle lock attacker, preventing the escape to standi
 
 **Opponent's Starting Position**: [[Positions/Straight Ankle Lock Control]] (Bottom)
 
+**Other side**: [[Transitions/Ankle Lock Escape to Standing/Attacker|Ankle Lock Escape to Standing as the attacker]] · **Both sides**: [[Transitions/Ankle Lock Escape to Standing|Ankle Lock Escape to Standing]]
+
 </section>
 
 

@@ -184,6 +184,8 @@ Strategically, the Lapel Elevator Sweep fits into the broader lapel guard attack
 
 **From Position**: [[Positions/Lapel Guard]] (Bottom)
 
+**Other side**: [[Transitions/Lapel Elevator Sweep/Defender|Lapel Elevator Sweep as the defender]] · **Both sides**: [[Transitions/Lapel Elevator Sweep|Lapel Elevator Sweep]]
+
 </section>
 
 

@@ -201,6 +201,8 @@ The entry must be drilled as a controlled positional sequence before any submiss
 
 **From Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Single Leg X-Guard to Inside Sankaku/Defender|Single Leg X-Guard to Inside Sankaku as the defender]] · **Both sides**: [[Transitions/Single Leg X-Guard to Inside Sankaku|Single Leg X-Guard to Inside Sankaku]]
+
 </section>
 
 

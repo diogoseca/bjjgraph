@@ -164,6 +164,8 @@ The defender must balance between maintaining the lapel wrap tension that provid
 
 **Opponent's Starting Position**: [[Positions/Ringworm Guard]] (Top)
 
+**Other side**: [[Transitions/Smash Pass Counter/Attacker|Smash Pass Counter as the attacker]] · **Both sides**: [[Transitions/Smash Pass Counter|Smash Pass Counter]]
+
 </section>
 
 

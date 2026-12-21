@@ -154,6 +154,8 @@ The most effective defensive strategy combines active maintenance of leg entangl
 
 **Opponent's Starting Position**: [[Positions/Twister Control/Twister Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Escape Twister Side Control/Attacker|Escape Twister Side Control as the attacker]] · **Both sides**: [[Transitions/Escape Twister Side Control|Escape Twister Side Control]]
+
 </section>
 
 

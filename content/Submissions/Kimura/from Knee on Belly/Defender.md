@@ -174,6 +174,8 @@ Defending the Kimura from Knee on Belly requires addressing two simultaneous thr
 **Opponent's Starting Position**: [[Positions/Knee on Belly]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Knee on Belly/Attacker|Kimura from Knee on Belly as the attacker]] · **Both sides**: [[Submissions/Kimura/from Knee on Belly|Kimura from Knee on Belly]]
+
 </section>
 
 

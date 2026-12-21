@@ -152,6 +152,8 @@ Defending the bridge escape from 3-4 mount top requires understanding the specif
 
 **Opponent's Starting Position**: [[Positions/Mount/3-4 Mount]] (Bottom)
 
+**Other side**: [[Transitions/Bridge Escape from 3-4 Mount/Attacker|Bridge Escape from 3-4 Mount as the attacker]] · **Both sides**: [[Transitions/Bridge Escape from 3-4 Mount|Bridge Escape from 3-4 Mount]]
+
 </section>
 
 

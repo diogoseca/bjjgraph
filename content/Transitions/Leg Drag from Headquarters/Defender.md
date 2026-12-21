@@ -183,6 +183,8 @@ The biomechanics of defense center on maintaining knee retraction strength, hip 
 
 **Opponent's Starting Position**: [[Positions/Headquarters Position]] (Top)
 
+**Other side**: [[Transitions/Leg Drag from Headquarters/Attacker|Leg Drag from Headquarters as the attacker]] · **Both sides**: [[Transitions/Leg Drag from Headquarters|Leg Drag from Headquarters]]
+
 </section>
 
 

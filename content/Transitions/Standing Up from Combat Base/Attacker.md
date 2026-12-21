@@ -186,6 +186,8 @@ As the attacker executing the stand-up from combat base, your objective is to tr
 
 **From Position**: [[Positions/Combat Base]] (Top)
 
+**Other side**: [[Transitions/Standing Up from Combat Base/Defender|Standing Up from Combat Base as the defender]] · **Both sides**: [[Transitions/Standing Up from Combat Base|Standing Up from Combat Base]]
+
 </section>
 
 

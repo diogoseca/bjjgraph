@@ -221,6 +221,8 @@ The Flower Sweep is a fundamental closed guard sweep that exploits the opponent'
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Flower Sweep/Defender|Flower Sweep as the defender]] · **Both sides**: [[Transitions/Flower Sweep|Flower Sweep]]
+
 </section>
 
 

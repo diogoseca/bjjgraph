@@ -194,6 +194,8 @@ description: "Master feet on hips guard top position in BJJ. Complete passing st
 
 Feet on Hips Guard Top is the passing perspective when facing an opponent who has established feet on your hips as defensive frames. This common open guard scenario requires systematic breakdown of the bottom player's leg frames through grip control, pressure application, and strategic positioning. Success demands understanding how to neutralize the pushing power of the legs while maintaining forward pressure and creating passing opportunities. The position requires patience and technical precision—rushing into passes often results in the bottom player re-establishing guard or executing sweeps. Effective top players focus on controlling the knees, breaking the frames methodically, and transitioning to more advantageous passing positions. Your primary objectives are establishing dominant grips (particularly pants grips at the knees), applying constant forward pressure to prevent guard recovery, and timing your passing attacks to coincide with the bottom player's frame adjustments. The position demands balance between aggression and control—too passive allows the bottom player to threaten attacks, too aggressive creates sweep opportunities.
 
+**Other side**: [[Positions/Feet on Hips Guard/Bottom|Feet on Hips Guard from the bottom]] · **Both sides**: [[Positions/Feet on Hips Guard|Feet on Hips Guard]]
+
 </section>
 
 
@@ -276,8 +278,8 @@ Feet on Hips Guard Top is the passing perspective when facing an opponent who ha
 <p class="section-subtitle">What should you do from Feet on Hips Guard (Top)?</p>
 
 **If bottom player has both feet on hips with strong frames and no sleeve grips established:**
-- Execute **[[Grip pants at knees/Attacker|Grip pants at knees]]** → [[Positions/Combat Base]] (Probability: 60%)
-- Execute **[[Stand up to create pressure/Attacker|Stand up to create pressure]]** → [[Positions/Standing Position]] (Probability: 70%)
+- Execute **Grip pants at knees** → [[Positions/Combat Base]] (Probability: 60%)
+- Execute **Stand up to create pressure** → [[Positions/Standing Position]] (Probability: 70%)
 
 
 **If bottom player tries to establish sleeve grips for spider guard or collar control:**
@@ -287,17 +289,17 @@ Feet on Hips Guard Top is the passing perspective when facing an opponent who ha
 
 **If bottom player begins to shoot triangle or omoplata with hips inverting:**
 - Execute **[[Transitions/Stack Pass/Attacker|Stack Pass]]** → [[Positions/Side Control]] (Probability: 60%)
-- Execute **[[Posture up and circle away/Attacker|Posture up and circle away]]** → [[Positions/Combat Base]] (Probability: 70%)
+- Execute **Posture up and circle away** → [[Positions/Combat Base]] (Probability: 70%)
 
 
 **If bottom player creates excessive distance with frames or retracts legs:**
 - Execute **[[Transitions/Long Step Pass/Attacker|Long Step Pass]]** → [[Positions/Side Control]] (Probability: 50%)
-- Execute **[[Step around to leg drag/Attacker|Step around to leg drag]]** → [[Positions/Leg Drag Control]] (Probability: 55%)
+- Execute **Step around to leg drag** → [[Positions/Leg Drag Control]] (Probability: 55%)
 
 
 **If bottom player attempts to establish De La Riva or lasso hooks during frame breaking:**
 - Execute **[[Transitions/Smash Pass/Attacker|Smash Pass]]** → [[Positions/Side Control]] (Probability: 55%)
-- Execute **[[Clear hooks and knee cut/Attacker|Clear hooks and knee cut]]** → [[Positions/Side Control]] (Probability: 60%)
+- Execute **Clear hooks and knee cut** → [[Positions/Side Control]] (Probability: 60%)
 
 
 

@@ -152,6 +152,8 @@ Defending the Toss Pass from Double Unders requires the bottom player to recogni
 
 **Opponent's Starting Position**: [[Positions/Double Unders]] (Top)
 
+**Other side**: [[Transitions/Toss Pass from Double Unders/Attacker|Toss Pass from Double Unders as the attacker]] · **Both sides**: [[Transitions/Toss Pass from Double Unders|Toss Pass from Double Unders]]
+
 </section>
 
 

@@ -154,6 +154,8 @@ Defensive success requires active management of three variables: your base width
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Z-Lock Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Z-Lock Half Guard/Attacker|Sweep from Z-Lock Half Guard as the attacker]] · **Both sides**: [[Transitions/Sweep from Z-Lock Half Guard|Sweep from Z-Lock Half Guard]]
+
 </section>
 
 

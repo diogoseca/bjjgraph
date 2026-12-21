@@ -162,6 +162,8 @@ The critical defensive window occurs during the opponent's bridge itself. Your a
 
 **Opponent's Starting Position**: [[Positions/North-South]] (Bottom)
 
+**Other side**: [[Transitions/Explosive Bridge to Guard Recovery/Attacker|Explosive Bridge to Guard Recovery as the attacker]] · **Both sides**: [[Transitions/Explosive Bridge to Guard Recovery|Explosive Bridge to Guard Recovery]]
+
 </section>
 
 

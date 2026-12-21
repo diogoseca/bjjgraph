@@ -184,6 +184,8 @@ Strategically, this sweep is most effective when the opponent attempts to stand 
 
 **From Position**: [[Positions/Ringworm Guard]] (Bottom)
 
+**Other side**: [[Transitions/Ringworm Sweep to Back Control/Defender|Ringworm Sweep to Back Control as the defender]] · **Both sides**: [[Transitions/Ringworm Sweep to Back Control|Ringworm Sweep to Back Control]]
+
 </section>
 
 

@@ -160,6 +160,8 @@ As the defender playing inverted guard against a stack attempt, your primary obj
 
 **Opponent's Starting Position**: [[Positions/Inverted Guard]] (Top)
 
+**Other side**: [[Transitions/Stack from Inverted/Attacker|Stack from Inverted as the attacker]] · **Both sides**: [[Transitions/Stack from Inverted|Stack from Inverted]]
+
 </section>
 
 

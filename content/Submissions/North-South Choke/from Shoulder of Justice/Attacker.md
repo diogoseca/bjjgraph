@@ -228,6 +228,8 @@ Executing the North-South Choke from Shoulder of Justice requires precise timing
 **From Position**: [[Positions/Shoulder of Justice]] (Top)
 
 
+**Other side**: [[Submissions/North-South Choke/from Shoulder of Justice/Defender|North-South Choke from Shoulder of Justice as the defender]] · **Both sides**: [[Submissions/North-South Choke/from Shoulder of Justice|North-South Choke from Shoulder of Justice]]
+
 </section>
 
 

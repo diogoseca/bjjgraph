@@ -220,6 +220,8 @@ The key to high-percentage finishing from S Mount lies in maintaining continuous
 **From Position**: [[Positions/Mount/S Mount]] (Top)
 
 
+**Other side**: [[Submissions/Armbar/from S Mount/Defender|Armbar from S Mount as the defender]] · **Both sides**: [[Submissions/Armbar/from S Mount|Armbar from S Mount]]
+
 </section>
 
 

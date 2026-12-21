@@ -181,6 +181,8 @@ Defending the Spider Sweep requires the top player to recognize the setup early,
 
 **Opponent's Starting Position**: [[Positions/Spider Guard]] (Bottom)
 
+**Other side**: [[Transitions/Spider Sweep/Attacker|Spider Sweep as the attacker]] · **Both sides**: [[Transitions/Spider Sweep|Spider Sweep]]
+
 </section>
 
 

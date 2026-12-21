@@ -217,6 +217,8 @@ Executing the Double Sleeve Sweep requires mastery of the push-pull dynamic that
 
 **From Position**: [[Positions/Double Sleeve Guard]] (Bottom)
 
+**Other side**: [[Transitions/Double Sleeve Sweep/Defender|Double Sleeve Sweep as the defender]] · **Both sides**: [[Transitions/Double Sleeve Sweep|Double Sleeve Sweep]]
+
 </section>
 
 

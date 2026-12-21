@@ -207,6 +207,8 @@ As the attacker executing Jumping Guard, your objective is to explosively close 
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Jumping Guard/Defender|Jumping Guard as the defender]] · **Both sides**: [[Transitions/Jumping Guard|Jumping Guard]]
+
 </section>
 
 

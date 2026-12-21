@@ -207,6 +207,8 @@ As the attacker executing this guard recovery, your objective is to leverage the
 
 **From Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Knee Shield to Closed Guard/Defender|Knee Shield to Closed Guard as the defender]] · **Both sides**: [[Transitions/Knee Shield to Closed Guard|Knee Shield to Closed Guard]]
+
 </section>
 
 

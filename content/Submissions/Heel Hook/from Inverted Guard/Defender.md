@@ -176,6 +176,8 @@ Defending the heel hook from inverted guard demands early recognition and immedi
 **Opponent's Starting Position**: [[Positions/Inverted Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Heel Hook/from Inverted Guard/Attacker|Heel Hook from Inverted Guard as the attacker]] · **Both sides**: [[Submissions/Heel Hook/from Inverted Guard|Heel Hook from Inverted Guard]]
+
 </section>
 
 

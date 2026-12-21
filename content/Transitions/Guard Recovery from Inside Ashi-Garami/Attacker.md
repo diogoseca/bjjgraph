@@ -186,6 +186,8 @@ As the bottom player in a failing Inside Ashi-Garami, your primary challenge is 
 
 **From Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Guard Recovery from Inside Ashi-Garami/Defender|Guard Recovery from Inside Ashi-Garami as the defender]] · **Both sides**: [[Transitions/Guard Recovery from Inside Ashi-Garami|Guard Recovery from Inside Ashi-Garami]]
+
 </section>
 
 

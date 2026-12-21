@@ -186,6 +186,8 @@ Executing the Technical Mount to S Mount transition requires converting your dia
 
 **From Position**: [[Positions/Mount/Technical Mount]] (Top)
 
+**Other side**: [[Transitions/Technical Mount to S Mount/Defender|Technical Mount to S Mount as the defender]] · **Both sides**: [[Transitions/Technical Mount to S Mount|Technical Mount to S Mount]]
+
 </section>
 
 

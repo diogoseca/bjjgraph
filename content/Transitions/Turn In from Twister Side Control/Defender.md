@@ -152,6 +152,8 @@ As the top player in twister side control, your goal when the bottom player atte
 
 **Opponent's Starting Position**: [[Positions/Twister Control/Twister Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Turn In from Twister Side Control/Attacker|Turn In from Twister Side Control as the attacker]] · **Both sides**: [[Transitions/Turn In from Twister Side Control|Turn In from Twister Side Control]]
+
 </section>
 
 

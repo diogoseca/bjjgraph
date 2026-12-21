@@ -198,6 +198,8 @@ Energy management in collar sleeve guard bottom requires balancing active moveme
 
 Transitioning out of collar sleeve guard bottom occurs through successful sweeps, submission attempts, or strategic position changes. Sweeps typically target moments when the opponent's base is compromised by your off-balancing forces. Submission attempts flow naturally from collar sleeve structure, particularly triangles when opponents defend sweeps by posting. Position changes to more advanced guards occur when opponents establish dangerous counter-grips or begin successful passing sequences.
 
+**Other side**: [[Positions/Collar Sleeve Guard/Top|Collar Sleeve Guard from the top]] · **Both sides**: [[Positions/Collar Sleeve Guard|Collar Sleeve Guard]]
+
 </section>
 
 

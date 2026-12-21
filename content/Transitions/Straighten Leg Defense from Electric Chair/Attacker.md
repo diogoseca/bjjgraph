@@ -186,6 +186,8 @@ As the top player caught in the Electric Chair, executing the Straighten Leg Def
 
 **From Position**: [[Positions/Half Guard/Electric Chair]] (Top)
 
+**Other side**: [[Transitions/Straighten Leg Defense from Electric Chair/Defender|Straighten Leg Defense from Electric Chair as the defender]] · **Both sides**: [[Transitions/Straighten Leg Defense from Electric Chair|Straighten Leg Defense from Electric Chair]]
+
 </section>
 
 

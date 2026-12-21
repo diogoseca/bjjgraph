@@ -186,6 +186,8 @@ As the attacker executing the Smash Pocket Half, your objective is to systematic
 
 **From Position**: [[Positions/Half Guard/Pocket Half Guard]] (Top)
 
+**Other side**: [[Transitions/Smash Pocket Half/Defender|Smash Pocket Half as the defender]] · **Both sides**: [[Transitions/Smash Pocket Half|Smash Pocket Half]]
+
 </section>
 
 

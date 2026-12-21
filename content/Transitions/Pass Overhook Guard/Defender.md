@@ -173,6 +173,8 @@ As the defender in the Overhook Guard, your primary objective is to maintain you
 
 **Opponent's Starting Position**: [[Positions/Overhook Guard]] (Top)
 
+**Other side**: [[Transitions/Pass Overhook Guard/Attacker|Pass Overhook Guard as the attacker]] · **Both sides**: [[Transitions/Pass Overhook Guard|Pass Overhook Guard]]
+
 </section>
 
 

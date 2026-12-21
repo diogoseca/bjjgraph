@@ -183,6 +183,8 @@ Defending the mounted triangle squeeze requires understanding that the attacker 
 
 **Opponent's Starting Position**: [[Positions/Mount/Mounted Triangle]] (Top)
 
+**Other side**: [[Transitions/Mounted Triangle Squeeze/Attacker|Mounted Triangle Squeeze as the attacker]] · **Both sides**: [[Transitions/Mounted Triangle Squeeze|Mounted Triangle Squeeze]]
+
 </section>
 
 

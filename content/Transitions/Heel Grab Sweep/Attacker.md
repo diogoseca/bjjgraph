@@ -186,6 +186,8 @@ The Heel Grab Sweep is executed from Single Leg X Guard by controlling the oppon
 
 **From Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Heel Grab Sweep/Defender|Heel Grab Sweep as the defender]] · **Both sides**: [[Transitions/Heel Grab Sweep|Heel Grab Sweep]]
+
 </section>
 
 

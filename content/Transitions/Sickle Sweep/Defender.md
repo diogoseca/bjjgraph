@@ -164,6 +164,8 @@ Advanced defenders learn to use the Sickle Sweep attempt as a passing opportunit
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard]] (Bottom)
 
+**Other side**: [[Transitions/Sickle Sweep/Attacker|Sickle Sweep as the attacker]] · **Both sides**: [[Transitions/Sickle Sweep|Sickle Sweep]]
+
 </section>
 
 

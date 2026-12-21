@@ -144,6 +144,8 @@ Defending against the frame-and-hip escape from Kuzure Kesa Gatame requires the 
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Escape Kuzure Kesa Gatame/Attacker|Escape Kuzure Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Escape Kuzure Kesa Gatame|Escape Kuzure Kesa Gatame]]
+
 </section>
 
 

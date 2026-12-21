@@ -207,6 +207,8 @@ As the attacker executing Break Overhook Guard, you are the top player inside yo
 
 **From Position**: [[Positions/Overhook Guard]] (Top)
 
+**Other side**: [[Transitions/Break Overhook Guard/Defender|Break Overhook Guard as the defender]] · **Both sides**: [[Transitions/Break Overhook Guard|Break Overhook Guard]]
+
 </section>
 
 

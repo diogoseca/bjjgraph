@@ -202,6 +202,8 @@ Attacking with the belly down armbar from mounted triangle requires mastering th
 **From Position**: [[Positions/Mount/Mounted Triangle]] (Top)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from Mounted Triangle/Defender|Belly Down Armbar from Mounted Triangle as the defender]] · **Both sides**: [[Submissions/Belly Down Armbar/from Mounted Triangle|Belly Down Armbar from Mounted Triangle]]
+
 </section>
 
 

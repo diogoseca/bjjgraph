@@ -222,6 +222,8 @@ Attacking with the calf slicer from saddle requires understanding how the saddle
 **From Position**: [[Positions/Ashi Garami/Saddle]] (Top)
 
 
+**Other side**: [[Submissions/Calf Slicer/from Saddle/Defender|Calf Slicer from Saddle as the defender]] · **Both sides**: [[Submissions/Calf Slicer/from Saddle|Calf Slicer from Saddle]]
+
 </section>
 
 

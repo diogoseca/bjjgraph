@@ -187,6 +187,8 @@ Executing the Kesa Gatame Arm Crush requires precise arm isolation and hip posit
 **From Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/Kesa Gatame Arm Crush/from Kesa Gatame/Defender|Kesa Gatame Arm Crush from Kesa Gatame as the defender]] · **Both sides**: [[Submissions/Kesa Gatame Arm Crush/from Kesa Gatame|Kesa Gatame Arm Crush from Kesa Gatame]]
+
 </section>
 
 

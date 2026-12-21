@@ -207,6 +207,8 @@ As the passer, your objective is to systematically dismantle the butterfly guard
 
 **From Position**: [[Positions/Butterfly Guard/Butterfly Hook Control]] (Top)
 
+**Other side**: [[Transitions/Pass Butterfly Hook Control/Defender|Pass Butterfly Hook Control as the defender]] · **Both sides**: [[Transitions/Pass Butterfly Hook Control|Pass Butterfly Hook Control]]
+
 </section>
 
 

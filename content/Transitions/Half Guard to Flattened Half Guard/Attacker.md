@@ -207,6 +207,8 @@ As the top player in half guard, your ability to systematically flatten your opp
 
 **From Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Half Guard to Flattened Half Guard/Defender|Half Guard to Flattened Half Guard as the defender]] · **Both sides**: [[Transitions/Half Guard to Flattened Half Guard|Half Guard to Flattened Half Guard]]
+
 </section>
 
 

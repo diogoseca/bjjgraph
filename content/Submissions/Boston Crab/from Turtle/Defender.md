@@ -163,6 +163,8 @@ From a tactical standpoint, defense against the Boston Crab operates on a timeli
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
 
+**Other side**: [[Submissions/Boston Crab/from Turtle/Attacker|Boston Crab from Turtle as the attacker]] · **Both sides**: [[Submissions/Boston Crab/from Turtle|Boston Crab from Turtle]]
+
 </section>
 
 

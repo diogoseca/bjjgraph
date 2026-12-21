@@ -162,6 +162,8 @@ Your defensive priorities follow a clear hierarchy. First, prevent the attacker 
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Single Leg to Back Take/Attacker|Single Leg to Back Take as the attacker]] · **Both sides**: [[Transitions/Single Leg to Back Take|Single Leg to Back Take]]
+
 </section>
 
 

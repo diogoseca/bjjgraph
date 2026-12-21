@@ -167,6 +167,8 @@ From the top position in the Vaporizer, the primary objective is to neutralize t
 
 Successful navigation of this position requires understanding the systematic nature of 10th Planet attacks emanating from the Vaporizer. The top player must recognize that every defensive action creates a potential counter-opportunity for the bottom player, making it essential to employ defensive sequences that address multiple threats simultaneously. Whether clearing the lockdown through leg positioning adjustments, countering the whip-up with base management, or transitioning to safer passing positions, the Vaporizer top position tests a practitioner's ability to remain composed under pressure while executing technically sound defensive movements.
 
+**Other side**: [[Positions/Vaporizer/Bottom|Vaporizer from the bottom]] · **Both sides**: [[Positions/Vaporizer|Vaporizer]]
+
 </section>
 
 
@@ -353,7 +355,7 @@ From Vaporizer top position, practice recognizing specific bottom player attacks
 ## Related Positions and Techniques
 
 - **[[Positions/Vaporizer]]** - Parent position hub
-- **[[Vaporizer Bottom]]** - Opponent's attacking perspective
+- **Vaporizer Bottom** - Opponent's attacking perspective
 - **[[Positions/Half Guard]]** - Target escape position
 - **[[Positions/Half Guard/Lockdown]]** - Control mechanism to escape
 - **[[Positions/Half Guard/Electric Chair]]** - Submission threat to defend

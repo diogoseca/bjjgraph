@@ -186,6 +186,8 @@ As the attacker executing Standing Up from Ashi Garami, you are the bottom playe
 
 **From Position**: [[Positions/Ashi Garami]] (Bottom)
 
+**Other side**: [[Transitions/Standing Up from Ashi Garami/Defender|Standing Up from Ashi Garami as the defender]] · **Both sides**: [[Transitions/Standing Up from Ashi Garami|Standing Up from Ashi Garami]]
+
 </section>
 
 

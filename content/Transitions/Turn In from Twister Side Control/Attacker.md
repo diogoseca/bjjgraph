@@ -186,6 +186,8 @@ Executing the turn-in from twister side control bottom requires a systematic app
 
 **From Position**: [[Positions/Twister Control/Twister Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Turn In from Twister Side Control/Defender|Turn In from Twister Side Control as the defender]] · **Both sides**: [[Transitions/Turn In from Twister Side Control|Turn In from Twister Side Control]]
+
 </section>
 
 

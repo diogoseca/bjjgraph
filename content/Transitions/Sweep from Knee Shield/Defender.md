@@ -160,6 +160,8 @@ As the defender against the Sweep from Knee Shield, your primary objective is to
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Knee Shield/Attacker|Sweep from Knee Shield as the attacker]] · **Both sides**: [[Transitions/Sweep from Knee Shield|Sweep from Knee Shield]]
+
 </section>
 
 

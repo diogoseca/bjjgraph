@@ -223,6 +223,8 @@ Executing the Knee Through from Quarter Guard requires converting established up
 
 **From Position**: [[Positions/Quarter Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Through from Quarter/Defender|Knee Through from Quarter as the defender]] · **Both sides**: [[Transitions/Knee Through from Quarter|Knee Through from Quarter]]
+
 </section>
 
 

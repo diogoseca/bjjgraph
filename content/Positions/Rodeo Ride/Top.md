@@ -188,6 +188,8 @@ The fundamental mechanics of top Rodeo Ride involve establishing perpendicular o
 
 Rodeo Ride is particularly valuable in modern competition BJJ because it provides a systematic pathway from initial turtle control to back control or submission. The position has become essential in both gi and no-gi grappling, with variations that emphasize different control mechanisms based on the ruleset and available grips. Advanced practitioners use Rodeo Ride as a testing position: they threaten multiple attacks to read the opponent's defensive priorities, then exploit the openings created by those defensive choices. The position requires significant mat time to develop the sensitivity needed to feel opponent weight shifts and anticipate escape attempts.
 
+**Other side**: [[Positions/Rodeo Ride/Bottom|Rodeo Ride from the bottom]] · **Both sides**: [[Positions/Rodeo Ride|Rodeo Ride]]
+
 </section>
 
 
@@ -275,7 +277,7 @@ Rodeo Ride is particularly valuable in modern competition BJJ because it provide
 
 **If opponent turns away to protect neck or attempts to stand:**
 - Execute **[[Transitions/Turtle to Truck/Attacker|Turtle to Truck]]** → [[Positions/Twister Control/Truck]] (Probability: 65%)
-- Execute **[[Submissions/Bow and Arrow Choke/Attacker|Bow and Arrow Choke]]** → [[game-over]] (Probability: 40%)
+- Execute **[[Submissions/Bow and Arrow Choke|Bow and Arrow Choke]]** → [[game-over]] (Probability: 40%)
 
 
 **If opponent flattens out on stomach or extends arms for base:**

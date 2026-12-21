@@ -213,6 +213,8 @@ Executing the Stack Escape from Triangle requires the top player to transform a 
 
 **From Position**: [[Positions/Triangle Control]] (Top)
 
+**Other side**: [[Transitions/Stack Escape from Triangle/Defender|Stack Escape from Triangle as the defender]] · **Both sides**: [[Transitions/Stack Escape from Triangle|Stack Escape from Triangle]]
+
 </section>
 
 

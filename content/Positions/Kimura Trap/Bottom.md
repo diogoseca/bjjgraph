@@ -190,6 +190,8 @@ The Kimura Trap Bottom exemplifies modern BJJ's emphasis on creating offensive o
 
 Strategically, the position forces top players into impossible choices—they must simultaneously defend the Kimura submission, prevent sweeps, and maintain positional control, but cannot effectively address all three threats. This creates predictable defensive reactions that the bottom player can exploit with predetermined counters. The position is particularly effective in both gi and no-gi contexts, with the Kimura grip providing reliable control regardless of friction and grip variations available. Advanced practitioners use the Kimura Trap Bottom as their primary half guard system, often preferring it to traditional underhook-based approaches due to its superior control and finishing mechanics.
 
+**Other side**: [[Positions/Kimura Trap/Top|Kimura Trap from the top]] · **Both sides**: [[Positions/Kimura Trap|Kimura Trap]]
+
 </section>
 
 

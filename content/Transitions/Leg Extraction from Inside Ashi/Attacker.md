@@ -207,6 +207,8 @@ As the person executing the leg extraction, your primary objective is to systema
 
 **From Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Leg Extraction from Inside Ashi/Defender|Leg Extraction from Inside Ashi as the defender]] · **Both sides**: [[Transitions/Leg Extraction from Inside Ashi|Leg Extraction from Inside Ashi]]
+
 </section>
 
 

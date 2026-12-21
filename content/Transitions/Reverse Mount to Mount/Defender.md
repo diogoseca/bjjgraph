@@ -162,6 +162,8 @@ The defender must balance two competing priorities: acting early enough to catch
 
 **Opponent's Starting Position**: [[Positions/Reverse Mount]] (Top)
 
+**Other side**: [[Transitions/Reverse Mount to Mount/Attacker|Reverse Mount to Mount as the attacker]] · **Both sides**: [[Transitions/Reverse Mount to Mount|Reverse Mount to Mount]]
+
 </section>
 
 

@@ -207,6 +207,8 @@ The Feet on Hips Tripod Sweep is executed from bottom position with both feet on
 
 **From Position**: [[Positions/Feet on Hips Guard]] (Bottom)
 
+**Other side**: [[Transitions/Feet on Hips Tripod Sweep/Defender|Feet on Hips Tripod Sweep as the defender]] · **Both sides**: [[Transitions/Feet on Hips Tripod Sweep|Feet on Hips Tripod Sweep]]
+
 </section>
 
 

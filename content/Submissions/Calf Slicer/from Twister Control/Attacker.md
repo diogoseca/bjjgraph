@@ -228,6 +228,8 @@ Attacking with the calf slicer from twister control leverages the position's inh
 **From Position**: [[Positions/Twister Control]] (Top)
 
 
+**Other side**: [[Submissions/Calf Slicer/from Twister Control/Defender|Calf Slicer from Twister Control as the defender]] · **Both sides**: [[Submissions/Calf Slicer/from Twister Control|Calf Slicer from Twister Control]]
+
 </section>
 
 

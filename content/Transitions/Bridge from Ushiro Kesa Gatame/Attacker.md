@@ -186,6 +186,8 @@ Executing the bridge escape from Ushiro Kesa Gatame requires precise timing, pro
 
 **From Position**: [[Positions/Side Control/Ushiro Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Bridge from Ushiro Kesa Gatame/Defender|Bridge from Ushiro Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Bridge from Ushiro Kesa Gatame|Bridge from Ushiro Kesa Gatame]]
+
 </section>
 
 

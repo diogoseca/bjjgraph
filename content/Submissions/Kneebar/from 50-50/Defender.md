@@ -196,6 +196,8 @@ Successful defense depends on early recognition and proactive response. Once the
 **Opponent's Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
 
+**Other side**: [[Submissions/Kneebar/from 50-50/Attacker|Kneebar from 50-50 as the attacker]] · **Both sides**: [[Submissions/Kneebar/from 50-50|Kneebar from 50-50]]
+
 </section>
 
 

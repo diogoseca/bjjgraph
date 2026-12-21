@@ -144,6 +144,8 @@ As the person attacking from Ashi Garami, your opponent's heel strip attempt rep
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami]] (Bottom)
 
+**Other side**: [[Transitions/Heel Strip from Ashi Garami/Attacker|Heel Strip from Ashi Garami as the attacker]] · **Both sides**: [[Transitions/Heel Strip from Ashi Garami|Heel Strip from Ashi Garami]]
+
 </section>
 
 

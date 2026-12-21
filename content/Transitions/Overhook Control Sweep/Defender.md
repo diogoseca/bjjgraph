@@ -160,6 +160,8 @@ Defending the Overhook Control Sweep requires recognizing the setup cues early a
 
 **Opponent's Starting Position**: [[Positions/Overhook Control]] (Bottom)
 
+**Other side**: [[Transitions/Overhook Control Sweep/Attacker|Overhook Control Sweep as the attacker]] · **Both sides**: [[Transitions/Overhook Control Sweep|Overhook Control Sweep]]
+
 </section>
 
 

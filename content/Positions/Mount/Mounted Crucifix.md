@@ -244,7 +244,7 @@ The mounted crucifix also serves as an excellent teaching position for understan
 
 - **[[Transitions/Gift Wrap Transition/Attacker|Gift Wrap Transition]]** (8% of attempts)
 
-- **[[Positions/Back Control/Seat Belt Control Back/Attacker|Seat Belt Control Back]]** (6% of attempts)
+- **[[Positions/Back Control/Seat Belt Control Back|Seat Belt Control Back]]** (6% of attempts)
 
 - **[[Submissions/Belly Down Armbar/from Mounted Crucifix/Attacker|Belly Down Armbar from Mounted Crucifix]]** (3% of attempts)
 

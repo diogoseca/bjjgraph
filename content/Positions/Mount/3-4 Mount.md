@@ -222,7 +222,7 @@ The position scores 4 points in IBJJF competition when held from top, placing it
 
 - **[[Transitions/Mount to Armbar/Attacker|Mount to Armbar]]** (14% of attempts)
 
-- **[[Positions/Mount/Mounted Triangle/Attacker|Mounted Triangle]]** (1% of attempts)
+- **[[Positions/Mount/Mounted Triangle|Mounted Triangle]]** (1% of attempts)
 
 - **[[Transitions/S-Mount Transition/Attacker|S-Mount Transition]]** (13% of attempts)
 

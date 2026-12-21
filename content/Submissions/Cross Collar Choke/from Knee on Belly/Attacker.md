@@ -228,6 +228,8 @@ Attacking with the cross collar choke from knee on belly requires precise coordi
 **From Position**: [[Positions/Knee on Belly]] (Top)
 
 
+**Other side**: [[Submissions/Cross Collar Choke/from Knee on Belly/Defender|Cross Collar Choke from Knee on Belly as the defender]] · **Both sides**: [[Submissions/Cross Collar Choke/from Knee on Belly|Cross Collar Choke from Knee on Belly]]
+
 </section>
 
 

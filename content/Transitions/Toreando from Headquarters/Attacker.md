@@ -207,6 +207,8 @@ The Toreando from Headquarters rewards the passer who can read distance-creation
 
 **From Position**: [[Positions/Headquarters Position]] (Top)
 
+**Other side**: [[Transitions/Toreando from Headquarters/Defender|Toreando from Headquarters as the defender]] · **Both sides**: [[Transitions/Toreando from Headquarters|Toreando from Headquarters]]
+
 </section>
 
 

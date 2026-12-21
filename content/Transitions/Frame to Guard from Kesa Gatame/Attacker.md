@@ -207,6 +207,8 @@ As the bottom player in Kesa Gatame, your primary objective with the frame to gu
 
 **From Position**: [[Positions/Side Control/Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Frame to Guard from Kesa Gatame/Defender|Frame to Guard from Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Frame to Guard from Kesa Gatame|Frame to Guard from Kesa Gatame]]
+
 </section>
 
 

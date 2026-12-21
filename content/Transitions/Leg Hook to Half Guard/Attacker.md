@@ -186,6 +186,8 @@ As the top player executing this consolidation, your objective is to transition 
 
 **From Position**: [[Positions/Leg Hook]] (Top)
 
+**Other side**: [[Transitions/Leg Hook to Half Guard/Defender|Leg Hook to Half Guard as the defender]] · **Both sides**: [[Transitions/Leg Hook to Half Guard|Leg Hook to Half Guard]]
+
 </section>
 
 

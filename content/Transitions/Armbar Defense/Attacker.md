@@ -219,6 +219,8 @@ The urgency of execution cannot be overstated. Unlike many positional escapes wh
 
 **From Position**: [[Positions/Armbar Control]] (Bottom)
 
+**Other side**: [[Transitions/Armbar Defense/Defender|Armbar Defense as the defender]] · **Both sides**: [[Transitions/Armbar Defense|Armbar Defense]]
+
 </section>
 
 

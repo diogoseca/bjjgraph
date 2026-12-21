@@ -208,6 +208,8 @@ The Chin Strap Guillotine is a sophisticated variation of the traditional guillo
 **From Position**: [[Positions/Front Headlock]] (Top)
 
 
+**Other side**: [[Submissions/Chin Strap Guillotine/from Front Headlock/Defender|Chin Strap Guillotine from Front Headlock as the defender]] · **Both sides**: [[Submissions/Chin Strap Guillotine/from Front Headlock|Chin Strap Guillotine from Front Headlock]]
+
 </section>
 
 

@@ -209,6 +209,8 @@ The collar drag rewards patience and reading ability over explosiveness. The bes
 
 **From Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Collar Drag from Open Guard/Defender|Collar Drag from Open Guard as the defender]] · **Both sides**: [[Transitions/Collar Drag from Open Guard|Collar Drag from Open Guard]]
+
 </section>
 
 

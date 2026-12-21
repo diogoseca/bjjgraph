@@ -185,6 +185,8 @@ As the defender, you are the top player in half butterfly working to prevent the
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard/Half Butterfly]] (Bottom)
 
+**Other side**: [[Transitions/Half Butterfly to Dogfight/Attacker|Half Butterfly to Dogfight as the attacker]] · **Both sides**: [[Transitions/Half Butterfly to Dogfight|Half Butterfly to Dogfight]]
+
 </section>
 
 

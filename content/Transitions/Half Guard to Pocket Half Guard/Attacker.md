@@ -207,6 +207,8 @@ As the attacker executing the Transition to Pocket Half Guard, your objective is
 
 **From Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Half Guard to Pocket Half Guard/Defender|Half Guard to Pocket Half Guard as the defender]] · **Both sides**: [[Transitions/Half Guard to Pocket Half Guard|Half Guard to Pocket Half Guard]]
+
 </section>
 
 

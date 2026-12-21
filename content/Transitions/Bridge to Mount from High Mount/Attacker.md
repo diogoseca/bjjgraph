@@ -194,6 +194,8 @@ The technique demands precise timing above all else. Bridging against a settled,
 
 **From Position**: [[Positions/Mount/High Mount]] (Bottom)
 
+**Other side**: [[Transitions/Bridge to Mount from High Mount/Defender|Bridge to Mount from High Mount as the defender]] · **Both sides**: [[Transitions/Bridge to Mount from High Mount|Bridge to Mount from High Mount]]
+
 </section>
 
 

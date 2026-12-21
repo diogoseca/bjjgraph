@@ -212,6 +212,8 @@ The Armbar from Crucifix represents one of the most dominant finishing positions
 **From Position**: [[Positions/Crucifix]] (Top)
 
 
+**Other side**: [[Submissions/Armbar/from Crucifix/Defender|Armbar from Crucifix as the defender]] · **Both sides**: [[Submissions/Armbar/from Crucifix|Armbar from Crucifix]]
+
 </section>
 
 

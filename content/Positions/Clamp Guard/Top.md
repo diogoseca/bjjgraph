@@ -164,6 +164,8 @@ This is a position that only gets worse the longer you stay in it, so urgency is
 
 The two primary tools from the top are arm extraction and the stack pass. Arm extraction reclaims the trapped limb by stripping the shin off your bicep — pin the bottom player's clamping knee to the mat, posture your shoulders up and over, and slide the elbow free along their thigh while keeping your spine straight. The stack pass attacks the position structurally: drive your weight forward and stack the bottom player onto their shoulders, which folds their hips, kills the clamp's leverage, and lets you walk the trapped arm free as you pass to side control. Throughout, keep your posture tall, your base wide, and your trapped-side shoulder driving into the bottom player so they cannot create the angle they need to finish.
 
+**Other side**: [[Positions/Clamp Guard/Bottom|Clamp Guard from the bottom]] · **Both sides**: [[Positions/Clamp Guard|Clamp Guard]]
+
 </section>
 
 

@@ -160,6 +160,8 @@ Maintaining the mounted triangle against a posture up escape requires active cou
 
 **Opponent's Starting Position**: [[Positions/Mount/Mounted Triangle]] (Bottom)
 
+**Other side**: [[Transitions/Posture Up from Mounted Triangle/Attacker|Posture Up from Mounted Triangle as the attacker]] · **Both sides**: [[Transitions/Posture Up from Mounted Triangle|Posture Up from Mounted Triangle]]
+
 </section>
 
 

@@ -229,6 +229,8 @@ Use hip movement to keep the knee close as the cleared arm is secured with the N
 
 **From Position**: [[Positions/Rubber Guard/Crackhead Control]] (Bottom)
 
+**Other side**: [[Transitions/Crackhead Control to New York/Defender|Crackhead Control to New York as the defender]] · **Both sides**: [[Transitions/Crackhead Control to New York|Crackhead Control to New York]]
+
 </section>
 
 

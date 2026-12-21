@@ -207,6 +207,8 @@ As the attacker executing the Complete Pass from Flattened Half Guard, you have 
 
 **From Position**: [[Positions/Half Guard/Flattened Half Guard]] (Top)
 
+**Other side**: [[Transitions/Complete Pass from Flattened Half/Defender|Complete Pass from Flattened Half as the defender]] · **Both sides**: [[Transitions/Complete Pass from Flattened Half|Complete Pass from Flattened Half]]
+
 </section>
 
 

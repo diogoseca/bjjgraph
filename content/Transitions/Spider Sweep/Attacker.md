@@ -207,6 +207,8 @@ The Spider Sweep attacker operates from Spider Guard Bottom with double sleeve g
 
 **From Position**: [[Positions/Spider Guard]] (Bottom)
 
+**Other side**: [[Transitions/Spider Sweep/Defender|Spider Sweep as the defender]] · **Both sides**: [[Transitions/Spider Sweep|Spider Sweep]]
+
 </section>
 
 

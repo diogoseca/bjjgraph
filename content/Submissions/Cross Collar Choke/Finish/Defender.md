@@ -163,6 +163,8 @@ The most favorable defensive outcomes involve either stripping the collar grip e
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Invisible Collar]] (Top)
 
 
+**Other side**: [[Submissions/Cross Collar Choke/Finish/Attacker|Cross Collar Choke Finish as the attacker]] · **Both sides**: [[Submissions/Cross Collar Choke/Finish|Cross Collar Choke Finish]]
+
 </section>
 
 <section id="recognition-cues" class="content-section">

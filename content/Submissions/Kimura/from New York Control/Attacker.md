@@ -228,6 +228,8 @@ Attacking with the Kimura from New York Control capitalizes on the rubber guard 
 **From Position**: [[Positions/Rubber Guard/New York Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Kimura/from New York Control/Defender|Kimura from New York Control as the defender]] · **Both sides**: [[Submissions/Kimura/from New York Control|Kimura from New York Control]]
+
 </section>
 
 

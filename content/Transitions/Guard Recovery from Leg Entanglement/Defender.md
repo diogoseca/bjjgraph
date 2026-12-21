@@ -144,6 +144,8 @@ Defending against guard recovery attempts from leg entanglement means maintainin
 
 **Opponent's Starting Position**: [[Positions/Leg Entanglement]] (Bottom)
 
+**Other side**: [[Transitions/Guard Recovery from Leg Entanglement/Attacker|Guard Recovery from Leg Entanglement as the attacker]] · **Both sides**: [[Transitions/Guard Recovery from Leg Entanglement|Guard Recovery from Leg Entanglement]]
+
 </section>
 
 

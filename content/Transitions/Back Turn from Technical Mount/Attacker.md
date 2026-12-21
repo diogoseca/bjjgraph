@@ -186,6 +186,8 @@ As the bottom player in technical mount, you execute the back turn when the armb
 
 **From Position**: [[Positions/Mount/Technical Mount]] (Bottom)
 
+**Other side**: [[Transitions/Back Turn from Technical Mount/Defender|Back Turn from Technical Mount as the defender]] · **Both sides**: [[Transitions/Back Turn from Technical Mount|Back Turn from Technical Mount]]
+
 </section>
 
 

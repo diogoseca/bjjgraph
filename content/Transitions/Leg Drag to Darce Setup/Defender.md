@@ -164,6 +164,8 @@ The biomechanics of this defense center on eliminating the space between your ar
 
 **Opponent's Starting Position**: [[Positions/Leg Drag Control]] (Top)
 
+**Other side**: [[Transitions/Leg Drag to Darce Setup/Attacker|Leg Drag to Darce Setup as the attacker]] · **Both sides**: [[Transitions/Leg Drag to Darce Setup|Leg Drag to Darce Setup]]
+
 </section>
 
 

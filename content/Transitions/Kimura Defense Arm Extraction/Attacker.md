@@ -192,6 +192,8 @@ As the person executing the Kimura Defense Arm Extraction, your primary objectiv
 
 **From Position**: [[Positions/Kimura Trap]] (Top)
 
+**Other side**: [[Transitions/Kimura Defense Arm Extraction/Defender|Kimura Defense Arm Extraction as the defender]] · **Both sides**: [[Transitions/Kimura Defense Arm Extraction|Kimura Defense Arm Extraction]]
+
 </section>
 
 

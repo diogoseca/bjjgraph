@@ -164,6 +164,8 @@ Successful defense against Frame and Turn requires constant pressure adjustment 
 
 **Opponent's Starting Position**: [[Positions/Twister Control]] (Bottom)
 
+**Other side**: [[Transitions/Frame and Turn/Attacker|Frame and Turn as the attacker]] · **Both sides**: [[Transitions/Frame and Turn|Frame and Turn]]
+
 </section>
 
 

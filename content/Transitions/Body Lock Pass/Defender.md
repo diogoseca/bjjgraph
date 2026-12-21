@@ -183,6 +183,8 @@ The defensive framework prioritizes three objectives in order: prevent the body 
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Body Lock Pass/Attacker|Body Lock Pass as the attacker]] · **Both sides**: [[Transitions/Body Lock Pass|Body Lock Pass]]
+
 </section>
 
 

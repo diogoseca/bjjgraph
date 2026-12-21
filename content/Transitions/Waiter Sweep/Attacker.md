@@ -219,6 +219,8 @@ In the cited gi demonstration, the collar connection manages the upper body whil
 
 **From Position**: [[Positions/Half Guard/Deep Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Waiter Sweep/Defender|Waiter Sweep as the defender]] · **Both sides**: [[Transitions/Waiter Sweep|Waiter Sweep]]
+
 </section>
 
 

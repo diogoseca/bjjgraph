@@ -207,6 +207,8 @@ Executing the Rubber Guard Sweep requires precise timing and coordination betwee
 
 **From Position**: [[Positions/Rubber Guard]] (Bottom)
 
+**Other side**: [[Transitions/Rubber Guard Sweep/Defender|Rubber Guard Sweep as the defender]] · **Both sides**: [[Transitions/Rubber Guard Sweep|Rubber Guard Sweep]]
+
 </section>
 
 

@@ -186,6 +186,8 @@ As the bottom player trapped in high mount, your immediate priority is reducing 
 
 **From Position**: [[Positions/Mount/High Mount]] (Bottom)
 
+**Other side**: [[Transitions/Frame Escape from High Mount/Defender|Frame Escape from High Mount as the defender]] · **Both sides**: [[Transitions/Frame Escape from High Mount|Frame Escape from High Mount]]
+
 </section>
 
 

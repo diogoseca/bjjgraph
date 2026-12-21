@@ -182,6 +182,8 @@ Defending against the Twister from Twister Control demands early recognition and
 **Opponent's Starting Position**: [[Positions/Twister Control]] (Top)
 
 
+**Other side**: [[Submissions/Twister/from Twister Control/Attacker|Twister from Twister Control as the attacker]] · **Both sides**: [[Submissions/Twister/from Twister Control|Twister from Twister Control]]
+
 </section>
 
 

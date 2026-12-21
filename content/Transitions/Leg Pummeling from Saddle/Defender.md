@@ -152,6 +152,8 @@ As the defender against leg pummeling from saddle, you are the practitioner who 
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Saddle]] (Bottom)
 
+**Other side**: [[Transitions/Leg Pummeling from Saddle/Attacker|Leg Pummeling from Saddle as the attacker]] · **Both sides**: [[Transitions/Leg Pummeling from Saddle|Leg Pummeling from Saddle]]
+
 </section>
 
 

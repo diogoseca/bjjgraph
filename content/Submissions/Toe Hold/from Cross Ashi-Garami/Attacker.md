@@ -202,6 +202,8 @@ Attacking with the toe hold from cross ashi-garami requires integrating your leg
 **From Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from Cross Ashi-Garami/Defender|Toe Hold from Cross Ashi-Garami as the defender]] · **Both sides**: [[Submissions/Toe Hold/from Cross Ashi-Garami|Toe Hold from Cross Ashi-Garami]]
+
 </section>
 
 

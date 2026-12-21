@@ -191,6 +191,8 @@ As the shoulder clamp opens, rebuild guard retention with a frame on the side of
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Carni]] (Top)
 
+**Other side**: [[Transitions/Posture Recovery from Carni/Attacker|Posture Recovery from Carni as the attacker]] · **Both sides**: [[Transitions/Posture Recovery from Carni|Posture Recovery from Carni]]
+
 </section>
 
 

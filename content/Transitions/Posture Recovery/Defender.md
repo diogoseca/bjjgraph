@@ -175,6 +175,8 @@ Your primary tools are grip retention, leg pressure, and attack timing. Deep col
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Top)
 
+**Other side**: [[Transitions/Posture Recovery/Attacker|Posture Recovery as the attacker]] · **Both sides**: [[Transitions/Posture Recovery|Posture Recovery]]
+
 </section>
 
 

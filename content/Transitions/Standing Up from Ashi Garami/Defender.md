@@ -152,6 +152,8 @@ As the defender against Standing Up from Ashi Garami, you are the top player in 
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami]] (Bottom)
 
+**Other side**: [[Transitions/Standing Up from Ashi Garami/Attacker|Standing Up from Ashi Garami as the attacker]] · **Both sides**: [[Transitions/Standing Up from Ashi Garami|Standing Up from Ashi Garami]]
+
 </section>
 
 

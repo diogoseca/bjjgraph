@@ -188,6 +188,8 @@ The position derives its name from the geometric shape formed when the overhook 
 
 Diamond Guard transforms standard closed guard into an aggressive submission-hunting platform. The overhook eliminates the opponent's ability to post with their trapped arm, while head control prevents posture recovery. Together, these controls create submission chains: releasing head control opens triangle entries, switching to wrist control opens omoplata rotations, and the overhook itself provides the foundation for kimura attacks. The position rewards patience and systematic combination work, with an inherent energy advantage for the guard player since maintaining the frame requires less effort than escaping it.
 
+**Other side**: [[Positions/Closed Guard/Diamond Guard/Top|Diamond Guard from the top]] · **Both sides**: [[Positions/Closed Guard/Diamond Guard|Diamond Guard]]
+
 </section>
 
 

@@ -231,6 +231,8 @@ The key to successful Gift Wrap entries lies in understanding opponent reactions
 
 **From Position**: [[Positions/Mount]] (Top)
 
+**Other side**: [[Transitions/Gift Wrap/Defender|Gift Wrap as the defender]] · **Both sides**: [[Transitions/Gift Wrap|Gift Wrap]]
+
 </section>
 
 

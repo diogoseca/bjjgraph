@@ -217,6 +217,8 @@ As the attacker executing this transition, your objective is to convert your bil
 
 **From Position**: [[Positions/Double Sleeve Guard]] (Bottom)
 
+**Other side**: [[Transitions/Double Sleeve to De La Riva/Defender|Double Sleeve to De La Riva as the defender]] · **Both sides**: [[Transitions/Double Sleeve to De La Riva|Double Sleeve to De La Riva]]
+
 </section>
 
 

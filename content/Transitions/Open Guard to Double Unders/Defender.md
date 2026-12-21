@@ -187,6 +187,8 @@ If the stack is already forming, shift to escape-oriented defense rather than pu
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Top)
 
+**Other side**: [[Transitions/Open Guard to Double Unders/Attacker|Open Guard to Double Unders as the attacker]] · **Both sides**: [[Transitions/Open Guard to Double Unders|Open Guard to Double Unders]]
+
 </section>
 
 

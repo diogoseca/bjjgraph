@@ -191,6 +191,8 @@ Defending the Toreando Pass requires early recognition, disciplined grip fightin
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Top)
 
+**Other side**: [[Transitions/Toreando Pass/Attacker|Toreando Pass as the attacker]] · **Both sides**: [[Transitions/Toreando Pass|Toreando Pass]]
+
 </section>
 
 

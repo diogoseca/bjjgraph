@@ -194,6 +194,8 @@ This position is commonly reached when the bottom player successfully sets up a 
 
 The defensive hierarchy from Triangle Control Top follows a clear priority sequence. First, prevent the lock from being completed by keeping posture and fighting the ankle cross. Second, if the lock is established, address the angle by squaring the opponent's hips to reduce choking efficiency. Third, systematically work escape sequences that combine posture recovery with circular movement. Advanced defenders develop the ability to recognize triangle setups before they materialize, aborting the attack during its entry phase rather than fighting from a fully locked position. The top player must also remain aware of secondary threats including armbar transitions, omoplata sweeps, and back takes that the bottom player can chain from triangle control.
 
+**Other side**: [[Positions/Triangle Control/Bottom|Triangle Control from the bottom]] · **Both sides**: [[Positions/Triangle Control|Triangle Control]]
+
 </section>
 
 

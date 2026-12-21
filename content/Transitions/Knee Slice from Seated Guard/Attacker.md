@@ -207,6 +207,8 @@ The knee slice from seated guard is executed by the passer standing or kneeling 
 
 **From Position**: [[Positions/Seated Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Slice from Seated Guard/Defender|Knee Slice from Seated Guard as the defender]] · **Both sides**: [[Transitions/Knee Slice from Seated Guard|Knee Slice from Seated Guard]]
+
 </section>
 
 

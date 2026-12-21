@@ -218,6 +218,8 @@ Executing the Bow and Arrow Choke from Rear Triangle requires maintaining your t
 **From Position**: [[Positions/Triangle Control/Rear Triangle]] (Top)
 
 
+**Other side**: [[Submissions/Bow and Arrow Choke/from Rear Triangle/Defender|Bow and Arrow Choke from Rear Triangle as the defender]] · **Both sides**: [[Submissions/Bow and Arrow Choke/from Rear Triangle|Bow and Arrow Choke from Rear Triangle]]
+
 </section>
 
 

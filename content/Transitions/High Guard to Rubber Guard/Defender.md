@@ -181,6 +181,8 @@ As the top player caught in your opponent's closed guard, recognizing the High G
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/High Guard to Rubber Guard/Attacker|High Guard to Rubber Guard as the attacker]] · **Both sides**: [[Transitions/High Guard to Rubber Guard|High Guard to Rubber Guard]]
+
 </section>
 
 

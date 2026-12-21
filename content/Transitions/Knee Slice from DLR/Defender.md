@@ -181,6 +181,8 @@ Defending the Knee Slice from DLR requires proactive disruption of the passer's 
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Slice from DLR/Attacker|Knee Slice from DLR as the attacker]] · **Both sides**: [[Transitions/Knee Slice from DLR|Knee Slice from DLR]]
+
 </section>
 
 

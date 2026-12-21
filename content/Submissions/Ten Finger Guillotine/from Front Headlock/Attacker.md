@@ -208,6 +208,8 @@ Attacking with the Ten Finger Guillotine from Front Headlock requires converting
 **From Position**: [[Positions/Front Headlock]] (Top)
 
 
+**Other side**: [[Submissions/Ten Finger Guillotine/from Front Headlock/Defender|Ten Finger Guillotine from Front Headlock as the defender]] · **Both sides**: [[Submissions/Ten Finger Guillotine/from Front Headlock|Ten Finger Guillotine from Front Headlock]]
+
 </section>
 
 

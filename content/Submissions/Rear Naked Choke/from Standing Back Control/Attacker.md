@@ -202,6 +202,8 @@ Attacking the rear naked choke from standing back control requires coordinating 
 **From Position**: [[Positions/Back Control/Standing Back Control]] (Top)
 
 
+**Other side**: [[Submissions/Rear Naked Choke/from Standing Back Control/Defender|Rear Naked Choke from Standing Back Control as the defender]] · **Both sides**: [[Submissions/Rear Naked Choke/from Standing Back Control|Rear Naked Choke from Standing Back Control]]
+
 </section>
 
 

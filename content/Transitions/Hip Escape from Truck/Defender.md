@@ -152,6 +152,8 @@ As the truck top player defending against the hip escape, your objective is to m
 
 **Opponent's Starting Position**: [[Positions/Twister Control/Truck]] (Bottom)
 
+**Other side**: [[Transitions/Hip Escape from Truck/Attacker|Hip Escape from Truck as the attacker]] · **Both sides**: [[Transitions/Hip Escape from Truck|Hip Escape from Truck]]
+
 </section>
 
 

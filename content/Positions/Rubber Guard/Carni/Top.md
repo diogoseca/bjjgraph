@@ -160,6 +160,8 @@ Create slack around the shoulder and elbow before moving the hips past the legs.
 
 The demonstration shows the configuration from Z guard through Jersey. The legs help anchor the upper body, but the submission target is the shoulder; a calf slicer, heel hook, or kneebar requires a separate lower-body capture. Shoulder pressure can arrive before a large movement is visible. Stop at control during drills, tap early, and never combine a fixed wrist with an explosive roll or a forced stack.
 
+**Other side**: [[Positions/Rubber Guard/Carni/Bottom|Carni from the bottom]] · **Both sides**: [[Positions/Rubber Guard/Carni|Carni]]
+
 </section>
 
 

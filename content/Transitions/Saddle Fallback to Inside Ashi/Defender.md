@@ -154,6 +154,8 @@ The defender facing the Saddle Fallback to Inside Ashi is in a uniquely advantag
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Saddle]] (Top)
 
+**Other side**: [[Transitions/Saddle Fallback to Inside Ashi/Attacker|Saddle Fallback to Inside Ashi as the attacker]] · **Both sides**: [[Transitions/Saddle Fallback to Inside Ashi|Saddle Fallback to Inside Ashi]]
+
 </section>
 
 

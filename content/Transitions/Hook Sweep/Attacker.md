@@ -201,6 +201,8 @@ The Hook Sweep is a fundamental butterfly guard technique that leverages proper 
 
 **From Position**: [[Positions/Butterfly Guard]] (Bottom)
 
+**Other side**: [[Transitions/Hook Sweep/Defender|Hook Sweep as the defender]] · **Both sides**: [[Transitions/Hook Sweep|Hook Sweep]]
+
 </section>
 
 

@@ -190,6 +190,8 @@ From a strategic perspective, this technique should be attempted before Twister 
 
 **From Position**: [[Positions/Twister Control]] (Bottom)
 
+**Other side**: [[Transitions/Scramble to Guard/Defender|Scramble to Guard as the defender]] · **Both sides**: [[Transitions/Scramble to Guard|Scramble to Guard]]
+
 </section>
 
 

@@ -202,6 +202,8 @@ Attacking with the kneebar from kneebar control requires methodical execution th
 **From Position**: [[Positions/Kneebar Control]] (Top)
 
 
+**Other side**: [[Submissions/Kneebar/from Kneebar Control/Defender|Kneebar from Kneebar Control as the defender]] · **Both sides**: [[Submissions/Kneebar/from Kneebar Control|Kneebar from Kneebar Control]]
+
 </section>
 
 

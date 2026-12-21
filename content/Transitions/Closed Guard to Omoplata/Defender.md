@@ -201,6 +201,8 @@ Defending the omoplata transition from closed guard requires early recognition a
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Closed Guard to Omoplata/Attacker|Closed Guard to Omoplata as the attacker]] · **Both sides**: [[Transitions/Closed Guard to Omoplata|Closed Guard to Omoplata]]
+
 </section>
 
 

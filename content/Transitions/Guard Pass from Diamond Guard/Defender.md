@@ -160,6 +160,8 @@ Defending against a guard pass from diamond guard centers on maintaining the int
 
 **Opponent's Starting Position**: [[Positions/Closed Guard/Diamond Guard]] (Top)
 
+**Other side**: [[Transitions/Guard Pass from Diamond Guard/Attacker|Guard Pass from Diamond Guard as the attacker]] · **Both sides**: [[Transitions/Guard Pass from Diamond Guard|Guard Pass from Diamond Guard]]
+
 </section>
 
 

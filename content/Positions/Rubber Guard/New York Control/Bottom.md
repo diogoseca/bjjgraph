@@ -173,6 +173,8 @@ Strategic implementation within the 10th Planet system provides clear pathways f
 
 Competition application demonstrates particular effectiveness in no-gi contexts where traditional grip-fighting becomes unavailable to the top player. The position's unconventional nature creates psychological pressure as opponents struggle with unfamiliar defensive requirements, often making critical errors while attempting to apply standard passing mechanics. Dedicated practitioners who develop the necessary flexibility and systematic understanding gain access to a submission framework that remains largely unexplored in competitive Brazilian Jiu-Jitsu, providing strategic advantages through technical specialization and positional unfamiliarity.
 
+**Other side**: [[Positions/Rubber Guard/New York Control/Top|New York Control from the top]] · **Both sides**: [[Positions/Rubber Guard/New York Control|New York Control]]
+
 </section>
 
 

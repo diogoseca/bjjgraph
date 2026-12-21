@@ -164,6 +164,8 @@ Successful defense requires reading the telegraphed signs of the escape—change
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Inversion to Turtle/Attacker|Inversion to Turtle as the attacker]] · **Both sides**: [[Transitions/Inversion to Turtle|Inversion to Turtle]]
+
 </section>
 
 

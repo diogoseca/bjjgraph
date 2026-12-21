@@ -218,6 +218,8 @@ The Omoplata from Guard is a versatile shoulder lock that attacks the opponent's
 **From Position**: [[Positions/Overhook Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Omoplata/from Guard/Defender|Omoplata from Guard as the defender]] · **Both sides**: [[Submissions/Omoplata/from Guard|Omoplata from Guard]]
+
 </section>
 
 

@@ -188,6 +188,8 @@ Unlike sitting to half guard or granby rolling to closed guard, the deep half en
 
 **From Position**: [[Positions/Buggy Choke]] (Bottom)
 
+**Other side**: [[Transitions/Roll to Deep Half Guard/Defender|Roll to Deep Half Guard as the defender]] · **Both sides**: [[Transitions/Roll to Deep Half Guard|Roll to Deep Half Guard]]
+
 </section>
 
 

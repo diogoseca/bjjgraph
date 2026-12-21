@@ -153,6 +153,8 @@ You face the passer from underneath with the lapel routed behind their knee, a c
 
 Use the passer's pressure as the cue for [[Transitions/Demi Guard Elevation Sweep]]. If the fabric or foot connection stops working, recover [[Positions/Half Guard]] or return to [[Positions/Lapel Guard]] before chasing another attack. The latter has existing back-take, omoplata and triangle setups; those require a new position and their own controls. Do not treat the word Demi as another name for ordinary half guard.
 
+**Other side**: [[Positions/Demi Guard/Top|Demi Guard from the top]] · **Both sides**: [[Positions/Demi Guard|Demi Guard]]
+
 </section>
 
 
@@ -205,15 +207,15 @@ Use the passer's pressure as the cue for [[Transitions/Demi Guard Elevation Swee
 <p class="section-subtitle">What should you do from Demi Guard (Bottom)?</p>
 
 **The passer's weight comes forward over your working lapel connection:**
-- Execute **[[Transitions/Demi Guard Elevation Sweep/Attacker|Demi Guard Elevation Sweep]]** → [[Half Guard/Top]] (Probability: gi only)
+- Execute **[[Transitions/Demi Guard Elevation Sweep/Attacker|Demi Guard Elevation Sweep]]** → [[Positions/Half Guard/Top]] (Probability: gi only)
 
 
 **The passer retreats and you retain useful lapel control:**
-- Execute **[[Transitions/Demi Guard to Lapel Guard/Attacker|Demi Guard to Lapel Guard]]** → [[Lapel Guard/Bottom]] (Probability: gi only)
+- Execute **[[Transitions/Demi Guard to Lapel Guard/Attacker|Demi Guard to Lapel Guard]]** → [[Positions/Lapel Guard/Bottom]] (Probability: gi only)
 
 
 **The foot-on-lapel control fails but one opponent's leg remains within reach:**
-- Execute **[[Transitions/Demi Guard to Half Guard/Attacker|Demi Guard to Half Guard]]** → [[Half Guard/Bottom]] (Probability: gi only)
+- Execute **[[Transitions/Demi Guard to Half Guard/Attacker|Demi Guard to Half Guard]]** → [[Positions/Half Guard/Bottom]] (Probability: gi only)
 
 
 

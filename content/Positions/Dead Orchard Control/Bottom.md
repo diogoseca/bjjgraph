@@ -188,6 +188,8 @@ The defining feature is both shoulders and arms enclosed by the legs. An anacond
 
 Keep a supported forearm inside if the top player begins driving chest pressure into you before both arms are captured. The high triangle controls the shoulders and arms; it does not replace the frames that keep a failed entry from becoming a pin.
 
+**Other side**: [[Positions/Dead Orchard Control/Top|Dead Orchard Control from the top]] · **Both sides**: [[Positions/Dead Orchard Control|Dead Orchard Control]]
+
 </section>
 
 

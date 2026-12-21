@@ -138,6 +138,8 @@ You are the passer trying to prevent the guard player from replacing the foot-on
 
 **Opponent's Starting Position**: [[Positions/Demi Guard]] (Bottom)
 
+**Other side**: [[Transitions/Demi Guard to Half Guard/Attacker|Demi Guard to Half Guard as the attacker]] · **Both sides**: [[Transitions/Demi Guard to Half Guard|Demi Guard to Half Guard]]
+
 </section>
 
 

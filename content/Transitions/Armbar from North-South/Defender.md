@@ -193,6 +193,8 @@ The most dangerous moment for the defender is during the attacker's hip rotation
 
 **Opponent's Starting Position**: [[Positions/North-South]] (Top)
 
+**Other side**: [[Transitions/Armbar from North-South/Attacker|Armbar from North-South as the attacker]] · **Both sides**: [[Transitions/Armbar from North-South|Armbar from North-South]]
+
 </section>
 
 

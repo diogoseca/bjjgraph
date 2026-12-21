@@ -198,6 +198,8 @@ From the bottom perspective, Crab Ride is a high-pressure defensive position tha
 
 Strategically, Crab Ride Bottom is often a transitional state rather than a sustainable position. The bottom player must balance defensive priorities - protecting the neck from chokes, preventing the second hook, and maintaining base to avoid being flattened. Successful defense requires combining technical precision with explosive movement, as small windows of opportunity emerge when the top player adjusts their grips or shifts weight to improve position. Advanced practitioners can even counter-attack from this seemingly disadvantageous position, using the top player's commitment to the ride as an opportunity for reversals or leg attacks.
 
+**Other side**: [[Positions/Crab Ride/Top|Crab Ride from the top]] · **Both sides**: [[Positions/Crab Ride|Crab Ride]]
+
 </section>
 
 
@@ -280,7 +282,7 @@ Strategically, Crab Ride Bottom is often a transitional state rather than a sust
 
 **If opponent has only one hook and is trying to insert second hook:**
 - Execute **[[Transitions/Hip Escape to Guard/Attacker|Hip Escape to Guard]]** → [[Positions/Half Guard]] (Probability: 45%)
-- Execute **[[Shrimp to Butterfly Guard/Attacker|Shrimp to Butterfly Guard]]** → [[Positions/Butterfly Guard]] (Probability: 35%)
+- Execute **Shrimp to Butterfly Guard** → [[Positions/Butterfly Guard]] (Probability: 35%)
 
 
 **If opponent has strong upper body control and is breaking you down:**

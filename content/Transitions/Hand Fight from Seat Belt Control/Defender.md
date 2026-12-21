@@ -183,6 +183,8 @@ Defending against hand fighting from seat belt back control requires the top pla
 
 **Opponent's Starting Position**: [[Positions/Back Control/Seat Belt Control Back]] (Bottom)
 
+**Other side**: [[Transitions/Hand Fight from Seat Belt Control/Attacker|Hand Fight from Seat Belt Control as the attacker]] · **Both sides**: [[Transitions/Hand Fight from Seat Belt Control|Hand Fight from Seat Belt Control]]
+
 </section>
 
 

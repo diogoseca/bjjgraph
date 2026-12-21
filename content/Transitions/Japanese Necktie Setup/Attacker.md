@@ -201,6 +201,8 @@ The Japanese Necktie Setup is a sophisticated transition from Front Headlock con
 
 **From Position**: [[Positions/Front Headlock]] (Top)
 
+**Other side**: [[Transitions/Japanese Necktie Setup/Defender|Japanese Necktie Setup as the defender]] · **Both sides**: [[Transitions/Japanese Necktie Setup|Japanese Necktie Setup]]
+
 </section>
 
 

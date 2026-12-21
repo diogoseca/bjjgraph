@@ -160,6 +160,8 @@ Defending the Crucifix to Mount transition requires recognizing the brief window
 
 **Opponent's Starting Position**: [[Positions/Crucifix]] (Top)
 
+**Other side**: [[Transitions/Crucifix to Mount/Attacker|Crucifix to Mount as the attacker]] · **Both sides**: [[Transitions/Crucifix to Mount|Crucifix to Mount]]
+
 </section>
 
 

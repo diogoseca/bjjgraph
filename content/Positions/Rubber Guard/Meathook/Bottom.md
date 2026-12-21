@@ -175,6 +175,8 @@ Tactically, Meathook Bottom functions as a central hub in the 10th Planet submis
 
 Competition application requires understanding rule sets and opponent body types. In IBJJF competition where certain leg locks are restricted, Meathook's choke and joint lock options remain fully legal and highly effective. Against larger, stronger opponents, the position's mechanical leverage negates size advantages by removing their ability to use strength effectively. Against flexible opponents, transitions may occur more rapidly as they attempt athletic escapes that open attack opportunities.
 
+**Other side**: [[Positions/Rubber Guard/Meathook/Top|Meathook from the top]] · **Both sides**: [[Positions/Rubber Guard/Meathook|Meathook]]
+
 </section>
 
 

@@ -195,6 +195,8 @@ Strategically, the most effective defense combines grip denial with offensive pr
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Bottom)
 
+**Other side**: [[Transitions/Arm Drag Escape/Attacker|Arm Drag Escape as the attacker]] · **Both sides**: [[Transitions/Arm Drag Escape|Arm Drag Escape]]
+
 </section>
 
 

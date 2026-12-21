@@ -205,6 +205,8 @@ Strategically, the defender should recognize that the attacker must accomplish m
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
 
+**Other side**: [[Transitions/Front Headlock to Anaconda/Attacker|Front Headlock to Anaconda as the attacker]] · **Both sides**: [[Transitions/Front Headlock to Anaconda|Front Headlock to Anaconda]]
+
 </section>
 
 

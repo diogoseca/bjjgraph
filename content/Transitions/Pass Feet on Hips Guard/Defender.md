@@ -166,6 +166,8 @@ The defender in this transition is the guard player working to maintain feet-on-
 
 **Opponent's Starting Position**: [[Positions/Feet on Hips Guard]] (Top)
 
+**Other side**: [[Transitions/Pass Feet on Hips Guard/Attacker|Pass Feet on Hips Guard as the attacker]] · **Both sides**: [[Transitions/Pass Feet on Hips Guard|Pass Feet on Hips Guard]]
+
 </section>
 
 

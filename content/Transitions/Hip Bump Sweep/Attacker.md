@@ -239,6 +239,8 @@ The Hip Bump Sweep is also an excellent technique for developing timing, hip mob
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Hip Bump Sweep/Defender|Hip Bump Sweep as the defender]] · **Both sides**: [[Transitions/Hip Bump Sweep|Hip Bump Sweep]]
+
 </section>
 
 

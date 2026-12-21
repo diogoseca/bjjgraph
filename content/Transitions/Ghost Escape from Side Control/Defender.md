@@ -189,6 +189,8 @@ Defending the Ghost Escape to open guard means preventing the bottom player from
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Ghost Escape from Side Control/Attacker|Ghost Escape from Side Control as the attacker]] · **Both sides**: [[Transitions/Ghost Escape from Side Control|Ghost Escape from Side Control]]
+
 </section>
 
 

@@ -152,6 +152,8 @@ As the defender in this scenario, you are the bottom player in butterfly guard a
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard]] (Top)
 
+**Other side**: [[Transitions/Butterfly Guard to Half Butterfly/Attacker|Butterfly Guard to Half Butterfly as the attacker]] · **Both sides**: [[Transitions/Butterfly Guard to Half Butterfly|Butterfly Guard to Half Butterfly]]
+
 </section>
 
 

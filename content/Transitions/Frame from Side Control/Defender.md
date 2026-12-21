@@ -175,6 +175,8 @@ As the defender, you are the top player in Side Control attempting to complete y
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Frame from Side Control/Attacker|Frame from Side Control as the attacker]] · **Both sides**: [[Transitions/Frame from Side Control|Frame from Side Control]]
+
 </section>
 
 

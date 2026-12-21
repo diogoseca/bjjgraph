@@ -204,6 +204,8 @@ description: "Master Spider Guard Top in BJJ. Learn grip breaking, passing strat
 
 Spider Guard Top is the position where the top player is standing or on their knees facing an opponent who has established Spider Guard Bottom, with at least one sleeve grip and foot placement on the bicep or hip. This is a challenging guard-passing scenario that requires systematic grip breaking, posture control, and strategic movement to overcome the bottom player's distance management and sweeping threats. The top player must balance between staying safe from sweeps while creating passing opportunities through grip breaks, angle changes, and pressure application. Success in this position requires understanding the mechanics of Spider Guard control points and having a systematic approach to neutralizing the bottom player's offensive capabilities. The position is commonly encountered in both gi and competition settings, making it an essential skill for any serious BJJ practitioner. The fundamental principle from the top is that you must never attempt to pass while the opponent's grips are intact. Every successful passing sequence begins with grip destruction, followed by immediate forward pressure before the guard can be re-established. Understanding the energy asymmetry is also critical: the bottom player uses their legs against your arms, so fighting foot pressure with arm strength is a losing strategy that leads to rapid fatigue.
 
+**Other side**: [[Positions/Spider Guard/Bottom|Spider Guard from the bottom]] · **Both sides**: [[Positions/Spider Guard|Spider Guard]]
+
 </section>
 
 

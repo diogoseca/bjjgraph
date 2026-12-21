@@ -207,6 +207,8 @@ Maintaining Ashi Garami from the attacking perspective requires constant vigilan
 
 **From Position**: [[Positions/Ashi Garami]] (Bottom)
 
+**Other side**: [[Transitions/Ashi Garami Maintenance/Defender|Ashi Garami Maintenance as the defender]] · **Both sides**: [[Transitions/Ashi Garami Maintenance|Ashi Garami Maintenance]]
+
 </section>
 
 

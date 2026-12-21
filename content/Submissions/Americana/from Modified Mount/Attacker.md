@@ -218,6 +218,8 @@ Executing the Americana from Modified Mount leverages the position's asymmetric 
 **From Position**: [[Positions/Mount/Modified Mount]] (Top)
 
 
+**Other side**: [[Submissions/Americana/from Modified Mount/Defender|Americana from Modified Mount as the defender]] · **Both sides**: [[Submissions/Americana/from Modified Mount|Americana from Modified Mount]]
+
 </section>
 
 

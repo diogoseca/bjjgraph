@@ -164,6 +164,8 @@ From a strategic perspective, your best defense against the leg drag to mount ac
 
 **Opponent's Starting Position**: [[Positions/Leg Drag Control]] (Top)
 
+**Other side**: [[Transitions/Leg Drag to Mount/Attacker|Leg Drag to Mount as the attacker]] · **Both sides**: [[Transitions/Leg Drag to Mount|Leg Drag to Mount]]
+
 </section>
 
 

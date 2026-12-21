@@ -205,6 +205,8 @@ Execution requires disciplined footwork: small lateral steps at 45-degree angles
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Russian Tie to Back Take/Defender|Russian Tie to Back Take as the defender]] · **Both sides**: [[Transitions/Russian Tie to Back Take|Russian Tie to Back Take]]
+
 </section>
 
 

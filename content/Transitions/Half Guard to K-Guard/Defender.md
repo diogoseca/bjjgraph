@@ -160,6 +160,8 @@ Defending the Transition to K-Guard requires the top player to recognize the rec
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Half Guard to K-Guard/Attacker|Half Guard to K-Guard as the attacker]] · **Both sides**: [[Transitions/Half Guard to K-Guard|Half Guard to K-Guard]]
+
 </section>
 
 

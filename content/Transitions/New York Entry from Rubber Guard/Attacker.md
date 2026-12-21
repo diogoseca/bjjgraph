@@ -213,6 +213,8 @@ As the attacker executing the New York Entry from Rubber Guard, your objective i
 
 **From Position**: [[Positions/Rubber Guard]] (Bottom)
 
+**Other side**: [[Transitions/New York Entry from Rubber Guard/Defender|New York Entry from Rubber Guard as the defender]] · **Both sides**: [[Transitions/New York Entry from Rubber Guard|New York Entry from Rubber Guard]]
+
 </section>
 
 

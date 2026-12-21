@@ -162,6 +162,8 @@ The defender's primary strategic objective is to deny the bottom player the forw
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard]] (Bottom)
 
+**Other side**: [[Transitions/Butterfly Guard to X-Guard/Attacker|Butterfly Guard to X-Guard as the attacker]] · **Both sides**: [[Transitions/Butterfly Guard to X-Guard|Butterfly Guard to X-Guard]]
+
 </section>
 
 

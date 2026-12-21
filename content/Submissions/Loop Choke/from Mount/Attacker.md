@@ -212,6 +212,8 @@ The Loop Choke from Mount is a devastating gi-based blood choke that leverages t
 **From Position**: [[Positions/Mount]] (Top)
 
 
+**Other side**: [[Submissions/Loop Choke/from Mount/Defender|Loop Choke from Mount as the defender]] · **Both sides**: [[Submissions/Loop Choke/from Mount|Loop Choke from Mount]]
+
 </section>
 
 

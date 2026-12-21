@@ -207,6 +207,8 @@ As the top player executing this pass completion, your objective is to clear the
 
 **From Position**: [[Positions/Leg Hook]] (Top)
 
+**Other side**: [[Transitions/Leg Hook to Side Control/Defender|Leg Hook to Side Control as the defender]] · **Both sides**: [[Transitions/Leg Hook to Side Control|Leg Hook to Side Control]]
+
 </section>
 
 

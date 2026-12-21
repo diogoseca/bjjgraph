@@ -207,6 +207,8 @@ Executing the Counter from Estima Lock requires a systematic approach to escapin
 
 **From Position**: [[Positions/Estima Lock Control]] (Bottom)
 
+**Other side**: [[Transitions/Counter from Estima Lock/Defender|Counter from Estima Lock as the defender]] · **Both sides**: [[Transitions/Counter from Estima Lock|Counter from Estima Lock]]
+
 </section>
 
 

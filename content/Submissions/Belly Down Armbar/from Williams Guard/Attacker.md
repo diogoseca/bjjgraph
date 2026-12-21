@@ -208,6 +208,8 @@ Attacking with the belly down armbar from Williams Guard capitalizes on the arm 
 **From Position**: [[Positions/Williams Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from Williams Guard/Defender|Belly Down Armbar from Williams Guard as the defender]] · **Both sides**: [[Submissions/Belly Down Armbar/from Williams Guard|Belly Down Armbar from Williams Guard]]
+
 </section>
 
 

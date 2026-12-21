@@ -219,6 +219,8 @@ Maintain hip control through the joined knees as the feet circle. Once the knee 
 
 **From Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Leg Weave Pass/Defender|Leg Weave Pass as the defender]] · **Both sides**: [[Transitions/Leg Weave Pass|Leg Weave Pass]]
+
 </section>
 
 

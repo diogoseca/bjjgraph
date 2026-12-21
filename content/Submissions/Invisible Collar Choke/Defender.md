@@ -147,6 +147,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Invisible Collar]] (Bottom)
 
 
+**Other side**: [[Submissions/Invisible Collar Choke/Attacker|Invisible Collar Choke as the attacker]] · **Both sides**: [[Submissions/Invisible Collar Choke|Invisible Collar Choke]]
+
 </section>
 
 

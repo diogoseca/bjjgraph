@@ -160,6 +160,8 @@ As the defender against the Reversal from Body Lock, you are the body lock holde
 
 **Opponent's Starting Position**: [[Positions/Body Lock]] (Bottom)
 
+**Other side**: [[Transitions/Reversal from Body Lock/Attacker|Reversal from Body Lock as the attacker]] · **Both sides**: [[Transitions/Reversal from Body Lock|Reversal from Body Lock]]
+
 </section>
 
 

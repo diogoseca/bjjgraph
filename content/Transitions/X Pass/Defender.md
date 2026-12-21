@@ -189,6 +189,8 @@ Make an early escape from the passing angle by keeping a forearm at the shoulder
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Top)
 
+**Other side**: [[Transitions/X Pass/Attacker|X Pass as the attacker]] · **Both sides**: [[Transitions/X Pass|X Pass]]
+
 </section>
 
 

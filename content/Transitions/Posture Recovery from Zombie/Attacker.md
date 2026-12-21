@@ -229,6 +229,8 @@ An early escape from the arm pummel keeps the elbow inside before the New York o
 
 **From Position**: [[Positions/Rubber Guard/Zombie]] (Top)
 
+**Other side**: [[Transitions/Posture Recovery from Zombie/Defender|Posture Recovery from Zombie as the defender]] · **Both sides**: [[Transitions/Posture Recovery from Zombie|Posture Recovery from Zombie]]
+
 </section>
 
 

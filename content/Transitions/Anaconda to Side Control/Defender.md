@@ -181,6 +181,8 @@ As the defender against the Anaconda to Side Control transition, you are already
 
 **Opponent's Starting Position**: [[Positions/Anaconda Control]] (Top)
 
+**Other side**: [[Transitions/Anaconda to Side Control/Attacker|Anaconda to Side Control as the attacker]] · **Both sides**: [[Transitions/Anaconda to Side Control|Anaconda to Side Control]]
+
 </section>
 
 

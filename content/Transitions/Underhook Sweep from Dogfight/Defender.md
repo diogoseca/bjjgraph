@@ -191,6 +191,8 @@ As the defender against the Underhook Sweep from Dogfight, you are the top playe
 
 **Opponent's Starting Position**: [[Positions/Dogfight Position]] (Bottom)
 
+**Other side**: [[Transitions/Underhook Sweep from Dogfight/Attacker|Underhook Sweep from Dogfight as the attacker]] · **Both sides**: [[Transitions/Underhook Sweep from Dogfight|Underhook Sweep from Dogfight]]
+
 </section>
 
 

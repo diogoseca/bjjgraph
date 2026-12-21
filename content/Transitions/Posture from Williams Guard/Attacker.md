@@ -186,6 +186,8 @@ Executing posture recovery from Williams Guard requires addressing the shoulder 
 
 **From Position**: [[Positions/Williams Guard]] (Top)
 
+**Other side**: [[Transitions/Posture from Williams Guard/Defender|Posture from Williams Guard as the defender]] · **Both sides**: [[Transitions/Posture from Williams Guard|Posture from Williams Guard]]
+
 </section>
 
 

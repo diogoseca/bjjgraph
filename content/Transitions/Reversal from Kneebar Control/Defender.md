@@ -160,6 +160,8 @@ Defending the reversal from kneebar control requires the top player to recognize
 
 **Opponent's Starting Position**: [[Positions/Kneebar Control]] (Bottom)
 
+**Other side**: [[Transitions/Reversal from Kneebar Control/Attacker|Reversal from Kneebar Control as the attacker]] · **Both sides**: [[Transitions/Reversal from Kneebar Control|Reversal from Kneebar Control]]
+
 </section>
 
 

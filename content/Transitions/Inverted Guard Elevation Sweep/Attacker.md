@@ -190,6 +190,8 @@ Strategically, this sweep functions as a high-reward option within the Inverted 
 
 **From Position**: [[Positions/Inverted Guard]] (Bottom)
 
+**Other side**: [[Transitions/Inverted Guard Elevation Sweep/Defender|Inverted Guard Elevation Sweep as the defender]] · **Both sides**: [[Transitions/Inverted Guard Elevation Sweep|Inverted Guard Elevation Sweep]]
+
 </section>
 
 

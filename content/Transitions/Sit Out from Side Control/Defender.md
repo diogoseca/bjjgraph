@@ -165,6 +165,8 @@ As the top player in side control, defending against the sit-out requires recogn
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Sit Out from Side Control/Attacker|Sit Out from Side Control as the attacker]] · **Both sides**: [[Transitions/Sit Out from Side Control|Sit Out from Side Control]]
+
 </section>
 
 

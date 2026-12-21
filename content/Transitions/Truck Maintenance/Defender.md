@@ -191,6 +191,8 @@ Defending against truck maintenance requires a systematic approach to dismantlin
 
 **Opponent's Starting Position**: [[Positions/Twister Control/Truck]] (Top)
 
+**Other side**: [[Transitions/Truck Maintenance/Attacker|Truck Maintenance as the attacker]] · **Both sides**: [[Transitions/Truck Maintenance|Truck Maintenance]]
+
 </section>
 
 

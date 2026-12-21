@@ -160,6 +160,8 @@ Defending against float passing requires a fundamentally different approach than
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Top)
 
+**Other side**: [[Transitions/Float Passing/Attacker|Float Passing as the attacker]] · **Both sides**: [[Transitions/Float Passing|Float Passing]]
+
 </section>
 
 

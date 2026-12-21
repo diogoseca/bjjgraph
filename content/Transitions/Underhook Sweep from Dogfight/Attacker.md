@@ -223,6 +223,8 @@ As the attacker executing the Underhook Sweep from Dogfight, you are the bottom 
 
 **From Position**: [[Positions/Dogfight Position]] (Bottom)
 
+**Other side**: [[Transitions/Underhook Sweep from Dogfight/Defender|Underhook Sweep from Dogfight as the defender]] · **Both sides**: [[Transitions/Underhook Sweep from Dogfight|Underhook Sweep from Dogfight]]
+
 </section>
 
 

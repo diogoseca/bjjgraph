@@ -202,6 +202,8 @@ The Armbar from Side Control represents a high-percentage submission from one of
 **From Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Armbar/from Side Control/Defender|Armbar from Side Control as the defender]] · **Both sides**: [[Submissions/Armbar/from Side Control|Armbar from Side Control]]
+
 </section>
 
 

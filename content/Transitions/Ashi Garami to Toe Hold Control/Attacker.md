@@ -201,6 +201,8 @@ Because the toe hold attacks ligaments quickly, control discipline matters more 
 
 **From Position**: [[Positions/Ashi Garami]] (Bottom)
 
+**Other side**: [[Transitions/Ashi Garami to Toe Hold Control/Defender|Ashi Garami to Toe Hold Control as the defender]] · **Both sides**: [[Transitions/Ashi Garami to Toe Hold Control|Ashi Garami to Toe Hold Control]]
+
 </section>
 
 

@@ -238,6 +238,8 @@ Attacking the rear naked choke from mounted crucifix combines the positional dom
 **From Position**: [[Positions/Mount/Mounted Crucifix]] (Top)
 
 
+**Other side**: [[Submissions/Rear Naked Choke/from Mounted Crucifix/Defender|Rear Naked Choke from Mounted Crucifix as the defender]] · **Both sides**: [[Submissions/Rear Naked Choke/from Mounted Crucifix|Rear Naked Choke from Mounted Crucifix]]
+
 </section>
 
 

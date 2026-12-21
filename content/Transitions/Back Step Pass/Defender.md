@@ -172,6 +172,8 @@ Successful defense requires reading the passer's weight shifts and stance change
 
 **Opponent's Starting Position**: [[Positions/Inverted Guard]] (Top)
 
+**Other side**: [[Transitions/Back Step Pass/Attacker|Back Step Pass as the attacker]] · **Both sides**: [[Transitions/Back Step Pass|Back Step Pass]]
+
 </section>
 
 

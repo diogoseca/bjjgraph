@@ -160,6 +160,8 @@ Defending against the Worm to Squid Guard transition requires recognizing the re
 
 **Opponent's Starting Position**: [[Positions/Worm Guard]] (Bottom)
 
+**Other side**: [[Transitions/Worm to Squid Guard/Attacker|Worm to Squid Guard as the attacker]] · **Both sides**: [[Transitions/Worm to Squid Guard|Worm to Squid Guard]]
+
 </section>
 
 

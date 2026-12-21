@@ -185,6 +185,8 @@ At competition level, defending the mounted triangle demands composure under ext
 
 **Opponent's Starting Position**: [[Positions/Mount/3-4 Mount]] (Top)
 
+**Other side**: [[Transitions/Triangle from Mount/Attacker|Triangle from Mount as the attacker]] · **Both sides**: [[Transitions/Triangle from Mount|Triangle from Mount]]
+
 </section>
 
 

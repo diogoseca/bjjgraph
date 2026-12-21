@@ -190,6 +190,8 @@ The biomechanics of triangle control favor the bottom practitioner significantly
 
 The submission chain available from triangle control represents one of the most complete offensive systems in guard work. When the opponent defends the choke by posturing, the armbar becomes immediately available. When they stack forward, the omoplata opens. When they extract the trapped arm, back takes present themselves. This three-directional attack system means that every defensive response creates a new vulnerability, placing the defender in a perpetual dilemma that only deepens as fatigue accumulates under sustained choking pressure.
 
+**Other side**: [[Positions/Triangle Control/Top|Triangle Control from the top]] · **Both sides**: [[Positions/Triangle Control|Triangle Control]]
+
 </section>
 
 
@@ -271,7 +273,7 @@ The submission chain available from triangle control represents one of the most 
 
 
 **If opponent attempts to posture up vertically or pull head back:**
-- Execute **[[Submissions/Triangle Choke/Attacker|Triangle Choke]]** → [[game-over]] (Probability: 75%)
+- Execute **[[Submissions/Triangle Choke|Triangle Choke]]** → [[game-over]] (Probability: 75%)
 - Execute **[[Transitions/Triangle to Armbar/Attacker|Triangle to Armbar]]** → [[Positions/Armbar Control]] (Probability: 70%)
 
 

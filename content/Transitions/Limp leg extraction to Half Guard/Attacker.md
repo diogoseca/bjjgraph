@@ -184,6 +184,8 @@ Advanced practitioners recognize this escape as part of a larger defensive syste
 
 **From Position**: [[Positions/Leg Knot]] (Bottom)
 
+**Other side**: [[Transitions/Limp leg extraction to Half Guard/Defender|Limp leg extraction to Half Guard as the defender]] · **Both sides**: [[Transitions/Limp leg extraction to Half Guard|Limp leg extraction to Half Guard]]
+
 </section>
 
 

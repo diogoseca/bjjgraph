@@ -217,6 +217,8 @@ From the attacker's perspective, the arm drag from clinch is a high-efficiency t
 
 **From Position**: [[Positions/Clinch]] (Bottom)
 
+**Other side**: [[Transitions/Arm Drag from Clinch/Defender|Arm Drag from Clinch as the defender]] · **Both sides**: [[Transitions/Arm Drag from Clinch|Arm Drag from Clinch]]
+
 </section>
 
 

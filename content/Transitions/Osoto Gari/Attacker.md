@@ -205,6 +205,8 @@ Osoto Gari (Major Outer Reap) is a fundamental judo throw that has been successf
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Osoto Gari/Defender|Osoto Gari as the defender]] · **Both sides**: [[Transitions/Osoto Gari|Osoto Gari]]
+
 </section>
 
 

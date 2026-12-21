@@ -202,6 +202,8 @@ Defending the Americana from Shoulder of Justice requires discipline under extre
 **Opponent's Starting Position**: [[Positions/Shoulder of Justice]] (Top)
 
 
+**Other side**: [[Submissions/Americana/from Shoulder of Justice/Attacker|Americana from Shoulder of Justice as the attacker]] · **Both sides**: [[Submissions/Americana/from Shoulder of Justice|Americana from Shoulder of Justice]]
+
 </section>
 
 

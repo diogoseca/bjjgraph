@@ -188,6 +188,8 @@ The key challenge is maintaining constant pressure and connection while changing
 
 **From Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Turtle to Matrix/Defender|Turtle to Matrix as the defender]] · **Both sides**: [[Transitions/Turtle to Matrix|Turtle to Matrix]]
+
 </section>
 
 

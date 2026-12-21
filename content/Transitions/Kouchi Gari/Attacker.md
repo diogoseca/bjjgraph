@@ -215,6 +215,8 @@ As the attacker executing Kouchi Gari, your primary objective is to remove your 
 
 **From Position**: [[Positions/Clinch]] (Top)
 
+**Other side**: [[Transitions/Kouchi Gari/Defender|Kouchi Gari as the defender]] · **Both sides**: [[Transitions/Kouchi Gari|Kouchi Gari]]
+
 </section>
 
 

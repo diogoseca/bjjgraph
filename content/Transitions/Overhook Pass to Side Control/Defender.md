@@ -160,6 +160,8 @@ Defending the Overhook Pass to Side Control requires early recognition and proac
 
 **Opponent's Starting Position**: [[Positions/Overhook Control]] (Top)
 
+**Other side**: [[Transitions/Overhook Pass to Side Control/Attacker|Overhook Pass to Side Control as the attacker]] · **Both sides**: [[Transitions/Overhook Pass to Side Control|Overhook Pass to Side Control]]
+
 </section>
 
 

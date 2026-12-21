@@ -185,6 +185,8 @@ Advanced defenders develop the ability to counterattack during the finish phase 
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Top)
 
+**Other side**: [[Transitions/Double Leg Finish/Attacker|Double Leg Finish as the attacker]] · **Both sides**: [[Transitions/Double Leg Finish|Double Leg Finish]]
+
 </section>
 
 

@@ -183,6 +183,8 @@ The defender's priority hierarchy is clear: first prevent seatbelt grip establis
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Turtle to Back Take/Attacker|Turtle to Back Take as the attacker]] · **Both sides**: [[Transitions/Turtle to Back Take|Turtle to Back Take]]
+
 </section>
 
 

@@ -209,6 +209,8 @@ Timing is everything. The cleanest entry happens when the opponent's posture is 
 
 **From Position**: [[Positions/Rubber Guard]] (Bottom)
 
+**Other side**: [[Transitions/New York Control Entry from Rubber Guard/Defender|New York Control Entry from Rubber Guard as the defender]] · **Both sides**: [[Transitions/New York Control Entry from Rubber Guard|New York Control Entry from Rubber Guard]]
+
 </section>
 
 

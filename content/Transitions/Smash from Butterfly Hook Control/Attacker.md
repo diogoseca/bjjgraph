@@ -186,6 +186,8 @@ The Butterfly Smash from the attacker's perspective is a pressure-based guard ne
 
 **From Position**: [[Positions/Butterfly Guard/Butterfly Hook Control]] (Top)
 
+**Other side**: [[Transitions/Smash from Butterfly Hook Control/Defender|Smash from Butterfly Hook Control as the defender]] · **Both sides**: [[Transitions/Smash from Butterfly Hook Control|Smash from Butterfly Hook Control]]
+
 </section>
 
 

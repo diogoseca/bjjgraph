@@ -171,6 +171,8 @@ The position's offensive power stems from its ability to generate multiple high-
 
 Successful inverted lasso guard bottom requires understanding that inversion is a transitional state rather than a holding position. Staying inverted too long drains energy and reduces effectiveness. The goal is to use the inverted angle to initiate a technique, then complete it while returning to more stable positions. This constant flow between upright and inverted creates offensive pressure that is difficult to defend systematically.
 
+**Other side**: [[Positions/Lasso Guard/Inverted Lasso Guard/Top|Inverted Lasso Guard from the top]] · **Both sides**: [[Positions/Lasso Guard/Inverted Lasso Guard|Inverted Lasso Guard]]
+
 </section>
 
 
@@ -227,7 +229,7 @@ Successful inverted lasso guard bottom requires understanding that inversion is 
 <p class="section-subtitle">What should you do from Inverted Lasso Guard (Bottom)?</p>
 
 **If opponent maintains upright posture with weight back, resisting the inversion:**
-- Execute **[[Hip Bump Sweep V2/Attacker|Hip Bump Sweep V2]]** → [[Positions/Mount]] (Probability: 65%)
+- Execute **Hip Bump Sweep V2** → [[Positions/Mount]] (Probability: 65%)
 - Execute **[[Transitions/Single Leg X Entry/Attacker|Single Leg X Entry]]** → [[Positions/X-Guard/Single Leg X-Guard]] (Probability: 55%)
 
 

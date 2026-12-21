@@ -160,6 +160,8 @@ As the defender facing a bull pass from your collar sleeve guard, your primary o
 
 **Opponent's Starting Position**: [[Positions/Collar Sleeve Guard]] (Top)
 
+**Other side**: [[Transitions/Bull Pass from Collar Sleeve/Attacker|Bull Pass from Collar Sleeve as the attacker]] · **Both sides**: [[Transitions/Bull Pass from Collar Sleeve|Bull Pass from Collar Sleeve]]
+
 </section>
 
 

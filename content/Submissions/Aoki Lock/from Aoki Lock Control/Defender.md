@@ -208,6 +208,8 @@ Begin an escape while the hand enclosure and hip connection are still loose. Rel
 **Opponent's Starting Position**: [[Positions/Aoki Lock Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Aoki Lock/from Aoki Lock Control/Attacker|Aoki Lock from Aoki Lock Control as the attacker]] · **Both sides**: [[Submissions/Aoki Lock/from Aoki Lock Control|Aoki Lock from Aoki Lock Control]]
+
 </section>
 
 

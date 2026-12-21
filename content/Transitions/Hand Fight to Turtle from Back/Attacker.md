@@ -223,6 +223,8 @@ As the practitioner trapped in back control, your primary objective is to system
 
 **From Position**: [[Positions/Back Control]] (Bottom)
 
+**Other side**: [[Transitions/Hand Fight to Turtle from Back/Defender|Hand Fight to Turtle from Back as the defender]] · **Both sides**: [[Transitions/Hand Fight to Turtle from Back|Hand Fight to Turtle from Back]]
+
 </section>
 
 

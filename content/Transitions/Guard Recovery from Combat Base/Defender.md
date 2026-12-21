@@ -152,6 +152,8 @@ As the top player in combat base, your opponent's guard recovery attempt represe
 
 **Opponent's Starting Position**: [[Positions/Combat Base]] (Bottom)
 
+**Other side**: [[Transitions/Guard Recovery from Combat Base/Attacker|Guard Recovery from Combat Base as the attacker]] · **Both sides**: [[Transitions/Guard Recovery from Combat Base|Guard Recovery from Combat Base]]
+
 </section>
 
 

@@ -160,6 +160,8 @@ Defending the North-South Recovery from Jailbreak requires the bottom player to 
 
 **Opponent's Starting Position**: [[Positions/Jailbreak]] (Top)
 
+**Other side**: [[Transitions/North-South Recovery from Jailbreak/Attacker|North-South Recovery from Jailbreak as the attacker]] · **Both sides**: [[Transitions/North-South Recovery from Jailbreak|North-South Recovery from Jailbreak]]
+
 </section>
 
 

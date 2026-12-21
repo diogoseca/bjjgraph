@@ -216,6 +216,8 @@ The Americana from Side Control exemplifies the principle of positional dominanc
 **From Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Americana/from Side Control/Defender|Americana from Side Control as the defender]] · **Both sides**: [[Submissions/Americana/from Side Control|Americana from Side Control]]
+
 </section>
 
 

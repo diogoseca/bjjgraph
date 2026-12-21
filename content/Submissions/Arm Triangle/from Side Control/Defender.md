@@ -212,6 +212,8 @@ Defending the arm triangle from side control requires awareness of your near arm
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Arm Triangle/from Side Control/Attacker|Arm Triangle from Side Control as the attacker]] · **Both sides**: [[Submissions/Arm Triangle/from Side Control|Arm Triangle from Side Control]]
+
 </section>
 
 

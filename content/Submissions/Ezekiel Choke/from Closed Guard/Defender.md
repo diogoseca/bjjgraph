@@ -186,6 +186,8 @@ Defending the Ezekiel Choke from closed guard bottom requires early recognition 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Top)
 
 
+**Other side**: [[Submissions/Ezekiel Choke/from Closed Guard/Attacker|Ezekiel Choke from Closed Guard as the attacker]] · **Both sides**: [[Submissions/Ezekiel Choke/from Closed Guard|Ezekiel Choke from Closed Guard]]
+
 </section>
 
 

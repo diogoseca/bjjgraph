@@ -163,6 +163,8 @@ Timing is critical because the top-down angle makes late-stage Kimura defense fa
 **Opponent's Starting Position**: [[Positions/Mount/High Mount]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from High Mount/Attacker|Kimura from High Mount as the attacker]] · **Both sides**: [[Submissions/Kimura/from High Mount|Kimura from High Mount]]
+
 </section>
 
 

@@ -232,6 +232,8 @@ As the attacker, your job is to recognize a straight, planted, or gripping hand 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Wrist Lock/Defender|Wrist Lock as the defender]] · **Both sides**: [[Submissions/Wrist Lock|Wrist Lock]]
+
 </section>
 
 

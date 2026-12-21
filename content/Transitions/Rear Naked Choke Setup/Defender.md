@@ -185,6 +185,8 @@ Strategically, your defensive priorities follow a strict hierarchy: protect the 
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
 
+**Other side**: [[Transitions/Rear Naked Choke Setup/Attacker|Rear Naked Choke Setup as the attacker]] · **Both sides**: [[Transitions/Rear Naked Choke Setup|Rear Naked Choke Setup]]
+
 </section>
 
 

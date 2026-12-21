@@ -173,6 +173,8 @@ As the defender facing an opponent attempting to establish double sleeve guard, 
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Open Guard to Double Sleeve Guard/Attacker|Open Guard to Double Sleeve Guard as the attacker]] · **Both sides**: [[Transitions/Open Guard to Double Sleeve Guard|Open Guard to Double Sleeve Guard]]
+
 </section>
 
 

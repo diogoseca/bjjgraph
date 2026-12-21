@@ -211,6 +211,8 @@ What makes the arm drag sweep particularly powerful in modern BJJ is its adaptab
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Arm Drag Sweep/Defender|Arm Drag Sweep as the defender]] · **Both sides**: [[Transitions/Arm Drag Sweep|Arm Drag Sweep]]
+
 </section>
 
 

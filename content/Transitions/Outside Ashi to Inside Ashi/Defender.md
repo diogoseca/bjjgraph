@@ -152,6 +152,8 @@ As the defender against the Outside Ashi to Inside Ashi transition, you are the 
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Outside Ashi to Inside Ashi/Attacker|Outside Ashi to Inside Ashi as the attacker]] · **Both sides**: [[Transitions/Outside Ashi to Inside Ashi|Outside Ashi to Inside Ashi]]
+
 </section>
 
 

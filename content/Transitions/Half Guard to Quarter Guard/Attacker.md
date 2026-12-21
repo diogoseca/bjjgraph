@@ -180,6 +180,8 @@ As the attacker executing the Transition to Quarter Guard, your objective is to 
 
 **From Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Half Guard to Quarter Guard/Defender|Half Guard to Quarter Guard as the defender]] · **Both sides**: [[Transitions/Half Guard to Quarter Guard|Half Guard to Quarter Guard]]
+
 </section>
 
 

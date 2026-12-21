@@ -186,6 +186,8 @@ As the attacker executing the Standing Escape from SLX, your primary objective i
 
 **From Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Top)
 
+**Other side**: [[Transitions/Standing Escape from SLX/Defender|Standing Escape from SLX as the defender]] · **Both sides**: [[Transitions/Standing Escape from SLX|Standing Escape from SLX]]
+
 </section>
 
 

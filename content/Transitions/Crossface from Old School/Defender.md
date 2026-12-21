@@ -152,6 +152,8 @@ As the defender against the Crossface from Old School, you are in Old School Bot
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Old School]] (Top)
 
+**Other side**: [[Transitions/Crossface from Old School/Attacker|Crossface from Old School as the attacker]] · **Both sides**: [[Transitions/Crossface from Old School|Crossface from Old School]]
+
 </section>
 
 

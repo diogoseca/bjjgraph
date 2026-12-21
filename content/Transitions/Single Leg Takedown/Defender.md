@@ -181,6 +181,8 @@ Defending the Single Leg Takedown requires a layered defensive framework that be
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Top)
 
+**Other side**: [[Transitions/Single Leg Takedown/Attacker|Single Leg Takedown as the attacker]] · **Both sides**: [[Transitions/Single Leg Takedown|Single Leg Takedown]]
+
 </section>
 
 

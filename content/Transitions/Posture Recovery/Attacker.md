@@ -207,6 +207,8 @@ As the top player executing Posture Recovery, your objective is to systematicall
 
 **From Position**: [[Positions/Closed Guard]] (Top)
 
+**Other side**: [[Transitions/Posture Recovery/Defender|Posture Recovery as the defender]] · **Both sides**: [[Transitions/Posture Recovery|Posture Recovery]]
+
 </section>
 
 

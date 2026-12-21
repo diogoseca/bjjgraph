@@ -186,6 +186,8 @@ The straighten leg kneebar defense is your primary response when an opponent est
 
 **From Position**: [[Positions/Kneebar Control]] (Bottom)
 
+**Other side**: [[Transitions/Straighten Leg Kneebar Defense/Defender|Straighten Leg Kneebar Defense as the defender]] · **Both sides**: [[Transitions/Straighten Leg Kneebar Defense|Straighten Leg Kneebar Defense]]
+
 </section>
 
 

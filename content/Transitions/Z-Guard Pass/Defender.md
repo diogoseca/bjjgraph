@@ -181,6 +181,8 @@ The Z-Guard Pass defender is the bottom player who must maintain the elevated kn
 
 **Opponent's Starting Position**: [[Positions/Z-Guard]] (Top)
 
+**Other side**: [[Transitions/Z-Guard Pass/Attacker|Z-Guard Pass as the attacker]] · **Both sides**: [[Transitions/Z-Guard Pass|Z-Guard Pass]]
+
 </section>
 
 

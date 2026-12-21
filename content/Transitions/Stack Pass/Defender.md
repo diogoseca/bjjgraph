@@ -193,6 +193,8 @@ The defender must understand the three critical windows for defense: before the 
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Top)
 
+**Other side**: [[Transitions/Stack Pass/Attacker|Stack Pass as the attacker]] · **Both sides**: [[Transitions/Stack Pass|Stack Pass]]
+
 </section>
 
 

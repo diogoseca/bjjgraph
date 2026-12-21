@@ -190,6 +190,8 @@ The back step is particularly valuable against modern leg lock systems where pra
 
 **From Position**: [[Positions/Inverted Guard]] (Top)
 
+**Other side**: [[Transitions/Back Step Pass/Defender|Back Step Pass as the defender]] · **Both sides**: [[Transitions/Back Step Pass|Back Step Pass]]
+
 </section>
 
 

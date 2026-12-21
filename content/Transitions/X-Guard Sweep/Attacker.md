@@ -211,6 +211,8 @@ The X-Guard Sweep is a fundamental attacking technique from X-Guard that uses su
 
 **From Position**: [[Positions/X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/X-Guard Sweep/Defender|X-Guard Sweep as the defender]] · **Both sides**: [[Transitions/X-Guard Sweep|X-Guard Sweep]]
+
 </section>
 
 

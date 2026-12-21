@@ -219,6 +219,8 @@ The arm escape comes before hip control for the pass: recover the elbow from the
 
 **From Position**: [[Positions/Rubber Guard/Crackhead Control]] (Top)
 
+**Other side**: [[Transitions/Arm Extraction and Pass/Defender|Arm Extraction and Pass as the defender]] · **Both sides**: [[Transitions/Arm Extraction and Pass|Arm Extraction and Pass]]
+
 </section>
 
 

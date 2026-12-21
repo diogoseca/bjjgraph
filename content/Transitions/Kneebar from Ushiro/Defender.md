@@ -164,6 +164,8 @@ The fundamental defensive dilemma is that protecting your heel from heel hook ex
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Kneebar from Ushiro/Attacker|Kneebar from Ushiro as the attacker]] · **Both sides**: [[Transitions/Kneebar from Ushiro|Kneebar from Ushiro]]
+
 </section>
 
 

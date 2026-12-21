@@ -230,6 +230,8 @@ For a separately established top-side finish, chest pressure helps keep the trap
 **From Position**: [[Positions/Hindulotine]] (Bottom)
 
 
+**Other side**: [[Submissions/Arm Triangle/from Hindulotine/Defender|Arm Triangle from Hindulotine as the defender]] · **Both sides**: [[Submissions/Arm Triangle/from Hindulotine|Arm Triangle from Hindulotine]]
+
 </section>
 
 

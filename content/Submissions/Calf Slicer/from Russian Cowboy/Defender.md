@@ -176,6 +176,8 @@ The critical defensive window is narrow — once the attacker has their shin ful
 **Opponent's Starting Position**: [[Positions/Russian Cowboy]] (Top)
 
 
+**Other side**: [[Submissions/Calf Slicer/from Russian Cowboy/Attacker|Calf Slicer from Russian Cowboy as the attacker]] · **Both sides**: [[Submissions/Calf Slicer/from Russian Cowboy|Calf Slicer from Russian Cowboy]]
+
 </section>
 
 

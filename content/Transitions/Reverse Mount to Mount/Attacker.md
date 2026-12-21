@@ -188,6 +188,8 @@ The attacker's decision-making centers on two variables: which direction to spin
 
 **From Position**: [[Positions/Reverse Mount]] (Top)
 
+**Other side**: [[Transitions/Reverse Mount to Mount/Defender|Reverse Mount to Mount as the defender]] · **Both sides**: [[Transitions/Reverse Mount to Mount|Reverse Mount to Mount]]
+
 </section>
 
 

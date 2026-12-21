@@ -178,6 +178,8 @@ When caught in a developing ringworm entry, the defender should prioritize addre
 
 **Opponent's Starting Position**: [[Positions/Lapel Guard]] (Bottom)
 
+**Other side**: [[Transitions/Ringworm Guard Entry/Attacker|Ringworm Guard Entry as the attacker]] · **Both sides**: [[Transitions/Ringworm Guard Entry|Ringworm Guard Entry]]
+
 </section>
 
 

@@ -184,6 +184,8 @@ The transition to Half Guard specifically is chosen because it allows you to imm
 
 **From Position**: [[Positions/Inside Sankaku]] (Bottom)
 
+**Other side**: [[Transitions/Frame and Extract to Half Guard/Defender|Frame and Extract to Half Guard as the defender]] · **Both sides**: [[Transitions/Frame and Extract to Half Guard|Frame and Extract to Half Guard]]
+
 </section>
 
 

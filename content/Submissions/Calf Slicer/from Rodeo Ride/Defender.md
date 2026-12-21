@@ -174,6 +174,8 @@ Defending the Calf Slicer from Rodeo Ride requires immediate recognition of the 
 **Opponent's Starting Position**: [[Positions/Rodeo Ride]] (Top)
 
 
+**Other side**: [[Submissions/Calf Slicer/from Rodeo Ride/Attacker|Calf Slicer from Rodeo Ride as the attacker]] · **Both sides**: [[Submissions/Calf Slicer/from Rodeo Ride|Calf Slicer from Rodeo Ride]]
+
 </section>
 
 

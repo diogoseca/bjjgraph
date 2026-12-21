@@ -192,6 +192,8 @@ As the bottom player executing the Overhook to Half Guard transition, your objec
 
 **From Position**: [[Positions/Overhook Control]] (Bottom)
 
+**Other side**: [[Transitions/Overhook to Half Guard/Defender|Overhook to Half Guard as the defender]] · **Both sides**: [[Transitions/Overhook to Half Guard|Overhook to Half Guard]]
+
 </section>
 
 

@@ -200,6 +200,8 @@ Armbar Control Top is accessible from multiple positions including mount, guard,
 
 Jiu-Jitsu Breakdowns describes an armbar grip-break phase in which the attacker's leg figure-four separates the defender's joined hands while the attacker keeps the arm grips. This is an observation of grip separation; the later finishing configuration is a separate phase whose mechanics the narration does not fully explain. Narration: [Jiu-Jitsu Breakdowns, 12:08.2–12:29.6](https://www.youtube.com/watch?v=9i2nf6N0O-k&t=728s).
 
+**Other side**: [[Positions/Armbar Control/Bottom|Armbar Control from the bottom]] · **Both sides**: [[Positions/Armbar Control|Armbar Control]]
+
 </section>
 
 
@@ -299,7 +301,7 @@ Jiu-Jitsu Breakdowns describes an armbar grip-break phase in which the attacker'
 
 **If opponent attempts to roll through or turn into the submission:**
 - Execute **[[Transitions/Belly Down Armbar Transition/Attacker|Belly Down Armbar Transition]]** → [[Submissions/Belly Down Armbar]] (Probability: 55%)
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 40%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 40%)
 
 
 **If opponent creates space under hips and attempts to pull arm back toward their body:**

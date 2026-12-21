@@ -208,6 +208,8 @@ Executing the kneebar from inside ashi-garami requires transitioning from standa
 **From Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
 
 
+**Other side**: [[Submissions/Kneebar/from Inside Ashi-Garami/Defender|Kneebar from Inside Ashi-Garami as the defender]] · **Both sides**: [[Submissions/Kneebar/from Inside Ashi-Garami|Kneebar from Inside Ashi-Garami]]
+
 </section>
 
 

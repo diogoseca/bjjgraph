@@ -152,6 +152,8 @@ As the defender against the Guard Pass from Leg Entanglement, you are the bottom
 
 **Opponent's Starting Position**: [[Positions/Leg Entanglement]] (Top)
 
+**Other side**: [[Transitions/Guard Pass from Leg Entanglement/Attacker|Guard Pass from Leg Entanglement as the attacker]] · **Both sides**: [[Transitions/Guard Pass from Leg Entanglement|Guard Pass from Leg Entanglement]]
+
 </section>
 
 

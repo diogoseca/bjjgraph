@@ -156,6 +156,8 @@ Defense against DLR sweeps is not purely reactive. The best defenders proactivel
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard]] (Bottom)
 
+**Other side**: [[Transitions/De La Riva Sweep/Attacker|De La Riva Sweep as the attacker]] · **Both sides**: [[Transitions/De La Riva Sweep|De La Riva Sweep]]
+
 </section>
 
 

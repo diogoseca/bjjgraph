@@ -164,6 +164,8 @@ If prevention fails and the entanglement begins forming, your defensive prioriti
 
 **Opponent's Starting Position**: [[Positions/Inverted Guard]] (Bottom)
 
+**Other side**: [[Transitions/50-50 Entry/Attacker|50-50 Entry as the attacker]] · **Both sides**: [[Transitions/50-50 Entry|50-50 Entry]]
+
 </section>
 
 

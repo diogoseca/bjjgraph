@@ -160,6 +160,8 @@ As the bottom player maintaining clamp guard, your goal during the opponent's ex
 
 **Opponent's Starting Position**: [[Positions/Clamp Guard]] (Top)
 
+**Other side**: [[Transitions/Arm Extraction from Clamp Guard/Attacker|Arm Extraction from Clamp Guard as the attacker]] · **Both sides**: [[Transitions/Arm Extraction from Clamp Guard|Arm Extraction from Clamp Guard]]
+
 </section>
 
 

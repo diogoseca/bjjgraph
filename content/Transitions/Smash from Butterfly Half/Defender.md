@@ -181,6 +181,8 @@ The defender in the Smash from Butterfly Half is the bottom player in butterfly 
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Butterfly Half Guard]] (Top)
 
+**Other side**: [[Transitions/Smash from Butterfly Half/Attacker|Smash from Butterfly Half as the attacker]] · **Both sides**: [[Transitions/Smash from Butterfly Half|Smash from Butterfly Half]]
+
 </section>
 
 

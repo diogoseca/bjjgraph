@@ -182,6 +182,8 @@ From this position the defensive priorities are non-negotiable and ordered: prot
 
 This position is one of the more dangerous defensive scenarios in modern no-gi grappling because catastrophic knee damage can occur within seconds if the opponent secures the heel and applies rotation. Calm, systematic defense beats explosive panic: thrashing against a secured heel grip feeds the very rotation that finishes the lock. Understanding Inside Ashi-Garami from the bottom is essential for anyone training leg locks safely, and the escapes here transfer directly to defending saddle, 50-50, and outside ashi.
 
+**Other side**: [[Positions/Ashi Garami/Inside Ashi-Garami/Top|Inside Ashi-Garami from the top]] · **Both sides**: [[Positions/Ashi Garami/Inside Ashi-Garami|Inside Ashi-Garami]]
+
 </section>
 
 

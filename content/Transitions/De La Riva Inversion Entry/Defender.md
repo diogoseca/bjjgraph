@@ -152,6 +152,8 @@ Advanced defense centers on hook removal and back exposure. The De La Riva hook 
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard]] (Bottom)
 
+**Other side**: [[Transitions/De La Riva Inversion Entry/Attacker|De La Riva Inversion Entry as the attacker]] · **Both sides**: [[Transitions/De La Riva Inversion Entry|De La Riva Inversion Entry]]
+
 </section>
 
 

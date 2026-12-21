@@ -152,6 +152,8 @@ Defending against the Vaporizer pass means maintaining the integrity of both con
 
 **Opponent's Starting Position**: [[Positions/Vaporizer]] (Top)
 
+**Other side**: [[Transitions/Pass Vaporizer Position/Attacker|Pass Vaporizer Position as the attacker]] · **Both sides**: [[Transitions/Pass Vaporizer Position|Pass Vaporizer Position]]
+
 </section>
 
 

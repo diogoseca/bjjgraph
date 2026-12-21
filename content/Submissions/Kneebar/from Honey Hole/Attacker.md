@@ -218,6 +218,8 @@ Attacking the kneebar from Honey Hole leverages the inside leg triangle control 
 **From Position**: [[Positions/Ashi Garami/Honey Hole]] (Top)
 
 
+**Other side**: [[Submissions/Kneebar/from Honey Hole/Defender|Kneebar from Honey Hole as the defender]] · **Both sides**: [[Submissions/Kneebar/from Honey Hole|Kneebar from Honey Hole]]
+
 </section>
 
 

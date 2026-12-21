@@ -184,6 +184,8 @@ This approach requires precise timing and grip sequencing. Premature disengageme
 
 **From Position**: [[Positions/Lapel Guard]] (Top)
 
+**Other side**: [[Transitions/Distance Creation to Reset/Defender|Distance Creation to Reset as the defender]] · **Both sides**: [[Transitions/Distance Creation to Reset|Distance Creation to Reset]]
+
 </section>
 
 

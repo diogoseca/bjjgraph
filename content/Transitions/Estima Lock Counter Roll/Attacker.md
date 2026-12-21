@@ -186,6 +186,8 @@ The Estima Lock Counter Roll from the attacker's perspective is about converting
 
 **From Position**: [[Positions/Estima Lock Control]] (Bottom)
 
+**Other side**: [[Transitions/Estima Lock Counter Roll/Defender|Estima Lock Counter Roll as the defender]] · **Both sides**: [[Transitions/Estima Lock Counter Roll|Estima Lock Counter Roll]]
+
 </section>
 
 

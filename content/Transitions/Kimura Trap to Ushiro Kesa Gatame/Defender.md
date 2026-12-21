@@ -152,6 +152,8 @@ Defending the Transition to Reverse Scarf Hold requires early recognition and im
 
 **Opponent's Starting Position**: [[Positions/Kimura Trap]] (Top)
 
+**Other side**: [[Transitions/Kimura Trap to Ushiro Kesa Gatame/Attacker|Kimura Trap to Ushiro Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Kimura Trap to Ushiro Kesa Gatame|Kimura Trap to Ushiro Kesa Gatame]]
+
 </section>
 
 

@@ -213,6 +213,8 @@ Executing the snap down from standing requires precise timing, proper grip place
 
 **From Position**: [[Positions/Standing Position]] (Bottom)
 
+**Other side**: [[Transitions/Snap Down from Standing/Defender|Snap Down from Standing as the defender]] · **Both sides**: [[Transitions/Snap Down from Standing|Snap Down from Standing]]
+
 </section>
 
 

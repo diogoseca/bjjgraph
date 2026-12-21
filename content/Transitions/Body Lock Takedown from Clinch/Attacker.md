@@ -217,6 +217,8 @@ The body lock takedown from clinch is a power-based takedown that leverages your
 
 **From Position**: [[Positions/Clinch]] (Top)
 
+**Other side**: [[Transitions/Body Lock Takedown from Clinch/Defender|Body Lock Takedown from Clinch as the defender]] · **Both sides**: [[Transitions/Body Lock Takedown from Clinch|Body Lock Takedown from Clinch]]
+
 </section>
 
 

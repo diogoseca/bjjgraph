@@ -146,6 +146,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **Opponent's Starting Position**: [[Positions/Leg Weave]] (Top)
 
+**Other side**: [[Transitions/Backstep from Leg Weave/Attacker|Backstep from Leg Weave as the attacker]] · **Both sides**: [[Transitions/Backstep from Leg Weave|Backstep from Leg Weave]]
+
 </section>
 
 

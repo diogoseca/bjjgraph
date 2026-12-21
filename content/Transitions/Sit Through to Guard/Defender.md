@@ -181,6 +181,8 @@ Defending the Sit Through to Guard requires the turtle top player to recognize e
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Bottom)
 
+**Other side**: [[Transitions/Sit Through to Guard/Attacker|Sit Through to Guard as the attacker]] · **Both sides**: [[Transitions/Sit Through to Guard|Sit Through to Guard]]
+
 </section>
 
 

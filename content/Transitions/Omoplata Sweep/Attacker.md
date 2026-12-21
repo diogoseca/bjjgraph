@@ -217,6 +217,8 @@ The Omoplata Sweep attacks from closed guard by threatening the omoplata shoulde
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Omoplata Sweep/Defender|Omoplata Sweep as the defender]] · **Both sides**: [[Transitions/Omoplata Sweep|Omoplata Sweep]]
+
 </section>
 
 

@@ -196,6 +196,8 @@ Technical Mount Bottom is a highly disadvantageous defensive position where the 
 
 From the bottom perspective, Technical Mount represents one of the most precarious positions in BJJ, as the stepped leg creates an immediate armbar threat while the chest pressure prevents effective hip escape. The position requires immediate defensive framing to protect the arms and create enough space to begin escape sequences. Understanding the specific vulnerabilities of this position—particularly arm exposure and limited hip mobility—is essential for survival and recovery to more favorable defensive positions like half guard or closed guard. The defensive strategy must balance protecting the threatened arm while generating explosive movement to create escape windows during the brief moments when the top player commits weight to submission attempts.
 
+**Other side**: [[Positions/Mount/Technical Mount/Top|Technical Mount from the top]] · **Both sides**: [[Positions/Mount/Technical Mount|Technical Mount]]
+
 </section>
 
 
@@ -289,7 +291,7 @@ From the bottom perspective, Technical Mount represents one of the most precario
 
 **If opponent is transitioning weight to set up triangle or switch to full mount:**
 - Execute **[[Transitions/Hip Escape to Guard/Attacker|Hip Escape to Guard]]** → [[Positions/Open Guard]] (Probability: 45%)
-- Execute **[[Guard Recovery/Attacker|Guard Recovery]]** → [[Positions/Half Guard]] (Probability: 35%)
+- Execute **Guard Recovery** → [[Positions/Half Guard]] (Probability: 35%)
 
 
 **If opponent's base is compromised during transition with weight shifting off posted leg:**

@@ -190,6 +190,8 @@ Defending the toe hold from Outside Ashi-Garami requires immediate recognition o
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from Outside Ashi/Attacker|Toe Hold from Outside Ashi as the attacker]] · **Both sides**: [[Submissions/Toe Hold/from Outside Ashi|Toe Hold from Outside Ashi]]
+
 </section>
 
 

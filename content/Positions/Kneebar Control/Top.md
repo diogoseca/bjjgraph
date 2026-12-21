@@ -171,6 +171,8 @@ The strategic advantage of top position kneebars lies in positional safety - if 
 
 Defensively, the top practitioner must be aware that committing fully to a kneebar finish may temporarily sacrifice top pressure, creating brief windows where athletic opponents might explode into escapes or reversals. Managing this balance between submission pursuit and positional maintenance represents the key strategic decision point in top position leg attacks.
 
+**Other side**: [[Positions/Kneebar Control/Bottom|Kneebar Control from the bottom]] · **Both sides**: [[Positions/Kneebar Control|Kneebar Control]]
+
 </section>
 
 
@@ -228,7 +230,7 @@ Defensively, the top practitioner must be aware that committing fully to a kneeb
 
 **If opponent's leg straightens and defensive posture collapses under top pressure:**
 - Execute **[[Submissions/Kneebar/from Kneebar Control/Attacker|Kneebar from Kneebar Control]]** → [[game-over]] (Probability: 55%)
-- Execute **[[Submissions/Straight Ankle Lock/Attacker|Straight Ankle Lock]]** → [[Positions/Straight Ankle Lock Control]] (Probability: 50%)
+- Execute **[[Submissions/Straight Ankle Lock|Straight Ankle Lock]]** → [[Positions/Straight Ankle Lock Control]] (Probability: 50%)
 
 
 **If opponent maintains bent knee and creates strong defensive frames against finish:**
@@ -238,12 +240,12 @@ Defensively, the top practitioner must be aware that committing fully to a kneeb
 
 **If opponent attempts to recover guard by inserting frames or creating distance:**
 - Execute **[[Transitions/Side Control to Mount/Attacker|Side Control to Mount]]** → [[Positions/Mount]] (Probability: 60%)
-- Execute **[[Positions/Knee on Belly/Attacker|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 55%)
+- Execute **[[Positions/Knee on Belly|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 55%)
 
 
 **If opponent rotates foot or ankle defensively while maintaining knee protection:**
-- Execute **[[Submissions/Toe Hold/Attacker|Toe Hold]]** → [[Positions/Toe Hold Control]] (Probability: 60%)
-- Execute **[[Submissions/Straight Ankle Lock/Attacker|Straight Ankle Lock]]** → [[Positions/Straight Ankle Lock Control]] (Probability: 65%)
+- Execute **[[Submissions/Toe Hold|Toe Hold]]** → [[Positions/Toe Hold Control]] (Probability: 60%)
+- Execute **[[Submissions/Straight Ankle Lock|Straight Ankle Lock]]** → [[Positions/Straight Ankle Lock Control]] (Probability: 65%)
 
 
 **If opponent attempts explosive bridge or reversal during finish commitment:**

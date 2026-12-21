@@ -207,6 +207,8 @@ Attacking the mounted triangle from S Mount requires recognizing the specific de
 
 **From Position**: [[Positions/Mount/S Mount]] (Top)
 
+**Other side**: [[Transitions/S Mount to Mounted Triangle/Defender|S Mount to Mounted Triangle as the defender]] · **Both sides**: [[Transitions/S Mount to Mounted Triangle|S Mount to Mounted Triangle]]
+
 </section>
 
 

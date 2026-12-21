@@ -152,6 +152,8 @@ As the defender against this escape, you are the top player in Z-Lock Half Guard
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Z-Lock Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Escape Z-Lock Half Guard/Attacker|Escape Z-Lock Half Guard as the attacker]] · **Both sides**: [[Transitions/Escape Z-Lock Half Guard|Escape Z-Lock Half Guard]]
+
 </section>
 
 

@@ -162,6 +162,8 @@ The most dangerous moment is when you allow the bottom player to thread their ou
 
 **Opponent's Starting Position**: [[Positions/Inverted Guard]] (Bottom)
 
+**Other side**: [[Transitions/Reverse X-Guard Entry/Attacker|Reverse X-Guard Entry as the attacker]] · **Both sides**: [[Transitions/Reverse X-Guard Entry|Reverse X-Guard Entry]]
+
 </section>
 
 

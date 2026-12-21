@@ -186,6 +186,8 @@ Executing the Russian Lasso to De La Riva transition requires precise coordinati
 
 **From Position**: [[Positions/Lasso Guard/Russian Leg Lasso]] (Bottom)
 
+**Other side**: [[Transitions/Russian Lasso to De La Riva/Defender|Russian Lasso to De La Riva as the defender]] · **Both sides**: [[Transitions/Russian Lasso to De La Riva|Russian Lasso to De La Riva]]
+
 </section>
 
 

@@ -181,6 +181,8 @@ As the defender in bottom turtle, you are in a time-critical position where the 
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Turtle Attack Sequence/Attacker|Turtle Attack Sequence as the attacker]] · **Both sides**: [[Transitions/Turtle Attack Sequence|Turtle Attack Sequence]]
+
 </section>
 
 

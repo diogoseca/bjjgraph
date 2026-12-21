@@ -190,6 +190,8 @@ Strategically, Turn In and Face is the preferred escape when the defender still 
 
 **From Position**: [[Positions/Buggy Choke]] (Bottom)
 
+**Other side**: [[Transitions/Turn In and Face/Defender|Turn In and Face as the defender]] · **Both sides**: [[Transitions/Turn In and Face|Turn In and Face]]
+
 </section>
 
 

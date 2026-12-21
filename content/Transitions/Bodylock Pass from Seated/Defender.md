@@ -173,6 +173,8 @@ As the defender facing the Bodylock Pass from Seated Guard, your primary objecti
 
 **Opponent's Starting Position**: [[Positions/Seated Guard]] (Top)
 
+**Other side**: [[Transitions/Bodylock Pass from Seated/Attacker|Bodylock Pass from Seated as the attacker]] · **Both sides**: [[Transitions/Bodylock Pass from Seated|Bodylock Pass from Seated]]
+
 </section>
 
 

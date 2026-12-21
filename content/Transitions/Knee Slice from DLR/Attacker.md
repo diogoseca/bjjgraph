@@ -223,6 +223,8 @@ The Knee Slice from DLR demands precise sequencing from the passer: strip the an
 
 **From Position**: [[Positions/De La Riva Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Slice from DLR/Defender|Knee Slice from DLR as the defender]] · **Both sides**: [[Transitions/Knee Slice from DLR|Knee Slice from DLR]]
+
 </section>
 
 

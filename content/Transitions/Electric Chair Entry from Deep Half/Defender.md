@@ -173,6 +173,8 @@ As the defender in deep half guard top when your opponent attempts the Electric 
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Deep Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Electric Chair Entry from Deep Half/Attacker|Electric Chair Entry from Deep Half as the attacker]] · **Both sides**: [[Transitions/Electric Chair Entry from Deep Half|Electric Chair Entry from Deep Half]]
+
 </section>
 
 

@@ -186,6 +186,8 @@ Defending the Bow and Arrow Choke from Seat Belt Control Back requires early rec
 **Opponent's Starting Position**: [[Positions/Back Control/Seat Belt Control Back]] (Top)
 
 
+**Other side**: [[Submissions/Bow and Arrow Choke/from Seat Belt Control Back/Attacker|Bow and Arrow Choke from Seat Belt Control Back as the attacker]] · **Both sides**: [[Submissions/Bow and Arrow Choke/from Seat Belt Control Back|Bow and Arrow Choke from Seat Belt Control Back]]
+
 </section>
 
 

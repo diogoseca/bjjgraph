@@ -202,6 +202,8 @@ Attacking the Kimura from Gift Wrap leverages the inherent arm isolation that th
 **From Position**: [[Positions/Gift Wrap]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Gift Wrap/Defender|Kimura from Gift Wrap as the defender]] · **Both sides**: [[Submissions/Kimura/from Gift Wrap|Kimura from Gift Wrap]]
+
 </section>
 
 

@@ -155,6 +155,8 @@ Defending the heel hook from kneebar control requires awareness that your kneeba
 **Opponent's Starting Position**: [[Positions/Kneebar Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Heel Hook/from Kneebar Control/Attacker|Heel Hook from Kneebar Control as the attacker]] · **Both sides**: [[Submissions/Heel Hook/from Kneebar Control|Heel Hook from Kneebar Control]]
+
 </section>
 
 

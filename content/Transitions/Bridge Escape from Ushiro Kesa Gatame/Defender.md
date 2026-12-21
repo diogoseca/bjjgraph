@@ -160,6 +160,8 @@ Defending against the Bridge Escape from Ushiro Kesa Gatame requires the top pla
 
 **Opponent's Starting Position**: [[Positions/Side Control/Ushiro Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Bridge Escape from Ushiro Kesa Gatame/Attacker|Bridge Escape from Ushiro Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Bridge Escape from Ushiro Kesa Gatame|Bridge Escape from Ushiro Kesa Gatame]]
+
 </section>
 
 

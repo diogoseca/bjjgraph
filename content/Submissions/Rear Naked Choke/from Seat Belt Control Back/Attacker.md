@@ -228,6 +228,8 @@ The Rear Naked Choke from Seat Belt Control Back represents the single highest-p
 **From Position**: [[Positions/Back Control/Seat Belt Control Back]] (Top)
 
 
+**Other side**: [[Submissions/Rear Naked Choke/from Seat Belt Control Back/Defender|Rear Naked Choke from Seat Belt Control Back as the defender]] · **Both sides**: [[Submissions/Rear Naked Choke/from Seat Belt Control Back|Rear Naked Choke from Seat Belt Control Back]]
+
 </section>
 
 

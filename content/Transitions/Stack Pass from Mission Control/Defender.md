@@ -160,6 +160,8 @@ As the defender against the Stack Pass from Mission Control, you are the bottom 
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Mission Control]] (Top)
 
+**Other side**: [[Transitions/Stack Pass from Mission Control/Attacker|Stack Pass from Mission Control as the attacker]] · **Both sides**: [[Transitions/Stack Pass from Mission Control|Stack Pass from Mission Control]]
+
 </section>
 
 

@@ -188,6 +188,8 @@ The Squid Guard excels at creating dilemmas for the top player through its uncon
 
 While technically demanding and requiring significant flexibility, coordination, and lapel manipulation skills, the Squid Guard offers a high ceiling for advanced practitioners. The position integrates well into modern guard retention systems and provides unique pathways to dominant positions that bypass traditional guard passing exchanges. Success in this position depends on maintaining active leg tension, controlling lapel grips, and recognizing the timing windows for attacks.
 
+**Other side**: [[Positions/Squid Guard/Top|Squid Guard from the top]] · **Both sides**: [[Positions/Squid Guard|Squid Guard]]
+
 </section>
 
 

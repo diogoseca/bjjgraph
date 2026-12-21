@@ -185,6 +185,8 @@ The defender must operate on multiple defensive timelines simultaneously. The im
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Mission Control]] (Bottom)
 
+**Other side**: [[Transitions/Triangle from Guard/Attacker|Triangle from Guard as the attacker]] · **Both sides**: [[Transitions/Triangle from Guard|Triangle from Guard]]
+
 </section>
 
 

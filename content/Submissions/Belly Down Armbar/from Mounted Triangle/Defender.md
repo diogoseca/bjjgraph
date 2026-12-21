@@ -176,6 +176,8 @@ Defending the belly down armbar from mounted triangle requires recognizing the t
 **Opponent's Starting Position**: [[Positions/Mount/Mounted Triangle]] (Top)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from Mounted Triangle/Attacker|Belly Down Armbar from Mounted Triangle as the attacker]] · **Both sides**: [[Submissions/Belly Down Armbar/from Mounted Triangle|Belly Down Armbar from Mounted Triangle]]
+
 </section>
 
 

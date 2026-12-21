@@ -206,7 +206,7 @@ From a strategic perspective, the Americana exemplifies positional control befor
 | [[Submissions/Americana/from Shoulder of Justice|Shoulder of Justice]] | Top | 68% | [[Submissions/Americana/from Shoulder of Justice/Attacker|Attack →]] | [[Submissions/Americana/from Shoulder of Justice/Defender|Defend →]] |
 | [[Submissions/Americana/from Kesa Gatame|Kesa Gatame]] | Top | 50% | [[Submissions/Americana/from Kesa Gatame/Attacker|Attack →]] | [[Submissions/Americana/from Kesa Gatame/Defender|Defend →]] |
 | [[Submissions/Americana/from Side Control|Side Control]] | Top | 50% | [[Submissions/Americana/from Side Control/Attacker|Attack →]] | [[Submissions/Americana/from Side Control/Defender|Defend →]] |
-| [[Submissions/Americana/Americana from Triangle Control|Triangle Control]] | Bottom | 50% | [[Submissions/Americana/Americana from Triangle Control/Attacker|Attack →]] | [[Submissions/Americana/Americana from Triangle Control/Defender|Defend →]] |
+| [[Submissions/Americana/from Triangle Control|Triangle Control]] | Bottom | 50% | [[Submissions/Americana/from Triangle Control/Attacker|Attack →]] | [[Submissions/Americana/from Triangle Control/Defender|Defend →]] |
 | [[Submissions/Americana/from Mount|Mount]] | Top | 48% | [[Submissions/Americana/from Mount/Attacker|Attack →]] | [[Submissions/Americana/from Mount/Defender|Defend →]] |
 | [[Submissions/Americana/from 3-4 Mount|3-4 Mount]] | Top | 45% | [[Submissions/Americana/from 3-4 Mount/Attacker|Attack →]] | [[Submissions/Americana/from 3-4 Mount/Defender|Defend →]] |
 | [[Submissions/Americana/from Technical Mount|Technical Mount]] | Top | 45% | [[Submissions/Americana/from Technical Mount/Attacker|Attack →]] | [[Submissions/Americana/from Technical Mount/Defender|Defend →]] |

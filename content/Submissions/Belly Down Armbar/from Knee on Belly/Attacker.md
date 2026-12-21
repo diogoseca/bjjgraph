@@ -218,6 +218,8 @@ Attacking with the belly down armbar finish from knee on belly leverages the imm
 **From Position**: [[Positions/Knee on Belly]] (Top)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from Knee on Belly/Defender|Belly Down Armbar from Knee on Belly as the defender]] · **Both sides**: [[Submissions/Belly Down Armbar/from Knee on Belly|Belly Down Armbar from Knee on Belly]]
+
 </section>
 
 

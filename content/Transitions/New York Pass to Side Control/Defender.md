@@ -168,6 +168,8 @@ The defender in the New York Pass to Side Control is the bottom player maintaini
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/New York]] (Top)
 
+**Other side**: [[Transitions/New York Pass to Side Control/Attacker|New York Pass to Side Control as the attacker]] · **Both sides**: [[Transitions/New York Pass to Side Control|New York Pass to Side Control]]
+
 </section>
 
 

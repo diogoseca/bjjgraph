@@ -190,6 +190,8 @@ The transition demands precise coordination between maintaining upper body press
 
 **From Position**: [[Positions/Cross Body Ride]] (Top)
 
+**Other side**: [[Transitions/Twister Entry/Defender|Twister Entry as the defender]] · **Both sides**: [[Transitions/Twister Entry|Twister Entry]]
+
 </section>
 
 

@@ -160,6 +160,8 @@ Defending your inverted lasso guard against a skilled passer requires maintainin
 
 **Opponent's Starting Position**: [[Positions/Lasso Guard/Inverted Lasso Guard]] (Top)
 
+**Other side**: [[Transitions/Pass Inverted Lasso Guard/Attacker|Pass Inverted Lasso Guard as the attacker]] · **Both sides**: [[Transitions/Pass Inverted Lasso Guard|Pass Inverted Lasso Guard]]
+
 </section>
 
 

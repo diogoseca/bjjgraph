@@ -173,6 +173,8 @@ As the defender (top player), your objective is to prevent the bottom player fro
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Open Guard to Collar Sleeve Guard/Attacker|Open Guard to Collar Sleeve Guard as the attacker]] · **Both sides**: [[Transitions/Open Guard to Collar Sleeve Guard|Open Guard to Collar Sleeve Guard]]
+
 </section>
 
 

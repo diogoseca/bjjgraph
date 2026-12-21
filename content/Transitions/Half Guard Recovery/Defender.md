@@ -162,6 +162,8 @@ The key to shutting down half guard recovery lies in understanding its timing de
 
 **Opponent's Starting Position**: [[Positions/Leg Drag Control]] (Bottom)
 
+**Other side**: [[Transitions/Half Guard Recovery/Attacker|Half Guard Recovery as the attacker]] · **Both sides**: [[Transitions/Half Guard Recovery|Half Guard Recovery]]
+
 </section>
 
 

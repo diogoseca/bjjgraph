@@ -164,6 +164,8 @@ Defensive success depends on recognizing which stage of escape the opponent has 
 
 **Opponent's Starting Position**: [[Positions/Gogoplata Control]] (Top)
 
+**Other side**: [[Transitions/Shin Removal to Pass/Attacker|Shin Removal to Pass as the attacker]] · **Both sides**: [[Transitions/Shin Removal to Pass|Shin Removal to Pass]]
+
 </section>
 
 

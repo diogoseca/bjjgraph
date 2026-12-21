@@ -210,6 +210,8 @@ From a tactical perspective, passing butterfly guard requires specific technical
 
 Elite competitors approach butterfly guard top by viewing it as an opportunity to bait reactions and capitalize on the bottom player's offensive attempts. When the bottom player commits to sweeps or transitions, brief moments of vulnerability emerge where quick passing opportunities present themselves. Understanding the timing and mechanics of butterfly guard attacks allows the top player to anticipate and counter these attempts, turning defensive situations into offensive opportunities. Success from top requires reading the bottom player's intentions, managing distance and grips strategically, and executing precise passing sequences when windows of opportunity appear.
 
+**Other side**: [[Positions/Butterfly Guard/Bottom|Butterfly Guard from the bottom]] · **Both sides**: [[Positions/Butterfly Guard|Butterfly Guard]]
+
 </section>
 
 

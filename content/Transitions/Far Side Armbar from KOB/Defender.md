@@ -181,6 +181,8 @@ Defending the far side armbar from knee on belly requires recognizing the threat
 
 **Opponent's Starting Position**: [[Positions/Knee on Belly]] (Top)
 
+**Other side**: [[Transitions/Far Side Armbar from KOB/Attacker|Far Side Armbar from KOB as the attacker]] · **Both sides**: [[Transitions/Far Side Armbar from KOB|Far Side Armbar from KOB]]
+
 </section>
 
 

@@ -152,6 +152,8 @@ Defending the Knee Torque Sweep requires early recognition of the bottom player'
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Knee Torque Sweep/Attacker|Knee Torque Sweep as the attacker]] · **Both sides**: [[Transitions/Knee Torque Sweep|Knee Torque Sweep]]
+
 </section>
 
 

@@ -190,6 +190,8 @@ The mechanical chain requires coordinated action across your entire body: feet d
 
 **From Position**: [[Positions/Gift Wrap]] (Bottom)
 
+**Other side**: [[Transitions/Counter Roll to Top/Defender|Counter Roll to Top as the defender]] · **Both sides**: [[Transitions/Counter Roll to Top|Counter Roll to Top]]
+
 </section>
 
 

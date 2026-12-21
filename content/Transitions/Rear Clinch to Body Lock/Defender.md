@@ -181,6 +181,8 @@ As the defender facing the Rear Clinch to Body Lock conversion, your situation e
 
 **Opponent's Starting Position**: [[Positions/Standing Rear Clinch]] (Top)
 
+**Other side**: [[Transitions/Rear Clinch to Body Lock/Attacker|Rear Clinch to Body Lock as the attacker]] · **Both sides**: [[Transitions/Rear Clinch to Body Lock|Rear Clinch to Body Lock]]
+
 </section>
 
 

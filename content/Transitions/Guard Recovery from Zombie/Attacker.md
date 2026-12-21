@@ -231,6 +231,8 @@ Treat the failed pummel as a guard retention problem: keep the forearm between t
 
 **From Position**: [[Positions/Rubber Guard/Zombie]] (Bottom)
 
+**Other side**: [[Transitions/Guard Recovery from Zombie/Defender|Guard Recovery from Zombie as the defender]] · **Both sides**: [[Transitions/Guard Recovery from Zombie|Guard Recovery from Zombie]]
+
 </section>
 
 

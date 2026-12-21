@@ -181,6 +181,8 @@ Defending the Kimura from Diamond Guard requires recognizing the transition wind
 
 **Opponent's Starting Position**: [[Positions/Closed Guard/Diamond Guard]] (Bottom)
 
+**Other side**: [[Transitions/Kimura from Diamond Guard/Attacker|Kimura from Diamond Guard as the attacker]] · **Both sides**: [[Transitions/Kimura from Diamond Guard|Kimura from Diamond Guard]]
+
 </section>
 
 

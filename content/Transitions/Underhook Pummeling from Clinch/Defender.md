@@ -181,6 +181,8 @@ Defending against underhook pummeling requires maintaining your established grip
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Bottom)
 
+**Other side**: [[Transitions/Underhook Pummeling from Clinch/Attacker|Underhook Pummeling from Clinch as the attacker]] · **Both sides**: [[Transitions/Underhook Pummeling from Clinch|Underhook Pummeling from Clinch]]
+
 </section>
 
 

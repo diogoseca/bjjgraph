@@ -160,6 +160,8 @@ As the defender against the Omoplata from Lasso, your primary challenge is recog
 
 **Opponent's Starting Position**: [[Positions/Lasso Guard]] (Bottom)
 
+**Other side**: [[Transitions/Omoplata from Lasso/Attacker|Omoplata from Lasso as the attacker]] · **Both sides**: [[Transitions/Omoplata from Lasso|Omoplata from Lasso]]
+
 </section>
 
 

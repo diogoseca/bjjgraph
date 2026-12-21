@@ -152,6 +152,8 @@ As the defender in Z-Lock Half Guard, your primary objectives are retaining the 
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Z-Lock Half Guard]] (Top)
 
+**Other side**: [[Transitions/Pass Z-Lock/Attacker|Pass Z-Lock as the attacker]] · **Both sides**: [[Transitions/Pass Z-Lock|Pass Z-Lock]]
+
 </section>
 
 

@@ -187,6 +187,8 @@ The Boston Crab is a compression submission that targets the opponent's lumbar s
 **From Position**: [[Positions/Turtle]] (Top)
 
 
+**Other side**: [[Submissions/Boston Crab/from Turtle/Defender|Boston Crab from Turtle as the defender]] · **Both sides**: [[Submissions/Boston Crab/from Turtle|Boston Crab from Turtle]]
+
 </section>
 
 

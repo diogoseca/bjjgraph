@@ -168,6 +168,8 @@ Defending the gogoplata to armbar transition requires awareness of the chain att
 
 **Opponent's Starting Position**: [[Positions/Gogoplata Control]] (Top)
 
+**Other side**: [[Transitions/Gogoplata to Armbar/Attacker|Gogoplata to Armbar as the attacker]] · **Both sides**: [[Transitions/Gogoplata to Armbar|Gogoplata to Armbar]]
+
 </section>
 
 

@@ -146,6 +146,8 @@ As the top player defending against the Frame and Shrimp escape from Knee on Bel
 
 **Opponent's Starting Position**: [[Positions/Knee on Belly]] (Bottom)
 
+**Other side**: [[Transitions/Frame and Shrimp from Knee on Belly/Attacker|Frame and Shrimp from Knee on Belly as the attacker]] · **Both sides**: [[Transitions/Frame and Shrimp from Knee on Belly|Frame and Shrimp from Knee on Belly]]
+
 </section>
 
 

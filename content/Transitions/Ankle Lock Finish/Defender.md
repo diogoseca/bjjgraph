@@ -164,6 +164,8 @@ Your best strategic outcomes involve either completing your original inversion e
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Ankle Lock Finish/Attacker|Ankle Lock Finish as the attacker]] · **Both sides**: [[Transitions/Ankle Lock Finish|Ankle Lock Finish]]
+
 </section>
 
 

@@ -163,6 +163,8 @@ The Estima Lock is particularly dangerous because the Lisfranc joint and ankle l
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Saddle]] (Top)
 
 
+**Other side**: [[Submissions/Estima Lock/from Saddle/Attacker|Estima Lock from Saddle as the attacker]] · **Both sides**: [[Submissions/Estima Lock/from Saddle|Estima Lock from Saddle]]
+
 </section>
 
 

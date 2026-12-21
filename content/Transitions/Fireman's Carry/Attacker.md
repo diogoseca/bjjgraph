@@ -221,6 +221,8 @@ The Fireman's Carry is a classical wrestling takedown that has found valuable ap
 
 **From Position**: [[Positions/Clinch]] (Top)
 
+**Other side**: [[Transitions/Fireman's Carry/Defender|Fireman's Carry as the defender]] · **Both sides**: [[Transitions/Fireman's Carry|Fireman's Carry]]
+
 </section>
 
 

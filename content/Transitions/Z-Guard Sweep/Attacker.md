@@ -207,6 +207,8 @@ The Z-Guard Sweep attacker operates from Z-Guard bottom using the elevated knee 
 
 **From Position**: [[Positions/Z-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Z-Guard Sweep/Defender|Z-Guard Sweep as the defender]] · **Both sides**: [[Transitions/Z-Guard Sweep|Z-Guard Sweep]]
+
 </section>
 
 

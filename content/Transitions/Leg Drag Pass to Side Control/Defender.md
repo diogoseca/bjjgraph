@@ -185,6 +185,8 @@ Strategically, your best outcomes come from early recognition and proactive defe
 
 **Opponent's Starting Position**: [[Positions/Leg Drag Control]] (Top)
 
+**Other side**: [[Transitions/Leg Drag Pass to Side Control/Attacker|Leg Drag Pass to Side Control as the attacker]] · **Both sides**: [[Transitions/Leg Drag Pass to Side Control|Leg Drag Pass to Side Control]]
+
 </section>
 
 

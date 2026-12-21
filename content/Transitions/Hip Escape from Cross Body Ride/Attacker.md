@@ -192,6 +192,8 @@ The attacker perspective for the Hip Escape from Cross Body Ride covers the exec
 
 **From Position**: [[Positions/Cross Body Ride]] (Bottom)
 
+**Other side**: [[Transitions/Hip Escape from Cross Body Ride/Defender|Hip Escape from Cross Body Ride as the defender]] · **Both sides**: [[Transitions/Hip Escape from Cross Body Ride|Hip Escape from Cross Body Ride]]
+
 </section>
 
 

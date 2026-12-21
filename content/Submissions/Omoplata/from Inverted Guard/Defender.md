@@ -176,6 +176,8 @@ Defending the omoplata from inverted guard requires recognizing the setup early 
 **Opponent's Starting Position**: [[Positions/Inverted Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Omoplata/from Inverted Guard/Attacker|Omoplata from Inverted Guard as the attacker]] · **Both sides**: [[Submissions/Omoplata/from Inverted Guard|Omoplata from Inverted Guard]]
+
 </section>
 
 

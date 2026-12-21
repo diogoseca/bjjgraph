@@ -187,6 +187,8 @@ Defending against the Rubber Guard Clear to Pass means you are the bottom player
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard]] (Top)
 
+**Other side**: [[Transitions/Rubber Guard Clear to Pass/Attacker|Rubber Guard Clear to Pass as the attacker]] · **Both sides**: [[Transitions/Rubber Guard Clear to Pass|Rubber Guard Clear to Pass]]
+
 </section>
 
 

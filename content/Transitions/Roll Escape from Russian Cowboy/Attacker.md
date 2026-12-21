@@ -186,6 +186,8 @@ Executing the Roll Escape from Russian Cowboy requires precise understanding of 
 
 **From Position**: [[Positions/Russian Cowboy]] (Bottom)
 
+**Other side**: [[Transitions/Roll Escape from Russian Cowboy/Defender|Roll Escape from Russian Cowboy as the defender]] · **Both sides**: [[Transitions/Roll Escape from Russian Cowboy|Roll Escape from Russian Cowboy]]
+
 </section>
 
 

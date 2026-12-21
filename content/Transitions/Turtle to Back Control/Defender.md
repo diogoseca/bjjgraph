@@ -189,6 +189,8 @@ The critical defensive window occurs before the attacker secures their first hoo
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Turtle to Back Control/Attacker|Turtle to Back Control as the attacker]] · **Both sides**: [[Transitions/Turtle to Back Control|Turtle to Back Control]]
+
 </section>
 
 

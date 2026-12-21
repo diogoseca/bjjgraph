@@ -183,6 +183,8 @@ The defender must understand that kneebar defense operates on a timeline: the ea
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Backside 50-50]] (Top)
 
+**Other side**: [[Transitions/Kneebar/Attacker|Kneebar as the attacker]] · **Both sides**: [[Transitions/Kneebar|Kneebar]]
+
 </section>
 
 

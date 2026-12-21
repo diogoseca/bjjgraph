@@ -180,6 +180,8 @@ As the attacker executing the Rodeo Ride to Turtle transition, your objective is
 
 **From Position**: [[Positions/Rodeo Ride]] (Top)
 
+**Other side**: [[Transitions/Rodeo Ride to Turtle/Defender|Rodeo Ride to Turtle as the defender]] · **Both sides**: [[Transitions/Rodeo Ride to Turtle|Rodeo Ride to Turtle]]
+
 </section>
 
 

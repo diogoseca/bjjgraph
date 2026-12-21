@@ -213,6 +213,8 @@ As the attacker executing the shoulder walk escape, your objective is to increme
 
 **From Position**: [[Positions/Back Control]] (Bottom)
 
+**Other side**: [[Transitions/Shoulder Walk Escape from Back/Defender|Shoulder Walk Escape from Back as the defender]] · **Both sides**: [[Transitions/Shoulder Walk Escape from Back|Shoulder Walk Escape from Back]]
+
 </section>
 
 

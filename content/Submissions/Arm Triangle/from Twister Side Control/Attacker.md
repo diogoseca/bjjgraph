@@ -218,6 +218,8 @@ The Arm Triangle from Twister Side Control attacks the carotid arteries using th
 **From Position**: [[Positions/Twister Control/Twister Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Arm Triangle/from Twister Side Control/Defender|Arm Triangle from Twister Side Control as the defender]] · **Both sides**: [[Submissions/Arm Triangle/from Twister Side Control|Arm Triangle from Twister Side Control]]
+
 </section>
 
 

@@ -218,6 +218,8 @@ Executing the belly down armbar finish from open guard requires reading your opp
 **From Position**: [[Positions/Open Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from Open Guard/Defender|Belly Down Armbar from Open Guard as the defender]] · **Both sides**: [[Submissions/Belly Down Armbar/from Open Guard|Belly Down Armbar from Open Guard]]
+
 </section>
 
 

@@ -152,6 +152,8 @@ Defending the bridge escape from mounted crucifix means maintaining one of the m
 
 **Opponent's Starting Position**: [[Positions/Mount/Mounted Crucifix]] (Bottom)
 
+**Other side**: [[Transitions/Bridge Escape from Mounted Crucifix/Attacker|Bridge Escape from Mounted Crucifix as the attacker]] · **Both sides**: [[Transitions/Bridge Escape from Mounted Crucifix|Bridge Escape from Mounted Crucifix]]
+
 </section>
 
 

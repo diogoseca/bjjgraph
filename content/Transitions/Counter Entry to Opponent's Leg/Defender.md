@@ -158,6 +158,8 @@ When you do recognize the counter-entry beginning, you face a tactical decision 
 
 **Opponent's Starting Position**: [[Positions/Straight Ankle Lock Control]] (Top)
 
+**Other side**: [[Transitions/Counter Entry to Opponent's Leg/Attacker|Counter Entry to Opponent's Leg as the attacker]] · **Both sides**: [[Transitions/Counter Entry to Opponent's Leg|Counter Entry to Opponent's Leg]]
+
 </section>
 
 

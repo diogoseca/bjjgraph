@@ -205,6 +205,8 @@ This pass represents a cornerstone of modern guard passing systems because it wo
 
 **From Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Slice from Half/Defender|Knee Slice from Half as the defender]] · **Both sides**: [[Transitions/Knee Slice from Half|Knee Slice from Half]]
+
 </section>
 
 

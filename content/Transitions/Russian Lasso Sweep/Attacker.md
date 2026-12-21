@@ -186,6 +186,8 @@ The Russian Lasso Sweep from the attacker's perspective demands precise coordina
 
 **From Position**: [[Positions/Lasso Guard/Russian Leg Lasso]] (Bottom)
 
+**Other side**: [[Transitions/Russian Lasso Sweep/Defender|Russian Lasso Sweep as the defender]] · **Both sides**: [[Transitions/Russian Lasso Sweep|Russian Lasso Sweep]]
+
 </section>
 
 

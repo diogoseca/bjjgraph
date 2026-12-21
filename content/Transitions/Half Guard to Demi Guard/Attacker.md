@@ -172,6 +172,8 @@ From [[Positions/Half Guard]] bottom, first preserve frames and a facing angle b
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Half Guard to Demi Guard/Defender|Half Guard to Demi Guard as the defender]] · **Both sides**: [[Transitions/Half Guard to Demi Guard|Half Guard to Demi Guard]]
+
 </section>
 
 

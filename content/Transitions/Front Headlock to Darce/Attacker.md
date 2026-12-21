@@ -211,6 +211,8 @@ This transition is fundamental to modern no-gi grappling and represents a corner
 
 **From Position**: [[Positions/Front Headlock]] (Top)
 
+**Other side**: [[Transitions/Front Headlock to Darce/Defender|Front Headlock to Darce as the defender]] · **Both sides**: [[Transitions/Front Headlock to Darce|Front Headlock to Darce]]
+
 </section>
 
 

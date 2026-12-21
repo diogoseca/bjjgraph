@@ -228,6 +228,8 @@ The Cross Collar Choke from Mount leverages the dominant top position to establi
 **From Position**: [[Positions/Mount]] (Top)
 
 
+**Other side**: [[Submissions/Cross Collar Choke/from Mount/Defender|Cross Collar Choke from Mount as the defender]] · **Both sides**: [[Submissions/Cross Collar Choke/from Mount|Cross Collar Choke from Mount]]
+
 </section>
 
 

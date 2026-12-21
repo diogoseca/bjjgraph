@@ -186,6 +186,8 @@ Executing the Sweep from Double Jump requires precise coordination of hip extens
 
 **From Position**: [[Positions/Double Jump]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Double Jump/Defender|Sweep from Double Jump as the defender]] · **Both sides**: [[Transitions/Sweep from Double Jump|Sweep from Double Jump]]
+
 </section>
 
 

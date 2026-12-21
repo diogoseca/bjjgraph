@@ -160,6 +160,8 @@ Defending the Twister Side Control to Back Take requires immediate recognition t
 
 **Opponent's Starting Position**: [[Positions/Twister Control/Twister Side Control]] (Top)
 
+**Other side**: [[Transitions/Twister SC to Back Take/Attacker|Twister SC to Back Take as the attacker]] · **Both sides**: [[Transitions/Twister SC to Back Take|Twister SC to Back Take]]
+
 </section>
 
 

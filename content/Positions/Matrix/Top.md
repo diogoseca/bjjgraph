@@ -196,6 +196,8 @@ The position also requires understanding the relationship between Matrix defense
 
 Physically, Matrix defense demands excellent balance, responsive base adjustments, and sometimes explosive counter-movements. Top players must develop the ability to rapidly widen base, shift weight distribution, and maintain stability against rotational forces. This requires specific conditioning focused on lateral stability and reactive movement patterns.
 
+**Other side**: [[Positions/Matrix/Bottom|Matrix from the bottom]] · **Both sides**: [[Positions/Matrix|Matrix]]
+
 </section>
 
 

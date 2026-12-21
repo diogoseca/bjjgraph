@@ -201,6 +201,8 @@ The Buggy holder shortens the loop with shoulder pressure toward the hip, not by
 
 **Opponent's Starting Position**: [[Positions/Buggy Choke]] (Top)
 
+**Other side**: [[Transitions/Buggy Choke to North-South/Attacker|Buggy Choke to North-South as the attacker]] · **Both sides**: [[Transitions/Buggy Choke to North-South|Buggy Choke to North-South]]
+
 </section>
 
 

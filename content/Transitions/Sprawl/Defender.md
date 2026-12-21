@@ -181,6 +181,8 @@ As the defender against a sprawl, you are the person whose takedown attempt has 
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Sprawl/Attacker|Sprawl as the attacker]] · **Both sides**: [[Transitions/Sprawl|Sprawl]]
+
 </section>
 
 

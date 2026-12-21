@@ -152,6 +152,8 @@ Defending the Shin-to-Shin Sweep requires understanding the three forces driving
 
 **Opponent's Starting Position**: [[Positions/Shin-to-Shin Guard]] (Bottom)
 
+**Other side**: [[Transitions/Shin-to-Shin Sweep/Attacker|Shin-to-Shin Sweep as the attacker]] · **Both sides**: [[Transitions/Shin-to-Shin Sweep|Shin-to-Shin Sweep]]
+
 </section>
 
 

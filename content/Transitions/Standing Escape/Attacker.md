@@ -219,6 +219,8 @@ First clear the high clinch and recover the isolated arm before raising your pos
 
 **From Position**: [[Positions/Rubber Guard/Invisible Collar]] (Top)
 
+**Other side**: [[Transitions/Standing Escape/Defender|Standing Escape as the defender]] · **Both sides**: [[Transitions/Standing Escape|Standing Escape]]
+
 </section>
 
 

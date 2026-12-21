@@ -175,6 +175,8 @@ The most effective defensive strategy is proactive rather than reactive. Rather 
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard]] (Bottom)
 
+**Other side**: [[Transitions/Butterfly Guard to Butterfly Hook Control/Attacker|Butterfly Guard to Butterfly Hook Control as the attacker]] · **Both sides**: [[Transitions/Butterfly Guard to Butterfly Hook Control|Butterfly Guard to Butterfly Hook Control]]
+
 </section>
 
 

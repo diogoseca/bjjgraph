@@ -201,6 +201,8 @@ The Mounted Triangle represents one of the most dominant submission setups in Br
 
 **From Position**: [[Positions/Mount/Modified Mount]] (Top)
 
+**Other side**: [[Transitions/Mounted Triangle/Defender|Mounted Triangle as the defender]] · **Both sides**: [[Transitions/Mounted Triangle|Mounted Triangle]]
+
 </section>
 
 

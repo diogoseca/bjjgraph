@@ -186,6 +186,8 @@ The strategic approach to defending Mission Control top involves three phases: i
 
 Energy management from Mission Control top is critical for successful escape. While the position forces the top person into an uncomfortable and fatiguing configuration, panicking and explosive escape attempts typically accelerate energy expenditure without improving the situation. Advanced practitioners learn to accept the temporary discomfort of the position while systematically working through the escape phases using technical precision rather than athleticism. This approach conserves energy, prevents the defensive errors that lead to submissions, and eventually creates the positional improvements necessary for complete escape. Understanding that Mission Control escape is a process rather than a single technique is essential for maintaining composure and executing effective defense under pressure.
 
+**Other side**: [[Positions/Rubber Guard/Mission Control/Bottom|Mission Control from the bottom]] · **Both sides**: [[Positions/Rubber Guard/Mission Control|Mission Control]]
+
 </section>
 
 

@@ -213,6 +213,8 @@ As the bottom player transitioning from open guard to De La Riva, your objective
 
 **From Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Open Guard to De La Riva/Defender|Open Guard to De La Riva as the defender]] · **Both sides**: [[Transitions/Open Guard to De La Riva|Open Guard to De La Riva]]
+
 </section>
 
 

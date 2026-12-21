@@ -186,6 +186,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **From Position**: [[Positions/Rubber Guard/Invisible Collar]] (Top)
 
+**Other side**: [[Transitions/Invisible Collar Posture Recovery/Defender|Invisible Collar Posture Recovery as the defender]] · **Both sides**: [[Transitions/Invisible Collar Posture Recovery|Invisible Collar Posture Recovery]]
+
 </section>
 
 

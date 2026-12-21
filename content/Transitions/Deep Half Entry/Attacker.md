@@ -207,6 +207,8 @@ The Deep Half Entry from the attacker's perspective is about converting a defens
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Deep Half Entry/Defender|Deep Half Entry as the defender]] · **Both sides**: [[Transitions/Deep Half Entry|Deep Half Entry]]
+
 </section>
 
 

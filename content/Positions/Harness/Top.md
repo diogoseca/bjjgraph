@@ -192,6 +192,8 @@ The position derives its name from the seat belt-like configuration of the arms,
 
 Strategically, Harness Top Position is considered a premium scoring position (4 points in IBJJF competition) and offers the highest percentage submissions in BJJ, particularly the rear naked choke. The position allows the top player to control the opponent's upper body completely while using the hooks to prevent hip escape and control the lower body. Advanced practitioners can maintain this position almost indefinitely against lower-skilled opponents while methodically working toward submissions. The harness grip creates a dilemma for the defender - defending the choke typically opens armbar opportunities, while defending armbars often exposes the neck. This makes Harness Top Position not just a controlling position, but a true submission platform where elite competitors regularly finish matches.
 
+**Other side**: [[Positions/Harness/Bottom|Harness from the bottom]] · **Both sides**: [[Positions/Harness|Harness]]
+
 </section>
 
 
@@ -275,7 +277,7 @@ Strategically, Harness Top Position is considered a premium scoring position (4 
 
 **If opponent is working to remove hooks and turn into you:**
 - Execute **[[Transitions/Rolling Back Take/Attacker|Rolling Back Take]]** → [[Positions/Back Control/Body Triangle]] (Probability: 60%)
-- Execute **[[Submissions/Rear Naked Choke/Attacker|Rear Naked Choke]]** → [[game-over]] (Probability: 75%)
+- Execute **[[Submissions/Rear Naked Choke|Rear Naked Choke]]** → [[game-over]] (Probability: 75%)
 
 
 **If opponent strips top arm and begins to turn to guard:**
@@ -284,13 +286,13 @@ Strategically, Harness Top Position is considered a premium scoring position (4 
 
 
 **If opponent turtles and hides arms defensively:**
-- Execute **[[Submissions/Bow and Arrow Choke/Attacker|Bow and Arrow Choke]]** → [[game-over]] (Probability: 70%)
-- Execute **[[Submissions/Rear Naked Choke/Attacker|Rear Naked Choke]]** → [[game-over]] (Probability: 80%)
+- Execute **[[Submissions/Bow and Arrow Choke|Bow and Arrow Choke]]** → [[game-over]] (Probability: 70%)
+- Execute **[[Submissions/Rear Naked Choke|Rear Naked Choke]]** → [[game-over]] (Probability: 80%)
 
 
 **If opponent is flat on stomach trying to prevent hooks:**
 - Execute **[[Transitions/Rolling Back Take/Attacker|Rolling Back Take]]** → [[Positions/Back Control/Body Triangle]] (Probability: 65%)
-- Execute **[[Submissions/Short Choke/Attacker|Short Choke]]** → [[game-over]] (Probability: 60%)
+- Execute **[[Submissions/Short Choke|Short Choke]]** → [[game-over]] (Probability: 60%)
 
 
 

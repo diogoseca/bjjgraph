@@ -181,6 +181,8 @@ Defending against the Sitting Guard Pull requires recognizing the technique earl
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Sitting Guard Pull/Attacker|Sitting Guard Pull as the attacker]] · **Both sides**: [[Transitions/Sitting Guard Pull|Sitting Guard Pull]]
+
 </section>
 
 

@@ -192,6 +192,8 @@ From the attacker's perspective, the 3-4 Mount to S Mount transition is a calcul
 
 **From Position**: [[Positions/Mount/3-4 Mount]] (Top)
 
+**Other side**: [[Transitions/3-4 Mount to S Mount/Defender|3-4 Mount to S Mount as the defender]] · **Both sides**: [[Transitions/3-4 Mount to S Mount|3-4 Mount to S Mount]]
+
 </section>
 
 

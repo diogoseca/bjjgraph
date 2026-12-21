@@ -201,6 +201,8 @@ The Tripod Sweep is a fundamental open guard technique that creates a mechanical
 
 **From Position**: [[Positions/Spider Guard]] (Bottom)
 
+**Other side**: [[Transitions/Tripod Sweep/Defender|Tripod Sweep as the defender]] · **Both sides**: [[Transitions/Tripod Sweep|Tripod Sweep]]
+
 </section>
 
 

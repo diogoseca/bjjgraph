@@ -222,6 +222,8 @@ The calf slicer from inside sankaku represents one of the most effective seconda
 **From Position**: [[Positions/Inside Sankaku]] (Top)
 
 
+**Other side**: [[Submissions/Calf Slicer/from Inside Sankaku/Defender|Calf Slicer from Inside Sankaku as the defender]] · **Both sides**: [[Submissions/Calf Slicer/from Inside Sankaku|Calf Slicer from Inside Sankaku]]
+
 </section>
 
 

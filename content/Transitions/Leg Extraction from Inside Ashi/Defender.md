@@ -152,6 +152,8 @@ As the defender against leg extraction—meaning you are the leg lock player mai
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Leg Extraction from Inside Ashi/Attacker|Leg Extraction from Inside Ashi as the attacker]] · **Both sides**: [[Transitions/Leg Extraction from Inside Ashi|Leg Extraction from Inside Ashi]]
+
 </section>
 
 

@@ -192,6 +192,8 @@ As the attacker executing the Piranha to Worm Guard transition, your objective i
 
 **From Position**: [[Positions/Piranha Guard]] (Bottom)
 
+**Other side**: [[Transitions/Piranha to Worm Guard/Defender|Piranha to Worm Guard as the defender]] · **Both sides**: [[Transitions/Piranha to Worm Guard|Piranha to Worm Guard]]
+
 </section>
 
 

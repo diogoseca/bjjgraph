@@ -184,6 +184,8 @@ Strategically, the Ankle Lock Finish serves as a high-percentage option when hee
 
 **From Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Ankle Lock Finish/Defender|Ankle Lock Finish as the defender]] · **Both sides**: [[Transitions/Ankle Lock Finish|Ankle Lock Finish]]
+
 </section>
 
 

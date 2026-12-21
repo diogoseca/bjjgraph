@@ -186,6 +186,8 @@ The Piranha Guard Sweep leverages the unique lapel-through-legs configuration to
 
 **From Position**: [[Positions/Piranha Guard]] (Bottom)
 
+**Other side**: [[Transitions/Piranha Guard Sweep/Defender|Piranha Guard Sweep as the defender]] · **Both sides**: [[Transitions/Piranha Guard Sweep|Piranha Guard Sweep]]
+
 </section>
 
 

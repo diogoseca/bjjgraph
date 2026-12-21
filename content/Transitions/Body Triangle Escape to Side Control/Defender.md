@@ -160,6 +160,8 @@ As the defender against this escape, you are the back controller with body trian
 
 **Opponent's Starting Position**: [[Positions/Back Control/Body Triangle]] (Bottom)
 
+**Other side**: [[Transitions/Body Triangle Escape to Side Control/Attacker|Body Triangle Escape to Side Control as the attacker]] · **Both sides**: [[Transitions/Body Triangle Escape to Side Control|Body Triangle Escape to Side Control]]
+
 </section>
 
 

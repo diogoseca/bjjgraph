@@ -162,6 +162,8 @@ Your defensive priority hierarchy is: first, prevent the foot trap by maintainin
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
+**Other side**: [[Transitions/Kneebar entry/Attacker|Kneebar entry as the attacker]] · **Both sides**: [[Transitions/Kneebar entry|Kneebar entry]]
+
 </section>
 
 

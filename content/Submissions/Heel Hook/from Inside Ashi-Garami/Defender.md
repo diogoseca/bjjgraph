@@ -192,6 +192,8 @@ The critical defensive window exists between the attacker's initial heel capture
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
 
 
+**Other side**: [[Submissions/Heel Hook/from Inside Ashi-Garami/Attacker|Heel Hook from Inside Ashi-Garami as the attacker]] · **Both sides**: [[Submissions/Heel Hook/from Inside Ashi-Garami|Heel Hook from Inside Ashi-Garami]]
+
 </section>
 
 

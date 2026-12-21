@@ -146,6 +146,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **Opponent's Starting Position**: [[Positions/Z-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Z Guard to Carni/Attacker|Z Guard to Carni as the attacker]] · **Both sides**: [[Transitions/Z Guard to Carni|Z Guard to Carni]]
+
 </section>
 
 

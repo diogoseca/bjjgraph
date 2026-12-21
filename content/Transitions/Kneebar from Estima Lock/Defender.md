@@ -181,6 +181,8 @@ As the defender against the Kneebar from Estima Lock, you are already in a compr
 
 **Opponent's Starting Position**: [[Positions/Estima Lock Control]] (Top)
 
+**Other side**: [[Transitions/Kneebar from Estima Lock/Attacker|Kneebar from Estima Lock as the attacker]] · **Both sides**: [[Transitions/Kneebar from Estima Lock|Kneebar from Estima Lock]]
+
 </section>
 
 

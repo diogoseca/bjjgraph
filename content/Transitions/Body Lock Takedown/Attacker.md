@@ -217,6 +217,8 @@ The Body Lock Takedown from the attacker's perspective is a systematic process o
 
 **From Position**: [[Positions/Body Lock]] (Top)
 
+**Other side**: [[Transitions/Body Lock Takedown/Defender|Body Lock Takedown as the defender]] · **Both sides**: [[Transitions/Body Lock Takedown|Body Lock Takedown]]
+
 </section>
 
 

@@ -186,6 +186,8 @@ Executing the Transition to Piranha Guard requires reconfiguring your existing l
 
 **From Position**: [[Positions/Lapel Guard]] (Bottom)
 
+**Other side**: [[Transitions/Lapel Guard to Piranha Guard/Defender|Lapel Guard to Piranha Guard as the defender]] · **Both sides**: [[Transitions/Lapel Guard to Piranha Guard|Lapel Guard to Piranha Guard]]
+
 </section>
 
 

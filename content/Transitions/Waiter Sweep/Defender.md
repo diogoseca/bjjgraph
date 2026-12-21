@@ -219,6 +219,8 @@ An early escape withdraws the elevated leg or restores a usable post before your
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Deep Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Waiter Sweep/Attacker|Waiter Sweep as the attacker]] · **Both sides**: [[Transitions/Waiter Sweep|Waiter Sweep]]
+
 </section>
 
 

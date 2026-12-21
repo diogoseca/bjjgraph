@@ -180,6 +180,8 @@ The Lumberjack Sweep is a fundamental half guard sweep that capitalizes on under
 
 **From Position**: [[Positions/Seated Guard]] (Bottom)
 
+**Other side**: [[Transitions/Lumberjack Sweep/Defender|Lumberjack Sweep as the defender]] · **Both sides**: [[Transitions/Lumberjack Sweep|Lumberjack Sweep]]
+
 </section>
 
 

@@ -235,6 +235,8 @@ Recover a forearm inside the passer's shoulder as the both-arm leg triangle open
 
 **From Position**: [[Positions/Dead Orchard Control]] (Bottom)
 
+**Other side**: [[Transitions/Escape from Dead Orchard/Defender|Escape from Dead Orchard as the defender]] · **Both sides**: [[Transitions/Escape from Dead Orchard|Escape from Dead Orchard]]
+
 </section>
 
 

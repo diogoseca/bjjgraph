@@ -201,6 +201,8 @@ The Smash Pass is a fundamental pressure-based guard passing technique used to o
 
 **From Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Smash Pass/Defender|Smash Pass as the defender]] · **Both sides**: [[Transitions/Smash Pass|Smash Pass]]
+
 </section>
 
 

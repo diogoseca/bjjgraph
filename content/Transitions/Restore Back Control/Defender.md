@@ -156,6 +156,8 @@ The most critical defensive principle is continuous movement. Pausing during an 
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
 
+**Other side**: [[Transitions/Restore Back Control/Attacker|Restore Back Control as the attacker]] · **Both sides**: [[Transitions/Restore Back Control|Restore Back Control]]
+
 </section>
 
 

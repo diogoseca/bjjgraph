@@ -190,6 +190,8 @@ The transition requires precise timing and commitment. You must recognize when t
 
 **From Position**: [[Positions/Back Control/Standing Back Control]] (Top)
 
+**Other side**: [[Transitions/Crucifix Transition/Defender|Crucifix Transition as the defender]] · **Both sides**: [[Transitions/Crucifix Transition|Crucifix Transition]]
+
 </section>
 
 

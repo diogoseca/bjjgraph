@@ -218,6 +218,8 @@ Attacking the Kimura from Kesa Gatame leverages the position's built-in arm isol
 **From Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Kesa Gatame/Defender|Kimura from Kesa Gatame as the defender]] · **Both sides**: [[Submissions/Kimura/from Kesa Gatame|Kimura from Kesa Gatame]]
+
 </section>
 
 

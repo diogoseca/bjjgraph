@@ -219,6 +219,8 @@ Done well, this transition turns an apparent guard-pass scramble into a leg-atta
 
 **From Position**: [[Positions/De La Riva Guard]] (Bottom)
 
+**Other side**: [[Transitions/De La Riva Inversion Entry/Defender|De La Riva Inversion Entry as the defender]] · **Both sides**: [[Transitions/De La Riva Inversion Entry|De La Riva Inversion Entry]]
+
 </section>
 
 

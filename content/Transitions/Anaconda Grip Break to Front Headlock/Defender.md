@@ -152,6 +152,8 @@ As the top player maintaining anaconda control, defending against the bottom pla
 
 **Opponent's Starting Position**: [[Positions/Anaconda Control]] (Bottom)
 
+**Other side**: [[Transitions/Anaconda Grip Break to Front Headlock/Attacker|Anaconda Grip Break to Front Headlock as the attacker]] · **Both sides**: [[Transitions/Anaconda Grip Break to Front Headlock|Anaconda Grip Break to Front Headlock]]
+
 </section>
 
 

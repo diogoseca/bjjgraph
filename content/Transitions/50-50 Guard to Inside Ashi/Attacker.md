@@ -205,6 +205,8 @@ This transition is particularly valuable against opponents who play defensive 50
 
 **From Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
+**Other side**: [[Transitions/50-50 Guard to Inside Ashi/Defender|50-50 Guard to Inside Ashi as the defender]] · **Both sides**: [[Transitions/50-50 Guard to Inside Ashi|50-50 Guard to Inside Ashi]]
+
 </section>
 
 

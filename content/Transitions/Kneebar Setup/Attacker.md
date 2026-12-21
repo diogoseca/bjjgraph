@@ -190,6 +190,8 @@ This transition is particularly effective because it punishes one of the most co
 
 **From Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Kneebar Setup/Defender|Kneebar Setup as the defender]] · **Both sides**: [[Transitions/Kneebar Setup|Kneebar Setup]]
+
 </section>
 
 

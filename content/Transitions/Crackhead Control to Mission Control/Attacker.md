@@ -229,6 +229,8 @@ Open the reinforcing leg while retaining the first high-leg posture control. If 
 
 **From Position**: [[Positions/Rubber Guard/Crackhead Control]] (Bottom)
 
+**Other side**: [[Transitions/Crackhead Control to Mission Control/Defender|Crackhead Control to Mission Control as the defender]] · **Both sides**: [[Transitions/Crackhead Control to Mission Control|Crackhead Control to Mission Control]]
+
 </section>
 
 

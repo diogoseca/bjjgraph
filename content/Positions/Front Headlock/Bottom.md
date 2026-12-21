@@ -204,6 +204,8 @@ Modern front headlock defense has evolved significantly, particularly in the no-
 
 Successful front headlock bottom defense requires remaining calm under pressure. This position naturally creates a feeling of vulnerability and urgency, but panicked movements typically result in either submission or back exposure. Systematic defensive responses, combined with patient opportunistic escapes, provide the highest percentage path to safety.
 
+**Other side**: [[Positions/Front Headlock/Top|Front Headlock from the top]] · **Both sides**: [[Positions/Front Headlock|Front Headlock]]
+
 </section>
 
 
@@ -284,13 +286,13 @@ Successful front headlock bottom defense requires remaining calm under pressure.
 <p class="section-subtitle">What should you do from Front Headlock (Bottom)?</p>
 
 **If opponent has guillotine grip with hands locked and is pulling up on neck:**
-- Execute **[[Guillotine Defense - Chin Tuck and Arm Control/Attacker|Guillotine Defense - Chin Tuck and Arm Control]]** → [[Positions/Front Headlock]] (Probability: 60%)
-- Execute **[[Forward Roll Escape/Attacker|Forward Roll Escape]]** → [[Positions/Turtle]] (Probability: 30%)
+- Execute **Guillotine Defense - Chin Tuck and Arm Control** → [[Positions/Front Headlock]] (Probability: 60%)
+- Execute **Forward Roll Escape** → [[Positions/Turtle]] (Probability: 30%)
 
 
 **If opponent has arm-in control (one of your arms trapped with their grip) indicating anaconda or darce setup:**
-- Execute **[[Circle Away from Trapped Arm Side/Attacker|Circle Away from Trapped Arm Side]]** → [[Positions/Half Guard]] (Probability: 50%)
-- Execute **[[Roll Through to Guard/Attacker|Roll Through to Guard]]** → [[Positions/Closed Guard]] (Probability: 35%)
+- Execute **Circle Away from Trapped Arm Side** → [[Positions/Half Guard]] (Probability: 50%)
+- Execute **Roll Through to Guard** → [[Positions/Closed Guard]] (Probability: 35%)
 
 
 **If opponent's weight is high and forward, attempting to flatten you to mat:**
@@ -299,8 +301,8 @@ Successful front headlock bottom defense requires remaining calm under pressure.
 
 
 **If opponent extends their hips back in sprawl position while maintaining head control:**
-- Execute **[[Circle to Side and Recover Guard/Attacker|Circle to Side and Recover Guard]]** → [[Positions/Half Guard]] (Probability: 45%)
-- Execute **[[Drive Forward and Stand/Attacker|Drive Forward and Stand]]** → [[Positions/Standing Position]] (Probability: 35%)
+- Execute **Circle to Side and Recover Guard** → [[Positions/Half Guard]] (Probability: 45%)
+- Execute **Drive Forward and Stand** → [[Positions/Standing Position]] (Probability: 35%)
 
 
 

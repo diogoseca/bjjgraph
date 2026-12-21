@@ -160,6 +160,8 @@ Defending the belly down armbar transition requires recognizing the attacker's i
 
 **Opponent's Starting Position**: [[Positions/Armbar Control]] (Top)
 
+**Other side**: [[Transitions/Belly Down Armbar Transition/Attacker|Belly Down Armbar Transition as the attacker]] · **Both sides**: [[Transitions/Belly Down Armbar Transition|Belly Down Armbar Transition]]
+
 </section>
 
 

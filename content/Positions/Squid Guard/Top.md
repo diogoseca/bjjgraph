@@ -188,6 +188,8 @@ Squid Guard Top demands excellent grip fighting awareness and patient, systemati
 
 Success in this position correlates strongly with lapel grip management, base maintenance, and timing-based passing entries. The top player must balance aggressive passing pressure with defensive awareness of submission threats and back exposure. Understanding the mechanical principles of lapel-based guards and their inherent vulnerabilities allows the top practitioner to systematically dismantle the position and advance to dominant control positions.
 
+**Other side**: [[Positions/Squid Guard/Bottom|Squid Guard from the bottom]] · **Both sides**: [[Positions/Squid Guard|Squid Guard]]
+
 </section>
 
 

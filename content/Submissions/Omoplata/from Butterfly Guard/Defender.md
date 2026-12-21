@@ -178,6 +178,8 @@ Defending the Omoplata from Butterfly Guard requires recognizing the attack earl
 **Opponent's Starting Position**: [[Positions/Butterfly Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Omoplata/from Butterfly Guard/Attacker|Omoplata from Butterfly Guard as the attacker]] · **Both sides**: [[Submissions/Omoplata/from Butterfly Guard|Omoplata from Butterfly Guard]]
+
 </section>
 
 

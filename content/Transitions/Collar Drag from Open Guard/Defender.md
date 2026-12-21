@@ -162,6 +162,8 @@ Successful defense against the collar drag requires understanding that the techn
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Collar Drag from Open Guard/Attacker|Collar Drag from Open Guard as the attacker]] · **Both sides**: [[Transitions/Collar Drag from Open Guard|Collar Drag from Open Guard]]
+
 </section>
 
 

@@ -213,6 +213,8 @@ As the bottom player executing the High Guard to Rubber Guard transition, your o
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/High Guard to Rubber Guard/Defender|High Guard to Rubber Guard as the defender]] · **Both sides**: [[Transitions/High Guard to Rubber Guard|High Guard to Rubber Guard]]
+
 </section>
 
 

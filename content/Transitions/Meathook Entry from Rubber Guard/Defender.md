@@ -146,6 +146,8 @@ Defending the Meathook Entry requires the top player to recognize the leg climb 
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard]] (Bottom)
 
+**Other side**: [[Transitions/Meathook Entry from Rubber Guard/Attacker|Meathook Entry from Rubber Guard as the attacker]] · **Both sides**: [[Transitions/Meathook Entry from Rubber Guard|Meathook Entry from Rubber Guard]]
+
 </section>
 
 

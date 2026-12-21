@@ -184,6 +184,8 @@ Once the threading is complete, establishing Single Leg X structure immediatelyâ
 
 **From Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Single Leg X Recovery/Defender|Single Leg X Recovery as the defender]] Â· **Both sides**: [[Transitions/Single Leg X Recovery|Single Leg X Recovery]]
+
 </section>
 
 

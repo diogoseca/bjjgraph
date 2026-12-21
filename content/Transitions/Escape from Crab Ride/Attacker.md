@@ -213,6 +213,8 @@ Executing the Escape from Crab Ride requires a systematic approach that addresse
 
 **From Position**: [[Positions/Crab Ride]] (Bottom)
 
+**Other side**: [[Transitions/Escape from Crab Ride/Defender|Escape from Crab Ride as the defender]] · **Both sides**: [[Transitions/Escape from Crab Ride|Escape from Crab Ride]]
+
 </section>
 
 

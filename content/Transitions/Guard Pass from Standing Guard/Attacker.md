@@ -227,6 +227,8 @@ Executing the standing guard pass requires systematic progression through four d
 
 **From Position**: [[Positions/Standing Guard]] (Top)
 
+**Other side**: [[Transitions/Guard Pass from Standing Guard/Defender|Guard Pass from Standing Guard as the defender]] · **Both sides**: [[Transitions/Guard Pass from Standing Guard|Guard Pass from Standing Guard]]
+
 </section>
 
 

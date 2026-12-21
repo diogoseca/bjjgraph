@@ -222,6 +222,8 @@ The Armbar from Back with Legs is an advanced finishing technique that leverages
 **From Position**: [[Positions/Back Control]] (Top)
 
 
+**Other side**: [[Submissions/Armbar/from Back with Legs/Defender|Armbar from Back with Legs as the defender]] · **Both sides**: [[Submissions/Armbar/from Back with Legs|Armbar from Back with Legs]]
+
 </section>
 
 

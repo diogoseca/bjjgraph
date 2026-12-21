@@ -160,6 +160,8 @@ Defending the Combat Base to Headquarters transition requires early recognition 
 
 **Opponent's Starting Position**: [[Positions/Combat Base]] (Top)
 
+**Other side**: [[Transitions/Combat Base to Headquarters/Attacker|Combat Base to Headquarters as the attacker]] · **Both sides**: [[Transitions/Combat Base to Headquarters|Combat Base to Headquarters]]
+
 </section>
 
 

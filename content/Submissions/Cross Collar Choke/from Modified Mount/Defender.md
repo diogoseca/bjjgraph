@@ -184,6 +184,8 @@ Defending the Cross Collar Choke from Modified Mount requires early recognition 
 **Opponent's Starting Position**: [[Positions/Mount/Modified Mount]] (Top)
 
 
+**Other side**: [[Submissions/Cross Collar Choke/from Modified Mount/Attacker|Cross Collar Choke from Modified Mount as the attacker]] · **Both sides**: [[Submissions/Cross Collar Choke/from Modified Mount|Cross Collar Choke from Modified Mount]]
+
 </section>
 
 

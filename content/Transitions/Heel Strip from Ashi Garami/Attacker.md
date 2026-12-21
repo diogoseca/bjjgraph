@@ -186,6 +186,8 @@ As the person executing the heel strip, your primary objective is to systematica
 
 **From Position**: [[Positions/Ashi Garami]] (Bottom)
 
+**Other side**: [[Transitions/Heel Strip from Ashi Garami/Defender|Heel Strip from Ashi Garami as the defender]] · **Both sides**: [[Transitions/Heel Strip from Ashi Garami|Heel Strip from Ashi Garami]]
+
 </section>
 
 

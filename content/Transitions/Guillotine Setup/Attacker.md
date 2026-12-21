@@ -217,6 +217,8 @@ The Guillotine Setup from the attacker's perspective is a systematic process of 
 
 **From Position**: [[Positions/Front Headlock]] (Top)
 
+**Other side**: [[Transitions/Guillotine Setup/Defender|Guillotine Setup as the defender]] · **Both sides**: [[Transitions/Guillotine Setup|Guillotine Setup]]
+
 </section>
 
 

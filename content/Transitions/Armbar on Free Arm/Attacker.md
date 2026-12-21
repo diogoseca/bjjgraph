@@ -184,6 +184,8 @@ From a strategic perspective, the Armbar on Free Arm creates a powerful dilemma 
 
 **From Position**: [[Positions/Gift Wrap]] (Top)
 
+**Other side**: [[Transitions/Armbar on Free Arm/Defender|Armbar on Free Arm as the defender]] · **Both sides**: [[Transitions/Armbar on Free Arm|Armbar on Free Arm]]
+
 </section>
 
 

@@ -160,6 +160,8 @@ Defending the Kuzure Kesa Gatame to Mount transition requires recognizing the to
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
+**Other side**: [[Transitions/Kuzure Kesa Gatame to Mount/Attacker|Kuzure Kesa Gatame to Mount as the attacker]] · **Both sides**: [[Transitions/Kuzure Kesa Gatame to Mount|Kuzure Kesa Gatame to Mount]]
+
 </section>
 
 

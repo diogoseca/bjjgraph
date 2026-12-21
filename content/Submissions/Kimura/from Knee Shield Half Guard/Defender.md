@@ -188,6 +188,8 @@ Defending the Kimura from Knee Shield Half Guard requires early recognition and 
 **Opponent's Starting Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Kimura/from Knee Shield Half Guard/Attacker|Kimura from Knee Shield Half Guard as the attacker]] · **Both sides**: [[Submissions/Kimura/from Knee Shield Half Guard|Kimura from Knee Shield Half Guard]]
+
 </section>
 
 

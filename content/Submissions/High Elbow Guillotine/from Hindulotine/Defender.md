@@ -204,6 +204,8 @@ An early escape must interrupt the supporting hand before the high elbow seals t
 **Opponent's Starting Position**: [[Positions/Hindulotine]] (Bottom)
 
 
+**Other side**: [[Submissions/High Elbow Guillotine/from Hindulotine/Attacker|High Elbow Guillotine from Hindulotine as the attacker]] · **Both sides**: [[Submissions/High Elbow Guillotine/from Hindulotine|High Elbow Guillotine from Hindulotine]]
+
 </section>
 
 

@@ -162,6 +162,8 @@ The defensive strategy follows a hierarchy: first, prevent the entry entirely by
 
 **Opponent's Starting Position**: [[Positions/X-Guard/Reverse X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Reverse X to Ashi Garami Entry/Attacker|Reverse X to Ashi Garami Entry as the attacker]] · **Both sides**: [[Transitions/Reverse X to Ashi Garami Entry|Reverse X to Ashi Garami Entry]]
+
 </section>
 
 

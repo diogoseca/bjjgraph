@@ -192,6 +192,8 @@ Executing the forward roll from saddle requires the trapped practitioner to conv
 
 **From Position**: [[Positions/Ashi Garami/Saddle]] (Bottom)
 
+**Other side**: [[Transitions/Forward Roll from Saddle/Defender|Forward Roll from Saddle as the defender]] · **Both sides**: [[Transitions/Forward Roll from Saddle|Forward Roll from Saddle]]
+
 </section>
 
 

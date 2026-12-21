@@ -218,6 +218,8 @@ Attacking the omoplata from inverted guard requires threading your leg over the 
 **From Position**: [[Positions/Inverted Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Omoplata/from Inverted Guard/Defender|Omoplata from Inverted Guard as the defender]] · **Both sides**: [[Submissions/Omoplata/from Inverted Guard|Omoplata from Inverted Guard]]
+
 </section>
 
 

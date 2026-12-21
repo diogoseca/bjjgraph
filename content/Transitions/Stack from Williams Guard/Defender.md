@@ -160,6 +160,8 @@ As the Williams Guard bottom player facing a stack pass attempt, your primary ob
 
 **Opponent's Starting Position**: [[Positions/Williams Guard]] (Top)
 
+**Other side**: [[Transitions/Stack from Williams Guard/Attacker|Stack from Williams Guard as the attacker]] · **Both sides**: [[Transitions/Stack from Williams Guard|Stack from Williams Guard]]
+
 </section>
 
 

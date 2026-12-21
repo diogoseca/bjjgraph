@@ -139,6 +139,8 @@ Address the upper-body grip before withdrawing the leg through a tight entanglem
 
 The captured limb is the foot and lower leg. This is distinct from an omoplata-style shoulder trap and from a bent-knee calf slicer. Either player can become the foot-lock attacker during an entanglement exchange. Rotational foot locks can injure the ankle or knee before pain provides useful warning. Use cooperative capture-and-release practice, no spinning escapes, and the event's actual division rules.
 
+**Other side**: [[Positions/Aoki Lock Control/Bottom|Aoki Lock Control from the bottom]] · **Both sides**: [[Positions/Aoki Lock Control|Aoki Lock Control]]
+
 </section>
 
 

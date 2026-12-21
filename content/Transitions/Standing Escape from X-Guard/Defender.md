@@ -168,6 +168,8 @@ As the bottom player in X-Guard, your objective when the top player attempts the
 
 **Opponent's Starting Position**: [[Positions/X-Guard]] (Top)
 
+**Other side**: [[Transitions/Standing Escape from X-Guard/Attacker|Standing Escape from X-Guard as the attacker]] · **Both sides**: [[Transitions/Standing Escape from X-Guard|Standing Escape from X-Guard]]
+
 </section>
 
 

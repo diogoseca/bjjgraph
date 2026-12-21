@@ -164,6 +164,8 @@ The most dangerous moment is when the attacker has controlled your gripping hand
 
 **Opponent's Starting Position**: [[Positions/Lapel Guard]] (Top)
 
+**Other side**: [[Transitions/Leg Drag While Clearing Lapel/Attacker|Leg Drag While Clearing Lapel as the attacker]] · **Both sides**: [[Transitions/Leg Drag While Clearing Lapel|Leg Drag While Clearing Lapel]]
+
 </section>
 
 

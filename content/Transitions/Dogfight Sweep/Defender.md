@@ -173,6 +173,8 @@ The Dogfight Sweep defender is the top half guard player facing an opponent who 
 
 **Opponent's Starting Position**: [[Positions/Dogfight Position]] (Bottom)
 
+**Other side**: [[Transitions/Dogfight Sweep/Attacker|Dogfight Sweep as the attacker]] · **Both sides**: [[Transitions/Dogfight Sweep|Dogfight Sweep]]
+
 </section>
 
 

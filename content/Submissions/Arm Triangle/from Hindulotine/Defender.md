@@ -210,6 +210,8 @@ Protect the neck by keeping an early frame between the trapped shoulder and the 
 **Opponent's Starting Position**: [[Positions/Hindulotine]] (Bottom)
 
 
+**Other side**: [[Submissions/Arm Triangle/from Hindulotine/Attacker|Arm Triangle from Hindulotine as the attacker]] · **Both sides**: [[Submissions/Arm Triangle/from Hindulotine|Arm Triangle from Hindulotine]]
+
 </section>
 
 

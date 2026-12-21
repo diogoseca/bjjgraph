@@ -152,6 +152,8 @@ As the bottom player defending against the Ushiro Kesa Gatame to Side Control tr
 
 **Opponent's Starting Position**: [[Positions/Side Control/Ushiro Kesa Gatame]] (Top)
 
+**Other side**: [[Transitions/Ushiro Kesa Gatame to Side Control/Attacker|Ushiro Kesa Gatame to Side Control as the attacker]] · **Both sides**: [[Transitions/Ushiro Kesa Gatame to Side Control|Ushiro Kesa Gatame to Side Control]]
+
 </section>
 
 

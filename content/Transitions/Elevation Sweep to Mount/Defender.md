@@ -164,6 +164,8 @@ Understanding which outcome each defensive action targets is critical for intell
 
 **Opponent's Starting Position**: [[Positions/X-Guard/Reverse X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Elevation Sweep to Mount/Attacker|Elevation Sweep to Mount as the attacker]] · **Both sides**: [[Transitions/Elevation Sweep to Mount|Elevation Sweep to Mount]]
+
 </section>
 
 

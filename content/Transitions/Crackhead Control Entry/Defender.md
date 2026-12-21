@@ -209,6 +209,8 @@ The early escape keeps an elbow inside before both legs close high. Once an arm 
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard]] (Bottom)
 
+**Other side**: [[Transitions/Crackhead Control Entry/Attacker|Crackhead Control Entry as the attacker]] · **Both sides**: [[Transitions/Crackhead Control Entry|Crackhead Control Entry]]
+
 </section>
 
 

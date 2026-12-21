@@ -190,6 +190,8 @@ Defending the North-South Choke from Ushiro Kesa Gatame Hold requires early reco
 **Opponent's Starting Position**: [[Positions/Side Control/Ushiro Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/North-South Choke/from Ushiro Kesa Gatame/Attacker|North-South Choke from Ushiro Kesa Gatame as the attacker]] · **Both sides**: [[Submissions/North-South Choke/from Ushiro Kesa Gatame|North-South Choke from Ushiro Kesa Gatame]]
+
 </section>
 
 

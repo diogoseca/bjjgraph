@@ -218,6 +218,8 @@ Attacking with the Kimura from Overhook Control requires converting your existin
 **From Position**: [[Positions/Overhook Control]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Overhook Control/Defender|Kimura from Overhook Control as the defender]] · **Both sides**: [[Submissions/Kimura/from Overhook Control|Kimura from Overhook Control]]
+
 </section>
 
 

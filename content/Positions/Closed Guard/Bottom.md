@@ -202,6 +202,8 @@ The power of closed guard bottom lies in its dual nature: it simultaneously prov
 
 Master practitioners understand that closed guard is not a passive holding position but an active offensive platform. Success requires constant hip movement to create angles, aggressive posture breaking to prevent defensive frames, and systematic combination attacks that create dilemmas where defending one technique opens another. The position rewards technical precision, timing, and strategic planning, allowing smaller practitioners to control and submit larger opponents through superior leverage and technique. Your ability to threaten sweeps and submissions simultaneously while maintaining defensive security makes closed guard bottom one of the most strategically advantageous positions available to the bottom player in BJJ.
 
+**Other side**: [[Positions/Closed Guard/Top|Closed Guard from the top]] · **Both sides**: [[Positions/Closed Guard|Closed Guard]]
+
 </section>
 
 

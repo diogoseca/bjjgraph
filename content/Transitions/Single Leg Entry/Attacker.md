@@ -211,6 +211,8 @@ From a strategic perspective, the single leg entry represents a crucial bridge b
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Single Leg Entry/Defender|Single Leg Entry as the defender]] · **Both sides**: [[Transitions/Single Leg Entry|Single Leg Entry]]
+
 </section>
 
 

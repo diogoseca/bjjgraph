@@ -191,6 +191,8 @@ As the top player in flattened half guard, your opponent's underhook recovery at
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Flattened Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Underhook Recovery from Flattened/Attacker|Underhook Recovery from Flattened as the attacker]] · **Both sides**: [[Transitions/Underhook Recovery from Flattened|Underhook Recovery from Flattened]]
+
 </section>
 
 

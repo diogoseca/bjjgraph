@@ -181,6 +181,8 @@ Defending the Old School Pass requires maintaining the integrity of your three-p
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Old School]] (Top)
 
+**Other side**: [[Transitions/Old School Pass/Attacker|Old School Pass as the attacker]] · **Both sides**: [[Transitions/Old School Pass|Old School Pass]]
+
 </section>
 
 

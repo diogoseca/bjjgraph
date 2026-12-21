@@ -196,6 +196,8 @@ Defensive awareness remains essential even from this controlling position. Commo
 
 Training Lasso Guard Bottom develops several fundamental skills that transfer across multiple guard positions: grip endurance, hip mobility, off-balancing timing, and the ability to maintain control while remaining mobile. These attributes make Lasso Guard valuable not just as an isolated position, but as a foundational element in developing comprehensive open guard systems.
 
+**Other side**: [[Positions/Lasso Guard/Top|Lasso Guard from the top]] · **Both sides**: [[Positions/Lasso Guard|Lasso Guard]]
+
 </section>
 
 

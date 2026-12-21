@@ -191,6 +191,8 @@ As the defender facing the Seat Belt to Body Triangle transition, your primary o
 
 **Opponent's Starting Position**: [[Positions/Back Control/Seat Belt Control Back]] (Top)
 
+**Other side**: [[Transitions/Seat Belt to Body Triangle/Attacker|Seat Belt to Body Triangle as the attacker]] · **Both sides**: [[Transitions/Seat Belt to Body Triangle|Seat Belt to Body Triangle]]
+
 </section>
 
 

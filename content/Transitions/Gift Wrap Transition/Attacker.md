@@ -221,6 +221,8 @@ The transition rewards patience and methodical execution. Rushing the arm isolat
 
 **From Position**: [[Positions/Mount/High Mount]] (Top)
 
+**Other side**: [[Transitions/Gift Wrap Transition/Defender|Gift Wrap Transition as the defender]] · **Both sides**: [[Transitions/Gift Wrap Transition|Gift Wrap Transition]]
+
 </section>
 
 

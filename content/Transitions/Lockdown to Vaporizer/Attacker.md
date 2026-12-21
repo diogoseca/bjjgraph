@@ -207,6 +207,8 @@ As the attacker executing the Transition to Vaporizer, your objective is to conv
 
 **From Position**: [[Positions/Half Guard/Lockdown]] (Bottom)
 
+**Other side**: [[Transitions/Lockdown to Vaporizer/Defender|Lockdown to Vaporizer as the defender]] · **Both sides**: [[Transitions/Lockdown to Vaporizer|Lockdown to Vaporizer]]
+
 </section>
 
 

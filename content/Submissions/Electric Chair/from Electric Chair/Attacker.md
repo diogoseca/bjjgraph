@@ -224,6 +224,8 @@ Executing the Electric Chair requires precise coordination of three control syst
 **From Position**: [[Positions/Half Guard/Electric Chair]] (Bottom)
 
 
+**Other side**: [[Submissions/Electric Chair/from Electric Chair/Defender|Electric Chair from Electric Chair as the defender]] · **Both sides**: [[Submissions/Electric Chair/from Electric Chair|Electric Chair from Electric Chair]]
+
 </section>
 
 

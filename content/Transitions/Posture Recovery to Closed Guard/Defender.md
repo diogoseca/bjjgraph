@@ -189,6 +189,8 @@ As the high legs lower, use a small hip escape behind an inside arm to return th
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Crackhead Control]] (Top)
 
+**Other side**: [[Transitions/Posture Recovery to Closed Guard/Attacker|Posture Recovery to Closed Guard as the attacker]] · **Both sides**: [[Transitions/Posture Recovery to Closed Guard|Posture Recovery to Closed Guard]]
+
 </section>
 
 

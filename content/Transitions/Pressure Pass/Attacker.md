@@ -207,6 +207,8 @@ The Pressure Pass is a fundamental guard passing technique that relies on contro
 
 **From Position**: [[Positions/Combat Base]] (Top)
 
+**Other side**: [[Transitions/Pressure Pass/Defender|Pressure Pass as the defender]] · **Both sides**: [[Transitions/Pressure Pass|Pressure Pass]]
+
 </section>
 
 

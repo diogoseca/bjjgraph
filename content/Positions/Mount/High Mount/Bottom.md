@@ -190,6 +190,8 @@ Defensive strategy from High Mount Bottom centers on survival first, escape seco
 
 From a training perspective, High Mount Bottom teaches practitioners to remain calm under extreme pressure and to recognize the subtle opportunities that arise during positional transitions. The position exemplifies the importance of preventive defense—never allowing opponents to establish high mount in the first place. When trapped in high mount, the focus shifts to minimizing damage, protecting vital targets, and waiting for the precise moment when offensive action creates defensive opportunity.
 
+**Other side**: [[Positions/Mount/High Mount/Top|High Mount from the top]] · **Both sides**: [[Positions/Mount/High Mount|High Mount]]
+
 </section>
 
 

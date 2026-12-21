@@ -189,6 +189,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 
 **Opponent's Starting Position**: [[Positions/Anaconda Control]] (Bottom)
 
+**Other side**: [[Transitions/Rolling Escape from Anaconda/Attacker|Rolling Escape from Anaconda as the attacker]] · **Both sides**: [[Transitions/Rolling Escape from Anaconda|Rolling Escape from Anaconda]]
+
 </section>
 
 

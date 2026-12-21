@@ -240,6 +240,8 @@ This neck enclosure can load the sides of the neck as a vascular choke, and misp
 **From Position**: [[Positions/Hindulotine]] (Bottom)
 
 
+**Other side**: [[Submissions/Hindulotine/from Hindulotine/Defender|Hindulotine from Hindulotine as the defender]] · **Both sides**: [[Submissions/Hindulotine/from Hindulotine|Hindulotine from Hindulotine]]
+
 </section>
 
 

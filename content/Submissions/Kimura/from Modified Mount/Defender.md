@@ -200,6 +200,8 @@ Defending the Kimura from Modified Mount requires understanding that the opponen
 **Opponent's Starting Position**: [[Positions/Mount/Modified Mount]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Modified Mount/Attacker|Kimura from Modified Mount as the attacker]] · **Both sides**: [[Submissions/Kimura/from Modified Mount|Kimura from Modified Mount]]
+
 </section>
 
 

@@ -209,6 +209,8 @@ When the high connection must open, use a supported hip escape and a knee return
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Chill Dog]] (Top)
 
+**Other side**: [[Transitions/Stack from Chill Dog/Attacker|Stack from Chill Dog as the attacker]] · **Both sides**: [[Transitions/Stack from Chill Dog|Stack from Chill Dog]]
+
 </section>
 
 

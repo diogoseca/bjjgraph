@@ -217,6 +217,8 @@ Executing the Transition to Rodeo Ride requires converting your standard turtle 
 
 **From Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Turtle to Rodeo Ride/Defender|Turtle to Rodeo Ride as the defender]] · **Both sides**: [[Transitions/Turtle to Rodeo Ride|Turtle to Rodeo Ride]]
+
 </section>
 
 

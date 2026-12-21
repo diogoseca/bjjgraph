@@ -152,6 +152,8 @@ As the defender, your leg is trapped in the opponent's inside ashi-garami and th
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Inside Ashi to Outside Ashi/Attacker|Inside Ashi to Outside Ashi as the attacker]] · **Both sides**: [[Transitions/Inside Ashi to Outside Ashi|Inside Ashi to Outside Ashi]]
+
 </section>
 
 

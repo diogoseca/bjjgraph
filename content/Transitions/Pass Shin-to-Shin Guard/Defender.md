@@ -181,6 +181,8 @@ Defending against shin-to-shin guard passes requires understanding the passer's 
 
 **Opponent's Starting Position**: [[Positions/Shin-to-Shin Guard]] (Top)
 
+**Other side**: [[Transitions/Pass Shin-to-Shin Guard/Attacker|Pass Shin-to-Shin Guard as the attacker]] · **Both sides**: [[Transitions/Pass Shin-to-Shin Guard|Pass Shin-to-Shin Guard]]
+
 </section>
 
 

@@ -164,6 +164,8 @@ The defender's optimal strategy varies based on what stage of the roll you recog
 
 **Opponent's Starting Position**: [[Positions/Back Control/Standing Back Control]] (Bottom)
 
+**Other side**: [[Transitions/Explosive Forward Roll/Attacker|Explosive Forward Roll as the attacker]] · **Both sides**: [[Transitions/Explosive Forward Roll|Explosive Forward Roll]]
+
 </section>
 
 

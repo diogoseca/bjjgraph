@@ -173,6 +173,8 @@ Defending the Scissor Sweep from Open Guard requires early recognition of the se
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Scissor Sweep from Open Guard/Attacker|Scissor Sweep from Open Guard as the attacker]] · **Both sides**: [[Transitions/Scissor Sweep from Open Guard|Scissor Sweep from Open Guard]]
+
 </section>
 
 

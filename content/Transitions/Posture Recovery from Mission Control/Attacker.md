@@ -192,6 +192,8 @@ Executing posture recovery from Mission Control requires understanding that this
 
 **From Position**: [[Positions/Rubber Guard/Mission Control]] (Top)
 
+**Other side**: [[Transitions/Posture Recovery from Mission Control/Defender|Posture Recovery from Mission Control as the defender]] · **Both sides**: [[Transitions/Posture Recovery from Mission Control|Posture Recovery from Mission Control]]
+
 </section>
 
 

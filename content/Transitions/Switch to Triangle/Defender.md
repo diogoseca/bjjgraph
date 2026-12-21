@@ -185,6 +185,8 @@ The defensive hierarchy follows a clear priority sequence. First, prevent the co
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Switch to Triangle/Attacker|Switch to Triangle as the attacker]] · **Both sides**: [[Transitions/Switch to Triangle|Switch to Triangle]]
+
 </section>
 
 

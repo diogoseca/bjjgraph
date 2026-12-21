@@ -184,6 +184,8 @@ The technique requires precise timing and commitment. Half-hearted attempts crea
 
 **From Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Inversion to Turtle/Defender|Inversion to Turtle as the defender]] · **Both sides**: [[Transitions/Inversion to Turtle|Inversion to Turtle]]
+
 </section>
 
 

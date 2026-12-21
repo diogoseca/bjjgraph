@@ -160,6 +160,8 @@ Defending against the Counter from Estima Lock means maintaining your submission
 
 **Opponent's Starting Position**: [[Positions/Estima Lock Control]] (Bottom)
 
+**Other side**: [[Transitions/Counter from Estima Lock/Attacker|Counter from Estima Lock as the attacker]] · **Both sides**: [[Transitions/Counter from Estima Lock|Counter from Estima Lock]]
+
 </section>
 
 

@@ -218,6 +218,8 @@ The Mir Lock is a powerful shoulder lock submission that targets the glenohumera
 **From Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Mir Lock/from Side Control/Defender|Mir Lock from Side Control as the defender]] · **Both sides**: [[Submissions/Mir Lock/from Side Control|Mir Lock from Side Control]]
+
 </section>
 
 

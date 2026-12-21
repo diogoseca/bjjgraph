@@ -217,6 +217,8 @@ Executing the Escape from Cross Body Ride requires precise timing, decisive hip 
 
 **From Position**: [[Positions/Cross Body Ride]] (Bottom)
 
+**Other side**: [[Transitions/Escape from Cross Body Ride/Defender|Escape from Cross Body Ride as the defender]] · **Both sides**: [[Transitions/Escape from Cross Body Ride|Escape from Cross Body Ride]]
+
 </section>
 
 

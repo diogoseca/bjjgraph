@@ -164,6 +164,8 @@ The strategic calculus is straightforward: if you can prevent the extraction, yo
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] (Bottom)
 
+**Other side**: [[Transitions/Extract legs and stand up/Attacker|Extract legs and stand up as the attacker]] · **Both sides**: [[Transitions/Extract legs and stand up|Extract legs and stand up]]
+
 </section>
 
 

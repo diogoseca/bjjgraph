@@ -160,6 +160,8 @@ Defending the Darce to Anaconda Switch requires recognizing the critical window 
 
 **Opponent's Starting Position**: [[Positions/Darce Control]] (Top)
 
+**Other side**: [[Transitions/Darce to Anaconda Switch/Attacker|Darce to Anaconda Switch as the attacker]] · **Both sides**: [[Transitions/Darce to Anaconda Switch|Darce to Anaconda Switch]]
+
 </section>
 
 

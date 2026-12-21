@@ -160,6 +160,8 @@ Defending the 3-4 Mount to S Mount transition requires recognizing the attack be
 
 **Opponent's Starting Position**: [[Positions/Mount/3-4 Mount]] (Top)
 
+**Other side**: [[Transitions/3-4 Mount to S Mount/Attacker|3-4 Mount to S Mount as the attacker]] · **Both sides**: [[Transitions/3-4 Mount to S Mount|3-4 Mount to S Mount]]
+
 </section>
 
 

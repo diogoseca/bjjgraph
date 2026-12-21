@@ -198,6 +198,8 @@ The position's effectiveness scales dramatically with the practitioner's hip fle
 
 From a learning progression standpoint, New York Bottom typically requires 40-60 hours of dedicated mat time to achieve basic proficiency, with full mastery of the position's offensive potential requiring 150-200 hours of specific positional training. The position is best learned progressively, starting with static holds, advancing to maintaining the position against moderate resistance, then finally incorporating the full range of attacking transitions.
 
+**Other side**: [[Positions/Rubber Guard/New York/Top|New York from the top]] · **Both sides**: [[Positions/Rubber Guard/New York|New York]]
+
 </section>
 
 

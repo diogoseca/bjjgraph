@@ -164,6 +164,8 @@ The matrix defense also integrates with your broader turtle escape system. If th
 
 **Opponent's Starting Position**: [[Positions/Matrix]] (Bottom)
 
+**Other side**: [[Transitions/Matrix Back Take/Attacker|Matrix Back Take as the attacker]] · **Both sides**: [[Transitions/Matrix Back Take|Matrix Back Take]]
+
 </section>
 
 

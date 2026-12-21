@@ -202,6 +202,8 @@ The position is characterized by its dual-threat nature: it functions as both a 
 
 Electric Chair Bottom represents a systematic approach to bottom half guard where the practitioner doesn't merely defend but actively hunts for dominant position reversals and submissions. It exemplifies the 10th Planet philosophy of creating attacking sequences from traditionally defensive positions, forcing opponents to respect submission threats while setting up sweeps and transitions.
 
+**Other side**: [[Positions/Half Guard/Electric Chair/Top|Electric Chair from the top]] · **Both sides**: [[Positions/Half Guard/Electric Chair|Electric Chair]]
+
 </section>
 
 
@@ -305,7 +307,7 @@ Electric Chair Bottom represents a systematic approach to bottom half guard wher
 
 
 **Else if opponent posts their far arm to defend underhook:**
-- Execute **[[Positions/Dogfight Position/Attacker|Dogfight Position]]** → [[Positions/Dogfight Position]] (Probability: 50%)
+- Execute **[[Positions/Dogfight Position|Dogfight Position]]** → [[Positions/Dogfight Position]] (Probability: 50%)
 - Execute **[[Transitions/Lockdown Recovery/Attacker|Lockdown Recovery]]** → [[Positions/Half Guard/Lockdown]] (Probability: 45%)
 
 

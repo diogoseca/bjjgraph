@@ -160,6 +160,8 @@ As the bottom player, the top player's attempt to complete the pass from Leg Hoo
 
 **Opponent's Starting Position**: [[Positions/Leg Hook]] (Top)
 
+**Other side**: [[Transitions/Leg Hook to Side Control/Attacker|Leg Hook to Side Control as the attacker]] · **Both sides**: [[Transitions/Leg Hook to Side Control|Leg Hook to Side Control]]
+
 </section>
 
 

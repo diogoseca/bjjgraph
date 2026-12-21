@@ -198,6 +198,8 @@ The decision to advance through these variations should follow the bottom player
 
 Mount retention mechanics require constant adjustment. When the bottom player bridges, grapevine the legs and drive hips forward. When they hip escape, slide your knee up and threaten Americana or transition to high mount. When they turn to their side, immediately follow with technical mount hooks. Each defensive pattern has a specific retention response that simultaneously maintains position and advances your offensive campaign.
 
+**Other side**: [[Positions/Mount/Bottom|Mount from the bottom]] · **Both sides**: [[Positions/Mount|Mount]]
+
 </section>
 
 
@@ -273,20 +275,20 @@ Mount retention mechanics require constant adjustment. When the bottom player br
 <p class="section-subtitle">What should you do from Mount (Top)?</p>
 
 **If opponent establishes strong frames and begins hip escape to create distance:**
-- Execute **[[Follow hips and re-center/Attacker|Follow hips and re-center]]** → [[Positions/Mount]] (Probability: 60%)
-- Execute **[[Americana on framing arm/Attacker|Americana on framing arm]]** → [[game-over]] (Probability: 50%)
+- Execute **Follow hips and re-center** → [[Positions/Mount]] (Probability: 60%)
+- Execute **Americana on framing arm** → [[game-over]] (Probability: 50%)
 - Execute **[[Transitions/High Mount Transition/Attacker|High Mount Transition]]** → [[Positions/Mount/High Mount]] (Probability: 55%)
 
 
 **If opponent extends arm to frame on face, neck, or chest creating isolation opportunity:**
 - Execute **[[Transitions/Mount to Armbar/Attacker|Mount to Armbar]]** → [[Positions/Armbar Control]] (Probability: 70%)
-- Execute **[[Submissions/Americana/Attacker|Americana]]** → [[game-over]] (Probability: 50%)
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[game-over]] (Probability: 45%)
+- Execute **[[Submissions/Americana|Americana]]** → [[game-over]] (Probability: 50%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[game-over]] (Probability: 45%)
 
 
 **If opponent keeps elbows tight to body defending all arm attacks effectively:**
-- Execute **[[Submissions/Cross Collar Choke/Attacker|Cross Collar Choke]]** → [[game-over]] (Probability: 55%)
-- Execute **[[Positions/Mount/Mounted Triangle/Attacker|Mounted Triangle]]** → [[Positions/Mount/Mounted Triangle]] (Probability: 40%)
+- Execute **[[Submissions/Cross Collar Choke|Cross Collar Choke]]** → [[game-over]] (Probability: 55%)
+- Execute **[[Positions/Mount/Mounted Triangle|Mounted Triangle]]** → [[Positions/Mount/Mounted Triangle]] (Probability: 40%)
 - Execute **[[Transitions/High Mount Transition/Attacker|High Mount Transition]]** → [[Positions/Mount/High Mount]] (Probability: 50%)
 
 
@@ -295,7 +297,7 @@ Mount retention mechanics require constant adjustment. When the bottom player br
 
 
 **If opponent bridges explosively attempting upa reversal:**
-- Execute **[[Post and re-settle/Attacker|Post and re-settle]]** → [[Positions/Mount]] (Probability: 65%)
+- Execute **Post and re-settle** → [[Positions/Mount]] (Probability: 65%)
 - Execute **[[Transitions/S-Mount Transition/Attacker|S-Mount Transition]]** → [[Positions/Mount/S Mount]] (Probability: 50%)
 
 

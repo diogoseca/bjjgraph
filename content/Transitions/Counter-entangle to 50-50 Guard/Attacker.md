@@ -184,6 +184,8 @@ This technique requires precise timing and technical execution. Attempting the c
 
 **From Position**: [[Positions/Leg Knot]] (Bottom)
 
+**Other side**: [[Transitions/Counter-entangle to 50-50 Guard/Defender|Counter-entangle to 50-50 Guard as the defender]] · **Both sides**: [[Transitions/Counter-entangle to 50-50 Guard|Counter-entangle to 50-50 Guard]]
+
 </section>
 
 

@@ -181,6 +181,8 @@ Defending the Knee Slide from Jailbreak requires the bottom player to recognize 
 
 **Opponent's Starting Position**: [[Positions/Jailbreak]] (Top)
 
+**Other side**: [[Transitions/Knee Slide from Jailbreak/Attacker|Knee Slide from Jailbreak as the attacker]] · **Both sides**: [[Transitions/Knee Slide from Jailbreak|Knee Slide from Jailbreak]]
+
 </section>
 
 

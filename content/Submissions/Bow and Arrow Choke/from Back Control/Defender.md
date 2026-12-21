@@ -184,6 +184,8 @@ Defending the Bow and Arrow Choke from back control requires recognizing the att
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
 
 
+**Other side**: [[Submissions/Bow and Arrow Choke/from Back Control/Attacker|Bow and Arrow Choke from Back Control as the attacker]] · **Both sides**: [[Submissions/Bow and Arrow Choke/from Back Control|Bow and Arrow Choke from Back Control]]
+
 </section>
 
 

@@ -139,6 +139,8 @@ The triangle entanglement remains in place while the attacker changes the active
 **Opponent's Starting Position**: [[Positions/Triangle Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Kimura/from Triangle Control/Attacker|Kimura from Triangle Control as the attacker]] · **Both sides**: [[Submissions/Kimura/from Triangle Control|Kimura from Triangle Control]]
+
 </section>
 
 

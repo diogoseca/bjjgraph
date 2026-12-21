@@ -176,6 +176,8 @@ Defending the kneebar from Inside Sankaku requires recognizing the grip transiti
 **Opponent's Starting Position**: [[Positions/Inside Sankaku]] (Top)
 
 
+**Other side**: [[Submissions/Kneebar/from Inside Sankaku/Attacker|Kneebar from Inside Sankaku as the attacker]] · **Both sides**: [[Submissions/Kneebar/from Inside Sankaku|Kneebar from Inside Sankaku]]
+
 </section>
 
 

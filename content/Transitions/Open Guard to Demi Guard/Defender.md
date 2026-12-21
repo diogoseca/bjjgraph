@@ -138,6 +138,8 @@ You are the top player facing a bottom player who is changing guards. Recognize 
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Open Guard to Demi Guard/Attacker|Open Guard to Demi Guard as the attacker]] · **Both sides**: [[Transitions/Open Guard to Demi Guard|Open Guard to Demi Guard]]
+
 </section>
 
 

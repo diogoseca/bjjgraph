@@ -186,6 +186,8 @@ Defending against the kneebar from kneebar control demands immediate recognition
 **Opponent's Starting Position**: [[Positions/Kneebar Control]] (Top)
 
 
+**Other side**: [[Submissions/Kneebar/from Kneebar Control/Attacker|Kneebar from Kneebar Control as the attacker]] · **Both sides**: [[Submissions/Kneebar/from Kneebar Control|Kneebar from Kneebar Control]]
+
 </section>
 
 

@@ -233,6 +233,8 @@ From the passer's perspective, defeating collar sleeve guard requires a systemat
 
 **From Position**: [[Positions/Collar Sleeve Guard]] (Top)
 
+**Other side**: [[Transitions/Pass Collar Sleeve Guard/Defender|Pass Collar Sleeve Guard as the defender]] · **Both sides**: [[Transitions/Pass Collar Sleeve Guard|Pass Collar Sleeve Guard]]
+
 </section>
 
 

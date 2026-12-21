@@ -222,6 +222,8 @@ The Kneebar from Guard represents a powerful attacking option from bottom positi
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Kneebar/from Guard/Defender|Kneebar from Guard as the defender]] · **Both sides**: [[Submissions/Kneebar/from Guard|Kneebar from Guard]]
+
 </section>
 
 

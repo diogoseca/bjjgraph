@@ -186,6 +186,8 @@ As the attacker executing the Turn In, your objective is to rotate your body tow
 
 **From Position**: [[Positions/Side Control/Ushiro Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Turn In from Ushiro Kesa Gatame/Defender|Turn In from Ushiro Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Turn In from Ushiro Kesa Gatame|Turn In from Ushiro Kesa Gatame]]
+
 </section>
 
 

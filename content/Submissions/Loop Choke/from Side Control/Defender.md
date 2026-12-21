@@ -194,6 +194,8 @@ Successful defense prioritizes early grip prevention over late-stage escape. The
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Loop Choke/from Side Control/Attacker|Loop Choke from Side Control as the attacker]] · **Both sides**: [[Submissions/Loop Choke/from Side Control|Loop Choke from Side Control]]
+
 </section>
 
 

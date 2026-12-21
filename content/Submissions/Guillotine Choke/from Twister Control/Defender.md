@@ -186,6 +186,8 @@ Defending the guillotine from Twister Control requires recognizing that your esc
 **Opponent's Starting Position**: [[Positions/Twister Control]] (Top)
 
 
+**Other side**: [[Submissions/Guillotine Choke/from Twister Control/Attacker|Guillotine Choke from Twister Control as the attacker]] · **Both sides**: [[Submissions/Guillotine Choke/from Twister Control|Guillotine Choke from Twister Control]]
+
 </section>
 
 

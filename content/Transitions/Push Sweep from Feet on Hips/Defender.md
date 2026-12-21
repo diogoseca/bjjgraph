@@ -152,6 +152,8 @@ Defending the push sweep from feet on hips guard requires the top player to mana
 
 **Opponent's Starting Position**: [[Positions/Feet on Hips Guard]] (Bottom)
 
+**Other side**: [[Transitions/Push Sweep from Feet on Hips/Attacker|Push Sweep from Feet on Hips as the attacker]] · **Both sides**: [[Transitions/Push Sweep from Feet on Hips|Push Sweep from Feet on Hips]]
+
 </section>
 
 

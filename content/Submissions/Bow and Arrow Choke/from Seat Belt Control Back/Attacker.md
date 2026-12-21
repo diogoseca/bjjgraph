@@ -228,6 +228,8 @@ Attacking with the Bow and Arrow Choke from Seat Belt Control Back requires a pr
 **From Position**: [[Positions/Back Control/Seat Belt Control Back]] (Top)
 
 
+**Other side**: [[Submissions/Bow and Arrow Choke/from Seat Belt Control Back/Defender|Bow and Arrow Choke from Seat Belt Control Back as the defender]] · **Both sides**: [[Submissions/Bow and Arrow Choke/from Seat Belt Control Back|Bow and Arrow Choke from Seat Belt Control Back]]
+
 </section>
 
 

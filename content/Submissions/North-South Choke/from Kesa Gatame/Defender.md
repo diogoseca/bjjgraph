@@ -194,6 +194,8 @@ The defender must prioritize keeping their chin tucked to limit arm threading de
 **Opponent's Starting Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/North-South Choke/from Kesa Gatame/Attacker|North-South Choke from Kesa Gatame as the attacker]] · **Both sides**: [[Submissions/North-South Choke/from Kesa Gatame|North-South Choke from Kesa Gatame]]
+
 </section>
 
 

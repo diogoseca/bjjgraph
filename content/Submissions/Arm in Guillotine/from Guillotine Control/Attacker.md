@@ -208,6 +208,8 @@ Executing the arm-in guillotine from guillotine control requires precise grip ad
 **From Position**: [[Positions/Guillotine Control]] (Top)
 
 
+**Other side**: [[Submissions/Arm in Guillotine/from Guillotine Control/Defender|Arm in Guillotine from Guillotine Control as the defender]] · **Both sides**: [[Submissions/Arm in Guillotine/from Guillotine Control|Arm in Guillotine from Guillotine Control]]
+
 </section>
 
 

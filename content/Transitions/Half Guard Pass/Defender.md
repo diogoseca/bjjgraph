@@ -191,6 +191,8 @@ At the advanced level, half guard defense becomes a series of interconnected off
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Half Guard Pass/Attacker|Half Guard Pass as the attacker]] · **Both sides**: [[Transitions/Half Guard Pass|Half Guard Pass]]
+
 </section>
 
 

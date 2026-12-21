@@ -208,6 +208,8 @@ Executing the heel hook from ushiro ashi-garami demands precise mechanical adjus
 **From Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
 
+**Other side**: [[Submissions/Heel Hook/from Ushiro Ashi/Defender|Heel Hook from Ushiro Ashi as the defender]] · **Both sides**: [[Submissions/Heel Hook/from Ushiro Ashi|Heel Hook from Ushiro Ashi]]
+
 </section>
 
 

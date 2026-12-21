@@ -172,6 +172,8 @@ Successful defense demands awareness of where the attacker is in their follow se
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Follow to Back Control/Attacker|Follow to Back Control as the attacker]] · **Both sides**: [[Transitions/Follow to Back Control|Follow to Back Control]]
+
 </section>
 
 

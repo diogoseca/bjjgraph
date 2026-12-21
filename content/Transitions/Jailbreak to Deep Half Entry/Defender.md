@@ -183,6 +183,8 @@ The most critical defensive window occurs during the bottom player's hip drop an
 
 **Opponent's Starting Position**: [[Positions/Jailbreak]] (Bottom)
 
+**Other side**: [[Transitions/Jailbreak to Deep Half Entry/Attacker|Jailbreak to Deep Half Entry as the attacker]] · **Both sides**: [[Transitions/Jailbreak to Deep Half Entry|Jailbreak to Deep Half Entry]]
+
 </section>
 
 

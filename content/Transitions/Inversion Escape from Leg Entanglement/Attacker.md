@@ -192,6 +192,8 @@ As the person executing the inversion escape, your objective is to use rotationa
 
 **From Position**: [[Positions/Leg Entanglement]] (Bottom)
 
+**Other side**: [[Transitions/Inversion Escape from Leg Entanglement/Defender|Inversion Escape from Leg Entanglement as the defender]] · **Both sides**: [[Transitions/Inversion Escape from Leg Entanglement|Inversion Escape from Leg Entanglement]]
+
 </section>
 
 

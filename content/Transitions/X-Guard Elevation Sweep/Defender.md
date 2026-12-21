@@ -164,6 +164,8 @@ The most effective defensive approach treats inverted guard as a time-limited th
 
 **Opponent's Starting Position**: [[Positions/Inverted Guard]] (Bottom)
 
+**Other side**: [[Transitions/X-Guard Elevation Sweep/Attacker|X-Guard Elevation Sweep as the attacker]] · **Both sides**: [[Transitions/X-Guard Elevation Sweep|X-Guard Elevation Sweep]]
+
 </section>
 
 

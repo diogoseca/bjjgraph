@@ -206,6 +206,8 @@ Establishing effective North-South control requires precise weight distribution 
 
 The position serves as a critical checkpoint during guard passing sequences and transitions between dominant positions. Skilled practitioners flow seamlessly from side control to North-South to mount, using the perpendicular alignment to consolidate control or set up submissions. Understanding when to maintain North-South versus when to transition is crucial - the position excels at control and specific submissions but may not be optimal for all finishing sequences. Mastery requires balancing pressure maintenance with transition timing and submission recognition.
 
+**Other side**: [[Positions/North-South/Bottom|North-South from the bottom]] · **Both sides**: [[Positions/North-South|North-South]]
+
 </section>
 
 
@@ -287,28 +289,28 @@ The position serves as a critical checkpoint during guard passing sequences and 
 <p class="section-subtitle">What should you do from North-South (Top)?</p>
 
 **If opponent maintains flat back with arms controlled:**
-- Execute **[[North-South choke setup/Attacker|North-South choke setup]]** → [[game-over]] (Probability: 55%)
-- Execute **[[Maintain pressure and control/Attacker|Maintain pressure and control]]** → [[Positions/North-South]] (Probability: 70%)
+- Execute **North-South choke setup** → [[game-over]] (Probability: 55%)
+- Execute **Maintain pressure and control** → [[Positions/North-South]] (Probability: 70%)
 
 
 **If opponent creates frames and begins hip escape:**
-- Execute **[[Transition to mount/Attacker|Transition to mount]]** → [[Positions/Mount]] (Probability: 65%)
-- Execute **[[Switch to side control/Attacker|Switch to side control]]** → [[Positions/Side Control]] (Probability: 60%)
+- Execute **Transition to mount** → [[Positions/Mount]] (Probability: 65%)
+- Execute **Switch to side control** → [[Positions/Side Control]] (Probability: 60%)
 
 
 **If opponent exposes near arm during escape attempt:**
-- Execute **[[Kimura grip and control/Attacker|Kimura grip and control]]** → [[Positions/Kimura Trap]] (Probability: 60%)
-- Execute **[[Americana lock/Attacker|Americana lock]]** → [[game-over]] (Probability: 45%)
+- Execute **Kimura grip and control** → [[Positions/Kimura Trap]] (Probability: 60%)
+- Execute **Americana lock** → [[game-over]] (Probability: 45%)
 
 
 **If opponent turns to turtle:**
-- Execute **[[Take the back/Attacker|Take the back]]** → [[Positions/Back Control]] (Probability: 70%)
-- Execute **[[Return to side control/Attacker|Return to side control]]** → [[Positions/Side Control]] (Probability: 65%)
+- Execute **Take the back** → [[Positions/Back Control]] (Probability: 70%)
+- Execute **Return to side control** → [[Positions/Side Control]] (Probability: 65%)
 
 
 **If opponent extends both arms for frames:**
-- Execute **[[North-South choke/Attacker|North-South choke]]** → [[game-over]] (Probability: 50%)
-- Execute **[[Armbar setup/Attacker|Armbar setup]]** → [[game-over]] (Probability: 40%)
+- Execute **North-South choke** → [[game-over]] (Probability: 50%)
+- Execute **Armbar setup** → [[game-over]] (Probability: 40%)
 
 
 

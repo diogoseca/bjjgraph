@@ -191,6 +191,8 @@ As the defender against Pass Reverse Half, you are in reverse half guard bottomâ
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Reverse Half Guard]] (Top)
 
+**Other side**: [[Transitions/Pass Reverse Half/Attacker|Pass Reverse Half as the attacker]] Â· **Both sides**: [[Transitions/Pass Reverse Half|Pass Reverse Half]]
+
 </section>
 
 

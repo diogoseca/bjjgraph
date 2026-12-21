@@ -171,6 +171,8 @@ The position demands exceptional awareness of submission threats. The trapped ar
 
 From a training perspective, Gift Wrap Bottom should be practiced extensively because it represents a common result of failed back escape attempts. Many practitioners find themselves in this position after unsuccessfully attempting to remove the choking hand or escape the back, making it a critical skill set for comprehensive defensive capability.
 
+**Other side**: [[Positions/Gift Wrap/Top|Gift Wrap from the top]] · **Both sides**: [[Positions/Gift Wrap|Gift Wrap]]
+
 </section>
 
 
@@ -227,27 +229,27 @@ From a training perspective, Gift Wrap Bottom should be practiced extensively be
 <p class="section-subtitle">What should you do from Gift Wrap (Bottom)?</p>
 
 **If opponent is actively attacking rear naked choke with choking arm deep:**
-- Execute **[[Two-on-One Hand Defense/Attacker|Two-on-One Hand Defense]]** → [[Positions/Gift Wrap]] (Probability: 40%)
-- Execute **[[Chin Tuck and Turn/Attacker|Chin Tuck and Turn]]** → [[Positions/Gift Wrap]] (Probability: 35%)
-- Execute **[[Accept submission/Attacker|Accept submission]]** → [[game-over]] (Probability: 25%)
+- Execute **Two-on-One Hand Defense** → [[Positions/Gift Wrap]] (Probability: 40%)
+- Execute **Chin Tuck and Turn** → [[Positions/Gift Wrap]] (Probability: 35%)
+- Execute **Accept submission** → [[game-over]] (Probability: 25%)
 
 
 **If opponent is consolidating Gift Wrap control without immediate submission attack:**
-- Execute **[[Trapped Arm Recovery Sequence/Attacker|Trapped Arm Recovery Sequence]]** → [[Positions/Back Control]] (Probability: 35%)
-- Execute **[[Hip Escape Initiation/Attacker|Hip Escape Initiation]]** → [[Positions/Half Guard]] (Probability: 30%)
-- Execute **[[Roll to Turtle Position/Attacker|Roll to Turtle Position]]** → [[Positions/Turtle]] (Probability: 25%)
+- Execute **Trapped Arm Recovery Sequence** → [[Positions/Back Control]] (Probability: 35%)
+- Execute **Hip Escape Initiation** → [[Positions/Half Guard]] (Probability: 30%)
+- Execute **Roll to Turtle Position** → [[Positions/Turtle]] (Probability: 25%)
 
 
 **If opponent is transitioning to mounted position while maintaining Gift Wrap:**
-- Execute **[[Bridge and Roll Escape/Attacker|Bridge and Roll Escape]]** → [[Positions/Turtle]] (Probability: 30%)
-- Execute **[[Shrimp Away from Mount/Attacker|Shrimp Away from Mount]]** → [[Positions/Half Guard]] (Probability: 25%)
-- Execute **[[Opponent achieves mount/Attacker|Opponent achieves mount]]** → [[Positions/Mount]] (Probability: 45%)
+- Execute **Bridge and Roll Escape** → [[Positions/Turtle]] (Probability: 30%)
+- Execute **Shrimp Away from Mount** → [[Positions/Half Guard]] (Probability: 25%)
+- Execute **Opponent achieves mount** → [[Positions/Mount]] (Probability: 45%)
 
 
 **If opponent is isolating free arm for armbar attack:**
-- Execute **[[Defensive Arm Retraction/Attacker|Defensive Arm Retraction]]** → [[Positions/Gift Wrap]] (Probability: 35%)
-- Execute **[[Roll Through Armbar/Attacker|Roll Through Armbar]]** → [[Positions/Turtle]] (Probability: 25%)
-- Execute **[[Accept armbar position/Attacker|Accept armbar position]]** → [[Positions/Armbar Control]] (Probability: 40%)
+- Execute **Defensive Arm Retraction** → [[Positions/Gift Wrap]] (Probability: 35%)
+- Execute **Roll Through Armbar** → [[Positions/Turtle]] (Probability: 25%)
+- Execute **Accept armbar position** → [[Positions/Armbar Control]] (Probability: 40%)
 
 
 
@@ -358,7 +360,7 @@ Start each round from Gift Wrap Bottom position. Defender's goal is to escape to
 - **[[Positions/Turtle]]** - Emergency escape target from Gift Wrap Bottom
 - **[[Positions/Half Guard]]** - Positional recovery target via hip escape
 - **[[Transitions/Back Door Escape]]** - Broader escape system that includes Gift Wrap defense
-- **[[RNC Defense]]** - Critical defensive principle while trapped in Gift Wrap
+- **RNC Defense** - Critical defensive principle while trapped in Gift Wrap
 - **[[Transitions/Shrimp Escape]]** - Essential movement mechanic for Gift Wrap Bottom escape
 
 

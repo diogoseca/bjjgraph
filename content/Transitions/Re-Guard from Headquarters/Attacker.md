@@ -184,6 +184,8 @@ Successful re-guarding from this position is fundamental to maintaining a strong
 
 **From Position**: [[Positions/Headquarters Position]] (Bottom)
 
+**Other side**: [[Transitions/Re-Guard from Headquarters/Defender|Re-Guard from Headquarters as the defender]] · **Both sides**: [[Transitions/Re-Guard from Headquarters|Re-Guard from Headquarters]]
+
 </section>
 
 

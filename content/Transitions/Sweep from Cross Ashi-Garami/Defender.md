@@ -160,6 +160,8 @@ As the defender against the Sweep from Cross Ashi-Garami, you are the top player
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Cross Ashi-Garami/Attacker|Sweep from Cross Ashi-Garami as the attacker]] · **Both sides**: [[Transitions/Sweep from Cross Ashi-Garami|Sweep from Cross Ashi-Garami]]
+
 </section>
 
 

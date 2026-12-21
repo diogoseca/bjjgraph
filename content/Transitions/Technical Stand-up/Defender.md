@@ -164,6 +164,8 @@ The most sophisticated defensive approach combines grip maintenance to prevent t
 
 **Opponent's Starting Position**: [[Positions/Seated Guard]] (Bottom)
 
+**Other side**: [[Transitions/Technical Stand-up/Attacker|Technical Stand-up as the attacker]] · **Both sides**: [[Transitions/Technical Stand-up|Technical Stand-up]]
+
 </section>
 
 

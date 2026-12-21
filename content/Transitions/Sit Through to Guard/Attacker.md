@@ -201,6 +201,8 @@ The Sit Through to Guard is a fundamental turtle escape that converts a vulnerab
 
 **From Position**: [[Positions/Turtle]] (Bottom)
 
+**Other side**: [[Transitions/Sit Through to Guard/Defender|Sit Through to Guard as the defender]] · **Both sides**: [[Transitions/Sit Through to Guard|Sit Through to Guard]]
+
 </section>
 
 

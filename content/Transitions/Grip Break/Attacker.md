@@ -203,6 +203,8 @@ Effective grip breaking requires reading which grips pose the greatest tactical 
 
 **From Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Grip Break/Defender|Grip Break as the defender]] · **Both sides**: [[Transitions/Grip Break|Grip Break]]
+
 </section>
 
 

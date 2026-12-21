@@ -192,6 +192,8 @@ The Double Jump to Mount transition from the attacker's perspective involves con
 
 **From Position**: [[Positions/Double Jump]] (Top)
 
+**Other side**: [[Transitions/Double Jump to Mount/Defender|Double Jump to Mount as the defender]] · **Both sides**: [[Transitions/Double Jump to Mount|Double Jump to Mount]]
+
 </section>
 
 

@@ -185,6 +185,8 @@ Advanced defenders treat the Straight Footlock threat as an opportunity rather t
 
 **Opponent's Starting Position**: [[Positions/Straight Ankle Lock Control]] (Bottom)
 
+**Other side**: [[Transitions/Straight Footlock/Attacker|Straight Footlock as the attacker]] · **Both sides**: [[Transitions/Straight Footlock|Straight Footlock]]
+
 </section>
 
 

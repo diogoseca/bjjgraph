@@ -152,6 +152,8 @@ As the defender in Reverse X-Guard Bottom facing a knee slice pass attempt, your
 
 **Opponent's Starting Position**: [[Positions/X-Guard/Reverse X-Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Slice from Reverse X-Guard/Attacker|Knee Slice from Reverse X-Guard as the attacker]] · **Both sides**: [[Transitions/Knee Slice from Reverse X-Guard|Knee Slice from Reverse X-Guard]]
+
 </section>
 
 

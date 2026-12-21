@@ -152,6 +152,8 @@ As the defender in the Standing Escape from SLX, you are the bottom player worki
 
 **Opponent's Starting Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Top)
 
+**Other side**: [[Transitions/Standing Escape from SLX/Attacker|Standing Escape from SLX as the attacker]] · **Both sides**: [[Transitions/Standing Escape from SLX|Standing Escape from SLX]]
+
 </section>
 
 

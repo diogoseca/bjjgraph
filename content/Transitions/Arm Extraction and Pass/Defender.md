@@ -199,6 +199,8 @@ If the high clinch opens, use a short hip escape while a forearm holds the shoul
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Crackhead Control]] (Top)
 
+**Other side**: [[Transitions/Arm Extraction and Pass/Attacker|Arm Extraction and Pass as the attacker]] · **Both sides**: [[Transitions/Arm Extraction and Pass|Arm Extraction and Pass]]
+
 </section>
 
 

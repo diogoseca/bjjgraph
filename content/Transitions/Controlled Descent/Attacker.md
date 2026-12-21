@@ -184,6 +184,8 @@ This technique represents a paradigm shift in defensive thinking - accepting a t
 
 **From Position**: [[Positions/Back Control/Standing Back Control]] (Bottom)
 
+**Other side**: [[Transitions/Controlled Descent/Defender|Controlled Descent as the defender]] · **Both sides**: [[Transitions/Controlled Descent|Controlled Descent]]
+
 </section>
 
 

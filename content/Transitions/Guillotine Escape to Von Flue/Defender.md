@@ -199,6 +199,8 @@ As the defender in the Guillotine Escape to Von Flue scenario, you are the pract
 
 **Opponent's Starting Position**: [[Positions/Guillotine Control]] (Bottom)
 
+**Other side**: [[Transitions/Guillotine Escape to Von Flue/Attacker|Guillotine Escape to Von Flue as the attacker]] · **Both sides**: [[Transitions/Guillotine Escape to Von Flue|Guillotine Escape to Von Flue]]
+
 </section>
 
 

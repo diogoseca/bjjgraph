@@ -185,6 +185,8 @@ Defending Tani Otoshi requires early recognition and immediate reaction, because
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Tani Otoshi/Attacker|Tani Otoshi as the attacker]] · **Both sides**: [[Transitions/Tani Otoshi|Tani Otoshi]]
+
 </section>
 
 

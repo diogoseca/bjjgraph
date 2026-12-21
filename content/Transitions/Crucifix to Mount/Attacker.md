@@ -186,6 +186,8 @@ Executing the Crucifix to Mount transition requires understanding the precise se
 
 **From Position**: [[Positions/Crucifix]] (Top)
 
+**Other side**: [[Transitions/Crucifix to Mount/Defender|Crucifix to Mount as the defender]] · **Both sides**: [[Transitions/Crucifix to Mount|Crucifix to Mount]]
+
 </section>
 
 

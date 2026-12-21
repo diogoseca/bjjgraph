@@ -146,6 +146,8 @@ Defending against the forward roll escape requires the saddle top player to reco
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Saddle]] (Bottom)
 
+**Other side**: [[Transitions/Forward Roll from Saddle/Attacker|Forward Roll from Saddle as the attacker]] · **Both sides**: [[Transitions/Forward Roll from Saddle|Forward Roll from Saddle]]
+
 </section>
 
 

@@ -218,6 +218,8 @@ Attacking the belly down armbar from New York requires converting your existing 
 **From Position**: [[Positions/Rubber Guard/New York]] (Bottom)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from New York/Defender|Belly Down Armbar from New York as the defender]] · **Both sides**: [[Submissions/Belly Down Armbar/from New York|Belly Down Armbar from New York]]
+
 </section>
 
 

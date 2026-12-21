@@ -211,6 +211,8 @@ The Shrimp Escape, also known as the hip escape, is one of the most fundamental 
 
 **From Position**: [[Positions/Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Shrimp Escape/Defender|Shrimp Escape as the defender]] · **Both sides**: [[Transitions/Shrimp Escape|Shrimp Escape]]
+
 </section>
 
 

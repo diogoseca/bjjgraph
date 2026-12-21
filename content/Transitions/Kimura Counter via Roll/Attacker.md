@@ -186,6 +186,8 @@ As the attacker executing the Kimura Counter via Roll, your objective is to conv
 
 **From Position**: [[Positions/Kimura Trap]] (Bottom)
 
+**Other side**: [[Transitions/Kimura Counter via Roll/Defender|Kimura Counter via Roll as the defender]] · **Both sides**: [[Transitions/Kimura Counter via Roll|Kimura Counter via Roll]]
+
 </section>
 
 

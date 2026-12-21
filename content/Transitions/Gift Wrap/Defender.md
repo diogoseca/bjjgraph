@@ -195,6 +195,8 @@ The defender must also recognize that the Gift Wrap is a gateway position—the 
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
 
+**Other side**: [[Transitions/Gift Wrap/Attacker|Gift Wrap as the attacker]] · **Both sides**: [[Transitions/Gift Wrap|Gift Wrap]]
+
 </section>
 
 

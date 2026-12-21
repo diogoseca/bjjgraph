@@ -209,6 +209,8 @@ The transition exploits a fundamental timing principle: opponent cannot simultan
 
 **From Position**: [[Positions/Ashi Garami/50-50 Guard]] (Bottom)
 
+**Other side**: [[Transitions/50-50 Guard to Single Leg X-Guard/Defender|50-50 Guard to Single Leg X-Guard as the defender]] · **Both sides**: [[Transitions/50-50 Guard to Single Leg X-Guard|50-50 Guard to Single Leg X-Guard]]
+
 </section>
 
 

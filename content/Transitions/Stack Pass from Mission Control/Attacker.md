@@ -186,6 +186,8 @@ As the attacker executing the Stack Pass from Mission Control, your primary obje
 
 **From Position**: [[Positions/Rubber Guard/Mission Control]] (Top)
 
+**Other side**: [[Transitions/Stack Pass from Mission Control/Defender|Stack Pass from Mission Control as the defender]] · **Both sides**: [[Transitions/Stack Pass from Mission Control|Stack Pass from Mission Control]]
+
 </section>
 
 

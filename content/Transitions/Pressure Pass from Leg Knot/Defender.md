@@ -154,6 +154,8 @@ Successful defense requires reading the attacker's intention early and respondin
 
 **Opponent's Starting Position**: [[Positions/Leg Knot]] (Top)
 
+**Other side**: [[Transitions/Pressure Pass from Leg Knot/Attacker|Pressure Pass from Leg Knot as the attacker]] · **Both sides**: [[Transitions/Pressure Pass from Leg Knot|Pressure Pass from Leg Knot]]
+
 </section>
 
 

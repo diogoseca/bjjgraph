@@ -190,6 +190,8 @@ Defending the arm triangle from turtle requires early recognition and immediate 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
 
+**Other side**: [[Submissions/Arm Triangle/from Turtle/Attacker|Arm Triangle from Turtle as the attacker]] · **Both sides**: [[Submissions/Arm Triangle/from Turtle|Arm Triangle from Turtle]]
+
 </section>
 
 

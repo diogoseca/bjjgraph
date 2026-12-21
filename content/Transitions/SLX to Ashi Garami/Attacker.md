@@ -213,6 +213,8 @@ As the attacker executing the SLX to Ashi Garami transition, your objective is t
 
 **From Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/SLX to Ashi Garami/Defender|SLX to Ashi Garami as the defender]] · **Both sides**: [[Transitions/SLX to Ashi Garami|SLX to Ashi Garami]]
+
 </section>
 
 

@@ -192,6 +192,8 @@ Executing the Reversal from Leg Knot requires precise timing, mechanical underst
 
 **From Position**: [[Positions/Leg Knot]] (Bottom)
 
+**Other side**: [[Transitions/Reversal from Leg Knot/Defender|Reversal from Leg Knot as the defender]] · **Both sides**: [[Transitions/Reversal from Leg Knot|Reversal from Leg Knot]]
+
 </section>
 
 

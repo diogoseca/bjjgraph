@@ -195,6 +195,8 @@ From a systematic perspective, Gift Wrap defense integrates into the broader Kuz
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
+**Other side**: [[Transitions/Gift Wrap Control/Attacker|Gift Wrap Control as the attacker]] · **Both sides**: [[Transitions/Gift Wrap Control|Gift Wrap Control]]
+
 </section>
 
 

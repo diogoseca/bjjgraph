@@ -160,6 +160,8 @@ Defending the Sweep from Double Jump requires the top player to recognize the sw
 
 **Opponent's Starting Position**: [[Positions/Double Jump]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Double Jump/Attacker|Sweep from Double Jump as the attacker]] · **Both sides**: [[Transitions/Sweep from Double Jump|Sweep from Double Jump]]
+
 </section>
 
 

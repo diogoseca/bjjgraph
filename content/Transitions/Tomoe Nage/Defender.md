@@ -164,6 +164,8 @@ Defending Tomoe Nage requires early recognition of the sacrifice throw setup and
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Tomoe Nage/Attacker|Tomoe Nage as the attacker]] · **Both sides**: [[Transitions/Tomoe Nage|Tomoe Nage]]
+
 </section>
 
 

@@ -184,6 +184,8 @@ The strategic value extends beyond mere survival. Entering 50-50 from a defensiv
 
 **From Position**: [[Positions/Straight Ankle Lock Control]] (Top)
 
+**Other side**: [[Transitions/Counter Entry to Opponent's Leg/Defender|Counter Entry to Opponent's Leg as the defender]] · **Both sides**: [[Transitions/Counter Entry to Opponent's Leg|Counter Entry to Opponent's Leg]]
+
 </section>
 
 

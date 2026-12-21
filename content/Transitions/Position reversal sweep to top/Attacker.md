@@ -215,6 +215,8 @@ This sweep integrates into the modern leg lock game as an essential defensive to
 
 **From Position**: [[Positions/Ashi Garami/50-50 Guard]] (Bottom)
 
+**Other side**: [[Transitions/Position reversal sweep to top/Defender|Position reversal sweep to top as the defender]] · **Both sides**: [[Transitions/Position reversal sweep to top|Position reversal sweep to top]]
+
 </section>
 
 

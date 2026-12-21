@@ -209,6 +209,8 @@ From the attacker's perspective, the leg drag from headquarters is most effectiv
 
 **From Position**: [[Positions/Headquarters Position]] (Top)
 
+**Other side**: [[Transitions/Leg Drag from Headquarters/Defender|Leg Drag from Headquarters as the defender]] · **Both sides**: [[Transitions/Leg Drag from Headquarters|Leg Drag from Headquarters]]
+
 </section>
 
 

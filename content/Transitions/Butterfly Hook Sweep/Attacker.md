@@ -219,6 +219,8 @@ The fundamental execution principle is that timing beats strength. A well-timed 
 
 **From Position**: [[Positions/Butterfly Guard/Butterfly Hook Control]] (Bottom)
 
+**Other side**: [[Transitions/Butterfly Hook Sweep/Defender|Butterfly Hook Sweep as the defender]] · **Both sides**: [[Transitions/Butterfly Hook Sweep|Butterfly Hook Sweep]]
+
 </section>
 
 

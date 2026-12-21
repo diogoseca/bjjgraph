@@ -191,6 +191,8 @@ As the butterfly guard player, defending against passes requires proactive hook 
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard/Butterfly Hook Control]] (Top)
 
+**Other side**: [[Transitions/Pass Butterfly Hook Control/Attacker|Pass Butterfly Hook Control as the attacker]] · **Both sides**: [[Transitions/Pass Butterfly Hook Control|Pass Butterfly Hook Control]]
+
 </section>
 
 

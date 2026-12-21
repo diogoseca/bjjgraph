@@ -194,6 +194,8 @@ Modern approach to straight ankle lock control from bottom emphasizes system int
 
 The technical execution requires precise coordination of grips, leg positioning, and hip movement. The attacking legs must actively prevent the defender from rotating their hip while remaining flexible enough to transition fluidly when the defender attempts escape. The hands must maintain firm ankle control without telegraphing submission attempts, allowing the attacker to threaten finishes while remaining ready to transition based on defensive reactions. This balance of control and mobility distinguishes effective straight ankle lock control from ineffective attempts that allow easy escape.
 
+**Other side**: [[Positions/Straight Ankle Lock Control/Top|Straight Ankle Lock Control from the top]] · **Both sides**: [[Positions/Straight Ankle Lock Control|Straight Ankle Lock Control]]
+
 </section>
 
 
@@ -270,12 +272,12 @@ The technical execution requires precise coordination of grips, leg positioning,
 
 **If defender rotates hip away from attacker attempting to extract knee and create distance:**
 - Execute **[[Transitions/Inside Ashi Entry/Attacker|Inside Ashi Entry]]** → [[Positions/Ashi Garami/Inside Ashi-Garami]] (Probability: 70%)
-- Execute **[[Transition to leg triangle control/Attacker|Transition to leg triangle control]]** → [[Positions/Ashi Garami/Inside Ashi-Garami]] (Probability: 65%)
+- Execute **Transition to leg triangle control** → [[Positions/Ashi Garami/Inside Ashi-Garami]] (Probability: 65%)
 
 
 **If defender rotates hip toward attacker attempting to come on top or pass:**
 - Execute **[[Transitions/Outside Ashi Entry/Attacker|Outside Ashi Entry]]** → [[Positions/Ashi Garami/Outside Ashi-Garami]] (Probability: 65%)
-- Execute **[[Maintain ankle control and transition outside/Attacker|Maintain ankle control and transition outside]]** → [[Positions/Ashi Garami/Outside Ashi-Garami]] (Probability: 60%)
+- Execute **Maintain ankle control and transition outside** → [[Positions/Ashi Garami/Outside Ashi-Garami]] (Probability: 60%)
 
 
 **If defender straightens leg completely attempting to pull foot out of grip:**
@@ -290,7 +292,7 @@ The technical execution requires precise coordination of grips, leg positioning,
 
 **If defender secures grip on attacker's opposite leg attempting symmetrical entanglement:**
 - Execute **[[Transitions/50-50 Entry from Standing/Attacker|50-50 Entry from Standing]]** → [[Positions/Ashi Garami/50-50 Guard]] (Probability: 70%)
-- Execute **[[Race to finish ankle lock before defender secures their control/Attacker|Race to finish ankle lock before defender secures their control]]** → [[game-over]] (Probability: 45%)
+- Execute **Race to finish ankle lock before defender secures their control** → [[game-over]] (Probability: 45%)
 
 
 

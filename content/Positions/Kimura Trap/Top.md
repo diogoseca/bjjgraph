@@ -190,6 +190,8 @@ The Kimura Trap Top exemplifies efficient finishing mechanics in BJJ. The top pl
 
 Strategically, the position is valued for its control density—the top player controls both position and joint lock simultaneously, making escapes nearly impossible without giving up something valuable. The Kimura grip prevents the opponent from effectively framing, creating space, or establishing defensive postures that would normally enable escapes from top positions. Advanced practitioners use Kimura Trap Top as their primary finishing system from side control and north-south, often preferring it to traditional pin-based approaches due to its superior finishing rate and control characteristics.
 
+**Other side**: [[Positions/Kimura Trap/Bottom|Kimura Trap from the bottom]] · **Both sides**: [[Positions/Kimura Trap|Kimura Trap]]
+
 </section>
 
 
@@ -275,11 +277,11 @@ Strategically, the position is valued for its control density—the top player c
 
 **If opponent creates space attempting elbow escape or bridge and shrimp sequence:**
 - Execute **[[Transitions/Side Control to Mount/Attacker|Side Control to Mount]]** → [[Positions/Mount]] (Probability: 78%)
-- Execute **[[Positions/Knee on Belly/Attacker|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 73%)
+- Execute **[[Positions/Knee on Belly|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 73%)
 
 
 **If opponent extends arm or loses defensive structure attempting to push or frame:**
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[game-over]] (Probability: 85%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[game-over]] (Probability: 85%)
 - Execute **[[Transitions/Arm Triangle Setup/Attacker|Arm Triangle Setup]]** → [[Submissions/Arm Triangle]] (Probability: 70%)
 
 

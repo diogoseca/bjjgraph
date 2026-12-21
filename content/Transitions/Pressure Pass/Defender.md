@@ -181,6 +181,8 @@ Defending against the Pressure Pass requires early recognition and proactive fra
 
 **Opponent's Starting Position**: [[Positions/Combat Base]] (Top)
 
+**Other side**: [[Transitions/Pressure Pass/Attacker|Pressure Pass as the attacker]] · **Both sides**: [[Transitions/Pressure Pass|Pressure Pass]]
+
 </section>
 
 

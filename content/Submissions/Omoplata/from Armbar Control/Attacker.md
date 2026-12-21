@@ -208,6 +208,8 @@ Attacking the omoplata from armbar control requires recognizing the precise mome
 **From Position**: [[Positions/Armbar Control]] (Top)
 
 
+**Other side**: [[Submissions/Omoplata/from Armbar Control/Defender|Omoplata from Armbar Control as the defender]] · **Both sides**: [[Submissions/Omoplata/from Armbar Control|Omoplata from Armbar Control]]
+
 </section>
 
 

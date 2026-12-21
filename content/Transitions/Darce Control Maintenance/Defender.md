@@ -173,6 +173,8 @@ Defending against Darce Control Maintenance requires immediate recognition that 
 
 **Opponent's Starting Position**: [[Positions/Darce Control]] (Top)
 
+**Other side**: [[Transitions/Darce Control Maintenance/Attacker|Darce Control Maintenance as the attacker]] · **Both sides**: [[Transitions/Darce Control Maintenance|Darce Control Maintenance]]
+
 </section>
 
 

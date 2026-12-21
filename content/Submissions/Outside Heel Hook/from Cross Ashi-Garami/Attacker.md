@@ -202,6 +202,8 @@ Attacking the outside heel hook from cross ashi-garami requires precise coordina
 **From Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Top)
 
 
+**Other side**: [[Submissions/Outside Heel Hook/from Cross Ashi-Garami/Defender|Outside Heel Hook from Cross Ashi-Garami as the defender]] · **Both sides**: [[Submissions/Outside Heel Hook/from Cross Ashi-Garami|Outside Heel Hook from Cross Ashi-Garami]]
+
 </section>
 
 

@@ -208,6 +208,8 @@ Executing the Bow and Arrow Choke from Body Triangle requires establishing a dee
 **From Position**: [[Positions/Back Control/Body Triangle]] (Top)
 
 
+**Other side**: [[Submissions/Bow and Arrow Choke/from Body Triangle/Defender|Bow and Arrow Choke from Body Triangle as the defender]] · **Both sides**: [[Submissions/Bow and Arrow Choke/from Body Triangle|Bow and Arrow Choke from Body Triangle]]
+
 </section>
 
 

@@ -186,6 +186,8 @@ The turn and extract is the primary escape technique when caught in kneebar cont
 
 **From Position**: [[Positions/Kneebar Control]] (Bottom)
 
+**Other side**: [[Transitions/Turn and Extract from Kneebar/Defender|Turn and Extract from Kneebar as the defender]] · **Both sides**: [[Transitions/Turn and Extract from Kneebar|Turn and Extract from Kneebar]]
+
 </section>
 
 

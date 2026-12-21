@@ -173,6 +173,8 @@ Defending against the clinch break means maintaining your clinch control when yo
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Bottom)
 
+**Other side**: [[Transitions/Break Clinch/Attacker|Break Clinch as the attacker]] · **Both sides**: [[Transitions/Break Clinch|Break Clinch]]
+
 </section>
 
 

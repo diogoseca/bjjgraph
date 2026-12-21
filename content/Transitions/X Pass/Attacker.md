@@ -239,6 +239,8 @@ Hip control comes from the knee-line grips and circling angle that prevent the g
 
 **From Position**: [[Positions/Open Guard]] (Top)
 
+**Other side**: [[Transitions/X Pass/Defender|X Pass as the defender]] · **Both sides**: [[Transitions/X Pass|X Pass]]
+
 </section>
 
 

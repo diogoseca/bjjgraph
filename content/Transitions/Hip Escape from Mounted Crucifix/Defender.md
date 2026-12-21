@@ -152,6 +152,8 @@ Defending against the hip escape from mounted crucifix means maintaining one of 
 
 **Opponent's Starting Position**: [[Positions/Mount/Mounted Crucifix]] (Bottom)
 
+**Other side**: [[Transitions/Hip Escape from Mounted Crucifix/Attacker|Hip Escape from Mounted Crucifix as the attacker]] · **Both sides**: [[Transitions/Hip Escape from Mounted Crucifix|Hip Escape from Mounted Crucifix]]
+
 </section>
 
 

@@ -185,6 +185,8 @@ The defender must also recognize that panic rolling or explosive uncontrolled mo
 
 **Opponent's Starting Position**: [[Positions/Kimura Trap]] (Top)
 
+**Other side**: [[Transitions/Kimura to Back Take/Attacker|Kimura to Back Take as the attacker]] · **Both sides**: [[Transitions/Kimura to Back Take|Kimura to Back Take]]
+
 </section>
 
 

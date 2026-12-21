@@ -161,6 +161,8 @@ Defending the Estima Lock from Honey Hole demands awareness of an attack vector 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Honey Hole]] (Top)
 
 
+**Other side**: [[Submissions/Estima Lock/from Honey Hole/Attacker|Estima Lock from Honey Hole as the attacker]] · **Both sides**: [[Submissions/Estima Lock/from Honey Hole|Estima Lock from Honey Hole]]
+
 </section>
 
 

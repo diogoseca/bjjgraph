@@ -162,6 +162,8 @@ The rolling guard pull is most dangerous when it catches you off-guard. Once you
 
 **Opponent's Starting Position**: [[Positions/Standing Guard]] (Bottom)
 
+**Other side**: [[Transitions/Rolling Guard Pull/Attacker|Rolling Guard Pull as the attacker]] · **Both sides**: [[Transitions/Rolling Guard Pull|Rolling Guard Pull]]
+
 </section>
 
 

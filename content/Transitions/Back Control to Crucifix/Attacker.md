@@ -217,6 +217,8 @@ The Back Control to Crucifix transition converts standard rear mount dominance i
 
 **From Position**: [[Positions/Back Control]] (Top)
 
+**Other side**: [[Transitions/Back Control to Crucifix/Defender|Back Control to Crucifix as the defender]] · **Both sides**: [[Transitions/Back Control to Crucifix|Back Control to Crucifix]]
+
 </section>
 
 

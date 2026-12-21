@@ -191,6 +191,8 @@ Defending against the Transition to Old School requires the top player to recogn
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Half Guard to Old School/Attacker|Half Guard to Old School as the attacker]] · **Both sides**: [[Transitions/Half Guard to Old School|Half Guard to Old School]]
+
 </section>
 
 

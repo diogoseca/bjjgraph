@@ -186,6 +186,8 @@ Executing the Sweep from Diamond Guard requires coordinating hip angle, sit-up t
 
 **From Position**: [[Positions/Closed Guard/Diamond Guard]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Diamond Guard/Defender|Sweep from Diamond Guard as the defender]] · **Both sides**: [[Transitions/Sweep from Diamond Guard|Sweep from Diamond Guard]]
+
 </section>
 
 

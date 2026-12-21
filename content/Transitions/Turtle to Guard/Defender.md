@@ -181,6 +181,8 @@ As the top player against the Turtle to Guard recovery, your objective is to pre
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Bottom)
 
+**Other side**: [[Transitions/Turtle to Guard/Attacker|Turtle to Guard as the attacker]] · **Both sides**: [[Transitions/Turtle to Guard|Turtle to Guard]]
+
 </section>
 
 

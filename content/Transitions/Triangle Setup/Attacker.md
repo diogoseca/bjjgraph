@@ -209,6 +209,8 @@ The triangle setup demonstrates the principle of using the opponent's defensive 
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Triangle Setup/Defender|Triangle Setup as the defender]] · **Both sides**: [[Transitions/Triangle Setup|Triangle Setup]]
+
 </section>
 
 

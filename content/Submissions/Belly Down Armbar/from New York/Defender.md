@@ -192,6 +192,8 @@ Defending the belly down armbar from New York requires early recognition of the 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/New York]] (Bottom)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from New York/Attacker|Belly Down Armbar from New York as the attacker]] · **Both sides**: [[Submissions/Belly Down Armbar/from New York|Belly Down Armbar from New York]]
+
 </section>
 
 

@@ -207,6 +207,8 @@ Executing the arm-in guillotine from top position requires recognizing the trapp
 
 **From Position**: [[Positions/Guillotine Control]] (Top)
 
+**Other side**: [[Transitions/Arm in Guillotine Variation/Defender|Arm in Guillotine Variation as the defender]] · **Both sides**: [[Transitions/Arm in Guillotine Variation|Arm in Guillotine Variation]]
+
 </section>
 
 

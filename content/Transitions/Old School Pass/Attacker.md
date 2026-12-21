@@ -207,6 +207,8 @@ The Old School Pass from the attacker perspective requires establishing and main
 
 **From Position**: [[Positions/Half Guard/Old School]] (Top)
 
+**Other side**: [[Transitions/Old School Pass/Defender|Old School Pass as the defender]] · **Both sides**: [[Transitions/Old School Pass|Old School Pass]]
+
 </section>
 
 

@@ -182,6 +182,8 @@ Defending the Americana from S Mount demands immediate recognition of the figure
 **Opponent's Starting Position**: [[Positions/Mount/S Mount]] (Top)
 
 
+**Other side**: [[Submissions/Americana/from S Mount/Attacker|Americana from S Mount as the attacker]] · **Both sides**: [[Submissions/Americana/from S Mount|Americana from S Mount]]
+
 </section>
 
 
