@@ -259,8 +259,9 @@ test("TIER ORDER — frontmatter beats git (closes the reordering non-kill)", as
 const modifiedPolicy = JSON.parse(fs.readFileSync(path.join(REPO, "tests/artifacts/publication_date_policy.json"), "utf8")).modified
 const FLOORS = {
   // D-308 authorizes honest bulk modification dates (5,284/6,119 = 86.35%).
-  // Use the same measured policy as the emitted-tree gate: 16 days, 104-day span,
-  // 0.95 share. The historical build-clock control below must still fail all three.
+  // Use the same measured policy as the emitted-tree gate, read above, never copied:
+  // its span floor is re-measured when a commit truly modifies much of the corpus. The
+  // historical build-clock control below must still fail all three.
   modified: { minDistinctDays: modifiedPolicy.min_distinct_days, minSpanDays: modifiedPolicy.min_span_days, maxDayShare: modifiedPolicy.max_day_share },
   // DELIBERATELY EMPTY SLOT. `published` is absent today, so there is nothing to measure and any
   // number here would be invented. When git-derived publication dates land, fill it FROM THE
