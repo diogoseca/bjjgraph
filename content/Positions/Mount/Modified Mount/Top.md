@@ -299,8 +299,8 @@ Modified Mount from the top perspective represents a strategic decision to trade
 
 
 **If opponent creates strong defensive frames:**
-- Execute **[[Positions/Mount/Mounted Triangle|Mounted Triangle]]** → [[Positions/Mount/Mounted Triangle]] (Probability: 60%)
-- Execute **[[Positions/Gift Wrap|Gift Wrap]]** → [[Positions/Gift Wrap]] (Probability: 50%)
+- Execute **[[Transitions/Mounted Triangle/Attacker|Mounted Triangle]]** → [[Positions/Mount/Mounted Triangle]] (Probability: 60%)
+- Execute **[[Transitions/Gift Wrap/Attacker|Gift Wrap]]** → [[Positions/Gift Wrap]] (Probability: 50%)
 
 
 

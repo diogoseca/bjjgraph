@@ -295,7 +295,7 @@ Ushiro Kesa Gatame Top is a dominant pinning position where the top practitioner
 
 
 **If opponent shrimps away attempting elbow escape:**
-- Execute **[[Positions/Knee on Belly|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 65%)
+- Execute **[[Transitions/Knee on Belly/Attacker|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 65%)
 - Execute **[[Transitions/Side Control to Mount/Attacker|Side Control to Mount]]** → [[Positions/Mount]] (Probability: 60%)
 
 

@@ -291,7 +291,7 @@ Success in mounted triangle requires understanding the biomechanical principles 
 
 - **[[Transitions/Consolidate Mount/Attacker|Consolidate Mount]]** (12% of attempts)
 
-- **[[Positions/Gift Wrap|Gift Wrap]]** (6% of attempts)
+- **[[Transitions/Gift Wrap/Attacker|Gift Wrap]]** (6% of attempts)
 
 - **[[Transitions/Kimura to Back Take/Attacker|Kimura to Back Take]]** (5% of attempts)
 

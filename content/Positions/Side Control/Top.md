@@ -273,7 +273,7 @@ Side Control Top is one of the most fundamental and dominant positions in Brazil
 
 **If opponent creates space by bridging or frames with both arms:**
 - Execute **[[Transitions/Side Control to Mount/Attacker|Side Control to Mount]]** → [[Positions/Mount]] (Probability: 60%)
-- Execute **[[Positions/Knee on Belly|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 55%)
+- Execute **[[Transitions/Knee on Belly/Attacker|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 55%)
 
 
 **If opponent turns into you attempting to recover guard:**
@@ -287,7 +287,7 @@ Side Control Top is one of the most fundamental and dominant positions in Brazil
 
 
 **If opponent attempts to insert knee for half guard recovery:**
-- Execute **[[Positions/Knee on Belly|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 65%)
+- Execute **[[Transitions/Knee on Belly/Attacker|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 65%)
 - Execute **[[Transitions/Side Control to Mount/Attacker|Side Control to Mount]]** → [[Positions/Mount]] (Probability: 50%)
 
 

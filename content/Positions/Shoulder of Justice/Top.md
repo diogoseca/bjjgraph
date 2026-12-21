@@ -275,7 +275,7 @@ The Shoulder of Justice Top is characterized by driving your shoulder blade deep
 
 **If opponent shrimps away or attempts to recover guard by creating distance:**
 - Execute **[[Transitions/Side Control to Mount/Attacker|Side Control to Mount]]** → [[Positions/Mount]] (Probability: 77%)
-- Execute **[[Positions/Knee on Belly|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 70%)
+- Execute **[[Transitions/Knee on Belly/Attacker|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 70%)
 
 
 **If opponent turns toward you to escape shoulder pressure or go to turtle:**

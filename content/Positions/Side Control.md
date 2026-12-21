@@ -224,7 +224,7 @@ Side Control (also known as side mount or cross-side) is one of the most fundame
 
 - **[[Transitions/Side Control to Mount/Attacker|Side Control to Mount]]** (23% of attempts)
 
-- **[[Positions/Knee on Belly|Knee on Belly]]** (8% of attempts)
+- **[[Transitions/Knee on Belly/Attacker|Knee on Belly]]** (8% of attempts)
 
 - **[[Transitions/Side Control to North-South/Attacker|Side Control to North-South]]** (7% of attempts)
 

@@ -277,7 +277,7 @@ Strategically, the position is valued for its control density—the top player c
 
 **If opponent creates space attempting elbow escape or bridge and shrimp sequence:**
 - Execute **[[Transitions/Side Control to Mount/Attacker|Side Control to Mount]]** → [[Positions/Mount]] (Probability: 78%)
-- Execute **[[Positions/Knee on Belly|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 73%)
+- Execute **[[Transitions/Knee on Belly/Attacker|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 73%)
 
 
 **If opponent extends arm or loses defensive structure attempting to push or frame:**

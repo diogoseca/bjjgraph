@@ -290,7 +290,7 @@ From a biomechanical perspective, High Mount achieves dominance by positioning t
 
 **If opponent exposes neck while defending arms or attempting to protect upper body:**
 - Execute **[[Submissions/Cross Collar Choke|Cross Collar Choke]]** → [[game-over]] (Probability: 70%)
-- Execute **[[Positions/Mount/Mounted Triangle|Mounted Triangle]]** → [[Positions/Mount/Mounted Triangle]] (Probability: 65%)
+- Execute **[[Transitions/Mounted Triangle/Attacker|Mounted Triangle]]** → [[Positions/Mount/Mounted Triangle]] (Probability: 65%)
 
 
 

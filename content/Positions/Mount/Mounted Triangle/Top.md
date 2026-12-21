@@ -285,7 +285,7 @@ The mounted triangle exemplifies modern BJJ's evolution toward dynamic, submissi
 
 
 **If opponent extends free arm for defensive frames:**
-- Execute **[[Positions/Gift Wrap|Gift Wrap]]** → [[Positions/Gift Wrap]] (Probability: 55%)
+- Execute **[[Transitions/Gift Wrap/Attacker|Gift Wrap]]** → [[Positions/Gift Wrap]] (Probability: 55%)
 - Execute **[[Transitions/Kimura to Back Take/Attacker|Kimura to Back Take]]** → [[Positions/Back Control]] (Probability: 45%)
 
 

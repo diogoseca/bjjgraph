@@ -245,7 +245,7 @@ Strategically, 3-4 Mount Top excels as both a finishing position and a transitio
 
 **Else if opponent successfully frames and begins creating space on the mounted side:**
 - Execute **[[Transitions/Mount to Armbar/Attacker|Mount to Armbar]]** → [[Positions/Armbar Control]] (Probability: 55%)
-- Execute **[[Positions/Mount/Mounted Triangle|Mounted Triangle]]** → [[Positions/Mount/Mounted Triangle]] (Probability: 45%)
+- Execute **[[Transitions/Mounted Triangle/Attacker|Mounted Triangle]]** → [[Positions/Mount/Mounted Triangle]] (Probability: 45%)
 - Execute **[[Transitions/Consolidate Mount/Attacker|Consolidate Mount]]** → [[Positions/Mount]] (Probability: 60%)
 
 

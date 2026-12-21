@@ -246,7 +246,7 @@ jobs:
       # LINKS1 (v1.411.0): every internal link of every built page leads to a page this build emitted. Until v1.411.0,
       # 615 links on 172 pages answered 404, most of them moves named on a position's Top and Bottom pages: Quartz prints
       # a wikilink it cannot resolve as an ordinary link, so nothing failed. It names each dead address and the pages
-      # that link it, prints how many links it checked, and fails under 90,000. It is a check of the built tree, so it is
+      # that link it, prints how many links it checked, and fails under 124,500. It is a check of the built tree, so it is
       # deploy-only beside the sitemap's (scripts/check_build_chains.py); e2e-full.yml runs it on the PR's own build.
       - name: Every internal link leads to a built page (gate)
         run: python3 scripts/check_internal_links.py

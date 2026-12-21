@@ -480,6 +480,7 @@ def build_wikilink_resolver():
     # LINKS1 (v1.411.0): the pages this run writes, and the techniques among them that have role pages. Read from the
     # JSON, never from the .md on disk: a stale page, or one not written yet, must not decide a link.
     page_paths, role_paths = {"game-over"}, set()
+    role_names = {}  # the file name of such a technique -> its path (`resolve.move`)
     for category, folder in CATEGORIES.items():
         folder_path = Path(folder)
         if not folder_path.exists():
@@ -501,6 +502,7 @@ def build_wikilink_resolver():
                 page_paths.update((f"{own_path}/Top", f"{own_path}/Bottom"))
             elif category in ("Transitions", "Submissions") and detect_transition_template_type(json_file, data) == "DUAL":
                 role_paths.add(own_path)
+                role_names.setdefault(canonical_name, own_path)
 
             # THE DISPLAY NAME IS ITS OWN ALIAS whenever it differs from the filename.
             # `index` is keyed by FILE STEM and `resolve()` renders f"{index[name]}/{name}", so the
@@ -579,8 +581,15 @@ def build_wikilink_resolver():
         # have: 615 links to nowhere. So a position page writes both through these two, which link only a page that
         # answers and otherwise print the bare words. scripts/check_internal_links.py checks the built site.
         def move_link(name):
-            """A move by name: its Attacker page; else the page it does have (a family, a position); else its words."""
-            path = resolve_here(name)
+            """A move a position names. THE RULE: a move is a technique first. Where a technique's file has this name
+            and the technique has role pages, the link is its Attacker page, whatever else carries the name. Only when
+            there is none does the name fall to the page it does have (a submission family), and then to its plain words.
+
+            `resolve` alone cannot decide this: it looks a name up in folder order, Positions first, so "Knee on Belly",
+            which Side Control lists as a move, led to the position it arrives in and not to the technique (29 links on 26
+            pages in the first draft of v1.411.0). Exact names only: a name that differs from a technique's by letter case
+            is a slip in the data, and stays plain words so that it is seen and corrected there."""
+            path = role_names.get(name) or resolve_here(name)
             if path in role_paths:
                 _LINK_STATS["role"] += 1
                 return f"[[{path}/Attacker|{name}]]"

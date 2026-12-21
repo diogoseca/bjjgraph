@@ -240,7 +240,7 @@ Defensively, the top practitioner must be aware that committing fully to a kneeb
 
 **If opponent attempts to recover guard by inserting frames or creating distance:**
 - Execute **[[Transitions/Side Control to Mount/Attacker|Side Control to Mount]]** → [[Positions/Mount]] (Probability: 60%)
-- Execute **[[Positions/Knee on Belly|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 55%)
+- Execute **[[Transitions/Knee on Belly/Attacker|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 55%)
 
 
 **If opponent rotates foot or ankle defensively while maintaining knee protection:**

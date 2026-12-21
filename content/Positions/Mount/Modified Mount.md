@@ -218,7 +218,7 @@ Modified Mount represents a strategic adaptation of the traditional mount positi
 
 - **[[Transitions/S-Mount Transition/Attacker|S-Mount Transition]]** (12% of attempts)
 
-- **[[Positions/Mount/Mounted Triangle|Mounted Triangle]]** (8% of attempts)
+- **[[Transitions/Mounted Triangle/Attacker|Mounted Triangle]]** (8% of attempts)
 
 - **[[Transitions/Consolidate Mount/Attacker|Consolidate Mount]]** (24% of attempts)
 

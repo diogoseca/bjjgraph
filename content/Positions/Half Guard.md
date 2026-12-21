@@ -209,7 +209,7 @@ Modern Half Guard play emphasizes constant movement, systematic position improve
 
 - **[[Transitions/Half Guard to X-Guard/Attacker|Half Guard to X-Guard]]** (4% of attempts)
 
-- **[[Positions/Dogfight Position|Dogfight Position]]** (6% of attempts)
+- **[[Transitions/Dogfight Position/Attacker|Dogfight Position]]** (6% of attempts)
 
 - **[[Transitions/Half Guard Recovery/Attacker|Half Guard Recovery]]** (6% of attempts)
 

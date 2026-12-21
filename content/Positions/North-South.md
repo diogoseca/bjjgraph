@@ -285,7 +285,7 @@ The position demands different strategic approaches based on whether you're esta
 
 - **[[Submissions/Americana/from North-South/Attacker|Americana from North-South]]** (4% of attempts)
 
-- **[[Positions/Knee on Belly|Knee on Belly]]** (9% of attempts)
+- **[[Transitions/Knee on Belly/Attacker|Knee on Belly]]** (9% of attempts)
 
 - **[[Transitions/Arm Triangle Setup/Attacker|Arm Triangle Setup]]** (9% of attempts)
 

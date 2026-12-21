@@ -236,7 +236,7 @@ Strategically, the Kimura Trap excels at creating dilemmas where opponents must 
 
 - **[[Transitions/Kimura to Back Take/Attacker|Kimura to Back Take]]** (27% of attempts)
 
-- **[[Positions/Knee on Belly|Knee on Belly]]** (11% of attempts)
+- **[[Transitions/Knee on Belly/Attacker|Knee on Belly]]** (11% of attempts)
 
 - **[[Transitions/Arm Triangle Setup/Attacker|Arm Triangle Setup]]** (12% of attempts)
 

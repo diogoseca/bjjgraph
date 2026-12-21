@@ -10,7 +10,9 @@
 //   - the floor loop in main() dropped                                 … "an empty folder", "too few links"
 //   - `alive` compares lower-cased paths                               … "letter case"
 //   - served_at() gives an index.html its flat address                 … "a folder page's relative links"
-//   - `url.netloc != host` dropped to `url.netloc` (own host external) … "an absolute link on the site's own host"
+//   - on_site() always false for an absolute address                   … "an absolute link on the site's own host"
+//   - on_site() compares `url.netloc` with the host as it is written   … "the site's own host is read as a browser"
+//   - the floors put back to 4,000 pages and 90,000 links              … "an empty folder"
 //   - SILENT not applied                                               … "a link in a script"
 //   - unquote() dropped                                                … "an escaped address"
 import test from "node:test"
@@ -88,6 +90,19 @@ test("an absolute link on the site's own host is internal; another host and anot
   assert.match(dead.out, /\/Nowhere x1/)
 })
 
+test("the site's own host is read as a browser reads it: www, letter case and the scheme's own port", () => {
+  for (const at of ["https://www.bjjgraph.org", "https://BJJGraph.org", "https://bjjgraph.org:443", "HTTP://WWW.bjjgraph.org:80", "//bjjgraph.org"]) {
+    const dead = run(withTop(a(at + "/Nowhere") + a(at + "/Positions/Mount")))
+    assert.equal(dead.code, 1, at + "\n" + dead.out)
+    assert.match(dead.out, /FAIL: 1 links on 1 pages/, at)
+    assert.match(dead.out, /\/Nowhere x1/, at)
+  }
+  const others = ["https://bjjgraph.org.example.com", "https://dev.bjjgraph.org", "https://bjjgraph.org:8443"]
+  const ok = run(withTop(others.map((at) => a(at + "/Nowhere")).join("")))
+  assert.equal(ok.code, 0, ok.out)
+  assert.match(ok.out, /, 3 external links/)
+})
+
 test("an escaped address, a query and a fragment lead to the page they name", () => {
   const r = run({ ...withTop(a("../../Transitions/Caf%C3%A9?a=1&amp;b=2#overview")), "Transitions/Café.html": page(a("/")) })
   assert.equal(r.code, 0, r.out)
@@ -115,8 +130,8 @@ test("an address no browser can read is dead, and is named", () => {
 test("an empty folder, a missing one, and too few links are red: a check that never ran is not a pass", () => {
   const empty = run({ "robots.txt": "" }, [])
   assert.equal(empty.code, 1, empty.out)
-  assert.match(empty.out, /FAIL: 0 pages read, under the floor of 4000/)
-  assert.match(empty.out, /FAIL: 0 internal links checked, under the floor of 90000/)
+  assert.match(empty.out, /FAIL: 0 pages read, under the floor of 5500/)
+  assert.match(empty.out, /FAIL: 0 internal links checked, under the floor of 124500/)
   const few = run(SITE, ["--min-pages", "1", "--min-links", "8"])
   assert.equal(few.code, 1, few.out)
   assert.match(few.out, /FAIL: 7 internal links checked, under the floor of 8/)

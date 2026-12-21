@@ -307,7 +307,7 @@ Electric Chair Bottom represents a systematic approach to bottom half guard wher
 
 
 **Else if opponent posts their far arm to defend underhook:**
-- Execute **[[Positions/Dogfight Position|Dogfight Position]]** → [[Positions/Dogfight Position]] (Probability: 50%)
+- Execute **[[Transitions/Dogfight Position/Attacker|Dogfight Position]]** → [[Positions/Dogfight Position]] (Probability: 50%)
 - Execute **[[Transitions/Lockdown Recovery/Attacker|Lockdown Recovery]]** → [[Positions/Half Guard/Lockdown]] (Probability: 45%)
 
 

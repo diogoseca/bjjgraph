@@ -288,7 +288,7 @@ Mount retention mechanics require constant adjustment. When the bottom player br
 
 **If opponent keeps elbows tight to body defending all arm attacks effectively:**
 - Execute **[[Submissions/Cross Collar Choke|Cross Collar Choke]]** → [[game-over]] (Probability: 55%)
-- Execute **[[Positions/Mount/Mounted Triangle|Mounted Triangle]]** → [[Positions/Mount/Mounted Triangle]] (Probability: 40%)
+- Execute **[[Transitions/Mounted Triangle/Attacker|Mounted Triangle]]** → [[Positions/Mount/Mounted Triangle]] (Probability: 40%)
 - Execute **[[Transitions/High Mount Transition/Attacker|High Mount Transition]]** → [[Positions/Mount/High Mount]] (Probability: 50%)
 
 

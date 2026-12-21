@@ -151,7 +151,7 @@ From top perspective, Old School demands sophisticated pressure management and p
 
 - **[[Transitions/Deep Half Entry/Attacker|Deep Half Entry]]** (12% of attempts)
 
-- **[[Positions/Dogfight Position|Dogfight Position]]** (15% of attempts)
+- **[[Transitions/Dogfight Position/Attacker|Dogfight Position]]** (15% of attempts)
 
 - **[[Transitions/Old School to Half Guard/Attacker|Old School to Half Guard]]** (12% of attempts)
 
