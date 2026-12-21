@@ -64,10 +64,10 @@ class DiscoveryTest(unittest.TestCase):
         robots = RobotFileParser()
         robots.parse((ROOT / 'source/quartz/static/robots.txt').read_text().splitlines())
         for bot in ('Googlebot', 'bingbot', 'OAI-SearchBot', 'ChatGPT-User', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'unknown'):
-            for path in ('/', '/Positions/Mount', '/markdown/Positions/Mount.md', '/prescript.js', '/static/og-image.png'):
+            for path in ('/', '/Positions/Mount', '/markdown/Positions/Mount.md', '/prescript.js', '/static/og-image.png', '/static/neural/app/neural.css', '/static/neural/app/neural.css?v=1'):
                 self.assertTrue(robots.can_fetch(bot, path), (bot, path))
-            # v1.410.6: the app's folder is refused. Its one allowed file (neural.css) is not asked here: this parser takes the
-            # first match in file order, not the longest (RFC 9309), so tests/robots_rules.test.mjs judges it.
+            # The app's folder is refused, but for neural.css above. This parser takes the first match in file order, not the
+            # longest (RFC 9309), so it also holds that the Allow stands before the Disallow (tests/robots_rules.test.mjs).
             for path in ('/private/profile', '/dev/screens', '/l/abc', '/unsubscribe?token=x', '/static/neural/app/neural.js', '/static/neural/graph-data.json'):
                 self.assertFalse(robots.can_fetch(bot, path), (bot, path))
 

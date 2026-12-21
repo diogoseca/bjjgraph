@@ -12,7 +12,7 @@
 // Other lines (Sitemap, Content-Signal) are no part of a group and do not end one (2.2.4).
 //
 // Python's urllib.robotparser, which tests/agent_discovery_test.py uses, takes the FIRST match in file order instead
-// (3.11), so it cannot judge an Allow that carves a file out of a Disallow above it. That case is judged here.
+// (3.11). The two agree on the site's file because its Allow stands above the Disallow it carves a file out of.
 
 /** Even out percent-encoding: escapes in upper case, an escaped unreserved character as itself, the rest escaped. */
 function even(path) {

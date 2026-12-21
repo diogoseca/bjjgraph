@@ -1,11 +1,15 @@
 // robots.txt KEEPS RULE-OBEYING RENDERERS OUT OF THE APP'S FOLDER, EXCEPT ITS STYLESHEET (v1.410.6).
 //
-// THE RULE. Both groups carry `Disallow: /static/neural/` and `Allow: /static/neural/app/neural.css`. A renderer that
+// THE RULE. Both groups carry `Allow: /static/neural/app/neural.css` and `Disallow: /static/neural/`. A renderer that
 // obeys them is refused the app's bundle, so the loader (source/quartz/components/scripts/variant.inline.ts) puts the
 // static article back, and the one stylesheet it may still fetch is where the dark ground under that article's pale
 // text comes from. What such a renderer then SEES is e2e/journeys/robots-render.spec.ts; this file is the rule itself,
 // read from the source file by the longest match (tests/_robots.mjs), for each agent the file names and for one it
 // does not.
+//
+// THE ORDER. The Allow stands before the Disallow. By the longest match the order says nothing, but a parser that takes
+// the first match in file order (Python's urllib.robotparser in 3.11) would otherwise refuse the stylesheet too, and its
+// renderer would show pale text on white. tests/agent_discovery_test.py asks that parser.
 //
 // MUTANTS of source/quartz/static/robots.txt, each applied alone, this file run, then reverted (21 Dec 2026):
 //   the Allow line dropped from both groups          → RED "a renderer may fetch..." (neural.css)
@@ -13,6 +17,8 @@
 //   both lines dropped                               → RED "the app and its data are refused"
 //   both lines dropped from the named group alone    → RED "both groups carry the same rules", and the refused list
 //   `Disallow: /static/` for /static/neural/         → RED "a renderer may fetch..." (/static/og-image.png)
+//   the Disallow put back above the Allow, both groups → RED "the stylesheet's Allow stands before..." alone here, and
+//                                                       tests/agent_discovery_test.py (neural.css)
 // and of the matcher: the first match instead of the longest → RED "the longest match wins, whatever the order".
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -44,6 +50,15 @@ test("both groups carry the same rules, the two lines for the app's folder among
   assert.deepEqual(named.rules, everyone.rules);
   for (const rule of [{ allow: false, path: "/static/neural/" }, { allow: true, path: "/static/neural/app/neural.css" }])
     assert.equal(everyone.rules.filter((r) => r.allow === rule.allow && r.path === rule.path).length, 1, JSON.stringify(rule));
+});
+
+test("the stylesheet's Allow stands before the folder's Disallow, for a parser that takes the first match", () => {
+  for (const { agents, rules } of GROUPS) {
+    const at = (allow, path) => rules.findIndex((r) => r.allow === allow && r.path === path);
+    const [allow, disallow] = [at(true, "/static/neural/app/neural.css"), at(false, "/static/neural/")];
+    assert.ok(allow >= 0 && disallow >= 0, `${agents[0]}: both lines are there`);
+    assert.ok(allow < disallow, `${agents[0]}: Allow is rule ${allow}, Disallow rule ${disallow}`);
+  }
 });
 
 test("a renderer may fetch every page, the site's own scripts and styles, and the app's stylesheet", () => {
