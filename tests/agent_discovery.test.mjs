@@ -1,6 +1,9 @@
 // v1.410.5 (SLASH): two tests hold the slash form's side of negotiation. Mutants of site/agent-response.mjs:
 // redirect without asking for the flat page -> "a slash form whose flat page is not a 200 ..."; ask with
 // redirects followed -> "a Markdown request for the slash form ...". The rest: tests/redirect_fallback.test.mjs.
+// v1.410.7: a lookup that answers 5xx taken for a page (`status !== 200 && status < 500`) -> "a slash form whose
+// flat page is not a 200 ..."; the slash redirect moved above the path guard, or the guard without its dot,
+// backslash or control-character clause -> "a slash form the path guard rejects ...".
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
@@ -231,6 +234,8 @@ test("a slash form whose flat page is not a 200, or cannot be asked for, is serv
         headers: { Location: "/Positions/Mount/" },
       }),
     () => new Response(null, { status: 301, headers: { Location: "/else" } }),
+    () => new Response(null, { status: 500 }),
+    () => new Response(null, { status: 503 }),
     () => {
       throw new Error("asset unavailable");
     },
@@ -241,6 +246,26 @@ test("a slash form whose flat page is not a 200, or cannot be asked for, is serv
     assert.match(await res.text(), /<article>Mount/);
     assert.equal(ctx.calls.length, 2);
     assert.equal(ctx.calls.at(-1), "next");
+  }
+});
+
+test("a slash form the path guard rejects is never looked up nor redirected", async () => {
+  // the fake answers 200 to any lookup, so only the guard's place BEFORE the redirect keeps these on next()
+  for (const path of [
+    "/Positions/..%2FMount/",
+    "/Positions/.%2FMount/",
+    "/Positions/Mount%5Cx/",
+    "/Positions/%00Mount/",
+    "/Positions/Mount%1F/",
+    "/Positions/%ZZ/",
+  ]) {
+    for (const accept of ["text/html", "text/markdown"]) {
+      const ctx = context(path, accept);
+      const res = await onRequest(ctx);
+      assert.equal(res.status, 200, path);
+      assert.equal(res.headers.get("location"), null, path);
+      assert.deepEqual(ctx.calls, ["next"], path);
+    }
   }
 });
 

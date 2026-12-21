@@ -49,7 +49,8 @@ from it BEFORE `context.next()`, the order Cloudflare's own redirects had). On t
 checks that:
   - the table parses, through this same port, into redirects under those three prefixes, exact rules
     ahead of wildcards, every one under a path the built `_routes.json` sends to the middleware;
-  - NO SHADOWING: no table rule matches a URL a built page answers at (it would hide a live page);
+  - NO SHADOWING: no table rule matches a URL a built page answers at (it would hide a live page), a slash
+    form asked for without its slash first, as the middleware does (flat_first);
     it prints how many page URLs it tested and fails on any match, naming each, and on zero;
   - EVERY rule source, every wildcard with sample children ("", Attacker, Defender, Top, Bottom,
     x/y) and every retired ordinal's URL ends at the same place through the two layers (table ->
@@ -620,8 +621,19 @@ def _outcome(hit) -> tuple:
     return ("rewrite", location) if status == 200 else ("redirect", status, location)
 
 
+def flat_first(redirects: Redirects, path: str, search: str = "") -> tuple[int, str, Rule] | None:
+    """The middleware's lookup of a category path (site/agent-response.mjs, v1.410.5): an address that ends in a
+    slash is asked for without it FIRST, then as written. So a rule on /X answers /X/ too, which matters where /X/
+    is itself a page, a folder with no X.html (v1.410.7: the gate asked for /X/ as written only and saw nothing).
+    tests/redirect_fallback.test.mjs holds this to the middleware for every rule."""
+    bare = path.rstrip("/")
+    return (redirects.resolve(bare, search) if bare and bare != path else None) or redirects.resolve(path, search)
+
+
 def unified_outcome(path: str, unified: Redirects, assets: Assets) -> tuple:
-    hit = _outcome(unified.resolve(path))
+    """The one unlimited list, asked for a category path the way the middleware asks its table: the comparison is
+    about which RULE answers, and must not report the slash lookup itself as a difference."""
+    hit = _outcome((flat_first if path.startswith(CATEGORY_PREFIXES) else Redirects.resolve)(unified, path))
     if hit != ("none",):
         return hit
     return ("asset",) if assets.answers(path) else ("404",)
@@ -630,10 +642,11 @@ def unified_outcome(path: str, unified: Redirects, assets: Assets) -> tuple:
 def layered_outcome(path: str, edge: Redirects, fallback: Redirects, assets: Assets, routes: Routes) -> tuple:
     """A request as Pages serves it now: a path the middleware runs on (`_routes.json`) and whose
     category it handles is answered from the bundled table FIRST (site/redirect-fallback.mjs, before
-    `context.next()`); everything else reaches the asset server, which applies `_redirects` before
-    any page, as Cloudflare always did."""
+    `context.next()`), a slash form without its slash first; everything else reaches the asset server, which
+    applies `_redirects` before any page, as Cloudflare always did. (The middleware's own 301 from a live page's
+    slash form is not modelled: it answers only where no rule does.)"""
     if routes.reach_fallback(path):
-        hit = _outcome(fallback.resolve(path))
+        hit = _outcome(flat_first(fallback, path))
         if hit != ("none",):
             return hit
     hit = _outcome(edge.resolve(path))
@@ -644,14 +657,14 @@ def layered_outcome(path: str, edge: Redirects, fallback: Redirects, assets: Ass
 
 def shadowed_pages(fallback: Redirects, assets: Assets) -> tuple[list[str], int]:
     """(offenders, page URLs inspected): a table rule matching a URL a built page answers at. The
-    middleware answers the table before any page lookup, so such a rule would hide a LIVE page."""
+    middleware answers the table before any page lookup, so such a rule would hide a LIVE page. A folder-only
+    page answers at /X/ alone, and a rule on /X reaches it there (flat_first): to /X/ itself that is a loop."""
     urls = [u for u in assets.page_urls() if u.startswith(CATEGORY_PREFIXES)]
     offenders = []
     for url in urls:
-        rule = fallback.static.get(url)
-        if rule is None:
-            rule = next((r for rx, r in fallback.dynamic if rx.match(url)), None)
-        if rule is not None:
+        hit = flat_first(fallback, url)
+        if hit is not None:
+            rule = hit[2]
             offenders.append(f"{url} (row {rule.line_number}: {rule.source} -> {rule.to})")
     return offenders, len(urls)
 
@@ -785,8 +798,9 @@ def choose_probes(edge: Redirects, fallback: Redirects, assets: "Assets | None" 
 
 def slash_probes(fallback: Redirects, assets: Assets) -> list[tuple[str, str, str, str]]:
     """(label, request path, Location, layer) for the slash form of a category page (v1.410.5), from the files
-    the build wrote, so a renamed page moves the probe with it. Raises when no page has two forms: the redirect
-    would then go unasked. No folder-only page is legitimate (each could gain its page), so that is printed."""
+    the build wrote, so a renamed page moves the probe with it. Raises when no page has two forms, since the
+    redirect would then go unasked; the message says that day's red is this function's and not the site's. No
+    folder-only page is legitimate (each could gain its page), so that is printed."""
     flat = {f[: -len(".html")] for f in assets.files if f.endswith(".html") and not f.endswith("/index.html")}
     folder = {f[: -len("/index.html")] for f in assets.files if f.endswith("/index.html")}
     roots = tuple(f"/{category}" for category in middleware_categories())
@@ -798,8 +812,12 @@ def slash_probes(fallback: Redirects, assets: Assets) -> list[tuple[str, str, st
     pages = [p for p in both if p not in roots and plain.fullmatch(p)]
     folders = [p for p in only if plain.fullmatch(p)]
     if not hubs or not pages:
-        raise ValueError(f"no page of this build has two forms ({len(hubs)} hubs, {len(pages)} pages): "
-                         f"the slash redirect would go unasked")
+        raise ValueError(
+            f"no page of this build has two forms (X.html and X/index.html: {len(hubs)} hubs, {len(pages)} other pages), "
+            f"so the slash redirect cannot be asked for. If the build no longer writes the second copy, that is the "
+            f"duplication removed at its source and THE PROBE MUST CHANGE, NOT THE SITE: make slash_probes() in "
+            f"scripts/check_redirect_limits.py choose pages that have X.html alone. Nothing was requested, so this says "
+            f"nothing about the deployment")
     probes = [("slash form of a category hub", hubs[0] + "/", hubs[0], "slash"),
               ("slash form of a page, with a query", pages[0] + "/?a=1", pages[0] + "?a=1", "slash"),
               ("the home page", "/", "", "page")]

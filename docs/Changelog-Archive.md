@@ -28734,3 +28734,18 @@ Both holds stay off; with them off nothing changes for any visitor. Edge and uni
 **The deploys' live check** (`scripts/check_redirect_limits.py --probe`) now also asks six slash forms, chosen from the built tree: a hub, a page with a query, `/`, a folder-only page both ways, and a retired address with a slash. It fails when no page has two forms, and it wants a 301 from our layer (a 308 there is the host's). On the local runtime 14 of 14 probes pass, and all 1,500 pages redirect once to a 200. On the preview before this version it is red on exactly three: the hub, the page and the retired address.
 
 **Not seen by a gate:** `validate:headers` reads `functions/` only, so the redirect's cache value is pinned by the unit. No build, payload or census change.
+
+## v1.410.7 — The redirect gate asks the table for a slash form as the middleware does; two edge cases of the slash redirect are pinned (SLASHGATE; the orchestrator's brief after an independent read of v1.410.5, 21 Dec 2026)
+
+**No behaviour changes.** The read found no loop and no live fault. It found three things that no test or gate held.
+
+**The gate could not see a rule on a folder-only page.** Since v1.410.5 the middleware asks the table for `/X/` without its slash first. `check_redirect_limits.py` still asked for `/X/` as written. A folder with no page of its own answers at `/X/` alone, so a rule on `/X` was invisible: with a rule from the folder's address to its own slash form (a redirect to itself), or to another page (the live folder hidden), the gate reported 0 shadowed of 5,870. No such rule exists.
+- `flat_first` is now the gate's one lookup for a slash form, used by the shadow check and by both sides of the layer comparison. If only the layered side used it, the comparison would report the lookup itself as a difference for the 72 retired addresses whose wildcard keeps `:splat`.
+- On the real tree nothing moves: 4,144 paths compared, 0 differ, 0 of 5,870 shadowed.
+- A unit holds `flat_first` to the middleware for every rule and sample child, with and without a query (1,040 requests), so the two cannot drift apart.
+
+**Two mutants of the middleware survived and are now red.** A lookup that answers 500 or 503 falls through to the page. A slash form the path guard rejects (dot segments, a backslash, a control character, a malformed escape) is neither looked up nor redirected.
+
+**The live probe says which side is out of date.** It fails a build in which no page has two forms, which is what removing the duplicate at its source will look like. The message now says so: the probe must change, not the site, and nothing was requested.
+
+**Proof.** The gate and message units were red first; the two middleware pins were green from the start, as they should be, and their mutants are red. Twelve mutants, each red on a named test; the control is green.
