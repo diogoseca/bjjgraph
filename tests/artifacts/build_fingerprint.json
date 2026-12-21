@@ -1,5 +1,16 @@
 {
  "_meta": {
+  "app_provenance": {
+   "command": "npm run regenerate:neural",
+   "esbuild": "0.27.0",
+   "git_head": "11584a7cbbbf8b399e145fb7b5229eaffbb58469",
+   "inputs": {
+    "tree": "797cff9955a608e6fd9a19d13cf3c62116fa4921"
+   },
+   "package_version": "1.413.0",
+   "rows_from": "neural/dist",
+   "schema": "app-assets-rebuild-v2"
+  },
   "capture_tree": "/home/user/bjj-orchestrator/golden/pr-sitemaps-925fcb059/pr-sitemaps-925fcb059",
   "content_provenance": {
    "capture_git_head": "925fcb05996690c4928a0bbbc4dadb2d27343ffb",
@@ -50,8 +61,8 @@
   "count": 15,
   "files": {
    "static/neural/app/belt-art.js": {
-    "bytes": 6096,
-    "sha256": "8789655330e719658ddf37bf9f2f0bc33075c57b4cbf7b918f10d60f480337be"
+    "bytes": 6747,
+    "sha256": "c66a55e54023a97d8ab4ead7c52f51120f4986295abc868e972045eb1a38ade9"
    },
    "static/neural/app/choice-values.js": {
     "bytes": 17944,
@@ -59,21 +70,21 @@
    },
    "static/neural/app/game-model.worker.js": {
     "bytes": 2869,
-    "sha256": "5f0cc2199c5c8e449442acd0d69f86ac9a9f4f9ec93e1a45775d99b25b62103a"
+    "sha256": "01e4f32b45455437f547bc3205d71276999263065a276de6e8c968bb40f3e21c"
    },
    "static/neural/app/game-study.js": {
     "bytes": 78851,
-    "sha256": "c3bcf62fa07881d209f9f0dd7c1ba935b7bfa61db64ffd2bf3491e9f19470f99",
+    "sha256": "2458d87345f4a1e9a071b7da4d46b1a9f7328c1c9df644073f6e70c7bfe8c5db",
     "version_token": "normalised"
    },
    "static/neural/app/game-study.worker.js": {
     "bytes": 112379,
-    "sha256": "08473044592556355c5f0b9d1003dcb33e4cbfe50952b1ebc0efa6c6884e7fd2",
+    "sha256": "97cd87546059823ea24db6f4db1497080ca56060e52375da0f5c36b86ea043f1",
     "version_token": "normalised"
    },
    "static/neural/app/game-values.js": {
     "bytes": 27361,
-    "sha256": "cbecaa383ba004e3e102832fb3b9a0510be8314ab8e04a64bc3decf65c9234a2",
+    "sha256": "fe92b401e4edf114b64bf25c3b92bf577b92c64e9f4f04d015b37b3386b3cb35",
     "version_token": "normalised"
    },
    "static/neural/app/game-worker-core-8fb4c67157d70782121019ffbc7f87e314d074d425c0f16df7c9ac919deb3f75.js": {
@@ -93,8 +104,8 @@
     "sha256": "a566c560d61e3e7121f1c2b6f3deac49a1b73e38d95bb1dc2703b0b7f8324279"
    },
    "static/neural/app/neural.js": {
-    "bytes": 826933,
-    "sha256": "0d4bb052a900fb95cddd6dfffb63d3e7b251960c07460dfe2186dfd5ab1a67f6",
+    "bytes": 827446,
+    "sha256": "a9bcc16dbe44c05a674a2c0b56e6e6dbf4a4c56439a9b982b0c004dba0de361a",
     "version_token": "normalised"
    },
    "static/neural/app/reader.js": {
