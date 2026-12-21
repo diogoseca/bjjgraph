@@ -67,7 +67,7 @@ reading sitemap.xml, so what it proves holds for the files only while they add u
   SPLIT_FILES    at least one file is written. A site with no split is not clean.
   SPLIT_INDEX    sitemap-index.xml names exactly the files written, each once, on the site's own origin.
   SPLIT_EMPTY    no file is empty.
-  SPLIT_SIZE     every file stays under MAX_FILE_URLS addresses, the protocol's limit for one file.
+  SPLIT_SIZE     no file holds more than MAX_FILE_URLS addresses, what the protocol allows one file.
   SPLIT_MISSING / SPLIT_EXTRA / SPLIT_TWICE  the files' union is sitemap.xml's list: no address in no file, none it does
                  not list, none twice (in two files or in one).
   SPLIT_DATE     each address prints the same <lastmod> text as in sitemap.xml, or none where it prints none. As text:
@@ -396,8 +396,8 @@ def assess_split(public: Path, xml: str) -> tuple[dict, list[str]]:
     for name, found in files.items():
         if not found:
             issues.append(f"SPLIT_EMPTY {name} holds no address")
-        if len(found) >= MAX_FILE_URLS:
-            issues.append(f"SPLIT_SIZE {name} holds {len(found)} addresses; a file must stay under {MAX_FILE_URLS}")
+        if len(found) > MAX_FILE_URLS:
+            issues.append(f"SPLIT_SIZE {name} holds {len(found)} addresses; the protocol allows {MAX_FILE_URLS}")
         for loc, mod in found:
             where.setdefault(loc, []).append(name)
             if loc in whole and mod != whole[loc]:

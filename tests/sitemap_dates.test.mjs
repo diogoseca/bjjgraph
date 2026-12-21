@@ -72,7 +72,7 @@
 // above gets an HONEST split of two files, so its verdict stays its own; the SPLIT_* cases at the end break one thing each.
 // MUTANTS of the gate, each red on the case it names (21 Dec 2026): a file not named, a name nobody wrote, a name twice,
 // an address in two files, in none, or not in sitemap.xml let through; dates not compared, compared only where both print
-// one, or compared as times; 50,000 allowed; an empty file, no file or no index let through; the verdict left out of the
+// one, or compared as times; 50,001 allowed, or 50,000 refused; an empty file, no file or no index let through; the verdict left out of the
 // exit code (all eight).
 import test from "node:test"
 import assert from "node:assert/strict"
@@ -513,13 +513,14 @@ test("one <lastmod> dropped, or written in another form, is red on SPLIT_DATE al
   redOn(splitCase((s) => (s.files["sitemap-odd.xml"][2] = ["P/5", honest[5].replace(".000Z", "Z")])), "SPLIT_DATE", /SPLIT_DATE 1: /)
 })
 
-test("a file of 50,000 addresses is red on SPLIT_SIZE alone; one fewer passes", () => {
-  const big = Array.from({ length: 50_001 }, (_, i) => honestDay(i))
+test("a file of 50,001 addresses is red on SPLIT_SIZE alone; 50,000, what the protocol allows, passes", () => {
+  const big = Array.from({ length: 50_002 }, (_, i) => honestDay(i))
   const [first, ...rest] = big.map((d, i) => [`P/${i}`, d])
   const names = ["sitemap-even.xml", "sitemap-odd.xml"]
-  redOn(splitCase((s) => (s.files = { [names[0]]: [first], [names[1]]: rest }), big), "SPLIT_SIZE", /SPLIT_SIZE sitemap-odd\.xml holds 50000 addresses/)
-  const under = splitCase((s) => (s.files = { [names[0]]: [first, rest[0]], [names[1]]: rest.slice(1) }), big)
-  assert.equal(under.status, 0, under.out)
+  redOn(splitCase((s) => (s.files = { [names[0]]: [first], [names[1]]: rest }), big), "SPLIT_SIZE", /SPLIT_SIZE sitemap-odd\.xml holds 50001 addresses/)
+  const full = splitCase((s) => (s.files = { [names[0]]: [first, rest[0]], [names[1]]: rest.slice(1) }), big)
+  assert.equal(full.status, 0, full.out)
+  assert.match(full.out, /largest file 50000$/m)
 })
 
 test("an empty file is not clean, and neither is a site with no index or no files", () => {

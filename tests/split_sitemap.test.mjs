@@ -11,6 +11,7 @@
 //   - one <lastmod> dropped                                 … "each entry is copied"; gate SPLIT_DATE
 //   - role pages in their parents' file; a role word right under the folder, or in any folder, taken for a role
 //                                                           … "each address goes to…"
+//   - role words matched without regard to letter case      … "each address goes to…"
 //   - an unknown folder put with the pages; an empty family, another site's address or leftover text let through
 //                                                           … the case of that name
 //   - entries sorted; the index printing a date; sitemap.xml rewritten; an old file written through its link
@@ -28,13 +29,14 @@ import test from "node:test"
 const SCRIPT = resolve("scripts/split_sitemap.py")
 const SITE = "https://bjjgraph.org/"
 // What goes where. The traps: a variation has as many segments as a role page (Positions/Mount/S-Mount), a submission's
-// role page sits one level deeper (from-Turtle), and a role word is a role only in its own family, below a page.
+// role page sits one level deeper (from-Turtle), and a role word is a role only in its own family, below a page,
+// and only as the site spells it: a lowercase "top" is a fault in the content and stays visible among the positions.
 const FAMILIES = {
   pages: ["", "privacy", "terms"],
   learning: ["Learning", "Learning/Guard-Types"],
   principles: ["Principles", "Principles/Frames"],
   systems: ["Systems", "Systems/Leg-Locks"],
-  positions: ["Positions", "Positions/Top", "Positions/Mount", "Positions/Mount/S-Mount", "Positions/Back/Attacker"],
+  positions: ["Positions", "Positions/Top", "Positions/Mount", "Positions/Mount/S-Mount", "Positions/Back/Attacker", "Positions/Mount/top"],
   "positions-roles": ["Positions/Mount/Top", "Positions/Mount/Bottom", "Positions/Mount/S-Mount/Top"],
   transitions: ["Transitions", "Transitions/Sit-Up", "Transitions/Climb/Top"],
   "transitions-roles": ["Transitions/Sit-Up/Attacker", "Transitions/Sit-Up/Defender"],
