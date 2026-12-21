@@ -30,4 +30,5 @@ Allow: /static/neural/app/neural.css
 Disallow: /static/neural/
 Allow: /
 
+Sitemap: https://bjjgraph.org/sitemap-index.xml
 Sitemap: https://bjjgraph.org/sitemap.xml

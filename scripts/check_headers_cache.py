@@ -111,6 +111,8 @@ PROBE_PATHS = (
     "/static/neural/flashcards/_index.json",
     "/static/neural/flashcards/mount__top.json",
     "/sitemap.xml",
+    "/sitemap-index.xml",
+    "/sitemap-positions-roles.xml",
     "/index.xml",
     "/llms.txt",
     "/404.html",

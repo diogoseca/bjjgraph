@@ -28787,3 +28787,25 @@ With nothing refused, the last three pages asked for 62 to 65 files of that fold
 **Mutants.** Of the built robots.txt, each red on all four pages: the Allow dropped (contrast); the Disallow narrowed to `content/` and `flashcards/` (the app starts and the article is never displayed); nothing refused (the `.json` count); only the data refused (the 1 s line). Of the stylesheet: the lock back for everyone (all five tests), the lock keyed on the attribute merely being there (the app that gives up), no lock (the player's test), dim list items (contrast), a sheet over the page (the last block). Of the built page: the loader emptied (the control), the article's lists hidden (the words), a moved title, canonical and address (those three). Seven more of the source file and the matcher, each red in the unit test; the two lines swapped is also red in the Python reader. The lists are in the two files' headers.
 
 **What no test here can show:** that a given search engine's renderer fires the script's error event for a file it will not fetch. The article comes back on that event alone and the loader has no timeout, so a renderer that fails a refused script in silence would keep an empty page. Only that engine's own rendering test can say. The way back is the two lines.
+
+## v1.412.0 — The sitemap is also published as an index with one file per family, role pages in their own files (SITEMAPS; the orchestrator's brief, 21 Dec 2026)
+
+The sitemap is also published as an index with one file per family, role pages in their own files, and the gate proves the files add up to the one list.
+
+**What a visitor sees:** nothing. `sitemap.xml` keeps its bytes and stays the full list; nothing was trimmed.
+
+**Why.** A search engine reports its indexing per sitemap file. One file of 4,539 addresses gives one figure for guides, positions, techniques and their role pages together; ten files give ten.
+
+**The files.** `scripts/split_sitemap.py` (`npm run regenerate:sitemaps`) writes `sitemap-index.xml` and the ten files it names, at the site's root. On the newest full build: pages of their own 3 (home, privacy, terms), learning 27, principles 64, systems 84, positions 134 and their role pages 266, transitions 1,012 and 2,022, submissions 351 and 576. Together 4,539, each address in one file; the largest is 290 KB. The run takes 0.07 s.
+- Each `<url>` is copied as text, its `<lastmod>` with it. The index prints no `<lastmod>`: it would mean "this file changed", and the newest page date does not say that.
+- A role page is one whose last segment is a role word of its own family, below a page: `Positions/Mount/S-Mount` is a variation, `Submissions/X/from-Turtle/Defender` a role page.
+- An address no family claims, another site's address, an entry it cannot copy or a family left empty stops the build by name. A new top-level folder therefore has to be given a file.
+- It runs after the second affiliate pass: the agent export before that pass rewrites `sitemap.xml` (it drops the noindex pages), and no step may stand between the two. In `npm run build` and in both deploys; `check_build_chains.py` compares 40 ordered steps.
+
+**The gate.** `check_sitemap_dates.py`, in both deploys and on every PR build, reads the index and the files from the disk and knows nothing of the splitter's rules. The index names exactly the files written, each once; no file is empty or holds 50,000 addresses; the files' union is `sitemap.xml`'s list, no address missing, extra or twice; every date is the same text. It prints how many addresses it compared, and is red with no files.
+
+**Readers.** Every mention of the sitemap outside the archive and `content/` was read (363 lines in 44 files). Two readers assert what the sitemap must NOT hold, and now read the files too: `check_dev_hub_private.py` (`/dev`, and a missing index is an error) and `share-lists.spec.ts` (`/l`, over the served index and every file it names). The others read `sitemap.xml`, which did not change. `robots.txt` names the index and the full list. `_headers` gives the files `sitemap.xml`'s cache rule, `/sitemap-*.xml`; the hyphen keeps the two disjoint.
+
+**Mutants.** 36, each red on a named test, the control green; the lists are in the headers of `tests/split_sitemap.test.mjs` and `tests/sitemap_dates.test.mjs`. Over the real sitemap, one family left out of the index is red on SPLIT_INDEX alone, one address in two files on SPLIT_TWICE alone, one `<lastmod>` dropped on SPLIT_DATE alone. In the browser journey, a family file that lists `/l` and an index short of one name are each red. `check_headers_cache.py` does not notice a missing rule for the files; the splitter's test does.
+
+**What the gate cannot see:** an address in the wrong file, because the total is still right. The splitter's own test holds that.

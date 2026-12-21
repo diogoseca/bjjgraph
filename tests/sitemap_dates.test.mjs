@@ -66,6 +66,14 @@
 //   - print the failures in the order they were met    … kills "unmapped" (its line is exact)
 //   - `day > head_day` → `day > now_day`          … kills "a day after HEAD"
 //   - TAG_DISTINCT_DAYS against a fixed floor of 2 … kills "one commit" and 5 more (the brief's first form)
+//
+// THE INDEX AND ITS FILES (v1.412.0). The gate also reads sitemap-index.xml and the sitemap-*.xml files beside the
+// sitemap (scripts/split_sitemap.py writes them; tests/split_sitemap.test.mjs holds which address goes where). Every case
+// above gets an HONEST split of two files, so its verdict stays its own; the SPLIT_* cases at the end break one thing each.
+// MUTANTS of the gate, each red on the case it names (21 Dec 2026): a file not named, a name nobody wrote, a name twice,
+// an address in two files, in none, or not in sitemap.xml let through; dates not compared, compared only where both print
+// one, or compared as times; 50,000 allowed; an empty file, no file or no index let through; the verdict left out of the
+// exit code (all eight).
 import test from "node:test"
 import assert from "node:assert/strict"
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs"
@@ -147,19 +155,37 @@ function writeTags(dir, tags, names = PLAIN) {
   if (Object.keys(tags).length) writeFileSync(join(dir, "tags", "index.html"), `<div>${index}</div>`)
 }
 
-// sitemap.xml, tags/ and content/ in a fresh directory; returns the gate's tree arguments.
-function writeTree(dir, dates, { tags, tz = "UTC", names = PLAIN } = {}) {
+// The same addresses as scripts/split_sitemap.py publishes them beside sitemap.xml: { index, files }, here two files.
+// A case edits it before it is written. `index` holds what the index names, `files` each file's rows of [slug, date].
+function honestSplit(dates, names = PLAIN) {
+  const rows = dates.map((d, i) => [names.slug(i), d])
+  const files = { "sitemap-even.xml": rows.filter((_, i) => i % 2 === 0), "sitemap-odd.xml": rows.filter((_, i) => i % 2) }
+  return { index: Object.keys(files).map((f) => `https://bjjgraph.org/${f}`), files }
+}
+function writeSplit(dir, { index, files }) {
+  for (const [name, rows] of Object.entries(files))
+    writeFileSync(join(dir, name), sitemap(rows.map(([, d]) => d), { slug: (i) => rows[i][0] }))
+  if (index)
+    writeFileSync(
+      join(dir, "sitemap-index.xml"),
+      `<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${index.map((l) => `<sitemap><loc>${l}</loc></sitemap>`).join("")}</sitemapindex>`,
+    )
+}
+
+// sitemap.xml, its split, tags/ and content/ in a fresh directory; returns the gate's tree arguments.
+function writeTree(dir, dates, { tags, tz = "UTC", names = PLAIN, split } = {}) {
   const file = join(dir, "sitemap.xml")
   writeFileSync(file, sitemap(dates, names))
+  writeSplit(dir, split ?? honestSplit(dates, names))
   writeTags(dir, tags ?? honestTags(dates, tz, names), names)
   writeContent(dir, names)
   return ["--sitemap", file, "--content", join(dir, "content")]
 }
 
-function run(dates, extra = [], { tags, tz = "UTC", names = PLAIN } = {}) {
+function run(dates, extra = [], { tags, tz = "UTC", names = PLAIN, split } = {}) {
   const dir = mkdtempSync(join(tmpdir(), "sitemap-dates-"))
   try {
-    const tree = writeTree(dir, dates, { tags, tz, names })
+    const tree = writeTree(dir, dates, { tags, tz, names, split })
     const r = spawnSync(
       "python3",
       [GATE, ...tree, "--head-time", HEAD, "--now", NOW, ...extra],
@@ -442,4 +468,68 @@ test("the build's zone: a day printed in Lisbon summer time matches there, and n
   assert.equal(there.status, 0, there.out)
   const utc = run(late, [], { tags: lisbon, tz: "UTC" })
   assert.deepEqual(tagFails(utc.out), ["TAG_SITEMAP_MATCH"], utc.out)
+})
+
+// ── THE INDEX AND ITS FILES (v1.412.0) ──
+const splitCase = (edit, dates = honest) => {
+  const split = honestSplit(dates)
+  edit(split)
+  return run(dates, [], { split })
+}
+const redOn = (r, token, line) => {
+  assert.equal(r.status, 1, r.out)
+  assert.deepEqual(fails(r.out), [token], r.out)
+  assert.match(r.out, line, r.out)
+}
+
+test("files that add up to sitemap.xml pass, and the gate says how many addresses it compared", () => {
+  const r = run(honest)
+  assert.equal(r.status, 0, r.out)
+  assert.match(r.out, new RegExp(`Sitemap index: 2 files named, 2 written; ${N} addresses in them, ${N} compared with sitemap\\.xml; largest file ${Math.ceil(N / 2)}`), r.out)
+  assert.match(r.out, /^PASS sitemap index/m)
+})
+
+test("a file the index does not name is red on SPLIT_INDEX alone", () =>
+  redOn(splitCase((s) => s.index.pop()), "SPLIT_INDEX", /SPLIT_INDEX .*written and not named: sitemap-odd\.xml/))
+
+test("a file the index names and nobody wrote is red on SPLIT_INDEX alone; so is one named twice, or on another site", () => {
+  redOn(splitCase((s) => s.index.push("https://bjjgraph.org/sitemap-more.xml")), "SPLIT_INDEX", /named and not written: https:\/\/bjjgraph\.org\/sitemap-more\.xml/)
+  redOn(splitCase((s) => s.index.push(s.index[0])), "SPLIT_INDEX", /named twice: https:\/\/bjjgraph\.org\/sitemap-even\.xml/)
+  redOn(splitCase((s) => (s.index[0] = "https://example.test/sitemap-even.xml")), "SPLIT_INDEX", /named and not written: https:\/\/example\.test/)
+})
+
+test("one address in two files is red on SPLIT_TWICE alone, and names both", () =>
+  redOn(splitCase((s) => s.files["sitemap-odd.xml"].push(s.files["sitemap-even.xml"][3])), "SPLIT_TWICE",
+    /SPLIT_TWICE 1: https:\/\/bjjgraph\.org\/P\/6 \(sitemap-even\.xml, sitemap-odd\.xml\)/))
+
+test("an address in no file is red on SPLIT_MISSING alone", () =>
+  redOn(splitCase((s) => s.files["sitemap-odd.xml"].splice(2, 1)), "SPLIT_MISSING", /SPLIT_MISSING 1: https:\/\/bjjgraph\.org\/P\/5$/m))
+
+test("an address sitemap.xml does not list is red on SPLIT_EXTRA alone", () =>
+  redOn(splitCase((s) => s.files["sitemap-odd.xml"].push(["dev/", honest[0]])), "SPLIT_EXTRA", /SPLIT_EXTRA 1: https:\/\/bjjgraph\.org\/dev\/ \(sitemap-odd\.xml\)/))
+
+test("one <lastmod> dropped, or written in another form, is red on SPLIT_DATE alone", () => {
+  redOn(splitCase((s) => (s.files["sitemap-odd.xml"][2] = ["P/5", undefined])), "SPLIT_DATE", /SPLIT_DATE 1: https:\/\/bjjgraph\.org\/P\/5: none, sitemap\.xml /)
+  redOn(splitCase((s) => (s.files["sitemap-odd.xml"][2] = ["P/5", honest[5].replace(".000Z", "Z")])), "SPLIT_DATE", /SPLIT_DATE 1: /)
+})
+
+test("a file of 50,000 addresses is red on SPLIT_SIZE alone; one fewer passes", () => {
+  const big = Array.from({ length: 50_001 }, (_, i) => honestDay(i))
+  const [first, ...rest] = big.map((d, i) => [`P/${i}`, d])
+  const names = ["sitemap-even.xml", "sitemap-odd.xml"]
+  redOn(splitCase((s) => (s.files = { [names[0]]: [first], [names[1]]: rest }), big), "SPLIT_SIZE", /SPLIT_SIZE sitemap-odd\.xml holds 50000 addresses/)
+  const under = splitCase((s) => (s.files = { [names[0]]: [first, rest[0]], [names[1]]: rest.slice(1) }), big)
+  assert.equal(under.status, 0, under.out)
+})
+
+test("an empty file is not clean, and neither is a site with no index or no files", () => {
+  redOn(splitCase((s) => {
+    s.files["sitemap-none.xml"] = []
+    s.index.push("https://bjjgraph.org/sitemap-none.xml")
+  }), "SPLIT_EMPTY", /SPLIT_EMPTY sitemap-none\.xml/)
+  redOn(splitCase((s) => (s.index = null)), "SPLIT_INDEX", /no sitemap-index\.xml/)
+  const none = splitCase((s) => Object.assign(s, { index: null, files: {} }))
+  assert.equal(none.status, 1, none.out)
+  assert.deepEqual(fails(none.out), ["SPLIT_FILES", "SPLIT_INDEX", "SPLIT_MISSING"], none.out)
+  assert.match(none.out, /Sitemap index: 0 files named, 0 written; 0 addresses in them, 0 compared/)
 })

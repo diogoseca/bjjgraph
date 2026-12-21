@@ -942,6 +942,15 @@ test("/l leaks into NOTHING a crawler reads: not the sitemap, not llms.txt, not 
     ),
     "a share URL is not content — it must never be offered to a crawler",
   ).toEqual([]);
+  // …nor in the same list's other form: the index and every file it names, as served (v1.412.0)
+  const index = await (await request.get("/sitemap-index.xml")).text();
+  const files = [...index.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname);
+  const split = (
+    await Promise.all(
+      files.map(async (f) => [...(await (await request.get(f)).text()).matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1])),
+    )
+  ).flat();
+  expect(split.sort(), `the index's ${files.length} files hold the addresses just read, no other`).toEqual([...locs].sort());
 
   const llms = await (await request.get("/llms.txt")).text();
   expect(llms.length, "llms.txt is the real one").toBeGreaterThan(1000);

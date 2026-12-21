@@ -124,6 +124,9 @@
 # Tier 3 — crawler-facing indexes: 1h, no SWR (they must not lag a deploy for long)
 /sitemap.xml
   Cache-Control: public, max-age=3600
+# the index and one file per family (scripts/split_sitemap.py); the hyphen keeps it disjoint from the line above
+/sitemap-*.xml
+  Cache-Control: public, max-age=3600
 /index.xml
   Cache-Control: public, max-age=3600
 /llms.txt
