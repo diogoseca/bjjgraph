@@ -1628,14 +1628,14 @@
  },
  "_meta": {
   "content_provenance": {
-   "capture_git_head": "b12f1043c7ff4185e76e3b5b8a60e7bfbf699985",
-   "capture_id": "81e2171ea3c34dbfa41c33b8a63a0b54",
+   "capture_git_head": "864039f668e672975e584c62fdfd704ace1eece2",
+   "capture_id": "c4f618f7a00d4c548d779d8e1ce41638",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
-   "content_files": 6331,
-   "content_md": 4549,
+   "content_files": 6323,
+   "content_md": 4541,
    "content_scope": "content-excluding-obsidian-v1",
-   "content_tree": "2d30d80d52a45ac60606f46278248b12b4e36af0",
+   "content_tree": "28567f7084183844183a942347d1742b860e574f",
    "dirty_paths_end": [],
    "dirty_paths_start": [],
    "environment_assertions": {
@@ -1659,12 +1659,12 @@
     }
    },
    "output_identity": {
-    "files": 16345,
-    "sha256": "0768682227da7a768c80baf83c5d9d903cb7bd2b3216ce7d5a26a4f176bdcfad"
+    "files": 16329,
+    "sha256": "6ff90103ef1dea96d9947d2eedbbd01ae4c864f62c8847d51e5dd267278f7a08"
    },
    "output_roots": [
-    "/home/user/bjj-orchestrator/qz/cap-tagdate/source/public",
-    "/home/user/bjj-orchestrator/golden/pr-tagdate-b12f1043c/pr-tagdate-b12f1043c"
+    "/home/user/bjj-orchestrator/qz/cap-navcase/source/public",
+    "/home/user/bjj-orchestrator/golden/pr-navcase-864039f66/pr-navcase-864039f66"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"

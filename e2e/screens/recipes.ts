@@ -162,7 +162,6 @@ Object.assign(recipes, {
   "position-variation": staticRow("/Positions/Mount/High-Mount"),
   "position-role-top": staticRow("/Positions/Mount/Top"),
   "position-role-bottom": staticRow("/Positions/Mount/Bottom"),
-  "position-role-legacy-lowercase": staticRow("/Positions/X-Guard/bottom"),
   "node-folder-copy": staticRow("/Positions/Mount/"),
   "transition-hub": staticRow("/Transitions/Switch-to-Triangle"),
   "transition-attacker": staticRow("/Transitions/Switch-to-Triangle/Attacker"),

@@ -144,6 +144,28 @@
 /Transitions/Turn-In-from-Reverse-Kesa/* /Transitions/Turn-In-from-Ushiro-Kesa-Gatame/:splat 301
 /Transitions/Turn-In-from-Reverse-Kesa /Transitions/Turn-In-from-Ushiro-Kesa-Gatame 301
 
+# v1.410.9 — eight role pages that differed from their twins only by letter case. No generator wrote
+# content/Positions/{K-Guard,North-South,X-Guard,Z-Guard}/{top,bottom}.md, so each was published beside
+# the real Top or Bottom page with an older copy of its text. Both of their addresses go to the page
+# that stays: the one they were published at, and its all-lowercase form, whose rule
+# regenerate_redirects.py wrote only while the file existed.
+/Positions/K-Guard/top /Positions/K-Guard/Top 301
+/positions/k-guard/top /Positions/K-Guard/Top 301
+/Positions/K-Guard/bottom /Positions/K-Guard/Bottom 301
+/positions/k-guard/bottom /Positions/K-Guard/Bottom 301
+/Positions/North-South/top /Positions/North-South/Top 301
+/positions/north-south/top /Positions/North-South/Top 301
+/Positions/North-South/bottom /Positions/North-South/Bottom 301
+/positions/north-south/bottom /Positions/North-South/Bottom 301
+/Positions/X-Guard/top /Positions/X-Guard/Top 301
+/positions/x-guard/top /Positions/X-Guard/Top 301
+/Positions/X-Guard/bottom /Positions/X-Guard/Bottom 301
+/positions/x-guard/bottom /Positions/X-Guard/Bottom 301
+/Positions/Z-Guard/top /Positions/Z-Guard/Top 301
+/positions/z-guard/top /Positions/Z-Guard/Top 301
+/Positions/Z-Guard/bottom /Positions/Z-Guard/Bottom 301
+/positions/z-guard/bottom /Positions/Z-Guard/Bottom 301
+
 # BEGIN generated node identity retirements
 # Source: calibration/node_identity_retirements.json; retain old ordinals.
 /Submissions/Bow-and-Arrow-Choke/from-Invisible-Collar/* /Positions/Rubber-Guard/Invisible-Collar 301

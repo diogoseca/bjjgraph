@@ -3430,21 +3430,6 @@
    "url": "/Positions/Mount/Bottom"
   },
   {
-   "id": "position-role-legacy-lowercase",
-   "area": "The site without JavaScript",
-   "name": "Legacy lowercase role page (top.md / bottom.md)",
-   "reach": "Sitemap only (e.g. https://bjjgraph.org/Positions/X-Guard/bottom); no built page links to them",
-   "needs": "JavaScript off (or the app bundle failing): with the app working, html[data-variant=neural] hides every body child but #neural-root",
-   "drawnBy": "content/Positions/{North-South,X-Guard,K-Guard,Z-Guard}/{top,bottom}.md (tracked, last touched v1.288.0, no JSON source)",
-   "openers": [],
-   "route": "url-only",
-   "routeNote": "Listed in sitemap.xml but nothing on the site links to them",
-   "viewport": "both",
-   "notes": "8 pages that duplicate the canonical Top/Bottom pages under lowercase names; an older role layout ('X-Guard Bottom' as one h1). Each would collide with its capitalised twin on a case-insensitive disk.",
-   "proof": "body[data-slug=\"Positions/X-Guard/bottom\"] (h1 has NO span.title-role)",
-   "url": "/Positions/X-Guard/bottom"
-  },
-  {
    "id": "node-folder-copy",
    "area": "The site without JavaScript",
    "name": "Per-node folder copy (X/index.html)",
@@ -4212,7 +4197,7 @@
    "route": "url-only",
    "routeNote": "Machine-facing",
    "viewport": "both",
-   "notes": "4,547 files, one per sitemap URL.",
+   "notes": "4,539 files, one per sitemap URL.",
    "proof": "first line \"# Mount | BJJ Position Guide | BJJ Graph\" then \"Source: https://bjjgraph.org/Positions/Mount\"",
    "url": "/markdown/Positions/Mount.md"
   },
@@ -4227,7 +4212,7 @@
    "route": "url-only",
    "routeNote": "Machine-facing",
    "viewport": "both",
-   "notes": "4,547 entries, ~1.2 MB.",
+   "notes": "4,539 entries, ~1.2 MB.",
    "proof": "JSON {\"name\": \"BJJ Graph\", \"pages\": [...]}",
    "url": "/site-index.json"
   },
@@ -4257,7 +4242,7 @@
    "route": "url-only",
    "routeNote": "Machine-facing",
    "viewport": "both",
-   "notes": "4,547 <loc>: no folder copies, no tags, no Game-Over, includes the 8 lowercase role pages.",
+   "notes": "4,539 <loc>: no folder copies, no tags, no Game-Over.",
    "proof": "<urlset> with <loc>https://bjjgraph.org/terms</loc>",
    "url": "/sitemap.xml"
   },
