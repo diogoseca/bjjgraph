@@ -2,7 +2,7 @@ import { test, expect } from "@playwright/test"
 import { mayFetch, parseRobots, rulesFor } from "../../tests/_robots.mjs"
 
 /**
- * WHAT A RENDERER THAT OBEYS robots.txt SEES: THE STATIC ARTICLE (v1.410.6). @curated
+ * WHAT A RENDERER THAT OBEYS robots.txt SEES: THE STATIC ARTICLE (v1.410.8). @curated
  *
  * THE RULE. robots.txt refuses `/static/neural/`, the app's folder, and allows one file in it, the app's stylesheet.
  * The loader (variant.inline.ts) hides the static article while the app has the screen, and puts it back when the

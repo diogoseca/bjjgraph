@@ -1,3 +1,9 @@
+// v1.410.5 (SLASH): two tests hold the slash form's side of negotiation. Mutants of site/agent-response.mjs:
+// redirect without asking for the flat page -> "a slash form whose flat page is not a 200 ..."; ask with
+// redirects followed -> "a Markdown request for the slash form ...". The rest: tests/redirect_fallback.test.mjs.
+// v1.410.7: a lookup that answers 5xx taken for a page (`status !== 200 && status < 500`) -> "a slash form whose
+// flat page is not a 200 ..."; the slash redirect moved above the path guard, or the guard without its dot,
+// backslash or control-character clause -> "a slash form the path guard rejects ...".
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
@@ -171,16 +177,95 @@ test("share links, unsubscribe, private paths, assets, invalid paths and writes 
 });
 
 test("HEAD returns Markdown headers without a body; homepage and Unicode paths map correctly", async () => {
-  for (const [path, target] of [
-    ["/", "/markdown/index.md"],
-    ["/Positions/Mount/", "/markdown/Positions/Mount.md"],
-    ["/Learning/Caf%C3%A9", "/markdown/Learning/Caf%C3%A9.md"],
+  // v1.410.5: a slash form maps to its Markdown only where the slash is the page's address, a folder with no
+  // flat page (asked first, 404 here). With a flat page it is a redirect: the next test holds /Positions/Mount/.
+  for (const [path, target, lookups] of [
+    ["/", "/markdown/index.md", []],
+    [
+      "/Submissions/Neck-Crank/",
+      "/markdown/Submissions/Neck-Crank.md",
+      ["/Submissions/Neck-Crank"],
+    ],
+    ["/Learning/Caf%C3%A9", "/markdown/Learning/Caf%C3%A9.md", []],
   ]) {
-    const ctx = context(path, "text/markdown", { method: "HEAD" });
+    const ctx = context(path, "text/markdown", {
+      method: "HEAD",
+      asset: (r) =>
+        new URL(r.url).pathname.startsWith("/markdown/")
+          ? undefined
+          : new Response(null, { status: 404 }),
+    });
     const res = await onRequest(ctx);
     assert.equal(await res.text(), "");
-    assert.equal(new URL(ctx.calls[0].url).pathname, target);
+    assert.deepEqual(
+      ctx.calls.map((r) => new URL(r.url).pathname),
+      [...lookups, target],
+    );
     assert.match(res.headers.get("content-type"), /^text\/markdown/);
+  }
+});
+
+test("a Markdown request for the slash form is redirected before its Markdown is looked up", async () => {
+  for (const method of ["GET", "HEAD"]) {
+    const ctx = context("/Positions/Mount/?a=1", "text/markdown", {
+      method,
+      headers: { Cookie: "private", Authorization: "Bearer private" },
+    });
+    const res = await onRequest(ctx);
+    assert.equal(res.status, 301);
+    assert.equal(res.headers.get("location"), "/Positions/Mount?a=1");
+    assert.match(res.headers.get("vary"), /accept/);
+    assert.equal(ctx.calls.length, 1, "one lookup, no page and no Markdown");
+    const [lookup] = ctx.calls;
+    assert.equal(lookup.url, "https://bjjgraph.org/Positions/Mount");
+    assert.equal(lookup.method, "HEAD");
+    assert.equal(lookup.redirect, "manual");
+    for (const h of ["cookie", "authorization"])
+      assert.equal(lookup.headers.has(h), false);
+  }
+});
+
+test("a slash form whose flat page is not a 200, or cannot be asked for, is served as before", async () => {
+  for (const asset of [
+    () => new Response(null, { status: 404 }),
+    () =>
+      new Response(null, {
+        status: 308,
+        headers: { Location: "/Positions/Mount/" },
+      }),
+    () => new Response(null, { status: 301, headers: { Location: "/else" } }),
+    () => new Response(null, { status: 500 }),
+    () => new Response(null, { status: 503 }),
+    () => {
+      throw new Error("asset unavailable");
+    },
+  ]) {
+    const ctx = context("/Positions/Mount/", "text/html", { asset });
+    const res = await onRequest(ctx);
+    assert.equal(res.status, 200);
+    assert.match(await res.text(), /<article>Mount/);
+    assert.equal(ctx.calls.length, 2);
+    assert.equal(ctx.calls.at(-1), "next");
+  }
+});
+
+test("a slash form the path guard rejects is never looked up nor redirected", async () => {
+  // the fake answers 200 to any lookup, so only the guard's place BEFORE the redirect keeps these on next()
+  for (const path of [
+    "/Positions/..%2FMount/",
+    "/Positions/.%2FMount/",
+    "/Positions/Mount%5Cx/",
+    "/Positions/%00Mount/",
+    "/Positions/Mount%1F/",
+    "/Positions/%ZZ/",
+  ]) {
+    for (const accept of ["text/html", "text/markdown"]) {
+      const ctx = context(path, accept);
+      const res = await onRequest(ctx);
+      assert.equal(res.status, 200, path);
+      assert.equal(res.headers.get("location"), null, path);
+      assert.deepEqual(ctx.calls, ["next"], path);
+    }
   }
 });
 

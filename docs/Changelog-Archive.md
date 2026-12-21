@@ -28715,7 +28715,44 @@ Both holds stay off; with them off nothing changes for any visitor. Edge and uni
   - A new case runs the gate with `Path.rglob` reversed and requires the same bytes.
 - **Two mutants, each red on both disks.** Putting the walk's order back is red on the reversed-walk case, and on tmpfs also on the unmapped case, as on the runner. Printing the examples unsorted is red on the unmapped case.
 
-## v1.410.6 — A renderer that obeys robots.txt is shown the static article: the app's folder is refused to it, except its stylesheet (ROBOTS; the orchestrator's brief, 21 Dec 2026)
+## v1.410.5 — The slash form of a category page answers a permanent redirect to the page's one address (SLASH; the orchestrator's brief, 21 Dec 2026)
+
+**The rule.** The edge answers the slash form of a category page with a permanent redirect to the page's one address, and leaves a folder that has no flat page alone. A page with sub-pages is built twice, `X.html` and `X/index.html`, and the host serves one at `/X` and the other at `/X/`: 1,500 pages answered 200 at two addresses (1,012 transitions, 351 submissions, 134 positions, 3 hubs). `_redirects` cannot say it: 196 static slots are free, and no wildcard there strips a slash.
+
+**The mechanism** (`site/agent-response.mjs`). A GET or HEAD under a category whose path ends in a slash asks the assets for the path without it and answers 301, the query kept, only when that is a 200. It carries the category redirects' cache value and `X-Redirect-Source: slash`. Everything else passes through as before: `/`, `/terms/`, `/tags/`, other methods, an address with no page.
+
+**Two traps, both found before the code.**
+- **A folder with no page of its own loops.** Seven submission families have only `X/index.html`: the host sends `/X` to `/X/` with a 308. The lookup must not follow it (`redirect: "manual"`), since followed it ends in the folder's 200 and reads as a flat page. On the deploy's own Wrangler version, run locally, the followed form looped until the client gave up.
+- **A retired address with a slash would have needed two redirects.** 72 of the table's 104 exact rules have a `/*` partner that keeps `:splat`; with nothing after the slash it lands on the new page's own slash form, which is now a redirect itself. So the table is asked for the address without the slash first, then as written. All 104, and two children of every wildcard, land in one hop (312 addresses). A POST still asks the table for the path as written.
+
+**One change to the Markdown form.** A request that prefers Markdown got it at `/X/` too. It is now redirected first, as a retired address already was, and gets it at `/X`. The unit that asserted the old mapping keeps its claim on a folder-only page.
+
+**What it costs.** A slash address: one internal HEAD to the assets, with none of the reader's headers. Measured on the local runtime, 300 requests each: p50 47.2 ms, against 43.6 ms for a redirect answered from the table and 46.6 ms for a page. An address without a slash: nothing; the unit asserts it makes no lookup.
+
+**Tests.** `tests/redirect_fallback.test.mjs` (7 new) on a fake host that answers the four cases of X.html and X/index.html and follows redirects as a real fetch does; `tests/agent_discovery.test.mjs` (2 new, 1 changed). Fourteen mutants, each red on a named test, are in the first file's header. No journey can see it: the local servers run no Function.
+
+**The deploys' live check** (`scripts/check_redirect_limits.py --probe`) now also asks six slash forms, chosen from the built tree: a hub, a page with a query, `/`, a folder-only page both ways, and a retired address with a slash. It fails when no page has two forms, and it wants a 301 from our layer (a 308 there is the host's). On the local runtime 14 of 14 probes pass, and all 1,500 pages redirect once to a 200. On the preview before this version it is red on exactly three: the hub, the page and the retired address.
+
+**Not seen by a gate:** `validate:headers` reads `functions/` only, so the redirect's cache value is pinned by the unit. No build, payload or census change.
+
+## v1.410.7 — The redirect gate asks the table for a slash form as the middleware does; two edge cases of the slash redirect are pinned (SLASHGATE; the orchestrator's brief after an independent read of v1.410.5, 21 Dec 2026)
+
+**No behaviour changes.** The read found no loop and no live fault. It found three things that no test or gate held.
+
+**The gate could not see a rule on a folder-only page.** Since v1.410.5 the middleware asks the table for `/X/` without its slash first. `check_redirect_limits.py` still asked for `/X/` as written. A folder with no page of its own answers at `/X/` alone, so a rule on `/X` was invisible: with a rule from the folder's address to its own slash form (a redirect to itself), or to another page (the live folder hidden), the gate reported 0 shadowed of 5,870. No such rule exists.
+- `flat_first` is now the gate's one lookup for a slash form, used by the shadow check and by both sides of the layer comparison. If only the layered side used it, the comparison would report the lookup itself as a difference for the 72 retired addresses whose wildcard keeps `:splat`.
+- On the real tree nothing moves: 4,144 paths compared, 0 differ, 0 of 5,870 shadowed.
+- A unit holds `flat_first` to the middleware for every rule and sample child, with and without a query (1,040 requests), so the two cannot drift apart.
+
+**Two mutants of the middleware survived and are now red.** A lookup that answers 500 or 503 falls through to the page. A slash form the path guard rejects (dot segments, a backslash, a control character, a malformed escape) is neither looked up nor redirected.
+
+**The live probe says which side is out of date.** It fails a build in which no page has two forms, which is what removing the duplicate at its source will look like. The message now says so: the probe must change, not the site, and nothing was requested.
+
+**Proof.** The gate and message units were red first; the two middleware pins were green from the start, as they should be, and their mutants are red. Twelve mutants, each red on a named test; the control is green.
+
+## v1.410.8 — A renderer that obeys robots.txt is shown the static article: the app's folder is refused to it, except its stylesheet (ROBOTS; the orchestrator's brief, 21 Dec 2026)
+
+*Built as v1.410.6; it ships as v1.410.8, after the sync merge of dev v1.410.7 (PRs #567 and #568: the edge and its gate, nothing under `source/`).*
 
 **What changes.** robots.txt keeps rule-obeying renderers out of the app's folder except its stylesheet, so they show the static article; a journey replays the built file against four page kinds. Both groups of the file gain the same two lines, `Allow: /static/neural/app/neural.css` and `Disallow: /static/neural/`, in that order: by the longest match (RFC 9309) the order says nothing, but a parser that takes the first match in file order would otherwise refuse the stylesheet too. Nothing changes for a player, the loader is not touched, and no byte differs by user agent.
 
@@ -28729,12 +28766,12 @@ Both holds stay off; with them off nothing changes for any visitor. Edge and uni
 
 | page | article back after (from the document parsed) | words displayed / built | under `/static/neural/` | `.json` |
 |---|---|---|---|---|
-| home `/` | 43 to 157 ms | 420 / 420 | 1 | 0 |
-| position `/Positions/Mount` | 49 to 66 ms | 1,772 / 1,772 | 1 | 0 |
-| technique `/Transitions/Closed-Guard-to-Omoplata` | 38 to 67 ms | 1,600 / 1,600 | 1 | 0 |
-| role page `…/Closed-Guard-to-Omoplata/Attacker` | 33 to 37 ms | 1,719 / 1,719 | 1 | 0 |
+| home `/` | 39 to 157 ms | 420 / 420 | 1 | 0 |
+| position `/Positions/Mount` | 49 to 103 ms | 1,772 / 1,772 | 1 | 0 |
+| technique `/Transitions/Closed-Guard-to-Omoplata` | 38 to 84 ms | 1,600 / 1,600 | 1 | 0 |
+| role page `…/Closed-Guard-to-Omoplata/Attacker` | 33 to 79 ms | 1,719 / 1,719 | 1 | 0 |
 
-With nothing refused, the last three pages asked for 62 to 65 files of that folder in the same time, 20 to 22 of them `.json`, and never displayed the article.
+With nothing refused, the last three pages asked for 62 to 65 files of that folder in the same time, 20 to 22 of them `.json`, and never displayed the article. On CI's build of the current pages the article was back after 20 to 35 ms, every word displayed.
 
 **Tests.**
 - `tests/_robots.mjs`: a small matcher for the file (RFC 9309: groups joined by agent, the longest match wins, Allow at equal length). `tests/robots_rules.test.mjs` holds the rule with it: both groups carry the same rules, the Allow stands before the Disallow, 14 addresses allowed and 14 refused for eight agents, and the matcher's own cases. Red on the file as it was, green with the two lines.

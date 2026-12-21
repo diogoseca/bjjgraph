@@ -18,7 +18,8 @@
 // Python port rule by rule.
 
 // The response says which layer answered: a fallback that never says it fired reads exactly like
-// one that is not there (CLAUDE.md §6). The deploy's live probe asserts it.
+// one that is not there (CLAUDE.md §6). The deploy's live probe asserts it. This table says "fallback";
+// agent-response.mjs's slash redirect says "slash" (v1.410.5).
 export const FALLBACK_HEADER = "X-Redirect-Source";
 // regenerate_redirects.FALLBACK_PREFIXES; tests/redirect_fallback.test.mjs asserts they agree.
 export const CATEGORY_PREFIXES = ["/Positions/", "/Transitions/", "/Submissions/"];

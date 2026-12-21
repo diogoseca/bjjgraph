@@ -1,4 +1,4 @@
-// robots.txt KEEPS RULE-OBEYING RENDERERS OUT OF THE APP'S FOLDER, EXCEPT ITS STYLESHEET (v1.410.6).
+// robots.txt KEEPS RULE-OBEYING RENDERERS OUT OF THE APP'S FOLDER, EXCEPT ITS STYLESHEET (v1.410.8).
 //
 // THE RULE. Both groups carry `Allow: /static/neural/app/neural.css` and `Disallow: /static/neural/`. A renderer that
 // obeys them is refused the app's bundle, so the loader (source/quartz/components/scripts/variant.inline.ts) puts the
@@ -34,10 +34,10 @@ const AGENTS = ["Googlebot", "bingbot", ...NAMED];
 const ALLOWED = [
   "/", "/Positions/Mount", "/Transitions/Closed-Guard-to-Omoplata/Attacker", "/index.css", "/prescript.js", "/postscript.js",
   "/static/og-image.png", "/static/icon.png", "/markdown/Positions/Mount.md", "/sitemap.xml", "/llms.txt", "/robots.txt",
-  "/static/neural/app/neural.css", "/static/neural/app/neural.css?v=1.410.6",
+  "/static/neural/app/neural.css", "/static/neural/app/neural.css?v=1.410.8",
 ];
 const REFUSED = [
-  "/static/neural/app/neural.js", "/static/neural/app/neural.js?v=1.410.6", "/static/neural/app/reading.css?v=1.410.6",
+  "/static/neural/app/neural.js", "/static/neural/app/neural.js?v=1.410.8", "/static/neural/app/reading.css?v=1.410.8",
   "/static/neural/graph-data.json", "/static/neural/content/mount__top.json", "/static/neural/flashcards/_index.json",
   "/static/neural/mdp/manifest.json", "/private/profile", "/dev/", "/dev/screens", "/l/abc", "/l.html", "/l-manifest.json",
   "/unsubscribe?token=x",
