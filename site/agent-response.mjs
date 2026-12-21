@@ -1,4 +1,8 @@
-import { categoryRedirect, compileRules } from "./redirect-fallback.mjs";
+import {
+  categoryRedirect,
+  compileRules,
+  FALLBACK_HEADER,
+} from "./redirect-fallback.mjs";
 
 // Only explicit Markdown preferences opt in; ordinary browser Accept stays HTML.
 export function prefersMarkdown(accept = "") {
@@ -37,7 +41,8 @@ const CATEGORIES = new Set([
 ]);
 const SIGNAL = "search=yes, ai-input=yes";
 // The category pages' tier in _headers; Pages applies _headers to asset responses only, so the
-// fallback's redirect carries the value the asset server's own redirects got.
+// fallback's redirect and the slash form's carry the value the asset server's own redirects got.
+// check_headers_cache.py reads functions/ only: tests/redirect_fallback.test.mjs pins this value.
 const PAGE_CACHE = "public, max-age=300, stale-while-revalidate=3600";
 const DISCOVERY_LINKS =
   '<https://bjjgraph.org/sitemap.xml>; rel="sitemap"; type="application/xml", <https://bjjgraph.org/.well-known/api-catalog>; rel="api-catalog"; type="application/linkset+json", <https://bjjgraph.org/llms.txt>; rel="describedby"; type="text/plain"';
@@ -65,34 +70,82 @@ export function withRedirects(table) {
 
 export const onRequest = withRedirects(null);
 
+// THE SLASH FORM OF A CATEGORY PAGE (v1.410.5). A page that has sub-pages is built twice, X.html and
+// X/index.html, and the host serves one at /X and the other at /X/: one article at two addresses, about
+// 1,500 times. `_redirects` cannot hold a rule for each, and no wildcard there strips a slash. So a GET or
+// HEAD whose path ends in a slash answers 301 to the path without it, the query kept, and only when the
+// host itself answers 200 there. A folder with no page of its own has only X/index.html: the host sends
+// /X to /X/ with a 308, and redirecting that back would loop. Hence `redirect: "manual"`: followed, that
+// 308 ends in the folder's 200 and reads as a flat page.
+// COST: one internal lookup (HEAD, none of the reader's headers) for a slash address only. A path without
+// a slash makes none.
+function withoutSlash({ pathname }) {
+  let end = pathname.length;
+  while (end > 0 && pathname[end - 1] === "/") end -= 1;
+  return end === pathname.length ? "" : pathname.slice(0, end);
+}
+
+async function slashRedirect(url, flat, env) {
+  try {
+    const page = await env.ASSETS.fetch(
+      new Request(url.origin + flat, { method: "HEAD", redirect: "manual" }),
+    );
+    await page.body?.cancel();
+    if (page.status !== 200) return null;
+  } catch {
+    // Asset unavailability must not prevent normal page navigation.
+    return null;
+  }
+  return new Response(null, {
+    status: 301,
+    headers: {
+      Location: flat + url.search,
+      [FALLBACK_HEADER]: "slash",
+      "Cache-Control": PAGE_CACHE,
+    },
+  });
+}
+
 async function respond(context, redirects) {
   const { request, env } = context;
   const url = new URL(request.url);
+  const readable = ["GET", "HEAD"].includes(request.method);
+  // The path without its slash, or "" when there is none to take off ("/" itself included).
+  const flat = readable ? withoutSlash(url) : "";
   // A retired or renamed URL under a category answers BEFORE any page lookup, as Cloudflare's own
   // _redirects did (v1.237.2, RDR546): _redirects cannot hold every rule (100 dynamic), and a page
   // a deploy removed can still be served from Cloudflare's retention cache for days.
-  const moved = categoryRedirect(redirects, request, PAGE_CACHE);
+  // The slash form of a retired URL asks the table for the URL without it FIRST (v1.410.5): as written it
+  // would match the page's `/*` rule with nothing after the slash and land on the new page's own slash
+  // form, a second redirect.
+  const moved =
+    (flat &&
+      categoryRedirect(
+        redirects,
+        { url: url.origin + flat + url.search },
+        PAGE_CACHE,
+      )) ||
+    categoryRedirect(redirects, request, PAGE_CACHE);
   let path;
   try {
     path = decodeURIComponent(url.pathname).replace(/\/$/, "") || "/";
   } catch {
     return moved || context.next();
   }
+  const inCategory = CATEGORIES.has(path.split("/")[1]);
   const isPublic =
-    path === "/" ||
-    path === "/terms" ||
-    path === "/privacy" ||
-    CATEGORIES.has(path.split("/")[1]);
+    path === "/" || path === "/terms" || path === "/privacy" || inCategory;
   if (
     !isPublic ||
-    !["GET", "HEAD"].includes(request.method) ||
+    !readable ||
     path.split("/").some((p) => p === "." || p === "..") ||
     /[\\\u0000-\u001f]/.test(path)
   ) {
     return moved || context.next();
   }
 
-  let response = moved;
+  let response =
+    moved || (flat && inCategory && (await slashRedirect(url, flat, env)));
   let markdown = false;
   const markdownPath =
     "/markdown/" + (path === "/" ? "index" : path.slice(1)) + ".md";
