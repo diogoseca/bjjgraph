@@ -367,8 +367,9 @@ test("a retired address written with a slash lands on its new page in one hop, f
       if (!isWild(source)) {
         const page = location.split("?")[0];
         assert.deepEqual(await hops(path + "/"), [`${status} ${page}`, `200 ${page}`], "one hop, then the page");
-        // what the table says to the slash as written: the shape that would need a second hop
-        slashTargets += resolveRedirect(compileRules(table), ORIGIN + path + "/").location.endsWith("/");
+        // what the table says to the slash as written: the shape that would need a second hop. Nothing, for a
+        // rule with no wildcard beside it: a role page has no children (the v1.410.9 case twins).
+        slashTargets += Boolean(resolveRedirect(compileRules(table), ORIGIN + path + "/")?.location.endsWith("/"));
       }
       landed += 1;
     }
