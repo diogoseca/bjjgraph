@@ -10,8 +10,9 @@
 //   2. WHAT AN AVATAR WEARS follows the belt row's reading: the colour and 0-4 stripes of the level, no stripes on black, and
 //      black's number on its tag only once the reading is final.
 //   3. THE NEXT STEP the slab names while practising is the belt row's first ("1st stripe", "blue"), none without a number.
-//   4. THE PACE is the player's own: points per item from his record, cards a day from the stored day counts, the goal as
-//      the fallback when no completed day is in the window, never a number out of nothing.
+//   4. THE DAYS TO IT (v1.413.0): his pace in answers a day, a week's average that starts at today's goal and never goes under it
+//      (P1 to P12); the reviews what he holds comes due for, on the schedule's own ladder (D1, D2); and the first day by which
+//      that pace covers those reviews, the new things and their reviews (U1 to U8); never a number out of nothing.
 // The browser's half (the two avatars painted alike, the slab's line, the presses) is e2e/journeys/belt-avatar.spec.ts.
 //
 // MUTANTS (each applied to the source by a throwaway script, this file run, the source restored; every one turned the NAMED
@@ -22,22 +23,42 @@
 // NON-KILL, recorded: "black's stripes as L % 5" is equivalent (black is level 20 alone, 20 % 5 = 0), and the tag's own
 // `state === "ok"` guard is equivalent to `ngRatingRow`'s (a number is null unless final), which tests/belt_row.test.mjs pins.
 //   AV-M4  the next step's stripe counted from 0 ("2nd stripe" for level 1)          → "the next step"
-//   AV-M5  the pace's window counts days before the first active one                 → "the recent pace"
-//   AV-M6  the fallback reads the global 1 point a card instead of his own worth    → "the fallback"
-//   AV-M7  `ngBeltDays` rounds down                                                   → "days are whole and never zero"
 // v1.401.0, re-run on belt-art.src.js (AV-M1 turned "the drawing keeps the contract" red too, the swap's ids staying `ID-`):
 //   AV-M8  `ngBeltPaceOf`'s window ends today, not yesterday                         → "the pace from the app's own state"
 //   AV-M9  `ngBeltPaceOf` paces a reading that is not final                          → "the pace from the app's own state"
-// The reader's L2 (v1.401.0), applied, this file run, restored:
-//   AV-M10 `ngBeltDays` without its ceiling (`d > NG_BELT_DAYS_MAX` dropped)          → "no days past ten years"
-//   AV-M11 the ceiling one day short (`d >= NG_BELT_DAYS_MAX`)                         → "no days past ten years"
+// (AV-M5, M6, M7, M10 and M11 were the points-a-day pace's and `ngBeltDays`', gone in v1.413.0; their claims are F11, F8, U2, F6, F7.)
+// v1.413.0, THE FORECAST, applied to a copy of belt-art.src.js, this file run on it (33 tests each, 34 for F27; the copy as it is 0 red);
+// AV-M8 and AV-M9 run again there, red at the same test. The named test is the claim's own; others may go red with it:
+//   F1  a new thing worth a held one (NG_BELT_NEW_COST 1)                → U1      F2  the new things' own reviews dropped     → U1
+//   F3  the reviews owed dropped                                         → U3      F4  the faded points for the recalled       → U4
+//   F5  no gate of 20 things                                             → U5      F6  the ten-year ceiling dropped            → U8
+//   F7  the ceiling one day short                                        → U8      F8  the goal's floor dropped                → P6
+//   F9  a quarter a day for a seventh                                    → P3, the dial of the memory
+//   F10 the average started at 0                                         → P8      F11 the days before his first counted as 0  → P8
+//   F12 a missed day skipped                                             → P7      F13 today always entering                   → P9
+//   F14 today never entering                                             → P3      F15 the mix not applied                     → P10
+//   F16 a shared question counted once a deck                            → D2      F17 the walk stopped after its first review → D1
+//   F18 the first deck's row kept, whatever answered later               → D2      F19 on one day, the later due kept          → D2
+//   F20 the interval read from the cell alone (120 days at most)         → D1      F21 the last rung repeated                  → D1
+//   F22 a window of 14 days                                              → "the pace from the app's own state"
+//   F23 days named with `kept` unread                                    → U6      F24 held things read at their full worth    → U4
+//   F25 a damaged row walked                                             → "a row nothing can read"
+//   F26 a player at the goal told it is his own pace                     → P2
+//   F27 (app.src.jsx) the first reading's record kept for good           → "the slab reads his record once a reading"
+// NOT COVERED HERE: that the slab hands these functions the page's own state (belt-avatar.spec.ts, its J mutants), and how near
+// the days come to the plan they forecast (tests/artifacts/_forecast_measure.mjs, a probe, not a gate).
 //
 // Run: node --test tests/belt_avatar.test.mjs
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
+import { resolve, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+import { ratingApp, forecastFixture } from "./_rating_fixture.mjs";
 import { ngBeltAvatarState } from "../neural/src/belt-avatar.src.js";
-import { NG_BELT_KNOT, ngBeltArtSVG, ngBeltArtHTML, ngBeltNextStep, ngBeltPace, ngBeltPaceOf, ngBeltDays, NG_BELT_PACE_DAYS, NG_BELT_DAYS_MAX } from "../neural/src/belt-art.src.js";
+import { NG_BELT_KNOT, ngBeltArtSVG, ngBeltArtHTML, ngBeltNextStep, ngBeltPace, ngBeltPaceOf, ngBeltDue, ngBeltForecast,
+  NG_BELT_PACE_SHARE, NG_BELT_MIN_THINGS, NG_BELT_NEW_COST, NG_BELT_KEPT, NG_BELT_LADDER, NG_BELT_DAYS_MAX } from "../neural/src/belt-art.src.js";
+import { NG_KNOWLEDGE_LADDER, ngKnowledgeScheduleRow } from "../neural/src/knowledge-profile.src.js";
 import { ngRatingRow, ngRatingLevelFloor } from "../neural/src/rating.src.js";
 import { NG_BELT_IDS } from "../neural/src/belt.src.js";
 
@@ -122,57 +143,193 @@ test("the next step: the belt row's first, in its words; none without a number",
   assert.equal(ngBeltNextStep(null, NG_BELT_IDS), null);
 });
 
-const days = (list) => { const past = [], d = {}; list.forEach((n, i) => { const k = "2026-11-" + String(10 + i).padStart(2, "0"); past.push(k); if (n != null) d[k] = n; }); return { past, d }; };
+// ── THE PACE (v1.413.0): his answers a day, a week's exponential average started at today's goal and never under it ──────────
+// The expected values are the rule's formulas, written on these two numbers and never read from the source: each is ONE line
+// here and ONE line there (NG_BELT_PACE_SHARE, NG_BELT_MIN_THINGS), and the two "the dial" cases name which one moved.
+const SEVENTH = 1 / 7, GATE = 20;
+const KEEP = 1 - SEVENTH;   // what a day leaves of the average before it
+const GOAL = 20;
+const near = (got, want, msg) => assert.ok(Math.abs(got - want) < 1e-9, `${msg}: ${got}, not ${want}`);
+const rep = (n, x) => new Array(n).fill(x);
+/** `list`: his completed days, oldest first, yesterday last; null is a day with nothing stored. */
+const paceOf = (list, input) => {
+  const past = list.map((_, i) => "day " + i), stored = {};
+  list.forEach((n, i) => { if (n != null) stored[past[i]] = n; });
+  return ngBeltPace({ days: stored, past, goal: GOAL, today: 0, mix: 1, ...input });
+};
 
-test("the recent pace: his own points per item, times the cards a day since his first active day in the window", () => {
-  // 14 days, active from the 11th day on: 30 + 0 + 20 + 10 cards over the last 4 days = 15 a day
-  const { past, d } = days([null, null, null, null, null, null, null, null, null, null, 30, 0, 20, 10]);
-  assert.equal(past.length, NG_BELT_PACE_DAYS);
-  const p = ngBeltPace({ points: 1100, items: 200, days: d, past, goal: 20 });
-  assert.deepEqual(p, { perDay: 15 * 0.5, source: "recent", cadence: 15, perItem: 0.5 });
-  assert.equal(ngBeltDays(192, p), Math.ceil(192 / 7.5));
+test("the dial of the memory: a day moves the pace one seventh of the way", () => near(NG_BELT_PACE_SHARE, SEVENTH, "NG_BELT_PACE_SHARE"));
+
+test("P1 no stored day and nothing today: the goal", () => {
+  assert.deepEqual(paceOf([]), { pace: GOAL, own: GOAL, source: "goal" });
+  assert.deepEqual(paceOf(rep(30, null)), { pace: GOAL, own: GOAL, source: "goal" }, "thirty days with nothing stored are not thirty missed days");
 });
 
-test("the fallback: no completed day in the window reads the goal at his own worth, and says so", () => {
-  const { past } = days(new Array(14).fill(null));
-  const p = ngBeltPace({ points: 1024, items: 12, days: {}, past, goal: 20 });
-  assert.deepEqual(p, { perDay: 20 * 2, source: "goal", cadence: 20, perItem: 2 });
-  // a day counted today only (not in the window) is still the fallback
-  assert.equal(ngBeltPace({ points: 1024, items: 12, days: { "2026-12-04": 9 }, past, goal: 30 }).source, "goal");
+test("P2 the goal met every day: the goal", () => assert.deepEqual(paceOf(rep(21, 20)), { pace: 20, own: 20, source: "goal" }));
+
+test("P3 a big day enters the same day, by a seventh of what it adds", () => {
+  const p = paceOf(rep(21, 20), { today: 100 });
+  near(p.pace, 20 + 80 * SEVENTH, "the pace");
+  assert.deepEqual([p.own, p.source], [20, "own"], "his completed days are still 20");
 });
 
-test("the pace from the app's own state: the 14 completed days before today, keyed by the app's own day key", () => {
-  // `_paintGoal` hands in the drawer's reading, the stored day counts, today's goal and `_dayKey`; the window ends yesterday
+test("P4 the next morning reads what the evening read, and it fades by a seventh a day", () => {
+  near(paceOf([...rep(21, 20), 100]).pace, paceOf(rep(21, 20), { today: 100 }).pace, "the morning after");
+  near(paceOf([...rep(21, 20), 100, ...rep(6, 20)]).pace, 20 + 80 * SEVENTH * KEEP ** 6, "six days of 20 later");
+});
+
+test("P5 a week at twice the goal lifts it part of the way", () => near(paceOf([...rep(14, 20), ...rep(7, 40)]).pace, 20 + 20 * (1 - KEEP ** 7), "the pace"));
+
+test("P6 under the goal the pace is the goal: the days are the days if he meets it", () => {
+  const p = paceOf(rep(21, 5));
+  near(p.own, 5 + 15 * KEEP ** 21, "his own");
+  assert.deepEqual([p.pace, p.source], [GOAL, "goal"]);
+});
+
+test("P7 a missed day counts as none", () => {
+  const p = paceOf([...rep(10, 20), ...rep(10, null)]);
+  near(p.own, 20 * KEEP ** 10, "his own");
+  assert.equal(p.pace, GOAL);
+});
+
+test("P8 the days before his first are not missed days, and the average starts at the goal", () => {
+  near(paceOf([...rep(29, null), 100]).pace, 20 + 80 * SEVENTH, "one stored day, yesterday");
+});
+
+test("P9 today enters only once it passes his average: the pace never falls during a day", () => {
+  const own = 20 + 80 * SEVENTH;
+  near(paceOf([100], { today: 25 }).pace, own, "25 today, under his average");
+  near(paceOf([100], { today: 40 }).pace, own + (40 - own) * SEVENTH, "40 today, over it");
+});
+
+test("P10 a stored day is cards answered right: his own mix of cards and moves makes it answers", () => {
+  near(paceOf(rep(21, 10), { mix: 2 }).own, 20, "half his answers are moves");
+  near(paceOf(rep(21, 10), { mix: 1 }).own, 10 + 10 * KEEP ** 21, "cards alone");
+});
+
+test("P11 the floor is his own goal, whatever he set it to", () => assert.equal(paceOf(rep(21, 3), { goal: 5 }).pace, 5));
+
+test("P12 one big day lifts an average far under the goal by its seventh, and under the goal it is the goal", () => {
+  const own = 5 + 15 * KEEP ** 21, withToday = own + (100 - own) * SEVENTH, p = paceOf(rep(21, 5), { today: 100 });   // 19.08: under 20
+  near(p.pace, Math.max(GOAL, withToday), "the pace");
+  assert.equal(p.source, withToday > GOAL ? "own" : "goal");
+});
+
+test("the pace from the app's own state: the 30 completed days before today, keyed by the app's own day key, times his mix", () => {
+  // `_paintGoal` hands in the drawer's reading, the stored day counts, today's goal, `_dayKey` and the goal's own count
   const key = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
-  const now = new Date(2026, 11, 7, 15), r = { status: "ok", final: true, points: 1100, counts: { weighted: 200 } };
-  const d = { "2026-12-06": 12, "2026-12-03": 6, "2026-12-07": 40, "2026-11-22": 99 };   // today and 15 days ago: outside
-  const p = ngBeltPaceOf(r, d, 20, key, now);
-  assert.deepEqual(p, { perDay: (18 / 4) * 0.5, source: "recent", cadence: 18 / 4, perItem: 0.5 }, "Dec 3 to Dec 6: 18 cards over 4 days");
-  assert.equal(ngBeltPaceOf(r, {}, 20, key, now).source, "goal", "no completed day: the goal");
-  assert.equal(ngBeltPaceOf({ ...r, final: false }, d, 20, key, now), null, "a reading not final: no pace");
-  assert.equal(ngBeltPaceOf(null, d, 20, key, now), null);
+  const now = new Date(2026, 11, 7, 15), r = { status: "ok", final: true, points: 1100, counts: { weighted: 200, questions: 100, moves: 50 } };
+  const on = (d, today = 0) => ngBeltPaceOf(r, d, GOAL, key, today, now);
+  near(on({ "2026-12-06": 40 }).own, 20 + (60 - 20) * SEVENTH, "yesterday's 40 cards are 60 answers: a move to every two cards");
+  assert.equal(on({ "2026-12-07": 40 }).own, GOAL, "today's stored cards are not a completed day");
+  near(on({ "2026-11-07": 40 }).own, (20 + (60 - 20) * SEVENTH) * KEEP ** 29, "30 days back is in the window");
+  assert.equal(on({ "2026-11-06": 40 }).own, GOAL, "31 days back is not");
+  near(on({}, 90).pace, 20 + (90 - 20) * SEVENTH, "today's answers come from the goal's count, unmultiplied");
+  near(ngBeltPaceOf({ ...r, counts: { weighted: 9, questions: 0, moves: 9 } }, { "2026-12-06": 40 }, GOAL, key, 0, now).own, 20 + (40 - 20) * SEVENTH, "no card held: no mix to read");
+  assert.equal(ngBeltPaceOf(r, undefined, GOAL, key, 0, now).pace, GOAL, "nothing stored yet");
+  assert.equal(ngBeltPaceOf({ ...r, final: false }, {}, GOAL, key, 0, now), null, "a reading not final: no pace");
+  assert.equal(ngBeltPaceOf({ ...r, status: "empty", points: null }, {}, GOAL, key, 0, now), null, "no number: no pace");
+  assert.equal(ngBeltPaceOf(null, {}, GOAL, key, 0, now), null);
 });
 
-test("never a pace out of nothing", () => {
-  const { past, d } = days([5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]);
-  assert.equal(ngBeltPace({ points: null, items: 10, days: d, past, goal: 20 }), null, "no number");
-  assert.equal(ngBeltPace({ points: 1050, items: 0, days: d, past, goal: 20 }), null, "no item priced");
-  assert.equal(ngBeltPace({ points: 1000, items: 30, days: d, past, goal: 20 }), null, "a record worth nothing above the floor");
-  assert.equal(ngBeltPace(undefined), null);
-  assert.equal(ngBeltDays(100, null), null);
-  assert.equal(ngBeltDays(0, { perDay: 3 }), null, "nothing left to reach");
+// ── THE REVIEWS OWED (v1.413.0) ─────────────────────────────────────────────────────────────────────────────────────────────
+const DAY = 20000;
+const owedOn = (due) => due.flatMap((n, d) => (n ? [[d, n]] : []));
+
+test("D1 each held thing is walked up the schedule's own ladder: the days its reviews come due, answered right on time", () => {
+  assert.deepEqual(NG_BELT_LADDER, NG_KNOWLEDGE_LADDER.slice(0, NG_BELT_LADDER.length), "the schedule's own rungs");
+  assert.ok(NG_KNOWLEDGE_LADDER[NG_BELT_LADDER.length] > NG_BELT_DAYS_MAX, "the first rung left out is past ten years");
+  let walked = 0;
+  for (const rung of NG_BELT_LADDER) for (const at of [3, 4]) {
+    // the row the writer files for this rung, due today; then the writer's own next rows, each answered right on its due day
+    let row = [DAY, Math.min(rung, 120), DAY - rung, ...(at === 4 ? [1] : [])];
+    const got = owedOn(at === 3 ? ngBeltDue({ deck: { q: row } }, {}, DAY) : ngBeltDue({}, { seat: { move: row } }, DAY)), want = [];
+    while (row[0] < DAY + NG_BELT_DAYS_MAX) { want.push([row[0] - DAY, 1]); row = ngKnowledgeScheduleRow(row, true, row[0], at); }
+    assert.deepEqual(got, want, `the ${rung}-day rung, ${at === 3 ? "a card" : "a move"}`);
+    walked += got.length;
+  }
+  assert.ok(walked > 100, "premise: the ladder was walked, " + walked + " reviews");
+  assert.deepEqual(owedOn(ngBeltDue({ deck: { q: [DAY + 5, 7, DAY - 2] } }, {}, DAY)).slice(0, 3), [[5, 1], [19, 1], [49, 1]], "due in five days");
+  assert.deepEqual(owedOn(ngBeltDue({ deck: { q: [DAY - 40, 7, DAY - 47] } }, {}, DAY)).slice(0, 3), [[0, 1], [14, 1], [44, 1]], "overdue is owed today");
 });
 
-test("days are whole and never zero", () => {
-  assert.equal(ngBeltDays(10, { perDay: 3 }), 4, "3.33 days is 4");
-  assert.equal(ngBeltDays(1, { perDay: 50 }), 1, "a step closer than a day's pace is one day");
-  assert.equal(ngBeltDays(6, { perDay: 3 }), 2);
+test("D2 a question filed in two decks is reviewed once, from its latest answer, then from its earlier due", () => {
+  const first = (srs) => owedOn(ngBeltDue(srs, {}, DAY))[0];
+  assert.deepEqual(first({ a: { q: [DAY + 3, 7, DAY - 4] }, b: { q: [DAY + 3, 7, DAY - 4] } }), [3, 1], "one review, not two");
+  assert.deepEqual(first({ a: { q: [DAY + 3, 7, DAY - 4] }, b: { q: [DAY + 6, 7, DAY - 1] } }), [6, 1], "the later answer's row");
+  assert.deepEqual(first({ a: { q: [DAY + 6, 7, DAY - 1] }, b: { q: [DAY + 3, 7, DAY - 4] } }), [6, 1], "whichever deck is read first");
+  assert.deepEqual(first({ a: { q: [DAY + 6, 7, DAY - 1] }, b: { q: [DAY + 2, 3, DAY - 1] } }), [2, 1], "one day: the earlier due");
+  assert.deepEqual(owedOn(ngBeltDue({ a: { q: [DAY, 1, DAY - 1], p: [DAY, 1, DAY - 1] } }, { s: { m: [DAY, 1, DAY - 1, 1] }, t: { m: [DAY, 1, DAY - 1, 1] } }, DAY))[0], [0, 4], "two questions and one move at two seats are four");
 });
 
-test("no days past ten years: 3,650 days are named, 3,651 are not (the line then reads as with no number)", () => {
+test("a row nothing can read is owed nothing, and never stops the walk", () => {
+  const good = [DAY + 1, 1, DAY];
+  assert.equal(ngBeltDue({ a: { x: null, y: "?", z: [DAY, 0, DAY], q: good }, b: null }, { s: { m: null, n: [] }, t: null }, DAY).reduce((n, x) => n + x, 0),
+    ngBeltDue({ a: { q: good } }, {}, DAY).reduce((n, x) => n + x, 0));
+  assert.equal(ngBeltDue(undefined, undefined, DAY).reduce((n, x) => n + x, 0), 0, "an empty record");
+});
+
+// ── THE DAYS (v1.413.0): the answers the step still needs, at that pace ─────────────────────────────────────────────────────
+// U1: 100 things hold 100 points, so a held one is worth 1; 20 points to go is 20 held things' worth, which is 60 new ones
+const U1 = { to: 20, points: 1100, kept: 1100, items: 100, pace: 20, due: [] };
+const forecast = (input) => ngBeltForecast({ ...U1, ...input });
+/** U4's and U7's record: 100 things that held 100 points when just answered, faded to 50 after a break. */
+const LAPSED = { points: 1050, kept: 1100 };
+
+test("the dials of the answers needed: a new thing takes three, held things read as reviewed on time", () => {
+  assert.equal(NG_BELT_NEW_COST, 3);
+  assert.ok(Math.abs(NG_BELT_KEPT - (1 - 0.9) / -Math.log(0.9)) < 5e-5, "the mean of a recall falling from 1 to 0.9 between two reviews");
+});
+
+test("U1 a new thing is a third of a held one, and its own reviews are answers too", () => {
+  // 60 new things in 7 days: each day's share is reviewed 1 and 4 days on, so (6 + 3) / 7 reviews each: 60 × 16 / 7 = 137.1 of 140
+  assert.ok(20 * 7 >= 60 * (1 + (6 + 3) / 7) && 20 * 6 < 60 * (1 + (5 + 2) / 6), "premise: the seventh day is the first that holds them");
+  assert.equal(forecast(), 7);
+});
+
+test("U2 the days are whole, and never none: a step inside today's pace is one day", () => assert.equal(forecast({ pace: 60 }), 1));
+
+test("U3 the reviews he owes come out of the same answers", () => assert.equal(forecast({ due: [40, 0, 0, 20] }), 11));
+
+test("U4 after a break the held things read as recalled: the faded points are not new things to learn", () => assert.equal(forecast({ ...LAPSED, to: 70 }), 10));
+
+test("U5 the dial of the gate: no days before he holds 20 things", () => {
+  assert.equal(NG_BELT_MIN_THINGS, GATE);
+  assert.equal(forecast({ items: GATE - 1 }), null);
+  assert.ok(forecast({ items: GATE }) > 0, "20 things are named");
+});
+
+test("U6 never days out of nothing", () => {
+  assert.equal(forecast({ to: 0 }), null, "nothing left to reach");
+  assert.equal(forecast({ points: 1000 }), null, "a record worth nothing above the floor");
+  assert.equal(forecast({ points: null }), null, "no number");
+  assert.equal(forecast({ kept: null }), null, "what he holds could not be read: no number stands in for it");
+  assert.equal(forecast({ pace: undefined }), null, "no pace");
+  assert.equal(forecast({ items: undefined }), null);
+});
+
+test("U7 a step under what he already holds needs its reviews alone", () => assert.equal(forecast({ ...LAPSED, to: 40, due: [50] }), 3));
+
+test("U8 no days past ten years: 3,650 are named, 3,651 are not (the line then reads as with no number)", () => {
   assert.equal(NG_BELT_DAYS_MAX, 3650);
-  assert.equal(ngBeltDays(3650, { perDay: 1 }), 3650, "the edge itself is named");
-  assert.equal(ngBeltDays(3651, { perDay: 1 }), null, "one day past it is not");
-  assert.equal(ngBeltDays(3650.5, { perDay: 1 }), null, "a part day past it rounds up past the edge");
-  assert.equal(ngBeltDays(384000, { perDay: 1 }), null, "the reader's probe (384001 days) names no days");
+  assert.equal(forecast({ ...LAPSED, to: 40, pace: 1, due: [3650] }), 3650, "the edge itself is named");
+  assert.equal(forecast({ ...LAPSED, to: 40, pace: 1, due: [3651] }), null, "one answer more is not");
+});
+
+test("the slab reads his record once a reading: what he holds at its recalled worth, and the reviews he owes; the next reading reads it again", () => {
+  const DIR = resolve(dirname(fileURLToPath(import.meta.url)), "../source/quartz/static/neural");
+  const { blob } = forecastFixture(DIR, { away: 10 }), a = ratingApp(DIR, "gi");
+  Object.assign(a, { srs: blob.srs, stage: blob.stage, moves: blob.moves });
+  let asked = 0;
+  const A = { ngBeltDue: (...x) => { asked++; return ngBeltDue(...x); } }, r = a.rating(), was = a._goalHeld(A, r);
+  a._epochDay = () => 0;
+  assert.equal(was.kept, a.rating().points, "his number on a day before every answer: nothing has faded");
+  assert.ok(was.kept > r.points + 10, "premise: ten days away fade the number");
+  assert.deepEqual(was.due, ngBeltDue(a.srs, a.moves, r.day));
+  assert.ok(was.due[0] > 0, "premise: reviews are owed");
+  assert.equal(a._goalHeld(A, r), was, "the same reading, asked at every paint");
+  assert.equal(asked, 1);
+  a.srs = {}; a.moves = {};
+  const next = a._goalHeld(A, { ...r });
+  assert.deepEqual([next.kept, next.due.some(Boolean), asked], [1000, false, 2], "another reading, of an empty record");
 });

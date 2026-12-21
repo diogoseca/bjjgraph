@@ -72,58 +72,126 @@ export function ngBeltNextStep(row, ids) {
   return { label: k ? ["1st", "2nd", "3rd", "4th"][k - 1] + " stripe" : ids[Math.min(4, row.next.level / 5)], to: row.next.to };
 }
 
-/** The window of completed days a recent pace is read over (today, still under way, is never in it). */
-export const NG_BELT_PACE_DAYS = 14;
-
-/**
- * THE PACE, IN POINTS A DAY (#42 / #44: "days, not points"). The lab ASSUMED 20 points a day; this is the player's own.
- *   points   the reading's number (`rating().points`, final and "ok"); items  the stored items it prices (`counts.weighted`)
- *   days     the stored per-day count of cards answered right (the progress blob's `days`, synced, last 30 kept), keyed
- *            by local date ("2026-12-04"); past  the keys of the NG_BELT_PACE_DAYS completed days before today, oldest first
- *   goal     today's goal in cards (`practiceGoal()`)
- * The points each item is worth to THIS player now is `(points - 1000) / items`: what his own record holds per item, his
- * cards being the plan's (worth first) and their recall faded as it is. The cards a day is his RECENT cadence: the cards he
- * answered right over the completed days from his first active day in the window to yesterday ("recent"); a new player,
- * with no completed day in the window, is read at today's goal instead ("goal", the fallback). Returns
- * {perDay, source, cadence, perItem}, or null when there is nothing to project from (no number, no item, or a record
- * worth nothing above the floor).
- * NOT COVERED: `days` counts a card the first time it is answered right in a session, a review included, while a review
- * adds only the recall it restores. So a day made of reviews reads as more points than it earned, and a veteran's pace is
- * an upper bound. The number itself is never stored by day (nothing in the blob or this browser keeps it), so the
- * pace is derived, never measured.
+/*
+ * THE DAYS TO THE NEXT STEP (v1.413.0): the answers the step still needs, divided by the player's answers a day. Until then the
+ * line took points to go ÷ (cards a day × points per held thing), which takes every answer for a new thing worth his average.
+ * On the plan as it deals, most answers are reviews and a new thing is worth about a third of his average, so that line read 3
+ * to 10 times too short (a replay of the plan on the built wire: "16 days" where 170 remain at 20 a day), and it punished
+ * learning on a small record (280 days became 366 after six right answers). What replaces it, in order:
+ *   the pace      `ngBeltPace`: a week's memory of his answers a day, never under today's goal
+ *   the reviews   `ngBeltDue`: what he already holds comes due on the schedule's ladder, whatever he learns next
+ *   the days      `ngBeltForecast`: the first day by which that pace covers those reviews, the new things and their reviews
+ * THE FIVE CONSTANTS BELOW ARE THE RULE'S DIALS, each one line here and one line in tests/belt_avatar.test.mjs. The two
+ * measured on the plan (NG_BELT_NEW_COST, and how near the whole line comes) are printed again by the probe
+ * tests/artifacts/_forecast_measure.mjs: run it when the plan's order, the rating or the schedule changes.
  */
-export function ngBeltPace(input) {
-  const { points, items, days, past, goal } = input || {};
-  if (!Number.isFinite(points) || !(items > 0) || !(points > 1000)) return null;
-  const perItem = (points - 1000) / items;
-  let first = -1, cards = 0;
-  (past || []).forEach((k, i) => {
-    const n = days && Number.isFinite(days[k]) && days[k] > 0 ? days[k] : 0;
-    if (n > 0) { cards += n; if (first < 0) first = i; }
-  });
-  const recent = first >= 0, cadence = recent ? cards / (past.length - first) : Number.isFinite(goal) && goal > 0 ? goal : 0;
-  const perDay = cadence * perItem;
-  return perDay > 0 ? { perDay, source: recent ? "recent" : "goal", cadence, perItem } : null;
-}
 
-/**
- * THIS PLAYER'S PACE FROM THE APP'S OWN STATE (the app's `_beltPace` before the trim): the drawer's reading `r` (`rating()`,
- * final and "ok", else null), the stored day counts (`_days`), today's goal, and the app's own local-date key (`_dayKey`), over
- * the NG_BELT_PACE_DAYS completed days before `now`. The rule and what it does not cover are `ngBeltPace`'s.
- */
-export function ngBeltPaceOf(r, days, goal, dayKey, now = new Date()) {
-  if (!r || r.status !== "ok" || !r.final || !Number.isFinite(r.points)) return null;
-  const past = [];
-  for (let i = NG_BELT_PACE_DAYS; i >= 1; i--) past.push(dayKey(new Date(now.getFullYear(), now.getMonth(), now.getDate() - i)));
-  return ngBeltPace({ points: r.points, items: r.counts && r.counts.weighted, days: days || {}, past, goal });
-}
-
+/** HOW FAST THE PACE FOLLOWS HIM: a day moves the average this share of the way to that day's answers. A seventh is a week's
+ *  memory: half of a change is taken in 4.5 days, the last seven days carry 66% of it, and the days the store no longer keeps
+ *  (31 and older) under 1%. A quarter reacts like a plain 7-day mean (one day of 100 after weeks of 20 reads 40 a day, not 31,
+ *  and the line drops from 144 days to 56, not 78); a fourteenth leaves 11% of the weight on days nobody stored. */
+export const NG_BELT_PACE_SHARE = 1 / 7;
+/** THE COMPLETED DAYS IT IS READ OVER: as many as the progress blob's `days` keeps. */
+export const NG_BELT_PACE_WINDOW = 30;
+/** NO DAYS BEFORE HE HOLDS THIS MANY THINGS: a first day's record swings the number by half with every answer (26, 33, 12 and 9
+ *  days over a first session, on the old rule), and 20 things is the end of a first goal. */
+export const NG_BELT_MIN_THINGS = 20;
+/** WHAT A NEW THING COSTS: this many are needed for the points one held thing brings, so a new thing counts a third of a held
+ *  one. MEASURED, not chosen: a new player's road to the first stripe on the plan's own order took, at the median morning, 3.30,
+ *  3.01 and 2.47 times the things his average predicts, at 20, 50 and 100 answers a day (the probe above prints these). The plan
+ *  goes broad (by win chance) where the rating pays for depth, so it is a property of the plan's order and moves with it. */
+export const NG_BELT_NEW_COST = 3;
+/** WHAT A HELD THING READS ON AVERAGE while its reviews are done on time: its recall falls from 1 to 0.9 between two reviews,
+ *  and the mean of that fall is (1 - 0.9) / -ln 0.9. It keeps a break from blowing the days up: faded things need their review
+ *  (which `ngBeltDue` owes), not that many new things learned. */
+export const NG_BELT_KEPT = 0.9491;
+/** THE LADDER A RIGHT ANSWER CLIMBS, in days: the schedule's own rungs (knowledge-profile's NG_KNOWLEDGE_LADDER, held equal by
+ *  the unit) up to the last that can matter here; the next one is past NG_BELT_DAYS_MAX whatever day it starts on. */
+export const NG_BELT_LADDER = [1, 3, 7, 14, 30, 60, 90, 180, 365, 730, 1461, 2922];
 /** The most days the slab will name: past this, a pace is no promise a player can use, so the line reads as it does with
  *  no number (the independent reader of v1.401.0, L2: a record barely over the floor priced "384001 days to 1st stripe"). */
 export const NG_BELT_DAYS_MAX = 3650;
-/** Whole days to cover `to` points at `pace` (≥ 1); null without a pace, or past NG_BELT_DAYS_MAX days. */
-export function ngBeltDays(to, pace) {
-  if (!pace || !(pace.perDay > 0) || !(to > 0)) return null;
-  const d = Math.max(1, Math.ceil(to / pace.perDay));
-  return d > NG_BELT_DAYS_MAX ? null : d;
+
+/**
+ * THE PACE, IN ANSWERS A DAY: an exponential average of his completed days, started at the goal.
+ *   days   the stored per-day count of cards answered right (the progress blob's `days`), keyed by local date ("2026-12-04")
+ *   past   the keys of the completed days before today, oldest first
+ *   goal   today's goal; `today` his answers so far today (the goal's own count: cards, moves and misses)
+ *   mix    answers a stored card stands for (the store counts right cards only; half of a default day's answers are moves)
+ * The days before his first stored one are not missed days; from it on a day with nothing stored counts as 0. TODAY ENTERS ONLY
+ * ONCE IT PASSES THE AVERAGE, so the pace can rise during a session and never falls. Never under the goal: for a player under it
+ * the days are the days if he meets it, and the line says so ("a day" after the goal).
+ * Returns {pace, own, source}: `own` the average of his completed days alone; `source` "own" when his pace is over the goal,
+ * else "goal". NOT COVERED: a miss is not stored, so at nine in ten right his own pace reads a tenth low, above the goal only.
+ */
+export function ngBeltPace({ days, past, goal, today, mix }) {
+  let pace = goal, started = false;
+  for (const k of past) {
+    const cards = days[k] || 0;
+    started = started || cards > 0;
+    if (started) pace += NG_BELT_PACE_SHARE * (cards * mix - pace);
+  }
+  const own = pace;
+  if (today > pace) pace += NG_BELT_PACE_SHARE * (today - pace);
+  return { pace: Math.max(goal, pace), own, source: pace > goal ? "own" : "goal" };
+}
+
+/**
+ * THIS PLAYER'S PACE FROM THE APP'S OWN STATE: the drawer's reading `r` (`rating()`, final and "ok", else null), the stored day
+ * counts (`_days`), today's goal, the app's own local-date key (`_dayKey`) and today's count (`practiceToday().done`), over the
+ * NG_BELT_PACE_WINDOW completed days before `now`. His mix is what he holds: cards and moves, for each card (1 with no card held).
+ */
+export function ngBeltPaceOf(r, days, goal, dayKey, today, now = new Date()) {
+  if (!r || r.status !== "ok" || !r.final) return null;
+  const past = [], { questions, moves } = r.counts;
+  for (let i = NG_BELT_PACE_WINDOW; i >= 1; i--) past.push(dayKey(new Date(now.getFullYear(), now.getMonth(), now.getDate() - i)));
+  return ngBeltPace({ days: days || {}, past, goal, today, mix: questions > 0 ? (questions + moves) / questions : 1 });
+}
+
+/**
+ * THE REVIEWS HE ALREADY OWES, by day from `day` (index 0: due today or overdue), every one of them answered right on its day
+ * and sent up the ladder, to NG_BELT_DAYS_MAX. A question filed in several decks is one review: its later answer's row, then the
+ * earlier due (the rating's order, `ngRatingNewerRow`, without its exact-interval tie). A row's interval is its cell or the days
+ * from its answer to its due, the longer (past 120 days every cell reads 120); a row between two rungs steps to the next rung.
+ *   srs    {deckKey: {questionHash: [due, interval, last, …]}}; moves {seat: {move: [due, interval, last, answer, …]}}
+ */
+export function ngBeltDue(srs, moves, day) {
+  const owed = new Array(NG_BELT_DAYS_MAX).fill(0), latest = new Map(), ok = (r) => Array.isArray(r) && r[1] > 0;
+  for (const deck of Object.values(srs || {})) for (const [q, r] of Object.entries(deck || {})) {
+    const was = latest.get(q);
+    if (ok(r) && (!was || r[2] > was[2] || (r[2] === was[2] && r[0] < was[0]))) latest.set(q, r);
+  }
+  const rows = [...latest.values()];
+  for (const seat of Object.values(moves || {})) rows.push(...Object.values(seat || {}).filter(ok));
+  for (const r of rows) {
+    let ivl = Math.max(r[1], r[0] - r[2]);
+    for (let d = Math.max(0, r[0] - day); d < NG_BELT_DAYS_MAX; d += ivl) {
+      owed[d]++;
+      ivl = NG_BELT_LADDER.find((rung) => rung > ivl) || Infinity;   // past the last rung, the next review is past the ceiling
+    }
+  }
+  return owed;
+}
+
+/**
+ * THE DAYS: whole, at least 1, or null (the line then names none).
+ *   to      points to the next step (`ngBeltNextStep`); points  the reading's number
+ *   kept    his number with everything he holds read as just answered (the rating at day 0)
+ *   items   the things he holds (`counts.weighted`); pace  answers a day; due  `ngBeltDue`
+ * He holds `pc` points once what he holds is reviewed on time, so the step needs `points + to - pc` more, at NG_BELT_NEW_COST new
+ * things for each held thing's worth. Learned evenly over D days, a new thing brings its own reviews: one for each rung whose day
+ * falls inside what is left of the D, `rho` on average. The answer is the first D with pace × D ≥ new things × (1 + rho) + owed.
+ */
+export function ngBeltForecast({ to, points, kept, items, pace, due }) {
+  if (!(items >= NG_BELT_MIN_THINGS && pace > 0 && to > 0 && points > 1000 && Number.isFinite(kept))) return null;
+  const pc = Math.max(points, 1000 + NG_BELT_KEPT * (kept - 1000));
+  const fresh = NG_BELT_NEW_COST * Math.max(0, points + to - pc) * items / (pc - 1000);
+  let owed = 0;
+  for (let D = 1; D <= NG_BELT_DAYS_MAX; D++) {
+    owed += due[D - 1] || 0;
+    let rho = 0, at = 0;
+    for (const rung of NG_BELT_LADDER) { at += rung; rho += Math.max(0, D - at) / D; }
+    if (pace * D >= fresh * (1 + rho) + owed) return D;
+  }
+  return null;
 }
