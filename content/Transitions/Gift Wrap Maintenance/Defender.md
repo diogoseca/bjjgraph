@@ -160,6 +160,8 @@ Defending against Gift Wrap Maintenance requires patience, tactical awareness, a
 
 **Opponent's Starting Position**: [[Positions/Gift Wrap]] (Top)
 
+**Other side**: [[Transitions/Gift Wrap Maintenance/Attacker|Gift Wrap Maintenance as the attacker]] · **Both sides**: [[Transitions/Gift Wrap Maintenance|Gift Wrap Maintenance]]
+
 </section>
 
 

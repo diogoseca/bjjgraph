@@ -198,6 +198,8 @@ This position is particularly effective against pressure passers who commit thei
 
 Deep Half Guard Bottom requires excellent hip mobility, core strength, and timing to enter and maintain. While it appears defensive, it is actually a highly offensive position with multiple pathways to dominant positions. The position is a cornerstone of modern no-gi grappling and has been refined into a comprehensive attacking system by elite competitors worldwide.
 
+**Other side**: [[Positions/Half Guard/Deep Half Guard/Top|Deep Half Guard from the top]] · **Both sides**: [[Positions/Half Guard/Deep Half Guard|Deep Half Guard]]
+
 </section>
 
 
@@ -292,7 +294,7 @@ Deep Half Guard Bottom requires excellent hip mobility, core strength, and timin
 
 
 **If opponent whizzers far arm to prevent sweeps:**
-- Execute **[[Positions/Half Guard/Electric Chair/Attacker|Electric Chair]]** → [[Positions/Half Guard/Electric Chair]] (Probability: 50%)
+- Execute **[[Positions/Half Guard/Electric Chair|Electric Chair]]** → [[Positions/Half Guard/Electric Chair]] (Probability: 50%)
 - Execute **[[Transitions/Deep Half Entry/Attacker|Deep Half Entry]]** → [[Positions/Back Control]] (Probability: 45%)
 
 

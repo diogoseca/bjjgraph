@@ -173,6 +173,8 @@ Defending the omoplata sweep requires recognizing the attack early and understan
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Omoplata Sweep/Attacker|Omoplata Sweep as the attacker]] · **Both sides**: [[Transitions/Omoplata Sweep|Omoplata Sweep]]
+
 </section>
 
 

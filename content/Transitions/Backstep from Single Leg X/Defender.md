@@ -173,6 +173,8 @@ The defender in the Backstep from Single Leg X is the bottom player maintaining 
 
 **Opponent's Starting Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Top)
 
+**Other side**: [[Transitions/Backstep from Single Leg X/Attacker|Backstep from Single Leg X as the attacker]] · **Both sides**: [[Transitions/Backstep from Single Leg X|Backstep from Single Leg X]]
+
 </section>
 
 

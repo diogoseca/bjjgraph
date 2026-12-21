@@ -160,6 +160,8 @@ Defending Sasae Tsurikomi Ashi requires early recognition and proactive posture 
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Sasae Tsurikomi Ashi/Attacker|Sasae Tsurikomi Ashi as the attacker]] · **Both sides**: [[Transitions/Sasae Tsurikomi Ashi|Sasae Tsurikomi Ashi]]
+
 </section>
 
 

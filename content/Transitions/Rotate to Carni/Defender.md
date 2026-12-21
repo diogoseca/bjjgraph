@@ -209,6 +209,8 @@ An early escape removes the triceps and leg connections before the shoulder is f
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/New York]] (Bottom)
 
+**Other side**: [[Transitions/Rotate to Carni/Attacker|Rotate to Carni as the attacker]] · **Both sides**: [[Transitions/Rotate to Carni|Rotate to Carni]]
+
 </section>
 
 

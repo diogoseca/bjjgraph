@@ -154,6 +154,8 @@ Defending the roll through is fundamentally about base awareness and reactive sp
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Bottom)
 
+**Other side**: [[Transitions/Roll Through to Reversal/Attacker|Roll Through to Reversal as the attacker]] · **Both sides**: [[Transitions/Roll Through to Reversal|Roll Through to Reversal]]
+
 </section>
 
 

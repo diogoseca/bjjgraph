@@ -219,6 +219,8 @@ Success depends on reading the opponent's defensive commitment accurately. The a
 
 **From Position**: [[Positions/Armbar Control]] (Top)
 
+**Other side**: [[Transitions/Back Take from Armbar/Defender|Back Take from Armbar as the defender]] · **Both sides**: [[Transitions/Back Take from Armbar|Back Take from Armbar]]
+
 </section>
 
 

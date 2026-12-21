@@ -189,6 +189,8 @@ The Guillotine Counter Defender is the practitioner who has secured a guillotine
 
 **Opponent's Starting Position**: [[Positions/Guillotine Control]] (Top)
 
+**Other side**: [[Transitions/Guillotine Counter/Attacker|Guillotine Counter as the attacker]] · **Both sides**: [[Transitions/Guillotine Counter|Guillotine Counter]]
+
 </section>
 
 

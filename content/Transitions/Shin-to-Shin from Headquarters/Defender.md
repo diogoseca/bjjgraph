@@ -152,6 +152,8 @@ As the defender (top player in headquarters), you must prevent the bottom player
 
 **Opponent's Starting Position**: [[Positions/Headquarters Position]] (Bottom)
 
+**Other side**: [[Transitions/Shin-to-Shin from Headquarters/Attacker|Shin-to-Shin from Headquarters as the attacker]] · **Both sides**: [[Transitions/Shin-to-Shin from Headquarters|Shin-to-Shin from Headquarters]]
+
 </section>
 
 

@@ -192,6 +192,8 @@ Defending the Bow and Arrow Choke from Rodeo Ride demands early recognition of t
 **Opponent's Starting Position**: [[Positions/Rodeo Ride]] (Top)
 
 
+**Other side**: [[Submissions/Bow and Arrow Choke/from Rodeo Ride/Attacker|Bow and Arrow Choke from Rodeo Ride as the attacker]] · **Both sides**: [[Submissions/Bow and Arrow Choke/from Rodeo Ride|Bow and Arrow Choke from Rodeo Ride]]
+
 </section>
 
 

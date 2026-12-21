@@ -217,6 +217,8 @@ Executing the Worm Guard Sweep requires precise coordination of lapel tension, h
 
 **From Position**: [[Positions/Worm Guard]] (Bottom)
 
+**Other side**: [[Transitions/Worm Guard Sweep/Defender|Worm Guard Sweep as the defender]] · **Both sides**: [[Transitions/Worm Guard Sweep|Worm Guard Sweep]]
+
 </section>
 
 

@@ -212,6 +212,8 @@ Executing the Rear Naked Choke from Crucifix capitalizes on the most advantageou
 **From Position**: [[Positions/Crucifix]] (Top)
 
 
+**Other side**: [[Submissions/Rear Naked Choke/from Crucifix/Defender|Rear Naked Choke from Crucifix as the defender]] · **Both sides**: [[Submissions/Rear Naked Choke/from Crucifix|Rear Naked Choke from Crucifix]]
+
 </section>
 
 

@@ -190,6 +190,8 @@ Defending the Omoplata from Guard requires early recognition, immediate posture 
 **Opponent's Starting Position**: [[Positions/Overhook Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Omoplata/from Guard/Attacker|Omoplata from Guard as the attacker]] · **Both sides**: [[Submissions/Omoplata/from Guard|Omoplata from Guard]]
+
 </section>
 
 

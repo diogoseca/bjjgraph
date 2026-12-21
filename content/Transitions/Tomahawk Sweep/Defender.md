@@ -152,6 +152,8 @@ Defending the Tomahawk Sweep requires understanding the specific mechanics that 
 
 **Opponent's Starting Position**: [[Positions/X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Tomahawk Sweep/Attacker|Tomahawk Sweep as the attacker]] · **Both sides**: [[Transitions/Tomahawk Sweep|Tomahawk Sweep]]
+
 </section>
 
 

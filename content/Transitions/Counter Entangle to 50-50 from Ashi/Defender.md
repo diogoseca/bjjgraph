@@ -160,6 +160,8 @@ As the defender against the counter entangle, you are the person whose leg is co
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Counter Entangle to 50-50 from Ashi/Attacker|Counter Entangle to 50-50 from Ashi as the attacker]] · **Both sides**: [[Transitions/Counter Entangle to 50-50 from Ashi|Counter Entangle to 50-50 from Ashi]]
+
 </section>
 
 

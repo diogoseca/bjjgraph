@@ -187,6 +187,8 @@ Executing the Short Choke from Cross Body requires precise arm threading under t
 **From Position**: [[Positions/Cross Body Ride]] (Top)
 
 
+**Other side**: [[Submissions/Short Choke/from Cross Body/Defender|Short Choke from Cross Body as the defender]] · **Both sides**: [[Submissions/Short Choke/from Cross Body|Short Choke from Cross Body]]
+
 </section>
 
 

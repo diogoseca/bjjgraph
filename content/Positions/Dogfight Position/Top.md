@@ -170,6 +170,8 @@ From a strategic perspective, Dogfight is a neutral-to-slightly-advantageous pos
 
 The position is favored in modern no-gi grappling and has become a cornerstone of competitive half guard systems at the highest levels. Unlike traditional flat half guard positions, Dogfight rewards aggressive, forward-moving practitioners who can maintain their frames and capitalize on their opponent's balance disruptions. The position's dynamic nature means it rarely remains static for long—both players must be prepared to flow between attacks, defenses, and transitions while reading their opponent's weight distribution and grip commitments. Success in Dogfight requires constant activity, superior grip fighting skills, and the ability to chain multiple techniques together as positions shift rapidly.
 
+**Other side**: [[Positions/Dogfight Position/Bottom|Dogfight Position from the bottom]] · **Both sides**: [[Positions/Dogfight Position|Dogfight Position]]
+
 </section>
 
 

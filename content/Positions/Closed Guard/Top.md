@@ -192,6 +192,8 @@ Success in closed guard top requires understanding that this is fundamentally a 
 
 The closed guard top position exemplifies the strategic complexity of Brazilian Jiu-Jitsu, where being on top does not automatically confer advantage. Understanding the systematic approach to guard opening - establishing posture, controlling grips, creating space, and opening the guard before attempting passes - separates effective guard passers from those who become trapped in defensive cycles or caught in submissions. Your success depends on balancing defensive awareness with offensive progression, creating a complex positional dynamic that requires both technical skill and strategic understanding to navigate effectively toward dominant position.
 
+**Other side**: [[Positions/Closed Guard/Bottom|Closed Guard from the bottom]] · **Both sides**: [[Positions/Closed Guard|Closed Guard]]
+
 </section>
 
 

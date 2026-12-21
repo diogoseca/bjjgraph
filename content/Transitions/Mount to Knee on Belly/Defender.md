@@ -154,6 +154,8 @@ Defending the Mount to Knee on Belly transition requires recognizing the setup c
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
 
+**Other side**: [[Transitions/Mount to Knee on Belly/Attacker|Mount to Knee on Belly as the attacker]] · **Both sides**: [[Transitions/Mount to Knee on Belly|Mount to Knee on Belly]]
+
 </section>
 
 

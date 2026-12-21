@@ -192,6 +192,8 @@ The early escape targets the chin strap and supporting hand before they form a c
 **Opponent's Starting Position**: [[Positions/Hindulotine]] (Bottom)
 
 
+**Other side**: [[Submissions/Guillotine Choke/from Hindulotine/Attacker|Guillotine Choke from Hindulotine as the attacker]] · **Both sides**: [[Submissions/Guillotine Choke/from Hindulotine|Guillotine Choke from Hindulotine]]
+
 </section>
 
 

@@ -182,6 +182,8 @@ Defending the Kimura from Gift Wrap requires recognizing the submission threat w
 **Opponent's Starting Position**: [[Positions/Gift Wrap]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Gift Wrap/Attacker|Kimura from Gift Wrap as the attacker]] · **Both sides**: [[Submissions/Kimura/from Gift Wrap|Kimura from Gift Wrap]]
+
 </section>
 
 

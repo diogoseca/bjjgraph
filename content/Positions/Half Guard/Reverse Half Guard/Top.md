@@ -196,6 +196,8 @@ Reverse Half Guard Top occurs when the passer has successfully circled behind th
 
 The reverse half guard top position represents a critical moment in passing sequences where the top player has gained a positional advantage but must consolidate it quickly before the bottom player can recover their guard structure. This position commonly arises from backstep movements during traditional half guard passing, or when circling to avoid the lockdown. The key to success is recognizing this as a transitional window of opportunity rather than a static control position. Maintaining heavy hip and chest pressure while reading whether the opponent turns in or flattens away determines whether you finish with a back take or a clean pass to side control.
 
+**Other side**: [[Positions/Half Guard/Reverse Half Guard/Bottom|Reverse Half Guard from the bottom]] · **Both sides**: [[Positions/Half Guard/Reverse Half Guard|Reverse Half Guard]]
+
 </section>
 
 

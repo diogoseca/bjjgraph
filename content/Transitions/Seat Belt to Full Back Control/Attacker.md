@@ -207,6 +207,8 @@ As the attacker executing Seat Belt to Full Back Control, your objective is conv
 
 **From Position**: [[Positions/Back Control/Seat Belt Control Back]] (Top)
 
+**Other side**: [[Transitions/Seat Belt to Full Back Control/Defender|Seat Belt to Full Back Control as the defender]] · **Both sides**: [[Transitions/Seat Belt to Full Back Control|Seat Belt to Full Back Control]]
+
 </section>
 
 

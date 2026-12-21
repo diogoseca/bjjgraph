@@ -207,6 +207,8 @@ From the attacker's perspective, Mount to Modified Mount is a proactive choice t
 
 **From Position**: [[Positions/Mount]] (Top)
 
+**Other side**: [[Transitions/Mount to Modified Mount/Defender|Mount to Modified Mount as the defender]] · **Both sides**: [[Transitions/Mount to Modified Mount|Mount to Modified Mount]]
+
 </section>
 
 

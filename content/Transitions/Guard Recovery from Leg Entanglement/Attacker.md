@@ -207,6 +207,8 @@ Executing guard recovery from leg entanglement requires a systematic approach to
 
 **From Position**: [[Positions/Leg Entanglement]] (Bottom)
 
+**Other side**: [[Transitions/Guard Recovery from Leg Entanglement/Defender|Guard Recovery from Leg Entanglement as the defender]] · **Both sides**: [[Transitions/Guard Recovery from Leg Entanglement|Guard Recovery from Leg Entanglement]]
+
 </section>
 
 

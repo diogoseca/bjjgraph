@@ -183,6 +183,8 @@ The defensive framework operates on a hierarchy: first, prevent the initial stru
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard]] (Top)
 
+**Other side**: [[Transitions/Butterfly Smash/Attacker|Butterfly Smash as the attacker]] · **Both sides**: [[Transitions/Butterfly Smash|Butterfly Smash]]
+
 </section>
 
 

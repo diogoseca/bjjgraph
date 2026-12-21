@@ -154,6 +154,8 @@ As the top player in technical mount, your opponent's back turn is a defensive r
 
 **Opponent's Starting Position**: [[Positions/Mount/Technical Mount]] (Bottom)
 
+**Other side**: [[Transitions/Back Turn from Technical Mount/Attacker|Back Turn from Technical Mount as the attacker]] · **Both sides**: [[Transitions/Back Turn from Technical Mount|Back Turn from Technical Mount]]
+
 </section>
 
 

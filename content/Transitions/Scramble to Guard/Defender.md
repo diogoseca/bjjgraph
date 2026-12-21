@@ -156,6 +156,8 @@ The key to shutting down the Scramble to Guard lies in maintaining the two pilla
 
 **Opponent's Starting Position**: [[Positions/Twister Control]] (Bottom)
 
+**Other side**: [[Transitions/Scramble to Guard/Attacker|Scramble to Guard as the attacker]] · **Both sides**: [[Transitions/Scramble to Guard|Scramble to Guard]]
+
 </section>
 
 

@@ -144,6 +144,8 @@ The two reliable answers are to clear the trapped leg early - kicking or limp-le
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Outside Ashi to Leg Knot/Attacker|Outside Ashi to Leg Knot as the attacker]] · **Both sides**: [[Transitions/Outside Ashi to Leg Knot|Outside Ashi to Leg Knot]]
+
 </section>
 
 

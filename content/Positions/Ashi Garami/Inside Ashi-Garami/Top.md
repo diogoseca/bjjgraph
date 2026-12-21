@@ -188,6 +188,8 @@ Inside Ashi-Garami represents the standard position in modern leg lock systems, 
 
 The position excels in no-gi grappling where leg attacks are permitted, offering a systematic approach to leg attacks that can be developed from beginner to advanced levels. White and blue belts typically work straight ankle locks from this position, while advanced practitioners layer in heel hooks and transition to more complex entanglements. The position's effectiveness stems from the mechanical control it provides over one leg while leaving hands free for grips and adjustments.
 
+**Other side**: [[Positions/Ashi Garami/Inside Ashi-Garami/Bottom|Inside Ashi-Garami from the bottom]] · **Both sides**: [[Positions/Ashi Garami/Inside Ashi-Garami|Inside Ashi-Garami]]
+
 </section>
 
 
@@ -265,11 +267,11 @@ The position excels in no-gi grappling where leg attacks are permitted, offering
 
 **If opponent remains stationary with leg trapped and shows little defensive movement or awareness:**
 - Execute **[[Transitions/Straight Ankle Lock Entry/Attacker|Straight Ankle Lock Entry]]** → [[Positions/Straight Ankle Lock Control]] (Probability: 75%)
-- Execute **[[Submissions/Toe Hold/Attacker|Toe Hold]]** → [[Positions/Toe Hold Control]] (Probability: 65%)
+- Execute **[[Submissions/Toe Hold|Toe Hold]]** → [[Positions/Toe Hold Control]] (Probability: 65%)
 
 
 **If opponent turns knee inward to defend ankle lock and creates heel hook opportunity:**
-- Execute **[[Submissions/Heel Hook/Attacker|Heel Hook]]** → [[Positions/Ashi Garami/Saddle]] (Probability: 70%)
+- Execute **[[Submissions/Heel Hook|Heel Hook]]** → [[Positions/Ashi Garami/Saddle]] (Probability: 70%)
 - Execute **[[Transitions/Inside Ashi-Garami to Honey Hole/Attacker|Inside Ashi-Garami to Honey Hole]]** → [[Positions/Ashi Garami/Honey Hole]] (Probability: 60%)
 
 

@@ -178,6 +178,8 @@ description: "Master Omoplata Control Top in BJJ. Dominant shoulder lock control
 
 Omoplata Control Top represents a dominant shoulder lock position where the top practitioner has established deep control over the opponent's shoulder joint using their legs while maintaining superior positioning. This position occurs when you have successfully secured the omoplata configuration with your leg over the opponent's shoulder and arm trapped, creating immense pressure on the shoulder capsule and rotator cuff. The position offers exceptional control and high-percentage submission opportunities, though it requires precise technique and patience to maintain effectively. From the top position in omoplata control, you possess multiple pathways to finish the submission, transition to back control, or sweep to more dominant positions. The mechanics rely heavily on hip positioning, leg pressure distribution, and precise shoulder isolation. Unlike many other submission positions, omoplata control from top allows you to maintain the attack while simultaneously controlling posture and preventing escape, making it one of the most reliable shoulder lock positions in modern Brazilian Jiu-Jitsu. The position is particularly effective in both gi and no-gi contexts, though the gi provides additional grip options for control refinement. Understanding the biomechanical principles of shoulder rotation and the opponent's defensive instincts is crucial for maximizing effectiveness from this position. Modern competition data shows that practitioners who achieve omoplata control top finish the submission approximately 70% of the time at advanced levels, making it one of the highest-percentage attacks from guard positions.
 
+**Other side**: [[Positions/Omoplata Control/Bottom|Omoplata Control from the bottom]] · **Both sides**: [[Positions/Omoplata Control|Omoplata Control]]
+
 </section>
 
 
@@ -256,11 +258,11 @@ Omoplata Control Top represents a dominant shoulder lock position where the top 
 
 **If opponent attempts forward roll escape and posts their free hand on the mat:**
 - Execute **[[Transitions/Omoplata to Back/Attacker|Omoplata to Back]]** → [[Positions/Back Control]] (Probability: 75%)
-- Execute **[[Maintain Omoplata Control and Finish/Attacker|Maintain Omoplata Control and Finish]]** → [[game-over]] (Probability: 65%)
+- Execute **Maintain Omoplata Control and Finish** → [[game-over]] (Probability: 65%)
 
 
 **If opponent sits up and tries to stack or create upright posture:**
-- Execute **[[Hip Adjustment to Finish Omoplata/Attacker|Hip Adjustment to Finish Omoplata]]** → [[game-over]] (Probability: 70%)
+- Execute **Hip Adjustment to Finish Omoplata** → [[game-over]] (Probability: 70%)
 - Execute **[[Transitions/Omoplata Sweep/Attacker|Omoplata Sweep]]** → [[Positions/Mount]] (Probability: 68%)
 
 
@@ -271,7 +273,7 @@ Omoplata Control Top represents a dominant shoulder lock position where the top 
 
 **If opponent attempts to create distance and pull arm away:**
 - Execute **[[Transitions/Follow to Back Control/Attacker|Follow to Back Control]]** → [[Positions/Back Control]] (Probability: 65%)
-- Execute **[[Re-Guard/Attacker|Re-Guard]]** → [[Positions/Open Guard]] (Probability: 50%)
+- Execute **Re-Guard** → [[Positions/Open Guard]] (Probability: 50%)
 
 
 
@@ -377,7 +379,7 @@ Partner in omoplata control position attempts forward roll escape. Practice timi
 
 ## Related Positions and Techniques
 
-- **[[Omoplata Control Bottom]]** - Sibling variant - opposite perspective of same position
+- **Omoplata Control Bottom** - Sibling variant - opposite perspective of same position
 - **[[Submissions/Omoplata]]** - Primary submission finish from this position
 - **[[Submissions/Omoplata/from Guard]]** - Common entry submission technique
 - **[[Positions/Triangle Control]]** - Alternative shoulder attack position with similar control mechanics

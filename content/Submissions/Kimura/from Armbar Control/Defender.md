@@ -176,6 +176,8 @@ Defending the Kimura from Armbar Control requires rapid recognition of the grip 
 **Opponent's Starting Position**: [[Positions/Armbar Control]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Armbar Control/Attacker|Kimura from Armbar Control as the attacker]] · **Both sides**: [[Submissions/Kimura/from Armbar Control|Kimura from Armbar Control]]
+
 </section>
 
 

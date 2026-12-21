@@ -202,6 +202,8 @@ Attacking with the toe hold from Estima Lock requires precise timing of the grip
 **From Position**: [[Positions/Estima Lock Control]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from Estima Lock/Defender|Toe Hold from Estima Lock as the defender]] · **Both sides**: [[Submissions/Toe Hold/from Estima Lock|Toe Hold from Estima Lock]]
+
 </section>
 
 

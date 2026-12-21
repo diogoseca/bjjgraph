@@ -164,6 +164,8 @@ The most effective approach combines relentless forward pressure with strategic 
 
 **Opponent's Starting Position**: [[Positions/Leg Hook]] (Bottom)
 
+**Other side**: [[Transitions/Shin Shield Recovery/Attacker|Shin Shield Recovery as the attacker]] · **Both sides**: [[Transitions/Shin Shield Recovery|Shin Shield Recovery]]
+
 </section>
 
 

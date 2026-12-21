@@ -181,6 +181,8 @@ As the defender against the Toreando Pass from Seated Guard, your primary goal i
 
 **Opponent's Starting Position**: [[Positions/Seated Guard]] (Top)
 
+**Other side**: [[Transitions/Toreando Pass from Seated Guard/Attacker|Toreando Pass from Seated Guard as the attacker]] · **Both sides**: [[Transitions/Toreando Pass from Seated Guard|Toreando Pass from Seated Guard]]
+
 </section>
 
 

@@ -179,6 +179,8 @@ The most effective defense combines constant forward pressure with active hook m
 
 **Opponent's Starting Position**: [[Positions/Crab Ride]] (Bottom)
 
+**Other side**: [[Transitions/Sit Through Escape/Attacker|Sit Through Escape as the attacker]] · **Both sides**: [[Transitions/Sit Through Escape|Sit Through Escape]]
+
 </section>
 
 

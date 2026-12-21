@@ -160,6 +160,8 @@ As the defender, you are the Rubber Guard bottom player working to maintain your
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard]] (Top)
 
+**Other side**: [[Transitions/Rubber Guard Top Posture Escape/Attacker|Rubber Guard Top Posture Escape as the attacker]] · **Both sides**: [[Transitions/Rubber Guard Top Posture Escape|Rubber Guard Top Posture Escape]]
+
 </section>
 
 

@@ -205,6 +205,8 @@ This transition exemplifies the principle of using opponent reactions to your ad
 
 **From Position**: [[Positions/Jailbreak]] (Bottom)
 
+**Other side**: [[Transitions/Jailbreak to Back Take/Defender|Jailbreak to Back Take as the defender]] · **Both sides**: [[Transitions/Jailbreak to Back Take|Jailbreak to Back Take]]
+
 </section>
 
 

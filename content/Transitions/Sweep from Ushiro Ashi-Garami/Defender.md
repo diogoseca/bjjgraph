@@ -152,6 +152,8 @@ Defending the Sweep from Ushiro Ashi-Garami requires maintaining base integrity 
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Ushiro Ashi-Garami/Attacker|Sweep from Ushiro Ashi-Garami as the attacker]] · **Both sides**: [[Transitions/Sweep from Ushiro Ashi-Garami|Sweep from Ushiro Ashi-Garami]]
+
 </section>
 
 

@@ -181,6 +181,8 @@ Defending the side control to mount transition is one of the most critical defen
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
+**Other side**: [[Transitions/Side Control to Mount/Attacker|Side Control to Mount as the attacker]] · **Both sides**: [[Transitions/Side Control to Mount|Side Control to Mount]]
+
 </section>
 
 

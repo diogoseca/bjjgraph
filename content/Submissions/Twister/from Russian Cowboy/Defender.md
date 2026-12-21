@@ -196,6 +196,8 @@ Critically, the Twister is a submission where tapping early is not optional but 
 **Opponent's Starting Position**: [[Positions/Russian Cowboy]] (Top)
 
 
+**Other side**: [[Submissions/Twister/from Russian Cowboy/Attacker|Twister from Russian Cowboy as the attacker]] · **Both sides**: [[Submissions/Twister/from Russian Cowboy|Twister from Russian Cowboy]]
+
 </section>
 
 

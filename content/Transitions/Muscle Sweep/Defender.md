@@ -167,6 +167,8 @@ Defending the Muscle Sweep requires the top player inside closed guard to recogn
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Muscle Sweep/Attacker|Muscle Sweep as the attacker]] · **Both sides**: [[Transitions/Muscle Sweep|Muscle Sweep]]
+
 </section>
 
 

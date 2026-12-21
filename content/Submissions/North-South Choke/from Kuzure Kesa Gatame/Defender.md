@@ -192,6 +192,8 @@ Defending the North-South Choke from Kuzure Kesa Gatame demands early recognitio
 **Opponent's Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/North-South Choke/from Kuzure Kesa Gatame/Attacker|North-South Choke from Kuzure Kesa Gatame as the attacker]] · **Both sides**: [[Submissions/North-South Choke/from Kuzure Kesa Gatame|North-South Choke from Kuzure Kesa Gatame]]
+
 </section>
 
 

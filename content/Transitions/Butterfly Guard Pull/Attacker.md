@@ -207,6 +207,8 @@ As the attacker executing the Butterfly Guard Pull, your objective is to transit
 
 **From Position**: [[Positions/Standing Position]] (Bottom)
 
+**Other side**: [[Transitions/Butterfly Guard Pull/Defender|Butterfly Guard Pull as the defender]] · **Both sides**: [[Transitions/Butterfly Guard Pull|Butterfly Guard Pull]]
+
 </section>
 
 

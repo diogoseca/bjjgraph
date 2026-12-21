@@ -164,6 +164,8 @@ Successful defense requires early recognition of the counter attempt, ideally be
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Reverse Heel Hook Counter/Attacker|Reverse Heel Hook Counter as the attacker]] · **Both sides**: [[Transitions/Reverse Heel Hook Counter|Reverse Heel Hook Counter]]
+
 </section>
 
 

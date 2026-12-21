@@ -185,6 +185,8 @@ As the top player defending against the Z-Guard to Half Guard transition, your p
 
 **Opponent's Starting Position**: [[Positions/Z-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Z-Guard to Half Guard/Attacker|Z-Guard to Half Guard as the attacker]] · **Both sides**: [[Transitions/Z-Guard to Half Guard|Z-Guard to Half Guard]]
+
 </section>
 
 

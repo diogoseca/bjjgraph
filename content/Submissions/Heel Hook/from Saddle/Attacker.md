@@ -238,6 +238,8 @@ Executing the heel hook from saddle demands a systematic approach that prioritiz
 **From Position**: [[Positions/Ashi Garami/Saddle]] (Top)
 
 
+**Other side**: [[Submissions/Heel Hook/from Saddle/Defender|Heel Hook from Saddle as the defender]] · **Both sides**: [[Submissions/Heel Hook/from Saddle|Heel Hook from Saddle]]
+
 </section>
 
 

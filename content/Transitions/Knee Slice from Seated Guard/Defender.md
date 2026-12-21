@@ -183,6 +183,8 @@ Defending the knee slice from seated guard requires early recognition and proact
 
 **Opponent's Starting Position**: [[Positions/Seated Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Slice from Seated Guard/Attacker|Knee Slice from Seated Guard as the attacker]] · **Both sides**: [[Transitions/Knee Slice from Seated Guard|Knee Slice from Seated Guard]]
+
 </section>
 
 

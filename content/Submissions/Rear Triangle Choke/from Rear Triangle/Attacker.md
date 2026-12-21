@@ -228,6 +228,8 @@ Attacking with the rear triangle choke from the rear triangle position centers o
 **From Position**: [[Positions/Triangle Control/Rear Triangle]] (Top)
 
 
+**Other side**: [[Submissions/Rear Triangle Choke/from Rear Triangle/Defender|Rear Triangle Choke from Rear Triangle as the defender]] · **Both sides**: [[Submissions/Rear Triangle Choke/from Rear Triangle|Rear Triangle Choke from Rear Triangle]]
+
 </section>
 
 

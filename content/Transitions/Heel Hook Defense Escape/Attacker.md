@@ -213,6 +213,8 @@ As the person executing the Heel Hook Defense Escape, you are caught in the Hone
 
 **From Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Heel Hook Defense Escape/Defender|Heel Hook Defense Escape as the defender]] · **Both sides**: [[Transitions/Heel Hook Defense Escape|Heel Hook Defense Escape]]
+
 </section>
 
 

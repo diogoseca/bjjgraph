@@ -160,6 +160,8 @@ Defending against the Trap and Roll from S Mount requires the top player to main
 
 **Opponent's Starting Position**: [[Positions/Mount/S Mount]] (Bottom)
 
+**Other side**: [[Transitions/Trap and Roll from S Mount/Attacker|Trap and Roll from S Mount as the attacker]] · **Both sides**: [[Transitions/Trap and Roll from S Mount|Trap and Roll from S Mount]]
+
 </section>
 
 

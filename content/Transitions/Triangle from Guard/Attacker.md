@@ -221,6 +221,8 @@ Strategically, the Triangle from Guard serves as the cornerstone threat that mak
 
 **From Position**: [[Positions/Rubber Guard/Mission Control]] (Bottom)
 
+**Other side**: [[Transitions/Triangle from Guard/Defender|Triangle from Guard as the defender]] · **Both sides**: [[Transitions/Triangle from Guard|Triangle from Guard]]
+
 </section>
 
 

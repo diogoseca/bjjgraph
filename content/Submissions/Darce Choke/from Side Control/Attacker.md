@@ -224,6 +224,8 @@ Contain the opponent's head and arm before committing to the finish. The choking
 **From Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Darce Choke/from Side Control/Defender|Darce Choke from Side Control as the defender]] · **Both sides**: [[Submissions/Darce Choke/from Side Control|Darce Choke from Side Control]]
+
 </section>
 
 

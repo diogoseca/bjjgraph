@@ -180,6 +180,8 @@ Successful defense requires understanding that the monoplata becomes exponential
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
 
 
+**Other side**: [[Submissions/Monoplata/from Mount/Attacker|Monoplata from Mount as the attacker]] · **Both sides**: [[Submissions/Monoplata/from Mount|Monoplata from Mount]]
+
 </section>
 
 

@@ -184,6 +184,8 @@ The most effective gogoplata defense operates on a timeline: early recognition w
 **Opponent's Starting Position**: [[Positions/Gogoplata Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Gogoplata/from Gogoplata Control/Attacker|Gogoplata from Gogoplata Control as the attacker]] · **Both sides**: [[Submissions/Gogoplata/from Gogoplata Control|Gogoplata from Gogoplata Control]]
+
 </section>
 
 

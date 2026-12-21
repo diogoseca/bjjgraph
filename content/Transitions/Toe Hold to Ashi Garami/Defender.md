@@ -160,6 +160,8 @@ The defender in the Toe Hold to Ashi Garami transition occupies a critical windo
 
 **Opponent's Starting Position**: [[Positions/Toe Hold Control]] (Top)
 
+**Other side**: [[Transitions/Toe Hold to Ashi Garami/Attacker|Toe Hold to Ashi Garami as the attacker]] · **Both sides**: [[Transitions/Toe Hold to Ashi Garami|Toe Hold to Ashi Garami]]
+
 </section>
 
 

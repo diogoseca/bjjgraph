@@ -147,6 +147,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 **Opponent's Starting Position**: [[Positions/Dead Orchard Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Armbar/from Dead Orchard Control/Attacker|Armbar from Dead Orchard Control as the attacker]] · **Both sides**: [[Submissions/Armbar/from Dead Orchard Control|Armbar from Dead Orchard Control]]
+
 </section>
 
 

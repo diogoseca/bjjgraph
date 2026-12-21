@@ -218,6 +218,8 @@ Attacking with the toe hold from kneebar control exploits a fundamental defensiv
 **From Position**: [[Positions/Kneebar Control]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from Kneebar Control/Defender|Toe Hold from Kneebar Control as the defender]] · **Both sides**: [[Submissions/Toe Hold/from Kneebar Control|Toe Hold from Kneebar Control]]
+
 </section>
 
 

@@ -199,6 +199,8 @@ Defending the double leg setup requires recognizing pre-attack indicators and re
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Double Leg Setup/Attacker|Double Leg Setup as the attacker]] · **Both sides**: [[Transitions/Double Leg Setup|Double Leg Setup]]
+
 </section>
 
 

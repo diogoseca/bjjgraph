@@ -182,6 +182,8 @@ The attacker must coordinate hip movement with lapel manipulation while maintain
 
 **From Position**: [[Positions/Ringworm Guard]] (Bottom)
 
+**Other side**: [[Transitions/Ringworm Guard to Worm Guard/Defender|Ringworm Guard to Worm Guard as the defender]] · **Both sides**: [[Transitions/Ringworm Guard to Worm Guard|Ringworm Guard to Worm Guard]]
+
 </section>
 
 

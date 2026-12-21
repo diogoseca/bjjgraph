@@ -207,6 +207,8 @@ Executing the Mounted Triangle Squeeze requires coordinated action across three 
 
 **From Position**: [[Positions/Mount/Mounted Triangle]] (Top)
 
+**Other side**: [[Transitions/Mounted Triangle Squeeze/Defender|Mounted Triangle Squeeze as the defender]] · **Both sides**: [[Transitions/Mounted Triangle Squeeze|Mounted Triangle Squeeze]]
+
 </section>
 
 

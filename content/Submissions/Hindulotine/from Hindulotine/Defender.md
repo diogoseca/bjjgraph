@@ -212,6 +212,8 @@ Protect the neck while denying the finishing hand: keep the head aligned and an 
 **Opponent's Starting Position**: [[Positions/Hindulotine]] (Bottom)
 
 
+**Other side**: [[Submissions/Hindulotine/from Hindulotine/Attacker|Hindulotine from Hindulotine as the attacker]] · **Both sides**: [[Submissions/Hindulotine/from Hindulotine|Hindulotine from Hindulotine]]
+
 </section>
 
 

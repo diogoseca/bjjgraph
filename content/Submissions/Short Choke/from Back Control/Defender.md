@@ -186,6 +186,8 @@ Defending the Short Choke from Back Control demands early recognition and immedi
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
 
 
+**Other side**: [[Submissions/Short Choke/from Back Control/Attacker|Short Choke from Back Control as the attacker]] · **Both sides**: [[Submissions/Short Choke/from Back Control|Short Choke from Back Control]]
+
 </section>
 
 

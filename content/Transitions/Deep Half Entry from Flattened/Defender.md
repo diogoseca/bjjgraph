@@ -181,6 +181,8 @@ As the defender against the Deep Half Entry, you are the top player in flattened
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Flattened Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Deep Half Entry from Flattened/Attacker|Deep Half Entry from Flattened as the attacker]] · **Both sides**: [[Transitions/Deep Half Entry from Flattened|Deep Half Entry from Flattened]]
+
 </section>
 
 

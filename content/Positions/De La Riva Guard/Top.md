@@ -194,6 +194,8 @@ The fundamental strategic tension for the top player is that DLR operates most e
 
 The most effective DLR passers develop a systematic approach that addresses each control element in sequence: first strip or neutralize the ankle grip, then address the DLR hook through positioning or backstep, and finally execute the guard pass before the bottom player can re-establish their control structure. This methodical dismantling of the guard's components is far more reliable than attempting to pass directly through an established DLR framework, which plays into the guard player's strengths and exposes the passer to sweeps and back takes.
 
+**Other side**: [[Positions/De La Riva Guard/Bottom|De La Riva Guard from the bottom]] · **Both sides**: [[Positions/De La Riva Guard|De La Riva Guard]]
+
 </section>
 
 

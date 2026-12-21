@@ -186,6 +186,8 @@ As the attacker executing the snap down from dogfight, your objective is to conv
 
 **From Position**: [[Positions/Dogfight Position]] (Top)
 
+**Other side**: [[Transitions/Snap Down from Dogfight/Defender|Snap Down from Dogfight as the defender]] · **Both sides**: [[Transitions/Snap Down from Dogfight|Snap Down from Dogfight]]
+
 </section>
 
 

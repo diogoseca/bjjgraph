@@ -222,6 +222,8 @@ As the attacker you are on the bottom, often already flattened, and your goal is
 **From Position**: [[Positions/Half Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Buggy Choke/Defender|Buggy Choke as the defender]] · **Both sides**: [[Submissions/Buggy Choke|Buggy Choke]]
+
 </section>
 
 

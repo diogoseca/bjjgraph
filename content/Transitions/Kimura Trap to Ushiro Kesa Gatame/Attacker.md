@@ -186,6 +186,8 @@ Executing the Transition to Reverse Scarf Hold from Kimura Trap Top requires pre
 
 **From Position**: [[Positions/Kimura Trap]] (Top)
 
+**Other side**: [[Transitions/Kimura Trap to Ushiro Kesa Gatame/Defender|Kimura Trap to Ushiro Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Kimura Trap to Ushiro Kesa Gatame|Kimura Trap to Ushiro Kesa Gatame]]
+
 </section>
 
 

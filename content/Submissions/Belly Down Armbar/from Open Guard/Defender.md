@@ -178,6 +178,8 @@ Defending the belly down armbar finish from open guard requires recognizing the 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from Open Guard/Attacker|Belly Down Armbar from Open Guard as the attacker]] · **Both sides**: [[Submissions/Belly Down Armbar/from Open Guard|Belly Down Armbar from Open Guard]]
+
 </section>
 
 

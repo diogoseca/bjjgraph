@@ -154,6 +154,8 @@ Defending against posture recovery from Mission Control requires the bottom play
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Mission Control]] (Top)
 
+**Other side**: [[Transitions/Posture Recovery from Mission Control/Attacker|Posture Recovery from Mission Control as the attacker]] · **Both sides**: [[Transitions/Posture Recovery from Mission Control|Posture Recovery from Mission Control]]
+
 </section>
 
 

@@ -207,6 +207,8 @@ Executing the reguard from half butterfly requires coordinating hip movement, fr
 
 **From Position**: [[Positions/Butterfly Guard/Half Butterfly]] (Bottom)
 
+**Other side**: [[Transitions/Reguard from Half Butterfly/Defender|Reguard from Half Butterfly as the defender]] · **Both sides**: [[Transitions/Reguard from Half Butterfly|Reguard from Half Butterfly]]
+
 </section>
 
 

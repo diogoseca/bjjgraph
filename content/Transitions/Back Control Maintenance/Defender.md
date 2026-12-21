@@ -195,6 +195,8 @@ Energy management defines successful defense against back control maintenance. T
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
 
+**Other side**: [[Transitions/Back Control Maintenance/Attacker|Back Control Maintenance as the attacker]] · **Both sides**: [[Transitions/Back Control Maintenance|Back Control Maintenance]]
+
 </section>
 
 

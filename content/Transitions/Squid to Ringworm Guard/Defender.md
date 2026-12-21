@@ -160,6 +160,8 @@ Defending the Squid to Ringworm Guard transition requires the top player to reco
 
 **Opponent's Starting Position**: [[Positions/Squid Guard]] (Bottom)
 
+**Other side**: [[Transitions/Squid to Ringworm Guard/Attacker|Squid to Ringworm Guard as the attacker]] · **Both sides**: [[Transitions/Squid to Ringworm Guard|Squid to Ringworm Guard]]
+
 </section>
 
 

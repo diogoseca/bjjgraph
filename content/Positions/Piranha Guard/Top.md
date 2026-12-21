@@ -165,6 +165,8 @@ Piranha Guard Top represents the passing position against the Piranha Guard, a l
 
 The Piranha Guard Top position requires excellent grip fighting skills, strong base maintenance, and an understanding of how to neutralize lapel-based guards methodically. The top player must simultaneously defend against sweeps, maintain proper posture to avoid chokes, and systematically work to pass the guard through strategic grip breaking and movement. Success in this position comes from controlling the pace, breaking down the lapel grips methodically starting with the most dangerous configurations, and choosing the right moment to initiate passing sequences. This position is particularly common in gi competition at advanced levels where lapel guards have become increasingly prevalent in modern Brazilian Jiu-Jitsu competition and training environments.
 
+**Other side**: [[Positions/Piranha Guard/Bottom|Piranha Guard from the bottom]] · **Both sides**: [[Positions/Piranha Guard|Piranha Guard]]
+
 </section>
 
 
@@ -223,7 +225,7 @@ The Piranha Guard Top position requires excellent grip fighting skills, strong b
 <p class="section-subtitle">What should you do from Piranha Guard (Top)?</p>
 
 **If bottom player has lapel wrapped around your neck or back creating immediate choke threat:**
-- Execute **[[Immediate Lapel Strip/Attacker|Immediate Lapel Strip]]** → [[Positions/Combat Base]] (Probability: 85%)
+- Execute **Immediate Lapel Strip** → [[Positions/Combat Base]] (Probability: 85%)
 - Execute **[[Transitions/Posture Recovery/Attacker|Posture Recovery]]** → [[Positions/Standing Guard]] (Probability: 75%)
 
 
@@ -233,7 +235,7 @@ The Piranha Guard Top position requires excellent grip fighting skills, strong b
 
 
 **If bottom player is actively off-balancing with lapel grips and hook placement:**
-- Execute **[[Base Widening/Attacker|Base Widening]]** → [[Positions/Combat Base]] (Probability: 75%)
+- Execute **Base Widening** → [[Positions/Combat Base]] (Probability: 75%)
 - Execute **[[Transitions/Pressure Pass/Attacker|Pressure Pass]]** → [[Positions/Half Guard]] (Probability: 50%)
 
 
@@ -243,7 +245,7 @@ The Piranha Guard Top position requires excellent grip fighting skills, strong b
 
 
 **If bottom player attempts to invert or berimbolo with lapel control:**
-- Execute **[[Backstep to Leg Drag/Attacker|Backstep to Leg Drag]]** → [[Positions/Side Control]] (Probability: 65%)
+- Execute **Backstep to Leg Drag** → [[Positions/Side Control]] (Probability: 65%)
 - Execute **[[Transitions/Stack Pass/Attacker|Stack Pass]]** → [[Positions/Side Control]] (Probability: 55%)
 
 

@@ -207,6 +207,8 @@ The Spider Guard to Omoplata attack requires precise coordination between grip c
 
 **From Position**: [[Positions/Spider Guard]] (Bottom)
 
+**Other side**: [[Transitions/Spider Guard to Omoplata/Defender|Spider Guard to Omoplata as the defender]] · **Both sides**: [[Transitions/Spider Guard to Omoplata|Spider Guard to Omoplata]]
+
 </section>
 
 

@@ -213,6 +213,8 @@ Executing the Honey Hole to Saddle transition requires recognizing the gap betwe
 
 **From Position**: [[Positions/Ashi Garami/Honey Hole]] (Top)
 
+**Other side**: [[Transitions/Honey Hole to Saddle/Defender|Honey Hole to Saddle as the defender]] · **Both sides**: [[Transitions/Honey Hole to Saddle|Honey Hole to Saddle]]
+
 </section>
 
 

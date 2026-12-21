@@ -202,6 +202,8 @@ Defending the armbar from back control is one of the most challenging defensive 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
 
 
+**Other side**: [[Submissions/Armbar/from Back/Attacker|Armbar from Back as the attacker]] · **Both sides**: [[Submissions/Armbar/from Back|Armbar from Back]]
+
 </section>
 
 

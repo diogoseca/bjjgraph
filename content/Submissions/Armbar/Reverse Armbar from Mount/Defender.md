@@ -155,6 +155,8 @@ Defending the Reverse Armbar requires a fundamentally different approach than de
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
 
 
+**Other side**: [[Submissions/Armbar/Reverse Armbar from Mount/Attacker|Reverse Armbar from Mount as the attacker]] · **Both sides**: [[Submissions/Armbar/Reverse Armbar from Mount|Reverse Armbar from Mount]]
+
 </section>
 
 

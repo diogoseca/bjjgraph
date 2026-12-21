@@ -207,6 +207,8 @@ Frame across the passer's shoulder line to turn the head away while keeping the 
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Half Guard to Leg Weave/Attacker|Half Guard to Leg Weave as the attacker]] · **Both sides**: [[Transitions/Half Guard to Leg Weave|Half Guard to Leg Weave]]
+
 </section>
 
 

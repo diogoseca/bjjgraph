@@ -195,6 +195,8 @@ Defending the Old School Sweep requires immediate recognition of the sweep threa
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Old School]] (Bottom)
 
+**Other side**: [[Transitions/Old School Sweep/Attacker|Old School Sweep as the attacker]] · **Both sides**: [[Transitions/Old School Sweep|Old School Sweep]]
+
 </section>
 
 

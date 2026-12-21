@@ -219,6 +219,8 @@ The safe passing checkpoint is a free shoulder and inside arm position, with hip
 
 **From Position**: [[Positions/Rubber Guard/Chill Dog]] (Top)
 
+**Other side**: [[Transitions/Stack from Chill Dog/Defender|Stack from Chill Dog as the defender]] · **Both sides**: [[Transitions/Stack from Chill Dog|Stack from Chill Dog]]
+
 </section>
 
 

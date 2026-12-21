@@ -152,6 +152,8 @@ As the bottom player in worm guard defending against the backstep, your primary 
 
 **Opponent's Starting Position**: [[Positions/Worm Guard]] (Top)
 
+**Other side**: [[Transitions/Backstep from Worm Guard/Attacker|Backstep from Worm Guard as the attacker]] · **Both sides**: [[Transitions/Backstep from Worm Guard|Backstep from Worm Guard]]
+
 </section>
 
 

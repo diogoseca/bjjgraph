@@ -181,6 +181,8 @@ As the defender against the Saddle Entry from Outside Ashi, you are the practiti
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Saddle Entry from Outside Ashi/Attacker|Saddle Entry from Outside Ashi as the attacker]] · **Both sides**: [[Transitions/Saddle Entry from Outside Ashi|Saddle Entry from Outside Ashi]]
+
 </section>
 
 

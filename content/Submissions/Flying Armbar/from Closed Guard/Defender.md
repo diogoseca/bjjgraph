@@ -194,6 +194,8 @@ If the attacker does initiate the jump, your response depends on timing. During 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Flying Armbar/from Closed Guard/Attacker|Flying Armbar from Closed Guard as the attacker]] · **Both sides**: [[Submissions/Flying Armbar/from Closed Guard|Flying Armbar from Closed Guard]]
+
 </section>
 
 

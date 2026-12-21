@@ -222,6 +222,8 @@ The Kneebar from Half Guard represents a powerful offensive submission option th
 **From Position**: [[Positions/Half Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Kneebar/from Half Guard/Defender|Kneebar from Half Guard as the defender]] · **Both sides**: [[Submissions/Kneebar/from Half Guard|Kneebar from Half Guard]]
+
 </section>
 
 

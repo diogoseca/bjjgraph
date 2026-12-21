@@ -184,6 +184,8 @@ Timing is critical for this transition. Executing too early abandons a potential
 
 **From Position**: [[Positions/Estima Lock Control]] (Top)
 
+**Other side**: [[Transitions/Estima Lock to Saddle/Defender|Estima Lock to Saddle as the defender]] · **Both sides**: [[Transitions/Estima Lock to Saddle|Estima Lock to Saddle]]
+
 </section>
 
 

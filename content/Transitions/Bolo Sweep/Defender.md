@@ -183,6 +183,8 @@ Effective Bolo defense transforms the attacker's commitment into your passing op
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard]] (Bottom)
 
+**Other side**: [[Transitions/Bolo Sweep/Attacker|Bolo Sweep as the attacker]] · **Both sides**: [[Transitions/Bolo Sweep|Bolo Sweep]]
+
 </section>
 
 

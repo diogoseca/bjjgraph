@@ -232,6 +232,8 @@ The Brabo Choke is a powerful blood choke from the front headlock position, clos
 **From Position**: [[Positions/Front Headlock]] (Top)
 
 
+**Other side**: [[Submissions/Brabo Choke/from Front Headlock/Defender|Brabo Choke from Front Headlock as the defender]] · **Both sides**: [[Submissions/Brabo Choke/from Front Headlock|Brabo Choke from Front Headlock]]
+
 </section>
 
 

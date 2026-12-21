@@ -208,6 +208,8 @@ Finishing the Estima Lock from an already-established control position provides 
 **From Position**: [[Positions/Estima Lock Control]] (Top)
 
 
+**Other side**: [[Submissions/Estima Lock/from Estima Lock Control/Defender|Estima Lock from Estima Lock Control as the defender]] · **Both sides**: [[Submissions/Estima Lock/from Estima Lock Control|Estima Lock from Estima Lock Control]]
+
 </section>
 
 

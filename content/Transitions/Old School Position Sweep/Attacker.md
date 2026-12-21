@@ -213,6 +213,8 @@ As the attacker executing the Old School Position Sweep, your objective is to co
 
 **From Position**: [[Positions/Half Guard/Old School]] (Bottom)
 
+**Other side**: [[Transitions/Old School Position Sweep/Defender|Old School Position Sweep as the defender]] · **Both sides**: [[Transitions/Old School Position Sweep|Old School Position Sweep]]
+
 </section>
 
 

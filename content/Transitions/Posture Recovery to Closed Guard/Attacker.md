@@ -219,6 +219,8 @@ Free the shoulder and any overhook around the upper arm before attempting to str
 
 **From Position**: [[Positions/Rubber Guard/Crackhead Control]] (Top)
 
+**Other side**: [[Transitions/Posture Recovery to Closed Guard/Defender|Posture Recovery to Closed Guard as the defender]] · **Both sides**: [[Transitions/Posture Recovery to Closed Guard|Posture Recovery to Closed Guard]]
+
 </section>
 
 

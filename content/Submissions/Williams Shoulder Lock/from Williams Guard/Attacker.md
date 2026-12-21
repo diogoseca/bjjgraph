@@ -208,6 +208,8 @@ The Williams Shoulder Lock from Williams Guard attacks the glenohumeral joint th
 **From Position**: [[Positions/Williams Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Williams Shoulder Lock/from Williams Guard/Defender|Williams Shoulder Lock from Williams Guard as the defender]] · **Both sides**: [[Submissions/Williams Shoulder Lock/from Williams Guard|Williams Shoulder Lock from Williams Guard]]
+
 </section>
 
 

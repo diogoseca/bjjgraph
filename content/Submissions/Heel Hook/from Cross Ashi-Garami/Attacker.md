@@ -228,6 +228,8 @@ Attacking the heel hook from Cross Ashi-Garami requires precise control of the o
 **From Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Top)
 
 
+**Other side**: [[Submissions/Heel Hook/from Cross Ashi-Garami/Defender|Heel Hook from Cross Ashi-Garami as the defender]] · **Both sides**: [[Submissions/Heel Hook/from Cross Ashi-Garami|Heel Hook from Cross Ashi-Garami]]
+
 </section>
 
 

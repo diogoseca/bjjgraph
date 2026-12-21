@@ -205,6 +205,8 @@ From a systems perspective, squid guard serves as both an offensive platform and
 
 **From Position**: [[Positions/Lapel Guard]] (Bottom)
 
+**Other side**: [[Transitions/Squid Guard Entry/Defender|Squid Guard Entry as the defender]] · **Both sides**: [[Transitions/Squid Guard Entry|Squid Guard Entry]]
+
 </section>
 
 

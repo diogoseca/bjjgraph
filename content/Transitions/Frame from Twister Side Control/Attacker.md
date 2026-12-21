@@ -186,6 +186,8 @@ The attacker in this context is the bottom player initiating the frame escape fr
 
 **From Position**: [[Positions/Twister Control/Twister Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Frame from Twister Side Control/Defender|Frame from Twister Side Control as the defender]] · **Both sides**: [[Transitions/Frame from Twister Side Control|Frame from Twister Side Control]]
+
 </section>
 
 

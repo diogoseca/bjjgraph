@@ -207,6 +207,8 @@ The Knee Slice from Z-Guard Attacker perspective focuses on systematically disma
 
 **From Position**: [[Positions/Z-Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Slice from Z-Guard/Defender|Knee Slice from Z-Guard as the defender]] · **Both sides**: [[Transitions/Knee Slice from Z-Guard|Knee Slice from Z-Guard]]
+
 </section>
 
 

@@ -160,6 +160,8 @@ As the defender caught in the rear triangle when the attacker begins transitioni
 
 **Opponent's Starting Position**: [[Positions/Triangle Control/Rear Triangle]] (Top)
 
+**Other side**: [[Transitions/Rear Triangle to Armbar/Attacker|Rear Triangle to Armbar as the attacker]] · **Both sides**: [[Transitions/Rear Triangle to Armbar|Rear Triangle to Armbar]]
+
 </section>
 
 

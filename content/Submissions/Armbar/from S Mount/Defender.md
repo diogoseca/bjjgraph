@@ -212,6 +212,8 @@ The critical defensive principle is that a bent arm cannot be armbarred. As long
 **Opponent's Starting Position**: [[Positions/Mount/S Mount]] (Top)
 
 
+**Other side**: [[Submissions/Armbar/from S Mount/Attacker|Armbar from S Mount as the attacker]] · **Both sides**: [[Submissions/Armbar/from S Mount|Armbar from S Mount]]
+
 </section>
 
 

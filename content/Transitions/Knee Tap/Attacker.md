@@ -211,6 +211,8 @@ The Knee Tap is a fundamental wrestling-based takedown that exploits opponent's 
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Knee Tap/Defender|Knee Tap as the defender]] · **Both sides**: [[Transitions/Knee Tap|Knee Tap]]
+
 </section>
 
 

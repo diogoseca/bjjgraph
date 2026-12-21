@@ -207,6 +207,8 @@ Executing the level change takedown requires coordinating multiple technical ele
 
 **From Position**: [[Positions/Standing Position]] (Bottom)
 
+**Other side**: [[Transitions/Level Change Takedown/Defender|Level Change Takedown as the defender]] · **Both sides**: [[Transitions/Level Change Takedown|Level Change Takedown]]
+
 </section>
 
 

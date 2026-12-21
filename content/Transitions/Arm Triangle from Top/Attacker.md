@@ -211,6 +211,8 @@ The arm triangle from top integrates seamlessly with side control attacks. If th
 
 **From Position**: [[Positions/Side Control]] (Top)
 
+**Other side**: [[Transitions/Arm Triangle from Top/Defender|Arm Triangle from Top as the defender]] · **Both sides**: [[Transitions/Arm Triangle from Top|Arm Triangle from Top]]
+
 </section>
 
 

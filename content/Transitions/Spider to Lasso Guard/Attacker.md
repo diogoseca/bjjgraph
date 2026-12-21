@@ -207,6 +207,8 @@ From Spider Guard Bottom, the transition to Lasso Guard represents a strategic u
 
 **From Position**: [[Positions/Spider Guard]] (Bottom)
 
+**Other side**: [[Transitions/Spider to Lasso Guard/Defender|Spider to Lasso Guard as the defender]] · **Both sides**: [[Transitions/Spider to Lasso Guard|Spider to Lasso Guard]]
+
 </section>
 
 

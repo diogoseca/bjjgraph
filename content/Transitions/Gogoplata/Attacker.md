@@ -217,6 +217,8 @@ Competition footage shows the Gogoplata succeeding primarily when opponents are 
 
 **From Position**: [[Positions/Rubber Guard/Mission Control]] (Bottom)
 
+**Other side**: [[Transitions/Gogoplata/Defender|Gogoplata as the defender]] · **Both sides**: [[Transitions/Gogoplata|Gogoplata]]
+
 </section>
 
 

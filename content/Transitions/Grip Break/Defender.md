@@ -183,6 +183,8 @@ Effective grip retention is not simply squeezing harder. It requires understandi
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Grip Break/Attacker|Grip Break as the attacker]] · **Both sides**: [[Transitions/Grip Break|Grip Break]]
+
 </section>
 
 

@@ -198,6 +198,8 @@ Developed as a counter to modern passing systems and standing guards, Reverse X-
 
 The position requires high technical proficiency, hip mobility, and timing to execute effectively. Success depends on maintaining constant pressure with the hooks while using grip control to manipulate the opponent's upper body. Practitioners must understand the relationship between hook placement, angle creation, and sweep mechanics to maximize effectiveness. Reverse X-Guard Bottom serves as a hub position within modern guard systems, offering pathways to multiple advanced positions and submissions.
 
+**Other side**: [[Positions/X-Guard/Reverse X-Guard/Top|Reverse X-Guard from the top]] · **Both sides**: [[Positions/X-Guard/Reverse X-Guard|Reverse X-Guard]]
+
 </section>
 
 
@@ -287,18 +289,18 @@ The position requires high technical proficiency, hip mobility, and timing to ex
 
 
 **If opponent drops weight and attempts to smash through hooks:**
-- Execute **[[Transition to Deep Half Guard/Attacker|Transition to Deep Half Guard]]** → [[Positions/Half Guard/Deep Half Guard]] (Probability: 60%)
-- Execute **[[Inversion to Back/Attacker|Inversion to Back]]** → [[Positions/Back Control]] (Probability: 55%)
+- Execute **Transition to Deep Half Guard** → [[Positions/Half Guard/Deep Half Guard]] (Probability: 60%)
+- Execute **Inversion to Back** → [[Positions/Back Control]] (Probability: 55%)
 
 
 **If opponent steps back or attempts to disengage controlled leg:**
-- Execute **[[Follow to Single Leg X/Attacker|Follow to Single Leg X]]** → [[Positions/X-Guard/Single Leg X-Guard]] (Probability: 70%)
-- Execute **[[Entry to Ashi Garami/Attacker|Entry to Ashi Garami]]** → [[Positions/Ashi Garami]] (Probability: 65%)
+- Execute **Follow to Single Leg X** → [[Positions/X-Guard/Single Leg X-Guard]] (Probability: 70%)
+- Execute **Entry to Ashi Garami** → [[Positions/Ashi Garami]] (Probability: 65%)
 
 
 **If opponent backsteps or attempts to pass around controlled leg:**
-- Execute **[[Inversion to Back Take/Attacker|Inversion to Back Take]]** → [[Positions/Back Control]] (Probability: 60%)
-- Execute **[[Granby Roll to Guard Recovery/Attacker|Granby Roll to Guard Recovery]]** → [[Positions/Open Guard]] (Probability: 55%)
+- Execute **Inversion to Back Take** → [[Positions/Back Control]] (Probability: 60%)
+- Execute **Granby Roll to Guard Recovery** → [[Positions/Open Guard]] (Probability: 55%)
 
 
 

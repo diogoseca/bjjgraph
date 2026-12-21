@@ -173,6 +173,8 @@ Defending against the bridge-and-roll reversal from scarf hold requires the top 
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Bridge from Kesa Gatame/Attacker|Bridge from Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Bridge from Kesa Gatame|Bridge from Kesa Gatame]]
+
 </section>
 
 

@@ -170,6 +170,8 @@ Defending the kneebar from half guard requires early recognition and decisive ac
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Kneebar/from Half Guard/Attacker|Kneebar from Half Guard as the attacker]] · **Both sides**: [[Submissions/Kneebar/from Half Guard|Kneebar from Half Guard]]
+
 </section>
 
 

@@ -164,6 +164,8 @@ Effective defense also requires having contingency plans when partial reversals 
 
 **Opponent's Starting Position**: [[Positions/Leg Knot]] (Bottom)
 
+**Other side**: [[Transitions/Reverse the entanglement to Outside Ashi/Attacker|Reverse the entanglement to Outside Ashi as the attacker]] · **Both sides**: [[Transitions/Reverse the entanglement to Outside Ashi|Reverse the entanglement to Outside Ashi]]
+
 </section>
 
 

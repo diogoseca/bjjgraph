@@ -173,6 +173,8 @@ As the defender against the Frame from Shoulder of Justice, you are the top play
 
 **Opponent's Starting Position**: [[Positions/Shoulder of Justice]] (Bottom)
 
+**Other side**: [[Transitions/Frame from Shoulder of Justice/Attacker|Frame from Shoulder of Justice as the attacker]] · **Both sides**: [[Transitions/Frame from Shoulder of Justice|Frame from Shoulder of Justice]]
+
 </section>
 
 

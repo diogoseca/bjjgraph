@@ -164,6 +164,8 @@ Advanced defenders integrate awareness of the Truck entry threat into their over
 
 **Opponent's Starting Position**: [[Positions/Back Control/Standing Back Control]] (Top)
 
+**Other side**: [[Transitions/Truck Position Entry/Attacker|Truck Position Entry as the attacker]] · **Both sides**: [[Transitions/Truck Position Entry|Truck Position Entry]]
+
 </section>
 
 

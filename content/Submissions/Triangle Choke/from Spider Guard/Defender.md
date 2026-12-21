@@ -192,6 +192,8 @@ Defending the triangle from spider guard requires understanding both the spider 
 **Opponent's Starting Position**: [[Positions/Spider Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Triangle Choke/from Spider Guard/Attacker|Triangle Choke from Spider Guard as the attacker]] · **Both sides**: [[Submissions/Triangle Choke/from Spider Guard|Triangle Choke from Spider Guard]]
+
 </section>
 
 

@@ -207,6 +207,8 @@ The Mount to Armbar transition is one of the most fundamental and high-percentag
 
 **From Position**: [[Positions/Mount]] (Top)
 
+**Other side**: [[Transitions/Mount to Armbar/Defender|Mount to Armbar as the defender]] · **Both sides**: [[Transitions/Mount to Armbar|Mount to Armbar]]
+
 </section>
 
 

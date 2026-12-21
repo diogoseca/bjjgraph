@@ -173,6 +173,8 @@ As the defender against Seat Belt to Full Back Control, your objective is preven
 
 **Opponent's Starting Position**: [[Positions/Back Control/Seat Belt Control Back]] (Top)
 
+**Other side**: [[Transitions/Seat Belt to Full Back Control/Attacker|Seat Belt to Full Back Control as the attacker]] · **Both sides**: [[Transitions/Seat Belt to Full Back Control|Seat Belt to Full Back Control]]
+
 </section>
 
 

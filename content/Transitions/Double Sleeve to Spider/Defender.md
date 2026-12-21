@@ -181,6 +181,8 @@ As the defender against the Double Sleeve to Spider transition, your objective i
 
 **Opponent's Starting Position**: [[Positions/Double Sleeve Guard]] (Bottom)
 
+**Other side**: [[Transitions/Double Sleeve to Spider/Attacker|Double Sleeve to Spider as the attacker]] · **Both sides**: [[Transitions/Double Sleeve to Spider|Double Sleeve to Spider]]
+
 </section>
 
 

@@ -213,6 +213,8 @@ Executing the cross face pass from flattened half guard requires systematic prog
 
 **From Position**: [[Positions/Half Guard/Flattened Half Guard]] (Top)
 
+**Other side**: [[Transitions/Cross Face Pass from Flattened Half/Defender|Cross Face Pass from Flattened Half as the defender]] · **Both sides**: [[Transitions/Cross Face Pass from Flattened Half|Cross Face Pass from Flattened Half]]
+
 </section>
 
 

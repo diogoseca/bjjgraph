@@ -192,6 +192,8 @@ Executing the bridge escape from mounted crucifix demands precise coordination b
 
 **From Position**: [[Positions/Mount/Mounted Crucifix]] (Bottom)
 
+**Other side**: [[Transitions/Bridge Escape from Mounted Crucifix/Defender|Bridge Escape from Mounted Crucifix as the defender]] · **Both sides**: [[Transitions/Bridge Escape from Mounted Crucifix|Bridge Escape from Mounted Crucifix]]
+
 </section>
 
 

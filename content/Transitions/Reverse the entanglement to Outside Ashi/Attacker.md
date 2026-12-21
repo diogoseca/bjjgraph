@@ -184,6 +184,8 @@ Strategic timing is paramount for this technique. The optimal window occurs when
 
 **From Position**: [[Positions/Leg Knot]] (Bottom)
 
+**Other side**: [[Transitions/Reverse the entanglement to Outside Ashi/Defender|Reverse the entanglement to Outside Ashi as the defender]] · **Both sides**: [[Transitions/Reverse the entanglement to Outside Ashi|Reverse the entanglement to Outside Ashi]]
+
 </section>
 
 

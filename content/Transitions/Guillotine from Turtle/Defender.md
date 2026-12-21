@@ -193,6 +193,8 @@ The defensive framework operates on a timeline: early recognition allows posture
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Guillotine from Turtle/Attacker|Guillotine from Turtle as the attacker]] · **Both sides**: [[Transitions/Guillotine from Turtle|Guillotine from Turtle]]
+
 </section>
 
 

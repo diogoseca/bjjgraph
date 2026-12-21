@@ -192,6 +192,8 @@ As the attacker executing Cross Body to Side Control, your primary objective is 
 
 **From Position**: [[Positions/Cross Body Ride]] (Top)
 
+**Other side**: [[Transitions/Cross Body to Side Control/Defender|Cross Body to Side Control as the defender]] · **Both sides**: [[Transitions/Cross Body to Side Control|Cross Body to Side Control]]
+
 </section>
 
 

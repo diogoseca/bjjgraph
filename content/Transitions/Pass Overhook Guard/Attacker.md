@@ -186,6 +186,8 @@ As the attacker passing the Overhook Guard, your primary objective is to neutral
 
 **From Position**: [[Positions/Overhook Guard]] (Top)
 
+**Other side**: [[Transitions/Pass Overhook Guard/Defender|Pass Overhook Guard as the defender]] · **Both sides**: [[Transitions/Pass Overhook Guard|Pass Overhook Guard]]
+
 </section>
 
 

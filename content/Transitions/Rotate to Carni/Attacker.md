@@ -219,6 +219,8 @@ Hip movement turns the supported knee and torso into the shoulder clamp while th
 
 **From Position**: [[Positions/Rubber Guard/New York]] (Bottom)
 
+**Other side**: [[Transitions/Rotate to Carni/Defender|Rotate to Carni as the defender]] · **Both sides**: [[Transitions/Rotate to Carni|Rotate to Carni]]
+
 </section>
 
 

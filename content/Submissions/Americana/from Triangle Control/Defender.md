@@ -139,6 +139,8 @@ The triangle entanglement remains in place while the attacker changes the active
 **Opponent's Starting Position**: [[Positions/Triangle Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Americana/from Triangle Control/Attacker|Americana from Triangle Control as the attacker]] · **Both sides**: [[Submissions/Americana/from Triangle Control|Americana from Triangle Control]]
+
 </section>
 
 

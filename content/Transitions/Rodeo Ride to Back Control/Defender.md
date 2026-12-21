@@ -160,6 +160,8 @@ Defending the Rodeo Ride to Back Control transition requires recognizing the cri
 
 **Opponent's Starting Position**: [[Positions/Rodeo Ride]] (Top)
 
+**Other side**: [[Transitions/Rodeo Ride to Back Control/Attacker|Rodeo Ride to Back Control as the attacker]] · **Both sides**: [[Transitions/Rodeo Ride to Back Control|Rodeo Ride to Back Control]]
+
 </section>
 
 

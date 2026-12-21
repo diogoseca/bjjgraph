@@ -164,6 +164,8 @@ Strategically, the defender should view arm recovery attempts as offensive oppor
 
 **Opponent's Starting Position**: [[Positions/Gift Wrap]] (Bottom)
 
+**Other side**: [[Transitions/Gift Wrap Arm Recovery/Attacker|Gift Wrap Arm Recovery as the attacker]] · **Both sides**: [[Transitions/Gift Wrap Arm Recovery|Gift Wrap Arm Recovery]]
+
 </section>
 
 

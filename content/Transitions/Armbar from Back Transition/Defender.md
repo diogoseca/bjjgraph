@@ -170,6 +170,8 @@ Advanced defenders use the transition attempt as an escape opportunity. When the
 
 **Opponent's Starting Position**: [[Positions/Back Control/Standing Back Control]] (Top)
 
+**Other side**: [[Transitions/Armbar from Back Transition/Attacker|Armbar from Back Transition as the attacker]] · **Both sides**: [[Transitions/Armbar from Back Transition|Armbar from Back Transition]]
+
 </section>
 
 

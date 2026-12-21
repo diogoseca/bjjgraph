@@ -180,6 +180,8 @@ Lockdown Recovery is a specialized escape from Modified Mount that exploits the 
 
 **From Position**: [[Positions/Mount/Modified Mount]] (Bottom)
 
+**Other side**: [[Transitions/Lockdown Recovery/Defender|Lockdown Recovery as the defender]] · **Both sides**: [[Transitions/Lockdown Recovery|Lockdown Recovery]]
+
 </section>
 
 

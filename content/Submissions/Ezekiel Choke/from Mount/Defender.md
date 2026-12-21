@@ -186,6 +186,8 @@ Defending the Ezekiel Choke from mount bottom compounds the challenge of an alre
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
 
 
+**Other side**: [[Submissions/Ezekiel Choke/from Mount/Attacker|Ezekiel Choke from Mount as the attacker]] · **Both sides**: [[Submissions/Ezekiel Choke/from Mount|Ezekiel Choke from Mount]]
+
 </section>
 
 

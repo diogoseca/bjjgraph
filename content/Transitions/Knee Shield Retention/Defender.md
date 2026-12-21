@@ -207,6 +207,8 @@ As the top player facing Knee Shield Retention, your goal is to systematically d
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Knee Shield Retention/Attacker|Knee Shield Retention as the attacker]] · **Both sides**: [[Transitions/Knee Shield Retention|Knee Shield Retention]]
+
 </section>
 
 

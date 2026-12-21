@@ -219,6 +219,8 @@ The first escape task is keeping the hand and elbow inside the developing overho
 
 **From Position**: [[Positions/Rubber Guard/Zombie]] (Top)
 
+**Other side**: [[Transitions/Strip Grip from Zombie/Defender|Strip Grip from Zombie as the defender]] · **Both sides**: [[Transitions/Strip Grip from Zombie|Strip Grip from Zombie]]
+
 </section>
 
 

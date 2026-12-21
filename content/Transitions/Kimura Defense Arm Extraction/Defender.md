@@ -152,6 +152,8 @@ As the defender against the Kimura Defense Arm Extraction, you are the Kimura gr
 
 **Opponent's Starting Position**: [[Positions/Kimura Trap]] (Top)
 
+**Other side**: [[Transitions/Kimura Defense Arm Extraction/Attacker|Kimura Defense Arm Extraction as the attacker]] · **Both sides**: [[Transitions/Kimura Defense Arm Extraction|Kimura Defense Arm Extraction]]
+
 </section>
 
 

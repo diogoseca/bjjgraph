@@ -213,6 +213,8 @@ Successful attackers develop an acute sense of timing that allows them to recogn
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Double Leg Entry/Defender|Double Leg Entry as the defender]] · **Both sides**: [[Transitions/Double Leg Entry|Double Leg Entry]]
+
 </section>
 
 

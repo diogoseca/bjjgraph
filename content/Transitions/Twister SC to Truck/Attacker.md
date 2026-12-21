@@ -207,6 +207,8 @@ From the attacker's perspective, the Twister Side Control to Truck transition is
 
 **From Position**: [[Positions/Twister Control/Twister Side Control]] (Top)
 
+**Other side**: [[Transitions/Twister SC to Truck/Defender|Twister SC to Truck as the defender]] · **Both sides**: [[Transitions/Twister SC to Truck|Twister SC to Truck]]
+
 </section>
 
 

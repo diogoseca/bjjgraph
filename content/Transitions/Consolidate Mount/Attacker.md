@@ -201,6 +201,8 @@ Consolidate Mount is the critical transition between achieving mount position an
 
 **From Position**: [[Positions/Mount]] (Top)
 
+**Other side**: [[Transitions/Consolidate Mount/Defender|Consolidate Mount as the defender]] · **Both sides**: [[Transitions/Consolidate Mount|Consolidate Mount]]
+
 </section>
 
 

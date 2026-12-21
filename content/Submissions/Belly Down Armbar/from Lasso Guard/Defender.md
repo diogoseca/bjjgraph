@@ -178,6 +178,8 @@ Defending the belly down armbar from lasso guard requires early recognition and 
 **Opponent's Starting Position**: [[Positions/Lasso Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from Lasso Guard/Attacker|Belly Down Armbar from Lasso Guard as the attacker]] · **Both sides**: [[Submissions/Belly Down Armbar/from Lasso Guard|Belly Down Armbar from Lasso Guard]]
+
 </section>
 
 

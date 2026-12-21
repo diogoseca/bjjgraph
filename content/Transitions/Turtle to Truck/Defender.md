@@ -181,6 +181,8 @@ Defending the Turtle to Truck transition requires early recognition and immediat
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Turtle to Truck/Attacker|Turtle to Truck as the attacker]] · **Both sides**: [[Transitions/Turtle to Truck|Turtle to Truck]]
+
 </section>
 
 

@@ -205,6 +205,8 @@ Strategically, this escape serves as the primary pathway out of gogoplata contro
 
 **From Position**: [[Positions/Gogoplata Control]] (Top)
 
+**Other side**: [[Transitions/Leg Extraction Escape/Defender|Leg Extraction Escape as the defender]] · **Both sides**: [[Transitions/Leg Extraction Escape|Leg Extraction Escape]]
+
 </section>
 
 

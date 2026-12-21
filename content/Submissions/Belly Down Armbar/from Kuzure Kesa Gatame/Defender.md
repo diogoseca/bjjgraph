@@ -182,6 +182,8 @@ Defending the belly down armbar from Kuzure Kesa Gatame requires recognizing the
 **Opponent's Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from Kuzure Kesa Gatame/Attacker|Belly Down Armbar from Kuzure Kesa Gatame as the attacker]] · **Both sides**: [[Submissions/Belly Down Armbar/from Kuzure Kesa Gatame|Belly Down Armbar from Kuzure Kesa Gatame]]
+
 </section>
 
 

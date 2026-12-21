@@ -208,6 +208,8 @@ Attacking with the Estima Lock from Honey Hole requires recognizing when heel ho
 **From Position**: [[Positions/Ashi Garami/Honey Hole]] (Top)
 
 
+**Other side**: [[Submissions/Estima Lock/from Honey Hole/Defender|Estima Lock from Honey Hole as the defender]] · **Both sides**: [[Submissions/Estima Lock/from Honey Hole|Estima Lock from Honey Hole]]
+
 </section>
 
 

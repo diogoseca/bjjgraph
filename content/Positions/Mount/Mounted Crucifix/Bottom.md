@@ -175,6 +175,8 @@ Energy management in mounted crucifix bottom requires careful consideration. Exp
 
 Ultimately, the best defense against mounted crucifix bottom is prevention. Understanding the common entry sequences from standard mount positions, maintaining proper defensive posture with arms protected, and avoiding the arm exposure that enables crucifix transitions reduces the likelihood of entering this dangerous position. When prevention fails, systematic escape techniques and strong defensive fundamentals provide the pathway back to more favorable positions.
 
+**Other side**: [[Positions/Mount/Mounted Crucifix/Top|Mounted Crucifix from the top]] · **Both sides**: [[Positions/Mount/Mounted Crucifix|Mounted Crucifix]]
+
 </section>
 
 
@@ -231,15 +233,15 @@ Ultimately, the best defense against mounted crucifix bottom is prevention. Unde
 <p class="section-subtitle">What should you do from Mounted Crucifix (Bottom)?</p>
 
 **If opponent attacks neck with choke while arms are trapped:**
-- Execute **[[Chin Protection and Shoulder Defense/Attacker|Chin Protection and Shoulder Defense]]** → [[Positions/Mount/Mounted Crucifix]] (Probability: 70%)
+- Execute **Chin Protection and Shoulder Defense** → [[Positions/Mount/Mounted Crucifix]] (Probability: 70%)
 - Execute **[[Transitions/Explosive Bridge to Turtle/Attacker|Explosive Bridge to Turtle]]** → [[Positions/Turtle]] (Probability: 25%)
-- Execute **[[Tap Out/Attacker|Tap Out]]** → [[game-over]] (Probability: 5%)
+- Execute **Tap Out** → [[game-over]] (Probability: 5%)
 
 
 **If opponent isolates free arm for submission attempt:**
 - Execute **[[Transitions/Arm Extraction/Attacker|Arm Extraction]]** → [[Positions/Mount]] (Probability: 45%)
 - Execute **[[Transitions/Hip Escape to Guard/Attacker|Hip Escape to Guard]]** → [[Positions/Open Guard]] (Probability: 35%)
-- Execute **[[Principles/Frames/Attacker|Frames]]** → [[Positions/Mount]] (Probability: 20%)
+- Execute **[[Principles/Frames|Frames]]** → [[Positions/Mount]] (Probability: 20%)
 
 
 **If opponent shifts weight to transition to back control:**

@@ -186,6 +186,8 @@ As the bottom player caught in headquarters, executing the inversion requires pr
 
 **From Position**: [[Positions/Headquarters Position]] (Bottom)
 
+**Other side**: [[Transitions/Inversion from Headquarters/Defender|Inversion from Headquarters as the defender]] · **Both sides**: [[Transitions/Inversion from Headquarters|Inversion from Headquarters]]
+
 </section>
 
 

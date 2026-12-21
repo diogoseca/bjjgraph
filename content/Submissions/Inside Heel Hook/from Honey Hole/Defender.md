@@ -182,6 +182,8 @@ Defending the Inside Heel Hook from Honey Hole is one of the most critical survi
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Honey Hole]] (Top)
 
 
+**Other side**: [[Submissions/Inside Heel Hook/from Honey Hole/Attacker|Inside Heel Hook from Honey Hole as the attacker]] · **Both sides**: [[Submissions/Inside Heel Hook/from Honey Hole|Inside Heel Hook from Honey Hole]]
+
 </section>
 
 

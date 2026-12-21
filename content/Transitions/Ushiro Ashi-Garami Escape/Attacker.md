@@ -184,6 +184,8 @@ Strategically, this escape represents the completion phase of a defensive invers
 
 **From Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Ushiro Ashi-Garami Escape/Defender|Ushiro Ashi-Garami Escape as the defender]] · **Both sides**: [[Transitions/Ushiro Ashi-Garami Escape|Ushiro Ashi-Garami Escape]]
+
 </section>
 
 

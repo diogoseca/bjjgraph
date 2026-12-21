@@ -167,6 +167,8 @@ From a game theory perspective, Jailbreak Top Position represents a high-stakes 
 
 The position is particularly relevant in modern no-gi competition where dynamic guard retention has become increasingly sophisticated. The top player must develop sensitivity to the bottom player's leg positioning - static extended legs call for leg weave or smash passes, while active hip movement demands toreando or headquarters passing strategies. Maintaining chest-to-chest pressure while navigating leg barriers is the central technical challenge, requiring coordination between upper body control and lower body positioning to systematically eliminate the bottom player's defensive options.
 
+**Other side**: [[Positions/Jailbreak/Bottom|Jailbreak from the bottom]] · **Both sides**: [[Positions/Jailbreak|Jailbreak]]
+
 </section>
 
 

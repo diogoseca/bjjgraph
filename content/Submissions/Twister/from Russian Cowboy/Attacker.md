@@ -242,6 +242,8 @@ The submission's danger profile demands extreme caution in training. The spinal 
 **From Position**: [[Positions/Russian Cowboy]] (Top)
 
 
+**Other side**: [[Submissions/Twister/from Russian Cowboy/Defender|Twister from Russian Cowboy as the defender]] · **Both sides**: [[Submissions/Twister/from Russian Cowboy|Twister from Russian Cowboy]]
+
 </section>
 
 

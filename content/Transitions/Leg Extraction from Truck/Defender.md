@@ -154,6 +154,8 @@ Your defensive strategy combines reactive hook tightening with proactive submiss
 
 **Opponent's Starting Position**: [[Positions/Twister Control/Truck]] (Bottom)
 
+**Other side**: [[Transitions/Leg Extraction from Truck/Attacker|Leg Extraction from Truck as the attacker]] · **Both sides**: [[Transitions/Leg Extraction from Truck|Leg Extraction from Truck]]
+
 </section>
 
 

@@ -152,6 +152,8 @@ Defending the Lasso Guard Backstep Pass from the bottom lasso guard position req
 
 **Opponent's Starting Position**: [[Positions/Lasso Guard]] (Top)
 
+**Other side**: [[Transitions/Lasso Guard Backstep Pass/Attacker|Lasso Guard Backstep Pass as the attacker]] · **Both sides**: [[Transitions/Lasso Guard Backstep Pass|Lasso Guard Backstep Pass]]
+
 </section>
 
 

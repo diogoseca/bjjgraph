@@ -198,6 +198,8 @@ From this compromised position, the defender must focus on creating space, defen
 
 While extremely dangerous, Darce Control Bottom is not an inescapable position. Skilled practitioners can recognize the setup early, defend critical control points, and create escape opportunities through proper technique and tactical awareness. The key is preventing the opponent from tightening the choke, maintaining neck alignment, and systematically working to recover to safer positions like turtle, half guard, or even reversing to dominant positions.
 
+**Other side**: [[Positions/Darce Control/Top|Darce Control from the top]] · **Both sides**: [[Positions/Darce Control|Darce Control]]
+
 </section>
 
 

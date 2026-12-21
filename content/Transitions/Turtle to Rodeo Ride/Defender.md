@@ -152,6 +152,8 @@ Defending the Transition to Rodeo Ride requires recognizing the attack in its ea
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Turtle to Rodeo Ride/Attacker|Turtle to Rodeo Ride as the attacker]] · **Both sides**: [[Transitions/Turtle to Rodeo Ride|Turtle to Rodeo Ride]]
+
 </section>
 
 

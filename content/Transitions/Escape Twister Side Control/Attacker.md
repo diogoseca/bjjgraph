@@ -219,6 +219,8 @@ The escape is built on the principle that the top player cannot maintain all thr
 
 **From Position**: [[Positions/Twister Control/Twister Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Escape Twister Side Control/Defender|Escape Twister Side Control as the defender]] · **Both sides**: [[Transitions/Escape Twister Side Control|Escape Twister Side Control]]
+
 </section>
 
 

@@ -162,6 +162,8 @@ The most important defensive principle is addressing the lapel configuration ear
 
 **Opponent's Starting Position**: [[Positions/Lapel Guard]] (Bottom)
 
+**Other side**: [[Transitions/Lapel Elevator Sweep/Attacker|Lapel Elevator Sweep as the attacker]] · **Both sides**: [[Transitions/Lapel Elevator Sweep|Lapel Elevator Sweep]]
+
 </section>
 
 

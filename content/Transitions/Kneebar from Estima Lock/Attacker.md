@@ -186,6 +186,8 @@ As the attacker executing the Kneebar from Estima Lock, your objective is to cap
 
 **From Position**: [[Positions/Estima Lock Control]] (Top)
 
+**Other side**: [[Transitions/Kneebar from Estima Lock/Defender|Kneebar from Estima Lock as the defender]] · **Both sides**: [[Transitions/Kneebar from Estima Lock|Kneebar from Estima Lock]]
+
 </section>
 
 

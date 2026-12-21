@@ -190,6 +190,8 @@ The transition requires precise timing and coordinated hook movement to prevent 
 
 **From Position**: [[Positions/X-Guard/Reverse X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Reverse X-Guard to Standard X-Guard/Defender|Reverse X-Guard to Standard X-Guard as the defender]] · **Both sides**: [[Transitions/Reverse X-Guard to Standard X-Guard|Reverse X-Guard to Standard X-Guard]]
+
 </section>
 
 

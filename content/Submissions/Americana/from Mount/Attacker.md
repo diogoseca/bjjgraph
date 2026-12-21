@@ -216,6 +216,8 @@ The Americana from Mount serves as a cornerstone technique in any top game arsen
 **From Position**: [[Positions/Mount]] (Top)
 
 
+**Other side**: [[Submissions/Americana/from Mount/Defender|Americana from Mount as the defender]] · **Both sides**: [[Submissions/Americana/from Mount|Americana from Mount]]
+
 </section>
 
 

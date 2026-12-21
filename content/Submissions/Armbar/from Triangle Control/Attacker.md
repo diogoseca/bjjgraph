@@ -194,6 +194,8 @@ Armbar from Triangle Control is a distinct submission state: the bottom player r
 **From Position**: [[Positions/Triangle Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Armbar/from Triangle Control/Defender|Armbar from Triangle Control as the defender]] · **Both sides**: [[Submissions/Armbar/from Triangle Control|Armbar from Triangle Control]]
+
 </section>
 
 

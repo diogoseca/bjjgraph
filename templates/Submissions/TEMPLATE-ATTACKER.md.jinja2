@@ -179,6 +179,9 @@ description: "{{ attacker.description }}"
 **From Position**: [[{{ resolve(from_position.split('/')[0]) }}]] ({{ from_position.split('/')[1] if '/' in from_position else '' }})
 {% endif %}
 
+{# LINKS1 (v1.411.0): the way to the other role and to the hub. Until then a role page linked neither. -#}
+**Other side**: [[{{ content_path }}/Defender|{{ name }} as the defender]] · **Both sides**: [[{{ content_path }}|{{ name }}]]
+
 </section>
 
 {% if film_clips %}

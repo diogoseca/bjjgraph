@@ -217,6 +217,8 @@ From the attacker's perspective, the Technical Stand Up from Ground requires pre
 
 **From Position**: [[Positions/Seated Guard]] (Bottom)
 
+**Other side**: [[Transitions/Technical Stand Up from Ground/Defender|Technical Stand Up from Ground as the defender]] · **Both sides**: [[Transitions/Technical Stand Up from Ground|Technical Stand Up from Ground]]
+
 </section>
 
 

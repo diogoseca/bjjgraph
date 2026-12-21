@@ -185,6 +185,8 @@ When the entry is partially established, the defender must act decisively rather
 
 **Opponent's Starting Position**: [[Positions/Seated Guard]] (Bottom)
 
+**Other side**: [[Transitions/Single Leg X Entry/Attacker|Single Leg X Entry as the attacker]] · **Both sides**: [[Transitions/Single Leg X Entry|Single Leg X Entry]]
+
 </section>
 
 

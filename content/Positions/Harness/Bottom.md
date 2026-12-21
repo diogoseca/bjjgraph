@@ -192,6 +192,8 @@ From this position, the bottom player faces significant challenges including def
 
 The strategic priority from Harness Bottom Position is threefold: first, prevent the rear naked choke by controlling the choking arm and protecting the neck; second, prevent or remove hooks to maintain mobility; and third, create space and angles to escape back to more favorable positions such as turtle, guard, or standing positions. Understanding the mechanics of the harness grip and the opponent's offensive threats is essential for developing effective defensive responses and escape pathways.
 
+**Other side**: [[Positions/Harness/Top|Harness from the top]] · **Both sides**: [[Positions/Harness|Harness]]
+
 </section>
 
 
@@ -267,14 +269,14 @@ The strategic priority from Harness Bottom Position is threefold: first, prevent
 <p class="section-subtitle">What should you do from Harness (Bottom)?</p>
 
 **If opponent has tight harness grip but no hooks established yet:**
-- Execute **[[Control choking arm with both hands/Attacker|Control choking arm with both hands]]** → [[Positions/Harness]] (Probability: 90%)
+- Execute **Control choking arm with both hands** → [[Positions/Harness]] (Probability: 90%)
 - Execute **[[Transitions/Hip Escape to Turtle/Attacker|Hip Escape to Turtle]]** → [[Positions/Turtle]] (Probability: 50%)
 - Execute **[[Transitions/Technical Stand Up to Single Leg/Attacker|Technical Stand Up to Single Leg]]** → [[Positions/Clinch]] (Probability: 45%)
 
 
 **If opponent attempts rear naked choke by bringing arm across neck:**
-- Execute **[[Two-on-one grip fight on choking arm/Attacker|Two-on-one grip fight on choking arm]]** → [[Positions/Harness]] (Probability: 85%)
-- Execute **[[Chin down and turn into choking arm/Attacker|Chin down and turn into choking arm]]** → [[Positions/Half Guard]] (Probability: 60%)
+- Execute **Two-on-one grip fight on choking arm** → [[Positions/Harness]] (Probability: 85%)
+- Execute **Chin down and turn into choking arm** → [[Positions/Half Guard]] (Probability: 60%)
 - Execute **[[Transitions/Elbow Escape to Guard/Attacker|Elbow Escape to Guard]]** → [[Positions/Turtle]] (Probability: 40%)
 
 

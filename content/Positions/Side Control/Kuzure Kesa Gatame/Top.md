@@ -204,6 +204,8 @@ What distinguishes Kuzure Kesa Gatame from other side control variations is the 
 
 The position also serves a critical strategic role in competition and training scenarios. When opponents develop sophisticated defenses against standard side control, transitioning to Kuzure Kesa Gatame resets the control dynamic and presents them with a different set of problems to solve. The position is particularly effective against larger opponents, as the mechanical advantage of the arm isolation and the efficiency of the hip pressure allow smaller practitioners to control and submit bigger adversaries. Mastering this position—both its control mechanics and submission sequences—represents a significant milestone in developing a complete top game.
 
+**Other side**: [[Positions/Side Control/Kuzure Kesa Gatame/Bottom|Kuzure Kesa Gatame from the bottom]] · **Both sides**: [[Positions/Side Control/Kuzure Kesa Gatame|Kuzure Kesa Gatame]]
+
 </section>
 
 
@@ -289,12 +291,12 @@ The position also serves a critical strategic role in competition and training s
 
 
 **Else if opponent extends trapped arm attempting to create frame or push:**
-- Execute **[[Submissions/Far Side Armbar/Attacker|Far Side Armbar]]** → [[Positions/Armbar Control]] (Probability: 75%)
-- Execute **[[Submissions/Americana/Attacker|Americana]]** → [[Positions/Kimura Trap]] (Probability: 68%)
+- Execute **[[Submissions/Far Side Armbar|Far Side Armbar]]** → [[Positions/Armbar Control]] (Probability: 75%)
+- Execute **[[Submissions/Americana|Americana]]** → [[Positions/Kimura Trap]] (Probability: 68%)
 
 
 **Else if opponent bridges and attempts to roll you over posting leg:**
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 65%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 65%)
 - Execute **[[Transitions/Gift Wrap Control/Attacker|Gift Wrap Control]]** → [[Positions/Gift Wrap]] (Probability: 58%)
 
 

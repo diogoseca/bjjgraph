@@ -181,6 +181,8 @@ Defending the Knee Slice from Z-Guard requires early recognition of the passing 
 
 **Opponent's Starting Position**: [[Positions/Z-Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Slice from Z-Guard/Attacker|Knee Slice from Z-Guard as the attacker]] · **Both sides**: [[Transitions/Knee Slice from Z-Guard|Knee Slice from Z-Guard]]
+
 </section>
 
 

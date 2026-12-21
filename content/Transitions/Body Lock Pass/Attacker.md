@@ -209,6 +209,8 @@ The technique's effectiveness stems from removing the bottom player's primary de
 
 **From Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Body Lock Pass/Defender|Body Lock Pass as the defender]] · **Both sides**: [[Transitions/Body Lock Pass|Body Lock Pass]]
+
 </section>
 
 

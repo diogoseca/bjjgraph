@@ -206,6 +206,8 @@ Successful triangle defense requires understanding the attacker's mechanics in r
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Triangle Choke/from Closed Guard/Attacker|Triangle Choke from Closed Guard as the attacker]] · **Both sides**: [[Submissions/Triangle Choke/from Closed Guard|Triangle Choke from Closed Guard]]
+
 </section>
 
 

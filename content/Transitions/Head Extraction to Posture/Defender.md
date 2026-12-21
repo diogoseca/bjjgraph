@@ -168,6 +168,8 @@ The critical window for defensive action occurs when the top player begins addre
 
 **Opponent's Starting Position**: [[Positions/Gogoplata Control]] (Top)
 
+**Other side**: [[Transitions/Head Extraction to Posture/Attacker|Head Extraction to Posture as the attacker]] · **Both sides**: [[Transitions/Head Extraction to Posture|Head Extraction to Posture]]
+
 </section>
 
 

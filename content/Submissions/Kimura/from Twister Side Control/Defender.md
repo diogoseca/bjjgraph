@@ -182,6 +182,8 @@ Defending the Kimura from Twister Side Control requires early recognition that t
 **Opponent's Starting Position**: [[Positions/Twister Control/Twister Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Twister Side Control/Attacker|Kimura from Twister Side Control as the attacker]] · **Both sides**: [[Submissions/Kimura/from Twister Side Control|Kimura from Twister Side Control]]
+
 </section>
 
 

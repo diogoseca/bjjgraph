@@ -218,6 +218,8 @@ Attacking the North-South Choke from Kesa Gatame requires mastering a smooth rot
 **From Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/North-South Choke/from Kesa Gatame/Defender|North-South Choke from Kesa Gatame as the defender]] · **Both sides**: [[Submissions/North-South Choke/from Kesa Gatame|North-South Choke from Kesa Gatame]]
+
 </section>
 
 

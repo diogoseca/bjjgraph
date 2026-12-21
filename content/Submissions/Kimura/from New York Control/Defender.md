@@ -176,6 +176,8 @@ Defending the Kimura from New York Control requires recognizing the transition f
 **Opponent's Starting Position**: [[Positions/Rubber Guard/New York Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Kimura/from New York Control/Attacker|Kimura from New York Control as the attacker]] · **Both sides**: [[Submissions/Kimura/from New York Control|Kimura from New York Control]]
+
 </section>
 
 

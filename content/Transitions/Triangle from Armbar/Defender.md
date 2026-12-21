@@ -191,6 +191,8 @@ As the defender facing a Triangle from Armbar transition, you are caught in a di
 
 **Opponent's Starting Position**: [[Positions/Armbar Control]] (Top)
 
+**Other side**: [[Transitions/Triangle from Armbar/Attacker|Triangle from Armbar as the attacker]] · **Both sides**: [[Transitions/Triangle from Armbar|Triangle from Armbar]]
+
 </section>
 
 

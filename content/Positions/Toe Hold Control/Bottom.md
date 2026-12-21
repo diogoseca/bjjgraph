@@ -184,6 +184,8 @@ description: "Master Toe Hold Control Bottom defense in BJJ. Systematic guide co
 
 Toe Hold Control Bottom represents a defensive position within the leg entanglement hierarchy where the practitioner is caught in their opponent's toe hold attack configuration. This is a high-risk submission control position requiring immediate defensive awareness and systematic escape protocols. The bottom player faces direct threat to the ankle joint through rotational forces while managing limited mobility due to leg entanglement. Understanding proper defensive posture, grip fighting priorities, and escape mechanics is essential to prevent serious ankle injury. This position demands calm decision-making under pressure, as panicked movements can accelerate the submission or create worse entanglement scenarios. The defensive player must simultaneously address the immediate submission threat while working toward positional improvement, making this one of the more technically demanding defensive scenarios in modern leg lock systems. Success in this position relies on understanding both the mechanical vulnerabilities of the toe hold attack and the systematic pathways to extract the endangered leg while maintaining guard recovery options.
 
+**Other side**: [[Positions/Toe Hold Control/Top|Toe Hold Control from the top]] · **Both sides**: [[Positions/Toe Hold Control|Toe Hold Control]]
+
 </section>
 
 
@@ -260,8 +262,8 @@ Toe Hold Control Bottom represents a defensive position within the leg entanglem
 <p class="section-subtitle">What should you do from Toe Hold Control (Bottom)?</p>
 
 **If opponent has completed full toe hold grip with figure-four and begins rotating ankle with significant pressure:**
-- Execute **[[Tap Out/Attacker|Tap Out]]** → [[game-over]] (Probability: 95%)
-- Execute **[[Explosive wrist control and internal rotation escape/Attacker|Explosive wrist control and internal rotation escape]]** → [[Positions/Ashi Garami]] (Probability: 5%)
+- Execute **Tap Out** → [[game-over]] (Probability: 95%)
+- Execute **Explosive wrist control and internal rotation escape** → [[Positions/Ashi Garami]] (Probability: 5%)
 
 
 **If opponent has toe hold grip but has not yet applied full rotational pressure and wrists are accessible:**
@@ -389,7 +391,7 @@ From toe hold control bottom, practice using free leg to create multiple defensi
 
 ## Related Positions and Techniques
 
-- **[[Toe Hold Control Top]]** - Sibling variant representing opposing perspective of same position
+- **Toe Hold Control Top** - Sibling variant representing opposing perspective of same position
 - **[[Positions/Ashi Garami]]** - Common transition target representing safer leg entanglement position after escape
 - **[[Positions/Ashi Garami/Saddle]]** - Worse position representing common progression if toe hold defense fails
 - **[[Positions/Ashi Garami/Outside Ashi-Garami]]** - Related leg entanglement where similar defensive principles apply

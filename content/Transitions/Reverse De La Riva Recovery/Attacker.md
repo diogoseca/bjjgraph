@@ -205,6 +205,8 @@ Advanced practitioners turn recovery into offense by using the hip escape moment
 
 **From Position**: [[Positions/De La Riva Guard/Reverse De La Riva Guard]] (Bottom)
 
+**Other side**: [[Transitions/Reverse De La Riva Recovery/Defender|Reverse De La Riva Recovery as the defender]] · **Both sides**: [[Transitions/Reverse De La Riva Recovery|Reverse De La Riva Recovery]]
+
 </section>
 
 

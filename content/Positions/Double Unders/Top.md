@@ -186,6 +186,8 @@ Double Unders Top Position is a dominant pressure passing position where the top
 
 The Double Unders position excels at breaking down various open guard styles, particularly butterfly guard, half guard, and seated guards where the opponent's legs are elevated. By controlling both legs simultaneously, the passer eliminates the bottom player's ability to create effective frames or establish threatening guard positions. The crushing pressure and limited mobility make this an extremely fatiguing position for the defensive player, often forcing them into poor defensive decisions or creating opportunities for the pass to complete. High-level competitors frequently use this position as a pressure-passing gateway, transitioning smoothly to side control, mount, or back control depending on the opponent's defensive reactions. The position typically resolves within 20-45 seconds as the top player advances to a scoring position or the bottom player executes an escape to deep half guard or turtle.
 
+**Other side**: [[Positions/Double Unders/Bottom|Double Unders from the bottom]] · **Both sides**: [[Positions/Double Unders|Double Unders]]
+
 </section>
 
 

@@ -154,6 +154,8 @@ As the defender against the hip rotation escape, you are the Electric Chair top 
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Electric Chair]] (Bottom)
 
+**Other side**: [[Transitions/Hip Rotation Escape from Electric Chair/Attacker|Hip Rotation Escape from Electric Chair as the attacker]] · **Both sides**: [[Transitions/Hip Rotation Escape from Electric Chair|Hip Rotation Escape from Electric Chair]]
+
 </section>
 
 

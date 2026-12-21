@@ -205,6 +205,8 @@ From a systematic perspective, the 50-50 Entry functions as a gateway to the ent
 
 **From Position**: [[Positions/Inverted Guard]] (Bottom)
 
+**Other side**: [[Transitions/50-50 Entry/Defender|50-50 Entry as the defender]] · **Both sides**: [[Transitions/50-50 Entry|50-50 Entry]]
+
 </section>
 
 

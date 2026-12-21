@@ -173,6 +173,8 @@ Defending against the K-Guard pass from the bottom player's perspective requires
 
 **Opponent's Starting Position**: [[Positions/K-Guard]] (Top)
 
+**Other side**: [[Transitions/Pass K-Guard/Attacker|Pass K-Guard as the attacker]] · **Both sides**: [[Transitions/Pass K-Guard|Pass K-Guard]]
+
 </section>
 
 

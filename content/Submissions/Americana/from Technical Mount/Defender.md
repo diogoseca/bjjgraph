@@ -192,6 +192,8 @@ Defending the Americana from Technical Mount requires immediate recognition of t
 **Opponent's Starting Position**: [[Positions/Mount/Technical Mount]] (Top)
 
 
+**Other side**: [[Submissions/Americana/from Technical Mount/Attacker|Americana from Technical Mount as the attacker]] · **Both sides**: [[Submissions/Americana/from Technical Mount|Americana from Technical Mount]]
+
 </section>
 
 

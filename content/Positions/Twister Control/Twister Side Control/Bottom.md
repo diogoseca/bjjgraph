@@ -214,6 +214,8 @@ Energy management becomes critical in Twister Side Control bottom, as the positi
 
 The learning curve for defending Twister Side Control is steep, with beginners often unable to identify correct defensive priorities or recognize submission threats until it's too late. Intermediate practitioners develop better defensive awareness and can maintain relatively safe positioning, though escapes remain challenging. Advanced practitioners understand the position's mechanics deeply enough to not only defend submissions but also create opportunities for counter-attacks or positional reversals, occasionally even advancing to advantageous positions through well-timed technical stand-ups or granby rolls.
 
+**Other side**: [[Positions/Twister Control/Twister Side Control/Top|Twister Side Control from the top]] · **Both sides**: [[Positions/Twister Control/Twister Side Control|Twister Side Control]]
+
 </section>
 
 
@@ -302,8 +304,8 @@ The learning curve for defending Twister Side Control is steep, with beginners o
 <p class="section-subtitle">What should you do from Twister Side Control (Bottom)?</p>
 
 **If top player is actively attacking twister submission with full spinal torque:**
-- Execute **[[Spine Protection/Attacker|Spine Protection]]** → [[Twister Side Control Bottom]] (Probability: 80%)
-- Execute **[[Tap Out/Attacker|Tap Out]]** → [[game-over]] (Probability: 60%)
+- Execute **Spine Protection** → Twister Side Control Bottom (Probability: 80%)
+- Execute **Tap Out** → [[game-over]] (Probability: 60%)
 
 
 **If top player has shoulder control but incomplete leg entanglement:**

@@ -207,6 +207,8 @@ The Guillotine Counter attacker is the practitioner caught in the guillotine who
 
 **From Position**: [[Positions/Guillotine Control]] (Top)
 
+**Other side**: [[Transitions/Guillotine Counter/Defender|Guillotine Counter as the defender]] · **Both sides**: [[Transitions/Guillotine Counter|Guillotine Counter]]
+
 </section>
 
 

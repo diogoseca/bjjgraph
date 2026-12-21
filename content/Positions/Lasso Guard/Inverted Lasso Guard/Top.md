@@ -171,6 +171,8 @@ Three primary defensive strategies exist: arm extraction (removing the lassoed l
 
 Advanced top players learn to create dilemmas in reverse - making the inverted position itself uncomfortable enough that bottom players must abandon it or risk exhaustion. This involves strategic pressure application on the inverted shoulders, controlling the hips to prevent rotation, and threatening submissions or passes that force a return to upright guard. The goal is making inverted lasso untenable as a holding position, converting it from an offensive threat to a desperate defensive attempt.
 
+**Other side**: [[Positions/Lasso Guard/Inverted Lasso Guard/Bottom|Inverted Lasso Guard from the bottom]] · **Both sides**: [[Positions/Lasso Guard/Inverted Lasso Guard|Inverted Lasso Guard]]
+
 </section>
 
 

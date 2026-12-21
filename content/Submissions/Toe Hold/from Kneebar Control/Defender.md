@@ -176,6 +176,8 @@ Defending the toe hold from kneebar control demands early recognition of the gri
 **Opponent's Starting Position**: [[Positions/Kneebar Control]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from Kneebar Control/Attacker|Toe Hold from Kneebar Control as the attacker]] · **Both sides**: [[Submissions/Toe Hold/from Kneebar Control|Toe Hold from Kneebar Control]]
+
 </section>
 
 

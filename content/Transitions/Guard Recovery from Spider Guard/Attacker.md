@@ -186,6 +186,8 @@ As the bottom player with a compromised spider guard, your primary objective is 
 
 **From Position**: [[Positions/Spider Guard]] (Bottom)
 
+**Other side**: [[Transitions/Guard Recovery from Spider Guard/Defender|Guard Recovery from Spider Guard as the defender]] · **Both sides**: [[Transitions/Guard Recovery from Spider Guard|Guard Recovery from Spider Guard]]
+
 </section>
 
 

@@ -184,6 +184,8 @@ Success in this transition requires precise timing, understanding of when oppone
 
 **From Position**: [[Positions/Leg Knot]] (Bottom)
 
+**Other side**: [[Transitions/Extract leg and establish Single Leg X/Defender|Extract leg and establish Single Leg X as the defender]] · **Both sides**: [[Transitions/Extract leg and establish Single Leg X|Extract leg and establish Single Leg X]]
+
 </section>
 
 

@@ -207,6 +207,8 @@ The gogoplata to armbar transition exploits a fundamental defensive dilemma. Whe
 
 **From Position**: [[Positions/Gogoplata Control]] (Top)
 
+**Other side**: [[Transitions/Gogoplata to Armbar/Defender|Gogoplata to Armbar as the defender]] · **Both sides**: [[Transitions/Gogoplata to Armbar|Gogoplata to Armbar]]
+
 </section>
 
 

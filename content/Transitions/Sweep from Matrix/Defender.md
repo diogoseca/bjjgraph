@@ -181,6 +181,8 @@ From the defender perspective, recognizing and countering the Sweep from Matrix 
 
 **Opponent's Starting Position**: [[Positions/Matrix]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Matrix/Attacker|Sweep from Matrix as the attacker]] · **Both sides**: [[Transitions/Sweep from Matrix|Sweep from Matrix]]
+
 </section>
 
 

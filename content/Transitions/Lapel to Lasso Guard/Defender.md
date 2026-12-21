@@ -164,6 +164,8 @@ Successful defense demands continuous pressure and grip awareness throughout the
 
 **Opponent's Starting Position**: [[Positions/Lapel Guard]] (Bottom)
 
+**Other side**: [[Transitions/Lapel to Lasso Guard/Attacker|Lapel to Lasso Guard as the attacker]] · **Both sides**: [[Transitions/Lapel to Lasso Guard|Lapel to Lasso Guard]]
+
 </section>
 
 

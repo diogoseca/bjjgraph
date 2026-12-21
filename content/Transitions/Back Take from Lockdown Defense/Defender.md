@@ -164,6 +164,8 @@ Advanced defenders develop the ability to bait the backstep attempt by offering 
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Electric Chair]] (Top)
 
+**Other side**: [[Transitions/Back Take from Lockdown Defense/Attacker|Back Take from Lockdown Defense as the attacker]] · **Both sides**: [[Transitions/Back Take from Lockdown Defense|Back Take from Lockdown Defense]]
+
 </section>
 
 

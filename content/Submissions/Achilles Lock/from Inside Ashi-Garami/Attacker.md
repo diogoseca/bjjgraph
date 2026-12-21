@@ -220,6 +220,8 @@ Your finish is decided by the order you do things in, not by how hard you extend
 **From Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
 
 
+**Other side**: [[Submissions/Achilles Lock/from Inside Ashi-Garami/Defender|Achilles Lock from Inside Ashi-Garami as the defender]] · **Both sides**: [[Submissions/Achilles Lock/from Inside Ashi-Garami|Achilles Lock from Inside Ashi-Garami]]
+
 </section>
 
 

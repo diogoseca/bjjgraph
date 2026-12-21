@@ -188,6 +188,8 @@ The top player faces a unique strategic challenge: the opponent's hooks create c
 
 Effective top play requires understanding how to distribute weight to minimize sweep vulnerability while maintaining forward pressure that prevents the bottom player from creating angles. The goal is to systematically neutralize the hooks through proper positioning, then transition to more stable passing positions such as headquarters, knee slice, or leg weave passes. Critical to success is recognizing when the opponent commits to a sweep direction and using that commitment to pass in the opposite direction or establish dominant grips.
 
+**Other side**: [[Positions/Butterfly Guard/Butterfly Hook Control/Bottom|Butterfly Hook Control from the bottom]] · **Both sides**: [[Positions/Butterfly Guard/Butterfly Hook Control|Butterfly Hook Control]]
+
 </section>
 
 

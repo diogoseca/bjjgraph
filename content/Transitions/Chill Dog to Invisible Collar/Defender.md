@@ -146,6 +146,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Chill Dog]] (Bottom)
 
+**Other side**: [[Transitions/Chill Dog to Invisible Collar/Attacker|Chill Dog to Invisible Collar as the attacker]] · **Both sides**: [[Transitions/Chill Dog to Invisible Collar|Chill Dog to Invisible Collar]]
+
 </section>
 
 

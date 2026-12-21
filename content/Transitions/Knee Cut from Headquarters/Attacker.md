@@ -207,6 +207,8 @@ As the attacker executing the Knee Cut from Headquarters, your objective is to c
 
 **From Position**: [[Positions/Headquarters Position]] (Top)
 
+**Other side**: [[Transitions/Knee Cut from Headquarters/Defender|Knee Cut from Headquarters as the defender]] · **Both sides**: [[Transitions/Knee Cut from Headquarters|Knee Cut from Headquarters]]
+
 </section>
 
 

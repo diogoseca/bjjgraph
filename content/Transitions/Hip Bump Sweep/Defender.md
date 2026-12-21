@@ -181,6 +181,8 @@ Advanced defense against the Hip Bump requires understanding the entire attack t
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Hip Bump Sweep/Attacker|Hip Bump Sweep as the attacker]] · **Both sides**: [[Transitions/Hip Bump Sweep|Hip Bump Sweep]]
+
 </section>
 
 

@@ -161,6 +161,8 @@ Defending the toe hold from ushiro ashi-garami presents unique challenges becaus
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from Ushiro Ashi-Garami/Attacker|Toe Hold from Ushiro Ashi-Garami as the attacker]] · **Both sides**: [[Submissions/Toe Hold/from Ushiro Ashi-Garami|Toe Hold from Ushiro Ashi-Garami]]
+
 </section>
 
 

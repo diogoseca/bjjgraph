@@ -181,6 +181,8 @@ Defending the Sweep from Electric Chair requires early recognition of the lockdo
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Electric Chair]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Electric Chair/Attacker|Sweep from Electric Chair as the attacker]] · **Both sides**: [[Transitions/Sweep from Electric Chair|Sweep from Electric Chair]]
+
 </section>
 
 

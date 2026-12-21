@@ -190,6 +190,8 @@ Close space with the arm, leg, and torso while avoiding twisting force on your o
 
 The bottom player supplies the arm-and-leg loop around the opponent's head and one arm. It does not require a collar grip, a turtle ride, or trapping the opponent's arm alone across their own throat. Protect both the defender's neck and the attacker's knee. Do not pull the foot against a fixed knee, use a slam, or remain attached when lifted. Open the whole loop on any stop signal.
 
+**Other side**: [[Positions/Buggy Choke/Top|Buggy Choke from the top]] · **Both sides**: [[Positions/Buggy Choke|Buggy Choke]]
+
 </section>
 
 

@@ -160,6 +160,8 @@ Defending against the Ashi Entry from Leg Entanglement requires early recognitio
 
 **Opponent's Starting Position**: [[Positions/Leg Entanglement]] (Top)
 
+**Other side**: [[Transitions/Ashi Entry from Leg Entanglement/Attacker|Ashi Entry from Leg Entanglement as the attacker]] · **Both sides**: [[Transitions/Ashi Entry from Leg Entanglement|Ashi Entry from Leg Entanglement]]
+
 </section>
 
 

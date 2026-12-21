@@ -162,6 +162,8 @@ The most dangerous moment occurs when the bottom player has ankle control and be
 
 **Opponent's Starting Position**: [[Positions/Inverted Guard]] (Bottom)
 
+**Other side**: [[Transitions/Single Leg X Transition/Attacker|Single Leg X Transition as the attacker]] · **Both sides**: [[Transitions/Single Leg X Transition|Single Leg X Transition]]
+
 </section>
 
 

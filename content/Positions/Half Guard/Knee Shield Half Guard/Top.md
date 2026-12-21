@@ -206,6 +206,8 @@ Knee Shield Half Guard Top is a challenging passing position where the top pract
 
 From top position, the primary goal is to neutralize the knee shield's effectiveness by controlling distance, establishing superior grips, and applying strategic pressure that forces the bottom player into defensive compromises. The passer must balance between maintaining forward pressure to prevent re-guards while avoiding overcommitment that leads to sweeps. Understanding the biomechanical weaknesses of the knee shield structure—particularly how it becomes vulnerable when extended too far or compressed too much—is essential for consistent passing success.
 
+**Other side**: [[Positions/Half Guard/Knee Shield Half Guard/Bottom|Knee Shield Half Guard from the bottom]] · **Both sides**: [[Positions/Half Guard/Knee Shield Half Guard|Knee Shield Half Guard]]
+
 </section>
 
 

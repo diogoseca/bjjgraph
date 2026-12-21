@@ -190,6 +190,8 @@ The back take from bottom Hindulotine is particularly effective because the oppo
 
 **From Position**: [[Positions/Hindulotine]] (Bottom)
 
+**Other side**: [[Transitions/Back Take from Bottom/Defender|Back Take from Bottom as the defender]] · **Both sides**: [[Transitions/Back Take from Bottom|Back Take from Bottom]]
+
 </section>
 
 

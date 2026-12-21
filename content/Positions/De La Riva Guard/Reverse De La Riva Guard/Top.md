@@ -198,6 +198,8 @@ This position requires sophisticated understanding of weight distribution and ba
 
 The top player must navigate multiple decision points throughout the passing sequence: whether to engage in smash passing protocols that eliminate space, float passing methodologies that maintain distance and mobility, or leg drag systems that address the hook through lateral movement. Each pathway requires different pressure patterns and grip configurations. Understanding the relationship between the reverse De La Riva hook's mechanical advantage and your own base positioning is crucial, as improper weight distribution leads directly to sweeps or scrambles where the bottom player can access back exposure opportunities. The position serves as a critical junction in modern guard passing sequences, particularly in no-gi competition where reverse De La Riva has become a foundational guard retention tool that connects to multiple defensive systems including X-Guard, Single Leg X, and leg entanglement positions.
 
+**Other side**: [[Positions/De La Riva Guard/Reverse De La Riva Guard/Bottom|Reverse De La Riva Guard from the bottom]] · **Both sides**: [[Positions/De La Riva Guard/Reverse De La Riva Guard|Reverse De La Riva Guard]]
+
 </section>
 
 
@@ -293,7 +295,7 @@ The top player must navigate multiple decision points throughout the passing seq
 
 **If bottom player attempts inversion or berimbolo entry by rotating shoulders toward the mat:**
 - Execute **[[Transitions/Back Step/Attacker|Back Step]]** → [[Positions/Headquarters Position]] (Probability: 80%)
-- Execute **[[Bodylock Pass/Attacker|Bodylock Pass]]** → [[Positions/Side Control]] (Probability: 70%)
+- Execute **Bodylock Pass** → [[Positions/Side Control]] (Probability: 70%)
 
 
 **If bottom player flattens out or loses far leg posting on hip or bicep:**

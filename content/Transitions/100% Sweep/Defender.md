@@ -181,6 +181,8 @@ Defending the 100% Sweep requires the top player in closed guard to recognize th
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/100% Sweep/Attacker|100% Sweep as the attacker]] · **Both sides**: [[Transitions/100% Sweep|100% Sweep]]
+
 </section>
 
 

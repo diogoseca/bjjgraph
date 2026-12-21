@@ -160,6 +160,8 @@ Defending the Omoplata to Back transition requires understanding that your own f
 
 **Opponent's Starting Position**: [[Positions/Omoplata Control]] (Top)
 
+**Other side**: [[Transitions/Omoplata to Back/Attacker|Omoplata to Back as the attacker]] · **Both sides**: [[Transitions/Omoplata to Back|Omoplata to Back]]
+
 </section>
 
 

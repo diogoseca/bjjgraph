@@ -217,6 +217,8 @@ Morote Seoi Nage, or the two-handed shoulder throw, is a fundamental judo techni
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Morote Seoi Nage/Defender|Morote Seoi Nage as the defender]] · **Both sides**: [[Transitions/Morote Seoi Nage|Morote Seoi Nage]]
+
 </section>
 
 

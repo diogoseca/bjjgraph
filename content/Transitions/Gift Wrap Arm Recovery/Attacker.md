@@ -211,6 +211,8 @@ Execution demands patience and precise timing. The optimal window opens when the
 
 **From Position**: [[Positions/Gift Wrap]] (Bottom)
 
+**Other side**: [[Transitions/Gift Wrap Arm Recovery/Defender|Gift Wrap Arm Recovery as the defender]] · **Both sides**: [[Transitions/Gift Wrap Arm Recovery|Gift Wrap Arm Recovery]]
+
 </section>
 
 

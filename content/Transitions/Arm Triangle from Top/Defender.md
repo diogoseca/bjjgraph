@@ -185,6 +185,8 @@ Once the choke is fully locked with the attacker sprawled on the finishing side,
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
+**Other side**: [[Transitions/Arm Triangle from Top/Attacker|Arm Triangle from Top as the attacker]] · **Both sides**: [[Transitions/Arm Triangle from Top|Arm Triangle from Top]]
+
 </section>
 
 

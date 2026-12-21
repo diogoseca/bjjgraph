@@ -218,6 +218,8 @@ The Gift Wrap Armbar from the attacker's perspective demands precise coordinatio
 **From Position**: [[Positions/Gift Wrap]] (Top)
 
 
+**Other side**: [[Submissions/Gift Wrap Armbar/from Gift Wrap/Defender|Gift Wrap Armbar from Gift Wrap as the defender]] · **Both sides**: [[Submissions/Gift Wrap Armbar/from Gift Wrap|Gift Wrap Armbar from Gift Wrap]]
+
 </section>
 
 

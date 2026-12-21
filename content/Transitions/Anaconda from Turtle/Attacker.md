@@ -207,6 +207,8 @@ The Anaconda from Turtle is a dynamic submission setup that transitions from tur
 
 **From Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Anaconda from Turtle/Defender|Anaconda from Turtle as the defender]] · **Both sides**: [[Transitions/Anaconda from Turtle|Anaconda from Turtle]]
+
 </section>
 
 

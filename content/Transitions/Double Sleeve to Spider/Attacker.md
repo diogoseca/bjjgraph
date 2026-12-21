@@ -186,6 +186,8 @@ As the attacker executing the Double Sleeve to Spider transition, your primary o
 
 **From Position**: [[Positions/Double Sleeve Guard]] (Bottom)
 
+**Other side**: [[Transitions/Double Sleeve to Spider/Defender|Double Sleeve to Spider as the defender]] · **Both sides**: [[Transitions/Double Sleeve to Spider|Double Sleeve to Spider]]
+
 </section>
 
 

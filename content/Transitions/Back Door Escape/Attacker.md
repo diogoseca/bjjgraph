@@ -184,6 +184,8 @@ Strategically, the Back Door Escape represents a last-resort option when arm ext
 
 **From Position**: [[Positions/Darce Control]] (Bottom)
 
+**Other side**: [[Transitions/Back Door Escape/Defender|Back Door Escape as the defender]] · **Both sides**: [[Transitions/Back Door Escape|Back Door Escape]]
+
 </section>
 
 

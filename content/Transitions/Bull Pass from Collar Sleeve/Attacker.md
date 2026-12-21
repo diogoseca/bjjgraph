@@ -207,6 +207,8 @@ As the attacker executing the bull pass from collar sleeve guard, your primary o
 
 **From Position**: [[Positions/Collar Sleeve Guard]] (Top)
 
+**Other side**: [[Transitions/Bull Pass from Collar Sleeve/Defender|Bull Pass from Collar Sleeve as the defender]] · **Both sides**: [[Transitions/Bull Pass from Collar Sleeve|Bull Pass from Collar Sleeve]]
+
 </section>
 
 

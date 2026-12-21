@@ -222,6 +222,8 @@ Attacking with the Clock Choke from Rodeo Ride requires integrating the dynamic 
 **From Position**: [[Positions/Rodeo Ride]] (Top)
 
 
+**Other side**: [[Submissions/Clock Choke/from Rodeo Ride/Defender|Clock Choke from Rodeo Ride as the defender]] · **Both sides**: [[Submissions/Clock Choke/from Rodeo Ride|Clock Choke from Rodeo Ride]]
+
 </section>
 
 

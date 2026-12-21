@@ -170,6 +170,8 @@ Effective defense operates on a timeline: early-phase defense focuses on grip pr
 **Opponent's Starting Position**: [[Positions/Russian Cowboy]] (Top)
 
 
+**Other side**: [[Submissions/Bow and Arrow Choke/from Russian Cowboy/Attacker|Bow and Arrow Choke from Russian Cowboy as the attacker]] · **Both sides**: [[Submissions/Bow and Arrow Choke/from Russian Cowboy|Bow and Arrow Choke from Russian Cowboy]]
+
 </section>
 
 

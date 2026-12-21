@@ -213,6 +213,8 @@ As the attacker executing the Escape Leg Hook, you are the bottom player systema
 
 **From Position**: [[Positions/Leg Hook]] (Bottom)
 
+**Other side**: [[Transitions/Escape Leg Hook/Defender|Escape Leg Hook as the defender]] · **Both sides**: [[Transitions/Escape Leg Hook|Escape Leg Hook]]
+
 </section>
 
 

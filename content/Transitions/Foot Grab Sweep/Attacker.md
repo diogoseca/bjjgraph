@@ -227,6 +227,8 @@ Success with this sweep depends heavily on timing, grip control, and the ability
 
 **From Position**: [[Positions/Seated Guard]] (Bottom)
 
+**Other side**: [[Transitions/Foot Grab Sweep/Defender|Foot Grab Sweep as the defender]] · **Both sides**: [[Transitions/Foot Grab Sweep|Foot Grab Sweep]]
+
 </section>
 
 

@@ -164,6 +164,8 @@ Advanced defenders recognize that the arm triangle setup from North-South create
 
 **Opponent's Starting Position**: [[Positions/North-South]] (Top)
 
+**Other side**: [[Transitions/Arm Triangle Setup/Attacker|Arm Triangle Setup as the attacker]] · **Both sides**: [[Transitions/Arm Triangle Setup|Arm Triangle Setup]]
+
 </section>
 
 

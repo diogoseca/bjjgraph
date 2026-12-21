@@ -172,6 +172,8 @@ You begin underneath in established Demi Guard. Use the connected collar, lapel 
 
 **From Position**: [[Positions/Demi Guard]] (Bottom)
 
+**Other side**: [[Transitions/Demi Guard Elevation Sweep/Defender|Demi Guard Elevation Sweep as the defender]] · **Both sides**: [[Transitions/Demi Guard Elevation Sweep|Demi Guard Elevation Sweep]]
+
 </section>
 
 

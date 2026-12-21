@@ -192,6 +192,8 @@ Defending the Flying Kneebar requires a two-phase approach: pre-contact recognit
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
 
+**Other side**: [[Submissions/Flying Kneebar/from Standing Position/Attacker|Flying Kneebar from Standing Position as the attacker]] · **Both sides**: [[Submissions/Flying Kneebar/from Standing Position|Flying Kneebar from Standing Position]]
+
 </section>
 
 

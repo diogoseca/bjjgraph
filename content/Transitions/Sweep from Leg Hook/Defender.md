@@ -181,6 +181,8 @@ Defending the Sweep from Leg Hook requires the top player to recognize the setup
 
 **Opponent's Starting Position**: [[Positions/Leg Hook]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Leg Hook/Attacker|Sweep from Leg Hook as the attacker]] · **Both sides**: [[Transitions/Sweep from Leg Hook|Sweep from Leg Hook]]
+
 </section>
 
 

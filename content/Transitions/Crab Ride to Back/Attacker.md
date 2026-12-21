@@ -205,6 +205,8 @@ What makes this transition particularly effective is the combination of mechanic
 
 **From Position**: [[Positions/Crab Ride]] (Top)
 
+**Other side**: [[Transitions/Crab Ride to Back/Defender|Crab Ride to Back as the defender]] · **Both sides**: [[Transitions/Crab Ride to Back|Crab Ride to Back]]
+
 </section>
 
 

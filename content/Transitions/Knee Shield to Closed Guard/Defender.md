@@ -146,6 +146,8 @@ As the defender in this scenario, you are the top player in knee shield half gua
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Knee Shield to Closed Guard/Attacker|Knee Shield to Closed Guard as the attacker]] · **Both sides**: [[Transitions/Knee Shield to Closed Guard|Knee Shield to Closed Guard]]
+
 </section>
 
 

@@ -221,6 +221,8 @@ The Kimura to Back Take from the attacker's perspective is about converting an e
 
 **From Position**: [[Positions/Kimura Trap]] (Top)
 
+**Other side**: [[Transitions/Kimura to Back Take/Defender|Kimura to Back Take as the defender]] · **Both sides**: [[Transitions/Kimura to Back Take|Kimura to Back Take]]
+
 </section>
 
 

@@ -162,6 +162,8 @@ The most critical defensive window occurs between the attacker establishing thei
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Turtle Flatten to Side Control/Attacker|Turtle Flatten to Side Control as the attacker]] · **Both sides**: [[Transitions/Turtle Flatten to Side Control|Turtle Flatten to Side Control]]
+
 </section>
 
 

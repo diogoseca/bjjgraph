@@ -213,6 +213,8 @@ As the attacker executing the reguard to butterfly guard, your objective is to s
 
 **From Position**: [[Positions/Butterfly Guard/Butterfly Hook Control]] (Bottom)
 
+**Other side**: [[Transitions/Reguard to Butterfly Guard/Defender|Reguard to Butterfly Guard as the defender]] · **Both sides**: [[Transitions/Reguard to Butterfly Guard|Reguard to Butterfly Guard]]
+
 </section>
 
 

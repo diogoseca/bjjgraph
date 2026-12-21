@@ -222,6 +222,8 @@ Attacking with the toe hold from leg entanglement requires precise figure-four g
 **From Position**: [[Positions/Leg Entanglement]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from Leg Entanglement/Defender|Toe Hold from Leg Entanglement as the defender]] · **Both sides**: [[Submissions/Toe Hold/from Leg Entanglement|Toe Hold from Leg Entanglement]]
+
 </section>
 
 

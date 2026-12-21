@@ -202,6 +202,8 @@ Defending the Cross Collar Choke from High Mount requires early recognition, dis
 **Opponent's Starting Position**: [[Positions/Mount/High Mount]] (Top)
 
 
+**Other side**: [[Submissions/Cross Collar Choke/from High Mount/Attacker|Cross Collar Choke from High Mount as the attacker]] · **Both sides**: [[Submissions/Cross Collar Choke/from High Mount|Cross Collar Choke from High Mount]]
+
 </section>
 
 

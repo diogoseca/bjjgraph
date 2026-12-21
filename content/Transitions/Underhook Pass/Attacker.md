@@ -207,6 +207,8 @@ The Underhook Pass is a fundamental pressure passing technique used to advance f
 
 **From Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Underhook Pass/Defender|Underhook Pass as the defender]] · **Both sides**: [[Transitions/Underhook Pass|Underhook Pass]]
+
 </section>
 
 

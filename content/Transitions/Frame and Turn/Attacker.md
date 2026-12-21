@@ -184,6 +184,8 @@ Strategically, Frame and Turn works best when executed early in the Twister Cont
 
 **From Position**: [[Positions/Twister Control]] (Bottom)
 
+**Other side**: [[Transitions/Frame and Turn/Defender|Frame and Turn as the defender]] · **Both sides**: [[Transitions/Frame and Turn|Frame and Turn]]
+
 </section>
 
 

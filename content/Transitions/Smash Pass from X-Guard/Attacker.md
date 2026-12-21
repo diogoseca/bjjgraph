@@ -207,6 +207,8 @@ The attacker in the Smash Pass from X-Guard is the top player who commits their 
 
 **From Position**: [[Positions/X-Guard]] (Top)
 
+**Other side**: [[Transitions/Smash Pass from X-Guard/Defender|Smash Pass from X-Guard as the defender]] · **Both sides**: [[Transitions/Smash Pass from X-Guard|Smash Pass from X-Guard]]
+
 </section>
 
 

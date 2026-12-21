@@ -160,6 +160,8 @@ Defending the reguard from half butterfly requires the top player to maintain pr
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard/Half Butterfly]] (Bottom)
 
+**Other side**: [[Transitions/Reguard from Half Butterfly/Attacker|Reguard from Half Butterfly as the attacker]] · **Both sides**: [[Transitions/Reguard from Half Butterfly|Reguard from Half Butterfly]]
+
 </section>
 
 

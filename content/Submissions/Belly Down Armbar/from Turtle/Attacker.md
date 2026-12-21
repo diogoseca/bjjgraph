@@ -208,6 +208,8 @@ Attacking with the belly down armbar from turtle requires a fundamentally differ
 **From Position**: [[Positions/Turtle]] (Top)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from Turtle/Defender|Belly Down Armbar from Turtle as the defender]] · **Both sides**: [[Submissions/Belly Down Armbar/from Turtle|Belly Down Armbar from Turtle]]
+
 </section>
 
 

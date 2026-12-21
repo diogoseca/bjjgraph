@@ -203,6 +203,8 @@ The critical defensive insight is that the anaconda requires three sequential el
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Anaconda from Turtle/Attacker|Anaconda from Turtle as the attacker]] · **Both sides**: [[Transitions/Anaconda from Turtle|Anaconda from Turtle]]
+
 </section>
 
 

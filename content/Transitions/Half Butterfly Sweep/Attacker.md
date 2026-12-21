@@ -227,6 +227,8 @@ As the attacker executing the Half Butterfly Sweep, your objective is to use the
 
 **From Position**: [[Positions/Butterfly Guard/Half Butterfly]] (Bottom)
 
+**Other side**: [[Transitions/Half Butterfly Sweep/Defender|Half Butterfly Sweep as the defender]] · **Both sides**: [[Transitions/Half Butterfly Sweep|Half Butterfly Sweep]]
+
 </section>
 
 

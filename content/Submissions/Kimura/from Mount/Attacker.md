@@ -212,6 +212,8 @@ The Kimura from Mount represents one of the highest-percentage shoulder lock att
 **From Position**: [[Positions/Mount]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Mount/Defender|Kimura from Mount as the defender]] · **Both sides**: [[Submissions/Kimura/from Mount|Kimura from Mount]]
+
 </section>
 
 

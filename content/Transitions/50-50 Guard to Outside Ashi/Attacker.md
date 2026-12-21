@@ -205,6 +205,8 @@ This technique is strategically critical in modern leg lock systems because 50-5
 
 **From Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
+**Other side**: [[Transitions/50-50 Guard to Outside Ashi/Defender|50-50 Guard to Outside Ashi as the defender]] · **Both sides**: [[Transitions/50-50 Guard to Outside Ashi|50-50 Guard to Outside Ashi]]
+
 </section>
 
 

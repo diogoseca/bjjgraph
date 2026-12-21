@@ -186,6 +186,8 @@ A critical defensive principle is recognizing that the Kimura grip creates a con
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Kimura/from Guard/Attacker|Kimura from Guard as the attacker]] · **Both sides**: [[Submissions/Kimura/from Guard|Kimura from Guard]]
+
 </section>
 
 

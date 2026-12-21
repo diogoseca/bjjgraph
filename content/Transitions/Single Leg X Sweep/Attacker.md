@@ -221,6 +221,8 @@ The Single Leg X Sweep is a cornerstone technique in modern leg entanglement sys
 
 **From Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Single Leg X Sweep/Defender|Single Leg X Sweep as the defender]] · **Both sides**: [[Transitions/Single Leg X Sweep|Single Leg X Sweep]]
+
 </section>
 
 

@@ -239,6 +239,8 @@ Keep hip control as the last foot or half-guard hook clears, then settle the sid
 
 **From Position**: [[Positions/Leg Weave]] (Top)
 
+**Other side**: [[Transitions/Complete Leg Weave Pass/Defender|Complete Leg Weave Pass as the defender]] · **Both sides**: [[Transitions/Complete Leg Weave Pass|Complete Leg Weave Pass]]
+
 </section>
 
 

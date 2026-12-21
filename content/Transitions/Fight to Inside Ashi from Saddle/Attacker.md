@@ -186,6 +186,8 @@ Executing the fight to Inside Ashi-Garami from Saddle bottom requires systematic
 
 **From Position**: [[Positions/Ashi Garami/Saddle]] (Bottom)
 
+**Other side**: [[Transitions/Fight to Inside Ashi from Saddle/Defender|Fight to Inside Ashi from Saddle as the defender]] · **Both sides**: [[Transitions/Fight to Inside Ashi from Saddle|Fight to Inside Ashi from Saddle]]
+
 </section>
 
 

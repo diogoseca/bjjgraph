@@ -181,6 +181,8 @@ Defending the triangle from Diamond Guard requires understanding that your defen
 
 **Opponent's Starting Position**: [[Positions/Closed Guard/Diamond Guard]] (Bottom)
 
+**Other side**: [[Transitions/Triangle from Diamond Guard/Attacker|Triangle from Diamond Guard as the attacker]] · **Both sides**: [[Transitions/Triangle from Diamond Guard|Triangle from Diamond Guard]]
+
 </section>
 
 

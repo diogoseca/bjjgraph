@@ -152,6 +152,8 @@ As the S Mount top player, defending against bridge escape attempts requires rea
 
 **Opponent's Starting Position**: [[Positions/Mount/S Mount]] (Bottom)
 
+**Other side**: [[Transitions/Bridge Escape from S Mount/Attacker|Bridge Escape from S Mount as the attacker]] · **Both sides**: [[Transitions/Bridge Escape from S Mount|Bridge Escape from S Mount]]
+
 </section>
 
 

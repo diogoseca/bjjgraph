@@ -183,6 +183,8 @@ Defending the arm drag to back requires understanding the attacker's mechanical 
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard]] (Bottom)
 
+**Other side**: [[Transitions/Arm Drag to Back/Attacker|Arm Drag to Back as the attacker]] · **Both sides**: [[Transitions/Arm Drag to Back|Arm Drag to Back]]
+
 </section>
 
 

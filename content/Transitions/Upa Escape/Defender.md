@@ -181,6 +181,8 @@ Defending the Upa Escape from the mounted position requires the top player to ma
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Bottom)
 
+**Other side**: [[Transitions/Upa Escape/Attacker|Upa Escape as the attacker]] · **Both sides**: [[Transitions/Upa Escape|Upa Escape]]
+
 </section>
 
 

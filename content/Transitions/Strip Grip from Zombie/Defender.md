@@ -201,6 +201,8 @@ When the hand pummel is stripped, rebuild guard retention with hip movement and 
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Zombie]] (Top)
 
+**Other side**: [[Transitions/Strip Grip from Zombie/Attacker|Strip Grip from Zombie as the attacker]] · **Both sides**: [[Transitions/Strip Grip from Zombie|Strip Grip from Zombie]]
+
 </section>
 
 

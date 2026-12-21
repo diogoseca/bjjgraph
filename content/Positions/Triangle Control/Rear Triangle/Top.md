@@ -194,6 +194,8 @@ description: "Master Rear Triangle Top position in BJJ. Control opponent's back 
 
 Rear Triangle Top is an advanced back control variation where the top practitioner secures the opponent's back while establishing a triangle configuration with their legs around the opponent's body and one arm. This position combines the control elements of traditional back control with the limb-trapping mechanics of a triangle, creating a highly effective submission platform. The rear triangle creates a dilemma for the opponent - defending the choke exposes the trapped arm to attacks, while defending the arm allows progression to the rear naked choke or other back attacks. This position is particularly effective in no-gi grappling but can be equally devastating in the gi when properly executed. The rear triangle top position represents a sophisticated evolution of back control, offering superior control compared to standard seat belt positioning. By threading one leg under the opponent's armpit and locking a triangle around their neck and trapped arm, the top practitioner creates multiple layers of control that significantly reduce the opponent's defensive options. This position is often entered from standard back control when the opponent attempts to defend the rear naked choke by gripping their own hands together or when transitioning from turtle position. The configuration allows for seamless transitions to various submissions including the rear triangle choke itself, armbar variations, and traditional rear naked choke finishes. From a strategic perspective, the rear triangle top position exemplifies the principle of creating submission dilemmas - forcing the opponent to choose between equally bad defensive options.
 
+**Other side**: [[Positions/Triangle Control/Rear Triangle/Bottom|Rear Triangle from the bottom]] · **Both sides**: [[Positions/Triangle Control/Rear Triangle|Rear Triangle]]
+
 </section>
 
 
@@ -284,17 +286,17 @@ Rear Triangle Top is an advanced back control variation where the top practition
 
 
 **Else if opponent attempts to pull trapped arm free:**
-- Execute **[[Tighten Triangle Lock/Attacker|Tighten Triangle Lock]]** → [[Positions/Triangle Control/Rear Triangle]] (Probability: 70%)
+- Execute **Tighten Triangle Lock** → [[Positions/Triangle Control/Rear Triangle]] (Probability: 70%)
 - Execute **[[Transitions/Rear Triangle Choke Finish/Attacker|Rear Triangle Choke Finish]]** → [[game-over]] (Probability: 60%)
 
 
 **Else if opponent turns into triangle attempting escape:**
-- Execute **[[Extend Hips and Finish Triangle/Attacker|Extend Hips and Finish Triangle]]** → [[game-over]] (Probability: 55%)
+- Execute **Extend Hips and Finish Triangle** → [[game-over]] (Probability: 55%)
 
 
 **Else if opponent creates space by posting free arm:**
-- Execute **[[Submissions/Rear Naked Choke/Attacker|Rear Naked Choke]]** → [[game-over]] (Probability: 65%)
-- Execute **[[Attack Free Arm for Control/Attacker|Attack Free Arm for Control]]** → [[Positions/Gift Wrap]] (Probability: 50%)
+- Execute **[[Submissions/Rear Naked Choke|Rear Naked Choke]]** → [[game-over]] (Probability: 65%)
+- Execute **Attack Free Arm for Control** → [[Positions/Gift Wrap]] (Probability: 50%)
 
 
 

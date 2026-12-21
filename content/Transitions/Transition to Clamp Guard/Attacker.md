@@ -186,6 +186,8 @@ As the attacker executing the Transition to Clamp Guard, your objective is to in
 
 **From Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Transition to Clamp Guard/Defender|Transition to Clamp Guard as the defender]] · **Both sides**: [[Transitions/Transition to Clamp Guard|Transition to Clamp Guard]]
+
 </section>
 
 

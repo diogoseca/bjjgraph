@@ -186,6 +186,8 @@ Executing the Combat Base to Headquarters transition requires the top player to 
 
 **From Position**: [[Positions/Combat Base]] (Top)
 
+**Other side**: [[Transitions/Combat Base to Headquarters/Defender|Combat Base to Headquarters as the defender]] · **Both sides**: [[Transitions/Combat Base to Headquarters|Combat Base to Headquarters]]
+
 </section>
 
 

@@ -172,6 +172,8 @@ Timing is the critical variable in this defense. The three windows for successfu
 
 **Opponent's Starting Position**: [[Positions/Back Control/Standing Back Control]] (Top)
 
+**Other side**: [[Transitions/Takedown to Grounded Back Control/Attacker|Takedown to Grounded Back Control as the attacker]] · **Both sides**: [[Transitions/Takedown to Grounded Back Control|Takedown to Grounded Back Control]]
+
 </section>
 
 

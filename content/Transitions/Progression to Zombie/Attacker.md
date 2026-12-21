@@ -219,6 +219,8 @@ Continue to the New York arm wrap only after the inside hand has been cleared, k
 
 **From Position**: [[Positions/Rubber Guard/Mission Control]] (Bottom)
 
+**Other side**: [[Transitions/Progression to Zombie/Defender|Progression to Zombie as the defender]] · **Both sides**: [[Transitions/Progression to Zombie|Progression to Zombie]]
+
 </section>
 
 

@@ -184,6 +184,8 @@ This technique is particularly valuable because gogoplata attacks have become in
 
 **From Position**: [[Positions/Gogoplata Control]] (Top)
 
+**Other side**: [[Transitions/Shin Removal to Pass/Defender|Shin Removal to Pass as the defender]] · **Both sides**: [[Transitions/Shin Removal to Pass|Shin Removal to Pass]]
+
 </section>
 
 

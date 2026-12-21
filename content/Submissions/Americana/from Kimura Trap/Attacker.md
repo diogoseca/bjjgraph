@@ -208,6 +208,8 @@ Executing the Americana from Kimura Trap requires reading your opponent's defens
 **From Position**: [[Positions/Kimura Trap]] (Bottom)
 
 
+**Other side**: [[Submissions/Americana/from Kimura Trap/Defender|Americana from Kimura Trap as the defender]] · **Both sides**: [[Submissions/Americana/from Kimura Trap|Americana from Kimura Trap]]
+
 </section>
 
 

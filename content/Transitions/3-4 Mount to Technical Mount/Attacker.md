@@ -186,6 +186,8 @@ From the attacker's perspective, the 3-4 Mount to Technical Mount transition is 
 
 **From Position**: [[Positions/Mount/3-4 Mount]] (Top)
 
+**Other side**: [[Transitions/3-4 Mount to Technical Mount/Defender|3-4 Mount to Technical Mount as the defender]] · **Both sides**: [[Transitions/3-4 Mount to Technical Mount|3-4 Mount to Technical Mount]]
+
 </section>
 
 

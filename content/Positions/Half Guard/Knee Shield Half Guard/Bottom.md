@@ -188,6 +188,8 @@ Unlike traditional half guard where the top player can establish heavy crossface
 
 The knee shield half guard has become a cornerstone position in modern competitive BJJ, with world-class competitors demonstrating its effectiveness at the highest levels. The position offers multiple pathways to success: maintaining retention against pressure passers, sweeping aggressive opponents, or transitioning to more offensive guard systems when opportunities arise. Understanding the knee shield is essential for developing a complete defensive guard game.
 
+**Other side**: [[Positions/Half Guard/Knee Shield Half Guard/Top|Knee Shield Half Guard from the top]] · **Both sides**: [[Positions/Half Guard/Knee Shield Half Guard|Knee Shield Half Guard]]
+
 </section>
 
 
@@ -278,7 +280,7 @@ The knee shield half guard has become a cornerstone position in modern competiti
 
 
 **If opponent establishes underhook and attempts to consolidate position:**
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 45%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 45%)
 - Execute **[[Transitions/Half Guard to Back Take/Attacker|Half Guard to Back Take]]** → [[Positions/Back Control]] (Probability: 42%)
 
 

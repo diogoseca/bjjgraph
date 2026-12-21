@@ -192,6 +192,8 @@ Attacking with the armbar from New York requires precise timing and hip mechanic
 
 **From Position**: [[Positions/Rubber Guard/New York]] (Bottom)
 
+**Other side**: [[Transitions/Armbar from New York/Defender|Armbar from New York as the defender]] · **Both sides**: [[Transitions/Armbar from New York|Armbar from New York]]
+
 </section>
 
 

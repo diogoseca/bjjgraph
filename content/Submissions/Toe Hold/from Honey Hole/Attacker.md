@@ -208,6 +208,8 @@ Executing the toe hold from Honey Hole requires maintaining your inside leg tria
 **From Position**: [[Positions/Ashi Garami/Honey Hole]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from Honey Hole/Defender|Toe Hold from Honey Hole as the defender]] · **Both sides**: [[Submissions/Toe Hold/from Honey Hole|Toe Hold from Honey Hole]]
+
 </section>
 
 

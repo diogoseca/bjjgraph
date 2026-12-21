@@ -160,6 +160,8 @@ As the defender against Strip Russian Leg Lasso, your objective is to maintain y
 
 **Opponent's Starting Position**: [[Positions/Lasso Guard/Russian Leg Lasso]] (Top)
 
+**Other side**: [[Transitions/Strip Russian Leg Lasso/Attacker|Strip Russian Leg Lasso as the attacker]] · **Both sides**: [[Transitions/Strip Russian Leg Lasso|Strip Russian Leg Lasso]]
+
 </section>
 
 

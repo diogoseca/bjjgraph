@@ -213,6 +213,8 @@ As the attacker executing the Leg Extraction Pass, your objective is to dismantl
 
 **From Position**: [[Positions/Leg Entanglement]] (Top)
 
+**Other side**: [[Transitions/Leg Extraction Pass/Defender|Leg Extraction Pass as the defender]] · **Both sides**: [[Transitions/Leg Extraction Pass|Leg Extraction Pass]]
+
 </section>
 
 

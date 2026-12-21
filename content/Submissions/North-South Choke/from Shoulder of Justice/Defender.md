@@ -182,6 +182,8 @@ Defending the North-South Choke from Shoulder of Justice requires recognizing th
 **Opponent's Starting Position**: [[Positions/Shoulder of Justice]] (Top)
 
 
+**Other side**: [[Submissions/North-South Choke/from Shoulder of Justice/Attacker|North-South Choke from Shoulder of Justice as the attacker]] · **Both sides**: [[Submissions/North-South Choke/from Shoulder of Justice|North-South Choke from Shoulder of Justice]]
+
 </section>
 
 

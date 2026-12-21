@@ -193,6 +193,8 @@ The key defensive principle is that earlier recognition leads to easier defense.
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Top)
 
+**Other side**: [[Transitions/High Crotch/Attacker|High Crotch as the attacker]] · **Both sides**: [[Transitions/High Crotch|High Crotch]]
+
 </section>
 
 

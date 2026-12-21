@@ -164,6 +164,8 @@ Successful defense requires proactive control maintenance rather than reactive s
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Single Leg X Recovery/Attacker|Single Leg X Recovery as the attacker]] · **Both sides**: [[Transitions/Single Leg X Recovery|Single Leg X Recovery]]
+
 </section>
 
 

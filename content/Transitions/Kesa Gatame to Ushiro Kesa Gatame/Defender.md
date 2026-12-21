@@ -183,6 +183,8 @@ The defender must understand that once Ushiro Kesa Gatame is fully established w
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
 
+**Other side**: [[Transitions/Kesa Gatame to Ushiro Kesa Gatame/Attacker|Kesa Gatame to Ushiro Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Kesa Gatame to Ushiro Kesa Gatame|Kesa Gatame to Ushiro Kesa Gatame]]
+
 </section>
 
 

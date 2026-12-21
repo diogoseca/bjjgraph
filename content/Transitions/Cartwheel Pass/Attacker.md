@@ -184,6 +184,8 @@ Strategically, the Cartwheel Pass functions best as a surprise element within yo
 
 **From Position**: [[Positions/Inverted Guard]] (Top)
 
+**Other side**: [[Transitions/Cartwheel Pass/Defender|Cartwheel Pass as the defender]] · **Both sides**: [[Transitions/Cartwheel Pass|Cartwheel Pass]]
+
 </section>
 
 

@@ -181,6 +181,8 @@ Defending the overhook sweep requires understanding both the mechanical prerequi
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Overhook Sweep/Attacker|Overhook Sweep as the attacker]] · **Both sides**: [[Transitions/Overhook Sweep|Overhook Sweep]]
+
 </section>
 
 

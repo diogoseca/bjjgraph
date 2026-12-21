@@ -181,6 +181,8 @@ Defending the KOB to Mount transition requires recognizing the top player's inte
 
 **Opponent's Starting Position**: [[Positions/Knee on Belly]] (Top)
 
+**Other side**: [[Transitions/KOB to Mount/Attacker|KOB to Mount as the attacker]] · **Both sides**: [[Transitions/KOB to Mount|KOB to Mount]]
+
 </section>
 
 

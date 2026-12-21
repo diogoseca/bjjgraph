@@ -190,6 +190,8 @@ Strategically, this escape keeps you on your back with your legs as your primary
 
 **From Position**: [[Positions/North-South]] (Bottom)
 
+**Other side**: [[Transitions/Explosive Bridge to Guard Recovery/Defender|Explosive Bridge to Guard Recovery as the defender]] · **Both sides**: [[Transitions/Explosive Bridge to Guard Recovery|Explosive Bridge to Guard Recovery]]
+
 </section>
 
 

@@ -230,6 +230,8 @@ A failed Aoki entry does not justify changing targets while the foot remains twi
 **From Position**: [[Positions/Ashi Garami]] (Bottom)
 
 
+**Other side**: [[Submissions/Aoki Lock/from Ashi Garami/Defender|Aoki Lock from Ashi Garami as the defender]] · **Both sides**: [[Submissions/Aoki Lock/from Ashi Garami|Aoki Lock from Ashi Garami]]
+
 </section>
 
 

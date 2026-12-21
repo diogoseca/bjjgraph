@@ -172,6 +172,8 @@ Strategically, if the lockdown is compromised despite your best defensive effort
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Electric Chair]] (Top)
 
+**Other side**: [[Transitions/Lockdown Break and Pass/Attacker|Lockdown Break and Pass as the attacker]] · **Both sides**: [[Transitions/Lockdown Break and Pass|Lockdown Break and Pass]]
+
 </section>
 
 

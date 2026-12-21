@@ -160,6 +160,8 @@ As the top player in side control, your opponent's shrimp escape is the single m
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Shrimp Escape/Attacker|Shrimp Escape as the attacker]] · **Both sides**: [[Transitions/Shrimp Escape|Shrimp Escape]]
+
 </section>
 
 

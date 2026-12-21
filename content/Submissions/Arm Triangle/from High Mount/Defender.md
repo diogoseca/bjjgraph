@@ -202,6 +202,8 @@ Defending the arm triangle from high mount requires recognizing the setup before
 **Opponent's Starting Position**: [[Positions/Mount/High Mount]] (Top)
 
 
+**Other side**: [[Submissions/Arm Triangle/from High Mount/Attacker|Arm Triangle from High Mount as the attacker]] · **Both sides**: [[Submissions/Arm Triangle/from High Mount|Arm Triangle from High Mount]]
+
 </section>
 
 

@@ -185,6 +185,8 @@ For experienced practitioners, Deashi Harai defense also involves understanding 
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Deashi Harai/Attacker|Deashi Harai as the attacker]] · **Both sides**: [[Transitions/Deashi Harai|Deashi Harai]]
+
 </section>
 
 

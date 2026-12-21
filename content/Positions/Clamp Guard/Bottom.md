@@ -188,6 +188,8 @@ The position is particularly effective in no-gi grappling and MMA because it doe
 
 Clamp Guard operates on the principle of limb isolation. By removing one arm from the opponent's defensive framework, every subsequent attack becomes higher percentage. The position rewards creative guard players who can maintain the clamp under dynamic movement while cycling through submission and sweep threats. From the top player's perspective, the position demands immediate arm extraction because it only deteriorates with time — every second the arm remains trapped allows the guard player to deepen control and set up increasingly dangerous attacks.
 
+**Other side**: [[Positions/Clamp Guard/Top|Clamp Guard from the top]] · **Both sides**: [[Positions/Clamp Guard|Clamp Guard]]
+
 </section>
 
 

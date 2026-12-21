@@ -213,6 +213,8 @@ The finishing phase offers multiple options depending on the opponent's defensiv
 
 **From Position**: [[Positions/Clinch]] (Top)
 
+**Other side**: [[Transitions/High Crotch/Defender|High Crotch as the defender]] · **Both sides**: [[Transitions/High Crotch|High Crotch]]
+
 </section>
 
 

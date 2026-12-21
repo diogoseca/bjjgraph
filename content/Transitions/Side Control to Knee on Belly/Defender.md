@@ -183,6 +183,8 @@ Defending the Side Control to Knee on Belly transition requires recognizing the 
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
+**Other side**: [[Transitions/Side Control to Knee on Belly/Attacker|Side Control to Knee on Belly as the attacker]] · **Both sides**: [[Transitions/Side Control to Knee on Belly|Side Control to Knee on Belly]]
+
 </section>
 
 

@@ -190,6 +190,8 @@ Critical safety awareness is non-negotiable when defending kneebars from the Sad
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Saddle]] (Top)
 
 
+**Other side**: [[Submissions/Kneebar/from Saddle/Attacker|Kneebar from Saddle as the attacker]] · **Both sides**: [[Submissions/Kneebar/from Saddle|Kneebar from Saddle]]
+
 </section>
 
 

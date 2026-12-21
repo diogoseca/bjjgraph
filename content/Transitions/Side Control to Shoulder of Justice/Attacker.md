@@ -207,6 +207,8 @@ As the attacker executing the Transition to Shoulder of Justice, your objective 
 
 **From Position**: [[Positions/Side Control]] (Top)
 
+**Other side**: [[Transitions/Side Control to Shoulder of Justice/Defender|Side Control to Shoulder of Justice as the defender]] · **Both sides**: [[Transitions/Side Control to Shoulder of Justice|Side Control to Shoulder of Justice]]
+
 </section>
 
 

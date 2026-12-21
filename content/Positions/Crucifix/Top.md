@@ -188,6 +188,8 @@ From a strategic perspective, Crucifix Top represents the systematic application
 
 Mastery of Crucifix Top requires understanding precise weight distribution to prevent rolling escapes, maintaining constant pressure on both trapped arms, and the ability to transition smoothly between submission attempts without releasing core positional controls. The position can be entered from back control, turtle attacks, failed guard passes, or scrambles where arm isolation opportunities present themselves. Advanced practitioners use the crucifix not only as a finishing position but as a control platform that creates psychological pressure and forces opponents into defensive errors that open additional attack opportunities.
 
+**Other side**: [[Positions/Crucifix/Bottom|Crucifix from the bottom]] · **Both sides**: [[Positions/Crucifix|Crucifix]]
+
 </section>
 
 
@@ -264,13 +266,13 @@ Mastery of Crucifix Top requires understanding precise weight distribution to pr
 <p class="section-subtitle">What should you do from Crucifix (Top)?</p>
 
 **If opponent is flat on back with both arms fully controlled and neck exposed:**
-- Execute **[[Submissions/Rear Naked Choke/Attacker|Rear Naked Choke]]** → [[game-over]] (Probability: 85%)
+- Execute **[[Submissions/Rear Naked Choke|Rear Naked Choke]]** → [[game-over]] (Probability: 85%)
 - Execute **[[Submissions/Neck Crank/from Twister Control/Attacker|Neck Crank from Twister Control]]** → [[game-over]] (Probability: 80%)
 
 
 **If opponent tucks chin and defends neck aggressively:**
 - Execute **[[Transitions/Armbar on Free Arm/Attacker|Armbar on Free Arm]]** → [[game-over]] (Probability: 75%)
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[game-over]] (Probability: 70%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[game-over]] (Probability: 70%)
 
 
 **If opponent creates space and begins to extract trapped arm:**
@@ -279,7 +281,7 @@ Mastery of Crucifix Top requires understanding precise weight distribution to pr
 
 
 **If opponent attempts to roll or bridge explosively:**
-- Execute **[[Submissions/Rear Naked Choke/Attacker|Rear Naked Choke]]** → [[game-over]] (Probability: 70%)
+- Execute **[[Submissions/Rear Naked Choke|Rear Naked Choke]]** → [[game-over]] (Probability: 70%)
 - Execute **[[Transitions/Side Control to Mount/Attacker|Side Control to Mount]]** → [[Positions/Mount]] (Probability: 75%)
 
 

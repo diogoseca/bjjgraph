@@ -192,6 +192,8 @@ Executing the Trap and Roll from S Mount requires the bottom player to transform
 
 **From Position**: [[Positions/Mount/S Mount]] (Bottom)
 
+**Other side**: [[Transitions/Trap and Roll from S Mount/Defender|Trap and Roll from S Mount as the defender]] · **Both sides**: [[Transitions/Trap and Roll from S Mount|Trap and Roll from S Mount]]
+
 </section>
 
 

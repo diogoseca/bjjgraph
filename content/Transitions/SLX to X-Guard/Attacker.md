@@ -217,6 +217,8 @@ The SLX to X-Guard transition is executed by the bottom player who already has S
 
 **From Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/SLX to X-Guard/Defender|SLX to X-Guard as the defender]] · **Both sides**: [[Transitions/SLX to X-Guard|SLX to X-Guard]]
+
 </section>
 
 

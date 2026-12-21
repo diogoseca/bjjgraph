@@ -184,6 +184,8 @@ The transition works best when chained with other front headlock threats. If you
 
 **From Position**: [[Positions/Front Headlock]] (Top)
 
+**Other side**: [[Transitions/Arm Triangle from Front Headlock/Defender|Arm Triangle from Front Headlock as the defender]] · **Both sides**: [[Transitions/Arm Triangle from Front Headlock|Arm Triangle from Front Headlock]]
+
 </section>
 
 

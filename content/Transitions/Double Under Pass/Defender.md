@@ -205,6 +205,8 @@ The key mechanical principle for the defender is that hip mobility defeats chest
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Top)
 
+**Other side**: [[Transitions/Double Under Pass/Attacker|Double Under Pass as the attacker]] · **Both sides**: [[Transitions/Double Under Pass|Double Under Pass]]
+
 </section>
 
 

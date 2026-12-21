@@ -217,6 +217,8 @@ The Arm Drag to Back from the attacker's perspective is about converting grip co
 
 **From Position**: [[Positions/Butterfly Guard]] (Bottom)
 
+**Other side**: [[Transitions/Arm Drag to Back/Defender|Arm Drag to Back as the defender]] · **Both sides**: [[Transitions/Arm Drag to Back|Arm Drag to Back]]
+
 </section>
 
 

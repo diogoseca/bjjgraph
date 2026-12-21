@@ -205,6 +205,8 @@ The technique requires precise timing and mechanical understanding. Unlike strai
 
 **From Position**: [[Positions/Rubber Guard/Meathook]] (Bottom)
 
+**Other side**: [[Transitions/Baratoplata Setup/Defender|Baratoplata Setup as the defender]] · **Both sides**: [[Transitions/Baratoplata Setup|Baratoplata Setup]]
+
 </section>
 
 

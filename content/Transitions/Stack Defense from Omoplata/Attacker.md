@@ -207,6 +207,8 @@ As the attacker executing the stack defense, you are the practitioner who has es
 
 **From Position**: [[Positions/Omoplata Control]] (Bottom)
 
+**Other side**: [[Transitions/Stack Defense from Omoplata/Defender|Stack Defense from Omoplata as the defender]] · **Both sides**: [[Transitions/Stack Defense from Omoplata|Stack Defense from Omoplata]]
+
 </section>
 
 

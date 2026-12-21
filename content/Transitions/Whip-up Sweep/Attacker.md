@@ -211,6 +211,8 @@ Strategically, the whip-up sweep creates a binary dilemma when paired with the O
 
 **From Position**: [[Positions/Half Guard/Lockdown]] (Bottom)
 
+**Other side**: [[Transitions/Whip-up Sweep/Defender|Whip-up Sweep as the defender]] · **Both sides**: [[Transitions/Whip-up Sweep|Whip-up Sweep]]
+
 </section>
 
 

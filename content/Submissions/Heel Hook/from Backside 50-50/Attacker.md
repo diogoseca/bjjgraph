@@ -228,6 +228,8 @@ Attacking the heel hook from Backside 50-50 bottom demands a fundamentally diffe
 **From Position**: [[Positions/Ashi Garami/Backside 50-50]] (Bottom)
 
 
+**Other side**: [[Submissions/Heel Hook/from Backside 50-50/Defender|Heel Hook from Backside 50-50 as the defender]] · **Both sides**: [[Submissions/Heel Hook/from Backside 50-50|Heel Hook from Backside 50-50]]
+
 </section>
 
 

@@ -203,6 +203,8 @@ Mechanically, you anchor the wrist with a pistol grip, underhook the elbow to yo
 
 **From Position**: [[Positions/North-South]] (Top)
 
+**Other side**: [[Transitions/Armbar from North-South/Defender|Armbar from North-South as the defender]] · **Both sides**: [[Transitions/Armbar from North-South|Armbar from North-South]]
+
 </section>
 
 

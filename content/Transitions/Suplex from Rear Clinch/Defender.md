@@ -183,6 +183,8 @@ As the defender against a Suplex from Rear Clinch, your immediate priority is pr
 
 **Opponent's Starting Position**: [[Positions/Standing Rear Clinch]] (Top)
 
+**Other side**: [[Transitions/Suplex from Rear Clinch/Attacker|Suplex from Rear Clinch as the attacker]] · **Both sides**: [[Transitions/Suplex from Rear Clinch|Suplex from Rear Clinch]]
+
 </section>
 
 

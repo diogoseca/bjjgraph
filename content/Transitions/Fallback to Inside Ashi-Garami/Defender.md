@@ -156,6 +156,8 @@ The defender's primary objective during this transition is to escape the leg ent
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Saddle]] (Top)
 
+**Other side**: [[Transitions/Fallback to Inside Ashi-Garami/Attacker|Fallback to Inside Ashi-Garami as the attacker]] · **Both sides**: [[Transitions/Fallback to Inside Ashi-Garami|Fallback to Inside Ashi-Garami]]
+
 </section>
 
 

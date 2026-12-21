@@ -189,6 +189,8 @@ The defender in this scenario is the practitioner whose shoulder is trapped in t
 
 **Opponent's Starting Position**: [[Positions/Omoplata Control]] (Bottom)
 
+**Other side**: [[Transitions/Stack Defense from Omoplata/Attacker|Stack Defense from Omoplata as the attacker]] · **Both sides**: [[Transitions/Stack Defense from Omoplata|Stack Defense from Omoplata]]
+
 </section>
 
 

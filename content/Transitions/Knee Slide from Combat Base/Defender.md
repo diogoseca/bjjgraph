@@ -183,6 +183,8 @@ Defending the Knee Slide from Combat Base requires early recognition of the pass
 
 **Opponent's Starting Position**: [[Positions/Combat Base]] (Top)
 
+**Other side**: [[Transitions/Knee Slide from Combat Base/Attacker|Knee Slide from Combat Base as the attacker]] · **Both sides**: [[Transitions/Knee Slide from Combat Base|Knee Slide from Combat Base]]
+
 </section>
 
 

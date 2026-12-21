@@ -227,6 +227,8 @@ The Forward Roll from the attacker (executor) perspective is a dynamic escape te
 
 **From Position**: [[Positions/Turtle]] (Bottom)
 
+**Other side**: [[Transitions/Forward Roll/Defender|Forward Roll as the defender]] · **Both sides**: [[Transitions/Forward Roll|Forward Roll]]
+
 </section>
 
 

@@ -201,6 +201,8 @@ Defending the transition to Kesa Gatame requires recognizing the specific prepar
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
+**Other side**: [[Transitions/Side Control to Kesa Gatame/Attacker|Side Control to Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Side Control to Kesa Gatame|Side Control to Kesa Gatame]]
+
 </section>
 
 

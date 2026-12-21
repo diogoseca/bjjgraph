@@ -153,6 +153,8 @@ Defending the Rear Naked Choke from Crucifix demands immediate action within an 
 **Opponent's Starting Position**: [[Positions/Crucifix]] (Top)
 
 
+**Other side**: [[Submissions/Rear Naked Choke/from Crucifix/Attacker|Rear Naked Choke from Crucifix as the attacker]] · **Both sides**: [[Submissions/Rear Naked Choke/from Crucifix|Rear Naked Choke from Crucifix]]
+
 </section>
 
 

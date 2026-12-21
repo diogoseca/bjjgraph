@@ -160,6 +160,8 @@ From the defender's perspective, the opponent's transition from Knee on Belly to
 
 **Opponent's Starting Position**: [[Positions/Knee on Belly]] (Top)
 
+**Other side**: [[Transitions/KOB to Side Control/Attacker|KOB to Side Control as the attacker]] · **Both sides**: [[Transitions/KOB to Side Control|KOB to Side Control]]
+
 </section>
 
 

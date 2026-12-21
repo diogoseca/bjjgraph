@@ -209,6 +209,8 @@ This counter is high-percentage because it is reactive and timing-based rather t
 
 **From Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Half Guard Whizzer Counter/Defender|Half Guard Whizzer Counter as the defender]] · **Both sides**: [[Transitions/Half Guard Whizzer Counter|Half Guard Whizzer Counter]]
+
 </section>
 
 

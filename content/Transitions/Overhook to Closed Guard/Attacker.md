@@ -186,6 +186,8 @@ As the attacker executing the Overhook to Closed Guard transition, your objectiv
 
 **From Position**: [[Positions/Overhook Guard]] (Bottom)
 
+**Other side**: [[Transitions/Overhook to Closed Guard/Defender|Overhook to Closed Guard as the defender]] · **Both sides**: [[Transitions/Overhook to Closed Guard|Overhook to Closed Guard]]
+
 </section>
 
 

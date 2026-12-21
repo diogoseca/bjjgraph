@@ -152,6 +152,8 @@ As the defender against the Sweep from Inside Sankaku, you are the top player ma
 
 **Opponent's Starting Position**: [[Positions/Inside Sankaku]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Inside Sankaku/Attacker|Sweep from Inside Sankaku as the attacker]] · **Both sides**: [[Transitions/Sweep from Inside Sankaku|Sweep from Inside Sankaku]]
+
 </section>
 
 

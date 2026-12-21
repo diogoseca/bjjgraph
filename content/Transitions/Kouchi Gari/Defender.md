@@ -185,6 +185,8 @@ Defending Kouchi Gari requires understanding that the throw's power comes primar
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Top)
 
+**Other side**: [[Transitions/Kouchi Gari/Attacker|Kouchi Gari as the attacker]] · **Both sides**: [[Transitions/Kouchi Gari|Kouchi Gari]]
+
 </section>
 
 

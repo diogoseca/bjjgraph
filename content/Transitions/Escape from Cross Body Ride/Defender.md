@@ -146,6 +146,8 @@ Defending against the Escape from Cross Body Ride means maintaining your dominan
 
 **Opponent's Starting Position**: [[Positions/Cross Body Ride]] (Bottom)
 
+**Other side**: [[Transitions/Escape from Cross Body Ride/Attacker|Escape from Cross Body Ride as the attacker]] · **Both sides**: [[Transitions/Escape from Cross Body Ride|Escape from Cross Body Ride]]
+
 </section>
 
 

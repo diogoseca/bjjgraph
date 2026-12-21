@@ -208,6 +208,8 @@ Finishing the arm triangle from side control demands precise weight distribution
 **From Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Arm Triangle/from Side Control/Defender|Arm Triangle from Side Control as the defender]] · **Both sides**: [[Submissions/Arm Triangle/from Side Control|Arm Triangle from Side Control]]
+
 </section>
 
 

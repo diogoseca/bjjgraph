@@ -160,6 +160,8 @@ From the defender's perspective, the High Mount to S Mount transition represents
 
 **Opponent's Starting Position**: [[Positions/Mount/High Mount]] (Top)
 
+**Other side**: [[Transitions/High Mount to S Mount/Attacker|High Mount to S Mount as the attacker]] · **Both sides**: [[Transitions/High Mount to S Mount|High Mount to S Mount]]
+
 </section>
 
 

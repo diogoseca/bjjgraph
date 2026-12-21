@@ -213,6 +213,8 @@ The attacker in the Backstep from Single Leg X is the top player trapped in the 
 
 **From Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Top)
 
+**Other side**: [[Transitions/Backstep from Single Leg X/Defender|Backstep from Single Leg X as the defender]] · **Both sides**: [[Transitions/Backstep from Single Leg X|Backstep from Single Leg X]]
+
 </section>
 
 

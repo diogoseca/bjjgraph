@@ -168,6 +168,8 @@ Defending the tarikoplata requires recognizing the threat early and acting decis
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Tarikoplata/from Closed Guard/Attacker|Tarikoplata from Closed Guard as the attacker]] · **Both sides**: [[Submissions/Tarikoplata/from Closed Guard|Tarikoplata from Closed Guard]]
+
 </section>
 
 

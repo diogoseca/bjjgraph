@@ -203,6 +203,8 @@ The transition's value extends beyond the points scored. Knee on Belly serves as
 
 **From Position**: [[Positions/Side Control]] (Top)
 
+**Other side**: [[Transitions/Knee on Belly/Defender|Knee on Belly as the defender]] · **Both sides**: [[Transitions/Knee on Belly|Knee on Belly]]
+
 </section>
 
 

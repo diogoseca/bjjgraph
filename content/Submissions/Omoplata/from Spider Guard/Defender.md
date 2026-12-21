@@ -174,6 +174,8 @@ Defending the Omoplata from Spider Guard requires understanding both early preve
 **Opponent's Starting Position**: [[Positions/Spider Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Omoplata/from Spider Guard/Attacker|Omoplata from Spider Guard as the attacker]] · **Both sides**: [[Submissions/Omoplata/from Spider Guard|Omoplata from Spider Guard]]
+
 </section>
 
 

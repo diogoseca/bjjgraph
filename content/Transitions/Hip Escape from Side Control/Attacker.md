@@ -237,6 +237,8 @@ As the bottom player executing the hip escape from consolidated side control, yo
 
 **From Position**: [[Positions/Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Hip Escape from Side Control/Defender|Hip Escape from Side Control as the defender]] · **Both sides**: [[Transitions/Hip Escape from Side Control|Hip Escape from Side Control]]
+
 </section>
 
 

@@ -152,6 +152,8 @@ As the defender against this sweep, you are the top player in pocket half guard 
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Pocket Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Pocket Half Guard/Attacker|Sweep from Pocket Half Guard as the attacker]] · **Both sides**: [[Transitions/Sweep from Pocket Half Guard|Sweep from Pocket Half Guard]]
+
 </section>
 
 

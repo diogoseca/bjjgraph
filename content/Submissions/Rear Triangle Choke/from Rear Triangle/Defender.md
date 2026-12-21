@@ -190,6 +190,8 @@ Defending the rear triangle choke from the rear triangle position demands immedi
 **Opponent's Starting Position**: [[Positions/Triangle Control/Rear Triangle]] (Top)
 
 
+**Other side**: [[Submissions/Rear Triangle Choke/from Rear Triangle/Attacker|Rear Triangle Choke from Rear Triangle as the attacker]] · **Both sides**: [[Submissions/Rear Triangle Choke/from Rear Triangle|Rear Triangle Choke from Rear Triangle]]
+
 </section>
 
 

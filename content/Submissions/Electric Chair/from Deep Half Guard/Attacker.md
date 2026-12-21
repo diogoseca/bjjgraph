@@ -212,6 +212,8 @@ Historically developed and refined within the 10th Planet system, the Electric C
 **From Position**: [[Positions/Half Guard/Deep Half Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Electric Chair/from Deep Half Guard/Defender|Electric Chair from Deep Half Guard as the defender]] · **Both sides**: [[Submissions/Electric Chair/from Deep Half Guard|Electric Chair from Deep Half Guard]]
+
 </section>
 
 

@@ -182,6 +182,8 @@ Defending the Mounted Crucifix Armbar presents unique challenges because your no
 **Opponent's Starting Position**: [[Positions/Mount/Mounted Crucifix]] (Top)
 
 
+**Other side**: [[Submissions/Mounted Crucifix Armbar/from Mounted Crucifix/Attacker|Mounted Crucifix Armbar from Mounted Crucifix as the attacker]] · **Both sides**: [[Submissions/Mounted Crucifix Armbar/from Mounted Crucifix|Mounted Crucifix Armbar from Mounted Crucifix]]
+
 </section>
 
 

@@ -216,6 +216,8 @@ Defensive hierarchy follows a strict sequence: prevent arm isolation first, disr
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
 
 
+**Other side**: [[Submissions/Armbar/from Mount/Attacker|Armbar from Mount as the attacker]] · **Both sides**: [[Submissions/Armbar/from Mount|Armbar from Mount]]
+
 </section>
 
 

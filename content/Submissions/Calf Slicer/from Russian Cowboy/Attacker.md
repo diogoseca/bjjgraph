@@ -212,6 +212,8 @@ Attacking with the calf slicer from Russian Cowboy requires precise timing of th
 **From Position**: [[Positions/Russian Cowboy]] (Top)
 
 
+**Other side**: [[Submissions/Calf Slicer/from Russian Cowboy/Defender|Calf Slicer from Russian Cowboy as the defender]] · **Both sides**: [[Submissions/Calf Slicer/from Russian Cowboy|Calf Slicer from Russian Cowboy]]
+
 </section>
 
 

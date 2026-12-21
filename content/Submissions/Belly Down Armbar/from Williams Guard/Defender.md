@@ -186,6 +186,8 @@ Defending the belly down armbar from Williams Guard requires early recognition a
 **Opponent's Starting Position**: [[Positions/Williams Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from Williams Guard/Attacker|Belly Down Armbar from Williams Guard as the attacker]] · **Both sides**: [[Submissions/Belly Down Armbar/from Williams Guard|Belly Down Armbar from Williams Guard]]
+
 </section>
 
 

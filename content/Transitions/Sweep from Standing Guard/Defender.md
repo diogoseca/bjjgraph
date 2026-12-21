@@ -181,6 +181,8 @@ Defending against sweeps from Standing Guard is essential for any practitioner w
 
 **Opponent's Starting Position**: [[Positions/Standing Guard]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Standing Guard/Attacker|Sweep from Standing Guard as the attacker]] · **Both sides**: [[Transitions/Sweep from Standing Guard|Sweep from Standing Guard]]
+
 </section>
 
 

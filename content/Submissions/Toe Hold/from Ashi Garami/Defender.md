@@ -182,6 +182,8 @@ Defending the toe hold from Ashi Garami requires immediate recognition of the fi
 **Opponent's Starting Position**: [[Positions/Ashi Garami]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from Ashi Garami/Attacker|Toe Hold from Ashi Garami as the attacker]] · **Both sides**: [[Submissions/Toe Hold/from Ashi Garami|Toe Hold from Ashi Garami]]
+
 </section>
 
 

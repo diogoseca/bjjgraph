@@ -152,6 +152,8 @@ When your opponent deploys the Boot Defense against your toe hold, you face a ti
 
 **Opponent's Starting Position**: [[Positions/Toe Hold Control]] (Bottom)
 
+**Other side**: [[Transitions/Boot Defense from Toe Hold/Attacker|Boot Defense from Toe Hold as the attacker]] · **Both sides**: [[Transitions/Boot Defense from Toe Hold|Boot Defense from Toe Hold]]
+
 </section>
 
 

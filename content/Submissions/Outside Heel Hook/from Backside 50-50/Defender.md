@@ -182,6 +182,8 @@ Defending the Outside Heel Hook from Backside 50-50 is one of the most challengi
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Backside 50-50]] (Top)
 
 
+**Other side**: [[Submissions/Outside Heel Hook/from Backside 50-50/Attacker|Outside Heel Hook from Backside 50-50 as the attacker]] · **Both sides**: [[Submissions/Outside Heel Hook/from Backside 50-50|Outside Heel Hook from Backside 50-50]]
+
 </section>
 
 

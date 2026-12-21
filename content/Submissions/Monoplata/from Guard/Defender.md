@@ -161,6 +161,8 @@ Defending the Monoplata from Guard requires early recognition and immediate acti
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Monoplata/from Guard/Attacker|Monoplata from Guard as the attacker]] · **Both sides**: [[Submissions/Monoplata/from Guard|Monoplata from Guard]]
+
 </section>
 
 

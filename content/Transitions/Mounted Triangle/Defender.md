@@ -189,6 +189,8 @@ Defending the Mounted Triangle requires calm technical execution under extreme p
 
 **Opponent's Starting Position**: [[Positions/Mount/Modified Mount]] (Top)
 
+**Other side**: [[Transitions/Mounted Triangle/Attacker|Mounted Triangle as the attacker]] · **Both sides**: [[Transitions/Mounted Triangle|Mounted Triangle]]
+
 </section>
 
 

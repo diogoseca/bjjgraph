@@ -207,6 +207,8 @@ The belly down armbar transition from the attacker's perspective requires decisi
 
 **From Position**: [[Positions/Armbar Control]] (Top)
 
+**Other side**: [[Transitions/Belly Down Armbar Transition/Defender|Belly Down Armbar Transition as the defender]] · **Both sides**: [[Transitions/Belly Down Armbar Transition|Belly Down Armbar Transition]]
+
 </section>
 
 

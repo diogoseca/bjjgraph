@@ -190,6 +190,8 @@ Strategically, the Counter Heel Hook represents the highest-level defensive opti
 
 **From Position**: [[Positions/Ashi Garami/50-50 Guard]] (Bottom)
 
+**Other side**: [[Transitions/Counter heel hook/Defender|Counter heel hook as the defender]] · **Both sides**: [[Transitions/Counter heel hook|Counter heel hook]]
+
 </section>
 
 

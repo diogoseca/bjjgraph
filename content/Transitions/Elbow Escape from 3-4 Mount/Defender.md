@@ -181,6 +181,8 @@ As the top player defending against the Elbow Escape from 3-4 Mount, your object
 
 **Opponent's Starting Position**: [[Positions/Mount/3-4 Mount]] (Bottom)
 
+**Other side**: [[Transitions/Elbow Escape from 3-4 Mount/Attacker|Elbow Escape from 3-4 Mount as the attacker]] · **Both sides**: [[Transitions/Elbow Escape from 3-4 Mount|Elbow Escape from 3-4 Mount]]
+
 </section>
 
 

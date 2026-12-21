@@ -183,6 +183,8 @@ Defending the Transition to Shoulder of Justice requires recognizing the attack 
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
+**Other side**: [[Transitions/Side Control to Shoulder of Justice/Attacker|Side Control to Shoulder of Justice as the attacker]] · **Both sides**: [[Transitions/Side Control to Shoulder of Justice|Side Control to Shoulder of Justice]]
+
 </section>
 
 

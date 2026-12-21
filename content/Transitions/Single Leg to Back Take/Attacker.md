@@ -209,6 +209,8 @@ The attacker must understand that this is not a forced technique but an opportun
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Single Leg to Back Take/Defender|Single Leg to Back Take as the defender]] · **Both sides**: [[Transitions/Single Leg to Back Take|Single Leg to Back Take]]
+
 </section>
 
 

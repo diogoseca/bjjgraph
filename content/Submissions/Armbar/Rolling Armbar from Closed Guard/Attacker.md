@@ -202,6 +202,8 @@ The Rolling Armbar represents one of the most dynamic and technically sophistica
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Armbar/Rolling Armbar from Closed Guard/Defender|Rolling Armbar from Closed Guard as the defender]] · **Both sides**: [[Submissions/Armbar/Rolling Armbar from Closed Guard|Rolling Armbar from Closed Guard]]
+
 </section>
 
 

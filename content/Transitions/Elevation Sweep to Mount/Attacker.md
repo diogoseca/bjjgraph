@@ -184,6 +184,8 @@ This sweep integrates naturally into the Reverse X-Guard attack system, function
 
 **From Position**: [[Positions/X-Guard/Reverse X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Elevation Sweep to Mount/Defender|Elevation Sweep to Mount as the defender]] · **Both sides**: [[Transitions/Elevation Sweep to Mount|Elevation Sweep to Mount]]
+
 </section>
 
 

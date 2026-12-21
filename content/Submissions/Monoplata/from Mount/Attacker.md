@@ -222,6 +222,8 @@ The Monoplata from Mount is an advanced shoulder lock submission that combines e
 **From Position**: [[Positions/Mount]] (Top)
 
 
+**Other side**: [[Submissions/Monoplata/from Mount/Defender|Monoplata from Mount as the defender]] · **Both sides**: [[Submissions/Monoplata/from Mount|Monoplata from Mount]]
+
 </section>
 
 

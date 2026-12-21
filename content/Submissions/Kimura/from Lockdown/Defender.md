@@ -174,6 +174,8 @@ Defending the Kimura from Lockdown requires addressing both the shoulder lock th
 **Opponent's Starting Position**: [[Positions/Half Guard/Lockdown]] (Bottom)
 
 
+**Other side**: [[Submissions/Kimura/from Lockdown/Attacker|Kimura from Lockdown as the attacker]] · **Both sides**: [[Submissions/Kimura/from Lockdown|Kimura from Lockdown]]
+
 </section>
 
 

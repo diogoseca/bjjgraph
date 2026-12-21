@@ -194,6 +194,8 @@ Your extraction mechanics must work against the opponent's hook configuration wh
 
 **From Position**: [[Positions/Twister Control/Truck]] (Bottom)
 
+**Other side**: [[Transitions/Leg Extraction from Truck/Defender|Leg Extraction from Truck as the defender]] · **Both sides**: [[Transitions/Leg Extraction from Truck|Leg Extraction from Truck]]
+
 </section>
 
 

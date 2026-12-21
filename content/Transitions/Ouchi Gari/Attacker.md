@@ -211,6 +211,8 @@ Ouchi Gari (major inner reaping throw) is a fundamental judo technique that has 
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Ouchi Gari/Defender|Ouchi Gari as the defender]] · **Both sides**: [[Transitions/Ouchi Gari|Ouchi Gari]]
+
 </section>
 
 

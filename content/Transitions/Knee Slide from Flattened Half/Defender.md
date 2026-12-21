@@ -160,6 +160,8 @@ Defending the knee slide from flattened half guard is one of the most challengin
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Flattened Half Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Slide from Flattened Half/Attacker|Knee Slide from Flattened Half as the attacker]] · **Both sides**: [[Transitions/Knee Slide from Flattened Half|Knee Slide from Flattened Half]]
+
 </section>
 
 

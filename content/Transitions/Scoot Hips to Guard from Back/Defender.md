@@ -173,6 +173,8 @@ As the back controller, your opponent's hip scoot escape represents one of the m
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Bottom)
 
+**Other side**: [[Transitions/Scoot Hips to Guard from Back/Attacker|Scoot Hips to Guard from Back as the attacker]] · **Both sides**: [[Transitions/Scoot Hips to Guard from Back|Scoot Hips to Guard from Back]]
+
 </section>
 
 

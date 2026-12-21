@@ -207,6 +207,8 @@ As the attacker executing the Half Guard to X-Guard transition, your objective i
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Half Guard to X-Guard/Defender|Half Guard to X-Guard as the defender]] · **Both sides**: [[Transitions/Half Guard to X-Guard|Half Guard to X-Guard]]
+
 </section>
 
 

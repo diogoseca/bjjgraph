@@ -228,6 +228,8 @@ From the Shoulder of Justice, the Kimura becomes available when your intense jaw
 **From Position**: [[Positions/Shoulder of Justice]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Shoulder of Justice/Defender|Kimura from Shoulder of Justice as the defender]] · **Both sides**: [[Submissions/Kimura/from Shoulder of Justice|Kimura from Shoulder of Justice]]
+
 </section>
 
 

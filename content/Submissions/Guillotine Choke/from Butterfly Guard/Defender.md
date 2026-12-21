@@ -202,6 +202,8 @@ Defending the Guillotine Choke from Butterfly Guard requires early recognition o
 **Opponent's Starting Position**: [[Positions/Butterfly Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Guillotine Choke/from Butterfly Guard/Attacker|Guillotine Choke from Butterfly Guard as the attacker]] · **Both sides**: [[Submissions/Guillotine Choke/from Butterfly Guard|Guillotine Choke from Butterfly Guard]]
+
 </section>
 
 

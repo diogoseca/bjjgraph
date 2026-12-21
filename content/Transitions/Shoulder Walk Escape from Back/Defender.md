@@ -152,6 +152,8 @@ As the defender maintaining back control against a shoulder walk escape attempt,
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Bottom)
 
+**Other side**: [[Transitions/Shoulder Walk Escape from Back/Attacker|Shoulder Walk Escape from Back as the attacker]] · **Both sides**: [[Transitions/Shoulder Walk Escape from Back|Shoulder Walk Escape from Back]]
+
 </section>
 
 

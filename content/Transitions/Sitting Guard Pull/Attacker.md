@@ -180,6 +180,8 @@ The Sitting Guard Pull from the attacker's perspective is about controlling the 
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Sitting Guard Pull/Defender|Sitting Guard Pull as the defender]] · **Both sides**: [[Transitions/Sitting Guard Pull|Sitting Guard Pull]]
+
 </section>
 
 

@@ -159,6 +159,8 @@ The bottom player's game from headquarters is built on hip mobility and timing r
 
 The defining feature of fighting from headquarters bottom is that the passer's strength — their reactive, multi-directional pressure — is also their exposure. Every time they commit weight forward to start a knee cut or step around for a leg drag, they momentarily load one direction, and that commitment is the window the bottom player exploits with a hook, a bridge, or an inversion. Patience and structure beat panic and grinding: hold skeletal frames, conserve grip, and launch your reversal or recovery precisely on the passer's weight transition rather than thrashing against a settled base. If recovery genuinely fails, retreating to a structured fallback such as deep half or knee shield half guard preserves the fight far better than being flattened and passed.
 
+**Other side**: [[Positions/Headquarters Position/Top|Headquarters Position from the top]] · **Both sides**: [[Positions/Headquarters Position|Headquarters Position]]
+
 </section>
 
 
@@ -217,7 +219,7 @@ The defining feature of fighting from headquarters bottom is that the passer's s
 <p class="section-subtitle">What should you do from Headquarters Position (Bottom)?</p>
 
 **If the passer commits weight forward to start a knee cut and loads their base over you:**
-- Execute **[[Transitions/Sweep from Headquarters/Attacker|Sweep from Headquarters]]** → [[Top Position]] (Probability: 55%)
+- Execute **[[Transitions/Sweep from Headquarters/Attacker|Sweep from Headquarters]]** → Top Position (Probability: 55%)
 - Execute **[[Transitions/Inversion from Headquarters/Attacker|Inversion from Headquarters]]** → [[Positions/Open Guard]] (Probability: 45%)
 
 
@@ -233,7 +235,7 @@ The defining feature of fighting from headquarters bottom is that the passer's s
 
 **If the passer has consolidated upper-body control and is driving to flatten and pass you toward side control:**
 - Execute **[[Transitions/Re-Guard from Headquarters/Attacker|Re-Guard from Headquarters]]** → [[Positions/Half Guard]] (Probability: 40%)
-- Execute **[[Transitions/Sweep from Headquarters/Attacker|Sweep from Headquarters]]** → [[Top Position]] (Probability: 30%)
+- Execute **[[Transitions/Sweep from Headquarters/Attacker|Sweep from Headquarters]]** → Top Position (Probability: 30%)
 
 
 

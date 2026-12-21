@@ -201,6 +201,8 @@ Because committing both arms under the legs removes your ability to post, your h
 
 **From Position**: [[Positions/Open Guard]] (Top)
 
+**Other side**: [[Transitions/Open Guard to Double Unders/Defender|Open Guard to Double Unders as the defender]] · **Both sides**: [[Transitions/Open Guard to Double Unders|Open Guard to Double Unders]]
+
 </section>
 
 

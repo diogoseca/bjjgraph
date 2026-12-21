@@ -154,6 +154,8 @@ From the defender's perspective, the Matrix to Side Control transition represent
 
 **Opponent's Starting Position**: [[Positions/Matrix]] (Top)
 
+**Other side**: [[Transitions/Matrix to Side Control/Attacker|Matrix to Side Control as the attacker]] · **Both sides**: [[Transitions/Matrix to Side Control|Matrix to Side Control]]
+
 </section>
 
 

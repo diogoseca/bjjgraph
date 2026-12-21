@@ -176,6 +176,8 @@ Defending the kneebar from Single Leg X-Guard requires the bottom player to reco
 **Opponent's Starting Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Top)
 
 
+**Other side**: [[Submissions/Kneebar/from Single Leg X-Guard/Attacker|Kneebar from Single Leg X-Guard as the attacker]] · **Both sides**: [[Submissions/Kneebar/from Single Leg X-Guard|Kneebar from Single Leg X-Guard]]
+
 </section>
 
 

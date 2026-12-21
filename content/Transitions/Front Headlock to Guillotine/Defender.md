@@ -195,6 +195,8 @@ The critical defensive window occurs during the grip change phase - the moment y
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
 
+**Other side**: [[Transitions/Front Headlock to Guillotine/Attacker|Front Headlock to Guillotine as the attacker]] · **Both sides**: [[Transitions/Front Headlock to Guillotine|Front Headlock to Guillotine]]
+
 </section>
 
 

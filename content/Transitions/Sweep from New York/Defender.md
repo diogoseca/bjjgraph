@@ -152,6 +152,8 @@ Defending the Sweep from New York requires the top player to address a fundament
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/New York]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from New York/Attacker|Sweep from New York as the attacker]] · **Both sides**: [[Transitions/Sweep from New York|Sweep from New York]]
+
 </section>
 
 

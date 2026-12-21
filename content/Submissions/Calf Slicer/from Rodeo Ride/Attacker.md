@@ -218,6 +218,8 @@ Executing the Calf Slicer from Rodeo Ride requires precise leg threading from th
 **From Position**: [[Positions/Rodeo Ride]] (Top)
 
 
+**Other side**: [[Submissions/Calf Slicer/from Rodeo Ride/Defender|Calf Slicer from Rodeo Ride as the defender]] · **Both sides**: [[Submissions/Calf Slicer/from Rodeo Ride|Calf Slicer from Rodeo Ride]]
+
 </section>
 
 

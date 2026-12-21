@@ -228,6 +228,8 @@ Attacking the calf slicer from backside 50-50 requires threading your shin behin
 **From Position**: [[Positions/Ashi Garami/Backside 50-50]] (Top)
 
 
+**Other side**: [[Submissions/Calf Slicer/from Backside 50-50/Defender|Calf Slicer from Backside 50-50 as the defender]] · **Both sides**: [[Submissions/Calf Slicer/from Backside 50-50|Calf Slicer from Backside 50-50]]
+
 </section>
 
 

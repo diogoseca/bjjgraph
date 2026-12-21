@@ -219,6 +219,8 @@ The early escape is from a rotational lock at the shoulder. Open the triceps and
 
 **From Position**: [[Positions/Rubber Guard/Carni]] (Top)
 
+**Other side**: [[Transitions/Posture Recovery from Carni/Defender|Posture Recovery from Carni as the defender]] · **Both sides**: [[Transitions/Posture Recovery from Carni|Posture Recovery from Carni]]
+
 </section>
 
 

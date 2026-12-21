@@ -218,6 +218,8 @@ Attacking with the belly down armbar from mounted crucifix combines the already 
 **From Position**: [[Positions/Mount/Mounted Crucifix]] (Top)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from Mounted Crucifix/Defender|Belly Down Armbar from Mounted Crucifix as the defender]] · **Both sides**: [[Submissions/Belly Down Armbar/from Mounted Crucifix|Belly Down Armbar from Mounted Crucifix]]
+
 </section>
 
 

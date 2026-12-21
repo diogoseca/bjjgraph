@@ -188,6 +188,8 @@ Successful defense requires calm, systematic decision-making under pressure. The
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Top)
 
 
+**Other side**: [[Submissions/Outside Heel Hook/from Cross Ashi-Garami/Attacker|Outside Heel Hook from Cross Ashi-Garami as the attacker]] · **Both sides**: [[Submissions/Outside Heel Hook/from Cross Ashi-Garami|Outside Heel Hook from Cross Ashi-Garami]]
+
 </section>
 
 

@@ -160,6 +160,8 @@ Defending the Russian Lasso Sweep requires early recognition of the setup condit
 
 **Opponent's Starting Position**: [[Positions/Lasso Guard/Russian Leg Lasso]] (Bottom)
 
+**Other side**: [[Transitions/Russian Lasso Sweep/Attacker|Russian Lasso Sweep as the attacker]] · **Both sides**: [[Transitions/Russian Lasso Sweep|Russian Lasso Sweep]]
+
 </section>
 
 

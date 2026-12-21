@@ -181,6 +181,8 @@ As the defender (top player in closed guard), you must prevent the bottom player
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Closed Guard to Overhook Guard/Attacker|Closed Guard to Overhook Guard as the attacker]] · **Both sides**: [[Transitions/Closed Guard to Overhook Guard|Closed Guard to Overhook Guard]]
+
 </section>
 
 

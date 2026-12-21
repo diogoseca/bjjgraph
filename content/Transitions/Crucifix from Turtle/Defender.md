@@ -160,6 +160,8 @@ Defending the crucifix from turtle requires a layered approach that begins with 
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Crucifix from Turtle/Attacker|Crucifix from Turtle as the attacker]] · **Both sides**: [[Transitions/Crucifix from Turtle|Crucifix from Turtle]]
+
 </section>
 
 

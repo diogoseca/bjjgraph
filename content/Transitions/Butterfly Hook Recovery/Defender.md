@@ -156,6 +156,8 @@ Successful defense against hook recovery demands constant awareness of your own 
 
 **Opponent's Starting Position**: [[Positions/Double Unders]] (Bottom)
 
+**Other side**: [[Transitions/Butterfly Hook Recovery/Attacker|Butterfly Hook Recovery as the attacker]] · **Both sides**: [[Transitions/Butterfly Hook Recovery|Butterfly Hook Recovery]]
+
 </section>
 
 

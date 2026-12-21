@@ -207,6 +207,8 @@ The Turtle to Back Control transition is a fundamental back-taking sequence that
 
 **From Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Turtle to Back Control/Defender|Turtle to Back Control as the defender]] · **Both sides**: [[Transitions/Turtle to Back Control|Turtle to Back Control]]
+
 </section>
 
 

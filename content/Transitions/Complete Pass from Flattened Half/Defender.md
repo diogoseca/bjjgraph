@@ -183,6 +183,8 @@ As the defender against the Complete Pass from Flattened Half Guard, you are in 
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Flattened Half Guard]] (Top)
 
+**Other side**: [[Transitions/Complete Pass from Flattened Half/Attacker|Complete Pass from Flattened Half as the attacker]] · **Both sides**: [[Transitions/Complete Pass from Flattened Half|Complete Pass from Flattened Half]]
+
 </section>
 
 

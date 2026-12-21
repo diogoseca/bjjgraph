@@ -187,6 +187,8 @@ Defending the Bridge and Roll from the top mount position requires understanding
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Bottom)
 
+**Other side**: [[Transitions/Bridge and Roll/Attacker|Bridge and Roll as the attacker]] · **Both sides**: [[Transitions/Bridge and Roll|Bridge and Roll]]
+
 </section>
 
 

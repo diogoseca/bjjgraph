@@ -168,6 +168,8 @@ Defending the omoplata from established omoplata control is one of the more urge
 **Opponent's Starting Position**: [[Positions/Omoplata Control]] (Top)
 
 
+**Other side**: [[Submissions/Omoplata/from Omoplata Control/Attacker|Omoplata from Omoplata Control as the attacker]] · **Both sides**: [[Submissions/Omoplata/from Omoplata Control|Omoplata from Omoplata Control]]
+
 </section>
 
 

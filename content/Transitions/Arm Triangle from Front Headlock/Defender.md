@@ -164,6 +164,8 @@ Timing determines which defensive option is available. Before the grip locks, yo
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
 
+**Other side**: [[Transitions/Arm Triangle from Front Headlock/Attacker|Arm Triangle from Front Headlock as the attacker]] · **Both sides**: [[Transitions/Arm Triangle from Front Headlock|Arm Triangle from Front Headlock]]
+
 </section>
 
 

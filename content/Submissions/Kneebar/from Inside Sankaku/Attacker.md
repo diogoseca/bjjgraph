@@ -212,6 +212,8 @@ Attacking the kneebar from Inside Sankaku requires transitioning from heel hook 
 **From Position**: [[Positions/Inside Sankaku]] (Top)
 
 
+**Other side**: [[Submissions/Kneebar/from Inside Sankaku/Defender|Kneebar from Inside Sankaku as the defender]] · **Both sides**: [[Submissions/Kneebar/from Inside Sankaku|Kneebar from Inside Sankaku]]
+
 </section>
 
 

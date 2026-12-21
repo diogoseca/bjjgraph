@@ -218,6 +218,8 @@ Executing the kneebar from toe hold control requires reading your opponent's def
 **From Position**: [[Positions/Toe Hold Control]] (Top)
 
 
+**Other side**: [[Submissions/Kneebar/from Toe Hold Control/Defender|Kneebar from Toe Hold Control as the defender]] · **Both sides**: [[Submissions/Kneebar/from Toe Hold Control|Kneebar from Toe Hold Control]]
+
 </section>
 
 

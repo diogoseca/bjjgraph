@@ -228,6 +228,8 @@ Attacking with the neck crank from Twister Control requires understanding that t
 **From Position**: [[Positions/Twister Control]] (Top)
 
 
+**Other side**: [[Submissions/Neck Crank/from Twister Control/Defender|Neck Crank from Twister Control as the defender]] · **Both sides**: [[Submissions/Neck Crank/from Twister Control|Neck Crank from Twister Control]]
+
 </section>
 
 

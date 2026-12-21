@@ -207,6 +207,8 @@ Executing the reguard from butterfly half guard requires precise coordination of
 
 **From Position**: [[Positions/Half Guard/Butterfly Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Reguard from Butterfly Half Guard/Defender|Reguard from Butterfly Half Guard as the defender]] · **Both sides**: [[Transitions/Reguard from Butterfly Half Guard|Reguard from Butterfly Half Guard]]
+
 </section>
 
 

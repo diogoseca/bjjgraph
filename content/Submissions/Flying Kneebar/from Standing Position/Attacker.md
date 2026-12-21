@@ -208,6 +208,8 @@ The Flying Kneebar is an advanced, dynamic leg lock submission that involves jum
 **From Position**: [[Positions/Standing Position]] (Top)
 
 
+**Other side**: [[Submissions/Flying Kneebar/from Standing Position/Defender|Flying Kneebar from Standing Position as the defender]] · **Both sides**: [[Submissions/Flying Kneebar/from Standing Position|Flying Kneebar from Standing Position]]
+
 </section>
 
 

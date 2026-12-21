@@ -218,6 +218,8 @@ Attacking with the Breadcutter Choke from Kuzure Kesa Gatame leverages the exist
 **From Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/Breadcutter Choke/from Kuzure Kesa Gatame/Defender|Breadcutter Choke from Kuzure Kesa Gatame as the defender]] · **Both sides**: [[Submissions/Breadcutter Choke/from Kuzure Kesa Gatame|Breadcutter Choke from Kuzure Kesa Gatame]]
+
 </section>
 
 

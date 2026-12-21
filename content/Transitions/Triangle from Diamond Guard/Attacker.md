@@ -207,6 +207,8 @@ As the attacker executing the triangle from Diamond Guard, you are leveraging an
 
 **From Position**: [[Positions/Closed Guard/Diamond Guard]] (Bottom)
 
+**Other side**: [[Transitions/Triangle from Diamond Guard/Defender|Triangle from Diamond Guard as the defender]] · **Both sides**: [[Transitions/Triangle from Diamond Guard|Triangle from Diamond Guard]]
+
 </section>
 
 

@@ -185,6 +185,8 @@ Strategically, the best Gogoplata defense happens before the position is fully e
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Mission Control]] (Bottom)
 
+**Other side**: [[Transitions/Gogoplata/Attacker|Gogoplata as the attacker]] · **Both sides**: [[Transitions/Gogoplata|Gogoplata]]
+
 </section>
 
 

@@ -162,6 +162,8 @@ The critical defensive window for you is the moment between their leg extraction
 
 **Opponent's Starting Position**: [[Positions/Leg Drag Control]] (Bottom)
 
+**Other side**: [[Transitions/Leg Recovery to De La Riva/Attacker|Leg Recovery to De La Riva as the attacker]] · **Both sides**: [[Transitions/Leg Recovery to De La Riva|Leg Recovery to De La Riva]]
+
 </section>
 
 

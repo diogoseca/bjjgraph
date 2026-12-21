@@ -192,6 +192,8 @@ Defending the Arm Triangle from Twister Side Control requires recognizing the cr
 **Opponent's Starting Position**: [[Positions/Twister Control/Twister Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Arm Triangle/from Twister Side Control/Attacker|Arm Triangle from Twister Side Control as the attacker]] · **Both sides**: [[Submissions/Arm Triangle/from Twister Side Control|Arm Triangle from Twister Side Control]]
+
 </section>
 
 

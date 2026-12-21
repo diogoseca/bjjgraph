@@ -213,6 +213,8 @@ The attacker in this transition is the top player working to dismantle the guard
 
 **From Position**: [[Positions/Feet on Hips Guard]] (Top)
 
+**Other side**: [[Transitions/Pass Feet on Hips Guard/Defender|Pass Feet on Hips Guard as the defender]] · **Both sides**: [[Transitions/Pass Feet on Hips Guard|Pass Feet on Hips Guard]]
+
 </section>
 
 

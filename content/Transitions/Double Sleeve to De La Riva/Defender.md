@@ -152,6 +152,8 @@ As the defender (top player), your objective is to prevent the bottom player fro
 
 **Opponent's Starting Position**: [[Positions/Double Sleeve Guard]] (Bottom)
 
+**Other side**: [[Transitions/Double Sleeve to De La Riva/Attacker|Double Sleeve to De La Riva as the attacker]] · **Both sides**: [[Transitions/Double Sleeve to De La Riva|Double Sleeve to De La Riva]]
+
 </section>
 
 

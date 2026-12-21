@@ -190,6 +190,8 @@ From bottom butterfly half guard, the practitioner has access to multiple high-p
 
 Success in butterfly half guard bottom requires mastering several key technical elements: maintaining active upward pressure through the butterfly hook, establishing and retaining upper body control through underhooks or collar ties, preserving seated or semi-reclined posture to prevent being flattened, and constantly adjusting hip angles to optimize sweep mechanics. The position demands active engagement rather than passive maintenance - the bottom player must continuously threaten attacks to keep the opponent reactive and prevent them from settling into strong defensive positions or initiating their own passing sequences.
 
+**Other side**: [[Positions/Half Guard/Butterfly Half Guard/Top|Butterfly Half Guard from the top]] · **Both sides**: [[Positions/Half Guard/Butterfly Half Guard|Butterfly Half Guard]]
+
 </section>
 
 
@@ -415,7 +417,7 @@ Isolated drill focusing exclusively on hip angle adjustments to optimize sweep m
 - **[[Positions/Dogfight Position]]** - Transitional state during sweep execution and scrambles
 - **[[Transitions/Butterfly Sweep]]** - Primary offensive technique utilizing butterfly hook mechanics
 - **[[Transitions/Old School Sweep]]** - High-percentage sweep when opponent posts hand to defend elevation
-- **[[Butterfly Hook Retention]]** - Essential principle for maintaining active butterfly hook under pressure
+- **Butterfly Hook Retention** - Essential principle for maintaining active butterfly hook under pressure
 - **[[Transitions/Underhook Sweep from Half]]** - Related sweep technique sharing underhook mechanics from half guard
 - **[[Transitions/Waiter Sweep]]** - Alternative sweep option when opponent establishes strong shoulder pressure
 

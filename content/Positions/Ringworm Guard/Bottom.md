@@ -188,6 +188,8 @@ This position represents a highly technical approach to lapel-based guard system
 
 Strategically, Ringworm Guard Bottom sits within the broader lapel guard ecosystem alongside positions like Worm Guard and Squid Guard, sharing similar principles of lapel manipulation and leg entanglement. It provides a pathway to various high-percentage sweeps, back takes, and triangle attacks while offering strong defensive properties against common guard passing sequences. The position requires gi-specific training and is most effective in IBJJF and gi-based competition formats.
 
+**Other side**: [[Positions/Ringworm Guard/Top|Ringworm Guard from the top]] · **Both sides**: [[Positions/Ringworm Guard|Ringworm Guard]]
+
 </section>
 
 
@@ -277,8 +279,8 @@ Strategically, Ringworm Guard Bottom sits within the broader lapel guard ecosyst
 
 
 **If opponent successfully begins to extract their leg from the lapel wrap:**
-- Execute **[[Lapel Retention and Re-wrap/Attacker|Lapel Retention and Re-wrap]]** → [[Positions/Ringworm Guard]] (Probability: 50%)
-- Execute **[[Switch to Squid Guard Configuration/Attacker|Switch to Squid Guard Configuration]]** → [[Positions/Squid Guard]] (Probability: 45%)
+- Execute **Lapel Retention and Re-wrap** → [[Positions/Ringworm Guard]] (Probability: 50%)
+- Execute **Switch to Squid Guard Configuration** → [[Positions/Squid Guard]] (Probability: 45%)
 
 
 

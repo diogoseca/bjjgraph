@@ -199,6 +199,8 @@ Defending the Peruvian Necktie Setup demands early recognition and immediate act
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
 
+**Other side**: [[Transitions/Peruvian Necktie Setup/Attacker|Peruvian Necktie Setup as the attacker]] · **Both sides**: [[Transitions/Peruvian Necktie Setup|Peruvian Necktie Setup]]
+
 </section>
 
 

@@ -184,6 +184,8 @@ The transition requires precise weight management and timing. Moving from North-
 
 **From Position**: [[Positions/North-South]] (Top)
 
+**Other side**: [[Transitions/Reverse Mount Transition/Defender|Reverse Mount Transition as the defender]] · **Both sides**: [[Transitions/Reverse Mount Transition|Reverse Mount Transition]]
+
 </section>
 
 

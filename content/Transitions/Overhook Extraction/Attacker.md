@@ -190,6 +190,8 @@ Strategically, overhook extraction should not be attempted in isolation. The seq
 
 **From Position**: [[Positions/Rubber Guard/New York]] (Top)
 
+**Other side**: [[Transitions/Overhook Extraction/Defender|Overhook Extraction as the defender]] · **Both sides**: [[Transitions/Overhook Extraction|Overhook Extraction]]
+
 </section>
 
 

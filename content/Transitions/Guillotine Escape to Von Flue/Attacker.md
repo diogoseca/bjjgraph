@@ -217,6 +217,8 @@ As the attacker in the Guillotine Escape to Von Flue, you are the practitioner c
 
 **From Position**: [[Positions/Guillotine Control]] (Bottom)
 
+**Other side**: [[Transitions/Guillotine Escape to Von Flue/Defender|Guillotine Escape to Von Flue as the defender]] · **Both sides**: [[Transitions/Guillotine Escape to Von Flue|Guillotine Escape to Von Flue]]
+
 </section>
 
 

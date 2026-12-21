@@ -186,6 +186,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **From Position**: [[Positions/Rubber Guard/Chill Dog]] (Bottom)
 
+**Other side**: [[Transitions/Chill Dog to Gogoplata Control/Defender|Chill Dog to Gogoplata Control as the defender]] · **Both sides**: [[Transitions/Chill Dog to Gogoplata Control|Chill Dog to Gogoplata Control]]
+
 </section>
 
 

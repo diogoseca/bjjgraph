@@ -207,6 +207,8 @@ The De La Riva to X-Guard Transition represents the systematic framework for con
 
 **From Position**: [[Positions/De La Riva Guard]] (Bottom)
 
+**Other side**: [[Transitions/De La Riva to X-Guard Transition/Defender|De La Riva to X-Guard Transition as the defender]] · **Both sides**: [[Transitions/De La Riva to X-Guard Transition|De La Riva to X-Guard Transition]]
+
 </section>
 
 

@@ -174,6 +174,8 @@ Defending the Darce choke from leg drag requires understanding that your defensi
 **Opponent's Starting Position**: [[Positions/Leg Drag Control]] (Top)
 
 
+**Other side**: [[Submissions/Darce Choke/from Leg Drag/Attacker|Darce Choke from Leg Drag as the attacker]] · **Both sides**: [[Submissions/Darce Choke/from Leg Drag|Darce Choke from Leg Drag]]
+
 </section>
 
 

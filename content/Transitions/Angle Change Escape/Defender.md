@@ -162,6 +162,8 @@ Successful defense demands constant monitoring of your opponent's hip and should
 
 **Opponent's Starting Position**: [[Positions/Gogoplata Control]] (Top)
 
+**Other side**: [[Transitions/Angle Change Escape/Attacker|Angle Change Escape as the attacker]] · **Both sides**: [[Transitions/Angle Change Escape|Angle Change Escape]]
+
 </section>
 
 

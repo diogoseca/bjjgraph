@@ -160,6 +160,8 @@ Defending the Triangle from Spider Guard requires recognizing the setup before t
 
 **Opponent's Starting Position**: [[Positions/Spider Guard]] (Bottom)
 
+**Other side**: [[Transitions/Triangle from Spider Guard/Attacker|Triangle from Spider Guard as the attacker]] · **Both sides**: [[Transitions/Triangle from Spider Guard|Triangle from Spider Guard]]
+
 </section>
 
 

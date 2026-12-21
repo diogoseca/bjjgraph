@@ -173,6 +173,8 @@ As the defender against the Leg Extraction Pass, your objective is to maintain t
 
 **Opponent's Starting Position**: [[Positions/Leg Entanglement]] (Top)
 
+**Other side**: [[Transitions/Leg Extraction Pass/Attacker|Leg Extraction Pass as the attacker]] · **Both sides**: [[Transitions/Leg Extraction Pass|Leg Extraction Pass]]
+
 </section>
 
 

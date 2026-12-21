@@ -185,6 +185,8 @@ As the defender in the backstep from De La Riva scenario, you are the DLR guard 
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard]] (Top)
 
+**Other side**: [[Transitions/Backstep from De La Riva/Attacker|Backstep from De La Riva as the attacker]] · **Both sides**: [[Transitions/Backstep from De La Riva|Backstep from De La Riva]]
+
 </section>
 
 

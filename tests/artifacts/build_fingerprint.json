@@ -1,26 +1,15 @@
 {
  "_meta": {
-  "app_provenance": {
-   "command": "npm run regenerate:neural",
-   "esbuild": "0.27.0",
-   "git_head": "1e3c5445fe7d67ec08b9b5b44fefe67ec853853d",
-   "inputs": {
-    "tree": "fa0407f36992364d0b9433e3d5afd5b750e8fd71"
-   },
-   "package_version": "1.410.8",
-   "rows_from": "neural/dist",
-   "schema": "app-assets-rebuild-v2"
-  },
-  "capture_tree": "/home/user/bjj-orchestrator/golden/pr-navcase-864039f66/pr-navcase-864039f66",
+  "capture_tree": "/home/user/bjj-orchestrator/golden/pr-links-9d408d4b4/pr-links-9d408d4b4",
   "content_provenance": {
-   "capture_git_head": "864039f668e672975e584c62fdfd704ace1eece2",
-   "capture_id": "c4f618f7a00d4c548d779d8e1ce41638",
+   "capture_git_head": "9d408d4b494590b2fefcc9f94295d9019d9152ea",
+   "capture_id": "4799c92779a34e048a8df7c4f7072944",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
    "content_files": 6323,
    "content_md": 4541,
    "content_scope": "content-excluding-obsidian-v1",
-   "content_tree": "28567f7084183844183a942347d1742b860e574f",
+   "content_tree": "9ab178d33756912b2d9494e82562fa046bbf2d88",
    "dirty_paths_end": [],
    "dirty_paths_start": [],
    "environment_assertions": {
@@ -45,18 +34,18 @@
    },
    "output_identity": {
     "files": 16329,
-    "sha256": "6ff90103ef1dea96d9947d2eedbbd01ae4c864f62c8847d51e5dd267278f7a08"
+    "sha256": "ad178d43f80977995e31dc4b67c0020cea0f36b8f8d7161114a10c9b7c0c2d6d"
    },
    "output_roots": [
-    "/home/user/bjj-orchestrator/qz/cap-navcase/source/public",
-    "/home/user/bjj-orchestrator/golden/pr-navcase-864039f66/pr-navcase-864039f66"
+    "/home/user/bjj-orchestrator/qz/cap-links/source/public",
+    "/home/user/bjj-orchestrator/golden/pr-links-9d408d4b4/pr-links-9d408d4b4"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"
   },
   "format": 5
  },
- "_note": "Committed census for scripts/check_build_fingerprint.py. Re-seed with --update (and a guarded capture's receipt) whenever the emit legitimately changes (content edits move article_links and the @type histogram), or with --update-app-assets when only static/neural/app/** moved, and say in the commit message what moved and why. This is the cheap shape gate; per-page byte/field comparison is scripts/emit_diff.py against an external golden snapshot. This census: premerge = candidate for an emitter delta, by the orchestrator's ruling of 21 December 2026; the proof is the byte-exact model, conditions 1 to 3.",
+ "_note": "Committed census for scripts/check_build_fingerprint.py. Re-seed with --update (and a guarded capture's receipt) whenever the emit legitimately changes (content edits move article_links and the @type histogram), or with --update-app-assets when only static/neural/app/** moved, and say in the commit message what moved and why. This is the cheap shape gate; per-page byte/field comparison is scripts/emit_diff.py against an external golden snapshot.",
  "app_assets": {
   "count": 15,
   "files": {
@@ -174,7 +163,7 @@
  },
  "census": {
   "article_headings": 89886,
-  "article_links": 193775,
+  "article_links": 199099,
   "files": 15763,
   "gzip_files": 1,
   "head_links": 49068,

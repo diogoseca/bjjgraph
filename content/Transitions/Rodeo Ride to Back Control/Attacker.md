@@ -192,6 +192,8 @@ Executing the Rodeo Ride to Back Control transition requires converting your dyn
 
 **From Position**: [[Positions/Rodeo Ride]] (Top)
 
+**Other side**: [[Transitions/Rodeo Ride to Back Control/Defender|Rodeo Ride to Back Control as the defender]] · **Both sides**: [[Transitions/Rodeo Ride to Back Control|Rodeo Ride to Back Control]]
+
 </section>
 
 

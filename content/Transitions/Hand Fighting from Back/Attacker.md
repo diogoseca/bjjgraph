@@ -217,6 +217,8 @@ Advanced hand fighting integrates seamlessly with hip escape timing to create co
 
 **From Position**: [[Positions/Back Control]] (Bottom)
 
+**Other side**: [[Transitions/Hand Fighting from Back/Defender|Hand Fighting from Back as the defender]] · **Both sides**: [[Transitions/Hand Fighting from Back|Hand Fighting from Back]]
+
 </section>
 
 

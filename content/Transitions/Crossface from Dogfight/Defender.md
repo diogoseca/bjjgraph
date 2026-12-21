@@ -152,6 +152,8 @@ As the defender against the Crossface from Dogfight, your primary objective is t
 
 **Opponent's Starting Position**: [[Positions/Dogfight Position]] (Top)
 
+**Other side**: [[Transitions/Crossface from Dogfight/Attacker|Crossface from Dogfight as the attacker]] · **Both sides**: [[Transitions/Crossface from Dogfight|Crossface from Dogfight]]
+
 </section>
 
 

@@ -211,6 +211,8 @@ The Lasso Guard Pass from the attacker's perspective is about systematically dis
 
 **From Position**: [[Positions/Lasso Guard]] (Top)
 
+**Other side**: [[Transitions/Lasso Guard Pass/Defender|Lasso Guard Pass as the defender]] · **Both sides**: [[Transitions/Lasso Guard Pass|Lasso Guard Pass]]
+
 </section>
 
 

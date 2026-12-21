@@ -215,6 +215,8 @@ This escape is particularly effective against pressure-based top players who pri
 
 **From Position**: [[Positions/Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Arm Extraction/Defender|Arm Extraction as the defender]] · **Both sides**: [[Transitions/Arm Extraction|Arm Extraction]]
+
 </section>
 
 

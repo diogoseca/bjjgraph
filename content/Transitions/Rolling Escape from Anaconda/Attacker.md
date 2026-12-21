@@ -219,6 +219,8 @@ Recognize the vascular choke before choosing any movement. The first task is ope
 
 **From Position**: [[Positions/Anaconda Control]] (Bottom)
 
+**Other side**: [[Transitions/Rolling Escape from Anaconda/Defender|Rolling Escape from Anaconda as the defender]] · **Both sides**: [[Transitions/Rolling Escape from Anaconda|Rolling Escape from Anaconda]]
+
 </section>
 
 

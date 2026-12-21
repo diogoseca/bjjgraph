@@ -181,6 +181,8 @@ Defending the Toreando Pass from De La Riva Guard requires understanding the att
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard]] (Top)
 
+**Other side**: [[Transitions/Toreando Pass from De La Riva/Attacker|Toreando Pass from De La Riva as the attacker]] · **Both sides**: [[Transitions/Toreando Pass from De La Riva|Toreando Pass from De La Riva]]
+
 </section>
 
 

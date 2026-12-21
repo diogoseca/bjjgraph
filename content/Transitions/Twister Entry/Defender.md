@@ -185,6 +185,8 @@ If the hook does thread and the figure-four begins to lock, the defender's prior
 
 **Opponent's Starting Position**: [[Positions/Cross Body Ride]] (Top)
 
+**Other side**: [[Transitions/Twister Entry/Attacker|Twister Entry as the attacker]] · **Both sides**: [[Transitions/Twister Entry|Twister Entry]]
+
 </section>
 
 

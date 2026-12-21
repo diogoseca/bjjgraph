@@ -200,6 +200,8 @@ Defending the Standing RNC from Rear Clinch demands immediate recognition of the
 **Opponent's Starting Position**: [[Positions/Standing Rear Clinch]] (Top)
 
 
+**Other side**: [[Submissions/Rear Naked Choke/from Standing Rear Clinch/Attacker|Rear Naked Choke from Standing Rear Clinch as the attacker]] · **Both sides**: [[Submissions/Rear Naked Choke/from Standing Rear Clinch|Rear Naked Choke from Standing Rear Clinch]]
+
 </section>
 
 

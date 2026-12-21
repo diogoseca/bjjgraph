@@ -181,6 +181,8 @@ As the defender against Kiss of the Dragon from RDLR, you are the top player fac
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard/Reverse De La Riva Guard]] (Bottom)
 
+**Other side**: [[Transitions/Kiss of the Dragon from RDLR/Attacker|Kiss of the Dragon from RDLR as the attacker]] · **Both sides**: [[Transitions/Kiss of the Dragon from RDLR|Kiss of the Dragon from RDLR]]
+
 </section>
 
 

@@ -201,6 +201,8 @@ This is a high-reward, medium-risk action characteristic of the 10th Planet half
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Half Guard to Jailbreak/Defender|Half Guard to Jailbreak as the defender]] · **Both sides**: [[Transitions/Half Guard to Jailbreak|Half Guard to Jailbreak]]
+
 </section>
 
 

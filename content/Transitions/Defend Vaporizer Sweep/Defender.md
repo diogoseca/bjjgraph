@@ -144,6 +144,8 @@ The Defend Vaporizer Sweep defender is the bottom player whose sweep attempts fr
 
 **Opponent's Starting Position**: [[Positions/Vaporizer]] (Top)
 
+**Other side**: [[Transitions/Defend Vaporizer Sweep/Attacker|Defend Vaporizer Sweep as the attacker]] · **Both sides**: [[Transitions/Defend Vaporizer Sweep|Defend Vaporizer Sweep]]
+
 </section>
 
 

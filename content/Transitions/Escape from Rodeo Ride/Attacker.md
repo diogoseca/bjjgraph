@@ -186,6 +186,8 @@ As the bottom practitioner trapped in Rodeo Ride, your primary objective is to s
 
 **From Position**: [[Positions/Rodeo Ride]] (Bottom)
 
+**Other side**: [[Transitions/Escape from Rodeo Ride/Defender|Escape from Rodeo Ride as the defender]] · **Both sides**: [[Transitions/Escape from Rodeo Ride|Escape from Rodeo Ride]]
+
 </section>
 
 

@@ -183,6 +183,8 @@ Defending the Double Sleeve to Lasso transition requires awareness of the bottom
 
 **Opponent's Starting Position**: [[Positions/Double Sleeve Guard]] (Bottom)
 
+**Other side**: [[Transitions/Double Sleeve to Lasso/Attacker|Double Sleeve to Lasso as the attacker]] · **Both sides**: [[Transitions/Double Sleeve to Lasso|Double Sleeve to Lasso]]
+
 </section>
 
 

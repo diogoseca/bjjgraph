@@ -207,6 +207,8 @@ As the attacker executing the Omoplata from Lasso, your primary advantage is tha
 
 **From Position**: [[Positions/Lasso Guard]] (Bottom)
 
+**Other side**: [[Transitions/Omoplata from Lasso/Defender|Omoplata from Lasso as the defender]] · **Both sides**: [[Transitions/Omoplata from Lasso|Omoplata from Lasso]]
+
 </section>
 
 

@@ -173,6 +173,8 @@ As the person defending against the Complete Triangle Escape, you are the practi
 
 **Opponent's Starting Position**: [[Positions/Triangle Escape Position]] (Top)
 
+**Other side**: [[Transitions/Complete Triangle Escape/Attacker|Complete Triangle Escape as the attacker]] · **Both sides**: [[Transitions/Complete Triangle Escape|Complete Triangle Escape]]
+
 </section>
 
 

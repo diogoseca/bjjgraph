@@ -186,6 +186,8 @@ As the attacker executing the counter sweep, your objective is to exploit your o
 
 **From Position**: [[Positions/Leg Entanglement]] (Bottom)
 
+**Other side**: [[Transitions/Counter Sweep from Leg Entanglement/Defender|Counter Sweep from Leg Entanglement as the defender]] · **Both sides**: [[Transitions/Counter Sweep from Leg Entanglement|Counter Sweep from Leg Entanglement]]
+
 </section>
 
 

@@ -192,6 +192,8 @@ As the attacker executing Posture Recovery from Meathook, you are the top player
 
 **From Position**: [[Positions/Rubber Guard/Meathook]] (Top)
 
+**Other side**: [[Transitions/Posture Recovery from Meathook/Defender|Posture Recovery from Meathook as the defender]] · **Both sides**: [[Transitions/Posture Recovery from Meathook|Posture Recovery from Meathook]]
+
 </section>
 
 

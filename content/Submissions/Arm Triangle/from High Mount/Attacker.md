@@ -228,6 +228,8 @@ The arm triangle from high mount leverages your dominant elevated position to is
 **From Position**: [[Positions/Mount/High Mount]] (Top)
 
 
+**Other side**: [[Submissions/Arm Triangle/from High Mount/Defender|Arm Triangle from High Mount as the defender]] · **Both sides**: [[Submissions/Arm Triangle/from High Mount|Arm Triangle from High Mount]]
+
 </section>
 
 

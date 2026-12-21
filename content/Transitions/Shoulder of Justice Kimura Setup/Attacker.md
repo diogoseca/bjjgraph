@@ -186,6 +186,8 @@ From the attacker perspective, the Shoulder of Justice Kimura Setup is a methodi
 
 **From Position**: [[Positions/Shoulder of Justice]] (Top)
 
+**Other side**: [[Transitions/Shoulder of Justice Kimura Setup/Defender|Shoulder of Justice Kimura Setup as the defender]] · **Both sides**: [[Transitions/Shoulder of Justice Kimura Setup|Shoulder of Justice Kimura Setup]]
+
 </section>
 
 

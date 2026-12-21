@@ -196,6 +196,8 @@ Physically, the Matrix demands significant core strength, hip flexibility, and r
 
 Risk management is essential when executing the Matrix. Incomplete rotations can leave practitioners in vulnerable positions—inverted with their back exposed. Therefore, commitment to the movement is critical; hesitation mid-roll creates the highest risk scenarios. Practitioners must develop the confidence to fully commit to the rotation or immediately abort and return to defensive positioning.
 
+**Other side**: [[Positions/Matrix/Top|Matrix from the top]] · **Both sides**: [[Positions/Matrix|Matrix]]
+
 </section>
 
 

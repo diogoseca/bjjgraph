@@ -219,6 +219,8 @@ Success depends on maintaining continuous offensive pressure throughout the swit
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Switch to Triangle/Defender|Switch to Triangle as the defender]] · **Both sides**: [[Transitions/Switch to Triangle|Switch to Triangle]]
+
 </section>
 
 

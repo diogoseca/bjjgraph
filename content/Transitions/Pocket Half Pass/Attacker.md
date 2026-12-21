@@ -186,6 +186,8 @@ The Pocket Half Pass attacker has already won the critical underhook battle and 
 
 **From Position**: [[Positions/Half Guard/Pocket Half Guard]] (Top)
 
+**Other side**: [[Transitions/Pocket Half Pass/Defender|Pocket Half Pass as the defender]] · **Both sides**: [[Transitions/Pocket Half Pass|Pocket Half Pass]]
+
 </section>
 
 

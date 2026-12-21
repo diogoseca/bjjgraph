@@ -234,7 +234,7 @@ Historically, the kneebar has existed in grappling arts for centuries, appearing
 
 - **[[Submissions/Toe Hold/from Kneebar Control/Attacker|Toe Hold from Kneebar Control]]** (12% of attempts)
 
-- **[[Positions/Knee on Belly/Attacker|Knee on Belly]]** (7% of attempts)
+- **[[Transitions/Knee on Belly/Attacker|Knee on Belly]]** (7% of attempts)
 
 - **[[Transitions/Kneebar to 50-50 Transition/Attacker|Kneebar to 50-50 Transition]]** (10% of attempts)
 

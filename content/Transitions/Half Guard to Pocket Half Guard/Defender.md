@@ -173,6 +173,8 @@ As the defender against the Transition to Pocket Half Guard, your primary object
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Half Guard to Pocket Half Guard/Attacker|Half Guard to Pocket Half Guard as the attacker]] · **Both sides**: [[Transitions/Half Guard to Pocket Half Guard|Half Guard to Pocket Half Guard]]
+
 </section>
 
 

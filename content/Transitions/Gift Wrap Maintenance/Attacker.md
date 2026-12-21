@@ -207,6 +207,8 @@ Maintaining the Gift Wrap from top demands continuous micro-adjustments rather t
 
 **From Position**: [[Positions/Gift Wrap]] (Top)
 
+**Other side**: [[Transitions/Gift Wrap Maintenance/Defender|Gift Wrap Maintenance as the defender]] · **Both sides**: [[Transitions/Gift Wrap Maintenance|Gift Wrap Maintenance]]
+
 </section>
 
 

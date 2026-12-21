@@ -146,6 +146,8 @@ As the half guard top player, your primary defense against the back door escape 
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Back Door Escape from Half Guard/Attacker|Back Door Escape from Half Guard as the attacker]] · **Both sides**: [[Transitions/Back Door Escape from Half Guard|Back Door Escape from Half Guard]]
+
 </section>
 
 

@@ -211,6 +211,8 @@ What makes the Long Step Pass particularly effective is its ability to shut down
 
 **From Position**: [[Positions/Open Guard]] (Top)
 
+**Other side**: [[Transitions/Long Step Pass/Defender|Long Step Pass as the defender]] · **Both sides**: [[Transitions/Long Step Pass|Long Step Pass]]
+
 </section>
 
 

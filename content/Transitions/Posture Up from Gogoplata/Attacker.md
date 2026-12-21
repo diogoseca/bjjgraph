@@ -192,6 +192,8 @@ Executing the Posture Up from Gogoplata requires systematic dismantling of the b
 
 **From Position**: [[Positions/Gogoplata Control]] (Top)
 
+**Other side**: [[Transitions/Posture Up from Gogoplata/Defender|Posture Up from Gogoplata as the defender]] · **Both sides**: [[Transitions/Posture Up from Gogoplata|Posture Up from Gogoplata]]
+
 </section>
 
 

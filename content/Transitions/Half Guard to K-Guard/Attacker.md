@@ -192,6 +192,8 @@ From the attacker's perspective, the Transition to K-Guard is about converting y
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Half Guard to K-Guard/Defender|Half Guard to K-Guard as the defender]] · **Both sides**: [[Transitions/Half Guard to K-Guard|Half Guard to K-Guard]]
+
 </section>
 
 

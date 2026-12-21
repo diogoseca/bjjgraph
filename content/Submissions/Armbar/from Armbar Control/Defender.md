@@ -204,6 +204,8 @@ Strategically, the defender must recognize the difference between early-phase de
 **Opponent's Starting Position**: [[Positions/Armbar Control]] (Top)
 
 
+**Other side**: [[Submissions/Armbar/from Armbar Control/Attacker|Armbar from Armbar Control as the attacker]] · **Both sides**: [[Submissions/Armbar/from Armbar Control|Armbar from Armbar Control]]
+
 </section>
 
 

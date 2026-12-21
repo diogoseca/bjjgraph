@@ -207,6 +207,8 @@ The Lapel Strip from Worm Guard Attacker is the top player executing the systema
 
 **From Position**: [[Positions/Worm Guard]] (Top)
 
+**Other side**: [[Transitions/Lapel Strip from Worm Guard/Defender|Lapel Strip from Worm Guard as the defender]] · **Both sides**: [[Transitions/Lapel Strip from Worm Guard|Lapel Strip from Worm Guard]]
+
 </section>
 
 

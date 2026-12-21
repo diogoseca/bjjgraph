@@ -213,6 +213,8 @@ Executing the Trap and Roll from bottom mount requires precise coordination betw
 
 **From Position**: [[Positions/Mount]] (Bottom)
 
+**Other side**: [[Transitions/Trap and Roll from Mount/Defender|Trap and Roll from Mount as the defender]] · **Both sides**: [[Transitions/Trap and Roll from Mount|Trap and Roll from Mount]]
+
 </section>
 
 

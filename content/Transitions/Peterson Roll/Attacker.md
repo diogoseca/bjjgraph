@@ -211,6 +211,8 @@ The Peterson Roll is a fundamental wrestling-based reversal adapted for BJJ that
 
 **From Position**: [[Positions/Turtle]] (Bottom)
 
+**Other side**: [[Transitions/Peterson Roll/Defender|Peterson Roll as the defender]] · **Both sides**: [[Transitions/Peterson Roll|Peterson Roll]]
+
 </section>
 
 

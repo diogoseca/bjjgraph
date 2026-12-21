@@ -184,6 +184,8 @@ description: "Master feet on hips guard bottom in BJJ. Distance management, swee
 
 Feet on Hips Guard Bottom is the guard player's perspective in this fundamental open guard position, where you place both feet on the opponent's hip bones while maintaining hip elevation and mobility. This position provides immediate defensive structure through leg frames while preserving maximum offensive options for sweeps, submissions, and guard transitions. The bottom perspective emphasizes active distance management, constant hip movement, and aggressive grip fighting to prevent the opponent from consolidating passing position. Success requires understanding that feet-on-hips is a transitional state rather than a static guard—you must constantly threaten attacks and transitions to prevent the opponent from systematically breaking down your frames. The position teaches essential guard retention skills including frame maintenance, hip mobility, and timing that form the foundation for all advanced open guard variations. Your primary objectives are maintaining distance through active leg frames, creating off-balancing opportunities through coordinated pushing and pulling, and transitioning to more controlling guards or sweep attempts before the opponent can establish dominant grips.
 
+**Other side**: [[Positions/Feet on Hips Guard/Top|Feet on Hips Guard from the top]] · **Both sides**: [[Positions/Feet on Hips Guard|Feet on Hips Guard]]
+
 </section>
 
 
@@ -260,7 +262,7 @@ Feet on Hips Guard Bottom is the guard player's perspective in this fundamental 
 <p class="section-subtitle">What should you do from Feet on Hips Guard (Bottom)?</p>
 
 **If opponent stands tall with upright posture and reaches for pant grips while maintaining distance:**
-- Execute **[[Spider Guard Sweeps/Attacker|Spider Guard Sweeps]]** → [[Positions/Spider Guard]] (Probability: 65%)
+- Execute **Spider Guard Sweeps** → [[Positions/Spider Guard]] (Probability: 65%)
 - Execute **[[Transitions/De La Riva Sweep/Attacker|De La Riva Sweep]]** → [[Positions/De La Riva Guard]] (Probability: 60%)
 
 
@@ -277,12 +279,12 @@ Feet on Hips Guard Bottom is the guard player's perspective in this fundamental 
 
 **If opponent circles laterally attempting Toreando pass or leg drag:**
 - Execute **[[Transitions/De La Riva Sweep/Attacker|De La Riva Sweep]]** → [[Positions/De La Riva Guard]] (Probability: 60%)
-- Execute **[[Guard Recovery/Attacker|Guard Recovery]]** → [[Positions/Closed Guard]] (Probability: 50%)
+- Execute **Guard Recovery** → [[Positions/Closed Guard]] (Probability: 50%)
 
 
 **If opponent grabs both ankles and attempts to stack or control legs:**
 - Execute **[[Transitions/Omoplata Sweep/Attacker|Omoplata Sweep]]** → [[Positions/Omoplata Control]] (Probability: 55%)
-- Execute **[[Guard Recovery/Attacker|Guard Recovery]]** → [[Positions/Closed Guard]] (Probability: 45%)
+- Execute **Guard Recovery** → [[Positions/Closed Guard]] (Probability: 45%)
 
 
 

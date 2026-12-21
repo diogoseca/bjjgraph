@@ -211,6 +211,8 @@ The biomechanical foundation of this entry relies on using your existing underho
 
 **From Position**: [[Positions/Jailbreak]] (Bottom)
 
+**Other side**: [[Transitions/Jailbreak to Deep Half Entry/Defender|Jailbreak to Deep Half Entry as the defender]] · **Both sides**: [[Transitions/Jailbreak to Deep Half Entry|Jailbreak to Deep Half Entry]]
+
 </section>
 
 

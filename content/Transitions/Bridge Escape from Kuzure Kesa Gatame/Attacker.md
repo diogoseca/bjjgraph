@@ -186,6 +186,8 @@ Executing the bridge escape from Kuzure Kesa Gatame requires precise coordinatio
 
 **From Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Bridge Escape from Kuzure Kesa Gatame/Defender|Bridge Escape from Kuzure Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Bridge Escape from Kuzure Kesa Gatame|Bridge Escape from Kuzure Kesa Gatame]]
+
 </section>
 
 

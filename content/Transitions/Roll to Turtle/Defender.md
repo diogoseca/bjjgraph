@@ -183,6 +183,8 @@ The critical defensive window occurs between the moment your opponent initiates 
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Roll to Turtle/Attacker|Roll to Turtle as the attacker]] · **Both sides**: [[Transitions/Roll to Turtle|Roll to Turtle]]
+
 </section>
 
 

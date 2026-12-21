@@ -188,6 +188,8 @@ The position's power comes from the dilemma it creates: defending the upper body
 
 Advanced practitioners use the truck as a transitional position, flowing between leg attacks, spinal locks, and traditional back control based on defensive reactions. The position is particularly effective in no-gi environments where the lack of grips forces opponents to rely on framing and hip movement, both of which can be nullified through proper boot pressure and leg entanglement.
 
+**Other side**: [[Positions/Twister Control/Truck/Bottom|Truck from the bottom]] · **Both sides**: [[Positions/Twister Control/Truck|Truck]]
+
 </section>
 
 
@@ -264,13 +266,13 @@ Advanced practitioners use the truck as a transitional position, flowing between
 <p class="section-subtitle">What should you do from Truck (Top)?</p>
 
 **If opponent defends upper body by hiding arms and protecting neck:**
-- Execute **[[Submissions/Calf Slicer/Attacker|Calf Slicer]]** → [[game-over]] (Probability: 55%)
-- Execute **[[Submissions/Banana Split/Attacker|Banana Split]]** → [[game-over]] (Probability: 45%)
+- Execute **[[Submissions/Calf Slicer|Calf Slicer]]** → [[game-over]] (Probability: 55%)
+- Execute **[[Submissions/Banana Split|Banana Split]]** → [[game-over]] (Probability: 45%)
 
 
 **Else if opponent defends lower body by straightening legs or clearing hooks:**
 - Execute **[[Transitions/Twister Entry/Attacker|Twister Entry]]** → [[Positions/Twister Control]] (Probability: 50%)
-- Execute **[[Submissions/Bow and Arrow Choke/Attacker|Bow and Arrow Choke]]** → [[game-over]] (Probability: 50%)
+- Execute **[[Submissions/Bow and Arrow Choke|Bow and Arrow Choke]]** → [[game-over]] (Probability: 50%)
 
 
 **Else if opponent attempts to roll through or forward roll escape:**

@@ -207,6 +207,8 @@ As the attacker, you are the bottom player in half butterfly guard working to el
 
 **From Position**: [[Positions/Butterfly Guard/Half Butterfly]] (Bottom)
 
+**Other side**: [[Transitions/Half Butterfly to Dogfight/Defender|Half Butterfly to Dogfight as the defender]] · **Both sides**: [[Transitions/Half Butterfly to Dogfight|Half Butterfly to Dogfight]]
+
 </section>
 
 

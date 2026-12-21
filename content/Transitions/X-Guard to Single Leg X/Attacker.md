@@ -186,6 +186,8 @@ As the attacker executing the X-Guard to Single Leg X transition, your objective
 
 **From Position**: [[Positions/X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/X-Guard to Single Leg X/Defender|X-Guard to Single Leg X as the defender]] · **Both sides**: [[Transitions/X-Guard to Single Leg X|X-Guard to Single Leg X]]
+
 </section>
 
 

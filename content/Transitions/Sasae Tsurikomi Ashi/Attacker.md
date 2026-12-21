@@ -207,6 +207,8 @@ Sasae Tsurikomi Ashi (propping drawing ankle throw) is a classic judo foot sweep
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Sasae Tsurikomi Ashi/Defender|Sasae Tsurikomi Ashi as the defender]] · **Both sides**: [[Transitions/Sasae Tsurikomi Ashi|Sasae Tsurikomi Ashi]]
+
 </section>
 
 

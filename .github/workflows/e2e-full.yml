@@ -141,6 +141,13 @@ jobs:
         if: ${{ !cancelled() && steps.site-build.outcome == 'success' }}
         run: npm run validate:sitemap-dates
 
+      # LINKS1 (v1.411.0): the gate both deploys run (scripts/check_internal_links.py), here too so a PR that links a page
+      # nobody builds goes red on its own build, with the dead address and the pages that link it named.
+      # Guarded by scripts/check_build_chains.py (pr_build_gates), as the sitemap gate above is.
+      - name: Every internal link leads to a built page (gate)
+        if: ${{ !cancelled() && steps.site-build.outcome == 'success' }}
+        run: npm run validate:internal-links
+
       # THE DEPLOY GATE'S LEDGER, TITLE FOR TITLE (v1.263.0, GATE5). Playwright's own `--list --grep @curated`, which is
       # exactly what the deploy gate runs, must equal tests/artifacts/deploy_gate.json's rows. It runs here and not in
       # ci-validate because 9 spec files read built files while Playwright collects them. test:units checks the same

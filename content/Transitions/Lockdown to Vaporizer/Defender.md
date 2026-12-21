@@ -152,6 +152,8 @@ As the defender against the Transition to Vaporizer, you are the top player in l
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Lockdown]] (Bottom)
 
+**Other side**: [[Transitions/Lockdown to Vaporizer/Attacker|Lockdown to Vaporizer as the attacker]] · **Both sides**: [[Transitions/Lockdown to Vaporizer|Lockdown to Vaporizer]]
+
 </section>
 
 

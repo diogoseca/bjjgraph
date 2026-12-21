@@ -208,6 +208,8 @@ Executing the belly down armbar from Mission Control requires precise arm isolat
 **From Position**: [[Positions/Rubber Guard/Mission Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from Mission Control/Defender|Belly Down Armbar from Mission Control as the defender]] · **Both sides**: [[Submissions/Belly Down Armbar/from Mission Control|Belly Down Armbar from Mission Control]]
+
 </section>
 
 

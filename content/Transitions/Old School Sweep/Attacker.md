@@ -207,6 +207,8 @@ The Old School Sweep is the signature offensive technique from the Old School ha
 
 **From Position**: [[Positions/Half Guard/Old School]] (Bottom)
 
+**Other side**: [[Transitions/Old School Sweep/Defender|Old School Sweep as the defender]] · **Both sides**: [[Transitions/Old School Sweep|Old School Sweep]]
+
 </section>
 
 

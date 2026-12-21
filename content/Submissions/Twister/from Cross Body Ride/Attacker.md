@@ -208,6 +208,8 @@ Attacking with the Twister from Cross Body Ride requires mastery of the sequenti
 **From Position**: [[Positions/Cross Body Ride]] (Top)
 
 
+**Other side**: [[Submissions/Twister/from Cross Body Ride/Defender|Twister from Cross Body Ride as the defender]] · **Both sides**: [[Submissions/Twister/from Cross Body Ride|Twister from Cross Body Ride]]
+
 </section>
 
 

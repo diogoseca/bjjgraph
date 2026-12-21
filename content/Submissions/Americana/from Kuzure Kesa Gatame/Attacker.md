@@ -228,6 +228,8 @@ Attacking with the Americana from Kuzure Kesa Gatame leverages the position's in
 **From Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/Americana/from Kuzure Kesa Gatame/Defender|Americana from Kuzure Kesa Gatame as the defender]] · **Both sides**: [[Submissions/Americana/from Kuzure Kesa Gatame|Americana from Kuzure Kesa Gatame]]
+
 </section>
 
 

@@ -208,6 +208,8 @@ Attacking with the Bow and Arrow Choke from the Truck requires understanding tha
 **From Position**: [[Positions/Twister Control/Truck]] (Top)
 
 
+**Other side**: [[Submissions/Bow and Arrow Choke/from Truck/Defender|Bow and Arrow Choke from Truck as the defender]] · **Both sides**: [[Submissions/Bow and Arrow Choke/from Truck|Bow and Arrow Choke from Truck]]
+
 </section>
 
 

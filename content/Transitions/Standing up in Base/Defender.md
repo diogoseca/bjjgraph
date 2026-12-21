@@ -191,6 +191,8 @@ As the top player in turtle, your primary objective when opponent attempts a tec
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Bottom)
 
+**Other side**: [[Transitions/Standing up in Base/Attacker|Standing up in Base as the attacker]] · **Both sides**: [[Transitions/Standing up in Base|Standing up in Base]]
+
 </section>
 
 

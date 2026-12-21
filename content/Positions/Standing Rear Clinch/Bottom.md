@@ -180,6 +180,8 @@ The defensive priority sequence is strict and non-negotiable: protect the neck f
 
 Time is the defining constraint. Every second the opponent spends consolidating—settling their weight, offsetting their hips, deepening a seatbelt—shrinks your odds dramatically, which is why elite defense is proactive hand-fighting and immediate level change rather than waiting to feel what the attacker does. For the serious no-gi and MMA competitor this is a must-own skill set, since standing back exposure happens constantly off failed shots, scrambles, and guard-pull attempts; the ability to reliably escape here is what prevents a momentary lapse from becoming a match-ending sequence through the rear naked choke or a completed back take.
 
+**Other side**: [[Positions/Standing Rear Clinch/Top|Standing Rear Clinch from the top]] · **Both sides**: [[Positions/Standing Rear Clinch|Standing Rear Clinch]]
+
 </section>
 
 
@@ -262,7 +264,7 @@ Time is the defining constraint. Every second the opponent spends consolidating�
 <p class="section-subtitle">What should you do from Standing Rear Clinch (Bottom)?</p>
 
 **If the opponent has a live seatbelt with the choking arm crossing your neck:**
-- Execute **[[Two-on-one neck defense and grip strip/Attacker|Two-on-one neck defense and grip strip]]** → [[Positions/Standing Rear Clinch]] (Probability: 60%)
+- Execute **Two-on-one neck defense and grip strip** → [[Positions/Standing Rear Clinch]] (Probability: 60%)
 - Execute **[[Transitions/Standing Switch from Rear Clinch/Attacker|Standing Switch from Rear Clinch]]** → [[Positions/Clinch]] (Probability: 35%)
 
 
@@ -273,7 +275,7 @@ Time is the defining constraint. Every second the opponent spends consolidating�
 
 **If the opponent drives forward aggressively to force you down to the mat:**
 - Execute **[[Transitions/Snap Down to Front Headlock/Attacker|Snap Down to Front Headlock]]** → [[Positions/Front Headlock]] (Probability: 50%)
-- Execute **[[Sprawl and hip-down to defend the mat return/Attacker|Sprawl and hip-down to defend the mat return]]** → [[Positions/Standing Rear Clinch]] (Probability: 40%)
+- Execute **Sprawl and hip-down to defend the mat return** → [[Positions/Standing Rear Clinch]] (Probability: 40%)
 
 
 **If the opponent's grip loosens or they reach to re-grip a new configuration:**

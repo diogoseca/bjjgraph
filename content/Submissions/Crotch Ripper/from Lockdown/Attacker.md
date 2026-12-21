@@ -212,6 +212,8 @@ The Crotch Ripper is a compression-based submission executed from the lockdown p
 **From Position**: [[Positions/Half Guard/Lockdown]] (Bottom)
 
 
+**Other side**: [[Submissions/Crotch Ripper/from Lockdown/Defender|Crotch Ripper from Lockdown as the defender]] · **Both sides**: [[Submissions/Crotch Ripper/from Lockdown|Crotch Ripper from Lockdown]]
+
 </section>
 
 

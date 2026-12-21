@@ -207,6 +207,8 @@ As the bottom player initiating this transition, your primary challenge is maint
 
 **From Position**: [[Positions/Worm Guard]] (Bottom)
 
+**Other side**: [[Transitions/Worm to Squid Guard/Defender|Worm to Squid Guard as the defender]] · **Both sides**: [[Transitions/Worm to Squid Guard|Worm to Squid Guard]]
+
 </section>
 
 

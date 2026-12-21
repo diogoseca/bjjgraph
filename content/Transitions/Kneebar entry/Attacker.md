@@ -215,6 +215,8 @@ This entry is particularly effective against opponents who focus entirely on hee
 
 **From Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
+**Other side**: [[Transitions/Kneebar entry/Defender|Kneebar entry as the defender]] · **Both sides**: [[Transitions/Kneebar entry|Kneebar entry]]
+
 </section>
 
 

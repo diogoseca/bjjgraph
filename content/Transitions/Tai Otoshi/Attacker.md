@@ -217,6 +217,8 @@ Tai Otoshi, meaning 'body drop' in Japanese, is a fundamental judo throw that ha
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Tai Otoshi/Defender|Tai Otoshi as the defender]] · **Both sides**: [[Transitions/Tai Otoshi|Tai Otoshi]]
+
 </section>
 
 

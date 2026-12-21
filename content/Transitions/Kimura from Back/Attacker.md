@@ -221,6 +221,8 @@ The technique exemplifies the principle of systematic attack chains from back co
 
 **From Position**: [[Positions/Triangle Control/Rear Triangle]] (Top)
 
+**Other side**: [[Transitions/Kimura from Back/Defender|Kimura from Back as the defender]] · **Both sides**: [[Transitions/Kimura from Back|Kimura from Back]]
+
 </section>
 
 

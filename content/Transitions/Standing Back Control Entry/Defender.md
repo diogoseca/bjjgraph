@@ -152,6 +152,8 @@ From the defender perspective, the opponent's attempt to follow you to standing 
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
 
+**Other side**: [[Transitions/Standing Back Control Entry/Attacker|Standing Back Control Entry as the attacker]] · **Both sides**: [[Transitions/Standing Back Control Entry|Standing Back Control Entry]]
+
 </section>
 
 

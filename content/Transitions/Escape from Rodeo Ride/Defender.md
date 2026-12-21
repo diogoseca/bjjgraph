@@ -168,6 +168,8 @@ As the rider in Rodeo Ride, your objective when the bottom practitioner attempts
 
 **Opponent's Starting Position**: [[Positions/Rodeo Ride]] (Bottom)
 
+**Other side**: [[Transitions/Escape from Rodeo Ride/Attacker|Escape from Rodeo Ride as the attacker]] · **Both sides**: [[Transitions/Escape from Rodeo Ride|Escape from Rodeo Ride]]
+
 </section>
 
 

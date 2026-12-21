@@ -201,6 +201,8 @@ As the defender facing a Standing Guard Pull, your primary objective is to preve
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Bottom)
 
+**Other side**: [[Transitions/Standing Guard Pull/Attacker|Standing Guard Pull as the attacker]] · **Both sides**: [[Transitions/Standing Guard Pull|Standing Guard Pull]]
+
 </section>
 
 

@@ -222,6 +222,8 @@ Attacking with the calf slicer from Honey Hole requires recognizing when heel ho
 **From Position**: [[Positions/Ashi Garami/Honey Hole]] (Top)
 
 
+**Other side**: [[Submissions/Calf Slicer/from Honey Hole/Defender|Calf Slicer from Honey Hole as the defender]] · **Both sides**: [[Submissions/Calf Slicer/from Honey Hole|Calf Slicer from Honey Hole]]
+
 </section>
 
 

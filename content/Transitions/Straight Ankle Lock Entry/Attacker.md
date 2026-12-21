@@ -190,6 +190,8 @@ Strategically, the Straight Ankle Lock Entry serves as the primary submission-or
 
 **From Position**: [[Positions/Inverted Guard]] (Bottom)
 
+**Other side**: [[Transitions/Straight Ankle Lock Entry/Defender|Straight Ankle Lock Entry as the defender]] · **Both sides**: [[Transitions/Straight Ankle Lock Entry|Straight Ankle Lock Entry]]
+
 </section>
 
 

@@ -186,6 +186,8 @@ This transition is particularly valuable in competition where opponents train sp
 
 **From Position**: [[Positions/Lapel Guard]] (Bottom)
 
+**Other side**: [[Transitions/Lapel to Spider Guard/Defender|Lapel to Spider Guard as the defender]] · **Both sides**: [[Transitions/Lapel to Spider Guard|Lapel to Spider Guard]]
+
 </section>
 
 

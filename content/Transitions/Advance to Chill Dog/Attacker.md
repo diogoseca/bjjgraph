@@ -229,6 +229,8 @@ Retain the New York overhook around the isolated arm while the other arm clears 
 
 **From Position**: [[Positions/Rubber Guard/New York]] (Bottom)
 
+**Other side**: [[Transitions/Advance to Chill Dog/Defender|Advance to Chill Dog as the defender]] · **Both sides**: [[Transitions/Advance to Chill Dog|Advance to Chill Dog]]
+
 </section>
 
 

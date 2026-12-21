@@ -211,6 +211,8 @@ The Two-on-One to Back Take is a fundamental wrestling-based transition that exp
 
 **From Position**: [[Positions/Clinch]] (Top)
 
+**Other side**: [[Transitions/Two-on-One to Back Take/Defender|Two-on-One to Back Take as the defender]] · **Both sides**: [[Transitions/Two-on-One to Back Take|Two-on-One to Back Take]]
+
 </section>
 
 

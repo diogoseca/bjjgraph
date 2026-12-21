@@ -146,6 +146,8 @@ The defender in this context is the top player maintaining twister side control 
 
 **Opponent's Starting Position**: [[Positions/Twister Control/Twister Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Frame from Twister Side Control/Attacker|Frame from Twister Side Control as the attacker]] · **Both sides**: [[Transitions/Frame from Twister Side Control|Frame from Twister Side Control]]
+
 </section>
 
 

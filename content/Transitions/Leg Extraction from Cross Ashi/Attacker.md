@@ -213,6 +213,8 @@ As the person executing the Leg Extraction from Cross Ashi, your objective is to
 
 **From Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Leg Extraction from Cross Ashi/Defender|Leg Extraction from Cross Ashi as the defender]] · **Both sides**: [[Transitions/Leg Extraction from Cross Ashi|Leg Extraction from Cross Ashi]]
+
 </section>
 
 

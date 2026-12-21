@@ -184,6 +184,8 @@ Defending the ankle lock from X-Guard demands early recognition and systematic r
 **Opponent's Starting Position**: [[Positions/X-Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Ankle Lock/from X-Guard/Attacker|Ankle Lock from X-Guard as the attacker]] · **Both sides**: [[Submissions/Ankle Lock/from X-Guard|Ankle Lock from X-Guard]]
+
 </section>
 
 

@@ -185,6 +185,8 @@ Defensive success depends heavily on maintaining awareness of the attacker's leg
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Inside Ashi-Garami to Honey Hole/Attacker|Inside Ashi-Garami to Honey Hole as the attacker]] · **Both sides**: [[Transitions/Inside Ashi-Garami to Honey Hole|Inside Ashi-Garami to Honey Hole]]
+
 </section>
 
 

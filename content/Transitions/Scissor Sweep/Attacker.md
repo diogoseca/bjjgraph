@@ -215,6 +215,8 @@ The Scissor Sweep integrates seamlessly into the closed guard attack system, wor
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Scissor Sweep/Defender|Scissor Sweep as the defender]] · **Both sides**: [[Transitions/Scissor Sweep|Scissor Sweep]]
+
 </section>
 
 

@@ -213,6 +213,8 @@ As the attacker executing Cross Body to Back Control, your objective is to conve
 
 **From Position**: [[Positions/Cross Body Ride]] (Top)
 
+**Other side**: [[Transitions/Cross Body to Back Control/Defender|Cross Body to Back Control as the defender]] · **Both sides**: [[Transitions/Cross Body to Back Control|Cross Body to Back Control]]
+
 </section>
 
 

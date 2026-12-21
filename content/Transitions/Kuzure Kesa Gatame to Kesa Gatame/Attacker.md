@@ -192,6 +192,8 @@ Executing the Kuzure Kesa Gatame to Kesa Gatame transition requires precise coor
 
 **From Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
+**Other side**: [[Transitions/Kuzure Kesa Gatame to Kesa Gatame/Defender|Kuzure Kesa Gatame to Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Kuzure Kesa Gatame to Kesa Gatame|Kuzure Kesa Gatame to Kesa Gatame]]
+
 </section>
 
 

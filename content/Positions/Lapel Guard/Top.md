@@ -194,6 +194,8 @@ Energy management is challenging from top because solving the lapel puzzle requi
 
 Developing lapel guard top competency requires specific drilling and study. Generic pressure passing or athletic passing often fails against competent lapel players, necessitating technical solutions that directly address the unique control mechanisms. Understanding the position from both sides—playing lapel guard yourself—significantly accelerates learning how to pass it effectively.
 
+**Other side**: [[Positions/Lapel Guard/Bottom|Lapel Guard from the bottom]] · **Both sides**: [[Positions/Lapel Guard|Lapel Guard]]
+
 </section>
 
 
@@ -283,7 +285,7 @@ Developing lapel guard top competency requires specific drilling and study. Gene
 
 
 **If you've successfully cleared lapel configuration:**
-- Execute **[[Immediate Pressure When Lapel Cleared/Attacker|Immediate Pressure When Lapel Cleared]]** → [[Positions/Half Guard]] (Probability: 70%)
+- Execute **Immediate Pressure When Lapel Cleared** → [[Positions/Half Guard]] (Probability: 70%)
 - Execute **[[Transitions/Knee Slice Despite Lapel/Attacker|Knee Slice Despite Lapel]]** → [[Positions/Knee on Belly]] (Probability: 65%)
 
 

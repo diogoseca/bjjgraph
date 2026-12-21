@@ -183,6 +183,8 @@ The key defensive principle is that the snap down becomes exponentially harder t
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Top)
 
+**Other side**: [[Transitions/Snap Down to Front Headlock/Attacker|Snap Down to Front Headlock as the attacker]] · **Both sides**: [[Transitions/Snap Down to Front Headlock|Snap Down to Front Headlock]]
+
 </section>
 
 

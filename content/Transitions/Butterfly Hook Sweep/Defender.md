@@ -183,6 +183,8 @@ Recognizing the early warning signs of the sweep setup is critical because the t
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard/Butterfly Hook Control]] (Bottom)
 
+**Other side**: [[Transitions/Butterfly Hook Sweep/Attacker|Butterfly Hook Sweep as the attacker]] · **Both sides**: [[Transitions/Butterfly Hook Sweep|Butterfly Hook Sweep]]
+
 </section>
 
 

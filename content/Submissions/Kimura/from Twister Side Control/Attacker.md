@@ -208,6 +208,8 @@ Attacking the Kimura from Twister Side Control requires recognizing the moment t
 **From Position**: [[Positions/Twister Control/Twister Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Twister Side Control/Defender|Kimura from Twister Side Control as the defender]] · **Both sides**: [[Submissions/Kimura/from Twister Side Control|Kimura from Twister Side Control]]
+
 </section>
 
 

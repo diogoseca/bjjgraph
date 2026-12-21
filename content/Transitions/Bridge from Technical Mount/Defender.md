@@ -146,6 +146,8 @@ When your opponent bridges from technical mount, your primary objective is maint
 
 **Opponent's Starting Position**: [[Positions/Mount/Technical Mount]] (Bottom)
 
+**Other side**: [[Transitions/Bridge from Technical Mount/Attacker|Bridge from Technical Mount as the attacker]] · **Both sides**: [[Transitions/Bridge from Technical Mount|Bridge from Technical Mount]]
+
 </section>
 
 

@@ -183,6 +183,8 @@ The defensive hierarchy against the ankle pick follows three stages: prevention 
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Ankle Pick/Attacker|Ankle Pick as the attacker]] · **Both sides**: [[Transitions/Ankle Pick|Ankle Pick]]
+
 </section>
 
 

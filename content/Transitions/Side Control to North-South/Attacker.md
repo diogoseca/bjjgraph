@@ -201,6 +201,8 @@ The transition from Side Control to North-South is a fundamental positional adva
 
 **From Position**: [[Positions/Side Control]] (Top)
 
+**Other side**: [[Transitions/Side Control to North-South/Defender|Side Control to North-South as the defender]] · **Both sides**: [[Transitions/Side Control to North-South|Side Control to North-South]]
+
 </section>
 
 

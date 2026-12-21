@@ -190,6 +190,8 @@ Defending the rear naked choke from standing back control is one of the most urg
 **Opponent's Starting Position**: [[Positions/Back Control/Standing Back Control]] (Top)
 
 
+**Other side**: [[Submissions/Rear Naked Choke/from Standing Back Control/Attacker|Rear Naked Choke from Standing Back Control as the attacker]] · **Both sides**: [[Submissions/Rear Naked Choke/from Standing Back Control|Rear Naked Choke from Standing Back Control]]
+
 </section>
 
 

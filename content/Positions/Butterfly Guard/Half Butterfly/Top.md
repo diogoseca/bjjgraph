@@ -198,6 +198,8 @@ This is a critical juncture in modern guard passing, as many high-level players 
 
 The top player must establish upper body control first through crossface or underhook, then systematically neutralize the butterfly hook's effectiveness through strategic weight distribution and hip positioning. The position demands constant forward pressure while maintaining a wide base to prevent sweeps, creating a technical challenge that separates effective passers from those who get swept or stalled in guard.
 
+**Other side**: [[Positions/Butterfly Guard/Half Butterfly/Bottom|Half Butterfly from the bottom]] · **Both sides**: [[Positions/Butterfly Guard/Half Butterfly|Half Butterfly]]
+
 </section>
 
 

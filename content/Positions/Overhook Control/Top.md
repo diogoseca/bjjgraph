@@ -200,6 +200,8 @@ Top overhook appears in countless high-level competition scenarios: countering u
 
 The transitional nature of top overhook distinguishes it from static control positions. High-level practitioners never hold the overhook for extended periods - they immediately begin working toward their next objective within 3-5 seconds of establishing control. This aggressive mindset transforms the overhook from a simple grip into a dynamic attacking platform that creates constant pressure and dilemmas for opponents. Understanding when to maintain the overhook versus when to transition from it represents essential tactical knowledge for competitive success across all skill levels and rule sets.
 
+**Other side**: [[Positions/Overhook Control/Bottom|Overhook Control from the bottom]] · **Both sides**: [[Positions/Overhook Control|Overhook Control]]
+
 </section>
 
 
@@ -284,12 +286,12 @@ The transitional nature of top overhook distinguishes it from static control pos
 <p class="section-subtitle">What should you do from Overhook Control (Top)?</p>
 
 **If opponent's posture is upright and they are trying to pull their arm back against your pressure:**
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 65%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 65%)
 - Execute **[[Transitions/Two-on-One to Back Take/Attacker|Two-on-One to Back Take]]** → [[Positions/Back Control]] (Probability: 60%)
 
 
 **If opponent drops their weight forward and drives into you with pressure:**
-- Execute **[[Submissions/Darce Choke/Attacker|Darce Choke]]** → [[Positions/Darce Control]] (Probability: 60%)
+- Execute **[[Submissions/Darce Choke|Darce Choke]]** → [[Positions/Darce Control]] (Probability: 60%)
 - Execute **[[Transitions/Anaconda Choke/Attacker|Anaconda Choke]]** → [[Positions/Anaconda Control]] (Probability: 55%)
 
 

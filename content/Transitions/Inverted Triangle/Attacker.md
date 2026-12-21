@@ -227,6 +227,8 @@ The biomechanics of the inverted triangle differ significantly from the standard
 
 **From Position**: [[Positions/Triangle Escape Position]] (Bottom)
 
+**Other side**: [[Transitions/Inverted Triangle/Defender|Inverted Triangle as the defender]] · **Both sides**: [[Transitions/Inverted Triangle|Inverted Triangle]]
+
 </section>
 
 

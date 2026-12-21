@@ -154,6 +154,8 @@ Effective bridge defense combines proactive pressure maintenance with reactive b
 
 **Opponent's Starting Position**: [[Positions/Mount/High Mount]] (Bottom)
 
+**Other side**: [[Transitions/Bridge to Mount from High Mount/Attacker|Bridge to Mount from High Mount as the attacker]] · **Both sides**: [[Transitions/Bridge to Mount from High Mount|Bridge to Mount from High Mount]]
+
 </section>
 
 

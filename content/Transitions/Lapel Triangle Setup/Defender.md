@@ -164,6 +164,8 @@ The key defensive principle is to prevent the conditions that enable the triangl
 
 **Opponent's Starting Position**: [[Positions/Lapel Guard]] (Bottom)
 
+**Other side**: [[Transitions/Lapel Triangle Setup/Attacker|Lapel Triangle Setup as the attacker]] · **Both sides**: [[Transitions/Lapel Triangle Setup|Lapel Triangle Setup]]
+
 </section>
 
 

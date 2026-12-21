@@ -186,6 +186,8 @@ The attacker executing the Backstep Pass from Reverse X-Guard must combine preci
 
 **From Position**: [[Positions/X-Guard/Reverse X-Guard]] (Top)
 
+**Other side**: [[Transitions/Backstep Pass from Reverse X-Guard/Defender|Backstep Pass from Reverse X-Guard as the defender]] · **Both sides**: [[Transitions/Backstep Pass from Reverse X-Guard|Backstep Pass from Reverse X-Guard]]
+
 </section>
 
 

@@ -233,6 +233,8 @@ Executing the sit out from turtle requires explosive hip rotation through a stab
 
 **From Position**: [[Positions/Turtle]] (Bottom)
 
+**Other side**: [[Transitions/Sit Out from Turtle/Defender|Sit Out from Turtle as the defender]] · **Both sides**: [[Transitions/Sit Out from Turtle|Sit Out from Turtle]]
+
 </section>
 
 

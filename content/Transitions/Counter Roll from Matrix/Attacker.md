@@ -186,6 +186,8 @@ The Counter Roll from Matrix attacker executes a mid-rotation redirect when thei
 
 **From Position**: [[Positions/Matrix]] (Bottom)
 
+**Other side**: [[Transitions/Counter Roll from Matrix/Defender|Counter Roll from Matrix as the defender]] · **Both sides**: [[Transitions/Counter Roll from Matrix|Counter Roll from Matrix]]
+
 </section>
 
 

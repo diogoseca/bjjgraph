@@ -208,6 +208,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 **From Position**: [[Positions/Rubber Guard/Crackhead Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Triangle Choke/from Crackhead Control/Defender|Triangle Choke from Crackhead Control as the defender]] · **Both sides**: [[Submissions/Triangle Choke/from Crackhead Control|Triangle Choke from Crackhead Control]]
+
 </section>
 
 

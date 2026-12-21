@@ -160,6 +160,8 @@ As the top player escaping or defending against guillotine control, the moment t
 
 **Opponent's Starting Position**: [[Positions/Guillotine Control]] (Bottom)
 
+**Other side**: [[Transitions/Guard Recovery from Guillotine Control/Attacker|Guard Recovery from Guillotine Control as the attacker]] · **Both sides**: [[Transitions/Guard Recovery from Guillotine Control|Guard Recovery from Guillotine Control]]
+
 </section>
 
 

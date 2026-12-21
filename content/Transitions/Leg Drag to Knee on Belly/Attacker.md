@@ -215,6 +215,8 @@ The biomechanical advantage of this transition lies in the leg drag's control ov
 
 **From Position**: [[Positions/Leg Drag Control]] (Top)
 
+**Other side**: [[Transitions/Leg Drag to Knee on Belly/Defender|Leg Drag to Knee on Belly as the defender]] · **Both sides**: [[Transitions/Leg Drag to Knee on Belly|Leg Drag to Knee on Belly]]
+
 </section>
 
 

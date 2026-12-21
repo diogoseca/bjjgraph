@@ -212,6 +212,8 @@ The Rolling Omoplata is a dynamic shoulder lock submission that capitalizes on m
 **From Position**: [[Positions/Omoplata Control]] (Bottom)
 
 
+**Other side**: [[Submissions/Omoplata/Rolling Omoplata from Omoplata Control/Defender|Rolling Omoplata from Omoplata Control as the defender]] · **Both sides**: [[Submissions/Omoplata/Rolling Omoplata from Omoplata Control|Rolling Omoplata from Omoplata Control]]
+
 </section>
 
 

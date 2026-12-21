@@ -196,6 +196,8 @@ Defending the Cross Collar Choke from Mount requires early recognition of grip e
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
 
 
+**Other side**: [[Submissions/Cross Collar Choke/from Mount/Attacker|Cross Collar Choke from Mount as the attacker]] · **Both sides**: [[Submissions/Cross Collar Choke/from Mount|Cross Collar Choke from Mount]]
+
 </section>
 
 

@@ -201,6 +201,8 @@ Unlike defending a choke where the threat is binary, defending the squeeze requi
 
 **Opponent's Starting Position**: [[Positions/Back Control/Body Triangle]] (Top)
 
+**Other side**: [[Transitions/Body Triangle Squeeze/Attacker|Body Triangle Squeeze as the attacker]] · **Both sides**: [[Transitions/Body Triangle Squeeze|Body Triangle Squeeze]]
+
 </section>
 
 

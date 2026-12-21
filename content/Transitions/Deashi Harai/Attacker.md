@@ -227,6 +227,8 @@ In the BJJ context, Deashi Harai serves as both a scoring takedown and a strateg
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Deashi Harai/Defender|Deashi Harai as the defender]] · **Both sides**: [[Transitions/Deashi Harai|Deashi Harai]]
+
 </section>
 
 

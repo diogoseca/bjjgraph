@@ -190,6 +190,8 @@ Advanced practitioners develop exceptional sensitivity to weight distribution ch
 
 **From Position**: [[Positions/North-South]] (Bottom)
 
+**Other side**: [[Transitions/Bridge and Turn to Turtle/Defender|Bridge and Turn to Turtle as the defender]] · **Both sides**: [[Transitions/Bridge and Turn to Turtle|Bridge and Turn to Turtle]]
+
 </section>
 
 

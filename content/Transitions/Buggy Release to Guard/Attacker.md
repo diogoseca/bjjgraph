@@ -186,6 +186,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **From Position**: [[Positions/Buggy Choke]] (Bottom)
 
+**Other side**: [[Transitions/Buggy Release to Guard/Defender|Buggy Release to Guard as the defender]] · **Both sides**: [[Transitions/Buggy Release to Guard|Buggy Release to Guard]]
+
 </section>
 
 

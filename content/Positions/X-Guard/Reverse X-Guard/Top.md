@@ -167,6 +167,8 @@ The top player's primary objectives are to maintain upright posture, prevent the
 
 Strategically, Reverse X-Guard Top represents a transitional state where the top player must make critical decisions about passing methodology. Pressure-based approaches involve driving weight forward to flatten the opponent, while mobility-based methods focus on creating angles and disengaging hooks. Understanding these options and reading the opponent's reactions determines success rates, with advanced practitioners achieving 60-70% pass rates through systematic application of passing principles.
 
+**Other side**: [[Positions/X-Guard/Reverse X-Guard/Bottom|Reverse X-Guard from the bottom]] · **Both sides**: [[Positions/X-Guard/Reverse X-Guard|Reverse X-Guard]]
+
 </section>
 
 
@@ -226,7 +228,7 @@ Strategically, Reverse X-Guard Top represents a transitional state where the top
 
 **If opponent has strong elevation and is actively attempting to sweep backward:**
 - Execute **[[Transitions/Smash Pass/Attacker|Smash Pass]]** → [[Positions/Half Guard]] (Probability: 55%)
-- Execute **[[Widen base and apply forward pressure/Attacker|Widen base and apply forward pressure]]** → [[Positions/X-Guard/Reverse X-Guard]] (Probability: 30%)
+- Execute **Widen base and apply forward pressure** → [[Positions/X-Guard/Reverse X-Guard]] (Probability: 30%)
 
 
 **If opponent's hooks are weakening or losing connection to legs:**

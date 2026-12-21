@@ -152,6 +152,8 @@ Defending the X-Guard Technical Stand Up requires recognizing early warning sign
 
 **Opponent's Starting Position**: [[Positions/X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/X-Guard Technical Stand Up/Attacker|X-Guard Technical Stand Up as the attacker]] · **Both sides**: [[Transitions/X-Guard Technical Stand Up|X-Guard Technical Stand Up]]
+
 </section>
 
 

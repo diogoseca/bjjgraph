@@ -160,6 +160,8 @@ As the back controller, preventing the opponent's escape to turtle requires unde
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Bottom)
 
+**Other side**: [[Transitions/Turtle from Back Control/Attacker|Turtle from Back Control as the attacker]] · **Both sides**: [[Transitions/Turtle from Back Control|Turtle from Back Control]]
+
 </section>
 
 

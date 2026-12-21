@@ -168,6 +168,8 @@ Defending the armbar from knee on belly requires understanding the attack's trig
 **Opponent's Starting Position**: [[Positions/Knee on Belly]] (Top)
 
 
+**Other side**: [[Submissions/Armbar/from Knee on Belly/Attacker|Armbar from Knee on Belly as the attacker]] · **Both sides**: [[Submissions/Armbar/from Knee on Belly|Armbar from Knee on Belly]]
+
 </section>
 
 

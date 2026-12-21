@@ -201,6 +201,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 
 **Opponent's Starting Position**: [[Positions/Dead Orchard Control]] (Bottom)
 
+**Other side**: [[Transitions/Escape from Dead Orchard/Attacker|Escape from Dead Orchard as the attacker]] · **Both sides**: [[Transitions/Escape from Dead Orchard|Escape from Dead Orchard]]
+
 </section>
 
 

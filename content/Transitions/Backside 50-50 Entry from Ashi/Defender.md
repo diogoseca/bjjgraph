@@ -152,6 +152,8 @@ As the defender against the Backside 50-50 Entry, your primary objective is to p
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Backside 50-50 Entry from Ashi/Attacker|Backside 50-50 Entry from Ashi as the attacker]] · **Both sides**: [[Transitions/Backside 50-50 Entry from Ashi|Backside 50-50 Entry from Ashi]]
+
 </section>
 
 

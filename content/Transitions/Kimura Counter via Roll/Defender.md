@@ -181,6 +181,8 @@ As the defender against the Kimura Counter via Roll, you are the top player in a
 
 **Opponent's Starting Position**: [[Positions/Kimura Trap]] (Bottom)
 
+**Other side**: [[Transitions/Kimura Counter via Roll/Attacker|Kimura Counter via Roll as the attacker]] · **Both sides**: [[Transitions/Kimura Counter via Roll|Kimura Counter via Roll]]
+
 </section>
 
 

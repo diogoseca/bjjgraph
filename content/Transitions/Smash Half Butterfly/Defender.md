@@ -181,6 +181,8 @@ Defending against the Smash Half Butterfly requires recognizing when the top pla
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard/Half Butterfly]] (Top)
 
+**Other side**: [[Transitions/Smash Half Butterfly/Attacker|Smash Half Butterfly as the attacker]] · **Both sides**: [[Transitions/Smash Half Butterfly|Smash Half Butterfly]]
+
 </section>
 
 

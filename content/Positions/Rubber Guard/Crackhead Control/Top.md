@@ -145,6 +145,8 @@ Undo the high-leg connection before attempting to stand tall or extract an arm. 
 
 This is a facing guard configuration. Unlike the basic Invisible Collar path, it does not require first clearing an arm to the mat and clearing the neck; unlike Dead Orchard, it does not define a completed both-arm leg triangle. The high clinch is optional: release if the knee is twisted, the neck is stacked, or either partner signals discomfort. Do not use high-leg closure as a neck crank.
 
+**Other side**: [[Positions/Rubber Guard/Crackhead Control/Bottom|Crackhead Control from the bottom]] · **Both sides**: [[Positions/Rubber Guard/Crackhead Control|Crackhead Control]]
+
 </section>
 
 

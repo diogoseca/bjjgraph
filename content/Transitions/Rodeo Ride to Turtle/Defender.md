@@ -160,6 +160,8 @@ As the defender caught in turtle while the top player transitions from Rodeo Rid
 
 **Opponent's Starting Position**: [[Positions/Rodeo Ride]] (Top)
 
+**Other side**: [[Transitions/Rodeo Ride to Turtle/Attacker|Rodeo Ride to Turtle as the attacker]] · **Both sides**: [[Transitions/Rodeo Ride to Turtle|Rodeo Ride to Turtle]]
+
 </section>
 
 

@@ -181,6 +181,8 @@ Defending the armbar from reverse mount demands rapid recognition and immediate 
 
 **Opponent's Starting Position**: [[Positions/Reverse Mount]] (Top)
 
+**Other side**: [[Transitions/Armbar from Reverse Mount/Attacker|Armbar from Reverse Mount as the attacker]] · **Both sides**: [[Transitions/Armbar from Reverse Mount|Armbar from Reverse Mount]]
+
 </section>
 
 

@@ -184,6 +184,8 @@ Strategically, this pass represents the aggressive response to Ringworm Guard an
 
 **From Position**: [[Positions/Ringworm Guard]] (Top)
 
+**Other side**: [[Transitions/Smash Pass Counter/Defender|Smash Pass Counter as the defender]] · **Both sides**: [[Transitions/Smash Pass Counter|Smash Pass Counter]]
+
 </section>
 
 

@@ -212,6 +212,8 @@ Attacking the outside heel hook from outside ashi-garami requires establishing p
 **From Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Bottom)
 
 
+**Other side**: [[Submissions/Outside Heel Hook/from Outside Ashi-Garami/Defender|Outside Heel Hook from Outside Ashi-Garami as the defender]] · **Both sides**: [[Submissions/Outside Heel Hook/from Outside Ashi-Garami|Outside Heel Hook from Outside Ashi-Garami]]
+
 </section>
 
 

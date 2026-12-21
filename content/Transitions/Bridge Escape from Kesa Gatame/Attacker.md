@@ -207,6 +207,8 @@ As the bottom player executing the bridge escape from Kesa Gatame, your objectiv
 
 **From Position**: [[Positions/Side Control/Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Bridge Escape from Kesa Gatame/Defender|Bridge Escape from Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Bridge Escape from Kesa Gatame|Bridge Escape from Kesa Gatame]]
+
 </section>
 
 

@@ -211,6 +211,8 @@ Harai Goshi, the sweeping hip throw, is one of judo's most elegant and effective
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Harai Goshi/Defender|Harai Goshi as the defender]] · **Both sides**: [[Transitions/Harai Goshi|Harai Goshi]]
+
 </section>
 
 

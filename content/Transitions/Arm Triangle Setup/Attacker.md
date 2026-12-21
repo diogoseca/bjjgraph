@@ -190,6 +190,8 @@ The technique rewards patience and systematic grip progression. Rushing the arm 
 
 **From Position**: [[Positions/North-South]] (Top)
 
+**Other side**: [[Transitions/Arm Triangle Setup/Defender|Arm Triangle Setup as the defender]] · **Both sides**: [[Transitions/Arm Triangle Setup|Arm Triangle Setup]]
+
 </section>
 
 

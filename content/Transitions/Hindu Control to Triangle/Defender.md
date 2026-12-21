@@ -146,6 +146,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **Opponent's Starting Position**: [[Positions/Hindulotine]] (Bottom)
 
+**Other side**: [[Transitions/Hindu Control to Triangle/Attacker|Hindu Control to Triangle as the attacker]] · **Both sides**: [[Transitions/Hindu Control to Triangle|Hindu Control to Triangle]]
+
 </section>
 
 

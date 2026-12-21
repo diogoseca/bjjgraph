@@ -209,6 +209,8 @@ The critical decision point is choosing the correct takedown direction. Your che
 
 **From Position**: [[Positions/Back Control/Standing Back Control]] (Top)
 
+**Other side**: [[Transitions/Mat Return to Back Mount/Defender|Mat Return to Back Mount as the defender]] · **Both sides**: [[Transitions/Mat Return to Back Mount|Mat Return to Back Mount]]
+
 </section>
 
 

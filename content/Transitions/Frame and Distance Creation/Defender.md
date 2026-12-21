@@ -156,6 +156,8 @@ The critical window for countering Frame and Distance Creation occurs during the
 
 **Opponent's Starting Position**: [[Positions/Straight Ankle Lock Control]] (Top)
 
+**Other side**: [[Transitions/Frame and Distance Creation/Attacker|Frame and Distance Creation as the attacker]] · **Both sides**: [[Transitions/Frame and Distance Creation|Frame and Distance Creation]]
+
 </section>
 
 

@@ -213,6 +213,8 @@ As the attacker executing this escape, you are the bottom player trapped under S
 
 **From Position**: [[Positions/Shoulder of Justice]] (Bottom)
 
+**Other side**: [[Transitions/Frame Escape from Shoulder of Justice/Defender|Frame Escape from Shoulder of Justice as the defender]] · **Both sides**: [[Transitions/Frame Escape from Shoulder of Justice|Frame Escape from Shoulder of Justice]]
+
 </section>
 
 

@@ -207,6 +207,8 @@ The Triangle to Omoplata transition exploits the opponent's defensive reactions 
 
 **From Position**: [[Positions/Triangle Control]] (Bottom)
 
+**Other side**: [[Transitions/Triangle to Omoplata/Defender|Triangle to Omoplata as the defender]] · **Both sides**: [[Transitions/Triangle to Omoplata|Triangle to Omoplata]]
+
 </section>
 
 

@@ -186,6 +186,8 @@ The attacker in Escape Double Jump is the bottom player who has committed to a d
 
 **From Position**: [[Positions/Double Jump]] (Bottom)
 
+**Other side**: [[Transitions/Escape Double Jump/Defender|Escape Double Jump as the defender]] · **Both sides**: [[Transitions/Escape Double Jump|Escape Double Jump]]
+
 </section>
 
 

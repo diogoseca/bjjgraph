@@ -138,6 +138,8 @@ You begin underneath and are defending your Demi Guard against the passer's grip
 
 **Opponent's Starting Position**: [[Positions/Demi Guard]] (Top)
 
+**Other side**: [[Transitions/Pass from Demi Guard/Attacker|Pass from Demi Guard as the attacker]] · **Both sides**: [[Transitions/Pass from Demi Guard|Pass from Demi Guard]]
+
 </section>
 
 

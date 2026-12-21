@@ -158,6 +158,8 @@ The highest-percentage counter is the sit-up back take, which capitalizes on the
 
 **Opponent's Starting Position**: [[Positions/Lapel Guard]] (Top)
 
+**Other side**: [[Transitions/Backstep Around Worm Guard/Attacker|Backstep Around Worm Guard as the attacker]] · **Both sides**: [[Transitions/Backstep Around Worm Guard|Backstep Around Worm Guard]]
+
 </section>
 
 

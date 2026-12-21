@@ -182,6 +182,8 @@ Defending the outside heel hook from outside ashi-garami requires immediate reco
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Bottom)
 
 
+**Other side**: [[Submissions/Outside Heel Hook/from Outside Ashi-Garami/Attacker|Outside Heel Hook from Outside Ashi-Garami as the attacker]] · **Both sides**: [[Submissions/Outside Heel Hook/from Outside Ashi-Garami|Outside Heel Hook from Outside Ashi-Garami]]
+
 </section>
 
 

@@ -185,6 +185,8 @@ The defender must avoid passive reactions like simply trying to pull the arm bac
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Russian Tie to Back Take/Attacker|Russian Tie to Back Take as the attacker]] · **Both sides**: [[Transitions/Russian Tie to Back Take|Russian Tie to Back Take]]
+
 </section>
 
 

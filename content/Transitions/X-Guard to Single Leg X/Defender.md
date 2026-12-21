@@ -152,6 +152,8 @@ As the defender facing an X-Guard to Single Leg X transition, your primary objec
 
 **Opponent's Starting Position**: [[Positions/X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/X-Guard to Single Leg X/Attacker|X-Guard to Single Leg X as the attacker]] · **Both sides**: [[Transitions/X-Guard to Single Leg X|X-Guard to Single Leg X]]
+
 </section>
 
 

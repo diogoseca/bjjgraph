@@ -173,6 +173,8 @@ As the top player defending against hip escape attempts from consolidated side c
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Bottom)
 
+**Other side**: [[Transitions/Hip Escape from Side Control/Attacker|Hip Escape from Side Control as the attacker]] · **Both sides**: [[Transitions/Hip Escape from Side Control|Hip Escape from Side Control]]
+
 </section>
 
 

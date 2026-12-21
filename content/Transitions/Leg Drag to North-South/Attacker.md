@@ -215,6 +215,8 @@ From a systematic perspective, the leg drag to north-south fills an essential ga
 
 **From Position**: [[Positions/Leg Drag Control]] (Top)
 
+**Other side**: [[Transitions/Leg Drag to North-South/Defender|Leg Drag to North-South as the defender]] · **Both sides**: [[Transitions/Leg Drag to North-South|Leg Drag to North-South]]
+
 </section>
 
 

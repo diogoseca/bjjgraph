@@ -219,6 +219,8 @@ Protect the neck and clear the loop before circling around the shoulders. In the
 
 **From Position**: [[Positions/Buggy Choke]] (Top)
 
+**Other side**: [[Transitions/Buggy Choke to North-South/Defender|Buggy Choke to North-South as the defender]] · **Both sides**: [[Transitions/Buggy Choke to North-South|Buggy Choke to North-South]]
+
 </section>
 
 

@@ -181,6 +181,8 @@ Defending against the Whizzer requires understanding that the overhook controls 
 
 **Opponent's Starting Position**: [[Positions/Overhook Control]] (Top)
 
+**Other side**: [[Transitions/Whizzer/Attacker|Whizzer as the attacker]] · **Both sides**: [[Transitions/Whizzer|Whizzer]]
+
 </section>
 
 

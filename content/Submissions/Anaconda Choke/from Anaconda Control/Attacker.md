@@ -230,6 +230,8 @@ The submission's effectiveness comes from the combined pressure of the choking a
 **From Position**: [[Positions/Anaconda Control]] (Top)
 
 
+**Other side**: [[Submissions/Anaconda Choke/from Anaconda Control/Defender|Anaconda Choke from Anaconda Control as the defender]] · **Both sides**: [[Submissions/Anaconda Choke/from Anaconda Control|Anaconda Choke from Anaconda Control]]
+
 </section>
 
 

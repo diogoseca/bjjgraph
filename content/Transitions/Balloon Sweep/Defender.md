@@ -181,6 +181,8 @@ Defending the Balloon Sweep requires the top player in closed guard to recognize
 
 **Opponent's Starting Position**: [[Positions/Feet on Hips Guard]] (Bottom)
 
+**Other side**: [[Transitions/Balloon Sweep/Attacker|Balloon Sweep as the attacker]] · **Both sides**: [[Transitions/Balloon Sweep|Balloon Sweep]]
+
 </section>
 
 

@@ -186,6 +186,8 @@ Executing the hip escape from mounted crucifix requires coordinating explosive h
 
 **From Position**: [[Positions/Mount/Mounted Crucifix]] (Bottom)
 
+**Other side**: [[Transitions/Hip Escape from Mounted Crucifix/Defender|Hip Escape from Mounted Crucifix as the defender]] · **Both sides**: [[Transitions/Hip Escape from Mounted Crucifix|Hip Escape from Mounted Crucifix]]
+
 </section>
 
 

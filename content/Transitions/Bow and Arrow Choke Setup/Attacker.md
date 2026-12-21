@@ -205,6 +205,8 @@ The Bow and Arrow Choke Setup requires precise sequencing: maintaining Gift Wrap
 
 **From Position**: [[Positions/Gift Wrap]] (Top)
 
+**Other side**: [[Transitions/Bow and Arrow Choke Setup/Defender|Bow and Arrow Choke Setup as the defender]] · **Both sides**: [[Transitions/Bow and Arrow Choke Setup|Bow and Arrow Choke Setup]]
+
 </section>
 
 

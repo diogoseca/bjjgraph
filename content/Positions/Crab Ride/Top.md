@@ -192,6 +192,8 @@ The decision tree from Crab Ride Top branches into several high-percentage pathw
 
 Crab Ride Top is particularly valued in modern no-gi grappling and MMA contexts, where it serves as an essential transitional position between turtle and back control. The position offers high-percentage pathways to the back, crucifix, and various submission attacks, making it a cornerstone of complete turtle attack systems. Training this position effectively requires developing sensitivity to your opponent's weight shifts and defensive reactions, as each defensive movement opens specific offensive pathways and the ability to read these reactions in real time determines your success rate.
 
+**Other side**: [[Positions/Crab Ride/Bottom|Crab Ride from the bottom]] · **Both sides**: [[Positions/Crab Ride|Crab Ride]]
+
 </section>
 
 
@@ -288,7 +290,7 @@ Crab Ride Top is particularly valued in modern no-gi grappling and MMA contexts,
 
 **If opponent extends far arm to post or defend neck:**
 - Execute **[[Transitions/Back Control to Crucifix/Attacker|Back Control to Crucifix]]** → [[Positions/Crucifix]] (Probability: 70%)
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 55%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 55%)
 
 
 

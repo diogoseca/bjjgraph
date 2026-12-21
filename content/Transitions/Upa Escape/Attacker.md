@@ -217,6 +217,8 @@ The Upa Escape from the attacker's perspective is the art of converting the most
 
 **From Position**: [[Positions/Mount]] (Bottom)
 
+**Other side**: [[Transitions/Upa Escape/Defender|Upa Escape as the defender]] · **Both sides**: [[Transitions/Upa Escape|Upa Escape]]
+
 </section>
 
 

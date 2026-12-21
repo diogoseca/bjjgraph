@@ -227,6 +227,8 @@ As the attacker passing Z-Guard, your primary objective is the systematic disman
 
 **From Position**: [[Positions/Z-Guard]] (Top)
 
+**Other side**: [[Transitions/Pass Z-Guard/Defender|Pass Z-Guard as the defender]] · **Both sides**: [[Transitions/Pass Z-Guard|Pass Z-Guard]]
+
 </section>
 
 

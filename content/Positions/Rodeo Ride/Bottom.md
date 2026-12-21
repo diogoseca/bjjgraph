@@ -167,6 +167,8 @@ The fundamental challenge of defending Rodeo Ride is that traditional turtle def
 
 Successful escape from Rodeo Ride requires a systematic approach that prioritizes maintaining defensive structure while creating opportunities for movement. The key is to recognize which defensive priority is most urgent at any given moment—sometimes you need to protect your neck from choke attacks, other times you need to prevent the seat belt grip that leads to back control, and still other times you must address the near-arm control that's limiting your mobility. Advanced practitioners develop the ability to read the top player's weight distribution and grip configuration to anticipate their next attack and position themselves to counter it preemptively rather than reactively.
 
+**Other side**: [[Positions/Rodeo Ride/Top|Rodeo Ride from the top]] · **Both sides**: [[Positions/Rodeo Ride|Rodeo Ride]]
+
 </section>
 
 
@@ -224,22 +226,22 @@ Successful escape from Rodeo Ride requires a systematic approach that prioritize
 <p class="section-subtitle">What should you do from Rodeo Ride (Bottom)?</p>
 
 **If top practitioner establishes seat belt grip or hooks threatening back control:**
-- Execute **[[Fight Hands/Attacker|Fight Hands]]** → [[Positions/Turtle]] (Probability: 60%)
+- Execute **Fight Hands** → [[Positions/Turtle]] (Probability: 60%)
 - Execute **[[Transitions/Rolling to Guard/Attacker|Rolling to Guard]]** → [[Positions/Half Guard]] (Probability: 40%)
 
 
 **If top practitioner attacks with clock choke or collar choke:**
-- Execute **[[Principles/Chin Protection/Attacker|Chin Protection]]** → [[Positions/Turtle]] (Probability: 70%)
-- Execute **[[Explosive Stand/Attacker|Explosive Stand]]** → [[Positions/Standing Position]] (Probability: 30%)
+- Execute **[[Principles/Chin Protection|Chin Protection]]** → [[Positions/Turtle]] (Probability: 70%)
+- Execute **Explosive Stand** → [[Positions/Standing Position]] (Probability: 30%)
 
 
 **If top practitioner's weight is high on shoulders with minimal hip control:**
 - Execute **[[Transitions/Granby Roll to Guard/Attacker|Granby Roll to Guard]]** → [[Positions/Open Guard]] (Probability: 50%)
-- Execute **[[Sit Through/Attacker|Sit Through]]** → [[Positions/Butterfly Guard]] (Probability: 45%)
+- Execute **Sit Through** → [[Positions/Butterfly Guard]] (Probability: 45%)
 
 
 **If top practitioner controls near arm but far side is free:**
-- Execute **[[Roll to Free Side/Attacker|Roll to Free Side]]** → [[Positions/Half Guard]] (Probability: 55%)
+- Execute **Roll to Free Side** → [[Positions/Half Guard]] (Probability: 55%)
 - Execute **[[Transitions/Technical Stand-up/Attacker|Technical Stand-up]]** → [[Positions/Standing Position]] (Probability: 40%)
 
 

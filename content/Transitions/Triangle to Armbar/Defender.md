@@ -183,6 +183,8 @@ Successful defense depends on recognizing the transition in its earliest stages,
 
 **Opponent's Starting Position**: [[Positions/Triangle Control]] (Bottom)
 
+**Other side**: [[Transitions/Triangle to Armbar/Attacker|Triangle to Armbar as the attacker]] · **Both sides**: [[Transitions/Triangle to Armbar|Triangle to Armbar]]
+
 </section>
 
 

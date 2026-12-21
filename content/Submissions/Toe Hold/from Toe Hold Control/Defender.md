@@ -182,6 +182,8 @@ Defending the toe hold from an established Toe Hold Control position is one of t
 **Opponent's Starting Position**: [[Positions/Toe Hold Control]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from Toe Hold Control/Attacker|Toe Hold from Toe Hold Control as the attacker]] · **Both sides**: [[Submissions/Toe Hold/from Toe Hold Control|Toe Hold from Toe Hold Control]]
+
 </section>
 
 

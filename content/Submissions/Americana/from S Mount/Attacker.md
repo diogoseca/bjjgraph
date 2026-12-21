@@ -212,6 +212,8 @@ Executing the Americana from S Mount requires precise figure-four grip mechanics
 **From Position**: [[Positions/Mount/S Mount]] (Top)
 
 
+**Other side**: [[Submissions/Americana/from S Mount/Defender|Americana from S Mount as the defender]] · **Both sides**: [[Submissions/Americana/from S Mount|Americana from S Mount]]
+
 </section>
 
 

@@ -186,6 +186,8 @@ Executing the standup from Inside Ashi-Garami requires methodical base recovery 
 
 **From Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Standing Up from Inside Ashi/Defender|Standing Up from Inside Ashi as the defender]] · **Both sides**: [[Transitions/Standing Up from Inside Ashi|Standing Up from Inside Ashi]]
+
 </section>
 
 

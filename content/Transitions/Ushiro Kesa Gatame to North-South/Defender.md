@@ -168,6 +168,8 @@ Defending against the Ushiro Kesa Gatame to North-South transition requires reco
 
 **Opponent's Starting Position**: [[Positions/Side Control/Ushiro Kesa Gatame]] (Top)
 
+**Other side**: [[Transitions/Ushiro Kesa Gatame to North-South/Attacker|Ushiro Kesa Gatame to North-South as the attacker]] · **Both sides**: [[Transitions/Ushiro Kesa Gatame to North-South|Ushiro Kesa Gatame to North-South]]
+
 </section>
 
 

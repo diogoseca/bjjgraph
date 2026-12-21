@@ -228,6 +228,8 @@ Finishing the triangle choke from mounted triangle demands precise angle control
 **From Position**: [[Positions/Mount/Mounted Triangle]] (Top)
 
 
+**Other side**: [[Submissions/Triangle Choke/from Mounted Triangle/Defender|Triangle Choke from Mounted Triangle as the defender]] · **Both sides**: [[Submissions/Triangle Choke/from Mounted Triangle|Triangle Choke from Mounted Triangle]]
+
 </section>
 
 

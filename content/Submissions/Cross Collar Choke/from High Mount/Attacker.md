@@ -208,6 +208,8 @@ Attacking the Cross Collar Choke from High Mount demands patience in grip establ
 **From Position**: [[Positions/Mount/High Mount]] (Top)
 
 
+**Other side**: [[Submissions/Cross Collar Choke/from High Mount/Defender|Cross Collar Choke from High Mount as the defender]] · **Both sides**: [[Submissions/Cross Collar Choke/from High Mount|Cross Collar Choke from High Mount]]
+
 </section>
 
 

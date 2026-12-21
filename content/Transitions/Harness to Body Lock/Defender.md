@@ -160,6 +160,8 @@ Defending the Transition to Body Lock requires recognizing the moment your oppon
 
 **Opponent's Starting Position**: [[Positions/Harness]] (Top)
 
+**Other side**: [[Transitions/Harness to Body Lock/Attacker|Harness to Body Lock as the attacker]] · **Both sides**: [[Transitions/Harness to Body Lock|Harness to Body Lock]]
+
 </section>
 
 

@@ -184,6 +184,8 @@ From a strategic perspective, the Body Triangle Lock transition is particularly 
 
 **From Position**: [[Positions/Gift Wrap]] (Top)
 
+**Other side**: [[Transitions/Body Triangle Lock/Defender|Body Triangle Lock as the defender]] · **Both sides**: [[Transitions/Body Triangle Lock|Body Triangle Lock]]
+
 </section>
 
 

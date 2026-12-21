@@ -186,6 +186,8 @@ As the attacker executing the Pressure Pass from Leg Knot, your objective is to 
 
 **From Position**: [[Positions/Leg Knot]] (Top)
 
+**Other side**: [[Transitions/Pressure Pass from Leg Knot/Defender|Pressure Pass from Leg Knot as the defender]] · **Both sides**: [[Transitions/Pressure Pass from Leg Knot|Pressure Pass from Leg Knot]]
+
 </section>
 
 

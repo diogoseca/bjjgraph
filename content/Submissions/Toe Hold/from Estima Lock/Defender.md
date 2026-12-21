@@ -184,6 +184,8 @@ Defending the toe hold from Estima Lock requires immediate recognition of the gr
 **Opponent's Starting Position**: [[Positions/Estima Lock Control]] (Top)
 
 
+**Other side**: [[Submissions/Toe Hold/from Estima Lock/Attacker|Toe Hold from Estima Lock as the attacker]] · **Both sides**: [[Submissions/Toe Hold/from Estima Lock|Toe Hold from Estima Lock]]
+
 </section>
 
 

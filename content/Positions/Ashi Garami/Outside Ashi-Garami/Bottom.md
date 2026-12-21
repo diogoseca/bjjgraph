@@ -192,6 +192,8 @@ The position is characterized by your outside leg (left leg) crossing over their
 
 From this position, the practitioner has access to outside heel hooks, straight ankle locks, and transitions to more dominant leg entanglements. The position represents a neutral starting point in the leg entanglement game where both practitioners are working to improve their position or finish submissions. Understanding outside ashi is essential for modern no-gi competition, as it serves as the gateway to more advanced leg lock positions like saddle and inside ashi.
 
+**Other side**: [[Positions/Ashi Garami/Outside Ashi-Garami/Top|Outside Ashi-Garami from the top]] · **Both sides**: [[Positions/Ashi Garami/Outside Ashi-Garami|Outside Ashi-Garami]]
+
 </section>
 
 
@@ -276,7 +278,7 @@ From this position, the practitioner has access to outside heel hooks, straight 
 
 **If opponent attempts to rotate hip externally (turning knee outward) to escape:**
 - Execute **[[Transitions/Inside Ashi Entry/Attacker|Inside Ashi Entry]]** → [[Positions/Ashi Garami/Inside Ashi-Garami]] (Probability: 60%)
-- Execute **[[Submissions/Outside Heel Hook/Attacker|Outside Heel Hook]]** → [[game-over]] (Probability: 40%)
+- Execute **[[Submissions/Outside Heel Hook|Outside Heel Hook]]** → [[game-over]] (Probability: 40%)
 
 
 **Else if opponent leans back or attempts to stand creating distance:**
@@ -285,8 +287,8 @@ From this position, the practitioner has access to outside heel hooks, straight 
 
 
 **Else if opponent remains static with leg trapped:**
-- Execute **[[Submissions/Straight Ankle Lock/Attacker|Straight Ankle Lock]]** → [[Positions/Straight Ankle Lock Control]] (Probability: 50%)
-- Execute **[[Submissions/Outside Heel Hook/Attacker|Outside Heel Hook]]** → [[game-over]] (Probability: 50%)
+- Execute **[[Submissions/Straight Ankle Lock|Straight Ankle Lock]]** → [[Positions/Straight Ankle Lock Control]] (Probability: 50%)
+- Execute **[[Submissions/Outside Heel Hook|Outside Heel Hook]]** → [[game-over]] (Probability: 50%)
 
 
 **Else if opponent drives forward attempting to stack or smash:**

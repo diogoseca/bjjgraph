@@ -164,6 +164,8 @@ Understanding when the top player is likely to attempt Counter Ashi Entry allows
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami]] (Top)
 
+**Other side**: [[Transitions/Counter Ashi Entry/Attacker|Counter Ashi Entry as the attacker]] · **Both sides**: [[Transitions/Counter Ashi Entry|Counter Ashi Entry]]
+
 </section>
 
 

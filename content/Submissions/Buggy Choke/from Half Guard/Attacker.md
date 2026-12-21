@@ -202,6 +202,8 @@ The Buggy Choke is a devastating compression choke originating from half guard b
 **From Position**: [[Positions/Half Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Buggy Choke/from Half Guard/Defender|Buggy Choke from Half Guard as the defender]] · **Both sides**: [[Submissions/Buggy Choke/from Half Guard|Buggy Choke from Half Guard]]
+
 </section>
 
 

@@ -207,6 +207,8 @@ The Technical Stand Up to Single Leg from the attacker's perspective is about co
 
 **From Position**: [[Positions/Turtle]] (Bottom)
 
+**Other side**: [[Transitions/Technical Stand Up to Single Leg/Defender|Technical Stand Up to Single Leg as the defender]] · **Both sides**: [[Transitions/Technical Stand Up to Single Leg|Technical Stand Up to Single Leg]]
+
 </section>
 
 

@@ -181,6 +181,8 @@ From the defender's perspective, preventing the Inside Sankaku to Saddle transit
 
 **Opponent's Starting Position**: [[Positions/Inside Sankaku]] (Top)
 
+**Other side**: [[Transitions/Inside Sankaku to Saddle/Attacker|Inside Sankaku to Saddle as the attacker]] · **Both sides**: [[Transitions/Inside Sankaku to Saddle|Inside Sankaku to Saddle]]
+
 </section>
 
 

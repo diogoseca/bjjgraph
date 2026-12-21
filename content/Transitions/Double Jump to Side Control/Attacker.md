@@ -192,6 +192,8 @@ Executing the Double Jump to Side Control transition requires strategic awarenes
 
 **From Position**: [[Positions/Double Jump]] (Top)
 
+**Other side**: [[Transitions/Double Jump to Side Control/Defender|Double Jump to Side Control as the defender]] · **Both sides**: [[Transitions/Double Jump to Side Control|Double Jump to Side Control]]
+
 </section>
 
 

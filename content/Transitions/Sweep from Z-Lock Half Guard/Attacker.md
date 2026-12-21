@@ -194,6 +194,8 @@ Success depends on reading the opponent's weight distribution and selecting the 
 
 **From Position**: [[Positions/Half Guard/Z-Lock Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Z-Lock Half Guard/Defender|Sweep from Z-Lock Half Guard as the defender]] · **Both sides**: [[Transitions/Sweep from Z-Lock Half Guard|Sweep from Z-Lock Half Guard]]
+
 </section>
 
 

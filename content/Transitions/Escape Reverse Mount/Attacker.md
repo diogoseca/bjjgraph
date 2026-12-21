@@ -213,6 +213,8 @@ As the bottom player trapped in reverse mount, your primary objective is to esca
 
 **From Position**: [[Positions/Reverse Mount]] (Bottom)
 
+**Other side**: [[Transitions/Escape Reverse Mount/Defender|Escape Reverse Mount as the defender]] · **Both sides**: [[Transitions/Escape Reverse Mount|Escape Reverse Mount]]
+
 </section>
 
 

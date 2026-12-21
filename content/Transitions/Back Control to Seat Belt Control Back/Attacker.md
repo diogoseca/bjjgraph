@@ -207,6 +207,8 @@ From the attacker's perspective, transitioning from general back control to seat
 
 **From Position**: [[Positions/Back Control]] (Top)
 
+**Other side**: [[Transitions/Back Control to Seat Belt Control Back/Defender|Back Control to Seat Belt Control Back as the defender]] · **Both sides**: [[Transitions/Back Control to Seat Belt Control Back|Back Control to Seat Belt Control Back]]
+
 </section>
 
 

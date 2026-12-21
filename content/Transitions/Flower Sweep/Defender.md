@@ -185,6 +185,8 @@ Advanced defenders recognize that the Flower Sweep rarely comes in isolation. It
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Flower Sweep/Attacker|Flower Sweep as the attacker]] · **Both sides**: [[Transitions/Flower Sweep|Flower Sweep]]
+
 </section>
 
 

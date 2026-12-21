@@ -185,6 +185,8 @@ At higher levels, skilled defenders learn to use the opponent's commitment to th
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Kimura Sweep/Attacker|Kimura Sweep as the attacker]] · **Both sides**: [[Transitions/Kimura Sweep|Kimura Sweep]]
+
 </section>
 
 

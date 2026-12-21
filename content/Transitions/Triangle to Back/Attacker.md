@@ -186,6 +186,8 @@ The Triangle to Back transition represents an advanced positional flow that capi
 
 **From Position**: [[Positions/Triangle Control]] (Bottom)
 
+**Other side**: [[Transitions/Triangle to Back/Defender|Triangle to Back as the defender]] · **Both sides**: [[Transitions/Triangle to Back|Triangle to Back]]
+
 </section>
 
 

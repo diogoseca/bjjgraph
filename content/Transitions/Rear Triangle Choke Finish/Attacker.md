@@ -207,6 +207,8 @@ The Rear Triangle Choke Finish from the attacker's perspective is a systematic s
 
 **From Position**: [[Positions/Triangle Control/Rear Triangle]] (Top)
 
+**Other side**: [[Transitions/Rear Triangle Choke Finish/Defender|Rear Triangle Choke Finish as the defender]] · **Both sides**: [[Transitions/Rear Triangle Choke Finish|Rear Triangle Choke Finish]]
+
 </section>
 
 

@@ -198,6 +198,8 @@ The primary challenge of this position is the breathing restriction created by t
 
 Successful defense from body triangle bottom requires calm breathing management, systematic clearing of the triangle lock, and protection of your neck throughout the escape process. You must work methodically despite the discomfort, using specific techniques to create space, attack the locked leg configuration, and eventually turn into your opponent or extract yourself from back control entirely. Elite defenders view this position as a temporary problem to be solved through technical precision rather than explosive scrambling. Understanding the mechanics of how the triangle creates pressure allows you to find weaknesses in the lock and systematically dismantle your opponent's control before advancing to neck attacks.
 
+**Other side**: [[Positions/Back Control/Body Triangle/Top|Body Triangle from the top]] · **Both sides**: [[Positions/Back Control/Body Triangle|Body Triangle]]
+
 </section>
 
 
@@ -280,13 +282,13 @@ Successful defense from body triangle bottom requires calm breathing management,
 <p class="section-subtitle">What should you do from Body Triangle (Bottom)?</p>
 
 **If opponent has tight triangle with maximum pressure and aggressive neck attacks:**
-- Execute **[[Protect neck with chin down and hands/Attacker|Protect neck with chin down and hands]]** → [[Positions/Back Control/Body Triangle]] (Probability: 80%)
-- Execute **[[Focus on breathing management/Attacker|Focus on breathing management]]** → [[Positions/Back Control/Body Triangle]] (Probability: 75%)
+- Execute **Protect neck with chin down and hands** → [[Positions/Back Control/Body Triangle]] (Probability: 80%)
+- Execute **Focus on breathing management** → [[Positions/Back Control/Body Triangle]] (Probability: 75%)
 
 
 **If you create space between your body and opponent's legs:**
-- Execute **[[Attack the figure-four lock/Attacker|Attack the figure-four lock]]** → [[Positions/Turtle]] (Probability: 45%)
-- Execute **[[Work to turn into opponent/Attacker|Work to turn into opponent]]** → [[Positions/Half Guard]] (Probability: 40%)
+- Execute **Attack the figure-four lock** → [[Positions/Turtle]] (Probability: 45%)
+- Execute **Work to turn into opponent** → [[Positions/Half Guard]] (Probability: 40%)
 
 
 **If opponent's triangle lock is loosening or not optimally positioned:**

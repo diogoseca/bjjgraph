@@ -181,6 +181,8 @@ Defending a takedown attempt from a standing opponent requires early recognition
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Bottom)
 
+**Other side**: [[Transitions/Takedown from Bottom/Attacker|Takedown from Bottom as the attacker]] · **Both sides**: [[Transitions/Takedown from Bottom|Takedown from Bottom]]
+
 </section>
 
 

@@ -188,6 +188,8 @@ From the bottom perspective, survival and escape require systematic defensive pr
 
 The seat belt grip itself creates a powerful control mechanism that must be systematically dismantled. Bottom players must focus on grip breaking strategies, creating angles to reduce the opponent's leverage, and maintaining defensive frames that protect vulnerable areas. Success in this position correlates directly with technical knowledge, remaining composed under pressure, and executing escape sequences with proper timing and precision.
 
+**Other side**: [[Positions/Back Control/Seat Belt Control Back/Top|Seat Belt Control Back from the top]] · **Both sides**: [[Positions/Back Control/Seat Belt Control Back|Seat Belt Control Back]]
+
 </section>
 
 

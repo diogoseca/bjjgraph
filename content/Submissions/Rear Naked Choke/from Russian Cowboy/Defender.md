@@ -176,6 +176,8 @@ Defending the Rear Naked Choke from Russian Cowboy requires addressing the immed
 **Opponent's Starting Position**: [[Positions/Russian Cowboy]] (Top)
 
 
+**Other side**: [[Submissions/Rear Naked Choke/from Russian Cowboy/Attacker|Rear Naked Choke from Russian Cowboy as the attacker]] · **Both sides**: [[Submissions/Rear Naked Choke/from Russian Cowboy|Rear Naked Choke from Russian Cowboy]]
+
 </section>
 
 

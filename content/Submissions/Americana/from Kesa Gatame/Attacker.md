@@ -224,6 +224,8 @@ Executing the Americana from Kesa Gatame requires precise sequencing of grip tra
 **From Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/Americana/from Kesa Gatame/Defender|Americana from Kesa Gatame as the defender]] · **Both sides**: [[Submissions/Americana/from Kesa Gatame|Americana from Kesa Gatame]]
+
 </section>
 
 

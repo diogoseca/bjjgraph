@@ -173,6 +173,8 @@ As the defender against this reversal, you are the top player in flattened half 
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Flattened Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Reversal from Flattened Half Guard/Attacker|Reversal from Flattened Half Guard as the attacker]] · **Both sides**: [[Transitions/Reversal from Flattened Half Guard|Reversal from Flattened Half Guard]]
+
 </section>
 
 

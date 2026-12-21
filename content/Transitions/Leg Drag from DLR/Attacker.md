@@ -227,6 +227,8 @@ The leg drag from DLR is a high-percentage passing technique that converts the b
 
 **From Position**: [[Positions/De La Riva Guard]] (Top)
 
+**Other side**: [[Transitions/Leg Drag from DLR/Defender|Leg Drag from DLR as the defender]] · **Both sides**: [[Transitions/Leg Drag from DLR|Leg Drag from DLR]]
+
 </section>
 
 

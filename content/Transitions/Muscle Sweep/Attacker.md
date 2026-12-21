@@ -211,6 +211,8 @@ The Muscle Sweep is a fundamental attacking technique from Closed Guard that exp
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
+**Other side**: [[Transitions/Muscle Sweep/Defender|Muscle Sweep as the defender]] · **Both sides**: [[Transitions/Muscle Sweep|Muscle Sweep]]
+
 </section>
 
 

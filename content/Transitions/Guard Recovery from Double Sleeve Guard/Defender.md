@@ -154,6 +154,8 @@ As the top player against double sleeve guard, your opponent's guard recovery at
 
 **Opponent's Starting Position**: [[Positions/Double Sleeve Guard]] (Bottom)
 
+**Other side**: [[Transitions/Guard Recovery from Double Sleeve Guard/Attacker|Guard Recovery from Double Sleeve Guard as the attacker]] · **Both sides**: [[Transitions/Guard Recovery from Double Sleeve Guard|Guard Recovery from Double Sleeve Guard]]
+
 </section>
 
 

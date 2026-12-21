@@ -186,6 +186,8 @@ As the attacker executing this transition, you are converting deteriorating back
 
 **From Position**: [[Positions/Back Control]] (Top)
 
+**Other side**: [[Transitions/Back Control to Reverse Half Guard/Defender|Back Control to Reverse Half Guard as the defender]] · **Both sides**: [[Transitions/Back Control to Reverse Half Guard|Back Control to Reverse Half Guard]]
+
 </section>
 
 

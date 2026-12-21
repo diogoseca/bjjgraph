@@ -186,6 +186,8 @@ As the attacker executing the bridge escape from Modified Mount, your primary ob
 
 **From Position**: [[Positions/Mount/Modified Mount]] (Bottom)
 
+**Other side**: [[Transitions/Bridge Escape from Modified Mount/Defender|Bridge Escape from Modified Mount as the defender]] · **Both sides**: [[Transitions/Bridge Escape from Modified Mount|Bridge Escape from Modified Mount]]
+
 </section>
 
 

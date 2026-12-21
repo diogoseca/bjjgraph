@@ -183,6 +183,8 @@ The defender's strategic framework centers on base management, hook neutralizati
 
 **Opponent's Starting Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Single Leg X Sweep/Attacker|Single Leg X Sweep as the attacker]] · **Both sides**: [[Transitions/Single Leg X Sweep|Single Leg X Sweep]]
+
 </section>
 
 

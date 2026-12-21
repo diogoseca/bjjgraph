@@ -217,6 +217,8 @@ The Rolling Back Take is a dynamic and highly effective transition from top turt
 
 **From Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Rolling Back Take/Defender|Rolling Back Take as the defender]] · **Both sides**: [[Transitions/Rolling Back Take|Rolling Back Take]]
+
 </section>
 
 

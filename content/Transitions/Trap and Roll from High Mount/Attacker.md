@@ -186,6 +186,8 @@ Executing the Trap and Roll from High Mount requires precise timing, specific gr
 
 **From Position**: [[Positions/Mount/High Mount]] (Bottom)
 
+**Other side**: [[Transitions/Trap and Roll from High Mount/Defender|Trap and Roll from High Mount as the defender]] · **Both sides**: [[Transitions/Trap and Roll from High Mount|Trap and Roll from High Mount]]
+
 </section>
 
 

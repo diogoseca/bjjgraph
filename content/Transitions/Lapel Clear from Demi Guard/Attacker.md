@@ -172,6 +172,8 @@ You begin on top against established Demi Guard. Keep balance while removing the
 
 **From Position**: [[Positions/Demi Guard]] (Top)
 
+**Other side**: [[Transitions/Lapel Clear from Demi Guard/Defender|Lapel Clear from Demi Guard as the defender]] · **Both sides**: [[Transitions/Lapel Clear from Demi Guard|Lapel Clear from Demi Guard]]
+
 </section>
 
 

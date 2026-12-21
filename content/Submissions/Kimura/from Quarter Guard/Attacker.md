@@ -218,6 +218,8 @@ Attacking the Kimura from Quarter Guard requires integrating submission mechanic
 **From Position**: [[Positions/Quarter Guard]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Quarter Guard/Defender|Kimura from Quarter Guard as the defender]] · **Both sides**: [[Submissions/Kimura/from Quarter Guard|Kimura from Quarter Guard]]
+
 </section>
 
 

@@ -196,6 +196,8 @@ From a positional standpoint, the defender must balance the urgency of Kimura de
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Mount/Attacker|Kimura from Mount as the attacker]] · **Both sides**: [[Submissions/Kimura/from Mount|Kimura from Mount]]
+
 </section>
 
 

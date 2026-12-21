@@ -164,6 +164,8 @@ From the defender's perspective, the most dangerous moment is the transition bet
 
 **Opponent's Starting Position**: [[Positions/Lapel Guard]] (Bottom)
 
+**Other side**: [[Transitions/Lapel Sweep to Back/Attacker|Lapel Sweep to Back as the attacker]] · **Both sides**: [[Transitions/Lapel Sweep to Back|Lapel Sweep to Back]]
+
 </section>
 
 

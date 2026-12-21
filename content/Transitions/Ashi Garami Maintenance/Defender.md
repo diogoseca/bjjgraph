@@ -181,6 +181,8 @@ Defending against Ashi Garami maintenance requires recognizing the quality of yo
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami]] (Bottom)
 
+**Other side**: [[Transitions/Ashi Garami Maintenance/Attacker|Ashi Garami Maintenance as the attacker]] · **Both sides**: [[Transitions/Ashi Garami Maintenance|Ashi Garami Maintenance]]
+
 </section>
 
 

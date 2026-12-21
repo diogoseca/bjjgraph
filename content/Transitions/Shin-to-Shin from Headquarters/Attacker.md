@@ -186,6 +186,8 @@ As the attacker executing Shin-to-Shin from Headquarters, you are the bottom pla
 
 **From Position**: [[Positions/Headquarters Position]] (Bottom)
 
+**Other side**: [[Transitions/Shin-to-Shin from Headquarters/Defender|Shin-to-Shin from Headquarters as the defender]] · **Both sides**: [[Transitions/Shin-to-Shin from Headquarters|Shin-to-Shin from Headquarters]]
+
 </section>
 
 

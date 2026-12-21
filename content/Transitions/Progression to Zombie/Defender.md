@@ -209,6 +209,8 @@ The early escape keeps the elbow inside and denies the knee hug. Treat completed
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Mission Control]] (Bottom)
 
+**Other side**: [[Transitions/Progression to Zombie/Attacker|Progression to Zombie as the attacker]] · **Both sides**: [[Transitions/Progression to Zombie|Progression to Zombie]]
+
 </section>
 
 

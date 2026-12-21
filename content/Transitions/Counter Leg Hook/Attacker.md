@@ -186,6 +186,8 @@ As the attacker executing the Counter Leg Hook, you are the bottom player active
 
 **From Position**: [[Positions/Leg Hook]] (Bottom)
 
+**Other side**: [[Transitions/Counter Leg Hook/Defender|Counter Leg Hook as the defender]] · **Both sides**: [[Transitions/Counter Leg Hook|Counter Leg Hook]]
+
 </section>
 
 

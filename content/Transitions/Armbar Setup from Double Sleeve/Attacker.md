@@ -207,6 +207,8 @@ The attacker in the armbar setup from double sleeve guard operates from the bott
 
 **From Position**: [[Positions/Double Sleeve Guard]] (Bottom)
 
+**Other side**: [[Transitions/Armbar Setup from Double Sleeve/Defender|Armbar Setup from Double Sleeve as the defender]] · **Both sides**: [[Transitions/Armbar Setup from Double Sleeve|Armbar Setup from Double Sleeve]]
+
 </section>
 
 

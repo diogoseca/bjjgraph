@@ -203,6 +203,8 @@ This transition emphasizes proper hip movement, head positioning, and timing to 
 
 **From Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Open Guard to Deep Half/Defender|Open Guard to Deep Half as the defender]] · **Both sides**: [[Transitions/Open Guard to Deep Half|Open Guard to Deep Half]]
+
 </section>
 
 

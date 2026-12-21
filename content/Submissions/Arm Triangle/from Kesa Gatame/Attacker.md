@@ -208,6 +208,8 @@ The Arm Triangle from Kesa Gatame capitalizes on the scarf hold's inherent head 
 **From Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
 
 
+**Other side**: [[Submissions/Arm Triangle/from Kesa Gatame/Defender|Arm Triangle from Kesa Gatame as the defender]] · **Both sides**: [[Submissions/Arm Triangle/from Kesa Gatame|Arm Triangle from Kesa Gatame]]
+
 </section>
 
 

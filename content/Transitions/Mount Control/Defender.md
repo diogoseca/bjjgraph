@@ -191,6 +191,8 @@ Defending against Mount Control requires understanding that the top player's pri
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
 
+**Other side**: [[Transitions/Mount Control/Attacker|Mount Control as the attacker]] · **Both sides**: [[Transitions/Mount Control|Mount Control]]
+
 </section>
 
 

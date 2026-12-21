@@ -160,6 +160,8 @@ Defending against the guard pass from New York Control requires understanding th
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/New York Control]] (Top)
 
+**Other side**: [[Transitions/Guard Pass from New York Control/Attacker|Guard Pass from New York Control as the attacker]] · **Both sides**: [[Transitions/Guard Pass from New York Control|Guard Pass from New York Control]]
+
 </section>
 
 

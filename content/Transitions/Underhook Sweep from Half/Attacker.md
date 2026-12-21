@@ -211,6 +211,8 @@ The Underhook Sweep from Half Guard is a fundamental attacking technique that ex
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Underhook Sweep from Half/Defender|Underhook Sweep from Half as the defender]] · **Both sides**: [[Transitions/Underhook Sweep from Half|Underhook Sweep from Half]]
+
 </section>
 
 

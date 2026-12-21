@@ -211,6 +211,8 @@ The Double Under Pass is particularly effective in gi grappling where grips can 
 
 **From Position**: [[Positions/Open Guard]] (Top)
 
+**Other side**: [[Transitions/Double Under Pass/Defender|Double Under Pass as the defender]] · **Both sides**: [[Transitions/Double Under Pass|Double Under Pass]]
+
 </section>
 
 

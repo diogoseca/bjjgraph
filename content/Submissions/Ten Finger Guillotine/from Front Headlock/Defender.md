@@ -182,6 +182,8 @@ Defending the Ten Finger Guillotine from Front Headlock requires intervention at
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
 
 
+**Other side**: [[Submissions/Ten Finger Guillotine/from Front Headlock/Attacker|Ten Finger Guillotine from Front Headlock as the attacker]] · **Both sides**: [[Submissions/Ten Finger Guillotine/from Front Headlock|Ten Finger Guillotine from Front Headlock]]
+
 </section>
 
 

@@ -183,6 +183,8 @@ As the guillotine attacker facing a knowledgeable defender, your challenge is to
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Bottom)
 
+**Other side**: [[Transitions/Guillotine Defense/Attacker|Guillotine Defense as the attacker]] · **Both sides**: [[Transitions/Guillotine Defense|Guillotine Defense]]
+
 </section>
 
 

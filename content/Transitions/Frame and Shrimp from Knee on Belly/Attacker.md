@@ -207,6 +207,8 @@ As the bottom player executing the Frame and Shrimp escape, your objective is to
 
 **From Position**: [[Positions/Knee on Belly]] (Bottom)
 
+**Other side**: [[Transitions/Frame and Shrimp from Knee on Belly/Defender|Frame and Shrimp from Knee on Belly as the defender]] · **Both sides**: [[Transitions/Frame and Shrimp from Knee on Belly|Frame and Shrimp from Knee on Belly]]
+
 </section>
 
 

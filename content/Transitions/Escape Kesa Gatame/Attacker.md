@@ -217,6 +217,8 @@ As the attacker executing the Escape from Kesa Gatame, your objective is to syst
 
 **From Position**: [[Positions/Side Control/Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Escape Kesa Gatame/Defender|Escape Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Escape Kesa Gatame|Escape Kesa Gatame]]
+
 </section>
 
 

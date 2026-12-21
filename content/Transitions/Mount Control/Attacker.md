@@ -211,6 +211,8 @@ Mount Control represents the ongoing process of maintaining dominant position ag
 
 **From Position**: [[Positions/Mount]] (Top)
 
+**Other side**: [[Transitions/Mount Control/Defender|Mount Control as the defender]] · **Both sides**: [[Transitions/Mount Control|Mount Control]]
+
 </section>
 
 

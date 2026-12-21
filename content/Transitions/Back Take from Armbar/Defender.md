@@ -170,6 +170,8 @@ The transition window between armbar control and back control represents a brief
 
 **Opponent's Starting Position**: [[Positions/Armbar Control]] (Top)
 
+**Other side**: [[Transitions/Back Take from Armbar/Attacker|Back Take from Armbar as the attacker]] · **Both sides**: [[Transitions/Back Take from Armbar|Back Take from Armbar]]
+
 </section>
 
 

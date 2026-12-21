@@ -186,6 +186,8 @@ As the defender you are the top player passing half guard, and the Buggy Choke p
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
 
 
+**Other side**: [[Submissions/Buggy Choke/Attacker|Buggy Choke as the attacker]] · **Both sides**: [[Submissions/Buggy Choke|Buggy Choke]]
+
 </section>
 
 

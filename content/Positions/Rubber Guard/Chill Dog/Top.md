@@ -182,6 +182,8 @@ Recover the elbow toward your ribs only when the leg enclosure has slack, rather
 
 New York supplies the arm isolation; clearing the neck changes the controlling hand and forearm position without abandoning the knee hug. This is a guard exchange with the players facing each other. Keep the knee close to the torso and move from the hip. Release to guard if posture control demands knee torque or if the partner is stacked on the neck.
 
+**Other side**: [[Positions/Rubber Guard/Chill Dog/Bottom|Chill Dog from the bottom]] · **Both sides**: [[Positions/Rubber Guard/Chill Dog|Chill Dog]]
+
 </section>
 
 

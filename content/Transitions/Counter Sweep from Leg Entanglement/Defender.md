@@ -144,6 +144,8 @@ As the defender against the counter sweep, you are the leg lock attacker whose o
 
 **Opponent's Starting Position**: [[Positions/Leg Entanglement]] (Bottom)
 
+**Other side**: [[Transitions/Counter Sweep from Leg Entanglement/Attacker|Counter Sweep from Leg Entanglement as the attacker]] · **Both sides**: [[Transitions/Counter Sweep from Leg Entanglement|Counter Sweep from Leg Entanglement]]
+
 </section>
 
 

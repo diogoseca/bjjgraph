@@ -213,6 +213,8 @@ The Omoplata to Back transition converts your opponent's forward roll escape int
 
 **From Position**: [[Positions/Omoplata Control]] (Top)
 
+**Other side**: [[Transitions/Omoplata to Back/Defender|Omoplata to Back as the defender]] · **Both sides**: [[Transitions/Omoplata to Back|Omoplata to Back]]
+
 </section>
 
 

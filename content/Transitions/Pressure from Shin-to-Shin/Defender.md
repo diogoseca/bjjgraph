@@ -154,6 +154,8 @@ Defending the pressure pass from Shin-to-Shin Guard bottom requires the guard pl
 
 **Opponent's Starting Position**: [[Positions/Shin-to-Shin Guard]] (Top)
 
+**Other side**: [[Transitions/Pressure from Shin-to-Shin/Attacker|Pressure from Shin-to-Shin as the attacker]] · **Both sides**: [[Transitions/Pressure from Shin-to-Shin|Pressure from Shin-to-Shin]]
+
 </section>
 
 

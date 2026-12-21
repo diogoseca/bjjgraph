@@ -186,6 +186,8 @@ As the attacker executing the reguard from Double Jump, your objective is to tra
 
 **From Position**: [[Positions/Double Jump]] (Bottom)
 
+**Other side**: [[Transitions/Reguard from Double Jump/Defender|Reguard from Double Jump as the defender]] · **Both sides**: [[Transitions/Reguard from Double Jump|Reguard from Double Jump]]
+
 </section>
 
 

@@ -207,6 +207,8 @@ From the attacker's perspective, the Body Triangle Squeeze transforms a dominant
 
 **From Position**: [[Positions/Back Control/Body Triangle]] (Top)
 
+**Other side**: [[Transitions/Body Triangle Squeeze/Defender|Body Triangle Squeeze as the defender]] · **Both sides**: [[Transitions/Body Triangle Squeeze|Body Triangle Squeeze]]
+
 </section>
 
 

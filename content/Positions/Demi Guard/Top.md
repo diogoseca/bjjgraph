@@ -147,6 +147,8 @@ You are the passer above an opponent who has connected your collar and knee line
 
 Clearing the lapel may leave you facing [[Positions/Open Guard]] or caught in [[Positions/Half Guard]]. Neither is a completed pass. Advance to [[Positions/Side Control]] only after clearing the legs and controlling the upper body. The defensive priorities here are applications of the published configuration; they do not claim to reproduce an unavailable Demi passing lesson.
 
+**Other side**: [[Positions/Demi Guard/Bottom|Demi Guard from the bottom]] · **Both sides**: [[Positions/Demi Guard|Demi Guard]]
+
 </section>
 
 
@@ -199,15 +201,15 @@ Clearing the lapel may leave you facing [[Positions/Open Guard]] or caught in [[
 <p class="section-subtitle">What should you do from Demi Guard (Top)?</p>
 
 **The foot-on-lapel barrier is intact and prevents a safe passing step:**
-- Execute **[[Transitions/Lapel Clear from Demi Guard/Attacker|Lapel Clear from Demi Guard]]** → [[Open Guard/Top]] (Probability: gi only)
+- Execute **[[Transitions/Lapel Clear from Demi Guard/Attacker|Lapel Clear from Demi Guard]]** → [[Positions/Open Guard/Top]] (Probability: gi only)
 
 
 **You can clear the fabric and control the legs without losing balance:**
-- Execute **[[Transitions/Pass from Demi Guard/Attacker|Pass from Demi Guard]]** → [[Side Control/Top]] (Probability: gi only)
+- Execute **[[Transitions/Pass from Demi Guard/Attacker|Pass from Demi Guard]]** → [[Positions/Side Control/Top]] (Probability: gi only)
 
 
 **The bottom player starts elevating your controlled knee:**
-- Execute **[[Transitions/Lapel Clear from Demi Guard/Attacker|Lapel Clear from Demi Guard]]** → [[Open Guard/Top]] (Probability: gi only)
+- Execute **[[Transitions/Lapel Clear from Demi Guard/Attacker|Lapel Clear from Demi Guard]]** → [[Positions/Open Guard/Top]] (Probability: gi only)
 
 
 

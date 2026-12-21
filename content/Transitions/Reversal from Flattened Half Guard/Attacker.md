@@ -186,6 +186,8 @@ As the attacker executing this reversal, you are the bottom player in flattened 
 
 **From Position**: [[Positions/Half Guard/Flattened Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Reversal from Flattened Half Guard/Defender|Reversal from Flattened Half Guard as the defender]] · **Both sides**: [[Transitions/Reversal from Flattened Half Guard|Reversal from Flattened Half Guard]]
+
 </section>
 
 

@@ -190,6 +190,8 @@ This technique rewards patience and technical precision over athleticism. The cl
 
 **From Position**: [[Positions/Lapel Guard]] (Top)
 
+**Other side**: [[Transitions/Lapel Clear to Toreando Pass/Defender|Lapel Clear to Toreando Pass as the defender]] · **Both sides**: [[Transitions/Lapel Clear to Toreando Pass|Lapel Clear to Toreando Pass]]
+
 </section>
 
 

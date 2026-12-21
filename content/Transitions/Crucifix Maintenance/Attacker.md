@@ -207,6 +207,8 @@ Crucifix Maintenance from the attacker's perspective involves the continuous adj
 
 **From Position**: [[Positions/Crucifix]] (Top)
 
+**Other side**: [[Transitions/Crucifix Maintenance/Defender|Crucifix Maintenance as the defender]] · **Both sides**: [[Transitions/Crucifix Maintenance|Crucifix Maintenance]]
+
 </section>
 
 

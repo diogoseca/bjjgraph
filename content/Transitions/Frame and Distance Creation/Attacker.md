@@ -184,6 +184,8 @@ Strategically, Frame and Distance Creation serves as both a standalone escape an
 
 **From Position**: [[Positions/Straight Ankle Lock Control]] (Top)
 
+**Other side**: [[Transitions/Frame and Distance Creation/Defender|Frame and Distance Creation as the defender]] · **Both sides**: [[Transitions/Frame and Distance Creation|Frame and Distance Creation]]
+
 </section>
 
 

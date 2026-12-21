@@ -144,6 +144,8 @@ As the defender (top player), you face a critical decision window when the botto
 
 **Opponent's Starting Position**: [[Positions/Lasso Guard/Inverted Lasso Guard]] (Bottom)
 
+**Other side**: [[Transitions/Inverted Lasso to Lasso Guard/Attacker|Inverted Lasso to Lasso Guard as the attacker]] · **Both sides**: [[Transitions/Inverted Lasso to Lasso Guard|Inverted Lasso to Lasso Guard]]
+
 </section>
 
 

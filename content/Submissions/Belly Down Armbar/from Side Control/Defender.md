@@ -178,6 +178,8 @@ Defending the belly down armbar from side control requires recognizing the attac
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Belly Down Armbar/from Side Control/Attacker|Belly Down Armbar from Side Control as the attacker]] · **Both sides**: [[Submissions/Belly Down Armbar/from Side Control|Belly Down Armbar from Side Control]]
+
 </section>
 
 

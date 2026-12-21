@@ -152,6 +152,8 @@ Defending the Toreando from Headquarters requires recognizing the transition fro
 
 **Opponent's Starting Position**: [[Positions/Headquarters Position]] (Top)
 
+**Other side**: [[Transitions/Toreando from Headquarters/Attacker|Toreando from Headquarters as the attacker]] · **Both sides**: [[Transitions/Toreando from Headquarters|Toreando from Headquarters]]
+
 </section>
 
 

@@ -181,6 +181,8 @@ As the Honey Hole top player, your opponent is attempting to escape your inside 
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Heel Hook Defense Escape/Attacker|Heel Hook Defense Escape as the attacker]] · **Both sides**: [[Transitions/Heel Hook Defense Escape|Heel Hook Defense Escape]]
+
 </section>
 
 

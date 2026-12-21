@@ -207,6 +207,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **From Position**: [[Positions/Leg Weave]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Leg Weave/Defender|Sweep from Leg Weave as the defender]] · **Both sides**: [[Transitions/Sweep from Leg Weave|Sweep from Leg Weave]]
+
 </section>
 
 

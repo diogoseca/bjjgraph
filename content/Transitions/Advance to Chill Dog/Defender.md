@@ -205,6 +205,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/New York]] (Bottom)
 
+**Other side**: [[Transitions/Advance to Chill Dog/Attacker|Advance to Chill Dog as the attacker]] · **Both sides**: [[Transitions/Advance to Chill Dog|Advance to Chill Dog]]
+
 </section>
 
 

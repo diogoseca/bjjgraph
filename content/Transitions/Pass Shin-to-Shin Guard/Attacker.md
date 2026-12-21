@@ -217,6 +217,8 @@ Passing Shin-to-Shin Guard from the attacker's perspective demands patience and 
 
 **From Position**: [[Positions/Shin-to-Shin Guard]] (Top)
 
+**Other side**: [[Transitions/Pass Shin-to-Shin Guard/Defender|Pass Shin-to-Shin Guard as the defender]] · **Both sides**: [[Transitions/Pass Shin-to-Shin Guard|Pass Shin-to-Shin Guard]]
+
 </section>
 
 

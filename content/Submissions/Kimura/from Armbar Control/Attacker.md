@@ -218,6 +218,8 @@ Attacking with the Kimura from Armbar Control requires recognizing the precise m
 **From Position**: [[Positions/Armbar Control]] (Top)
 
 
+**Other side**: [[Submissions/Kimura/from Armbar Control/Defender|Kimura from Armbar Control as the defender]] · **Both sides**: [[Submissions/Kimura/from Armbar Control|Kimura from Armbar Control]]
+
 </section>
 
 

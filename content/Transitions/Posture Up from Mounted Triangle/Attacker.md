@@ -186,6 +186,8 @@ Executing the posture up escape from mounted triangle requires systematic frame 
 
 **From Position**: [[Positions/Mount/Mounted Triangle]] (Bottom)
 
+**Other side**: [[Transitions/Posture Up from Mounted Triangle/Defender|Posture Up from Mounted Triangle as the defender]] · **Both sides**: [[Transitions/Posture Up from Mounted Triangle|Posture Up from Mounted Triangle]]
+
 </section>
 
 

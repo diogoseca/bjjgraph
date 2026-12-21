@@ -158,6 +158,8 @@ From a strategic perspective, your awareness of the crucifix threat should shape
 
 **Opponent's Starting Position**: [[Positions/Leg Drag Control]] (Top)
 
+**Other side**: [[Transitions/Leg Drag to Crucifix/Attacker|Leg Drag to Crucifix as the attacker]] · **Both sides**: [[Transitions/Leg Drag to Crucifix|Leg Drag to Crucifix]]
+
 </section>
 
 

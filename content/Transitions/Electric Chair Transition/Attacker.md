@@ -231,6 +231,8 @@ Strategically, the Electric Chair Transition creates an immediate dilemma for th
 
 **From Position**: [[Positions/Half Guard/Lockdown]] (Bottom)
 
+**Other side**: [[Transitions/Electric Chair Transition/Defender|Electric Chair Transition as the defender]] · **Both sides**: [[Transitions/Electric Chair Transition|Electric Chair Transition]]
+
 </section>
 
 

@@ -213,6 +213,8 @@ The push sweep from feet on hips guard requires the attacking guard player to co
 
 **From Position**: [[Positions/Feet on Hips Guard]] (Bottom)
 
+**Other side**: [[Transitions/Push Sweep from Feet on Hips/Defender|Push Sweep from Feet on Hips as the defender]] · **Both sides**: [[Transitions/Push Sweep from Feet on Hips|Push Sweep from Feet on Hips]]
+
 </section>
 
 

@@ -207,6 +207,8 @@ The Over-Under Pass is a fundamental pressure-based guard passing technique that
 
 **From Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Over-Under Pass/Defender|Over-Under Pass as the defender]] · **Both sides**: [[Transitions/Over-Under Pass|Over-Under Pass]]
+
 </section>
 
 

@@ -182,6 +182,8 @@ Defending the Ten Finger Guillotine from Guillotine Control requires early recog
 **Opponent's Starting Position**: [[Positions/Guillotine Control]] (Top)
 
 
+**Other side**: [[Submissions/Ten Finger Guillotine/from Guillotine Control/Attacker|Ten Finger Guillotine from Guillotine Control as the attacker]] · **Both sides**: [[Submissions/Ten Finger Guillotine/from Guillotine Control|Ten Finger Guillotine from Guillotine Control]]
+
 </section>
 
 

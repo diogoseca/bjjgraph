@@ -192,6 +192,8 @@ As the top player trapped in diamond guard, your immediate priority is breaking 
 
 **From Position**: [[Positions/Closed Guard/Diamond Guard]] (Top)
 
+**Other side**: [[Transitions/Posture Recovery from Diamond Guard/Defender|Posture Recovery from Diamond Guard as the defender]] · **Both sides**: [[Transitions/Posture Recovery from Diamond Guard|Posture Recovery from Diamond Guard]]
+
 </section>
 
 

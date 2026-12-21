@@ -211,6 +211,8 @@ Strategically, completing the Worm Guard Entry represents a significant position
 
 **From Position**: [[Positions/Lapel Guard]] (Bottom)
 
+**Other side**: [[Transitions/Worm Guard Entry/Defender|Worm Guard Entry as the defender]] · **Both sides**: [[Transitions/Worm Guard Entry|Worm Guard Entry]]
+
 </section>
 
 

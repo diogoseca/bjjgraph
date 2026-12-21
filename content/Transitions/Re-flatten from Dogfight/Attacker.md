@@ -192,6 +192,8 @@ As the top player in the dogfight, your primary objective with the re-flatten is
 
 **From Position**: [[Positions/Dogfight Position]] (Top)
 
+**Other side**: [[Transitions/Re-flatten from Dogfight/Defender|Re-flatten from Dogfight as the defender]] · **Both sides**: [[Transitions/Re-flatten from Dogfight|Re-flatten from Dogfight]]
+
 </section>
 
 

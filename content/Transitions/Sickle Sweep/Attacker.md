@@ -205,6 +205,8 @@ The Sickle Sweep serves as a cornerstone technique in modern De La Riva Guard sy
 
 **From Position**: [[Positions/De La Riva Guard]] (Bottom)
 
+**Other side**: [[Transitions/Sickle Sweep/Defender|Sickle Sweep as the defender]] · **Both sides**: [[Transitions/Sickle Sweep|Sickle Sweep]]
+
 </section>
 
 

@@ -217,6 +217,8 @@ The throw works best when integrated into a broader standing game plan. Using fo
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Ippon Seoi Nage/Defender|Ippon Seoi Nage as the defender]] · **Both sides**: [[Transitions/Ippon Seoi Nage|Ippon Seoi Nage]]
+
 </section>
 
 

@@ -186,6 +186,8 @@ As the bottom player under combat base, your primary objective is to systematica
 
 **From Position**: [[Positions/Combat Base]] (Bottom)
 
+**Other side**: [[Transitions/Guard Recovery from Combat Base/Defender|Guard Recovery from Combat Base as the defender]] · **Both sides**: [[Transitions/Guard Recovery from Combat Base|Guard Recovery from Combat Base]]
+
 </section>
 
 

@@ -215,6 +215,8 @@ Executing Tani Otoshi requires committing fully to a sacrifice motion that excha
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Tani Otoshi/Defender|Tani Otoshi as the defender]] · **Both sides**: [[Transitions/Tani Otoshi|Tani Otoshi]]
+
 </section>
 
 

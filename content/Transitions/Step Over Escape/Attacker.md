@@ -217,6 +217,8 @@ Strategically, the Step Over Escape pairs with the Back Door Escape and Counter 
 
 **From Position**: [[Positions/Darce Control]] (Bottom)
 
+**Other side**: [[Transitions/Step Over Escape/Defender|Step Over Escape as the defender]] · **Both sides**: [[Transitions/Step Over Escape|Step Over Escape]]
+
 </section>
 
 

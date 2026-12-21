@@ -201,6 +201,8 @@ Defending the Stack Pass from Double Unders requires immediate recognition and d
 
 **Opponent's Starting Position**: [[Positions/Double Unders]] (Top)
 
+**Other side**: [[Transitions/Stack Pass from Double Unders/Attacker|Stack Pass from Double Unders as the attacker]] · **Both sides**: [[Transitions/Stack Pass from Double Unders|Stack Pass from Double Unders]]
+
 </section>
 
 

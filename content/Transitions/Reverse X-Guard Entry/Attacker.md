@@ -205,6 +205,8 @@ This technique represents a sophisticated evolution in modern guard play, bridgi
 
 **From Position**: [[Positions/Inverted Guard]] (Bottom)
 
+**Other side**: [[Transitions/Reverse X-Guard Entry/Defender|Reverse X-Guard Entry as the defender]] · **Both sides**: [[Transitions/Reverse X-Guard Entry|Reverse X-Guard Entry]]
+
 </section>
 
 

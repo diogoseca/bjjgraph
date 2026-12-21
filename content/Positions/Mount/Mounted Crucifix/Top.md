@@ -175,6 +175,8 @@ The progression from mounted crucifix follows a logical hierarchy: establish pos
 
 From a teaching perspective, the mounted crucifix demonstrates critical concepts about control progression, defensive tool removal, and submission hunting. It shows how systematic control development creates submission opportunities, how removing opponent options forces errors, and how positional dominance enables finishing techniques. These lessons extend beyond this specific position into broader principles about establishing and maintaining dominant positions throughout your jiu-jitsu game.
 
+**Other side**: [[Positions/Mount/Mounted Crucifix/Bottom|Mounted Crucifix from the bottom]] · **Both sides**: [[Positions/Mount/Mounted Crucifix|Mounted Crucifix]]
+
 </section>
 
 
@@ -231,7 +233,7 @@ From a teaching perspective, the mounted crucifix demonstrates critical concepts
 <p class="section-subtitle">What should you do from Mounted Crucifix (Top)?</p>
 
 **If opponent's neck is exposed and both arms are trapped:**
-- Execute **[[Submissions/Rear Naked Choke/Attacker|Rear Naked Choke]]** → [[game-over]] (Probability: 75%)
+- Execute **[[Submissions/Rear Naked Choke|Rear Naked Choke]]** → [[game-over]] (Probability: 75%)
 - Execute **[[Submissions/Neck Crank/from Twister Control/Attacker|Neck Crank from Twister Control]]** → [[game-over]] (Probability: 65%)
 
 

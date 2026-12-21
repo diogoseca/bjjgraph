@@ -205,6 +205,8 @@ Strategically, this pass is most effective when you recognize that direct cleari
 
 **From Position**: [[Positions/Lapel Guard]] (Top)
 
+**Other side**: [[Transitions/Long Step Around Ringworm/Defender|Long Step Around Ringworm as the defender]] · **Both sides**: [[Transitions/Long Step Around Ringworm|Long Step Around Ringworm]]
+
 </section>
 
 

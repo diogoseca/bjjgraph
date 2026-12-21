@@ -191,6 +191,8 @@ Defending the guillotine setup from the front headlock requires immediate, disci
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
 
+**Other side**: [[Transitions/Guillotine Setup/Attacker|Guillotine Setup as the attacker]] · **Both sides**: [[Transitions/Guillotine Setup|Guillotine Setup]]
+
 </section>
 
 

@@ -152,6 +152,8 @@ As the top player in high mount, defending against frame escapes requires unders
 
 **Opponent's Starting Position**: [[Positions/Mount/High Mount]] (Bottom)
 
+**Other side**: [[Transitions/Frame Escape from High Mount/Attacker|Frame Escape from High Mount as the attacker]] · **Both sides**: [[Transitions/Frame Escape from High Mount|Frame Escape from High Mount]]
+
 </section>
 
 

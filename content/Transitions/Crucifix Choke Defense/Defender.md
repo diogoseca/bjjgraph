@@ -152,6 +152,8 @@ As the top player in crucifix attempting to finish a choke, you become the defen
 
 **Opponent's Starting Position**: [[Positions/Crucifix]] (Bottom)
 
+**Other side**: [[Transitions/Crucifix Choke Defense/Attacker|Crucifix Choke Defense as the attacker]] · **Both sides**: [[Transitions/Crucifix Choke Defense|Crucifix Choke Defense]]
+
 </section>
 
 

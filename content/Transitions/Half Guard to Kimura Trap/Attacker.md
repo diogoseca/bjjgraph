@@ -211,6 +211,8 @@ As the attacker you are on the bottom of half guard, and your job is to trade a 
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Half Guard to Kimura Trap/Defender|Half Guard to Kimura Trap as the defender]] · **Both sides**: [[Transitions/Half Guard to Kimura Trap|Half Guard to Kimura Trap]]
+
 </section>
 
 

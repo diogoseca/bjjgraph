@@ -182,6 +182,8 @@ Defending the outside heel hook from 50-50 guard demands immediate heel protecti
 **Opponent's Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
 
+**Other side**: [[Submissions/Outside Heel Hook/from 50-50 Guard/Attacker|Outside Heel Hook from 50-50 Guard as the attacker]] · **Both sides**: [[Submissions/Outside Heel Hook/from 50-50 Guard|Outside Heel Hook from 50-50 Guard]]
+
 </section>
 
 

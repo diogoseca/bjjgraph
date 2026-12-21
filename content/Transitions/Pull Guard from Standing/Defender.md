@@ -181,6 +181,8 @@ As the defender against a guard pull from standing, your primary objective is to
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Bottom)
 
+**Other side**: [[Transitions/Pull Guard from Standing/Attacker|Pull Guard from Standing as the attacker]] · **Both sides**: [[Transitions/Pull Guard from Standing|Pull Guard from Standing]]
+
 </section>
 
 

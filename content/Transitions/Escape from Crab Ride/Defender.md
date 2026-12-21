@@ -173,6 +173,8 @@ As the defender against the Escape from Crab Ride, your role is the crab ride to
 
 **Opponent's Starting Position**: [[Positions/Crab Ride]] (Bottom)
 
+**Other side**: [[Transitions/Escape from Crab Ride/Attacker|Escape from Crab Ride as the attacker]] · **Both sides**: [[Transitions/Escape from Crab Ride|Escape from Crab Ride]]
+
 </section>
 
 

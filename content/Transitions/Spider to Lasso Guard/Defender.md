@@ -152,6 +152,8 @@ As the top player facing a Spider to Lasso Guard transition, your primary concer
 
 **Opponent's Starting Position**: [[Positions/Spider Guard]] (Bottom)
 
+**Other side**: [[Transitions/Spider to Lasso Guard/Attacker|Spider to Lasso Guard as the attacker]] · **Both sides**: [[Transitions/Spider to Lasso Guard|Spider to Lasso Guard]]
+
 </section>
 
 

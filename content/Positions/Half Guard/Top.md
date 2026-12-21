@@ -206,6 +206,8 @@ Advanced practitioners develop multiple passing pathways and chain them together
 
 The cited demonstration shows a calf slicer beginning from top half guard: a shoulder roll changes the position into a folded-leg capture with the shin behind the knee. This belongs to compression locks, where a limb folds around a wedge, rather than the extended-leg stretch used in the Suloev finish. Rehearse the entry without tightening the leg fold and release before either partner turns against the captured knee. Instructional source: [Dean Lister, calf slicer from half mount](https://www.youtube.com/watch?v=3DqTxlVYzfI).
 
+**Other side**: [[Positions/Half Guard/Bottom|Half Guard from the bottom]] · **Both sides**: [[Positions/Half Guard|Half Guard]]
+
 </section>
 
 
@@ -305,8 +307,8 @@ The cited demonstration shows a calf slicer beginning from top half guard: a sho
 
 
 **If opponent turns to side and battles for underhook, creating scramble potential:**
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 45%)
-- Execute **[[Submissions/Darce Choke/Attacker|Darce Choke]]** → [[Positions/Darce Control]] (Probability: 40%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 45%)
+- Execute **[[Submissions/Darce Choke|Darce Choke]]** → [[Positions/Darce Control]] (Probability: 40%)
 
 
 **If opponent attempts to go deep half or recover full guard through hip escape:**

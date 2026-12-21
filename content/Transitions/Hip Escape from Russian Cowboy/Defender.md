@@ -144,6 +144,8 @@ Defending against the hip escape from Russian Cowboy top requires proactive cont
 
 **Opponent's Starting Position**: [[Positions/Russian Cowboy]] (Bottom)
 
+**Other side**: [[Transitions/Hip Escape from Russian Cowboy/Attacker|Hip Escape from Russian Cowboy as the attacker]] · **Both sides**: [[Transitions/Hip Escape from Russian Cowboy|Hip Escape from Russian Cowboy]]
+
 </section>
 
 

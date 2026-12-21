@@ -218,6 +218,8 @@ The loop choke from turtle leverages the attacker's positional advantage over a 
 **From Position**: [[Positions/Turtle]] (Top)
 
 
+**Other side**: [[Submissions/Loop Choke/from Turtle/Defender|Loop Choke from Turtle as the defender]] · **Both sides**: [[Submissions/Loop Choke/from Turtle|Loop Choke from Turtle]]
+
 </section>
 
 

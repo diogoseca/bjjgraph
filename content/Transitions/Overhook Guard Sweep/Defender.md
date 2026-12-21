@@ -160,6 +160,8 @@ Defending the Overhook Guard Sweep requires immediate recognition of the setup s
 
 **Opponent's Starting Position**: [[Positions/Overhook Guard]] (Bottom)
 
+**Other side**: [[Transitions/Overhook Guard Sweep/Attacker|Overhook Guard Sweep as the attacker]] · **Both sides**: [[Transitions/Overhook Guard Sweep|Overhook Guard Sweep]]
+
 </section>
 
 

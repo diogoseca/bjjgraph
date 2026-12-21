@@ -181,6 +181,8 @@ Defending the Pocket Half Pass requires recognizing the specific moment when the
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Pocket Half Guard]] (Top)
 
+**Other side**: [[Transitions/Pocket Half Pass/Attacker|Pocket Half Pass as the attacker]] · **Both sides**: [[Transitions/Pocket Half Pass|Pocket Half Pass]]
+
 </section>
 
 

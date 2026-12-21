@@ -164,6 +164,8 @@ From a strategic standpoint, the best defense is prevention through early lapel 
 
 **Opponent's Starting Position**: [[Positions/Lapel Guard]] (Bottom)
 
+**Other side**: [[Transitions/Lapel to De La Riva/Attacker|Lapel to De La Riva as the attacker]] · **Both sides**: [[Transitions/Lapel to De La Riva|Lapel to De La Riva]]
+
 </section>
 
 

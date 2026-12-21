@@ -205,6 +205,8 @@ Strategically, the anaconda excels when opponents shoot takedowns or turn into y
 
 **From Position**: [[Positions/Front Headlock]] (Top)
 
+**Other side**: [[Transitions/Anaconda Choke/Defender|Anaconda Choke as the defender]] · **Both sides**: [[Transitions/Anaconda Choke|Anaconda Choke]]
+
 </section>
 
 

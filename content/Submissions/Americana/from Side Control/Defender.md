@@ -194,6 +194,8 @@ The critical defensive window is during the grip establishment phase. Once your 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
 
+**Other side**: [[Submissions/Americana/from Side Control/Attacker|Americana from Side Control as the attacker]] · **Both sides**: [[Submissions/Americana/from Side Control|Americana from Side Control]]
+
 </section>
 
 

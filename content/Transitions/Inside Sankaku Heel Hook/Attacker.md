@@ -213,6 +213,8 @@ From the attacker's perspective, the Inside Sankaku Heel Hook is the highest-per
 
 **From Position**: [[Positions/Inside Sankaku]] (Top)
 
+**Other side**: [[Transitions/Inside Sankaku Heel Hook/Defender|Inside Sankaku Heel Hook as the defender]] · **Both sides**: [[Transitions/Inside Sankaku Heel Hook|Inside Sankaku Heel Hook]]
+
 </section>
 
 

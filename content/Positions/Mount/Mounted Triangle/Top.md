@@ -192,6 +192,8 @@ Success in mounted triangle requires precise technical execution across multiple
 
 The mounted triangle exemplifies modern BJJ's evolution toward dynamic, submission-oriented grappling that maintains strategic positional awareness. It rewards practitioners who can balance aggression with control, technical precision with adaptability, and submission hunting with positional maintenance.
 
+**Other side**: [[Positions/Mount/Mounted Triangle/Bottom|Mounted Triangle from the bottom]] · **Both sides**: [[Positions/Mount/Mounted Triangle|Mounted Triangle]]
+
 </section>
 
 
@@ -269,7 +271,7 @@ The mounted triangle exemplifies modern BJJ's evolution toward dynamic, submissi
 
 
 **If opponent extends trapped arm or loosens defensive posture:**
-- Execute **[[Submissions/Triangle Choke/Attacker|Triangle Choke]]** → [[game-over]] (Probability: 70%)
+- Execute **[[Submissions/Triangle Choke|Triangle Choke]]** → [[game-over]] (Probability: 70%)
 - Execute **[[Transitions/Switch to Triangle/Attacker|Switch to Triangle]]** → [[Positions/Triangle Control]] (Probability: 65%)
 
 
@@ -283,7 +285,7 @@ The mounted triangle exemplifies modern BJJ's evolution toward dynamic, submissi
 
 
 **If opponent extends free arm for defensive frames:**
-- Execute **[[Positions/Gift Wrap/Attacker|Gift Wrap]]** → [[Positions/Gift Wrap]] (Probability: 55%)
+- Execute **[[Transitions/Gift Wrap/Attacker|Gift Wrap]]** → [[Positions/Gift Wrap]] (Probability: 55%)
 - Execute **[[Transitions/Kimura to Back Take/Attacker|Kimura to Back Take]]** → [[Positions/Back Control]] (Probability: 45%)
 
 

@@ -213,6 +213,8 @@ Executing the clinch break requires a systematic approach that combines grip fig
 
 **From Position**: [[Positions/Clinch]] (Bottom)
 
+**Other side**: [[Transitions/Break Clinch/Defender|Break Clinch as the defender]] · **Both sides**: [[Transitions/Break Clinch|Break Clinch]]
+
 </section>
 
 

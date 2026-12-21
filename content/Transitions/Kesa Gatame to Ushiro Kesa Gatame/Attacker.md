@@ -188,6 +188,8 @@ The transition creates an immediate tactical advantage by trapping the opponent'
 
 **From Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
 
+**Other side**: [[Transitions/Kesa Gatame to Ushiro Kesa Gatame/Defender|Kesa Gatame to Ushiro Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Kesa Gatame to Ushiro Kesa Gatame|Kesa Gatame to Ushiro Kesa Gatame]]
+
 </section>
 
 
