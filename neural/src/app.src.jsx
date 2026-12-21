@@ -218,6 +218,10 @@ const NG_SITE_TITLE = "BJJ Graph - Free BJJ Study App and Technique Map";
 // App instances booted in this document (BGCLOSE). Quartz's router answers every Back and Forward by fetching the entry
 // and REMOUNTING the app, and the bundle stays resident across those, so this counts them: 1 is the document's own load.
 let ngBoots = 0;
+// THE PAGE THIS TAB OWES (v1.414.0): the address a sign-in's note carried, set where the note is counted (`_signinCompleted`), opened
+// and cleared by `_openReturn`. The tab's, not the app's: the instance that takes the note may be the guest's, already torn down by
+// the switch to the account, and the one that opens the page is mounted after it.
+let ngReturn = "";
 // THIS VISIT'S SHELF OUTLIVES THE APP INSTANCE (BGCLOSE-R1, F4; the reader of PR #446). Last rolls is the instance's memory
 // (`_pastRolls`), and Back and Forward mount a new instance (above): one press closed a roll and filed it, Back brought the
 // page back and an empty Last rolls, and the roll was lost by the very press offered to get the page back. An instance
@@ -1942,6 +1946,7 @@ class Component extends DCLogic {
     if (/[?&]meter=on\b/.test(location.search)) window.__NG_METER_VISIT__ = 1;
     // arriving on a node's own page rolls there; Back/Forward walk the nodes you chose.
     try { this._urlSeeded = this._seedFromUrl(); } catch (e) { console.warn("[neural] url seed failed:", e); }
+    this._openReturn();   // back from a sign-in at the front door: the page it left from (nothing to do on any other boot)
     try {
       this._onNeuralPopstate = () => {
         if (!this._progressCurrent()) return;
@@ -9403,8 +9408,14 @@ class Component extends DCLogic {
   // confirmation opens. The first SIGNED_IN within 30 minutes counts it and removes it, so the other tabs find none. NOT COUNTED: a
   // sign-up confirmed on another device, which has no intent. GoTrue's `last_sign_in_at` cannot stand in for one: it belongs to the user,
   // not the session, and a refresh on any device returns the newest, so a second device would count the first one's sign-in.
+  // THE WAY BACK (v1.414.0): the intent also carries `page`, the address the player signs in from (path and section, never a search
+  // string), because Google returns every player to the front door. Left out at the front door itself, and on a shared class already
+  // answered (saved or dismissed: its link would offer it again before the account's record of the answer is pulled).
   _signinIntent(method, mode) {
-    try { localStorage.setItem(NG_SIGNIN_INTENT_KEY, JSON.stringify({ method, mode, at: Date.now() })); } catch (e) { /* private mode */ }
+    try {
+      const at = location.pathname, page = at !== "/" && (this._sharedIncoming || !/^\/l\//.test(at)) ? at + location.hash : undefined;
+      localStorage.setItem(NG_SIGNIN_INTENT_KEY, JSON.stringify({ method, mode, at: Date.now(), page }));
+    } catch (e) { /* private mode */ }
   }
   // #360's review: the read-and-remove runs under a Web Lock where the browser has one (E3: storage reaches another tab on its own
   // path, so two tabs could both read the intent); `intent_at` rides the event so a double count can still be removed in analysis.
@@ -9417,8 +9428,13 @@ class Component extends DCLogic {
         if (intent) localStorage.removeItem(NG_SIGNIN_INTENT_KEY);
       } catch (e) { intent = null; }
       const age = intent && Date.now() - intent.at;
-      if (!intent || !(age >= 0 && age < (intent.mode === "create" ? NG_SIGNIN_CREATE_MS : NG_SIGNIN_INTENT_MS))) return;
-      this.track("neural_signin_completed", { method: intent.method, mode: intent.mode, intent_at: intent.at });
+      if (intent && age >= 0 && age < (intent.mode === "create" ? NG_SIGNIN_CREATE_MS : NG_SIGNIN_INTENT_MS)) {
+        // the page is owed only to a page load that began AFTER the press: the tab that came back. An older tab standing at the front
+        // door (the map alone) that hears the sign-in first counts it, and is never moved under its player.
+        if (typeof intent.page === "string" && intent.at < performance.timeOrigin) ngReturn = intent.page;
+        this.track("neural_signin_completed", { method: intent.method, mode: intent.mode, intent_at: intent.at });
+      }
+      this._openReturn();   // the graph is in already; else boot opens it (after `ingest`)
     };
     const locks = typeof navigator !== "undefined" && navigator.locks;
     if (!locks || typeof locks.request !== "function") { take(); return; }
@@ -9426,6 +9442,39 @@ class Component extends DCLogic {
     Promise.resolve().then(() => locks.request(NG_SIGNIN_INTENT_KEY, () => { ran = true; take(); })).catch(() => { if (!ran) take(); });
   }
   _signinAbandoned() { try { localStorage.removeItem(NG_SIGNIN_INTENT_KEY); } catch (e) { /* private mode */ } }
+  /**
+   * OPEN THE PAGE THE PLAYER SIGNED IN FROM, ONCE (v1.414.0). Called where the note is taken and at the end of boot's own arrival;
+   * whichever comes second finds both the page and the graph. Only at the front door ("/"), only an address the app knows, and by
+   * the app's own arrival: the front door's history entry is REPLACED (Back never lands on a page the player did not choose) and
+   * boot's two readers of the address run on the new one, so the page opens exactly as a reload of it would.
+   * THE ADDRESS IS UNTRUSTED (localStorage): one leading "/", no second one beside another, no backslash, no space or control
+   * character, so it can only be a path of this site. KNOWN = a category's list, a shared class whose code decodes, or a page the
+   * graph or a reference index names. Anything else, the legal pages included, is no page: the front door, silently.
+   * A Principle, a Learning entry and a System are named by indexes boot does not load, so the opening's hand-over waits for that
+   * one file (`_legalHold`: nothing is dealt meanwhile) and goes on when it is in, whatever it said.
+   * tests/signin_return.test.mjs; e2e/journeys/signin-return.spec.ts.
+   */
+  async _openReturn() {
+    const to = ngReturn, home = () => !this.__ngDestroyed && location.pathname === "/";
+    if (!to || this.__ngDestroyed || !this._idIndex) return;
+    ngReturn = "";
+    if (!home() || !/^(?!.*\/\/)\/[^\\\s\x00-\x1f]+$/.test(to)) return;
+    const url = new URL(to, location.origin), path = url.pathname, code = ngListParseSharePath(path);
+    const page = /^(?:Positions|Transitions|Submissions|(Principles|Learning|(Systems)))(\/.+)?$/.exec(this._decodePath(path));
+    if (code ? !ngListDecodeIds(code, this._ordinalIndex()).ok : !page) return;
+    if (page?.[3]) {
+      if (page[1]) {
+        this._legalHold = true;
+        await (page[2] ? this._ensureSystems() : this._ensureConcepts()).catch(() => 0);
+        this._legalHold = false; this.requestFrame("return");
+        if (!home()) return;
+      }
+      if (!this._pageTitle(path) && this._nodeAndRoleForPath(path).idx < 0) return;
+    }
+    this._writeUrl(path + url.hash, {}, true, document.title);
+    this._openSharedListFromUrl();
+    this._urlSeeded = this._seedFromUrl();
+  }
   _applyUser(u) {
     if (!u || typeof u.id !== "string" || !u.id || !this._progressCurrent()) return;
     const changed = this._progressHost.authenticate(this, u);
@@ -9448,14 +9497,15 @@ class Component extends DCLogic {
   // (`_announceArrival`) and stays until the board's next sentence replaces it: the player's next move, the next
   // landing or the roll's end. It never overwrites another held arrival sentence (a shared link's): that visit's join
   // is silent.
-  _joinGuestPractice() {
+  // `bare` (v1.414.0): the account has no setting of its own, so the guest's choices come with it, quietly (`ngProgressGuestChoices`).
+  _joinGuestPractice(bare) {
     const host = this._progressHost;
     if (this._guestJoinTried || !this._progressCurrent() || !host || !host.joinGuest) return;
     // the account's own carry, frozen before a guest's earlier open-rule stamp joins the merge (`ngProgressGuestMerge`):
     // without it a pre-rule belt of the account's would read as after the joined stamp whenever no belt sync has run since
     // the pull (the curriculum still in flight). tests/guest_join_safety.test.mjs R3.
     if (!this._recallCarry && this._recallCarryLive()) this._recallCarry = true;
-    const r = host.joinGuest(this);
+    const r = host.joinGuest(this, bare);
     // once per mounted account: a definite answer ends it; a refusal (a failure) leaves it for the next pull
     if (r.status !== "unavailable") this._guestJoinTried = true;
     if (r.status !== "joined") return;
@@ -9686,7 +9736,8 @@ class Component extends DCLogic {
       // on a browser whose copy lacked the cloud's "Yes", then beat that Yes in this very merge and was pushed
       // (tests/guest_join_safety.test.mjs 11). A failed or offline pull therefore joins nothing, marks nothing and
       // pushes nothing of the guest's; the next successful pull joins. Below: the push carries the joined practice.
-      this._joinGuestPractice();
+      // v1.414.0: "no setting of its own" is what THIS pull returned: not one key, whatever its value.
+      this._joinGuestPractice(empty || !Object.keys(cloud.settings || {}).length);
       this._saveProgress();         // persist verified merge; then push only if the merge differs from what the cloud gave
       // CARD1-S3: after the pull, never before it. A pull that brought in September rows this copy did not hold (another
       // device's, a guest's joined) makes the carry pending at once, so answers given before the next decision cannot hide it
