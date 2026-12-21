@@ -1,5 +1,16 @@
 {
  "_meta": {
+  "app_provenance": {
+   "command": "npm run regenerate:neural",
+   "esbuild": "0.27.0",
+   "git_head": "1e3c5445fe7d67ec08b9b5b44fefe67ec853853d",
+   "inputs": {
+    "tree": "fa0407f36992364d0b9433e3d5afd5b750e8fd71"
+   },
+   "package_version": "1.410.8",
+   "rows_from": "neural/dist",
+   "schema": "app-assets-rebuild-v2"
+  },
   "capture_tree": "/home/user/bjj-orchestrator/golden/pr-navcase-864039f66/pr-navcase-864039f66",
   "content_provenance": {
    "capture_git_head": "864039f668e672975e584c62fdfd704ace1eece2",
@@ -89,8 +100,8 @@
     "sha256": "ec8f567a6f736239dab612a393d9026a4a3770821fb42b572bf9523cadb58951"
    },
    "static/neural/app/neural.css": {
-    "bytes": 68323,
-    "sha256": "4014a79cf8f17a3f3c4070860b558f38b8ecb9405c9e36afcb538f0fdc12828c"
+    "bytes": 68380,
+    "sha256": "a566c560d61e3e7121f1c2b6f3deac49a1b73e38d95bb1dc2703b0b7f8324279"
    },
    "static/neural/app/neural.js": {
     "bytes": 826933,
