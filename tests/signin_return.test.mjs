@@ -38,7 +38,7 @@ const strip = (t) => t.replace(/^export (function|const|let|var|class) /gm, "$1 
 const SOURCE = [knowledgeSource, strip(rd("neural/src/progress-owner.src.js")), strip(rd("neural/src/lists-codec.src.js")), strip(rd("neural/src/lists.src.js")),
   rd("neural/src/challenge-definitions.src.js"), rd("neural/src/challenge-engine.src.js"), rd("neural/src/app.src.jsx"), rd("neural/src/challenge-ui.src.js"), strip(rd("neural/src/flow.src.js"))].join("\n");
 // a function, so each test tab gets its own module state, as each page load does
-const load = () => new Function("DCLogic", "React", SOURCE + "\nreturn { Component, ngProgressCreateHost, ngListEncodeOrdinals, ngListParseSharePath, ngListDecodeIds };")(class DCLogic {}, { createRef: () => ({ current: null }) });
+const load = () => new Function("DCLogic", "React", SOURCE + "\nreturn { Component, ngProgressCreateHost, ngListEncodeOrdinals, ngListParseSharePath, ngListDecodeIds, boots: () => ngBoots };")(class DCLogic {}, { createRef: () => ({ current: null }) });
 const WIRE = JSON.parse(rd("source/quartz/static/neural/graph-data.json"));
 const KEY = "bjj-neural-signin-intent", DAY = 20402, MIN = 60 * 1000;
 const clone = (x) => JSON.parse(JSON.stringify(x));
@@ -80,7 +80,7 @@ function tab(address = "/", { mem = memory(), born = Date.now(), user = null, in
   // boot's own order after the graph lands: ingest, the shared link, the address, then the page the tab owes (componentDidMount)
   const graph = () => { const a = current; a.ingest(clone(WIRE)); a._openSharedListFromUrl(); a._urlSeeded = a._seedFromUrl(); a._openReturn(); return a; };
   return { M, mem, inTab, host, facade, listeners, opened, hubs, shared, tracked, entries, history, graph, get: () => current, address: () => url.pathname + url.search + url.hash,
-    completed: () => tracked.filter(([e]) => e === "neural_signin_completed").length, setIdentity: (u) => { identity = u; },
+    completed: () => tracked.filter(([e]) => e === "neural_signin_completed").length, setIdentity: (u) => { identity = u; }, boots: () => M.boots(),
     boot: () => host.bootstrap() };
 }
 /** the guest's tab at `address` presses "Continue with Google" `ago` ms before now; returns what the browser then holds */
@@ -185,16 +185,18 @@ test("10. an address the app does not know is no page: the front door, silently,
   assert.deepEqual([t.address(), t.opened, !!t.get()._legalHold], ["/", [], false], "an index that did not load knows no page");
 });
 
-test("11. while a reference page's index is on its way the front door deals nothing, and a tab that has moved meanwhile is left alone", async () => {
-  const p = await pressed("/Principles/Frames"), t = tab("/", { mem: p.mem, user: PLAYER }); let land;
-  await t.inTab(async () => {
-    await t.boot(); const a = t.get(), real = a._ensureConcepts; a._ensureConcepts = () => new Promise((r) => { land = () => real().then(r); });
-    await a._initAuth(); await new Promise((r) => setImmediate(r)); t.graph();
-    assert.equal(a._legalHold, true, "the intro's hand-over is held");
-    globalThis.history.pushState({}, "", "/Positions/Mount/Top"); land(); for (let i = 0; i < 4; i++) await new Promise((r) => setImmediate(r));
-    assert.equal(!!a._legalHold, false, "and let go");
-  });
-  assert.deepEqual([t.address(), t.opened], ["/Positions/Mount/Top", []]);
+test("11. a reference page's index is never waited for with the front door held: it deals as ever; the page opens if the index lands while the tab is still there, and a tab the front door has moved on (its first hand landed) is left alone", async () => {
+  for (const moved of [false, true]) {
+    const p = await pressed("/Principles/Frames"), t = tab("/", { mem: p.mem, user: PLAYER }); let land;
+    await t.inTab(async () => {
+      await t.boot(); const a = t.get(), real = a._ensureConcepts; a._ensureConcepts = () => new Promise((r) => { land = () => real().then(r); });
+      await a._initAuth(); await new Promise((r) => setImmediate(r)); t.graph();
+      assert.equal(!!a._legalHold, false, "the intro is not held: the front door deals as ever, whatever the fetch does");
+      if (moved) globalThis.history.replaceState({}, "", "/Positions/Mount/Top");   // the front door's first hand landed (`enterLand` writes its address)
+      land(); for (let i = 0; i < 4; i++) await new Promise((r) => setImmediate(r));
+    });
+    assert.deepEqual([t.address(), t.opened.map((o) => o.path)], moved ? ["/Positions/Mount/Top", []] : ["/Principles/Frames", ["/Principles/Frames"]], moved ? "moved on: left alone" : "still at the front door: the page");
+  }
 });
 
 test("12. a shared class still on offer comes back; one already answered does not (it would be offered again)", async () => {
@@ -249,4 +251,28 @@ test("15. once means once in the tab: back at the front door later, a sign-out m
     t.graph();
   });
   assert.deepEqual([t.address(), t.opened.length, t.completed()], ["/", 1, 1]);
+});
+
+for (const at of ["_openSharedListFromUrl", "_seedFromUrl"]) test("16. a throw in " + at + " while the page opens is a logged fault, never a rejection: the tab is left at the front door, whole", async () => {
+  const p = await pressed("/Positions/Mount/Top"), t = tab("/", { mem: p.mem, user: PLAYER }), warned = [];
+  let after = null;
+  await t.inTab(async () => {
+    await t.boot(); const a = t.get(); await a._initAuth(); await new Promise((r) => setImmediate(r));
+    a.ingest(clone(WIRE)); a._openSharedListFromUrl(); a._urlSeeded = a._seedFromUrl();   // boot's own order, its own calls real
+    a[at] = () => { throw new Error("boom"); };
+    const warn = console.warn; console.warn = (...m) => warned.push(m.map(String).join(" "));
+    try { await assert.doesNotReject(a._openReturn(), "no rejection"); } finally { console.warn = warn; }
+    after = [globalThis.document.title, !!a._legalHold, !!a._urlSeeded];
+  });
+  assert.deepEqual([t.address(), t.entries, after, t.opened], ["/", ["/"], ["front door", false, false], []], "the front door: its address, its one entry, its title, nothing held or opened");
+  assert.equal(warned.length, 1, "one logged fault"); assert.match(warned[0], /boom/);
+  assert.equal(t.completed(), 1, "and the sign-in still counts");
+});
+
+test("17. one boot counts once (`ngBoots`): the page the tab owes opens as this boot, not as a second one", async () => {
+  for (const page of ["/Positions/Mount/Top", "/Principles/Frames"]) {
+    const t = await back(page);
+    assert.deepEqual([t.address(), t.opened.length], [page, 1], page + ": premise: the page opened");
+    assert.equal(t.boots(), 1, page + ": the boot that opened it, counted once");
+  }
 });
