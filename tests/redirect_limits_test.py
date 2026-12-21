@@ -12,6 +12,7 @@
 4. THE LAYERS. The real source emit passes; a wildcard that shadows a later exact rule, a built page
    under a fallback wildcard and a fallback rule outside the Function's routes each fail.
 5. THE PROBE, against a local server that implements both layers, and two that each drop one.
+   THE CASE TWINS (v1.410.9): no two pages differ only by letter case, and the eight that did still answer.
 6. ONE ORDER (v1.393.3, REDIR1). regenerate_redirects.py emits the same bytes whatever order the disk lists the
    content tree in: a fixture and the real tree, each fed two directory orders, and the unsorted walk seeded as the
    mutant that tells them apart.
@@ -423,6 +424,40 @@ class Layers(unittest.TestCase):
         print("[redirect-limits]", out.getvalue().strip().replace("\n", " | "))
 
 
+class CaseTwins(unittest.TestCase):
+    """Eight role pages that differed from their twins only by letter case went in v1.410.9; every address they
+    answered lands on the twin in one hop. Mutants, each red here: a rule dropped; a rule aimed at the hub; the
+    all-lowercase half dropped; a page back beside its rule (that one is also the gate's own SHADOW)."""
+
+    TWINS = {(f"/Positions/{guard}/{role}", f"/Positions/{guard}/{role.capitalize()}")
+             for guard in ("K-Guard", "North-South", "X-Guard", "Z-Guard") for role in ("top", "bottom")}
+
+    def test_no_two_published_addresses_differ_only_by_letter_case(self):
+        urls = [u.rstrip("/") for u in crl.Assets.from_content().page_urls()]
+        folded = {}
+        for url in set(urls):
+            folded.setdefault(url.lower(), []).append(url)
+        self.assertGreater(len(folded), 4000, "content/ was not read")
+        self.assertEqual(sorted(sorted(v) for v in folded.values() if len(v) > 1), [])
+        print(f"[redirect-limits] {len(folded)} published addresses, no two alike but for letter case")
+
+    def test_every_address_they_answered_lands_on_the_twin_in_one_hop(self):
+        import regenerate_redirects as rr
+        self.assertEqual(set(crl.CASE_TWINS), self.TWINS, "the live probe's list")
+        edge_lines, table = rr.split_rules(crl.unified_rules())
+        _, _, edge = crl.audit("\n".join(edge_lines) + "\n", "edge")
+        _, _, fallback = crl.load_fallback(rr.fallback_json(table))
+        assets, routes = crl.Assets.from_content(), crl.Routes.from_source()
+        asked = 0
+        for old, twin in sorted(self.TWINS):
+            # as published; with a slash (the host sent it to the page); all lowercase (an exact rule while the page stood)
+            for path in (old, old + "/", old.lower()):
+                self.assertEqual(crl.layered_outcome(path, edge, fallback, assets, routes), ("redirect", 301, twin), path)
+                asked += 1
+            self.assertEqual(crl.layered_outcome(twin, edge, fallback, assets, routes), ("asset",), "a second hop")
+        self.assertEqual(asked, 24)
+
+
 class _Server(http.server.ThreadingHTTPServer):
     daemon_threads = True
 
@@ -499,7 +534,7 @@ class LiveProbe(unittest.TestCase):
                       "last category wildcard", "live category page no rule covers", "unknown category path",
                       "slash form of a category hub", "slash form of a page, with a query",
                       "slash form of a folder-only page", "folder-only page without its slash", "the home page",
-                      "retired address written with a slash"):
+                      "retired address written with a slash", "address that differed from its page only by letter case"):
             self.assertIn(label, output)
         self.assertRegex(output, r"live probe: (\d+) of \1 probes answered")
         print("[redirect-limits] probe control:", output.strip().splitlines()[-1])
@@ -591,6 +626,17 @@ class LiveProbe(unittest.TestCase):
             fewer = crl.slash_probes(self.fallback, crl.Assets(self.assets.files | flat, "no folder-only page"))
         self.assertEqual(len(fewer), 4, fewer)
         self.assertIn("0 folder-only category pages", out.getvalue())
+
+    def test_a_deployment_that_lost_one_case_redirect_fails(self):
+        # The list is the probe's own, not the table's: a dropped rule must not take its question away with it.
+        gone, _ = sorted(crl.CASE_TWINS)[-1]
+        for name, answer in (("dropped, a 404", (404, {})), ("absent, the page still served", (200, {}))):
+            with self.subTest(name):
+                code, output = self.run_probe(lambda p: answer if p == gone else self.pages(p))
+                self.assertEqual(code, 1, output)
+                self.assertEqual([line.split(": ")[1].split(" ")[0] for line in output.splitlines()
+                                  if "FAIL address that differed" in line], [gone], output)
+        print(f"[redirect-limits] RED a deployment without the redirect of {gone}")
 
     def test_mutant_a_probe_that_requests_nothing(self):
         original = crl.choose_probes

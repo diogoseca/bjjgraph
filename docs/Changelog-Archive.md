@@ -28749,3 +28749,21 @@ Both holds stay off; with them off nothing changes for any visitor. Edge and uni
 **The live probe says which side is out of date.** It fails a build in which no page has two forms, which is what removing the duplicate at its source will look like. The message now says so: the probe must change, not the site, and nothing was requested.
 
 **Proof.** The gate and message units were red first; the two middleware pins were green from the start, as they should be, and their mutants are red. Twelve mutants, each red on a named test; the control is green.
+
+## v1.410.9 — Eight role pages that differed from their twins only by letter case are gone, and a folder listing with no page of its own asks not to be indexed (CASE; the orchestrator's brief, 21 Dec 2026)
+
+**The two rules.** Eight role pages that differed from their twins only by letter case are gone, and their addresses redirect. A folder listing with no page of its own tells search engines not to index it.
+
+**The eight pages.** `content/Positions/{K-Guard,North-South,X-Guard,Z-Guard}/{top,bottom}.md` were tracked files with no JSON source, published beside `Top` and `Bottom`; v1.288.0 found them and left the question open. No generator writes them: `regenerate_md_from_json.py` names `Top.md` and `Bottom.md` only, and a full `regenerate:md` rewrote the twins and left these untouched. No page linked to one. What only they held is 12 clips that appear nowhere else on the site, and each was taken out of its source by the clip curations of 15 and 19 October: the old pages went on showing videos the site had already dropped.
+
+**Sixteen rules, not eight.** `regenerate_redirects.py` writes an all-lowercase rule for every page file it finds, so the eight files also produced `/positions/k-guard/top` and seven more, which answered 301 in production. Deleting the files alone would have turned those into 404s. The authored `_redirects` now sends both forms to the page that stays: 8 generated rules go, 16 authored ones come, static 1,812 of 2,000 (from 1,804). The slash form (`/Positions/K-Guard/top/`) lands in one hop too, from the table's own slash rule. An all-lowercase address with a slash was a 404 and still is.
+
+**The seven listings.** A submission family with no hub page (Neck Crank, Ankle Lock, Suloev Stretch, Gift Wrap Armbar, Chin Strap Guillotine, Von Flue Choke, Flying Armbar) is a stock listing with an empty article. `folderPage.tsx` gives that entry the site's existing `noindex: true`, so its head carries `noindex, follow`. An authored page replaces the entry, so its folder copy never says it. The pages keep answering readers.
+
+**The live probe** asks the eight addresses on every deploy. Its list is its own and not the table's: with one rule dropped from the source, the built file and the source agree, every static check stays green, and only the probe can tell. On the deploy's Wrangler version, run locally with the real middleware: 22 of 22 probes with the rules; 21 of 22 with `/Positions/X-Guard/bottom` dropped, red on that address and no other.
+
+**The gates.** Published addresses that differ only by letter case: 8 pairs before, 0 of 4,548 now, held by a unit. The redirect gate: 4,160 paths compared, 0 differ, 0 of 5,862 page addresses shadowed. The ordinals lockfile and the corpus census do not move, since both read the JSON. The sitemap loses eight addresses (4,539, counted from `content/`).
+
+**One unit's counting line changed.** "A retired address written with a slash lands on its new page in one hop" also counts the rules that would need two, and read a wildcard beside every exact rule. These are the first exact rules without one, because a role page has no children. The one-hop claim is unchanged and holds for them.
+
+**What is lost, by name.** The eight pages' Markdown exports (`/markdown/Positions/K-Guard/top.md` and so on) answer 404; a request for the page that prefers Markdown is redirected first and gets the twin's. The screen inventory loses its row for these pages.

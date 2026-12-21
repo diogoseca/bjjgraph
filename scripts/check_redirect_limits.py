@@ -754,6 +754,11 @@ FALLBACK_HEADER = "X-Redirect-Source"   # "fallback" from site/redirect-fallback
 CATEGORY_PROBE_ROOTS = ("Positions", "Transitions", "Submissions")
 # Must stay a plain 404: a fallback that redirected everything would pass every positive probe.
 UNKNOWN_PROBE = "/Positions/No-Such-Page-rdr546-probe"
+# Eight role pages differed from their twins only by letter case (/Positions/K-Guard/top beside /Top): files no
+# generator wrote. They went in v1.410.9 and source/quartz/static/_redirects sends each address to its twin. Listed
+# HERE and never read from the table: a rule dropped from the table must not take its own question away with it.
+CASE_TWINS = tuple((f"/Positions/{guard}/{role}", f"/Positions/{guard}/{role.capitalize()}")
+                   for guard in ("K-Guard", "North-South", "X-Guard", "Z-Guard") for role in ("top", "bottom"))
 
 
 def choose_probes(edge: Redirects, fallback: Redirects, assets: "Assets | None" = None) -> list[tuple[str, str]]:
@@ -878,6 +883,8 @@ def probe(base_url: str, edge: Redirects, fallback: Redirects, extra: list[str],
     if not expected:
         print(f"{TAG} FAIL 0 probes chosen: nothing would be requested", file=sys.stderr)
         return 1
+    expected += [("address that differed from its page only by letter case", old, twin, "fallback")
+                 for old, twin in CASE_TWINS]
     if expected_answer(UNKNOWN_PROBE, edge, fallback)[0] == "page":
         expected.append(("unknown category path", UNKNOWN_PROBE, "404", "none"))
 
