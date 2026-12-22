@@ -191,7 +191,8 @@ description: "Learn to execute Kiss of the Dragon from Reverse De La Riva Guard.
       "thumbnailUrl": "https://i.ytimg.com/vi/mLz3HoS2XLw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mLz3HoS2XLw",
       "url": "https://www.youtube.com/watch?v=mLz3HoS2XLw",
-      "duration": "PT26S"
+      "duration": "PT26S",
+      "uploadDate": "2022-12-08T07:08:29-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute Kiss of the Dragon from Reverse De La Riva Guard.
       "thumbnailUrl": "https://i.ytimg.com/vi/yMPxcUHeK38/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yMPxcUHeK38",
       "url": "https://www.youtube.com/watch?v=yMPxcUHeK38",
-      "duration": "PT53S"
+      "duration": "PT53S",
+      "uploadDate": "2022-05-03T16:56:38-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Learn to execute Kiss of the Dragon from Reverse De La Riva Guard.
       "thumbnailUrl": "https://i.ytimg.com/vi/Nj002G_Btm4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Nj002G_Btm4",
       "url": "https://www.youtube.com/watch?v=Nj002G_Btm4",
-      "duration": "PT65S"
+      "duration": "PT65S",
+      "uploadDate": "2020-04-07T10:15:57-07:00"
     }
   ]
 }
@@ -226,6 +229,8 @@ description: "Learn to execute Kiss of the Dragon from Reverse De La Riva Guard.
 The Kiss of the Dragon from RDLR is executed by the bottom guard player who initiates a deep inversion underneath the opponent, threading through the space between their legs to emerge on the back side. As the attacker, your objective is to convert the rotational control of the RDLR hook into a complete back take by maintaining continuous leg contact throughout the inversion, controlling the opponent's ability to disengage, and establishing hooks and upper body control upon emerging behind them. Success depends on precise timing of the entry when the opponent creates space, committed and decisive rotation through the threading phase, and immediate consolidation of back control hooks upon emerging from the inversion.
 
 **From Position**: [[Positions/De La Riva Guard/Reverse De La Riva Guard]] (Bottom)
+
+**Other side**: [[Transitions/Kiss of the Dragon from RDLR/Defender|Kiss of the Dragon from RDLR as the defender]] · **Both sides**: [[Transitions/Kiss of the Dragon from RDLR|Kiss of the Dragon from RDLR]]
 
 </section>
 

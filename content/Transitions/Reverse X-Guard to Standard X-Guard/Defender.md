@@ -164,6 +164,8 @@ Advanced defenders integrate this awareness into their overall X-Guard passing s
 
 **Opponent's Starting Position**: [[Positions/X-Guard/Reverse X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Reverse X-Guard to Standard X-Guard/Attacker|Reverse X-Guard to Standard X-Guard as the attacker]] · **Both sides**: [[Transitions/Reverse X-Guard to Standard X-Guard|Reverse X-Guard to Standard X-Guard]]
+
 </section>
 
 

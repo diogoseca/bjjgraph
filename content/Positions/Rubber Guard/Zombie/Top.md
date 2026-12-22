@@ -146,7 +146,8 @@ description: "Zombie top perspective: Keep a useful forearm between the bodies b
       "thumbnailUrl": "https://i.ytimg.com/vi/gtsKv_sDRnw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gtsKv_sDRnw",
       "url": "https://www.youtube.com/watch?v=gtsKv_sDRnw",
-      "duration": "PT359S"
+      "duration": "PT359S",
+      "uploadDate": "2022-05-16T16:17:52-07:00"
     },
     {
       "@type": "VideoObject",
@@ -156,7 +157,8 @@ description: "Zombie top perspective: Keep a useful forearm between the bodies b
       "thumbnailUrl": "https://i.ytimg.com/vi/xIkXPK5h-4A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xIkXPK5h-4A",
       "url": "https://www.youtube.com/watch?v=xIkXPK5h-4A",
-      "duration": "PT438S"
+      "duration": "PT438S",
+      "uploadDate": "2017-03-31T18:30:00-07:00"
     }
   ]
 }
@@ -175,6 +177,8 @@ Keep a useful forearm between the bodies before the bottom player gains the hand
 Retract the elbow toward your ribs through available space, stopping if the shoulder is caught. Raise the chest after freeing the arm and reducing the high-leg control. Do not confuse an arm pummel with lockdown defense or apply twisting leg escapes to this upper-body exchange.
 
 Zombie describes an action and its arm-clearing checkpoint. The high leg controls posture while the free arm works; a half-guard lockdown on an opposing leg is a different mechanism. Pummel slowly without finger manipulation or abrupt shoulder rotation. Support the high knee, and return to ordinary guard when the required angle is uncomfortable.
+
+**Other side**: [[Positions/Rubber Guard/Zombie/Bottom|Zombie from the bottom]] · **Both sides**: [[Positions/Rubber Guard/Zombie|Zombie]]
 
 </section>
 

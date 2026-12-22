@@ -51,7 +51,8 @@ description: "Master the Triangle Setup from De La Riva Guard in BJJ. Complete g
       "thumbnailUrl": "https://i.ytimg.com/vi/UOFZwIbz9zM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UOFZwIbz9zM",
       "url": "https://www.youtube.com/watch?v=UOFZwIbz9zM",
-      "duration": "PT25S"
+      "duration": "PT25S",
+      "uploadDate": "2019-11-20T03:07:24-08:00"
     }
   ]
 }

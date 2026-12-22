@@ -170,7 +170,8 @@ description: "Master top butterfly half guard defense and passing. Learn to coun
       "thumbnailUrl": "https://i.ytimg.com/vi/LIITsrlsAaI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LIITsrlsAaI",
       "url": "https://www.youtube.com/watch?v=LIITsrlsAaI",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2023-05-03T03:41:26-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master top butterfly half guard defense and passing. Learn to coun
       "thumbnailUrl": "https://i.ytimg.com/vi/Pk_6CrydIRQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Pk_6CrydIRQ",
       "url": "https://www.youtube.com/watch?v=Pk_6CrydIRQ",
-      "duration": "PT109S"
+      "duration": "PT109S",
+      "uploadDate": "2023-03-28T05:38:12-07:00"
     }
   ]
 }
@@ -197,6 +199,8 @@ Butterfly Half Guard Top represents a challenging defensive and passing scenario
 From the top perspective, butterfly half guard presents a complex problem-solving scenario where traditional half guard passing strategies must be modified to account for the butterfly hook's sweeping leverage. Simple forward pressure, which might be effective against standard half guard, becomes dangerous when a butterfly hook can redirect that momentum into sweep completion. Similarly, attempting to stand and disengage, which might neutralize a pure butterfly guard, is complicated by the half guard trap that prevents easy leg extraction. The successful top player must develop a nuanced understanding of when to apply pressure, when to create distance, and when to transition to alternative passing strategies based on the bottom player's positioning and attack patterns.
 
 The strategic approach from top butterfly half guard involves several key considerations: controlling the bottom player's upper body to prevent them from establishing the upright posture necessary for effective sweeps, managing the butterfly hook by controlling its elevation potential through hip positioning and weight distribution, systematically working to free the trapped leg while defending against sweep attempts, and recognizing optimal timing to transition between different passing strategies. The position demands constant vigilance as the bottom player has multiple high-percentage sweeping options and seamless transitions to related guard systems, making it essential for the top player to maintain proactive pressure and strategic positioning rather than reactive defense.
+
+**Other side**: [[Positions/Half Guard/Butterfly Half Guard/Bottom|Butterfly Half Guard from the bottom]] · **Both sides**: [[Positions/Half Guard/Butterfly Half Guard|Butterfly Half Guard]]
 
 </section>
 

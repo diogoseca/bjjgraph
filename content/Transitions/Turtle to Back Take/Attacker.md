@@ -185,7 +185,8 @@ description: "How to execute Turtle to Back Take in BJJ. Attacking perspective c
       "thumbnailUrl": "https://i.ytimg.com/vi/oijKoS9siS4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oijKoS9siS4",
       "url": "https://www.youtube.com/watch?v=oijKoS9siS4",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2023-03-22T16:04:18-07:00"
     }
   ]
 }
@@ -202,6 +203,8 @@ The Turtle to Back Take from the attacker's perspective requires a systematic ap
 The attacker must read the defender's reactions in real time and adjust between direct hook insertion, chair sit entries, crab ride transitions, and crucifix threats based on what the defender gives. The ability to chain between these options transforms the back take from a single technique into a complete attacking system. Against high-level turtle defense, the attacker who can fluidly transition between these methods will eventually find the opening, while the attacker committed to a single approach will stall against disciplined defenders.
 
 **From Position**: [[Positions/Turtle]] (Top)
+
+**Other side**: [[Transitions/Turtle to Back Take/Defender|Turtle to Back Take as the defender]] · **Both sides**: [[Transitions/Turtle to Back Take|Turtle to Back Take]]
 
 </section>
 

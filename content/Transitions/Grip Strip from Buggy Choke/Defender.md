@@ -165,7 +165,8 @@ description: "Grip Strip from Buggy Choke (defender): Use safe shoulder and hip 
       "thumbnailUrl": "https://i.ytimg.com/vi/UOlAQctUf58/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UOlAQctUf58",
       "url": "https://www.youtube.com/watch?v=UOlAQctUf58",
-      "duration": "PT174S"
+      "duration": "PT174S",
+      "uploadDate": "2022-09-26T10:00:19-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Grip Strip from Buggy Choke (defender): Use safe shoulder and hip 
       "thumbnailUrl": "https://i.ytimg.com/vi/0_3YYrWEGoU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0_3YYrWEGoU",
       "url": "https://www.youtube.com/watch?v=0_3YYrWEGoU",
-      "duration": "PT201S"
+      "duration": "PT201S",
+      "uploadDate": "2021-12-21T15:00:00-08:00"
     }
   ]
 }
@@ -198,6 +200,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 When the grip is stripped, keep an inside shoulder frame and use a short hip escape to recover a knee. Abandoning the old loop early preserves guard-recovery space that disappears once the top player settles the pin.
 
 **Opponent's Starting Position**: [[Positions/Buggy Choke]] (Top)
+
+**Other side**: [[Transitions/Grip Strip from Buggy Choke/Attacker|Grip Strip from Buggy Choke as the attacker]] · **Both sides**: [[Transitions/Grip Strip from Buggy Choke|Grip Strip from Buggy Choke]]
 
 </section>
 

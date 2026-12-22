@@ -191,7 +191,8 @@ description: "Execute the Frame from Shoulder of Justice as the bottom player. S
       "thumbnailUrl": "https://i.ytimg.com/vi/__VUVYcI3uA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/__VUVYcI3uA",
       "url": "https://www.youtube.com/watch?v=__VUVYcI3uA",
-      "duration": "PT47S"
+      "duration": "PT47S",
+      "uploadDate": "2019-08-07T23:52:08-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Execute the Frame from Shoulder of Justice as the bottom player. S
       "thumbnailUrl": "https://i.ytimg.com/vi/GFyuu8sAUtg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GFyuu8sAUtg",
       "url": "https://www.youtube.com/watch?v=GFyuu8sAUtg",
-      "duration": "PT127S"
+      "duration": "PT127S",
+      "uploadDate": "2023-06-04T22:02:34-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Execute the Frame from Shoulder of Justice as the bottom player. S
 As the bottom player executing the Frame from Shoulder of Justice, your immediate objective is not a full escape but a positional degradation: converting the specialized Shoulder of Justice pressure into standard side control where you have more escape options. The concentrated jaw pressure creates a specific dilemma system that punishes standard escape mechanics, but by inserting forearm wedges that disrupt the 45-degree pressure angle, you can neutralize what makes this variant uniquely oppressive. This technique demands composure, precise forearm placement against structural targets, and the discipline to accept a partial positional improvement rather than forcing a complete escape from a position that punishes overcommitment.
 
 **From Position**: [[Positions/Shoulder of Justice]] (Bottom)
+
+**Other side**: [[Transitions/Frame from Shoulder of Justice/Defender|Frame from Shoulder of Justice as the defender]] · **Both sides**: [[Transitions/Frame from Shoulder of Justice|Frame from Shoulder of Justice]]
 
 </section>
 

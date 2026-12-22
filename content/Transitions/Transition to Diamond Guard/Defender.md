@@ -165,7 +165,8 @@ description: "Master defending the transition to Diamond Guard. Recognize overho
       "thumbnailUrl": "https://i.ytimg.com/vi/TuAZXBEx5A4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TuAZXBEx5A4",
       "url": "https://www.youtube.com/watch?v=TuAZXBEx5A4",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2021-09-02T03:01:03-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Master defending the transition to Diamond Guard. Recognize overho
 As the defender against the Transition to Diamond Guard, your objective is to prevent the bottom player from establishing the combined overhook and head control that creates the diamond frame. Once the diamond is fully locked, your ability to recover posture and defend submissions diminishes significantly, making early recognition and proactive prevention critical to your defensive success. Your defensive priorities are maintaining strong upright posture, keeping your arms from being captured in overhook position by managing their placement, and being prepared to stand and break the guard if the bottom player begins establishing diamond grips. Understanding that the diamond requires a specific sequential setup — overhook first, then head control — gives you multiple intervention windows to disrupt the transition before it reaches completion.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Transition to Diamond Guard/Attacker|Transition to Diamond Guard as the attacker]] · **Both sides**: [[Transitions/Transition to Diamond Guard|Transition to Diamond Guard]]
 
 </section>
 

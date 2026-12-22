@@ -185,7 +185,8 @@ description: "How to execute Shrimp Escape in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/nf8lVz7bKvw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nf8lVz7bKvw",
       "url": "https://www.youtube.com/watch?v=nf8lVz7bKvw",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2018-12-13T13:17:53-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Shrimp Escape in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/CifmPSV7aXY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CifmPSV7aXY",
       "url": "https://www.youtube.com/watch?v=CifmPSV7aXY",
-      "duration": "PT141S"
+      "duration": "PT141S",
+      "uploadDate": "2020-01-09T19:37:52-08:00"
     }
   ]
 }
@@ -210,6 +212,8 @@ description: "How to execute Shrimp Escape in BJJ. Attacking perspective with se
 The Shrimp Escape, also known as the hip escape, is one of the most fundamental and essential defensive movements in Brazilian Jiu-Jitsu. This technique allows a practitioner trapped in side control to create space, recover their guard, and neutralize their opponent's positional dominance. The shrimping motion involves a coordinated hip movement that generates distance between you and your opponent, enabling you to insert your knee shield or establish frames that prevent further advancement. The effectiveness of the shrimp escape lies in its mechanical efficiency—by bridging slightly and then explosively moving your hips away from your opponent while posting with your far leg, you create the angular space necessary for guard recovery. This technique is not merely an escape; it represents a fundamental principle of creating space under pressure that applies across countless defensive scenarios in BJJ. Mastery of the shrimp escape is essential for survival in bottom positions and serves as the foundation for more advanced escapes and recoveries throughout your jiu-jitsu journey.
 
 **From Position**: [[Positions/Side Control]] (Bottom)
+
+**Other side**: [[Transitions/Shrimp Escape/Defender|Shrimp Escape as the defender]] · **Both sides**: [[Transitions/Shrimp Escape|Shrimp Escape]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "How to execute Butterfly Pass in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/IGpcox5vWkw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IGpcox5vWkw?start=27",
       "url": "https://www.youtube.com/watch?v=IGpcox5vWkw",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2022-09-01T20:00:54-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Butterfly Pass in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/231FhaqR008/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/231FhaqR008",
       "url": "https://www.youtube.com/watch?v=231FhaqR008",
-      "duration": "PT136S"
+      "duration": "PT136S",
+      "uploadDate": "2020-10-28T11:37:25-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "How to execute Butterfly Pass in BJJ. Attacking perspective with s
 The Butterfly Pass is a fundamental guard passing technique designed to neutralize and overcome the butterfly guard's sweeping threats. This pass relies on superior base, weight distribution, and methodical pressure application to eliminate your opponent's hooks while advancing to a dominant position. The technique represents the essential answer to butterfly guard retention, combining defensive posture with offensive advancement. Understanding this pass is critical because butterfly guard is one of the most dynamic and threatening guard positions in modern BJJ. The passer must simultaneously defend against powerful sweeps while creating angles to pass. Success depends on recognizing when butterfly hooks are vulnerable, maintaining proper base through strategic weight shifting, and exploiting the opponent's reactions to secure dominant control. This pass serves as the foundation for all butterfly guard passing strategies.
 
 **From Position**: [[Positions/Butterfly Guard]] (Top)
+
+**Other side**: [[Transitions/Butterfly Pass/Defender|Butterfly Pass as the defender]] · **Both sides**: [[Transitions/Butterfly Pass|Butterfly Pass]]
 
 </section>
 

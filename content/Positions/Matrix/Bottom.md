@@ -170,7 +170,8 @@ description: "Execute the Matrix back take from bottom position. Technical guide
       "thumbnailUrl": "https://i.ytimg.com/vi/NjF4195IuW0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NjF4195IuW0",
       "url": "https://www.youtube.com/watch?v=NjF4195IuW0",
-      "duration": "PT1131S"
+      "duration": "PT1131S",
+      "uploadDate": "2021-04-09T08:30:31-07:00"
     }
   ]
 }
@@ -195,6 +196,8 @@ The Matrix functions as part of a comprehensive attacking system from bottom pos
 Physically, the Matrix demands significant core strength, hip flexibility, and rotational power. Practitioners must generate enough momentum to complete the inversion while maintaining control of their opponent's position. The movement also requires considerable cardio endurance, as failed attempts or partial completions often lead to scrambles requiring immediate follow-up action.
 
 Risk management is essential when executing the Matrix. Incomplete rotations can leave practitioners in vulnerable positions—inverted with their back exposed. Therefore, commitment to the movement is critical; hesitation mid-roll creates the highest risk scenarios. Practitioners must develop the confidence to fully commit to the rotation or immediately abort and return to defensive positioning.
+
+**Other side**: [[Positions/Matrix/Top|Matrix from the top]] · **Both sides**: [[Positions/Matrix|Matrix]]
 
 </section>
 

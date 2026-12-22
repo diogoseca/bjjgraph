@@ -165,7 +165,8 @@ description: "How to defend and escape the Kneebar from Backside 50-50 in BJJ. R
       "thumbnailUrl": "https://i.ytimg.com/vi/dnvVsPGHGtY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dnvVsPGHGtY",
       "url": "https://www.youtube.com/watch?v=dnvVsPGHGtY",
-      "duration": "PT39S"
+      "duration": "PT39S",
+      "uploadDate": "2025-02-09T12:16:00-08:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ Defending the kneebar from Backside 50-50 requires immediate recognition and dis
 The defender must understand that kneebar defense operates on a timeline: the earlier you react, the higher your success rate. During the attacker's rotation phase, before they establish their leg triangle and fulcrum position, simple knee bending and hip rotation can nullify the attack entirely. Once the attacker has secured your leg across their hips with a proper triangle and fulcrum, your defensive options narrow dramatically and the risk of injury increases. Training yourself to recognize the earliest possible cues and respond with automatic defensive patterns is the foundation of surviving leg lock exchanges in modern grappling.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Backside 50-50]] (Top)
+
+**Other side**: [[Transitions/Kneebar/Attacker|Kneebar as the attacker]] · **Both sides**: [[Transitions/Kneebar|Kneebar]]
 
 </section>
 

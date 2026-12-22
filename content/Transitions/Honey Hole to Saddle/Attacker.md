@@ -197,7 +197,8 @@ description: "Complete guide to executing the Honey Hole to Saddle transition. L
       "thumbnailUrl": "https://i.ytimg.com/vi/5hhSK86xBFc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5hhSK86xBFc",
       "url": "https://www.youtube.com/watch?v=5hhSK86xBFc",
-      "duration": "PT259S"
+      "duration": "PT259S",
+      "uploadDate": "2023-03-25T02:00:03-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Complete guide to executing the Honey Hole to Saddle transition. L
 Executing the Honey Hole to Saddle transition requires recognizing the gap between your current catch and optimal finishing position, then systematically closing that gap through controlled reconfiguration. The attacker must balance the need for positional improvement against the risk of creating escape windows during adjustment. Success depends on maintaining constant connection through at least one control point while adjusting others sequentially, ensuring the opponent never has a moment where both your hip pressure and leg triangle are simultaneously loosened. The transition rewards patience and mechanical precision over speed, with elite practitioners completing the reconfiguration in two to three seconds of deliberate movement rather than a single explosive adjustment.
 
 **From Position**: [[Positions/Ashi Garami/Honey Hole]] (Top)
+
+**Other side**: [[Transitions/Honey Hole to Saddle/Defender|Honey Hole to Saddle as the defender]] · **Both sides**: [[Transitions/Honey Hole to Saddle|Honey Hole to Saddle]]
 
 </section>
 

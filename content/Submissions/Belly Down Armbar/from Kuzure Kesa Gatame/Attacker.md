@@ -191,7 +191,8 @@ description: "How to attack with the belly down armbar from Kuzure Kesa Gatame. 
       "thumbnailUrl": "https://i.ytimg.com/vi/9XqsAx3qE5A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9XqsAx3qE5A",
       "url": "https://www.youtube.com/watch?v=9XqsAx3qE5A",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2023-11-22T17:45:21-08:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Attacking with the belly down armbar from Kuzure Kesa Gatame requires mastering 
 
 **From Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
+
+**Other side**: [[Submissions/Belly Down Armbar/from Kuzure Kesa Gatame/Defender|Belly Down Armbar from Kuzure Kesa Gatame as the defender]] · **Both sides**: [[Submissions/Belly Down Armbar/from Kuzure Kesa Gatame|Belly Down Armbar from Kuzure Kesa Gatame]]
 
 </section>
 

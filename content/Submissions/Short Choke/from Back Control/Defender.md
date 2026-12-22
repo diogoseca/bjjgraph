@@ -159,7 +159,8 @@ description: "Learn to defend and escape the Short Choke from Back Control in BJ
       "thumbnailUrl": "https://i.ytimg.com/vi/NsS4fkMHv6w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NsS4fkMHv6w?start=28",
       "url": "https://www.youtube.com/watch?v=NsS4fkMHv6w",
-      "duration": "PT144S"
+      "duration": "PT144S",
+      "uploadDate": "2019-05-29T09:59:19-07:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "Learn to defend and escape the Short Choke from Back Control in BJ
       "thumbnailUrl": "https://i.ytimg.com/vi/FJ2-33jFckg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FJ2-33jFckg",
       "url": "https://www.youtube.com/watch?v=FJ2-33jFckg",
-      "duration": "PT207S"
+      "duration": "PT207S",
+      "uploadDate": "2015-09-02T11:08:18-07:00"
     }
   ]
 }
@@ -185,6 +187,8 @@ Defending the Short Choke from Back Control demands early recognition and immedi
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
 
+
+**Other side**: [[Submissions/Short Choke/from Back Control/Attacker|Short Choke from Back Control as the attacker]] · **Both sides**: [[Submissions/Short Choke/from Back Control|Short Choke from Back Control]]
 
 </section>
 

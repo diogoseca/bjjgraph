@@ -165,7 +165,8 @@ description: "Defend against the RDLR Backstep Counter in BJJ. Learn recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/a3ModDEKY6s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/a3ModDEKY6s",
       "url": "https://www.youtube.com/watch?v=a3ModDEKY6s",
-      "duration": "PT145S"
+      "duration": "PT145S",
+      "uploadDate": "2017-06-21T10:54:01-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend against the RDLR Backstep Counter in BJJ. Learn recognition
 Defending against the RDLR Backstep Counter requires early recognition of the top player's weight shift and stepping intention, followed by immediate action to either retain the Reverse De La Riva hook or capitalize on the backstep momentum for a sweep. The defender's primary advantage is that the backstep creates a moment of single-leg balance for the top player, providing a window for counter-attacks through inversions, guard transitions, or sweep entries. Success depends on maintaining ankle grip control as the primary steering tool, tracking the stepping leg with active hip rotation, and having pre-planned responses for each phase of the backstep sequence rather than passively allowing the hook to be cleared.
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard/Reverse De La Riva Guard]] (Top)
+
+**Other side**: [[Transitions/RDLR Backstep Counter/Attacker|RDLR Backstep Counter as the attacker]] · **Both sides**: [[Transitions/RDLR Backstep Counter|RDLR Backstep Counter]]
 
 </section>
 

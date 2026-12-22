@@ -165,7 +165,8 @@ description: "Defend against the Kimura from Diamond Guard in BJJ. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/h7pzE1Z-ZnM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/h7pzE1Z-ZnM?start=63",
       "url": "https://www.youtube.com/watch?v=h7pzE1Z-ZnM",
-      "duration": "PT229S"
+      "duration": "PT229S",
+      "uploadDate": "2023-10-04T15:10:23-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend against the Kimura from Diamond Guard in BJJ. Recognition c
 Defending the Kimura from Diamond Guard requires recognizing the transition window when the bottom player releases head control to reach for your wrist, and acting decisively before the figure-four grip is fully locked. This brief moment between head control release and Kimura grip establishment represents both your greatest vulnerability and your best escape opportunity. Once the figure-four is locked, the combined sweeping and submission threat becomes extremely difficult to counter from inside the diamond frame. Effective defense prioritizes immediate arm extraction during the transition window, followed by posture recovery and base establishment if the grip does lock. The defender must understand that the Kimura from diamond guard is primarily a sweep setup, so defending the arm rotation is less important than maintaining base and preventing the hip bump from completing.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard/Diamond Guard]] (Bottom)
+
+**Other side**: [[Transitions/Kimura from Diamond Guard/Attacker|Kimura from Diamond Guard as the attacker]] · **Both sides**: [[Transitions/Kimura from Diamond Guard|Kimura from Diamond Guard]]
 
 </section>
 

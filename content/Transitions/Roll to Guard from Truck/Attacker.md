@@ -192,6 +192,8 @@ As the attacker executing the Roll to Guard, you are the bottom player in the tr
 
 **From Position**: [[Positions/Twister Control/Truck]] (Bottom)
 
+**Other side**: [[Transitions/Roll to Guard from Truck/Defender|Roll to Guard from Truck as the defender]] · **Both sides**: [[Transitions/Roll to Guard from Truck|Roll to Guard from Truck]]
+
 </section>
 
 

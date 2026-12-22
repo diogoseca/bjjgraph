@@ -191,7 +191,8 @@ description: "Complete attacking guide for the Dogfight Sweep. Step-by-step exec
       "thumbnailUrl": "https://i.ytimg.com/vi/4G7QrGbNkVA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4G7QrGbNkVA?start=130",
       "url": "https://www.youtube.com/watch?v=4G7QrGbNkVA",
-      "duration": "PT198S"
+      "duration": "PT198S",
+      "uploadDate": "2023-06-15T22:51:10-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete attacking guide for the Dogfight Sweep. Step-by-step exec
 The Dogfight Sweep attacker is the bottom half guard player who has successfully elevated to the kneeling Dogfight Position with a deep underhook established. From this position, the attacker uses forward driving pressure combined with far leg control to topple the opponent and achieve side control. The sweep requires precise coordination between the underhook drive and the far leg grab, as executing these simultaneously creates a mechanical lever the opponent cannot resist. Success depends on maintaining constant forward pressure, eliminating the opponent's posting options, and following through completely to consolidate the top position. The attacker must also be prepared to chain to back takes or alternative sweeps when the opponent defends the primary Dogfight Sweep attempt, making the sweep threat a gateway to the entire Dogfight attacking system.
 
 **From Position**: [[Positions/Dogfight Position]] (Bottom)
+
+**Other side**: [[Transitions/Dogfight Sweep/Defender|Dogfight Sweep as the defender]] · **Both sides**: [[Transitions/Dogfight Sweep|Dogfight Sweep]]
 
 </section>
 

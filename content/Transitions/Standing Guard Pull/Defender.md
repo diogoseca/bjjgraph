@@ -165,7 +165,8 @@ description: "Defend against the Standing Guard Pull in BJJ. Recognition cues, c
       "thumbnailUrl": "https://i.ytimg.com/vi/B4ATLQtL1ok/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/B4ATLQtL1ok?start=30",
       "url": "https://www.youtube.com/watch?v=B4ATLQtL1ok",
-      "duration": "PT206S"
+      "duration": "PT206S",
+      "uploadDate": "2022-06-21T16:58:26-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend against the Standing Guard Pull in BJJ. Recognition cues, c
       "thumbnailUrl": "https://i.ytimg.com/vi/Cnht4EL_Ato/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Cnht4EL_Ato",
       "url": "https://www.youtube.com/watch?v=Cnht4EL_Ato",
-      "duration": "PT161S"
+      "duration": "PT161S",
+      "uploadDate": "2021-11-28T12:00:06-08:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Defend against the Standing Guard Pull in BJJ. Recognition cues, c
       "thumbnailUrl": "https://i.ytimg.com/vi/gstQuj57i_Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gstQuj57i_Y",
       "url": "https://www.youtube.com/watch?v=gstQuj57i_Y",
-      "duration": "PT180S"
+      "duration": "PT180S",
+      "uploadDate": "2024-04-14T13:13:52-07:00"
     }
   ]
 }
@@ -200,6 +203,8 @@ description: "Defend against the Standing Guard Pull in BJJ. Recognition cues, c
 As the defender facing a Standing Guard Pull, your primary objective is to prevent your opponent from establishing a functional guard structure. The critical window occurs during the descent—the brief period when the guard puller is transitioning from standing to ground offers your best opportunity to advance position. If you react passively, your opponent lands in their preferred guard and begins attacking immediately. Successful defense requires recognizing the pull's initiation cues within milliseconds, driving forward to deny space for guard establishment, and immediately engaging in guard passing before your opponent can consolidate hooks and grips. The defender who understands pull timing can transform their opponent's guard pull into a passing opportunity, converting what was intended as an offensive transition into an immediate positional disadvantage for the puller.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Bottom)
+
+**Other side**: [[Transitions/Standing Guard Pull/Attacker|Standing Guard Pull as the attacker]] · **Both sides**: [[Transitions/Standing Guard Pull|Standing Guard Pull]]
 
 </section>
 

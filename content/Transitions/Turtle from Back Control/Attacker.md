@@ -191,7 +191,8 @@ description: "Master the back control to turtle escape in BJJ. Learn systematic 
       "thumbnailUrl": "https://i.ytimg.com/vi/waVFl1Ip6VU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/waVFl1Ip6VU",
       "url": "https://www.youtube.com/watch?v=waVFl1Ip6VU",
-      "duration": "PT33S"
+      "duration": "PT33S",
+      "uploadDate": "2021-09-20T11:44:40-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Master the back control to turtle escape in BJJ. Learn systematic 
       "thumbnailUrl": "https://i.ytimg.com/vi/dHanNAj6B80/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dHanNAj6B80",
       "url": "https://www.youtube.com/watch?v=dHanNAj6B80",
-      "duration": "PT37S"
+      "duration": "PT37S",
+      "uploadDate": "2023-09-11T08:25:46-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Master the back control to turtle escape in BJJ. Learn systematic 
 As the person escaping back control, your goal is to systematically dismantle the opponent's control hierarchy and transition to turtle position, which removes the immediate choking threat and opens multiple escape pathways. This escape is most effective when executed patiently and methodically rather than explosively. The key mechanical sequence involves securing neck defense, neutralizing the seatbelt grip, stripping hooks through hip movement, and establishing a four-point turtle base before the opponent can re-secure their controls. Understanding that this is a sequential process where each phase must be completed before progressing to the next separates successful escapes from panicked attempts that strengthen the opponent's position.
 
 **From Position**: [[Positions/Back Control]] (Bottom)
+
+**Other side**: [[Transitions/Turtle from Back Control/Defender|Turtle from Back Control as the defender]] · **Both sides**: [[Transitions/Turtle from Back Control|Turtle from Back Control]]
 
 </section>
 

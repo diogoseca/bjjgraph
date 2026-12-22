@@ -165,7 +165,8 @@ description: "How to prevent and counter the technical standup from turtle top i
       "thumbnailUrl": "https://i.ytimg.com/vi/v37tHX8oKuY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/v37tHX8oKuY?start=112",
       "url": "https://www.youtube.com/watch?v=v37tHX8oKuY",
-      "duration": "PT355S"
+      "duration": "PT355S",
+      "uploadDate": "2022-05-17T08:00:35-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to prevent and counter the technical standup from turtle top i
       "thumbnailUrl": "https://i.ytimg.com/vi/7QBW031Crmg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7QBW031Crmg",
       "url": "https://www.youtube.com/watch?v=7QBW031Crmg",
-      "duration": "PT415S"
+      "duration": "PT415S",
+      "uploadDate": "2022-06-27T00:22:39-07:00"
     }
   ]
 }
@@ -190,6 +192,8 @@ description: "How to prevent and counter the technical standup from turtle top i
 As the top player in turtle, your primary objective when opponent attempts a technical standup is to prevent their return to standing by maintaining pressure, controlling their base points, and capitalizing on the vulnerability windows created during their movement sequence. The standup attempt actually presents significant offensive opportunities because the bottom player must temporarily sacrifice their tight defensive turtle structure to create posting base and hip elevation. Each phase of their standup opens specific attacking vectors: the posting hand creates an arm to attack, the hip elevation exposes the back for hook insertion, and the step-through phase creates opportunities for single leg entries or drag-backs. Understanding how to read and counter the standup transforms what appears to be a defensive escape into a high-percentage path to back control or dominant position advancement.
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Bottom)
+
+**Other side**: [[Transitions/Standing up in Base/Attacker|Standing up in Base as the attacker]] · **Both sides**: [[Transitions/Standing up in Base|Standing up in Base]]
 
 </section>
 

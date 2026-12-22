@@ -149,7 +149,8 @@ description: "Recognize Buggy Choke from Buggy Choke and interrupt its required 
       "thumbnailUrl": "https://i.ytimg.com/vi/Huv5wYwC3_o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Huv5wYwC3_o?start=28",
       "url": "https://www.youtube.com/watch?v=Huv5wYwC3_o",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2022-06-18T07:00:08-07:00"
     }
   ]
 }
@@ -167,6 +168,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **Opponent's Starting Position**: [[Positions/Buggy Choke]] (Bottom)
 
+
+**Other side**: [[Submissions/Buggy Choke/from Buggy Choke/Attacker|Buggy Choke from Buggy Choke as the attacker]] · **Both sides**: [[Submissions/Buggy Choke/from Buggy Choke|Buggy Choke from Buggy Choke]]
 
 </section>
 

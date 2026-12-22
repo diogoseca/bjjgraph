@@ -167,6 +167,8 @@ The position's effectiveness lies in its ability to transform defensive disadvan
 
 The biomechanical principle underlying the Jailbreak involves converting the opponent's forward pressure into rotational momentum for escape. When the top player commits their weight forward with crossface or shoulder pressure, their center of gravity advances and their base becomes vulnerable to being rolled through. The underhook serves as the pivotal connection point that prevents the top player from re-establishing control during the inversion. Success requires reading pressure commitment, explosive hip generation, and maintaining connection throughout the rolling sequence.
 
+**Other side**: [[Positions/Jailbreak/Top|Jailbreak from the top]] · **Both sides**: [[Positions/Jailbreak|Jailbreak]]
+
 </section>
 
 
@@ -225,7 +227,7 @@ The biomechanical principle underlying the Jailbreak involves converting the opp
 <p class="section-subtitle">What should you do from Jailbreak (Bottom)?</p>
 
 **If top player has heavy crossface pressure and is driving forward with weight committed:**
-- Execute **[[Explosive Jailbreak Roll/Attacker|Explosive Jailbreak Roll]]** → [[Positions/Turtle]] (Probability: 65%)
+- Execute **Explosive Jailbreak Roll** → [[Positions/Turtle]] (Probability: 65%)
 - Execute **[[Transitions/Deep Half Entry/Attacker|Deep Half Entry]]** → [[Positions/Half Guard/Deep Half Guard]] (Probability: 55%)
 
 
@@ -235,13 +237,13 @@ The biomechanical principle underlying the Jailbreak involves converting the opp
 
 
 **If top player follows the jailbreak roll motion attempting to maintain control:**
-- Execute **[[Continue Roll to Back Take/Attacker|Continue Roll to Back Take]]** → [[Positions/Back Control]] (Probability: 55%)
-- Execute **[[Granby to Re-Guard/Attacker|Granby to Re-Guard]]** → [[Positions/Half Guard]] (Probability: 65%)
+- Execute **Continue Roll to Back Take** → [[Positions/Back Control]] (Probability: 55%)
+- Execute **Granby to Re-Guard** → [[Positions/Half Guard]] (Probability: 65%)
 
 
 **If underhook is lost during escape attempt:**
-- Execute **[[Frame and Shrimp Recovery/Attacker|Frame and Shrimp Recovery]]** → [[Positions/Half Guard]] (Probability: 40%)
-- Execute **[[Emergency Turtle/Attacker|Emergency Turtle]]** → [[Positions/Turtle]] (Probability: 50%)
+- Execute **Frame and Shrimp Recovery** → [[Positions/Half Guard]] (Probability: 40%)
+- Execute **Emergency Turtle** → [[Positions/Turtle]] (Probability: 50%)
 
 
 

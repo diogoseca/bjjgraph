@@ -151,7 +151,8 @@ description: "Defend and counter the Stack Pass from Clamp Guard in BJJ. Recogni
       "thumbnailUrl": "https://i.ytimg.com/vi/2nS-opdwnWk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2nS-opdwnWk?start=157",
       "url": "https://www.youtube.com/watch?v=2nS-opdwnWk",
-      "duration": "PT315S"
+      "duration": "PT315S",
+      "uploadDate": "2022-09-18T09:00:01-07:00"
     }
   ]
 }
@@ -166,6 +167,8 @@ description: "Defend and counter the Stack Pass from Clamp Guard in BJJ. Recogni
 Defending the Stack Pass from Clamp Guard requires recognizing the opponent's forward drive intention before they achieve full stack compression on your spine. Once your hips are folded past your shoulders, defensive options diminish rapidly as leg mobility is neutralized and the clamp structure collapses under compression. The defender must choose between early triangle counter-attack during the drive phase when the passer's head enters leg territory, defensive framing to maintain hip angles and clamp integrity, or strategic reguarding when the clamp can no longer be maintained. The critical defensive skill is reading the passer's intent before they commit — distinguishing between arm extraction attempts and stack pass setups determines which defensive response will be effective, and this recognition must happen in the first second of the passer's movement.
 
 **Opponent's Starting Position**: [[Positions/Clamp Guard]] (Top)
+
+**Other side**: [[Transitions/Stack Pass from Clamp Guard/Attacker|Stack Pass from Clamp Guard as the attacker]] · **Both sides**: [[Transitions/Stack Pass from Clamp Guard|Stack Pass from Clamp Guard]]
 
 </section>
 

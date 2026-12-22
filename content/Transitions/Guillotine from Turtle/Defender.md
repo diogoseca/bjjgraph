@@ -165,7 +165,8 @@ description: "How to defend against Guillotine from Turtle in BJJ. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/1VUjQZwegPc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1VUjQZwegPc?start=28",
       "url": "https://www.youtube.com/watch?v=1VUjQZwegPc",
-      "duration": "PT257S"
+      "duration": "PT257S",
+      "uploadDate": "2014-08-06T15:28:22-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Guillotine from Turtle in BJJ. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/8nLD-zGG_5w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8nLD-zGG_5w",
       "url": "https://www.youtube.com/watch?v=8nLD-zGG_5w",
-      "duration": "PT829S"
+      "duration": "PT829S",
+      "uploadDate": "2025-10-15T01:57:11-07:00"
     }
   ]
 }
@@ -192,6 +194,8 @@ Defending the guillotine from turtle is one of the most critical survival skills
 The defensive framework operates on a timeline: early recognition allows posture-based prevention, mid-stage recognition requires active grip fighting and rotation, and late-stage defense demands explosive movement to create space or reverse position. The defender's primary weapons are chin protection, shoulder rotation toward the choking arm, active hand fighting to prevent grip consolidation, and explosive movement to change the positional dynamic before the attacker can settle into a finishing configuration. Understanding this timeline and drilling responses at each stage transforms the guillotine from a high-percentage threat into a manageable position with clear escape pathways.
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
+
+**Other side**: [[Transitions/Guillotine from Turtle/Attacker|Guillotine from Turtle as the attacker]] · **Both sides**: [[Transitions/Guillotine from Turtle|Guillotine from Turtle]]
 
 </section>
 

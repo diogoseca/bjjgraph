@@ -51,7 +51,8 @@ description: "Master the Crab Ride to Back transition in BJJ. Complete guide to 
       "thumbnailUrl": "https://i.ytimg.com/vi/Y6fBPjHzfv4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Y6fBPjHzfv4",
       "url": "https://www.youtube.com/watch?v=Y6fBPjHzfv4",
-      "duration": "PT27S"
+      "duration": "PT27S",
+      "uploadDate": "2021-02-13T09:37:06-08:00"
     }
   ]
 }

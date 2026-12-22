@@ -170,7 +170,8 @@ description: "Establish New York control from bottom position with overhook and 
       "thumbnailUrl": "https://i.ytimg.com/vi/wUDqbU2jwxg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wUDqbU2jwxg",
       "url": "https://www.youtube.com/watch?v=wUDqbU2jwxg",
-      "duration": "PT278S"
+      "duration": "PT278S",
+      "uploadDate": "2008-09-23T17:37:28-07:00"
     }
   ]
 }
@@ -197,6 +198,8 @@ Defensively, New York Bottom excels at neutralizing the opponent's ability to ge
 The position's effectiveness scales dramatically with the practitioner's hip flexibility. Athletes with exceptional flexibility can maintain New York Bottom indefinitely while cycling through attacking options, while those with limited flexibility may find the position uncomfortable and difficult to sustain beyond 20-30 seconds. This flexibility requirement makes New York Bottom particularly popular among younger competitors and those with backgrounds in yoga, gymnastics, or martial arts emphasizing flexibility training.
 
 From a learning progression standpoint, New York Bottom typically requires 40-60 hours of dedicated mat time to achieve basic proficiency, with full mastery of the position's offensive potential requiring 150-200 hours of specific positional training. The position is best learned progressively, starting with static holds, advancing to maintaining the position against moderate resistance, then finally incorporating the full range of attacking transitions.
+
+**Other side**: [[Positions/Rubber Guard/New York/Top|New York from the top]] · **Both sides**: [[Positions/Rubber Guard/New York|New York]]
 
 </section>
 

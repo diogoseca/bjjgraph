@@ -197,7 +197,8 @@ description: "Execute the hip escape from Ushiro Kesa Gatame. Step-by-step guide
       "thumbnailUrl": "https://i.ytimg.com/vi/4QuzAAucQsA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4QuzAAucQsA",
       "url": "https://www.youtube.com/watch?v=4QuzAAucQsA",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2021-02-04T19:00:00-08:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Execute the hip escape from Ushiro Kesa Gatame. Step-by-step guide
 Executing the hip escape from Ushiro Kesa Gatame requires disciplined sequencing through frame establishment, incremental shrimping, and precise knee insertion to recover guard. Unlike the explosive bridge escape from this same position, the hip escape works through systematic space creation that erodes the top player's control over multiple movements rather than a single explosive effort. The technique is particularly effective when the opponent maintains low, heavy pressure that neutralizes bridging attempts, making it the primary escape tool for the most common and technically sound Ushiro Kesa Gatame configurations. Success depends on patience, proper frame placement to prevent re-consolidation, and the discipline to chain multiple small shrimps rather than attempting one large movement.
 
 **From Position**: [[Positions/Side Control/Ushiro Kesa Gatame]] (Bottom)
+
+**Other side**: [[Transitions/Escape Ushiro Kesa Gatame/Defender|Escape Ushiro Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Escape Ushiro Kesa Gatame|Escape Ushiro Kesa Gatame]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "How to execute Basic Butterfly Sweep in BJJ. Attacking perspective
       "thumbnailUrl": "https://i.ytimg.com/vi/oyBedW2q0Qo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oyBedW2q0Qo",
       "url": "https://www.youtube.com/watch?v=oyBedW2q0Qo",
-      "duration": "PT29S"
+      "duration": "PT29S",
+      "uploadDate": "2023-09-18T20:43:49-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Basic Butterfly Sweep in BJJ. Attacking perspective
       "thumbnailUrl": "https://i.ytimg.com/vi/_PJ9H2B8us8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_PJ9H2B8us8",
       "url": "https://www.youtube.com/watch?v=_PJ9H2B8us8",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2021-11-23T06:15:05-08:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "How to execute Basic Butterfly Sweep in BJJ. Attacking perspective
 The Basic Butterfly Sweep is a fundamental technique from Half Butterfly guard that exploits opponent's forward pressure and balance. Using a single butterfly hook underneath the opponent's free-side thigh while the half-guard legs control the trapped leg, combined with an underhook and grip control plus hip movement, the practitioner elevates and off-balances the opponent to achieve a dominant top position. This sweep is highly effective against opponents who attempt to establish base on top of half butterfly or pressure forward without proper posture. The technique relies on timing, leverage, and the mechanical advantage created by the lone butterfly hook plus half-guard control rather than pure strength. When executed properly, the Basic Butterfly Sweep can transition smoothly into mount, side control, or back control depending on the opponent's defensive reactions. This is considered an essential technique for all BJJ practitioners and forms the foundation for more advanced half-butterfly and butterfly guard sweeping systems.
 
 **From Position**: [[Positions/Butterfly Guard/Half Butterfly]] (Bottom)
+
+**Other side**: [[Transitions/Basic Butterfly Sweep/Defender|Basic Butterfly Sweep as the defender]] · **Both sides**: [[Transitions/Basic Butterfly Sweep|Basic Butterfly Sweep]]
 
 </section>
 

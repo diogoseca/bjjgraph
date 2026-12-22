@@ -186,6 +186,8 @@ As the attacker executing the Anaconda to Side Control transition, your objectiv
 
 **From Position**: [[Positions/Anaconda Control]] (Top)
 
+**Other side**: [[Transitions/Anaconda to Side Control/Defender|Anaconda to Side Control as the defender]] · **Both sides**: [[Transitions/Anaconda to Side Control|Anaconda to Side Control]]
+
 </section>
 
 

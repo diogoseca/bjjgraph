@@ -51,7 +51,8 @@ description: "Master the Mounted Crucifix Armbar in BJJ. Complete guide to arm i
       "thumbnailUrl": "https://i.ytimg.com/vi/hISwyzfmQr0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hISwyzfmQr0",
       "url": "https://www.youtube.com/watch?v=hISwyzfmQr0",
-      "duration": "PT281S"
+      "duration": "PT281S",
+      "uploadDate": "2022-06-13T11:58:33-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Mounted Crucifix Armbar in BJJ. Complete guide to arm i
       "thumbnailUrl": "https://i.ytimg.com/vi/VL8WcZaILow/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VL8WcZaILow",
       "url": "https://www.youtube.com/watch?v=VL8WcZaILow",
-      "duration": "PT441S"
+      "duration": "PT441S",
+      "uploadDate": "2020-05-15T16:12:00-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Mounted Crucifix Armbar in BJJ. Complete guide to arm i
       "thumbnailUrl": "https://i.ytimg.com/vi/uT8ryCrN3Q8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uT8ryCrN3Q8",
       "url": "https://www.youtube.com/watch?v=uT8ryCrN3Q8",
-      "duration": "PT107S"
+      "duration": "PT107S",
+      "uploadDate": "2017-10-24T11:35:03-07:00"
     }
   ]
 }

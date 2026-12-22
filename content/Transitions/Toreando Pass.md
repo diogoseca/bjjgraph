@@ -52,7 +52,8 @@ description: "Master the Toreando Pass in BJJ. Control opponent's legs, create a
       "thumbnailUrl": "https://i.ytimg.com/vi/wVcOSPR18y8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wVcOSPR18y8?start=48",
       "url": "https://www.youtube.com/watch?v=wVcOSPR18y8",
-      "duration": "PT194S"
+      "duration": "PT194S",
+      "uploadDate": "2017-01-08T15:10:23-08:00"
     },
     {
       "@type": "VideoObject",
@@ -62,7 +63,8 @@ description: "Master the Toreando Pass in BJJ. Control opponent's legs, create a
       "thumbnailUrl": "https://i.ytimg.com/vi/BZCnqNI9CVI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BZCnqNI9CVI",
       "url": "https://www.youtube.com/watch?v=BZCnqNI9CVI",
-      "duration": "PT594S"
+      "duration": "PT594S",
+      "uploadDate": "2018-08-14T08:48:59-07:00"
     }
   ]
 }

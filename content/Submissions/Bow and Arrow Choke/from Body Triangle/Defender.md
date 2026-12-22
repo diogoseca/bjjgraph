@@ -167,7 +167,8 @@ description: "Defend and escape the bow and arrow choke from body triangle. Reco
       "thumbnailUrl": "https://i.ytimg.com/vi/Iz0aesx6cKk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Iz0aesx6cKk",
       "url": "https://www.youtube.com/watch?v=Iz0aesx6cKk",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2015-05-29T08:07:59-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +178,8 @@ description: "Defend and escape the bow and arrow choke from body triangle. Reco
       "thumbnailUrl": "https://i.ytimg.com/vi/fEWUEDI_ng4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fEWUEDI_ng4?start=23",
       "url": "https://www.youtube.com/watch?v=fEWUEDI_ng4",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2021-03-21T11:48:14-07:00"
     }
   ]
 }
@@ -193,6 +195,8 @@ Defending the Bow and Arrow Choke from Body Triangle is among the most challengi
 
 **Opponent's Starting Position**: [[Positions/Back Control/Body Triangle]] (Top)
 
+
+**Other side**: [[Submissions/Bow and Arrow Choke/from Body Triangle/Attacker|Bow and Arrow Choke from Body Triangle as the attacker]] · **Both sides**: [[Submissions/Bow and Arrow Choke/from Body Triangle|Bow and Arrow Choke from Body Triangle]]
 
 </section>
 

@@ -151,7 +151,8 @@ description: "Complete defense guide against the Americana from Modified Mount. 
       "thumbnailUrl": "https://i.ytimg.com/vi/Ny_l7GHApo0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ny_l7GHApo0?start=35",
       "url": "https://www.youtube.com/watch?v=Ny_l7GHApo0",
-      "duration": "PT199S"
+      "duration": "PT199S",
+      "uploadDate": "2023-05-03T07:34:40-07:00"
     }
   ]
 }
@@ -167,6 +168,8 @@ Defending the Americana from Modified Mount requires early recognition and immed
 
 **Opponent's Starting Position**: [[Positions/Mount/Modified Mount]] (Top)
 
+
+**Other side**: [[Submissions/Americana/from Modified Mount/Attacker|Americana from Modified Mount as the attacker]] · **Both sides**: [[Submissions/Americana/from Modified Mount|Americana from Modified Mount]]
 
 </section>
 

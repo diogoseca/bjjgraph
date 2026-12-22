@@ -191,7 +191,8 @@ description: "Master the systematic seat belt escape from back control. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/_X1ZpmEswzI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_X1ZpmEswzI",
       "url": "https://www.youtube.com/watch?v=_X1ZpmEswzI",
-      "duration": "PT18S"
+      "duration": "PT18S",
+      "uploadDate": "2018-05-01T21:35:19-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the systematic seat belt escape from back control. Step-by-
 Executing the Escape Seat Belt Control requires the bottom player to systematically dismantle the most powerful grip configuration in grappling while under constant submission threat. The attacker in this context is the person performing the escape, working against the diagonal over-under harness that creates opposing force vectors across their torso. Success demands a precise sequence of neck protection, grip isolation, hip movement, and directional turning that must be executed with composure despite the proximity of rear naked choke and other high-percentage attacks. The escape is built on the principle of sequential problem-solving: protect the neck first, isolate the over-shoulder grip second, create hip angle third, and turn to safety fourth. Rushing any step or attempting to skip ahead typically results in submission or wasted energy.
 
 **From Position**: [[Positions/Back Control/Seat Belt Control Back]] (Bottom)
+
+**Other side**: [[Transitions/Escape Seat Belt Control/Defender|Escape Seat Belt Control as the defender]] · **Both sides**: [[Transitions/Escape Seat Belt Control|Escape Seat Belt Control]]
 
 </section>
 

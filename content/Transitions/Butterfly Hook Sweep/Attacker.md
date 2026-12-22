@@ -191,7 +191,8 @@ description: "Complete guide to executing the Butterfly Hook Sweep. Step-by-step
       "thumbnailUrl": "https://i.ytimg.com/vi/is7gMf-wYuA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/is7gMf-wYuA",
       "url": "https://www.youtube.com/watch?v=is7gMf-wYuA",
-      "duration": "PT13S"
+      "duration": "PT13S",
+      "uploadDate": "2020-03-19T17:49:55-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Complete guide to executing the Butterfly Hook Sweep. Step-by-step
       "thumbnailUrl": "https://i.ytimg.com/vi/2hc9sl1hEkE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2hc9sl1hEkE",
       "url": "https://www.youtube.com/watch?v=2hc9sl1hEkE",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2022-03-29T08:37:03-07:00"
     }
   ]
 }
@@ -218,6 +220,8 @@ Executing the Butterfly Hook Sweep requires coordinating three mechanical elemen
 The fundamental execution principle is that timing beats strength. A well-timed sweep executed at the moment your opponent shifts weight forward requires minimal effort and produces maximum displacement. Conversely, forcing the sweep against a seated-back opponent burns energy and telegraphs intent. Developing sensitivity to your opponent's weight distribution through your hooks is the single most important skill for consistent sweep success.
 
 **From Position**: [[Positions/Butterfly Guard/Butterfly Hook Control]] (Bottom)
+
+**Other side**: [[Transitions/Butterfly Hook Sweep/Defender|Butterfly Hook Sweep as the defender]] · **Both sides**: [[Transitions/Butterfly Hook Sweep|Butterfly Hook Sweep]]
 
 </section>
 

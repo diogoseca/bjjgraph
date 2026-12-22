@@ -173,7 +173,8 @@ description: "Learn to defend the Duck Under from Clinch in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/cB4ACnSA0gU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cB4ACnSA0gU?start=27",
       "url": "https://www.youtube.com/watch?v=cB4ACnSA0gU",
-      "duration": "PT85S"
+      "duration": "PT85S",
+      "uploadDate": "2023-11-22T07:36:06-08:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "Learn to defend the Duck Under from Clinch in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/XdKf5MhjEA0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XdKf5MhjEA0?start=326",
       "url": "https://www.youtube.com/watch?v=XdKf5MhjEA0",
-      "duration": "PT557S"
+      "duration": "PT557S",
+      "uploadDate": "2022-03-25T18:23:43-07:00"
     }
   ]
 }
@@ -200,6 +202,8 @@ Defending the Duck Under from Clinch requires the ability to recognize the techn
 The defender who masters duck under recognition can convert successful defenses into counter-offensive opportunities. A well-timed sprawl exposes the attacker's head for front headlock entries, a failed duck leaves the attacker at a lower level vulnerable to snap downs, and the attacker's forward commitment during the duck creates openings for guillotine threats. Understanding these counter-offensive pathways transforms duck under defense from a purely reactive skill into an active part of your clinch strategy.
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Bottom)
+
+**Other side**: [[Transitions/Duck Under from Clinch/Attacker|Duck Under from Clinch as the attacker]] · **Both sides**: [[Transitions/Duck Under from Clinch|Duck Under from Clinch]]
 
 </section>
 

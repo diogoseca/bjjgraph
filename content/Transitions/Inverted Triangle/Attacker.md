@@ -197,7 +197,8 @@ description: "How to execute the Inverted Triangle in BJJ. Attacking perspective
       "thumbnailUrl": "https://i.ytimg.com/vi/Pjh_GRD7XDA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Pjh_GRD7XDA",
       "url": "https://www.youtube.com/watch?v=Pjh_GRD7XDA",
-      "duration": "PT129S"
+      "duration": "PT129S",
+      "uploadDate": "2015-08-14T17:48:21-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "How to execute the Inverted Triangle in BJJ. Attacking perspective
       "thumbnailUrl": "https://i.ytimg.com/vi/sGEBKhs8_yo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sGEBKhs8_yo",
       "url": "https://www.youtube.com/watch?v=sGEBKhs8_yo",
-      "duration": "PT227S"
+      "duration": "PT227S",
+      "uploadDate": "2020-11-24T15:35:18-08:00"
     }
   ]
 }
@@ -226,6 +228,8 @@ Strategically, the inverted triangle serves as a critical tool in the triangle a
 The biomechanics of the inverted triangle differ significantly from the standard variation. The choking pressure comes from the opposite angle, with your legs positioned to compress the carotid arteries from behind rather than in front. This requires adjusting your hip angle, leg positioning, and grip placement to accommodate the reversed geometry. The inverted triangle also opens up different transition options, including back takes and armbar variations that aren't available from the standard triangle position.
 
 **From Position**: [[Positions/Triangle Escape Position]] (Bottom)
+
+**Other side**: [[Transitions/Inverted Triangle/Defender|Inverted Triangle as the defender]] · **Both sides**: [[Transitions/Inverted Triangle|Inverted Triangle]]
 
 </section>
 

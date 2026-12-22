@@ -185,7 +185,8 @@ description: "How to execute Consolidate Mount in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/9BDCNSAnw7I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9BDCNSAnw7I",
       "url": "https://www.youtube.com/watch?v=9BDCNSAnw7I",
-      "duration": "PT102S"
+      "duration": "PT102S",
+      "uploadDate": "2010-03-05T13:09:49-08:00"
     }
   ]
 }
@@ -200,6 +201,8 @@ description: "How to execute Consolidate Mount in BJJ. Attacking perspective wit
 Consolidate Mount is the critical transition between achieving mount position and establishing dominant control. Too many practitioners rush to attack immediately after achieving mount, only to have their opponent escape during the chaotic moments of position change. This technique emphasizes the fundamental principle that position must be secured before submission hunting begins. The consolidation process involves controlling hip movement, eliminating frames, and advancing to higher mount variations. By patiently consolidating first, you create a stable attacking platform while simultaneously draining your opponent's defensive resources. This methodical approach transforms a fleeting positional achievement into a suffocating dominant position where submissions become inevitable rather than hopeful.
 
 **From Position**: [[Positions/Mount]] (Top)
+
+**Other side**: [[Transitions/Consolidate Mount/Defender|Consolidate Mount as the defender]] · **Both sides**: [[Transitions/Consolidate Mount|Consolidate Mount]]
 
 </section>
 

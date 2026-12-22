@@ -171,7 +171,8 @@ description: "Master De La Riva Guard Bottom in BJJ. Hook-based offensive guard 
       "thumbnailUrl": "https://i.ytimg.com/vi/ErsvmCAGxnA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ErsvmCAGxnA",
       "url": "https://www.youtube.com/watch?v=ErsvmCAGxnA",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2023-04-20T07:19:43-07:00"
     }
   ]
 }
@@ -193,6 +194,8 @@ This position excels at disrupting your opponent's base and posture, making it d
 De La Riva Guard Bottom has become fundamental to competitive BJJ, particularly in no-gi grappling where it transitions seamlessly into leg lock systems and back attacks. The position offers exceptional versatility, allowing practitioners to chain together sweeps, transitions to other guards (X-Guard, Single Leg X), and direct paths to dominant positions like the back or mount. Its modern applications have expanded the position's scope to include berimbolo entries, kiss of the dragon variations, and sophisticated leg entanglement systems that chain directly into ashi garami and heel hook attacks.
 
 The guard's strategic depth lies in the dilemma structure it creates. When the top player resists being pulled forward, the bottom player transitions underneath to X-Guard or Single Leg X. When they drive forward with pressure, berimbolo and kiss of the dragon entries become available. When they attempt to strip grips, basic sweeps catch them during the transition. This layered threat matrix is what separates intermediate DLR players from advanced ones - the ability to read reactions and flow between attack chains without resetting to neutral.
+
+**Other side**: [[Positions/De La Riva Guard/Top|De La Riva Guard from the top]] · **Both sides**: [[Positions/De La Riva Guard|De La Riva Guard]]
 
 </section>
 

@@ -185,7 +185,8 @@ description: "Rotate to Carni (attacker): Use the guard and shoulder connection 
       "thumbnailUrl": "https://i.ytimg.com/vi/WliTCjEDA-8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WliTCjEDA-8",
       "url": "https://www.youtube.com/watch?v=WliTCjEDA-8",
-      "duration": "PT106S"
+      "duration": "PT106S",
+      "uploadDate": "2022-10-11T08:46:44-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Rotate to Carni (attacker): Use the guard and shoulder connection 
       "thumbnailUrl": "https://i.ytimg.com/vi/nuT1Jk0KVoI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nuT1Jk0KVoI",
       "url": "https://www.youtube.com/watch?v=nuT1Jk0KVoI",
-      "duration": "PT246S"
+      "duration": "PT246S",
+      "uploadDate": "2019-11-09T06:30:02-08:00"
     }
   ]
 }
@@ -218,6 +220,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 Hip movement turns the supported knee and torso into the shoulder clamp while the neck frame blocks forward chest pressure. Carni is a rotational lock and a new submission entry: the triceps connection must prevent the arm withdrawing before any finishing angle is considered.
 
 **From Position**: [[Positions/Rubber Guard/New York]] (Bottom)
+
+**Other side**: [[Transitions/Rotate to Carni/Defender|Rotate to Carni as the defender]] · **Both sides**: [[Transitions/Rotate to Carni|Rotate to Carni]]
 
 </section>
 

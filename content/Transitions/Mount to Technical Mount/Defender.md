@@ -165,7 +165,8 @@ description: "Defend against the Mount to Technical Mount transition in BJJ. Lea
       "thumbnailUrl": "https://i.ytimg.com/vi/lhZV216v92M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lhZV216v92M?start=26",
       "url": "https://www.youtube.com/watch?v=lhZV216v92M",
-      "duration": "PT143S"
+      "duration": "PT143S",
+      "uploadDate": "2020-12-19T11:35:40-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend against the Mount to Technical Mount transition in BJJ. Lea
       "thumbnailUrl": "https://i.ytimg.com/vi/NHrpJdU8wCQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NHrpJdU8wCQ",
       "url": "https://www.youtube.com/watch?v=NHrpJdU8wCQ",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2018-09-09T16:26:33-07:00"
     }
   ]
 }
@@ -190,6 +192,8 @@ description: "Defend against the Mount to Technical Mount transition in BJJ. Lea
 Defending the Mount to Technical Mount transition requires recognizing the attacker's intention before the position is fully established. Once technical mount is consolidated, defensive options narrow dramatically due to the asymmetric control and immediate submission threats. The defender's primary strategy is prevention—using frames, hip movement, and timing to disrupt the transition during the brief window when the attacker shifts their weight and posts the leg. If prevention fails, the defender must immediately prioritize arm protection and initiate escape sequences before the attacker consolidates control and begins submission attacks. Understanding the mechanics of the transition from the attacker's perspective is essential for recognizing the setup cues and timing defensive responses effectively.
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
+
+**Other side**: [[Transitions/Mount to Technical Mount/Attacker|Mount to Technical Mount as the attacker]] · **Both sides**: [[Transitions/Mount to Technical Mount|Mount to Technical Mount]]
 
 </section>
 

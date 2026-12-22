@@ -186,7 +186,8 @@ description: "How to execute Tani Otoshi in BJJ. Attacking perspective with setu
       "thumbnailUrl": "https://i.ytimg.com/vi/AndVGmS5KR8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AndVGmS5KR8",
       "url": "https://www.youtube.com/watch?v=AndVGmS5KR8",
-      "duration": "PT78S"
+      "duration": "PT78S",
+      "uploadDate": "2020-10-05T06:14:40-07:00"
     },
     {
       "@type": "VideoObject",
@@ -196,7 +197,8 @@ description: "How to execute Tani Otoshi in BJJ. Attacking perspective with setu
       "thumbnailUrl": "https://i.ytimg.com/vi/MYF56XYb-nc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MYF56XYb-nc",
       "url": "https://www.youtube.com/watch?v=MYF56XYb-nc",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2017-11-10T20:17:48-08:00"
     }
   ]
 }
@@ -214,6 +216,8 @@ description: "How to execute Tani Otoshi in BJJ. Attacking perspective with setu
 Executing Tani Otoshi requires committing fully to a sacrifice motion that exchanges your standing base for a powerful mechanical lever. The attacker must create a lateral angle through footwork, establish strong upper body control, then explosively drop their hips while blocking the opponent's leg at or below the knee. The technique rewards precise timing over raw athleticism - the optimal window opens when the opponent steps forward, shifts weight, or is momentarily distracted by grip exchanges. Success depends on the attacker's ability to maintain pulling pressure through the entire arc of the throw and immediately convert the landing into dominant top position. The psychological element is significant: because you willingly sacrifice your base, opponents who are prepared for traditional forward throws or shot-based takedowns are often caught off guard by the lateral dropping motion.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Tani Otoshi/Defender|Tani Otoshi as the defender]] · **Both sides**: [[Transitions/Tani Otoshi|Tani Otoshi]]
 
 </section>
 

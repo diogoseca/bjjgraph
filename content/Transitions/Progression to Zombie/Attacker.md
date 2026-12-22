@@ -185,7 +185,8 @@ description: "Progression to Zombie (attacker): Maintain posture control while f
       "thumbnailUrl": "https://i.ytimg.com/vi/5fJM5bIk8Fw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5fJM5bIk8Fw",
       "url": "https://www.youtube.com/watch?v=5fJM5bIk8Fw",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2023-03-31T12:00:05-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Progression to Zombie (attacker): Maintain posture control while f
       "thumbnailUrl": "https://i.ytimg.com/vi/cY1xCIx-9-I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cY1xCIx-9-I",
       "url": "https://www.youtube.com/watch?v=cY1xCIx-9-I",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2017-01-05T22:14:39-08:00"
     }
   ]
 }
@@ -218,6 +220,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 Continue to the New York arm wrap only after the inside hand has been cleared, keeping the knee supported throughout the pummel. Guard retention takes priority over the next submission if the partner regains posture or the knee begins to slip out of position.
 
 **From Position**: [[Positions/Rubber Guard/Mission Control]] (Bottom)
+
+**Other side**: [[Transitions/Progression to Zombie/Defender|Progression to Zombie as the defender]] · **Both sides**: [[Transitions/Progression to Zombie|Progression to Zombie]]
 
 </section>
 

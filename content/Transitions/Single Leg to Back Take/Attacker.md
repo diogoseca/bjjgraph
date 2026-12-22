@@ -191,7 +191,8 @@ description: "How to execute Single Leg to Back Take in BJJ. Attacking perspecti
       "thumbnailUrl": "https://i.ytimg.com/vi/FsJlz-J_h9w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FsJlz-J_h9w",
       "url": "https://www.youtube.com/watch?v=FsJlz-J_h9w",
-      "duration": "PT46S"
+      "duration": "PT46S",
+      "uploadDate": "2023-03-29T10:26:48-07:00"
     }
   ]
 }
@@ -208,6 +209,8 @@ The Single Leg to Back Take from the attacker's perspective requires precise rea
 The attacker must understand that this is not a forced technique but an opportunistic one. You cannot make the opponent turn away; you must wait for them to choose that defense and then exploit it. The transition window is brief, typically lasting only one to two seconds as the opponent rotates. During that window, you must release the leg, insert your first hook, establish chest-to-back connection, and begin working toward seat belt control. Each of these actions flows into the next without pause. The entire sequence succeeds or fails based on whether you maintain unbroken physical connection to the opponent throughout the positional change.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Single Leg to Back Take/Defender|Single Leg to Back Take as the defender]] · **Both sides**: [[Transitions/Single Leg to Back Take|Single Leg to Back Take]]
 
 </section>
 

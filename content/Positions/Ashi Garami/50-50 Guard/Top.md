@@ -170,7 +170,8 @@ description: "Master 50-50 Guard Top position in BJJ. Complete guide covering le
       "thumbnailUrl": "https://i.ytimg.com/vi/mKbMqB6I9FI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mKbMqB6I9FI",
       "url": "https://www.youtube.com/watch?v=mKbMqB6I9FI",
-      "duration": "PT820S"
+      "duration": "PT820S",
+      "uploadDate": "2025-08-18T06:01:32-07:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ description: "Master 50-50 Guard Top position in BJJ. Complete guide covering le
 From this position, you have multiple high-percentage submission opportunities, primarily the heel hook, along with alternative attacks including kneebar, ankle lock, and calf slicer. The top position also enables strong transitions to back control or passing to side control when submissions are defended. The leg entanglement creates a complex tactical situation where inside position control, grip fighting, and submission chains determine success.
 
 The 50-50 Guard Top is particularly effective in no-gi competition where heel hooks are legal, and against opponents with limited leg lock experience. However, it carries significant risk as the position can quickly reverse, and both practitioners are vulnerable to leg attacks. Energy management is important as maintaining grip control and hip pressure over time requires sustained effort.
+
+**Other side**: [[Positions/Ashi Garami/50-50 Guard/Bottom|50-50 Guard from the bottom]] · **Both sides**: [[Positions/Ashi Garami/50-50 Guard|50-50 Guard]]
 
 </section>
 
@@ -263,8 +266,8 @@ The 50-50 Guard Top is particularly effective in no-gi competition where heel ho
 <p class="section-subtitle">What should you do from 50-50 Guard (Top)?</p>
 
 **If opponent's heel is exposed and you have strong two-handed control with inside position maintained:**
-- Execute **[[Submissions/Heel Hook/Attacker|Heel Hook]]** → [[Submissions/Inside Heel Hook]] (Probability: 50%)
-- Execute **[[Submissions/Outside Heel Hook/Attacker|Outside Heel Hook]]** → [[Submissions/Outside Heel Hook]] (Probability: 35%)
+- Execute **[[Submissions/Heel Hook|Heel Hook]]** → [[Submissions/Inside Heel Hook]] (Probability: 50%)
+- Execute **[[Submissions/Outside Heel Hook|Outside Heel Hook]]** → [[Submissions/Outside Heel Hook]] (Probability: 35%)
 
 
 **If opponent hides heel by tucking it close to their body or you lose heel control:**
@@ -274,9 +277,9 @@ The 50-50 Guard Top is particularly effective in no-gi competition where heel ho
 
 
 **If opponent attempts to sit up and equalize the position:**
-- Execute **[[Hip pressure reset/Attacker|Hip pressure reset]]** → [[Positions/Ashi Garami/50-50 Guard]] (Probability: 50%)
-- Execute **[[Submissions/Calf Slicer/Attacker|Calf Slicer]]** → [[Submissions/Calf Slicer]] (Probability: 30%)
-- Execute **[[Pass to side control/Attacker|Pass to side control]]** → [[Positions/Side Control]] (Probability: 35%)
+- Execute **Hip pressure reset** → [[Positions/Ashi Garami/50-50 Guard]] (Probability: 50%)
+- Execute **[[Submissions/Calf Slicer|Calf Slicer]]** → [[Submissions/Calf Slicer]] (Probability: 30%)
+- Execute **Pass to side control** → [[Positions/Side Control]] (Probability: 35%)
 
 
 

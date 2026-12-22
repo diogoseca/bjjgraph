@@ -152,6 +152,8 @@ As the defender maintaining the mounted triangle, your objective is to prevent t
 
 **Opponent's Starting Position**: [[Positions/Mount/Mounted Triangle]] (Bottom)
 
+**Other side**: [[Transitions/Bridge Defense from Mounted Triangle/Attacker|Bridge Defense from Mounted Triangle as the attacker]] · **Both sides**: [[Transitions/Bridge Defense from Mounted Triangle|Bridge Defense from Mounted Triangle]]
+
 </section>
 
 

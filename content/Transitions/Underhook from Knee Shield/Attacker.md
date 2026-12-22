@@ -191,7 +191,8 @@ description: "Master the attacking mechanics of the Underhook from Knee Shield. 
       "thumbnailUrl": "https://i.ytimg.com/vi/OSToEZOVdr0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OSToEZOVdr0",
       "url": "https://www.youtube.com/watch?v=OSToEZOVdr0",
-      "duration": "PT132S"
+      "duration": "PT132S",
+      "uploadDate": "2021-02-11T01:58:11-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the attacking mechanics of the Underhook from Knee Shield. 
 As the attacker executing the Underhook from Knee Shield, your objective is to convert the defensive security of the knee shield into offensive momentum by establishing a deep underhook and elevating to the Dogfight position. This transition requires reading the opponent's weight distribution and grip commitments to identify the optimal window for removing your knee shield frame and swimming your near-side arm under their armpit. The entire movement must flow as a single coordinated action—removing the shield, swimming the underhook, and driving to your knees happen as one beat, not three. Hesitation at any point allows the top player to drive a crossface or whizzer that collapses the attempt and flattens you into a worse position than where you started.
 
 **From Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Underhook from Knee Shield/Defender|Underhook from Knee Shield as the defender]] · **Both sides**: [[Transitions/Underhook from Knee Shield|Underhook from Knee Shield]]
 
 </section>
 

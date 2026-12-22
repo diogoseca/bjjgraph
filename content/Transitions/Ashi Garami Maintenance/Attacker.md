@@ -191,7 +191,8 @@ description: "Master attacking Ashi Garami maintenance with systematic connectio
       "thumbnailUrl": "https://i.ytimg.com/vi/TfphXCUTdIk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TfphXCUTdIk?start=31",
       "url": "https://www.youtube.com/watch?v=TfphXCUTdIk",
-      "duration": "PT426S"
+      "duration": "PT426S",
+      "uploadDate": "2020-11-15T05:54:14-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master attacking Ashi Garami maintenance with systematic connectio
 Maintaining Ashi Garami from the attacking perspective requires constant vigilance over multiple connection points while simultaneously managing offensive advancement opportunities. The attacker must treat maintenance not as a passive holding pattern but as an active system of micro-adjustments that follow the defender's movement, re-establish cleared hooks, and transition between grip configurations. Success demands understanding which connection points are most threatened at any moment and prioritizing their preservation over secondary concerns. The most effective maintainers create a suffocating sensation for the defender through patient, relentless reconnection that exhausts defensive energy reserves and opens windows for hierarchical advancement toward finishing positions.
 
 **From Position**: [[Positions/Ashi Garami]] (Bottom)
+
+**Other side**: [[Transitions/Ashi Garami Maintenance/Defender|Ashi Garami Maintenance as the defender]] · **Both sides**: [[Transitions/Ashi Garami Maintenance|Ashi Garami Maintenance]]
 
 </section>
 

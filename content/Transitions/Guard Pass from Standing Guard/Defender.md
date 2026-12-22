@@ -157,7 +157,8 @@ description: "Complete defensive guide for preventing the standing guard pass in
       "thumbnailUrl": "https://i.ytimg.com/vi/GzzXGzrPE2Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GzzXGzrPE2Q",
       "url": "https://www.youtube.com/watch?v=GzzXGzrPE2Q",
-      "duration": "PT306S"
+      "duration": "PT306S",
+      "uploadDate": "2010-04-28T01:12:57-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Complete defensive guide for preventing the standing guard pass in
 Defending against the standing guard pass requires early recognition of the passer's intentions and systematic guard retention that prevents them from establishing the bilateral leg control necessary to complete the pass. The defender operates from an open guard position facing a standing opponent who has broken their closed guard or achieved standing posture from the outset. The primary defensive strategy involves maintaining active connections to the passer's body through grips, hooks, and frames that prevent bilateral leg control and restrict their lateral movement. Successful defense creates opportunities to sweep, submit, or at minimum retain guard position and force the passer to expend energy resetting. The defender must prioritize grip fighting, hip mobility, and the creation of defensive angles that make the passer's chosen direction increasingly difficult to complete while threatening offensive consequences for overcommitment.
 
 **Opponent's Starting Position**: [[Positions/Standing Guard]] (Top)
+
+**Other side**: [[Transitions/Guard Pass from Standing Guard/Attacker|Guard Pass from Standing Guard as the attacker]] · **Both sides**: [[Transitions/Guard Pass from Standing Guard|Guard Pass from Standing Guard]]
 
 </section>
 

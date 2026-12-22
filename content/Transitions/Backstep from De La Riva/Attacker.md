@@ -191,7 +191,8 @@ description: "Complete guide to executing the backstep from De La Riva Guard. Ma
       "thumbnailUrl": "https://i.ytimg.com/vi/0-QhNJY5UQ0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0-QhNJY5UQ0",
       "url": "https://www.youtube.com/watch?v=0-QhNJY5UQ0",
-      "duration": "PT36S"
+      "duration": "PT36S",
+      "uploadDate": "2017-04-07T21:47:30-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Complete guide to executing the backstep from De La Riva Guard. Ma
       "thumbnailUrl": "https://i.ytimg.com/vi/ezbP_xmIs6U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ezbP_xmIs6U?start=33",
       "url": "https://www.youtube.com/watch?v=ezbP_xmIs6U",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2016-08-26T07:30:34-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Complete guide to executing the backstep from De La Riva Guard. Ma
 The attacker in the backstep from De La Riva is the top player attempting to pass the DLR guard through rotational displacement. Your primary objective is to step your hooked leg backward in a committed arc, rotate your hips to disengage the DLR hook, and immediately establish a dominant passing position before the guard player can re-establish control. The technique requires precise sequencing: grip establishment, ankle grip disruption, explosive backstep, and immediate consolidation. Unlike linear passes that fight through the guard's control axis, the backstep circumvents it entirely by changing the angle of engagement. Success depends on full commitment to the rotation, proper grip management during the step, and immediate forward pressure once the hook clears. Half-measures result in the worst possible scenario: rotational exposure without hook clearance, leaving you vulnerable to back takes.
 
 **From Position**: [[Positions/De La Riva Guard]] (Top)
+
+**Other side**: [[Transitions/Backstep from De La Riva/Defender|Backstep from De La Riva as the defender]] · **Both sides**: [[Transitions/Backstep from De La Riva|Backstep from De La Riva]]
 
 </section>
 

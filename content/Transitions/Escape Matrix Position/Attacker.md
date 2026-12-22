@@ -192,6 +192,8 @@ From the attacker perspective, escaping the Matrix position is fundamentally abo
 
 **From Position**: [[Positions/Matrix]] (Bottom)
 
+**Other side**: [[Transitions/Escape Matrix Position/Defender|Escape Matrix Position as the defender]] · **Both sides**: [[Transitions/Escape Matrix Position|Escape Matrix Position]]
+
 </section>
 
 

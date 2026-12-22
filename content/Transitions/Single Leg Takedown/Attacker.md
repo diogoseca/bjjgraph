@@ -185,7 +185,8 @@ description: "How to execute Single Leg Takedown in BJJ. Attacking perspective w
       "thumbnailUrl": "https://i.ytimg.com/vi/WDtgYMYppHE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WDtgYMYppHE",
       "url": "https://www.youtube.com/watch?v=WDtgYMYppHE",
-      "duration": "PT68S"
+      "duration": "PT68S",
+      "uploadDate": "2021-12-28T21:06:49-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Single Leg Takedown in BJJ. Attacking perspective w
       "thumbnailUrl": "https://i.ytimg.com/vi/YBG9LkoAMoo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YBG9LkoAMoo",
       "url": "https://www.youtube.com/watch?v=YBG9LkoAMoo",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2016-10-07T22:18:01-07:00"
     }
   ]
 }
@@ -210,6 +212,8 @@ description: "How to execute Single Leg Takedown in BJJ. Attacking perspective w
 The Single Leg Takedown is one of the most fundamental and high-percentage takedowns in Brazilian Jiu-Jitsu and grappling arts, borrowed from wrestling. This technique involves attacking one of the opponent's legs while maintaining control of their upper body, creating an imbalance that forces them to the mat. The single leg is particularly effective in no-gi competition and MMA contexts, where traditional judo-style throws may be more difficult to execute. Unlike double leg takedowns that require deeper penetration and expose the practitioner to guillotine chokes, the single leg offers a more upright finishing position with multiple mechanical advantages. The technique's versatility lies in its numerous finishing variations - from the classic run-the-pipe to trips, dumps, and elevation finishes - allowing practitioners to adapt based on opponent reactions and defensive responses. Mastery of the single leg takedown provides a reliable method for taking the fight to the ground while maintaining dominant positioning, making it an essential skill for competitors at all levels who seek to control where and how the match is contested.
 
 **From Position**: [[Positions/Clinch]] (Top)
+
+**Other side**: [[Transitions/Single Leg Takedown/Defender|Single Leg Takedown as the defender]] · **Both sides**: [[Transitions/Single Leg Takedown|Single Leg Takedown]]
 
 </section>
 

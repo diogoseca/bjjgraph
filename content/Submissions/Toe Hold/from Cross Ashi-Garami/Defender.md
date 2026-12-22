@@ -157,7 +157,8 @@ description: "Defend the toe hold from cross ashi-garami with early recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/3a9k8-ZcYrk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3a9k8-ZcYrk",
       "url": "https://www.youtube.com/watch?v=3a9k8-ZcYrk",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2023-11-02T17:00:29-07:00"
     }
   ]
 }
@@ -173,6 +174,8 @@ Defending the toe hold from cross ashi-garami demands early recognition and imme
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Top)
 
+
+**Other side**: [[Submissions/Toe Hold/from Cross Ashi-Garami/Attacker|Toe Hold from Cross Ashi-Garami as the attacker]] · **Both sides**: [[Submissions/Toe Hold/from Cross Ashi-Garami|Toe Hold from Cross Ashi-Garami]]
 
 </section>
 

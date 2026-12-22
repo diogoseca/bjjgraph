@@ -197,7 +197,8 @@ description: "Learn to execute the Knee on Belly to Mount transition. Step-by-st
       "thumbnailUrl": "https://i.ytimg.com/vi/HNo-y8SJlgY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HNo-y8SJlgY",
       "url": "https://www.youtube.com/watch?v=HNo-y8SJlgY",
-      "duration": "PT132S"
+      "duration": "PT132S",
+      "uploadDate": "2013-03-23T13:08:52-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Learn to execute the Knee on Belly to Mount transition. Step-by-st
 The KOB to Mount transition from the attacker's perspective requires coordinating weight transfer, grip management, and timing to convert temporary Knee on Belly pressure into the most dominant ground position in BJJ. The key challenge is maintaining control continuity during the positional shift—any gap in pressure creates a defensive window that alert opponents will exploit. Successful execution depends on reading the bottom player's reactions and choosing the precise moment when their defensive options are most limited. The transition rewards practitioners who understand that mount entry from KOB is as much about creating the right conditions through sustained pressure and submission threats as it is about executing the right mechanics during the step-over itself.
 
 **From Position**: [[Positions/Knee on Belly]] (Top)
+
+**Other side**: [[Transitions/KOB to Mount/Defender|KOB to Mount as the defender]] · **Both sides**: [[Transitions/KOB to Mount|KOB to Mount]]
 
 </section>
 

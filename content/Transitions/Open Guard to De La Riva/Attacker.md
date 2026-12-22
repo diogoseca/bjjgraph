@@ -197,7 +197,8 @@ description: "Learn the Open Guard to De La Riva transition as the bottom player
       "thumbnailUrl": "https://i.ytimg.com/vi/Ct5yCkAxuis/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ct5yCkAxuis",
       "url": "https://www.youtube.com/watch?v=Ct5yCkAxuis",
-      "duration": "PT408S"
+      "duration": "PT408S",
+      "uploadDate": "2021-03-01T07:59:43-08:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Learn the Open Guard to De La Riva transition as the bottom player
 As the bottom player transitioning from open guard to De La Riva, your objective is to thread the DLR hook around your opponent's lead leg while establishing complementary grips that create a complete control system. The transition requires reading your opponent's weight distribution and timing the hook entry when their lead leg bears weight, making extraction difficult. Success depends on coordinating the ankle grip, hook threading, and cross grip establishment into one fluid sequence that upgrades your guard before the top player can react with backstep or pressure counters. The speed and precision of this entry directly determines how much time you have to attack before they begin dismantling your guard structure.
 
 **From Position**: [[Positions/Open Guard]] (Bottom)
+
+**Other side**: [[Transitions/Open Guard to De La Riva/Defender|Open Guard to De La Riva as the defender]] · **Both sides**: [[Transitions/Open Guard to De La Riva|Open Guard to De La Riva]]
 
 </section>
 

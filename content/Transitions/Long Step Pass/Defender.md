@@ -165,7 +165,8 @@ description: "How to defend against Long Step Pass in BJJ. Recognition cues, def
       "thumbnailUrl": "https://i.ytimg.com/vi/6td9ZiochpY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6td9ZiochpY?start=20",
       "url": "https://www.youtube.com/watch?v=6td9ZiochpY",
-      "duration": "PT80S"
+      "duration": "PT80S",
+      "uploadDate": "2022-04-20T04:23:30-07:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ Defending the Long Step Pass requires understanding the passer's intent and reco
 The defensive hierarchy against the Long Step Pass follows three stages: prevention (stopping the pass before it begins through grip fighting and distance management), disruption (interrupting the pass mid-execution by inserting frames, hooks, or creating angles), and recovery (re-establishing guard after the pass has partially succeeded). The most effective defenders operate primarily in the prevention stage, using proactive grip fighting and leg positioning to deny the passer the conditions needed to initiate the long step. At the purple and brown belt level, the ability to read the passer's weight shifts and grip changes provides critical early warning that a long step is coming, giving you time to deploy the appropriate counter before the passer builds momentum.
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Top)
+
+**Other side**: [[Transitions/Long Step Pass/Attacker|Long Step Pass as the attacker]] · **Both sides**: [[Transitions/Long Step Pass|Long Step Pass]]
 
 </section>
 

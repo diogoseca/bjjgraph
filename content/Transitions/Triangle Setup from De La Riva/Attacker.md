@@ -191,7 +191,8 @@ description: "Learn to execute the Triangle Setup from De La Riva Guard. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/UOFZwIbz9zM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UOFZwIbz9zM",
       "url": "https://www.youtube.com/watch?v=UOFZwIbz9zM",
-      "duration": "PT25S"
+      "duration": "PT25S",
+      "uploadDate": "2019-11-20T03:07:24-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Learn to execute the Triangle Setup from De La Riva Guard. Step-by
 The Triangle Setup from De La Riva requires precise coordination between your DLR hook, sleeve grip, and hip movement to transition from guard control into a locked triangle. As the attacker, you must create the conditions for arm isolation by manipulating the opponent's posture through your DLR framework, then execute a rapid leg transition to close the triangle before they can withdraw. The key challenge is managing the moment when you release the DLR hook to shoot your legs, as this brief vulnerability window must be minimized through proper timing and grip retention on the trapped arm. Success depends on recognizing the correct trigger moment when the opponent's posture breaks forward and committing fully to the leg transition without hesitation.
 
 **From Position**: [[Positions/De La Riva Guard]] (Bottom)
+
+**Other side**: [[Transitions/Triangle Setup from De La Riva/Defender|Triangle Setup from De La Riva as the defender]] · **Both sides**: [[Transitions/Triangle Setup from De La Riva|Triangle Setup from De La Riva]]
 
 </section>
 

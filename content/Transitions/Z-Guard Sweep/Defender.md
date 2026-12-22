@@ -152,6 +152,8 @@ The Z-Guard Sweep Defender operates from the top position against an opponent wh
 
 **Opponent's Starting Position**: [[Positions/Z-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Z-Guard Sweep/Attacker|Z-Guard Sweep as the attacker]] · **Both sides**: [[Transitions/Z-Guard Sweep|Z-Guard Sweep]]
+
 </section>
 
 

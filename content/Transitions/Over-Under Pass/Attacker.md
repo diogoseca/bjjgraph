@@ -191,7 +191,8 @@ description: "How to execute the Over-Under Pass in BJJ. Attacking perspective w
       "thumbnailUrl": "https://i.ytimg.com/vi/MvsgiCFdQPA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MvsgiCFdQPA",
       "url": "https://www.youtube.com/watch?v=MvsgiCFdQPA",
-      "duration": "PT115S"
+      "duration": "PT115S",
+      "uploadDate": "2023-09-07T09:39:21-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute the Over-Under Pass in BJJ. Attacking perspective w
 The Over-Under Pass is a fundamental pressure-based guard passing technique that combines superior positioning with powerful control mechanics to bypass the opponent's guard. This technique is characterized by controlling one leg over the opponent's body while threading the other arm under their opposite leg, creating a stacking effect that neutralizes their defensive capabilities. The Over-Under Pass is particularly effective against half guard, butterfly guard, and open guard variations, making it a cornerstone technique in modern Brazilian Jiu-Jitsu. What makes this pass especially valuable is its combination of pressure control and positional dominance - by stacking the opponent's weight onto their shoulders, you eliminate their hip mobility and ability to re-guard while methodically advancing to side control. The technique requires excellent weight distribution, patience under pressure, and the ability to maintain chest-to-chest connection throughout the passing sequence. Unlike speed-based passes that rely on quick movements, the Over-Under Pass exemplifies the principle of using superior position and leverage to overcome an opponent's defensive structure through systematic pressure application.
 
 **From Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Over-Under Pass/Defender|Over-Under Pass as the defender]] · **Both sides**: [[Transitions/Over-Under Pass|Over-Under Pass]]
 
 </section>
 

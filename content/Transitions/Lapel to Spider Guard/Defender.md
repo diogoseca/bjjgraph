@@ -164,6 +164,8 @@ Successful defense demands recognizing that aggressive forward pressure during t
 
 **Opponent's Starting Position**: [[Positions/Lapel Guard]] (Bottom)
 
+**Other side**: [[Transitions/Lapel to Spider Guard/Attacker|Lapel to Spider Guard as the attacker]] · **Both sides**: [[Transitions/Lapel to Spider Guard|Lapel to Spider Guard]]
+
 </section>
 
 

@@ -168,6 +168,8 @@ As the defender, you are in an already precarious mounted triangle position and 
 
 **Opponent's Starting Position**: [[Positions/Mount/Mounted Triangle]] (Top)
 
+**Other side**: [[Transitions/Mounted Triangle to S Mount/Attacker|Mounted Triangle to S Mount as the attacker]] · **Both sides**: [[Transitions/Mounted Triangle to S Mount|Mounted Triangle to S Mount]]
+
 </section>
 
 

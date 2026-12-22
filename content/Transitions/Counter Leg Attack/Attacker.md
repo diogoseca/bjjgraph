@@ -185,7 +185,8 @@ description: "How to execute Counter Leg Attack in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/2guA4f7IYhQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2guA4f7IYhQ?start=27",
       "url": "https://www.youtube.com/watch?v=2guA4f7IYhQ",
-      "duration": "PT263S"
+      "duration": "PT263S",
+      "uploadDate": "2022-02-03T08:58:08-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Counter Leg Attack in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/7Uc1sEPs5hw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7Uc1sEPs5hw",
       "url": "https://www.youtube.com/watch?v=7Uc1sEPs5hw",
-      "duration": "PT84S"
+      "duration": "PT84S",
+      "uploadDate": "2023-03-21T08:24:17-07:00"
     }
   ]
 }
@@ -214,6 +216,8 @@ The technique requires precise timing and understanding of when the opponent's f
 Strategically, the Counter Leg Attack should be viewed as a last-resort option when standard escapes have failed or when you possess superior leg lock finishing ability compared to your opponent. The transition to 50-50 Guard equalizes the position, while successful entry to your own Ashi Garami can actually reverse the positional hierarchy. Understanding the timing windows, proper leg threading mechanics, and heel protection throughout the counter-attack sequence is essential for success.
 
 **From Position**: [[Positions/Inside Sankaku]] (Bottom)
+
+**Other side**: [[Transitions/Counter Leg Attack/Defender|Counter Leg Attack as the defender]] · **Both sides**: [[Transitions/Counter Leg Attack|Counter Leg Attack]]
 
 </section>
 

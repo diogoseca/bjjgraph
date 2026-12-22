@@ -170,7 +170,8 @@ description: "Control twister side control from top position with systematic sub
       "thumbnailUrl": "https://i.ytimg.com/vi/3RtGUiiDD1k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3RtGUiiDD1k",
       "url": "https://www.youtube.com/watch?v=3RtGUiiDD1k",
-      "duration": "PT301S"
+      "duration": "PT301S",
+      "uploadDate": "2008-08-10T15:03:54-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Control twister side control from top position with systematic sub
       "thumbnailUrl": "https://i.ytimg.com/vi/W5ihpY3_rL0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/W5ihpY3_rL0",
       "url": "https://www.youtube.com/watch?v=W5ihpY3_rL0",
-      "duration": "PT374S"
+      "duration": "PT374S",
+      "uploadDate": "2012-03-21T14:39:42-07:00"
     }
   ]
 }
@@ -203,6 +205,8 @@ The position's energy efficiency comes not from sustained pressure like traditio
 From a strategic perspective, Twister Side Control functions as a high-risk, high-reward position. The emphasis on offensive submission attempts necessarily reduces positional stability compared to traditional side control. Top players must accept that aggressive submission pursuit may create escape opportunities, making calculated risk assessment critical. Understanding when to consolidate position versus when to aggressively pursue submissions distinguishes competent practitioners from elite ones. This decision-making becomes particularly important in competition contexts where points and positioning may matter as much as submissions.
 
 The learning progression for Twister Side Control top is significant, with beginners often struggling to maintain the position while simultaneously pursuing submissions. The coordination required to manage leg hooks, shoulder pressure, and submission mechanics challenges practitioners accustomed to more static control positions. Intermediate practitioners develop better positional maintenance and can threaten submissions with moderate success, though finish rates remain lower than elite practitioners. Advanced players integrate Twister Side Control seamlessly into their overall top game, using it as both a finishing platform and a transitional tool to other dominant positions when submission attempts are defended.
+
+**Other side**: [[Positions/Twister Control/Twister Side Control/Bottom|Twister Side Control from the bottom]] · **Both sides**: [[Positions/Twister Control/Twister Side Control|Twister Side Control]]
 
 </section>
 
@@ -284,12 +288,12 @@ The learning progression for Twister Side Control top is significant, with begin
 <p class="section-subtitle">What should you do from Twister Side Control (Top)?</p>
 
 **If bottom player's spine is fully rotated and shoulder is driven to mat with secure leg entanglement:**
-- Execute **[[Twister Finish/Attacker|Twister Finish]]** → [[game-over]] (Probability: 65%)
-- Execute **[[Submissions/Calf Slicer/Attacker|Calf Slicer]]** → [[game-over]] (Probability: 45%)
+- Execute **Twister Finish** → [[game-over]] (Probability: 65%)
+- Execute **[[Submissions/Calf Slicer|Calf Slicer]]** → [[game-over]] (Probability: 45%)
 
 
 **If bottom player attempts to turn into top player to create frames or relieve pressure:**
-- Execute **[[Submissions/Darce Choke/Attacker|Darce Choke]]** → [[game-over]] (Probability: 70%)
+- Execute **[[Submissions/Darce Choke|Darce Choke]]** → [[game-over]] (Probability: 70%)
 - Execute **[[Transitions/Anaconda Choke/Attacker|Anaconda Choke]]** → [[game-over]] (Probability: 65%)
 
 
@@ -304,8 +308,8 @@ The learning progression for Twister Side Control top is significant, with begin
 
 
 **If bottom player extends near arm to frame or post during escape attempt:**
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[game-over]] (Probability: 68%)
-- Execute **[[Submissions/Arm Triangle/Attacker|Arm Triangle]]** → [[game-over]] (Probability: 55%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[game-over]] (Probability: 68%)
+- Execute **[[Submissions/Arm Triangle|Arm Triangle]]** → [[game-over]] (Probability: 55%)
 
 
 

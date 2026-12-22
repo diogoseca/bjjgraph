@@ -191,7 +191,8 @@ description: "Master hook insertion from seat belt back control. Learn systemati
       "thumbnailUrl": "https://i.ytimg.com/vi/twk68LOuCWY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/twk68LOuCWY?start=22",
       "url": "https://www.youtube.com/watch?v=twk68LOuCWY",
-      "duration": "PT142S"
+      "duration": "PT142S",
+      "uploadDate": "2020-02-27T23:42:48-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master hook insertion from seat belt back control. Learn systemati
 As the attacker executing Seat Belt to Full Back Control, your objective is converting the upper body dominance of the seat belt grip into complete positional control by inserting both leg hooks inside the defender's thighs. The seat belt provides the structural foundation—maintaining chest-to-back pressure and preventing the defender from turning to face you—while hook insertion adds the critical hip control layer that transforms a grip-dependent position into a mechanically dominant one. The key challenge is threading each hook without creating enough space for the defender to exploit the momentary adjustment. This requires understanding the timing relationship between seat belt pressure maintenance and leg positioning, recognizing when the defender's defensive attention is occupied elsewhere, and executing hook insertion with precision rather than force.
 
 **From Position**: [[Positions/Back Control/Seat Belt Control Back]] (Top)
+
+**Other side**: [[Transitions/Seat Belt to Full Back Control/Defender|Seat Belt to Full Back Control as the defender]] · **Both sides**: [[Transitions/Seat Belt to Full Back Control|Seat Belt to Full Back Control]]
 
 </section>
 

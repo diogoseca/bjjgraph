@@ -164,6 +164,8 @@ Defensive success depends on reading the transition early through hip rotation c
 
 **Opponent's Starting Position**: [[Positions/Mount/Mounted Crucifix]] (Top)
 
+**Other side**: [[Transitions/Mounted Crucifix to S Mount/Attacker|Mounted Crucifix to S Mount as the attacker]] · **Both sides**: [[Transitions/Mounted Crucifix to S Mount|Mounted Crucifix to S Mount]]
+
 </section>
 
 

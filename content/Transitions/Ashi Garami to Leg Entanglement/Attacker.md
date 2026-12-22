@@ -191,7 +191,8 @@ description: "Execute the transition to leg entanglement from Ashi Garami top po
       "thumbnailUrl": "https://i.ytimg.com/vi/zXeMxV_3a50/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zXeMxV_3a50?start=27",
       "url": "https://www.youtube.com/watch?v=zXeMxV_3a50",
-      "duration": "PT85S"
+      "duration": "PT85S",
+      "uploadDate": "2023-05-18T21:05:32-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Execute the transition to leg entanglement from Ashi Garami top po
 As the attacker executing this transition, you are the top player caught in your opponent's Ashi Garami who decides to enter the leg exchange rather than escape. Your goal is to thread your free leg into an entanglement configuration around the opponent's lower body, establishing reciprocal control that neutralizes their positional advantage. This requires reading the opponent's connection points, identifying which of their legs is vulnerable to counter-entanglement, and timing your entry during their advancement attempts when their free leg management lapses. Success transforms a defensive crisis into a competitive bilateral exchange where your base and upper body freedom become offensive weapons.
 
 **From Position**: [[Positions/Ashi Garami]] (Top)
+
+**Other side**: [[Transitions/Ashi Garami to Leg Entanglement/Defender|Ashi Garami to Leg Entanglement as the defender]] · **Both sides**: [[Transitions/Ashi Garami to Leg Entanglement|Ashi Garami to Leg Entanglement]]
 
 </section>
 

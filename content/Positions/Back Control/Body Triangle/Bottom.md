@@ -170,7 +170,8 @@ description: "Defend and escape body triangle position in BJJ. Strategic guide c
       "thumbnailUrl": "https://i.ytimg.com/vi/hgaULMND3ag/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hgaULMND3ag",
       "url": "https://www.youtube.com/watch?v=hgaULMND3ag",
-      "duration": "PT129S"
+      "duration": "PT129S",
+      "uploadDate": "2021-03-28T05:30:10-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Defend and escape body triangle position in BJJ. Strategic guide c
       "thumbnailUrl": "https://i.ytimg.com/vi/XXnVvrZXGOs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XXnVvrZXGOs",
       "url": "https://www.youtube.com/watch?v=XXnVvrZXGOs",
-      "duration": "PT173S"
+      "duration": "PT173S",
+      "uploadDate": "2019-08-13T12:00:07-07:00"
     }
   ]
 }
@@ -197,6 +199,8 @@ From the bottom perspective in Body Triangle Position, you are the defender who 
 The primary challenge of this position is the breathing restriction created by the triangle squeezing your ribcage and diaphragm. This creates genuine physiological stress that compounds over time, forcing you to work urgently while potentially causing panic. Your opponent's legs create a locked structure that prevents hip rotation and limits your ability to turn into them or create escape angles. Meanwhile, their upper body is free to attack your neck and arms without concern for maintaining leg positioning, creating a multi-layered defensive challenge.
 
 Successful defense from body triangle bottom requires calm breathing management, systematic clearing of the triangle lock, and protection of your neck throughout the escape process. You must work methodically despite the discomfort, using specific techniques to create space, attack the locked leg configuration, and eventually turn into your opponent or extract yourself from back control entirely. Elite defenders view this position as a temporary problem to be solved through technical precision rather than explosive scrambling. Understanding the mechanics of how the triangle creates pressure allows you to find weaknesses in the lock and systematically dismantle your opponent's control before advancing to neck attacks.
+
+**Other side**: [[Positions/Back Control/Body Triangle/Top|Body Triangle from the top]] · **Both sides**: [[Positions/Back Control/Body Triangle|Body Triangle]]
 
 </section>
 
@@ -280,13 +284,13 @@ Successful defense from body triangle bottom requires calm breathing management,
 <p class="section-subtitle">What should you do from Body Triangle (Bottom)?</p>
 
 **If opponent has tight triangle with maximum pressure and aggressive neck attacks:**
-- Execute **[[Protect neck with chin down and hands/Attacker|Protect neck with chin down and hands]]** → [[Positions/Back Control/Body Triangle]] (Probability: 80%)
-- Execute **[[Focus on breathing management/Attacker|Focus on breathing management]]** → [[Positions/Back Control/Body Triangle]] (Probability: 75%)
+- Execute **Protect neck with chin down and hands** → [[Positions/Back Control/Body Triangle]] (Probability: 80%)
+- Execute **Focus on breathing management** → [[Positions/Back Control/Body Triangle]] (Probability: 75%)
 
 
 **If you create space between your body and opponent's legs:**
-- Execute **[[Attack the figure-four lock/Attacker|Attack the figure-four lock]]** → [[Positions/Turtle]] (Probability: 45%)
-- Execute **[[Work to turn into opponent/Attacker|Work to turn into opponent]]** → [[Positions/Half Guard]] (Probability: 40%)
+- Execute **Attack the figure-four lock** → [[Positions/Turtle]] (Probability: 45%)
+- Execute **Work to turn into opponent** → [[Positions/Half Guard]] (Probability: 40%)
 
 
 **If opponent's triangle lock is loosening or not optimally positioned:**

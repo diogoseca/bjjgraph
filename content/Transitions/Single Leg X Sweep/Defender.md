@@ -165,7 +165,8 @@ description: "How to defend against Single Leg X Sweep in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/gwEmeb9RSk4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gwEmeb9RSk4",
       "url": "https://www.youtube.com/watch?v=gwEmeb9RSk4",
-      "duration": "PT227S"
+      "duration": "PT227S",
+      "uploadDate": "2023-03-03T04:00:25-08:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ Defending the Single Leg X Sweep requires understanding the biomechanical princi
 The defender's strategic framework centers on base management, hook neutralization, and counterattack timing. Unlike defending against traditional sweeps where you can simply post a hand or widen your base, defending the Single Leg X Sweep demands systematic removal of the hooks that create the lever system. The bottom hook behind your knee is the primary threat, as it provides the elevation that makes all sweep variations possible. Addressing this hook first while maintaining upper body posture gives you the strongest defensive foundation. Experienced defenders also recognize that every defensive action creates offensive opportunity, as the sweeper must commit their body to the sweep motion, potentially exposing themselves to passing sequences or counter leg attacks.
 
 **Opponent's Starting Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Bottom)
+
+**Other side**: [[Transitions/Single Leg X Sweep/Attacker|Single Leg X Sweep as the attacker]] · **Both sides**: [[Transitions/Single Leg X Sweep|Single Leg X Sweep]]
 
 </section>
 

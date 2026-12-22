@@ -191,7 +191,8 @@ description: "Master the attacking mechanics of the Overhook Guard Sweep. Learn 
       "thumbnailUrl": "https://i.ytimg.com/vi/SONTST7yTT8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SONTST7yTT8",
       "url": "https://www.youtube.com/watch?v=SONTST7yTT8",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2021-07-05T09:57:24-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the attacking mechanics of the Overhook Guard Sweep. Learn 
 The Overhook Guard Sweep is executed from closed guard bottom by leveraging a deep overhook to eliminate the opponent's ability to post on one side while simultaneously controlling their opposite arm. The attacker creates an angle with their hips toward the overhook side, then uses coordinated leg drive and pulling mechanics to roll the opponent over the trapped arm, following through directly to mount. The sweep's effectiveness comes from systematic removal of all posting options before initiating the sweep motion, making it reliable against larger and stronger opponents when properly set up. The technique rewards patience and methodical execution over explosive force, with each preparatory step dramatically increasing the probability of a clean sweep to mount.
 
 **From Position**: [[Positions/Overhook Guard]] (Bottom)
+
+**Other side**: [[Transitions/Overhook Guard Sweep/Defender|Overhook Guard Sweep as the defender]] · **Both sides**: [[Transitions/Overhook Guard Sweep|Overhook Guard Sweep]]
 
 </section>
 

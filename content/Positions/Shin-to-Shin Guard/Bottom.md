@@ -170,7 +170,8 @@ description: "Master Shin-to-Shin Guard from bottom perspective. Learn shin conn
       "thumbnailUrl": "https://i.ytimg.com/vi/sUJIGs8Othc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sUJIGs8Othc",
       "url": "https://www.youtube.com/watch?v=sUJIGs8Othc",
-      "duration": "PT75S"
+      "duration": "PT75S",
+      "uploadDate": "2023-01-14T07:25:03-08:00"
     }
   ]
 }
@@ -183,6 +184,8 @@ description: "Master Shin-to-Shin Guard from bottom perspective. Learn shin conn
 <section id="overview" class="content-section">
 
 Shin-to-Shin Guard from the bottom perspective represents one of the most versatile and dynamic positions in modern Brazilian Jiu-Jitsu guard systems. The position is built around a fundamental biomechanical principle: creating a perpendicular connection between your shin and the opponent's shin generates leverage that can control their base, manipulate their balance, and create pathways to dominant positions. From the bottom, the practitioner sits or reclines with one shin placed across the opponent's same-side shin at approximately the lower third of their tibia, while simultaneously managing upper body positioning through grips and frames. This dual-layer control system—leg connection plus upper body management—creates a sophisticated defensive barrier that prevents aggressive passing while setting up offensive opportunities. The beauty of shin-to-shin lies in its scalability and integration with modern guard systems. Beginners can use it as a simple distance management tool, maintaining space and preventing the opponent from establishing dominant passing positions. Intermediate practitioners begin to recognize the sweeping opportunities created by the shin connection, using off-balancing mechanics to generate attacks. Advanced players integrate shin-to-shin into comprehensive guard retention systems, flowing seamlessly between shin-to-shin, single leg X, full X-guard, and leg entanglement positions based on opponent reactions. The position's effectiveness in competition stems from its ability to create genuine dilemmas: opponents who attempt to aggressively clear the shin connection expose themselves to single leg X and leg lock entries, while those who maintain distance and try to work around the position allow the guard player to dictate engagement range and set up technical sweeps. Understanding the position requires mastering several interconnected elements: the biomechanics of the shin connection itself, the timing and angle adjustments needed to maintain connection against clearing attempts, the upper body control patterns that prevent the opponent from achieving dominant grips, and the transitional pathways that lead to related positions when shin-to-shin is compromised or when offensive opportunities emerge.
+
+**Other side**: [[Positions/Shin-to-Shin Guard/Top|Shin-to-Shin Guard from the top]] · **Both sides**: [[Positions/Shin-to-Shin Guard|Shin-to-Shin Guard]]
 
 </section>
 
@@ -282,7 +285,7 @@ Shin-to-Shin Guard from the bottom perspective represents one of the most versat
 
 **If opponent secures strong upper body control with dominant grips and attempts to control posture for passing sequences:**
 - Execute **[[Transitions/X-Guard Sweep/Attacker|X-Guard Sweep]]** → [[Positions/X-Guard]] (Probability: 50%)
-- Execute **[[Guard Recovery/Attacker|Guard Recovery]]** → [[Positions/Open Guard]] (Probability: 45%)
+- Execute **Guard Recovery** → [[Positions/Open Guard]] (Probability: 45%)
 
 
 

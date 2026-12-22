@@ -51,7 +51,8 @@ description: "Master the Seat Belt to Body Triangle transition in BJJ. Learn to 
       "thumbnailUrl": "https://i.ytimg.com/vi/hCu7SXEaXjc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hCu7SXEaXjc",
       "url": "https://www.youtube.com/watch?v=hCu7SXEaXjc",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2020-04-16T15:28:48-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Seat Belt to Body Triangle transition in BJJ. Learn to 
       "thumbnailUrl": "https://i.ytimg.com/vi/hgaULMND3ag/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hgaULMND3ag",
       "url": "https://www.youtube.com/watch?v=hgaULMND3ag",
-      "duration": "PT129S"
+      "duration": "PT129S",
+      "uploadDate": "2021-03-28T05:30:10-07:00"
     }
   ]
 }

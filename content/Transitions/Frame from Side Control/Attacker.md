@@ -191,7 +191,8 @@ description: "Master the offensive frame technique from Side Control bottom. Com
       "thumbnailUrl": "https://i.ytimg.com/vi/dlIH3VjvDRo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dlIH3VjvDRo",
       "url": "https://www.youtube.com/watch?v=dlIH3VjvDRo",
-      "duration": "PT220S"
+      "duration": "PT220S",
+      "uploadDate": "2019-01-30T08:32:53-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the offensive frame technique from Side Control bottom. Com
 As the attacker executing this frame, you are the bottom player trapped under Side Control. Your objective is not a full escape but an incremental positional improvement: establishing structural frames that prevent the top player from completing their consolidation and degrading their control enough to return to standard side control bottom. This requires precise placement of forearm bones against the opponent's load-bearing structures, strategic timing aligned with their breathing and adjustment cycles, and the discipline to build frames progressively rather than wasting energy on explosive movements that get immediately re-crushed. The frame is your first weapon in the escape hierarchy, and its quality determines whether subsequent escape attempts succeed or fail.
 
 **From Position**: [[Positions/Side Control]] (Bottom)
+
+**Other side**: [[Transitions/Frame from Side Control/Defender|Frame from Side Control as the defender]] · **Both sides**: [[Transitions/Frame from Side Control|Frame from Side Control]]
 
 </section>
 

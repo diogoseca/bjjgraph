@@ -152,6 +152,8 @@ The Escape Vaporizer Defender is the top player in the Vaporizer who recognizes 
 
 **Opponent's Starting Position**: [[Positions/Vaporizer]] (Bottom)
 
+**Other side**: [[Transitions/Escape Vaporizer/Attacker|Escape Vaporizer as the attacker]] · **Both sides**: [[Transitions/Escape Vaporizer|Escape Vaporizer]]
+
 </section>
 
 

@@ -185,7 +185,8 @@ description: "Strip Grip from Zombie (attacker): Keep a useful forearm between t
       "thumbnailUrl": "https://i.ytimg.com/vi/cY1xCIx-9-I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cY1xCIx-9-I",
       "url": "https://www.youtube.com/watch?v=cY1xCIx-9-I",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2017-01-05T22:14:39-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Strip Grip from Zombie (attacker): Keep a useful forearm between t
       "thumbnailUrl": "https://i.ytimg.com/vi/g0gKqgv_Bbc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/g0gKqgv_Bbc",
       "url": "https://www.youtube.com/watch?v=g0gKqgv_Bbc",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-04-22T09:51:45-07:00"
     }
   ]
 }
@@ -218,6 +220,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 The first escape task is keeping the hand and elbow inside the developing overhook, before the knee hug fixes the arm outside. Recover posture for the next passing exchange only after the high leg has lost its upper-body connection.
 
 **From Position**: [[Positions/Rubber Guard/Zombie]] (Top)
+
+**Other side**: [[Transitions/Strip Grip from Zombie/Defender|Strip Grip from Zombie as the defender]] · **Both sides**: [[Transitions/Strip Grip from Zombie|Strip Grip from Zombie]]
 
 </section>
 

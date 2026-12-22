@@ -157,7 +157,8 @@ description: "Defend and counter the Electric Chair entry from Deep Half Guard. 
       "thumbnailUrl": "https://i.ytimg.com/vi/3A6oRsDf3oU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3A6oRsDf3oU",
       "url": "https://www.youtube.com/watch?v=3A6oRsDf3oU",
-      "duration": "PT285S"
+      "duration": "PT285S",
+      "uploadDate": "2023-02-16T10:42:41-08:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Defend and counter the Electric Chair entry from Deep Half Guard. 
 As the defender in deep half guard top when your opponent attempts the Electric Chair entry, your primary objective is to prevent the lockdown from being established on your near leg while maintaining enough base to avoid the standard deep half sweeps. You are already in a challenging position from deep half top, and the Electric Chair entry represents a significant escalation of threat that must be addressed early. The moment you feel your opponent threading their leg over yours, you are in a critical window where immediate action determines whether you retain position or get caught in the Electric Chair configuration. Prevention is far more effective than escaping a fully established Electric Chair, so developing early recognition and rapid response is essential for survival in this position.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Deep Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Electric Chair Entry from Deep Half/Attacker|Electric Chair Entry from Deep Half as the attacker]] · **Both sides**: [[Transitions/Electric Chair Entry from Deep Half|Electric Chair Entry from Deep Half]]
 
 </section>
 

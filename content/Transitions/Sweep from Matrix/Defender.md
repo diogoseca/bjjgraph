@@ -165,7 +165,8 @@ description: "Defend and counter the Sweep from Matrix in BJJ. Learn recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/QCEdvqfWZMI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QCEdvqfWZMI",
       "url": "https://www.youtube.com/watch?v=QCEdvqfWZMI",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2023-07-20T06:59:23-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend and counter the Sweep from Matrix in BJJ. Learn recognition
 From the defender perspective, recognizing and countering the Sweep from Matrix is essential for maintaining top position against Matrix-proficient opponents. The sweep begins with the bottom player elevating hips and pulling on your belt or hips, attempting to break your base and rotate you into a disadvantaged position where they establish back control. Defending requires immediate base widening, weight shifting against the sweep direction, and active grip fighting to break the connections that load your weight onto the opponent's sweeping structure. Understanding the sweep mechanics allows you to not only maintain top control but also exploit failed sweep attempts as opportunities for passing or submission attacks, converting their offensive effort into your positional advantage.
 
 **Opponent's Starting Position**: [[Positions/Matrix]] (Bottom)
+
+**Other side**: [[Transitions/Sweep from Matrix/Attacker|Sweep from Matrix as the attacker]] · **Both sides**: [[Transitions/Sweep from Matrix|Sweep from Matrix]]
 
 </section>
 

@@ -165,7 +165,8 @@ description: "How to defend against Knee Slice from Half in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/XhZs3IX_p2s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XhZs3IX_p2s",
       "url": "https://www.youtube.com/watch?v=XhZs3IX_p2s",
-      "duration": "PT163S"
+      "duration": "PT163S",
+      "uploadDate": "2017-03-30T10:55:16-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The key to successful defense lies in understanding the timing windows. The knee
 Advanced defenders treat the knee slice attempt as an offensive opportunity rather than a purely defensive crisis. When your opponent commits weight and focus to the passing mechanics, they create openings for sweeps, back takes, and guard transitions that can reverse the positional exchange entirely. The best half guard players actively invite the knee slice attempt because they have practiced the defensive responses so thoroughly that each passing attempt becomes a trigger for their own offensive sequences.
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Knee Slice from Half/Attacker|Knee Slice from Half as the attacker]] · **Both sides**: [[Transitions/Knee Slice from Half|Knee Slice from Half]]
 
 </section>
 

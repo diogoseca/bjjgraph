@@ -170,7 +170,8 @@ description: "Master Lockdown Top defense in BJJ. Strategic guide to countering 
       "thumbnailUrl": "https://i.ytimg.com/vi/3A6oRsDf3oU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3A6oRsDf3oU",
       "url": "https://www.youtube.com/watch?v=3A6oRsDf3oU",
-      "duration": "PT285S"
+      "duration": "PT285S",
+      "uploadDate": "2023-02-16T10:42:41-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Lockdown Top defense in BJJ. Strategic guide to countering 
       "thumbnailUrl": "https://i.ytimg.com/vi/-49CypLW9aM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-49CypLW9aM",
       "url": "https://www.youtube.com/watch?v=-49CypLW9aM",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2021-03-02T14:56:11-08:00"
     }
   ]
 }
@@ -193,6 +195,8 @@ description: "Master Lockdown Top defense in BJJ. Strategic guide to countering 
 <section id="overview" class="content-section">
 
 Lockdown Top represents the defensive perspective against 10th Planet's signature lockdown half guard system. From this position, the top practitioner must navigate the challenging task of freeing their trapped leg from the figure-four lock while defending against constant sweep attempts, submission threats, and back take opportunities. The position requires a systematic approach to leg extraction, posture maintenance, and pressure application to neutralize the bottom player's offensive advantages. Success from Lockdown Top depends on understanding the lockdown's mechanical principles and exploiting its weaknesses through proper weight distribution, grip control, and strategic leg extraction sequences. The top player must balance defensive priorities (preventing sweeps and submissions) with offensive passing opportunities, often requiring patient, methodical pressure to break down the lockdown control before completing passes to dominant positions.
+
+**Other side**: [[Positions/Half Guard/Lockdown/Bottom|Lockdown from the bottom]] · **Both sides**: [[Positions/Half Guard/Lockdown|Lockdown]]
 
 </section>
 
@@ -278,22 +282,22 @@ Lockdown Top represents the defensive perspective against 10th Planet's signatur
 <p class="section-subtitle">What should you do from Lockdown (Top)?</p>
 
 **If bottom player has strong underhook and is attempting Old School sweep:**
-- Execute **[[Crossface Control/Attacker|Crossface Control]]** → [[Positions/Half Guard/Lockdown]] (Probability: 60%)
-- Execute **[[Post Hand Far Side/Attacker|Post Hand Far Side]]** → [[Positions/Half Guard/Lockdown]] (Probability: 55%)
+- Execute **Crossface Control** → [[Positions/Half Guard/Lockdown]] (Probability: 60%)
+- Execute **Post Hand Far Side** → [[Positions/Half Guard/Lockdown]] (Probability: 55%)
 
 
 **If bottom player extends lockdown aggressively for Electric Chair:**
-- Execute **[[Drive Forward Pressure/Attacker|Drive Forward Pressure]]** → [[Positions/Half Guard/Lockdown]] (Probability: 65%)
-- Execute **[[Extract Leg with Hip Pressure/Attacker|Extract Leg with Hip Pressure]]** → [[Positions/Combat Base]] (Probability: 50%)
+- Execute **Drive Forward Pressure** → [[Positions/Half Guard/Lockdown]] (Probability: 65%)
+- Execute **Extract Leg with Hip Pressure** → [[Positions/Combat Base]] (Probability: 50%)
 
 
 **If bottom player is attempting whip-up with upper body control:**
-- Execute **[[Heavy Shoulder Pressure/Attacker|Heavy Shoulder Pressure]]** → [[Positions/Half Guard/Lockdown]] (Probability: 60%)
+- Execute **Heavy Shoulder Pressure** → [[Positions/Half Guard/Lockdown]] (Probability: 60%)
 - Execute **[[Transitions/Smash Pass/Attacker|Smash Pass]]** → [[Positions/Side Control]] (Probability: 45%)
 
 
 **If lockdown pressure is moderate and bottom player adjusting position:**
-- Execute **[[Leg Extraction Sequence/Attacker|Leg Extraction Sequence]]** → [[Positions/Combat Base]] (Probability: 65%)
+- Execute **Leg Extraction Sequence** → [[Positions/Combat Base]] (Probability: 65%)
 - Execute **[[Transitions/Knee Slice from Half/Attacker|Knee Slice from Half]]** → [[Positions/Side Control]] (Probability: 55%)
 
 

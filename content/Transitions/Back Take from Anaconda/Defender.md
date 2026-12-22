@@ -160,6 +160,8 @@ Defending the Back Take from Anaconda requires the defender to recognize the tra
 
 **Opponent's Starting Position**: [[Positions/Anaconda Control]] (Top)
 
+**Other side**: [[Transitions/Back Take from Anaconda/Attacker|Back Take from Anaconda as the attacker]] · **Both sides**: [[Transitions/Back Take from Anaconda|Back Take from Anaconda]]
+
 </section>
 
 

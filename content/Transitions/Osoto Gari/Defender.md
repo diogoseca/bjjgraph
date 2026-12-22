@@ -166,7 +166,8 @@ description: "How to defend against Osoto Gari in BJJ. Recognition cues, defensi
       "thumbnailUrl": "https://i.ytimg.com/vi/st_61V1EcVE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/st_61V1EcVE?start=34",
       "url": "https://www.youtube.com/watch?v=st_61V1EcVE",
-      "duration": "PT127S"
+      "duration": "PT127S",
+      "uploadDate": "2021-11-29T08:20:02-08:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ description: "How to defend against Osoto Gari in BJJ. Recognition cues, defensi
 Defending Osoto Gari requires understanding the throw's mechanical sequence so you can disrupt it at the earliest possible stage. The technique relies on three simultaneous conditions: upper body control pulling you backward, your weight committed to the target leg, and the reaping leg removing your base. Eliminating any one of these three conditions neutralizes the throw. Effective Osoto Gari defense begins well before the throw is attempted - it starts with grip fighting that denies your opponent the collar and sleeve configuration they need. Once the throw is initiated, your defensive options narrow rapidly, making early recognition and proactive grip denial far more effective than reactive defense. The defender must train sensitivity to the specific weight shifts and distance closures that telegraph Osoto Gari, developing automatic defensive responses that fire before conscious recognition occurs. At the highest levels, skilled defenders convert failed Osoto Gari attempts into offensive opportunities through counter-throws and back takes, turning the attacker's commitment against them.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Osoto Gari/Attacker|Osoto Gari as the attacker]] · **Both sides**: [[Transitions/Osoto Gari|Osoto Gari]]
 
 </section>
 

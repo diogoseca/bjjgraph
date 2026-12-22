@@ -191,7 +191,8 @@ description: "Learn how to execute the Frame and Shrimp escape from Knee on Bell
       "thumbnailUrl": "https://i.ytimg.com/vi/_ajZRQCb7y8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_ajZRQCb7y8",
       "url": "https://www.youtube.com/watch?v=_ajZRQCb7y8",
-      "duration": "PT237S"
+      "duration": "PT237S",
+      "uploadDate": "2025-09-05T08:30:31-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Learn how to execute the Frame and Shrimp escape from Knee on Bell
 As the bottom player executing the Frame and Shrimp escape, your objective is to systematically dismantle the opponent's Knee on Belly control through disciplined framing and precise hip escape mechanics. This technique requires composure under extreme pressure — the opponent's knee is driving into your diaphragm, making breathing difficult and creating urgency that tempts panicked reactions. Your success depends on executing a structured sequence: establish frames to manage pressure, bridge to create momentary space, shrimp your hips away from the knee, and insert your leg to recover half guard. Each phase must be executed with technical precision rather than desperate strength, as the opponent is actively working to maintain their dominant position and will exploit extended arms, poor timing, or incomplete movement.
 
 **From Position**: [[Positions/Knee on Belly]] (Bottom)
+
+**Other side**: [[Transitions/Frame and Shrimp from Knee on Belly/Defender|Frame and Shrimp from Knee on Belly as the defender]] · **Both sides**: [[Transitions/Frame and Shrimp from Knee on Belly|Frame and Shrimp from Knee on Belly]]
 
 </section>
 

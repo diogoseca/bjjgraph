@@ -179,7 +179,8 @@ description: "How to defend against Triangle Setup in BJJ. Recognition cues, def
       "thumbnailUrl": "https://i.ytimg.com/vi/sB5dfTqqG6o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sB5dfTqqG6o",
       "url": "https://www.youtube.com/watch?v=sB5dfTqqG6o",
-      "duration": "PT121S"
+      "duration": "PT121S",
+      "uploadDate": "2016-09-28T17:06:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -189,7 +190,8 @@ description: "How to defend against Triangle Setup in BJJ. Recognition cues, def
       "thumbnailUrl": "https://i.ytimg.com/vi/IlDU0EwL9o8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IlDU0EwL9o8?start=32",
       "url": "https://www.youtube.com/watch?v=IlDU0EwL9o8",
-      "duration": "PT329S"
+      "duration": "PT329S",
+      "uploadDate": "2019-11-11T14:00:03-08:00"
     }
   ]
 }
@@ -208,6 +210,8 @@ The defensive framework follows a priority hierarchy: first, maintain posture an
 Experienced defenders recognize that the triangle setup creates a decision tree where their own defensive reactions can open alternative attacks. Posturing hard to defend the triangle may expose you to hip bump sweeps. Pulling your arm back aggressively can give the opponent an omoplata angle. This understanding informs intelligent defense — you must deny the triangle without overcorrecting into other vulnerabilities, maintaining a balanced defensive posture that addresses the immediate threat while preserving your overall positional safety inside the closed guard.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Triangle Setup/Attacker|Triangle Setup as the attacker]] · **Both sides**: [[Transitions/Triangle Setup|Triangle Setup]]
 
 </section>
 

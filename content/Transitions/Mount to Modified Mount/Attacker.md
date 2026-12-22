@@ -191,7 +191,8 @@ description: "Master the offensive mechanics of converting standard mount into m
       "thumbnailUrl": "https://i.ytimg.com/vi/gze6HZzBOfY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gze6HZzBOfY",
       "url": "https://www.youtube.com/watch?v=gze6HZzBOfY",
-      "duration": "PT76S"
+      "duration": "PT76S",
+      "uploadDate": "2022-05-05T08:13:23-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the offensive mechanics of converting standard mount into m
 From the attacker's perspective, Mount to Modified Mount is a proactive choice to trade a sliver of even pinning pressure for a wide, bridge-proof base and a body already rotated toward submission. The attacker walks the knees up toward the opponent's armpits, posts one foot flat on the mat for a kickstand base, and shifts weight diagonally so the across-body knee keeps primary control while the posted leg defeats the upa. The key challenge is the climb: lifting the hips high without lightening the across-body knee, and posting close enough that no knee-shield space opens. Done correctly, the attacker arrives in a position one motion from the swing-over armbar or the mounted triangle, having neutralized the opponent's most explosive escape in the process.
 
 **From Position**: [[Positions/Mount]] (Top)
+
+**Other side**: [[Transitions/Mount to Modified Mount/Defender|Mount to Modified Mount as the defender]] · **Both sides**: [[Transitions/Mount to Modified Mount|Mount to Modified Mount]]
 
 </section>
 

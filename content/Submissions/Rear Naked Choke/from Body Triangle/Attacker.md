@@ -191,7 +191,8 @@ description: "Finish the Rear Naked Choke from Body Triangle with systematic han
       "thumbnailUrl": "https://i.ytimg.com/vi/3OkCuU0B0UE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3OkCuU0B0UE",
       "url": "https://www.youtube.com/watch?v=3OkCuU0B0UE",
-      "duration": "PT27S"
+      "duration": "PT27S",
+      "uploadDate": "2023-07-08T12:23:37-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Attacking with the Rear Naked Choke from Body Triangle represents the convergenc
 
 **From Position**: [[Positions/Back Control/Body Triangle]] (Top)
 
+
+**Other side**: [[Submissions/Rear Naked Choke/from Body Triangle/Defender|Rear Naked Choke from Body Triangle as the defender]] · **Both sides**: [[Submissions/Rear Naked Choke/from Body Triangle|Rear Naked Choke from Body Triangle]]
 
 </section>
 

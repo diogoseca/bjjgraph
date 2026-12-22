@@ -191,7 +191,8 @@ description: "Execute the Worm Guard Sweep in BJJ. Complete offensive guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/rCFiQeV6aHU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rCFiQeV6aHU",
       "url": "https://www.youtube.com/watch?v=rCFiQeV6aHU",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2022-12-04T08:09:59-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Execute the Worm Guard Sweep in BJJ. Complete offensive guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/BHwU-bbyvkc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BHwU-bbyvkc",
       "url": "https://www.youtube.com/watch?v=BHwU-bbyvkc",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2022-04-16T04:24:11-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Execute the Worm Guard Sweep in BJJ. Complete offensive guide cove
 Executing the Worm Guard Sweep requires precise coordination of lapel tension, hip angle, and leg elevation to generate the rotational off-balancing force that topples the opponent into mount. The attacker must maintain constant tension on the lapel wrap while establishing a secondary grip that prevents the opponent from posting during the sweep. Success depends on reading the opponent's weight distribution and timing the elevation when their base is most compromised. The technique rewards patient setup over explosive athleticism because the mechanical advantage created by the lapel configuration does most of the work when properly positioned. The key insight is that you are not muscling the sweep through strength, but creating a structural trap where the opponent's own weight becomes the primary sweeping force once the fulcrum is properly loaded.
 
 **From Position**: [[Positions/Worm Guard]] (Bottom)
+
+**Other side**: [[Transitions/Worm Guard Sweep/Defender|Worm Guard Sweep as the defender]] · **Both sides**: [[Transitions/Worm Guard Sweep|Worm Guard Sweep]]
 
 </section>
 

@@ -165,7 +165,8 @@ description: "Defend and escape the omoplata from double sleeve guard. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/ocIHY3jBYIQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ocIHY3jBYIQ",
       "url": "https://www.youtube.com/watch?v=ocIHY3jBYIQ",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-05-26T17:17:44-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend and escape the omoplata from double sleeve guard. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/tOnP_QiviyU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tOnP_QiviyU",
       "url": "https://www.youtube.com/watch?v=tOnP_QiviyU",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2018-04-13T07:41:49-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Defend and escape the omoplata from double sleeve guard. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/UaZdeo4ro3E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UaZdeo4ro3E",
       "url": "https://www.youtube.com/watch?v=UaZdeo4ro3E",
-      "duration": "PT141S"
+      "duration": "PT141S",
+      "uploadDate": "2020-05-28T15:00:12-07:00"
     }
   ]
 }
@@ -201,6 +204,8 @@ Defending the omoplata from double sleeve guard requires recognizing the attack 
 
 **Opponent's Starting Position**: [[Positions/Double Sleeve Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Omoplata/from Double Sleeve Guard/Attacker|Omoplata from Double Sleeve Guard as the attacker]] · **Both sides**: [[Submissions/Omoplata/from Double Sleeve Guard|Omoplata from Double Sleeve Guard]]
 
 </section>
 

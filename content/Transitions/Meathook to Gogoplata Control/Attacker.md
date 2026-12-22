@@ -185,7 +185,8 @@ description: "How to execute Meathook to Gogoplata Control in BJJ. Attacking per
       "thumbnailUrl": "https://i.ytimg.com/vi/aBfXnTglIrk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aBfXnTglIrk?start=55",
       "url": "https://www.youtube.com/watch?v=aBfXnTglIrk",
-      "duration": "PT126S"
+      "duration": "PT126S",
+      "uploadDate": "2019-07-25T17:07:36-07:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ Execution lives and dies by timing and hip angle rather than speed. You release 
 This attack does not exist in isolation—it is one branch of the Meathook dilemma. If they defend the gogoplata by extracting the head or pummeling the arm, you flow to triangle, omoplata, or an armbar on the free arm. Treat the gogoplata as the punishment for forward pressure and keep the chained attacks ready for every other defensive reaction.
 
 **From Position**: [[Positions/Rubber Guard/Meathook]] (Bottom)
+
+**Other side**: [[Transitions/Meathook to Gogoplata Control/Defender|Meathook to Gogoplata Control as the defender]] · **Both sides**: [[Transitions/Meathook to Gogoplata Control|Meathook to Gogoplata Control]]
 
 </section>
 

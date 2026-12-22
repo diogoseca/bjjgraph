@@ -170,7 +170,8 @@ description: "Master Crab Ride Top attacks in BJJ. Complete guide covering back 
       "thumbnailUrl": "https://i.ytimg.com/vi/tsxvdEE_qCY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tsxvdEE_qCY",
       "url": "https://www.youtube.com/watch?v=tsxvdEE_qCY",
-      "duration": "PT86S"
+      "duration": "PT86S",
+      "uploadDate": "2018-01-21T16:27:18-08:00"
     }
   ]
 }
@@ -191,6 +192,8 @@ From a biomechanical standpoint, Crab Ride Top leverages the principle of perpen
 The decision tree from Crab Ride Top branches into several high-percentage pathways that create genuine positional dilemmas. When the opponent maintains a strong turtle with tight elbows, the back take through systematic hook insertion is the primary advancement. When they drop their head defensively, darce and anaconda entries become available through the exposed neck. If they extend an arm to post or frame, crucifix transitions present themselves as the arm becomes isolated. This branching attack structure is what makes Crab Ride Top a true dilemma-creating position rather than a single-technique setup, forcing the opponent to choose which threat to defend while leaving other avenues open.
 
 Crab Ride Top is particularly valued in modern no-gi grappling and MMA contexts, where it serves as an essential transitional position between turtle and back control. The position offers high-percentage pathways to the back, crucifix, and various submission attacks, making it a cornerstone of complete turtle attack systems. Training this position effectively requires developing sensitivity to your opponent's weight shifts and defensive reactions, as each defensive movement opens specific offensive pathways and the ability to read these reactions in real time determines your success rate.
+
+**Other side**: [[Positions/Crab Ride/Bottom|Crab Ride from the bottom]] · **Both sides**: [[Positions/Crab Ride|Crab Ride]]
 
 </section>
 
@@ -288,7 +291,7 @@ Crab Ride Top is particularly valued in modern no-gi grappling and MMA contexts,
 
 **If opponent extends far arm to post or defend neck:**
 - Execute **[[Transitions/Back Control to Crucifix/Attacker|Back Control to Crucifix]]** → [[Positions/Crucifix]] (Probability: 70%)
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 55%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 55%)
 
 
 

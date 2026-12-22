@@ -157,7 +157,8 @@ description: "Master defending the Side Control to Knee on Belly transition. Lea
       "thumbnailUrl": "https://i.ytimg.com/vi/Wn01Ynw7O28/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Wn01Ynw7O28",
       "url": "https://www.youtube.com/watch?v=Wn01Ynw7O28",
-      "duration": "PT40S"
+      "duration": "PT40S",
+      "uploadDate": "2023-01-17T02:00:14-08:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Master defending the Side Control to Knee on Belly transition. Lea
       "thumbnailUrl": "https://i.ytimg.com/vi/WIYwi1fKisU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WIYwi1fKisU",
       "url": "https://www.youtube.com/watch?v=WIYwi1fKisU",
-      "duration": "PT78S"
+      "duration": "PT78S",
+      "uploadDate": "2022-06-14T07:51:15-07:00"
     }
   ]
 }
@@ -182,6 +184,8 @@ description: "Master defending the Side Control to Knee on Belly transition. Lea
 Defending the Side Control to Knee on Belly transition requires recognizing the brief moment when the top player sacrifices chest pressure to elevate their hips for knee insertion. This transitional window is paradoxically both the most dangerous moment and the best escape opportunity: if the defender misses it, they end up under the crushing concentrated pressure of knee on belly, but the top player's control is momentarily weakened during the movement. The defender must develop sensitivity to the attacker's weight shifts, breathing patterns, and grip adjustments that signal the impending transition, then execute practiced defensive responses that exploit the inherent vulnerability of positional advancement. Success requires proactive frame creation before the knee lands rather than reactive escape attempts after the position is established.
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
+
+**Other side**: [[Transitions/Side Control to Knee on Belly/Attacker|Side Control to Knee on Belly as the attacker]] · **Both sides**: [[Transitions/Side Control to Knee on Belly|Side Control to Knee on Belly]]
 
 </section>
 

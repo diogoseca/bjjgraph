@@ -165,7 +165,8 @@ description: "How to defend against the Darce from Turtle in BJJ. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/cmaIzjv3QG8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cmaIzjv3QG8",
       "url": "https://www.youtube.com/watch?v=cmaIzjv3QG8",
-      "duration": "PT38S"
+      "duration": "PT38S",
+      "uploadDate": "2016-10-14T03:05:48-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against the Darce from Turtle in BJJ. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/d1YBV8UTKds/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/d1YBV8UTKds",
       "url": "https://www.youtube.com/watch?v=d1YBV8UTKds",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2022-07-21T04:41:20-07:00"
     }
   ]
 }
@@ -192,6 +194,8 @@ Defending the Darce choke from turtle position requires immediate recognition, d
 The defender must understand that the Darce works by trapping their own far-side arm against their neck, creating compression on both carotid arteries. This means the primary defensive objective is preventing the arm from being trapped, and if trapped, extracting it as quickly as possible. Every second the arm remains trapped while the grip tightens moves the situation closer to a forced tap. Effective defense combines chin tuck to block deep threading, active arm extraction using the free hand, and directional movement toward the choke rather than away from it, which counter-intuitively reduces the choking pressure and creates escape angles.
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
+
+**Other side**: [[Transitions/Darce from Turtle/Attacker|Darce from Turtle as the attacker]] · **Both sides**: [[Transitions/Darce from Turtle|Darce from Turtle]]
 
 </section>
 

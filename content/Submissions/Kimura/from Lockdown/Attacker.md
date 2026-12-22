@@ -191,7 +191,8 @@ description: "Learn to attack the Kimura from Lockdown half guard. Step-by-step 
       "thumbnailUrl": "https://i.ytimg.com/vi/xHQ152Wxywk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xHQ152Wxywk",
       "url": "https://www.youtube.com/watch?v=xHQ152Wxywk",
-      "duration": "PT107S"
+      "duration": "PT107S",
+      "uploadDate": "2019-12-17T04:19:09-08:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Attacking the Kimura from Lockdown requires coordinating lower body lockdown con
 
 **From Position**: [[Positions/Half Guard/Lockdown]] (Bottom)
 
+
+**Other side**: [[Submissions/Kimura/from Lockdown/Defender|Kimura from Lockdown as the defender]] · **Both sides**: [[Submissions/Kimura/from Lockdown|Kimura from Lockdown]]
 
 </section>
 

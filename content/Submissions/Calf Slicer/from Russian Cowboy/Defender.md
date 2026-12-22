@@ -157,7 +157,8 @@ description: "Defend against the calf slicer from Russian Cowboy in BJJ. Recogni
       "thumbnailUrl": "https://i.ytimg.com/vi/UIaZYXwrDJM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UIaZYXwrDJM",
       "url": "https://www.youtube.com/watch?v=UIaZYXwrDJM",
-      "duration": "PT21S"
+      "duration": "PT21S",
+      "uploadDate": "2016-10-24T06:26:50-07:00"
     }
   ]
 }
@@ -175,6 +176,8 @@ The critical defensive window is narrow — once the attacker has their shin ful
 
 **Opponent's Starting Position**: [[Positions/Russian Cowboy]] (Top)
 
+
+**Other side**: [[Submissions/Calf Slicer/from Russian Cowboy/Attacker|Calf Slicer from Russian Cowboy as the attacker]] · **Both sides**: [[Submissions/Calf Slicer/from Russian Cowboy|Calf Slicer from Russian Cowboy]]
 
 </section>
 

@@ -152,7 +152,8 @@ description: "Zombie bottom perspective: Maintain posture control while freeing 
       "thumbnailUrl": "https://i.ytimg.com/vi/G9g3ZOJaQHA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/G9g3ZOJaQHA",
       "url": "https://www.youtube.com/watch?v=G9g3ZOJaQHA",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-06-17T00:00:04-07:00"
     },
     {
       "@type": "VideoObject",
@@ -162,7 +163,8 @@ description: "Zombie bottom perspective: Maintain posture control while freeing 
       "thumbnailUrl": "https://i.ytimg.com/vi/2ajPv8XKfvY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2ajPv8XKfvY",
       "url": "https://www.youtube.com/watch?v=2ajPv8XKfvY",
-      "duration": "PT115S"
+      "duration": "PT115S",
+      "uploadDate": "2020-05-19T17:35:46-07:00"
     },
     {
       "@type": "VideoObject",
@@ -172,7 +174,8 @@ description: "Zombie bottom perspective: Maintain posture control while freeing 
       "thumbnailUrl": "https://i.ytimg.com/vi/oSQ7BHerIow/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oSQ7BHerIow",
       "url": "https://www.youtube.com/watch?v=oSQ7BHerIow",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-12-02T08:00:33-08:00"
     }
   ]
 }
@@ -193,6 +196,8 @@ Cover the cleared arm and close the knee hug as the hand reaches the mat. Once t
 Zombie describes an action and its arm-clearing checkpoint. The high leg controls posture while the free arm works; a half-guard lockdown on an opposing leg is a different mechanism. Pummel slowly without finger manipulation or abrupt shoulder rotation. Support the high knee, and return to ordinary guard when the required angle is uncomfortable.
 
 Once the pummel puts the hand outside, wrap over the cleared upper arm and hug the knee to secure the New York overhook. Keep the inside barrier as the hand travels so the top player cannot replace the lost hand post with chest pressure.
+
+**Other side**: [[Positions/Rubber Guard/Zombie/Top|Zombie from the top]] · **Both sides**: [[Positions/Rubber Guard/Zombie|Zombie]]
 
 </section>
 

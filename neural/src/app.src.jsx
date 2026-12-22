@@ -282,10 +282,6 @@ const NG_INTRO_HANDOVER = 3.2;     // s: the intro hands a URL arrival (and a bo
 // THE SLEEP (SLEEP1, `startLoop`): calm frames in a row before the loop stops asking for frames. Three, not one: a change
 // measured on the frame after it (a docked card's rect, a band the camera then frames) gets its frame before the sleep.
 const NG_SLEEP_CALM = 3;
-// THE WIN BAR FADES BESIDE A PAGE (WINFADE, owner, 2026-12-15): with any section of a node's page on screen (`_mapAlone` false),
-// the bar goes this long after it last showed a new value or last came into view (`updateUiShift`, the fade's one writer).
-// Seconds of the frame clock (`this.now`: the page's real time, paused game or not; the pumped clock in test mode).
-const NG_WINBAR_FADE_S = 3;
 // THE HOVER'S PULSES PER REST (HOVER6, the orchestrator's ruling on the reader's M2 of PR #511): a dash every 2.6 s while a
 // mouse rests on a lit node woke the map ~44% of the frames it drew before SLEEP1, for as long as the mouse stayed. So at
 // most this many per rest; then the way is drawn still (as under reduced motion) and the map sleeps. A new rest (any move,
@@ -583,8 +579,6 @@ class Component extends DCLogic {
   drillFootRef = React.createRef();
   drillCountRef = React.createRef();
   shareCueRef = React.createRef(); // the standalone share-cue control (v1.99.0 — the pill is gone)
-  legendMarkRef = React.createRef();
-  legendPointRef = React.createRef();
   legendRef = React.createRef();
   accountRef = React.createRef();
   acctChipRef = React.createRef();
@@ -658,7 +652,6 @@ class Component extends DCLogic {
       drillRef: this.drillRef, drillHeadRef: this.drillHeadRef, drillListRef: this.drillListRef, drillFootRef: this.drillFootRef, drillCountRef: this.drillCountRef,
       shareCueRef: this.shareCueRef,
       closeDeck: () => this.setDeckOpen(false), drawerHome: () => this.drawerHome(), openSignup: () => this._badgeCta(),
-      legendMarkRef: this.legendMarkRef,
       accountRef: this.accountRef, acctChipRef: this.acctChipRef, acctCtaRef: this.acctCtaRef, ghChipRef: this.ghChipRef,
       openYou: (e) => this._footPress(e, "account"), openCog: (e) => this._footPress(e), openLast: (e) => this._lastPress(e),
       goalSlabRef: this.goalSlabRef, openGoal: () => this._goalPress(),
@@ -666,7 +659,7 @@ class Component extends DCLogic {
       modalRef: this.modalRef, modalCardRef: this.modalCardRef,
       explorerListRef: this.explorerListRef, explorerSearchRef: this.explorerSearchRef, explorerSearchWrapRef: this.explorerSearchWrapRef, explorerToolsRef: this.explorerToolsRef, dossierRef: this.dossierRef,  viewToggleRef: this.viewToggleRef,
       toggleExplorer: () => this.toggleExplorer(), openSearchPane: () => this.openSearchPane("icon"),
-      legendPointRef: this.legendPointRef, legendRef: this.legendRef,
+      legendRef: this.legendRef,
       evCenterRef: this.evCenterRef, evcKickerRef: this.evcKickerRef, evcTextRef: this.evcTextRef, evcSubRef: this.evcSubRef,
     };
   }
@@ -1942,6 +1935,7 @@ class Component extends DCLogic {
     if (/[?&]meter=on\b/.test(location.search)) window.__NG_METER_VISIT__ = 1;
     // arriving on a node's own page rolls there; Back/Forward walk the nodes you chose.
     try { this._urlSeeded = this._seedFromUrl(); } catch (e) { console.warn("[neural] url seed failed:", e); }
+    this._openReturn();   // back from a sign-in at the front door: the page it left from (nothing to do on any other boot)
     try {
       this._onNeuralPopstate = () => {
         if (!this._progressCurrent()) return;
@@ -2678,7 +2672,6 @@ class Component extends DCLogic {
     this.camFocus = { x: cx, y: cy };
     this.introDone = false; this.alpha = 0;
     this.uiShift = 0; this.deckShown = false; this.deckReady = false; this.deckOpen = false;
-    this.adv = { cur: 50, target: 50, glow: 0, sign: 1, shown: false };
     const vw0 = this.graphW * 2.3;
     this.cam = { cx, cy, vw: vw0, lvw: Math.log(vw0) };
     this.camTarget = { cx, cy, vw: vw0 };
@@ -2848,11 +2841,6 @@ class Component extends DCLogic {
   }
   /** True for the "Top"/"Attacker" half of a deck key — the `primary` side seatWord() asks about. */
   seatIsPrimary(role) { const r = String(role || "").toLowerCase(); return r === "top" || r === "attacker"; }
-  // The legend marker is the current decision's WIN CHANCE (`_paintWinThermometer`, v1.207.0), not
-  // this node's dominance. A landing only means the shown value belongs to the previous decision.
-  setStatus(node) {
-    if (this.adv.shown) this.adv.stale = true;
-  }
   toneColor(tone) {    return { neutral: "#cfe0ff", info: "#9bb6ff", good: "#7ee0a8", bad: "#ff8b8b", muted: "#8ba0c0" }[tone] || "#cfe0ff";
   }
   splitName(t) {
@@ -9403,22 +9391,43 @@ class Component extends DCLogic {
   // confirmation opens. The first SIGNED_IN within 30 minutes counts it and removes it, so the other tabs find none. NOT COUNTED: a
   // sign-up confirmed on another device, which has no intent. GoTrue's `last_sign_in_at` cannot stand in for one: it belongs to the user,
   // not the session, and a refresh on any device returns the newest, so a second device would count the first one's sign-in.
+  // THE WAY BACK (v1.414.0): the intent also carries `page`, the address the player signs in from (path and section, never a search
+  // string), because Google returns every player to the front door. Left out at the front door itself, and on a shared class already
+  // answered (saved or dismissed: its link would offer it again before the account's record of the answer is pulled).
   _signinIntent(method, mode) {
-    try { localStorage.setItem(NG_SIGNIN_INTENT_KEY, JSON.stringify({ method, mode, at: Date.now() })); } catch (e) { /* private mode */ }
+    try {
+      const at = location.pathname, page = at !== "/" && (this._sharedIncoming || !/^\/l\//.test(at)) ? at + location.hash : undefined;
+      localStorage.setItem(NG_SIGNIN_INTENT_KEY, JSON.stringify({ method, mode, at: Date.now(), page }));
+    } catch (e) { /* private mode */ }
   }
   // #360's review: the read-and-remove runs under a Web Lock where the browser has one (E3: storage reaches another tab on its own
   // path, so two tabs could both read the intent); `intent_at` rides the event so a double count can still be removed in analysis.
   // The window is 24 hours for a sign-up, whose confirmation email may be opened much later, and 30 minutes otherwise (E4).
   _signinCompleted() {
     const take = () => {
-      let intent = null;
+      let intent = null; const live = this._progressHost?.live();
       try {
         intent = JSON.parse(localStorage.getItem(NG_SIGNIN_INTENT_KEY) || "null");
         if (intent) localStorage.removeItem(NG_SIGNIN_INTENT_KEY);
       } catch (e) { intent = null; }
       const age = intent && Date.now() - intent.at;
-      if (!intent || !(age >= 0 && age < (intent.mode === "create" ? NG_SIGNIN_CREATE_MS : NG_SIGNIN_INTENT_MS))) return;
-      this.track("neural_signin_completed", { method: intent.method, mode: intent.mode, intent_at: intent.at });
+      if (intent && age >= 0 && age < (intent.mode === "create" ? NG_SIGNIN_CREATE_MS : NG_SIGNIN_INTENT_MS)) {
+        // the page is owed only to a page load that began AFTER the press (`performance.timeOrigin`), the criterion, not "the tab
+        // that came back": an older tab standing at the front door (the map alone) that hears the sign-in first counts it and is
+        // never moved under its player. ACCEPTED (round 2, R5): a tab at the front door whose page load began after the press may
+        // be the one moved. An e-mail sign-up pressed on a page in tab A; the player then opens tab B at "/" and plays as a guest;
+        // the confirmation opens tab C. If B takes the note first (it hears SIGNED_IN over the broadcast), B opens A's page and C
+        // stays at the front door. Still only a tab at the front door, still once.
+        // THE PAGE GOES TO THE INSTANCE THAT IS LIVE NOW (round 3, R7; the reader's N1), held on it (`_returnTo`), never on the
+        // document. The instance taking the note may be the guest's, torn down by the switch to the account a moment ago; the
+        // account's own instance is the host's current one (`live`), and it opens the page at once or as soon as its own graph is
+        // in (its boot's `_openReturn`). The note can be taken after that boot has passed its `_openReturn` (the lock is granted
+        // late): then it opens here, at once. With no live instance (none bound, or held) the page is dropped; a later mount of
+        // the document (Back or Forward, a sign-out) is a new instance that owes nothing, so it opens nothing.
+        if (live && typeof intent.page === "string" && intent.at < performance.timeOrigin) live._returnTo = intent.page;
+        this.track("neural_signin_completed", { method: intent.method, mode: intent.mode, intent_at: intent.at });
+      }
+      live?._openReturn();   // its graph is in already; else its boot opens it (after `ingest`)
     };
     const locks = typeof navigator !== "undefined" && navigator.locks;
     if (!locks || typeof locks.request !== "function") { take(); return; }
@@ -9426,6 +9435,52 @@ class Component extends DCLogic {
     Promise.resolve().then(() => locks.request(NG_SIGNIN_INTENT_KEY, () => { ran = true; take(); })).catch(() => { if (!ran) take(); });
   }
   _signinAbandoned() { try { localStorage.removeItem(NG_SIGNIN_INTENT_KEY); } catch (e) { /* private mode */ } }
+  /**
+   * OPEN THE PAGE THE PLAYER SIGNED IN FROM, ONCE (v1.414.0). The page is this instance's (`_returnTo`, set by the take on the
+   * instance live at that moment, round 3), and it is called where the note is taken and at the end of this instance's own boot;
+   * whichever comes second finds both the page and the graph. Only at the front door ("/"), only an address the app knows, and by
+   * the app's own arrival: the front door's history entry is REPLACED (Back never lands on a page the player did not choose) and
+   * boot's two readers of the address run on the new one, so the page opens exactly as a reload of it would.
+   * THE ADDRESS IS UNTRUSTED (localStorage): one leading "/", no second one beside another, no backslash, no space or control
+   * character, so it can only be a path of this site. KNOWN = a category's list, a shared class whose code decodes, or a page the
+   * graph or a reference index names. Anything else, the legal pages included, is no page: the front door, silently.
+   * A Principle, a Learning entry and a System are named by indexes boot does not load, so the page waits for that one file. NOT
+   * HELD (round 2, R4): the front door deals meanwhile as on any load, so a fetch that stalls leaves it whole. The eager app has no
+   * bound of its own on a fetch (`bounded` and NG_EDGE_MS live with the reader's deferred chunk), and none is needed: the front
+   * door's first hand writes that hand's address when it lands (`enterLand`, `_syncUrl`), so an index that comes after it finds
+   * the tab no longer at "/" and opens nothing; the player stays on the hand, as before v1.414.0. Measured in the built app (21 Dec
+   * 2026): dealt at ~1.6 s, landed at ~2.5 s; an index 2 s late opened the page over the hand just dealt, one 5 s late or stalled
+   * opened nothing, and nothing was held in any case.
+   * A THROW while it opens is a logged fault, as boot's own two calls are, never an unhandled rejection. The catch puts back the
+   * address ("/", by a replace) and the title, and nothing more (round 3, R8): whatever an opener had done before it threw stays as
+   * a throw on a direct load of that address leaves it today (a category's list, for one: `_seedPageFromUrl` has set `_refPage`
+   * and stored the open section before `openPane`). It counts in `ngBoots` once, as the boot it is (`_seedFromUrl`'s `again`).
+   * WHAT IT COUNTS (round 2, R6): the return is a new page load, and the page it reopens counts what a reload of that page counts
+   * today, `neural_share_list_opened` among them; no event of its own (`neural_signin_completed` is the take's, above, unchanged).
+   * tests/signin_return.test.mjs; e2e/journeys/signin-return.spec.ts.
+   */
+  async _openReturn() {
+    const to = this._returnTo, home = () => !this.__ngDestroyed && location.pathname === "/";
+    if (!to || !this._idIndex) return;
+    this._returnTo = "";
+    if (!home() || !/^(?!.*\/\/)\/[^\\\s\x00-\x1f]+$/.test(to)) return;
+    const url = new URL(to, location.origin), path = url.pathname, code = ngListParseSharePath(path);
+    const page = /^(?:Positions|Transitions|Submissions|(Principles|Learning|(Systems)))(\/.+)?$/.exec(this._decodePath(path));
+    if (code ? !ngListDecodeIds(code, this._ordinalIndex()).ok : !page) return;
+    if (page?.[3]) {
+      if (page[1]) {
+        await (page[2] ? this._ensureSystems() : this._ensureConcepts()).catch(() => 0);
+        if (!home()) return;
+      }
+      if (!this._pageTitle(path) && this._nodeAndRoleForPath(path).idx < 0) return;
+    }
+    const title = document.title;
+    try {
+      this._writeUrl(path + url.hash, {}, true, title);
+      this._openSharedListFromUrl();
+      this._urlSeeded = this._seedFromUrl(ngBoots > 1);
+    } catch (e) { console.warn("[neural] the way back failed:", e); this._writeUrl("/", {}, true); document.title = title; }
+  }
   _applyUser(u) {
     if (!u || typeof u.id !== "string" || !u.id || !this._progressCurrent()) return;
     const changed = this._progressHost.authenticate(this, u);
@@ -9448,14 +9503,16 @@ class Component extends DCLogic {
   // (`_announceArrival`) and stays until the board's next sentence replaces it: the player's next move, the next
   // landing or the roll's end. It never overwrites another held arrival sentence (a shared link's): that visit's join
   // is silent.
-  _joinGuestPractice() {
+  // `bare` (v1.414.0): the account is brand-new (its first pull returned nothing), so the guest's choices come with it, quietly
+  // (`ngProgressGuestChoices`).
+  _joinGuestPractice(bare) {
     const host = this._progressHost;
     if (this._guestJoinTried || !this._progressCurrent() || !host || !host.joinGuest) return;
     // the account's own carry, frozen before a guest's earlier open-rule stamp joins the merge (`ngProgressGuestMerge`):
     // without it a pre-rule belt of the account's would read as after the joined stamp whenever no belt sync has run since
     // the pull (the curriculum still in flight). tests/guest_join_safety.test.mjs R3.
     if (!this._recallCarry && this._recallCarryLive()) this._recallCarry = true;
-    const r = host.joinGuest(this);
+    const r = host.joinGuest(this, bare);
     // once per mounted account: a definite answer ends it; a refusal (a failure) leaves it for the next pull
     if (r.status !== "unavailable") this._guestJoinTried = true;
     if (r.status !== "joined") return;
@@ -9631,8 +9688,19 @@ class Component extends DCLogic {
           for (const sk in cloud.settings) {
             const ct = cAt[sk] != null ? cAt[sk] : cBlob;      // pre-per-key clouds fall back to the blob ts
             const lt = lAt[sk] != null ? lAt[sk] : localAt;
-            // ...and an equal stamp on a modifier's key decided the same on every device (MODS1-R1; `ngModTieTakes`)
-            if (!(sk in merged) || ct > lt || (ct === lt && sk.startsWith(NG_MOD_PREFIX) && ngModTieTakes(merged[sk], cloud.settings[sk]))) { merged[sk] = cloud.settings[sk]; mAt[sk] = ct; }
+            // ...and an equal stamp on a modifier's key decided the same on every device (MODS1-R1; `ngModTieTakes`). Any other
+            // key at TWO STORED STAMPS OF EXACTLY 0 (v1.414.1, SIGNIN-TIE): the value whose key-order-free JSON sorts first
+            // (`ngProgressCanon`), whichever side it is on. Two guests' choices given to one new account on two devices
+            // (`ngProgressGuestChoices`) are the only way two zeros meet. This merge runs on a pull with the cloud's copy as
+            // `cloud`, and between two tabs of one browser with the stored copy in that place (`mergeExternal`), so a rule that
+            // names a side settles nothing: keeping the local value kept each device on its own, taking the incoming one kept a
+            // browser with two tabs on its own, and every pull pushed again. An order on the values gives every caller one
+            // answer. Which guest's choice wins is arbitrary; the account's own stamped choice beats both, always. Only a STORED
+            // 0 counts: a missing stamp's fall-back (a 0 when its blob's time is missing too) stays as it was.
+            // The order is code-unit order on the canonical text (string `<`), never a locale's, which differs between devices.
+            // tests/settings_zero_tie.test.mjs.
+            if (!(sk in merged) || ct > lt || (ct === lt && (sk.startsWith(NG_MOD_PREFIX) ? ngModTieTakes(merged[sk], cloud.settings[sk])
+              : cAt[sk] === 0 && lAt[sk] === 0 && ngProgressCanon(cloud.settings[sk]) < ngProgressCanon(merged[sk])))) { merged[sk] = cloud.settings[sk]; mAt[sk] = ct; }
           }
           this.settings = merged; this._settingsAt = mAt;
 
@@ -9686,7 +9754,10 @@ class Component extends DCLogic {
       // on a browser whose copy lacked the cloud's "Yes", then beat that Yes in this very merge and was pushed
       // (tests/guest_join_safety.test.mjs 11). A failed or offline pull therefore joins nothing, marks nothing and
       // pushes nothing of the guest's; the next successful pull joins. Below: the push carries the joined practice.
-      this._joinGuestPractice();
+      // v1.414.0, round 2 (R1): the guest's choices go only to a BRAND-NEW account, one whose first successful pull returned
+      // nothing at all (`empty`: no row, or the migration's {}). A cloud holding anything, empty settings included, is an account
+      // that exists: it is given no choice at any mount or reload, so a plain reload never changes an account made before this.
+      this._joinGuestPractice(empty);
       this._saveProgress();         // persist verified merge; then push only if the merge differs from what the cloud gave
       // CARD1-S3: after the pull, never before it. A pull that brought in September rows this copy did not hold (another
       // device's, a guest's joined) makes the carry pending at once, so answers given before the next decision cannot hide it
@@ -10084,7 +10155,7 @@ class Component extends DCLogic {
    * rebuild between a press and its release swallows the click). The drawer's belt row went with it (#10: the belt is worn by
    * the avatar now, `_paintYou`); Master the game keeps its own belt row and number.
    * WHILE MASTER THE GAME IS OPEN (#44, #46) the slab stays on screen (challenge-ui.css hid the whole foot there from v1.248.0),
-   * takes the drill foot's background, and reads "n of 20 today's goal · d days to <the next step>" (`_paintGoal`).
+   * takes the drill foot's background, and reads "n of 20 a day · d days to <the next step>" (`_paintGoal`).
    * ITS HOOKS (for the practice card that grows from it, #38): `[data-goal-slab]` (the box), `data-practicing` on it (the
    * same predicate as the panel's `data-practice-page`, written by `_layoutPane`), and `practiceOpen()`.
    */
@@ -10113,12 +10184,13 @@ class Component extends DCLogic {
   }
   /**
    * THE SLAB'S LINE AND THREAD. Shut: "<n> of <goal> · reach today's goal" (#34). While Master the game is open (#44): "<n> of
-   * <goal> today's goal · <d> days to <next>", the next step being the belt line's first ("1st stripe", or a belt, "blue"), and
-   * the days that step's points at this player's own pace (belt-art.src.js `ngBeltPaceOf`, `ngBeltPace`); with no number (or
-   * no pace) there is no "· days" part. THE PACE IS DEFERRED (v1.401.0, U264 a): it comes with the belt's drawing
-   * (`_ensureBeltArt`), which the drawer's opening already asked for, so the days join the count when it lands and never
-   * stand in for anything before. THE LINE NEVER CUTS: it steps its size down, half a pixel at a time, to 10.5 px at most
-   * (#44), measured only when its text or width changed. Written only when it changed (SIDE-R2 M10).
+   * <goal> a day · <d> days to <next>", the next step being the belt line's first ("1st stripe", or a belt, "blue"), and the
+   * days the answers that step still needs at this player's pace, never under the goal (belt-art.src.js `ngBeltForecast`,
+   * v1.413.0: "a day" names the goal as the pace those days hold at; the line's own tooltip says whose pace it is); with no
+   * number (or under 20 things held) there is no "· days" part. THE PACE IS DEFERRED (v1.401.0, U264 a): it comes with the
+   * belt's drawing (`_ensureBeltArt`), which the drawer's opening already asked for, so the days join the count when it lands
+   * and never stand in for anything before. THE LINE NEVER CUTS: it steps its size down, half a pixel at a time, to 10.5 px at
+   * most (#44), measured only when its text or width changed. Written only when it changed (SIDE-R2 M10).
    * NOTE (v1.401.0, the independent reader's L3; no change in that PR): the belt is computed in three places that agree today.
    * `ngRatingRow(this.beltWorn().level, reading-if-its-frame)` is written out here, in `_paintYou` and in `_paintBeltRow`;
    * `ngBeltNextStep` (belt-art.src.js) re-derives the next step that `_beltRowHTML` writes; and `ngBeltAvatarState`
@@ -10130,16 +10202,23 @@ class Component extends DCLogic {
     const box = this._goalSlab(); if (!box) return;
     t = t || this.practiceToday();
     const on = this.practiceOpen(), line = box.querySelector("[data-goal-line]"), b = (x) => "<b>" + x + "</b>";
-    let html = b(t.done) + " of " + b(t.goal) + (on ? " today's goal" : " \u00b7 reach today's goal"), step = null;
+    let html = b(t.done) + " of " + b(t.goal) + (on ? " a day" : " \u00b7 reach today's goal"), tip = "";
     const A = on && this._beltArt;
     if (A) {
       const r = this._beltReading, frame = this._giMode === "nogi" ? "nogi" : "gi";
-      step = A.ngBeltNextStep(ngRatingRow(this.beltWorn().level, r && r.frame === frame ? r : null), NG_BELT_IDS);
-      const d = step && A.ngBeltDays(step.to, A.ngBeltPaceOf(r, this._days, this.practiceGoal(), (x) => this._dayKey(x)));
-      if (d) html += " \u00b7 " + b(d + (d === 1 ? " day" : " days")) + " to " + step.label;
+      const step = A.ngBeltNextStep(ngRatingRow(this.beltWorn().level, r && r.frame === frame ? r : null), NG_BELT_IDS);
+      if (step) {
+        const p = A.ngBeltPaceOf(r, this._days, t.goal, (x) => this._dayKey(x), t.done);
+        const d = A.ngBeltForecast({ to: step.to, points: r.points, items: r.counts.weighted, pace: p.pace, ...this._goalHeld(A, r) });
+        // the points behind the days, and whose pace they hold at, on the line itself (the button's own tooltip says what a press does)
+        tip = step.to + " points to " + step.label;
+        if (d) {
+          const days = d + (d === 1 ? " day" : " days");
+          html += " \u00b7 " + b(days) + " to " + step.label;
+          tip += " \u00b7 " + days + " at " + (p.source === "own" ? "your week's pace, " : "today's goal, ") + Math.round(p.pace) + " a day";
+        }
+      }
     } else if (on) this._ensureBeltArt();
-    // the points behind the days, on the line itself (the button's own tooltip says what a press does)
-    const tip = on && step ? step.to + " points to " + step.label : "";
     if (line && line.title !== tip) line.title = tip;
     box.toggleAttribute("data-practicing", on);
     box.toggleAttribute("data-met", t.done >= t.goal);
@@ -10148,12 +10227,28 @@ class Component extends DCLogic {
     if (line && line._ngHtml !== html) { line._ngHtml = html; line.innerHTML = html; }
     if (line) this._fitGoalLine(line);
   }
+  /**
+   * WHAT THE DAYS READ OF HIS RECORD, once per reading (v1.413.0), as the points on the line are the reading's: `kept`, his number
+   * with everything he holds read as just answered (the rating at day 0, before every row's last), and `due`, the reviews he
+   * owes by day (belt-art.src.js `ngBeltDue`). Only today's count, and the pace with it, moves between two readings. Made when
+   * first asked (the unit harness has no class fields).
+   */
+  _goalHeld(A, r) {
+    if (this._goalHeldOf?.r !== r) this._goalHeldOf = { r, due: A.ngBeltDue(this.srs, this.moves, r.day),
+      kept: ngRatingShare(this._ratingGame(r.frame), { srs: this.srs, stage: this.stage, moves: this.moves, gone: this.stageGone }, 0, this._ratingLiveNow()).points };
+    return this._goalHeldOf;
+  }
+  // ANY OVERFLOW DRAWS THE ELLIPSIS over the last letters, a part of a pixel too, and the slab's box is parts of a pixel wide on a
+  // phone (88% of the screen): so the words' exact width is held against the box's. `scrollWidth` and `clientWidth` round both; until
+  // v1.413.0 they decided it, and with a pixel let stand, which cut the line at about one width in eight (belt-avatar.spec.ts' sweep)
   _fitGoalLine(line) {
-    const w = line.clientWidth; if (!w) return;
+    if (!line.clientWidth) return;
+    const wide = (x) => x.getBoundingClientRect().width, w = wide(line);
     const key = w + "|" + line._ngHtml; if (line._ngFit === key) return;
     line.style.fontSize = "";
+    const words = document.createRange(); words.selectNodeContents(line);
     let px = parseFloat(getComputedStyle(line).fontSize) || 13;
-    while (px > 10.5 && line.scrollWidth > line.clientWidth + 1) { px -= 0.5; line.style.fontSize = px + "px"; }
+    while (px > 10.5 && wide(words) > wide(line)) { px -= 0.5; line.style.fontSize = px + "px"; }
     line._ngFit = key;
   }
   /**
@@ -10241,8 +10336,8 @@ class Component extends DCLogic {
    * compared with what can lie over the map's bottom-left (the reading column, its index, the landing card, its film and
    * stack, the hand's cards, the replay bar), by their measured rects; any of them within 8 px of it hides the player and the
    * play (`data-crowd`, visibility: no layout moves, so nothing feeds back). The drawer open keeps the last answer.
-   * THE LEGEND IS NOT ITS NEIGHBOUR: the interim seat that stood it right of the player (helmet.html, the legend and its win bar
-   * beside him) is dropped in v1.401.0 for the reader's own (the lab's #9 / #35, READER & CHROME v1.390.0: the legend in the
+   * THE LEGEND IS NOT ITS NEIGHBOUR: the interim seat that stood it right of the player (helmet.html, the legend and the win bar
+   * it had then, retired since by WINBAR3, beside him) is dropped in v1.401.0 for the reader's own (the lab's #9 / #35, READER & CHROME v1.390.0: the legend in the
    * map's bottom right, its key gone a few seconds after its first frame), which this branch lands after. The seat reads no legend.
    * NOTE (v1.401.0, the independent reader's L5; no change): the crowd test measures every frame the map moves (a
    * getBoundingClientRect for each listed surface, a getComputedStyle for some), paid only in motion (the loop sleeps after
@@ -15167,9 +15262,9 @@ class Component extends DCLogic {
    *    HELD (`_rewardBare`), so neither the card nor a release the close queued (`clearTimers`' `_rewardAfter`, `_chainEnd`)
    *    shows one on the bare map. Its LIFTERS: a roll beginning (`startRoll`, `rollFromPosition`: `_noticesBack`) and a
    *    reward earned after the close (`queueChallengeReward`). Nothing is lost: the card shows then, whole.
-   *  · THE WIN BAR, MOMENTUM, THE DIM AND THE FLASH (ESC2-R2, the reader of PR #508: F2, F10 and its low notes). The bar kept
-   *    the left roll's marker and "Win NN%" (`adv.shown` had one lifter, `endRound`): now as free roam has it, the marker
-   *    gone and the label "Win". The momentum chip ("×2 momentum · +N%") and its pop stayed top right: `_combo` goes to 0 as
+   *  · THE STATE'S WIN %, MOMENTUM, THE DIM AND THE FLASH (ESC2-R2, the reader of PR #508: F2, F10 and its low notes). The
+   *    left roll's Win % (`_publishWinView`, the film's seat row's figure) is blanked as free roam has it (WINBAR3 retired the
+   *    Win/Lose bar that also printed it). The momentum chip ("×2 momentum · +N%") and its pop stayed top right: `_combo` goes to 0 as
    *    the reference page leaves it (`_leaveRollForReference`). NO ODDS MOVE: `momentumMod` reads `_combo` only in a roll,
    *    and both roll starts zero it already (`startRoll`, `rollFromPosition`: momentum is per roll). The slow-motion dim
    *    (`_slowmo`, ≤1.1 s) and the outcome flash (`flashFx`, ≤1.1 s) stop at the press; the shake and the hit-stop went
@@ -15198,7 +15293,7 @@ class Component extends DCLogic {
     this._chain = null;   // already ended by `clearTimers` (`_chainEnd`); only its fade is left, and none is
     this._rewardBare = true;
     this.holdChallengeReward?.();
-    this._paintWinThermometer(null); if (this.adv) this.adv.shown = false; this._winNow = null;
+    this._publishWinView(null);
     this._combo = 0; this._landPending = false; this._updateComboChip(); this._comboPopEl?.remove(); this._comboPopEl = null;
     this._slowmo = 0; this.flash = null; if (this.fxRef.current) this.fxRef.current.style.opacity = "0";
     if (!this._sessionShown()) this._sessionNodes = null;
@@ -15725,7 +15820,7 @@ class Component extends DCLogic {
    *
    * `/` is untouched, so the first-impression weighted draw (v1.82.3) still owns the front door.
    */
-  _seedFromUrl() {
+  _seedFromUrl(again = ++ngBoots > 1) {
     // THE CLOSED PAGE'S OWN ENTRY (BGCLOSE, v1.294.0): Forward, or Back, onto the entry a press on the bare map wrote
     // (`_closePage`: `ngMap`). A history step remounts the app (above, `ngBoots`), so it is THIS boot that answers it, and
     // by default it would do what the root does: deal a roll at a start position and push that position's address over
@@ -15733,7 +15828,7 @@ class Component extends DCLogic {
     // posture, `_refPage`: no seat, no hand, no roll until a node is pressed) and the board is in free roam.
     // ONLY ON A REMOUNT: history's state outlives a reload, and a reload at the root, like a first load that lands on
     // this entry, does what the root always did.
-    const again = ++ngBoots > 1;
+    // `again` is counted here, once a boot (`_openReturn` asks as the same boot, passing it)
     if (again && typeof history !== "undefined" && history.state?.ngMap) { this._refPage = true; this._roam = true; return false; }
     if (/^\/l\//.test(location.pathname)) return false;
     if (NG_LEGAL_PAGE.test(location.pathname)) return false;   // LEGAL3: the box owns this arrival (opened in boot, before the graph), not the reader
@@ -16986,8 +17081,8 @@ class Component extends DCLogic {
 
   flashFx(delta) {
     if (Math.abs(delta) < 0.02) return;
-    // The legend marker's glow belongs to win-chance changes (`_paintWinThermometer`): one meaning on
-    // that bar. This outcome cue keeps only the gentle, capped global tint (never overwhelming).
+    // The outcome cue is only the gentle, capped global tint (never overwhelming). (Win-chance changes glowed on the legend's
+    // Win/Lose bar until WINBAR3 retired it; nothing replaced that glow.)
     const el = this.fxRef.current; if (!el) return;
     const inten = Math.min(0.26, 0.08 + Math.abs(delta) * 0.5);
     const col = delta > 0 ? "64,132,255" : "232,64,64";
@@ -17002,27 +17097,6 @@ class Component extends DCLogic {
       if (k >= 1) { if (el) el.style.opacity = "0"; this.flash = null; }
       else { if (el) el.style.opacity = String(this.flash.inten * (1 - k) * (1 - k)); this._live("flash"); }
     }
-    this.updateAdvMarker();
-  }
-  updateAdvMarker() {
-    const m = this.legendMarkRef.current; if (!m || !this.adv) return;
-    const dt = this._mdt || 0.016;
-    this.adv.cur += (this.adv.target - this.adv.cur) * (1 - Math.exp(-dt / 0.26));
-    // (SLEEP1) it lands: within 0.005 of its target (the marker's own step, `toFixed(2)`) it IS there, so the bar can sleep.
-    // Production only (`_fr`), like the camera's arrival: test mode eases as it always did (the reader of PR #518)
-    if (Math.abs(this.adv.target - this.adv.cur) < 0.005) { if (this._fr) this.adv.cur = this.adv.target; } else this._live("win");
-    m.style.left = (100 - this.adv.cur).toFixed(2) + "%"; // v1.134.0 (owner): Win rides LEFT now — the scale is mirrored at the writer, the model is untouched
-    m.style.opacity = this.adv.shown ? (this.adv.stale ? "0.35" : "1") : "0";
-    if (this.adv.glow > 0) { this.adv.glow = Math.max(0, this.adv.glow - dt / 0.95); this._live("win"); }
-    const g = this.adv.glow * (this.adv.glowMag || 1);
-    const col = this.adv.sign >= 0 ? "64,132,255" : "232,64,64";
-    m.style.width = (2.5 + 2.4 * g).toFixed(1) + "px";
-    m.style.background = g > 0.15 ? "rgb(" + col + ")" : "#fff";
-    m.style.boxShadow = "0 0 5px rgba(0,0,0,.6)" + (g > 0.02
-      ? ", 0 0 " + (7 + 18 * g).toFixed(0) + "px rgba(" + col + "," + (0.9 * g).toFixed(2) + "), 0 0 " + (3 + 7 * g).toFixed(0) + "px rgba(" + col + "," + g.toFixed(2) + ")"
-      : ", 0 0 3px rgba(255,255,255,.8)");
-    const pt = this.legendPointRef.current;
-    if (pt) { pt.style.borderTopColor = g > 0.15 ? "rgb(" + col + ")" : "#fff"; pt.style.filter = g > 0.02 ? "drop-shadow(0 0 " + (4 + 8 * g).toFixed(0) + "px rgba(" + col + "," + g.toFixed(2) + "))" : "none"; }
   }
   // The drawer overlays phones. Elsewhere the measured pane defines the remaining viewport;
   // retain its width during the close animation, after display:none makes its rect zero.
@@ -17129,61 +17203,33 @@ class Component extends DCLogic {
     if (this.uiShift !== previous) this._reader?.layoutNow();
     // THE LEGEND'S ONE WRITER, every frame, from what is on screen. v1.254.0 (owner, 2026-11-10): the key (Position, Transition,
     // Submission) is "only revealed at the beginning ... a node or an article has not yet been selected and revealed", so it shows on
-    // the map alone (`_mapAlone`) and nowhere else; the win bar stays. (And "the table of contents/index is way more important": the
-    // bar stepped aside where it met the index's box, until UXLAB #35 moved the legend out of the index's column, below.) Hidden, not removed:
-    // `_paintWinThermometer` stays its one writer, `_readerReserve` already skips a hidden bar, and the film's seat row keeps the
-    // figure (`currentWinView`). Nothing here moves either box (the key keeps its place above the bar; the index's height is the
-    // reader's), so the answer cannot feed back into itself.
-    // WINBAR1 (owner, 2026-11-11): and where the bar falls under the reader's column (`barUnder`, measured by the reader's own layout)
-    // it is away too, so the column runs to the bottom edge. Only while that column is on screen: the map alone keeps the bar. Away is
-    // hidden, never unpainted: `_paintWinThermometer` writes it on every decision, so a resize that brings it back shows today's number.
+    // the map alone (`_mapAlone`) and nowhere else. Nothing here moves the key's box (the index's height is the reader's), so the
+    // answer cannot feed back into itself.
     // UXLAB #9, #35 (owner, 2026-12-04): the legend stands in the map's bottom-RIGHT corner (xdc-template.html; the bottom-left is
     // the player's), and its KEY shows for its first 3 seconds on the page, fades, and is then gone for the rest of the visit
     // (`data-gone`): its first frame's time on the app (`_legendAt`, set once), from the frame clock (`this.now`: the page's real
     // time in the rAF loop, paused or not, never going back; the pumped clock in test mode), and the test written here on every
     // frame, so a key drawn again later is gone from its first frame and no animation can replay. Not an `after()` timer:
     // `startRoll` clears those at the intro's end, before 3s. Gone is `visibility:hidden` after the fade (helmet.html): out of
-    // hit-testing and the accessibility tree (§6.1). PR #513's M3 (orchestrator's ruling, 2026-12-07): the live Win/Lose bar is
-    // information, not legend, and stays for the whole roll under its own rules above (WINBAR1 and OFF1; v1.254.0's step aside
-    // for the index went with the bar's place in the index's column). The share cue stands in the same corner on a computer (its
-    // foot 24px up, 44px tall, so it always meets the legend's 30px foot there), so the legend stands 12px ABOVE a cue that shows,
-    // as a phone's cue stands above it: at the bar's own x, so WINBAR1 reads the bar where it always stands. (The first cut stood it
-    // 12px left of the cue, which carried the bar under the column, and WINBAR1 put it away for the whole shared visit from the first
-    // landing: the checker of PR #513's fixes.) A hidden cue has no height; a phone's stylesheet holds the legend at 27px.
+    // hit-testing and the accessibility tree (§6.1). The share cue stands in the same corner on a computer (its foot 24px up, 44px
+    // tall, so it always meets the legend's 30px foot there), so the legend stands 12px ABOVE a cue that shows, as a phone's cue
+    // stands above it. A hidden cue has no height.
+    // WINBAR3 (owner, 2026-12-22: "Retire the bar entirely: with your rule it would never show a number anyway. The Win % on each
+    // move card stays"): the Win/Lose bar this writer also put away (OFF1, WINBAR1, WINPRAC's `_winbarShown`) and faded (WINFADE's
+    // 3 s, `_winAt`) is gone, element and all; the state's own Win % is on the suggested move card and the film's seat row
+    // (`_publishWinView`). Only the key is written here now.
     // THE MAP SLEEPS (SLEEP1, dev v1.388.0): this writer runs only in a frame, so the key's 3 s are asked through `_within` (THE
     // INVENTORY, `startLoop`): a map asleep before they end wakes at them (`due`) and the key goes on time, then the map sleeps
     // again. No boot measured sleeps inside them today (the opening and the first landing keep it awake past them: "/" sleeps at
     // 6.8 s, an article at 3.7 s), so the deadline is the key's own, not a lucky neighbour's. Pinned by map-sleeps.spec.ts ("the
     // legend's key goes 3 s after its first frame, on a map asleep when they end"). Everything else here is written in the frame
-    // that changes it: the bar's and the key's away (the DOM they read wakes the map, `dom`), the step above the cue (its display).
+    // that changes it: the key's away (the DOM it reads wakes the map, `dom`), the step above the cue (its display).
     // THE MAP'S PLAYER (v1.401.0): does something else hold the corner, from what is on screen this frame (`_paintMapYou`)
     this._paintMapYou();
-    const leg = this.legendRef.current, bar = this.legendMarkRef.current?.closest(".ng-winbar"), alone = this._mapAlone(), cue = this.shareCueRef.current.getBoundingClientRect();
+    const leg = this.legendRef.current, alone = this._mapAlone(), cue = this.shareCueRef.current.getBoundingClientRect();
     this._legendAt ||= this.now;   // the first frame's time (a 0 is taken again: one frame later)
     const gone = !this._within(this._legendAt, 3);
     if (leg) { leg.toggleAttribute("data-gone", gone); leg.toggleAttribute("data-away", !alone); leg.parentElement.style.bottom = (cue.height ? this.H - cue.top + 12 : 30) + "px"; }
-    // OFF1: a study has no Win %, so the bar is away for the whole study. WINPRAC (WINBAR2's part 1, 2026-12-17): and wherever
-    // `_winbarShown`, the bar's one answer, says no: practice on screen, the drawer open, and the roll's own term (WINBAR1, as it was)
-    const away = !!this._studyRoll || !this._winbarShown(alone);
-    if (bar) {
-      bar.toggleAttribute("data-away", away);
-      // THE BAR FADES BESIDE A PAGE (WINFADE, owner, 2026-12-15, before the release: "remove the win lose bar, it should fade out
-      // after 3s when other elements are shown like any article things"; then "any article sections"). With any section of a node's
-      // page on screen (`!alone`: Moves, Questions, the film, the article's sections) and the bar not away by the rules above, it
-      // shows for NG_WINBAR_FADE_S and then fades (`data-faded`, helmet.html: .3s, then hidden: out of hit-testing and the
-      // accessibility tree, as away is). The map alone keeps it, as before. ONE TIMER, ONE OWNER (§6.5): this writer, every frame,
-      // holds `_winAt` (when the count began) and the attribute. Its lifters, all named here: a new value (`_winVer`, which only
-      // `_paintWinThermometer` moves: another number, or a new decision's), and the bar coming into view with a page up (`live`
-      // turning true: the page opening over the map alone, or the bar back from away). Nothing else writes either. Not an `after()`
-      // timer (`startRoll` clears those) and not the game clock (a paused roll still fades): the frame clock, asked through
-      // `_within`, so a map asleep before the 3 s end wakes at them (SLEEP1). Opponent Off stays away (OFF1): a fade never shows a bar.
-      // Pinned by e2e/journeys/winbar-fade.spec.ts. This writer also runs off a frame (the pane, the layers, a resize): `now` is
-      // then the present while the map sleeps (`get now`), so a page opened on a map asleep for minutes starts its count there.
-      const live = !alone && !away, v = this._winVer | 0;
-      if (v !== this._winSeen || live && !this._winLive) this._winAt = this.now;
-      this._winSeen = v; this._winLive = live;
-      bar.toggleAttribute("data-faded", live && !this._within(this._winAt, NG_WINBAR_FADE_S));
-    }
     // fade the key out only while option cards actually overlap it; fade back in otherwise
     if (leg && op && !gone) {
       let overlap = false;
@@ -17379,8 +17425,6 @@ class Component extends DCLogic {
     this._lastOutcome = kind;
     // PANE LAW: a round ending does NOT hide the pane (deckReady stays a data-readiness flag).
     this.applyDeckVisibility();
-    if (this.adv) this.adv.shown = false;
-    this._winNow = null;
     this.pulse = null; this.optionIdxs = [];
     const map = {
       // round(hold x 1.5), owner (v1.168.0): "it's too fast in between game end and new roll".
@@ -17920,7 +17964,7 @@ class Component extends DCLogic {
     if (title) this._paintValueSlot(title, snapshot, updating);
     const complete = ["ready", "bounded"].includes(snapshot?.status) && (this._optionCards || []).some(c => !c.opt.threat)
       && (this._optionCards || []).every(c => c.opt.threat || ["ready", "bounded"].includes(this.choiceValueView(c.opt).status));
-    this._paintWinThermometer(complete ? snapshot : null);
+    this._publishWinView(complete ? snapshot : null);
     this._paintCurrentFilmWin();
     if (complete && !this._handTouched && this._autoSortedHand !== this._choiceHandId) {
       this._autoSortedHand = this._choiceHandId;
@@ -17933,47 +17977,25 @@ class Component extends DCLogic {
       this.sortThreatValues();
     }
   }
-  // V(s) ON THE LEGEND THERMOMETER (owner, 2026-09-29). The Win<->Lose bar shows the current
-  // decision's own win chance — the root of the same solve the cards come from — and nothing
-  // else: never the position's dominance, never a stale value dressed as current. INVARIANT: under
-  // max-win the best card's Win chance IS this number (root = backup of the selected action); it
-  // holds only when every own card has a value, which is why `complete` gates the call. Between
-  // decisions the marker keeps the last value, dimmed, until the next one arrives.
-  _paintWinThermometer(snapshot) {
-    if (!this.adv) return;
+  // V(s), THE STATE'S OWN WIN % (owner, 2026-09-29: the win chance is one number, full-game P(win)): the current decision's own win
+  // chance, the root of the same solve the cards come from, and nothing else: never the position's dominance, never a stale value
+  // dressed as current. INVARIANT: under max-win the best card's Win chance IS this number (root = backup of the selected action);
+  // it holds only when every own card has a value, which is why `complete` gates the call. Published once here as a view
+  // (`_winView`), which `currentWinView` hands to its one consumer, the film's seat row (`_paintCurrentFilmWin`). WAS
+  // `_paintWinThermometer`, which also moved the Win/Lose bar's marker, glow and label; WINBAR3 (owner, 2026-12-22) retired the bar,
+  // and this keeps exactly the view the seat row read: the same snapshot, gate, formatter and blank moments.
+  _publishWinView(snapshot) {
     const root = snapshot && snapshot.root, runtime = this.choiceValueRuntime();
-    // The Win/Lose label lives in the marker's own bar (`.ng-winbar`), a SIBLING of the legend key
-    // (`legendRef`), not inside it — looked up from the key, it was never found, and the marker moved
-    // with no number beside it (found by the first full-build run, v1.207.6).
-    const bar = this.legendMarkRef.current && this.legendMarkRef.current.closest(".ng-winbar");
-    const label = bar && bar.querySelector("[data-legend-win]");
-    if (!root || !runtime || !root.outcomes || typeof root.outcomes.win !== "number") {
-      if (this.adv.shown) this.adv.stale = true;
-      this._winView = null;
-      if (label) { label.textContent = "Win"; label.removeAttribute("data-win-chance"); }
-      return;
-    }
+    if (!root || !runtime || !root.outcomes || typeof root.outcomes.win !== "number") { this._winView = null; return; }
     // Formatted by the SAME rule as a card (certified: its outcome enclosure), so the best card and
     // this number can never print differently at a display-bin edge.
     const certified = snapshot.quality && snapshot.quality.numericalStatus === "certified";
     const win = root.outcomes.win, text = runtime.ngChoiceValuePercent(win, certified && root.outcomeBounds ? root.outcomeBounds.win : root.winBounds);
-    const prev = this._winNow;
-    this._winNow = win;
-    this.adv.target = Math.max(2, Math.min(98, win * 100));
-    if (!this.adv.shown) this.adv.cur = this.adv.target;
-    this.adv.shown = true; this.adv.stale = false;
-    if (prev != null && Math.abs(win - prev) >= 0.02) { this.adv.glow = 1; this.adv.sign = win > prev ? 1 : -1; this.adv.glowMag = Math.min(1, Math.abs(win - prev) * 2.8); }
     this._winView = { text, handId: snapshot.handId };
-    // WINFADE: another number, or a new decision's (a move landed, a new roll), brings a faded bar back (`updateUiShift`, the
-    // fade's one writer, reads `_winVer`). Compared with the last NUMBER painted, not `_winView` (blank between decisions), so the
-    // same hand re-solved to the same number is no change.
-    const last = this._winLast;
-    if (!last || last.text !== text || last.handId !== snapshot.handId) { this._winVer = (this._winVer | 0) + 1; this._winLast = this._winView; }
-    if (label) { label.textContent = "Win " + text; label.setAttribute("data-win-chance", text); }
   }
-  // The state's own Win %, V(s), exactly as the win bar prints it: _paintWinThermometer is the one place it is worked out, and this
-  // only hands its view on (§6.5). The film's seat row has asked for it since v1.231.0, and nothing defined it, so the row printed
-  // "—" on every film until v1.253.0 (owner, 2026-11-09: "where's my Win% off of this state i'm in?").
+  // The state's own Win %, V(s): `_publishWinView` is the one place it is worked out, and this only hands its view on (§6.5). The
+  // film's seat row has asked for it since v1.231.0, and nothing defined it, so the row printed "—" on every film until v1.253.0
+  // (owner, 2026-11-09: "where's my Win% off of this state i'm in?").
   currentWinView() { return this._winView || { text: "—", handId: this._choiceHandId }; }
   // THE ONE STATUS SLOT (v1.258.0, the owner's note on U130: "'calculating win chances' shouldn't come into conflict
   // with 'sort by win chances' ... it should only show as a replacement for 'calculating win chances' and should say
@@ -20578,10 +20600,8 @@ class Component extends DCLogic {
   }
   // What the bottom chrome takes from the reader's column: the share cue's top plus one 8px gap, where it falls under it, else nothing
   // (v1.253.0: the 12px floor was the retired shelf's inset, and it cut the article 20px above the fold). WINBAR1 (owner, 2026-11-11:
-  // "why isnt the article content flowing all the way down? ... the win-lose bar shouldn't show for such screens"): the win bar no
-  // longer counts. It reserved its top plus 8 (41px on every phone and tablet) exactly where it fell under the column, and that is
-  // now exactly where it is put away (`barUnder`, reader.src.js; updateUiShift), so counting it could only ever cut the article. Its
-  // computed visibility was no guard: `.ng-winbar[data-away]` turns hidden 0.3s late, and a layout inside that delay kept the 41px.
+  // "why isnt the article content flowing all the way down? ... the win-lose bar shouldn't show for such screens"): the win bar
+  // stopped counting (it reserved its top plus 8, 41px on every phone and tablet); WINBAR3 (2026-12-22) retired the bar itself.
   // The share cue stays: it shows only on a shared link's arrival, and the column ends above it there.
   _readerReserve(horizontal) {
     let bottom = 0;
@@ -20598,7 +20618,8 @@ class Component extends DCLogic {
    *  which puts the left node's article and its index away (U123, `_putReaderAway`: hidden, not collapsed, so the article keeps its
    *  box and only the computed visibility below tells) until the next landing or an article opened on purpose. A page (Principle,
    *  Learning, System) is never put away, so the key stays away while one is open. WINFADE (2026-12-15): and the reader's Moves (the
-   *  hand it adopted), so the answer is "no section of a node's page on screen", the one test the key, WINBAR1 and the fade read. */
+   *  hand it adopted), so the answer is "no section of a node's page on screen". (WINBAR1, WINPRAC and WINFADE's Win/Lose bar read it
+   *  too, until WINBAR3 retired the bar: the key is its one reader.) */
   _mapAlone() {
     const H = this.H || window.innerHeight, row = this.optionsRef.current;
     // WINFADE (owner, 2026-12-15: "any article sections"): the dealt hand, once the reader holds it as its Moves section, counts as
@@ -20612,30 +20633,6 @@ class Component extends DCLogic {
       const r = el.getBoundingClientRect();
       return r.width > 0 && r.height > 0 && r.bottom > 0 && r.top < H && getComputedStyle(el).visibility !== "hidden";
     });
-  }
-  /** WHERE THE WIN BAR MAY SHOW (WINPRAC, the orchestrator's brief WINBAR2, part 1, 2026-12-17). The owner: "the win/lose shouldnt
-   *  be shown when we're solving the daily practice / cards or wtv, it should only show when freely exploring and sidepanel is
-   *  closed, no article visible nor even that 'show article' shows cos none is selected". Measured on v1.404.0, his rule as said
-   *  leaves no state of a roll with the bar (a landing always has a section of its page on screen, and the article stays through
-   *  each move), and the states it keeps (the opening, free roam, a phone's "Show on the map") have no Win % in it; so the roll's
-   *  part waits for his answer, and part 1 ships the rest. (The code says WINPRAC: WINBAR2 is U137 a's name, legend-search.spec.ts.)
-   *  THE BAR'S ONE ANSWER (§6.5), asked only by the legend's writer (`updateUiShift`, beside OFF1's own term) on every frame and on
-   *  every change of the drawer, the layers and the size. Read from the screen on every call: no latch, so no lifter. Away when:
-   *   DRAWER    the drawer is open, whatever it shows: its list, Master the game, a card, a cloze, a checkpoint, a deck, a list's
-   *             drill, the search (`deckShown`). Every practice but one is in it, at both sizes; so is "Show article", a computer's
-   *             practice card's pill, which shows nowhere else.
-   *   LOOK      a cloze's look: the one practice with the drawer shut on it (`_czLookOn`, a phone's). A session kept behind a shut
-   *             drawer is not on screen, and does not count.
-   *   ROLL      THE ROLL'S TERM, as it was (WINBAR1, 11 Nov): a page up puts the bar away only where it falls under the reader's
-   *             column (`barUnder`); beside a page WINFADE fades it 3 s after its value (updateUiShift); the map alone keeps it. PART 2
-   *             IS THIS LINE, by his answer: a) retire the bar: `false`; b) a roll as today: as it stands; c) his rule as said:
-   *             `alone` (and free roam keeping the last Win %, which `_bareMap` clears today).
-   *  The drawer shut onto a page is the bar back from away, one of WINFADE's named lifters: its 3 s start again there (measured at
-   *  1440, Master the game shut onto the roll's landing: shown, then faded 3.5 s on).
-   *  Pinned by e2e/journeys/winbar-states.spec.ts, one test per state, at 1440x900 and 390x631. */
-  _winbarShown(alone = this._mapAlone()) {
-    const roll = alone || !this._reader?.barUnder;   // THE ROLL'S TERM (part 2): a) false · b) as it stands · c) alone
-    return !this.deckShown && !this._czLookOn() && roll;
   }
   /** WHICH PERSPECTIVE THIS CARD SPEAKS FROM — one seam, because two callers ask it (v1.173.0).
    *  The film picks its reel with it and the automatic article picks its guide; when
@@ -21736,7 +21733,7 @@ class Component extends DCLogic {
     // NORMAL IS UNTOUCHED, DRAW FOR DRAW: `ai-skill` is drawn exactly where it was (an Off roll skips it, as "off" always did).
     // What the latch changes, each at its own site: no dice and no miss (`tensionSweep` -> `_studyLand`), so no opponent's
     // turn (reached only from a miss); an escape lands (`enterDefense`); no move budget; a finish ends it quietly
-    // (`_studyFinish`); no threats and no Win % (the two deal sites, `refreshChoiceValues`, the win bar, the film's row); no
+    // (`_studyFinish`); no threats and no Win % (the two deal sites, `refreshChoiceValues`, the film's row); no
     // roll beat reaches challenges or coins (`fx`, NG_STUDY_UNCOUNTED); nothing in Last rolls (`_closeRoll`,
     // `renderRollHistory`, `_renderRollsHome`). The cards the player answers count as they always did. Settings: "Opponent".
     this._studyRoll = !this._beltTest && this.get("difficulty", "normal") === "off";
@@ -22696,7 +22693,7 @@ class Component extends DCLogic {
     // owner's "grow 50-100% more" would be visible for one frame and then undone.
     this.flare(this._stagedTech ? this._stagedTech.idx : this.currentPos, this.ARRIVE_BLOOM);
     if (!first) {
-      // HUD + marker communicate the landing; clear any stale action toast (no duplicate position text). EXCEPT THE
+      // the HUD communicates the landing (the win bar's marker did too, until WINBAR3); clear any stale action toast (no duplicate position text). EXCEPT THE
       // OPPONENT'S SENTENCE'S LAST LINE (OPP1, S3; the orchestrator's point 6: "the banner's last line stays until his next
       // press"): "It fails: you stay in Butterfly Guard, bottom" was written just before this landing (`_chainLine`, on his
       // arrival) and stays until the player's own next line replaces it; hidden here, it would only ever have shown for
@@ -22705,7 +22702,6 @@ class Component extends DCLogic {
       this._chainSaidAt = null;
       if (this.evRef.current && !kept) this.evRef.current.style.opacity = "0";
     }
-    this.setStatus(pos);
     const hkey = this.deckKeyFor(pos).key;
     (this.exploredSet = this.exploredSet || new Set()).add(this.posFamily(pos.t)); // in-memory, this roll only
     // ── A PERSISTED FIELD HAS TO SCHEDULE ITS OWN WRITE ──────────────────────────────────────
@@ -25466,7 +25462,7 @@ class Component extends DCLogic {
   //   legend      (READER & CHROME, v1.395.0, PR #513) the legend's KEY, gone 3 s after its first frame (`_legendAt`,
   //               `updateUiShift`): a `due`, asked through `_within`. The branch's other movers ride the wakers above: the
   //               drawer closed by a press on the map or off the drawer (input; its slide, "pane"), the index's band and fade
-  //               (the reader writes only a change, so `dom` sees nothing at rest; its scroll is input), the Win/Lose bar and the
+  //               (the reader writes only a change, so `dom` sees nothing at rest; its scroll is input), the
   //               legend's step above the share cue (written in the frame, from DOM that wakes it), the 30 and 22.5px names and
   //               the role line (still at rest; the travelling name is "name"). Pinned by map-sleeps.spec.ts, 11 to 13.
   // THE CLOCK WHILE ASLEEP. `this.now` is the frame's time, stamped by `_tick`; code running between frames (a handler, a timer,

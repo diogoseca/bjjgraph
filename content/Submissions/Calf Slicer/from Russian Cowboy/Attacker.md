@@ -185,7 +185,8 @@ description: "Learn to attack with the calf slicer from Russian Cowboy. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/9LhHVcVVGvs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9LhHVcVVGvs",
       "url": "https://www.youtube.com/watch?v=9LhHVcVVGvs",
-      "duration": "PT33S"
+      "duration": "PT33S",
+      "uploadDate": "2017-02-10T05:40:14-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Learn to attack with the calf slicer from Russian Cowboy. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/2YQF94UJuGM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2YQF94UJuGM",
       "url": "https://www.youtube.com/watch?v=2YQF94UJuGM",
-      "duration": "PT68S"
+      "duration": "PT68S",
+      "uploadDate": "2015-11-02T12:52:02-08:00"
     }
   ]
 }
@@ -211,6 +213,8 @@ Attacking with the calf slicer from Russian Cowboy requires precise timing of th
 
 **From Position**: [[Positions/Russian Cowboy]] (Top)
 
+
+**Other side**: [[Submissions/Calf Slicer/from Russian Cowboy/Defender|Calf Slicer from Russian Cowboy as the defender]] · **Both sides**: [[Submissions/Calf Slicer/from Russian Cowboy|Calf Slicer from Russian Cowboy]]
 
 </section>
 

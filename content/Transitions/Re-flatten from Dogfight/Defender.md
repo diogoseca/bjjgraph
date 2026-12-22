@@ -157,7 +157,8 @@ description: "Learn to defend the Re-flatten from Dogfight as the bottom player.
       "thumbnailUrl": "https://i.ytimg.com/vi/RVA8RrRo9N8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RVA8RrRo9N8?start=23",
       "url": "https://www.youtube.com/watch?v=RVA8RrRo9N8",
-      "duration": "PT209S"
+      "duration": "PT209S",
+      "uploadDate": "2019-02-27T14:00:05-08:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Learn to defend the Re-flatten from Dogfight as the bottom player.
 Defending the re-flatten from the dogfight bottom position requires understanding the top player's pressure mechanics and deploying proactive structural defenses before the flattening sequence gains momentum. The bottom player's primary defensive tools are maintaining the depth and angle of their underhook, preserving head position against the crossface, and keeping their posting points wide and mobile to resist the directional hip drive. Early recognition of the re-flatten attempt is critical because the technique becomes exponentially harder to defend once the top player establishes crossface control and begins generating whizzer torque. Successful defense often transitions directly into offensive opportunities as the top player overcommits to the flattening pressure, creating windows for sweeps and back takes.
 
 **Opponent's Starting Position**: [[Positions/Dogfight Position]] (Top)
+
+**Other side**: [[Transitions/Re-flatten from Dogfight/Attacker|Re-flatten from Dogfight as the attacker]] · **Both sides**: [[Transitions/Re-flatten from Dogfight|Re-flatten from Dogfight]]
 
 </section>
 

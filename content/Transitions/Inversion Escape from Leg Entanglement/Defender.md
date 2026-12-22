@@ -160,6 +160,8 @@ As the person maintaining the leg entanglement, your objective is to prevent the
 
 **Opponent's Starting Position**: [[Positions/Leg Entanglement]] (Bottom)
 
+**Other side**: [[Transitions/Inversion Escape from Leg Entanglement/Attacker|Inversion Escape from Leg Entanglement as the attacker]] · **Both sides**: [[Transitions/Inversion Escape from Leg Entanglement|Inversion Escape from Leg Entanglement]]
+
 </section>
 
 

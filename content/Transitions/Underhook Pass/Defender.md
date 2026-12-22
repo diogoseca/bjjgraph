@@ -171,7 +171,8 @@ description: "How to defend against Underhook Pass in BJJ. Recognition cues, def
       "thumbnailUrl": "https://i.ytimg.com/vi/ZP6eavAmATU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZP6eavAmATU",
       "url": "https://www.youtube.com/watch?v=ZP6eavAmATU",
-      "duration": "PT230S"
+      "duration": "PT230S",
+      "uploadDate": "2018-09-19T00:14:11-07:00"
     }
   ]
 }
@@ -186,6 +187,8 @@ description: "How to defend against Underhook Pass in BJJ. Recognition cues, def
 Defending the Underhook Pass from half guard bottom requires understanding the precise sequence of events that lead to being passed and intervening at the earliest possible stage. The pass depends on three sequential achievements by the top player: winning the underhook battle, flattening your posture from side-facing to back-flat, and extracting their trapped leg. Your defensive strategy must target these stages in reverse priority - preventing the underhook is far easier than recovering once flattened. The critical defensive window exists before you are flattened; once both shoulder blades touch the mat with the top player's crossface established, your defensive options narrow dramatically and energy expenditure increases exponentially. Effective defense therefore emphasizes proactive underhook fighting, aggressive frame maintenance, and early intervention rather than reactive escapes from compromised positions.
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Underhook Pass/Attacker|Underhook Pass as the attacker]] · **Both sides**: [[Transitions/Underhook Pass|Underhook Pass]]
 
 </section>
 

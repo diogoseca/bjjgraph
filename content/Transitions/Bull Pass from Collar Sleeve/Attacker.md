@@ -191,7 +191,8 @@ description: "Execute the Bull Pass from Collar Sleeve Guard. Step-by-step guide
       "thumbnailUrl": "https://i.ytimg.com/vi/DMvvqaUfOtw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DMvvqaUfOtw",
       "url": "https://www.youtube.com/watch?v=DMvvqaUfOtw",
-      "duration": "PT127S"
+      "duration": "PT127S",
+      "uploadDate": "2022-03-08T11:21:08-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Execute the Bull Pass from Collar Sleeve Guard. Step-by-step guide
 As the attacker executing the bull pass from collar sleeve guard, your primary objective is to exploit a momentary grip vulnerability to create explosive lateral passing movement that clears the opponent's guard structure. This technique demands precise timing in the grip break to pass transition, decisive commitment to the lateral step, and immediate pressure consolidation once past the leg line. The bull pass succeeds by changing the direction of engagement from the forward-backward battle that characterizes most collar sleeve guard exchanges to a sudden lateral passing angle that the bottom player's grip structure is poorly equipped to defend. Understanding the mechanical relationship between grip control, leg redirection, and lateral movement allows you to execute this pass with minimal energy expenditure while maximizing the element of surprise.
 
 **From Position**: [[Positions/Collar Sleeve Guard]] (Top)
+
+**Other side**: [[Transitions/Bull Pass from Collar Sleeve/Defender|Bull Pass from Collar Sleeve as the defender]] · **Both sides**: [[Transitions/Bull Pass from Collar Sleeve|Bull Pass from Collar Sleeve]]
 
 </section>
 

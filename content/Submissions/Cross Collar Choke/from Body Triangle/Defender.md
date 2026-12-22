@@ -173,7 +173,8 @@ description: "Learn to defend the cross collar choke from body triangle. Recogni
       "thumbnailUrl": "https://i.ytimg.com/vi/QIRF2B9riAA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QIRF2B9riAA",
       "url": "https://www.youtube.com/watch?v=QIRF2B9riAA",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2021-07-20T21:06:01-07:00"
     }
   ]
 }
@@ -189,6 +190,8 @@ Defending the cross collar choke from body triangle is one of the most demanding
 
 **Opponent's Starting Position**: [[Positions/Back Control/Body Triangle]] (Top)
 
+
+**Other side**: [[Submissions/Cross Collar Choke/from Body Triangle/Attacker|Cross Collar Choke from Body Triangle as the attacker]] · **Both sides**: [[Submissions/Cross Collar Choke/from Body Triangle|Cross Collar Choke from Body Triangle]]
 
 </section>
 

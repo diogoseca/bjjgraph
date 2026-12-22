@@ -165,7 +165,8 @@ description: "How to defend against Single Leg X Entry in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/m1nyuMt3IP4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/m1nyuMt3IP4",
       "url": "https://www.youtube.com/watch?v=m1nyuMt3IP4",
-      "duration": "PT80S"
+      "duration": "PT80S",
+      "uploadDate": "2023-10-01T02:40:31-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The defender's advantage lies in mobility and posture. While the bottom player m
 When the entry is partially established, the defender must act decisively rather than passively accept the position. Backstopping to extract the trapped leg, sprawling to flatten the attacker's hips, or circling away from the inside hook are all viable responses, but they must be executed with commitment. Half-measures allow the bottom player to adjust and complete the entry. Understanding which defensive response matches each phase of the entry is the key to consistent success against this increasingly common modern guard technique.
 
 **Opponent's Starting Position**: [[Positions/Seated Guard]] (Bottom)
+
+**Other side**: [[Transitions/Single Leg X Entry/Attacker|Single Leg X Entry as the attacker]] · **Both sides**: [[Transitions/Single Leg X Entry|Single Leg X Entry]]
 
 </section>
 

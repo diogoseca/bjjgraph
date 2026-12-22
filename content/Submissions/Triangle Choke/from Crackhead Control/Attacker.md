@@ -185,7 +185,8 @@ description: "A triangle from Crackhead Control requires changing the two-leg hi
       "thumbnailUrl": "https://i.ytimg.com/vi/03s0m1_Jkxg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/03s0m1_Jkxg",
       "url": "https://www.youtube.com/watch?v=03s0m1_Jkxg",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2011-03-22T03:54:01-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **From Position**: [[Positions/Rubber Guard/Crackhead Control]] (Bottom)
 
+
+**Other side**: [[Submissions/Triangle Choke/from Crackhead Control/Defender|Triangle Choke from Crackhead Control as the defender]] · **Both sides**: [[Submissions/Triangle Choke/from Crackhead Control|Triangle Choke from Crackhead Control]]
 
 </section>
 

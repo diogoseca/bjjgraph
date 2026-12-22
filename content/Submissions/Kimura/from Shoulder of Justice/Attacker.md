@@ -191,7 +191,8 @@ description: "Execute the Kimura from Shoulder of Justice with precision. Step-b
       "thumbnailUrl": "https://i.ytimg.com/vi/g-e2ZrNsoNQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/g-e2ZrNsoNQ",
       "url": "https://www.youtube.com/watch?v=g-e2ZrNsoNQ",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-06-09T15:58:07-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Execute the Kimura from Shoulder of Justice with precision. Step-b
       "thumbnailUrl": "https://i.ytimg.com/vi/awNPX8E6bf4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/awNPX8E6bf4",
       "url": "https://www.youtube.com/watch?v=awNPX8E6bf4",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2016-02-11T10:08:02-08:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Execute the Kimura from Shoulder of Justice with precision. Step-b
       "thumbnailUrl": "https://i.ytimg.com/vi/qbKtgYa_wzk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qbKtgYa_wzk",
       "url": "https://www.youtube.com/watch?v=qbKtgYa_wzk",
-      "duration": "PT68S"
+      "duration": "PT68S",
+      "uploadDate": "2017-11-06T13:33:20-08:00"
     }
   ]
 }
@@ -227,6 +230,8 @@ From the Shoulder of Justice, the Kimura becomes available when your intense jaw
 
 **From Position**: [[Positions/Shoulder of Justice]] (Top)
 
+
+**Other side**: [[Submissions/Kimura/from Shoulder of Justice/Defender|Kimura from Shoulder of Justice as the defender]] · **Both sides**: [[Submissions/Kimura/from Shoulder of Justice|Kimura from Shoulder of Justice]]
 
 </section>
 

@@ -164,7 +164,8 @@ description: "Defend Rubber Guard from top with systematic escape protocols. Lea
       "thumbnailUrl": "https://i.ytimg.com/vi/AvivOVuYcCk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AvivOVuYcCk",
       "url": "https://www.youtube.com/watch?v=AvivOVuYcCk",
-      "duration": "PT131S"
+      "duration": "PT131S",
+      "uploadDate": "2022-10-27T08:32:14-07:00"
     }
   ]
 }
@@ -177,6 +178,8 @@ description: "Defend Rubber Guard from top with systematic escape protocols. Lea
 <section id="overview" class="content-section">
 
 The Rubber Guard from the top perspective represents one of the most challenging defensive scenarios in modern Brazilian Jiu-Jitsu, particularly for practitioners unfamiliar with the specific defensive protocols required to neutralize its unique control mechanisms. When caught in an opponent's Rubber Guard, the top player faces severe posture compromise, arm isolation, and a systematic progression of submission threats that require precise defensive understanding to escape. The fundamental problem begins when the bottom player succeeds in breaking posture and elevating their leg high across the back, trapping the near-side arm against their chest. This creates a locked configuration that removes one of the top player's primary posting bases while simultaneously pulling them into a compromised position vulnerable to triangles, omoplatas, and various specialized submissions. The top player's immediate priority must be preventing the initial leg elevation by maintaining strong posture, keeping elbows tight to the body, and fighting aggressively to control distance in closed guard. Once the Rubber Guard is established, escape becomes significantly more difficult, requiring systematic understanding of how to address the arm trap, recover posture, and ultimately open the guard or pass to a superior position. The key defensive principles involve creating frames with the free hand, preventing the bottom player from advancing through the positional hierarchy (Mission Control to New York to Invisible Collar), and carefully extracting the trapped arm without creating space for submission entries. Understanding the submission sequences available from Rubber Guard is essential for effective defense, as each position within the system has specific submission threats that dictate appropriate defensive responses. The top player must also manage the energy dynamics carefully, as overly aggressive escape attempts often play into the bottom player's strategy by creating the reactions and movements that facilitate submission entries. Success from top in Rubber Guard requires patience, systematic defensive progression, and the technical knowledge to neutralize the position's control mechanisms while avoiding the submission traps that punish common escape attempts.
+
+**Other side**: [[Positions/Rubber Guard/Bottom|Rubber Guard from the bottom]] · **Both sides**: [[Positions/Rubber Guard|Rubber Guard]]
 
 </section>
 

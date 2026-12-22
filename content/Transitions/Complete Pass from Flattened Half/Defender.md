@@ -157,7 +157,8 @@ description: "Defend the guard pass from flattened half guard. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/-S230cttiTk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-S230cttiTk",
       "url": "https://www.youtube.com/watch?v=-S230cttiTk",
-      "duration": "PT690S"
+      "duration": "PT690S",
+      "uploadDate": "2019-11-20T13:55:32-08:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Defend the guard pass from flattened half guard. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/k74zyEn_Z_0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/k74zyEn_Z_0",
       "url": "https://www.youtube.com/watch?v=k74zyEn_Z_0",
-      "duration": "PT396S"
+      "duration": "PT396S",
+      "uploadDate": "2018-07-01T07:18:35-07:00"
     }
   ]
 }
@@ -182,6 +184,8 @@ description: "Defend the guard pass from flattened half guard. Recognition cues,
 As the defender against the Complete Pass from Flattened Half Guard, you are in one of the most challenging defensive scenarios in Brazilian Jiu-Jitsu. Your frames have been collapsed, your back is flat on the mat, and your opponent is working to extract the one remaining barrier that prevents them from achieving full side control. Your defensive strategy must operate on two simultaneous tracks: maintaining the half guard hook that prevents the pass while systematically working to recover frames and escape the flattened position. The critical insight is that simply holding the hook is a losing strategy over time, as a skilled top player will eventually find the angle to extract their leg. Your defense must be active, combining hook retention with frame recovery attempts that force the top player to choose between maintaining their pressure and completing the extraction.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Flattened Half Guard]] (Top)
+
+**Other side**: [[Transitions/Complete Pass from Flattened Half/Attacker|Complete Pass from Flattened Half as the attacker]] · **Both sides**: [[Transitions/Complete Pass from Flattened Half|Complete Pass from Flattened Half]]
 
 </section>
 

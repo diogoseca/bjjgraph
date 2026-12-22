@@ -185,7 +185,8 @@ description: "Sweep from Chill Dog (attacker): Keep the opposing hand on the mat
       "thumbnailUrl": "https://i.ytimg.com/vi/Q2aYW-20B44/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Q2aYW-20B44",
       "url": "https://www.youtube.com/watch?v=Q2aYW-20B44",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2021-03-24T23:22:40-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Sweep from Chill Dog (attacker): Keep the opposing hand on the mat
       "thumbnailUrl": "https://i.ytimg.com/vi/2zillrf6gGs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2zillrf6gGs",
       "url": "https://www.youtube.com/watch?v=2zillrf6gGs",
-      "duration": "PT195S"
+      "duration": "PT195S",
+      "uploadDate": "2021-03-21T18:50:07-07:00"
     }
   ]
 }
@@ -218,6 +220,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 If the chosen sweep cannot be established, return to guard retention with a shoulder frame and a small hip escape after opening the high leg. Preserve room against chest pressure rather than treating the knee hug as proof that a reversal is available.
 
 **From Position**: [[Positions/Rubber Guard/Chill Dog]] (Bottom)
+
+**Other side**: [[Transitions/Sweep from Chill Dog/Defender|Sweep from Chill Dog as the defender]] · **Both sides**: [[Transitions/Sweep from Chill Dog|Sweep from Chill Dog]]
 
 </section>
 

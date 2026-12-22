@@ -53,7 +53,8 @@ description: "Master the Mount position in BJJ. Complete guide to control, submi
       "thumbnailUrl": "https://i.ytimg.com/vi/5Gxj5VQj8bc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5Gxj5VQj8bc",
       "url": "https://www.youtube.com/watch?v=5Gxj5VQj8bc",
-      "duration": "PT184S"
+      "duration": "PT184S",
+      "uploadDate": "2019-11-27T15:03:06-08:00"
     }
   ]
 }
@@ -279,7 +280,7 @@ Understanding Mount from both perspectives is essential for complete grappling d
 
 - **[[Transitions/S-Mount Transition/Attacker|S-Mount Transition]]** (6% of attempts)
 
-- **[[Positions/Mount/Mounted Triangle/Attacker|Mounted Triangle]]** (4% of attempts)
+- **[[Transitions/Mounted Triangle/Attacker|Mounted Triangle]]** (4% of attempts)
 
 - **[[Transitions/Consolidate Mount/Attacker|Consolidate Mount]]** (11% of attempts)
 
@@ -307,7 +308,7 @@ Understanding Mount from both perspectives is essential for complete grappling d
 
 - **[[Transitions/Mount to Modified Mount/Attacker|Mount to Modified Mount]]** (3% of attempts)
 
-- **[[Positions/Gift Wrap/Attacker|Gift Wrap]]** (8% of attempts)
+- **[[Transitions/Gift Wrap/Attacker|Gift Wrap]]** (8% of attempts)
 
 
 ### Common Mistakes

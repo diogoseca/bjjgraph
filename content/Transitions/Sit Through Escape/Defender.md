@@ -159,7 +159,8 @@ description: "How to defend against Sit Through Escape in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/X06h6EJpV24/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/X06h6EJpV24",
       "url": "https://www.youtube.com/watch?v=X06h6EJpV24",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2023-10-25T11:30:20-07:00"
     }
   ]
 }
@@ -178,6 +179,8 @@ Your defensive methodology follows a layered approach. The first layer is preven
 The most effective defense combines constant forward pressure with active hook management. Never allow your hook to become passive or shallow. When you feel the bottom player loading weight onto their hands, immediately increase chest pressure and drive your hooking foot deeper across their thigh. If they begin rotating despite your control, follow their movement by circling in the same direction rather than resisting the rotation—this maintains your positional advantage through the transition and often results in improved back control as they expend energy on a failed escape attempt.
 
 **Opponent's Starting Position**: [[Positions/Crab Ride]] (Bottom)
+
+**Other side**: [[Transitions/Sit Through Escape/Attacker|Sit Through Escape as the attacker]] · **Both sides**: [[Transitions/Sit Through Escape|Sit Through Escape]]
 
 </section>
 

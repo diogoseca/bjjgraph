@@ -192,6 +192,8 @@ Passing diamond guard requires a methodical grip-stripping approach that differs
 
 **From Position**: [[Positions/Closed Guard/Diamond Guard]] (Top)
 
+**Other side**: [[Transitions/Guard Pass from Diamond Guard/Defender|Guard Pass from Diamond Guard as the defender]] · **Both sides**: [[Transitions/Guard Pass from Diamond Guard|Guard Pass from Diamond Guard]]
+
 </section>
 
 

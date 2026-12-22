@@ -185,7 +185,8 @@ description: "How to execute the Arm Drag in BJJ. Attacking perspective with gri
       "thumbnailUrl": "https://i.ytimg.com/vi/Kp3ABmsn1I0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Kp3ABmsn1I0",
       "url": "https://www.youtube.com/watch?v=Kp3ABmsn1I0",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2017-12-01T20:11:57-08:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ The attacking methodology requires understanding that the arm drag is not a stre
 Advanced arm drag attacking integrates setups, feints, and chain reactions into a complete system. Rather than attempting isolated arm drags, you create the conditions for success through preliminary movements like snap downs, push-pull sequences, and level changes that force the opponent to extend or post their arms. When they defend the arm drag, their defensive reaction itself becomes the setup for your next attack, whether that is a re-drag, single leg entry, or front headlock transition.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Arm Drag/Defender|Arm Drag as the defender]] · **Both sides**: [[Transitions/Arm Drag|Arm Drag]]
 
 </section>
 

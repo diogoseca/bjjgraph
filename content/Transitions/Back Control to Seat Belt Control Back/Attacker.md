@@ -191,7 +191,8 @@ description: "Master establishing the seat belt grip from back control in BJJ. S
       "thumbnailUrl": "https://i.ytimg.com/vi/MwxnveKrlxU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MwxnveKrlxU",
       "url": "https://www.youtube.com/watch?v=MwxnveKrlxU",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-05-04T09:41:18-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master establishing the seat belt grip from back control in BJJ. S
 From the attacker's perspective, transitioning from general back control to seat belt configuration is the most important grip upgrade in the back attack system. The seat belt's diagonal over-under structure creates opposing force vectors that prevent the opponent's rotation in either direction, establishing the mechanical foundation for rear naked choke, armbar, and bow and arrow attacks. This transition requires maintaining complete positional control while systematically threading each arm into position, connecting hands, and consolidating the grip before the opponent can exploit the momentary vulnerability inherent in any grip change. The attacker must balance urgency with precision—rushing creates defensive windows, while hesitation allows the opponent to fortify their defensive frames.
 
 **From Position**: [[Positions/Back Control]] (Top)
+
+**Other side**: [[Transitions/Back Control to Seat Belt Control Back/Defender|Back Control to Seat Belt Control Back as the defender]] · **Both sides**: [[Transitions/Back Control to Seat Belt Control Back|Back Control to Seat Belt Control Back]]
 
 </section>
 

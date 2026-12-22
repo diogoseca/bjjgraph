@@ -191,7 +191,8 @@ description: "Master the guard pull from combat base bottom in BJJ. Step-by-step
       "thumbnailUrl": "https://i.ytimg.com/vi/6V7p9Mt2zqY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6V7p9Mt2zqY?start=41",
       "url": "https://www.youtube.com/watch?v=6V7p9Mt2zqY",
-      "duration": "PT273S"
+      "duration": "PT273S",
+      "uploadDate": "2024-01-29T13:04:02-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the guard pull from combat base bottom in BJJ. Step-by-step
 As the attacker executing the guard pull from combat base, your objective is to disrupt the top player's passing platform by closing your guard around their waist. This requires breaking their structural base through strategic grips, creating the necessary hip proximity through controlled movement, and timing your guard closure to catch them during transitions or weight shifts. Your success depends on persistent grip fighting, precise hip escaping, and the ability to recognize and exploit momentary openings in the combat base structure. The guard pull is not a single explosive movement but a systematic sequence of posture breaking, distance closing, and leg wrapping that culminates in established closed guard control.
 
 **From Position**: [[Positions/Combat Base]] (Bottom)
+
+**Other side**: [[Transitions/Pull Guard from Combat Base/Defender|Pull Guard from Combat Base as the defender]] · **Both sides**: [[Transitions/Pull Guard from Combat Base|Pull Guard from Combat Base]]
 
 </section>
 

@@ -162,6 +162,8 @@ The most dangerous moment for the defender is the transition window when the bot
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Open Guard to Deep Half/Attacker|Open Guard to Deep Half as the attacker]] · **Both sides**: [[Transitions/Open Guard to Deep Half|Open Guard to Deep Half]]
+
 </section>
 
 

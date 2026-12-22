@@ -191,7 +191,8 @@ description: "Complete attacking guide for the Toreando Pass from De La Riva Gua
       "thumbnailUrl": "https://i.ytimg.com/vi/XO_i9aiSuHU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XO_i9aiSuHU",
       "url": "https://www.youtube.com/watch?v=XO_i9aiSuHU",
-      "duration": "PT82S"
+      "duration": "PT82S",
+      "uploadDate": "2022-06-05T14:20:48-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Complete attacking guide for the Toreando Pass from De La Riva Gua
       "thumbnailUrl": "https://i.ytimg.com/vi/F3Io4_p10Mg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/F3Io4_p10Mg",
       "url": "https://www.youtube.com/watch?v=F3Io4_p10Mg",
-      "duration": "PT157S"
+      "duration": "PT157S",
+      "uploadDate": "2020-06-12T21:11:27-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Complete attacking guide for the Toreando Pass from De La Riva Gua
 The attacker in the Toreando Pass from De La Riva must execute a precise three-phase sequence: neutralize the DLR control structure, establish bilateral leg control, and complete the pass with explosive lateral movement. The critical insight is that DLR guard depends entirely on the hook-plus-grip system, so systematic dismantling of these controls renders the guard ineffective. The attacker must resist the temptation to rush past the hook removal phase, as attempting to toreando with an active DLR hook creates maximum sweep vulnerability. Instead, the pass should be thought of as a controlled demolition followed by an explosive finishing sprint. Once the grips and hook are cleared, commitment to the lateral passing arc must be total and immediate, as any hesitation allows the guard player to recover their control structure or transition to alternative guards like X-Guard, Single Leg X, or butterfly guard.
 
 **From Position**: [[Positions/De La Riva Guard]] (Top)
+
+**Other side**: [[Transitions/Toreando Pass from De La Riva/Defender|Toreando Pass from De La Riva as the defender]] · **Both sides**: [[Transitions/Toreando Pass from De La Riva|Toreando Pass from De La Riva]]
 
 </section>
 

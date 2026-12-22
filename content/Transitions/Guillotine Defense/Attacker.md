@@ -191,7 +191,8 @@ description: "How to execute Guillotine Defense in BJJ. Complete guide to escapi
       "thumbnailUrl": "https://i.ytimg.com/vi/lvjRNWzKMPc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lvjRNWzKMPc",
       "url": "https://www.youtube.com/watch?v=lvjRNWzKMPc",
-      "duration": "PT27S"
+      "duration": "PT27S",
+      "uploadDate": "2014-12-26T12:30:12-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Guillotine Defense in BJJ. Complete guide to escapi
       "thumbnailUrl": "https://i.ytimg.com/vi/Qb8gtundzPg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Qb8gtundzPg",
       "url": "https://www.youtube.com/watch?v=Qb8gtundzPg",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2018-06-27T10:59:35-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "How to execute Guillotine Defense in BJJ. Complete guide to escapi
 As the person executing the Guillotine Defense, you are caught in a guillotine choke and must systematically dismantle the submission mechanics to escape to a dominant position. This requires addressing the choking pressure at its source - the fulcrum point where opponent's wrist or forearm contacts your neck - while simultaneously creating the structural conditions (hip distance, posture, angle) that make the choke mechanically unsustainable. The defense is not a single explosive movement but a sequential process: first protect, then control the fulcrum, then create distance, then circle and extract. Each step builds on the previous one, and skipping steps leads to failed escapes or tightened chokes. Your goal is not merely survival but conversion to side control top, transforming a defensive crisis into offensive dominance. The best guillotine defenders treat every escape as an opportunity to improve position, driving forward through the defense into an immediate passing sequence.
 
 **From Position**: [[Positions/Front Headlock]] (Bottom)
+
+**Other side**: [[Transitions/Guillotine Defense/Defender|Guillotine Defense as the defender]] · **Both sides**: [[Transitions/Guillotine Defense|Guillotine Defense]]
 
 </section>
 

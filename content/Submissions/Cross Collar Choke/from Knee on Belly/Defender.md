@@ -165,7 +165,8 @@ description: "Defend against the cross collar choke from knee on belly. Complete
       "thumbnailUrl": "https://i.ytimg.com/vi/fN_mU3YAf5c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fN_mU3YAf5c?start=52",
       "url": "https://www.youtube.com/watch?v=fN_mU3YAf5c",
-      "duration": "PT160S"
+      "duration": "PT160S",
+      "uploadDate": "2014-12-20T11:58:24-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend against the cross collar choke from knee on belly. Complete
       "thumbnailUrl": "https://i.ytimg.com/vi/6rMCDkWRlgg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6rMCDkWRlgg",
       "url": "https://www.youtube.com/watch?v=6rMCDkWRlgg",
-      "duration": "PT93S"
+      "duration": "PT93S",
+      "uploadDate": "2020-01-20T19:12:42-08:00"
     }
   ]
 }
@@ -191,6 +193,8 @@ Defending the cross collar choke from knee on belly requires managing two simult
 
 **Opponent's Starting Position**: [[Positions/Knee on Belly]] (Top)
 
+
+**Other side**: [[Submissions/Cross Collar Choke/from Knee on Belly/Attacker|Cross Collar Choke from Knee on Belly as the attacker]] · **Both sides**: [[Submissions/Cross Collar Choke/from Knee on Belly|Cross Collar Choke from Knee on Belly]]
 
 </section>
 

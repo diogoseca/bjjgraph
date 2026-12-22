@@ -51,7 +51,8 @@ description: "Master Seated Guard in BJJ. Complete guide covering entries, trans
       "thumbnailUrl": "https://i.ytimg.com/vi/aomPFOrnW9g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aomPFOrnW9g",
       "url": "https://www.youtube.com/watch?v=aomPFOrnW9g",
-      "duration": "PT392S"
+      "duration": "PT392S",
+      "uploadDate": "2023-02-17T08:00:02-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Seated Guard in BJJ. Complete guide covering entries, trans
       "thumbnailUrl": "https://i.ytimg.com/vi/EmQ8Sloj1Oo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EmQ8Sloj1Oo",
       "url": "https://www.youtube.com/watch?v=EmQ8Sloj1Oo",
-      "duration": "PT412S"
+      "duration": "PT412S",
+      "uploadDate": "2022-12-27T10:30:30-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master Seated Guard in BJJ. Complete guide covering entries, trans
       "thumbnailUrl": "https://i.ytimg.com/vi/H3HHTStUtVs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/H3HHTStUtVs",
       "url": "https://www.youtube.com/watch?v=H3HHTStUtVs",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2022-02-10T11:07:21-08:00"
     }
   ]
 }

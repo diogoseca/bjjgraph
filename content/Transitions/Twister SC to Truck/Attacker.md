@@ -191,7 +191,8 @@ description: "Execute the Twister Side Control to Truck transition with systemat
       "thumbnailUrl": "https://i.ytimg.com/vi/im8KbQUyxLY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/im8KbQUyxLY",
       "url": "https://www.youtube.com/watch?v=im8KbQUyxLY",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2020-11-20T16:10:24-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Execute the Twister Side Control to Truck transition with systemat
 From the attacker's perspective, the Twister Side Control to Truck transition is a deliberate positional escalation that converts partial lateral control into full perpendicular back attack dominance. The attacker already holds Twister Side Control with a leg hook and shoulder pressure, and seeks to deepen this control by threading a figure-four entanglement and rotating behind the opponent to achieve the truck's superior submission platform. The key challenge is executing this multi-phase transition without creating gaps in control that the defender can exploit. Every phase of the rotation must maintain or improve pressure on the opponent, treating the transition as a continuous tightening rather than a discrete positional jump. The attacker's sensitivity to the defender's weight distribution and leg positioning determines the optimal moment to initiate, and the ability to abort and return to TSC if resistance proves too strong distinguishes competent practitioners from those who lose position by overcommitting.
 
 **From Position**: [[Positions/Twister Control/Twister Side Control]] (Top)
+
+**Other side**: [[Transitions/Twister SC to Truck/Defender|Twister SC to Truck as the defender]] · **Both sides**: [[Transitions/Twister SC to Truck|Twister SC to Truck]]
 
 </section>
 

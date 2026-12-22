@@ -191,7 +191,8 @@ description: "Learn to attack with the Kimura from Quarter Guard top position. S
       "thumbnailUrl": "https://i.ytimg.com/vi/E2eGqpQOmd8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/E2eGqpQOmd8",
       "url": "https://www.youtube.com/watch?v=E2eGqpQOmd8",
-      "duration": "PT111S"
+      "duration": "PT111S",
+      "uploadDate": "2012-01-17T10:53:19-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to attack with the Kimura from Quarter Guard top position. S
       "thumbnailUrl": "https://i.ytimg.com/vi/9DGzMd9VjqE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9DGzMd9VjqE",
       "url": "https://www.youtube.com/watch?v=9DGzMd9VjqE",
-      "duration": "PT134S"
+      "duration": "PT134S",
+      "uploadDate": "2020-03-11T09:00:02-07:00"
     }
   ]
 }
@@ -217,6 +219,8 @@ Attacking the Kimura from Quarter Guard requires integrating submission mechanic
 
 **From Position**: [[Positions/Quarter Guard]] (Top)
 
+
+**Other side**: [[Submissions/Kimura/from Quarter Guard/Defender|Kimura from Quarter Guard as the defender]] · **Both sides**: [[Submissions/Kimura/from Quarter Guard|Kimura from Quarter Guard]]
 
 </section>
 

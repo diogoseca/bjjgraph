@@ -165,7 +165,8 @@ description: "How to defend against Anaconda Choke in BJJ. Recognition cues, def
       "thumbnailUrl": "https://i.ytimg.com/vi/N9MbEtAv_Lw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/N9MbEtAv_Lw",
       "url": "https://www.youtube.com/watch?v=N9MbEtAv_Lw",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-06-14T19:53:33-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Anaconda Choke in BJJ. Recognition cues, def
       "thumbnailUrl": "https://i.ytimg.com/vi/SXm9wA1HcvM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SXm9wA1HcvM",
       "url": "https://www.youtube.com/watch?v=SXm9wA1HcvM",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2017-02-15T06:12:01-08:00"
     }
   ]
 }
@@ -192,6 +194,8 @@ Defending the anaconda choke requires immediate recognition and decisive action 
 The critical window for successful defense occurs before the attacker connects their hands on the far side. Once the loop is closed and the attacker begins walking their hips for the roll, escape probability drops dramatically. Defenders must develop sensitivity to the initial arm threading attempt and respond with immediate counter-movement rather than waiting until the choke is locked to begin defending. Understanding that the anaconda attacks from the front differentiates defensive timing from Darce defense, where the arm threads from behind.
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
+
+**Other side**: [[Transitions/Anaconda Choke/Attacker|Anaconda Choke as the attacker]] · **Both sides**: [[Transitions/Anaconda Choke|Anaconda Choke]]
 
 </section>
 

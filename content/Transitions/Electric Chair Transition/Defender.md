@@ -173,7 +173,8 @@ description: "How to defend against Electric Chair Transition in BJJ. Recognitio
       "thumbnailUrl": "https://i.ytimg.com/vi/3A6oRsDf3oU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3A6oRsDf3oU?start=183",
       "url": "https://www.youtube.com/watch?v=3A6oRsDf3oU",
-      "duration": "PT285S"
+      "duration": "PT285S",
+      "uploadDate": "2023-02-16T10:42:41-08:00"
     }
   ]
 }
@@ -192,6 +193,8 @@ The primary defensive strategy centers on denying the underhook and maintaining 
 Understanding the attacker's sequencing is your greatest defensive asset. The transition requires lockdown tension, deep underhook, and ankle control working simultaneously. Disrupting any single element degrades the entire attack chain. Target the weakest link in their sequence - typically the ankle grip, which requires them to release upper body control - and exploit that moment of vulnerability to advance your own position or extract your leg.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Lockdown]] (Bottom)
+
+**Other side**: [[Transitions/Electric Chair Transition/Attacker|Electric Chair Transition as the attacker]] · **Both sides**: [[Transitions/Electric Chair Transition|Electric Chair Transition]]
 
 </section>
 

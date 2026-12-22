@@ -157,7 +157,8 @@ description: "Complete guide to defending against the Overhook Guard pass from b
       "thumbnailUrl": "https://i.ytimg.com/vi/bVDyi54074A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bVDyi54074A?start=30",
       "url": "https://www.youtube.com/watch?v=bVDyi54074A",
-      "duration": "PT299S"
+      "duration": "PT299S",
+      "uploadDate": "2025-05-06T11:07:49-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Complete guide to defending against the Overhook Guard pass from b
 As the defender in the Overhook Guard, your primary objective is to maintain your overhook control and prevent the top player from advancing to side control. Your overhook is a powerful weapon that limits their passing options and creates direct pathways to sweeps and back takes, but only if you actively maintain it and chain attacks. A passive overhook guard player will eventually be passed because the top player can methodically strip the grip and establish pressure. Your defense must be active: constantly threatening sweeps and submissions to force the passer into reactive mode, tightening the overhook when they attempt to strip it, and using hip movement to prevent them from flattening you. When the pass attempt is committed, recognizing which variation they are using determines your optimal counter.
 
 **Opponent's Starting Position**: [[Positions/Overhook Guard]] (Top)
+
+**Other side**: [[Transitions/Pass Overhook Guard/Attacker|Pass Overhook Guard as the attacker]] · **Both sides**: [[Transitions/Pass Overhook Guard|Pass Overhook Guard]]
 
 </section>
 

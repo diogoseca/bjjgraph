@@ -159,7 +159,8 @@ description: "Complete guide to defending the calf slicer from twister side cont
       "thumbnailUrl": "https://i.ytimg.com/vi/UIaZYXwrDJM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UIaZYXwrDJM",
       "url": "https://www.youtube.com/watch?v=UIaZYXwrDJM",
-      "duration": "PT21S"
+      "duration": "PT21S",
+      "uploadDate": "2016-10-24T06:26:50-07:00"
     }
   ]
 }
@@ -175,6 +176,8 @@ Defending the calf slicer from twister side control requires early recognition a
 
 **Opponent's Starting Position**: [[Positions/Twister Control/Twister Side Control]] (Top)
 
+
+**Other side**: [[Submissions/Calf Slicer/from Twister Side Control/Attacker|Calf Slicer from Twister Side Control as the attacker]] · **Both sides**: [[Submissions/Calf Slicer/from Twister Side Control|Calf Slicer from Twister Side Control]]
 
 </section>
 

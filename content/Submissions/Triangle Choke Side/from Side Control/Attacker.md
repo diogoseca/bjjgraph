@@ -191,7 +191,8 @@ description: "How to execute Triangle Choke Side in BJJ. Attacking perspective w
       "thumbnailUrl": "https://i.ytimg.com/vi/OZ0v1pu8gJU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OZ0v1pu8gJU",
       "url": "https://www.youtube.com/watch?v=OZ0v1pu8gJU",
-      "duration": "PT222S"
+      "duration": "PT222S",
+      "uploadDate": "2021-04-24T04:43:49-07:00"
     }
   ]
 }
@@ -211,6 +212,8 @@ The side triangle is particularly valuable in no-gi grappling and MMA contexts w
 
 **From Position**: [[Positions/Side Control]] (Top)
 
+
+**Other side**: [[Submissions/Triangle Choke Side/from Side Control/Defender|Triangle Choke Side from Side Control as the defender]] · **Both sides**: [[Submissions/Triangle Choke Side/from Side Control|Triangle Choke Side from Side Control]]
 
 </section>
 

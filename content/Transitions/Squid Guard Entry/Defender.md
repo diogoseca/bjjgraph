@@ -164,6 +164,8 @@ When prevention fails and the arm wrap is partially or fully established, the de
 
 **Opponent's Starting Position**: [[Positions/Lapel Guard]] (Bottom)
 
+**Other side**: [[Transitions/Squid Guard Entry/Attacker|Squid Guard Entry as the attacker]] · **Both sides**: [[Transitions/Squid Guard Entry|Squid Guard Entry]]
+
 </section>
 
 

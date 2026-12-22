@@ -191,7 +191,8 @@ description: "Learn to execute the Omoplata from Lasso Guard as the attacking bo
       "thumbnailUrl": "https://i.ytimg.com/vi/U_CEhwz8EpQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/U_CEhwz8EpQ",
       "url": "https://www.youtube.com/watch?v=U_CEhwz8EpQ",
-      "duration": "PT48S"
+      "duration": "PT48S",
+      "uploadDate": "2020-07-24T06:59:30-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Learn to execute the Omoplata from Lasso Guard as the attacking bo
 As the attacker executing the Omoplata from Lasso, your primary advantage is that the lasso configuration has already done much of the arm isolation work required for omoplata entries. Your shin is across the opponent's tricep and your sleeve grip controls their wrist, meaning you need only rotate your hips and swing your leg over their shoulder to establish the omoplata. The key challenge lies in creating enough rotational space to clear your leg over the shoulder while maintaining continuous sleeve control. Timing this transition during the opponent's forward weight commitment or posture break dramatically increases success rates, as their own momentum assists your hip rotation. Understanding when to abandon the lasso for the omoplata versus when to maintain lasso control and attack with sweeps is the critical decision-making skill that separates competent attackers from those who telegraph the entry.
 
 **From Position**: [[Positions/Lasso Guard]] (Bottom)
+
+**Other side**: [[Transitions/Omoplata from Lasso/Defender|Omoplata from Lasso as the defender]] · **Both sides**: [[Transitions/Omoplata from Lasso|Omoplata from Lasso]]
 
 </section>
 

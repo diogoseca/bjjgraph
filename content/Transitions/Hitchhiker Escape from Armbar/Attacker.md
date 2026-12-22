@@ -191,7 +191,8 @@ description: "Execute the Hitchhiker Escape from Armbar in BJJ. Step-by-step rot
       "thumbnailUrl": "https://i.ytimg.com/vi/3EG4Gfs30V8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3EG4Gfs30V8",
       "url": "https://www.youtube.com/watch?v=3EG4Gfs30V8",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2019-07-23T21:13:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Execute the Hitchhiker Escape from Armbar in BJJ. Step-by-step rot
       "thumbnailUrl": "https://i.ytimg.com/vi/O9nAcCVqIJU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/O9nAcCVqIJU",
       "url": "https://www.youtube.com/watch?v=O9nAcCVqIJU",
-      "duration": "PT117S"
+      "duration": "PT117S",
+      "uploadDate": "2023-10-05T19:21:15-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Execute the Hitchhiker Escape from Armbar in BJJ. Step-by-step rot
 As the attacker executing the Hitchhiker Escape, your objective is to exploit the single-plane limitation of the armbar by introducing rotation perpendicular to the extension force. The escape begins with rotating the trapped arm so the thumb points toward your own head, then committing to a full-body rotation in that direction using a coordinated hip bridge. Every element of the escape works together: the thumb rotation changes the angle of the elbow joint relative to the opponent's hips, the bridge creates momentum, the free hand controls the opponent's leg to create space, and the body rotation carries you past the danger zone where the armbar is effective. Success requires understanding that this is a whole-body movement, not merely an arm escape. Your hips, core, and legs must drive the rotation while the arm position facilitates extraction through the rotational path you create.
 
 **From Position**: [[Positions/Armbar Control]] (Bottom)
+
+**Other side**: [[Transitions/Hitchhiker Escape from Armbar/Defender|Hitchhiker Escape from Armbar as the defender]] · **Both sides**: [[Transitions/Hitchhiker Escape from Armbar|Hitchhiker Escape from Armbar]]
 
 </section>
 

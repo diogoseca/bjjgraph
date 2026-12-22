@@ -160,6 +160,8 @@ Defending the Shoulder of Justice to Mount transition requires recognizing the e
 
 **Opponent's Starting Position**: [[Positions/Shoulder of Justice]] (Top)
 
+**Other side**: [[Transitions/Shoulder of Justice to Mount/Attacker|Shoulder of Justice to Mount as the attacker]] · **Both sides**: [[Transitions/Shoulder of Justice to Mount|Shoulder of Justice to Mount]]
+
 </section>
 
 

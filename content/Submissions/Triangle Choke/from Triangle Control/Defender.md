@@ -159,7 +159,8 @@ description: "Essential guide to defending and escaping the triangle choke from 
       "thumbnailUrl": "https://i.ytimg.com/vi/YG1S8nMIdjY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YG1S8nMIdjY",
       "url": "https://www.youtube.com/watch?v=YG1S8nMIdjY",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-05-04T12:30:27-07:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "Essential guide to defending and escaping the triangle choke from 
       "thumbnailUrl": "https://i.ytimg.com/vi/iFoVuZVus44/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iFoVuZVus44",
       "url": "https://www.youtube.com/watch?v=iFoVuZVus44",
-      "duration": "PT82S"
+      "duration": "PT82S",
+      "uploadDate": "2023-06-04T12:00:10-07:00"
     },
     {
       "@type": "VideoObject",
@@ -179,7 +181,8 @@ description: "Essential guide to defending and escaping the triangle choke from 
       "thumbnailUrl": "https://i.ytimg.com/vi/sR2rS2dwpNY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sR2rS2dwpNY",
       "url": "https://www.youtube.com/watch?v=sR2rS2dwpNY",
-      "duration": "PT117S"
+      "duration": "PT117S",
+      "uploadDate": "2017-03-22T07:54:41-07:00"
     }
   ]
 }
@@ -197,6 +200,8 @@ Systematic defense requires addressing multiple threats simultaneously rather th
 
 **Opponent's Starting Position**: [[Positions/Triangle Control]] (Bottom)
 
+
+**Other side**: [[Submissions/Triangle Choke/from Triangle Control/Attacker|Triangle Choke from Triangle Control as the attacker]] · **Both sides**: [[Submissions/Triangle Choke/from Triangle Control|Triangle Choke from Triangle Control]]
 
 </section>
 

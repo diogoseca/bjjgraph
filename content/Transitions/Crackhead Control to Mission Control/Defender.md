@@ -165,7 +165,8 @@ description: "Crackhead Control to Mission Control (defender): Avoid extending a
       "thumbnailUrl": "https://i.ytimg.com/vi/AvivOVuYcCk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AvivOVuYcCk",
       "url": "https://www.youtube.com/watch?v=AvivOVuYcCk",
-      "duration": "PT131S"
+      "duration": "PT131S",
+      "uploadDate": "2022-10-27T08:32:14-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Crackhead Control to Mission Control (defender): Avoid extending a
       "thumbnailUrl": "https://i.ytimg.com/vi/5fp5Nh_9jE4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5fp5Nh_9jE4",
       "url": "https://www.youtube.com/watch?v=5fp5Nh_9jE4",
-      "duration": "PT216S"
+      "duration": "PT216S",
+      "uploadDate": "2015-10-10T12:03:44-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Crackhead Control to Mission Control (defender): Avoid extending a
       "thumbnailUrl": "https://i.ytimg.com/vi/c2BJaM0gd6g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/c2BJaM0gd6g",
       "url": "https://www.youtube.com/watch?v=c2BJaM0gd6g",
-      "duration": "PT344S"
+      "duration": "PT344S",
+      "uploadDate": "2014-03-28T00:12:55-07:00"
     }
   ]
 }
@@ -208,6 +211,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 Use the opening between the two high-leg configurations as an early escape opportunity for the shoulder line. Keep the elbow inside before arm isolation develops, and tap if a submission connection is already loaded.
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Crackhead Control]] (Bottom)
+
+**Other side**: [[Transitions/Crackhead Control to Mission Control/Attacker|Crackhead Control to Mission Control as the attacker]] · **Both sides**: [[Transitions/Crackhead Control to Mission Control|Crackhead Control to Mission Control]]
 
 </section>
 

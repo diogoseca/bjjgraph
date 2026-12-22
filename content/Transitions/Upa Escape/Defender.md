@@ -165,7 +165,8 @@ description: "How to defend against the Upa Escape from mount in BJJ. Recognitio
       "thumbnailUrl": "https://i.ytimg.com/vi/0dzzXGjWKWI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0dzzXGjWKWI?start=24",
       "url": "https://www.youtube.com/watch?v=0dzzXGjWKWI",
-      "duration": "PT337S"
+      "duration": "PT337S",
+      "uploadDate": "2022-08-19T07:48:31-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against the Upa Escape from mount in BJJ. Recognitio
 Defending the Upa Escape from the mounted position requires the top player to maintain awareness of the bottom player's trap setups while continuing offensive pressure. The upa is the most fundamental mount escape and will be attempted constantly at all skill levels, making proficiency in its defense a non-negotiable skill for anyone who wants to hold mount effectively. The core defensive principle is base management — maintaining at least three points of contact with the mat at all times, with your weight distributed so that no single arm-and-leg trap can eliminate your ability to post. The defender must balance two competing priorities: staying safe against the upa by maintaining wide base and rearward posture, versus pressing forward to threaten submissions and maintain offensive pressure. Sitting too far back makes the mount passive and opens elbow escape opportunities. Leaning too far forward creates the exact weight shift the upa exploits. The solution is active, dynamic base maintenance where you constantly adjust your posting positions based on the bottom player's trap attempts, using their escape efforts as triggers for submission entries and positional advancement rather than merely absorbing their movement.
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Bottom)
+
+**Other side**: [[Transitions/Upa Escape/Attacker|Upa Escape as the attacker]] · **Both sides**: [[Transitions/Upa Escape|Upa Escape]]
 
 </section>
 

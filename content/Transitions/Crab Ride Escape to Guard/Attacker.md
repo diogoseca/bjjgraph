@@ -197,7 +197,8 @@ description: "Learn to execute the Crab Ride Escape to Guard as the bottom playe
       "thumbnailUrl": "https://i.ytimg.com/vi/-S6bU0mQp1Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-S6bU0mQp1Y",
       "url": "https://www.youtube.com/watch?v=-S6bU0mQp1Y",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2021-07-30T20:26:33-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Learn to execute the Crab Ride Escape to Guard as the bottom playe
 Executing the Crab Ride Escape to Guard requires systematic dismantling of the top player's control architecture. As the person trapped in crab ride bottom, your primary objective is to neutralize the hooking leg, rotate your hips toward the opponent, and establish a guard position that puts you back in an offensive framework. The escape demands patience and precise timing rather than explosive athleticism, making it accessible to practitioners of all body types. Success depends on understanding the top player's control hierarchy and attacking each element in the correct sequence - address the hook before rotating, rotate before pulling into guard. Rushing any phase typically results in the opponent advancing to full back control, which represents the worst-case outcome. The methodical nature of this escape makes it reliable under fatigue, as each phase can be paused and resumed without losing progress.
 
 **From Position**: [[Positions/Crab Ride]] (Bottom)
+
+**Other side**: [[Transitions/Crab Ride Escape to Guard/Defender|Crab Ride Escape to Guard as the defender]] · **Both sides**: [[Transitions/Crab Ride Escape to Guard|Crab Ride Escape to Guard]]
 
 </section>
 

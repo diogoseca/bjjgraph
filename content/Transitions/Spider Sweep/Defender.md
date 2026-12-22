@@ -165,7 +165,8 @@ description: "Learn to defend the Spider Sweep in BJJ. Recognition cues, base ad
       "thumbnailUrl": "https://i.ytimg.com/vi/90yyv729caY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/90yyv729caY",
       "url": "https://www.youtube.com/watch?v=90yyv729caY",
-      "duration": "PT203S"
+      "duration": "PT203S",
+      "uploadDate": "2017-09-05T07:55:46-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Learn to defend the Spider Sweep in BJJ. Recognition cues, base ad
 Defending the Spider Sweep requires the top player to recognize the setup early, maintain proper base fundamentals, and systematically address the bottom player's control points before the sweep can be loaded. The defender must understand that the Spider Sweep relies on three elements working together: the hip angle creating the diagonal force line, the sleeve grip providing the pulling force, and the foot on the bicep providing the pushing force. Removing any one of these three elements prevents the sweep from functioning. The most effective defense combines proactive grip breaking with base adjustments, preventing the sweep from reaching the loading phase rather than trying to resist it once the rotational force is applied. Reactive defense against a fully loaded Spider Sweep is significantly more difficult than early prevention through recognition and systematic grip management.
 
 **Opponent's Starting Position**: [[Positions/Spider Guard]] (Bottom)
+
+**Other side**: [[Transitions/Spider Sweep/Attacker|Spider Sweep as the attacker]] · **Both sides**: [[Transitions/Spider Sweep|Spider Sweep]]
 
 </section>
 

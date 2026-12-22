@@ -191,7 +191,8 @@ description: "Complete guide to executing the Backstep from Worm Guard pass. Lea
       "thumbnailUrl": "https://i.ytimg.com/vi/AAESEsenTuM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AAESEsenTuM?start=139",
       "url": "https://www.youtube.com/watch?v=AAESEsenTuM",
-      "duration": "PT643S"
+      "duration": "PT643S",
+      "uploadDate": "2026-03-24T16:54:31-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete guide to executing the Backstep from Worm Guard pass. Lea
 As the top player executing the backstep from worm guard, your primary objective is to exploit the directional weakness of the lapel wrap by redirecting your trapped leg behind the bottom player's guard structure rather than fighting through the front. The worm guard lapel creates a powerful one-way control mechanism that resists forward extraction but cannot follow backward rotation. Your backstep leverages this asymmetry by stepping in the one direction the wrap cannot track. Success depends on combining upper body control with the stepping motion to prevent the bottom player from chasing your hips and re-establishing tension from a new angle. The key technical challenge is committing fully to the rotation while maintaining enough upper body connection to prevent the back take that becomes available when you turn away from your opponent.
 
 **From Position**: [[Positions/Worm Guard]] (Top)
+
+**Other side**: [[Transitions/Backstep from Worm Guard/Defender|Backstep from Worm Guard as the defender]] · **Both sides**: [[Transitions/Backstep from Worm Guard|Backstep from Worm Guard]]
 
 </section>
 

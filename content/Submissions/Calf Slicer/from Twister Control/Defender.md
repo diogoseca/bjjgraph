@@ -159,7 +159,8 @@ description: "Defend against the calf slicer from twister control. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/UIaZYXwrDJM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UIaZYXwrDJM",
       "url": "https://www.youtube.com/watch?v=UIaZYXwrDJM",
-      "duration": "PT21S"
+      "duration": "PT21S",
+      "uploadDate": "2016-10-24T06:26:50-07:00"
     }
   ]
 }
@@ -175,6 +176,8 @@ Defending against the calf slicer from twister control is exceptionally challeng
 
 **Opponent's Starting Position**: [[Positions/Twister Control]] (Top)
 
+
+**Other side**: [[Submissions/Calf Slicer/from Twister Control/Attacker|Calf Slicer from Twister Control as the attacker]] · **Both sides**: [[Submissions/Calf Slicer/from Twister Control|Calf Slicer from Twister Control]]
 
 </section>
 

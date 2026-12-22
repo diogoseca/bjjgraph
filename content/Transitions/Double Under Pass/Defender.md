@@ -165,7 +165,8 @@ description: "How to defend against Double Under Pass in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/uILaTRBgpG0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uILaTRBgpG0",
       "url": "https://www.youtube.com/watch?v=uILaTRBgpG0",
-      "duration": "PT28S"
+      "duration": "PT28S",
+      "uploadDate": "2018-09-25T18:42:51-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Double Under Pass in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/3DSApDUoliQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3DSApDUoliQ",
       "url": "https://www.youtube.com/watch?v=3DSApDUoliQ",
-      "duration": "PT66S"
+      "duration": "PT66S",
+      "uploadDate": "2021-02-21T22:25:33-08:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "How to defend against Double Under Pass in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/Ad0qtay9IVQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ad0qtay9IVQ",
       "url": "https://www.youtube.com/watch?v=Ad0qtay9IVQ",
-      "duration": "PT130S"
+      "duration": "PT130S",
+      "uploadDate": "2022-05-02T04:45:20-07:00"
     }
   ]
 }
@@ -204,6 +207,8 @@ The defender's primary strategy revolves around three phases: preventing the und
 The key mechanical principle for the defender is that hip mobility defeats chest pressure. Every defensive action should prioritize creating angles and generating hip movement that breaks the passer's alignment. A flat-on-back position with square hips is the worst possible defensive configuration. Angling your body even 30 degrees to one side fundamentally changes the leverage dynamics and opens escape pathways that do not exist when pinned square.
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Top)
+
+**Other side**: [[Transitions/Double Under Pass/Attacker|Double Under Pass as the attacker]] · **Both sides**: [[Transitions/Double Under Pass|Double Under Pass]]
 
 </section>
 

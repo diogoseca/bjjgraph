@@ -197,7 +197,8 @@ description: "Execute the Kimura from Diamond Guard as the bottom player. Step-b
       "thumbnailUrl": "https://i.ytimg.com/vi/rYqsDLsoqYo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rYqsDLsoqYo?start=171",
       "url": "https://www.youtube.com/watch?v=rYqsDLsoqYo",
-      "duration": "PT360S"
+      "duration": "PT360S",
+      "uploadDate": "2019-03-28T15:02:02-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Execute the Kimura from Diamond Guard as the bottom player. Step-b
       "thumbnailUrl": "https://i.ytimg.com/vi/aMW3uuln4P4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aMW3uuln4P4",
       "url": "https://www.youtube.com/watch?v=aMW3uuln4P4",
-      "duration": "PT207S"
+      "duration": "PT207S",
+      "uploadDate": "2010-01-26T13:18:23-08:00"
     }
   ]
 }
@@ -222,6 +224,8 @@ description: "Execute the Kimura from Diamond Guard as the bottom player. Step-b
 The Kimura from Diamond Guard Attacker converts the established overhook control of the diamond frame into a Kimura figure-four grip, using the broken posture and trapped arm as a foundation for a powerful sweep-to-submission sequence. The attack capitalizes on the opponent's compromised structure within diamond guard, where their arm is already controlled and their posture is broken, making the transition to Kimura grip a natural evolution of the existing control. Success requires precise timing during the grip switch from head control to wrist control, maintaining the overhook throughout to prevent the opponent from recovering posture during the brief transition window. The attacker must coordinate hip movement with grip establishment to generate the sweeping force needed to arrive in Kimura Trap top position.
 
 **From Position**: [[Positions/Closed Guard/Diamond Guard]] (Bottom)
+
+**Other side**: [[Transitions/Kimura from Diamond Guard/Defender|Kimura from Diamond Guard as the defender]] · **Both sides**: [[Transitions/Kimura from Diamond Guard|Kimura from Diamond Guard]]
 
 </section>
 

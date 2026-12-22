@@ -197,7 +197,8 @@ description: "Master the Escape Reverse Mount technique from bottom position. Le
       "thumbnailUrl": "https://i.ytimg.com/vi/bNdt6jVatj4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bNdt6jVatj4",
       "url": "https://www.youtube.com/watch?v=bNdt6jVatj4",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2020-09-04T06:17:06-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Master the Escape Reverse Mount technique from bottom position. Le
 As the bottom player trapped in reverse mount, your primary objective is to escape to half guard through systematic hip escapes and turning movements that exploit the inherent instability of your opponent's backward-facing position. The escape begins with neck protection and defensive posture, progresses through angle creation via hip escapes, and culminates in a controlled turn that recovers guard. Success depends on reading your opponent's weight distribution, timing your movements to their adjustments, and maintaining composure under pressure rather than panicking into explosive but poorly timed escape attempts that expose your back to hooks and chokes.
 
 **From Position**: [[Positions/Reverse Mount]] (Bottom)
+
+**Other side**: [[Transitions/Escape Reverse Mount/Defender|Escape Reverse Mount as the defender]] · **Both sides**: [[Transitions/Escape Reverse Mount|Escape Reverse Mount]]
 
 </section>
 

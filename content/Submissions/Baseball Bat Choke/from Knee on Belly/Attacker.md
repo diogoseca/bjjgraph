@@ -191,7 +191,8 @@ description: "Complete attacking guide for the Baseball Bat Choke from Knee on B
       "thumbnailUrl": "https://i.ytimg.com/vi/RxMwGEBoPYw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RxMwGEBoPYw",
       "url": "https://www.youtube.com/watch?v=RxMwGEBoPYw",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2021-12-09T13:00:04-08:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Attacking with the Baseball Bat Choke from Knee on Belly exploits the unique pre
 
 **From Position**: [[Positions/Knee on Belly]] (Top)
 
+
+**Other side**: [[Submissions/Baseball Bat Choke/from Knee on Belly/Defender|Baseball Bat Choke from Knee on Belly as the defender]] · **Both sides**: [[Submissions/Baseball Bat Choke/from Knee on Belly|Baseball Bat Choke from Knee on Belly]]
 
 </section>
 

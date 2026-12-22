@@ -186,6 +186,8 @@ As the bottom player abandoning Hindulotine control, your primary challenge is t
 
 **From Position**: [[Positions/Hindulotine]] (Bottom)
 
+**Other side**: [[Transitions/Guard Recovery from Hindulotine/Defender|Guard Recovery from Hindulotine as the defender]] · **Both sides**: [[Transitions/Guard Recovery from Hindulotine|Guard Recovery from Hindulotine]]
+
 </section>
 
 

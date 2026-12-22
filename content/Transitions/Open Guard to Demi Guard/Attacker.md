@@ -172,6 +172,8 @@ Begin in [[Positions/Open Guard]] bottom with enough room to keep your knees bet
 
 **From Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Open Guard to Demi Guard/Defender|Open Guard to Demi Guard as the defender]] · **Both sides**: [[Transitions/Open Guard to Demi Guard|Open Guard to Demi Guard]]
+
 </section>
 
 

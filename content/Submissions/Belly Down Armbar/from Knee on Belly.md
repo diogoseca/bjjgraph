@@ -51,7 +51,8 @@ description: "Master the belly down armbar finish from knee on belly in BJJ. Com
       "thumbnailUrl": "https://i.ytimg.com/vi/UXPfzHTSCDE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UXPfzHTSCDE",
       "url": "https://www.youtube.com/watch?v=UXPfzHTSCDE",
-      "duration": "PT25S"
+      "duration": "PT25S",
+      "uploadDate": "2023-06-18T19:22:57-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the belly down armbar finish from knee on belly in BJJ. Com
       "thumbnailUrl": "https://i.ytimg.com/vi/EdYFELAO6B0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EdYFELAO6B0",
       "url": "https://www.youtube.com/watch?v=EdYFELAO6B0",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2021-12-30T18:16:28-08:00"
     }
   ]
 }

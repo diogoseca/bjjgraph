@@ -191,7 +191,8 @@ description: "Learn to execute the push knee and reguard escape from Knee on Bel
       "thumbnailUrl": "https://i.ytimg.com/vi/poy0wagXBAU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/poy0wagXBAU",
       "url": "https://www.youtube.com/watch?v=poy0wagXBAU",
-      "duration": "PT17S"
+      "duration": "PT17S",
+      "uploadDate": "2017-07-25T00:23:35-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Learn to execute the push knee and reguard escape from Knee on Bel
 Executing the Push Knee and Reguard escape requires coordinating three simultaneous actions: pushing the opponent's knee off your torso, hip escaping away from the pressure, and inserting your legs to establish guard. As the bottom player, your priority is addressing the knee pressure directly rather than working around it. The technique demands precise hand placement on the opponent's knee, explosive hip escape timing, and disciplined leg insertion to prevent the opponent from advancing to mount during the transition. Success depends on your ability to combine these elements into a single fluid motion rather than executing them sequentially, creating a moment where the opponent's primary control point is displaced while your body has already moved to a position where guard recovery is possible.
 
 **From Position**: [[Positions/Knee on Belly]] (Bottom)
+
+**Other side**: [[Transitions/Push Knee and Reguard from Knee on Belly/Defender|Push Knee and Reguard from Knee on Belly as the defender]] · **Both sides**: [[Transitions/Push Knee and Reguard from Knee on Belly|Push Knee and Reguard from Knee on Belly]]
 
 </section>
 

@@ -140,6 +140,8 @@ As the top player, your tactile cues are the leg pressure migrating upward from 
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard]] (Bottom)
 
+**Other side**: [[Transitions/New York Control Entry from Rubber Guard/Attacker|New York Control Entry from Rubber Guard as the attacker]] · **Both sides**: [[Transitions/New York Control Entry from Rubber Guard|New York Control Entry from Rubber Guard]]
+
 </section>
 
 

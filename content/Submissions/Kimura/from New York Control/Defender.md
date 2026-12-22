@@ -159,7 +159,8 @@ description: "Defend against the Kimura from New York Control position. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/FoAYceaEPLc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FoAYceaEPLc",
       "url": "https://www.youtube.com/watch?v=FoAYceaEPLc",
-      "duration": "PT277S"
+      "duration": "PT277S",
+      "uploadDate": "2022-12-28T13:17:32-08:00"
     }
   ]
 }
@@ -175,6 +176,8 @@ Defending the Kimura from New York Control requires recognizing the transition f
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/New York Control]] (Bottom)
 
+
+**Other side**: [[Submissions/Kimura/from New York Control/Attacker|Kimura from New York Control as the attacker]] · **Both sides**: [[Submissions/Kimura/from New York Control|Kimura from New York Control]]
 
 </section>
 

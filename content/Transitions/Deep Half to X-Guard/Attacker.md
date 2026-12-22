@@ -191,7 +191,8 @@ description: "Learn to execute the Deep Half to X-Guard transition with precise 
       "thumbnailUrl": "https://i.ytimg.com/vi/WWclVTFqucc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WWclVTFqucc?start=24",
       "url": "https://www.youtube.com/watch?v=WWclVTFqucc",
-      "duration": "PT137S"
+      "duration": "PT137S",
+      "uploadDate": "2021-10-23T07:10:33-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Learn to execute the Deep Half to X-Guard transition with precise 
 Executing the Deep Half to X-Guard transition requires precise timing and hip coordination to reconfigure your leg hooks as the opponent's leg becomes available. The key is reading the top player's weight shifts — when they begin pulling their trapped leg backward or adjusting their base to defeat deep half sweeps, this creates the window for X-Guard entry. Your inside leg must thread deep behind their knee before they can fully extract, while your outside leg crosses their hip to complete the X-configuration. Success depends on maintaining continuous control throughout the transition, never allowing a moment where the opponent is free to disengage entirely. The transition should feel like a smooth rotation from underneath positioning to perpendicular X-Guard rather than a scramble for new grips.
 
 **From Position**: [[Positions/Half Guard/Deep Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Deep Half to X-Guard/Defender|Deep Half to X-Guard as the defender]] · **Both sides**: [[Transitions/Deep Half to X-Guard|Deep Half to X-Guard]]
 
 </section>
 

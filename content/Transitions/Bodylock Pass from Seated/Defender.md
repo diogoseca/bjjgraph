@@ -157,7 +157,8 @@ description: "Defend against the Bodylock Pass from Seated Guard with recognitio
       "thumbnailUrl": "https://i.ytimg.com/vi/AdEb7U9e4Z8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AdEb7U9e4Z8",
       "url": "https://www.youtube.com/watch?v=AdEb7U9e4Z8",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2022-09-18T20:08:16-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Defend against the Bodylock Pass from Seated Guard with recognitio
 As the defender facing the Bodylock Pass from Seated Guard, your primary objective is to prevent the attacker from establishing the body lock around your torso. Once the lock is secured with chest-to-chest connection, escape becomes significantly more difficult as the attacker's tight connection neutralizes your leg-based defenses entirely. Early recognition of the pass attempt through the attacker's level change and forward drive is critical for deploying effective countermeasures including forearm frames, hip escapes, and guard transitions that deny the lock or create sweeping opportunities when the attacker overcommits their weight forward.
 
 **Opponent's Starting Position**: [[Positions/Seated Guard]] (Top)
+
+**Other side**: [[Transitions/Bodylock Pass from Seated/Attacker|Bodylock Pass from Seated as the attacker]] · **Both sides**: [[Transitions/Bodylock Pass from Seated|Bodylock Pass from Seated]]
 
 </section>
 

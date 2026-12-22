@@ -52,7 +52,8 @@ description: "Master the Armbar submission in BJJ. Complete guide covering setup
       "thumbnailUrl": "https://i.ytimg.com/vi/N-fwXASdMCQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/N-fwXASdMCQ",
       "url": "https://www.youtube.com/watch?v=N-fwXASdMCQ",
-      "duration": "PT80S"
+      "duration": "PT80S",
+      "uploadDate": "2022-01-01T13:24:03-08:00"
     },
     {
       "@type": "VideoObject",
@@ -62,7 +63,8 @@ description: "Master the Armbar submission in BJJ. Complete guide covering setup
       "thumbnailUrl": "https://i.ytimg.com/vi/XVxTzuJ1F60/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XVxTzuJ1F60",
       "url": "https://www.youtube.com/watch?v=XVxTzuJ1F60",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2021-01-21T11:45:28-08:00"
     },
     {
       "@type": "VideoObject",
@@ -72,7 +74,8 @@ description: "Master the Armbar submission in BJJ. Complete guide covering setup
       "thumbnailUrl": "https://i.ytimg.com/vi/vSmRbpNmf-E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vSmRbpNmf-E",
       "url": "https://www.youtube.com/watch?v=vSmRbpNmf-E",
-      "duration": "PT102S"
+      "duration": "PT102S",
+      "uploadDate": "2022-07-25T12:49:04-07:00"
     }
   ]
 }
@@ -189,7 +192,7 @@ As one of the first submissions taught to beginners and one of the last perfecte
 | [[Submissions/Armbar/from Guard|Closed Guard]] | Bottom | 52% | [[Submissions/Armbar/from Guard/Attacker|Attack →]] | [[Submissions/Armbar/from Guard/Defender|Defend →]] |
 | [[Submissions/Armbar/from Armbar Control|Armbar Control]] | Top | 50% | [[Submissions/Armbar/from Armbar Control/Attacker|Attack →]] | [[Submissions/Armbar/from Armbar Control/Defender|Defend →]] |
 | [[Submissions/Armbar/from Side Control|Side Control]] | Top | 50% | [[Submissions/Armbar/from Side Control/Attacker|Attack →]] | [[Submissions/Armbar/from Side Control/Defender|Defend →]] |
-| [[Submissions/Armbar/Armbar from Triangle Control|Triangle Control]] | Bottom | 50% | [[Submissions/Armbar/Armbar from Triangle Control/Attacker|Attack →]] | [[Submissions/Armbar/Armbar from Triangle Control/Defender|Defend →]] |
+| [[Submissions/Armbar/from Triangle Control|Triangle Control]] | Bottom | 50% | [[Submissions/Armbar/from Triangle Control/Attacker|Attack →]] | [[Submissions/Armbar/from Triangle Control/Defender|Defend →]] |
 | [[Submissions/Armbar/from Mount|Mount]] | Top | 48% | [[Submissions/Armbar/from Mount/Attacker|Attack →]] | [[Submissions/Armbar/from Mount/Defender|Defend →]] |
 | [[Submissions/Armbar/from Technical Mount|Technical Mount]] | Top | 45% | [[Submissions/Armbar/from Technical Mount/Attacker|Attack →]] | [[Submissions/Armbar/from Technical Mount/Defender|Defend →]] |
 

@@ -152,6 +152,8 @@ When defending against the Standing Escape from Reverse X-Guard, the bottom play
 
 **Opponent's Starting Position**: [[Positions/X-Guard/Reverse X-Guard]] (Top)
 
+**Other side**: [[Transitions/Standing Escape from Reverse X-Guard/Attacker|Standing Escape from Reverse X-Guard as the attacker]] · **Both sides**: [[Transitions/Standing Escape from Reverse X-Guard|Standing Escape from Reverse X-Guard]]
+
 </section>
 
 

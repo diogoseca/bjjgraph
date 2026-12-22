@@ -157,7 +157,8 @@ description: "How to prevent and counter the Ashi Garami Escape in BJJ. Retentio
       "thumbnailUrl": "https://i.ytimg.com/vi/TfphXCUTdIk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TfphXCUTdIk?start=237",
       "url": "https://www.youtube.com/watch?v=TfphXCUTdIk",
-      "duration": "PT426S"
+      "duration": "PT426S",
+      "uploadDate": "2020-11-15T05:54:14-08:00"
     }
   ]
 }
@@ -174,6 +175,8 @@ From the defender's perspective (the bottom player maintaining ashi garami), pre
 Effective ashi garami retention demands active grip management, constant hip following to deny the angle your opponent needs, and the tactical awareness to recognize when an escape attempt has created an opportunity to advance up the positional hierarchy to inside ashi, cross ashi, or saddle. The best defenders treat escape attempts not as threats but as opportunities, because the movements required to escape often momentarily expose the heel or create pathways for positional advancement that would not exist against a passive opponent.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami]] (Top)
+
+**Other side**: [[Transitions/Ashi Garami Escape/Attacker|Ashi Garami Escape as the attacker]] · **Both sides**: [[Transitions/Ashi Garami Escape|Ashi Garami Escape]]
 
 </section>
 

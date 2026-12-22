@@ -165,7 +165,8 @@ description: "How to defend against Triangle from Closed Guard in BJJ. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/YG1S8nMIdjY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YG1S8nMIdjY",
       "url": "https://www.youtube.com/watch?v=YG1S8nMIdjY",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-05-04T12:30:27-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Triangle from Closed Guard in BJJ. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/dJOw0ZEyXXc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dJOw0ZEyXXc",
       "url": "https://www.youtube.com/watch?v=dJOw0ZEyXXc",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2018-06-03T09:43:56-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "How to defend against Triangle from Closed Guard in BJJ. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/Z-CsRn4K0vg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Z-CsRn4K0vg",
       "url": "https://www.youtube.com/watch?v=Z-CsRn4K0vg",
-      "duration": "PT48S"
+      "duration": "PT48S",
+      "uploadDate": "2022-08-03T09:02:42-07:00"
     }
   ]
 }
@@ -205,6 +208,8 @@ Successful triangle defense requires understanding the attacker's mechanics in r
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Triangle Choke/from Closed Guard/Attacker|Triangle Choke from Closed Guard as the attacker]] · **Both sides**: [[Submissions/Triangle Choke/from Closed Guard|Triangle Choke from Closed Guard]]
 
 </section>
 

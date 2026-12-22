@@ -191,7 +191,8 @@ description: "How to execute Single Leg Entry in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/cqqrha_4Jy4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cqqrha_4Jy4",
       "url": "https://www.youtube.com/watch?v=cqqrha_4Jy4",
-      "duration": "PT65S"
+      "duration": "PT65S",
+      "uploadDate": "2020-11-16T14:13:50-08:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ The beauty of the single leg entry lies in its versatility and the multiple fini
 From a strategic perspective, the single leg entry represents a crucial bridge between standing grappling and ground work. It allows BJJ practitioners to dictate where the fight takes place, avoiding guard pulls that might give up advantageous positions. The entry phase requires precise timing, proper level change mechanics, and understanding of grip fighting principles. When executed correctly, the single leg entry not only secures a takedown but often provides immediate access to dominant positions or submission opportunities, making it one of the most valuable techniques in modern BJJ.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Single Leg Entry/Defender|Single Leg Entry as the defender]] · **Both sides**: [[Transitions/Single Leg Entry|Single Leg Entry]]
 
 </section>
 

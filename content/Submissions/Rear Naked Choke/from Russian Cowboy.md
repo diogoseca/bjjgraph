@@ -51,7 +51,8 @@ description: "Master the Rear Naked Choke from Russian Cowboy. Learn setup mecha
       "thumbnailUrl": "https://i.ytimg.com/vi/8tdVE2zgjXw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8tdVE2zgjXw?start=36",
       "url": "https://www.youtube.com/watch?v=8tdVE2zgjXw",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2020-07-16T12:59:10-07:00"
     }
   ]
 }

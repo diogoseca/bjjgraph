@@ -143,7 +143,8 @@ description: "Recognize the D'Arce thread and protect the head-and-arm connectio
       "thumbnailUrl": "https://i.ytimg.com/vi/MpBR8-9F28s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MpBR8-9F28s?start=112",
       "url": "https://www.youtube.com/watch?v=MpBR8-9F28s",
-      "duration": "PT195S"
+      "duration": "PT195S",
+      "uploadDate": "2015-02-16T13:43:52-08:00"
     },
     {
       "@type": "VideoObject",
@@ -153,7 +154,8 @@ description: "Recognize the D'Arce thread and protect the head-and-arm connectio
       "thumbnailUrl": "https://i.ytimg.com/vi/cmaIzjv3QG8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cmaIzjv3QG8",
       "url": "https://www.youtube.com/watch?v=cmaIzjv3QG8",
-      "duration": "PT38S"
+      "duration": "PT38S",
+      "uploadDate": "2016-10-14T03:05:48-07:00"
     }
   ]
 }
@@ -169,6 +171,8 @@ Respond as the arm threads under your armpit toward the neck. Keep room around t
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
+
+**Other side**: [[Submissions/Darce Choke/from Side Control/Attacker|Darce Choke from Side Control as the attacker]] · **Both sides**: [[Submissions/Darce Choke/from Side Control|Darce Choke from Side Control]]
 
 </section>
 

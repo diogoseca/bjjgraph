@@ -159,7 +159,8 @@ description: "Prevent guard recovery from your triangle control as the bottom pl
       "thumbnailUrl": "https://i.ytimg.com/vi/2PVYV08GAG8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2PVYV08GAG8",
       "url": "https://www.youtube.com/watch?v=2PVYV08GAG8",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2019-10-22T22:01:22-07:00"
     }
   ]
 }
@@ -174,6 +175,8 @@ description: "Prevent guard recovery from your triangle control as the bottom pl
 As the bottom player maintaining triangle control, your opponent's escape attempt represents a critical challenge to your submission position. The top player will work to establish posture, extract their trapped arm, and eventually recover to closed guard top, neutralizing your submission threat entirely. Your objective is to prevent each phase of their escape—maintain head control to deny posture, re-tighten the triangle angle as they rotate, and transition to armbar or omoplata when the triangle configuration becomes unsustainable. Understanding the escape mechanics allows you to anticipate the top player's movements and apply the precise counter-adjustments that maintain submission danger throughout their recovery attempt.
 
 **Opponent's Starting Position**: [[Positions/Triangle Control]] (Top)
+
+**Other side**: [[Transitions/Guard Recovery from Triangle Control/Attacker|Guard Recovery from Triangle Control as the attacker]] · **Both sides**: [[Transitions/Guard Recovery from Triangle Control|Guard Recovery from Triangle Control]]
 
 </section>
 

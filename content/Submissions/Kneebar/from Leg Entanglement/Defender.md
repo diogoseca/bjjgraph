@@ -159,7 +159,8 @@ description: "How to defend the kneebar from leg entanglement in BJJ. Recognitio
       "thumbnailUrl": "https://i.ytimg.com/vi/wBRG0fY94fs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wBRG0fY94fs",
       "url": "https://www.youtube.com/watch?v=wBRG0fY94fs",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2019-01-25T09:54:07-08:00"
     }
   ]
 }
@@ -179,6 +180,8 @@ Critical safety awareness is paramount. Never attempt explosive rotational escap
 
 **Opponent's Starting Position**: [[Positions/Leg Entanglement]] (Top)
 
+
+**Other side**: [[Submissions/Kneebar/from Leg Entanglement/Attacker|Kneebar from Leg Entanglement as the attacker]] · **Both sides**: [[Submissions/Kneebar/from Leg Entanglement|Kneebar from Leg Entanglement]]
 
 </section>
 

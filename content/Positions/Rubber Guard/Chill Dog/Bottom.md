@@ -158,7 +158,8 @@ description: "Chill Dog bottom perspective: Keep the opposing hand on the mat an
       "thumbnailUrl": "https://i.ytimg.com/vi/_sBB-O8fqP4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_sBB-O8fqP4",
       "url": "https://www.youtube.com/watch?v=_sBB-O8fqP4",
-      "duration": "PT114S"
+      "duration": "PT114S",
+      "uploadDate": "2020-08-16T21:00:09-07:00"
     },
     {
       "@type": "VideoObject",
@@ -168,7 +169,8 @@ description: "Chill Dog bottom perspective: Keep the opposing hand on the mat an
       "thumbnailUrl": "https://i.ytimg.com/vi/kaVklKMW3aw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kaVklKMW3aw",
       "url": "https://www.youtube.com/watch?v=kaVklKMW3aw",
-      "duration": "PT94S"
+      "duration": "PT94S",
+      "uploadDate": "2008-10-26T15:13:47-07:00"
     }
   ]
 }
@@ -189,6 +191,8 @@ Use the forearm near the shoulder line to manage forward pressure; do not let th
 New York supplies the arm isolation; clearing the neck changes the controlling hand and forearm position without abandoning the knee hug. This is a guard exchange with the players facing each other. Keep the knee close to the torso and move from the hip. Release to guard if posture control demands knee torque or if the partner is stacked on the neck.
 
 The knee-hugging arm maintains an overhook around the isolated upper arm as the neck is cleared. Keep the inside forearm between the bodies to manage incoming chest pressure; if that barrier fails, release the high leg before rebuilding an elbow-to-knee shield.
+
+**Other side**: [[Positions/Rubber Guard/Chill Dog/Top|Chill Dog from the top]] · **Both sides**: [[Positions/Rubber Guard/Chill Dog|Chill Dog]]
 
 </section>
 

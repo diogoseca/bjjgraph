@@ -160,6 +160,8 @@ When the bottom Inside Ashi-Garami player attempts to stand up, the defender has
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Standing Up from Inside Ashi/Attacker|Standing Up from Inside Ashi as the attacker]] · **Both sides**: [[Transitions/Standing Up from Inside Ashi|Standing Up from Inside Ashi]]
+
 </section>
 
 

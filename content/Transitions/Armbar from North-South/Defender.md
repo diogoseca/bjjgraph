@@ -173,7 +173,8 @@ description: "How to defend against Armbar from North-South in BJJ. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/GECZ6bciLPk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GECZ6bciLPk?start=28",
       "url": "https://www.youtube.com/watch?v=GECZ6bciLPk",
-      "duration": "PT184S"
+      "duration": "PT184S",
+      "uploadDate": "2021-06-13T16:40:20-07:00"
     }
   ]
 }
@@ -192,6 +193,8 @@ The defensive strategy operates on two timelines: prevention and escape. Prevent
 The most dangerous moment for the defender is during the attacker's hip rotation, when the position transitions from a pin to a submission threat. Recognizing the grip changes and weight shifts that precede this rotation is essential. A defender who reacts at the first sign of arm isolation—before the rotation begins—has significantly higher escape rates than one who waits until the armbar is fully locked in.
 
 **Opponent's Starting Position**: [[Positions/North-South]] (Top)
+
+**Other side**: [[Transitions/Armbar from North-South/Attacker|Armbar from North-South as the attacker]] · **Both sides**: [[Transitions/Armbar from North-South|Armbar from North-South]]
 
 </section>
 

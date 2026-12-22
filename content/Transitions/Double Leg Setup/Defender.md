@@ -173,7 +173,8 @@ description: "How to defend against Double Leg Setup in BJJ. Recognition cues, d
       "thumbnailUrl": "https://i.ytimg.com/vi/0sIifRbIGMc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0sIifRbIGMc",
       "url": "https://www.youtube.com/watch?v=0sIifRbIGMc",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2020-03-20T09:50:06-07:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "How to defend against Double Leg Setup in BJJ. Recognition cues, d
       "thumbnailUrl": "https://i.ytimg.com/vi/hyZLgN2v_qs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hyZLgN2v_qs",
       "url": "https://www.youtube.com/watch?v=hyZLgN2v_qs",
-      "duration": "PT159S"
+      "duration": "PT159S",
+      "uploadDate": "2017-03-14T17:46:09-07:00"
     }
   ]
 }
@@ -198,6 +200,8 @@ description: "How to defend against Double Leg Setup in BJJ. Recognition cues, d
 Defending the double leg setup requires recognizing pre-attack indicators and responding with structured defensive actions before the opponent completes their penetration step. The defender's primary objective is to deny the attacker the conditions they need for a successful entry: proximity, angle, and compromised posture. Early recognition transforms double leg defense from a reactive scramble into a proactive positional battle where the defender can dictate the exchange. The defensive framework operates on a timeline: the earliest interventions (grip denial, distance management, posture maintenance) are the highest percentage and lowest energy cost, while later-stage defenses (sprawling, guillotine counters, whizzer defense) become progressively more difficult and energy-intensive. Understanding this timeline allows the defender to invest their energy at the optimal point in the sequence. At the highest levels, effective double leg defense creates offensive opportunities - a well-timed sprawl leads to front headlock attacks, and a properly executed defensive frame can redirect the exchange into advantageous scrambles where the defender emerges on top.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Double Leg Setup/Attacker|Double Leg Setup as the attacker]] · **Both sides**: [[Transitions/Double Leg Setup|Double Leg Setup]]
 
 </section>
 

@@ -173,7 +173,8 @@ description: "Advance to Chill Dog (defender): Keep the free hand available for 
       "thumbnailUrl": "https://i.ytimg.com/vi/huzjQNiJu7Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/huzjQNiJu7Y",
       "url": "https://www.youtube.com/watch?v=huzjQNiJu7Y",
-      "duration": "PT65S"
+      "duration": "PT65S",
+      "uploadDate": "2020-10-06T07:15:10-07:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "Advance to Chill Dog (defender): Keep the free hand available for 
       "thumbnailUrl": "https://i.ytimg.com/vi/cY1xCIx-9-I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cY1xCIx-9-I",
       "url": "https://www.youtube.com/watch?v=cY1xCIx-9-I",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2017-01-05T22:14:39-08:00"
     }
   ]
 }
@@ -204,6 +206,8 @@ Recover the elbow toward your ribs only when the leg enclosure has slack, rather
 Move through available space with a stable base. Stop and release any trapped neck, shoulder or knee before changing direction; do not force a roll or stack to preserve the route.
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/New York]] (Bottom)
+
+**Other side**: [[Transitions/Advance to Chill Dog/Attacker|Advance to Chill Dog as the attacker]] · **Both sides**: [[Transitions/Advance to Chill Dog|Advance to Chill Dog]]
 
 </section>
 

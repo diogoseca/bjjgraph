@@ -170,7 +170,8 @@ description: "Master Backside 50-50 Bottom in BJJ. Complete guide covering defen
       "thumbnailUrl": "https://i.ytimg.com/vi/RTzSOGlxSWg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RTzSOGlxSWg",
       "url": "https://www.youtube.com/watch?v=RTzSOGlxSWg",
-      "duration": "PT240S"
+      "duration": "PT240S",
+      "uploadDate": "2021-01-08T01:09:51-08:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ In Backside 50-50 Bottom, you are turned away from the opponent behind your trap
 Protect the heel and manage the controlling foot and leg frame before trying to rotate. Work toward freeing the knee line or recovering a facing angle without driving a captured heel through resistance. Their hands and grips may be difficult to see, so respond to changes in leg tension as well as visible cues.
 
 The immediate problem is the leg entanglement and turn restriction. A back take is a separate threat if the opponent releases the entanglement and establishes upper-body control.
+
+**Other side**: [[Positions/Ashi Garami/Backside 50-50/Top|Backside 50-50 from the top]] · **Both sides**: [[Positions/Ashi Garami/Backside 50-50|Backside 50-50]]
 
 </section>
 
@@ -271,11 +274,11 @@ The immediate problem is the leg entanglement and turn restriction. A back take 
 
 **If opponent overcommits to leg attack and releases upper body control:**
 - Execute **[[Transitions/Counter-entangle to 50-50 Guard/Attacker|Counter-entangle to 50-50 Guard]]** → [[Positions/Ashi Garami/50-50 Guard]] (Probability: 55%)
-- Execute **[[Submissions/Heel Hook/Attacker|Heel Hook]]** → [[game-over]] (Probability: 40%)
+- Execute **[[Submissions/Heel Hook|Heel Hook]]** → [[game-over]] (Probability: 40%)
 
 
 **If opponent maintains tight leg entanglement but extends their attacking leg:**
-- Execute **[[Submissions/Heel Hook/Attacker|Heel Hook]]** → [[game-over]] (Probability: 50%)
+- Execute **[[Submissions/Heel Hook|Heel Hook]]** → [[game-over]] (Probability: 50%)
 - Execute **[[Transitions/Straight Ankle Lock Entry/Attacker|Straight Ankle Lock Entry]]** → [[game-over]] (Probability: 45%)
 
 

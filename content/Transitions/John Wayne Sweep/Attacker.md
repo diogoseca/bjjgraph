@@ -185,7 +185,8 @@ description: "John Wayne Sweep (attacker): Contain one opposing leg while keepin
       "thumbnailUrl": "https://i.ytimg.com/vi/kB5XebzuihY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kB5XebzuihY",
       "url": "https://www.youtube.com/watch?v=kB5XebzuihY",
-      "duration": "PT83S"
+      "duration": "PT83S",
+      "uploadDate": "2023-10-10T17:51:17-07:00"
     }
   ]
 }
@@ -208,6 +209,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 Keep the underhooking elbow outside your hip to deny the Darce choke, and use the free hand to prevent a crossface while setting the knee lever. After coming on top, near-side underhook and shoulder pressure help free the head and begin passing the remaining half guard; this continuation follows the reversal rather than replacing it.
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/John Wayne Sweep/Defender|John Wayne Sweep as the defender]] · **Both sides**: [[Transitions/John Wayne Sweep|John Wayne Sweep]]
 
 </section>
 

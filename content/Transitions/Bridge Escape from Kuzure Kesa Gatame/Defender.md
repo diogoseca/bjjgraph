@@ -146,6 +146,8 @@ Defending against the bridge escape from Kuzure Kesa Gatame requires the top pla
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Bridge Escape from Kuzure Kesa Gatame/Attacker|Bridge Escape from Kuzure Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Bridge Escape from Kuzure Kesa Gatame|Bridge Escape from Kuzure Kesa Gatame]]
+
 </section>
 
 

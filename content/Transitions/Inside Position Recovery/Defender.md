@@ -162,6 +162,8 @@ Your defensive strategy centers on constant forward pressure through your should
 
 **Opponent's Starting Position**: [[Positions/Leg Drag Control]] (Bottom)
 
+**Other side**: [[Transitions/Inside Position Recovery/Attacker|Inside Position Recovery as the attacker]] · **Both sides**: [[Transitions/Inside Position Recovery|Inside Position Recovery]]
+
 </section>
 
 

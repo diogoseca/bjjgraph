@@ -51,7 +51,8 @@ description: "Master the Kimura from Guard in BJJ. Complete guide covering setup
       "thumbnailUrl": "https://i.ytimg.com/vi/KAxTmcxGc60/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KAxTmcxGc60",
       "url": "https://www.youtube.com/watch?v=KAxTmcxGc60",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2022-01-29T10:14:17-08:00"
     }
   ]
 }

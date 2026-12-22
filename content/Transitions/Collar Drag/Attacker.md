@@ -185,7 +185,8 @@ description: "How to execute Collar Drag in BJJ. Attacking perspective with setu
       "thumbnailUrl": "https://i.ytimg.com/vi/mzMJN2lwBbk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mzMJN2lwBbk",
       "url": "https://www.youtube.com/watch?v=mzMJN2lwBbk",
-      "duration": "PT65S"
+      "duration": "PT65S",
+      "uploadDate": "2021-03-12T11:50:06-08:00"
     }
   ]
 }
@@ -200,6 +201,8 @@ description: "How to execute Collar Drag in BJJ. Attacking perspective with setu
 The Collar Drag from the attacker's perspective is about converting grip advantages into dominant angles. Your objective is to use the collar or neck grip as a steering wheel that rotates the opponent's upper body while your footwork carries you past their defensive structure to their exposed back. The technique demands commitment—half-measures result in neutral resets or worse. The attacker must coordinate grip pull, hip rotation, and lateral footwork into a single explosive action that overwhelms the opponent's ability to square up and face you. Success depends on disguising your intention through grip fighting, loading tension before the drag, and immediately chaining to back control, single leg, or guard pull based on the opponent's defensive reaction. The collar drag rewards practitioners who understand that standing grappling is about angles, not strength.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Collar Drag/Defender|Collar Drag as the defender]] · **Both sides**: [[Transitions/Collar Drag|Collar Drag]]
 
 </section>
 

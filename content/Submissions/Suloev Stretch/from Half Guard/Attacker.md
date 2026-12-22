@@ -186,7 +186,8 @@ description: "Suloev Stretch from Rear Tripod (attacker): Control the torso from
       "thumbnailUrl": "https://i.ytimg.com/vi/kwS4-kslujQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kwS4-kslujQ",
       "url": "https://www.youtube.com/watch?v=kwS4-kslujQ",
-      "duration": "PT134S"
+      "duration": "PT134S",
+      "uploadDate": "2018-09-09T05:20:59-07:00"
     }
   ]
 }
@@ -211,6 +212,8 @@ Use a cooperative entry and stop at the aligned capture. Never drop onto the str
 
 **From Position**: [[Positions/Back Control]] (Top)
 
+
+**Other side**: [[Submissions/Suloev Stretch/from Half Guard/Defender|Suloev Stretch from Half Guard as the defender]] · **Both sides**: [[Submissions/Suloev Stretch/from Half Guard|Suloev Stretch from Half Guard]]
 
 </section>
 

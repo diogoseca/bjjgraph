@@ -173,7 +173,8 @@ description: "Essential defensive guide against the rear triangle choke finish. 
       "thumbnailUrl": "https://i.ytimg.com/vi/CzylaB3poIo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CzylaB3poIo",
       "url": "https://www.youtube.com/watch?v=CzylaB3poIo",
-      "duration": "PT174S"
+      "duration": "PT174S",
+      "uploadDate": "2024-05-09T09:13:40-07:00"
     }
   ]
 }
@@ -189,6 +190,8 @@ Defending the rear triangle choke from the rear triangle position demands immedi
 
 **Opponent's Starting Position**: [[Positions/Triangle Control/Rear Triangle]] (Top)
 
+
+**Other side**: [[Submissions/Rear Triangle Choke/from Rear Triangle/Attacker|Rear Triangle Choke from Rear Triangle as the attacker]] · **Both sides**: [[Submissions/Rear Triangle Choke/from Rear Triangle|Rear Triangle Choke from Rear Triangle]]
 
 </section>
 

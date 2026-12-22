@@ -152,6 +152,8 @@ From the defender's perspective, the Shoulder of Justice Kimura Setup represents
 
 **Opponent's Starting Position**: [[Positions/Shoulder of Justice]] (Top)
 
+**Other side**: [[Transitions/Shoulder of Justice Kimura Setup/Attacker|Shoulder of Justice Kimura Setup as the attacker]] · **Both sides**: [[Transitions/Shoulder of Justice Kimura Setup|Shoulder of Justice Kimura Setup]]
+
 </section>
 
 

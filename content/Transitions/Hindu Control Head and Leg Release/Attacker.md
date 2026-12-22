@@ -186,6 +186,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **From Position**: [[Positions/Hindulotine]] (Top)
 
+**Other side**: [[Transitions/Hindu Control Head and Leg Release/Defender|Hindu Control Head and Leg Release as the defender]] · **Both sides**: [[Transitions/Hindu Control Head and Leg Release|Hindu Control Head and Leg Release]]
+
 </section>
 
 

@@ -165,7 +165,8 @@ description: "Defend the Technical Mount to Back Control transition in BJJ. Reco
       "thumbnailUrl": "https://i.ytimg.com/vi/NHrpJdU8wCQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NHrpJdU8wCQ",
       "url": "https://www.youtube.com/watch?v=NHrpJdU8wCQ",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2018-09-09T16:26:33-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend the Technical Mount to Back Control transition in BJJ. Reco
 From the defender's perspective, preventing the Technical Mount to Back Control transition is critical because back control represents the single most dangerous position in BJJ with the highest submission finishing rates. The primary challenge is that your natural instinct to turn away from the armbar threat in Technical Mount is exactly what your opponent needs to take your back. Effective defense requires understanding this dilemma and choosing defensive responses that address the armbar without blindly exposing your back. When the back take is already in progress, your defensive window is extremely narrow—you must act before hooks are inserted and seatbelt is fully established, focusing on preventing upper body control and creating scramble opportunities rather than passively accepting back control.
 
 **Opponent's Starting Position**: [[Positions/Mount/Technical Mount]] (Top)
+
+**Other side**: [[Transitions/Technical Mount to Back Control/Attacker|Technical Mount to Back Control as the attacker]] · **Both sides**: [[Transitions/Technical Mount to Back Control|Technical Mount to Back Control]]
 
 </section>
 

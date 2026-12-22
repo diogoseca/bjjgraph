@@ -185,7 +185,8 @@ description: "How to execute Kneebar from Ushiro in BJJ. Attacking perspective w
       "thumbnailUrl": "https://i.ytimg.com/vi/g3j7TZYoW14/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/g3j7TZYoW14?start=36",
       "url": "https://www.youtube.com/watch?v=g3j7TZYoW14",
-      "duration": "PT115S"
+      "duration": "PT115S",
+      "uploadDate": "2023-10-03T21:40:57-07:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ The technique becomes particularly viable when the opponent commits to heel hook
 Strategically, the kneebar from ushiro functions as a chain attack within the leg entanglement system, forcing opponents to defend multiple threat vectors simultaneously. Defenders who focus exclusively on heel hook prevention often neglect proper knee alignment, creating windows for kneebar entry. This dilemma-based approach maximizes offensive efficiency from positions that might otherwise become defensive stalemates when facing sophisticated heel hook defense.
 
 **From Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
+
+**Other side**: [[Transitions/Kneebar from Ushiro/Defender|Kneebar from Ushiro as the defender]] · **Both sides**: [[Transitions/Kneebar from Ushiro|Kneebar from Ushiro]]
 
 </section>
 

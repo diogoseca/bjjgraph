@@ -165,7 +165,8 @@ description: "Complete defender guide for surviving the Inside Sankaku Heel Hook
       "thumbnailUrl": "https://i.ytimg.com/vi/gEEHqiSznS4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gEEHqiSznS4",
       "url": "https://www.youtube.com/watch?v=gEEHqiSznS4",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2019-12-04T13:04:22-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Complete defender guide for surviving the Inside Sankaku Heel Hook
 Defending the Inside Sankaku Heel Hook is one of the most urgent and high-stakes defensive situations in modern grappling. The defender's leg is trapped in the opponent's figure-four entanglement with the heel exposed toward the attacker's centerline, creating immediate submission danger. Unlike many defensive situations where time is an ally, the Inside Sankaku Heel Hook demands immediate action—once the attacker establishes a secure two-on-one grip on the heel, the window for safe escape closes rapidly and the only responsible option becomes tapping. Effective defense requires a layered approach: first protect the heel to prevent grip establishment, then fight any grips that are established, and only then work on positional escape. Understanding this priority sequence is critical because many practitioners reverse the order—attempting to escape the position while neglecting heel protection—and suffer injury when the attacker capitalizes on the exposed heel during the escape attempt.
 
 **Opponent's Starting Position**: [[Positions/Inside Sankaku]] (Top)
+
+**Other side**: [[Transitions/Inside Sankaku Heel Hook/Attacker|Inside Sankaku Heel Hook as the attacker]] · **Both sides**: [[Transitions/Inside Sankaku Heel Hook|Inside Sankaku Heel Hook]]
 
 </section>
 

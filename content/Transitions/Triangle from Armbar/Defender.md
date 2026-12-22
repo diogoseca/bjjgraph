@@ -165,7 +165,8 @@ description: "Learn to defend the Triangle from Armbar transition in BJJ. Recogn
       "thumbnailUrl": "https://i.ytimg.com/vi/jWsd_dZsm-I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jWsd_dZsm-I?start=423",
       "url": "https://www.youtube.com/watch?v=jWsd_dZsm-I",
-      "duration": "PT551S"
+      "duration": "PT551S",
+      "uploadDate": "2018-06-07T13:33:23-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Learn to defend the Triangle from Armbar transition in BJJ. Recogn
       "thumbnailUrl": "https://i.ytimg.com/vi/zwjI3DYP6Z0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zwjI3DYP6Z0",
       "url": "https://www.youtube.com/watch?v=zwjI3DYP6Z0",
-      "duration": "PT212S"
+      "duration": "PT212S",
+      "uploadDate": "2018-05-11T08:18:42-07:00"
     }
   ]
 }
@@ -190,6 +192,8 @@ description: "Learn to defend the Triangle from Armbar transition in BJJ. Recogn
 As the defender facing a Triangle from Armbar transition, you are caught in a dilemma where your armbar defense is being weaponized against you to set up a triangle choke. Your primary recognition window is the moment the attacker begins reconfiguring their legs—this brief transition period represents your best escape opportunity because the attacker's control is temporarily reduced. Understanding that armbar defense postures such as clasped hands, stacking, and arm bending create triangle vulnerability is essential for prevention. Your defensive priority must shift from protecting the elbow to protecting the neck and preventing the triangle lock from being established. Acting decisively during the transition window rather than waiting until after the triangle is fully locked dramatically improves your escape probability and preserves your positional options.
 
 **Opponent's Starting Position**: [[Positions/Armbar Control]] (Top)
+
+**Other side**: [[Transitions/Triangle from Armbar/Attacker|Triangle from Armbar as the attacker]] · **Both sides**: [[Transitions/Triangle from Armbar|Triangle from Armbar]]
 
 </section>
 

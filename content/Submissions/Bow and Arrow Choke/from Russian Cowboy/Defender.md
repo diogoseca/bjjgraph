@@ -151,7 +151,8 @@ description: "Defensive guide against the Bow and Arrow Choke from Russian Cowbo
       "thumbnailUrl": "https://i.ytimg.com/vi/fEWUEDI_ng4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fEWUEDI_ng4",
       "url": "https://www.youtube.com/watch?v=fEWUEDI_ng4",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2021-03-21T11:48:14-07:00"
     }
   ]
 }
@@ -169,6 +170,8 @@ Effective defense operates on a timeline: early-phase defense focuses on grip pr
 
 **Opponent's Starting Position**: [[Positions/Russian Cowboy]] (Top)
 
+
+**Other side**: [[Submissions/Bow and Arrow Choke/from Russian Cowboy/Attacker|Bow and Arrow Choke from Russian Cowboy as the attacker]] · **Both sides**: [[Submissions/Bow and Arrow Choke/from Russian Cowboy|Bow and Arrow Choke from Russian Cowboy]]
 
 </section>
 

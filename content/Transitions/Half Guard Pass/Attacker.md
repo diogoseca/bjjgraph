@@ -185,7 +185,8 @@ description: "How to execute Half Guard Pass in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/IMZ5fz0nmJo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IMZ5fz0nmJo?start=29",
       "url": "https://www.youtube.com/watch?v=IMZ5fz0nmJo",
-      "duration": "PT168S"
+      "duration": "PT168S",
+      "uploadDate": "2015-07-14T12:31:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Half Guard Pass in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/ftsB4fpRROk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ftsB4fpRROk",
       "url": "https://www.youtube.com/watch?v=ftsB4fpRROk",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2017-05-29T14:50:26-07:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "How to execute Half Guard Pass in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/8WbQvytyCX0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8WbQvytyCX0",
       "url": "https://www.youtube.com/watch?v=8WbQvytyCX0",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2023-10-18T07:12:24-07:00"
     }
   ]
 }
@@ -224,6 +227,8 @@ The effectiveness of the half guard pass lies in understanding the bottom player
 Successful half guard passing requires a combination of technical precision, pressure application, and strategic decision-making. The passer must recognize which variation of half guard they're facing (traditional half guard, lockdown, knee shield, deep half, etc.) and adapt their passing strategy accordingly. This technique forms the foundation for more advanced passing systems and represents a critical skill progression from beginner to advanced levels, with success rates improving dramatically as practitioners develop better pressure, timing, and recognition of defensive reactions.
 
 **From Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Half Guard Pass/Defender|Half Guard Pass as the defender]] · **Both sides**: [[Transitions/Half Guard Pass|Half Guard Pass]]
 
 </section>
 

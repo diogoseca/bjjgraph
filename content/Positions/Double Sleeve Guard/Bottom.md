@@ -170,7 +170,8 @@ description: "Master Double Sleeve Guard Bottom in BJJ. Control-focused open gua
       "thumbnailUrl": "https://i.ytimg.com/vi/luF9qQnFU3A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/luF9qQnFU3A",
       "url": "https://www.youtube.com/watch?v=luF9qQnFU3A",
-      "duration": "PT200S"
+      "duration": "PT200S",
+      "uploadDate": "2024-02-07T13:29:08-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Double Sleeve Guard Bottom in BJJ. Control-focused open gua
       "thumbnailUrl": "https://i.ytimg.com/vi/pOlPzquFhS0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pOlPzquFhS0",
       "url": "https://www.youtube.com/watch?v=pOlPzquFhS0",
-      "duration": "PT283S"
+      "duration": "PT283S",
+      "uploadDate": "2019-09-13T12:18:05-07:00"
     }
   ]
 }
@@ -193,6 +195,8 @@ description: "Master Double Sleeve Guard Bottom in BJJ. Control-focused open gua
 <section id="overview" class="content-section">
 
 Double Sleeve Guard Bottom is a fundamental open guard position where the bottom practitioner controls both of the opponent's sleeves while maintaining distance with their feet on the hips or biceps. This position provides excellent control over the opponent's upper body, preventing them from establishing grips or initiating passing sequences while setting up numerous sweep and transition opportunities. The position is particularly effective in gi jiu-jitsu, where the sleeve grips create a strong connection that can be used to manipulate the opponent's posture and balance. Double Sleeve Guard is characterized by its emphasis on grip fighting dominance and distance management. By controlling both sleeves, the bottom player neutralizes the opponent's ability to grip the pants or control the legs, forcing them into a defensive posture. This guard excels at creating off-balancing opportunities and can transition seamlessly into more specialized guards like Spider Guard, Lasso Guard, or De La Riva Guard. The position requires good hip mobility and grip strength but offers a high return on investment for practitioners who develop proficiency with the fundamental sweeps and transitions available from this control position.
+
+**Other side**: [[Positions/Double Sleeve Guard/Top|Double Sleeve Guard from the top]] · **Both sides**: [[Positions/Double Sleeve Guard|Double Sleeve Guard]]
 
 </section>
 

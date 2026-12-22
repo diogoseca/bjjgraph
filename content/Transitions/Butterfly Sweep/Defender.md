@@ -165,7 +165,8 @@ description: "How to defend against Butterfly Sweep in BJJ. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/Wgnw31_o3kk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Wgnw31_o3kk",
       "url": "https://www.youtube.com/watch?v=Wgnw31_o3kk",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2019-05-07T18:33:16-07:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ Defending the butterfly sweep from the top position requires understanding the m
 The defender's strategic framework centers on disrupting the sweep's prerequisites rather than reacting to a fully committed sweep attempt. Once the bottom player has broken your posture, established dominant grips, and loaded your weight onto their hooks, defending becomes exponentially more difficult. Instead, the defender should fight for inside position in the grip exchange, maintain proper hip positioning that distributes weight away from the hooks, and use active passing pressure that keeps the bottom player reactive rather than offensive. When sweep attempts do occur, the defender must recognize the initiation phase early and apply the correct counter based on the specific sweep variation being attempted, whether that means posting to stop the rotation, sprawling to remove weight from hooks, or driving forward to flatten the guard player's posture.
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard]] (Bottom)
+
+**Other side**: [[Transitions/Butterfly Sweep/Attacker|Butterfly Sweep as the attacker]] · **Both sides**: [[Transitions/Butterfly Sweep|Butterfly Sweep]]
 
 </section>
 

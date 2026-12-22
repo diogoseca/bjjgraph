@@ -197,7 +197,8 @@ description: "Execute the Takedown from Standing Guard in BJJ. Level changes, pe
       "thumbnailUrl": "https://i.ytimg.com/vi/4FIPSW38vCA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4FIPSW38vCA?start=49",
       "url": "https://www.youtube.com/watch?v=4FIPSW38vCA",
-      "duration": "PT422S"
+      "duration": "PT422S",
+      "uploadDate": "2023-09-25T12:00:02-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Execute the Takedown from Standing Guard in BJJ. Level changes, pe
 As the attacker executing the Takedown from Standing Guard, your primary objective is converting the standing grip fighting exchange into a dominant ground position through explosive level changes and committed drive-through mechanics. The standing guard context presents unique challenges compared to pure wrestling: your opponent may threaten guillotine chokes during level changes, pull guard reactively to negate your takedown scoring, or use gi grips to stall your forward drive and create counter-offensive opportunities. Success demands integrating wrestling penetration mechanics with BJJ-specific grip management, timing entries to exploit momentary weight distribution shifts or grip transitions, and committing fully to the finish while maintaining head position awareness against front headlock and guillotine counters throughout the entire sequence.
 
 **From Position**: [[Positions/Standing Guard]] (Top)
+
+**Other side**: [[Transitions/Takedown from Standing Guard/Defender|Takedown from Standing Guard as the defender]] · **Both sides**: [[Transitions/Takedown from Standing Guard|Takedown from Standing Guard]]
 
 </section>
 

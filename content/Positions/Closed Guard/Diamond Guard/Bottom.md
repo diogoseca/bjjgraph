@@ -170,7 +170,8 @@ description: "Master Diamond Guard in BJJ. Closed guard variation using overhook
       "thumbnailUrl": "https://i.ytimg.com/vi/oqR6MLjUrd4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oqR6MLjUrd4",
       "url": "https://www.youtube.com/watch?v=oqR6MLjUrd4",
-      "duration": "PT251S"
+      "duration": "PT251S",
+      "uploadDate": "2021-04-17T07:35:54-07:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ Diamond Guard is a specialized closed guard variation where the guard player est
 The position derives its name from the geometric shape formed when the overhook arm, the head-controlling arm, the opponent's trapped arm, and the opponent's head create a diamond-shaped enclosed space. This structure provides exceptional control over the opponent's upper body posture and shoulder alignment, making it nearly impossible for the top player to posture up without first addressing both control points simultaneously.
 
 Diamond Guard transforms standard closed guard into an aggressive submission-hunting platform. The overhook eliminates the opponent's ability to post with their trapped arm, while head control prevents posture recovery. Together, these controls create submission chains: releasing head control opens triangle entries, switching to wrist control opens omoplata rotations, and the overhook itself provides the foundation for kimura attacks. The position rewards patience and systematic combination work, with an inherent energy advantage for the guard player since maintaining the frame requires less effort than escaping it.
+
+**Other side**: [[Positions/Closed Guard/Diamond Guard/Top|Diamond Guard from the top]] · **Both sides**: [[Positions/Closed Guard/Diamond Guard|Diamond Guard]]
 
 </section>
 

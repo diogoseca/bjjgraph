@@ -165,7 +165,8 @@ description: "How to defend against Worm Guard Entry in BJJ. Recognition cues, d
       "thumbnailUrl": "https://i.ytimg.com/vi/h-BN0Hpx13o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/h-BN0Hpx13o?start=128",
       "url": "https://www.youtube.com/watch?v=h-BN0Hpx13o",
-      "duration": "PT717S"
+      "duration": "PT717S",
+      "uploadDate": "2022-03-28T11:00:05-07:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ Defending the Worm Guard Entry requires understanding that the bottom player nee
 When prevention fails and the bottom player begins threading, your options narrow but remain effective if timed correctly. Backstep immediately to remove your lead leg from the threading channel, strip the lapel grip before it connects to their shin, or drive heavy forward pressure to compress the space they need. Each counter creates a different positional outcome, so choose based on your passing style and the specific stage of the entry. The critical window is between the moment the lapel passes under your thigh and the moment it connects to their shin—once tension is established in a complete Worm Guard weave, defensive options become significantly more difficult and energy-intensive.
 
 **Opponent's Starting Position**: [[Positions/Lapel Guard]] (Bottom)
+
+**Other side**: [[Transitions/Worm Guard Entry/Attacker|Worm Guard Entry as the attacker]] · **Both sides**: [[Transitions/Worm Guard Entry|Worm Guard Entry]]
 
 </section>
 

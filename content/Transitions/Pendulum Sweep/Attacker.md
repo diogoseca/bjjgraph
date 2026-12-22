@@ -185,7 +185,8 @@ description: "How to execute Pendulum Sweep in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/YniHtIW_xbM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YniHtIW_xbM",
       "url": "https://www.youtube.com/watch?v=YniHtIW_xbM",
-      "duration": "PT22S"
+      "duration": "PT22S",
+      "uploadDate": "2015-04-24T17:16:16-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Pendulum Sweep in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/N_VFW8Yd0jI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/N_VFW8Yd0jI",
       "url": "https://www.youtube.com/watch?v=N_VFW8Yd0jI",
-      "duration": "PT126S"
+      "duration": "PT126S",
+      "uploadDate": "2020-11-11T10:30:35-08:00"
     }
   ]
 }
@@ -210,6 +212,8 @@ description: "How to execute Pendulum Sweep in BJJ. Attacking perspective with s
 The Pendulum Sweep is a fundamental and highly effective attack from closed guard that exploits the opponent's defensive posture when they post their hand to the mat. Named for the pendulum-like leg motion that generates sweeping momentum, this technique is one of the first sweeps taught to beginners due to its mechanical efficiency and high success rate. The sweep works by creating a powerful lever system using your legs while controlling the opponent's upper body, making it extremely difficult to defend once properly initiated. Unlike many sweeps that require breaking the opponent's posture forward, the Pendulum Sweep actually works best when the opponent maintains upright posture or even leans back, making it an ideal complement to other closed guard attacks. The technique's effectiveness comes from the combination of hip movement, proper gripping, and the pendulum motion of the outside leg, which creates overwhelming rotational force that dumps the opponent directly into mount position. Mastering this sweep provides practitioners with a reliable path from defensive bottom position to dominant top position.
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Pendulum Sweep/Defender|Pendulum Sweep as the defender]] · **Both sides**: [[Transitions/Pendulum Sweep|Pendulum Sweep]]
 
 </section>
 

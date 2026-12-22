@@ -185,7 +185,8 @@ description: "How to execute Long Step Around Ringworm in BJJ. Attacking perspec
       "thumbnailUrl": "https://i.ytimg.com/vi/gJkAst5TRYs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gJkAst5TRYs",
       "url": "https://www.youtube.com/watch?v=gJkAst5TRYs",
-      "duration": "PT468S"
+      "duration": "PT468S",
+      "uploadDate": "2026-02-14T15:23:42-08:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ This technique employs an exaggerated long step to change the passing angle dram
 Strategically, this pass is most effective when you recognize that direct clearing of the ringworm configuration would require excessive energy expenditure. Rather than engaging in a prolonged grip-fighting battle to remove multiple lapel wraps, the long step accepts the configuration's existence and navigates around it. This approach preserves energy and catches opponents who have invested heavily in establishing complex lapel systems, as they often don't anticipate passes that simply bypass their control structure.
 
 **From Position**: [[Positions/Lapel Guard]] (Top)
+
+**Other side**: [[Transitions/Long Step Around Ringworm/Defender|Long Step Around Ringworm as the defender]] · **Both sides**: [[Transitions/Long Step Around Ringworm|Long Step Around Ringworm]]
 
 </section>
 

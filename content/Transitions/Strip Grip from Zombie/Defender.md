@@ -157,7 +157,8 @@ description: "Strip Grip from Zombie (defender): Maintain posture control while 
       "thumbnailUrl": "https://i.ytimg.com/vi/OIr4wDxl-Ys/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OIr4wDxl-Ys",
       "url": "https://www.youtube.com/watch?v=OIr4wDxl-Ys",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2021-09-14T08:00:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Strip Grip from Zombie (defender): Maintain posture control while 
       "thumbnailUrl": "https://i.ytimg.com/vi/p6M-9BVuWqs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/p6M-9BVuWqs",
       "url": "https://www.youtube.com/watch?v=p6M-9BVuWqs",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2019-09-05T16:49:57-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Strip Grip from Zombie (defender): Maintain posture control while 
       "thumbnailUrl": "https://i.ytimg.com/vi/sMsgoChdaHE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sMsgoChdaHE",
       "url": "https://www.youtube.com/watch?v=sMsgoChdaHE",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-05-30T07:15:06-07:00"
     }
   ]
 }
@@ -200,6 +203,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 When the hand pummel is stripped, rebuild guard retention with hip movement and an inside shoulder frame. Deny the crossface and chest pressure that could otherwise occupy the gap while you reach to recover the arm.
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Zombie]] (Top)
+
+**Other side**: [[Transitions/Strip Grip from Zombie/Attacker|Strip Grip from Zombie as the attacker]] · **Both sides**: [[Transitions/Strip Grip from Zombie|Strip Grip from Zombie]]
 
 </section>
 

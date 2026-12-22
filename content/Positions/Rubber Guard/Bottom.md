@@ -170,7 +170,8 @@ description: "Master Rubber Guard bottom using the 10th Planet system. Learn Mis
       "thumbnailUrl": "https://i.ytimg.com/vi/WwcWSfurE2A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WwcWSfurE2A",
       "url": "https://www.youtube.com/watch?v=WwcWSfurE2A",
-      "duration": "PT273S"
+      "duration": "PT273S",
+      "uploadDate": "2021-01-21T08:59:42-08:00"
     }
   ]
 }
@@ -183,6 +184,8 @@ description: "Master Rubber Guard bottom using the 10th Planet system. Learn Mis
 <section id="overview" class="content-section">
 
 The Rubber Guard from the bottom perspective represents one of the most innovative and systematically developed guard positions in modern Brazilian Jiu-Jitsu. Developed specifically for no-gi grappling and MMA applications, this position fundamentally reimagines closed guard control by incorporating extreme flexibility and systematic progression through named positions. From bottom, the practitioner uses their leg to create a locked configuration that traps the opponent's arm against their own chest while simultaneously controlling posture. This dual-threat control system creates unique submission opportunities unavailable from conventional guard positions. The position begins from closed guard, where the bottom player breaks the opponent's posture and brings one leg high across the opponent's back, securing the shin or foot with the same-side hand to create Mission Control, the foundational Rubber Guard position. From here, systematic progressions lead to New York (omoplata threat), Invisible Collar (choke setups), Zombie (gogoplata position), and numerous other variations, each with specific grip configurations and submission entries. The bottom player's strategy centers on maintaining constant arm isolation while using the opponent's defensive reactions to dictate which submission pathway to pursue. Understanding the Rubber Guard system requires accepting its physical prerequisites—exceptional hip flexibility is non-negotiable—but for practitioners who possess or develop this attribute, the position offers a comprehensive attacking system that creates unique problems for conventionally trained opponents. The energy management aspect is critical: unlike traditional closed guard where pressure can be sustained for extended periods, Rubber Guard's elevated leg position demands intelligent application of pressure in bursts rather than constant maximum tension. The bottom player must also manage the inherent vulnerability to stacking pressure by maintaining proper shoulder positioning and using hip mobility to adjust angles. When executed properly with systematic understanding of the position's nuances, Rubber Guard from bottom provides exceptional control, neutralizes striking in MMA contexts, and creates high-percentage submission opportunities through its unique mechanical configurations.
+
+**Other side**: [[Positions/Rubber Guard/Top|Rubber Guard from the top]] · **Both sides**: [[Positions/Rubber Guard|Rubber Guard]]
 
 </section>
 
@@ -256,7 +259,7 @@ The Rubber Guard from the bottom perspective represents one of the most innovati
 
 **If opponent establishes strong posture and begins pulling trapped arm free:**
 - Execute **[[Transitions/Triangle Setup/Attacker|Triangle Setup]]** → [[Positions/Triangle Control]] (Probability: 60%)
-- Execute **[[Submissions/Omoplata/Attacker|Omoplata]]** → [[Positions/Omoplata Control]] (Probability: 50%)
+- Execute **[[Submissions/Omoplata|Omoplata]]** → [[Positions/Omoplata Control]] (Probability: 50%)
 
 
 **If opponent drives forward with pressure attempting to smash or stack:**
@@ -266,7 +269,7 @@ The Rubber Guard from the bottom perspective represents one of the most innovati
 
 **If opponent sits back and attempts to break open the guard:**
 - Execute **[[Transitions/Triangle Setup/Attacker|Triangle Setup]]** → [[Positions/Triangle Control]] (Probability: 55%)
-- Execute **[[Submissions/Omoplata/Attacker|Omoplata]]** → [[Positions/Omoplata Control]] (Probability: 50%)
+- Execute **[[Submissions/Omoplata|Omoplata]]** → [[Positions/Omoplata Control]] (Probability: 50%)
 
 
 **If opponent successfully breaks leg grip but remains in guard:**

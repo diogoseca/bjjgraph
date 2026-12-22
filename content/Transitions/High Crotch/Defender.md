@@ -165,7 +165,8 @@ description: "How to defend against High Crotch takedown in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/s8HuRLm50c8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/s8HuRLm50c8",
       "url": "https://www.youtube.com/watch?v=s8HuRLm50c8",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2023-06-07T20:48:39-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against High Crotch takedown in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/p9PDDr18bqs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/p9PDDr18bqs",
       "url": "https://www.youtube.com/watch?v=p9PDDr18bqs",
-      "duration": "PT83S"
+      "duration": "PT83S",
+      "uploadDate": "2021-10-23T11:50:36-07:00"
     }
   ]
 }
@@ -192,6 +194,8 @@ Defending the high crotch requires reading pre-shot cues, reacting with proper s
 The key defensive principle is that earlier recognition leads to easier defense. If you read the shot before the attacker's lead foot lands between your feet, a simple sprawl ends the exchange. If you react after they have locked their grip and established shoulder position, you are fighting from a significant disadvantage and must chain multiple defensive techniques together to avoid being taken down into bottom side control.
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Top)
+
+**Other side**: [[Transitions/High Crotch/Attacker|High Crotch as the attacker]] · **Both sides**: [[Transitions/High Crotch|High Crotch]]
 
 </section>
 

@@ -165,7 +165,8 @@ description: "How to maintain armbar control and prevent escape in BJJ. Counter 
       "thumbnailUrl": "https://i.ytimg.com/vi/aVFeiYhj4cs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aVFeiYhj4cs",
       "url": "https://www.youtube.com/watch?v=aVFeiYhj4cs",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2011-10-11T22:10:59-07:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ From the defender's perspective in armbar defense, you are the practitioner who 
 Maintaining the armbar requires constant adjustment to your opponent's escape attempts. Each defensive element your opponent removes - breaking your wrist grip, loosening your leg control, stacking your hips - compromises your finishing position incrementally. Your response must address the most critical control loss first while maintaining secondary controls. When the escape progresses beyond recoverable thresholds, transitioning to alternative submissions such as triangle, omoplata, or back take becomes more productive than fighting for a deteriorating armbar position.
 
 **Opponent's Starting Position**: [[Positions/Armbar Control]] (Bottom)
+
+**Other side**: [[Transitions/Armbar Defense/Attacker|Armbar Defense as the attacker]] · **Both sides**: [[Transitions/Armbar Defense|Armbar Defense]]
 
 </section>
 

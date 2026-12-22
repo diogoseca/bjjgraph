@@ -51,7 +51,8 @@ description: "Master the Breadcutter Choke in BJJ. Devastating collar choke from
       "thumbnailUrl": "https://i.ytimg.com/vi/xab75xOnHqk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xab75xOnHqk",
       "url": "https://www.youtube.com/watch?v=xab75xOnHqk",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2020-09-11T11:00:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Breadcutter Choke in BJJ. Devastating collar choke from
       "thumbnailUrl": "https://i.ytimg.com/vi/AKfEIInO9Tk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AKfEIInO9Tk",
       "url": "https://www.youtube.com/watch?v=AKfEIInO9Tk",
-      "duration": "PT38S"
+      "duration": "PT38S",
+      "uploadDate": "2021-11-10T06:51:17-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Breadcutter Choke in BJJ. Devastating collar choke from
       "thumbnailUrl": "https://i.ytimg.com/vi/gYyapPk-Ib8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gYyapPk-Ib8",
       "url": "https://www.youtube.com/watch?v=gYyapPk-Ib8",
-      "duration": "PT78S"
+      "duration": "PT78S",
+      "uploadDate": "2020-08-17T22:01:59-07:00"
     },
     {
       "@type": "VideoObject",
@@ -81,7 +84,8 @@ description: "Master the Breadcutter Choke in BJJ. Devastating collar choke from
       "thumbnailUrl": "https://i.ytimg.com/vi/vhFpxC1vCag/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vhFpxC1vCag",
       "url": "https://www.youtube.com/watch?v=vhFpxC1vCag",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2021-12-31T16:43:58-08:00"
     }
   ]
 }

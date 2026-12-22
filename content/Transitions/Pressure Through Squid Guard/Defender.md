@@ -160,6 +160,8 @@ The defender in Pressure Through Squid Guard is the bottom player maintaining Sq
 
 **Opponent's Starting Position**: [[Positions/Squid Guard]] (Top)
 
+**Other side**: [[Transitions/Pressure Through Squid Guard/Attacker|Pressure Through Squid Guard as the attacker]] · **Both sides**: [[Transitions/Pressure Through Squid Guard|Pressure Through Squid Guard]]
+
 </section>
 
 

@@ -165,7 +165,8 @@ description: "How to defend against Mir Lock in BJJ. Recognition, escape paths, 
       "thumbnailUrl": "https://i.ytimg.com/vi/URSGCnHSVVY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/URSGCnHSVVY",
       "url": "https://www.youtube.com/watch?v=URSGCnHSVVY",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2026-04-23T09:25:17-07:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending the Mir Lock requires early recognition and immediate preventive actio
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
+
+**Other side**: [[Submissions/Mir Lock/from Side Control/Attacker|Mir Lock from Side Control as the attacker]] · **Both sides**: [[Submissions/Mir Lock/from Side Control|Mir Lock from Side Control]]
 
 </section>
 

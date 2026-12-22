@@ -185,7 +185,8 @@ description: "Learn to execute the belly down armbar finish from mounted triangl
       "thumbnailUrl": "https://i.ytimg.com/vi/T8lhwzwE__c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/T8lhwzwE__c",
       "url": "https://www.youtube.com/watch?v=T8lhwzwE__c",
-      "duration": "PT40S"
+      "duration": "PT40S",
+      "uploadDate": "2021-08-30T07:13:56-07:00"
     }
   ]
 }
@@ -201,6 +202,8 @@ Attacking with the belly down armbar from mounted triangle requires mastering th
 
 **From Position**: [[Positions/Mount/Mounted Triangle]] (Top)
 
+
+**Other side**: [[Submissions/Belly Down Armbar/from Mounted Triangle/Defender|Belly Down Armbar from Mounted Triangle as the defender]] · **Both sides**: [[Submissions/Belly Down Armbar/from Mounted Triangle|Belly Down Armbar from Mounted Triangle]]
 
 </section>
 

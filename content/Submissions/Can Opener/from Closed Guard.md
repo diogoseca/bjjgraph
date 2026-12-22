@@ -51,7 +51,8 @@ description: "Understand Can Opener neck crank in BJJ: safety risks, legal statu
       "thumbnailUrl": "https://i.ytimg.com/vi/TuVqCxWxI0w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TuVqCxWxI0w?start=39",
       "url": "https://www.youtube.com/watch?v=TuVqCxWxI0w",
-      "duration": "PT81S"
+      "duration": "PT81S",
+      "uploadDate": "2007-02-28T12:58:51-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Understand Can Opener neck crank in BJJ: safety risks, legal statu
       "thumbnailUrl": "https://i.ytimg.com/vi/FGPGkKnY_Mg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FGPGkKnY_Mg",
       "url": "https://www.youtube.com/watch?v=FGPGkKnY_Mg",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2022-11-30T14:11:30-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Understand Can Opener neck crank in BJJ: safety risks, legal statu
       "thumbnailUrl": "https://i.ytimg.com/vi/_-NGlUCnHy0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_-NGlUCnHy0",
       "url": "https://www.youtube.com/watch?v=_-NGlUCnHy0",
-      "duration": "PT126S"
+      "duration": "PT126S",
+      "uploadDate": "2018-05-03T01:08:07-07:00"
     }
   ]
 }

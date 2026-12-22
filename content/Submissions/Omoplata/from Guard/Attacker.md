@@ -191,7 +191,8 @@ description: "How to execute Omoplata from Guard in BJJ. Attacking perspective w
       "thumbnailUrl": "https://i.ytimg.com/vi/zM4_rXU-riA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zM4_rXU-riA",
       "url": "https://www.youtube.com/watch?v=zM4_rXU-riA",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2021-12-12T18:30:09-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Omoplata from Guard in BJJ. Attacking perspective w
       "thumbnailUrl": "https://i.ytimg.com/vi/KHXE9dSqa4M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KHXE9dSqa4M",
       "url": "https://www.youtube.com/watch?v=KHXE9dSqa4M",
-      "duration": "PT149S"
+      "duration": "PT149S",
+      "uploadDate": "2023-03-03T18:24:15-08:00"
     }
   ]
 }
@@ -217,6 +219,8 @@ The Omoplata from Guard is a versatile shoulder lock that attacks the opponent's
 
 **From Position**: [[Positions/Overhook Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Omoplata/from Guard/Defender|Omoplata from Guard as the defender]] · **Both sides**: [[Submissions/Omoplata/from Guard|Omoplata from Guard]]
 
 </section>
 

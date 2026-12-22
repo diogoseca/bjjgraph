@@ -197,7 +197,8 @@ description: "Master attacking the Side Control to Knee on Belly transition. Com
       "thumbnailUrl": "https://i.ytimg.com/vi/sM2SRp7XxOY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sM2SRp7XxOY",
       "url": "https://www.youtube.com/watch?v=sM2SRp7XxOY",
-      "duration": "PT197S"
+      "duration": "PT197S",
+      "uploadDate": "2020-04-27T18:13:21-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Master attacking the Side Control to Knee on Belly transition. Com
 Executing the Side Control to Knee on Belly transition requires precise coordination between grip transfers, hip elevation, and knee placement. The attacker must time the transition to coincide with reduced defensive activity, using the momentum from consolidated pressure to replace chest weight with knee pressure in a single fluid motion. Success depends on maintaining at least one strong control point throughout the transition while preventing the bottom player from exploiting the brief window of reduced pressure. The transition rewards practitioners who invest in consolidation quality before attempting advancement, as rushing from an unconsolidated position dramatically increases failure rates and counter opportunities.
 
 **From Position**: [[Positions/Side Control]] (Top)
+
+**Other side**: [[Transitions/Side Control to Knee on Belly/Defender|Side Control to Knee on Belly as the defender]] · **Both sides**: [[Transitions/Side Control to Knee on Belly|Side Control to Knee on Belly]]
 
 </section>
 

@@ -157,7 +157,8 @@ description: "Complete guide to defending the Roll Forward from Omoplata. Recogn
       "thumbnailUrl": "https://i.ytimg.com/vi/Y4TxL4mDSKg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Y4TxL4mDSKg",
       "url": "https://www.youtube.com/watch?v=Y4TxL4mDSKg",
-      "duration": "PT47S"
+      "duration": "PT47S",
+      "uploadDate": "2018-10-01T22:19:28-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Complete guide to defending the Roll Forward from Omoplata. Recogn
 As the defender against the Roll Forward from Omoplata, you are the person caught in omoplata control whose opponent is attempting to roll forward and sweep you into side control bottom. Your primary challenge is recognizing the roll initiation early enough to counter it while managing the continued pressure on your trapped shoulder. The defender must understand that the roll forward is one option in a system of attacks from omoplata control: the submission finish, the sweep, and the back take form an interconnected threat triangle. Effective defense requires addressing the specific mechanics of the roll while remaining aware that over-committing to any single defensive response opens alternative attacks. The keys to successful defense are maintaining a wide base with your free arm, preventing the opponent from securing a deep belt or hip grip, and recognizing when to prioritize base preservation over arm extraction. Early recognition of the roll setup is worth more than any reactive counter once the roll has begun.
 
 **Opponent's Starting Position**: [[Positions/Omoplata Control]] (Bottom)
+
+**Other side**: [[Transitions/Roll Forward from Omoplata/Attacker|Roll Forward from Omoplata as the attacker]] · **Both sides**: [[Transitions/Roll Forward from Omoplata|Roll Forward from Omoplata]]
 
 </section>
 

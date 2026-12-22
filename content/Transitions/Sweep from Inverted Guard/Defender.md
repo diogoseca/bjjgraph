@@ -165,7 +165,8 @@ description: "Learn to defend the Sweep from Inverted Guard. Recognition cues, b
       "thumbnailUrl": "https://i.ytimg.com/vi/ORVVk4OJl5w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ORVVk4OJl5w",
       "url": "https://www.youtube.com/watch?v=ORVVk4OJl5w",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2019-11-20T21:40:41-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Learn to defend the Sweep from Inverted Guard. Recognition cues, b
 As the top player defending against the Sweep from Inverted Guard, your primary concern is recognizing the sweep attempt before rotational momentum becomes unstoppable. The inverted opponent generates sweeping force through hip rotation and hook placement, meaning your defense must focus on controlling their hips, preventing hook insertion, and maintaining a wide stable base that resists rotational displacement. Early recognition is critical because once the sweep gains momentum, defensive options narrow dramatically. Your best defense combines immediate grip control to prevent the opponent from establishing the connections needed for the sweep with base adjustments that remove the angles the sweep requires to function effectively.
 
 **Opponent's Starting Position**: [[Positions/Inverted Guard]] (Bottom)
+
+**Other side**: [[Transitions/Sweep from Inverted Guard/Attacker|Sweep from Inverted Guard as the attacker]] · **Both sides**: [[Transitions/Sweep from Inverted Guard|Sweep from Inverted Guard]]
 
 </section>
 

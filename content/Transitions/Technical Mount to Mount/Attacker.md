@@ -188,6 +188,8 @@ Successful execution depends on three sequential priorities: establishing upper 
 
 **From Position**: [[Positions/Mount/Technical Mount]] (Top)
 
+**Other side**: [[Transitions/Technical Mount to Mount/Defender|Technical Mount to Mount as the defender]] · **Both sides**: [[Transitions/Technical Mount to Mount|Technical Mount to Mount]]
+
 </section>
 
 

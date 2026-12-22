@@ -165,7 +165,8 @@ description: "How to defend against Underhook Sweep from Half in BJJ. Recognitio
       "thumbnailUrl": "https://i.ytimg.com/vi/PxmQekq5Zow/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PxmQekq5Zow?start=27",
       "url": "https://www.youtube.com/watch?v=PxmQekq5Zow",
-      "duration": "PT598S"
+      "duration": "PT598S",
+      "uploadDate": "2023-12-19T21:00:20-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Underhook Sweep from Half in BJJ. Recognitio
       "thumbnailUrl": "https://i.ytimg.com/vi/dOdO6xJ-TcU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dOdO6xJ-TcU",
       "url": "https://www.youtube.com/watch?v=dOdO6xJ-TcU",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2023-10-03T18:54:36-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "How to defend against Underhook Sweep from Half in BJJ. Recognitio
       "thumbnailUrl": "https://i.ytimg.com/vi/BoPodHPmDYY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BoPodHPmDYY",
       "url": "https://www.youtube.com/watch?v=BoPodHPmDYY",
-      "duration": "PT234S"
+      "duration": "PT234S",
+      "uploadDate": "2021-10-30T03:43:19-07:00"
     }
   ]
 }
@@ -200,6 +203,8 @@ description: "How to defend against Underhook Sweep from Half in BJJ. Recognitio
 Defending the Underhook Sweep from Half Guard requires the top player to recognize and neutralize the bottom player's underhook control before the sweep reaches its tipping point. The underhook is the engine of this sweep, and your defensive strategy must center on either preventing it from being established or nullifying its power once secured. The top player who understands the sweep's mechanics can shut it down at multiple stages: during the initial underhook fight, during the angle creation phase, or even mid-sweep by establishing superior base and counter-pressure. Effective defense demands proactive positioning rather than reactive scrambling, with particular emphasis on the whizzer, crossface pressure, and hip position as your primary defensive tools. Recognizing the early warning signs of this sweep allows you to address it before your opponent loads their hips and commits to the driving phase, where stopping the sweep becomes significantly more difficult.
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Underhook Sweep from Half/Attacker|Underhook Sweep from Half as the attacker]] · **Both sides**: [[Transitions/Underhook Sweep from Half|Underhook Sweep from Half]]
 
 </section>
 

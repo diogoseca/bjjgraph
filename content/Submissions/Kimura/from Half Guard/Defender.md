@@ -173,7 +173,8 @@ description: "How to defend against Kimura from Half Guard in BJJ. Recognition, 
       "thumbnailUrl": "https://i.ytimg.com/vi/urKU1BKZNXA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/urKU1BKZNXA",
       "url": "https://www.youtube.com/watch?v=urKU1BKZNXA",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2021-04-18T18:19:45-07:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "How to defend against Kimura from Half Guard in BJJ. Recognition, 
       "thumbnailUrl": "https://i.ytimg.com/vi/7dU6lsfyowU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7dU6lsfyowU",
       "url": "https://www.youtube.com/watch?v=7dU6lsfyowU",
-      "duration": "PT258S"
+      "duration": "PT258S",
+      "uploadDate": "2023-01-29T09:23:32-08:00"
     }
   ]
 }
@@ -199,6 +201,8 @@ Defending the **Kimura from Half Guard** requires early recognition, disciplined
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Kimura/from Half Guard/Attacker|Kimura from Half Guard as the attacker]] · **Both sides**: [[Submissions/Kimura/from Half Guard|Kimura from Half Guard]]
 
 </section>
 

@@ -51,7 +51,8 @@ description: "Master the heel hook from inverted guard with inverted entry mecha
       "thumbnailUrl": "https://i.ytimg.com/vi/ieR8CJ1EUM8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ieR8CJ1EUM8",
       "url": "https://www.youtube.com/watch?v=ieR8CJ1EUM8",
-      "duration": "PT14S"
+      "duration": "PT14S",
+      "uploadDate": "2020-02-15T06:48:41-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the heel hook from inverted guard with inverted entry mecha
       "thumbnailUrl": "https://i.ytimg.com/vi/S8ZH_9F18jw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/S8ZH_9F18jw",
       "url": "https://www.youtube.com/watch?v=S8ZH_9F18jw",
-      "duration": "PT103S"
+      "duration": "PT103S",
+      "uploadDate": "2019-06-18T00:36:18-07:00"
     }
   ]
 }

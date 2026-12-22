@@ -162,6 +162,8 @@ The core defensive challenge is that the step over exploits the moment when your
 
 **Opponent's Starting Position**: [[Positions/Darce Control]] (Bottom)
 
+**Other side**: [[Transitions/Step Over Escape/Attacker|Step Over Escape as the attacker]] · **Both sides**: [[Transitions/Step Over Escape|Step Over Escape]]
+
 </section>
 
 

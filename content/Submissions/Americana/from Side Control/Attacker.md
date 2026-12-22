@@ -185,7 +185,8 @@ description: "How to execute Americana from Side Control in BJJ. Attacking persp
       "thumbnailUrl": "https://i.ytimg.com/vi/T7d6kN7GDA8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/T7d6kN7GDA8",
       "url": "https://www.youtube.com/watch?v=T7d6kN7GDA8",
-      "duration": "PT127S"
+      "duration": "PT127S",
+      "uploadDate": "2026-09-09T23:13:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Americana from Side Control in BJJ. Attacking persp
       "thumbnailUrl": "https://i.ytimg.com/vi/mk4jR6Anm8g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mk4jR6Anm8g",
       "url": "https://www.youtube.com/watch?v=mk4jR6Anm8g",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2022-04-25T21:18:29-07:00"
     }
   ]
 }
@@ -215,6 +217,8 @@ The Americana from Side Control exemplifies the principle of positional dominanc
 
 **From Position**: [[Positions/Side Control]] (Top)
 
+
+**Other side**: [[Submissions/Americana/from Side Control/Defender|Americana from Side Control as the defender]] · **Both sides**: [[Submissions/Americana/from Side Control|Americana from Side Control]]
 
 </section>
 

@@ -152,7 +152,8 @@ description: "Carni bottom perspective: Use the guard and shoulder connection to
       "thumbnailUrl": "https://i.ytimg.com/vi/EMyodFAwXZk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EMyodFAwXZk",
       "url": "https://www.youtube.com/watch?v=EMyodFAwXZk",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2016-07-01T06:00:01-07:00"
     }
   ]
 }
@@ -171,6 +172,8 @@ Use the guard and shoulder connection to bring the opponent close before moving 
 Keep the captured arm connected so the opponent cannot freely roll or withdraw the shoulder. Hold the wrist and elbow at a comfortable angle; a small change can load the shoulder rapidly. Release the wrist and leg clamp immediately on a tap or when the partner needs to roll safely.
 
 The demonstration shows the configuration from Z guard through Jersey. The legs help anchor the upper body, but the submission target is the shoulder; a calf slicer, heel hook, or kneebar requires a separate lower-body capture. Shoulder pressure can arrive before a large movement is visible. Stop at control during drills, tap early, and never combine a fixed wrist with an explosive roll or a forced stack.
+
+**Other side**: [[Positions/Rubber Guard/Carni/Top|Carni from the top]] · **Both sides**: [[Positions/Rubber Guard/Carni|Carni]]
 
 </section>
 

@@ -165,7 +165,8 @@ description: "How to defend against Side Control to Mount in BJJ. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/zPaf6wCX1OE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zPaf6wCX1OE?start=30",
       "url": "https://www.youtube.com/watch?v=zPaf6wCX1OE",
-      "duration": "PT230S"
+      "duration": "PT230S",
+      "uploadDate": "2015-10-10T11:46:09-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against Side Control to Mount in BJJ. Recognition cu
 Defending the side control to mount transition is one of the most critical defensive skills in Brazilian Jiu-Jitsu, as allowing mount represents a significant positional downgrade that dramatically increases submission vulnerability and scoring deficit. The defender's primary objective is to recognize the transition attempt early through tactile and visual cues, then deploy the appropriate defensive response before the top player completes the step-over. Effective defense requires understanding that the transition has distinct phases - hip shift, arm isolation, leg step-over, and consolidation - each offering a different window for defensive intervention. The earlier you disrupt the sequence, the higher your success rate. Late-stage defense (once the first leg is already over) becomes exponentially harder and often results in half guard at best. Training this defense systematically builds the proprioceptive awareness needed to feel the weight shift that precedes every mount transition attempt, allowing you to launch preemptive frames and hip movement before the top player commits to the step-over.
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
+
+**Other side**: [[Transitions/Side Control to Mount/Attacker|Side Control to Mount as the attacker]] · **Both sides**: [[Transitions/Side Control to Mount|Side Control to Mount]]
 
 </section>
 

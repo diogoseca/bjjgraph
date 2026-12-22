@@ -191,7 +191,8 @@ description: "Execute the Sweep from Matrix in BJJ. Technical guide to hip eleva
       "thumbnailUrl": "https://i.ytimg.com/vi/BWDsJPV7iPA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BWDsJPV7iPA",
       "url": "https://www.youtube.com/watch?v=BWDsJPV7iPA",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2023-03-05T10:42:23-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Execute the Sweep from Matrix in BJJ. Technical guide to hip eleva
       "thumbnailUrl": "https://i.ytimg.com/vi/H0SUb0Eo168/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/H0SUb0Eo168",
       "url": "https://www.youtube.com/watch?v=H0SUb0Eo168",
-      "duration": "PT132S"
+      "duration": "PT132S",
+      "uploadDate": "2023-07-06T10:58:46-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Execute the Sweep from Matrix in BJJ. Technical guide to hip eleva
 From the attacker perspective, the Sweep from Matrix transforms the bottom position's rotational dynamics into a powerful reversal tool. The sweep leverages explosive hip elevation, directional grip pulling, and committed rotational motion to break the top player's base and follow through to back control. Success requires reading the opponent's weight distribution, establishing strong grip connections on their belt or hips, and committing fully to the sweeping motion without hesitation. The technique is most effective as part of a broader Matrix attack chain where sweep threats complement back take attempts, forcing the top player into defensive dilemmas that no single base adjustment can resolve. Developing proficiency requires months of drilling the hip elevation mechanics and timing recognition, but once integrated, the sweep dramatically increases the offensive output from Matrix bottom.
 
 **From Position**: [[Positions/Matrix]] (Bottom)
+
+**Other side**: [[Transitions/Sweep from Matrix/Defender|Sweep from Matrix as the defender]] · **Both sides**: [[Transitions/Sweep from Matrix|Sweep from Matrix]]
 
 </section>
 

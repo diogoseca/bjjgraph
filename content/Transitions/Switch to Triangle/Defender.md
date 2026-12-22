@@ -157,7 +157,8 @@ description: "How to defend against Switch to Triangle in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/HLWwfq8FNMI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HLWwfq8FNMI",
       "url": "https://www.youtube.com/watch?v=HLWwfq8FNMI",
-      "duration": "PT18S"
+      "duration": "PT18S",
+      "uploadDate": "2022-02-06T18:12:16-08:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "How to defend against Switch to Triangle in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/dJOw0ZEyXXc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dJOw0ZEyXXc",
       "url": "https://www.youtube.com/watch?v=dJOw0ZEyXXc",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2018-06-03T09:43:56-07:00"
     }
   ]
 }
@@ -184,6 +186,8 @@ Defending the Switch to Triangle requires understanding that the triangle threat
 The defensive hierarchy follows a clear priority sequence. First, prevent the conditions for the switch by maintaining posture and denying the angle during the initial attack defense. Second, if the switch begins, immediately address posture and the leg crossing your neck before the lock completes. Third, if the triangle locks, shift to systematic triangle escape protocols. At each stage, the defender has progressively fewer options and less time, making early recognition the most valuable defensive skill. Advanced defenders learn to defend the initial attack in ways that do not create triangle openings - for example, posturing during armbar defense rather than simply pulling the arm back, which denies both the armbar and the subsequent triangle switch.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Switch to Triangle/Attacker|Switch to Triangle as the attacker]] · **Both sides**: [[Transitions/Switch to Triangle|Switch to Triangle]]
 
 </section>
 

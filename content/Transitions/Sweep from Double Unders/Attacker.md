@@ -197,7 +197,8 @@ description: "Complete guide to executing the Sweep from Double Unders as the bo
       "thumbnailUrl": "https://i.ytimg.com/vi/uILaTRBgpG0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uILaTRBgpG0",
       "url": "https://www.youtube.com/watch?v=uILaTRBgpG0",
-      "duration": "PT28S"
+      "duration": "PT28S",
+      "uploadDate": "2018-09-25T18:42:51-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Complete guide to executing the Sweep from Double Unders as the bo
 As the attacker executing the Sweep from Double Unders, you are the bottom player trapped under double underhook pressure who converts a desperate defensive position into an offensive reversal. Your primary weapon is the opponent's own committed forward energy, which you redirect through grip control and precisely timed hip mechanics. This position demands rapid assessment of the opponent's weight distribution, immediate grip acquisition, and total commitment to the sweep direction. Half-measures result in failed sweeps that can accelerate the pass completion, making decisiveness critical. The sweep requires reading which variant is available based on the opponent's pressure angle: overhead when they drive forward aggressively, lateral bridge when their weight is centered, or leg hook when you achieve partial leg freedom. Mastering the timing window between the opponent's pressure commitment and your explosive response is the defining skill of this technique.
 
 **From Position**: [[Positions/Double Unders]] (Bottom)
+
+**Other side**: [[Transitions/Sweep from Double Unders/Defender|Sweep from Double Unders as the defender]] · **Both sides**: [[Transitions/Sweep from Double Unders|Sweep from Double Unders]]
 
 </section>
 

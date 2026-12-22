@@ -184,6 +184,8 @@ Timing is paramount for this technique. The optimal window occurs when your oppo
 
 **From Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Leg Extraction to Guard/Defender|Leg Extraction to Guard as the defender]] · **Both sides**: [[Transitions/Leg Extraction to Guard|Leg Extraction to Guard]]
+
 </section>
 
 

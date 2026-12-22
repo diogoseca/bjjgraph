@@ -186,6 +186,8 @@ As the attacker executing this transition, your objective is to systematically d
 
 **From Position**: [[Positions/Butterfly Guard]] (Top)
 
+**Other side**: [[Transitions/Butterfly Guard to Half Butterfly/Defender|Butterfly Guard to Half Butterfly as the defender]] · **Both sides**: [[Transitions/Butterfly Guard to Half Butterfly|Butterfly Guard to Half Butterfly]]
+
 </section>
 
 

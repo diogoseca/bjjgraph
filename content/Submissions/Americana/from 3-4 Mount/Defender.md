@@ -165,7 +165,8 @@ description: "Defend the Americana from 3-4 Mount in BJJ. Recognition cues, grip
       "thumbnailUrl": "https://i.ytimg.com/vi/DmPhEpL8Znk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DmPhEpL8Znk?start=25",
       "url": "https://www.youtube.com/watch?v=DmPhEpL8Znk",
-      "duration": "PT165S"
+      "duration": "PT165S",
+      "uploadDate": "2011-10-12T15:52:44-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend the Americana from 3-4 Mount in BJJ. Recognition cues, grip
       "thumbnailUrl": "https://i.ytimg.com/vi/Ny_l7GHApo0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ny_l7GHApo0?start=35",
       "url": "https://www.youtube.com/watch?v=Ny_l7GHApo0",
-      "duration": "PT199S"
+      "duration": "PT199S",
+      "uploadDate": "2023-05-03T07:34:40-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Defend the Americana from 3-4 Mount in BJJ. Recognition cues, grip
       "thumbnailUrl": "https://i.ytimg.com/vi/Ht5OdSQG3BY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ht5OdSQG3BY",
       "url": "https://www.youtube.com/watch?v=Ht5OdSQG3BY",
-      "duration": "PT330S"
+      "duration": "PT330S",
+      "uploadDate": "2021-03-19T09:00:12-07:00"
     }
   ]
 }
@@ -203,6 +206,8 @@ Keep your elbows tight to your ribs at all times, never allowing your near arm t
 
 **Opponent's Starting Position**: [[Positions/Mount/3-4 Mount]] (Top)
 
+
+**Other side**: [[Submissions/Americana/from 3-4 Mount/Attacker|Americana from 3-4 Mount as the attacker]] · **Both sides**: [[Submissions/Americana/from 3-4 Mount|Americana from 3-4 Mount]]
 
 </section>
 

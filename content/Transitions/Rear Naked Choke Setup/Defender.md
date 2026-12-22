@@ -165,7 +165,8 @@ description: "How to defend against Rear Naked Choke Setup in BJJ. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/zQfqWkK5tZ0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zQfqWkK5tZ0",
       "url": "https://www.youtube.com/watch?v=zQfqWkK5tZ0",
-      "duration": "PT132S"
+      "duration": "PT132S",
+      "uploadDate": "2023-02-01T07:20:20-08:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ Defensive success requires understanding the attacker's sequence and disrupting 
 Strategically, your defensive priorities follow a strict hierarchy: protect the neck first, maintain hand fighting control second, work to disrupt the attacker's positional base third, and pursue escape opportunities fourth. Violating this hierarchy—for example, fighting hooks before defending the neck—consistently results in submission. Effective defenders combine stubborn grip fighting with calculated escape timing, recognizing that the attacker's commitment to the choke sequence creates momentary positional vulnerabilities you can exploit for escape to turtle, half guard, or standing positions.
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
+
+**Other side**: [[Transitions/Rear Naked Choke Setup/Attacker|Rear Naked Choke Setup as the attacker]] · **Both sides**: [[Transitions/Rear Naked Choke Setup|Rear Naked Choke Setup]]
 
 </section>
 

@@ -185,7 +185,8 @@ description: "How to execute Leg Drag to Mount in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/E9jOTgIHX9I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/E9jOTgIHX9I",
       "url": "https://www.youtube.com/watch?v=E9jOTgIHX9I",
-      "duration": "PT290S"
+      "duration": "PT290S",
+      "uploadDate": "2020-02-03T15:31:52-08:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ The strategic value of this transition lies in its simplicity and directional ef
 From a competitive standpoint, the leg drag to mount sequence scores points immediately upon achieving the mount position (typically 4 points) while simultaneously opening a wide array of submission opportunities. Advanced practitioners use this transition as part of a systematic approach where the threat of the mount forces defensive reactions that expose the back, creating the dilemma-based passing system that characterizes elite-level guard passing.
 
 **From Position**: [[Positions/Leg Drag Control]] (Top)
+
+**Other side**: [[Transitions/Leg Drag to Mount/Defender|Leg Drag to Mount as the defender]] · **Both sides**: [[Transitions/Leg Drag to Mount|Leg Drag to Mount]]
 
 </section>
 

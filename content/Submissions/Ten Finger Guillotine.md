@@ -51,7 +51,8 @@ description: "Master the Ten Finger Guillotine in BJJ. Comprehensive guide cover
       "thumbnailUrl": "https://i.ytimg.com/vi/vNjdZQOI-cs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vNjdZQOI-cs",
       "url": "https://www.youtube.com/watch?v=vNjdZQOI-cs",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2019-12-27T18:23:35-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Ten Finger Guillotine in BJJ. Comprehensive guide cover
       "thumbnailUrl": "https://i.ytimg.com/vi/rYKci9GFisg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rYKci9GFisg",
       "url": "https://www.youtube.com/watch?v=rYKci9GFisg",
-      "duration": "PT20S"
+      "duration": "PT20S",
+      "uploadDate": "2018-09-20T22:27:40-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Ten Finger Guillotine in BJJ. Comprehensive guide cover
       "thumbnailUrl": "https://i.ytimg.com/vi/GpP5UslUIGo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GpP5UslUIGo",
       "url": "https://www.youtube.com/watch?v=GpP5UslUIGo",
-      "duration": "PT131S"
+      "duration": "PT131S",
+      "uploadDate": "2021-09-23T22:53:26-07:00"
     },
     {
       "@type": "VideoObject",
@@ -81,7 +84,8 @@ description: "Master the Ten Finger Guillotine in BJJ. Comprehensive guide cover
       "thumbnailUrl": "https://i.ytimg.com/vi/k_j0NLNwKDA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/k_j0NLNwKDA",
       "url": "https://www.youtube.com/watch?v=k_j0NLNwKDA",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2023-02-27T00:11:34-08:00"
     }
   ]
 }

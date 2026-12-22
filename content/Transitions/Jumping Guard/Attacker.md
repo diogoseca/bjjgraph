@@ -191,7 +191,8 @@ description: "How to execute Jumping Guard in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/at-wrp51-_Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/at-wrp51-_Q?start=25",
       "url": "https://www.youtube.com/watch?v=at-wrp51-_Q",
-      "duration": "PT90S"
+      "duration": "PT90S",
+      "uploadDate": "2012-12-19T19:00:40-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute Jumping Guard in BJJ. Attacking perspective with se
 As the attacker executing Jumping Guard, your objective is to explosively close standing distance and establish closed guard in a single committed movement. This technique bypasses conventional grip fighting sequences by forcing immediate body-to-body contact, denying your opponent the distance they need to execute takedowns or maintain standing control. The attacker must balance explosive commitment with technical precision: the jump itself requires proper trajectory, grip integrity, and instantaneous leg wrapping to succeed. Your success depends on reading the opponent's weight distribution, disguising intent within normal grip exchanges, and having trained backup guard options for when the closed guard lock fails. The attacker who masters jumping guard possesses a powerful tool for dictating the terms of engagement from standing, but must understand that this technique demands more athletic preparation and carries higher consequence for failure than conventional guard pulls.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Jumping Guard/Defender|Jumping Guard as the defender]] · **Both sides**: [[Transitions/Jumping Guard|Jumping Guard]]
 
 </section>
 

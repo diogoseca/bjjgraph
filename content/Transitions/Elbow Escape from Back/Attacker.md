@@ -197,7 +197,8 @@ description: "Complete guide to executing the elbow escape from back control. Le
       "thumbnailUrl": "https://i.ytimg.com/vi/uyIV0ez9bUo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uyIV0ez9bUo",
       "url": "https://www.youtube.com/watch?v=uyIV0ez9bUo",
-      "duration": "PT264S"
+      "duration": "PT264S",
+      "uploadDate": "2023-06-14T23:23:03-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Complete guide to executing the elbow escape from back control. Le
 Executing the elbow escape from back control requires systematic dismantling of the opponent's control hierarchy through deliberate framing and hip movement. As the person trapped in back control, your objective is to use your elbows as rigid frames against the opponent's hooks while performing controlled hip escapes that slide your body below their leg control. The technique rewards patience and methodical execution over explosive movement, making it accessible to practitioners of all body types and athletic abilities. Success depends on maintaining neck defense throughout the entire sequence while progressively addressing each control point the opponent has established. The escape is built on the principle that even the tightest back control can be systematically deconstructed by addressing hooks one at a time through proper elbow placement and directional hip escape.
 
 **From Position**: [[Positions/Back Control]] (Bottom)
+
+**Other side**: [[Transitions/Elbow Escape from Back/Defender|Elbow Escape from Back as the defender]] · **Both sides**: [[Transitions/Elbow Escape from Back|Elbow Escape from Back]]
 
 </section>
 

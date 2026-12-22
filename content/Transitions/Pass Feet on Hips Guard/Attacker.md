@@ -197,7 +197,8 @@ description: "Complete attacking guide to passing feet on hips guard in BJJ. Gri
       "thumbnailUrl": "https://i.ytimg.com/vi/fqC0g2NEbq0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fqC0g2NEbq0",
       "url": "https://www.youtube.com/watch?v=fqC0g2NEbq0",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2021-02-19T20:19:28-08:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Complete attacking guide to passing feet on hips guard in BJJ. Gri
 The attacker in this transition is the top player working to dismantle the guard player's feet-on-hips frames and advance to a dominant passing position. Your primary objective is establishing knee-level pants grips that neutralize the pushing power of the opponent's legs, then systematically breaking one frame at a time to create asymmetry in their defensive structure. The pass demands patience, methodical grip fighting, and precise timing rather than explosive athleticism. Rushing into the pass without controlling the knees is the most common tactical error, as the guard player retains full extension capability to push you away or set up sweeps. Success requires reading the guard player's adjustments and attacking during their transitional moments when frame integrity is momentarily compromised.
 
 **From Position**: [[Positions/Feet on Hips Guard]] (Top)
+
+**Other side**: [[Transitions/Pass Feet on Hips Guard/Defender|Pass Feet on Hips Guard as the defender]] · **Both sides**: [[Transitions/Pass Feet on Hips Guard|Pass Feet on Hips Guard]]
 
 </section>
 

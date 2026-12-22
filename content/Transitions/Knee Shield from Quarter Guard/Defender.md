@@ -152,6 +152,8 @@ As the defender in this context, you are the top player in quarter guard attempt
 
 **Opponent's Starting Position**: [[Positions/Quarter Guard]] (Bottom)
 
+**Other side**: [[Transitions/Knee Shield from Quarter Guard/Attacker|Knee Shield from Quarter Guard as the attacker]] · **Both sides**: [[Transitions/Knee Shield from Quarter Guard|Knee Shield from Quarter Guard]]
+
 </section>
 
 

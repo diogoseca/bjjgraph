@@ -51,7 +51,8 @@ description: "Master the Breadcutter Choke from Side Control. Learn gi collar gr
       "thumbnailUrl": "https://i.ytimg.com/vi/vhFpxC1vCag/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vhFpxC1vCag",
       "url": "https://www.youtube.com/watch?v=vhFpxC1vCag",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2021-12-31T16:43:58-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Breadcutter Choke from Side Control. Learn gi collar gr
       "thumbnailUrl": "https://i.ytimg.com/vi/Jh-Q1rYrQvA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Jh-Q1rYrQvA",
       "url": "https://www.youtube.com/watch?v=Jh-Q1rYrQvA",
-      "duration": "PT142S"
+      "duration": "PT142S",
+      "uploadDate": "2012-10-09T11:18:03-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Breadcutter Choke from Side Control. Learn gi collar gr
       "thumbnailUrl": "https://i.ytimg.com/vi/3SNZDysizY0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3SNZDysizY0",
       "url": "https://www.youtube.com/watch?v=3SNZDysizY0",
-      "duration": "PT46S"
+      "duration": "PT46S",
+      "uploadDate": "2016-02-20T20:18:52-08:00"
     },
     {
       "@type": "VideoObject",
@@ -81,7 +84,8 @@ description: "Master the Breadcutter Choke from Side Control. Learn gi collar gr
       "thumbnailUrl": "https://i.ytimg.com/vi/xab75xOnHqk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xab75xOnHqk",
       "url": "https://www.youtube.com/watch?v=xab75xOnHqk",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2020-09-11T11:00:11-07:00"
     }
   ]
 }

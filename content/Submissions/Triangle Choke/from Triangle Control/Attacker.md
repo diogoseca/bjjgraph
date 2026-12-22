@@ -191,7 +191,8 @@ description: "Complete guide to finishing the triangle choke from triangle contr
       "thumbnailUrl": "https://i.ytimg.com/vi/YVHyDfE6L3w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YVHyDfE6L3w",
       "url": "https://www.youtube.com/watch?v=YVHyDfE6L3w",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2011-02-28T06:01:21-08:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Finishing the triangle choke from triangle control requires mastering three simu
 
 **From Position**: [[Positions/Triangle Control]] (Bottom)
 
+
+**Other side**: [[Submissions/Triangle Choke/from Triangle Control/Defender|Triangle Choke from Triangle Control as the defender]] · **Both sides**: [[Submissions/Triangle Choke/from Triangle Control|Triangle Choke from Triangle Control]]
 
 </section>
 

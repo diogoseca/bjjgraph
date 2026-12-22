@@ -165,7 +165,8 @@ description: "Complete defensive guide against the knee slice pass from butterfl
       "thumbnailUrl": "https://i.ytimg.com/vi/86KseinKoSY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/86KseinKoSY",
       "url": "https://www.youtube.com/watch?v=86KseinKoSY",
-      "duration": "PT36S"
+      "duration": "PT36S",
+      "uploadDate": "2017-03-10T11:45:34-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Complete defensive guide against the knee slice pass from butterfl
       "thumbnailUrl": "https://i.ytimg.com/vi/yiIHeo7NgsE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yiIHeo7NgsE",
       "url": "https://www.youtube.com/watch?v=yiIHeo7NgsE",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2020-02-19T18:15:49-08:00"
     }
   ]
 }
@@ -190,6 +192,8 @@ description: "Complete defensive guide against the knee slice pass from butterfl
 Defending the knee slice from butterfly half guard bottom centers on preserving the two structural elements that make the position viable: the butterfly hook elevation potential and the half guard leg entanglement. The passer must neutralize both to complete the slice, so your defensive strategy focuses on keeping at least one of these elements active at all times. Early recognition of the knee slice setup—specifically the passer dropping hip weight onto your butterfly hook and establishing crossface—gives you the critical seconds needed to choose between maintaining the position through active hook defense, transitioning to an alternative guard system like deep half or knee shield, or converting the passer's commitment into a counter-sweep. The defender who waits until the knee is already crossing the thigh line has significantly fewer options than one who recognizes and reacts at the hook neutralization phase.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Butterfly Half Guard]] (Top)
+
+**Other side**: [[Transitions/Knee Slice from Butterfly Half/Attacker|Knee Slice from Butterfly Half as the attacker]] · **Both sides**: [[Transitions/Knee Slice from Butterfly Half|Knee Slice from Butterfly Half]]
 
 </section>
 

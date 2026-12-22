@@ -164,6 +164,8 @@ From the top position facing inverted guard, you hold inherent advantages in bas
 
 **Opponent's Starting Position**: [[Positions/Inverted Guard]] (Bottom)
 
+**Other side**: [[Transitions/Straight Ankle Lock Entry/Attacker|Straight Ankle Lock Entry as the attacker]] · **Both sides**: [[Transitions/Straight Ankle Lock Entry|Straight Ankle Lock Entry]]
+
 </section>
 
 

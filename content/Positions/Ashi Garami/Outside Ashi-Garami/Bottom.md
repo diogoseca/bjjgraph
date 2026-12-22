@@ -164,7 +164,8 @@ description: "Master Outside Ashi-Garami Bottom in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/YayZF8XS2M4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YayZF8XS2M4",
       "url": "https://www.youtube.com/watch?v=YayZF8XS2M4",
-      "duration": "PT527S"
+      "duration": "PT527S",
+      "uploadDate": "2021-12-03T10:49:54-08:00"
     },
     {
       "@type": "VideoObject",
@@ -174,7 +175,8 @@ description: "Master Outside Ashi-Garami Bottom in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/XLE_9QwSnnw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XLE_9QwSnnw",
       "url": "https://www.youtube.com/watch?v=XLE_9QwSnnw",
-      "duration": "PT313S"
+      "duration": "PT313S",
+      "uploadDate": "2020-11-29T03:28:32-08:00"
     }
   ]
 }
@@ -191,6 +193,8 @@ Outside Ashi-Garami Bottom is a leg entanglement position where you control your
 The position is characterized by your outside leg (left leg) crossing over their thigh while your inside leg (right leg) triangles underneath their knee, creating a locked configuration. Your upper body is typically perpendicular or angled to your opponent, with grips controlling their leg and preventing their hip rotation.
 
 From this position, the practitioner has access to outside heel hooks, straight ankle locks, and transitions to more dominant leg entanglements. The position represents a neutral starting point in the leg entanglement game where both practitioners are working to improve their position or finish submissions. Understanding outside ashi is essential for modern no-gi competition, as it serves as the gateway to more advanced leg lock positions like saddle and inside ashi.
+
+**Other side**: [[Positions/Ashi Garami/Outside Ashi-Garami/Top|Outside Ashi-Garami from the top]] · **Both sides**: [[Positions/Ashi Garami/Outside Ashi-Garami|Outside Ashi-Garami]]
 
 </section>
 
@@ -276,7 +280,7 @@ From this position, the practitioner has access to outside heel hooks, straight 
 
 **If opponent attempts to rotate hip externally (turning knee outward) to escape:**
 - Execute **[[Transitions/Inside Ashi Entry/Attacker|Inside Ashi Entry]]** → [[Positions/Ashi Garami/Inside Ashi-Garami]] (Probability: 60%)
-- Execute **[[Submissions/Outside Heel Hook/Attacker|Outside Heel Hook]]** → [[game-over]] (Probability: 40%)
+- Execute **[[Submissions/Outside Heel Hook|Outside Heel Hook]]** → [[game-over]] (Probability: 40%)
 
 
 **Else if opponent leans back or attempts to stand creating distance:**
@@ -285,8 +289,8 @@ From this position, the practitioner has access to outside heel hooks, straight 
 
 
 **Else if opponent remains static with leg trapped:**
-- Execute **[[Submissions/Straight Ankle Lock/Attacker|Straight Ankle Lock]]** → [[Positions/Straight Ankle Lock Control]] (Probability: 50%)
-- Execute **[[Submissions/Outside Heel Hook/Attacker|Outside Heel Hook]]** → [[game-over]] (Probability: 50%)
+- Execute **[[Submissions/Straight Ankle Lock|Straight Ankle Lock]]** → [[Positions/Straight Ankle Lock Control]] (Probability: 50%)
+- Execute **[[Submissions/Outside Heel Hook|Outside Heel Hook]]** → [[game-over]] (Probability: 50%)
 
 
 **Else if opponent drives forward attempting to stack or smash:**

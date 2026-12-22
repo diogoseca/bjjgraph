@@ -160,6 +160,8 @@ As the top player in headquarters, defending the inversion requires recognizing 
 
 **Opponent's Starting Position**: [[Positions/Headquarters Position]] (Bottom)
 
+**Other side**: [[Transitions/Inversion from Headquarters/Attacker|Inversion from Headquarters as the attacker]] · **Both sides**: [[Transitions/Inversion from Headquarters|Inversion from Headquarters]]
+
 </section>
 
 

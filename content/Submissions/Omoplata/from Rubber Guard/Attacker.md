@@ -191,7 +191,8 @@ description: "Learn to attack the omoplata from Rubber Guard positions. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/mxp2kAwshzE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mxp2kAwshzE",
       "url": "https://www.youtube.com/watch?v=mxp2kAwshzE",
-      "duration": "PT48S"
+      "duration": "PT48S",
+      "uploadDate": "2008-05-13T18:56:48-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Attacking the omoplata from Rubber Guard demands systematic progression through 
 
 **From Position**: [[Positions/Rubber Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Omoplata/from Rubber Guard/Defender|Omoplata from Rubber Guard as the defender]] · **Both sides**: [[Submissions/Omoplata/from Rubber Guard|Omoplata from Rubber Guard]]
 
 </section>
 

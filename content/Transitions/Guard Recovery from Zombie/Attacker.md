@@ -185,7 +185,8 @@ description: "Guard Recovery from Zombie (attacker): The bottom player has broke
       "thumbnailUrl": "https://i.ytimg.com/vi/gFYyMkaMz34/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gFYyMkaMz34",
       "url": "https://www.youtube.com/watch?v=gFYyMkaMz34",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2022-05-30T14:32:49-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Guard Recovery from Zombie (attacker): The bottom player has broke
       "thumbnailUrl": "https://i.ytimg.com/vi/fTBl0AclzH4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fTBl0AclzH4",
       "url": "https://www.youtube.com/watch?v=fTBl0AclzH4",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-10-25T10:22:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "Guard Recovery from Zombie (attacker): The bottom player has broke
       "thumbnailUrl": "https://i.ytimg.com/vi/o9sXXKqd4sc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/o9sXXKqd4sc",
       "url": "https://www.youtube.com/watch?v=o9sXXKqd4sc",
-      "duration": "PT157S"
+      "duration": "PT157S",
+      "uploadDate": "2019-12-10T09:52:45-08:00"
     }
   ]
 }
@@ -230,6 +233,8 @@ Once the high-leg connection has opened, use a small shrimp with the supporting 
 Treat the failed pummel as a guard retention problem: keep the forearm between the bodies as the knee returns. It supports the hip escape against chest pressure; if the cleared arm is still available, the New York overhook can be rebuilt only after posture and knee space are secure.
 
 **From Position**: [[Positions/Rubber Guard/Zombie]] (Bottom)
+
+**Other side**: [[Transitions/Guard Recovery from Zombie/Defender|Guard Recovery from Zombie as the defender]] · **Both sides**: [[Transitions/Guard Recovery from Zombie|Guard Recovery from Zombie]]
 
 </section>
 

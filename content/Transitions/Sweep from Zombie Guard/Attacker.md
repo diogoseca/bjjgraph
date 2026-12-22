@@ -185,7 +185,8 @@ description: "Sweep from Zombie Guard (attacker): Maintain posture control while
       "thumbnailUrl": "https://i.ytimg.com/vi/c5aHZxvr2bk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/c5aHZxvr2bk",
       "url": "https://www.youtube.com/watch?v=c5aHZxvr2bk",
-      "duration": "PT33S"
+      "duration": "PT33S",
+      "uploadDate": "2021-01-07T21:18:49-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Sweep from Zombie Guard (attacker): Maintain posture control while
       "thumbnailUrl": "https://i.ytimg.com/vi/CFQXFFFNQhM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CFQXFFFNQhM",
       "url": "https://www.youtube.com/watch?v=CFQXFFFNQhM",
-      "duration": "PT165S"
+      "duration": "PT165S",
+      "uploadDate": "2023-02-03T07:48:46-08:00"
     }
   ]
 }
@@ -218,6 +220,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 The New York overhook can control one posting arm after the pummel, but it does not supply a complete sweep. If the base remains stable, guard retention needs a short hip escape and an inside frame against a crossface and chest pressure; a specific submission or reversal still needs its own demonstrated setup.
 
 **From Position**: [[Positions/Rubber Guard/Zombie]] (Bottom)
+
+**Other side**: [[Transitions/Sweep from Zombie Guard/Defender|Sweep from Zombie Guard as the defender]] · **Both sides**: [[Transitions/Sweep from Zombie Guard|Sweep from Zombie Guard]]
 
 </section>
 

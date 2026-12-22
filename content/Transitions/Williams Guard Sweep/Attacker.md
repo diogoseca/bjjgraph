@@ -191,7 +191,8 @@ description: "Master the Williams Guard Sweep execution in BJJ. Step-by-step gui
       "thumbnailUrl": "https://i.ytimg.com/vi/vcO2z_awL5k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vcO2z_awL5k",
       "url": "https://www.youtube.com/watch?v=vcO2z_awL5k",
-      "duration": "PT36S"
+      "duration": "PT36S",
+      "uploadDate": "2019-04-04T18:35:32-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Master the Williams Guard Sweep execution in BJJ. Step-by-step gui
       "thumbnailUrl": "https://i.ytimg.com/vi/RQjhLboSn34/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RQjhLboSn34",
       "url": "https://www.youtube.com/watch?v=RQjhLboSn34",
-      "duration": "PT129S"
+      "duration": "PT129S",
+      "uploadDate": "2022-01-24T00:13:08-08:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Master the Williams Guard Sweep execution in BJJ. Step-by-step gui
 Executing the Williams Guard Sweep requires precise coordination between shoulder lock control and butterfly hook mechanics. The sweep operates within the Williams Guard threat system where the shoulder lock creates a submission threat that forces the opponent into defensive reactions, each of which opens a specific sweeping opportunity. The attacker must maintain constant shoulder lock pressure throughout the sweep sequence, using it both as a control mechanism preventing the opponent from posting and as a driving force that shifts their weight toward the compromised base side. The butterfly hook provides the elevation, the shoulder lock removes posting ability, and the hip angle determines sweep direction—all three elements must work in concert for successful execution. Advanced practitioners learn to read which defensive reaction the opponent chooses and adjust the sweep timing accordingly, making the technique increasingly reliable against experienced grapplers who understand the shoulder lock threat.
 
 **From Position**: [[Positions/Williams Guard]] (Bottom)
+
+**Other side**: [[Transitions/Williams Guard Sweep/Defender|Williams Guard Sweep as the defender]] · **Both sides**: [[Transitions/Williams Guard Sweep|Williams Guard Sweep]]
 
 </section>
 

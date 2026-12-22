@@ -165,7 +165,8 @@ description: "How to defend and escape the arm-in guillotine from bottom positio
       "thumbnailUrl": "https://i.ytimg.com/vi/IdHNqDoxlGE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IdHNqDoxlGE",
       "url": "https://www.youtube.com/watch?v=IdHNqDoxlGE",
-      "duration": "PT157S"
+      "duration": "PT157S",
+      "uploadDate": "2023-01-21T01:32:26-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend and escape the arm-in guillotine from bottom positio
 Defending the arm-in guillotine from bottom position requires immediate recognition that your arm is trapped and conventional guillotine defenses may not apply. The trapped arm eliminates your ability to hand fight effectively on that side or turn into the attacker for standard escape angles, so defensive strategy shifts toward creating space through hip movement, posture recovery, and specifically working to extract the trapped arm before the attacker can fully set the finishing mechanics. Time pressure is critical because the arm-in configuration tightens rapidly—the bilateral compression from the attacker's forearm on one side and your own trapped shoulder on the other can produce unconsciousness within seconds of full application. Early recognition and committed defensive action are essential; waiting to assess whether the choke is tight enough to finish usually means it already is.
 
 **Opponent's Starting Position**: [[Positions/Guillotine Control]] (Top)
+
+**Other side**: [[Transitions/Arm in Guillotine Variation/Attacker|Arm in Guillotine Variation as the attacker]] · **Both sides**: [[Transitions/Arm in Guillotine Variation|Arm in Guillotine Variation]]
 
 </section>
 

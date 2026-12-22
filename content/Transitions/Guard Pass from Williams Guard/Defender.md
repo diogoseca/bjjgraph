@@ -165,7 +165,8 @@ description: "Defend against guard passes from Williams Guard bottom position. L
       "thumbnailUrl": "https://i.ytimg.com/vi/iyTRevvOlMo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iyTRevvOlMo?start=35",
       "url": "https://www.youtube.com/watch?v=iyTRevvOlMo",
-      "duration": "PT581S"
+      "duration": "PT581S",
+      "uploadDate": "2020-03-16T15:31:28-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend against guard passes from Williams Guard bottom position. L
 Defending the guard pass from Williams Guard means you are the bottom player working to maintain your shoulder lock control and guard structure while the top player systematically attempts arm extraction and passing. Your primary objective is retention of the Williams Guard position, with secondary objectives of converting their passing attempts into sweep or submission opportunities. The defender holds significant mechanical advantage in this exchange—the shoulder lock creates a submission threat that constrains the passer's options, and every extraction attempt creates small positional vulnerabilities that can be exploited for transitions to omoplata, triangle, back take, or sweep. Success requires reading the passer's extraction method and responding with the appropriate counter that either maintains the position or converts their movement into your offense.
 
 **Opponent's Starting Position**: [[Positions/Williams Guard]] (Top)
+
+**Other side**: [[Transitions/Guard Pass from Williams Guard/Attacker|Guard Pass from Williams Guard as the attacker]] · **Both sides**: [[Transitions/Guard Pass from Williams Guard|Guard Pass from Williams Guard]]
 
 </section>
 

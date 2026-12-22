@@ -165,7 +165,8 @@ description: "How to defend against Counter heel hook in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/FiWCEkRgA0o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FiWCEkRgA0o",
       "url": "https://www.youtube.com/watch?v=FiWCEkRgA0o",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2018-05-30T19:38:39-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The defender in this scenario faces a critical decision point: continue racing t
 Strategically, the best defense against a counter heel hook begins before it happens - maintaining heel awareness even while attacking. Elite competitors keep their heel tucked or their knee rotated defensively throughout their own offensive sequences. When the counter does materialize, speed of recognition and willingness to abandon your attack determine whether you escape cleanly or find yourself in a submission race where both knees are at risk.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] (Bottom)
+
+**Other side**: [[Transitions/Counter heel hook/Attacker|Counter heel hook as the attacker]] · **Both sides**: [[Transitions/Counter heel hook|Counter heel hook]]
 
 </section>
 

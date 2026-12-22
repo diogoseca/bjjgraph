@@ -191,7 +191,8 @@ description: "How to execute the Ankle Pick takedown in BJJ. Attacking perspecti
       "thumbnailUrl": "https://i.ytimg.com/vi/lDg8iQrR-0g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lDg8iQrR-0g?start=146",
       "url": "https://www.youtube.com/watch?v=lDg8iQrR-0g",
-      "duration": "PT390S"
+      "duration": "PT390S",
+      "uploadDate": "2022-04-14T06:00:47-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute the Ankle Pick takedown in BJJ. Attacking perspecti
       "thumbnailUrl": "https://i.ytimg.com/vi/TthX4S3rNgo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TthX4S3rNgo",
       "url": "https://www.youtube.com/watch?v=TthX4S3rNgo",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2022-09-21T10:28:01-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "How to execute the Ankle Pick takedown in BJJ. Attacking perspecti
       "thumbnailUrl": "https://i.ytimg.com/vi/wpRBMQjteTs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wpRBMQjteTs",
       "url": "https://www.youtube.com/watch?v=wpRBMQjteTs",
-      "duration": "PT30S"
+      "duration": "PT30S",
+      "uploadDate": "2019-12-16T15:04:00-08:00"
     },
     {
       "@type": "VideoObject",
@@ -221,7 +224,8 @@ description: "How to execute the Ankle Pick takedown in BJJ. Attacking perspecti
       "thumbnailUrl": "https://i.ytimg.com/vi/aKx2PKU-kCc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aKx2PKU-kCc",
       "url": "https://www.youtube.com/watch?v=aKx2PKU-kCc",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2022-10-19T11:21:16-07:00"
     }
   ]
 }
@@ -238,6 +242,8 @@ The Ankle Pick from the attacker's perspective is a calculated, low-risk takedow
 The technique's strategic value extends beyond the takedown itself. Every ankle pick attempt forces your opponent into defensive reactions that open other attacks. A sprawl defense creates snap down opportunities, stepping back opens double leg entries, and posting a hand exposes their arm to drags. This makes the ankle pick a cornerstone forcing move in standing exchanges, creating a decision tree where every defensive choice leads to a new offensive opportunity for you.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Ankle Pick/Defender|Ankle Pick as the defender]] · **Both sides**: [[Transitions/Ankle Pick|Ankle Pick]]
 
 </section>
 

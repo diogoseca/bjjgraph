@@ -157,7 +157,8 @@ description: "Defend and escape the mounted triangle squeeze in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/wDxn4Ah_0qM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wDxn4Ah_0qM",
       "url": "https://www.youtube.com/watch?v=wDxn4Ah_0qM",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2011-07-21T19:53:07-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Defend and escape the mounted triangle squeeze in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/mUCi_COJlTg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mUCi_COJlTg?start=44",
       "url": "https://www.youtube.com/watch?v=mUCi_COJlTg",
-      "duration": "PT590S"
+      "duration": "PT590S",
+      "uploadDate": "2022-04-07T15:06:50-07:00"
     }
   ]
 }
@@ -182,6 +184,8 @@ description: "Defend and escape the mounted triangle squeeze in BJJ. Recognition
 Defending the mounted triangle squeeze requires understanding that the attacker is not attempting a discrete technique but rather a progressive tightening process. Each second the squeeze continues, defensive options diminish as space is eliminated. The defender's priority is to interrupt the squeeze sequence before it reaches critical compression, either by disrupting the angle, creating frames to prevent tightening, extracting the trapped arm, or generating sufficient positional disruption to force the attacker to reset. Time is the enemy. Every defensive action must be purposeful and immediate, as passive survival accelerates the attacker's consolidation toward the finish.
 
 **Opponent's Starting Position**: [[Positions/Mount/Mounted Triangle]] (Top)
+
+**Other side**: [[Transitions/Mounted Triangle Squeeze/Attacker|Mounted Triangle Squeeze as the attacker]] · **Both sides**: [[Transitions/Mounted Triangle Squeeze|Mounted Triangle Squeeze]]
 
 </section>
 

@@ -170,7 +170,8 @@ description: "Master Open Guard Bottom in BJJ. Complete guide covering setup, co
       "thumbnailUrl": "https://i.ytimg.com/vi/ToKDHylpgDY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ToKDHylpgDY",
       "url": "https://www.youtube.com/watch?v=ToKDHylpgDY",
-      "duration": "PT650S"
+      "duration": "PT650S",
+      "uploadDate": "2021-02-24T08:17:58-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Open Guard Bottom in BJJ. Complete guide covering setup, co
       "thumbnailUrl": "https://i.ytimg.com/vi/aYknDsVN5aM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aYknDsVN5aM",
       "url": "https://www.youtube.com/watch?v=aYknDsVN5aM",
-      "duration": "PT106S"
+      "duration": "PT106S",
+      "uploadDate": "2022-06-06T07:01:21-07:00"
     }
   ]
 }
@@ -193,6 +195,8 @@ description: "Master Open Guard Bottom in BJJ. Complete guide covering setup, co
 <section id="overview" class="content-section">
 
 Open Guard Bottom is a dynamic family of guard positions where the bottom player's legs are not closed around the opponent, allowing for greater mobility and attack variety at the cost of some defensive security. This position offers exceptional offensive versatility through numerous variations (butterfly, spider, lasso, de la riva, reverse de la riva, x-guard, single leg x), creating a complex strategic landscape. Open Guard serves as both a starting point for sweeps and submissions and as a transitional hub connecting various guard systems. The position emphasizes active engagement through foot and hand control, distance management, and constant threat creation. Unlike closed guard's reliance on leg lock for control, open guard requires continuous adjustment and reactive positioning based on opponent movement. This makes it simultaneously more demanding and more versatile, rewarding practitioners who develop strong grip fighting, hip mobility, and transition fluency. Success in open guard bottom depends on reading opponent's posture within 2-3 seconds and immediately transitioning to the appropriate specific guard system - Spider for kneeling opponents, De La Riva for standing opponents, Butterfly for forward pressure. The guard player must create constant dilemmas through simultaneous threats of sweeps and submissions, preventing the passer from settling into their preferred strategy.
+
+**Other side**: [[Positions/Open Guard/Top|Open Guard from the top]] · **Both sides**: [[Positions/Open Guard|Open Guard]]
 
 </section>
 

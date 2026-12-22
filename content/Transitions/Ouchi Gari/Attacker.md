@@ -192,7 +192,8 @@ description: "How to execute Ouchi Gari in BJJ. Attacking perspective with setup
       "thumbnailUrl": "https://i.ytimg.com/vi/I3BWf1ZoIuc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/I3BWf1ZoIuc?start=3",
       "url": "https://www.youtube.com/watch?v=I3BWf1ZoIuc",
-      "duration": "PT130S"
+      "duration": "PT130S",
+      "uploadDate": "2017-12-21T05:00:05-08:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ description: "How to execute Ouchi Gari in BJJ. Attacking perspective with setup
 Ouchi Gari (major inner reaping throw) is a fundamental judo technique that has become an essential tool in Brazilian Jiu-Jitsu's standing game. The technique involves reaping the opponent's lead leg from the inside while simultaneously breaking their posture and balance to the rear corner. Unlike pure throwing arts where the goal is a clean ippon, BJJ practitioners use Ouchi Gari both as a takedown to achieve dominant top position and as a setup for other attacks when the opponent defends. The technique's effectiveness lies in its ability to capitalize on natural standing posture—most grapplers stand with weight distributed between both legs, making them vulnerable to this inside leg attack. When executed properly, Ouchi Gari creates a powerful combination of off-balancing, sweeping action, and forward pressure that makes it extremely difficult for the opponent to maintain their base. The technique integrates seamlessly with BJJ's ground game, as a successful Ouchi Gari typically lands the practitioner in side control or a transitional position from which mount or back control can be achieved. Its versatility makes it valuable across all rulesets, from IBJJF competition to no-gi grappling and MMA applications.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Ouchi Gari/Defender|Ouchi Gari as the defender]] · **Both sides**: [[Transitions/Ouchi Gari|Ouchi Gari]]
 
 </section>
 

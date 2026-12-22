@@ -151,7 +151,8 @@ description: "Master defending against the Guillotine Escape via Posture. Learn 
       "thumbnailUrl": "https://i.ytimg.com/vi/SaRY5r6N1wc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SaRY5r6N1wc?start=65",
       "url": "https://www.youtube.com/watch?v=SaRY5r6N1wc",
-      "duration": "PT362S"
+      "duration": "PT362S",
+      "uploadDate": "2018-01-14T07:34:28-08:00"
     }
   ]
 }
@@ -166,6 +167,8 @@ description: "Master defending against the Guillotine Escape via Posture. Learn 
 As the guillotine holder defending against a posture escape attempt, your objective is to maintain the choking grip and prevent the opponent from recovering their spine alignment. The posture escape exploits the structural weakness of holding both choke and guard simultaneously—your defense must address this by immediately closing guard to add leg pressure, adjusting to high elbow mechanics that resist posture recovery, or capitalizing on the opponent's upward momentum with a hip bump sweep to mount. Recognizing the early signs of the posture attempt—knee walking, wrist grip on your choking arm, spine stiffening—allows you to respond before the escape gains momentum and your grip mechanics are compromised.
 
 **Opponent's Starting Position**: [[Positions/Guillotine Control]] (Bottom)
+
+**Other side**: [[Transitions/Guillotine Escape via Posture/Attacker|Guillotine Escape via Posture as the attacker]] · **Both sides**: [[Transitions/Guillotine Escape via Posture|Guillotine Escape via Posture]]
 
 </section>
 

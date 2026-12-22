@@ -165,7 +165,8 @@ description: "Defend and escape the omoplata from De La Riva Guard. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/yXAmZh6fG2k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yXAmZh6fG2k?start=12",
       "url": "https://www.youtube.com/watch?v=yXAmZh6fG2k",
-      "duration": "PT83S"
+      "duration": "PT83S",
+      "uploadDate": "2016-07-11T22:34:35-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend and escape the omoplata from De La Riva Guard. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/_2dhd21ffbc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_2dhd21ffbc",
       "url": "https://www.youtube.com/watch?v=_2dhd21ffbc",
-      "duration": "PT7S"
+      "duration": "PT7S",
+      "uploadDate": "2016-06-05T15:32:54-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Defend and escape the omoplata from De La Riva Guard. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/mC8Vc-n3twQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mC8Vc-n3twQ",
       "url": "https://www.youtube.com/watch?v=mC8Vc-n3twQ",
-      "duration": "PT24S"
+      "duration": "PT24S",
+      "uploadDate": "2018-06-08T11:11:06-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +198,8 @@ description: "Defend and escape the omoplata from De La Riva Guard. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/WpdIBfxbUbo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WpdIBfxbUbo",
       "url": "https://www.youtube.com/watch?v=WpdIBfxbUbo",
-      "duration": "PT160S"
+      "duration": "PT160S",
+      "uploadDate": "2022-01-21T05:00:15-08:00"
     }
   ]
 }
@@ -211,6 +215,8 @@ Defending the omoplata from De La Riva Guard starts with recognizing the leg swi
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Omoplata/from De La Riva Guard/Attacker|Omoplata from De La Riva Guard as the attacker]] · **Both sides**: [[Submissions/Omoplata/from De La Riva Guard|Omoplata from De La Riva Guard]]
 
 </section>
 

@@ -185,7 +185,8 @@ description: "How to execute Inversion Escape from Honey Hole in BJJ. Complete a
       "thumbnailUrl": "https://i.ytimg.com/vi/sy3w9iaUsio/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sy3w9iaUsio",
       "url": "https://www.youtube.com/watch?v=sy3w9iaUsio",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2019-02-17T16:40:01-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Inversion Escape from Honey Hole in BJJ. Complete a
       "thumbnailUrl": "https://i.ytimg.com/vi/JAJH0x4ss74/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JAJH0x4ss74",
       "url": "https://www.youtube.com/watch?v=JAJH0x4ss74",
-      "duration": "PT94S"
+      "duration": "PT94S",
+      "uploadDate": "2019-06-29T19:58:52-07:00"
     }
   ]
 }
@@ -210,6 +212,8 @@ description: "How to execute Inversion Escape from Honey Hole in BJJ. Complete a
 The Inversion Escape is executed by the person trapped in Honey Hole bottom position, using explosive rotational movement to change the angle of their trapped leg relative to the opponent's inside leg triangle. The technique exploits the brief window between triangle establishment and heel hook grip, requiring committed, all-or-nothing explosive force from the posted free leg combined with precise shoulder roll mechanics. The attacker (escaping player) must maintain grips on the opponent's legs throughout the inversion to prevent them from following the rotation, and must immediately establish open guard frames upon extraction to prevent re-entanglement. Success depends entirely on timing - initiating within the first 1-2 seconds before the opponent settles weight and secures the heel.
 
 **From Position**: [[Positions/Ashi Garami/Honey Hole]] (Bottom)
+
+**Other side**: [[Transitions/Inversion Escape/Defender|Inversion Escape as the defender]] · **Both sides**: [[Transitions/Inversion Escape|Inversion Escape]]
 
 </section>
 

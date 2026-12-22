@@ -170,7 +170,8 @@ description: "Navigate Butterfly Guard Top in BJJ. Passing strategies against ho
       "thumbnailUrl": "https://i.ytimg.com/vi/cUTZ4bpZVUU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cUTZ4bpZVUU",
       "url": "https://www.youtube.com/watch?v=cUTZ4bpZVUU",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2022-12-14T11:46:06-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Navigate Butterfly Guard Top in BJJ. Passing strategies against ho
       "thumbnailUrl": "https://i.ytimg.com/vi/khanfPFPpIc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/khanfPFPpIc",
       "url": "https://www.youtube.com/watch?v=khanfPFPpIc",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2018-02-07T17:00:14-08:00"
     },
     {
       "@type": "VideoObject",
@@ -190,7 +192,8 @@ description: "Navigate Butterfly Guard Top in BJJ. Passing strategies against ho
       "thumbnailUrl": "https://i.ytimg.com/vi/yo6xI2LammA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yo6xI2LammA",
       "url": "https://www.youtube.com/watch?v=yo6xI2LammA",
-      "duration": "PT98S"
+      "duration": "PT98S",
+      "uploadDate": "2023-08-30T00:04:27-07:00"
     }
   ]
 }
@@ -209,6 +212,8 @@ The fundamental challenge of butterfly guard top lies in managing the dual threa
 From a tactical perspective, passing butterfly guard requires specific technical approaches that differ from passing other guards. The primary strategies involve clearing or neutralizing the hooks through distance management, establishing over-under configurations, or transitioning to standing passes. Successful top players use grip fighting to prevent the bottom player from establishing dominant upper body control, maintain proper posture to avoid being pulled off-balance, and time passing movements with moments when the bottom player's hooks are less effective. The position rewards patience and technical precision over aggressive, forceful passing attempts.
 
 Elite competitors approach butterfly guard top by viewing it as an opportunity to bait reactions and capitalize on the bottom player's offensive attempts. When the bottom player commits to sweeps or transitions, brief moments of vulnerability emerge where quick passing opportunities present themselves. Understanding the timing and mechanics of butterfly guard attacks allows the top player to anticipate and counter these attempts, turning defensive situations into offensive opportunities. Success from top requires reading the bottom player's intentions, managing distance and grips strategically, and executing precise passing sequences when windows of opportunity appear.
+
+**Other side**: [[Positions/Butterfly Guard/Bottom|Butterfly Guard from the bottom]] · **Both sides**: [[Positions/Butterfly Guard|Butterfly Guard]]
 
 </section>
 

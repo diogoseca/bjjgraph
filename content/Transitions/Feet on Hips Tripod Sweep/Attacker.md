@@ -191,7 +191,8 @@ description: "Complete attacker's guide to the Feet on Hips Tripod Sweep. Step-b
       "thumbnailUrl": "https://i.ytimg.com/vi/0AnyD7w2wQE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0AnyD7w2wQE",
       "url": "https://www.youtube.com/watch?v=0AnyD7w2wQE",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2016-12-21T09:00:00-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete attacker's guide to the Feet on Hips Tripod Sweep. Step-b
 The Feet on Hips Tripod Sweep is executed from bottom position with both feet on the opponent's hips, using a three-point base destruction system to topple the standing or kneeling opponent backward. As the attacker, your goal is to coordinate three simultaneous forces—pushing one hip with your foot, hooking behind the near ankle with your other foot, and pulling the far ankle with your hand—to create an irrecoverable collapse of your opponent's base. Success depends on precise timing, explosive hip extension, and immediate follow-through to secure top position before the opponent can recover guard. The technique rewards patience in the setup phase and explosiveness in the execution phase, and becomes significantly more dangerous when combined with the sickle sweep as a paired system.
 
 **From Position**: [[Positions/Feet on Hips Guard]] (Bottom)
+
+**Other side**: [[Transitions/Feet on Hips Tripod Sweep/Defender|Feet on Hips Tripod Sweep as the defender]] · **Both sides**: [[Transitions/Feet on Hips Tripod Sweep|Feet on Hips Tripod Sweep]]
 
 </section>
 

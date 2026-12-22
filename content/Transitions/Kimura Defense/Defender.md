@@ -148,6 +148,8 @@ The key challenge is maintaining the figure-four grip structure while the oppone
 
 **Opponent's Starting Position**: [[Positions/Kimura Trap]] (Bottom)
 
+**Other side**: [[Transitions/Kimura Defense/Attacker|Kimura Defense as the attacker]] · **Both sides**: [[Transitions/Kimura Defense|Kimura Defense]]
+
 </section>
 
 

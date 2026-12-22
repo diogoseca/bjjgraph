@@ -165,7 +165,8 @@ description: "Defend the guard pull from standing in BJJ. Recognition cues, spra
       "thumbnailUrl": "https://i.ytimg.com/vi/gstQuj57i_Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gstQuj57i_Y",
       "url": "https://www.youtube.com/watch?v=gstQuj57i_Y",
-      "duration": "PT180S"
+      "duration": "PT180S",
+      "uploadDate": "2024-04-14T13:13:52-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend the guard pull from standing in BJJ. Recognition cues, spra
 As the defender against a guard pull from standing, your primary objective is to either prevent the pull entirely by stripping grips and maintaining the standing exchange, or capitalize on the transitional vulnerability to establish an immediate dominant passing position. The guard pull creates a brief but exploitable window of vulnerability where your opponent's legs are not yet locked and their base is compromised during the descent from standing to seated. Recognizing guard pull cues early — within the first half-second of initiation — allows you to sprawl, strip grips, or drive forward to deny closed guard establishment. Successful defense transforms what your opponent intended as an aggressive tactical choice into a positional advantage for you, either maintaining the standing fight or immediately entering a passing sequence against an incomplete guard structure.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Bottom)
+
+**Other side**: [[Transitions/Pull Guard from Standing/Attacker|Pull Guard from Standing as the attacker]] · **Both sides**: [[Transitions/Pull Guard from Standing|Pull Guard from Standing]]
 
 </section>
 

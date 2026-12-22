@@ -51,7 +51,8 @@ description: "A triangle from Crackhead Control requires changing the two-leg hi
       "thumbnailUrl": "https://i.ytimg.com/vi/03s0m1_Jkxg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/03s0m1_Jkxg",
       "url": "https://www.youtube.com/watch?v=03s0m1_Jkxg",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2011-03-22T03:54:01-07:00"
     }
   ]
 }

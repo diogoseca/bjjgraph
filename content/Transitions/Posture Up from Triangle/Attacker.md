@@ -191,7 +191,8 @@ description: "Execute the Posture Up from Triangle escape in BJJ. Step-by-step g
       "thumbnailUrl": "https://i.ytimg.com/vi/HLWwfq8FNMI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HLWwfq8FNMI",
       "url": "https://www.youtube.com/watch?v=HLWwfq8FNMI",
-      "duration": "PT18S"
+      "duration": "PT18S",
+      "uploadDate": "2022-02-06T18:12:16-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Execute the Posture Up from Triangle escape in BJJ. Step-by-step g
       "thumbnailUrl": "https://i.ytimg.com/vi/dJOw0ZEyXXc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dJOw0ZEyXXc",
       "url": "https://www.youtube.com/watch?v=dJOw0ZEyXXc",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2018-06-03T09:43:56-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Execute the Posture Up from Triangle escape in BJJ. Step-by-step g
 As the player caught in the triangle, your primary objective is recovering spinal alignment to relieve arterial compression and create a pathway out of the submission. The posture-up is the most direct approach to triangle defense, using the powerful posterior chain muscles to overcome the leg compression that maintains the choke. This technique requires disciplined grip establishment before generating force, systematic hip-driven extension rather than neck-based pulling, and constant attention to the opponent's angle adjustment that determines choking efficiency. Success depends on addressing both the vertical component (posture height) and the angular component (squaring your shoulders to opponent's hips) simultaneously, as partial solutions in either dimension leave the choke effective enough to threaten consciousness.
 
 **From Position**: [[Positions/Triangle Control]] (Top)
+
+**Other side**: [[Transitions/Posture Up from Triangle/Defender|Posture Up from Triangle as the defender]] · **Both sides**: [[Transitions/Posture Up from Triangle|Posture Up from Triangle]]
 
 </section>
 

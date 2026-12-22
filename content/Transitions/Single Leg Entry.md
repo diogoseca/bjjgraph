@@ -51,7 +51,8 @@ description: "Master the Single Leg Entry in BJJ. Complete guide to level change
       "thumbnailUrl": "https://i.ytimg.com/vi/cqqrha_4Jy4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cqqrha_4Jy4",
       "url": "https://www.youtube.com/watch?v=cqqrha_4Jy4",
-      "duration": "PT65S"
+      "duration": "PT65S",
+      "uploadDate": "2020-11-16T14:13:50-08:00"
     }
   ]
 }

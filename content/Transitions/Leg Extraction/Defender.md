@@ -164,6 +164,8 @@ Advanced defense against Leg Extraction involves recognizing which phase the opp
 
 **Opponent's Starting Position**: [[Positions/Estima Lock Control]] (Bottom)
 
+**Other side**: [[Transitions/Leg Extraction/Attacker|Leg Extraction as the attacker]] · **Both sides**: [[Transitions/Leg Extraction|Leg Extraction]]
+
 </section>
 
 

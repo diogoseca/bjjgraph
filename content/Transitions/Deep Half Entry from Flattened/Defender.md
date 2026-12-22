@@ -165,7 +165,8 @@ description: "Learn to prevent the Deep Half Entry from Flattened Half Guard. Re
       "thumbnailUrl": "https://i.ytimg.com/vi/K0XMj9BNJ8U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/K0XMj9BNJ8U",
       "url": "https://www.youtube.com/watch?v=K0XMj9BNJ8U",
-      "duration": "PT133S"
+      "duration": "PT133S",
+      "uploadDate": "2022-10-20T21:38:37-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Learn to prevent the Deep Half Entry from Flattened Half Guard. Re
 As the defender against the Deep Half Entry, you are the top player in flattened half guard working to maintain your dominant position and prevent the bottom player from diving underneath your hips into deep half guard. Your primary objective is recognizing the entry attempt early and shutting it down before the bottom player can establish the deep underhook and shoulder wedge that characterize deep half guard. Early recognition is critical because once the bottom player secures deep half position, the dynamic reverses completely and you become the one defending against powerful sweeps. Maintaining heavy, consistent pressure while monitoring for the specific movements that signal an entry attempt is the key to successful defense.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Flattened Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Deep Half Entry from Flattened/Attacker|Deep Half Entry from Flattened as the attacker]] · **Both sides**: [[Transitions/Deep Half Entry from Flattened|Deep Half Entry from Flattened]]
 
 </section>
 

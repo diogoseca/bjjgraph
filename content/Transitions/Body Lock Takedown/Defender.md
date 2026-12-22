@@ -159,7 +159,8 @@ description: "Comprehensive defensive guide against the Body Lock Takedown. Reco
       "thumbnailUrl": "https://i.ytimg.com/vi/Fxpu62evbwk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Fxpu62evbwk",
       "url": "https://www.youtube.com/watch?v=Fxpu62evbwk",
-      "duration": "PT44S"
+      "duration": "PT44S",
+      "uploadDate": "2021-03-09T19:49:56-08:00"
     }
   ]
 }
@@ -174,6 +175,8 @@ description: "Comprehensive defensive guide against the Body Lock Takedown. Reco
 Defending the Body Lock Takedown requires recognizing the attacker's setup cues early and responding with immediate base adjustments before the driving force is fully committed. The defender must understand that once the attacker has established a locked body lock grip and begins driving forward with hip pressure, the window for prevention narrows rapidly. Effective defense begins with preventing the grip lock entirely through hand fighting, progresses to sprawl-based takedown defense when the grip is established, and includes controlled guard pull as a last resort when the takedown is imminent. The defender's primary objectives are maintaining upright posture, widening their base to resist the drive, and either breaking the attacker's grip connection or neutralizing their forward force through base adjustments and weight distribution. Advanced defenders develop the ability to counter-attack during the takedown attempt, using the attacker's forward commitment against them for reversals that yield top position.
 
 **Opponent's Starting Position**: [[Positions/Body Lock]] (Top)
+
+**Other side**: [[Transitions/Body Lock Takedown/Attacker|Body Lock Takedown as the attacker]] · **Both sides**: [[Transitions/Body Lock Takedown|Body Lock Takedown]]
 
 </section>
 

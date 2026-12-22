@@ -191,7 +191,8 @@ description: "Execute the belly down armbar from turtle top. Master arm isolatio
       "thumbnailUrl": "https://i.ytimg.com/vi/UXPfzHTSCDE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UXPfzHTSCDE",
       "url": "https://www.youtube.com/watch?v=UXPfzHTSCDE",
-      "duration": "PT25S"
+      "duration": "PT25S",
+      "uploadDate": "2023-06-18T19:22:57-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Attacking with the belly down armbar from turtle requires a fundamentally differ
 
 **From Position**: [[Positions/Turtle]] (Top)
 
+
+**Other side**: [[Submissions/Belly Down Armbar/from Turtle/Defender|Belly Down Armbar from Turtle as the defender]] · **Both sides**: [[Submissions/Belly Down Armbar/from Turtle|Belly Down Armbar from Turtle]]
 
 </section>
 

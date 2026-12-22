@@ -170,7 +170,8 @@ description: "Master saddle position mechanics with systematic entries, control 
       "thumbnailUrl": "https://i.ytimg.com/vi/RbuQjr3-F2I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RbuQjr3-F2I",
       "url": "https://www.youtube.com/watch?v=RbuQjr3-F2I",
-      "duration": "PT290S"
+      "duration": "PT290S",
+      "uploadDate": "2025-04-09T13:00:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master saddle position mechanics with systematic entries, control 
       "thumbnailUrl": "https://i.ytimg.com/vi/P-rkPE4bjdE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/P-rkPE4bjdE",
       "url": "https://www.youtube.com/watch?v=P-rkPE4bjdE",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2020-12-08T07:10:10-08:00"
     },
     {
       "@type": "VideoObject",
@@ -190,7 +192,8 @@ description: "Master saddle position mechanics with systematic entries, control 
       "thumbnailUrl": "https://i.ytimg.com/vi/HniaoFWTsmI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HniaoFWTsmI",
       "url": "https://www.youtube.com/watch?v=HniaoFWTsmI",
-      "duration": "PT53S"
+      "duration": "PT53S",
+      "uploadDate": "2021-12-03T19:42:58-08:00"
     }
   ]
 }
@@ -211,6 +214,8 @@ Modern Saddle methodology emphasizes systematic entry pathways rather than oppor
 The position's effectiveness has evolved dramatically as defensive knowledge has increased at high levels of competition. Early Saddle techniques focused almost exclusively on immediate submission attempts, which proved insufficient against technically sophisticated defenders. Contemporary approaches emphasize what instructors call 'the hierarchy of controls'—achieving optimal perpendicular positioning, establishing specific grips in the correct sequence, maintaining hip pressure, and clearing defensive frames before attempting finishes. This methodical progression increases submission success rates while reducing the opponent's ability to escape or counter during the attacking sequence.
 
 From a strategic perspective, the Saddle functions differently depending on ruleset and competition format. In submission-only and many no-gi competitions where heel hooks are legal, the Saddle becomes a primary attacking platform worthy of significant positional investment. In IBJJF gi competitions where most leg locks are restricted or prohibited, the Saddle has limited utility and practitioners must understand alternative attacking systems. This ruleset awareness is non-negotiable, as training Saddle mechanics without understanding legal applications creates dangerous situations in both training and competition environments.
+
+**Other side**: [[Positions/Ashi Garami/Saddle/Bottom|Saddle from the bottom]] · **Both sides**: [[Positions/Ashi Garami/Saddle|Saddle]]
 
 </section>
 
@@ -301,27 +306,27 @@ From a strategic perspective, the Saddle functions differently depending on rule
 <p class="section-subtitle">What should you do from Saddle (Top)?</p>
 
 **You have achieved perpendicular positioning with inside control but opponent is framing on your hips:**
-- Execute **[[Clear frames systematically/Attacker|Clear frames systematically]]** → [[Positions/Ashi Garami/Saddle]] (Probability: 70%)
-- Execute **[[Transition to Inside Ashi-Garami/Attacker|Transition to Inside Ashi-Garami]]** → [[Positions/Ashi Garami/Inside Ashi-Garami]] (Probability: 30%)
+- Execute **Clear frames systematically** → [[Positions/Ashi Garami/Saddle]] (Probability: 70%)
+- Execute **Transition to Inside Ashi-Garami** → [[Positions/Ashi Garami/Inside Ashi-Garami]] (Probability: 30%)
 
 
 **Opponent's heel is fully exposed and you have established figure-four grip:**
-- Execute **[[Submissions/Heel Hook/Attacker|Heel Hook]]** → [[game-over]] (Probability: 80%)
-- Execute **[[Submissions/Outside Heel Hook/Attacker|Outside Heel Hook]]** → [[game-over]] (Probability: 20%)
+- Execute **[[Submissions/Heel Hook|Heel Hook]]** → [[game-over]] (Probability: 80%)
+- Execute **[[Submissions/Outside Heel Hook|Outside Heel Hook]]** → [[game-over]] (Probability: 20%)
 
 
 **Opponent is hiding heel by rotating knee inward:**
 - Execute **[[Transitions/Straight Ankle Lock Entry/Attacker|Straight Ankle Lock Entry]]** → [[game-over]] (Probability: 60%)
-- Execute **[[Submissions/Toe Hold/Attacker|Toe Hold]]** → [[game-over]] (Probability: 40%)
+- Execute **[[Submissions/Toe Hold|Toe Hold]]** → [[game-over]] (Probability: 40%)
 
 
 **Opponent is attempting to turn into you to escape:**
-- Execute **[[Maintain hip pressure and ride the turn/Attacker|Maintain hip pressure and ride the turn]]** → [[Positions/Ashi Garami/Saddle]] (Probability: 55%)
+- Execute **Maintain hip pressure and ride the turn** → [[Positions/Ashi Garami/Saddle]] (Probability: 55%)
 - Execute **[[Transitions/Back Take from Ashi/Attacker|Back Take from Ashi]]** → [[Positions/Back Control]] (Probability: 45%)
 
 
 **You have loose control with space between your bodies:**
-- Execute **[[Reestablish hip pressure and perpendicular alignment/Attacker|Reestablish hip pressure and perpendicular alignment]]** → [[Positions/Ashi Garami/Saddle]] (Probability: 50%)
+- Execute **Reestablish hip pressure and perpendicular alignment** → [[Positions/Ashi Garami/Saddle]] (Probability: 50%)
 - Execute **[[Transitions/Cross Ashi Transition/Attacker|Cross Ashi Transition]]** → [[Positions/Ashi Garami/Cross Ashi-Garami]] (Probability: 35%)
 - Execute **[[Transitions/Counter-entangle to 50-50 Guard/Attacker|Counter-entangle to 50-50 Guard]]** → [[Positions/Ashi Garami/50-50 Guard]] (Probability: 15%)
 

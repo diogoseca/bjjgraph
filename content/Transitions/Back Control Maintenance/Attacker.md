@@ -191,7 +191,8 @@ description: "How to execute Back Control Maintenance in BJJ. Attacking perspect
       "thumbnailUrl": "https://i.ytimg.com/vi/y_GjhMb6Qf8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/y_GjhMb6Qf8",
       "url": "https://www.youtube.com/watch?v=y_GjhMb6Qf8",
-      "duration": "PT25S"
+      "duration": "PT25S",
+      "uploadDate": "2017-04-29T07:59:20-07:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ The fundamental concept driving back control maintenance is the understanding th
 Advanced back control maintenance integrates threat cycling—the continuous rotation between rear naked choke setups, collar chokes, armbars, and crucifix transitions—that keeps the defender perpetually reactive. By threatening submissions without fully committing, the attacking practitioner forces defensive movements that can be exploited to tighten positional control. This creates a feedback loop where defensive effort leads to tighter control, which creates more submission threats, requiring more defensive effort. Understanding and executing this cycle separates practitioners who occasionally get the back from those who systematically finish from back control.
 
 **From Position**: [[Positions/Back Control]] (Top)
+
+**Other side**: [[Transitions/Back Control Maintenance/Defender|Back Control Maintenance as the defender]] · **Both sides**: [[Transitions/Back Control Maintenance|Back Control Maintenance]]
 
 </section>
 

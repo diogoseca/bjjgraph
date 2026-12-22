@@ -157,7 +157,8 @@ description: "Defend the kneebar from straight ankle lock control. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/3zJthP57wXw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3zJthP57wXw",
       "url": "https://www.youtube.com/watch?v=3zJthP57wXw",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2022-05-21T11:36:34-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Defend the kneebar from straight ankle lock control. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/NuWBh3LN-SY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NuWBh3LN-SY",
       "url": "https://www.youtube.com/watch?v=NuWBh3LN-SY",
-      "duration": "PT21S"
+      "duration": "PT21S",
+      "uploadDate": "2021-06-19T13:40:27-07:00"
     }
   ]
 }
@@ -183,6 +185,8 @@ Defending the kneebar from straight ankle lock control requires recognizing the 
 
 **Opponent's Starting Position**: [[Positions/Straight Ankle Lock Control]] (Bottom)
 
+
+**Other side**: [[Submissions/Kneebar/from Straight Ankle Lock Control/Attacker|Kneebar from Straight Ankle Lock Control as the attacker]] · **Both sides**: [[Submissions/Kneebar/from Straight Ankle Lock Control|Kneebar from Straight Ankle Lock Control]]
 
 </section>
 

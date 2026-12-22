@@ -191,7 +191,8 @@ description: "How to execute 50-50 Entry from Standing in BJJ. Attacking perspec
       "thumbnailUrl": "https://i.ytimg.com/vi/hTHrjyV62nU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hTHrjyV62nU",
       "url": "https://www.youtube.com/watch?v=hTHrjyV62nU",
-      "duration": "PT84S"
+      "duration": "PT84S",
+      "uploadDate": "2010-05-22T09:50:32-07:00"
     }
   ]
 }
@@ -208,6 +209,8 @@ The 50-50 Entry from Standing is a modern leg entanglement technique that allows
 This entry has become increasingly popular in modern competitive BJJ, particularly among leg lock specialists who use the 50-50 as a platform for attacking heel hooks and toe holds. The position's symmetry creates a strategic stalemate that can frustrate opponents unfamiliar with its intricacies, while providing numerous attacking opportunities for those well-versed in the system. The entry requires precise timing and coordination to successfully establish the position without exposing yourself to counters.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/50-50 Entry from Standing/Defender|50-50 Entry from Standing as the defender]] · **Both sides**: [[Transitions/50-50 Entry from Standing|50-50 Entry from Standing]]
 
 </section>
 

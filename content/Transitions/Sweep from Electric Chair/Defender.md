@@ -165,7 +165,8 @@ description: "Defend and counter the Sweep from Electric Chair in BJJ. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/3A6oRsDf3oU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3A6oRsDf3oU?start=182",
       "url": "https://www.youtube.com/watch?v=3A6oRsDf3oU",
-      "duration": "PT285S"
+      "duration": "PT285S",
+      "uploadDate": "2023-02-16T10:42:41-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend and counter the Sweep from Electric Chair in BJJ. Recogniti
 Defending the Sweep from Electric Chair requires early recognition of the lockdown setup and systematic counter-measures targeting the three control points that make the sweep possible. As the defender in the top position, you face the dual threat of submission and sweep, making prioritization critical. Your primary objectives are to neutralize the splitting pressure, prevent the underhook from reaching optimal depth, and work systematically to extract your trapped leg from the lockdown configuration. Success demands patience, proper forward weight distribution, and understanding that rushing the escape with explosive movements often creates worse positions than the one you are currently defending. The key insight is that every element of the Electric Chair depends on the lockdown remaining intact, so methodical lockdown breaking is your most reliable defensive strategy.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Electric Chair]] (Bottom)
+
+**Other side**: [[Transitions/Sweep from Electric Chair/Attacker|Sweep from Electric Chair as the attacker]] · **Both sides**: [[Transitions/Sweep from Electric Chair|Sweep from Electric Chair]]
 
 </section>
 

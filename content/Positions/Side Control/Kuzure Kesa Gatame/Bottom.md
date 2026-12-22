@@ -171,7 +171,8 @@ description: "Defensive guide for escaping modified scarf hold. Learn arm recove
       "thumbnailUrl": "https://i.ytimg.com/vi/2M_6VytUaus/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2M_6VytUaus",
       "url": "https://www.youtube.com/watch?v=2M_6VytUaus",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2021-03-09T19:43:15-08:00"
     },
     {
       "@type": "VideoObject",
@@ -181,7 +182,8 @@ description: "Defensive guide for escaping modified scarf hold. Learn arm recove
       "thumbnailUrl": "https://i.ytimg.com/vi/fvp5_BVEtLg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fvp5_BVEtLg",
       "url": "https://www.youtube.com/watch?v=fvp5_BVEtLg",
-      "duration": "PT83S"
+      "duration": "PT83S",
+      "uploadDate": "2017-12-05T19:00:56-08:00"
     },
     {
       "@type": "VideoObject",
@@ -191,7 +193,8 @@ description: "Defensive guide for escaping modified scarf hold. Learn arm recove
       "thumbnailUrl": "https://i.ytimg.com/vi/TfNpVcekHGg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TfNpVcekHGg",
       "url": "https://www.youtube.com/watch?v=TfNpVcekHGg",
-      "duration": "PT120S"
+      "duration": "PT120S",
+      "uploadDate": "2020-01-07T12:07:34-08:00"
     }
   ]
 }
@@ -213,6 +216,8 @@ The fundamental challenge of bottom position lies in managing multiple simultane
 Successful escape from bottom Kuzure Kesa Gatame requires understanding the position's structural weaknesses. The top practitioner's commitment to arm isolation creates vulnerabilities in their base, particularly to their far side where their posting leg provides the primary stability. The bottom practitioner must exploit these vulnerabilities through precise hip escapes, arm recovery sequences, and bridging techniques that capitalize on the top practitioner's weight distribution. The key insight is that most effective escapes don't fight the pressure directly but rather redirect it, using the top practitioner's commitment to arm control against their base stability.
 
 The position also demands exceptional conditioning and mental resilience. The constant pressure, restricted breathing, and submission threats create significant psychological stress that can lead to panic and poor decision-making. Developing the ability to remain calm under pressure, maintain awareness of escape timing windows, and execute techniques precisely despite fatigue and discomfort represents a critical aspect of high-level defensive grappling. Training positional sparring from this position, gradually building tolerance for pressure and refining escape mechanics under realistic resistance, forms the foundation of effective defensive development.
+
+**Other side**: [[Positions/Side Control/Kuzure Kesa Gatame/Top|Kuzure Kesa Gatame from the top]] · **Both sides**: [[Positions/Side Control/Kuzure Kesa Gatame|Kuzure Kesa Gatame]]
 
 </section>
 

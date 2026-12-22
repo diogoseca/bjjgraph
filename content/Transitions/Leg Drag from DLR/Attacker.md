@@ -191,7 +191,8 @@ description: "Execute the leg drag pass from De La Riva Guard. Step-by-step grip
       "thumbnailUrl": "https://i.ytimg.com/vi/H9hckrLXcRQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/H9hckrLXcRQ",
       "url": "https://www.youtube.com/watch?v=H9hckrLXcRQ",
-      "duration": "PT29S"
+      "duration": "PT29S",
+      "uploadDate": "2016-11-01T20:20:50-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Execute the leg drag pass from De La Riva Guard. Step-by-step grip
       "thumbnailUrl": "https://i.ytimg.com/vi/Mtwz27161ZI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Mtwz27161ZI",
       "url": "https://www.youtube.com/watch?v=Mtwz27161ZI",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2015-07-11T07:51:50-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Execute the leg drag pass from De La Riva Guard. Step-by-step grip
       "thumbnailUrl": "https://i.ytimg.com/vi/Mag1e96DQuY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Mag1e96DQuY",
       "url": "https://www.youtube.com/watch?v=Mag1e96DQuY",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2020-12-01T20:46:33-08:00"
     }
   ]
 }
@@ -226,6 +229,8 @@ description: "Execute the leg drag pass from De La Riva Guard. Step-by-step grip
 The leg drag from DLR is a high-percentage passing technique that converts the bottom player's guard structure into a passing pathway. As the attacker, you control the opponent's legs through precise gripping, clear the DLR hook through hip rotation rather than brute force, and redirect the leg across their centerline to establish dominant control. The technique's power lies in its integration with other passes—it functions best as part of a toreando-leg drag-knee slice chain that creates multi-directional pressure the guard player cannot predict or defend statically. Mastering the grip sequence, timing the drag to the moment of maximum hook vulnerability, and immediately consolidating with upper body control are the three pillars of consistent execution.
 
 **From Position**: [[Positions/De La Riva Guard]] (Top)
+
+**Other side**: [[Transitions/Leg Drag from DLR/Defender|Leg Drag from DLR as the defender]] · **Both sides**: [[Transitions/Leg Drag from DLR|Leg Drag from DLR]]
 
 </section>
 

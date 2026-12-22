@@ -191,7 +191,8 @@ description: "How to execute Anaconda Setup in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/RbkOnRb2lvA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RbkOnRb2lvA",
       "url": "https://www.youtube.com/watch?v=RbkOnRb2lvA",
-      "duration": "PT48S"
+      "duration": "PT48S",
+      "uploadDate": "2017-04-05T21:13:13-07:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ Unlike the traditional guillotine or Darce choke setups, the anaconda requires p
 This technique exemplifies the modern front headlock system's emphasis on control, patience, and positional dominance before attempting the finish. Rushing the setup often results in the opponent escaping to guard or achieving a single leg position, making methodical execution essential for success at all levels of competition.
 
 **From Position**: [[Positions/Front Headlock]] (Top)
+
+**Other side**: [[Transitions/Anaconda Setup/Defender|Anaconda Setup as the defender]] · **Both sides**: [[Transitions/Anaconda Setup|Anaconda Setup]]
 
 </section>
 

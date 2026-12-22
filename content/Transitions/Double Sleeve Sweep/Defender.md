@@ -152,6 +152,8 @@ Defending the Double Sleeve Sweep requires immediate recognition of the bilatera
 
 **Opponent's Starting Position**: [[Positions/Double Sleeve Guard]] (Bottom)
 
+**Other side**: [[Transitions/Double Sleeve Sweep/Attacker|Double Sleeve Sweep as the attacker]] · **Both sides**: [[Transitions/Double Sleeve Sweep|Double Sleeve Sweep]]
+
 </section>
 
 

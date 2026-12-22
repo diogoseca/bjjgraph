@@ -191,7 +191,8 @@ description: "Learn to attack the Kimura from front headlock position. Step-by-s
       "thumbnailUrl": "https://i.ytimg.com/vi/H8falUKaNMQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/H8falUKaNMQ?start=24",
       "url": "https://www.youtube.com/watch?v=H8falUKaNMQ",
-      "duration": "PT125S"
+      "duration": "PT125S",
+      "uploadDate": "2020-07-05T04:27:41-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to attack the Kimura from front headlock position. Step-by-s
       "thumbnailUrl": "https://i.ytimg.com/vi/fgJhHt03Klk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fgJhHt03Klk",
       "url": "https://www.youtube.com/watch?v=fgJhHt03Klk",
-      "duration": "PT173S"
+      "duration": "PT173S",
+      "uploadDate": "2022-06-16T18:43:34-07:00"
     }
   ]
 }
@@ -217,6 +219,8 @@ The Kimura from front headlock attacks the near arm when the opponent successful
 
 **From Position**: [[Positions/Front Headlock]] (Top)
 
+
+**Other side**: [[Submissions/Kimura/from Front Headlock/Defender|Kimura from Front Headlock as the defender]] · **Both sides**: [[Submissions/Kimura/from Front Headlock|Kimura from Front Headlock]]
 
 </section>
 

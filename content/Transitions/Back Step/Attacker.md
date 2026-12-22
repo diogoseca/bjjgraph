@@ -191,7 +191,8 @@ description: "How to execute Back Step in BJJ. Attacking perspective with setup,
       "thumbnailUrl": "https://i.ytimg.com/vi/e1ZW2vQniKk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/e1ZW2vQniKk",
       "url": "https://www.youtube.com/watch?v=e1ZW2vQniKk",
-      "duration": "PT496S"
+      "duration": "PT496S",
+      "uploadDate": "2022-12-07T02:00:17-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute Back Step in BJJ. Attacking perspective with setup,
 The Back Step is a fundamental leg entanglement escape and guard pass that creates immediate pressure passing opportunities when an opponent attempts to enter outside ashi-garami or other leg entanglement positions. By stepping the trapped leg backward over the opponent's body while maintaining heavy chest pressure, you simultaneously break their leg entanglement structure and establish dominant top position. This technique is essential in modern BJJ, particularly in no-gi competition where leg locks are prevalent. The back step exemplifies the principle of using aggressive forward movement to counter defensive guard retention, turning a potentially dangerous leg entanglement situation into a dominant passing position. When executed properly, the back step not only neutralizes the leg attack but also creates a direct path to side control or knee on belly, often catching opponents off-guard as they transition from offensive to defensive positioning.
 
 **From Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Top)
+
+**Other side**: [[Transitions/Back Step/Defender|Back Step as the defender]] · **Both sides**: [[Transitions/Back Step|Back Step]]
 
 </section>
 

@@ -164,6 +164,8 @@ The defender must also manage the secondary control problem. The lapel wrap alon
 
 **Opponent's Starting Position**: [[Positions/Ringworm Guard]] (Top)
 
+**Other side**: [[Transitions/Standing Guard Pass with Distance Creation/Attacker|Standing Guard Pass with Distance Creation as the attacker]] · **Both sides**: [[Transitions/Standing Guard Pass with Distance Creation|Standing Guard Pass with Distance Creation]]
+
 </section>
 
 

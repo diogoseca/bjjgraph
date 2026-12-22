@@ -160,6 +160,8 @@ As the top player escaping from Hindulotine control, the bottom player's angular
 
 **Opponent's Starting Position**: [[Positions/Hindulotine]] (Bottom)
 
+**Other side**: [[Transitions/Guard Recovery from Hindulotine/Attacker|Guard Recovery from Hindulotine as the attacker]] · **Both sides**: [[Transitions/Guard Recovery from Hindulotine|Guard Recovery from Hindulotine]]
+
 </section>
 
 

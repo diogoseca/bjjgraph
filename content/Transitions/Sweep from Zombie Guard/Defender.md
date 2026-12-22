@@ -157,7 +157,8 @@ description: "Sweep from Zombie Guard (defender): Keep a useful forearm between 
       "thumbnailUrl": "https://i.ytimg.com/vi/OIr4wDxl-Ys/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OIr4wDxl-Ys",
       "url": "https://www.youtube.com/watch?v=OIr4wDxl-Ys",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2021-09-14T08:00:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Sweep from Zombie Guard (defender): Keep a useful forearm between 
       "thumbnailUrl": "https://i.ytimg.com/vi/oSQ7BHerIow/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oSQ7BHerIow",
       "url": "https://www.youtube.com/watch?v=oSQ7BHerIow",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-12-02T08:00:33-08:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Sweep from Zombie Guard (defender): Keep a useful forearm between 
       "thumbnailUrl": "https://i.ytimg.com/vi/EWsqIJD3Ops/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EWsqIJD3Ops",
       "url": "https://www.youtube.com/watch?v=EWsqIJD3Ops",
-      "duration": "PT84S"
+      "duration": "PT84S",
+      "uploadDate": "2019-02-20T18:22:11-08:00"
     }
   ]
 }
@@ -200,6 +203,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 Use the early escape from the hand pummel to recover an inside elbow and a usable post. If that arm is already fixed for a submission, open the shoulder connection before attempting a large balance recovery.
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Zombie]] (Bottom)
+
+**Other side**: [[Transitions/Sweep from Zombie Guard/Attacker|Sweep from Zombie Guard as the attacker]] · **Both sides**: [[Transitions/Sweep from Zombie Guard|Sweep from Zombie Guard]]
 
 </section>
 

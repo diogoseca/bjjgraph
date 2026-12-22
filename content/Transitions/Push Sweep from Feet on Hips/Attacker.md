@@ -197,7 +197,8 @@ description: "Learn to execute the push sweep from feet on hips guard. Step-by-s
       "thumbnailUrl": "https://i.ytimg.com/vi/WzT_DVarJGE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WzT_DVarJGE",
       "url": "https://www.youtube.com/watch?v=WzT_DVarJGE",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2017-06-25T07:42:30-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Learn to execute the push sweep from feet on hips guard. Step-by-s
 The push sweep from feet on hips guard requires the attacking guard player to convert defensive leg frames into an explosive sweeping mechanism. Success depends on reading the opponent's weight distribution, timing the push to coincide with forward commitment, and coordinating bilateral leg extension with upper body pulling grips. The attacker must treat this sweep as part of a broader system rather than an isolated technique—the push sweep threat makes the tripod sweep and sickle sweep more effective, and vice versa. Immediate follow-up after the sweep distinguishes competent practitioners from experts, as failing to establish top position after a successful sweep negates the positional advantage gained.
 
 **From Position**: [[Positions/Feet on Hips Guard]] (Bottom)
+
+**Other side**: [[Transitions/Push Sweep from Feet on Hips/Defender|Push Sweep from Feet on Hips as the defender]] · **Both sides**: [[Transitions/Push Sweep from Feet on Hips|Push Sweep from Feet on Hips]]
 
 </section>
 

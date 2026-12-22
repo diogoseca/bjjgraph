@@ -191,7 +191,8 @@ description: "How to execute Truck Entry in BJJ. Attacking perspective with setu
       "thumbnailUrl": "https://i.ytimg.com/vi/yGkKdnPksik/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yGkKdnPksik",
       "url": "https://www.youtube.com/watch?v=yGkKdnPksik",
-      "duration": "PT109S"
+      "duration": "PT109S",
+      "uploadDate": "2022-11-03T01:58:23-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute Truck Entry in BJJ. Attacking perspective with setu
 The Truck Entry from an attacking perspective requires systematic control establishment before committing to the leg hook and roll. As the attacker, you must maintain constant chest pressure on the turtled opponent while creating space under their hips to thread your leg. The sequence demands coordination between your upper body connection (seatbelt or arm control) and lower body mechanics (leg hook threading and roll initiation). Success depends on reading the opponent's defensive reactions in real time and adjusting your entry angle, hook depth, and roll timing accordingly. The position rewards patience over explosiveness: establishing each control point methodically before advancing to the next phase prevents the scrambles that result from rushing the entry. Once the hook is deep and upper body control is locked, the roll to Truck becomes a high-percentage completion that opens the entire Twister system attack chain.
 
 **From Position**: [[Positions/Turtle]] (Top)
+
+**Other side**: [[Transitions/Truck Entry/Defender|Truck Entry as the defender]] · **Both sides**: [[Transitions/Truck Entry|Truck Entry]]
 
 </section>
 

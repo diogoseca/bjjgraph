@@ -192,6 +192,8 @@ The attacker in the Inside Ashi-Garami to Ushiro Ashi transition must convert th
 
 **From Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Inside Ashi-Garami to Ushiro Ashi/Defender|Inside Ashi-Garami to Ushiro Ashi as the defender]] · **Both sides**: [[Transitions/Inside Ashi-Garami to Ushiro Ashi|Inside Ashi-Garami to Ushiro Ashi]]
+
 </section>
 
 

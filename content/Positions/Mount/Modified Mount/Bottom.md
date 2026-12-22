@@ -170,7 +170,8 @@ description: "Defend Modified Mount position effectively. Learn escape sequences
       "thumbnailUrl": "https://i.ytimg.com/vi/WUNFDi5Cz4E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WUNFDi5Cz4E",
       "url": "https://www.youtube.com/watch?v=WUNFDi5Cz4E",
-      "duration": "PT163S"
+      "duration": "PT163S",
+      "uploadDate": "2020-01-12T10:56:03-08:00"
     }
   ]
 }
@@ -183,6 +184,8 @@ description: "Defend Modified Mount position effectively. Learn escape sequences
 <section id="overview" class="content-section">
 
 Facing Modified Mount from the bottom requires understanding how the asymmetric weight distribution creates both vulnerabilities and opportunities compared to standard mount defense. The position's defining characteristic - one posted leg and one across-body knee - fundamentally alters the escape dynamics because weight is distributed unevenly, creating a directional bias in available escape paths. The posted leg side often presents the primary escape opportunity because the opponent's base extension creates space that can be exploited through proper hip escape mechanics, though this same posting provides them stability against explosive movements. The across-body knee maintains significant control and should be respected as a structural barrier requiring systematic dismantling through frame creation and hip movement. Modified Mount escapes require reading which leg is posted and adjusting the escape direction accordingly - attempting to escape toward the across-body knee often proves futile while escape toward the posted leg leverages the position's inherent weakness. The primary defensive concern involves the increased armbar threat that Modified Mount naturally creates, as the position's asymmetry funnels directly into armbar mechanics when the top practitioner swings the posted leg over the head. Frame placement becomes critical, focusing on creating barriers between the opponent's hips and your torso while protecting the near-side arm from isolation. The mental approach involves recognizing Modified Mount as a transitional opportunity - the position's reduced control compared to standard mount means the escape window may be larger, but the submission threats remain immediate and severe. Energy management remains paramount, as Modified Mount allows the top practitioner to maintain control with less effort than standard mount while the bottom defender must work systematically to exploit the asymmetric structure. Success requires patience to identify the correct escape direction, technical precision in execution, and constant awareness of the armbar threat that defines this position's offensive potential.
+
+**Other side**: [[Positions/Mount/Modified Mount/Top|Modified Mount from the top]] · **Both sides**: [[Positions/Mount/Modified Mount|Modified Mount]]
 
 </section>
 

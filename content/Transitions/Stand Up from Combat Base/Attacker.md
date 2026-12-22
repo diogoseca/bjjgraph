@@ -186,6 +186,8 @@ As the executing practitioner, your goal is to elevate from a kneeling combat ba
 
 **From Position**: [[Positions/Combat Base]] (Top)
 
+**Other side**: [[Transitions/Stand Up from Combat Base/Defender|Stand Up from Combat Base as the defender]] · **Both sides**: [[Transitions/Stand Up from Combat Base|Stand Up from Combat Base]]
+
 </section>
 
 

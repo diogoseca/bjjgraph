@@ -191,7 +191,8 @@ description: "Learn to finish the heel hook from Honey Hole with precise grip me
       "thumbnailUrl": "https://i.ytimg.com/vi/PGQ7YYfu76Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PGQ7YYfu76Q",
       "url": "https://www.youtube.com/watch?v=PGQ7YYfu76Q",
-      "duration": "PT65S"
+      "duration": "PT65S",
+      "uploadDate": "2022-02-11T09:18:22-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to finish the heel hook from Honey Hole with precise grip me
       "thumbnailUrl": "https://i.ytimg.com/vi/lr7rlj7WV-E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lr7rlj7WV-E",
       "url": "https://www.youtube.com/watch?v=lr7rlj7WV-E",
-      "duration": "PT94S"
+      "duration": "PT94S",
+      "uploadDate": "2020-11-07T08:13:30-08:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Learn to finish the heel hook from Honey Hole with precise grip me
       "thumbnailUrl": "https://i.ytimg.com/vi/n6EoUkDwUVc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/n6EoUkDwUVc",
       "url": "https://www.youtube.com/watch?v=n6EoUkDwUVc",
-      "duration": "PT101S"
+      "duration": "PT101S",
+      "uploadDate": "2021-08-20T09:00:41-07:00"
     }
   ]
 }
@@ -227,6 +230,8 @@ The heel hook from Honey Hole is the premier finishing technique in modern leg l
 
 **From Position**: [[Positions/Ashi Garami/Honey Hole]] (Top)
 
+
+**Other side**: [[Submissions/Heel Hook/from Honey Hole/Defender|Heel Hook from Honey Hole as the defender]] · **Both sides**: [[Submissions/Heel Hook/from Honey Hole|Heel Hook from Honey Hole]]
 
 </section>
 

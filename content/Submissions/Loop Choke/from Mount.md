@@ -51,7 +51,8 @@ description: "Master the Loop Choke from Mount in BJJ. Complete guide with safet
       "thumbnailUrl": "https://i.ytimg.com/vi/Cmt1Fh2TzqY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Cmt1Fh2TzqY?start=68",
       "url": "https://www.youtube.com/watch?v=Cmt1Fh2TzqY",
-      "duration": "PT135S"
+      "duration": "PT135S",
+      "uploadDate": "2022-09-15T09:45:21-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Loop Choke from Mount in BJJ. Complete guide with safet
       "thumbnailUrl": "https://i.ytimg.com/vi/Ku6XZn4SMEY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ku6XZn4SMEY",
       "url": "https://www.youtube.com/watch?v=Ku6XZn4SMEY",
-      "duration": "PT98S"
+      "duration": "PT98S",
+      "uploadDate": "2021-08-02T11:21:14-07:00"
     }
   ]
 }

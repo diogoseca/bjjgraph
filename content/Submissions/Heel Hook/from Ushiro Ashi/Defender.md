@@ -171,7 +171,8 @@ description: "Defend the Heel Hook from Ushiro Ashi-Garami. Recognition cues, es
       "thumbnailUrl": "https://i.ytimg.com/vi/2RLgyzWN71Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2RLgyzWN71Y",
       "url": "https://www.youtube.com/watch?v=2RLgyzWN71Y",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2021-08-24T01:59:07-07:00"
     },
     {
       "@type": "VideoObject",
@@ -181,7 +182,8 @@ description: "Defend the Heel Hook from Ushiro Ashi-Garami. Recognition cues, es
       "thumbnailUrl": "https://i.ytimg.com/vi/clVAHxgRadE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/clVAHxgRadE",
       "url": "https://www.youtube.com/watch?v=clVAHxgRadE",
-      "duration": "PT104S"
+      "duration": "PT104S",
+      "uploadDate": "2020-04-29T06:40:12-07:00"
     }
   ]
 }
@@ -197,6 +199,8 @@ Defending the heel hook from ushiro ashi-garami requires immediate recognition o
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
+
+**Other side**: [[Submissions/Heel Hook/from Ushiro Ashi/Attacker|Heel Hook from Ushiro Ashi as the attacker]] · **Both sides**: [[Submissions/Heel Hook/from Ushiro Ashi|Heel Hook from Ushiro Ashi]]
 
 </section>
 

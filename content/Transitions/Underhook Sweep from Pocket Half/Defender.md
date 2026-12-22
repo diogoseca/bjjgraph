@@ -165,7 +165,8 @@ description: "Complete defensive guide against the Underhook Sweep from Pocket H
       "thumbnailUrl": "https://i.ytimg.com/vi/vYhkl2Xb98U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vYhkl2Xb98U?start=26",
       "url": "https://www.youtube.com/watch?v=vYhkl2Xb98U",
-      "duration": "PT168S"
+      "duration": "PT168S",
+      "uploadDate": "2019-01-18T13:56:55-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Complete defensive guide against the Underhook Sweep from Pocket H
 As the defender against the Underhook Sweep from Pocket Half Guard, you are in the top position and your objective is to prevent the bottom player from converting their deep underhook into a successful come-up sweep. Defense begins with prevention - denying the setup conditions that make the sweep viable. The primary defensive principles center on controlling the underhook battle, maintaining wide base, and managing your weight distribution to avoid feeding forward momentum into the sweep. When the sweep attempt begins, your responses must be immediate and decisive, as the come-up builds momentum rapidly and becomes exponentially harder to stop once the bottom player reaches their knees. Understanding the sweep's mechanical requirements allows you to systematically remove the conditions needed for success.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Pocket Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Underhook Sweep from Pocket Half/Attacker|Underhook Sweep from Pocket Half as the attacker]] · **Both sides**: [[Transitions/Underhook Sweep from Pocket Half|Underhook Sweep from Pocket Half]]
 
 </section>
 

@@ -197,7 +197,8 @@ description: "Learn to execute the Trap and Roll reversal from bottom mount. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/WJmDwNWTXKY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WJmDwNWTXKY",
       "url": "https://www.youtube.com/watch?v=WJmDwNWTXKY",
-      "duration": "PT40S"
+      "duration": "PT40S",
+      "uploadDate": "2020-07-22T09:09:33-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Learn to execute the Trap and Roll reversal from bottom mount. Ste
 Executing the Trap and Roll from bottom mount requires precise coordination between arm trapping, foot hooking, and explosive hip bridging to reverse one of the most dominant positions in BJJ. As the attacker (the person on bottom initiating the escape), your primary challenge is creating the conditions for the reversal by provoking your opponent into committing an arm forward, then capitalizing on that structural weakness before they can retract. The technique demands patience in setup followed by explosive commitment in execution, as half-hearted bridges allow the mounted player to simply post and resettle. At the purple and brown belt level, success depends on disguising your intention, chaining the trap and roll with other escape threats to create openings, and having the mechanical precision to direct your bridge at the exact angle that compromises the opponent's remaining base. Mastering the setup game, where you use frames and defensive movements to bait the arm commitment, separates functional trap and roll ability from the white belt version that relies on strength and surprise.
 
 **From Position**: [[Positions/Mount]] (Bottom)
+
+**Other side**: [[Transitions/Trap and Roll from Mount/Defender|Trap and Roll from Mount as the defender]] · **Both sides**: [[Transitions/Trap and Roll from Mount|Trap and Roll from Mount]]
 
 </section>
 

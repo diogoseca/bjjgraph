@@ -186,6 +186,8 @@ As the bottom player in double sleeve guard, your primary threat comes from the 
 
 **From Position**: [[Positions/Double Sleeve Guard]] (Bottom)
 
+**Other side**: [[Transitions/Guard Recovery from Double Sleeve Guard/Defender|Guard Recovery from Double Sleeve Guard as the defender]] · **Both sides**: [[Transitions/Guard Recovery from Double Sleeve Guard|Guard Recovery from Double Sleeve Guard]]
+
 </section>
 
 

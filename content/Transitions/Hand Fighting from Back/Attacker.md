@@ -197,7 +197,8 @@ description: "How to execute hand fighting defense from back control in BJJ. Com
       "thumbnailUrl": "https://i.ytimg.com/vi/Wga4PfuShEg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Wga4PfuShEg",
       "url": "https://www.youtube.com/watch?v=Wga4PfuShEg",
-      "duration": "PT114S"
+      "duration": "PT114S",
+      "uploadDate": "2023-05-03T17:17:28-07:00"
     }
   ]
 }
@@ -216,6 +217,8 @@ The two-on-one methodology forms the core of this system. By committing both han
 Advanced hand fighting integrates seamlessly with hip escape timing to create combined escape sequences. Rather than treating hand control and body movement as separate phases, elite practitioners learn to strip grips and move hips simultaneously, using the opponent's reactions to one element as windows for the other. This integration converts hand fighting from pure survival into an active escape system that pressures the back controller into defensive choices.
 
 **From Position**: [[Positions/Back Control]] (Bottom)
+
+**Other side**: [[Transitions/Hand Fighting from Back/Defender|Hand Fighting from Back as the defender]] · **Both sides**: [[Transitions/Hand Fighting from Back|Hand Fighting from Back]]
 
 </section>
 

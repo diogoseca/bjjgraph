@@ -157,7 +157,8 @@ description: "How to maintain your guillotine choke against defensive escape att
       "thumbnailUrl": "https://i.ytimg.com/vi/TSHvgheCXpw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TSHvgheCXpw?start=29",
       "url": "https://www.youtube.com/watch?v=TSHvgheCXpw",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2026-05-19T22:13:13-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "How to maintain your guillotine choke against defensive escape att
       "thumbnailUrl": "https://i.ytimg.com/vi/fvPtHdY_NRk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fvPtHdY_NRk",
       "url": "https://www.youtube.com/watch?v=fvPtHdY_NRk",
-      "duration": "PT146S"
+      "duration": "PT146S",
+      "uploadDate": "2017-03-17T05:56:12-07:00"
     }
   ]
 }
@@ -182,6 +184,8 @@ description: "How to maintain your guillotine choke against defensive escape att
 As the guillotine attacker facing a knowledgeable defender, your challenge is to prevent their systematic dismantling of your choke mechanics. The defender will attempt to frame against your wrist to neutralize the fulcrum, create hip distance to remove your body leverage, and circle toward your choking arm side to break the submission's structural alignment. Your role is to recognize each stage of their defense and apply the appropriate counter before they can complete the escape sequence. The most critical windows are the first two seconds after establishing the guillotine (before they insert a defensive frame) and the moment they attempt to circle (when you can switch grip configurations or pull guard to re-establish leverage). Understanding defensive mechanics from the attacker's perspective allows you to stay one step ahead, tightening your choke in response to their escape attempts rather than losing control. The best guillotine attackers treat the opponent's defense as a roadmap, using each defensive movement to predict the next and preemptively shut it down.
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Bottom)
+
+**Other side**: [[Transitions/Guillotine Defense/Attacker|Guillotine Defense as the attacker]] · **Both sides**: [[Transitions/Guillotine Defense|Guillotine Defense]]
 
 </section>
 

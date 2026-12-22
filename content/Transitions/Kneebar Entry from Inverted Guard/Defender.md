@@ -164,6 +164,8 @@ The most dangerous moment is when you commit your weight forward onto your lead 
 
 **Opponent's Starting Position**: [[Positions/Inverted Guard]] (Bottom)
 
+**Other side**: [[Transitions/Kneebar Entry from Inverted Guard/Attacker|Kneebar Entry from Inverted Guard as the attacker]] · **Both sides**: [[Transitions/Kneebar Entry from Inverted Guard|Kneebar Entry from Inverted Guard]]
+
 </section>
 
 

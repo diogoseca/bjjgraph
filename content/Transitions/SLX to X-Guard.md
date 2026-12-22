@@ -51,7 +51,8 @@ description: "Master the SLX to X-Guard transition in BJJ. Learn leg threading m
       "thumbnailUrl": "https://i.ytimg.com/vi/XELDoBTfGpM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XELDoBTfGpM?start=62",
       "url": "https://www.youtube.com/watch?v=XELDoBTfGpM",
-      "duration": "PT176S"
+      "duration": "PT176S",
+      "uploadDate": "2023-05-30T13:36:59-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the SLX to X-Guard transition in BJJ. Learn leg threading m
       "thumbnailUrl": "https://i.ytimg.com/vi/EcxCadpBePk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EcxCadpBePk",
       "url": "https://www.youtube.com/watch?v=EcxCadpBePk",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2023-08-30T08:43:27-07:00"
     }
   ]
 }

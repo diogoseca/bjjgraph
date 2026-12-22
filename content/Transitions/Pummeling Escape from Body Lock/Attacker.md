@@ -197,7 +197,8 @@ description: "Complete guide to executing the pummeling escape from body lock. L
       "thumbnailUrl": "https://i.ytimg.com/vi/g3SleYi4WW0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/g3SleYi4WW0",
       "url": "https://www.youtube.com/watch?v=g3SleYi4WW0",
-      "duration": "PT126S"
+      "duration": "PT126S",
+      "uploadDate": "2012-04-17T21:12:46-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Complete guide to executing the pummeling escape from body lock. L
 As the attacker executing the pummeling escape, your objective is to systematically insert your arms inside the opponent's body lock grip through rotational underhook fighting. This requires reading your opponent's weight shifts and grip adjustments to identify the micro-windows where pummeling entries become available. The technique demands coordination between hip movement, arm threading, and explosive separation once inside position is achieved. Unlike brute-force grip breaks, pummeling creates structural advantages that make the body lock mechanically unsustainable regardless of the opponent's grip strength.
 
 **From Position**: [[Positions/Body Lock]] (Bottom)
+
+**Other side**: [[Transitions/Pummeling Escape from Body Lock/Defender|Pummeling Escape from Body Lock as the defender]] · **Both sides**: [[Transitions/Pummeling Escape from Body Lock|Pummeling Escape from Body Lock]]
 
 </section>
 

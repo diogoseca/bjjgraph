@@ -186,6 +186,8 @@ The attacker executing the Fallback to Inside Ashi-Garami is making a deliberate
 
 **From Position**: [[Positions/Ashi Garami/Saddle]] (Top)
 
+**Other side**: [[Transitions/Fallback to Inside Ashi-Garami/Defender|Fallback to Inside Ashi-Garami as the defender]] · **Both sides**: [[Transitions/Fallback to Inside Ashi-Garami|Fallback to Inside Ashi-Garami]]
+
 </section>
 
 

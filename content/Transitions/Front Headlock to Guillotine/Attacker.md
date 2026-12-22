@@ -185,7 +185,8 @@ description: "How to execute Front Headlock to Guillotine in BJJ. Attacking pers
       "thumbnailUrl": "https://i.ytimg.com/vi/1WxshgULs-s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1WxshgULs-s",
       "url": "https://www.youtube.com/watch?v=1WxshgULs-s",
-      "duration": "PT76S"
+      "duration": "PT76S",
+      "uploadDate": "2019-02-11T16:09:54-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Front Headlock to Guillotine in BJJ. Attacking pers
       "thumbnailUrl": "https://i.ytimg.com/vi/GgXRLKAm9pY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GgXRLKAm9pY",
       "url": "https://www.youtube.com/watch?v=GgXRLKAm9pY",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2013-07-26T08:32:36-07:00"
     }
   ]
 }
@@ -214,6 +216,8 @@ This transition's effectiveness lies in its ability to capitalize on the opponen
 The Front Headlock to Guillotine is a cornerstone technique in no-gi grappling and MMA, where collar controls are unavailable. It serves as both a submission threat and a gateway to other attacks within the front headlock system, including the darce choke, anaconda choke, and various back takes. Mastering this transition requires understanding proper head positioning, grip mechanics, and the ability to maintain control throughout the adjustment phase while preventing the opponent from establishing defensive frames or creating distance.
 
 **From Position**: [[Positions/Front Headlock]] (Top)
+
+**Other side**: [[Transitions/Front Headlock to Guillotine/Defender|Front Headlock to Guillotine as the defender]] · **Both sides**: [[Transitions/Front Headlock to Guillotine|Front Headlock to Guillotine]]
 
 </section>
 

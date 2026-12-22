@@ -165,7 +165,8 @@ description: "Defend the Guillotine Choke from Butterfly Guard. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/qf9_OqGL8gk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qf9_OqGL8gk",
       "url": "https://www.youtube.com/watch?v=qf9_OqGL8gk",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2022-04-10T03:48:22-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend the Guillotine Choke from Butterfly Guard. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/wakSJsSmjbk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wakSJsSmjbk?start=105",
       "url": "https://www.youtube.com/watch?v=wakSJsSmjbk",
-      "duration": "PT607S"
+      "duration": "PT607S",
+      "uploadDate": "2023-09-27T18:48:39-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Defend the Guillotine Choke from Butterfly Guard. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/VUaJgz4FzY0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VUaJgz4FzY0",
       "url": "https://www.youtube.com/watch?v=VUaJgz4FzY0",
-      "duration": "PT282S"
+      "duration": "PT282S",
+      "uploadDate": "2021-03-03T13:00:07-08:00"
     }
   ]
 }
@@ -201,6 +204,8 @@ Defending the Guillotine Choke from Butterfly Guard requires early recognition o
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Guillotine Choke/from Butterfly Guard/Attacker|Guillotine Choke from Butterfly Guard as the attacker]] · **Both sides**: [[Submissions/Guillotine Choke/from Butterfly Guard|Guillotine Choke from Butterfly Guard]]
 
 </section>
 

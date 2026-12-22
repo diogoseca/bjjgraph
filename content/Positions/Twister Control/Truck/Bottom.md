@@ -170,7 +170,8 @@ description: "Defensive survival position requiring systematic escape mechanics 
       "thumbnailUrl": "https://i.ytimg.com/vi/a6AMOyZ5cZA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/a6AMOyZ5cZA",
       "url": "https://www.youtube.com/watch?v=a6AMOyZ5cZA",
-      "duration": "PT899S"
+      "duration": "PT899S",
+      "uploadDate": "2011-04-13T01:50:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Defensive survival position requiring systematic escape mechanics 
       "thumbnailUrl": "https://i.ytimg.com/vi/WEpVDP7MRpo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WEpVDP7MRpo",
       "url": "https://www.youtube.com/watch?v=WEpVDP7MRpo",
-      "duration": "PT209S"
+      "duration": "PT209S",
+      "uploadDate": "2023-06-08T09:00:19-07:00"
     }
   ]
 }
@@ -197,6 +199,8 @@ Truck Bottom position is a highly disadvantageous defensive position where your 
 Success in this position requires understanding the mechanical principles of spinal rotation limits, hip mobility, and weight distribution. The bottom practitioner must maintain awareness of submission threats (primarily the Twister, but also calf slicers, neck cranks, and back attacks) while executing defensive frames and hip movement to create escape opportunities. The psychological challenge cannot be understated—the unfamiliar body configuration and multiple submission threats create panic in inexperienced practitioners.
 
 The position emerged from wrestling's turk ride and was popularized in BJJ through the 10th Planet system, where it serves as a gateway to the Twister submission and various back attacks. Unlike more stable bottom positions, the Truck Bottom offers limited offensive options, making escape the primary tactical objective. The granby roll is the primary escape mechanism, but timing and setup are critical.
+
+**Other side**: [[Positions/Twister Control/Truck/Top|Truck from the top]] · **Both sides**: [[Positions/Twister Control/Truck|Truck]]
 
 </section>
 

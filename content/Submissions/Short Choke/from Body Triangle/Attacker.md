@@ -185,7 +185,8 @@ description: "Complete attacking guide for the short choke from body triangle. S
       "thumbnailUrl": "https://i.ytimg.com/vi/aH75QD_8n_M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aH75QD_8n_M?start=29",
       "url": "https://www.youtube.com/watch?v=aH75QD_8n_M",
-      "duration": "PT157S"
+      "duration": "PT157S",
+      "uploadDate": "2013-02-11T12:35:46-08:00"
     }
   ]
 }
@@ -201,6 +202,8 @@ Executing the short choke from body triangle requires patient lapel manipulation
 
 **From Position**: [[Positions/Back Control/Body Triangle]] (Top)
 
+
+**Other side**: [[Submissions/Short Choke/from Body Triangle/Defender|Short Choke from Body Triangle as the defender]] · **Both sides**: [[Submissions/Short Choke/from Body Triangle|Short Choke from Body Triangle]]
 
 </section>
 

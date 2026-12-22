@@ -164,6 +164,8 @@ Your defensive priorities follow a clear hierarchy: first, prevent the stand by 
 
 **Opponent's Starting Position**: [[Positions/Ringworm Guard]] (Top)
 
+**Other side**: [[Transitions/Standing Reset to Open Guard/Attacker|Standing Reset to Open Guard as the attacker]] · **Both sides**: [[Transitions/Standing Reset to Open Guard|Standing Reset to Open Guard]]
+
 </section>
 
 

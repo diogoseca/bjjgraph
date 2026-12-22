@@ -197,7 +197,8 @@ description: "How to execute Chair Sit to Back in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/xyrDkdfSLCk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xyrDkdfSLCk?start=52",
       "url": "https://www.youtube.com/watch?v=xyrDkdfSLCk",
-      "duration": "PT359S"
+      "duration": "PT359S",
+      "uploadDate": "2020-03-31T20:00:16-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "How to execute Chair Sit to Back in BJJ. Attacking perspective wit
 The Chair Sit to Back Take is a systematic transition from attacking turtle position to establishing dominant back control. The technique exploits the opponent's defensive turtle posture by controlling their hips and preventing forward movement while you climb onto their back through a controlled intermediate position. The chair sit creates a mechanical barrier with your leg across the opponent's thigh, preventing them from turning into you while you establish the seatbelt grip. This intermediate control station is what separates the chair sit from direct back climbing attempts that often fail against experienced defenders. The technique requires precise hip positioning, weight distribution, and grip sequencing to prevent common defensive reactions such as rolling or sitting through. When executed correctly, the chair sit creates a near-inescapable funnel toward back control or truck position.
 
 **From Position**: [[Positions/Turtle]] (Top)
+
+**Other side**: [[Transitions/Chair Sit to Back/Defender|Chair Sit to Back as the defender]] · **Both sides**: [[Transitions/Chair Sit to Back|Chair Sit to Back]]
 
 </section>
 

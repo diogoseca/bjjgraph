@@ -165,7 +165,8 @@ description: "How to defend against Gift Wrap to Back in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/OMzki0Uu7vA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OMzki0Uu7vA",
       "url": "https://www.youtube.com/watch?v=OMzki0Uu7vA",
-      "duration": "PT47S"
+      "duration": "PT47S",
+      "uploadDate": "2020-04-20T11:31:59-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The critical defensive window exists before the gift wrap grip is fully secured.
 Defensive strategy centers on three priorities: preventing your arm from crossing your centerline, maintaining the ability to face your attacker, and creating enough space through hip movement to recover guard if positional escape becomes necessary. The defender must resist the instinct to turn away and instead address the arm control directly while preserving structural integrity.
 
 **Opponent's Starting Position**: [[Positions/Mount/S Mount]] (Top)
+
+**Other side**: [[Transitions/Gift Wrap to Back/Attacker|Gift Wrap to Back as the attacker]] · **Both sides**: [[Transitions/Gift Wrap to Back|Gift Wrap to Back]]
 
 </section>
 

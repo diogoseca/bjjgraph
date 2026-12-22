@@ -170,7 +170,8 @@ description: "Master overhook control from top positions. Wrestling-based whizze
       "thumbnailUrl": "https://i.ytimg.com/vi/IQJ2k2Nbst8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IQJ2k2Nbst8",
       "url": "https://www.youtube.com/watch?v=IQJ2k2Nbst8",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2018-12-18T20:38:22-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master overhook control from top positions. Wrestling-based whizze
       "thumbnailUrl": "https://i.ytimg.com/vi/8mXBDHXrAu4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8mXBDHXrAu4",
       "url": "https://www.youtube.com/watch?v=8mXBDHXrAu4",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2020-07-30T19:47:16-07:00"
     }
   ]
 }
@@ -199,6 +201,8 @@ The strategic power of top overhook stems from its ability to simultaneously acc
 Top overhook appears in countless high-level competition scenarios: countering underhook passing attempts, controlling turtle position, establishing dominance from front headlock, winning clinch exchanges, and maintaining control during scrambles. Modern competition grapplers have integrated the overhook into systematic approaches where the position serves as a central decision point. The clarity of the decision tree makes top overhook particularly valuable for building coherent offensive systems: when opponent pulls back, attack Kimura; when they drive forward, enter Darce or Anaconda; when they turn away, take the back or crucifix.
 
 The transitional nature of top overhook distinguishes it from static control positions. High-level practitioners never hold the overhook for extended periods - they immediately begin working toward their next objective within 3-5 seconds of establishing control. This aggressive mindset transforms the overhook from a simple grip into a dynamic attacking platform that creates constant pressure and dilemmas for opponents. Understanding when to maintain the overhook versus when to transition from it represents essential tactical knowledge for competitive success across all skill levels and rule sets.
+
+**Other side**: [[Positions/Overhook Control/Bottom|Overhook Control from the bottom]] · **Both sides**: [[Positions/Overhook Control|Overhook Control]]
 
 </section>
 
@@ -284,12 +288,12 @@ The transitional nature of top overhook distinguishes it from static control pos
 <p class="section-subtitle">What should you do from Overhook Control (Top)?</p>
 
 **If opponent's posture is upright and they are trying to pull their arm back against your pressure:**
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 65%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 65%)
 - Execute **[[Transitions/Two-on-One to Back Take/Attacker|Two-on-One to Back Take]]** → [[Positions/Back Control]] (Probability: 60%)
 
 
 **If opponent drops their weight forward and drives into you with pressure:**
-- Execute **[[Submissions/Darce Choke/Attacker|Darce Choke]]** → [[Positions/Darce Control]] (Probability: 60%)
+- Execute **[[Submissions/Darce Choke|Darce Choke]]** → [[Positions/Darce Control]] (Probability: 60%)
 - Execute **[[Transitions/Anaconda Choke/Attacker|Anaconda Choke]]** → [[Positions/Anaconda Control]] (Probability: 55%)
 
 

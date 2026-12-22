@@ -164,6 +164,8 @@ Defensive success also depends on recognizing the transition early through tacti
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Kneebar Setup/Attacker|Kneebar Setup as the attacker]] · **Both sides**: [[Transitions/Kneebar Setup|Kneebar Setup]]
+
 </section>
 
 

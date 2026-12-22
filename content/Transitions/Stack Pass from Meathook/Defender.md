@@ -160,6 +160,8 @@ As the defender against the Stack Pass from Meathook, you are the bottom player 
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Meathook]] (Top)
 
+**Other side**: [[Transitions/Stack Pass from Meathook/Attacker|Stack Pass from Meathook as the attacker]] · **Both sides**: [[Transitions/Stack Pass from Meathook|Stack Pass from Meathook]]
+
 </section>
 
 

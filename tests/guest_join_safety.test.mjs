@@ -49,6 +49,52 @@
 //   joinGuest without its refusal of an unverified (local-only) account                   → 9 (a direct call)
 //   the mark written before the account's copy is saved                                   → 9
 //   the line overwrites a held arrival sentence                                           → 10
+// S1-S17. THE GUEST'S CHOICES (v1.414.0, rewritten in its round 2 by the reader of PR 573): a BRAND-NEW account, one whose
+//   first successful pull returned nothing at all (no row, or the migration's {}), takes the settings the guest holds on this
+//   browser, written straight into `settings`/`settingsAt` (only keys it lacks, nothing else touched), each stamped 0 so it loses
+//   every clash. An account whose cloud holds anything is never given choices; a copy it took gives nothing again (`joinGuest`'s
+//   `bare`, `ngProgressGuestChoices`; read from what the cloud returned, `_pullAndMerge`'s `empty`). The cases:
+//   S1 the two empty shapes take them at 0; the two existing shapes (no settings, empty settings) take none, bit for bit
+//   v1.413.0 · S2 an account with one setting is untouched · S3 a local change made before the pull lands wins its key, the rest
+//   travel at 0 · S4 a pull that fails or is refused takes nothing · S5 a choice is not practice: no line, no trail · S6 a copy
+//   already taken gives nothing again, its later choices included, whether the cloud holds the record or has no row · S7 a second
+//   device's guest changes nothing; a second account on the first browser takes them · S8 never carried: `email*`, `flowDevice`,
+//   `mod:` · S9 every choice at 0, whatever its copy's stamp · S10 the legacy import moves no setting · S11 a taken copy gives
+//   nothing, a differential on a lost account journal · S12 a taken copy is passed over before the account's copy is built ·
+//   S13 a plain reload of an account made under v1.413.0 (empty settings) changes and pushes nothing · S14 a shared browser: an
+//   existing account takes nothing of another person's choices · S15 an account blob holding every key the app's save writes
+//   (read off `_progressBlob`), `belts.gf` among them, is what it was plus the added keys, in the join's output, the local copy
+//   and the push · S16 a two-device race: the account's own unpushed change ends everywhere · S17 a guest clock that ran ahead
+//   gains nothing. S1, S6 and S11 pinned round 1's rule ("no setting of its own"; a taken copy's choices still come) and now pin
+//   this one; S3 and S9 pinned the guest's own stamps. S13 to S17 were red on round 1's head (6157ad847).
+// MUTANTS of S1-S17 (21 Dec 2026, round 2: 24 run against this green file through scratch replacements of the sources; each
+//   turned the tests named red; the joins' cases share the file with the older numbered ones):
+//   choices to any account whose cloud holds no setting (round 1's rule)                 → S1, S14
+//   choices offered on every pull (`_joinGuestPractice(true)`)                           → S1, S2, S4, S7, S14
+//   choices never offered                                                                → S1, S3, S5, S7, S8, S9, S12, S15, S16, S17
+//   the migration's {} not read as new (`cloud === null`)                                → S1
+//   "new" read from the local copy, not the cloud                                       → S1, S3, S14, S15
+//   the guest wins a key the account holds                                               → S3, S15
+//   the choices stamped now                                                              → S1, S3, S9, S15, S16
+//   the guest's own stamps carried (round 1's rule)                                      → S1, S3, S9, S15, S16, S17
+//   the choices through the field merge (round 1's way)                                  → S15
+//   `belts.gf` dropped from the written blob                                             → S15
+//   `openAt` dropped from the written blob                                               → S15
+//   the account's two maps replaced, not added to                                        → S3, S8, S15
+//   `email*` consent inherited                                                           → S8
+//   `flowDevice` inherited                                                               → S8
+//   `mod:` keys carried beside the modifiers' own rule                                   → M4, S8
+//   settings left inside the hashed guest part                                           → M4, S6
+//   choices alone counted as practice (the line said)                                    → S5
+//   the bare visit's trail riding along with choices alone                               → S5, S15
+//   a taken copy gives choices (the seen return skipped when `bare`)                    → 5, S6, S12
+//   a taken copy joined again (no seen return)                                           → 3, 5, M3, M4, S6, S12
+//   the account's copy built before the seen return (it stamps `_progressAt`)            → S12
+//   the host's not-pulled refusal removed                                                → 12, S4
+//   the legacy import moving settings                                                    → 1, 7, 18, M2, M4, M5, M6, S2, S7, S8, S10, S13
+//   the joined blob written back over the guest copy                                     → 5, M3, S1, S6, S12
+//   No survivor. Round 1's one equivalent mutant (a taken copy's journal replayed again) no longer exists: the seen return
+//   comes before any replay, as on v1.413.0.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -68,7 +114,7 @@ const SOURCE = [
   rd("neural/src/challenge-ui.src.js"),
   strip(rd("neural/src/flow.src.js")),
 ].join("\n");
-const M = new Function("DCLogic", "React", SOURCE + "\nreturn { Component, ngProgressGuestMerge, ngProgressCreateHost, ngProgressOwner, ngProgressLocalKey, ngProgressCloudKey, ngBeltRank, NG_PROGRESS_TRAIL_CHALLENGES, NG_WHITE_CHALLENGES };")(class DCLogic {}, { createRef: () => ({ current: null }) });
+const M = new Function("DCLogic", "React", SOURCE + "\nreturn { Component, ngProgressGuestMerge, ngProgressCreateHost, ngProgressOwner, ngProgressLocalKey, ngProgressCloudKey, ngProgressJournalParse, ngKnowledgeQuestionHash, ngBeltRank, NG_PROGRESS_TRAIL_CHALLENGES, NG_WHITE_CHALLENGES };")(class DCLogic {}, { createRef: () => ({ current: null }) });
 
 const DAY = 20402;
 globalThis.window = globalThis.window || {};
@@ -775,4 +821,294 @@ test("M6. the join is bounded too: the account's keys count first, the guest's j
     assert.deepEqual(h.said, [], n + ": nothing said");
     assert.equal(a.userMods.length, mine.filter((k) => modsOf(accountBlob(h, A))[k] !== 0).length, n + ": the list shows the live ones");
   }
+});
+
+// ── THE GUEST'S CHOICES, INTO AN ACCOUNT THAT HAS NONE (v1.414.0, SIGNIN; progress-owner.src.js, `ngProgressGuestChoices`) ──────
+// A brand-new account started at every default, so a guest who had set a goal, muted the sound or hidden a section made each choice
+// twice. An account whose CLOUD holds no setting at its first successful pull takes the guest's, with their stamps, beside the part
+// (never through its hash); an account with any setting of its own is what it was. The cloud here HOLDS something: a Map shared by
+// the harnesses that stand for two devices.
+const choicesOf = (blob) => Object.fromEntries(Object.entries((blob && blob.settings) || {}).filter(([k]) => !k.startsWith("mod:")).sort());
+const PICKS = { dailyGoal: 35, sound: "off", landFilm: false, "readerSection.Counters": false, exploreOpenSections: { Positions: true }, startFrom: null };
+const choose = (g, picks = PICKS) => { for (const [k, v] of Object.entries(picks)) g.set(k, v); g._flushSave(); return clone(g._settingsAt); };
+/** today's join: the host called as every build before v1.414.0 called it, for a differential */
+const asBefore = (h) => { const join = h.host.joinGuest; h.host.joinGuest = (inst) => join(inst); return h; };
+const stamped = (blob) => { const { updatedAt, ...rest } = blob; return rest; };
+
+test("S1. a brand-new account (its first pull returned no row, or the migration's empty {}) takes the guest's choices, each stamped 0; an account whose cloud holds a record takes none, settings or not", async () => {
+  for (const [what, cloud] of [["no row", null], ["the migration's {}", {}]]) {
+    const h = harness(); if (cloud) h.cloud.set("A", cloud); await h.boot();
+    choose(h.get()); let raw = null; const join = h.host.joinGuest; h.host.joinGuest = (...args) => { raw = h.mem.rows.get(guestKey); return join(...args); };
+    const a = await h.signIn("A");
+    assert.deepEqual(choicesOf(accountBlob(h, A)), choicesOf({ settings: PICKS }), what + ": the account's record holds them");
+    assert.deepEqual(accountBlob(h, A).settingsAt, Object.fromEntries(Object.keys(PICKS).map((k) => [k, 0])), what + ": each stamped 0, older than any change the account makes");
+    assert.deepEqual([a.get("dailyGoal", 20), a.get("sound", "on"), a.get("landFilm", true)], [35, "off", false], what + ": and the app reads them at once");
+    assert.deepEqual(choicesOf(h.host.cloudSnapshot(a)), choicesOf({ settings: PICKS }), what + ": and its push carries them");
+    assert.ok(raw); assert.equal(h.mem.rows.get(guestKey), raw, what + ": the guest copy is byte for byte what it was");
+    a.set("dailyGoal", 10);
+    assert.equal(h.signOut().get("dailyGoal", 20), 35, what + ": signing out plays the guest's own again");
+  }
+  // round 2, R1: an account that exists is never given choices, whatever its settings are (the reader's F1)
+  for (const [what, cloud] of [["a record with no settings", { v: 2, updatedAt: 5, prep: { "Side Control|Top": 1 } }], ["a record whose settings are empty", { v: 2, updatedAt: 5, prep: { "Side Control|Top": 1 }, settings: {}, settingsAt: {} }]]) {
+    const after = [];
+    for (const wrap of [(h) => h, asBefore]) {
+      const h = wrap(harness(memory(), new Map([["A", clone(cloud)]]))); await h.boot(); choose(h.get());
+      const a = await h.signIn("A"); after.push([stamped(accountBlob(h, A)), a.get("dailyGoal", 20), h.said]);
+    }
+    assert.deepEqual(after[0], after[1], what + ": the record is v1.413.0's");
+    assert.deepEqual([choicesOf(after[0][0]), after[0][1]], [{}, 20], what + ": none of the guest's choices; the app at the account's defaults");
+  }
+});
+
+test("S2. an account with any setting of its own is untouched, bit for bit what v1.413.0 leaves", async () => {
+  for (const [what, settings] of [["one choice", { dailyGoal: 20 }], ["a choice that is false", { landFilm: false }], ["a choice that is null", { startFrom: null }], ["one modifier", { "mod:Kimura": [40, 1, "S", 7] }], ["a modifier it removed", { "mod:Kimura": 0 }], ["the e-mail consent alone", { emailDigest: false }]]) {
+    const cloud = { v: 2, updatedAt: 5, prep: { "Side Control|Top": 1 }, settings, settingsAt: Object.fromEntries(Object.keys(settings).map((k) => [k, 4])) };
+    const after = [];
+    for (const wrap of [(h) => h, asBefore]) {
+      const h = wrap(harness(memory(), new Map([["A", clone(cloud)]]))); await h.boot();
+      const g = h.get(); g.settings = clone(PICKS); g._settingsAt = Object.fromEntries(Object.keys(PICKS).map((k) => [k, 9e12])); h.practise({ prep: { "Mount|Top": 2 } });
+      await h.signIn("A"); after.push(stamped(accountBlob(h, A)));
+    }
+    assert.deepEqual(after[0], after[1], what + ": the whole record is v1.413.0's");
+    assert.deepEqual([after[0].settings, after[0].settingsAt], [cloud.settings, cloud.settingsAt], what + ": its settings are its own");
+    assert.equal(after[0].prep["Mount|Top"], 2, what + ": the practice joined as ever");
+  }
+});
+
+test("S3. only adds: what the account chose before its first pull landed wins, key by key, and the guest's other choices still come", async () => {
+  const h = harness(); await h.boot(); choose(h.get());
+  for (const k of Object.keys(h.get()._settingsAt)) h.get()._settingsAt[k] = 9e12;   // the guest's stamps are far later: they still lose, and are not carried
+  h.get()._flushSave();
+  let land; h.facade.pullNeural = (id) => new Promise((r) => { land = () => r({ userId: id, blob: null }); });
+  h.setIdentity({ id: "A", email: "player@example.com" }); h.get()._applyUser({ id: "A", email: "player@example.com" }); const a = h.get(); a._applyUser({ id: "A", email: "player@example.com" });
+  const pull = a._pullAndMerge();
+  assert.deepEqual(a.settings, {}, "a pull still in flight brings nothing");
+  a.set("dailyGoal", 50); a.set("cardNumbers", "off"); const mine = clone(a._settingsAt);
+  land(); await pull;
+  assert.deepEqual([a.settings.dailyGoal, a.settings.cardNumbers, a._settingsAt.dailyGoal, a._settingsAt.cardNumbers], [50, "off", mine.dailyGoal, mine.cardNumbers], "the account's own, value and stamp");
+  assert.deepEqual([a.settings.sound, a.settings.landFilm, a._settingsAt.sound], ["off", false, 0], "the rest came, stamped 0 (round 2, R3)");
+});
+
+test("S4. nothing before the first successful pull: a failed one, a refused one and an unverified account bring no choice and mark nothing", async () => {
+  const h = harness(); await h.boot(); choose(h.get()); const good = h.facade.pullNeural;
+  for (const bad of [async () => { throw new Error("offline"); }, async () => ({ userId: "A" }), async () => ({ userId: "A", blob: { v: 9 } }), async () => ({ userId: "B", blob: null })]) {
+    h.facade.pullNeural = bad; const a = await h.signIn("A");
+    assert.deepEqual([a.settings, (accountBlob(h, A) || {}).settings || {}, h.mem.rows.has(markOf(A))], [{}, {}, false]);
+    assert.equal(h.host.joinGuest(a, true).status, "unavailable", "the host refuses it too, asked directly");
+    h.signOut();
+  }
+  // ...and "none of its own" is what THAT pull returned, not the empty copy this browser held before it
+  h.facade.pullNeural = good; h.cloud.set("A", { v: 2, updatedAt: 5, settings: { sound: "on" }, settingsAt: { sound: 3 } });
+  const a = await h.signIn("A");
+  assert.deepEqual(a.settings, { sound: "on" }, "the cloud had one setting: nothing of the guest's comes");
+});
+
+test("S5. a choice is not practice: a guest who only looked and changed settings, saved by the app itself, is told nothing", async () => {
+  const h = harness(); await h.boot(); const g = h.get();
+  g.curriculum = { belts: [{ id: "white", units: [] }] }; g.flashcards = { decks: clone(DECKS), manifest: true }; g._syncBelt("curriculum");
+  Object.assign(g, { _exploredKeys: new Set(TRAIL.explored), tut: clone(TRAIL.tut), challenges: clone(TRAIL.challenges) }); choose(g);
+  const a = await h.signIn("A");
+  assert.equal(a.get("dailyGoal", 20), 35, "premise: the choices came"); assert.deepEqual(h.said, [], "and nothing is said");
+  assert.deepEqual([(accountBlob(h, A).explored || []).length, "openAt" in accountBlob(h, A) && accountBlob(h, A).openAt === h.host.store.read(GUEST).blob.openAt], [0, false], "nor does the visit's trail come with them");
+  const p = harness(); await p.boot(); choose(p.get()); p.practise({ prep: { "Mount|Top": 1 } }); await p.signIn("A");
+  assert.deepEqual(p.said, [LINE], "CONTROL: with one answer the line is said, once");
+});
+
+test("S6. a guest copy this account has already taken gives nothing again, not even the choices made on it since: whether the cloud holds the account's record or has no row", async () => {
+  for (const row of ["the account's record", "no row"]) {
+    const h = harness(); await h.boot();
+    h.practise({ prep: { "Mount|Top": 3 }, lists: { g1: { name: "Guest list", t: 1762000000000, items: ["Positions/Mount"] } } });
+    let a = await h.signIn("A"); await wait(700);
+    const mark = h.mem.rows.get(markOf(A)); delete a.lists.g1; a._flushSave(); await wait(700);
+    const before = stamped(clone(accountBlob(h, A)));
+    assert.ok(mark); assert.deepEqual(choicesOf(before), {}, row + ": premise: no choice when it was taken");
+    if (row === "no row") h.cloud.delete("A");
+    const g = h.signOut(); choose(g);   // the same copy: its hash is its practice, and settings are no part of it
+    a = await h.signIn("A");
+    assert.equal(h.mem.rows.get(markOf(A)), mark, row + ": the copy's mark is what it was");
+    assert.deepEqual(stamped(accountBlob(h, A)), before, row + ": the account's copy is what it was");
+    assert.deepEqual([a.get("dailyGoal", 20), a.lists.g1, h.said], [20, undefined, [LINE]], row + ": no choice, the deleted list stays deleted, nothing said again");
+  }
+});
+
+test("S7. a second device with another guest's choices changes nothing: the account has its own now; a second account on the first device takes them", async () => {
+  const cloud = new Map(), one = harness(memory(), cloud), two = harness(memory(), cloud);
+  await one.boot(); choose(one.get()); const a = await one.signIn("A"); await wait(700);
+  assert.deepEqual(choicesOf(cloud.get("A")), choicesOf({ settings: PICKS }), "premise: pushed");
+  await two.boot(); choose(two.get(), { dailyGoal: 5, sound: "on", difficulty: "hard" }); two.practise({ prep: { "Mount|Top": 1 } });
+  const b = await two.signIn("A"); await wait(700);
+  assert.deepEqual([choicesOf(accountBlob(two, A)), choicesOf(cloud.get("A"))], [choicesOf({ settings: PICKS }), choicesOf({ settings: PICKS })]);
+  assert.equal(b.prep["Mount|Top"], 1, "the second guest's practice joined");
+  a.set("dailyGoal", 15); one.signOut(); const c = await one.signIn("B");
+  assert.equal(c.get("dailyGoal", 20), 35, "the guest's own, never account A's later choice");
+});
+
+test("S8. what never comes: an e-mail consent and the retired browser code; a modifier keeps its own rule", async () => {
+  const h = harness(); await h.boot(); const g = h.get();
+  choose(g, { emailDigest: true, emailMarketing: true, flowDevice: "abc123", dailyGoal: 35 }); pressMods(g, [["Kimura", "Submission", 12]]);
+  g._writeMod("Omoplata", 0); g._flushSave();
+  await h.signIn("A");
+  assert.deepEqual(choicesOf(accountBlob(h, A)), { dailyGoal: 35 }, "a consent is given by the account, never inherited");
+  assert.deepEqual(Object.keys(modsOf(accountBlob(h, A))), ["mod:Kimura"], "the live modifier by MODS1's rule; the removed one stays the guest's");
+});
+
+test("S9. every choice comes stamped 0, whatever stamp its copy gave it or none (a choice saved before settings had stamps)", async () => {
+  const mem = memory(); mem.setItem(guestKey, envelope(GUEST, { v: 2, updatedAt: 777, settings: { dailyGoal: 35, sound: "off" }, settingsAt: { sound: 9e12 } }));
+  const h = harness(mem); await h.boot(); await h.signIn("A");
+  assert.deepEqual(accountBlob(h, A).settings, { dailyGoal: 35, sound: "off" });
+  assert.deepEqual(accountBlob(h, A).settingsAt, { dailyGoal: 0, sound: 0 }, "the guest's own stamps are not carried");
+});
+
+test("S10. the explicit legacy import moves no setting, before and after", async () => {
+  const mem = memory(); mem.setItem(guestKey, envelope(GUEST, { v: 2 }));   // an empty guest copy: the legacy copy is not adopted (18)
+  mem.setItem("bjj-neural-progress", JSON.stringify({ v: 2, prep: { "Mount|Top": 2 }, settings: { dailyGoal: 35 }, settingsAt: { dailyGoal: 9 } }));
+  const h = harness(mem); h.setIdentity({ id: "A", email: "player@example.com" }); await h.boot(); const a = await h.signIn("A");
+  const preview = h.host.previewImport(a, "legacy"); assert.equal(preview.status, "preview", "premise: there is one to import");
+  assert.equal(h.host.confirmImport(a, preview).status, "ready"); assert.deepEqual([accountBlob(h, A).prep["Mount|Top"], accountBlob(h, A).settings], [2, {}]);
+});
+
+test("S11. a copy this account has taken gives nothing again, its choices included, even on a browser whose account journal was lost (a differential)", async () => {
+  const Q = "Mount|Top — question 0", H = M.ngKnowledgeQuestionHash(Q);
+  const run = async (withChoices) => {
+    const h = harness(); await h.boot();
+    const journal = (o) => M.ngProgressJournalParse(h.mem.rows.get(M.ngProgressLocalKey(o, "pending")) ?? null);
+    const g = h.get(); g._gradeKnowledge("d", { q: Q }, false, "recall"); g._flushSave();   // the guest misses a card
+    assert.equal(journal(M.ngProgressOwner()).e.length, 1, "premise: the guest's answer waits in the guest's journal");
+    let a = await h.signIn("A"); await wait(700);
+    assert.ok(a.srs.d[H], "premise: the account took the answer in");
+    // later that day another device of the account answers the card at 20 days; this browser's account journal is then lost, its mark kept
+    const later = stamped(clone(h.cloud.get("A"))); delete later.settings; delete later.settingsAt; later.srs.d[H] = [DAY + 20, 20, DAY]; h.cloud.set("A", later);
+    const out = h.signOut(); if (withChoices) choose(out);
+    h.mem.rows.delete(M.ngProgressLocalKey(A, "pending"));
+    a = await h.signIn("A"); await wait(700);
+    const { settings, settingsAt, updatedAt, ...rest } = accountBlob(h, A);
+    return { rest, choices: choicesOf({ settings }), journal: journal(A).e, said: h.said };
+  };
+  const without = await run(false), withC = await run(true);
+  assert.deepEqual(without.choices, {}, "control: no choices, no settings");
+  assert.deepEqual(withC.choices, {}, "no choice came: the copy was taken, and the account's cloud holds its record");
+  assert.deepEqual(withC.rest, without.rest, "and nothing else differs: no answer of the taken copy is replayed onto the account's rows");
+  assert.deepEqual([withC.journal, withC.said], [without.journal, without.said], "nothing for the account to deliver again, nothing said again");
+});
+
+test("S12. a copy already taken, with no choice left to give, is passed over before the account's copy is built (it stamps `_progressAt`), as in v1.413.0", async () => {
+  const h = harness(); await h.boot(); choose(h.get()); h.practise({ prep: { "Mount|Top": 2 } });
+  const a = await h.signIn("A"); await wait(700);
+  assert.equal(a.get("dailyGoal", 20), 35, "premise: the copy was taken, its choices with it");
+  for (const bare of [false, true]) {
+    let built = 0; const real = a._progressBlob, at = a._progressAt;
+    a._progressBlob = function () { built++; return real.call(this); };
+    try { assert.equal(h.host.joinGuest(a, bare).status, "seen", "bare " + bare); } finally { a._progressBlob = real; }
+    assert.deepEqual([built, a._progressAt], [0, at], "bare " + bare + ": nothing built, nothing stamped");
+  }
+});
+
+// ── ROUND 2 (the reader of PR 573): an account that EXISTS is never given choices; the join adds two maps and nothing else;
+// a choice loses every clash. Each case below was red on the round-1 head (6157ad847) and is green on this one. ──────────────────
+const PLAYER = { id: "A", email: "player@example.com" };
+
+test("S13. a plain reload changes nothing: an account made under v1.413.0 by a guest with choices (its cloud keeps empty settings) is not touched by this build's next load, no sign-in, and nothing is pushed", async () => {
+  const mem = memory(), cloud = new Map();
+  const h = asBefore(harness(mem, cloud)); await h.boot(); choose(h.get()); h.practise({ prep: { "Mount|Top": 2 } });
+  await h.signIn("A"); await wait(700);
+  const pushed = clone(cloud.get("A")), local = stamped(accountBlob(h, A));
+  assert.deepEqual([Object.keys(pushed.settings || {}), pushed.prep["Mount|Top"]], [[], 2], "premise: v1.413.0 joined the practice and left the account's settings empty");
+  // this build ships; the player opens the site again: a restored session, no press, no note, no SIGNED_IN
+  const v = harness(mem, cloud); v.setIdentity(PLAYER); await v.boot(); await v.get()._initAuth(); await wait(700);
+  assert.ok(v.get()._pulled, "premise: the reload's pull ran");
+  assert.deepEqual(cloud.get("A"), pushed, "the cloud is what it was");
+  assert.deepEqual(v.pushes, [], "nothing is pushed");
+  assert.deepEqual(stamped(accountBlob(v, A)), local, "this browser's copy of the account is what it was");
+  assert.deepEqual([v.get().get("dailyGoal", 20), v.said], [20, []], "the app at the account's own defaults, nothing said");
+});
+
+test("S14. a shared browser: an account that exists takes nothing from another person's guest copy, whether its cloud holds empty settings or no settings key", async () => {
+  for (const [what, record] of [["empty settings", { settings: {}, settingsAt: {} }], ["no settings key", {}]]) {
+    const acct = { v: 2, updatedAt: 5, prep: { "Side Control|Top": 6 }, ...record }, after = [];
+    for (const wrap of [(h) => h, asBefore]) {
+      const h = wrap(harness(memory(), new Map([["B", clone(acct)]]))); await h.boot(); choose(h.get());   // someone else's choices, nothing practised
+      const b = await h.signIn("B"); await wait(700);
+      after.push({ cloud: stamped(h.cloud.get("B")), pushes: h.pushes.length, local: stamped(accountBlob(h, B)), shown: [b.get("dailyGoal", 20), b.get("sound", "on")], said: h.said });
+    }
+    assert.deepEqual(after[0], after[1], what + ": everything is what v1.413.0 does");
+    assert.deepEqual([choicesOf(after[0].local), choicesOf(after[0].cloud), after[0].shown], [{}, {}, [20, "on"]], what + ": none of the guest's choices, here or in the cloud");
+  }
+});
+
+// every top-level key the app's save writes, read off the save itself (`_progressBlob`), so a key a later build adds fails S15's
+// premise until S15 fills it: `out = { ...extras, k: this.…, … }` and each `out.k = …` below it
+const SAVE_KEYS = (() => {
+  const src = rd("neural/src/app.src.jsx"), at = src.indexOf("  _progressBlob() {"), body = src.slice(at, src.indexOf("\n  }\n", at));
+  return [...new Set([...body.matchAll(/(?<=\{ |, )(\w+): (?:this\.|\[|trimmed\b|2\b)/g), ...body.matchAll(/\bout\.(\w+) = /g)].map((m) => m[1]))].sort();
+})();
+const GF = 1790000000000;
+const EVERY_KEY = () => ({ v: 2, laterBuild: { kept: 1 },
+  prep: { "Mount|Top": 3 }, rec: { "Mount|Top": 2 }, stage: { "Mount|Top": { c0: 2 } }, srs: { "Mount|Top": { c0: [DAY + 3, 3, DAY] } },
+  moves: { "76/top": { "307": [DAY + 6, 7, DAY - 1, 1] } }, days: { "2026-12-20": 4 }, rollDays: { "2026-12-20": 2 }, dayLog: { "2026-12-20": { s: 4, k: ["Mount|Top"] } },
+  units: { "white.u1": { checkpoint: true, t: GF } }, belts: { won: { white: { t: GF, moves: 9, byPoints: false } }, gf: GF, held: { id: "white", t: GF } },
+  tut: { done: { coach3: 1 } }, challenges: { "white.coach3": { progress: 1, done: true, t: GF } }, badges: { "first-sub": { t: GF } }, coins: { c1: { t: GF } },
+  lists: { l1: { name: "Guard", t: GF, items: ["Positions/Mount"] } }, listItemAt: { l1: { "Positions/Mount": [GF, 0] } }, listOrderAt: { l1: [GF, ["Positions/Mount"]] },
+  flow: { dev1: { "Mount|Top": { "17": [3, 1, DAY] } } }, explored: ["Positions/Mount"],
+  settings: { sound: "on", cardNumbers: "off" }, settingsAt: { sound: 5, cardNumbers: 5 }, openAt: GF + 500, recallCarry: true, cardCarry: 1, updatedAt: GF });
+
+test("S15. the choices join changes nothing but two maps: an account blob holding every key the app's save writes, `belts.gf` among them, is what it was plus the added keys, in what the join writes, in this browser's copy and in what is pushed", async () => {
+  // the account's blob, built by the app's own save (`_hydrateProgressBlob`, then `_flushSave` through `_progressBlob`)
+  const probe = harness(); await probe.boot(); probe.get()._hydrateProgressBlob(EVERY_KEY()); probe.get()._flushSave();
+  const saved = clone(probe.host.store.read(GUEST).blob);
+  assert.ok(SAVE_KEYS.length >= 26, "premise: the save's keys were read (" + SAVE_KEYS.length + ")");
+  for (const k of SAVE_KEYS) assert.ok(k in saved && (typeof saved[k] !== "object" || Object.keys(saved[k]).length), "premise: the account's blob holds " + k);
+  assert.deepEqual([saved.belts.gf, saved.laterBuild], [GF, { kept: 1 }], "premise: the grandfather mark, and a key from a later build");
+  // a browser holding that copy of the account, whose cloud has no row (an account that has never saved: treated as new)
+  const run = async (picks) => {
+    const mem = memory(); mem.setItem(M.ngProgressLocalKey(A), envelope(A, saved));
+    const h = harness(mem); await h.boot(); if (picks) choose(h.get(), picks);
+    let before = null, out = null; const join = h.host.joinGuest;
+    h.host.joinGuest = (inst, ...rest) => { before = clone(inst._progressBlob()); out = join(inst, ...rest); return out; };
+    await h.signIn("A"); await wait(700);
+    return { before, out, local: clone(accountBlob(h, A)), pushed: clone(h.cloud.get("A")) };
+  };
+  const plain = (b) => { const { updatedAt, ...rest } = b; return rest; };
+  const r = await run(PICKS), control = await run(null);
+  assert.equal(r.out.status, "joined", "premise: the choices joined");
+  const added = Object.keys(PICKS).filter((k) => !(k in r.before.settings));
+  assert.deepEqual(added.sort(), Object.keys(PICKS).filter((k) => k !== "sound").sort(), "premise: `sound` is the account's own, the rest are new to it");
+  const plus = (b) => ({ ...plain(b), settings: { ...b.settings, ...Object.fromEntries(added.map((k) => [k, PICKS[k]])) }, settingsAt: { ...b.settingsAt, ...Object.fromEntries(added.map((k) => [k, 0])) } });
+  for (const [what, blob, base] of [["what the join writes", r.out.blob, r.before], ["this browser's copy", r.local, control.local], ["what is pushed", r.pushed, control.pushed]]) {
+    assert.deepEqual(blob.belts, base.belts, what + ": `belts`, its grandfather mark with it");
+    const { settings, settingsAt, ...rest } = plain(blob), { settings: s0, settingsAt: a0, ...rest0 } = plus(base);
+    assert.deepEqual(rest, rest0, what + ": every other key is the account's own");
+    assert.deepEqual([settings, settingsAt], [s0, a0], what + ": the two maps gain the added keys, stamped 0, and lose nothing");
+  }
+  assert.deepEqual([r.local.belts.gf, r.local.settings.sound, control.local.settings.sound], [GF, "on", "on"], "the mark, and the account's own `sound`");
+});
+
+test("S16. two devices of a new account: the account's own choice, made on one before anything was pushed, ends everywhere; the other device's guest choice loses the clash", async () => {
+  const cloud = new Map(), two = harness(memory(), cloud), one = harness(memory(), cloud);
+  await two.boot(); await one.boot();
+  const b = await two.signIn("A");               // device 2: the new account; its first push is 500 ms away
+  b.set("dailyGoal", 10);                         // the ACCOUNT chooses 10 there
+  await wait(5);
+  const g = one.get(); g.set("dailyGoal", 50); g._flushSave();   // later, a guest on device 1 chooses 50
+  const a = await one.signIn("A");               // device 1 pulls before any push has landed: the cloud is still empty
+  assert.equal(a.get("dailyGoal", 20), 50, "premise: device 1 took its guest's choice into the new account");
+  await wait(1200);                               // both pushes land, device 2's first
+  assert.equal(cloud.get("A").settings.dailyGoal, 50, "premise: device 1's push landed last");
+  await b._pullAndMerge(); await wait(700);       // device 2's next pull
+  await a._pullAndMerge(); await wait(700);       // and device 1's
+  assert.deepEqual([cloud.get("A").settings.dailyGoal, b.get("dailyGoal", 20), a.get("dailyGoal", 20)], [10, 10, 10], "the account's own 10, everywhere");
+  assert.ok(cloud.get("A").settingsAt.dailyGoal > 0, "under the account's own stamp");
+});
+
+test("S17. a guest clock that ran ahead gives its choice no advantage: the account's later change on another device stands", async () => {
+  const cloud = new Map(), one = harness(memory(), cloud), two = harness(memory(), cloud);
+  await one.boot(); const g = one.get();
+  const clock = Date.now; Date.now = () => clock() + 30 * 864e5; try { g.set("dailyGoal", 50); } finally { Date.now = clock; }   // a guest device 30 days ahead, once
+  g._flushSave();
+  const a = await one.signIn("A"); await wait(700);
+  assert.equal(cloud.get("A").settings.dailyGoal, 50, "premise: the new account took it and pushed it");
+  await two.boot(); const b = await two.signIn("A"); await wait(700);
+  b.set("dailyGoal", 10); await wait(700);       // the account changes it on device 2
+  await a._pullAndMerge(); await wait(700);
+  await b._pullAndMerge(); await wait(700);
+  assert.deepEqual([cloud.get("A").settings.dailyGoal, a.get("dailyGoal", 20), b.get("dailyGoal", 20)], [10, 10, 10], "the account's later change stands everywhere");
 });

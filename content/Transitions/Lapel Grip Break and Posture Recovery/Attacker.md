@@ -185,7 +185,8 @@ description: "How to execute Lapel Grip Break and Posture Recovery in BJJ. Attac
       "thumbnailUrl": "https://i.ytimg.com/vi/BbON-7b8iM4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BbON-7b8iM4?start=56",
       "url": "https://www.youtube.com/watch?v=BbON-7b8iM4",
-      "duration": "PT289S"
+      "duration": "PT289S",
+      "uploadDate": "2022-08-24T14:09:52-07:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ The fundamental challenge lies in the lapel wrap's function as a control lever t
 Strategically, this technique serves as the gateway to all other passing options against Ringworm Guard. Without successfully breaking the lapel configuration, standard guard passes become dangerous as the wrap creates predictable defensive patterns that skilled guard players exploit for sweeps and back takes. Mastering this grip break is essential for any serious competitor facing lapel guard systems in gi competition.
 
 **From Position**: [[Positions/Ringworm Guard]] (Top)
+
+**Other side**: [[Transitions/Lapel Grip Break and Posture Recovery/Defender|Lapel Grip Break and Posture Recovery as the defender]] · **Both sides**: [[Transitions/Lapel Grip Break and Posture Recovery|Lapel Grip Break and Posture Recovery]]
 
 </section>
 

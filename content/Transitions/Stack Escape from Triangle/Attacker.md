@@ -197,7 +197,8 @@ description: "Complete guide to executing the Stack Escape from Triangle in BJJ.
       "thumbnailUrl": "https://i.ytimg.com/vi/AdH5zyhp-jc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AdH5zyhp-jc",
       "url": "https://www.youtube.com/watch?v=AdH5zyhp-jc",
-      "duration": "PT125S"
+      "duration": "PT125S",
+      "uploadDate": "2023-05-09T10:47:09-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Complete guide to executing the Stack Escape from Triangle in BJJ.
 Executing the Stack Escape from Triangle requires the top player to transform a defensive crisis into a passing opportunity through systematic forward driving pressure. As the player caught in the triangle, your primary objective is to collapse the choking geometry by driving your opponent's hips above their shoulders, eliminating the perpendicular angle that generates arterial compression. The technique demands controlled aggression—establishing proper grips before standing, maintaining constant forward pressure during the stack, and immediately consolidating position after clearing the triangle lock. Success depends on recognizing the transition window between full triangle defense and the moment when the opponent's structure breaks down under sustained stacking pressure, then capitalizing on that window before the bottom player can transition to an omoplata or recover their choking angle.
 
 **From Position**: [[Positions/Triangle Control]] (Top)
+
+**Other side**: [[Transitions/Stack Escape from Triangle/Defender|Stack Escape from Triangle as the defender]] · **Both sides**: [[Transitions/Stack Escape from Triangle|Stack Escape from Triangle]]
 
 </section>
 

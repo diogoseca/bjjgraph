@@ -165,7 +165,8 @@ description: "How to defend against Closed Guard to Omoplata in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/_2dhd21ffbc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_2dhd21ffbc",
       "url": "https://www.youtube.com/watch?v=_2dhd21ffbc",
-      "duration": "PT7S"
+      "duration": "PT7S",
+      "uploadDate": "2016-06-05T15:32:54-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Closed Guard to Omoplata in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/ocIHY3jBYIQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ocIHY3jBYIQ",
       "url": "https://www.youtube.com/watch?v=ocIHY3jBYIQ",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-05-26T17:17:44-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "How to defend against Closed Guard to Omoplata in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/jKdERMTQqPY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jKdERMTQqPY",
       "url": "https://www.youtube.com/watch?v=jKdERMTQqPY",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2023-07-26T20:39:53-07:00"
     }
   ]
 }
@@ -200,6 +203,8 @@ description: "How to defend against Closed Guard to Omoplata in BJJ. Recognition
 Defending the omoplata transition from closed guard requires early recognition and decisive action before the attacker secures leg position over your shoulder. The omoplata is a progressive attack - the deeper the attacker gets into the sequence, the fewer defensive options remain available. Your primary defensive strategy centers on posture maintenance and arm withdrawal during the initial setup phase, transitioning to stack-based defenses and forward rolling escapes once the leg has been threaded. Understanding the attacker's sequential requirements (arm isolation, angle creation, leg threading, base breaking) reveals specific windows where intervention is most effective. At purple belt and above, defending the omoplata becomes less about preventing the initial entry and more about managing the position once established, denying the finish while working to extract your arm or recover to a neutral guard position. The defender who recognizes the setup early and addresses it at the arm control phase will almost always succeed, while the defender who allows the full leg threading must rely on more energy-intensive escape methods with lower success rates.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Closed Guard to Omoplata/Attacker|Closed Guard to Omoplata as the attacker]] · **Both sides**: [[Transitions/Closed Guard to Omoplata|Closed Guard to Omoplata]]
 
 </section>
 

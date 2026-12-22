@@ -165,7 +165,8 @@ description: "How to defend against Kimura to Back Take in BJJ. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/qKj5Y-jDEeM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qKj5Y-jDEeM",
       "url": "https://www.youtube.com/watch?v=qKj5Y-jDEeM",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2021-10-04T19:14:56-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ Successful defense begins before the transition starts, at the Kimura grip itsel
 The defender must also recognize that panic rolling or explosive uncontrolled movement is the attacker's ideal scenario. Measured, deliberate defensive actions that address each control point systematically yield far better results than desperate attempts to rip free of the grip.
 
 **Opponent's Starting Position**: [[Positions/Kimura Trap]] (Top)
+
+**Other side**: [[Transitions/Kimura to Back Take/Attacker|Kimura to Back Take as the attacker]] · **Both sides**: [[Transitions/Kimura to Back Take|Kimura to Back Take]]
 
 </section>
 

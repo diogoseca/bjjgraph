@@ -165,7 +165,8 @@ description: "How to defend against Mount Control in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/2uuP147GoBk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2uuP147GoBk",
       "url": "https://www.youtube.com/watch?v=2uuP147GoBk",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-05-03T17:17:28-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Mount Control in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/pUZcLTWHAzk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pUZcLTWHAzk",
       "url": "https://www.youtube.com/watch?v=pUZcLTWHAzk",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2021-12-09T19:37:28-08:00"
     }
   ]
 }
@@ -190,6 +192,8 @@ description: "How to defend against Mount Control in BJJ. Recognition cues, defe
 Defending against Mount Control requires understanding that the top player's primary weapon is sustained pressure combined with constant micro-adjustments that deny you the space needed to escape. Unlike defending a single submission attempt where timing one explosive movement can save you, Mount Control demands a systematic, patient defensive approach that chains incremental gains into a complete escape. Your opponent is actively reading and countering every movement you make, so random explosive efforts waste energy and often expose you to submissions. The defender must first establish protective frames using skeletal alignment rather than muscular effort, then execute precise hip escapes timed to exploit the brief windows that appear when the top player adjusts position. The critical defensive insight is that you are not trying to throw the top player off - you are creating just enough space to insert a knee and recover guard. Every centimeter of space you create must be preserved through frame adjustment before attempting the next increment of movement. Successful defense against active Mount Control requires composure under extreme pressure, systematic escape methodology, and the discipline to chain small movements rather than gambling on explosive attempts that leave you worse off when they fail.
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
+
+**Other side**: [[Transitions/Mount Control/Attacker|Mount Control as the attacker]] · **Both sides**: [[Transitions/Mount Control|Mount Control]]
 
 </section>
 

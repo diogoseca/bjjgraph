@@ -165,7 +165,8 @@ description: "Defend against the heel hook from Honey Hole with early recognitio
       "thumbnailUrl": "https://i.ytimg.com/vi/1-17BEM8qgI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1-17BEM8qgI?start=62",
       "url": "https://www.youtube.com/watch?v=1-17BEM8qgI",
-      "duration": "PT282S"
+      "duration": "PT282S",
+      "uploadDate": "2022-02-01T08:51:55-08:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending the heel hook from Honey Hole is one of the most urgent defensive chal
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Honey Hole]] (Top)
 
+
+**Other side**: [[Submissions/Heel Hook/from Honey Hole/Attacker|Heel Hook from Honey Hole as the attacker]] · **Both sides**: [[Submissions/Heel Hook/from Honey Hole|Heel Hook from Honey Hole]]
 
 </section>
 

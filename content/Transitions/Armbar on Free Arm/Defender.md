@@ -165,7 +165,8 @@ description: "How to defend against Armbar on Free Arm in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/b0Efpfxlxbs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/b0Efpfxlxbs?start=82",
       "url": "https://www.youtube.com/watch?v=b0Efpfxlxbs",
-      "duration": "PT1139S"
+      "duration": "PT1139S",
+      "uploadDate": "2018-03-09T12:51:01-08:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The defender must prioritize arm retraction and elbow protection above all else 
 From a strategic perspective, the best defense begins before the armbar is attempted. Managing the free arm position, keeping it close to the body rather than extended, and working the Gift Wrap arm recovery sequence all reduce the attacker's opportunities. When the armbar is initiated, the defender must act decisively during the transition rather than waiting until the armbar position is fully established, as escape difficulty increases dramatically once the attacker's legs are clamped and hips are perpendicular.
 
 **Opponent's Starting Position**: [[Positions/Gift Wrap]] (Top)
+
+**Other side**: [[Transitions/Armbar on Free Arm/Attacker|Armbar on Free Arm as the attacker]] · **Both sides**: [[Transitions/Armbar on Free Arm|Armbar on Free Arm]]
 
 </section>
 

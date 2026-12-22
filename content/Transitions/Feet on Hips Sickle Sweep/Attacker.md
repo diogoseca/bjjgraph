@@ -191,7 +191,8 @@ description: "Execute the Feet on Hips Sickle Sweep with precision. Step-by-step
       "thumbnailUrl": "https://i.ytimg.com/vi/MAfNPSnw9Nk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MAfNPSnw9Nk",
       "url": "https://www.youtube.com/watch?v=MAfNPSnw9Nk",
-      "duration": "PT34S"
+      "duration": "PT34S",
+      "uploadDate": "2017-07-01T11:23:55-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Execute the Feet on Hips Sickle Sweep with precision. Step-by-step
       "thumbnailUrl": "https://i.ytimg.com/vi/liPOgAeOrko/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/liPOgAeOrko",
       "url": "https://www.youtube.com/watch?v=liPOgAeOrko",
-      "duration": "PT195S"
+      "duration": "PT195S",
+      "uploadDate": "2020-03-19T13:36:03-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Execute the Feet on Hips Sickle Sweep with precision. Step-by-step
 The Feet on Hips Sickle Sweep Attacker perspective focuses on executing one of the most reliable open guard sweeps in Brazilian Jiu-Jitsu. As the guard player, you use the structural advantage of feet-on-hips framing to create a powerful lateral sweep by coordinating a pushing foot on the hip, a hooking leg behind the opponent's far ankle, and upper body grip pulls through the collar. Success demands precise timing—the sweep works best when the opponent commits weight forward or attempts to break your frames, creating the momentary weight shift that makes the off-balancing irresistible. Understanding grip hierarchy, foot placement precision, and the kinetic chain from hip extension through the hooking leg determines whether this sweep generates competition-ending power or gets stuffed before it develops. The sweep rewards patience in setup combined with explosiveness in execution.
 
 **From Position**: [[Positions/Feet on Hips Guard]] (Bottom)
+
+**Other side**: [[Transitions/Feet on Hips Sickle Sweep/Defender|Feet on Hips Sickle Sweep as the defender]] · **Both sides**: [[Transitions/Feet on Hips Sickle Sweep|Feet on Hips Sickle Sweep]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "Execute Counter Entangle from Cross Ashi-Garami bottom. Threading 
       "thumbnailUrl": "https://i.ytimg.com/vi/9jZqm9COxo4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9jZqm9COxo4",
       "url": "https://www.youtube.com/watch?v=9jZqm9COxo4",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2021-07-27T06:40:29-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Execute Counter Entangle from Cross Ashi-Garami bottom. Threading 
 As the person trapped in Cross Ashi-Garami bottom, the counter-entangle converts an asymmetrical disadvantage into the more neutral 50-50 Guard by threading your free leg through the opponent's leg structure. This technique requires reading your opponent's grip adjustments, identifying the moment their outside leg cross loosens, and decisively threading your free leg to create symmetrical entanglement. Success depends on patience, precise timing, and maintaining heel defense throughout the transition to avoid submitting during the threading motion itself. The payoff is significant: 50-50 bottom offers dramatically better defensive and counter-offensive options than Cross Ashi bottom.
 
 **From Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Bottom)
+
+**Other side**: [[Transitions/Counter Entangle from Cross Ashi/Defender|Counter Entangle from Cross Ashi as the defender]] · **Both sides**: [[Transitions/Counter Entangle from Cross Ashi|Counter Entangle from Cross Ashi]]
 
 </section>
 

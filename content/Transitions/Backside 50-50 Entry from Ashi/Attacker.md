@@ -191,7 +191,8 @@ description: "Execute the Backside 50-50 Entry from Inside Ashi Garami with prec
       "thumbnailUrl": "https://i.ytimg.com/vi/yT3euuWRWXw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yT3euuWRWXw",
       "url": "https://www.youtube.com/watch?v=yT3euuWRWXw",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2020-12-07T02:49:42-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Execute the Backside 50-50 Entry from Inside Ashi Garami with prec
 As the attacker executing the Backside 50-50 Entry, your objective is to transition from Inside Ashi-Garami to the dominant Backside 50-50 position by rotating your body behind your opponent while maintaining continuous leg entanglement. This transition exploits gaps in the opponent's heel defense by changing the entire positional dynamic rather than forcing submissions against well-defended legs. The entry requires coordinating hip rotation, leg threading, and upper body positioning in a fluid sequence that prevents the opponent from reacting effectively. Success depends on maintaining constant connection through the entangled legs while your body circles behind the opponent, ultimately establishing the knee-line and hip control that defines Backside 50-50 dominance.
 
 **From Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
+
+**Other side**: [[Transitions/Backside 50-50 Entry from Ashi/Defender|Backside 50-50 Entry from Ashi as the defender]] · **Both sides**: [[Transitions/Backside 50-50 Entry from Ashi|Backside 50-50 Entry from Ashi]]
 
 </section>
 

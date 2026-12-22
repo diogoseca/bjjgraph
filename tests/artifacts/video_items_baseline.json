@@ -1,0 +1,14 @@
+{
+  "note": "scripts/check_video_items.py. source: the clip entries of content/ that carry no upload_date, by count and by id; any other figure fails, a fall included, and it moves only with --accept --reason. built: the floor of video items the built site must emit, counted once per page; it moves only with --set-floor N --reason, never by an update.",
+  "source": {
+    "undated_entries": 0,
+    "undated_ids": [],
+    "accepted": "2026-12-22",
+    "reason": "Seeded with the gate at v1.416.0: the pass dated all 2,240 clip ids of the corpus, so no entry is left without its date."
+  },
+  "built": {
+    "floor": 4400,
+    "set": "2026-12-22",
+    "reason": "The new gate's own floor, set with it at v1.416.0, when the built site emitted 4,671 items on 2,815 pages."
+  }
+}

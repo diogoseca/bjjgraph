@@ -165,7 +165,8 @@ description: "Aoki Lock (defender): Treat an outward-turned foot caught by the u
       "thumbnailUrl": "https://i.ytimg.com/vi/p7fy3B6AAbA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/p7fy3B6AAbA",
       "url": "https://www.youtube.com/watch?v=p7fy3B6AAbA",
-      "duration": "PT231S"
+      "duration": "PT231S",
+      "uploadDate": "2023-05-31T05:00:26-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Aoki Lock (defender): Treat an outward-turned foot caught by the u
       "thumbnailUrl": "https://i.ytimg.com/vi/MqtG9kuVt-Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MqtG9kuVt-Q",
       "url": "https://www.youtube.com/watch?v=MqtG9kuVt-Q",
-      "duration": "PT103S"
+      "duration": "PT103S",
+      "uploadDate": "2023-05-14T05:00:24-07:00"
     }
   ]
 }
@@ -198,6 +200,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 The early escape removes the hand enclosure and the leg entanglement while the foot and knee can still stay aligned. Once released, bring the freed knee back toward the torso and recover a facing frame before restarting the exchange.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami]] (Bottom)
+
+**Other side**: [[Transitions/Aoki Lock/Attacker|Aoki Lock as the attacker]] · **Both sides**: [[Transitions/Aoki Lock|Aoki Lock]]
 
 </section>
 

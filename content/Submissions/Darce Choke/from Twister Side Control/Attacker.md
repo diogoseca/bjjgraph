@@ -185,7 +185,8 @@ description: "Learn to attack the Darce Choke from Twister Side Control with det
       "thumbnailUrl": "https://i.ytimg.com/vi/EW9QdDZBmrU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EW9QdDZBmrU",
       "url": "https://www.youtube.com/watch?v=EW9QdDZBmrU",
-      "duration": "PT63S"
+      "duration": "PT63S",
+      "uploadDate": "2021-08-14T09:01:32-07:00"
     }
   ]
 }
@@ -201,6 +202,8 @@ Attacking the Darce Choke from Twister Side Control leverages existing positiona
 
 **From Position**: [[Positions/Twister Control/Twister Side Control]] (Top)
 
+
+**Other side**: [[Submissions/Darce Choke/from Twister Side Control/Defender|Darce Choke from Twister Side Control as the defender]] · **Both sides**: [[Submissions/Darce Choke/from Twister Side Control|Darce Choke from Twister Side Control]]
 
 </section>
 

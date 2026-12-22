@@ -185,7 +185,8 @@ description: "Buggy Choke to Front Headlock (attacker): Watch for an arm reachin
       "thumbnailUrl": "https://i.ytimg.com/vi/ZBOagHWTCFw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZBOagHWTCFw",
       "url": "https://www.youtube.com/watch?v=ZBOagHWTCFw",
-      "duration": "PT33S"
+      "duration": "PT33S",
+      "uploadDate": "2020-12-26T10:39:42-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Buggy Choke to Front Headlock (attacker): Watch for an arm reachin
       "thumbnailUrl": "https://i.ytimg.com/vi/Jw8PSPrR8-E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Jw8PSPrR8-E",
       "url": "https://www.youtube.com/watch?v=Jw8PSPrR8-E",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2022-02-27T18:25:44-08:00"
     }
   ]
 }
@@ -218,6 +220,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 Protect the neck until the Buggy loop is open; rising into a new headlock is conditional on that release and a genuinely accessible opposing head. Keep a stable base instead of using a trapped neck as the pivot for the change.
 
 **From Position**: [[Positions/Buggy Choke]] (Top)
+
+**Other side**: [[Transitions/Buggy Choke to Front Headlock/Defender|Buggy Choke to Front Headlock as the defender]] · **Both sides**: [[Transitions/Buggy Choke to Front Headlock|Buggy Choke to Front Headlock]]
 
 </section>
 

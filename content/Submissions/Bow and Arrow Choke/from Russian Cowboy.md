@@ -51,7 +51,8 @@ description: "Master the Bow and Arrow Choke from Russian Cowboy in BJJ. Learn c
       "thumbnailUrl": "https://i.ytimg.com/vi/U16fxDEJS6s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/U16fxDEJS6s",
       "url": "https://www.youtube.com/watch?v=U16fxDEJS6s",
-      "duration": "PT63S"
+      "duration": "PT63S",
+      "uploadDate": "2020-04-17T12:18:18-07:00"
     }
   ]
 }

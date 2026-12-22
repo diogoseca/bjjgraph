@@ -185,7 +185,8 @@ description: "How to execute Harai Goshi in BJJ. Attacking perspective with setu
       "thumbnailUrl": "https://i.ytimg.com/vi/UZyDGyvxWCY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UZyDGyvxWCY?start=3",
       "url": "https://www.youtube.com/watch?v=UZyDGyvxWCY",
-      "duration": "PT103S"
+      "duration": "PT103S",
+      "uploadDate": "2023-09-07T11:42:27-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Harai Goshi in BJJ. Attacking perspective with setu
       "thumbnailUrl": "https://i.ytimg.com/vi/hj1wTW5poro/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hj1wTW5poro",
       "url": "https://www.youtube.com/watch?v=hj1wTW5poro",
-      "duration": "PT23S"
+      "duration": "PT23S",
+      "uploadDate": "2021-11-05T15:00:10-07:00"
     }
   ]
 }
@@ -210,6 +212,8 @@ description: "How to execute Harai Goshi in BJJ. Attacking perspective with setu
 Harai Goshi, the sweeping hip throw, is one of judo's most elegant and effective techniques that has found significant application in Brazilian Jiu-Jitsu's standing game. This throw combines precise footwork, hip placement, and leg sweeping action to generate tremendous off-balancing force while maintaining control throughout the opponent's descent. Unlike pure forward throws, Harai Goshi creates a unique rotational motion that allows the thrower to follow smoothly into dominant ground positions. The technique's effectiveness in BJJ competition stems from its versatility in both gi and no-gi contexts, its ability to score significant points, and its natural transition into side control or mount. When executed properly, Harai Goshi demonstrates the fundamental principle that technical precision and timing can overcome significant strength advantages, making it particularly valuable for smaller practitioners against larger opponents.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Harai Goshi/Defender|Harai Goshi as the defender]] · **Both sides**: [[Transitions/Harai Goshi|Harai Goshi]]
 
 </section>
 

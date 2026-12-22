@@ -146,6 +146,8 @@ The defender must understand that this entry is the front door to the berimbolo 
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard]] (Bottom)
 
+**Other side**: [[Transitions/De La Riva to Inverted Guard/Attacker|De La Riva to Inverted Guard as the attacker]] · **Both sides**: [[Transitions/De La Riva to Inverted Guard|De La Riva to Inverted Guard]]
+
 </section>
 
 

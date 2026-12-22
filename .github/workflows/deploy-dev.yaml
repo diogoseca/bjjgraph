@@ -157,6 +157,14 @@ jobs:
           AFFILIATE_REF: ${{ secrets.AFFILIATE_REF }}
         run: python3 scripts/apply_affiliate_ref.py
 
+      # THE SITEMAP, ALSO AS AN INDEX WITH ONE FILE PER FAMILY (v1.412.0, scripts/split_sitemap.py): role pages in their
+      # own files, every address in exactly one, sitemap.xml untouched. Here because the export above is the last step that
+      # rewrites sitemap.xml and nothing may stand between it and the second affiliate pass; before the payload budget and
+      # the dev-hub check, which read the finished tree. A shared build step (scripts/check_build_chains.py). The sitemap
+      # gate below proves the files add up to sitemap.xml.
+      - name: Publish the sitemap index and its files
+        run: npm run regenerate:sitemaps
+
       # Every _redirects rule loads in Cloudflare's parser, and the two layers end every redirect where
       # the one list would (v1.237.2, RDR546). For months Cloudflare skipped rules #101-#1954: one
       # wildcard on line 1 made every later rule "dynamic", past its 100-rule cap. The targets gate
@@ -205,8 +213,25 @@ jobs:
       # days and that none is later than the built commit or the clock (a checkout's clock always is), with at least
       # 4,000 URLs and 99% dated; it needs the full history this job checks out (fetch-depth: 0). Deploy-only
       # (scripts/check_build_chains.py).
+      # Since v1.412.0 it also holds the sitemap index to its files, and the files to sitemap.xml, address by address.
       - name: Sitemap dates spread over days, none after the built commit (gate)
         run: python3 scripts/check_sitemap_dates.py
+
+      # LINKS1 (v1.411.0): every internal link of every built page leads to a page this build emitted. Until v1.411.0,
+      # 615 links on 172 pages answered 404, most of them moves named on a position's Top and Bottom pages: Quartz prints
+      # a wikilink it cannot resolve as an ordinary link, so nothing failed. It names each dead address and the pages
+      # that link it, prints how many links it checked, and fails under 124,500. It is a check of the built tree, so it is
+      # deploy-only beside the sitemap's (scripts/check_build_chains.py); e2e-full.yml runs it on the PR's own build.
+      - name: Every internal link leads to a built page (gate)
+        run: python3 scripts/check_internal_links.py
+
+      # VIDEO (v1.416.0): every VideoObject of every built page carries name, thumbnailUrl and uploadDate (Google's
+      # three required fields; the markup emits an item only for a clip whose upload date is stored), a block that does
+      # not parse is a finding, and the items, counted once per page, are at least the floor in
+      # tests/artifacts/video_items_baseline.json. Deploy-only beside the links gate (scripts/check_build_chains.py);
+      # e2e-full.yml runs it on the PR's own build, ci-validate.yml runs its source half.
+      - name: Every video item carries its name, thumbnail and upload date (gate)
+        run: python3 scripts/check_video_items.py --built
 
       # Every displayed placeholder fails, with or without a configured ref.
       - name: Systems payload gate (dead highlights + dead affiliate links)

@@ -187,6 +187,8 @@ The kneebar from Backside 50-50 represents a high-percentage secondary attack fr
 **From Position**: [[Positions/Ashi Garami/Backside 50-50]] (Top)
 
 
+**Other side**: [[Submissions/Kneebar/from Backside 50-50/Defender|Kneebar from Backside 50-50 as the defender]] · **Both sides**: [[Submissions/Kneebar/from Backside 50-50|Kneebar from Backside 50-50]]
+
 </section>
 
 

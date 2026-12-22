@@ -191,7 +191,8 @@ description: "Master the attacker perspective for transitioning from Inside Sank
       "thumbnailUrl": "https://i.ytimg.com/vi/5hhSK86xBFc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5hhSK86xBFc",
       "url": "https://www.youtube.com/watch?v=5hhSK86xBFc",
-      "duration": "PT259S"
+      "duration": "PT259S",
+      "uploadDate": "2023-03-25T02:00:03-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the attacker perspective for transitioning from Inside Sank
 From the attacker perspective, the Inside Sankaku to Saddle transition represents the upgrade from a strong but defensible leg entanglement to the most dominant control configuration in the modern leg lock game. The attacker must recognize specific defensive reactions that create transition opportunities, execute precise hip switching mechanics to achieve perpendicular alignment, and maintain continuous control of the trapped leg throughout the reconfiguration. The transition demands sensitivity to opponent movement rather than brute force application. When the defender commits to a specific escape direction, the attacker redirects that energy into the Saddle entry, making the opponent's own defensive effort the catalyst for positional advancement. Mastering this transition transforms Inside Sankaku from a position where you hunt submissions into a launching platform for the highest-percentage finishing position in leg lock systems.
 
 **From Position**: [[Positions/Inside Sankaku]] (Top)
+
+**Other side**: [[Transitions/Inside Sankaku to Saddle/Defender|Inside Sankaku to Saddle as the defender]] · **Both sides**: [[Transitions/Inside Sankaku to Saddle|Inside Sankaku to Saddle]]
 
 </section>
 

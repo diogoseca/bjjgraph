@@ -157,7 +157,8 @@ description: "How to defend the Transition to Pocket Half Guard from Half Guard 
       "thumbnailUrl": "https://i.ytimg.com/vi/ur34e6zRGd4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ur34e6zRGd4?start=51",
       "url": "https://www.youtube.com/watch?v=ur34e6zRGd4",
-      "duration": "PT460S"
+      "duration": "PT460S",
+      "uploadDate": "2023-03-03T08:00:37-08:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "How to defend the Transition to Pocket Half Guard from Half Guard 
 As the defender against the Transition to Pocket Half Guard, your primary objective is to prevent the top player from establishing the deep underhook and flattening pressure that converts a contested Half Guard exchange into a dominant passing platform. Early recognition of the transition attempt is critical because once Pocket Half Guard Top is fully established, your offensive options are severely limited and escape becomes significantly more difficult. The defensive strategy prioritizes three layers: prevention through proactive underhook fighting and frame maintenance, disruption through knee shield insertion and hip movement during the transition, and recovery through guard transitions when the position is partially established.
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Half Guard to Pocket Half Guard/Attacker|Half Guard to Pocket Half Guard as the attacker]] · **Both sides**: [[Transitions/Half Guard to Pocket Half Guard|Half Guard to Pocket Half Guard]]
 
 </section>
 

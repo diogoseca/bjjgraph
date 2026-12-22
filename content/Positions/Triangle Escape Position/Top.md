@@ -170,7 +170,8 @@ description: "Master escaping the triangle from top position. Complete guide cov
       "thumbnailUrl": "https://i.ytimg.com/vi/DLmrzSs1hWI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DLmrzSs1hWI",
       "url": "https://www.youtube.com/watch?v=DLmrzSs1hWI",
-      "duration": "PT23S"
+      "duration": "PT23S",
+      "uploadDate": "2020-01-30T16:28:24-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master escaping the triangle from top position. Complete guide cov
       "thumbnailUrl": "https://i.ytimg.com/vi/51J5IsX_Ss4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/51J5IsX_Ss4",
       "url": "https://www.youtube.com/watch?v=51J5IsX_Ss4",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2020-03-26T09:36:10-07:00"
     }
   ]
 }
@@ -197,6 +199,8 @@ Triangle Escape Position Top represents the defensive state where a practitioner
 From this perspective, the defender faces the unique challenge of being positionally superior in the broader grappling hierarchy while simultaneously being in immediate submission danger. The triangle from top creates a paradoxical situation where the practitioner must balance defensive urgency with the strategic goal of maintaining top position and not conceding neutral or bottom positions unnecessarily. Success requires understanding how to use gravitational advantage and stacking pressure while managing the immediate choking threat, protecting the trapped arm from armbar transitions, and systematically dismantling the triangle structure through proper mechanical sequences.
 
 The position demands sophisticated decision-making about when to prioritize survival over positional advancement, how to convert defensive frames into offensive passing opportunities, and how to recognize the optimal moments to execute escape techniques based on the opponent's triangle depth and angle optimization. Unlike bottom perspective escapes that can rely primarily on stacking mechanics, top perspective escapes often require more nuanced posture management and tactical awareness of the opponent's submission chain threats including armbars, omoplatas, and various sweep attempts that can reverse positional hierarchy entirely.
+
+**Other side**: [[Positions/Triangle Escape Position/Bottom|Triangle Escape Position from the bottom]] · **Both sides**: [[Positions/Triangle Escape Position|Triangle Escape Position]]
 
 </section>
 

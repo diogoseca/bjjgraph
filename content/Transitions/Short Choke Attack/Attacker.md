@@ -185,7 +185,8 @@ description: "How to execute Short Choke Attack in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/_NZYsO5P6SA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_NZYsO5P6SA",
       "url": "https://www.youtube.com/watch?v=_NZYsO5P6SA",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2016-11-16T11:34:21-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Short Choke Attack in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/ADtdKI0M5hk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ADtdKI0M5hk?start=22",
       "url": "https://www.youtube.com/watch?v=ADtdKI0M5hk",
-      "duration": "PT145S"
+      "duration": "PT145S",
+      "uploadDate": "2023-01-05T15:53:34-08:00"
     }
   ]
 }
@@ -214,6 +216,8 @@ The mechanics of the Short Choke differ from traditional rear naked chokes in th
 Strategically, the Short Choke represents the most direct submission threat from Gift Wrap and should be viewed as the primary attack from this position. When the opponent defends the Short Choke by tucking their chin or using their free hand, this creates openings for secondary attacks including armbar on the free arm, transition to crucifix, or advancement to mounted positions. Understanding this attack tree transforms the Gift Wrap into a systematic submission hunting position rather than a static control.
 
 **From Position**: [[Positions/Gift Wrap]] (Top)
+
+**Other side**: [[Transitions/Short Choke Attack/Defender|Short Choke Attack as the defender]] · **Both sides**: [[Transitions/Short Choke Attack|Short Choke Attack]]
 
 </section>
 

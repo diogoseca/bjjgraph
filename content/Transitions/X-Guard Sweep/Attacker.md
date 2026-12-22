@@ -185,7 +185,8 @@ description: "How to execute X-Guard Sweep in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/zbYb6sOYC8w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zbYb6sOYC8w",
       "url": "https://www.youtube.com/watch?v=zbYb6sOYC8w",
-      "duration": "PT53S"
+      "duration": "PT53S",
+      "uploadDate": "2016-11-05T14:56:05-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute X-Guard Sweep in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/m-ueyJXiShY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/m-ueyJXiShY",
       "url": "https://www.youtube.com/watch?v=m-ueyJXiShY",
-      "duration": "PT126S"
+      "duration": "PT126S",
+      "uploadDate": "2016-03-09T16:47:23-08:00"
     }
   ]
 }
@@ -210,6 +212,8 @@ description: "How to execute X-Guard Sweep in BJJ. Attacking perspective with se
 The X-Guard Sweep is a fundamental attacking technique from X-Guard that uses superior leverage and off-balancing mechanics to elevate and sweep the opponent. By controlling both legs while maintaining upper body connection, the bottom player creates a powerful mechanical advantage that makes the sweep extremely difficult to defend. The technique exploits the opponent's unstable base by removing their ability to post or widen their stance, forcing them into a position where they cannot recover balance. This sweep is particularly effective against standing opponents and those attempting to pass the guard, as it capitalizes on their forward pressure and commitment to forward movement. The X-Guard Sweep serves as a cornerstone technique within the broader X-Guard attacking system, leading to dominant positions like mount, side control, or back control depending on the opponent's defensive reactions.
 
 **From Position**: [[Positions/X-Guard]] (Bottom)
+
+**Other side**: [[Transitions/X-Guard Sweep/Defender|X-Guard Sweep as the defender]] · **Both sides**: [[Transitions/X-Guard Sweep|X-Guard Sweep]]
 
 </section>
 

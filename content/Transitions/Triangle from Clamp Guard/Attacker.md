@@ -191,7 +191,8 @@ description: "Complete attacking guide for the Triangle from Clamp Guard. Step-b
       "thumbnailUrl": "https://i.ytimg.com/vi/UWdTY2pVj08/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UWdTY2pVj08?start=37",
       "url": "https://www.youtube.com/watch?v=UWdTY2pVj08",
-      "duration": "PT94S"
+      "duration": "PT94S",
+      "uploadDate": "2023-01-28T14:12:45-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete attacking guide for the Triangle from Clamp Guard. Step-b
 The Triangle from Clamp Guard represents one of the highest-percentage triangle entries in BJJ because the clamp position has already accomplished the hardest part of any triangle setup — arm isolation. From the attacker's perspective, the key challenge is not creating the opportunity but rather recognizing the correct moment to commit to the leg shoot and executing it with enough speed and precision to lock the triangle before the opponent can posture. The guard player must maintain patient clamp retention while reading the opponent's extraction attempts, using their defensive movement as the trigger for the triangle entry. The transition demands a single committed motion rather than incremental adjustments — once the choking leg begins its path over the shoulder, the attacker must complete the lock in one fluid sequence. Half-committed attempts give the opponent time to posture and escape. Success depends on the coordination between the shooting leg, the controlling hands, and the hip angle adjustment that follows the initial lock.
 
 **From Position**: [[Positions/Clamp Guard]] (Bottom)
+
+**Other side**: [[Transitions/Triangle from Clamp Guard/Defender|Triangle from Clamp Guard as the defender]] · **Both sides**: [[Transitions/Triangle from Clamp Guard|Triangle from Clamp Guard]]
 
 </section>
 

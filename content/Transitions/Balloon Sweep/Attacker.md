@@ -191,7 +191,8 @@ description: "How to execute the Balloon Sweep from Closed Guard in BJJ. Attacki
       "thumbnailUrl": "https://i.ytimg.com/vi/OLGUxB9k7B0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OLGUxB9k7B0",
       "url": "https://www.youtube.com/watch?v=OLGUxB9k7B0",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2023-06-03T17:43:31-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute the Balloon Sweep from Closed Guard in BJJ. Attacki
       "thumbnailUrl": "https://i.ytimg.com/vi/7jlI3VexQyw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7jlI3VexQyw",
       "url": "https://www.youtube.com/watch?v=7jlI3VexQyw",
-      "duration": "PT101S"
+      "duration": "PT101S",
+      "uploadDate": "2015-07-26T08:10:18-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "How to execute the Balloon Sweep from Closed Guard in BJJ. Attacki
 The Balloon Sweep is executed from closed guard bottom by combining an explosive upward hip extension with a coordinated upper body pull to vertically displace and sweep the opponent to mount. The technique exploits the opponent's forward pressure by loading their weight onto a butterfly hook or posting foot, then launching them over your center line with a synchronized lift-and-pull motion. Unlike lateral sweeps that require angular hip movement, the Balloon Sweep uses vertical displacement as its primary off-balancing mechanism, making it uniquely effective against opponents who maintain strong low bases and resist traditional sweep directions. Mastery of this technique requires developing sensitivity to weight distribution, precise timing of the explosive phase, and the ability to maintain upper body control throughout the entire sweeping arc into the mount transition.
 
 **From Position**: [[Positions/Feet on Hips Guard]] (Bottom)
+
+**Other side**: [[Transitions/Balloon Sweep/Defender|Balloon Sweep as the defender]] · **Both sides**: [[Transitions/Balloon Sweep|Balloon Sweep]]
 
 </section>
 

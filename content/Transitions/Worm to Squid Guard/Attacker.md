@@ -191,7 +191,8 @@ description: "Master the Worm to Squid Guard transition as the bottom player. St
       "thumbnailUrl": "https://i.ytimg.com/vi/fQTBObybYOI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fQTBObybYOI",
       "url": "https://www.youtube.com/watch?v=fQTBObybYOI",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2022-11-13T16:56:51-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the Worm to Squid Guard transition as the bottom player. St
 As the bottom player initiating this transition, your primary challenge is maintaining continuous control while reconfiguring the lapel path and leg position from worm guard to squid guard. The transition requires unwinding the lapel from your shin while threading your leg through the opponent's base, creating a brief vulnerability window where your control is at its weakest. Success depends on proper sequencing: establish secondary grips before any reconfiguration, execute the leg thread with speed and precision, and immediately re-establish lapel tension in the new squid guard path. The reward for mastering this transition is the ability to flow between two of the most powerful lapel guard positions, preventing opponents from developing comfortable defensive patterns against either position in isolation.
 
 **From Position**: [[Positions/Worm Guard]] (Bottom)
+
+**Other side**: [[Transitions/Worm to Squid Guard/Defender|Worm to Squid Guard as the defender]] · **Both sides**: [[Transitions/Worm to Squid Guard|Worm to Squid Guard]]
 
 </section>
 

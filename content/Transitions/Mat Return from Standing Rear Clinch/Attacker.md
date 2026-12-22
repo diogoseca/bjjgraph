@@ -191,7 +191,8 @@ description: "Learn to execute the mat return from standing rear clinch. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/HMLEV7fMA-M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HMLEV7fMA-M",
       "url": "https://www.youtube.com/watch?v=HMLEV7fMA-M",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2020-04-20T05:23:22-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the mat return from standing rear clinch. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/ovl7eZIzBaU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ovl7eZIzBaU",
       "url": "https://www.youtube.com/watch?v=ovl7eZIzBaU",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2022-06-21T12:11:14-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Learn to execute the mat return from standing rear clinch. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/suN-j2avPtQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/suN-j2avPtQ",
       "url": "https://www.youtube.com/watch?v=suN-j2avPtQ",
-      "duration": "PT65S"
+      "duration": "PT65S",
+      "uploadDate": "2020-03-22T17:45:54-07:00"
     }
   ]
 }
@@ -228,6 +231,8 @@ As the attacker executing the mat return, your objective is to transition your o
 The key tactical advantage of the mat return over other takedown options from standing rear clinch is control preservation. Unlike throws or trips that create momentary separation, the mat return maintains continuous chest-to-back contact and grip integrity throughout the descent. This means you arrive on the ground already in dominant position rather than needing to re-establish control after landing. Your primary challenge is breaking the opponent's base sufficiently to initiate the descent while maintaining the grip structure that keeps you attached to their back throughout the entire movement.
 
 **From Position**: [[Positions/Standing Rear Clinch]] (Top)
+
+**Other side**: [[Transitions/Mat Return from Standing Rear Clinch/Defender|Mat Return from Standing Rear Clinch as the defender]] · **Both sides**: [[Transitions/Mat Return from Standing Rear Clinch|Mat Return from Standing Rear Clinch]]
 
 </section>
 

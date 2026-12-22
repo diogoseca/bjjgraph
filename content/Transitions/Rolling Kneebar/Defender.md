@@ -165,7 +165,8 @@ description: "How to defend against Rolling Kneebar in BJJ. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/NHyBpBC4apY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NHyBpBC4apY",
       "url": "https://www.youtube.com/watch?v=NHyBpBC4apY",
-      "duration": "PT138S"
+      "duration": "PT138S",
+      "uploadDate": "2021-08-18T13:24:55-07:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ Defending the Rolling Kneebar requires recognizing the attack before the roll co
 The defender's strategic framework operates on a timeline: before the roll begins, you can prevent it entirely through posture and base management; during the roll, you can disrupt it with sprawling or stepping mechanics; after the roll completes, you must address the kneebar control position directly. Each phase demands different responses, and the defender who can accurately read which phase they are in will choose the most effective counter. The fundamental defensive dilemma is that bending your knee to defend the kneebar extension can expose you to calf slicer attacks, while keeping the leg straight makes the kneebar finish easier. Navigating this tension requires understanding when to prioritize each response based on the attacker's grip quality and hip position.
 
 **Opponent's Starting Position**: [[Positions/Inverted Guard]] (Bottom)
+
+**Other side**: [[Transitions/Rolling Kneebar/Attacker|Rolling Kneebar as the attacker]] · **Both sides**: [[Transitions/Rolling Kneebar|Rolling Kneebar]]
 
 </section>
 

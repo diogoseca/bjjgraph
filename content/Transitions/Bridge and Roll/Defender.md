@@ -171,7 +171,8 @@ description: "How to defend and counter the Bridge and Roll escape from mount in
       "thumbnailUrl": "https://i.ytimg.com/vi/0dzzXGjWKWI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0dzzXGjWKWI?start=38",
       "url": "https://www.youtube.com/watch?v=0dzzXGjWKWI",
-      "duration": "PT337S"
+      "duration": "PT337S",
+      "uploadDate": "2022-08-19T07:48:31-07:00"
     }
   ]
 }
@@ -186,6 +187,8 @@ description: "How to defend and counter the Bridge and Roll escape from mount in
 Defending the Bridge and Roll from the top mount position requires understanding the precise mechanics your opponent needs to execute the escape and systematically denying those conditions. As the mounted player (defender against the escape), your primary tools are base management, posting discipline, and weight distribution adjustments that prevent your opponent from completing the trapping and bridging sequence. The bridge and roll is the most common mount escape at every belt level, so developing reliable counters is essential for maintaining one of BJJ's most dominant positions. Effective defense begins before the escape attempt—by maintaining proper mount structure with appropriate knee width, hip pressure, and hand positioning, you make the initial trapping sequence significantly more difficult. When the escape attempt begins, your ability to recognize the early cues and respond with the correct counter determines whether you maintain mount, advance to a more dominant variation, or get reversed. Advanced defenders learn to bait the bridge and roll attempt, using the opponent's committed escape effort as an opportunity to advance position or attack submissions that open during the reversal attempt.
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Bottom)
+
+**Other side**: [[Transitions/Bridge and Roll/Attacker|Bridge and Roll as the attacker]] · **Both sides**: [[Transitions/Bridge and Roll|Bridge and Roll]]
 
 </section>
 

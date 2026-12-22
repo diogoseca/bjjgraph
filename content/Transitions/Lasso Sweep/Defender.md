@@ -152,6 +152,8 @@ Defending the Lasso Sweep demands early recognition and immediate base adjustmen
 
 **Opponent's Starting Position**: [[Positions/Lasso Guard]] (Bottom)
 
+**Other side**: [[Transitions/Lasso Sweep/Attacker|Lasso Sweep as the attacker]] · **Both sides**: [[Transitions/Lasso Sweep|Lasso Sweep]]
+
 </section>
 
 

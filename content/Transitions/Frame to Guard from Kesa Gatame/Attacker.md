@@ -191,7 +191,8 @@ description: "Master the frame to guard escape from Kesa Gatame bottom. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/ycqDAjT7Kr8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ycqDAjT7Kr8",
       "url": "https://www.youtube.com/watch?v=ycqDAjT7Kr8",
-      "duration": "PT217S"
+      "duration": "PT217S",
+      "uploadDate": "2017-05-02T21:53:15-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the frame to guard escape from Kesa Gatame bottom. Step-by-
 As the bottom player in Kesa Gatame, your primary objective with the frame to guard escape is to create structural barriers using your forearms against the opponent's neck and shoulder, generate enough space through hip escape mechanics, and insert your knee shield to recover a guard position. This escape prioritizes methodical space creation over explosive movement, making it sustainable even against larger opponents who apply heavy chest pressure. The technique requires understanding skeletal frame alignment where bone structure resists force rather than muscles, timing your hip escape with the opponent's weight shifts or submission attempts, and committing decisively to the guard recovery once space exists rather than retreating to a flat defensive position.
 
 **From Position**: [[Positions/Side Control/Kesa Gatame]] (Bottom)
+
+**Other side**: [[Transitions/Frame to Guard from Kesa Gatame/Defender|Frame to Guard from Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Frame to Guard from Kesa Gatame|Frame to Guard from Kesa Gatame]]
 
 </section>
 

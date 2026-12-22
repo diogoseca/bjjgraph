@@ -173,7 +173,8 @@ description: "How to defend against Deep Half Entry in BJJ. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/K0XMj9BNJ8U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/K0XMj9BNJ8U",
       "url": "https://www.youtube.com/watch?v=K0XMj9BNJ8U",
-      "duration": "PT133S"
+      "duration": "PT133S",
+      "uploadDate": "2022-10-20T21:38:37-07:00"
     }
   ]
 }
@@ -188,6 +189,8 @@ description: "How to defend against Deep Half Entry in BJJ. Recognition cues, de
 Defending the Deep Half Entry requires the top player to recognize the attempt early and shut it down before the bottom player completes the rotation underneath. As the defender in half guard top, your primary objective is to prevent the bottom player from securing the deep underhook on your near leg and rotating their head below your hip line. Once both of those controls are established, defending becomes significantly harder and you are fighting from a disadvantaged position. Early recognition through tactile and visual cues is essential because the entry happens in a narrow time window. The defender must maintain forward pressure and crossface control to deny the space needed for the entry, while being prepared to sprawl, limp leg, or apply shoulder pressure to shut down any rotation attempt. Understanding the entry mechanics from the attacker's perspective is critical for effective defense, as each defensive action targets a specific phase of the entry sequence.
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Deep Half Entry/Attacker|Deep Half Entry as the attacker]] · **Both sides**: [[Transitions/Deep Half Entry|Deep Half Entry]]
 
 </section>
 

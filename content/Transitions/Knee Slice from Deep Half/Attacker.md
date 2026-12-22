@@ -191,7 +191,8 @@ description: "Complete attacker guide for the knee slice pass from deep half gua
       "thumbnailUrl": "https://i.ytimg.com/vi/yr0gVhjfu58/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yr0gVhjfu58",
       "url": "https://www.youtube.com/watch?v=yr0gVhjfu58",
-      "duration": "PT206S"
+      "duration": "PT206S",
+      "uploadDate": "2024-08-06T23:09:42-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete attacker guide for the knee slice pass from deep half gua
 As the top player in deep half guard, the knee slice pass is your most direct route to side control when you have established sufficient upper body control to begin leg extraction. The technique demands that you first neutralize the bottom player's sweep leverage through crossface pressure and weight distribution, then commit to driving your knee across their body with decisive forward momentum. The critical challenge is managing the brief instability created when your knee lifts to slice, as this is precisely when your opponent will attempt their highest-percentage sweeps. Success requires blending pressure, timing, and commitment into a single coordinated action that overwhelms the guard player's defensive structure.
 
 **From Position**: [[Positions/Half Guard/Deep Half Guard]] (Top)
+
+**Other side**: [[Transitions/Knee Slice from Deep Half/Defender|Knee Slice from Deep Half as the defender]] · **Both sides**: [[Transitions/Knee Slice from Deep Half|Knee Slice from Deep Half]]
 
 </section>
 

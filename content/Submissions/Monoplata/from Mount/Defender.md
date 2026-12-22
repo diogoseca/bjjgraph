@@ -159,7 +159,8 @@ description: "How to defend against Monoplata from Mount in BJJ. Recognition, es
       "thumbnailUrl": "https://i.ytimg.com/vi/U2KNBtO1NxU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/U2KNBtO1NxU",
       "url": "https://www.youtube.com/watch?v=U2KNBtO1NxU",
-      "duration": "PT122S"
+      "duration": "PT122S",
+      "uploadDate": "2020-03-27T15:03:00-07:00"
     }
   ]
 }
@@ -179,6 +180,8 @@ Successful defense requires understanding that the monoplata becomes exponential
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
 
+
+**Other side**: [[Submissions/Monoplata/from Mount/Attacker|Monoplata from Mount as the attacker]] · **Both sides**: [[Submissions/Monoplata/from Mount|Monoplata from Mount]]
 
 </section>
 

@@ -173,7 +173,8 @@ description: "Defend the Kimura from Modified Mount effectively. Recognize grip 
       "thumbnailUrl": "https://i.ytimg.com/vi/ebksWcvRTFA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ebksWcvRTFA",
       "url": "https://www.youtube.com/watch?v=ebksWcvRTFA",
-      "duration": "PT63S"
+      "duration": "PT63S",
+      "uploadDate": "2013-07-25T20:53:51-07:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "Defend the Kimura from Modified Mount effectively. Recognize grip 
       "thumbnailUrl": "https://i.ytimg.com/vi/qQZI-_SRLM4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qQZI-_SRLM4",
       "url": "https://www.youtube.com/watch?v=qQZI-_SRLM4",
-      "duration": "PT219S"
+      "duration": "PT219S",
+      "uploadDate": "2022-01-18T05:48:14-08:00"
     }
   ]
 }
@@ -199,6 +201,8 @@ Defending the Kimura from Modified Mount requires understanding that the opponen
 
 **Opponent's Starting Position**: [[Positions/Mount/Modified Mount]] (Top)
 
+
+**Other side**: [[Submissions/Kimura/from Modified Mount/Attacker|Kimura from Modified Mount as the attacker]] · **Both sides**: [[Submissions/Kimura/from Modified Mount|Kimura from Modified Mount]]
 
 </section>
 

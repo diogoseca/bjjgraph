@@ -1320,6 +1320,20 @@ test("FolderPage mints one index per folder, and keeps the authored slug on a pa
   // …and a folder with no authored page keeps the synthetic i18n title.
   assert.ok(c.includes("Folder: C"), "the pure folder page lost its synthetic 'Folder: C' title")
 
+  // A folder with no page of its own is a bare listing with an empty article (7 submission families in
+  // production): it answers readers and tells search engines not to index it (v1.410.9). A folder copy of an
+  // authored page must NOT say so: its canonical points at the page itself, and a noindex there would be read
+  // as the page's own.
+  const robots = (html) => html.match(/<meta name="robots"[^>]*>/g) ?? []
+  const nested = fs.readFileSync(path.join(output, "D", "E", "index.html"), "utf8")
+  for (const [name, html] of [["C", c], ["D/E", nested]])
+    assert.deepEqual(
+      robots(html),
+      ['<meta name="robots" content="noindex, follow"/>'],
+      `${name}/index.html is a listing with no page of its own and does not say noindex exactly once`,
+    )
+  assert.deepEqual(robots(a), [], "A/index.html, a copy of an authored page, tells search engines not to index it")
+
   const returned = value.returned ?? []
   assert.equal(returned.length, emitted.length, "FolderPage's return value and its output disagree")
   console.log(

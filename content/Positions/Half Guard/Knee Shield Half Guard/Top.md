@@ -170,7 +170,8 @@ description: "Master Knee Shield Half Guard Top in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/Y815hmtzGZA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Y815hmtzGZA",
       "url": "https://www.youtube.com/watch?v=Y815hmtzGZA",
-      "duration": "PT30S"
+      "duration": "PT30S",
+      "uploadDate": "2021-09-18T04:01:14-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Knee Shield Half Guard Top in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/yj_6xcl2emA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yj_6xcl2emA",
       "url": "https://www.youtube.com/watch?v=yj_6xcl2emA",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2022-08-22T14:49:13-07:00"
     },
     {
       "@type": "VideoObject",
@@ -190,7 +192,8 @@ description: "Master Knee Shield Half Guard Top in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/_XjuF0no1Uw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_XjuF0no1Uw",
       "url": "https://www.youtube.com/watch?v=_XjuF0no1Uw",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2023-01-20T05:52:52-08:00"
     }
   ]
 }
@@ -205,6 +208,8 @@ description: "Master Knee Shield Half Guard Top in BJJ. Complete guide covering 
 Knee Shield Half Guard Top is a challenging passing position where the top practitioner faces an opponent using their knee as a defensive frame in half guard. The bottom player's shin creates a barrier across the passer's torso, preventing chest-to-chest connection and making traditional pressure passing difficult. This position requires patience, strategic pressure application, and systematic dismantling of the knee shield frame. The top player must control the upper body while working to collapse, redirect, or bypass the knee shield to advance position. Success in this position depends on understanding proper weight distribution, grip fighting, and recognizing when to switch between different passing approaches. The knee shield is one of the most effective defensive frames in modern BJJ, making this a critical position to master for any serious competitor.
 
 From top position, the primary goal is to neutralize the knee shield's effectiveness by controlling distance, establishing superior grips, and applying strategic pressure that forces the bottom player into defensive compromises. The passer must balance between maintaining forward pressure to prevent re-guards while avoiding overcommitment that leads to sweeps. Understanding the biomechanical weaknesses of the knee shield structure—particularly how it becomes vulnerable when extended too far or compressed too much—is essential for consistent passing success.
+
+**Other side**: [[Positions/Half Guard/Knee Shield Half Guard/Bottom|Knee Shield Half Guard from the bottom]] · **Both sides**: [[Positions/Half Guard/Knee Shield Half Guard|Knee Shield Half Guard]]
 
 </section>
 

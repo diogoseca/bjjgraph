@@ -191,7 +191,8 @@ description: "Learn to attack with the Williams Shoulder Lock from Williams Guar
       "thumbnailUrl": "https://i.ytimg.com/vi/nDDWcu1JALo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nDDWcu1JALo",
       "url": "https://www.youtube.com/watch?v=nDDWcu1JALo",
-      "duration": "PT49S"
+      "duration": "PT49S",
+      "uploadDate": "2017-06-03T15:49:11-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ The Williams Shoulder Lock from Williams Guard attacks the glenohumeral joint th
 
 **From Position**: [[Positions/Williams Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Williams Shoulder Lock/from Williams Guard/Defender|Williams Shoulder Lock from Williams Guard as the defender]] · **Both sides**: [[Submissions/Williams Shoulder Lock/from Williams Guard|Williams Shoulder Lock from Williams Guard]]
 
 </section>
 

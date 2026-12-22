@@ -157,7 +157,8 @@ description: "How to prevent and counter the Transition to Z-Guard from top posi
       "thumbnailUrl": "https://i.ytimg.com/vi/BNb_ZIq6JhE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BNb_ZIq6JhE",
       "url": "https://www.youtube.com/watch?v=BNb_ZIq6JhE",
-      "duration": "PT139S"
+      "duration": "PT139S",
+      "uploadDate": "2023-04-28T21:32:20-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "How to prevent and counter the Transition to Z-Guard from top posi
 As the defender (top player in Knee Shield Half Guard), your goal is to prevent the bottom player from upgrading their standard knee shield to the more dangerous Z-Guard position. The Z-Guard elevation gives the bottom player superior framing, better sweep angles, and direct access to back takes, so stopping this transition is a critical priority for maintaining your passing advantage. Defense centers on recognizing the early indicators of the elevation attempt and applying precisely timed pressure or grip control to stuff the knee before it reaches the shoulder. Understanding the bottom player's mechanical requirements for the transition allows you to systematically deny the conditions they need to succeed.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Knee Shield Half Guard to Z-Guard/Attacker|Knee Shield Half Guard to Z-Guard as the attacker]] · **Both sides**: [[Transitions/Knee Shield Half Guard to Z-Guard|Knee Shield Half Guard to Z-Guard]]
 
 </section>
 

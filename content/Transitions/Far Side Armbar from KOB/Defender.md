@@ -165,7 +165,8 @@ description: "Master defending the far side armbar from knee on belly. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/QmsUagYxkvY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QmsUagYxkvY",
       "url": "https://www.youtube.com/watch?v=QmsUagYxkvY",
-      "duration": "PT23S"
+      "duration": "PT23S",
+      "uploadDate": "2019-04-23T07:02:43-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Master defending the far side armbar from knee on belly. Recogniti
 Defending the far side armbar from knee on belly requires recognizing the threat before it develops, as the transition from pressure position to submission control happens rapidly once the attacker commits. The bottom player must identify the moment the top player reaches across for their far arm and respond immediately — either by tucking the elbow tight, gripping defensively, or using the transition as an opportunity to escape the knee on belly entirely. Understanding that the attacker must release established grips and shift their weight during this technique reveals the defensive windows available. The key defensive principle is denying arm isolation: without control of your far wrist, the top player cannot complete the armbar transition and must either return to knee on belly or risk losing the dominant position altogether. Early recognition and immediate response are far more effective than late-stage defense once armbar control has been established.
 
 **Opponent's Starting Position**: [[Positions/Knee on Belly]] (Top)
+
+**Other side**: [[Transitions/Far Side Armbar from KOB/Attacker|Far Side Armbar from KOB as the attacker]] · **Both sides**: [[Transitions/Far Side Armbar from KOB|Far Side Armbar from KOB]]
 
 </section>
 

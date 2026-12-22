@@ -191,7 +191,8 @@ description: "Execute the Guard Pass from Leg Entanglement as the top player. St
       "thumbnailUrl": "https://i.ytimg.com/vi/UpNhZl5nkcM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UpNhZl5nkcM",
       "url": "https://www.youtube.com/watch?v=UpNhZl5nkcM",
-      "duration": "PT186S"
+      "duration": "PT186S",
+      "uploadDate": "2021-08-16T18:44:46-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Execute the Guard Pass from Leg Entanglement as the top player. St
 As the attacker executing the Guard Pass from Leg Entanglement, your objective is to systematically disengage from your opponent's leg control structures and advance to side control. This requires reading which entanglement configuration you are caught in, identifying which hooks and grips must be stripped first to minimize submission exposure, and executing the extraction in a sequence that maintains your base against sweeps throughout the pass. The attacker must balance urgency—since remaining in the entanglement allows the bottom player to improve their position toward saddle or inside ashi—with technical precision, since rushed extraction attempts create the openings that lead to sweeps, deeper entanglement, or submission finishes on your exposed heel. Success depends on establishing an upper body anchor before addressing the lower body, stripping hooks in the correct danger-priority order, and accelerating through the final pass phase once legs are cleared.
 
 **From Position**: [[Positions/Leg Entanglement]] (Top)
+
+**Other side**: [[Transitions/Guard Pass from Leg Entanglement/Defender|Guard Pass from Leg Entanglement as the defender]] · **Both sides**: [[Transitions/Guard Pass from Leg Entanglement|Guard Pass from Leg Entanglement]]
 
 </section>
 

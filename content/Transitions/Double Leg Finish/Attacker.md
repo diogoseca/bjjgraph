@@ -191,7 +191,8 @@ description: "How to execute Double Leg Finish in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/yqyCo-skPvA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yqyCo-skPvA",
       "url": "https://www.youtube.com/watch?v=yqyCo-skPvA",
-      "duration": "PT28S"
+      "duration": "PT28S",
+      "uploadDate": "2019-03-18T20:26:26-07:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ The effectiveness of the double leg finish lies in its directness and mechanical
 Mastery of the double leg finish is essential for any grappler's takedown game, as the entry without a solid finish leaves the practitioner vulnerable to guillotine chokes, sprawls, and scrambles. The finish must be practiced with emphasis on maintaining connection throughout the motion, controlling the opponent's landing, and immediately transitioning to dominant position without allowing guard establishment or re-guarding opportunities.
 
 **From Position**: [[Positions/Clinch]] (Top)
+
+**Other side**: [[Transitions/Double Leg Finish/Defender|Double Leg Finish as the defender]] · **Both sides**: [[Transitions/Double Leg Finish|Double Leg Finish]]
 
 </section>
 

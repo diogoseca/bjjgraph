@@ -144,6 +144,8 @@ As the defender maintaining the body lock, your objective is to prevent the oppo
 
 **Opponent's Starting Position**: [[Positions/Body Lock]] (Bottom)
 
+**Other side**: [[Transitions/Pummeling Escape from Body Lock/Attacker|Pummeling Escape from Body Lock as the attacker]] · **Both sides**: [[Transitions/Pummeling Escape from Body Lock|Pummeling Escape from Body Lock]]
+
 </section>
 
 

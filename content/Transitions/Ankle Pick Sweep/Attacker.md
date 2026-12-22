@@ -191,7 +191,8 @@ description: "How to execute Ankle Pick Sweep in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/pF7jaKzHra0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pF7jaKzHra0",
       "url": "https://www.youtube.com/watch?v=pF7jaKzHra0",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2022-07-03T15:39:15-07:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ The technique is particularly effective against opponents who maintain an uprigh
 This sweep serves as a cornerstone technique in modern no-gi grappling and has been refined by competitive grapplers who utilize seated guard as a primary defensive and offensive position. The Ankle Pick Sweep can be executed with minimal energy expenditure when timed correctly, making it an excellent option for practitioners of all sizes and strength levels. Its effectiveness lies in the mechanical advantage created rather than relying on superior strength or athleticism.
 
 **From Position**: [[Positions/Seated Guard]] (Bottom)
+
+**Other side**: [[Transitions/Ankle Pick Sweep/Defender|Ankle Pick Sweep as the defender]] · **Both sides**: [[Transitions/Ankle Pick Sweep|Ankle Pick Sweep]]
 
 </section>
 

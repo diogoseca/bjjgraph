@@ -165,7 +165,8 @@ description: "How to defend against Reverse X-Guard Sweep in BJJ. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/hGAJrQP3QDs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hGAJrQP3QDs",
       "url": "https://www.youtube.com/watch?v=hGAJrQP3QDs",
-      "duration": "PT95S"
+      "duration": "PT95S",
+      "uploadDate": "2020-04-13T09:32:59-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ Effective defense operates on a timeline: early prevention is far more energy-ef
 The defender must recognize that static defense against Reverse X-Guard is a losing strategy. The bottom player's hook structure allows them to constantly adjust angles and create off-balancing pressure with minimal energy expenditure, while the top player burns energy resisting. Successful defense therefore emphasizes active disengagement or pressure-based neutralization rather than simply holding position. Dropping weight to smash, backstepping to clear hooks, or driving forward to flatten the guard player's hips are all proactive defensive strategies that force the bottom player to abandon their sweep setup and react to your initiative instead.
 
 **Opponent's Starting Position**: [[Positions/X-Guard/Reverse X-Guard]] (Bottom)
+
+**Other side**: [[Transitions/Reverse X-Guard Sweep/Attacker|Reverse X-Guard Sweep as the attacker]] · **Both sides**: [[Transitions/Reverse X-Guard Sweep|Reverse X-Guard Sweep]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "Step-by-step guide to executing the calf slicer from twister side 
       "thumbnailUrl": "https://i.ytimg.com/vi/9awAompYTpM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9awAompYTpM",
       "url": "https://www.youtube.com/watch?v=9awAompYTpM",
-      "duration": "PT109S"
+      "duration": "PT109S",
+      "uploadDate": "2017-05-11T23:30:12-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Executing the calf slicer from twister side control leverages the position's inh
 
 **From Position**: [[Positions/Twister Control/Twister Side Control]] (Top)
 
+
+**Other side**: [[Submissions/Calf Slicer/from Twister Side Control/Defender|Calf Slicer from Twister Side Control as the defender]] · **Both sides**: [[Submissions/Calf Slicer/from Twister Side Control|Calf Slicer from Twister Side Control]]
 
 </section>
 

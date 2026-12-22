@@ -191,7 +191,8 @@ description: "How to execute Straight Footlock in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/jb-N_bthNeo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jb-N_bthNeo",
       "url": "https://www.youtube.com/watch?v=jb-N_bthNeo",
-      "duration": "PT49S"
+      "duration": "PT49S",
+      "uploadDate": "2019-07-08T16:43:08-07:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ Strategically, committing to the Straight Footlock finish carries inherent risk.
 The technique is legal at all belt levels under IBJJF rules and represents the foundational leg lock finish that every practitioner must master. Its relatively lower injury risk compared to heel hooks makes it the appropriate introduction to finishing mechanics in leg entanglement systems, though the Achilles tendon remains vulnerable to serious damage from explosive or improperly applied pressure. Advanced practitioners chain the finishing threat with positional transitions, using the defender's reactions to the extension attempt as information that dictates the next attack in the sequence.
 
 **From Position**: [[Positions/Straight Ankle Lock Control]] (Bottom)
+
+**Other side**: [[Transitions/Straight Footlock/Defender|Straight Footlock as the defender]] · **Both sides**: [[Transitions/Straight Footlock|Straight Footlock]]
 
 </section>
 

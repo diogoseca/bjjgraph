@@ -191,7 +191,8 @@ description: "Master executing the level change takedown. Step-by-step guide cov
       "thumbnailUrl": "https://i.ytimg.com/vi/--QDcfjIEAc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/--QDcfjIEAc?start=50",
       "url": "https://www.youtube.com/watch?v=--QDcfjIEAc",
-      "duration": "PT416S"
+      "duration": "PT416S",
+      "uploadDate": "2019-04-19T06:14:17-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master executing the level change takedown. Step-by-step guide cov
 Executing the level change takedown requires coordinating multiple technical elements into one explosive sequence. The attacker must disguise their intentions through grip fighting and movement, then drop their hips below the opponent's center of gravity using proper knee bend mechanics. The penetration step drives forward to close distance, and the finish depends on whether you secure a single leg, double leg, or transition to alternative attacks based on defensive reactions. Success demands understanding that the level change itself is the entry, and the actual takedown finish is a separate technical phase that varies based on your opponent's defensive response. At the highest levels, the level change becomes a platform for chain wrestling where each defensive reaction opens a new offensive path.
 
 **From Position**: [[Positions/Standing Position]] (Bottom)
+
+**Other side**: [[Transitions/Level Change Takedown/Defender|Level Change Takedown as the defender]] · **Both sides**: [[Transitions/Level Change Takedown|Level Change Takedown]]
 
 </section>
 

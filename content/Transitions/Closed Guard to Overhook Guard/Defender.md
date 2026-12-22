@@ -165,7 +165,8 @@ description: "How to defend against overhook guard establishment from closed gua
       "thumbnailUrl": "https://i.ytimg.com/vi/58LkTy6v3KQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/58LkTy6v3KQ",
       "url": "https://www.youtube.com/watch?v=58LkTy6v3KQ",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2020-10-23T16:27:04-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against overhook guard establishment from closed gua
 As the defender (top player in closed guard), you must prevent the bottom player from establishing overhook control on your arm, which would convert their neutral guard into a dangerous offensive platform. Your primary defense is maintaining disciplined arm positioning with elbows tight, strong upright posture that keeps your arms out of overhook range, and immediate grip-stripping responses when an overhook attempt begins. Recognizing the setup early is critical because a shallow overhook is easily stripped, while a deep, consolidated overhook with secondary control and angle established becomes extremely difficult to escape without conceding a sweep or submission.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Closed Guard to Overhook Guard/Attacker|Closed Guard to Overhook Guard as the attacker]] · **Both sides**: [[Transitions/Closed Guard to Overhook Guard|Closed Guard to Overhook Guard]]
 
 </section>
 

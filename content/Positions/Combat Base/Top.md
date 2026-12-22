@@ -170,7 +170,8 @@ description: "Master Combat Base in BJJ. Essential guard passing platform with 7
       "thumbnailUrl": "https://i.ytimg.com/vi/vp3roMWi0dc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vp3roMWi0dc",
       "url": "https://www.youtube.com/watch?v=vp3roMWi0dc",
-      "duration": "PT120S"
+      "duration": "PT120S",
+      "uploadDate": "2020-03-30T18:20:46-07:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ Combat Base is a fundamental neutral position in Brazilian Jiu-Jitsu where the p
 Combat Base represents the critical transition point between simply being inside the opponent's guard and actively working to pass. The position balances offensive pressure with defensive stability, allowing the top practitioner to control distance, break grips, and create passing angles while remaining resistant to the bottom player's attacks. The asymmetrical stance—with one knee down and one foot planted—provides mobility for circling, stepping, and pressure application while maintaining a low center of gravity that prevents being swept or elevated.
 
 Mastery of Combat Base is essential for all guard passing systems, as it forms the foundation from which techniques like the Toreando Pass, Knee Slice Pass, and Long Step Pass are initiated. The position emphasizes proper weight distribution through the posted knee and planted foot, active hand positioning to control the opponent's hips and legs, and dynamic posture that can shift between offensive pressure and defensive structure. Understanding Combat Base mechanics is crucial for developing a well-rounded top game and effective guard passing strategy.
+
+**Other side**: [[Positions/Combat Base/Bottom|Combat Base from the bottom]] · **Both sides**: [[Positions/Combat Base|Combat Base]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "Execute the gogoplata to armbar chain attack from bottom position.
       "thumbnailUrl": "https://i.ytimg.com/vi/LCmJe22yPMM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LCmJe22yPMM",
       "url": "https://www.youtube.com/watch?v=LCmJe22yPMM",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2026-02-07T07:19:38-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Execute the gogoplata to armbar chain attack from bottom position.
 The gogoplata to armbar transition exploits a fundamental defensive dilemma. When opponents defend the gogoplata by extending their arms or posturing up, they expose the very limbs that the bottom player can attack with an armbar. The attacker must develop sensitivity to recognize these defensive patterns and execute a precise hip pivot that transitions from shin-across-throat compression to perpendicular arm isolation. Success depends on securing wrist control before abandoning the gogoplata configuration, ensuring continuity of offensive pressure throughout the transition. The transition rewards patience and pattern recognition over explosive athleticism, as the correct timing window is created by the opponent's own defensive reactions rather than forced by the attacker.
 
 **From Position**: [[Positions/Gogoplata Control]] (Top)
+
+**Other side**: [[Transitions/Gogoplata to Armbar/Defender|Gogoplata to Armbar as the defender]] · **Both sides**: [[Transitions/Gogoplata to Armbar|Gogoplata to Armbar]]
 
 </section>
 

@@ -197,7 +197,8 @@ description: "Complete attacker guide for the Inside Sankaku Heel Hook. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/CE-249MNn5A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CE-249MNn5A",
       "url": "https://www.youtube.com/watch?v=CE-249MNn5A",
-      "duration": "PT279S"
+      "duration": "PT279S",
+      "uploadDate": "2023-04-03T06:26:17-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Complete attacker guide for the Inside Sankaku Heel Hook. Step-by-
 From the attacker's perspective, the Inside Sankaku Heel Hook is the highest-percentage finishing sequence in the modern leg lock game. The attacker has already secured the dominant Inside Sankaku entanglement and now transitions from positional control to submission completion. Success depends on methodical progression through grip establishment, heel exposure, and controlled force application rather than explosive cranking. The attacker must manage the tension between patience—waiting for optimal grip positioning—and urgency—finishing before the defender can counter-entangle or extract their leg. Elite finishers treat the heel hook as a systematic process where each defensive barrier is stripped in sequence, not a single explosive movement.
 
 **From Position**: [[Positions/Inside Sankaku]] (Top)
+
+**Other side**: [[Transitions/Inside Sankaku Heel Hook/Defender|Inside Sankaku Heel Hook as the defender]] · **Both sides**: [[Transitions/Inside Sankaku Heel Hook|Inside Sankaku Heel Hook]]
 
 </section>
 

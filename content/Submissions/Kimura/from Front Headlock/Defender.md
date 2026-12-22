@@ -165,7 +165,8 @@ description: "Defend against the Kimura from front headlock in BJJ. Recognize gr
       "thumbnailUrl": "https://i.ytimg.com/vi/Ug7kFflftL4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ug7kFflftL4?start=28",
       "url": "https://www.youtube.com/watch?v=Ug7kFflftL4",
-      "duration": "PT144S"
+      "duration": "PT144S",
+      "uploadDate": "2024-07-25T16:00:27-07:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending the Kimura from front headlock requires recognizing the moment your op
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
 
+
+**Other side**: [[Submissions/Kimura/from Front Headlock/Attacker|Kimura from Front Headlock as the attacker]] · **Both sides**: [[Submissions/Kimura/from Front Headlock|Kimura from Front Headlock]]
 
 </section>
 

@@ -151,7 +151,8 @@ description: "The top half guard player denying the arm and preventing the figur
       "thumbnailUrl": "https://i.ytimg.com/vi/K-jNAtORHf8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/K-jNAtORHf8?start=617",
       "url": "https://www.youtube.com/watch?v=K-jNAtORHf8",
-      "duration": "PT778S"
+      "duration": "PT778S",
+      "uploadDate": "2022-06-30T22:00:14-07:00"
     }
   ]
 }
@@ -166,6 +167,8 @@ description: "The top half guard player denying the arm and preventing the figur
 As the top player your defence is decided before the grip closes, not after. Once the figure four is locked and consolidated you are in their control system and every option costs you something. The whole defensive game is therefore about arm discipline: base without posting your hand where it can be threaded, crossface without extending, and pass without feeding the underhook arm. If the thread starts, your window is the moment before the two hands meet — that is when the arm still comes out cleanly. After that, your best line is usually to accept the grip and pass the entangled leg rather than fight the shoulder.
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Half Guard to Kimura Trap/Attacker|Half Guard to Kimura Trap as the attacker]] · **Both sides**: [[Transitions/Half Guard to Kimura Trap|Half Guard to Kimura Trap]]
 
 </section>
 

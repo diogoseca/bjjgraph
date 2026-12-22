@@ -186,6 +186,8 @@ From the attacker perspective, executing the Shake Off requires generating explo
 
 **From Position**: [[Positions/Rodeo Ride]] (Bottom)
 
+**Other side**: [[Transitions/Shake Off Rodeo Ride/Defender|Shake Off Rodeo Ride as the defender]] · **Both sides**: [[Transitions/Shake Off Rodeo Ride|Shake Off Rodeo Ride]]
+
 </section>
 
 

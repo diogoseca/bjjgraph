@@ -158,6 +158,8 @@ The defender must prioritize preventing the lock from completing while maintaini
 
 **Opponent's Starting Position**: [[Positions/Gift Wrap]] (Top)
 
+**Other side**: [[Transitions/Body Triangle Lock/Attacker|Body Triangle Lock as the attacker]] · **Both sides**: [[Transitions/Body Triangle Lock|Body Triangle Lock]]
+
 </section>
 
 

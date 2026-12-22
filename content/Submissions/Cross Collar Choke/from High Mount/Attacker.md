@@ -191,7 +191,8 @@ description: "Master attacking the Cross Collar Choke from High Mount. Step-by-s
       "thumbnailUrl": "https://i.ytimg.com/vi/pXcCvjwjPHw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pXcCvjwjPHw",
       "url": "https://www.youtube.com/watch?v=pXcCvjwjPHw",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2016-03-06T09:35:34-08:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Attacking the Cross Collar Choke from High Mount demands patience in grip establ
 
 **From Position**: [[Positions/Mount/High Mount]] (Top)
 
+
+**Other side**: [[Submissions/Cross Collar Choke/from High Mount/Defender|Cross Collar Choke from High Mount as the defender]] · **Both sides**: [[Submissions/Cross Collar Choke/from High Mount|Cross Collar Choke from High Mount]]
 
 </section>
 

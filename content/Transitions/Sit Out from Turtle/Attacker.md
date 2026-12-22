@@ -197,7 +197,8 @@ description: "Learn to execute the sit out from turtle position in BJJ. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/d312j3n9fIw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/d312j3n9fIw",
       "url": "https://www.youtube.com/watch?v=d312j3n9fIw",
-      "duration": "PT29S"
+      "duration": "PT29S",
+      "uploadDate": "2020-12-26T05:36:09-08:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Learn to execute the sit out from turtle position in BJJ. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/7biwctrcRck/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7biwctrcRck",
       "url": "https://www.youtube.com/watch?v=7biwctrcRck",
-      "duration": "PT48S"
+      "duration": "PT48S",
+      "uploadDate": "2020-03-21T18:31:54-07:00"
     },
     {
       "@type": "VideoObject",
@@ -217,7 +219,8 @@ description: "Learn to execute the sit out from turtle position in BJJ. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/_OPv4LuzgW0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_OPv4LuzgW0",
       "url": "https://www.youtube.com/watch?v=_OPv4LuzgW0",
-      "duration": "PT94S"
+      "duration": "PT94S",
+      "uploadDate": "2023-01-26T22:28:37-08:00"
     }
   ]
 }
@@ -232,6 +235,8 @@ description: "Learn to execute the sit out from turtle position in BJJ. Step-by-
 Executing the sit out from turtle requires explosive hip rotation through a stable posting hand pivot point. As the turtle bottom player, you must read your opponent's weight distribution to identify the optimal timing window, then commit fully to threading your far leg underneath your body and completing the 180-degree rotation to face the opponent. The sit out is most effective when your opponent's weight is committed forward on your shoulders, creating space at the hips for the rotation. Unlike rolling escapes that rely on momentum, the sit out uses a controlled posting-and-rotation mechanic that allows you to end up in a guard position facing your opponent. The technique demands full commitment once initiated, as half-hearted attempts leave your hips exposed in the worst possible orientation. Successful execution combines precise hand posting, explosive leg threading, complete hip rotation, and immediate guard establishment into one continuous movement chain.
 
 **From Position**: [[Positions/Turtle]] (Bottom)
+
+**Other side**: [[Transitions/Sit Out from Turtle/Defender|Sit Out from Turtle as the defender]] · **Both sides**: [[Transitions/Sit Out from Turtle|Sit Out from Turtle]]
 
 </section>
 

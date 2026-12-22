@@ -165,7 +165,8 @@ description: "How to defend the Knee Through pass in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/RvIIpXaPyJM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RvIIpXaPyJM",
       "url": "https://www.youtube.com/watch?v=RvIIpXaPyJM",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2014-11-27T18:26:16-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend the Knee Through pass in BJJ. Recognition cues, defe
 Defending the Knee Through pass requires recognizing the attack early and disrupting the passer's control sequence before they align their pressure and begin driving the knee forward. The Knee Through is most dangerous when the top player has established dominant crossface pressure, denied your underhook, and aligned their hips behind their shoulders. Your defensive priority is to prevent this alignment from forming, and if it does form, to disrupt it before the knee begins its forward drive. The window for effective defense narrows dramatically once the knee is actively moving through your guard structure, so early recognition and immediate response are essential. Your primary defensive weapons are the underhook on the near side, the knee shield to create distance, hip escape movement to create angles, and deep half guard entry to completely change the positional dynamic. Each defensive option targets a different phase of the pass and becomes more or less available depending on how far the pass has progressed.
 
 **Opponent's Starting Position**: [[Positions/Shin-to-Shin Guard]] (Top)
+
+**Other side**: [[Transitions/Knee Through/Attacker|Knee Through as the attacker]] · **Both sides**: [[Transitions/Knee Through|Knee Through]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "Learn to execute the Mount to Knee on Belly transition. Master wei
       "thumbnailUrl": "https://i.ytimg.com/vi/McA9cPwx22g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/McA9cPwx22g?start=41",
       "url": "https://www.youtube.com/watch?v=McA9cPwx22g",
-      "duration": "PT122S"
+      "duration": "PT122S",
+      "uploadDate": "2017-06-05T08:52:30-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Learn to execute the Mount to Knee on Belly transition. Master wei
 Executing the Mount to Knee on Belly transition requires balancing the desire for positional advancement with the need to maintain continuous control during the weight shift. The attacker must read the bottom player's defensive commitments, identify the optimal moment to transition, and execute a smooth weight transfer that arrives at concentrated KOB pressure before any defensive recovery can begin. The transition is most effective when used as part of a positional cycling system rather than as an isolated positional change, flowing naturally from mount attacks into KOB threats and back. Mastering this movement adds a critical dimension to the top mount game by preventing opponents from settling into static defensive patterns.
 
 **From Position**: [[Positions/Mount]] (Top)
+
+**Other side**: [[Transitions/Mount to Knee on Belly/Defender|Mount to Knee on Belly as the defender]] · **Both sides**: [[Transitions/Mount to Knee on Belly|Mount to Knee on Belly]]
 
 </section>
 

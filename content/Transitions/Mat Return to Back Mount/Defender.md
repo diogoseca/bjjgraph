@@ -165,7 +165,8 @@ description: "How to defend against Mat Return to Back Mount in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/4E342893NJY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4E342893NJY",
       "url": "https://www.youtube.com/watch?v=4E342893NJY",
-      "duration": "PT138S"
+      "duration": "PT138S",
+      "uploadDate": "2024-01-07T12:29:42-08:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ Defending against the Mat Return to Back Mount requires you to recognize the att
 The most common defensive error is passivity. Practitioners who accept the standing back control and wait for the opponent to act almost always end up in grounded back mount with hooks established. Instead, you must be actively fighting grips, adjusting your base, and creating movement that makes the mat return timing difficult. Every second you remain standing with active defensive movement is a second your opponent cannot commit to the takedown cleanly. When the takedown does come, your preparation determines whether you land in a recoverable turtle position or flat on your back with hooks already in.
 
 **Opponent's Starting Position**: [[Positions/Back Control/Standing Back Control]] (Top)
+
+**Other side**: [[Transitions/Mat Return to Back Mount/Attacker|Mat Return to Back Mount as the attacker]] · **Both sides**: [[Transitions/Mat Return to Back Mount|Mat Return to Back Mount]]
 
 </section>
 

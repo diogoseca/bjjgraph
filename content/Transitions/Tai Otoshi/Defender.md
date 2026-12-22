@@ -165,7 +165,8 @@ description: "How to defend against Tai Otoshi in BJJ. Recognition cues, defensi
       "thumbnailUrl": "https://i.ytimg.com/vi/l4WmQJgbMY4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/l4WmQJgbMY4",
       "url": "https://www.youtube.com/watch?v=l4WmQJgbMY4",
-      "duration": "PT11S"
+      "duration": "PT11S",
+      "uploadDate": "2008-08-17T15:56:36-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against Tai Otoshi in BJJ. Recognition cues, defensi
 Defending Tai Otoshi requires understanding the throw's mechanical dependencies and recognizing early warning signs before the technique reaches its point of no return. The throw relies on three sequential elements - kuzushi (off-balancing), body rotation with blocking leg placement, and the final pull-through - and disrupting any one of these elements can neutralize the attack. The defender's primary objective is to deny the forward weight commitment that the thrower needs to make the blocking leg effective, either by maintaining a strong upright posture with hips back, breaking the grip configuration that enables the pull, or stepping around the blocking leg before rotation completes. Successful defense requires constant awareness of your own weight distribution and your opponent's grip intentions during standing exchanges. The best defenders do not simply react to the throw attempt but proactively manage distance, grip positioning, and stance to make Tai Otoshi entries difficult from the outset. When caught in a committed entry, immediate hip-level sprawling or circling toward the thrower's back can convert a dangerous situation into a neutral or advantageous position.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Tai Otoshi/Attacker|Tai Otoshi as the attacker]] · **Both sides**: [[Transitions/Tai Otoshi|Tai Otoshi]]
 
 </section>
 

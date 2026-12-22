@@ -191,7 +191,8 @@ description: "Learn to attack with the calf slicer from twister control. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/FhaUPcjiQpI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FhaUPcjiQpI",
       "url": "https://www.youtube.com/watch?v=FhaUPcjiQpI",
-      "duration": "PT401S"
+      "duration": "PT401S",
+      "uploadDate": "2020-04-02T10:42:08-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to attack with the calf slicer from twister control. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/PeTL7X19Imo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PeTL7X19Imo?start=32",
       "url": "https://www.youtube.com/watch?v=PeTL7X19Imo",
-      "duration": "PT143S"
+      "duration": "PT143S",
+      "uploadDate": "2020-04-05T06:39:31-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Learn to attack with the calf slicer from twister control. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/4gzXKLfRlYY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4gzXKLfRlYY",
       "url": "https://www.youtube.com/watch?v=4gzXKLfRlYY",
-      "duration": "PT82S"
+      "duration": "PT82S",
+      "uploadDate": "2019-01-28T11:20:20-08:00"
     }
   ]
 }
@@ -227,6 +230,8 @@ Attacking with the calf slicer from twister control leverages the position's inh
 
 **From Position**: [[Positions/Twister Control]] (Top)
 
+
+**Other side**: [[Submissions/Calf Slicer/from Twister Control/Defender|Calf Slicer from Twister Control as the defender]] · **Both sides**: [[Submissions/Calf Slicer/from Twister Control|Calf Slicer from Twister Control]]
 
 </section>
 

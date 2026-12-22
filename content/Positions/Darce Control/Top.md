@@ -170,7 +170,8 @@ description: "Master Darce Control Top in BJJ. Dominant front headlock variation
       "thumbnailUrl": "https://i.ytimg.com/vi/BMU1_wfjYTw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BMU1_wfjYTw",
       "url": "https://www.youtube.com/watch?v=BMU1_wfjYTw",
-      "duration": "PT100S"
+      "duration": "PT100S",
+      "uploadDate": "2021-01-10T12:01:26-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Darce Control Top in BJJ. Dominant front headlock variation
       "thumbnailUrl": "https://i.ytimg.com/vi/8Idnp8DpSHU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8Idnp8DpSHU",
       "url": "https://www.youtube.com/watch?v=8Idnp8DpSHU",
-      "duration": "PT150S"
+      "duration": "PT150S",
+      "uploadDate": "2017-03-22T08:14:59-07:00"
     }
   ]
 }
@@ -197,6 +199,8 @@ Darce Control Top represents one of the highest-percentage submission positions 
 The Darce Control Top position emerged from wrestling's front headlock series and was refined through no-gi grappling competition. It represents the perfect intersection of control and submission threat, where the grip itself creates constant pressure that degrades the opponent's defensive capabilities over time. The position is particularly effective because it forces opponents into a defensive shell while the top player maintains multiple finishing options and positional advances.
 
 From a strategic perspective, Darce Control Top exemplifies the modern submission-hunting approach where positions blur the line between control and finish. The grip configuration allows for immediate submission attempts while maintaining the option to transition to mount, back control, or other dominant positions if the choke is defended. This versatility makes it one of the most feared positions in contemporary BJJ competition.
+
+**Other side**: [[Positions/Darce Control/Bottom|Darce Control from the bottom]] · **Both sides**: [[Positions/Darce Control|Darce Control]]
 
 </section>
 
@@ -286,11 +290,11 @@ From a strategic perspective, Darce Control Top exemplifies the modern submissio
 
 **Else if opponent attempts to roll through or turn into the choke:**
 - Execute **[[Transitions/Turtle to Back Take/Attacker|Turtle to Back Take]]** → [[Positions/Back Control]] (Probability: 75%)
-- Execute **[[Submissions/Darce Choke/Attacker|Darce Choke]]** → [[game-over]] (Probability: 60%)
+- Execute **[[Submissions/Darce Choke|Darce Choke]]** → [[game-over]] (Probability: 60%)
 
 
 **Else if opponent's defensive posture breaks down and arm remains trapped:**
-- Execute **[[Submissions/Darce Choke/Attacker|Darce Choke]]** → [[game-over]] (Probability: 80%)
+- Execute **[[Submissions/Darce Choke|Darce Choke]]** → [[game-over]] (Probability: 80%)
 - Execute **[[Transitions/Anaconda from Turtle/Attacker|Anaconda from Turtle]]** → [[Positions/Anaconda Control]] (Probability: 55%)
 
 

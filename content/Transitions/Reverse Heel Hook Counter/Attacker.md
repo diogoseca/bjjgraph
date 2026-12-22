@@ -190,6 +190,8 @@ The psychological dimension of this counter is significant. Opponents who have b
 
 **From Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Bottom)
 
+**Other side**: [[Transitions/Reverse Heel Hook Counter/Defender|Reverse Heel Hook Counter as the defender]] · **Both sides**: [[Transitions/Reverse Heel Hook Counter|Reverse Heel Hook Counter]]
+
 </section>
 
 

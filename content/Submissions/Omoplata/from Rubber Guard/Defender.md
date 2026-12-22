@@ -157,7 +157,8 @@ description: "Defend the omoplata from Rubber Guard with early recognition, esca
       "thumbnailUrl": "https://i.ytimg.com/vi/ocIHY3jBYIQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ocIHY3jBYIQ",
       "url": "https://www.youtube.com/watch?v=ocIHY3jBYIQ",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-05-26T17:17:44-07:00"
     }
   ]
 }
@@ -173,6 +174,8 @@ Defending the omoplata from Rubber Guard requires early recognition and interven
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Omoplata/from Rubber Guard/Attacker|Omoplata from Rubber Guard as the attacker]] · **Both sides**: [[Submissions/Omoplata/from Rubber Guard|Omoplata from Rubber Guard]]
 
 </section>
 

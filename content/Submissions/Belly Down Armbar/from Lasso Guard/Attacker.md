@@ -197,7 +197,8 @@ description: "Learn to attack the belly down armbar from lasso guard. Step-by-st
       "thumbnailUrl": "https://i.ytimg.com/vi/tWjTkBq_Fgc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tWjTkBq_Fgc?start=174",
       "url": "https://www.youtube.com/watch?v=tWjTkBq_Fgc",
-      "duration": "PT425S"
+      "duration": "PT425S",
+      "uploadDate": "2025-06-12T09:47:15-07:00"
     }
   ]
 }
@@ -213,6 +214,8 @@ Attacking the belly down armbar from lasso guard leverages the pre-existing arm 
 
 **From Position**: [[Positions/Lasso Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Belly Down Armbar/from Lasso Guard/Defender|Belly Down Armbar from Lasso Guard as the defender]] · **Both sides**: [[Submissions/Belly Down Armbar/from Lasso Guard|Belly Down Armbar from Lasso Guard]]
 
 </section>
 

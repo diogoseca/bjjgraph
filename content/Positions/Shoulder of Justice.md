@@ -52,7 +52,8 @@ description: "Master Shoulder of Justice side control in BJJ. Strategic guide co
       "thumbnailUrl": "https://i.ytimg.com/vi/HO877lE69nM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HO877lE69nM",
       "url": "https://www.youtube.com/watch?v=HO877lE69nM",
-      "duration": "PT144S"
+      "duration": "PT144S",
+      "uploadDate": "2023-06-22T14:09:44-07:00"
     }
   ]
 }
@@ -275,7 +276,7 @@ This position is particularly effective in both gi and no-gi contexts, as it com
 
 - **[[Submissions/North-South Choke/from Shoulder of Justice/Attacker|North-South Choke from Shoulder of Justice]]** (9% of attempts)
 
-- **[[Positions/Knee on Belly/Attacker|Knee on Belly]]** (9% of attempts)
+- **[[Transitions/Knee on Belly/Attacker|Knee on Belly]]** (9% of attempts)
 
 - **[[Transitions/Shoulder of Justice Kimura Setup/Attacker|Shoulder of Justice Kimura Setup]]** (10% of attempts)
 

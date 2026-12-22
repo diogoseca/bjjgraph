@@ -154,6 +154,8 @@ As the top player after defending a Jailbreak attempt, you are in a strong posit
 
 **Opponent's Starting Position**: [[Positions/Jailbreak]] (Bottom)
 
+**Other side**: [[Transitions/Guard Recovery from Jailbreak/Attacker|Guard Recovery from Jailbreak as the attacker]] · **Both sides**: [[Transitions/Guard Recovery from Jailbreak|Guard Recovery from Jailbreak]]
+
 </section>
 
 

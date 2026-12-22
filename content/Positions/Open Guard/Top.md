@@ -170,7 +170,8 @@ description: "Master Open Guard Top in BJJ. Complete guide covering passing stra
       "thumbnailUrl": "https://i.ytimg.com/vi/pn59xw1z9nE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pn59xw1z9nE",
       "url": "https://www.youtube.com/watch?v=pn59xw1z9nE",
-      "duration": "PT728S"
+      "duration": "PT728S",
+      "uploadDate": "2022-01-23T07:21:44-08:00"
     }
   ]
 }
@@ -183,6 +184,8 @@ description: "Master Open Guard Top in BJJ. Complete guide covering passing stra
 <section id="overview" class="content-section">
 
 Open Guard Top is the fundamental position where the top player engages with an opponent who is utilizing an open guard (any guard where the legs are not closed around the opponent's waist). The position encompasses a wide range of specific scenarios depending on the bottom player's guard configuration, but generally involves the top player standing or in combat base, working to navigate past the opponent's legs to establish a more dominant position. This position serves as the starting point for all guard passing sequences and represents one of the most complex and dynamic positional battles in BJJ. Success in this position requires understanding grip fighting, distance management, pressure application, and recognizing the specific guard type being employed to select appropriate passing strategies. The top player must balance between maintaining safe posture to avoid sweeps and submissions while simultaneously creating passing opportunities through grip dominance, angle creation, and strategic pressure. Elite performance in open guard top demands rapid pattern recognition to identify the specific guard variation being employed and immediate implementation of the counter-passing strategy - pressure passes for close guards like butterfly and half guard, movement-based passes for distance guards like spider and de la riva, and systematic dismantling of complex guard structures through superior grip fighting and positional control.
+
+**Other side**: [[Positions/Open Guard/Bottom|Open Guard from the bottom]] · **Both sides**: [[Positions/Open Guard|Open Guard]]
 
 </section>
 

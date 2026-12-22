@@ -197,7 +197,8 @@ description: "Complete guide to executing the Leg Extraction Pass. Learn to syst
       "thumbnailUrl": "https://i.ytimg.com/vi/mZp355NAIYk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mZp355NAIYk",
       "url": "https://www.youtube.com/watch?v=mZp355NAIYk",
-      "duration": "PT111S"
+      "duration": "PT111S",
+      "uploadDate": "2020-08-14T17:21:22-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Complete guide to executing the Leg Extraction Pass. Learn to syst
 As the attacker executing the Leg Extraction Pass, your objective is to dismantle the opponent's leg entanglement control structure while simultaneously advancing your hips past their guard to establish a dominant top position. This requires a methodical approach that addresses each component of their control — hooks, triangles, grips, and hip positioning — in the correct sequence. Rushing the extraction exposes your heel and knee to submission attacks, while being too passive allows the opponent to tighten their entanglement and set up finishes. The successful extraction balances urgency with technical precision, using forward pressure, leg straightening mechanics, and systematic hook clearing to convert a defensive situation into a passing opportunity. Your upper body must lead the extraction by establishing control points (crossface, underhook, or collar tie) that anchor your forward progress while your lower body works to clear the entanglement.
 
 **From Position**: [[Positions/Leg Entanglement]] (Top)
+
+**Other side**: [[Transitions/Leg Extraction Pass/Defender|Leg Extraction Pass as the defender]] · **Both sides**: [[Transitions/Leg Extraction Pass|Leg Extraction Pass]]
 
 </section>
 

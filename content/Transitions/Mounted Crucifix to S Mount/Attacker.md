@@ -184,6 +184,8 @@ Strategically, this transition excels when opponents defend mounted crucifix cho
 
 **From Position**: [[Positions/Mount/Mounted Crucifix]] (Top)
 
+**Other side**: [[Transitions/Mounted Crucifix to S Mount/Defender|Mounted Crucifix to S Mount as the defender]] · **Both sides**: [[Transitions/Mounted Crucifix to S Mount|Mounted Crucifix to S Mount]]
+
 </section>
 
 

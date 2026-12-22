@@ -165,7 +165,8 @@ description: "Complete guide to defending the Honey Hole to Saddle transition. L
       "thumbnailUrl": "https://i.ytimg.com/vi/8D4EFJ3kG9w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8D4EFJ3kG9w",
       "url": "https://www.youtube.com/watch?v=8D4EFJ3kG9w",
-      "duration": "PT200S"
+      "duration": "PT200S",
+      "uploadDate": "2019-05-13T12:31:03-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Complete guide to defending the Honey Hole to Saddle transition. L
 Defending the Honey Hole to Saddle transition requires recognizing the narrow window of vulnerability that opens when the attacker begins reconfiguring their control. While the defender is already in a dangerous position trapped in the Honey Hole, the attacker's transition attempt creates a brief moment where hip pressure decreases and leg control loosens as they adjust. This window represents the defender's best opportunity to either escape entirely or prevent the positional upgrade that would make submissions significantly harder to defend. The key defensive insight is that preventing the Saddle optimization keeps you in the relatively less dangerous Honey Hole where escape success rates are meaningfully higher than from the fully locked Saddle configuration. Defenders must balance the urgency of exploiting this window against the risk of accelerating their own submission by moving explosively at the wrong moment.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Honey Hole]] (Top)
+
+**Other side**: [[Transitions/Honey Hole to Saddle/Attacker|Honey Hole to Saddle as the attacker]] · **Both sides**: [[Transitions/Honey Hole to Saddle|Honey Hole to Saddle]]
 
 </section>
 

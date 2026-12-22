@@ -165,7 +165,8 @@ description: "Learn to prevent underhook recovery when maintaining flattened hal
       "thumbnailUrl": "https://i.ytimg.com/vi/PxmQekq5Zow/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PxmQekq5Zow?start=38",
       "url": "https://www.youtube.com/watch?v=PxmQekq5Zow",
-      "duration": "PT598S"
+      "duration": "PT598S",
+      "uploadDate": "2023-12-19T21:00:20-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Learn to prevent underhook recovery when maintaining flattened hal
       "thumbnailUrl": "https://i.ytimg.com/vi/dOdO6xJ-TcU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dOdO6xJ-TcU",
       "url": "https://www.youtube.com/watch?v=dOdO6xJ-TcU",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2023-10-03T18:54:36-07:00"
     }
   ]
 }
@@ -190,6 +192,8 @@ description: "Learn to prevent underhook recovery when maintaining flattened hal
 As the top player in flattened half guard, your opponent's underhook recovery attempt represents the critical moment where your positional dominance is most threatened. When the bottom player begins working to thread their arm under your far armpit, they are initiating the sequence that transforms your dominant control position into an even exchange or worse. Your defensive objective has two tiers: the preferred outcome is maintaining the flattened position by preventing the underhook entirely, while the secondary objective is exploiting their movement to complete the guard pass to side control. Recognizing the early cues of an underhook attempt allows you to preemptively address the threat before it develops, rather than reacting after the underhook is already partially secured. Understanding the bottom player's recovery pipeline and where it is most vulnerable to disruption gives you the tactical framework to maintain your hard-earned positional advantage.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Flattened Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Underhook Recovery from Flattened/Attacker|Underhook Recovery from Flattened as the attacker]] · **Both sides**: [[Transitions/Underhook Recovery from Flattened|Underhook Recovery from Flattened]]
 
 </section>
 

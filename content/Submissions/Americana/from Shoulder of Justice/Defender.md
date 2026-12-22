@@ -165,7 +165,8 @@ description: "Defend against the Americana from Shoulder of Justice. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/VCczZFmkv6U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VCczZFmkv6U",
       "url": "https://www.youtube.com/watch?v=VCczZFmkv6U",
-      "duration": "PT32S"
+      "duration": "PT32S",
+      "uploadDate": "2021-10-10T18:58:45-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend against the Americana from Shoulder of Justice. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/qfoEZtys84k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qfoEZtys84k",
       "url": "https://www.youtube.com/watch?v=qfoEZtys84k",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2018-10-24T21:15:26-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Defend against the Americana from Shoulder of Justice. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/Unz1euhI2y8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Unz1euhI2y8",
       "url": "https://www.youtube.com/watch?v=Unz1euhI2y8",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2020-08-18T23:40:16-07:00"
     }
   ]
 }
@@ -201,6 +204,8 @@ Defending the Americana from Shoulder of Justice requires discipline under extre
 
 **Opponent's Starting Position**: [[Positions/Shoulder of Justice]] (Top)
 
+
+**Other side**: [[Submissions/Americana/from Shoulder of Justice/Attacker|Americana from Shoulder of Justice as the attacker]] · **Both sides**: [[Submissions/Americana/from Shoulder of Justice|Americana from Shoulder of Justice]]
 
 </section>
 

@@ -165,7 +165,8 @@ description: "Defend the Inside Heel Hook from Honey Hole in BJJ. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/DF2AYLPbeHc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DF2AYLPbeHc",
       "url": "https://www.youtube.com/watch?v=DF2AYLPbeHc",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2022-10-29T18:34:04-07:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending the Inside Heel Hook from Honey Hole is one of the most critical survi
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Honey Hole]] (Top)
 
+
+**Other side**: [[Submissions/Inside Heel Hook/from Honey Hole/Attacker|Inside Heel Hook from Honey Hole as the attacker]] · **Both sides**: [[Submissions/Inside Heel Hook/from Honey Hole|Inside Heel Hook from Honey Hole]]
 
 </section>
 

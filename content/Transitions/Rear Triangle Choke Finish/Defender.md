@@ -168,6 +168,8 @@ Defending the Rear Triangle Choke Finish requires immediate recognition that the
 
 **Opponent's Starting Position**: [[Positions/Triangle Control/Rear Triangle]] (Top)
 
+**Other side**: [[Transitions/Rear Triangle Choke Finish/Attacker|Rear Triangle Choke Finish as the attacker]] · **Both sides**: [[Transitions/Rear Triangle Choke Finish|Rear Triangle Choke Finish]]
+
 </section>
 
 

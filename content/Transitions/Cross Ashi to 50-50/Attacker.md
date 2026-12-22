@@ -197,7 +197,8 @@ description: "Master the attacking mechanics of Cross Ashi to 50-50. Complete gu
       "thumbnailUrl": "https://i.ytimg.com/vi/h3VbOwfR7-k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/h3VbOwfR7-k",
       "url": "https://www.youtube.com/watch?v=h3VbOwfR7-k",
-      "duration": "PT28S"
+      "duration": "PT28S",
+      "uploadDate": "2021-06-30T06:47:12-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Master the attacking mechanics of Cross Ashi to 50-50. Complete gu
 As the attacker executing the Cross Ashi to 50-50 transition, your primary objective is to change the geometric relationship between your legs and the opponent's trapped leg from an asymmetric crossed configuration to a symmetric mirror entanglement, all while maintaining continuous control over the opponent's heel and preventing leg extraction. This transition is a calculated positional adjustment rather than an explosive movement, requiring precise timing, smooth leg repositioning, and immediate establishment of top pressure in the new 50-50 configuration. The transition is most effective when initiated during the opponent's defensive reactions to heel hook attempts, as their focus on heel defense creates a window where they are less likely to recognize and counter the entanglement change.
 
 **From Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Top)
+
+**Other side**: [[Transitions/Cross Ashi to 50-50/Defender|Cross Ashi to 50-50 as the defender]] · **Both sides**: [[Transitions/Cross Ashi to 50-50|Cross Ashi to 50-50]]
 
 </section>
 

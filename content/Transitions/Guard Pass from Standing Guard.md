@@ -51,7 +51,8 @@ description: "Master the standing guard pass in BJJ. Complete guide to breaking 
       "thumbnailUrl": "https://i.ytimg.com/vi/yXNfYoZszss/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yXNfYoZszss",
       "url": "https://www.youtube.com/watch?v=yXNfYoZszss",
-      "duration": "PT11S"
+      "duration": "PT11S",
+      "uploadDate": "2016-02-15T00:23:40-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the standing guard pass in BJJ. Complete guide to breaking 
       "thumbnailUrl": "https://i.ytimg.com/vi/SHZxXkY9p1s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SHZxXkY9p1s",
       "url": "https://www.youtube.com/watch?v=SHZxXkY9p1s",
-      "duration": "PT112S"
+      "duration": "PT112S",
+      "uploadDate": "2019-05-05T03:29:19-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the standing guard pass in BJJ. Complete guide to breaking 
       "thumbnailUrl": "https://i.ytimg.com/vi/CgpkrPRotcg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CgpkrPRotcg",
       "url": "https://www.youtube.com/watch?v=CgpkrPRotcg",
-      "duration": "PT153S"
+      "duration": "PT153S",
+      "uploadDate": "2023-08-15T04:30:04-07:00"
     }
   ]
 }

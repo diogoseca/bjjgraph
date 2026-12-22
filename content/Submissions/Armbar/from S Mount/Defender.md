@@ -173,7 +173,8 @@ description: "Defend and escape the Armbar from S Mount in BJJ. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/KuhIFZMNIKs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KuhIFZMNIKs?start=2",
       "url": "https://www.youtube.com/watch?v=KuhIFZMNIKs",
-      "duration": "PT104S"
+      "duration": "PT104S",
+      "uploadDate": "2021-02-14T07:43:31-08:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "Defend and escape the Armbar from S Mount in BJJ. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/kNdKfUdgO4I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kNdKfUdgO4I",
       "url": "https://www.youtube.com/watch?v=kNdKfUdgO4I",
-      "duration": "PT92S"
+      "duration": "PT92S",
+      "uploadDate": "2024-08-08T09:00:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -193,7 +195,8 @@ description: "Defend and escape the Armbar from S Mount in BJJ. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/sDdqvh_1kbA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sDdqvh_1kbA",
       "url": "https://www.youtube.com/watch?v=sDdqvh_1kbA",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2022-11-13T06:29:46-08:00"
     }
   ]
 }
@@ -211,6 +214,8 @@ The critical defensive principle is that a bent arm cannot be armbarred. As long
 
 **Opponent's Starting Position**: [[Positions/Mount/S Mount]] (Top)
 
+
+**Other side**: [[Submissions/Armbar/from S Mount/Attacker|Armbar from S Mount as the attacker]] · **Both sides**: [[Submissions/Armbar/from S Mount|Armbar from S Mount]]
 
 </section>
 

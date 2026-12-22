@@ -159,7 +159,8 @@ description: "Defend against the toe hold from saddle position with early recogn
       "thumbnailUrl": "https://i.ytimg.com/vi/3a9k8-ZcYrk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3a9k8-ZcYrk",
       "url": "https://www.youtube.com/watch?v=3a9k8-ZcYrk",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2023-11-02T17:00:29-07:00"
     }
   ]
 }
@@ -175,6 +176,8 @@ Defending the toe hold from saddle demands immediate recognition of the grip cha
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Saddle]] (Top)
 
+
+**Other side**: [[Submissions/Toe Hold/from Saddle/Attacker|Toe Hold from Saddle as the attacker]] · **Both sides**: [[Submissions/Toe Hold/from Saddle|Toe Hold from Saddle]]
 
 </section>
 

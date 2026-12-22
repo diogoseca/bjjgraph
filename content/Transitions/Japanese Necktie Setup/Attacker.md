@@ -185,7 +185,8 @@ description: "How to execute Japanese Necktie Setup in BJJ. Attacking perspectiv
       "thumbnailUrl": "https://i.ytimg.com/vi/ZDv7G8DYrx0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZDv7G8DYrx0",
       "url": "https://www.youtube.com/watch?v=ZDv7G8DYrx0",
-      "duration": "PT109S"
+      "duration": "PT109S",
+      "uploadDate": "2011-07-24T13:51:10-07:00"
     }
   ]
 }
@@ -200,6 +201,8 @@ description: "How to execute Japanese Necktie Setup in BJJ. Attacking perspectiv
 The Japanese Necktie Setup is a sophisticated transition from Front Headlock control that capitalizes on the opponent's defensive turtle position. This technique creates a powerful blood choke by threading the arm under the opponent's neck while establishing a specific body configuration that amplifies pressure. Unlike traditional front chokes that rely purely on arm strength, the Japanese Necktie uses body positioning and weight distribution to generate overwhelming force. The setup phase is critical—proper arm threading, head positioning, and hip placement determine whether the submission becomes viable. When executed correctly, this transition catches opponents off-guard because it appears to be a standard front headlock attack until the choking mechanism suddenly materializes. The technique gained prominence in modern no-gi competition due to its effectiveness against defensive turtling and its ability to finish from seemingly neutral scramble positions.
 
 **From Position**: [[Positions/Front Headlock]] (Top)
+
+**Other side**: [[Transitions/Japanese Necktie Setup/Defender|Japanese Necktie Setup as the defender]] · **Both sides**: [[Transitions/Japanese Necktie Setup|Japanese Necktie Setup]]
 
 </section>
 

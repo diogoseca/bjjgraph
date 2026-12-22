@@ -191,7 +191,8 @@ description: "Complete attacking guide for the Half Guard to X-Guard transition.
       "thumbnailUrl": "https://i.ytimg.com/vi/MVpjF7Pd8IA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MVpjF7Pd8IA?start=100",
       "url": "https://www.youtube.com/watch?v=MVpjF7Pd8IA",
-      "duration": "PT341S"
+      "duration": "PT341S",
+      "uploadDate": "2024-11-09T14:42:54-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete attacking guide for the Half Guard to X-Guard transition.
 As the attacker executing the Half Guard to X-Guard transition, your objective is to convert the half guard leg trap into a full X-Guard configuration by threading a butterfly hook behind the opponent's near knee and crossing your outside leg across their hip. This transition requires precise timing, angle creation through hip escaping, and the ability to read when the top player's weight distribution creates an opening for hook insertion. The entry is most effective as a counter to forward pressure or when the top player attempts to stand, creating the space needed to slide underneath their center of gravity. Mastery of this technique provides access to the entire X-Guard sweeping and leg entanglement system, dramatically expanding your offensive options from half guard bottom.
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Half Guard to X-Guard/Defender|Half Guard to X-Guard as the defender]] · **Both sides**: [[Transitions/Half Guard to X-Guard|Half Guard to X-Guard]]
 
 </section>
 

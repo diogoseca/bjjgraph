@@ -165,7 +165,8 @@ description: "Defend and counter the Smash Half Butterfly pass in BJJ. Learn rec
       "thumbnailUrl": "https://i.ytimg.com/vi/rMk7qakFD6o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rMk7qakFD6o",
       "url": "https://www.youtube.com/watch?v=rMk7qakFD6o",
-      "duration": "PT165S"
+      "duration": "PT165S",
+      "uploadDate": "2026-01-06T06:14:59-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend and counter the Smash Half Butterfly pass in BJJ. Learn rec
 Defending against the Smash Half Butterfly requires recognizing when the top player commits to a pressure-based approach to neutralize your butterfly hook. Your primary goal is to maintain the hook's effectiveness by preserving the space needed for elevation and preventing the top player from settling their weight directly onto the hook. Early recognition and proactive responses—including re-angling your hips, fighting for underhook position, and threatening sweeps to disrupt the passer's rhythm—are essential to preventing the smash from succeeding. If the hook is neutralized, you must immediately transition to alternative half guard defensive structures such as deep half guard rather than accepting a flattened position.
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard/Half Butterfly]] (Top)
+
+**Other side**: [[Transitions/Smash Half Butterfly/Attacker|Smash Half Butterfly as the attacker]] · **Both sides**: [[Transitions/Smash Half Butterfly|Smash Half Butterfly]]
 
 </section>
 

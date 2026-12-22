@@ -191,7 +191,8 @@ description: "Master the attacking mechanics of underhook pummeling from the dis
       "thumbnailUrl": "https://i.ytimg.com/vi/FKDWdeQzL9A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FKDWdeQzL9A",
       "url": "https://www.youtube.com/watch?v=FKDWdeQzL9A",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2015-11-17T11:47:57-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the attacking mechanics of underhook pummeling from the dis
 Executing underhook pummeling from the disadvantaged clinch requires a systematic approach to inside position recovery. The attacker must combine precise arm mechanics with strategic pressure creation to swim underneath the opponent's controlling arms and establish dominant underhooks. Success depends on a tight elbow path, immediate consolidation through head position and hip drive, and the ability to chain follow-up techniques before the opponent can re-pummel. The attacker's goal is to transform the disadvantaged clinch position into an offensive launching pad for takedowns and positional advancement through methodical inside position recovery.
 
 **From Position**: [[Positions/Clinch]] (Bottom)
+
+**Other side**: [[Transitions/Underhook Pummeling from Clinch/Defender|Underhook Pummeling from Clinch as the defender]] · **Both sides**: [[Transitions/Underhook Pummeling from Clinch|Underhook Pummeling from Clinch]]
 
 </section>
 

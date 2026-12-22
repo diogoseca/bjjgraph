@@ -185,7 +185,8 @@ description: "The bottom Zombie player completes the contested hand-clearing act
       "thumbnailUrl": "https://i.ytimg.com/vi/wUDqbU2jwxg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wUDqbU2jwxg?start=84",
       "url": "https://www.youtube.com/watch?v=wUDqbU2jwxg",
-      "duration": "PT278S"
+      "duration": "PT278S",
+      "uploadDate": "2008-09-23T17:37:28-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ Complete the hand-clearing action rather than treating a partially displaced han
 Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route.
 
 **From Position**: [[Positions/Rubber Guard/Zombie]] (Bottom)
+
+**Other side**: [[Transitions/Zombie to New York/Defender|Zombie to New York as the defender]] · **Both sides**: [[Transitions/Zombie to New York|Zombie to New York]]
 
 </section>
 

@@ -185,7 +185,8 @@ description: "How to execute Armbar from Crucifix in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/JRaAEvCjz0A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JRaAEvCjz0A?start=35",
       "url": "https://www.youtube.com/watch?v=JRaAEvCjz0A",
-      "duration": "PT129S"
+      "duration": "PT129S",
+      "uploadDate": "2014-09-20T17:35:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Armbar from Crucifix in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/nkAYVo9sMGE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nkAYVo9sMGE",
       "url": "https://www.youtube.com/watch?v=nkAYVo9sMGE",
-      "duration": "PT189S"
+      "duration": "PT189S",
+      "uploadDate": "2023-09-26T07:13:32-07:00"
     }
   ]
 }
@@ -211,6 +213,8 @@ The Armbar from Crucifix represents one of the most dominant finishing positions
 
 **From Position**: [[Positions/Crucifix]] (Top)
 
+
+**Other side**: [[Submissions/Armbar/from Crucifix/Defender|Armbar from Crucifix as the defender]] · **Both sides**: [[Submissions/Armbar/from Crucifix|Armbar from Crucifix]]
 
 </section>
 

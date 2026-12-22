@@ -171,7 +171,8 @@ description: "Master Kesa Gatame Bottom escapes in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/2M_6VytUaus/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2M_6VytUaus",
       "url": "https://www.youtube.com/watch?v=2M_6VytUaus",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2021-03-09T19:43:15-08:00"
     },
     {
       "@type": "VideoObject",
@@ -181,7 +182,8 @@ description: "Master Kesa Gatame Bottom escapes in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/fvp5_BVEtLg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fvp5_BVEtLg",
       "url": "https://www.youtube.com/watch?v=fvp5_BVEtLg",
-      "duration": "PT83S"
+      "duration": "PT83S",
+      "uploadDate": "2017-12-05T19:00:56-08:00"
     }
   ]
 }
@@ -201,6 +203,8 @@ Kesa Gatame Bottom represents one of the most challenging defensive positions in
 The defensive challenge of Kesa Gatame Bottom centers on the opponent's ability to control your head and arm while sitting their hips back, making standard shrimping escapes ineffective. The top player's chest pressure restricts breathing and movement, while their cross-face and arm control prevent easy frame creation. Successful escape requires understanding the specific vulnerabilities in the top player's position: their exposed back, the potential to create space by attacking their far arm, and the opportunity to exploit their posted leg for sweeping mechanics. The position demands patience, systematic defensive progression, and the ability to recognize windows of opportunity when the top player adjusts their weight or attempts submissions.
 
 From a strategic perspective, the bottom player in Kesa Gatame must internalize that this is not a position to endure passively. Every second spent flat on the back under Kesa Gatame compounds the problem as the top player settles their weight and the bottom player's energy depletes. The escape mentality must be immediate and proactive, with the bottom player cycling through escape attempts while maintaining defensive integrity. The unique geometry of Kesa Gatame means that the top player's back is inherently exposed, creating reversal opportunities that do not exist in standard side control.
+
+**Other side**: [[Positions/Side Control/Kesa Gatame/Top|Kesa Gatame from the top]] · **Both sides**: [[Positions/Side Control/Kesa Gatame|Kesa Gatame]]
 
 </section>
 

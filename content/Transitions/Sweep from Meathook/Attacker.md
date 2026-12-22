@@ -191,7 +191,8 @@ description: "Learn to execute the Sweep from Meathook in BJJ. Step-by-step guid
       "thumbnailUrl": "https://i.ytimg.com/vi/pJ4G8hW6dIE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pJ4G8hW6dIE",
       "url": "https://www.youtube.com/watch?v=pJ4G8hW6dIE",
-      "duration": "PT93S"
+      "duration": "PT93S",
+      "uploadDate": "2019-08-02T17:02:28-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Learn to execute the Sweep from Meathook in BJJ. Step-by-step guid
 Executing the Sweep from Meathook requires the bottom player to convert their existing arm isolation and postural control into directional sweeping force. The attacker's advantage lies in the mechanical reality that the opponent's trapped arm cannot post to prevent the sweep, effectively removing half their base. Success depends on precise hip elevation timing, correct force direction toward the trapped arm side, and maintaining Meathook control throughout the entire transition to mount. The sweep is most effective as part of a layered attack system where submission threats force defensive reactions that create the weight distribution patterns optimal for sweeping. Practitioners who treat the sweep as an isolated technique rather than part of the Meathook attack ecosystem significantly reduce their success rate.
 
 **From Position**: [[Positions/Rubber Guard/Meathook]] (Bottom)
+
+**Other side**: [[Transitions/Sweep from Meathook/Defender|Sweep from Meathook as the defender]] · **Both sides**: [[Transitions/Sweep from Meathook|Sweep from Meathook]]
 
 </section>
 

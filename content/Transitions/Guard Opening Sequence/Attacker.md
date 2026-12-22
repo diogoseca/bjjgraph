@@ -191,7 +191,8 @@ description: "How to execute guard opening in BJJ. Step-by-step posture, grip fi
       "thumbnailUrl": "https://i.ytimg.com/vi/eWIs46-R9vU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eWIs46-R9vU?start=31",
       "url": "https://www.youtube.com/watch?v=eWIs46-R9vU",
-      "duration": "PT228S"
+      "duration": "PT228S",
+      "uploadDate": "2022-08-18T11:00:12-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute guard opening in BJJ. Step-by-step posture, grip fi
 As the attacker executing the Guard Opening Sequence, your objective is to systematically dismantle the closed guard structure through a methodical progression of posture establishment, grip dominance, distance creation, and mechanical opening pressure. This is not a single technique but a complete system that chains multiple skills into one flowing sequence. Your success depends on winning each micro-battle in order: posture before grips, grips before distance, distance before opening pressure. Skipping any phase exposes you to sweeps and submissions that punish impatience. The guard opener who understands this progression and executes it with patience and precision will consistently advance to open guard passing positions against all levels of closed guard players.
 
 **From Position**: [[Positions/Closed Guard]] (Top)
+
+**Other side**: [[Transitions/Guard Opening Sequence/Defender|Guard Opening Sequence as the defender]] · **Both sides**: [[Transitions/Guard Opening Sequence|Guard Opening Sequence]]
 
 </section>
 

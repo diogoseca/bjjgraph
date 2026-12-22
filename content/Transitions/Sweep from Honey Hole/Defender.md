@@ -160,6 +160,8 @@ Defending against the Sweep from Honey Hole requires the top player to maintain 
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Honey Hole]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Honey Hole/Attacker|Sweep from Honey Hole as the attacker]] · **Both sides**: [[Transitions/Sweep from Honey Hole|Sweep from Honey Hole]]
+
 </section>
 
 

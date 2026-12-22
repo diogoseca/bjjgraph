@@ -192,6 +192,8 @@ As the K-Guard bottom player transitioning to Single Leg X, your primary objecti
 
 **From Position**: [[Positions/K-Guard]] (Bottom)
 
+**Other side**: [[Transitions/K-Guard to Single Leg X/Defender|K-Guard to Single Leg X as the defender]] · **Both sides**: [[Transitions/K-Guard to Single Leg X|K-Guard to Single Leg X]]
+
 </section>
 
 

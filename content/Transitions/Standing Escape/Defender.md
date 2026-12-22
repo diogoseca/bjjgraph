@@ -165,7 +165,8 @@ description: "Standing Escape (defender): Use the remaining high leg and knee hu
       "thumbnailUrl": "https://i.ytimg.com/vi/3AC2nQiMNhQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3AC2nQiMNhQ",
       "url": "https://www.youtube.com/watch?v=3AC2nQiMNhQ",
-      "duration": "PT234S"
+      "duration": "PT234S",
+      "uploadDate": "2021-02-07T08:00:03-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Standing Escape (defender): Use the remaining high leg and knee hu
       "thumbnailUrl": "https://i.ytimg.com/vi/CFDVh9EVgPA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CFDVh9EVgPA",
       "url": "https://www.youtube.com/watch?v=CFDVh9EVgPA",
-      "duration": "PT443S"
+      "duration": "PT443S",
+      "uploadDate": "2024-09-30T14:50:33-07:00"
     }
   ]
 }
@@ -198,6 +200,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 Your high Invisible Collar enclosure can still apply vascular choke pressure during a posture change. Release promptly on any stop signal, and open the clinch if you are stacked or lifted. The top player beginning to stand does not make a trapped neck or your high knee safe to load.
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Invisible Collar]] (Top)
+
+**Other side**: [[Transitions/Standing Escape/Attacker|Standing Escape as the attacker]] · **Both sides**: [[Transitions/Standing Escape|Standing Escape]]
 
 </section>
 

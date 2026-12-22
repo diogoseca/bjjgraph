@@ -185,7 +185,8 @@ description: "How to execute 50-50 Entry in BJJ. Attacking perspective with setu
       "thumbnailUrl": "https://i.ytimg.com/vi/PF4pdmp7Plk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PF4pdmp7Plk?start=45",
       "url": "https://www.youtube.com/watch?v=PF4pdmp7Plk",
-      "duration": "PT137S"
+      "duration": "PT137S",
+      "uploadDate": "2023-08-19T12:09:33-07:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ Strategically, the 50-50 Entry serves as both an offensive pathway to heel hook 
 From a systematic perspective, the 50-50 Entry functions as a gateway to the entire leg entanglement system. Once established, you gain access to heel hooks, toe holds, and various sweeping mechanics. The position also creates what practitioners call a "neutral leg lock position" where both players have equivalent attacking opportunities, making it crucial to understand both offensive and defensive applications from the moment of entry.
 
 **From Position**: [[Positions/Inverted Guard]] (Bottom)
+
+**Other side**: [[Transitions/50-50 Entry/Defender|50-50 Entry as the defender]] · **Both sides**: [[Transitions/50-50 Entry|50-50 Entry]]
 
 </section>
 

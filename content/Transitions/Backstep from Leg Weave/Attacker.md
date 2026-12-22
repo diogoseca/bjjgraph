@@ -185,7 +185,8 @@ description: "Backstep from Leg Weave uses the passer's woven arm and upper-body
       "thumbnailUrl": "https://i.ytimg.com/vi/y06sw8BX8Wg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/y06sw8BX8Wg?start=27",
       "url": "https://www.youtube.com/watch?v=y06sw8BX8Wg",
-      "duration": "PT278S"
+      "duration": "PT278S",
+      "uploadDate": "2016-10-25T12:08:10-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ Before backstepping, make sure the moving leg and knee can turn without a retain
 Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route.
 
 **From Position**: [[Positions/Leg Weave]] (Top)
+
+**Other side**: [[Transitions/Backstep from Leg Weave/Defender|Backstep from Leg Weave as the defender]] · **Both sides**: [[Transitions/Backstep from Leg Weave|Backstep from Leg Weave]]
 
 </section>
 

@@ -197,7 +197,8 @@ description: "Learn to execute the Deep Half Entry from Flattened Half Guard. St
       "thumbnailUrl": "https://i.ytimg.com/vi/shyc7vVYosI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/shyc7vVYosI",
       "url": "https://www.youtube.com/watch?v=shyc7vVYosI",
-      "duration": "PT132S"
+      "duration": "PT132S",
+      "uploadDate": "2024-09-24T07:22:21-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Learn to execute the Deep Half Entry from Flattened Half Guard. St
 As the attacker executing the Deep Half Entry, you are the bottom player trapped in flattened half guard seeking to transform a desperate defensive position into an offensive deep half guard. Your primary challenge is creating enough hip movement to thread your body underneath the top player's base while they apply crushing forward pressure. The technique demands precise timing: you must identify moments when the top player shifts weight to advance or adjust, then exploit that brief window to dive beneath their hips. Success depends on your ability to remain calm under pressure, recognize the timing window, and commit fully to the entry motion once initiated. Half-measures result in being stuck in an even worse position than where you started.
 
 **From Position**: [[Positions/Half Guard/Flattened Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Deep Half Entry from Flattened/Defender|Deep Half Entry from Flattened as the defender]] · **Both sides**: [[Transitions/Deep Half Entry from Flattened|Deep Half Entry from Flattened]]
 
 </section>
 

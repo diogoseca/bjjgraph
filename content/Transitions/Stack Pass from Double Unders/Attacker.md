@@ -191,7 +191,8 @@ description: "Learn to execute the Stack Pass from Double Unders in BJJ. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/wBZrTpuXV50/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wBZrTpuXV50?start=24",
       "url": "https://www.youtube.com/watch?v=wBZrTpuXV50",
-      "duration": "PT63S"
+      "duration": "PT63S",
+      "uploadDate": "2022-06-01T13:28:30-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the Stack Pass from Double Unders in BJJ. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/0qu9a0a3ozQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0qu9a0a3ozQ",
       "url": "https://www.youtube.com/watch?v=0qu9a0a3ozQ",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2018-02-26T13:55:23-08:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Learn to execute the Stack Pass from Double Unders in BJJ. Step-by
 The Stack Pass from Double Unders represents one of the most dominant pressure passing finishes available from bilateral underhook control. As the attacker, your objective is to convert horizontal chest pressure into vertical stacking force, folding the opponent's body onto their shoulders until their hip mobility is completely eliminated. The technique rewards patience and progressive pressure over explosive movement, making it a reliable option against opponents who maintain defensive composure under standard double unders pressure. Success hinges on maintaining tight grip connection behind the opponent's back while walking your knees forward incrementally, building unstoppable compression that forces the pass completion without requiring speed or athleticism.
 
 **From Position**: [[Positions/Double Unders]] (Top)
+
+**Other side**: [[Transitions/Stack Pass from Double Unders/Defender|Stack Pass from Double Unders as the defender]] · **Both sides**: [[Transitions/Stack Pass from Double Unders|Stack Pass from Double Unders]]
 
 </section>
 

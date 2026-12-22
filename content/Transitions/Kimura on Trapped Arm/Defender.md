@@ -156,6 +156,8 @@ The critical defensive window occurs during the transition from Gift Wrap to Kim
 
 **Opponent's Starting Position**: [[Positions/Gift Wrap]] (Top)
 
+**Other side**: [[Transitions/Kimura on Trapped Arm/Attacker|Kimura on Trapped Arm as the attacker]] · **Both sides**: [[Transitions/Kimura on Trapped Arm|Kimura on Trapped Arm]]
+
 </section>
 
 

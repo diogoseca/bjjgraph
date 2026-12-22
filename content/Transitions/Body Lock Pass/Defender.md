@@ -165,7 +165,8 @@ description: "How to defend against Body Lock Pass in BJJ. Recognition cues, fra
       "thumbnailUrl": "https://i.ytimg.com/vi/eL2tHbzAe68/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eL2tHbzAe68",
       "url": "https://www.youtube.com/watch?v=eL2tHbzAe68",
-      "duration": "PT232S"
+      "duration": "PT232S",
+      "uploadDate": "2023-07-18T10:53:44-07:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ Defending the body lock pass from bottom half guard requires early recognition a
 The defensive framework prioritizes three objectives in order: prevent the body lock from being established, prevent being flattened if the lock is secured, and recover guard through hip movement if flattened. Each defensive phase has distinct techniques and timing windows. Understanding what the passer needs at each stage allows you to deny those specific requirements and force them to abandon the pass or chain to a different technique where your defenses may be stronger.
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Body Lock Pass/Attacker|Body Lock Pass as the attacker]] · **Both sides**: [[Transitions/Body Lock Pass|Body Lock Pass]]
 
 </section>
 

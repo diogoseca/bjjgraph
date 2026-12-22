@@ -192,6 +192,8 @@ As the attacker executing the Bridge from Kuzure Kesa Gatame, you are the bottom
 
 **From Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Bridge from Kuzure Kesa Gatame/Defender|Bridge from Kuzure Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Bridge from Kuzure Kesa Gatame|Bridge from Kuzure Kesa Gatame]]
+
 </section>
 
 

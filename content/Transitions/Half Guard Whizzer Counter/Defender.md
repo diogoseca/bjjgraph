@@ -144,7 +144,8 @@ description: "How to defend the Half Guard Whizzer Counter in BJJ. Bottom-game p
       "thumbnailUrl": "https://i.ytimg.com/vi/QpiSPUtLtpE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QpiSPUtLtpE",
       "url": "https://www.youtube.com/watch?v=QpiSPUtLtpE",
-      "duration": "PT141S"
+      "duration": "PT141S",
+      "uploadDate": "2022-07-03T05:45:26-07:00"
     }
   ]
 }
@@ -166,6 +167,8 @@ Your primary defensive goals are to keep your underhook deep and tight before th
 The most common defensive mistakes are letting the underhook stay shallow so it is easy to overhook, allowing your shoulders to be flattened without fighting to stay on your side, and freezing once the overhook is established instead of immediately attacking the recovery or the sweep. Strong half guard bottom defense against the whizzer is about winning the underhook battle early and, when the overhook does come, refusing to be flattened while looking for the sweep or guard recovery before overhook control solidifies.
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Half Guard Whizzer Counter/Attacker|Half Guard Whizzer Counter as the attacker]] · **Both sides**: [[Transitions/Half Guard Whizzer Counter|Half Guard Whizzer Counter]]
 
 </section>
 

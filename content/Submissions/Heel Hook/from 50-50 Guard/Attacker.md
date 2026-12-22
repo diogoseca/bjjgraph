@@ -191,7 +191,8 @@ description: "Learn to attack the heel hook from 50-50 Guard. Step-by-step execu
       "thumbnailUrl": "https://i.ytimg.com/vi/eb6ujAO09SY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eb6ujAO09SY",
       "url": "https://www.youtube.com/watch?v=eb6ujAO09SY",
-      "duration": "PT123S"
+      "duration": "PT123S",
+      "uploadDate": "2019-09-04T11:54:17-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Attacking the heel hook from 50-50 Guard requires winning the inside position ba
 
 **From Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
+
+**Other side**: [[Submissions/Heel Hook/from 50-50 Guard/Defender|Heel Hook from 50-50 Guard as the defender]] · **Both sides**: [[Submissions/Heel Hook/from 50-50 Guard|Heel Hook from 50-50 Guard]]
 
 </section>
 

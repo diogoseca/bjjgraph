@@ -165,7 +165,8 @@ description: "How to defend against Scissor Sweep in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/jYZZgXKerZc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jYZZgXKerZc",
       "url": "https://www.youtube.com/watch?v=jYZZgXKerZc",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-07-31T20:35:44-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The critical defensive window occurs during the setup phase, not during the swee
 When prevention fails and the sweep is in motion, your defensive options narrow to posting the free hand, stepping over the bottom leg to nullify the push, or driving your weight forward into the sweep to collapse the lever system. Each emergency defense carries risks - posting exposes the arm to kimura attacks, stepping over can lead to half guard entanglement, and driving forward can accelerate the sweep if mistimed. Understanding which emergency response matches each stage of the sweep is essential for reliable defense.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Scissor Sweep/Attacker|Scissor Sweep as the attacker]] · **Both sides**: [[Transitions/Scissor Sweep|Scissor Sweep]]
 
 </section>
 

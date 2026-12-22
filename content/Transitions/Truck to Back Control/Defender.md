@@ -160,6 +160,8 @@ As the defender facing the Truck to Back Control transition, you are in one of t
 
 **Opponent's Starting Position**: [[Positions/Twister Control/Truck]] (Top)
 
+**Other side**: [[Transitions/Truck to Back Control/Attacker|Truck to Back Control as the attacker]] · **Both sides**: [[Transitions/Truck to Back Control|Truck to Back Control]]
+
 </section>
 
 

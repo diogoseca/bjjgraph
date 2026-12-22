@@ -51,7 +51,8 @@ description: "Master the Knee Torque Sweep from half guard bottom. Learn rotatio
       "thumbnailUrl": "https://i.ytimg.com/vi/LEwtCvRTxl0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LEwtCvRTxl0",
       "url": "https://www.youtube.com/watch?v=LEwtCvRTxl0",
-      "duration": "PT20S"
+      "duration": "PT20S",
+      "uploadDate": "2021-10-03T07:18:30-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Knee Torque Sweep from half guard bottom. Learn rotatio
       "thumbnailUrl": "https://i.ytimg.com/vi/OWZlH8G8-0g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OWZlH8G8-0g",
       "url": "https://www.youtube.com/watch?v=OWZlH8G8-0g",
-      "duration": "PT153S"
+      "duration": "PT153S",
+      "uploadDate": "2021-10-30T03:41:23-07:00"
     }
   ]
 }

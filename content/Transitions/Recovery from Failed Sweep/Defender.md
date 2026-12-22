@@ -152,6 +152,8 @@ As the defender against the scramble from failed sweep, you are the top player w
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Recovery from Failed Sweep/Attacker|Recovery from Failed Sweep as the attacker]] · **Both sides**: [[Transitions/Recovery from Failed Sweep|Recovery from Failed Sweep]]
+
 </section>
 
 

@@ -168,6 +168,8 @@ If the knee lever removes your base, release unsafe arm tension and begin an esc
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/John Wayne Sweep/Attacker|John Wayne Sweep as the attacker]] · **Both sides**: [[Transitions/John Wayne Sweep|John Wayne Sweep]]
+
 </section>
 
 

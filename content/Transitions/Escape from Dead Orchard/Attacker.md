@@ -186,7 +186,8 @@ description: "Escape from Dead Orchard (attacker): The bottom player faces the o
       "thumbnailUrl": "https://i.ytimg.com/vi/FMAWiNfgp74/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FMAWiNfgp74",
       "url": "https://www.youtube.com/watch?v=FMAWiNfgp74",
-      "duration": "PT30S"
+      "duration": "PT30S",
+      "uploadDate": "2021-09-01T19:10:52-07:00"
     },
     {
       "@type": "VideoObject",
@@ -196,7 +197,8 @@ description: "Escape from Dead Orchard (attacker): The bottom player faces the o
       "thumbnailUrl": "https://i.ytimg.com/vi/iNZpCbutyrM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iNZpCbutyrM",
       "url": "https://www.youtube.com/watch?v=iNZpCbutyrM",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2022-04-21T10:48:36-07:00"
     },
     {
       "@type": "VideoObject",
@@ -206,7 +208,8 @@ description: "Escape from Dead Orchard (attacker): The bottom player faces the o
       "thumbnailUrl": "https://i.ytimg.com/vi/LTGHO-aRBxw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LTGHO-aRBxw",
       "url": "https://www.youtube.com/watch?v=LTGHO-aRBxw",
-      "duration": "PT78S"
+      "duration": "PT78S",
+      "uploadDate": "2023-09-21T18:53:43-07:00"
     }
   ]
 }
@@ -234,6 +237,8 @@ Open the both-arm leg triangle completely before a small hip escape restores ins
 Recover a forearm inside the passer's shoulder as the both-arm leg triangle opens. That frame prevents a crossface and chest pressure from filling the space where your knee needs to return for guard retention.
 
 **From Position**: [[Positions/Dead Orchard Control]] (Bottom)
+
+**Other side**: [[Transitions/Escape from Dead Orchard/Defender|Escape from Dead Orchard as the defender]] · **Both sides**: [[Transitions/Escape from Dead Orchard|Escape from Dead Orchard]]
 
 </section>
 

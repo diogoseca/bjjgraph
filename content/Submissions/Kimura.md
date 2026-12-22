@@ -52,7 +52,8 @@ description: "Master the Kimura shoulder lock in BJJ. Complete guide covering gr
       "thumbnailUrl": "https://i.ytimg.com/vi/M-xjYAPgKVU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/M-xjYAPgKVU",
       "url": "https://www.youtube.com/watch?v=M-xjYAPgKVU",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2022-02-01T20:30:30-08:00"
     },
     {
       "@type": "VideoObject",
@@ -62,7 +63,8 @@ description: "Master the Kimura shoulder lock in BJJ. Complete guide covering gr
       "thumbnailUrl": "https://i.ytimg.com/vi/MIPeuSLIaKQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MIPeuSLIaKQ",
       "url": "https://www.youtube.com/watch?v=MIPeuSLIaKQ",
-      "duration": "PT214S"
+      "duration": "PT214S",
+      "uploadDate": "2020-11-24T13:20:14-08:00"
     },
     {
       "@type": "VideoObject",
@@ -72,7 +74,8 @@ description: "Master the Kimura shoulder lock in BJJ. Complete guide covering gr
       "thumbnailUrl": "https://i.ytimg.com/vi/dgYwflmcxKk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dgYwflmcxKk",
       "url": "https://www.youtube.com/watch?v=dgYwflmcxKk",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2020-03-01T09:00:07-08:00"
     }
   ]
 }
@@ -200,7 +203,7 @@ The Kimura is one of the most versatile and high-percentage shoulder locks in Br
 | [[Submissions/Kimura/from Lasso Guard|Lasso Guard]] | Top | 50% | [[Submissions/Kimura/from Lasso Guard/Attacker|Attack →]] | [[Submissions/Kimura/from Lasso Guard/Defender|Defend →]] |
 | [[Submissions/Kimura/from New York Control|New York Control]] | Bottom | 50% | [[Submissions/Kimura/from New York Control/Attacker|Attack →]] | [[Submissions/Kimura/from New York Control/Defender|Defend →]] |
 | [[Submissions/Kimura/from Side Control|Side Control]] | Top | 50% | [[Submissions/Kimura/from Side Control/Attacker|Attack →]] | [[Submissions/Kimura/from Side Control/Defender|Defend →]] |
-| [[Submissions/Kimura/Kimura from Triangle Control|Triangle Control]] | Bottom | 50% | [[Submissions/Kimura/Kimura from Triangle Control/Attacker|Attack →]] | [[Submissions/Kimura/Kimura from Triangle Control/Defender|Defend →]] |
+| [[Submissions/Kimura/from Triangle Control|Triangle Control]] | Bottom | 50% | [[Submissions/Kimura/from Triangle Control/Attacker|Attack →]] | [[Submissions/Kimura/from Triangle Control/Defender|Defend →]] |
 | [[Submissions/Kimura/from Mount|Mount]] | Top | 48% | [[Submissions/Kimura/from Mount/Attacker|Attack →]] | [[Submissions/Kimura/from Mount/Defender|Defend →]] |
 | [[Submissions/Kimura/from Twister Side Control|Twister Side Control]] | Top | 40% | [[Submissions/Kimura/from Twister Side Control/Attacker|Attack →]] | [[Submissions/Kimura/from Twister Side Control/Defender|Defend →]] |
 

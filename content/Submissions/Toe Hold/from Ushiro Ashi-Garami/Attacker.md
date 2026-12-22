@@ -191,7 +191,8 @@ description: "Learn to attack the toe hold from ushiro ashi-garami with proper g
       "thumbnailUrl": "https://i.ytimg.com/vi/TkSFu08UXec/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TkSFu08UXec?start=136",
       "url": "https://www.youtube.com/watch?v=TkSFu08UXec",
-      "duration": "PT296S"
+      "duration": "PT296S",
+      "uploadDate": "2022-12-28T05:22:02-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to attack the toe hold from ushiro ashi-garami with proper g
       "thumbnailUrl": "https://i.ytimg.com/vi/tUKGafnOlJo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tUKGafnOlJo",
       "url": "https://www.youtube.com/watch?v=tUKGafnOlJo",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2018-07-05T11:23:41-07:00"
     }
   ]
 }
@@ -217,6 +219,8 @@ Executing the toe hold from ushiro ashi-garami requires precise grip placement o
 
 **From Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
+
+**Other side**: [[Submissions/Toe Hold/from Ushiro Ashi-Garami/Defender|Toe Hold from Ushiro Ashi-Garami as the defender]] · **Both sides**: [[Submissions/Toe Hold/from Ushiro Ashi-Garami|Toe Hold from Ushiro Ashi-Garami]]
 
 </section>
 

@@ -157,7 +157,8 @@ description: "Learn to defend the K-Guard pass from the bottom player perspectiv
       "thumbnailUrl": "https://i.ytimg.com/vi/7nIC9V7U3gk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7nIC9V7U3gk",
       "url": "https://www.youtube.com/watch?v=7nIC9V7U3gk",
-      "duration": "PT113S"
+      "duration": "PT113S",
+      "uploadDate": "2026-11-12T04:00:09-08:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Learn to defend the K-Guard pass from the bottom player perspectiv
 Defending against the K-Guard pass from the bottom player's perspective requires maintaining active hook tension, fighting for grips, and recognizing the optimal moments to transition from retention to counter-attacks. As the K-Guard player, your hooks and frames form an integrated defensive system that must work in coordination - the inverted hook pulls the opponent's trapped leg across centerline while the butterfly hook creates constant elevation threat. When the passer begins systematically breaking down this structure, the defender must recognize the progression and either reinforce retention mechanics or exploit the passer's commitment to launch sweeps, back takes, or transitions to alternative guard positions. The best defense against a K-Guard pass is proactive engagement that uses the passer's own energy and pressure against them rather than passively holding position and absorbing their systematic pressure sequence.
 
 **Opponent's Starting Position**: [[Positions/K-Guard]] (Top)
+
+**Other side**: [[Transitions/Pass K-Guard/Attacker|Pass K-Guard as the attacker]] · **Both sides**: [[Transitions/Pass K-Guard|Pass K-Guard]]
 
 </section>
 

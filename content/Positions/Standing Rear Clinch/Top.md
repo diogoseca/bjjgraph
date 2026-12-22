@@ -170,7 +170,8 @@ description: "Master Standing Rear Clinch in BJJ. Dominant back control from sta
       "thumbnailUrl": "https://i.ytimg.com/vi/lF5kkB2rq5Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lF5kkB2rq5Y",
       "url": "https://www.youtube.com/watch?v=lF5kkB2rq5Y",
-      "duration": "PT194S"
+      "duration": "PT194S",
+      "uploadDate": "2023-02-08T18:51:47-08:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ Standing Rear Clinch is a dominant control position where you establish chest-to
 Strategically, Standing Rear Clinch provides multiple advancement pathways including rear takedowns like mat returns or back steps to establish back control on the ground, bodylock passes if the opponent sits to guard, or standing submission attacks. The position requires sophisticated weight distribution management, hip positioning, and grip fighting to prevent opponents from hand fighting free or executing reversal techniques. Understanding these mechanics is essential for competitors who want to control the pace of standing exchanges and systematically advance to more dominant positions.
 
 The Standing Rear Clinch holds particular importance in no-gi grappling and MMA contexts where wrestling-based positions dominate the standing phase, though it remains highly relevant in gi competition where collar and sleeve grips integrate with traditional bodylock and seatbelt controls. Mastery allows practitioners to neutralize guard pullers, force action in stalling situations, and create scoring opportunities through takedowns and back exposure while maintaining offensive initiative throughout the standing phase.
+
+**Other side**: [[Positions/Standing Rear Clinch/Bottom|Standing Rear Clinch from the bottom]] · **Both sides**: [[Positions/Standing Rear Clinch|Standing Rear Clinch]]
 
 </section>
 

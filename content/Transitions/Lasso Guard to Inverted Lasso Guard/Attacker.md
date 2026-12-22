@@ -191,7 +191,8 @@ description: "How to execute the transition to inverted lasso guard. Step-by-ste
       "thumbnailUrl": "https://i.ytimg.com/vi/9WuupXzZt3E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9WuupXzZt3E",
       "url": "https://www.youtube.com/watch?v=9WuupXzZt3E",
-      "duration": "PT138S"
+      "duration": "PT138S",
+      "uploadDate": "2019-12-07T11:54:24-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute the transition to inverted lasso guard. Step-by-ste
 Executing the transition to inverted lasso guard requires coordinating grip retention, hip movement, and momentum generation into a single fluid motion. The attacker (bottom player) must maintain the structural integrity of their lasso hook throughout a backwards roll that fundamentally changes the angle of engagement. This is not a strength-based movement but a timing and mechanics-based technique where the opponent's own pressure and reactions provide the energy needed for the inversion. The critical skill is learning to roll without losing tension on the lasso or sleeve grip, which demands specific body coordination that only develops through deliberate practice.
 
 **From Position**: [[Positions/Lasso Guard]] (Bottom)
+
+**Other side**: [[Transitions/Lasso Guard to Inverted Lasso Guard/Defender|Lasso Guard to Inverted Lasso Guard as the defender]] · **Both sides**: [[Transitions/Lasso Guard to Inverted Lasso Guard|Lasso Guard to Inverted Lasso Guard]]
 
 </section>
 

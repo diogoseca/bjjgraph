@@ -191,7 +191,8 @@ description: "Master the attacker perspective for Technical Stand Up from Open G
       "thumbnailUrl": "https://i.ytimg.com/vi/4yc0Swz_El0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4yc0Swz_El0",
       "url": "https://www.youtube.com/watch?v=4yc0Swz_El0",
-      "duration": "PT39S"
+      "duration": "PT39S",
+      "uploadDate": "2022-10-25T10:37:42-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the attacker perspective for Technical Stand Up from Open G
 As the attacker executing the Technical Stand Up from Open Guard, your objective is to safely transition from your seated or supine open guard position to a fully standing position while maintaining defensive integrity throughout the movement. This requires coordinating your posting hand, base foot, and defensive frames in a specific sequence that prevents your opponent from capitalizing on the transitional vulnerability inherent in any standing motion. The key challenge is managing the moment of commitment where you shift from a guard-based defensive structure to a standing posture, as this transition point creates a brief window where you are neither fully in guard nor fully standing. Mastery of this technique transforms your open guard game by adding a credible standing threat that forces your opponent to maintain engagement, opening up sweep and submission opportunities from guard.
 
 **From Position**: [[Positions/Open Guard]] (Bottom)
+
+**Other side**: [[Transitions/Technical Stand Up from Open Guard/Defender|Technical Stand Up from Open Guard as the defender]] · **Both sides**: [[Transitions/Technical Stand Up from Open Guard|Technical Stand Up from Open Guard]]
 
 </section>
 

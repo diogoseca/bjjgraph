@@ -152,6 +152,8 @@ Defending against the Roll Escape from Cross Body Ride requires the top player t
 
 **Opponent's Starting Position**: [[Positions/Cross Body Ride]] (Bottom)
 
+**Other side**: [[Transitions/Roll Escape from Cross Body Ride/Attacker|Roll Escape from Cross Body Ride as the attacker]] · **Both sides**: [[Transitions/Roll Escape from Cross Body Ride|Roll Escape from Cross Body Ride]]
+
 </section>
 
 

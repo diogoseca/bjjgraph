@@ -165,7 +165,8 @@ description: "How to defend against Flower Sweep in BJJ. Recognition cues, defen
       "thumbnailUrl": "https://i.ytimg.com/vi/cpjRXgi3FE4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cpjRXgi3FE4?start=115",
       "url": "https://www.youtube.com/watch?v=cpjRXgi3FE4",
-      "duration": "PT217S"
+      "duration": "PT217S",
+      "uploadDate": "2019-04-23T14:20:15-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The most critical defensive window occurs during the angle creation and hook ins
 Advanced defenders recognize that the Flower Sweep rarely comes in isolation. It is typically part of a chain involving Hip Bump Sweeps, triangles, and armbars. Defending the sweep while exposing yourself to submissions is worse than being swept. The optimal defensive approach neutralizes the sweep mechanics while keeping your arms safe and your posture recoverable, forcing the bottom player to reset rather than chain into higher-percentage attacks.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Flower Sweep/Attacker|Flower Sweep as the attacker]] · **Both sides**: [[Transitions/Flower Sweep|Flower Sweep]]
 
 </section>
 

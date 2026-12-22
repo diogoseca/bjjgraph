@@ -197,7 +197,8 @@ description: "Master Leg Extraction from Cross Ashi-Garami. Step-by-step guide t
       "thumbnailUrl": "https://i.ytimg.com/vi/0T4T2so40C4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0T4T2so40C4",
       "url": "https://www.youtube.com/watch?v=0T4T2so40C4",
-      "duration": "PT171S"
+      "duration": "PT171S",
+      "uploadDate": "2023-09-10T11:08:36-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Master Leg Extraction from Cross Ashi-Garami. Step-by-step guide t
 As the person executing the Leg Extraction from Cross Ashi, your objective is to systematically dismantle the opponent's crossed leg structure by clearing connection points in a specific sequence, then withdrawing your trapped leg to recover an active open guard. Cross ashi presents a unique extraction challenge because the crossed legs create a wedge effect that prevents simple linear withdrawal. The outside cross must be cleared first to break the geometric advantage, then the inside hook can be addressed. Throughout the escape, heel protection is paramount: cross ashi provides excellent finishing angles for heel hooks, and any extraction motion that bends the knee or exposes the heel creates a more dangerous situation than the original entanglement. Success requires recognizing the brief windows when the opponent adjusts their position or grip, then executing the clearing sequence decisively during that adjustment.
 
 **From Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Bottom)
+
+**Other side**: [[Transitions/Leg Extraction from Cross Ashi/Defender|Leg Extraction from Cross Ashi as the defender]] · **Both sides**: [[Transitions/Leg Extraction from Cross Ashi|Leg Extraction from Cross Ashi]]
 
 </section>
 

@@ -170,7 +170,8 @@ description: "Master Cross Body Ride Top position in BJJ. Dominant turtle top co
       "thumbnailUrl": "https://i.ytimg.com/vi/tQdLbooJjvI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tQdLbooJjvI",
       "url": "https://www.youtube.com/watch?v=tQdLbooJjvI",
-      "duration": "PT13S"
+      "duration": "PT13S",
+      "uploadDate": "2022-10-05T02:03:38-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Cross Body Ride Top position in BJJ. Dominant turtle top co
       "thumbnailUrl": "https://i.ytimg.com/vi/aX87dPPVcGU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aX87dPPVcGU",
       "url": "https://www.youtube.com/watch?v=aX87dPPVcGU",
-      "duration": "PT107S"
+      "duration": "PT107S",
+      "uploadDate": "2023-03-23T05:04:38-07:00"
     },
     {
       "@type": "VideoObject",
@@ -190,7 +192,8 @@ description: "Master Cross Body Ride Top position in BJJ. Dominant turtle top co
       "thumbnailUrl": "https://i.ytimg.com/vi/PTe4-NhLXf8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PTe4-NhLXf8",
       "url": "https://www.youtube.com/watch?v=PTe4-NhLXf8",
-      "duration": "PT24S"
+      "duration": "PT24S",
+      "uploadDate": "2023-04-14T11:25:24-07:00"
     }
   ]
 }
@@ -207,6 +210,8 @@ Cross Body Ride Top is a dominant controlling position used when the opponent is
 The Cross Body Ride is a critical transitional position in no-gi grappling and serves as a gateway to back control, the crucifix, and various submission attacks. It allows the top player to apply heavy shoulder pressure while maintaining mobility to follow the opponent's defensive movements. The position is particularly effective because it neutralizes the turtle position's defensive advantages while creating multiple offensive pathways.
 
 Modern approaches to the Cross Body Ride emphasize dynamic control rather than static holding, with practitioners constantly adjusting weight distribution and grip placement based on the opponent's reactions. This position represents the intersection of technical control and athletic adaptability, requiring practitioners to read and respond to defensive movements while maintaining dominant positioning throughout the engagement.
+
+**Other side**: [[Positions/Cross Body Ride/Bottom|Cross Body Ride from the bottom]] · **Both sides**: [[Positions/Cross Body Ride|Cross Body Ride]]
 
 </section>
 
@@ -320,8 +325,8 @@ Modern approaches to the Cross Body Ride emphasize dynamic control rather than s
 
 
 **If opponent flattens completely to belly exposing back:**
-- Execute **[[Submissions/Rear Naked Choke/Attacker|Rear Naked Choke]]** → [[Positions/Back Control]] (Probability: 65%)
-- Execute **[[Submissions/Bow and Arrow Choke/Attacker|Bow and Arrow Choke]]** → [[Positions/Back Control]] (Probability: 55%)
+- Execute **[[Submissions/Rear Naked Choke|Rear Naked Choke]]** → [[Positions/Back Control]] (Probability: 65%)
+- Execute **[[Submissions/Bow and Arrow Choke|Bow and Arrow Choke]]** → [[Positions/Back Control]] (Probability: 55%)
 
 
 

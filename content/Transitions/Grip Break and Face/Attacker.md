@@ -184,6 +184,8 @@ Strategically, this escape is preferred when you have sufficient space to rotate
 
 **From Position**: [[Positions/Back Control/Standing Back Control]] (Bottom)
 
+**Other side**: [[Transitions/Grip Break and Face/Defender|Grip Break and Face as the defender]] · **Both sides**: [[Transitions/Grip Break and Face|Grip Break and Face]]
+
 </section>
 
 

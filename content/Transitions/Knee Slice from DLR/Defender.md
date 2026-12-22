@@ -165,7 +165,8 @@ description: "Defend against the Knee Slice from De La Riva Guard. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/yyVlOavhQZA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yyVlOavhQZA",
       "url": "https://www.youtube.com/watch?v=yyVlOavhQZA",
-      "duration": "PT102S"
+      "duration": "PT102S",
+      "uploadDate": "2022-08-29T09:09:34-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend against the Knee Slice from De La Riva Guard. Recognition c
 Defending the Knee Slice from DLR requires proactive disruption of the passer's sequential approach rather than reactive scrambling after the knee has already begun cutting through. As the DLR guard player, your primary defensive objective is maintaining hook integrity and ankle grip connection, which together form the foundation of your guard structure. When the passer begins stripping your hook, you must immediately escalate your offensive threats—attempting sweeps or inversions during their grip-fighting phase forces them to abandon the pass and defend. The worst defensive strategy is passively allowing the passer to complete each phase of the knee slice sequence unchallenged, as each completed phase makes the next progressively harder to stop. Early recognition and aggressive counter-attacking are far more effective than late-stage damage control.
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard]] (Top)
+
+**Other side**: [[Transitions/Knee Slice from DLR/Attacker|Knee Slice from DLR as the attacker]] · **Both sides**: [[Transitions/Knee Slice from DLR|Knee Slice from DLR]]
 
 </section>
 

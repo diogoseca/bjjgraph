@@ -191,7 +191,8 @@ description: "Master offensive sweeps against Combat Base in BJJ. Step-by-step g
       "thumbnailUrl": "https://i.ytimg.com/vi/Ge4PxqkgVN4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ge4PxqkgVN4?start=28",
       "url": "https://www.youtube.com/watch?v=Ge4PxqkgVN4",
-      "duration": "PT205S"
+      "duration": "PT205S",
+      "uploadDate": "2022-06-27T09:00:14-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master offensive sweeps against Combat Base in BJJ. Step-by-step g
 As the attacker executing the sweep from combat base, your primary task is converting the opponent's asymmetric stance into a vulnerability. Combat base provides strong forward-backward resistance but creates a diagonal line of weakness from the posted knee to the planted foot. Your systematic approach involves three phases: establishing grip control and hook placement to create connection, generating an off-balancing angle through hip escape and weight loading, and executing the sweep by elevating the hook while directing the opponent's upper body along their weakest structural line. The entire sequence depends on timing your attack to moments when the opponent's weight shifts forward during passing attempts or grip fighting, as a settled, weight-back combat base is significantly harder to sweep. Reading weight distribution through your hook contact is the critical skill that separates successful sweeps from wasted energy.
 
 **From Position**: [[Positions/Combat Base]] (Bottom)
+
+**Other side**: [[Transitions/Sweep from Combat Base/Defender|Sweep from Combat Base as the defender]] · **Both sides**: [[Transitions/Sweep from Combat Base|Sweep from Combat Base]]
 
 </section>
 

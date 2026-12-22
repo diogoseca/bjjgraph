@@ -185,7 +185,8 @@ description: "How to execute Side Control to North-South in BJJ. Attacking persp
       "thumbnailUrl": "https://i.ytimg.com/vi/-O7SfSANtWU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-O7SfSANtWU?start=26",
       "url": "https://www.youtube.com/watch?v=-O7SfSANtWU",
-      "duration": "PT280S"
+      "duration": "PT280S",
+      "uploadDate": "2023-02-10T20:37:00-08:00"
     }
   ]
 }
@@ -200,6 +201,8 @@ description: "How to execute Side Control to North-South in BJJ. Attacking persp
 The transition from Side Control to North-South is a fundamental positional advancement that creates new submission opportunities and eliminates defensive frames. This movement maintains maximum pressure while switching your position perpendicular to your opponent, placing your head near their hips and your hips near their head. The North-South position offers unique attacking angles for chokes, kimuras, and armbars while severely limiting your opponent's escape options. Unlike Side Control where opponents can create frames with their near-side arm, North-South removes this defensive tool entirely. The transition is highest percentage when executed as a response to specific defensive movements, particularly when opponents turn into you or attempt to recover guard. Understanding when to transition versus when to maintain Side Control is critical for strategic positional flow.
 
 **From Position**: [[Positions/Side Control]] (Top)
+
+**Other side**: [[Transitions/Side Control to North-South/Defender|Side Control to North-South as the defender]] · **Both sides**: [[Transitions/Side Control to North-South|Side Control to North-South]]
 
 </section>
 

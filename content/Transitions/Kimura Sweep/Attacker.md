@@ -191,7 +191,8 @@ description: "How to execute Kimura Sweep in BJJ. Attacking perspective with set
       "thumbnailUrl": "https://i.ytimg.com/vi/ZU6B6JURfVI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZU6B6JURfVI",
       "url": "https://www.youtube.com/watch?v=ZU6B6JURfVI",
-      "duration": "PT65S"
+      "duration": "PT65S",
+      "uploadDate": "2020-05-05T09:05:13-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Kimura Sweep in BJJ. Attacking perspective with set
       "thumbnailUrl": "https://i.ytimg.com/vi/1nYCH-d9sKY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1nYCH-d9sKY",
       "url": "https://www.youtube.com/watch?v=1nYCH-d9sKY",
-      "duration": "PT153S"
+      "duration": "PT153S",
+      "uploadDate": "2021-02-04T10:25:15-08:00"
     }
   ]
 }
@@ -220,6 +222,8 @@ Strategically, the Kimura Sweep creates a dilemma for the opponent: defend the K
 At higher levels, the Kimura Sweep integrates into broader attacking systems where the initial grip threat forces reactions that open pathways to back takes, hip bumps, or direct submission finishes. Understanding when to commit to the sweep versus when to maintain grip pressure for other attacks distinguishes intermediate from advanced practitioners.
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Kimura Sweep/Defender|Kimura Sweep as the defender]] · **Both sides**: [[Transitions/Kimura Sweep|Kimura Sweep]]
 
 </section>
 

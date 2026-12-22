@@ -165,7 +165,8 @@ description: "Crackhead Control Entry (defender): Avoid extending an arm between
       "thumbnailUrl": "https://i.ytimg.com/vi/AvivOVuYcCk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AvivOVuYcCk",
       "url": "https://www.youtube.com/watch?v=AvivOVuYcCk",
-      "duration": "PT131S"
+      "duration": "PT131S",
+      "uploadDate": "2022-10-27T08:32:14-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Crackhead Control Entry (defender): Avoid extending an arm between
       "thumbnailUrl": "https://i.ytimg.com/vi/ZqiF7-4OFsU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZqiF7-4OFsU",
       "url": "https://www.youtube.com/watch?v=ZqiF7-4OFsU",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2018-07-02T11:30:00-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Crackhead Control Entry (defender): Avoid extending an arm between
       "thumbnailUrl": "https://i.ytimg.com/vi/_QgRae3Hxvs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_QgRae3Hxvs",
       "url": "https://www.youtube.com/watch?v=_QgRae3Hxvs",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2021-11-22T16:14:49-08:00"
     }
   ]
 }
@@ -208,6 +211,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 The early escape keeps an elbow inside before both legs close high. Once an arm is isolated for a submission, stop treating the exchange as a posture contest: open the controlling connection or tap before trying to lift the head.
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard]] (Bottom)
+
+**Other side**: [[Transitions/Crackhead Control Entry/Attacker|Crackhead Control Entry as the attacker]] · **Both sides**: [[Transitions/Crackhead Control Entry|Crackhead Control Entry]]
 
 </section>
 

@@ -159,7 +159,8 @@ description: "Defend the heel hook from inverted guard. Recognition cues, escape
       "thumbnailUrl": "https://i.ytimg.com/vi/KmGhb2j68Ng/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KmGhb2j68Ng",
       "url": "https://www.youtube.com/watch?v=KmGhb2j68Ng",
-      "duration": "PT33S"
+      "duration": "PT33S",
+      "uploadDate": "2023-09-07T20:53:36-07:00"
     }
   ]
 }
@@ -175,6 +176,8 @@ Defending the heel hook from inverted guard demands early recognition and immedi
 
 **Opponent's Starting Position**: [[Positions/Inverted Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Heel Hook/from Inverted Guard/Attacker|Heel Hook from Inverted Guard as the attacker]] · **Both sides**: [[Submissions/Heel Hook/from Inverted Guard|Heel Hook from Inverted Guard]]
 
 </section>
 

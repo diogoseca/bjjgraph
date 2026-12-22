@@ -53,7 +53,8 @@ description: "Master North-South position in BJJ. Complete guide covering top co
       "thumbnailUrl": "https://i.ytimg.com/vi/XaLBmGnHm78/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XaLBmGnHm78",
       "url": "https://www.youtube.com/watch?v=XaLBmGnHm78",
-      "duration": "PT36S"
+      "duration": "PT36S",
+      "uploadDate": "2022-09-13T21:10:47-07:00"
     }
   ]
 }
@@ -285,7 +286,7 @@ The position demands different strategic approaches based on whether you're esta
 
 - **[[Submissions/Americana/from North-South/Attacker|Americana from North-South]]** (4% of attempts)
 
-- **[[Positions/Knee on Belly/Attacker|Knee on Belly]]** (9% of attempts)
+- **[[Transitions/Knee on Belly/Attacker|Knee on Belly]]** (9% of attempts)
 
 - **[[Transitions/Arm Triangle Setup/Attacker|Arm Triangle Setup]]** (9% of attempts)
 

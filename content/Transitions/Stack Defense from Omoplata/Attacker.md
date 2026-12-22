@@ -191,7 +191,8 @@ description: "Master the attacker perspective for stack defense from omoplata. L
       "thumbnailUrl": "https://i.ytimg.com/vi/FtRBzcl9UMA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FtRBzcl9UMA?start=65",
       "url": "https://www.youtube.com/watch?v=FtRBzcl9UMA",
-      "duration": "PT355S"
+      "duration": "PT355S",
+      "uploadDate": "2021-08-17T19:33:24-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the attacker perspective for stack defense from omoplata. L
 As the attacker executing the stack defense, you are the practitioner who has established omoplata control from bottom and must now address your opponent's stacking attempt. Your primary objective is to redirect their forward momentum laterally while maintaining shoulder isolation, converting their escape attempt into a sweeping opportunity. The stack is predictable in its direction—forward and downward—which allows you to prepare your defensive framework before it develops fully. The key to successful stack defense is proactive hip angle management combined with strategic grip placement on the opponent's hip or belt. Rather than fighting the stack directly with muscular effort, you use positional adjustments that increase your mechanical advantage while decreasing the opponent's ability to compress you. This transforms a defensive situation into an offensive one, exemplifying the concept that the best defense creates attacking opportunities.
 
 **From Position**: [[Positions/Omoplata Control]] (Bottom)
+
+**Other side**: [[Transitions/Stack Defense from Omoplata/Defender|Stack Defense from Omoplata as the defender]] · **Both sides**: [[Transitions/Stack Defense from Omoplata|Stack Defense from Omoplata]]
 
 </section>
 

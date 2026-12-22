@@ -165,7 +165,8 @@ description: "Complete guide to preventing the Cartwheel Escape from Omoplata in
       "thumbnailUrl": "https://i.ytimg.com/vi/NZEf9jXzCYA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NZEf9jXzCYA",
       "url": "https://www.youtube.com/watch?v=NZEf9jXzCYA",
-      "duration": "PT80S"
+      "duration": "PT80S",
+      "uploadDate": "2020-04-18T04:24:14-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Complete guide to preventing the Cartwheel Escape from Omoplata in
 As the defender holding the omoplata, your primary objective is to prevent the cartwheel escape by establishing control points that eliminate the forward rolling window. The cartwheel escape is the most common defensive reaction to the omoplata, so anticipating and countering it is fundamental to finishing the submission or transitioning to superior positions. Your control hierarchy begins with hip or belt control to anchor the opponent's body, followed by sitting up to increase shoulder rotation pressure, and using your free leg to block forward momentum. When the escape is attempted despite your control, the secondary strategy shifts from prevention to exploitation - following the roll momentum to transition into mount or side control through the omoplata sweep. Understanding both prevention and exploitation gives you a comprehensive defensive framework that turns the opponent's escape attempt into your positional advancement opportunity. The key insight is that the cartwheel escape requires forward momentum and space, both of which you can systematically deny through early grip establishment and perpendicular body positioning.
 
 **Opponent's Starting Position**: [[Positions/Omoplata Control]] (Bottom)
+
+**Other side**: [[Transitions/Cartwheel Escape from Omoplata/Attacker|Cartwheel Escape from Omoplata as the attacker]] · **Both sides**: [[Transitions/Cartwheel Escape from Omoplata|Cartwheel Escape from Omoplata]]
 
 </section>
 

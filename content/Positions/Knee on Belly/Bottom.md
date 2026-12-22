@@ -171,7 +171,8 @@ description: "Master escaping Knee on Belly Bottom in BJJ. Defensive position re
       "thumbnailUrl": "https://i.ytimg.com/vi/Wn01Ynw7O28/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Wn01Ynw7O28",
       "url": "https://www.youtube.com/watch?v=Wn01Ynw7O28",
-      "duration": "PT40S"
+      "duration": "PT40S",
+      "uploadDate": "2023-01-17T02:00:14-08:00"
     },
     {
       "@type": "VideoObject",
@@ -181,7 +182,8 @@ description: "Master escaping Knee on Belly Bottom in BJJ. Defensive position re
       "thumbnailUrl": "https://i.ytimg.com/vi/LvhfomaVNqw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LvhfomaVNqw",
       "url": "https://www.youtube.com/watch?v=LvhfomaVNqw",
-      "duration": "PT30S"
+      "duration": "PT30S",
+      "uploadDate": "2020-08-05T09:16:06-07:00"
     },
     {
       "@type": "VideoObject",
@@ -191,7 +193,8 @@ description: "Master escaping Knee on Belly Bottom in BJJ. Defensive position re
       "thumbnailUrl": "https://i.ytimg.com/vi/DagXZb2hses/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DagXZb2hses",
       "url": "https://www.youtube.com/watch?v=DagXZb2hses",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2018-07-25T13:18:12-07:00"
     }
   ]
 }
@@ -207,6 +210,8 @@ description: "Master escaping Knee on Belly Bottom in BJJ. Defensive position re
 <section id="overview" class="content-section">
 
 Knee on Belly Bottom is a highly disadvantageous defensive position where the practitioner is flat on their back with the opponent's knee driving into their diaphragm or solar plexus. This position represents one of the most pressure-intensive scenarios in Brazilian Jiu-Jitsu, requiring immediate defensive action to prevent both submission attacks and further positional deterioration. The bottom player must manage overwhelming chest pressure while protecting their neck and arms from various submission threats including armbars, Americanas, and collar chokes. Understanding proper defensive framing, hip escape mechanics, and re-guard strategies is essential for survival and escape. The position scores 2 points for the top player in IBJJF competition and creates a significant advantage in the control hierarchy. Success from this position is measured not by offensive capability but by the speed and efficiency of escape back to guard or neutral positions. The key to effective defense lies in immediate frame creation, hip movement to create angles, and systematic pressure management that prevents the opponent from consolidating control or advancing to mount.
+
+**Other side**: [[Positions/Knee on Belly/Top|Knee on Belly from the top]] · **Both sides**: [[Positions/Knee on Belly|Knee on Belly]]
 
 </section>
 

@@ -197,7 +197,8 @@ description: "Learn to maintain the Truck position in BJJ with boot pressure ret
       "thumbnailUrl": "https://i.ytimg.com/vi/YqlKl-La88s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YqlKl-La88s",
       "url": "https://www.youtube.com/watch?v=YqlKl-La88s",
-      "duration": "PT216S"
+      "duration": "PT216S",
+      "uploadDate": "2017-12-17T13:31:49-08:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Learn to maintain the Truck position in BJJ with boot pressure ret
 Maintaining the Truck from the top requires continuous management of three interconnected control systems: boot pressure on the hip, leg entanglement restricting lower body mobility, and upper body connection preventing forward rolls or rotation. The attacker must treat maintenance not as a passive state but as an active process of reading escape attempts and adjusting control before gaps open. Every micro-adjustment in boot angle, leg hook depth, and chest pressure determines whether the position holds or collapses. The skilled maintenance player creates a sensation of inescapable pressure that drains the opponent's energy and morale, setting up submission attempts from a position of absolute control.
 
 **From Position**: [[Positions/Twister Control/Truck]] (Top)
+
+**Other side**: [[Transitions/Truck Maintenance/Defender|Truck Maintenance as the defender]] · **Both sides**: [[Transitions/Truck Maintenance|Truck Maintenance]]
 
 </section>
 

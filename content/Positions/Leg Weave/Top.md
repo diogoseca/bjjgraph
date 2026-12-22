@@ -146,7 +146,8 @@ description: "Leg Weave top perspective: Thread the arm through the available le
       "thumbnailUrl": "https://i.ytimg.com/vi/sNbJLknPgQM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sNbJLknPgQM",
       "url": "https://www.youtube.com/watch?v=sNbJLknPgQM",
-      "duration": "PT107S"
+      "duration": "PT107S",
+      "uploadDate": "2022-09-13T07:20:14-07:00"
     }
   ]
 }
@@ -165,6 +166,8 @@ Thread the arm through the available leg gap and connect to the lower thigh or k
 Move the hips and feet without collapsing all weight over the woven arm. Remove the remaining foot or half-guard hook before establishing side control. If the bottom player turns or inserts a frame, keep control of distance and reset the pass rather than forcing a fixed angle.
 
 The weaving limb is the passer's arm. The passer still moves the feet and hips to clear the guard, but threading a shin through the legs is not the defining weave in this instruction. Apply gradual body pressure and move the hip with the leg. Avoid forcing a planted knee sideways or leaving the weaving arm extended under a sudden kimura counter.
+
+**Other side**: [[Positions/Leg Weave/Bottom|Leg Weave from the bottom]] · **Both sides**: [[Positions/Leg Weave|Leg Weave]]
 
 </section>
 

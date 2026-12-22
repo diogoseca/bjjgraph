@@ -173,7 +173,8 @@ description: "How to defend against Armbar from Crucifix in BJJ. Recognition, es
       "thumbnailUrl": "https://i.ytimg.com/vi/oLccpWCMh70/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oLccpWCMh70",
       "url": "https://www.youtube.com/watch?v=oLccpWCMh70",
-      "duration": "PT585S"
+      "duration": "PT585S",
+      "uploadDate": "2019-07-04T09:12:09-07:00"
     }
   ]
 }
@@ -189,6 +190,8 @@ Defending the armbar from crucifix is one of the most technically demanding defe
 
 **Opponent's Starting Position**: [[Positions/Crucifix]] (Top)
 
+
+**Other side**: [[Submissions/Armbar/from Crucifix/Attacker|Armbar from Crucifix as the attacker]] · **Both sides**: [[Submissions/Armbar/from Crucifix|Armbar from Crucifix]]
 
 </section>
 

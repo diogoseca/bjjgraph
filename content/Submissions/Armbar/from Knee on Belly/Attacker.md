@@ -185,7 +185,8 @@ description: "Master attacking the armbar from knee on belly. Step-by-step execu
       "thumbnailUrl": "https://i.ytimg.com/vi/jxZaCP3bBuM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jxZaCP3bBuM",
       "url": "https://www.youtube.com/watch?v=jxZaCP3bBuM",
-      "duration": "PT65S"
+      "duration": "PT65S",
+      "uploadDate": "2022-12-19T16:06:44-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Master attacking the armbar from knee on belly. Step-by-step execu
       "thumbnailUrl": "https://i.ytimg.com/vi/JQMSXF2uVfA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JQMSXF2uVfA",
       "url": "https://www.youtube.com/watch?v=JQMSXF2uVfA",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2021-01-03T23:30:11-08:00"
     }
   ]
 }
@@ -211,6 +213,8 @@ Attacking the armbar from knee on belly requires converting the opponent's natur
 
 **From Position**: [[Positions/Knee on Belly]] (Top)
 
+
+**Other side**: [[Submissions/Armbar/from Knee on Belly/Defender|Armbar from Knee on Belly as the defender]] · **Both sides**: [[Submissions/Armbar/from Knee on Belly|Armbar from Knee on Belly]]
 
 </section>
 

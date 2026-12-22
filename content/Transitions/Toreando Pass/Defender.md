@@ -172,7 +172,8 @@ description: "How to defend against Toreando Pass in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/Ad4250mBWKc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ad4250mBWKc",
       "url": "https://www.youtube.com/watch?v=Ad4250mBWKc",
-      "duration": "PT84S"
+      "duration": "PT84S",
+      "uploadDate": "2019-03-15T06:46:46-07:00"
     }
   ]
 }
@@ -190,6 +191,8 @@ description: "How to defend against Toreando Pass in BJJ. Recognition cues, defe
 Defending the Toreando Pass requires early recognition, disciplined grip fighting, and active hip engagement to prevent the passer from establishing the bilateral leg control and lateral angle that make this pass so effective. The guard player's primary objective is to deny the passer's knee or pant grips, maintain at least one foot-on-hip frame, and keep the hips aligned toward the passer so that any lateral movement can be tracked. Because the Toreando relies on explosive speed and simultaneous leg redirection, the defender must respond in the earliest stages of the pass — once the passer has committed to the lateral step with strong grips, the window for effective defense narrows dramatically. Successful defense creates opportunities to either retain open guard through hip tracking and re-framing, or to capitalize on the passer's lateral commitment by attacking with sweeps that exploit their displaced base. The best defenders treat Toreando defense not as a passive survival exercise but as an offensive opportunity: the passer's movement creates predictable angles that can be countered with well-timed inversions, hip switches, and collar drags.
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Top)
+
+**Other side**: [[Transitions/Toreando Pass/Attacker|Toreando Pass as the attacker]] · **Both sides**: [[Transitions/Toreando Pass|Toreando Pass]]
 
 </section>
 

@@ -197,7 +197,8 @@ description: "Execute the Electric Chair entry from Deep Half Guard. Step-by-ste
       "thumbnailUrl": "https://i.ytimg.com/vi/O18n2Z5HISI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/O18n2Z5HISI",
       "url": "https://www.youtube.com/watch?v=O18n2Z5HISI",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2023-05-04T08:03:40-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Execute the Electric Chair entry from Deep Half Guard. Step-by-ste
       "thumbnailUrl": "https://i.ytimg.com/vi/-2Uuvg3B-WI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-2Uuvg3B-WI",
       "url": "https://www.youtube.com/watch?v=-2Uuvg3B-WI",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2023-07-12T08:56:19-07:00"
     }
   ]
 }
@@ -222,6 +224,8 @@ description: "Execute the Electric Chair entry from Deep Half Guard. Step-by-ste
 As the attacker executing the Electric Chair Entry from Deep Half, your objective is to layer lockdown control onto your existing deep half underhook to create an inescapable sweep-submission configuration. You already control the opponent's base through the deep half position. The Electric Chair entry adds a second axis of control through the lockdown, trapping their near leg while your underhook controls the far leg. This dual-leg control creates the splitting pressure that defines the Electric Chair and makes the position nearly impossible to defend without conceding either the sweep or the submission. Success depends on maintaining your deep underhook throughout the lockdown threading process and timing the hip extension to catch the opponent before they can establish crossface or extract their leg.
 
 **From Position**: [[Positions/Half Guard/Deep Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Electric Chair Entry from Deep Half/Defender|Electric Chair Entry from Deep Half as the defender]] · **Both sides**: [[Transitions/Electric Chair Entry from Deep Half|Electric Chair Entry from Deep Half]]
 
 </section>
 

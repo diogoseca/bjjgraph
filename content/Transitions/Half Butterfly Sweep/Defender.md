@@ -157,7 +157,8 @@ description: "Defend and counter the Half Butterfly Sweep in BJJ. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/Wgnw31_o3kk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Wgnw31_o3kk",
       "url": "https://www.youtube.com/watch?v=Wgnw31_o3kk",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2019-05-07T18:33:16-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Defend and counter the Half Butterfly Sweep in BJJ. Recognition cu
 Defending the Half Butterfly Sweep requires the top player to recognize the sweep setup early and apply specific defensive measures before the bottom player can coordinate their elevation drive with upper body pulling mechanics. The primary defensive strategy centers on preventing the conditions necessary for the sweep: disrupting the butterfly hook's elevation capacity through low hip pressure, neutralizing the underhook through whizzer or overhook control, and managing weight distribution to avoid being loaded forward over the hook. Early recognition of the sweep setup through tactile cues allows the defender to choose between defensive responses ranging from conservative sprawling to aggressive counter-passing, each with different risk-reward profiles depending on the bottom player's grip configuration and commitment level.
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard/Half Butterfly]] (Bottom)
+
+**Other side**: [[Transitions/Half Butterfly Sweep/Attacker|Half Butterfly Sweep as the attacker]] · **Both sides**: [[Transitions/Half Butterfly Sweep|Half Butterfly Sweep]]
 
 </section>
 

@@ -51,7 +51,8 @@ description: "Master the Bridge and Roll escape from Mount in BJJ. Complete brea
       "thumbnailUrl": "https://i.ytimg.com/vi/2uuP147GoBk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2uuP147GoBk",
       "url": "https://www.youtube.com/watch?v=2uuP147GoBk",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-05-03T17:17:28-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Bridge and Roll escape from Mount in BJJ. Complete brea
       "thumbnailUrl": "https://i.ytimg.com/vi/Q2YZ0oiVMYo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Q2YZ0oiVMYo",
       "url": "https://www.youtube.com/watch?v=Q2YZ0oiVMYo",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2020-03-21T18:06:02-07:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "Defend and escape the Inside Sankaku heel hook finish with early r
       "thumbnailUrl": "https://i.ytimg.com/vi/1-17BEM8qgI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1-17BEM8qgI?start=61",
       "url": "https://www.youtube.com/watch?v=1-17BEM8qgI",
-      "duration": "PT282S"
+      "duration": "PT282S",
+      "uploadDate": "2022-02-01T08:51:55-08:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending the heel hook from Inside Sankaku is one of the most urgent defensive 
 
 **Opponent's Starting Position**: [[Positions/Inside Sankaku]] (Top)
 
+
+**Other side**: [[Submissions/Inside Heel Hook/from Inside Sankaku/Attacker|Inside Heel Hook from Inside Sankaku as the attacker]] · **Both sides**: [[Submissions/Inside Heel Hook/from Inside Sankaku|Inside Heel Hook from Inside Sankaku]]
 
 </section>
 

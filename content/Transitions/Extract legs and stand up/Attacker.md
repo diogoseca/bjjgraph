@@ -185,7 +185,8 @@ description: "How to execute Extract legs and stand up in BJJ. Attacking perspec
       "thumbnailUrl": "https://i.ytimg.com/vi/kvDnNTzT2wc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kvDnNTzT2wc?start=39",
       "url": "https://www.youtube.com/watch?v=kvDnNTzT2wc",
-      "duration": "PT284S"
+      "duration": "PT284S",
+      "uploadDate": "2022-05-23T09:00:24-07:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ The extraction sequence requires precise timing, explosive hip movement, and coo
 Strategically, this escape reflects modern competitive reality: when facing a superior leg lock practitioner, the intelligent choice is often disengagement rather than engagement. Standing up resets the exchange on neutral terms where takedown wrestling and guard passing become the primary battlegrounds instead of leg lock exchanges that favor your opponent.
 
 **From Position**: [[Positions/Ashi Garami/50-50 Guard]] (Bottom)
+
+**Other side**: [[Transitions/Extract legs and stand up/Defender|Extract legs and stand up as the defender]] · **Both sides**: [[Transitions/Extract legs and stand up|Extract legs and stand up]]
 
 </section>
 

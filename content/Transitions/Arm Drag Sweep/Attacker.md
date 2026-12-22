@@ -191,7 +191,8 @@ description: "How to execute the Arm Drag Sweep in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/VU5hNAnHzXA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VU5hNAnHzXA",
       "url": "https://www.youtube.com/watch?v=VU5hNAnHzXA",
-      "duration": "PT102S"
+      "duration": "PT102S",
+      "uploadDate": "2023-04-03T20:33:13-07:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ The technique exploits the opponent's forward pressure and arm positioning by re
 What makes the arm drag sweep particularly powerful in modern BJJ is its adaptability across gi and no-gi contexts, its effectiveness against both conservative and aggressive opponents, and its natural integration into submission chains. The technique serves as a gateway movement that opens multiple attacking sequences while maintaining offensive pressure throughout the transition.
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Arm Drag Sweep/Defender|Arm Drag Sweep as the defender]] · **Both sides**: [[Transitions/Arm Drag Sweep|Arm Drag Sweep]]
 
 </section>
 

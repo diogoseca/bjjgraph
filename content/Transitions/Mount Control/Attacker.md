@@ -185,7 +185,8 @@ description: "How to execute Mount Control in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/SGZ5wD3z73Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SGZ5wD3z73Q",
       "url": "https://www.youtube.com/watch?v=SGZ5wD3z73Q",
-      "duration": "PT106S"
+      "duration": "PT106S",
+      "uploadDate": "2017-02-15T07:17:54-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Mount Control in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/4eDtPYQ0bps/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4eDtPYQ0bps",
       "url": "https://www.youtube.com/watch?v=4eDtPYQ0bps",
-      "duration": "PT151S"
+      "duration": "PT151S",
+      "uploadDate": "2022-11-03T07:47:59-07:00"
     }
   ]
 }
@@ -210,6 +212,8 @@ description: "How to execute Mount Control in BJJ. Attacking perspective with se
 Mount Control represents the ongoing process of maintaining dominant position against an actively escaping opponent. Unlike initial consolidation which establishes the mount, Mount Control addresses the dynamic battle that continues throughout the position - reading escape attempts, adjusting base in real-time, and using pressure to drain defensive resources. The fundamental principle is that mount maintenance is not passive holding but active control through constant micro-adjustments. Every time your opponent creates a frame, you eliminate it. Every bridge attempt requires base adjustment. Every hip escape must be blocked before it generates momentum. This constant responsiveness transforms mount from a position that can be escaped with patience into an inescapable cage that progressively worsens for the defender. The strategic goal of Mount Control extends beyond simply staying on top - it involves systematically degrading your opponent's defensive capacity through sustained pressure while preserving your energy and creating submission opportunities. Skilled practitioners use Mount Control to create dilemmas: the opponent's attempts to escape actually open them to attacks, while staying still allows you to advance position. This creates a lose-lose scenario for the defender where their best option becomes surrendering to a submission rather than continuing to fight the mount.
 
 **From Position**: [[Positions/Mount]] (Top)
+
+**Other side**: [[Transitions/Mount Control/Defender|Mount Control as the defender]] · **Both sides**: [[Transitions/Mount Control|Mount Control]]
 
 </section>
 

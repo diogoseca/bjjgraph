@@ -171,7 +171,8 @@ description: "Master defensive strategies from Reverse Mount Bottom. Learn syste
       "thumbnailUrl": "https://i.ytimg.com/vi/j-9zCfMp4RY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/j-9zCfMp4RY",
       "url": "https://www.youtube.com/watch?v=j-9zCfMp4RY",
-      "duration": "PT197S"
+      "duration": "PT197S",
+      "uploadDate": "2017-10-07T08:32:14-07:00"
     }
   ]
 }
@@ -191,6 +192,8 @@ Reverse Mount Bottom is a highly defensive position where the practitioner is mo
 The primary objective is rapid escape to less compromising positions through systematic hip movement, turning, and re-guarding sequences. This position often occurs during scrambles, failed takedown defenses, or when an opponent successfully transitions from turtle or other positions. The defender's back is exposed, creating immediate submission threats and eliminating the visual feedback normally available in face-to-face defensive positions.
 
 Understanding the escape hierarchy and maintaining composure under pressure are critical for survival and eventual position improvement from this highly unfavorable state. The defender must balance immediate neck protection with continuous movement toward improved positions, never allowing the opponent to settle their weight and establish complete control.
+
+**Other side**: [[Positions/Reverse Mount/Top|Reverse Mount from the top]] · **Both sides**: [[Positions/Reverse Mount|Reverse Mount]]
 
 </section>
 

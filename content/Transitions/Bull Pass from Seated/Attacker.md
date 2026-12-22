@@ -186,6 +186,8 @@ Executing the Bull Pass from Seated Guard requires explosive forward commitment 
 
 **From Position**: [[Positions/Seated Guard]] (Top)
 
+**Other side**: [[Transitions/Bull Pass from Seated/Defender|Bull Pass from Seated as the defender]] · **Both sides**: [[Transitions/Bull Pass from Seated|Bull Pass from Seated]]
+
 </section>
 
 

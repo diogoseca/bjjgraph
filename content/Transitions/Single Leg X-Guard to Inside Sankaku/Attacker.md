@@ -178,7 +178,8 @@ description: "How to enter Inside Sankaku from Single Leg X-Guard in BJJ. Attack
       "thumbnailUrl": "https://i.ytimg.com/vi/PGQ7YYfu76Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PGQ7YYfu76Q",
       "url": "https://www.youtube.com/watch?v=PGQ7YYfu76Q",
-      "duration": "PT65S"
+      "duration": "PT65S",
+      "uploadDate": "2022-02-11T09:18:22-08:00"
     }
   ]
 }
@@ -200,6 +201,8 @@ Timing is everything. The window opens when the opponent's weight is loaded onto
 The entry must be drilled as a controlled positional sequence before any submission is added. Arriving in Inside Sankaku is the goal of this transition; the heel hook is a separate finishing step that demands slow, deliberate application because of the catastrophic and instantaneous nature of knee and ankle ligament injury from inside heel hooks.
 
 **From Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Bottom)
+
+**Other side**: [[Transitions/Single Leg X-Guard to Inside Sankaku/Defender|Single Leg X-Guard to Inside Sankaku as the defender]] · **Both sides**: [[Transitions/Single Leg X-Guard to Inside Sankaku|Single Leg X-Guard to Inside Sankaku]]
 
 </section>
 

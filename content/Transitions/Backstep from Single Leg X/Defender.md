@@ -157,7 +157,8 @@ description: "Complete guide to defending the Backstep from Single Leg X-Guard. 
       "thumbnailUrl": "https://i.ytimg.com/vi/ZXnPR5zNNXQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZXnPR5zNNXQ?start=228",
       "url": "https://www.youtube.com/watch?v=ZXnPR5zNNXQ",
-      "duration": "PT550S"
+      "duration": "PT550S",
+      "uploadDate": "2019-07-18T15:29:16-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Complete guide to defending the Backstep from Single Leg X-Guard. 
 The defender in the Backstep from Single Leg X is the bottom player maintaining SLX guard who must recognize and counter the top player's rotational passing attempt. Effective defense requires early recognition of the backstep setup, active hook management that follows the rotation rather than holding static position, and readiness to transition to alternative attacks or guard configurations when hooks are compromised. The defender's greatest advantage is the brief vulnerability window during the top player's mid-rotation where their base is transitioning between legs and their back is partially turned. Capitalizing on this window through well-timed sweeps, leg entries, or hook re-establishment is the key to consistent defense against backstep passing.
 
 **Opponent's Starting Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Top)
+
+**Other side**: [[Transitions/Backstep from Single Leg X/Attacker|Backstep from Single Leg X as the attacker]] · **Both sides**: [[Transitions/Backstep from Single Leg X|Backstep from Single Leg X]]
 
 </section>
 

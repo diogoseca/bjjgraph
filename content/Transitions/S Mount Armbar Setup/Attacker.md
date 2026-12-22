@@ -197,7 +197,8 @@ description: "Execute the S Mount Armbar Setup in BJJ. Step-by-step guide coveri
       "thumbnailUrl": "https://i.ytimg.com/vi/nH4ly3vk7WI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nH4ly3vk7WI",
       "url": "https://www.youtube.com/watch?v=nH4ly3vk7WI",
-      "duration": "PT24S"
+      "duration": "PT24S",
+      "uploadDate": "2019-09-10T10:38:54-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Execute the S Mount Armbar Setup in BJJ. Step-by-step guide coveri
       "thumbnailUrl": "https://i.ytimg.com/vi/5UtNLw7usQk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5UtNLw7usQk",
       "url": "https://www.youtube.com/watch?v=5UtNLw7usQk",
-      "duration": "PT50S"
+      "duration": "PT50S",
+      "uploadDate": "2018-11-15T04:58:18-08:00"
     }
   ]
 }
@@ -222,6 +224,8 @@ description: "Execute the S Mount Armbar Setup in BJJ. Step-by-step guide coveri
 The S Mount Armbar Setup from the attacker's perspective is about converting superior positional control into a high-percentage submission opportunity. As the attacker, you have already achieved S Mount - one of BJJ's most dominant positions - and your objective is to transition into armbar control while maintaining continuous arm isolation and pressure. The key challenge is committing to the fall-back without creating escape windows. This setup rewards patience and precision: rushing the transition creates space for escape, while methodical execution makes the armbar nearly inevitable. The attacker must coordinate wrist control, hip pressure, knee pinch, and weight transfer as a unified sequence rather than isolated steps.
 
 **From Position**: [[Positions/Mount/S Mount]] (Top)
+
+**Other side**: [[Transitions/S Mount Armbar Setup/Defender|S Mount Armbar Setup as the defender]] · **Both sides**: [[Transitions/S Mount Armbar Setup|S Mount Armbar Setup]]
 
 </section>
 

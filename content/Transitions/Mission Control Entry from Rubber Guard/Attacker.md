@@ -191,7 +191,8 @@ description: "Execute the Mission Control entry from Rubber Guard with precise g
       "thumbnailUrl": "https://i.ytimg.com/vi/hc5zImDLQ7k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hc5zImDLQ7k",
       "url": "https://www.youtube.com/watch?v=hc5zImDLQ7k",
-      "duration": "PT46S"
+      "duration": "PT46S",
+      "uploadDate": "2008-05-13T05:38:07-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Execute the Mission Control entry from Rubber Guard with precise g
 From the attacker's perspective, entering Mission Control from Rubber Guard is about converting a controlling but limited position into a full offensive platform. The bottom player already has the essential elements in place: a high guard with the leg across the opponent's back, broken posture, and a trapped arm. The challenge is completing the structural lock by securing the shin with the overhook hand. This grip transition is the most technically demanding moment in the entire rubber guard entry sequence because it requires temporarily releasing one control point to establish a more dominant one. The attacker must manage this vulnerability window through precise timing, hip elevation, and maintained pressure with the remaining grip. Once the shin is secured and Mission Control is locked, the attacker transitions from a practitioner holding a guard position to one controlling a systematic submission platform.
 
 **From Position**: [[Positions/Rubber Guard]] (Bottom)
+
+**Other side**: [[Transitions/Mission Control Entry from Rubber Guard/Defender|Mission Control Entry from Rubber Guard as the defender]] · **Both sides**: [[Transitions/Mission Control Entry from Rubber Guard|Mission Control Entry from Rubber Guard]]
 
 </section>
 

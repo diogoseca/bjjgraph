@@ -170,7 +170,8 @@ description: "Master defensive armbar control from bottom position in BJJ. Learn
       "thumbnailUrl": "https://i.ytimg.com/vi/lXpel1GO2Do/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lXpel1GO2Do",
       "url": "https://www.youtube.com/watch?v=lXpel1GO2Do",
-      "duration": "PT37S"
+      "duration": "PT37S",
+      "uploadDate": "2019-11-19T16:06:20-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master defensive armbar control from bottom position in BJJ. Learn
       "thumbnailUrl": "https://i.ytimg.com/vi/sDdqvh_1kbA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sDdqvh_1kbA",
       "url": "https://www.youtube.com/watch?v=sDdqvh_1kbA",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2022-11-13T06:29:46-08:00"
     },
     {
       "@type": "VideoObject",
@@ -190,7 +192,8 @@ description: "Master defensive armbar control from bottom position in BJJ. Learn
       "thumbnailUrl": "https://i.ytimg.com/vi/kNdKfUdgO4I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kNdKfUdgO4I",
       "url": "https://www.youtube.com/watch?v=kNdKfUdgO4I",
-      "duration": "PT92S"
+      "duration": "PT92S",
+      "uploadDate": "2024-08-08T09:00:42-07:00"
     }
   ]
 }
@@ -207,6 +210,8 @@ Armbar Control Bottom represents the defensive position where a practitioner is 
 From this position, the defender must balance multiple priorities: preventing the finish through proper arm positioning, maintaining connection to prevent isolation of the attacked limb, and creating opportunities for escape. Success requires understanding the mechanics of the armbar, recognizing the opponent's control points, and executing precise defensive movements. The position demands calm decision-making under pressure, as panic often leads to injury or submission.
 
 Mastery of armbar defense is essential for all practitioners, as the armbar is one of BJJ's most common and effective submissions. Proper defensive technique can transform a dangerous situation into an opportunity for escape and position recovery, making this knowledge crucial for competitive success and training safety.
+
+**Other side**: [[Positions/Armbar Control/Top|Armbar Control from the top]] · **Both sides**: [[Positions/Armbar Control|Armbar Control]]
 
 </section>
 

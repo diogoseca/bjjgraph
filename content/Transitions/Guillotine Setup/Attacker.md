@@ -191,7 +191,8 @@ description: "How to execute Guillotine Setup in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/6mHJ8Mh6fDs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6mHJ8Mh6fDs",
       "url": "https://www.youtube.com/watch?v=6mHJ8Mh6fDs",
-      "duration": "PT22S"
+      "duration": "PT22S",
+      "uploadDate": "2020-10-28T20:40:34-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Guillotine Setup in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/Mw5qLLzjay4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Mw5qLLzjay4",
       "url": "https://www.youtube.com/watch?v=Mw5qLLzjay4",
-      "duration": "PT49S"
+      "duration": "PT49S",
+      "uploadDate": "2020-05-01T12:09:17-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "How to execute Guillotine Setup in BJJ. Attacking perspective with
 The Guillotine Setup from the attacker's perspective is a systematic process of converting front headlock control into an established guillotine choke configuration. This transition requires precise coordination of arm threading, grip selection, angle creation, and head pinning to build a choking structure that the opponent cannot easily dismantle. The attacker must maintain continuous pressure throughout the transition, never allowing a gap in control where the opponent could posture up or escape. The key differentiator between a successful and failed guillotine setup lies in the depth of the choking arm and the angle of the body—shallow placement and squared-up positioning are the two most common reasons this setup fails at intermediate levels. Mastering this transition means understanding that you are building a structural cage around the opponent's neck, not simply wrapping your arm and squeezing.
 
 **From Position**: [[Positions/Front Headlock]] (Top)
+
+**Other side**: [[Transitions/Guillotine Setup/Defender|Guillotine Setup as the defender]] · **Both sides**: [[Transitions/Guillotine Setup|Guillotine Setup]]
 
 </section>
 

@@ -185,7 +185,8 @@ description: "Guard Pass from Chill Dog (attacker): Keep the free hand available
       "thumbnailUrl": "https://i.ytimg.com/vi/CkX_FzPFw8M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CkX_FzPFw8M",
       "url": "https://www.youtube.com/watch?v=CkX_FzPFw8M",
-      "duration": "PT111S"
+      "duration": "PT111S",
+      "uploadDate": "2023-06-05T04:00:12-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Guard Pass from Chill Dog (attacker): Keep the free hand available
       "thumbnailUrl": "https://i.ytimg.com/vi/6_4uK_c0-cI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6_4uK_c0-cI",
       "url": "https://www.youtube.com/watch?v=6_4uK_c0-cI",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2018-08-16T13:21:57-07:00"
     }
   ]
 }
@@ -218,6 +220,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 Protect the neck and free the isolated shoulder before beginning the pass. After clearing the high guard, maintain hip control as you move beyond the remaining knees. A side-control finish needs a separate head-and-hip connection: use controlled crossface and shoulder pressure with balanced chest pressure only once the legs have been passed.
 
 **From Position**: [[Positions/Rubber Guard/Chill Dog]] (Top)
+
+**Other side**: [[Transitions/Guard Pass from Chill Dog/Defender|Guard Pass from Chill Dog as the defender]] · **Both sides**: [[Transitions/Guard Pass from Chill Dog|Guard Pass from Chill Dog]]
 
 </section>
 

@@ -51,7 +51,8 @@ description: "Master the Arm Crush submission in BJJ. Learn shoulder lock mechan
       "thumbnailUrl": "https://i.ytimg.com/vi/lN8yn5YaMi0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lN8yn5YaMi0",
       "url": "https://www.youtube.com/watch?v=lN8yn5YaMi0",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2022-04-03T10:54:25-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Arm Crush submission in BJJ. Learn shoulder lock mechan
       "thumbnailUrl": "https://i.ytimg.com/vi/RFkSf7gQ18E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RFkSf7gQ18E",
       "url": "https://www.youtube.com/watch?v=RFkSf7gQ18E",
-      "duration": "PT65S"
+      "duration": "PT65S",
+      "uploadDate": "2021-09-22T14:39:55-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Arm Crush submission in BJJ. Learn shoulder lock mechan
       "thumbnailUrl": "https://i.ytimg.com/vi/LUxMvOFbxIY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LUxMvOFbxIY",
       "url": "https://www.youtube.com/watch?v=LUxMvOFbxIY",
-      "duration": "PT123S"
+      "duration": "PT123S",
+      "uploadDate": "2017-12-20T12:44:08-08:00"
     }
   ]
 }

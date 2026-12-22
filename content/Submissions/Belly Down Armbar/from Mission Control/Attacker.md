@@ -191,7 +191,8 @@ description: "Master attacking with the belly down armbar from Mission Control. 
       "thumbnailUrl": "https://i.ytimg.com/vi/bpzSfXme_eY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bpzSfXme_eY",
       "url": "https://www.youtube.com/watch?v=bpzSfXme_eY",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2023-09-05T06:12:40-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Executing the belly down armbar from Mission Control requires precise arm isolat
 
 **From Position**: [[Positions/Rubber Guard/Mission Control]] (Bottom)
 
+
+**Other side**: [[Submissions/Belly Down Armbar/from Mission Control/Defender|Belly Down Armbar from Mission Control as the defender]] · **Both sides**: [[Submissions/Belly Down Armbar/from Mission Control|Belly Down Armbar from Mission Control]]
 
 </section>
 

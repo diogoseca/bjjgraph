@@ -157,7 +157,8 @@ description: "Prevent the Frame from Shoulder of Justice by maintaining pressure
       "thumbnailUrl": "https://i.ytimg.com/vi/e8OUw05ZBwo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/e8OUw05ZBwo",
       "url": "https://www.youtube.com/watch?v=e8OUw05ZBwo",
-      "duration": "PT245S"
+      "duration": "PT245S",
+      "uploadDate": "2022-10-10T12:21:31-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Prevent the Frame from Shoulder of Justice by maintaining pressure
 As the defender against the Frame from Shoulder of Justice, you are the top player maintaining Shoulder of Justice control and must prevent the bottom player from disrupting your shoulder pressure angle through forearm wedges. Your primary objective is to detect frame insertion attempts early and collapse them before the bottom player can redirect your shoulder vector away from their jaw. The Shoulder of Justice's effectiveness depends entirely on maintaining the precise 45-degree shoulder-to-jaw alignment, so frame attempts that target your shoulder junction represent the most direct threat to your positional advantage. Understanding how the bottom player constructs their frame allows you to preemptively deny wedge insertion points, capitalize on any arm exposure with kimura attacks, and convert disrupted pressure into mount advancement opportunities.
 
 **Opponent's Starting Position**: [[Positions/Shoulder of Justice]] (Bottom)
+
+**Other side**: [[Transitions/Frame from Shoulder of Justice/Attacker|Frame from Shoulder of Justice as the attacker]] · **Both sides**: [[Transitions/Frame from Shoulder of Justice|Frame from Shoulder of Justice]]
 
 </section>
 

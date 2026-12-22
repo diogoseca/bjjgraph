@@ -182,6 +182,8 @@ Strategically, the Rolling Kneebar excels when opponents back step away from inv
 
 **From Position**: [[Positions/Inverted Guard]] (Bottom)
 
+**Other side**: [[Transitions/Rolling Kneebar/Defender|Rolling Kneebar as the defender]] · **Both sides**: [[Transitions/Rolling Kneebar|Rolling Kneebar]]
+
 </section>
 
 

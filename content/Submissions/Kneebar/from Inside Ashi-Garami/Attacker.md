@@ -191,7 +191,8 @@ description: "Execute the kneebar from inside ashi-garami with systematic hip po
       "thumbnailUrl": "https://i.ytimg.com/vi/fZRfKh1B53o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fZRfKh1B53o",
       "url": "https://www.youtube.com/watch?v=fZRfKh1B53o",
-      "duration": "PT76S"
+      "duration": "PT76S",
+      "uploadDate": "2022-12-07T10:46:39-08:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Executing the kneebar from inside ashi-garami requires transitioning from standa
 
 **From Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
 
+
+**Other side**: [[Submissions/Kneebar/from Inside Ashi-Garami/Defender|Kneebar from Inside Ashi-Garami as the defender]] · **Both sides**: [[Submissions/Kneebar/from Inside Ashi-Garami|Kneebar from Inside Ashi-Garami]]
 
 </section>
 

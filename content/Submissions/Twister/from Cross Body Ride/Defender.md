@@ -165,7 +165,8 @@ description: "Defend against the Twister from Cross Body Ride with recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/oNCcwLYDM_g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oNCcwLYDM_g?start=72",
       "url": "https://www.youtube.com/watch?v=oNCcwLYDM_g",
-      "duration": "PT201S"
+      "duration": "PT201S",
+      "uploadDate": "2012-03-01T00:43:13-08:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending against the Twister from Cross Body Ride demands early recognition and
 
 **Opponent's Starting Position**: [[Positions/Cross Body Ride]] (Top)
 
+
+**Other side**: [[Submissions/Twister/from Cross Body Ride/Attacker|Twister from Cross Body Ride as the attacker]] · **Both sides**: [[Submissions/Twister/from Cross Body Ride|Twister from Cross Body Ride]]
 
 </section>
 

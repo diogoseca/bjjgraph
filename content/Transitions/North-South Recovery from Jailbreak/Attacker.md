@@ -186,6 +186,8 @@ Executing the North-South Recovery from Jailbreak requires the top player to rec
 
 **From Position**: [[Positions/Jailbreak]] (Top)
 
+**Other side**: [[Transitions/North-South Recovery from Jailbreak/Defender|North-South Recovery from Jailbreak as the defender]] · **Both sides**: [[Transitions/North-South Recovery from Jailbreak|North-South Recovery from Jailbreak]]
+
 </section>
 
 

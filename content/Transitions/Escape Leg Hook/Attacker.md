@@ -197,7 +197,8 @@ description: "Learn to execute the Escape Leg Hook from bottom position. Systema
       "thumbnailUrl": "https://i.ytimg.com/vi/6jTzVV7dV1Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6jTzVV7dV1Q",
       "url": "https://www.youtube.com/watch?v=6jTzVV7dV1Q",
-      "duration": "PT123S"
+      "duration": "PT123S",
+      "uploadDate": "2023-07-10T05:56:41-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Learn to execute the Escape Leg Hook from bottom position. Systema
 As the attacker executing the Escape Leg Hook, you are the bottom player systematically working to dismantle the top player's hook control and recover to standard Half Guard. Unlike the explosive Counter Leg Hook that targets turtle, this escape prioritizes controlled, incremental progress through frame establishment, hip escape, and leg extraction. Your approach should be methodical: establish frames to prevent further deterioration, create space through precise hip escapes, extract the hooked leg when sufficient space exists, and immediately establish half guard structure to prevent re-hooking. This technique rewards patience and positional awareness over athleticism, making it a reliable default escape that works across body types and experience levels.
 
 **From Position**: [[Positions/Leg Hook]] (Bottom)
+
+**Other side**: [[Transitions/Escape Leg Hook/Defender|Escape Leg Hook as the defender]] · **Both sides**: [[Transitions/Escape Leg Hook|Escape Leg Hook]]
 
 </section>
 

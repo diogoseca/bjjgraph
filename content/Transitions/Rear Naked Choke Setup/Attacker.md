@@ -197,7 +197,8 @@ description: "How to execute Rear Naked Choke Setup in BJJ. Attacking perspectiv
       "thumbnailUrl": "https://i.ytimg.com/vi/3vCytl_OI-4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3vCytl_OI-4",
       "url": "https://www.youtube.com/watch?v=3vCytl_OI-4",
-      "duration": "PT75S"
+      "duration": "PT75S",
+      "uploadDate": "2022-04-21T18:47:41-07:00"
     }
   ]
 }
@@ -216,6 +217,8 @@ The setup phase is arguably more important than the finish itself, as experience
 From a strategic perspective, the RNC setup integrates seamlessly with other back control attacks. Opponents who successfully defend the choke often expose themselves to arm attacks, bow and arrow choke entries, or crucifix transitions. This creates a dilemma-based attack system where defending one threat opens another, making the RNC setup not just a submission path but a positional control tool that forces reactions you can exploit.
 
 **From Position**: [[Positions/Back Control]] (Top)
+
+**Other side**: [[Transitions/Rear Naked Choke Setup/Defender|Rear Naked Choke Setup as the defender]] · **Both sides**: [[Transitions/Rear Naked Choke Setup|Rear Naked Choke Setup]]
 
 </section>
 

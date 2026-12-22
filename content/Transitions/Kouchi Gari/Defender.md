@@ -166,7 +166,8 @@ description: "How to defend against Kouchi Gari in BJJ. Recognition cues, defens
       "thumbnailUrl": "https://i.ytimg.com/vi/V8vTaFAqMmo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/V8vTaFAqMmo",
       "url": "https://www.youtube.com/watch?v=V8vTaFAqMmo",
-      "duration": "PT15S"
+      "duration": "PT15S",
+      "uploadDate": "2012-09-13T16:43:27-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ description: "How to defend against Kouchi Gari in BJJ. Recognition cues, defens
 Defending Kouchi Gari requires understanding that the throw's power comes primarily from upper body kuzushi, not the reaping leg. As the defender, your priority is to deny the diagonal off-balance by maintaining strong posture, active grip fighting, and awareness of your weight distribution. The moment you feel your collar being pulled diagonally and sense a foot approaching your ankle, you must react immediately—Kouchi Gari's window of execution is extremely short, and late reactions result in clean takedowns. Effective defense combines pre-emptive grip denial, reactive footwork, and the ability to convert failed Kouchi Gari attempts into your own offensive opportunities through counter throws or level changes.
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Top)
+
+**Other side**: [[Transitions/Kouchi Gari/Attacker|Kouchi Gari as the attacker]] · **Both sides**: [[Transitions/Kouchi Gari|Kouchi Gari]]
 
 </section>
 

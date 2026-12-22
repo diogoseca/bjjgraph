@@ -197,7 +197,8 @@ description: "Master the Leg Extraction Escape execution from leg entanglements.
       "thumbnailUrl": "https://i.ytimg.com/vi/AQbJMBiWYfU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AQbJMBiWYfU?start=29",
       "url": "https://www.youtube.com/watch?v=AQbJMBiWYfU",
-      "duration": "PT140S"
+      "duration": "PT140S",
+      "uploadDate": "2022-09-22T05:49:52-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Master the Leg Extraction Escape execution from leg entanglements.
 As the person executing the Leg Extraction Escape, your objective is to systematically dismantle the opponent's leg entanglement structure by clearing each connection point in sequence, then withdrawing your trapped leg to recover a safe guard position. The escape demands precise hand fighting to address the opponent's grips on your foot and hooks behind your knee, combined with coordinated hip movement to create extraction angles. Success requires recognizing the specific entanglement configuration you are trapped in, identifying which connection points are weakest, and attacking those first to create a cascading failure in the opponent's control structure. The attacker must maintain heel protection throughout the entire extraction sequence, as any moment where the heel becomes exposed during the escape creates a finishing opportunity for the opponent that is far more dangerous than the original entanglement.
 
 **From Position**: [[Positions/Leg Entanglement]] (Bottom)
+
+**Other side**: [[Transitions/Leg Extraction Escape from Entanglement/Defender|Leg Extraction Escape from Entanglement as the defender]] · **Both sides**: [[Transitions/Leg Extraction Escape from Entanglement|Leg Extraction Escape from Entanglement]]
 
 </section>
 

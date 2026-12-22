@@ -191,7 +191,8 @@ description: "Learn to complete the guard pass from flattened half guard. Expert
       "thumbnailUrl": "https://i.ytimg.com/vi/0JPidMAIG0M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0JPidMAIG0M?start=596",
       "url": "https://www.youtube.com/watch?v=0JPidMAIG0M",
-      "duration": "PT1185S"
+      "duration": "PT1185S",
+      "uploadDate": "2022-06-09T22:06:25-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Learn to complete the guard pass from flattened half guard. Expert
 As the attacker executing the Complete Pass from Flattened Half Guard, you have already accomplished the hardest part of the pressure-passing sequence: collapsing your opponent's frames, establishing the crossface, and driving them flat. The remaining challenge is extracting your trapped leg from their half guard hook without surrendering any of the positional advantage you earned. This requires understanding that the extraction is not a separate event from the pressure maintenance but rather a continuation of the same systematic pressure that got you here. Every movement must serve the dual purpose of advancing the pass while sustaining the control that keeps your opponent pinned. The moment you separate these objectives and focus solely on freeing your leg, you create the space your opponent needs to recover frames and reset the entire passing sequence.
 
 **From Position**: [[Positions/Half Guard/Flattened Half Guard]] (Top)
+
+**Other side**: [[Transitions/Complete Pass from Flattened Half/Defender|Complete Pass from Flattened Half as the defender]] · **Both sides**: [[Transitions/Complete Pass from Flattened Half|Complete Pass from Flattened Half]]
 
 </section>
 

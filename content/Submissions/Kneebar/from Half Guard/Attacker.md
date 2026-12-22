@@ -185,7 +185,8 @@ description: "How to execute Kneebar from Half Guard in BJJ. Attacking perspecti
       "thumbnailUrl": "https://i.ytimg.com/vi/IzKxUPKzr8A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IzKxUPKzr8A",
       "url": "https://www.youtube.com/watch?v=IzKxUPKzr8A",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2022-05-07T05:09:58-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Kneebar from Half Guard in BJJ. Attacking perspecti
       "thumbnailUrl": "https://i.ytimg.com/vi/uB23Ogno7DM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uB23Ogno7DM",
       "url": "https://www.youtube.com/watch?v=uB23Ogno7DM",
-      "duration": "PT24S"
+      "duration": "PT24S",
+      "uploadDate": "2022-09-22T17:12:37-07:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "How to execute Kneebar from Half Guard in BJJ. Attacking perspecti
       "thumbnailUrl": "https://i.ytimg.com/vi/ih_7aXNM6UU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ih_7aXNM6UU",
       "url": "https://www.youtube.com/watch?v=ih_7aXNM6UU",
-      "duration": "PT25S"
+      "duration": "PT25S",
+      "uploadDate": "2021-02-15T11:18:27-08:00"
     }
   ]
 }
@@ -221,6 +224,8 @@ The Kneebar from Half Guard represents a powerful offensive submission option th
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Kneebar/from Half Guard/Defender|Kneebar from Half Guard as the defender]] · **Both sides**: [[Submissions/Kneebar/from Half Guard|Kneebar from Half Guard]]
 
 </section>
 

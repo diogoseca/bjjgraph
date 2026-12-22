@@ -165,7 +165,8 @@ description: "How to defend against Triangle from De La Riva in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/DLmrzSs1hWI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DLmrzSs1hWI",
       "url": "https://www.youtube.com/watch?v=DLmrzSs1hWI",
-      "duration": "PT23S"
+      "duration": "PT23S",
+      "uploadDate": "2020-01-30T16:28:24-08:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending the Triangle from De La Riva requires understanding the attack's progr
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Triangle Choke/from De La Riva/Attacker|Triangle Choke from De La Riva as the attacker]] · **Both sides**: [[Submissions/Triangle Choke/from De La Riva|Triangle Choke from De La Riva]]
 
 </section>
 

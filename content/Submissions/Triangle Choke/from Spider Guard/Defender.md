@@ -165,7 +165,8 @@ description: "How to defend against Triangle from Spider Guard in BJJ. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/wvIXcxW-a1s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wvIXcxW-a1s?start=13",
       "url": "https://www.youtube.com/watch?v=wvIXcxW-a1s",
-      "duration": "PT208S"
+      "duration": "PT208S",
+      "uploadDate": "2025-12-30T15:15:09-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Triangle from Spider Guard in BJJ. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/sR2rS2dwpNY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sR2rS2dwpNY",
       "url": "https://www.youtube.com/watch?v=sR2rS2dwpNY",
-      "duration": "PT117S"
+      "duration": "PT117S",
+      "uploadDate": "2017-03-22T07:54:41-07:00"
     }
   ]
 }
@@ -191,6 +193,8 @@ Defending the triangle from spider guard requires understanding both the spider 
 
 **Opponent's Starting Position**: [[Positions/Spider Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Triangle Choke/from Spider Guard/Attacker|Triangle Choke from Spider Guard as the attacker]] · **Both sides**: [[Submissions/Triangle Choke/from Spider Guard|Triangle Choke from Spider Guard]]
 
 </section>
 

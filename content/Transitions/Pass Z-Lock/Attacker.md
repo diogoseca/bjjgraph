@@ -186,6 +186,8 @@ As the passer, your objective is to systematically dismantle the bottom player's
 
 **From Position**: [[Positions/Half Guard/Z-Lock Half Guard]] (Top)
 
+**Other side**: [[Transitions/Pass Z-Lock/Defender|Pass Z-Lock as the defender]] · **Both sides**: [[Transitions/Pass Z-Lock|Pass Z-Lock]]
+
 </section>
 
 

@@ -173,7 +173,8 @@ description: "Learn to counter the stack defense from omoplata. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/Sv1KP-8IQvI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Sv1KP-8IQvI",
       "url": "https://www.youtube.com/watch?v=Sv1KP-8IQvI",
-      "duration": "PT157S"
+      "duration": "PT157S",
+      "uploadDate": "2020-07-22T19:31:36-07:00"
     }
   ]
 }
@@ -188,6 +189,8 @@ description: "Learn to counter the stack defense from omoplata. Recognition cues
 The defender in this scenario is the practitioner whose shoulder is trapped in the omoplata, attempting to use a stacking approach to escape. When the omoplata player begins defending the stack through hip angle adjustments and grip control, you must adapt your escape strategy based on the specific defensive reactions you encounter. Understanding the mechanics of the stack defense allows you to identify windows of opportunity where the omoplata player's adjustments create momentary vulnerabilities—particularly during the hip escape movement when their leg control may briefly loosen, or when they commit to the sweep redirection and expose space for arm extraction. The defender's primary advantage is forward momentum and gravitational weight, but these must be applied strategically rather than blindly to avoid being swept by the very force you generate.
 
 **Opponent's Starting Position**: [[Positions/Omoplata Control]] (Bottom)
+
+**Other side**: [[Transitions/Stack Defense from Omoplata/Attacker|Stack Defense from Omoplata as the attacker]] · **Both sides**: [[Transitions/Stack Defense from Omoplata|Stack Defense from Omoplata]]
 
 </section>
 

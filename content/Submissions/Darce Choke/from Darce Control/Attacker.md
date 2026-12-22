@@ -191,7 +191,8 @@ description: "Learn to finish the Darce Choke from established Darce Control. St
       "thumbnailUrl": "https://i.ytimg.com/vi/22EYQ2uhxQw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/22EYQ2uhxQw",
       "url": "https://www.youtube.com/watch?v=22EYQ2uhxQw",
-      "duration": "PT75S"
+      "duration": "PT75S",
+      "uploadDate": "2022-11-08T20:56:27-08:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Attacking with the Darce Choke from Darce Control means you have already won the
 
 **From Position**: [[Positions/Darce Control]] (Top)
 
+
+**Other side**: [[Submissions/Darce Choke/from Darce Control/Defender|Darce Choke from Darce Control as the defender]] · **Both sides**: [[Submissions/Darce Choke/from Darce Control|Darce Choke from Darce Control]]
 
 </section>
 

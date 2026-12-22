@@ -191,7 +191,8 @@ description: "Complete guide to executing the Knee Torque Sweep from half guard 
       "thumbnailUrl": "https://i.ytimg.com/vi/LEwtCvRTxl0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LEwtCvRTxl0",
       "url": "https://www.youtube.com/watch?v=LEwtCvRTxl0",
-      "duration": "PT20S"
+      "duration": "PT20S",
+      "uploadDate": "2021-10-03T07:18:30-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Complete guide to executing the Knee Torque Sweep from half guard 
       "thumbnailUrl": "https://i.ytimg.com/vi/OWZlH8G8-0g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OWZlH8G8-0g",
       "url": "https://www.youtube.com/watch?v=OWZlH8G8-0g",
-      "duration": "PT153S"
+      "duration": "PT153S",
+      "uploadDate": "2021-10-30T03:41:23-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Complete guide to executing the Knee Torque Sweep from half guard 
 The Knee Torque Sweep from half guard bottom uses rotational force applied to the opponent's trapped knee to compromise their base and create a sweeping opportunity to mount. As the attacker, your primary task is establishing proper leg positioning to generate torque while simultaneously controlling the opponent's upper body to prevent them from posting or basing out. The technique exploits the fact that the human knee joint has minimal resistance to medial rotational force under load, meaning even moderate torque can collapse the top player's base structure on the trapped side. Success depends on coordinating the knee torque with a well-timed underhook drive and hip bridge, creating compound forces that overwhelm the opponent's ability to maintain equilibrium. The technique rewards precise mechanical execution and timing over explosive strength, making it a reliable weapon against larger or stronger opponents who rely on pressure passing from half guard top.
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Knee Torque Sweep/Defender|Knee Torque Sweep as the defender]] · **Both sides**: [[Transitions/Knee Torque Sweep|Knee Torque Sweep]]
 
 </section>
 

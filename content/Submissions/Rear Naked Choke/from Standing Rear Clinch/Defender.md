@@ -173,7 +173,8 @@ description: "Master defensive strategies against the Standing RNC from Rear Cli
       "thumbnailUrl": "https://i.ytimg.com/vi/rlJlNeccbEw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rlJlNeccbEw",
       "url": "https://www.youtube.com/watch?v=rlJlNeccbEw",
-      "duration": "PT20S"
+      "duration": "PT20S",
+      "uploadDate": "2022-03-06T12:00:14-08:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "Master defensive strategies against the Standing RNC from Rear Cli
       "thumbnailUrl": "https://i.ytimg.com/vi/dTIDRA-0YY0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dTIDRA-0YY0",
       "url": "https://www.youtube.com/watch?v=dTIDRA-0YY0",
-      "duration": "PT38S"
+      "duration": "PT38S",
+      "uploadDate": "2020-04-20T21:50:51-07:00"
     }
   ]
 }
@@ -199,6 +201,8 @@ Defending the Standing RNC from Rear Clinch demands immediate recognition of the
 
 **Opponent's Starting Position**: [[Positions/Standing Rear Clinch]] (Top)
 
+
+**Other side**: [[Submissions/Rear Naked Choke/from Standing Rear Clinch/Attacker|Rear Naked Choke from Standing Rear Clinch as the attacker]] · **Both sides**: [[Submissions/Rear Naked Choke/from Standing Rear Clinch|Rear Naked Choke from Standing Rear Clinch]]
 
 </section>
 

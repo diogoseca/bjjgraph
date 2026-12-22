@@ -157,7 +157,8 @@ description: "Counter the frame and escape from mounted triangle. Techniques for
       "thumbnailUrl": "https://i.ytimg.com/vi/a6SPEOcuNzs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/a6SPEOcuNzs",
       "url": "https://www.youtube.com/watch?v=a6SPEOcuNzs",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2021-11-18T07:46:44-08:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Counter the frame and escape from mounted triangle. Techniques for
 Defending against the frame and escape from mounted triangle requires the top player to recognize framing patterns early and respond with pressure adjustments, angle changes, and submission transitions before the escape sequence completes. The mounted triangle position offers tremendous submission potential, but its stability depends on preventing the bottom player from establishing the structural frames that create incremental space. Understanding common escape mechanics allows the top player to preemptively shut down escape pathways while maintaining offensive pressure through triangle tightening, armbar transitions on exposed arms, and mount re-establishment when the triangle structure becomes compromised beyond recovery.
 
 **Opponent's Starting Position**: [[Positions/Mount/Mounted Triangle]] (Bottom)
+
+**Other side**: [[Transitions/Frame and Escape Mounted Triangle/Attacker|Frame and Escape Mounted Triangle as the attacker]] · **Both sides**: [[Transitions/Frame and Escape Mounted Triangle|Frame and Escape Mounted Triangle]]
 
 </section>
 

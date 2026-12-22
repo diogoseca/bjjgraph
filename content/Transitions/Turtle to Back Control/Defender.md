@@ -171,7 +171,8 @@ description: "How to defend against Turtle to Back Control in BJJ. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/BeSKTMaimhE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BeSKTMaimhE",
       "url": "https://www.youtube.com/watch?v=BeSKTMaimhE",
-      "duration": "PT2893S"
+      "duration": "PT2893S",
+      "uploadDate": "2021-04-09T03:00:16-07:00"
     }
   ]
 }
@@ -188,6 +189,8 @@ Defending the turtle to back control transition requires understanding that turt
 The critical defensive window occurs before the attacker secures their first hook. Once both hooks are in with seatbelt control, you are in full back control and facing a much more difficult escape scenario. Every defensive action from turtle bottom should be aimed at either preventing the back take entirely through grip fighting, rolling, or standing, or at worst transitioning to a less disadvantageous position like half guard or closed guard. Passivity in turtle bottom is the single greatest error, as it gives the attacker unlimited time to methodically establish each control point. Constant motion, aggressive grip fighting, and decisive escape attempts are your primary weapons.
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
+
+**Other side**: [[Transitions/Turtle to Back Control/Attacker|Turtle to Back Control as the attacker]] · **Both sides**: [[Transitions/Turtle to Back Control|Turtle to Back Control]]
 
 </section>
 

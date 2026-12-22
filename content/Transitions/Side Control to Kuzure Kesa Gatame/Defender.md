@@ -157,7 +157,8 @@ description: "How to defend and prevent the side control to Kuzure Kesa Gatame t
       "thumbnailUrl": "https://i.ytimg.com/vi/-zFQ6h4yKT4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-zFQ6h4yKT4",
       "url": "https://www.youtube.com/watch?v=-zFQ6h4yKT4",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2021-01-28T19:32:16-08:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "How to defend and prevent the side control to Kuzure Kesa Gatame t
       "thumbnailUrl": "https://i.ytimg.com/vi/_HjmunOXVtY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_HjmunOXVtY",
       "url": "https://www.youtube.com/watch?v=_HjmunOXVtY",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2021-11-11T09:44:41-08:00"
     }
   ]
 }
@@ -182,6 +184,8 @@ description: "How to defend and prevent the side control to Kuzure Kesa Gatame t
 Defending the transition to Kuzure Kesa Gatame depends almost entirely on protecting your near arm, because the arm trap, not a head wrap, is the anchor of the modified scarf hold. The defender's central task is to keep the near arm free and active so it can neither be scooped under the opponent's armpit nor isolated across their torso. The most effective defense happens during the capture itself, before the scarf hold consolidates, because escaping an established Kuzure Kesa Gatame with one arm trapped is significantly harder than preventing the trap in the first place. The defender must watch for two cues: the opponent attempting to scoop the near arm upward rather than just controlling it at the wrist, and the beginning of a hip shift toward the head with the near knee sliding upward. These movements precede the transition and provide roughly one to two seconds of warning. Defenders who recognize them early and keep the elbow tight to the ribs can consistently deny the arm trap, forcing the opponent back to standard side control or creating a transitional window to recover guard or attack the exposed back.
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
+
+**Other side**: [[Transitions/Side Control to Kuzure Kesa Gatame/Attacker|Side Control to Kuzure Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Side Control to Kuzure Kesa Gatame|Side Control to Kuzure Kesa Gatame]]
 
 </section>
 

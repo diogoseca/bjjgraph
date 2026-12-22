@@ -165,7 +165,8 @@ description: "How to defend against Turtle to Truck in BJJ. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/_0TeNLuarPU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_0TeNLuarPU",
       "url": "https://www.youtube.com/watch?v=_0TeNLuarPU",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2020-01-28T10:30:15-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against Turtle to Truck in BJJ. Recognition cues, de
 Defending the Turtle to Truck transition requires early recognition and immediate action before the attacker can lock the leg triangle. Once the Truck is fully established, escape becomes exponentially more difficult and you face multiple dangerous submissions including the Twister, calf slicer, and banana split. The defender's primary strategic objective is to deny the initial leg hook insertion by keeping legs tight and hips low, or failing that, to disrupt the triangle lock before boot pressure can be established. Unlike defending traditional back takes where hand fighting and hip movement are primary tools, Truck defense demands awareness of your lower body positioning and the ability to create explosive movement before the entanglement solidifies. The most common defensive error is focusing exclusively on upper body grips while the attacker threads their leg undetected. Successful defense requires monitoring both planes simultaneously and treating any contact with your far leg as an immediate threat requiring instant response. The window for effective defense narrows rapidly once the attacker secures the far leg grip, making early recognition the single most important defensive skill in this exchange.
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
+
+**Other side**: [[Transitions/Turtle to Truck/Attacker|Turtle to Truck as the attacker]] · **Both sides**: [[Transitions/Turtle to Truck|Turtle to Truck]]
 
 </section>
 

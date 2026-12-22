@@ -165,7 +165,8 @@ description: "How to continue your takedown against a sprawl in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/suLByvCIBN4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/suLByvCIBN4?start=34",
       "url": "https://www.youtube.com/watch?v=suLByvCIBN4",
-      "duration": "PT145S"
+      "duration": "PT145S",
+      "uploadDate": "2020-09-23T06:52:15-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to continue your takedown against a sprawl in BJJ. Recognition
 As the defender against a sprawl, you are the person whose takedown attempt has been stuffed. Your opponent has driven their hips back and dropped their chest weight onto your shoulders and upper back, collapsing your posture and killing your forward momentum. This is a dangerous position because you are bent forward with compromised structure, and your opponent is already transitioning to front headlock control where guillotines, darce chokes, anaconda chokes, and back takes become immediate threats. Your defensive priorities are clear: protect your neck, maintain your base, and either complete the takedown through adjustment or disengage safely to standing. Panicking in this position leads to giving up your back or getting caught in chokes. Systematic responses based on reading where your opponent's weight is distributed give you the best chance of recovery.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Sprawl/Attacker|Sprawl as the attacker]] · **Both sides**: [[Transitions/Sprawl|Sprawl]]
 
 </section>
 

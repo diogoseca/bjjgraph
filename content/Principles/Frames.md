@@ -157,7 +157,8 @@ description: "Frames use supported limb positions to hold space against pressure
       "description": "Frames film study: Using frames for guard retention.",
       "thumbnailUrl": "https://i.ytimg.com/vi/92lqcDuaiOw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/92lqcDuaiOw",
-      "url": "https://www.youtube.com/watch?v=92lqcDuaiOw"
+      "url": "https://www.youtube.com/watch?v=92lqcDuaiOw",
+      "uploadDate": "2026-07-15T08:56:48-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Frames use supported limb positions to hold space against pressure
       "thumbnailUrl": "https://i.ytimg.com/vi/57YaKxCRqzk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/57YaKxCRqzk",
       "url": "https://www.youtube.com/watch?v=57YaKxCRqzk",
-      "duration": "PT295S"
+      "duration": "PT295S",
+      "uploadDate": "2023-05-09T06:21:30-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Frames use supported limb positions to hold space against pressure
       "thumbnailUrl": "https://i.ytimg.com/vi/j5RaxEV9fx8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/j5RaxEV9fx8",
       "url": "https://www.youtube.com/watch?v=j5RaxEV9fx8",
-      "duration": "PT702S"
+      "duration": "PT702S",
+      "uploadDate": "2016-08-12T07:56:14-07:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Frames use supported limb positions to hold space against pressure
       "thumbnailUrl": "https://i.ytimg.com/vi/ary963VdmqY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ary963VdmqY",
       "url": "https://www.youtube.com/watch?v=ary963VdmqY",
-      "duration": "PT199S"
+      "duration": "PT199S",
+      "uploadDate": "2025-01-14T14:00:01-08:00"
     }
   ]
 }

@@ -198,7 +198,8 @@ description: "How to execute the Knee Slice Pass in BJJ. Complete attacking guid
       "thumbnailUrl": "https://i.ytimg.com/vi/yj_6xcl2emA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yj_6xcl2emA",
       "url": "https://www.youtube.com/watch?v=yj_6xcl2emA",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2022-08-22T14:49:13-07:00"
     }
   ]
 }
@@ -218,6 +219,8 @@ The Knee Slice Pass from the attacker's perspective is a systematic process of b
 The critical insight for the attacker is that the knee slice is not a single explosive movement but rather a continuous pressure sequence with distinct phases: grip establishment, frame neutralization, knee insertion, hip drive, and consolidation. Rushing any phase creates gaps the defender can exploit. The passer who understands the sequential nature of the technique and applies patient, relentless forward pressure will complete the pass far more consistently than one who relies on speed or athleticism alone.
 
 **From Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Knee Slice Pass/Defender|Knee Slice Pass as the defender]] · **Both sides**: [[Transitions/Knee Slice Pass|Knee Slice Pass]]
 
 </section>
 

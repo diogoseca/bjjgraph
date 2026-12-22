@@ -165,7 +165,8 @@ description: "How to defend against Stack Pass in BJJ. Recognition cues, defensi
       "thumbnailUrl": "https://i.ytimg.com/vi/mOvf60z4HS0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mOvf60z4HS0",
       "url": "https://www.youtube.com/watch?v=mOvf60z4HS0",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-07-18T10:52:09-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Stack Pass in BJJ. Recognition cues, defensi
       "thumbnailUrl": "https://i.ytimg.com/vi/Y6R29wW_KrU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Y6R29wW_KrU",
       "url": "https://www.youtube.com/watch?v=Y6R29wW_KrU",
-      "duration": "PT158S"
+      "duration": "PT158S",
+      "uploadDate": "2021-08-26T23:29:20-07:00"
     }
   ]
 }
@@ -192,6 +194,8 @@ Defending the stack pass requires early recognition and proactive response befor
 The defender must understand the three critical windows for defense: before the guard is broken (maintaining closure and grip control), during the initial driving phase (creating frames and angles before hips leave the mat), and during the stacking phase itself (threatening submissions and using inversion to create scrambles). Each window requires different technical responses, and the defender must develop the ability to recognize which phase they are in and apply the appropriate defensive strategy without hesitation.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Top)
+
+**Other side**: [[Transitions/Stack Pass/Attacker|Stack Pass as the attacker]] · **Both sides**: [[Transitions/Stack Pass|Stack Pass]]
 
 </section>
 

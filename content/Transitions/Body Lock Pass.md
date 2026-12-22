@@ -51,7 +51,8 @@ description: "Master the Body Lock Pass in BJJ. Step-by-step pressure passing fr
       "thumbnailUrl": "https://i.ytimg.com/vi/Vg-SrkZdhGU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Vg-SrkZdhGU",
       "url": "https://www.youtube.com/watch?v=Vg-SrkZdhGU",
-      "duration": "PT184S"
+      "duration": "PT184S",
+      "uploadDate": "2018-11-02T12:38:27-07:00"
     }
   ]
 }

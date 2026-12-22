@@ -197,7 +197,8 @@ description: "How to execute Triangle from Back in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/e5-wNLYzJT0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/e5-wNLYzJT0",
       "url": "https://www.youtube.com/watch?v=e5-wNLYzJT0",
-      "duration": "PT101S"
+      "duration": "PT101S",
+      "uploadDate": "2022-01-04T12:51:49-08:00"
     }
   ]
 }
@@ -216,6 +217,8 @@ Strategically, the Triangle from Back is a high-level chain attack that punishes
 The Triangle from Back serves as a critical branch in the back attack decision tree. When opponents develop strong rear naked choke defense, this option forces them to choose between defending the choke and exposing the triangle entry, creating the kind of offensive dilemma that elite back attackers rely on to finish matches.
 
 **From Position**: [[Positions/Harness]] (Top)
+
+**Other side**: [[Transitions/Triangle from Back/Defender|Triangle from Back as the defender]] · **Both sides**: [[Transitions/Triangle from Back|Triangle from Back]]
 
 </section>
 

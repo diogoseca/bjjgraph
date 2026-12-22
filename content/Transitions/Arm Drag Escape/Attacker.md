@@ -191,7 +191,8 @@ description: "How to execute Arm Drag Escape in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/VBeLYRHEhVM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VBeLYRHEhVM?start=75",
       "url": "https://www.youtube.com/watch?v=VBeLYRHEhVM",
-      "duration": "PT356S"
+      "duration": "PT356S",
+      "uploadDate": "2023-04-26T13:10:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Arm Drag Escape in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/muHh8bDzdSw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/muHh8bDzdSw",
       "url": "https://www.youtube.com/watch?v=muHh8bDzdSw",
-      "duration": "PT76S"
+      "duration": "PT76S",
+      "uploadDate": "2022-04-25T06:19:46-07:00"
     }
   ]
 }
@@ -220,6 +222,8 @@ The technique exploits a fundamental vulnerability in front headlock control: th
 Strategically, the arm drag escape is most effective when your opponent commits their weight forward into head control rather than sprawling back. This forward commitment gives you the leverage needed to redirect their arm. The technique pairs naturally with other front headlock escapes—if you threaten the arm drag, your opponent must adjust their arm position, which can open pathways for technical standup or granby roll escapes. This makes it an essential component of a complete front headlock defense system.
 
 **From Position**: [[Positions/Front Headlock]] (Bottom)
+
+**Other side**: [[Transitions/Arm Drag Escape/Defender|Arm Drag Escape as the defender]] · **Both sides**: [[Transitions/Arm Drag Escape|Arm Drag Escape]]
 
 </section>
 

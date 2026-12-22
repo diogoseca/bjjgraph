@@ -170,7 +170,8 @@ description: "Master Vaporizer bottom position in BJJ. 10th Planet innovation fo
       "thumbnailUrl": "https://i.ytimg.com/vi/dLIqO90Ix7o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dLIqO90Ix7o",
       "url": "https://www.youtube.com/watch?v=dLIqO90Ix7o",
-      "duration": "PT112S"
+      "duration": "PT112S",
+      "uploadDate": "2020-04-15T20:40:46-07:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ The Vaporizer bottom position is an advanced controlling position within the 10t
 The Vaporizer serves as a gateway position within the 10th Planet methodology, offering multiple pathways to sweeps, back takes, and submission opportunities. Unlike traditional half guard approaches that focus primarily on distance management, the Vaporizer emphasizes extreme proximity and pressure, using the lockdown to break down the opponent's base while the upper body control creates attacking opportunities. This position is particularly effective in no-gi grappling where traditional gi grips are unavailable, forcing practitioners to rely on body positioning and structural control.
 
 The effectiveness of the Vaporizer lies in its ability to force reactions from opponents. By creating an uncomfortable position with the whip-up motion and lockdown pressure, defenders are compelled to make defensive choices that often expose them to further attacks. Whether transitioning to the Electric Chair, advancing to the Truck position, or sweeping to dominant positions, the Vaporizer exemplifies the systematic approach to position advancement that defines modern no-gi BJJ strategy.
+
+**Other side**: [[Positions/Vaporizer/Top|Vaporizer from the top]] · **Both sides**: [[Positions/Vaporizer|Vaporizer]]
 
 </section>
 

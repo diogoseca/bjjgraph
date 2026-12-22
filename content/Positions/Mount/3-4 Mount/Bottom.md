@@ -170,7 +170,8 @@ description: "Master defensive strategies from 3-4 Mount Bottom. Complete escape
       "thumbnailUrl": "https://i.ytimg.com/vi/6YuOQKeZ0P4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6YuOQKeZ0P4",
       "url": "https://www.youtube.com/watch?v=6YuOQKeZ0P4",
-      "duration": "PT219S"
+      "duration": "PT219S",
+      "uploadDate": "2017-06-02T10:50:32-07:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ description: "Master defensive strategies from 3-4 Mount Bottom. Complete escape
 The position occurs when the top player transitions between mount variations or when the bottom player begins defensive movements that shift the top player's base. Understanding 3-4 Mount Bottom is essential for mount escape development, as it represents a critical transitional state where proper defensive frames and hip movement can lead to successful escapes or guard recovery. The asymmetric nature of the position means that escape routes differ significantly from standard mount escapes, requiring specific technical knowledge.
 
 From a positional hierarchy perspective, 3-4 Mount Bottom is a high-risk defensive position requiring immediate defensive action to prevent submissions and create escape opportunities. Success in this position depends on recognizing the specific 3-4 configuration, establishing proper defensive frames, and exploiting the inherent instability in the top player's asymmetric base.
+
+**Other side**: [[Positions/Mount/3-4 Mount/Top|3-4 Mount from the top]] · **Both sides**: [[Positions/Mount/3-4 Mount|3-4 Mount]]
 
 </section>
 

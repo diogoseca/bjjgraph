@@ -153,6 +153,8 @@ The Estima Lock Bottom Position represents a defensive leg entanglement scenario
 
 From bottom, the primary concern is preventing the completion of the submission while creating opportunities to escape the leg entanglement entirely. Unlike traditional straight ankle locks where the foot is attacked in its natural position, the Estima Lock's inverted grip creates different defensive considerations and escape angles. The bottom player must balance protecting the ankle joint, preventing the opponent from increasing their positional control, and methodically working toward leg extraction or position reversal. Success in this position depends heavily on understanding the mechanical vulnerabilities of the lock, maintaining proper defensive posture, and executing timely escapes before the opponent can fully consolidate their control and finishing mechanics. The position demands calm technical execution under pressure, active use of the free leg for defensive leverage, and immediate recognition of when submission pressure has reached tap-worthy levels to preserve joint health and training longevity.
 
+**Other side**: [[Positions/Estima Lock Control/Top|Estima Lock Control from the top]] · **Both sides**: [[Positions/Estima Lock Control|Estima Lock Control]]
+
 </section>
 
 

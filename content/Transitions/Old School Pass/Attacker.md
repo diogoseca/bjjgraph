@@ -191,7 +191,8 @@ description: "Complete guide to executing the Old School Pass in BJJ. Master whi
       "thumbnailUrl": "https://i.ytimg.com/vi/gtsKv_sDRnw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gtsKv_sDRnw?start=78",
       "url": "https://www.youtube.com/watch?v=gtsKv_sDRnw",
-      "duration": "PT359S"
+      "duration": "PT359S",
+      "uploadDate": "2022-05-16T16:17:52-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete guide to executing the Old School Pass in BJJ. Master whi
 The Old School Pass from the attacker perspective requires establishing and maintaining dominant upper body control through deep whizzer and heavy crossface pressure while systematically working to neutralize the lockdown configuration. The passer must read the bottom player's grip adjustments and sweep timing to identify windows for leg extraction, then execute decisive passing mechanics to complete the transition to side control. Success depends on patience, incremental pressure application, and the ability to chain multiple passing angles when initial extraction attempts are defended. The passer should approach this technique as a methodical degradation of the bottom player's control system rather than an explosive escape from the lockdown.
 
 **From Position**: [[Positions/Half Guard/Old School]] (Top)
+
+**Other side**: [[Transitions/Old School Pass/Defender|Old School Pass as the defender]] · **Both sides**: [[Transitions/Old School Pass|Old School Pass]]
 
 </section>
 

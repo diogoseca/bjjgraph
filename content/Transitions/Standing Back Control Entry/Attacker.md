@@ -186,6 +186,8 @@ From the attacker perspective, Standing Back Control Entry requires precise coor
 
 **From Position**: [[Positions/Back Control]] (Top)
 
+**Other side**: [[Transitions/Standing Back Control Entry/Defender|Standing Back Control Entry as the defender]] · **Both sides**: [[Transitions/Standing Back Control Entry|Standing Back Control Entry]]
+
 </section>
 
 

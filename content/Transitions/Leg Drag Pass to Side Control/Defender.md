@@ -165,7 +165,8 @@ description: "How to defend against Leg Drag Pass to Side Control in BJJ. Recogn
       "thumbnailUrl": "https://i.ytimg.com/vi/fO9mvIlh4Yw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fO9mvIlh4Yw",
       "url": "https://www.youtube.com/watch?v=fO9mvIlh4Yw",
-      "duration": "PT200S"
+      "duration": "PT200S",
+      "uploadDate": "2019-08-20T20:06:48-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The biomechanics of defense center on preventing the crossface establishment and
 Strategically, your best outcomes come from early recognition and proactive defense. If you can prevent the crossface from being established, the entire consolidation sequence stalls. If the crossface lands but you maintain hip mobility, knee insertion during leg clearance becomes your primary recovery. If both are lost, turning into the passer for an underhook scramble is preferable to accepting flat side control. Each defensive layer provides a fallback, and training all three creates a resilient defensive system.
 
 **Opponent's Starting Position**: [[Positions/Leg Drag Control]] (Top)
+
+**Other side**: [[Transitions/Leg Drag Pass to Side Control/Attacker|Leg Drag Pass to Side Control as the attacker]] · **Both sides**: [[Transitions/Leg Drag Pass to Side Control|Leg Drag Pass to Side Control]]
 
 </section>
 

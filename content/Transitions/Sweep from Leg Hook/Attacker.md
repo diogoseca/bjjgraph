@@ -197,7 +197,8 @@ description: "Learn to execute the Sweep from Leg Hook in BJJ. Step-by-step mech
       "thumbnailUrl": "https://i.ytimg.com/vi/MBBwCFkk3aQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MBBwCFkk3aQ?start=89",
       "url": "https://www.youtube.com/watch?v=MBBwCFkk3aQ",
-      "duration": "PT494S"
+      "duration": "PT494S",
+      "uploadDate": "2019-08-02T10:20:19-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Learn to execute the Sweep from Leg Hook in BJJ. Step-by-step mech
 Executing the Sweep from Leg Hook requires coordinated upper and lower body mechanics that transform the leg hook from a passive retention tool into an active sweeping lever. The attacker's primary objective is to unify their underhook or overhook control with the leg hook elevation to generate a single sweeping force vector that displaces the opponent's base beyond recovery. Success depends on loading the opponent's weight onto the sweep-side before initiating the roll, reading the opponent's weight distribution to identify the optimal sweep window, and following through decisively to establish mount control immediately upon completion. The technique rewards patience during the setup phase and explosive commitment during the execution phase, with timing being the single most important variable separating successful sweeps from failed attempts that waste energy and expose the bottom player to passing counters.
 
 **From Position**: [[Positions/Leg Hook]] (Bottom)
+
+**Other side**: [[Transitions/Sweep from Leg Hook/Defender|Sweep from Leg Hook as the defender]] · **Both sides**: [[Transitions/Sweep from Leg Hook|Sweep from Leg Hook]]
 
 </section>
 

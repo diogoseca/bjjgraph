@@ -191,7 +191,8 @@ description: "Execute the escape from twister side control with systematic frame
       "thumbnailUrl": "https://i.ytimg.com/vi/AUyR1rmVzo4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AUyR1rmVzo4?start=63",
       "url": "https://www.youtube.com/watch?v=AUyR1rmVzo4",
-      "duration": "PT204S"
+      "duration": "PT204S",
+      "uploadDate": "2022-09-15T06:00:05-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Execute the escape from twister side control with systematic frame
       "thumbnailUrl": "https://i.ytimg.com/vi/hXp34AtDjac/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hXp34AtDjac",
       "url": "https://www.youtube.com/watch?v=hXp34AtDjac",
-      "duration": "PT291S"
+      "duration": "PT291S",
+      "uploadDate": "2017-12-21T23:02:48-08:00"
     }
   ]
 }
@@ -218,6 +220,8 @@ Executing the escape from Twister Side Control requires disciplined layered prob
 The escape is built on the principle that the top player cannot maintain all three control elements at maximum effectiveness simultaneously. By systematically attacking each layer—first neutralizing spinal threat, then reducing shoulder pressure through frames, and finally extracting the trapped leg—the bottom player creates cumulative positional advantages that eventually allow transition to turtle or guard. Success depends on patience, precise frame placement, and recognition of the optimal moment to commit to the final escape movement.
 
 **From Position**: [[Positions/Twister Control/Twister Side Control]] (Bottom)
+
+**Other side**: [[Transitions/Escape Twister Side Control/Defender|Escape Twister Side Control as the defender]] · **Both sides**: [[Transitions/Escape Twister Side Control|Escape Twister Side Control]]
 
 </section>
 

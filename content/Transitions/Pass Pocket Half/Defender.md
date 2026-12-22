@@ -165,7 +165,8 @@ description: "Defend against the Pocket Half Guard pass in BJJ. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/ur34e6zRGd4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ur34e6zRGd4?start=51",
       "url": "https://www.youtube.com/watch?v=ur34e6zRGd4",
-      "duration": "PT460S"
+      "duration": "PT460S",
+      "uploadDate": "2023-03-03T08:00:37-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend against the Pocket Half Guard pass in BJJ. Recognition cues
 Defending the Pocket Half Guard pass requires early recognition and proactive disruption before the top player establishes complete flattening control. The defender's primary objective is maintaining the pocket space created by their hip frame and deep underhook, as losing either of these structural elements cascades into a compromised position where the pass becomes nearly inevitable. Active hip movement, frame reinforcement, and timely transitions to alternative guard configurations provide defensive pathways when the top player begins their passing sequence. The defender must balance between maintaining pocket half guard retention and threatening sweeps or transitions that force the passer into defensive reactions, disrupting their systematic passing progression.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Pocket Half Guard]] (Top)
+
+**Other side**: [[Transitions/Pass Pocket Half/Attacker|Pass Pocket Half as the attacker]] · **Both sides**: [[Transitions/Pass Pocket Half|Pass Pocket Half]]
 
 </section>
 

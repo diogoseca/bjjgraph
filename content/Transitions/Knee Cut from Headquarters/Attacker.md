@@ -191,7 +191,8 @@ description: "Master executing the Knee Cut from Headquarters. Step-by-step guid
       "thumbnailUrl": "https://i.ytimg.com/vi/IUvwQc_Y6RA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IUvwQc_Y6RA",
       "url": "https://www.youtube.com/watch?v=IUvwQc_Y6RA",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2021-08-13T09:39:32-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master executing the Knee Cut from Headquarters. Step-by-step guid
 As the attacker executing the Knee Cut from Headquarters, your objective is to convert the positional control of headquarters into a completed guard pass to side control. The technique requires precise coordination of knee pressure, crossface control, and hip movement to slice through the opponent's defensive structure. Success depends on reading the opponent's hip angle and committing to the cut at the optimal moment when their defensive frames are weakest, combining systematic pressure with decisive execution to complete the pass before counter-attacks develop. The knee cut rewards patience in setup and explosiveness in execution—settling into headquarters control before committing ensures you pass against the opponent's weakest defensive angle.
 
 **From Position**: [[Positions/Headquarters Position]] (Top)
+
+**Other side**: [[Transitions/Knee Cut from Headquarters/Defender|Knee Cut from Headquarters as the defender]] · **Both sides**: [[Transitions/Knee Cut from Headquarters|Knee Cut from Headquarters]]
 
 </section>
 

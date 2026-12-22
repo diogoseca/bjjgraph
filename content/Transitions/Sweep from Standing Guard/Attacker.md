@@ -197,7 +197,8 @@ description: "Complete attacker guide for executing sweeps from Standing Guard i
       "thumbnailUrl": "https://i.ytimg.com/vi/sb1qqB60GHU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sb1qqB60GHU",
       "url": "https://www.youtube.com/watch?v=sb1qqB60GHU",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2012-08-27T21:09:09-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Complete attacker guide for executing sweeps from Standing Guard i
 Executing sweeps from Standing Guard requires understanding the biomechanical vulnerabilities of a standing opponent and the coordinated push-pull mechanics needed to exploit them. The attacker operates from a supine position with feet placed on the opponent's hips, using this connection as both a distance management tool and the primary lever for generating sweeping force. The fundamental principle is asymmetric force application: the feet push the opponent's hips in one direction while the hands pull their upper body or ankles in the opposing direction, creating a rotational force that overcomes their base. Mastery requires developing sensitivity to weight shifts through foot contact, precise timing of the sweep launch, and immediate follow-through to top position before the opponent can recover. The attacker must also maintain contingency plans for failed attempts, flowing seamlessly into alternative guard positions rather than remaining in a compromised posture.
 
 **From Position**: [[Positions/Standing Guard]] (Bottom)
+
+**Other side**: [[Transitions/Sweep from Standing Guard/Defender|Sweep from Standing Guard as the defender]] · **Both sides**: [[Transitions/Sweep from Standing Guard|Sweep from Standing Guard]]
 
 </section>
 

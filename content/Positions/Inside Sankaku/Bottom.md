@@ -171,7 +171,8 @@ description: "Master Inside Sankaku bottom perspective. Defensive strategies, es
       "thumbnailUrl": "https://i.ytimg.com/vi/PhS9Xj-4KbA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PhS9Xj-4KbA",
       "url": "https://www.youtube.com/watch?v=PhS9Xj-4KbA",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2022-09-22T09:05:12-07:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ description: "Master Inside Sankaku bottom perspective. Defensive strategies, es
 <section id="overview" class="content-section">
 
 From the bottom perspective of Inside Sankaku, the practitioner finds themselves with their leg trapped in the opponent's figure-four entanglement, facing one of the most dangerous positions in modern leg lock systems. The bottom player's primary objective is immediate escape, as remaining in this position exposes them to high-percentage inside heel hook attacks with limited defensive options. Understanding the mechanics of how the position controls you is essential for developing effective escape strategies. The top player maintains control through hip-to-hip connection, knee line dominance, and proper leg configuration - each of these control points must be systematically addressed in the escape sequence. The bottom perspective requires recognizing the urgency of the situation while maintaining composure to execute technical escapes rather than panicking into worse positions. Common defensive priorities include protecting the heel by keeping it hidden against your own hip, preventing the top player from establishing optimal submission angles, and creating the space necessary to extract the trapped leg. Many practitioners make the critical error of attempting to pass the knee line by turning into the top player, which often leads directly into the Saddle position or exposes the heel more completely. Instead, effective defense focuses on hip mobility, creating angles that diminish the top player's control, and systematically working through escape protocols. The bottom player must also be aware that desperation attempts to escape can result in injury if the top player has already established submission grips, making it essential to defend the submission first before attempting positional escapes. Understanding both the offensive mechanics from the top perspective and defensive requirements from bottom creates a complete picture of this position's dynamics.
+
+**Other side**: [[Positions/Inside Sankaku/Top|Inside Sankaku from the top]] · **Both sides**: [[Positions/Inside Sankaku|Inside Sankaku]]
 
 </section>
 
@@ -266,26 +269,26 @@ From the bottom perspective of Inside Sankaku, the practitioner finds themselves
 <p class="section-subtitle">What should you do from Inside Sankaku (Bottom)?</p>
 
 **If opponent has not yet established full control and submission grips:**
-- Execute **[[Immediate hip escape and leg extraction/Attacker|Immediate hip escape and leg extraction]]** → [[Positions/Open Guard]] (Probability: 45%)
-- Execute **[[Frame creation and distance generation/Attacker|Frame creation and distance generation]]** → [[Positions/Half Guard]] (Probability: 40%)
-- Execute **[[Counter leg attack/Attacker|Counter leg attack]]** → [[Positions/Ashi Garami/50-50 Guard]] (Probability: 35%)
+- Execute **Immediate hip escape and leg extraction** → [[Positions/Open Guard]] (Probability: 45%)
+- Execute **Frame creation and distance generation** → [[Positions/Half Guard]] (Probability: 40%)
+- Execute **Counter leg attack** → [[Positions/Ashi Garami/50-50 Guard]] (Probability: 35%)
 
 
 **If opponent has established strong position but no submission grip yet:**
-- Execute **[[Heel protection and defensive posture/Attacker|Heel protection and defensive posture]]** → [[Positions/Inside Sankaku]] (Probability: 60%)
-- Execute **[[Granby roll escape attempt/Attacker|Granby roll escape attempt]]** → [[Positions/Turtle]] (Probability: 30%)
-- Execute **[[Technical standup/Attacker|Technical standup]]** → [[Positions/Standing Position]] (Probability: 25%)
+- Execute **Heel protection and defensive posture** → [[Positions/Inside Sankaku]] (Probability: 60%)
+- Execute **Granby roll escape attempt** → [[Positions/Turtle]] (Probability: 30%)
+- Execute **Technical standup** → [[Positions/Standing Position]] (Probability: 25%)
 
 
 **If opponent has established submission grip on your heel:**
-- Execute **[[Immediate tap if fully locked/Attacker|Immediate tap if fully locked]]** → [[game-over]] (Probability: 100%)
-- Execute **[[Last resort rolling escape/Attacker|Last resort rolling escape]]** → [[Positions/Turtle]] (Probability: 15%)
+- Execute **Immediate tap if fully locked** → [[game-over]] (Probability: 100%)
+- Execute **Last resort rolling escape** → [[Positions/Turtle]] (Probability: 15%)
 
 
 **If opponent loses hip connection or creates space:**
-- Execute **[[Explosive leg extraction/Attacker|Explosive leg extraction]]** → [[Positions/Open Guard]] (Probability: 55%)
-- Execute **[[Hip escape to guard recovery/Attacker|Hip escape to guard recovery]]** → [[Positions/Half Guard]] (Probability: 50%)
-- Execute **[[Technical standup/Attacker|Technical standup]]** → [[Positions/Standing Position]] (Probability: 40%)
+- Execute **Explosive leg extraction** → [[Positions/Open Guard]] (Probability: 55%)
+- Execute **Hip escape to guard recovery** → [[Positions/Half Guard]] (Probability: 50%)
+- Execute **Technical standup** → [[Positions/Standing Position]] (Probability: 40%)
 
 
 

@@ -191,7 +191,8 @@ description: "Execute the Guillotine Escape to Von Flue choke. Step-by-step guid
       "thumbnailUrl": "https://i.ytimg.com/vi/4eVRpNHz4cc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4eVRpNHz4cc",
       "url": "https://www.youtube.com/watch?v=4eVRpNHz4cc",
-      "duration": "PT37S"
+      "duration": "PT37S",
+      "uploadDate": "2013-12-21T06:21:29-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Execute the Guillotine Escape to Von Flue choke. Step-by-step guid
       "thumbnailUrl": "https://i.ytimg.com/vi/-bmiNN7x1Uc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-bmiNN7x1Uc",
       "url": "https://www.youtube.com/watch?v=-bmiNN7x1Uc",
-      "duration": "PT167S"
+      "duration": "PT167S",
+      "uploadDate": "2022-08-19T23:01:57-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Execute the Guillotine Escape to Von Flue choke. Step-by-step guid
 As the attacker in the Guillotine Escape to Von Flue, you are the practitioner caught in a guillotine from the bottom player's guard who transforms this defensive crisis into a submission opportunity. Your objective is to methodically pass to side control on the choking arm side while your opponent maintains their guillotine grip. Once you establish side control, your shoulder drives directly into the exposed side of their neck—the same side their own arm is compressing from the opposite direction. This bilateral compression creates an extremely efficient blood choke that can produce unconsciousness within seconds. The technique demands precise understanding of passing angles, shoulder placement, and composure under pressure, as you must remain calm while being actively choked during the initial passing phase. Mastery of this counter fundamentally changes how opponents approach guillotine attacks against you, creating a deterrent that improves your entire front headlock defense.
 
 **From Position**: [[Positions/Guillotine Control]] (Bottom)
+
+**Other side**: [[Transitions/Guillotine Escape to Von Flue/Defender|Guillotine Escape to Von Flue as the defender]] · **Both sides**: [[Transitions/Guillotine Escape to Von Flue|Guillotine Escape to Von Flue]]
 
 </section>
 

@@ -167,7 +167,8 @@ description: "Defend the toe hold from Estima Lock in BJJ. Recognition cues, esc
       "thumbnailUrl": "https://i.ytimg.com/vi/3a9k8-ZcYrk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3a9k8-ZcYrk",
       "url": "https://www.youtube.com/watch?v=3a9k8-ZcYrk",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2023-11-02T17:00:29-07:00"
     }
   ]
 }
@@ -183,6 +184,8 @@ Defending the toe hold from Estima Lock requires immediate recognition of the gr
 
 **Opponent's Starting Position**: [[Positions/Estima Lock Control]] (Top)
 
+
+**Other side**: [[Submissions/Toe Hold/from Estima Lock/Attacker|Toe Hold from Estima Lock as the attacker]] · **Both sides**: [[Submissions/Toe Hold/from Estima Lock|Toe Hold from Estima Lock]]
 
 </section>
 

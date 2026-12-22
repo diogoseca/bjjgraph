@@ -157,7 +157,8 @@ description: "Learn to prevent collar sleeve guard establishment from top positi
       "thumbnailUrl": "https://i.ytimg.com/vi/zuLPD05QWKI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zuLPD05QWKI",
       "url": "https://www.youtube.com/watch?v=zuLPD05QWKI",
-      "duration": "PT215S"
+      "duration": "PT215S",
+      "uploadDate": "2019-02-27T21:29:58-08:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Learn to prevent collar sleeve guard establishment from top positi
 As the defender (top player), your objective is to prevent the bottom player from converting their generic open guard into the structured collar sleeve guard system. Once collar sleeve guard is fully established, the bottom player gains access to a powerful network of sweeps, triangles, and omoplatas that significantly complicate your passing. Preventing the guard establishment is far more energy-efficient than trying to pass a fully built collar sleeve structure. Your defensive strategy centers on proactive grip fighting that denies the collar grip, maintaining posture that makes reaching the collar difficult, and initiating your own passing sequences that force the bottom player to defend rather than build grips. The critical window for defense is narrow: once the cross-collar grip is seated deeply, the bottom player's guard structure becomes significantly harder to dismantle.
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Bottom)
+
+**Other side**: [[Transitions/Open Guard to Collar Sleeve Guard/Attacker|Open Guard to Collar Sleeve Guard as the attacker]] · **Both sides**: [[Transitions/Open Guard to Collar Sleeve Guard|Open Guard to Collar Sleeve Guard]]
 
 </section>
 

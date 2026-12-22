@@ -185,7 +185,8 @@ description: "How to execute North-South to Kimura in BJJ. Attacking perspective
       "thumbnailUrl": "https://i.ytimg.com/vi/nPie9yUU4LM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nPie9yUU4LM?start=20",
       "url": "https://www.youtube.com/watch?v=nPie9yUU4LM",
-      "duration": "PT472S"
+      "duration": "PT472S",
+      "uploadDate": "2023-08-29T16:36:52-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute North-South to Kimura in BJJ. Attacking perspective
       "thumbnailUrl": "https://i.ytimg.com/vi/VGJ88g6aqxA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VGJ88g6aqxA",
       "url": "https://www.youtube.com/watch?v=VGJ88g6aqxA",
-      "duration": "PT115S"
+      "duration": "PT115S",
+      "uploadDate": "2020-12-19T20:53:50-08:00"
     }
   ]
 }
@@ -210,6 +212,8 @@ description: "How to execute North-South to Kimura in BJJ. Attacking perspective
 The North-South to Kimura transition is executed from one of BJJ's most dominant pinning positions. The attacker uses perpendicular chest-to-chest pressure to pin the opponent's shoulders flat, then systematically isolates the near-side arm and feeds it across the body to establish the figure-four Kimura grip. The technique capitalizes on the bottom player's severely compromised mobility under North-South pressure, where effective defensive framing is difficult and arm exposure is common during escape attempts. The attacker must maintain continuous downward pressure throughout the grip transition phase, as any momentary weight shift creates space for the opponent to turn, bridge, or recover guard. Once the Kimura grip is locked with elbows tight and proper wrist-to-wrist connection, the attacker adjusts body angle to establish the Kimura Trap control position, from which multiple finishing and transitional options become available. The position's effectiveness stems from combining positional dominance with joint lock control, creating an overwhelming double-threat that forces the defender into increasingly compromised defensive choices.
 
 **From Position**: [[Positions/North-South]] (Top)
+
+**Other side**: [[Transitions/North-South to Kimura/Defender|North-South to Kimura as the defender]] · **Both sides**: [[Transitions/North-South to Kimura|North-South to Kimura]]
 
 </section>
 

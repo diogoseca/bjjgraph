@@ -184,6 +184,8 @@ Timing proves critical to successful execution. The optimal window for escape oc
 
 **From Position**: [[Positions/Rubber Guard/New York Control]] (Top)
 
+**Other side**: [[Transitions/Overhook Escape/Defender|Overhook Escape as the defender]] · **Both sides**: [[Transitions/Overhook Escape|Overhook Escape]]
+
 </section>
 
 

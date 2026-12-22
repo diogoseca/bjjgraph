@@ -51,7 +51,8 @@ description: "Master saddle position mechanics with systematic entries, control 
       "thumbnailUrl": "https://i.ytimg.com/vi/VmxgqU-ScTM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VmxgqU-ScTM",
       "url": "https://www.youtube.com/watch?v=VmxgqU-ScTM",
-      "duration": "PT33S"
+      "duration": "PT33S",
+      "uploadDate": "2018-05-03T09:34:48-07:00"
     }
   ]
 }

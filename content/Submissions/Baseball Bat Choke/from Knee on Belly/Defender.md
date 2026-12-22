@@ -165,7 +165,8 @@ description: "Complete defensive guide against the Baseball Bat Choke from Knee 
       "thumbnailUrl": "https://i.ytimg.com/vi/nLtarv8APWA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nLtarv8APWA",
       "url": "https://www.youtube.com/watch?v=nLtarv8APWA",
-      "duration": "PT66S"
+      "duration": "PT66S",
+      "uploadDate": "2018-08-07T02:33:17-07:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending the Baseball Bat Choke from Knee on Belly requires recognizing the thr
 
 **Opponent's Starting Position**: [[Positions/Knee on Belly]] (Top)
 
+
+**Other side**: [[Submissions/Baseball Bat Choke/from Knee on Belly/Attacker|Baseball Bat Choke from Knee on Belly as the attacker]] · **Both sides**: [[Submissions/Baseball Bat Choke/from Knee on Belly|Baseball Bat Choke from Knee on Belly]]
 
 </section>
 

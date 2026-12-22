@@ -173,7 +173,8 @@ description: "How to defend against Japanese Necktie Setup in BJJ. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/L51fq8eEhDc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/L51fq8eEhDc?start=297",
       "url": "https://www.youtube.com/watch?v=L51fq8eEhDc",
-      "duration": "PT418S"
+      "duration": "PT418S",
+      "uploadDate": "2014-02-14T14:40:48-08:00"
     }
   ]
 }
@@ -190,6 +191,8 @@ Defending the Japanese Necktie Setup requires immediate recognition and decisive
 The defender's strategic priority follows a clear hierarchy: first, prevent the arm from threading deep under the neck by keeping elbows tight and chin tucked; second, fight to keep the far arm free so you can post and block the roll; third, if the setup is partially established, create angles and movement to disrupt the attacker's body alignment before they can initiate the roll. Understanding that the Japanese Necktie requires a very specific body configuration to finish means that disrupting any single element—arm depth, far arm control, or rolling angle—can neutralize the entire attack.
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
+
+**Other side**: [[Transitions/Japanese Necktie Setup/Attacker|Japanese Necktie Setup as the attacker]] · **Both sides**: [[Transitions/Japanese Necktie Setup|Japanese Necktie Setup]]
 
 </section>
 

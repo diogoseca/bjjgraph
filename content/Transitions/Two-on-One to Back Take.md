@@ -51,7 +51,8 @@ description: "Master the Two-on-One to Back Take in BJJ. Step-by-step execution 
       "thumbnailUrl": "https://i.ytimg.com/vi/NFRtUW5ZIvo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NFRtUW5ZIvo",
       "url": "https://www.youtube.com/watch?v=NFRtUW5ZIvo",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2021-06-01T14:10:54-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Two-on-One to Back Take in BJJ. Step-by-step execution 
       "thumbnailUrl": "https://i.ytimg.com/vi/RjAfCtXl7B4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RjAfCtXl7B4",
       "url": "https://www.youtube.com/watch?v=RjAfCtXl7B4",
-      "duration": "PT118S"
+      "duration": "PT118S",
+      "uploadDate": "2020-09-13T18:53:03-07:00"
     }
   ]
 }

@@ -178,7 +178,8 @@ description: "How to enter the Jailbreak from bottom half guard. Underhook timin
       "thumbnailUrl": "https://i.ytimg.com/vi/j25mgRF9wE4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/j25mgRF9wE4",
       "url": "https://www.youtube.com/watch?v=j25mgRF9wE4",
-      "duration": "PT153S"
+      "duration": "PT153S",
+      "uploadDate": "2018-02-20T04:31:29-08:00"
     }
   ]
 }
@@ -200,6 +201,8 @@ The entry hinges on two things: winning the same-side underhook and reading your
 This is a high-reward, medium-risk action characteristic of the 10th Planet half guard game. Done with a tight underhook and correct timing, you land in a dynamic position with multiple offensive paths. Done with a loose underhook or premature timing, you hand the passer the flattening angle they wanted and risk being passed straight to side control. Commitment and connection are everything.
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Half Guard to Jailbreak/Defender|Half Guard to Jailbreak as the defender]] · **Both sides**: [[Transitions/Half Guard to Jailbreak|Half Guard to Jailbreak]]
 
 </section>
 

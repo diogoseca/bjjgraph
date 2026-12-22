@@ -185,7 +185,8 @@ description: "How to execute the toe hold from Estima Lock. Step-by-step grip tr
       "thumbnailUrl": "https://i.ytimg.com/vi/xwaJm1Ft5lc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xwaJm1Ft5lc",
       "url": "https://www.youtube.com/watch?v=xwaJm1Ft5lc",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2020-12-17T10:13:54-08:00"
     }
   ]
 }
@@ -201,6 +202,8 @@ Attacking with the toe hold from Estima Lock requires precise timing of the grip
 
 **From Position**: [[Positions/Estima Lock Control]] (Top)
 
+
+**Other side**: [[Submissions/Toe Hold/from Estima Lock/Defender|Toe Hold from Estima Lock as the defender]] · **Both sides**: [[Submissions/Toe Hold/from Estima Lock|Toe Hold from Estima Lock]]
 
 </section>
 

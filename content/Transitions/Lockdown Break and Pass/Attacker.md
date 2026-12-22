@@ -184,6 +184,8 @@ Strategically, the Lockdown Break and Pass transforms a defensive scramble into 
 
 **From Position**: [[Positions/Half Guard/Electric Chair]] (Top)
 
+**Other side**: [[Transitions/Lockdown Break and Pass/Defender|Lockdown Break and Pass as the defender]] · **Both sides**: [[Transitions/Lockdown Break and Pass|Lockdown Break and Pass]]
+
 </section>
 
 

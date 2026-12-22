@@ -191,7 +191,8 @@ description: "Master the grip sequencing, timing, and foot placement needed to e
       "thumbnailUrl": "https://i.ytimg.com/vi/PKQEms4w9T4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PKQEms4w9T4",
       "url": "https://www.youtube.com/watch?v=PKQEms4w9T4",
-      "duration": "PT339S"
+      "duration": "PT339S",
+      "uploadDate": "2018-07-12T05:33:39-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the grip sequencing, timing, and foot placement needed to e
 As the attacker executing this transition, your objective is to convert a generic open guard position into the structured collar sleeve guard by winning the initial grip fighting exchange. The transition demands a specific grip sequencing hierarchy where the cross-collar grip is established first to anchor your control over the opponent's posture, followed by the same-side sleeve grip that prevents posting and completes the guard's asymmetric structure. Your legs play a critical supporting role throughout: feet on hips create distance that buys time for grip establishment, while the foot on the sleeve-grip side transitions to the opponent's bicep or hip to create the frame that defines the guard's geometry. The entire sequence must be executed proactively during windows when the opponent is resetting their passing grips or transitioning between stances, rather than reactively after they have already established dominant control.
 
 **From Position**: [[Positions/Open Guard]] (Bottom)
+
+**Other side**: [[Transitions/Open Guard to Collar Sleeve Guard/Defender|Open Guard to Collar Sleeve Guard as the defender]] · **Both sides**: [[Transitions/Open Guard to Collar Sleeve Guard|Open Guard to Collar Sleeve Guard]]
 
 </section>
 

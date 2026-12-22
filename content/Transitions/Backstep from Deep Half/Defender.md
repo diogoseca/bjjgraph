@@ -165,7 +165,8 @@ description: "Defend against the backstep from deep half guard bottom. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/aR7AKMKyd9w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aR7AKMKyd9w",
       "url": "https://www.youtube.com/watch?v=aR7AKMKyd9w",
-      "duration": "PT27S"
+      "duration": "PT27S",
+      "uploadDate": "2016-11-04T08:59:36-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend against the backstep from deep half guard bottom. Recogniti
 As the deep half guard bottom player, the backstep represents one of the most dangerous threats to your position because it bypasses your primary sweep mechanics entirely and attacks from a direction your deep half structure is not designed to defend. Your deep underhook and head positioning create excellent forward-facing leverage for sweeps, but this same deep positioning exposes your back when the top player redirects behind you. Defending the backstep requires early recognition of setup cues, immediate hip adjustment to follow the rotation, and maintaining your underhook connection throughout the defensive sequence. The key insight is that your best defense mirrors the attack - you must rotate with the top player rather than trying to resist the rotation from a static position.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Deep Half Guard]] (Top)
+
+**Other side**: [[Transitions/Backstep from Deep Half/Attacker|Backstep from Deep Half as the attacker]] · **Both sides**: [[Transitions/Backstep from Deep Half|Backstep from Deep Half]]
 
 </section>
 

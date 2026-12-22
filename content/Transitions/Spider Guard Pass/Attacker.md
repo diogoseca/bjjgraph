@@ -191,7 +191,8 @@ description: "How to execute Spider Guard Pass in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/18F7wxj6xqg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/18F7wxj6xqg",
       "url": "https://www.youtube.com/watch?v=18F7wxj6xqg",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2016-04-27T04:56:41-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute Spider Guard Pass in BJJ. Attacking perspective wit
 The Spider Guard Pass requires the top player to systematically dismantle one of gi jiu-jitsu's strongest distance management guards. The core challenge is that spider guard creates a favorable strength asymmetry for the bottom player—their legs push against your arms, meaning you cannot simply muscle through the position. Instead, the passer must use full-body mechanics, posture, and precise timing to strip grips one at a time, immediately controlling each freed limb before the opponent can re-establish. The pass succeeds through a three-phase approach: grip destruction, knee control with forward pressure, and explosive consolidation to side control. Each phase must flow into the next without hesitation, as any pause allows the guard player to reset their defensive structure.
 
 **From Position**: [[Positions/Spider Guard]] (Top)
+
+**Other side**: [[Transitions/Spider Guard Pass/Defender|Spider Guard Pass as the defender]] · **Both sides**: [[Transitions/Spider Guard Pass|Spider Guard Pass]]
 
 </section>
 

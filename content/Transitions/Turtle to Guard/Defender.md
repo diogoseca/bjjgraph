@@ -165,7 +165,8 @@ description: "How to prevent Turtle to Guard recovery in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/fbBUFqO6Pso/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fbBUFqO6Pso",
       "url": "https://www.youtube.com/watch?v=fbBUFqO6Pso",
-      "duration": "PT324S"
+      "duration": "PT324S",
+      "uploadDate": "2020-10-07T06:00:08-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to prevent Turtle to Guard recovery in BJJ. Recognition cues, 
 As the top player against the Turtle to Guard recovery, your objective is to prevent the bottom player from rotating to face you and establishing any guard position. You are the defender against their escape attempt, working to maintain your attacking position on their turtle or advance to back control. Your success depends on reading the bottom player's weight shifts and pre-rotation movements, maintaining heavy chest-to-back pressure that kills their hip mobility, and establishing grips and hooks that follow or block their rotation attempts. The position requires constant awareness of the bottom player's hip angle, hand positioning, and energy level. When you feel them load for a rotation, you must immediately counter by driving weight in the direction of their movement or by inserting hooks that convert their escape attempt into your back control entry. Understanding the mechanics of their escape allows you to time your counters precisely and turn their defensive movements into your offensive opportunities.
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Bottom)
+
+**Other side**: [[Transitions/Turtle to Guard/Attacker|Turtle to Guard as the attacker]] · **Both sides**: [[Transitions/Turtle to Guard|Turtle to Guard]]
 
 </section>
 

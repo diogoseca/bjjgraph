@@ -191,7 +191,8 @@ description: "How to execute the kneebar from Saddle position in BJJ. Attacking 
       "thumbnailUrl": "https://i.ytimg.com/vi/fig6JjjU-bE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fig6JjjU-bE?start=59",
       "url": "https://www.youtube.com/watch?v=fig6JjjU-bE",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2022-04-01T12:53:44-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ The kneebar from Saddle represents a high-percentage secondary attack from one o
 
 **From Position**: [[Positions/Ashi Garami/Saddle]] (Top)
 
+
+**Other side**: [[Submissions/Kneebar/from Saddle/Defender|Kneebar from Saddle as the defender]] · **Both sides**: [[Submissions/Kneebar/from Saddle|Kneebar from Saddle]]
 
 </section>
 

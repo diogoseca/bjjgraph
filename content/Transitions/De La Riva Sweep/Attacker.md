@@ -185,7 +185,8 @@ description: "How to execute De La Riva Sweep in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/pcOF-B4y09Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pcOF-B4y09Q",
       "url": "https://www.youtube.com/watch?v=pcOF-B4y09Q",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2022-12-29T21:31:42-08:00"
     }
   ]
 }
@@ -202,6 +203,8 @@ As the attacker, your objective is to convert the De La Riva hook and your grips
 The highest-percentage entries come not from forcing the sweep but from reading the passer's reaction. A passer who drives forward feeds you their momentum; a passer who steps back or stands tall opens the under-transitions and back takes that share the same hook. Treat the sweep as the lead threat in a dilemma chain rather than an isolated move—if it stalls, the omoplata, X-Guard entry, and Kiss of the Dragon back take are all one reaction away, keeping the passer perpetually defensive.
 
 **From Position**: [[Positions/De La Riva Guard]] (Bottom)
+
+**Other side**: [[Transitions/De La Riva Sweep/Defender|De La Riva Sweep as the defender]] · **Both sides**: [[Transitions/De La Riva Sweep|De La Riva Sweep]]
 
 </section>
 

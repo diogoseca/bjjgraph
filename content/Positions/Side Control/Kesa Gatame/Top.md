@@ -171,7 +171,8 @@ description: "Master Kesa Gatame Top position in BJJ. Dominant scarf hold with 7
       "thumbnailUrl": "https://i.ytimg.com/vi/TfNpVcekHGg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TfNpVcekHGg",
       "url": "https://www.youtube.com/watch?v=TfNpVcekHGg",
-      "duration": "PT120S"
+      "duration": "PT120S",
+      "uploadDate": "2020-01-07T12:07:34-08:00"
     }
   ]
 }
@@ -193,6 +194,8 @@ While less commonly emphasized in modern sport BJJ compared to traditional side 
 The position requires careful attention to weight distribution and hip positioning to prevent common escapes. When executed properly, Kesa Gatame can be one of the most oppressive positions in grappling, creating a sense of helplessness in the bottom player while offering the top player numerous attacking options. The key to sustainable control lies in using skeletal structure and gravity rather than muscular tension, allowing the top player to maintain crushing pressure while conserving energy for submission attacks.
 
 From a competitive standpoint, Kesa Gatame scores as a guard pass (3 points in IBJJF) and serves as both a controlling position and a launching pad for higher-value positions like mount. The transition from Kesa Gatame to mount is particularly natural when the bottom player turns into the top player, making their escape attempt the catalyst for positional advancement.
+
+**Other side**: [[Positions/Side Control/Kesa Gatame/Bottom|Kesa Gatame from the bottom]] · **Both sides**: [[Positions/Side Control/Kesa Gatame|Kesa Gatame]]
 
 </section>
 
@@ -271,22 +274,22 @@ From a competitive standpoint, Kesa Gatame scores as a guard pass (3 points in I
 
 **If opponent attempts to turn into you and recover guard:**
 - Execute **[[Transitions/Side Control to Mount/Attacker|Side Control to Mount]]** → [[Positions/Mount]] (Probability: 70%)
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 60%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 60%)
 
 
 **If opponent creates space and attempts to shrimp away toward their feet:**
 - Execute **[[Transitions/Side Control to North-South/Attacker|Side Control to North-South]]** → [[Positions/North-South]] (Probability: 75%)
-- Execute **[[Submissions/North-South Choke/Attacker|North-South Choke]]** → [[Positions/North-South]] (Probability: 50%)
+- Execute **[[Submissions/North-South Choke|North-South Choke]]** → [[Positions/North-South]] (Probability: 50%)
 
 
 **If opponent extends trapped arm attempting to push or frame:**
-- Execute **[[Submissions/Americana/Attacker|Americana]]** → [[Positions/Armbar Control]] (Probability: 65%)
-- Execute **[[Submissions/Far Side Armbar/Attacker|Far Side Armbar]]** → [[Positions/Armbar Control]] (Probability: 55%)
+- Execute **[[Submissions/Americana|Americana]]** → [[Positions/Armbar Control]] (Probability: 65%)
+- Execute **[[Submissions/Far Side Armbar|Far Side Armbar]]** → [[Positions/Armbar Control]] (Probability: 55%)
 
 
 **If opponent remains flat and defensive without creating movement:**
-- Execute **[[Submissions/Arm Triangle/Attacker|Arm Triangle]]** → [[game-over]] (Probability: 45%)
-- Execute **[[Submissions/North-South Choke/Attacker|North-South Choke]]** → [[Positions/North-South]] (Probability: 40%)
+- Execute **[[Submissions/Arm Triangle|Arm Triangle]]** → [[game-over]] (Probability: 45%)
+- Execute **[[Submissions/North-South Choke|North-South Choke]]** → [[Positions/North-South]] (Probability: 40%)
 
 
 

@@ -191,7 +191,8 @@ description: "How to execute the Transition to Pocket Half Guard from Half Guard
       "thumbnailUrl": "https://i.ytimg.com/vi/A__mIUaNZfw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/A__mIUaNZfw",
       "url": "https://www.youtube.com/watch?v=A__mIUaNZfw",
-      "duration": "PT241S"
+      "duration": "PT241S",
+      "uploadDate": "2025-09-17T09:42:35-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute the Transition to Pocket Half Guard from Half Guard
 As the attacker executing the Transition to Pocket Half Guard, your objective is to convert a contested Half Guard Top position into a dominant control platform by establishing a deep underhook and flattening the bottom player's defensive structure. This transition requires coordinating three simultaneous actions: threading the underhook past the bottom player's defensive frames, driving forward chest pressure to eliminate hip mobility, and positioning your head on the crossface side to prevent the bottom player from turning into you. The timing of the underhook entry is critical and must be disguised through pressure changes, grip fighting sequences, or angle adjustments that momentarily compromise the bottom player's arm positioning.
 
 **From Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Half Guard to Pocket Half Guard/Defender|Half Guard to Pocket Half Guard as the defender]] · **Both sides**: [[Transitions/Half Guard to Pocket Half Guard|Half Guard to Pocket Half Guard]]
 
 </section>
 

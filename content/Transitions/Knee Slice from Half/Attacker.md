@@ -185,7 +185,8 @@ description: "How to execute Knee Slice from Half in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/yj_6xcl2emA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yj_6xcl2emA",
       "url": "https://www.youtube.com/watch?v=yj_6xcl2emA",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2022-08-22T14:49:13-07:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ What makes this pass particularly effective is its ability to shut down the bott
 This pass represents a cornerstone of modern guard passing systems because it works equally well in gi and no-gi, against all body types, and connects seamlessly to other passing options. When executed with proper timing and pressure, the knee slice becomes nearly unstoppable, forcing the opponent into increasingly desperate defensive reactions that open them up to back takes, mount transitions, or submission attacks.
 
 **From Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Knee Slice from Half/Defender|Knee Slice from Half as the defender]] · **Both sides**: [[Transitions/Knee Slice from Half|Knee Slice from Half]]
 
 </section>
 

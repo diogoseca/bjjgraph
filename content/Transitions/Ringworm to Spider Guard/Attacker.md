@@ -186,6 +186,8 @@ Executing the Ringworm to Spider Guard transition requires precise timing and gr
 
 **From Position**: [[Positions/Ringworm Guard]] (Bottom)
 
+**Other side**: [[Transitions/Ringworm to Spider Guard/Defender|Ringworm to Spider Guard as the defender]] · **Both sides**: [[Transitions/Ringworm to Spider Guard|Ringworm to Spider Guard]]
+
 </section>
 
 

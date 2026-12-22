@@ -191,7 +191,8 @@ description: "How to execute Triangle to Armbar in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/r8rBt5Mp3B4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/r8rBt5Mp3B4",
       "url": "https://www.youtube.com/watch?v=r8rBt5Mp3B4",
-      "duration": "PT47S"
+      "duration": "PT47S",
+      "uploadDate": "2012-09-19T10:38:55-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Triangle to Armbar in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/5fuUTE9QN3U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5fuUTE9QN3U",
       "url": "https://www.youtube.com/watch?v=5fuUTE9QN3U",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2020-04-27T08:23:15-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "How to execute Triangle to Armbar in BJJ. Attacking perspective wi
 The Triangle to Armbar transition represents one of the most fundamental and high-percentage submission chains in Brazilian Jiu-Jitsu. When an opponent defends the triangle choke by maintaining proper posture or hand positioning, the armbar becomes immediately available because the trapped arm is already isolated. This transition capitalizes on the opponent's defensive response, creating a two-attack system where defending one submission opens the path to another. The technical execution requires precise angle adjustment, hip mobility, and control of the defending arm. Unlike standalone armbars, this variation benefits from the leg control already established during the triangle attempt, making escape significantly more difficult. The triangle-to-armbar system exemplifies the principle of submission chains where multiple attacks flow seamlessly based on the opponent's reactions, maximizing offensive pressure while minimizing energy expenditure.
 
 **From Position**: [[Positions/Triangle Control]] (Bottom)
+
+**Other side**: [[Transitions/Triangle to Armbar/Defender|Triangle to Armbar as the defender]] · **Both sides**: [[Transitions/Triangle to Armbar|Triangle to Armbar]]
 
 </section>
 

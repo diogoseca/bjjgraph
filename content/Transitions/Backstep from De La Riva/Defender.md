@@ -159,7 +159,8 @@ description: "Complete guide to defending the backstep from your De La Riva Guar
       "thumbnailUrl": "https://i.ytimg.com/vi/CT0Q1hDPeWQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CT0Q1hDPeWQ",
       "url": "https://www.youtube.com/watch?v=CT0Q1hDPeWQ",
-      "duration": "PT23S"
+      "duration": "PT23S",
+      "uploadDate": "2021-10-28T22:08:38-07:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "Complete guide to defending the backstep from your De La Riva Guar
       "thumbnailUrl": "https://i.ytimg.com/vi/a3ModDEKY6s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/a3ModDEKY6s",
       "url": "https://www.youtube.com/watch?v=a3ModDEKY6s",
-      "duration": "PT145S"
+      "duration": "PT145S",
+      "uploadDate": "2017-06-21T10:54:01-07:00"
     }
   ]
 }
@@ -184,6 +186,8 @@ description: "Complete guide to defending the backstep from your De La Riva Guar
 As the defender in the backstep from De La Riva scenario, you are the DLR guard player whose hook and grip system is being challenged by a rotational passing attempt. Your primary objective is to maintain your guard structure and ideally capitalize on the passer's rotational exposure to improve your position. The backstep creates a specific vulnerability window where the passer's back is momentarily accessible, but exploiting this window requires anticipation and preparation rather than reaction after the fact. Your defensive strategy operates on three tiers: first, prevent the backstep from succeeding by maintaining hook tension and grip anchors; second, if the hook is clearing, transition immediately to Reverse De La Riva to maintain guard; third, if the rotation creates sufficient exposure, invert or chase with your hips to take the back. Understanding which tier to engage depends on reading the passer's commitment level and your current grip configuration.
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard]] (Top)
+
+**Other side**: [[Transitions/Backstep from De La Riva/Attacker|Backstep from De La Riva as the attacker]] · **Both sides**: [[Transitions/Backstep from De La Riva|Backstep from De La Riva]]
 
 </section>
 

@@ -197,7 +197,8 @@ description: "Complete attacker guide for the SLX to Ashi Garami transition. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/fdGGvKijGtw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fdGGvKijGtw?start=92",
       "url": "https://www.youtube.com/watch?v=fdGGvKijGtw",
-      "duration": "PT272S"
+      "duration": "PT272S",
+      "uploadDate": "2019-08-16T05:40:44-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Complete attacker guide for the SLX to Ashi Garami transition. Ste
 As the attacker executing the SLX to Ashi Garami transition, your objective is to convert your Single Leg X-Guard control into a dedicated leg attack position. You are shifting from a position primarily designed for sweeping into one optimized for leg lock submissions. The critical challenge is maintaining continuous control of the opponent's trapped leg throughout the positional change, particularly during the brief window when your hip hook is removed and your legs are being repositioned. Success depends on precise grip sequencing—securing heel control before releasing structural hooks—and on reading the opponent's weight distribution to select the optimal moment for transition. The transition opens the entire leg lock system for follow-up attacks, making the quality of your initial ashi garami establishment directly determine your submission success rate.
 
 **From Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Bottom)
+
+**Other side**: [[Transitions/SLX to Ashi Garami/Defender|SLX to Ashi Garami as the defender]] · **Both sides**: [[Transitions/SLX to Ashi Garami|SLX to Ashi Garami]]
 
 </section>
 

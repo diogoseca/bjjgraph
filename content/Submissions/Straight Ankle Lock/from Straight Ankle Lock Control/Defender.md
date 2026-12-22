@@ -167,7 +167,8 @@ description: "Defend the straight ankle lock from ankle lock control. Boot defen
       "thumbnailUrl": "https://i.ytimg.com/vi/CUnX7TOpb-A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CUnX7TOpb-A",
       "url": "https://www.youtube.com/watch?v=CUnX7TOpb-A",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2016-06-05T15:39:53-07:00"
     }
   ]
 }
@@ -183,6 +184,8 @@ Defending the straight ankle lock from ankle lock control requires immediate rec
 
 **Opponent's Starting Position**: [[Positions/Straight Ankle Lock Control]] (Top)
 
+
+**Other side**: [[Submissions/Straight Ankle Lock/from Straight Ankle Lock Control/Attacker|Straight Ankle Lock from Straight Ankle Lock Control as the attacker]] · **Both sides**: [[Submissions/Straight Ankle Lock/from Straight Ankle Lock Control|Straight Ankle Lock from Straight Ankle Lock Control]]
 
 </section>
 

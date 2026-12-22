@@ -197,7 +197,8 @@ description: "Execute the snap down from standing in BJJ. Step-by-step guide to 
       "thumbnailUrl": "https://i.ytimg.com/vi/9QCJFDsDQmk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9QCJFDsDQmk",
       "url": "https://www.youtube.com/watch?v=9QCJFDsDQmk",
-      "duration": "PT66S"
+      "duration": "PT66S",
+      "uploadDate": "2022-02-20T19:14:02-08:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Execute the snap down from standing in BJJ. Step-by-step guide to 
 Executing the snap down from standing requires precise timing, proper grip placement, and coordinated body mechanics to break the opponent's posture and immediately secure front headlock control. The attacker must read the opponent's weight distribution and capitalize on forward momentum, combining a sharp downward pull with a retreating step to multiply the force generated. Success depends not on raw strength but on recognizing the optimal timing window when the opponent's head extends past their base, making the snap down virtually irresistible regardless of size or strength differences. The technique rewards patience in the grip fighting phase and explosive commitment once the proper moment arrives.
 
 **From Position**: [[Positions/Standing Position]] (Bottom)
+
+**Other side**: [[Transitions/Snap Down from Standing/Defender|Snap Down from Standing as the defender]] · **Both sides**: [[Transitions/Snap Down from Standing|Snap Down from Standing]]
 
 </section>
 

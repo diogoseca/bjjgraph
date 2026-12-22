@@ -172,7 +172,8 @@ description: "Master defensive strategies from bottom Mount in BJJ. Learn system
       "thumbnailUrl": "https://i.ytimg.com/vi/cyegyon5hVg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cyegyon5hVg",
       "url": "https://www.youtube.com/watch?v=cyegyon5hVg",
-      "duration": "PT53S"
+      "duration": "PT53S",
+      "uploadDate": "2019-04-26T09:29:37-07:00"
     },
     {
       "@type": "VideoObject",
@@ -182,7 +183,8 @@ description: "Master defensive strategies from bottom Mount in BJJ. Learn system
       "thumbnailUrl": "https://i.ytimg.com/vi/pUZcLTWHAzk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pUZcLTWHAzk",
       "url": "https://www.youtube.com/watch?v=pUZcLTWHAzk",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2021-12-09T19:37:28-08:00"
     },
     {
       "@type": "VideoObject",
@@ -192,7 +194,8 @@ description: "Master defensive strategies from bottom Mount in BJJ. Learn system
       "thumbnailUrl": "https://i.ytimg.com/vi/9252EvCT0q4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9252EvCT0q4",
       "url": "https://www.youtube.com/watch?v=9252EvCT0q4",
-      "duration": "PT93S"
+      "duration": "PT93S",
+      "uploadDate": "2022-09-28T08:00:04-07:00"
     }
   ]
 }
@@ -219,6 +222,8 @@ Modern Mount defense recognizes that every defensive movement creates potential 
 The fundamental escape principle involves creating a wedge of space between the opponent's hips and your torso through proper framing, then using hip escape mechanics to insert the knee shield and recover to half guard or full guard. Multiple small shrimps chained together are more effective than a single explosive movement, as each increment of space is preserved by frame adjustment before the next hip escape.
 
 Energy management is the hidden variable in mount defense. The top player expends minimal energy maintaining position through gravity and hip pressure, while the bottom player must generate force against this weight. Explosive panic-driven movements deplete stamina rapidly, creating a death spiral where each failed escape leaves less energy for the next attempt. Controlled breathing, systematic movement selection, and patience between escape attempts preserve the energy reserves needed for successful escape execution.
+
+**Other side**: [[Positions/Mount/Top|Mount from the top]] · **Both sides**: [[Positions/Mount|Mount]]
 
 </section>
 

@@ -186,6 +186,8 @@ The Pocket Half Guard pass from the attacker's perspective demands a methodical 
 
 **From Position**: [[Positions/Half Guard/Pocket Half Guard]] (Top)
 
+**Other side**: [[Transitions/Pass Pocket Half/Defender|Pass Pocket Half as the defender]] · **Both sides**: [[Transitions/Pass Pocket Half|Pass Pocket Half]]
+
 </section>
 
 

@@ -165,7 +165,8 @@ description: "How to defend against the Spinning Armbar from Closed Guard in BJJ
       "thumbnailUrl": "https://i.ytimg.com/vi/NHAKwREKvjQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NHAKwREKvjQ?start=15",
       "url": "https://www.youtube.com/watch?v=NHAKwREKvjQ",
-      "duration": "PT366S"
+      "duration": "PT366S",
+      "uploadDate": "2026-10-17T12:00:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against the Spinning Armbar from Closed Guard in BJJ
       "thumbnailUrl": "https://i.ytimg.com/vi/kNdKfUdgO4I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kNdKfUdgO4I",
       "url": "https://www.youtube.com/watch?v=kNdKfUdgO4I",
-      "duration": "PT92S"
+      "duration": "PT92S",
+      "uploadDate": "2024-08-08T09:00:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "How to defend against the Spinning Armbar from Closed Guard in BJJ
       "thumbnailUrl": "https://i.ytimg.com/vi/_ntIcP_zf4s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_ntIcP_zf4s",
       "url": "https://www.youtube.com/watch?v=_ntIcP_zf4s",
-      "duration": "PT244S"
+      "duration": "PT244S",
+      "uploadDate": "2021-08-11T12:00:22-07:00"
     }
   ]
 }
@@ -205,6 +208,8 @@ Defensive strategy follows a time-based hierarchy: prevent the initial arm isola
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Spinning Armbar/from Closed Guard/Attacker|Spinning Armbar from Closed Guard as the attacker]] · **Both sides**: [[Submissions/Spinning Armbar/from Closed Guard|Spinning Armbar from Closed Guard]]
 
 </section>
 

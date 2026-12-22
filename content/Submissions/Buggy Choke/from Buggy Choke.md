@@ -51,7 +51,8 @@ description: "The bottom player finishes from the established Buggy arm-and-leg 
       "thumbnailUrl": "https://i.ytimg.com/vi/0Kcsngo-TDw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0Kcsngo-TDw?start=28",
       "url": "https://www.youtube.com/watch?v=0Kcsngo-TDw",
-      "duration": "PT120S"
+      "duration": "PT120S",
+      "uploadDate": "2025-05-21T16:46:21-07:00"
     }
   ]
 }

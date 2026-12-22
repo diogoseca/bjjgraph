@@ -160,6 +160,8 @@ As the defender against the Technical Stand Up from Open Guard, you are the top 
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Technical Stand Up from Open Guard/Attacker|Technical Stand Up from Open Guard as the attacker]] · **Both sides**: [[Transitions/Technical Stand Up from Open Guard|Technical Stand Up from Open Guard]]
+
 </section>
 
 

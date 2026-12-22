@@ -157,7 +157,8 @@ description: "Complete defensive guide for the Backstep Pass from Reverse X-Guar
       "thumbnailUrl": "https://i.ytimg.com/vi/UYSDyiPraRQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UYSDyiPraRQ?start=60",
       "url": "https://www.youtube.com/watch?v=UYSDyiPraRQ",
-      "duration": "PT115S"
+      "duration": "PT115S",
+      "uploadDate": "2021-02-04T18:01:13-08:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Complete defensive guide for the Backstep Pass from Reverse X-Guar
       "thumbnailUrl": "https://i.ytimg.com/vi/2hJO3DwdFK4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2hJO3DwdFK4",
       "url": "https://www.youtube.com/watch?v=2hJO3DwdFK4",
-      "duration": "PT198S"
+      "duration": "PT198S",
+      "uploadDate": "2023-02-15T07:20:58-08:00"
     }
   ]
 }
@@ -182,6 +184,8 @@ description: "Complete defensive guide for the Backstep Pass from Reverse X-Guar
 Defending the Backstep Pass from Reverse X-Guard requires early recognition of the top player's rotational intent and immediate follow-through to maintain guard structure or capitalize on back exposure during the rotation. The defender's primary advantage is that the backstep inherently turns the passer's back partially toward them, creating back-taking opportunities if the defender can follow the rotation with hip movement and inversion. Effective defense combines maintaining active hook pressure to delay the rotation, following the passer's movement with coordinated hip rotation, and transitioning to alternative guards or back takes when the pass cannot be fully prevented. The defender must distinguish between moments to fight for hook retention and moments to flow with the movement toward a better position.
 
 **Opponent's Starting Position**: [[Positions/X-Guard/Reverse X-Guard]] (Top)
+
+**Other side**: [[Transitions/Backstep Pass from Reverse X-Guard/Attacker|Backstep Pass from Reverse X-Guard as the attacker]] · **Both sides**: [[Transitions/Backstep Pass from Reverse X-Guard|Backstep Pass from Reverse X-Guard]]
 
 </section>
 

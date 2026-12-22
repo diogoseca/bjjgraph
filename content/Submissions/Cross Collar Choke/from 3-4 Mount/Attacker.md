@@ -191,7 +191,8 @@ description: "Learn to execute the cross collar choke from 3-4 mount. Detailed g
       "thumbnailUrl": "https://i.ytimg.com/vi/mLxSUdEZEy4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mLxSUdEZEy4?start=57",
       "url": "https://www.youtube.com/watch?v=mLxSUdEZEy4",
-      "duration": "PT277S"
+      "duration": "PT277S",
+      "uploadDate": "2014-04-14T12:07:47-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the cross collar choke from 3-4 mount. Detailed g
       "thumbnailUrl": "https://i.ytimg.com/vi/DrAxA8KUxbo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DrAxA8KUxbo",
       "url": "https://www.youtube.com/watch?v=DrAxA8KUxbo",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2021-08-14T21:00:04-07:00"
     }
   ]
 }
@@ -217,6 +219,8 @@ Attacking with the cross collar choke from 3-4 mount requires systematic grip in
 
 **From Position**: [[Positions/Mount/3-4 Mount]] (Top)
 
+
+**Other side**: [[Submissions/Cross Collar Choke/from 3-4 Mount/Defender|Cross Collar Choke from 3-4 Mount as the defender]] · **Both sides**: [[Submissions/Cross Collar Choke/from 3-4 Mount|Cross Collar Choke from 3-4 Mount]]
 
 </section>
 

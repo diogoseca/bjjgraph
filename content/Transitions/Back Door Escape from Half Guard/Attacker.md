@@ -191,7 +191,8 @@ description: "Master the Back Door Escape from Half Guard as the bottom player. 
       "thumbnailUrl": "https://i.ytimg.com/vi/R-b7WzS7cMw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/R-b7WzS7cMw?start=82",
       "url": "https://www.youtube.com/watch?v=R-b7WzS7cMw",
-      "duration": "PT149S"
+      "duration": "PT149S",
+      "uploadDate": "2020-08-12T11:22:47-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Master the Back Door Escape from Half Guard as the bottom player. 
       "thumbnailUrl": "https://i.ytimg.com/vi/lUi03XC7lBY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lUi03XC7lBY",
       "url": "https://www.youtube.com/watch?v=lUi03XC7lBY",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2024-07-11T19:38:17-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Master the Back Door Escape from Half Guard as the bottom player. 
 The Back Door Escape from Half Guard is executed by the bottom half guard player when conventional offensive options such as underhook sweeps and deep half entries have been neutralized by the top player's dominant pressure. The attacker recognizes that fighting toward the opponent is no longer productive and reverses direction, turning away to escape through the back door to turtle position. This requires precise timing coordinated with the opponent's weight shifts, explosive hip movement to complete the turn before the opponent can follow, and immediate establishment of a strong turtle base upon completion. The technique transforms a deteriorating half guard position into an active turtle from which guard recovery and standing options become available, converting defensive stagnation into positional initiative.
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Back Door Escape from Half Guard/Defender|Back Door Escape from Half Guard as the defender]] · **Both sides**: [[Transitions/Back Door Escape from Half Guard|Back Door Escape from Half Guard]]
 
 </section>
 

@@ -170,7 +170,8 @@ description: "Master Deep Half Guard Top with defensive counters, pressure maint
       "thumbnailUrl": "https://i.ytimg.com/vi/wZRvy4-ula4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wZRvy4-ula4",
       "url": "https://www.youtube.com/watch?v=wZRvy4-ula4",
-      "duration": "PT277S"
+      "duration": "PT277S",
+      "uploadDate": "2023-06-29T05:26:47-07:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ Deep Half Guard Top is a challenging defensive position where you find yourself 
 The position is deceptive because the top player appears to be winning, but deep half guard is actually a highly effective sweeping position for the bottom player. Your opponent's deep positioning under your hips creates powerful leverage for sweeps, particularly the waiter sweep and old school sweep, which can easily result in mount or back control for them if you don't defend correctly.
 
 Success from top position requires understanding the sweep mechanics your opponent is attempting, maintaining proper weight distribution to counter these sweeps, and systematically working to extract your trapped leg and establish dominant passing pressure. Patience is essential, as rushing to pass without proper defensive positioning often results in sweeps or back exposure.
+
+**Other side**: [[Positions/Half Guard/Deep Half Guard/Bottom|Deep Half Guard from the bottom]] · **Both sides**: [[Positions/Half Guard/Deep Half Guard|Deep Half Guard]]
 
 </section>
 
@@ -263,11 +266,11 @@ Success from top position requires understanding the sweep mechanics your oppone
 
 **If opponent establishes waiter sweep grip on belt or pants with weight shifted forward:**
 - Execute **[[Transitions/Crossface Pass/Attacker|Crossface Pass]]** → [[Positions/Side Control]] (Probability: 60%)
-- Execute **[[Shift weight back and widen base/Attacker|Shift weight back and widen base]]** → [[Positions/Half Guard]] (Probability: 30%)
+- Execute **Shift weight back and widen base** → [[Positions/Half Guard]] (Probability: 30%)
 
 
 **If opponent's head is deep under hip attempting sweep mechanics:**
-- Execute **[[Shift weight forward and establish crossface/Attacker|Shift weight forward and establish crossface]]** → [[Positions/Half Guard]] (Probability: 50%)
+- Execute **Shift weight forward and establish crossface** → [[Positions/Half Guard]] (Probability: 50%)
 - Execute **[[Transitions/Smash Pass/Attacker|Smash Pass]]** → [[Positions/Side Control]] (Probability: 40%)
 
 

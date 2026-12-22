@@ -165,7 +165,8 @@ description: "Prevent the Elbow Escape from 3-4 Mount as the top player. Learn t
       "thumbnailUrl": "https://i.ytimg.com/vi/iS017eyM0eQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iS017eyM0eQ",
       "url": "https://www.youtube.com/watch?v=iS017eyM0eQ",
-      "duration": "PT264S"
+      "duration": "PT264S",
+      "uploadDate": "2022-08-18T06:43:37-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Prevent the Elbow Escape from 3-4 Mount as the top player. Learn t
 As the top player defending against the Elbow Escape from 3-4 Mount, your objective is to recognize the escape attempt early, shut down the hip escape mechanics through pressure and positioning, and ideally use the bottom player's movement to advance your position to full mount or initiate submission attacks. The 3-4 mount configuration is inherently less stable than full mount due to its asymmetric weight distribution, so you must actively manage the vulnerability on the posted leg side while maintaining offensive pressure through the mounted knee. Recognizing the bottom player's bridge timing and frame placement provides the earliest warning of an impending escape attempt, giving you the initiative to preemptively counter before the hip escape gains momentum. Successful defense combines weight distribution adjustments, knee pressure maintenance, and the ability to punish escape attempts with positional advancement or submission entries.
 
 **Opponent's Starting Position**: [[Positions/Mount/3-4 Mount]] (Bottom)
+
+**Other side**: [[Transitions/Elbow Escape from 3-4 Mount/Attacker|Elbow Escape from 3-4 Mount as the attacker]] · **Both sides**: [[Transitions/Elbow Escape from 3-4 Mount|Elbow Escape from 3-4 Mount]]
 
 </section>
 

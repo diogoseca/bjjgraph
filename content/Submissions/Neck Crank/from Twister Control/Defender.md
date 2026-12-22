@@ -167,7 +167,8 @@ description: "Learn to defend and escape the neck crank from Twister Control. Re
       "thumbnailUrl": "https://i.ytimg.com/vi/Va1YNgx2E6M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Va1YNgx2E6M",
       "url": "https://www.youtube.com/watch?v=Va1YNgx2E6M",
-      "duration": "PT165S"
+      "duration": "PT165S",
+      "uploadDate": "2022-02-19T02:21:45-08:00"
     }
   ]
 }
@@ -183,6 +184,8 @@ Defending the neck crank from Twister Control requires understanding that you ar
 
 **Opponent's Starting Position**: [[Positions/Twister Control]] (Top)
 
+
+**Other side**: [[Submissions/Neck Crank/from Twister Control/Attacker|Neck Crank from Twister Control as the attacker]] · **Both sides**: [[Submissions/Neck Crank/from Twister Control|Neck Crank from Twister Control]]
 
 </section>
 

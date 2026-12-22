@@ -165,7 +165,8 @@ description: "How to defend against Closed Guard to Triangle in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/dJOw0ZEyXXc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dJOw0ZEyXXc",
       "url": "https://www.youtube.com/watch?v=dJOw0ZEyXXc",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2018-06-03T09:43:56-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Closed Guard to Triangle in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/DAmqUAPPYTc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DAmqUAPPYTc",
       "url": "https://www.youtube.com/watch?v=DAmqUAPPYTc",
-      "duration": "PT86S"
+      "duration": "PT86S",
+      "uploadDate": "2023-05-09T19:19:25-07:00"
     }
   ]
 }
@@ -192,6 +194,8 @@ Defending the triangle setup from closed guard requires the top player to unders
 The defender's primary strategic framework centers on posture maintenance and arm management. Keeping the spine vertical and elbows connected to the torso eliminates the two prerequisites the attacker needs: broken posture and arm isolation. When posture is compromised, the defender must prioritize recovery over all other concerns, as every subsequent defensive action depends on structural integrity. Understanding that the attacker needs your arm across their centerline provides a clear defensive principle—keep elbows tight, hands connected to your own body, and never allow one arm to drift across the opponent's chest without the other following.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Closed Guard to Triangle/Attacker|Closed Guard to Triangle as the attacker]] · **Both sides**: [[Transitions/Closed Guard to Triangle|Closed Guard to Triangle]]
 
 </section>
 

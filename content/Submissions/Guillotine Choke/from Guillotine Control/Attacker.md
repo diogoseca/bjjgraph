@@ -191,7 +191,8 @@ description: "Complete attacking guide for finishing the guillotine choke from e
       "thumbnailUrl": "https://i.ytimg.com/vi/l4FWC_kYKas/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/l4FWC_kYKas?start=171",
       "url": "https://www.youtube.com/watch?v=l4FWC_kYKas",
-      "duration": "PT248S"
+      "duration": "PT248S",
+      "uploadDate": "2016-09-28T11:44:18-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Executing the guillotine choke from established guillotine control shifts the ch
 
 **From Position**: [[Positions/Guillotine Control]] (Top)
 
+
+**Other side**: [[Submissions/Guillotine Choke/from Guillotine Control/Defender|Guillotine Choke from Guillotine Control as the defender]] · **Both sides**: [[Submissions/Guillotine Choke/from Guillotine Control|Guillotine Choke from Guillotine Control]]
 
 </section>
 

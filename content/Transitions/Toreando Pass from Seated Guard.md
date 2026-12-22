@@ -51,7 +51,8 @@ description: "Master the Toreando Pass from Seated Guard in BJJ. Complete guide 
       "thumbnailUrl": "https://i.ytimg.com/vi/zjSce0SSfcg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zjSce0SSfcg?start=22",
       "url": "https://www.youtube.com/watch?v=zjSce0SSfcg",
-      "duration": "PT250S"
+      "duration": "PT250S",
+      "uploadDate": "2024-05-14T08:19:45-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Toreando Pass from Seated Guard in BJJ. Complete guide 
       "thumbnailUrl": "https://i.ytimg.com/vi/mrnOBANY1JE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mrnOBANY1JE",
       "url": "https://www.youtube.com/watch?v=mrnOBANY1JE",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2021-04-11T23:00:06-07:00"
     }
   ]
 }

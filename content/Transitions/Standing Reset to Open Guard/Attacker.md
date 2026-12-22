@@ -190,6 +190,8 @@ This transition is tactically important because it represents the top player acc
 
 **From Position**: [[Positions/Ringworm Guard]] (Top)
 
+**Other side**: [[Transitions/Standing Reset to Open Guard/Defender|Standing Reset to Open Guard as the defender]] · **Both sides**: [[Transitions/Standing Reset to Open Guard|Standing Reset to Open Guard]]
+
 </section>
 
 

@@ -185,7 +185,8 @@ description: "How to execute Rolling Armbar in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/XVxTzuJ1F60/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XVxTzuJ1F60",
       "url": "https://www.youtube.com/watch?v=XVxTzuJ1F60",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2021-01-21T11:45:28-08:00"
     }
   ]
 }
@@ -201,6 +202,8 @@ The Rolling Armbar represents one of the most dynamic and technically sophistica
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Armbar/Rolling Armbar from Closed Guard/Defender|Rolling Armbar from Closed Guard as the defender]] · **Both sides**: [[Submissions/Armbar/Rolling Armbar from Closed Guard|Rolling Armbar from Closed Guard]]
 
 </section>
 

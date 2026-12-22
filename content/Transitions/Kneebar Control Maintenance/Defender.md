@@ -157,7 +157,8 @@ description: "Complete guide to escaping kneebar control maintenance in BJJ. Lea
       "thumbnailUrl": "https://i.ytimg.com/vi/NuWBh3LN-SY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NuWBh3LN-SY",
       "url": "https://www.youtube.com/watch?v=NuWBh3LN-SY",
-      "duration": "PT21S"
+      "duration": "PT21S",
+      "uploadDate": "2021-06-19T13:40:27-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Complete guide to escaping kneebar control maintenance in BJJ. Lea
       "thumbnailUrl": "https://i.ytimg.com/vi/wBRG0fY94fs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wBRG0fY94fs",
       "url": "https://www.youtube.com/watch?v=wBRG0fY94fs",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2019-01-25T09:54:07-08:00"
     }
   ]
 }
@@ -182,6 +184,8 @@ description: "Complete guide to escaping kneebar control maintenance in BJJ. Lea
 As the defender trapped in bottom kneebar control, your immediate priority is preventing the attacker from consolidating their position to the point where finishing becomes inevitable. The attacker's maintenance cycle creates brief windows of reduced control - during grip adjustments, base repositioning, and pressure burst recovery phases - that represent your best escape opportunities. Understanding the rhythm of their maintenance allows you to time your escape attempts for moments of maximum vulnerability rather than fighting against fully consolidated control. Your defensive strategy combines active resistance to prevent consolidation, patient identification of escape windows, and explosive commitment when those windows appear.
 
 **Opponent's Starting Position**: [[Positions/Kneebar Control]] (Top)
+
+**Other side**: [[Transitions/Kneebar Control Maintenance/Attacker|Kneebar Control Maintenance as the attacker]] · **Both sides**: [[Transitions/Kneebar Control Maintenance|Kneebar Control Maintenance]]
 
 </section>
 

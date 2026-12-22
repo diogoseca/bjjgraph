@@ -162,6 +162,8 @@ Successful defense relies on understanding that the attacker needs three things 
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Outside Ashi Entry/Attacker|Outside Ashi Entry as the attacker]] · **Both sides**: [[Transitions/Outside Ashi Entry|Outside Ashi Entry]]
+
 </section>
 
 

@@ -191,7 +191,8 @@ description: "How to execute Arm Triangle from Top in BJJ. Attacking perspective
       "thumbnailUrl": "https://i.ytimg.com/vi/eid4RdAQ4gI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eid4RdAQ4gI",
       "url": "https://www.youtube.com/watch?v=eid4RdAQ4gI",
-      "duration": "PT36S"
+      "duration": "PT36S",
+      "uploadDate": "2017-01-16T07:09:40-08:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ Strategically, this technique thrives on a predictable defensive reaction: when 
 The arm triangle from top integrates seamlessly with side control attacks. If the opponent defends the americana by bringing their elbow tight, they expose the arm triangle. If they frame against your neck to create escape space, they feed the configuration. This creates a submission chain where defending one attack opens the next, embodying the dilemma-based approach that characterizes high-level top control.
 
 **From Position**: [[Positions/Side Control]] (Top)
+
+**Other side**: [[Transitions/Arm Triangle from Top/Defender|Arm Triangle from Top as the defender]] · **Both sides**: [[Transitions/Arm Triangle from Top|Arm Triangle from Top]]
 
 </section>
 

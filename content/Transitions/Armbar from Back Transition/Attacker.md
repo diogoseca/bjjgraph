@@ -191,7 +191,8 @@ description: "How to execute the Armbar from Back Transition in BJJ. Complete at
       "thumbnailUrl": "https://i.ytimg.com/vi/zoVjp50nOFA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zoVjp50nOFA",
       "url": "https://www.youtube.com/watch?v=zoVjp50nOFA",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2021-06-21T18:34:43-07:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ Strategically, this transition serves as a critical component of the back attack
 The key to success lies in recognizing the correct timing window: when the opponent commits both hands to neck defense, their arm structure becomes vulnerable. You must transition decisively, maintaining control throughout the movement from back to armbar position. Hesitation allows the opponent to retract their arms, recover posture, or exploit the positional instability inherent in standing transitions. Advanced practitioners chain this attack with choke attempts, creating a dilemma where defending one threat opens vulnerability to the other.
 
 **From Position**: [[Positions/Back Control/Standing Back Control]] (Top)
+
+**Other side**: [[Transitions/Armbar from Back Transition/Defender|Armbar from Back Transition as the defender]] · **Both sides**: [[Transitions/Armbar from Back Transition|Armbar from Back Transition]]
 
 </section>
 

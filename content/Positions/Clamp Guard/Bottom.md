@@ -170,7 +170,8 @@ description: "Master Clamp Guard in BJJ. Complete guide to trapping opponent's a
       "thumbnailUrl": "https://i.ytimg.com/vi/A6OG_3e1srY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/A6OG_3e1srY",
       "url": "https://www.youtube.com/watch?v=A6OG_3e1srY",
-      "duration": "PT136S"
+      "duration": "PT136S",
+      "uploadDate": "2023-02-12T10:00:04-08:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ Clamp Guard is an open guard variation where the guard player traps one of the o
 The position is particularly effective in no-gi grappling and MMA because it does not rely on gi grips for control. The leg clamp provides structural control through bone-on-bone mechanics rather than friction. The trapped arm creates an asymmetric situation where the opponent has only one free arm to base, post, and defend, while the guard player has both hands free plus the leg clamp for control. This asymmetry is the foundation of the position's offensive power.
 
 Clamp Guard operates on the principle of limb isolation. By removing one arm from the opponent's defensive framework, every subsequent attack becomes higher percentage. The position rewards creative guard players who can maintain the clamp under dynamic movement while cycling through submission and sweep threats. From the top player's perspective, the position demands immediate arm extraction because it only deteriorates with time — every second the arm remains trapped allows the guard player to deepen control and set up increasingly dangerous attacks.
+
+**Other side**: [[Positions/Clamp Guard/Top|Clamp Guard from the top]] · **Both sides**: [[Positions/Clamp Guard|Clamp Guard]]
 
 </section>
 

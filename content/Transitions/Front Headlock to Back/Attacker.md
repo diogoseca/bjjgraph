@@ -185,7 +185,8 @@ description: "How to execute Front Headlock to Back Take in BJJ. Attacking persp
       "thumbnailUrl": "https://i.ytimg.com/vi/m1zVrv0CQ_E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/m1zVrv0CQ_E",
       "url": "https://www.youtube.com/watch?v=m1zVrv0CQ_E",
-      "duration": "PT28S"
+      "duration": "PT28S",
+      "uploadDate": "2021-08-31T22:36:33-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Front Headlock to Back Take in BJJ. Attacking persp
       "thumbnailUrl": "https://i.ytimg.com/vi/87l6l0dmPWM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/87l6l0dmPWM",
       "url": "https://www.youtube.com/watch?v=87l6l0dmPWM",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2019-08-06T23:00:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "How to execute Front Headlock to Back Take in BJJ. Attacking persp
       "thumbnailUrl": "https://i.ytimg.com/vi/9QCJFDsDQmk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9QCJFDsDQmk",
       "url": "https://www.youtube.com/watch?v=9QCJFDsDQmk",
-      "duration": "PT66S"
+      "duration": "PT66S",
+      "uploadDate": "2022-02-20T19:14:02-08:00"
     }
   ]
 }
@@ -224,6 +227,8 @@ The effectiveness of this transition lies in its ability to capitalize on the op
 This technique serves as a cornerstone of modern no-gi grappling and has proven equally effective in gi competition. Its prevalence in high-level competition stems from its reliability and the difficulty opponents face in defending it once proper front headlock control is established. The transition connects seamlessly with submission attacks including the rear naked choke, making it both a positional advancement and a direct path to fight-ending submissions.
 
 **From Position**: [[Positions/Front Headlock]] (Top)
+
+**Other side**: [[Transitions/Front Headlock to Back/Defender|Front Headlock to Back as the defender]] · **Both sides**: [[Transitions/Front Headlock to Back|Front Headlock to Back]]
 
 </section>
 

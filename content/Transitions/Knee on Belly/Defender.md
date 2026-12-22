@@ -173,7 +173,8 @@ description: "How to defend against Knee on Belly in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/Wn01Ynw7O28/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Wn01Ynw7O28",
       "url": "https://www.youtube.com/watch?v=Wn01Ynw7O28",
-      "duration": "PT40S"
+      "duration": "PT40S",
+      "uploadDate": "2023-01-17T02:00:14-08:00"
     }
   ]
 }
@@ -190,6 +191,8 @@ Defending Knee on Belly requires immediate, disciplined action against one of th
 The defender's primary objective is to remove the knee from the torso through controlled lateral hip movement while maintaining defensive frames that prevent submissions. Every defensive action carries risk: pushing the knee exposes armbars, turning away exposes the back, bridging creates mount opportunities. The skilled defender must choose which risk to accept while minimizing exposure through tight elbows, protected neck, and systematic escape sequences that chain together when initial attempts are blocked. Speed of response is critical because every second under the pressure compounds the physical and psychological disadvantage.
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
+
+**Other side**: [[Transitions/Knee on Belly/Attacker|Knee on Belly as the attacker]] · **Both sides**: [[Transitions/Knee on Belly|Knee on Belly]]
 
 </section>
 

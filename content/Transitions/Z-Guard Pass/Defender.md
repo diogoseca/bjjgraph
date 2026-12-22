@@ -165,7 +165,8 @@ description: "Complete guide to defending the Z-Guard Pass from bottom position.
       "thumbnailUrl": "https://i.ytimg.com/vi/OtyqyWjMUwk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OtyqyWjMUwk",
       "url": "https://www.youtube.com/watch?v=OtyqyWjMUwk",
-      "duration": "PT173S"
+      "duration": "PT173S",
+      "uploadDate": "2019-02-05T20:03:57-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Complete guide to defending the Z-Guard Pass from bottom position.
 The Z-Guard Pass defender is the bottom player who must maintain the elevated knee shield structure against systematic pressure while simultaneously threatening sweeps and transitions that punish the top player's passing attempts. Effective defense from this position is not passive resistance but rather an active system of frame maintenance, grip fighting, and counter-attacking that forces the passer into a dilemma: commit to the pass and risk being swept, or maintain conservative base and fail to advance. The defender's primary weapons are the underhook for sweep control, the knee shield for distance management, and hip mobility for angle creation that disrupts the passer's alignment. Understanding when to maintain the shield versus when to abandon it for transitions to deep half, butterfly, or back takes is the hallmark of an elite Z-Guard player.
 
 **Opponent's Starting Position**: [[Positions/Z-Guard]] (Top)
+
+**Other side**: [[Transitions/Z-Guard Pass/Attacker|Z-Guard Pass as the attacker]] · **Both sides**: [[Transitions/Z-Guard Pass|Z-Guard Pass]]
 
 </section>
 

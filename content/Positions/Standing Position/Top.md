@@ -170,7 +170,8 @@ description: "Master standing position in BJJ. Complete guide covering grips, ta
       "thumbnailUrl": "https://i.ytimg.com/vi/67RpDNWRPDU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/67RpDNWRPDU",
       "url": "https://www.youtube.com/watch?v=67RpDNWRPDU",
-      "duration": "PT356S"
+      "duration": "PT356S",
+      "uploadDate": "2019-08-04T20:28:54-07:00"
     }
   ]
 }
@@ -183,6 +184,8 @@ description: "Master standing position in BJJ. Complete guide covering grips, ta
 <section id="overview" class="content-section">
 
 The Standing Position represents the fundamental neutral starting state in BJJ and grappling competitions. This position is characterized by both practitioners standing upright and engaging through various grips, postures, and movements while seeking advantageous entries to ground exchanges. In competition, this is typically the position where matches begin and can also result from stand-ups or resets. The Standing Position encompasses a wide range of specific scenarios depending on grip configurations, stance, and relative positioning, but generally involves both practitioners seeking to establish dominant grips, create off-balancing opportunities, and set up either takedowns or tactical guard pulls. This position serves as the gateway to all subsequent BJJ exchanges and requires a unique blend of skills that differ from ground-based grappling. Mastery of the standing position involves understanding distance management, timing, grip sequences, footwork patterns, and the ability to transition seamlessly between offensive takedown attempts and defensive sprawls or guard pulls. The strategic depth of this position is often underestimated, yet it determines how the majority of competitive matches begin and can significantly impact the overall flow and outcome of a match.
+
+**Other side**: [[Positions/Standing Position/Bottom|Standing Position from the bottom]] · **Both sides**: [[Positions/Standing Position|Standing Position]]
 
 </section>
 
@@ -275,7 +278,7 @@ The Standing Position represents the fundamental neutral starting state in BJJ a
 **If opponent is shooting for legs or lowering level aggressively:**
 - Execute **[[Transitions/Sprawl/Attacker|Sprawl]]** → [[Positions/Front Headlock]] (Probability: 65%)
 - Execute **[[Transitions/Guard Pull/Attacker|Guard Pull]]** → [[Positions/Closed Guard]] (Probability: 55%)
-- Execute **[[Submissions/Guillotine Choke/Attacker|Guillotine Choke]]** → [[Positions/Guillotine Control]] (Probability: 40%)
+- Execute **[[Submissions/Guillotine Choke|Guillotine Choke]]** → [[Positions/Guillotine Control]] (Probability: 40%)
 
 
 **If opponent secures dominant sleeve and collar grips with strong judo posture:**

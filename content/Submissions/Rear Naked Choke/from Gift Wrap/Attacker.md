@@ -185,7 +185,8 @@ description: "How to finish the Rear Naked Choke from Gift Wrap. Step-by-step gu
       "thumbnailUrl": "https://i.ytimg.com/vi/f24j2L4nYSU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/f24j2L4nYSU?start=54",
       "url": "https://www.youtube.com/watch?v=f24j2L4nYSU",
-      "duration": "PT107S"
+      "duration": "PT107S",
+      "uploadDate": "2022-05-10T14:57:10-07:00"
     }
   ]
 }
@@ -201,6 +202,8 @@ Attacking the Rear Naked Choke from Gift Wrap requires understanding a critical 
 
 **From Position**: [[Positions/Gift Wrap]] (Top)
 
+
+**Other side**: [[Submissions/Rear Naked Choke/from Gift Wrap/Defender|Rear Naked Choke from Gift Wrap as the defender]] · **Both sides**: [[Submissions/Rear Naked Choke/from Gift Wrap|Rear Naked Choke from Gift Wrap]]
 
 </section>
 

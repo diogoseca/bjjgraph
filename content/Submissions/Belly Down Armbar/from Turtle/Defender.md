@@ -159,7 +159,8 @@ description: "Defend the belly down armbar from turtle position. Learn recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/D7pdb0B6V-8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/D7pdb0B6V-8?start=321",
       "url": "https://www.youtube.com/watch?v=D7pdb0B6V-8",
-      "duration": "PT1718S"
+      "duration": "PT1718S",
+      "uploadDate": "2025-09-29T05:15:33-07:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "Defend the belly down armbar from turtle position. Learn recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/AApmPQUUmYI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AApmPQUUmYI",
       "url": "https://www.youtube.com/watch?v=AApmPQUUmYI",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2025-06-04T13:43:50-07:00"
     }
   ]
 }
@@ -185,6 +187,8 @@ Defending the belly down armbar from turtle requires maintaining the fundamental
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
+
+**Other side**: [[Submissions/Belly Down Armbar/from Turtle/Attacker|Belly Down Armbar from Turtle as the attacker]] · **Both sides**: [[Submissions/Belly Down Armbar/from Turtle|Belly Down Armbar from Turtle]]
 
 </section>
 

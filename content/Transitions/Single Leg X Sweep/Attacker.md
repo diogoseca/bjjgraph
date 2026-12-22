@@ -191,7 +191,8 @@ description: "How to execute Single Leg X Sweep in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/ME_mRqxWbbk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ME_mRqxWbbk",
       "url": "https://www.youtube.com/watch?v=ME_mRqxWbbk",
-      "duration": "PT350S"
+      "duration": "PT350S",
+      "uploadDate": "2025-09-14T16:48:06-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Single Leg X Sweep in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/ElAdD4QuxXk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ElAdD4QuxXk",
       "url": "https://www.youtube.com/watch?v=ElAdD4QuxXk",
-      "duration": "PT160S"
+      "duration": "PT160S",
+      "uploadDate": "2020-04-17T01:00:11-07:00"
     }
   ]
 }
@@ -220,6 +222,8 @@ Unlike traditional sweeps that rely primarily on hip movement or timing, the Sin
 The Single Leg X Sweep is a cornerstone technique in modern leg entanglement systems and connects seamlessly to various offensive sequences including back takes, other leg attacks, and transitional positions. Its high success rate across skill levels makes it an essential technique for any guard player, particularly those who favor open guard systems and leg-based guards. The sweep's effectiveness comes from its ability to work against standing or kneeling opponents and its natural progression into dominant positions or submission opportunities.
 
 **From Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Bottom)
+
+**Other side**: [[Transitions/Single Leg X Sweep/Defender|Single Leg X Sweep as the defender]] · **Both sides**: [[Transitions/Single Leg X Sweep|Single Leg X Sweep]]
 
 </section>
 

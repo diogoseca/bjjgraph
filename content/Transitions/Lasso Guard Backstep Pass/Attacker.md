@@ -191,7 +191,8 @@ description: "Learn to execute the Lasso Guard Backstep Pass. Complete guide cov
       "thumbnailUrl": "https://i.ytimg.com/vi/5cHvD1SdzOY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5cHvD1SdzOY",
       "url": "https://www.youtube.com/watch?v=5cHvD1SdzOY",
-      "duration": "PT165S"
+      "duration": "PT165S",
+      "uploadDate": "2023-11-28T23:58:53-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the Lasso Guard Backstep Pass. Complete guide cov
       "thumbnailUrl": "https://i.ytimg.com/vi/3gfur_PACjM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3gfur_PACjM",
       "url": "https://www.youtube.com/watch?v=3gfur_PACjM",
-      "duration": "PT178S"
+      "duration": "PT178S",
+      "uploadDate": "2022-10-03T08:34:05-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Learn to execute the Lasso Guard Backstep Pass. Complete guide cov
 Executing the Lasso Guard Backstep Pass requires understanding rotational mechanics and precise timing. As the passer, your objective is to exploit the lasso's directional limitation by stepping your free leg behind you and rotating away from the lasso entanglement. This removes the perpendicular angle that gives the lasso its control power. The primary challenge is managing the transition period where your weight shifts during the backstep—this is when you are most vulnerable to sweeps and back takes. Success depends on coordinating grip management with the rotational movement, ensuring that your trapped arm slides free as your body turns rather than getting locked tighter into the lasso. Initiating the backstep without adequate grip preparation is the most common cause of failure.
 
 **From Position**: [[Positions/Lasso Guard]] (Top)
+
+**Other side**: [[Transitions/Lasso Guard Backstep Pass/Defender|Lasso Guard Backstep Pass as the defender]] · **Both sides**: [[Transitions/Lasso Guard Backstep Pass|Lasso Guard Backstep Pass]]
 
 </section>
 

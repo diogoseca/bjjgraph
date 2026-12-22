@@ -165,7 +165,8 @@ description: "How to defend against Single Leg Entry in BJJ. Recognition cues, d
       "thumbnailUrl": "https://i.ytimg.com/vi/OYZfgkzjFEg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OYZfgkzjFEg",
       "url": "https://www.youtube.com/watch?v=OYZfgkzjFEg",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2023-03-06T11:17:18-08:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The critical insight for effective single leg defense is that timing determines 
 From a strategic perspective, consistent single leg defense relies on making the attacker pay a cost for every attempt. Whether through front headlock transitions, guillotine threats, or whizzer-to-back-take counters, the defender must create consequences that discourage repeated shooting. Passive defense that merely stuffs the takedown without counter-attacking allows the attacker to reset and try again indefinitely, slowly degrading your defensive reactions through fatigue.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Single Leg Entry/Attacker|Single Leg Entry as the attacker]] · **Both sides**: [[Transitions/Single Leg Entry|Single Leg Entry]]
 
 </section>
 

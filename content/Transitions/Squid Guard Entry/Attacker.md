@@ -185,7 +185,8 @@ description: "How to execute Squid Guard Entry in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/mIUc5788gsw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mIUc5788gsw",
       "url": "https://www.youtube.com/watch?v=mIUc5788gsw",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2022-01-02T17:54:23-08:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ The strategic value of squid guard lies in its ability to shut down pressure pas
 From a systems perspective, squid guard serves as both an offensive platform and a defensive refuge. When worm guard configurations are being cleared, transitioning to squid guard maintains lapel control while changing the control point. The arm wrap also opens unique submission pathways including omoplata entries and triangle setups that exploit the opponent's compromised posture. Mastery of squid guard entry dramatically expands your lapel guard game by adding a complementary configuration that addresses worm guard's weaknesses.
 
 **From Position**: [[Positions/Lapel Guard]] (Bottom)
+
+**Other side**: [[Transitions/Squid Guard Entry/Defender|Squid Guard Entry as the defender]] · **Both sides**: [[Transitions/Squid Guard Entry|Squid Guard Entry]]
 
 </section>
 

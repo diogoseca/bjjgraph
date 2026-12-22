@@ -191,7 +191,8 @@ description: "How to execute Peruvian Necktie Setup in BJJ. Attacking perspectiv
       "thumbnailUrl": "https://i.ytimg.com/vi/4ob2ZrEH3Yc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4ob2ZrEH3Yc",
       "url": "https://www.youtube.com/watch?v=4ob2ZrEH3Yc",
-      "duration": "PT113S"
+      "duration": "PT113S",
+      "uploadDate": "2020-01-22T01:50:59-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute Peruvian Necktie Setup in BJJ. Attacking perspectiv
 The Peruvian Necktie Setup is an advanced submission transition that exploits opponent's defensive turtle position or failed takedown attempts. This technique combines elements of front headlock control with creative body positioning to establish a powerful choking mechanism. The setup requires precise timing and exceptional understanding of weight distribution, as the practitioner must maintain control while transitioning their body underneath the opponent. Unlike traditional front headlock attacks, the Peruvian Necktie utilizes the opponent's own shoulder as a fulcrum point, creating a unique choking mechanism that attacks both the carotid arteries and applies pressure to the neck. The technique gained prominence in modern no-gi competition and represents the evolution of front headlock finishing sequences. Success with this setup demands strong grip control, flexibility to maneuver underneath the opponent, and the ability to recognize the precise moment when defensive posture creates the necessary opening for entry.
 
 **From Position**: [[Positions/Front Headlock]] (Top)
+
+**Other side**: [[Transitions/Peruvian Necktie Setup/Defender|Peruvian Necktie Setup as the defender]] · **Both sides**: [[Transitions/Peruvian Necktie Setup|Peruvian Necktie Setup]]
 
 </section>
 

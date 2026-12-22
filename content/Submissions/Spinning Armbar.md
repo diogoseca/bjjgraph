@@ -51,7 +51,8 @@ description: "Master the Spinning Armbar in BJJ. Dynamic rotational submission t
       "thumbnailUrl": "https://i.ytimg.com/vi/D2tutut1zio/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/D2tutut1zio",
       "url": "https://www.youtube.com/watch?v=D2tutut1zio",
-      "duration": "PT103S"
+      "duration": "PT103S",
+      "uploadDate": "2016-07-05T13:07:05-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Spinning Armbar in BJJ. Dynamic rotational submission t
       "thumbnailUrl": "https://i.ytimg.com/vi/F4Ns40AnI3Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/F4Ns40AnI3Q",
       "url": "https://www.youtube.com/watch?v=F4Ns40AnI3Q",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2020-03-05T07:26:38-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Spinning Armbar in BJJ. Dynamic rotational submission t
       "thumbnailUrl": "https://i.ytimg.com/vi/FBDG7u5lOjk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FBDG7u5lOjk",
       "url": "https://www.youtube.com/watch?v=FBDG7u5lOjk",
-      "duration": "PT138S"
+      "duration": "PT138S",
+      "uploadDate": "2022-12-06T21:35:12-08:00"
     }
   ]
 }

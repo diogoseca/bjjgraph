@@ -165,7 +165,8 @@ description: "Defend the Takedown from Standing Guard in BJJ. Sprawl mechanics, 
       "thumbnailUrl": "https://i.ytimg.com/vi/8AaRLOSM61U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8AaRLOSM61U",
       "url": "https://www.youtube.com/watch?v=8AaRLOSM61U",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2013-04-26T11:12:47-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend the Takedown from Standing Guard in BJJ. Sprawl mechanics, 
       "thumbnailUrl": "https://i.ytimg.com/vi/Io79xaXZx_c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Io79xaXZx_c",
       "url": "https://www.youtube.com/watch?v=Io79xaXZx_c",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2020-03-04T10:01:37-08:00"
     }
   ]
 }
@@ -190,6 +192,8 @@ description: "Defend the Takedown from Standing Guard in BJJ. Sprawl mechanics, 
 Defending the Takedown from Standing Guard requires anticipating the opponent's level change, recognizing pre-shot indicators in their grip transitions and posture shifts, and executing appropriate defensive responses before the takedown reaches completion. The defender must balance multiple threats simultaneously—the takedown itself, potential grip transitions during defensive exchanges, and the risk of ending in a worse position through poor sprawl mechanics or panicked guard pulls. Effective defense begins with proactive grip fighting that eliminates takedown entries by controlling distance and the opponent's ability to change levels, continues with reactive sprawling or counter-techniques when the entry initiates, and concludes with position recovery or counter-offense that punishes failed takedown attempts and creates opportunities to dictate the engagement on your terms.
 
 **Opponent's Starting Position**: [[Positions/Standing Guard]] (Top)
+
+**Other side**: [[Transitions/Takedown from Standing Guard/Attacker|Takedown from Standing Guard as the attacker]] · **Both sides**: [[Transitions/Takedown from Standing Guard|Takedown from Standing Guard]]
 
 </section>
 

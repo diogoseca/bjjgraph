@@ -146,6 +146,8 @@ As the defender—the top player in the Vaporizer—your goal is to prevent the 
 
 **Opponent's Starting Position**: [[Positions/Vaporizer]] (Bottom)
 
+**Other side**: [[Transitions/Roll from Vaporizer/Attacker|Roll from Vaporizer as the attacker]] · **Both sides**: [[Transitions/Roll from Vaporizer|Roll from Vaporizer]]
+
 </section>
 
 

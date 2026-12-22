@@ -165,7 +165,8 @@ description: "How to defend against Gift Wrap Control in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/s7yFeloJ-ew/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/s7yFeloJ-ew",
       "url": "https://www.youtube.com/watch?v=s7yFeloJ-ew",
-      "duration": "PT74S"
+      "duration": "PT74S",
+      "uploadDate": "2017-10-20T14:50:55-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Gift Wrap Control in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/M6VnWnR9nx8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/M6VnWnR9nx8",
       "url": "https://www.youtube.com/watch?v=M6VnWnR9nx8",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2025-08-14T06:39:13-07:00"
     }
   ]
 }
@@ -194,6 +196,8 @@ The biomechanical challenge of Gift Wrap defense centers on the fact that the at
 From a systematic perspective, Gift Wrap defense integrates into the broader Kuzure Kesa Gatame escape framework. The defender must balance between preventing the wrap (which requires arm management) and working standard bottom escapes (which require hip movement and framing). Over-focusing on either creates openings for the other. Advanced defenders learn to use their wrap prevention efforts as setup for hip escapes—when the attacker reaches for the far wrist, their weight shifts slightly, creating a momentary window for bridging or shrimping that can restore guard position.
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
+
+**Other side**: [[Transitions/Gift Wrap Control/Attacker|Gift Wrap Control as the attacker]] · **Both sides**: [[Transitions/Gift Wrap Control|Gift Wrap Control]]
 
 </section>
 

@@ -185,7 +185,8 @@ description: "Rolling Escape from Anaconda (attacker): An arm passing beneath th
       "thumbnailUrl": "https://i.ytimg.com/vi/czQckiDogRc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/czQckiDogRc",
       "url": "https://www.youtube.com/watch?v=czQckiDogRc",
-      "duration": "PT92S"
+      "duration": "PT92S",
+      "uploadDate": "2017-04-27T13:13:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Rolling Escape from Anaconda (attacker): An arm passing beneath th
       "thumbnailUrl": "https://i.ytimg.com/vi/SXm9wA1HcvM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SXm9wA1HcvM",
       "url": "https://www.youtube.com/watch?v=SXm9wA1HcvM",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2017-02-15T06:12:01-08:00"
     }
   ]
 }
@@ -218,6 +220,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 Recognize the vascular choke before choosing any movement. The first task is opening space at the neck and trapped shoulder; once those controls are free, framed hip movement can recover a safer base or guard without treating a blind roll as the escape.
 
 **From Position**: [[Positions/Anaconda Control]] (Bottom)
+
+**Other side**: [[Transitions/Rolling Escape from Anaconda/Defender|Rolling Escape from Anaconda as the defender]] · **Both sides**: [[Transitions/Rolling Escape from Anaconda|Rolling Escape from Anaconda]]
 
 </section>
 

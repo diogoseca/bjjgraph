@@ -165,7 +165,8 @@ description: "Complete defensive guide for surviving the leg drag pass from head
       "thumbnailUrl": "https://i.ytimg.com/vi/fO9mvIlh4Yw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fO9mvIlh4Yw",
       "url": "https://www.youtube.com/watch?v=fO9mvIlh4Yw",
-      "duration": "PT200S"
+      "duration": "PT200S",
+      "uploadDate": "2019-08-20T20:06:48-07:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ Defending the leg drag from headquarters requires early recognition and immediat
 The biomechanics of defense center on maintaining knee retraction strength, hip mobility, and frame integrity at the shoulder line. When you feel the passer transitioning their grip from your knee to your ankle, this is the critical recognition window. Early defensive action during the grip transition is exponentially more effective than attempting to recover after the drag has landed. Your defensive responses must address both the leg control and the inevitable upper body control that follows, as defeating only one element still allows the passer to complete the technique.
 
 **Opponent's Starting Position**: [[Positions/Headquarters Position]] (Top)
+
+**Other side**: [[Transitions/Leg Drag from Headquarters/Attacker|Leg Drag from Headquarters as the attacker]] · **Both sides**: [[Transitions/Leg Drag from Headquarters|Leg Drag from Headquarters]]
 
 </section>
 

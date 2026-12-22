@@ -681,6 +681,8 @@ artifact it intends to publish.
 - [regenerate_agent_discovery.py](../scripts/regenerate_agent_discovery.py) runs after the build
   and affiliate stamping. It exports discovery files and Markdown from sitemap-listed,
   indexable built articles, not private account data or the raw source corpus.
+- [split_sitemap.py](../scripts/split_sitemap.py) runs right after that export and publishes the
+  finished `sitemap.xml` a second time, as `sitemap-index.xml` and one file per family.
 
 No fixed page counts, bundle sizes or build timings are promised here. The emitted artifacts,
 budget files and actual command output provide the current measurements.

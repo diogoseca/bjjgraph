@@ -152,6 +152,8 @@ As the defender resisting Posture Recovery from Meathook, you are the bottom pla
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Meathook]] (Top)
 
+**Other side**: [[Transitions/Posture Recovery from Meathook/Attacker|Posture Recovery from Meathook as the attacker]] · **Both sides**: [[Transitions/Posture Recovery from Meathook|Posture Recovery from Meathook]]
+
 </section>
 
 

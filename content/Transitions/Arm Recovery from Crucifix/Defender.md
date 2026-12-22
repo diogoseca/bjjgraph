@@ -160,6 +160,8 @@ As the crucifix top player, your role when the opponent attempts arm recovery is
 
 **Opponent's Starting Position**: [[Positions/Crucifix]] (Bottom)
 
+**Other side**: [[Transitions/Arm Recovery from Crucifix/Attacker|Arm Recovery from Crucifix as the attacker]] · **Both sides**: [[Transitions/Arm Recovery from Crucifix|Arm Recovery from Crucifix]]
+
 </section>
 
 

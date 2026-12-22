@@ -51,7 +51,8 @@ description: "Learn the RDLR Backstep Counter for BJJ guard passing. Detailed gu
       "thumbnailUrl": "https://i.ytimg.com/vi/a3ModDEKY6s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/a3ModDEKY6s",
       "url": "https://www.youtube.com/watch?v=a3ModDEKY6s",
-      "duration": "PT145S"
+      "duration": "PT145S",
+      "uploadDate": "2017-06-21T10:54:01-07:00"
     }
   ]
 }

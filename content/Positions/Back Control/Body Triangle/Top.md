@@ -170,7 +170,8 @@ description: "Master body triangle from bottom perspective. Powerful leg control
       "thumbnailUrl": "https://i.ytimg.com/vi/TFKAmteeVIA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TFKAmteeVIA",
       "url": "https://www.youtube.com/watch?v=TFKAmteeVIA",
-      "duration": "PT186S"
+      "duration": "PT186S",
+      "uploadDate": "2023-09-22T09:00:33-07:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ From the top perspective in Body Triangle Position, you are the attacker who has
 The mechanical advantage of the body triangle is substantial - by crossing one leg over the other and tucking the foot behind your own knee, you create a locked structure that restricts your opponent's breathing and prevents hip rotation. Unlike standard back control with hooks, which requires constant adjustment and can be cleared through systematic hip movement, the body triangle represents a static mechanical lock that grows tighter as the opponent attempts to escape. The breathing restriction is not merely uncomfortable but creates genuine physiological stress that compounds over time, forcing your opponent to work urgently and often make defensive mistakes.
 
 From this top position, you maintain constant chest-to-back pressure while your hips are positioned beside your opponent on the mat, creating a stable base that prevents them from rolling you over. Your upper body focuses on collar grips, seatbelt control, or other configurations that threaten the neck and arms, while your legs maintain unwavering lower body control. The position is particularly effective in both gi and no-gi contexts, with the breathing restriction creating the same psychological and physical pressure regardless of the ruleset. Elite practitioners view the body triangle as both a holding pattern for point accumulation and a launching platform for high-percentage submissions.
+
+**Other side**: [[Positions/Back Control/Body Triangle/Bottom|Body Triangle from the bottom]] · **Both sides**: [[Positions/Back Control/Body Triangle|Body Triangle]]
 
 </section>
 
@@ -262,8 +265,8 @@ From this top position, you maintain constant chest-to-back pressure while your 
 <p class="section-subtitle">What should you do from Body Triangle (Top)?</p>
 
 **If opponent is defensive with hands protecting neck and not attempting to clear triangle:**
-- Execute **[[Increase squeeze pressure gradually/Attacker|Increase squeeze pressure gradually]]** → [[Positions/Back Control/Body Triangle]] (Probability: 70%)
-- Execute **[[Work for collar grips systematically/Attacker|Work for collar grips systematically]]** → [[game-over]] (Probability: 60%)
+- Execute **Increase squeeze pressure gradually** → [[Positions/Back Control/Body Triangle]] (Probability: 70%)
+- Execute **Work for collar grips systematically** → [[game-over]] (Probability: 60%)
 
 
 **If opponent reaches back to attack triangle lock or grab your legs:**
@@ -272,12 +275,12 @@ From this top position, you maintain constant chest-to-back pressure while your 
 
 
 **If opponent attempts to turn into you to escape:**
-- Execute **[[Submissions/Bow and Arrow Choke/Attacker|Bow and Arrow Choke]]** → [[game-over]] (Probability: 70%)
+- Execute **[[Submissions/Bow and Arrow Choke|Bow and Arrow Choke]]** → [[game-over]] (Probability: 70%)
 
 
 **If opponent turtles or rolls forward trying to clear position:**
-- Execute **[[Maintain triangle and take mount/Attacker|Maintain triangle and take mount]]** → [[Positions/Mount]] (Probability: 55%)
-- Execute **[[Release and reset back control/Attacker|Release and reset back control]]** → [[Positions/Back Control]] (Probability: 60%)
+- Execute **Maintain triangle and take mount** → [[Positions/Mount]] (Probability: 55%)
+- Execute **Release and reset back control** → [[Positions/Back Control]] (Probability: 60%)
 
 
 

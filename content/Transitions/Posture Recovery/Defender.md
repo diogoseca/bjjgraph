@@ -157,7 +157,8 @@ description: "How to prevent Posture Recovery in BJJ. Recognition cues, grip ret
       "thumbnailUrl": "https://i.ytimg.com/vi/dTWJ181R4uo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dTWJ181R4uo",
       "url": "https://www.youtube.com/watch?v=dTWJ181R4uo",
-      "duration": "PT81S"
+      "duration": "PT81S",
+      "uploadDate": "2023-02-08T20:24:47-08:00"
     }
   ]
 }
@@ -174,6 +175,8 @@ As the defender against Posture Recovery, you are the bottom guard player workin
 Your primary tools are grip retention, leg pressure, and attack timing. Deep collar grips combined with active heel pressure pulling the opponent's lower back create the strongest posture-breaking force. When the opponent begins their recovery attempt, this is actually a moment of vulnerability where their attention shifts to posture mechanics, creating windows for submission entries. The key is recognizing recovery attempts early through tactile cues and responding with either grip reinforcement to prevent recovery or offensive transitions that exploit the recovery movement. Skilled guard players view posture recovery attempts not as threats to defend against but as opportunities to attack.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Top)
+
+**Other side**: [[Transitions/Posture Recovery/Attacker|Posture Recovery as the attacker]] · **Both sides**: [[Transitions/Posture Recovery|Posture Recovery]]
 
 </section>
 

@@ -185,7 +185,8 @@ description: "Learn to finish the rear naked choke from standing back control. S
       "thumbnailUrl": "https://i.ytimg.com/vi/Sb-atqD_TqQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Sb-atqD_TqQ",
       "url": "https://www.youtube.com/watch?v=Sb-atqD_TqQ",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2018-06-09T08:27:40-07:00"
     }
   ]
 }
@@ -201,6 +202,8 @@ Attacking the rear naked choke from standing back control requires coordinating 
 
 **From Position**: [[Positions/Back Control/Standing Back Control]] (Top)
 
+
+**Other side**: [[Submissions/Rear Naked Choke/from Standing Back Control/Defender|Rear Naked Choke from Standing Back Control as the defender]] · **Both sides**: [[Submissions/Rear Naked Choke/from Standing Back Control|Rear Naked Choke from Standing Back Control]]
 
 </section>
 

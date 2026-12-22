@@ -157,7 +157,8 @@ description: "Defend against the Leg Extraction Escape from your leg entanglemen
       "thumbnailUrl": "https://i.ytimg.com/vi/p0dFynBvQZw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/p0dFynBvQZw?start=25",
       "url": "https://www.youtube.com/watch?v=p0dFynBvQZw",
-      "duration": "PT144S"
+      "duration": "PT144S",
+      "uploadDate": "2020-12-30T07:48:38-08:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Defend against the Leg Extraction Escape from your leg entanglemen
 As the defender (the person maintaining the leg entanglement while the opponent attempts to extract), your objective is to preserve your control structure by preventing the systematic clearing of connection points that makes extraction possible. You must maintain the integrity of your inside hook, foot grip, and hip pressure while simultaneously looking for opportunities to advance to a deeper entanglement or finish a submission when the opponent's escape attempt creates momentary heel exposure. The defender's mindset combines patient retention of existing control with opportunistic advancement, recognizing that each failed extraction attempt depletes the opponent's energy and erodes their defensive composure. Understanding the escaping practitioner's clearing sequence allows you to anticipate and counter each step before it compromises your position.
 
 **Opponent's Starting Position**: [[Positions/Leg Entanglement]] (Bottom)
+
+**Other side**: [[Transitions/Leg Extraction Escape from Entanglement/Attacker|Leg Extraction Escape from Entanglement as the attacker]] · **Both sides**: [[Transitions/Leg Extraction Escape from Entanglement|Leg Extraction Escape from Entanglement]]
 
 </section>
 

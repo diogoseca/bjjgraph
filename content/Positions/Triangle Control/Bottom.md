@@ -170,7 +170,8 @@ description: "Master Triangle Control Bottom in BJJ. Dominant submission control
       "thumbnailUrl": "https://i.ytimg.com/vi/UGp6VzbkReA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UGp6VzbkReA",
       "url": "https://www.youtube.com/watch?v=UGp6VzbkReA",
-      "duration": "PT735S"
+      "duration": "PT735S",
+      "uploadDate": "2022-01-29T06:38:18-08:00"
     }
   ]
 }
@@ -189,6 +190,8 @@ From a strategic perspective, triangle control is not merely a submission positi
 The biomechanics of triangle control favor the bottom practitioner significantly, as the leg muscles are substantially stronger than the neck and arm muscles the opponent must use to defend. Proper angle adjustment and hip positioning are critical—the practitioner must angle their body approximately 30-45 degrees relative to the opponent's centerline to maximize choking pressure while minimizing the opponent's ability to posture or stack. This position exemplifies the fundamental BJJ principle of using superior leverage and positioning to overcome strength disadvantages, making it equally effective for practitioners of all sizes when executed with proper technique.
 
 The submission chain available from triangle control represents one of the most complete offensive systems in guard work. When the opponent defends the choke by posturing, the armbar becomes immediately available. When they stack forward, the omoplata opens. When they extract the trapped arm, back takes present themselves. This three-directional attack system means that every defensive response creates a new vulnerability, placing the defender in a perpetual dilemma that only deepens as fatigue accumulates under sustained choking pressure.
+
+**Other side**: [[Positions/Triangle Control/Top|Triangle Control from the top]] · **Both sides**: [[Positions/Triangle Control|Triangle Control]]
 
 </section>
 
@@ -271,7 +274,7 @@ The submission chain available from triangle control represents one of the most 
 
 
 **If opponent attempts to posture up vertically or pull head back:**
-- Execute **[[Submissions/Triangle Choke/Attacker|Triangle Choke]]** → [[game-over]] (Probability: 75%)
+- Execute **[[Submissions/Triangle Choke|Triangle Choke]]** → [[game-over]] (Probability: 75%)
 - Execute **[[Transitions/Triangle to Armbar/Attacker|Triangle to Armbar]]** → [[Positions/Armbar Control]] (Probability: 70%)
 
 

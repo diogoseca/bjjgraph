@@ -170,7 +170,8 @@ description: "Learn defensive tactics for surviving and escaping flattened half 
       "thumbnailUrl": "https://i.ytimg.com/vi/BhNZGloJ56c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BhNZGloJ56c",
       "url": "https://www.youtube.com/watch?v=BhNZGloJ56c",
-      "duration": "PT102S"
+      "duration": "PT102S",
+      "uploadDate": "2023-01-02T12:41:55-08:00"
     }
   ]
 }
@@ -191,6 +192,8 @@ Frame recovery follows a specific technical sequence that begins with protecting
 The actual escape process relies on micro-adjustments rather than explosive movements. Large, sudden escape attempts telegraph your intentions and allow skilled top players to time their weight shifts to counter your efforts. Instead, the technical approach involves creating small amounts of space through incremental hip escapes, then immediately filling that space with your elbow, knee, or frame. Each small gain stacks with the previous one, gradually recovering the distance needed to re-establish your knee shield or other defensive frames. This process often takes dozens of small movements, requiring both technical precision and mental discipline to maintain the systematic approach under pressure.
 
 Understanding the position's risks is equally important. The primary danger is not being passed directly from Flattened Half Guard, but rather exposing your back during poorly-timed escape attempts. When you turn away from your opponent to create space, you momentarily expose your back. Skilled competitors anticipate this and time their transition to back control to coincide with your turning motion. The technical solution involves creating space away from your opponent rather than turning toward them - shrimping toward your trapped leg side rather than the free leg side. This directional awareness prevents back exposure while still creating the space needed for frame recovery.
+
+**Other side**: [[Positions/Half Guard/Flattened Half Guard/Top|Flattened Half Guard from the top]] · **Both sides**: [[Positions/Half Guard/Flattened Half Guard|Flattened Half Guard]]
 
 </section>
 

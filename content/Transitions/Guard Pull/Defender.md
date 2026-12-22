@@ -157,7 +157,8 @@ description: "How to defend against Guard Pull in BJJ. Recognition cues, defensi
       "thumbnailUrl": "https://i.ytimg.com/vi/3vrSYH0xbxg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3vrSYH0xbxg",
       "url": "https://www.youtube.com/watch?v=3vrSYH0xbxg",
-      "duration": "PT183S"
+      "duration": "PT183S",
+      "uploadDate": "2020-03-16T15:35:38-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "How to defend against Guard Pull in BJJ. Recognition cues, defensi
 Defending the guard pull requires reading your opponent's grip intentions, recognizing the moment they commit to sitting, and executing an immediate response that either denies guard establishment entirely or allows you to begin passing before they can consolidate position. The defender's primary advantage is that the guard puller must commit their body weight downward, creating a brief window where they cannot change direction or recover to standing. Capitalizing on this window through distance management, grip stripping, or immediate passing pressure is the core defensive strategy. Experienced defenders understand that the guard pull is most dangerous when the puller lands in their preferred guard with strong grips intact, so the defensive priority is disrupting either the grip connection or the landing position to force the puller into a reactive rather than offensive guard configuration.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Guard Pull/Attacker|Guard Pull as the attacker]] · **Both sides**: [[Transitions/Guard Pull|Guard Pull]]
 
 </section>
 

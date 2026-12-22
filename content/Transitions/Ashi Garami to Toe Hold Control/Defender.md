@@ -150,7 +150,8 @@ description: "How to defend the toe hold entry from Ashi Garami in BJJ. Recogniz
       "thumbnailUrl": "https://i.ytimg.com/vi/3a9k8-ZcYrk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3a9k8-ZcYrk",
       "url": "https://www.youtube.com/watch?v=3a9k8-ZcYrk",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2023-11-02T17:00:29-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ Your defense works on two fronts at once. First, deny the foot - keep your foot 
 Above all, manage risk. The toe hold injures fast, so you must distinguish between a position you can still escape and a finish that is already locked and rotating. If the figure-four is set and the rotation is on with no escape available, tap immediately - ankle ligaments do not give meaningful warning, and no training round or match is worth a long-term injury.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami]] (Bottom)
+
+**Other side**: [[Transitions/Ashi Garami to Toe Hold Control/Attacker|Ashi Garami to Toe Hold Control as the attacker]] · **Both sides**: [[Transitions/Ashi Garami to Toe Hold Control|Ashi Garami to Toe Hold Control]]
 
 </section>
 

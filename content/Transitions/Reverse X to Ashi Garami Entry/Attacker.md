@@ -185,7 +185,8 @@ description: "How to execute Reverse X to Ashi Garami Entry in BJJ. Attacking pe
       "thumbnailUrl": "https://i.ytimg.com/vi/Bf5cJNYCMcA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Bf5cJNYCMcA",
       "url": "https://www.youtube.com/watch?v=Bf5cJNYCMcA",
-      "duration": "PT104S"
+      "duration": "PT104S",
+      "uploadDate": "2020-03-22T14:51:32-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Reverse X to Ashi Garami Entry in BJJ. Attacking pe
       "thumbnailUrl": "https://i.ytimg.com/vi/RIo0PSEgxSg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RIo0PSEgxSg",
       "url": "https://www.youtube.com/watch?v=RIo0PSEgxSg",
-      "duration": "PT257S"
+      "duration": "PT257S",
+      "uploadDate": "2020-03-10T16:55:26-07:00"
     }
   ]
 }
@@ -212,6 +214,8 @@ The Reverse X to Ashi Garami Entry converts the sweeping platform of Reverse X-G
 The entry demands precise coordination between hip elevation, grip transfer, and leg reconfiguration. The attacker must time the transition when the opponent's weight distribution creates vulnerability, then execute a fluid secondary leg transfer that establishes the cross-body clamp defining Ashi Garami. Once the structure is complete, immediate knee line control determines whether the position produces submission threats or allows escape.
 
 **From Position**: [[Positions/X-Guard/Reverse X-Guard]] (Bottom)
+
+**Other side**: [[Transitions/Reverse X to Ashi Garami Entry/Defender|Reverse X to Ashi Garami Entry as the defender]] · **Both sides**: [[Transitions/Reverse X to Ashi Garami Entry|Reverse X to Ashi Garami Entry]]
 
 </section>
 

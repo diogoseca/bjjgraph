@@ -191,7 +191,8 @@ description: "Master the offensive execution of the Scissor Sweep from Open Guar
       "thumbnailUrl": "https://i.ytimg.com/vi/ii5WNzuZlW8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ii5WNzuZlW8?start=221",
       "url": "https://www.youtube.com/watch?v=ii5WNzuZlW8",
-      "duration": "PT357S"
+      "duration": "PT357S",
+      "uploadDate": "2021-08-03T05:36:14-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the offensive execution of the Scissor Sweep from Open Guar
 Executing the Scissor Sweep from Open Guard requires precise coordination between grip establishment, hip positioning, and the timing of the scissoring leg action. The sweep's power comes from creating opposing rotational forces - your top shin drives laterally across the opponent's midsection while your bottom leg sweeps their near knee in the opposite direction, generating a torque that displaces their base. Success depends on breaking the opponent's posture with your collar grip before initiating the scissor, then committing fully to the directional sweep with explosive hip rotation. The technique rewards patience in setup and explosiveness in execution, making it a fundamental building block for any open guard sweep system. At the purple and brown belt level, the scissor sweep becomes a positional weapon not just for the sweep itself but for the reactions it forces, opening chains into triangles, collar drags, and armbar entries.
 
 **From Position**: [[Positions/Open Guard]] (Bottom)
+
+**Other side**: [[Transitions/Scissor Sweep from Open Guard/Defender|Scissor Sweep from Open Guard as the defender]] · **Both sides**: [[Transitions/Scissor Sweep from Open Guard|Scissor Sweep from Open Guard]]
 
 </section>
 

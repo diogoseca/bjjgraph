@@ -191,7 +191,8 @@ description: "How to execute Stack Defense in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/YZkWd9yDOjg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YZkWd9yDOjg",
       "url": "https://www.youtube.com/watch?v=YZkWd9yDOjg",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2020-01-10T19:31:41-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Stack Defense in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/Y6R29wW_KrU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Y6R29wW_KrU",
       "url": "https://www.youtube.com/watch?v=Y6R29wW_KrU",
-      "duration": "PT158S"
+      "duration": "PT158S",
+      "uploadDate": "2021-08-26T23:29:20-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "How to execute Stack Defense in BJJ. Attacking perspective with se
 As the guard player executing stack defense, your objective is to prevent the top player from completing their stack pass by neutralizing their forward driving pressure and recovering your guard structure. This requires a systematic approach combining frame management, hip escape mechanics, and active leg engagement. The critical insight is that you must act early, before the stack becomes fully consolidated, because defensive options diminish exponentially as your spine compresses and hip mobility decreases. Your frames create the initial space, your hip escapes generate the angle, and your leg re-engagement secures the recovered guard position. Mastery of this defensive sequence transforms a dangerous passing situation into an opportunity for offensive transitions.
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Stack Defense/Defender|Stack Defense as the defender]] · **Both sides**: [[Transitions/Stack Defense|Stack Defense]]
 
 </section>
 

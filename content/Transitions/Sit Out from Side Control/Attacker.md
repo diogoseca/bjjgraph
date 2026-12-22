@@ -191,7 +191,8 @@ description: "Complete guide to executing the sit-out escape from BJJ side contr
       "thumbnailUrl": "https://i.ytimg.com/vi/Dobi1iR8ldE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Dobi1iR8ldE",
       "url": "https://www.youtube.com/watch?v=Dobi1iR8ldE",
-      "duration": "PT37S"
+      "duration": "PT37S",
+      "uploadDate": "2026-04-01T10:15:00-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete guide to executing the sit-out escape from BJJ side contr
 The sit-out from side control is a wrestling-derived escape executed by the bottom player to break free from the pin through explosive rotational movement. As the attacker initiating this escape, your primary goal is to create enough space at the hips to build a temporary base, then generate sufficient rotational force to swing your legs through and emerge facing the opponent in a scramble position. The technique demands commitment because half-measures expose your back without completing the escape. Success depends on reading when the top player's weight distribution creates an opening, establishing a solid pivot point with your posted hand, and driving explosively off your far foot to generate the momentum needed to clear their control. The sit-out is most effective as a surprise element in your escape game, catching the top player unprepared for a rotational escape when they have adapted to defend standard lateral shrimping.
 
 **From Position**: [[Positions/Side Control]] (Bottom)
+
+**Other side**: [[Transitions/Sit Out from Side Control/Defender|Sit Out from Side Control as the defender]] · **Both sides**: [[Transitions/Sit Out from Side Control|Sit Out from Side Control]]
 
 </section>
 

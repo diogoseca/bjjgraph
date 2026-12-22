@@ -186,6 +186,8 @@ As the attacker executing this sweep, you are the bottom player in pocket half g
 
 **From Position**: [[Positions/Half Guard/Pocket Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Pocket Half Guard/Defender|Sweep from Pocket Half Guard as the defender]] · **Both sides**: [[Transitions/Sweep from Pocket Half Guard|Sweep from Pocket Half Guard]]
+
 </section>
 
 

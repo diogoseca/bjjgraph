@@ -165,7 +165,8 @@ description: "Defend the Kneebar from Estima Lock transition in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/dnvVsPGHGtY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dnvVsPGHGtY",
       "url": "https://www.youtube.com/watch?v=dnvVsPGHGtY",
-      "duration": "PT39S"
+      "duration": "PT39S",
+      "uploadDate": "2025-02-09T12:16:00-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend the Kneebar from Estima Lock transition in BJJ. Recognition
 As the defender against the Kneebar from Estima Lock, you are already in a compromised leg entanglement position and must now address a threat vector change from your ankle to your knee. The critical defensive window occurs during the attacker's transition—the grip change and hip switch—when their control is momentarily less consolidated than in either the Estima Lock or the completed kneebar. Your primary objective is to prevent the attacker from establishing their hips across your knee joint by using your free leg, hip movement, and grip fighting to disrupt the transition before consolidation. If the attacker completes the kneebar entry, your defensive options narrow significantly and the focus shifts to preventing hyperextension through knee bending, rotation, and systematic escape. Understanding the transition mechanics from the attacker's perspective allows you to identify precise windows where defensive actions are most effective and where attempting to defend is futile—requiring immediate tap to preserve joint health.
 
 **Opponent's Starting Position**: [[Positions/Estima Lock Control]] (Top)
+
+**Other side**: [[Transitions/Kneebar from Estima Lock/Attacker|Kneebar from Estima Lock as the attacker]] · **Both sides**: [[Transitions/Kneebar from Estima Lock|Kneebar from Estima Lock]]
 
 </section>
 

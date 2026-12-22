@@ -170,7 +170,8 @@ description: "Master Worm Guard Bottom in BJJ. Advanced lapel guard system with 
       "thumbnailUrl": "https://i.ytimg.com/vi/rE7YuZTNmyE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rE7YuZTNmyE",
       "url": "https://www.youtube.com/watch?v=rE7YuZTNmyE",
-      "duration": "PT1917S"
+      "duration": "PT1917S",
+      "uploadDate": "2025-06-29T18:35:16-07:00"
     }
   ]
 }
@@ -183,6 +184,8 @@ description: "Master Worm Guard Bottom in BJJ. Advanced lapel guard system with 
 <section id="overview" class="content-section">
 
 Worm Guard Bottom is an innovative lapel-based guard system that uses the opponent's gi lapel woven through their own legs to create unique control and attack opportunities. The position combines lapel control with precise leg placement to create a control system that is extremely difficult to pass when executed correctly, while offering powerful sweeps and back take opportunities. The guard is established by extracting the opponent's lapel (typically the same-side lapel), feeding it under their leg, and wrapping it around your own shin or foot to create a tight connection. This lapel weave creates a mechanical control that restricts the opponent's movement and posture in ways that traditional guard systems cannot replicate. The position is heavily dependent on gi grips and cannot be applied in no-gi contexts. Worm guard excels against opponents who are unfamiliar with the system, as the control mechanisms and attack patterns are highly unusual compared to traditional guards. The position requires significant technical knowledge and practice to execute effectively, but rewards dedicated study with a guard system that can shut down even expert passers.
+
+**Other side**: [[Positions/Worm Guard/Top|Worm Guard from the top]] · **Both sides**: [[Positions/Worm Guard|Worm Guard]]
 
 </section>
 

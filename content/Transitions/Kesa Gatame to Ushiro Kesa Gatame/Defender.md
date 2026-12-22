@@ -165,7 +165,8 @@ description: "How to defend and counter the transition from Kesa Gatame to Ushir
       "thumbnailUrl": "https://i.ytimg.com/vi/QzegNgUUfZs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QzegNgUUfZs",
       "url": "https://www.youtube.com/watch?v=QzegNgUUfZs",
-      "duration": "PT80S"
+      "duration": "PT80S",
+      "uploadDate": "2022-05-05T03:16:13-07:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ Defending the Transition to Ushiro Kesa Gatame requires recognizing the early cu
 The defender must understand that once Ushiro Kesa Gatame is fully established with the far arm isolated, escape becomes significantly more difficult than from standard Kesa Gatame. This makes early intervention during the transition far more valuable than attempting to escape after the rotation is complete. Reading the setup cues and acting immediately is the difference between preventing the position change and being trapped in an increasingly unfavorable pin.
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
+
+**Other side**: [[Transitions/Kesa Gatame to Ushiro Kesa Gatame/Attacker|Kesa Gatame to Ushiro Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Kesa Gatame to Ushiro Kesa Gatame|Kesa Gatame to Ushiro Kesa Gatame]]
 
 </section>
 

@@ -160,6 +160,8 @@ Defending the Triangle Setup from De La Riva requires recognizing the setup earl
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard]] (Bottom)
 
+**Other side**: [[Transitions/Triangle Setup from De La Riva/Attacker|Triangle Setup from De La Riva as the attacker]] · **Both sides**: [[Transitions/Triangle Setup from De La Riva|Triangle Setup from De La Riva]]
+
 </section>
 
 

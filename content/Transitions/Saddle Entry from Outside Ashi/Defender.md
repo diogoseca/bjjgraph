@@ -165,7 +165,8 @@ description: "Defend against the Saddle Entry counter-entanglement from Outside 
       "thumbnailUrl": "https://i.ytimg.com/vi/Cu3cDBeOxsg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Cu3cDBeOxsg",
       "url": "https://www.youtube.com/watch?v=Cu3cDBeOxsg",
-      "duration": "PT353S"
+      "duration": "PT353S",
+      "uploadDate": "2019-07-10T13:34:45-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend against the Saddle Entry counter-entanglement from Outside 
 As the defender against the Saddle Entry from Outside Ashi, you are the practitioner who currently holds outside ashi-garami control on your opponent's leg. Your primary objective is to prevent your opponent from converting your advantageous attacking position into their own dominant saddle through counter-entanglement. Defense requires maintaining tight triangle configuration, recognizing early signs of a backstep attempt, and either tightening your control to prevent the rotation or capitalizing on the exposed heel that occurs during the transition attempt. Understanding this counter-entanglement threat is essential for any serious leg lock player, as it directly influences how aggressively you can commit to attacks from outside ashi-garami without creating counter-opportunities.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Top)
+
+**Other side**: [[Transitions/Saddle Entry from Outside Ashi/Attacker|Saddle Entry from Outside Ashi as the attacker]] · **Both sides**: [[Transitions/Saddle Entry from Outside Ashi|Saddle Entry from Outside Ashi]]
 
 </section>
 

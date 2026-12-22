@@ -143,7 +143,8 @@ description: "Recognize Triangle Choke from Crackhead Control and interrupt its 
       "thumbnailUrl": "https://i.ytimg.com/vi/YG1S8nMIdjY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YG1S8nMIdjY",
       "url": "https://www.youtube.com/watch?v=YG1S8nMIdjY",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-05-04T12:30:27-07:00"
     }
   ]
 }
@@ -161,6 +162,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Crackhead Control]] (Bottom)
 
+
+**Other side**: [[Submissions/Triangle Choke/from Crackhead Control/Attacker|Triangle Choke from Crackhead Control as the attacker]] · **Both sides**: [[Submissions/Triangle Choke/from Crackhead Control|Triangle Choke from Crackhead Control]]
 
 </section>
 

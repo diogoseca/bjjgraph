@@ -170,7 +170,8 @@ description: "Navigate leg drag control from bottom position. Master defensive t
       "thumbnailUrl": "https://i.ytimg.com/vi/IhRQp9IUhKU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IhRQp9IUhKU",
       "url": "https://www.youtube.com/watch?v=IhRQp9IUhKU",
-      "duration": "PT330S"
+      "duration": "PT330S",
+      "uploadDate": "2020-09-29T07:30:13-07:00"
     }
   ]
 }
@@ -189,6 +190,8 @@ The immediate dangers from bottom leg drag control are threefold: back exposure,
 The biomechanics of escaping leg drag control center on hip mobility and creating space at the correct angles. Your crossed leg acts as a fulcrum that the opponent uses to control your lower body, so simply pulling that leg back rarely succeeds. Instead, effective escapes involve creating separation at the hips, establishing frames at critical control points (usually the shoulder and hip), and timing your escape attempts to moments when the opponent adjusts their position. Understanding the relationship between your leg position and your opponent's base allows you to exploit transitional moments when they are vulnerable.
 
 Defensive success in this position requires recognizing the leg drag early in the passing sequence. Once the opponent has fully established the position with settled weight and multiple control points, escape becomes exponentially more difficult. Advanced practitioners develop sensitivity to the leg drag entry and begin their defensive responses before the position is fully locked in. This proactive defense involves grip fighting during the pass, maintaining proper distance management, and understanding which guard variations are most susceptible to leg drag entries.
+
+**Other side**: [[Positions/Leg Drag Control/Top|Leg Drag Control from the top]] · **Both sides**: [[Positions/Leg Drag Control|Leg Drag Control]]
 
 </section>
 
@@ -264,7 +267,7 @@ Defensive success in this position requires recognizing the leg drag early in th
 
 **If opponent has strong shoulder control and is driving toward back take:**
 - Execute **[[Transitions/Roll to Turtle/Attacker|Roll to Turtle]]** → [[Positions/Turtle]] (Probability: 60%)
-- Execute **[[Fight underhook and frame hip/Attacker|Fight underhook and frame hip]]** → [[Leg Drag Control Bottom]] (Probability: 40%)
+- Execute **Fight underhook and frame hip** → Leg Drag Control Bottom (Probability: 40%)
 
 
 **If opponent's weight shifts forward toward head control:**
@@ -279,7 +282,7 @@ Defensive success in this position requires recognizing the leg drag early in th
 
 **If opponent drops weight to attack leg entanglement:**
 - Execute **[[Transitions/Inside Position Recovery/Attacker|Inside Position Recovery]]** → [[Positions/Butterfly Guard]] (Probability: 50%)
-- Execute **[[Counter to Leg Entanglement/Attacker|Counter to Leg Entanglement]]** → [[Positions/X-Guard/Single Leg X-Guard]] (Probability: 50%)
+- Execute **Counter to Leg Entanglement** → [[Positions/X-Guard/Single Leg X-Guard]] (Probability: 50%)
 
 
 

@@ -185,7 +185,8 @@ description: "How to execute Two-on-One to Back Take in BJJ. Attacking perspecti
       "thumbnailUrl": "https://i.ytimg.com/vi/NFRtUW5ZIvo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NFRtUW5ZIvo",
       "url": "https://www.youtube.com/watch?v=NFRtUW5ZIvo",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2021-06-01T14:10:54-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Two-on-One to Back Take in BJJ. Attacking perspecti
       "thumbnailUrl": "https://i.ytimg.com/vi/RjAfCtXl7B4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RjAfCtXl7B4",
       "url": "https://www.youtube.com/watch?v=RjAfCtXl7B4",
-      "duration": "PT118S"
+      "duration": "PT118S",
+      "uploadDate": "2020-09-13T18:53:03-07:00"
     }
   ]
 }
@@ -210,6 +212,8 @@ description: "How to execute Two-on-One to Back Take in BJJ. Attacking perspecti
 The Two-on-One to Back Take is a fundamental wrestling-based transition that exploits control of a single arm to access the opponent's back from standing positions. This technique leverages the asymmetrical control created when both hands control one of the opponent's arms, creating a mechanical disadvantage that prevents effective defense while opening pathways to superior positioning. The two-on-one grip, also known as a Russian tie in wrestling, is one of the most dominant control positions in standing grappling because it simultaneously neutralizes one of the opponent's primary defensive tools while creating clear paths to the back. The transition capitalizes on the opponent's inability to effectively defend their back when one arm is compromised and their body rotation is controlled. This technique represents a bridge between wrestling and Brazilian Jiu-Jitsu methodologies, combining upper body control with positional advancement principles. The back take can be executed through multiple pathways depending on opponent reactions, including stepping behind, duck-under variations, or arm drag mechanics, making it a versatile addition to any standing game.
 
 **From Position**: [[Positions/Clinch]] (Top)
+
+**Other side**: [[Transitions/Two-on-One to Back Take/Defender|Two-on-One to Back Take as the defender]] · **Both sides**: [[Transitions/Two-on-One to Back Take|Two-on-One to Back Take]]
 
 </section>
 

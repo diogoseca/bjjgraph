@@ -165,7 +165,8 @@ description: "How to defend against Inside Ashi-Garami to Honey Hole in BJJ. Rec
       "thumbnailUrl": "https://i.ytimg.com/vi/8D4EFJ3kG9w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8D4EFJ3kG9w",
       "url": "https://www.youtube.com/watch?v=8D4EFJ3kG9w",
-      "duration": "PT200S"
+      "duration": "PT200S",
+      "uploadDate": "2019-05-13T12:31:03-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The critical defensive window exists between the moment the attacker withdraws t
 Defensive success depends heavily on maintaining awareness of the attacker's leg positioning even while defending other threats. The attacker will typically precede the threading attempt with an ankle lock or heel hook threat designed to absorb your defensive attention. Recognizing this pattern allows you to allocate defensive resources appropriately: enough attention to the submission threat to survive it, while preserving awareness and physical positioning to deny the threading attempt that follows.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
+
+**Other side**: [[Transitions/Inside Ashi-Garami to Honey Hole/Attacker|Inside Ashi-Garami to Honey Hole as the attacker]] · **Both sides**: [[Transitions/Inside Ashi-Garami to Honey Hole|Inside Ashi-Garami to Honey Hole]]
 
 </section>
 

@@ -186,7 +186,8 @@ description: "How to execute Sumi Gaeshi in BJJ. Attacking perspective with setu
       "thumbnailUrl": "https://i.ytimg.com/vi/x1BHax6c_zg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/x1BHax6c_zg",
       "url": "https://www.youtube.com/watch?v=x1BHax6c_zg",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2019-11-14T01:47:26-08:00"
     }
   ]
 }
@@ -208,6 +209,8 @@ In modern BJJ, Sumi Gaeshi serves multiple strategic purposes: as a direct taked
 The beauty of Sumi Gaeshi lies in its versatility across different grip configurations and situations. Whether you're working with collar and sleeve grips in the gi, double underhooks in no-gi, or countering a standing opponent from guard, the core mechanics remain consistent: create an angle, drop your weight, position your lifting leg at their hip or thigh, and execute the circular throwing motion that brings them overhead into a dominant position.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Sumi Gaeshi/Defender|Sumi Gaeshi as the defender]] · **Both sides**: [[Transitions/Sumi Gaeshi|Sumi Gaeshi]]
 
 </section>
 

@@ -185,7 +185,8 @@ description: "Step-by-step guide to attacking with the Kimura from Kuzure Kesa G
       "thumbnailUrl": "https://i.ytimg.com/vi/u80GDGC1Yno/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/u80GDGC1Yno",
       "url": "https://www.youtube.com/watch?v=u80GDGC1Yno",
-      "duration": "PT34S"
+      "duration": "PT34S",
+      "uploadDate": "2018-05-01T21:33:45-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Step-by-step guide to attacking with the Kimura from Kuzure Kesa G
       "thumbnailUrl": "https://i.ytimg.com/vi/d7ucks8aHN0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/d7ucks8aHN0",
       "url": "https://www.youtube.com/watch?v=d7ucks8aHN0",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2018-10-03T08:14:22-07:00"
     }
   ]
 }
@@ -211,6 +213,8 @@ Attacking with the Kimura from Kuzure Kesa Gatame leverages the position's built
 
 **From Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
+
+**Other side**: [[Submissions/Kimura/from Kuzure Kesa Gatame/Defender|Kimura from Kuzure Kesa Gatame as the defender]] · **Both sides**: [[Submissions/Kimura/from Kuzure Kesa Gatame|Kimura from Kuzure Kesa Gatame]]
 
 </section>
 

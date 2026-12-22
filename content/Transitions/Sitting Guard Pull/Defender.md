@@ -165,7 +165,8 @@ description: "How to defend against Sitting Guard Pull in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/YPg7dUaYsBI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YPg7dUaYsBI",
       "url": "https://www.youtube.com/watch?v=YPg7dUaYsBI",
-      "duration": "PT225S"
+      "duration": "PT225S",
+      "uploadDate": "2022-12-14T16:00:08-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against Sitting Guard Pull in BJJ. Recognition cues,
 Defending against the Sitting Guard Pull requires recognizing the technique early and exploiting the brief window of vulnerability during your opponent's descent. The moment an opponent commits to sitting, they sacrifice their standing base and mobility for a brief period. A prepared defender can capitalize on this transition by either preventing the guard establishment entirely through grip breaks and disengagement, or by immediately initiating a passing sequence before the guard player can settle into their preferred configuration. The defender's primary advantage is that they retain standing mobility while the guard puller is mid-transition, but this advantage is fleeting - once the opponent establishes grips, foot placement, and guard structure, the defender faces a fully functional guard game.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Sitting Guard Pull/Attacker|Sitting Guard Pull as the attacker]] · **Both sides**: [[Transitions/Sitting Guard Pull|Sitting Guard Pull]]
 
 </section>
 

@@ -185,7 +185,8 @@ description: "How to execute the Smash Pass in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/Vg-SrkZdhGU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Vg-SrkZdhGU",
       "url": "https://www.youtube.com/watch?v=Vg-SrkZdhGU",
-      "duration": "PT184S"
+      "duration": "PT184S",
+      "uploadDate": "2018-11-02T12:38:27-07:00"
     }
   ]
 }
@@ -200,6 +201,8 @@ description: "How to execute the Smash Pass in BJJ. Attacking perspective with s
 The Smash Pass is a fundamental pressure-based guard passing technique used to overcome half guard retention. This pass emphasizes heavy shoulder pressure, crossface control, and systematic hip positioning to flatten the opponent and transition to side control. The technique is particularly effective against knee shield half guard and traditional half guard positions, as it uses the passer's body weight and positioning to nullify the bottom player's frames and mobility. Unlike dynamic passing approaches, the smash pass relies on patient pressure application, forcing the opponent into progressively worse positions until the guard can be cleared. This technique is especially effective in gi and no-gi contexts, making it a staple of modern BJJ competition strategies.
 
 **From Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Smash Pass/Defender|Smash Pass as the defender]] · **Both sides**: [[Transitions/Smash Pass|Smash Pass]]
 
 </section>
 

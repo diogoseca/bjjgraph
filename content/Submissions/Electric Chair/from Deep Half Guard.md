@@ -51,7 +51,8 @@ description: "Master the Electric Chair from lockdown. Complete guide with compr
       "thumbnailUrl": "https://i.ytimg.com/vi/O18n2Z5HISI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/O18n2Z5HISI",
       "url": "https://www.youtube.com/watch?v=O18n2Z5HISI",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2023-05-04T08:03:40-07:00"
     }
   ]
 }

@@ -191,7 +191,8 @@ description: "How to execute the Forward Roll escape from turtle in BJJ. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/W0TCGKRcniA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/W0TCGKRcniA",
       "url": "https://www.youtube.com/watch?v=W0TCGKRcniA",
-      "duration": "PT21S"
+      "duration": "PT21S",
+      "uploadDate": "2016-06-17T11:36:27-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute the Forward Roll escape from turtle in BJJ. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/Ba9EahLaXkg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ba9EahLaXkg",
       "url": "https://www.youtube.com/watch?v=Ba9EahLaXkg",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2022-12-21T16:06:09-08:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "How to execute the Forward Roll escape from turtle in BJJ. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/ILvdMiqeJaY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ILvdMiqeJaY",
       "url": "https://www.youtube.com/watch?v=ILvdMiqeJaY",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2023-08-27T16:08:53-07:00"
     }
   ]
 }
@@ -226,6 +229,8 @@ description: "How to execute the Forward Roll escape from turtle in BJJ. Step-by
 The Forward Roll from the attacker (executor) perspective is a dynamic escape technique initiated from turtle bottom position. Your goal is to use rolling momentum to transition past your opponent's control and recover to seated guard. The technique exploits windows where the opponent has not fully consolidated back control, using the diagonal rolling path across your shoulder and back to move through their control zone faster than they can follow. Timing is critical: the roll must be initiated when opponent's weight is committed forward or during a grip transition, as rolling against a fully settled opponent with hooks and harness will fail. The forward roll demands precise body mechanics including chin tuck, tight ball position, and explosive leg drive to generate sufficient momentum for a complete rotation. Upon completion, immediate guard establishment with active feet and defensive frames determines whether the escape succeeds or the opponent simply follows through to re-establish control.
 
 **From Position**: [[Positions/Turtle]] (Bottom)
+
+**Other side**: [[Transitions/Forward Roll/Defender|Forward Roll as the defender]] · **Both sides**: [[Transitions/Forward Roll|Forward Roll]]
 
 </section>
 

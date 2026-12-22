@@ -191,7 +191,8 @@ description: "Master the attacking mechanics of the Rear Triangle Choke Finish. 
       "thumbnailUrl": "https://i.ytimg.com/vi/krzVywNd1lM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/krzVywNd1lM",
       "url": "https://www.youtube.com/watch?v=krzVywNd1lM",
-      "duration": "PT205S"
+      "duration": "PT205S",
+      "uploadDate": "2025-10-25T15:06:38-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the attacking mechanics of the Rear Triangle Choke Finish. 
 The Rear Triangle Choke Finish from the attacker's perspective is a systematic squeeze sequence that converts the positional dominance of the rear triangle into a submission. The attacker must optimize three mechanical elements simultaneously: hip angle toward the trapped arm, knee compression to eliminate space, and posture control to prevent defensive frames. The finish rewards patience and precision over raw strength—the attacker who understands the biomechanics of bilateral carotid compression will achieve taps with minimal energy expenditure while maintaining positional security throughout the attempt. When the choke is defended, the attacker cycles seamlessly to armbar attacks on the trapped arm or releases the triangle for a rear naked choke, creating the multi-threat pressure that overwhelms experienced defenders.
 
 **From Position**: [[Positions/Triangle Control/Rear Triangle]] (Top)
+
+**Other side**: [[Transitions/Rear Triangle Choke Finish/Defender|Rear Triangle Choke Finish as the defender]] · **Both sides**: [[Transitions/Rear Triangle Choke Finish|Rear Triangle Choke Finish]]
 
 </section>
 

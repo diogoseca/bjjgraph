@@ -165,7 +165,8 @@ description: "Defend the snap down from standing in BJJ. Recognition cues, postu
       "thumbnailUrl": "https://i.ytimg.com/vi/OZkTT8kT1G8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OZkTT8kT1G8",
       "url": "https://www.youtube.com/watch?v=OZkTT8kT1G8",
-      "duration": "PT86S"
+      "duration": "PT86S",
+      "uploadDate": "2021-03-01T13:00:03-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend the snap down from standing in BJJ. Recognition cues, postu
       "thumbnailUrl": "https://i.ytimg.com/vi/ry5lH-N7O-0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ry5lH-N7O-0",
       "url": "https://www.youtube.com/watch?v=ry5lH-N7O-0",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2016-09-13T12:53:31-07:00"
     }
   ]
 }
@@ -190,6 +192,8 @@ description: "Defend the snap down from standing in BJJ. Recognition cues, postu
 Defending the snap down from standing demands constant postural awareness, active hand fighting to prevent head control, and immediate reactive responses when the downward pull is initiated. The defender's primary challenge is recognizing the snap down setup before it reaches full commitment, as once the head drops below hip level, recovery becomes exponentially more difficult and the attacker gains access to the entire front headlock submission system. Effective defense combines proactive posture maintenance with prepared counter-attacks that exploit the attacker's commitment to the downward pull, turning their offensive momentum into a defensive liability. The key defensive insight is that the snap down requires specific conditions to succeed, and denying those conditions through grip fighting and posture management is far more effective than trying to resist the snap once it is initiated.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Bottom)
+
+**Other side**: [[Transitions/Snap Down from Standing/Attacker|Snap Down from Standing as the attacker]] · **Both sides**: [[Transitions/Snap Down from Standing|Snap Down from Standing]]
 
 </section>
 

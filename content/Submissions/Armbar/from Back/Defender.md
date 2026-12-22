@@ -165,7 +165,8 @@ description: "How to defend against Armbar from Back in BJJ. Recognition, escape
       "thumbnailUrl": "https://i.ytimg.com/vi/s_X84S_o8_A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/s_X84S_o8_A",
       "url": "https://www.youtube.com/watch?v=s_X84S_o8_A",
-      "duration": "PT246S"
+      "duration": "PT246S",
+      "uploadDate": "2019-08-18T03:45:00-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Armbar from Back in BJJ. Recognition, escape
       "thumbnailUrl": "https://i.ytimg.com/vi/kNdKfUdgO4I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kNdKfUdgO4I",
       "url": "https://www.youtube.com/watch?v=kNdKfUdgO4I",
-      "duration": "PT92S"
+      "duration": "PT92S",
+      "uploadDate": "2024-08-08T09:00:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "How to defend against Armbar from Back in BJJ. Recognition, escape
       "thumbnailUrl": "https://i.ytimg.com/vi/sDdqvh_1kbA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sDdqvh_1kbA",
       "url": "https://www.youtube.com/watch?v=sDdqvh_1kbA",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2022-11-13T06:29:46-08:00"
     }
   ]
 }
@@ -201,6 +204,8 @@ Defending the armbar from back control is one of the most challenging defensive 
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
 
+
+**Other side**: [[Submissions/Armbar/from Back/Attacker|Armbar from Back as the attacker]] · **Both sides**: [[Submissions/Armbar/from Back|Armbar from Back]]
 
 </section>
 

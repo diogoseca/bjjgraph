@@ -191,7 +191,8 @@ description: "Complete attacker guide for Break Overhook Guard. Learn systematic
       "thumbnailUrl": "https://i.ytimg.com/vi/58LkTy6v3KQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/58LkTy6v3KQ",
       "url": "https://www.youtube.com/watch?v=58LkTy6v3KQ",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2020-10-23T16:27:04-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete attacker guide for Break Overhook Guard. Learn systematic
 As the attacker executing Break Overhook Guard, you are the top player inside your opponent's guard whose arm has been trapped by an overhook. Your objective is to systematically strip this control and return to neutral closed guard where your full passing game becomes available. The overhook severely limits your offensive options by compromising your posture, eliminating one posting hand, and creating direct pathways for your opponent's sweeps and submissions. Every moment you spend in overhook guard without progressing toward the break gives your opponent more time to set up attacks. The break requires patience and precise mechanics rather than explosive strength, as jerking motions often feed directly into your opponent's counter-attacks.
 
 **From Position**: [[Positions/Overhook Guard]] (Top)
+
+**Other side**: [[Transitions/Break Overhook Guard/Defender|Break Overhook Guard as the defender]] · **Both sides**: [[Transitions/Break Overhook Guard|Break Overhook Guard]]
 
 </section>
 

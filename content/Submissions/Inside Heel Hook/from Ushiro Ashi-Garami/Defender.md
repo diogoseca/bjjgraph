@@ -165,7 +165,8 @@ description: "Defend against the inside heel hook from ushiro ashi-garami. Recog
       "thumbnailUrl": "https://i.ytimg.com/vi/5jD4ByQUrDA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5jD4ByQUrDA",
       "url": "https://www.youtube.com/watch?v=5jD4ByQUrDA",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2022-09-07T21:23:36-07:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending the inside heel hook from ushiro ashi-garami requires immediate recogn
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
+
+**Other side**: [[Submissions/Inside Heel Hook/from Ushiro Ashi-Garami/Attacker|Inside Heel Hook from Ushiro Ashi-Garami as the attacker]] · **Both sides**: [[Submissions/Inside Heel Hook/from Ushiro Ashi-Garami|Inside Heel Hook from Ushiro Ashi-Garami]]
 
 </section>
 

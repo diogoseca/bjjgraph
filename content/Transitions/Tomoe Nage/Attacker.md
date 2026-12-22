@@ -192,7 +192,8 @@ description: "How to execute Tomoe Nage in BJJ. Attacking perspective with setup
       "thumbnailUrl": "https://i.ytimg.com/vi/1f2S-JKMbrk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1f2S-JKMbrk",
       "url": "https://www.youtube.com/watch?v=1f2S-JKMbrk",
-      "duration": "PT123S"
+      "duration": "PT123S",
+      "uploadDate": "2021-08-05T08:00:01-07:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ description: "How to execute Tomoe Nage in BJJ. Attacking perspective with setup
 Tomoe Nage from the attacker's perspective is a commitment-based sacrifice throw that converts standing grip advantage into immediate positional dominance. The technique requires decisive action: you sacrifice your standing base to generate a lever system using your foot on the opponent's hip, your grips controlling their upper body, and their own forward momentum completing the arc. Successful execution demands precise timing of the drop, coordinated pulling force through your grips, and explosive leg extension to launch the opponent overhead. The attacker must understand that half-measures fail catastrophically with this technique. A committed drop with proper mechanics produces either a clean throw to mount or a controlled guard pull with broken posture, while hesitation leaves you flat on your back with an opponent ready to pass. Master practitioners use Tomoe Nage as both a primary scoring technique and a guard pull upgrade that forces the opponent to deal with immediate threats upon landing.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Tomoe Nage/Defender|Tomoe Nage as the defender]] · **Both sides**: [[Transitions/Tomoe Nage|Tomoe Nage]]
 
 </section>
 

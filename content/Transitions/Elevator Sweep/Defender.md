@@ -165,7 +165,8 @@ description: "How to defend against the Elevator Sweep in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/MnTImUhHgvo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MnTImUhHgvo",
       "url": "https://www.youtube.com/watch?v=MnTImUhHgvo",
-      "duration": "PT391S"
+      "duration": "PT391S",
+      "uploadDate": "2025-11-09T09:00:36-08:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The defender's primary advantage is anticipation. Because the elevator sweep req
 From a strategic perspective, the defender should view elevator sweep defense not as a static problem but as a dynamic exchange where their defensive reactions create their own offensive opportunities. Sprawling back to deny the sweep opens leg drag and smash passing opportunities. Clearing the overhook allows for crossface pressure and knee slice entries. Even being swept partway can be converted into a scramble that favors the more prepared practitioner. The best defenders use sweep defense as the starting point for their own passing game rather than treating it purely as survival.
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard]] (Bottom)
+
+**Other side**: [[Transitions/Elevator Sweep/Attacker|Elevator Sweep as the attacker]] · **Both sides**: [[Transitions/Elevator Sweep|Elevator Sweep]]
 
 </section>
 

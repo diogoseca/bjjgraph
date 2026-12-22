@@ -197,7 +197,8 @@ description: "Learn to execute the Knee Slice from De La Riva Guard as the passe
       "thumbnailUrl": "https://i.ytimg.com/vi/8QnCpFYN0L8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8QnCpFYN0L8",
       "url": "https://www.youtube.com/watch?v=8QnCpFYN0L8",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2020-05-06T07:47:04-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Learn to execute the Knee Slice from De La Riva Guard as the passe
       "thumbnailUrl": "https://i.ytimg.com/vi/WumNvXa4ueI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WumNvXa4ueI",
       "url": "https://www.youtube.com/watch?v=WumNvXa4ueI",
-      "duration": "PT196S"
+      "duration": "PT196S",
+      "uploadDate": "2022-08-10T01:36:08-07:00"
     }
   ]
 }
@@ -222,6 +224,8 @@ description: "Learn to execute the Knee Slice from De La Riva Guard as the passe
 The Knee Slice from DLR demands precise sequencing from the passer: strip the ankle grip, neutralize the DLR hook, establish the knee line, and drive through with crossface pressure. As the attacking practitioner, your success depends on understanding that each phase must be completed before advancing to the next. Rushing the knee slice without first addressing the hook structure is the single most common reason this pass fails at competitive levels. The technique rewards methodical execution combined with explosive commitment once the passing window opens—hesitate after clearing the hook and the guard player will re-establish their framework before you can complete the cut. Develop the sensitivity to feel when the hook tension drops and chain immediately into the forward drive.
 
 **From Position**: [[Positions/De La Riva Guard]] (Top)
+
+**Other side**: [[Transitions/Knee Slice from DLR/Defender|Knee Slice from DLR as the defender]] · **Both sides**: [[Transitions/Knee Slice from DLR|Knee Slice from DLR]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "How to execute Front Headlock to Darce in BJJ. Attacking perspecti
       "thumbnailUrl": "https://i.ytimg.com/vi/BMU1_wfjYTw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BMU1_wfjYTw",
       "url": "https://www.youtube.com/watch?v=BMU1_wfjYTw",
-      "duration": "PT100S"
+      "duration": "PT100S",
+      "uploadDate": "2021-01-10T12:01:26-08:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ The effectiveness of this transition lies in its seamless flow from control to s
 This transition is fundamental to modern no-gi grappling and represents a cornerstone of systematic front headlock attack systems. It combines well with other front headlock finishes, creating a web of attacks that force opponents into submission dilemmas. Mastery of this technique provides both a high-percentage finishing option and a powerful position from which to chain multiple submission attempts.
 
 **From Position**: [[Positions/Front Headlock]] (Top)
+
+**Other side**: [[Transitions/Front Headlock to Darce/Defender|Front Headlock to Darce as the defender]] · **Both sides**: [[Transitions/Front Headlock to Darce|Front Headlock to Darce]]
 
 </section>
 

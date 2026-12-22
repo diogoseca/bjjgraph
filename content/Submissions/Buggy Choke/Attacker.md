@@ -185,7 +185,8 @@ description: "Attack the Buggy Choke from bottom half guard: trap the arm and he
       "thumbnailUrl": "https://i.ytimg.com/vi/ZBOagHWTCFw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZBOagHWTCFw",
       "url": "https://www.youtube.com/watch?v=ZBOagHWTCFw",
-      "duration": "PT33S"
+      "duration": "PT33S",
+      "uploadDate": "2020-12-26T10:39:42-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Attack the Buggy Choke from bottom half guard: trap the arm and he
       "thumbnailUrl": "https://i.ytimg.com/vi/Rlk8WXQrj4Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Rlk8WXQrj4Q",
       "url": "https://www.youtube.com/watch?v=Rlk8WXQrj4Q",
-      "duration": "PT48S"
+      "duration": "PT48S",
+      "uploadDate": "2021-06-08T08:22:00-07:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "Attack the Buggy Choke from bottom half guard: trap the arm and he
       "thumbnailUrl": "https://i.ytimg.com/vi/Jw8PSPrR8-E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Jw8PSPrR8-E",
       "url": "https://www.youtube.com/watch?v=Jw8PSPrR8-E",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2022-02-27T18:25:44-08:00"
     }
   ]
 }
@@ -221,6 +224,8 @@ As the attacker you are on the bottom, often already flattened, and your goal is
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Buggy Choke/Defender|Buggy Choke as the defender]] · **Both sides**: [[Submissions/Buggy Choke|Buggy Choke]]
 
 </section>
 

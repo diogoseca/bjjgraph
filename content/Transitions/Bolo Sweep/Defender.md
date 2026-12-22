@@ -165,7 +165,8 @@ description: "How to defend and counter the Bolo Sweep in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/Aab_52dRa4w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Aab_52dRa4w?start=23",
       "url": "https://www.youtube.com/watch?v=Aab_52dRa4w",
-      "duration": "PT93S"
+      "duration": "PT93S",
+      "uploadDate": "2013-03-24T14:18:18-07:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ Defending the Bolo Sweep requires the top player to recognize inversion setups e
 Effective Bolo defense transforms the attacker's commitment into your passing opportunity. When a Bolo attempt fails mid-rotation, the attacker is temporarily inverted with compromised guard structure, creating windows for smash passing, leg drag, or direct guard pass. The most successful defenders develop automatic responses to the feel of inversion initiation and chain their defensive reactions directly into passing sequences rather than simply resetting to neutral De La Riva engagement.
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard]] (Bottom)
+
+**Other side**: [[Transitions/Bolo Sweep/Attacker|Bolo Sweep as the attacker]] · **Both sides**: [[Transitions/Bolo Sweep|Bolo Sweep]]
 
 </section>
 

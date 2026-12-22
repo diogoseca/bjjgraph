@@ -197,7 +197,8 @@ description: "Master the attacking mechanics of the Darce to Anaconda Switch. Le
       "thumbnailUrl": "https://i.ytimg.com/vi/G3MRCCrK6Z0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/G3MRCCrK6Z0?start=127",
       "url": "https://www.youtube.com/watch?v=G3MRCCrK6Z0",
-      "duration": "PT211S"
+      "duration": "PT211S",
+      "uploadDate": "2015-05-19T12:53:14-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Master the attacking mechanics of the Darce to Anaconda Switch. Le
 The Darce to Anaconda Switch from the attacker's perspective involves a calculated grip reconfiguration that maintains continuous submission threat while transitioning between two complementary arm-in choke systems. The attacker must recognize when the Darce angle has been neutralized by the opponent's defense and execute a smooth transition to the Anaconda configuration without surrendering positional control. Success requires maintaining heavy chest and shoulder pressure throughout the switch to prevent the opponent from capitalizing on the brief moment when neither grip is fully locked. The technique rewards patience and sensitivity to the opponent's defensive posture, as the optimal switch timing occurs when the opponent commits to Darce-specific defenses that inadvertently expose the Anaconda pathway. Mastery of this switch transforms the front headlock position from a single-submission threat into a continuous choking system.
 
 **From Position**: [[Positions/Darce Control]] (Top)
+
+**Other side**: [[Transitions/Darce to Anaconda Switch/Defender|Darce to Anaconda Switch as the defender]] · **Both sides**: [[Transitions/Darce to Anaconda Switch|Darce to Anaconda Switch]]
 
 </section>
 

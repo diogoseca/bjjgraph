@@ -152,6 +152,8 @@ Defending the Deep Half to X-Guard transition requires recognizing the early sig
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Deep Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Deep Half to X-Guard/Attacker|Deep Half to X-Guard as the attacker]] · **Both sides**: [[Transitions/Deep Half to X-Guard|Deep Half to X-Guard]]
+
 </section>
 
 

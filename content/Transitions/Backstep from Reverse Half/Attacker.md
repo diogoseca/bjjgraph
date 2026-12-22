@@ -192,6 +192,8 @@ From the attacker perspective, the backstep from reverse half guard represents a
 
 **From Position**: [[Positions/Half Guard/Reverse Half Guard]] (Top)
 
+**Other side**: [[Transitions/Backstep from Reverse Half/Defender|Backstep from Reverse Half as the defender]] · **Both sides**: [[Transitions/Backstep from Reverse Half|Backstep from Reverse Half]]
+
 </section>
 
 

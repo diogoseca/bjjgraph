@@ -165,7 +165,8 @@ description: "How to defend against Gift Wrap in BJJ. Recognition cues, defensiv
       "thumbnailUrl": "https://i.ytimg.com/vi/OMzki0Uu7vA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OMzki0Uu7vA",
       "url": "https://www.youtube.com/watch?v=OMzki0Uu7vA",
-      "duration": "PT47S"
+      "duration": "PT47S",
+      "uploadDate": "2020-04-20T11:31:59-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Gift Wrap in BJJ. Recognition cues, defensiv
       "thumbnailUrl": "https://i.ytimg.com/vi/j5y349B6Go8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/j5y349B6Go8",
       "url": "https://www.youtube.com/watch?v=j5y349B6Go8",
-      "duration": "PT160S"
+      "duration": "PT160S",
+      "uploadDate": "2018-07-21T09:00:03-07:00"
     }
   ]
 }
@@ -194,6 +196,8 @@ The defender's strategy operates on a timeline of decreasing options. During the
 The defender must also recognize that the Gift Wrap is a gateway position—the attacker will use it to advance to back control, Technical Mount, or direct submission attacks. Defensive priorities therefore extend beyond simply freeing the arm: preventing the attacker from using the wrap to transition to an even worse position is equally important. Maintaining hip positioning, preventing the turn that leads to back exposure, and keeping frames active with the free arm are all concurrent defensive tasks that must be managed alongside arm recovery attempts.
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
+
+**Other side**: [[Transitions/Gift Wrap/Attacker|Gift Wrap as the attacker]] · **Both sides**: [[Transitions/Gift Wrap|Gift Wrap]]
 
 </section>
 

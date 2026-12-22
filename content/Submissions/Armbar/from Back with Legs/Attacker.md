@@ -185,7 +185,8 @@ description: "How to execute Armbar from Back with Legs in BJJ. Attacking perspe
       "thumbnailUrl": "https://i.ytimg.com/vi/B01WDrVESIo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/B01WDrVESIo",
       "url": "https://www.youtube.com/watch?v=B01WDrVESIo",
-      "duration": "PT86S"
+      "duration": "PT86S",
+      "uploadDate": "2017-04-21T07:25:30-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Armbar from Back with Legs in BJJ. Attacking perspe
       "thumbnailUrl": "https://i.ytimg.com/vi/I4PhmMcJn_Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/I4PhmMcJn_Y",
       "url": "https://www.youtube.com/watch?v=I4PhmMcJn_Y",
-      "duration": "PT170S"
+      "duration": "PT170S",
+      "uploadDate": "2017-11-27T11:22:57-08:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "How to execute Armbar from Back with Legs in BJJ. Attacking perspe
       "thumbnailUrl": "https://i.ytimg.com/vi/jf1kPefTmm0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jf1kPefTmm0",
       "url": "https://www.youtube.com/watch?v=jf1kPefTmm0",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2023-06-30T10:00:28-07:00"
     }
   ]
 }
@@ -221,6 +224,8 @@ The Armbar from Back with Legs is an advanced finishing technique that leverages
 
 **From Position**: [[Positions/Back Control]] (Top)
 
+
+**Other side**: [[Submissions/Armbar/from Back with Legs/Defender|Armbar from Back with Legs as the defender]] · **Both sides**: [[Submissions/Armbar/from Back with Legs|Armbar from Back with Legs]]
 
 </section>
 

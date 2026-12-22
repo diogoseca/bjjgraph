@@ -157,7 +157,8 @@ description: "Complete defensive guide against the Leg Extraction Pass. Learn to
       "thumbnailUrl": "https://i.ytimg.com/vi/p0dFynBvQZw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/p0dFynBvQZw?start=25",
       "url": "https://www.youtube.com/watch?v=p0dFynBvQZw",
-      "duration": "PT144S"
+      "duration": "PT144S",
+      "uploadDate": "2020-12-30T07:48:38-08:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Complete defensive guide against the Leg Extraction Pass. Learn to
 As the defender against the Leg Extraction Pass, your objective is to maintain the leg entanglement and either finish a submission before the extraction completes or re-enter the entanglement each time the opponent clears a hook. Your position begins with an advantage — you have established leg control and the opponent is trying to escape — but this advantage erodes quickly if the top player executes the extraction methodically. The defensive game requires constant activity: re-pummeling hooks that are cleared, attacking heel and ankle grips to maintain submission threat pressure, and using sweep attempts to destabilize the opponent's base during their extraction process. Passive defense that simply holds the entanglement will fail against a systematic extraction because the top player's forward pressure progressively dismantles static control structures. Your goal is to create a dilemma where the opponent must choose between defending submissions and advancing their extraction, with neither option being safe to pursue fully.
 
 **Opponent's Starting Position**: [[Positions/Leg Entanglement]] (Top)
+
+**Other side**: [[Transitions/Leg Extraction Pass/Attacker|Leg Extraction Pass as the attacker]] · **Both sides**: [[Transitions/Leg Extraction Pass|Leg Extraction Pass]]
 
 </section>
 

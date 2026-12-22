@@ -191,7 +191,8 @@ description: "How to execute the transition from side control to Kesa Gatame in 
       "thumbnailUrl": "https://i.ytimg.com/vi/k5V2_rdKXW8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/k5V2_rdKXW8?start=30",
       "url": "https://www.youtube.com/watch?v=k5V2_rdKXW8",
-      "duration": "PT172S"
+      "duration": "PT172S",
+      "uploadDate": "2020-01-26T09:00:22-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute the transition from side control to Kesa Gatame in 
 Executing the transition to Kesa Gatame from side control requires a coordinated sequence of hip rotation, head control establishment, and arm trapping that must be performed while maintaining constant pressure on the opponent. The attacker's primary challenge is rotating their hips approximately 90 degrees from perpendicular alignment to face the opponent's head without creating space that allows guard recovery. This is accomplished through a systematic approach: first securing the head control by threading the arm under the opponent's neck, then isolating the near arm for trapping, and finally completing the hip rotation to establish the full scarf hold. The transition is most effective when the opponent's defensive attention is divided between multiple threats. By threatening submissions or mount transitions first, the attacker creates the defensive gaps necessary for the smooth rotation into Kesa Gatame. The position rewards practitioners who understand pressure distribution, as the scarf hold relies on chest and shoulder weight placed directly on the opponent's face and upper chest rather than the hip-to-hip connection that defines standard side control.
 
 **From Position**: [[Positions/Side Control]] (Top)
+
+**Other side**: [[Transitions/Side Control to Kesa Gatame/Defender|Side Control to Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Side Control to Kesa Gatame|Side Control to Kesa Gatame]]
 
 </section>
 

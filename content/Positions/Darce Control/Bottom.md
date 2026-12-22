@@ -170,7 +170,8 @@ description: "Master Darce Control from bottom position in BJJ. Learn defensive 
       "thumbnailUrl": "https://i.ytimg.com/vi/d1YBV8UTKds/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/d1YBV8UTKds",
       "url": "https://www.youtube.com/watch?v=d1YBV8UTKds",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2022-07-21T04:41:20-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Darce Control from bottom position in BJJ. Learn defensive 
       "thumbnailUrl": "https://i.ytimg.com/vi/iNZpCbutyrM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iNZpCbutyrM",
       "url": "https://www.youtube.com/watch?v=iNZpCbutyrM",
-      "duration": "PT53S"
+      "duration": "PT53S",
+      "uploadDate": "2022-04-21T10:48:36-07:00"
     }
   ]
 }
@@ -197,6 +199,8 @@ Darce Control Bottom represents a critical defensive position where the practiti
 From this compromised position, the defender must focus on creating space, defending the neck, and systematically dismantling the opponent's control points. Success depends on understanding the mechanics of the Darce choke, maintaining composure under pressure, and executing precise defensive sequences. The position commonly arises from turtle, failed takedown attempts, or front headlock scenarios where the top player has successfully secured the choke grip.
 
 While extremely dangerous, Darce Control Bottom is not an inescapable position. Skilled practitioners can recognize the setup early, defend critical control points, and create escape opportunities through proper technique and tactical awareness. The key is preventing the opponent from tightening the choke, maintaining neck alignment, and systematically working to recover to safer positions like turtle, half guard, or even reversing to dominant positions.
+
+**Other side**: [[Positions/Darce Control/Top|Darce Control from the top]] · **Both sides**: [[Positions/Darce Control|Darce Control]]
 
 </section>
 

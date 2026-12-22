@@ -151,7 +151,8 @@ description: "Defend against bridge escapes from Kuzure Kesa Gatame top. Learn r
       "thumbnailUrl": "https://i.ytimg.com/vi/9LwgMBBFmR0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9LwgMBBFmR0?start=166",
       "url": "https://www.youtube.com/watch?v=9LwgMBBFmR0",
-      "duration": "PT265S"
+      "duration": "PT265S",
+      "uploadDate": "2021-07-01T07:14:01-07:00"
     }
   ]
 }
@@ -166,6 +167,8 @@ description: "Defend against bridge escapes from Kuzure Kesa Gatame top. Learn r
 As the defender against the Bridge from Kuzure Kesa Gatame, you are the top player who must maintain your dominant pinning position against explosive escape attempts. Your primary tools are anticipatory weight distribution, dynamic base adjustment, and the ability to convert failed escape attempts into positional advancement. The bridge is your opponent's strongest escape weapon from this position, generating forces that can exceed your body weight, so defeating it requires technique and timing rather than brute force resistance. Skilled defenders learn to read bridge telegraphs before they launch, adjust pressure angles to neutralize directional bridges, and use the space created by bridge attempts to advance to mount or north-south rather than fighting to re-establish the original pin.
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Bottom)
+
+**Other side**: [[Transitions/Bridge from Kuzure Kesa Gatame/Attacker|Bridge from Kuzure Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Bridge from Kuzure Kesa Gatame|Bridge from Kuzure Kesa Gatame]]
 
 </section>
 

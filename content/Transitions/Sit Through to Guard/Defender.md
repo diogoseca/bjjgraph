@@ -165,7 +165,8 @@ description: "How to defend against Sit Through to Guard in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/cs87MxpXdB4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cs87MxpXdB4",
       "url": "https://www.youtube.com/watch?v=cs87MxpXdB4",
-      "duration": "PT127S"
+      "duration": "PT127S",
+      "uploadDate": "2021-10-16T06:29:00-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against Sit Through to Guard in BJJ. Recognition cue
 Defending the Sit Through to Guard requires the turtle top player to recognize early movement cues and prevent the bottom player from completing their hip rotation into guard recovery. The sit through is one of the most common turtle escapes, and allowing it to succeed means surrendering your attacking position and ending up inside your opponent's guard where they hold offensive advantage. Effective defense begins with proper weight distribution that denies the forward commitment the bottom player needs to initiate, combined with grip control that prevents the framing arm from creating separation. The defender must balance maintaining offensive pressure on the turtle with staying mobile enough to follow lateral movement, avoiding the common trap of overcommitting weight that actually enables the escape. Understanding the mechanical requirements of the sit through allows the top player to systematically deny each component: removing posting space, controlling the far arm, and maintaining hip-to-hip connection that prevents the rotation from completing.
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Bottom)
+
+**Other side**: [[Transitions/Sit Through to Guard/Attacker|Sit Through to Guard as the attacker]] · **Both sides**: [[Transitions/Sit Through to Guard|Sit Through to Guard]]
 
 </section>
 

@@ -173,7 +173,8 @@ description: "Defend against the mat return from standing rear clinch. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/iyCDzxNfthI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iyCDzxNfthI",
       "url": "https://www.youtube.com/watch?v=iyCDzxNfthI",
-      "duration": "PT140S"
+      "duration": "PT140S",
+      "uploadDate": "2020-03-20T15:23:03-07:00"
     }
   ]
 }
@@ -190,6 +191,8 @@ As the defender against the mat return, your primary challenge is preventing the
 The defensive hierarchy follows a strict sequence: first, recognize the mat return attempt through grip tightening and hip positioning cues before the descent begins; second, widen your base and drive hips forward to resist being pulled down; third, if the descent begins, fight to turn and face the opponent during the fall; fourth, if you reach the ground, immediately address hook attempts by controlling leg placement and hip positioning. Each phase has progressively lower success probability, so early recognition and base defense are critical. The goal is not necessarily to escape the rear clinch entirely but to prevent the opponent from achieving the transition to ground back control, which dramatically increases their submission threat.
 
 **Opponent's Starting Position**: [[Positions/Standing Rear Clinch]] (Top)
+
+**Other side**: [[Transitions/Mat Return from Standing Rear Clinch/Attacker|Mat Return from Standing Rear Clinch as the attacker]] · **Both sides**: [[Transitions/Mat Return from Standing Rear Clinch|Mat Return from Standing Rear Clinch]]
 
 </section>
 

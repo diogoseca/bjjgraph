@@ -51,7 +51,8 @@ description: "Master the Butterfly Smash pass in BJJ. Collapse butterfly hooks w
       "thumbnailUrl": "https://i.ytimg.com/vi/QdBw7GodM3A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QdBw7GodM3A",
       "url": "https://www.youtube.com/watch?v=QdBw7GodM3A",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2017-01-04T09:00:01-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Butterfly Smash pass in BJJ. Collapse butterfly hooks w
       "thumbnailUrl": "https://i.ytimg.com/vi/CC1Nor7kuS4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CC1Nor7kuS4",
       "url": "https://www.youtube.com/watch?v=CC1Nor7kuS4",
-      "duration": "PT127S"
+      "duration": "PT127S",
+      "uploadDate": "2023-03-12T17:09:00-07:00"
     }
   ]
 }

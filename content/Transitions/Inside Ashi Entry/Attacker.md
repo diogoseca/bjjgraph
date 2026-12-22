@@ -180,6 +180,8 @@ Inside Ashi Entry is a fundamental transition in modern leg lock systems that es
 
 **From Position**: [[Positions/Open Guard]] (Bottom)
 
+**Other side**: [[Transitions/Inside Ashi Entry/Defender|Inside Ashi Entry as the defender]] · **Both sides**: [[Transitions/Inside Ashi Entry|Inside Ashi Entry]]
+
 </section>
 
 

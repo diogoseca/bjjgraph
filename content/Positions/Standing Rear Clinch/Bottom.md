@@ -152,7 +152,8 @@ description: "Escape the Standing Rear Clinch in BJJ. Defensive guide to survivi
       "thumbnailUrl": "https://i.ytimg.com/vi/aW0nNv2UWh0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aW0nNv2UWh0",
       "url": "https://www.youtube.com/watch?v=aW0nNv2UWh0",
-      "duration": "PT170S"
+      "duration": "PT170S",
+      "uploadDate": "2023-01-04T21:42:48-08:00"
     },
     {
       "@type": "VideoObject",
@@ -162,7 +163,8 @@ description: "Escape the Standing Rear Clinch in BJJ. Defensive guide to survivi
       "thumbnailUrl": "https://i.ytimg.com/vi/DFXdqByRxNg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DFXdqByRxNg",
       "url": "https://www.youtube.com/watch?v=DFXdqByRxNg",
-      "duration": "PT318S"
+      "duration": "PT318S",
+      "uploadDate": "2023-03-04T08:00:14-08:00"
     }
   ]
 }
@@ -179,6 +181,8 @@ Standing Rear Clinch Bottom is the urgent defensive position you occupy when an 
 The defensive priority sequence is strict and non-negotiable: protect the neck first, attack the grip second, lower the base third, and only then create the hip angle that lets you switch or turn to face the opponent. Skipping ahead—reaching for legs while a choking arm is live, or spinning before the grip is compromised—is the single most common way bottom players turn a recoverable position into a finished one. Because the opponent's control rests on three pillars (their locked grip, their chest-to-back pressure, and their hip alignment behind you), breaking any one pillar cascades into weakening the others and opens your escape window.
 
 Time is the defining constraint. Every second the opponent spends consolidating—settling their weight, offsetting their hips, deepening a seatbelt—shrinks your odds dramatically, which is why elite defense is proactive hand-fighting and immediate level change rather than waiting to feel what the attacker does. For the serious no-gi and MMA competitor this is a must-own skill set, since standing back exposure happens constantly off failed shots, scrambles, and guard-pull attempts; the ability to reliably escape here is what prevents a momentary lapse from becoming a match-ending sequence through the rear naked choke or a completed back take.
+
+**Other side**: [[Positions/Standing Rear Clinch/Top|Standing Rear Clinch from the top]] · **Both sides**: [[Positions/Standing Rear Clinch|Standing Rear Clinch]]
 
 </section>
 
@@ -262,7 +266,7 @@ Time is the defining constraint. Every second the opponent spends consolidating�
 <p class="section-subtitle">What should you do from Standing Rear Clinch (Bottom)?</p>
 
 **If the opponent has a live seatbelt with the choking arm crossing your neck:**
-- Execute **[[Two-on-one neck defense and grip strip/Attacker|Two-on-one neck defense and grip strip]]** → [[Positions/Standing Rear Clinch]] (Probability: 60%)
+- Execute **Two-on-one neck defense and grip strip** → [[Positions/Standing Rear Clinch]] (Probability: 60%)
 - Execute **[[Transitions/Standing Switch from Rear Clinch/Attacker|Standing Switch from Rear Clinch]]** → [[Positions/Clinch]] (Probability: 35%)
 
 
@@ -273,7 +277,7 @@ Time is the defining constraint. Every second the opponent spends consolidating�
 
 **If the opponent drives forward aggressively to force you down to the mat:**
 - Execute **[[Transitions/Snap Down to Front Headlock/Attacker|Snap Down to Front Headlock]]** → [[Positions/Front Headlock]] (Probability: 50%)
-- Execute **[[Sprawl and hip-down to defend the mat return/Attacker|Sprawl and hip-down to defend the mat return]]** → [[Positions/Standing Rear Clinch]] (Probability: 40%)
+- Execute **Sprawl and hip-down to defend the mat return** → [[Positions/Standing Rear Clinch]] (Probability: 40%)
 
 
 **If the opponent's grip loosens or they reach to re-grip a new configuration:**

@@ -191,7 +191,8 @@ description: "Learn to attack the Americana shoulder lock from North-South. Step
       "thumbnailUrl": "https://i.ytimg.com/vi/xwp0G1-2p-Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xwp0G1-2p-Q",
       "url": "https://www.youtube.com/watch?v=xwp0G1-2p-Q",
-      "duration": "PT165S"
+      "duration": "PT165S",
+      "uploadDate": "2022-03-11T21:32:19-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to attack the Americana shoulder lock from North-South. Step
       "thumbnailUrl": "https://i.ytimg.com/vi/nbiGqgXoYxE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nbiGqgXoYxE",
       "url": "https://www.youtube.com/watch?v=nbiGqgXoYxE",
-      "duration": "PT177S"
+      "duration": "PT177S",
+      "uploadDate": "2018-02-17T07:48:41-08:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Learn to attack the Americana shoulder lock from North-South. Step
       "thumbnailUrl": "https://i.ytimg.com/vi/eBD320q32IA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eBD320q32IA",
       "url": "https://www.youtube.com/watch?v=eBD320q32IA",
-      "duration": "PT78S"
+      "duration": "PT78S",
+      "uploadDate": "2023-07-27T15:56:56-07:00"
     }
   ]
 }
@@ -227,6 +230,8 @@ Attacking with the Americana from North-South requires capitalizing on the crush
 
 **From Position**: [[Positions/North-South]] (Top)
 
+
+**Other side**: [[Submissions/Americana/from North-South/Defender|Americana from North-South as the defender]] · **Both sides**: [[Submissions/Americana/from North-South|Americana from North-South]]
 
 </section>
 

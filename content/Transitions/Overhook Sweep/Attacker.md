@@ -185,7 +185,8 @@ description: "How to execute the Overhook Sweep from closed guard in BJJ. Step-b
       "thumbnailUrl": "https://i.ytimg.com/vi/QPL5y0hIVV4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QPL5y0hIVV4",
       "url": "https://www.youtube.com/watch?v=QPL5y0hIVV4",
-      "duration": "PT17S"
+      "duration": "PT17S",
+      "uploadDate": "2021-05-25T13:08:41-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute the Overhook Sweep from closed guard in BJJ. Step-b
       "thumbnailUrl": "https://i.ytimg.com/vi/SONTST7yTT8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SONTST7yTT8",
       "url": "https://www.youtube.com/watch?v=SONTST7yTT8",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2021-07-05T09:57:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "How to execute the Overhook Sweep from closed guard in BJJ. Step-b
       "thumbnailUrl": "https://i.ytimg.com/vi/T_SZtIWwoik/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/T_SZtIWwoik",
       "url": "https://www.youtube.com/watch?v=T_SZtIWwoik",
-      "duration": "PT162S"
+      "duration": "PT162S",
+      "uploadDate": "2022-09-19T06:11:37-07:00"
     }
   ]
 }
@@ -220,6 +223,8 @@ description: "How to execute the Overhook Sweep from closed guard in BJJ. Step-b
 The Overhook Sweep is a fundamental attacking technique from closed guard that capitalizes on controlling one of the opponent's arms with an overhook grip. This sweep is particularly effective when the opponent posts their hand on the mat or extends their arm, creating the opportunity to trap it and use their own base against them. The technique combines off-balancing principles with leverage mechanics to elevate and roll the opponent, transitioning from a bottom position to a dominant top position. The overhook sweep is highly reliable because it works with the opponent's natural defensive reactions - when they post to maintain base, they inadvertently create the exact weakness needed for the sweep. This makes it an excellent choice for practitioners at all levels, from beginners learning fundamental sweeping mechanics to advanced competitors using it as part of a sophisticated closed guard attacking system. The sweep can be executed both in gi and no-gi scenarios, though grip configurations differ slightly between the two contexts.
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Overhook Sweep/Defender|Overhook Sweep as the defender]] · **Both sides**: [[Transitions/Overhook Sweep|Overhook Sweep]]
 
 </section>
 

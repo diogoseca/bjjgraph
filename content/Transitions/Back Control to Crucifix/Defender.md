@@ -162,6 +162,8 @@ The defensive framework operates on three principles: deny the arm extension tha
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
 
+**Other side**: [[Transitions/Back Control to Crucifix/Attacker|Back Control to Crucifix as the attacker]] · **Both sides**: [[Transitions/Back Control to Crucifix|Back Control to Crucifix]]
+
 </section>
 
 

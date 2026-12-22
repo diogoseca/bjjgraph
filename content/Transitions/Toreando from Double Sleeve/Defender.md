@@ -152,6 +152,8 @@ As the defender against the Toreando from Double Sleeve, your primary objective 
 
 **Opponent's Starting Position**: [[Positions/Double Sleeve Guard]] (Top)
 
+**Other side**: [[Transitions/Toreando from Double Sleeve/Attacker|Toreando from Double Sleeve as the attacker]] · **Both sides**: [[Transitions/Toreando from Double Sleeve|Toreando from Double Sleeve]]
+
 </section>
 
 

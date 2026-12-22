@@ -165,7 +165,8 @@ description: "How to defend against the 100% Sweep in BJJ. Recognition cues, def
       "thumbnailUrl": "https://i.ytimg.com/vi/20u9c6mOy4A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/20u9c6mOy4A",
       "url": "https://www.youtube.com/watch?v=20u9c6mOy4A",
-      "duration": "PT775S"
+      "duration": "PT775S",
+      "uploadDate": "2019-06-20T16:00:56-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against the 100% Sweep in BJJ. Recognition cues, def
 Defending the 100% Sweep requires the top player in closed guard to recognize the arm trap and hip angle setup before the sweep reaches its point of no return. The 100% Sweep is dangerous precisely because it chains into submissions when defended improperly, so your defensive strategy must address the arm isolation without creating new vulnerabilities. The core defensive principle is maintaining strong posture and preventing your arm from being pinned across the opponent's centerline, as this arm trap is the single indispensable element of the sweep. If your arm gets trapped, you must act immediately to recover it or widen your base before they generate the hip drive that completes the roll. Understanding the mechanical requirements of this sweep allows you to disrupt the technique at multiple stages, from denying the initial arm trap through resisting the final rolling motion.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/100% Sweep/Attacker|100% Sweep as the attacker]] · **Both sides**: [[Transitions/100% Sweep|100% Sweep]]
 
 </section>
 

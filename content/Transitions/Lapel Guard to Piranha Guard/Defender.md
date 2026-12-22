@@ -160,6 +160,8 @@ Defending the Transition to Piranha Guard requires recognizing the brief window 
 
 **Opponent's Starting Position**: [[Positions/Lapel Guard]] (Bottom)
 
+**Other side**: [[Transitions/Lapel Guard to Piranha Guard/Attacker|Lapel Guard to Piranha Guard as the attacker]] · **Both sides**: [[Transitions/Lapel Guard to Piranha Guard|Lapel Guard to Piranha Guard]]
+
 </section>
 
 

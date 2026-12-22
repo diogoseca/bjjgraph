@@ -191,7 +191,8 @@ description: "Complete guide to executing the Smash Pass from X-Guard. Learn pre
       "thumbnailUrl": "https://i.ytimg.com/vi/A8bgvt7zi10/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/A8bgvt7zi10?start=95",
       "url": "https://www.youtube.com/watch?v=A8bgvt7zi10",
-      "duration": "PT271S"
+      "duration": "PT271S",
+      "uploadDate": "2016-08-02T09:40:19-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete guide to executing the Smash Pass from X-Guard. Learn pre
 The attacker in the Smash Pass from X-Guard is the top player who commits their weight downward through the X-Guard structure to collapse the bottom player's hooks and advance to side control. Success requires understanding the precise moment to commit weight, the correct angle of pressure application, and the systematic progression from initial hook destruction through final pass consolidation. The attacker must balance aggressive forward pressure with sufficient base to prevent being swept during the commitment phase, making timing and weight distribution the two most critical skills for this technique.
 
 **From Position**: [[Positions/X-Guard]] (Top)
+
+**Other side**: [[Transitions/Smash Pass from X-Guard/Defender|Smash Pass from X-Guard as the defender]] · **Both sides**: [[Transitions/Smash Pass from X-Guard|Smash Pass from X-Guard]]
 
 </section>
 

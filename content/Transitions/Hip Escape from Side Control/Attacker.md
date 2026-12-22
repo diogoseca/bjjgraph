@@ -191,7 +191,8 @@ description: "Learn to execute the hip escape from side control consolidation. S
       "thumbnailUrl": "https://i.ytimg.com/vi/myIsFYohrNA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/myIsFYohrNA",
       "url": "https://www.youtube.com/watch?v=myIsFYohrNA",
-      "duration": "PT32S"
+      "duration": "PT32S",
+      "uploadDate": "2012-11-15T09:38:31-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the hip escape from side control consolidation. S
       "thumbnailUrl": "https://i.ytimg.com/vi/4L25UQntnPg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4L25UQntnPg",
       "url": "https://www.youtube.com/watch?v=4L25UQntnPg",
-      "duration": "PT24S"
+      "duration": "PT24S",
+      "uploadDate": "2022-06-30T11:18:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Learn to execute the hip escape from side control consolidation. S
       "thumbnailUrl": "https://i.ytimg.com/vi/br0-osUjx7c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/br0-osUjx7c",
       "url": "https://www.youtube.com/watch?v=br0-osUjx7c",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2019-06-14T18:01:22-07:00"
     },
     {
       "@type": "VideoObject",
@@ -221,7 +224,8 @@ description: "Learn to execute the hip escape from side control consolidation. S
       "thumbnailUrl": "https://i.ytimg.com/vi/QH9-1I5XqO4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QH9-1I5XqO4",
       "url": "https://www.youtube.com/watch?v=QH9-1I5XqO4",
-      "duration": "PT104S"
+      "duration": "PT104S",
+      "uploadDate": "2023-05-02T17:08:15-07:00"
     }
   ]
 }
@@ -236,6 +240,8 @@ description: "Learn to execute the hip escape from side control consolidation. S
 As the bottom player executing the hip escape from consolidated side control, your objective is to systematically create and exploit space to recover half guard despite the opponent's established pressure and control. This requires a disciplined three-phase approach: frame creation to establish a structural barrier, bridge-and-shrimp to generate directional movement away from the opponent, and knee insertion to establish a guard position that stops the opponent from re-establishing side control. The key distinction between successful and unsuccessful hip escapes lies in the sequential execution of these phases and the patience to wait for genuine timing windows rather than forcing movement against fully settled pressure.
 
 **From Position**: [[Positions/Side Control]] (Bottom)
+
+**Other side**: [[Transitions/Hip Escape from Side Control/Defender|Hip Escape from Side Control as the defender]] · **Both sides**: [[Transitions/Hip Escape from Side Control|Hip Escape from Side Control]]
 
 </section>
 

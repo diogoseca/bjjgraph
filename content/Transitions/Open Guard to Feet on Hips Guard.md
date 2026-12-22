@@ -51,7 +51,8 @@ description: "Master the transition to feet on hips guard in BJJ. Learn setup me
       "thumbnailUrl": "https://i.ytimg.com/vi/yrU-DdcJBgY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yrU-DdcJBgY",
       "url": "https://www.youtube.com/watch?v=yrU-DdcJBgY",
-      "duration": "PT377S"
+      "duration": "PT377S",
+      "uploadDate": "2021-06-01T21:17:03-07:00"
     }
   ]
 }

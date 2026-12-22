@@ -144,6 +144,8 @@ As the defender against Recover Full Guard from Quarter Guard, you are the top p
 
 **Opponent's Starting Position**: [[Positions/Quarter Guard]] (Bottom)
 
+**Other side**: [[Transitions/Recover Full Guard from Quarter Guard/Attacker|Recover Full Guard from Quarter Guard as the attacker]] · **Both sides**: [[Transitions/Recover Full Guard from Quarter Guard|Recover Full Guard from Quarter Guard]]
+
 </section>
 
 

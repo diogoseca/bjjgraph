@@ -191,7 +191,8 @@ description: "How to execute Posture Recovery in BJJ. Step-by-step guide for reg
       "thumbnailUrl": "https://i.ytimg.com/vi/Snz7V8YgV_M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Snz7V8YgV_M",
       "url": "https://www.youtube.com/watch?v=Snz7V8YgV_M",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2017-07-12T13:44:09-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute Posture Recovery in BJJ. Step-by-step guide for reg
 As the top player executing Posture Recovery, your objective is to systematically regain an upright, structurally sound position after your opponent has broken your posture inside their guard. This is fundamentally a defensive technique that transitions into offensive opportunity. The recovery must address grip control, base stability, and submission defense simultaneously. Your posture was broken because the guard player established dominant grips and used their legs to pull your upper body forward and down. Reversing this requires methodical frame establishment, explosive hip drive, and progressive spinal realignment from the hips upward. The technique demands patience and awareness because rushing the recovery exposes you to armbars, triangles, and sweeps that exploit extended arms and compromised balance. Successful recovery immediately shifts the positional dynamic in your favor, removing the guard player's offensive leverage and establishing the foundation for passing sequences.
 
 **From Position**: [[Positions/Closed Guard]] (Top)
+
+**Other side**: [[Transitions/Posture Recovery/Defender|Posture Recovery as the defender]] · **Both sides**: [[Transitions/Posture Recovery|Posture Recovery]]
 
 </section>
 

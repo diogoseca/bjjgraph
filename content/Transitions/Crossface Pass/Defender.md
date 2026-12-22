@@ -157,7 +157,8 @@ description: "How to defend against the Crossface Pass in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/az0WF2YhaNA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/az0WF2YhaNA?start=12",
       "url": "https://www.youtube.com/watch?v=az0WF2YhaNA",
-      "duration": "PT102S"
+      "duration": "PT102S",
+      "uploadDate": "2024-08-03T14:08:06-07:00"
     }
   ]
 }
@@ -174,6 +175,8 @@ Defending the Crossface Pass requires understanding the specific sequence the pa
 The defender's primary objective is to prevent the passer from achieving the flattened, controlled position that makes leg extraction possible. This means winning the underhook battle before the crossface is established, maintaining frames that prevent shoulder pressure from driving you flat, and keeping your hips mobile and angled rather than pinned to the mat. If the crossface is established, the defender must shift to damage control: protecting the far arm from being controlled while working systematically to recover knee shield, create distance, or transition to a more favorable half guard variation like deep half or lockdown that changes the positional dynamic.
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Crossface Pass/Attacker|Crossface Pass as the attacker]] · **Both sides**: [[Transitions/Crossface Pass|Crossface Pass]]
 
 </section>
 

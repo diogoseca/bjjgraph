@@ -171,7 +171,8 @@ description: "How to defend against Berimbolo Entry in BJJ. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/1W6LzmLl5xk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1W6LzmLl5xk",
       "url": "https://www.youtube.com/watch?v=1W6LzmLl5xk",
-      "duration": "PT201S"
+      "duration": "PT201S",
+      "uploadDate": "2020-11-03T05:49:14-08:00"
     }
   ]
 }
@@ -186,6 +187,8 @@ description: "How to defend against Berimbolo Entry in BJJ. Recognition cues, de
 Defending the berimbolo entry requires the top player to recognize the attack early, maintain hip alignment, and shut down the inversion before rotational momentum develops. As the passer facing De La Riva guard, you must understand that the berimbolo threat intensifies the moment the bottom player secures both a deep DLR hook and a far hip grip simultaneously. Your defensive strategy centers on preventing these two control points from working together, denying the forward weight shift the attacker needs to initiate their inversion, and counter-attacking with passing pressure when the berimbolo attempt stalls or fails. Effective berimbolo defense transforms the attacker's commitment into a passing opportunity for you, since the inversion leaves the bottom player temporarily unable to retain guard if the rotation is stopped mid-movement.
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard]] (Bottom)
+
+**Other side**: [[Transitions/Berimbolo Entry/Attacker|Berimbolo Entry as the attacker]] · **Both sides**: [[Transitions/Berimbolo Entry|Berimbolo Entry]]
 
 </section>
 

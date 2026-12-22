@@ -173,7 +173,8 @@ description: "Learn to defend the Kimura from Crab Ride in BJJ. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/ZmxCd-zmc_w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZmxCd-zmc_w?start=32",
       "url": "https://www.youtube.com/watch?v=ZmxCd-zmc_w",
-      "duration": "PT131S"
+      "duration": "PT131S",
+      "uploadDate": "2018-08-01T00:58:44-07:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "Learn to defend the Kimura from Crab Ride in BJJ. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/OvuDKG0XUao/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OvuDKG0XUao?start=21",
       "url": "https://www.youtube.com/watch?v=OvuDKG0XUao",
-      "duration": "PT154S"
+      "duration": "PT154S",
+      "uploadDate": "2016-01-18T13:26:59-08:00"
     }
   ]
 }
@@ -198,6 +200,8 @@ description: "Learn to defend the Kimura from Crab Ride in BJJ. Recognition cues
 Defending the Kimura from Crab Ride requires immediate recognition and decisive action before the figure-four grip is consolidated. The defender's primary advantage is that the attacker must release some positional control to pursue the arm attack, creating brief but exploitable windows for escape. The critical defensive phase occurs between the moment the attacker releases their upper body grip to reach for the wrist and the moment they complete the figure-four threading. During this window, the defender must either retract the arm forcefully, turn into the attacker to disrupt the angle, or create enough explosive movement to break the grip sequence entirely. Once the figure-four is locked and the attacker begins transitioning to Kimura Trap, defensive options decrease dramatically and the situation becomes a survival problem rather than a prevention problem.
 
 **Opponent's Starting Position**: [[Positions/Crab Ride]] (Top)
+
+**Other side**: [[Transitions/Kimura from Crab Ride/Attacker|Kimura from Crab Ride as the attacker]] · **Both sides**: [[Transitions/Kimura from Crab Ride|Kimura from Crab Ride]]
 
 </section>
 

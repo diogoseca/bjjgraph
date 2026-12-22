@@ -165,7 +165,8 @@ description: "Defend against the omoplata from Russian Leg Lasso. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/ocIHY3jBYIQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ocIHY3jBYIQ",
       "url": "https://www.youtube.com/watch?v=ocIHY3jBYIQ",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-05-26T17:17:44-07:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending the omoplata from Russian Leg Lasso requires recognizing the attack ea
 
 **Opponent's Starting Position**: [[Positions/Lasso Guard/Russian Leg Lasso]] (Bottom)
 
+
+**Other side**: [[Submissions/Omoplata/from Russian Leg Lasso/Attacker|Omoplata from Russian Leg Lasso as the attacker]] · **Both sides**: [[Submissions/Omoplata/from Russian Leg Lasso|Omoplata from Russian Leg Lasso]]
 
 </section>
 

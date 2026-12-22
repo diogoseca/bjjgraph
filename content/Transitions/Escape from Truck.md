@@ -51,7 +51,8 @@ description: "Master the Escape from Truck position in BJJ. Complete guide cover
       "thumbnailUrl": "https://i.ytimg.com/vi/TSUbl6HmLiw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TSUbl6HmLiw",
       "url": "https://www.youtube.com/watch?v=TSUbl6HmLiw",
-      "duration": "PT181S"
+      "duration": "PT181S",
+      "uploadDate": "2018-05-21T14:41:23-07:00"
     }
   ]
 }

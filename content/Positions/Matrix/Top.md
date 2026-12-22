@@ -170,7 +170,8 @@ description: "Defend against Matrix back take attempts from top position. Strate
       "thumbnailUrl": "https://i.ytimg.com/vi/QCEdvqfWZMI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QCEdvqfWZMI",
       "url": "https://www.youtube.com/watch?v=QCEdvqfWZMI",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2023-07-20T06:59:23-07:00"
     }
   ]
 }
@@ -195,6 +196,8 @@ Strategically, the best Matrix defense is offensive pressure. When constantly th
 The position also requires understanding the relationship between Matrix defense and overall top game strategy. Defending the Matrix often requires base widening and weight distribution that can compromise passing efficiency. Top players must balance Matrix defense with their offensive objectives, sometimes accepting slightly slower passing progressions to maintain security against back take attempts.
 
 Physically, Matrix defense demands excellent balance, responsive base adjustments, and sometimes explosive counter-movements. Top players must develop the ability to rapidly widen base, shift weight distribution, and maintain stability against rotational forces. This requires specific conditioning focused on lateral stability and reactive movement patterns.
+
+**Other side**: [[Positions/Matrix/Bottom|Matrix from the bottom]] · **Both sides**: [[Positions/Matrix|Matrix]]
 
 </section>
 

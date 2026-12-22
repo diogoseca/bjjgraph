@@ -161,6 +161,8 @@ Defending the Crotch Ripper requires understanding that this compression submiss
 **Opponent's Starting Position**: [[Positions/Half Guard/Lockdown]] (Bottom)
 
 
+**Other side**: [[Submissions/Crotch Ripper/from Lockdown/Attacker|Crotch Ripper from Lockdown as the attacker]] · **Both sides**: [[Submissions/Crotch Ripper/from Lockdown|Crotch Ripper from Lockdown]]
+
 </section>
 
 

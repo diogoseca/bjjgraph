@@ -197,7 +197,8 @@ description: "Master the Stack Pass from Spider Guard as the passer. Learn timin
       "thumbnailUrl": "https://i.ytimg.com/vi/Flp_LvZE1YE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Flp_LvZE1YE",
       "url": "https://www.youtube.com/watch?v=Flp_LvZE1YE",
-      "duration": "PT76S"
+      "duration": "PT76S",
+      "uploadDate": "2016-02-17T11:47:46-08:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Master the Stack Pass from Spider Guard as the passer. Learn timin
 As the attacker executing the Stack Pass from Spider Guard, your role is to recognize and exploit the precise moment when the spider guard bottom player commits to a submission entry or aggressive sweep. The key insight is that spider guard attacks require the bottom player to release foot pressure from your biceps and elevate their hips—the very actions that remove their primary defensive tools. Your success depends on converting that brief window of reduced guard integrity into a committed forward drive that compresses the bottom player onto their neck and shoulders, eliminating their hip mobility and framing ability. The stack pass rewards patience in the initial spider guard engagement followed by explosive commitment when the opening appears. You must transition from systematic grip fighting to aggressive forward pressure the instant you recognize the trigger, then methodically walk around the stacked opponent to complete the pass to side control.
 
 **From Position**: [[Positions/Spider Guard]] (Top)
+
+**Other side**: [[Transitions/Stack Pass from Spider/Defender|Stack Pass from Spider as the defender]] · **Both sides**: [[Transitions/Stack Pass from Spider|Stack Pass from Spider]]
 
 </section>
 

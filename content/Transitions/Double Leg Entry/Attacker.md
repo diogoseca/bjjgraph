@@ -185,7 +185,8 @@ description: "How to execute Double Leg Entry in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/maSM-KwV4AM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/maSM-KwV4AM",
       "url": "https://www.youtube.com/watch?v=maSM-KwV4AM",
-      "duration": "PT33S"
+      "duration": "PT33S",
+      "uploadDate": "2019-04-08T18:39:58-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Double Leg Entry in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/wxNAEByjOoA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wxNAEByjOoA",
       "url": "https://www.youtube.com/watch?v=wxNAEByjOoA",
-      "duration": "PT82S"
+      "duration": "PT82S",
+      "uploadDate": "2013-03-03T17:27:14-08:00"
     }
   ]
 }
@@ -212,6 +214,8 @@ The Double Leg Entry from the attacker's perspective is about creating the condi
 Successful attackers develop an acute sense of timing that allows them to recognize the micro-windows when an opponent's weight shifts forward, their hands are occupied, or their attention is directed elsewhere. These windows are often created deliberately through grip fighting, feints, and upper body attacks that force defensive reactions. The attacker who can manufacture these openings rather than waiting for them becomes dangerous from any standing engagement.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Double Leg Entry/Defender|Double Leg Entry as the defender]] · **Both sides**: [[Transitions/Double Leg Entry|Double Leg Entry]]
 
 </section>
 

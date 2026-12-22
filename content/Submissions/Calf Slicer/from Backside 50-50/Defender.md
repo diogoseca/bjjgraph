@@ -159,7 +159,8 @@ description: "Defend the calf slicer from backside 50-50 with early recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/UIaZYXwrDJM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UIaZYXwrDJM",
       "url": "https://www.youtube.com/watch?v=UIaZYXwrDJM",
-      "duration": "PT21S"
+      "duration": "PT21S",
+      "uploadDate": "2016-10-24T06:26:50-07:00"
     }
   ]
 }
@@ -175,6 +176,8 @@ Defending the calf slicer from backside 50-50 requires early recognition of the 
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Backside 50-50]] (Top)
 
+
+**Other side**: [[Submissions/Calf Slicer/from Backside 50-50/Attacker|Calf Slicer from Backside 50-50 as the attacker]] · **Both sides**: [[Submissions/Calf Slicer/from Backside 50-50|Calf Slicer from Backside 50-50]]
 
 </section>
 

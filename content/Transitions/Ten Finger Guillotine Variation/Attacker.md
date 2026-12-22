@@ -191,7 +191,8 @@ description: "Master the attacking mechanics of the Ten Finger Guillotine Variat
       "thumbnailUrl": "https://i.ytimg.com/vi/bl3qgsV-l04/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bl3qgsV-l04",
       "url": "https://www.youtube.com/watch?v=bl3qgsV-l04",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2018-10-03T14:41:17-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the attacking mechanics of the Ten Finger Guillotine Variat
 The Ten Finger Guillotine Variation from the attacker's perspective requires precise grip mechanics, positional stability, and timing. The attacker must manage the inherent risk of releasing an established grip to reconfigure into the interlaced ten-finger position, balancing the potential for a higher-percentage finish against the vulnerability created during transition. Successful execution demands that the attacker maintain constant hip pressure and head control throughout the grip change, using body weight and sprawl to compensate for the momentary loss of hand control. The ten finger grip, once locked, provides exceptional squeezing power and durability—the interlaced structure strengthens under load and resists hand-fighting attempts, making it a powerful finishing tool when properly applied from top guillotine control.
 
 **From Position**: [[Positions/Guillotine Control]] (Top)
+
+**Other side**: [[Transitions/Ten Finger Guillotine Variation/Defender|Ten Finger Guillotine Variation as the defender]] · **Both sides**: [[Transitions/Ten Finger Guillotine Variation|Ten Finger Guillotine Variation]]
 
 </section>
 

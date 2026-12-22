@@ -197,7 +197,8 @@ description: "Learn to execute the Smash from Knee Shield as the attacking passe
       "thumbnailUrl": "https://i.ytimg.com/vi/_9l1Lc6Zgqg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_9l1Lc6Zgqg?start=168",
       "url": "https://www.youtube.com/watch?v=_9l1Lc6Zgqg",
-      "duration": "PT679S"
+      "duration": "PT679S",
+      "uploadDate": "2025-03-07T07:15:06-08:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Learn to execute the Smash from Knee Shield as the attacking passe
 Playing as the attacker in the Smash from Knee Shield, your objective is to systematically collapse the opponent's defensive shin frame using angled pressure and grip control. The technique demands patience—rushing into the shield generates counterproductive force that the bottom player can redirect into sweeps. Success depends on establishing crossface control, securing the knee shield ankle, and driving compressive pressure from a 45-degree angle that bypasses the shield's strongest resistance axis. The smash transitions you from the stalled knee shield top position into standard half guard top where your full passing arsenal becomes available, making it an essential gateway technique in the pressure passing system.
 
 **From Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Top)
+
+**Other side**: [[Transitions/Smash from Knee Shield/Defender|Smash from Knee Shield as the defender]] · **Both sides**: [[Transitions/Smash from Knee Shield|Smash from Knee Shield]]
 
 </section>
 

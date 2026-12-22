@@ -178,7 +178,8 @@ description: "How to enter Toe Hold Control from Ashi Garami in BJJ. Attacker gu
       "thumbnailUrl": "https://i.ytimg.com/vi/tUKGafnOlJo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tUKGafnOlJo",
       "url": "https://www.youtube.com/watch?v=tUKGafnOlJo",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2018-07-05T11:23:41-07:00"
     }
   ]
 }
@@ -200,6 +201,8 @@ The entry is most reliable as a reaction rather than a forced setup. When the de
 Because the toe hold attacks ligaments quickly, control discipline matters more than speed. Establish the figure-four and the knee-line control completely before adding any rotational tension, then apply pressure progressively so your partner has a clear, early tap window. Rushing the rotation before the foot is fully isolated is both the most common failure and the most common cause of injury in this transition.
 
 **From Position**: [[Positions/Ashi Garami]] (Bottom)
+
+**Other side**: [[Transitions/Ashi Garami to Toe Hold Control/Defender|Ashi Garami to Toe Hold Control as the defender]] · **Both sides**: [[Transitions/Ashi Garami to Toe Hold Control|Ashi Garami to Toe Hold Control]]
 
 </section>
 

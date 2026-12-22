@@ -157,7 +157,8 @@ description: "Defend and counter the Step Over pass from X-Guard. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/kfBDdx0t_fo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kfBDdx0t_fo",
       "url": "https://www.youtube.com/watch?v=kfBDdx0t_fo",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2011-03-31T10:55:34-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Defend and counter the Step Over pass from X-Guard. Recognition cu
 As the defender in X-Guard bottom when the top player attempts the Step Over pass, your primary objective is to maintain your guard structure and prevent the pass from reaching side control. The Step Over is a timing-based pass that exploits momentary weaknesses in your hook depth and grip control, meaning your best defense begins before the step over is initiated by maintaining deep hooks and strong ankle grips. When the step over does begin, you have a narrow but valuable window to either re-engage your hooks, transition to an alternative guard, or counter-sweep the top player while they balance on a single leg. Understanding the top player's mechanical vulnerabilities during the step over allows you to transform their passing attempt into your offensive opportunity.
 
 **Opponent's Starting Position**: [[Positions/X-Guard]] (Top)
+
+**Other side**: [[Transitions/Step Over from X-Guard/Attacker|Step Over from X-Guard as the attacker]] · **Both sides**: [[Transitions/Step Over from X-Guard|Step Over from X-Guard]]
 
 </section>
 

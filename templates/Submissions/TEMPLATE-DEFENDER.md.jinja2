@@ -121,8 +121,11 @@ description: "{{ defender.description }}"
 {# --- Film study clips: curated by scripts/source_clips.py, never AI-authored --- #}
 {%- set film_clips = defender.clips if defender.clips is defined and defender.clips else [] %}
 {%- set film_context = name ~ " (Defender)" %}
+{#- Markup only: an item without its upload date is invalid, so a dateless clip emits none
+    (scripts/check_video_items.py). The visible film-study section below keeps every clip. #}
+{%- set dated_clips = film_clips | selectattr("upload_date") | list %}
 
-{% if film_clips %}
+{% if dated_clips %}
 <!-- Schema Markup - VideoObject (curated film-study clips) -->
 <script type="application/ld+json">
 {
@@ -130,7 +133,7 @@ description: "{{ defender.description }}"
   "@type": "ItemList",
   "name": {{ (film_context ~ " — Film Study") | tojson }},
   "itemListElement": [
-    {%- for clip in film_clips %}
+    {%- for clip in dated_clips %}
     {
       "@type": "VideoObject",
       "position": {{ loop.index }},
@@ -141,10 +144,8 @@ description: "{{ defender.description }}"
       "url": {{ ("https://www.youtube.com/watch?v=" ~ clip.id) | tojson }}
       {%- if clip.duration %},
       "duration": {{ ("PT" ~ (clip.duration) ~ "S") | jsonstr }}
-      {%- endif %}
-      {%- if clip.upload_date %},
+      {%- endif %},
       "uploadDate": {{ clip.upload_date | tojson }}
-      {%- endif %}
     }{{ "," if not loop.last else "" }}
     {%- endfor %}
   ]
@@ -178,6 +179,9 @@ description: "{{ defender.description }}"
 {% if from_position is defined and from_position -%}
 **Opponent's Starting Position**: [[{{ resolve(from_position.split('/')[0]) }}]] ({{ from_position.split('/')[1] if '/' in from_position else '' }})
 {% endif %}
+
+{# LINKS1 (v1.411.0): the way to the other role and to the hub. Until then a role page linked neither. -#}
+**Other side**: [[{{ content_path }}/Attacker|{{ name }} as the attacker]] · **Both sides**: [[{{ content_path }}|{{ name }}]]
 
 </section>
 

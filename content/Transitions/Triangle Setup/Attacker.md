@@ -191,7 +191,8 @@ description: "How to execute Triangle Setup in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/CEPp45IenVw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CEPp45IenVw",
       "url": "https://www.youtube.com/watch?v=CEPp45IenVw",
-      "duration": "PT202S"
+      "duration": "PT202S",
+      "uploadDate": "2017-09-20T13:41:12-07:00"
     }
   ]
 }
@@ -208,6 +209,8 @@ The Triangle Setup is a fundamental attacking sequence from closed guard that es
 The triangle setup demonstrates the principle of using the opponent's defensive structure against them — their posting arm becomes the trapped limb, and their attempt to maintain base provides the opening for angle creation. This technique serves as a gateway to multiple attacking options including the triangle choke itself, omoplata transitions, armbar variations, and back take opportunities. Mastering the setup phase dramatically increases submission success rates across all skill levels and forms the foundation of a dangerous guard game.
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Triangle Setup/Defender|Triangle Setup as the defender]] · **Both sides**: [[Transitions/Triangle Setup|Triangle Setup]]
 
 </section>
 

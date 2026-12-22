@@ -185,7 +185,8 @@ description: "How to execute the Underhook Sweep from Butterfly Guard in BJJ. At
       "thumbnailUrl": "https://i.ytimg.com/vi/VasQ_iEEnW4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VasQ_iEEnW4",
       "url": "https://www.youtube.com/watch?v=VasQ_iEEnW4",
-      "duration": "PT36S"
+      "duration": "PT36S",
+      "uploadDate": "2026-09-17T13:04:19-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute the Underhook Sweep from Butterfly Guard in BJJ. At
       "thumbnailUrl": "https://i.ytimg.com/vi/pgirRo7keLo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pgirRo7keLo",
       "url": "https://www.youtube.com/watch?v=pgirRo7keLo",
-      "duration": "PT162S"
+      "duration": "PT162S",
+      "uploadDate": "2023-09-14T09:00:43-07:00"
     }
   ]
 }
@@ -210,6 +212,8 @@ description: "How to execute the Underhook Sweep from Butterfly Guard in BJJ. At
 From butterfly guard bottom, the underhook sweep is the seated player's most controlling reversal because it removes the opponent's upper body from the equation before the elevation even begins. Securing a deep underhook to the far hip glues the opponent's shoulder line to yours so that when you load their weight onto your butterfly hook and fall to your underhook-side shoulder, their entire torso rotates as one unit over the top. Success depends on a strict sequence — underhook depth, an active loaded hook, posture broken to the sweep side, then a simultaneous fall-and-elevate — followed immediately by coming up on top into side control. Executed well it both reverses position and feeds a web of follow-up attacks when the opponent defends.
 
 **From Position**: [[Positions/Butterfly Guard]] (Bottom)
+
+**Other side**: [[Transitions/Underhook Sweep/Defender|Underhook Sweep as the defender]] · **Both sides**: [[Transitions/Underhook Sweep|Underhook Sweep]]
 
 </section>
 

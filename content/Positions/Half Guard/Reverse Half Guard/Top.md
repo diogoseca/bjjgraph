@@ -170,7 +170,8 @@ description: "Master Reverse Half Guard Top in BJJ. Complete guide covering cont
       "thumbnailUrl": "https://i.ytimg.com/vi/ykTaOFB2fTc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ykTaOFB2fTc",
       "url": "https://www.youtube.com/watch?v=ykTaOFB2fTc",
-      "duration": "PT632S"
+      "duration": "PT632S",
+      "uploadDate": "2015-02-20T08:17:01-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Reverse Half Guard Top in BJJ. Complete guide covering cont
       "thumbnailUrl": "https://i.ytimg.com/vi/4mHVpST5lLw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4mHVpST5lLw",
       "url": "https://www.youtube.com/watch?v=4mHVpST5lLw",
-      "duration": "PT86S"
+      "duration": "PT86S",
+      "uploadDate": "2018-01-22T20:36:30-08:00"
     }
   ]
 }
@@ -195,6 +197,8 @@ description: "Master Reverse Half Guard Top in BJJ. Complete guide covering cont
 Reverse Half Guard Top occurs when the passer has successfully circled behind the bottom player's half guard, trapping their leg from behind. This advantageous position offers multiple high-percentage passing options, including back takes and leg drag passes. The reverse orientation disrupts the bottom player's traditional half guard defensive structure, making it difficult for them to recover their frames and underhooks. This position is particularly effective because it neutralizes many common half guard escapes and sweeps.
 
 The reverse half guard top position represents a critical moment in passing sequences where the top player has gained a positional advantage but must consolidate it quickly before the bottom player can recover their guard structure. This position commonly arises from backstep movements during traditional half guard passing, or when circling to avoid the lockdown. The key to success is recognizing this as a transitional window of opportunity rather than a static control position. Maintaining heavy hip and chest pressure while reading whether the opponent turns in or flattens away determines whether you finish with a back take or a clean pass to side control.
+
+**Other side**: [[Positions/Half Guard/Reverse Half Guard/Bottom|Reverse Half Guard from the bottom]] · **Both sides**: [[Positions/Half Guard/Reverse Half Guard|Reverse Half Guard]]
 
 </section>
 

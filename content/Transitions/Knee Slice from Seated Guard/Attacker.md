@@ -191,7 +191,8 @@ description: "Learn to execute the knee slice pass from seated guard in BJJ. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/Op44Sijyotw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Op44Sijyotw",
       "url": "https://www.youtube.com/watch?v=Op44Sijyotw",
-      "duration": "PT140S"
+      "duration": "PT140S",
+      "uploadDate": "2023-01-10T08:51:19-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Learn to execute the knee slice pass from seated guard in BJJ. Ste
 The knee slice from seated guard is executed by the passer standing or kneeling over the seated guard player. Your objective is to drive your lead knee diagonally across the opponent's thigh line while establishing upper body control to advance past their leg defense. This technique requires precise grip-to-drive coordination: the grips must be set before the knee moves, and the crossface must arrive with the knee. Success depends on reading the opponent's weight distribution and timing the entry during their transitions rather than forcing through static defenses. The knee slice converts the open-distance seated guard into a pressure-based half guard position where your weight and angle provide systematic passing advantages.
 
 **From Position**: [[Positions/Seated Guard]] (Top)
+
+**Other side**: [[Transitions/Knee Slice from Seated Guard/Defender|Knee Slice from Seated Guard as the defender]] · **Both sides**: [[Transitions/Knee Slice from Seated Guard|Knee Slice from Seated Guard]]
 
 </section>
 

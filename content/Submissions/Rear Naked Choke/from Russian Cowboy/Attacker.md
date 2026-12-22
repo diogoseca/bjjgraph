@@ -191,7 +191,8 @@ description: "Learn to attack with the Rear Naked Choke from Russian Cowboy. Set
       "thumbnailUrl": "https://i.ytimg.com/vi/8tdVE2zgjXw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8tdVE2zgjXw?start=36",
       "url": "https://www.youtube.com/watch?v=8tdVE2zgjXw",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2020-07-16T12:59:10-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ The Rear Naked Choke from Russian Cowboy demands precise grip management during 
 
 **From Position**: [[Positions/Russian Cowboy]] (Top)
 
+
+**Other side**: [[Submissions/Rear Naked Choke/from Russian Cowboy/Defender|Rear Naked Choke from Russian Cowboy as the defender]] · **Both sides**: [[Submissions/Rear Naked Choke/from Russian Cowboy|Rear Naked Choke from Russian Cowboy]]
 
 </section>
 

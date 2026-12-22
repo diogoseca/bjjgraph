@@ -191,7 +191,8 @@ description: "Execute the Z-Guard sweep as the bottom player. Step-by-step guide
       "thumbnailUrl": "https://i.ytimg.com/vi/oRHnXDK-xYE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oRHnXDK-xYE",
       "url": "https://www.youtube.com/watch?v=oRHnXDK-xYE",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2020-05-08T17:25:19-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Execute the Z-Guard sweep as the bottom player. Step-by-step guide
 As the attacker executing the Sweep from Z-Guard, your objective is to convert the defensive Z-Guard structure into an offensive sweeping platform that puts you on top in mount. The technique requires coordinating three simultaneous actions: extending the knee shield into the opponent's shoulder to displace their weight, pulling with the underhook to control their upper body trajectory, and driving your hips upward and laterally to complete the off-balancing. Success depends on reading the opponent's weight distribution and timing the sweep when their pressure is committed forward into your knee shield, transforming their own force into the energy that drives the sweep. The sweep is most effective as part of a systematic approach where you threaten multiple attacks from Z-Guard, forcing the opponent into predictable defensive patterns that open sweeping windows.
 
 **From Position**: [[Positions/Z-Guard]] (Bottom)
+
+**Other side**: [[Transitions/Sweep from Z-Guard/Defender|Sweep from Z-Guard as the defender]] · **Both sides**: [[Transitions/Sweep from Z-Guard|Sweep from Z-Guard]]
 
 </section>
 

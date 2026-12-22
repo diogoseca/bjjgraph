@@ -170,7 +170,8 @@ description: "Master armbar control from top position in BJJ. Learn arm isolatio
       "thumbnailUrl": "https://i.ytimg.com/vi/I8f9wkX7n4Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/I8f9wkX7n4Y",
       "url": "https://www.youtube.com/watch?v=I8f9wkX7n4Y",
-      "duration": "PT29S"
+      "duration": "PT29S",
+      "uploadDate": "2022-01-29T09:54:21-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master armbar control from top position in BJJ. Learn arm isolatio
       "thumbnailUrl": "https://i.ytimg.com/vi/BFmncj84lNE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BFmncj84lNE",
       "url": "https://www.youtube.com/watch?v=BFmncj84lNE",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2022-03-19T09:42:14-07:00"
     }
   ]
 }
@@ -199,6 +201,8 @@ This position is characterized by maximum control over the isolated limb while m
 Armbar Control Top is accessible from multiple positions including mount, guard, side control, and back control, making it one of the most versatile and high-percentage submissions in Brazilian Jiu-Jitsu. The position's effectiveness stems from its ability to isolate a single limb while using the entire body's leverage, creating a mechanical advantage that is difficult to overcome even when the opponent recognizes the danger.
 
 Jiu-Jitsu Breakdowns describes an armbar grip-break phase in which the attacker's leg figure-four separates the defender's joined hands while the attacker keeps the arm grips. This is an observation of grip separation; the later finishing configuration is a separate phase whose mechanics the narration does not fully explain. Narration: [Jiu-Jitsu Breakdowns, 12:08.2–12:29.6](https://www.youtube.com/watch?v=9i2nf6N0O-k&t=728s).
+
+**Other side**: [[Positions/Armbar Control/Bottom|Armbar Control from the bottom]] · **Both sides**: [[Positions/Armbar Control|Armbar Control]]
 
 </section>
 
@@ -299,7 +303,7 @@ Jiu-Jitsu Breakdowns describes an armbar grip-break phase in which the attacker'
 
 **If opponent attempts to roll through or turn into the submission:**
 - Execute **[[Transitions/Belly Down Armbar Transition/Attacker|Belly Down Armbar Transition]]** → [[Submissions/Belly Down Armbar]] (Probability: 55%)
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 40%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 40%)
 
 
 **If opponent creates space under hips and attempts to pull arm back toward their body:**

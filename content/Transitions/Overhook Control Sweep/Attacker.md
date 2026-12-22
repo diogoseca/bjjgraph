@@ -197,7 +197,8 @@ description: "Master executing the Overhook Control Sweep from bottom position. 
       "thumbnailUrl": "https://i.ytimg.com/vi/2hc9sl1hEkE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2hc9sl1hEkE",
       "url": "https://www.youtube.com/watch?v=2hc9sl1hEkE",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2022-03-29T08:37:03-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Master executing the Overhook Control Sweep from bottom position. 
 Executing the Overhook Control Sweep requires precise coordination between your overhook grip, hip angle, and leg positioning. The sweep depends on breaking your opponent's base through the overhook side while simultaneously generating upward or rotational force with your legs and hips. Timing is critical: initiating the sweep when your opponent's weight is committed forward or when they are transitioning between positions dramatically increases success rate. Your free hand must actively contribute by controlling their head, collar, or opposite arm to prevent the posting that would stop the sweep. The most common execution error is treating this as an arm-strength technique rather than a full-body coordinated movement. Power generation comes from hip drive and leg elevation while the overhook serves as the directional control mechanism that prevents your opponent from recovering their base.
 
 **From Position**: [[Positions/Overhook Control]] (Bottom)
+
+**Other side**: [[Transitions/Overhook Control Sweep/Defender|Overhook Control Sweep as the defender]] · **Both sides**: [[Transitions/Overhook Control Sweep|Overhook Control Sweep]]
 
 </section>
 

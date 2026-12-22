@@ -185,7 +185,8 @@ description: "Learn to attack with the heel hook from Inside Ashi-Garami includi
       "thumbnailUrl": "https://i.ytimg.com/vi/FfkVEt5YHbY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FfkVEt5YHbY",
       "url": "https://www.youtube.com/watch?v=FfkVEt5YHbY",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2023-10-22T06:48:16-07:00"
     }
   ]
 }
@@ -201,6 +202,8 @@ Attacking the heel hook from Inside Ashi-Garami requires establishing secure leg
 
 **From Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
 
+
+**Other side**: [[Submissions/Heel Hook/from Inside Ashi-Garami/Defender|Heel Hook from Inside Ashi-Garami as the defender]] · **Both sides**: [[Submissions/Heel Hook/from Inside Ashi-Garami|Heel Hook from Inside Ashi-Garami]]
 
 </section>
 

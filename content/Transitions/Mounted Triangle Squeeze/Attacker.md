@@ -191,7 +191,8 @@ description: "Master the mounted triangle squeeze mechanics from the attacker pe
       "thumbnailUrl": "https://i.ytimg.com/vi/XmfEXgOyog4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XmfEXgOyog4?start=53",
       "url": "https://www.youtube.com/watch?v=XmfEXgOyog4",
-      "duration": "PT170S"
+      "duration": "PT170S",
+      "uploadDate": "2019-05-05T12:36:02-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the mounted triangle squeeze mechanics from the attacker pe
 Executing the Mounted Triangle Squeeze requires coordinated action across three mechanical systems: leg compression to close the triangle lock, hip angle adjustment to optimize the choking vector, and upper body control to break the opponent's posture and prevent defensive framing. The attacker leverages gravity and mount weight distribution to amplify squeeze pressure far beyond what is available from guard-based triangles. Success demands patience and systematic tightening rather than explosive muscular effort. The squeeze transforms a positional hold into an imminent submission threat by progressively eliminating all defensive space within the triangle configuration.
 
 **From Position**: [[Positions/Mount/Mounted Triangle]] (Top)
+
+**Other side**: [[Transitions/Mounted Triangle Squeeze/Defender|Mounted Triangle Squeeze as the defender]] · **Both sides**: [[Transitions/Mounted Triangle Squeeze|Mounted Triangle Squeeze]]
 
 </section>
 

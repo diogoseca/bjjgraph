@@ -157,7 +157,8 @@ description: "Defend and escape the belly down armbar from mounted crucifix. Rec
       "thumbnailUrl": "https://i.ytimg.com/vi/AApmPQUUmYI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AApmPQUUmYI",
       "url": "https://www.youtube.com/watch?v=AApmPQUUmYI",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2025-06-04T13:43:50-07:00"
     }
   ]
 }
@@ -173,6 +174,8 @@ Defending the belly down armbar from mounted crucifix requires recognizing the a
 
 **Opponent's Starting Position**: [[Positions/Mount/Mounted Crucifix]] (Top)
 
+
+**Other side**: [[Submissions/Belly Down Armbar/from Mounted Crucifix/Attacker|Belly Down Armbar from Mounted Crucifix as the attacker]] · **Both sides**: [[Submissions/Belly Down Armbar/from Mounted Crucifix|Belly Down Armbar from Mounted Crucifix]]
 
 </section>
 

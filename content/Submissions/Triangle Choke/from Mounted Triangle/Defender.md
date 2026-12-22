@@ -165,7 +165,8 @@ description: "Defend and escape the triangle choke from mounted triangle. Recogn
       "thumbnailUrl": "https://i.ytimg.com/vi/0Cife1Nv_9c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0Cife1Nv_9c?start=158",
       "url": "https://www.youtube.com/watch?v=0Cife1Nv_9c",
-      "duration": "PT427S"
+      "duration": "PT427S",
+      "uploadDate": "2023-04-27T19:31:45-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend and escape the triangle choke from mounted triangle. Recogn
       "thumbnailUrl": "https://i.ytimg.com/vi/sR2rS2dwpNY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sR2rS2dwpNY",
       "url": "https://www.youtube.com/watch?v=sR2rS2dwpNY",
-      "duration": "PT117S"
+      "duration": "PT117S",
+      "uploadDate": "2017-03-22T07:54:41-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Defend and escape the triangle choke from mounted triangle. Recogn
       "thumbnailUrl": "https://i.ytimg.com/vi/szAvJFvIzx4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/szAvJFvIzx4",
       "url": "https://www.youtube.com/watch?v=szAvJFvIzx4",
-      "duration": "PT591S"
+      "duration": "PT591S",
+      "uploadDate": "2013-03-11T16:53:05-07:00"
     }
   ]
 }
@@ -201,6 +204,8 @@ Defending the triangle choke from mounted triangle is among the most challenging
 
 **Opponent's Starting Position**: [[Positions/Mount/Mounted Triangle]] (Top)
 
+
+**Other side**: [[Submissions/Triangle Choke/from Mounted Triangle/Attacker|Triangle Choke from Mounted Triangle as the attacker]] · **Both sides**: [[Submissions/Triangle Choke/from Mounted Triangle|Triangle Choke from Mounted Triangle]]
 
 </section>
 

@@ -184,6 +184,8 @@ The technical requirements for this entry demand precise timing and weight distr
 
 **From Position**: [[Positions/Mount/S Mount]] (Top)
 
+**Other side**: [[Transitions/Mounted Crucifix Entry/Defender|Mounted Crucifix Entry as the defender]] · **Both sides**: [[Transitions/Mounted Crucifix Entry|Mounted Crucifix Entry]]
+
 </section>
 
 

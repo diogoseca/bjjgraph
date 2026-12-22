@@ -165,7 +165,8 @@ description: "How to counter hand fighting defense from back control in BJJ. Mai
       "thumbnailUrl": "https://i.ytimg.com/vi/51cmLSANvsw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/51cmLSANvsw?start=35",
       "url": "https://www.youtube.com/watch?v=51cmLSANvsw",
-      "duration": "PT153S"
+      "duration": "PT153S",
+      "uploadDate": "2025-06-03T18:00:04-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ Effective response to hand fighting requires understanding the grip hierarchy fr
 Advanced back controllers use hand fighting exchanges as opportunities rather than obstacles. Each time the bottom player commits both hands to one arm, their body becomes more vulnerable to positional adjustments, gift wrap entries, and alternative submission angles. By threatening multiple attacks and forcing the bottom player to constantly redirect their hand fighting, you drain their grip endurance and mental energy until defensive errors create finishing opportunities.
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Bottom)
+
+**Other side**: [[Transitions/Hand Fighting from Back/Attacker|Hand Fighting from Back as the attacker]] · **Both sides**: [[Transitions/Hand Fighting from Back|Hand Fighting from Back]]
 
 </section>
 

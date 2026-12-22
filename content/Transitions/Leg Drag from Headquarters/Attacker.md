@@ -191,7 +191,8 @@ description: "Complete attacking guide for the leg drag pass from headquarters. 
       "thumbnailUrl": "https://i.ytimg.com/vi/RZ9cDa-7s1o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RZ9cDa-7s1o?start=22",
       "url": "https://www.youtube.com/watch?v=RZ9cDa-7s1o",
-      "duration": "PT550S"
+      "duration": "PT550S",
+      "uploadDate": "2023-07-10T07:12:13-07:00"
     }
   ]
 }
@@ -208,6 +209,8 @@ Executing the leg drag from headquarters requires converting your existing knee-
 From the attacker's perspective, the leg drag from headquarters is most effective when used as a reaction-based technique rather than a forced entry. Reading the opponent's defensive patterns from headquarters, specifically when they straighten their controlled leg, push with foot-on-hip frames, or create distance with arm frames, provides the optimal timing window. The extended leg is significantly easier to drag than a bent leg because the straight limb provides a longer lever arm and the opponent cannot generate the hip rotation needed to resist the lateral pull. Patience in headquarters to provoke these reactions, followed by explosive execution of the drag, produces the highest success rates.
 
 **From Position**: [[Positions/Headquarters Position]] (Top)
+
+**Other side**: [[Transitions/Leg Drag from Headquarters/Defender|Leg Drag from Headquarters as the defender]] · **Both sides**: [[Transitions/Leg Drag from Headquarters|Leg Drag from Headquarters]]
 
 </section>
 

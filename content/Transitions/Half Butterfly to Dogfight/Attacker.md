@@ -191,7 +191,8 @@ description: "Master executing the Half Butterfly to Dogfight transition. Comple
       "thumbnailUrl": "https://i.ytimg.com/vi/xl67taBKp3g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xl67taBKp3g?start=103",
       "url": "https://www.youtube.com/watch?v=xl67taBKp3g",
-      "duration": "PT362S"
+      "duration": "PT362S",
+      "uploadDate": "2026-06-19T15:48:53-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master executing the Half Butterfly to Dogfight transition. Comple
 As the attacker, you are the bottom player in half butterfly guard working to elevate to the dogfight position. Your primary tools are the deep underhook and the butterfly hook, which must work in concert to generate the upward and forward momentum needed to rise to your knees. The transition demands precise timing—rushing without proper grips results in being flattened, while waiting too long allows the top player to consolidate pressure. Success depends on coordinating the butterfly hook elevation with the underhook drive while maintaining half guard leg control throughout the rise. Once you reach dogfight, you have immediate access to sweeps, back takes, and further transitions that make this one of the highest-value positional improvements from bottom half guard.
 
 **From Position**: [[Positions/Butterfly Guard/Half Butterfly]] (Bottom)
+
+**Other side**: [[Transitions/Half Butterfly to Dogfight/Defender|Half Butterfly to Dogfight as the defender]] · **Both sides**: [[Transitions/Half Butterfly to Dogfight|Half Butterfly to Dogfight]]
 
 </section>
 

@@ -185,7 +185,8 @@ description: "How to execute Kimura on Trapped Arm in BJJ. Attacking perspective
       "thumbnailUrl": "https://i.ytimg.com/vi/ZM7c3zMtPrQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZM7c3zMtPrQ?start=240",
       "url": "https://www.youtube.com/watch?v=ZM7c3zMtPrQ",
-      "duration": "PT320S"
+      "duration": "PT320S",
+      "uploadDate": "2025-09-29T20:15:33-07:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ From a biomechanical perspective, the trapped arm position places the shoulder i
 The Kimura on Trapped Arm serves as both a direct submission threat and a control consolidation tool. Even when the submission doesn't finish, the Kimura grip provides exceptional control that can be used to transition to mounted positions, advance to the crucifix, or set up alternative attacks. Understanding this dual purpose transforms the technique from a one-dimensional submission attempt into a systematic control weapon.
 
 **From Position**: [[Positions/Gift Wrap]] (Top)
+
+**Other side**: [[Transitions/Kimura on Trapped Arm/Defender|Kimura on Trapped Arm as the defender]] · **Both sides**: [[Transitions/Kimura on Trapped Arm|Kimura on Trapped Arm]]
 
 </section>
 

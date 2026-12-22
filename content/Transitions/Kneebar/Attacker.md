@@ -184,6 +184,8 @@ The kneebar from Backside 50-50 integrates seamlessly into modern leg lock syste
 
 **From Position**: [[Positions/Ashi Garami/Backside 50-50]] (Top)
 
+**Other side**: [[Transitions/Kneebar/Defender|Kneebar as the defender]] · **Both sides**: [[Transitions/Kneebar|Kneebar]]
+
 </section>
 
 

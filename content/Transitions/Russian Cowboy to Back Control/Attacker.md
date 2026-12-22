@@ -180,6 +180,8 @@ From the attacker's perspective, the Russian Cowboy to Back Control transition i
 
 **From Position**: [[Positions/Russian Cowboy]] (Top)
 
+**Other side**: [[Transitions/Russian Cowboy to Back Control/Defender|Russian Cowboy to Back Control as the defender]] · **Both sides**: [[Transitions/Russian Cowboy to Back Control|Russian Cowboy to Back Control]]
+
 </section>
 
 

@@ -165,7 +165,8 @@ description: "Aoki Lock from Ashi Garami (defender): Treat an outward-turned foo
       "thumbnailUrl": "https://i.ytimg.com/vi/L417yCl_-dc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/L417yCl_-dc",
       "url": "https://www.youtube.com/watch?v=L417yCl_-dc",
-      "duration": "PT48S"
+      "duration": "PT48S",
+      "uploadDate": "2021-11-11T06:50:27-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Aoki Lock from Ashi Garami (defender): Treat an outward-turned foo
       "thumbnailUrl": "https://i.ytimg.com/vi/AQbJMBiWYfU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AQbJMBiWYfU",
       "url": "https://www.youtube.com/watch?v=AQbJMBiWYfU",
-      "duration": "PT141S"
+      "duration": "PT141S",
+      "uploadDate": "2022-09-22T05:49:52-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Aoki Lock from Ashi Garami (defender): Treat an outward-turned foo
       "thumbnailUrl": "https://i.ytimg.com/vi/cRXsNPAgVLU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cRXsNPAgVLU",
       "url": "https://www.youtube.com/watch?v=cRXsNPAgVLU",
-      "duration": "PT29S"
+      "duration": "PT29S",
+      "uploadDate": "2022-10-16T14:42:59-07:00"
     }
   ]
 }
@@ -211,6 +214,8 @@ If the exchange remains seated after the rotated foot is released, keep an elbow
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami]] (Bottom)
 
+
+**Other side**: [[Submissions/Aoki Lock/from Ashi Garami/Attacker|Aoki Lock from Ashi Garami as the attacker]] · **Both sides**: [[Submissions/Aoki Lock/from Ashi Garami|Aoki Lock from Ashi Garami]]
 
 </section>
 

@@ -165,7 +165,8 @@ description: "How to counter Hip Rotation Defense in BJJ from ankle lock control
       "thumbnailUrl": "https://i.ytimg.com/vi/akB_o9gaNuc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/akB_o9gaNuc",
       "url": "https://www.youtube.com/watch?v=akB_o9gaNuc",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2018-12-24T13:17:05-08:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ As the defender against Hip Rotation Defense, you are the ankle lock attacker wh
 The critical defensive skill is reading which direction your opponent will rotate and preparing your leg configuration to capitalize on that movement. Every rotation direction opens a specific transition pathway. Hip rotation away from you exposes inside ashi garami entries. Hip rotation toward you opens outside ashi garami. Your ability to follow their rotation while maintaining ankle control or smoothly transitioning to a better entanglement position determines whether their escape attempt becomes your advancement opportunity. The best ankle lock attackers treat hip rotation defense not as a threat but as a trigger for systematic position advancement.
 
 **Opponent's Starting Position**: [[Positions/Straight Ankle Lock Control]] (Top)
+
+**Other side**: [[Transitions/Hip Rotation Defense/Attacker|Hip Rotation Defense as the attacker]] · **Both sides**: [[Transitions/Hip Rotation Defense|Hip Rotation Defense]]
 
 </section>
 

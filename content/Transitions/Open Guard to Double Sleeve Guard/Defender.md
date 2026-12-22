@@ -157,7 +157,8 @@ description: "How to defend the Transition to Double Sleeve Guard in BJJ. Grip p
       "thumbnailUrl": "https://i.ytimg.com/vi/eTYDVOtBAYg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eTYDVOtBAYg?start=54",
       "url": "https://www.youtube.com/watch?v=eTYDVOtBAYg",
-      "duration": "PT830S"
+      "duration": "PT830S",
+      "uploadDate": "2020-03-16T15:33:31-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "How to defend the Transition to Double Sleeve Guard in BJJ. Grip p
 As the defender facing an opponent attempting to establish double sleeve guard, your primary objective is to prevent bilateral sleeve grip acquisition while maintaining passing posture and creating advancement opportunities. The critical window for defense is during the grip-fighting phase before both sleeves are secured, as double sleeve guard becomes significantly harder to dismantle once fully established. Your defensive strategy centers on three pillars: grip prevention through arm retraction and wrist rotation, posture maintenance to keep your arms out of gripping range, and capitalizing on the bottom player's grip-focused attention to advance your passing position. Understanding this defense is essential for any passer facing gi-based guard players, as double sleeve guard is one of the most commonly attempted guard establishments in competitive BJJ.
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Bottom)
+
+**Other side**: [[Transitions/Open Guard to Double Sleeve Guard/Attacker|Open Guard to Double Sleeve Guard as the attacker]] · **Both sides**: [[Transitions/Open Guard to Double Sleeve Guard|Open Guard to Double Sleeve Guard]]
 
 </section>
 

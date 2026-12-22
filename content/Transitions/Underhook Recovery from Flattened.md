@@ -51,7 +51,8 @@ description: "Master underhook recovery from flattened half guard in BJJ. Comple
       "thumbnailUrl": "https://i.ytimg.com/vi/zrfHKezxtas/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zrfHKezxtas?start=53",
       "url": "https://www.youtube.com/watch?v=zrfHKezxtas",
-      "duration": "PT261S"
+      "duration": "PT261S",
+      "uploadDate": "2020-05-15T08:02:52-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master underhook recovery from flattened half guard in BJJ. Comple
       "thumbnailUrl": "https://i.ytimg.com/vi/Hq7lPJmjXvU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Hq7lPJmjXvU",
       "url": "https://www.youtube.com/watch?v=Hq7lPJmjXvU",
-      "duration": "PT131S"
+      "duration": "PT131S",
+      "uploadDate": "2018-06-21T12:34:32-07:00"
     }
   ]
 }

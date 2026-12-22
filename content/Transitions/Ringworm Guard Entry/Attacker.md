@@ -185,7 +185,8 @@ description: "How to execute Ringworm Guard Entry in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/DFoCy86fsds/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DFoCy86fsds?start=41",
       "url": "https://www.youtube.com/watch?v=DFoCy86fsds",
-      "duration": "PT422S"
+      "duration": "PT422S",
+      "uploadDate": "2020-04-14T20:23:43-07:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ The strategic value of ringworm lies in its ability to create compounding dilemm
 From a game theory perspective, ringworm represents an investment position. The complexity of establishing the full configuration means higher setup risk compared to basic worm or squid guard, but the payoff is a control position with dramatically higher submission and sweep percentages. Advanced practitioners use ringworm as an endgame configuration, transitioning into it from simpler lapel guards once they've read their opponent's defensive tendencies and identified optimal attack vectors.
 
 **From Position**: [[Positions/Lapel Guard]] (Bottom)
+
+**Other side**: [[Transitions/Ringworm Guard Entry/Defender|Ringworm Guard Entry as the defender]] · **Both sides**: [[Transitions/Ringworm Guard Entry|Ringworm Guard Entry]]
 
 </section>
 

@@ -165,7 +165,8 @@ description: "Complete guide to defending the Butterfly Hook Sweep. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/dtS-yeqGtUM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dtS-yeqGtUM",
       "url": "https://www.youtube.com/watch?v=dtS-yeqGtUM",
-      "duration": "PT113S"
+      "duration": "PT113S",
+      "uploadDate": "2013-04-04T20:23:22-07:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ Defending the Butterfly Hook Sweep requires understanding the three mechanical e
 Recognizing the early warning signs of the sweep setup is critical because the technique has a clear point of no return—once your weight is loaded forward and the angle is established, even expert defenders will be swept by a well-timed execution. Your defensive strategy should prioritize prevention over reaction, denying the setup conditions rather than trying to counter the sweep mid-flight. This means constant attention to your weight distribution, proactive grip fighting, and disciplined base positioning that removes the forward-loaded weight the sweep requires.
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard/Butterfly Hook Control]] (Bottom)
+
+**Other side**: [[Transitions/Butterfly Hook Sweep/Attacker|Butterfly Hook Sweep as the attacker]] · **Both sides**: [[Transitions/Butterfly Hook Sweep|Butterfly Hook Sweep]]
 
 </section>
 

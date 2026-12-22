@@ -165,7 +165,8 @@ description: "How to defend against Back Take from 50-50 in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/3rTUggUmhBk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3rTUggUmhBk",
       "url": "https://www.youtube.com/watch?v=3rTUggUmhBk",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2023-04-16T18:45:37-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The defensive strategy centers on maintaining the ability to turn and face your 
 Advanced defense integrates counter-attacking into the defensive sequence. Rather than purely reacting to the back take, skilled practitioners use the opponent's commitment to the transition as an opportunity to re-attack their legs or reverse position. When your opponent releases their leg entanglement to pursue the back, their own legs become momentarily vulnerable to counter heel hooks and re-entanglement. This counter-offensive mindset transforms defense from a passive survival exercise into an active strategic exchange.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
+
+**Other side**: [[Transitions/Back Take from 50-50/Attacker|Back Take from 50-50 as the attacker]] · **Both sides**: [[Transitions/Back Take from 50-50|Back Take from 50-50]]
 
 </section>
 

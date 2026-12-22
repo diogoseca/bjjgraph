@@ -192,6 +192,8 @@ From reverse mount top, transitioning to side control requires a deliberate hip 
 
 **From Position**: [[Positions/Reverse Mount]] (Top)
 
+**Other side**: [[Transitions/Reverse Mount to Side Control/Defender|Reverse Mount to Side Control as the defender]] · **Both sides**: [[Transitions/Reverse Mount to Side Control|Reverse Mount to Side Control]]
+
 </section>
 
 

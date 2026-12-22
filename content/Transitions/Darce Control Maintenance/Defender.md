@@ -157,7 +157,8 @@ description: "Learn to defend against Darce Control maintenance in BJJ. Systemat
       "thumbnailUrl": "https://i.ytimg.com/vi/k58PT-1jyq0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/k58PT-1jyq0",
       "url": "https://www.youtube.com/watch?v=k58PT-1jyq0",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2020-05-15T09:33:37-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Learn to defend against Darce Control maintenance in BJJ. Systemat
 Defending against Darce Control Maintenance requires immediate recognition that the opponent is settling into a sustained control phase rather than rushing to finish. This distinction matters because the defender's strategy shifts from surviving a sudden choke attempt to systematically dismantling a deliberate positional hold. The maintenance defender must address both the submission threat and the positional control simultaneously, prioritizing trapped arm extraction while preventing the opponent from improving their grip depth or finishing angle. Every second in darce control works against the defender as sustained pressure fatigues neck muscles and degrades defensive frames, making early action essential for successful escape.
 
 **Opponent's Starting Position**: [[Positions/Darce Control]] (Top)
+
+**Other side**: [[Transitions/Darce Control Maintenance/Attacker|Darce Control Maintenance as the attacker]] · **Both sides**: [[Transitions/Darce Control Maintenance|Darce Control Maintenance]]
 
 </section>
 

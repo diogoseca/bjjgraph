@@ -171,7 +171,8 @@ description: "How to defend against Half Guard Pass in BJJ. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/D2SbyUSllM4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/D2SbyUSllM4?start=10",
       "url": "https://www.youtube.com/watch?v=D2SbyUSllM4",
-      "duration": "PT165S"
+      "duration": "PT165S",
+      "uploadDate": "2022-01-27T22:17:33-08:00"
     }
   ]
 }
@@ -190,6 +191,8 @@ The defensive hierarchy begins with maintaining connection through the trapped l
 At the advanced level, half guard defense becomes a series of interconnected offensive threats rather than a static retention game. Every defensive action should simultaneously threaten a sweep or back take, forcing the passer to choose between advancing their pass and defending your offense. The most effective half guard players make the top player feel like they are solving an endless series of problems rather than progressing through a linear passing sequence.
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Half Guard Pass/Attacker|Half Guard Pass as the attacker]] · **Both sides**: [[Transitions/Half Guard Pass|Half Guard Pass]]
 
 </section>
 

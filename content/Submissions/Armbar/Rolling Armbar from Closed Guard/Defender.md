@@ -165,7 +165,8 @@ description: "How to defend against Rolling Armbar in BJJ. Recognition, escape p
       "thumbnailUrl": "https://i.ytimg.com/vi/kNdKfUdgO4I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kNdKfUdgO4I",
       "url": "https://www.youtube.com/watch?v=kNdKfUdgO4I",
-      "duration": "PT92S"
+      "duration": "PT92S",
+      "uploadDate": "2024-08-08T09:00:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Rolling Armbar in BJJ. Recognition, escape p
       "thumbnailUrl": "https://i.ytimg.com/vi/yWmSp1_dOfI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yWmSp1_dOfI",
       "url": "https://www.youtube.com/watch?v=yWmSp1_dOfI",
-      "duration": "PT172S"
+      "duration": "PT172S",
+      "uploadDate": "2022-06-09T16:43:14-07:00"
     }
   ]
 }
@@ -193,6 +195,8 @@ The defender must understand that the rolling armbar attack typically emerges fr
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Armbar/Rolling Armbar from Closed Guard/Attacker|Rolling Armbar from Closed Guard as the attacker]] · **Both sides**: [[Submissions/Armbar/Rolling Armbar from Closed Guard|Rolling Armbar from Closed Guard]]
 
 </section>
 

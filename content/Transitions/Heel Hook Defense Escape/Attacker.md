@@ -197,7 +197,8 @@ description: "Master heel hook defense escape execution from Honey Hole bottom. 
       "thumbnailUrl": "https://i.ytimg.com/vi/ufTGwJ4ZF74/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ufTGwJ4ZF74",
       "url": "https://www.youtube.com/watch?v=ufTGwJ4ZF74",
-      "duration": "PT944S"
+      "duration": "PT944S",
+      "uploadDate": "2023-11-11T10:34:39-08:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Master heel hook defense escape execution from Honey Hole bottom. 
 As the person executing the Heel Hook Defense Escape, you are caught in the Honey Hole bottom position with your leg trapped in your opponent's inside leg triangle and your heel exposed for heel hook attack. Your immediate priority is protecting your heel from their grip, then executing an explosive rotational escape to extract your leg and recover to open guard. Success depends entirely on speed of reaction, total commitment to the escape direction, and the ability to chain grip fighting with rotational movement before your opponent can establish finishing mechanics. Every second of hesitation dramatically reduces your escape probability — this is a technique where explosive commitment in the first two seconds determines the outcome.
 
 **From Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Bottom)
+
+**Other side**: [[Transitions/Heel Hook Defense Escape/Defender|Heel Hook Defense Escape as the defender]] · **Both sides**: [[Transitions/Heel Hook Defense Escape|Heel Hook Defense Escape]]
 
 </section>
 

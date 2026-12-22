@@ -165,7 +165,8 @@ description: "Defend against the Americana from S Mount. Recognition cues, escap
       "thumbnailUrl": "https://i.ytimg.com/vi/Ny_l7GHApo0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ny_l7GHApo0",
       "url": "https://www.youtube.com/watch?v=Ny_l7GHApo0",
-      "duration": "PT199S"
+      "duration": "PT199S",
+      "uploadDate": "2023-05-03T07:34:40-07:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending the Americana from S Mount demands immediate recognition of the figure
 
 **Opponent's Starting Position**: [[Positions/Mount/S Mount]] (Top)
 
+
+**Other side**: [[Submissions/Americana/from S Mount/Attacker|Americana from S Mount as the attacker]] · **Both sides**: [[Submissions/Americana/from S Mount|Americana from S Mount]]
 
 </section>
 

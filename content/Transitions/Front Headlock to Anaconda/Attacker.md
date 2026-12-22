@@ -191,7 +191,8 @@ description: "How to execute Front Headlock to Anaconda in BJJ. Attacking perspe
       "thumbnailUrl": "https://i.ytimg.com/vi/RbkOnRb2lvA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RbkOnRb2lvA",
       "url": "https://www.youtube.com/watch?v=RbkOnRb2lvA",
-      "duration": "PT48S"
+      "duration": "PT48S",
+      "uploadDate": "2017-04-05T21:13:13-07:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ The transition is particularly effective because it capitalizes on the opponent'
 This transition has become a staple in modern no-gi grappling and MMA, where the absence of gi grips makes the front headlock position even more dominant. The anaconda's versatility allows it to be applied from various front headlock configurations, including standing snapdowns, failed takedown attempts, and turtle attacks. Mastering this transition provides practitioners with a reliable path from control to submission that works across all levels of competition.
 
 **From Position**: [[Positions/Front Headlock]] (Top)
+
+**Other side**: [[Transitions/Front Headlock to Anaconda/Defender|Front Headlock to Anaconda as the defender]] · **Both sides**: [[Transitions/Front Headlock to Anaconda|Front Headlock to Anaconda]]
 
 </section>
 

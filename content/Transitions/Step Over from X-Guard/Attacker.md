@@ -191,7 +191,8 @@ description: "Master the Step Over pass from X-Guard as the attacker. Detailed e
       "thumbnailUrl": "https://i.ytimg.com/vi/5EGR9NJXeDk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5EGR9NJXeDk",
       "url": "https://www.youtube.com/watch?v=5EGR9NJXeDk",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2025-10-16T11:56:21-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the Step Over pass from X-Guard as the attacker. Detailed e
 As the attacker executing the Step Over from X-Guard, your objective is to clear the bottom player's leg configuration by stepping your free leg over their body and landing directly in side control. This pass requires a combination of grip control, balance management, and decisive commitment that distinguishes it from more methodical X-Guard passing approaches. The key insight is that the step over is not a stand-alone technique but rather a finishing move that capitalizes on structural weaknesses created by prior passing pressure. Your ability to recognize the precise moment when the bottom player's hooks are compromised enough to allow the step over separates successful execution from a failed pass that exposes you to sweeps.
 
 **From Position**: [[Positions/X-Guard]] (Top)
+
+**Other side**: [[Transitions/Step Over from X-Guard/Defender|Step Over from X-Guard as the defender]] · **Both sides**: [[Transitions/Step Over from X-Guard|Step Over from X-Guard]]
 
 </section>
 

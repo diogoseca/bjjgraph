@@ -157,7 +157,8 @@ description: "Complete defensive guide against the Z-Guard pass. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/j2Yo87312cg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/j2Yo87312cg?start=165",
       "url": "https://www.youtube.com/watch?v=j2Yo87312cg",
-      "duration": "PT765S"
+      "duration": "PT765S",
+      "uploadDate": "2019-08-21T07:20:06-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Complete defensive guide against the Z-Guard pass. Recognition cue
 As the defender against the Z-Guard pass, your primary objective is maintaining the integrity of your knee shield defensive structure while threatening sweeps that keep the passer reactive and hesitant. The Z-Guard provides exceptional retention capabilities when actively managed, but it requires constant adjustment and awareness of the passer's grip progression and pressure angles. Your defense operates on multiple levels: maintaining the knee shield frame to prevent pass completion, threatening offensive sweeps to force the passer to defend rather than attack, and having contingency transitions—particularly to deep half guard—when the knee shield is compromised. The most common mistake defenders make is treating Z-Guard as a static hold rather than a dynamic defensive system that requires continuous movement and adjustment.
 
 **Opponent's Starting Position**: [[Positions/Z-Guard]] (Top)
+
+**Other side**: [[Transitions/Pass Z-Guard/Attacker|Pass Z-Guard as the attacker]] · **Both sides**: [[Transitions/Pass Z-Guard|Pass Z-Guard]]
 
 </section>
 

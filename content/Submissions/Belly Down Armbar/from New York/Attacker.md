@@ -191,7 +191,8 @@ description: "Execute the belly down armbar from New York rubber guard. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/RnsE_y1OdeI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RnsE_y1OdeI",
       "url": "https://www.youtube.com/watch?v=RnsE_y1OdeI",
-      "duration": "PT133S"
+      "duration": "PT133S",
+      "uploadDate": "2025-11-20T03:01:04-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Execute the belly down armbar from New York rubber guard. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/EdYFELAO6B0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EdYFELAO6B0",
       "url": "https://www.youtube.com/watch?v=EdYFELAO6B0",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2021-12-30T18:16:28-08:00"
     }
   ]
 }
@@ -217,6 +219,8 @@ Attacking the belly down armbar from New York requires converting your existing 
 
 **From Position**: [[Positions/Rubber Guard/New York]] (Bottom)
 
+
+**Other side**: [[Submissions/Belly Down Armbar/from New York/Defender|Belly Down Armbar from New York as the defender]] · **Both sides**: [[Submissions/Belly Down Armbar/from New York|Belly Down Armbar from New York]]
 
 </section>
 

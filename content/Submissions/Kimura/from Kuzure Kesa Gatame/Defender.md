@@ -151,7 +151,8 @@ description: "Defend and escape the Kimura from Kuzure Kesa Gatame. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/uRn3DRICpeY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uRn3DRICpeY",
       "url": "https://www.youtube.com/watch?v=uRn3DRICpeY",
-      "duration": "PT100S"
+      "duration": "PT100S",
+      "uploadDate": "2023-06-25T16:10:45-07:00"
     }
   ]
 }
@@ -167,6 +168,8 @@ Defending the Kimura from Kuzure Kesa Gatame requires early recognition and imme
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
+
+**Other side**: [[Submissions/Kimura/from Kuzure Kesa Gatame/Attacker|Kimura from Kuzure Kesa Gatame as the attacker]] · **Both sides**: [[Submissions/Kimura/from Kuzure Kesa Gatame|Kimura from Kuzure Kesa Gatame]]
 
 </section>
 

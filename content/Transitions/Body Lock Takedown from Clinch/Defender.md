@@ -157,7 +157,8 @@ description: "Defend the body lock takedown from clinch with systematic grip den
       "thumbnailUrl": "https://i.ytimg.com/vi/zMtDSUENjIA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zMtDSUENjIA?start=86",
       "url": "https://www.youtube.com/watch?v=zMtDSUENjIA",
-      "duration": "PT304S"
+      "duration": "PT304S",
+      "uploadDate": "2022-07-05T12:53:54-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Defend the body lock takedown from clinch with systematic grip den
 Defending the body lock takedown requires a layered defensive approach that addresses the attack at multiple stages. The highest-percentage defense occurs before the body lock closes, through active hand fighting and underhook denial that prevents the attacker from clasping their hands behind your back. Once the grip is established, defensive options narrow but remain available through sprawling, hip switching, and creating angular displacement that breaks the attacker's driving line. Understanding the timing windows at each phase of the attack, from the initial grip setting through the loading phase to the committed drive, allows you to select the appropriate defensive response and apply it at the moment of maximum effectiveness rather than reacting after the takedown is already in progress.
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Top)
+
+**Other side**: [[Transitions/Body Lock Takedown from Clinch/Attacker|Body Lock Takedown from Clinch as the attacker]] · **Both sides**: [[Transitions/Body Lock Takedown from Clinch|Body Lock Takedown from Clinch]]
 
 </section>
 

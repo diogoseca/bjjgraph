@@ -191,7 +191,8 @@ description: "Execute takedowns from a disadvantaged standing position. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/dJasvoIiKiU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dJasvoIiKiU",
       "url": "https://www.youtube.com/watch?v=dJasvoIiKiU",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2021-06-05T09:06:57-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Execute takedowns from a disadvantaged standing position. Step-by-
 Executing a takedown from a disadvantaged standing position requires superior timing, commitment, and mechanical precision to overcome your opponent's grip advantage or postural dominance. The attacker must create a momentary break in the opponent's defensive structure through feints, grip breaks, or angle changes before committing to the level change and penetration step. Success depends on explosive hip drive, proper head positioning inside the opponent's hip line, and finishing with decisive lateral pressure to establish dominant top position. This is fundamentally a timing-based technique that punishes overextension or momentary lapses in the opponent's base, making setup quality more important than raw athleticism.
 
 **From Position**: [[Positions/Standing Position]] (Bottom)
+
+**Other side**: [[Transitions/Takedown from Bottom/Defender|Takedown from Bottom as the defender]] · **Both sides**: [[Transitions/Takedown from Bottom|Takedown from Bottom]]
 
 </section>
 

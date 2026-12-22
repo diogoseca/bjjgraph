@@ -158,7 +158,8 @@ description: "Buggy Choke top perspective: Watch for an arm reaching past your h
       "thumbnailUrl": "https://i.ytimg.com/vi/mUwBihCvZl8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mUwBihCvZl8",
       "url": "https://www.youtube.com/watch?v=mUwBihCvZl8",
-      "duration": "PT140S"
+      "duration": "PT140S",
+      "uploadDate": "2023-03-03T18:55:23-08:00"
     }
   ]
 }
@@ -177,6 +178,8 @@ Watch for an arm reaching past your head and connecting to the same-side leg. Us
 Free the head-and-arm enclosure before changing to north-south or chasing another pin. Avoid lifting, dropping, or twisting the partner's trapped leg to force an escape. Stop before dizziness or loss of normal responsiveness; top position does not make a secured choke safe.
 
 The bottom player supplies the arm-and-leg loop around the opponent's head and one arm. It does not require a collar grip, a turtle ride, or trapping the opponent's arm alone across their own throat. Protect both the defender's neck and the attacker's knee. Do not pull the foot against a fixed knee, use a slam, or remain attached when lifted. Open the whole loop on any stop signal.
+
+**Other side**: [[Positions/Buggy Choke/Bottom|Buggy Choke from the bottom]] · **Both sides**: [[Positions/Buggy Choke|Buggy Choke]]
 
 </section>
 

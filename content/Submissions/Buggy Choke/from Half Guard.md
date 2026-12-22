@@ -51,7 +51,8 @@ description: "Master the Buggy Choke in BJJ. Powerful half guard compression cho
       "thumbnailUrl": "https://i.ytimg.com/vi/ZBOagHWTCFw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZBOagHWTCFw",
       "url": "https://www.youtube.com/watch?v=ZBOagHWTCFw",
-      "duration": "PT33S"
+      "duration": "PT33S",
+      "uploadDate": "2020-12-26T10:39:42-08:00"
     }
   ]
 }

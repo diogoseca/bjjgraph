@@ -168,6 +168,8 @@ Defending the Bow and Arrow Setup from Standing Back Control requires recognizin
 
 **Opponent's Starting Position**: [[Positions/Back Control/Standing Back Control]] (Top)
 
+**Other side**: [[Transitions/Bow and Arrow Setup from Standing Back/Attacker|Bow and Arrow Setup from Standing Back as the attacker]] · **Both sides**: [[Transitions/Bow and Arrow Setup from Standing Back|Bow and Arrow Setup from Standing Back]]
+
 </section>
 
 

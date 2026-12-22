@@ -190,6 +190,8 @@ Strategically, this transition serves as an essential tool when Ushiro Ashi-Gara
 
 **From Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Cross Ashi Transition/Defender|Cross Ashi Transition as the defender]] · **Both sides**: [[Transitions/Cross Ashi Transition|Cross Ashi Transition]]
+
 </section>
 
 

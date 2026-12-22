@@ -164,6 +164,8 @@ Advanced defenders can create counter-attacking opportunities from this position
 
 **Opponent's Starting Position**: [[Positions/Crab Ride]] (Top)
 
+**Other side**: [[Transitions/Crab Ride to Back/Attacker|Crab Ride to Back as the attacker]] · **Both sides**: [[Transitions/Crab Ride to Back|Crab Ride to Back]]
+
 </section>
 
 

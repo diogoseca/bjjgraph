@@ -158,7 +158,8 @@ description: "Alignment connects your base, posture, and limbs so you can direct
       "thumbnailUrl": "https://i.ytimg.com/vi/j5RaxEV9fx8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/j5RaxEV9fx8",
       "url": "https://www.youtube.com/watch?v=j5RaxEV9fx8",
-      "duration": "PT702S"
+      "duration": "PT702S",
+      "uploadDate": "2016-08-12T07:56:14-07:00"
     }
   ]
 }

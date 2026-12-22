@@ -185,7 +185,8 @@ description: "How to execute Lapel Sweep to Back in BJJ. Attacking perspective w
       "thumbnailUrl": "https://i.ytimg.com/vi/LmKuASuN_Hs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LmKuASuN_Hs",
       "url": "https://www.youtube.com/watch?v=LmKuASuN_Hs",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2014-10-21T19:29:04-07:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ Strategically, this technique exemplifies the dilemma-based approach that makes 
 The technique requires timing recognition and commitment to the back take pathway. Many practitioners successfully initiate the sweep but hesitate when the opponent begins rotating, losing the back take opportunity. Understanding that the opponent's rotation IS the technique working—not a failed sweep—is critical for successful execution.
 
 **From Position**: [[Positions/Lapel Guard]] (Bottom)
+
+**Other side**: [[Transitions/Lapel Sweep to Back/Defender|Lapel Sweep to Back as the defender]] · **Both sides**: [[Transitions/Lapel Sweep to Back|Lapel Sweep to Back]]
 
 </section>
 

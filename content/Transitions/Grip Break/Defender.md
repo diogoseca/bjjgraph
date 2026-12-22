@@ -165,7 +165,8 @@ description: "How to defend against Grip Break in BJJ. Recognition cues, defensi
       "thumbnailUrl": "https://i.ytimg.com/vi/EQPsSm8W4as/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EQPsSm8W4as?start=26",
       "url": "https://www.youtube.com/watch?v=EQPsSm8W4as",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2019-08-12T07:49:10-07:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ Defending against grip breaks means you are the person whose grips are being att
 Effective grip retention is not simply squeezing harder. It requires understanding grip reinforcement mechanics, anticipating which grips your opponent will target, and having contingency plans for when grips are inevitably broken. The best defenders maintain multiple connection points simultaneously so that losing any single grip does not collapse their entire control structure. They also recognize that certain grips are worth fighting to maintain while others can be sacrificed strategically to bait opponents into positions where new, more advantageous grips can be established. Grip defense is fundamentally about maintaining the positional advantages your grips create, not about holding on for its own sake.
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Bottom)
+
+**Other side**: [[Transitions/Grip Break/Attacker|Grip Break as the attacker]] · **Both sides**: [[Transitions/Grip Break|Grip Break]]
 
 </section>
 

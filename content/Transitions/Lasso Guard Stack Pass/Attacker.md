@@ -197,7 +197,8 @@ description: "Master executing the Lasso Guard Stack Pass. Step-by-step guide to
       "thumbnailUrl": "https://i.ytimg.com/vi/87KLJO21PvE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/87KLJO21PvE",
       "url": "https://www.youtube.com/watch?v=87KLJO21PvE",
-      "duration": "PT44S"
+      "duration": "PT44S",
+      "uploadDate": "2020-05-03T12:14:18-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Master executing the Lasso Guard Stack Pass. Step-by-step guide to
       "thumbnailUrl": "https://i.ytimg.com/vi/cx7xVS3xuvs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cx7xVS3xuvs",
       "url": "https://www.youtube.com/watch?v=cx7xVS3xuvs",
-      "duration": "PT176S"
+      "duration": "PT176S",
+      "uploadDate": "2025-11-26T16:49:54-08:00"
     }
   ]
 }
@@ -222,6 +224,8 @@ description: "Master executing the Lasso Guard Stack Pass. Step-by-step guide to
 The Lasso Guard Stack Pass represents the most direct pressure-based approach to defeating established lasso guard control. As the attacker, you abandon the conventional strategy of stripping grips or disengaging the lasso, instead choosing to compress the guard player's body by driving their hips over their shoulders. This stacking action fundamentally changes the biomechanical relationship between the lasso leg and your trapped arm, degrading the lever system that makes lasso guard effective. The technique rewards committed forward pressure and patience, requiring you to systematically progress through the stack, walk around the compressed guard player, and establish side control through methodical leg clearing and weight settlement. Mastery demands understanding of weight distribution during the forward drive, the ability to maintain compression while moving laterally, and the timing to transition from stack to crossface control as you complete the pass.
 
 **From Position**: [[Positions/Lasso Guard]] (Top)
+
+**Other side**: [[Transitions/Lasso Guard Stack Pass/Defender|Lasso Guard Stack Pass as the defender]] · **Both sides**: [[Transitions/Lasso Guard Stack Pass|Lasso Guard Stack Pass]]
 
 </section>
 

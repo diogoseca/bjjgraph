@@ -191,7 +191,8 @@ description: "How to execute Knee Shield Retention in BJJ. Attacking perspective
       "thumbnailUrl": "https://i.ytimg.com/vi/q_ND-09HiWg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/q_ND-09HiWg?start=10",
       "url": "https://www.youtube.com/watch?v=q_ND-09HiWg",
-      "duration": "PT263S"
+      "duration": "PT263S",
+      "uploadDate": "2017-03-02T16:04:10-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute Knee Shield Retention in BJJ. Attacking perspective
 Knee Shield Retention from the attacker (bottom player) perspective is an active management system for maintaining half guard structure against passing attempts. The bottom player uses their top leg as a dynamic barrier to create distance, manage angles, and prevent the opponent from consolidating chest-to-chest pressure. The knee shield creates a structural frame that allows distance control while maintaining offensive and defensive options. This is not a passive hold but a constant process of reading the passer's movements, adjusting shield angles, fighting for grips, and transitioning to offense when the passer commits their weight in predictable patterns.
 
 **From Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Knee Shield Retention/Defender|Knee Shield Retention as the defender]] · **Both sides**: [[Transitions/Knee Shield Retention|Knee Shield Retention]]
 
 </section>
 

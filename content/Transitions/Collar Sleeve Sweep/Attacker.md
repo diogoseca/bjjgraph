@@ -197,7 +197,8 @@ description: "Execute the Collar Sleeve Sweep with precision. Complete attacking
       "thumbnailUrl": "https://i.ytimg.com/vi/sXMtbCGzpvs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sXMtbCGzpvs",
       "url": "https://www.youtube.com/watch?v=sXMtbCGzpvs",
-      "duration": "PT95S"
+      "duration": "PT95S",
+      "uploadDate": "2020-03-24T16:21:58-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Execute the Collar Sleeve Sweep with precision. Complete attacking
       "thumbnailUrl": "https://i.ytimg.com/vi/I2xn1bMaBdg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/I2xn1bMaBdg",
       "url": "https://www.youtube.com/watch?v=I2xn1bMaBdg",
-      "duration": "PT102S"
+      "duration": "PT102S",
+      "uploadDate": "2022-07-21T07:19:46-07:00"
     }
   ]
 }
@@ -222,6 +224,8 @@ description: "Execute the Collar Sleeve Sweep with precision. Complete attacking
 As the attacker executing the Collar Sleeve Sweep, your objective is to use your established collar and sleeve grips to create rotational instability that topples the opponent onto their back, allowing you to follow through to a dominant top position. The sweep depends on coordinating three mechanical systems simultaneously: your grips control the opponent's upper body rotation and posting ability, your framing foot on the hip generates explosive directional force, and your hooking leg behind the opponent's far leg removes their base in the sweep direction. Success requires loading all three systems before committing to the sweep, then executing with decisive, explosive timing rather than gradual pressure that allows the opponent to adjust their base. The sweep's effectiveness is highest when the opponent is actively engaging with your grips rather than disengaging, because their forward weight commitment amplifies the rotational force you generate.
 
 **From Position**: [[Positions/Collar Sleeve Guard]] (Bottom)
+
+**Other side**: [[Transitions/Collar Sleeve Sweep/Defender|Collar Sleeve Sweep as the defender]] · **Both sides**: [[Transitions/Collar Sleeve Sweep|Collar Sleeve Sweep]]
 
 </section>
 

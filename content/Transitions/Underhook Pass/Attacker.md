@@ -191,7 +191,8 @@ description: "How to execute Underhook Pass in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/rL6lzwo0W8U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rL6lzwo0W8U?start=124",
       "url": "https://www.youtube.com/watch?v=rL6lzwo0W8U",
-      "duration": "PT780S"
+      "duration": "PT780S",
+      "uploadDate": "2019-10-13T10:21:59-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute Underhook Pass in BJJ. Attacking perspective with s
 The Underhook Pass is a fundamental pressure passing technique used to advance from half guard top position to side control. This pass exploits the powerful control provided by securing an underhook on the bottom player's far side, combined with strategic weight distribution and hip pressure to flatten the opponent and clear the leg entanglement. The technique is built on the principle of controlling the opponent's shoulder and hip simultaneously, creating a cross-body pressure system that limits their defensive frames and movement options. The underhook provides both offensive control and defensive protection, preventing the bottom player from establishing their own underhook or recovering full guard. This pass is particularly effective against players who rely on knee shield or traditional half guard retention, as it addresses their primary defensive structures through systematic breakdown and methodical advancement.
 
 **From Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Underhook Pass/Defender|Underhook Pass as the defender]] · **Both sides**: [[Transitions/Underhook Pass|Underhook Pass]]
 
 </section>
 

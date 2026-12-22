@@ -170,7 +170,8 @@ description: "Master inverted guard from top perspective. Strategic passing appr
       "thumbnailUrl": "https://i.ytimg.com/vi/M6gK8yjDFGE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/M6gK8yjDFGE",
       "url": "https://www.youtube.com/watch?v=M6gK8yjDFGE",
-      "duration": "PT91S"
+      "duration": "PT91S",
+      "uploadDate": "2023-10-28T15:13:51-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master inverted guard from top perspective. Strategic passing appr
       "thumbnailUrl": "https://i.ytimg.com/vi/P7JKadlMi_M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/P7JKadlMi_M",
       "url": "https://www.youtube.com/watch?v=P7JKadlMi_M",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2023-07-19T15:00:28-07:00"
     }
   ]
 }
@@ -193,6 +195,8 @@ description: "Master inverted guard from top perspective. Strategic passing appr
 <section id="overview" class="content-section">
 
 From the top perspective, facing an opponent in Inverted Guard requires strategic adjustments to traditional passing approaches. The inverted position creates unconventional angles that make standard pressure passing and distance passing less effective, requiring specific techniques and timing to pass successfully. The top player must recognize the transitional nature of inverted guard and prevent the bottom player from achieving their primary objectives: berimbolo entries, back takes, and leg entanglement positions. Success from the top position involves controlling the opponent's rotation, preventing their hips from achieving optimal angles, and capitalizing on opportunities to apply crushing pressure through smash passes and stack passes. The top player must maintain awareness of the bottom player's grip controls and foot placement, as these determine the available transitions from inverted guard. Modern guard passing systems have developed specific responses to inverted guard, including headquarters positioning, leg weave passes, and strategic pressure application that forces the inverted player to abandon the position. The key strategic principle is recognizing when the opponent begins inverting and immediately attacking with appropriate passing techniques rather than allowing them to establish optimal inverted positioning. Top players must also protect against the berimbolo sequence by controlling distance, maintaining proper base, and preventing the opponent from establishing the grips necessary for back take entries. Training emphasis should focus on recognizing inversion entries early and responding with immediate passing pressure that forces defensive reactions.
+
+**Other side**: [[Positions/Inverted Guard/Bottom|Inverted Guard from the bottom]] · **Both sides**: [[Positions/Inverted Guard|Inverted Guard]]
 
 </section>
 

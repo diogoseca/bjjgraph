@@ -51,7 +51,8 @@ description: "Master Darce Control position in BJJ. Dominant front headlock vari
       "thumbnailUrl": "https://i.ytimg.com/vi/jeHPHHtBbAo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jeHPHHtBbAo",
       "url": "https://www.youtube.com/watch?v=jeHPHHtBbAo",
-      "duration": "PT53S"
+      "duration": "PT53S",
+      "uploadDate": "2020-02-09T17:01:52-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Darce Control position in BJJ. Dominant front headlock vari
       "thumbnailUrl": "https://i.ytimg.com/vi/22EYQ2uhxQw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/22EYQ2uhxQw",
       "url": "https://www.youtube.com/watch?v=22EYQ2uhxQw",
-      "duration": "PT75S"
+      "duration": "PT75S",
+      "uploadDate": "2022-11-08T20:56:27-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master Darce Control position in BJJ. Dominant front headlock vari
       "thumbnailUrl": "https://i.ytimg.com/vi/Pc2yhqtRxJA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Pc2yhqtRxJA",
       "url": "https://www.youtube.com/watch?v=Pc2yhqtRxJA",
-      "duration": "PT150S"
+      "duration": "PT150S",
+      "uploadDate": "2023-05-22T10:12:40-07:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "How to defend against Peterson Roll in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/Va6feldqmRk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Va6feldqmRk",
       "url": "https://www.youtube.com/watch?v=Va6feldqmRk",
-      "duration": "PT53S"
+      "duration": "PT53S",
+      "uploadDate": "2014-10-01T18:56:38-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Peterson Roll in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/6soZwuIvrrY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6soZwuIvrrY",
       "url": "https://www.youtube.com/watch?v=6soZwuIvrrY",
-      "duration": "PT131S"
+      "duration": "PT131S",
+      "uploadDate": "2016-03-18T12:54:28-07:00"
     }
   ]
 }
@@ -190,6 +192,8 @@ description: "How to defend against Peterson Roll in BJJ. Recognition cues, defe
 Defending the Peterson Roll requires the turtle top player to recognize the early signs of the reversal attempt and respond with precise timing and proper weight management. The Peterson Roll exploits forward weight commitment, so the defender's primary task is managing their pressure distribution to avoid over-committing while maintaining attacking initiative from turtle top. The most dangerous moment is when the bottom player captures your wrist and begins threading their hip underneath - once the roll gains momentum, stopping it becomes extremely difficult. Effective defense therefore focuses on prevention through grip denial and pressure management, with secondary emphasis on following the roll to maintain back control if prevention fails. Understanding the Peterson Roll's mechanics from the defender's perspective transforms what could be a devastating reversal into a predictable, manageable threat that you can bait, counter, and punish to advance your own position.
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Bottom)
+
+**Other side**: [[Transitions/Peterson Roll/Attacker|Peterson Roll as the attacker]] · **Both sides**: [[Transitions/Peterson Roll|Peterson Roll]]
 
 </section>
 

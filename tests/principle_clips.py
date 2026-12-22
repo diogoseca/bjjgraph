@@ -105,22 +105,52 @@ class ShortsVerification(unittest.TestCase):
                     verify_clips.main()
                 self.assertIs(data["clips"][0]["vertical"], vertical)
 
-    def test_source_verification_keeps_official_shorts_tab_format(self):
+    DATE = "2019-11-27T15:03:06-08:00"
+
+    def verify(self, answers, slots=1):
+        """stage_verify over `slots` slots of one pick each. The date read is replaced: this suite never
+        asks a host (before v1.416.0 there was no such step, and a missing stub here is a live request)."""
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "results.json"
             path.write_text(json.dumps([{"id": "short000001", "duration": None,
                                          "shorts_source": True, "vertical": True}]))
-            state = {"slots": {"Principles/Example.json#root": {
+            state = {"slots": {f"Principles/Example{n}.json#root": {
                 "category": "Principles", "status": "curated", "file": str(Path(tmp) / "source.json"),
                 "role": None, "picks": [clip("short000001")],
-            }}}
+            } for n in range(slots)}}
             args = SimpleNamespace(category="Principles", file=None, max_slots=None, dry_run=False)
             with patch.object(source_clips, "results_path", return_value=path), \
                  patch.object(source_clips, "verify_video", return_value={"status": "ok", "vertical": None, "channel": "Example"}), \
+                 patch.object(source_clips, "read_upload_date", side_effect=answers) as reads, \
+                 patch.dict(source_clips._DATE_PACE, {"next": 0.0, "stopped": False}), \
                  patch.object(source_clips, "save_state"), patch.object(source_clips.time, "sleep"):
                 source_clips.stage_verify(state, args)
-            selected = next(iter(state["slots"].values()))["verified_picks"]
-            self.assertTrue(selected[0]["vertical"])
+        return list(state["slots"].values()), reads.call_count
+
+    def test_source_verification_keeps_official_shorts_tab_format(self):
+        (slot,), _ = self.verify([("dated", self.DATE)])
+        self.assertTrue(slot["verified_picks"][0]["vertical"])
+
+    def test_an_accepted_clip_carries_its_upload_date(self):
+        (slot,), reads = self.verify([("dated", self.DATE)])
+        self.assertEqual((slot["status"], reads), ("verified", 1))
+        self.assertEqual(slot["verified_picks"][0]["upload_date"], self.DATE)
+
+    def test_a_clip_without_a_usable_date_is_not_accepted(self):
+        (slot,), _ = self.verify([("no-date", None)])
+        self.assertEqual((slot["status"], slot["verified_picks"]), ("verified", []))
+
+    def test_a_failed_date_read_defers_the_slot(self):
+        (slot,), _ = self.verify([("error", None)])
+        self.assertEqual(slot["status"], "curated")
+        self.assertNotIn("verified_picks", slot)
+
+    def test_a_refusal_defers_every_slot_and_asks_no_more(self):
+        for stop in source_clips.DATE_STOPS:
+            with self.subTest(stop=stop):
+                slots, reads = self.verify([(stop, None), ("dated", self.DATE)], slots=2)
+                self.assertEqual([s["status"] for s in slots], ["curated", "curated"])
+                self.assertEqual(reads, 1)
 
     def test_channel_candidates_require_real_short_urls_and_record_portrait_evidence(self):
         entries = [

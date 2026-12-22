@@ -191,7 +191,8 @@ description: "Learn to execute the Rubber Guard Sweep with precise hip mechanics
       "thumbnailUrl": "https://i.ytimg.com/vi/mg-kER88CBw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mg-kER88CBw",
       "url": "https://www.youtube.com/watch?v=mg-kER88CBw",
-      "duration": "PT50S"
+      "duration": "PT50S",
+      "uploadDate": "2021-09-27T19:07:24-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Learn to execute the Rubber Guard Sweep with precise hip mechanics
 Executing the Rubber Guard Sweep requires precise timing and coordination between your rubber guard control mechanics and hip elevation. As the attacker, your primary advantage is the structural control that rubber guard provides: your opponent's posture is broken, one arm is trapped, and their base is compromised on one side. The sweep converts this control advantage into a complete positional reversal by exploiting the moment your opponent attempts to recover posture. Your execution must be decisive and well-timed, capitalizing on the brief window when your opponent shifts weight backward during their escape attempt. The key mechanical insight is that the rubber guard leg across the back functions as a lever amplifying your hip bridge force, while the arm trap removes the opponent's primary posting defense. Success depends on maintaining rubber guard tension through the sweep motion, directing bridge force at a 45-degree angle toward the trapped-arm side, and immediately transitioning to mount consolidation upon completion without creating gaps for guard recovery.
 
 **From Position**: [[Positions/Rubber Guard]] (Bottom)
+
+**Other side**: [[Transitions/Rubber Guard Sweep/Defender|Rubber Guard Sweep as the defender]] · **Both sides**: [[Transitions/Rubber Guard Sweep|Rubber Guard Sweep]]
 
 </section>
 

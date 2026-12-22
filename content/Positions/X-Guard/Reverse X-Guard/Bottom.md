@@ -170,7 +170,8 @@ description: "Master Reverse X-Guard Bottom in BJJ. Advanced guard position with
       "thumbnailUrl": "https://i.ytimg.com/vi/dISye8G6dpU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dISye8G6dpU",
       "url": "https://www.youtube.com/watch?v=dISye8G6dpU",
-      "duration": "PT190S"
+      "duration": "PT190S",
+      "uploadDate": "2023-01-09T23:00:10-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Reverse X-Guard Bottom in BJJ. Advanced guard position with
       "thumbnailUrl": "https://i.ytimg.com/vi/V81JTcD_fTU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/V81JTcD_fTU",
       "url": "https://www.youtube.com/watch?v=V81JTcD_fTU",
-      "duration": "PT141S"
+      "duration": "PT141S",
+      "uploadDate": "2021-02-12T05:01:11-08:00"
     }
   ]
 }
@@ -197,6 +199,8 @@ Reverse X-Guard Bottom is an advanced open guard position where the bottom pract
 Developed as a counter to modern passing systems and standing guards, Reverse X-Guard Bottom provides exceptional control over the opponent's posture and weight distribution. The position is particularly effective against opponents attempting to disengage or stand up from traditional guard positions. By inverting the standard X-Guard configuration, the bottom player gains leverage advantages for sweeps while maintaining options to transition to other leg entanglement positions or back takes.
 
 The position requires high technical proficiency, hip mobility, and timing to execute effectively. Success depends on maintaining constant pressure with the hooks while using grip control to manipulate the opponent's upper body. Practitioners must understand the relationship between hook placement, angle creation, and sweep mechanics to maximize effectiveness. Reverse X-Guard Bottom serves as a hub position within modern guard systems, offering pathways to multiple advanced positions and submissions.
+
+**Other side**: [[Positions/X-Guard/Reverse X-Guard/Top|Reverse X-Guard from the top]] · **Both sides**: [[Positions/X-Guard/Reverse X-Guard|Reverse X-Guard]]
 
 </section>
 
@@ -287,18 +291,18 @@ The position requires high technical proficiency, hip mobility, and timing to ex
 
 
 **If opponent drops weight and attempts to smash through hooks:**
-- Execute **[[Transition to Deep Half Guard/Attacker|Transition to Deep Half Guard]]** → [[Positions/Half Guard/Deep Half Guard]] (Probability: 60%)
-- Execute **[[Inversion to Back/Attacker|Inversion to Back]]** → [[Positions/Back Control]] (Probability: 55%)
+- Execute **Transition to Deep Half Guard** → [[Positions/Half Guard/Deep Half Guard]] (Probability: 60%)
+- Execute **Inversion to Back** → [[Positions/Back Control]] (Probability: 55%)
 
 
 **If opponent steps back or attempts to disengage controlled leg:**
-- Execute **[[Follow to Single Leg X/Attacker|Follow to Single Leg X]]** → [[Positions/X-Guard/Single Leg X-Guard]] (Probability: 70%)
-- Execute **[[Entry to Ashi Garami/Attacker|Entry to Ashi Garami]]** → [[Positions/Ashi Garami]] (Probability: 65%)
+- Execute **Follow to Single Leg X** → [[Positions/X-Guard/Single Leg X-Guard]] (Probability: 70%)
+- Execute **Entry to Ashi Garami** → [[Positions/Ashi Garami]] (Probability: 65%)
 
 
 **If opponent backsteps or attempts to pass around controlled leg:**
-- Execute **[[Inversion to Back Take/Attacker|Inversion to Back Take]]** → [[Positions/Back Control]] (Probability: 60%)
-- Execute **[[Granby Roll to Guard Recovery/Attacker|Granby Roll to Guard Recovery]]** → [[Positions/Open Guard]] (Probability: 55%)
+- Execute **Inversion to Back Take** → [[Positions/Back Control]] (Probability: 60%)
+- Execute **Granby Roll to Guard Recovery** → [[Positions/Open Guard]] (Probability: 55%)
 
 
 

@@ -52,7 +52,8 @@ description: "Master Half Guard in BJJ with comprehensive bottom and top strateg
       "thumbnailUrl": "https://i.ytimg.com/vi/X4jR2wWOy2M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/X4jR2wWOy2M",
       "url": "https://www.youtube.com/watch?v=X4jR2wWOy2M",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2018-01-22T20:37:52-08:00"
     }
   ]
 }
@@ -209,7 +210,7 @@ Modern Half Guard play emphasizes constant movement, systematic position improve
 
 - **[[Transitions/Half Guard to X-Guard/Attacker|Half Guard to X-Guard]]** (4% of attempts)
 
-- **[[Positions/Dogfight Position/Attacker|Dogfight Position]]** (6% of attempts)
+- **[[Transitions/Dogfight Position/Attacker|Dogfight Position]]** (6% of attempts)
 
 - **[[Transitions/Half Guard Recovery/Attacker|Half Guard Recovery]]** (6% of attempts)
 

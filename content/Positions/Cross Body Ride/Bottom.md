@@ -170,7 +170,8 @@ description: "Master defensive strategies from Cross Body Ride Bottom in BJJ. Co
       "thumbnailUrl": "https://i.ytimg.com/vi/hghlBKHON1s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hghlBKHON1s",
       "url": "https://www.youtube.com/watch?v=hghlBKHON1s",
-      "duration": "PT307S"
+      "duration": "PT307S",
+      "uploadDate": "2020-08-10T18:11:56-07:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ Cross Body Ride Bottom represents a highly disadvantageous defensive position wh
 From the bottom perspective, Cross Body Ride represents a critical juncture where proper defensive framing, hip movement, and explosive timing can create escape opportunities, while poor technique leads to rapid position deterioration. The bottom player must balance survival priorities—protecting the neck, preventing the back take, maintaining base—while actively working toward re-guard or reversal opportunities. Understanding the relationship between upper body frames, hip positioning, and timing is essential for survival and eventual escape from this compromised position.
 
 The fundamental challenge of Cross Body Ride Bottom is that passive defense guarantees position loss. The top player's perpendicular weight creates a collapsing force that steadily erodes the bottom player's structural integrity. Every second spent without active escape work allows the top player to advance grips, insert hooks, or transition to an even more dominant configuration. Successful defense requires continuous movement, intelligent framing, and the discipline to chain escape attempts rather than committing to single explosive efforts that waste energy when they fail.
+
+**Other side**: [[Positions/Cross Body Ride/Top|Cross Body Ride from the top]] · **Both sides**: [[Positions/Cross Body Ride|Cross Body Ride]]
 
 </section>
 

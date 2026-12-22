@@ -157,7 +157,8 @@ description: "Defend against Side Control reestablishment from Jailbreak. Comple
       "thumbnailUrl": "https://i.ytimg.com/vi/EV_xmwb3l-8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EV_xmwb3l-8",
       "url": "https://www.youtube.com/watch?v=EV_xmwb3l-8",
-      "duration": "PT191S"
+      "duration": "PT191S",
+      "uploadDate": "2020-06-10T13:28:20-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Defend against Side Control reestablishment from Jailbreak. Comple
 As the bottom player attempting the jailbreak escape, your opponent's attempt to reestablish side control represents the critical counter you must overcome. The top player will drive crossface pressure, neutralize your underhook, and walk their hips to perpendicular alignment to restore side control. Your defense focuses on maintaining the underhook connection, generating sufficient rotational momentum before they can shut it down, and having contingency plans when the primary escape is disrupted. Understanding the top player's recovery sequence allows you to time your explosive commitment for the moments when their counter is weakest and to switch to alternative escapes when the jailbreak window closes.
 
 **Opponent's Starting Position**: [[Positions/Jailbreak]] (Top)
+
+**Other side**: [[Transitions/Reestablish Side Control from Jailbreak/Attacker|Reestablish Side Control from Jailbreak as the attacker]] · **Both sides**: [[Transitions/Reestablish Side Control from Jailbreak|Reestablish Side Control from Jailbreak]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "Learn to attack with the guillotine choke from Twister Control. St
       "thumbnailUrl": "https://i.ytimg.com/vi/2Ioe4B7HF38/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2Ioe4B7HF38",
       "url": "https://www.youtube.com/watch?v=2Ioe4B7HF38",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2015-11-26T05:46:49-08:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Attacking with the guillotine from Twister Control requires reading the opponent
 
 **From Position**: [[Positions/Twister Control]] (Top)
 
+
+**Other side**: [[Submissions/Guillotine Choke/from Twister Control/Defender|Guillotine Choke from Twister Control as the defender]] · **Both sides**: [[Submissions/Guillotine Choke/from Twister Control|Guillotine Choke from Twister Control]]
 
 </section>
 

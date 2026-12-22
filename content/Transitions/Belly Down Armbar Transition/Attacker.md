@@ -191,7 +191,8 @@ description: "Complete guide to executing the belly down armbar transition. Step
       "thumbnailUrl": "https://i.ytimg.com/vi/lJbLgKzzI1c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lJbLgKzzI1c",
       "url": "https://www.youtube.com/watch?v=lJbLgKzzI1c",
-      "duration": "PT109S"
+      "duration": "PT109S",
+      "uploadDate": "2020-11-11T05:03:40-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete guide to executing the belly down armbar transition. Step
 The belly down armbar transition from the attacker's perspective requires decisive recognition and immediate commitment. When the opponent begins rolling to escape the standard armbar, you must follow their rotation while maintaining absolute grip integrity on the isolated arm. The transition window is narrow, typically one to two seconds, during which you must reposition your entire body from supine to prone while keeping the arm trapped between your thighs. Success depends on anticipating the roll rather than reacting to it, maintaining continuous hip-to-shoulder pressure throughout, and establishing the belly-down finish position before the opponent can create defensive frames or extract their arm.
 
 **From Position**: [[Positions/Armbar Control]] (Top)
+
+**Other side**: [[Transitions/Belly Down Armbar Transition/Defender|Belly Down Armbar Transition as the defender]] · **Both sides**: [[Transitions/Belly Down Armbar Transition|Belly Down Armbar Transition]]
 
 </section>
 

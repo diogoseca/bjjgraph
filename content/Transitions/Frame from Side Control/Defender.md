@@ -149,7 +149,8 @@ description: "Master defending against the bottom player's framing attempts from
       "thumbnailUrl": "https://i.ytimg.com/vi/e8OUw05ZBwo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/e8OUw05ZBwo",
       "url": "https://www.youtube.com/watch?v=e8OUw05ZBwo",
-      "duration": "PT245S"
+      "duration": "PT245S",
+      "uploadDate": "2022-10-10T12:21:31-07:00"
     },
     {
       "@type": "VideoObject",
@@ -159,7 +160,8 @@ description: "Master defending against the bottom player's framing attempts from
       "thumbnailUrl": "https://i.ytimg.com/vi/LUxMvOFbxIY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LUxMvOFbxIY",
       "url": "https://www.youtube.com/watch?v=LUxMvOFbxIY",
-      "duration": "PT123S"
+      "duration": "PT123S",
+      "uploadDate": "2017-12-20T12:44:08-08:00"
     }
   ]
 }
@@ -174,6 +176,8 @@ description: "Master defending against the bottom player's framing attempts from
 As the defender, you are the top player in Side Control attempting to complete your consolidation against the bottom player's framing attempts. Your goal is to prevent effective frames from being established, collapse any frames that do get inserted, and either re-establish full consolidation or capitalize on the bottom player's movement to advance to a more dominant position. Understanding the biomechanics of framing allows you to anticipate where frames will be placed and preemptively shut down insertion angles. The key insight is that frames are most vulnerable during insertion and immediately after; once a frame is structurally locked with skeletal alignment and hip angle, collapsing it requires significantly more effort than preventing it in the first place.
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Bottom)
+
+**Other side**: [[Transitions/Frame from Side Control/Attacker|Frame from Side Control as the attacker]] · **Both sides**: [[Transitions/Frame from Side Control|Frame from Side Control]]
 
 </section>
 

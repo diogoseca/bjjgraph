@@ -165,7 +165,8 @@ description: "How to defend against Americana from Mount in BJJ. Recognition, es
       "thumbnailUrl": "https://i.ytimg.com/vi/Ny_l7GHApo0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ny_l7GHApo0?start=32",
       "url": "https://www.youtube.com/watch?v=Ny_l7GHApo0",
-      "duration": "PT199S"
+      "duration": "PT199S",
+      "uploadDate": "2023-05-03T07:34:40-07:00"
     }
   ]
 }
@@ -185,6 +186,8 @@ From a strategic perspective, the most effective americana defense creates offen
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
 
+
+**Other side**: [[Submissions/Americana/from Mount/Attacker|Americana from Mount as the attacker]] · **Both sides**: [[Submissions/Americana/from Mount|Americana from Mount]]
 
 </section>
 

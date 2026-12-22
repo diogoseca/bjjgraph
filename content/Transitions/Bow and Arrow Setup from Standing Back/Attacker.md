@@ -197,7 +197,8 @@ description: "Master attacking with the Bow and Arrow Setup from Standing Back C
       "thumbnailUrl": "https://i.ytimg.com/vi/DQQgYqnCVAA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DQQgYqnCVAA",
       "url": "https://www.youtube.com/watch?v=DQQgYqnCVAA",
-      "duration": "PT116S"
+      "duration": "PT116S",
+      "uploadDate": "2019-05-22T20:27:21-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Master attacking with the Bow and Arrow Setup from Standing Back C
 The Bow and Arrow Setup from Standing Back Control represents an advanced gi-specific attacking sequence where the primary objective is converting volatile standing back control into a stable grounded position with the collar grip already established for a high-percentage finish. The attacker must coordinate three simultaneous actions: releasing one arm from the seat belt to obtain a collar grip, maintaining chest-to-back connection and control with the remaining arm and hooks, and executing a controlled sit-down that brings the opponent to the ground without losing positional dominance. The technique rewards patience and precise timing over explosive movement, as the critical phase—the collar grip transition—requires deliberate hand placement under pressure. Practitioners who master this setup develop the ability to bypass the most difficult phase of the bow and arrow attack by obtaining the grip in a context where it is mechanically easier, then transitioning to a finishing environment where stability and leverage favor the attacker.
 
 **From Position**: [[Positions/Back Control/Standing Back Control]] (Top)
+
+**Other side**: [[Transitions/Bow and Arrow Setup from Standing Back/Defender|Bow and Arrow Setup from Standing Back as the defender]] · **Both sides**: [[Transitions/Bow and Arrow Setup from Standing Back|Bow and Arrow Setup from Standing Back]]
 
 </section>
 

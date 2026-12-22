@@ -165,7 +165,8 @@ description: "Learn to defend and counter the Kiss of the Dragon from Reverse De
       "thumbnailUrl": "https://i.ytimg.com/vi/0QNdTgoDIm8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0QNdTgoDIm8",
       "url": "https://www.youtube.com/watch?v=0QNdTgoDIm8",
-      "duration": "PT95S"
+      "duration": "PT95S",
+      "uploadDate": "2020-04-24T06:06:33-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Learn to defend and counter the Kiss of the Dragon from Reverse De
 As the defender against Kiss of the Dragon from RDLR, you are the top player facing an opponent who has established Reverse De La Riva Guard and is threatening to invert underneath you to take your back. Your primary objective is to recognize the inversion setup early and deny the space required for the technique's execution. Successful defense relies on maintaining low base positioning with hips back, controlling the opponent's ankle grip that serves as their steering mechanism, and responding decisively to inversion attempts through sprawl, backstep, or forward pressure before the rotation passes the point of no return. Early recognition and immediate action are far more effective than reacting once the inversion has begun.
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard/Reverse De La Riva Guard]] (Bottom)
+
+**Other side**: [[Transitions/Kiss of the Dragon from RDLR/Attacker|Kiss of the Dragon from RDLR as the attacker]] · **Both sides**: [[Transitions/Kiss of the Dragon from RDLR|Kiss of the Dragon from RDLR]]
 
 </section>
 

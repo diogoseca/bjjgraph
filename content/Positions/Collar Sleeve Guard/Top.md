@@ -170,7 +170,8 @@ description: "Defend and pass collar sleeve guard from top position. Learn grip 
       "thumbnailUrl": "https://i.ytimg.com/vi/N4M0VWhDkMA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/N4M0VWhDkMA",
       "url": "https://www.youtube.com/watch?v=N4M0VWhDkMA",
-      "duration": "PT102S"
+      "duration": "PT102S",
+      "uploadDate": "2022-08-25T15:07:57-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Defend and pass collar sleeve guard from top position. Learn grip 
       "thumbnailUrl": "https://i.ytimg.com/vi/WJ25wu9Ioks/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WJ25wu9Ioks",
       "url": "https://www.youtube.com/watch?v=WJ25wu9Ioks",
-      "duration": "PT104S"
+      "duration": "PT104S",
+      "uploadDate": "2023-04-21T05:00:24-07:00"
     }
   ]
 }
@@ -207,6 +209,8 @@ The bottom player's attacks from collar sleeve guard create specific vulnerabili
 Energy conservation from the top position requires balancing constant pressure with strategic rest periods. Maintaining perfect posture and base against active collar sleeve guard demands significant core and leg strength. Experienced passers develop rhythms where they apply intense passing pressure for 15-20 seconds, then briefly recover while maintaining safe distance before initiating another passing sequence.
 
 Transitioning to dominant positions occurs when you successfully clear the guard structure. The most common progressions lead to side control, knee on belly, or headquarters position. Each requires maintaining control throughout the transition so the bottom player cannot reguard or create scrambles. Successful passers anticipate the bottom player's guard recovery attempts and use grips and weight distribution to shut down reguard before it develops.
+
+**Other side**: [[Positions/Collar Sleeve Guard/Bottom|Collar Sleeve Guard from the bottom]] · **Both sides**: [[Positions/Collar Sleeve Guard|Collar Sleeve Guard]]
 
 </section>
 
@@ -290,7 +294,7 @@ Transitioning to dominant positions occurs when you successfully clear the guard
 <p class="section-subtitle">What should you do from Collar Sleeve Guard (Top)?</p>
 
 **If opponent has established both collar and sleeve grips with strong tension:**
-- Execute **[[Transitions/Grip Break/Attacker|Grip Break]]** → [[Collar Sleeve Guard Top]] (Probability: 70%)
+- Execute **[[Transitions/Grip Break/Attacker|Grip Break]]** → Collar Sleeve Guard Top (Probability: 70%)
 - Execute **[[Transitions/Headquarters Pass/Attacker|Headquarters Pass]]** → [[Positions/Headquarters Position]] (Probability: 60%)
 
 
@@ -301,7 +305,7 @@ Transitioning to dominant positions occurs when you successfully clear the guard
 
 **If opponent shoots triangle by bringing leg high around your neck:**
 - Execute **[[Transitions/Stack Pass/Attacker|Stack Pass]]** → [[Positions/Side Control]] (Probability: 55%)
-- Execute **[[Transitions/Posture Recovery/Attacker|Posture Recovery]]** → [[Collar Sleeve Guard Top]] (Probability: 70%)
+- Execute **[[Transitions/Posture Recovery/Attacker|Posture Recovery]]** → Collar Sleeve Guard Top (Probability: 70%)
 
 
 **If opponent maintains distance with extended legs and frames:**

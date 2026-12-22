@@ -159,7 +159,8 @@ description: "Defend the toe hold from Inside Sankaku with grip fighting, body r
       "thumbnailUrl": "https://i.ytimg.com/vi/3a9k8-ZcYrk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3a9k8-ZcYrk",
       "url": "https://www.youtube.com/watch?v=3a9k8-ZcYrk",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2023-11-02T17:00:29-07:00"
     }
   ]
 }
@@ -175,6 +176,8 @@ Defending the toe hold from Inside Sankaku demands immediate recognition and pro
 
 **Opponent's Starting Position**: [[Positions/Inside Sankaku]] (Top)
 
+
+**Other side**: [[Submissions/Toe Hold/from Inside Sankaku/Attacker|Toe Hold from Inside Sankaku as the attacker]] · **Both sides**: [[Submissions/Toe Hold/from Inside Sankaku|Toe Hold from Inside Sankaku]]
 
 </section>
 

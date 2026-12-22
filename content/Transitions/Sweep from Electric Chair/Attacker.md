@@ -197,7 +197,8 @@ description: "Master executing the Sweep from Electric Chair in BJJ. Step-by-ste
       "thumbnailUrl": "https://i.ytimg.com/vi/9CxxyZEd7-E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9CxxyZEd7-E",
       "url": "https://www.youtube.com/watch?v=9CxxyZEd7-E",
-      "duration": "PT76S"
+      "duration": "PT76S",
+      "uploadDate": "2019-01-18T13:09:44-08:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Master executing the Sweep from Electric Chair in BJJ. Step-by-ste
 The Sweep from Electric Chair is executed from bottom lockdown half guard, using the Electric Chair position's splitting pressure to create an irrecoverable off-balance that rolls the opponent directly into mount. As the attacker, your primary weapons are the coordinated lockdown tension, deep underhook leverage, and ankle control that together create a sweeping mechanism the opponent cannot resist once fully committed. Success depends on establishing all three control points before committing to the sweep, then executing a powerful hip extension that converts submission pressure into sweeping momentum. The technique rewards patience in setup and explosive commitment in execution.
 
 **From Position**: [[Positions/Half Guard/Electric Chair]] (Bottom)
+
+**Other side**: [[Transitions/Sweep from Electric Chair/Defender|Sweep from Electric Chair as the defender]] · **Both sides**: [[Transitions/Sweep from Electric Chair|Sweep from Electric Chair]]
 
 </section>
 

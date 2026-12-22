@@ -191,7 +191,8 @@ description: "Complete guide to executing the arm drag from clinch bottom. Step-
       "thumbnailUrl": "https://i.ytimg.com/vi/KcCBtWfmKZY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KcCBtWfmKZY",
       "url": "https://www.youtube.com/watch?v=KcCBtWfmKZY",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2011-03-16T05:57:09-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete guide to executing the arm drag from clinch bottom. Step-
 As the attacker executing the arm drag from clinch bottom, your objective is to convert a disadvantageous standing clinch into dominant back control through precise grip manipulation and lateral movement. You are working from an inferior clinch position where your opponent has better grips, head position, or forward pressure, and you need to redirect their offensive energy into an exposed back. The arm drag is your highest-percentage option because it requires no superior strength or wrestling pedigree, only proper timing, grip placement, and footwork. Your success depends on identifying the moment your opponent commits an arm forward, establishing a secure two-on-one grip, and executing the pull-and-step simultaneously before they can retract or square their hips. The entire technique must happen as one fluid motion rather than a series of disconnected steps.
 
 **From Position**: [[Positions/Clinch]] (Bottom)
+
+**Other side**: [[Transitions/Arm Drag from Clinch Bottom/Defender|Arm Drag from Clinch Bottom as the defender]] · **Both sides**: [[Transitions/Arm Drag from Clinch Bottom|Arm Drag from Clinch Bottom]]
 
 </section>
 

@@ -185,7 +185,8 @@ description: "How to execute Reverse X-Guard Entry in BJJ. Attacking perspective
       "thumbnailUrl": "https://i.ytimg.com/vi/dISye8G6dpU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dISye8G6dpU",
       "url": "https://www.youtube.com/watch?v=dISye8G6dpU",
-      "duration": "PT190S"
+      "duration": "PT190S",
+      "uploadDate": "2023-01-09T23:00:10-08:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ The entry requires precise timing and hip mobility, as you must thread your legs
 This technique represents a sophisticated evolution in modern guard play, bridging inverted guard mobility with the powerful mechanical advantages of X-Guard systems. Practitioners who develop proficiency find it becomes a reliable pathway when standard berimbolo or back take entries are blocked.
 
 **From Position**: [[Positions/Inverted Guard]] (Bottom)
+
+**Other side**: [[Transitions/Reverse X-Guard Entry/Defender|Reverse X-Guard Entry as the defender]] · **Both sides**: [[Transitions/Reverse X-Guard Entry|Reverse X-Guard Entry]]
 
 </section>
 

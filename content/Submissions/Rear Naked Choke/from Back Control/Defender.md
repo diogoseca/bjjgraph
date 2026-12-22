@@ -165,7 +165,8 @@ description: "Defend and escape the rear naked choke from back control. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/kXvNLzTMVPk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kXvNLzTMVPk",
       "url": "https://www.youtube.com/watch?v=kXvNLzTMVPk",
-      "duration": "PT46S"
+      "duration": "PT46S",
+      "uploadDate": "2015-02-16T21:24:46-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend and escape the rear naked choke from back control. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/R6W9P4_SMzY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/R6W9P4_SMzY",
       "url": "https://www.youtube.com/watch?v=R6W9P4_SMzY",
-      "duration": "PT103S"
+      "duration": "PT103S",
+      "uploadDate": "2021-02-28T05:30:02-08:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Defend and escape the rear naked choke from back control. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/3RbOD9fhi20/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3RbOD9fhi20",
       "url": "https://www.youtube.com/watch?v=3RbOD9fhi20",
-      "duration": "PT210S"
+      "duration": "PT210S",
+      "uploadDate": "2023-08-31T15:30:49-07:00"
     }
   ]
 }
@@ -203,6 +206,8 @@ The most critical window for successful defense is before the choking arm crosse
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
 
+
+**Other side**: [[Submissions/Rear Naked Choke/from Back Control/Attacker|Rear Naked Choke from Back Control as the attacker]] · **Both sides**: [[Submissions/Rear Naked Choke/from Back Control|Rear Naked Choke from Back Control]]
 
 </section>
 

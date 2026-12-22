@@ -170,7 +170,8 @@ description: "Master bottom butterfly half guard - hybrid position combining but
       "thumbnailUrl": "https://i.ytimg.com/vi/IPe_nWt17bg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IPe_nWt17bg",
       "url": "https://www.youtube.com/watch?v=IPe_nWt17bg",
-      "duration": "PT628S"
+      "duration": "PT628S",
+      "uploadDate": "2026-02-01T21:15:03-08:00"
     }
   ]
 }
@@ -189,6 +190,8 @@ The mechanical advantage of this position derives from the asymmetric base disru
 From bottom butterfly half guard, the practitioner has access to multiple high-percentage sweeping techniques including the 100% sweep, old school sweep, and traditional butterfly sweep variations. Each of these attacks creates specific defensive reactions from the opponent, which in turn open opportunities for alternative techniques or transitions to related guard systems. When the opponent successfully defends primary sweeps, seamless entries to deep half guard, X-guard, and back attack positions ensure the bottom player maintains offensive initiative. The position also connects naturally to leg lock entries and lockdown systems, creating a comprehensive offensive framework that adapts to various defensive strategies.
 
 Success in butterfly half guard bottom requires mastering several key technical elements: maintaining active upward pressure through the butterfly hook, establishing and retaining upper body control through underhooks or collar ties, preserving seated or semi-reclined posture to prevent being flattened, and constantly adjusting hip angles to optimize sweep mechanics. The position demands active engagement rather than passive maintenance - the bottom player must continuously threaten attacks to keep the opponent reactive and prevent them from settling into strong defensive positions or initiating their own passing sequences.
+
+**Other side**: [[Positions/Half Guard/Butterfly Half Guard/Top|Butterfly Half Guard from the top]] · **Both sides**: [[Positions/Half Guard/Butterfly Half Guard|Butterfly Half Guard]]
 
 </section>
 
@@ -415,7 +418,7 @@ Isolated drill focusing exclusively on hip angle adjustments to optimize sweep m
 - **[[Positions/Dogfight Position]]** - Transitional state during sweep execution and scrambles
 - **[[Transitions/Butterfly Sweep]]** - Primary offensive technique utilizing butterfly hook mechanics
 - **[[Transitions/Old School Sweep]]** - High-percentage sweep when opponent posts hand to defend elevation
-- **[[Butterfly Hook Retention]]** - Essential principle for maintaining active butterfly hook under pressure
+- **Butterfly Hook Retention** - Essential principle for maintaining active butterfly hook under pressure
 - **[[Transitions/Underhook Sweep from Half]]** - Related sweep technique sharing underhook mechanics from half guard
 - **[[Transitions/Waiter Sweep]]** - Alternative sweep option when opponent establishes strong shoulder pressure
 

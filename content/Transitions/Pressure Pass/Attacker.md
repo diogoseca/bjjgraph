@@ -191,7 +191,8 @@ description: "How to execute Pressure Pass in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/kBZpBEY-t-o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kBZpBEY-t-o",
       "url": "https://www.youtube.com/watch?v=kBZpBEY-t-o",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2025-05-10T22:00:54-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute Pressure Pass in BJJ. Attacking perspective with se
 The Pressure Pass is a fundamental guard passing technique that relies on controlled, heavy pressure to pin the opponent's hips and progressively advance past their legs. Unlike speed-based passes that seek to quickly bypass the guard, pressure passing emphasizes control, weight distribution, and methodical advancement. This approach is particularly effective against flexible opponents or those with strong retention, as it limits their mobility and forces them to carry your weight while you systematically break down their defensive structure. The Pressure Pass can be initiated from various guard positions including closed guard, half guard, and open guard variations. The key principle is establishing chest-to-chest or chest-to-hip pressure while controlling the opponent's hips and preventing them from creating space or recovering their guard. This pass is highly effective in gi and no-gi contexts and forms the foundation of many modern guard passing systems. The technique requires patience, proper weight distribution, and the ability to maintain pressure while advancing position incrementally.
 
 **From Position**: [[Positions/Combat Base]] (Top)
+
+**Other side**: [[Transitions/Pressure Pass/Defender|Pressure Pass as the defender]] · **Both sides**: [[Transitions/Pressure Pass|Pressure Pass]]
 
 </section>
 

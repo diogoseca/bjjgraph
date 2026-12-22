@@ -51,7 +51,8 @@ description: "Master defending the Old School Sweep in BJJ half guard. Counter l
       "thumbnailUrl": "https://i.ytimg.com/vi/3CM7prP1kzc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3CM7prP1kzc",
       "url": "https://www.youtube.com/watch?v=3CM7prP1kzc",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2018-07-19T15:00:50-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master defending the Old School Sweep in BJJ half guard. Counter l
       "thumbnailUrl": "https://i.ytimg.com/vi/4M_9jlXDCtE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4M_9jlXDCtE",
       "url": "https://www.youtube.com/watch?v=4M_9jlXDCtE",
-      "duration": "PT231S"
+      "duration": "PT231S",
+      "uploadDate": "2021-12-30T17:27:26-08:00"
     }
   ]
 }

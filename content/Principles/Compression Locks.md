@@ -158,7 +158,8 @@ description: "Compression locks fold a limb around a wedge, creating pressure in
       "thumbnailUrl": "https://i.ytimg.com/vi/j3vxcRC51m4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/j3vxcRC51m4",
       "url": "https://www.youtube.com/watch?v=j3vxcRC51m4",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-03-21T12:23:54-07:00"
     },
     {
       "@type": "VideoObject",
@@ -168,7 +169,8 @@ description: "Compression locks fold a limb around a wedge, creating pressure in
       "thumbnailUrl": "https://i.ytimg.com/vi/wlWBHgv5Txw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wlWBHgv5Txw",
       "url": "https://www.youtube.com/watch?v=wlWBHgv5Txw",
-      "duration": "PT221S"
+      "duration": "PT221S",
+      "uploadDate": "2022-12-04T11:40:01-08:00"
     },
     {
       "@type": "VideoObject",
@@ -178,7 +180,8 @@ description: "Compression locks fold a limb around a wedge, creating pressure in
       "thumbnailUrl": "https://i.ytimg.com/vi/wwl97QswDn4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wwl97QswDn4",
       "url": "https://www.youtube.com/watch?v=wwl97QswDn4",
-      "duration": "PT124S"
+      "duration": "PT124S",
+      "uploadDate": "2014-02-10T13:55:29-08:00"
     }
   ]
 }

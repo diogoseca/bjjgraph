@@ -197,7 +197,8 @@ description: "How to execute Triangle from Mount in BJJ. Attacking perspective w
       "thumbnailUrl": "https://i.ytimg.com/vi/FPpTdENZrcE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FPpTdENZrcE?start=89",
       "url": "https://www.youtube.com/watch?v=FPpTdENZrcE",
-      "duration": "PT187S"
+      "duration": "PT187S",
+      "uploadDate": "2026-02-21T23:09:59-08:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "How to execute Triangle from Mount in BJJ. Attacking perspective w
       "thumbnailUrl": "https://i.ytimg.com/vi/9m9VA9StG4w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9m9VA9StG4w",
       "url": "https://www.youtube.com/watch?v=9m9VA9StG4w",
-      "duration": "PT275S"
+      "duration": "PT275S",
+      "uploadDate": "2018-01-10T00:28:03-08:00"
     }
   ]
 }
@@ -226,6 +228,8 @@ Strategically, Triangle from Mount functions as a chain-attack catalyst. When th
 At competition level, the mounted triangle is devastating because it combines positional dominance with immediate submission threat. The attacker retains mount points while threatening a blood choke, and failed defense typically leads to armbar or back take opportunities rather than positional loss. The key challenge is managing the transition moment when the leg swings over—this brief window of instability is where most failures occur, making timing and weight distribution the critical variables for success.
 
 **From Position**: [[Positions/Mount/3-4 Mount]] (Top)
+
+**Other side**: [[Transitions/Triangle from Mount/Defender|Triangle from Mount as the defender]] · **Both sides**: [[Transitions/Triangle from Mount|Triangle from Mount]]
 
 </section>
 

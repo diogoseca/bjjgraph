@@ -172,7 +172,8 @@ description: "Master offensive strategies from top Mount in BJJ. Learn control m
       "thumbnailUrl": "https://i.ytimg.com/vi/SGZ5wD3z73Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SGZ5wD3z73Q",
       "url": "https://www.youtube.com/watch?v=SGZ5wD3z73Q",
-      "duration": "PT106S"
+      "duration": "PT106S",
+      "uploadDate": "2017-02-15T07:17:54-08:00"
     }
   ]
 }
@@ -197,6 +198,8 @@ Positional progression drives the top mount game. Low mount emphasizes control a
 The decision to advance through these variations should follow the bottom player's reactions rather than a predetermined sequence. Rushing to high mount against an opponent with active hips risks losing position. Conversely, remaining static in low mount without threatening submissions wastes the position's offensive potential. Reading your opponent's energy level, defensive patterns, and hand positioning determines the optimal moment to advance or attack.
 
 Mount retention mechanics require constant adjustment. When the bottom player bridges, grapevine the legs and drive hips forward. When they hip escape, slide your knee up and threaten Americana or transition to high mount. When they turn to their side, immediately follow with technical mount hooks. Each defensive pattern has a specific retention response that simultaneously maintains position and advances your offensive campaign.
+
+**Other side**: [[Positions/Mount/Bottom|Mount from the bottom]] · **Both sides**: [[Positions/Mount|Mount]]
 
 </section>
 
@@ -273,20 +276,20 @@ Mount retention mechanics require constant adjustment. When the bottom player br
 <p class="section-subtitle">What should you do from Mount (Top)?</p>
 
 **If opponent establishes strong frames and begins hip escape to create distance:**
-- Execute **[[Follow hips and re-center/Attacker|Follow hips and re-center]]** → [[Positions/Mount]] (Probability: 60%)
-- Execute **[[Americana on framing arm/Attacker|Americana on framing arm]]** → [[game-over]] (Probability: 50%)
+- Execute **Follow hips and re-center** → [[Positions/Mount]] (Probability: 60%)
+- Execute **Americana on framing arm** → [[game-over]] (Probability: 50%)
 - Execute **[[Transitions/High Mount Transition/Attacker|High Mount Transition]]** → [[Positions/Mount/High Mount]] (Probability: 55%)
 
 
 **If opponent extends arm to frame on face, neck, or chest creating isolation opportunity:**
 - Execute **[[Transitions/Mount to Armbar/Attacker|Mount to Armbar]]** → [[Positions/Armbar Control]] (Probability: 70%)
-- Execute **[[Submissions/Americana/Attacker|Americana]]** → [[game-over]] (Probability: 50%)
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[game-over]] (Probability: 45%)
+- Execute **[[Submissions/Americana|Americana]]** → [[game-over]] (Probability: 50%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[game-over]] (Probability: 45%)
 
 
 **If opponent keeps elbows tight to body defending all arm attacks effectively:**
-- Execute **[[Submissions/Cross Collar Choke/Attacker|Cross Collar Choke]]** → [[game-over]] (Probability: 55%)
-- Execute **[[Positions/Mount/Mounted Triangle/Attacker|Mounted Triangle]]** → [[Positions/Mount/Mounted Triangle]] (Probability: 40%)
+- Execute **[[Submissions/Cross Collar Choke|Cross Collar Choke]]** → [[game-over]] (Probability: 55%)
+- Execute **[[Transitions/Mounted Triangle/Attacker|Mounted Triangle]]** → [[Positions/Mount/Mounted Triangle]] (Probability: 40%)
 - Execute **[[Transitions/High Mount Transition/Attacker|High Mount Transition]]** → [[Positions/Mount/High Mount]] (Probability: 50%)
 
 
@@ -295,7 +298,7 @@ Mount retention mechanics require constant adjustment. When the bottom player br
 
 
 **If opponent bridges explosively attempting upa reversal:**
-- Execute **[[Post and re-settle/Attacker|Post and re-settle]]** → [[Positions/Mount]] (Probability: 65%)
+- Execute **Post and re-settle** → [[Positions/Mount]] (Probability: 65%)
 - Execute **[[Transitions/S-Mount Transition/Attacker|S-Mount Transition]]** → [[Positions/Mount/S Mount]] (Probability: 50%)
 
 

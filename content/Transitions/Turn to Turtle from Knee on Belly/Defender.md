@@ -146,6 +146,8 @@ When your opponent attempts to turn away from Knee on Belly toward turtle, you f
 
 **Opponent's Starting Position**: [[Positions/Knee on Belly]] (Bottom)
 
+**Other side**: [[Transitions/Turn to Turtle from Knee on Belly/Attacker|Turn to Turtle from Knee on Belly as the attacker]] · **Both sides**: [[Transitions/Turn to Turtle from Knee on Belly|Turn to Turtle from Knee on Belly]]
+
 </section>
 
 

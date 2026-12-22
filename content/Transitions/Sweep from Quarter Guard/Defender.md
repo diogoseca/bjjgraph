@@ -152,6 +152,8 @@ As the defender in the Sweep from Quarter Guard, you are the top player who has 
 
 **Opponent's Starting Position**: [[Positions/Quarter Guard]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Quarter Guard/Attacker|Sweep from Quarter Guard as the attacker]] · **Both sides**: [[Transitions/Sweep from Quarter Guard|Sweep from Quarter Guard]]
+
 </section>
 
 

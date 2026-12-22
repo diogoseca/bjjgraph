@@ -184,6 +184,8 @@ Strategically, this pass is most effective when opponent has committed heavily t
 
 **From Position**: [[Positions/Lapel Guard]] (Top)
 
+**Other side**: [[Transitions/Backstep Around Worm Guard/Defender|Backstep Around Worm Guard as the defender]] · **Both sides**: [[Transitions/Backstep Around Worm Guard|Backstep Around Worm Guard]]
+
 </section>
 
 

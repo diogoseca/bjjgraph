@@ -165,7 +165,8 @@ description: "How to defend against Arm Triangle from Top in BJJ. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/MhQE5oM5kQM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MhQE5oM5kQM?start=2",
       "url": "https://www.youtube.com/watch?v=MhQE5oM5kQM",
-      "duration": "PT48S"
+      "duration": "PT48S",
+      "uploadDate": "2023-09-19T08:08:59-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The critical defensive window occurs between the moment the attacker locks their
 Once the choke is fully locked with the attacker sprawled on the finishing side, escape becomes significantly more difficult but not impossible. The key late-stage defense involves turning into the attacker and walking your hips away to reduce the compression angle, combined with working your trapped hand toward your own face to create space between your bicep and neck. Understanding that the arm triangle is a blood choke with rapid onset means you must act immediately when you recognize the threat—hesitation of even a few seconds once the squeeze is applied can result in unconsciousness.
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
+
+**Other side**: [[Transitions/Arm Triangle from Top/Attacker|Arm Triangle from Top as the attacker]] · **Both sides**: [[Transitions/Arm Triangle from Top|Arm Triangle from Top]]
 
 </section>
 

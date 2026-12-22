@@ -157,7 +157,8 @@ description: "Complete defensive guide against the calf slicer from saddle inclu
       "thumbnailUrl": "https://i.ytimg.com/vi/UIaZYXwrDJM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UIaZYXwrDJM",
       "url": "https://www.youtube.com/watch?v=UIaZYXwrDJM",
-      "duration": "PT21S"
+      "duration": "PT21S",
+      "uploadDate": "2016-10-24T06:26:50-07:00"
     }
   ]
 }
@@ -173,6 +174,8 @@ Defending the calf slicer from saddle requires recognizing that you are already 
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Saddle]] (Top)
 
+
+**Other side**: [[Submissions/Calf Slicer/from Saddle/Attacker|Calf Slicer from Saddle as the attacker]] · **Both sides**: [[Submissions/Calf Slicer/from Saddle|Calf Slicer from Saddle]]
 
 </section>
 

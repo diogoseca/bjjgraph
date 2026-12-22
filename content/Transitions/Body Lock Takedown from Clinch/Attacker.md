@@ -191,7 +191,8 @@ description: "Learn to execute the body lock takedown from clinch. Step-by-step 
       "thumbnailUrl": "https://i.ytimg.com/vi/GOwulE_PIMg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GOwulE_PIMg?start=26",
       "url": "https://www.youtube.com/watch?v=GOwulE_PIMg",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2021-03-25T16:01:46-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the body lock takedown from clinch. Step-by-step 
       "thumbnailUrl": "https://i.ytimg.com/vi/2gknwIfTeN0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2gknwIfTeN0",
       "url": "https://www.youtube.com/watch?v=2gknwIfTeN0",
-      "duration": "PT193S"
+      "duration": "PT193S",
+      "uploadDate": "2022-11-29T07:00:11-08:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Learn to execute the body lock takedown from clinch. Step-by-step 
 The body lock takedown from clinch is a power-based takedown that leverages your entire body as a unified driving system to bring the opponent to the mat. As the attacker, your primary objective is establishing a locked grip around the opponent's torso, loading your hips for explosive forward pressure, and driving at the correct angle to collapse their base. The technique rewards proper mechanics over raw strength, as the interlocked hands create a closed kinetic chain where your legs, hips, and upper body transfer force directly into the opponent's center of mass. Success depends on controlling the grip-fighting phase, committing decisively to the drive, and maintaining chest-to-chest connection throughout the entire sequence from standing to ground.
 
 **From Position**: [[Positions/Clinch]] (Top)
+
+**Other side**: [[Transitions/Body Lock Takedown from Clinch/Defender|Body Lock Takedown from Clinch as the defender]] · **Both sides**: [[Transitions/Body Lock Takedown from Clinch|Body Lock Takedown from Clinch]]
 
 </section>
 

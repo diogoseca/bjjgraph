@@ -173,6 +173,8 @@ Passing opportunities emerge only after successful overhook escape and posture r
 
 Competition preparation requires specific drilling of New York defensive protocols, as the position appears infrequently enough that many competitors lack adequate live experience with proper escape mechanics. Top players who invest in systematic rubber guard defense gain substantial competitive advantages through technical preparation, as most practitioners rely on instinctive responses that prove ineffective against proper New York implementation. Understanding both the attacking mechanics and defensive requirements provides the most comprehensive preparation for encountering this position in competitive contexts.
 
+**Other side**: [[Positions/Rubber Guard/New York Control/Bottom|New York Control from the bottom]] · **Both sides**: [[Positions/Rubber Guard/New York Control|New York Control]]
+
 </section>
 
 

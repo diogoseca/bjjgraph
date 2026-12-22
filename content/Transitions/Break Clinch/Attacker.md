@@ -197,7 +197,8 @@ description: "Complete guide to executing the clinch break in BJJ. Learn frame c
       "thumbnailUrl": "https://i.ytimg.com/vi/yEGyEjjgkKU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yEGyEjjgkKU",
       "url": "https://www.youtube.com/watch?v=yEGyEjjgkKU",
-      "duration": "PT82S"
+      "duration": "PT82S",
+      "uploadDate": "2020-10-08T10:10:48-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Complete guide to executing the clinch break in BJJ. Learn frame c
 Executing the clinch break requires a systematic approach that combines grip fighting, structural framing, and explosive separation into one coordinated sequence. As the person initiating the break from the disadvantaged clinch position, your primary objective is to neutralize your opponent's controlling grips, establish inside frames that prevent them from maintaining chest-to-chest proximity, and then create enough distance through a decisive push-off and footwork combination that the opponent cannot immediately re-engage. The break must be treated as an active offensive technique with specific mechanical steps rather than a panicked retreat, because undisciplined separation creates vulnerability to snap-downs, level changes, and follow-up takedown entries. Success depends on reading when the opponent's weight is committed and timing the separation to exploit moments of overextension or grip transition.
 
 **From Position**: [[Positions/Clinch]] (Bottom)
+
+**Other side**: [[Transitions/Break Clinch/Defender|Break Clinch as the defender]] · **Both sides**: [[Transitions/Break Clinch|Break Clinch]]
 
 </section>
 

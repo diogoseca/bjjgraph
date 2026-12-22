@@ -191,7 +191,8 @@ description: "How to execute Leg Extraction from Lapel Wrap in BJJ. Systematic g
       "thumbnailUrl": "https://i.ytimg.com/vi/BbON-7b8iM4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BbON-7b8iM4?start=56",
       "url": "https://www.youtube.com/watch?v=BbON-7b8iM4",
-      "duration": "PT289S"
+      "duration": "PT289S",
+      "uploadDate": "2022-08-24T14:09:52-07:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ The technique requires understanding the mechanical principles of how the lapel 
 Strategically, this extraction must be completed before attempting any guard passing sequences. The lapel wrap converts your forward pressure and explosive movements into sweeping momentum for the bottom player, making aggressive passing attempts counterproductive. Master this extraction to neutralize modern lapel guard systems and restore your ability to implement your preferred passing game.
 
 **From Position**: [[Positions/Ringworm Guard]] (Top)
+
+**Other side**: [[Transitions/Leg Extraction from Lapel Wrap/Defender|Leg Extraction from Lapel Wrap as the defender]] · **Both sides**: [[Transitions/Leg Extraction from Lapel Wrap|Leg Extraction from Lapel Wrap]]
 
 </section>
 

@@ -165,7 +165,8 @@ description: "Complete defender guide for the Knee Slice from Z-Guard. Learn rec
       "thumbnailUrl": "https://i.ytimg.com/vi/wZ-QdL6wPPI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wZ-QdL6wPPI",
       "url": "https://www.youtube.com/watch?v=wZ-QdL6wPPI",
-      "duration": "PT142S"
+      "duration": "PT142S",
+      "uploadDate": "2019-05-15T08:02:27-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Complete defender guide for the Knee Slice from Z-Guard. Learn rec
 Defending the Knee Slice from Z-Guard requires early recognition of the passing sequence and proactive disruption before the knee slice reaches the point of no return. The defender's primary advantage lies in the Z-Guard's superior framing geometry, which provides multiple opportunities to re-insert the knee shield, enter deep half guard, or use framing to create enough space for guard recovery. The critical defensive principle is never allowing the top player to simultaneously control the upper body and collapse the knee shield—disrupting either element derails the pass. Once the passer achieves both upper body control and shield collapse, defensive options narrow rapidly, making early intervention essential for consistent defense.
 
 **Opponent's Starting Position**: [[Positions/Z-Guard]] (Top)
+
+**Other side**: [[Transitions/Knee Slice from Z-Guard/Attacker|Knee Slice from Z-Guard as the attacker]] · **Both sides**: [[Transitions/Knee Slice from Z-Guard|Knee Slice from Z-Guard]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "Execute the collar drag from open guard to achieve front headlock 
       "thumbnailUrl": "https://i.ytimg.com/vi/hOM67NwKXqE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hOM67NwKXqE",
       "url": "https://www.youtube.com/watch?v=hOM67NwKXqE",
-      "duration": "PT93S"
+      "duration": "PT93S",
+      "uploadDate": "2018-02-02T07:52:56-08:00"
     }
   ]
 }
@@ -208,6 +209,8 @@ As the attacker executing the collar drag from open guard, your primary objectiv
 The collar drag rewards patience and reading ability over explosiveness. The best collar drags appear effortless because the attacker waits for the precise moment when the opponent's weight shifts forward, then applies the drag at the peak of their forward commitment. This requires developing sensitivity to your opponent's weight distribution through your grips and leg frames, recognizing the subtle shifts that signal opportunity. Once you internalize this timing, the collar drag becomes one of the highest-percentage techniques in your open guard arsenal, capable of reversing position against larger, stronger opponents with minimal energy expenditure.
 
 **From Position**: [[Positions/Open Guard]] (Bottom)
+
+**Other side**: [[Transitions/Collar Drag from Open Guard/Defender|Collar Drag from Open Guard as the defender]] · **Both sides**: [[Transitions/Collar Drag from Open Guard|Collar Drag from Open Guard]]
 
 </section>
 

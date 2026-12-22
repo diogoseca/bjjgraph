@@ -191,7 +191,8 @@ description: "Learn to execute the Technical Stand Up from Ground. Step-by-step 
       "thumbnailUrl": "https://i.ytimg.com/vi/4yc0Swz_El0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4yc0Swz_El0",
       "url": "https://www.youtube.com/watch?v=4yc0Swz_El0",
-      "duration": "PT39S"
+      "duration": "PT39S",
+      "uploadDate": "2022-10-25T10:37:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the Technical Stand Up from Ground. Step-by-step 
       "thumbnailUrl": "https://i.ytimg.com/vi/bRMQRElVLho/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bRMQRElVLho",
       "url": "https://www.youtube.com/watch?v=bRMQRElVLho",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2019-08-28T07:57:33-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Learn to execute the Technical Stand Up from Ground. Step-by-step 
 From the attacker's perspective, the Technical Stand Up from Ground requires precise coordination of hand posting, hip elevation, and leg positioning to create a safe pathway from ground to standing. The movement demands constant awareness of the opponent's position and potential offensive reactions throughout every phase. Success depends on creating sufficient distance before initiating the stand up, maintaining a defensive frame with the non-posting hand throughout the transition, and immediately establishing proper distance and stance upon reaching standing. The attacker must sequence the movement efficiently while remaining prepared to abort and recover guard if the opponent closes distance or establishes controlling grips during the transition.
 
 **From Position**: [[Positions/Seated Guard]] (Bottom)
+
+**Other side**: [[Transitions/Technical Stand Up from Ground/Defender|Technical Stand Up from Ground as the defender]] · **Both sides**: [[Transitions/Technical Stand Up from Ground|Technical Stand Up from Ground]]
 
 </section>
 

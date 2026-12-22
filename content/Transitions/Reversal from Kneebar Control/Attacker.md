@@ -186,6 +186,8 @@ The reversal from kneebar control requires the bottom player to redirect their l
 
 **From Position**: [[Positions/Kneebar Control]] (Bottom)
 
+**Other side**: [[Transitions/Reversal from Kneebar Control/Defender|Reversal from Kneebar Control as the defender]] · **Both sides**: [[Transitions/Reversal from Kneebar Control|Reversal from Kneebar Control]]
+
 </section>
 
 

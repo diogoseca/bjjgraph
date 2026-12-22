@@ -52,7 +52,8 @@ description: "Enter the Russian Cowboy single-hook back ride from Turtle Top. Se
       "thumbnailUrl": "https://i.ytimg.com/vi/JgrpnE0HyAY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JgrpnE0HyAY",
       "url": "https://www.youtube.com/watch?v=JgrpnE0HyAY",
-      "duration": "PT149S"
+      "duration": "PT149S",
+      "uploadDate": "2024-02-14T05:03:00-08:00"
     }
   ]
 }

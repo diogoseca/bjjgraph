@@ -170,7 +170,8 @@ description: "Master overhook control from bottom positions. Guard-based whizzer
       "thumbnailUrl": "https://i.ytimg.com/vi/5J92PJO-dEo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5J92PJO-dEo",
       "url": "https://www.youtube.com/watch?v=5J92PJO-dEo",
-      "duration": "PT114S"
+      "duration": "PT114S",
+      "uploadDate": "2023-02-01T08:00:20-08:00"
     }
   ]
 }
@@ -189,6 +190,8 @@ The mechanical advantage of bottom overhook comes from its ability to control op
 From bottom position, the overhook creates direct pathways to high-percentage sweeps and back takes. The elevation of opponent's arm disrupts their base, making them vulnerable to butterfly sweeps, elevator sweeps, and off-balancing attacks. When opponents attempt to pull their arm free, this reaction creates opportunities for arm drag entries to the back or transitions to triangle and omoplata controls. The overhook also serves as an excellent counter to opponent's underhook passing attempts, particularly in half guard where the whizzer prevents the traditional underhook pass.
 
 Modern guard players have integrated overhook control into systematic approaches where the position serves as a central hub connecting multiple attacking sequences. The decision tree from bottom overhook parallels top position applications but with guard-specific contexts: when opponent postures back, pursue arm drags or triangle entries; when they drive forward, transition to front headlock or guillotine controls; when they try to circle away, follow with sweeping motions or back exposure. This systematic approach transforms the bottom overhook from a simple defensive grip into a comprehensive guard retention and attacking platform that works across multiple guard variations and skill levels.
+
+**Other side**: [[Positions/Overhook Control/Top|Overhook Control from the top]] · **Both sides**: [[Positions/Overhook Control|Overhook Control]]
 
 </section>
 

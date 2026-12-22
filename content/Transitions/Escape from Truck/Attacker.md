@@ -191,7 +191,8 @@ description: "Learn to execute the Escape from Truck as the attacker. Step-by-st
       "thumbnailUrl": "https://i.ytimg.com/vi/TSUbl6HmLiw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TSUbl6HmLiw",
       "url": "https://www.youtube.com/watch?v=TSUbl6HmLiw",
-      "duration": "PT181S"
+      "duration": "PT181S",
+      "uploadDate": "2018-05-21T14:41:23-07:00"
     }
   ]
 }
@@ -208,6 +209,8 @@ As the attacker executing the Escape from Truck, you are the bottom player trapp
 Your escape sequence follows a strict priority hierarchy: protect the neck first to prevent spinal submissions, then clear the boot pressure that generates torque, then extract the trapped leg from the entanglement, and finally execute the escape roll or scramble to achieve guard recovery or a top position. Rushing any step or skipping the hierarchy consistently results in submission or worsened position. The granby roll is your highest-percentage escape tool once the foundational control points have been addressed.
 
 **From Position**: [[Positions/Twister Control/Truck]] (Bottom)
+
+**Other side**: [[Transitions/Escape from Truck/Defender|Escape from Truck as the defender]] · **Both sides**: [[Transitions/Escape from Truck|Escape from Truck]]
 
 </section>
 

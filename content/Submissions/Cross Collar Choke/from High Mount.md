@@ -51,7 +51,8 @@ description: "Master the Cross Collar Choke from High Mount in BJJ. Complete gui
       "thumbnailUrl": "https://i.ytimg.com/vi/pXcCvjwjPHw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pXcCvjwjPHw",
       "url": "https://www.youtube.com/watch?v=pXcCvjwjPHw",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2016-03-06T09:35:34-08:00"
     }
   ]
 }

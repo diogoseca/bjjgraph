@@ -185,7 +185,8 @@ description: "How to execute Leg Extraction Escape in BJJ. Attacking perspective
       "thumbnailUrl": "https://i.ytimg.com/vi/7WcJK3B-Gwc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7WcJK3B-Gwc?start=28",
       "url": "https://www.youtube.com/watch?v=7WcJK3B-Gwc",
-      "duration": "PT101S"
+      "duration": "PT101S",
+      "uploadDate": "2010-07-30T11:45:47-07:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ The technique operates on the fundamental principle that the gogoplata's structu
 Strategically, this escape serves as the primary pathway out of gogoplata control when emergency rolling options are unavailable or undesirable due to back exposure risks. The successful completion leaves the defender in half guard top position, which while not dominant, represents a massive positional improvement from the immediate submission threat. Understanding this escape is essential for any practitioner who trains with flexible guard players employing rubber guard systems.
 
 **From Position**: [[Positions/Gogoplata Control]] (Top)
+
+**Other side**: [[Transitions/Leg Extraction Escape/Defender|Leg Extraction Escape as the defender]] · **Both sides**: [[Transitions/Leg Extraction Escape|Leg Extraction Escape]]
 
 </section>
 

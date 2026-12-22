@@ -147,6 +147,8 @@ Defending the Rear Naked Choke from Gift Wrap is among the most difficult defens
 **Opponent's Starting Position**: [[Positions/Gift Wrap]] (Top)
 
 
+**Other side**: [[Submissions/Rear Naked Choke/from Gift Wrap/Attacker|Rear Naked Choke from Gift Wrap as the attacker]] · **Both sides**: [[Submissions/Rear Naked Choke/from Gift Wrap|Rear Naked Choke from Gift Wrap]]
+
 </section>
 
 

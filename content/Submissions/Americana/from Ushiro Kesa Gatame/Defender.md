@@ -157,7 +157,8 @@ description: "Complete defensive guide against the Americana from Ushiro Kesa Ga
       "thumbnailUrl": "https://i.ytimg.com/vi/qfoEZtys84k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qfoEZtys84k",
       "url": "https://www.youtube.com/watch?v=qfoEZtys84k",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2018-10-24T21:15:26-07:00"
     }
   ]
 }
@@ -173,6 +174,8 @@ Defending the Americana from Ushiro Kesa Gatame demands immediate recognition of
 
 **Opponent's Starting Position**: [[Positions/Side Control/Ushiro Kesa Gatame]] (Top)
 
+
+**Other side**: [[Submissions/Americana/from Ushiro Kesa Gatame/Attacker|Americana from Ushiro Kesa Gatame as the attacker]] · **Both sides**: [[Submissions/Americana/from Ushiro Kesa Gatame|Americana from Ushiro Kesa Gatame]]
 
 </section>
 

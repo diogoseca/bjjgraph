@@ -191,7 +191,8 @@ description: "Learn to attack with the belly down armbar from Williams Guard. St
       "thumbnailUrl": "https://i.ytimg.com/vi/EdYFELAO6B0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EdYFELAO6B0",
       "url": "https://www.youtube.com/watch?v=EdYFELAO6B0",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2021-12-30T18:16:28-08:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Attacking with the belly down armbar from Williams Guard capitalizes on the arm 
 
 **From Position**: [[Positions/Williams Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Belly Down Armbar/from Williams Guard/Defender|Belly Down Armbar from Williams Guard as the defender]] · **Both sides**: [[Submissions/Belly Down Armbar/from Williams Guard|Belly Down Armbar from Williams Guard]]
 
 </section>
 

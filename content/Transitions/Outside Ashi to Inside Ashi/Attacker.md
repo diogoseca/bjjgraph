@@ -191,7 +191,8 @@ description: "Master the attacker perspective for Outside Ashi to Inside Ashi co
       "thumbnailUrl": "https://i.ytimg.com/vi/ZbK5uGQJ_3w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZbK5uGQJ_3w",
       "url": "https://www.youtube.com/watch?v=ZbK5uGQJ_3w",
-      "duration": "PT78S"
+      "duration": "PT78S",
+      "uploadDate": "2020-12-23T12:34:07-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the attacker perspective for Outside Ashi to Inside Ashi co
 As the attacker executing the Outside Ashi to Inside Ashi transition, you are the practitioner whose leg is currently trapped in your opponent's Outside Ashi-Garami. Your objective is to reverse the positional dynamic by establishing your own Inside Ashi-Garami on the opponent's leg, transforming from the person being attacked to the person attacking. This requires reading your opponent's leg triangle tension, identifying threading windows, and executing the counter-entanglement with commitment and precision. The key insight driving this technique is that your opponent's legs, while controlling your limb, are themselves vulnerable to being entangled. Your free leg becomes the primary weapon, threading across their hip to establish the foundational inside ashi configuration. Successful execution demands that you balance heel protection with offensive opportunity recognition—you must never sacrifice safety for the counter-attack, but you must also recognize and exploit windows of opportunity before they close.
 
 **From Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Top)
+
+**Other side**: [[Transitions/Outside Ashi to Inside Ashi/Defender|Outside Ashi to Inside Ashi as the defender]] · **Both sides**: [[Transitions/Outside Ashi to Inside Ashi|Outside Ashi to Inside Ashi]]
 
 </section>
 

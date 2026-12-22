@@ -185,7 +185,8 @@ description: "Posture from Chill Dog (attacker): Keep the free hand available fo
       "thumbnailUrl": "https://i.ytimg.com/vi/8YvYkGr5FIU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8YvYkGr5FIU",
       "url": "https://www.youtube.com/watch?v=8YvYkGr5FIU",
-      "duration": "PT47S"
+      "duration": "PT47S",
+      "uploadDate": "2023-08-30T10:00:05-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Posture from Chill Dog (attacker): Keep the free hand available fo
       "thumbnailUrl": "https://i.ytimg.com/vi/rj3LRhRCtCA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rj3LRhRCtCA",
       "url": "https://www.youtube.com/watch?v=rj3LRhRCtCA",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2016-07-16T03:34:01-07:00"
     }
   ]
 }
@@ -218,6 +220,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 Recover the elbow from the knee-hugging overhook before lifting posture. Hip control at the high leg can help create slack, but it is only the first checkpoint of passing: the lower guard connections still have to be cleared after the shoulder is free.
 
 **From Position**: [[Positions/Rubber Guard/Chill Dog]] (Top)
+
+**Other side**: [[Transitions/Posture from Chill Dog/Defender|Posture from Chill Dog as the defender]] · **Both sides**: [[Transitions/Posture from Chill Dog|Posture from Chill Dog]]
 
 </section>
 

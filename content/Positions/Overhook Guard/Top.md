@@ -167,6 +167,8 @@ From this position, the top player maintains pressure and control while working 
 
 This position is particularly effective in both gi and no-gi grappling, though the mechanics differ slightly. In gi, the overhook can be reinforced with collar grips, while in no-gi, the control relies more heavily on body positioning and shoulder pressure. Understanding how to maximize control while maintaining mobility is essential for successful guard passing from this configuration.
 
+**Other side**: [[Positions/Overhook Guard/Bottom|Overhook Guard from the bottom]] · **Both sides**: [[Positions/Overhook Guard|Overhook Guard]]
+
 </section>
 
 

@@ -160,6 +160,8 @@ Defending the Jailbreak to Turtle requires the top player to recognize early war
 
 **Opponent's Starting Position**: [[Positions/Jailbreak]] (Bottom)
 
+**Other side**: [[Transitions/Jailbreak to Turtle/Attacker|Jailbreak to Turtle as the attacker]] · **Both sides**: [[Transitions/Jailbreak to Turtle|Jailbreak to Turtle]]
+
 </section>
 
 

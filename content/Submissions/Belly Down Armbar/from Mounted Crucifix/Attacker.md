@@ -191,7 +191,8 @@ description: "Learn to execute the belly down armbar finish from mounted crucifi
       "thumbnailUrl": "https://i.ytimg.com/vi/5eA_LJK-gJo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5eA_LJK-gJo",
       "url": "https://www.youtube.com/watch?v=5eA_LJK-gJo",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2021-03-02T19:25:05-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the belly down armbar finish from mounted crucifi
       "thumbnailUrl": "https://i.ytimg.com/vi/MIo1Q07Ng6U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MIo1Q07Ng6U",
       "url": "https://www.youtube.com/watch?v=MIo1Q07Ng6U",
-      "duration": "PT110S"
+      "duration": "PT110S",
+      "uploadDate": "2023-04-23T16:00:09-07:00"
     }
   ]
 }
@@ -217,6 +219,8 @@ Attacking with the belly down armbar from mounted crucifix combines the already 
 
 **From Position**: [[Positions/Mount/Mounted Crucifix]] (Top)
 
+
+**Other side**: [[Submissions/Belly Down Armbar/from Mounted Crucifix/Defender|Belly Down Armbar from Mounted Crucifix as the defender]] · **Both sides**: [[Submissions/Belly Down Armbar/from Mounted Crucifix|Belly Down Armbar from Mounted Crucifix]]
 
 </section>
 

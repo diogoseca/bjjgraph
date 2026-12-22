@@ -185,7 +185,8 @@ description: "Waiter Sweep (attacker): Bring the shoulder under the hip while co
       "thumbnailUrl": "https://i.ytimg.com/vi/yzCTMZRc-ZY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yzCTMZRc-ZY",
       "url": "https://www.youtube.com/watch?v=yzCTMZRc-ZY",
-      "duration": "PT99S"
+      "duration": "PT99S",
+      "uploadDate": "2018-11-16T16:37:21-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Waiter Sweep (attacker): Bring the shoulder under the hip while co
       "thumbnailUrl": "https://i.ytimg.com/vi/fCqC2CvOKt0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fCqC2CvOKt0",
       "url": "https://www.youtube.com/watch?v=fCqC2CvOKt0",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2019-01-16T16:43:14-08:00"
     }
   ]
 }
@@ -218,6 +220,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 In the cited gi demonstration, the collar connection manages the upper body while hip movement brings the lifted leg into the waiting hand; control of the posting sleeve then assists the reversal. Keep the head protected from a crossface as you move underneath. Once on top, establish hip control and balanced chest pressure for the actual landing before beginning a separate pass.
 
 **From Position**: [[Positions/Half Guard/Deep Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Waiter Sweep/Defender|Waiter Sweep as the defender]] · **Both sides**: [[Transitions/Waiter Sweep|Waiter Sweep]]
 
 </section>
 

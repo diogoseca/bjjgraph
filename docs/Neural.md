@@ -109,7 +109,7 @@ width (U97 b); rows navigate, dim closed parts; heading name, seat, origin (#92)
 34px rows, each its own box (U260), edge fades (#88); the Moves tray ends short of it. Arrival centres the node above sections; scrolled prose covers it.
 
 No control turns the article, Map or Feedback off (U114 a: `readerBook`, `landMap`, `landFeedback`
-unread). Legend bottom right (#35): key 3 s a visit, map alone (`_mapAlone`); bar stays (M3). `landFilm/Card/Hand` store
+unread). Legend bottom right (#35): key 3 s a visit, map alone (`_mapAlone`); no win bar (WINBAR3). `landFilm/Card/Hand` store
 normal visibility; the film follows `readerSection.videos`.
 Hidden questions are not built; hidden hands stay dealt and untimed. Card and hand publish once
 the landing's article renders (≤800ms, D-351); late Videos or film never move them. The hand starts its Win
@@ -506,9 +506,9 @@ value through ONE module (`knowledge-profile.src.js`), so a correct answer moves
   "Sorted by win chance", or that sort offered.
 - **Threat cards**: YOUR win chance if the opponent tries that move now (threat probes,
   `threatIds`; on your submission, their escapes), most dangerous first. Defending: V(s).
-- **Current Win**: the map and current media footer consume chrome's `currentWinView()`
-  (`{text, stale, handId}`), published after the existing all-values gate. No second solve or
-  formatter supplies the footer. Between decisions the shared view names its stale state.
+- **Current Win**: the film's seat row reads chrome's `currentWinView()` (`{text, handId}`, "—"
+  when blank), published by `_publishWinView` after the all-values gate; no second solve or
+  formatter. No win bar (WINBAR3): the suggested card's Win % is the state's.
 - **"—"** keeps the move playable: pending, failed, or over admission (40k states, 400k branches,
   10 s build, 15 s solve). Values follow the first hand.
 

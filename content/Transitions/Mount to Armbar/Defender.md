@@ -165,7 +165,8 @@ description: "How to defend against Mount to Armbar in BJJ. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/ODecb0D7Ux4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ODecb0D7Ux4?start=6",
       "url": "https://www.youtube.com/watch?v=ODecb0D7Ux4",
-      "duration": "PT401S"
+      "duration": "PT401S",
+      "uploadDate": "2023-08-16T23:48:41-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Mount to Armbar in BJJ. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/DLvoR1NORh4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DLvoR1NORh4",
       "url": "https://www.youtube.com/watch?v=DLvoR1NORh4",
-      "duration": "PT19S"
+      "duration": "PT19S",
+      "uploadDate": "2022-05-23T18:51:32-07:00"
     }
   ]
 }
@@ -192,6 +194,8 @@ Defending the Mount to Armbar requires recognizing the attack at the earliest po
 The defender's strategy centers on three priorities in sequence: first, prevent arm isolation by keeping elbows tight and avoiding extended frames that expose the arm; second, if isolation begins, immediately address the pivot by turning into the attacker or creating structural barriers to the leg crossing the face; third, if the transition reaches the sit-back phase, employ armbar-specific defenses including the hitchhiker escape, stacking, or arm extraction to recover to a safer position. Energy management is critical because bottom mount already demands significant effort, and panic-driven responses to the armbar attempt accelerate exhaustion without improving defensive position.
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
+
+**Other side**: [[Transitions/Mount to Armbar/Attacker|Mount to Armbar as the attacker]] · **Both sides**: [[Transitions/Mount to Armbar|Mount to Armbar]]
 
 </section>
 

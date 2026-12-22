@@ -197,7 +197,8 @@ description: "Master the standing guard break from closed guard top. Step-by-ste
       "thumbnailUrl": "https://i.ytimg.com/vi/E4UjJi0n0mM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/E4UjJi0n0mM",
       "url": "https://www.youtube.com/watch?v=E4UjJi0n0mM",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2017-04-27T18:05:21-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Master the standing guard break from closed guard top. Step-by-ste
       "thumbnailUrl": "https://i.ytimg.com/vi/3tvI0nmCXRk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3tvI0nmCXRk",
       "url": "https://www.youtube.com/watch?v=3tvI0nmCXRk",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2022-10-22T07:29:52-07:00"
     }
   ]
 }
@@ -222,6 +224,8 @@ description: "Master the standing guard break from closed guard top. Step-by-ste
 As the attacker executing the stand up in closed guard, your objective is to transition from a kneeling position inside your opponent's closed guard to a controlled standing position that uses gravity to break their ankle lock. This is fundamentally a positional escape followed by a guard opening—you are converting a defensively disadvantaged kneeling position into an offensively advantaged standing position. Success requires a methodical sequence: secure posture, establish hand position, stand with controlled balance, apply guard-breaking pressure, then immediately transition to passing. The most common mistake is rushing the stand-up without first recovering posture and breaking dangerous grips, which exposes you to sweeps and submissions during the vulnerable transition phase. Patience in the setup creates explosiveness in the execution.
 
 **From Position**: [[Positions/Closed Guard]] (Top)
+
+**Other side**: [[Transitions/Stand Up in Closed Guard/Defender|Stand Up in Closed Guard as the defender]] · **Both sides**: [[Transitions/Stand Up in Closed Guard|Stand Up in Closed Guard]]
 
 </section>
 

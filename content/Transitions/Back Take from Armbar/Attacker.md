@@ -191,7 +191,8 @@ description: "Learn to execute the back take from armbar control in BJJ. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/XYBC7viDFnU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XYBC7viDFnU",
       "url": "https://www.youtube.com/watch?v=XYBC7viDFnU",
-      "duration": "PT98S"
+      "duration": "PT98S",
+      "uploadDate": "2019-02-06T10:59:06-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the back take from armbar control in BJJ. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/9upGcbIutvs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9upGcbIutvs",
       "url": "https://www.youtube.com/watch?v=9upGcbIutvs",
-      "duration": "PT137S"
+      "duration": "PT137S",
+      "uploadDate": "2022-09-13T05:05:34-07:00"
     }
   ]
 }
@@ -218,6 +220,8 @@ The attacker's role in the Back Take from Armbar centers on recognizing when the
 Success depends on reading the opponent's defensive commitment accurately. The attacker who waits too long loses the transition window as the opponent settles into a stable defensive position, while the attacker who moves too early gives up a viable armbar attempt. The optimal timing occurs when the opponent has committed to turning but has not yet completed their rotation to a safe position, creating a brief window where the back is accessible and the opponent's defensive momentum can be redirected into your positional control.
 
 **From Position**: [[Positions/Armbar Control]] (Top)
+
+**Other side**: [[Transitions/Back Take from Armbar/Defender|Back Take from Armbar as the defender]] · **Both sides**: [[Transitions/Back Take from Armbar|Back Take from Armbar]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "Complete guide to executing the Z-Guard Pass from top position. Sy
       "thumbnailUrl": "https://i.ytimg.com/vi/Nuh4wnROi-c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Nuh4wnROi-c",
       "url": "https://www.youtube.com/watch?v=Nuh4wnROi-c",
-      "duration": "PT28S"
+      "duration": "PT28S",
+      "uploadDate": "2015-09-26T20:09:58-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete guide to executing the Z-Guard Pass from top position. Sy
 The Z-Guard Pass attacker is the top player who must systematically dismantle the bottom player's elevated knee shield frame to advance to side control. This requires winning three simultaneous battles: the underhook or crossface control war, the knee shield collapse through directional pressure, and the prevention of the bottom player's hip mobility that enables sweeps and transitions. The attacker must approach this pass with patience and methodical pressure rather than explosive force, as the Z-Guard's high shield placement mechanically redirects brute-force attempts into sweep opportunities for the defender. Elite passers treat Z-Guard as a puzzle requiring precise control point acquisition before the actual passing movement begins.
 
 **From Position**: [[Positions/Z-Guard]] (Top)
+
+**Other side**: [[Transitions/Z-Guard Pass/Defender|Z-Guard Pass as the defender]] · **Both sides**: [[Transitions/Z-Guard Pass|Z-Guard Pass]]
 
 </section>
 

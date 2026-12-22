@@ -191,7 +191,8 @@ description: "How to execute Chin Strap Guillotine in BJJ. Attacking perspective
       "thumbnailUrl": "https://i.ytimg.com/vi/KE57Jr4MerA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KE57Jr4MerA",
       "url": "https://www.youtube.com/watch?v=KE57Jr4MerA",
-      "duration": "PT129S"
+      "duration": "PT129S",
+      "uploadDate": "2017-05-17T14:07:59-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ The Chin Strap Guillotine is a sophisticated variation of the traditional guillo
 
 **From Position**: [[Positions/Front Headlock]] (Top)
 
+
+**Other side**: [[Submissions/Chin Strap Guillotine/from Front Headlock/Defender|Chin Strap Guillotine from Front Headlock as the defender]] · **Both sides**: [[Submissions/Chin Strap Guillotine/from Front Headlock|Chin Strap Guillotine from Front Headlock]]
 
 </section>
 

@@ -170,7 +170,8 @@ description: "Master Squid Guard Top in BJJ. Learn guard passing strategies, lap
       "thumbnailUrl": "https://i.ytimg.com/vi/zmy16f69rb4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zmy16f69rb4",
       "url": "https://www.youtube.com/watch?v=zmy16f69rb4",
-      "duration": "PT608S"
+      "duration": "PT608S",
+      "uploadDate": "2023-01-20T09:15:03-08:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ Squid Guard Top represents the passing player's position when facing an opponent
 Squid Guard Top demands excellent grip fighting awareness and patient, systematic passing approaches. Unlike traditional open guards, the bottom player uses their own gi lapel wrapped around the top player's leg to create unique control points and off-balancing opportunities. The top player's primary objectives include maintaining vertical posture, preventing the bottom player from inverting or taking the back, and methodically clearing the lapel entanglements before advancing position.
 
 Success in this position correlates strongly with lapel grip management, base maintenance, and timing-based passing entries. The top player must balance aggressive passing pressure with defensive awareness of submission threats and back exposure. Understanding the mechanical principles of lapel-based guards and their inherent vulnerabilities allows the top practitioner to systematically dismantle the position and advance to dominant control positions.
+
+**Other side**: [[Positions/Squid Guard/Bottom|Squid Guard from the bottom]] · **Both sides**: [[Positions/Squid Guard|Squid Guard]]
 
 </section>
 

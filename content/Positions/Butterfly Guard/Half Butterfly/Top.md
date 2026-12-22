@@ -170,7 +170,8 @@ description: "Master Half Butterfly Top position in BJJ. Top player control agai
       "thumbnailUrl": "https://i.ytimg.com/vi/LIITsrlsAaI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LIITsrlsAaI",
       "url": "https://www.youtube.com/watch?v=LIITsrlsAaI",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2023-05-03T03:41:26-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Half Butterfly Top position in BJJ. Top player control agai
       "thumbnailUrl": "https://i.ytimg.com/vi/Pk_6CrydIRQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Pk_6CrydIRQ",
       "url": "https://www.youtube.com/watch?v=Pk_6CrydIRQ",
-      "duration": "PT109S"
+      "duration": "PT109S",
+      "uploadDate": "2023-03-28T05:38:12-07:00"
     }
   ]
 }
@@ -197,6 +199,8 @@ Half Butterfly Top is a transitional position where the top player has passed on
 This is a critical juncture in modern guard passing, as many high-level players use butterfly-based guards and the top player must understand how to neutralize the remaining hook while maintaining forward pressure. The position often arises during knee slice attempts, smash passes, or when passing aggressive butterfly guard players who fight to retain at least one hook. Success in this position requires understanding both pressure passing principles and the biomechanics of how the butterfly hook generates leverage.
 
 The top player must establish upper body control first through crossface or underhook, then systematically neutralize the butterfly hook's effectiveness through strategic weight distribution and hip positioning. The position demands constant forward pressure while maintaining a wide base to prevent sweeps, creating a technical challenge that separates effective passers from those who get swept or stalled in guard.
+
+**Other side**: [[Positions/Butterfly Guard/Half Butterfly/Bottom|Half Butterfly from the bottom]] · **Both sides**: [[Positions/Butterfly Guard/Half Butterfly|Half Butterfly]]
 
 </section>
 

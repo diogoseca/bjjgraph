@@ -170,7 +170,8 @@ description: "Master Seat Belt Control from top back position. Dominant 4-point 
       "thumbnailUrl": "https://i.ytimg.com/vi/MwxnveKrlxU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MwxnveKrlxU",
       "url": "https://www.youtube.com/watch?v=MwxnveKrlxU",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-05-04T09:41:18-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Seat Belt Control from top back position. Dominant 4-point 
       "thumbnailUrl": "https://i.ytimg.com/vi/rvh8MFq_tb0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rvh8MFq_tb0",
       "url": "https://www.youtube.com/watch?v=rvh8MFq_tb0",
-      "duration": "PT111S"
+      "duration": "PT111S",
+      "uploadDate": "2023-10-13T09:00:45-07:00"
     }
   ]
 }
@@ -197,6 +199,8 @@ Seat Belt Control Back Top represents the gold standard configuration for back c
 The position's strategic value derives from the combination of grip control, hook placement, and body positioning that severely limits opponent's defensive options while maximizing attacker's offensive opportunities. Unlike other back control configurations, the seat belt specifically uses one arm over opponent's shoulder and the other under their armpit, creating diagonal pressure across their body that is extremely difficult to break. This control framework enables the practitioner to maintain dominant position for extended periods while systematically attacking submissions.
 
 Seat belt control excels when opponent is attempting to escape or defend, as their defensive movements often create submission opportunities rather than freedom. The position's sustainability allows practitioners to maintain control even when fatigued, making it ideal for competition scenarios where controlling position equals victory. The primary vulnerability occurs during submission attempts when control must be temporarily compromised, and when opponent uses explosive turning motions combined with grip breaking.
+
+**Other side**: [[Positions/Back Control/Seat Belt Control Back/Bottom|Seat Belt Control Back from the bottom]] · **Both sides**: [[Positions/Back Control/Seat Belt Control Back|Seat Belt Control Back]]
 
 </section>
 
@@ -282,8 +286,8 @@ Seat belt control excels when opponent is attempting to escape or defend, as the
 <p class="section-subtitle">What should you do from Seat Belt Control Back (Top)?</p>
 
 **If opponent's hands move high to defend neck or break seat belt grip at chest level:**
-- Execute **[[Submissions/Rear Naked Choke/Attacker|Rear Naked Choke]]** → [[game-over]] (Probability: 65%)
-- Execute **[[Submissions/Short Choke/Attacker|Short Choke]]** → [[game-over]] (Probability: 45%)
+- Execute **[[Submissions/Rear Naked Choke|Rear Naked Choke]]** → [[game-over]] (Probability: 65%)
+- Execute **[[Submissions/Short Choke|Short Choke]]** → [[game-over]] (Probability: 45%)
 
 
 **If opponent tucks chin and defends neck with hands protecting throat area:**
@@ -302,7 +306,7 @@ Seat belt control excels when opponent is attempting to escape or defend, as the
 
 
 **If opponent turns away and attempts to remove bottom hook by hip movement:**
-- Execute **[[Submissions/Bow and Arrow Choke/Attacker|Bow and Arrow Choke]]** → [[game-over]] (Probability: 55%)
+- Execute **[[Submissions/Bow and Arrow Choke|Bow and Arrow Choke]]** → [[game-over]] (Probability: 55%)
 
 
 

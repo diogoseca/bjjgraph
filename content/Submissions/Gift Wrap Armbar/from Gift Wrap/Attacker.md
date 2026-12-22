@@ -191,7 +191,8 @@ description: "Master attacking the Gift Wrap Armbar in BJJ. Learn arm isolation 
       "thumbnailUrl": "https://i.ytimg.com/vi/2YWKQ0q2bCU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2YWKQ0q2bCU?start=61",
       "url": "https://www.youtube.com/watch?v=2YWKQ0q2bCU",
-      "duration": "PT194S"
+      "duration": "PT194S",
+      "uploadDate": "2023-07-09T14:05:09-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Master attacking the Gift Wrap Armbar in BJJ. Learn arm isolation 
       "thumbnailUrl": "https://i.ytimg.com/vi/8KoRctBCxyo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8KoRctBCxyo",
       "url": "https://www.youtube.com/watch?v=8KoRctBCxyo",
-      "duration": "PT39S"
+      "duration": "PT39S",
+      "uploadDate": "2021-04-01T18:11:16-07:00"
     }
   ]
 }
@@ -217,6 +219,8 @@ The Gift Wrap Armbar from the attacker's perspective demands precise coordinatio
 
 **From Position**: [[Positions/Gift Wrap]] (Top)
 
+
+**Other side**: [[Submissions/Gift Wrap Armbar/from Gift Wrap/Defender|Gift Wrap Armbar from Gift Wrap as the defender]] · **Both sides**: [[Submissions/Gift Wrap Armbar/from Gift Wrap|Gift Wrap Armbar from Gift Wrap]]
 
 </section>
 

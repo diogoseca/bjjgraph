@@ -185,7 +185,8 @@ description: "How to execute Lockdown Escape to Half Guard Pass in BJJ. Attackin
       "thumbnailUrl": "https://i.ytimg.com/vi/PptkZQh_MFA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PptkZQh_MFA",
       "url": "https://www.youtube.com/watch?v=PptkZQh_MFA",
-      "duration": "PT30S"
+      "duration": "PT30S",
+      "uploadDate": "2021-12-16T08:36:37-08:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ The key insight is that the lockdown's power derives from the triangled leg conf
 Strategically, this technique transforms a defensive predicament into offensive momentum. By flowing directly from escape into a passing sequence, you capitalize on the momentary disruption caused by breaking the opponent's primary control structure. This prevents them from re-establishing the lockdown or transitioning to alternative guards, converting what could be an exhausting positional battle into efficient advancement to dominant position.
 
 **From Position**: [[Positions/Half Guard/Lockdown]] (Top)
+
+**Other side**: [[Transitions/Lockdown Escape to Half Guard Pass/Defender|Lockdown Escape to Half Guard Pass as the defender]] · **Both sides**: [[Transitions/Lockdown Escape to Half Guard Pass|Lockdown Escape to Half Guard Pass]]
 
 </section>
 

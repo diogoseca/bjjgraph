@@ -165,7 +165,8 @@ description: "Learn to defend against the Trap and Roll reversal from top mount.
       "thumbnailUrl": "https://i.ytimg.com/vi/0dzzXGjWKWI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0dzzXGjWKWI?start=30",
       "url": "https://www.youtube.com/watch?v=0dzzXGjWKWI",
-      "duration": "PT337S"
+      "duration": "PT337S",
+      "uploadDate": "2022-08-19T07:48:31-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Learn to defend against the Trap and Roll reversal from top mount.
 Defending the Trap and Roll from the top mount position requires awareness of the bottom player's setup cues, disciplined hand positioning to maintain posting ability, and proactive base management that removes trapping opportunities. As the defender (the person on top maintaining mount), your goal is to recognize the trap and roll attempt before the bridge phase begins and neutralize it through hand extraction, base widening, or positional advancement. The most effective defense is prevention: keeping your arms retracted and avoiding extended posts where they can be captured. At the purple and brown belt level, defenders should use the opponent's trap and roll attempts as offensive opportunities, transitioning to high mount or catching submissions on the arms the bottom player extends during their escape setup. Understanding the trap and roll from the defender's perspective transforms mount maintenance from passive weight holding into active threat management.
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Bottom)
+
+**Other side**: [[Transitions/Trap and Roll from Mount/Attacker|Trap and Roll from Mount as the attacker]] · **Both sides**: [[Transitions/Trap and Roll from Mount|Trap and Roll from Mount]]
 
 </section>
 

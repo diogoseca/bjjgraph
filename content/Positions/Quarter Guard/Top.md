@@ -170,7 +170,8 @@ description: "Master Quarter Guard Top in BJJ. Complete guide covering passing s
       "thumbnailUrl": "https://i.ytimg.com/vi/-895S8sQTh8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-895S8sQTh8",
       "url": "https://www.youtube.com/watch?v=-895S8sQTh8",
-      "duration": "PT274S"
+      "duration": "PT274S",
+      "uploadDate": "2016-09-30T09:30:01-07:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ Quarter Guard Top represents an advanced passing position where the top player h
 Quarter Guard Top is characterized by asymmetric control where the passer has established hip-to-hip connection while the bottom player struggles to maintain defensive frames with limited leverage. This position often emerges when passing half guard, during knee slice attempts when opponent retains partial leg control, or when advancing from headquarters position. Success in this position requires understanding how to apply pressure effectively, eliminate remaining defensive structures, and transition efficiently to completed passes or dominant control positions.
 
 The key distinction from half guard top is that the bottom player's defensive capability is severely compromised—they cannot generate effective sweeps with sufficient leverage, their frames are breaking down under pressure, and they are one or two movements away from being completely passed. This makes quarter guard top a high-percentage position that should be capitalized on immediately rather than maintained statically. The position should be viewed as the final checkpoint before passing completion, where proper technique execution leads to dominant positions within five to ten seconds.
+
+**Other side**: [[Positions/Quarter Guard/Bottom|Quarter Guard from the bottom]] · **Both sides**: [[Positions/Quarter Guard|Quarter Guard]]
 
 </section>
 
@@ -284,7 +287,7 @@ The key distinction from half guard top is that the bottom player's defensive ca
 
 
 **If opponent exposes arm attempting to frame or recover guard structure:**
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 45%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 45%)
 - Execute **[[Transitions/Darce Setup/Attacker|Darce Setup]]** → [[Positions/Darce Control]] (Probability: 40%)
 
 

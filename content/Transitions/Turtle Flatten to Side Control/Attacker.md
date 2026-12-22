@@ -191,7 +191,8 @@ description: "How to execute Turtle Flatten to Side Control in BJJ. Attacking pe
       "thumbnailUrl": "https://i.ytimg.com/vi/aE0FsRZGKdU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aE0FsRZGKdU?start=30",
       "url": "https://www.youtube.com/watch?v=aE0FsRZGKdU",
-      "duration": "PT148S"
+      "duration": "PT148S",
+      "uploadDate": "2020-04-16T04:00:00-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute Turtle Flatten to Side Control in BJJ. Attacking pe
 From turtle top, the flatten is your structural answer to an opponent who is shutting down the back take. Where the back take asks you to win the hand fight, establish a seatbelt, and insert hooks against a moving target, the flatten ignores that race entirely and instead attacks the geometry of the four-point base, collapsing it laterally so the opponent ends up belly-down with no platform for granby rolls, sit-throughs, or stand-ups. Your job as the attacker is to win two control points — a hip anchor and an upper-body tie — and then convert lateral drive into a seamless circle to crossface-and-underhook side control before the opponent can reorganize. Done correctly, it trades the volatility of a back-take scramble for the reliability of a pin, which is exactly why it shines in competition when you need guaranteed positional advancement over a low-percentage finish chase.
 
 **From Position**: [[Positions/Turtle]] (Top)
+
+**Other side**: [[Transitions/Turtle Flatten to Side Control/Defender|Turtle Flatten to Side Control as the defender]] · **Both sides**: [[Transitions/Turtle Flatten to Side Control|Turtle Flatten to Side Control]]
 
 </section>
 

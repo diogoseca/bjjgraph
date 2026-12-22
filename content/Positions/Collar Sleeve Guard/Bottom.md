@@ -170,7 +170,8 @@ description: "Control opponent with cross-collar and sleeve grips. Learn sweep m
       "thumbnailUrl": "https://i.ytimg.com/vi/PKQEms4w9T4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PKQEms4w9T4",
       "url": "https://www.youtube.com/watch?v=PKQEms4w9T4",
-      "duration": "PT339S"
+      "duration": "PT339S",
+      "uploadDate": "2018-07-12T05:33:39-07:00"
     }
   ]
 }
@@ -197,6 +198,8 @@ The position's effectiveness against different passing styles varies based on gr
 Energy management in collar sleeve guard bottom requires balancing active movement with strategic conservation. Constantly threatening attacks and changing angles demands significant core and grip endurance, but passive positioning allows opponents to dictate the engagement pace. Experienced practitioners develop a rhythm that applies pressure through threats and grips while allowing brief moments of lower intensity when opponents are adequately controlled.
 
 Transitioning out of collar sleeve guard bottom occurs through successful sweeps, submission attempts, or strategic position changes. Sweeps typically target moments when the opponent's base is compromised by your off-balancing forces. Submission attempts flow naturally from collar sleeve structure, particularly triangles when opponents defend sweeps by posting. Position changes to more advanced guards occur when opponents establish dangerous counter-grips or begin successful passing sequences.
+
+**Other side**: [[Positions/Collar Sleeve Guard/Top|Collar Sleeve Guard from the top]] · **Both sides**: [[Positions/Collar Sleeve Guard|Collar Sleeve Guard]]
 
 </section>
 

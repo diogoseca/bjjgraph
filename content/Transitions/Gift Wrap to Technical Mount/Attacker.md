@@ -184,6 +184,8 @@ Strategically, this transition is particularly valuable when rear naked choke at
 
 **From Position**: [[Positions/Gift Wrap]] (Top)
 
+**Other side**: [[Transitions/Gift Wrap to Technical Mount/Defender|Gift Wrap to Technical Mount as the defender]] · **Both sides**: [[Transitions/Gift Wrap to Technical Mount|Gift Wrap to Technical Mount]]
+
 </section>
 
 

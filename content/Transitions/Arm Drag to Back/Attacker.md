@@ -191,7 +191,8 @@ description: "How to execute Arm Drag to Back in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/Z8d4Kc2jeos/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Z8d4Kc2jeos?start=9",
       "url": "https://www.youtube.com/watch?v=Z8d4Kc2jeos",
-      "duration": "PT308S"
+      "duration": "PT308S",
+      "uploadDate": "2023-02-07T09:03:30-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Arm Drag to Back in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/MFed9IE8afA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MFed9IE8afA",
       "url": "https://www.youtube.com/watch?v=MFed9IE8afA",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2020-03-06T10:34:22-08:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "How to execute Arm Drag to Back in BJJ. Attacking perspective with
 The Arm Drag to Back from the attacker's perspective is about converting grip control and hip movement into dominant back position. The technique operates on a simple mechanical principle: by pulling the opponent's arm across their centerline while simultaneously hip escaping in the opposite direction, you create an angular displacement that makes it nearly impossible for them to face you. From butterfly guard, this technique is particularly potent because your hooks provide the platform to momentarily elevate and unweight the opponent during the drag, removing their ability to post and resist. The attacker must understand that the arm drag is not a strength move but a timing and coordination move - the explosive hip escape is what drives the rotation behind the opponent, not brute pulling force on the arm. Mastering this technique requires drilling the coordination between upper body pull and lower body hip escape until they fire as a single unit, and developing the sensitivity to recognize when the opponent's arm is available and their weight distribution is forward enough to be exploited.
 
 **From Position**: [[Positions/Butterfly Guard]] (Bottom)
+
+**Other side**: [[Transitions/Arm Drag to Back/Defender|Arm Drag to Back as the defender]] · **Both sides**: [[Transitions/Arm Drag to Back|Arm Drag to Back]]
 
 </section>
 

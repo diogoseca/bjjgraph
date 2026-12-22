@@ -157,7 +157,8 @@ description: "Defend against hip escape attempts from consolidated side control.
       "thumbnailUrl": "https://i.ytimg.com/vi/N4MK2oNSJCs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/N4MK2oNSJCs",
       "url": "https://www.youtube.com/watch?v=N4MK2oNSJCs",
-      "duration": "PT68S"
+      "duration": "PT68S",
+      "uploadDate": "2023-03-23T03:41:17-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Defend against hip escape attempts from consolidated side control.
 As the top player defending against hip escape attempts from consolidated side control, your primary objective is maintaining the positional dominance you have established while capitalizing on the opponent's escape attempts to either tighten control or advance to mount. The hip escape is the most common escape from side control, so developing reliable counter-mechanics is essential for any effective top game. Successful defense requires recognizing the early stages of the escape attempt, applying immediate counter-pressure to shut down hip movement, and using the opponent's momentum against them to improve your position rather than merely maintaining it.
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Bottom)
+
+**Other side**: [[Transitions/Hip Escape from Side Control/Attacker|Hip Escape from Side Control as the attacker]] · **Both sides**: [[Transitions/Hip Escape from Side Control|Hip Escape from Side Control]]
 
 </section>
 

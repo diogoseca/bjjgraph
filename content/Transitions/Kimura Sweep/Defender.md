@@ -165,7 +165,8 @@ description: "How to defend against Kimura Sweep in BJJ. Recognition cues, defen
       "thumbnailUrl": "https://i.ytimg.com/vi/Gi-YMTXI_AU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Gi-YMTXI_AU",
       "url": "https://www.youtube.com/watch?v=Gi-YMTXI_AU",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2011-12-11T16:08:31-08:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ Effective defense begins with posture and hand positioning. Keeping your elbows 
 At higher levels, skilled defenders learn to use the opponent's commitment to the Kimura grip as an opening for guard passing. When the bottom player invests in maintaining the grip, they often compromise their guard closure and hip positioning, creating passing opportunities that would not exist against a neutral guard player.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Kimura Sweep/Attacker|Kimura Sweep as the attacker]] · **Both sides**: [[Transitions/Kimura Sweep|Kimura Sweep]]
 
 </section>
 

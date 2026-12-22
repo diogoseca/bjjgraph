@@ -152,6 +152,8 @@ The defender in Escape Double Jump is the top player who has successfully stoppe
 
 **Opponent's Starting Position**: [[Positions/Double Jump]] (Bottom)
 
+**Other side**: [[Transitions/Escape Double Jump/Attacker|Escape Double Jump as the attacker]] · **Both sides**: [[Transitions/Escape Double Jump|Escape Double Jump]]
+
 </section>
 
 

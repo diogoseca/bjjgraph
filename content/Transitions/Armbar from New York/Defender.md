@@ -165,7 +165,8 @@ description: "Learn to defend and escape the armbar from New York rubber guard. 
       "thumbnailUrl": "https://i.ytimg.com/vi/Y4xZE6kPiuw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Y4xZE6kPiuw",
       "url": "https://www.youtube.com/watch?v=Y4xZE6kPiuw",
-      "duration": "PT255S"
+      "duration": "PT255S",
+      "uploadDate": "2017-10-17T20:26:57-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Learn to defend and escape the armbar from New York rubber guard. 
 Defending the armbar from New York requires early recognition and immediate response to prevent the bottom player from establishing the perpendicular hip angle needed for the submission. As the top player trapped in New York, you must monitor for the telltale signs of the armbar setup — particularly the release of the shin grip and the beginning of the hip pivot. The optimal defensive window is narrow: once the leg swings over your head and the bottom player's knees pinch together, escape becomes significantly more difficult and the position approaches the point where only armbar-specific defenses (hitchhiker, stacking) remain viable. Your primary defensive strategy should focus on preventing the hip pivot from completing, maintaining your arm in a bent position close to your body, and working to extract yourself back to closed guard or a neutral position where the rubber guard threat is eliminated.
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/New York]] (Bottom)
+
+**Other side**: [[Transitions/Armbar from New York/Attacker|Armbar from New York as the attacker]] · **Both sides**: [[Transitions/Armbar from New York|Armbar from New York]]
 
 </section>
 

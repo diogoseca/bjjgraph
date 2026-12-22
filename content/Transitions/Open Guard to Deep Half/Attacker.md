@@ -185,7 +185,8 @@ description: "How to execute Open Guard to Deep Half in BJJ. Attacking perspecti
       "thumbnailUrl": "https://i.ytimg.com/vi/fwDc07B1UTQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fwDc07B1UTQ?start=57",
       "url": "https://www.youtube.com/watch?v=fwDc07B1UTQ",
-      "duration": "PT142S"
+      "duration": "PT142S",
+      "uploadDate": "2023-08-25T08:00:07-07:00"
     }
   ]
 }
@@ -202,6 +203,8 @@ The transition from Open Guard to Deep Half represents a strategic guard recover
 This transition emphasizes proper hip movement, head positioning, and timing to safely navigate underneath the opponent's base. The entry must be treated as the first half of a two-part sequence — the dive itself is incomplete without an immediate sweep follow-up. Modern practitioners have refined this entry to work against various passing styles, making it an essential component of comprehensive guard retention systems that function against diverse body types and passing philosophies.
 
 **From Position**: [[Positions/Open Guard]] (Bottom)
+
+**Other side**: [[Transitions/Open Guard to Deep Half/Defender|Open Guard to Deep Half as the defender]] · **Both sides**: [[Transitions/Open Guard to Deep Half|Open Guard to Deep Half]]
 
 </section>
 

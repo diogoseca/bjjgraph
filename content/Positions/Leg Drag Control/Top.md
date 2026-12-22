@@ -170,7 +170,8 @@ description: "Master leg drag control from top position. Complete strategic guid
       "thumbnailUrl": "https://i.ytimg.com/vi/9CkRlTtnYOk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9CkRlTtnYOk",
       "url": "https://www.youtube.com/watch?v=9CkRlTtnYOk",
-      "duration": "PT597S"
+      "duration": "PT597S",
+      "uploadDate": "2018-03-17T08:48:33-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master leg drag control from top position. Complete strategic guid
       "thumbnailUrl": "https://i.ytimg.com/vi/H9hckrLXcRQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/H9hckrLXcRQ",
       "url": "https://www.youtube.com/watch?v=H9hckrLXcRQ",
-      "duration": "PT29S"
+      "duration": "PT29S",
+      "uploadDate": "2016-11-01T20:20:50-07:00"
     }
   ]
 }
@@ -199,6 +201,8 @@ The fundamental mechanics of establishing leg drag control involve isolating one
 The strategic value of leg drag control comes from the multiple high-percentage options it provides. Unlike some passing positions where you have one clear objective, the leg drag creates a decision tree where you can flow between different attacks based on your opponent's reactions. If they turn away to protect their guard, you take the back. If they stay flat, you transition to mount or side control. If they attempt to sit up, you can secure a crucifix or attack the exposed arm. This multiplicity of options creates what advanced practitioners call a 'dilemma system'—every defensive choice the opponent makes opens a different offensive pathway for you.
 
 From a competitive perspective, mastering leg drag control has become essential for any guard passing system. The position is particularly effective in no-gi grappling where traditional gi-based passing techniques are unavailable, though it remains highly effective in the gi as well. High-level competitors use the leg drag not just as a passing technique but as a complete position with its own retention principles, submission attacks, and counter sequences. The key to success is understanding that you must constantly be advancing—leg drag control is never a resting position, but rather a dynamic transition that you drive toward a dominant endpoint.
+
+**Other side**: [[Positions/Leg Drag Control/Bottom|Leg Drag Control from the bottom]] · **Both sides**: [[Positions/Leg Drag Control|Leg Drag Control]]
 
 </section>
 

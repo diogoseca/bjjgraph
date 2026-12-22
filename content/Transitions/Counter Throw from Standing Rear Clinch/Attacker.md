@@ -191,7 +191,8 @@ description: "Master executing counter throws from standing rear clinch bottom p
       "thumbnailUrl": "https://i.ytimg.com/vi/K_fKMw83VMY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/K_fKMw83VMY",
       "url": "https://www.youtube.com/watch?v=K_fKMw83VMY",
-      "duration": "PT12S"
+      "duration": "PT12S",
+      "uploadDate": "2020-03-20T08:09:25-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master executing counter throws from standing rear clinch bottom p
 As the attacker executing the counter throw, you are the bottom player in the standing rear clinch who converts a defensive position into an offensive reversal. Your primary advantage is that the opponent's committed forward pressure and locked grip structure create the very mechanical conditions that make throws possible. Their weight loaded onto your back becomes the force you redirect through hip rotation, level change, and directional commitment. Success requires reading the opponent's grip configuration and weight distribution to select the appropriate throw variant, then committing fully to execution with explosive timing. Half-measures result in the worst possible outcome: accelerated transition to ground-based back control where your opponent's advantages compound significantly.
 
 **From Position**: [[Positions/Standing Rear Clinch]] (Bottom)
+
+**Other side**: [[Transitions/Counter Throw from Standing Rear Clinch/Defender|Counter Throw from Standing Rear Clinch as the defender]] · **Both sides**: [[Transitions/Counter Throw from Standing Rear Clinch|Counter Throw from Standing Rear Clinch]]
 
 </section>
 

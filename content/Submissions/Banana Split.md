@@ -51,7 +51,8 @@ description: "Master the Banana Split compression submission in BJJ. Complete gu
       "thumbnailUrl": "https://i.ytimg.com/vi/OUDbEh7cr4k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OUDbEh7cr4k",
       "url": "https://www.youtube.com/watch?v=OUDbEh7cr4k",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2021-03-01T14:46:45-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Banana Split compression submission in BJJ. Complete gu
       "thumbnailUrl": "https://i.ytimg.com/vi/sCBGkcJCQYY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sCBGkcJCQYY",
       "url": "https://www.youtube.com/watch?v=sCBGkcJCQYY",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2021-12-03T09:30:12-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Banana Split compression submission in BJJ. Complete gu
       "thumbnailUrl": "https://i.ytimg.com/vi/W6rQi-vPhsw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/W6rQi-vPhsw",
       "url": "https://www.youtube.com/watch?v=W6rQi-vPhsw",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-09-02T11:50:21-07:00"
     }
   ]
 }

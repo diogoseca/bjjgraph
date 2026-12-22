@@ -157,7 +157,8 @@ description: "Learn to counter the Escape from Crab Ride in BJJ. Guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/qp--XOaaFjk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qp--XOaaFjk",
       "url": "https://www.youtube.com/watch?v=qp--XOaaFjk",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2019-08-15T22:43:32-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Learn to counter the Escape from Crab Ride in BJJ. Guide covering 
 As the defender against the Escape from Crab Ride, your role is the crab ride top player working to maintain control and advance position while your opponent attempts to strip your hook and recover guard. Your objective is twofold: prevent the escape from succeeding by retaining your hook and upper body control, and capitalize on the opponent's escape movements to advance to full back control or other dominant positions. The escape attempt itself creates opportunities because the bottom player must compromise their defensive structure to generate the hip movement needed for the escape. Understanding how to read escape attempts and respond with appropriate counters transforms the opponent's escape effort into your positional advancement. Maintaining heavy chest pressure, following hip movement with hook adjustments, and timing your second hook insertion with the opponent's escape direction are the core skills that determine whether you retain or lose the position.
 
 **Opponent's Starting Position**: [[Positions/Crab Ride]] (Bottom)
+
+**Other side**: [[Transitions/Escape from Crab Ride/Attacker|Escape from Crab Ride as the attacker]] · **Both sides**: [[Transitions/Escape from Crab Ride|Escape from Crab Ride]]
 
 </section>
 

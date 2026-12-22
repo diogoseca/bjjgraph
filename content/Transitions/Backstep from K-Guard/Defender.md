@@ -157,7 +157,8 @@ description: "Learn to defend the Backstep from K-Guard as the bottom player. Re
       "thumbnailUrl": "https://i.ytimg.com/vi/kyHs1S3t64Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kyHs1S3t64Y?start=53",
       "url": "https://www.youtube.com/watch?v=kyHs1S3t64Y",
-      "duration": "PT237S"
+      "duration": "PT237S",
+      "uploadDate": "2025-08-13T11:29:42-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Learn to defend the Backstep from K-Guard as the bottom player. Re
 The Backstep from K-Guard Defender perspective addresses the bottom player's response when the top player attempts to extract their trapped leg by stepping backward around the K-Guard hook system. As the defender, your primary objectives are to recognize the backstep initiation early through weight transfer cues, maintain hook tension to prevent extraction, and transition to alternative guard positions if the backstep begins to succeed. The K-Guard's inverted hook provides strong retention against forward pressure but is more vulnerable to backward directional changes, making early recognition critical for successful defense. The key defensive decision is understanding when to fight for K-Guard retention versus flowing to Single Leg X-Guard or other entanglements that capitalize on the backstep motion.
 
 **Opponent's Starting Position**: [[Positions/K-Guard]] (Top)
+
+**Other side**: [[Transitions/Backstep from K-Guard/Attacker|Backstep from K-Guard as the attacker]] · **Both sides**: [[Transitions/Backstep from K-Guard|Backstep from K-Guard]]
 
 </section>
 

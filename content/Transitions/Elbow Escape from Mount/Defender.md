@@ -165,7 +165,8 @@ description: "Defend against the Elbow Escape from Mount by maintaining pressure
       "thumbnailUrl": "https://i.ytimg.com/vi/iS017eyM0eQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iS017eyM0eQ?start=54",
       "url": "https://www.youtube.com/watch?v=iS017eyM0eQ",
-      "duration": "PT264S"
+      "duration": "PT264S",
+      "uploadDate": "2022-08-18T06:43:37-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend against the Elbow Escape from Mount by maintaining pressure
 Defending against the Elbow Escape from Mount means maintaining your dominant mount position while your opponent attempts to create space through hip escapes and frame creation. As the top player, your goal is to follow the bottom player's hip movement, prevent effective frame establishment, and convert their escape attempts into submission or positional advancement opportunities. Effective defense requires reading the bottom player's escape direction early through tactile sensitivity, maintaining heavy hip pressure that limits their shrimping range, and having immediate technical responses prepared for each phase of the escape sequence. The defender must balance keeping weight heavy enough to prevent escape while retaining enough mobility to follow the bottom player's movement and capitalize on the openings their escape attempts create.
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Bottom)
+
+**Other side**: [[Transitions/Elbow Escape from Mount/Attacker|Elbow Escape from Mount as the attacker]] · **Both sides**: [[Transitions/Elbow Escape from Mount|Elbow Escape from Mount]]
 
 </section>
 

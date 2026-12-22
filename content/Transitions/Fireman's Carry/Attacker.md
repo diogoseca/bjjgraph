@@ -192,7 +192,8 @@ description: "How to execute Fireman's Carry in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/_WGwKJy7VV0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_WGwKJy7VV0",
       "url": "https://www.youtube.com/watch?v=_WGwKJy7VV0",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2022-05-11T12:55:59-07:00"
     },
     {
       "@type": "VideoObject",
@@ -202,7 +203,8 @@ description: "How to execute Fireman's Carry in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/DcJIXsSNc-0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DcJIXsSNc-0",
       "url": "https://www.youtube.com/watch?v=DcJIXsSNc-0",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2019-06-03T17:09:34-07:00"
     }
   ]
 }
@@ -220,6 +222,8 @@ description: "How to execute Fireman's Carry in BJJ. Attacking perspective with 
 The Fireman's Carry is a classical wrestling takedown that has found valuable application in Brazilian Jiu-Jitsu, particularly in no-gi and MMA contexts. This technique involves using a combination of off-balancing, level change, and explosive lifting to elevate your opponent onto your shoulders before driving them to the mat. The Fireman's Carry is particularly effective against opponents who maintain an upright posture in the clinch, as it exploits their high center of gravity and creates a sudden positional reversal. Unlike many BJJ takedowns that rely on pulling or tripping, the Fireman's Carry demonstrates the principle of lifting and redirecting an opponent's weight, making it an excellent complement to guard pulling and other ground-focused entries. The technique requires precise timing, proper body mechanics, and the ability to coordinate multiple movements simultaneously - the level change, arm control, penetration step, and lifting motion must all flow together seamlessly. When executed correctly, the Fireman's Carry not only achieves the takedown but also places you in an advantageous top position, often side control or modified mount, allowing for immediate passing or submission attempts. This makes it a high-percentage technique for competitors who want to establish top control early in a match.
 
 **From Position**: [[Positions/Clinch]] (Top)
+
+**Other side**: [[Transitions/Fireman's Carry/Defender|Fireman's Carry as the defender]] · **Both sides**: [[Transitions/Fireman's Carry|Fireman's Carry]]
 
 </section>
 

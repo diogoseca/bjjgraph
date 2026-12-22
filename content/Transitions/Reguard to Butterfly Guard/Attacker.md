@@ -197,7 +197,8 @@ description: "Master the Reguard to Butterfly Guard from the attacker perspectiv
       "thumbnailUrl": "https://i.ytimg.com/vi/cHzeigPygw0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cHzeigPygw0",
       "url": "https://www.youtube.com/watch?v=cHzeigPygw0",
-      "duration": "PT331S"
+      "duration": "PT331S",
+      "uploadDate": "2025-12-06T06:24:27-08:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Master the Reguard to Butterfly Guard from the attacker perspectiv
 As the attacker executing the reguard to butterfly guard, your objective is to systematically rebuild a fully functional butterfly guard from a compromised hook control position. This means restoring three critical elements in sequence: deep hook placement, upright seated posture, and controlling upper body grips. The technique demands precise timing because every moment spent in a degraded position gives the top player opportunities to advance their pass. You must recognize the signs of position compromise immediately—shallow hooks, broken posture, or lost grips—and initiate the recovery before the top player can capitalize. The reguard is not a single explosive movement but a coordinated sequence that uses frames and hip escapes to create space, then fills that space with properly positioned hooks and posture. Success depends on maintaining at least one connection point throughout the transition while systematically rebuilding the others.
 
 **From Position**: [[Positions/Butterfly Guard/Butterfly Hook Control]] (Bottom)
+
+**Other side**: [[Transitions/Reguard to Butterfly Guard/Defender|Reguard to Butterfly Guard as the defender]] · **Both sides**: [[Transitions/Reguard to Butterfly Guard|Reguard to Butterfly Guard]]
 
 </section>
 

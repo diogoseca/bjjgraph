@@ -191,7 +191,8 @@ description: "How to execute the Rolling Kimura in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/YvTmqi750wQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YvTmqi750wQ",
       "url": "https://www.youtube.com/watch?v=YvTmqi750wQ",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2022-01-30T16:10:43-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute the Rolling Kimura in BJJ. Attacking perspective wi
 The Rolling Kimura from Kimura Trap bottom converts the figure-four grip into a dynamic sweep and back-take engine. Rather than waiting to finish a static shoulder lock, you use the opponent's posture and forward pressure against them: as they drive in or fight to free the arm, you roll through the trapped shoulder, dragging their upper body over the top while the kimura stays loaded. The dual threat is what makes it so hard to stop, because every honest answer to the submission helps the sweep and every honest answer to the sweep endangers the shoulder. A clean roll lands you in back control with hooks available, in a top kimura trap with the grip intact, or, at worst, in a neutral turtle scramble on top rather than stuck on the bottom. The rolling momentum multiplies your leverage, so the technique stays effective against bigger, stronger opponents when your timing and connection are right.
 
 **From Position**: [[Positions/Kimura Trap]] (Bottom)
+
+**Other side**: [[Transitions/Rolling Kimura/Defender|Rolling Kimura as the defender]] · **Both sides**: [[Transitions/Rolling Kimura|Rolling Kimura]]
 
 </section>
 

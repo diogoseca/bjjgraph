@@ -157,7 +157,8 @@ description: "Defend the Americana from Kuzure Kesa Gatame with recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/qfoEZtys84k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qfoEZtys84k",
       "url": "https://www.youtube.com/watch?v=qfoEZtys84k",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2018-10-24T21:15:26-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Defend the Americana from Kuzure Kesa Gatame with recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/DydAyqTlBWU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DydAyqTlBWU",
       "url": "https://www.youtube.com/watch?v=DydAyqTlBWU",
-      "duration": "PT129S"
+      "duration": "PT129S",
+      "uploadDate": "2018-06-12T14:19:15-07:00"
     }
   ]
 }
@@ -183,6 +185,8 @@ Defending the Americana from Kuzure Kesa Gatame requires immediate recognition a
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
+
+**Other side**: [[Submissions/Americana/from Kuzure Kesa Gatame/Attacker|Americana from Kuzure Kesa Gatame as the attacker]] · **Both sides**: [[Submissions/Americana/from Kuzure Kesa Gatame|Americana from Kuzure Kesa Gatame]]
 
 </section>
 

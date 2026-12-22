@@ -191,7 +191,8 @@ description: "Complete guide to executing the reversal from triangle escape in B
       "thumbnailUrl": "https://i.ytimg.com/vi/u_dZj30fLaU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/u_dZj30fLaU",
       "url": "https://www.youtube.com/watch?v=u_dZj30fLaU",
-      "duration": "PT145S"
+      "duration": "PT145S",
+      "uploadDate": "2023-06-06T11:02:30-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete guide to executing the reversal from triangle escape in B
 As the attacker executing the Reversal from Triangle Escape, your objective is to convert your defensive triangle escape sequence into an offensive guard pass that lands you directly in side control. This requires recognizing the precise moment when the triangle structure weakens during your stacking escape, then redirecting your energy from extraction into a lateral passing movement. The technique demands confidence to commit to the pass rather than simply disengaging, understanding that the partially broken triangle creates a unique window where the opponent's guard recovery is compromised by the position of their own legs. Mastery of this reversal transforms triangle defense from a pure survivability exercise into an offensive weapon that punishes opponents for committing to triangles without perfect control.
 
 **From Position**: [[Positions/Triangle Escape Position]] (Top)
+
+**Other side**: [[Transitions/Reversal from Triangle Escape/Defender|Reversal from Triangle Escape as the defender]] · **Both sides**: [[Transitions/Reversal from Triangle Escape|Reversal from Triangle Escape]]
 
 </section>
 

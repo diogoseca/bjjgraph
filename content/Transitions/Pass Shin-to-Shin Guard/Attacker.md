@@ -191,7 +191,8 @@ description: "Complete attacking guide to passing Shin-to-Shin Guard. Step-by-st
       "thumbnailUrl": "https://i.ytimg.com/vi/YV26zZARJdA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YV26zZARJdA?start=35",
       "url": "https://www.youtube.com/watch?v=YV26zZARJdA",
-      "duration": "PT163S"
+      "duration": "PT163S",
+      "uploadDate": "2020-05-11T10:00:17-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Complete attacking guide to passing Shin-to-Shin Guard. Step-by-st
       "thumbnailUrl": "https://i.ytimg.com/vi/4jrUwVLezI4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4jrUwVLezI4",
       "url": "https://www.youtube.com/watch?v=4jrUwVLezI4",
-      "duration": "PT184S"
+      "duration": "PT184S",
+      "uploadDate": "2022-11-19T22:11:13-08:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Complete attacking guide to passing Shin-to-Shin Guard. Step-by-st
 Passing Shin-to-Shin Guard from the attacker's perspective demands patience and systematic execution rather than explosive forward drives. The passer must sequence their attack correctly: establish upper body grip dominance, neutralize the shin connection through angle changes and controlled clearing mechanics, then immediately convert to a passing sequence before the guard player can recompose. The critical timing window opens when the shin connection weakens—hesitation at this point allows guard reestablishment, while premature advancement before clearing exposes you to sweeps and transitions. The entire sequence rewards the passer who reads the guard player's reactions and adapts their clearing approach accordingly.
 
 **From Position**: [[Positions/Shin-to-Shin Guard]] (Top)
+
+**Other side**: [[Transitions/Pass Shin-to-Shin Guard/Defender|Pass Shin-to-Shin Guard as the defender]] · **Both sides**: [[Transitions/Pass Shin-to-Shin Guard|Pass Shin-to-Shin Guard]]
 
 </section>
 

@@ -165,7 +165,8 @@ description: "Complete guide to defending the Knee Cut from Headquarters in BJJ.
       "thumbnailUrl": "https://i.ytimg.com/vi/yiIHeo7NgsE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yiIHeo7NgsE",
       "url": "https://www.youtube.com/watch?v=yiIHeo7NgsE",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2020-02-19T18:15:49-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Complete guide to defending the Knee Cut from Headquarters in BJJ.
 Defending the Knee Cut from Headquarters requires early recognition of the pass attempt and immediate defensive action before the passer establishes the cutting angle across your thigh line. Your primary goal is preventing the knee from crossing by maintaining frames, controlling the passer's hip, and keeping your own hips mobile and angled rather than flat on the mat. The knee cut becomes exponentially harder to defend once the cutting knee crosses the thigh line and the passer drops their hip, so all defensive effort should focus on early intervention during the setup phase. If the knee cut advances past initial defense, transitioning to half guard recovery or using the passer's committed weight against them for sweep opportunities becomes the secondary defensive strategy, turning their offensive commitment into a vulnerability.
 
 **Opponent's Starting Position**: [[Positions/Headquarters Position]] (Top)
+
+**Other side**: [[Transitions/Knee Cut from Headquarters/Attacker|Knee Cut from Headquarters as the attacker]] · **Both sides**: [[Transitions/Knee Cut from Headquarters|Knee Cut from Headquarters]]
 
 </section>
 

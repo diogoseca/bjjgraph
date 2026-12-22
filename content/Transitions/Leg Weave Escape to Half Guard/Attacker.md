@@ -185,7 +185,8 @@ description: "Leg Weave Escape to Half Guard uses inside frames and hip movement
       "thumbnailUrl": "https://i.ytimg.com/vi/Eokc8gkhZbE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Eokc8gkhZbE",
       "url": "https://www.youtube.com/watch?v=Eokc8gkhZbE",
-      "duration": "PT168S"
+      "duration": "PT168S",
+      "uploadDate": "2016-12-19T20:18:52-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ Move the hips through the space protected by your frame; do not turn a knee agai
 Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route.
 
 **From Position**: [[Positions/Leg Weave]] (Bottom)
+
+**Other side**: [[Transitions/Leg Weave Escape to Half Guard/Defender|Leg Weave Escape to Half Guard as the defender]] · **Both sides**: [[Transitions/Leg Weave Escape to Half Guard|Leg Weave Escape to Half Guard]]
 
 </section>
 

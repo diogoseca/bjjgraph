@@ -197,7 +197,8 @@ description: "Complete guide to passing Squid Guard as the top player. Systemati
       "thumbnailUrl": "https://i.ytimg.com/vi/JsjYzJuL1_Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JsjYzJuL1_Y?start=27",
       "url": "https://www.youtube.com/watch?v=JsjYzJuL1_Y",
-      "duration": "PT145S"
+      "duration": "PT145S",
+      "uploadDate": "2023-12-20T12:56:18-08:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Complete guide to passing Squid Guard as the top player. Systemati
       "thumbnailUrl": "https://i.ytimg.com/vi/jgVMq5C4NXA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jgVMq5C4NXA",
       "url": "https://www.youtube.com/watch?v=jgVMq5C4NXA",
-      "duration": "PT251S"
+      "duration": "PT251S",
+      "uploadDate": "2025-10-18T18:54:00-07:00"
     }
   ]
 }
@@ -222,6 +224,8 @@ description: "Complete guide to passing Squid Guard as the top player. Systemati
 As the passer facing Squid Guard, your primary challenge is the lapel entanglement that restricts your lower body movement and provides the guard player with constant off-balancing leverage. Standard open guard passing mechanics will fail until this entanglement is addressed. Your approach must be systematic: establish unbreakable posture first, then methodically strip the lapel control, and only then execute your preferred passing direction. Rushing any phase of this sequence invites the guard player's strongest counters, particularly inversion-based back takes that punish forward commitment without lapel clearance. The passer who maintains composure and follows the correct sequence converts what appears to be a complex problem into a series of manageable technical steps.
 
 **From Position**: [[Positions/Squid Guard]] (Top)
+
+**Other side**: [[Transitions/Pass Squid Guard/Defender|Pass Squid Guard as the defender]] · **Both sides**: [[Transitions/Pass Squid Guard|Pass Squid Guard]]
 
 </section>
 

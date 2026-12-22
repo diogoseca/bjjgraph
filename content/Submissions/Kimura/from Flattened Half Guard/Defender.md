@@ -165,7 +165,8 @@ description: "Defend against the Kimura from flattened half guard. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/u-sTrjJEQrk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/u-sTrjJEQrk",
       "url": "https://www.youtube.com/watch?v=u-sTrjJEQrk",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2020-10-10T21:36:08-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend against the Kimura from flattened half guard. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/0vGJM4WbneA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0vGJM4WbneA",
       "url": "https://www.youtube.com/watch?v=0vGJM4WbneA",
-      "duration": "PT196S"
+      "duration": "PT196S",
+      "uploadDate": "2018-10-10T12:57:37-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Defend against the Kimura from flattened half guard. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/uRn3DRICpeY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uRn3DRICpeY",
       "url": "https://www.youtube.com/watch?v=uRn3DRICpeY",
-      "duration": "PT100S"
+      "duration": "PT100S",
+      "uploadDate": "2023-06-25T16:10:45-07:00"
     }
   ]
 }
@@ -201,6 +204,8 @@ Defending the Kimura from flattened half guard bottom is among the most difficul
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Flattened Half Guard]] (Top)
 
+
+**Other side**: [[Submissions/Kimura/from Flattened Half Guard/Attacker|Kimura from Flattened Half Guard as the attacker]] · **Both sides**: [[Submissions/Kimura/from Flattened Half Guard|Kimura from Flattened Half Guard]]
 
 </section>
 

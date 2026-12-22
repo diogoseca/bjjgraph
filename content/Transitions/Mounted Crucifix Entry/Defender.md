@@ -165,7 +165,8 @@ description: "How to defend against Mounted Crucifix Entry in BJJ. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/41koUZWmeHE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/41koUZWmeHE",
       "url": "https://www.youtube.com/watch?v=41koUZWmeHE",
-      "duration": "PT146S"
+      "duration": "PT146S",
+      "uploadDate": "2020-08-17T07:00:32-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The critical window for defense exists between the moment your opponent shifts w
 Defensive success requires discipline above all else. The natural instinct when defending armbars from S Mount - reaching across your body with your far arm to grip your own wrist or lapel - is precisely the movement that exposes you to the crucifix entry. Understanding this trap allows you to modify your armbar defense by keeping your far arm tight to your body or using it to frame against the opponent's hip rather than reaching across. Prevention through proper defensive posture is always preferable to escaping an established crucifix.
 
 **Opponent's Starting Position**: [[Positions/Mount/S Mount]] (Top)
+
+**Other side**: [[Transitions/Mounted Crucifix Entry/Attacker|Mounted Crucifix Entry as the attacker]] · **Both sides**: [[Transitions/Mounted Crucifix Entry|Mounted Crucifix Entry]]
 
 </section>
 

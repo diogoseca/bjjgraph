@@ -13,6 +13,9 @@
 //      bare  /Positions/Mount    -> Positions/Mount.html         (data-slug="Positions/Mount")
 //      slash /Positions/Mount/   -> Positions/Mount/index.html   (data-slug="Positions/Mount/index")
 //
+// Since v1.410.5 the edge answers that slash form with a 301 to the bare one (site/agent-response.mjs). No
+// Function runs here, so `/X/` still gets the folder copy: the asset server's own answer, not production's.
+//
 // `serve` resolves BOTH to the folder copy, and its stock `cleanUrls` 301s `/X.html` back to the
 // bare form — so under the harness the flat document was unreachable at EVERY url, not merely
 // tested at the wrong one. Re-derived from the tree at v1.195.0: 21 navigation sites across

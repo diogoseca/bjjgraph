@@ -151,7 +151,8 @@ description: "Master defending the armbar from knee on belly. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/fRhm4gy-kxo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fRhm4gy-kxo",
       "url": "https://www.youtube.com/watch?v=fRhm4gy-kxo",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2023-07-16T03:00:48-07:00"
     }
   ]
 }
@@ -167,6 +168,8 @@ Defending the armbar from knee on belly requires understanding the attack's trig
 
 **Opponent's Starting Position**: [[Positions/Knee on Belly]] (Top)
 
+
+**Other side**: [[Submissions/Armbar/from Knee on Belly/Attacker|Armbar from Knee on Belly as the attacker]] · **Both sides**: [[Submissions/Armbar/from Knee on Belly|Armbar from Knee on Belly]]
 
 </section>
 

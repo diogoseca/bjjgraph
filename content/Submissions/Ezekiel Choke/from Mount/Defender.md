@@ -159,7 +159,8 @@ description: "Defend the Ezekiel Choke from mount bottom. Recognize sleeve grip 
       "thumbnailUrl": "https://i.ytimg.com/vi/AaZPuF7ppY8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AaZPuF7ppY8?start=58",
       "url": "https://www.youtube.com/watch?v=AaZPuF7ppY8",
-      "duration": "PT176S"
+      "duration": "PT176S",
+      "uploadDate": "2013-11-06T16:45:49-08:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "Defend the Ezekiel Choke from mount bottom. Recognize sleeve grip 
       "thumbnailUrl": "https://i.ytimg.com/vi/y70_wbEGmng/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/y70_wbEGmng",
       "url": "https://www.youtube.com/watch?v=y70_wbEGmng",
-      "duration": "PT225S"
+      "duration": "PT225S",
+      "uploadDate": "2016-12-17T08:12:18-08:00"
     }
   ]
 }
@@ -185,6 +187,8 @@ Defending the Ezekiel Choke from mount bottom compounds the challenge of an alre
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
 
+
+**Other side**: [[Submissions/Ezekiel Choke/from Mount/Attacker|Ezekiel Choke from Mount as the attacker]] · **Both sides**: [[Submissions/Ezekiel Choke/from Mount|Ezekiel Choke from Mount]]
 
 </section>
 

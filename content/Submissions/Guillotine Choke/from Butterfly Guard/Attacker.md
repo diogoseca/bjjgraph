@@ -185,7 +185,8 @@ description: "Learn to attack the Guillotine Choke from Butterfly Guard with ste
       "thumbnailUrl": "https://i.ytimg.com/vi/Z75kDSCIeN4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Z75kDSCIeN4",
       "url": "https://www.youtube.com/watch?v=Z75kDSCIeN4",
-      "duration": "PT76S"
+      "duration": "PT76S",
+      "uploadDate": "2022-12-18T08:44:47-08:00"
     }
   ]
 }
@@ -201,6 +202,8 @@ Attacking the Guillotine Choke from Butterfly Guard combines the sweeping threat
 
 **From Position**: [[Positions/Butterfly Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Guillotine Choke/from Butterfly Guard/Defender|Guillotine Choke from Butterfly Guard as the defender]] · **Both sides**: [[Submissions/Guillotine Choke/from Butterfly Guard|Guillotine Choke from Butterfly Guard]]
 
 </section>
 

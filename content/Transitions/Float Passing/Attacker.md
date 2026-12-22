@@ -185,7 +185,8 @@ description: "How to execute Float Passing in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/cza7vpaSRWU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cza7vpaSRWU",
       "url": "https://www.youtube.com/watch?v=cza7vpaSRWU",
-      "duration": "PT119S"
+      "duration": "PT119S",
+      "uploadDate": "2021-04-05T08:00:12-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Float Passing in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/X3gjk5iQx3Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/X3gjk5iQx3Q",
       "url": "https://www.youtube.com/watch?v=X3gjk5iQx3Q",
-      "duration": "PT169S"
+      "duration": "PT169S",
+      "uploadDate": "2012-10-09T07:38:49-07:00"
     }
   ]
 }
@@ -210,6 +212,8 @@ description: "How to execute Float Passing in BJJ. Attacking perspective with se
 Float passing from the attacker's perspective is about maintaining constant lateral movement while staying light on your base, using grip control to manipulate the opponent's legs, and exploding through passing windows the instant they appear. The passer must resist the temptation to commit weight early, instead staying patient and mobile until the opponent's guard structure breaks down from constant angle changes. The floating phase is information gathering and structure breaking; the passing phase is explosive commitment. Success depends on reading the opponent's guard retention patterns, varying your movement rhythm to prevent anticipation, and transitioning immediately from floating to consolidated side control or knee on belly when the window opens. This passing style rewards practitioners with strong footwork, grip fighting ability, and the athletic capacity to sustain constant movement while maintaining precise leg control.
 
 **From Position**: [[Positions/Open Guard]] (Top)
+
+**Other side**: [[Transitions/Float Passing/Defender|Float Passing as the defender]] · **Both sides**: [[Transitions/Float Passing|Float Passing]]
 
 </section>
 

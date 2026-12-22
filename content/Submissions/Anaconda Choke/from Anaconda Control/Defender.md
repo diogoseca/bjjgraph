@@ -165,7 +165,8 @@ description: "How to defend against Anaconda Choke in BJJ. Recognition cues, ear
       "thumbnailUrl": "https://i.ytimg.com/vi/SXm9wA1HcvM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SXm9wA1HcvM?start=31",
       "url": "https://www.youtube.com/watch?v=SXm9wA1HcvM",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2017-02-15T06:12:01-08:00"
     }
   ]
 }
@@ -185,6 +186,8 @@ The Anaconda's bilateral compression mechanism means that both your opponent's a
 
 **Opponent's Starting Position**: [[Positions/Anaconda Control]] (Top)
 
+
+**Other side**: [[Submissions/Anaconda Choke/from Anaconda Control/Attacker|Anaconda Choke from Anaconda Control as the attacker]] · **Both sides**: [[Submissions/Anaconda Choke/from Anaconda Control|Anaconda Choke from Anaconda Control]]
 
 </section>
 

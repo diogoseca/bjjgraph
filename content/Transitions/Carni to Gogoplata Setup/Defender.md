@@ -165,7 +165,8 @@ description: "Carni to Gogoplata Setup (defender): Use an inside forearm frame b
       "thumbnailUrl": "https://i.ytimg.com/vi/gkijX3Hbd_s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gkijX3Hbd_s",
       "url": "https://www.youtube.com/watch?v=gkijX3Hbd_s",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2021-08-30T06:30:16-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Carni to Gogoplata Setup (defender): Use an inside forearm frame b
       "thumbnailUrl": "https://i.ytimg.com/vi/ROgt8e30a3s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ROgt8e30a3s",
       "url": "https://www.youtube.com/watch?v=ROgt8e30a3s",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2012-08-26T05:47:43-07:00"
     }
   ]
 }
@@ -198,6 +200,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 Make the early escape during the release of the shoulder clamp, before the shin and hand form the new neck enclosure. Keep a balanced posture and deny the space under the chin without driving the partner's high knee sideways.
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Carni]] (Bottom)
+
+**Other side**: [[Transitions/Carni to Gogoplata Setup/Attacker|Carni to Gogoplata Setup as the attacker]] · **Both sides**: [[Transitions/Carni to Gogoplata Setup|Carni to Gogoplata Setup]]
 
 </section>
 

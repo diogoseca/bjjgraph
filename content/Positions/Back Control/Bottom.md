@@ -171,7 +171,8 @@ description: "Master escaping back control in BJJ. Learn defensive frames, hand 
       "thumbnailUrl": "https://i.ytimg.com/vi/3RbOD9fhi20/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3RbOD9fhi20",
       "url": "https://www.youtube.com/watch?v=3RbOD9fhi20",
-      "duration": "PT210S"
+      "duration": "PT210S",
+      "uploadDate": "2023-08-31T15:30:49-07:00"
     }
   ]
 }
@@ -193,6 +194,8 @@ Your primary objectives from back control bottom are survival, hand fighting to 
 Successful defense from back control requires understanding the hierarchy of control points your opponent maintains and systematically addressing each control mechanism. You must first protect against immediate submission threats through chin protection and hand fighting, then address leg control by removing hooks or escaping body triangle, and finally create angles and space that allow you to turn and face your opponent or transition to less disadvantageous positions like turtle or half guard. Energy management is critical as panic and explosive movements typically accelerate position loss rather than facilitate escape.
 
 The escape hierarchy follows a strict sequence: neck defense first through chin tuck and two-on-one grip control on the choking arm, then seatbelt grip stripping to free your upper body, then hook removal through hip escape and leg manipulation, and finally rotation to face your opponent and establish guard. Each phase must be addressed before progressing to the next. Attempting to skip steps, such as fighting hooks before securing neck defense, consistently results in submission. Advanced practitioners develop the ability to chain multiple escape attempts together, using the opponent's defensive adjustments as windows for secondary escape directions.
+
+**Other side**: [[Positions/Back Control/Top|Back Control from the top]] · **Both sides**: [[Positions/Back Control|Back Control]]
 
 </section>
 
@@ -269,28 +272,28 @@ The escape hierarchy follows a strict sequence: neck defense first through chin 
 <p class="section-subtitle">What should you do from Back Control (Bottom)?</p>
 
 **If opponent has both hooks in and harness grip with arm attacking your neck:**
-- Execute **[[Immediate chin tuck and two-on-one hand fighting on choking arm/Attacker|Immediate chin tuck and two-on-one hand fighting on choking arm]]** → [[Positions/Back Control]] (Probability: 70%)
-- Execute **[[Strip seatbelt grip with bottom hand while maintaining neck defense/Attacker|Strip seatbelt grip with bottom hand while maintaining neck defense]]** → [[Positions/Back Control]] (Probability: 65%)
+- Execute **Immediate chin tuck and two-on-one hand fighting on choking arm** → [[Positions/Back Control]] (Probability: 70%)
+- Execute **Strip seatbelt grip with bottom hand while maintaining neck defense** → [[Positions/Back Control]] (Probability: 65%)
 
 
 **If you successfully defend neck and opponent maintains hooks without immediate submission threat:**
-- Execute **[[Systematic hook removal starting with weaker underhook side/Attacker|Systematic hook removal starting with weaker underhook side]]** → [[Positions/Turtle]] (Probability: 45%)
-- Execute **[[Hip escape creating angle toward underhook side for turn/Attacker|Hip escape creating angle toward underhook side for turn]]** → [[Positions/Half Guard]] (Probability: 40%)
+- Execute **Systematic hook removal starting with weaker underhook side** → [[Positions/Turtle]] (Probability: 45%)
+- Execute **Hip escape creating angle toward underhook side for turn** → [[Positions/Half Guard]] (Probability: 40%)
 
 
 **If opponent has body triangle locked and attacking neck simultaneously:**
-- Execute **[[Turn toward triangle leg side to reduce squeeze while defending neck/Attacker|Turn toward triangle leg side to reduce squeeze while defending neck]]** → [[Positions/Back Control]] (Probability: 35%)
-- Execute **[[Accept defensive holding position while managing energy and breathing/Attacker|Accept defensive holding position while managing energy and breathing]]** → [[Positions/Back Control]] (Probability: 50%)
+- Execute **Turn toward triangle leg side to reduce squeeze while defending neck** → [[Positions/Back Control]] (Probability: 35%)
+- Execute **Accept defensive holding position while managing energy and breathing** → [[Positions/Back Control]] (Probability: 50%)
 
 
 **If you create space and remove one hook successfully:**
-- Execute **[[Hip escape to turtle position before opponent re-establishes hook/Attacker|Hip escape to turtle position before opponent re-establishes hook]]** → [[Positions/Turtle]] (Probability: 55%)
-- Execute **[[Turn into half guard using frames on shoulder and hip/Attacker|Turn into half guard using frames on shoulder and hip]]** → [[Positions/Half Guard]] (Probability: 50%)
+- Execute **Hip escape to turtle position before opponent re-establishes hook** → [[Positions/Turtle]] (Probability: 55%)
+- Execute **Turn into half guard using frames on shoulder and hip** → [[Positions/Half Guard]] (Probability: 50%)
 
 
 **If opponent overcommits to choke attempt and loosens hook or seatbelt control:**
-- Execute **[[Exploit loosened control with immediate hip escape sequence/Attacker|Exploit loosened control with immediate hip escape sequence]]** → [[Positions/Open Guard]] (Probability: 45%)
-- Execute **[[Strip loosened hook and begin rotation to face opponent/Attacker|Strip loosened hook and begin rotation to face opponent]]** → [[Positions/Closed Guard]] (Probability: 40%)
+- Execute **Exploit loosened control with immediate hip escape sequence** → [[Positions/Open Guard]] (Probability: 45%)
+- Execute **Strip loosened hook and begin rotation to face opponent** → [[Positions/Closed Guard]] (Probability: 40%)
 
 
 

@@ -51,7 +51,8 @@ description: "Master the escape from twister side control in BJJ. Complete guide
       "thumbnailUrl": "https://i.ytimg.com/vi/AUyR1rmVzo4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AUyR1rmVzo4?start=63",
       "url": "https://www.youtube.com/watch?v=AUyR1rmVzo4",
-      "duration": "PT204S"
+      "duration": "PT204S",
+      "uploadDate": "2022-09-15T06:00:05-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the escape from twister side control in BJJ. Complete guide
       "thumbnailUrl": "https://i.ytimg.com/vi/hXp34AtDjac/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hXp34AtDjac",
       "url": "https://www.youtube.com/watch?v=hXp34AtDjac",
-      "duration": "PT291S"
+      "duration": "PT291S",
+      "uploadDate": "2017-12-21T23:02:48-08:00"
     }
   ]
 }

@@ -152,7 +152,8 @@ description: "Master offensive control from Anaconda Control Top position. Learn
       "thumbnailUrl": "https://i.ytimg.com/vi/RbkOnRb2lvA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RbkOnRb2lvA",
       "url": "https://www.youtube.com/watch?v=RbkOnRb2lvA",
-      "duration": "PT48S"
+      "duration": "PT48S",
+      "uploadDate": "2017-04-05T21:13:13-07:00"
     },
     {
       "@type": "VideoObject",
@@ -162,7 +163,8 @@ description: "Master offensive control from Anaconda Control Top position. Learn
       "thumbnailUrl": "https://i.ytimg.com/vi/EbhWFWp-B6s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EbhWFWp-B6s",
       "url": "https://www.youtube.com/watch?v=EbhWFWp-B6s",
-      "duration": "PT81S"
+      "duration": "PT81S",
+      "uploadDate": "2021-02-16T12:48:18-08:00"
     },
     {
       "@type": "VideoObject",
@@ -172,7 +174,8 @@ description: "Master offensive control from Anaconda Control Top position. Learn
       "thumbnailUrl": "https://i.ytimg.com/vi/6d6Wkgh9imU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6d6Wkgh9imU",
       "url": "https://www.youtube.com/watch?v=6d6Wkgh9imU",
-      "duration": "PT66S"
+      "duration": "PT66S",
+      "uploadDate": "2023-08-02T17:30:04-07:00"
     }
   ]
 }
@@ -189,6 +192,8 @@ Anaconda Control Top represents a dominant submission control position where the
 From a strategic standpoint, Anaconda Control Top provides multiple finishing options while maintaining excellent control. The position typically emerges from front headlock situations, turtle attacks, or scrambles where the defender exposes their neck. The top player secures their grip by threading one arm under the opponent's near arm and around the neck, clasping their hands together on the far side. This creates a closed loop that tightens as the top player adjusts their positioning.
 
 The effectiveness of this position lies in its multi-layered control mechanisms: the arm-in configuration prevents the opponent from defending their neck effectively, the top player's weight restricts movement, and the grip itself creates immediate submission threat. Understanding the relationship between grip maintenance, body positioning, and finishing mechanics is essential for maximizing success from this powerful controlling position.
+
+**Other side**: [[Positions/Anaconda Control/Bottom|Anaconda Control from the bottom]] · **Both sides**: [[Positions/Anaconda Control|Anaconda Control]]
 
 </section>
 

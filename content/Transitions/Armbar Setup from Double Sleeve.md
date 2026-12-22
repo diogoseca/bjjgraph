@@ -51,7 +51,8 @@ description: "Master the armbar setup from double sleeve guard in BJJ. Complete 
       "thumbnailUrl": "https://i.ytimg.com/vi/COwK_QQ9RVs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/COwK_QQ9RVs",
       "url": "https://www.youtube.com/watch?v=COwK_QQ9RVs",
-      "duration": "PT506S"
+      "duration": "PT506S",
+      "uploadDate": "2020-10-05T14:10:19-07:00"
     }
   ]
 }

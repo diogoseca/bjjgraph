@@ -185,7 +185,8 @@ description: "How to execute Russian Tie to Back Take in BJJ. Attacking perspect
       "thumbnailUrl": "https://i.ytimg.com/vi/NFRtUW5ZIvo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NFRtUW5ZIvo",
       "url": "https://www.youtube.com/watch?v=NFRtUW5ZIvo",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2021-06-01T14:10:54-07:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ The attacker's strategy revolves around creating a dilemma. By controlling one a
 Execution requires disciplined footwork: small lateral steps at 45-degree angles, never crossing feet, maintaining a low base with hips below the opponent's hips. The transition from Russian Tie grip to seat belt back control is the most technically demanding phase, requiring precise timing of grip releases and immediate establishment of chest-to-back connection. Patient, pressure-based circling consistently outperforms explosive rushing at all skill levels.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Russian Tie to Back Take/Defender|Russian Tie to Back Take as the defender]] · **Both sides**: [[Transitions/Russian Tie to Back Take|Russian Tie to Back Take]]
 
 </section>
 

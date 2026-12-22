@@ -51,7 +51,8 @@ description: "Master the Kimura from Ushiro Kesa Gatame with expert finishing me
       "thumbnailUrl": "https://i.ytimg.com/vi/xLCWZaGPW0g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xLCWZaGPW0g",
       "url": "https://www.youtube.com/watch?v=xLCWZaGPW0g",
-      "duration": "PT140S"
+      "duration": "PT140S",
+      "uploadDate": "2023-09-20T11:56:34-07:00"
     }
   ]
 }

@@ -191,7 +191,8 @@ description: "Learn to execute the Estima Lock finish from Estima Lock control. 
       "thumbnailUrl": "https://i.ytimg.com/vi/2njD9FdoLtg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2njD9FdoLtg?start=25",
       "url": "https://www.youtube.com/watch?v=2njD9FdoLtg",
-      "duration": "PT197S"
+      "duration": "PT197S",
+      "uploadDate": "2023-07-26T09:38:47-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Finishing the Estima Lock from an already-established control position provides 
 
 **From Position**: [[Positions/Estima Lock Control]] (Top)
 
+
+**Other side**: [[Submissions/Estima Lock/from Estima Lock Control/Defender|Estima Lock from Estima Lock Control as the defender]] · **Both sides**: [[Submissions/Estima Lock/from Estima Lock Control|Estima Lock from Estima Lock Control]]
 
 </section>
 

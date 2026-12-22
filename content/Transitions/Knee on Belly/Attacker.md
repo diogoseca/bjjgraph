@@ -185,7 +185,8 @@ description: "How to execute Knee on Belly in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/jV_z0mC4SNw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jV_z0mC4SNw",
       "url": "https://www.youtube.com/watch?v=jV_z0mC4SNw",
-      "duration": "PT15S"
+      "duration": "PT15S",
+      "uploadDate": "2023-03-22T11:26:54-07:00"
     }
   ]
 }
@@ -202,6 +203,8 @@ Executing the Knee on Belly transition from Side Control requires precise coordi
 The transition's value extends beyond the points scored. Knee on Belly serves as an offensive accelerator that transforms a controlled Side Control into an active hunting position. The mobility advantage over static pins allows you to follow the opponent's escape attempts, chain submissions across multiple angles, and maintain offensive momentum that prevents methodical defense. Mastery requires developing automatic responses to each common defensive reaction so the position becomes a flowing attack system rather than a static hold.
 
 **From Position**: [[Positions/Side Control]] (Top)
+
+**Other side**: [[Transitions/Knee on Belly/Defender|Knee on Belly as the defender]] · **Both sides**: [[Transitions/Knee on Belly|Knee on Belly]]
 
 </section>
 

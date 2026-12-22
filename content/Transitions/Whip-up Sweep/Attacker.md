@@ -191,7 +191,8 @@ description: "How to execute Whip-up Sweep in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/EMvNZfNLCY0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EMvNZfNLCY0",
       "url": "https://www.youtube.com/watch?v=EMvNZfNLCY0",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2020-03-24T16:29:32-07:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ The technique derives its name from the explosive whipping motion where the bott
 Strategically, the whip-up sweep creates a binary dilemma when paired with the Old School sweep. If the opponent sits back with their weight to defend the whip-up, they expose themselves to the Old School. If they drive forward to prevent the Old School, the whip-up becomes available. This forced choice is the foundation of lockdown offense and the reason the system has proven effective at the highest levels of no-gi competition. Advanced practitioners chain the whip-up with immediate back takes, truck entries, and submission threats during the dogfight scramble that follows a successful sweep.
 
 **From Position**: [[Positions/Half Guard/Lockdown]] (Bottom)
+
+**Other side**: [[Transitions/Whip-up Sweep/Defender|Whip-up Sweep as the defender]] · **Both sides**: [[Transitions/Whip-up Sweep|Whip-up Sweep]]
 
 </section>
 

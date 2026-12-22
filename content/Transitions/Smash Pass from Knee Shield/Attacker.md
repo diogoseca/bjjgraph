@@ -191,7 +191,8 @@ description: "Complete attacker guide to the Smash Pass from Knee Shield. Learn 
       "thumbnailUrl": "https://i.ytimg.com/vi/K5fo_WDquJ0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/K5fo_WDquJ0",
       "url": "https://www.youtube.com/watch?v=K5fo_WDquJ0",
-      "duration": "PT203S"
+      "duration": "PT203S",
+      "uploadDate": "2013-10-16T07:22:16-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete attacker guide to the Smash Pass from Knee Shield. Learn 
 As the attacker executing the Smash Pass from Knee Shield, your objective is to systematically collapse the bottom player's knee shield barrier using shoulder pressure, grip control, and hip switching rather than explosive speed. The technique rewards patience and methodical pressure application. You must first establish controlling grips—crossface on the far side and control of the knee shield leg—before initiating the collapse. The pass succeeds when you drive the shield knee across the opponent's body to the far side, pin it with your hip pressure, and advance past the legs into side control. Throughout the sequence, maintaining heavy shoulder pressure prevents the bottom player from re-establishing the shield or creating offensive threats. The smash pass is a grinding, weight-based technique that becomes more effective the more you commit your body weight into the opponent.
 
 **From Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Top)
+
+**Other side**: [[Transitions/Smash Pass from Knee Shield/Defender|Smash Pass from Knee Shield as the defender]] · **Both sides**: [[Transitions/Smash Pass from Knee Shield|Smash Pass from Knee Shield]]
 
 </section>
 

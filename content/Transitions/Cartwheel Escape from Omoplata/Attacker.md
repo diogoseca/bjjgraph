@@ -197,7 +197,8 @@ description: "Complete guide to executing the Cartwheel Escape from Omoplata in 
       "thumbnailUrl": "https://i.ytimg.com/vi/_2dhd21ffbc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_2dhd21ffbc",
       "url": "https://www.youtube.com/watch?v=_2dhd21ffbc",
-      "duration": "PT7S"
+      "duration": "PT7S",
+      "uploadDate": "2016-06-05T15:32:54-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Complete guide to executing the Cartwheel Escape from Omoplata in 
       "thumbnailUrl": "https://i.ytimg.com/vi/i1SFYSZvMJU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/i1SFYSZvMJU",
       "url": "https://www.youtube.com/watch?v=i1SFYSZvMJU",
-      "duration": "PT29S"
+      "duration": "PT29S",
+      "uploadDate": "2017-07-01T11:03:46-07:00"
     }
   ]
 }
@@ -222,6 +224,8 @@ description: "Complete guide to executing the Cartwheel Escape from Omoplata in 
 As the attacker executing the Cartwheel Escape, your objective is to exploit the timing window before the omoplata holder can fully consolidate control. The escape works by following the direction of shoulder rotation rather than fighting against it, using a forward roll to clear the controlling legs and land in an advantageous top position. Success depends entirely on recognizing the correct moment to commit - too early and the omoplata holder's legs are still tight across your back, too late and their hip control prevents the roll entirely. The ideal window opens when the opponent has threaded their leg over your shoulder but has not yet sat up, secured your belt or hip, or applied full rotational pressure to the shoulder joint. Your free hand serves as the posting base for the roll, and your chin must tuck to protect the cervical spine during the forward rotation. After clearing the legs, immediately establish base and face the opponent to prevent them from following the momentum into a sweep.
 
 **From Position**: [[Positions/Omoplata Control]] (Bottom)
+
+**Other side**: [[Transitions/Cartwheel Escape from Omoplata/Defender|Cartwheel Escape from Omoplata as the defender]] · **Both sides**: [[Transitions/Cartwheel Escape from Omoplata|Cartwheel Escape from Omoplata]]
 
 </section>
 

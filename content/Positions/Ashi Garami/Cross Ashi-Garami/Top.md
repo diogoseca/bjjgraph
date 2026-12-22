@@ -170,7 +170,8 @@ description: "Master Cross Ashi-Garami from top position. Outside leg entangleme
       "thumbnailUrl": "https://i.ytimg.com/vi/RbuQjr3-F2I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RbuQjr3-F2I",
       "url": "https://www.youtube.com/watch?v=RbuQjr3-F2I",
-      "duration": "PT290S"
+      "duration": "PT290S",
+      "uploadDate": "2025-04-09T13:00:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Cross Ashi-Garami from top position. Outside leg entangleme
       "thumbnailUrl": "https://i.ytimg.com/vi/HVc2CKdAfN0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HVc2CKdAfN0",
       "url": "https://www.youtube.com/watch?v=HVc2CKdAfN0",
-      "duration": "PT120S"
+      "duration": "PT120S",
+      "uploadDate": "2022-09-14T11:24:17-07:00"
     }
   ]
 }
@@ -197,6 +199,8 @@ Cross Ashi-Garami Top (also known as Cross Ashi or Outside Ashi-Garami in some s
 The mechanical advantage of Cross Ashi-Garami Top comes from the ability to control the opponent's hip rotation while simultaneously isolating the ankle and heel. The crossed leg configuration prevents the opponent from sitting up or turning into the entanglement, forcing them to defend from a compromised position. Unlike standard Ashi-Garami where the legs run parallel, the crossed configuration creates additional torque on the knee joint and limits the opponent's defensive options significantly.
 
 This position is fundamental to modern leg lock systems and serves as both a powerful finishing position and a transitional hub to other leg entanglements like Saddle (Honey Hole) and Inside Ashi-Garami. The position's effectiveness has made it a staple in high-level no-gi competition, where practitioners must understand both its offensive potential and defensive counters to compete successfully in the contemporary meta-game.
+
+**Other side**: [[Positions/Ashi Garami/Cross Ashi-Garami/Bottom|Cross Ashi-Garami from the bottom]] · **Both sides**: [[Positions/Ashi Garami/Cross Ashi-Garami|Cross Ashi-Garami]]
 
 </section>
 
@@ -288,7 +292,7 @@ This position is fundamental to modern leg lock systems and serves as both a pow
 
 **If opponent attempts to clear outside leg cross by kicking or pushing:**
 - Execute **[[Transitions/Saddle Entry from Top/Attacker|Saddle Entry from Top]]** → [[Positions/Ashi Garami/Saddle]] (Probability: 70%)
-- Execute **[[Submissions/Heel Hook/Attacker|Heel Hook]]** → [[game-over]] (Probability: 60%)
+- Execute **[[Submissions/Heel Hook|Heel Hook]]** → [[game-over]] (Probability: 60%)
 
 
 **If opponent establishes strong inside position with free leg:**
@@ -297,13 +301,13 @@ This position is fundamental to modern leg lock systems and serves as both a pow
 
 
 **If opponent attempts to sit up or establish upper body frames:**
-- Execute **[[Submissions/Heel Hook/Attacker|Heel Hook]]** → [[game-over]] (Probability: 65%)
+- Execute **[[Submissions/Heel Hook|Heel Hook]]** → [[game-over]] (Probability: 65%)
 - Execute **[[Transitions/Straight Ankle Lock Entry/Attacker|Straight Ankle Lock Entry]]** → [[Positions/Straight Ankle Lock Control]] (Probability: 55%)
 
 
 **If opponent flexes knee strongly to defend heel:**
 - Execute **[[Transitions/Kneebar entry/Attacker|Kneebar entry]]** → [[Positions/Kneebar Control]] (Probability: 60%)
-- Execute **[[Submissions/Toe Hold/Attacker|Toe Hold]]** → [[Positions/Toe Hold Control]] (Probability: 50%)
+- Execute **[[Submissions/Toe Hold|Toe Hold]]** → [[Positions/Toe Hold Control]] (Probability: 50%)
 
 
 

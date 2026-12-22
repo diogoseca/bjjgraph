@@ -162,6 +162,8 @@ Successful defense requires understanding that the sweep's power comes from the 
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Deep Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Homer Simpson Sweep/Attacker|Homer Simpson Sweep as the attacker]] · **Both sides**: [[Transitions/Homer Simpson Sweep|Homer Simpson Sweep]]
+
 </section>
 
 

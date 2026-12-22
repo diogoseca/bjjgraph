@@ -191,7 +191,8 @@ description: "How to execute Flying Kneebar in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/IuBrliVbU24/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IuBrliVbU24",
       "url": "https://www.youtube.com/watch?v=IuBrliVbU24",
-      "duration": "PT24S"
+      "duration": "PT24S",
+      "uploadDate": "2025-01-13T23:44:01-08:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ The Flying Kneebar is an advanced, dynamic leg lock submission that involves jum
 
 **From Position**: [[Positions/Standing Position]] (Top)
 
+
+**Other side**: [[Submissions/Flying Kneebar/from Standing Position/Defender|Flying Kneebar from Standing Position as the defender]] · **Both sides**: [[Submissions/Flying Kneebar/from Standing Position|Flying Kneebar from Standing Position]]
 
 </section>
 

@@ -185,7 +185,8 @@ description: "An omoplata from Crackhead Control requires releasing the reinforc
       "thumbnailUrl": "https://i.ytimg.com/vi/mxp2kAwshzE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mxp2kAwshzE",
       "url": "https://www.youtube.com/watch?v=mxp2kAwshzE",
-      "duration": "PT48S"
+      "duration": "PT48S",
+      "uploadDate": "2008-05-13T18:56:48-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **From Position**: [[Positions/Rubber Guard/Crackhead Control]] (Bottom)
 
+
+**Other side**: [[Submissions/Omoplata/from Crackhead Control/Defender|Omoplata from Crackhead Control as the defender]] · **Both sides**: [[Submissions/Omoplata/from Crackhead Control|Omoplata from Crackhead Control]]
 
 </section>
 

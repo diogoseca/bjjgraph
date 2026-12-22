@@ -158,7 +158,8 @@ description: "Refine a familiar technique by removing unnecessary movement, test
       "thumbnailUrl": "https://i.ytimg.com/vi/00lR1kpdFzw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/00lR1kpdFzw",
       "url": "https://www.youtube.com/watch?v=00lR1kpdFzw",
-      "duration": "PT593S"
+      "duration": "PT593S",
+      "uploadDate": "2010-09-12T21:12:46-07:00"
     },
     {
       "@type": "VideoObject",
@@ -168,7 +169,8 @@ description: "Refine a familiar technique by removing unnecessary movement, test
       "thumbnailUrl": "https://i.ytimg.com/vi/Undhayz2z8Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Undhayz2z8Y",
       "url": "https://www.youtube.com/watch?v=Undhayz2z8Y",
-      "duration": "PT22S"
+      "duration": "PT22S",
+      "uploadDate": "2014-08-07T10:44:54-07:00"
     }
   ]
 }

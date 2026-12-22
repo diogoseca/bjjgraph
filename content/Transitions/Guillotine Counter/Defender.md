@@ -173,7 +173,8 @@ description: "How to defend against your opponent's guillotine counter in BJJ. M
       "thumbnailUrl": "https://i.ytimg.com/vi/TSHvgheCXpw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TSHvgheCXpw",
       "url": "https://www.youtube.com/watch?v=TSHvgheCXpw",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2026-05-19T22:13:13-07:00"
     }
   ]
 }
@@ -188,6 +189,8 @@ description: "How to defend against your opponent's guillotine counter in BJJ. M
 The Guillotine Counter Defender is the practitioner who has secured a guillotine choke and must now deal with the opponent's systematic escape attempt. This is a critical phase where the guillotine holder must recognize the counter early, adjust grip mechanics, and make tactical decisions about whether to fight for the finish, transition to alternative attacks, or accept positional change. The defender's primary challenge is that the opponent's forward pressure and circular movement directly undermine the choking mechanics. Success requires understanding which adjustments preserve the choke's effectiveness — tightening the grip, elevating the elbow, closing guard higher on the back, or switching to a different submission entirely — versus which reactions waste energy on a lost cause. The best guillotine players treat the counter attempt as an expected phase of the submission sequence rather than a crisis, having pre-planned responses for each stage of the escape.
 
 **Opponent's Starting Position**: [[Positions/Guillotine Control]] (Top)
+
+**Other side**: [[Transitions/Guillotine Counter/Attacker|Guillotine Counter as the attacker]] · **Both sides**: [[Transitions/Guillotine Counter|Guillotine Counter]]
 
 </section>
 

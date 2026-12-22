@@ -184,6 +184,8 @@ Strategically, this escape works best against opponents who squeeze aggressively
 
 **From Position**: [[Positions/Back Control/Body Triangle]] (Bottom)
 
+**Other side**: [[Transitions/Rolling Back Take Reversal/Defender|Rolling Back Take Reversal as the defender]] · **Both sides**: [[Transitions/Rolling Back Take Reversal|Rolling Back Take Reversal]]
+
 </section>
 
 

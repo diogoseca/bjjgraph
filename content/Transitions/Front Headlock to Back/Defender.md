@@ -165,7 +165,8 @@ description: "How to defend against Front Headlock to Back Take in BJJ. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/t4xBYQ1VauU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/t4xBYQ1VauU",
       "url": "https://www.youtube.com/watch?v=t4xBYQ1VauU",
-      "duration": "PT27S"
+      "duration": "PT27S",
+      "uploadDate": "2020-11-14T12:32:29-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Front Headlock to Back Take in BJJ. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/lV4cgzaVhb8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lV4cgzaVhb8",
       "url": "https://www.youtube.com/watch?v=lV4cgzaVhb8",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2022-02-20T19:39:30-08:00"
     }
   ]
 }
@@ -194,6 +196,8 @@ The defensive hierarchy prioritizes stopping the back take above all else, becau
 Successful defense also requires accepting that the front headlock itself is a compromised position and that your escape may not result in a dominant position. Recovering to a neutral standing position, pulling the attacker into your guard, or even re-establishing a strong turtle base all represent successful defensive outcomes. The worst outcome is passively allowing the attacker to progress through their checkpoints unchallenged, which virtually guarantees back control establishment.
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
+
+**Other side**: [[Transitions/Front Headlock to Back/Attacker|Front Headlock to Back as the attacker]] · **Both sides**: [[Transitions/Front Headlock to Back|Front Headlock to Back]]
 
 </section>
 

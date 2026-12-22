@@ -185,7 +185,8 @@ description: "How to execute Standing to Single Leg X in BJJ. Attacking perspect
       "thumbnailUrl": "https://i.ytimg.com/vi/DP6n6HlrCqM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DP6n6HlrCqM",
       "url": "https://www.youtube.com/watch?v=DP6n6HlrCqM",
-      "duration": "PT106S"
+      "duration": "PT106S",
+      "uploadDate": "2026-09-08T11:23:50-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Standing to Single Leg X in BJJ. Attacking perspect
       "thumbnailUrl": "https://i.ytimg.com/vi/Vw9ZvK_Lp3c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Vw9ZvK_Lp3c",
       "url": "https://www.youtube.com/watch?v=Vw9ZvK_Lp3c",
-      "duration": "PT125S"
+      "duration": "PT125S",
+      "uploadDate": "2023-01-07T11:31:53-08:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "How to execute Standing to Single Leg X in BJJ. Attacking perspect
       "thumbnailUrl": "https://i.ytimg.com/vi/xyy5xm72UJ8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xyy5xm72UJ8",
       "url": "https://www.youtube.com/watch?v=xyy5xm72UJ8",
-      "duration": "PT139S"
+      "duration": "PT139S",
+      "uploadDate": "2023-02-28T08:51:19-08:00"
     }
   ]
 }
@@ -220,6 +223,8 @@ description: "How to execute Standing to Single Leg X in BJJ. Attacking perspect
 The Standing to Single Leg X transition is a fundamental guard pull entry that converts standing engagement into a powerful leg entanglement position. This technique allows the bottom player to bypass traditional guard establishment and immediately threaten sweeps and leg attacks from a mechanically advantageous position. The Single Leg X position provides superior control of one leg while maintaining distance management and sweep opportunities. Unlike traditional seated guard pulls, this entry creates immediate offensive pressure by compromising the opponent's base and posture simultaneously. The technique is particularly effective in no-gi grappling and modern sport BJJ competition, where dynamic guard pulling has become essential. Success depends on timing the entry during opponent movement, maintaining proper body positioning throughout the transition, and securing critical grips before the opponent can establish defensive posture.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Standing to Single Leg X/Defender|Standing to Single Leg X as the defender]] · **Both sides**: [[Transitions/Standing to Single Leg X|Standing to Single Leg X]]
 
 </section>
 

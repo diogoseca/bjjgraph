@@ -157,7 +157,8 @@ description: "Complete guide to defending against Squid Guard passes as the bott
       "thumbnailUrl": "https://i.ytimg.com/vi/m-Xm38PGwN0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/m-Xm38PGwN0?start=26",
       "url": "https://www.youtube.com/watch?v=m-Xm38PGwN0",
-      "duration": "PT189S"
+      "duration": "PT189S",
+      "uploadDate": "2025-10-04T06:28:55-07:00"
     }
   ]
 }
@@ -174,6 +175,8 @@ As the Squid Guard player defending against pass attempts, your primary objectiv
 The most effective defensive mindset is proactive rather than reactive. Rather than passively waiting for the passer to strip your lapel, use their clearing attempts as triggers for your own offensive sequences. When they reach to strip, their posture shifts and their base narrows, creating the exact conditions needed for inversions, sweeps, and back takes. The defender who treats the passer's clearing attempts as attack opportunities will convert many pass attempts into dominant positions.
 
 **Opponent's Starting Position**: [[Positions/Squid Guard]] (Top)
+
+**Other side**: [[Transitions/Pass Squid Guard/Attacker|Pass Squid Guard as the attacker]] · **Both sides**: [[Transitions/Pass Squid Guard|Pass Squid Guard]]
 
 </section>
 

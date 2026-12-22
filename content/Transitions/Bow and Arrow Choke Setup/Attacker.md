@@ -185,7 +185,8 @@ description: "How to execute Bow and Arrow Choke Setup in BJJ. Attacking perspec
       "thumbnailUrl": "https://i.ytimg.com/vi/hYH-dGQnjrY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hYH-dGQnjrY",
       "url": "https://www.youtube.com/watch?v=hYH-dGQnjrY",
-      "duration": "PT11S"
+      "duration": "PT11S",
+      "uploadDate": "2022-01-30T16:09:20-08:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ Strategically, this transition exploits the opponent's compromised defensive pos
 The Bow and Arrow Choke Setup requires precise sequencing: maintaining Gift Wrap control while securing collar depth, then transitioning hips to the perpendicular angle while managing the opponent's ability to turn or create defensive frames. The trapped arm paradoxically becomes a liability for the defender as they cannot use it to push away or block the hip transition. Successful execution positions the attacker for one of the highest-percentage gi finishes available from back control variants.
 
 **From Position**: [[Positions/Gift Wrap]] (Top)
+
+**Other side**: [[Transitions/Bow and Arrow Choke Setup/Defender|Bow and Arrow Choke Setup as the defender]] · **Both sides**: [[Transitions/Bow and Arrow Choke Setup|Bow and Arrow Choke Setup]]
 
 </section>
 

@@ -153,7 +153,8 @@ description: "Master Reverse Mount position in BJJ. Learn transitional control m
       "thumbnailUrl": "https://i.ytimg.com/vi/erRqwOhySaU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/erRqwOhySaU",
       "url": "https://www.youtube.com/watch?v=erRqwOhySaU",
-      "duration": "PT402S"
+      "duration": "PT402S",
+      "uploadDate": "2009-05-26T13:02:42-07:00"
     }
   ]
 }
@@ -173,6 +174,8 @@ Reverse Mount Top is a transitional dominant position where the practitioner sit
 The defining characteristic of reverse mount is the backward orientation: the top practitioner's back faces the opponent's head while sitting on their torso. This creates unique challenges - no head control, inability to see opponent's face for reaction cues, and different weight distribution requirements. However, it also creates opportunities for specific submissions (armbar, twister, collar chokes) and serves as an excellent transitional platform to standard mount or back control.
 
 The position's main strategic value is as a stepping stone rather than a destination. Experienced practitioners recognize reverse mount immediately and flow smoothly to standard mount (simply turning to face forward) or back control (inserting hooks from the reverse position). Attempting to hold reverse mount for extended periods typically results in increased escape success for the opponent. The position's moderate risk level reflects its transitional nature - dominant enough to score points and create submissions, but vulnerable enough to require quick decision-making about which superior position to convert to.
+
+**Other side**: [[Positions/Reverse Mount/Bottom|Reverse Mount from the bottom]] · **Both sides**: [[Positions/Reverse Mount|Reverse Mount]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "Learn to finish the Rear Naked Choke from Seat Belt Control Back. 
       "thumbnailUrl": "https://i.ytimg.com/vi/8tdVE2zgjXw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8tdVE2zgjXw?start=33",
       "url": "https://www.youtube.com/watch?v=8tdVE2zgjXw",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2020-07-16T12:59:10-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to finish the Rear Naked Choke from Seat Belt Control Back. 
       "thumbnailUrl": "https://i.ytimg.com/vi/3H5ZyHEHfpI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3H5ZyHEHfpI",
       "url": "https://www.youtube.com/watch?v=3H5ZyHEHfpI",
-      "duration": "PT133S"
+      "duration": "PT133S",
+      "uploadDate": "2020-10-03T11:42:39-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Learn to finish the Rear Naked Choke from Seat Belt Control Back. 
       "thumbnailUrl": "https://i.ytimg.com/vi/Sb-atqD_TqQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Sb-atqD_TqQ",
       "url": "https://www.youtube.com/watch?v=Sb-atqD_TqQ",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2018-06-09T08:27:40-07:00"
     }
   ]
 }
@@ -227,6 +230,8 @@ The Rear Naked Choke from Seat Belt Control Back represents the single highest-p
 
 **From Position**: [[Positions/Back Control/Seat Belt Control Back]] (Top)
 
+
+**Other side**: [[Submissions/Rear Naked Choke/from Seat Belt Control Back/Defender|Rear Naked Choke from Seat Belt Control Back as the defender]] · **Both sides**: [[Submissions/Rear Naked Choke/from Seat Belt Control Back|Rear Naked Choke from Seat Belt Control Back]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "How to execute Morote Seoi Nage in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/0LGcSjOnmCQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0LGcSjOnmCQ",
       "url": "https://www.youtube.com/watch?v=0LGcSjOnmCQ",
-      "duration": "PT74S"
+      "duration": "PT74S",
+      "uploadDate": "2019-05-02T13:25:06-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Morote Seoi Nage in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/MF8VrpsIL1c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MF8VrpsIL1c",
       "url": "https://www.youtube.com/watch?v=MF8VrpsIL1c",
-      "duration": "PT124S"
+      "duration": "PT124S",
+      "uploadDate": "2013-09-14T11:40:27-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "How to execute Morote Seoi Nage in BJJ. Attacking perspective with
 Morote Seoi Nage, or the two-handed shoulder throw, is a fundamental judo technique that has proven highly effective in Brazilian Jiu-Jitsu competition and self-defense scenarios. Unlike the single-handed Ippon Seoi Nage, this variation maintains grips on both sleeves or wrists throughout the throw, providing superior control and reducing the opponent's ability to counter. The technique exploits forward momentum or pressure, using a rotating entry to load the opponent onto your back before executing an explosive forward projection. This throw is particularly effective in gi competition where sleeve control is paramount, and it transitions seamlessly into dominant top positions like side control or mount. The Morote Seoi Nage requires precise timing, strong hip positioning, and excellent kuzushi (off-balancing) to execute successfully against resisting opponents. When mastered, it becomes a high-percentage technique that can score immediate points in competition while establishing superior position for submission attacks or control.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Morote Seoi Nage/Defender|Morote Seoi Nage as the defender]] · **Both sides**: [[Transitions/Morote Seoi Nage|Morote Seoi Nage]]
 
 </section>
 

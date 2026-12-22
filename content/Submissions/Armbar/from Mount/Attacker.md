@@ -185,7 +185,8 @@ description: "How to execute Armbar from Mount in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/gDn6uThIABM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gDn6uThIABM",
       "url": "https://www.youtube.com/watch?v=gDn6uThIABM",
-      "duration": "PT75S"
+      "duration": "PT75S",
+      "uploadDate": "2022-10-08T17:31:00-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Armbar from Mount in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/R2-h9yOwRdU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/R2-h9yOwRdU",
       "url": "https://www.youtube.com/watch?v=R2-h9yOwRdU",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2022-04-11T09:00:20-07:00"
     }
   ]
 }
@@ -211,6 +213,8 @@ The Armbar from Mount represents one of the most fundamental and high-percentage
 
 **From Position**: [[Positions/Mount]] (Top)
 
+
+**Other side**: [[Submissions/Armbar/from Mount/Defender|Armbar from Mount as the defender]] · **Both sides**: [[Submissions/Armbar/from Mount|Armbar from Mount]]
 
 </section>
 

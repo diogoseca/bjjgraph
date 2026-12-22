@@ -191,7 +191,8 @@ description: "Learn to attack with the Kimura from New York Control rubber guard
       "thumbnailUrl": "https://i.ytimg.com/vi/4P9qQNRt_T0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4P9qQNRt_T0",
       "url": "https://www.youtube.com/watch?v=4P9qQNRt_T0",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2014-11-15T17:22:03-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to attack with the Kimura from New York Control rubber guard
       "thumbnailUrl": "https://i.ytimg.com/vi/4jYauSUDEYA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4jYauSUDEYA",
       "url": "https://www.youtube.com/watch?v=4jYauSUDEYA",
-      "duration": "PT69S"
+      "duration": "PT69S",
+      "uploadDate": "2020-03-04T21:08:09-08:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Learn to attack with the Kimura from New York Control rubber guard
       "thumbnailUrl": "https://i.ytimg.com/vi/Q2aYW-20B44/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Q2aYW-20B44",
       "url": "https://www.youtube.com/watch?v=Q2aYW-20B44",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2021-03-24T23:22:40-07:00"
     }
   ]
 }
@@ -227,6 +230,8 @@ Attacking with the Kimura from New York Control capitalizes on the rubber guard 
 
 **From Position**: [[Positions/Rubber Guard/New York Control]] (Bottom)
 
+
+**Other side**: [[Submissions/Kimura/from New York Control/Defender|Kimura from New York Control as the defender]] · **Both sides**: [[Submissions/Kimura/from New York Control|Kimura from New York Control]]
 
 </section>
 

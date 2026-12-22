@@ -167,7 +167,8 @@ description: "Prevent the Hitchhiker Escape from your armbar in BJJ. Learn to re
       "thumbnailUrl": "https://i.ytimg.com/vi/rh-bxlYYJvM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rh-bxlYYJvM",
       "url": "https://www.youtube.com/watch?v=rh-bxlYYJvM",
-      "duration": "PT192S"
+      "duration": "PT192S",
+      "uploadDate": "2021-09-30T15:34:40-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +178,8 @@ description: "Prevent the Hitchhiker Escape from your armbar in BJJ. Learn to re
       "thumbnailUrl": "https://i.ytimg.com/vi/PQ3Sj9bc1nU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PQ3Sj9bc1nU",
       "url": "https://www.youtube.com/watch?v=PQ3Sj9bc1nU",
-      "duration": "PT213S"
+      "duration": "PT213S",
+      "uploadDate": "2022-03-16T08:16:32-07:00"
     }
   ]
 }
@@ -192,6 +194,8 @@ description: "Prevent the Hitchhiker Escape from your armbar in BJJ. Learn to re
 As the defender maintaining the armbar against a hitchhiker escape attempt, your objective is to prevent the rotational extraction of the trapped arm while either maintaining submission control or transitioning to an equally dominant position. The hitchhiker escape exploits the single-plane nature of the armbar by introducing perpendicular rotation, so your defensive strategy must address this rotational threat directly. This means maintaining tight knee control to prevent the body turn, keeping hips connected to the shoulder to preserve leverage, and being prepared to follow the rotation into a belly-down armbar if the escape gains momentum. Understanding the escape's mechanics from the defender's perspective allows you to recognize the attempt early and shut it down before the rotation generates enough momentum to succeed.
 
 **Opponent's Starting Position**: [[Positions/Armbar Control]] (Bottom)
+
+**Other side**: [[Transitions/Hitchhiker Escape from Armbar/Attacker|Hitchhiker Escape from Armbar as the attacker]] · **Both sides**: [[Transitions/Hitchhiker Escape from Armbar|Hitchhiker Escape from Armbar]]
 
 </section>
 

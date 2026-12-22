@@ -165,7 +165,8 @@ description: "How to defend and prevent the Transition to Old School in BJJ half
       "thumbnailUrl": "https://i.ytimg.com/vi/3CM7prP1kzc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3CM7prP1kzc",
       "url": "https://www.youtube.com/watch?v=3CM7prP1kzc",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2018-07-19T15:00:50-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend and prevent the Transition to Old School in BJJ half
       "thumbnailUrl": "https://i.ytimg.com/vi/4M_9jlXDCtE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4M_9jlXDCtE",
       "url": "https://www.youtube.com/watch?v=4M_9jlXDCtE",
-      "duration": "PT231S"
+      "duration": "PT231S",
+      "uploadDate": "2021-12-30T17:27:26-08:00"
     }
   ]
 }
@@ -190,6 +192,8 @@ description: "How to defend and prevent the Transition to Old School in BJJ half
 Defending against the Transition to Old School requires the top player to recognize the entry sequence early and disrupt it before all three controls are established. The defender's window of opportunity narrows dramatically with each control the bottom player secures: once lockdown, underhook, and head control are all in place, escape becomes significantly more difficult and energy-intensive. The most effective defensive strategy is prevention through early recognition, where the top player identifies the lockdown attempt and immediately applies counters before the bottom player can progress to upper body controls. Understanding the attacker's sequence allows the defender to target the weakest link in the chain at the optimal moment.
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Half Guard to Old School/Attacker|Half Guard to Old School as the attacker]] · **Both sides**: [[Transitions/Half Guard to Old School|Half Guard to Old School]]
 
 </section>
 

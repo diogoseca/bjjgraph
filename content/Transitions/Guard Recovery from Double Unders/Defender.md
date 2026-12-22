@@ -157,7 +157,8 @@ description: "Master defending against guard recovery from double unders. Comple
       "thumbnailUrl": "https://i.ytimg.com/vi/X29_Z3lkVTU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/X29_Z3lkVTU",
       "url": "https://www.youtube.com/watch?v=X29_Z3lkVTU",
-      "duration": "PT150S"
+      "duration": "PT150S",
+      "uploadDate": "2018-10-28T09:01:27-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Master defending against guard recovery from double unders. Comple
 As the top player defending against guard recovery attempts from double unders, your objective is to maintain bilateral underhook control and relentless forward pressure while advancing toward pass completion. You must recognize early indicators of guard recovery attempts and counter them by increasing pressure, tightening grip connections, and strategically advancing your knees past the opponent's hips. The defensive battle centers on preventing frame creation and maintaining the chest-to-leg contact that makes your double unders control effective. When the bottom player initiates recovery mechanics, your ability to read their intent within the first one to two seconds and respond with the appropriate counter determines whether you maintain position, advance the pass, or concede guard recovery.
 
 **Opponent's Starting Position**: [[Positions/Double Unders]] (Bottom)
+
+**Other side**: [[Transitions/Guard Recovery from Double Unders/Attacker|Guard Recovery from Double Unders as the attacker]] · **Both sides**: [[Transitions/Guard Recovery from Double Unders|Guard Recovery from Double Unders]]
 
 </section>
 

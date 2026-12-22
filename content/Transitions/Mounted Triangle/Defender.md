@@ -173,7 +173,8 @@ description: "How to defend against Mounted Triangle in BJJ. Recognition cues, d
       "thumbnailUrl": "https://i.ytimg.com/vi/l-HhOV9UjJU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/l-HhOV9UjJU",
       "url": "https://www.youtube.com/watch?v=l-HhOV9UjJU",
-      "duration": "PT104S"
+      "duration": "PT104S",
+      "uploadDate": "2020-04-01T12:00:11-07:00"
     }
   ]
 }
@@ -188,6 +189,8 @@ description: "How to defend against Mounted Triangle in BJJ. Recognition cues, d
 Defending the Mounted Triangle requires calm technical execution under extreme pressure, as you face both the positional disadvantage of being mounted and the immediate submission threat of the triangle choke. The defender's primary challenge is managing two simultaneous dangers: the triangle strangle targeting the carotid arteries and the armbar threat on the trapped limb. Unlike defending a triangle from guard where you can posture and stack, the mounted variation pins you under the attacker's weight with gravity working against you. Successful defense begins before the triangle locks—recognizing the setup during the arm isolation phase gives you the highest-percentage window for prevention. Once the triangle is locked, defense shifts to systematic dismantling through posture management, arm protection, and timed bridging that exploits the inherent instability the attacker creates by committing legs to the triangle configuration rather than maintaining standard mount base. The key mental framework is understanding that the attacker sacrificed mount stability for submission access, and your defensive strategy must exploit that trade-off through patient, technically precise responses rather than panicked explosive movements.
 
 **Opponent's Starting Position**: [[Positions/Mount/Modified Mount]] (Top)
+
+**Other side**: [[Transitions/Mounted Triangle/Attacker|Mounted Triangle as the attacker]] · **Both sides**: [[Transitions/Mounted Triangle|Mounted Triangle]]
 
 </section>
 

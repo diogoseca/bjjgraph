@@ -197,7 +197,8 @@ description: "Execute the complete triangle escape as the trapped practitioner. 
       "thumbnailUrl": "https://i.ytimg.com/vi/dJOw0ZEyXXc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dJOw0ZEyXXc",
       "url": "https://www.youtube.com/watch?v=dJOw0ZEyXXc",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2018-06-03T09:43:56-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Execute the complete triangle escape as the trapped practitioner. 
       "thumbnailUrl": "https://i.ytimg.com/vi/_bfIvH9wB8Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_bfIvH9wB8Y",
       "url": "https://www.youtube.com/watch?v=_bfIvH9wB8Y",
-      "duration": "PT111S"
+      "duration": "PT111S",
+      "uploadDate": "2019-01-16T16:24:06-08:00"
     }
   ]
 }
@@ -222,6 +224,8 @@ description: "Execute the complete triangle escape as the trapped practitioner. 
 As the person executing the Complete Triangle Escape, your objective is converting established defensive posture into full positional extraction from the triangle choke. You have already survived the initial danger phase by establishing posture and defensive frames, and now must systematically dismantle the triangle structure through coordinated stacking pressure, directional stepping, and controlled arm extraction. Your success depends on precise sequencing of these mechanics rather than explosive force, as each phase creates the conditions necessary for the next. The escape culminates in clean transition to closed guard top where you immediately shift from defensive survival to offensive guard passing, preventing your opponent from re-establishing any triangle threat. Every movement must account for the constant secondary threat of armbar transitions on your trapped arm, requiring disciplined elbow positioning throughout the extraction sequence.
 
 **From Position**: [[Positions/Triangle Escape Position]] (Top)
+
+**Other side**: [[Transitions/Complete Triangle Escape/Defender|Complete Triangle Escape as the defender]] · **Both sides**: [[Transitions/Complete Triangle Escape|Complete Triangle Escape]]
 
 </section>
 

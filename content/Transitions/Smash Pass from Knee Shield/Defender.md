@@ -165,7 +165,8 @@ description: "Defend against the Smash Pass from Knee Shield in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/8YxAYfWINeQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8YxAYfWINeQ",
       "url": "https://www.youtube.com/watch?v=8YxAYfWINeQ",
-      "duration": "PT164S"
+      "duration": "PT164S",
+      "uploadDate": "2023-02-23T07:35:33-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend against the Smash Pass from Knee Shield in BJJ. Recognition
 As the defender against the Smash Pass from Knee Shield, your objective is to prevent the top player from collapsing your knee shield barrier and advancing to side control. Your defensive strategy operates on three levels: first, maintain the structural integrity of the knee shield through active frame management and hip mobility; second, threaten offensive counters like underhook sweeps and deep half transitions that force the passer to respect your guard; and third, recognize the critical moments in the pass sequence where defensive interventions are most effective. The smash pass is a grinding, pressure-based technique, so your defense must be equally systematic—explosive bursts of energy without strategic purpose will exhaust you while barely slowing the passer. Instead, combine skeletal frames with timed hip escapes and grip fighting to deny the passer the control points they need to complete the sequence.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Top)
+
+**Other side**: [[Transitions/Smash Pass from Knee Shield/Attacker|Smash Pass from Knee Shield as the attacker]] · **Both sides**: [[Transitions/Smash Pass from Knee Shield|Smash Pass from Knee Shield]]
 
 </section>
 

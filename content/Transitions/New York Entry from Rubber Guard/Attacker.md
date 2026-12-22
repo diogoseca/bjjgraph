@@ -197,7 +197,8 @@ description: "Execute the New York entry from Rubber Guard with precise overhook
       "thumbnailUrl": "https://i.ytimg.com/vi/wUDqbU2jwxg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wUDqbU2jwxg?start=82",
       "url": "https://www.youtube.com/watch?v=wUDqbU2jwxg",
-      "duration": "PT278S"
+      "duration": "PT278S",
+      "uploadDate": "2008-09-23T17:37:28-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Execute the New York entry from Rubber Guard with precise overhook
 As the attacker executing the New York Entry from Rubber Guard, your objective is to advance from Mission Control to the more offensively potent New York position by establishing a deep overhook on the opponent's trapped arm. This transition requires coordinating the release of your shin-gripping hand with the threading of the overhook while maintaining enough hip engagement and leg pressure to prevent the opponent from escaping during the brief vulnerability window. The entry is fundamentally a grip transition under pressure, and success depends on your ability to maintain posture control through your legs alone while your arms execute the overhook swim. Once established, New York provides dual-point control through the overhook and shin grip that opens the entire upper chain of Rubber Guard attacks.
 
 **From Position**: [[Positions/Rubber Guard]] (Bottom)
+
+**Other side**: [[Transitions/New York Entry from Rubber Guard/Defender|New York Entry from Rubber Guard as the defender]] · **Both sides**: [[Transitions/New York Entry from Rubber Guard|New York Entry from Rubber Guard]]
 
 </section>
 

@@ -165,7 +165,8 @@ description: "Master defending the Knee Through from Quarter Guard in BJJ. Learn
       "thumbnailUrl": "https://i.ytimg.com/vi/3d2gH5Z6ETA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3d2gH5Z6ETA?start=42",
       "url": "https://www.youtube.com/watch?v=3d2gH5Z6ETA",
-      "duration": "PT281S"
+      "duration": "PT281S",
+      "uploadDate": "2023-07-05T14:11:56-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Master defending the Knee Through from Quarter Guard in BJJ. Learn
 Defending the Knee Through from Quarter Guard demands immediate recognition and proactive response, as this transition represents the final moment before the position deteriorates from recoverable quarter guard to fully established mount. The defender must identify the telltale signs of the knee drive—increased crossface pressure, weight shift toward the passing side, and the opponent's knee beginning to advance past the hip line—and respond with frame creation, hip escape, or guard recovery before the knee clears the defensive barrier. The window for effective defense is narrow, typically two to three seconds, making early recognition and pre-positioned defensive structures essential for preventing the mount. Passive defense guarantees failure at this stage; the defender must commit to an active defensive action the moment the drive initiates.
 
 **Opponent's Starting Position**: [[Positions/Quarter Guard]] (Top)
+
+**Other side**: [[Transitions/Knee Through from Quarter/Attacker|Knee Through from Quarter as the attacker]] · **Both sides**: [[Transitions/Knee Through from Quarter|Knee Through from Quarter]]
 
 </section>
 

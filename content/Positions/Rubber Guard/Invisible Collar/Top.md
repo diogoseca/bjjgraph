@@ -146,7 +146,8 @@ description: "Invisible Collar top perspective: The free leg moving behind your 
       "thumbnailUrl": "https://i.ytimg.com/vi/KCyIwacRKu8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KCyIwacRKu8",
       "url": "https://www.youtube.com/watch?v=KCyIwacRKu8",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2018-03-05T11:30:01-08:00"
     },
     {
       "@type": "VideoObject",
@@ -156,7 +157,8 @@ description: "Invisible Collar top perspective: The free leg moving behind your 
       "thumbnailUrl": "https://i.ytimg.com/vi/CHT81JnfD2Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CHT81JnfD2Q",
       "url": "https://www.youtube.com/watch?v=CHT81JnfD2Q",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2017-06-29T14:36:35-07:00"
     },
     {
       "@type": "VideoObject",
@@ -166,7 +168,8 @@ description: "Invisible Collar top perspective: The free leg moving behind your 
       "thumbnailUrl": "https://i.ytimg.com/vi/km9506KvIJg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/km9506KvIJg",
       "url": "https://www.youtube.com/watch?v=km9506KvIJg",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2023-10-28T14:48:42-07:00"
     }
   ]
 }
@@ -187,6 +190,8 @@ Create space at the hip and thigh before trying to raise the head or extract the
 The collar is a leg-based posture-control configuration; it does not require a jacket collar or place the attacker behind the opponent. Neck-cleared arm isolation distinguishes the basic path from a high guard that still contains both arms. Avoid sustained neck compression, forced stacking, and foot pulling against a fixed knee. Agree on verbal taps and open both the hand and leg controls immediately on a stop signal.
 
 The high leg-and-arm enclosure can create vascular choke pressure when it closes around the sides of the neck. Misplaced pressure against the windpipe or a sideways pull that becomes a neck crank is a reason to open the enclosure, not squeeze harder. Do not mistake the absence of a jacket grip for the absence of a choke: tap before neck compression develops, and wait for both legs and the controlling arm to release before lifting posture.
+
+**Other side**: [[Positions/Rubber Guard/Invisible Collar/Bottom|Invisible Collar from the bottom]] · **Both sides**: [[Positions/Rubber Guard/Invisible Collar|Invisible Collar]]
 
 </section>
 

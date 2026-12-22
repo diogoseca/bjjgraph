@@ -143,7 +143,8 @@ description: "Recognize Omoplata from Crackhead Control and interrupt its requir
       "thumbnailUrl": "https://i.ytimg.com/vi/Sv1KP-8IQvI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Sv1KP-8IQvI",
       "url": "https://www.youtube.com/watch?v=Sv1KP-8IQvI",
-      "duration": "PT157S"
+      "duration": "PT157S",
+      "uploadDate": "2020-07-22T19:31:36-07:00"
     },
     {
       "@type": "VideoObject",
@@ -153,7 +154,8 @@ description: "Recognize Omoplata from Crackhead Control and interrupt its requir
       "thumbnailUrl": "https://i.ytimg.com/vi/ocIHY3jBYIQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ocIHY3jBYIQ",
       "url": "https://www.youtube.com/watch?v=ocIHY3jBYIQ",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-05-26T17:17:44-07:00"
     }
   ]
 }
@@ -171,6 +173,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Crackhead Control]] (Bottom)
 
+
+**Other side**: [[Submissions/Omoplata/from Crackhead Control/Attacker|Omoplata from Crackhead Control as the attacker]] · **Both sides**: [[Submissions/Omoplata/from Crackhead Control|Omoplata from Crackhead Control]]
 
 </section>
 

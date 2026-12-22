@@ -157,7 +157,8 @@ description: "Counter the hip scoot escape from back control. Learn to maintain 
       "thumbnailUrl": "https://i.ytimg.com/vi/abIQHEI0k0w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/abIQHEI0k0w",
       "url": "https://www.youtube.com/watch?v=abIQHEI0k0w",
-      "duration": "PT330S"
+      "duration": "PT330S",
+      "uploadDate": "2017-07-09T01:29:00-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Counter the hip scoot escape from back control. Learn to maintain 
 As the back controller, your opponent's hip scoot escape represents one of the most common threats to your dominant position. Recognizing the early signs of this escape and responding with immediate hook adjustment, hip following, and submission pressure is essential for maintaining back control. The hip scoot becomes dangerous when you allow incremental hip movement without matching it, creating cumulative distance that eventually drops their hips below your hooks. Your primary defense involves maintaining tight chest-to-back connection while actively following any downward hip movement with your own hip adjustment, preventing the gap between your hooks and their hips from ever widening beyond recoverable distance.
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Bottom)
+
+**Other side**: [[Transitions/Scoot Hips to Guard from Back/Attacker|Scoot Hips to Guard from Back as the attacker]] · **Both sides**: [[Transitions/Scoot Hips to Guard from Back|Scoot Hips to Guard from Back]]
 
 </section>
 

@@ -157,7 +157,8 @@ description: "Essential defense guide against the Bow and Arrow Choke from Harne
       "thumbnailUrl": "https://i.ytimg.com/vi/Iz0aesx6cKk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Iz0aesx6cKk",
       "url": "https://www.youtube.com/watch?v=Iz0aesx6cKk",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2015-05-29T08:07:59-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Essential defense guide against the Bow and Arrow Choke from Harne
       "thumbnailUrl": "https://i.ytimg.com/vi/fEWUEDI_ng4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fEWUEDI_ng4",
       "url": "https://www.youtube.com/watch?v=fEWUEDI_ng4",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2021-03-21T11:48:14-07:00"
     }
   ]
 }
@@ -183,6 +185,8 @@ Defending the Bow and Arrow Choke from Harness requires early recognition and im
 
 **Opponent's Starting Position**: [[Positions/Harness]] (Top)
 
+
+**Other side**: [[Submissions/Bow and Arrow Choke/from Harness/Attacker|Bow and Arrow Choke from Harness as the attacker]] · **Both sides**: [[Submissions/Bow and Arrow Choke/from Harness|Bow and Arrow Choke from Harness]]
 
 </section>
 

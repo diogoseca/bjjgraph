@@ -165,7 +165,8 @@ description: "How to defend against Kimura from Mount in BJJ. Recognition, escap
       "thumbnailUrl": "https://i.ytimg.com/vi/HbYLa6ZmCxg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HbYLa6ZmCxg?start=23",
       "url": "https://www.youtube.com/watch?v=HbYLa6ZmCxg",
-      "duration": "PT559S"
+      "duration": "PT559S",
+      "uploadDate": "2013-03-11T16:56:35-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Kimura from Mount in BJJ. Recognition, escap
       "thumbnailUrl": "https://i.ytimg.com/vi/qQZI-_SRLM4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qQZI-_SRLM4",
       "url": "https://www.youtube.com/watch?v=qQZI-_SRLM4",
-      "duration": "PT219S"
+      "duration": "PT219S",
+      "uploadDate": "2022-01-18T05:48:14-08:00"
     }
   ]
 }
@@ -195,6 +197,8 @@ From a positional standpoint, the defender must balance the urgency of Kimura de
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
 
+
+**Other side**: [[Submissions/Kimura/from Mount/Attacker|Kimura from Mount as the attacker]] · **Both sides**: [[Submissions/Kimura/from Mount|Kimura from Mount]]
 
 </section>
 

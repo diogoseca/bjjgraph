@@ -171,7 +171,8 @@ description: "Master K-Guard Top in BJJ. Navigate inverted hook systems while ma
       "thumbnailUrl": "https://i.ytimg.com/vi/91eO9lV-sVE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/91eO9lV-sVE",
       "url": "https://www.youtube.com/watch?v=91eO9lV-sVE",
-      "duration": "PT281S"
+      "duration": "PT281S",
+      "uploadDate": "2020-10-21T22:54:21-07:00"
     }
   ]
 }
@@ -191,6 +192,8 @@ K-Guard Top is the top position in the K-Guard system, where the passer faces a 
 The K-Guard Top position is characterized by facing a dynamic retention system that combines elements of deep half guard and butterfly guard mechanics. Unlike traditional half guard top positions where the bottom player's legs are more static, K-Guard presents constantly shifting angles and tension vectors that must be neutralized through weight distribution and strategic pressure points. The top player must balance maintaining upper body control while dealing with the bottom player's inverted hook pulling their trapped leg across centerline and the butterfly hook threatening elevation.
 
 Strategically, K-Guard Top represents a transitional position where the top player is working to consolidate passing pressure while the bottom player attempts to create offensive opportunities or recover full guard. Success from this position requires understanding how to redirect the bottom player's hook tension, flatten their defensive structure through shoulder pressure and hip positioning, and time passing sequences to coincide with moments when the bottom player's frames are compromised. The position demands patience and systematic pressure to overcome the bottom player's dynamic retention mechanics and advance to more dominant positions like side control or mount.
+
+**Other side**: [[Positions/K-Guard/Bottom|K-Guard from the bottom]] · **Both sides**: [[Positions/K-Guard|K-Guard]]
 
 </section>
 
@@ -284,7 +287,7 @@ Strategically, K-Guard Top represents a transitional position where the top play
 
 **If bottom player turns away or attempts to recover guard:**
 - Execute **[[Transitions/Leg Drag Pass/Attacker|Leg Drag Pass]]** → [[Positions/Side Control]] (Probability: 65%)
-- Execute **[[Back Take Generic/Attacker|Back Take Generic]]** → [[Positions/Back Control]] (Probability: 40%)
+- Execute **Back Take Generic** → [[Positions/Back Control]] (Probability: 40%)
 
 
 

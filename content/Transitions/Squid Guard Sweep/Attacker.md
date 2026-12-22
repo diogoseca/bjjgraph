@@ -197,7 +197,8 @@ description: "Execute the Squid Guard Sweep with precision. Step-by-step guide c
       "thumbnailUrl": "https://i.ytimg.com/vi/mIUc5788gsw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mIUc5788gsw",
       "url": "https://www.youtube.com/watch?v=mIUc5788gsw",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2022-01-02T17:54:23-08:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Execute the Squid Guard Sweep with precision. Step-by-step guide c
       "thumbnailUrl": "https://i.ytimg.com/vi/A_W-xOWwNaM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/A_W-xOWwNaM",
       "url": "https://www.youtube.com/watch?v=A_W-xOWwNaM",
-      "duration": "PT149S"
+      "duration": "PT149S",
+      "uploadDate": "2022-08-31T10:13:36-07:00"
     }
   ]
 }
@@ -222,6 +224,8 @@ description: "Execute the Squid Guard Sweep with precision. Step-by-step guide c
 The Squid Guard Sweep attacker operates from bottom position with established lapel control and a threading leg hook, using these two primary control points to generate a compound off-balancing force that collapses the top player's base. The attacker's strategy revolves around creating tension between the lapel pull and hook extension to load the opponent's weight into a direction where they cannot post or recover. Success requires reading the opponent's weight distribution, selecting the appropriate sweep timing, and committing fully to the rotation once the window opens. The attacker must also maintain awareness of chain attack options — when the sweep is defended, the same grip configuration opens pathways to back takes, inversions, and alternative sweep angles that keep the opponent constantly defending.
 
 **From Position**: [[Positions/Squid Guard]] (Bottom)
+
+**Other side**: [[Transitions/Squid Guard Sweep/Defender|Squid Guard Sweep as the defender]] · **Both sides**: [[Transitions/Squid Guard Sweep|Squid Guard Sweep]]
 
 </section>
 

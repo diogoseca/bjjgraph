@@ -185,7 +185,8 @@ description: "Posture Recovery to Closed Guard (attacker): Avoid extending an ar
       "thumbnailUrl": "https://i.ytimg.com/vi/8i0nvpE4aAI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8i0nvpE4aAI",
       "url": "https://www.youtube.com/watch?v=8i0nvpE4aAI",
-      "duration": "PT50S"
+      "duration": "PT50S",
+      "uploadDate": "2019-01-12T17:37:02-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Posture Recovery to Closed Guard (attacker): Avoid extending an ar
       "thumbnailUrl": "https://i.ytimg.com/vi/PYk5Ei2IZBk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PYk5Ei2IZBk",
       "url": "https://www.youtube.com/watch?v=PYk5Ei2IZBk",
-      "duration": "PT53S"
+      "duration": "PT53S",
+      "uploadDate": "2020-08-17T11:31:47-07:00"
     }
   ]
 }
@@ -218,6 +220,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 Free the shoulder and any overhook around the upper arm before attempting to straighten inside the guard. The escape from the high two-leg clinch is complete only when the upper connection opens; beginning a pass still requires a separate response to the lower ankles.
 
 **From Position**: [[Positions/Rubber Guard/Crackhead Control]] (Top)
+
+**Other side**: [[Transitions/Posture Recovery to Closed Guard/Defender|Posture Recovery to Closed Guard as the defender]] · **Both sides**: [[Transitions/Posture Recovery to Closed Guard|Posture Recovery to Closed Guard]]
 
 </section>
 

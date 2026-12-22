@@ -186,7 +186,8 @@ description: "How to invert from De La Riva Guard in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/BG3c7JlQbow/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BG3c7JlQbow",
       "url": "https://www.youtube.com/watch?v=BG3c7JlQbow",
-      "duration": "PT27S"
+      "duration": "PT27S",
+      "uploadDate": "2016-09-03T10:11:51-07:00"
     },
     {
       "@type": "VideoObject",
@@ -196,7 +197,8 @@ description: "How to invert from De La Riva Guard in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/2BHshl7AeGU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2BHshl7AeGU",
       "url": "https://www.youtube.com/watch?v=2BHshl7AeGU",
-      "duration": "PT34S"
+      "duration": "PT34S",
+      "uploadDate": "2021-11-12T18:06:29-08:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ Inverting from De La Riva is the attacker's gateway into the berimbolo and back-
 This is a flexibility- and timing-dependent transition. The attacker must load weight onto the shoulder blades and upper back, head tucked, never the neck, and must initiate the inversion as the opponent shifts weight forward or attempts to circle around the hook. Done early, the inversion is smooth and the opponent's own forward momentum assists the spin. Done late, the opponent can step the leg free or stack the attacker before the rotation completes. Once inverted, the attacker should immediately flow into the berimbolo, rolling back take, or a single-leg-X exit rather than holding the inverted position statically, since static inversion is the easiest version to stack and pass.
 
 **From Position**: [[Positions/De La Riva Guard]] (Bottom)
+
+**Other side**: [[Transitions/De La Riva to Inverted Guard/Defender|De La Riva to Inverted Guard as the defender]] · **Both sides**: [[Transitions/De La Riva to Inverted Guard|De La Riva to Inverted Guard]]
 
 </section>
 

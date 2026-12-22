@@ -165,7 +165,8 @@ description: "How to prevent and counter the Elbow Escape to Guard in BJJ. Recog
       "thumbnailUrl": "https://i.ytimg.com/vi/N4MK2oNSJCs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/N4MK2oNSJCs",
       "url": "https://www.youtube.com/watch?v=N4MK2oNSJCs",
-      "duration": "PT68S"
+      "duration": "PT68S",
+      "uploadDate": "2023-03-23T03:41:17-07:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ As the buggy choke top player, defending against the Elbow Escape to Guard means
 The escape relies on a specific sequence—chin tuck, elbow wedge insertion, hip escape, knee insertion—and each phase offers a distinct window for you to counter. Early recognition allows you to tighten grips and increase pressure before the wedge establishes. If the wedge does get in, you can strip it by driving your forearm deeper or follow the hip escape to take the back. The key defensive principle is that you should never allow the bottom player to complete two consecutive phases of the escape without applying a counter. Passive maintenance of the buggy choke position invites escape; active pressure management and transition readiness keep you in control.
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Bottom)
+
+**Other side**: [[Transitions/Elbow Escape to Guard/Attacker|Elbow Escape to Guard as the attacker]] · **Both sides**: [[Transitions/Elbow Escape to Guard|Elbow Escape to Guard]]
 
 </section>
 

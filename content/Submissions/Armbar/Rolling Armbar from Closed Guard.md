@@ -51,7 +51,8 @@ description: "Master the Rolling Armbar in BJJ. Dynamic submission from guard an
       "thumbnailUrl": "https://i.ytimg.com/vi/XVxTzuJ1F60/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XVxTzuJ1F60",
       "url": "https://www.youtube.com/watch?v=XVxTzuJ1F60",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2021-01-21T11:45:28-08:00"
     }
   ]
 }

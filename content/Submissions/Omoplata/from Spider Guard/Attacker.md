@@ -191,7 +191,8 @@ description: "Master attacking the Omoplata from Spider Guard. Step-by-step entr
       "thumbnailUrl": "https://i.ytimg.com/vi/wl48JJRddV8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wl48JJRddV8?start=25",
       "url": "https://www.youtube.com/watch?v=wl48JJRddV8",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2020-06-14T23:12:27-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Attacking the Omoplata from Spider Guard requires converting your bilateral slee
 
 **From Position**: [[Positions/Spider Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Omoplata/from Spider Guard/Defender|Omoplata from Spider Guard as the defender]] · **Both sides**: [[Submissions/Omoplata/from Spider Guard|Omoplata from Spider Guard]]
 
 </section>
 

@@ -158,7 +158,8 @@ description: "How to defend against Hip Bump Sweep in BJJ. Recognition cues, def
       "thumbnailUrl": "https://i.ytimg.com/vi/Bqy30Ua9dkQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Bqy30Ua9dkQ?start=60",
       "url": "https://www.youtube.com/watch?v=Bqy30Ua9dkQ",
-      "duration": "PT109S"
+      "duration": "PT109S",
+      "uploadDate": "2021-03-08T15:18:30-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ The critical defensive window occurs between the moment the bottom player opens 
 Advanced defense against the Hip Bump requires understanding the entire attack triangle rather than just the sweep itself. Posting your hand stops the sweep but opens the Kimura. Pulling your arm back avoids the Kimura but feeds the Guillotine. The highest-percentage defense avoids entering this triangle entirely by maintaining posture so strong that the bottom player cannot generate sufficient angle or momentum for the initial bump. When posture is compromised and the sweep is initiated, the defender must choose their counter carefully, understanding which chain attack each defensive response invites and preparing accordingly.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Hip Bump Sweep/Attacker|Hip Bump Sweep as the attacker]] · **Both sides**: [[Transitions/Hip Bump Sweep|Hip Bump Sweep]]
 
 </section>
 

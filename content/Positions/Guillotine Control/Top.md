@@ -170,7 +170,8 @@ description: "Master Guillotine Control Top position in BJJ. Dominant control wi
       "thumbnailUrl": "https://i.ytimg.com/vi/VvkYx4zEWNo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VvkYx4zEWNo",
       "url": "https://www.youtube.com/watch?v=VvkYx4zEWNo",
-      "duration": "PT956S"
+      "duration": "PT956S",
+      "uploadDate": "2020-09-16T10:08:41-07:00"
     }
   ]
 }
@@ -185,6 +186,8 @@ description: "Master Guillotine Control Top position in BJJ. Dominant control wi
 Guillotine Control Top is a dominant submission-control position where the top practitioner has secured a guillotine choke grip while maintaining superior positioning. This position represents a critical junction between positional control and submission finishing, offering the top player multiple high-percentage pathways to victory. The position is characterized by the choking arm wrapped around the opponent's neck with hands clasped together, while the top player uses their body weight and positioning to prevent escape and tighten the submission. Unlike the guillotine from guard (where the bottom player attempts the choke), this top variation provides superior leverage and control, making it one of the highest-percentage submissions in modern BJJ.
 
 The strategic value of Guillotine Control Top lies in its versatility—the top player can finish the submission from multiple positions (standing, closed guard top, half guard top, or even while passing), adjust grip configurations for different finishing mechanics, or use the threat of the choke to advance position. The position creates a powerful dilemma for the opponent: defending the choke often opens pathways to mount, back control, or other dominant positions, while ignoring positional defense to focus solely on hand fighting leaves them vulnerable to the finish. This makes Guillotine Control Top not just a submission position, but a complete control system that forces opponents into progressively worse situations regardless of their defensive choices.
+
+**Other side**: [[Positions/Guillotine Control/Bottom|Guillotine Control from the bottom]] · **Both sides**: [[Positions/Guillotine Control|Guillotine Control]]
 
 </section>
 
@@ -262,7 +265,7 @@ The strategic value of Guillotine Control Top lies in its versatility—the top 
 <p class="section-subtitle">What should you do from Guillotine Control (Top)?</p>
 
 **If opponent's posture is broken forward and chin is exposed:**
-- Execute **[[Submissions/Guillotine Choke/Attacker|Guillotine Choke]]** → [[game-over]] (Probability: 75%)
+- Execute **[[Submissions/Guillotine Choke|Guillotine Choke]]** → [[game-over]] (Probability: 75%)
 - Execute **[[Submissions/High Elbow Guillotine/from Guillotine Control/Attacker|High Elbow Guillotine from Guillotine Control]]** → [[game-over]] (Probability: 70%)
 
 
@@ -277,7 +280,7 @@ The strategic value of Guillotine Control Top lies in its versatility—the top 
 
 
 **If opponent has arm trapped inside the guillotine:**
-- Execute **[[Submissions/Guillotine Choke/Attacker|Guillotine Choke]]** → [[game-over]] (Probability: 72%)
+- Execute **[[Submissions/Guillotine Choke|Guillotine Choke]]** → [[game-over]] (Probability: 72%)
 - Execute **[[Transitions/Side Control to Mount/Attacker|Side Control to Mount]]** → [[Positions/Mount]] (Probability: 68%)
 
 

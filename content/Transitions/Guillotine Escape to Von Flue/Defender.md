@@ -173,7 +173,8 @@ description: "Defend against the Von Flue choke counter to your guillotine. Reco
       "thumbnailUrl": "https://i.ytimg.com/vi/sVTvrJqnXww/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sVTvrJqnXww",
       "url": "https://www.youtube.com/watch?v=sVTvrJqnXww",
-      "duration": "PT158S"
+      "duration": "PT158S",
+      "uploadDate": "2022-05-29T04:30:09-07:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "Defend against the Von Flue choke counter to your guillotine. Reco
       "thumbnailUrl": "https://i.ytimg.com/vi/xYDGYbZXvw0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xYDGYbZXvw0?start=42",
       "url": "https://www.youtube.com/watch?v=xYDGYbZXvw0",
-      "duration": "PT175S"
+      "duration": "PT175S",
+      "uploadDate": "2020-11-11T08:17:17-08:00"
     }
   ]
 }
@@ -198,6 +200,8 @@ description: "Defend against the Von Flue choke counter to your guillotine. Reco
 As the defender in the Guillotine Escape to Von Flue scenario, you are the practitioner who initiated the guillotine attack from bottom guard and must now prevent your own grip from being weaponized against you. The critical defensive challenge is recognizing when your opponent begins passing toward your choking arm side—this is the moment your guillotine transitions from offensive weapon to defensive liability. Your primary defensive tools are guard retention to prevent the pass entirely, early grip release to abandon the guillotine before the Von Flue becomes possible, and grip adjustment to switch to higher-percentage guillotine variations that maintain the submission threat even during partial guard passing. Understanding the Von Flue counter fundamentally changes how you should approach guillotine attacks from bottom position—the guillotine is only safe while your guard integrity prevents the pass.
 
 **Opponent's Starting Position**: [[Positions/Guillotine Control]] (Bottom)
+
+**Other side**: [[Transitions/Guillotine Escape to Von Flue/Attacker|Guillotine Escape to Von Flue as the attacker]] · **Both sides**: [[Transitions/Guillotine Escape to Von Flue|Guillotine Escape to Von Flue]]
 
 </section>
 

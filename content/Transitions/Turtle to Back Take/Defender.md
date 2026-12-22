@@ -165,7 +165,8 @@ description: "How to defend against Turtle to Back Take in BJJ. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/4XBkuhgMhUI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4XBkuhgMhUI",
       "url": "https://www.youtube.com/watch?v=4XBkuhgMhUI",
-      "duration": "PT154S"
+      "duration": "PT154S",
+      "uploadDate": "2022-06-06T23:49:28-07:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ Defending the back take from turtle bottom is one of the most critical defensive
 The defender's priority hierarchy is clear: first prevent seatbelt grip establishment, then deny hook insertion through tight elbows and hip positioning, and finally execute an escape to guard recovery or standing position. Every second spent in passive turtle while the opponent builds control layers reduces your escape probability significantly. The most successful turtle defenders treat the position as a momentary transition point, spending minimal time there before exploding into a recovery sequence. Understanding the attacker's progression from chest pressure to seatbelt to hooks allows you to identify the optimal moment to launch each defensive action.
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
+
+**Other side**: [[Transitions/Turtle to Back Take/Attacker|Turtle to Back Take as the attacker]] · **Both sides**: [[Transitions/Turtle to Back Take|Turtle to Back Take]]
 
 </section>
 

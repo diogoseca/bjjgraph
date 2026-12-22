@@ -51,7 +51,8 @@ description: "Master the heel hook from Cross Ashi-Garami with expert finishing 
       "thumbnailUrl": "https://i.ytimg.com/vi/h_SRARh0B6U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/h_SRARh0B6U",
       "url": "https://www.youtube.com/watch?v=h_SRARh0B6U",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2021-01-14T21:07:07-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the heel hook from Cross Ashi-Garami with expert finishing 
       "thumbnailUrl": "https://i.ytimg.com/vi/GqE4UobpkMs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GqE4UobpkMs",
       "url": "https://www.youtube.com/watch?v=GqE4UobpkMs",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2021-01-14T21:05:14-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the heel hook from Cross Ashi-Garami with expert finishing 
       "thumbnailUrl": "https://i.ytimg.com/vi/lr7rlj7WV-E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lr7rlj7WV-E",
       "url": "https://www.youtube.com/watch?v=lr7rlj7WV-E",
-      "duration": "PT94S"
+      "duration": "PT94S",
+      "uploadDate": "2020-11-07T08:13:30-08:00"
     }
   ]
 }

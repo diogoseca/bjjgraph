@@ -191,7 +191,8 @@ description: "How to execute Tai Otoshi in BJJ. Attacking perspective with setup
       "thumbnailUrl": "https://i.ytimg.com/vi/DUiZ8JZkGx8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DUiZ8JZkGx8",
       "url": "https://www.youtube.com/watch?v=DUiZ8JZkGx8",
-      "duration": "PT39S"
+      "duration": "PT39S",
+      "uploadDate": "2017-12-08T13:16:12-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Tai Otoshi in BJJ. Attacking perspective with setup
       "thumbnailUrl": "https://i.ytimg.com/vi/bPPigY8SxRc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bPPigY8SxRc?start=29",
       "url": "https://www.youtube.com/watch?v=bPPigY8SxRc",
-      "duration": "PT173S"
+      "duration": "PT173S",
+      "uploadDate": "2011-04-06T11:01:49-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "How to execute Tai Otoshi in BJJ. Attacking perspective with setup
 Tai Otoshi, meaning 'body drop' in Japanese, is a fundamental judo throw that has been seamlessly integrated into modern Brazilian Jiu-Jitsu as a high-percentage standing technique. This throw exemplifies the principle of maximum efficiency with minimum effort, using timing, off-balancing, and mechanical advantage to project an opponent to the mat. Unlike many judo throws that rely heavily on hip positioning, Tai Otoshi uses the practitioner's leg as a blocking point while pulling the opponent forward and downward in a circular motion. The technique is particularly effective in no-gi grappling due to its reliance on body mechanics rather than gi grips, though traditional sleeve and lapel controls make it even more powerful in the gi. When executed correctly, Tai Otoshi allows a smaller practitioner to throw a significantly larger opponent by exploiting their forward momentum and breaking their base at precisely the right moment. The throw creates immediate scoring opportunities in competition and transitions naturally into dominant positions such as side control, knee on belly, or back control, making it a complete technique that bridges the standing and ground phases of combat.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Tai Otoshi/Defender|Tai Otoshi as the defender]] · **Both sides**: [[Transitions/Tai Otoshi|Tai Otoshi]]
 
 </section>
 

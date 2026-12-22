@@ -165,7 +165,8 @@ description: "Defend the triangle setup from Diamond Guard. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/Pl-Rpmi1PKY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Pl-Rpmi1PKY?start=2",
       "url": "https://www.youtube.com/watch?v=Pl-Rpmi1PKY",
-      "duration": "PT106S"
+      "duration": "PT106S",
+      "uploadDate": "2013-03-12T13:53:36-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend the triangle setup from Diamond Guard. Recognition cues, de
 Defending the triangle from Diamond Guard requires understanding that your defensive window is narrow and occurs primarily during the attacker's grip switch from head control to wrist control. This is the moment when one of the two diamond control points is temporarily released, creating a brief opportunity to recover posture, extract the trapped arm, or break the guard. Once the attacker successfully switches to wrist control and shoots the choking leg over your neck, defensive options diminish rapidly. Effective defense begins with recognizing the attack initiation — specifically the release of head control and the accompanying hip angle creation — and responding with immediate posture recovery or arm extraction before the transition window closes.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard/Diamond Guard]] (Bottom)
+
+**Other side**: [[Transitions/Triangle from Diamond Guard/Attacker|Triangle from Diamond Guard as the attacker]] · **Both sides**: [[Transitions/Triangle from Diamond Guard|Triangle from Diamond Guard]]
 
 </section>
 

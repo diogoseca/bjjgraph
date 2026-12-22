@@ -185,7 +185,8 @@ description: "How to execute Technical Stand-up in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/mr9HJep7zA0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mr9HJep7zA0",
       "url": "https://www.youtube.com/watch?v=mr9HJep7zA0",
-      "duration": "PT145S"
+      "duration": "PT145S",
+      "uploadDate": "2018-06-01T19:05:53-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ Mastery of the technical stand-up provides a reliable escape option from comprom
 Release the inverted hooks, uncurl through the hips into a seated base, and post a hand and the opposite foot. Lift the hips, withdraw the free leg, and stand while maintaining distance. The completed finish is Standing Position/Top; a failed uncurling stays in Inverted Guard/Bottom.
 
 **From Position**: [[Positions/Seated Guard]] (Bottom)
+
+**Other side**: [[Transitions/Technical Stand-up/Defender|Technical Stand-up as the defender]] · **Both sides**: [[Transitions/Technical Stand-up|Technical Stand-up]]
 
 </section>
 

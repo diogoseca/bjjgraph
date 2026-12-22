@@ -144,7 +144,8 @@ description: "How to defend the Buggy Choke from top side control. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/q61vmur0g1E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/q61vmur0g1E",
       "url": "https://www.youtube.com/watch?v=q61vmur0g1E",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2021-07-08T08:31:39-07:00"
     },
     {
       "@type": "VideoObject",
@@ -154,7 +155,8 @@ description: "How to defend the Buggy Choke from top side control. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/U_gLL4x7pLU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/U_gLL4x7pLU",
       "url": "https://www.youtube.com/watch?v=U_gLL4x7pLU",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2022-04-30T19:20:33-07:00"
     }
   ]
 }
@@ -176,6 +178,8 @@ The critical defensive window exists before the bottom player connects their leg
 Advanced defense treats the buggy as a reason to pass with discipline rather than to crush forward recklessly. Heavy, head-down pressure that feels dominant is precisely what feeds the choke. The top player must learn to keep the head high, control the bottom player's near arm, and recognize the instant a leg starts traveling toward the shoulder so they can posture up and clear before the strangle is sealed. Understanding this attack makes the top player a safer, more methodical passer.
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Bottom)
+
+**Other side**: [[Transitions/Buggy Choke from Bottom Side Control/Attacker|Buggy Choke from Bottom Side Control as the attacker]] · **Both sides**: [[Transitions/Buggy Choke from Bottom Side Control|Buggy Choke from Bottom Side Control]]
 
 </section>
 

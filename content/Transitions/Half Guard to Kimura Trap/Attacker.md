@@ -185,7 +185,8 @@ description: "The bottom half guard player threading the inside arm to close a f
       "thumbnailUrl": "https://i.ytimg.com/vi/_sOOFebck4s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_sOOFebck4s",
       "url": "https://www.youtube.com/watch?v=_sOOFebck4s",
-      "duration": "PT231S"
+      "duration": "PT231S",
+      "uploadDate": "2026-03-01T09:00:51-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "The bottom half guard player threading the inside arm to close a f
       "thumbnailUrl": "https://i.ytimg.com/vi/5F3ZM01oPVo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5F3ZM01oPVo",
       "url": "https://www.youtube.com/watch?v=5F3ZM01oPVo",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2022-01-12T04:56:02-08:00"
     }
   ]
 }
@@ -210,6 +212,8 @@ description: "The bottom half guard player threading the inside arm to close a f
 As the attacker you are on the bottom of half guard, and your job is to trade a moment of arm commitment for a grip that outlasts the position. Stay on your side with the inside hip off the mat: flat on your back the thread has no room and your shoulder has no leverage. Wait for the arm — do not chase it. The top player will post to base, reach for the crossface, or extend during a pass, and any of the three exposes the tricep. Thread, grip your own wrist, and close the figure four before you think about where you are going with it. The grip is the position; everything after is a choice.
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Half Guard to Kimura Trap/Defender|Half Guard to Kimura Trap as the defender]] · **Both sides**: [[Transitions/Half Guard to Kimura Trap|Half Guard to Kimura Trap]]
 
 </section>
 

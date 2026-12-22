@@ -191,7 +191,8 @@ description: "Execute the Homer Simpson Sweep from deep half guard. Step-by-step
       "thumbnailUrl": "https://i.ytimg.com/vi/eIbwE6fV0no/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eIbwE6fV0no",
       "url": "https://www.youtube.com/watch?v=eIbwE6fV0no",
-      "duration": "PT39S"
+      "duration": "PT39S",
+      "uploadDate": "2016-06-09T19:40:54-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Execute the Homer Simpson Sweep from deep half guard. Step-by-step
       "thumbnailUrl": "https://i.ytimg.com/vi/AcLqJoBDBk8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AcLqJoBDBk8",
       "url": "https://www.youtube.com/watch?v=AcLqJoBDBk8",
-      "duration": "PT39S"
+      "duration": "PT39S",
+      "uploadDate": "2023-02-20T00:16:07-08:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Execute the Homer Simpson Sweep from deep half guard. Step-by-step
       "thumbnailUrl": "https://i.ytimg.com/vi/hZfvtPFNzaQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hZfvtPFNzaQ",
       "url": "https://www.youtube.com/watch?v=hZfvtPFNzaQ",
-      "duration": "PT123S"
+      "duration": "PT123S",
+      "uploadDate": "2025-02-04T21:00:38-08:00"
     }
   ]
 }
@@ -226,6 +229,8 @@ description: "Execute the Homer Simpson Sweep from deep half guard. Step-by-step
 The Homer Simpson Sweep attacker operates from deep half guard bottom, using their positioning underneath the opponent's center of gravity to generate a powerful forward-driving sweep. The attacker's primary advantage is the mechanical leverage created by the deep underhook combined with the over-the-back grip, which forms a closed kinetic chain around the opponent's body. Success depends on timing the come-up motion to coincide with forward weight commitment from the top player, maintaining the underhook throughout the rising phase, and driving through to mount with sustained forward pressure rather than stopping at the midpoint.
 
 **From Position**: [[Positions/Half Guard/Deep Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Homer Simpson Sweep/Defender|Homer Simpson Sweep as the defender]] · **Both sides**: [[Transitions/Homer Simpson Sweep|Homer Simpson Sweep]]
 
 </section>
 

@@ -185,7 +185,8 @@ description: "How to execute Jailbreak to Back Take in BJJ. Attacking perspectiv
       "thumbnailUrl": "https://i.ytimg.com/vi/WPSKz2fTCg4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WPSKz2fTCg4?start=75",
       "url": "https://www.youtube.com/watch?v=WPSKz2fTCg4",
-      "duration": "PT250S"
+      "duration": "PT250S",
+      "uploadDate": "2021-09-01T18:53:15-07:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ The mechanics rely on maintaining your underhook throughout the entire rolling s
 This transition exemplifies the principle of using opponent reactions to your advantage. The standard jailbreak already threatens turtle escape. When opponents learn to follow the roll to prevent this, they expose themselves to the back take. Training both options creates a true dilemma for the top player: disengage and allow the turtle escape, or follow and risk giving up their back.
 
 **From Position**: [[Positions/Jailbreak]] (Bottom)
+
+**Other side**: [[Transitions/Jailbreak to Back Take/Defender|Jailbreak to Back Take as the defender]] · **Both sides**: [[Transitions/Jailbreak to Back Take|Jailbreak to Back Take]]
 
 </section>
 

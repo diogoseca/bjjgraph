@@ -165,7 +165,8 @@ description: "Complete guide to defending against butterfly hook control passes 
       "thumbnailUrl": "https://i.ytimg.com/vi/VZV0Qh5oYNE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VZV0Qh5oYNE",
       "url": "https://www.youtube.com/watch?v=VZV0Qh5oYNE",
-      "duration": "PT115S"
+      "duration": "PT115S",
+      "uploadDate": "2015-05-19T12:11:47-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Complete guide to defending against butterfly hook control passes 
       "thumbnailUrl": "https://i.ytimg.com/vi/gHhxIZk1bf8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gHhxIZk1bf8",
       "url": "https://www.youtube.com/watch?v=gHhxIZk1bf8",
-      "duration": "PT115S"
+      "duration": "PT115S",
+      "uploadDate": "2014-09-02T04:00:01-07:00"
     }
   ]
 }
@@ -190,6 +192,8 @@ description: "Complete guide to defending against butterfly hook control passes 
 As the butterfly guard player, defending against passes requires proactive hook management, posture maintenance, and timing awareness. Your primary defensive strategy is maintaining the structural integrity of your guard—upright posture, active hooks, and strong upper body grips—because the pass succeeds when any of these elements are compromised. When the passer begins to neutralize your hooks, you must decide between re-establishing your guard, committing to a sweep, or transitioning to an alternative guard position. The earlier you recognize the passing attempt, the more options you retain. Late recognition forces increasingly desperate defensive measures with lower success rates.
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard/Butterfly Hook Control]] (Top)
+
+**Other side**: [[Transitions/Pass Butterfly Hook Control/Attacker|Pass Butterfly Hook Control as the attacker]] · **Both sides**: [[Transitions/Pass Butterfly Hook Control|Pass Butterfly Hook Control]]
 
 </section>
 

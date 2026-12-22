@@ -191,7 +191,8 @@ description: "Learn to execute the SLX to X-Guard transition. Step-by-step leg t
       "thumbnailUrl": "https://i.ytimg.com/vi/XELDoBTfGpM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XELDoBTfGpM?start=62",
       "url": "https://www.youtube.com/watch?v=XELDoBTfGpM",
-      "duration": "PT176S"
+      "duration": "PT176S",
+      "uploadDate": "2023-05-30T13:36:59-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the SLX to X-Guard transition. Step-by-step leg t
       "thumbnailUrl": "https://i.ytimg.com/vi/EcxCadpBePk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EcxCadpBePk",
       "url": "https://www.youtube.com/watch?v=EcxCadpBePk",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2023-08-30T08:43:27-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Learn to execute the SLX to X-Guard transition. Step-by-step leg t
 The SLX to X-Guard transition is executed by the bottom player who already has Single Leg X-Guard established and seeks to capture the opponent's free leg to create the more powerful X-Guard configuration. The attacker's primary objective is threading their outside foot behind the opponent's free knee while maintaining existing SLX control on the trapped leg. This requires coordinating hip elevation, perpendicular angle creation, and grip management to open the window needed for the leg thread. The transition capitalizes on the opponent's need to base with their free leg, using their defensive weight distribution against them to establish bilateral control. Success depends on reading the opponent's balance and timing the thread to coincide with moments when the free leg is stationary and loaded.
 
 **From Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Bottom)
+
+**Other side**: [[Transitions/SLX to X-Guard/Defender|SLX to X-Guard as the defender]] · **Both sides**: [[Transitions/SLX to X-Guard|SLX to X-Guard]]
 
 </section>
 

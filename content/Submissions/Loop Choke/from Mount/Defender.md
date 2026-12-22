@@ -165,7 +165,8 @@ description: "How to defend against Loop Choke from Mount in BJJ. Recognition, e
       "thumbnailUrl": "https://i.ytimg.com/vi/pZmJpXSwRTk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pZmJpXSwRTk",
       "url": "https://www.youtube.com/watch?v=pZmJpXSwRTk",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2021-01-10T17:02:22-08:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending the Loop Choke from Mount requires immediate recognition and proactive
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
 
+
+**Other side**: [[Submissions/Loop Choke/from Mount/Attacker|Loop Choke from Mount as the attacker]] · **Both sides**: [[Submissions/Loop Choke/from Mount|Loop Choke from Mount]]
 
 </section>
 

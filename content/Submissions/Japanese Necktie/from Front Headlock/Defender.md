@@ -165,7 +165,8 @@ description: "How to defend against Japanese Necktie in BJJ. Recognition, escape
       "thumbnailUrl": "https://i.ytimg.com/vi/L51fq8eEhDc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/L51fq8eEhDc?start=297",
       "url": "https://www.youtube.com/watch?v=L51fq8eEhDc",
-      "duration": "PT418S"
+      "duration": "PT418S",
+      "uploadDate": "2014-02-14T14:40:48-08:00"
     }
   ]
 }
@@ -183,6 +184,8 @@ The Japanese Necktie defense centers on three critical priorities: preventing th
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
 
+
+**Other side**: [[Submissions/Japanese Necktie/from Front Headlock/Attacker|Japanese Necktie from Front Headlock as the attacker]] · **Both sides**: [[Submissions/Japanese Necktie/from Front Headlock|Japanese Necktie from Front Headlock]]
 
 </section>
 

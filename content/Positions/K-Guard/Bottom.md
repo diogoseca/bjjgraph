@@ -171,7 +171,8 @@ description: "Master K-Guard Bottom in BJJ. Dynamic half guard variation with in
       "thumbnailUrl": "https://i.ytimg.com/vi/sixNuvnjL6s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sixNuvnjL6s",
       "url": "https://www.youtube.com/watch?v=sixNuvnjL6s",
-      "duration": "PT876S"
+      "duration": "PT876S",
+      "uploadDate": "2023-08-03T07:36:13-07:00"
     },
     {
       "@type": "VideoObject",
@@ -181,7 +182,8 @@ description: "Master K-Guard Bottom in BJJ. Dynamic half guard variation with in
       "thumbnailUrl": "https://i.ytimg.com/vi/5b7391EWCPs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5b7391EWCPs",
       "url": "https://www.youtube.com/watch?v=5b7391EWCPs",
-      "duration": "PT1203S"
+      "duration": "PT1203S",
+      "uploadDate": "2026-01-11T11:00:10-08:00"
     }
   ]
 }
@@ -199,6 +201,8 @@ description: "Master K-Guard Bottom in BJJ. Dynamic half guard variation with in
 K-Guard Bottom is a dynamic half guard variation characterized by an inverted butterfly hook configuration that creates a distinct 'K' shape with the legs. This position combines elements of deep half guard retention with butterfly guard mechanics, allowing the bottom practitioner to maintain distance control while threatening immediate sweeps and back-takes. The K-Guard distinguishes itself from traditional half guard by utilizing an inside hook that crosses over the trapped leg while the outside leg creates a butterfly hook, generating powerful leverage for off-balancing and elevating the opponent.
 
 The position excels as both a retention platform and an offensive launching point, particularly effective against pressure passers who attempt to flatten or smash through traditional half guard structures. The inverted hook configuration naturally creates angles that disrupt the top player's base while maintaining connection points that prevent disengagement. This makes K-Guard particularly valuable in modern no-gi competition where traditional half guard grips may be unavailable. The bottom practitioner can seamlessly transition between retention mode and explosive attack sequences, making it difficult for opponents to settle into effective passing positions while constantly threatening position advancement.
+
+**Other side**: [[Positions/K-Guard/Top|K-Guard from the top]] · **Both sides**: [[Positions/K-Guard|K-Guard]]
 
 </section>
 
@@ -300,7 +304,7 @@ The position excels as both a retention platform and an offensive launching poin
 
 **If opponent establishes strong crossface and begins knee slice pressure to flatten hooks:**
 - Execute **[[Transitions/Deep Half Entry/Attacker|Deep Half Entry]]** → [[Positions/Half Guard/Deep Half Guard]] (Probability: 65%)
-- Execute **[[Guard Replacement/Attacker|Guard Replacement]]** → [[Positions/Butterfly Guard]] (Probability: 45%)
+- Execute **Guard Replacement** → [[Positions/Butterfly Guard]] (Probability: 45%)
 
 
 

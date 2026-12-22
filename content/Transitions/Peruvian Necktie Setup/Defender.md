@@ -173,7 +173,8 @@ description: "How to defend against Peruvian Necktie Setup in BJJ. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/WcVrhdaHaro/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WcVrhdaHaro",
       "url": "https://www.youtube.com/watch?v=WcVrhdaHaro",
-      "duration": "PT140S"
+      "duration": "PT140S",
+      "uploadDate": "2012-11-14T22:14:41-08:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "How to defend against Peruvian Necktie Setup in BJJ. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/yj0xxeLnM5E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yj0xxeLnM5E",
       "url": "https://www.youtube.com/watch?v=yj0xxeLnM5E",
-      "duration": "PT122S"
+      "duration": "PT122S",
+      "uploadDate": "2020-01-27T14:11:46-08:00"
     }
   ]
 }
@@ -198,6 +200,8 @@ description: "How to defend against Peruvian Necktie Setup in BJJ. Recognition c
 Defending the Peruvian Necktie Setup demands early recognition and immediate action, because this choke becomes nearly inescapable once the leg triangle is locked and hip rotation begins. Your defensive timeline is compressed into three critical windows: the front headlock phase, the overhook establishment phase, and the leg threading phase. Missing all three means you are fighting a fully locked blood choke with diminishing returns on every escape attempt. The defense centers on preventing the attacker from completing the sequential chain of controls that make the Peruvian Necktie work. Your near arm must stay free, your posture must be recovered or at minimum maintained, and you must create lateral movement rather than pulling backward into the choking pressure. Understanding the biomechanics of this choke reveals that the attacker needs three structural elements in place simultaneously: head control, arm trap via overhook, and leg triangle lock. Disrupting any single element collapses the entire attack. Prioritize arm extraction above all else during the early phases, and if the triangle is locked with bilateral carotid pressure, tap immediately rather than risking unconsciousness from a technique with one of the highest finishing rates in modern grappling.
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
+
+**Other side**: [[Transitions/Peruvian Necktie Setup/Attacker|Peruvian Necktie Setup as the attacker]] · **Both sides**: [[Transitions/Peruvian Necktie Setup|Peruvian Necktie Setup]]
 
 </section>
 

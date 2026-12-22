@@ -191,7 +191,8 @@ description: "How to execute Anaconda from Turtle in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/Euk9ztoKs-k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Euk9ztoKs-k",
       "url": "https://www.youtube.com/watch?v=Euk9ztoKs-k",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2020-04-26T16:16:01-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute Anaconda from Turtle in BJJ. Attacking perspective 
 The Anaconda from Turtle is a dynamic submission setup that transitions from turtle top position to anaconda control through a committed rolling motion. This technique exploits the opponent's defensive turtle posture by threading your arm under their neck while trapping their near arm, then using a figure-four grip and rolling motion to secure the optimal choking angle. Your bicep compresses one carotid artery while their own trapped arm and shoulder compress the other, creating bilateral vascular pressure. The execution demands precise sequencing: deep palm-down arm threading, near arm verification, maximum grip tightness, and decisive roll commitment before the opponent can establish a defensive base. The rolling momentum is the essential mechanism for creating proper choking angle, not merely a finishing flourish. This technique has become fundamental in modern no-gi grappling because the dynamic roll is unexpected and frequently secures the finish before opponents can mount proper defense. It represents sophisticated front headlock mechanics combined with dynamic movement principles, integrating naturally with other turtle top attacks to create a branching threat tree.
 
 **From Position**: [[Positions/Turtle]] (Top)
+
+**Other side**: [[Transitions/Anaconda from Turtle/Defender|Anaconda from Turtle as the defender]] · **Both sides**: [[Transitions/Anaconda from Turtle|Anaconda from Turtle]]
 
 </section>
 

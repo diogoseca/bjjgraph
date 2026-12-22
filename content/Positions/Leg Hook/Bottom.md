@@ -163,6 +163,8 @@ description: "Master Leg Hook Bottom in BJJ. Transitional half guard control wit
 
 Leg Hook Bottom Position represents a critical transitional state within the half guard family, characterized by the bottom player's ability to control one of the top player's legs using their own leg hooks while maintaining a defensive frame. This position often emerges when the bottom practitioner is working to recover full guard from side control or prevent the completion of a guard pass. The leg hook provides crucial control over the top player's base and mobility, creating opportunities for sweeps, back takes, and guard recovery while simultaneously defending against passes. Unlike traditional half guard where the legs are wrapped around the opponent's trapped leg, the leg hook position features more dynamic leg entanglement that can quickly transition to deep half guard, X-guard variations, or single leg X positions. The position requires constant movement and adjustment, as the top player will actively work to free their trapped leg and establish dominant pressure. Success in this position depends on maintaining active frames with the arms, using the leg hook to off-balance the opponent, and timing transitions to more advantageous positions. The leg hook bottom position is particularly valuable in no-gi grappling where traditional gi grips are unavailable, making the leg-based control even more essential for defensive success.
 
+**Other side**: [[Positions/Leg Hook/Top|Leg Hook from the top]] · **Both sides**: [[Positions/Leg Hook|Leg Hook]]
+
 </section>
 
 

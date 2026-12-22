@@ -151,7 +151,8 @@ description: "How to defend against Muscle Sweep in BJJ. Recognition cues, defen
       "thumbnailUrl": "https://i.ytimg.com/vi/HRvNci4EU2c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HRvNci4EU2c",
       "url": "https://www.youtube.com/watch?v=HRvNci4EU2c",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2017-06-06T17:10:21-07:00"
     }
   ]
 }
@@ -166,6 +167,8 @@ description: "How to defend against Muscle Sweep in BJJ. Recognition cues, defen
 Defending the Muscle Sweep requires the top player inside closed guard to recognize the sweep setup early and address its prerequisites before the explosive phase begins. The Muscle Sweep relies on broken posture, sleeve control, and a 45-degree hip angle from the bottom player, so your defensive strategy targets these three pillars. The most critical defensive window occurs during the setup phase when the bottom player is shifting their hips and establishing grips. Once the explosive hip drive initiates with proper angle and control, defensive options narrow significantly. Effective defense combines proactive posture maintenance, systematic grip fighting to deny the sleeve control that prevents posting, and base adjustments that widen your support structure against the diagonal sweeping vector. Understanding the sweep's mechanics allows you to feel the weight shift and angle creation before the explosive phase, giving you time to counter rather than react.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Muscle Sweep/Attacker|Muscle Sweep as the attacker]] · **Both sides**: [[Transitions/Muscle Sweep|Muscle Sweep]]
 
 </section>
 

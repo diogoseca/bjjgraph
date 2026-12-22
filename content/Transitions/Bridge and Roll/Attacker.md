@@ -191,7 +191,8 @@ description: "How to execute the Bridge and Roll escape from mount in BJJ. Compl
       "thumbnailUrl": "https://i.ytimg.com/vi/2uuP147GoBk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2uuP147GoBk",
       "url": "https://www.youtube.com/watch?v=2uuP147GoBk",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-05-03T17:17:28-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute the Bridge and Roll escape from mount in BJJ. Compl
       "thumbnailUrl": "https://i.ytimg.com/vi/Q2YZ0oiVMYo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Q2YZ0oiVMYo",
       "url": "https://www.youtube.com/watch?v=Q2YZ0oiVMYo",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2020-03-21T18:06:02-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "How to execute the Bridge and Roll escape from mount in BJJ. Compl
 The Bridge and Roll is executed by the bottom player trapped under mount, using explosive hip power combined with precise limb trapping to reverse the position entirely. As the attacker (the person executing the escape), your objective is to eliminate the mounted opponent's base on one side by simultaneously trapping their arm and same-side leg, then driving a powerful angled bridge that forces them to roll over their compromised shoulder. The technique rewards precise setup over raw athleticism—proper trapping mechanics and bridging angle matter far more than explosive strength. The escape creates a complete position reversal, typically landing you inside the opponent's closed guard as the top player, transforming a -4 point deficit into a neutral position. Understanding when to attempt the bridge and roll versus the elbow escape, and how to chain between them when one is defended, forms the core of systematic mount defense at every level of competition.
 
 **From Position**: [[Positions/Mount]] (Bottom)
+
+**Other side**: [[Transitions/Bridge and Roll/Defender|Bridge and Roll as the defender]] · **Both sides**: [[Transitions/Bridge and Roll|Bridge and Roll]]
 
 </section>
 

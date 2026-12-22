@@ -157,7 +157,8 @@ description: "How to defend against Baratoplata Setup in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/rx4XoCFWeq8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rx4XoCFWeq8",
       "url": "https://www.youtube.com/watch?v=rx4XoCFWeq8",
-      "duration": "PT74S"
+      "duration": "PT74S",
+      "uploadDate": "2023-06-21T17:15:21-07:00"
     }
   ]
 }
@@ -174,6 +175,8 @@ Defending the Baratoplata Setup requires early recognition and decisive action b
 The defensive approach centers on two strategies depending on timing: prevention (stopping the thread before it completes) and escape (extracting the arm after partial setup). Prevention is far more reliable, involving arm straightening, posture recovery, or explosive rotation before the figure-four locks in. Escape from a completed Baratoplata requires addressing the rotational angle through counter-rotation and stacking, which is energy-intensive and lower percentage. Defenders must understand that the Baratoplata punishes the most natural Meathook escape—backward arm extraction—so conventional escape instincts actually feed the attack. The correct response is counterintuitive: address the threading arm directly rather than pulling the trapped arm away.
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Meathook]] (Bottom)
+
+**Other side**: [[Transitions/Baratoplata Setup/Attacker|Baratoplata Setup as the attacker]] · **Both sides**: [[Transitions/Baratoplata Setup|Baratoplata Setup]]
 
 </section>
 

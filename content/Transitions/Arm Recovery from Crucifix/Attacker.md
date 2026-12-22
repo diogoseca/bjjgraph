@@ -192,6 +192,8 @@ As the bottom player trapped in crucifix, your objective is to systematically fr
 
 **From Position**: [[Positions/Crucifix]] (Bottom)
 
+**Other side**: [[Transitions/Arm Recovery from Crucifix/Defender|Arm Recovery from Crucifix as the defender]] · **Both sides**: [[Transitions/Arm Recovery from Crucifix|Arm Recovery from Crucifix]]
+
 </section>
 
 

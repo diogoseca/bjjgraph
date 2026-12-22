@@ -165,7 +165,8 @@ description: "Defend and escape the cross face pass from flattened half guard. R
       "thumbnailUrl": "https://i.ytimg.com/vi/HNbYkUtICYI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HNbYkUtICYI",
       "url": "https://www.youtube.com/watch?v=HNbYkUtICYI",
-      "duration": "PT171S"
+      "duration": "PT171S",
+      "uploadDate": "2022-05-20T19:05:10-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend and escape the cross face pass from flattened half guard. R
 Defending the cross face pass from flattened half guard requires immediate recognition of the passing threat and systematic defensive action before the top player creates sufficient angle for leg extraction. The defender faces a significant positional disadvantage with their back flat on the mat, crossface pressure turning their head away, and limited frame options. Success depends on disrupting the passer's progression at each phase rather than attempting a single explosive escape. The primary defensive strategy centers on preventing the angle creation that enables leg extraction, either by recovering an underhook to create structural resistance or by initiating hip movement that disrupts the passer's base. Timing defensive actions to coincide with the passer's foot-walking movements creates the best opportunities, as the passer must sacrifice some pressure stability when shifting their weight laterally during the angle creation phase.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Flattened Half Guard]] (Top)
+
+**Other side**: [[Transitions/Cross Face Pass from Flattened Half/Attacker|Cross Face Pass from Flattened Half as the attacker]] · **Both sides**: [[Transitions/Cross Face Pass from Flattened Half|Cross Face Pass from Flattened Half]]
 
 </section>
 

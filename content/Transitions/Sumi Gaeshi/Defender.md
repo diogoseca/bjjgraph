@@ -166,7 +166,8 @@ description: "How to defend against Sumi Gaeshi in BJJ. Recognition cues, defens
       "thumbnailUrl": "https://i.ytimg.com/vi/W_B_eY6Kc1k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/W_B_eY6Kc1k",
       "url": "https://www.youtube.com/watch?v=W_B_eY6Kc1k",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2021-01-04T15:05:59-08:00"
     }
   ]
 }
@@ -188,6 +189,8 @@ The critical defensive window occurs between the angle creation and the backward
 Even when the throw is partially completed, defensive options remain available. Landing mechanics, grip fighting during the transition, and immediate guard recovery can transform a successful throw into a neutral exchange rather than a dominant position for the attacker. The defender who understands the throw's trajectory can influence where and how they land, minimizing the positional damage and creating immediate recovery opportunities.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Sumi Gaeshi/Attacker|Sumi Gaeshi as the attacker]] · **Both sides**: [[Transitions/Sumi Gaeshi|Sumi Gaeshi]]
 
 </section>
 

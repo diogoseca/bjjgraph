@@ -164,6 +164,8 @@ Defensive success depends primarily on posture management and pressure direction
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Meathook]] (Bottom)
 
+**Other side**: [[Transitions/Meathook to Gogoplata Control/Attacker|Meathook to Gogoplata Control as the attacker]] · **Both sides**: [[Transitions/Meathook to Gogoplata Control|Meathook to Gogoplata Control]]
+
 </section>
 
 

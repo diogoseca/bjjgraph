@@ -165,7 +165,8 @@ description: "How to defend against Gogoplata in BJJ. Recognition, escape paths,
       "thumbnailUrl": "https://i.ytimg.com/vi/ROgt8e30a3s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ROgt8e30a3s",
       "url": "https://www.youtube.com/watch?v=ROgt8e30a3s",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2012-08-26T05:47:43-07:00"
     }
   ]
 }
@@ -183,6 +184,8 @@ The most effective gogoplata defense operates on a timeline: early recognition w
 
 **Opponent's Starting Position**: [[Positions/Gogoplata Control]] (Bottom)
 
+
+**Other side**: [[Submissions/Gogoplata/from Gogoplata Control/Attacker|Gogoplata from Gogoplata Control as the attacker]] · **Both sides**: [[Submissions/Gogoplata/from Gogoplata Control|Gogoplata from Gogoplata Control]]
 
 </section>
 

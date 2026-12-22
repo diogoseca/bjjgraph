@@ -191,7 +191,8 @@ description: "Learn to execute the Sweep from Quarter Guard as the bottom player
       "thumbnailUrl": "https://i.ytimg.com/vi/vVWnq7P9GPs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vVWnq7P9GPs",
       "url": "https://www.youtube.com/watch?v=vVWnq7P9GPs",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2023-05-02T13:39:57-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Learn to execute the Sweep from Quarter Guard as the bottom player
 As the attacker executing the Sweep from Quarter Guard, you are operating from a compromised defensive position where your guard has been nearly passed. Your success depends on aggressive offensive action using your underhook as the primary mechanical lever. The sweep requires precise timing—you must initiate during the narrow window when the top player's weight shifts forward during pass completion, before they establish settled side control. This technique transforms a defensive emergency into an offensive reversal, but demands full commitment and technical precision since failed attempts typically result in immediate pass completion to side control.
 
 **From Position**: [[Positions/Quarter Guard]] (Bottom)
+
+**Other side**: [[Transitions/Sweep from Quarter Guard/Defender|Sweep from Quarter Guard as the defender]] · **Both sides**: [[Transitions/Sweep from Quarter Guard|Sweep from Quarter Guard]]
 
 </section>
 

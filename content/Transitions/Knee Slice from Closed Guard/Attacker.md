@@ -191,7 +191,8 @@ description: "Learn to execute the knee slice pass from closed guard top. Guard 
       "thumbnailUrl": "https://i.ytimg.com/vi/V6Q79fPuJHQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/V6Q79fPuJHQ",
       "url": "https://www.youtube.com/watch?v=V6Q79fPuJHQ",
-      "duration": "PT28S"
+      "duration": "PT28S",
+      "uploadDate": "2016-05-06T08:54:59-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the knee slice pass from closed guard top. Guard 
       "thumbnailUrl": "https://i.ytimg.com/vi/l4CEu9xW9Vo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/l4CEu9xW9Vo",
       "url": "https://www.youtube.com/watch?v=l4CEu9xW9Vo",
-      "duration": "PT149S"
+      "duration": "PT149S",
+      "uploadDate": "2023-03-13T09:11:21-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Learn to execute the knee slice pass from closed guard top. Guard 
 The knee slice from closed guard top demands a seamless chain from posture establishment through guard opening into immediate passing pressure. As the attacker, your objective is to deny the bottom player any recovery time between guard break and pass initiation. The technique rewards decisive, committed movement where the guard opening and knee insertion function as a single coordinated action rather than two separate steps. Success requires precise crossface timing, diagonal hip pressure, and relentless forward drive that overwhelms defensive frames before they can be established. Mastering this transition transforms guard opening from a vulnerable moment into an immediate passing opportunity.
 
 **From Position**: [[Positions/Closed Guard]] (Top)
+
+**Other side**: [[Transitions/Knee Slice from Closed Guard/Defender|Knee Slice from Closed Guard as the defender]] · **Both sides**: [[Transitions/Knee Slice from Closed Guard|Knee Slice from Closed Guard]]
 
 </section>
 

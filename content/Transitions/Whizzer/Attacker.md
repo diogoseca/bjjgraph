@@ -191,7 +191,8 @@ description: "How to execute the Whizzer overhook in BJJ. Complete attacking gui
       "thumbnailUrl": "https://i.ytimg.com/vi/8mXBDHXrAu4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8mXBDHXrAu4",
       "url": "https://www.youtube.com/watch?v=8mXBDHXrAu4",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2020-07-30T19:47:16-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute the Whizzer overhook in BJJ. Complete attacking gui
 The Whizzer is a fundamental overhook control position that serves as both a powerful defensive mechanism and an offensive transition tool in Brazilian Jiu-Jitsu. Borrowed from wrestling, this technique involves threading your arm over your opponent's arm and controlling their shoulder, creating a mechanical advantage that neutralizes underhook-based attacks while opening pathways to dominant positions. The Whizzer excels in multiple contexts: defending single-leg takedowns, preventing back takes from turtle, controlling scrambles, and setting up your own offensive transitions to back control or reversal positions. Understanding when to establish, maintain, and abandon the Whizzer separates competent grapplers from those who get swept or taken down repeatedly. The position's effectiveness stems from its ability to control your opponent's posture and limit their hip mobility while preserving your own defensive structure and offensive options.
 
 **From Position**: [[Positions/Overhook Control]] (Top)
+
+**Other side**: [[Transitions/Whizzer/Defender|Whizzer as the defender]] · **Both sides**: [[Transitions/Whizzer|Whizzer]]
 
 </section>
 

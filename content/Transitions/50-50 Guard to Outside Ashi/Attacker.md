@@ -185,7 +185,8 @@ description: "How to execute 50-50 Guard to Outside Ashi in BJJ. Attacking persp
       "thumbnailUrl": "https://i.ytimg.com/vi/Htk0TyHi2zg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Htk0TyHi2zg?start=48",
       "url": "https://www.youtube.com/watch?v=Htk0TyHi2zg",
-      "duration": "PT220S"
+      "duration": "PT220S",
+      "uploadDate": "2023-08-10T09:27:58-07:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ From 50-50 top position, you release your inside control and use hip movement co
 This technique is strategically critical in modern leg lock systems because 50-50 often becomes a positional stalemate where both practitioners defend each other's heels. The outside ashi transition breaks this symmetry, forcing your opponent into a defensive position while you gain offensive control. The transition also opens pathways to more dominant positions like saddle and inside ashi-garami, making it a gateway technique in the leg entanglement hierarchy.
 
 **From Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
+
+**Other side**: [[Transitions/50-50 Guard to Outside Ashi/Defender|50-50 Guard to Outside Ashi as the defender]] · **Both sides**: [[Transitions/50-50 Guard to Outside Ashi|50-50 Guard to Outside Ashi]]
 
 </section>
 

@@ -188,6 +188,8 @@ The execution requires coordinating three simultaneous objectives: two-on-one gr
 
 **From Position**: [[Positions/Straight Ankle Lock Control]] (Top)
 
+**Other side**: [[Transitions/Knee Extraction/Defender|Knee Extraction as the defender]] · **Both sides**: [[Transitions/Knee Extraction|Knee Extraction]]
+
 </section>
 
 

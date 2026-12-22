@@ -185,7 +185,8 @@ description: "Grip Strip from Buggy Choke (attacker): Watch for an arm reaching 
       "thumbnailUrl": "https://i.ytimg.com/vi/bVS-dLgu_v4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bVS-dLgu_v4",
       "url": "https://www.youtube.com/watch?v=bVS-dLgu_v4",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2020-11-30T18:43:27-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Grip Strip from Buggy Choke (attacker): Watch for an arm reaching 
       "thumbnailUrl": "https://i.ytimg.com/vi/4svhwZLlHvY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4svhwZLlHvY",
       "url": "https://www.youtube.com/watch?v=4svhwZLlHvY",
-      "duration": "PT120S"
+      "duration": "PT120S",
+      "uploadDate": "2026-01-01T15:15:00-08:00"
     }
   ]
 }
@@ -218,6 +220,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 Protect the neck as the hand-to-leg connection opens, then use hip control and a supported crossface to re-establish side control. Settle chest and shoulder pressure only after the head and arm are free of the loop.
 
 **From Position**: [[Positions/Buggy Choke]] (Top)
+
+**Other side**: [[Transitions/Grip Strip from Buggy Choke/Defender|Grip Strip from Buggy Choke as the defender]] · **Both sides**: [[Transitions/Grip Strip from Buggy Choke|Grip Strip from Buggy Choke]]
 
 </section>
 

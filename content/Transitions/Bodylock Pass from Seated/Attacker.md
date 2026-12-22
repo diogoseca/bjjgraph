@@ -191,7 +191,8 @@ description: "Complete guide to executing the Bodylock Pass from Seated Guard. S
       "thumbnailUrl": "https://i.ytimg.com/vi/nqFlswgRLnE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nqFlswgRLnE",
       "url": "https://www.youtube.com/watch?v=nqFlswgRLnE",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2023-08-12T09:21:15-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete guide to executing the Bodylock Pass from Seated Guard. S
 As the attacker executing the Bodylock Pass from Seated Guard, your objective is to close the distance gap that the seated guard player creates with their legs, establish an unbreakable body lock around their torso, and use that connection to drive them flat while systematically clearing their legs to achieve side control. The pass requires explosive entry, precise hand positioning for the lock, and relentless forward drive that eliminates all defensive space. Timing the entry when the opponent is transitioning grips or adjusting position dramatically increases success rates, as their defensive frames are momentarily compromised during these transitions.
 
 **From Position**: [[Positions/Seated Guard]] (Top)
+
+**Other side**: [[Transitions/Bodylock Pass from Seated/Defender|Bodylock Pass from Seated as the defender]] · **Both sides**: [[Transitions/Bodylock Pass from Seated|Bodylock Pass from Seated]]
 
 </section>
 

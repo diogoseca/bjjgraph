@@ -159,7 +159,8 @@ description: "Defend the toe hold from kneebar control in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/3a9k8-ZcYrk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3a9k8-ZcYrk",
       "url": "https://www.youtube.com/watch?v=3a9k8-ZcYrk",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2023-11-02T17:00:29-07:00"
     }
   ]
 }
@@ -175,6 +176,8 @@ Defending the toe hold from kneebar control demands early recognition of the gri
 
 **Opponent's Starting Position**: [[Positions/Kneebar Control]] (Top)
 
+
+**Other side**: [[Submissions/Toe Hold/from Kneebar Control/Attacker|Toe Hold from Kneebar Control as the attacker]] · **Both sides**: [[Submissions/Toe Hold/from Kneebar Control|Toe Hold from Kneebar Control]]
 
 </section>
 

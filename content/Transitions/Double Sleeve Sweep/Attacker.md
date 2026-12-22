@@ -191,7 +191,8 @@ description: "Learn to execute the Double Sleeve Sweep from bottom guard. Step-b
       "thumbnailUrl": "https://i.ytimg.com/vi/RHe0Is-Ax6M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RHe0Is-Ax6M",
       "url": "https://www.youtube.com/watch?v=RHe0Is-Ax6M",
-      "duration": "PT198S"
+      "duration": "PT198S",
+      "uploadDate": "2024-02-14T13:31:06-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the Double Sleeve Sweep from bottom guard. Step-b
       "thumbnailUrl": "https://i.ytimg.com/vi/zAz7Zu5Nf58/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zAz7Zu5Nf58",
       "url": "https://www.youtube.com/watch?v=zAz7Zu5Nf58",
-      "duration": "PT256S"
+      "duration": "PT256S",
+      "uploadDate": "2013-06-30T16:07:18-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Learn to execute the Double Sleeve Sweep from bottom guard. Step-b
 Executing the Double Sleeve Sweep requires mastery of the push-pull dynamic that bilateral sleeve control uniquely enables. The attacker uses both sleeve grips to simultaneously prevent the opponent from posting and to direct the force of the sweep, while feet on the hips provide the pushing power that generates rotational torque. The technique rewards practitioners who develop sensitivity to weight distribution, as the optimal sweep moment occurs when the opponent's center of gravity shifts past their base. At higher levels, the sweep becomes the first link in a chain system where each defensive response opens a different sweep variant, creating an unsolvable positional dilemma for the top player.
 
 **From Position**: [[Positions/Double Sleeve Guard]] (Bottom)
+
+**Other side**: [[Transitions/Double Sleeve Sweep/Defender|Double Sleeve Sweep as the defender]] · **Both sides**: [[Transitions/Double Sleeve Sweep|Double Sleeve Sweep]]
 
 </section>
 

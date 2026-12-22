@@ -191,7 +191,8 @@ description: "Master the attacking mechanics of the far side armbar from knee on
       "thumbnailUrl": "https://i.ytimg.com/vi/uYYJp7SaT4E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uYYJp7SaT4E?start=12",
       "url": "https://www.youtube.com/watch?v=uYYJp7SaT4E",
-      "duration": "PT191S"
+      "duration": "PT191S",
+      "uploadDate": "2023-03-05T15:26:05-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Master the attacking mechanics of the far side armbar from knee on
       "thumbnailUrl": "https://i.ytimg.com/vi/OXMOkdBo1Ao/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OXMOkdBo1Ao",
       "url": "https://www.youtube.com/watch?v=OXMOkdBo1Ao",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2010-12-15T12:58:10-08:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Master the attacking mechanics of the far side armbar from knee on
 The far side armbar from knee on belly targets the opponent's arm furthest from you, exploiting the defensive reactions created by intense knee pressure on the diaphragm. As the top player, you leverage your dominant position to reach across the opponent's body, isolate their far wrist, and transition through a leg swing into armbar control. This attack is particularly effective because it targets the arm most opponents consider safe — their focus is typically on protecting the near-side arm from baseball bat chokes and standard armbars. The misdirection inherent in crossing to the far side catches experienced defenders off-guard, making this a valuable addition to any knee on belly attack system. Success depends on maintaining knee pressure throughout the transition, precise timing of the wrist capture, and smooth weight transfer during the leg swing over the head.
 
 **From Position**: [[Positions/Knee on Belly]] (Top)
+
+**Other side**: [[Transitions/Far Side Armbar from KOB/Defender|Far Side Armbar from KOB as the defender]] · **Both sides**: [[Transitions/Far Side Armbar from KOB|Far Side Armbar from KOB]]
 
 </section>
 

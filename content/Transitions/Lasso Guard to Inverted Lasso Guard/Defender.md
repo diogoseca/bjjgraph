@@ -160,6 +160,8 @@ Defending the transition to inverted lasso guard requires early recognition and 
 
 **Opponent's Starting Position**: [[Positions/Lasso Guard]] (Bottom)
 
+**Other side**: [[Transitions/Lasso Guard to Inverted Lasso Guard/Attacker|Lasso Guard to Inverted Lasso Guard as the attacker]] · **Both sides**: [[Transitions/Lasso Guard to Inverted Lasso Guard|Lasso Guard to Inverted Lasso Guard]]
+
 </section>
 
 

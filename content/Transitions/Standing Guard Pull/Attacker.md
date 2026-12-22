@@ -191,7 +191,8 @@ description: "Learn to execute the Standing Guard Pull as the attacker. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/P7mhNq9atUo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/P7mhNq9atUo?start=23",
       "url": "https://www.youtube.com/watch?v=P7mhNq9atUo",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2019-08-05T21:30:51-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Learn to execute the Standing Guard Pull as the attacker. Step-by-
 As the attacker executing the Standing Guard Pull, your objective is to transition from standing engagement to an established open guard position where you control distance, grips, and angles. Success depends on three critical phases: grip establishment that gives you pulling power and posture control, a committed descent that maintains connection throughout the transition, and immediate guard structure creation upon landing. The guard pull is not a retreat—it is a deliberate offensive transition that places you in your preferred attacking position. Elite guard pullers treat this as an aggressive action, immediately threatening sweeps and submissions within the first two seconds of landing. The difference between a successful pull and a failed one lies entirely in the preparation and commitment of the first phase—grips dictate everything that follows.
 
 **From Position**: [[Positions/Standing Position]] (Bottom)
+
+**Other side**: [[Transitions/Standing Guard Pull/Defender|Standing Guard Pull as the defender]] · **Both sides**: [[Transitions/Standing Guard Pull|Standing Guard Pull]]
 
 </section>
 

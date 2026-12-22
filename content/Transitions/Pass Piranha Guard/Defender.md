@@ -160,6 +160,8 @@ Defending against a Piranha Guard pass means you are the bottom player maintaini
 
 **Opponent's Starting Position**: [[Positions/Piranha Guard]] (Top)
 
+**Other side**: [[Transitions/Pass Piranha Guard/Attacker|Pass Piranha Guard as the attacker]] · **Both sides**: [[Transitions/Pass Piranha Guard|Pass Piranha Guard]]
+
 </section>
 
 

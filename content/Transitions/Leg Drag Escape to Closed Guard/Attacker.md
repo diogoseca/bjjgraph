@@ -186,6 +186,8 @@ The timing window for this escape is narrow but predictable. The optimal moment 
 
 **From Position**: [[Positions/Leg Drag Control]] (Bottom)
 
+**Other side**: [[Transitions/Leg Drag Escape to Closed Guard/Defender|Leg Drag Escape to Closed Guard as the defender]] · **Both sides**: [[Transitions/Leg Drag Escape to Closed Guard|Leg Drag Escape to Closed Guard]]
+
 </section>
 
 

@@ -160,6 +160,8 @@ As the top player defending against knee shield recovery, your objective is to m
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Flattened Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Recover Knee Shield from Flattened Half/Attacker|Recover Knee Shield from Flattened Half as the attacker]] · **Both sides**: [[Transitions/Recover Knee Shield from Flattened Half|Recover Knee Shield from Flattened Half]]
+
 </section>
 
 

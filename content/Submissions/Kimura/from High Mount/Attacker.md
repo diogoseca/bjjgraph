@@ -191,7 +191,8 @@ description: "Attack the Kimura from High Mount with precise figure-four grip me
       "thumbnailUrl": "https://i.ytimg.com/vi/G2jMAJ37vKo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/G2jMAJ37vKo?start=9",
       "url": "https://www.youtube.com/watch?v=G2jMAJ37vKo",
-      "duration": "PT222S"
+      "duration": "PT222S",
+      "uploadDate": "2025-01-17T12:27:26-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Attack the Kimura from High Mount with precise figure-four grip me
       "thumbnailUrl": "https://i.ytimg.com/vi/oDVXJw48OMU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oDVXJw48OMU",
       "url": "https://www.youtube.com/watch?v=oDVXJw48OMU",
-      "duration": "PT131S"
+      "duration": "PT131S",
+      "uploadDate": "2020-06-27T14:41:51-07:00"
     }
   ]
 }
@@ -217,6 +219,8 @@ Attacking the Kimura from High Mount requires securing the figure-four grip on t
 
 **From Position**: [[Positions/Mount/High Mount]] (Top)
 
+
+**Other side**: [[Submissions/Kimura/from High Mount/Defender|Kimura from High Mount as the defender]] · **Both sides**: [[Submissions/Kimura/from High Mount|Kimura from High Mount]]
 
 </section>
 

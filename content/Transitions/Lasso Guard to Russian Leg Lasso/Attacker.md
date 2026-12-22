@@ -186,6 +186,8 @@ Executing the transition to Russian Leg Lasso requires threading a second leg th
 
 **From Position**: [[Positions/Lasso Guard]] (Bottom)
 
+**Other side**: [[Transitions/Lasso Guard to Russian Leg Lasso/Defender|Lasso Guard to Russian Leg Lasso as the defender]] · **Both sides**: [[Transitions/Lasso Guard to Russian Leg Lasso|Lasso Guard to Russian Leg Lasso]]
+
 </section>
 
 

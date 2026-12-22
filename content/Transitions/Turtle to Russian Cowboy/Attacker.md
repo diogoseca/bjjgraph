@@ -178,6 +178,8 @@ The transition lives or dies on two things: securing the upper body before you c
 
 **From Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Turtle to Russian Cowboy/Defender|Turtle to Russian Cowboy as the defender]] · **Both sides**: [[Transitions/Turtle to Russian Cowboy|Turtle to Russian Cowboy]]
+
 </section>
 
 

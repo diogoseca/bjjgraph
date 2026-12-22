@@ -152,6 +152,8 @@ As the top player defending against the elbow escape from flattened half guard, 
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Flattened Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Elbow Escape from Flattened Half/Attacker|Elbow Escape from Flattened Half as the attacker]] · **Both sides**: [[Transitions/Elbow Escape from Flattened Half|Elbow Escape from Flattened Half]]
+
 </section>
 
 

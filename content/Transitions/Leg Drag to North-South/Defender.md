@@ -158,6 +158,8 @@ From a systematic perspective, your defense against this transition integrates w
 
 **Opponent's Starting Position**: [[Positions/Leg Drag Control]] (Top)
 
+**Other side**: [[Transitions/Leg Drag to North-South/Attacker|Leg Drag to North-South as the attacker]] · **Both sides**: [[Transitions/Leg Drag to North-South|Leg Drag to North-South]]
+
 </section>
 
 

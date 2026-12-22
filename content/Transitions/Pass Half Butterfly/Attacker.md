@@ -191,7 +191,8 @@ description: "Complete guide to executing the Pass Half Butterfly in BJJ. Step-b
       "thumbnailUrl": "https://i.ytimg.com/vi/LIITsrlsAaI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LIITsrlsAaI",
       "url": "https://www.youtube.com/watch?v=LIITsrlsAaI",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2023-05-03T03:41:26-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Complete guide to executing the Pass Half Butterfly in BJJ. Step-b
       "thumbnailUrl": "https://i.ytimg.com/vi/FyQToVSEOKk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FyQToVSEOKk",
       "url": "https://www.youtube.com/watch?v=FyQToVSEOKk",
-      "duration": "PT94S"
+      "duration": "PT94S",
+      "uploadDate": "2021-04-08T19:06:22-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Complete guide to executing the Pass Half Butterfly in BJJ. Step-b
       "thumbnailUrl": "https://i.ytimg.com/vi/Pk_6CrydIRQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Pk_6CrydIRQ",
       "url": "https://www.youtube.com/watch?v=Pk_6CrydIRQ",
-      "duration": "PT109S"
+      "duration": "PT109S",
+      "uploadDate": "2023-03-28T05:38:12-07:00"
     }
   ]
 }
@@ -226,6 +229,8 @@ description: "Complete guide to executing the Pass Half Butterfly in BJJ. Step-b
 As the attacker executing the Pass Half Butterfly, your objective is to systematically neutralize the bottom player's butterfly hook while maintaining upper body control, then complete the pass to side control. The critical insight is that the butterfly hook only generates dangerous lifting power when your weight is positioned directly above it. By shifting your center of gravity forward onto the bottom player's chest and driving your hips low and away from the hook's optimal fulcrum point, you reduce the hook to a passive obstacle rather than an active threat. The pass requires patience and sequential progression through control establishment, hook neutralization, and pass completion rather than explosive forcing through the guard.
 
 **From Position**: [[Positions/Butterfly Guard/Half Butterfly]] (Top)
+
+**Other side**: [[Transitions/Pass Half Butterfly/Defender|Pass Half Butterfly as the defender]] · **Both sides**: [[Transitions/Pass Half Butterfly|Pass Half Butterfly]]
 
 </section>
 

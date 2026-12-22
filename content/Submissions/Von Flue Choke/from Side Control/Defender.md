@@ -167,7 +167,8 @@ description: "How to defend against Von Flue Choke in BJJ. Recognition, escape p
       "thumbnailUrl": "https://i.ytimg.com/vi/sVTvrJqnXww/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sVTvrJqnXww",
       "url": "https://www.youtube.com/watch?v=sVTvrJqnXww",
-      "duration": "PT158S"
+      "duration": "PT158S",
+      "uploadDate": "2022-05-29T04:30:09-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +178,8 @@ description: "How to defend against Von Flue Choke in BJJ. Recognition, escape p
       "thumbnailUrl": "https://i.ytimg.com/vi/xYDGYbZXvw0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xYDGYbZXvw0",
       "url": "https://www.youtube.com/watch?v=xYDGYbZXvw0",
-      "duration": "PT175S"
+      "duration": "PT175S",
+      "uploadDate": "2020-11-11T08:17:17-08:00"
     }
   ]
 }
@@ -193,6 +195,8 @@ Defending the Von Flue Choke requires understanding a fundamental paradox: the t
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
+
+**Other side**: [[Submissions/Von Flue Choke/from Side Control/Attacker|Von Flue Choke from Side Control as the attacker]] · **Both sides**: [[Submissions/Von Flue Choke/from Side Control|Von Flue Choke from Side Control]]
 
 </section>
 

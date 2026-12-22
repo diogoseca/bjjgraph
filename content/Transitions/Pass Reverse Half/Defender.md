@@ -165,7 +165,8 @@ description: "Defend against Reverse Half Guard passing in BJJ. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/wZbDX4X6ZCM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wZbDX4X6ZCM?start=51",
       "url": "https://www.youtube.com/watch?v=wZbDX4X6ZCM",
-      "duration": "PT388S"
+      "duration": "PT388S",
+      "uploadDate": "2013-04-17T22:34:38-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend against Reverse Half Guard passing in BJJ. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/Lwr3lvoNfLg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Lwr3lvoNfLg?start=23",
       "url": "https://www.youtube.com/watch?v=Lwr3lvoNfLg",
-      "duration": "PT199S"
+      "duration": "PT199S",
+      "uploadDate": "2020-05-24T21:43:18-07:00"
     }
   ]
 }
@@ -190,6 +192,8 @@ description: "Defend against Reverse Half Guard passing in BJJ. Recognition cues
 As the defender against Pass Reverse Half, you are in reverse half guard bottom—an inherently disadvantaged position where the top player has circled behind your half guard retention and is working to extract their trapped leg to complete the pass to side control. Your primary objectives are to either recover your standard half guard defensive structure by turning to face the opponent, or to capitalize on their passing movements to initiate sweeps and reversals. The critical insight is that you must act immediately—the reverse half guard bottom is not a sustainable holding position. Every second spent passively allows the top player to establish deeper controls that progressively eliminate your defensive and offensive options. Your trapped leg clamp is your lifeline; losing it means immediate pass completion. Combine leg retention with active upper body framing and hip movement to create the space needed for guard recovery or sweep execution.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Reverse Half Guard]] (Top)
+
+**Other side**: [[Transitions/Pass Reverse Half/Attacker|Pass Reverse Half as the attacker]] · **Both sides**: [[Transitions/Pass Reverse Half|Pass Reverse Half]]
 
 </section>
 

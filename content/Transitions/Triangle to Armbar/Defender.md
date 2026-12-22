@@ -165,7 +165,8 @@ description: "How to defend against Triangle to Armbar in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/ZyRbg7ubHio/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZyRbg7ubHio",
       "url": "https://www.youtube.com/watch?v=ZyRbg7ubHio",
-      "duration": "PT115S"
+      "duration": "PT115S",
+      "uploadDate": "2022-12-07T20:32:16-08:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ Defending the triangle to armbar transition requires recognizing the shift from 
 Successful defense depends on recognizing the transition in its earliest stages, specifically when the opponent begins to overhook your trapped arm and shift their hips. Early recognition gives you time to retract the arm, re-establish posture, or commit to a counter-movement before the opponent completes the pivot. Late recognition forces you into armbar defense from a severely compromised position where escape percentages drop dramatically. The defender must understand that the transition has distinct phases, each with different defensive windows and optimal responses.
 
 **Opponent's Starting Position**: [[Positions/Triangle Control]] (Bottom)
+
+**Other side**: [[Transitions/Triangle to Armbar/Attacker|Triangle to Armbar as the attacker]] · **Both sides**: [[Transitions/Triangle to Armbar|Triangle to Armbar]]
 
 </section>
 

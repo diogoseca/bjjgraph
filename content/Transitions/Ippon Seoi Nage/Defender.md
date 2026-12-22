@@ -166,7 +166,8 @@ description: "How to defend Ippon Seoi Nage in BJJ. Recognition cues, sprawl def
       "thumbnailUrl": "https://i.ytimg.com/vi/qEE09xFbu8I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qEE09xFbu8I",
       "url": "https://www.youtube.com/watch?v=qEE09xFbu8I",
-      "duration": "PT28S"
+      "duration": "PT28S",
+      "uploadDate": "2022-12-29T13:46:31-08:00"
     },
     {
       "@type": "VideoObject",
@@ -176,7 +177,8 @@ description: "How to defend Ippon Seoi Nage in BJJ. Recognition cues, sprawl def
       "thumbnailUrl": "https://i.ytimg.com/vi/-nDnM3ISa4w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-nDnM3ISa4w",
       "url": "https://www.youtube.com/watch?v=-nDnM3ISa4w",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2022-02-25T08:00:00-08:00"
     }
   ]
 }
@@ -196,6 +198,8 @@ Defending against Ippon Seoi Nage requires recognizing the technique early in it
 The defender's primary tools are posture management to resist off-balancing, hip blocking to prevent the attacker's hips from penetrating below yours, and circling movement to deny the angle needed for the rotational entry. Understanding the attacker's mechanical requirements allows you to systematically remove the conditions they need: if their hips cannot get below yours, the throw cannot work. If you deny the forward off-balance, they have no entry window. If you circle away from their throwing side, they cannot complete the rotation. The defender who understands these principles can shut down the Seoi Nage threat while creating counter-attack opportunities from the attacker's committed and often over-extended position.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Ippon Seoi Nage/Attacker|Ippon Seoi Nage as the attacker]] · **Both sides**: [[Transitions/Ippon Seoi Nage|Ippon Seoi Nage]]
 
 </section>
 

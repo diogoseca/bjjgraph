@@ -165,7 +165,8 @@ description: "Defend the Darce Choke from Twister Side Control with recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/cmaIzjv3QG8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cmaIzjv3QG8",
       "url": "https://www.youtube.com/watch?v=cmaIzjv3QG8",
-      "duration": "PT38S"
+      "duration": "PT38S",
+      "uploadDate": "2016-10-14T03:05:48-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend the Darce Choke from Twister Side Control with recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/MpBR8-9F28s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MpBR8-9F28s?start=42",
       "url": "https://www.youtube.com/watch?v=MpBR8-9F28s",
-      "duration": "PT195S"
+      "duration": "PT195S",
+      "uploadDate": "2015-02-16T13:43:52-08:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Defend the Darce Choke from Twister Side Control with recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/ug2Kxs54GuU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ug2Kxs54GuU",
       "url": "https://www.youtube.com/watch?v=ug2Kxs54GuU",
-      "duration": "PT714S"
+      "duration": "PT714S",
+      "uploadDate": "2023-04-25T04:40:11-07:00"
     }
   ]
 }
@@ -201,6 +204,8 @@ Defending the Darce Choke from Twister Side Control requires early recognition o
 
 **Opponent's Starting Position**: [[Positions/Twister Control/Twister Side Control]] (Top)
 
+
+**Other side**: [[Submissions/Darce Choke/from Twister Side Control/Attacker|Darce Choke from Twister Side Control as the attacker]] · **Both sides**: [[Submissions/Darce Choke/from Twister Side Control|Darce Choke from Twister Side Control]]
 
 </section>
 

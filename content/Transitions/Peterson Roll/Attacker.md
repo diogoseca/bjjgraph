@@ -185,7 +185,8 @@ description: "How to execute Peterson Roll in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/ZSP2fh42fmw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZSP2fh42fmw",
       "url": "https://www.youtube.com/watch?v=ZSP2fh42fmw",
-      "duration": "PT14S"
+      "duration": "PT14S",
+      "uploadDate": "2020-12-15T10:05:35-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Peterson Roll in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/DZyvEHWuVb0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DZyvEHWuVb0",
       "url": "https://www.youtube.com/watch?v=DZyvEHWuVb0",
-      "duration": "PT85S"
+      "duration": "PT85S",
+      "uploadDate": "2012-07-11T11:48:21-07:00"
     }
   ]
 }
@@ -210,6 +212,8 @@ description: "How to execute Peterson Roll in BJJ. Attacking perspective with se
 The Peterson Roll is a fundamental wrestling-based reversal adapted for BJJ that allows the bottom turtle player to reverse position and come out on top. Named after wrestler John Peterson, this technique exploits the opponent's weight commitment when they drive into you from behind. The roll uses the opponent's forward pressure against them, channeling their momentum into a rolling reversal that lands you in a dominant top position, typically side control or half guard top. The Peterson Roll is particularly effective against opponents who over-commit their weight forward while attempting to break down your turtle or establish back control. Unlike the granby roll which aims primarily for guard recovery, the Peterson Roll is an offensive reversal that puts you directly into a scoring position. The technique requires precise timing, proper arm positioning to capture the opponent's attacking limb, and explosive hip movement to generate the rotation needed to complete the roll. It forms an essential part of any complete turtle defense system, giving you a legitimate threatening option that forces opponents to respect your ability to reverse position rather than simply attacking freely.
 
 **From Position**: [[Positions/Turtle]] (Bottom)
+
+**Other side**: [[Transitions/Peterson Roll/Defender|Peterson Roll as the defender]] · **Both sides**: [[Transitions/Peterson Roll|Peterson Roll]]
 
 </section>
 

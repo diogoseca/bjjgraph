@@ -185,7 +185,8 @@ description: "How to execute Crotch Ripper in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/Bsj_vOLnNx4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Bsj_vOLnNx4",
       "url": "https://www.youtube.com/watch?v=Bsj_vOLnNx4",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2021-03-01T15:44:53-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Crotch Ripper in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/n5BLxIJKuHs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/n5BLxIJKuHs",
       "url": "https://www.youtube.com/watch?v=n5BLxIJKuHs",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-02-10T12:58:01-08:00"
     }
   ]
 }
@@ -211,6 +213,8 @@ The Crotch Ripper is a compression-based submission executed from the lockdown p
 
 **From Position**: [[Positions/Half Guard/Lockdown]] (Bottom)
 
+
+**Other side**: [[Submissions/Crotch Ripper/from Lockdown/Defender|Crotch Ripper from Lockdown as the defender]] · **Both sides**: [[Submissions/Crotch Ripper/from Lockdown|Crotch Ripper from Lockdown]]
 
 </section>
 

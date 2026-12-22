@@ -159,7 +159,8 @@ description: "How to defend against Kneebar from Top in BJJ. Recognition, escape
       "thumbnailUrl": "https://i.ytimg.com/vi/SG-B04vtGwo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SG-B04vtGwo",
       "url": "https://www.youtube.com/watch?v=SG-B04vtGwo",
-      "duration": "PT120S"
+      "duration": "PT120S",
+      "uploadDate": "2012-05-23T22:21:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "How to defend against Kneebar from Top in BJJ. Recognition, escape
       "thumbnailUrl": "https://i.ytimg.com/vi/NHyBpBC4apY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NHyBpBC4apY",
       "url": "https://www.youtube.com/watch?v=NHyBpBC4apY",
-      "duration": "PT138S"
+      "duration": "PT138S",
+      "uploadDate": "2021-08-18T13:24:55-07:00"
     },
     {
       "@type": "VideoObject",
@@ -179,7 +181,8 @@ description: "How to defend against Kneebar from Top in BJJ. Recognition, escape
       "thumbnailUrl": "https://i.ytimg.com/vi/NuWBh3LN-SY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NuWBh3LN-SY",
       "url": "https://www.youtube.com/watch?v=NuWBh3LN-SY",
-      "duration": "PT21S"
+      "duration": "PT21S",
+      "uploadDate": "2021-06-19T13:40:27-07:00"
     }
   ]
 }
@@ -195,6 +198,8 @@ Defending the kneebar from top position requires a fundamentally different minds
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
+
+**Other side**: [[Submissions/Kneebar/from Top/Attacker|Kneebar from Top as the attacker]] · **Both sides**: [[Submissions/Kneebar/from Top|Kneebar from Top]]
 
 </section>
 

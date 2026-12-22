@@ -170,7 +170,8 @@ description: "Master Ringworm Guard Bottom in BJJ. Advanced lapel guard with pow
       "thumbnailUrl": "https://i.ytimg.com/vi/DFoCy86fsds/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DFoCy86fsds?start=26",
       "url": "https://www.youtube.com/watch?v=DFoCy86fsds",
-      "duration": "PT422S"
+      "duration": "PT422S",
+      "uploadDate": "2020-04-14T20:23:43-07:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ Ringworm Guard Bottom is an advanced lapel guard variation that originated from 
 This position represents a highly technical approach to lapel-based guard systems, requiring significant coordination and spatial awareness to establish and maintain. The bottom player uses the lapel as an extension of their grips, effectively tying the opponent's leg to their own body while using their free limbs to create off-balancing opportunities. The Ringworm Guard excels at neutralizing standing passes and creating angular attacks, making it particularly effective against aggressive passers who rely on pressure and forward movement.
 
 Strategically, Ringworm Guard Bottom sits within the broader lapel guard ecosystem alongside positions like Worm Guard and Squid Guard, sharing similar principles of lapel manipulation and leg entanglement. It provides a pathway to various high-percentage sweeps, back takes, and triangle attacks while offering strong defensive properties against common guard passing sequences. The position requires gi-specific training and is most effective in IBJJF and gi-based competition formats.
+
+**Other side**: [[Positions/Ringworm Guard/Top|Ringworm Guard from the top]] · **Both sides**: [[Positions/Ringworm Guard|Ringworm Guard]]
 
 </section>
 
@@ -277,8 +280,8 @@ Strategically, Ringworm Guard Bottom sits within the broader lapel guard ecosyst
 
 
 **If opponent successfully begins to extract their leg from the lapel wrap:**
-- Execute **[[Lapel Retention and Re-wrap/Attacker|Lapel Retention and Re-wrap]]** → [[Positions/Ringworm Guard]] (Probability: 50%)
-- Execute **[[Switch to Squid Guard Configuration/Attacker|Switch to Squid Guard Configuration]]** → [[Positions/Squid Guard]] (Probability: 45%)
+- Execute **Lapel Retention and Re-wrap** → [[Positions/Ringworm Guard]] (Probability: 50%)
+- Execute **Switch to Squid Guard Configuration** → [[Positions/Squid Guard]] (Probability: 45%)
 
 
 

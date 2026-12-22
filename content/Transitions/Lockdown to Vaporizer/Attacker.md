@@ -191,7 +191,8 @@ description: "Complete guide to executing the Transition to Vaporizer from Lockd
       "thumbnailUrl": "https://i.ytimg.com/vi/8ZgEL2zU_jg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8ZgEL2zU_jg",
       "url": "https://www.youtube.com/watch?v=8ZgEL2zU_jg",
-      "duration": "PT98S"
+      "duration": "PT98S",
+      "uploadDate": "2021-01-12T14:14:05-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete guide to executing the Transition to Vaporizer from Lockd
 As the attacker executing the Transition to Vaporizer, your objective is to convert the static lockdown half guard into the dynamic Vaporizer attacking platform by combining three synchronized mechanics: tight lockdown extension, deep underhook leverage, and explosive hip drive. The transition begins from an established lockdown where you already control the opponent's trapped leg, and your task is to layer on the upper body control and whip-up motion that elevates lockdown retention into active offense. The key insight is that the lockdown alone only holds your opponent in place, but adding the underhook pull and hip elevation fundamentally shifts the positional dynamic by compromising their base, breaking their posture, and forcing them into reactive defense. Once you achieve the Vaporizer configuration, your opponent faces a cascading series of threats with no single correct defensive answer, making this transition the most important positional advancement in the 10th Planet half guard system.
 
 **From Position**: [[Positions/Half Guard/Lockdown]] (Bottom)
+
+**Other side**: [[Transitions/Lockdown to Vaporizer/Defender|Lockdown to Vaporizer as the defender]] · **Both sides**: [[Transitions/Lockdown to Vaporizer|Lockdown to Vaporizer]]
 
 </section>
 

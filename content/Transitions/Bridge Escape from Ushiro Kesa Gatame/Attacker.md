@@ -192,6 +192,8 @@ The Bridge Escape from Ushiro Kesa Gatame is executed by the bottom player trapp
 
 **From Position**: [[Positions/Side Control/Ushiro Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Bridge Escape from Ushiro Kesa Gatame/Defender|Bridge Escape from Ushiro Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Bridge Escape from Ushiro Kesa Gatame|Bridge Escape from Ushiro Kesa Gatame]]
+
 </section>
 
 

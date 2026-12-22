@@ -146,7 +146,8 @@ description: "Escape Clamp Guard in BJJ. Complete guide for the trapped passer t
       "thumbnailUrl": "https://i.ytimg.com/vi/58LkTy6v3KQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/58LkTy6v3KQ",
       "url": "https://www.youtube.com/watch?v=58LkTy6v3KQ",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2020-10-23T16:27:04-07:00"
     }
   ]
 }
@@ -163,6 +164,8 @@ From the top of Clamp Guard, you are the passer whose arm has been trapped betwe
 This is a position that only gets worse the longer you stay in it, so urgency is everything. The guard player has both hands free plus the leg clamp, while you have only one free arm to base, frame, and fight grips. Do not stall or try to muscle the trapped arm straight out against the clamp — that plays directly into the armbar and triangle entries. Instead, win the grip-fight on your own wrist, circle the elbow to the path of least resistance, and use your free hand and your base to break the clamp's structure.
 
 The two primary tools from the top are arm extraction and the stack pass. Arm extraction reclaims the trapped limb by stripping the shin off your bicep — pin the bottom player's clamping knee to the mat, posture your shoulders up and over, and slide the elbow free along their thigh while keeping your spine straight. The stack pass attacks the position structurally: drive your weight forward and stack the bottom player onto their shoulders, which folds their hips, kills the clamp's leverage, and lets you walk the trapped arm free as you pass to side control. Throughout, keep your posture tall, your base wide, and your trapped-side shoulder driving into the bottom player so they cannot create the angle they need to finish.
+
+**Other side**: [[Positions/Clamp Guard/Bottom|Clamp Guard from the bottom]] · **Both sides**: [[Positions/Clamp Guard|Clamp Guard]]
 
 </section>
 

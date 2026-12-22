@@ -173,7 +173,8 @@ description: "How to defend against the Arm Drag in BJJ. Recognition cues, grip 
       "thumbnailUrl": "https://i.ytimg.com/vi/JAik-k-lKWY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JAik-k-lKWY",
       "url": "https://www.youtube.com/watch?v=JAik-k-lKWY",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2012-11-10T12:16:31-08:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "How to defend against the Arm Drag in BJJ. Recognition cues, grip 
       "thumbnailUrl": "https://i.ytimg.com/vi/T3ChZk__H9c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/T3ChZk__H9c",
       "url": "https://www.youtube.com/watch?v=T3ChZk__H9c",
-      "duration": "PT141S"
+      "duration": "PT141S",
+      "uploadDate": "2021-03-04T08:17:38-08:00"
     }
   ]
 }
@@ -202,6 +204,8 @@ The most effective arm drag defense is prevention through proper posture and gri
 When prevention fails and the attacker begins circling behind your shoulder line, your defensive priority shifts to hip orientation. The arm drag only works if the attacker reaches a position behind your back. By aggressively turning your hips to face them as they move, you convert their back take attempt into a neutral engagement or even a defensive scramble where you can counter-attack. The whizzer is your strongest tool in this phase: threading your arm over theirs and driving your hip into them stops their circular path and creates an anchor point from which you can re-square your position.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Arm Drag/Attacker|Arm Drag as the attacker]] · **Both sides**: [[Transitions/Arm Drag|Arm Drag]]
 
 </section>
 

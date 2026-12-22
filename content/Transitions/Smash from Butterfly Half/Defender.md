@@ -165,7 +165,8 @@ description: "Master defending the smash pass from butterfly half guard. Learn t
       "thumbnailUrl": "https://i.ytimg.com/vi/rMk7qakFD6o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rMk7qakFD6o",
       "url": "https://www.youtube.com/watch?v=rMk7qakFD6o",
-      "duration": "PT165S"
+      "duration": "PT165S",
+      "uploadDate": "2026-01-06T06:14:59-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Master defending the smash pass from butterfly half guard. Learn t
 The defender in the Smash from Butterfly Half is the bottom player in butterfly half guard who must prevent the top player from killing the butterfly hook and completing the pass to side control. Defense begins with early recognition of the smash attempt through tactile and visual cues, followed by immediate proactive responses that either prevent the hook from being neutralized or transition to alternative guard positions before the smash sequence can progress. The defender must understand that passive hook maintenance will fail against committed smash pressure. Instead, the butterfly hook must be used actively as an offensive weapon, threatening sweeps and elevation to prevent the top player from committing the downward weight necessary for the smash. Creating offensive dilemmas is the best defense, as a top player who fears being swept cannot fully commit to the smash sequence.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Butterfly Half Guard]] (Top)
+
+**Other side**: [[Transitions/Smash from Butterfly Half/Attacker|Smash from Butterfly Half as the attacker]] · **Both sides**: [[Transitions/Smash from Butterfly Half|Smash from Butterfly Half]]
 
 </section>
 

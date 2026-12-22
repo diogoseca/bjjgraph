@@ -185,7 +185,8 @@ description: "How to execute Butterfly Sweep in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/ywB6TEyjyRM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ywB6TEyjyRM",
       "url": "https://www.youtube.com/watch?v=ywB6TEyjyRM",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2019-07-13T15:20:36-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Butterfly Sweep in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/Mo2vJ0_xb1U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Mo2vJ0_xb1U",
       "url": "https://www.youtube.com/watch?v=Mo2vJ0_xb1U",
-      "duration": "PT238S"
+      "duration": "PT238S",
+      "uploadDate": "2011-09-11T21:10:00-07:00"
     }
   ]
 }
@@ -210,6 +212,8 @@ description: "How to execute Butterfly Sweep in BJJ. Attacking perspective with 
 The Butterfly Sweep is a fundamental attacking technique from butterfly guard that exploits opponent's weight distribution and base. By using butterfly hooks (feet positioned on opponent's inner thighs) combined with precise hip movement and off-balancing mechanics, the practitioner elevates and destabilizes the opponent, reversing position from bottom to top. This sweep is particularly effective when the opponent commits their weight forward or attempts to pass, creating the perfect opportunity for the guard player to capitalize on compromised balance. The technique exemplifies efficient use of leverage over strength, making it accessible to practitioners of all sizes and suitable against larger opponents. The butterfly sweep serves as a cornerstone technique in modern Brazilian Jiu-Jitsu, forming the foundation for numerous guard systems and serving as a gateway to more advanced butterfly guard attacks.
 
 **From Position**: [[Positions/Butterfly Guard]] (Bottom)
+
+**Other side**: [[Transitions/Butterfly Sweep/Defender|Butterfly Sweep as the defender]] · **Both sides**: [[Transitions/Butterfly Sweep|Butterfly Sweep]]
 
 </section>
 

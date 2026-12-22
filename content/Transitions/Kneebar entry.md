@@ -51,7 +51,8 @@ description: "Learn Kneebar entry from 50-50 Guard in BJJ. Step-by-step leg cont
       "thumbnailUrl": "https://i.ytimg.com/vi/BbtWWX6Glw0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BbtWWX6Glw0",
       "url": "https://www.youtube.com/watch?v=BbtWWX6Glw0",
-      "duration": "PT39S"
+      "duration": "PT39S",
+      "uploadDate": "2019-09-12T08:41:37-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Learn Kneebar entry from 50-50 Guard in BJJ. Step-by-step leg cont
       "thumbnailUrl": "https://i.ytimg.com/vi/-5BXaxHLsyo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-5BXaxHLsyo",
       "url": "https://www.youtube.com/watch?v=-5BXaxHLsyo",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2019-10-22T07:02:10-07:00"
     }
   ]
 }

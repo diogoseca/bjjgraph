@@ -185,7 +185,8 @@ description: "How to execute Arm Crush in BJJ. Attacking perspective with setup,
       "thumbnailUrl": "https://i.ytimg.com/vi/01b2neRtr6k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/01b2neRtr6k",
       "url": "https://www.youtube.com/watch?v=01b2neRtr6k",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2020-03-21T10:57:49-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Arm Crush in BJJ. Attacking perspective with setup,
       "thumbnailUrl": "https://i.ytimg.com/vi/RFkSf7gQ18E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RFkSf7gQ18E",
       "url": "https://www.youtube.com/watch?v=RFkSf7gQ18E",
-      "duration": "PT65S"
+      "duration": "PT65S",
+      "uploadDate": "2021-09-22T14:39:55-07:00"
     }
   ]
 }
@@ -211,6 +213,8 @@ The Arm Crush is a powerful shoulder lock submission that combines crushing pres
 
 **From Position**: [[Positions/Side Control]] (Top)
 
+
+**Other side**: [[Submissions/Arm Crush/from Side Control/Defender|Arm Crush from Side Control as the defender]] · **Both sides**: [[Submissions/Arm Crush/from Side Control|Arm Crush from Side Control]]
 
 </section>
 

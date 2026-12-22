@@ -191,7 +191,8 @@ description: "Learn to execute the arm-in guillotine from guillotine control wit
       "thumbnailUrl": "https://i.ytimg.com/vi/io9H0qe6iss/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/io9H0qe6iss?start=64",
       "url": "https://www.youtube.com/watch?v=io9H0qe6iss",
-      "duration": "PT195S"
+      "duration": "PT195S",
+      "uploadDate": "2022-08-05T14:31:43-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Executing the arm-in guillotine from guillotine control requires precise grip ad
 
 **From Position**: [[Positions/Guillotine Control]] (Top)
 
+
+**Other side**: [[Submissions/Arm in Guillotine/from Guillotine Control/Defender|Arm in Guillotine from Guillotine Control as the defender]] · **Both sides**: [[Submissions/Arm in Guillotine/from Guillotine Control|Arm in Guillotine from Guillotine Control]]
 
 </section>
 

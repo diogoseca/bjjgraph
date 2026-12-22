@@ -191,7 +191,8 @@ description: "Complete attacker guide for the knee slide pass from flattened hal
       "thumbnailUrl": "https://i.ytimg.com/vi/FyDzVn-OCWI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FyDzVn-OCWI",
       "url": "https://www.youtube.com/watch?v=FyDzVn-OCWI",
-      "duration": "PT194S"
+      "duration": "PT194S",
+      "uploadDate": "2012-10-11T21:16:40-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete attacker guide for the knee slide pass from flattened hal
 As the attacker executing the Knee Slide from Flattened Half Guard, you are operating from a position of significant advantage. Your opponent is flattened, their frames are collapsed, and your crossface is turning their head away from the action. The technical challenge is converting this dominant control into a completed guard pass by extracting your trapped leg without sacrificing the pressure that keeps them immobilized. The knee slide achieves this by creating an angular path for your knee to travel across their thigh line while your upper body maintains constant forward drive. Success depends on timing the slide with moments when your opponent is managing your pressure rather than actively defending the leg extraction, and maintaining chest contact throughout the entire movement so no recovery space is created.
 
 **From Position**: [[Positions/Half Guard/Flattened Half Guard]] (Top)
+
+**Other side**: [[Transitions/Knee Slide from Flattened Half/Defender|Knee Slide from Flattened Half as the defender]] · **Both sides**: [[Transitions/Knee Slide from Flattened Half|Knee Slide from Flattened Half]]
 
 </section>
 

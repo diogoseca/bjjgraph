@@ -197,7 +197,8 @@ description: "Execute the Back Take from Kesa Gatame. Step-by-step guide for bot
       "thumbnailUrl": "https://i.ytimg.com/vi/AQlh8Pa7G3c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AQlh8Pa7G3c",
       "url": "https://www.youtube.com/watch?v=AQlh8Pa7G3c",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2022-01-19T16:17:12-08:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Execute the Back Take from Kesa Gatame. Step-by-step guide for bot
       "thumbnailUrl": "https://i.ytimg.com/vi/V_L7POoXVv0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/V_L7POoXVv0",
       "url": "https://www.youtube.com/watch?v=V_L7POoXVv0",
-      "duration": "PT81S"
+      "duration": "PT81S",
+      "uploadDate": "2013-01-21T18:55:38-08:00"
     }
   ]
 }
@@ -222,6 +224,8 @@ description: "Execute the Back Take from Kesa Gatame. Step-by-step guide for bot
 As the bottom player in Kesa Gatame, you hold a counterintuitive advantage: your opponent's perpendicular positioning exposes their back in a way that standard side control does not. The Back Take from Kesa Gatame is your highest-value escape option, converting one of the worst defensive positions directly into the most dominant offensive position in BJJ. Executing this technique requires understanding that the escape direction is toward the opponent rather than away. While your instinct may be to shrimp and create distance, the optimal path exploits the geometric weakness of Kesa Gatame by turning into the opponent, threading past their body, and establishing back control with hooks and harness grip. The technique demands precise timing—attacking when the opponent's weight shifts either forward for submissions or backward for consolidation—and full commitment to the rotation once initiated.
 
 **From Position**: [[Positions/Side Control/Kesa Gatame]] (Bottom)
+
+**Other side**: [[Transitions/Back Take from Kesa Gatame/Defender|Back Take from Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Back Take from Kesa Gatame|Back Take from Kesa Gatame]]
 
 </section>
 

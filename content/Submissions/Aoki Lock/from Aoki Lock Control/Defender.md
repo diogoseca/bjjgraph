@@ -173,7 +173,8 @@ description: "Aoki Lock from Aoki Lock Control (defender): Treat an outward-turn
       "thumbnailUrl": "https://i.ytimg.com/vi/KOz3WqQJ3Tk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KOz3WqQJ3Tk",
       "url": "https://www.youtube.com/watch?v=KOz3WqQJ3Tk",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2023-05-23T18:12:50-07:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "Aoki Lock from Aoki Lock Control (defender): Treat an outward-turn
       "thumbnailUrl": "https://i.ytimg.com/vi/VFM9JGQrLYk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VFM9JGQrLYk",
       "url": "https://www.youtube.com/watch?v=VFM9JGQrLYk",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2019-01-27T08:28:56-08:00"
     }
   ]
 }
@@ -207,6 +209,8 @@ Begin an escape while the hand enclosure and hip connection are still loose. Rel
 
 **Opponent's Starting Position**: [[Positions/Aoki Lock Control]] (Bottom)
 
+
+**Other side**: [[Submissions/Aoki Lock/from Aoki Lock Control/Attacker|Aoki Lock from Aoki Lock Control as the attacker]] · **Both sides**: [[Submissions/Aoki Lock/from Aoki Lock Control|Aoki Lock from Aoki Lock Control]]
 
 </section>
 

@@ -157,7 +157,8 @@ description: "Learn to defend against the Crab Ride Escape to Guard as the top p
       "thumbnailUrl": "https://i.ytimg.com/vi/qp--XOaaFjk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qp--XOaaFjk",
       "url": "https://www.youtube.com/watch?v=qp--XOaaFjk",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2019-08-15T22:43:32-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Learn to defend against the Crab Ride Escape to Guard as the top p
 Defending against the Crab Ride Escape to Guard means maintaining your crab ride control while the bottom player systematically works to strip your hook, rotate their hips, and pull you into their guard. Your role as the crab ride top player is to recognize each phase of the escape attempt early and shut it down before it progresses to the next phase. The escape follows a predictable sequence - neck protection, hook stripping, hip rotation, guard establishment - and each phase presents specific counter-opportunities. Your most powerful defensive tool is maintaining constant pressure and hook depth while being prepared to advance to full back control when the bottom player creates space during their escape attempts. Understanding these escape mechanics allows you to anticipate movements and convert failed escape attempts into positional advancement rather than simply maintaining the status quo.
 
 **Opponent's Starting Position**: [[Positions/Crab Ride]] (Bottom)
+
+**Other side**: [[Transitions/Crab Ride Escape to Guard/Attacker|Crab Ride Escape to Guard as the attacker]] · **Both sides**: [[Transitions/Crab Ride Escape to Guard|Crab Ride Escape to Guard]]
 
 </section>
 

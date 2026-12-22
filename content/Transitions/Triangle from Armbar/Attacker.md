@@ -197,7 +197,8 @@ description: "Master the Triangle from Armbar as the attacker. Learn to read arm
       "thumbnailUrl": "https://i.ytimg.com/vi/6cCiEfzsmNI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6cCiEfzsmNI",
       "url": "https://www.youtube.com/watch?v=6cCiEfzsmNI",
-      "duration": "PT37S"
+      "duration": "PT37S",
+      "uploadDate": "2018-03-07T12:52:13-08:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Master the Triangle from Armbar as the attacker. Learn to read arm
 As the attacker executing the Triangle from Armbar, your objective is to capitalize on your opponent's armbar defense by smoothly reconfiguring your leg position from armbar control into a locked triangle. The key insight is that armbar defense—particularly hand clasping, arm bending, and stacking—all require the opponent to bring their head closer to your hips, which is precisely the positioning needed for a triangle entry. Your primary challenge is managing the transition window where your legs are momentarily unlocked, maintaining arm control throughout, and establishing the triangle lock before your opponent can posture or extract their arm. Success requires reading your opponent's specific defense pattern and timing the leg swing to coincide with their deepest commitment to that defense, when their posture is most broken and their ability to react is most compromised.
 
 **From Position**: [[Positions/Armbar Control]] (Top)
+
+**Other side**: [[Transitions/Triangle from Armbar/Defender|Triangle from Armbar as the defender]] · **Both sides**: [[Transitions/Triangle from Armbar|Triangle from Armbar]]
 
 </section>
 

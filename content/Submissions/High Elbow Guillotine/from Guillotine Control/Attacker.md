@@ -191,7 +191,8 @@ description: "Learn to attack with the High Elbow Guillotine from Guillotine Con
       "thumbnailUrl": "https://i.ytimg.com/vi/9U5nyBImGj4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9U5nyBImGj4",
       "url": "https://www.youtube.com/watch?v=9U5nyBImGj4",
-      "duration": "PT44S"
+      "duration": "PT44S",
+      "uploadDate": "2020-07-17T07:27:28-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Attacking with the High Elbow Guillotine from Guillotine Control means you alrea
 
 **From Position**: [[Positions/Guillotine Control]] (Top)
 
+
+**Other side**: [[Submissions/High Elbow Guillotine/from Guillotine Control/Defender|High Elbow Guillotine from Guillotine Control as the defender]] · **Both sides**: [[Submissions/High Elbow Guillotine/from Guillotine Control|High Elbow Guillotine from Guillotine Control]]
 
 </section>
 

@@ -165,7 +165,8 @@ description: "How to defend against the Rolling Kimura in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/17KEJsZFggA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/17KEJsZFggA",
       "url": "https://www.youtube.com/watch?v=17KEJsZFggA",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2019-03-01T10:58:31-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against the Rolling Kimura in BJJ. Recognition cues,
 Defending the Rolling Kimura means stopping a bottom player who has already secured a figure-four on your arm from converting it into a sweep or back take. You face the same dilemma you are trying to impose on others: protect the trapped shoulder from the kimura while refusing to be rolled over the top. The decisive truth is that prevention beats cure, because once the bottom player has a deep elbow grip and your weight commits forward, the roll becomes very hard to stop. Your highest-percentage defense is winning the grip fight before the figure-four locks and keeping the trapped elbow tight to your own body. If the grip is already set, your job shifts to denying the roll: keep a wide, heavy base, avoid driving your weight blindly forward into the rotation, and be ready to ride or counter-roll so that if you are taken over, you land on top with the attacker dumped onto the bottom rather than surrendering your back.
 
 **Opponent's Starting Position**: [[Positions/Kimura Trap]] (Bottom)
+
+**Other side**: [[Transitions/Rolling Kimura/Attacker|Rolling Kimura as the attacker]] · **Both sides**: [[Transitions/Rolling Kimura|Rolling Kimura]]
 
 </section>
 

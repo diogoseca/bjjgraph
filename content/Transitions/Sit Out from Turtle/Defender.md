@@ -157,7 +157,8 @@ description: "How to defend and counter the sit out from turtle in BJJ. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/S0pmTHUZJE8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/S0pmTHUZJE8",
       "url": "https://www.youtube.com/watch?v=S0pmTHUZJE8",
-      "duration": "PT177S"
+      "duration": "PT177S",
+      "uploadDate": "2020-05-06T10:36:07-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "How to defend and counter the sit out from turtle in BJJ. Recognit
 Defending the sit out from turtle top requires early recognition and immediate intervention. The sit out is one of the most explosive and direct turtle escapes available to the bottom player, using a posted hand as a pivot point to rotate the hips 180 degrees and face the opponent. As the top player, your primary defense begins with preventing the conditions that enable the sit out: maintaining heavy chest pressure to limit posting ability, controlling the near-side hip to block rotation, and establishing hooks or harness control to mechanically prevent the movement. The critical window for intervention is the setup phase when the bottom player shifts weight onto a posting hand and prepares to thread their far leg. Once the rotation initiates at full speed, stopping it becomes exponentially harder, making proactive prevention far more effective than reactive recovery. Understanding when to follow the rotation versus when to drive forward to flatten is the key tactical decision that separates effective defense from ineffective scrambling.
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Bottom)
+
+**Other side**: [[Transitions/Sit Out from Turtle/Attacker|Sit Out from Turtle as the attacker]] · **Both sides**: [[Transitions/Sit Out from Turtle|Sit Out from Turtle]]
 
 </section>
 

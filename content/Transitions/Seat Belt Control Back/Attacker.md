@@ -190,6 +190,8 @@ The seat belt grip configuration (one arm over the shoulder, one under the armpi
 
 **From Position**: [[Positions/Mount/Mounted Crucifix]] (Top)
 
+**Other side**: [[Transitions/Seat Belt Control Back/Defender|Seat Belt Control Back as the defender]] · **Both sides**: [[Transitions/Seat Belt Control Back|Seat Belt Control Back]]
+
 </section>
 
 

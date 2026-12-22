@@ -152,6 +152,8 @@ The defender against the Smash Pass from X-Guard is the bottom player who must r
 
 **Opponent's Starting Position**: [[Positions/X-Guard]] (Top)
 
+**Other side**: [[Transitions/Smash Pass from X-Guard/Attacker|Smash Pass from X-Guard as the attacker]] · **Both sides**: [[Transitions/Smash Pass from X-Guard|Smash Pass from X-Guard]]
+
 </section>
 
 

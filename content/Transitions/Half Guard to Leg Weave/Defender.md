@@ -158,7 +158,8 @@ description: "Half Guard to Leg Weave (defender): The passer's arm connecting yo
       "thumbnailUrl": "https://i.ytimg.com/vi/aG5dA6ckfkY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aG5dA6ckfkY?start=19",
       "url": "https://www.youtube.com/watch?v=aG5dA6ckfkY",
-      "duration": "PT147S"
+      "duration": "PT147S",
+      "uploadDate": "2020-10-28T17:49:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -168,7 +169,8 @@ description: "Half Guard to Leg Weave (defender): The passer's arm connecting yo
       "thumbnailUrl": "https://i.ytimg.com/vi/tO5rPtjfsGE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tO5rPtjfsGE",
       "url": "https://www.youtube.com/watch?v=tO5rPtjfsGE",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2020-03-29T09:32:18-07:00"
     },
     {
       "@type": "VideoObject",
@@ -178,7 +180,8 @@ description: "Half Guard to Leg Weave (defender): The passer's arm connecting yo
       "thumbnailUrl": "https://i.ytimg.com/vi/9i-U4ivd108/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9i-U4ivd108",
       "url": "https://www.youtube.com/watch?v=9i-U4ivd108",
-      "duration": "PT116S"
+      "duration": "PT116S",
+      "uploadDate": "2021-07-28T08:06:21-07:00"
     }
   ]
 }
@@ -206,6 +209,8 @@ Use hip movement and the upper-body frame to recover an inside knee while the ar
 Frame across the passer's shoulder line to turn the head away while keeping the knee shield supported. A short shrimp creates room for the knee to return as an early escape; if you sit up to an underhook, expect an overhook response and maintain the base needed to face it.
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Half Guard to Leg Weave/Attacker|Half Guard to Leg Weave as the attacker]] · **Both sides**: [[Transitions/Half Guard to Leg Weave|Half Guard to Leg Weave]]
 
 </section>
 

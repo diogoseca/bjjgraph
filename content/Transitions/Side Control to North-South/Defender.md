@@ -173,7 +173,8 @@ description: "How to defend against Side Control to North-South in BJJ. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/mrWijFgD2d0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mrWijFgD2d0?start=8",
       "url": "https://www.youtube.com/watch?v=mrWijFgD2d0",
-      "duration": "PT114S"
+      "duration": "PT114S",
+      "uploadDate": "2016-12-28T13:23:38-08:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "How to defend against Side Control to North-South in BJJ. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/YTKbNwNaaPQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YTKbNwNaaPQ",
       "url": "https://www.youtube.com/watch?v=YTKbNwNaaPQ",
-      "duration": "PT216S"
+      "duration": "PT216S",
+      "uploadDate": "2020-03-23T10:20:09-07:00"
     }
   ]
 }
@@ -200,6 +202,8 @@ Defending the Side Control to North-South transition requires recognizing the mo
 The critical defensive window is narrow. Once your opponent begins walking their feet around your head, you have approximately 2-3 seconds to disrupt the movement before they consolidate North-South control. Your defensive options range from creating frames that block the rotation, hip escaping to recover guard during the transition gap, to following their movement and turning into turtle position. Each option carries different risks and rewards depending on how far the transition has progressed when you initiate your defense.
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
+
+**Other side**: [[Transitions/Side Control to North-South/Attacker|Side Control to North-South as the attacker]] · **Both sides**: [[Transitions/Side Control to North-South|Side Control to North-South]]
 
 </section>
 

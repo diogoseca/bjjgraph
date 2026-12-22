@@ -146,6 +146,8 @@ As the defender against the Counter Leg Hook, you are the top player working to 
 
 **Opponent's Starting Position**: [[Positions/Leg Hook]] (Bottom)
 
+**Other side**: [[Transitions/Counter Leg Hook/Attacker|Counter Leg Hook as the attacker]] · **Both sides**: [[Transitions/Counter Leg Hook|Counter Leg Hook]]
+
 </section>
 
 

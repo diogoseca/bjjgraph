@@ -165,7 +165,8 @@ description: "Learn to recognize and defend the Inside Sankaku to Saddle transit
       "thumbnailUrl": "https://i.ytimg.com/vi/VSTMOIkVMAk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VSTMOIkVMAk",
       "url": "https://www.youtube.com/watch?v=VSTMOIkVMAk",
-      "duration": "PT216S"
+      "duration": "PT216S",
+      "uploadDate": "2023-07-31T09:38:05-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Learn to recognize and defend the Inside Sankaku to Saddle transit
 From the defender's perspective, preventing the Inside Sankaku to Saddle transition is critically important because Saddle represents a dramatic escalation in positional danger. While Inside Sankaku already threatens the heel hook, the defender retains meaningful escape options through knee line clearance and hip mobility. Once Saddle is established with perpendicular hip pressure and bilateral leg control, escape probability drops significantly and submission danger increases substantially. The defender must recognize the early indicators of a Saddle entry attempt and act decisively during the narrow window when the attacker is reconfiguring their legs, exploiting the momentary reduction in control that occurs during any positional transition. Understanding the attacker's mechanics is essential for timing defensive actions correctly rather than reacting after the Saddle is already consolidated.
 
 **Opponent's Starting Position**: [[Positions/Inside Sankaku]] (Top)
+
+**Other side**: [[Transitions/Inside Sankaku to Saddle/Attacker|Inside Sankaku to Saddle as the attacker]] · **Both sides**: [[Transitions/Inside Sankaku to Saddle|Inside Sankaku to Saddle]]
 
 </section>
 

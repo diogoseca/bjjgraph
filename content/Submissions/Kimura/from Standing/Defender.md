@@ -165,7 +165,8 @@ description: "How to defend against Kimura from Standing in BJJ. Recognition, es
       "thumbnailUrl": "https://i.ytimg.com/vi/7bN5ypMZyyM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7bN5ypMZyyM?start=58",
       "url": "https://www.youtube.com/watch?v=7bN5ypMZyyM",
-      "duration": "PT149S"
+      "duration": "PT149S",
+      "uploadDate": "2023-09-13T08:15:00-07:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending the Kimura from Standing demands early recognition and immediate actio
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+
+**Other side**: [[Submissions/Kimura/from Standing/Attacker|Kimura from Standing as the attacker]] · **Both sides**: [[Submissions/Kimura/from Standing|Kimura from Standing]]
 
 </section>
 

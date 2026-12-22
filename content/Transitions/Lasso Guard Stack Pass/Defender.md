@@ -165,7 +165,8 @@ description: "Learn to defend the Lasso Guard Stack Pass in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/DMUuThQPX4M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DMUuThQPX4M",
       "url": "https://www.youtube.com/watch?v=DMUuThQPX4M",
-      "duration": "PT302S"
+      "duration": "PT302S",
+      "uploadDate": "2021-08-08T07:36:48-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Learn to defend the Lasso Guard Stack Pass in BJJ. Recognition cue
 Defending the Lasso Guard Stack Pass requires early recognition of the passer's intent and immediate preventive action before the stack compresses your spine. As the lasso guard bottom player, your primary defense relies on maintaining hip mobility and distance, which are precisely the elements the stack pass attacks. The moment you feel the passer commit their weight forward and begin driving your knees toward your face, you must react with hip escapes, strategic posting, or guard transitions that prevent the full compression from being established. Late defense against a fully committed stack is significantly more difficult, making recognition and early action the cornerstones of effective defense. Your secondary option is converting the passer's committed forward momentum into sweep opportunities, using their aggressive drive against them to transition to a dominant top position. Understanding the timing windows for each defensive response separates practitioners who consistently lose to the stack from those who turn it into an advantage.
 
 **Opponent's Starting Position**: [[Positions/Lasso Guard]] (Top)
+
+**Other side**: [[Transitions/Lasso Guard Stack Pass/Attacker|Lasso Guard Stack Pass as the attacker]] · **Both sides**: [[Transitions/Lasso Guard Stack Pass|Lasso Guard Stack Pass]]
 
 </section>
 

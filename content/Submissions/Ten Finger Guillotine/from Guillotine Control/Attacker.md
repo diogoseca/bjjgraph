@@ -191,7 +191,8 @@ description: "How to finish the Ten Finger Guillotine from Guillotine Control. G
       "thumbnailUrl": "https://i.ytimg.com/vi/bl3qgsV-l04/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bl3qgsV-l04",
       "url": "https://www.youtube.com/watch?v=bl3qgsV-l04",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2018-10-03T14:41:17-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to finish the Ten Finger Guillotine from Guillotine Control. G
       "thumbnailUrl": "https://i.ytimg.com/vi/tsofKYcYqaA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tsofKYcYqaA",
       "url": "https://www.youtube.com/watch?v=tsofKYcYqaA",
-      "duration": "PT113S"
+      "duration": "PT113S",
+      "uploadDate": "2013-10-08T08:23:45-07:00"
     }
   ]
 }
@@ -217,6 +219,8 @@ Attacking with the Ten Finger Guillotine from Guillotine Control requires a syst
 
 **From Position**: [[Positions/Guillotine Control]] (Top)
 
+
+**Other side**: [[Submissions/Ten Finger Guillotine/from Guillotine Control/Defender|Ten Finger Guillotine from Guillotine Control as the defender]] · **Both sides**: [[Submissions/Ten Finger Guillotine/from Guillotine Control|Ten Finger Guillotine from Guillotine Control]]
 
 </section>
 

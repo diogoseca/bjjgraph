@@ -191,7 +191,8 @@ description: "How to execute 50-50 Guard to Single Leg X-Guard in BJJ. Complete 
       "thumbnailUrl": "https://i.ytimg.com/vi/ZqwsEunEsTU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZqwsEunEsTU?start=50",
       "url": "https://www.youtube.com/watch?v=ZqwsEunEsTU",
-      "duration": "PT458S"
+      "duration": "PT458S",
+      "uploadDate": "2023-10-15T21:00:14-07:00"
     }
   ]
 }
@@ -208,6 +209,8 @@ Executing the 50-50 Guard to Single Leg X-Guard transition requires understandin
 The transition exploits a fundamental timing principle: opponent cannot simultaneously attack your heel and defend against positional change. When they commit focus to heel hook offense, their hip pressure and positional awareness decrease, creating the extraction window. Conversely, when they adjust grips or reposition for better control, their submission threat temporarily diminishes. Reading these commitment moments and executing during the correct window separates successful application from dangerous failed attempts that expose your knee to rotational force.
 
 **From Position**: [[Positions/Ashi Garami/50-50 Guard]] (Bottom)
+
+**Other side**: [[Transitions/50-50 Guard to Single Leg X-Guard/Defender|50-50 Guard to Single Leg X-Guard as the defender]] · **Both sides**: [[Transitions/50-50 Guard to Single Leg X-Guard|50-50 Guard to Single Leg X-Guard]]
 
 </section>
 

@@ -165,7 +165,8 @@ description: "How to defend against Kimura from Turtle in BJJ. Recognition, esca
       "thumbnailUrl": "https://i.ytimg.com/vi/Il__jkzGDJg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Il__jkzGDJg",
       "url": "https://www.youtube.com/watch?v=Il__jkzGDJg",
-      "duration": "PT371S"
+      "duration": "PT371S",
+      "uploadDate": "2019-03-25T19:12:17-07:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending the Kimura from turtle requires immediate recognition and decisive act
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
+
+**Other side**: [[Submissions/Kimura/from Turtle/Attacker|Kimura from Turtle as the attacker]] · **Both sides**: [[Submissions/Kimura/from Turtle|Kimura from Turtle]]
 
 </section>
 

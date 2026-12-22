@@ -170,7 +170,8 @@ description: "Master defensive Cross Ashi-Garami from bottom position. Learn hee
       "thumbnailUrl": "https://i.ytimg.com/vi/FUjlpGRjU44/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FUjlpGRjU44",
       "url": "https://www.youtube.com/watch?v=FUjlpGRjU44",
-      "duration": "PT45S"
+      "duration": "PT45S",
+      "uploadDate": "2021-12-05T15:44:59-08:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ Cross Ashi-Garami Bottom is a defensive leg entanglement position where you are 
 The position is characterized by the opponent having your leg trapped between their legs with their hips turned perpendicular to your body, creating a powerful control structure for heel hooks and toe holds. As the bottom player, you must maintain defensive leg positioning, control distance with frames, and understand the mechanics of both escaping and entering your own leg attacks. This position is common in no-gi competition and requires sophisticated understanding of leg entanglement theory to navigate safely.
 
 Cross Ashi-Garami Bottom is considered a medium-risk position because while heel hook submissions are available to the top player, the bottom practitioner has multiple pathways to escape, enter their own leg attacks, or transition to more favorable positions. Success in this position depends on remaining calm under pressure, maintaining proper defensive leg configuration, and capitalizing on the opponent's positional adjustments to create escape or counter-attack opportunities.
+
+**Other side**: [[Positions/Ashi Garami/Cross Ashi-Garami/Top|Cross Ashi-Garami from the top]] · **Both sides**: [[Positions/Ashi Garami/Cross Ashi-Garami|Cross Ashi-Garami]]
 
 </section>
 
@@ -262,7 +265,7 @@ Cross Ashi-Garami Bottom is considered a medium-risk position because while heel
 <p class="section-subtitle">What should you do from Cross Ashi-Garami (Bottom)?</p>
 
 **If opponent secures deep heel hook grip with figure-four configuration locked and begins external rotation:**
-- Execute **[[Tap Out/Attacker|Tap Out]]** → [[game-over]] (Probability: 95%)
+- Execute **Tap Out** → [[game-over]] (Probability: 95%)
 
 
 **If opponent has cross ashi control but hands are not yet secured in heel hook grip:**

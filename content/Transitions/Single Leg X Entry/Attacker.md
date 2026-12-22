@@ -185,7 +185,8 @@ description: "How to execute Single Leg X Entry in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/PGQ7YYfu76Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PGQ7YYfu76Q",
       "url": "https://www.youtube.com/watch?v=PGQ7YYfu76Q",
-      "duration": "PT65S"
+      "duration": "PT65S",
+      "uploadDate": "2022-02-11T09:18:22-08:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ Developed and popularized through modern competition grappling, the Single Leg X
 The Single Leg X position reached through this entry offers multiple offensive pathways including sweeps to top position, transitions to more complex leg entanglements like Ashi Garami or X-Guard, and direct submission attacks. Understanding this entry is crucial for developing a comprehensive modern guard game and building systematic attacking sequences from the bottom position.
 
 **From Position**: [[Positions/Seated Guard]] (Bottom)
+
+**Other side**: [[Transitions/Single Leg X Entry/Defender|Single Leg X Entry as the defender]] · **Both sides**: [[Transitions/Single Leg X Entry|Single Leg X Entry]]
 
 </section>
 

@@ -197,7 +197,8 @@ description: "Learn to execute the Technical Mount to Back Control transition. C
       "thumbnailUrl": "https://i.ytimg.com/vi/9bH-UvKJBf4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9bH-UvKJBf4",
       "url": "https://www.youtube.com/watch?v=9bH-UvKJBf4",
-      "duration": "PT175S"
+      "duration": "PT175S",
+      "uploadDate": "2022-03-06T21:08:59-08:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Learn to execute the Technical Mount to Back Control transition. C
       "thumbnailUrl": "https://i.ytimg.com/vi/AKYyWIP6qGg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AKYyWIP6qGg",
       "url": "https://www.youtube.com/watch?v=AKYyWIP6qGg",
-      "duration": "PT212S"
+      "duration": "PT212S",
+      "uploadDate": "2023-10-30T10:16:34-07:00"
     }
   ]
 }
@@ -222,6 +224,8 @@ description: "Learn to execute the Technical Mount to Back Control transition. C
 From the attacker's perspective, the Technical Mount to Back Control transition represents the highest-value positional upgrade available from mount. When your opponent turns away to defend the armbar threat inherent in Technical Mount, you follow their rotation with precise timing, converting your leg configuration into hooks and your arm control into seatbelt grip. The transition demands reading subtle cues in the opponent's shoulder and hip movement to time your commitment perfectly. Initiating too early telegraphs the attack, while hesitating allows the defender to complete their turn and recover guard. Mastery of this transition makes your entire Technical Mount offense more dangerous, as the opponent faces an unresolvable choice between exposing their arm to armbar or their back to control.
 
 **From Position**: [[Positions/Mount/Technical Mount]] (Top)
+
+**Other side**: [[Transitions/Technical Mount to Back Control/Defender|Technical Mount to Back Control as the defender]] · **Both sides**: [[Transitions/Technical Mount to Back Control|Technical Mount to Back Control]]
 
 </section>
 

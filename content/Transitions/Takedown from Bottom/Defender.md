@@ -165,7 +165,8 @@ description: "Defend takedown attempts from standing in BJJ. Complete guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/LiRrlPGboK8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LiRrlPGboK8",
       "url": "https://www.youtube.com/watch?v=LiRrlPGboK8",
-      "duration": "PT122S"
+      "duration": "PT122S",
+      "uploadDate": "2015-11-06T15:19:05-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend takedown attempts from standing in BJJ. Complete guide cove
 Defending a takedown attempt from a standing opponent requires early recognition of the level change, immediate sprawl mechanics, and controlled weight distribution to stuff the shot before it develops into a completed takedown. The defender's primary objective is to prevent the attacker from completing the penetration step and establishing inside position around the legs. When the sprawl successfully stops forward momentum, the defender must immediately transition to an advantageous position such as front headlock control rather than simply returning to neutral standing where the attacker can re-shoot. Reading the attacker's setup cues and denying the initial angle through proactive hip positioning and frame management creates the foundation for successful takedown defense at all levels of competition.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Bottom)
+
+**Other side**: [[Transitions/Takedown from Bottom/Attacker|Takedown from Bottom as the attacker]] · **Both sides**: [[Transitions/Takedown from Bottom|Takedown from Bottom]]
 
 </section>
 

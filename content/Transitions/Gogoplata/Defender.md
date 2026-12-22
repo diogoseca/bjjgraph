@@ -165,7 +165,8 @@ description: "How to defend against Gogoplata in BJJ. Recognition cues, defensiv
       "thumbnailUrl": "https://i.ytimg.com/vi/ROgt8e30a3s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ROgt8e30a3s",
       "url": "https://www.youtube.com/watch?v=ROgt8e30a3s",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2012-08-26T05:47:43-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The defense timeline is critically compressed compared to most submission escape
 Strategically, the best Gogoplata defense happens before the position is fully established. Recognizing the setup during the foot-threading phase from Mission Control and addressing it with posture recovery or arm extraction is far more effective than defending a locked Gogoplata. Defenders who understand the Rubber Guard attack chain can preemptively shut down Gogoplata entries by maintaining posture integrity and preventing the opponent from achieving the deep overhook control that precedes the shin-across-throat position. When caught, the defender must balance urgency with technical precision - panicked movements typically tighten the choke or expose alternative submissions.
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Mission Control]] (Bottom)
+
+**Other side**: [[Transitions/Gogoplata/Attacker|Gogoplata as the attacker]] · **Both sides**: [[Transitions/Gogoplata|Gogoplata]]
 
 </section>
 

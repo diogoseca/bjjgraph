@@ -51,7 +51,8 @@ description: "Master the triangle setup from Diamond Guard in BJJ. Convert overh
       "thumbnailUrl": "https://i.ytimg.com/vi/8Ur9ZQekGXo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8Ur9ZQekGXo",
       "url": "https://www.youtube.com/watch?v=8Ur9ZQekGXo",
-      "duration": "PT76S"
+      "duration": "PT76S",
+      "uploadDate": "2024-01-12T16:57:42-08:00"
     }
   ]
 }

@@ -185,7 +185,8 @@ description: "How to execute Back Take from 50-50 in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/i5KlsZLgKGs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/i5KlsZLgKGs",
       "url": "https://www.youtube.com/watch?v=i5KlsZLgKGs",
-      "duration": "PT22S"
+      "duration": "PT22S",
+      "uploadDate": "2020-05-17T12:20:19-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Back Take from 50-50 in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/gRTPtnZgdKA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gRTPtnZgdKA",
       "url": "https://www.youtube.com/watch?v=gRTPtnZgdKA",
-      "duration": "PT37S"
+      "duration": "PT37S",
+      "uploadDate": "2022-02-08T19:35:52-08:00"
     }
   ]
 }
@@ -214,6 +216,8 @@ From the 50-50 position, the back take becomes available when your opponent succ
 This technique has become increasingly important in high-level competition as leg lock defense has improved. Rather than engaging in prolonged heel hook battles, skilled practitioners use the back take threat to create a dilemma: defend your heel aggressively and expose your back, or maintain back defense and risk the leg attack. This strategic layer makes the back take from 50-50 essential knowledge for anyone serious about leg lock systems.
 
 **From Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
+
+**Other side**: [[Transitions/Back Take from 50-50/Defender|Back Take from 50-50 as the defender]] · **Both sides**: [[Transitions/Back Take from 50-50|Back Take from 50-50]]
 
 </section>
 

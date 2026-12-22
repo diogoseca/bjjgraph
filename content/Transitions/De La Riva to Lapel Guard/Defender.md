@@ -146,6 +146,8 @@ The highest-percentage defense keeps your posture and base such that your oppone
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard]] (Bottom)
 
+**Other side**: [[Transitions/De La Riva to Lapel Guard/Attacker|De La Riva to Lapel Guard as the attacker]] · **Both sides**: [[Transitions/De La Riva to Lapel Guard|De La Riva to Lapel Guard]]
+
 </section>
 
 

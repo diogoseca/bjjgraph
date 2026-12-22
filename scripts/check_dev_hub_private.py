@@ -11,7 +11,7 @@ and that it ships none of its bytes in the app. This gate fails NAMING THE OFFEN
 half of that rule.
 
 BUILT:
-  1. No link to /dev from any built page outside dev/ (every *.html), the sitemap, llms.txt, the feeds, the share page
+  1. No link to /dev from any built page outside dev/ (every *.html), the sitemap, its index and the index's files, llms.txt, the feeds, the share page
      (l.html, l-manifest.json), the agent-discovery export (markdown/, site-index.json, openapi.json, api.md, auth.md,
      .well-known/, _routes.json), the web manifest, or a _redirects rule's TARGET.
   2. Not in the app: no file under static/neural/ (the bundle and every payload it fetches) links to /dev or carries
@@ -166,7 +166,8 @@ def check_built(public: Path, min_pages: int = MIN_PAGES, payload_walk=None, for
     named = ["sitemap.xml", "index.xml", "llms.txt", "l.html", "l-manifest.json", "site-index.json", "openapi.json",
              "api.md", "auth.md", "_routes.json", "manifest.webmanifest"]
     surfaces = [public / n for n in named if (public / n).is_file()]
-    for must in ("sitemap.xml", "llms.txt", "l.html"):
+    surfaces += sorted(public.glob("sitemap-*.xml"))  # sitemap-index.xml and one file per family (scripts/split_sitemap.py)
+    for must in ("sitemap.xml", "sitemap-index.xml", "llms.txt", "l.html"):
         need((public / must).is_file(), f"{must}: missing from the built tree")
     surfaces += sorted(p for p in (public / ".well-known").rglob("*") if p.is_file()) if (public / ".well-known").is_dir() else []
     mirror = sorted(p for p in (public / "markdown").rglob("*") if p.is_file()) if (public / "markdown").is_dir() else []

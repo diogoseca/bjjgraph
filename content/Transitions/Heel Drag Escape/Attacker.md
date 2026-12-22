@@ -191,7 +191,8 @@ description: "Learn to execute the Heel Drag Escape from mount with precise heel
       "thumbnailUrl": "https://i.ytimg.com/vi/KirbkTs_Bk4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KirbkTs_Bk4",
       "url": "https://www.youtube.com/watch?v=KirbkTs_Bk4",
-      "duration": "PT29S"
+      "duration": "PT29S",
+      "uploadDate": "2013-07-24T03:45:11-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Learn to execute the Heel Drag Escape from mount with precise heel
 The Heel Drag Escape from mount leverages precise foot mechanics to bypass the opponent's core base structure, targeting their foot placement rather than their weight distribution. As the bottom mount player, your primary objective is to hook the top player's near foot with your heel and drag it across your centerline to establish half guard. This technique excels in situations where explosive bridge escapes are unavailable or have been defended, offering a low-energy alternative that can be executed repeatedly without significant fatigue. The heel drag's effectiveness increases when combined with other escape attempts, as the opponent's defensive adjustments to block bridges or elbow escapes often create the exact foot positioning that makes the heel drag possible. Mastering this escape transforms mount defense from a desperate survival situation into a methodical positional recovery process.
 
 **From Position**: [[Positions/Mount]] (Bottom)
+
+**Other side**: [[Transitions/Heel Drag Escape/Defender|Heel Drag Escape as the defender]] · **Both sides**: [[Transitions/Heel Drag Escape|Heel Drag Escape]]
 
 </section>
 

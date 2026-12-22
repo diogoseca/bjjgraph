@@ -170,7 +170,8 @@ description: "Master Crucifix Top in BJJ. Dominant arm-trapping control with sys
       "thumbnailUrl": "https://i.ytimg.com/vi/-Vmyjv8-WFw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-Vmyjv8-WFw",
       "url": "https://www.youtube.com/watch?v=-Vmyjv8-WFw",
-      "duration": "PT75S"
+      "duration": "PT75S",
+      "uploadDate": "2022-11-18T02:00:00-08:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ Crucifix Top Position represents the pinnacle of arm isolation control in Brazil
 From a strategic perspective, Crucifix Top represents the systematic application of weapons denial—by controlling both of the opponent's primary defensive tools simultaneously, the top player creates a scenario where submissions become virtually inevitable. The position offers access to high-percentage rear naked chokes, armbars, and various arm attacks while maintaining positional dominance that requires minimal energy to hold. In competition settings, achieving full crucifix control often signals the end of the match, as escape rates drop significantly even at the highest levels.
 
 Mastery of Crucifix Top requires understanding precise weight distribution to prevent rolling escapes, maintaining constant pressure on both trapped arms, and the ability to transition smoothly between submission attempts without releasing core positional controls. The position can be entered from back control, turtle attacks, failed guard passes, or scrambles where arm isolation opportunities present themselves. Advanced practitioners use the crucifix not only as a finishing position but as a control platform that creates psychological pressure and forces opponents into defensive errors that open additional attack opportunities.
+
+**Other side**: [[Positions/Crucifix/Bottom|Crucifix from the bottom]] · **Both sides**: [[Positions/Crucifix|Crucifix]]
 
 </section>
 
@@ -264,13 +267,13 @@ Mastery of Crucifix Top requires understanding precise weight distribution to pr
 <p class="section-subtitle">What should you do from Crucifix (Top)?</p>
 
 **If opponent is flat on back with both arms fully controlled and neck exposed:**
-- Execute **[[Submissions/Rear Naked Choke/Attacker|Rear Naked Choke]]** → [[game-over]] (Probability: 85%)
+- Execute **[[Submissions/Rear Naked Choke|Rear Naked Choke]]** → [[game-over]] (Probability: 85%)
 - Execute **[[Submissions/Neck Crank/from Twister Control/Attacker|Neck Crank from Twister Control]]** → [[game-over]] (Probability: 80%)
 
 
 **If opponent tucks chin and defends neck aggressively:**
 - Execute **[[Transitions/Armbar on Free Arm/Attacker|Armbar on Free Arm]]** → [[game-over]] (Probability: 75%)
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[game-over]] (Probability: 70%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[game-over]] (Probability: 70%)
 
 
 **If opponent creates space and begins to extract trapped arm:**
@@ -279,7 +282,7 @@ Mastery of Crucifix Top requires understanding precise weight distribution to pr
 
 
 **If opponent attempts to roll or bridge explosively:**
-- Execute **[[Submissions/Rear Naked Choke/Attacker|Rear Naked Choke]]** → [[game-over]] (Probability: 70%)
+- Execute **[[Submissions/Rear Naked Choke|Rear Naked Choke]]** → [[game-over]] (Probability: 70%)
 - Execute **[[Transitions/Side Control to Mount/Attacker|Side Control to Mount]]** → [[Positions/Mount]] (Probability: 75%)
 
 

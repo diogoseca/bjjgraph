@@ -191,7 +191,8 @@ description: "Master crucifix maintenance from the attacker perspective. Systema
       "thumbnailUrl": "https://i.ytimg.com/vi/FEeFnztwpUQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FEeFnztwpUQ",
       "url": "https://www.youtube.com/watch?v=FEeFnztwpUQ",
-      "duration": "PT251S"
+      "duration": "PT251S",
+      "uploadDate": "2026-11-03T09:00:21-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master crucifix maintenance from the attacker perspective. Systema
 Crucifix Maintenance from the attacker's perspective involves the continuous adjustments and controls required to retain bilateral arm isolation against the opponent's escape attempts. The maintenance practitioner must simultaneously manage three control points—the leg triangle on the near arm, hand control on the far arm, and upper body pressure—while reading and preemptively countering escape movements before they develop momentum. Effective maintenance transforms the crucifix from a static hold into a dynamic control system where each micro-adjustment progressively tightens the position and creates submission opportunities. The attacker's goal is not merely to hold position but to systematically degrade the opponent's remaining escape capability until finishing becomes inevitable.
 
 **From Position**: [[Positions/Crucifix]] (Top)
+
+**Other side**: [[Transitions/Crucifix Maintenance/Defender|Crucifix Maintenance as the defender]] · **Both sides**: [[Transitions/Crucifix Maintenance|Crucifix Maintenance]]
 
 </section>
 

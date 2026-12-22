@@ -157,7 +157,8 @@ description: "How to defend against the Hook Sweep from Butterfly Guard in BJJ. 
       "thumbnailUrl": "https://i.ytimg.com/vi/QOcFJHA8Pcw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QOcFJHA8Pcw?start=31",
       "url": "https://www.youtube.com/watch?v=QOcFJHA8Pcw",
-      "duration": "PT179S"
+      "duration": "PT179S",
+      "uploadDate": "2022-07-03T07:23:07-07:00"
     }
   ]
 }
@@ -176,6 +177,8 @@ Successful defense begins with recognizing the sweep setup early through tactile
 At the highest level, hook sweep defense transitions from pure survival into offensive opportunity. When the attacker commits to the sweep setup, they create brief windows of vulnerability in their guard structure. Recognizing and capitalizing on these windows through guard passes, submission entries, or positional advancement is what separates defensive competence from defensive mastery.
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard]] (Bottom)
+
+**Other side**: [[Transitions/Hook Sweep/Attacker|Hook Sweep as the attacker]] · **Both sides**: [[Transitions/Hook Sweep|Hook Sweep]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "Master executing the Shin-to-Shin Sweep in BJJ. Step-by-step guide
       "thumbnailUrl": "https://i.ytimg.com/vi/Aoe-e4AsujI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Aoe-e4AsujI?start=532",
       "url": "https://www.youtube.com/watch?v=Aoe-e4AsujI",
-      "duration": "PT1116S"
+      "duration": "PT1116S",
+      "uploadDate": "2022-02-24T20:22:08-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master executing the Shin-to-Shin Sweep in BJJ. Step-by-step guide
 Executing the Shin-to-Shin Sweep requires precise coordination of three biomechanical elements: shin-driven elevation through the perpendicular connection, upper body pulling to break opponent's posture, and explosive hip extension to generate sweeping force. The attacker must read the opponent's weight distribution to select the optimal sweep direction — directly backward when weight is centered, or laterally when weight shifts to one side. The sweep's effectiveness depends heavily on timing the explosive phase to coincide with the opponent's forward weight commitment, turning their own pressure into the momentum that completes the technique. Mastery involves developing sensitivity to weight shifts through the shin connection, establishing dominant grips before initiating the sweep, and maintaining sweep pressure even during partial success to prevent the opponent from recovering base.
 
 **From Position**: [[Positions/Shin-to-Shin Guard]] (Bottom)
+
+**Other side**: [[Transitions/Shin-to-Shin Sweep/Defender|Shin-to-Shin Sweep as the defender]] · **Both sides**: [[Transitions/Shin-to-Shin Sweep|Shin-to-Shin Sweep]]
 
 </section>
 

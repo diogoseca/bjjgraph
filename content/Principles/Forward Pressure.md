@@ -157,7 +157,8 @@ description: "Forward pressure uses connected weight and movement to take space,
       "description": "Forward Pressure film study: Using your head to create passing pressure.",
       "thumbnailUrl": "https://i.ytimg.com/vi/_ADiyj3T7nw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_ADiyj3T7nw",
-      "url": "https://www.youtube.com/watch?v=_ADiyj3T7nw"
+      "url": "https://www.youtube.com/watch?v=_ADiyj3T7nw",
+      "uploadDate": "2022-06-09T13:10:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Forward pressure uses connected weight and movement to take space,
       "thumbnailUrl": "https://i.ytimg.com/vi/mzAgY0QUtnc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mzAgY0QUtnc",
       "url": "https://www.youtube.com/watch?v=mzAgY0QUtnc",
-      "duration": "PT785S"
+      "duration": "PT785S",
+      "uploadDate": "2021-02-13T08:58:34-08:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Forward pressure uses connected weight and movement to take space,
       "thumbnailUrl": "https://i.ytimg.com/vi/OdscGUlottI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OdscGUlottI",
       "url": "https://www.youtube.com/watch?v=OdscGUlottI",
-      "duration": "PT761S"
+      "duration": "PT761S",
+      "uploadDate": "2022-09-27T09:00:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Forward pressure uses connected weight and movement to take space,
       "thumbnailUrl": "https://i.ytimg.com/vi/GZbesQUVTao/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GZbesQUVTao",
       "url": "https://www.youtube.com/watch?v=GZbesQUVTao",
-      "duration": "PT15S"
+      "duration": "PT15S",
+      "uploadDate": "2022-06-16T11:49:36-07:00"
     }
   ]
 }

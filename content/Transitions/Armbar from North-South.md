@@ -51,7 +51,8 @@ description: "Master the Armbar from North-South in BJJ. Complete guide covering
       "thumbnailUrl": "https://i.ytimg.com/vi/Ajwkkwl2dzY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ajwkkwl2dzY",
       "url": "https://www.youtube.com/watch?v=Ajwkkwl2dzY",
-      "duration": "PT39S"
+      "duration": "PT39S",
+      "uploadDate": "2017-01-07T21:57:16-08:00"
     }
   ]
 }

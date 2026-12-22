@@ -165,7 +165,8 @@ description: "How to defend against Morote Seoi Nage in BJJ. Recognition cues, d
       "thumbnailUrl": "https://i.ytimg.com/vi/qEE09xFbu8I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qEE09xFbu8I",
       "url": "https://www.youtube.com/watch?v=qEE09xFbu8I",
-      "duration": "PT28S"
+      "duration": "PT28S",
+      "uploadDate": "2022-12-29T13:46:31-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against Morote Seoi Nage in BJJ. Recognition cues, d
 Defending Morote Seoi Nage requires early recognition, strong posture management, and decisive counter-action during the narrow window before the thrower completes their rotation. Because this throw relies on bilateral sleeve control and deep hip entry, the defender's primary objective is to deny the kuzushi phase by maintaining upright posture and resisting the forward pull. If the entry begins, the defender must immediately address the hip loading by sprawling, circling away from the rotation, or blocking the thrower's hip turn with their own hip pressure. The defensive hierarchy prioritizes preventing the throw completion first, recovering neutral standing position second, and capitalizing on the thrower's compromised posture for counter-attacks third. Understanding the mechanical sequence of Morote Seoi Nage allows you to identify which phase the attacker is in and apply the highest-percentage defensive response for that specific moment.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Morote Seoi Nage/Attacker|Morote Seoi Nage as the attacker]] · **Both sides**: [[Transitions/Morote Seoi Nage|Morote Seoi Nage]]
 
 </section>
 

@@ -165,7 +165,8 @@ description: "How to defend against the Inverted Triangle in BJJ. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/AptNwQLD_EQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AptNwQLD_EQ?start=28",
       "url": "https://www.youtube.com/watch?v=AptNwQLD_EQ",
-      "duration": "PT117S"
+      "duration": "PT117S",
+      "uploadDate": "2012-02-21T19:30:48-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against the Inverted Triangle in BJJ. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/EaZA0UUXIq8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EaZA0UUXIq8?start=56",
       "url": "https://www.youtube.com/watch?v=EaZA0UUXIq8",
-      "duration": "PT186S"
+      "duration": "PT186S",
+      "uploadDate": "2013-09-18T06:34:25-07:00"
     }
   ]
 }
@@ -192,6 +194,8 @@ Defending the Inverted Triangle requires understanding that this attack exploits
 The defensive hierarchy mirrors standard triangle defense principles but with critical adjustments for the reversed angle. First priority is preventing the rotation from completing by recovering posture and creating distance during the transition. Second priority is extracting your trapped arm before the new configuration locks in. Third priority, if caught in the completed inverted triangle, is addressing the choking angle by squaring your hips and working systematic escape sequences. The inverted angle creates unique challenges because many practitioners have never drilled specific defenses against it, making recognition and early intervention even more important than technical escape ability.
 
 **Opponent's Starting Position**: [[Positions/Triangle Escape Position]] (Bottom)
+
+**Other side**: [[Transitions/Inverted Triangle/Attacker|Inverted Triangle as the attacker]] · **Both sides**: [[Transitions/Inverted Triangle|Inverted Triangle]]
 
 </section>
 

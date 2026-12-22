@@ -191,7 +191,8 @@ description: "How to execute the Upa Escape from bottom mount in BJJ. Step-by-st
       "thumbnailUrl": "https://i.ytimg.com/vi/Ye08X4xjiUk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ye08X4xjiUk",
       "url": "https://www.youtube.com/watch?v=Ye08X4xjiUk",
-      "duration": "PT38S"
+      "duration": "PT38S",
+      "uploadDate": "2022-02-24T20:36:42-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute the Upa Escape from bottom mount in BJJ. Step-by-st
       "thumbnailUrl": "https://i.ytimg.com/vi/dPZco4xC4vQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dPZco4xC4vQ",
       "url": "https://www.youtube.com/watch?v=dPZco4xC4vQ",
-      "duration": "PT68S"
+      "duration": "PT68S",
+      "uploadDate": "2020-09-10T11:31:31-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "How to execute the Upa Escape from bottom mount in BJJ. Step-by-st
 The Upa Escape from the attacker's perspective is the art of converting the most disadvantageous ground position into an immediate reversal through precise biomechanics and timing. As the person executing the escape, you must identify the correct side to attack based on your opponent's weight distribution, secure simultaneous arm and leg traps that eliminate their posting ability, then deliver an explosive rotational bridge that converts your hip extension power into angular momentum sufficient to roll them over your shoulder. The technique rewards practitioners who develop sensitivity to weight shifts and commitment patterns from the mounted opponent, allowing them to time the explosion for the precise moment when the opponent's base is weakest — typically when they reach forward for grips or submissions. Mastery of the upa requires developing explosive hip power through drilling, understanding the 45-degree bridge angle that prevents posting, and maintaining tight body-to-body connection throughout the roll to prevent the opponent from disengaging or taking the back during the transition.
 
 **From Position**: [[Positions/Mount]] (Bottom)
+
+**Other side**: [[Transitions/Upa Escape/Defender|Upa Escape as the defender]] · **Both sides**: [[Transitions/Upa Escape|Upa Escape]]
 
 </section>
 

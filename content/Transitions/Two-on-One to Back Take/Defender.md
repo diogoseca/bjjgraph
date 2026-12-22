@@ -165,7 +165,8 @@ description: "How to defend against Two-on-One to Back Take in BJJ. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/r5oJK-OE8rU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/r5oJK-OE8rU",
       "url": "https://www.youtube.com/watch?v=r5oJK-OE8rU",
-      "duration": "PT116S"
+      "duration": "PT116S",
+      "uploadDate": "2023-07-27T18:41:45-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against Two-on-One to Back Take in BJJ. Recognition 
 Defending the two-on-one to back take requires immediate recognition that your arm has been isolated and your opponent now holds a significant mechanical advantage. The moment both of their hands control one of your arms, you are in a deteriorating position where every second of inaction allows them to improve their angle and access your back. Your defensive priorities must follow a strict hierarchy: first strip or neutralize the controlling grips before they can generate the cross-body pull, then re-square your hips to face them directly, and finally re-establish your own clinch grips to return to a neutral exchange. The critical understanding is that once the cross-body pull has rotated your shoulders, defensive options diminish rapidly, making early recognition and immediate grip fighting the most important defensive skill. Passive defense or delayed reactions consistently result in back exposure.
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Top)
+
+**Other side**: [[Transitions/Two-on-One to Back Take/Attacker|Two-on-One to Back Take as the attacker]] · **Both sides**: [[Transitions/Two-on-One to Back Take|Two-on-One to Back Take]]
 
 </section>
 

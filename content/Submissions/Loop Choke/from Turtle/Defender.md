@@ -165,7 +165,8 @@ description: "How to defend the Loop Choke from Turtle in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/eAQ7cCGdVXk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eAQ7cCGdVXk",
       "url": "https://www.youtube.com/watch?v=eAQ7cCGdVXk",
-      "duration": "PT224S"
+      "duration": "PT224S",
+      "uploadDate": "2018-12-03T08:30:44-08:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending the loop choke from turtle requires immediate recognition and proactiv
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
+
+**Other side**: [[Submissions/Loop Choke/from Turtle/Attacker|Loop Choke from Turtle as the attacker]] · **Both sides**: [[Submissions/Loop Choke/from Turtle|Loop Choke from Turtle]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "How to attack from Turtle top in BJJ. Systematic back take entries
       "thumbnailUrl": "https://i.ytimg.com/vi/JTw40IV1QlU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JTw40IV1QlU",
       "url": "https://www.youtube.com/watch?v=JTw40IV1QlU",
-      "duration": "PT25S"
+      "duration": "PT25S",
+      "uploadDate": "2015-04-13T14:23:28-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to attack from Turtle top in BJJ. Systematic back take entries
 As the top player attacking turtle, your objective is converting positional advantage into back control, submission entries, or superior pin positions before the defender can escape. The turtle top position is inherently time-sensitive because the defender is actively working granby rolls, sit-throughs, and technical standups to recover guard or stand. Your attacking methodology follows a priority hierarchy: establish dominant upper body control through seat belt or harness grip, prevent the defender's hips from moving through chest pressure and weight distribution, then systematically insert hooks or transition to front headlock attacks based on the defender's reactions. The most common error at this position is rushing hook insertion before securing upper body control, which allows the defender to spin out or sit through. Patient grip establishment followed by explosive positional advancement yields the highest conversion rate from turtle to back control.
 
 **From Position**: [[Positions/Turtle]] (Top)
+
+**Other side**: [[Transitions/Turtle Attack Sequence/Defender|Turtle Attack Sequence as the defender]] · **Both sides**: [[Transitions/Turtle Attack Sequence|Turtle Attack Sequence]]
 
 </section>
 

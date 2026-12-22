@@ -191,7 +191,8 @@ description: "Complete guide to executing the Transition to Shoulder of Justice 
       "thumbnailUrl": "https://i.ytimg.com/vi/PjFg8gFVPpQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PjFg8gFVPpQ",
       "url": "https://www.youtube.com/watch?v=PjFg8gFVPpQ",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2022-06-15T08:01:48-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete guide to executing the Transition to Shoulder of Justice 
 As the attacker executing the Transition to Shoulder of Justice, your objective is to convert standard side control into a concentrated pressure position that breaks your opponent's defensive structure and creates a cascading dilemma system. The transition requires precise shoulder angle adjustment, maintained hip connection, and continuous base management throughout the movement. The key mechanical insight is that you are redirecting your pressure from distributed chest weight into a focused point of contact through your shoulder blade into the opponent's jaw. This is not a dramatic positional change but rather a refinement of your existing control that dramatically increases offensive potency. Every detail matters: the angle of your shoulder blade, the depth of your hip connection, the position of your controlling hands, and the timing of your chest walk-up. When executed correctly, your opponent will feel the transition as a sudden escalation of discomfort that forces immediate defensive reactions, each of which opens specific offensive pathways for you to exploit.
 
 **From Position**: [[Positions/Side Control]] (Top)
+
+**Other side**: [[Transitions/Side Control to Shoulder of Justice/Defender|Side Control to Shoulder of Justice as the defender]] · **Both sides**: [[Transitions/Side Control to Shoulder of Justice|Side Control to Shoulder of Justice]]
 
 </section>
 

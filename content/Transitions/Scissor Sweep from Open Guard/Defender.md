@@ -157,7 +157,8 @@ description: "Learn to defend and counter the Scissor Sweep from Open Guard in B
       "thumbnailUrl": "https://i.ytimg.com/vi/Ke2QNnPRrWQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ke2QNnPRrWQ",
       "url": "https://www.youtube.com/watch?v=Ke2QNnPRrWQ",
-      "duration": "PT37S"
+      "duration": "PT37S",
+      "uploadDate": "2018-02-27T16:44:29-08:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Learn to defend and counter the Scissor Sweep from Open Guard in B
 Defending the Scissor Sweep from Open Guard requires early recognition of the setup grips and immediate corrective action before the scissoring motion begins. The sweep becomes exponentially harder to defend once the attacker establishes their shin across your midsection and begins the lateral rotation, making early intervention the primary defensive strategy. Effective defense prioritizes posture maintenance to prevent the collar grip from breaking your alignment, base widening to resist the lateral topple, and strategic weight distribution that denies the mechanical advantage the scissoring legs create. Understanding the sweep's mechanics from the defender's perspective reveals multiple intervention points where small postural adjustments or grip strips completely neutralize the technique before it can develop. At the purple and brown belt level, defending the scissor sweep should transition seamlessly into guard passing opportunities, using the attacker's committed leg position as a vulnerability to exploit during the recovery window.
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Bottom)
+
+**Other side**: [[Transitions/Scissor Sweep from Open Guard/Attacker|Scissor Sweep from Open Guard as the attacker]] · **Both sides**: [[Transitions/Scissor Sweep from Open Guard|Scissor Sweep from Open Guard]]
 
 </section>
 

@@ -185,7 +185,8 @@ description: "How to execute Americana from Mount in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/GX1fk0p0lwc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GX1fk0p0lwc",
       "url": "https://www.youtube.com/watch?v=GX1fk0p0lwc",
-      "duration": "PT211S"
+      "duration": "PT211S",
+      "uploadDate": "2012-03-06T19:10:25-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Americana from Mount in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/N-bZMbI2jSo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/N-bZMbI2jSo",
       "url": "https://www.youtube.com/watch?v=N-bZMbI2jSo",
-      "duration": "PT110S"
+      "duration": "PT110S",
+      "uploadDate": "2023-01-06T09:00:16-08:00"
     }
   ]
 }
@@ -215,6 +217,8 @@ The Americana from Mount serves as a cornerstone technique in any top game arsen
 
 **From Position**: [[Positions/Mount]] (Top)
 
+
+**Other side**: [[Submissions/Americana/from Mount/Defender|Americana from Mount as the defender]] · **Both sides**: [[Submissions/Americana/from Mount|Americana from Mount]]
 
 </section>
 

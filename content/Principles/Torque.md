@@ -157,7 +157,8 @@ description: "Use controlled contact, body rotation, and lever position to redir
       "description": "Torque film study: Three Kimura finishing mechanics.",
       "thumbnailUrl": "https://i.ytimg.com/vi/Xtwg59n7Yls/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Xtwg59n7Yls",
-      "url": "https://www.youtube.com/watch?v=Xtwg59n7Yls"
+      "url": "https://www.youtube.com/watch?v=Xtwg59n7Yls",
+      "uploadDate": "2025-10-20T12:22:05-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Use controlled contact, body rotation, and lever position to redir
       "thumbnailUrl": "https://i.ytimg.com/vi/ciV2utFcCPw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ciV2utFcCPw",
       "url": "https://www.youtube.com/watch?v=ciV2utFcCPw",
-      "duration": "PT186S"
+      "duration": "PT186S",
+      "uploadDate": "2021-05-27T05:26:39-07:00"
     }
   ]
 }

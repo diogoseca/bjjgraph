@@ -191,7 +191,8 @@ description: "Execute the Z-Guard Sweep in BJJ. Complete attacker guide covering
       "thumbnailUrl": "https://i.ytimg.com/vi/oRHnXDK-xYE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oRHnXDK-xYE",
       "url": "https://www.youtube.com/watch?v=oRHnXDK-xYE",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2020-05-08T17:25:19-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Execute the Z-Guard Sweep in BJJ. Complete attacker guide covering
 The Z-Guard Sweep attacker operates from Z-Guard bottom using the elevated knee shield as the primary sweeping lever combined with far-side grip control to topple the opponent toward side control. This technique is distinguished from the underhook-based sweep by its reliance on the push-pull dynamic between the knee shield extension and upper body pulling grips, making it available in situations where the underhook battle is contested. The attacker must establish proper angle, secure far-side control to eliminate the opponent's posting ability, time the sweep with the opponent's forward pressure, and commit fully to the extension and follow-through to complete the sweep to top position. Success demands coordinating multiple body systems simultaneously: the knee shield extends forcefully, the gripping hand pulls the opponent's upper body across, the hips drive laterally, and the bottom hook maintains the trapped leg as the fulcrum point.
 
 **From Position**: [[Positions/Z-Guard]] (Bottom)
+
+**Other side**: [[Transitions/Z-Guard Sweep/Defender|Z-Guard Sweep as the defender]] · **Both sides**: [[Transitions/Z-Guard Sweep|Z-Guard Sweep]]
 
 </section>
 

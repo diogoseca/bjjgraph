@@ -191,7 +191,8 @@ description: "Learn to defend Vaporizer sweeps from top position. Step-by-step g
       "thumbnailUrl": "https://i.ytimg.com/vi/0urKvFXZ4FU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0urKvFXZ4FU",
       "url": "https://www.youtube.com/watch?v=0urKvFXZ4FU",
-      "duration": "PT724S"
+      "duration": "PT724S",
+      "uploadDate": "2014-04-03T21:53:02-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Learn to defend Vaporizer sweeps from top position. Step-by-step g
 The Defend Vaporizer Sweep attacker is the top player caught in the Vaporizer position who must neutralize the bottom player's sweep attempts while systematically clearing the lockdown entanglement. This requires coordinated defensive responses across multiple threat vectors including the Old School sweep, rolling back takes, and Electric Chair transitions. The attacker must manage their base width, shoulder pressure placement, and hip positioning simultaneously to deny the bottom player the momentum and leverage needed for sweep completion. Success depends on recognizing which specific sweep is being attempted, applying the precise countermeasure at the optimal timing window, and then transitioning into lockdown clearing mechanics that lead to half guard top extraction. The defensive mindset must be active rather than passive, using controlled adjustments and constant pressure rather than explosive reactions that create the space the bottom player needs for their attacks.
 
 **From Position**: [[Positions/Vaporizer]] (Top)
+
+**Other side**: [[Transitions/Defend Vaporizer Sweep/Defender|Defend Vaporizer Sweep as the defender]] · **Both sides**: [[Transitions/Defend Vaporizer Sweep|Defend Vaporizer Sweep]]
 
 </section>
 

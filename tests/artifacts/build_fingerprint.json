@@ -1,26 +1,15 @@
 {
  "_meta": {
-  "app_provenance": {
-   "command": "npm run regenerate:neural",
-   "esbuild": "0.27.0",
-   "git_head": "e6066605ad59be19975cf4526dd73444df0f0adb",
-   "inputs": {
-    "tree": "b329364acbb12819fb409d6949a4665f8984c155"
-   },
-   "package_version": "1.409.0",
-   "rows_from": "neural/dist",
-   "schema": "app-assets-rebuild-v2"
-  },
-  "capture_tree": "/home/user/bjj-orchestrator/golden/pr-link1-938ef0eb1/pr-link1-938ef0eb1",
+  "capture_tree": "/home/user/bjj-orchestrator/golden/pr-video-6e6785ed1/pr-video-6e6785ed1",
   "content_provenance": {
-   "capture_git_head": "938ef0eb1a4f52f45176a3286f26d5968749dcaf",
-   "capture_id": "7f3219c115f04e2c808eaf701e98c0fd",
+   "capture_git_head": "6e6785ed1a7e71bc69871b952bfeadee61ca7920",
+   "capture_id": "2cfd85f80f76432aadbb9b4318f494c5",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
-   "content_files": 6331,
-   "content_md": 4549,
+   "content_files": 6323,
+   "content_md": 4541,
    "content_scope": "content-excluding-obsidian-v1",
-   "content_tree": "2d30d80d52a45ac60606f46278248b12b4e36af0",
+   "content_tree": "0d2e50676b1d99ae37bec2c3a205157311f9ca0d",
    "dirty_paths_end": [],
    "dirty_paths_start": [],
    "environment_assertions": {
@@ -44,12 +33,12 @@
     }
    },
    "output_identity": {
-    "files": 16345,
-    "sha256": "1136311670f74175e1c7ff8b00ec85f2c46c3db44fedf97697c28a5abcbdb0e4"
+    "files": 16339,
+    "sha256": "167c6da4d4bf04656e935da8174860f32192c633f64acd7959bc26b78b03d770"
    },
    "output_roots": [
-    "/home/user/bjj-orchestrator/qz/cap-link1/source/public",
-    "/home/user/bjj-orchestrator/golden/pr-link1-938ef0eb1/pr-link1-938ef0eb1"
+    "/home/user/bjj-orchestrator/qz/cap-video/source/public",
+    "/home/user/bjj-orchestrator/golden/pr-video-6e6785ed1/pr-video-6e6785ed1"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"
@@ -61,8 +50,8 @@
   "count": 15,
   "files": {
    "static/neural/app/belt-art.js": {
-    "bytes": 6096,
-    "sha256": "8789655330e719658ddf37bf9f2f0bc33075c57b4cbf7b918f10d60f480337be"
+    "bytes": 6747,
+    "sha256": "c66a55e54023a97d8ab4ead7c52f51120f4986295abc868e972045eb1a38ade9"
    },
    "static/neural/app/choice-values.js": {
     "bytes": 17944,
@@ -70,21 +59,21 @@
    },
    "static/neural/app/game-model.worker.js": {
     "bytes": 2869,
-    "sha256": "5f0cc2199c5c8e449442acd0d69f86ac9a9f4f9ec93e1a45775d99b25b62103a"
+    "sha256": "4db7d65b36019b9791d470f798f54b47cc3ebb63a1edd473e5b271bbfb6f4083"
    },
    "static/neural/app/game-study.js": {
     "bytes": 78851,
-    "sha256": "c3bcf62fa07881d209f9f0dd7c1ba935b7bfa61db64ffd2bf3491e9f19470f99",
+    "sha256": "ba482de3eaf9d96442bc02bb8990c8453145001e96029cda19f9b344bc490a3d",
     "version_token": "normalised"
    },
    "static/neural/app/game-study.worker.js": {
     "bytes": 112379,
-    "sha256": "08473044592556355c5f0b9d1003dcb33e4cbfe50952b1ebc0efa6c6884e7fd2",
+    "sha256": "207dbe18591c7db7dedd9ae4223a880955b231c015dfcfab27e8ff2d3e764b61",
     "version_token": "normalised"
    },
    "static/neural/app/game-values.js": {
     "bytes": 27361,
-    "sha256": "cbecaa383ba004e3e102832fb3b9a0510be8314ab8e04a64bc3decf65c9234a2",
+    "sha256": "0ab177d48c0c2f7817fe516194c38afbdd612cd74deba85801bf48a6933f5c25",
     "version_token": "normalised"
    },
    "static/neural/app/game-worker-core-8fb4c67157d70782121019ffbc7f87e314d074d425c0f16df7c9ac919deb3f75.js": {
@@ -100,17 +89,17 @@
     "sha256": "ec8f567a6f736239dab612a393d9026a4a3770821fb42b572bf9523cadb58951"
    },
    "static/neural/app/neural.css": {
-    "bytes": 68323,
-    "sha256": "4014a79cf8f17a3f3c4070860b558f38b8ecb9405c9e36afcb538f0fdc12828c"
+    "bytes": 68119,
+    "sha256": "7699ac471be4238291f2b74d8ef742ad678c7fb4627acb76f248fedadf93db91"
    },
    "static/neural/app/neural.js": {
-    "bytes": 826933,
-    "sha256": "0d4bb052a900fb95cddd6dfffb63d3e7b251960c07460dfe2186dfd5ab1a67f6",
+    "bytes": 825347,
+    "sha256": "e8b4c76b5f2cbe2852f80c6098ec47f33741a3012c1eccd9372e769501013266",
     "version_token": "normalised"
    },
    "static/neural/app/reader.js": {
-    "bytes": 54171,
-    "sha256": "7c2080543158288e5a56d25609017630995a431903d656ed3516e2e056a692ae"
+    "bytes": 57350,
+    "sha256": "bff0c5ed929dc9967679ee714425abee96bbb490dc46126711e270093db8659d"
    },
    "static/neural/app/reading.css": {
     "bytes": 13428,
@@ -151,46 +140,46 @@
   "binary": 7,
   "css": 5,
   "gzip": 1,
-  "html": 6132,
+  "html": 6124,
   "js": 16,
   "json_opaque": 4990,
   "json_semantic": 5,
-  "text_opaque": 4614,
+  "text_opaque": 4606,
   "text_semantic": 7,
-  "xml": 2
+  "xml": 13
  },
  "by_dir": {
   ".well-known": 2,
-  "<root>": 31,
+  "<root>": 42,
   "Learning": 27,
-  "Positions": 541,
+  "Positions": 533,
   "Principles": 64,
   "Submissions": 1284,
   "Systems": 84,
   "Transitions": 4045,
-  "markdown": 4547,
+  "markdown": 4539,
   "static": 5081,
   "tags": 73
  },
  "census": {
-  "article_headings": 90044,
-  "article_links": 194162,
-  "files": 15779,
+  "article_headings": 89886,
+  "article_links": 199099,
+  "files": 15774,
   "gzip_files": 1,
-  "head_links": 49132,
-  "html_pages": 6132,
-  "jsonld_blocks": 31104,
-  "meta_tags": 128593,
-  "outside_links": 144984,
-  "pages_with_article": 6131,
-  "pages_with_canonical": 6132,
-  "pages_with_description": 6131,
-  "pages_with_og_title": 6131,
-  "pages_with_outside_links": 6131,
-  "pages_with_title": 6132,
+  "head_links": 49068,
+  "html_pages": 6124,
+  "jsonld_blocks": 31056,
+  "meta_tags": 128432,
+  "outside_links": 144754,
+  "pages_with_article": 6123,
+  "pages_with_canonical": 6124,
+  "pages_with_description": 6123,
+  "pages_with_og_title": 6123,
+  "pages_with_outside_links": 6123,
+  "pages_with_title": 6124,
   "semantic_json": 5,
   "semantic_text": 7,
-  "semantic_xml": 2,
+  "semantic_xml": 13,
   "static_files": 5081
  },
  "distinct_values": {
@@ -199,58 +188,58 @@
  },
  "jsonld_types": {
   "Article": 26,
-  "BreadcrumbList": 5959,
+  "BreadcrumbList": 5951,
   "CollectionPage": 124,
   "DefinedTerm": 3075,
-  "FAQPage": 3085,
-  "HowTo": 2935,
-  "ItemList": 3871,
-  "Organization": 6131,
+  "FAQPage": 3077,
+  "HowTo": 2927,
+  "ItemList": 3863,
+  "Organization": 6123,
   "WebApplication": 2,
-  "WebPage": 5894,
+  "WebPage": 5886,
   "WebSite": 2
  },
  "markers": {
-  "body:data-current-role": 6131,
-  "body:data-slug": 6131,
-  "class:category-nav": 6131,
-  "class:popover-hint": 6131,
-  "class:search": 6131,
-  "id:page-graph-data": 4493,
-  "id:quartz-body": 6131,
-  "id:quartz-root": 6131,
-  "id:sidebar-overlay": 6131,
-  "js:__rollPositions": 6131,
-  "meta:robots": 4,
-  "tag:article": 6131,
-  "tag:footer": 6131,
-  "tag:main": 6006,
-  "tag:nav": 6131
+  "body:data-current-role": 6123,
+  "body:data-slug": 6123,
+  "class:category-nav": 6123,
+  "class:popover-hint": 6123,
+  "class:search": 6123,
+  "id:page-graph-data": 4485,
+  "id:quartz-body": 6123,
+  "id:quartz-root": 6123,
+  "id:sidebar-overlay": 6123,
+  "js:__rollPositions": 6123,
+  "meta:robots": 11,
+  "tag:article": 6123,
+  "tag:footer": 6123,
+  "tag:main": 5998,
+  "tag:nav": 6123
  },
  "meta_keys": {
-  "charset=utf-8": 6132,
+  "charset=utf-8": 6124,
   "http-equiv=refresh": 1,
-  "name=description": 6131,
-  "name=generator": 6131,
-  "name=robots": 4,
-  "name=theme-color": 6131,
-  "name=twitter:card": 6131,
-  "name=twitter:description": 6131,
-  "name=twitter:image": 6131,
-  "name=twitter:image:alt": 6131,
-  "name=twitter:title": 6131,
-  "name=viewport": 6131,
-  "property=article:modified_time": 6049,
-  "property=article:published_time": 6049,
-  "property=og:description": 6131,
-  "property=og:height": 6131,
-  "property=og:image": 6131,
-  "property=og:locale": 6131,
-  "property=og:site_name": 6131,
-  "property=og:title": 6131,
-  "property=og:type": 6131,
-  "property=og:url": 6131,
-  "property=og:width": 6131
+  "name=description": 6123,
+  "name=generator": 6123,
+  "name=robots": 11,
+  "name=theme-color": 6123,
+  "name=twitter:card": 6123,
+  "name=twitter:description": 6123,
+  "name=twitter:image": 6123,
+  "name=twitter:image:alt": 6123,
+  "name=twitter:title": 6123,
+  "name=viewport": 6123,
+  "property=article:modified_time": 6041,
+  "property=article:published_time": 6041,
+  "property=og:description": 6123,
+  "property=og:height": 6123,
+  "property=og:image": 6123,
+  "property=og:locale": 6123,
+  "property=og:site_name": 6123,
+  "property=og:title": 6123,
+  "property=og:type": 6123,
+  "property=og:url": 6123,
+  "property=og:width": 6123
  },
  "zeros": {
   "gzip_decompress_errors": 0,

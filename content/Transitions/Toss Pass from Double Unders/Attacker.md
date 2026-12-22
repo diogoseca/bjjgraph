@@ -186,6 +186,8 @@ The Toss Pass attacker operates from an already dominant double unders control p
 
 **From Position**: [[Positions/Double Unders]] (Top)
 
+**Other side**: [[Transitions/Toss Pass from Double Unders/Defender|Toss Pass from Double Unders as the defender]] · **Both sides**: [[Transitions/Toss Pass from Double Unders|Toss Pass from Double Unders]]
+
 </section>
 
 

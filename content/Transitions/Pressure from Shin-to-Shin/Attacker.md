@@ -191,7 +191,8 @@ description: "Execute the pressure pass from Shin-to-Shin Guard with systematic 
       "thumbnailUrl": "https://i.ytimg.com/vi/zYIRjM3Yjj0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zYIRjM3Yjj0?start=22",
       "url": "https://www.youtube.com/watch?v=zYIRjM3Yjj0",
-      "duration": "PT114S"
+      "duration": "PT114S",
+      "uploadDate": "2019-08-21T08:49:11-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Execute the pressure pass from Shin-to-Shin Guard with systematic 
 From the attacker's perspective, the pressure pass from Shin-to-Shin Guard requires methodical weight application that balances aggression with base maintenance. The top player must establish upper body control first, then progressively load weight through the shin connection at a downward angle to collapse the perpendicular structure. Success depends on reading the guard player's reactions in real time—recognizing when they attempt to convert your pressure into sweep entries and adjusting weight distribution accordingly. The technique rewards patience and controlled escalation over explosive force, as rushed pressure creates the exact forward momentum that skilled guard players exploit for Single Leg X and butterfly entries.
 
 **From Position**: [[Positions/Shin-to-Shin Guard]] (Top)
+
+**Other side**: [[Transitions/Pressure from Shin-to-Shin/Defender|Pressure from Shin-to-Shin as the defender]] · **Both sides**: [[Transitions/Pressure from Shin-to-Shin|Pressure from Shin-to-Shin]]
 
 </section>
 

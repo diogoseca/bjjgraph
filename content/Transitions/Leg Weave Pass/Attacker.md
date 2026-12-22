@@ -185,7 +185,8 @@ description: "Leg Weave Pass (attacker): Thread the arm through the available le
       "thumbnailUrl": "https://i.ytimg.com/vi/4LIBFmas-oE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4LIBFmas-oE",
       "url": "https://www.youtube.com/watch?v=4LIBFmas-oE",
-      "duration": "PT153S"
+      "duration": "PT153S",
+      "uploadDate": "2023-03-28T09:50:16-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Leg Weave Pass (attacker): Thread the arm through the available le
       "thumbnailUrl": "https://i.ytimg.com/vi/kQrTYXOO1To/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kQrTYXOO1To",
       "url": "https://www.youtube.com/watch?v=kQrTYXOO1To",
-      "duration": "PT22S"
+      "duration": "PT22S",
+      "uploadDate": "2021-10-23T08:51:47-07:00"
     }
   ]
 }
@@ -218,6 +220,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 Maintain hip control through the joined knees as the feet circle. Once the knee line and remaining hook are clear, transfer to the head-and-hip controls of side control; a crossface should secure the completed pin rather than replace the arm weave prematurely.
 
 **From Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Leg Weave Pass/Defender|Leg Weave Pass as the defender]] · **Both sides**: [[Transitions/Leg Weave Pass|Leg Weave Pass]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "Complete guide to executing the Old School Sweep from half guard l
       "thumbnailUrl": "https://i.ytimg.com/vi/Jnc2siD9cak/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Jnc2siD9cak",
       "url": "https://www.youtube.com/watch?v=Jnc2siD9cak",
-      "duration": "PT11S"
+      "duration": "PT11S",
+      "uploadDate": "2016-06-05T17:29:24-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete guide to executing the Old School Sweep from half guard l
 The Old School Sweep is the signature offensive technique from the Old School half guard position. As the attacker, you control the sweep through three coordinated control points: the lockdown immobilizes the opponent's trapped leg and removes their base, the deep underhook creates the rotational leverage needed to turn them, and head control prevents posting and posture recovery. The sweep demands precise timing—executing during the opponent's forward weight shift when their base is most compromised. Mastering the mechanics of circular rotation, tight chest-to-chest connection, and coordinated hip drive transforms this sweep from a brute-force technique into a high-percentage reversal that consistently lands you in mount. The key insight is that the sweep works not by overpowering the opponent but by systematically removing their structural supports until rotation becomes inevitable.
 
 **From Position**: [[Positions/Half Guard/Old School]] (Bottom)
+
+**Other side**: [[Transitions/Old School Sweep/Defender|Old School Sweep as the defender]] · **Both sides**: [[Transitions/Old School Sweep|Old School Sweep]]
 
 </section>
 

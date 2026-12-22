@@ -165,7 +165,8 @@ description: "How to defend against Back Control Maintenance in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/k-78AJwPYig/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/k-78AJwPYig",
       "url": "https://www.youtube.com/watch?v=k-78AJwPYig",
-      "duration": "PT63S"
+      "duration": "PT63S",
+      "uploadDate": "2023-05-03T17:17:28-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Back Control Maintenance in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/485wvqwlBYA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/485wvqwlBYA",
       "url": "https://www.youtube.com/watch?v=485wvqwlBYA",
-      "duration": "PT91S"
+      "duration": "PT91S",
+      "uploadDate": "2023-05-03T17:17:28-07:00"
     }
   ]
 }
@@ -194,6 +196,8 @@ The critical insight for defenders is that every maintenance adjustment the atta
 Energy management defines successful defense against back control maintenance. The attacker's strategy relies on cumulative pressure draining the defender's energy and composure over time. Defenders must resist the urge to make explosive escape attempts against fully locked control, instead using calculated movements that address specific control points. Maintaining defensive breathing, protecting the neck through structural positioning rather than muscular effort, and choosing escape moments based on the attacker's actions rather than desperation creates the conditions for successful escape to turtle or half guard.
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
+
+**Other side**: [[Transitions/Back Control Maintenance/Attacker|Back Control Maintenance as the attacker]] · **Both sides**: [[Transitions/Back Control Maintenance|Back Control Maintenance]]
 
 </section>
 

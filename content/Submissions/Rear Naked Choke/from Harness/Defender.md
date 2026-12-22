@@ -165,7 +165,8 @@ description: "Defend against the Rear Naked Choke from Harness. Learn recognitio
       "thumbnailUrl": "https://i.ytimg.com/vi/0ubZ65hvM2M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0ubZ65hvM2M?start=29",
       "url": "https://www.youtube.com/watch?v=0ubZ65hvM2M",
-      "duration": "PT153S"
+      "duration": "PT153S",
+      "uploadDate": "2025-04-10T19:17:33-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend against the Rear Naked Choke from Harness. Learn recognitio
       "thumbnailUrl": "https://i.ytimg.com/vi/ylLO80PM4zg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ylLO80PM4zg",
       "url": "https://www.youtube.com/watch?v=ylLO80PM4zg",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2022-05-11T14:45:38-07:00"
     }
   ]
 }
@@ -191,6 +193,8 @@ Defending the Rear Naked Choke from Harness demands constant vigilance and disci
 
 **Opponent's Starting Position**: [[Positions/Harness]] (Top)
 
+
+**Other side**: [[Submissions/Rear Naked Choke/from Harness/Attacker|Rear Naked Choke from Harness as the attacker]] · **Both sides**: [[Submissions/Rear Naked Choke/from Harness|Rear Naked Choke from Harness]]
 
 </section>
 

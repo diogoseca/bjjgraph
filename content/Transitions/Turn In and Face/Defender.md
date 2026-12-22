@@ -164,6 +164,8 @@ Advanced buggy choke players treat the Turn In and Face attempt as a transition 
 
 **Opponent's Starting Position**: [[Positions/Buggy Choke]] (Bottom)
 
+**Other side**: [[Transitions/Turn In and Face/Attacker|Turn In and Face as the attacker]] · **Both sides**: [[Transitions/Turn In and Face|Turn In and Face]]
+
 </section>
 
 

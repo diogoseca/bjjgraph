@@ -191,7 +191,8 @@ description: "How to execute Guillotine Counter in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/lvjRNWzKMPc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lvjRNWzKMPc",
       "url": "https://www.youtube.com/watch?v=lvjRNWzKMPc",
-      "duration": "PT27S"
+      "duration": "PT27S",
+      "uploadDate": "2014-12-26T12:30:12-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute Guillotine Counter in BJJ. Attacking perspective wi
 The Guillotine Counter attacker is the practitioner caught in the guillotine who systematically works to neutralize the choke and advance to a dominant position. This requires immediate recognition of the threat, calm execution under pressure, and a precise sequence of posture management, hand control, forward pressure, and circular movement. The attacker must resist the instinct to pull away linearly and instead commit to driving into the opponent, using their own weight and structure to collapse the mechanics that make the guillotine effective. Success depends on maintaining composure while oxygen supply may be compromised, executing each defensive step in sequence, and completing the transition fully to side control rather than stopping once the choke pressure decreases. The technique rewards practitioners who drill it to automaticity, as the window for effective defense narrows rapidly once a guillotine is locked in.
 
 **From Position**: [[Positions/Guillotine Control]] (Top)
+
+**Other side**: [[Transitions/Guillotine Counter/Defender|Guillotine Counter as the defender]] · **Both sides**: [[Transitions/Guillotine Counter|Guillotine Counter]]
 
 </section>
 

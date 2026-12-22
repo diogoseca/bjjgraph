@@ -165,7 +165,8 @@ description: "Learn to defend the High Guard to Rubber Guard transition from top
       "thumbnailUrl": "https://i.ytimg.com/vi/AvivOVuYcCk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AvivOVuYcCk",
       "url": "https://www.youtube.com/watch?v=AvivOVuYcCk",
-      "duration": "PT131S"
+      "duration": "PT131S",
+      "uploadDate": "2022-10-27T08:32:14-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Learn to defend the High Guard to Rubber Guard transition from top
 As the top player caught in your opponent's closed guard, recognizing the High Guard to Rubber Guard transition early is essential for preventing one of the most controlling bottom positions in modern grappling. Once Rubber Guard is established, your escape options narrow significantly and submission threats multiply through triangles, omoplatas, and gogoplatas. Your defensive priority is preventing the posture collapse and high guard climb that precede the leg threading action. Early intervention during the posture break or guard climb phases offers the highest probability of successfully defending this transition. Every phase you allow the bottom player to complete makes escape exponentially more difficult.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/High Guard to Rubber Guard/Attacker|High Guard to Rubber Guard as the attacker]] · **Both sides**: [[Transitions/High Guard to Rubber Guard|High Guard to Rubber Guard]]
 
 </section>
 

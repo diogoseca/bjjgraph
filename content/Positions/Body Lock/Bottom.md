@@ -170,7 +170,8 @@ description: "Defensive strategies and escape techniques when opponent has estab
       "thumbnailUrl": "https://i.ytimg.com/vi/DFXdqByRxNg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DFXdqByRxNg",
       "url": "https://www.youtube.com/watch?v=DFXdqByRxNg",
-      "duration": "PT318S"
+      "duration": "PT318S",
+      "uploadDate": "2023-03-04T08:00:14-08:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ Body Lock Bottom is a highly disadvantageous defensive position where your oppon
 From bottom, your primary objectives are breaking your opponent's locked grip, creating space to establish defensive frames, preventing your posture from breaking backward, and escaping to neutral standing position or guard. The longer you remain in this position, the more your opponent can tire you out, break your posture, and execute their preferred takedown or back take. Understanding hand fighting principles, hip positioning for creating space, and recognizing when to sit to guard versus when to fight for standing position becomes critical for effective defense.
 
 The body lock bottom position appears frequently in no-gi competition when opponents establish dominant clinch control or when you're caught during scrambles and transitions. Developing competent defenses prevents opponents from consistently taking your back or scoring takedowns, which is essential for competitive success at all levels.
+
+**Other side**: [[Positions/Body Lock/Top|Body Lock from the top]] · **Both sides**: [[Positions/Body Lock|Body Lock]]
 
 </section>
 
@@ -264,18 +267,18 @@ The body lock bottom position appears frequently in no-gi competition when oppon
 <p class="section-subtitle">What should you do from Body Lock (Bottom)?</p>
 
 **If opponent has locked grip but hasn't yet driven hip pressure:**
-- Execute **[[Post on hips and create distance/Attacker|Post on hips and create distance]]** → [[Positions/Clinch]] (Probability: 45%)
+- Execute **Post on hips and create distance** → [[Positions/Clinch]] (Probability: 45%)
 - Execute **[[Transitions/Grip Break/Attacker|Grip Break]]** → [[Positions/Clinch]] (Probability: 40%)
 
 
 **Else if opponent is driving forward pressure and breaking posture:**
 - Execute **[[Transitions/Sitting Guard Pull/Attacker|Sitting Guard Pull]]** → [[Positions/Closed Guard]] (Probability: 55%)
-- Execute **[[Whizzer and sprawl to widen base/Attacker|Whizzer and sprawl to widen base]]** → [[Positions/Front Headlock]] (Probability: 35%)
+- Execute **Whizzer and sprawl to widen base** → [[Positions/Front Headlock]] (Probability: 35%)
 
 
 **Else if opponent is lifting or attempting throw:**
 - Execute **[[Transitions/Rolling to Guard/Attacker|Rolling to Guard]]** → [[Positions/Closed Guard]] (Probability: 50%)
-- Execute **[[Hook opponent's leg and block throw/Attacker|Hook opponent's leg and block throw]]** → [[Positions/Clinch]] (Probability: 30%)
+- Execute **Hook opponent's leg and block throw** → [[Positions/Clinch]] (Probability: 30%)
 
 
 **Else if opponent momentarily loosens grip or shifts weight:**

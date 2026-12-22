@@ -170,7 +170,8 @@ description: "Master Butterfly Guard Bottom in BJJ. Dynamic open guard with expl
       "thumbnailUrl": "https://i.ytimg.com/vi/SIyEqd4PrvI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SIyEqd4PrvI",
       "url": "https://www.youtube.com/watch?v=SIyEqd4PrvI",
-      "duration": "PT291S"
+      "duration": "PT291S",
+      "uploadDate": "2022-04-04T12:18:18-07:00"
     }
   ]
 }
@@ -189,6 +190,8 @@ The fundamental strength of butterfly guard from bottom lies in its offensive ca
 From a tactical perspective, butterfly guard bottom serves as a central hub in modern guard systems. It connects seamlessly to X-Guard when opponents stand, transitions naturally to deep half guard under pressure, and provides excellent entries to back control through arm drags and back takes. The position is particularly effective in no-gi where the absence of gi friction makes other guards more difficult to maintain, as the hooks provide mechanical control independent of grips. Elite practitioners use butterfly guard as both a destination position for launching sweeps and as a transitional position for entering more dominant configurations.
 
 The learning curve for butterfly guard involves developing several interconnected skills: maintaining upright posture under pressure, generating constant elevator pressure through hooks, establishing and maintaining dominant grips, timing sweeps with opponent weight shifts, and smoothly transitioning to alternative positions when primary attacks are defended. Success requires coordination between upper and lower body, understanding of leverage mechanics, and ability to read opponent's defensive reactions. When mastered, butterfly guard bottom becomes one of the most versatile and high-percentage positions in competitive Brazilian Jiu-Jitsu.
+
+**Other side**: [[Positions/Butterfly Guard/Top|Butterfly Guard from the top]] · **Both sides**: [[Positions/Butterfly Guard|Butterfly Guard]]
 
 </section>
 

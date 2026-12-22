@@ -191,7 +191,8 @@ description: "Execute the Double Sleeve to De La Riva Guard transition. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/EazteTlQcl4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EazteTlQcl4?start=180",
       "url": "https://www.youtube.com/watch?v=EazteTlQcl4",
-      "duration": "PT205S"
+      "duration": "PT205S",
+      "uploadDate": "2025-06-24T10:07:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Execute the Double Sleeve to De La Riva Guard transition. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/mtSvjofjvuM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mtSvjofjvuM?start=21",
       "url": "https://www.youtube.com/watch?v=mtSvjofjvuM",
-      "duration": "PT393S"
+      "duration": "PT393S",
+      "uploadDate": "2024-01-22T13:05:37-08:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Execute the Double Sleeve to De La Riva Guard transition. Step-by-
 As the attacker executing this transition, your objective is to convert your bilateral sleeve control into the De La Riva hook-and-cross-grip configuration without losing positional control during the conversion. The critical challenge is that you must release one sleeve grip to establish the ankle or pants grip on the opponent's lead leg, creating a brief window where your control is diminished. The key to success is timing this grip conversion to coincide with the opponent's weight commitment to their lead leg, which simultaneously makes the DLR hook easier to insert and makes them less able to exploit your momentary grip change. Think of this as a gear shift rather than a position change: you are converting one type of control energy into another without ever passing through neutral.
 
 **From Position**: [[Positions/Double Sleeve Guard]] (Bottom)
+
+**Other side**: [[Transitions/Double Sleeve to De La Riva/Defender|Double Sleeve to De La Riva as the defender]] · **Both sides**: [[Transitions/Double Sleeve to De La Riva|Double Sleeve to De La Riva]]
 
 </section>
 

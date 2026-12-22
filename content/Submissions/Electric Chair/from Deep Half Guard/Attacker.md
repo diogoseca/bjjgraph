@@ -191,7 +191,8 @@ description: "How to execute Electric Chair in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/O18n2Z5HISI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/O18n2Z5HISI",
       "url": "https://www.youtube.com/watch?v=O18n2Z5HISI",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2023-05-04T08:03:40-07:00"
     }
   ]
 }
@@ -211,6 +212,8 @@ Historically developed and refined within the 10th Planet system, the Electric C
 
 **From Position**: [[Positions/Half Guard/Deep Half Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Electric Chair/from Deep Half Guard/Defender|Electric Chair from Deep Half Guard as the defender]] · **Both sides**: [[Submissions/Electric Chair/from Deep Half Guard|Electric Chair from Deep Half Guard]]
 
 </section>
 

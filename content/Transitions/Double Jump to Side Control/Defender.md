@@ -162,6 +162,8 @@ The defender must understand that maintaining a sealed, static turtle positionâ€
 
 **Opponent's Starting Position**: [[Positions/Double Jump]] (Top)
 
+**Other side**: [[Transitions/Double Jump to Side Control/Attacker|Double Jump to Side Control as the attacker]] Â· **Both sides**: [[Transitions/Double Jump to Side Control|Double Jump to Side Control]]
+
 </section>
 
 

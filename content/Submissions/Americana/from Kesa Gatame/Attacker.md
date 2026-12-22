@@ -197,7 +197,8 @@ description: "Complete attacking guide for finishing the Americana shoulder lock
       "thumbnailUrl": "https://i.ytimg.com/vi/M7KvRNUC7FE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/M7KvRNUC7FE?start=22",
       "url": "https://www.youtube.com/watch?v=M7KvRNUC7FE",
-      "duration": "PT104S"
+      "duration": "PT104S",
+      "uploadDate": "2020-10-27T08:17:36-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Complete attacking guide for finishing the Americana shoulder lock
       "thumbnailUrl": "https://i.ytimg.com/vi/SkFE9CBKvsA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SkFE9CBKvsA",
       "url": "https://www.youtube.com/watch?v=SkFE9CBKvsA",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2020-03-02T13:54:21-08:00"
     }
   ]
 }
@@ -223,6 +225,8 @@ Executing the Americana from Kesa Gatame requires precise sequencing of grip tra
 
 **From Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
 
+
+**Other side**: [[Submissions/Americana/from Kesa Gatame/Defender|Americana from Kesa Gatame as the defender]] · **Both sides**: [[Submissions/Americana/from Kesa Gatame|Americana from Kesa Gatame]]
 
 </section>
 

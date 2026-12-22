@@ -169,6 +169,8 @@ Critical defensive priorities include: protecting the trapped arm from full exte
 
 Escape pathways generally involve either explosive bridging to disrupt the triangle configuration, systematic dismantling of the triangle structure through proper sequencing, or opportunistic transitions when the opponent commits too heavily to the submission. Advanced defenders recognize that mounted triangle, while dangerous, creates instability in the attacker's position - careful timing can convert defensive crisis into counter-attacking opportunity through sweep or reversal mechanics.
 
+**Other side**: [[Positions/Mount/Mounted Triangle/Top|Mounted Triangle from the top]] · **Both sides**: [[Positions/Mount/Mounted Triangle|Mounted Triangle]]
+
 </section>
 
 

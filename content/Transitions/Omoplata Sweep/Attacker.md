@@ -191,7 +191,8 @@ description: "How to execute the Omoplata Sweep in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/Ar2oa-jV9-Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ar2oa-jV9-Y",
       "url": "https://www.youtube.com/watch?v=Ar2oa-jV9-Y",
-      "duration": "PT50S"
+      "duration": "PT50S",
+      "uploadDate": "2022-07-28T06:28:12-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute the Omoplata Sweep in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/GDXF6brOcjw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GDXF6brOcjw",
       "url": "https://www.youtube.com/watch?v=GDXF6brOcjw",
-      "duration": "PT107S"
+      "duration": "PT107S",
+      "uploadDate": "2021-06-24T19:42:41-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "How to execute the Omoplata Sweep in BJJ. Attacking perspective wi
 The Omoplata Sweep attacks from closed guard by threatening the omoplata shoulder lock and converting the opponent's defensive reaction into a sweep to mount. The technique is fundamentally reaction-based rather than force-based, meaning it relies on creating genuine submission pressure that forces a defensive commitment, then redirecting that energy into positional reversal. Your perpendicular body angle relative to the opponent creates mechanical advantage where hip rotation and leg leverage do the work rather than upper body strength. The trapped arm eliminates their primary base recovery tool, while your hooking right leg prevents backward retreat. Mastery of this sweep requires understanding the timing window between the opponent recognizing the omoplata threat and committing to their defensive pattern. The sweep is most effective when you can read whether they will drive forward, attempt to roll, or try to posture, and match your sweep timing to the moment their weight shifts off their base.
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Omoplata Sweep/Defender|Omoplata Sweep as the defender]] · **Both sides**: [[Transitions/Omoplata Sweep|Omoplata Sweep]]
 
 </section>
 

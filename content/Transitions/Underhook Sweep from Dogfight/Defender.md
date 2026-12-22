@@ -165,7 +165,8 @@ description: "Defend against the Underhook Sweep from Dogfight in BJJ. Learn to 
       "thumbnailUrl": "https://i.ytimg.com/vi/lEx-a7y8zo8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lEx-a7y8zo8",
       "url": "https://www.youtube.com/watch?v=lEx-a7y8zo8",
-      "duration": "PT149S"
+      "duration": "PT149S",
+      "uploadDate": "2020-02-19T01:56:02-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend against the Underhook Sweep from Dogfight in BJJ. Learn to 
       "thumbnailUrl": "https://i.ytimg.com/vi/GE3rFdjxA-M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GE3rFdjxA-M",
       "url": "https://www.youtube.com/watch?v=GE3rFdjxA-M",
-      "duration": "PT194S"
+      "duration": "PT194S",
+      "uploadDate": "2023-02-06T08:14:14-08:00"
     }
   ]
 }
@@ -190,6 +192,8 @@ description: "Defend against the Underhook Sweep from Dogfight in BJJ. Learn to 
 As the defender against the Underhook Sweep from Dogfight, you are the top player in a dogfight position where your opponent has established a deep underhook and is threatening to drive you over for a positional reversal. Your primary objectives are to maintain your base through active posting, deny the sweeper's far-side control, and ideally counter-attack to flatten them back to half guard or advance your own passing position. Defense requires recognizing the sweep setup early through tactile cues in the underhook pressure and the opponent's free hand movement, then deploying the appropriate counter before the explosive drive phase begins. Reactive defense after the drive initiates is significantly less effective than proactive base maintenance and grip denial.
 
 **Opponent's Starting Position**: [[Positions/Dogfight Position]] (Bottom)
+
+**Other side**: [[Transitions/Underhook Sweep from Dogfight/Attacker|Underhook Sweep from Dogfight as the attacker]] · **Both sides**: [[Transitions/Underhook Sweep from Dogfight|Underhook Sweep from Dogfight]]
 
 </section>
 

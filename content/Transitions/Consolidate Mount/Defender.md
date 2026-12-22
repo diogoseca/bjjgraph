@@ -165,7 +165,8 @@ description: "How to defend against Consolidate Mount in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/9252EvCT0q4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9252EvCT0q4",
       "url": "https://www.youtube.com/watch?v=9252EvCT0q4",
-      "duration": "PT93S"
+      "duration": "PT93S",
+      "uploadDate": "2022-09-28T08:00:04-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Consolidate Mount in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/QHuh7h0VDOM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QHuh7h0VDOM",
       "url": "https://www.youtube.com/watch?v=QHuh7h0VDOM",
-      "duration": "PT134S"
+      "duration": "PT134S",
+      "uploadDate": "2019-10-22T09:21:50-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "How to defend against Consolidate Mount in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/boWprABmeaU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/boWprABmeaU",
       "url": "https://www.youtube.com/watch?v=boWprABmeaU",
-      "duration": "PT145S"
+      "duration": "PT145S",
+      "uploadDate": "2022-03-16T14:07:49-07:00"
     }
   ]
 }
@@ -200,6 +203,8 @@ description: "How to defend against Consolidate Mount in BJJ. Recognition cues, 
 Defending against mount consolidation is one of the most urgent defensive tasks in Brazilian Jiu-Jitsu. The window to escape narrows dramatically once the top player settles their weight, inserts grapevines, and begins walking knees toward the armpits. Every second of delay allows the attacker to eliminate defensive options and advance toward high mount, where submission danger escalates exponentially. Understanding the consolidation sequence from the defender's perspective means recognizing which phase the attacker is in and selecting the correct defensive response before the next phase locks you down further. The defender's primary objective is to prevent the attacker from completing consolidation by disrupting the sequence early through frames, hip escapes, and timed explosions that create enough space to recover guard or at minimum retain low mount where escape probabilities remain viable.
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
+
+**Other side**: [[Transitions/Consolidate Mount/Attacker|Consolidate Mount as the attacker]] · **Both sides**: [[Transitions/Consolidate Mount|Consolidate Mount]]
 
 </section>
 

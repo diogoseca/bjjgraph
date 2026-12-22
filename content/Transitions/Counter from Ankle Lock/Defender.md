@@ -165,7 +165,8 @@ description: "Defend against ankle lock counter attempts. Recognition cues, grip
       "thumbnailUrl": "https://i.ytimg.com/vi/wpLZv31LDm8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wpLZv31LDm8?start=48",
       "url": "https://www.youtube.com/watch?v=wpLZv31LDm8",
-      "duration": "PT81S"
+      "duration": "PT81S",
+      "uploadDate": "2024-12-15T11:46:00-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend against ankle lock counter attempts. Recognition cues, grip
 As the person applying the straight ankle lock, defending against your opponent's counter requires maintaining offensive pressure while reading their defensive patterns to choose optimal responses. When your opponent establishes boot defense and initiates grip fighting, you face a critical decision: commit harder to the finish before they neutralize it, transition to a more dominant leg entanglement like inside ashi-garami that capitalizes on their forward drive, or adjust your control points to maintain the current position. The key principle is that once the opponent establishes boot defense and begins driving forward, your straight ankle lock finishing window is closing rapidly. Skilled leg lock attackers recognize this closing window and redirect into transitions that exploit the opponent's counter-movements rather than fighting a deteriorating grip battle. Your opponent's forward pressure, intended to stack your hips, can be redirected into inside ashi-garami entry by threading your inside leg behind their knee as they drive. Their grip fighting commitment can open opportunities to switch to outside ashi-garami or kneebar attacks. Every defensive movement your opponent makes reveals specific offensive transitions if you are prepared to read and exploit them.
 
 **Opponent's Starting Position**: [[Positions/Straight Ankle Lock Control]] (Top)
+
+**Other side**: [[Transitions/Counter from Ankle Lock/Attacker|Counter from Ankle Lock as the attacker]] · **Both sides**: [[Transitions/Counter from Ankle Lock|Counter from Ankle Lock]]
 
 </section>
 

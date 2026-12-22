@@ -165,7 +165,8 @@ description: "Master the defensive perspective against RDLR to Crab Ride in BJJ.
       "thumbnailUrl": "https://i.ytimg.com/vi/JTEoohJ9mGM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JTEoohJ9mGM",
       "url": "https://www.youtube.com/watch?v=JTEoohJ9mGM",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2019-07-24T17:08:54-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Master the defensive perspective against RDLR to Crab Ride in BJJ.
       "thumbnailUrl": "https://i.ytimg.com/vi/0QNdTgoDIm8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0QNdTgoDIm8",
       "url": "https://www.youtube.com/watch?v=0QNdTgoDIm8",
-      "duration": "PT95S"
+      "duration": "PT95S",
+      "uploadDate": "2020-04-24T06:06:33-07:00"
     }
   ]
 }
@@ -190,6 +192,8 @@ description: "Master the defensive perspective against RDLR to Crab Ride in BJJ.
 Defending against RDLR to Crab Ride requires recognizing inversion attempts early and implementing preemptive positioning to prevent the bottom player from threading underneath you. The primary challenge is maintaining base integrity while the RDLR player generates rotational pressure through their inverted hook and ankle control. Successful defense demands keen awareness of weight distribution—keeping your center of gravity low and hips back prevents the elevation the attacker needs to initiate inversion. Once the inversion begins, defensive options narrow rapidly, making early recognition and immediate reaction essential for preventing crab ride establishment. The defender must balance between addressing the RDLR hook structure and preparing for the inversion, as over-committing to hook removal can create the exact angle the attacker exploits for the transition.
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard/Reverse De La Riva Guard]] (Bottom)
+
+**Other side**: [[Transitions/RDLR to Crab Ride/Attacker|RDLR to Crab Ride as the attacker]] · **Both sides**: [[Transitions/RDLR to Crab Ride|RDLR to Crab Ride]]
 
 </section>
 

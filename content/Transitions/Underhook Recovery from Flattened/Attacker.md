@@ -197,7 +197,8 @@ description: "Learn to recover the underhook from flattened half guard bottom. S
       "thumbnailUrl": "https://i.ytimg.com/vi/zrfHKezxtas/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zrfHKezxtas?start=53",
       "url": "https://www.youtube.com/watch?v=zrfHKezxtas",
-      "duration": "PT261S"
+      "duration": "PT261S",
+      "uploadDate": "2020-05-15T08:02:52-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Learn to recover the underhook from flattened half guard bottom. S
       "thumbnailUrl": "https://i.ytimg.com/vi/Hq7lPJmjXvU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Hq7lPJmjXvU",
       "url": "https://www.youtube.com/watch?v=Hq7lPJmjXvU",
-      "duration": "PT131S"
+      "duration": "PT131S",
+      "uploadDate": "2018-06-21T12:34:32-07:00"
     }
   ]
 }
@@ -222,6 +224,8 @@ description: "Learn to recover the underhook from flattened half guard bottom. S
 As the bottom player in flattened half guard, recovering the underhook is your highest-priority technical objective and the gateway to escaping this compromised position. Your back is flat, the opponent's chest pressure restricts your breathing, and their crossface turns your head away from the action. In this scenario, every movement must be purposeful and sequential. The underhook recovery follows a specific technical pipeline: create a preliminary frame, execute a measured hip escape to generate space, thread your arm deep under the opponent's far armpit, then use the underhook as a lever to rotate from flat on your back to your side. Each phase builds on the previous one, and attempting to skip ahead results in the top player collapsing whatever space you created. Patience and methodical execution under pressure define successful underhook recovery, distinguishing it from frantic escape attempts that waste energy without creating meaningful positional change.
 
 **From Position**: [[Positions/Half Guard/Flattened Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Underhook Recovery from Flattened/Defender|Underhook Recovery from Flattened as the defender]] · **Both sides**: [[Transitions/Underhook Recovery from Flattened|Underhook Recovery from Flattened]]
 
 </section>
 

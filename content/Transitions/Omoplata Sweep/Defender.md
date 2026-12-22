@@ -157,7 +157,8 @@ description: "How to defend the Omoplata Sweep in BJJ. Recognition cues, defensi
       "thumbnailUrl": "https://i.ytimg.com/vi/Y4TxL4mDSKg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Y4TxL4mDSKg",
       "url": "https://www.youtube.com/watch?v=Y4TxL4mDSKg",
-      "duration": "PT47S"
+      "duration": "PT47S",
+      "uploadDate": "2018-10-01T22:19:28-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "How to defend the Omoplata Sweep in BJJ. Recognition cues, defensi
 Defending the omoplata sweep requires recognizing the attack early and understanding that it is fundamentally a reaction-based technique. The attacker needs your defensive movement to generate sweep momentum, which means controlled, measured responses beat panicked reactions. Your primary defensive tools are posture maintenance, arm extraction, and base management. The critical insight is that the omoplata sweep only works when your arm is trapped and your base is compromised, so addressing either of these factors neutralizes the technique. Early recognition gives you time to extract your arm before the position is fully locked. If the position is established, maintaining heavy base and refusing to commit weight forward denies the attacker the reaction they need. Advanced defenders learn to use the omoplata position against the attacker by timing their counter-movements to pass the guard or reverse the position entirely.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Omoplata Sweep/Attacker|Omoplata Sweep as the attacker]] · **Both sides**: [[Transitions/Omoplata Sweep|Omoplata Sweep]]
 
 </section>
 

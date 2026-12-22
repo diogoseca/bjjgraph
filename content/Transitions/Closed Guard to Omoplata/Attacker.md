@@ -191,7 +191,8 @@ description: "How to execute Closed Guard to Omoplata in BJJ. Attacking perspect
       "thumbnailUrl": "https://i.ytimg.com/vi/zM4_rXU-riA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zM4_rXU-riA",
       "url": "https://www.youtube.com/watch?v=zM4_rXU-riA",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2021-12-12T18:30:09-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Closed Guard to Omoplata in BJJ. Attacking perspect
       "thumbnailUrl": "https://i.ytimg.com/vi/69__JuUPslk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/69__JuUPslk",
       "url": "https://www.youtube.com/watch?v=69__JuUPslk",
-      "duration": "PT106S"
+      "duration": "PT106S",
+      "uploadDate": "2020-05-06T11:30:29-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "How to execute Closed Guard to Omoplata in BJJ. Attacking perspect
 The transition to omoplata is a fundamental shoulder lock entry that exploits the opponent's defensive posture and arm positioning from guard. This technique combines elements of sweeping mechanics with submission attacks, creating a powerful dual threat that forces opponents into defensive dilemmas. The omoplata transition is particularly effective when opponents defend against triangle or armbar attempts, as their arm positioning naturally sets up the shoulder lock entry. The beauty of this transition lies in its versatility - it can be executed from closed guard, spider guard, rubber guard, and various open guard configurations, making it an essential component of any guard player's arsenal. The technique relies on controlling the opponent's arm at the shoulder and using leg positioning to create rotational pressure on the shoulder joint while simultaneously off-balancing them for potential sweeps.
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Closed Guard to Omoplata/Defender|Closed Guard to Omoplata as the defender]] · **Both sides**: [[Transitions/Closed Guard to Omoplata|Closed Guard to Omoplata]]
 
 </section>
 

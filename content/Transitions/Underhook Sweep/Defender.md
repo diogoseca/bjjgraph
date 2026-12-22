@@ -165,7 +165,8 @@ description: "How to defend the Underhook Sweep from Butterfly Guard in BJJ. Rec
       "thumbnailUrl": "https://i.ytimg.com/vi/QOcFJHA8Pcw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QOcFJHA8Pcw?start=31",
       "url": "https://www.youtube.com/watch?v=QOcFJHA8Pcw",
-      "duration": "PT179S"
+      "duration": "PT179S",
+      "uploadDate": "2022-07-03T07:23:07-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend the Underhook Sweep from Butterfly Guard in BJJ. Rec
 Defending the underhook sweep from butterfly guard top is fundamentally a battle for the upper body and your own weight distribution. The seated attacker wants a deep underhook, your weight loaded forward onto their butterfly hook, and your posture broken to one side; deny any one of those and the elevation collapses. The highest-percentage defense is prevention - winning the underhook or establishing a two-on-one before they reach depth, while keeping your hips back and your base wide so there is no weight on the hook to lift. Once the underhook is established you must react immediately with a whizzer, flatten them with a crossface, and kill the hook by pinching your knee in, all without diving forward into the very momentum the sweep needs. Reading the setup early and refusing to feed the hook turns their best reversal into a stalled, passable scramble.
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard]] (Bottom)
+
+**Other side**: [[Transitions/Underhook Sweep/Attacker|Underhook Sweep as the attacker]] · **Both sides**: [[Transitions/Underhook Sweep|Underhook Sweep]]
 
 </section>
 

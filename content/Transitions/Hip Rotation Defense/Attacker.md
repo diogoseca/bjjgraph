@@ -182,6 +182,8 @@ The execution demands reading your opponent's leg configuration before committin
 
 **From Position**: [[Positions/Straight Ankle Lock Control]] (Top)
 
+**Other side**: [[Transitions/Hip Rotation Defense/Defender|Hip Rotation Defense as the defender]] · **Both sides**: [[Transitions/Hip Rotation Defense|Hip Rotation Defense]]
+
 </section>
 
 

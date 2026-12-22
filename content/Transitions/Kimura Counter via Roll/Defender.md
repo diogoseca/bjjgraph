@@ -165,7 +165,8 @@ description: "Defend against the Kimura Counter via Roll. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/jMbFs98ox60/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jMbFs98ox60",
       "url": "https://www.youtube.com/watch?v=jMbFs98ox60",
-      "duration": "PT11S"
+      "duration": "PT11S",
+      "uploadDate": "2017-01-21T14:23:30-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend against the Kimura Counter via Roll. Recognition cues, defe
 As the defender against the Kimura Counter via Roll, you are the top player in a Kimura Trap position who has been working to extract your arm or advance past the bottom player's guard. When the bottom player recognizes their Kimura grip is failing, they will attempt to roll into closed guard rather than simply lose position. Your objective is either to prevent the roll entirely, keeping them in the deteriorating Kimura Trap where you can continue extracting your arm, or to capitalize on the rolling motion to advance your position beyond what the Kimura Trap normally allows. Understanding this technique's mechanics allows you to read the setup, time your defensive response, and convert the bottom player's transitional vulnerability into positional advancement. The roll creates a brief window where the bottom player's legs are neither in half guard nor closed guard—exploiting this window is the key to successful defense.
 
 **Opponent's Starting Position**: [[Positions/Kimura Trap]] (Bottom)
+
+**Other side**: [[Transitions/Kimura Counter via Roll/Attacker|Kimura Counter via Roll as the attacker]] · **Both sides**: [[Transitions/Kimura Counter via Roll|Kimura Counter via Roll]]
 
 </section>
 

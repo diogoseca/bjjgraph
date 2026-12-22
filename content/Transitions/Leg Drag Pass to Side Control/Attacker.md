@@ -185,7 +185,8 @@ description: "How to execute Leg Drag Pass to Side Control in BJJ. Attacking per
       "thumbnailUrl": "https://i.ytimg.com/vi/dN_9aLZLzzY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dN_9aLZLzzY",
       "url": "https://www.youtube.com/watch?v=dN_9aLZLzzY",
-      "duration": "PT22S"
+      "duration": "PT22S",
+      "uploadDate": "2013-09-08T17:02:45-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Leg Drag Pass to Side Control in BJJ. Attacking per
       "thumbnailUrl": "https://i.ytimg.com/vi/1V9lM5UQn7s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1V9lM5UQn7s",
       "url": "https://www.youtube.com/watch?v=1V9lM5UQn7s",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2020-11-15T13:08:37-08:00"
     }
   ]
 }
@@ -214,6 +216,8 @@ The mechanical principle underlying this consolidation is the progressive transf
 Strategically, this pass should be executed when the opponent flattens out rather than turning away or attempting to sit up. If they turn away, the back take becomes the higher-percentage option. If they turn toward you aggressively, north-south or crucifix transitions may be more appropriate. The side control consolidation is optimal against opponents who accept the bottom position and focus on frame-based defense rather than dynamic escape attempts.
 
 **From Position**: [[Positions/Leg Drag Control]] (Top)
+
+**Other side**: [[Transitions/Leg Drag Pass to Side Control/Defender|Leg Drag Pass to Side Control as the defender]] · **Both sides**: [[Transitions/Leg Drag Pass to Side Control|Leg Drag Pass to Side Control]]
 
 </section>
 

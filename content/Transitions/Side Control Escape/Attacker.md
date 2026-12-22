@@ -185,7 +185,8 @@ description: "How to execute Side Control Escape in BJJ. Systematic frame-based 
       "thumbnailUrl": "https://i.ytimg.com/vi/4L25UQntnPg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4L25UQntnPg",
       "url": "https://www.youtube.com/watch?v=4L25UQntnPg",
-      "duration": "PT24S"
+      "duration": "PT24S",
+      "uploadDate": "2022-06-30T11:18:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Side Control Escape in BJJ. Systematic frame-based 
       "thumbnailUrl": "https://i.ytimg.com/vi/br0-osUjx7c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/br0-osUjx7c",
       "url": "https://www.youtube.com/watch?v=br0-osUjx7c",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2019-06-14T18:01:22-07:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "How to execute Side Control Escape in BJJ. Systematic frame-based 
       "thumbnailUrl": "https://i.ytimg.com/vi/QH9-1I5XqO4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QH9-1I5XqO4",
       "url": "https://www.youtube.com/watch?v=QH9-1I5XqO4",
-      "duration": "PT104S"
+      "duration": "PT104S",
+      "uploadDate": "2023-05-02T17:08:15-07:00"
     }
   ]
 }
@@ -220,6 +223,8 @@ description: "How to execute Side Control Escape in BJJ. Systematic frame-based 
 The Side Control Escape from the attacker's perspective is a systematic defensive technique where the bottom player uses precise framing, bridging, and hip movement to create space and recover guard position. This is not an explosive, single-movement escape but rather a methodical sequence where each step builds on the previous one. The attacker must first establish defensive frames that prevent the opponent's weight from settling, then use a powerful bridge to momentarily disrupt base, immediately follow with a hip escape to create distance, rotate the hips to face the opponent, and finally insert knee shield or butterfly hooks to reestablish guard structure. The technique demands patience, controlled breathing under pressure, and the tactical awareness to time escape attempts during windows when the opponent shifts weight or initiates transitions. Advanced execution involves chaining multiple escape variations together, reading the opponent's counters in real time, and flowing between standard escape, ghost escape, underhook recovery, and knee push variations based on the opponent's defensive reactions.
 
 **From Position**: [[Positions/Side Control]] (Bottom)
+
+**Other side**: [[Transitions/Side Control Escape/Defender|Side Control Escape as the defender]] · **Both sides**: [[Transitions/Side Control Escape|Side Control Escape]]
 
 </section>
 

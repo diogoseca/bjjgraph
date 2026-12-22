@@ -164,7 +164,8 @@ description: "Master finishing the triangle from the attacking guard position in
       "thumbnailUrl": "https://i.ytimg.com/vi/M3_VDLm6PoE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/M3_VDLm6PoE",
       "url": "https://www.youtube.com/watch?v=M3_VDLm6PoE",
-      "duration": "PT142S"
+      "duration": "PT142S",
+      "uploadDate": "2022-01-02T20:49:02-08:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Triangle Escape Position Bottom represents the attacking perspective of the tria
 From this perspective the finisher's power flows entirely from angle and lock integrity. The shin across the back of the neck plus the leg hooked behind the knee form a closed loop, but that loop only chokes when the hips are turned perpendicular to the opponent and the trapped arm is pulled across the centerline. The attacker therefore prioritizes getting the angle - hipping out to the trapped-arm side, pulling the head down with both hands, and pinning the trapped wrist to the chest - before squeezing the knees. When the opponent defends the choke by posturing and stacking, the finisher does not fight the squeeze; instead they read the defense and switch to a linked attack: the trapped arm extended invites the armbar, the opponent's posture and far arm invite the omoplata, and the opponent turning away to relieve pressure invites taking the back.
 
 Success from this seat means either a direct submission (triangle choke to game-over) or a high-percentage transition into armbar, omoplata, or back control that preserves the dominant attacking chain. The position demands sustained leg and grip endurance, calm recognition of the opponent's defensive reactions, and disciplined refusal to release control prematurely. The greatest risk is allowing the opponent to stack and clear the leg, which collapses the attack back to open or closed guard and hands the initiative to the passer - making angle maintenance and timely chaining the defining skills of the triangle finisher.
+
+**Other side**: [[Positions/Triangle Escape Position/Top|Triangle Escape Position from the top]] · **Both sides**: [[Positions/Triangle Escape Position|Triangle Escape Position]]
 
 </section>
 
@@ -258,13 +261,13 @@ Success from this seat means either a direct submission (triangle choke to game-
 <p class="section-subtitle">What should you do from Triangle Escape Position (Bottom)?</p>
 
 **If the angle is set, posture is broken, and the trapped arm is across your centerline:**
-- Execute **[[Submissions/Triangle Choke/Attacker|Triangle Choke]]** → [[game-over]] (Probability: 65%)
+- Execute **[[Submissions/Triangle Choke|Triangle Choke]]** → [[game-over]] (Probability: 65%)
 - Execute **[[Transitions/Triangle to Armbar/Attacker|Triangle to Armbar]]** → [[Positions/Armbar Control]] (Probability: 30%)
 
 
 **If the opponent straightens and extends the trapped arm to relieve neck pressure:**
 - Execute **[[Transitions/Triangle to Armbar/Attacker|Triangle to Armbar]]** → [[Positions/Armbar Control]] (Probability: 60%)
-- Execute **[[Submissions/Triangle Choke/Attacker|Triangle Choke]]** → [[game-over]] (Probability: 35%)
+- Execute **[[Submissions/Triangle Choke|Triangle Choke]]** → [[game-over]] (Probability: 35%)
 
 
 **If the opponent postures up strongly and exposes the far arm but cannot clear the legs:**

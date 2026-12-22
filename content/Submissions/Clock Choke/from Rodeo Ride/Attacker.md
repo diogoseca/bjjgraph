@@ -185,7 +185,8 @@ description: "Learn to attack with the Clock Choke from Rodeo Ride. Step-by-step
       "thumbnailUrl": "https://i.ytimg.com/vi/_qmq81d5X0M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_qmq81d5X0M",
       "url": "https://www.youtube.com/watch?v=_qmq81d5X0M",
-      "duration": "PT119S"
+      "duration": "PT119S",
+      "uploadDate": "2012-07-10T16:31:28-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Learn to attack with the Clock Choke from Rodeo Ride. Step-by-step
       "thumbnailUrl": "https://i.ytimg.com/vi/grDZ5vo84bg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/grDZ5vo84bg",
       "url": "https://www.youtube.com/watch?v=grDZ5vo84bg",
-      "duration": "PT135S"
+      "duration": "PT135S",
+      "uploadDate": "2020-09-10T11:31:49-07:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "Learn to attack with the Clock Choke from Rodeo Ride. Step-by-step
       "thumbnailUrl": "https://i.ytimg.com/vi/vX8n_1YUZJs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vX8n_1YUZJs",
       "url": "https://www.youtube.com/watch?v=vX8n_1YUZJs",
-      "duration": "PT171S"
+      "duration": "PT171S",
+      "uploadDate": "2018-12-06T15:55:32-08:00"
     }
   ]
 }
@@ -221,6 +224,8 @@ Attacking with the Clock Choke from Rodeo Ride requires integrating the dynamic 
 
 **From Position**: [[Positions/Rodeo Ride]] (Top)
 
+
+**Other side**: [[Submissions/Clock Choke/from Rodeo Ride/Defender|Clock Choke from Rodeo Ride as the defender]] · **Both sides**: [[Submissions/Clock Choke/from Rodeo Ride|Clock Choke from Rodeo Ride]]
 
 </section>
 

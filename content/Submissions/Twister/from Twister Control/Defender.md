@@ -165,7 +165,8 @@ description: "Defend against the Twister from Twister Control with recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/oNCcwLYDM_g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oNCcwLYDM_g?start=72",
       "url": "https://www.youtube.com/watch?v=oNCcwLYDM_g",
-      "duration": "PT201S"
+      "duration": "PT201S",
+      "uploadDate": "2012-03-01T00:43:13-08:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending against the Twister from Twister Control demands early recognition and
 
 **Opponent's Starting Position**: [[Positions/Twister Control]] (Top)
 
+
+**Other side**: [[Submissions/Twister/from Twister Control/Attacker|Twister from Twister Control as the attacker]] · **Both sides**: [[Submissions/Twister/from Twister Control|Twister from Twister Control]]
 
 </section>
 

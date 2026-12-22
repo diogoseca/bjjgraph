@@ -191,7 +191,8 @@ description: "How to execute Ashi Garami Escape in BJJ. Systematic leg extractio
       "thumbnailUrl": "https://i.ytimg.com/vi/AQbJMBiWYfU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AQbJMBiWYfU?start=27",
       "url": "https://www.youtube.com/watch?v=AQbJMBiWYfU",
-      "duration": "PT140S"
+      "duration": "PT140S",
+      "uploadDate": "2022-09-22T05:49:52-07:00"
     }
   ]
 }
@@ -208,6 +209,8 @@ The Ashi Garami escape from the attacker (escaping) perspective requires methodi
 The fundamental framework follows a strict hierarchy: address immediate submission threats first (grip fighting), then create structural advantages (frames and hip angle), then systematically dismantle the entanglement (clear bottom leg, clear top leg), and finally extract and create distance. This sequence mirrors defensive problem-solving across all of BJJ, where the most dangerous threat is neutralized before attempting positional improvement. Advanced practitioners learn to recognize windows where counter-attacks become available during the escape, transforming pure defense into offensive opportunity.
 
 **From Position**: [[Positions/Ashi Garami]] (Top)
+
+**Other side**: [[Transitions/Ashi Garami Escape/Defender|Ashi Garami Escape as the defender]] · **Both sides**: [[Transitions/Ashi Garami Escape|Ashi Garami Escape]]
 
 </section>
 

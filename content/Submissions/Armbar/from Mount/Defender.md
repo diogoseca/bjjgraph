@@ -165,7 +165,8 @@ description: "How to defend against Armbar from Mount in BJJ. Recognition, escap
       "thumbnailUrl": "https://i.ytimg.com/vi/MnJ00En9COI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MnJ00En9COI",
       "url": "https://www.youtube.com/watch?v=MnJ00En9COI",
-      "duration": "PT119S"
+      "duration": "PT119S",
+      "uploadDate": "2017-05-26T15:03:23-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Armbar from Mount in BJJ. Recognition, escap
       "thumbnailUrl": "https://i.ytimg.com/vi/AfDEN3uK3W0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AfDEN3uK3W0",
       "url": "https://www.youtube.com/watch?v=AfDEN3uK3W0",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2019-11-27T10:01:05-08:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "How to defend against Armbar from Mount in BJJ. Recognition, escap
       "thumbnailUrl": "https://i.ytimg.com/vi/kNdKfUdgO4I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kNdKfUdgO4I",
       "url": "https://www.youtube.com/watch?v=kNdKfUdgO4I",
-      "duration": "PT92S"
+      "duration": "PT92S",
+      "uploadDate": "2024-08-08T09:00:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +198,8 @@ description: "How to defend against Armbar from Mount in BJJ. Recognition, escap
       "thumbnailUrl": "https://i.ytimg.com/vi/sDdqvh_1kbA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sDdqvh_1kbA",
       "url": "https://www.youtube.com/watch?v=sDdqvh_1kbA",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2022-11-13T06:29:46-08:00"
     }
   ]
 }
@@ -215,6 +219,8 @@ Defensive hierarchy follows a strict sequence: prevent arm isolation first, disr
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
 
+
+**Other side**: [[Submissions/Armbar/from Mount/Attacker|Armbar from Mount as the attacker]] · **Both sides**: [[Submissions/Armbar/from Mount|Armbar from Mount]]
 
 </section>
 

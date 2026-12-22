@@ -191,7 +191,8 @@ description: "Complete guide to executing the Roll Forward from Omoplata. Step-b
       "thumbnailUrl": "https://i.ytimg.com/vi/ujD1jcDyF7Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ujD1jcDyF7Y",
       "url": "https://www.youtube.com/watch?v=ujD1jcDyF7Y",
-      "duration": "PT124S"
+      "duration": "PT124S",
+      "uploadDate": "2012-03-19T08:33:24-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete guide to executing the Roll Forward from Omoplata. Step-b
 As the attacker executing the Roll Forward from Omoplata, you are converting your established bottom-position shoulder control into a top-position sweep. Your legs have already isolated the opponent's shoulder through the omoplata configuration, and now you leverage that control to drive forward, rolling over the trapped shoulder to transition from guard to side control. The key to success lies in timing the roll when the opponent's base is compromised and maintaining continuous pressure on the shoulder throughout the transition. This technique rewards patience and positional awareness over raw athleticism. Rushing the roll without proper setup leads to scrambles where you lose the omoplata without gaining position, while waiting for the correct moment and securing the steering grip yields clean positional advancement with potential to maintain the shoulder attack even after reaching side control. The roll forward is most effective when integrated into the complete omoplata threat system, where the opponent cannot focus solely on defending the sweep without opening the submission finish or the back take.
 
 **From Position**: [[Positions/Omoplata Control]] (Bottom)
+
+**Other side**: [[Transitions/Roll Forward from Omoplata/Defender|Roll Forward from Omoplata as the defender]] · **Both sides**: [[Transitions/Roll Forward from Omoplata|Roll Forward from Omoplata]]
 
 </section>
 

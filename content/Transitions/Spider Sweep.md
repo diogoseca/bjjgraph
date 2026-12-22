@@ -51,7 +51,8 @@ description: "Master the Spider Sweep in BJJ. Complete guide to executing this h
       "thumbnailUrl": "https://i.ytimg.com/vi/iVgFuP4NlkA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iVgFuP4NlkA",
       "url": "https://www.youtube.com/watch?v=iVgFuP4NlkA",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2018-02-28T10:49:44-08:00"
     }
   ]
 }

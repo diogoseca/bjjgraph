@@ -191,7 +191,8 @@ description: "How to execute 50-50 Pass in BJJ. Attacking perspective with setup
       "thumbnailUrl": "https://i.ytimg.com/vi/dFTRdgvZoPU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dFTRdgvZoPU",
       "url": "https://www.youtube.com/watch?v=dFTRdgvZoPU",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2020-06-04T09:06:43-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute 50-50 Pass in BJJ. Attacking perspective with setup
 The 50-50 Pass is a critical escape and passing sequence from one of Brazilian Jiu-Jitsu's most complex entanglement positions. When trapped in the 50-50 Guard, both practitioners have mirrored leg entanglements with similar attacking opportunities, creating a symmetrical dilemma. The pass requires systematic leg extraction, hip control, and pressure application to break the entanglement and establish top position. This technique is essential for modern no-gi competition where 50-50 entries are common from various guard positions. The 50-50 Pass emphasizes defensive leg lock awareness while simultaneously creating passing opportunities. Understanding this sequence is crucial because remaining static in 50-50 Guard exposes you to heel hooks, toe holds, and other leg attacks. The pass transitions you from a dangerous entanglement to a dominant passing position where you can attack or consolidate control.
 
 **From Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
+
+**Other side**: [[Transitions/50-50 Pass/Defender|50-50 Pass as the defender]] · **Both sides**: [[Transitions/50-50 Pass|50-50 Pass]]
 
 </section>
 

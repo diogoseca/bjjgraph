@@ -191,7 +191,8 @@ description: "Learn to execute the Duck Under from Clinch as the attacker. Step-
       "thumbnailUrl": "https://i.ytimg.com/vi/uFWM0vLzkgI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uFWM0vLzkgI",
       "url": "https://www.youtube.com/watch?v=uFWM0vLzkgI",
-      "duration": "PT39S"
+      "duration": "PT39S",
+      "uploadDate": "2023-08-28T04:22:52-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the Duck Under from Clinch as the attacker. Step-
       "thumbnailUrl": "https://i.ytimg.com/vi/gzkAdcW9oms/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gzkAdcW9oms",
       "url": "https://www.youtube.com/watch?v=gzkAdcW9oms",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2023-01-03T07:44:27-08:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Learn to execute the Duck Under from Clinch as the attacker. Step-
       "thumbnailUrl": "https://i.ytimg.com/vi/UVtw4quZa0E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UVtw4quZa0E",
       "url": "https://www.youtube.com/watch?v=UVtw4quZa0E",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2022-06-07T12:10:05-07:00"
     }
   ]
 }
@@ -226,6 +229,8 @@ description: "Learn to execute the Duck Under from Clinch as the attacker. Step-
 The Duck Under from Clinch is executed by the practitioner who uses a level change to dip beneath the opponent's arm and circle behind them. From the attacker's perspective, this technique converts a neutral or disadvantaged clinch position into the highly dominant Standing Rear Clinch through explosive level change, precise arm clearance, and continuous lateral movement. The attacker must read the opponent's grip configuration, identify the optimal side to duck under, create effective misdirection, and commit fully to the circular motion without hesitation. Success depends on proper knee-bend mechanics that protect the neck while generating explosive lateral movement, and achieving immediate chest-to-back contact after clearing the arm to prevent the opponent from re-squaring.
 
 **From Position**: [[Positions/Clinch]] (Bottom)
+
+**Other side**: [[Transitions/Duck Under from Clinch/Defender|Duck Under from Clinch as the defender]] · **Both sides**: [[Transitions/Duck Under from Clinch|Duck Under from Clinch]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "Master the offensive sweep from Clamp Guard. Learn to time sweep e
       "thumbnailUrl": "https://i.ytimg.com/vi/GFCYfh1c72Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GFCYfh1c72Q",
       "url": "https://www.youtube.com/watch?v=GFCYfh1c72Q",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2025-09-13T06:00:34-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Master the offensive sweep from Clamp Guard. Learn to time sweep e
       "thumbnailUrl": "https://i.ytimg.com/vi/5nxG_35bTvY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5nxG_35bTvY",
       "url": "https://www.youtube.com/watch?v=5nxG_35bTvY",
-      "duration": "PT156S"
+      "duration": "PT156S",
+      "uploadDate": "2025-08-11T06:00:13-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Master the offensive sweep from Clamp Guard. Learn to time sweep e
 Executing the Sweep from Clamp Guard requires understanding how arm isolation fundamentally compromises your opponent's balance architecture. With one arm trapped, your opponent's ability to post and base is reduced by half, creating directional vulnerabilities that do not exist against a fully-based opponent. The key is reading when your opponent's remaining base is weakest — typically when they drive forward, reach with their free arm, or attempt to extract the trapped arm — and timing your sweep to exploit that precise moment of maximum instability. The sweep becomes a systemic weapon when combined with submission threats: each armbar or triangle attempt forces defensive reactions that degrade base, creating the exact conditions the sweep requires.
 
 **From Position**: [[Positions/Clamp Guard]] (Bottom)
+
+**Other side**: [[Transitions/Sweep from Clamp Guard/Defender|Sweep from Clamp Guard as the defender]] · **Both sides**: [[Transitions/Sweep from Clamp Guard|Sweep from Clamp Guard]]
 
 </section>
 

@@ -51,7 +51,8 @@ description: "Master the Gift Wrap Armbar in BJJ. Complete guide to attacking th
       "thumbnailUrl": "https://i.ytimg.com/vi/2YWKQ0q2bCU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2YWKQ0q2bCU?start=61",
       "url": "https://www.youtube.com/watch?v=2YWKQ0q2bCU",
-      "duration": "PT194S"
+      "duration": "PT194S",
+      "uploadDate": "2023-07-09T14:05:09-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Gift Wrap Armbar in BJJ. Complete guide to attacking th
       "thumbnailUrl": "https://i.ytimg.com/vi/8KoRctBCxyo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8KoRctBCxyo",
       "url": "https://www.youtube.com/watch?v=8KoRctBCxyo",
-      "duration": "PT39S"
+      "duration": "PT39S",
+      "uploadDate": "2021-04-01T18:11:16-07:00"
     }
   ]
 }

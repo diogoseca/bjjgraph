@@ -166,7 +166,8 @@ description: "How to defend against Ouchi Gari in BJJ. Recognition cues, defensi
       "thumbnailUrl": "https://i.ytimg.com/vi/hVv4saQm5Do/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hVv4saQm5Do",
       "url": "https://www.youtube.com/watch?v=hVv4saQm5Do",
-      "duration": "PT21S"
+      "duration": "PT21S",
+      "uploadDate": "2019-03-29T06:41:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -176,7 +177,8 @@ description: "How to defend against Ouchi Gari in BJJ. Recognition cues, defensi
       "thumbnailUrl": "https://i.ytimg.com/vi/qEV8CKGqwWE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qEV8CKGqwWE",
       "url": "https://www.youtube.com/watch?v=qEV8CKGqwWE",
-      "duration": "PT186S"
+      "duration": "PT186S",
+      "uploadDate": "2021-07-29T11:24:09-07:00"
     }
   ]
 }
@@ -194,6 +196,8 @@ description: "How to defend against Ouchi Gari in BJJ. Recognition cues, defensi
 Defending Ouchi Gari requires recognizing the attack early and responding with the appropriate counter-movement before the throw reaches full commitment. The defender's primary challenge is that Ouchi Gari combines a leg attack with upper body manipulation, meaning a purely upper-body or purely lower-body defensive response will be insufficient. Effective defense begins well before the throw itself—it starts with grip denial and posture maintenance that prevent the attacker from establishing the control needed to initiate the technique. Once the attack is in progress, the defender must choose between stepping the attacked leg clear, sprawling to deny the reaping action, or using circular movement to create an angle that nullifies the throw. At the highest levels, skilled defenders convert Ouchi Gari defense into counter-attack opportunities, using the attacker's forward commitment against them through counter-throws or guard pulls that exploit their momentary single-leg base. Understanding the biomechanics of why Ouchi Gari works—the combination of rear-corner kuzushi with inside leg removal—allows the defender to address the root causes rather than merely reacting to symptoms.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Ouchi Gari/Attacker|Ouchi Gari as the attacker]] · **Both sides**: [[Transitions/Ouchi Gari|Ouchi Gari]]
 
 </section>
 

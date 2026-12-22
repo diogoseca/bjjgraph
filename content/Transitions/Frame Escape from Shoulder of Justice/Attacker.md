@@ -197,7 +197,8 @@ description: "Execute the Frame Escape from Shoulder of Justice with systematic 
       "thumbnailUrl": "https://i.ytimg.com/vi/yUHv2mR8WM0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yUHv2mR8WM0?start=93",
       "url": "https://www.youtube.com/watch?v=yUHv2mR8WM0",
-      "duration": "PT325S"
+      "duration": "PT325S",
+      "uploadDate": "2023-05-27T11:04:32-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Execute the Frame Escape from Shoulder of Justice with systematic 
 As the attacker executing this escape, you are the bottom player trapped under Shoulder of Justice with intense jaw pressure compromising your comfort and defensive structure. Your objective is to create structural frames using forearm positioning and skeletal alignment, then leverage precisely timed hip escapes during the opponent's weight shifts to create enough space for knee insertion and half guard recovery. The key challenge is maintaining composure under significant physical discomfort while executing a disciplined, multi-step escape sequence that avoids the reactive arm extensions and panicked movements that your opponent is deliberately provoking through their pressure application.
 
 **From Position**: [[Positions/Shoulder of Justice]] (Bottom)
+
+**Other side**: [[Transitions/Frame Escape from Shoulder of Justice/Defender|Frame Escape from Shoulder of Justice as the defender]] · **Both sides**: [[Transitions/Frame Escape from Shoulder of Justice|Frame Escape from Shoulder of Justice]]
 
 </section>
 

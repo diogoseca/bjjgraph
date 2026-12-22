@@ -160,6 +160,8 @@ Defending the Pass Half Butterfly requires recognizing the passer's intent to ne
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard/Half Butterfly]] (Top)
 
+**Other side**: [[Transitions/Pass Half Butterfly/Attacker|Pass Half Butterfly as the attacker]] · **Both sides**: [[Transitions/Pass Half Butterfly|Pass Half Butterfly]]
+
 </section>
 
 

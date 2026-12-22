@@ -51,7 +51,8 @@ description: "Master Leg Extraction Escape from Gogoplata Control in BJJ. Comple
       "thumbnailUrl": "https://i.ytimg.com/vi/7WcJK3B-Gwc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7WcJK3B-Gwc?start=28",
       "url": "https://www.youtube.com/watch?v=7WcJK3B-Gwc",
-      "duration": "PT101S"
+      "duration": "PT101S",
+      "uploadDate": "2010-07-30T11:45:47-07:00"
     }
   ]
 }

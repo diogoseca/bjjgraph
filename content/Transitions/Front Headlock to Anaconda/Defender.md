@@ -165,7 +165,8 @@ description: "How to defend against Front Headlock to Anaconda in BJJ. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/At1_GDu4hSc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/At1_GDu4hSc",
       "url": "https://www.youtube.com/watch?v=At1_GDu4hSc",
-      "duration": "PT22S"
+      "duration": "PT22S",
+      "uploadDate": "2016-08-18T10:27:05-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Front Headlock to Anaconda in BJJ. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/s94GexEkoQ0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/s94GexEkoQ0",
       "url": "https://www.youtube.com/watch?v=s94GexEkoQ0",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2019-07-18T07:15:57-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "How to defend against Front Headlock to Anaconda in BJJ. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/SXm9wA1HcvM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SXm9wA1HcvM",
       "url": "https://www.youtube.com/watch?v=SXm9wA1HcvM",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2017-02-15T06:12:01-08:00"
     }
   ]
 }
@@ -204,6 +207,8 @@ The defender's primary tools are hand fighting on the choking arm, near-arm prot
 Strategically, the defender should recognize that the attacker must accomplish multiple steps in sequence—thread the arm, trap the near arm, lock the grip, and execute the roll. Disrupting any single link in this chain prevents the finish. The best defenders develop sensitivity to the attacker's weight shifts and arm movements, allowing them to identify which phase the attacker is entering and apply the appropriate counter before the next phase begins.
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
+
+**Other side**: [[Transitions/Front Headlock to Anaconda/Attacker|Front Headlock to Anaconda as the attacker]] · **Both sides**: [[Transitions/Front Headlock to Anaconda|Front Headlock to Anaconda]]
 
 </section>
 

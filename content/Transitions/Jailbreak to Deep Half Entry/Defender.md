@@ -165,7 +165,8 @@ description: "How to defend against Jailbreak to Deep Half Entry in BJJ. Recogni
       "thumbnailUrl": "https://i.ytimg.com/vi/K0XMj9BNJ8U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/K0XMj9BNJ8U",
       "url": "https://www.youtube.com/watch?v=K0XMj9BNJ8U",
-      "duration": "PT133S"
+      "duration": "PT133S",
+      "uploadDate": "2022-10-20T21:38:37-07:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ Defending the Jailbreak to Deep Half Entry requires the top player to recognize 
 The most critical defensive window occurs during the bottom player's hip drop and rotation phase. Before they thread underneath, you can use crossface pressure, underhook stripping, and hip positioning to shut down the entry. Once they get their head past your hip line with grips established, you are already in deep half and must shift to deep half top defense instead. Early recognition and immediate response are the keys to preventing this transition from succeeding.
 
 **Opponent's Starting Position**: [[Positions/Jailbreak]] (Bottom)
+
+**Other side**: [[Transitions/Jailbreak to Deep Half Entry/Attacker|Jailbreak to Deep Half Entry as the attacker]] · **Both sides**: [[Transitions/Jailbreak to Deep Half Entry|Jailbreak to Deep Half Entry]]
 
 </section>
 

@@ -51,7 +51,8 @@ description: "Master the Leg Drag Pass in BJJ. Dominant guard passing technique 
       "thumbnailUrl": "https://i.ytimg.com/vi/RZ9cDa-7s1o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RZ9cDa-7s1o?start=26",
       "url": "https://www.youtube.com/watch?v=RZ9cDa-7s1o",
-      "duration": "PT550S"
+      "duration": "PT550S",
+      "uploadDate": "2023-07-10T07:12:13-07:00"
     }
   ]
 }

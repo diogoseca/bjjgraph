@@ -157,7 +157,8 @@ description: "Defend the leg drag from De La Riva Guard. Recognition cues, timin
       "thumbnailUrl": "https://i.ytimg.com/vi/fO9mvIlh4Yw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fO9mvIlh4Yw",
       "url": "https://www.youtube.com/watch?v=fO9mvIlh4Yw",
-      "duration": "PT200S"
+      "duration": "PT200S",
+      "uploadDate": "2019-08-20T20:06:48-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Defend the leg drag from De La Riva Guard. Recognition cues, timin
 Defending the leg drag from DLR requires early recognition and proactive prevention rather than reactive escaping. Once the leg is fully dragged across your body and the passer establishes hip pressure, recovery becomes exponentially difficult—making pre-emptive defense essential. The most effective defensive approach combines active grip fighting to deny the controlling grips, dynamic hip movement to prevent the cross-body angle, and immediate guard recovery attempts at the first sign of the drag. Understanding the passer's grip sequence and the specific timing windows where the drag is most vulnerable to disruption allows you to interrupt the technique before it reaches the point of no return, maintaining your DLR guard or transitioning to an alternative defensive structure.
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard]] (Top)
+
+**Other side**: [[Transitions/Leg Drag from DLR/Attacker|Leg Drag from DLR as the attacker]] · **Both sides**: [[Transitions/Leg Drag from DLR|Leg Drag from DLR]]
 
 </section>
 

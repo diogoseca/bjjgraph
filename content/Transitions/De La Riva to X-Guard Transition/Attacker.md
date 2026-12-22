@@ -191,7 +191,8 @@ description: "How to execute De La Riva to X-Guard Transition in BJJ. Attacking 
       "thumbnailUrl": "https://i.ytimg.com/vi/cSYO_xLB7KU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cSYO_xLB7KU",
       "url": "https://www.youtube.com/watch?v=cSYO_xLB7KU",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2018-01-19T07:00:08-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute De La Riva to X-Guard Transition in BJJ. Attacking 
 The De La Riva to X-Guard Transition represents the systematic framework for converting the controlling mechanics of De La Riva Guard into the elevating and sweeping power of X-Guard position. Unlike isolated techniques, this concept encompasses the biomechanical principles, timing considerations, and strategic decision-making that enable seamless positional flow between these two fundamental guard systems. This transition serves as both an offensive adaptation when initial De La Riva attacks are defended and a proactive entry strategy that leverages opponent's posture and base positioning to create superior sweeping opportunities. The ability to flow between these positions transforms static guard retention into dynamic offensive pressure, making it one of the most powerful conceptual frameworks in modern guard play. Understanding this transition requires mastery of hook mechanics, grip control transitions, and the ability to read opponent weight distribution in real-time.
 
 **From Position**: [[Positions/De La Riva Guard]] (Bottom)
+
+**Other side**: [[Transitions/De La Riva to X-Guard Transition/Defender|De La Riva to X-Guard Transition as the defender]] · **Both sides**: [[Transitions/De La Riva to X-Guard Transition|De La Riva to X-Guard Transition]]
 
 </section>
 

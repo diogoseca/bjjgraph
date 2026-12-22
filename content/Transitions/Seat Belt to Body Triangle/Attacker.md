@@ -186,6 +186,8 @@ As the attacker executing the Seat Belt to Body Triangle transition, your object
 
 **From Position**: [[Positions/Back Control/Seat Belt Control Back]] (Top)
 
+**Other side**: [[Transitions/Seat Belt to Body Triangle/Defender|Seat Belt to Body Triangle as the defender]] · **Both sides**: [[Transitions/Seat Belt to Body Triangle|Seat Belt to Body Triangle]]
+
 </section>
 
 

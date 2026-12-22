@@ -191,7 +191,8 @@ description: "How to execute Pass to Side Control in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/Q-ZBPkqGOgE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Q-ZBPkqGOgE",
       "url": "https://www.youtube.com/watch?v=Q-ZBPkqGOgE",
-      "duration": "PT134S"
+      "duration": "PT134S",
+      "uploadDate": "2022-09-27T08:43:06-07:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ The fundamental challenge of this pass is extracting your legs from the symmetri
 This transition exemplifies the principle that positional dominance sometimes outweighs submission hunting. Against defensive opponents who excel at heel protection, repeatedly attacking leg locks may waste energy with diminishing returns. Recognizing when to abandon the entanglement and advance position separates intermediate practitioners from advanced ones. The 3 points earned for the pass often proves more valuable than continued position-neutral leg lock exchanges.
 
 **From Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
+
+**Other side**: [[Transitions/Pass to Side Control/Defender|Pass to Side Control as the defender]] · **Both sides**: [[Transitions/Pass to Side Control|Pass to Side Control]]
 
 </section>
 

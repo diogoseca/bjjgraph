@@ -51,7 +51,8 @@ description: "Master the Butterfly Hook Sweep in BJJ. Complete guide covering ex
       "thumbnailUrl": "https://i.ytimg.com/vi/is7gMf-wYuA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/is7gMf-wYuA",
       "url": "https://www.youtube.com/watch?v=is7gMf-wYuA",
-      "duration": "PT13S"
+      "duration": "PT13S",
+      "uploadDate": "2020-03-19T17:49:55-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Butterfly Hook Sweep in BJJ. Complete guide covering ex
       "thumbnailUrl": "https://i.ytimg.com/vi/2hc9sl1hEkE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2hc9sl1hEkE",
       "url": "https://www.youtube.com/watch?v=2hc9sl1hEkE",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2022-03-29T08:37:03-07:00"
     }
   ]
 }

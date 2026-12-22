@@ -191,7 +191,8 @@ description: "How to execute Triangle from Guard in BJJ. Attacking perspective w
       "thumbnailUrl": "https://i.ytimg.com/vi/Ekg3PrW62Ts/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ekg3PrW62Ts",
       "url": "https://www.youtube.com/watch?v=Ekg3PrW62Ts",
-      "duration": "PT85S"
+      "duration": "PT85S",
+      "uploadDate": "2020-07-12T00:33:57-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Triangle from Guard in BJJ. Attacking perspective w
       "thumbnailUrl": "https://i.ytimg.com/vi/8osperxGvxU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8osperxGvxU",
       "url": "https://www.youtube.com/watch?v=8osperxGvxU",
-      "duration": "PT113S"
+      "duration": "PT113S",
+      "uploadDate": "2017-08-11T13:26:05-07:00"
     }
   ]
 }
@@ -220,6 +222,8 @@ The technique exploits a critical timing window when the opponent attempts to re
 Strategically, the Triangle from Guard serves as the cornerstone threat that makes the entire Mission Control system functional. Without a credible triangle threat, the top person can focus entirely on posture recovery without consequence. The threat of the triangle forces the opponent into defensive arm positioning that opens omoplata entries, and attempts to defend the omoplata reopen the triangle. This creates the dilemma-based offense that defines effective rubber guard play. Advanced practitioners chain the triangle threat with New York transitions, omoplata sweeps, and gogoplata entries, using the triangle as the hub of a submission web that forces opponents into increasingly compromised defensive positions.
 
 **From Position**: [[Positions/Rubber Guard/Mission Control]] (Bottom)
+
+**Other side**: [[Transitions/Triangle from Guard/Defender|Triangle from Guard as the defender]] · **Both sides**: [[Transitions/Triangle from Guard|Triangle from Guard]]
 
 </section>
 

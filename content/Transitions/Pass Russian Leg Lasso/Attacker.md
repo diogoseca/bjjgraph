@@ -197,7 +197,8 @@ description: "Complete guide to passing the Russian Leg Lasso guard in BJJ. Syst
       "thumbnailUrl": "https://i.ytimg.com/vi/kNpws9uAY8o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kNpws9uAY8o?start=27",
       "url": "https://www.youtube.com/watch?v=kNpws9uAY8o",
-      "duration": "PT383S"
+      "duration": "PT383S",
+      "uploadDate": "2020-08-23T00:24:21-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Complete guide to passing the Russian Leg Lasso guard in BJJ. Syst
 Passing the Russian Leg Lasso from the attacker's perspective requires a disciplined, sequential approach to dismantling one of the most complex guard configurations in modern gi jiu-jitsu. The passer must resist the temptation to force through the guard or yank the trapped arm free, instead committing to a methodical grip-breaking progression that removes the guard's supporting structures before addressing the lasso itself. The attacker's primary strategic advantage is that they can choose when and how to engage each control point, dictating the pace of the exchange. Success depends on maintaining upright posture and a wide base throughout the grip-fighting phase, then transitioning immediately to forward pressure once the lasso is neutralized, leaving no gap for the guard player to re-establish controls.
 
 **From Position**: [[Positions/Lasso Guard/Russian Leg Lasso]] (Top)
+
+**Other side**: [[Transitions/Pass Russian Leg Lasso/Defender|Pass Russian Leg Lasso as the defender]] · **Both sides**: [[Transitions/Pass Russian Leg Lasso|Pass Russian Leg Lasso]]
 
 </section>
 

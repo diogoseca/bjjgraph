@@ -185,7 +185,8 @@ description: "How to execute the Transition to Old School from half guard bottom
       "thumbnailUrl": "https://i.ytimg.com/vi/l79h-oYC96k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/l79h-oYC96k?start=15",
       "url": "https://www.youtube.com/watch?v=l79h-oYC96k",
-      "duration": "PT181S"
+      "duration": "PT181S",
+      "uploadDate": "2014-02-23T22:43:38-08:00"
     }
   ]
 }
@@ -200,6 +201,8 @@ description: "How to execute the Transition to Old School from half guard bottom
 Executing the Transition to Old School requires methodical establishment of three interlocking controls from half guard bottom. The attacker (bottom player) must secure the lockdown on the trapped leg, win the underhook battle on the near side, and establish head control with the far arm. This sequence creates the complete Old School position from which high-percentage sweeps and submissions become immediately available. The transition rewards patience and technical precision over explosive movement, as each control element must be secured before advancing to the next. Rushing the sequence, particularly attempting the underhook before the lockdown is tight, exposes the bottom player to crossface pressure that flattens them and kills offensive potential.
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Half Guard to Old School/Defender|Half Guard to Old School as the defender]] · **Both sides**: [[Transitions/Half Guard to Old School|Half Guard to Old School]]
 
 </section>
 

@@ -170,7 +170,8 @@ description: "Master Single Leg X-Guard Bottom in BJJ. Complete guide covering s
       "thumbnailUrl": "https://i.ytimg.com/vi/k0tmlrPk8B4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/k0tmlrPk8B4",
       "url": "https://www.youtube.com/watch?v=k0tmlrPk8B4",
-      "duration": "PT310S"
+      "duration": "PT310S",
+      "uploadDate": "2019-07-01T15:22:32-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Single Leg X-Guard Bottom in BJJ. Complete guide covering s
       "thumbnailUrl": "https://i.ytimg.com/vi/EcxCadpBePk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EcxCadpBePk",
       "url": "https://www.youtube.com/watch?v=EcxCadpBePk",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2023-08-30T08:43:27-07:00"
     }
   ]
 }
@@ -193,6 +195,8 @@ description: "Master Single Leg X-Guard Bottom in BJJ. Complete guide covering s
 <section id="overview" class="content-section">
 
 Single Leg X-Guard Bottom represents one of the most versatile and effective positions in modern Brazilian Jiu-Jitsu, offering practitioners a powerful platform for both sweeping and leg attack systems. The position is characterized by a specific leg configuration where the bottom player entangles one of the opponent's legs using an inside leg wrap around the ankle or lower calf, while the outside foot creates an active hook on the opponent's hip or inner thigh. This configuration creates exceptional control over the opponent's balance and base, offering powerful sweeping leverage and direct pathways to modern leg lock positions. The fundamental strength of Single Leg X-Guard lies in its ability to elevate and off-balance the opponent while maintaining multiple offensive options. Unlike many guard positions that specialize in either sweeping or submissions, SLX excels at both, making it a critical component of contemporary BJJ strategy. The position serves as a bridge between traditional guard play and modern leg entanglement systems, allowing practitioners to seamlessly flow between upper body attacks through sweeps and lower body attacks through leg locks. This versatility makes SLX particularly effective in no-gi competition, where the absence of gi grips places greater emphasis on body positioning and leg control. The effectiveness of Single Leg X-Guard has been proven at the highest levels of competition, with numerous world champions utilizing the position as a cornerstone of their guard systems. The position's relevance has only increased in recent years as leg lock strategies have become more prominent in competitive BJJ, making SLX an essential position for any serious practitioner to master.
+
+**Other side**: [[Positions/X-Guard/Single Leg X-Guard/Top|Single Leg X-Guard from the top]] · **Both sides**: [[Positions/X-Guard/Single Leg X-Guard|Single Leg X-Guard]]
 
 </section>
 

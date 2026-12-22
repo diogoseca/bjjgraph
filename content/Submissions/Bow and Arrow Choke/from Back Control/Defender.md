@@ -157,7 +157,8 @@ description: "Learn to defend and escape the Bow and Arrow Choke from back contr
       "thumbnailUrl": "https://i.ytimg.com/vi/Iz0aesx6cKk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Iz0aesx6cKk",
       "url": "https://www.youtube.com/watch?v=Iz0aesx6cKk",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2015-05-29T08:07:59-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Learn to defend and escape the Bow and Arrow Choke from back contr
       "thumbnailUrl": "https://i.ytimg.com/vi/J91GRsql-ZA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/J91GRsql-ZA",
       "url": "https://www.youtube.com/watch?v=J91GRsql-ZA",
-      "duration": "PT114S"
+      "duration": "PT114S",
+      "uploadDate": "2023-10-22T01:00:09-07:00"
     }
   ]
 }
@@ -183,6 +185,8 @@ Defending the Bow and Arrow Choke from back control requires recognizing the att
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
 
+
+**Other side**: [[Submissions/Bow and Arrow Choke/from Back Control/Attacker|Bow and Arrow Choke from Back Control as the attacker]] · **Both sides**: [[Submissions/Bow and Arrow Choke/from Back Control|Bow and Arrow Choke from Back Control]]
 
 </section>
 

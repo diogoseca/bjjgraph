@@ -197,7 +197,8 @@ description: "Learn to execute the Escape from Crab Ride in BJJ. Step-by-step gu
       "thumbnailUrl": "https://i.ytimg.com/vi/-S6bU0mQp1Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-S6bU0mQp1Y",
       "url": "https://www.youtube.com/watch?v=-S6bU0mQp1Y",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2021-07-30T20:26:33-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Learn to execute the Escape from Crab Ride in BJJ. Step-by-step gu
 Executing the Escape from Crab Ride requires a systematic approach that addresses the three layers of control the top player maintains: the hook under your hip, the upper body grips, and the chest-to-back pressure. As the escaper, your primary objective is to strip the hook and recover guard before the opponent can insert a second hook and consolidate full back control. The escape demands coordinated movement between your upper and lower body, combining frame creation and grip fighting with explosive hip displacement. Understanding the mechanical vulnerabilities of crab ride, particularly its reliance on a single hook and perpendicular alignment, allows you to exploit specific windows where the control structure is weakest. Successful execution typically results in half guard recovery, though well-timed attempts can yield more favorable positions including butterfly guard or even scramble opportunities.
 
 **From Position**: [[Positions/Crab Ride]] (Bottom)
+
+**Other side**: [[Transitions/Escape from Crab Ride/Defender|Escape from Crab Ride as the defender]] · **Both sides**: [[Transitions/Escape from Crab Ride|Escape from Crab Ride]]
 
 </section>
 

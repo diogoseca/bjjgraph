@@ -191,7 +191,8 @@ description: "How to execute Spider Guard to Omoplata in BJJ. Attacking perspect
       "thumbnailUrl": "https://i.ytimg.com/vi/wl48JJRddV8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wl48JJRddV8",
       "url": "https://www.youtube.com/watch?v=wl48JJRddV8",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2020-06-14T23:12:27-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute Spider Guard to Omoplata in BJJ. Attacking perspect
 The Spider Guard to Omoplata attack requires precise coordination between grip control, foot pressure, hip movement, and explosive leg swing to capture the opponent's shoulder in the omoplata configuration. From spider guard bottom, you use your feet on the opponent's biceps and sleeve grips to create arm extension and posture breakdown, then exploit the moment when their weight commits forward or their arm is maximally extended to swing your leg over their shoulder and sit up into dominant omoplata control. The entire sequence from initial spider guard pressure through established omoplata control should flow as one continuous chain of movements. The attacking mindset requires patience during setup, recognizing that the omoplata opportunity must be created through persistent spider guard pressure rather than forced from a neutral position. Once the timing window appears, the execution must be explosive and committed, as a hesitant or partial entry gives the opponent time to counter.
 
 **From Position**: [[Positions/Spider Guard]] (Bottom)
+
+**Other side**: [[Transitions/Spider Guard to Omoplata/Defender|Spider Guard to Omoplata as the defender]] · **Both sides**: [[Transitions/Spider Guard to Omoplata|Spider Guard to Omoplata]]
 
 </section>
 

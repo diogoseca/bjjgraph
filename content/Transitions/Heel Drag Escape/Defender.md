@@ -152,6 +152,8 @@ Defending against the Heel Drag Escape requires the top mount player to understa
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Bottom)
 
+**Other side**: [[Transitions/Heel Drag Escape/Attacker|Heel Drag Escape as the attacker]] · **Both sides**: [[Transitions/Heel Drag Escape|Heel Drag Escape]]
+
 </section>
 
 

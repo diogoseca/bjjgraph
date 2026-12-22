@@ -197,7 +197,8 @@ description: "How to execute Inside Ashi-Garami to Cross Ashi in BJJ. Attacking 
       "thumbnailUrl": "https://i.ytimg.com/vi/lVYMMNbJjRk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lVYMMNbJjRk",
       "url": "https://www.youtube.com/watch?v=lVYMMNbJjRk",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2020-04-17T08:41:33-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "How to execute Inside Ashi-Garami to Cross Ashi in BJJ. Attacking 
       "thumbnailUrl": "https://i.ytimg.com/vi/pxncCa02Bzo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pxncCa02Bzo",
       "url": "https://www.youtube.com/watch?v=pxncCa02Bzo",
-      "duration": "PT178S"
+      "duration": "PT178S",
+      "uploadDate": "2017-11-22T03:06:39-08:00"
     }
   ]
 }
@@ -226,6 +228,8 @@ The mechanical change involves reconfiguring your leg position from parallel ash
 Strategically, this transition serves as an essential response when opponents successfully defend Inside Ashi attacks by rotating their knee line away from danger. Rather than forcing suboptimal attacks, advanced practitioners recognize when the opponent's defensive movement actually creates better opportunities from Cross Ashi. The ability to fluidly transition between ashi configurations based on opponent reactions is characteristic of high-level leg lock systems and demonstrates sophisticated positional awareness.
 
 **From Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
+
+**Other side**: [[Transitions/Inside Ashi-Garami to Cross Ashi/Defender|Inside Ashi-Garami to Cross Ashi as the defender]] · **Both sides**: [[Transitions/Inside Ashi-Garami to Cross Ashi|Inside Ashi-Garami to Cross Ashi]]
 
 </section>
 

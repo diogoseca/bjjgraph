@@ -185,7 +185,8 @@ description: "Stack from Chill Dog (attacker): Keep the free hand available for 
       "thumbnailUrl": "https://i.ytimg.com/vi/Yct0FnRjGP8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Yct0FnRjGP8",
       "url": "https://www.youtube.com/watch?v=Yct0FnRjGP8",
-      "duration": "PT133S"
+      "duration": "PT133S",
+      "uploadDate": "2009-04-02T16:59:58-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Stack from Chill Dog (attacker): Keep the free hand available for 
       "thumbnailUrl": "https://i.ytimg.com/vi/kaVklKMW3aw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kaVklKMW3aw",
       "url": "https://www.youtube.com/watch?v=kaVklKMW3aw",
-      "duration": "PT94S"
+      "duration": "PT94S",
+      "uploadDate": "2008-10-26T15:13:47-07:00"
     }
   ]
 }
@@ -218,6 +220,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 The safe passing checkpoint is a free shoulder and inside arm position, with hip control that opens the high leg without folding the partner onto the neck. Stop there and re-establish posture if the leg remains attached; downward force is not a substitute for clearance.
 
 **From Position**: [[Positions/Rubber Guard/Chill Dog]] (Top)
+
+**Other side**: [[Transitions/Stack from Chill Dog/Defender|Stack from Chill Dog as the defender]] · **Both sides**: [[Transitions/Stack from Chill Dog|Stack from Chill Dog]]
 
 </section>
 

@@ -152,7 +152,8 @@ description: "Chill Dog top perspective: Keep the free hand available for framin
       "thumbnailUrl": "https://i.ytimg.com/vi/fVp3cJSjOfc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fVp3cJSjOfc",
       "url": "https://www.youtube.com/watch?v=fVp3cJSjOfc",
-      "duration": "PT178S"
+      "duration": "PT178S",
+      "uploadDate": "2020-04-18T08:15:41-07:00"
     },
     {
       "@type": "VideoObject",
@@ -162,7 +163,8 @@ description: "Chill Dog top perspective: Keep the free hand available for framin
       "thumbnailUrl": "https://i.ytimg.com/vi/-lMabjvtaLk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-lMabjvtaLk",
       "url": "https://www.youtube.com/watch?v=-lMabjvtaLk",
-      "duration": "PT252S"
+      "duration": "PT252S",
+      "uploadDate": "2019-01-16T20:12:27-08:00"
     }
   ]
 }
@@ -181,6 +183,8 @@ Keep the free hand available for framing while preventing the isolated elbow fro
 Recover the elbow toward your ribs only when the leg enclosure has slack, rather than jerking the shoulder. Bring the head and chest upright in stages after clearing the upper-body control. Do not drive the partner onto the neck or force the bent leg sideways to escape the control.
 
 New York supplies the arm isolation; clearing the neck changes the controlling hand and forearm position without abandoning the knee hug. This is a guard exchange with the players facing each other. Keep the knee close to the torso and move from the hip. Release to guard if posture control demands knee torque or if the partner is stacked on the neck.
+
+**Other side**: [[Positions/Rubber Guard/Chill Dog/Bottom|Chill Dog from the bottom]] · **Both sides**: [[Positions/Rubber Guard/Chill Dog|Chill Dog]]
 
 </section>
 

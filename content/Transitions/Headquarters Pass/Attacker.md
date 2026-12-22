@@ -185,7 +185,8 @@ description: "How to execute Headquarters Pass in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/IUvwQc_Y6RA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IUvwQc_Y6RA",
       "url": "https://www.youtube.com/watch?v=IUvwQc_Y6RA",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2021-08-13T09:39:32-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Headquarters Pass in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/YNmgTjIxtNQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YNmgTjIxtNQ",
       "url": "https://www.youtube.com/watch?v=YNmgTjIxtNQ",
-      "duration": "PT159S"
+      "duration": "PT159S",
+      "uploadDate": "2020-04-22T22:00:09-07:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "How to execute Headquarters Pass in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/VDsDFK-ntLE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VDsDFK-ntLE",
       "url": "https://www.youtube.com/watch?v=VDsDFK-ntLE",
-      "duration": "PT195S"
+      "duration": "PT195S",
+      "uploadDate": "2023-04-10T06:24:17-07:00"
     }
   ]
 }
@@ -220,6 +223,8 @@ description: "How to execute Headquarters Pass in BJJ. Attacking perspective wit
 The Headquarters Pass is a fundamental position and passing sequence that establishes dominant control over the half guard player before advancing to side control. This position, popularized by modern no-gi grapplers, creates a stable platform where the passer controls the opponent's legs while maintaining strong shoulder pressure and crossface control. The headquarters position neutralizes most half guard retention strategies by controlling the opponent's bottom leg and preventing them from creating frames or recovering full guard. From this controlling position, the passer can systematically break down the opponent's defenses and transition to side control with minimal risk of being swept or re-guarded. The headquarters pass is particularly effective because it allows the passer to pause, assess the opponent's defensive reactions, and choose from multiple finishing options based on how the opponent responds.
 
 **From Position**: [[Positions/Headquarters Position]] (Top)
+
+**Other side**: [[Transitions/Headquarters Pass/Defender|Headquarters Pass as the defender]] · **Both sides**: [[Transitions/Headquarters Pass|Headquarters Pass]]
 
 </section>
 

@@ -185,7 +185,8 @@ description: "How to execute Triangle Escape in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/MdsD3i8l3ao/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MdsD3i8l3ao",
       "url": "https://www.youtube.com/watch?v=MdsD3i8l3ao",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2022-02-06T18:12:15-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Triangle Escape in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/dJOw0ZEyXXc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dJOw0ZEyXXc",
       "url": "https://www.youtube.com/watch?v=dJOw0ZEyXXc",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2018-06-03T09:43:56-07:00"
     }
   ]
 }
@@ -210,6 +212,8 @@ description: "How to execute Triangle Escape in BJJ. Attacking perspective with 
 The Triangle Escape is a critical defensive technique for escaping one of Brazilian Jiu-Jitsu's most dominant submission positions. When caught in a triangle choke, the defender faces a race against time as blood flow to the brain becomes restricted. Understanding the mechanics of the triangle allows practitioners to identify escape windows and execute proper defensive sequences. The escape requires a combination of posture management, pressure redirection, and strategic positioning to break the configuration before the choke becomes fully locked. Early recognition and immediate defensive action dramatically increase escape success rates, making this skill essential for all practitioners. The triangle escape encompasses multiple strategies depending on the stage of the attack, from preventing the initial lock to escaping fully secured positions. Advanced practitioners develop sensitivity to triangle entries and can abort attacks before they materialize, while beginners must focus on fundamental escape mechanics and preventing the worst-case scenario of a fully locked submission.
 
 **From Position**: [[Positions/Triangle Control]] (Top)
+
+**Other side**: [[Transitions/Triangle Escape/Defender|Triangle Escape as the defender]] · **Both sides**: [[Transitions/Triangle Escape|Triangle Escape]]
 
 </section>
 

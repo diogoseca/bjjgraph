@@ -192,6 +192,8 @@ The technique requires sensitivity to feel when the opponent commits to turning 
 
 **From Position**: [[Positions/Leg Drag Control]] (Top)
 
+**Other side**: [[Transitions/Leg Drag to Crucifix/Defender|Leg Drag to Crucifix as the defender]] · **Both sides**: [[Transitions/Leg Drag to Crucifix|Leg Drag to Crucifix]]
+
 </section>
 
 

@@ -191,7 +191,8 @@ description: "Step-by-step guide to finishing the arm triangle from Kuzure Kesa 
       "thumbnailUrl": "https://i.ytimg.com/vi/xz9-FEBFFIo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xz9-FEBFFIo",
       "url": "https://www.youtube.com/watch?v=xz9-FEBFFIo",
-      "duration": "PT32S"
+      "duration": "PT32S",
+      "uploadDate": "2022-09-29T13:28:15-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Attacking the arm triangle from Kuzure Kesa Gatame leverages the position's buil
 
 **From Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
+
+**Other side**: [[Submissions/Arm Triangle/from Kuzure Kesa Gatame/Defender|Arm Triangle from Kuzure Kesa Gatame as the defender]] · **Both sides**: [[Submissions/Arm Triangle/from Kuzure Kesa Gatame|Arm Triangle from Kuzure Kesa Gatame]]
 
 </section>
 

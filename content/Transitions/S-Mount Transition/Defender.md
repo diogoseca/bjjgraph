@@ -173,7 +173,8 @@ description: "How to defend against S-Mount Transition in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/WKqvJLpq7nc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WKqvJLpq7nc",
       "url": "https://www.youtube.com/watch?v=WKqvJLpq7nc",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2015-04-10T10:17:58-07:00"
     }
   ]
 }
@@ -188,6 +189,8 @@ description: "How to defend against S-Mount Transition in BJJ. Recognition cues,
 Defending the S-Mount Transition requires recognizing the technique during its early phases and responding before the attacker completes the leg-over-head movement. Once fully established, S-Mount is one of the most difficult positions to escape because both legs actively pin the defender while the arm is isolated for submission. The critical defensive window exists during the transition itself, specifically between when the attacker begins shifting weight forward and when the top leg clears the head. During this brief window, the attacker's base is temporarily compromised as they move from the stable Modified Mount structure to the perpendicular S-Mount configuration. Effective defense requires understanding the sequential nature of the transition: the attacker must first secure arm control, then shift weight, then slide the base leg, and finally swing the top leg over. Each phase presents specific defensive opportunities that diminish as the sequence progresses. The defender's primary objective is preventing the leg from clearing the head, as this single event transforms the position from recoverable to nearly terminal. If the transition completes, defensive priorities shift entirely to arm protection and survival while seeking any opportunity to create space for guard recovery.
 
 **Opponent's Starting Position**: [[Positions/Mount/Modified Mount]] (Top)
+
+**Other side**: [[Transitions/S-Mount Transition/Attacker|S-Mount Transition as the attacker]] · **Both sides**: [[Transitions/S-Mount Transition|S-Mount Transition]]
 
 </section>
 

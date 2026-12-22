@@ -51,7 +51,8 @@ description: "Master the K-Guard pass in BJJ. Systematic approach to neutralizin
       "thumbnailUrl": "https://i.ytimg.com/vi/WV3PwrFShU0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WV3PwrFShU0",
       "url": "https://www.youtube.com/watch?v=WV3PwrFShU0",
-      "duration": "PT430S"
+      "duration": "PT430S",
+      "uploadDate": "2026-04-01T21:31:07-07:00"
     }
   ]
 }

@@ -197,7 +197,8 @@ description: "Master the attacker's perspective for smashing through butterfly h
       "thumbnailUrl": "https://i.ytimg.com/vi/TaiXKQlwj3g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TaiXKQlwj3g?start=24",
       "url": "https://www.youtube.com/watch?v=TaiXKQlwj3g",
-      "duration": "PT153S"
+      "duration": "PT153S",
+      "uploadDate": "2023-03-11T05:09:07-08:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Master the attacker's perspective for smashing through butterfly h
 The attacker in the Smash from Butterfly Half is the top player who must solve the dual problem of neutralizing an active butterfly hook while simultaneously managing a half guard leg trap. The approach demands disciplined sequencing rather than explosive movement. First establish dominant upper body control to prevent sweeps, then systematically crush the butterfly hook's lifting capacity through weight distribution and hip positioning, and finally extract the trapped leg to complete the pass to side control. The attacker must resist the temptation to rush directly to leg extraction, as the butterfly hook creates dangerous sweep opportunities whenever the top player's weight shifts upward or backward. Patience and progressive pressure application distinguish successful smash passers from those who get swept attempting to force the pass.
 
 **From Position**: [[Positions/Half Guard/Butterfly Half Guard]] (Top)
+
+**Other side**: [[Transitions/Smash from Butterfly Half/Defender|Smash from Butterfly Half as the defender]] · **Both sides**: [[Transitions/Smash from Butterfly Half|Smash from Butterfly Half]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "Learn to attack the omoplata from double sleeve guard. Step-by-ste
       "thumbnailUrl": "https://i.ytimg.com/vi/zwQypvk5OUs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zwQypvk5OUs",
       "url": "https://www.youtube.com/watch?v=zwQypvk5OUs",
-      "duration": "PT177S"
+      "duration": "PT177S",
+      "uploadDate": "2024-01-17T13:12:57-08:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Attacking the omoplata from double sleeve guard leverages your existing bilatera
 
 **From Position**: [[Positions/Double Sleeve Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Omoplata/from Double Sleeve Guard/Defender|Omoplata from Double Sleeve Guard as the defender]] · **Both sides**: [[Submissions/Omoplata/from Double Sleeve Guard|Omoplata from Double Sleeve Guard]]
 
 </section>
 

@@ -157,7 +157,8 @@ description: "Learn to prevent and counter the Double Sleeve to Lasso guard tran
       "thumbnailUrl": "https://i.ytimg.com/vi/C2mC8OiW7_s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/C2mC8OiW7_s",
       "url": "https://www.youtube.com/watch?v=C2mC8OiW7_s",
-      "duration": "PT138S"
+      "duration": "PT138S",
+      "uploadDate": "2022-09-26T08:57:36-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Learn to prevent and counter the Double Sleeve to Lasso guard tran
       "thumbnailUrl": "https://i.ytimg.com/vi/GOzoDB10XkY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GOzoDB10XkY",
       "url": "https://www.youtube.com/watch?v=GOzoDB10XkY",
-      "duration": "PT244S"
+      "duration": "PT244S",
+      "uploadDate": "2019-08-26T19:41:06-07:00"
     }
   ]
 }
@@ -182,6 +184,8 @@ description: "Learn to prevent and counter the Double Sleeve to Lasso guard tran
 Defending the Double Sleeve to Lasso transition requires awareness of the bottom player's threading intentions and proactive arm management. As the defender in top position, your objective is to prevent the shin from crossing your arm, which would establish the powerful lasso control that severely restricts your mobility and passing options. Successful defense hinges on recognizing the threading attempt early through specific pre-threading cues, retracting the target arm before the shin completes its path, and using the bottom player's transition attempt as a window to advance your own passing position. Understanding the mechanics of the lasso entry allows you to position your arms and posture in ways that make the thread geometrically difficult, forcing the bottom player to abandon the attempt or settle for inferior guard positions.
 
 **Opponent's Starting Position**: [[Positions/Double Sleeve Guard]] (Bottom)
+
+**Other side**: [[Transitions/Double Sleeve to Lasso/Attacker|Double Sleeve to Lasso as the attacker]] · **Both sides**: [[Transitions/Double Sleeve to Lasso|Double Sleeve to Lasso]]
 
 </section>
 

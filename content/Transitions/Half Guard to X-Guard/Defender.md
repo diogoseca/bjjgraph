@@ -152,6 +152,8 @@ As the defender against the Half Guard to X-Guard transition, you are the top pl
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Half Guard to X-Guard/Attacker|Half Guard to X-Guard as the attacker]] · **Both sides**: [[Transitions/Half Guard to X-Guard|Half Guard to X-Guard]]
+
 </section>
 
 

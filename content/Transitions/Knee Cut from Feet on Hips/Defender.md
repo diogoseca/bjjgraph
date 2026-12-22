@@ -157,7 +157,8 @@ description: "Complete defensive guide against the knee cut pass from feet on hi
       "thumbnailUrl": "https://i.ytimg.com/vi/rP8SOouke1s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rP8SOouke1s",
       "url": "https://www.youtube.com/watch?v=rP8SOouke1s",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2019-10-24T08:18:11-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Complete defensive guide against the knee cut pass from feet on hi
 As the defender against the knee cut from feet on hips, your primary objective is to recognize the pass attempt early and either re-establish your feet-on-hips frames or transition to a more controlling guard before the passer's knee crosses your thigh line. The knee cut from this position follows a predictable sequence—grip establishment at the knees, frame clearance on one side, and knee insertion through the gap—giving you multiple windows to intervene. Your defensive success depends on maintaining active hip mobility, fighting grips aggressively to prevent bilateral knee control, and having rehearsed guard transitions ready for the moment your primary frame is broken. The worst outcome is allowing the passer to establish both the cutting knee and crossface control simultaneously, which collapses your defensive structure and leads to half guard or side control bottom.
 
 **Opponent's Starting Position**: [[Positions/Feet on Hips Guard]] (Top)
+
+**Other side**: [[Transitions/Knee Cut from Feet on Hips/Attacker|Knee Cut from Feet on Hips as the attacker]] · **Both sides**: [[Transitions/Knee Cut from Feet on Hips|Knee Cut from Feet on Hips]]
 
 </section>
 

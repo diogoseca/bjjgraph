@@ -191,7 +191,8 @@ description: "Master the attacker perspective for the Lapel Strip from Worm Guar
       "thumbnailUrl": "https://i.ytimg.com/vi/Q2cf-qMDo2w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Q2cf-qMDo2w",
       "url": "https://www.youtube.com/watch?v=Q2cf-qMDo2w",
-      "duration": "PT107S"
+      "duration": "PT107S",
+      "uploadDate": "2014-06-23T12:53:41-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the attacker perspective for the Lapel Strip from Worm Guar
 The Lapel Strip from Worm Guard Attacker is the top player executing the systematic removal of the bottom player's lapel wrap. This technique requires precise grip fighting, stable base maintenance, and methodical sequencing to break the mechanical advantage that defines worm guard. Success depends on addressing supporting grips before attacking the primary lapel connection, maintaining base against sweep attempts throughout the sequence, and immediately transitioning to a guard pass once the lapel is cleared. The attacker must treat this as a multi-step grip fighting problem rather than a single explosive action, with each step building on the previous one to progressively dismantle the worm guard structure.
 
 **From Position**: [[Positions/Worm Guard]] (Top)
+
+**Other side**: [[Transitions/Lapel Strip from Worm Guard/Defender|Lapel Strip from Worm Guard as the defender]] · **Both sides**: [[Transitions/Lapel Strip from Worm Guard|Lapel Strip from Worm Guard]]
 
 </section>
 

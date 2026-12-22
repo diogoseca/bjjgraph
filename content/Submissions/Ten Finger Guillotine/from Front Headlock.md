@@ -51,7 +51,8 @@ description: "Master the Ten Finger Guillotine from Front Headlock position. Com
       "thumbnailUrl": "https://i.ytimg.com/vi/GpP5UslUIGo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GpP5UslUIGo",
       "url": "https://www.youtube.com/watch?v=GpP5UslUIGo",
-      "duration": "PT130S"
+      "duration": "PT130S",
+      "uploadDate": "2021-09-23T22:53:26-07:00"
     }
   ]
 }

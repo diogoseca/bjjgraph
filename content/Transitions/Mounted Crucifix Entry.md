@@ -51,7 +51,8 @@ description: "Master Mounted Crucifix Entry from S Mount in BJJ. Step-by-step ar
       "thumbnailUrl": "https://i.ytimg.com/vi/41koUZWmeHE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/41koUZWmeHE",
       "url": "https://www.youtube.com/watch?v=41koUZWmeHE",
-      "duration": "PT146S"
+      "duration": "PT146S",
+      "uploadDate": "2020-08-17T07:00:32-07:00"
     }
   ]
 }

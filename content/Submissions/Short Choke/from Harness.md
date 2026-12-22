@@ -51,7 +51,8 @@ description: "Learn the Short Choke from Harness in BJJ. Master gi lapel choke m
       "thumbnailUrl": "https://i.ytimg.com/vi/JleGIo7t5QU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JleGIo7t5QU?start=137",
       "url": "https://www.youtube.com/watch?v=JleGIo7t5QU",
-      "duration": "PT309S"
+      "duration": "PT309S",
+      "uploadDate": "2016-12-13T06:34:33-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Learn the Short Choke from Harness in BJJ. Master gi lapel choke m
       "thumbnailUrl": "https://i.ytimg.com/vi/7txa2emuwfI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7txa2emuwfI",
       "url": "https://www.youtube.com/watch?v=7txa2emuwfI",
-      "duration": "PT160S"
+      "duration": "PT160S",
+      "uploadDate": "2022-07-20T00:00:05-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Learn the Short Choke from Harness in BJJ. Master gi lapel choke m
       "thumbnailUrl": "https://i.ytimg.com/vi/sOCBEA5IX7M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sOCBEA5IX7M",
       "url": "https://www.youtube.com/watch?v=sOCBEA5IX7M",
-      "duration": "PT213S"
+      "duration": "PT213S",
+      "uploadDate": "2024-10-31T09:30:10-07:00"
     }
   ]
 }

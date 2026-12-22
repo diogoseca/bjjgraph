@@ -191,7 +191,8 @@ description: "Learn to attack with the Americana from Shoulder of Justice. Setup
       "thumbnailUrl": "https://i.ytimg.com/vi/NFbf-Yi9BOU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NFbf-Yi9BOU",
       "url": "https://www.youtube.com/watch?v=NFbf-Yi9BOU",
-      "duration": "PT37S"
+      "duration": "PT37S",
+      "uploadDate": "2023-01-14T07:37:32-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to attack with the Americana from Shoulder of Justice. Setup
       "thumbnailUrl": "https://i.ytimg.com/vi/wpZfDVXOeJw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wpZfDVXOeJw",
       "url": "https://www.youtube.com/watch?v=wpZfDVXOeJw",
-      "duration": "PT122S"
+      "duration": "PT122S",
+      "uploadDate": "2021-07-01T06:19:27-07:00"
     }
   ]
 }
@@ -217,6 +219,8 @@ Attacking the Americana from Shoulder of Justice leverages the immense positiona
 
 **From Position**: [[Positions/Shoulder of Justice]] (Top)
 
+
+**Other side**: [[Submissions/Americana/from Shoulder of Justice/Defender|Americana from Shoulder of Justice as the defender]] · **Both sides**: [[Submissions/Americana/from Shoulder of Justice|Americana from Shoulder of Justice]]
 
 </section>
 

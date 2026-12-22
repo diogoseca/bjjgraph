@@ -173,7 +173,8 @@ description: "How to defend against Flying Armbar in BJJ. Recognition, escape pa
       "thumbnailUrl": "https://i.ytimg.com/vi/kNdKfUdgO4I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kNdKfUdgO4I",
       "url": "https://www.youtube.com/watch?v=kNdKfUdgO4I",
-      "duration": "PT92S"
+      "duration": "PT92S",
+      "uploadDate": "2024-08-08T09:00:42-07:00"
     }
   ]
 }
@@ -193,6 +194,8 @@ If the attacker does initiate the jump, your response depends on timing. During 
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Flying Armbar/from Closed Guard/Attacker|Flying Armbar from Closed Guard as the attacker]] · **Both sides**: [[Submissions/Flying Armbar/from Closed Guard|Flying Armbar from Closed Guard]]
 
 </section>
 

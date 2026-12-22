@@ -191,7 +191,8 @@ description: "How to execute Back Control to Crucifix in BJJ. Attacking perspect
       "thumbnailUrl": "https://i.ytimg.com/vi/iwVX3CUXEKM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iwVX3CUXEKM?start=24",
       "url": "https://www.youtube.com/watch?v=iwVX3CUXEKM",
-      "duration": "PT126S"
+      "duration": "PT126S",
+      "uploadDate": "2020-01-29T05:46:56-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Back Control to Crucifix in BJJ. Attacking perspect
       "thumbnailUrl": "https://i.ytimg.com/vi/56LdXtFc_ek/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/56LdXtFc_ek",
       "url": "https://www.youtube.com/watch?v=56LdXtFc_ek",
-      "duration": "PT176S"
+      "duration": "PT176S",
+      "uploadDate": "2019-07-17T12:45:03-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "How to execute Back Control to Crucifix in BJJ. Attacking perspect
 The Back Control to Crucifix transition converts standard rear mount dominance into a superior control platform by systematically isolating both of the opponent's arms. The attacker exploits the opponent's choke defense posture, using the extended arms as entry points for leg and hand traps that eliminate all defensive capability. The sequence follows a strict order: threaten the choke to force arm extension, pin the near arm with the shin, then capture the far arm under the armpit. This methodical approach transforms the opponent's defensive reactions into the mechanism for their own entrapment, creating one of the highest-percentage submission platforms in grappling. Mastery of this transition requires precise timing, patient setup, and the discipline to maintain positional control throughout the vulnerable transition phases rather than rushing to capture both arms simultaneously.
 
 **From Position**: [[Positions/Back Control]] (Top)
+
+**Other side**: [[Transitions/Back Control to Crucifix/Defender|Back Control to Crucifix as the defender]] · **Both sides**: [[Transitions/Back Control to Crucifix|Back Control to Crucifix]]
 
 </section>
 

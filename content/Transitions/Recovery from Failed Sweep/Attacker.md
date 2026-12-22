@@ -191,7 +191,8 @@ description: "Learn to convert failed sweep attempts into productive scrambles f
       "thumbnailUrl": "https://i.ytimg.com/vi/WnRVGlhBSAw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WnRVGlhBSAw?start=33",
       "url": "https://www.youtube.com/watch?v=WnRVGlhBSAw",
-      "duration": "PT152S"
+      "duration": "PT152S",
+      "uploadDate": "2012-07-27T15:01:41-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Learn to convert failed sweep attempts into productive scrambles f
 As the attacker in the scramble from failed sweep, you are the guard player who initiated a sweep attempt from open guard bottom that was defended or partially stuffed by your opponent. Rather than accepting the failed sweep and resettling into guard, your objective is to immediately redirect your momentum and body position to create a competitive scramble where you can fight for top position. This requires a rapid mental and physical shift from supine guard-playing mechanics to explosive wrestling-based scrambling, using whatever grips, momentum, and positional advantages remain from the original sweep attempt. The attacker holds the initiative because the opponent is still reacting to the sweep defense, creating a brief window where their base and awareness are compromised.
 
 **From Position**: [[Positions/Open Guard]] (Bottom)
+
+**Other side**: [[Transitions/Recovery from Failed Sweep/Defender|Recovery from Failed Sweep as the defender]] · **Both sides**: [[Transitions/Recovery from Failed Sweep|Recovery from Failed Sweep]]
 
 </section>
 

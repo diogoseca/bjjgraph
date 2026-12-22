@@ -191,7 +191,8 @@ description: "How to execute Turtle to Truck Entry in BJJ. Attacking perspective
       "thumbnailUrl": "https://i.ytimg.com/vi/yGkKdnPksik/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yGkKdnPksik",
       "url": "https://www.youtube.com/watch?v=yGkKdnPksik",
-      "duration": "PT109S"
+      "duration": "PT109S",
+      "uploadDate": "2022-11-03T01:58:23-07:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ This technique exploits the turtle position's structural vulnerability to latera
 The Turtle to Truck Entry is a gateway to the entire Twister submission system. Once the initial hook is threaded and the leg triangle begins to form, the opponent's defensive options narrow dramatically. The entry creates an immediate fork: the opponent must choose between defending the leg entanglement (exposing their back) or defending their back (allowing the Truck to consolidate). This dilemma-based attacking framework makes the entry exceptionally valuable for practitioners who want to develop a systematic turtle attacking game beyond conventional back takes.
 
 **From Position**: [[Positions/Turtle]] (Top)
+
+**Other side**: [[Transitions/Turtle to Truck Entry/Defender|Turtle to Truck Entry as the defender]] · **Both sides**: [[Transitions/Turtle to Truck Entry|Turtle to Truck Entry]]
 
 </section>
 

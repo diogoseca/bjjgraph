@@ -185,7 +185,8 @@ description: "How to execute Kimura Defense in BJJ. Step-by-step escape mechanic
       "thumbnailUrl": "https://i.ytimg.com/vi/pJG_2XYYaOw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pJG_2XYYaOw",
       "url": "https://www.youtube.com/watch?v=pJG_2XYYaOw",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2019-06-20T21:05:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Kimura Defense in BJJ. Step-by-step escape mechanic
       "thumbnailUrl": "https://i.ytimg.com/vi/uRn3DRICpeY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uRn3DRICpeY",
       "url": "https://www.youtube.com/watch?v=uRn3DRICpeY",
-      "duration": "PT100S"
+      "duration": "PT100S",
+      "uploadDate": "2023-06-25T16:10:45-07:00"
     }
   ]
 }
@@ -210,6 +212,8 @@ description: "How to execute Kimura Defense in BJJ. Step-by-step escape mechanic
 The Kimura Defense attacker is the practitioner escaping from an opponent's kimura grip. This defense operates on three levels: prevention through hand fighting and grip denial, early escape before full lock completion, and late-stage survival when the lock is deep. Success requires recognizing threat stages, maintaining defensive frames, and exploiting timing windows during opponent transitions. Unlike many submission defenses that focus purely on escape, kimura defense integrates offensive transitions, as the attacker's grip commitment creates vulnerabilities. Advanced practitioners transform defensive sequences into offensive opportunities, using the opponent's kimura grip against them through rolling escapes, back takes, or sweep reversals.
 
 **From Position**: [[Positions/Kimura Trap]] (Bottom)
+
+**Other side**: [[Transitions/Kimura Defense/Defender|Kimura Defense as the defender]] · **Both sides**: [[Transitions/Kimura Defense|Kimura Defense]]
 
 </section>
 

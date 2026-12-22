@@ -197,7 +197,8 @@ description: "Master executing guard pulls from ground position in BJJ. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/c9zYACjPEWo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/c9zYACjPEWo",
       "url": "https://www.youtube.com/watch?v=c9zYACjPEWo",
-      "duration": "PT53S"
+      "duration": "PT53S",
+      "uploadDate": "2021-01-06T09:24:40-08:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Master executing guard pulls from ground position in BJJ. Step-by-
 As the attacker executing Pull Guard from Ground, your objective is to transition from a seated or partially grounded position into a fully locked closed guard around your opponent's waist. This requires establishing dominant grips before committing your hips, timing the pull to coincide with your opponent's forward weight distribution, and generating sufficient hip elevation from a low base to wrap and lock your legs. The technique demands coordination between your upper body pull and lower body wrap, creating a unified motion that closes distance and establishes guard simultaneously. Success depends on grip quality, timing precision, and the ability to immediately consolidate closed guard with posture-breaking pressure once the legs are locked.
 
 **From Position**: [[Positions/Standing Guard]] (Bottom)
+
+**Other side**: [[Transitions/Pull Guard from Ground/Defender|Pull Guard from Ground as the defender]] · **Both sides**: [[Transitions/Pull Guard from Ground|Pull Guard from Ground]]
 
 </section>
 

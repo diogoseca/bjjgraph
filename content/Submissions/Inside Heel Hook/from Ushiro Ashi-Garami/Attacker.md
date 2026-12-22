@@ -191,7 +191,8 @@ description: "Learn to attack with the inside heel hook from ushiro ashi-garami.
       "thumbnailUrl": "https://i.ytimg.com/vi/CE-249MNn5A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CE-249MNn5A",
       "url": "https://www.youtube.com/watch?v=CE-249MNn5A",
-      "duration": "PT279S"
+      "duration": "PT279S",
+      "uploadDate": "2023-04-03T06:26:17-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Attacking with the inside heel hook from ushiro ashi-garami requires adapting st
 
 **From Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
+
+**Other side**: [[Submissions/Inside Heel Hook/from Ushiro Ashi-Garami/Defender|Inside Heel Hook from Ushiro Ashi-Garami as the defender]] · **Both sides**: [[Submissions/Inside Heel Hook/from Ushiro Ashi-Garami|Inside Heel Hook from Ushiro Ashi-Garami]]
 
 </section>
 

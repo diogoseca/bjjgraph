@@ -191,7 +191,8 @@ description: "Execute the armbar setup from double sleeve guard with precision. 
       "thumbnailUrl": "https://i.ytimg.com/vi/COwK_QQ9RVs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/COwK_QQ9RVs",
       "url": "https://www.youtube.com/watch?v=COwK_QQ9RVs",
-      "duration": "PT506S"
+      "duration": "PT506S",
+      "uploadDate": "2020-10-05T14:10:19-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Execute the armbar setup from double sleeve guard with precision. 
 The attacker in the armbar setup from double sleeve guard operates from the bottom position, leveraging bilateral sleeve control to isolate one of the opponent's arms and rotate into armbar control. This offensive sequence demands precise coordination between grip manipulation, foot placement, and explosive hip rotation. The attacker must create asymmetric pulling forces that break the opponent's structural alignment while simultaneously generating the angular momentum needed to swing the leg over the opponent's head. Success depends on reading the opponent's weight distribution and timing the pivot to coincide with moments of postural vulnerability, such as when the opponent leans forward to break grips or reaches to establish their own controls.
 
 **From Position**: [[Positions/Double Sleeve Guard]] (Bottom)
+
+**Other side**: [[Transitions/Armbar Setup from Double Sleeve/Defender|Armbar Setup from Double Sleeve as the defender]] · **Both sides**: [[Transitions/Armbar Setup from Double Sleeve|Armbar Setup from Double Sleeve]]
 
 </section>
 

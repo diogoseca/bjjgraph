@@ -51,7 +51,8 @@ description: "Master Seat Belt Control from Back position in BJJ. Dominant 4-poi
       "thumbnailUrl": "https://i.ytimg.com/vi/MwxnveKrlxU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MwxnveKrlxU",
       "url": "https://www.youtube.com/watch?v=MwxnveKrlxU",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-05-04T09:41:18-07:00"
     }
   ]
 }
@@ -279,7 +280,7 @@ The seat belt grip itself functions as a force multiplier. The over-arm creates 
 
 - **[[Transitions/Triangle from Back/Attacker|Triangle from Back]]** (3% of attempts)
 
-- **[[Positions/Gift Wrap/Attacker|Gift Wrap]]** (5% of attempts)
+- **[[Transitions/Gift Wrap/Attacker|Gift Wrap]]** (5% of attempts)
 
 - **[[Transitions/Seat Belt to Body Triangle/Attacker|Seat Belt to Body Triangle]]** (7% of attempts)
 

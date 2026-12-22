@@ -157,7 +157,8 @@ description: "Place useful hand, elbow, knee, or foot supports before losing bal
       "description": "Posts film study: The elbow post in back control.",
       "thumbnailUrl": "https://i.ytimg.com/vi/ILjOMZwctuU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ILjOMZwctuU",
-      "url": "https://www.youtube.com/watch?v=ILjOMZwctuU"
+      "url": "https://www.youtube.com/watch?v=ILjOMZwctuU",
+      "uploadDate": "2022-08-09T09:08:13-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Place useful hand, elbow, knee, or foot supports before losing bal
       "thumbnailUrl": "https://i.ytimg.com/vi/hF0QNMgV6NQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hF0QNMgV6NQ",
       "url": "https://www.youtube.com/watch?v=hF0QNMgV6NQ",
-      "duration": "PT322S"
+      "duration": "PT322S",
+      "uploadDate": "2017-08-04T09:29:01-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Place useful hand, elbow, knee, or foot supports before losing bal
       "thumbnailUrl": "https://i.ytimg.com/vi/WRnKMbQqnD4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WRnKMbQqnD4",
       "url": "https://www.youtube.com/watch?v=WRnKMbQqnD4",
-      "duration": "PT381S"
+      "duration": "PT381S",
+      "uploadDate": "2018-05-23T13:46:27-07:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Place useful hand, elbow, knee, or foot supports before losing bal
       "thumbnailUrl": "https://i.ytimg.com/vi/0WZjs49l8Qk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0WZjs49l8Qk",
       "url": "https://www.youtube.com/watch?v=0WZjs49l8Qk",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2020-06-15T18:53:51-07:00"
     }
   ]
 }

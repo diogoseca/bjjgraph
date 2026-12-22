@@ -170,7 +170,8 @@ description: "Master Worm Guard Top position in BJJ. Complete passing guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/LrcdkHwbHK8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LrcdkHwbHK8",
       "url": "https://www.youtube.com/watch?v=LrcdkHwbHK8",
-      "duration": "PT66S"
+      "duration": "PT66S",
+      "uploadDate": "2021-10-18T01:43:01-07:00"
     }
   ]
 }
@@ -183,6 +184,8 @@ description: "Master Worm Guard Top position in BJJ. Complete passing guide cove
 <section id="overview" class="content-section">
 
 Worm Guard Top represents the passing position against one of modern BJJ's most complex lapel-based guard systems. The top player faces a sophisticated web of lapel entanglements where the bottom player has wrapped their gi lapel around the passer's leg, creating powerful off-balancing mechanics and sweep opportunities. Success from this position requires systematic lapel management, strategic base positioning, and patience to methodically dismantle the guard's structural foundations. The position demands technical precision over explosive movement, as hasty passing attempts often result in devastating sweeps or back takes. Advanced practitioners achieve 60% pass rates by combining pressure passing principles with lapel-specific counters, while beginners struggle with the unfamiliar grip configurations and sweep threats that make this one of sport BJJ's most challenging guard passing scenarios. The Worm Guard Top position is characterized by constant grip fighting and positional problem-solving. Unlike traditional open guards where space management is primary, worm guard requires the passer to address the lapel entanglement as a structural problem that must be solved before traditional passing mechanics can be applied. The bottom player's lapel creates a mechanical advantage that transforms their legs into powerful levers, making standard pressure passing approaches ineffective without first neutralizing the lapel control.
+
+**Other side**: [[Positions/Worm Guard/Bottom|Worm Guard from the bottom]] · **Both sides**: [[Positions/Worm Guard|Worm Guard]]
 
 </section>
 

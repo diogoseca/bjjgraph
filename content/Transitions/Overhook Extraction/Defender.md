@@ -162,6 +162,8 @@ Successful defense requires understanding that the overhook and shin control fun
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/New York]] (Top)
 
+**Other side**: [[Transitions/Overhook Extraction/Attacker|Overhook Extraction as the attacker]] · **Both sides**: [[Transitions/Overhook Extraction|Overhook Extraction]]
+
 </section>
 
 

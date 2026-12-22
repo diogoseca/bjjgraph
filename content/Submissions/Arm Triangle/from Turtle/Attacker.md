@@ -191,7 +191,8 @@ description: "Learn to attack the arm triangle choke from turtle top position. S
       "thumbnailUrl": "https://i.ytimg.com/vi/nD3qXP4o7GM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nD3qXP4o7GM",
       "url": "https://www.youtube.com/watch?v=nD3qXP4o7GM",
-      "duration": "PT36S"
+      "duration": "PT36S",
+      "uploadDate": "2016-09-21T10:04:43-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to attack the arm triangle choke from turtle top position. S
       "thumbnailUrl": "https://i.ytimg.com/vi/KHEJ0DygJvc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KHEJ0DygJvc",
       "url": "https://www.youtube.com/watch?v=KHEJ0DygJvc",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2020-04-21T10:05:13-07:00"
     }
   ]
 }
@@ -217,6 +219,8 @@ Attacking the arm triangle from turtle requires a methodical approach that combi
 
 **From Position**: [[Positions/Turtle]] (Top)
 
+
+**Other side**: [[Submissions/Arm Triangle/from Turtle/Defender|Arm Triangle from Turtle as the defender]] · **Both sides**: [[Submissions/Arm Triangle/from Turtle|Arm Triangle from Turtle]]
 
 </section>
 

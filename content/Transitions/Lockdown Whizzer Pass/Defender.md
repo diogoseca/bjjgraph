@@ -160,6 +160,8 @@ As the defender against the Lockdown Whizzer Pass, your primary challenge is pre
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Lockdown]] (Top)
 
+**Other side**: [[Transitions/Lockdown Whizzer Pass/Attacker|Lockdown Whizzer Pass as the attacker]] · **Both sides**: [[Transitions/Lockdown Whizzer Pass|Lockdown Whizzer Pass]]
+
 </section>
 
 

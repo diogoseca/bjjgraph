@@ -165,7 +165,8 @@ description: "Learn to defend and counter the Sweep from Leg Hook in BJJ. Recogn
       "thumbnailUrl": "https://i.ytimg.com/vi/Cr_5TyQu_k8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Cr_5TyQu_k8",
       "url": "https://www.youtube.com/watch?v=Cr_5TyQu_k8",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2010-11-18T10:45:46-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Learn to defend and counter the Sweep from Leg Hook in BJJ. Recogn
 Defending the Sweep from Leg Hook requires the top player to recognize the setup cues early and address them before the sweep becomes loaded and inevitable. The defender's primary strategy centers on maintaining a centered base that resists lateral displacement, controlling the distance to prevent the bottom player from establishing the underhook depth needed for the sweep, and actively working to extract the hooked leg or neutralize its leverage. Understanding that the sweep requires coordinated upper and lower body connection from the bottom player reveals the defensive principle: disrupting either the underhook or the leg hook breaks the unified control system and prevents the sweep from generating sufficient force. Successful defense converts the opponent's sweep attempt into a passing opportunity by exploiting the space and angle changes they create during their setup.
 
 **Opponent's Starting Position**: [[Positions/Leg Hook]] (Bottom)
+
+**Other side**: [[Transitions/Sweep from Leg Hook/Attacker|Sweep from Leg Hook as the attacker]] · **Both sides**: [[Transitions/Sweep from Leg Hook|Sweep from Leg Hook]]
 
 </section>
 

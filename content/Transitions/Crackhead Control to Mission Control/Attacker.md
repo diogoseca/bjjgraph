@@ -185,7 +185,8 @@ description: "Crackhead Control to Mission Control (attacker): Maintain the orig
       "thumbnailUrl": "https://i.ytimg.com/vi/5fJM5bIk8Fw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5fJM5bIk8Fw",
       "url": "https://www.youtube.com/watch?v=5fJM5bIk8Fw",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2023-03-31T12:00:05-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Crackhead Control to Mission Control (attacker): Maintain the orig
       "thumbnailUrl": "https://i.ytimg.com/vi/gFYyMkaMz34/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gFYyMkaMz34",
       "url": "https://www.youtube.com/watch?v=gFYyMkaMz34",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2022-05-30T14:32:49-07:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "Crackhead Control to Mission Control (attacker): Maintain the orig
       "thumbnailUrl": "https://i.ytimg.com/vi/h1XzZDsUxHQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/h1XzZDsUxHQ",
       "url": "https://www.youtube.com/watch?v=h1XzZDsUxHQ",
-      "duration": "PT111S"
+      "duration": "PT111S",
+      "uploadDate": "2023-03-03T11:45:54-08:00"
     }
   ]
 }
@@ -228,6 +231,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 Open the reinforcing leg while retaining the first high-leg posture control. If an overhook around the cleared arm is available, keep it connected to the knee during the change; the resulting Mission Control can support a later submission entry only after its own arm or neck controls are established.
 
 **From Position**: [[Positions/Rubber Guard/Crackhead Control]] (Bottom)
+
+**Other side**: [[Transitions/Crackhead Control to Mission Control/Defender|Crackhead Control to Mission Control as the defender]] · **Both sides**: [[Transitions/Crackhead Control to Mission Control|Crackhead Control to Mission Control]]
 
 </section>
 

@@ -51,7 +51,8 @@ description: "Master the Cross Collar Choke from Modified Mount. Learn grip plac
       "thumbnailUrl": "https://i.ytimg.com/vi/5cYvd0U5IQQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5cYvd0U5IQQ",
       "url": "https://www.youtube.com/watch?v=5cYvd0U5IQQ",
-      "duration": "PT29S"
+      "duration": "PT29S",
+      "uploadDate": "2022-01-25T06:12:53-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Cross Collar Choke from Modified Mount. Learn grip plac
       "thumbnailUrl": "https://i.ytimg.com/vi/pXcCvjwjPHw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pXcCvjwjPHw",
       "url": "https://www.youtube.com/watch?v=pXcCvjwjPHw",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2016-03-06T09:35:34-08:00"
     }
   ]
 }

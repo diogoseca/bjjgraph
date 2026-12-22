@@ -191,7 +191,8 @@ description: "Learn to finish the High Elbow Guillotine from Front Headlock with
       "thumbnailUrl": "https://i.ytimg.com/vi/l4FWC_kYKas/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/l4FWC_kYKas?start=141",
       "url": "https://www.youtube.com/watch?v=l4FWC_kYKas",
-      "duration": "PT248S"
+      "duration": "PT248S",
+      "uploadDate": "2016-09-28T11:44:18-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to finish the High Elbow Guillotine from Front Headlock with
       "thumbnailUrl": "https://i.ytimg.com/vi/9U5nyBImGj4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9U5nyBImGj4",
       "url": "https://www.youtube.com/watch?v=9U5nyBImGj4",
-      "duration": "PT44S"
+      "duration": "PT44S",
+      "uploadDate": "2020-07-17T07:27:28-07:00"
     }
   ]
 }
@@ -217,6 +219,8 @@ Executing the High Elbow Guillotine from Front Headlock requires precise coordin
 
 **From Position**: [[Positions/Front Headlock]] (Top)
 
+
+**Other side**: [[Submissions/High Elbow Guillotine/from Front Headlock/Defender|High Elbow Guillotine from Front Headlock as the defender]] · **Both sides**: [[Submissions/High Elbow Guillotine/from Front Headlock|High Elbow Guillotine from Front Headlock]]
 
 </section>
 

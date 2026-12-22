@@ -164,7 +164,8 @@ description: "Master Electric Chair Bottom in BJJ. Complete lockdown attack guid
       "thumbnailUrl": "https://i.ytimg.com/vi/l7nTPVFdlF4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/l7nTPVFdlF4",
       "url": "https://www.youtube.com/watch?v=l7nTPVFdlF4",
-      "duration": "PT316S"
+      "duration": "PT316S",
+      "uploadDate": "2015-07-16T21:39:23-07:00"
     },
     {
       "@type": "VideoObject",
@@ -174,7 +175,8 @@ description: "Master Electric Chair Bottom in BJJ. Complete lockdown attack guid
       "thumbnailUrl": "https://i.ytimg.com/vi/d3YDJ6HfXYQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/d3YDJ6HfXYQ",
       "url": "https://www.youtube.com/watch?v=d3YDJ6HfXYQ",
-      "duration": "PT354S"
+      "duration": "PT354S",
+      "uploadDate": "2021-07-28T22:36:59-07:00"
     },
     {
       "@type": "VideoObject",
@@ -184,7 +186,8 @@ description: "Master Electric Chair Bottom in BJJ. Complete lockdown attack guid
       "thumbnailUrl": "https://i.ytimg.com/vi/XaWqoltL7_E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XaWqoltL7_E",
       "url": "https://www.youtube.com/watch?v=XaWqoltL7_E",
-      "duration": "PT349S"
+      "duration": "PT349S",
+      "uploadDate": "2022-05-15T07:25:19-07:00"
     }
   ]
 }
@@ -201,6 +204,8 @@ Electric Chair Bottom is an advanced attacking position from the lockdown half g
 The position is characterized by its dual-threat nature: it functions as both a high-percentage sweep to reverse position and a legitimate submission threat through the banana split/electric chair submission. The bottom practitioner maintains active offensive pressure while the top player is forced into defensive postures, making this a position-reversal technique within the half guard hierarchy. Success in this position requires precise lockdown mechanics, proper grip sequencing, and understanding of the biomechanical leverage that makes the position effective.
 
 Electric Chair Bottom represents a systematic approach to bottom half guard where the practitioner doesn't merely defend but actively hunts for dominant position reversals and submissions. It exemplifies the 10th Planet philosophy of creating attacking sequences from traditionally defensive positions, forcing opponents to respect submission threats while setting up sweeps and transitions.
+
+**Other side**: [[Positions/Half Guard/Electric Chair/Top|Electric Chair from the top]] · **Both sides**: [[Positions/Half Guard/Electric Chair|Electric Chair]]
 
 </section>
 
@@ -305,7 +310,7 @@ Electric Chair Bottom represents a systematic approach to bottom half guard wher
 
 
 **Else if opponent posts their far arm to defend underhook:**
-- Execute **[[Positions/Dogfight Position/Attacker|Dogfight Position]]** → [[Positions/Dogfight Position]] (Probability: 50%)
+- Execute **[[Transitions/Dogfight Position/Attacker|Dogfight Position]]** → [[Positions/Dogfight Position]] (Probability: 50%)
 - Execute **[[Transitions/Lockdown Recovery/Attacker|Lockdown Recovery]]** → [[Positions/Half Guard/Lockdown]] (Probability: 45%)
 
 

@@ -185,7 +185,8 @@ description: "How to execute Sit Through to Guard in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/5ciGUMhx1hw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5ciGUMhx1hw",
       "url": "https://www.youtube.com/watch?v=5ciGUMhx1hw",
-      "duration": "PT76S"
+      "duration": "PT76S",
+      "uploadDate": "2020-09-10T11:31:19-07:00"
     }
   ]
 }
@@ -200,6 +201,8 @@ description: "How to execute Sit Through to Guard in BJJ. Attacking perspective 
 The Sit Through to Guard is a fundamental turtle escape that converts a vulnerable bottom position into an offensive guard. Unlike rolling escapes that rely on momentum, the sit through uses lateral hip movement and precise timing to thread one leg through while creating a frame against the opponent's advancing pressure. This technique excels when the opponent commits weight forward for front headlock attacks or back takes, as their forward pressure can be redirected into your guard recovery. The sit through creates a dilemma for the attacker: commit to following the movement and risk ending up in your closed guard, or disengage and allow a clean escape. For practitioners who prefer systematic, controlled escapes over explosive scrambles, the sit through offers a methodical path from turtle to a dominant guard position where you can begin attacking.
 
 **From Position**: [[Positions/Turtle]] (Bottom)
+
+**Other side**: [[Transitions/Sit Through to Guard/Defender|Sit Through to Guard as the defender]] · **Both sides**: [[Transitions/Sit Through to Guard|Sit Through to Guard]]
 
 </section>
 

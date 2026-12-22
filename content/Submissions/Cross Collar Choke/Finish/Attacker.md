@@ -183,6 +183,8 @@ Strategically, this finish serves as the primary payoff for invisible collar pos
 **From Position**: [[Positions/Rubber Guard/Invisible Collar]] (Top)
 
 
+**Other side**: [[Submissions/Cross Collar Choke/Finish/Defender|Cross Collar Choke Finish as the defender]] · **Both sides**: [[Submissions/Cross Collar Choke/Finish|Cross Collar Choke Finish]]
+
 </section>
 
 <section id="key-principles" class="content-section">

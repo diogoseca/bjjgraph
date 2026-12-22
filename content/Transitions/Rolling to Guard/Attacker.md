@@ -191,7 +191,8 @@ description: "How to execute Rolling to Guard in BJJ. Complete guide covering se
       "thumbnailUrl": "https://i.ytimg.com/vi/W0TCGKRcniA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/W0TCGKRcniA",
       "url": "https://www.youtube.com/watch?v=W0TCGKRcniA",
-      "duration": "PT21S"
+      "duration": "PT21S",
+      "uploadDate": "2016-06-17T11:36:27-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Rolling to Guard in BJJ. Complete guide covering se
       "thumbnailUrl": "https://i.ytimg.com/vi/HQc48KjD-lE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HQc48KjD-lE",
       "url": "https://www.youtube.com/watch?v=HQc48KjD-lE",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2021-10-10T06:21:17-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "How to execute Rolling to Guard in BJJ. Complete guide covering se
 As the attacker executing Rolling to Guard, your objective is to convert the defensive turtle position into an offensive guard position through controlled rotational movement. The technique begins with frame creation to generate space, transitions through a shoulder-driven roll with hips arcing overhead, and concludes with immediate guard establishment. Your success depends on reading the top player's weight distribution to select the optimal moment for the roll, maintaining spatial awareness throughout the rotation to emerge facing your opponent, and transitioning seamlessly from rolling motion into active guard control. This is not a desperation move but a calculated positional reset that, when executed with proper timing and mechanics, leaves you in a stronger position than before the roll while disrupting your opponent's control sequence entirely.
 
 **From Position**: [[Positions/Turtle]] (Bottom)
+
+**Other side**: [[Transitions/Rolling to Guard/Defender|Rolling to Guard as the defender]] · **Both sides**: [[Transitions/Rolling to Guard|Rolling to Guard]]
 
 </section>
 

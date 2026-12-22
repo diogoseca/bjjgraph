@@ -191,7 +191,8 @@ description: "Complete guide to executing the bridge escape from technical mount
       "thumbnailUrl": "https://i.ytimg.com/vi/flEsNMXs5qM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/flEsNMXs5qM?start=46",
       "url": "https://www.youtube.com/watch?v=flEsNMXs5qM",
-      "duration": "PT166S"
+      "duration": "PT166S",
+      "uploadDate": "2024-08-05T10:01:10-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete guide to executing the bridge escape from technical mount
 The bridge from technical mount is executed by the bottom player as a defensive escape to create space and recover guard position. Unlike standard mount bridges where bridging direction is relatively flexible, technical mount's asymmetric leg configuration demands precise directional awareness—you must bridge toward the opponent's inside leg where their base is weakest, never toward the posted leg which absorbs force like a tripod. Success requires explosive hip extension timed to the top player's weight shifts, particularly when they commit forward for submission attempts. The bridge itself is only the first movement in a multi-step escape chain: the vertical displacement must be immediately followed by hip escape, knee insertion, and guard recovery to complete the positional transition.
 
 **From Position**: [[Positions/Mount/Technical Mount]] (Bottom)
+
+**Other side**: [[Transitions/Bridge from Technical Mount/Defender|Bridge from Technical Mount as the defender]] · **Both sides**: [[Transitions/Bridge from Technical Mount|Bridge from Technical Mount]]
 
 </section>
 

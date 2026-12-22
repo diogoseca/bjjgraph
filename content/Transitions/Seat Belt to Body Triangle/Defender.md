@@ -165,7 +165,8 @@ description: "Learn to defend and prevent the seat belt to body triangle transit
       "thumbnailUrl": "https://i.ytimg.com/vi/hCu7SXEaXjc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hCu7SXEaXjc",
       "url": "https://www.youtube.com/watch?v=hCu7SXEaXjc",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2020-04-16T15:28:48-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Learn to defend and prevent the seat belt to body triangle transit
       "thumbnailUrl": "https://i.ytimg.com/vi/hgaULMND3ag/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hgaULMND3ag",
       "url": "https://www.youtube.com/watch?v=hgaULMND3ag",
-      "duration": "PT129S"
+      "duration": "PT129S",
+      "uploadDate": "2021-03-28T05:30:10-07:00"
     }
   ]
 }
@@ -190,6 +192,8 @@ description: "Learn to defend and prevent the seat belt to body triangle transit
 As the defender facing the Seat Belt to Body Triangle transition, your primary objective is preventing the attacker from upgrading their back control from hooks to the mechanically superior body triangle configuration. This defense is fundamentally about timing and recognition — the transition requires the attacker to temporarily release one hook, creating a vulnerability window that you must exploit before the figure-four closes. If you fail to prevent the transition, your escape difficulty increases substantially because body triangle eliminates the standard hook-clearing escape sequences that work against regular back control. Your defensive awareness must track not only the attacker's upper body grip and choking threats but also their leg positioning, recognizing the threading attempt early enough to mount an effective defense before the lock is established.
 
 **Opponent's Starting Position**: [[Positions/Back Control/Seat Belt Control Back]] (Top)
+
+**Other side**: [[Transitions/Seat Belt to Body Triangle/Attacker|Seat Belt to Body Triangle as the attacker]] · **Both sides**: [[Transitions/Seat Belt to Body Triangle|Seat Belt to Body Triangle]]
 
 </section>
 

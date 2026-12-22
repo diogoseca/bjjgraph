@@ -191,7 +191,8 @@ description: "How to execute Inside Ashi-Garami to Honey Hole in BJJ. Attacking 
       "thumbnailUrl": "https://i.ytimg.com/vi/lVYMMNbJjRk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lVYMMNbJjRk",
       "url": "https://www.youtube.com/watch?v=lVYMMNbJjRk",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2020-04-17T08:41:33-07:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ Strategically, this transition should be attempted when opponent defends your in
 The timing window for this transition typically opens when opponent commits weight to defend one attack, creating the momentary looseness in their defensive posture that allows your leg to thread through. Masters of this transition recognize that it functions as part of an attack chain: threatening straight ankle lock forces defensive posture that opens Honey Hole entry, and vice versa. The position after successful transition places you in arguably the most dominant leg entanglement in grappling.
 
 **From Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
+
+**Other side**: [[Transitions/Inside Ashi-Garami to Honey Hole/Defender|Inside Ashi-Garami to Honey Hole as the defender]] · **Both sides**: [[Transitions/Inside Ashi-Garami to Honey Hole|Inside Ashi-Garami to Honey Hole]]
 
 </section>
 

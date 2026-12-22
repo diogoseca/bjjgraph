@@ -191,7 +191,8 @@ description: "Execute the collar sleeve to De La Riva guard transition. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/uyW7SqD63SQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uyW7SqD63SQ",
       "url": "https://www.youtube.com/watch?v=uyW7SqD63SQ",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2020-03-27T08:09:35-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Execute the collar sleeve to De La Riva guard transition. Step-by-
 As the attacker executing this transition, your objective is to smoothly convert your collar sleeve guard structure into a fully functional De La Riva guard while maintaining continuous control over your opponent. The transition is triggered by the opponent standing or posturing up, which reduces the effectiveness of your collar pull but creates the standing posture that DLR exploits. Success depends on precise timing of the hook insertion, coordinated grip conversion, and maintaining at least one controlling connection throughout the switch. The goal is to arrive in DLR with immediate offensive options rather than needing to rebuild your guard from scratch.
 
 **From Position**: [[Positions/Collar Sleeve Guard]] (Bottom)
+
+**Other side**: [[Transitions/Collar Sleeve to De La Riva/Defender|Collar Sleeve to De La Riva as the defender]] · **Both sides**: [[Transitions/Collar Sleeve to De La Riva|Collar Sleeve to De La Riva]]
 
 </section>
 

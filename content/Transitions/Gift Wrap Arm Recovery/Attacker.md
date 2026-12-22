@@ -191,7 +191,8 @@ description: "How to execute Gift Wrap Arm Recovery in BJJ. Attacking perspectiv
       "thumbnailUrl": "https://i.ytimg.com/vi/OMzki0Uu7vA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OMzki0Uu7vA",
       "url": "https://www.youtube.com/watch?v=OMzki0Uu7vA",
-      "duration": "PT47S"
+      "duration": "PT47S",
+      "uploadDate": "2020-04-20T11:31:59-07:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ The fundamental insight is that the Gift Wrap control relies on maintaining a sp
 Execution demands patience and precise timing. The optimal window opens when the opponent shifts weight to set up a submission or adjust their control. During these transitions, their grip pressure temporarily decreases and their attention divides. Recognizing and exploiting these moments while maintaining continuous neck defense with the free hand transforms arm recovery from a low-percentage desperation move into a reliable defensive tool.
 
 **From Position**: [[Positions/Gift Wrap]] (Bottom)
+
+**Other side**: [[Transitions/Gift Wrap Arm Recovery/Defender|Gift Wrap Arm Recovery as the defender]] · **Both sides**: [[Transitions/Gift Wrap Arm Recovery|Gift Wrap Arm Recovery]]
 
 </section>
 

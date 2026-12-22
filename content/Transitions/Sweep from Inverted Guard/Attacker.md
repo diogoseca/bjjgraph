@@ -191,7 +191,8 @@ description: "Learn to execute the Sweep from Inverted Guard as the attacker. Co
       "thumbnailUrl": "https://i.ytimg.com/vi/HbgjJXhLIYk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HbgjJXhLIYk",
       "url": "https://www.youtube.com/watch?v=HbgjJXhLIYk",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2020-07-06T07:53:10-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Learn to execute the Sweep from Inverted Guard as the attacker. Co
 As the sweeper executing from inverted guard, your primary advantage lies in the unconventional angles and rotational mechanics that the inverted position provides. The opponent's traditional base and posture become liabilities against the sweep because they cannot easily address the rotational force generated from beneath their center of gravity. Success depends on establishing proper grips before initiating the sweep, maintaining shoulder-and-back contact with the mat throughout the rotation, and committing fully to the directional change once momentum is generated. The sweep rewards precise timing over raw athleticism, making it accessible to practitioners who develop the specific hip mobility and spatial awareness required for effective inversion. Your attack plan follows a clear sequence: establish grips, insert hook, generate rotation, and follow through to back control without pausing at any intermediate stage.
 
 **From Position**: [[Positions/Inverted Guard]] (Bottom)
+
+**Other side**: [[Transitions/Sweep from Inverted Guard/Defender|Sweep from Inverted Guard as the defender]] · **Both sides**: [[Transitions/Sweep from Inverted Guard|Sweep from Inverted Guard]]
 
 </section>
 

@@ -157,7 +157,8 @@ description: "Defend against the grip fight escape from your rear triangle top p
       "thumbnailUrl": "https://i.ytimg.com/vi/kpUNco4wp0U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kpUNco4wp0U",
       "url": "https://www.youtube.com/watch?v=kpUNco4wp0U",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2020-07-26T20:43:16-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Defend against the grip fight escape from your rear triangle top p
 As the defender against the grip fight escape, you are the practitioner maintaining the rear triangle top position. Your opponent has begun systematically attacking your triangle lock through targeted grip fighting, primarily aimed at breaking the ankle-knee connection that holds your figure-four together. Your objective is to maintain the triangle structure, prevent the escape, and either finish the choke or transition to an alternative dominant position. Success requires recognizing the grip fight early, reinforcing the structural integrity of your triangle lock, and making the opponent pay for committing their free hand to the escape rather than protecting their neck. Understanding the attacker's grip fight sequence allows you to preemptively defend each stage and close the escape window before it opens.
 
 **Opponent's Starting Position**: [[Positions/Triangle Control/Rear Triangle]] (Bottom)
+
+**Other side**: [[Transitions/Grip Fight Escape from Rear Triangle/Attacker|Grip Fight Escape from Rear Triangle as the attacker]] · **Both sides**: [[Transitions/Grip Fight Escape from Rear Triangle|Grip Fight Escape from Rear Triangle]]
 
 </section>
 

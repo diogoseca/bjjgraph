@@ -185,7 +185,8 @@ description: "This gi-only leg-weave counter uses sleeve and far-trouser grips t
       "thumbnailUrl": "https://i.ytimg.com/vi/uqjSK8G2B3o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uqjSK8G2B3o",
       "url": "https://www.youtube.com/watch?v=uqjSK8G2B3o",
-      "duration": "PT53S"
+      "duration": "PT53S",
+      "uploadDate": "2018-10-31T19:13:50-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ Establish the far-trouser connection. This cloth-dependent version has no modele
 Practice cooperatively with controlled movement. Stop at any tap, verbal signal, or distress; release all joint or neck pressure before changing direction. Do not force a trapped knee, shoulder, or neck to preserve the route.
 
 **From Position**: [[Positions/Leg Weave]] (Bottom)
+
+**Other side**: [[Transitions/Sweep from Leg Weave/Defender|Sweep from Leg Weave as the defender]] · **Both sides**: [[Transitions/Sweep from Leg Weave|Sweep from Leg Weave]]
 
 </section>
 

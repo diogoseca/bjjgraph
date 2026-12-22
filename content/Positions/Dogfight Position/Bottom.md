@@ -164,7 +164,8 @@ description: "Master the Dogfight position in BJJ half guard. Dynamic kneeling p
       "thumbnailUrl": "https://i.ytimg.com/vi/X4jR2wWOy2M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/X4jR2wWOy2M",
       "url": "https://www.youtube.com/watch?v=X4jR2wWOy2M",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2018-01-22T20:37:52-08:00"
     },
     {
       "@type": "VideoObject",
@@ -174,7 +175,8 @@ description: "Master the Dogfight position in BJJ half guard. Dynamic kneeling p
       "thumbnailUrl": "https://i.ytimg.com/vi/OAlwVyNmNqE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OAlwVyNmNqE",
       "url": "https://www.youtube.com/watch?v=OAlwVyNmNqE",
-      "duration": "PT148S"
+      "duration": "PT148S",
+      "uploadDate": "2022-06-08T20:25:08-07:00"
     }
   ]
 }
@@ -191,6 +193,8 @@ The Dogfight Position is a dynamic half guard variation where both practitioners
 From a strategic perspective, Dogfight is a neutral-to-slightly-advantageous position for the player with the deeper underhook, offering numerous pathways to sweeps, back takes, and position improvements. The bottom player typically uses their underhook to drive forward pressure while creating frames with their outside leg (knee shield or butterfly hook) to prevent being flattened. The top player counters with whizzer control, crossface pressure, and attempts to either flatten the opponent back to defensive half guard or complete their pass. This elevated posture creates dynamic movements including the Old School sweep, back takes, deep half entries, and various submission threats.
 
 The position is favored in modern no-gi grappling and has become a cornerstone of competitive half guard systems at the highest levels. Unlike traditional flat half guard positions, Dogfight rewards aggressive, forward-moving practitioners who can maintain their frames and capitalize on their opponent's balance disruptions. The position's dynamic nature means it rarely remains static for long—both players must be prepared to flow between attacks, defenses, and transitions while reading their opponent's weight distribution and grip commitments. Success in Dogfight requires constant activity, superior grip fighting skills, and the ability to chain multiple techniques together as positions shift rapidly.
+
+**Other side**: [[Positions/Dogfight Position/Top|Dogfight Position from the top]] · **Both sides**: [[Positions/Dogfight Position|Dogfight Position]]
 
 </section>
 

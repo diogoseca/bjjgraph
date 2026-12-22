@@ -165,7 +165,8 @@ description: "Learn to defend the arm triangle from Kuzure Kesa Gatame. Recogniz
       "thumbnailUrl": "https://i.ytimg.com/vi/CmXniIPFMhU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CmXniIPFMhU",
       "url": "https://www.youtube.com/watch?v=CmXniIPFMhU",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2020-09-25T08:05:13-07:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending the arm triangle from Kuzure Kesa Gatame requires recognizing the crit
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
+
+**Other side**: [[Submissions/Arm Triangle/from Kuzure Kesa Gatame/Attacker|Arm Triangle from Kuzure Kesa Gatame as the attacker]] · **Both sides**: [[Submissions/Arm Triangle/from Kuzure Kesa Gatame|Arm Triangle from Kuzure Kesa Gatame]]
 
 </section>
 

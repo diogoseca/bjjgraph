@@ -157,7 +157,8 @@ description: "Complete guide to defending and countering the Butterfly Half Guar
       "thumbnailUrl": "https://i.ytimg.com/vi/Cr_5TyQu_k8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Cr_5TyQu_k8",
       "url": "https://www.youtube.com/watch?v=Cr_5TyQu_k8",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2010-11-18T10:45:46-08:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Complete guide to defending and countering the Butterfly Half Guar
 Defending the Butterfly Half Guard Sweep requires the top player to recognize the sweep setup early and apply specific defensive measures before the bottom player can coordinate their elevation drive with upper body pulling mechanics. The primary defensive strategy centers on preventing the bottom player from establishing the necessary conditions for the sweep: disrupting their butterfly hook elevation, neutralizing their underhook or upper body control, and managing weight distribution to avoid being loaded over the hook. Early recognition of the sweep setup through tactile and visual cues allows the defender to choose between multiple defensive responses, each with different risk-reward profiles depending on the specific situation and the opponent's grip configuration.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Butterfly Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Butterfly Half Guard Sweep/Attacker|Butterfly Half Guard Sweep as the attacker]] · **Both sides**: [[Transitions/Butterfly Half Guard Sweep|Butterfly Half Guard Sweep]]
 
 </section>
 

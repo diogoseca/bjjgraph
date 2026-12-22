@@ -157,7 +157,8 @@ description: "Learn to prevent hook insertion from seat belt back control. Defen
       "thumbnailUrl": "https://i.ytimg.com/vi/hGzykDrlskc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hGzykDrlskc",
       "url": "https://www.youtube.com/watch?v=hGzykDrlskc",
-      "duration": "PT139S"
+      "duration": "PT139S",
+      "uploadDate": "2023-06-21T09:38:19-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Learn to prevent hook insertion from seat belt back control. Defen
 As the defender against Seat Belt to Full Back Control, your objective is preventing the attacker from converting their seat belt grip into the complete, mechanically dominant back control position by blocking hook insertion. The attacker's seat belt grip alone, while dangerous, lacks the hip control that makes back control truly inescapable. Your window of opportunity exists during the hook insertion phase when the attacker must temporarily adjust their leg positioning, momentarily compromising their base and creating exploitable gaps in their control structure. Understanding that hook insertion is the critical transition point—not the seat belt grip itself—allows you to focus your defensive energy on the highest-value defensive actions. Your primary tools are knee clamping to physically block hook entry, timed hip escapes to exploit the insertion vulnerability window, and grip fighting to force the attacker into solving upper body problems that prevent them from focusing on hook threading.
 
 **Opponent's Starting Position**: [[Positions/Back Control/Seat Belt Control Back]] (Top)
+
+**Other side**: [[Transitions/Seat Belt to Full Back Control/Attacker|Seat Belt to Full Back Control as the attacker]] · **Both sides**: [[Transitions/Seat Belt to Full Back Control|Seat Belt to Full Back Control]]
 
 </section>
 

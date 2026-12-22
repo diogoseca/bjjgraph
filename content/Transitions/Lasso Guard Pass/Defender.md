@@ -165,7 +165,8 @@ description: "How to defend against Lasso Guard Pass in BJJ. Recognition cues, d
       "thumbnailUrl": "https://i.ytimg.com/vi/QT_3oCZJ-3Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QT_3oCZJ-3Y",
       "url": "https://www.youtube.com/watch?v=QT_3oCZJ-3Y",
-      "duration": "PT193S"
+      "duration": "PT193S",
+      "uploadDate": "2020-02-02T07:16:41-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against Lasso Guard Pass in BJJ. Recognition cues, d
 Defending the Lasso Guard Pass means you are the lasso guard player whose guard is being passed. Your primary objective is maintaining the structural integrity of your lasso control while recognizing and countering the passer's systematic attempts to dismantle it. The defender holds a significant mechanical advantage through the lasso hook and sleeve grip, but this advantage erodes rapidly once the passer establishes proper angles and begins clearing the hook. Effective defense requires proactive grip management, hip mobility, and the ability to threaten sweeps and submissions that punish the passer for committing to the pass. Understanding the passer's step-by-step sequence allows you to identify which phase they are in and apply the appropriate counter at each stage, turning their passing attempt into your attacking opportunity.
 
 **Opponent's Starting Position**: [[Positions/Lasso Guard]] (Top)
+
+**Other side**: [[Transitions/Lasso Guard Pass/Attacker|Lasso Guard Pass as the attacker]] · **Both sides**: [[Transitions/Lasso Guard Pass|Lasso Guard Pass]]
 
 </section>
 

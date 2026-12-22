@@ -191,7 +191,8 @@ description: "Learn to execute the K-Guard pass from the attacker perspective. S
       "thumbnailUrl": "https://i.ytimg.com/vi/WV3PwrFShU0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WV3PwrFShU0",
       "url": "https://www.youtube.com/watch?v=WV3PwrFShU0",
-      "duration": "PT430S"
+      "duration": "PT430S",
+      "uploadDate": "2026-04-01T21:31:07-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Learn to execute the K-Guard pass from the attacker perspective. S
 The K-Guard pass from the attacker's perspective demands a systematic, pressure-based approach to dismantling the bottom player's inverted hook retention system. As the passer, your primary objective is to neutralize both the inverted inside hook and the butterfly hook simultaneously while preventing the guard player from creating offensive angles. Success requires patience, grip dominance, and the ability to chain multiple passing concepts together based on how the defender reacts to your initial pressure. The attacker must resist the temptation to rush through the guard, as premature passing attempts against active K-Guard hooks consistently result in sweeps, back takes, or reset to the starting position. Methodical pressure that degrades the hook system phase by phase is the foundation of every successful K-Guard pass.
 
 **From Position**: [[Positions/K-Guard]] (Top)
+
+**Other side**: [[Transitions/Pass K-Guard/Defender|Pass K-Guard as the defender]] · **Both sides**: [[Transitions/Pass K-Guard|Pass K-Guard]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "Master the offensive armbar attack from reverse mount. Learn arm i
       "thumbnailUrl": "https://i.ytimg.com/vi/GI0lv-MA2h4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GI0lv-MA2h4",
       "url": "https://www.youtube.com/watch?v=GI0lv-MA2h4",
-      "duration": "PT65S"
+      "duration": "PT65S",
+      "uploadDate": "2022-10-28T08:00:11-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the offensive armbar attack from reverse mount. Learn arm i
 Attacking the armbar from reverse mount requires a fundamentally different approach than standard mount armbars because you cannot see your opponent's face or upper body reactions. Instead, you must develop tactile sensitivity to read arm positioning through feel, identifying when an arm extends into the danger zone near your hips. The attack demands decisive commitment: hesitation during the pivot creates windows for escape, while full commitment with proper mechanics produces a high-percentage armbar entry that catches many defenders unprepared. The key advantage is surprise. Opponents calibrate their defensive instincts for forward-facing mount threats, making the reverse mount armbar a potent weapon that exploits this blind spot in their defensive awareness.
 
 **From Position**: [[Positions/Reverse Mount]] (Top)
+
+**Other side**: [[Transitions/Armbar from Reverse Mount/Defender|Armbar from Reverse Mount as the defender]] · **Both sides**: [[Transitions/Armbar from Reverse Mount|Armbar from Reverse Mount]]
 
 </section>
 

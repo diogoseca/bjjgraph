@@ -51,7 +51,8 @@ description: "Master the Kimura shoulder lock from overhook control. Complete gu
       "thumbnailUrl": "https://i.ytimg.com/vi/67Meai2C0LQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/67Meai2C0LQ",
       "url": "https://www.youtube.com/watch?v=67Meai2C0LQ",
-      "duration": "PT191S"
+      "duration": "PT191S",
+      "uploadDate": "2026-03-10T12:42:03-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Kimura shoulder lock from overhook control. Complete gu
       "thumbnailUrl": "https://i.ytimg.com/vi/v3f_RYd1W4s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/v3f_RYd1W4s?start=44",
       "url": "https://www.youtube.com/watch?v=v3f_RYd1W4s",
-      "duration": "PT291S"
+      "duration": "PT291S",
+      "uploadDate": "2015-03-27T10:10:22-07:00"
     }
   ]
 }

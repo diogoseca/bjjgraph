@@ -191,7 +191,8 @@ description: "Master executing the K-Guard Sweep in BJJ. Step-by-step guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/iOGMjvl0x-o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iOGMjvl0x-o",
       "url": "https://www.youtube.com/watch?v=iOGMjvl0x-o",
-      "duration": "PT81S"
+      "duration": "PT81S",
+      "uploadDate": "2026-03-24T07:53:46-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master executing the K-Guard Sweep in BJJ. Step-by-step guide cove
 The K-Guard Sweep from the attacker's perspective centers on mastering the coordinated action of two distinct hooks to generate overwhelming sweeping force. The inverted inside hook creates lateral displacement by pulling the opponent's trapped leg across their centerline, while the butterfly outside hook generates vertical lift that removes their base. The attacker must develop sensitivity to the opponent's weight distribution and forward pressure, learning to load both hooks during moments of commitment before executing explosively. Timing is paramount - the sweep succeeds when the opponent's weight moves forward onto the hook system, and fails when attempted against a withdrawn or well-based opponent. The technical challenge lies in synchronizing upper body steering with lower body mechanics to produce a compound force vector that bypasses all standard base recovery reactions.
 
 **From Position**: [[Positions/K-Guard]] (Bottom)
+
+**Other side**: [[Transitions/K-Guard Sweep/Defender|K-Guard Sweep as the defender]] · **Both sides**: [[Transitions/K-Guard Sweep|K-Guard Sweep]]
 
 </section>
 

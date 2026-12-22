@@ -185,7 +185,8 @@ description: "How to execute Lasso Guard Pass in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/EdLPqtAm5yQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EdLPqtAm5yQ",
       "url": "https://www.youtube.com/watch?v=EdLPqtAm5yQ",
-      "duration": "PT123S"
+      "duration": "PT123S",
+      "uploadDate": "2019-04-16T10:03:10-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Lasso Guard Pass in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/eXriz8Oz99I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eXriz8Oz99I",
       "url": "https://www.youtube.com/watch?v=eXriz8Oz99I",
-      "duration": "PT160S"
+      "duration": "PT160S",
+      "uploadDate": "2023-09-06T15:19:57-07:00"
     }
   ]
 }
@@ -210,6 +212,8 @@ description: "How to execute Lasso Guard Pass in BJJ. Attacking perspective with
 The Lasso Guard Pass from the attacker's perspective is about systematically dismantling one of the most mechanically strong open guard controls in gi BJJ. The passer must understand that the lasso creates a lever system through the trapped arm, and that fighting this lever head-on wastes energy while creating sweep opportunities for the guard player. Instead, the pass follows a precise sequence: control the sleeve to limit the guard player's offensive options, stand to reduce the lasso's mechanical advantage, step outside the lasso leg to change the angle of the lever, clear the hook through shoulder rotation, and immediately secure hip control before completing the pass to side control. Each step builds on the previous one, and skipping steps typically results in the guard player recovering or sweeping.
 
 **From Position**: [[Positions/Lasso Guard]] (Top)
+
+**Other side**: [[Transitions/Lasso Guard Pass/Defender|Lasso Guard Pass as the defender]] · **Both sides**: [[Transitions/Lasso Guard Pass|Lasso Guard Pass]]
 
 </section>
 

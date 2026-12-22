@@ -164,6 +164,8 @@ Successful defenders understand that the safest option is often to not turn at a
 
 **Opponent's Starting Position**: [[Positions/Hindulotine]] (Bottom)
 
+**Other side**: [[Transitions/Back Take from Bottom/Attacker|Back Take from Bottom as the attacker]] · **Both sides**: [[Transitions/Back Take from Bottom|Back Take from Bottom]]
+
 </section>
 
 

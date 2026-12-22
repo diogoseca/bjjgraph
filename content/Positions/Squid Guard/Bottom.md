@@ -170,7 +170,8 @@ description: "Master Squid Guard Bottom in BJJ. Advanced asymmetrical guard with
       "thumbnailUrl": "https://i.ytimg.com/vi/SfKuOL34AFg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SfKuOL34AFg",
       "url": "https://www.youtube.com/watch?v=SfKuOL34AFg",
-      "duration": "PT302S"
+      "duration": "PT302S",
+      "uploadDate": "2019-07-04T08:44:54-07:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ Squid Guard Bottom is an advanced asymmetrical open guard position characterized
 The Squid Guard excels at creating dilemmas for the top player through its unconventional structure. Unlike traditional open guards that rely on bilateral symmetry, the Squid Guard's asymmetrical nature forces opponents into unfamiliar defensive patterns. This position is particularly effective against pressure passers who rely on standard passing sequences, as the leg configuration and lapel control disrupts their base and creates opportunities for sweeps and back takes.
 
 While technically demanding and requiring significant flexibility, coordination, and lapel manipulation skills, the Squid Guard offers a high ceiling for advanced practitioners. The position integrates well into modern guard retention systems and provides unique pathways to dominant positions that bypass traditional guard passing exchanges. Success in this position depends on maintaining active leg tension, controlling lapel grips, and recognizing the timing windows for attacks.
+
+**Other side**: [[Positions/Squid Guard/Top|Squid Guard from the top]] · **Both sides**: [[Positions/Squid Guard|Squid Guard]]
 
 </section>
 

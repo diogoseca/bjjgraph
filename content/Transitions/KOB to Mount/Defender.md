@@ -165,7 +165,8 @@ description: "Defend the Knee on Belly to Mount transition. Recognition cues, fr
       "thumbnailUrl": "https://i.ytimg.com/vi/DagXZb2hses/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DagXZb2hses",
       "url": "https://www.youtube.com/watch?v=DagXZb2hses",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2018-07-25T13:18:12-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend the Knee on Belly to Mount transition. Recognition cues, fr
 Defending the KOB to Mount transition requires recognizing the top player's intent before the step-over begins and executing defensive countermeasures during the narrow window of vulnerability created by the weight transfer. The defender's primary tools are frame creation, hip escape timing, and knee shield insertion. Success depends on acting early—once the top player completes the step-over and settles their weight, the position deteriorates from a difficult but escapable Knee on Belly to the significantly more oppressive mount. Understanding this transition's mechanics from the defender's perspective transforms a reactive survival scenario into a proactive defensive opportunity where the momentary instability of the step-over becomes your best chance to recover guard.
 
 **Opponent's Starting Position**: [[Positions/Knee on Belly]] (Top)
+
+**Other side**: [[Transitions/KOB to Mount/Attacker|KOB to Mount as the attacker]] · **Both sides**: [[Transitions/KOB to Mount|KOB to Mount]]
 
 </section>
 

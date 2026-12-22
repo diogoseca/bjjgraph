@@ -191,7 +191,8 @@ description: "How to execute Triangle to Omoplata in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/ELRgwbUyZ1U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ELRgwbUyZ1U?start=70",
       "url": "https://www.youtube.com/watch?v=ELRgwbUyZ1U",
-      "duration": "PT155S"
+      "duration": "PT155S",
+      "uploadDate": "2017-04-12T09:43:24-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute Triangle to Omoplata in BJJ. Attacking perspective 
 The Triangle to Omoplata transition exploits the opponent's defensive reactions to the triangle choke by converting their forward driving pressure into an omoplata shoulder lock opportunity. As the attacker, your objective is to recognize the precise moment when the opponent commits to their triangle defense and seamlessly redirect the trapped arm into a shoulder lock configuration. The transition demands precise timing—releasing the triangle too early allows escape while releasing too late means the opponent has already stabilized their defensive posture. Mastering this chain transforms your triangle into a multi-directional threat that becomes exponentially more dangerous as the opponent fatigues under sustained pressure, creating compounding defensive dilemmas where each escape attempt opens a new submission pathway.
 
 **From Position**: [[Positions/Triangle Control]] (Bottom)
+
+**Other side**: [[Transitions/Triangle to Omoplata/Defender|Triangle to Omoplata as the defender]] · **Both sides**: [[Transitions/Triangle to Omoplata|Triangle to Omoplata]]
 
 </section>
 

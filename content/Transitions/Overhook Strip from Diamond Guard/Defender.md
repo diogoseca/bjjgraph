@@ -160,6 +160,8 @@ As the bottom player defending against the Overhook Strip from Diamond Guard, yo
 
 **Opponent's Starting Position**: [[Positions/Closed Guard/Diamond Guard]] (Top)
 
+**Other side**: [[Transitions/Overhook Strip from Diamond Guard/Attacker|Overhook Strip from Diamond Guard as the attacker]] · **Both sides**: [[Transitions/Overhook Strip from Diamond Guard|Overhook Strip from Diamond Guard]]
+
 </section>
 
 

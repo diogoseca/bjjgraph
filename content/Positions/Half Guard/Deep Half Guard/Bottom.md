@@ -170,7 +170,8 @@ description: "Master Deep Half Guard Bottom with powerful sweeps, back takes, an
       "thumbnailUrl": "https://i.ytimg.com/vi/rYMsh27-f7g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rYMsh27-f7g",
       "url": "https://www.youtube.com/watch?v=rYMsh27-f7g",
-      "duration": "PT263S"
+      "duration": "PT263S",
+      "uploadDate": "2018-04-30T18:54:22-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Deep Half Guard Bottom with powerful sweeps, back takes, an
       "thumbnailUrl": "https://i.ytimg.com/vi/_IGB9jEvXfo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_IGB9jEvXfo",
       "url": "https://www.youtube.com/watch?v=_IGB9jEvXfo",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2023-07-01T17:46:25-07:00"
     }
   ]
 }
@@ -197,6 +199,8 @@ Deep Half Guard Bottom is an advanced guard position where the bottom player wed
 This position is particularly effective against pressure passers who commit their weight forward, as it uses their momentum against them. The deep underhook of the far leg combined with the wedge created by the bottom player's shoulder and head disrupts the top player's base completely. From here, the bottom player can execute powerful hip-lift sweeps, waiter sweeps, and transitions to the back.
 
 Deep Half Guard Bottom requires excellent hip mobility, core strength, and timing to enter and maintain. While it appears defensive, it is actually a highly offensive position with multiple pathways to dominant positions. The position is a cornerstone of modern no-gi grappling and has been refined into a comprehensive attacking system by elite competitors worldwide.
+
+**Other side**: [[Positions/Half Guard/Deep Half Guard/Top|Deep Half Guard from the top]] · **Both sides**: [[Positions/Half Guard/Deep Half Guard|Deep Half Guard]]
 
 </section>
 
@@ -292,7 +296,7 @@ Deep Half Guard Bottom requires excellent hip mobility, core strength, and timin
 
 
 **If opponent whizzers far arm to prevent sweeps:**
-- Execute **[[Positions/Half Guard/Electric Chair/Attacker|Electric Chair]]** → [[Positions/Half Guard/Electric Chair]] (Probability: 50%)
+- Execute **[[Positions/Half Guard/Electric Chair|Electric Chair]]** → [[Positions/Half Guard/Electric Chair]] (Probability: 50%)
 - Execute **[[Transitions/Deep Half Entry/Attacker|Deep Half Entry]]** → [[Positions/Back Control]] (Probability: 45%)
 
 

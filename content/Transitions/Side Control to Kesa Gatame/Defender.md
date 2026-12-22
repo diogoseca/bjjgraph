@@ -165,7 +165,8 @@ description: "How to defend and prevent the side control to Kesa Gatame transiti
       "thumbnailUrl": "https://i.ytimg.com/vi/LyJhcKUYa4Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LyJhcKUYa4Y?start=63",
       "url": "https://www.youtube.com/watch?v=LyJhcKUYa4Y",
-      "duration": "PT165S"
+      "duration": "PT165S",
+      "uploadDate": "2015-12-14T02:58:43-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend and prevent the side control to Kesa Gatame transiti
       "thumbnailUrl": "https://i.ytimg.com/vi/2M_6VytUaus/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2M_6VytUaus",
       "url": "https://www.youtube.com/watch?v=2M_6VytUaus",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2021-03-09T19:43:15-08:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "How to defend and prevent the side control to Kesa Gatame transiti
       "thumbnailUrl": "https://i.ytimg.com/vi/fvp5_BVEtLg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fvp5_BVEtLg",
       "url": "https://www.youtube.com/watch?v=fvp5_BVEtLg",
-      "duration": "PT84S"
+      "duration": "PT84S",
+      "uploadDate": "2017-12-05T19:00:56-08:00"
     }
   ]
 }
@@ -200,6 +203,8 @@ description: "How to defend and prevent the side control to Kesa Gatame transiti
 Defending the transition to Kesa Gatame requires recognizing the specific preparatory movements that distinguish this transition from mount or north-south attempts and deploying targeted defensive responses before the scarf hold is fully established. The defender's primary advantage is that the transition requires the top player to change their grip configuration and rotate their hips, both of which create brief windows of reduced pressure and control. The most effective defense occurs during the transition itself, before Kesa Gatame is consolidated, because escaping an established Kesa Gatame is significantly harder than preventing its establishment. The defender must be vigilant for two key indicators: the deepening of the crossface into a head wrap (arm threading under the neck) and the beginning of hip rotation toward the head. These two movements always precede the Kesa Gatame transition and provide the defender with approximately 1-2 seconds of warning. Defenders who master the recognition of these cues and develop automatic responses can consistently prevent the transition and either maintain their current defensive position in side control or capitalize on the transitional moment to improve their own position through guard recovery or back take.
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
+
+**Other side**: [[Transitions/Side Control to Kesa Gatame/Attacker|Side Control to Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Side Control to Kesa Gatame|Side Control to Kesa Gatame]]
 
 </section>
 

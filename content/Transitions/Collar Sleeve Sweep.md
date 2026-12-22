@@ -51,7 +51,8 @@ description: "Master the Collar Sleeve Sweep in BJJ. Step-by-step guide covering
       "thumbnailUrl": "https://i.ytimg.com/vi/sXMtbCGzpvs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sXMtbCGzpvs",
       "url": "https://www.youtube.com/watch?v=sXMtbCGzpvs",
-      "duration": "PT95S"
+      "duration": "PT95S",
+      "uploadDate": "2020-03-24T16:21:58-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Collar Sleeve Sweep in BJJ. Step-by-step guide covering
       "thumbnailUrl": "https://i.ytimg.com/vi/I2xn1bMaBdg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/I2xn1bMaBdg",
       "url": "https://www.youtube.com/watch?v=I2xn1bMaBdg",
-      "duration": "PT102S"
+      "duration": "PT102S",
+      "uploadDate": "2022-07-21T07:19:46-07:00"
     }
   ]
 }

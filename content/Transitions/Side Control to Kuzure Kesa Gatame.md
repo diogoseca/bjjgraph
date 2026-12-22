@@ -51,7 +51,8 @@ description: "Master the side control to Kuzure Kesa Gatame transition in BJJ. S
       "thumbnailUrl": "https://i.ytimg.com/vi/suuUxpNKU5g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/suuUxpNKU5g?start=132",
       "url": "https://www.youtube.com/watch?v=suuUxpNKU5g",
-      "duration": "PT296S"
+      "duration": "PT296S",
+      "uploadDate": "2016-03-01T11:30:04-08:00"
     }
   ]
 }

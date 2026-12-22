@@ -191,7 +191,8 @@ description: "How to execute Rolling Back Take in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/o_7f8c64YrY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/o_7f8c64YrY",
       "url": "https://www.youtube.com/watch?v=o_7f8c64YrY",
-      "duration": "PT37S"
+      "duration": "PT37S",
+      "uploadDate": "2023-08-05T17:18:32-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Rolling Back Take in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/oijKoS9siS4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oijKoS9siS4",
       "url": "https://www.youtube.com/watch?v=oijKoS9siS4",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2023-03-22T16:04:18-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "How to execute Rolling Back Take in BJJ. Attacking perspective wit
 The Rolling Back Take is a dynamic and highly effective transition from top turtle position to back control. This technique exploits the opponent's defensive posture by using momentum and timing to roll over their shoulder, landing directly on their back with control. Unlike static back takes that rely on breaking down the turtle position incrementally, the rolling back take uses explosive movement to bypass defensive frames entirely. This technique is particularly valuable when the opponent maintains a strong defensive turtle with their elbows tight to their knees, making traditional hook insertions difficult. The rolling back take requires precise timing, spatial awareness, and the ability to maintain connection throughout the roll. When executed correctly, it provides immediate access to high-value control positions and submission opportunities, making it a favorite among competitors at all levels.
 
 **From Position**: [[Positions/Turtle]] (Top)
+
+**Other side**: [[Transitions/Rolling Back Take/Defender|Rolling Back Take as the defender]] · **Both sides**: [[Transitions/Rolling Back Take|Rolling Back Take]]
 
 </section>
 

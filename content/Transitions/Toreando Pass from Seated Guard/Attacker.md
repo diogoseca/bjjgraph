@@ -191,7 +191,8 @@ description: "Master executing the Toreando Pass from Seated Guard. Step-by-step
       "thumbnailUrl": "https://i.ytimg.com/vi/zjSce0SSfcg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zjSce0SSfcg?start=22",
       "url": "https://www.youtube.com/watch?v=zjSce0SSfcg",
-      "duration": "PT250S"
+      "duration": "PT250S",
+      "uploadDate": "2024-05-14T08:19:45-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Master executing the Toreando Pass from Seated Guard. Step-by-step
       "thumbnailUrl": "https://i.ytimg.com/vi/mrnOBANY1JE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mrnOBANY1JE",
       "url": "https://www.youtube.com/watch?v=mrnOBANY1JE",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2021-04-11T23:00:06-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Master executing the Toreando Pass from Seated Guard. Step-by-step
 As the attacker executing the Toreando Pass from Seated Guard, your objective is to control both of your opponent's legs, redirect them laterally to one side, and step around to establish side control on the opposite side. This pass relies on winning the initial grip battle on the legs, generating explosive lateral movement to bypass the seated player's defensive structure, and immediately consolidating side control before the opponent can recover guard. The toreando is most effective when you maintain standing posture and use your mobility advantage over the seated player, whose posted hands limit their ability to follow your lateral movement. Success depends on timing your lateral explosion precisely when you have dominant leg control and your opponent's defensive frames are neutralized.
 
 **From Position**: [[Positions/Seated Guard]] (Top)
+
+**Other side**: [[Transitions/Toreando Pass from Seated Guard/Defender|Toreando Pass from Seated Guard as the defender]] · **Both sides**: [[Transitions/Toreando Pass from Seated Guard|Toreando Pass from Seated Guard]]
 
 </section>
 

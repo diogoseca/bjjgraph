@@ -191,7 +191,8 @@ description: "Learn to attack with the Peruvian Necktie from front headlock. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/4ob2ZrEH3Yc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4ob2ZrEH3Yc",
       "url": "https://www.youtube.com/watch?v=4ob2ZrEH3Yc",
-      "duration": "PT113S"
+      "duration": "PT113S",
+      "uploadDate": "2020-01-22T01:50:59-08:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Attacking with the Peruvian Necktie from front headlock requires precise grip po
 
 **From Position**: [[Positions/Front Headlock]] (Top)
 
+
+**Other side**: [[Submissions/Peruvian Necktie/from Front Headlock/Defender|Peruvian Necktie from Front Headlock as the defender]] · **Both sides**: [[Submissions/Peruvian Necktie/from Front Headlock|Peruvian Necktie from Front Headlock]]
 
 </section>
 

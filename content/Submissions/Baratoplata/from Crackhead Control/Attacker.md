@@ -185,7 +185,8 @@ description: "A Baratoplata attempt from Crackhead Control requires a separate D
       "thumbnailUrl": "https://i.ytimg.com/vi/vLjB3BJ9O5w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vLjB3BJ9O5w",
       "url": "https://www.youtube.com/watch?v=vLjB3BJ9O5w",
-      "duration": "PT154S"
+      "duration": "PT154S",
+      "uploadDate": "2016-03-03T17:09:25-08:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **From Position**: [[Positions/Rubber Guard/Crackhead Control]] (Bottom)
 
+
+**Other side**: [[Submissions/Baratoplata/from Crackhead Control/Defender|Baratoplata from Crackhead Control as the defender]] · **Both sides**: [[Submissions/Baratoplata/from Crackhead Control|Baratoplata from Crackhead Control]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "Learn to execute the X-Guard Technical Stand Up with step-by-step 
       "thumbnailUrl": "https://i.ytimg.com/vi/zfKTZUtT7ec/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zfKTZUtT7ec",
       "url": "https://www.youtube.com/watch?v=zfKTZUtT7ec",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-03-18T09:00:38-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Learn to execute the X-Guard Technical Stand Up with step-by-step 
 The X-Guard Technical Stand Up requires precise coordination between your leg hooks, posting hand, and hip drive to safely transition from bottom to standing. As the attacker, your goal is to use the momentary off-balancing effect of X-Guard to create a window where you can post behind you and drive your hips forward to stand. The technique demands timing rather than strength, leveraging the structural control of X-Guard to freeze your opponent's base while you build your own. Success depends on maintaining leg control throughout the transition so you arrive standing with immediate offensive options rather than resetting to a neutral exchange. The stand-up creates a natural chain with single leg finishes, ankle picks, and clinch entries, making it a gateway technique that converts guard play into top game pressure.
 
 **From Position**: [[Positions/X-Guard]] (Bottom)
+
+**Other side**: [[Transitions/X-Guard Technical Stand Up/Defender|X-Guard Technical Stand Up as the defender]] · **Both sides**: [[Transitions/X-Guard Technical Stand Up|X-Guard Technical Stand Up]]
 
 </section>
 

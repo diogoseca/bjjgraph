@@ -51,7 +51,8 @@ description: "Master the Elbow Escape from Mount in BJJ. Systematic hip escape t
       "thumbnailUrl": "https://i.ytimg.com/vi/KirbkTs_Bk4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KirbkTs_Bk4",
       "url": "https://www.youtube.com/watch?v=KirbkTs_Bk4",
-      "duration": "PT29S"
+      "duration": "PT29S",
+      "uploadDate": "2013-07-24T03:45:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Elbow Escape from Mount in BJJ. Systematic hip escape t
       "thumbnailUrl": "https://i.ytimg.com/vi/pUZcLTWHAzk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pUZcLTWHAzk",
       "url": "https://www.youtube.com/watch?v=pUZcLTWHAzk",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2021-12-09T19:37:28-08:00"
     }
   ]
 }

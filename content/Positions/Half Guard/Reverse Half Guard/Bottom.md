@@ -170,7 +170,8 @@ description: "Master Reverse Half Guard Bottom in BJJ. Inverted half guard posit
       "thumbnailUrl": "https://i.ytimg.com/vi/97sDVawCawk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/97sDVawCawk",
       "url": "https://www.youtube.com/watch?v=97sDVawCawk",
-      "duration": "PT279S"
+      "duration": "PT279S",
+      "uploadDate": "2011-09-08T09:32:43-07:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ Reverse Half Guard Bottom is an unconventional half guard variation where the bo
 The reverse half guard creates mechanical advantages through unexpected angles and leverage points. Because opponent expects traditional half guard attacks and defenses, the inverted configuration disrupts their base and balance in unfamiliar ways. The position is particularly effective for generating momentum-based sweeps that use opponent's forward pressure against them. However, the position carries inherent risks due to back exposure, making timing and explosive movement essential.
 
 This position is more common in advanced BJJ and no-gi grappling where mobility and dynamic movement are emphasized. It requires good body awareness, hip mobility, and understanding of sweep mechanics. The position serves as both a transitional state during scrambles and a deliberate attacking platform for practitioners who study its specific techniques. While riskier than standard half guard, reverse half guard offers surprising offensive opportunities when executed with proper timing and technique.
+
+**Other side**: [[Positions/Half Guard/Reverse Half Guard/Top|Reverse Half Guard from the top]] · **Both sides**: [[Positions/Half Guard/Reverse Half Guard|Reverse Half Guard]]
 
 </section>
 

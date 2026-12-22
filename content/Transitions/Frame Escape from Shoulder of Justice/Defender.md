@@ -152,6 +152,8 @@ As the defender against the Frame Escape, you are the top player maintaining Sho
 
 **Opponent's Starting Position**: [[Positions/Shoulder of Justice]] (Bottom)
 
+**Other side**: [[Transitions/Frame Escape from Shoulder of Justice/Attacker|Frame Escape from Shoulder of Justice as the attacker]] · **Both sides**: [[Transitions/Frame Escape from Shoulder of Justice|Frame Escape from Shoulder of Justice]]
+
 </section>
 
 

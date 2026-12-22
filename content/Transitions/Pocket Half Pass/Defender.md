@@ -165,7 +165,8 @@ description: "Master defending the Pocket Half Pass in BJJ. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/-S230cttiTk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-S230cttiTk",
       "url": "https://www.youtube.com/watch?v=-S230cttiTk",
-      "duration": "PT690S"
+      "duration": "PT690S",
+      "uploadDate": "2019-11-20T13:55:32-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Master defending the Pocket Half Pass in BJJ. Recognition cues, de
 Defending the Pocket Half Pass requires recognizing the specific moment when the top player commits to extracting their trapped leg and transitioning from positional control to active passing. The defender's window of opportunity is narrow but well-defined: once the passer shifts weight to begin extraction, they create brief moments of instability that can be exploited for guard recovery, sweep attempts, or positional transitions. The key defensive principle is preventing the flattening that precedes the pass rather than trying to stop the extraction itself. If the defender allows complete flattening with underhook and crossface control, the pass becomes extremely difficult to prevent. Proactive defense through maintaining hip mobility, frame creation, and threatening offensive responses forces the passer to address defensive actions rather than focusing on pass completion.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Pocket Half Guard]] (Top)
+
+**Other side**: [[Transitions/Pocket Half Pass/Attacker|Pocket Half Pass as the attacker]] · **Both sides**: [[Transitions/Pocket Half Pass|Pocket Half Pass]]
 
 </section>
 

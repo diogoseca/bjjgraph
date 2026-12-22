@@ -165,7 +165,8 @@ description: "Defend the S Mount to Mounted Triangle transition. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/l-HhOV9UjJU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/l-HhOV9UjJU",
       "url": "https://www.youtube.com/watch?v=l-HhOV9UjJU",
-      "duration": "PT104S"
+      "duration": "PT104S",
+      "uploadDate": "2020-04-01T12:00:11-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend the S Mount to Mounted Triangle transition. Recognition cue
 Defending the S Mount to Mounted Triangle transition requires recognizing the setup before the leg threads under your chin and executing precise defensive actions during the narrow window between the armbar defense and triangle entry. The defender faces a fundamental dilemma: the bent-arm posture that protects against the armbar is exactly the positioning that enables the triangle. Understanding this dilemma is the first step toward resolving it. The critical defensive window occurs during the attacker's hip adjustment and leg threading phase, when their weight shifts and their leg configuration changes. This moment of transition creates brief instability that the defender can exploit through well-timed bridging, arm extraction, or framing. Passive defense in this position leads inevitably to the mounted triangle lock, so the defender must be proactive in disrupting the transition mechanics rather than waiting to defend the established position.
 
 **Opponent's Starting Position**: [[Positions/Mount/S Mount]] (Top)
+
+**Other side**: [[Transitions/S Mount to Mounted Triangle/Attacker|S Mount to Mounted Triangle as the attacker]] · **Both sides**: [[Transitions/S Mount to Mounted Triangle|S Mount to Mounted Triangle]]
 
 </section>
 

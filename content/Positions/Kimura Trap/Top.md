@@ -170,7 +170,8 @@ description: "Master Kimura Trap Top in BJJ. Dominant offensive position combini
       "thumbnailUrl": "https://i.ytimg.com/vi/iiF0S-B_81o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iiF0S-B_81o",
       "url": "https://www.youtube.com/watch?v=iiF0S-B_81o",
-      "duration": "PT1325S"
+      "duration": "PT1325S",
+      "uploadDate": "2022-04-28T19:52:27-07:00"
     }
   ]
 }
@@ -189,6 +190,8 @@ The position is most commonly entered from side control, north-south, half guard
 The Kimura Trap Top exemplifies efficient finishing mechanics in BJJ. The top player can maintain dominant position while working toward the submission, advance to even better positions like mount or back control while maintaining the grip, or use the Kimura threat to force defensive reactions that open other submission opportunities. This multi-layered approach makes the position extremely difficult to defend, as every defensive option creates new vulnerabilities.
 
 Strategically, the position is valued for its control density—the top player controls both position and joint lock simultaneously, making escapes nearly impossible without giving up something valuable. The Kimura grip prevents the opponent from effectively framing, creating space, or establishing defensive postures that would normally enable escapes from top positions. Advanced practitioners use Kimura Trap Top as their primary finishing system from side control and north-south, often preferring it to traditional pin-based approaches due to its superior finishing rate and control characteristics.
+
+**Other side**: [[Positions/Kimura Trap/Bottom|Kimura Trap from the bottom]] · **Both sides**: [[Positions/Kimura Trap|Kimura Trap]]
 
 </section>
 
@@ -275,11 +278,11 @@ Strategically, the position is valued for its control density—the top player c
 
 **If opponent creates space attempting elbow escape or bridge and shrimp sequence:**
 - Execute **[[Transitions/Side Control to Mount/Attacker|Side Control to Mount]]** → [[Positions/Mount]] (Probability: 78%)
-- Execute **[[Positions/Knee on Belly/Attacker|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 73%)
+- Execute **[[Transitions/Knee on Belly/Attacker|Knee on Belly]]** → [[Positions/Knee on Belly]] (Probability: 73%)
 
 
 **If opponent extends arm or loses defensive structure attempting to push or frame:**
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[game-over]] (Probability: 85%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[game-over]] (Probability: 85%)
 - Execute **[[Transitions/Arm Triangle Setup/Attacker|Arm Triangle Setup]]** → [[Submissions/Arm Triangle]] (Probability: 70%)
 
 

@@ -191,7 +191,8 @@ description: "Learn to finish the Cross Collar Choke from Mount with proper grip
       "thumbnailUrl": "https://i.ytimg.com/vi/pXcCvjwjPHw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pXcCvjwjPHw",
       "url": "https://www.youtube.com/watch?v=pXcCvjwjPHw",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2016-03-06T09:35:34-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to finish the Cross Collar Choke from Mount with proper grip
       "thumbnailUrl": "https://i.ytimg.com/vi/wA1QP2bpENA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wA1QP2bpENA",
       "url": "https://www.youtube.com/watch?v=wA1QP2bpENA",
-      "duration": "PT111S"
+      "duration": "PT111S",
+      "uploadDate": "2023-07-02T08:00:07-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Learn to finish the Cross Collar Choke from Mount with proper grip
       "thumbnailUrl": "https://i.ytimg.com/vi/DrAxA8KUxbo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DrAxA8KUxbo",
       "url": "https://www.youtube.com/watch?v=DrAxA8KUxbo",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2021-08-14T21:00:04-07:00"
     }
   ]
 }
@@ -227,6 +230,8 @@ The Cross Collar Choke from Mount leverages the dominant top position to establi
 
 **From Position**: [[Positions/Mount]] (Top)
 
+
+**Other side**: [[Submissions/Cross Collar Choke/from Mount/Defender|Cross Collar Choke from Mount as the defender]] · **Both sides**: [[Submissions/Cross Collar Choke/from Mount|Cross Collar Choke from Mount]]
 
 </section>
 

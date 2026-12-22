@@ -191,7 +191,8 @@ description: "How to execute the transition from side control to Kuzure Kesa Gat
       "thumbnailUrl": "https://i.ytimg.com/vi/suuUxpNKU5g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/suuUxpNKU5g?start=132",
       "url": "https://www.youtube.com/watch?v=suuUxpNKU5g",
-      "duration": "PT296S"
+      "duration": "PT296S",
+      "uploadDate": "2016-03-01T11:30:04-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute the transition from side control to Kuzure Kesa Gat
 Executing the transition to Kuzure Kesa Gatame from side control centers on one decisive action: isolating and clamping the opponent's near arm across your torso before shifting your hips toward their head. The attacker's primary challenge is securing the arm trap without surrendering the chest pressure that keeps the opponent flat, because any space created during the capture allows the opponent to swim the arm free and frame into guard recovery. The sequence is methodical: maintain heavy chest contact, scoop the near arm up so the upper arm clamps between your armpit and ribs, then shift your hips to face the opponent's head while sinking your weight into their ribs. This transition is most effective when the opponent's defensive attention is divided, so threatening an americana, kimura, or mount step-over first creates the arm movement that becomes your capture window. The position rewards practitioners who understand that the trapped arm, not the head, is the anchor, and that hip pressure directed at a 45-degree angle toward the far hip provides the crushing control that defines the modified scarf hold.
 
 **From Position**: [[Positions/Side Control]] (Top)
+
+**Other side**: [[Transitions/Side Control to Kuzure Kesa Gatame/Defender|Side Control to Kuzure Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Side Control to Kuzure Kesa Gatame|Side Control to Kuzure Kesa Gatame]]
 
 </section>
 

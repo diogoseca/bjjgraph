@@ -171,7 +171,8 @@ description: "Master Ushiro Kesa Gatame Bottom escape techniques. Complete defen
       "thumbnailUrl": "https://i.ytimg.com/vi/4QuzAAucQsA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4QuzAAucQsA",
       "url": "https://www.youtube.com/watch?v=4QuzAAucQsA",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2021-02-04T19:00:00-08:00"
     },
     {
       "@type": "VideoObject",
@@ -181,7 +182,8 @@ description: "Master Ushiro Kesa Gatame Bottom escape techniques. Complete defen
       "thumbnailUrl": "https://i.ytimg.com/vi/9kdzSOMmtMo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9kdzSOMmtMo",
       "url": "https://www.youtube.com/watch?v=9kdzSOMmtMo",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2021-11-27T16:07:29-08:00"
     }
   ]
 }
@@ -201,6 +203,8 @@ Ushiro Kesa Gatame Bottom is a defensive position where the practitioner is pinn
 The bottom player faces significant challenges in this position as their mobility is severely restricted, with one arm typically trapped and their upper body compressed. However, the position offers distinct escape pathways that differ from traditional scarf hold escapes, primarily exploiting the top player's weight distribution and the direction of their control. The key to survival and escape lies in maintaining defensive frames with the free arm, creating space through hip movement, and capitalizing on the top player's tendency to sit too high or commit too heavily to submissions.
 
 From a strategic perspective, Ushiro Kesa Gatame Bottom requires immediate defensive action to prevent the position from consolidating into more dominant pins like North-South or Mount. The bottom player must prioritize hip escape mechanics, frame construction with the free arm, and systematic space creation before attempting to recover guard or transition to a neutral position. Understanding the biomechanics of this pin and the specific vulnerabilities it creates is essential for developing an effective escape system.
+
+**Other side**: [[Positions/Side Control/Ushiro Kesa Gatame/Top|Ushiro Kesa Gatame from the top]] · **Both sides**: [[Positions/Side Control/Ushiro Kesa Gatame|Ushiro Kesa Gatame]]
 
 </section>
 

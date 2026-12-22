@@ -191,7 +191,8 @@ description: "Master executing the Lasso Sweep from bottom position. Learn grip 
       "thumbnailUrl": "https://i.ytimg.com/vi/yBMlXlVefPA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yBMlXlVefPA",
       "url": "https://www.youtube.com/watch?v=yBMlXlVefPA",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2022-04-06T06:16:45-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Master executing the Lasso Sweep from bottom position. Learn grip 
       "thumbnailUrl": "https://i.ytimg.com/vi/42uccYQUAgE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/42uccYQUAgE",
       "url": "https://www.youtube.com/watch?v=42uccYQUAgE",
-      "duration": "PT84S"
+      "duration": "PT84S",
+      "uploadDate": "2020-09-19T12:59:38-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Master executing the Lasso Sweep from bottom position. Learn grip 
 Executing the Lasso Sweep requires understanding the precise mechanical interaction between your lasso leg, your pulling grips, and the opponent's compromised base. As the attacker, your primary advantage is the structural imbalance created by the lasso—the opponent's trapped arm cannot post or generate defensive force on that side. Your objective is to amplify this imbalance through coordinated extension of the lasso leg, a strong secondary pulling grip, and decisive hip rotation that converts the off-balance into a full reversal, bringing you up on top inside their open guard with the option to keep climbing forward to mount. Timing is critical: the sweep succeeds when the opponent's weight shifts forward or toward the lasso side, and fails when attempted against a seated, disengaged opponent.
 
 **From Position**: [[Positions/Lasso Guard]] (Bottom)
+
+**Other side**: [[Transitions/Lasso Sweep/Defender|Lasso Sweep as the defender]] · **Both sides**: [[Transitions/Lasso Sweep|Lasso Sweep]]
 
 </section>
 

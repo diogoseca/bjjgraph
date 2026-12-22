@@ -51,7 +51,8 @@ description: "Master the Twister Side Control to Back Take in BJJ. Complete guid
       "thumbnailUrl": "https://i.ytimg.com/vi/c2YXoKSd5Fw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/c2YXoKSd5Fw?start=141",
       "url": "https://www.youtube.com/watch?v=c2YXoKSd5Fw",
-      "duration": "PT414S"
+      "duration": "PT414S",
+      "uploadDate": "2015-12-02T15:06:01-08:00"
     }
   ]
 }

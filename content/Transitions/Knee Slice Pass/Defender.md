@@ -186,7 +186,8 @@ description: "How to defend and counter the Knee Slice Pass in BJJ. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/RvIIpXaPyJM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RvIIpXaPyJM",
       "url": "https://www.youtube.com/watch?v=RvIIpXaPyJM",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2014-11-27T18:26:16-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ Defending the knee slice pass requires the bottom player to recognize the attack
 The most critical defensive window occurs before the passer's knee crosses the thigh line. Once the knee has cleared past the midpoint and the crossface is established, the probability of successful defense drops dramatically. This means the defender must be proactive rather than reactive, reading the setup grips and body positioning that telegraph the incoming slice. Skilled defenders use the passer's forward commitment against them by timing underhook entries, deep half transitions, and sweep attempts to coincide with the moments when the passer's base is most compromised during the driving phase of the pass.
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Knee Slice Pass/Attacker|Knee Slice Pass as the attacker]] · **Both sides**: [[Transitions/Knee Slice Pass|Knee Slice Pass]]
 
 </section>
 

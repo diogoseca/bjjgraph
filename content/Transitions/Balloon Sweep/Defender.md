@@ -165,7 +165,8 @@ description: "How to defend against the Balloon Sweep in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/kzleVlgyxJQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kzleVlgyxJQ",
       "url": "https://www.youtube.com/watch?v=kzleVlgyxJQ",
-      "duration": "PT161S"
+      "duration": "PT161S",
+      "uploadDate": "2024-05-30T15:00:34-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against the Balloon Sweep in BJJ. Recognition cues, 
 Defending the Balloon Sweep requires the top player in closed guard to recognize the sweep's loading sequence early and disrupt it before the explosive phase generates enough vertical force to displace your base. The Balloon Sweep is particularly dangerous because it exploits the forward weight distribution that many guard top players adopt to maintain pressure, turning your offensive posture into a vulnerability. Effective defense begins with posture awareness: if your weight is loaded forward onto your hands and your head is near the opponent's chest, you are already in the sweep's danger zone. The defensive priority hierarchy is: maintain structural posture first, deny the collar grip second, prevent hook insertion third, and counter the lift direction last. Understanding this progression allows you to intervene at the earliest possible stage rather than fighting the sweep once it has full momentum.
 
 **Opponent's Starting Position**: [[Positions/Feet on Hips Guard]] (Bottom)
+
+**Other side**: [[Transitions/Balloon Sweep/Attacker|Balloon Sweep as the attacker]] · **Both sides**: [[Transitions/Balloon Sweep|Balloon Sweep]]
 
 </section>
 

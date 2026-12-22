@@ -171,7 +171,8 @@ description: "How to defend against Harai Goshi in BJJ. Recognition cues, defens
       "thumbnailUrl": "https://i.ytimg.com/vi/Lpx5dn3D9uI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Lpx5dn3D9uI?start=50",
       "url": "https://www.youtube.com/watch?v=Lpx5dn3D9uI",
-      "duration": "PT248S"
+      "duration": "PT248S",
+      "uploadDate": "2022-04-26T05:22:01-07:00"
     }
   ]
 }
@@ -186,6 +187,8 @@ description: "How to defend against Harai Goshi in BJJ. Recognition cues, defens
 Defending Harai Goshi requires understanding the throw's sequential mechanics so you can disrupt the technique at its most vulnerable phases. The throw depends on three elements occurring in rapid succession: kuzushi (balance breaking), hip entry with rotation, and the sweeping leg action. Disrupting any single element significantly reduces or eliminates the throw's effectiveness. The most important defensive principle is early recognition - once your opponent has achieved full hip rotation with their hips below yours and their sweeping leg is in motion, defensive options become extremely limited. Therefore, the emphasis must be on preventing the throw's setup conditions rather than trying to survive the throw once it is launched. This requires active grip fighting to deny the dominant collar and sleeve configuration, maintaining a low athletic stance that keeps your center of gravity below the attacker's entry line, and recognizing the off-balancing patterns that precede the hip entry. When prevention fails and the throw is initiated, your defensive options shift to disrupting the rotation through hip blocking, removing your swept leg from the reaping path, or countering with your own throw that exploits the attacker's committed forward rotation.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Harai Goshi/Attacker|Harai Goshi as the attacker]] · **Both sides**: [[Transitions/Harai Goshi|Harai Goshi]]
 
 </section>
 

@@ -170,7 +170,8 @@ description: "Master Overhook Guard Bottom in BJJ. Complete guide covering contr
       "thumbnailUrl": "https://i.ytimg.com/vi/5J92PJO-dEo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5J92PJO-dEo",
       "url": "https://www.youtube.com/watch?v=5J92PJO-dEo",
-      "duration": "PT114S"
+      "duration": "PT114S",
+      "uploadDate": "2023-02-01T08:00:20-08:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ Overhook Guard Bottom is a highly offensive variation of guard where the bottom 
 The position is characterized by the bottom player wrapping their arm over and around the opponent's arm, with the hand gripping the opponent's back or lat muscle. This creates a strong frame that can be used to break posture, prevent stacking, and generate rotational movements for sweeps. When combined with proper hip movement and leg control, the overhook becomes a powerful weapon for creating advantageous positions.
 
 Overhook Guard is particularly effective against opponents who attempt to establish strong grips or posture in guard. It allows the bottom player to dictate the pace and direction of exchanges while maintaining a safe defensive structure. The position seamlessly integrates with various submission systems, including triangles, omoplatas, and kimuras, making it a versatile component of modern guard play.
+
+**Other side**: [[Positions/Overhook Guard/Top|Overhook Guard from the top]] · **Both sides**: [[Positions/Overhook Guard|Overhook Guard]]
 
 </section>
 

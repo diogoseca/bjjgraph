@@ -197,7 +197,8 @@ description: "Execute the Old School Position Sweep from half guard lockdown. St
       "thumbnailUrl": "https://i.ytimg.com/vi/c5aHZxvr2bk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/c5aHZxvr2bk",
       "url": "https://www.youtube.com/watch?v=c5aHZxvr2bk",
-      "duration": "PT33S"
+      "duration": "PT33S",
+      "uploadDate": "2021-01-07T21:18:49-08:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Execute the Old School Position Sweep from half guard lockdown. St
 As the attacker executing the Old School Position Sweep, your objective is to convert the lockdown half guard bottom position into mount through a powerful circular sweep. The technique requires simultaneous management of three control points: lockdown immobilization of the opponent's trapped leg, deep underhook leverage on their far side, and head control pulling their posture down. Success depends on precise timing rather than brute force, capitalizing on the opponent's forward weight shift or lockdown clearing attempt to initiate the sweep when their base is most compromised. The sweep follows a circular arc from your side position through to mount, maintaining chest-to-chest connection throughout the rotation to prevent the opponent from recovering base or creating defensive space.
 
 **From Position**: [[Positions/Half Guard/Old School]] (Bottom)
+
+**Other side**: [[Transitions/Old School Position Sweep/Defender|Old School Position Sweep as the defender]] · **Both sides**: [[Transitions/Old School Position Sweep|Old School Position Sweep]]
 
 </section>
 

@@ -164,6 +164,8 @@ Successful defense integrates proactive hip movement with grip management. Rathe
 
 **Opponent's Starting Position**: [[Positions/Lapel Guard]] (Top)
 
+**Other side**: [[Transitions/Long Step Around Ringworm/Attacker|Long Step Around Ringworm as the attacker]] · **Both sides**: [[Transitions/Long Step Around Ringworm|Long Step Around Ringworm]]
+
 </section>
 
 

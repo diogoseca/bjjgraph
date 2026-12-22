@@ -173,7 +173,8 @@ description: "How to counter the sprawl in BJJ. Strategies for completing takedo
       "thumbnailUrl": "https://i.ytimg.com/vi/CZ-TUSCkvSs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CZ-TUSCkvSs?start=52",
       "url": "https://www.youtube.com/watch?v=CZ-TUSCkvSs",
-      "duration": "PT127S"
+      "duration": "PT127S",
+      "uploadDate": "2022-09-25T23:11:45-07:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "How to counter the sprawl in BJJ. Strategies for completing takedo
       "thumbnailUrl": "https://i.ytimg.com/vi/suLByvCIBN4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/suLByvCIBN4",
       "url": "https://www.youtube.com/watch?v=suLByvCIBN4",
-      "duration": "PT145S"
+      "duration": "PT145S",
+      "uploadDate": "2020-09-23T06:52:15-07:00"
     }
   ]
 }
@@ -198,6 +200,8 @@ description: "How to counter the sprawl in BJJ. Strategies for completing takedo
 As the person shooting the takedown, having your attack met with a sprawl is one of the most common and dangerous defensive scenarios you will face. The sprawl defender's objective is to flatten you to the mat, establish front headlock control, and transition to submissions or dominant position. Your task is to prevent this sequence from completing by maintaining your base, protecting your neck, and either finishing the original takedown or recovering to a safe standing position. Understanding the sprawl from the receiving end is critical because nearly every serious takedown attempt will be met with some form of sprawl defense. The ability to work through an opponent's sprawl separates competent grapplers from elite ones. When an opponent sprawls, they are committing their weight forward and downward - this creates specific vulnerabilities you can exploit if you maintain composure and execute proper technique. The key principle is never to accept the flattened position passively. Every moment you spend flattened under a sprawl brings you closer to front headlock submissions or positional loss. Instead, maintain active hips, protect your neck, and work systematically toward either completing your takedown or recovering to neutral standing.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Sprawl Defense/Attacker|Sprawl Defense as the attacker]] · **Both sides**: [[Transitions/Sprawl Defense|Sprawl Defense]]
 
 </section>
 

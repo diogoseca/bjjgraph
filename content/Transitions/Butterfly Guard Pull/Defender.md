@@ -152,6 +152,8 @@ As the defender facing a Butterfly Guard Pull, your primary objective is to prev
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Bottom)
 
+**Other side**: [[Transitions/Butterfly Guard Pull/Attacker|Butterfly Guard Pull as the attacker]] · **Both sides**: [[Transitions/Butterfly Guard Pull|Butterfly Guard Pull]]
+
 </section>
 
 

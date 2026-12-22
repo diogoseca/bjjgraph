@@ -157,7 +157,8 @@ description: "Defend the Old School Position Sweep from half guard top. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/3CM7prP1kzc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3CM7prP1kzc",
       "url": "https://www.youtube.com/watch?v=3CM7prP1kzc",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2018-07-19T15:00:50-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Defend the Old School Position Sweep from half guard top. Recognit
 As the defender against the Old School Position Sweep, you are the top player caught in the opponent's lockdown half guard with their underhook and head control threatening a powerful rotational sweep. Your primary objective is to neutralize the three-point control system that powers the sweep: the lockdown on your trapped leg, the deep underhook under your arm, and the head control pulling your posture down. Success requires immediate defensive structure through whizzer control and crossface pressure, combined with systematic base management that prevents the opponent from generating the rotational force needed to complete the sweep. Understanding the sweep's mechanics allows you to predict timing and exploit the specific moments when the attacker is most vulnerable to counter-attacks.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Old School]] (Bottom)
+
+**Other side**: [[Transitions/Old School Position Sweep/Attacker|Old School Position Sweep as the attacker]] · **Both sides**: [[Transitions/Old School Position Sweep|Old School Position Sweep]]
 
 </section>
 

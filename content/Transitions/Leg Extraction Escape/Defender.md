@@ -162,6 +162,8 @@ The fundamental defensive strategy centers on maintaining hip elevation and foot
 
 **Opponent's Starting Position**: [[Positions/Gogoplata Control]] (Top)
 
+**Other side**: [[Transitions/Leg Extraction Escape/Attacker|Leg Extraction Escape as the attacker]] · **Both sides**: [[Transitions/Leg Extraction Escape|Leg Extraction Escape]]
+
 </section>
 
 

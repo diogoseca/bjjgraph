@@ -170,7 +170,8 @@ description: "Master body lock control from top position. Dominant standing cont
       "thumbnailUrl": "https://i.ytimg.com/vi/lF5kkB2rq5Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lF5kkB2rq5Y",
       "url": "https://www.youtube.com/watch?v=lF5kkB2rq5Y",
-      "duration": "PT194S"
+      "duration": "PT194S",
+      "uploadDate": "2023-02-08T18:51:47-08:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ Body Lock Top is one of the most dominant control positions in standing grapplin
 The effectiveness of the body lock stems from its biomechanical superiority - by creating a closed kinetic chain with your locked hands and chest-to-back connection, you can transfer force from your legs through your hips directly into your opponent's center of gravity with maximum efficiency. This mechanical advantage allows you to control when and how the engagement goes to the ground, which is the fundamental objective of all standing grappling exchanges. Your opponent must simultaneously defend against back takes, throws, and mat returns, but cannot effectively defend all three, creating a forced decision tree where every defensive choice opens different offensive opportunities.
 
 Modern no-gi competition has elevated the body lock to a primary offensive weapon, with elite competitors using systematic approaches to establish this control and transition to back control or dominant ground positions. The position requires proper execution of grip mechanics, hip pressure, chest connection, and immediate attack timing to maximize effectiveness before opponents can establish defensive measures.
+
+**Other side**: [[Positions/Body Lock/Bottom|Body Lock from the bottom]] · **Both sides**: [[Positions/Body Lock|Body Lock]]
 
 </section>
 
@@ -274,11 +277,11 @@ Modern no-gi competition has elevated the body lock to a primary offensive weapo
 
 
 **Else if opponent attempts to sit or pull guard:**
-- Execute **[[Follow to Closed Guard Top/Attacker|Follow to Closed Guard Top]]** → [[Positions/Closed Guard]] (Probability: 65%)
+- Execute **Follow to Closed Guard Top** → [[Positions/Closed Guard]] (Probability: 65%)
 
 
 **Else if opponent creates frames or attempts to break grip:**
-- Execute **[[Increase hip pressure and re-lock/Attacker|Increase hip pressure and re-lock]]** → [[Positions/Body Lock]] (Probability: 60%)
+- Execute **Increase hip pressure and re-lock** → [[Positions/Body Lock]] (Probability: 60%)
 - Execute **[[Transitions/Kosoto Gake/Attacker|Kosoto Gake]]** → [[Positions/Side Control]] (Probability: 50%)
 
 

@@ -170,7 +170,8 @@ description: "Master Double Sleeve Guard Top in BJJ. Complete guide covering pas
       "thumbnailUrl": "https://i.ytimg.com/vi/_vUNYRbf-fo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_vUNYRbf-fo",
       "url": "https://www.youtube.com/watch?v=_vUNYRbf-fo",
-      "duration": "PT190S"
+      "duration": "PT190S",
+      "uploadDate": "2017-02-25T13:34:30-08:00"
     }
   ]
 }
@@ -183,6 +184,8 @@ description: "Master Double Sleeve Guard Top in BJJ. Complete guide covering pas
 <section id="overview" class="content-section">
 
 Double Sleeve Guard Top represents the passing position when facing an opponent who has secured bilateral sleeve grips while on their back. This is one of the most common guard configurations in gi BJJ, where the bottom player controls both of your sleeves at the wrists or forearms to create distance and maintain a defensive barrier. The top player's primary objective is to break these grips systematically while advancing position, requiring excellent grip fighting, posture control, and strategic movement. This position demands patience and technical precision, as rushing against strong sleeve grips often results in sweeps or submission attempts. The key to success lies in understanding grip hierarchy, creating angles to diminish the effectiveness of the sleeve controls, and using strategic pressure combined with grip breaks to advance. Many world-class competitors have built entire passing systems around defeating the double sleeve guard, making it essential knowledge for any serious practitioner. The position serves as a gateway to numerous passing sequences and requires both physical attributes (grip strength, posture) and tactical awareness (timing, angle creation, pressure application).
+
+**Other side**: [[Positions/Double Sleeve Guard/Bottom|Double Sleeve Guard from the bottom]] · **Both sides**: [[Positions/Double Sleeve Guard|Double Sleeve Guard]]
 
 </section>
 
@@ -381,7 +384,7 @@ Start with opponent holding double sleeve grips. Practice breaking one grip, est
 
 ## Related Positions and Techniques
 
-- **[[Double Sleeve Guard Bottom]]** - Opposite perspective - bottom player's position
+- **Double Sleeve Guard Bottom** - Opposite perspective - bottom player's position
 - **[[Positions/Combat Base]]** - Alternative posture for addressing double sleeve grips
 - **[[Transitions/Toreando Pass]]** - Primary passing technique from this position
 - **[[Transitions/Knee Slice Pass]]** - High-percentage passing option after grip break

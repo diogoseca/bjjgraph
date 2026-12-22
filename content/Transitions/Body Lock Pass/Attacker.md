@@ -191,7 +191,8 @@ description: "How to execute Body Lock Pass in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/Vg-SrkZdhGU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Vg-SrkZdhGU",
       "url": "https://www.youtube.com/watch?v=Vg-SrkZdhGU",
-      "duration": "PT184S"
+      "duration": "PT184S",
+      "uploadDate": "2018-11-02T12:38:27-07:00"
     }
   ]
 }
@@ -208,6 +209,8 @@ The Body Lock Pass from top half guard is a systematic pressure passing techniqu
 The technique's effectiveness stems from removing the bottom player's primary defensive tools in sequence: the body lock prevents framing, head pressure prevents turning, flattening prevents hip movement, and systematic leg clearing completes the pass. Each phase creates the conditions necessary for the next, and rushing any step exposes the passer to sweeps and guard recoveries. Against skilled half guard players who chain multiple defensive reactions, the body lock's constant connection means every failed defense leaves them in a progressively worse position.
 
 **From Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Body Lock Pass/Defender|Body Lock Pass as the defender]] · **Both sides**: [[Transitions/Body Lock Pass|Body Lock Pass]]
 
 </section>
 

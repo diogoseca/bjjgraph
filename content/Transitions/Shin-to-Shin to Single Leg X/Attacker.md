@@ -191,7 +191,8 @@ description: "Learn to execute the Shin-to-Shin to Single Leg X-Guard entry. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/o23bQAC1jN4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/o23bQAC1jN4",
       "url": "https://www.youtube.com/watch?v=o23bQAC1jN4",
-      "duration": "PT99S"
+      "duration": "PT99S",
+      "uploadDate": "2023-03-23T04:54:00-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the Shin-to-Shin to Single Leg X-Guard entry. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/o0TTMzFEG0Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/o0TTMzFEG0Q",
       "url": "https://www.youtube.com/watch?v=o0TTMzFEG0Q",
-      "duration": "PT128S"
+      "duration": "PT128S",
+      "uploadDate": "2020-03-28T07:21:14-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Learn to execute the Shin-to-Shin to Single Leg X-Guard entry. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/vKjAcZbsTwI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vKjAcZbsTwI",
       "url": "https://www.youtube.com/watch?v=vKjAcZbsTwI",
-      "duration": "PT138S"
+      "duration": "PT138S",
+      "uploadDate": "2019-08-30T01:00:37-07:00"
     }
   ]
 }
@@ -226,6 +229,8 @@ description: "Learn to execute the Shin-to-Shin to Single Leg X-Guard entry. Ste
 Executing the Shin-to-Shin to Single Leg X-Guard transition requires understanding the precise moment when your shin pressure creates enough weight commitment on the opponent's trapped leg to allow safe threading of your inside leg. The attacker must coordinate upper body grip control with lower body threading mechanics, maintaining constant pressure on the shin connection until the inside leg wrap secures the ankle. The transition is most effective when disguised within the flow of normal shin-to-shin guard activity, making it appear as a natural continuation of guard play rather than a telegraphed entry attempt. Mastering the timing, angle, and grip coordination transforms this from a forced entry into an opportunistic attack that capitalizes on the opponent's weight shifts and clearing reactions.
 
 **From Position**: [[Positions/Shin-to-Shin Guard]] (Bottom)
+
+**Other side**: [[Transitions/Shin-to-Shin to Single Leg X/Defender|Shin-to-Shin to Single Leg X as the defender]] · **Both sides**: [[Transitions/Shin-to-Shin to Single Leg X|Shin-to-Shin to Single Leg X]]
 
 </section>
 

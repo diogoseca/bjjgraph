@@ -191,7 +191,8 @@ description: "How to execute Mat Return to Back Mount in BJJ. Attacking perspect
       "thumbnailUrl": "https://i.ytimg.com/vi/HWrsepCcaUk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HWrsepCcaUk?start=58",
       "url": "https://www.youtube.com/watch?v=HWrsepCcaUk",
-      "duration": "PT194S"
+      "duration": "PT194S",
+      "uploadDate": "2020-10-06T18:00:03-07:00"
     }
   ]
 }
@@ -208,6 +209,8 @@ The Mat Return to Back Mount from the attacker's perspective is about converting
 The critical decision point is choosing the correct takedown direction. Your chest connection to their back gives you proprioceptive feedback about where their weight sits. Attack the direction where their base is weakest, typically toward the choking arm side where your attacking arm lands in optimal finishing position. The entire descent must feel like a controlled fall rather than a violent throw, maintaining the structural integrity of your harness grip throughout so you arrive on the ground with all control points intact and ready to attack.
 
 **From Position**: [[Positions/Back Control/Standing Back Control]] (Top)
+
+**Other side**: [[Transitions/Mat Return to Back Mount/Defender|Mat Return to Back Mount as the defender]] · **Both sides**: [[Transitions/Mat Return to Back Mount|Mat Return to Back Mount]]
 
 </section>
 

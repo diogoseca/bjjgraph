@@ -165,7 +165,8 @@ description: "Learn to defend the outside heel hook from Honey Hole. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/CN_k8AXvOyk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CN_k8AXvOyk",
       "url": "https://www.youtube.com/watch?v=CN_k8AXvOyk",
-      "duration": "PT202S"
+      "duration": "PT202S",
+      "uploadDate": "2021-10-31T14:17:25-07:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending the outside heel hook from Honey Hole requires recognizing the grip tr
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Honey Hole]] (Top)
 
+
+**Other side**: [[Submissions/Outside Heel Hook/from Honey Hole/Attacker|Outside Heel Hook from Honey Hole as the attacker]] · **Both sides**: [[Submissions/Outside Heel Hook/from Honey Hole|Outside Heel Hook from Honey Hole]]
 
 </section>
 

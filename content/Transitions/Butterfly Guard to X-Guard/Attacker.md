@@ -191,7 +191,8 @@ description: "How to execute Butterfly Guard to X-Guard in BJJ. Attacking perspe
       "thumbnailUrl": "https://i.ytimg.com/vi/YSkgoJ5JWWg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YSkgoJ5JWWg",
       "url": "https://www.youtube.com/watch?v=YSkgoJ5JWWg",
-      "duration": "PT85S"
+      "duration": "PT85S",
+      "uploadDate": "2017-04-07T09:49:58-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute Butterfly Guard to X-Guard in BJJ. Attacking perspe
 The Butterfly Guard to X-Guard transition exploits a fundamental defensive dilemma: when you elevate with butterfly hooks, the opponent must post a leg forward or be swept. That posted leg becomes the target for X-Guard capture. The attacker's role is to create this dilemma through explosive elevation, then capitalize on the reaction by sliding underneath and threading legs into the X-configuration before the opponent can retract. Success requires coordinating upper body grip control with lower body hook mechanics in a single fluid motion, treating the transition as a continuous transformation from butterfly to X rather than two separate positions. The attacker who masters this timing creates a guard system where every butterfly sweep defense feeds directly into X-Guard entry, maintaining relentless offensive pressure.
 
 **From Position**: [[Positions/Butterfly Guard]] (Bottom)
+
+**Other side**: [[Transitions/Butterfly Guard to X-Guard/Defender|Butterfly Guard to X-Guard as the defender]] · **Both sides**: [[Transitions/Butterfly Guard to X-Guard|Butterfly Guard to X-Guard]]
 
 </section>
 

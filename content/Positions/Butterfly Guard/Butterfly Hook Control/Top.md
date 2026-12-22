@@ -170,7 +170,8 @@ description: "Master Butterfly Hook Control Top in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/Wgnw31_o3kk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Wgnw31_o3kk",
       "url": "https://www.youtube.com/watch?v=Wgnw31_o3kk",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2019-05-07T18:33:16-07:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ Butterfly Hook Control Top represents the challenging position of facing an oppo
 The top player faces a unique strategic challenge: the opponent's hooks create constant elevation threats that can turn forward pressure into sweeping momentum. Unlike passing closed guard or other static guards, butterfly hook control demands active base management and the ability to read and counter the bottom player's directional changes.
 
 Effective top play requires understanding how to distribute weight to minimize sweep vulnerability while maintaining forward pressure that prevents the bottom player from creating angles. The goal is to systematically neutralize the hooks through proper positioning, then transition to more stable passing positions such as headquarters, knee slice, or leg weave passes. Critical to success is recognizing when the opponent commits to a sweep direction and using that commitment to pass in the opposite direction or establish dominant grips.
+
+**Other side**: [[Positions/Butterfly Guard/Butterfly Hook Control/Bottom|Butterfly Hook Control from the bottom]] · **Both sides**: [[Positions/Butterfly Guard/Butterfly Hook Control|Butterfly Hook Control]]
 
 </section>
 

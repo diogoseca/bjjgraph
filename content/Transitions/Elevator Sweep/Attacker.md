@@ -197,7 +197,8 @@ description: "How to execute the Elevator Sweep from butterfly guard in BJJ. Att
       "thumbnailUrl": "https://i.ytimg.com/vi/lcQySA01Azw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lcQySA01Azw",
       "url": "https://www.youtube.com/watch?v=lcQySA01Azw",
-      "duration": "PT257S"
+      "duration": "PT257S",
+      "uploadDate": "2020-04-23T14:11:32-07:00"
     }
   ]
 }
@@ -216,6 +217,8 @@ The elevator sweep is particularly effective against opponents who are sitting h
 Strategically, the elevator sweep serves as a cornerstone technique in the butterfly guard system, working in combination with other butterfly attacks like the basic butterfly sweep, arm drag to back takes, and guillotine attacks. The threat of the elevator sweep forces opponents to adjust their base and posture, creating opportunities for these complementary techniques. Mastering this sweep is essential for anyone looking to develop a dangerous butterfly guard game.
 
 **From Position**: [[Positions/Butterfly Guard]] (Bottom)
+
+**Other side**: [[Transitions/Elevator Sweep/Defender|Elevator Sweep as the defender]] · **Both sides**: [[Transitions/Elevator Sweep|Elevator Sweep]]
 
 </section>
 

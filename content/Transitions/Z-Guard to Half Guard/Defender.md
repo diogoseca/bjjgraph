@@ -159,7 +159,8 @@ description: "Learn to defend against the Z-Guard to Half Guard transition as th
       "thumbnailUrl": "https://i.ytimg.com/vi/h26GaRXjSHo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/h26GaRXjSHo",
       "url": "https://www.youtube.com/watch?v=h26GaRXjSHo",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2022-04-13T06:09:07-07:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "Learn to defend against the Z-Guard to Half Guard transition as th
       "thumbnailUrl": "https://i.ytimg.com/vi/dOdO6xJ-TcU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dOdO6xJ-TcU",
       "url": "https://www.youtube.com/watch?v=dOdO6xJ-TcU",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2023-10-03T18:54:36-07:00"
     }
   ]
 }
@@ -184,6 +186,8 @@ description: "Learn to defend against the Z-Guard to Half Guard transition as th
 As the top player defending against the Z-Guard to Half Guard transition, your primary objective is to either prevent the bottom player from successfully withdrawing their knee shield, or to capitalize on the vulnerability window created during the transition by driving forward with crossface pressure to flatten them. The moment the bottom player begins retracting their knee shield represents your best opportunity to advance position, as the primary defensive barrier is being voluntarily removed. Recognizing the early cues of this transition allows you to time your response perfectly, turning the bottom player's tactical shift into your passing advantage by establishing dominant half guard top or flattening them entirely.
 
 **Opponent's Starting Position**: [[Positions/Z-Guard]] (Bottom)
+
+**Other side**: [[Transitions/Z-Guard to Half Guard/Attacker|Z-Guard to Half Guard as the attacker]] · **Both sides**: [[Transitions/Z-Guard to Half Guard|Z-Guard to Half Guard]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "Complete guide to passing Z-Guard as the top player. Systematic kn
       "thumbnailUrl": "https://i.ytimg.com/vi/Nuh4wnROi-c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Nuh4wnROi-c",
       "url": "https://www.youtube.com/watch?v=Nuh4wnROi-c",
-      "duration": "PT28S"
+      "duration": "PT28S",
+      "uploadDate": "2015-09-26T20:09:58-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Complete guide to passing Z-Guard as the top player. Systematic kn
       "thumbnailUrl": "https://i.ytimg.com/vi/MvsgiCFdQPA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MvsgiCFdQPA",
       "url": "https://www.youtube.com/watch?v=MvsgiCFdQPA",
-      "duration": "PT115S"
+      "duration": "PT115S",
+      "uploadDate": "2023-09-07T09:39:21-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Complete guide to passing Z-Guard as the top player. Systematic kn
       "thumbnailUrl": "https://i.ytimg.com/vi/4LIBFmas-oE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4LIBFmas-oE",
       "url": "https://www.youtube.com/watch?v=4LIBFmas-oE",
-      "duration": "PT152S"
+      "duration": "PT152S",
+      "uploadDate": "2023-03-28T09:50:16-07:00"
     }
   ]
 }
@@ -226,6 +229,8 @@ description: "Complete guide to passing Z-Guard as the top player. Systematic kn
 As the attacker passing Z-Guard, your primary objective is the systematic dismantling of the bottom player's knee shield defensive structure to complete the pass to side control. This requires winning multiple simultaneous battles—the underhook war, the crossface establishment, and the progressive collapse of the knee shield frame—while maintaining sufficient base to prevent sweeps. The pass rewards patient, methodical pressure application over explosive movement, as the elevated knee shield is specifically designed to redirect and neutralize forward force. Success comes from reading the bottom player's reactions and chaining techniques accordingly, using their defensive adjustments to create passing opportunities rather than fighting through their strongest defensive positions.
 
 **From Position**: [[Positions/Z-Guard]] (Top)
+
+**Other side**: [[Transitions/Pass Z-Guard/Defender|Pass Z-Guard as the defender]] · **Both sides**: [[Transitions/Pass Z-Guard|Pass Z-Guard]]
 
 </section>
 

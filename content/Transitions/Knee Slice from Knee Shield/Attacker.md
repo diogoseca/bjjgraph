@@ -191,7 +191,8 @@ description: "Complete attacking guide for the knee slice pass against knee shie
       "thumbnailUrl": "https://i.ytimg.com/vi/yj_6xcl2emA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yj_6xcl2emA",
       "url": "https://www.youtube.com/watch?v=yj_6xcl2emA",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2022-08-22T14:49:13-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete attacking guide for the knee slice pass against knee shie
 As the attacker executing the knee slice from knee shield, your primary objective is to systematically dismantle the opponent's shin barrier through a combination of crossface pressure, ankle control, and diagonal knee drive. The technique requires patience and sequential execution—rushing the slice before controlling the upper body and neutralizing the shield results in failed passes or sweeps. The key insight is that the knee shield is only as strong as the alignment between the bottom player's hip, knee, and shoulder. By controlling the head with crossface and pinning the shield ankle, you break this alignment and reduce the shield to a non-functional limb that can be bypassed. Mastery of this pass gives you a reliable, high-percentage answer to one of the most frustrating defensive structures in modern jiu-jitsu, and it chains seamlessly with smash pass, long step, and backstep variations when the initial slice is defended.
 
 **From Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Top)
+
+**Other side**: [[Transitions/Knee Slice from Knee Shield/Defender|Knee Slice from Knee Shield as the defender]] · **Both sides**: [[Transitions/Knee Slice from Knee Shield|Knee Slice from Knee Shield]]
 
 </section>
 

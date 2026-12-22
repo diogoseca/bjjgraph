@@ -165,7 +165,8 @@ description: "How to defend against Butterfly Smash in BJJ. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/gOAmddWFLXE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gOAmddWFLXE",
       "url": "https://www.youtube.com/watch?v=gOAmddWFLXE",
-      "duration": "PT753S"
+      "duration": "PT753S",
+      "uploadDate": "2021-09-22T13:59:06-07:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ Defending the Butterfly Smash requires understanding the attacker's systematic p
 The defensive framework operates on a hierarchy: first, prevent the initial structure collapse by maintaining posture and active hooks; second, if posture is compromised, use frames and hip movement to create distance and recover seated position; third, if hooks are being cleared, transition to alternative guard positions like half guard, deep half guard, or X-guard rather than fighting to maintain a compromised butterfly guard. The most successful defenders combine active hook pressure with grip fighting to prevent the passer from establishing the control points needed to initiate the smash sequence.
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard]] (Top)
+
+**Other side**: [[Transitions/Butterfly Smash/Attacker|Butterfly Smash as the attacker]] · **Both sides**: [[Transitions/Butterfly Smash|Butterfly Smash]]
 
 </section>
 

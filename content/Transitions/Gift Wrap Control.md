@@ -51,7 +51,8 @@ description: "Master Gift Wrap Control in BJJ. Complete guide to arm trapping fr
       "thumbnailUrl": "https://i.ytimg.com/vi/s7yFeloJ-ew/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/s7yFeloJ-ew",
       "url": "https://www.youtube.com/watch?v=s7yFeloJ-ew",
-      "duration": "PT74S"
+      "duration": "PT74S",
+      "uploadDate": "2017-10-20T14:50:55-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Gift Wrap Control in BJJ. Complete guide to arm trapping fr
       "thumbnailUrl": "https://i.ytimg.com/vi/M6VnWnR9nx8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/M6VnWnR9nx8",
       "url": "https://www.youtube.com/watch?v=M6VnWnR9nx8",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2025-08-14T06:39:13-07:00"
     }
   ]
 }

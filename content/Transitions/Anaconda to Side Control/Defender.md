@@ -165,7 +165,8 @@ description: "Master defensive strategies against the Anaconda to Side Control g
       "thumbnailUrl": "https://i.ytimg.com/vi/Sc-ZPyDTOWA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Sc-ZPyDTOWA?start=78",
       "url": "https://www.youtube.com/watch?v=Sc-ZPyDTOWA",
-      "duration": "PT259S"
+      "duration": "PT259S",
+      "uploadDate": "2022-04-12T10:00:09-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Master defensive strategies against the Anaconda to Side Control g
 As the defender against the Anaconda to Side Control transition, you are already in the disadvantageous Anaconda Control bottom position and must now prevent the attacker from compounding their advantage by rolling you into side control. The gator roll is a committed motion that requires specific timing and positioning to counter effectively. Your primary objective is to prevent the roll from occurring by maintaining a strong base and posting ability, and your secondary objective is to use the attacker's rolling commitment against them to scramble to a superior position. Understanding the attacker's setup sequence — hip walk, base break, step-over, roll — allows you to identify the optimal moment for defensive intervention. The earlier you disrupt the sequence, the higher your success rate. If the roll is already in motion, your strategy shifts to using the rotational chaos to fight for top position during the landing phase rather than trying to stop the roll mid-rotation.
 
 **Opponent's Starting Position**: [[Positions/Anaconda Control]] (Top)
+
+**Other side**: [[Transitions/Anaconda to Side Control/Attacker|Anaconda to Side Control as the attacker]] · **Both sides**: [[Transitions/Anaconda to Side Control|Anaconda to Side Control]]
 
 </section>
 

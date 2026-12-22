@@ -171,7 +171,8 @@ description: "How to defend against guard opening in BJJ. Recognition cues, guar
       "thumbnailUrl": "https://i.ytimg.com/vi/bSiupGaXSeM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bSiupGaXSeM?start=12",
       "url": "https://www.youtube.com/watch?v=bSiupGaXSeM",
-      "duration": "PT270S"
+      "duration": "PT270S",
+      "uploadDate": "2010-08-17T22:29:22-07:00"
     }
   ]
 }
@@ -186,6 +187,8 @@ description: "How to defend against guard opening in BJJ. Recognition cues, guar
 As the defender against the Guard Opening Sequence, you are the closed guard bottom player working to maintain your guard, break the opponent's posture, and either retain closed guard or capitalize on the opening attempt with sweeps and submissions. Your closed guard is an offensive position - the opponent is trying to escape your control, and your job is to make that escape as difficult and dangerous as possible. Effective defense combines proactive posture breaking to prevent the opening sequence from starting, grip fighting to deny the control needed for opening mechanics, and reactive counters that punish predictable opening patterns with sweeps and submission threats. The best guard retention is offensive guard retention: an opponent focused on defending your attacks cannot simultaneously execute a systematic guard opening.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Top)
+
+**Other side**: [[Transitions/Guard Opening Sequence/Attacker|Guard Opening Sequence as the attacker]] · **Both sides**: [[Transitions/Guard Opening Sequence|Guard Opening Sequence]]
 
 </section>
 

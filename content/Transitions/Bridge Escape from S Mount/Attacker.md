@@ -191,7 +191,8 @@ description: "Execute the bridge escape from S Mount in BJJ. Step-by-step mechan
       "thumbnailUrl": "https://i.ytimg.com/vi/Tuu8yYGwRWI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Tuu8yYGwRWI",
       "url": "https://www.youtube.com/watch?v=Tuu8yYGwRWI",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2022-02-17T03:48:23-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Execute the bridge escape from S Mount in BJJ. Step-by-step mechan
 Executing the bridge escape from S Mount requires precise coordination of arm protection, explosive hip mechanics, and immediate guard recovery. As the bottom player trapped in S Mount, you face one of the most dangerous positional threats in BJJ with the opponent's perpendicular body angle optimized for armbar attacks. The bridge escape works by generating explosive upward and lateral force through your hips to disrupt the opponent's hip-to-shoulder connection, creating a momentary window to retract your trapped arm and recover guard. Success depends entirely on timing the bridge to coincide with the opponent's weight shift toward the armbar, maintaining strict arm protection throughout the movement, and immediately transitioning to guard recovery before the opponent can re-establish control. This escape demands commitment - half-measures result in arm exposure and accelerated submission.
 
 **From Position**: [[Positions/Mount/S Mount]] (Bottom)
+
+**Other side**: [[Transitions/Bridge Escape from S Mount/Defender|Bridge Escape from S Mount as the defender]] · **Both sides**: [[Transitions/Bridge Escape from S Mount|Bridge Escape from S Mount]]
 
 </section>
 

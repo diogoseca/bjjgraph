@@ -191,7 +191,8 @@ description: "Complete guide to executing the heel hook from saddle position. St
       "thumbnailUrl": "https://i.ytimg.com/vi/hmmXU6w5QGc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hmmXU6w5QGc",
       "url": "https://www.youtube.com/watch?v=hmmXU6w5QGc",
-      "duration": "PT101S"
+      "duration": "PT101S",
+      "uploadDate": "2019-10-07T08:08:44-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Complete guide to executing the heel hook from saddle position. St
       "thumbnailUrl": "https://i.ytimg.com/vi/CE-249MNn5A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CE-249MNn5A",
       "url": "https://www.youtube.com/watch?v=CE-249MNn5A",
-      "duration": "PT279S"
+      "duration": "PT279S",
+      "uploadDate": "2023-04-03T06:26:17-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Complete guide to executing the heel hook from saddle position. St
       "thumbnailUrl": "https://i.ytimg.com/vi/6gu-n4P9JXo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6gu-n4P9JXo",
       "url": "https://www.youtube.com/watch?v=6gu-n4P9JXo",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2022-08-08T12:30:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -221,7 +224,8 @@ description: "Complete guide to executing the heel hook from saddle position. St
       "thumbnailUrl": "https://i.ytimg.com/vi/n6EoUkDwUVc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/n6EoUkDwUVc",
       "url": "https://www.youtube.com/watch?v=n6EoUkDwUVc",
-      "duration": "PT101S"
+      "duration": "PT101S",
+      "uploadDate": "2021-08-20T09:00:41-07:00"
     }
   ]
 }
@@ -237,6 +241,8 @@ Executing the heel hook from saddle demands a systematic approach that prioritiz
 
 **From Position**: [[Positions/Ashi Garami/Saddle]] (Top)
 
+
+**Other side**: [[Submissions/Heel Hook/from Saddle/Defender|Heel Hook from Saddle as the defender]] · **Both sides**: [[Submissions/Heel Hook/from Saddle|Heel Hook from Saddle]]
 
 </section>
 

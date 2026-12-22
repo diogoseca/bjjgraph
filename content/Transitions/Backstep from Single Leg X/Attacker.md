@@ -197,7 +197,8 @@ description: "Complete guide to executing the Backstep from Single Leg X-Guard. 
       "thumbnailUrl": "https://i.ytimg.com/vi/RGcGInZB7uM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RGcGInZB7uM",
       "url": "https://www.youtube.com/watch?v=RGcGInZB7uM",
-      "duration": "PT122S"
+      "duration": "PT122S",
+      "uploadDate": "2023-08-22T10:55:34-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Complete guide to executing the Backstep from Single Leg X-Guard. 
 The attacker in the Backstep from Single Leg X is the top player trapped in the bottom player's SLX guard who initiates a rotational pass to achieve side control. Success requires understanding the precise sequence of weight transfer, hook management, and hip rotation that allows the trapped leg to clear the bottom player's entanglement. The technique demands full commitment once initiated because half-measures leave the passer vulnerable to sweeps during the rotation. The attacker must combine grip management, rotational mechanics, and immediate consolidation into a single fluid passing sequence that transitions from defensive leg entanglement management to dominant top control.
 
 **From Position**: [[Positions/X-Guard/Single Leg X-Guard]] (Top)
+
+**Other side**: [[Transitions/Backstep from Single Leg X/Defender|Backstep from Single Leg X as the defender]] · **Both sides**: [[Transitions/Backstep from Single Leg X|Backstep from Single Leg X]]
 
 </section>
 

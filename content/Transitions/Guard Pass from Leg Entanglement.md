@@ -51,7 +51,8 @@ description: "Master the Guard Pass from Leg Entanglement in BJJ. Complete guide
       "thumbnailUrl": "https://i.ytimg.com/vi/UpNhZl5nkcM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UpNhZl5nkcM",
       "url": "https://www.youtube.com/watch?v=UpNhZl5nkcM",
-      "duration": "PT186S"
+      "duration": "PT186S",
+      "uploadDate": "2021-08-16T18:44:46-07:00"
     }
   ]
 }

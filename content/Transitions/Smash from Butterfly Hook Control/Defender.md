@@ -160,6 +160,8 @@ Defending the Butterfly Smash requires the bottom player to recognize early indi
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard/Butterfly Hook Control]] (Top)
 
+**Other side**: [[Transitions/Smash from Butterfly Hook Control/Attacker|Smash from Butterfly Hook Control as the attacker]] · **Both sides**: [[Transitions/Smash from Butterfly Hook Control|Smash from Butterfly Hook Control]]
+
 </section>
 
 

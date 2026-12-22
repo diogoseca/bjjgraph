@@ -165,7 +165,8 @@ description: "How to defend the Loop Choke from Side Control in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/pZmJpXSwRTk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pZmJpXSwRTk",
       "url": "https://www.youtube.com/watch?v=pZmJpXSwRTk",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2021-01-10T17:02:22-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend the Loop Choke from Side Control in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/11PEV0xVadQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/11PEV0xVadQ",
       "url": "https://www.youtube.com/watch?v=11PEV0xVadQ",
-      "duration": "PT99S"
+      "duration": "PT99S",
+      "uploadDate": "2022-01-10T21:07:50-08:00"
     }
   ]
 }
@@ -193,6 +195,8 @@ Successful defense prioritizes early grip prevention over late-stage escape. The
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
+
+**Other side**: [[Submissions/Loop Choke/from Side Control/Attacker|Loop Choke from Side Control as the attacker]] · **Both sides**: [[Submissions/Loop Choke/from Side Control|Loop Choke from Side Control]]
 
 </section>
 

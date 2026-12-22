@@ -197,7 +197,8 @@ description: "Execute the shoulder walk escape from back control in BJJ. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/qwt_4xaphEc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qwt_4xaphEc",
       "url": "https://www.youtube.com/watch?v=qwt_4xaphEc",
-      "duration": "PT294S"
+      "duration": "PT294S",
+      "uploadDate": "2011-12-15T07:16:26-08:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Execute the shoulder walk escape from back control in BJJ. Step-by
 As the attacker executing the shoulder walk escape, your objective is to incrementally slide your body downward relative to your opponent's hook line using alternating shoulder drives against the mat. This grinding escape rewards patience and mechanical precision over athletic explosiveness. Each shoulder drive shifts your torso approximately one to two inches while your opponent's hooks remain relatively fixed, and over multiple repetitions this cumulative displacement makes their hooks progressively shallower until they can be cleared with a single hip escape or hand removal. The technique requires maintaining neck defense throughout the entire movement sequence, creating a dual-task coordination challenge that separates competent practitioners from those who abandon neck protection when focused on escaping hooks. Success depends on consistent rhythm, small movements, and the discipline to continue the methodical process without reverting to explosive escape attempts that telegraph your intentions.
 
 **From Position**: [[Positions/Back Control]] (Bottom)
+
+**Other side**: [[Transitions/Shoulder Walk Escape from Back/Defender|Shoulder Walk Escape from Back as the defender]] · **Both sides**: [[Transitions/Shoulder Walk Escape from Back|Shoulder Walk Escape from Back]]
 
 </section>
 

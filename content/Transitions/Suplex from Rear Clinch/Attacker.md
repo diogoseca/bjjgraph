@@ -191,7 +191,8 @@ description: "Complete guide to executing the Suplex from Rear Clinch. Covers gr
       "thumbnailUrl": "https://i.ytimg.com/vi/NojPtq5V7FI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NojPtq5V7FI?start=56",
       "url": "https://www.youtube.com/watch?v=NojPtq5V7FI",
-      "duration": "PT321S"
+      "duration": "PT321S",
+      "uploadDate": "2014-03-31T03:14:57-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete guide to executing the Suplex from Rear Clinch. Covers gr
 As the attacker executing the Suplex from Rear Clinch, your objective is to convert superior standing back control into dominant ground position through explosive lifting and controlled landing mechanics. This technique requires precise sequencing of grip tightening, level change, hip drive, and directional control to safely arc your opponent from standing to the mat while maintaining your own positional advantage throughout the throw. The suplex rewards committed execution—half-measures result in failed attempts or worse, counters that leave you in inferior position. Understanding the biomechanical chain from grip to lift to landing is essential for both effectiveness and safety.
 
 **From Position**: [[Positions/Standing Rear Clinch]] (Top)
+
+**Other side**: [[Transitions/Suplex from Rear Clinch/Defender|Suplex from Rear Clinch as the defender]] · **Both sides**: [[Transitions/Suplex from Rear Clinch|Suplex from Rear Clinch]]
 
 </section>
 

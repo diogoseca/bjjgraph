@@ -165,7 +165,8 @@ description: "Defend against heel hook escape attempts from Honey Hole top. Cont
       "thumbnailUrl": "https://i.ytimg.com/vi/NqcH5OvYXCg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NqcH5OvYXCg",
       "url": "https://www.youtube.com/watch?v=NqcH5OvYXCg",
-      "duration": "PT1063S"
+      "duration": "PT1063S",
+      "uploadDate": "2023-03-30T11:08:46-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend against heel hook escape attempts from Honey Hole top. Cont
 As the Honey Hole top player, your opponent is attempting to escape your inside leg entanglement before you can finish the heel hook. Your goal is to maintain the triangle configuration, preserve heel exposure, and either retain the position for submission or transition to an alternative attack like a kneebar when their escape creates leg extension. Success requires anticipating escape attempts, following rotational movement with your hips to maintain positional dominance, and immediately re-establishing control points when any space is created. The best defense against escape is offensive pressure — maintaining constant submission threat forces your opponent to divide attention between escaping and defending the heel hook.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Bottom)
+
+**Other side**: [[Transitions/Heel Hook Defense Escape/Attacker|Heel Hook Defense Escape as the attacker]] · **Both sides**: [[Transitions/Heel Hook Defense Escape|Heel Hook Defense Escape]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "How to execute Armbar Defense in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/gWfgCEvGZTo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gWfgCEvGZTo",
       "url": "https://www.youtube.com/watch?v=gWfgCEvGZTo",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2022-01-17T05:00:31-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Armbar Defense in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/kNdKfUdgO4I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kNdKfUdgO4I",
       "url": "https://www.youtube.com/watch?v=kNdKfUdgO4I",
-      "duration": "PT92S"
+      "duration": "PT92S",
+      "uploadDate": "2024-08-08T09:00:42-07:00"
     }
   ]
 }
@@ -218,6 +220,8 @@ Armbar defense from the attacker's perspective focuses on the systematic process
 The urgency of execution cannot be overstated. Unlike many positional escapes where you can work methodically over thirty seconds or more, armbar defense operates in a compressed window where the difference between successful escape and submission is measured in fractions of a second once the opponent achieves full extension. This demands that the defensive response be trained to the level of automatic reflex, where recognition of armbar indicators triggers the complete defensive sequence without conscious deliberation. The most successful defenders treat armbar defense not as a single technique but as an integrated system where early recognition, defensive grip, rotational escape, and positional recovery flow as one continuous movement.
 
 **From Position**: [[Positions/Armbar Control]] (Bottom)
+
+**Other side**: [[Transitions/Armbar Defense/Defender|Armbar Defense as the defender]] · **Both sides**: [[Transitions/Armbar Defense|Armbar Defense]]
 
 </section>
 

@@ -185,7 +185,8 @@ description: "Arm Extraction and Pass (attacker): Avoid extending an arm between
       "thumbnailUrl": "https://i.ytimg.com/vi/CkX_FzPFw8M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CkX_FzPFw8M",
       "url": "https://www.youtube.com/watch?v=CkX_FzPFw8M",
-      "duration": "PT111S"
+      "duration": "PT111S",
+      "uploadDate": "2023-06-05T04:00:12-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Arm Extraction and Pass (attacker): Avoid extending an arm between
       "thumbnailUrl": "https://i.ytimg.com/vi/6_4uK_c0-cI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6_4uK_c0-cI",
       "url": "https://www.youtube.com/watch?v=6_4uK_c0-cI",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2018-08-16T13:21:57-07:00"
     }
   ]
 }
@@ -218,6 +220,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 The arm escape comes before hip control for the pass: recover the elbow from the high-leg clinch and any retained overhook first. After clearing both knees, a side pin can use crossface shoulder pressure and balanced chest pressure while the hip block prevents the knees returning.
 
 **From Position**: [[Positions/Rubber Guard/Crackhead Control]] (Top)
+
+**Other side**: [[Transitions/Arm Extraction and Pass/Defender|Arm Extraction and Pass as the defender]] · **Both sides**: [[Transitions/Arm Extraction and Pass|Arm Extraction and Pass]]
 
 </section>
 

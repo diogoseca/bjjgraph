@@ -197,7 +197,8 @@ description: "Master executing the hip escape from back control bottom in BJJ. D
       "thumbnailUrl": "https://i.ytimg.com/vi/RR-T-7E7yjo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RR-T-7E7yjo",
       "url": "https://www.youtube.com/watch?v=RR-T-7E7yjo",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2020-03-20T16:36:02-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Master executing the hip escape from back control bottom in BJJ. D
 As the bottom player executing the hip escape from back control, your primary objective is to systematically dismantle the opponent's three-layered control system: neck threats through chin protection and hand fighting, upper body grips through seatbelt stripping, and leg hooks through hip scooting and rotation. The technique requires patience and methodical execution rather than explosive movement. You must complete each defensive phase before progressing to the next, as skipping steps such as fighting hooks before securing neck defense consistently results in submission. The hip escape rewards practitioners who maintain composure under pressure and execute incremental positional improvements rather than gambling on explosive escapes that expose the neck.
 
 **From Position**: [[Positions/Back Control]] (Bottom)
+
+**Other side**: [[Transitions/Hip Escape from Back Control/Defender|Hip Escape from Back Control as the defender]] · **Both sides**: [[Transitions/Hip Escape from Back Control|Hip Escape from Back Control]]
 
 </section>
 

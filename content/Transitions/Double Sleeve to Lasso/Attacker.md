@@ -192,6 +192,8 @@ Executing the Double Sleeve to Lasso transition requires precise coordination be
 
 **From Position**: [[Positions/Double Sleeve Guard]] (Bottom)
 
+**Other side**: [[Transitions/Double Sleeve to Lasso/Defender|Double Sleeve to Lasso as the defender]] · **Both sides**: [[Transitions/Double Sleeve to Lasso|Double Sleeve to Lasso]]
+
 </section>
 
 

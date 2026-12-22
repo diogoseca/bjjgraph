@@ -165,7 +165,8 @@ description: "How to defend against Guillotine Setup in BJJ. Recognition cues, d
       "thumbnailUrl": "https://i.ytimg.com/vi/Qb8gtundzPg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Qb8gtundzPg",
       "url": "https://www.youtube.com/watch?v=Qb8gtundzPg",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2018-06-27T10:59:35-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Guillotine Setup in BJJ. Recognition cues, d
       "thumbnailUrl": "https://i.ytimg.com/vi/lV4cgzaVhb8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lV4cgzaVhb8",
       "url": "https://www.youtube.com/watch?v=lV4cgzaVhb8",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2022-02-20T19:39:30-08:00"
     }
   ]
 }
@@ -190,6 +192,8 @@ description: "How to defend against Guillotine Setup in BJJ. Recognition cues, d
 Defending the guillotine setup from the front headlock requires immediate, disciplined action the moment you recognize the transition from general head control to specific choking intent. The defender's window of opportunity is narrow—once the attacker threads their arm deep, secures a grip, and steps to an angle, defensive options diminish rapidly. The critical insight is that defending the guillotine setup is fundamentally different from defending a locked-in guillotine choke. During the setup phase, the attacker is in transition between control positions, which means they have temporarily loosened certain aspects of their control to reconfigure their grips. This transitional vulnerability is the defender's primary opportunity. Successful defense requires a layered approach: first protect the neck by tucking the chin and preventing the deep arm thread, second disrupt the grip formation before it consolidates, and third either recover posture to neutralize the position or drive through to a more favorable position. Panic and explosive pulling away are the most common reasons defenders get caught—measured, technical responses that exploit the attacker's transitional moments are far more effective.
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
+
+**Other side**: [[Transitions/Guillotine Setup/Attacker|Guillotine Setup as the attacker]] · **Both sides**: [[Transitions/Guillotine Setup|Guillotine Setup]]
 
 </section>
 

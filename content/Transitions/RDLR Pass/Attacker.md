@@ -197,7 +197,8 @@ description: "How to execute the RDLR Pass in BJJ. Complete attacking guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/ynFpOlFWdLw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ynFpOlFWdLw",
       "url": "https://www.youtube.com/watch?v=ynFpOlFWdLw",
-      "duration": "PT68S"
+      "duration": "PT68S",
+      "uploadDate": "2021-11-19T12:41:39-08:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "How to execute the RDLR Pass in BJJ. Complete attacking guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/IdfQWVHikws/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IdfQWVHikws",
       "url": "https://www.youtube.com/watch?v=IdfQWVHikws",
-      "duration": "PT86S"
+      "duration": "PT86S",
+      "uploadDate": "2022-09-09T09:04:21-07:00"
     }
   ]
 }
@@ -224,6 +226,8 @@ The RDLR Pass from the attacker perspective focuses on systematically dismantlin
 Success with this pass requires reading the guard player's weight distribution and grip configuration before committing to the clearing sequence. The passer should establish dominant grips on the far hip and the hooking-side wrist or sleeve, then use chest pressure on the inside thigh to flatten the guard before clearing the hook. The entire sequence must flow as a continuous chain of pressure rather than isolated steps, as any pause gives the guard player time to recover hooks, transition guards, or launch counter-attacks. Integration with complementary passing systems like leg drag, knee slice, and long step creates a multi-threat passing game that overwhelms defensive guard retention.
 
 **From Position**: [[Positions/De La Riva Guard/Reverse De La Riva Guard]] (Top)
+
+**Other side**: [[Transitions/RDLR Pass/Defender|RDLR Pass as the defender]] · **Both sides**: [[Transitions/RDLR Pass|RDLR Pass]]
 
 </section>
 

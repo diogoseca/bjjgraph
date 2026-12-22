@@ -185,7 +185,8 @@ description: "How to execute Leg Drag to Knee on Belly in BJJ. Attacking perspec
       "thumbnailUrl": "https://i.ytimg.com/vi/_VrNzCcIKcg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_VrNzCcIKcg",
       "url": "https://www.youtube.com/watch?v=_VrNzCcIKcg",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2023-05-03T17:52:02-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Leg Drag to Knee on Belly in BJJ. Attacking perspec
       "thumbnailUrl": "https://i.ytimg.com/vi/rirhJ9ybjc8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rirhJ9ybjc8",
       "url": "https://www.youtube.com/watch?v=rirhJ9ybjc8",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2020-04-20T11:50:14-07:00"
     }
   ]
 }
@@ -214,6 +216,8 @@ Strategically, this transition serves multiple purposes in your passing game. Kn
 The biomechanical advantage of this transition lies in the leg drag's control over the opponent's hips. With their leg dragged across their body, the opponent cannot effectively bridge or create the hip movement necessary to prevent your knee placement. Your existing shoulder control from the leg drag position provides the upper body dominance needed to safely release the leg and transition your knee to their midsection. Understanding this connection between leg drag mechanics and knee on belly establishment is essential for high-percentage execution.
 
 **From Position**: [[Positions/Leg Drag Control]] (Top)
+
+**Other side**: [[Transitions/Leg Drag to Knee on Belly/Defender|Leg Drag to Knee on Belly as the defender]] · **Both sides**: [[Transitions/Leg Drag to Knee on Belly|Leg Drag to Knee on Belly]]
 
 </section>
 

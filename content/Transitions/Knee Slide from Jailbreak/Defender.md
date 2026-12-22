@@ -165,7 +165,8 @@ description: "Defend the Knee Slide from Jailbreak in BJJ. Recognition cues, def
       "thumbnailUrl": "https://i.ytimg.com/vi/RvIIpXaPyJM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RvIIpXaPyJM",
       "url": "https://www.youtube.com/watch?v=RvIIpXaPyJM",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2014-11-27T18:26:16-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend the Knee Slide from Jailbreak in BJJ. Recognition cues, def
 Defending the Knee Slide from Jailbreak requires the bottom player to recognize the pass attempt early and act decisively before the passer's knee clears the thigh line. The extended leg configuration of the Jailbreak position creates vulnerability to the knee slide, so the defender must either retract legs quickly to re-establish frames, secure an underhook to prevent the crossface from controlling their head, or redirect into deep half guard before the passing lane opens completely. Once the knee has crossed the thigh line with hip pressure applied, defensive options diminish rapidly, making early recognition the most critical defensive skill.
 
 **Opponent's Starting Position**: [[Positions/Jailbreak]] (Top)
+
+**Other side**: [[Transitions/Knee Slide from Jailbreak/Attacker|Knee Slide from Jailbreak as the attacker]] · **Both sides**: [[Transitions/Knee Slide from Jailbreak|Knee Slide from Jailbreak]]
 
 </section>
 

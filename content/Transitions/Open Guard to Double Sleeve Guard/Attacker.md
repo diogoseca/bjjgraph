@@ -191,7 +191,8 @@ description: "How to execute the Transition to Double Sleeve Guard in BJJ. Step-
       "thumbnailUrl": "https://i.ytimg.com/vi/gYtjQ70nhjA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gYtjQ70nhjA?start=115",
       "url": "https://www.youtube.com/watch?v=gYtjQ70nhjA",
-      "duration": "PT224S"
+      "duration": "PT224S",
+      "uploadDate": "2024-02-07T13:31:39-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute the Transition to Double Sleeve Guard in BJJ. Step-
 As the attacker executing this transition, your objective is to convert a neutral open guard position into a dominant double sleeve guard by systematically acquiring bilateral sleeve grips while maintaining defensive integrity through active foot placement. The transition requires patience and grip-fighting intelligence rather than explosive movement. You must read the opponent's arm positioning to identify grip windows, use your feet to create the distance and angles that expose their sleeves, and sequence your grip acquisition so that each step reinforces your defensive structure rather than compromising it. The reward is substantial: once both sleeve grips are secured with proper foot positioning, you control the tempo of the exchange and can launch sweeps, submissions, and guard transitions from a position of significant mechanical advantage.
 
 **From Position**: [[Positions/Open Guard]] (Bottom)
+
+**Other side**: [[Transitions/Open Guard to Double Sleeve Guard/Defender|Open Guard to Double Sleeve Guard as the defender]] · **Both sides**: [[Transitions/Open Guard to Double Sleeve Guard|Open Guard to Double Sleeve Guard]]
 
 </section>
 

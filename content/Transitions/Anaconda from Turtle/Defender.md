@@ -165,7 +165,8 @@ description: "How to defend against Anaconda from Turtle in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/Yqz0JQuZGes/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Yqz0JQuZGes",
       "url": "https://www.youtube.com/watch?v=Yqz0JQuZGes",
-      "duration": "PT40S"
+      "duration": "PT40S",
+      "uploadDate": "2019-07-29T19:32:29-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Anaconda from Turtle in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/s94GexEkoQ0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/s94GexEkoQ0",
       "url": "https://www.youtube.com/watch?v=s94GexEkoQ0",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2019-07-18T07:15:57-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "How to defend against Anaconda from Turtle in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/N9MbEtAv_Lw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/N9MbEtAv_Lw",
       "url": "https://www.youtube.com/watch?v=N9MbEtAv_Lw",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-06-14T19:53:33-07:00"
     }
   ]
 }
@@ -202,6 +205,8 @@ Defending the Anaconda from Turtle requires understanding that this technique op
 The critical defensive insight is that the anaconda requires three sequential elements - arm trap, deep threading, and grip lock - before the roll can succeed. Disrupting any single element in this chain prevents the finish. Your near arm is the primary target, so protecting it by keeping your elbow tight to your knee eliminates the trap opportunity. If the arm is already trapped, fighting the grip before it locks is far more energy-efficient than escaping after. If caught in a locked anaconda mid-roll, your survival depends on creating space at the choking arm's elbow joint while moving your hips away from the attacker's chest pressure to reduce bilateral compression. Time awareness is critical - tap early rather than risking unconsciousness from a fully locked bilateral blood choke.
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
+
+**Other side**: [[Transitions/Anaconda from Turtle/Attacker|Anaconda from Turtle as the attacker]] · **Both sides**: [[Transitions/Anaconda from Turtle|Anaconda from Turtle]]
 
 </section>
 

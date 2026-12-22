@@ -158,7 +158,8 @@ description: "Master bottom gogoplata control mechanics including shin positioni
       "thumbnailUrl": "https://i.ytimg.com/vi/DLQvIjijQlc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DLQvIjijQlc",
       "url": "https://www.youtube.com/watch?v=DLQvIjijQlc",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2008-08-16T00:47:47-07:00"
     }
   ]
 }
@@ -183,6 +184,8 @@ Offensively, the position provides clear pathways to submission finish while mai
 Defensively, the bottom player faces minimal threats while maintaining proper position. The shin-across-throat configuration prevents the opponent from generating effective strikes or establishing superior control. The primary defensive concern is losing the position through poor angle management or insufficient flexibility, which allows the opponent to extract their head and recover guard or achieve top position.
 
 Strategically, bottom gogoplata control functions as a high-risk, high-reward position. The entry requirements (flexibility, specific positional prerequisites, technical precision) make it lower percentage than more conventional attacks. However, once established, the position provides exceptional control with immediate finishing potential. This makes it ideal for practitioners with the physical attributes to execute it consistently but less valuable for those lacking requisite flexibility.
+
+**Other side**: [[Positions/Gogoplata Control/Top|Gogoplata Control from the top]] · **Both sides**: [[Positions/Gogoplata Control|Gogoplata Control]]
 
 </section>
 
@@ -259,21 +262,21 @@ Strategically, bottom gogoplata control functions as a high-risk, high-reward po
 
 **If opponent maintains static posture and attempts to hand-fight the foot behind their head:**
 - Execute **[[Transitions/Gogoplata/Attacker|Gogoplata]]** → [[game-over]] (Probability: 50%)
-- Execute **[[Triangle Transition/Attacker|Triangle Transition]]** → [[Positions/Triangle Control]] (Probability: 65%)
+- Execute **Triangle Transition** → [[Positions/Triangle Control]] (Probability: 65%)
 
 
 **If opponent attempts to posture up and create distance by extending arms and pushing hips back:**
-- Execute **[[Hip Elevation Maintenance/Attacker|Hip Elevation Maintenance]]** → [[Positions/Gogoplata Control]] (Probability: 45%)
-- Execute **[[Armbar Attack/Attacker|Armbar Attack]]** → [[Positions/Armbar Control]] (Probability: 60%)
+- Execute **Hip Elevation Maintenance** → [[Positions/Gogoplata Control]] (Probability: 45%)
+- Execute **Armbar Attack** → [[Positions/Armbar Control]] (Probability: 60%)
 
 
 **If opponent turns shoulder away from choking shin to escape the throat compression:**
-- Execute **[[Omoplata Transition/Attacker|Omoplata Transition]]** → [[Positions/Omoplata Control]] (Probability: 60%)
+- Execute **Omoplata Transition** → [[Positions/Omoplata Control]] (Probability: 60%)
 
 
 **If opponent attempts forward roll through the position to escape shin pressure:**
-- Execute **[[Back Control Transition/Attacker|Back Control Transition]]** → [[Positions/Back Control]] (Probability: 70%)
-- Execute **[[Mount Recovery/Attacker|Mount Recovery]]** → [[Positions/Mount/High Mount]] (Probability: 50%)
+- Execute **Back Control Transition** → [[Positions/Back Control]] (Probability: 70%)
+- Execute **Mount Recovery** → [[Positions/Mount/High Mount]] (Probability: 50%)
 
 
 

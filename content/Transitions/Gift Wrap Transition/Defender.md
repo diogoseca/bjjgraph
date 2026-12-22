@@ -165,7 +165,8 @@ description: "How to defend against Gift Wrap Transition in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/OMzki0Uu7vA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OMzki0Uu7vA",
       "url": "https://www.youtube.com/watch?v=OMzki0Uu7vA",
-      "duration": "PT47S"
+      "duration": "PT47S",
+      "uploadDate": "2020-04-20T11:31:59-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The critical defensive window occurs between the moment the attacker begins targ
 From a positional hierarchy perspective, the defender should prioritize keeping elbows tight and connected to the torso, preventing any single arm from being isolated away from centerline. If the wrap begins, the defender's immediate goal shifts to preventing completion by fighting the grip transfer and using bridges timed to the attacker's threading motion. Understanding that the attacker needs both hands temporarily committed to the wrap creates a brief window where neither choking nor secondary control is active.
 
 **Opponent's Starting Position**: [[Positions/Mount/High Mount]] (Top)
+
+**Other side**: [[Transitions/Gift Wrap Transition/Attacker|Gift Wrap Transition as the attacker]] · **Both sides**: [[Transitions/Gift Wrap Transition|Gift Wrap Transition]]
 
 </section>
 

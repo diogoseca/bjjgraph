@@ -197,7 +197,8 @@ description: "Master the cross face pass from flattened half guard as the top pl
       "thumbnailUrl": "https://i.ytimg.com/vi/_7k06N-1p38/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_7k06N-1p38",
       "url": "https://www.youtube.com/watch?v=_7k06N-1p38",
-      "duration": "PT182S"
+      "duration": "PT182S",
+      "uploadDate": "2022-12-08T07:09:52-08:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Master the cross face pass from flattened half guard as the top pl
 Executing the cross face pass from flattened half guard requires systematic progression through four distinct phases: crossface establishment, angle creation, leg extraction, and side control consolidation. The passer must maintain unbroken chest pressure throughout all four phases, treating the pass as a continuous flow of pressure rather than discrete steps. The crossface is the engine of this pass, simultaneously controlling the opponent's head, limiting their defensive vision, and creating the wedge effect that opens the path for leg extraction. Success depends on patience and incremental advancement, resisting the temptation to rush the extraction before sufficient angle has been created. The technique rewards practitioners who develop sensitivity to their opponent's defensive reactions, timing each phase advancement with moments when the defender is managing pressure rather than actively resisting the pass.
 
 **From Position**: [[Positions/Half Guard/Flattened Half Guard]] (Top)
+
+**Other side**: [[Transitions/Cross Face Pass from Flattened Half/Defender|Cross Face Pass from Flattened Half as the defender]] · **Both sides**: [[Transitions/Cross Face Pass from Flattened Half|Cross Face Pass from Flattened Half]]
 
 </section>
 

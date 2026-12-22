@@ -147,6 +147,8 @@ Defending the neck crank from mounted crucifix is among the most challenging def
 **Opponent's Starting Position**: [[Positions/Mount/Mounted Crucifix]] (Top)
 
 
+**Other side**: [[Submissions/Neck Crank/from Mounted Crucifix/Attacker|Neck Crank from Mounted Crucifix as the attacker]] · **Both sides**: [[Submissions/Neck Crank/from Mounted Crucifix|Neck Crank from Mounted Crucifix]]
+
 </section>
 
 

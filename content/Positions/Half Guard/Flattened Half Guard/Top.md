@@ -170,7 +170,8 @@ description: "Learn pressure passing from flattened half guard top. Complete you
       "thumbnailUrl": "https://i.ytimg.com/vi/y9MAxM0jRzw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/y9MAxM0jRzw",
       "url": "https://www.youtube.com/watch?v=y9MAxM0jRzw",
-      "duration": "PT533S"
+      "duration": "PT533S",
+      "uploadDate": "2025-08-14T15:16:15-07:00"
     }
   ]
 }
@@ -191,6 +192,8 @@ Crossface control represents the highest priority control point when maintaining
 The trapped leg creates the position's central technical problem. While you maintain dominant upper body control, the hooked leg prevents you from transitioning to side control or other scoring positions. The solution involves creating angles that allow leg extraction while maintaining your pressure advantage. This typically involves either driving your knee across their body to create the angle for knee slice passes, or controlling their hips while stepping over the trapped leg. Both approaches require maintaining chest pressure throughout the movement - any reduction in pressure allows frame recovery. The timing of these movements must coincide with moments when your opponent is focused on managing your pressure or defending their position, not when they can actively defend the leg extraction.
 
 Understanding the position's relationship to the broader passing game is essential. Flattened Half Guard top should be viewed as a waypoint in the passing sequence, not a destination. Skilled bottom players will eventually create enough space to recover frames if you remain static. The position's value lies in the significant pressure advantage it provides, making opponent's defensive actions predictable and creating opportunities to advance. When your opponent shrimps to create space, you can time your knee slice. When they turn to prevent the pass, you can transition to back attacks. The position creates a pressure laboratory where your opponent's defensive responses become readable and exploitable.
+
+**Other side**: [[Positions/Half Guard/Flattened Half Guard/Bottom|Flattened Half Guard from the bottom]] · **Both sides**: [[Positions/Half Guard/Flattened Half Guard|Flattened Half Guard]]
 
 </section>
 
@@ -271,7 +274,7 @@ Understanding the position's relationship to the broader passing game is essenti
 
 
 **If opponent extends arm to establish underhook or create frame against crossface:**
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 40%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 40%)
 - Execute **[[Transitions/Arm Triangle Setup/Attacker|Arm Triangle Setup]]** → [[Submissions/Arm Triangle]] (Probability: 45%)
 
 

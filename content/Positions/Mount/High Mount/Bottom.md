@@ -170,7 +170,8 @@ description: "Survive and escape High Mount Bottom in BJJ. Emergency defensive s
       "thumbnailUrl": "https://i.ytimg.com/vi/_05Lwonu0mw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_05Lwonu0mw",
       "url": "https://www.youtube.com/watch?v=_05Lwonu0mw",
-      "duration": "PT78S"
+      "duration": "PT78S",
+      "uploadDate": "2022-08-03T14:33:25-07:00"
     }
   ]
 }
@@ -189,6 +190,8 @@ The strategic challenge of High Mount Bottom lies in the geometric disadvantage 
 Defensive strategy from High Mount Bottom centers on survival first, escape second. The bottom player must protect the neck and arms while seeking opportunities to create frames during submission attempts. Since the position strongly favors the top player, the bottom player's success depends on recognizing submission setups early and using the top player's weight shifts during attacks as windows for escape. Understanding that every submission attempt requires the top player to redistribute weight creates the foundation for defensive timing.
 
 From a training perspective, High Mount Bottom teaches practitioners to remain calm under extreme pressure and to recognize the subtle opportunities that arise during positional transitions. The position exemplifies the importance of preventive defense—never allowing opponents to establish high mount in the first place. When trapped in high mount, the focus shifts to minimizing damage, protecting vital targets, and waiting for the precise moment when offensive action creates defensive opportunity.
+
+**Other side**: [[Positions/Mount/High Mount/Top|High Mount from the top]] · **Both sides**: [[Positions/Mount/High Mount|High Mount]]
 
 </section>
 

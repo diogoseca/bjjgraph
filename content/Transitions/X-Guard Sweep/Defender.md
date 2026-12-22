@@ -165,7 +165,8 @@ description: "How to defend against X-Guard Sweep in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/qStfwTHPxLw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qStfwTHPxLw",
       "url": "https://www.youtube.com/watch?v=qStfwTHPxLw",
-      "duration": "PT136S"
+      "duration": "PT136S",
+      "uploadDate": "2019-08-30T01:00:45-07:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ Defending the X-Guard Sweep requires the top player to understand the mechanical
 The defensive hierarchy follows three priorities: first, prevent the sweeper from generating upward elevation by lowering your hips and widening your base; second, break at least one of the three control points (X-hook, top hook, or ankle grip) to collapse the sweep's mechanical structure; and third, extract your trapped leg or pass around the guard entirely. Attempting to simply resist the sweep through strength without addressing the underlying mechanics leads to rapid fatigue and inevitable sweep completion. The top player who understands X-Guard defense transforms a dangerous position into a guard passing opportunity by using the sweeper's commitment against them.
 
 **Opponent's Starting Position**: [[Positions/X-Guard]] (Bottom)
+
+**Other side**: [[Transitions/X-Guard Sweep/Attacker|X-Guard Sweep as the attacker]] · **Both sides**: [[Transitions/X-Guard Sweep|X-Guard Sweep]]
 
 </section>
 

@@ -186,6 +186,8 @@ As the attacker executing the hip rotation escape, you are the Electric Chair bo
 
 **From Position**: [[Positions/Half Guard/Electric Chair]] (Bottom)
 
+**Other side**: [[Transitions/Hip Rotation Escape from Electric Chair/Defender|Hip Rotation Escape from Electric Chair as the defender]] · **Both sides**: [[Transitions/Hip Rotation Escape from Electric Chair|Hip Rotation Escape from Electric Chair]]
+
 </section>
 
 

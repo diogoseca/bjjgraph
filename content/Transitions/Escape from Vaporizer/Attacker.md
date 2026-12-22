@@ -197,7 +197,8 @@ description: "Learn to escape the Vaporizer in BJJ. Step-by-step guide to cleari
       "thumbnailUrl": "https://i.ytimg.com/vi/0urKvFXZ4FU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0urKvFXZ4FU?start=506",
       "url": "https://www.youtube.com/watch?v=0urKvFXZ4FU",
-      "duration": "PT724S"
+      "duration": "PT724S",
+      "uploadDate": "2014-04-03T21:53:02-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Learn to escape the Vaporizer in BJJ. Step-by-step guide to cleari
 Executing the Escape from Vaporizer requires the top player to systematically dismantle a compound control system while resisting constant sweep and submission threats. The attacker must coordinate base stabilization, upper body control, and lockdown extraction in a specific sequence that prevents the bottom player from capitalizing on defensive gaps. The critical insight is that the lockdown's power derives from the coordination between the leg entanglement and the underhook—neutralizing the underhook first weakens the entire system and makes lockdown extraction dramatically easier. Rushing directly to leg extraction without addressing the upper body control is the most common and costly error, as it creates the exact space and momentum the bottom player needs for sweeps and transitions to more dangerous positions like the Electric Chair or Truck.
 
 **From Position**: [[Positions/Vaporizer]] (Top)
+
+**Other side**: [[Transitions/Escape from Vaporizer/Defender|Escape from Vaporizer as the defender]] · **Both sides**: [[Transitions/Escape from Vaporizer|Escape from Vaporizer]]
 
 </section>
 

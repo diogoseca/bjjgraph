@@ -197,7 +197,8 @@ description: "Execute the Meathook Entry from Rubber Guard bottom. Master the 10
       "thumbnailUrl": "https://i.ytimg.com/vi/4HRzdivWEyU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4HRzdivWEyU",
       "url": "https://www.youtube.com/watch?v=4HRzdivWEyU",
-      "duration": "PT364S"
+      "duration": "PT364S",
+      "uploadDate": "2017-07-22T18:40:55-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Execute the Meathook Entry from Rubber Guard bottom. Master the 10
 From the attacker's perspective, the Meathook Entry from Rubber Guard is a calculated climb that escalates standard Rubber Guard control into the extreme single-arm isolation of Meathook. The attacker walks the controlling shin up the opponent's back and hooks it over the trapped arm so the shin presses the tricep, while the opposite-side collar or overhook grip keeps the head pulled down and posture broken. Success demands coordination between the climbing leg, both hands, and continuous hip-angle management, executed in windows where the opponent's posture is maximally compromised. The entry rewards patience: climbing prematurely against strong posture lets the opponent extract the arm and recover, while a smooth climb timed to a passive moment locks the shin over the shoulder and opens the entire Meathook attack web of gogoplata, triangle, and omoplata.
 
 **From Position**: [[Positions/Rubber Guard]] (Bottom)
+
+**Other side**: [[Transitions/Meathook Entry from Rubber Guard/Defender|Meathook Entry from Rubber Guard as the defender]] · **Both sides**: [[Transitions/Meathook Entry from Rubber Guard|Meathook Entry from Rubber Guard]]
 
 </section>
 

@@ -165,7 +165,8 @@ description: "How to defend against the Twister Finish in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/Va1YNgx2E6M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Va1YNgx2E6M",
       "url": "https://www.youtube.com/watch?v=Va1YNgx2E6M",
-      "duration": "PT165S"
+      "duration": "PT165S",
+      "uploadDate": "2022-02-19T02:21:45-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against the Twister Finish in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/oNCcwLYDM_g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oNCcwLYDM_g",
       "url": "https://www.youtube.com/watch?v=oNCcwLYDM_g",
-      "duration": "PT201S"
+      "duration": "PT201S",
+      "uploadDate": "2012-03-01T00:43:13-08:00"
     }
   ]
 }
@@ -195,6 +197,8 @@ Critically, the Twister is a submission where tapping early is not optional but 
 
 **Opponent's Starting Position**: [[Positions/Russian Cowboy]] (Top)
 
+
+**Other side**: [[Submissions/Twister/from Russian Cowboy/Attacker|Twister from Russian Cowboy as the attacker]] · **Both sides**: [[Submissions/Twister/from Russian Cowboy|Twister from Russian Cowboy]]
 
 </section>
 

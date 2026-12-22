@@ -157,7 +157,8 @@ description: "Learn to counter the Frame Escape from Darce in BJJ. Techniques fo
       "thumbnailUrl": "https://i.ytimg.com/vi/dtdUpUmx4GA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dtdUpUmx4GA?start=28",
       "url": "https://www.youtube.com/watch?v=dtdUpUmx4GA",
-      "duration": "PT135S"
+      "duration": "PT135S",
+      "uploadDate": "2020-05-16T16:10:27-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Learn to counter the Frame Escape from Darce in BJJ. Techniques fo
 As the defender against the Frame Escape from Darce, you are the practitioner holding Darce Control and working to prevent your opponent from escaping through framing techniques. Your primary objective is to maintain the choking configuration by defeating frames before they become structural, keeping your weight properly distributed to prevent hip escapes, and tightening the grip before the bottom player can create sufficient space for arm extraction. Understanding the mechanics of the frame escape allows you to anticipate each phase of the escape attempt and apply specific counter-measures that either maintain the Darce position or transition smoothly to advantageous alternatives like side control when the grip becomes compromised.
 
 **Opponent's Starting Position**: [[Positions/Darce Control]] (Bottom)
+
+**Other side**: [[Transitions/Frame Escape from Darce/Attacker|Frame Escape from Darce as the attacker]] · **Both sides**: [[Transitions/Frame Escape from Darce|Frame Escape from Darce]]
 
 </section>
 

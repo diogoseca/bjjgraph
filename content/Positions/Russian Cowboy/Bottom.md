@@ -167,6 +167,8 @@ From the bottom perspective, the Russian Cowboy presents a complex defensive puz
 
 The defensive hierarchy in Russian Cowboy emphasizes protecting the neck first, controlling the hooking leg second, and creating escape opportunities third. Understanding this priority system allows the bottom practitioner to make intelligent defensive decisions under pressure. The position's asymmetric nature actually provides certain escape opportunities not available against traditional back control, particularly the ability to turn into the top player's free leg side if proper frames are established. Advanced defensive players recognize Russian Cowboy as a transitional moment where proactive defense can prevent advancement to more dangerous positions while creating opportunities to return to guard or achieve standing position.
 
+**Other side**: [[Positions/Russian Cowboy/Top|Russian Cowboy from the top]] · **Both sides**: [[Positions/Russian Cowboy|Russian Cowboy]]
+
 </section>
 
 
@@ -226,7 +228,7 @@ The defensive hierarchy in Russian Cowboy emphasizes protecting the neck first, 
 
 **If opponent begins choking sequence or attacks neck:**
 - Execute **[[Transitions/Hand Fighting from Back/Attacker|Hand Fighting from Back]]** → [[Positions/Russian Cowboy]] (Probability: 80%)
-- Execute **[[Chin Protection and Frame/Attacker|Chin Protection and Frame]]** → [[Positions/Russian Cowboy]] (Probability: 85%)
+- Execute **Chin Protection and Frame** → [[Positions/Russian Cowboy]] (Probability: 85%)
 
 
 **If opponent advances hooking leg toward truck position:**

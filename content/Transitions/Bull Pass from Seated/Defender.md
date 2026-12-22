@@ -165,7 +165,8 @@ description: "Defend the Bull Pass from Seated Guard effectively. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/EjOfbJli308/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EjOfbJli308?start=44",
       "url": "https://www.youtube.com/watch?v=EjOfbJli308",
-      "duration": "PT352S"
+      "duration": "PT352S",
+      "uploadDate": "2014-01-22T20:34:18-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend the Bull Pass from Seated Guard effectively. Recognition cu
 Defending the Bull Pass from Seated Guard requires early recognition of the passer's intent to drive forward and immediate deployment of leg frames before the drive connects. As the defender in seated guard, your primary tools are active feet that prevent leg grips, hip scooting to maintain distance, and the ability to insert defensive frames at the critical moment before the passer's chest advances past your legs. The bull pass is characterized by its directness and explosiveness, so the defensive window is narrow. Success depends on prevention through active leg management rather than reaction after the drive has already started. Understanding the attacker's grip requirements and disrupting them before the drive initiates is the highest-percentage defensive strategy available.
 
 **Opponent's Starting Position**: [[Positions/Seated Guard]] (Top)
+
+**Other side**: [[Transitions/Bull Pass from Seated/Attacker|Bull Pass from Seated as the attacker]] · **Both sides**: [[Transitions/Bull Pass from Seated|Bull Pass from Seated]]
 
 </section>
 

@@ -159,7 +159,8 @@ description: "How to defend against the kneebar from Saddle in BJJ. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/hczeA79DlHo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hczeA79DlHo",
       "url": "https://www.youtube.com/watch?v=hczeA79DlHo",
-      "duration": "PT102S"
+      "duration": "PT102S",
+      "uploadDate": "2020-08-03T09:00:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "How to defend against the kneebar from Saddle in BJJ. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/gCEWF9E7nt8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gCEWF9E7nt8?start=26",
       "url": "https://www.youtube.com/watch?v=gCEWF9E7nt8",
-      "duration": "PT735S"
+      "duration": "PT735S",
+      "uploadDate": "2020-08-03T09:00:14-07:00"
     }
   ]
 }
@@ -189,6 +191,8 @@ Critical safety awareness is non-negotiable when defending kneebars from the Sad
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Saddle]] (Top)
 
+
+**Other side**: [[Submissions/Kneebar/from Saddle/Attacker|Kneebar from Saddle as the attacker]] · **Both sides**: [[Submissions/Kneebar/from Saddle|Kneebar from Saddle]]
 
 </section>
 

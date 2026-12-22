@@ -51,7 +51,8 @@ description: "Learn the Takedown to Grounded Back Control in BJJ. Step-by-step m
       "thumbnailUrl": "https://i.ytimg.com/vi/P4zQ1Si6nOs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/P4zQ1Si6nOs",
       "url": "https://www.youtube.com/watch?v=P4zQ1Si6nOs",
-      "duration": "PT68S"
+      "duration": "PT68S",
+      "uploadDate": "2017-12-21T11:54:37-08:00"
     }
   ]
 }

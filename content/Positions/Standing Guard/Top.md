@@ -170,7 +170,8 @@ description: "Master Standing Guard Top position in BJJ. Complete guide covering
       "thumbnailUrl": "https://i.ytimg.com/vi/kauFzWg6v_A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kauFzWg6v_A",
       "url": "https://www.youtube.com/watch?v=kauFzWg6v_A",
-      "duration": "PT274S"
+      "duration": "PT274S",
+      "uploadDate": "2016-06-23T10:55:08-07:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ Standing Guard Top is a fundamental passing position where the top player mainta
 From Standing Guard Top, the practitioner has numerous passing options including the Toreando Pass, Leg Drag Pass, and various knee-slice entries. The position allows for both explosive speed-based attacks and methodical pressure-based approaches depending on the opponent's guard style and the player's physical attributes. Success in this position requires excellent balance, grip fighting skills, and the ability to read the opponent's defensive posture to select the appropriate passing strategy.
 
 The position is particularly valuable in competition settings where maintaining an upright posture can prevent guard pulls, facilitate scoring through passing, and create opportunities for both guard passes and takedowns. Modern BJJ has seen an evolution in standing guard passing with increased emphasis on leg-based attacks, dynamic footwork, and combination passing sequences that chain multiple techniques together to overcome sophisticated guard retention systems.
+
+**Other side**: [[Positions/Standing Guard/Bottom|Standing Guard from the bottom]] · **Both sides**: [[Positions/Standing Guard|Standing Guard]]
 
 </section>
 
@@ -283,7 +286,7 @@ The position is particularly valuable in competition settings where maintaining 
 
 **If opponent inverts or attempts rolling attacks:**
 - Execute **[[Transitions/Stack Pass/Attacker|Stack Pass]]** → [[Positions/Side Control]] (Probability: 50%)
-- Execute **[[Front Headlock Series/Attacker|Front Headlock Series]]** → [[Positions/Front Headlock]] (Probability: 45%)
+- Execute **Front Headlock Series** → [[Positions/Front Headlock]] (Probability: 45%)
 
 
 

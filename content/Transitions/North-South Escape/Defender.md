@@ -160,6 +160,8 @@ As the top player in north-south, your opponent's escape attempts represent a di
 
 **Opponent's Starting Position**: [[Positions/North-South]] (Bottom)
 
+**Other side**: [[Transitions/North-South Escape/Attacker|North-South Escape as the attacker]] · **Both sides**: [[Transitions/North-South Escape|North-South Escape]]
+
 </section>
 
 

@@ -165,7 +165,8 @@ description: "How to defend against Leg Drag to Back Take in BJJ. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/fO9mvIlh4Yw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fO9mvIlh4Yw",
       "url": "https://www.youtube.com/watch?v=fO9mvIlh4Yw",
-      "duration": "PT200S"
+      "duration": "PT200S",
+      "uploadDate": "2019-08-20T20:06:48-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The biomechanical reality of your situation is that the crossed leg configuratio
 Successful defense requires proactive recognition of the back take attempt before it develops fully. Once your opponent has released their leg grip and begun transitioning to seatbelt configuration, your defensive options narrow dramatically. The most effective defenders address the threat at its earliest stage by fighting the initial rotation, contesting grip changes, and creating distance through explosive hip movement. Understanding the specific grip sequence your opponent needs—release leg, establish seatbelt, insert bottom hook, secure top hook—allows you to disrupt at each stage and create opportunities to recover position or force a scramble.
 
 **Opponent's Starting Position**: [[Positions/Leg Drag Control]] (Top)
+
+**Other side**: [[Transitions/Leg Drag to Back Take/Attacker|Leg Drag to Back Take as the attacker]] · **Both sides**: [[Transitions/Leg Drag to Back Take|Leg Drag to Back Take]]
 
 </section>
 

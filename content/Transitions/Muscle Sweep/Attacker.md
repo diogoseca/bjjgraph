@@ -185,7 +185,8 @@ description: "How to execute Muscle Sweep in BJJ. Attacking perspective with set
       "thumbnailUrl": "https://i.ytimg.com/vi/9pHYo_Sonpw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9pHYo_Sonpw",
       "url": "https://www.youtube.com/watch?v=9pHYo_Sonpw",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2025-06-16T11:13:10-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Muscle Sweep in BJJ. Attacking perspective with set
       "thumbnailUrl": "https://i.ytimg.com/vi/oD1WVLGgDXo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oD1WVLGgDXo",
       "url": "https://www.youtube.com/watch?v=oD1WVLGgDXo",
-      "duration": "PT122S"
+      "duration": "PT122S",
+      "uploadDate": "2020-12-18T20:16:50-08:00"
     }
   ]
 }
@@ -210,6 +212,8 @@ description: "How to execute Muscle Sweep in BJJ. Attacking perspective with set
 The Muscle Sweep is a fundamental attacking technique from Closed Guard that exploits the opponent's forward pressure and broken posture. Unlike more technical sweeps that rely on precise leverage points, the Muscle Sweep uses a combination of hip movement, upper body control, and explosive power to drive the opponent backward and sweep them to Mount position. This sweep is particularly effective when the opponent is defending other attacks and their weight is distributed forward, or when they attempt to posture up from a broken-down position. The technique requires good timing and the ability to coordinate upper body pulling with lower body hip elevation. While often considered a 'strength-based' technique by its name, proper execution relies more on timing the opponent's weight distribution and creating the correct angle of attack. The Muscle Sweep serves as an excellent foundational sweep for beginners while remaining effective at advanced levels when combined with other guard attacks.
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Muscle Sweep/Defender|Muscle Sweep as the defender]] · **Both sides**: [[Transitions/Muscle Sweep|Muscle Sweep]]
 
 </section>
 

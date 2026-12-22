@@ -165,7 +165,8 @@ description: "How to defend against Triangle Escape in BJJ. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/B4Vhf6atOBY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/B4Vhf6atOBY",
       "url": "https://www.youtube.com/watch?v=B4Vhf6atOBY",
-      "duration": "PT144S"
+      "duration": "PT144S",
+      "uploadDate": "2020-01-12T04:27:55-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against Triangle Escape in BJJ. Recognition cues, de
 The Triangle Escape Defender perspective covers the bottom player's strategy for maintaining triangle control when the trapped opponent initiates escape sequences. As the person holding the triangle, your objective is to recognize escape attempts early and counter them before they develop momentum. The defender in this context is the triangle holder who must protect their submission position against systematic posture recovery, stacking pressure, and circular movement. Successful triangle retention requires active hip management, constant angle adjustment, and the ability to transition to secondary attacks when the primary choke is compromised. Understanding the escaper's sequence allows you to anticipate each step and insert defensive counters at the most effective moments, transforming failed escape attempts into deeper submission threats or transition opportunities to armbar, omoplata, or back control.
 
 **Opponent's Starting Position**: [[Positions/Triangle Control]] (Top)
+
+**Other side**: [[Transitions/Triangle Escape/Attacker|Triangle Escape as the attacker]] · **Both sides**: [[Transitions/Triangle Escape|Triangle Escape]]
 
 </section>
 

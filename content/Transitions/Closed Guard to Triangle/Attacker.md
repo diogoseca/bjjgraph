@@ -185,7 +185,8 @@ description: "How to execute Closed Guard to Triangle in BJJ. Attacking perspect
       "thumbnailUrl": "https://i.ytimg.com/vi/QOWZKuEtXjc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QOWZKuEtXjc",
       "url": "https://www.youtube.com/watch?v=QOWZKuEtXjc",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2021-08-17T07:50:52-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Closed Guard to Triangle in BJJ. Attacking perspect
       "thumbnailUrl": "https://i.ytimg.com/vi/8zbp7hnlWcc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8zbp7hnlWcc",
       "url": "https://www.youtube.com/watch?v=8zbp7hnlWcc",
-      "duration": "PT94S"
+      "duration": "PT94S",
+      "uploadDate": "2020-05-17T23:06:57-07:00"
     }
   ]
 }
@@ -210,6 +212,8 @@ description: "How to execute Closed Guard to Triangle in BJJ. Attacking perspect
 The transition from Closed Guard to Triangle represents one of the most fundamental and high-percentage attacks in Brazilian Jiu-Jitsu. This technique exploits the opponent's defensive posturing by converting arm positioning into a powerful strangulation threat. The beauty of this transition lies in its ability to capitalize on the opponent's natural defensive reactions—whether they maintain their base or attempt to posture, the guard player can manipulate limb placement to secure the triangle lock. The closed guard provides an ideal launching platform because it offers control of distance, hip mobility, and the ability to break posture repeatedly until the optimal angle presents itself. This transition teaches fundamental principles of angle creation, hip movement, and limb isolation that apply throughout guard-based submissions. Mastery of this sequence provides a reliable pathway to finish matches while simultaneously opening opportunities for sweeps and back takes when opponents defend the primary threat.
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Closed Guard to Triangle/Defender|Closed Guard to Triangle as the defender]] · **Both sides**: [[Transitions/Closed Guard to Triangle|Closed Guard to Triangle]]
 
 </section>
 

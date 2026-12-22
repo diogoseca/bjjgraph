@@ -165,7 +165,8 @@ description: "Defend the calf slicer from inside sankaku. Recognition cues, esca
       "thumbnailUrl": "https://i.ytimg.com/vi/UIaZYXwrDJM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UIaZYXwrDJM",
       "url": "https://www.youtube.com/watch?v=UIaZYXwrDJM",
-      "duration": "PT21S"
+      "duration": "PT21S",
+      "uploadDate": "2016-10-24T06:26:50-07:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending the calf slicer from inside sankaku requires early recognition and imm
 
 **Opponent's Starting Position**: [[Positions/Inside Sankaku]] (Top)
 
+
+**Other side**: [[Submissions/Calf Slicer/from Inside Sankaku/Attacker|Calf Slicer from Inside Sankaku as the attacker]] · **Both sides**: [[Submissions/Calf Slicer/from Inside Sankaku|Calf Slicer from Inside Sankaku]]
 
 </section>
 

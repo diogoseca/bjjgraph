@@ -165,7 +165,8 @@ description: "Defend against the Kimura from Quarter Guard. Learn recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/u-sTrjJEQrk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/u-sTrjJEQrk",
       "url": "https://www.youtube.com/watch?v=u-sTrjJEQrk",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2020-10-10T21:36:08-07:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending the Kimura from Quarter Guard demands early recognition and immediate 
 
 **Opponent's Starting Position**: [[Positions/Quarter Guard]] (Top)
 
+
+**Other side**: [[Submissions/Kimura/from Quarter Guard/Attacker|Kimura from Quarter Guard as the attacker]] · **Both sides**: [[Submissions/Kimura/from Quarter Guard|Kimura from Quarter Guard]]
 
 </section>
 

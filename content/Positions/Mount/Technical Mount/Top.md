@@ -170,7 +170,8 @@ description: "Master Technical Mount Top in BJJ. Complete offensive guide coveri
       "thumbnailUrl": "https://i.ytimg.com/vi/plD6TW7pFv4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/plD6TW7pFv4",
       "url": "https://www.youtube.com/watch?v=plD6TW7pFv4",
-      "duration": "PT20S"
+      "duration": "PT20S",
+      "uploadDate": "2012-12-03T03:16:57-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Technical Mount Top in BJJ. Complete offensive guide coveri
       "thumbnailUrl": "https://i.ytimg.com/vi/pNp2-2-r2Ec/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pNp2-2-r2Ec",
       "url": "https://www.youtube.com/watch?v=pNp2-2-r2Ec",
-      "duration": "PT174S"
+      "duration": "PT174S",
+      "uploadDate": "2016-10-21T13:53:00-07:00"
     }
   ]
 }
@@ -197,6 +199,8 @@ Technical Mount Top is a specialized mount variation where the top player posts 
 The posted leg in Technical Mount serves multiple functions: it provides base against rolling attempts, creates the proper angle for armbar entries, and positions the body for swinging over to complete the submission. The position emerged as practitioners recognized that the defensive reaction of extending an arm while being mounted creates a natural opportunity to transition into an attacking posture. In modern BJJ, Technical Mount is considered an essential skill for mount offense, particularly for smaller practitioners who may struggle to maintain traditional mount against larger, stronger opponents.
 
 This position represents a critical junction in mount offense where the practitioner commits to finishing rather than controlling. The success of Technical Mount depends on timing, proper arm isolation, and the ability to read the opponent's defensive reactions. When executed correctly, it creates a high-percentage pathway to submission or dominant back control, making it one of the most important positions in the submission game from mount.
+
+**Other side**: [[Positions/Mount/Technical Mount/Bottom|Technical Mount from the bottom]] · **Both sides**: [[Positions/Mount/Technical Mount|Technical Mount]]
 
 </section>
 

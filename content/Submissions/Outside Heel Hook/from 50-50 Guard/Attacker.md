@@ -191,7 +191,8 @@ description: "Learn to attack with the outside heel hook from 50-50 guard. Step-
       "thumbnailUrl": "https://i.ytimg.com/vi/tLcHN042w48/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tLcHN042w48",
       "url": "https://www.youtube.com/watch?v=tLcHN042w48",
-      "duration": "PT85S"
+      "duration": "PT85S",
+      "uploadDate": "2022-04-03T17:59:19-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Attacking with the outside heel hook from 50-50 guard requires establishing insi
 
 **From Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
+
+**Other side**: [[Submissions/Outside Heel Hook/from 50-50 Guard/Defender|Outside Heel Hook from 50-50 Guard as the defender]] · **Both sides**: [[Submissions/Outside Heel Hook/from 50-50 Guard|Outside Heel Hook from 50-50 Guard]]
 
 </section>
 

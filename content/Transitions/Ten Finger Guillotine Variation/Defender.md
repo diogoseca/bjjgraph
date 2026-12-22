@@ -165,7 +165,8 @@ description: "Complete defensive guide against the Ten Finger Guillotine Variati
       "thumbnailUrl": "https://i.ytimg.com/vi/P5GX0W1FTH0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/P5GX0W1FTH0",
       "url": "https://www.youtube.com/watch?v=P5GX0W1FTH0",
-      "duration": "PT104S"
+      "duration": "PT104S",
+      "uploadDate": "2012-01-26T11:01:22-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Complete defensive guide against the Ten Finger Guillotine Variati
       "thumbnailUrl": "https://i.ytimg.com/vi/sU2rveYEfcA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sU2rveYEfcA",
       "url": "https://www.youtube.com/watch?v=sU2rveYEfcA",
-      "duration": "PT214S"
+      "duration": "PT214S",
+      "uploadDate": "2016-01-20T15:39:05-08:00"
     }
   ]
 }
@@ -190,6 +192,8 @@ description: "Complete defensive guide against the Ten Finger Guillotine Variati
 Defending the Ten Finger Guillotine Variation requires early recognition and precise timing. The defender's best opportunity comes during the grip transition—the brief one-to-two-second window when the attacker releases their original grip and reconfigures to the interlaced finger position. During this window, the attacker's control is at its weakest because neither grip is fully secured, and explosive posture recovery can break the submission threat entirely. If the interlaced grip locks before the defender responds, defense shifts from escape to survival, using chin tuck, framing, and incremental position improvement to prevent the finish while working toward guard closure or grip separation. Understanding the mechanical differences between this grip and standard guillotine configurations is essential for developing effective defensive responses.
 
 **Opponent's Starting Position**: [[Positions/Guillotine Control]] (Top)
+
+**Other side**: [[Transitions/Ten Finger Guillotine Variation/Attacker|Ten Finger Guillotine Variation as the attacker]] · **Both sides**: [[Transitions/Ten Finger Guillotine Variation|Ten Finger Guillotine Variation]]
 
 </section>
 

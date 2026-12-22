@@ -51,7 +51,8 @@ description: "Master the Sickle Sweep from De La Riva Guard. Step-by-step execut
       "thumbnailUrl": "https://i.ytimg.com/vi/hc36A8soSKQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hc36A8soSKQ?start=128",
       "url": "https://www.youtube.com/watch?v=hc36A8soSKQ",
-      "duration": "PT248S"
+      "duration": "PT248S",
+      "uploadDate": "2023-08-30T21:05:04-07:00"
     }
   ]
 }

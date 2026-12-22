@@ -165,7 +165,8 @@ description: "How to defend against Whip-up Sweep in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/msc2L6tMESs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/msc2L6tMESs?start=66",
       "url": "https://www.youtube.com/watch?v=msc2L6tMESs",
-      "duration": "PT387S"
+      "duration": "PT387S",
+      "uploadDate": "2009-01-28T08:55:05-08:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ Defending the Whip-up Sweep requires understanding the lockdown system's core me
 The critical defensive window occurs during the opponent's transition from flat to elevated. Once they reach their elbow with the underhook secured and lockdown extended, the sweep becomes increasingly difficult to stop. Early recognition and intervention are essential. Your defensive toolkit includes crossface control to flatten the bottom player, weight distribution management to deny forward loading, whizzer control to counter the underhook, and systematic leg extraction to eliminate the lockdown entirely. The defender who understands the timing of the whip-up can shut it down before the explosive phase begins, forcing the bottom player into lower-percentage alternatives.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Lockdown]] (Bottom)
+
+**Other side**: [[Transitions/Whip-up Sweep/Attacker|Whip-up Sweep as the attacker]] · **Both sides**: [[Transitions/Whip-up Sweep|Whip-up Sweep]]
 
 </section>
 

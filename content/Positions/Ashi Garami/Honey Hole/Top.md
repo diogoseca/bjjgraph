@@ -170,7 +170,8 @@ description: "Master Honey Hole Top in BJJ. Advanced leg entanglement control wi
       "thumbnailUrl": "https://i.ytimg.com/vi/RbuQjr3-F2I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RbuQjr3-F2I",
       "url": "https://www.youtube.com/watch?v=RbuQjr3-F2I",
-      "duration": "PT290S"
+      "duration": "PT290S",
+      "uploadDate": "2025-04-09T13:00:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Honey Hole Top in BJJ. Advanced leg entanglement control wi
       "thumbnailUrl": "https://i.ytimg.com/vi/Jn_JST6ZJ3o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Jn_JST6ZJ3o",
       "url": "https://www.youtube.com/watch?v=Jn_JST6ZJ3o",
-      "duration": "PT137S"
+      "duration": "PT137S",
+      "uploadDate": "2019-02-09T23:40:51-08:00"
     }
   ]
 }
@@ -197,6 +199,8 @@ Honey Hole Position Top, also known as Inside Sankaku or 411 position, is an adv
 The Honey Hole represents the culmination of modern leg lock development, refined through systematic study of leg entanglement mechanics. From this position, the top player maintains significant control advantages while threatening multiple submission paths. The position is characterized by the specific leg entanglement where one leg triangles around opponent's trapped leg while the other leg crosses over their hip, creating a figure-four configuration that isolates the leg for attack.
 
 This position excels in no-gi grappling and submission-only rulesets where leg attacks are permitted. It requires careful control and technical precision to maintain while setting up submissions. The risk level is medium because improper execution can result in counter-entanglements or leg lock exposure for the attacker. The position's effectiveness stems from its ability to create mechanical disadvantage for the defender while establishing multiple submission threats simultaneously.
+
+**Other side**: [[Positions/Ashi Garami/Honey Hole/Bottom|Honey Hole from the bottom]] · **Both sides**: [[Positions/Ashi Garami/Honey Hole|Honey Hole]]
 
 </section>
 
@@ -281,24 +285,24 @@ This position excels in no-gi grappling and submission-only rulesets where leg a
 <p class="section-subtitle">What should you do from Honey Hole (Top)?</p>
 
 **If opponent attempts hip rotation to escape entanglement:**
-- Execute **[[Principles/Hip Pressure/Attacker|Hip Pressure]]** → [[Positions/Ashi Garami/Honey Hole]] (Probability: 70%)
+- Execute **[[Principles/Hip Pressure|Hip Pressure]]** → [[Positions/Ashi Garami/Honey Hole]] (Probability: 70%)
 - Execute **[[Transitions/Turtle to Back Take/Attacker|Turtle to Back Take]]** → [[Positions/Back Control]] (Probability: 60%)
-- Execute **[[Submissions/Outside Heel Hook/Attacker|Outside Heel Hook]]** → [[game-over]] (Probability: 75%)
+- Execute **[[Submissions/Outside Heel Hook|Outside Heel Hook]]** → [[game-over]] (Probability: 75%)
 
 
 **If opponent tries to extract trapped leg by pulling knee to chest:**
 - Execute **[[Transitions/Saddle Entry from Top/Attacker|Saddle Entry from Top]]** → [[Positions/Ashi Garami/Saddle]] (Probability: 80%)
-- Execute **[[Submissions/Heel Hook/Attacker|Heel Hook]]** → [[game-over]] (Probability: 60%)
+- Execute **[[Submissions/Heel Hook|Heel Hook]]** → [[game-over]] (Probability: 60%)
 
 
 **If opponent attempts to establish inside position for reversal:**
 - Execute **[[Transitions/Inside Ashi Entry/Attacker|Inside Ashi Entry]]** → [[Positions/Ashi Garami/Inside Ashi-Garami]] (Probability: 65%)
-- Execute **[[Submissions/Outside Heel Hook/Attacker|Outside Heel Hook]]** → [[game-over]] (Probability: 70%)
+- Execute **[[Submissions/Outside Heel Hook|Outside Heel Hook]]** → [[game-over]] (Probability: 70%)
 - Execute **[[Transitions/50-50 Entry from Standing/Attacker|50-50 Entry from Standing]]** → [[Positions/Ashi Garami/50-50 Guard]] (Probability: 50%)
 
 
 **If opponent defends heel by hiding foot deep in armpit:**
-- Execute **[[Submissions/Toe Hold/Attacker|Toe Hold]]** → [[game-over]] (Probability: 60%)
+- Execute **[[Submissions/Toe Hold|Toe Hold]]** → [[game-over]] (Probability: 60%)
 - Execute **[[Transitions/Saddle Entry from Top/Attacker|Saddle Entry from Top]]** → [[Positions/Ashi Garami/Saddle]] (Probability: 70%)
 
 

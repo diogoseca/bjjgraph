@@ -157,7 +157,8 @@ description: "Defensive guide against the Dogfight Sweep. Recognition cues, whiz
       "thumbnailUrl": "https://i.ytimg.com/vi/8mXBDHXrAu4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8mXBDHXrAu4",
       "url": "https://www.youtube.com/watch?v=8mXBDHXrAu4",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2020-07-30T19:47:16-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Defensive guide against the Dogfight Sweep. Recognition cues, whiz
 The Dogfight Sweep defender is the top half guard player facing an opponent who has risen to the kneeling Dogfight Position with an established underhook. The primary defensive challenge is preventing the opponent from simultaneously controlling your far leg and driving forward with underhook pressure. Effective defense requires active whizzer control to neutralize the underhook, strategic far leg positioning to deny the critical grip, and the ability to apply crossface pressure to flatten the sweeper back to the mat. Recognizing the sweep attempt early through tactile cues is essential, as the technique becomes extremely difficult to stop once the far leg grip is established and forward momentum is generated. The best defenders do not merely prevent the sweep but use their defensive actions to create passing opportunities.
 
 **Opponent's Starting Position**: [[Positions/Dogfight Position]] (Bottom)
+
+**Other side**: [[Transitions/Dogfight Sweep/Attacker|Dogfight Sweep as the attacker]] · **Both sides**: [[Transitions/Dogfight Sweep|Dogfight Sweep]]
 
 </section>
 

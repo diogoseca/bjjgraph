@@ -191,7 +191,8 @@ description: "Execute the Escape Body Lock technique in BJJ. Step-by-step guide 
       "thumbnailUrl": "https://i.ytimg.com/vi/Fxpu62evbwk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Fxpu62evbwk",
       "url": "https://www.youtube.com/watch?v=Fxpu62evbwk",
-      "duration": "PT44S"
+      "duration": "PT44S",
+      "uploadDate": "2021-03-09T19:49:56-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Execute the Escape Body Lock technique in BJJ. Step-by-step guide 
       "thumbnailUrl": "https://i.ytimg.com/vi/2VCyaassiRI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2VCyaassiRI",
       "url": "https://www.youtube.com/watch?v=2VCyaassiRI",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2022-02-20T18:53:01-08:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Execute the Escape Body Lock technique in BJJ. Step-by-step guide 
 As the attacker executing the Escape Body Lock, your objective is to break your opponent's locked grip around your torso, disrupt their chest-to-back connection, and recover to a viable position before they can execute a takedown, throw, or back take. This escape demands coordinated grip fighting, explosive hip mechanics, and the ability to chain multiple escape attempts without pausing. The body lock bottom is an inherently time-sensitive position where every second increases the probability of your opponent successfully advancing, making urgency and decisiveness the defining qualities of a successful escape. Your escape should target the biomechanical weaknesses of their grip while using whole-body mechanics rather than arm strength alone.
 
 **From Position**: [[Positions/Body Lock]] (Bottom)
+
+**Other side**: [[Transitions/Escape Body Lock/Defender|Escape Body Lock as the defender]] · **Both sides**: [[Transitions/Escape Body Lock|Escape Body Lock]]
 
 </section>
 

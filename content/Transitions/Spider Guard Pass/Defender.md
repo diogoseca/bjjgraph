@@ -171,7 +171,8 @@ description: "How to defend against Spider Guard Pass in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/P0MjwfaMlFE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/P0MjwfaMlFE?start=41",
       "url": "https://www.youtube.com/watch?v=P0MjwfaMlFE",
-      "duration": "PT185S"
+      "duration": "PT185S",
+      "uploadDate": "2021-11-23T12:56:37-08:00"
     }
   ]
 }
@@ -186,6 +187,8 @@ description: "How to defend against Spider Guard Pass in BJJ. Recognition cues, 
 Defending the Spider Guard Pass means you are the bottom player working to retain your spider guard or sweep the passer as they attempt to strip your grips and drive forward. Your primary weapons are grip retention, hip mobility, and the ability to transition between guard variations when your spider guard is partially compromised. The defender's advantage lies in the favorable strength asymmetry of spider guard—your legs pushing against their arms—but this advantage evaporates the moment both grips are lost. Effective defense requires recognizing the passer's sequence early, fighting for every grip, and having clear transition paths to alternative guards when full spider guard retention is no longer viable. The best defense is an active offense: threatening sweeps and submissions forces the passer to address your attacks rather than executing their passing sequence.
 
 **Opponent's Starting Position**: [[Positions/Spider Guard]] (Top)
+
+**Other side**: [[Transitions/Spider Guard Pass/Attacker|Spider Guard Pass as the attacker]] · **Both sides**: [[Transitions/Spider Guard Pass|Spider Guard Pass]]
 
 </section>
 

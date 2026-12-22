@@ -197,7 +197,8 @@ description: "Learn to execute the Forward Drive Sweep from Dogfight in BJJ. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/4G7QrGbNkVA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4G7QrGbNkVA?start=137",
       "url": "https://www.youtube.com/watch?v=4G7QrGbNkVA",
-      "duration": "PT198S"
+      "duration": "PT198S",
+      "uploadDate": "2023-06-15T22:51:10-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Learn to execute the Forward Drive Sweep from Dogfight in BJJ. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/fjDBmFzfhgI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fjDBmFzfhgI",
       "url": "https://www.youtube.com/watch?v=fjDBmFzfhgI",
-      "duration": "PT144S"
+      "duration": "PT144S",
+      "uploadDate": "2020-10-15T07:32:01-07:00"
     },
     {
       "@type": "VideoObject",
@@ -217,7 +219,8 @@ description: "Learn to execute the Forward Drive Sweep from Dogfight in BJJ. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/hotSXTK9oGI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hotSXTK9oGI",
       "url": "https://www.youtube.com/watch?v=hotSXTK9oGI",
-      "duration": "PT169S"
+      "duration": "PT169S",
+      "uploadDate": "2020-11-16T07:10:09-08:00"
     }
   ]
 }
@@ -232,6 +235,8 @@ description: "Learn to execute the Forward Drive Sweep from Dogfight in BJJ. Ste
 The Forward Drive Sweep is your primary direct offensive weapon from Dogfight. As the bottom player with an established underhook, you use coordinated forward pressure through your underhook arm, hip control with your free hand, and explosive leg drive to topple the top player backward and follow through to mount. This sweep punishes passive top players and creates the initial threat that makes all other Dogfight attacks viable through chain-attack sequences. Success depends on committing fully to the drive with proper angle and timing rather than relying on strength alone.
 
 **From Position**: [[Positions/Dogfight Position]] (Bottom)
+
+**Other side**: [[Transitions/Forward Drive Sweep from Dogfight/Defender|Forward Drive Sweep from Dogfight as the defender]] · **Both sides**: [[Transitions/Forward Drive Sweep from Dogfight|Forward Drive Sweep from Dogfight]]
 
 </section>
 

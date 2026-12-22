@@ -191,7 +191,8 @@ description: "Learn to execute the toe hold from Toe Hold Control. Step-by-step 
       "thumbnailUrl": "https://i.ytimg.com/vi/esC22tIGI94/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/esC22tIGI94",
       "url": "https://www.youtube.com/watch?v=esC22tIGI94",
-      "duration": "PT45S"
+      "duration": "PT45S",
+      "uploadDate": "2023-05-17T08:55:09-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the toe hold from Toe Hold Control. Step-by-step 
       "thumbnailUrl": "https://i.ytimg.com/vi/Kx8gZ3QdO8s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Kx8gZ3QdO8s",
       "url": "https://www.youtube.com/watch?v=Kx8gZ3QdO8s",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2023-12-19T20:47:43-08:00"
     }
   ]
 }
@@ -217,6 +219,8 @@ Attacking with the toe hold from an established Toe Hold Control position is the
 
 **From Position**: [[Positions/Toe Hold Control]] (Top)
 
+
+**Other side**: [[Submissions/Toe Hold/from Toe Hold Control/Defender|Toe Hold from Toe Hold Control as the defender]] · **Both sides**: [[Submissions/Toe Hold/from Toe Hold Control|Toe Hold from Toe Hold Control]]
 
 </section>
 

@@ -185,7 +185,8 @@ description: "How to execute Baratoplata Setup in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/vLjB3BJ9O5w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vLjB3BJ9O5w",
       "url": "https://www.youtube.com/watch?v=vLjB3BJ9O5w",
-      "duration": "PT154S"
+      "duration": "PT154S",
+      "uploadDate": "2016-03-03T17:09:25-08:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ Strategically, the Baratoplata Setup exploits the fundamental weakness of Meatho
 The technique requires precise timing and mechanical understanding. Unlike straight armlocks that attack the elbow through hyperextension, the Baratoplata attacks the shoulder through internal rotation combined with extension. This creates a submission that is difficult to defend through strength alone, as the rotational component bypasses the larger muscle groups that typically protect against arm attacks. For purple and brown belt practitioners, the Baratoplata represents an evolution beyond basic Rubber Guard attacks into the system's deeper submission chains.
 
 **From Position**: [[Positions/Rubber Guard/Meathook]] (Bottom)
+
+**Other side**: [[Transitions/Baratoplata Setup/Defender|Baratoplata Setup as the defender]] · **Both sides**: [[Transitions/Baratoplata Setup|Baratoplata Setup]]
 
 </section>
 

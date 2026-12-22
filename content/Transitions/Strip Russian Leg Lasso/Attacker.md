@@ -191,7 +191,8 @@ description: "Master the attacker perspective for Strip Russian Leg Lasso. Compl
       "thumbnailUrl": "https://i.ytimg.com/vi/kNpws9uAY8o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kNpws9uAY8o?start=40",
       "url": "https://www.youtube.com/watch?v=kNpws9uAY8o",
-      "duration": "PT383S"
+      "duration": "PT383S",
+      "uploadDate": "2020-08-23T00:24:21-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the attacker perspective for Strip Russian Leg Lasso. Compl
 As the attacker executing Strip Russian Leg Lasso, your objective is to systematically dismantle the opponent's Russian Leg Lasso guard configuration through a precise sequence of grip breaks, positional adjustments, and arm extraction. The technique demands patience and methodical execution rather than explosive force, as the integrated nature of the Russian Leg Lasso means that each control point reinforces the others. Success requires understanding the biomechanical dependencies between the lasso leg, sleeve grip, and collar grip, then attacking these connections in the correct order to create a cascading failure of the entire guard structure. The process typically begins with neutralizing the reinforcing grips before addressing the lasso itself, converting a complex multi-layered problem into manageable individual challenges.
 
 **From Position**: [[Positions/Lasso Guard/Russian Leg Lasso]] (Top)
+
+**Other side**: [[Transitions/Strip Russian Leg Lasso/Defender|Strip Russian Leg Lasso as the defender]] · **Both sides**: [[Transitions/Strip Russian Leg Lasso|Strip Russian Leg Lasso]]
 
 </section>
 

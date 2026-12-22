@@ -185,7 +185,8 @@ description: "Aoki Lock (attacker): Identify the turned-out foot without forcing
       "thumbnailUrl": "https://i.ytimg.com/vi/tQWfhZiDREc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tQWfhZiDREc",
       "url": "https://www.youtube.com/watch?v=tQWfhZiDREc",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2023-05-08T12:59:34-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Aoki Lock (attacker): Identify the turned-out foot without forcing
       "thumbnailUrl": "https://i.ytimg.com/vi/9Gv2xlzZtD0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9Gv2xlzZtD0",
       "url": "https://www.youtube.com/watch?v=9Gv2xlzZtD0",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-05-12T07:26:33-07:00"
     }
   ]
 }
@@ -222,6 +224,8 @@ A change from this rotated-foot capture to another leg lock is a new submission 
 Once the rotated foot and hip are connected, even a small bridging motion can load the lock. Keep the hips quiet in control-only rehearsal and open the enclosure before the partner changes position; this bridge applies finishing force rather than creating escape space.
 
 **From Position**: [[Positions/Ashi Garami]] (Bottom)
+
+**Other side**: [[Transitions/Aoki Lock/Defender|Aoki Lock as the defender]] · **Both sides**: [[Transitions/Aoki Lock|Aoki Lock]]
 
 </section>
 

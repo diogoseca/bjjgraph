@@ -165,7 +165,8 @@ description: "How to defend against Basic Butterfly Sweep in BJJ. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/Cr_5TyQu_k8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Cr_5TyQu_k8",
       "url": "https://www.youtube.com/watch?v=Cr_5TyQu_k8",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2010-11-18T10:45:46-08:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The defensive hierarchy against the butterfly sweep prioritizes prevention over 
 Advanced defenders recognize that aggressive butterfly sweep defense creates its own offensive opportunities. When the bottom player commits to a sweep attempt, brief windows open for passing entries, guard smashes, and counter-attacks. The best defenders time their passing movements to coincide with the sweeper's commitment phase, turning defensive scenarios into positional advancement.
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard/Half Butterfly]] (Bottom)
+
+**Other side**: [[Transitions/Basic Butterfly Sweep/Attacker|Basic Butterfly Sweep as the attacker]] · **Both sides**: [[Transitions/Basic Butterfly Sweep|Basic Butterfly Sweep]]
 
 </section>
 

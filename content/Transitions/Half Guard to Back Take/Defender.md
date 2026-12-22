@@ -165,7 +165,8 @@ description: "How to defend against Half Guard to Back Take in BJJ. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/hHbb7ywVTwU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hHbb7ywVTwU",
       "url": "https://www.youtube.com/watch?v=hHbb7ywVTwU",
-      "duration": "PT63S"
+      "duration": "PT63S",
+      "uploadDate": "2023-03-22T16:02:21-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against Half Guard to Back Take in BJJ. Recognition 
 Defending the half guard to back take requires the top player to recognize early warning signs and address the bottom player's offensive structure before the perpendicular angle is established. The primary defensive goal is to prevent the underhook from becoming deep enough to generate rotational leverage, or failing that, to deny the angle creation that precedes the climb. Top players who understand the mechanics of this transition can shut it down at multiple stages: during underhook establishment through crossface and shoulder pressure, during angle creation through hip positioning and base adjustments, or during the climb itself through turning into the bottom player and recovering guard position. The key defensive principle is that prevention is far more effective than reaction - once the bottom player achieves a perpendicular angle with a deep underhook and hip block in place, the back take becomes extremely difficult to stop. Effective defense therefore focuses on controlling the positional hierarchy early, winning the underhook battle or neutralizing it with a whizzer, and maintaining heavy forward pressure that prevents the bottom player from rotating to their side.
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Half Guard to Back Take/Attacker|Half Guard to Back Take as the attacker]] · **Both sides**: [[Transitions/Half Guard to Back Take|Half Guard to Back Take]]
 
 </section>
 

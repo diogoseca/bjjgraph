@@ -192,6 +192,8 @@ As the attacker executing the Transition to Z-Lock Half Guard, your objective is
 
 **From Position**: [[Positions/Half Guard/Lockdown]] (Top)
 
+**Other side**: [[Transitions/Lockdown to Z-Lock Half Guard/Defender|Lockdown to Z-Lock Half Guard as the defender]] · **Both sides**: [[Transitions/Lockdown to Z-Lock Half Guard|Lockdown to Z-Lock Half Guard]]
+
 </section>
 
 

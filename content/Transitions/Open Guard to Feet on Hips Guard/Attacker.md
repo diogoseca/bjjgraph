@@ -191,7 +191,8 @@ description: "How to execute the transition to feet on hips guard in BJJ. Step-b
       "thumbnailUrl": "https://i.ytimg.com/vi/yrU-DdcJBgY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yrU-DdcJBgY",
       "url": "https://www.youtube.com/watch?v=yrU-DdcJBgY",
-      "duration": "PT377S"
+      "duration": "PT377S",
+      "uploadDate": "2021-06-01T21:17:03-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute the transition to feet on hips guard in BJJ. Step-b
 Executing the transition to feet on hips guard requires precise coordination of hip elevation, foot placement, and grip fighting within a narrow timing window. As the attacker (bottom player initiating this guard establishment), your goal is to convert an unstructured open guard exchange into a controlled distance management position where your leg frames dictate the engagement range. The transition begins with recognizing the correct moment—typically when the opponent is standing or in combat base with accessible hips—and proceeds through a deliberate sequence of hip elevation, bilateral foot placement on the hip bones, and simultaneous grip acquisition. Success depends on placing your feet before the opponent can secure dominant grips on your ankles or pants, as ankle control allows them to redirect or stack your legs, defeating the transition entirely. The mechanical key is driving your hips upward and forward as your feet contact the hip bones, creating immediate pushing tension that arrests the opponent's forward momentum and establishes the defensive frame structure.
 
 **From Position**: [[Positions/Open Guard]] (Bottom)
+
+**Other side**: [[Transitions/Open Guard to Feet on Hips Guard/Defender|Open Guard to Feet on Hips Guard as the defender]] · **Both sides**: [[Transitions/Open Guard to Feet on Hips Guard|Open Guard to Feet on Hips Guard]]
 
 </section>
 

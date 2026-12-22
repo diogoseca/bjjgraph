@@ -170,7 +170,8 @@ description: "Navigate and pass lapel guard configurations with technical precis
       "thumbnailUrl": "https://i.ytimg.com/vi/WLKn8xyf8Ro/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WLKn8xyf8Ro",
       "url": "https://www.youtube.com/watch?v=WLKn8xyf8Ro",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2018-12-17T18:19:48-08:00"
     }
   ]
 }
@@ -193,6 +194,8 @@ The strategic approach involves either clearing the lapel configuration entirely
 Energy management is challenging from top because solving the lapel puzzle requires active problem-solving while the bottom player maintains control with relatively low effort. This creates pressure to act quickly before fatigue sets in, but rushing without proper technique typically results in defensive errors that lead to sweeps or back exposure.
 
 Developing lapel guard top competency requires specific drilling and study. Generic pressure passing or athletic passing often fails against competent lapel players, necessitating technical solutions that directly address the unique control mechanisms. Understanding the position from both sides—playing lapel guard yourself—significantly accelerates learning how to pass it effectively.
+
+**Other side**: [[Positions/Lapel Guard/Bottom|Lapel Guard from the bottom]] · **Both sides**: [[Positions/Lapel Guard|Lapel Guard]]
 
 </section>
 
@@ -283,7 +286,7 @@ Developing lapel guard top competency requires specific drilling and study. Gene
 
 
 **If you've successfully cleared lapel configuration:**
-- Execute **[[Immediate Pressure When Lapel Cleared/Attacker|Immediate Pressure When Lapel Cleared]]** → [[Positions/Half Guard]] (Probability: 70%)
+- Execute **Immediate Pressure When Lapel Cleared** → [[Positions/Half Guard]] (Probability: 70%)
 - Execute **[[Transitions/Knee Slice Despite Lapel/Attacker|Knee Slice Despite Lapel]]** → [[Positions/Knee on Belly]] (Probability: 65%)
 
 

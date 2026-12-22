@@ -165,7 +165,8 @@ description: "How to defend against Double Leg Finish in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/qeVlTtCrOFs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qeVlTtCrOFs?start=27",
       "url": "https://www.youtube.com/watch?v=qeVlTtCrOFs",
-      "duration": "PT110S"
+      "duration": "PT110S",
+      "uploadDate": "2025-09-12T03:00:12-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The most common defensive error is passivity - allowing the attacker to complete
 Advanced defenders develop the ability to counterattack during the finish phase itself. The attacker's commitment to the drive creates vulnerabilities - their head is exposed for guillotine and front headlock attacks, their posture is compromised, and their balance is forward-loaded. Capitalizing on these openings requires precise timing and the confidence to attack rather than purely defend during a moment of apparent positional disadvantage.
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Top)
+
+**Other side**: [[Transitions/Double Leg Finish/Attacker|Double Leg Finish as the attacker]] · **Both sides**: [[Transitions/Double Leg Finish|Double Leg Finish]]
 
 </section>
 

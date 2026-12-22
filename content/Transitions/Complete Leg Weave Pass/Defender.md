@@ -165,7 +165,8 @@ description: "Complete Leg Weave Pass (defender): The passer's arm connecting yo
       "thumbnailUrl": "https://i.ytimg.com/vi/ZXt2yzy0BL0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZXt2yzy0BL0",
       "url": "https://www.youtube.com/watch?v=ZXt2yzy0BL0",
-      "duration": "PT249S"
+      "duration": "PT249S",
+      "uploadDate": "2018-04-06T05:51:48-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Complete Leg Weave Pass (defender): The passer's arm connecting yo
       "thumbnailUrl": "https://i.ytimg.com/vi/PKvaosk3gGc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PKvaosk3gGc",
       "url": "https://www.youtube.com/watch?v=PKvaosk3gGc",
-      "duration": "PT197S"
+      "duration": "PT197S",
+      "uploadDate": "2018-06-06T05:21:07-07:00"
     }
   ]
 }
@@ -198,6 +200,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 Use a shoulder frame and a short shrimp to make an early escape before the last knee is passed. An underhook can recover a facing base while the shoulder is still free; keep its elbow connected if the passer counters with an overhook.
 
 **Opponent's Starting Position**: [[Positions/Leg Weave]] (Top)
+
+**Other side**: [[Transitions/Complete Leg Weave Pass/Attacker|Complete Leg Weave Pass as the attacker]] · **Both sides**: [[Transitions/Complete Leg Weave Pass|Complete Leg Weave Pass]]
 
 </section>
 

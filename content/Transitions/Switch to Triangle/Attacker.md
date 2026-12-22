@@ -191,7 +191,8 @@ description: "How to execute Switch to Triangle in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/z49W3g4M6vM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/z49W3g4M6vM",
       "url": "https://www.youtube.com/watch?v=z49W3g4M6vM",
-      "duration": "PT34S"
+      "duration": "PT34S",
+      "uploadDate": "2023-08-28T22:50:29-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Switch to Triangle in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/6cCiEfzsmNI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6cCiEfzsmNI",
       "url": "https://www.youtube.com/watch?v=6cCiEfzsmNI",
-      "duration": "PT37S"
+      "duration": "PT37S",
+      "uploadDate": "2018-03-07T12:52:13-08:00"
     }
   ]
 }
@@ -218,6 +220,8 @@ The Switch to Triangle from the attacker's perspective is about recognizing the 
 Success depends on maintaining continuous offensive pressure throughout the switch. There must never be a dead moment where the attacker releases all control points simultaneously. The overhook, head control, or collar grip established during the initial attack serves as the anchor that bridges both techniques, preventing the opponent from resetting to a neutral defensive posture. The attacker who masters this transition develops a closed guard game where every technique attempted generates value whether it succeeds or fails, because each defensive response feeds the next attack in the chain.
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Switch to Triangle/Defender|Switch to Triangle as the defender]] · **Both sides**: [[Transitions/Switch to Triangle|Switch to Triangle]]
 
 </section>
 

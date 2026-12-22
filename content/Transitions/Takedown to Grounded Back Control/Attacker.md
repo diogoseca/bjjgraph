@@ -191,7 +191,8 @@ description: "How to execute Takedown to Grounded Back Control in BJJ. Attacking
       "thumbnailUrl": "https://i.ytimg.com/vi/P4zQ1Si6nOs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/P4zQ1Si6nOs",
       "url": "https://www.youtube.com/watch?v=P4zQ1Si6nOs",
-      "duration": "PT68S"
+      "duration": "PT68S",
+      "uploadDate": "2017-12-21T11:54:37-08:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ The technique operates on a simple mechanical principle: gravity is your ally wh
 Strategically, this transition should be attempted when the opponent demonstrates strong upright posture, active grip fighting that threatens your harness, or when they begin loading weight to attempt a throw or reversal. The decision to take the fight down rather than pursue standing submissions reflects a positional-dominance philosophy: grounded back control with hooks is statistically the highest-percentage finishing position in competition grappling. Converting standing back exposure to grounded back control is not merely a positional improvement; it is the single most important conversion in the back attack system.
 
 **From Position**: [[Positions/Back Control/Standing Back Control]] (Top)
+
+**Other side**: [[Transitions/Takedown to Grounded Back Control/Defender|Takedown to Grounded Back Control as the defender]] · **Both sides**: [[Transitions/Takedown to Grounded Back Control|Takedown to Grounded Back Control]]
 
 </section>
 

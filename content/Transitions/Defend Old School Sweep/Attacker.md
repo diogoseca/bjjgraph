@@ -197,7 +197,8 @@ description: "Learn to defend the Old School Sweep as the top player in BJJ half
       "thumbnailUrl": "https://i.ytimg.com/vi/3CM7prP1kzc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3CM7prP1kzc",
       "url": "https://www.youtube.com/watch?v=3CM7prP1kzc",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2018-07-19T15:00:50-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Learn to defend the Old School Sweep as the top player in BJJ half
       "thumbnailUrl": "https://i.ytimg.com/vi/4M_9jlXDCtE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4M_9jlXDCtE",
       "url": "https://www.youtube.com/watch?v=4M_9jlXDCtE",
-      "duration": "PT231S"
+      "duration": "PT231S",
+      "uploadDate": "2021-12-30T17:27:26-08:00"
     }
   ]
 }
@@ -224,6 +226,8 @@ As the top player defending the Old School Sweep, your primary objective is neut
 Success depends on understanding that the Old School Sweep generates power through a circular motion driven by the underhook pulling your upper body while the lockdown immobilizes your base. Your defensive structure must address both components simultaneously: the whizzer neutralizes the underhook's pulling power while the wide base and sprawl remove the lockdown's sweeping leverage. The crossface serves as the connecting element that prevents the bottom player from maintaining the head control needed to coordinate both attacks.
 
 **From Position**: [[Positions/Half Guard/Old School]] (Top)
+
+**Other side**: [[Transitions/Defend Old School Sweep/Defender|Defend Old School Sweep as the defender]] · **Both sides**: [[Transitions/Defend Old School Sweep|Defend Old School Sweep]]
 
 </section>
 

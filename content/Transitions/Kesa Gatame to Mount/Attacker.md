@@ -191,7 +191,8 @@ description: "Master the offensive mechanics of transitioning from Kesa Gatame t
       "thumbnailUrl": "https://i.ytimg.com/vi/Xv02YMCdbwQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Xv02YMCdbwQ",
       "url": "https://www.youtube.com/watch?v=Xv02YMCdbwQ",
-      "duration": "PT161S"
+      "duration": "PT161S",
+      "uploadDate": "2008-10-24T08:09:16-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the offensive mechanics of transitioning from Kesa Gatame t
 Executing the Kesa Gatame to Mount transition requires precise coordination between pressure maintenance, grip management, and leg movement. The attacker must maintain constant hip connection throughout the step-over while managing the momentary vulnerability created by releasing head control. The transition works best as part of a sequential attack system where submission threats from scarf hold force defensive reactions that expose the far hip and create mounting opportunities. Understanding the mechanical requirements of each entry variation—step-over, slide-through, and walk-around—allows the attacker to select the appropriate method based on the defender's positioning, energy level, and defensive focus.
 
 **From Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
+
+**Other side**: [[Transitions/Kesa Gatame to Mount/Defender|Kesa Gatame to Mount as the defender]] · **Both sides**: [[Transitions/Kesa Gatame to Mount|Kesa Gatame to Mount]]
 
 </section>
 

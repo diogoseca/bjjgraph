@@ -165,7 +165,8 @@ description: "How to defend against Tripod Sweep in BJJ. Recognition cues, defen
       "thumbnailUrl": "https://i.ytimg.com/vi/HbJrdjEZk-8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HbJrdjEZk-8",
       "url": "https://www.youtube.com/watch?v=HbJrdjEZk-8",
-      "duration": "PT310S"
+      "duration": "PT310S",
+      "uploadDate": "2022-08-23T18:14:44-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against Tripod Sweep in BJJ. Recognition cues, defen
 Defending the Tripod Sweep requires the standing player to maintain constant awareness of the Spider Guard player's transition from double-hook control to the asymmetric tripod structure. The critical defensive window occurs during the setup phase, before the sweeper completes the three-point control configuration and secures the ankle grip. Once all three contact points are established and the off-balancing forces are coordinated, defensive options narrow dramatically. Successful defense centers on three pillars: denying the ankle grip by maintaining wide base and low center of gravity, breaking the sleeve grip to restore posting ability, and managing weight distribution to prevent the forward commitment that makes the sweep mechanically viable. Advanced defenders learn to convert failed Tripod Sweep attempts into immediate passing opportunities by capitalizing on the guard player's exposed hip and compromised guard structure after they abandon the tripod base.
 
 **Opponent's Starting Position**: [[Positions/Spider Guard]] (Bottom)
+
+**Other side**: [[Transitions/Tripod Sweep/Attacker|Tripod Sweep as the attacker]] · **Both sides**: [[Transitions/Tripod Sweep|Tripod Sweep]]
 
 </section>
 

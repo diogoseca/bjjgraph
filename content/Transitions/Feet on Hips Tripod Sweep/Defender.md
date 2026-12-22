@@ -157,7 +157,8 @@ description: "Defend against the Feet on Hips Tripod Sweep with recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/HbJrdjEZk-8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HbJrdjEZk-8?start=46",
       "url": "https://www.youtube.com/watch?v=HbJrdjEZk-8",
-      "duration": "PT310S"
+      "duration": "PT310S",
+      "uploadDate": "2022-08-23T18:14:44-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Defend against the Feet on Hips Tripod Sweep with recognition cues
 When facing the tripod sweep from feet-on-hips guard, the defender must recognize the setup early—specifically the transition of one foot from hip contact to ankle hooking position—and respond before the three-point base attack is fully established. Defensive success requires maintaining a wide, low base that resists backward toppling, active ankle mobility to deny the hook, and the awareness to convert successful defense into guard passing opportunities. Understanding the sweep mechanics helps you predict the attack timeline and react within the narrow defensive window. The tripod sweep becomes far less dangerous when the defender reads the cues early and addresses the threat proactively rather than reacting after all three contact points are established.
 
 **Opponent's Starting Position**: [[Positions/Feet on Hips Guard]] (Bottom)
+
+**Other side**: [[Transitions/Feet on Hips Tripod Sweep/Attacker|Feet on Hips Tripod Sweep as the attacker]] · **Both sides**: [[Transitions/Feet on Hips Tripod Sweep|Feet on Hips Tripod Sweep]]
 
 </section>
 

@@ -192,7 +192,8 @@ description: "How to execute Uchi Mata in BJJ. Attacking perspective with setup,
       "thumbnailUrl": "https://i.ytimg.com/vi/N9lpgFLKqvE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/N9lpgFLKqvE?start=3",
       "url": "https://www.youtube.com/watch?v=N9lpgFLKqvE",
-      "duration": "PT154S"
+      "duration": "PT154S",
+      "uploadDate": "2018-08-16T05:00:02-07:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ description: "How to execute Uchi Mata in BJJ. Attacking perspective with setup,
 The Uchi Mata (inner thigh throw) is one of judo's most powerful and versatile throwing techniques, highly effective in both gi and no-gi grappling. Translated as 'inner thigh reap,' this technique involves using your inner thigh to sweep your opponent's supporting leg while simultaneously rotating them over your hip. The Uchi Mata is particularly effective against taller opponents or those who stand upright in the clinch, as it exploits their high center of gravity. When executed properly, this throw generates tremendous force and typically results in a direct transition to side control or mount, making it one of the highest-percentage scoring techniques in BJJ competition. The technique requires precise timing, proper kuzushi (off-balancing), and coordinated hip and leg movement. Unlike some throws that rely purely on strength, Uchi Mata is a technical throw that uses rotational momentum and leverage to amplify your power. Its effectiveness has made it a staple in the arsenals of many high-level BJJ competitors who incorporate judo into their standing game.
 
 **From Position**: [[Positions/Clinch]] (Top)
+
+**Other side**: [[Transitions/Uchi Mata/Defender|Uchi Mata as the defender]] · **Both sides**: [[Transitions/Uchi Mata|Uchi Mata]]
 
 </section>
 

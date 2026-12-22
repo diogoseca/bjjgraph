@@ -191,7 +191,8 @@ description: "Execute the Rear Triangle to Armbar transition with precision. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/47YDP98Ostc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/47YDP98Ostc",
       "url": "https://www.youtube.com/watch?v=47YDP98Ostc",
-      "duration": "PT156S"
+      "duration": "PT156S",
+      "uploadDate": "2020-04-03T16:34:10-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Execute the Rear Triangle to Armbar transition with precision. Ste
 As the attacker executing the Rear Triangle to Armbar transition, your objective is to convert existing back triangle control into a high-percentage armbar by exploiting the trapped arm. This transition is initiated when the opponent successfully defends the rear triangle choke, typically by tucking their chin or fighting your grip access to the neck. Rather than burning energy fighting for a choke that has been neutralized, you redirect your attack toward the trapped arm which is already isolated inside the triangle structure. The transition requires precise sequencing: securing wrist control, pivoting your hips from a posterior choking angle to a perpendicular armbar angle, swinging your leg over the opponent's face, and establishing the classic armbar control configuration. The key insight is that the rear triangle has already done most of the work by trapping the arm - you simply need to change the angle of attack from neck to elbow.
 
 **From Position**: [[Positions/Triangle Control/Rear Triangle]] (Top)
+
+**Other side**: [[Transitions/Rear Triangle to Armbar/Defender|Rear Triangle to Armbar as the defender]] · **Both sides**: [[Transitions/Rear Triangle to Armbar|Rear Triangle to Armbar]]
 
 </section>
 

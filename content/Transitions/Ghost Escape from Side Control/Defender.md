@@ -173,7 +173,8 @@ description: "Defend the Ghost Escape to guard from side control top. Recognitio
       "thumbnailUrl": "https://i.ytimg.com/vi/uxXAQgtNzgY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uxXAQgtNzgY?start=39",
       "url": "https://www.youtube.com/watch?v=uxXAQgtNzgY",
-      "duration": "PT285S"
+      "duration": "PT285S",
+      "uploadDate": "2026-08-25T13:02:56-07:00"
     }
   ]
 }
@@ -188,6 +189,8 @@ description: "Defend the Ghost Escape to guard from side control top. Recognitio
 Defending the Ghost Escape to open guard means preventing the bottom player from threading their knee through during the turning escape and recovering guard directly. As the top player, your primary advantage is that this variant requires more precise mechanics than the standard ghost escape to turtle, meaning there are more points of failure you can exploit. The bottom player needs their near-side frame, a specific weight distribution where your hips are light, and enough space during the turn to drive their knee between the bodies. Your defensive strategy centers on maintaining heavy hip-to-hip contact to deny the rotation space, recognizing the turn initiation within the first fraction of a second, and either preventing the turn entirely or following it so closely that the knee thread is impossible and they default to turtle. The key insight is that denying the knee insertion is as valuable as stopping the turn completely, because forcing them to turtle instead of guard puts them in a position where you can attack their back.
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Bottom)
+
+**Other side**: [[Transitions/Ghost Escape from Side Control/Attacker|Ghost Escape from Side Control as the attacker]] · **Both sides**: [[Transitions/Ghost Escape from Side Control|Ghost Escape from Side Control]]
 
 </section>
 

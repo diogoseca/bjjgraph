@@ -171,7 +171,8 @@ description: "Master Headquarters Position in BJJ. Strategic passing control pos
       "thumbnailUrl": "https://i.ytimg.com/vi/aWgHbWcaEpQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aWgHbWcaEpQ",
       "url": "https://www.youtube.com/watch?v=aWgHbWcaEpQ",
-      "duration": "PT325S"
+      "duration": "PT325S",
+      "uploadDate": "2023-07-13T13:11:19-07:00"
     }
   ]
 }
@@ -191,6 +192,8 @@ Headquarters Position is a fundamental guard passing control position where the 
 Headquarters offers a systematic approach to bypassing various guard configurations by controlling one of the opponent's legs while establishing triangulated base structure. From this position, the passer can flow seamlessly between knee slice, long step, smash pass, and leg weave variations, making it one of the most versatile positions in contemporary guard passing systems. The position's effectiveness stems from its ability to compress infinite guard passing complexity into finite if-then decision sequences.
 
 This position represents a fundamental evolution in guard passing theory, moving away from commitment-heavy explosive passes toward measured, reactive approaches that maintain safety while threatening multiple directions simultaneously. The passer can probe defenses methodically, returning to headquarters between attempts rather than overcommitting to single directions, creating grinding systematic pressure that exhausts defensive options over time.
+
+**Other side**: [[Positions/Headquarters Position/Bottom|Headquarters Position from the bottom]] · **Both sides**: [[Positions/Headquarters Position|Headquarters Position]]
 
 </section>
 

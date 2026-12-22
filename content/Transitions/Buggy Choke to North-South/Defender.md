@@ -157,7 +157,8 @@ description: "Buggy Choke to North-South (defender): Use safe shoulder and hip f
       "thumbnailUrl": "https://i.ytimg.com/vi/2EZfzJb_-tA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2EZfzJb_-tA",
       "url": "https://www.youtube.com/watch?v=2EZfzJb_-tA",
-      "duration": "PT24S"
+      "duration": "PT24S",
+      "uploadDate": "2020-04-18T06:20:35-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Buggy Choke to North-South (defender): Use safe shoulder and hip f
       "thumbnailUrl": "https://i.ytimg.com/vi/y5bnvzVyRgM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/y5bnvzVyRgM",
       "url": "https://www.youtube.com/watch?v=y5bnvzVyRgM",
-      "duration": "PT11S"
+      "duration": "PT11S",
+      "uploadDate": "2016-10-05T13:45:20-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Buggy Choke to North-South (defender): Use safe shoulder and hip f
       "thumbnailUrl": "https://i.ytimg.com/vi/XaLBmGnHm78/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XaLBmGnHm78",
       "url": "https://www.youtube.com/watch?v=XaLBmGnHm78",
-      "duration": "PT37S"
+      "duration": "PT37S",
+      "uploadDate": "2022-09-13T21:10:47-07:00"
     }
   ]
 }
@@ -200,6 +203,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 The Buggy holder shortens the loop with shoulder pressure toward the hip, not by wrenching the foot. If the loop is lost, stop chasing it and make a framed hip escape while the opponent circles, keeping the knees available to return inside.
 
 **Opponent's Starting Position**: [[Positions/Buggy Choke]] (Top)
+
+**Other side**: [[Transitions/Buggy Choke to North-South/Attacker|Buggy Choke to North-South as the attacker]] · **Both sides**: [[Transitions/Buggy Choke to North-South|Buggy Choke to North-South]]
 
 </section>
 

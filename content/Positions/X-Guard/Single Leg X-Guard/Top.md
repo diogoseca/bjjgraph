@@ -170,7 +170,8 @@ description: "Master Single Leg X-Guard Top in BJJ. Control, pass, and attack fr
       "thumbnailUrl": "https://i.ytimg.com/vi/AQbJMBiWYfU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AQbJMBiWYfU",
       "url": "https://www.youtube.com/watch?v=AQbJMBiWYfU",
-      "duration": "PT140S"
+      "duration": "PT140S",
+      "uploadDate": "2022-09-22T05:49:52-07:00"
     }
   ]
 }
@@ -183,6 +184,8 @@ description: "Master Single Leg X-Guard Top in BJJ. Control, pass, and attack fr
 <section id="overview" class="content-section">
 
 Single Leg X-Guard Top represents the controlling position when facing an opponent who has established Single Leg X Guard on you. From this position, the top player must navigate the complexities of leg entanglement defense while maintaining balance and working toward passing opportunities. The position requires understanding proper base mechanics, strategic weight distribution, and systematic approaches to neutralizing the bottom player's sweeping threats. Unlike many guard passing scenarios, SLX Top demands specific technical responses due to the nature of the leg entanglement and the powerful sweeping mechanics available from the bottom position. The modern game has evolved significantly in how top players approach this position, with systematic methods emerging from elite competitors. The key to success lies in understanding the hierarchy of controls—managing the opponent's grips, maintaining proper base alignment, and creating passing opportunities through strategic pressure application. Top players must be aware of the constant threat of sweeps, leg attacks, and transitions to other guard systems, making this position both technically demanding and strategically complex. Successful navigation of SLX Top position requires balancing defensive awareness with offensive intent. The top player must simultaneously defend against immediate sweeping threats while advancing their position toward guard passing or securing dominant control. This dual mandate makes Single Leg X-Guard Top a critical position in the modern BJJ game, particularly in no-gi competition where leg entanglements play a central role in contemporary strategy.
+
+**Other side**: [[Positions/X-Guard/Single Leg X-Guard/Bottom|Single Leg X-Guard from the bottom]] · **Both sides**: [[Positions/X-Guard/Single Leg X-Guard|Single Leg X-Guard]]
 
 </section>
 

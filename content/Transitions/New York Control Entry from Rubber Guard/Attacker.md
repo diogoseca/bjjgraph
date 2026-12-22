@@ -191,7 +191,8 @@ description: "How to execute the New York Control entry from Rubber Guard in BJJ
       "thumbnailUrl": "https://i.ytimg.com/vi/wUDqbU2jwxg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wUDqbU2jwxg?start=82",
       "url": "https://www.youtube.com/watch?v=wUDqbU2jwxg",
-      "duration": "PT278S"
+      "duration": "PT278S",
+      "uploadDate": "2008-09-23T17:37:28-07:00"
     }
   ]
 }
@@ -208,6 +209,8 @@ From the attacker's perspective, the New York Control entry from Rubber Guard is
 Timing is everything. The cleanest entry happens when the opponent's posture is already broken and their head is below their hip line, because raising your leg in that window meets no posture resistance. If you try to walk the leg up against a posturing opponent you simply feed them the space to extract the trapped arm. Read the posture first, commit the leg-walk second, and lock the overhook deep the instant the shin clears the shoulder. Once locked, you are immediately in finishing range for gogoplata, triangle, and omoplata, so the entry should flow without pause into your first submission threat to deny the opponent any chance to defend the new configuration.
 
 **From Position**: [[Positions/Rubber Guard]] (Bottom)
+
+**Other side**: [[Transitions/New York Control Entry from Rubber Guard/Defender|New York Control Entry from Rubber Guard as the defender]] · **Both sides**: [[Transitions/New York Control Entry from Rubber Guard|New York Control Entry from Rubber Guard]]
 
 </section>
 

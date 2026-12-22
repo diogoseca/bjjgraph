@@ -170,7 +170,8 @@ description: "Master Lasso Guard from bottom position. Learn sweep mechanics, su
       "thumbnailUrl": "https://i.ytimg.com/vi/ZPfD3rgEYmM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZPfD3rgEYmM",
       "url": "https://www.youtube.com/watch?v=ZPfD3rgEYmM",
-      "duration": "PT1045S"
+      "duration": "PT1045S",
+      "uploadDate": "2025-08-09T16:49:20-07:00"
     }
   ]
 }
@@ -195,6 +196,8 @@ Submission opportunities emerge naturally from proper positioning. As the oppone
 Defensive awareness remains essential even from this controlling position. Common counters include the opponent stepping over the lasso leg, driving their knee through to smash passing, or using aggressive stacking pressure. Recognizing these passing attempts early allows you to transition to retention strategies or alternative guard positions before losing the position completely. The ability to abandon the lasso when necessary and recover to other guard systems separates intermediate practitioners from advanced competitors.
 
 Training Lasso Guard Bottom develops several fundamental skills that transfer across multiple guard positions: grip endurance, hip mobility, off-balancing timing, and the ability to maintain control while remaining mobile. These attributes make Lasso Guard valuable not just as an isolated position, but as a foundational element in developing comprehensive open guard systems.
+
+**Other side**: [[Positions/Lasso Guard/Top|Lasso Guard from the top]] · **Both sides**: [[Positions/Lasso Guard|Lasso Guard]]
 
 </section>
 

@@ -192,6 +192,8 @@ Executing the hip escape from crucifix requires precise understanding of how lat
 
 **From Position**: [[Positions/Crucifix]] (Bottom)
 
+**Other side**: [[Transitions/Hip Escape from Crucifix/Defender|Hip Escape from Crucifix as the defender]] · **Both sides**: [[Transitions/Hip Escape from Crucifix|Hip Escape from Crucifix]]
+
 </section>
 
 

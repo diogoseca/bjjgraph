@@ -191,7 +191,8 @@ description: "Attack with the Kimura from S Mount in BJJ. Step-by-step execution
       "thumbnailUrl": "https://i.ytimg.com/vi/rN4ZoExf5N0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rN4ZoExf5N0",
       "url": "https://www.youtube.com/watch?v=rN4ZoExf5N0",
-      "duration": "PT138S"
+      "duration": "PT138S",
+      "uploadDate": "2014-02-04T22:50:52-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Attack with the Kimura from S Mount in BJJ. Step-by-step execution
       "thumbnailUrl": "https://i.ytimg.com/vi/nH4ly3vk7WI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nH4ly3vk7WI",
       "url": "https://www.youtube.com/watch?v=nH4ly3vk7WI",
-      "duration": "PT24S"
+      "duration": "PT24S",
+      "uploadDate": "2019-09-10T10:38:54-07:00"
     }
   ]
 }
@@ -217,6 +219,8 @@ Attacking with the Kimura from S Mount leverages the perpendicular body angle an
 
 **From Position**: [[Positions/Mount/S Mount]] (Top)
 
+
+**Other side**: [[Submissions/Kimura/from S Mount/Defender|Kimura from S Mount as the defender]] · **Both sides**: [[Submissions/Kimura/from S Mount|Kimura from S Mount]]
 
 </section>
 

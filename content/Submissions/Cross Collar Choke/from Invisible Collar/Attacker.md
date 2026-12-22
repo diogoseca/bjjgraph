@@ -185,7 +185,8 @@ description: "Cross Collar Choke from Invisible Collar (attacker): Keep the oppo
       "thumbnailUrl": "https://i.ytimg.com/vi/km9506KvIJg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/km9506KvIJg",
       "url": "https://www.youtube.com/watch?v=km9506KvIJg",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2023-10-28T14:48:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Cross Collar Choke from Invisible Collar (attacker): Keep the oppo
       "thumbnailUrl": "https://i.ytimg.com/vi/KE4ulYBSmjY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KE4ulYBSmjY",
       "url": "https://www.youtube.com/watch?v=KE4ulYBSmjY",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2023-06-06T06:23:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "Cross Collar Choke from Invisible Collar (attacker): Keep the oppo
       "thumbnailUrl": "https://i.ytimg.com/vi/pe4jLWTzpSE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pe4jLWTzpSE",
       "url": "https://www.youtube.com/watch?v=pe4jLWTzpSE",
-      "duration": "PT122S"
+      "duration": "PT122S",
+      "uploadDate": "2021-08-23T10:00:25-07:00"
     }
   ]
 }
@@ -227,6 +230,8 @@ The collar must be used as a controlled choking surface, never to grind the face
 
 **From Position**: [[Positions/Rubber Guard/Invisible Collar]] (Bottom)
 
+
+**Other side**: [[Submissions/Cross Collar Choke/from Invisible Collar/Defender|Cross Collar Choke from Invisible Collar as the defender]] · **Both sides**: [[Submissions/Cross Collar Choke/from Invisible Collar|Cross Collar Choke from Invisible Collar]]
 
 </section>
 

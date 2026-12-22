@@ -165,7 +165,8 @@ description: "Complete defensive guide against the Toreando Pass from De La Riva
       "thumbnailUrl": "https://i.ytimg.com/vi/Ad4250mBWKc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ad4250mBWKc",
       "url": "https://www.youtube.com/watch?v=Ad4250mBWKc",
-      "duration": "PT84S"
+      "duration": "PT84S",
+      "uploadDate": "2019-03-15T06:46:46-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Complete defensive guide against the Toreando Pass from De La Riva
 Defending the Toreando Pass from De La Riva Guard requires understanding the attacker's three-phase sequence and developing specific countermeasures for each phase. The first defensive priority is grip retention: maintaining the ankle grip and DLR hook tension makes the toreando structurally impossible, so aggressive grip fighting to preserve these controls is the foundation of all defense. When grips are broken and the hook is cleared, the defender must transition immediately to secondary guard positions rather than attempting to re-establish DLR under compromised conditions. The most effective defenders treat the toreando attempt as an opportunity to transition to X-Guard, Single Leg X, or butterfly guard rather than fighting to maintain a weakened DLR structure. Understanding that the attacker's commitment to lateral movement creates predictable angles allows the defender to time counter-sweeps and guard transitions that exploit the passer's momentum.
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard]] (Top)
+
+**Other side**: [[Transitions/Toreando Pass from De La Riva/Attacker|Toreando Pass from De La Riva as the attacker]] · **Both sides**: [[Transitions/Toreando Pass from De La Riva|Toreando Pass from De La Riva]]
 
 </section>
 

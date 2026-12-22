@@ -166,7 +166,8 @@ description: "How to defend against Kosoto Gake in BJJ. Recognition cues, defens
       "thumbnailUrl": "https://i.ytimg.com/vi/rLb8zS7GQpg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rLb8zS7GQpg?start=37",
       "url": "https://www.youtube.com/watch?v=rLb8zS7GQpg",
-      "duration": "PT166S"
+      "duration": "PT166S",
+      "uploadDate": "2024-12-26T16:43:39-08:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ description: "How to defend against Kosoto Gake in BJJ. Recognition cues, defens
 Defending Kosoto Gake requires early recognition and immediate action because the throw's simplicity means it executes quickly once committed. The defender's primary objective is to deny the two essential conditions for the throw: rearward weight loading on the target leg and close upper body control by the attacker. Because Kosoto Gake relies on a force couple between the upper body pull and leg reap, disrupting either component neutralizes the entire technique. The most effective defensive window is during the setup phase before the attacker positions their reaping leg. Once the reap begins, defensive options narrow significantly but recovery is still possible through proper base adjustment and counter-pressure. Understanding Kosoto Gake defense is essential for any practitioner who engages in standup exchanges, as it is one of the most commonly attempted throws in BJJ competition due to its accessibility and reliability.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Kosoto Gake/Attacker|Kosoto Gake as the attacker]] · **Both sides**: [[Transitions/Kosoto Gake|Kosoto Gake]]
 
 </section>
 

@@ -171,7 +171,8 @@ description: "How to defend against Rubber Guard Clear to Pass in BJJ. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/E3sCfrFKJDE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/E3sCfrFKJDE",
       "url": "https://www.youtube.com/watch?v=E3sCfrFKJDE",
-      "duration": "PT158S"
+      "duration": "PT158S",
+      "uploadDate": "2019-11-10T14:24:18-08:00"
     }
   ]
 }
@@ -186,6 +187,8 @@ description: "How to defend against Rubber Guard Clear to Pass in BJJ. Recogniti
 Defending against the Rubber Guard Clear to Pass means you are the bottom player working to maintain your Rubber Guard control while your opponent systematically attempts to extract their arm, recover posture, and pass to Side Control. Your primary objective is to prevent the escape sequence from progressing through its stages by maintaining the structural integrity of your leg configuration and arm isolation. The defender holds significant mechanical advantage in the early stages because the Rubber Guard system is designed to punish the exact movements the top player must make to escape. Every phase of their escape creates a vulnerability you can exploit: arm extraction opens triangle entries, distance creation enables omoplata rotation, and posture recovery attempts expose the arm for deeper control. Your defensive strategy centers on recognizing which phase of the escape the opponent has reached and deploying the appropriate counter before they complete the next step. Timing is critical - the moment the opponent begins addressing your leg control is your highest-percentage window for transitioning to a triangle or advancing through the Rubber Guard positional hierarchy. Maintaining calm grip fighting and controlled hip engagement prevents the escape from gaining momentum, while reactive submission entries capitalize on the openings each escape phase necessarily creates.
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard]] (Top)
+
+**Other side**: [[Transitions/Rubber Guard Clear to Pass/Attacker|Rubber Guard Clear to Pass as the attacker]] · **Both sides**: [[Transitions/Rubber Guard Clear to Pass|Rubber Guard Clear to Pass]]
 
 </section>
 

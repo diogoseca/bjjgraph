@@ -191,7 +191,8 @@ description: "Complete guide to executing the Knee Slide from Combat Base. Step-
       "thumbnailUrl": "https://i.ytimg.com/vi/yPxcNpuyr0w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yPxcNpuyr0w",
       "url": "https://www.youtube.com/watch?v=yPxcNpuyr0w",
-      "duration": "PT143S"
+      "duration": "PT143S",
+      "uploadDate": "2022-08-02T15:59:59-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete guide to executing the Knee Slide from Combat Base. Step-
 Executing the Knee Slide from Combat Base requires understanding the biomechanical relationship between crossface pressure, underhook control, and diagonal knee placement. The attacker's primary objective is to drive the lead knee across the opponent's thigh line while maintaining heavy upper body control that prevents the bottom player from creating defensive angles. Success depends on proper timing of the weight transfer from combat base to the cutting position, coordinated upper and lower body movement, and the ability to read and react to defensive responses in real time. The technique rewards patience and methodical pressure over explosive speed, making it accessible to practitioners of all body types while remaining effective at the highest competitive levels. The crossface-knee cut combination creates a mechanical vise that channels the passer's entire body weight through the cutting line, making it one of the most difficult passes to stop once properly initiated.
 
 **From Position**: [[Positions/Combat Base]] (Top)
+
+**Other side**: [[Transitions/Knee Slide from Combat Base/Defender|Knee Slide from Combat Base as the defender]] · **Both sides**: [[Transitions/Knee Slide from Combat Base|Knee Slide from Combat Base]]
 
 </section>
 

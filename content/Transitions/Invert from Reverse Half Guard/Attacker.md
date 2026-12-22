@@ -186,6 +186,8 @@ As the bottom player in reverse half guard, the inversion is your primary rotati
 
 **From Position**: [[Positions/Half Guard/Reverse Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Invert from Reverse Half Guard/Defender|Invert from Reverse Half Guard as the defender]] · **Both sides**: [[Transitions/Invert from Reverse Half Guard|Invert from Reverse Half Guard]]
+
 </section>
 
 

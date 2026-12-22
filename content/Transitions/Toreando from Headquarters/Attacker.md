@@ -191,7 +191,8 @@ description: "Complete guide to executing the Toreando pass from Headquarters Po
       "thumbnailUrl": "https://i.ytimg.com/vi/nGAhAmeQHYk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nGAhAmeQHYk",
       "url": "https://www.youtube.com/watch?v=nGAhAmeQHYk",
-      "duration": "PT401S"
+      "duration": "PT401S",
+      "uploadDate": "2016-10-14T23:14:58-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete guide to executing the Toreando pass from Headquarters Po
 The Toreando from Headquarters rewards the passer who can read distance-creation reactions and convert them into explosive lateral passing. From the established headquarters position with one leg already controlled, the passer transitions to bilateral leg grips and redirects the opponent's legs laterally while stepping around them to achieve side control. The technique demands coordinated timing between the leg push and the lateral hip movement, precise grip placement at the knee line, and immediate upper body consolidation upon clearing the legs. Unlike pressure passes that grind through defensive structures, the Toreando exploits the space the bottom player creates, making it the essential speed-pass complement in any systematic headquarters-based passing system.
 
 **From Position**: [[Positions/Headquarters Position]] (Top)
+
+**Other side**: [[Transitions/Toreando from Headquarters/Defender|Toreando from Headquarters as the defender]] · **Both sides**: [[Transitions/Toreando from Headquarters|Toreando from Headquarters]]
 
 </section>
 

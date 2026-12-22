@@ -185,7 +185,8 @@ description: "How to execute North-South Escape in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/XaLBmGnHm78/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XaLBmGnHm78",
       "url": "https://www.youtube.com/watch?v=XaLBmGnHm78",
-      "duration": "PT36S"
+      "duration": "PT36S",
+      "uploadDate": "2022-09-13T21:10:47-07:00"
     }
   ]
 }
@@ -200,6 +201,8 @@ description: "How to execute North-South Escape in BJJ. Attacking perspective wi
 From the escapee's perspective, north-south bottom is a race against fatigue and rising submission danger: the longer you stay flat under the top player's chest, the more breathing degrades and the more openings appear for the north-south choke, kimura, and armbar. Your job is to convert that pressure into structure by framing on the hips and shoulders, manufacturing space with a committed bridge, and turning to your side so a knee can wedge between the bodies. The escape is sequential, not explosive - frames first, then space, then bridge, then turn, then knee, then guard - and rushing any stage hands control back to the top player. Read their weight shifts and grip changes as your timing cues, since every adjustment they make to attack or advance briefly lightens the pressure you need to move against.
 
 **From Position**: [[Positions/North-South]] (Bottom)
+
+**Other side**: [[Transitions/North-South Escape/Defender|North-South Escape as the defender]] · **Both sides**: [[Transitions/North-South Escape|North-South Escape]]
 
 </section>
 

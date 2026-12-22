@@ -185,7 +185,8 @@ description: "How to execute Roll to Turtle in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/2JqWevrJGmc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2JqWevrJGmc",
       "url": "https://www.youtube.com/watch?v=2JqWevrJGmc",
-      "duration": "PT20S"
+      "duration": "PT20S",
+      "uploadDate": "2020-03-20T03:15:32-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Roll to Turtle in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/ecYTns1riDM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ecYTns1riDM",
       "url": "https://www.youtube.com/watch?v=ecYTns1riDM",
-      "duration": "PT94S"
+      "duration": "PT94S",
+      "uploadDate": "2015-04-06T20:50:07-07:00"
     }
   ]
 }
@@ -214,6 +216,8 @@ The strategic value of this escape lies in its reliability when the opponent has
 Timing is critical for this technique - the roll must be explosive enough to create separation but controlled enough to immediately establish the tight defensive turtle structure with elbows to knees and chin tucked. Executing this escape too slowly allows the opponent to follow and establish back control with hooks, negating the escape entirely.
 
 **From Position**: [[Positions/Side Control]] (Bottom)
+
+**Other side**: [[Transitions/Roll to Turtle/Defender|Roll to Turtle as the defender]] · **Both sides**: [[Transitions/Roll to Turtle|Roll to Turtle]]
 
 </section>
 

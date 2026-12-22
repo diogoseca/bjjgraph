@@ -165,7 +165,8 @@ description: "Defend and escape the Triangle Choke from Open Guard. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/86HW-HEhWas/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/86HW-HEhWas",
       "url": "https://www.youtube.com/watch?v=86HW-HEhWas",
-      "duration": "PT124S"
+      "duration": "PT124S",
+      "uploadDate": "2015-03-30T22:55:50-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend and escape the Triangle Choke from Open Guard. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/XE7KCUjLpqg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XE7KCUjLpqg",
       "url": "https://www.youtube.com/watch?v=XE7KCUjLpqg",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2023-06-25T06:30:22-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Defend and escape the Triangle Choke from Open Guard. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/DLmrzSs1hWI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DLmrzSs1hWI",
       "url": "https://www.youtube.com/watch?v=DLmrzSs1hWI",
-      "duration": "PT23S"
+      "duration": "PT23S",
+      "uploadDate": "2020-01-30T16:28:24-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +198,8 @@ description: "Defend and escape the Triangle Choke from Open Guard. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/Z-CsRn4K0vg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Z-CsRn4K0vg",
       "url": "https://www.youtube.com/watch?v=Z-CsRn4K0vg",
-      "duration": "PT48S"
+      "duration": "PT48S",
+      "uploadDate": "2022-08-03T09:02:42-07:00"
     }
   ]
 }
@@ -211,6 +215,8 @@ Defending the Triangle from Open Guard requires early recognition of the setup c
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Triangle Choke/from Open Guard/Attacker|Triangle Choke from Open Guard as the attacker]] · **Both sides**: [[Submissions/Triangle Choke/from Open Guard|Triangle Choke from Open Guard]]
 
 </section>
 

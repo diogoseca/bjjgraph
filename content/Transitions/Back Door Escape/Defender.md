@@ -162,6 +162,8 @@ The most critical defensive principle is hip positioning. Your hips must remain 
 
 **Opponent's Starting Position**: [[Positions/Darce Control]] (Bottom)
 
+**Other side**: [[Transitions/Back Door Escape/Attacker|Back Door Escape as the attacker]] · **Both sides**: [[Transitions/Back Door Escape|Back Door Escape]]
+
 </section>
 
 

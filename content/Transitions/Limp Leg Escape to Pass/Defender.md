@@ -162,6 +162,8 @@ Your defensive framework centers on three priorities: maintaining the lockdown f
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Electric Chair]] (Top)
 
+**Other side**: [[Transitions/Limp Leg Escape to Pass/Attacker|Limp Leg Escape to Pass as the attacker]] · **Both sides**: [[Transitions/Limp Leg Escape to Pass|Limp Leg Escape to Pass]]
+
 </section>
 
 

@@ -164,7 +164,8 @@ description: "Defensive trapped-leg position where the opponent controls your le
       "thumbnailUrl": "https://i.ytimg.com/vi/JSOM86_1lRo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JSOM86_1lRo",
       "url": "https://www.youtube.com/watch?v=JSOM86_1lRo",
-      "duration": "PT111S"
+      "duration": "PT111S",
+      "uploadDate": "2021-12-01T10:11:26-08:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Inside Ashi-Garami Bottom is the defensive perspective of the position, where yo
 From this position the defensive priorities are non-negotiable and ordered: protect the heel by keeping your knee bent and rotating your heel toward your own hip, deny knee-line exposure so the opponent cannot align a finishing heel hook, and then work to extract the trapped leg or clear the entanglement. These escapes hinge on getting your free foot onto the opponent's hip to frame and create the space needed to slide the trapped knee free, while a technical stand-up or backside re-guard can neutralize the threat when extraction stalls.
 
 This position is one of the more dangerous defensive scenarios in modern no-gi grappling because catastrophic knee damage can occur within seconds if the opponent secures the heel and applies rotation. Calm, systematic defense beats explosive panic: thrashing against a secured heel grip feeds the very rotation that finishes the lock. Understanding Inside Ashi-Garami from the bottom is essential for anyone training leg locks safely, and the escapes here transfer directly to defending saddle, 50-50, and outside ashi.
+
+**Other side**: [[Positions/Ashi Garami/Inside Ashi-Garami/Top|Inside Ashi-Garami from the top]] · **Both sides**: [[Positions/Ashi Garami/Inside Ashi-Garami|Inside Ashi-Garami]]
 
 </section>
 

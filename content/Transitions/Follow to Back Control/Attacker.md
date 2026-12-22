@@ -184,6 +184,8 @@ Success depends on three sequential priorities: follow with hips to eliminate sp
 
 **From Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
+**Other side**: [[Transitions/Follow to Back Control/Defender|Follow to Back Control as the defender]] · **Both sides**: [[Transitions/Follow to Back Control|Follow to Back Control]]
+
 </section>
 
 

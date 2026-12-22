@@ -186,6 +186,8 @@ As the attacker executing this counter, you are the top player who recognizes th
 
 **From Position**: [[Positions/Matrix]] (Top)
 
+**Other side**: [[Transitions/Matrix to Back Control/Defender|Matrix to Back Control as the defender]] · **Both sides**: [[Transitions/Matrix to Back Control|Matrix to Back Control]]
+
 </section>
 
 

@@ -191,7 +191,8 @@ description: "Complete attacker guide to the standing guard pass in BJJ. Master 
       "thumbnailUrl": "https://i.ytimg.com/vi/yXNfYoZszss/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yXNfYoZszss",
       "url": "https://www.youtube.com/watch?v=yXNfYoZszss",
-      "duration": "PT11S"
+      "duration": "PT11S",
+      "uploadDate": "2016-02-15T00:23:40-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Complete attacker guide to the standing guard pass in BJJ. Master 
       "thumbnailUrl": "https://i.ytimg.com/vi/SHZxXkY9p1s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SHZxXkY9p1s",
       "url": "https://www.youtube.com/watch?v=SHZxXkY9p1s",
-      "duration": "PT112S"
+      "duration": "PT112S",
+      "uploadDate": "2019-05-05T03:29:19-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Complete attacker guide to the standing guard pass in BJJ. Master 
       "thumbnailUrl": "https://i.ytimg.com/vi/CgpkrPRotcg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CgpkrPRotcg",
       "url": "https://www.youtube.com/watch?v=CgpkrPRotcg",
-      "duration": "PT153S"
+      "duration": "PT153S",
+      "uploadDate": "2023-08-15T04:30:04-07:00"
     }
   ]
 }
@@ -226,6 +229,8 @@ description: "Complete attacker guide to the standing guard pass in BJJ. Master 
 Executing the standing guard pass requires systematic progression through four distinct phases: grip neutralization, leg control establishment, directional commitment, and position consolidation. The passer must maintain an athletic upright stance with weight distributed through the balls of their feet while fighting for dominant grips on the guard player's legs, pants, or hips. The critical skill is reading the guard player's defensive structure to identify which side presents the weakest retention, then committing decisively to that direction with enough speed and pressure to overwhelm their adjustment capacity. Throughout the pass, the attacker must maintain awareness of sweep threats and adjust weight distribution to prevent being off-balanced during the commitment phase. Mastery comes from developing the ability to chain directional changes and passing styles together, creating cascading dilemmas that force the guard player into increasingly compromised defensive positions.
 
 **From Position**: [[Positions/Standing Guard]] (Top)
+
+**Other side**: [[Transitions/Guard Pass from Standing Guard/Defender|Guard Pass from Standing Guard as the defender]] · **Both sides**: [[Transitions/Guard Pass from Standing Guard|Guard Pass from Standing Guard]]
 
 </section>
 

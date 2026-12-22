@@ -191,7 +191,8 @@ description: "Learn to finish the Rear Naked Choke from Rodeo Ride. Step-by-step
       "thumbnailUrl": "https://i.ytimg.com/vi/8tdVE2zgjXw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8tdVE2zgjXw?start=34",
       "url": "https://www.youtube.com/watch?v=8tdVE2zgjXw",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2020-07-16T12:59:10-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Executing the Rear Naked Choke from Rodeo Ride requires integrating positional c
 
 **From Position**: [[Positions/Rodeo Ride]] (Top)
 
+
+**Other side**: [[Submissions/Rear Naked Choke/from Rodeo/Defender|Rear Naked Choke from Rodeo as the defender]] · **Both sides**: [[Submissions/Rear Naked Choke/from Rodeo|Rear Naked Choke from Rodeo]]
 
 </section>
 

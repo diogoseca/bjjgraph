@@ -191,7 +191,8 @@ description: "Execute the complete bridge-and-roll reversal from scarf hold bott
       "thumbnailUrl": "https://i.ytimg.com/vi/NBBNLMCFvWM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NBBNLMCFvWM",
       "url": "https://www.youtube.com/watch?v=NBBNLMCFvWM",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2021-10-06T03:09:17-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Execute the complete bridge-and-roll reversal from scarf hold bott
 The bridge-and-roll reversal from scarf hold bottom is executed by the bottom player who must coordinate three control points before committing to an all-or-nothing explosive bridge. The attacker's challenge is overcoming the perpendicular weight distribution of kesa gatame, which eliminates lateral shrimping as a viable escape method. Instead, the bottom player systematically compromises the top player's base by trapping their head-wrapping arm across the chest, hooking their near leg at the ankle, and then generating maximum hip extension at a 45-degree angle toward the top player's back. Unlike the partial bridge escape that targets guard recovery, this technique aims for a complete position reversal, rolling the opponent entirely over their shoulder and following through to land inside their closed guard on top. Success demands patience in establishing control points, recognition of optimal timing windows, and total commitment to the explosive bridge without hesitation.
 
 **From Position**: [[Positions/Side Control/Kesa Gatame]] (Bottom)
+
+**Other side**: [[Transitions/Bridge from Kesa Gatame/Defender|Bridge from Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Bridge from Kesa Gatame|Bridge from Kesa Gatame]]
 
 </section>
 

@@ -51,7 +51,8 @@ description: "Master the Escape Body Lock in BJJ. Complete guide to breaking loc
       "thumbnailUrl": "https://i.ytimg.com/vi/Fxpu62evbwk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Fxpu62evbwk",
       "url": "https://www.youtube.com/watch?v=Fxpu62evbwk",
-      "duration": "PT44S"
+      "duration": "PT44S",
+      "uploadDate": "2021-03-09T19:49:56-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Escape Body Lock in BJJ. Complete guide to breaking loc
       "thumbnailUrl": "https://i.ytimg.com/vi/2VCyaassiRI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2VCyaassiRI",
       "url": "https://www.youtube.com/watch?v=2VCyaassiRI",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2022-02-20T18:53:01-08:00"
     }
   ]
 }

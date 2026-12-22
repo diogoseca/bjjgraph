@@ -165,7 +165,8 @@ description: "Defensive strategies against the Rear Clinch to Body Lock transiti
       "thumbnailUrl": "https://i.ytimg.com/vi/aW0nNv2UWh0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aW0nNv2UWh0",
       "url": "https://www.youtube.com/watch?v=aW0nNv2UWh0",
-      "duration": "PT170S"
+      "duration": "PT170S",
+      "uploadDate": "2023-01-04T21:42:48-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defensive strategies against the Rear Clinch to Body Lock transiti
 As the defender facing the Rear Clinch to Body Lock conversion, your situation escalates from already disadvantageous to potentially critical if the body lock is established. The seatbelt configuration, while controlling, leaves the attacker's arms split between upper and lower body, creating natural defensive handles. Once the body lock unifies both arms around your waist, your escape options narrow dramatically and the attacker gains access to high-percentage takedowns including mat returns and lifts. Your primary defensive objective is to prevent the body lock from being established by exploiting the transition window where the attacker's grip is at its weakest. Recognizing the early signs of the grip conversion and responding with immediate hand fighting, space creation, or positional counters is essential for avoiding the upgraded control. If prevention fails, knowing how to defend from the body lock position itself becomes the secondary priority, with controlled guard pulling often being preferable to being thrown.
 
 **Opponent's Starting Position**: [[Positions/Standing Rear Clinch]] (Top)
+
+**Other side**: [[Transitions/Rear Clinch to Body Lock/Attacker|Rear Clinch to Body Lock as the attacker]] · **Both sides**: [[Transitions/Rear Clinch to Body Lock|Rear Clinch to Body Lock]]
 
 </section>
 

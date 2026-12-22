@@ -185,7 +185,8 @@ description: "How to execute the Loop Choke from Half Guard Top in BJJ. Attackin
       "thumbnailUrl": "https://i.ytimg.com/vi/TcX0ZzZib-I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TcX0ZzZib-I",
       "url": "https://www.youtube.com/watch?v=TcX0ZzZib-I",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2010-06-21T08:41:02-07:00"
     }
   ]
 }
@@ -201,6 +202,8 @@ Executing the Loop Choke from Half Guard Top requires precise collar grip mechan
 
 **From Position**: [[Positions/Half Guard]] (Top)
 
+
+**Other side**: [[Submissions/Loop Choke/from Half Guard/Defender|Loop Choke from Half Guard as the defender]] · **Both sides**: [[Submissions/Loop Choke/from Half Guard|Loop Choke from Half Guard]]
 
 </section>
 

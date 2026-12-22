@@ -191,7 +191,8 @@ description: "How to execute the arm-in guillotine variation from top guillotine
       "thumbnailUrl": "https://i.ytimg.com/vi/8AGCNn4ElSA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8AGCNn4ElSA",
       "url": "https://www.youtube.com/watch?v=8AGCNn4ElSA",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2023-10-10T19:43:31-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute the arm-in guillotine variation from top guillotine
 Executing the arm-in guillotine from top position requires recognizing the trapped-arm configuration and making immediate mechanical adjustments. The key distinction from standard guillotine finishing is the grip angle and wrist positioning—the choking arm must be adjusted to drive the blade of the wrist across the front of the throat while the trapped arm compresses the lateral neck structures. Success depends on maintaining heavy top pressure to prevent the opponent from creating the space needed to extract their arm or posture up, while simultaneously driving the elbow toward the ceiling to maximize bilateral compression through the opponent's own trapped shoulder. The arm-in variation rewards technical precision over brute force—when positioned correctly, the finish requires surprisingly little effort because the opponent's own anatomy does half the work.
 
 **From Position**: [[Positions/Guillotine Control]] (Top)
+
+**Other side**: [[Transitions/Arm in Guillotine Variation/Defender|Arm in Guillotine Variation as the defender]] · **Both sides**: [[Transitions/Arm in Guillotine Variation|Arm in Guillotine Variation]]
 
 </section>
 

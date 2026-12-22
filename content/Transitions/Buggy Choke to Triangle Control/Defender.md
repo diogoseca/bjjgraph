@@ -146,6 +146,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **Opponent's Starting Position**: [[Positions/Buggy Choke]] (Bottom)
 
+**Other side**: [[Transitions/Buggy Choke to Triangle Control/Attacker|Buggy Choke to Triangle Control as the attacker]] · **Both sides**: [[Transitions/Buggy Choke to Triangle Control|Buggy Choke to Triangle Control]]
+
 </section>
 
 

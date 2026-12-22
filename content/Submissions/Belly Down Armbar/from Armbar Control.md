@@ -51,7 +51,8 @@ description: "Master the belly down armbar finish from armbar control in BJJ. Le
       "thumbnailUrl": "https://i.ytimg.com/vi/EdYFELAO6B0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EdYFELAO6B0",
       "url": "https://www.youtube.com/watch?v=EdYFELAO6B0",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2021-12-30T18:16:28-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the belly down armbar finish from armbar control in BJJ. Le
       "thumbnailUrl": "https://i.ytimg.com/vi/9wGAI_8zvBQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9wGAI_8zvBQ",
       "url": "https://www.youtube.com/watch?v=9wGAI_8zvBQ",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2023-09-30T06:38:18-07:00"
     }
   ]
 }

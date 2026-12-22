@@ -185,7 +185,8 @@ description: "How to execute Kimura from Half Guard in BJJ. Attacking perspectiv
       "thumbnailUrl": "https://i.ytimg.com/vi/_sOOFebck4s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_sOOFebck4s",
       "url": "https://www.youtube.com/watch?v=_sOOFebck4s",
-      "duration": "PT231S"
+      "duration": "PT231S",
+      "uploadDate": "2026-03-01T09:00:51-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Kimura from Half Guard in BJJ. Attacking perspectiv
       "thumbnailUrl": "https://i.ytimg.com/vi/dgYwflmcxKk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dgYwflmcxKk",
       "url": "https://www.youtube.com/watch?v=dgYwflmcxKk",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2020-03-01T09:00:07-08:00"
     }
   ]
 }
@@ -211,6 +213,8 @@ The **Kimura from Half Guard** is one of the most versatile shoulder locks in Br
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Kimura/from Half Guard/Defender|Kimura from Half Guard as the defender]] · **Both sides**: [[Submissions/Kimura/from Half Guard|Kimura from Half Guard]]
 
 </section>
 

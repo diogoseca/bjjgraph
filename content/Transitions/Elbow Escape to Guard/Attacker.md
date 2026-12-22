@@ -185,7 +185,8 @@ description: "How to execute Elbow Escape to Guard in BJJ. Step-by-step attackin
       "thumbnailUrl": "https://i.ytimg.com/vi/myIsFYohrNA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/myIsFYohrNA",
       "url": "https://www.youtube.com/watch?v=myIsFYohrNA",
-      "duration": "PT32S"
+      "duration": "PT32S",
+      "uploadDate": "2012-11-15T09:38:31-08:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ The escape works by using your near-side elbow as a wedge against the opponent's
 This technique is particularly valuable because it maintains a defensive posture throughout the escape sequence, minimizing risk of transitioning to worse positions like back control or crucifix. The escape naturally flows into open guard rather than requiring you to fight through multiple transitional positions. For practitioners facing skilled buggy choke attacks, developing proficiency in this escape is essential for building a complete turtle defense system that doesn't rely solely on preventing the initial grip establishment.
 
 **From Position**: [[Positions/Side Control]] (Bottom)
+
+**Other side**: [[Transitions/Elbow Escape to Guard/Defender|Elbow Escape to Guard as the defender]] · **Both sides**: [[Transitions/Elbow Escape to Guard|Elbow Escape to Guard]]
 
 </section>
 

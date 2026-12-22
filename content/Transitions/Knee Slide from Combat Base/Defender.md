@@ -157,7 +157,8 @@ description: "Complete guide to defending the Knee Slide from Combat Base. Early
       "thumbnailUrl": "https://i.ytimg.com/vi/rP8SOouke1s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rP8SOouke1s",
       "url": "https://www.youtube.com/watch?v=rP8SOouke1s",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2019-10-24T08:18:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Complete guide to defending the Knee Slide from Combat Base. Early
       "thumbnailUrl": "https://i.ytimg.com/vi/yiIHeo7NgsE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yiIHeo7NgsE",
       "url": "https://www.youtube.com/watch?v=yiIHeo7NgsE",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2020-02-19T18:15:49-08:00"
     }
   ]
 }
@@ -182,6 +184,8 @@ description: "Complete guide to defending the Knee Slide from Combat Base. Early
 Defending the Knee Slide from Combat Base requires early recognition of the pass initiation and immediate deployment of preventive frames and hip movement. The defender's primary challenge is stopping the knee from crossing the thigh line, as once the cutting knee passes through, recovery becomes exponentially more difficult. Effective defense combines proactive frame placement against the passer's shoulder and hip, timely insertion of knee shield or butterfly hook to block the cutting knee, and continuous hip escape movement that denies the crossface control essential to completing the pass. The defensive hierarchy prioritizes prevention over recovery—stopping the knee slide before it begins is far more energy-efficient than attempting to escape once the knee has already cut across. Defenders who develop sensitivity to the passer's weight shifts and grip changes can shut down the knee slide consistently by deploying the correct counter at the earliest possible moment.
 
 **Opponent's Starting Position**: [[Positions/Combat Base]] (Top)
+
+**Other side**: [[Transitions/Knee Slide from Combat Base/Attacker|Knee Slide from Combat Base as the attacker]] · **Both sides**: [[Transitions/Knee Slide from Combat Base|Knee Slide from Combat Base]]
 
 </section>
 

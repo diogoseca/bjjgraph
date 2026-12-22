@@ -170,7 +170,8 @@ description: "Master inverted guard from bottom perspective. Dynamic defensive p
       "thumbnailUrl": "https://i.ytimg.com/vi/Ez4LvZ2PtRk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ez4LvZ2PtRk",
       "url": "https://www.youtube.com/watch?v=Ez4LvZ2PtRk",
-      "duration": "PT17S"
+      "duration": "PT17S",
+      "uploadDate": "2015-04-03T09:59:19-07:00"
     }
   ]
 }
@@ -183,6 +184,8 @@ description: "Master inverted guard from bottom perspective. Dynamic defensive p
 <section id="overview" class="content-section">
 
 From the bottom perspective, Inverted Guard represents a highly mobile defensive posture that creates unique offensive opportunities through unconventional angles. The practitioner positions themselves upside-down with shoulders and upper back in contact with the mat, weight carefully distributed to avoid neck compression. The legs extend upward toward the opponent, creating defensive frames while maintaining connection through hooks, grips, or foot placement. This position excels at neutralizing pressure passing attempts while simultaneously establishing pathways to back attacks and leg entanglements. The bottom player must maintain constant movement and transitional intent, as static holding in inverted guard leads to energy depletion and increased vulnerability to stack passes. Success from this position requires specific flexibility, developed inversion mechanics, and clear understanding of connected positions like berimbolo entries, X-guard variations, and back take sequences. The modern competition meta has elevated inverted guard from a niche position to a fundamental component of comprehensive guard retention systems, particularly in no-gi and advanced gi competition. The position's effectiveness stems from forcing opponents to navigate unfamiliar passing angles while the inverted practitioner maintains superior mobility and offensive options. Training emphasis should focus on rapid transitions rather than sustained holding, with clear pathways to dominant positions serving as the primary objective of inversion.
+
+**Other side**: [[Positions/Inverted Guard/Top|Inverted Guard from the top]] · **Both sides**: [[Positions/Inverted Guard|Inverted Guard]]
 
 </section>
 

@@ -157,7 +157,8 @@ description: "How to defend against Arm Drag to Back in BJJ. Recognition cues, d
       "thumbnailUrl": "https://i.ytimg.com/vi/6bocwKQC8Oo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6bocwKQC8Oo",
       "url": "https://www.youtube.com/watch?v=6bocwKQC8Oo",
-      "duration": "PT260S"
+      "duration": "PT260S",
+      "uploadDate": "2021-05-20T08:00:05-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "How to defend against Arm Drag to Back in BJJ. Recognition cues, d
       "thumbnailUrl": "https://i.ytimg.com/vi/bmCjXADzgo4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bmCjXADzgo4",
       "url": "https://www.youtube.com/watch?v=bmCjXADzgo4",
-      "duration": "PT102S"
+      "duration": "PT102S",
+      "uploadDate": "2023-07-30T18:17:09-07:00"
     }
   ]
 }
@@ -182,6 +184,8 @@ description: "How to defend against Arm Drag to Back in BJJ. Recognition cues, d
 Defending the arm drag to back requires understanding the attacker's mechanical sequence and intervening at the earliest possible stage. The arm drag operates on a chain of events: grip establishment, diagonal pull across centerline, hip escape to create angle, and circular rotation to the back. As the defender, your highest-percentage interventions occur early in this chain, specifically at the grip fighting and initial pull phases. Once the attacker has crossed your arm past your centerline and achieved a perpendicular angle, recovery becomes exponentially more difficult. The defender must prioritize arm retraction and posture maintenance over reactive scrambling. Effective defense requires understanding that the arm drag exploits forward weight commitment, so managing your weight distribution and keeping your arms in a protected position are the primary preventive measures. When the drag is initiated despite your prevention efforts, the critical defensive window is the first two seconds: you must either recover your dragged arm, establish a whizzer to block rotation, or immediately turn to face the attacker before they complete the circle to your back.
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard]] (Bottom)
+
+**Other side**: [[Transitions/Arm Drag to Back/Attacker|Arm Drag to Back as the attacker]] · **Both sides**: [[Transitions/Arm Drag to Back|Arm Drag to Back]]
 
 </section>
 

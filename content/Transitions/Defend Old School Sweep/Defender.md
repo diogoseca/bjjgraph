@@ -165,7 +165,8 @@ description: "Overcome Old School Sweep defense in BJJ half guard. Bottom player
       "thumbnailUrl": "https://i.ytimg.com/vi/KX4aiS5DVPU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KX4aiS5DVPU",
       "url": "https://www.youtube.com/watch?v=KX4aiS5DVPU",
-      "duration": "PT119S"
+      "duration": "PT119S",
+      "uploadDate": "2020-12-22T11:20:58-08:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ As the bottom player whose Old School Sweep is being defended, your challenge is
 The key insight for the defender is that the top player's defense is reactive and position-specific. When they commit to the whizzer and sprawl to defend the Old School Sweep, they create openings for Electric Chair transitions, deep half guard entries, and dogfight scrambles. Your offensive power comes not from a single sweep but from the chain of attacks that flow from the initial sweep threat. The opponent cannot defend everything simultaneously, and recognizing which defensive commitment creates which opening is the foundation of offensive half guard play from the lockdown system.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Old School]] (Top)
+
+**Other side**: [[Transitions/Defend Old School Sweep/Attacker|Defend Old School Sweep as the attacker]] · **Both sides**: [[Transitions/Defend Old School Sweep|Defend Old School Sweep]]
 
 </section>
 

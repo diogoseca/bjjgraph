@@ -170,7 +170,8 @@ description: "Defend twister side control with systematic escape strategies. Lea
       "thumbnailUrl": "https://i.ytimg.com/vi/F1170I6qL7c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/F1170I6qL7c",
       "url": "https://www.youtube.com/watch?v=F1170I6qL7c",
-      "duration": "PT138S"
+      "duration": "PT138S",
+      "uploadDate": "2019-05-31T22:02:13-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Defend twister side control with systematic escape strategies. Lea
       "thumbnailUrl": "https://i.ytimg.com/vi/0-Ht2pQtWRs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0-Ht2pQtWRs",
       "url": "https://www.youtube.com/watch?v=0-Ht2pQtWRs",
-      "duration": "PT228S"
+      "duration": "PT228S",
+      "uploadDate": "2023-03-05T07:29:57-08:00"
     },
     {
       "@type": "VideoObject",
@@ -190,7 +192,8 @@ description: "Defend twister side control with systematic escape strategies. Lea
       "thumbnailUrl": "https://i.ytimg.com/vi/hXp34AtDjac/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hXp34AtDjac",
       "url": "https://www.youtube.com/watch?v=hXp34AtDjac",
-      "duration": "PT291S"
+      "duration": "PT291S",
+      "uploadDate": "2017-12-21T23:02:48-08:00"
     }
   ]
 }
@@ -213,6 +216,8 @@ Defensive priorities in Twister Side Control follow a clear hierarchy: first pro
 Energy management becomes critical in Twister Side Control bottom, as the position's structural disadvantages create high energy demands for defensive movement. Explosive escape attempts that fail leave the defender exhausted and more vulnerable to submissions. Experienced defenders learn to move efficiently, using small adjustments and strategic timing rather than constant muscular effort. The goal is to gradually improve position through incremental gains while conserving energy for the final escape sequence when opportunity presents.
 
 The learning curve for defending Twister Side Control is steep, with beginners often unable to identify correct defensive priorities or recognize submission threats until it's too late. Intermediate practitioners develop better defensive awareness and can maintain relatively safe positioning, though escapes remain challenging. Advanced practitioners understand the position's mechanics deeply enough to not only defend submissions but also create opportunities for counter-attacks or positional reversals, occasionally even advancing to advantageous positions through well-timed technical stand-ups or granby rolls.
+
+**Other side**: [[Positions/Twister Control/Twister Side Control/Top|Twister Side Control from the top]] · **Both sides**: [[Positions/Twister Control/Twister Side Control|Twister Side Control]]
 
 </section>
 
@@ -302,8 +307,8 @@ The learning curve for defending Twister Side Control is steep, with beginners o
 <p class="section-subtitle">What should you do from Twister Side Control (Bottom)?</p>
 
 **If top player is actively attacking twister submission with full spinal torque:**
-- Execute **[[Spine Protection/Attacker|Spine Protection]]** → [[Twister Side Control Bottom]] (Probability: 80%)
-- Execute **[[Tap Out/Attacker|Tap Out]]** → [[game-over]] (Probability: 60%)
+- Execute **Spine Protection** → Twister Side Control Bottom (Probability: 80%)
+- Execute **Tap Out** → [[game-over]] (Probability: 60%)
 
 
 **If top player has shoulder control but incomplete leg entanglement:**

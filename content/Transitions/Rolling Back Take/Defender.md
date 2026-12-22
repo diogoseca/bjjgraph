@@ -165,7 +165,8 @@ description: "How to defend against Rolling Back Take in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/OltjLaTW3wQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OltjLaTW3wQ",
       "url": "https://www.youtube.com/watch?v=OltjLaTW3wQ",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2023-02-16T13:40:18-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against Rolling Back Take in BJJ. Recognition cues, 
 Defending the Rolling Back Take requires early recognition and immediate defensive action from the turtle bottom position. The technique is dangerous precisely because it bypasses the incremental controls that give defenders time to react. Your primary defensive objective is to prevent the roll from initiating or, if it begins, to disrupt the rotation before your opponent can land with control. Understanding the attacker's weight loading patterns and grip sequences allows you to recognize the setup phase and deploy countermeasures before momentum becomes irrecoverable. Successful defense relies on maintaining structural integrity in your turtle, controlling at least one of the attacker's grips, and being prepared to transition to guard recovery or scramble positions when the roll is disrupted.
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
+
+**Other side**: [[Transitions/Rolling Back Take/Attacker|Rolling Back Take as the attacker]] · **Both sides**: [[Transitions/Rolling Back Take|Rolling Back Take]]
 
 </section>
 

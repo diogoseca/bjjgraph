@@ -185,7 +185,8 @@ description: "How to execute Darce from Turtle in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/7F4Torh--7E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7F4Torh--7E",
       "url": "https://www.youtube.com/watch?v=7F4Torh--7E",
-      "duration": "PT127S"
+      "duration": "PT127S",
+      "uploadDate": "2023-05-07T10:00:03-07:00"
     }
   ]
 }
@@ -200,6 +201,8 @@ description: "How to execute Darce from Turtle in BJJ. Attacking perspective wit
 The Darce choke from turtle position is one of the most high-percentage submission setups in modern no-gi BJJ. This technique capitalizes on the opponent's defensive turtle posture by attacking the exposed neck and far-side arm, creating a powerful blood choke configuration that targets both carotid arteries. The Darce from turtle is especially effective because opponents often feel safe in turtle, directing their defensive energy toward preventing back takes rather than neck attacks. The technique requires precise arm threading across the opponent's throat, sustained chest-to-back pressure to prevent escape, and disciplined patience to achieve proper depth before locking any grip. When the arm is threaded deep enough and the figure-four grip is secured with proper body angle, the resulting compression is extremely difficult to defend and can produce a tap within seconds.
 
 **From Position**: [[Positions/Turtle]] (Top)
+
+**Other side**: [[Transitions/Darce from Turtle/Defender|Darce from Turtle as the defender]] · **Both sides**: [[Transitions/Darce from Turtle|Darce from Turtle]]
 
 </section>
 

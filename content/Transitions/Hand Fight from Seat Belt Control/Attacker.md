@@ -197,7 +197,8 @@ description: "Master the hand fight from seat belt back control bottom position.
       "thumbnailUrl": "https://i.ytimg.com/vi/Wga4PfuShEg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Wga4PfuShEg",
       "url": "https://www.youtube.com/watch?v=Wga4PfuShEg",
-      "duration": "PT114S"
+      "duration": "PT114S",
+      "uploadDate": "2023-05-03T17:17:28-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Master the hand fight from seat belt back control bottom position.
 The hand fight from seat belt back control is the bottom player's most essential defensive tool for initiating any escape from one of BJJ's most dangerous positions. As the attacker executing this hand fight, your objective is to systematically dismantle the opponent's diagonal over-under grip configuration that provides their primary control structure and choking platform. This requires disciplined two-on-one grip fighting methodology where you address one arm at a time while maintaining constant neck protection, coordinating grip breaks with hip movement to mechanically weaken the seat belt structure, and capitalizing on each successful strip to transition toward escape positions. The hand fight is not a strength contest - it is a technical sequence of wrist manipulation, leverage application, and positional adjustment that converts the opponent's controlling advantage into manageable defensive situations from which full escape becomes possible.
 
 **From Position**: [[Positions/Back Control/Seat Belt Control Back]] (Bottom)
+
+**Other side**: [[Transitions/Hand Fight from Seat Belt Control/Defender|Hand Fight from Seat Belt Control as the defender]] · **Both sides**: [[Transitions/Hand Fight from Seat Belt Control|Hand Fight from Seat Belt Control]]
 
 </section>
 

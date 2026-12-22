@@ -170,7 +170,8 @@ description: "Master Turtle Top position in BJJ. Offensive position with multipl
       "thumbnailUrl": "https://i.ytimg.com/vi/I3tKiknIR70/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/I3tKiknIR70",
       "url": "https://www.youtube.com/watch?v=I3tKiknIR70",
-      "duration": "PT329S"
+      "duration": "PT329S",
+      "uploadDate": "2024-05-17T14:41:38-07:00"
     }
   ]
 }
@@ -183,6 +184,8 @@ description: "Master Turtle Top position in BJJ. Offensive position with multipl
 <section id="overview" class="content-section">
 
 Turtle Top is an offensive position where the practitioner attacks an opponent who is on their hands and knees with their back exposed. This position offers numerous high-percentage attacking opportunities including back takes, front headlock submissions, crucifix entries, and positional advancements. The turtle top position requires excellent timing, grip control, and understanding of weight distribution to successfully transition before the opponent can escape to guard or standing. Success from turtle top depends on establishing dominant grips quickly, preventing opponent movement through strategic weight placement, and recognizing the optimal attack based on opponent's defensive reactions. The position is worth zero points but offers pathways to 4-point back control or direct submission finishes. Understanding proper attack sequencing, maintaining offensive pressure, and adapting to opponent's escape attempts is essential for maximizing success from turtle top position.
+
+**Other side**: [[Positions/Turtle/Bottom|Turtle from the bottom]] · **Both sides**: [[Positions/Turtle|Turtle]]
 
 </section>
 
@@ -258,28 +261,28 @@ Turtle Top is an offensive position where the practitioner attacks an opponent w
 <p class="section-subtitle">What should you do from Turtle (Top)?</p>
 
 **If opponent maintains tight defensive structure with elbows to knees:**
-- Execute **[[Establish Seatbelt Control/Attacker|Establish Seatbelt Control]]** → [[Positions/Back Control]] (Probability: 60%)
-- Execute **[[Circle to Front Headlock/Attacker|Circle to Front Headlock]]** → [[Positions/Front Headlock]] (Probability: 55%)
+- Execute **Establish Seatbelt Control** → [[Positions/Back Control]] (Probability: 60%)
+- Execute **Circle to Front Headlock** → [[Positions/Front Headlock]] (Probability: 55%)
 
 
 **If opponent begins forward roll or granby attempt:**
-- Execute **[[Follow Roll to Back/Attacker|Follow Roll to Back]]** → [[Positions/Back Control]] (Probability: 65%)
-- Execute **[[Flatten to Side Control/Attacker|Flatten to Side Control]]** → [[Positions/Side Control]] (Probability: 55%)
+- Execute **Follow Roll to Back** → [[Positions/Back Control]] (Probability: 65%)
+- Execute **Flatten to Side Control** → [[Positions/Side Control]] (Probability: 55%)
 
 
 **If opponent lifts head or exposes neck:**
-- Execute **[[Front Headlock Attack/Attacker|Front Headlock Attack]]** → [[Positions/Front Headlock]] (Probability: 70%)
+- Execute **Front Headlock Attack** → [[Positions/Front Headlock]] (Probability: 70%)
 - Execute **[[Transitions/Guillotine Setup/Attacker|Guillotine Setup]]** → [[Positions/Guillotine Control]] (Probability: 60%)
 
 
 **If opponent extends arm for posting or defense:**
-- Execute **[[Crucifix Entry/Attacker|Crucifix Entry]]** → [[Positions/Crucifix]] (Probability: 55%)
-- Execute **[[Kimura Attack/Attacker|Kimura Attack]]** → [[Positions/Kimura Trap]] (Probability: 50%)
+- Execute **Crucifix Entry** → [[Positions/Crucifix]] (Probability: 55%)
+- Execute **Kimura Attack** → [[Positions/Kimura Trap]] (Probability: 50%)
 
 
 **If opponent attempts to stand up explosively:**
-- Execute **[[Drag to Mat and Take Back/Attacker|Drag to Mat and Take Back]]** → [[Positions/Back Control]] (Probability: 60%)
-- Execute **[[Front Headlock Control/Attacker|Front Headlock Control]]** → [[Positions/Front Headlock]] (Probability: 65%)
+- Execute **Drag to Mat and Take Back** → [[Positions/Back Control]] (Probability: 60%)
+- Execute **Front Headlock Control** → [[Positions/Front Headlock]] (Probability: 65%)
 
 
 

@@ -191,7 +191,8 @@ description: "Execute the Butterfly Guard Pull in BJJ. Master grip sequences, ti
       "thumbnailUrl": "https://i.ytimg.com/vi/5jFOssG9Gi0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5jFOssG9Gi0",
       "url": "https://www.youtube.com/watch?v=5jFOssG9Gi0",
-      "duration": "PT296S"
+      "duration": "PT296S",
+      "uploadDate": "2020-06-13T18:05:06-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Execute the Butterfly Guard Pull in BJJ. Master grip sequences, ti
 As the attacker executing the Butterfly Guard Pull, your objective is to transition from standing directly into butterfly guard with both hooks established and immediate offensive capability. This requires coordinating your grip fighting, timing the sit, and inserting both hooks cleanly under the opponent's thighs in a single fluid motion. The pull is not a passive retreat to the ground — it is an aggressive tactical choice that immediately places your opponent in a defensive scenario where they must address your hooks, grips, and sweeping threat simultaneously. Success depends on maintaining upper body connection throughout the transition so you arrive in butterfly guard with your posture upright, hooks active, and grips intact for immediate sweep attempts.
 
 **From Position**: [[Positions/Standing Position]] (Bottom)
+
+**Other side**: [[Transitions/Butterfly Guard Pull/Defender|Butterfly Guard Pull as the defender]] · **Both sides**: [[Transitions/Butterfly Guard Pull|Butterfly Guard Pull]]
 
 </section>
 

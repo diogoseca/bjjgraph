@@ -165,7 +165,8 @@ description: "Master defensive strategies against the armbar from reverse mount.
       "thumbnailUrl": "https://i.ytimg.com/vi/wX1BvykRReQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wX1BvykRReQ",
       "url": "https://www.youtube.com/watch?v=wX1BvykRReQ",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2008-09-17T07:25:25-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Master defensive strategies against the armbar from reverse mount.
 Defending the armbar from reverse mount demands rapid recognition and immediate response because you cannot see the attacker's upper body movements from this position. You must rely entirely on tactile cues: feeling the attacker grip your wrist, sensing their weight shift laterally, and detecting the pressure change as their leg begins to swing over your body. The defensive window is narrow. Once the attacker completes the pivot and establishes armbar control with knees pinched and hips positioned, escape becomes significantly more difficult and energy-intensive. The primary defensive strategy operates on two timelines: preventing arm isolation before the pivot begins, and disrupting the pivot mechanics if isolation occurs. Keeping elbows tight to your ribs eliminates easy arm access, while clasping hands together after a grip is established creates the interlocked defense that delays the finish and buys time for escape movement.
 
 **Opponent's Starting Position**: [[Positions/Reverse Mount]] (Top)
+
+**Other side**: [[Transitions/Armbar from Reverse Mount/Attacker|Armbar from Reverse Mount as the attacker]] · **Both sides**: [[Transitions/Armbar from Reverse Mount|Armbar from Reverse Mount]]
 
 </section>
 

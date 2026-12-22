@@ -191,7 +191,8 @@ description: "How to execute Tarikoplata in BJJ. Attacking perspective with setu
       "thumbnailUrl": "https://i.ytimg.com/vi/7QIKCY_R_3A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7QIKCY_R_3A",
       "url": "https://www.youtube.com/watch?v=7QIKCY_R_3A",
-      "duration": "PT82S"
+      "duration": "PT82S",
+      "uploadDate": "2022-09-09T07:41:55-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Tarikoplata in BJJ. Attacking perspective with setu
       "thumbnailUrl": "https://i.ytimg.com/vi/ZbFNUmyWQkM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZbFNUmyWQkM",
       "url": "https://www.youtube.com/watch?v=ZbFNUmyWQkM",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2021-12-29T06:17:13-08:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "How to execute Tarikoplata in BJJ. Attacking perspective with setu
       "thumbnailUrl": "https://i.ytimg.com/vi/jpNqecvfuFg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jpNqecvfuFg",
       "url": "https://www.youtube.com/watch?v=jpNqecvfuFg",
-      "duration": "PT63S"
+      "duration": "PT63S",
+      "uploadDate": "2022-11-29T22:10:00-08:00"
     }
   ]
 }
@@ -227,6 +230,8 @@ The Tarikoplata is an advanced shoulder lock submission that combines the mechan
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Tarikoplata/from Closed Guard/Defender|Tarikoplata from Closed Guard as the defender]] · **Both sides**: [[Submissions/Tarikoplata/from Closed Guard|Tarikoplata from Closed Guard]]
 
 </section>
 

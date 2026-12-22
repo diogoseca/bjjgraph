@@ -157,7 +157,8 @@ description: "Learn to recognize and defend the Cross Collar Choke from Modified
       "thumbnailUrl": "https://i.ytimg.com/vi/-g93q4Uvx0o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-g93q4Uvx0o?start=32",
       "url": "https://www.youtube.com/watch?v=-g93q4Uvx0o",
-      "duration": "PT189S"
+      "duration": "PT189S",
+      "uploadDate": "2016-12-15T07:52:10-08:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Learn to recognize and defend the Cross Collar Choke from Modified
       "thumbnailUrl": "https://i.ytimg.com/vi/QIRF2B9riAA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QIRF2B9riAA",
       "url": "https://www.youtube.com/watch?v=QIRF2B9riAA",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2021-07-20T21:06:01-07:00"
     }
   ]
 }
@@ -183,6 +185,8 @@ Defending the Cross Collar Choke from Modified Mount requires early recognition 
 
 **Opponent's Starting Position**: [[Positions/Mount/Modified Mount]] (Top)
 
+
+**Other side**: [[Submissions/Cross Collar Choke/from Modified Mount/Attacker|Cross Collar Choke from Modified Mount as the attacker]] · **Both sides**: [[Submissions/Cross Collar Choke/from Modified Mount|Cross Collar Choke from Modified Mount]]
 
 </section>
 

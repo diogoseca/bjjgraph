@@ -165,7 +165,8 @@ description: "Defend the Double Sleeve to Spider Guard transition in BJJ. Learn 
       "thumbnailUrl": "https://i.ytimg.com/vi/QLFDlCZqHlU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QLFDlCZqHlU",
       "url": "https://www.youtube.com/watch?v=QLFDlCZqHlU",
-      "duration": "PT10S"
+      "duration": "PT10S",
+      "uploadDate": "2013-02-27T02:08:03-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend the Double Sleeve to Spider Guard transition in BJJ. Learn 
 Defending the Double Sleeve to Spider Guard transition requires the top player to recognize the bottom player's intention to elevate their feet from the hips to the biceps and act decisively during the brief transition window. The key defensive principle is that spider guard is significantly harder to deal with than double sleeve guard alone, so preventing the upgrade is strategically critical. The defender must choose between preemptive grip breaking before the transition begins, aggressive distance closing during the foot repositioning window, or systematic arm retraction that denies bicep access. Understanding the timing and mechanics of this transition allows the top player to exploit the momentary vulnerability when the bottom player's feet are neither on the hips nor on the biceps, creating opportunities to break free of sleeve control and initiate passing sequences.
 
 **Opponent's Starting Position**: [[Positions/Double Sleeve Guard]] (Bottom)
+
+**Other side**: [[Transitions/Double Sleeve to Spider Guard/Attacker|Double Sleeve to Spider Guard as the attacker]] · **Both sides**: [[Transitions/Double Sleeve to Spider Guard|Double Sleeve to Spider Guard]]
 
 </section>
 

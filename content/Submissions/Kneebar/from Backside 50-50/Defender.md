@@ -159,7 +159,8 @@ description: "How to defend against the kneebar from Backside 50-50 in BJJ. Reco
       "thumbnailUrl": "https://i.ytimg.com/vi/wBRG0fY94fs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wBRG0fY94fs",
       "url": "https://www.youtube.com/watch?v=wBRG0fY94fs",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2019-01-25T09:54:07-08:00"
     }
   ]
 }
@@ -179,6 +180,8 @@ Safety awareness is paramount when defending kneebars. The knee joint has minima
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Backside 50-50]] (Top)
 
+
+**Other side**: [[Submissions/Kneebar/from Backside 50-50/Attacker|Kneebar from Backside 50-50 as the attacker]] · **Both sides**: [[Submissions/Kneebar/from Backside 50-50|Kneebar from Backside 50-50]]
 
 </section>
 

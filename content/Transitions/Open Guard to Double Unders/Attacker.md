@@ -178,7 +178,8 @@ description: "How to enter Double Unders from Open Guard top in BJJ. Scoop both 
       "thumbnailUrl": "https://i.ytimg.com/vi/DVeabSxZcJY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DVeabSxZcJY",
       "url": "https://www.youtube.com/watch?v=DVeabSxZcJY",
-      "duration": "PT11S"
+      "duration": "PT11S",
+      "uploadDate": "2016-06-05T17:46:02-07:00"
     }
   ]
 }
@@ -200,6 +201,8 @@ The entry succeeds on timing and pressure rather than strength. You wait until t
 Because committing both arms under the legs removes your ability to post, your head position, chest pressure, and wide base are what keep you safe. A clean entry leaves the defender stacked and exhausted; a sloppy one invites deep half entries, back exposure, and reversals. Drill the entry as a single explosive scoop-and-stack rather than a slow two-handed reach.
 
 **From Position**: [[Positions/Open Guard]] (Top)
+
+**Other side**: [[Transitions/Open Guard to Double Unders/Defender|Open Guard to Double Unders as the defender]] · **Both sides**: [[Transitions/Open Guard to Double Unders|Open Guard to Double Unders]]
 
 </section>
 

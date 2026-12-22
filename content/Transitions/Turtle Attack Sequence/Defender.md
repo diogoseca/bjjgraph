@@ -165,7 +165,8 @@ description: "How to defend against Turtle attacks in BJJ. Recognition cues, gri
       "thumbnailUrl": "https://i.ytimg.com/vi/4XBkuhgMhUI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4XBkuhgMhUI",
       "url": "https://www.youtube.com/watch?v=4XBkuhgMhUI",
-      "duration": "PT154S"
+      "duration": "PT154S",
+      "uploadDate": "2022-06-06T23:49:28-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against Turtle attacks in BJJ. Recognition cues, gri
 As the defender in bottom turtle, you are in a time-critical position where the top player is working to establish back control, front headlock submissions, or crucifix entries. Your survival depends on maintaining a tight defensive shell while actively creating escape opportunities before the attacker consolidates dominant grips. The defensive methodology follows a strict priority sequence: prevent seat belt and harness establishment through aggressive grip fighting, maintain structural integrity with elbows inside knees and chin tucked, then execute explosive escapes during the attacker's grip transitions or weight shifts. Bottom turtle is never a resting position. Every second spent static increases the attacker's probability of establishing back control. Your goal is to transition through turtle as quickly as possible, recovering guard, achieving standing position, or reversing to top position within 3-5 seconds of entering the turtle posture.
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
+
+**Other side**: [[Transitions/Turtle Attack Sequence/Attacker|Turtle Attack Sequence as the attacker]] · **Both sides**: [[Transitions/Turtle Attack Sequence|Turtle Attack Sequence]]
 
 </section>
 

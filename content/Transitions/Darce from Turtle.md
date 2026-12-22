@@ -51,7 +51,8 @@ description: "Learn Darce from Turtle in BJJ. Step-by-step execution from Turtle
       "thumbnailUrl": "https://i.ytimg.com/vi/7F4Torh--7E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7F4Torh--7E",
       "url": "https://www.youtube.com/watch?v=7F4Torh--7E",
-      "duration": "PT127S"
+      "duration": "PT127S",
+      "uploadDate": "2023-05-07T10:00:03-07:00"
     }
   ]
 }

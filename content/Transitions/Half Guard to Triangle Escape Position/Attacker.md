@@ -186,6 +186,8 @@ As the attacker executing this transition, you are the half guard top player who
 
 **From Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Half Guard to Triangle Escape Position/Defender|Half Guard to Triangle Escape Position as the defender]] · **Both sides**: [[Transitions/Half Guard to Triangle Escape Position|Half Guard to Triangle Escape Position]]
+
 </section>
 
 

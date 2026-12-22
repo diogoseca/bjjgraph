@@ -191,7 +191,8 @@ description: "How to execute Technical Stand Up to Single Leg in BJJ. Attacking 
       "thumbnailUrl": "https://i.ytimg.com/vi/BZbYrEONUxA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BZbYrEONUxA",
       "url": "https://www.youtube.com/watch?v=BZbYrEONUxA",
-      "duration": "PT118S"
+      "duration": "PT118S",
+      "uploadDate": "2016-09-01T14:57:19-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute Technical Stand Up to Single Leg in BJJ. Attacking 
 The Technical Stand Up to Single Leg from the attacker's perspective is about converting a disadvantaged turtle or seated position into a high-percentage takedown opportunity. The sequence demands precise base mechanics during the standup phase followed by explosive commitment during the single leg entry. The critical insight is that the standup itself creates the takedown opportunity: as you rise, the top player must transition from grounded control to standing engagement, and this adjustment window is where your penetration step lands. Mastering the timing between phases separates a reliable chain attack from two disconnected techniques. The attacker must read the opponent's weight distribution throughout, choosing between completing the single leg, switching to ankle pick, pulling guard, or entering leg entanglements based on the defensive reaction encountered.
 
 **From Position**: [[Positions/Turtle]] (Bottom)
+
+**Other side**: [[Transitions/Technical Stand Up to Single Leg/Defender|Technical Stand Up to Single Leg as the defender]] · **Both sides**: [[Transitions/Technical Stand Up to Single Leg|Technical Stand Up to Single Leg]]
 
 </section>
 

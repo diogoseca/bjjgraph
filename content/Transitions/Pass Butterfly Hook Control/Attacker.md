@@ -191,7 +191,8 @@ description: "Complete guide to executing the butterfly hook control pass in BJJ
       "thumbnailUrl": "https://i.ytimg.com/vi/IKs6ZDfahHE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IKs6ZDfahHE",
       "url": "https://www.youtube.com/watch?v=IKs6ZDfahHE",
-      "duration": "PT44S"
+      "duration": "PT44S",
+      "uploadDate": "2022-02-24T09:03:13-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete guide to executing the butterfly hook control pass in BJJ
 As the passer, your objective is to systematically dismantle the butterfly guard player's offensive structure before they can generate sweep momentum. The pass requires patience and methodical execution—rushing forward into active hooks invites sweeps. The key insight is that butterfly hooks become dangerous only when combined with upper body control and directional pulling. By winning the grip battle first and controlling the opponent's posture, you remove the directional component of their sweep threat, making the hooks far less dangerous. From there, you can address the hooks themselves through pressure, pinning, and hip switching to complete the pass to side control.
 
 **From Position**: [[Positions/Butterfly Guard/Butterfly Hook Control]] (Top)
+
+**Other side**: [[Transitions/Pass Butterfly Hook Control/Defender|Pass Butterfly Hook Control as the defender]] · **Both sides**: [[Transitions/Pass Butterfly Hook Control|Pass Butterfly Hook Control]]
 
 </section>
 

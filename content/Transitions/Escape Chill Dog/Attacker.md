@@ -185,7 +185,8 @@ description: "Escape Chill Dog (attacker): The bottom player is on the back or h
       "thumbnailUrl": "https://i.ytimg.com/vi/OIr4wDxl-Ys/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OIr4wDxl-Ys",
       "url": "https://www.youtube.com/watch?v=OIr4wDxl-Ys",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2021-09-14T08:00:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Escape Chill Dog (attacker): The bottom player is on the back or h
       "thumbnailUrl": "https://i.ytimg.com/vi/JZ-h0ohQTvA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JZ-h0ohQTvA",
       "url": "https://www.youtube.com/watch?v=JZ-h0ohQTvA",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2018-12-25T15:42:42-08:00"
     }
   ]
 }
@@ -220,6 +222,8 @@ After fully releasing the high-leg connection, use a small hip escape to restore
 As the high leg comes down, place a forearm inside the approaching shoulder to prevent a crossface and renewed chest pressure. Keep that frame while the hips make room for the returning knee; opening the leg without protecting this space invites a pin.
 
 **From Position**: [[Positions/Rubber Guard/Chill Dog]] (Bottom)
+
+**Other side**: [[Transitions/Escape Chill Dog/Defender|Escape Chill Dog as the defender]] · **Both sides**: [[Transitions/Escape Chill Dog|Escape Chill Dog]]
 
 </section>
 

@@ -52,7 +52,8 @@ description: "Master Ouchi Gari inner reap takedown in BJJ. Step-by-step executi
       "thumbnailUrl": "https://i.ytimg.com/vi/I3BWf1ZoIuc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/I3BWf1ZoIuc?start=3",
       "url": "https://www.youtube.com/watch?v=I3BWf1ZoIuc",
-      "duration": "PT130S"
+      "duration": "PT130S",
+      "uploadDate": "2017-12-21T05:00:05-08:00"
     }
   ]
 }

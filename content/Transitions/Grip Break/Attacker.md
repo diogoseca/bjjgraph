@@ -185,7 +185,8 @@ description: "How to execute Grip Break in BJJ. Attacking perspective with setup
       "thumbnailUrl": "https://i.ytimg.com/vi/EPAOODLwCj4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EPAOODLwCj4?start=118",
       "url": "https://www.youtube.com/watch?v=EPAOODLwCj4",
-      "duration": "PT168S"
+      "duration": "PT168S",
+      "uploadDate": "2020-04-29T11:23:13-07:00"
     }
   ]
 }
@@ -202,6 +203,8 @@ Grip breaking from the attacker's perspective means you are the one actively str
 Effective grip breaking requires reading which grips pose the greatest tactical threat and addressing them in order of priority. A collar grip threatening your posture demands immediate attention, while a loose pant grip may be tolerable while you address more pressing concerns. The grip break itself is only half the battle; what you do in the 1-2 second window after the break determines whether you gain a lasting advantage or simply reset to neutral. Advanced practitioners chain grip breaks with immediate counter-grips or offensive entries, turning every successful strip into a tactical escalation.
 
 **From Position**: [[Positions/Open Guard]] (Bottom)
+
+**Other side**: [[Transitions/Grip Break/Defender|Grip Break as the defender]] · **Both sides**: [[Transitions/Grip Break|Grip Break]]
 
 </section>
 

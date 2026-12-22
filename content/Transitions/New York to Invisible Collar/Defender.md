@@ -165,7 +165,8 @@ description: "New York to Invisible Collar (defender): The free leg moving behin
       "thumbnailUrl": "https://i.ytimg.com/vi/KCyIwacRKu8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KCyIwacRKu8",
       "url": "https://www.youtube.com/watch?v=KCyIwacRKu8",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2018-03-05T11:30:01-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "New York to Invisible Collar (defender): The free leg moving behin
       "thumbnailUrl": "https://i.ytimg.com/vi/oTFx2jvJ15M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oTFx2jvJ15M",
       "url": "https://www.youtube.com/watch?v=oTFx2jvJ15M",
-      "duration": "PT76S"
+      "duration": "PT76S",
+      "uploadDate": "2008-03-21T02:28:59-07:00"
     }
   ]
 }
@@ -196,6 +198,8 @@ Create space at the hip and thigh before trying to raise the head or extract the
 Move through available space with a stable base. Stop and release any trapped neck, shoulder or knee before changing direction; do not force a roll or stack to preserve the route.
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/New York]] (Bottom)
+
+**Other side**: [[Transitions/New York to Invisible Collar/Attacker|New York to Invisible Collar as the attacker]] · **Both sides**: [[Transitions/New York to Invisible Collar|New York to Invisible Collar]]
 
 </section>
 

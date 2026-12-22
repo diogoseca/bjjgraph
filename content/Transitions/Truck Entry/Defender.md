@@ -160,6 +160,8 @@ Defending the Truck Entry requires early recognition and immediate hip managemen
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
+**Other side**: [[Transitions/Truck Entry/Attacker|Truck Entry as the attacker]] · **Both sides**: [[Transitions/Truck Entry|Truck Entry]]
+
 </section>
 
 

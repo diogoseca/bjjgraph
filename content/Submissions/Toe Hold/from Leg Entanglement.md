@@ -51,7 +51,8 @@ description: "Master the toe hold from leg entanglement positions in BJJ. Expert
       "thumbnailUrl": "https://i.ytimg.com/vi/Kx8gZ3QdO8s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Kx8gZ3QdO8s",
       "url": "https://www.youtube.com/watch?v=Kx8gZ3QdO8s",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2023-12-19T20:47:43-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the toe hold from leg entanglement positions in BJJ. Expert
       "thumbnailUrl": "https://i.ytimg.com/vi/r0P10HUFRV4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/r0P10HUFRV4",
       "url": "https://www.youtube.com/watch?v=r0P10HUFRV4",
-      "duration": "PT177S"
+      "duration": "PT177S",
+      "uploadDate": "2022-02-26T06:32:36-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the toe hold from leg entanglement positions in BJJ. Expert
       "thumbnailUrl": "https://i.ytimg.com/vi/zsnGef5-N2g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zsnGef5-N2g",
       "url": "https://www.youtube.com/watch?v=zsnGef5-N2g",
-      "duration": "PT201S"
+      "duration": "PT201S",
+      "uploadDate": "2022-04-05T08:00:36-07:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "Hindulotine from Hindulotine (defender): An elbow passing over the
       "thumbnailUrl": "https://i.ytimg.com/vi/jDbywpDs3Tw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jDbywpDs3Tw",
       "url": "https://www.youtube.com/watch?v=jDbywpDs3Tw",
-      "duration": "PT129S"
+      "duration": "PT129S",
+      "uploadDate": "2023-06-18T04:00:34-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Hindulotine from Hindulotine (defender): An elbow passing over the
       "thumbnailUrl": "https://i.ytimg.com/vi/ry5lH-N7O-0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ry5lH-N7O-0",
       "url": "https://www.youtube.com/watch?v=ry5lH-N7O-0",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2016-09-13T12:53:31-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Hindulotine from Hindulotine (defender): An elbow passing over the
       "thumbnailUrl": "https://i.ytimg.com/vi/8okq4cIHMO0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8okq4cIHMO0",
       "url": "https://www.youtube.com/watch?v=8okq4cIHMO0",
-      "duration": "PT44S"
+      "duration": "PT44S",
+      "uploadDate": "2022-07-05T15:07:32-07:00"
     }
   ]
 }
@@ -211,6 +214,8 @@ Protect the neck while denying the finishing hand: keep the head aligned and an 
 
 **Opponent's Starting Position**: [[Positions/Hindulotine]] (Bottom)
 
+
+**Other side**: [[Submissions/Hindulotine/from Hindulotine/Attacker|Hindulotine from Hindulotine as the attacker]] · **Both sides**: [[Submissions/Hindulotine/from Hindulotine|Hindulotine from Hindulotine]]
 
 </section>
 

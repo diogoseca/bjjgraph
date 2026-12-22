@@ -191,7 +191,8 @@ description: "Master the turtle turn execution from side control bottom. Learn f
       "thumbnailUrl": "https://i.ytimg.com/vi/psMJiX4ZIWw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/psMJiX4ZIWw",
       "url": "https://www.youtube.com/watch?v=psMJiX4ZIWw",
-      "duration": "PT140S"
+      "duration": "PT140S",
+      "uploadDate": "2020-09-04T09:36:28-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the turtle turn execution from side control bottom. Learn f
 Executing the turtle turn from side control bottom requires precise timing, disciplined frame establishment, and controlled rotational mechanics. As the bottom player, your primary objective is to create enough separation from the opponent's chest pressure to initiate a turning motion toward your knees while maintaining a tight defensive structure throughout. The transition demands reading your opponent's weight distribution and capitalizing on momentary shifts in their pressure to execute the turn before they can follow and establish back control. Success depends on seamless integration of framing, hip movement, and the critical elbow-to-knee connection that protects against back exposure during the most vulnerable phase of the turn. This is not a desperation move but a calculated positional improvement that opens multiple subsequent escape pathways from the turtle position.
 
 **From Position**: [[Positions/Side Control]] (Bottom)
+
+**Other side**: [[Transitions/Turtle from Side Control Bottom/Defender|Turtle from Side Control Bottom as the defender]] · **Both sides**: [[Transitions/Turtle from Side Control Bottom|Turtle from Side Control Bottom]]
 
 </section>
 

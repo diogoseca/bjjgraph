@@ -165,7 +165,8 @@ description: "How to prevent seat belt establishment from back control in BJJ. L
       "thumbnailUrl": "https://i.ytimg.com/vi/Wga4PfuShEg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Wga4PfuShEg",
       "url": "https://www.youtube.com/watch?v=Wga4PfuShEg",
-      "duration": "PT114S"
+      "duration": "PT114S",
+      "uploadDate": "2023-05-03T17:17:28-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to prevent seat belt establishment from back control in BJJ. L
 Defending against seat belt establishment from back control is a critical skill that can significantly reduce your opponent's offensive capability. While you are already in a disadvantaged position with your opponent on your back, preventing them from upgrading to the seat belt grip keeps their attacks disorganized and maintains wider escape options. The seat belt is the structural prerequisite for all high-percentage back submissions, so denying this grip is nearly as important as defending the choke itself. Your defensive focus should center on aggressive hand fighting to prevent arm threading, maintaining tight elbow position to block the under-arm path, and recognizing timing windows where the opponent's grip transition creates momentary vulnerability for escape attempts. Every second you spend in general back control without the seat belt is a second with better escape probability than you would have once the grip completes.
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
+
+**Other side**: [[Transitions/Back Control to Seat Belt Control Back/Attacker|Back Control to Seat Belt Control Back as the attacker]] · **Both sides**: [[Transitions/Back Control to Seat Belt Control Back|Back Control to Seat Belt Control Back]]
 
 </section>
 

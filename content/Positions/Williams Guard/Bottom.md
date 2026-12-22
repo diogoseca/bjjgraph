@@ -170,7 +170,8 @@ description: "Master Williams Guard Bottom in BJJ. Innovative shoulder lock guar
       "thumbnailUrl": "https://i.ytimg.com/vi/1Ceb4MC3foM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1Ceb4MC3foM",
       "url": "https://www.youtube.com/watch?v=1Ceb4MC3foM",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2018-11-18T16:40:41-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Williams Guard Bottom in BJJ. Innovative shoulder lock guar
       "thumbnailUrl": "https://i.ytimg.com/vi/9H9AoNHN8mU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9H9AoNHN8mU",
       "url": "https://www.youtube.com/watch?v=9H9AoNHN8mU",
-      "duration": "PT100S"
+      "duration": "PT100S",
+      "uploadDate": "2021-09-10T23:47:49-07:00"
     }
   ]
 }
@@ -193,6 +195,8 @@ description: "Master Williams Guard Bottom in BJJ. Innovative shoulder lock guar
 <section id="overview" class="content-section">
 
 Williams Guard Bottom is an innovative open guard position characterized by controlling the opponent's arm with a shoulder lock grip while maintaining guard structure. Named after its creator, this position combines elements of traditional guard retention with a unique shoulder manipulation that creates both offensive and defensive opportunities. The practitioner on bottom secures the opponent's arm in a shoulder lock configuration while using their legs to maintain distance and create angles for sweeps and submissions. This guard is particularly effective against opponents who attempt aggressive passing strategies, as it neutralizes their posting ability and creates immediate submission threats. Williams Guard exemplifies the evolution of modern BJJ guard systems by integrating joint manipulation with positional control, forcing opponents into defensive reactions that open sweep opportunities. The position functions as a systematic approach where the shoulder lock serves as both submission threat and positional control mechanism, channeling opponent responses into predictable patterns that each open specific attacking opportunities. Understanding the relationship between shoulder lock pressure and hip angle creates a dynamic threat environment where opponents can never settle into defensive posture.
+
+**Other side**: [[Positions/Williams Guard/Top|Williams Guard from the top]] · **Both sides**: [[Positions/Williams Guard|Williams Guard]]
 
 </section>
 
@@ -276,7 +280,7 @@ Williams Guard Bottom is an innovative open guard position characterized by cont
 <p class="section-subtitle">What should you do from Williams Guard (Bottom)?</p>
 
 **If opponent defends shoulder lock by pulling arm back aggressively:**
-- Execute **[[Rolling Armbar/Attacker|Rolling Armbar]]** → [[Positions/Armbar Control]] (Probability: 60%)
+- Execute **Rolling Armbar** → [[Positions/Armbar Control]] (Probability: 60%)
 - Execute **[[Transitions/Omoplata Sweep/Attacker|Omoplata Sweep]]** → [[Positions/Mount]] (Probability: 55%)
 
 

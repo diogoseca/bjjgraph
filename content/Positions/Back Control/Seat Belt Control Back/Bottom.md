@@ -170,7 +170,8 @@ description: "Master seat belt control escape strategies from bottom back positi
       "thumbnailUrl": "https://i.ytimg.com/vi/Wga4PfuShEg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Wga4PfuShEg",
       "url": "https://www.youtube.com/watch?v=Wga4PfuShEg",
-      "duration": "PT114S"
+      "duration": "PT114S",
+      "uploadDate": "2023-05-03T17:17:28-07:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ Seat Belt Control Back Bottom represents the defensive perspective when an oppon
 From the bottom perspective, survival and escape require systematic defensive protocols. The primary objectives are protecting the neck from choke attacks, creating space to disrupt the opponent's control structure, and working toward position recovery. This position demands calm, methodical defense as panicked reactions typically lead to submission. Understanding proper hand fighting, hip movement, and strategic positioning is essential for surviving and eventually escaping back control.
 
 The seat belt grip itself creates a powerful control mechanism that must be systematically dismantled. Bottom players must focus on grip breaking strategies, creating angles to reduce the opponent's leverage, and maintaining defensive frames that protect vulnerable areas. Success in this position correlates directly with technical knowledge, remaining composed under pressure, and executing escape sequences with proper timing and precision.
+
+**Other side**: [[Positions/Back Control/Seat Belt Control Back/Top|Seat Belt Control Back from the top]] · **Both sides**: [[Positions/Back Control/Seat Belt Control Back|Seat Belt Control Back]]
 
 </section>
 

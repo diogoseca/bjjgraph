@@ -185,7 +185,8 @@ description: "How to execute Shin to Shin Pull in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/iOvdtlVxGJs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iOvdtlVxGJs?start=28",
       "url": "https://www.youtube.com/watch?v=iOvdtlVxGJs",
-      "duration": "PT167S"
+      "duration": "PT167S",
+      "uploadDate": "2025-08-20T18:24:33-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Shin to Shin Pull in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/JgrGLejkh7o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JgrGLejkh7o",
       "url": "https://www.youtube.com/watch?v=JgrGLejkh7o",
-      "duration": "PT248S"
+      "duration": "PT248S",
+      "uploadDate": "2025-08-20T18:24:45-07:00"
     }
   ]
 }
@@ -214,6 +216,8 @@ Unlike traditional guard pulls that rely solely on grips, the shin-to-shin pull 
 The shin-to-shin pull has become increasingly popular in modern competition BJJ due to its versatility and the difficulty opponents face when trying to disengage. It forms the foundation of systematic guard-based games built around leg entanglement positions and provides a safe entry into offensive guard positions without giving up top position unnecessarily. When executed properly, it immediately places the opponent in a defensive posture while you maintain offensive initiative.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Shin to Shin Pull/Defender|Shin to Shin Pull as the defender]] · **Both sides**: [[Transitions/Shin to Shin Pull|Shin to Shin Pull]]
 
 </section>
 

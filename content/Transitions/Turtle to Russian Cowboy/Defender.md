@@ -144,7 +144,8 @@ description: "How to defend the Russian Cowboy single-hook back ride from turtle
       "thumbnailUrl": "https://i.ytimg.com/vi/JgrpnE0HyAY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JgrpnE0HyAY",
       "url": "https://www.youtube.com/watch?v=JgrpnE0HyAY",
-      "duration": "PT149S"
+      "duration": "PT149S",
+      "uploadDate": "2024-02-14T05:03:00-08:00"
     }
   ]
 }
@@ -164,6 +165,8 @@ As the defender from turtle bottom, your task is to stop the top player from con
 The highest-percentage defense is early: fight the upper-body grip and keep moving before the hook goes deep. The moment you feel the seatbelt locking and chest weight pinning your spine, you must either stand up explosively while the hook is still shallow or roll to face the top player before they post their free leg. If the hook is already deep, switch priorities to leg extraction - control the hooking ankle, extend your trapped leg, and turn into the top player's free-leg side to recover half guard rather than rolling into the hook, which only feeds their truck. Protecting the neck against the seatbelt choke remains a constant background priority throughout.
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
+
+**Other side**: [[Transitions/Turtle to Russian Cowboy/Attacker|Turtle to Russian Cowboy as the attacker]] · **Both sides**: [[Transitions/Turtle to Russian Cowboy|Turtle to Russian Cowboy]]
 
 </section>
 

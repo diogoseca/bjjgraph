@@ -191,7 +191,8 @@ description: "Execute the Armbar from S Mount with precision. Step-by-step finis
       "thumbnailUrl": "https://i.ytimg.com/vi/5UtNLw7usQk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5UtNLw7usQk",
       "url": "https://www.youtube.com/watch?v=5UtNLw7usQk",
-      "duration": "PT50S"
+      "duration": "PT50S",
+      "uploadDate": "2018-11-15T04:58:18-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Execute the Armbar from S Mount with precision. Step-by-step finis
       "thumbnailUrl": "https://i.ytimg.com/vi/nH4ly3vk7WI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nH4ly3vk7WI",
       "url": "https://www.youtube.com/watch?v=nH4ly3vk7WI",
-      "duration": "PT24S"
+      "duration": "PT24S",
+      "uploadDate": "2019-09-10T10:38:54-07:00"
     }
   ]
 }
@@ -219,6 +221,8 @@ The key to high-percentage finishing from S Mount lies in maintaining continuous
 
 **From Position**: [[Positions/Mount/S Mount]] (Top)
 
+
+**Other side**: [[Submissions/Armbar/from S Mount/Defender|Armbar from S Mount as the defender]] · **Both sides**: [[Submissions/Armbar/from S Mount|Armbar from S Mount]]
 
 </section>
 

@@ -165,7 +165,8 @@ description: "How to defend against Far Side Armbar in BJJ. Recognition, escape 
       "thumbnailUrl": "https://i.ytimg.com/vi/sDdqvh_1kbA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sDdqvh_1kbA",
       "url": "https://www.youtube.com/watch?v=sDdqvh_1kbA",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2022-11-13T06:29:46-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Far Side Armbar in BJJ. Recognition, escape 
       "thumbnailUrl": "https://i.ytimg.com/vi/AfDEN3uK3W0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AfDEN3uK3W0",
       "url": "https://www.youtube.com/watch?v=AfDEN3uK3W0",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2019-11-27T10:01:05-08:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "How to defend against Far Side Armbar in BJJ. Recognition, escape 
       "thumbnailUrl": "https://i.ytimg.com/vi/kNdKfUdgO4I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kNdKfUdgO4I",
       "url": "https://www.youtube.com/watch?v=kNdKfUdgO4I",
-      "duration": "PT92S"
+      "duration": "PT92S",
+      "uploadDate": "2024-08-08T09:00:42-07:00"
     }
   ]
 }
@@ -205,6 +208,8 @@ From a strategic perspective, the best defense against the far side armbar is ne
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
+
+**Other side**: [[Submissions/Far Side Armbar/from Side Control/Attacker|Far Side Armbar from Side Control as the attacker]] · **Both sides**: [[Submissions/Far Side Armbar/from Side Control|Far Side Armbar from Side Control]]
 
 </section>
 

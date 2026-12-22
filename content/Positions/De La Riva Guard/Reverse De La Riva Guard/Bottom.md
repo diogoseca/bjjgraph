@@ -170,7 +170,8 @@ description: "Master Reverse De La Riva Guard Bottom in BJJ. Complete guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/_beJGS2-yIE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_beJGS2-yIE",
       "url": "https://www.youtube.com/watch?v=_beJGS2-yIE",
-      "duration": "PT121S"
+      "duration": "PT121S",
+      "uploadDate": "2025-01-12T04:20:08-08:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ Reverse De La Riva Guard Bottom is an advanced open guard position where the bot
 The position requires strong hip mobility and core strength to maintain the inverted hook structure under pressure, as the hips must remain elevated off the mat to create dynamic mobility. The inverted hook configuration generates unique biomechanical advantages—by threading your leg behind the opponent's stance from behind, you create a leverage system where their natural defensive responses actually increase the effectiveness of your attacks. When they drive forward to pressure your guard, they feed directly into the waiter sweep. When they attempt to disengage by standing or backstepping, they expose their back to kiss of the dragon entries and berimbolo rotations.
 
 Strategically, Reverse De La Riva operates on the principle of creating rotational off-balancing that forces opponents into defensive dilemmas. The inverted hook structure naturally pulls the opponent's base in a circular pattern, making it difficult for them to establish stable posture or initiate effective passing sequences. This makes the position particularly effective in both gi and no-gi grappling, though gi grips on pants and ankles can enhance the control significantly. The position serves as a critical bridge between traditional open guards and modern leg entanglement systems, offering practitioners multiple pathways to dominant positions including back control, top position via sweeps, and transitions to X-Guard or Single Leg X variations. Understanding this position is essential for modern competitors, as it has become one of the highest-percentage pathways from guard to back control in contemporary grappling.
+
+**Other side**: [[Positions/De La Riva Guard/Reverse De La Riva Guard/Top|Reverse De La Riva Guard from the top]] · **Both sides**: [[Positions/De La Riva Guard/Reverse De La Riva Guard|Reverse De La Riva Guard]]
 
 </section>
 
@@ -287,7 +290,7 @@ Strategically, Reverse De La Riva operates on the principle of creating rotation
 
 **If opponent establishes strong grips and attempts to break hook structure systematically:**
 - Execute **[[Transitions/Turtle to Truck/Attacker|Turtle to Truck]]** → [[Positions/Twister Control/Truck]] (Probability: 50%)
-- Execute **[[Guard Recovery/Attacker|Guard Recovery]]** → [[Positions/Open Guard]] (Probability: 60%)
+- Execute **Guard Recovery** → [[Positions/Open Guard]] (Probability: 60%)
 
 
 

@@ -185,7 +185,8 @@ description: "How to execute Scissor Sweep in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/nxdE2JUOlSY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nxdE2JUOlSY",
       "url": "https://www.youtube.com/watch?v=nxdE2JUOlSY",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2021-12-12T18:34:48-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Scissor Sweep in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/SONTST7yTT8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SONTST7yTT8",
       "url": "https://www.youtube.com/watch?v=SONTST7yTT8",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2021-07-05T09:57:24-07:00"
     }
   ]
 }
@@ -214,6 +216,8 @@ What makes the Scissor Sweep particularly effective is its reliance on timing an
 The Scissor Sweep integrates seamlessly into the closed guard attack system, working in combination with other sweeps like the Hip Bump and Pendulum Sweep. When opponents defend one sweep, they often create the opening for another, establishing a systematic approach to attacking from guard. Mastering this technique provides practitioners with a cornerstone skill that remains effective throughout their BJJ journey.
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Scissor Sweep/Defender|Scissor Sweep as the defender]] · **Both sides**: [[Transitions/Scissor Sweep|Scissor Sweep]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "Master executing the Sweep from Reverse Half Guard. Step-by-step m
       "thumbnailUrl": "https://i.ytimg.com/vi/15Rs3dVs2uY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/15Rs3dVs2uY",
       "url": "https://www.youtube.com/watch?v=15Rs3dVs2uY",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2015-10-29T06:55:54-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master executing the Sweep from Reverse Half Guard. Step-by-step m
 Executing the Sweep from Reverse Half Guard requires precise timing and body coordination to convert the opponent's forward pressure into a complete positional reversal. The attacker must maintain secure leg entanglement throughout the sweep while generating rotational force through their hips and core. Unlike strength-based sweeps, this technique is fundamentally timing-dependent—the sweep works because the opponent's committed weight becomes the force that completes the reversal. The attacker's role is to redirect that force rather than overpower it, making technical precision far more important than physical attributes. Success depends on reading the opponent's weight distribution, choosing the correct moment to initiate, and maintaining leg control through the entire transition to land in a consolidated mount position.
 
 **From Position**: [[Positions/Half Guard/Reverse Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Sweep from Reverse Half Guard/Defender|Sweep from Reverse Half Guard as the defender]] · **Both sides**: [[Transitions/Sweep from Reverse Half Guard|Sweep from Reverse Half Guard]]
 
 </section>
 

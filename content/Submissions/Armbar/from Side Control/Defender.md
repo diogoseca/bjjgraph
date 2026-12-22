@@ -165,7 +165,8 @@ description: "How to defend and escape the Armbar from Side Control in BJJ. Reco
       "thumbnailUrl": "https://i.ytimg.com/vi/yWmSp1_dOfI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yWmSp1_dOfI?start=5",
       "url": "https://www.youtube.com/watch?v=yWmSp1_dOfI",
-      "duration": "PT171S"
+      "duration": "PT171S",
+      "uploadDate": "2022-06-09T16:43:14-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend and escape the Armbar from Side Control in BJJ. Reco
       "thumbnailUrl": "https://i.ytimg.com/vi/fRhm4gy-kxo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fRhm4gy-kxo",
       "url": "https://www.youtube.com/watch?v=fRhm4gy-kxo",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2023-07-16T03:00:48-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "How to defend and escape the Armbar from Side Control in BJJ. Reco
       "thumbnailUrl": "https://i.ytimg.com/vi/kNdKfUdgO4I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kNdKfUdgO4I",
       "url": "https://www.youtube.com/watch?v=kNdKfUdgO4I",
-      "duration": "PT92S"
+      "duration": "PT92S",
+      "uploadDate": "2024-08-08T09:00:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +198,8 @@ description: "How to defend and escape the Armbar from Side Control in BJJ. Reco
       "thumbnailUrl": "https://i.ytimg.com/vi/sDdqvh_1kbA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sDdqvh_1kbA",
       "url": "https://www.youtube.com/watch?v=sDdqvh_1kbA",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2022-11-13T06:29:46-08:00"
     }
   ]
 }
@@ -211,6 +215,8 @@ Defending the Armbar from Side Control requires understanding the attack's seque
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
+
+**Other side**: [[Submissions/Armbar/from Side Control/Attacker|Armbar from Side Control as the attacker]] · **Both sides**: [[Submissions/Armbar/from Side Control|Armbar from Side Control]]
 
 </section>
 

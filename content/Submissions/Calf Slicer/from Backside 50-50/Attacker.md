@@ -191,7 +191,8 @@ description: "Learn to execute the calf slicer from backside 50-50 with precise 
       "thumbnailUrl": "https://i.ytimg.com/vi/6LP7Ssy2nOk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6LP7Ssy2nOk",
       "url": "https://www.youtube.com/watch?v=6LP7Ssy2nOk",
-      "duration": "PT300S"
+      "duration": "PT300S",
+      "uploadDate": "2024-09-20T12:23:29-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the calf slicer from backside 50-50 with precise 
       "thumbnailUrl": "https://i.ytimg.com/vi/d4KgnwWTkuk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/d4KgnwWTkuk",
       "url": "https://www.youtube.com/watch?v=d4KgnwWTkuk",
-      "duration": "PT34S"
+      "duration": "PT34S",
+      "uploadDate": "2019-09-26T21:50:39-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Learn to execute the calf slicer from backside 50-50 with precise 
       "thumbnailUrl": "https://i.ytimg.com/vi/buBg-yzLTrY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/buBg-yzLTrY",
       "url": "https://www.youtube.com/watch?v=buBg-yzLTrY",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2023-05-30T09:37:30-07:00"
     }
   ]
 }
@@ -227,6 +230,8 @@ Attacking the calf slicer from backside 50-50 requires threading your shin behin
 
 **From Position**: [[Positions/Ashi Garami/Backside 50-50]] (Top)
 
+
+**Other side**: [[Submissions/Calf Slicer/from Backside 50-50/Defender|Calf Slicer from Backside 50-50 as the defender]] · **Both sides**: [[Submissions/Calf Slicer/from Backside 50-50|Calf Slicer from Backside 50-50]]
 
 </section>
 

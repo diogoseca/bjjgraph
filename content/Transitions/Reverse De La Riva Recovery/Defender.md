@@ -157,7 +157,8 @@ description: "How to prevent Reverse De La Riva Recovery in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/K3qRyXTPixY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/K3qRyXTPixY",
       "url": "https://www.youtube.com/watch?v=K3qRyXTPixY",
-      "duration": "PT68S"
+      "duration": "PT68S",
+      "uploadDate": "2020-07-24T17:42:50-07:00"
     }
   ]
 }
@@ -174,6 +175,8 @@ As the top player defending against RDLR Recovery, your objective is to recogniz
 The defender's strategic framework centers on three pillars: pressure consolidation to prevent the hip escape, leg control to block hook reinsertion, and grip denial to prevent them from rebuilding secondary controls. When you feel the bottom player begin to shrimp, that is your cue to accelerate your passing progression rather than pause. Every second you give them to reorganize increases the probability that their recovery succeeds. The most common error from the top perspective is assuming a partially cleared guard is equivalent to a passed guard—this complacency allows skilled guard players to rebuild their position from the smallest remaining connection.
 
 **Opponent's Starting Position**: [[Positions/De La Riva Guard/Reverse De La Riva Guard]] (Bottom)
+
+**Other side**: [[Transitions/Reverse De La Riva Recovery/Attacker|Reverse De La Riva Recovery as the attacker]] · **Both sides**: [[Transitions/Reverse De La Riva Recovery|Reverse De La Riva Recovery]]
 
 </section>
 

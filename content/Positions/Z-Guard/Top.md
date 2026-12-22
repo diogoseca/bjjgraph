@@ -171,7 +171,8 @@ description: "Master Z-Guard Top in BJJ. Complete guide covering passing strateg
       "thumbnailUrl": "https://i.ytimg.com/vi/39EhiiW-p6o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/39EhiiW-p6o",
       "url": "https://www.youtube.com/watch?v=39EhiiW-p6o",
-      "duration": "PT151S"
+      "duration": "PT151S",
+      "uploadDate": "2019-01-18T11:15:35-08:00"
     }
   ]
 }
@@ -191,6 +192,8 @@ Z-Guard Top represents the passing position where the top player faces an oppone
 The strategic challenge of Z-Guard Top lies in overcoming the bottom player's superior defensive geometry. The elevated knee shield creates a mechanical advantage that makes simple forward pressure ineffective, requiring the top player to employ sophisticated passing strategies that combine pressure application with angular movement. The position demands winning multiple simultaneous battles: the underhook war on the far side, the knee shield collapse through proper weight distribution, and the grip fighting that determines whether sweeps or passes succeed. Elite passers understand that Z-Guard Top is not about overwhelming force but rather systematic dismantling of the bottom player's defensive structure through precise control point acquisition.
 
 From a competitive perspective, mastering Z-Guard Top passing is essential for any serious practitioner, as this defensive structure has become ubiquitous in modern BJJ across all belt levels and competition formats. The position serves as a critical testing ground for passing principles including pressure application, base maintenance, and reaction-based technique chaining. Understanding how to efficiently pass Z-Guard separates competent grapplers from elite competitors, as the position requires technical sophistication rather than relying solely on physical attributes. For the top player, Z-Guard represents both challenge and opportunity - while the defensive frames create significant obstacles, successful passes from this position often lead directly to dominant control positions with excellent submission opportunities.
+
+**Other side**: [[Positions/Z-Guard/Bottom|Z-Guard from the bottom]] · **Both sides**: [[Positions/Z-Guard|Z-Guard]]
 
 </section>
 
@@ -388,7 +391,7 @@ Positional sparring starting from Z-Guard with emphasis on grip fighting. Top pl
 
 ## Related Positions and Techniques
 
-- **[[Z-Guard Bottom]]** - Opposite perspective - defensive position
+- **Z-Guard Bottom** - Opposite perspective - defensive position
 - **[[Positions/Half Guard/Knee Shield Half Guard]]** - Related position with similar mechanics
 - **[[Positions/Half Guard]]** - Parent position without knee shield frame
 - **[[Positions/Side Control]]** - Primary passing destination

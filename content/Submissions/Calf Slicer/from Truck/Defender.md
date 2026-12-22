@@ -161,6 +161,8 @@ Defending the calf slicer from truck requires addressing two simultaneous proble
 **Opponent's Starting Position**: [[Positions/Twister Control/Truck]] (Top)
 
 
+**Other side**: [[Submissions/Calf Slicer/from Truck/Attacker|Calf Slicer from Truck as the attacker]] · **Both sides**: [[Submissions/Calf Slicer/from Truck|Calf Slicer from Truck]]
+
 </section>
 
 

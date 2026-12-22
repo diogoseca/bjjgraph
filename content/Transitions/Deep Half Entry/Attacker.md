@@ -191,7 +191,8 @@ description: "How to execute Deep Half Entry in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/i_GRH8pQgU8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/i_GRH8pQgU8?start=17",
       "url": "https://www.youtube.com/watch?v=i_GRH8pQgU8",
-      "duration": "PT354S"
+      "duration": "PT354S",
+      "uploadDate": "2020-05-07T16:13:01-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute Deep Half Entry in BJJ. Attacking perspective with 
 The Deep Half Entry from the attacker's perspective is about converting a defensive half guard bottom position into an offensive deep half guard platform. As the attacker, your objective is to thread your body underneath your opponent's center of gravity, establishing a deep underhook on their near leg and positioning your head below their hip line. This creates a fulcrum-based leverage system where your opponent's own weight becomes the engine for your sweeps. The entry demands precise sequencing: frame to create space, secure the underhook, rotate underneath, establish head position, hook the far leg. Each step builds on the previous one, and skipping steps leads to failed entries or counters. Mastering the timing of when to initiate the entry is equally important as the mechanics themselves, with the ideal window occurring when your opponent commits forward pressure.
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Deep Half Entry/Defender|Deep Half Entry as the defender]] · **Both sides**: [[Transitions/Deep Half Entry|Deep Half Entry]]
 
 </section>
 

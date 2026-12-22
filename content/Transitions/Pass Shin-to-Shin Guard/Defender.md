@@ -165,7 +165,8 @@ description: "Complete defensive guide against Shin-to-Shin Guard passing attemp
       "thumbnailUrl": "https://i.ytimg.com/vi/tTQlgZzGHsY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tTQlgZzGHsY",
       "url": "https://www.youtube.com/watch?v=tTQlgZzGHsY",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2016-01-27T14:49:47-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Complete defensive guide against Shin-to-Shin Guard passing attemp
 Defending against shin-to-shin guard passes requires understanding the passer's sequential attack pattern and disrupting it at the earliest possible stage. The guard player's primary advantage is that the shin connection creates constant off-balancing pressure that the passer must address before safely advancing. Effective defense means recognizing when the passer begins their clearing sequence and either reinforcing the connection, transitioning to a more favorable guard position, or exploiting the passer's compromised base during clearing to initiate sweeps and entries. The defender who waits passively for the pass to develop has already lost—proactive recognition and early response are essential for guard retention against skilled passers.
 
 **Opponent's Starting Position**: [[Positions/Shin-to-Shin Guard]] (Top)
+
+**Other side**: [[Transitions/Pass Shin-to-Shin Guard/Attacker|Pass Shin-to-Shin Guard as the attacker]] · **Both sides**: [[Transitions/Pass Shin-to-Shin Guard|Pass Shin-to-Shin Guard]]
 
 </section>
 

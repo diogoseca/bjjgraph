@@ -163,6 +163,8 @@ The psychological component of Meathook Top cannot be understated. The position 
 
 Energy management in escape attempts requires strategic consideration. Explosive movements consume significant energy but offer the best chance for arm extraction against tight Meathook control. Top players must choose timing carefully—waiting for the bottom player's grip to loosen slightly or their attention to shift toward submission setup. Premature explosion wastes energy without achieving escape, while delayed response allows submission completion. Reading the bottom player's intentions and timing explosive escape attempts to their transitional moments offers the highest success probability.
 
+**Other side**: [[Positions/Rubber Guard/Meathook/Bottom|Meathook from the bottom]] · **Both sides**: [[Positions/Rubber Guard/Meathook|Meathook]]
+
 </section>
 
 
@@ -220,7 +222,7 @@ Energy management in escape attempts requires strategic consideration. Explosive
 
 **If trapped in Meathook with tight shin hook and active grip control:**
 - Execute **[[Transitions/Arm Extraction/Attacker|Arm Extraction]]** → [[Positions/Closed Guard]] (Probability: 45%)
-- Execute **[[Base Widening/Attacker|Base Widening]]** → [[Positions/Closed Guard]] (Probability: 35%)
+- Execute **Base Widening** → [[Positions/Closed Guard]] (Probability: 35%)
 
 
 **If bottom player shifts hips toward gogoplata setup:**

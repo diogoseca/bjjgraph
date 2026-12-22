@@ -160,6 +160,8 @@ As the defender against the Transition to Leg Hook, you are in Half Guard Bottom
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
 
+**Other side**: [[Transitions/Half Guard to Leg Hook/Attacker|Half Guard to Leg Hook as the attacker]] · **Both sides**: [[Transitions/Half Guard to Leg Hook|Half Guard to Leg Hook]]
+
 </section>
 
 

@@ -158,6 +158,8 @@ Advanced defensive strategy goes beyond simple retention. When the bottom player
 
 **Opponent's Starting Position**: [[Positions/Leg Knot]] (Bottom)
 
+**Other side**: [[Transitions/Extract leg and establish Single Leg X/Attacker|Extract leg and establish Single Leg X as the attacker]] · **Both sides**: [[Transitions/Extract leg and establish Single Leg X|Extract leg and establish Single Leg X]]
+
 </section>
 
 

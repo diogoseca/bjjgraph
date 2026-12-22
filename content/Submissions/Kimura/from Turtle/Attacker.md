@@ -191,7 +191,8 @@ description: "How to execute Kimura from Turtle in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/OCLcRT-T6v8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OCLcRT-T6v8?start=2",
       "url": "https://www.youtube.com/watch?v=OCLcRT-T6v8",
-      "duration": "PT131S"
+      "duration": "PT131S",
+      "uploadDate": "2016-06-14T09:48:01-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Kimura from Turtle in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/axrl5lhbE-A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/axrl5lhbE-A",
       "url": "https://www.youtube.com/watch?v=axrl5lhbE-A",
-      "duration": "PT309S"
+      "duration": "PT309S",
+      "uploadDate": "2019-12-17T00:00:00-08:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "How to execute Kimura from Turtle in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/R_2_oKfgvfw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/R_2_oKfgvfw",
       "url": "https://www.youtube.com/watch?v=R_2_oKfgvfw",
-      "duration": "PT45S"
+      "duration": "PT45S",
+      "uploadDate": "2018-06-22T05:46:27-07:00"
     },
     {
       "@type": "VideoObject",
@@ -221,7 +224,8 @@ description: "How to execute Kimura from Turtle in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/IA4laaUMfD8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IA4laaUMfD8",
       "url": "https://www.youtube.com/watch?v=IA4laaUMfD8",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2022-06-21T08:38:16-07:00"
     }
   ]
 }
@@ -237,6 +241,8 @@ The Kimura from Turtle is a powerful shoulder lock submission that capitalizes o
 
 **From Position**: [[Positions/Turtle]] (Top)
 
+
+**Other side**: [[Submissions/Kimura/from Turtle/Defender|Kimura from Turtle as the defender]] · **Both sides**: [[Submissions/Kimura/from Turtle|Kimura from Turtle]]
 
 </section>
 

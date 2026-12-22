@@ -197,7 +197,8 @@ description: "Execute the Underhook Sweep from Dogfight to reverse position in B
       "thumbnailUrl": "https://i.ytimg.com/vi/K7U2uBUfq-c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/K7U2uBUfq-c",
       "url": "https://www.youtube.com/watch?v=K7U2uBUfq-c",
-      "duration": "PT128S"
+      "duration": "PT128S",
+      "uploadDate": "2022-05-17T17:16:34-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Execute the Underhook Sweep from Dogfight to reverse position in B
       "thumbnailUrl": "https://i.ytimg.com/vi/fjDBmFzfhgI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fjDBmFzfhgI",
       "url": "https://www.youtube.com/watch?v=fjDBmFzfhgI",
-      "duration": "PT144S"
+      "duration": "PT144S",
+      "uploadDate": "2020-10-15T07:32:01-07:00"
     }
   ]
 }
@@ -222,6 +224,8 @@ description: "Execute the Underhook Sweep from Dogfight to reverse position in B
 As the attacker executing the Underhook Sweep from Dogfight, you are the bottom player in a dogfight position who has established a deep underhook and is looking to convert that grip advantage into a complete positional reversal. Your primary task is to use the underhook as a lever to rotate the opponent over their trapped knee while simultaneously removing their far-side posting ability. The sweep requires coordinating three elements: forward pressure through the underhook, far-side base removal with your free hand, and explosive leg drive from your outside posting leg. Timing is critical—the sweep works best when the opponent's weight is neutral or shifting backward, not when they are driving forward with heavy whizzer pressure. Read the opponent's weight distribution through tactile feedback in the underhook and initiate the sweep during windows of compromised balance.
 
 **From Position**: [[Positions/Dogfight Position]] (Bottom)
+
+**Other side**: [[Transitions/Underhook Sweep from Dogfight/Defender|Underhook Sweep from Dogfight as the defender]] · **Both sides**: [[Transitions/Underhook Sweep from Dogfight|Underhook Sweep from Dogfight]]
 
 </section>
 

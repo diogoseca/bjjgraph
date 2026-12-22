@@ -165,7 +165,8 @@ description: "Defend the toe hold from Backside 50-50 in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/3a9k8-ZcYrk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3a9k8-ZcYrk",
       "url": "https://www.youtube.com/watch?v=3a9k8-ZcYrk",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2023-11-02T17:00:29-07:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending the toe hold from Backside 50-50 requires early recognition and immedi
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Backside 50-50]] (Top)
 
+
+**Other side**: [[Submissions/Toe Hold/from Backside 50-50/Attacker|Toe Hold from Backside 50-50 as the attacker]] · **Both sides**: [[Submissions/Toe Hold/from Backside 50-50|Toe Hold from Backside 50-50]]
 
 </section>
 

@@ -138,6 +138,8 @@ As the bottom player in Electric Chair, your opponent's most immediate defensive
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Electric Chair]] (Top)
 
+**Other side**: [[Transitions/Straighten Leg Defense from Electric Chair/Attacker|Straighten Leg Defense from Electric Chair as the attacker]] · **Both sides**: [[Transitions/Straighten Leg Defense from Electric Chair|Straighten Leg Defense from Electric Chair]]
+
 </section>
 
 

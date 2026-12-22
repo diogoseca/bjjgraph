@@ -197,7 +197,8 @@ description: "Master executing the Sweep from Knee Shield in BJJ. Learn underhoo
       "thumbnailUrl": "https://i.ytimg.com/vi/hU61Nd_Vzys/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hU61Nd_Vzys",
       "url": "https://www.youtube.com/watch?v=hU61Nd_Vzys",
-      "duration": "PT53S"
+      "duration": "PT53S",
+      "uploadDate": "2022-01-01T10:06:22-08:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Master executing the Sweep from Knee Shield in BJJ. Learn underhoo
       "thumbnailUrl": "https://i.ytimg.com/vi/YEVojixbKs8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YEVojixbKs8",
       "url": "https://www.youtube.com/watch?v=YEVojixbKs8",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2021-07-12T23:55:41-07:00"
     }
   ]
 }
@@ -222,6 +224,8 @@ description: "Master executing the Sweep from Knee Shield in BJJ. Learn underhoo
 As the attacker executing the Sweep from Knee Shield, your objective is to transform the knee shield from a defensive barrier into an offensive lever that topples the top player. The sweep requires coordinating multiple elements simultaneously: maintaining the knee shield frame for distance management, securing a deep underhook for driving force, creating an off-angle through hip movement, and controlling the far side to prevent posting. The technique rewards patience in setup followed by explosive commitment during execution, and understanding the mechanical interplay between the push of the shield and pull of the underhook is essential for consistent success against resisting opponents.
 
 **From Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Sweep from Knee Shield/Defender|Sweep from Knee Shield as the defender]] · **Both sides**: [[Transitions/Sweep from Knee Shield|Sweep from Knee Shield]]
 
 </section>
 

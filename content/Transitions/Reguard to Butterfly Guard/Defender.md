@@ -160,6 +160,8 @@ As the defender facing the reguard to butterfly guard, you are the top player wo
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard/Butterfly Hook Control]] (Bottom)
 
+**Other side**: [[Transitions/Reguard to Butterfly Guard/Attacker|Reguard to Butterfly Guard as the attacker]] · **Both sides**: [[Transitions/Reguard to Butterfly Guard|Reguard to Butterfly Guard]]
+
 </section>
 
 

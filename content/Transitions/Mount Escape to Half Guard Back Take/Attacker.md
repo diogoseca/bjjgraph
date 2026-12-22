@@ -191,7 +191,8 @@ description: "How to execute Mount Escape to Half Guard Back Take in BJJ. Comple
       "thumbnailUrl": "https://i.ytimg.com/vi/bwg_jawS8-0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bwg_jawS8-0?start=21",
       "url": "https://www.youtube.com/watch?v=bwg_jawS8-0",
-      "duration": "PT276S"
+      "duration": "PT276S",
+      "uploadDate": "2012-04-01T09:55:46-07:00"
     }
   ]
 }
@@ -208,6 +209,8 @@ This chain technique transforms the worst position in BJJ (mount bottom) into th
 The technique requires reading the opponent's response at the half guard checkpoint. If they settle into half guard top and begin passing, you default to standard half guard defense. If they aggressively try to extract their leg (the more common response), you capitalize on their movement to take the back. This read-and-react element makes the technique highly adaptable.
 
 **From Position**: [[Positions/Mount]] (Bottom)
+
+**Other side**: [[Transitions/Mount Escape to Half Guard Back Take/Defender|Mount Escape to Half Guard Back Take as the defender]] · **Both sides**: [[Transitions/Mount Escape to Half Guard Back Take|Mount Escape to Half Guard Back Take]]
 
 </section>
 

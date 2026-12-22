@@ -157,7 +157,8 @@ description: "Complete guide to preventing posture recovery from Williams Guard.
       "thumbnailUrl": "https://i.ytimg.com/vi/JiBpEOPBkGs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JiBpEOPBkGs?start=175",
       "url": "https://www.youtube.com/watch?v=JiBpEOPBkGs",
-      "duration": "PT372S"
+      "duration": "PT372S",
+      "uploadDate": "2020-11-25T19:55:37-08:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Complete guide to preventing posture recovery from Williams Guard.
       "thumbnailUrl": "https://i.ytimg.com/vi/P4MZrC6752A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/P4MZrC6752A",
       "url": "https://www.youtube.com/watch?v=P4MZrC6752A",
-      "duration": "PT69S"
+      "duration": "PT69S",
+      "uploadDate": "2020-03-04T21:10:22-08:00"
     }
   ]
 }
@@ -182,6 +184,8 @@ description: "Complete guide to preventing posture recovery from Williams Guard.
 Defending against posture recovery from Williams Guard means maintaining the integrated control system where shoulder lock pressure and guard structure reinforce each other. As the Williams Guard bottom player, your opponent's posture attempt represents a critical moment where their defensive movement can be converted into offensive opportunity. Every weight shift they make to escape creates temporary base instability exploitable for sweeps, while their arm extraction attempts open transition pathways to omoplata, triangle, and back take positions. Your primary defensive objective is maintaining the shoulder lock connection that prevents postural advancement, but your secondary objective—equally important—is recognizing and capitalizing on the offensive windows that escape attempts create. The most skilled Williams Guard players welcome posture attempts because each one provides a predictable set of reactions that feed directly into their attacking chains.
 
 **Opponent's Starting Position**: [[Positions/Williams Guard]] (Top)
+
+**Other side**: [[Transitions/Posture from Williams Guard/Attacker|Posture from Williams Guard as the attacker]] · **Both sides**: [[Transitions/Posture from Williams Guard|Posture from Williams Guard]]
 
 </section>
 

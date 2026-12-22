@@ -159,7 +159,8 @@ description: "Defend against the guillotine choke from Twister Control. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/v-CRBRea_KY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/v-CRBRea_KY",
       "url": "https://www.youtube.com/watch?v=v-CRBRea_KY",
-      "duration": "PT319S"
+      "duration": "PT319S",
+      "uploadDate": "2021-10-27T12:51:37-07:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "Defend against the guillotine choke from Twister Control. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/46LaXNe6rJo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/46LaXNe6rJo",
       "url": "https://www.youtube.com/watch?v=46LaXNe6rJo",
-      "duration": "PT594S"
+      "duration": "PT594S",
+      "uploadDate": "2022-01-31T05:00:02-08:00"
     }
   ]
 }
@@ -185,6 +187,8 @@ Defending the guillotine from Twister Control requires recognizing that your esc
 
 **Opponent's Starting Position**: [[Positions/Twister Control]] (Top)
 
+
+**Other side**: [[Submissions/Guillotine Choke/from Twister Control/Attacker|Guillotine Choke from Twister Control as the attacker]] · **Both sides**: [[Submissions/Guillotine Choke/from Twister Control|Guillotine Choke from Twister Control]]
 
 </section>
 

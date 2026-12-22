@@ -173,7 +173,8 @@ description: "Defend and survive the body triangle squeeze submission in BJJ. Re
       "thumbnailUrl": "https://i.ytimg.com/vi/hgaULMND3ag/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hgaULMND3ag",
       "url": "https://www.youtube.com/watch?v=hgaULMND3ag",
-      "duration": "PT129S"
+      "duration": "PT129S",
+      "uploadDate": "2021-03-28T05:30:10-07:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "Defend and survive the body triangle squeeze submission in BJJ. Re
       "thumbnailUrl": "https://i.ytimg.com/vi/VYef5MPcNZA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VYef5MPcNZA",
       "url": "https://www.youtube.com/watch?v=VYef5MPcNZA",
-      "duration": "PT143S"
+      "duration": "PT143S",
+      "uploadDate": "2021-08-12T17:22:50-07:00"
     }
   ]
 }
@@ -200,6 +202,8 @@ As the defender trapped in a body triangle, recognizing when your opponent trans
 Unlike defending a choke where the threat is binary, defending the squeeze requires managing progressive discomfort while executing systematic escape sequences. The squeeze degrades your cardiovascular capacity with every second under compression, creating urgency to escape before your defensive ability is eroded below the threshold needed for technical escape execution. Understanding the mechanics of how the triangle generates pressure allows you to find structural weaknesses in the lock and work toward breaking the figure-four configuration while protecting against the combined choke-squeeze threat.
 
 **Opponent's Starting Position**: [[Positions/Back Control/Body Triangle]] (Top)
+
+**Other side**: [[Transitions/Body Triangle Squeeze/Attacker|Body Triangle Squeeze as the attacker]] · **Both sides**: [[Transitions/Body Triangle Squeeze|Body Triangle Squeeze]]
 
 </section>
 

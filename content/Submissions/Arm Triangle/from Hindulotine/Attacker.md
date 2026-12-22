@@ -185,7 +185,8 @@ description: "Arm Triangle from Hindulotine (attacker): Maintain a stable guard 
       "thumbnailUrl": "https://i.ytimg.com/vi/WSz5MbUhb_0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WSz5MbUhb_0",
       "url": "https://www.youtube.com/watch?v=WSz5MbUhb_0",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2018-04-10T02:55:28-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Arm Triangle from Hindulotine (attacker): Maintain a stable guard 
       "thumbnailUrl": "https://i.ytimg.com/vi/f2Sm-KgO-jA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/f2Sm-KgO-jA",
       "url": "https://www.youtube.com/watch?v=f2Sm-KgO-jA",
-      "duration": "PT245S"
+      "duration": "PT245S",
+      "uploadDate": "2022-11-10T04:12:46-08:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "Arm Triangle from Hindulotine (attacker): Maintain a stable guard 
       "thumbnailUrl": "https://i.ytimg.com/vi/bVNnVVnAWnU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bVNnVVnAWnU",
       "url": "https://www.youtube.com/watch?v=bVNnVVnAWnU",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2022-05-10T22:30:04-07:00"
     }
   ]
 }
@@ -229,6 +232,8 @@ For a separately established top-side finish, chest pressure helps keep the trap
 
 **From Position**: [[Positions/Hindulotine]] (Bottom)
 
+
+**Other side**: [[Submissions/Arm Triangle/from Hindulotine/Defender|Arm Triangle from Hindulotine as the defender]] · **Both sides**: [[Submissions/Arm Triangle/from Hindulotine|Arm Triangle from Hindulotine]]
 
 </section>
 

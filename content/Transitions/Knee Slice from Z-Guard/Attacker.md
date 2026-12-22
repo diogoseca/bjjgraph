@@ -191,7 +191,8 @@ description: "Complete attacker guide for the Knee Slice from Z-Guard. Learn shi
       "thumbnailUrl": "https://i.ytimg.com/vi/yj_6xcl2emA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yj_6xcl2emA",
       "url": "https://www.youtube.com/watch?v=yj_6xcl2emA",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2022-08-22T14:49:13-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete attacker guide for the Knee Slice from Z-Guard. Learn shi
 The Knee Slice from Z-Guard Attacker perspective focuses on systematically dismantling the elevated knee shield structure before executing a penetrating knee slice to achieve side control. Success requires disciplined sequencing—rushing the slice without proper shield collapse is the single most common failure point at every level. The attacker must establish upper body dominance through crossface or collar control, progressively collapse the knee shield using directed hip pressure, and only then initiate the slicing motion at the correct angle to cut through the half guard entanglement. The technique rewards patience and methodical execution over explosive athleticism, making it accessible to practitioners of all body types when the mechanics are properly understood.
 
 **From Position**: [[Positions/Z-Guard]] (Top)
+
+**Other side**: [[Transitions/Knee Slice from Z-Guard/Defender|Knee Slice from Z-Guard as the defender]] · **Both sides**: [[Transitions/Knee Slice from Z-Guard|Knee Slice from Z-Guard]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "How to execute the kneebar from leg entanglement in BJJ. Complete 
       "thumbnailUrl": "https://i.ytimg.com/vi/ZjUjsfoUGGQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZjUjsfoUGGQ?start=350",
       "url": "https://www.youtube.com/watch?v=ZjUjsfoUGGQ",
-      "duration": "PT691S"
+      "duration": "PT691S",
+      "uploadDate": "2022-12-22T04:59:35-08:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Attacking the kneebar from leg entanglement leverages pre-existing lower body co
 
 **From Position**: [[Positions/Leg Entanglement]] (Top)
 
+
+**Other side**: [[Submissions/Kneebar/from Leg Entanglement/Defender|Kneebar from Leg Entanglement as the defender]] · **Both sides**: [[Submissions/Kneebar/from Leg Entanglement|Kneebar from Leg Entanglement]]
 
 </section>
 

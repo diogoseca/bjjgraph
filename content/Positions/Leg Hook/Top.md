@@ -170,7 +170,8 @@ description: "Master Leg Hook Top in BJJ. Control position from half guard top w
       "thumbnailUrl": "https://i.ytimg.com/vi/sLEo5uBwhj0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sLEo5uBwhj0",
       "url": "https://www.youtube.com/watch?v=sLEo5uBwhj0",
-      "duration": "PT150S"
+      "duration": "PT150S",
+      "uploadDate": "2021-03-21T22:00:06-07:00"
     }
   ]
 }
@@ -183,6 +184,8 @@ description: "Master Leg Hook Top in BJJ. Control position from half guard top w
 <section id="overview" class="content-section">
 
 Leg Hook Top Position represents a transitional control state where the top practitioner has achieved significant advancement in passing half guard by controlling the bottom player's leg with a hooking motion. This position occurs when the top player has managed to get their leg underneath or around the bottom player's defending leg, creating a powerful mechanical advantage for completing the pass. The hook serves multiple purposes: it controls the bottom player's hip mobility, prevents them from recovering full guard, and provides a stable base for the top player to advance their position. This is a critical waypoint in the passing sequence, where the top player has moved beyond the initial stages of half guard engagement but has not yet fully cleared the legs to achieve side control or mount. The position requires precise weight distribution, hip control, and timing to prevent the bottom player from using the momentary instability to re-guard or create scrambles. Understanding this position is essential for both passers who need to recognize the window of opportunity it creates, and bottom players who must understand the defensive requirements to prevent advancement.
+
+**Other side**: [[Positions/Leg Hook/Bottom|Leg Hook from the bottom]] · **Both sides**: [[Positions/Leg Hook|Leg Hook]]
 
 </section>
 
@@ -270,7 +273,7 @@ Leg Hook Top Position represents a transitional control state where the top prac
 
 
 **Else if bottom player extends arms to push or frame:**
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 50%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 50%)
 - Execute **[[Transitions/Darce Setup/Attacker|Darce Setup]]** → [[Positions/Darce Control]] (Probability: 45%)
 
 

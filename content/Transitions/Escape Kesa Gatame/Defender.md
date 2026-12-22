@@ -157,7 +157,8 @@ description: "Defend against Escape from Kesa Gatame in BJJ. Learn to maintain k
       "thumbnailUrl": "https://i.ytimg.com/vi/g2DJyaBI2pk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/g2DJyaBI2pk",
       "url": "https://www.youtube.com/watch?v=g2DJyaBI2pk",
-      "duration": "PT95S"
+      "duration": "PT95S",
+      "uploadDate": "2018-02-19T22:49:23-08:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Defend against Escape from Kesa Gatame in BJJ. Learn to maintain k
 As the defender maintaining scarf hold against escape attempts, your primary objective is preserving the perpendicular pin while capitalizing on the bottom player's escape attempts to advance position or attack submissions. Effective defense requires understanding each escape pathway the bottom player may attempt and having pre-loaded counters that transform their escape energy into positional advancement for you. The defensive game from scarf hold top centers on maintaining the three pillars of control: heavy hip pressure through the ribcage, tight head control preventing rotation, and firm near arm isolation eliminating the bottom player's strongest defensive tool. When escape attempts compromise one pillar, the remaining two must compensate while you work to restore full control or transition to an even more dominant position.
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kesa Gatame]] (Bottom)
+
+**Other side**: [[Transitions/Escape Kesa Gatame/Attacker|Escape Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Escape Kesa Gatame|Escape Kesa Gatame]]
 
 </section>
 

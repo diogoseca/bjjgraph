@@ -171,7 +171,8 @@ description: "Master De La Riva Guard Top passing in BJJ. Complete guide coverin
       "thumbnailUrl": "https://i.ytimg.com/vi/okJK3uSS1M0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/okJK3uSS1M0",
       "url": "https://www.youtube.com/watch?v=okJK3uSS1M0",
-      "duration": "PT190S"
+      "duration": "PT190S",
+      "uploadDate": "2026-01-16T12:00:54-08:00"
     }
   ]
 }
@@ -193,6 +194,8 @@ De La Riva guard is one of the most popular and effective open guards in modern 
 The fundamental strategic tension for the top player is that DLR operates most effectively at mid-range. The hook-plus-ankle-grip combination creates a powerful control system at this distance, so the passer must choose between two macro strategies: either create distance to extend and weaken the guard structure, or collapse the space entirely to nullify the hook's leverage. Both approaches have merit depending on the bottom player's grip configuration and athletic attributes. Pressure passers who can flatten the DLR player's hips tend to favor closing distance, while mobile passers who chain toreando and leg drag sequences prefer creating space first.
 
 The most effective DLR passers develop a systematic approach that addresses each control element in sequence: first strip or neutralize the ankle grip, then address the DLR hook through positioning or backstep, and finally execute the guard pass before the bottom player can re-establish their control structure. This methodical dismantling of the guard's components is far more reliable than attempting to pass directly through an established DLR framework, which plays into the guard player's strengths and exposes the passer to sweeps and back takes.
+
+**Other side**: [[Positions/De La Riva Guard/Bottom|De La Riva Guard from the bottom]] · **Both sides**: [[Positions/De La Riva Guard|De La Riva Guard]]
 
 </section>
 

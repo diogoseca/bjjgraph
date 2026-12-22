@@ -164,6 +164,8 @@ The most favorable defensive outcomes involve either preventing the mount transi
 
 **Opponent's Starting Position**: [[Positions/Gift Wrap]] (Top)
 
+**Other side**: [[Transitions/Gift Wrap to Technical Mount/Attacker|Gift Wrap to Technical Mount as the attacker]] · **Both sides**: [[Transitions/Gift Wrap to Technical Mount|Gift Wrap to Technical Mount]]
+
 </section>
 
 

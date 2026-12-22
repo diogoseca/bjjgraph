@@ -157,7 +157,8 @@ description: "Defend against the ankle lock from X-Guard in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/JSOM86_1lRo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JSOM86_1lRo",
       "url": "https://www.youtube.com/watch?v=JSOM86_1lRo",
-      "duration": "PT111S"
+      "duration": "PT111S",
+      "uploadDate": "2021-12-01T10:11:26-08:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Defend against the ankle lock from X-Guard in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/DqoqyOCli0I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DqoqyOCli0I",
       "url": "https://www.youtube.com/watch?v=DqoqyOCli0I",
-      "duration": "PT169S"
+      "duration": "PT169S",
+      "uploadDate": "2020-03-27T13:15:22-07:00"
     }
   ]
 }
@@ -183,6 +185,8 @@ Defending the ankle lock from X-Guard demands early recognition and systematic r
 
 **Opponent's Starting Position**: [[Positions/X-Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Ankle Lock/from X-Guard/Attacker|Ankle Lock from X-Guard as the attacker]] · **Both sides**: [[Submissions/Ankle Lock/from X-Guard|Ankle Lock from X-Guard]]
 
 </section>
 

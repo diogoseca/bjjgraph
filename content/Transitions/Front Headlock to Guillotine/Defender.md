@@ -165,7 +165,8 @@ description: "How to defend against Front Headlock to Guillotine in BJJ. Recogni
       "thumbnailUrl": "https://i.ytimg.com/vi/yRBifx2FEwA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yRBifx2FEwA?start=110",
       "url": "https://www.youtube.com/watch?v=yRBifx2FEwA",
-      "duration": "PT558S"
+      "duration": "PT558S",
+      "uploadDate": "2024-01-09T12:54:52-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Front Headlock to Guillotine in BJJ. Recogni
       "thumbnailUrl": "https://i.ytimg.com/vi/OQYU2BXdEEw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OQYU2BXdEEw",
       "url": "https://www.youtube.com/watch?v=OQYU2BXdEEw",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2023-02-11T06:41:14-08:00"
     }
   ]
 }
@@ -194,6 +196,8 @@ The defensive framework operates on a hierarchy of priorities: first, protect yo
 The critical defensive window occurs during the grip change phase - the moment your opponent releases their front headlock grip to slide deeper for the guillotine. This is when their control is weakest and your escape opportunities are greatest. Training to recognize this transition moment and respond with pre-programmed defensive reactions is essential for surviving against opponents with strong front headlock systems.
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
+
+**Other side**: [[Transitions/Front Headlock to Guillotine/Attacker|Front Headlock to Guillotine as the attacker]] · **Both sides**: [[Transitions/Front Headlock to Guillotine|Front Headlock to Guillotine]]
 
 </section>
 

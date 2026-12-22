@@ -2,7 +2,16 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-  html,body{margin:0;padding:0;height:100%;background:#1a1a2e;overflow:hidden;}
+  html,body{margin:0;padding:0;background:#1a1a2e;}
+  /* THE PAGE IS ONE SCREEN ONLY WHILE THE APP HAS IT (v1.410.8). The app draws on a fixed screen, so the document under
+     it must not scroll. But this sheet outlives the app: when the bundle is refused or fails the loader clears
+     data-variant, and when the app itself gives up it sets "legacy", and the static article comes back under these
+     rules. Locked, it showed 5 of the Mount page's 176 blocks and no wheel moved it. The loader sets "neural" before it
+     asks for this file, and nothing else starts the app, so a player's page is locked exactly as it was. Keyed on
+     "neural" and not on the attribute being gone, because there are two fallbacks. The /dev catalog takes this sheet
+     with no attribute and unlocks itself (forward/shared/catalog.css). The ground above stays unkeyed: it is what the
+     fallback's pale text stands on. Tests: robots-render.spec.ts (the fallback), legacy-gone.spec.ts (the player). */
+  html[data-variant="neural"],html[data-variant="neural"] body{height:100%;overflow:hidden;}
   *{box-sizing:border-box;}
   /* ROOM1 (v1.373.0): six keyframes left here that no rule, no bundle and no spec named (ngFadeUp, ngHintFade, ngTabPulse,
      ngCount, ngNudge, ngPulseChip): 523 B raw, 130 B gzip of the first download. A new animation names its own. */
@@ -43,18 +52,13 @@
   [data-reader-pending]{visibility:hidden!important;}
   .ng-logo,.ng-search{transition:background .14s,color .14s;filter:drop-shadow(0 1px 3px rgba(0,0,0,.7));}
   .ng-logo:hover,.ng-search:hover{background:rgba(255,255,255,.07)!important;color:#fff!important;}
-  /* v1.254.0: the legend's key shows on the map alone; the win bar steps aside under the column (WINBAR1; updateUiShift, the one writer).
-     Hidden, never removed: visibility takes each out of hit-testing and the accessibility tree, and the bar keeps its one painter.
-     The key's !importants outrank its inline opacity (the hand's fade) and its inline .6s transition. */
+  /* v1.254.0: the legend's key shows on the map alone (updateUiShift, the one writer). Hidden, never removed: visibility takes it out of
+     hit-testing and the accessibility tree. The key's !importants outrank its inline opacity (the hand's fade) and its .6s transition.
+     (WINBAR3, 2026-12-22: the Win/Lose bar beside it, its away and its WINFADE fade are retired, rules and all.) */
   .ng-legendkey[data-away]{opacity:0!important;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s!important;}
-  .ng-winbar{transition:opacity .3s ease;}
   /* UXLAB #9, #35: the KEY, its first seconds on the page over, fades for .6s and is then hidden for the visit (`data-gone`; after
-     the rule above, so its .6s wins). PR #513's M3: only the key. The win bar is information, not legend, and keeps its own rules */
+     the rule above, so its .6s wins) */
   .ng-legendkey[data-gone]{opacity:0!important;visibility:hidden;transition:opacity .6s ease-in,visibility 0s .6s!important;}
-  .ng-winbar[data-away]{opacity:0;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s;}
-  /* WINFADE (owner, 2026-12-15): beside any section of a node's page the bar fades 3 s after its last new value or its coming into view
-     (updateUiShift, the one writer). The same fade as away, and the same hidden: no press, no screen reader. */
-  .ng-winbar[data-faded]{opacity:0;visibility:hidden;transition:opacity .3s ease,visibility 0s .3s;}
   @keyframes ngSpin{to{transform:rotate(360deg);}}
   @keyframes ngCardIn{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
   /* ngCardIn overrides `transform` outright, which silently drops the translateX(-50%) that
@@ -392,8 +396,6 @@
     .ng-optionrow{padding-top:10px!important;padding-bottom:6px!important;gap:9px!important;}
     .ng-optionrow:not([data-flush]){padding-left:12px!important;padding-right:12px!important;}
     .ng-legendkey{display:none!important;}
-    .ng-winbar{width:104px!important;}
-    .ng-legend{right:14px!important;bottom:27px!important;gap:0!important;}
     .ng-landcard{bottom:206px!important;max-height:34vh!important;}
     .ng-landcard{width:calc(100vw - 20px)!important;padding:11px 12px 10px!important;}
     /* the replay bar shares the card's dock, at every width — see its rule above */

@@ -165,7 +165,8 @@ description: "X Pass (defender): Control on the knee line plus a light passing l
       "thumbnailUrl": "https://i.ytimg.com/vi/e8lZEZ3pQmg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/e8lZEZ3pQmg",
       "url": "https://www.youtube.com/watch?v=e8lZEZ3pQmg",
-      "duration": "PT53S"
+      "duration": "PT53S",
+      "uploadDate": "2019-02-08T14:38:21-08:00"
     }
   ]
 }
@@ -188,6 +189,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 Make an early escape from the passing angle by keeping a forearm at the shoulder and using a short hip escape to return the knee in front of the passer. Guard retention depends on turning the knees with the hips before the upper-body pin closes.
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Top)
+
+**Other side**: [[Transitions/X Pass/Attacker|X Pass as the attacker]] · **Both sides**: [[Transitions/X Pass|X Pass]]
 
 </section>
 

@@ -157,7 +157,8 @@ description: "Master defending against hand fights from seat belt back control. 
       "thumbnailUrl": "https://i.ytimg.com/vi/y_GjhMb6Qf8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/y_GjhMb6Qf8",
       "url": "https://www.youtube.com/watch?v=y_GjhMb6Qf8",
-      "duration": "PT25S"
+      "duration": "PT25S",
+      "uploadDate": "2017-04-29T07:59:20-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Master defending against hand fights from seat belt back control. 
       "thumbnailUrl": "https://i.ytimg.com/vi/MwxnveKrlxU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MwxnveKrlxU",
       "url": "https://www.youtube.com/watch?v=MwxnveKrlxU",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-05-04T09:41:18-07:00"
     }
   ]
 }
@@ -182,6 +184,8 @@ description: "Master defending against hand fights from seat belt back control. 
 Defending against hand fighting from seat belt back control requires the top player to maintain their grip structure while exploiting the defensive dilemma that hand fighting creates for the bottom player. When the bottom player commits hands to grip breaking, they necessarily reduce their neck defense, creating windows for choke entries and positional improvements. The defender's role is to reinforce grip connections faster than they can be stripped, punish grip fighting with submission advances, and maintain the overall back control structure through adjustments to hooks, chest pressure, and grip configuration. Understanding the bottom player's hand fight methodology allows the defender to anticipate which arm will be targeted and pre-position defenses accordingly, turning their escape attempts into submission opportunities.
 
 **Opponent's Starting Position**: [[Positions/Back Control/Seat Belt Control Back]] (Bottom)
+
+**Other side**: [[Transitions/Hand Fight from Seat Belt Control/Attacker|Hand Fight from Seat Belt Control as the attacker]] · **Both sides**: [[Transitions/Hand Fight from Seat Belt Control|Hand Fight from Seat Belt Control]]
 
 </section>
 

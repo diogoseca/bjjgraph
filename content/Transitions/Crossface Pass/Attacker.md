@@ -185,7 +185,8 @@ description: "How to execute Crossface Pass in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/6eVu3JvalvI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6eVu3JvalvI?start=12",
       "url": "https://www.youtube.com/watch?v=6eVu3JvalvI",
-      "duration": "PT273S"
+      "duration": "PT273S",
+      "uploadDate": "2023-04-23T18:23:37-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Crossface Pass in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/qqaMVmLxklI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qqaMVmLxklI",
       "url": "https://www.youtube.com/watch?v=qqaMVmLxklI",
-      "duration": "PT120S"
+      "duration": "PT120S",
+      "uploadDate": "2023-07-02T12:06:56-07:00"
     }
   ]
 }
@@ -212,6 +214,8 @@ The Crossface Pass from the attacker's perspective demands a systematic approach
 Once the crossface is established and shoulder pressure is driving the opponent flat, the attacker controls the far arm to eliminate framing, then creates the extraction angle by stepping the trapped leg back and walking the free leg forward. The leg extraction uses a circular motion rather than a linear pull, exploiting the anatomical weakness in the defender's leg lock. Throughout this entire sequence, the attacker must maintain forward pressure distribution, keeping weight on the crossface rather than sitting back on the hips. The pass completes when the leg clears and the attacker immediately drops into side control consolidation with chest-to-chest pressure and established grips.
 
 **From Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Crossface Pass/Defender|Crossface Pass as the defender]] · **Both sides**: [[Transitions/Crossface Pass|Crossface Pass]]
 
 </section>
 

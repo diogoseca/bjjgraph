@@ -191,7 +191,8 @@ description: "How to execute Crucifix from Turtle in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/JTw40IV1QlU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JTw40IV1QlU",
       "url": "https://www.youtube.com/watch?v=JTw40IV1QlU",
-      "duration": "PT25S"
+      "duration": "PT25S",
+      "uploadDate": "2015-04-13T14:23:28-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Crucifix from Turtle in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/6NupGdJyV3o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6NupGdJyV3o",
       "url": "https://www.youtube.com/watch?v=6NupGdJyV3o",
-      "duration": "PT26S"
+      "duration": "PT26S",
+      "uploadDate": "2022-01-16T19:26:03-08:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "How to execute Crucifix from Turtle in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/dtyrCY42OQg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dtyrCY42OQg",
       "url": "https://www.youtube.com/watch?v=dtyrCY42OQg",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2020-01-08T11:17:02-08:00"
     }
   ]
 }
@@ -226,6 +229,8 @@ description: "How to execute Crucifix from Turtle in BJJ. Attacking perspective 
 Executing the crucifix from turtle requires a methodical approach that prioritizes arm control sequencing over speed. The attacker must recognize the entry window when the opponent posts an arm or creates space between their elbow and knee, then systematically establish near-side arm control, insert a hook, swim for the far-side arm, and thread the leg over the shoulder to complete the crucifix configuration. Each phase builds on the previous one, and skipping steps leads to position loss. The key insight is that chest-to-back pressure must remain constant throughout the entire transition - any gap in pressure allows the opponent to sit to guard, roll, or stand. Advanced practitioners use this technique as the second prong of a back attack dilemma: threatening standard hooks forces arm exposure, and arm exposure feeds the crucifix entry.
 
 **From Position**: [[Positions/Turtle]] (Top)
+
+**Other side**: [[Transitions/Crucifix from Turtle/Defender|Crucifix from Turtle as the defender]] · **Both sides**: [[Transitions/Crucifix from Turtle|Crucifix from Turtle]]
 
 </section>
 

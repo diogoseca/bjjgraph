@@ -12,7 +12,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-function run(collapsed) {
+function run(collapsed, spread = 901) {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "publication-health-"));
   try {
     const rows = {};
@@ -23,7 +23,9 @@ function run(collapsed) {
       const modified = new Date(
         Date.UTC(2026, 4, 26) + (i % 17) * 7 * 86400000,
       ).toISOString();
-      const clock = new Date(Date.UTC(2026, 8, 20) + (i % 901)).toISOString();
+      const clock = new Date(
+        Date.UTC(2026, 8, 20) + (i % spread),
+      ).toISOString();
       rows[`${i}.html`] = {
         "property=article:published_time":
           collapsed === "published" ? clock : published,
@@ -78,3 +80,16 @@ for (const [kind, fields] of [
     assert.ok(!result.stdout.includes("PAGE_COVERAGE"), result.stdout);
   });
 }
+
+// The span floor is a MEASURED figure and moves with the corpus (LINKS1, v1.411.0: 104 to 85 days, when 2,883 pages
+// were truly modified in one commit). What must never move with it: a build that gives every page one and the same
+// modification date is red on each of the three checks, on both surfaces.
+test("one instant for every modification date is red on days, on span and on day share", () => {
+  const result = run("modified", 1);
+  assert.equal(result.status, 1, result.stdout + result.stderr);
+  for (const field of ["article:modified_time", "dateModified"]) {
+    assert.match(result.stdout, new RegExp(`FAIL ${field} DISTINCT_DAYS 1 < `));
+    assert.match(result.stdout, new RegExp(`FAIL ${field} SPAN_DAYS 0\\.0+ < `));
+    assert.match(result.stdout, new RegExp(`FAIL ${field} MAX_DAY_SHARE 100\\.0+% > `));
+  }
+});

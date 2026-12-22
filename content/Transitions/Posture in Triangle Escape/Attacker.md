@@ -197,7 +197,8 @@ description: "Execute posture recovery to escape triangle chokes in BJJ. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/HLWwfq8FNMI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HLWwfq8FNMI",
       "url": "https://www.youtube.com/watch?v=HLWwfq8FNMI",
-      "duration": "PT18S"
+      "duration": "PT18S",
+      "uploadDate": "2022-02-06T18:12:16-08:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Execute posture recovery to escape triangle chokes in BJJ. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/dJOw0ZEyXXc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dJOw0ZEyXXc",
       "url": "https://www.youtube.com/watch?v=dJOw0ZEyXXc",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2018-06-03T09:43:56-07:00"
     }
   ]
 }
@@ -222,6 +224,8 @@ description: "Execute posture recovery to escape triangle chokes in BJJ. Step-by
 As the practitioner caught in the triangle, your primary objective is recovering vertical spinal alignment to relieve arterial compression and create the structural foundation for subsequent escape techniques. The posture recovery phase is the single most important component of triangle defense because it directly addresses the choking mechanism while simultaneously enabling all follow-up escape pathways. Your success depends on generating upward force through hip extension rather than neck muscles, maintaining trapped arm protection against armbar transitions throughout the posture attempt, and controlling the opponent's hip with your free hand to prevent the angle optimization that transforms marginal triangles into fight-ending submissions. The technique requires disciplined sequential execution starting from immediate survival through breathing space preservation, progressing to structural posture through hip-driven extension, and culminating in sufficient positional disruption to clear into half guard top.
 
 **From Position**: [[Positions/Triangle Escape Position]] (Top)
+
+**Other side**: [[Transitions/Posture in Triangle Escape/Defender|Posture in Triangle Escape as the defender]] · **Both sides**: [[Transitions/Posture in Triangle Escape|Posture in Triangle Escape]]
 
 </section>
 

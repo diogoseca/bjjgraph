@@ -158,6 +158,8 @@ Defenders who wait passively through the transition typically find themselves in
 
 **Opponent's Starting Position**: [[Positions/Estima Lock Control]] (Top)
 
+**Other side**: [[Transitions/Estima Lock to Ashi Garami/Attacker|Estima Lock to Ashi Garami as the attacker]] · **Both sides**: [[Transitions/Estima Lock to Ashi Garami|Estima Lock to Ashi Garami]]
+
 </section>
 
 

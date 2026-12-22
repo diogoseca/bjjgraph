@@ -191,7 +191,8 @@ description: "Master escaping the standing rear clinch in BJJ. Step-by-step grip
       "thumbnailUrl": "https://i.ytimg.com/vi/kT4OFOp-j2M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kT4OFOp-j2M",
       "url": "https://www.youtube.com/watch?v=kT4OFOp-j2M",
-      "duration": "PT119S"
+      "duration": "PT119S",
+      "uploadDate": "2025-09-28T15:34:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Master escaping the standing rear clinch in BJJ. Step-by-step grip
       "thumbnailUrl": "https://i.ytimg.com/vi/2VCyaassiRI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2VCyaassiRI",
       "url": "https://www.youtube.com/watch?v=2VCyaassiRI",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2022-02-20T18:53:01-08:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Master escaping the standing rear clinch in BJJ. Step-by-step grip
 As the person trapped in the standing rear clinch, your immediate priorities are preventing submission, preventing takedown to ground back control, and systematically dismantling the opponent's control to escape or reverse the position. The escape operates on a strict sequence: first protect your neck from choke threats, then address the grip by fighting hands and breaking the clasp, then lower your base to prevent lifting, then create hip angle to set up the turn or throw. Rushing any step or skipping ahead in the sequence consistently results in failed escapes or worse outcomes. The mechanical foundation of the escape relies on disrupting the three pillars of the opponent's control: their grip connection, their chest-to-back pressure, and their hip alignment. By systematically attacking each pillar through hand fighting, weight distribution changes, and lateral hip movement, you create the openings necessary to turn, throw, or disengage. The critical insight is that you do not need to address all three simultaneously; breaking any single pillar creates a cascade that weakens the others, giving you the window to complete the escape.
 
 **From Position**: [[Positions/Standing Rear Clinch]] (Bottom)
+
+**Other side**: [[Transitions/Defense from Standing Rear Clinch/Defender|Defense from Standing Rear Clinch as the defender]] · **Both sides**: [[Transitions/Defense from Standing Rear Clinch|Defense from Standing Rear Clinch]]
 
 </section>
 

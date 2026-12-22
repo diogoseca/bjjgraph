@@ -165,7 +165,8 @@ description: "How to defend against the Overhook Sweep in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/58LkTy6v3KQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/58LkTy6v3KQ",
       "url": "https://www.youtube.com/watch?v=58LkTy6v3KQ",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2020-10-23T16:27:04-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against the Overhook Sweep in BJJ. Recognition cues,
 Defending the overhook sweep requires understanding both the mechanical prerequisites the bottom player needs and the windows where those prerequisites can be disrupted. As the top player in closed guard, your opponent's overhook attempt signals a specific attacking chain that you must neutralize systematically. The defense begins before the sweep is initiated - maintaining strong posture and avoiding extended arm positions prevents the overhook from being established in the first place. Once caught in the overhook, the defense shifts to extracting the trapped arm, re-establishing posture, and preventing the angle creation that makes the sweep mechanically viable. Successful defense requires proactive grip management, posture recovery discipline, and the ability to recognize the sweep setup early enough to respond before the bottom player has coordinated all the necessary elements.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Overhook Sweep/Attacker|Overhook Sweep as the attacker]] · **Both sides**: [[Transitions/Overhook Sweep|Overhook Sweep]]
 
 </section>
 

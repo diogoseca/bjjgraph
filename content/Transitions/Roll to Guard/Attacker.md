@@ -190,6 +190,8 @@ Strategically, Roll to Guard represents a high-risk, high-reward escape option t
 
 **From Position**: [[Positions/Harness]] (Bottom)
 
+**Other side**: [[Transitions/Roll to Guard/Defender|Roll to Guard as the defender]] · **Both sides**: [[Transitions/Roll to Guard|Roll to Guard]]
+
 </section>
 
 

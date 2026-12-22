@@ -157,7 +157,8 @@ description: "Master defending the level change takedown in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/Io79xaXZx_c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Io79xaXZx_c?start=22",
       "url": "https://www.youtube.com/watch?v=Io79xaXZx_c",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2020-03-04T10:01:37-08:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Master defending the level change takedown in BJJ. Recognition cue
 Defending the level change takedown requires early recognition of the attack followed by immediate, decisive defensive action. The defender must read the cues that precede a shot entry - the forward weight shift, the eyes dropping to leg level, and the initial hip drop - then respond with the appropriate counter before the attacker completes the penetration step. The primary defensive tool is the sprawl, but effective defense extends beyond merely sprawling. It encompasses grip fighting to prevent clean entries, post-sprawl offense from front headlock position, and counter-attacks that punish failed shot attempts. At higher levels, the defender uses the attacker's forward commitment to create opportunities for guillotines, front headlock series, and go-behind counters that convert defensive moments into dominant offensive positions.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Bottom)
+
+**Other side**: [[Transitions/Level Change Takedown/Attacker|Level Change Takedown as the attacker]] · **Both sides**: [[Transitions/Level Change Takedown|Level Change Takedown]]
 
 </section>
 

@@ -197,7 +197,8 @@ description: "Learn to recover guard position from triangle control as the trapp
       "thumbnailUrl": "https://i.ytimg.com/vi/HLWwfq8FNMI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HLWwfq8FNMI",
       "url": "https://www.youtube.com/watch?v=HLWwfq8FNMI",
-      "duration": "PT18S"
+      "duration": "PT18S",
+      "uploadDate": "2022-02-06T18:12:16-08:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Learn to recover guard position from triangle control as the trapp
 As the top player caught in triangle control, you face one of the most dangerous submission positions in BJJ. Your trapped arm, compromised posture, and the opponent's leg configuration create a progressively tightening choke that demands immediate action. Guard recovery from triangle control is fundamentally different from other guard recovery techniques because you are extracting yourself from an active submission threat rather than simply reinserting legs. The recovery process involves establishing posture to relieve choking pressure, systematically addressing the leg configuration that traps your head and arm, and working to extract your trapped arm while preventing the bottom player from converting to armbar or omoplata. Success depends on managing the urgency of the choke threat while executing patient, methodical escape mechanics rather than explosive, panicked movements that typically tighten the triangle further.
 
 **From Position**: [[Positions/Triangle Control]] (Top)
+
+**Other side**: [[Transitions/Guard Recovery from Triangle Control/Defender|Guard Recovery from Triangle Control as the defender]] · **Both sides**: [[Transitions/Guard Recovery from Triangle Control|Guard Recovery from Triangle Control]]
 
 </section>
 

@@ -165,7 +165,8 @@ description: "How to defend and escape the Ten Finger Guillotine from Guillotine
       "thumbnailUrl": "https://i.ytimg.com/vi/P5GX0W1FTH0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/P5GX0W1FTH0",
       "url": "https://www.youtube.com/watch?v=P5GX0W1FTH0",
-      "duration": "PT104S"
+      "duration": "PT104S",
+      "uploadDate": "2012-01-26T11:01:22-08:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending the Ten Finger Guillotine from Guillotine Control requires early recog
 
 **Opponent's Starting Position**: [[Positions/Guillotine Control]] (Top)
 
+
+**Other side**: [[Submissions/Ten Finger Guillotine/from Guillotine Control/Attacker|Ten Finger Guillotine from Guillotine Control as the attacker]] · **Both sides**: [[Submissions/Ten Finger Guillotine/from Guillotine Control|Ten Finger Guillotine from Guillotine Control]]
 
 </section>
 

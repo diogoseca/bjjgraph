@@ -151,7 +151,8 @@ description: "Learn to defend and escape the belly down armbar finish from open 
       "thumbnailUrl": "https://i.ytimg.com/vi/AApmPQUUmYI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AApmPQUUmYI",
       "url": "https://www.youtube.com/watch?v=AApmPQUUmYI",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2025-06-04T13:43:50-07:00"
     },
     {
       "@type": "VideoObject",
@@ -161,7 +162,8 @@ description: "Learn to defend and escape the belly down armbar finish from open 
       "thumbnailUrl": "https://i.ytimg.com/vi/FlFGsSpqYdE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FlFGsSpqYdE",
       "url": "https://www.youtube.com/watch?v=FlFGsSpqYdE",
-      "duration": "PT84S"
+      "duration": "PT84S",
+      "uploadDate": "2007-09-09T19:21:33-07:00"
     }
   ]
 }
@@ -177,6 +179,8 @@ Defending the belly down armbar finish from open guard requires recognizing the 
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Belly Down Armbar/from Open Guard/Attacker|Belly Down Armbar from Open Guard as the attacker]] · **Both sides**: [[Submissions/Belly Down Armbar/from Open Guard|Belly Down Armbar from Open Guard]]
 
 </section>
 

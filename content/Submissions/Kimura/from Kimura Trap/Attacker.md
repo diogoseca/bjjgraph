@@ -191,7 +191,8 @@ description: "Learn to finish the Kimura from Kimura Trap as the attacker. Step-
       "thumbnailUrl": "https://i.ytimg.com/vi/dgYwflmcxKk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dgYwflmcxKk",
       "url": "https://www.youtube.com/watch?v=dgYwflmcxKk",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2020-03-01T09:00:07-08:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Executing the Kimura from Kimura Trap means finishing a shoulder lock from under
 
 **From Position**: [[Positions/Kimura Trap]] (Bottom)
 
+
+**Other side**: [[Submissions/Kimura/from Kimura Trap/Defender|Kimura from Kimura Trap as the defender]] · **Both sides**: [[Submissions/Kimura/from Kimura Trap|Kimura from Kimura Trap]]
 
 </section>
 

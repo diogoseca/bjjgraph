@@ -185,7 +185,8 @@ description: "How to execute Side Control to Mount in BJJ. Attacking perspective
       "thumbnailUrl": "https://i.ytimg.com/vi/Y78snTkc7iI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Y78snTkc7iI",
       "url": "https://www.youtube.com/watch?v=Y78snTkc7iI",
-      "duration": "PT163S"
+      "duration": "PT163S",
+      "uploadDate": "2019-06-01T11:46:54-07:00"
     }
   ]
 }
@@ -200,6 +201,8 @@ description: "How to execute Side Control to Mount in BJJ. Attacking perspective
 As the top player, your objective is to convert a stable side control pin into mount by isolating the near-side arm, collapsing the opponent's frames, and stepping your near leg over their body in a wide, high arc while never letting your chest pressure leak. The transition lives or dies on timing: you advance when frames collapse, when the opponent turns into you to recover guard, or in the exhausted moment immediately after they finish a bridge. Maintaining a crossface and constant shoulder weight throughout the step-over is what prevents the two primary failure modes - the opponent turning away to turtle, or catching your trailing leg in half guard - so treat the movement as dragging your chest across their sternum rather than lifting and reaching with the leg. Done correctly, this is one of the highest-percentage advances in jiu-jitsu and the gateway to the mount submission system.
 
 **From Position**: [[Positions/Side Control]] (Top)
+
+**Other side**: [[Transitions/Side Control to Mount/Defender|Side Control to Mount as the defender]] · **Both sides**: [[Transitions/Side Control to Mount|Side Control to Mount]]
 
 </section>
 

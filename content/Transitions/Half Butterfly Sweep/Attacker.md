@@ -191,7 +191,8 @@ description: "Master executing the Half Butterfly Sweep. Step-by-step guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/oyBedW2q0Qo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oyBedW2q0Qo",
       "url": "https://www.youtube.com/watch?v=oyBedW2q0Qo",
-      "duration": "PT29S"
+      "duration": "PT29S",
+      "uploadDate": "2023-09-18T20:43:49-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Master executing the Half Butterfly Sweep. Step-by-step guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/hTQ29eG4cqY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hTQ29eG4cqY",
       "url": "https://www.youtube.com/watch?v=hTQ29eG4cqY",
-      "duration": "PT38S"
+      "duration": "PT38S",
+      "uploadDate": "2018-12-24T08:01:42-08:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Master executing the Half Butterfly Sweep. Step-by-step guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/_PJ9H2B8us8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_PJ9H2B8us8",
       "url": "https://www.youtube.com/watch?v=_PJ9H2B8us8",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2021-11-23T06:15:05-08:00"
     }
   ]
 }
@@ -226,6 +229,8 @@ description: "Master executing the Half Butterfly Sweep. Step-by-step guide cove
 As the attacker executing the Half Butterfly Sweep, your objective is to use the butterfly hook's upward elevation combined with half guard leg anchoring to topple your opponent diagonally and land in side control. Success requires precise coordination between your underhook pull, butterfly hook drive, and hip extension, all fired as a single unified movement rather than sequential steps. The critical insight is that the sweep must be loaded before it is launched: pulling the opponent's weight forward onto your butterfly hook before initiating the elevation creates the mechanical conditions where even a moderate drive topples them. Attempting to lift an opponent whose weight is distributed evenly or sprawled back requires far more force and is easily defended. Reading weight distribution and timing the sweep to coincide with the opponent's forward commitment is the difference between a high-percentage technique and a wasted effort.
 
 **From Position**: [[Positions/Butterfly Guard/Half Butterfly]] (Bottom)
+
+**Other side**: [[Transitions/Half Butterfly Sweep/Defender|Half Butterfly Sweep as the defender]] · **Both sides**: [[Transitions/Half Butterfly Sweep|Half Butterfly Sweep]]
 
 </section>
 

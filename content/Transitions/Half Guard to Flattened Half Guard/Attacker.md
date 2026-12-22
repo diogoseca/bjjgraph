@@ -191,7 +191,8 @@ description: "Master the half guard flattening technique to neutralize bottom pl
       "thumbnailUrl": "https://i.ytimg.com/vi/y9MAxM0jRzw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/y9MAxM0jRzw?start=137",
       "url": "https://www.youtube.com/watch?v=y9MAxM0jRzw",
-      "duration": "PT533S"
+      "duration": "PT533S",
+      "uploadDate": "2025-08-14T15:16:15-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the half guard flattening technique to neutralize bottom pl
 As the top player in half guard, your ability to systematically flatten your opponent determines the success of your entire passing game. This transition requires winning three interconnected battles: the crossface, the underhook, and the knee shield. When executed correctly, you transform an active, dangerous half guard into a controlled pressure platform where your opponent's options narrow to survival rather than offense. The technique rewards methodical pressure escalation over explosive force, as each incremental gain in control compounds to create the chest-to-chest connection that defines the flattened position. Your goal is not merely to hold your opponent flat but to create the conditions where high-percentage passes become available against compromised defensive structures.
 
 **From Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Half Guard to Flattened Half Guard/Defender|Half Guard to Flattened Half Guard as the defender]] · **Both sides**: [[Transitions/Half Guard to Flattened Half Guard|Half Guard to Flattened Half Guard]]
 
 </section>
 

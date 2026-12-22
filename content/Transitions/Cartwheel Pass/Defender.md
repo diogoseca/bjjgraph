@@ -162,6 +162,8 @@ The most effective defensive window occurs during the passer's setup phase, befo
 
 **Opponent's Starting Position**: [[Positions/Inverted Guard]] (Top)
 
+**Other side**: [[Transitions/Cartwheel Pass/Attacker|Cartwheel Pass as the attacker]] · **Both sides**: [[Transitions/Cartwheel Pass|Cartwheel Pass]]
+
 </section>
 
 

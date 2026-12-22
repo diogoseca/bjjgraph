@@ -185,7 +185,8 @@ description: "Learn to attack with the Kimura from Gift Wrap. Step-by-step guide
       "thumbnailUrl": "https://i.ytimg.com/vi/8sdF_KhIVik/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8sdF_KhIVik",
       "url": "https://www.youtube.com/watch?v=8sdF_KhIVik",
-      "duration": "PT63S"
+      "duration": "PT63S",
+      "uploadDate": "2023-09-18T17:53:10-07:00"
     }
   ]
 }
@@ -201,6 +202,8 @@ Attacking the Kimura from Gift Wrap leverages the inherent arm isolation that th
 
 **From Position**: [[Positions/Gift Wrap]] (Top)
 
+
+**Other side**: [[Submissions/Kimura/from Gift Wrap/Defender|Kimura from Gift Wrap as the defender]] · **Both sides**: [[Submissions/Kimura/from Gift Wrap|Kimura from Gift Wrap]]
 
 </section>
 

@@ -170,7 +170,8 @@ description: "Master Kimura Trap Bottom in BJJ. Defensive control position with 
       "thumbnailUrl": "https://i.ytimg.com/vi/eIGogiDi0XI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eIGogiDi0XI",
       "url": "https://www.youtube.com/watch?v=eIGogiDi0XI",
-      "duration": "PT293S"
+      "duration": "PT293S",
+      "uploadDate": "2022-05-05T12:00:13-07:00"
     }
   ]
 }
@@ -189,6 +190,8 @@ The position is most commonly entered from half guard bottom, side control botto
 The Kimura Trap Bottom exemplifies modern BJJ's emphasis on creating offensive opportunities from defensive positions. Rather than simply surviving or escaping, the practitioner uses the Kimura grip as an anchor point to control distance, manipulate the opponent's weight distribution, and create dilemmas that force reactions. The system includes high-percentage techniques like the Old School Sweep, rolling Kimura, and back takes that all stem from the same foundational grip, creating a cohesive attacking system rather than isolated techniques.
 
 Strategically, the position forces top players into impossible choices—they must simultaneously defend the Kimura submission, prevent sweeps, and maintain positional control, but cannot effectively address all three threats. This creates predictable defensive reactions that the bottom player can exploit with predetermined counters. The position is particularly effective in both gi and no-gi contexts, with the Kimura grip providing reliable control regardless of friction and grip variations available. Advanced practitioners use the Kimura Trap Bottom as their primary half guard system, often preferring it to traditional underhook-based approaches due to its superior control and finishing mechanics.
+
+**Other side**: [[Positions/Kimura Trap/Top|Kimura Trap from the top]] · **Both sides**: [[Positions/Kimura Trap|Kimura Trap]]
 
 </section>
 

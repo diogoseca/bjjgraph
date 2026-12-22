@@ -191,7 +191,8 @@ description: "Learn to attack with the Short Choke from Seat Belt Control Back. 
       "thumbnailUrl": "https://i.ytimg.com/vi/poQVy53KJ_A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/poQVy53KJ_A?start=33",
       "url": "https://www.youtube.com/watch?v=poQVy53KJ_A",
-      "duration": "PT249S"
+      "duration": "PT249S",
+      "uploadDate": "2019-06-06T17:24:54-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ The Short Choke from Seat Belt Control Back attacks the carotid arteries using t
 
 **From Position**: [[Positions/Back Control/Seat Belt Control Back]] (Top)
 
+
+**Other side**: [[Submissions/Short Choke/from Seat Belt Control Back/Defender|Short Choke from Seat Belt Control Back as the defender]] · **Both sides**: [[Submissions/Short Choke/from Seat Belt Control Back|Short Choke from Seat Belt Control Back]]
 
 </section>
 

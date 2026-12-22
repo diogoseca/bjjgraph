@@ -13,7 +13,8 @@ import { journey } from "../dsl"
  * sidebar's foot says "N moves" once N is above 0 (SIDE2, v1.409.0; the badge's menu held the line until then).
  *
  * THE NUMBERS ARE READ WHERE THEY ARE PAINTED, after the hand's values settle (`settled`, the predicate of
- * landing-deck-answers.spec.ts): the card's Works % text, the seat's Win % (`data-win-chance`), Account's line and the card's.
+ * landing-deck-answers.spec.ts): the card's Works % text, the seat's Win % (`currentWinView`, the film's seat row's figure; the
+ * Win/Lose bar's `data-win-chance` until WINBAR3 retired the bar), Account's line and the card's.
  * The seat's flashcards are maxed in the seed (Mount|Top prep 5), so a Yes moves only the graded card's own deck and
  * every other card's Works % must stay EXACTLY where it was: the seat part is already at the cap. The Win % is
  * asserted as a direction only; `j.land` rigs `ai-skill` and `max-moves` (STAGE2D: three rigged boots of Mount Top read
@@ -125,7 +126,7 @@ const read = (page: Page) => page.evaluate(() => {
   const own = a._optionCards.filter((c: W) => !c.opt.threat)
   const card = (c: W) => ({ id: c.opt.node.id, hk: c.card.getAttribute("data-hk"), key: a.deckKeyFor(c.opt.node).key,
     works: parseInt(c.card.querySelector(".ngodds").textContent, 10), seal: c.card.getAttribute("data-seal") })
-  return { cards: own.map(card), seatWin: parseInt(document.querySelector("[data-legend-win]")!.getAttribute("data-win-chance")!, 10),
+  return { cards: own.map(card), seatWin: parseInt(String(a.currentWinView().text), 10),
     sent: s.request.profileHash, profile: P.fingerprint, permanent: { ...P.permanent } }
 })
 const by = (r: W, hk: string) => r.cards.find((c: W) => c.hk === hk)

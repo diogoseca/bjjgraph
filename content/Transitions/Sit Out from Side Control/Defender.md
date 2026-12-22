@@ -149,7 +149,8 @@ description: "Defend against the sit-out escape from side control in BJJ. Recogn
       "thumbnailUrl": "https://i.ytimg.com/vi/Xft_S7G_yeo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Xft_S7G_yeo",
       "url": "https://www.youtube.com/watch?v=Xft_S7G_yeo",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2023-07-28T04:26:37-07:00"
     }
   ]
 }
@@ -164,6 +165,8 @@ description: "Defend against the sit-out escape from side control in BJJ. Recogn
 As the top player in side control, defending against the sit-out requires recognizing the early indicators of this wrestling-based escape and responding before the rotation begins. The sit-out demands that the bottom player pass through a vulnerable turtle position during execution, creating a window where back control becomes available if you react decisively. Your defensive hierarchy should prioritize preventing the initial space creation at the hips that enables base building, and if the opponent establishes a base despite your pressure, immediately transitioning to back control rather than wasting energy attempting to re-flatten them. Understanding the mechanical sequence of the sit-out allows you to predict and preempt each phase, converting their escape attempt into a positional upgrade for yourself.
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Bottom)
+
+**Other side**: [[Transitions/Sit Out from Side Control/Attacker|Sit Out from Side Control as the attacker]] · **Both sides**: [[Transitions/Sit Out from Side Control|Sit Out from Side Control]]
 
 </section>
 

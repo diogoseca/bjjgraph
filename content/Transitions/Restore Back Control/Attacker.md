@@ -191,7 +191,8 @@ description: "How to execute Restore Back Control in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/Rlk4mGg7vW4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Rlk4mGg7vW4",
       "url": "https://www.youtube.com/watch?v=Rlk4mGg7vW4",
-      "duration": "PT84S"
+      "duration": "PT84S",
+      "uploadDate": "2020-05-26T21:31:30-07:00"
     }
   ]
 }
@@ -208,6 +209,8 @@ Restoring back control is the essential recovery skill that maintains the most d
 The restoration process follows a hierarchy: chest connection is the anchor, hooks are the frame, and grips are the tools. If chest connection is maintained, hooks can be re-inserted. If hooks remain, grips can be re-established. Understanding this hierarchy allows you to prioritize your recovery efforts and avoid wasting energy on lower-priority elements while higher-priority connections deteriorate.
 
 **From Position**: [[Positions/Back Control]] (Top)
+
+**Other side**: [[Transitions/Restore Back Control/Defender|Restore Back Control as the defender]] · **Both sides**: [[Transitions/Restore Back Control|Restore Back Control]]
 
 </section>
 

@@ -165,7 +165,8 @@ description: "Leg Weave Pass (defender): The passer's arm connecting your legs i
       "thumbnailUrl": "https://i.ytimg.com/vi/9i-U4ivd108/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9i-U4ivd108",
       "url": "https://www.youtube.com/watch?v=9i-U4ivd108",
-      "duration": "PT116S"
+      "duration": "PT116S",
+      "uploadDate": "2021-07-28T08:06:21-07:00"
     }
   ]
 }
@@ -188,6 +189,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 Use the upper-body frame and a small hip escape before the shield is fully folded. If the available underhook lets you rise toward dogfight, keep your elbow and hips connected against the passer's overhook; that response is a new upper-body exchange after loosening the weave.
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Leg Weave Pass/Attacker|Leg Weave Pass as the attacker]] · **Both sides**: [[Transitions/Leg Weave Pass|Leg Weave Pass]]
 
 </section>
 

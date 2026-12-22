@@ -185,7 +185,8 @@ description: "How to execute Darce from Lockdown Counter in BJJ. Attacking persp
       "thumbnailUrl": "https://i.ytimg.com/vi/R54Wr2lYfEQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/R54Wr2lYfEQ",
       "url": "https://www.youtube.com/watch?v=R54Wr2lYfEQ",
-      "duration": "PT129S"
+      "duration": "PT129S",
+      "uploadDate": "2008-10-06T01:42:16-07:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ This counter represents an advanced understanding of positional warfare in half 
 From a strategic perspective, having this counter in your arsenal changes the dynamic of the Electric Chair exchange entirely. Bottom players who know you threaten the Darce must be more conservative with their underhook depth and extension, which reduces the effectiveness of their sweeps and submissions. This creates a dilemma-based defense that exemplifies high-level guard passing against the lockdown system.
 
 **From Position**: [[Positions/Half Guard/Electric Chair]] (Top)
+
+**Other side**: [[Transitions/Darce from Lockdown Counter/Defender|Darce from Lockdown Counter as the defender]] · **Both sides**: [[Transitions/Darce from Lockdown Counter|Darce from Lockdown Counter]]
 
 </section>
 

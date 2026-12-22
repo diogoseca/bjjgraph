@@ -186,7 +186,8 @@ description: "How to set the Buggy Choke from under side control. Attacking pers
       "thumbnailUrl": "https://i.ytimg.com/vi/5r1WjjuO5xM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5r1WjjuO5xM",
       "url": "https://www.youtube.com/watch?v=5r1WjjuO5xM",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2023-03-17T14:00:03-07:00"
     }
   ]
 }
@@ -208,6 +209,8 @@ The entry's effectiveness comes from timing and the top player's own pressure. W
 Technically, the buggy entry teaches the principle that defense and offense are not separate phases. The same near-arm frame that protects the neck under side control becomes the choking limb when paired with a leg over the shoulder. Attackers learn to read when the top player commits their head forward, to clamp the figure fast, and to branch to the back, crucifix, or a return to bottom side control when the entry is defended rather than burning out on a single attempt. Mastering this entry converts a defensive nightmare into a legitimate attacking hub.
 
 **From Position**: [[Positions/Side Control]] (Bottom)
+
+**Other side**: [[Transitions/Buggy Choke from Bottom Side Control/Defender|Buggy Choke from Bottom Side Control as the defender]] · **Both sides**: [[Transitions/Buggy Choke from Bottom Side Control|Buggy Choke from Bottom Side Control]]
 
 </section>
 

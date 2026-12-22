@@ -152,6 +152,8 @@ The Counter Roll from Matrix defender is the top player who has successfully blo
 
 **Opponent's Starting Position**: [[Positions/Matrix]] (Bottom)
 
+**Other side**: [[Transitions/Counter Roll from Matrix/Attacker|Counter Roll from Matrix as the attacker]] · **Both sides**: [[Transitions/Counter Roll from Matrix|Counter Roll from Matrix]]
+
 </section>
 
 

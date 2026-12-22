@@ -191,7 +191,8 @@ description: "How to execute Long Step Pass in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/48BAeXxcAK4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/48BAeXxcAK4",
       "url": "https://www.youtube.com/watch?v=48BAeXxcAK4",
-      "duration": "PT122S"
+      "duration": "PT122S",
+      "uploadDate": "2023-03-30T05:00:02-07:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ The Long Step Pass exemplifies the principle of pressure over speed, using super
 What makes the Long Step Pass particularly effective is its ability to shut down the opponent's ability to create space or re-guard. The combination of grip control, strategic stepping, and pressure application forces the bottom player into increasingly defensive positions until the pass is complete. This makes it one of the highest-percentage passes in both gi and no-gi grappling.
 
 **From Position**: [[Positions/Open Guard]] (Top)
+
+**Other side**: [[Transitions/Long Step Pass/Defender|Long Step Pass as the defender]] · **Both sides**: [[Transitions/Long Step Pass|Long Step Pass]]
 
 </section>
 

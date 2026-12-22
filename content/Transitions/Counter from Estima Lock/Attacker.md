@@ -191,7 +191,8 @@ description: "Master the attacker perspective for countering the Estima Lock in 
       "thumbnailUrl": "https://i.ytimg.com/vi/ESNrUEVZOL8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ESNrUEVZOL8",
       "url": "https://www.youtube.com/watch?v=ESNrUEVZOL8",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2019-09-26T19:45:27-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the attacker perspective for countering the Estima Lock in 
 Executing the Counter from Estima Lock requires a systematic approach to escaping one of the most dangerous inverted footlock positions in grappling. As the person caught in the Estima Lock bottom position, your priority sequence begins with immediate ankle protection through counter-rotation, progresses through strategic framing and grip disruption, and concludes with controlled foot extraction and guard recovery. The technique demands calm execution under significant submission pressure, where panic or explosive movements can worsen joint strain and lead to injury. Understanding the specific mechanical vulnerabilities of the Estima Lock's figure-four grip configuration is essential for efficient escape, and the entire sequence must be executed with awareness that the opponent will actively adjust to maintain control throughout your escape attempt.
 
 **From Position**: [[Positions/Estima Lock Control]] (Bottom)
+
+**Other side**: [[Transitions/Counter from Estima Lock/Defender|Counter from Estima Lock as the defender]] · **Both sides**: [[Transitions/Counter from Estima Lock|Counter from Estima Lock]]
 
 </section>
 

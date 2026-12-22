@@ -165,7 +165,8 @@ description: "How to defend against the Whizzer overhook in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/pYljJ1yRXO4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pYljJ1yRXO4",
       "url": "https://www.youtube.com/watch?v=pYljJ1yRXO4",
-      "duration": "PT169S"
+      "duration": "PT169S",
+      "uploadDate": "2022-11-16T12:14:59-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against the Whizzer overhook in BJJ. Recognition cue
 Defending against the Whizzer requires understanding that the overhook controls your shoulder joint and limits your underhook's effectiveness through hip angle and downward pressure. As the defender, your underhook was your primary offensive tool - the Whizzer has neutralized it, and now you must either recover your underhook's function by closing the hip angle, extract your arm entirely and reset, or exploit the commitment of the Whizzer to advance your own position. The critical insight is that the Whizzer player has committed one arm to controlling yours, which means their free arm and their base are the vulnerable points. Successful defense combines posture recovery, hip repositioning to square up with the opponent, and reading whether to fight through the Whizzer or abandon the underhook and redirect your attack. Patience and methodical grip adjustment outperform explosive escape attempts, which typically worsen your position by creating momentum the Whizzer player can redirect into back takes or submissions.
 
 **Opponent's Starting Position**: [[Positions/Overhook Control]] (Top)
+
+**Other side**: [[Transitions/Whizzer/Attacker|Whizzer as the attacker]] · **Both sides**: [[Transitions/Whizzer|Whizzer]]
 
 </section>
 

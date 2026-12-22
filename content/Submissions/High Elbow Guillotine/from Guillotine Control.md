@@ -51,7 +51,8 @@ description: "Master the High Elbow Guillotine from Guillotine Control. Complete
       "thumbnailUrl": "https://i.ytimg.com/vi/9U5nyBImGj4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9U5nyBImGj4",
       "url": "https://www.youtube.com/watch?v=9U5nyBImGj4",
-      "duration": "PT44S"
+      "duration": "PT44S",
+      "uploadDate": "2020-07-17T07:27:28-07:00"
     }
   ]
 }

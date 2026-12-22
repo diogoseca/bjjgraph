@@ -191,7 +191,8 @@ description: "Learn to execute the arm drag from clinch with precise grip mechan
       "thumbnailUrl": "https://i.ytimg.com/vi/Kp3ABmsn1I0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Kp3ABmsn1I0",
       "url": "https://www.youtube.com/watch?v=Kp3ABmsn1I0",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2017-12-01T20:11:57-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the arm drag from clinch with precise grip mechan
       "thumbnailUrl": "https://i.ytimg.com/vi/wB0ifzwxrBQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wB0ifzwxrBQ",
       "url": "https://www.youtube.com/watch?v=wB0ifzwxrBQ",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2020-04-21T14:51:44-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Learn to execute the arm drag from clinch with precise grip mechan
 From the attacker's perspective, the arm drag from clinch is a high-efficiency technique that converts neutral standing engagement into dominant rear control through precise timing and angular movement. The technique demands disciplined grip acquisition disguised within normal hand fighting, explosive hip rotation to power the drag, and immediate chest-to-back connection to prevent the opponent from turning back in. Success depends on reading the opponent's weight distribution and arm extension patterns to identify the optimal moment for execution. The attacker must commit fully once initiated, treating the grip-pull-step sequence as one coordinated burst rather than discrete phases, because any hesitation allows the opponent to pummel back in or counter with a snap down.
 
 **From Position**: [[Positions/Clinch]] (Bottom)
+
+**Other side**: [[Transitions/Arm Drag from Clinch/Defender|Arm Drag from Clinch as the defender]] · **Both sides**: [[Transitions/Arm Drag from Clinch|Arm Drag from Clinch]]
 
 </section>
 

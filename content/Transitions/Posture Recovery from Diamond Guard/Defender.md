@@ -152,6 +152,8 @@ As the diamond guard player (bottom), your objective is to maintain the overhook
 
 **Opponent's Starting Position**: [[Positions/Closed Guard/Diamond Guard]] (Top)
 
+**Other side**: [[Transitions/Posture Recovery from Diamond Guard/Attacker|Posture Recovery from Diamond Guard as the attacker]] · **Both sides**: [[Transitions/Posture Recovery from Diamond Guard|Posture Recovery from Diamond Guard]]
+
 </section>
 
 

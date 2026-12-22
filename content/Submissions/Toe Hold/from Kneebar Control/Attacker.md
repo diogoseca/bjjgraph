@@ -191,7 +191,8 @@ description: "Learn to attack with the toe hold from kneebar control. Step-by-st
       "thumbnailUrl": "https://i.ytimg.com/vi/0Ikomr3uYBU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0Ikomr3uYBU",
       "url": "https://www.youtube.com/watch?v=0Ikomr3uYBU",
-      "duration": "PT14S"
+      "duration": "PT14S",
+      "uploadDate": "2018-11-27T06:01:40-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to attack with the toe hold from kneebar control. Step-by-st
       "thumbnailUrl": "https://i.ytimg.com/vi/uDoUFh3gXxo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uDoUFh3gXxo",
       "url": "https://www.youtube.com/watch?v=uDoUFh3gXxo",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2013-04-08T13:59:29-07:00"
     }
   ]
 }
@@ -217,6 +219,8 @@ Attacking with the toe hold from kneebar control exploits a fundamental defensiv
 
 **From Position**: [[Positions/Kneebar Control]] (Top)
 
+
+**Other side**: [[Submissions/Toe Hold/from Kneebar Control/Defender|Toe Hold from Kneebar Control as the defender]] · **Both sides**: [[Submissions/Toe Hold/from Kneebar Control|Toe Hold from Kneebar Control]]
 
 </section>
 

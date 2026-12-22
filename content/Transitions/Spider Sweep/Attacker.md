@@ -191,7 +191,8 @@ description: "Learn to execute the Spider Sweep from Spider Guard. Step-by-step 
       "thumbnailUrl": "https://i.ytimg.com/vi/iVgFuP4NlkA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iVgFuP4NlkA",
       "url": "https://www.youtube.com/watch?v=iVgFuP4NlkA",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2018-02-28T10:49:44-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Learn to execute the Spider Sweep from Spider Guard. Step-by-step 
 The Spider Sweep attacker operates from Spider Guard Bottom with double sleeve grips and feet on biceps, using a coordinated pull-push scissoring action to collapse the opponent's base and sweep them to mount. The technique exploits the mechanical advantage of legs against arms, creating rotational force along a diagonal axis that is extremely difficult to resist once properly loaded. Success depends on creating the correct hip angle before initiating, maintaining grip integrity throughout the motion, and following through decisively to secure mount. The attacker must read the opponent's weight distribution and base width to select the optimal sweep direction and timing, then commit fully to the execution with coordinated upper and lower body mechanics.
 
 **From Position**: [[Positions/Spider Guard]] (Bottom)
+
+**Other side**: [[Transitions/Spider Sweep/Defender|Spider Sweep as the defender]] · **Both sides**: [[Transitions/Spider Sweep|Spider Sweep]]
 
 </section>
 

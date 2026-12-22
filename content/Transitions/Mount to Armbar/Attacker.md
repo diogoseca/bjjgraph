@@ -191,7 +191,8 @@ description: "How to execute Mount to Armbar in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/oKBZV3ckG3w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oKBZV3ckG3w",
       "url": "https://www.youtube.com/watch?v=oKBZV3ckG3w",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2023-02-22T09:53:50-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute Mount to Armbar in BJJ. Attacking perspective with 
 The Mount to Armbar transition is one of the most fundamental and high-percentage submission setups in Brazilian Jiu-Jitsu. From the dominant Mount position, this technique capitalizes on the opponent's natural defensive reactions by converting their arm-framing attempts into submission opportunities. The transition requires precise weight distribution, controlled movement sequencing, and the ability to maintain dominant positioning throughout the execution. This technique exemplifies the principle of position before submission, as maintaining mount control throughout the transition is critical to success. The Mount to Armbar serves as a gateway technique that opens pathways to other submissions including the triangle choke, Americana, and back takes, making it an essential component of any complete mount attack system. Mastering the pivot mechanics, arm isolation timing, and leg slide across the face are the three technical pillars that separate successful execution from failed attempts that result in position loss.
 
 **From Position**: [[Positions/Mount]] (Top)
+
+**Other side**: [[Transitions/Mount to Armbar/Defender|Mount to Armbar as the defender]] · **Both sides**: [[Transitions/Mount to Armbar|Mount to Armbar]]
 
 </section>
 

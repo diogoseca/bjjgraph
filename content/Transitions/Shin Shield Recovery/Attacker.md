@@ -191,7 +191,8 @@ description: "How to execute Shin Shield Recovery in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/Xu5o307GmRk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Xu5o307GmRk",
       "url": "https://www.youtube.com/watch?v=Xu5o307GmRk",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2017-10-25T21:49:34-07:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ The shin shield works by using your inside leg to create a barrier across the op
 Mastering shin shield recovery is critical for developing a robust half guard game. It serves as the foundation for numerous sweeps, back takes, and submissions while simultaneously providing a reliable defensive structure. The technique requires precise hip positioning, proper angle creation, and understanding of weight distribution to maximize effectiveness against various passing attempts.
 
 **From Position**: [[Positions/Leg Hook]] (Bottom)
+
+**Other side**: [[Transitions/Shin Shield Recovery/Defender|Shin Shield Recovery as the defender]] · **Both sides**: [[Transitions/Shin Shield Recovery|Shin Shield Recovery]]
 
 </section>
 

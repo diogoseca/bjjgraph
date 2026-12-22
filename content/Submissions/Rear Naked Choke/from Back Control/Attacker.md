@@ -191,7 +191,8 @@ description: "Learn to finish the rear naked choke from back control. Step-by-st
       "thumbnailUrl": "https://i.ytimg.com/vi/3vCytl_OI-4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3vCytl_OI-4",
       "url": "https://www.youtube.com/watch?v=3vCytl_OI-4",
-      "duration": "PT75S"
+      "duration": "PT75S",
+      "uploadDate": "2022-04-21T18:47:41-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to finish the rear naked choke from back control. Step-by-st
       "thumbnailUrl": "https://i.ytimg.com/vi/70jECxFfCSA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/70jECxFfCSA",
       "url": "https://www.youtube.com/watch?v=70jECxFfCSA",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2020-09-23T15:16:36-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Learn to finish the rear naked choke from back control. Step-by-st
       "thumbnailUrl": "https://i.ytimg.com/vi/rPRORaAiJAs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rPRORaAiJAs",
       "url": "https://www.youtube.com/watch?v=rPRORaAiJAs",
-      "duration": "PT95S"
+      "duration": "PT95S",
+      "uploadDate": "2023-03-20T02:45:19-07:00"
     }
   ]
 }
@@ -227,6 +230,8 @@ Attacking with the rear naked choke from back control requires systematic progre
 
 **From Position**: [[Positions/Back Control]] (Top)
 
+
+**Other side**: [[Submissions/Rear Naked Choke/from Back Control/Defender|Rear Naked Choke from Back Control as the defender]] · **Both sides**: [[Submissions/Rear Naked Choke/from Back Control|Rear Naked Choke from Back Control]]
 
 </section>
 

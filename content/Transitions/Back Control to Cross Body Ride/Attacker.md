@@ -185,7 +185,8 @@ description: "Master executing the transition from back control to cross body ri
       "thumbnailUrl": "https://i.ytimg.com/vi/DBXtR-UefWE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DBXtR-UefWE",
       "url": "https://www.youtube.com/watch?v=DBXtR-UefWE",
-      "duration": "PT207S"
+      "duration": "PT207S",
+      "uploadDate": "2021-08-19T08:00:13-07:00"
     }
   ]
 }
@@ -200,6 +201,8 @@ description: "Master executing the transition from back control to cross body ri
 As the attacker executing the Transition to Cross Body Ride, your objective is to convert a deteriorating back control position into dominant perpendicular control before the opponent can fully escape. This transition is initiated when the opponent's defensive actions compromise your hooks or parallel alignment but your upper body control through the harness grip remains intact. Rather than engaging in an energy-expensive fight to re-insert hooks, you redirect your control axis from parallel to perpendicular, landing in cross body ride where your chest pressure across the opponent's back creates a new and equally dominant control framework. The key insight is that this transition should feel like flowing with the opponent's escape energy rather than fighting against it, converting their defensive success into your positional advancement.
 
 **From Position**: [[Positions/Back Control]] (Top)
+
+**Other side**: [[Transitions/Back Control to Cross Body Ride/Defender|Back Control to Cross Body Ride as the defender]] · **Both sides**: [[Transitions/Back Control to Cross Body Ride|Back Control to Cross Body Ride]]
 
 </section>
 

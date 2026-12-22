@@ -165,7 +165,8 @@ description: "Master defending the Toreando Pass from Seated Guard. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/guEr6TkpBOQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/guEr6TkpBOQ",
       "url": "https://www.youtube.com/watch?v=guEr6TkpBOQ",
-      "duration": "PT190S"
+      "duration": "PT190S",
+      "uploadDate": "2023-01-12T03:53:21-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Master defending the Toreando Pass from Seated Guard. Recognition 
 As the defender against the Toreando Pass from Seated Guard, your primary goal is to prevent the passer from establishing simultaneous control of both your legs and redirecting them laterally. Your seated guard provides excellent base through posted hands but limited ability to chase a passer who successfully redirects your legs. Defense begins with active grip fighting to prevent double leg control, progresses to hip mobility and leg recovery when grips are established, and culminates in guard recovery or guard improvement when the pass is partially completed. Understanding the attacker's timing windows allows you to deploy defensive responses at the most effective moments—before grips are secured, during leg redirection, or during the lateral step when the passer is committed to one direction.
 
 **Opponent's Starting Position**: [[Positions/Seated Guard]] (Top)
+
+**Other side**: [[Transitions/Toreando Pass from Seated Guard/Attacker|Toreando Pass from Seated Guard as the attacker]] · **Both sides**: [[Transitions/Toreando Pass from Seated Guard|Toreando Pass from Seated Guard]]
 
 </section>
 

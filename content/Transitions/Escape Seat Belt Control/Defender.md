@@ -157,7 +157,8 @@ description: "Learn to maintain seat belt back control against escape attempts. 
       "thumbnailUrl": "https://i.ytimg.com/vi/MwxnveKrlxU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MwxnveKrlxU",
       "url": "https://www.youtube.com/watch?v=MwxnveKrlxU",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-05-04T09:41:18-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Learn to maintain seat belt back control against escape attempts. 
 The defender in the Escape Seat Belt Control context is the back controller working to maintain their dominant position against the bottom player's escape attempts. This perspective focuses on recognizing escape initiation cues, reinforcing the seat belt grip structure under attack, maintaining hook control during hip movement, and capitalizing on escape failures to advance position or secure submissions. The back controller holds the structural advantage but must remain vigilant and proactive, as a passive response to escape attempts allows cumulative grip degradation that eventually succeeds. The fundamental defensive strategy is creating dilemmas: when the bottom player fights grips, threaten the choke; when they protect the neck, maintain grip control and settle weight. This forces the escaper to solve two problems simultaneously, dramatically reducing their success rate.
 
 **Opponent's Starting Position**: [[Positions/Back Control/Seat Belt Control Back]] (Bottom)
+
+**Other side**: [[Transitions/Escape Seat Belt Control/Attacker|Escape Seat Belt Control as the attacker]] · **Both sides**: [[Transitions/Escape Seat Belt Control|Escape Seat Belt Control]]
 
 </section>
 

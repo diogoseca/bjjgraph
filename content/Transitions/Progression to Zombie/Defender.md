@@ -165,7 +165,8 @@ description: "Progression to Zombie (defender): Keep a useful forearm between th
       "thumbnailUrl": "https://i.ytimg.com/vi/AvivOVuYcCk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AvivOVuYcCk",
       "url": "https://www.youtube.com/watch?v=AvivOVuYcCk",
-      "duration": "PT131S"
+      "duration": "PT131S",
+      "uploadDate": "2022-10-27T08:32:14-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Progression to Zombie (defender): Keep a useful forearm between th
       "thumbnailUrl": "https://i.ytimg.com/vi/ANxiPpAzACU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ANxiPpAzACU",
       "url": "https://www.youtube.com/watch?v=ANxiPpAzACU",
-      "duration": "PT443S"
+      "duration": "PT443S",
+      "uploadDate": "2015-02-14T10:47:24-08:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Progression to Zombie (defender): Keep a useful forearm between th
       "thumbnailUrl": "https://i.ytimg.com/vi/5jKZpFnxYbE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5jKZpFnxYbE",
       "url": "https://www.youtube.com/watch?v=5jKZpFnxYbE",
-      "duration": "PT307S"
+      "duration": "PT307S",
+      "uploadDate": "2021-06-24T09:53:35-07:00"
     }
   ]
 }
@@ -208,6 +211,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 The early escape keeps the elbow inside and denies the knee hug. Treat completed arm isolation as a submission setup once it closes, and open the connection safely instead of twisting the trapped shoulder.
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Mission Control]] (Bottom)
+
+**Other side**: [[Transitions/Progression to Zombie/Attacker|Progression to Zombie as the attacker]] · **Both sides**: [[Transitions/Progression to Zombie|Progression to Zombie]]
 
 </section>
 

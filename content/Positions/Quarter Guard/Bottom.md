@@ -170,7 +170,8 @@ description: "Master Quarter Guard Bottom in BJJ. Learn sweeps, back takes, and 
       "thumbnailUrl": "https://i.ytimg.com/vi/YqrhOhBP4XQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YqrhOhBP4XQ",
       "url": "https://www.youtube.com/watch?v=YqrhOhBP4XQ",
-      "duration": "PT120S"
+      "duration": "PT120S",
+      "uploadDate": "2023-08-16T22:40:27-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Quarter Guard Bottom in BJJ. Learn sweeps, back takes, and 
       "thumbnailUrl": "https://i.ytimg.com/vi/oOMpgtyVYa8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oOMpgtyVYa8",
       "url": "https://www.youtube.com/watch?v=oOMpgtyVYa8",
-      "duration": "PT292S"
+      "duration": "PT292S",
+      "uploadDate": "2026-02-19T15:04:08-08:00"
     }
   ]
 }
@@ -197,6 +199,8 @@ Quarter Guard Bottom is a dynamic half guard variation where the bottom player h
 The quarter guard requires active defensive awareness combined with offensive intent. Unlike traditional half guard where both legs are engaged, the bottom player must compensate for reduced leg control through superior upper body connection and hip mobility. This position frequently occurs during scrambles, failed guard retention attempts, or as part of systematic half guard sequences when opponents begin passing.
 
 Success in quarter guard bottom depends on maintaining the underhook, creating angles with hip movement, and recognizing when to commit to sweeps versus recovering full guard. The position rewards technical precision over strength, making it accessible to practitioners of all sizes while offering multiple pathways to dominant positions. The bottom player must embrace the urgency of the situation—quarter guard bottom deteriorates within seconds under competent pressure, making immediate offensive action essential rather than optional.
+
+**Other side**: [[Positions/Quarter Guard/Top|Quarter Guard from the top]] · **Both sides**: [[Positions/Quarter Guard|Quarter Guard]]
 
 </section>
 

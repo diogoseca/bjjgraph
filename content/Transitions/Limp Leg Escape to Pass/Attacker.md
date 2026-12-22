@@ -184,6 +184,8 @@ The technique integrates seamlessly with standard half guard passing strategies.
 
 **From Position**: [[Positions/Half Guard/Electric Chair]] (Top)
 
+**Other side**: [[Transitions/Limp Leg Escape to Pass/Defender|Limp Leg Escape to Pass as the defender]] · **Both sides**: [[Transitions/Limp Leg Escape to Pass|Limp Leg Escape to Pass]]
+
 </section>
 
 

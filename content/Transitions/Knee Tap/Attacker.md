@@ -185,7 +185,8 @@ description: "How to execute Knee Tap in BJJ. Attacking perspective with setup, 
       "thumbnailUrl": "https://i.ytimg.com/vi/vK7xJrBO3Jc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vK7xJrBO3Jc",
       "url": "https://www.youtube.com/watch?v=vK7xJrBO3Jc",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2022-07-03T10:25:55-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Knee Tap in BJJ. Attacking perspective with setup, 
       "thumbnailUrl": "https://i.ytimg.com/vi/b459BzZNmTA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/b459BzZNmTA",
       "url": "https://www.youtube.com/watch?v=b459BzZNmTA",
-      "duration": "PT86S"
+      "duration": "PT86S",
+      "uploadDate": "2020-08-14T16:15:24-07:00"
     }
   ]
 }
@@ -210,6 +212,8 @@ description: "How to execute Knee Tap in BJJ. Attacking perspective with setup, 
 The Knee Tap is a fundamental wrestling-based takedown that exploits opponent's weight distribution and stance. By attacking the knee while controlling the upper body, you create a mechanical advantage that collapses their base. This technique is particularly effective against opponents who overcommit their weight forward or stand square in their stance. The Knee Tap works across all skill levels and translates seamlessly between gi and no-gi environments. It requires minimal setup compared to more complex takedowns, making it an essential tool for pulling guard practitioners who need reliable standing entries. The technique's beauty lies in its simplicity - by simultaneously pulling the upper body while sweeping the lower support, you create an unstoppable collapse that transitions directly into dominant top positions.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Knee Tap/Defender|Knee Tap as the defender]] · **Both sides**: [[Transitions/Knee Tap|Knee Tap]]
 
 </section>
 

@@ -165,7 +165,8 @@ description: "How to defend against Roll to Turtle in BJJ. Recognition cues, cou
       "thumbnailUrl": "https://i.ytimg.com/vi/O3VaYxTRXrs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/O3VaYxTRXrs",
       "url": "https://www.youtube.com/watch?v=O3VaYxTRXrs",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2015-04-20T16:15:56-07:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ As the Side Control top player, defending against the Roll to Turtle means preve
 The critical defensive window occurs between the moment your opponent initiates their turn and the moment they complete their turtle structure. During this window, their back is exposed but their defensive shell is not yet formed. If you can maintain chest-to-back contact and thread your arms for control during this transition phase, you convert their escape attempt into a worse position for them. Understanding the biomechanics of the roll allows you to anticipate the movement and position yourself to either prevent or capitalize on it.
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Bottom)
+
+**Other side**: [[Transitions/Roll to Turtle/Attacker|Roll to Turtle as the attacker]] · **Both sides**: [[Transitions/Roll to Turtle|Roll to Turtle]]
 
 </section>
 

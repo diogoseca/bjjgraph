@@ -197,7 +197,8 @@ description: "How to execute the 100% Sweep in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/KizFNjw2h18/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KizFNjw2h18",
       "url": "https://www.youtube.com/watch?v=KizFNjw2h18",
-      "duration": "PT66S"
+      "duration": "PT66S",
+      "uploadDate": "2022-10-05T14:45:05-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "How to execute the 100% Sweep in BJJ. Attacking perspective with s
 The 100% Sweep is an advanced closed guard technique that reverses position from bottom to top by isolating the opponent's arm and using precise hip movement. This sweep exemplifies the principle of limb isolation to create sweeping leverage, demonstrating how technical control can overcome strength. The technique starts from closed guard bottom with the practitioner trapping one of the opponent's arms across their body while simultaneously breaking their posture and creating an optimal angle through hip movement. The 100% Sweep is particularly effective against opponents who posture aggressively or attempt to break the guard, making it a high-percentage competition technique. Success requires excellent timing, proper arm control, and dynamic hip mobility to roll the opponent over their trapped arm and shoulder. This sweep is essential for advanced practitioners developing a sophisticated closed guard game and understanding the mechanics of limb isolation sweeps.
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/100% Sweep/Defender|100% Sweep as the defender]] · **Both sides**: [[Transitions/100% Sweep|100% Sweep]]
 
 </section>
 

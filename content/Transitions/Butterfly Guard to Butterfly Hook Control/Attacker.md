@@ -188,6 +188,8 @@ Success depends on recognizing when the opponent's weight distribution creates o
 
 **From Position**: [[Positions/Butterfly Guard]] (Bottom)
 
+**Other side**: [[Transitions/Butterfly Guard to Butterfly Hook Control/Defender|Butterfly Guard to Butterfly Hook Control as the defender]] · **Both sides**: [[Transitions/Butterfly Guard to Butterfly Hook Control|Butterfly Guard to Butterfly Hook Control]]
+
 </section>
 
 

@@ -233,7 +233,11 @@ test('two devices holding one set in two orders echo nothing; a real addition st
 // ── neural_signin_completed ──
 function withStorage(run) {
   const old = globalThis.localStorage; const mem = memory(); globalThis.localStorage = mem;
-  return Promise.resolve(run(mem)).finally(() => { globalThis.localStorage = old; });
+  // v1.414.0: the intent also carries the page the player signs in from, read off the address; here, the front door (none).
+  // What it does with a page is tests/signin_return.test.mjs
+  const oldLocation = Object.getOwnPropertyDescriptor(globalThis, 'location');
+  Object.defineProperty(globalThis, 'location', { configurable: true, value: { pathname: '/', hash: '' } });
+  return Promise.resolve(run(mem)).finally(() => { globalThis.localStorage = old; if (oldLocation) Object.defineProperty(globalThis, 'location', oldLocation); else delete globalThis.location; });
 }
 const completed = h => h.tracked.filter(([e]) => e === 'neural_signin_completed');
 async function subscribed(h) { await h.boot(); const a = h.get(); await a._initAuth(); return a; }

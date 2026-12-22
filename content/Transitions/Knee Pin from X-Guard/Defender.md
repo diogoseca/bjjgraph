@@ -160,6 +160,8 @@ As the defender against the Knee Pin from X-Guard, you are the bottom player in 
 
 **Opponent's Starting Position**: [[Positions/X-Guard]] (Top)
 
+**Other side**: [[Transitions/Knee Pin from X-Guard/Attacker|Knee Pin from X-Guard as the attacker]] · **Both sides**: [[Transitions/Knee Pin from X-Guard|Knee Pin from X-Guard]]
+
 </section>
 
 

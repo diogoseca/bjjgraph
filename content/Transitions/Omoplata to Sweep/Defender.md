@@ -165,7 +165,8 @@ description: "How to defend against Omoplata to Sweep in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/Y4TxL4mDSKg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Y4TxL4mDSKg",
       "url": "https://www.youtube.com/watch?v=Y4TxL4mDSKg",
-      "duration": "PT47S"
+      "duration": "PT47S",
+      "uploadDate": "2018-10-01T22:19:28-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against Omoplata to Sweep in BJJ. Recognition cues, 
 Defending the Omoplata to Sweep requires understanding that the sweep exploits your defensive reactions to the omoplata shoulder lock itself. Every escape attempt from the omoplata creates specific vulnerabilities that the attacker can convert into sweeping momentum. The defender's challenge is to address the shoulder lock threat without committing weight forward or compromising base in ways that feed the sweep. Effective defense begins before the sweep is initiated, during the omoplata control phase, where posture management and base preservation determine whether the attacker can generate sufficient rotational force. The defender must balance three competing priorities: protecting the trapped shoulder from submission, maintaining a wide and stable base to resist the sweep, and working to extract the trapped arm to escape the position entirely. Understanding the attacker's decision tree allows you to choose defensive responses that deny the sweep while creating your own escape pathways back to neutral or advantageous positions.
 
 **Opponent's Starting Position**: [[Positions/Omoplata Control]] (Top)
+
+**Other side**: [[Transitions/Omoplata to Sweep/Attacker|Omoplata to Sweep as the attacker]] · **Both sides**: [[Transitions/Omoplata to Sweep|Omoplata to Sweep]]
 
 </section>
 

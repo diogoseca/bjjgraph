@@ -165,7 +165,8 @@ description: "How to defend against Straight Footlock in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/CUnX7TOpb-A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CUnX7TOpb-A",
       "url": "https://www.youtube.com/watch?v=CUnX7TOpb-A",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2016-06-05T15:39:53-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The hierarchy of defensive responses follows a time-sensitivity gradient. Before
 Advanced defenders treat the Straight Footlock threat as an opportunity rather than purely a crisis. Every defensive reaction the defender makes carries information about positional openings. A successful sit-up counter can transition directly into a guard pass. Hip rotation that defeats the finish can advance the defender into a more neutral position. Grip stripping that breaks the compression pocket creates immediate foot extraction windows. By maintaining composure and executing trained defensive sequences, the defender transforms a submission defense into a positional transition that resets the engagement on more favorable terms.
 
 **Opponent's Starting Position**: [[Positions/Straight Ankle Lock Control]] (Bottom)
+
+**Other side**: [[Transitions/Straight Footlock/Attacker|Straight Footlock as the attacker]] · **Both sides**: [[Transitions/Straight Footlock|Straight Footlock]]
 
 </section>
 

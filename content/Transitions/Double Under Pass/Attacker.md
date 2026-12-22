@@ -191,7 +191,8 @@ description: "How to execute Double Under Pass in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/wBZrTpuXV50/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wBZrTpuXV50?start=22",
       "url": "https://www.youtube.com/watch?v=wBZrTpuXV50",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2022-06-01T13:28:30-07:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ Historically favored by top-position specialists and pressure passers, the Doubl
 The Double Under Pass is particularly effective in gi grappling where grips can be used to enhance control, though it remains highly viable in no-gi competition. Advanced practitioners use this pass as part of a comprehensive passing system, often combining it with headquarters position, knee slice variations, and other pressure-based attacks to create multiple layers of offensive threat. The technique's reliability stems from its fundamental soundness—when executed correctly, the opponent must defend against immense pressure while having limited mechanical advantages to create distance or recover guard.
 
 **From Position**: [[Positions/Open Guard]] (Top)
+
+**Other side**: [[Transitions/Double Under Pass/Defender|Double Under Pass as the defender]] · **Both sides**: [[Transitions/Double Under Pass|Double Under Pass]]
 
 </section>
 

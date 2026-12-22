@@ -170,7 +170,8 @@ description: "Master defensive strategies for surviving Anaconda Control from bo
       "thumbnailUrl": "https://i.ytimg.com/vi/s94GexEkoQ0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/s94GexEkoQ0",
       "url": "https://www.youtube.com/watch?v=s94GexEkoQ0",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2019-07-18T07:15:57-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master defensive strategies for surviving Anaconda Control from bo
       "thumbnailUrl": "https://i.ytimg.com/vi/N9MbEtAv_Lw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/N9MbEtAv_Lw",
       "url": "https://www.youtube.com/watch?v=N9MbEtAv_Lw",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-06-14T19:53:33-07:00"
     }
   ]
 }
@@ -197,6 +199,8 @@ Anaconda Control Bottom represents a highly disadvantageous defensive position w
 The bottom player's primary objectives are to prevent the choke from being locked in, relieve pressure on the neck, and create enough space to escape back to a neutral or more favorable position. Understanding the mechanics of how the anaconda works is crucial for defending it - the choke tightens as the top player pulls their choking arm's elbow toward their own hip while driving their chest into your trapped shoulder, creating a constricting loop around your neck and arm. The bottom player must act decisively and systematically to address the immediate submission threat before working toward positional escape.
 
 This position often occurs during scrambles from turtle, failed takedown attempts, or transitions from other front headlock positions, and represents one of the most dangerous control positions in modern no-gi grappling. The defensive hierarchy must prioritize survival over escape: first prevent the choke from tightening, then create breathing space, and finally work systematic escape to guard or neutral position. Time is critical - once the position is fully locked, escape becomes exponentially more difficult.
+
+**Other side**: [[Positions/Anaconda Control/Top|Anaconda Control from the top]] · **Both sides**: [[Positions/Anaconda Control|Anaconda Control]]
 
 </section>
 

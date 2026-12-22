@@ -185,7 +185,8 @@ description: "How to execute Lapel Omoplata Entry in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/G6uKQITUg2w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/G6uKQITUg2w",
       "url": "https://www.youtube.com/watch?v=G6uKQITUg2w",
-      "duration": "PT214S"
+      "duration": "PT214S",
+      "uploadDate": "2017-12-14T11:20:10-08:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ From lapel guard bottom, the practitioner uses the existing lapel configuration 
 Strategically, this entry creates a true dilemma for the top player. When threatened with lapel sweeps, posting the hand becomes a natural defensive reaction. However, this posting arm becomes the target for omoplata entry. The technical challenge lies in maintaining lapel control while executing the hip rotation necessary to thread the leg over the opponent's shoulder. Success requires precise timing—attacking the posting arm at the moment of maximum commitment when the opponent cannot easily retract.
 
 **From Position**: [[Positions/Lapel Guard]] (Bottom)
+
+**Other side**: [[Transitions/Lapel Omoplata Entry/Defender|Lapel Omoplata Entry as the defender]] · **Both sides**: [[Transitions/Lapel Omoplata Entry|Lapel Omoplata Entry]]
 
 </section>
 

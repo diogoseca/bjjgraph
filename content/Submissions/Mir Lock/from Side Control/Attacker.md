@@ -191,7 +191,8 @@ description: "How to execute Mir Lock in BJJ. Attacking perspective with setup, 
       "thumbnailUrl": "https://i.ytimg.com/vi/-Zq8zXCtIlg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-Zq8zXCtIlg?start=32",
       "url": "https://www.youtube.com/watch?v=-Zq8zXCtIlg",
-      "duration": "PT179S"
+      "duration": "PT179S",
+      "uploadDate": "2024-02-28T10:00:00-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Mir Lock in BJJ. Attacking perspective with setup, 
       "thumbnailUrl": "https://i.ytimg.com/vi/QeHT5SvHad8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QeHT5SvHad8",
       "url": "https://www.youtube.com/watch?v=QeHT5SvHad8",
-      "duration": "PT235S"
+      "duration": "PT235S",
+      "uploadDate": "2024-08-28T19:21:19-07:00"
     }
   ]
 }
@@ -217,6 +219,8 @@ The Mir Lock is a powerful shoulder lock submission that targets the glenohumera
 
 **From Position**: [[Positions/Side Control]] (Top)
 
+
+**Other side**: [[Submissions/Mir Lock/from Side Control/Defender|Mir Lock from Side Control as the defender]] · **Both sides**: [[Submissions/Mir Lock/from Side Control|Mir Lock from Side Control]]
 
 </section>
 

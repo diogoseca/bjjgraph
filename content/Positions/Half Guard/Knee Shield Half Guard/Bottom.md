@@ -170,7 +170,8 @@ description: "Master Knee Shield Half Guard Bottom in BJJ. Essential defensive h
       "thumbnailUrl": "https://i.ytimg.com/vi/q_ND-09HiWg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/q_ND-09HiWg",
       "url": "https://www.youtube.com/watch?v=q_ND-09HiWg",
-      "duration": "PT263S"
+      "duration": "PT263S",
+      "uploadDate": "2017-03-02T16:04:10-08:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ Knee Shield Half Guard Bottom is one of the most fundamental and effective defen
 Unlike traditional half guard where the top player can establish heavy crossface and underhook control, the knee shield creates a fundamental structural problem for the passer. The bottom player's shin becomes a rigid barrier that prevents the top player from settling their weight and advancing their position. This distance allows the bottom player to work their grips, create angles, and maintain the mobility necessary for effective guard retention. The position is particularly effective in both gi and no-gi contexts, though grip fighting strategies differ significantly between the two.
 
 The knee shield half guard has become a cornerstone position in modern competitive BJJ, with world-class competitors demonstrating its effectiveness at the highest levels. The position offers multiple pathways to success: maintaining retention against pressure passers, sweeping aggressive opponents, or transitioning to more offensive guard systems when opportunities arise. Understanding the knee shield is essential for developing a complete defensive guard game.
+
+**Other side**: [[Positions/Half Guard/Knee Shield Half Guard/Top|Knee Shield Half Guard from the top]] · **Both sides**: [[Positions/Half Guard/Knee Shield Half Guard|Knee Shield Half Guard]]
 
 </section>
 
@@ -278,7 +281,7 @@ The knee shield half guard has become a cornerstone position in modern competiti
 
 
 **If opponent establishes underhook and attempts to consolidate position:**
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 45%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 45%)
 - Execute **[[Transitions/Half Guard to Back Take/Attacker|Half Guard to Back Take]]** → [[Positions/Back Control]] (Probability: 42%)
 
 

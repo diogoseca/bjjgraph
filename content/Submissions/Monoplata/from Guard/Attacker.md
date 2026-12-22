@@ -185,7 +185,8 @@ description: "How to execute Monoplata from Guard in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/l3YMP2JSt4w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/l3YMP2JSt4w?start=38",
       "url": "https://www.youtube.com/watch?v=l3YMP2JSt4w",
-      "duration": "PT190S"
+      "duration": "PT190S",
+      "uploadDate": "2008-06-02T13:48:33-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Monoplata from Guard in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/u9fF8OCRDks/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/u9fF8OCRDks",
       "url": "https://www.youtube.com/watch?v=u9fF8OCRDks",
-      "duration": "PT110S"
+      "duration": "PT110S",
+      "uploadDate": "2020-04-16T15:27:20-07:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "How to execute Monoplata from Guard in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/5J6Gtv1hAMo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5J6Gtv1hAMo",
       "url": "https://www.youtube.com/watch?v=5J6Gtv1hAMo",
-      "duration": "PT160S"
+      "duration": "PT160S",
+      "uploadDate": "2021-03-08T10:42:34-08:00"
     }
   ]
 }
@@ -221,6 +224,8 @@ The Monoplata from Guard is an advanced shoulder lock that combines elements of 
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Monoplata/from Guard/Defender|Monoplata from Guard as the defender]] · **Both sides**: [[Submissions/Monoplata/from Guard|Monoplata from Guard]]
 
 </section>
 

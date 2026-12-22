@@ -191,7 +191,8 @@ description: "Master the attacking mechanics of the Heel Hook from Ushiro Ashi-G
       "thumbnailUrl": "https://i.ytimg.com/vi/h_SRARh0B6U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/h_SRARh0B6U",
       "url": "https://www.youtube.com/watch?v=h_SRARh0B6U",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2021-01-14T21:07:07-08:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Executing the heel hook from ushiro ashi-garami demands precise mechanical adjus
 
 **From Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
+
+**Other side**: [[Submissions/Heel Hook/from Ushiro Ashi/Defender|Heel Hook from Ushiro Ashi as the defender]] · **Both sides**: [[Submissions/Heel Hook/from Ushiro Ashi|Heel Hook from Ushiro Ashi]]
 
 </section>
 

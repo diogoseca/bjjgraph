@@ -197,7 +197,8 @@ description: "Learn to pass Reverse Half Guard as the attacker. Step-by-step leg
       "thumbnailUrl": "https://i.ytimg.com/vi/4mHVpST5lLw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4mHVpST5lLw?start=35",
       "url": "https://www.youtube.com/watch?v=4mHVpST5lLw",
-      "duration": "PT86S"
+      "duration": "PT86S",
+      "uploadDate": "2018-01-22T20:36:30-08:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Learn to pass Reverse Half Guard as the attacker. Step-by-step leg
 As the attacker in Pass Reverse Half, your objective is to convert the angular advantage of reverse half guard top into consolidated side control. You have already disrupted the bottom player's defensive structure by achieving the reverse angle—now you must maintain relentless chest pressure while systematically extracting your trapped leg. The key insight is that this pass is a race against the clock: every second you spend in reverse half guard gives the bottom player another opportunity to recover their frames, initiate sweeps, or transition to deep half guard. Commit to the pass decisively once you read that the bottom player has chosen to flatten defensively rather than turn to face you. Your chest pressure directed toward their hips is the anchor that makes every subsequent step possible—without it, no extraction technique will succeed against a competent bottom player.
 
 **From Position**: [[Positions/Half Guard/Reverse Half Guard]] (Top)
+
+**Other side**: [[Transitions/Pass Reverse Half/Defender|Pass Reverse Half as the defender]] · **Both sides**: [[Transitions/Pass Reverse Half|Pass Reverse Half]]
 
 </section>
 

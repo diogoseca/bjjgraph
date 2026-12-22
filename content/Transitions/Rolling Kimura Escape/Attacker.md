@@ -186,6 +186,8 @@ The Rolling Kimura Escape from the attacker (escaper) perspective requires maste
 
 **From Position**: [[Positions/Kimura Trap]] (Bottom)
 
+**Other side**: [[Transitions/Rolling Kimura Escape/Defender|Rolling Kimura Escape as the defender]] · **Both sides**: [[Transitions/Rolling Kimura Escape|Rolling Kimura Escape]]
+
 </section>
 
 

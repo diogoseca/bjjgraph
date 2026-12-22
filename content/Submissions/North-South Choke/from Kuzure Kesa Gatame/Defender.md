@@ -165,7 +165,8 @@ description: "Complete defensive guide against the North-South Choke from Kuzure
       "thumbnailUrl": "https://i.ytimg.com/vi/O-2iSvT8zDk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/O-2iSvT8zDk",
       "url": "https://www.youtube.com/watch?v=O-2iSvT8zDk",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2020-08-15T20:09:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Complete defensive guide against the North-South Choke from Kuzure
       "thumbnailUrl": "https://i.ytimg.com/vi/AyL9eW7ytq4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AyL9eW7ytq4",
       "url": "https://www.youtube.com/watch?v=AyL9eW7ytq4",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2020-10-26T19:13:58-07:00"
     }
   ]
 }
@@ -191,6 +193,8 @@ Defending the North-South Choke from Kuzure Kesa Gatame demands early recognitio
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
+
+**Other side**: [[Submissions/North-South Choke/from Kuzure Kesa Gatame/Attacker|North-South Choke from Kuzure Kesa Gatame as the attacker]] · **Both sides**: [[Submissions/North-South Choke/from Kuzure Kesa Gatame|North-South Choke from Kuzure Kesa Gatame]]
 
 </section>
 

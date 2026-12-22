@@ -186,6 +186,8 @@ As the attacker executing the Lockdown Whizzer Pass, your objective is to neutra
 
 **From Position**: [[Positions/Half Guard/Lockdown]] (Top)
 
+**Other side**: [[Transitions/Lockdown Whizzer Pass/Defender|Lockdown Whizzer Pass as the defender]] · **Both sides**: [[Transitions/Lockdown Whizzer Pass|Lockdown Whizzer Pass]]
+
 </section>
 
 

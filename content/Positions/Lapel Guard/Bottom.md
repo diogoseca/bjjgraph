@@ -170,7 +170,8 @@ description: "Control opponents with innovative lapel grips and configurations. 
       "thumbnailUrl": "https://i.ytimg.com/vi/rE7YuZTNmyE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rE7YuZTNmyE",
       "url": "https://www.youtube.com/watch?v=rE7YuZTNmyE",
-      "duration": "PT1917S"
+      "duration": "PT1917S",
+      "uploadDate": "2025-06-29T18:35:16-07:00"
     }
   ]
 }
@@ -193,6 +194,8 @@ The offensive potential from lapel guard includes powerful sweeps, back takes, a
 Energy management favors the bottom player significantly once configurations are established. Maintaining lapel control requires relatively minimal effort compared to the complex problem-solving required from the top position. This allows the bottom player to wait patiently for specific reactions rather than constantly fighting for position.
 
 The learning curve for lapel guard is steep but rewarding. Initial sessions focus on reliably establishing basic configurations under resistance. Intermediate development adds sweeps and transitions between lapel variations. Advanced play involves reading opponent's weight distribution and creating submission opportunities from the control positions. The technical complexity creates significant competitive advantage against opponents unfamiliar with the system.
+
+**Other side**: [[Positions/Lapel Guard/Top|Lapel Guard from the top]] · **Both sides**: [[Positions/Lapel Guard|Lapel Guard]]
 
 </section>
 

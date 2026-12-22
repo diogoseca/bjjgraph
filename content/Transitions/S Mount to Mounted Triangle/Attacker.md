@@ -191,7 +191,8 @@ description: "Execute the S Mount to Mounted Triangle transition with precision.
       "thumbnailUrl": "https://i.ytimg.com/vi/8-hYlvwOqgU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8-hYlvwOqgU",
       "url": "https://www.youtube.com/watch?v=8-hYlvwOqgU",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2015-06-10T05:16:42-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Execute the S Mount to Mounted Triangle transition with precision.
 Attacking the mounted triangle from S Mount requires recognizing the specific defensive reactions that create the opening and executing the leg thread with technical precision while maintaining continuous arm control. The transition exploits the natural defensive dilemma of S Mount: when the opponent bends their arm to prevent armbar extension, they position their arm inside the triangle space and expose their neck to the threading leg. The attacker must coordinate hip adjustment, leg movement, and arm control simultaneously, threading the leg that is already over the opponent's head under their chin while keeping the trapped arm secured between their legs. Timing is critical because the window between armbar defense and triangle entry is narrow, and premature or telegraphed movements allow the defender to extract their arm or create frames that prevent the lock. The transition rewards patience in reading defensive reactions and decisiveness in executing the thread once the opening presents itself.
 
 **From Position**: [[Positions/Mount/S Mount]] (Top)
+
+**Other side**: [[Transitions/S Mount to Mounted Triangle/Defender|S Mount to Mounted Triangle as the defender]] · **Both sides**: [[Transitions/S Mount to Mounted Triangle|S Mount to Mounted Triangle]]
 
 </section>
 

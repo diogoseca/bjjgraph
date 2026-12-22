@@ -165,7 +165,8 @@ description: "Defend the Mounted Crucifix Armbar in BJJ. Recognition cues, hand 
       "thumbnailUrl": "https://i.ytimg.com/vi/R4F2SIohjEE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/R4F2SIohjEE",
       "url": "https://www.youtube.com/watch?v=R4F2SIohjEE",
-      "duration": "PT9S"
+      "duration": "PT9S",
+      "uploadDate": "2016-06-05T15:37:28-07:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending the Mounted Crucifix Armbar presents unique challenges because your no
 
 **Opponent's Starting Position**: [[Positions/Mount/Mounted Crucifix]] (Top)
 
+
+**Other side**: [[Submissions/Mounted Crucifix Armbar/from Mounted Crucifix/Attacker|Mounted Crucifix Armbar from Mounted Crucifix as the attacker]] · **Both sides**: [[Submissions/Mounted Crucifix Armbar/from Mounted Crucifix|Mounted Crucifix Armbar from Mounted Crucifix]]
 
 </section>
 

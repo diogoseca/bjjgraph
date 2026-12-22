@@ -167,6 +167,8 @@ From a tactical perspective, the Russian Cowboy represents a transitional state 
 
 The Russian Cowboy is particularly effective because it combines elements of back attack systems with leg entanglement control, forcing the opponent to defend multiple threats simultaneously. Unlike pure back control where both hooks are in, or pure truck where both legs are controlled, the Russian Cowboy's asymmetric structure creates unique mechanical advantages that make it difficult for the opponent to distribute their defensive resources effectively. This position requires strong positional awareness and the ability to transition fluidly between related control positions.
 
+**Other side**: [[Positions/Russian Cowboy/Bottom|Russian Cowboy from the bottom]] · **Both sides**: [[Positions/Russian Cowboy|Russian Cowboy]]
+
 </section>
 
 
@@ -236,7 +238,7 @@ The Russian Cowboy is particularly effective because it combines elements of bac
 
 **If opponent turns into you to escape the bottom position:**
 - Execute **[[Transitions/Turtle to Back Take/Attacker|Turtle to Back Take]]** → [[Positions/Back Control]] (Probability: 75%)
-- Execute **[[Submissions/Rear Naked Choke/Attacker|Rear Naked Choke]]** → [[game-over]] (Probability: 60%)
+- Execute **[[Submissions/Rear Naked Choke|Rear Naked Choke]]** → [[game-over]] (Probability: 60%)
 
 
 **If opponent extends their far arm to post or create distance:**
@@ -245,8 +247,8 @@ The Russian Cowboy is particularly effective because it combines elements of bac
 
 
 **If opponent flattens out attempting to relieve hook pressure:**
-- Execute **[[Submissions/Bow and Arrow Choke/Attacker|Bow and Arrow Choke]]** → [[game-over]] (Probability: 60%)
-- Execute **[[Submissions/Calf Slicer/Attacker|Calf Slicer]]** → [[Positions/Twister Control/Truck]] (Probability: 55%)
+- Execute **[[Submissions/Bow and Arrow Choke|Bow and Arrow Choke]]** → [[game-over]] (Probability: 60%)
+- Execute **[[Submissions/Calf Slicer|Calf Slicer]]** → [[Positions/Twister Control/Truck]] (Probability: 55%)
 
 
 

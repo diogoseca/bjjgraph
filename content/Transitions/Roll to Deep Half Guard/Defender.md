@@ -156,6 +156,8 @@ The key defensive insight is that the roll travels toward your near leg. By moni
 
 **Opponent's Starting Position**: [[Positions/Buggy Choke]] (Bottom)
 
+**Other side**: [[Transitions/Roll to Deep Half Guard/Attacker|Roll to Deep Half Guard as the attacker]] · **Both sides**: [[Transitions/Roll to Deep Half Guard|Roll to Deep Half Guard]]
+
 </section>
 
 

@@ -165,7 +165,8 @@ description: "How to defend against Pressure Pass in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/_XovOvE_Bwg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_XovOvE_Bwg",
       "url": "https://www.youtube.com/watch?v=_XovOvE_Bwg",
-      "duration": "PT433S"
+      "duration": "PT433S",
+      "uploadDate": "2019-08-27T08:23:50-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against Pressure Pass in BJJ. Recognition cues, defe
 Defending against the Pressure Pass requires early recognition and proactive frame management before the passer consolidates heavy chest pressure. The defender's primary objective is to prevent the passer from flattening their hips and establishing crossface control, which together create the pinning mechanism that makes pressure passes so effective. Once the passer settles their weight, escape becomes exponentially more difficult because every movement must fight against gravity and body weight. The defensive framework operates on a timing hierarchy: the earliest interventions (preventing initial pressure contact) have the highest success rate, while late-stage defenses (escaping after crossface and hip pin are established) require significantly more effort and carry greater risk. Successful defense combines proactive framing with hip movement, grip fighting, and the ability to transition between guard recovery and sweep attempts based on how the passer adjusts their weight. Understanding the passer's incremental progression allows the defender to identify the specific stage of the pass and apply the appropriate counter at each phase rather than relying on a single explosive escape attempt.
 
 **Opponent's Starting Position**: [[Positions/Combat Base]] (Top)
+
+**Other side**: [[Transitions/Pressure Pass/Attacker|Pressure Pass as the attacker]] · **Both sides**: [[Transitions/Pressure Pass|Pressure Pass]]
 
 </section>
 

@@ -157,7 +157,8 @@ description: "Complete guide to defending the arm drag from clinch. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/JAik-k-lKWY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JAik-k-lKWY",
       "url": "https://www.youtube.com/watch?v=JAik-k-lKWY",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2012-11-10T12:16:31-08:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Complete guide to defending the arm drag from clinch. Recognition 
 As the defender against the arm drag from clinch bottom, your primary objective is to prevent the attacker from accessing your back by maintaining arm discipline, hip alignment, and reactive footwork. The arm drag is dangerous because it converts a single moment of arm extension into a complete positional reversal, taking you from a dominant or neutral clinch position to giving up back control. Your defense operates on multiple layers: first, preventing the grip establishment by maintaining disciplined arm positioning; second, breaking the two-on-one grip immediately if established; third, re-squaring your hips through footwork if the attacker clears your centerline; and fourth, executing counter-attacks if the defender overcommits to the drag. Understanding when and how the arm drag is initiated allows you to shut it down at the earliest possible stage, where defense requires the least effort and carries the lowest risk.
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Bottom)
+
+**Other side**: [[Transitions/Arm Drag from Clinch Bottom/Attacker|Arm Drag from Clinch Bottom as the attacker]] · **Both sides**: [[Transitions/Arm Drag from Clinch Bottom|Arm Drag from Clinch Bottom]]
 
 </section>
 

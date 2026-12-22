@@ -191,7 +191,8 @@ description: "Learn to execute the North-South Choke from Shoulder of Justice. S
       "thumbnailUrl": "https://i.ytimg.com/vi/z_l2Hq4u0LU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/z_l2Hq4u0LU",
       "url": "https://www.youtube.com/watch?v=z_l2Hq4u0LU",
-      "duration": "PT69S"
+      "duration": "PT69S",
+      "uploadDate": "2022-10-20T08:00:41-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the North-South Choke from Shoulder of Justice. S
       "thumbnailUrl": "https://i.ytimg.com/vi/TkdKbLp5Ugo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TkdKbLp5Ugo",
       "url": "https://www.youtube.com/watch?v=TkdKbLp5Ugo",
-      "duration": "PT78S"
+      "duration": "PT78S",
+      "uploadDate": "2023-06-24T04:45:02-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Learn to execute the North-South Choke from Shoulder of Justice. S
       "thumbnailUrl": "https://i.ytimg.com/vi/Fdq-j0AUVtc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Fdq-j0AUVtc",
       "url": "https://www.youtube.com/watch?v=Fdq-j0AUVtc",
-      "duration": "PT99S"
+      "duration": "PT99S",
+      "uploadDate": "2020-03-21T11:41:52-07:00"
     }
   ]
 }
@@ -227,6 +230,8 @@ Executing the North-South Choke from Shoulder of Justice requires precise timing
 
 **From Position**: [[Positions/Shoulder of Justice]] (Top)
 
+
+**Other side**: [[Submissions/North-South Choke/from Shoulder of Justice/Defender|North-South Choke from Shoulder of Justice as the defender]] · **Both sides**: [[Submissions/North-South Choke/from Shoulder of Justice|North-South Choke from Shoulder of Justice]]
 
 </section>
 

@@ -185,7 +185,8 @@ description: "Step-by-step guide to finishing the North-South Choke from Kuzure 
       "thumbnailUrl": "https://i.ytimg.com/vi/LurZB_PfUmA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LurZB_PfUmA",
       "url": "https://www.youtube.com/watch?v=LurZB_PfUmA",
-      "duration": "PT120S"
+      "duration": "PT120S",
+      "uploadDate": "2020-11-12T19:02:57-08:00"
     }
   ]
 }
@@ -201,6 +202,8 @@ Attacking with the North-South Choke from Kuzure Kesa Gatame requires understand
 
 **From Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
+
+**Other side**: [[Submissions/North-South Choke/from Kuzure Kesa Gatame/Defender|North-South Choke from Kuzure Kesa Gatame as the defender]] · **Both sides**: [[Submissions/North-South Choke/from Kuzure Kesa Gatame|North-South Choke from Kuzure Kesa Gatame]]
 
 </section>
 

@@ -164,7 +164,8 @@ description: "Master Estima Lock Top Position in BJJ. Control opponent's foot an
       "thumbnailUrl": "https://i.ytimg.com/vi/lGnr1JIew0A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lGnr1JIew0A",
       "url": "https://www.youtube.com/watch?v=lGnr1JIew0A",
-      "duration": "PT310S"
+      "duration": "PT310S",
+      "uploadDate": "2020-12-02T03:28:34-08:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ The Estima Lock Top Position is an advanced leg attack position where the top pr
 This position is most commonly entered from leg entanglement positions like 50-50 Guard, Single Leg X-Guard, or during passing attempts where the opponent's foot becomes exposed and accessible for the inverted grip. The top position offers significant advantages over the bottom variant, providing superior control and leverage through gravity assistance, stability in base, and the ability to apply pressure while maintaining balance. The Estima Lock is particularly effective in no-gi grappling where the opponent cannot use gi grips to defend, though it remains viable and dangerous in gi competition as well when properly executed with technical precision.
 
 Success from the top position requires precise technical execution including proper figure-four grip configuration around the heel and forefoot, optimal hip positioning against the opponent's lower leg to create the necessary fulcrum, and body angle management that maximizes rotational pressure while preventing counter-attacks. The position integrates seamlessly into comprehensive leg lock systems, offering natural transitions to toe holds, straight ankle locks, and saddle positions when the opponent defends. Understanding the anatomical mechanics of the ankle joint and applying pressure gradually and safely ensures both submission effectiveness and training partner safety during practice and competition application.
+
+**Other side**: [[Positions/Estima Lock Control/Bottom|Estima Lock Control from the bottom]] · **Both sides**: [[Positions/Estima Lock Control|Estima Lock Control]]
 
 </section>
 
@@ -257,8 +260,8 @@ Success from the top position requires precise technical execution including pro
 <p class="section-subtitle">What should you do from Estima Lock Control (Top)?</p>
 
 **If opponent's foot is fully isolated and they are flat on their back:**
-- Execute **[[Submissions/Estima Lock/Attacker|Estima Lock]]** → [[game-over]] (Probability: 50%)
-- Execute **[[Submissions/Toe Hold/Attacker|Toe Hold]]** → [[game-over]] (Probability: 50%)
+- Execute **[[Submissions/Estima Lock|Estima Lock]]** → [[game-over]] (Probability: 50%)
+- Execute **[[Submissions/Toe Hold|Toe Hold]]** → [[game-over]] (Probability: 50%)
 
 
 **If opponent begins sitting up or establishing frames with their free leg:**

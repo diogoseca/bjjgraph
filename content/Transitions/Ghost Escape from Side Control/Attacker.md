@@ -191,7 +191,8 @@ description: "Execute the Ghost Escape from Side Control to open guard. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/gawKiLxmZbc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gawKiLxmZbc",
       "url": "https://www.youtube.com/watch?v=gawKiLxmZbc",
-      "duration": "PT47S"
+      "duration": "PT47S",
+      "uploadDate": "2019-06-14T18:07:53-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Execute the Ghost Escape from Side Control to open guard. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/_4Ahdd-O8FM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_4Ahdd-O8FM",
       "url": "https://www.youtube.com/watch?v=_4Ahdd-O8FM",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2023-06-22T16:28:47-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Execute the Ghost Escape from Side Control to open guard. Step-by-
 Executing the Ghost Escape from Side Control to open guard requires coordinating the standard ghost escape rotation with a precisely timed knee insertion that establishes a guard barrier before you complete the turn. The critical distinction from the standard ghost escape is that your near knee must thread between your body and the opponent during the rotation rather than after it. This simultaneous turn-and-insert mechanic demands more precise hip control and timing than the standard ghost escape but rewards you with immediate guard recovery instead of the vulnerable turtle position. The technique works because the turning motion creates a momentary gap between your midsection and the opponent's chest, and the knee insertion exploits this gap before it closes. Success depends on reading the opponent's weight distribution, timing the turn with a moment of reduced hip pressure, and committing to the knee drive with enough conviction to establish the barrier before the opponent can settle chest-to-chest contact again.
 
 **From Position**: [[Positions/Side Control]] (Bottom)
+
+**Other side**: [[Transitions/Ghost Escape from Side Control/Defender|Ghost Escape from Side Control as the defender]] · **Both sides**: [[Transitions/Ghost Escape from Side Control|Ghost Escape from Side Control]]
 
 </section>
 

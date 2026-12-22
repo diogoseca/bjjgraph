@@ -165,7 +165,8 @@ description: "Posture Recovery to Closed Guard (defender): Establish the first h
       "thumbnailUrl": "https://i.ytimg.com/vi/o55M0DMesfE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/o55M0DMesfE",
       "url": "https://www.youtube.com/watch?v=o55M0DMesfE",
-      "duration": "PT173S"
+      "duration": "PT173S",
+      "uploadDate": "2015-11-02T10:22:49-08:00"
     }
   ]
 }
@@ -188,6 +189,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 As the high legs lower, use a small hip escape behind an inside arm to return the knees around the torso. This guard retention keeps chest pressure and a crossface from pinning your shoulders while the closed guard is rebuilt.
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Crackhead Control]] (Top)
+
+**Other side**: [[Transitions/Posture Recovery to Closed Guard/Attacker|Posture Recovery to Closed Guard as the attacker]] · **Both sides**: [[Transitions/Posture Recovery to Closed Guard|Posture Recovery to Closed Guard]]
 
 </section>
 

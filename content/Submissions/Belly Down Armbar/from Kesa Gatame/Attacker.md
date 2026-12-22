@@ -191,7 +191,8 @@ description: "Learn to attack with the belly down armbar from Kesa Gatame. Step-
       "thumbnailUrl": "https://i.ytimg.com/vi/UXPfzHTSCDE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UXPfzHTSCDE",
       "url": "https://www.youtube.com/watch?v=UXPfzHTSCDE",
-      "duration": "PT25S"
+      "duration": "PT25S",
+      "uploadDate": "2023-06-18T19:22:57-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to attack with the belly down armbar from Kesa Gatame. Step-
       "thumbnailUrl": "https://i.ytimg.com/vi/9XqsAx3qE5A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9XqsAx3qE5A",
       "url": "https://www.youtube.com/watch?v=9XqsAx3qE5A",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2023-11-22T17:45:21-08:00"
     }
   ]
 }
@@ -217,6 +219,8 @@ Attacking with the belly down armbar from Kesa Gatame requires precise sequencin
 
 **From Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
 
+
+**Other side**: [[Submissions/Belly Down Armbar/from Kesa Gatame/Defender|Belly Down Armbar from Kesa Gatame as the defender]] · **Both sides**: [[Submissions/Belly Down Armbar/from Kesa Gatame|Belly Down Armbar from Kesa Gatame]]
 
 </section>
 

@@ -186,6 +186,8 @@ Executing the frame escape from Kuzure Kesa Gatame requires understanding the pr
 
 **From Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Frame Escape from Kuzure Kesa Gatame/Defender|Frame Escape from Kuzure Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Frame Escape from Kuzure Kesa Gatame|Frame Escape from Kuzure Kesa Gatame]]
+
 </section>
 
 

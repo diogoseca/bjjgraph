@@ -52,7 +52,8 @@ description: "Master the Americana shoulder lock from mount and side control. Co
       "thumbnailUrl": "https://i.ytimg.com/vi/CeNHFF1gcNE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CeNHFF1gcNE",
       "url": "https://www.youtube.com/watch?v=CeNHFF1gcNE",
-      "duration": "PT17S"
+      "duration": "PT17S",
+      "uploadDate": "2023-10-07T13:16:26-07:00"
     },
     {
       "@type": "VideoObject",
@@ -62,7 +63,8 @@ description: "Master the Americana shoulder lock from mount and side control. Co
       "thumbnailUrl": "https://i.ytimg.com/vi/uPazS4MJiDc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uPazS4MJiDc",
       "url": "https://www.youtube.com/watch?v=uPazS4MJiDc",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2023-02-09T02:00:26-08:00"
     },
     {
       "@type": "VideoObject",
@@ -72,7 +74,8 @@ description: "Master the Americana shoulder lock from mount and side control. Co
       "thumbnailUrl": "https://i.ytimg.com/vi/Z44VF9pmJBg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Z44VF9pmJBg",
       "url": "https://www.youtube.com/watch?v=Z44VF9pmJBg",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2013-08-27T09:20:02-07:00"
     },
     {
       "@type": "VideoObject",
@@ -82,7 +85,8 @@ description: "Master the Americana shoulder lock from mount and side control. Co
       "thumbnailUrl": "https://i.ytimg.com/vi/mk4jR6Anm8g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mk4jR6Anm8g",
       "url": "https://www.youtube.com/watch?v=mk4jR6Anm8g",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2022-04-25T21:18:29-07:00"
     }
   ]
 }
@@ -206,7 +210,7 @@ From a strategic perspective, the Americana exemplifies positional control befor
 | [[Submissions/Americana/from Shoulder of Justice|Shoulder of Justice]] | Top | 68% | [[Submissions/Americana/from Shoulder of Justice/Attacker|Attack →]] | [[Submissions/Americana/from Shoulder of Justice/Defender|Defend →]] |
 | [[Submissions/Americana/from Kesa Gatame|Kesa Gatame]] | Top | 50% | [[Submissions/Americana/from Kesa Gatame/Attacker|Attack →]] | [[Submissions/Americana/from Kesa Gatame/Defender|Defend →]] |
 | [[Submissions/Americana/from Side Control|Side Control]] | Top | 50% | [[Submissions/Americana/from Side Control/Attacker|Attack →]] | [[Submissions/Americana/from Side Control/Defender|Defend →]] |
-| [[Submissions/Americana/Americana from Triangle Control|Triangle Control]] | Bottom | 50% | [[Submissions/Americana/Americana from Triangle Control/Attacker|Attack →]] | [[Submissions/Americana/Americana from Triangle Control/Defender|Defend →]] |
+| [[Submissions/Americana/from Triangle Control|Triangle Control]] | Bottom | 50% | [[Submissions/Americana/from Triangle Control/Attacker|Attack →]] | [[Submissions/Americana/from Triangle Control/Defender|Defend →]] |
 | [[Submissions/Americana/from Mount|Mount]] | Top | 48% | [[Submissions/Americana/from Mount/Attacker|Attack →]] | [[Submissions/Americana/from Mount/Defender|Defend →]] |
 | [[Submissions/Americana/from 3-4 Mount|3-4 Mount]] | Top | 45% | [[Submissions/Americana/from 3-4 Mount/Attacker|Attack →]] | [[Submissions/Americana/from 3-4 Mount/Defender|Defend →]] |
 | [[Submissions/Americana/from Technical Mount|Technical Mount]] | Top | 45% | [[Submissions/Americana/from Technical Mount/Attacker|Attack →]] | [[Submissions/Americana/from Technical Mount/Defender|Defend →]] |

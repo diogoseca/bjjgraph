@@ -165,7 +165,8 @@ description: "Complete defensive guide for stopping the knee slice pass from kne
       "thumbnailUrl": "https://i.ytimg.com/vi/0v_uN9FlWQw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0v_uN9FlWQw",
       "url": "https://www.youtube.com/watch?v=0v_uN9FlWQw",
-      "duration": "PT134S"
+      "duration": "PT134S",
+      "uploadDate": "2018-03-12T13:34:08-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Complete defensive guide for stopping the knee slice pass from kne
 Defending the knee slice from knee shield requires early recognition and proactive intervention before the passer establishes crossface control and pins your shield leg ankle. As the defender, your primary objective is maintaining the structural integrity of your knee shield while threatening sweeps that keep the passer cautious and unable to commit fully to the pass. The critical defensive window occurs between the passer's crossface establishment and their ankle grip—if you can disrupt either of these controls, the entire passing sequence stalls. When the knee slice is initiated, you must combine hip escape to maintain distance, frame maintenance to prevent chest-to-chest connection, and grip fighting to strip their controlling grips. Your secondary objective is capitalizing on the passer's forward commitment to execute counter sweeps, particularly the underhook sweep and old school sweep that exploit their weight shift.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Top)
+
+**Other side**: [[Transitions/Knee Slice from Knee Shield/Attacker|Knee Slice from Knee Shield as the attacker]] · **Both sides**: [[Transitions/Knee Slice from Knee Shield|Knee Slice from Knee Shield]]
 
 </section>
 

@@ -192,6 +192,8 @@ Executing the frame escape from Ushiro Kesa Gatame requires understanding the pr
 
 **From Position**: [[Positions/Side Control/Ushiro Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Frame from Ushiro Kesa Gatame/Defender|Frame from Ushiro Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Frame from Ushiro Kesa Gatame|Frame from Ushiro Kesa Gatame]]
+
 </section>
 
 

@@ -146,7 +146,8 @@ description: "Dead Orchard Control bottom perspective: Bring the shoulders close
       "thumbnailUrl": "https://i.ytimg.com/vi/SXm9wA1HcvM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SXm9wA1HcvM",
       "url": "https://www.youtube.com/watch?v=SXm9wA1HcvM",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2017-02-15T06:12:01-08:00"
     },
     {
       "@type": "VideoObject",
@@ -156,7 +157,8 @@ description: "Dead Orchard Control bottom perspective: Bring the shoulders close
       "thumbnailUrl": "https://i.ytimg.com/vi/czQckiDogRc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/czQckiDogRc",
       "url": "https://www.youtube.com/watch?v=czQckiDogRc",
-      "duration": "PT92S"
+      "duration": "PT92S",
+      "uploadDate": "2017-04-27T13:13:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -166,7 +168,8 @@ description: "Dead Orchard Control bottom perspective: Bring the shoulders close
       "thumbnailUrl": "https://i.ytimg.com/vi/J-MaOIfDHXk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/J-MaOIfDHXk",
       "url": "https://www.youtube.com/watch?v=J-MaOIfDHXk",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2016-04-21T18:57:08-07:00"
     }
   ]
 }
@@ -187,6 +190,8 @@ Hold an exposed arm without straightening it to its limit; leg control should ca
 The defining feature is both shoulders and arms enclosed by the legs. An anaconda instead uses an arm loop around the neck and one arm from a front headlock; the two controls require different body configurations. Both arms may be trapped, so agree on verbal and foot taps. Never stack the neck, wrench a knee into the leg triangle, or test a captured elbow by pulling hard.
 
 Keep a supported forearm inside if the top player begins driving chest pressure into you before both arms are captured. The high triangle controls the shoulders and arms; it does not replace the frames that keep a failed entry from becoming a pin.
+
+**Other side**: [[Positions/Dead Orchard Control/Top|Dead Orchard Control from the top]] · **Both sides**: [[Positions/Dead Orchard Control|Dead Orchard Control]]
 
 </section>
 

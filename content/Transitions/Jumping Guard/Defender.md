@@ -157,7 +157,8 @@ description: "How to defend against Jumping Guard in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/BSmG5ty4tHQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BSmG5ty4tHQ",
       "url": "https://www.youtube.com/watch?v=BSmG5ty4tHQ",
-      "duration": "PT267S"
+      "duration": "PT267S",
+      "uploadDate": "2019-07-09T14:37:52-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "How to defend against Jumping Guard in BJJ. Recognition cues, defe
 Defending against Jumping Guard requires early recognition, proper stance maintenance, and decisive defensive reactions executed in the narrow window between your opponent's commitment to jump and their guard establishment. As the defender, your primary advantage is that jumping guard is a high-commitment technique with significant telegraphing cues if you know what to look for. Your defensive strategy operates on three timelines: pre-jump (denying the setup conditions through distance management and grip fighting), during-jump (sprawling, framing, or redirecting their momentum), and post-contact (preventing closed guard lock and immediately working to pass or disengage). The most effective defense is prevention through maintaining proper stance and distance that denies the attacker comfortable jumping range while keeping your grips active enough to feel their weight shifts. When prevention fails, a well-timed sprawl combined with hip displacement is the highest-percentage defensive response, converting their aggressive entry into a scramble that favors the standing player.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Jumping Guard/Attacker|Jumping Guard as the attacker]] · **Both sides**: [[Transitions/Jumping Guard|Jumping Guard]]
 
 </section>
 

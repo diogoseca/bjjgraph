@@ -197,7 +197,8 @@ description: "Master the Knee Through from Quarter Guard attack. Step-by-step gu
       "thumbnailUrl": "https://i.ytimg.com/vi/bWYpnOWXuzk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bWYpnOWXuzk?start=65",
       "url": "https://www.youtube.com/watch?v=bWYpnOWXuzk",
-      "duration": "PT186S"
+      "duration": "PT186S",
+      "uploadDate": "2023-03-07T19:04:44-08:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Master the Knee Through from Quarter Guard attack. Step-by-step gu
       "thumbnailUrl": "https://i.ytimg.com/vi/MHkLdz5_qsw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MHkLdz5_qsw",
       "url": "https://www.youtube.com/watch?v=MHkLdz5_qsw",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2019-08-21T21:23:28-07:00"
     }
   ]
 }
@@ -222,6 +224,8 @@ description: "Master the Knee Through from Quarter Guard attack. Step-by-step gu
 Executing the Knee Through from Quarter Guard requires converting established upper body dominance into complete positional control by driving the passing knee past the bottom player's remaining leg engagement. The attacker must coordinate sustained crossface pressure, strategic weight distribution, and precise knee advancement to clear the final defensive barrier between quarter guard and full mount. Success depends on reading the exact moment when the bottom player's leg control weakens—whether through pressure fatigue, failed frame attempt, or commitment to an alternative defense—and immediately capitalizing with a decisive forward knee drive that allows no recovery time. The technique rewards patience in setup combined with explosive commitment during execution, demanding the attacker maintain heavy positional pressure throughout without telegraphing the drive until the optimal moment arrives.
 
 **From Position**: [[Positions/Quarter Guard]] (Top)
+
+**Other side**: [[Transitions/Knee Through from Quarter/Defender|Knee Through from Quarter as the defender]] · **Both sides**: [[Transitions/Knee Through from Quarter|Knee Through from Quarter]]
 
 </section>
 

@@ -197,7 +197,8 @@ description: "Execute the Standing Switch from Rear Clinch to escape standing ba
       "thumbnailUrl": "https://i.ytimg.com/vi/NJfpYHK2N2I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NJfpYHK2N2I",
       "url": "https://www.youtube.com/watch?v=NJfpYHK2N2I",
-      "duration": "PT114S"
+      "duration": "PT114S",
+      "uploadDate": "2021-06-29T09:09:07-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Execute the Standing Switch from Rear Clinch to escape standing ba
 As the attacker executing the Standing Switch, your objective is to convert a disadvantageous rear clinch position into a dominant one through precise timing and explosive hip rotation. The switch requires you to sense the exact moment when the opponent's weight shifts or their grip loosens, then execute a coordinated sequence of hip pivot, arm clear, and rotation that reverses the control dynamic. Success depends on reading the opponent's weight distribution through tactile feedback and committing fully to the rotation once initiated. The switch must be decisive—half-hearted attempts give the opponent time to re-establish control and often result in a worse position than before the attempt.
 
 **From Position**: [[Positions/Standing Rear Clinch]] (Bottom)
+
+**Other side**: [[Transitions/Standing Switch from Rear Clinch/Defender|Standing Switch from Rear Clinch as the defender]] · **Both sides**: [[Transitions/Standing Switch from Rear Clinch|Standing Switch from Rear Clinch]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "Master the attacker perspective for transitioning to Diamond Guard
       "thumbnailUrl": "https://i.ytimg.com/vi/oqR6MLjUrd4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oqR6MLjUrd4",
       "url": "https://www.youtube.com/watch?v=oqR6MLjUrd4",
-      "duration": "PT252S"
+      "duration": "PT252S",
+      "uploadDate": "2021-04-17T07:35:54-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the attacker perspective for transitioning to Diamond Guard
 As the attacker executing the Transition to Diamond Guard, your objective is to systematically convert your closed guard position into the diamond frame by first establishing a deep overhook and then adding head control to complete the diamond structure. This transition transforms your closed guard from a general-purpose offensive and defensive position into a specialized submission platform where your opponent's posture is broken beyond easy recovery and multiple submission chains become immediately accessible. The key tactical principle is sequencing your grips correctly — overhook before head control — while maintaining closed guard integrity throughout the transition and capitalizing on your opponent's arm positioning or posture recovery attempts to find the entry window. Patience and timing matter more than speed, because a deep overhook established when the opponent reaches inside is far more effective than a shallow overhook forced against retracted arms.
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Transition to Diamond Guard/Defender|Transition to Diamond Guard as the defender]] · **Both sides**: [[Transitions/Transition to Diamond Guard|Transition to Diamond Guard]]
 
 </section>
 

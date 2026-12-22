@@ -152,6 +152,8 @@ As the defender in the Roll to Guard from Truck, you are the top player maintain
 
 **Opponent's Starting Position**: [[Positions/Twister Control/Truck]] (Bottom)
 
+**Other side**: [[Transitions/Roll to Guard from Truck/Attacker|Roll to Guard from Truck as the attacker]] · **Both sides**: [[Transitions/Roll to Guard from Truck|Roll to Guard from Truck]]
+
 </section>
 
 

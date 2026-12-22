@@ -165,7 +165,8 @@ description: "Master defending against Ashi Garami maintenance with systematic e
       "thumbnailUrl": "https://i.ytimg.com/vi/AQbJMBiWYfU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AQbJMBiWYfU?start=26",
       "url": "https://www.youtube.com/watch?v=AQbJMBiWYfU",
-      "duration": "PT140S"
+      "duration": "PT140S",
+      "uploadDate": "2022-09-22T05:49:52-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Master defending against Ashi Garami maintenance with systematic e
 Defending against Ashi Garami maintenance requires recognizing the quality of your opponent's control and identifying which connection points to target for extraction. The defender must resist the urge to explosively rip free, instead employing systematic mechanical clearing that addresses each hook and grip individually while maintaining heel protection throughout. Understanding the attacker's maintenance priorities enables the defender to create dilemmas where addressing one extraction vector opens another, eventually overwhelming the attacker's ability to re-establish all connections simultaneously. Patience and methodical technique execution outperform desperate explosive efforts in nearly every scenario, as controlled extraction preserves joint safety and prevents the positional deterioration that comes from panic responses.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami]] (Bottom)
+
+**Other side**: [[Transitions/Ashi Garami Maintenance/Attacker|Ashi Garami Maintenance as the attacker]] · **Both sides**: [[Transitions/Ashi Garami Maintenance|Ashi Garami Maintenance]]
 
 </section>
 

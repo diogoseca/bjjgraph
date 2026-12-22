@@ -191,7 +191,8 @@ description: "Master the attacker perspective for guard recovery from double und
       "thumbnailUrl": "https://i.ytimg.com/vi/YZkWd9yDOjg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YZkWd9yDOjg",
       "url": "https://www.youtube.com/watch?v=YZkWd9yDOjg",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2020-01-10T19:31:41-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Master the attacker perspective for guard recovery from double und
       "thumbnailUrl": "https://i.ytimg.com/vi/1UOj60dc540/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1UOj60dc540",
       "url": "https://www.youtube.com/watch?v=1UOj60dc540",
-      "duration": "PT68S"
+      "duration": "PT68S",
+      "uploadDate": "2021-12-23T20:56:07-08:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Master the attacker perspective for guard recovery from double und
       "thumbnailUrl": "https://i.ytimg.com/vi/PlvedjiTZ3U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PlvedjiTZ3U",
       "url": "https://www.youtube.com/watch?v=PlvedjiTZ3U",
-      "duration": "PT74S"
+      "duration": "PT74S",
+      "uploadDate": "2019-11-05T10:59:55-08:00"
     }
   ]
 }
@@ -226,6 +229,8 @@ description: "Master the attacker perspective for guard recovery from double und
 As the bottom player executing guard recovery from double unders, your primary objective is to break the crushing pressure cycle and re-establish a functional guard position. This requires systematic frame creation against the top player's head and shoulders, precise hip escape timing to create lateral space, and aggressive leg repositioning to insert barriers between your body and theirs. The technique demands patience during the framing phase and explosiveness during the actual recovery window. Understanding the top player's weight distribution and pressure patterns allows you to identify moments of vulnerability where recovery attempts have the highest probability of success. Your frames must use skeletal alignment rather than muscular effort so they can be sustained against significantly heavier opponents without exhausting your arms before the recovery window opens.
 
 **From Position**: [[Positions/Double Unders]] (Bottom)
+
+**Other side**: [[Transitions/Guard Recovery from Double Unders/Defender|Guard Recovery from Double Unders as the defender]] · **Both sides**: [[Transitions/Guard Recovery from Double Unders|Guard Recovery from Double Unders]]
 
 </section>
 

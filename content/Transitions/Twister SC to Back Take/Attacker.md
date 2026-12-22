@@ -191,7 +191,8 @@ description: "Execute the Twister Side Control to Back Take with systematic prec
       "thumbnailUrl": "https://i.ytimg.com/vi/c2YXoKSd5Fw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/c2YXoKSd5Fw?start=141",
       "url": "https://www.youtube.com/watch?v=c2YXoKSd5Fw",
-      "duration": "PT414S"
+      "duration": "PT414S",
+      "uploadDate": "2015-12-02T15:06:01-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Execute the Twister Side Control to Back Take with systematic prec
 Executing the Twister Side Control to Back Take requires recognizing the precise moment when the bottom player's defensive movement creates back exposure and converting lateral control into rear body control. The transition leverages the existing leg entanglement and shoulder pressure as a launching platform, converting twister mechanics into the seatbelt and hook configuration that defines back control. The attacker must maintain continuous chest contact throughout the rotation, ensuring no gaps in control that would allow the defender to insert frames or recover guard. Successful execution demands coordinated release of twister leg hooks and simultaneous establishment of back control points, with the seatbelt grip preceding hook insertion to maintain upper body dominance during the most vulnerable phase of the transition. The technique rewards patient practitioners who read defensive movement accurately and time their commitment to coincide with maximum back exposure.
 
 **From Position**: [[Positions/Twister Control/Twister Side Control]] (Top)
+
+**Other side**: [[Transitions/Twister SC to Back Take/Defender|Twister SC to Back Take as the defender]] · **Both sides**: [[Transitions/Twister SC to Back Take|Twister SC to Back Take]]
 
 </section>
 

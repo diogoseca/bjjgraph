@@ -173,7 +173,8 @@ description: "How to defend against Toe Hold from 50-50 in BJJ. Recognition, esc
       "thumbnailUrl": "https://i.ytimg.com/vi/3a9k8-ZcYrk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3a9k8-ZcYrk",
       "url": "https://www.youtube.com/watch?v=3a9k8-ZcYrk",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2023-11-02T17:00:29-07:00"
     }
   ]
 }
@@ -191,6 +192,8 @@ The bilateral nature of 50-50 creates a unique defensive dynamic: your best defe
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
+
+**Other side**: [[Submissions/Toe Hold/from 50-50/Attacker|Toe Hold from 50-50 as the attacker]] · **Both sides**: [[Submissions/Toe Hold/from 50-50|Toe Hold from 50-50]]
 
 </section>
 

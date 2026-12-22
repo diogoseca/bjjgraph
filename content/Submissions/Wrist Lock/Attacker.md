@@ -192,7 +192,8 @@ description: "Finish the Wrist Lock (mão de vaca) from closed guard: trap the p
       "thumbnailUrl": "https://i.ytimg.com/vi/4rpZgxQXNFM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4rpZgxQXNFM",
       "url": "https://www.youtube.com/watch?v=4rpZgxQXNFM",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2022-11-22T21:15:05-08:00"
     },
     {
       "@type": "VideoObject",
@@ -202,7 +203,8 @@ description: "Finish the Wrist Lock (mão de vaca) from closed guard: trap the p
       "thumbnailUrl": "https://i.ytimg.com/vi/nnhPrvpY9qM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nnhPrvpY9qM",
       "url": "https://www.youtube.com/watch?v=nnhPrvpY9qM",
-      "duration": "PT203S"
+      "duration": "PT203S",
+      "uploadDate": "2021-05-05T06:00:16-07:00"
     },
     {
       "@type": "VideoObject",
@@ -212,7 +214,8 @@ description: "Finish the Wrist Lock (mão de vaca) from closed guard: trap the p
       "thumbnailUrl": "https://i.ytimg.com/vi/zJm3g60Expo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zJm3g60Expo",
       "url": "https://www.youtube.com/watch?v=zJm3g60Expo",
-      "duration": "PT47S"
+      "duration": "PT47S",
+      "uploadDate": "2019-02-28T17:14:04-08:00"
     }
   ]
 }
@@ -231,6 +234,8 @@ As the attacker, your job is to recognize a straight, planted, or gripping hand 
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Wrist Lock/Defender|Wrist Lock as the defender]] · **Both sides**: [[Submissions/Wrist Lock|Wrist Lock]]
 
 </section>
 

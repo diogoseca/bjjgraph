@@ -191,7 +191,8 @@ description: "Complete guide to executing the knee slice pass from butterfly hal
       "thumbnailUrl": "https://i.ytimg.com/vi/jsy9oRpq998/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jsy9oRpq998",
       "url": "https://www.youtube.com/watch?v=jsy9oRpq998",
-      "duration": "PT183S"
+      "duration": "PT183S",
+      "uploadDate": "2023-05-23T21:23:33-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete guide to executing the knee slice pass from butterfly hal
 Executing the knee slice from butterfly half guard top requires a disciplined sequential approach that distinguishes it from a standard knee slice. The primary challenge is the butterfly hook, which acts as an active defensive mechanism capable of elevating and sweeping you if you attempt to slice without first neutralizing it. The pass demands that you solve three problems in order: kill the butterfly hook through hip pressure or direct control, establish dominant upper body position through crossface or underhook, and then execute the slicing motion with committed forward drive while maintaining chest connection. Rushing any step exposes you to sweeps from the butterfly hook or reguarding through the half guard trap. The successful passer treats this as a methodical progression rather than a single explosive movement, reading the bottom player's defensive adjustments at each stage and adapting the passing angle accordingly.
 
 **From Position**: [[Positions/Half Guard/Butterfly Half Guard]] (Top)
+
+**Other side**: [[Transitions/Knee Slice from Butterfly Half/Defender|Knee Slice from Butterfly Half as the defender]] · **Both sides**: [[Transitions/Knee Slice from Butterfly Half|Knee Slice from Butterfly Half]]
 
 </section>
 

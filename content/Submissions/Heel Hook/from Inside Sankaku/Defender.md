@@ -170,7 +170,8 @@ description: "Learn to defend the heel hook from Inside Sankaku. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/1-17BEM8qgI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1-17BEM8qgI?start=62",
       "url": "https://www.youtube.com/watch?v=1-17BEM8qgI",
-      "duration": "PT282S"
+      "duration": "PT282S",
+      "uploadDate": "2022-02-01T08:51:55-08:00"
     }
   ]
 }
@@ -189,6 +190,8 @@ Defending the heel hook from Inside Sankaku is among the most urgent defensive s
 
 **Opponent's Starting Position**: [[Positions/Inside Sankaku]] (Top)
 
+
+**Other side**: [[Submissions/Heel Hook/from Inside Sankaku/Attacker|Heel Hook from Inside Sankaku as the attacker]] · **Both sides**: [[Submissions/Heel Hook/from Inside Sankaku|Heel Hook from Inside Sankaku]]
 
 </section>
 

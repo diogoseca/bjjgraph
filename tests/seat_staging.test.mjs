@@ -47,10 +47,10 @@ globalThis.fetch = async (url) => ({ ok: true, json: async () => JSON.parse(read
 const SIDE_EFFECTS = ["fx", "setEvent", "flashFx", "flare", "clearTimers", "clearLandCard", "_declineLandQ",
   "renderLandCard", "buildDrillPanel", "renderChoiceGroups", "_syncHandLayer", "_highlightStagedCard", "setBeacon",
   "renderTutorial", "_sayArrivalIfPending", "startLandRipple", "hydrateDecks", "hideCenter", "showCenter", "releaseCamera",
-  "_prefetchLandDeck", "_prefetchDefendDeck", "frameNodes", "killVignette", "setStatus", "_endArrival", "stopReplay",
+  "_prefetchLandDeck", "_prefetchDefendDeck", "frameNodes", "killVignette", "_endArrival", "stopReplay",
   "cancelChoiceValues", "hideOptDetail", "_closeRoll", "_updateComboChip", "_cancelCheckpoint", "pauseTimers", "resumeTimers", "_saveFlowSoon",
   "_gameValueChanged", "decaySharp", "_flushLandSkipDebt", "showVignette",
-  "_paintWinThermometer", "_dockLandCard"];
+  "_publishWinView", "_dockLandCard"];
 
 async function app({ cold = false } = {}) {
   const a = Object.create(Component.prototype);

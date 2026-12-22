@@ -159,7 +159,8 @@ description: "Learn to defend and escape the arm-in guillotine from guillotine c
       "thumbnailUrl": "https://i.ytimg.com/vi/tUU62NEPzVU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tUU62NEPzVU",
       "url": "https://www.youtube.com/watch?v=tUU62NEPzVU",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2017-03-22T13:14:37-07:00"
     }
   ]
 }
@@ -175,6 +176,8 @@ Defending the arm-in guillotine from guillotine control is one of the most urgen
 
 **Opponent's Starting Position**: [[Positions/Guillotine Control]] (Top)
 
+
+**Other side**: [[Submissions/Arm in Guillotine/from Guillotine Control/Attacker|Arm in Guillotine from Guillotine Control as the attacker]] · **Both sides**: [[Submissions/Arm in Guillotine/from Guillotine Control|Arm in Guillotine from Guillotine Control]]
 
 </section>
 

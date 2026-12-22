@@ -157,7 +157,8 @@ description: "Learn to defend the Forward Drive Sweep from Dogfight in BJJ. Reco
       "thumbnailUrl": "https://i.ytimg.com/vi/8mXBDHXrAu4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8mXBDHXrAu4",
       "url": "https://www.youtube.com/watch?v=8mXBDHXrAu4",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2020-07-30T19:47:16-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Learn to defend the Forward Drive Sweep from Dogfight in BJJ. Reco
       "thumbnailUrl": "https://i.ytimg.com/vi/GE3rFdjxA-M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GE3rFdjxA-M",
       "url": "https://www.youtube.com/watch?v=GE3rFdjxA-M",
-      "duration": "PT194S"
+      "duration": "PT194S",
+      "uploadDate": "2023-02-06T08:14:14-08:00"
     }
   ]
 }
@@ -182,6 +184,8 @@ description: "Learn to defend the Forward Drive Sweep from Dogfight in BJJ. Reco
 Defending the Forward Drive Sweep requires the top player to recognize the sweep setup early and deploy specific base-preservation techniques before the bottom player generates momentum. The defender's primary tools are the whizzer (overhook), crossface pressure, and active base management through far-leg posting. Understanding the attacker's mechanical requirements - deep underhook, far-side control, and diagonal drive angle - allows the defender to systematically deny these prerequisites. Early recognition and immediate defensive response are far more effective than attempting to resist the sweep once full forward momentum has been established.
 
 **Opponent's Starting Position**: [[Positions/Dogfight Position]] (Bottom)
+
+**Other side**: [[Transitions/Forward Drive Sweep from Dogfight/Attacker|Forward Drive Sweep from Dogfight as the attacker]] · **Both sides**: [[Transitions/Forward Drive Sweep from Dogfight|Forward Drive Sweep from Dogfight]]
 
 </section>
 

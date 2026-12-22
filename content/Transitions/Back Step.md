@@ -51,7 +51,8 @@ description: "Master the Back Step pass in BJJ. Essential leg entanglement count
       "thumbnailUrl": "https://i.ytimg.com/vi/e1ZW2vQniKk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/e1ZW2vQniKk",
       "url": "https://www.youtube.com/watch?v=e1ZW2vQniKk",
-      "duration": "PT496S"
+      "duration": "PT496S",
+      "uploadDate": "2022-12-07T02:00:17-08:00"
     }
   ]
 }

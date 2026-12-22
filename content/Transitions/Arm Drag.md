@@ -51,7 +51,8 @@ description: "Master the Arm Drag in BJJ. Complete guide covering grip setup, an
       "thumbnailUrl": "https://i.ytimg.com/vi/Kp3ABmsn1I0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Kp3ABmsn1I0",
       "url": "https://www.youtube.com/watch?v=Kp3ABmsn1I0",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2017-12-01T20:11:57-08:00"
     }
   ]
 }

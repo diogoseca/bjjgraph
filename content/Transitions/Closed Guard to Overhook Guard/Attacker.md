@@ -191,7 +191,8 @@ description: "How to establish overhook guard from closed guard bottom in BJJ. S
       "thumbnailUrl": "https://i.ytimg.com/vi/5J92PJO-dEo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5J92PJO-dEo",
       "url": "https://www.youtube.com/watch?v=5J92PJO-dEo",
-      "duration": "PT114S"
+      "duration": "PT114S",
+      "uploadDate": "2023-02-01T08:00:20-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to establish overhook guard from closed guard bottom in BJJ. S
 As the attacker (bottom guard player), your objective is to capture one of the opponent's arms with a deep overhook and convert your standard closed guard into an overhook guard. This grip change removes one of their posting hands, breaks their structural base, and creates immediate access to sweeps, back takes, and submissions. The transition requires reading the opponent's arm positioning, timing the overhook entry to their committed movement, and immediately consolidating control before they can retract. Success depends on breaking posture first to bring their arm within range, securing the overhook deep on the lat rather than shallow on the tricep, and establishing secondary control on the opposite side to prevent defensive recovery.
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Closed Guard to Overhook Guard/Defender|Closed Guard to Overhook Guard as the defender]] · **Both sides**: [[Transitions/Closed Guard to Overhook Guard|Closed Guard to Overhook Guard]]
 
 </section>
 

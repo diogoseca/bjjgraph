@@ -165,7 +165,8 @@ description: "Learn to defend and counter the Shin-to-Shin to Single Leg X-Guard
       "thumbnailUrl": "https://i.ytimg.com/vi/zFxZXlC_lTg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zFxZXlC_lTg?start=31",
       "url": "https://www.youtube.com/watch?v=zFxZXlC_lTg",
-      "duration": "PT239S"
+      "duration": "PT239S",
+      "uploadDate": "2022-03-21T16:14:47-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Learn to defend and counter the Shin-to-Shin to Single Leg X-Guard
 Defending the Shin-to-Shin to Single Leg X-Guard entry requires recognizing the setup cues early and acting decisively before the bottom player completes their leg thread and establishes hooks. The defender's primary objective is preventing the transition from the manageable shin-to-shin position to the far more dangerous SLX configuration, where sweeps and leg attacks become high-percentage threats. Effective defense combines proactive shin clearing, base management, and upper body grip fighting to remove the conditions necessary for the entry. The defender who waits until the thread is underway faces a significantly harder task than one who disrupts the setup before it develops, making early recognition the most valuable defensive skill in this exchange.
 
 **Opponent's Starting Position**: [[Positions/Shin-to-Shin Guard]] (Bottom)
+
+**Other side**: [[Transitions/Shin-to-Shin to Single Leg X/Attacker|Shin-to-Shin to Single Leg X as the attacker]] · **Both sides**: [[Transitions/Shin-to-Shin to Single Leg X|Shin-to-Shin to Single Leg X]]
 
 </section>
 

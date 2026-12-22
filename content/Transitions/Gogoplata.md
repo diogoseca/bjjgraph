@@ -51,7 +51,8 @@ description: "Master the Gogoplata submission from Rubber Guard in BJJ. Shin-acr
       "thumbnailUrl": "https://i.ytimg.com/vi/XWSofigu-zk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XWSofigu-zk",
       "url": "https://www.youtube.com/watch?v=XWSofigu-zk",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2021-04-09T04:47:57-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Gogoplata submission from Rubber Guard in BJJ. Shin-acr
       "thumbnailUrl": "https://i.ytimg.com/vi/4Opp0j7UmlU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4Opp0j7UmlU",
       "url": "https://www.youtube.com/watch?v=4Opp0j7UmlU",
-      "duration": "PT21S"
+      "duration": "PT21S",
+      "uploadDate": "2018-11-27T06:01:40-08:00"
     }
   ]
 }

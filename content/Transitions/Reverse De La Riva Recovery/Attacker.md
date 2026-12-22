@@ -185,7 +185,8 @@ description: "How to execute Reverse De La Riva Recovery in BJJ. Step-by-step gu
       "thumbnailUrl": "https://i.ytimg.com/vi/yI9J3Bem0Co/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yI9J3Bem0Co",
       "url": "https://www.youtube.com/watch?v=yI9J3Bem0Co",
-      "duration": "PT250S"
+      "duration": "PT250S",
+      "uploadDate": "2022-05-16T03:31:11-07:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ The recovery sequence follows a clear hierarchy: establish emergency frames to a
 Advanced practitioners turn recovery into offense by using the hip escape momentum to create angles that feed directly into Kiss of the Dragon entries, X-Guard transitions, or berimbolo setups. This transforms a defensive situation into an attacking opportunity, which is the hallmark of elite guard retention.
 
 **From Position**: [[Positions/De La Riva Guard/Reverse De La Riva Guard]] (Bottom)
+
+**Other side**: [[Transitions/Reverse De La Riva Recovery/Defender|Reverse De La Riva Recovery as the defender]] · **Both sides**: [[Transitions/Reverse De La Riva Recovery|Reverse De La Riva Recovery]]
 
 </section>
 

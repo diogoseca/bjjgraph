@@ -165,7 +165,8 @@ description: "How to defend against Standing to Single Leg X in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/cNWAsbRmiyU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cNWAsbRmiyU",
       "url": "https://www.youtube.com/watch?v=cNWAsbRmiyU",
-      "duration": "PT449S"
+      "duration": "PT449S",
+      "uploadDate": "2022-08-09T15:31:55-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against Standing to Single Leg X in BJJ. Recognition
 Defending the Standing to Single Leg X entry requires early recognition and decisive action before the bottom player can establish their hooks and begin sweeping. As the standing player, your primary advantage is mobility and the ability to disengage before the entanglement is locked in. The critical defensive window occurs between the moment the opponent initiates their level change and the moment they secure their inside hook behind your knee. Once the full Single Leg X position is established with both hooks active, defensive options narrow significantly and you are primarily reacting to sweep and leg attack threats. Effective defense therefore depends on recognizing pre-entry cues, maintaining strong posture and base, and executing immediate counters during the transition phase rather than after the position is consolidated. Understanding the attacker's grip requirements and timing dependencies reveals specific vulnerabilities you can exploit to shut down the entry entirely.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Standing to Single Leg X/Attacker|Standing to Single Leg X as the attacker]] · **Both sides**: [[Transitions/Standing to Single Leg X|Standing to Single Leg X]]
 
 </section>
 

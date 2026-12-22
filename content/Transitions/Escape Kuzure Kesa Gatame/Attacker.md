@@ -191,7 +191,8 @@ description: "Complete guide to executing the systematic frame-and-hip escape fr
       "thumbnailUrl": "https://i.ytimg.com/vi/-zFQ6h4yKT4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-zFQ6h4yKT4",
       "url": "https://www.youtube.com/watch?v=-zFQ6h4yKT4",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2021-01-28T19:32:16-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete guide to executing the systematic frame-and-hip escape fr
 Executing the frame-and-hip escape from Kuzure Kesa Gatame requires disciplined, incremental space creation rather than explosive power. The bottom player uses structural frames against the opponent's hip and shoulder to convert each hip escape movement into cumulative positional improvement. Unlike the bridge escape that relies on timing a single explosive movement, this technique rewards patience and mechanical precision, making it the higher-percentage option against larger opponents and pressure specialists. Success depends on establishing effective frames before moving the hips, maintaining those frames through each shrimp cycle, and recognizing the moment when enough space exists to insert a knee and recover guard. The technique is the cornerstone of Kuzure Kesa Gatame defense because it provides consistent forward progress with minimal energy expenditure and lower counter risk than explosive alternatives.
 
 **From Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Bottom)
+
+**Other side**: [[Transitions/Escape Kuzure Kesa Gatame/Defender|Escape Kuzure Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Escape Kuzure Kesa Gatame|Escape Kuzure Kesa Gatame]]
 
 </section>
 

@@ -170,7 +170,8 @@ description: "Master Ashi Garami from bottom with systematic leg control, hierar
       "thumbnailUrl": "https://i.ytimg.com/vi/pYnp2_gJIoM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pYnp2_gJIoM",
       "url": "https://www.youtube.com/watch?v=pYnp2_gJIoM",
-      "duration": "PT330S"
+      "duration": "PT330S",
+      "uploadDate": "2021-04-13T08:00:18-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Ashi Garami from bottom with systematic leg control, hierar
       "thumbnailUrl": "https://i.ytimg.com/vi/hhOOwMNfV-0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hhOOwMNfV-0",
       "url": "https://www.youtube.com/watch?v=hhOOwMNfV-0",
-      "duration": "PT606S"
+      "duration": "PT606S",
+      "uploadDate": "2026-06-03T07:45:20-07:00"
     }
   ]
 }
@@ -201,6 +203,8 @@ The bottom player's primary objectives follow a clear sequence: (1) securing and
 Defensive considerations from bottom Ashi Garami involve protecting your own heel through proper leg positioning when opponent establishes counter-entanglement, maintaining connection points that prevent opponent from completing extraction sequences, and recognizing when to abandon positions that become defensively compromised rather than stubbornly maintaining a losing exchange. The bilateral nature of many Ashi Garami positions means both practitioners can attack simultaneously, creating dynamic exchanges where position quality within the hierarchy determines success more than raw athleticism or aggression.
 
 Bottom Ashi Garami mastery requires extensive drilling of fundamental mechanics including hip positioning for angle creation, inside space control through knee-inside pressure, hook placement for both control and advancement, and transitional movements between variations that maintain connection throughout. Competition application demands strategic decision-making about when to pursue leg entanglements versus alternative guard retention or sweeping options, understanding that premature leg lock attempts from inferior hierarchy positions waste energy and expose you to counter-attacks. The position family's technical depth and strategic complexity make it a complete system worthy of dedicated study and progressive training rather than supplementary technique collection.
+
+**Other side**: [[Positions/Ashi Garami/Top|Ashi Garami from the top]] · **Both sides**: [[Positions/Ashi Garami|Ashi Garami]]
 
 </section>
 
@@ -285,7 +289,7 @@ Bottom Ashi Garami mastery requires extensive drilling of fundamental mechanics 
 
 
 **If opponent exposes heel through poor positioning, grip failure, or defensive extraction error:**
-- Execute **[[Submissions/Heel Hook/Attacker|Heel Hook]]** → [[game-over]] (Probability: 60%)
+- Execute **[[Submissions/Heel Hook|Heel Hook]]** → [[game-over]] (Probability: 60%)
 - Execute **[[Transitions/Inside Ashi-Garami to Honey Hole/Attacker|Inside Ashi-Garami to Honey Hole]]** → [[Positions/Ashi Garami/Saddle]] (Probability: 40%)
 
 
@@ -295,14 +299,14 @@ Bottom Ashi Garami mastery requires extensive drilling of fundamental mechanics 
 
 
 **If opponent attempts standing extraction or explosive base recovery from entanglement:**
-- Execute **[[X-Guard to Ashi Transition/Attacker|X-Guard to Ashi Transition]]** → [[Positions/X-Guard/Single Leg X-Guard]] (Probability: 50%)
+- Execute **X-Guard to Ashi Transition** → [[Positions/X-Guard/Single Leg X-Guard]] (Probability: 50%)
 - Execute **[[Transitions/Inside Ashi Entry/Attacker|Inside Ashi Entry]]** → [[Positions/Ashi Garami/Inside Ashi-Garami]] (Probability: 50%)
 
 
 **If you have achieved Inside Ashi with good inside space control and stable connection points:**
 - Execute **[[Transitions/Inside Ashi-Garami to Cross Ashi/Attacker|Inside Ashi-Garami to Cross Ashi]]** → [[Positions/Ashi Garami/Cross Ashi-Garami]] (Probability: 45%)
 - Execute **[[Transitions/Inside Ashi-Garami to Honey Hole/Attacker|Inside Ashi-Garami to Honey Hole]]** → [[Positions/Ashi Garami/Saddle]] (Probability: 35%)
-- Execute **[[Submissions/Heel Hook/Attacker|Heel Hook]]** → [[game-over]] (Probability: 20%)
+- Execute **[[Submissions/Heel Hook|Heel Hook]]** → [[game-over]] (Probability: 20%)
 
 
 **If opponent's base collapses and they fall flat with limited hip mobility during extraction:**

@@ -155,6 +155,8 @@ The defender must prioritize prevention over escape. Once the forearm is threade
 **Opponent's Starting Position**: [[Positions/Gift Wrap]] (Top)
 
 
+**Other side**: [[Submissions/Short Choke/from Gift Wrap/Attacker|Short Choke from Gift Wrap as the attacker]] · **Both sides**: [[Submissions/Short Choke/from Gift Wrap|Short Choke from Gift Wrap]]
+
 </section>
 
 

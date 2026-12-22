@@ -52,7 +52,8 @@ description: "Master the De La Riva to Inverted Guard entry in BJJ. Step-by-step
       "thumbnailUrl": "https://i.ytimg.com/vi/BG3c7JlQbow/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BG3c7JlQbow",
       "url": "https://www.youtube.com/watch?v=BG3c7JlQbow",
-      "duration": "PT27S"
+      "duration": "PT27S",
+      "uploadDate": "2016-09-03T10:11:51-07:00"
     },
     {
       "@type": "VideoObject",
@@ -62,7 +63,8 @@ description: "Master the De La Riva to Inverted Guard entry in BJJ. Step-by-step
       "thumbnailUrl": "https://i.ytimg.com/vi/2BHshl7AeGU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2BHshl7AeGU",
       "url": "https://www.youtube.com/watch?v=2BHshl7AeGU",
-      "duration": "PT34S"
+      "duration": "PT34S",
+      "uploadDate": "2021-11-12T18:06:29-08:00"
     }
   ]
 }

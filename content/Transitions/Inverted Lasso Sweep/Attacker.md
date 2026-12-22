@@ -191,7 +191,8 @@ description: "Master the attacker perspective for the Inverted Lasso Sweep. Step
       "thumbnailUrl": "https://i.ytimg.com/vi/G5tcck1GPiE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/G5tcck1GPiE",
       "url": "https://www.youtube.com/watch?v=G5tcck1GPiE",
-      "duration": "PT99S"
+      "duration": "PT99S",
+      "uploadDate": "2023-08-22T16:54:00-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the attacker perspective for the Inverted Lasso Sweep. Step
 Executing the Inverted Lasso Sweep requires precise coordination between the lasso hook, sleeve grip, hip rotation, and free leg positioning. The attacker must establish the inverted position with maintained tension on the lasso connection, then generate rotational momentum through hip extension and leg drive that lifts the opponent's weight over the fulcrum point created by the lasso hook. Success depends on timing the sweep to coincide with the opponent's forward weight commitment and connecting the body's rotational energy through the lasso connection rather than relying on isolated limb strength. The sweep creates a whole-body lever system where the shoulders serve as the pivot, the lassoed leg generates lift, and the sleeve grip prevents escape, producing force that dramatically exceeds what any single limb could generate in isolation.
 
 **From Position**: [[Positions/Lasso Guard/Inverted Lasso Guard]] (Bottom)
+
+**Other side**: [[Transitions/Inverted Lasso Sweep/Defender|Inverted Lasso Sweep as the defender]] · **Both sides**: [[Transitions/Inverted Lasso Sweep|Inverted Lasso Sweep]]
 
 </section>
 

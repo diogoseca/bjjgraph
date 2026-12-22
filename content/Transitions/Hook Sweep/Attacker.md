@@ -185,7 +185,8 @@ description: "How to execute Hook Sweep from Butterfly Guard in BJJ. Attacking p
       "thumbnailUrl": "https://i.ytimg.com/vi/2hc9sl1hEkE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2hc9sl1hEkE",
       "url": "https://www.youtube.com/watch?v=2hc9sl1hEkE",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2022-03-29T08:37:03-07:00"
     }
   ]
 }
@@ -200,6 +201,8 @@ description: "How to execute Hook Sweep from Butterfly Guard in BJJ. Attacking p
 The Hook Sweep is a fundamental butterfly guard technique that leverages proper hook placement, angle creation, and weight manipulation to off-balance and sweep an opponent. This sweep is particularly effective when the opponent's weight is distributed forward or when they are attempting to pass your guard. The technique relies on elevating the opponent using a single butterfly hook while simultaneously pulling them off-balance with upper body grips, creating a sweeping motion that results in a dominant top position. The Hook Sweep is one of the most high-percentage sweeps from butterfly guard due to its mechanical efficiency and the difficulty opponents face in defending once proper grips and hooks are established. This technique forms the foundation of the butterfly guard system and connects seamlessly with other butterfly guard attacks, making it essential for any practitioner looking to develop a comprehensive guard game. The sweep can be executed from both seated and combat base butterfly positions, and its success depends on timing, proper hook placement, and the ability to create and exploit angles.
 
 **From Position**: [[Positions/Butterfly Guard]] (Bottom)
+
+**Other side**: [[Transitions/Hook Sweep/Defender|Hook Sweep as the defender]] · **Both sides**: [[Transitions/Hook Sweep|Hook Sweep]]
 
 </section>
 

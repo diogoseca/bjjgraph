@@ -197,7 +197,8 @@ description: "How to execute Deashi Harai in BJJ. Attacking perspective with set
       "thumbnailUrl": "https://i.ytimg.com/vi/Ckv5xkIoWUk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ckv5xkIoWUk",
       "url": "https://www.youtube.com/watch?v=Ckv5xkIoWUk",
-      "duration": "PT34S"
+      "duration": "PT34S",
+      "uploadDate": "2023-09-02T09:00:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "How to execute Deashi Harai in BJJ. Attacking perspective with set
       "thumbnailUrl": "https://i.ytimg.com/vi/9pUI4_Nrg9Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9pUI4_Nrg9Q",
       "url": "https://www.youtube.com/watch?v=9pUI4_Nrg9Q",
-      "duration": "PT38S"
+      "duration": "PT38S",
+      "uploadDate": "2016-05-24T19:01:38-07:00"
     }
   ]
 }
@@ -226,6 +228,8 @@ The technique is particularly effective in BJJ because it requires minimal stren
 In the BJJ context, Deashi Harai serves as both a scoring takedown and a strategic tool for controlling the pace of engagement. It works exceptionally well against opponents who use aggressive forward pressure or attempt to establish collar-and-sleeve grips, as these actions naturally create the weight transfer necessary for the sweep to succeed. The technique also chains effectively with other foot sweeps and throws, creating a comprehensive standup system that keeps opponents defensive and hesitant.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Deashi Harai/Defender|Deashi Harai as the defender]] · **Both sides**: [[Transitions/Deashi Harai|Deashi Harai]]
 
 </section>
 

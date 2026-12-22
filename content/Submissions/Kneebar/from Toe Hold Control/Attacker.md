@@ -191,7 +191,8 @@ description: "Learn to attack the kneebar from toe hold control. Step-by-step gu
       "thumbnailUrl": "https://i.ytimg.com/vi/-HT8Vfiq5Pk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-HT8Vfiq5Pk?start=39",
       "url": "https://www.youtube.com/watch?v=-HT8Vfiq5Pk",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2016-12-13T07:21:03-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to attack the kneebar from toe hold control. Step-by-step gu
       "thumbnailUrl": "https://i.ytimg.com/vi/frFaHeQJHTA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/frFaHeQJHTA",
       "url": "https://www.youtube.com/watch?v=frFaHeQJHTA",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2020-08-30T17:50:40-07:00"
     }
   ]
 }
@@ -217,6 +219,8 @@ Executing the kneebar from toe hold control requires reading your opponent's def
 
 **From Position**: [[Positions/Toe Hold Control]] (Top)
 
+
+**Other side**: [[Submissions/Kneebar/from Toe Hold Control/Defender|Kneebar from Toe Hold Control as the defender]] · **Both sides**: [[Submissions/Kneebar/from Toe Hold Control|Kneebar from Toe Hold Control]]
 
 </section>
 

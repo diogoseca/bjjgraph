@@ -186,6 +186,8 @@ The Matrix to Side Control transition from the attacker's perspective involves c
 
 **From Position**: [[Positions/Matrix]] (Top)
 
+**Other side**: [[Transitions/Matrix to Side Control/Defender|Matrix to Side Control as the defender]] · **Both sides**: [[Transitions/Matrix to Side Control|Matrix to Side Control]]
+
 </section>
 
 

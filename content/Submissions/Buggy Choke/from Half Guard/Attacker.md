@@ -185,7 +185,8 @@ description: "How to execute Buggy Choke in BJJ. Attacking perspective with setu
       "thumbnailUrl": "https://i.ytimg.com/vi/ZBOagHWTCFw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZBOagHWTCFw",
       "url": "https://www.youtube.com/watch?v=ZBOagHWTCFw",
-      "duration": "PT33S"
+      "duration": "PT33S",
+      "uploadDate": "2020-12-26T10:39:42-08:00"
     }
   ]
 }
@@ -201,6 +202,8 @@ The Buggy Choke is a devastating compression choke originating from half guard b
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Buggy Choke/from Half Guard/Defender|Buggy Choke from Half Guard as the defender]] · **Both sides**: [[Submissions/Buggy Choke/from Half Guard|Buggy Choke from Half Guard]]
 
 </section>
 

@@ -186,7 +186,8 @@ description: "How to execute Kouchi Gari in BJJ. Attacking perspective with setu
       "thumbnailUrl": "https://i.ytimg.com/vi/4Kgcm3TthAg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4Kgcm3TthAg",
       "url": "https://www.youtube.com/watch?v=4Kgcm3TthAg",
-      "duration": "PT45S"
+      "duration": "PT45S",
+      "uploadDate": "2018-07-23T17:30:00-07:00"
     },
     {
       "@type": "VideoObject",
@@ -196,7 +197,8 @@ description: "How to execute Kouchi Gari in BJJ. Attacking perspective with setu
       "thumbnailUrl": "https://i.ytimg.com/vi/4FDRR9ukLjc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4FDRR9ukLjc",
       "url": "https://www.youtube.com/watch?v=4FDRR9ukLjc",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2018-07-04T09:00:00-07:00"
     }
   ]
 }
@@ -214,6 +216,8 @@ description: "How to execute Kouchi Gari in BJJ. Attacking perspective with setu
 As the attacker executing Kouchi Gari, your primary objective is to remove your opponent's base through a coordinated upper-body pull and lower-body reap that dumps them diagonally backward onto the mat. The technique demands precise timing: you must read when your opponent's weight settles onto the target leg, generate diagonal kuzushi with your grips, and execute the small reaping motion in a single fluid sequence. Unlike power throws, Kouchi Gari rewards sensitivity and combination thinking over brute force. The attacker who treats this as the opening move in a series—rather than a standalone throw—will find dramatically higher returns, because every defensive reaction your opponent makes opens a clear follow-up attack.
 
 **From Position**: [[Positions/Clinch]] (Top)
+
+**Other side**: [[Transitions/Kouchi Gari/Defender|Kouchi Gari as the defender]] · **Both sides**: [[Transitions/Kouchi Gari|Kouchi Gari]]
 
 </section>
 

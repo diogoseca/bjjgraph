@@ -197,7 +197,8 @@ description: "Learn to recover knee shield from flattened half guard as the bott
       "thumbnailUrl": "https://i.ytimg.com/vi/1RU8d6a7BxQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1RU8d6a7BxQ?start=356",
       "url": "https://www.youtube.com/watch?v=1RU8d6a7BxQ",
-      "duration": "PT476S"
+      "duration": "PT476S",
+      "uploadDate": "2025-09-01T14:23:45-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Learn to recover knee shield from flattened half guard as the bott
       "thumbnailUrl": "https://i.ytimg.com/vi/hXAs2HsP9Cg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hXAs2HsP9Cg",
       "url": "https://www.youtube.com/watch?v=hXAs2HsP9Cg",
-      "duration": "PT121S"
+      "duration": "PT121S",
+      "uploadDate": "2021-01-20T11:33:46-08:00"
     }
   ]
 }
@@ -222,6 +224,8 @@ description: "Learn to recover knee shield from flattened half guard as the bott
 As the bottom player executing this recovery, you are operating from one of the most disadvantaged positions in half guard. Your back is flat, breathing is compromised, and the opponent's weight is driving through your chest. The recovery demands a methodical approach: fighting for the underhook, executing incremental hip escapes, filling space with structural frames, and driving your knee across the opponent's hip line to establish the shield. Every movement must be purposeful and timed to exploit moments when the top player's pressure shifts, because explosive attempts against settled weight waste energy and telegraph your intentions. Success transforms a survival scenario into an active guard with sweeps, transitions, and offensive threats available.
 
 **From Position**: [[Positions/Half Guard/Flattened Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Recover Knee Shield from Flattened Half/Defender|Recover Knee Shield from Flattened Half as the defender]] · **Both sides**: [[Transitions/Recover Knee Shield from Flattened Half|Recover Knee Shield from Flattened Half]]
 
 </section>
 

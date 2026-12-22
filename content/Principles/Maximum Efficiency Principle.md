@@ -157,7 +157,8 @@ description: "Reduce wasted effort by improving alignment, leverage, and timing 
       "description": "Maximum Efficiency Principle film study: Collar choke mechanics: less arms, more body.",
       "thumbnailUrl": "https://i.ytimg.com/vi/IeVNnGvIlpk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IeVNnGvIlpk",
-      "url": "https://www.youtube.com/watch?v=IeVNnGvIlpk"
+      "url": "https://www.youtube.com/watch?v=IeVNnGvIlpk",
+      "uploadDate": "2022-08-17T10:54:29-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Reduce wasted effort by improving alignment, leverage, and timing 
       "thumbnailUrl": "https://i.ytimg.com/vi/ks_uL6k4NBQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ks_uL6k4NBQ",
       "url": "https://www.youtube.com/watch?v=ks_uL6k4NBQ",
-      "duration": "PT612S"
+      "duration": "PT612S",
+      "uploadDate": "2026-02-13T06:01:10-08:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Reduce wasted effort by improving alignment, leverage, and timing 
       "thumbnailUrl": "https://i.ytimg.com/vi/YIyv8x8tmuI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YIyv8x8tmuI",
       "url": "https://www.youtube.com/watch?v=YIyv8x8tmuI",
-      "duration": "PT344S"
+      "duration": "PT344S",
+      "uploadDate": "2022-11-16T04:00:22-08:00"
     }
   ]
 }

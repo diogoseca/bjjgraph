@@ -192,7 +192,8 @@ description: "How to execute Toreando Pass in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/wVcOSPR18y8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wVcOSPR18y8?start=48",
       "url": "https://www.youtube.com/watch?v=wVcOSPR18y8",
-      "duration": "PT194S"
+      "duration": "PT194S",
+      "uploadDate": "2017-01-08T15:10:23-08:00"
     },
     {
       "@type": "VideoObject",
@@ -202,7 +203,8 @@ description: "How to execute Toreando Pass in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/BZCnqNI9CVI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BZCnqNI9CVI",
       "url": "https://www.youtube.com/watch?v=BZCnqNI9CVI",
-      "duration": "PT594S"
+      "duration": "PT594S",
+      "uploadDate": "2018-08-14T08:48:59-07:00"
     }
   ]
 }
@@ -222,6 +224,8 @@ The Toreando Pass is a standing guard pass built on bilateral leg control and ex
 Neutralize obstructing grips before securing both legs; release one hand deliberately if another grip must be stripped. Control the outside of the knees or trouser fabric, redirect the elevated legs laterally, and circle the other way before the guard player tracks your hips. Clear the knees and consolidate torso control. Keep fingers outside trouser openings.
 
 **From Position**: [[Positions/Open Guard]] (Top)
+
+**Other side**: [[Transitions/Toreando Pass/Defender|Toreando Pass as the defender]] · **Both sides**: [[Transitions/Toreando Pass|Toreando Pass]]
 
 </section>
 

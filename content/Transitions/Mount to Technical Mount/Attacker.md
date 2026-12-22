@@ -191,7 +191,8 @@ description: "Master the offensive mechanics of transitioning from mount to tech
       "thumbnailUrl": "https://i.ytimg.com/vi/plD6TW7pFv4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/plD6TW7pFv4",
       "url": "https://www.youtube.com/watch?v=plD6TW7pFv4",
-      "duration": "PT20S"
+      "duration": "PT20S",
+      "uploadDate": "2012-12-03T03:16:57-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the offensive mechanics of transitioning from mount to tech
 The Mount to Technical Mount transition from the attacker's perspective is a deliberate positional advancement that converts stable mount control into an asymmetric attacking platform. The attacker reads the bottom player's defensive reactions—particularly turning to the side or initiating hip escapes—and capitalizes on these movements by posting the far leg while inserting a hook with the near leg. This creates the technical mount configuration that dramatically improves access to armbars, triangles, and back takes. The key challenge lies in timing: posting the leg too early sacrifices mount stability, while hesitating allows the opponent to complete their escape. Successful execution requires maintaining continuous pressure throughout the transition to prevent the opponent from using the brief positional adjustment to recover guard.
 
 **From Position**: [[Positions/Mount]] (Top)
+
+**Other side**: [[Transitions/Mount to Technical Mount/Defender|Mount to Technical Mount as the defender]] · **Both sides**: [[Transitions/Mount to Technical Mount|Mount to Technical Mount]]
 
 </section>
 

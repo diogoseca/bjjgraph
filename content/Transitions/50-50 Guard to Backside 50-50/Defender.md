@@ -152,6 +152,8 @@ As the defender against the Transition to Backside 50-50, your primary objective
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
+**Other side**: [[Transitions/50-50 Guard to Backside 50-50/Attacker|50-50 Guard to Backside 50-50 as the attacker]] · **Both sides**: [[Transitions/50-50 Guard to Backside 50-50|50-50 Guard to Backside 50-50]]
+
 </section>
 
 

@@ -185,7 +185,8 @@ description: "How to execute Gift Wrap to Back in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/yVW9SqCTIyU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yVW9SqCTIyU?start=30",
       "url": "https://www.youtube.com/watch?v=yVW9SqCTIyU",
-      "duration": "PT345S"
+      "duration": "PT345S",
+      "uploadDate": "2023-01-10T08:07:20-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Gift Wrap to Back in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/UIWX13Sx-zw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UIWX13Sx-zw",
       "url": "https://www.youtube.com/watch?v=UIWX13Sx-zw",
-      "duration": "PT224S"
+      "duration": "PT224S",
+      "uploadDate": "2021-01-07T09:20:28-08:00"
     }
   ]
 }
@@ -214,6 +216,8 @@ From S Mount, the gift wrap becomes particularly powerful because you already ha
 The strategic value of this transition lies in its forcing function—the opponent must choose between defending the arm attack (which exposes the back) or preventing the back take (which exposes the arm). This dilemma creation is fundamental to high-level positional grappling. The gift wrap control also travels with you during the transition, providing continuous control through the movement rather than requiring you to release and re-establish grips.
 
 **From Position**: [[Positions/Mount/S Mount]] (Top)
+
+**Other side**: [[Transitions/Gift Wrap to Back/Defender|Gift Wrap to Back as the defender]] · **Both sides**: [[Transitions/Gift Wrap to Back|Gift Wrap to Back]]
 
 </section>
 

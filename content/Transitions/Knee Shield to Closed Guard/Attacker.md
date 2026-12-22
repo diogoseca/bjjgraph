@@ -191,7 +191,8 @@ description: "Learn how to execute the Knee Shield to Closed Guard recovery as t
       "thumbnailUrl": "https://i.ytimg.com/vi/aVT5vW4PQN0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aVT5vW4PQN0",
       "url": "https://www.youtube.com/watch?v=aVT5vW4PQN0",
-      "duration": "PT223S"
+      "duration": "PT223S",
+      "uploadDate": "2026-05-28T14:36:55-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Learn how to execute the Knee Shield to Closed Guard recovery as t
 As the attacker executing this guard recovery, your objective is to leverage the distance created by your knee shield frame to extract your trapped bottom leg and establish full closed guard around your opponent's waist. This is fundamentally a position upgrade technique—you are trading the limited offensive options of knee shield half guard for the comprehensive sweep and submission platform of closed guard. Success depends on coordinating your hip escape timing with grip control and knee shield management, executing the extraction during a window where your opponent cannot drive forward to flatten you. The key insight is that your knee shield must remain active as a barrier until the exact moment your leg clears the entanglement, creating a seamless transition from half guard frame to closed guard lock.
 
 **From Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Knee Shield to Closed Guard/Defender|Knee Shield to Closed Guard as the defender]] · **Both sides**: [[Transitions/Knee Shield to Closed Guard|Knee Shield to Closed Guard]]
 
 </section>
 

@@ -165,7 +165,8 @@ description: "How to defend against the Over-Under Pass in BJJ. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/oWFZS5L73do/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oWFZS5L73do?start=12",
       "url": "https://www.youtube.com/watch?v=oWFZS5L73do",
-      "duration": "PT234S"
+      "duration": "PT234S",
+      "uploadDate": "2021-02-11T01:57:26-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against the Over-Under Pass in BJJ. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/RonrS17I1mA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RonrS17I1mA",
       "url": "https://www.youtube.com/watch?v=RonrS17I1mA",
-      "duration": "PT141S"
+      "duration": "PT141S",
+      "uploadDate": "2020-03-10T11:30:29-07:00"
     }
   ]
 }
@@ -190,6 +192,8 @@ description: "How to defend against the Over-Under Pass in BJJ. Recognition cues
 Defending the Over-Under Pass requires early recognition of the passer's grip configuration and immediate disruption before the stacking pressure consolidates. The bottom player's primary defensive window occurs before the opponent establishes both the under-hook and over-hook simultaneously - once both grips are secured and the stack is loaded, defensive options narrow dramatically. Effective defense centers on three pillars: preventing the initial grip establishment through proactive framing and hip movement, disrupting the stacking angle through hip escapes and leg pummeling when grips are partially established, and executing last-resort recoveries through inversion or turtle transitions when the pass is nearly complete. Understanding the biomechanics of the Over-Under Pass from the defender's perspective reveals that the passer relies on eliminating hip mobility through the stack and controlling lateral movement through the over-hook. Your defensive strategy must target these two control points by fighting to keep your hips mobile and your legs free to re-establish guard structure.
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Over-Under Pass/Attacker|Over-Under Pass as the attacker]] · **Both sides**: [[Transitions/Over-Under Pass|Over-Under Pass]]
 
 </section>
 

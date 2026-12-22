@@ -159,7 +159,8 @@ description: "Learn to defend the Half Butterfly to Dogfight transition. Recogni
       "thumbnailUrl": "https://i.ytimg.com/vi/dOdO6xJ-TcU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dOdO6xJ-TcU",
       "url": "https://www.youtube.com/watch?v=dOdO6xJ-TcU",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2023-10-03T18:54:36-07:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "Learn to defend the Half Butterfly to Dogfight transition. Recogni
       "thumbnailUrl": "https://i.ytimg.com/vi/sL-NXPZE4zE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sL-NXPZE4zE",
       "url": "https://www.youtube.com/watch?v=sL-NXPZE4zE",
-      "duration": "PT102S"
+      "duration": "PT102S",
+      "uploadDate": "2016-11-24T07:59:44-08:00"
     }
   ]
 }
@@ -184,6 +186,8 @@ description: "Learn to defend the Half Butterfly to Dogfight transition. Recogni
 As the defender, you are the top player in half butterfly working to prevent the bottom player from rising to the dogfight position. Your primary objective is to deny the underhook, maintain heavy chest pressure, and neutralize the butterfly hook's elevation power before the bottom player can coordinate their rise. The dogfight position is significantly more dangerous for the top player than half butterfly top, so preventing this transition is a high priority. Early recognition of the setup cues—particularly the underhook attempt and hook loading—gives you the best chance to shut down the transition before it gains momentum. Once the bottom player begins rising, your options narrow rapidly, making proactive defense far more effective than reactive recovery.
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard/Half Butterfly]] (Bottom)
+
+**Other side**: [[Transitions/Half Butterfly to Dogfight/Attacker|Half Butterfly to Dogfight as the attacker]] · **Both sides**: [[Transitions/Half Butterfly to Dogfight|Half Butterfly to Dogfight]]
 
 </section>
 

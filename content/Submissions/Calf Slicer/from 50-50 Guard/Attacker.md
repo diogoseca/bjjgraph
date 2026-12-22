@@ -191,7 +191,8 @@ description: "Learn to attack the calf slicer from 50-50 Guard with step-by-step
       "thumbnailUrl": "https://i.ytimg.com/vi/d4KgnwWTkuk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/d4KgnwWTkuk",
       "url": "https://www.youtube.com/watch?v=d4KgnwWTkuk",
-      "duration": "PT34S"
+      "duration": "PT34S",
+      "uploadDate": "2019-09-26T21:50:39-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to attack the calf slicer from 50-50 Guard with step-by-step
       "thumbnailUrl": "https://i.ytimg.com/vi/buBg-yzLTrY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/buBg-yzLTrY",
       "url": "https://www.youtube.com/watch?v=buBg-yzLTrY",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2023-05-30T09:37:30-07:00"
     }
   ]
 }
@@ -217,6 +219,8 @@ Attacking the calf slicer from 50-50 Guard requires converting the existing leg 
 
 **From Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
+
+**Other side**: [[Submissions/Calf Slicer/from 50-50 Guard/Defender|Calf Slicer from 50-50 Guard as the defender]] · **Both sides**: [[Submissions/Calf Slicer/from 50-50 Guard|Calf Slicer from 50-50 Guard]]
 
 </section>
 

@@ -165,7 +165,8 @@ description: "Defend against the Old School Pass in BJJ. Recognition cues, defen
       "thumbnailUrl": "https://i.ytimg.com/vi/tcS7oBdpRW0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tcS7oBdpRW0",
       "url": "https://www.youtube.com/watch?v=tcS7oBdpRW0",
-      "duration": "PT304S"
+      "duration": "PT304S",
+      "uploadDate": "2022-02-25T11:42:04-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend against the Old School Pass in BJJ. Recognition cues, defen
 Defending the Old School Pass requires maintaining the integrity of your three-point control system: lockdown on the trapped leg, deep underhook for sweeping leverage, and head control to break the passer's posture. The defender must recognize the top player's passing sequence early and respond with appropriate counter-measures including lockdown pumping, underhook deepening, and sweep timing adjustments. When the pass begins to succeed, the defender must have contingency plans for guard recovery through deep half entry, knee shield insertion, or explosive sweep attempts that exploit the passer's commitment to leg extraction. The best defense against the Old School Pass is a strong offense - maintaining constant sweep threats forces the passer to prioritize base over passing progression.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Old School]] (Top)
+
+**Other side**: [[Transitions/Old School Pass/Attacker|Old School Pass as the attacker]] · **Both sides**: [[Transitions/Old School Pass|Old School Pass]]
 
 </section>
 

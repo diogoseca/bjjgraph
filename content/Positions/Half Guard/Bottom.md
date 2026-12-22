@@ -171,7 +171,8 @@ description: "Master Half Guard Bottom with comprehensive sweeps, submissions, a
       "thumbnailUrl": "https://i.ytimg.com/vi/15kus9CLg2s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/15kus9CLg2s",
       "url": "https://www.youtube.com/watch?v=15kus9CLg2s",
-      "duration": "PT512S"
+      "duration": "PT512S",
+      "uploadDate": "2020-11-08T12:15:11-08:00"
     }
   ]
 }
@@ -193,6 +194,8 @@ The effectiveness of Half Guard Bottom stems from its ability to neutralize size
 Success in Half Guard Bottom requires mastering the fundamental battle for upper body control, particularly the underhook on the trapped leg side which provides the primary offensive pathway. The bottom player must maintain constant hip mobility and angle creation to prevent being flattened, while simultaneously threatening sweeps, back takes, and guard recoveries that keep the top player reactive. Distance management through frames, knee shields, or butterfly hooks prevents the top player from achieving crushing chest-to-chest pressure that eliminates offensive options.
 
 Rather than a passive defensive position, Half Guard Bottom in modern jiu-jitsu represents an active attacking platform that demands technical sophistication and systematic understanding of positional relationships. The position's strength lies in its interconnected attack system: defending one threat opens another, creating cascading dilemmas that overwhelm even technically proficient top players. Practitioners who develop fluency across multiple Half Guard variations and the transitions between them transform this position from a survival state into a preferred offensive launching point.
+
+**Other side**: [[Positions/Half Guard/Top|Half Guard from the top]] · **Both sides**: [[Positions/Half Guard|Half Guard]]
 
 </section>
 
@@ -270,7 +273,7 @@ Rather than a passive defensive position, Half Guard Bottom in modern jiu-jitsu 
 <p class="section-subtitle">What should you do from Half Guard (Bottom)?</p>
 
 **If opponent has underhook and crossface attempting to flatten you with heavy shoulder pressure:**
-- Execute **[[Frame and Shrimp/Attacker|Frame and Shrimp]]** → [[Positions/Half Guard/Knee Shield Half Guard]] (Probability: 60%)
+- Execute **Frame and Shrimp** → [[Positions/Half Guard/Knee Shield Half Guard]] (Probability: 60%)
 - Execute **[[Transitions/Deep Half Entry/Attacker|Deep Half Entry]]** → [[Positions/Half Guard/Deep Half Guard]] (Probability: 55%)
 
 

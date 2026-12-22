@@ -164,6 +164,8 @@ Understanding the escape mechanics from the defender's perspective allows you to
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Lockdown]] (Top)
 
+**Other side**: [[Transitions/Lockdown Escape to Half Guard Pass/Attacker|Lockdown Escape to Half Guard Pass as the attacker]] · **Both sides**: [[Transitions/Lockdown Escape to Half Guard Pass|Lockdown Escape to Half Guard Pass]]
+
 </section>
 
 

@@ -191,7 +191,8 @@ description: "How to execute Gift Wrap in BJJ. Attacking perspective with setup,
       "thumbnailUrl": "https://i.ytimg.com/vi/26xN6gftepQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/26xN6gftepQ?start=10",
       "url": "https://www.youtube.com/watch?v=26xN6gftepQ",
-      "duration": "PT99S"
+      "duration": "PT99S",
+      "uploadDate": "2025-11-08T12:00:01-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Gift Wrap in BJJ. Attacking perspective with setup,
       "thumbnailUrl": "https://i.ytimg.com/vi/X3yIMfhGHnk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/X3yIMfhGHnk",
       "url": "https://www.youtube.com/watch?v=X3yIMfhGHnk",
-      "duration": "PT92S"
+      "duration": "PT92S",
+      "uploadDate": "2023-07-17T09:20:28-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "How to execute Gift Wrap in BJJ. Attacking perspective with setup,
       "thumbnailUrl": "https://i.ytimg.com/vi/5bw7poxVJ1E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5bw7poxVJ1E",
       "url": "https://www.youtube.com/watch?v=5bw7poxVJ1E",
-      "duration": "PT111S"
+      "duration": "PT111S",
+      "uploadDate": "2024-03-25T05:00:05-07:00"
     }
   ]
 }
@@ -230,6 +233,8 @@ Strategically, the Gift Wrap serves as a critical transitional hub within the mo
 The key to successful Gift Wrap entries lies in understanding opponent reactions. When you threaten submissions from mount—armbars, collar chokes, or Ezekiels—the opponent naturally extends or repositions their arms defensively. These defensive movements create the arm isolation opportunities that facilitate the Gift Wrap entry. Patient practitioners who set up the wrap through positional pressure and submission threats achieve significantly higher success rates than those who attempt to force the arm across.
 
 **From Position**: [[Positions/Mount]] (Top)
+
+**Other side**: [[Transitions/Gift Wrap/Defender|Gift Wrap as the defender]] · **Both sides**: [[Transitions/Gift Wrap|Gift Wrap]]
 
 </section>
 

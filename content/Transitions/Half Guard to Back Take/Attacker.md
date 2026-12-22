@@ -197,7 +197,8 @@ description: "How to execute Half Guard to Back Take in BJJ. Attacking perspecti
       "thumbnailUrl": "https://i.ytimg.com/vi/YSYEB6YZ-BM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YSYEB6YZ-BM?start=55",
       "url": "https://www.youtube.com/watch?v=YSYEB6YZ-BM",
-      "duration": "PT516S"
+      "duration": "PT516S",
+      "uploadDate": "2020-04-01T17:59:55-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "How to execute Half Guard to Back Take in BJJ. Attacking perspecti
       "thumbnailUrl": "https://i.ytimg.com/vi/XqH1Bt0-AgY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XqH1Bt0-AgY",
       "url": "https://www.youtube.com/watch?v=XqH1Bt0-AgY",
-      "duration": "PT39S"
+      "duration": "PT39S",
+      "uploadDate": "2022-03-08T08:43:07-08:00"
     }
   ]
 }
@@ -222,6 +224,8 @@ description: "How to execute Half Guard to Back Take in BJJ. Attacking perspecti
 Half Guard to Back Take represents an advanced positional transition that transforms a defensive half guard position into the highly dominant back control. This transition is fundamental to modern half guard systems and represents one of the highest-percentage paths to dominance from bottom position. The technique relies on establishing an underhook, creating a perpendicular angle to the opponent, and systematically climbing to their back while they attempt to maintain top pressure. This transition is particularly effective because it exploits the opponent's forward pressure against them, using their own weight commitment to facilitate the back take. Mastery of this transition is essential for any serious half guard player and represents a key component of offensive half guard systems.
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Half Guard to Back Take/Defender|Half Guard to Back Take as the defender]] · **Both sides**: [[Transitions/Half Guard to Back Take|Half Guard to Back Take]]
 
 </section>
 

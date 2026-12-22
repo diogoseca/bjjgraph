@@ -185,7 +185,8 @@ description: "New York to Invisible Collar (attacker): Keep the elbow separated 
       "thumbnailUrl": "https://i.ytimg.com/vi/KCyIwacRKu8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KCyIwacRKu8",
       "url": "https://www.youtube.com/watch?v=KCyIwacRKu8",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2018-03-05T11:30:01-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "New York to Invisible Collar (attacker): Keep the elbow separated 
       "thumbnailUrl": "https://i.ytimg.com/vi/CHT81JnfD2Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CHT81JnfD2Q",
       "url": "https://www.youtube.com/watch?v=CHT81JnfD2Q",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2017-06-29T14:36:35-07:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "New York to Invisible Collar (attacker): Keep the elbow separated 
       "thumbnailUrl": "https://i.ytimg.com/vi/oTFx2jvJ15M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oTFx2jvJ15M",
       "url": "https://www.youtube.com/watch?v=oTFx2jvJ15M",
-      "duration": "PT76S"
+      "duration": "PT76S",
+      "uploadDate": "2008-03-21T02:28:59-07:00"
     }
   ]
 }
@@ -228,6 +231,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 Preserve the overhook around the isolated arm while the neck is cleared and the second leg reinforces posture control. Guard retention requires the knee to stay connected to the torso; if that support disappears, release and recover inside frames.
 
 **From Position**: [[Positions/Rubber Guard/New York]] (Bottom)
+
+**Other side**: [[Transitions/New York to Invisible Collar/Defender|New York to Invisible Collar as the defender]] · **Both sides**: [[Transitions/New York to Invisible Collar|New York to Invisible Collar]]
 
 </section>
 

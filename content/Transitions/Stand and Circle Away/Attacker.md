@@ -191,7 +191,8 @@ description: "How to execute Stand and Circle Away in BJJ. Attacking perspective
       "thumbnailUrl": "https://i.ytimg.com/vi/ccoivM_CJw8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ccoivM_CJw8",
       "url": "https://www.youtube.com/watch?v=ccoivM_CJw8",
-      "duration": "PT173S"
+      "duration": "PT173S",
+      "uploadDate": "2021-11-09T19:42:31-08:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ Strategically, the Stand and Circle Away occupies a unique niche among front hea
 The mechanical foundation relies on posting, driving upward through the legs while maintaining chin protection, and then immediately circling away from the opponent's choking arm side. The circling component is critical because simply standing straight up into the front headlock plays directly into guillotine mechanics. By combining vertical drive with lateral movement, you create a vector that is perpendicular to the opponent's control axis, making their grip progressively weaker with each step around.
 
 **From Position**: [[Positions/Front Headlock]] (Bottom)
+
+**Other side**: [[Transitions/Stand and Circle Away/Defender|Stand and Circle Away as the defender]] · **Both sides**: [[Transitions/Stand and Circle Away|Stand and Circle Away]]
 
 </section>
 

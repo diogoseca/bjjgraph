@@ -165,7 +165,8 @@ description: "Defend against the Technical Mount to Half Guard escape in BJJ. Le
       "thumbnailUrl": "https://i.ytimg.com/vi/Al5CODiamZM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Al5CODiamZM",
       "url": "https://www.youtube.com/watch?v=Al5CODiamZM",
-      "duration": "PT150S"
+      "duration": "PT150S",
+      "uploadDate": "2017-06-08T10:26:43-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend against the Technical Mount to Half Guard escape in BJJ. Le
 As the top player in Technical Mount facing an escape attempt to half guard, your objective is to maintain the dominant position while capitalizing on the escape attempt with submissions or positional upgrades. The bottom player's escape relies on coordinated hip escape timing and knee insertion, both of which create brief vulnerabilities you can exploit. Your defensive strategy combines heavy pressure maintenance to deny escape windows with immediate offensive transitions when you recognize escape initiation. Understanding the escape mechanics allows you to anticipate the bottom player's movements and position yourself to either shut down the escape entirely or convert their defensive movement into an offensive opportunity for armbar, back take, or position re-consolidation.
 
 **Opponent's Starting Position**: [[Positions/Mount/Technical Mount]] (Bottom)
+
+**Other side**: [[Transitions/Escape Technical Mount to Half Guard/Attacker|Escape Technical Mount to Half Guard as the attacker]] · **Both sides**: [[Transitions/Escape Technical Mount to Half Guard|Escape Technical Mount to Half Guard]]
 
 </section>
 

@@ -170,7 +170,8 @@ description: "Master defensive strategies against Ashi Garami leg entanglements 
       "thumbnailUrl": "https://i.ytimg.com/vi/AQbJMBiWYfU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AQbJMBiWYfU",
       "url": "https://www.youtube.com/watch?v=AQbJMBiWYfU",
-      "duration": "PT140S"
+      "duration": "PT140S",
+      "uploadDate": "2022-09-22T05:49:52-07:00"
     }
   ]
 }
@@ -191,6 +192,8 @@ The top player's defensive priorities follow a clear hierarchy: (1) preventing o
 Offensive counter-opportunities from top Ashi positions include establishing your own leg entanglements when opponent overcommits to advancement, passing to traditional top positions when opponent loses connection points during transitions, and achieving submissions through guillotines, front headlocks, or your own leg attacks when proper positioning aligns. The bilateral nature of leg entanglements means defensive situations can transform into offensive opportunities when the top player maintains composure and recognizes counter-attack windows. High-level competitors often deliberately enter leg entanglement exchanges from top position, confident in their defensive understanding and counter-attack capabilities, treating the exchange as a calculated risk rather than a crisis.
 
 Top Ashi Garami defense requires extensive drilling of mechanical extraction sequences, heel protection positioning, and recognition of positional hierarchy markers that indicate immediate danger versus manageable risk. Competition application demands strategic decision-making about when to invest energy in immediate escape attempts versus maintaining patient defensive positioning while the opponent exhausts themselves attempting advancement, as well as understanding rule sets regarding legal and illegal leg attack variations at your competition level. Comprehensive leg lock defense transforms from reactive scrambling to systematic problem-solving through positional understanding and technical extraction mechanics.
+
+**Other side**: [[Positions/Ashi Garami/Bottom|Ashi Garami from the bottom]] · **Both sides**: [[Positions/Ashi Garami|Ashi Garami]]
 
 </section>
 
@@ -274,17 +277,17 @@ Top Ashi Garami defense requires extensive drilling of mechanical extraction seq
 **If opponent achieves Saddle with heel exposure threatening immediate submission finish:**
 - Execute **[[Transitions/Ashi Garami Escape/Attacker|Ashi Garami Escape]]** → [[Positions/Ashi Garami/Outside Ashi-Garami]] (Probability: 40%)
 - Execute **[[Transitions/Counter Ashi Entry/Attacker|Counter Ashi Entry]]** → [[Positions/Ashi Garami/50-50 Guard]] (Probability: 25%)
-- Execute **[[Tap recognition/Attacker|Tap recognition]]** → [[game-over]] (Probability: 35%)
+- Execute **Tap recognition** → [[game-over]] (Probability: 35%)
 
 
 **If opponent loses connection points during advancement attempt or transitional movement:**
 - Execute **[[Transitions/Pass to Side Control/Attacker|Pass to Side Control]]** → [[Positions/Side Control]] (Probability: 55%)
-- Execute **[[Front Headlock Series/Attacker|Front Headlock Series]]** → [[Positions/Front Headlock]] (Probability: 45%)
+- Execute **Front Headlock Series** → [[Positions/Front Headlock]] (Probability: 45%)
 
 
 **If opponent sits up exposing neck while adjusting leg control angle or grip configuration:**
 - Execute **[[Transitions/Guillotine Setup/Attacker|Guillotine Setup]]** → [[Positions/Guillotine Control]] (Probability: 50%)
-- Execute **[[Front Headlock Series/Attacker|Front Headlock Series]]** → [[Positions/Front Headlock]] (Probability: 50%)
+- Execute **Front Headlock Series** → [[Positions/Front Headlock]] (Probability: 50%)
 
 
 **If opponent extends trapped leg straight while attempting heel hook from Outside Ashi:**

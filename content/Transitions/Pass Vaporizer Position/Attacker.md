@@ -186,6 +186,8 @@ Passing the Vaporizer from top requires a methodical approach that prioritizes b
 
 **From Position**: [[Positions/Vaporizer]] (Top)
 
+**Other side**: [[Transitions/Pass Vaporizer Position/Defender|Pass Vaporizer Position as the defender]] · **Both sides**: [[Transitions/Pass Vaporizer Position|Pass Vaporizer Position]]
+
 </section>
 
 

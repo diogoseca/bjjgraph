@@ -167,7 +167,8 @@ description: "Defend against the Peruvian Necktie from front headlock. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/yj0xxeLnM5E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yj0xxeLnM5E",
       "url": "https://www.youtube.com/watch?v=yj0xxeLnM5E",
-      "duration": "PT122S"
+      "duration": "PT122S",
+      "uploadDate": "2020-01-27T14:11:46-08:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +178,8 @@ description: "Defend against the Peruvian Necktie from front headlock. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/WcVrhdaHaro/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WcVrhdaHaro",
       "url": "https://www.youtube.com/watch?v=WcVrhdaHaro",
-      "duration": "PT140S"
+      "duration": "PT140S",
+      "uploadDate": "2012-11-14T22:14:41-08:00"
     }
   ]
 }
@@ -193,6 +195,8 @@ Defending the Peruvian Necktie from front headlock demands early recognition and
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
 
+
+**Other side**: [[Submissions/Peruvian Necktie/from Front Headlock/Attacker|Peruvian Necktie from Front Headlock as the attacker]] · **Both sides**: [[Submissions/Peruvian Necktie/from Front Headlock|Peruvian Necktie from Front Headlock]]
 
 </section>
 

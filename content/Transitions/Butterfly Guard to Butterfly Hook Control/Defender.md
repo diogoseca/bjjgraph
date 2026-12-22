@@ -157,7 +157,8 @@ description: "Learn to defend against butterfly hook consolidation in BJJ. Recog
       "thumbnailUrl": "https://i.ytimg.com/vi/taS1_hoQh7A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/taS1_hoQh7A?start=25",
       "url": "https://www.youtube.com/watch?v=taS1_hoQh7A",
-      "duration": "PT220S"
+      "duration": "PT220S",
+      "uploadDate": "2015-01-06T21:05:15-08:00"
     }
   ]
 }
@@ -174,6 +175,8 @@ As the defender against this transition, you are the top player working to preve
 The most effective defensive strategy is proactive rather than reactive. Rather than waiting for the bottom player to consolidate and then trying to deal with a fully loaded butterfly hook control, you should constantly apply pressure that prevents the consolidation from completing. This means maintaining forward pressure that prevents the sit-up, actively working to shallow or clear hooks, and fighting grips to deny the upper body connections that complete the position.
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard]] (Bottom)
+
+**Other side**: [[Transitions/Butterfly Guard to Butterfly Hook Control/Attacker|Butterfly Guard to Butterfly Hook Control as the attacker]] · **Both sides**: [[Transitions/Butterfly Guard to Butterfly Hook Control|Butterfly Guard to Butterfly Hook Control]]
 
 </section>
 

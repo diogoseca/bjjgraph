@@ -164,7 +164,8 @@ description: "Learn defensive strategies and escape mechanics from the top of Mi
       "thumbnailUrl": "https://i.ytimg.com/vi/AvivOVuYcCk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AvivOVuYcCk",
       "url": "https://www.youtube.com/watch?v=AvivOVuYcCk",
-      "duration": "PT131S"
+      "duration": "PT131S",
+      "uploadDate": "2022-10-27T08:32:14-07:00"
     }
   ]
 }
@@ -185,6 +186,8 @@ Successful defense from Mission Control top requires understanding the position'
 The strategic approach to defending Mission Control top involves three phases: immediate defense against submission threats, systematic posture recovery, and methodical arm extraction leading to guard passing. The immediate phase focuses on preventing the triangle choke and omoplata by maintaining specific arm and head positioning that eliminates submission angles. The posture recovery phase involves carefully managing weight distribution and using small progressive movements to reduce the bottom practitioner's hip elevation and grip control. The arm extraction phase requires precise timing and technique to pull the trapped arm free without exposing the neck or shoulder to submission attacks. Each phase must be executed with patience and technical precision - rushing any phase typically results in submission.
 
 Energy management from Mission Control top is critical for successful escape. While the position forces the top person into an uncomfortable and fatiguing configuration, panicking and explosive escape attempts typically accelerate energy expenditure without improving the situation. Advanced practitioners learn to accept the temporary discomfort of the position while systematically working through the escape phases using technical precision rather than athleticism. This approach conserves energy, prevents the defensive errors that lead to submissions, and eventually creates the positional improvements necessary for complete escape. Understanding that Mission Control escape is a process rather than a single technique is essential for maintaining composure and executing effective defense under pressure.
+
+**Other side**: [[Positions/Rubber Guard/Mission Control/Bottom|Mission Control from the bottom]] · **Both sides**: [[Positions/Rubber Guard/Mission Control|Mission Control]]
 
 </section>
 

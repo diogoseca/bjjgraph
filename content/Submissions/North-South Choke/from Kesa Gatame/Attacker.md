@@ -191,7 +191,8 @@ description: "How to execute the North-South Choke from Kesa Gatame. Step-by-ste
       "thumbnailUrl": "https://i.ytimg.com/vi/LurZB_PfUmA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LurZB_PfUmA",
       "url": "https://www.youtube.com/watch?v=LurZB_PfUmA",
-      "duration": "PT120S"
+      "duration": "PT120S",
+      "uploadDate": "2020-11-12T19:02:57-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute the North-South Choke from Kesa Gatame. Step-by-ste
       "thumbnailUrl": "https://i.ytimg.com/vi/u0sMEQrZemE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/u0sMEQrZemE",
       "url": "https://www.youtube.com/watch?v=u0sMEQrZemE",
-      "duration": "PT75S"
+      "duration": "PT75S",
+      "uploadDate": "2021-12-06T15:30:03-08:00"
     }
   ]
 }
@@ -217,6 +219,8 @@ Attacking the North-South Choke from Kesa Gatame requires mastering a smooth rot
 
 **From Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
 
+
+**Other side**: [[Submissions/North-South Choke/from Kesa Gatame/Defender|North-South Choke from Kesa Gatame as the defender]] · **Both sides**: [[Submissions/North-South Choke/from Kesa Gatame|North-South Choke from Kesa Gatame]]
 
 </section>
 

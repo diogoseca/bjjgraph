@@ -157,7 +157,8 @@ description: "Defend against the bridge escape from Kesa Gatame. Learn to recogn
       "thumbnailUrl": "https://i.ytimg.com/vi/4gayf_3Mk4E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4gayf_3Mk4E",
       "url": "https://www.youtube.com/watch?v=4gayf_3Mk4E",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2021-05-29T23:34:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Defend against the bridge escape from Kesa Gatame. Learn to recogn
       "thumbnailUrl": "https://i.ytimg.com/vi/6NFL_qNrROc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6NFL_qNrROc?start=126",
       "url": "https://www.youtube.com/watch?v=6NFL_qNrROc",
-      "duration": "PT299S"
+      "duration": "PT299S",
+      "uploadDate": "2023-04-01T08:26:05-07:00"
     }
   ]
 }
@@ -182,6 +184,8 @@ description: "Defend against the bridge escape from Kesa Gatame. Learn to recogn
 As the top player defending against the bridge escape from Kesa Gatame, your objective is to recognize the escape setup early, maintain sufficient base to absorb the bridge force, and capitalize on the opponent's movement to advance your position or maintain control. The bridge escape is one of the most common escape attempts from Kesa Gatame, and experienced bottom players will disguise their preparation by fighting for grips and planting feet subtly. Your defensive awareness must begin before the explosive bridge—once a well-prepared bridge fires, reactive defense is significantly harder than proactive base adjustment. Understanding the mechanical requirements of the bridge escape allows you to systematically deny each prerequisite before the escape can develop.
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kesa Gatame]] (Bottom)
+
+**Other side**: [[Transitions/Bridge Escape from Kesa Gatame/Attacker|Bridge Escape from Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Bridge Escape from Kesa Gatame|Bridge Escape from Kesa Gatame]]
 
 </section>
 

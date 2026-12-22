@@ -138,6 +138,8 @@ You are the top player facing a bottom player who is changing guards. Recognize 
 
 **Opponent's Starting Position**: [[Positions/Worm Guard]] (Bottom)
 
+**Other side**: [[Transitions/Worm Guard to Demi Guard/Attacker|Worm Guard to Demi Guard as the attacker]] · **Both sides**: [[Transitions/Worm Guard to Demi Guard|Worm Guard to Demi Guard]]
+
 </section>
 
 

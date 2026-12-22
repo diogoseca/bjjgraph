@@ -51,7 +51,8 @@ description: "Master Hip Rotation Defense from Straight Ankle Lock Control. Esse
       "thumbnailUrl": "https://i.ytimg.com/vi/akB_o9gaNuc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/akB_o9gaNuc",
       "url": "https://www.youtube.com/watch?v=akB_o9gaNuc",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2018-12-24T13:17:05-08:00"
     }
   ]
 }

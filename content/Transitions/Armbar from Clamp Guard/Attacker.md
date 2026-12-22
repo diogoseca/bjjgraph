@@ -197,7 +197,8 @@ description: "Learn to execute the armbar from clamp guard with precision. Step-
       "thumbnailUrl": "https://i.ytimg.com/vi/CerSOcBWsKM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CerSOcBWsKM",
       "url": "https://www.youtube.com/watch?v=CerSOcBWsKM",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2021-12-30T18:15:31-08:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Learn to execute the armbar from clamp guard with precision. Step-
 The armbar from clamp guard is a high-percentage submission setup that capitalizes on the arm isolation already established by the clamp position. As the attacker, your shin-on-bicep control has accomplished the most difficult part of any armbar — separating the target arm from the opponent's body. The transition requires converting this bilateral leg clamp into the classic armbar configuration by swinging your outside leg over the opponent's head while maintaining wrist control throughout. The critical window of vulnerability occurs during the leg swing, when the clamp momentarily opens and the opponent has their best chance to extract. Mastering the timing and speed of this transition, combined with grip management and hip positioning, determines whether the clamp guard armbar becomes a reliable weapon or an inconsistent attempt that leaks position.
 
 **From Position**: [[Positions/Clamp Guard]] (Bottom)
+
+**Other side**: [[Transitions/Armbar from Clamp Guard/Defender|Armbar from Clamp Guard as the defender]] · **Both sides**: [[Transitions/Armbar from Clamp Guard|Armbar from Clamp Guard]]
 
 </section>
 

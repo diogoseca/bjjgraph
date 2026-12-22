@@ -51,7 +51,8 @@ description: "Master the Sweep from Quarter Guard in BJJ. Learn underhook-driven
       "thumbnailUrl": "https://i.ytimg.com/vi/vVWnq7P9GPs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vVWnq7P9GPs",
       "url": "https://www.youtube.com/watch?v=vVWnq7P9GPs",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2023-05-02T13:39:57-07:00"
     }
   ]
 }

@@ -185,7 +185,8 @@ description: "How to execute Explosive Forward Roll in BJJ. Attacking perspectiv
       "thumbnailUrl": "https://i.ytimg.com/vi/Dqnh7bhBdEc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Dqnh7bhBdEc",
       "url": "https://www.youtube.com/watch?v=Dqnh7bhBdEc",
-      "duration": "PT39S"
+      "duration": "PT39S",
+      "uploadDate": "2020-03-22T19:34:25-07:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ This escape is particularly effective when the opponent has consolidated harness
 Strategically, the explosive forward roll serves as an alternative when traditional standing escapes have failed or when the opponent is dragging you backward toward a takedown. Rather than fighting the backward pull, you redirect the energy forward and down, creating separation through inversion. This technique is seen frequently in no-gi competition where grip control is more difficult to maintain, making explosive escapes more viable than systematic grip breaks.
 
 **From Position**: [[Positions/Back Control/Standing Back Control]] (Bottom)
+
+**Other side**: [[Transitions/Explosive Forward Roll/Defender|Explosive Forward Roll as the defender]] · **Both sides**: [[Transitions/Explosive Forward Roll|Explosive Forward Roll]]
 
 </section>
 

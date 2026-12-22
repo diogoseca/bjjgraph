@@ -171,7 +171,8 @@ description: "Master defensive strategies from Harness Bottom Position in BJJ. L
       "thumbnailUrl": "https://i.ytimg.com/vi/Wga4PfuShEg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Wga4PfuShEg",
       "url": "https://www.youtube.com/watch?v=Wga4PfuShEg",
-      "duration": "PT114S"
+      "duration": "PT114S",
+      "uploadDate": "2023-05-03T17:17:28-07:00"
     }
   ]
 }
@@ -191,6 +192,8 @@ Harness Bottom Position represents the defensive perspective when an opponent ha
 From this position, the bottom player faces significant challenges including defending against rear naked chokes, preventing hooks from being inserted, and managing the constant threat of positional advancement to fully secured back control with hooks. The harness grip creates a dilemma where defending the choke often exposes the neck, while protecting the neck can allow deeper positional control. Success in this position requires systematic defensive strategies including hand fighting, proper posture management, hip positioning, and timely escaping techniques.
 
 The strategic priority from Harness Bottom Position is threefold: first, prevent the rear naked choke by controlling the choking arm and protecting the neck; second, prevent or remove hooks to maintain mobility; and third, create space and angles to escape back to more favorable positions such as turtle, guard, or standing positions. Understanding the mechanics of the harness grip and the opponent's offensive threats is essential for developing effective defensive responses and escape pathways.
+
+**Other side**: [[Positions/Harness/Top|Harness from the top]] · **Both sides**: [[Positions/Harness|Harness]]
 
 </section>
 
@@ -267,14 +270,14 @@ The strategic priority from Harness Bottom Position is threefold: first, prevent
 <p class="section-subtitle">What should you do from Harness (Bottom)?</p>
 
 **If opponent has tight harness grip but no hooks established yet:**
-- Execute **[[Control choking arm with both hands/Attacker|Control choking arm with both hands]]** → [[Positions/Harness]] (Probability: 90%)
+- Execute **Control choking arm with both hands** → [[Positions/Harness]] (Probability: 90%)
 - Execute **[[Transitions/Hip Escape to Turtle/Attacker|Hip Escape to Turtle]]** → [[Positions/Turtle]] (Probability: 50%)
 - Execute **[[Transitions/Technical Stand Up to Single Leg/Attacker|Technical Stand Up to Single Leg]]** → [[Positions/Clinch]] (Probability: 45%)
 
 
 **If opponent attempts rear naked choke by bringing arm across neck:**
-- Execute **[[Two-on-one grip fight on choking arm/Attacker|Two-on-one grip fight on choking arm]]** → [[Positions/Harness]] (Probability: 85%)
-- Execute **[[Chin down and turn into choking arm/Attacker|Chin down and turn into choking arm]]** → [[Positions/Half Guard]] (Probability: 60%)
+- Execute **Two-on-one grip fight on choking arm** → [[Positions/Harness]] (Probability: 85%)
+- Execute **Chin down and turn into choking arm** → [[Positions/Half Guard]] (Probability: 60%)
 - Execute **[[Transitions/Elbow Escape to Guard/Attacker|Elbow Escape to Guard]]** → [[Positions/Turtle]] (Probability: 40%)
 
 

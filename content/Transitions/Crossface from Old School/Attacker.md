@@ -192,6 +192,8 @@ As the attacker executing the Crossface from Old School, your objective is to us
 
 **From Position**: [[Positions/Half Guard/Old School]] (Top)
 
+**Other side**: [[Transitions/Crossface from Old School/Defender|Crossface from Old School as the defender]] · **Both sides**: [[Transitions/Crossface from Old School|Crossface from Old School]]
+
 </section>
 
 

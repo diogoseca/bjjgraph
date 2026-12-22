@@ -185,7 +185,8 @@ description: "How to execute the Sickle Sweep from De La Riva Guard in BJJ. Atta
       "thumbnailUrl": "https://i.ytimg.com/vi/hc36A8soSKQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hc36A8soSKQ?start=128",
       "url": "https://www.youtube.com/watch?v=hc36A8soSKQ",
-      "duration": "PT248S"
+      "duration": "PT248S",
+      "uploadDate": "2023-08-30T21:05:04-07:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ This sweep is particularly effective against opponents who are standing or have 
 The Sickle Sweep serves as a cornerstone technique in modern De La Riva Guard systems and chains naturally with other attacks including back takes, leg entanglements, and submission attempts. Understanding this sweep provides essential insight into how the De La Riva hook functions as an offensive weapon rather than just a defensive control mechanism.
 
 **From Position**: [[Positions/De La Riva Guard]] (Bottom)
+
+**Other side**: [[Transitions/Sickle Sweep/Defender|Sickle Sweep as the defender]] · **Both sides**: [[Transitions/Sickle Sweep|Sickle Sweep]]
 
 </section>
 

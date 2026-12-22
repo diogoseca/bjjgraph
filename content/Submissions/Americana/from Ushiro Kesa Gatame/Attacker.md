@@ -191,7 +191,8 @@ description: "Step-by-step guide to finishing the Americana shoulder lock from U
       "thumbnailUrl": "https://i.ytimg.com/vi/iGVWSwxKCII/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iGVWSwxKCII",
       "url": "https://www.youtube.com/watch?v=iGVWSwxKCII",
-      "duration": "PT141S"
+      "duration": "PT141S",
+      "uploadDate": "2023-04-28T08:48:31-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Attacking with the Americana from Ushiro Kesa Gatame leverages the natural arm i
 
 **From Position**: [[Positions/Side Control/Ushiro Kesa Gatame]] (Top)
 
+
+**Other side**: [[Submissions/Americana/from Ushiro Kesa Gatame/Defender|Americana from Ushiro Kesa Gatame as the defender]] · **Both sides**: [[Submissions/Americana/from Ushiro Kesa Gatame|Americana from Ushiro Kesa Gatame]]
 
 </section>
 

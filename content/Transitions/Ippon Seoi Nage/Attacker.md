@@ -186,7 +186,8 @@ description: "How to execute Ippon Seoi Nage in BJJ. Attacking perspective cover
       "thumbnailUrl": "https://i.ytimg.com/vi/agDa_93SWtE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/agDa_93SWtE",
       "url": "https://www.youtube.com/watch?v=agDa_93SWtE",
-      "duration": "PT109S"
+      "duration": "PT109S",
+      "uploadDate": "2024-01-04T11:48:32-08:00"
     },
     {
       "@type": "VideoObject",
@@ -196,7 +197,8 @@ description: "How to execute Ippon Seoi Nage in BJJ. Attacking perspective cover
       "thumbnailUrl": "https://i.ytimg.com/vi/pkiShFuNC14/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pkiShFuNC14",
       "url": "https://www.youtube.com/watch?v=pkiShFuNC14",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2019-08-21T01:16:36-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ As the attacker executing Ippon Seoi Nage, your objective is to break your oppon
 The throw works best when integrated into a broader standing game plan. Using foot sweeps like Kouchi Gari or Ouchi Gari to push your opponent's weight forward creates the ideal kuzushi for the Seoi Nage entry. Similarly, threatening guard pulls forces opponents to posture up and resist being pulled down, which places their weight exactly where you need it for the throw. The most successful competition applications chain multiple standing threats so the Seoi Nage becomes one option in a sequence rather than an isolated technique.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Ippon Seoi Nage/Defender|Ippon Seoi Nage as the defender]] · **Both sides**: [[Transitions/Ippon Seoi Nage|Ippon Seoi Nage]]
 
 </section>
 

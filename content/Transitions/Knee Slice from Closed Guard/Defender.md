@@ -173,7 +173,8 @@ description: "Learn to defend and counter the knee slice pass from closed guard 
       "thumbnailUrl": "https://i.ytimg.com/vi/rP8SOouke1s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rP8SOouke1s",
       "url": "https://www.youtube.com/watch?v=rP8SOouke1s",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2019-10-24T08:18:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "Learn to defend and counter the knee slice pass from closed guard 
       "thumbnailUrl": "https://i.ytimg.com/vi/yiIHeo7NgsE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yiIHeo7NgsE",
       "url": "https://www.youtube.com/watch?v=yiIHeo7NgsE",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2020-02-19T18:15:49-08:00"
     }
   ]
 }
@@ -198,6 +200,8 @@ description: "Learn to defend and counter the knee slice pass from closed guard 
 Defending the knee slice from closed guard requires recognizing the pass attempt early and responding during the narrow window between guard opening and knee insertion. As the bottom player, your closed guard is your primary offensive platform, and you must fight aggressively to prevent the transition from guard opening into an immediate passing sequence. Your defensive toolkit includes re-closing the guard before the knee penetrates, establishing knee shield frames to block the slice path, and exploiting the attacker's forward commitment for counter-sweeps. Timing is critical because each defensive option has a specific window where it is most effective, and the correct response depends on how far the knee slice has progressed when you recognize it.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Top)
+
+**Other side**: [[Transitions/Knee Slice from Closed Guard/Attacker|Knee Slice from Closed Guard as the attacker]] · **Both sides**: [[Transitions/Knee Slice from Closed Guard|Knee Slice from Closed Guard]]
 
 </section>
 

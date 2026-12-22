@@ -170,7 +170,8 @@ description: "Master front headlock control in BJJ. Complete offensive system fo
       "thumbnailUrl": "https://i.ytimg.com/vi/R-D4swX69mE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/R-D4swX69mE",
       "url": "https://www.youtube.com/watch?v=R-D4swX69mE",
-      "duration": "PT189S"
+      "duration": "PT189S",
+      "uploadDate": "2026-10-03T09:00:03-07:00"
     }
   ]
 }
@@ -193,6 +194,8 @@ The biomechanics of front headlock control revolve around creating downward pres
 Modern competitors have demonstrated the effectiveness of front headlock top at the highest levels of competition. The position has become the foundation of entire competitive strategies, serving as both a submission platform and a gateway to back attacks. The position works equally well in gi and no-gi contexts, though the specific grips and tactics vary.
 
 Mastering front headlock top requires understanding both the technical details of individual submissions and the overarching strategic framework that connects them. You must develop the ability to read your opponent's defensive responses and adapt your attacks accordingly, creating submission chains where each defensive movement opens a new attack. This systematic approach, combined with positional patience and technical precision, makes the front headlock one of the most powerful weapons in modern Brazilian Jiu-Jitsu.
+
+**Other side**: [[Positions/Front Headlock/Bottom|Front Headlock from the bottom]] · **Both sides**: [[Positions/Front Headlock|Front Headlock]]
 
 </section>
 
@@ -268,12 +271,12 @@ Mastering front headlock top requires understanding both the technical details o
 **If opponent keeps head low and stays tight in turtle with arms protected:**
 - Execute **[[Transitions/Anaconda Setup/Attacker|Anaconda Setup]]** → [[Positions/Anaconda Control]] (Probability: 60%)
 - Execute **[[Transitions/Darce Setup/Attacker|Darce Setup]]** → [[Positions/Darce Control]] (Probability: 55%)
-- Execute **[[Force Flatten to Side Control/Attacker|Force Flatten to Side Control]]** → [[Positions/Side Control]] (Probability: 50%)
+- Execute **Force Flatten to Side Control** → [[Positions/Side Control]] (Probability: 50%)
 
 
 **If opponent attempts to stand up or lift their head while you have front headlock:**
 - Execute **[[Transitions/Guillotine Setup/Attacker|Guillotine Setup]]** → [[Positions/Guillotine Control]] (Probability: 70%)
-- Execute **[[Snap Down and Resettle/Attacker|Snap Down and Resettle]]** → [[Positions/Front Headlock]] (Probability: 60%)
+- Execute **Snap Down and Resettle** → [[Positions/Front Headlock]] (Probability: 60%)
 
 
 **If opponent circles or turns their body to escape laterally:**
@@ -282,13 +285,13 @@ Mastering front headlock top requires understanding both the technical details o
 
 
 **If opponent attempts forward roll or granby roll escape:**
-- Execute **[[Follow to Crucifix/Attacker|Follow to Crucifix]]** → [[Positions/Crucifix]] (Probability: 50%)
-- Execute **[[Maintain Control and Resettle/Attacker|Maintain Control and Resettle]]** → [[Positions/Front Headlock]] (Probability: 60%)
+- Execute **Follow to Crucifix** → [[Positions/Crucifix]] (Probability: 50%)
+- Execute **Maintain Control and Resettle** → [[Positions/Front Headlock]] (Probability: 60%)
 
 
 **If opponent successfully defends neck by tucking chin but remains in position:**
-- Execute **[[Switch to Kimura/Attacker|Switch to Kimura]]** → [[Positions/Kimura Trap]] (Probability: 55%)
-- Execute **[[Force to Side Control/Attacker|Force to Side Control]]** → [[Positions/Side Control]] (Probability: 60%)
+- Execute **Switch to Kimura** → [[Positions/Kimura Trap]] (Probability: 55%)
+- Execute **Force to Side Control** → [[Positions/Side Control]] (Probability: 60%)
 
 
 

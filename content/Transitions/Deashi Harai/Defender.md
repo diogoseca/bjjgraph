@@ -165,7 +165,8 @@ description: "How to defend against Deashi Harai in BJJ. Recognition cues, defen
       "thumbnailUrl": "https://i.ytimg.com/vi/klXnE1xnfKI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/klXnE1xnfKI",
       "url": "https://www.youtube.com/watch?v=klXnE1xnfKI",
-      "duration": "PT12S"
+      "duration": "PT12S",
+      "uploadDate": "2018-11-11T19:31:35-08:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The defensive framework for Deashi Harai operates on three levels: prevention th
 For experienced practitioners, Deashi Harai defense also involves understanding the common combinations your opponent will chain when the initial sweep fails. Knowing that a defended Deashi Harai often leads to Kosoto Gari, Kouchi Gari, or Osoto Gari allows you to prepare secondary defenses and avoid being caught by follow-up attacks that exploit your defensive adjustments.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Deashi Harai/Attacker|Deashi Harai as the attacker]] · **Both sides**: [[Transitions/Deashi Harai|Deashi Harai]]
 
 </section>
 

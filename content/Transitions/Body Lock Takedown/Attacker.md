@@ -191,7 +191,8 @@ description: "Master the Body Lock Takedown from the attacker's perspective. Det
       "thumbnailUrl": "https://i.ytimg.com/vi/GOwulE_PIMg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GOwulE_PIMg?start=27",
       "url": "https://www.youtube.com/watch?v=GOwulE_PIMg",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2021-03-25T16:01:46-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Master the Body Lock Takedown from the attacker's perspective. Det
       "thumbnailUrl": "https://i.ytimg.com/vi/2gknwIfTeN0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2gknwIfTeN0",
       "url": "https://www.youtube.com/watch?v=2gknwIfTeN0",
-      "duration": "PT193S"
+      "duration": "PT193S",
+      "uploadDate": "2022-11-29T07:00:11-08:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Master the Body Lock Takedown from the attacker's perspective. Det
 The Body Lock Takedown from the attacker's perspective is a systematic process of converting standing body lock control into a dominant ground position. The technique begins with an already-established body lock where chest-to-back connection and locked grip are maintained. The attacker's objective is to break the opponent's base through strategic foot placement, directional hip pressure, and controlled driving force that collapses the defender's stance and brings them to the mat. Success depends on reading the defender's weight distribution to choose the optimal angle of attack, maintaining the locked grip throughout the entire descent, and immediately transitioning to side control upon landing before the defender can establish guard. The attacker must commit decisively once the takedown is initiated while remaining responsive to defensive reactions that may require mid-execution adjustments to angle or force direction.
 
 **From Position**: [[Positions/Body Lock]] (Top)
+
+**Other side**: [[Transitions/Body Lock Takedown/Defender|Body Lock Takedown as the defender]] · **Both sides**: [[Transitions/Body Lock Takedown|Body Lock Takedown]]
 
 </section>
 

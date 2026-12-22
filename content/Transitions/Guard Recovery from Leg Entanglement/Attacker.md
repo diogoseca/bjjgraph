@@ -191,7 +191,8 @@ description: "Complete guide to executing guard recovery from leg entanglement. 
       "thumbnailUrl": "https://i.ytimg.com/vi/0g_ALDkfU2Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0g_ALDkfU2Q",
       "url": "https://www.youtube.com/watch?v=0g_ALDkfU2Q",
-      "duration": "PT106S"
+      "duration": "PT106S",
+      "uploadDate": "2020-10-19T06:55:25-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete guide to executing guard recovery from leg entanglement. 
 Executing guard recovery from leg entanglement requires a systematic approach to dismantling your opponent's control structure while managing active submission threats. The recovering player must address three critical elements in strict sequence: first neutralize the immediate heel hook or ankle lock threat by protecting the heel, then break the opponent's leg control structure through grip stripping and hip movement, and finally extract the trapped leg to establish a guard position. Rushing any phase exposes you to submissions or deeper entanglements. The process demands patience, precise timing, and understanding of which defensive mechanics to prioritize based on the specific entanglement configuration being faced. Skilled practitioners develop automatic responses to each entanglement variant, allowing them to begin recovery immediately upon recognizing the positional threat.
 
 **From Position**: [[Positions/Leg Entanglement]] (Bottom)
+
+**Other side**: [[Transitions/Guard Recovery from Leg Entanglement/Defender|Guard Recovery from Leg Entanglement as the defender]] · **Both sides**: [[Transitions/Guard Recovery from Leg Entanglement|Guard Recovery from Leg Entanglement]]
 
 </section>
 

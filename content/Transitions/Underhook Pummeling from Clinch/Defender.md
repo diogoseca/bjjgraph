@@ -165,7 +165,8 @@ description: "Learn to defend against underhook pummeling in the clinch. Recogni
       "thumbnailUrl": "https://i.ytimg.com/vi/i5pNuC1_uyA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/i5pNuC1_uyA",
       "url": "https://www.youtube.com/watch?v=i5pNuC1_uyA",
-      "duration": "PT74S"
+      "duration": "PT74S",
+      "uploadDate": "2017-07-06T04:14:39-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Learn to defend against underhook pummeling in the clinch. Recogni
 Defending against underhook pummeling requires maintaining your established grip advantages and dominant clinch positioning. When holding the superior position through overhooks, head control, or inside ties, your primary objective is preventing the opponent from swimming underneath your controlling arms to establish underhooks that would transfer positional dominance. Effective defense combines active grip maintenance with constant downward pressure, immediate counter-pummeling when you feel the swim beginning, and the ability to capitalize on the opponent's openings during their swim attempts to advance your own position through body lock establishment or takedown entries.
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Bottom)
+
+**Other side**: [[Transitions/Underhook Pummeling from Clinch/Attacker|Underhook Pummeling from Clinch as the attacker]] · **Both sides**: [[Transitions/Underhook Pummeling from Clinch|Underhook Pummeling from Clinch]]
 
 </section>
 

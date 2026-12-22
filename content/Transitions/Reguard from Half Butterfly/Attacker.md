@@ -191,7 +191,8 @@ description: "Learn to execute the Reguard from Half Butterfly as the bottom pla
       "thumbnailUrl": "https://i.ytimg.com/vi/MBBwCFkk3aQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MBBwCFkk3aQ?start=206",
       "url": "https://www.youtube.com/watch?v=MBBwCFkk3aQ",
-      "duration": "PT495S"
+      "duration": "PT495S",
+      "uploadDate": "2019-08-02T10:20:19-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Learn to execute the Reguard from Half Butterfly as the bottom pla
 Executing the reguard from half butterfly requires coordinating hip movement, framing, and leg pummeling to extract the trapped leg and establish full butterfly guard. The bottom player must create sufficient space through shrimping while maintaining the existing butterfly hook as an anchor that prevents the top player from advancing. The critical insight is that the reguard is not simply pulling a leg free—it is a systematic sequence of frame establishment, hip escape, knee pummeling, and immediate hook insertion flowing as one continuous movement. Success depends on reading the opponent's weight distribution and timing extraction during moments when their pressure is displaced forward or laterally rather than into the half guard trap. The butterfly hook remains active throughout, serving as both defensive insurance and the positional anchor that keeps the opponent engaged while the extraction occurs.
 
 **From Position**: [[Positions/Butterfly Guard/Half Butterfly]] (Bottom)
+
+**Other side**: [[Transitions/Reguard from Half Butterfly/Defender|Reguard from Half Butterfly as the defender]] · **Both sides**: [[Transitions/Reguard from Half Butterfly|Reguard from Half Butterfly]]
 
 </section>
 

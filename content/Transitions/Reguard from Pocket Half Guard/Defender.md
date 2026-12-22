@@ -160,6 +160,8 @@ Defending the reguard from pocket half guard requires the top player to capitali
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Pocket Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Reguard from Pocket Half Guard/Attacker|Reguard from Pocket Half Guard as the attacker]] · **Both sides**: [[Transitions/Reguard from Pocket Half Guard|Reguard from Pocket Half Guard]]
+
 </section>
 
 

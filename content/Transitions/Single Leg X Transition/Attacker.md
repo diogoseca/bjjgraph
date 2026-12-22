@@ -186,6 +186,8 @@ The timing window for this transition typically opens when the opponent shifts t
 
 **From Position**: [[Positions/Inverted Guard]] (Bottom)
 
+**Other side**: [[Transitions/Single Leg X Transition/Defender|Single Leg X Transition as the defender]] · **Both sides**: [[Transitions/Single Leg X Transition|Single Leg X Transition]]
+
 </section>
 
 

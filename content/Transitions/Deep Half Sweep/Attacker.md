@@ -191,7 +191,8 @@ description: "Execute the Deep Half Sweep from deep half guard bottom. Step-by-s
       "thumbnailUrl": "https://i.ytimg.com/vi/ZQzg3TnzMJI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZQzg3TnzMJI",
       "url": "https://www.youtube.com/watch?v=ZQzg3TnzMJI",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2022-10-30T09:05:32-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Execute the Deep Half Sweep from deep half guard bottom. Step-by-s
       "thumbnailUrl": "https://i.ytimg.com/vi/v7MopqNBzwY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/v7MopqNBzwY",
       "url": "https://www.youtube.com/watch?v=v7MopqNBzwY",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2018-06-26T14:47:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Execute the Deep Half Sweep from deep half guard bottom. Step-by-s
       "thumbnailUrl": "https://i.ytimg.com/vi/4EpYNsTwjWY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4EpYNsTwjWY",
       "url": "https://www.youtube.com/watch?v=4EpYNsTwjWY",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2022-04-25T00:00:01-07:00"
     }
   ]
 }
@@ -226,6 +229,8 @@ description: "Execute the Deep Half Sweep from deep half guard bottom. Step-by-s
 As the attacker executing the Deep Half Sweep, your objective is to leverage your deep underhook position and body placement underneath the opponent to generate sufficient upward force to displace their base and complete a sweep to side control top. The sweep relies on proper body mechanics rather than explosive athleticism, making it effective across weight classes when executed with correct timing and positioning. Your entire body functions as a unified lever: the shoulder wedge against the opponent's inner thigh creates the fulcrum, the deep underhook provides the control handle, and hip elevation generates the force that drives the sweep through to completion.
 
 **From Position**: [[Positions/Half Guard/Deep Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Deep Half Sweep/Defender|Deep Half Sweep as the defender]] · **Both sides**: [[Transitions/Deep Half Sweep|Deep Half Sweep]]
 
 </section>
 

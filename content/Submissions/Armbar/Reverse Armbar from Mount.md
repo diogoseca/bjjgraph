@@ -51,7 +51,8 @@ description: "Master the Reverse Armbar in BJJ. Complete guide with safety proto
       "thumbnailUrl": "https://i.ytimg.com/vi/I2pZaO8QRCE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/I2pZaO8QRCE?start=54",
       "url": "https://www.youtube.com/watch?v=I2pZaO8QRCE",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2016-02-12T09:31:10-08:00"
     }
   ]
 }

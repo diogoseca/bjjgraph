@@ -185,7 +185,8 @@ description: "How to execute Armbar from North-South in BJJ. Attacking perspecti
       "thumbnailUrl": "https://i.ytimg.com/vi/Ajwkkwl2dzY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ajwkkwl2dzY",
       "url": "https://www.youtube.com/watch?v=Ajwkkwl2dzY",
-      "duration": "PT39S"
+      "duration": "PT39S",
+      "uploadDate": "2017-01-07T21:57:16-08:00"
     }
   ]
 }
@@ -202,6 +203,8 @@ From North-South top, the armbar is your highest-leverage way to punish an arm t
 Mechanically, you anchor the wrist with a pistol grip, underhook the elbow to your ribs, then explode your hips toward the arm while swinging your far leg across the face. The legs become the fulcrum—near leg across the chest below the armpit, far leg over the face, knees pinched—while the wrist is pulled to your chest with the thumb up. Because North-South sits inside the kimura/armbar/choke triangle of threats, a defended armbar feeds directly into back takes, triangles, and the belly-down finish, so committing to the rotation rarely leaves you empty-handed.
 
 **From Position**: [[Positions/North-South]] (Top)
+
+**Other side**: [[Transitions/Armbar from North-South/Defender|Armbar from North-South as the defender]] · **Both sides**: [[Transitions/Armbar from North-South|Armbar from North-South]]
 
 </section>
 

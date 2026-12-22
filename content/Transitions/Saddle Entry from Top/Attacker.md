@@ -191,7 +191,8 @@ description: "How to execute Saddle Entry from Top in BJJ. Attacking perspective
       "thumbnailUrl": "https://i.ytimg.com/vi/P-rkPE4bjdE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/P-rkPE4bjdE",
       "url": "https://www.youtube.com/watch?v=P-rkPE4bjdE",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2020-12-08T07:10:10-08:00"
     }
   ]
 }
@@ -210,6 +211,8 @@ This entry serves as a cornerstone of modern leg lock methodology and has revolu
 The technique requires precise timing, spatial awareness, and the ability to recognize leg entanglement opportunities during passing sequences. Success depends on controlling the opponent's near leg while stepping over to secure the saddle configuration. When executed correctly, this entry creates a dominant position with minimal escape options for the opponent.
 
 **From Position**: [[Positions/Headquarters Position]] (Top)
+
+**Other side**: [[Transitions/Saddle Entry from Top/Defender|Saddle Entry from Top as the defender]] · **Both sides**: [[Transitions/Saddle Entry from Top|Saddle Entry from Top]]
 
 </section>
 

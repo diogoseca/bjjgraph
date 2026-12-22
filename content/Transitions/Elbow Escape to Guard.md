@@ -51,7 +51,8 @@ description: "Learn the Elbow Escape to Guard from Buggy Choke defense in BJJ. S
       "thumbnailUrl": "https://i.ytimg.com/vi/myIsFYohrNA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/myIsFYohrNA",
       "url": "https://www.youtube.com/watch?v=myIsFYohrNA",
-      "duration": "PT32S"
+      "duration": "PT32S",
+      "uploadDate": "2012-11-15T09:38:31-08:00"
     }
   ]
 }

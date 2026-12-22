@@ -185,7 +185,8 @@ description: "How to execute the High Crotch takedown in BJJ. Penetration step m
       "thumbnailUrl": "https://i.ytimg.com/vi/NkMeJDR7nN8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NkMeJDR7nN8",
       "url": "https://www.youtube.com/watch?v=NkMeJDR7nN8",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2021-03-12T13:00:14-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute the High Crotch takedown in BJJ. Penetration step m
       "thumbnailUrl": "https://i.ytimg.com/vi/AJzijsw8iWY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AJzijsw8iWY",
       "url": "https://www.youtube.com/watch?v=AJzijsw8iWY",
-      "duration": "PT171S"
+      "duration": "PT171S",
+      "uploadDate": "2022-01-08T04:30:02-08:00"
     }
   ]
 }
@@ -212,6 +214,8 @@ The High Crotch from the attacker's perspective is a systematic takedown built o
 The finishing phase offers multiple options depending on the opponent's defensive reaction, making the high crotch a branching attack rather than a single-path technique. Whether you run the pipe, lift and return, trip the far leg, or transition to a double leg, each finish exploits a specific defensive posture. Reading which finish to apply in real time is the skill that separates advanced practitioners from intermediate ones.
 
 **From Position**: [[Positions/Clinch]] (Top)
+
+**Other side**: [[Transitions/High Crotch/Defender|High Crotch as the defender]] · **Both sides**: [[Transitions/High Crotch|High Crotch]]
 
 </section>
 

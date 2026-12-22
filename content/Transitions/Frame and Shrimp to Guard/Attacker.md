@@ -185,7 +185,8 @@ description: "How to execute Frame and Shrimp to Guard in BJJ. Attacking perspec
       "thumbnailUrl": "https://i.ytimg.com/vi/0LzaRsziUW4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0LzaRsziUW4",
       "url": "https://www.youtube.com/watch?v=0LzaRsziUW4",
-      "duration": "PT1330S"
+      "duration": "PT1330S",
+      "uploadDate": "2022-09-15T20:25:54-07:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ The technique operates on the principle that even when your leg is trapped acros
 From a strategic perspective, Frame and Shrimp to Guard serves as your first line of defense when caught in leg drag control before the position is fully consolidated. It should be attempted early and explosively, as hesitation allows the passer to settle their weight and eliminate the space needed for the escape. When executed properly, this technique resets the passing exchange to neutral, forcing your opponent to restart their passing sequence while you re-establish your preferred guard configuration.
 
 **From Position**: [[Positions/Leg Drag Control]] (Bottom)
+
+**Other side**: [[Transitions/Frame and Shrimp to Guard/Defender|Frame and Shrimp to Guard as the defender]] · **Both sides**: [[Transitions/Frame and Shrimp to Guard|Frame and Shrimp to Guard]]
 
 </section>
 

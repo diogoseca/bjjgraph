@@ -191,7 +191,8 @@ description: "Master the leg extraction escape from Inside Ashi-Garami. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/AQbJMBiWYfU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AQbJMBiWYfU",
       "url": "https://www.youtube.com/watch?v=AQbJMBiWYfU",
-      "duration": "PT140S"
+      "duration": "PT140S",
+      "uploadDate": "2022-09-22T05:49:52-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the leg extraction escape from Inside Ashi-Garami. Step-by-
 As the person executing the leg extraction, your primary objective is to systematically dismantle the opponent's ashi-garami control structure and recover to a safe guard position without exposing your knee or heel to submission attacks during the escape process. The extraction requires addressing three control points in sequence: first neutralize their heel grip, then clear their inside leg from your hip, and finally extract your leg past their outside hook. Rushing any of these steps invites deeper entanglement or submission. The extraction demands patience, precise hand fighting, and coordinated hip movement. You must remain calm under the threat of leg attacks and execute each step deliberately rather than panicking and yanking your leg free, which typically results in knee exposure and increased danger.
 
 **From Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Bottom)
+
+**Other side**: [[Transitions/Leg Extraction from Inside Ashi/Defender|Leg Extraction from Inside Ashi as the defender]] · **Both sides**: [[Transitions/Leg Extraction from Inside Ashi|Leg Extraction from Inside Ashi]]
 
 </section>
 

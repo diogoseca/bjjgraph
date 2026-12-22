@@ -191,7 +191,8 @@ description: "Learn to attack the belly down armbar from side control. Step-by-s
       "thumbnailUrl": "https://i.ytimg.com/vi/n7XrrDzBujQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/n7XrrDzBujQ",
       "url": "https://www.youtube.com/watch?v=n7XrrDzBujQ",
-      "duration": "PT66S"
+      "duration": "PT66S",
+      "uploadDate": "2023-07-31T05:21:46-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to attack the belly down armbar from side control. Step-by-s
       "thumbnailUrl": "https://i.ytimg.com/vi/9wGAI_8zvBQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9wGAI_8zvBQ",
       "url": "https://www.youtube.com/watch?v=9wGAI_8zvBQ",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2023-09-30T06:38:18-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Learn to attack the belly down armbar from side control. Step-by-s
       "thumbnailUrl": "https://i.ytimg.com/vi/5eA_LJK-gJo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5eA_LJK-gJo",
       "url": "https://www.youtube.com/watch?v=5eA_LJK-gJo",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2021-03-02T19:25:05-08:00"
     }
   ]
 }
@@ -227,6 +230,8 @@ Attacking the belly down armbar from side control requires methodical arm isolat
 
 **From Position**: [[Positions/Side Control]] (Top)
 
+
+**Other side**: [[Submissions/Belly Down Armbar/from Side Control/Defender|Belly Down Armbar from Side Control as the defender]] · **Both sides**: [[Submissions/Belly Down Armbar/from Side Control|Belly Down Armbar from Side Control]]
 
 </section>
 

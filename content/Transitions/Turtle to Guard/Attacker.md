@@ -185,7 +185,8 @@ description: "How to execute Turtle to Guard recovery in BJJ. Complete attacking
       "thumbnailUrl": "https://i.ytimg.com/vi/c-k3lA-yVhU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/c-k3lA-yVhU",
       "url": "https://www.youtube.com/watch?v=c-k3lA-yVhU",
-      "duration": "PT33S"
+      "duration": "PT33S",
+      "uploadDate": "2022-12-18T22:53:12-08:00"
     }
   ]
 }
@@ -200,6 +201,8 @@ description: "How to execute Turtle to Guard recovery in BJJ. Complete attacking
 The Turtle to Guard recovery is executed by the bottom player who is attempting to escape the vulnerable turtle position and re-establish an offensive guard. This transition requires precise timing of the explosive hip rotation, disciplined grip fighting to prevent opponent from establishing back control, and immediate guard structure upon completing the rotation. The technique is fundamentally about converting a defensive liability into an offensive platform. Success hinges on reading opponent's weight distribution, creating lateral space through hip shifting, and committing fully to the rotation with pre-loaded guard frames that activate the instant you face the opponent. The recovery must be treated as a single continuous chain from grip strip through rotation through guard establishment, not as separate sequential movements.
 
 **From Position**: [[Positions/Turtle]] (Bottom)
+
+**Other side**: [[Transitions/Turtle to Guard/Defender|Turtle to Guard as the defender]] · **Both sides**: [[Transitions/Turtle to Guard|Turtle to Guard]]
 
 </section>
 

@@ -165,7 +165,8 @@ description: "How to defend against Snap Down to Front Headlock in BJJ. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/OZkTT8kT1G8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OZkTT8kT1G8",
       "url": "https://www.youtube.com/watch?v=OZkTT8kT1G8",
-      "duration": "PT86S"
+      "duration": "PT86S",
+      "uploadDate": "2021-03-01T13:00:03-08:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ Defending the snap down to front headlock requires early recognition, strong pos
 The key defensive principle is that the snap down becomes exponentially harder to defend once the attacker has achieved the initial postural break. Therefore, the most effective defense is prevention through proper head position, active hand fighting, and awareness of when you are being loaded for the snap. When prevention fails and the snap lands, the defender must immediately activate escape protocols focused on recovering posture, circling away from the attacker's control side, or converting the scramble into a neutral position before submissions become available.
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Top)
+
+**Other side**: [[Transitions/Snap Down to Front Headlock/Attacker|Snap Down to Front Headlock as the attacker]] · **Both sides**: [[Transitions/Snap Down to Front Headlock|Snap Down to Front Headlock]]
 
 </section>
 

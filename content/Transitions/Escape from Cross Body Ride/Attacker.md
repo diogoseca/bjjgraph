@@ -191,7 +191,8 @@ description: "Learn to execute the Escape from Cross Body Ride in BJJ. Step-by-s
       "thumbnailUrl": "https://i.ytimg.com/vi/l7FuJKfhhug/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/l7FuJKfhhug",
       "url": "https://www.youtube.com/watch?v=l7FuJKfhhug",
-      "duration": "PT191S"
+      "duration": "PT191S",
+      "uploadDate": "2022-06-15T13:54:17-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the Escape from Cross Body Ride in BJJ. Step-by-s
       "thumbnailUrl": "https://i.ytimg.com/vi/tUuT7lVaIRA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tUuT7lVaIRA",
       "url": "https://www.youtube.com/watch?v=tUuT7lVaIRA",
-      "duration": "PT324S"
+      "duration": "PT324S",
+      "uploadDate": "2021-07-26T20:40:40-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Learn to execute the Escape from Cross Body Ride in BJJ. Step-by-s
 Executing the Escape from Cross Body Ride requires precise timing, decisive hip movement, and an understanding of how perpendicular pressure creates exploitable structural weaknesses. As the bottom player, your objective is to displace the rider's weight through coordinated frame-and-hip-escape sequences, then capitalize on the resulting instability to complete a reversal to side control top. The escape demands reading weight distribution patterns and committing fully to the chosen escape direction rather than making half-hearted attempts that waste energy and telegraph your intentions to the rider. Every moment spent passively under cross body pressure allows the rider to advance toward back control, so urgency balanced with technical precision is the hallmark of successful execution.
 
 **From Position**: [[Positions/Cross Body Ride]] (Bottom)
+
+**Other side**: [[Transitions/Escape from Cross Body Ride/Defender|Escape from Cross Body Ride as the defender]] · **Both sides**: [[Transitions/Escape from Cross Body Ride|Escape from Cross Body Ride]]
 
 </section>
 

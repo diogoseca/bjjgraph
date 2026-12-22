@@ -191,7 +191,8 @@ description: "Learn to execute the Z-Guard to Half Guard transition as the botto
       "thumbnailUrl": "https://i.ytimg.com/vi/K7U2uBUfq-c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/K7U2uBUfq-c",
       "url": "https://www.youtube.com/watch?v=K7U2uBUfq-c",
-      "duration": "PT128S"
+      "duration": "PT128S",
+      "uploadDate": "2022-05-17T17:16:34-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Learn to execute the Z-Guard to Half Guard transition as the botto
 As the bottom player executing the Z-Guard to Half Guard transition, your primary objective is to withdraw your knee shield while maintaining positional integrity and immediately establishing an offensive half guard position. This requires coordinating the knee shield retraction with underhook acquisition, hip angle preservation, and immediate sweep threatening to prevent the top player from capitalizing on the momentary vulnerability. The transition transforms your game from distance-management defense into close-range underhook offense, opening access to the full half guard sweeping arsenal including old school sweeps, plan B sweeps, and back takes that are unavailable when the knee shield creates separation.
 
 **From Position**: [[Positions/Z-Guard]] (Bottom)
+
+**Other side**: [[Transitions/Z-Guard to Half Guard/Defender|Z-Guard to Half Guard as the defender]] · **Both sides**: [[Transitions/Z-Guard to Half Guard|Z-Guard to Half Guard]]
 
 </section>
 

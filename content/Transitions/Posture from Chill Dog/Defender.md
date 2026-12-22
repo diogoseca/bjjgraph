@@ -165,7 +165,8 @@ description: "Posture from Chill Dog (defender): Keep the opposing hand on the m
       "thumbnailUrl": "https://i.ytimg.com/vi/dHanNAj6B80/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dHanNAj6B80",
       "url": "https://www.youtube.com/watch?v=dHanNAj6B80",
-      "duration": "PT38S"
+      "duration": "PT38S",
+      "uploadDate": "2023-09-11T08:25:46-07:00"
     }
   ]
 }
@@ -188,6 +189,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 If the high control opens, switch to guard retention with an inside shoulder frame and hip movement that returns a knee. Do not chase the head while the top player advances chest pressure into the space left by the falling leg.
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Chill Dog]] (Top)
+
+**Other side**: [[Transitions/Posture from Chill Dog/Attacker|Posture from Chill Dog as the attacker]] · **Both sides**: [[Transitions/Posture from Chill Dog|Posture from Chill Dog]]
 
 </section>
 

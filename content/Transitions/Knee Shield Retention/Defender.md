@@ -171,7 +171,8 @@ description: "How to defeat Knee Shield Retention in BJJ. Recognition cues, pass
       "thumbnailUrl": "https://i.ytimg.com/vi/Y815hmtzGZA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Y815hmtzGZA",
       "url": "https://www.youtube.com/watch?v=Y815hmtzGZA",
-      "duration": "PT29S"
+      "duration": "PT29S",
+      "uploadDate": "2021-09-18T04:01:14-07:00"
     },
     {
       "@type": "VideoObject",
@@ -181,7 +182,8 @@ description: "How to defeat Knee Shield Retention in BJJ. Recognition cues, pass
       "thumbnailUrl": "https://i.ytimg.com/vi/yj_6xcl2emA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yj_6xcl2emA",
       "url": "https://www.youtube.com/watch?v=yj_6xcl2emA",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2022-08-22T14:49:13-07:00"
     },
     {
       "@type": "VideoObject",
@@ -191,7 +193,8 @@ description: "How to defeat Knee Shield Retention in BJJ. Recognition cues, pass
       "thumbnailUrl": "https://i.ytimg.com/vi/MvsgiCFdQPA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MvsgiCFdQPA",
       "url": "https://www.youtube.com/watch?v=MvsgiCFdQPA",
-      "duration": "PT115S"
+      "duration": "PT115S",
+      "uploadDate": "2023-09-07T09:39:21-07:00"
     }
   ]
 }
@@ -206,6 +209,8 @@ description: "How to defeat Knee Shield Retention in BJJ. Recognition cues, pass
 As the top player facing Knee Shield Retention, your goal is to systematically dismantle the bottom player's defensive framework by collapsing the shield, establishing dominant grips, and advancing past their guard structure. The knee shield creates a structural barrier that prevents you from consolidating chest-to-chest pressure, so your strategy must address both the physical shield and the accompanying grip fighting that supports it. Success requires patience, methodical pressure application, and the ability to switch between multiple passing strategies based on how the bottom player adjusts their retention. Rushing directly into the shield wastes energy and creates sweep opportunities for the bottom player.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Knee Shield Retention/Attacker|Knee Shield Retention as the attacker]] · **Both sides**: [[Transitions/Knee Shield Retention|Knee Shield Retention]]
 
 </section>
 

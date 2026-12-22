@@ -157,7 +157,8 @@ description: "Complete guide to preventing clinch breaks in BJJ. Learn grip main
       "thumbnailUrl": "https://i.ytimg.com/vi/JInuxUGuJ0g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JInuxUGuJ0g",
       "url": "https://www.youtube.com/watch?v=JInuxUGuJ0g",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2019-03-03T11:14:24-08:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Complete guide to preventing clinch breaks in BJJ. Learn grip main
 Defending against the clinch break means maintaining your clinch control when your opponent attempts to create separation and disengage to standing distance. As the clinch controller, your objective is to keep the engagement at close range where your superior grips, head position, and body pressure give you access to takedowns, throws, and other offensive transitions. The defender must read the precursors to a break attempt, including grip stripping, frame creation, and backward weight shifts, and preemptively counter these actions before full separation occurs. Successful defense relies on maintaining at least one strong anchor point on the opponent at all times, following their movement with immediate forward pressure, and having counter-attacks ready that capitalize on the mechanical vulnerabilities inherent in the break attempt. The best clinch defenders turn their opponent's escape attempts into offensive opportunities through well-timed snap-downs, level changes, and grip transitions.
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Bottom)
+
+**Other side**: [[Transitions/Break Clinch/Attacker|Break Clinch as the attacker]] · **Both sides**: [[Transitions/Break Clinch|Break Clinch]]
 
 </section>
 

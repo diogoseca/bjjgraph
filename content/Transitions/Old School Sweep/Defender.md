@@ -179,7 +179,8 @@ description: "Complete guide to defending the Old School Sweep from half guard t
       "thumbnailUrl": "https://i.ytimg.com/vi/3CM7prP1kzc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3CM7prP1kzc",
       "url": "https://www.youtube.com/watch?v=3CM7prP1kzc",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2018-07-19T15:00:50-07:00"
     }
   ]
 }
@@ -194,6 +195,8 @@ description: "Complete guide to defending the Old School Sweep from half guard t
 Defending the Old School Sweep requires immediate recognition of the sweep threat and systematic application of counter-pressure from the top position. As the top player caught in lockdown, your primary defensive tools are the whizzer, crossface shoulder pressure, and wide base positioning with your free leg. The defender must prevent the bottom player from combining all three sweep controls—lockdown tension, deep underhook, and head control—while systematically working to neutralize each element individually. Success depends on maintaining heavy hip pressure to prevent the sweeper from angling to their side, posting the free leg wide for maximum base stability, and timing your defensive adjustments to the sweeper's initiation rather than reacting after the sweep is already in motion. Understanding when to accept position and counter versus when to fight to maintain top control is critical for energy-efficient defense.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Old School]] (Bottom)
+
+**Other side**: [[Transitions/Old School Sweep/Attacker|Old School Sweep as the attacker]] · **Both sides**: [[Transitions/Old School Sweep|Old School Sweep]]
 
 </section>
 

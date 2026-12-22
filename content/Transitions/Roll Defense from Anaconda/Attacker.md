@@ -192,6 +192,8 @@ As the person caught in anaconda control, executing the Roll Defense requires pr
 
 **From Position**: [[Positions/Anaconda Control]] (Bottom)
 
+**Other side**: [[Transitions/Roll Defense from Anaconda/Defender|Roll Defense from Anaconda as the defender]] · **Both sides**: [[Transitions/Roll Defense from Anaconda|Roll Defense from Anaconda]]
+
 </section>
 
 

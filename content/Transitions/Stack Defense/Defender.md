@@ -157,7 +157,8 @@ description: "How to maintain and complete your stack pass against an opponent's
       "thumbnailUrl": "https://i.ytimg.com/vi/X29_Z3lkVTU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/X29_Z3lkVTU",
       "url": "https://www.youtube.com/watch?v=X29_Z3lkVTU",
-      "duration": "PT150S"
+      "duration": "PT150S",
+      "uploadDate": "2018-10-28T09:01:27-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "How to maintain and complete your stack pass against an opponent's
 As the top player attempting to complete a stack pass against an opponent who is implementing stack defense, your challenge is to maintain forward pressure, neutralize their frames, prevent their hip escapes, and consolidate a passing position. The stack passer must understand that the guard player's defensive sequence follows a predictable pattern: frames first, then hip escape, then guard recovery. By disrupting any link in this chain, you can complete your pass. Your primary weapons are sustained pressure to limit their mobility, grip control to prevent frame establishment, and directional changes to exploit the angles they create during hip escapes. Understanding the defender's perspective means recognizing their defensive patterns and having prepared counters for each stage of their escape sequence.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/Stack Defense/Attacker|Stack Defense as the attacker]] · **Both sides**: [[Transitions/Stack Defense|Stack Defense]]
 
 </section>
 

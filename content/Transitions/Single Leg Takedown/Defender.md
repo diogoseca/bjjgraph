@@ -165,7 +165,8 @@ description: "How to defend against Single Leg Takedown in BJJ. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/KT91bdZtBU4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KT91bdZtBU4",
       "url": "https://www.youtube.com/watch?v=KT91bdZtBU4",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2021-06-22T16:01:08-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against Single Leg Takedown in BJJ. Recognition cues
 Defending the Single Leg Takedown requires a layered defensive framework that begins well before the opponent captures your leg. The first and most effective line of defense is prevention through proper stance, distance management, and recognition of pre-attack cues that telegraph the shot. When prevention fails and the opponent secures your leg, the defensive priority shifts to denying them finishing mechanics by controlling their head position, establishing a strong whizzer, and keeping your hips squared rather than allowing them to corner you. The critical principle is that every second you remain standing with your leg captured, the opponent gains momentum toward completion - so your defensive response must be immediate and decisive rather than passive. Effective single leg defense integrates wrestling-based sprawl mechanics with BJJ-specific options including guillotine counters and tactical guard pulls that convert a defensive situation into an offensive one. Understanding the attacker's finishing sequences allows you to anticipate their next adjustment and preemptively deny it, turning defense into a proactive exchange where you dictate the outcome rather than simply reacting to their pressure.
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Top)
+
+**Other side**: [[Transitions/Single Leg Takedown/Attacker|Single Leg Takedown as the attacker]] · **Both sides**: [[Transitions/Single Leg Takedown|Single Leg Takedown]]
 
 </section>
 

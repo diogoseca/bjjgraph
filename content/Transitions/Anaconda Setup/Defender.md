@@ -173,7 +173,8 @@ description: "How to defend against Anaconda Setup in BJJ. Recognition cues, def
       "thumbnailUrl": "https://i.ytimg.com/vi/s94GexEkoQ0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/s94GexEkoQ0",
       "url": "https://www.youtube.com/watch?v=s94GexEkoQ0",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2019-07-18T07:15:57-07:00"
     }
   ]
 }
@@ -192,6 +193,8 @@ The defensive hierarchy against the Anaconda Setup follows a clear sequence: fir
 Successful defense depends on maintaining composure and avoiding the common panic response of pulling straight back or lifting your head, both of which accelerate the attacker's setup. Instead, the defender should work methodically through tactical options including sitting back to guard, circling away from the choking arm, or standing up to neutralize the front headlock entirely. Each defensive option carries specific timing requirements and risks that must be weighed against the urgency of the situation.
 
 **Opponent's Starting Position**: [[Positions/Front Headlock]] (Top)
+
+**Other side**: [[Transitions/Anaconda Setup/Attacker|Anaconda Setup as the attacker]] · **Both sides**: [[Transitions/Anaconda Setup|Anaconda Setup]]
 
 </section>
 

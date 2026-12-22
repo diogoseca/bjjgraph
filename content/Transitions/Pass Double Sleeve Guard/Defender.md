@@ -157,7 +157,8 @@ description: "Complete defensive guide for retaining Double Sleeve Guard against
       "thumbnailUrl": "https://i.ytimg.com/vi/7oc84ycyXM8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7oc84ycyXM8",
       "url": "https://www.youtube.com/watch?v=7oc84ycyXM8",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2023-12-22T11:39:16-08:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Complete defensive guide for retaining Double Sleeve Guard against
 As the defender in Double Sleeve Guard, your objective is to maintain your bilateral sleeve control and active foot positioning to prevent the top player from advancing to side control. Your guard structure depends on the integrated system of sleeve grips and foot frames working together — if either component is compromised, your defensive capability degrades rapidly. The key defensive principle is early recognition of the passer's intentions through their grip fighting patterns and body positioning. Every guard pass attempt creates an offensive opportunity for you, as the passer must commit weight and position to advance. By reading their passing direction early and maintaining grip tension, you can redirect their momentum into sweeps or transition to stronger guard configurations. Your primary weapons are grip retention, active feet that follow the passer's movement, and the ability to transition between double sleeve, spider guard, and lasso guard fluidly based on how the passer approaches.
 
 **Opponent's Starting Position**: [[Positions/Double Sleeve Guard]] (Top)
+
+**Other side**: [[Transitions/Pass Double Sleeve Guard/Attacker|Pass Double Sleeve Guard as the attacker]] · **Both sides**: [[Transitions/Pass Double Sleeve Guard|Pass Double Sleeve Guard]]
 
 </section>
 

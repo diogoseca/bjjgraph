@@ -157,7 +157,8 @@ description: "How to defend against Butterfly Pass in BJJ. Recognition cues, def
       "thumbnailUrl": "https://i.ytimg.com/vi/ADwKEjvhX-U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ADwKEjvhX-U",
       "url": "https://www.youtube.com/watch?v=ADwKEjvhX-U",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-01-19T12:43:40-08:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "How to defend against Butterfly Pass in BJJ. Recognition cues, def
 Defending the butterfly pass requires understanding the passer's sequential pressure system and disrupting it before hooks are neutralized. As the butterfly guard player, your defensive framework centers on maintaining upright posture, keeping hooks active with constant elevator pressure, and controlling the passer's upper body to prevent them from establishing the forward pressure that enables hook clearing. The defender holds a significant structural advantage when butterfly guard is properly maintained - inside position via hooks, superior leverage geometry, and multiple offensive threats that force the passer to divide attention between passing and defending sweeps. Effective defense is not purely reactive. The best butterfly guard retention combines proactive grip fighting to prevent the passer from establishing dominant controls with immediate counter-attacks whenever the passer commits weight to clearing a hook. Each passing attempt creates a brief window where the passer's base is compromised by the weight shift required to flatten a hook, and a prepared defender can exploit these windows with sweeps, back takes, or transitions to X-Guard and deep half guard. The goal is to make the passer pay a positional cost for every passing attempt, creating a dilemma where committing to the pass exposes them to counter-attacks.
 
 **Opponent's Starting Position**: [[Positions/Butterfly Guard]] (Top)
+
+**Other side**: [[Transitions/Butterfly Pass/Attacker|Butterfly Pass as the attacker]] · **Both sides**: [[Transitions/Butterfly Pass|Butterfly Pass]]
 
 </section>
 

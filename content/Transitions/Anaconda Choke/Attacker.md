@@ -185,7 +185,8 @@ description: "How to execute Anaconda Choke in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/RbkOnRb2lvA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RbkOnRb2lvA",
       "url": "https://www.youtube.com/watch?v=RbkOnRb2lvA",
-      "duration": "PT48S"
+      "duration": "PT48S",
+      "uploadDate": "2017-04-05T21:13:13-07:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ The technique typically emerges from front headlock positions, turtle attacks, o
 Strategically, the anaconda excels when opponents shoot takedowns or turn into you from turtle. The arm-in configuration makes the choke extremely difficult to defend once locked because the trapped arm actually reinforces the choking mechanism rather than creating space for escape. Understanding when to commit to the finish versus maintaining control position is crucial for high-percentage success.
 
 **From Position**: [[Positions/Front Headlock]] (Top)
+
+**Other side**: [[Transitions/Anaconda Choke/Defender|Anaconda Choke as the defender]] · **Both sides**: [[Transitions/Anaconda Choke|Anaconda Choke]]
 
 </section>
 

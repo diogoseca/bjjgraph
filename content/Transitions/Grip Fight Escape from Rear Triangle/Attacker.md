@@ -186,6 +186,8 @@ As the person executing the grip fight escape, you are caught in rear triangle b
 
 **From Position**: [[Positions/Triangle Control/Rear Triangle]] (Bottom)
 
+**Other side**: [[Transitions/Grip Fight Escape from Rear Triangle/Defender|Grip Fight Escape from Rear Triangle as the defender]] · **Both sides**: [[Transitions/Grip Fight Escape from Rear Triangle|Grip Fight Escape from Rear Triangle]]
+
 </section>
 
 

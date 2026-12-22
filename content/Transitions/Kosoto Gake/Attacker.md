@@ -186,7 +186,8 @@ description: "How to execute Kosoto Gake in BJJ. Attacking perspective with setu
       "thumbnailUrl": "https://i.ytimg.com/vi/8b6kY4s4zH4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8b6kY4s4zH4",
       "url": "https://www.youtube.com/watch?v=8b6kY4s4zH4",
-      "duration": "PT94S"
+      "duration": "PT94S",
+      "uploadDate": "2020-09-13T21:00:02-07:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ description: "How to execute Kosoto Gake in BJJ. Attacking perspective with setu
 Kosoto Gake is a fundamental standing technique where you reap your opponent's weighted rear leg from the outside while pulling their upper body backward, driving them directly to the mat and into your side control. The technique excels as a low-risk, high-reward entry to groundwork because it requires minimal explosive athleticism compared to hip throws or sacrifice throws. The key mechanical insight is that Kosoto Gake functions as a force couple: your upper body grips generate backward rotational momentum while your reaping leg eliminates the structural support beneath their center of gravity. When these two forces coordinate properly, even a physically weaker practitioner can complete the throw against a larger opponent. The technique is particularly effective against opponents who adopt defensive stances with rearward weight distribution, making it an excellent counter to backward movement and a reliable chain option when other takedown attempts are defended.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Kosoto Gake/Defender|Kosoto Gake as the defender]] · **Both sides**: [[Transitions/Kosoto Gake|Kosoto Gake]]
 
 </section>
 

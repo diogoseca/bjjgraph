@@ -160,6 +160,8 @@ As the defender (top player) facing the Sweep from Z-Guard, your primary objecti
 
 **Opponent's Starting Position**: [[Positions/Z-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Sweep from Z-Guard/Attacker|Sweep from Z-Guard as the attacker]] · **Both sides**: [[Transitions/Sweep from Z-Guard|Sweep from Z-Guard]]
+
 </section>
 
 

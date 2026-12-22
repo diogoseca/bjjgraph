@@ -185,7 +185,8 @@ description: "Learn to finish the outside heel hook from cross ashi-garami. Step
       "thumbnailUrl": "https://i.ytimg.com/vi/tLcHN042w48/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tLcHN042w48",
       "url": "https://www.youtube.com/watch?v=tLcHN042w48",
-      "duration": "PT85S"
+      "duration": "PT85S",
+      "uploadDate": "2022-04-03T17:59:19-07:00"
     }
   ]
 }
@@ -201,6 +202,8 @@ Attacking the outside heel hook from cross ashi-garami requires precise coordina
 
 **From Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Top)
 
+
+**Other side**: [[Submissions/Outside Heel Hook/from Cross Ashi-Garami/Defender|Outside Heel Hook from Cross Ashi-Garami as the defender]] · **Both sides**: [[Submissions/Outside Heel Hook/from Cross Ashi-Garami|Outside Heel Hook from Cross Ashi-Garami]]
 
 </section>
 

@@ -173,7 +173,8 @@ description: "Defend the S Mount Armbar Setup in BJJ. Recognition cues, escape t
       "thumbnailUrl": "https://i.ytimg.com/vi/meDYJ0EYSgw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/meDYJ0EYSgw",
       "url": "https://www.youtube.com/watch?v=meDYJ0EYSgw",
-      "duration": "PT19S"
+      "duration": "PT19S",
+      "uploadDate": "2016-01-18T14:33:56-08:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "Defend the S Mount Armbar Setup in BJJ. Recognition cues, escape t
       "thumbnailUrl": "https://i.ytimg.com/vi/OST6zx03rik/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OST6zx03rik?start=98",
       "url": "https://www.youtube.com/watch?v=OST6zx03rik",
-      "duration": "PT268S"
+      "duration": "PT268S",
+      "uploadDate": "2021-04-09T08:00:09-07:00"
     }
   ]
 }
@@ -198,6 +200,8 @@ description: "Defend the S Mount Armbar Setup in BJJ. Recognition cues, escape t
 Defending the S Mount Armbar Setup requires recognizing the transition from positional control to submission attack and disrupting it during the narrow window of opportunity. As the defender, you are already in S Mount bottom - one of BJJ's most compromised positions - and your opponent is now converting that positional dominance into a direct armbar threat. The critical defensive insight is that the transition from S Mount to armbar control creates a brief moment of reduced stability as the attacker shifts weight and commits to the fall-back. This window is your primary escape opportunity. Successful defense demands keeping the trapped arm bent, timing defensive actions to the transition moment, and creating enough disruption to prevent the attacker from establishing full armbar control.
 
 **Opponent's Starting Position**: [[Positions/Mount/S Mount]] (Top)
+
+**Other side**: [[Transitions/S Mount Armbar Setup/Attacker|S Mount Armbar Setup as the attacker]] · **Both sides**: [[Transitions/S Mount Armbar Setup|S Mount Armbar Setup]]
 
 </section>
 

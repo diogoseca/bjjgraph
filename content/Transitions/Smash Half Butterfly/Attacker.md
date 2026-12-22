@@ -191,7 +191,8 @@ description: "Execute the Smash Half Butterfly pass with systematic pressure to 
       "thumbnailUrl": "https://i.ytimg.com/vi/TaiXKQlwj3g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TaiXKQlwj3g",
       "url": "https://www.youtube.com/watch?v=TaiXKQlwj3g",
-      "duration": "PT153S"
+      "duration": "PT153S",
+      "uploadDate": "2023-03-11T05:09:07-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Execute the Smash Half Butterfly pass with systematic pressure to 
 As the attacker executing the Smash Half Butterfly, your objective is to use heavy pressure and precise weight distribution to render the bottom player's butterfly hook mechanically ineffective. This approach prioritizes patient, grinding advancement over explosive movement. You must establish dominant upper body control first, then systematically drive your weight onto the hook side while maintaining base against sweep attempts. The technique demands understanding of how the butterfly hook generates leverage and how to position your body to negate that leverage through pressure angles and hip placement. Success comes from methodical progression through each phase rather than rushing to clear the hook.
 
 **From Position**: [[Positions/Butterfly Guard/Half Butterfly]] (Top)
+
+**Other side**: [[Transitions/Smash Half Butterfly/Defender|Smash Half Butterfly as the defender]] · **Both sides**: [[Transitions/Smash Half Butterfly|Smash Half Butterfly]]
 
 </section>
 

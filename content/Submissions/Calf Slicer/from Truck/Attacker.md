@@ -191,7 +191,8 @@ description: "How to execute Calf Slicer from Truck in BJJ. Attacking perspectiv
       "thumbnailUrl": "https://i.ytimg.com/vi/DvPs-12-APM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DvPs-12-APM",
       "url": "https://www.youtube.com/watch?v=DvPs-12-APM",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2026-03-02T12:34:50-08:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ The Calf Slicer from Truck is a high-level compression submission that targets t
 
 **From Position**: [[Positions/Twister Control/Truck]] (Top)
 
+
+**Other side**: [[Submissions/Calf Slicer/from Truck/Defender|Calf Slicer from Truck as the defender]] · **Both sides**: [[Submissions/Calf Slicer/from Truck|Calf Slicer from Truck]]
 
 </section>
 

@@ -157,7 +157,8 @@ description: "Defend the Deep Half Sweep in BJJ. Recognition cues, defensive cou
       "thumbnailUrl": "https://i.ytimg.com/vi/wZRvy4-ula4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wZRvy4-ula4",
       "url": "https://www.youtube.com/watch?v=wZRvy4-ula4",
-      "duration": "PT277S"
+      "duration": "PT277S",
+      "uploadDate": "2023-06-29T05:26:47-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Defend the Deep Half Sweep in BJJ. Recognition cues, defensive cou
 As the defender against the Deep Half Sweep, you are the top player in deep half guard who must prevent the bottom player from completing their hip elevation sweep. Your primary challenge is that the bottom player has already established a strong mechanical advantage through their deep underhook and positioning underneath your center of gravity. Successful defense requires early recognition of the sweep setup, disruption of the bottom player's angle creation, and either neutralizing the sweep threat to maintain position or countering to improve your position by passing their guard entirely. Understanding the sweep mechanics allows you to identify and attack the critical failure points in the bottom player's technique.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Deep Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Deep Half Sweep/Attacker|Deep Half Sweep as the attacker]] · **Both sides**: [[Transitions/Deep Half Sweep|Deep Half Sweep]]
 
 </section>
 

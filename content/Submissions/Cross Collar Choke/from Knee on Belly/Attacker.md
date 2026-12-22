@@ -191,7 +191,8 @@ description: "Learn how to attack with the cross collar choke from knee on belly
       "thumbnailUrl": "https://i.ytimg.com/vi/hfwzbS9va6M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hfwzbS9va6M",
       "url": "https://www.youtube.com/watch?v=hfwzbS9va6M",
-      "duration": "PT46S"
+      "duration": "PT46S",
+      "uploadDate": "2016-12-19T11:36:21-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn how to attack with the cross collar choke from knee on belly
       "thumbnailUrl": "https://i.ytimg.com/vi/7N0smA14MFU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7N0smA14MFU",
       "url": "https://www.youtube.com/watch?v=7N0smA14MFU",
-      "duration": "PT140S"
+      "duration": "PT140S",
+      "uploadDate": "2015-05-26T20:00:00-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Learn how to attack with the cross collar choke from knee on belly
       "thumbnailUrl": "https://i.ytimg.com/vi/bnHem44kqeA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bnHem44kqeA",
       "url": "https://www.youtube.com/watch?v=bnHem44kqeA",
-      "duration": "PT156S"
+      "duration": "PT156S",
+      "uploadDate": "2018-01-03T21:00:14-08:00"
     }
   ]
 }
@@ -227,6 +230,8 @@ Attacking with the cross collar choke from knee on belly requires precise coordi
 
 **From Position**: [[Positions/Knee on Belly]] (Top)
 
+
+**Other side**: [[Submissions/Cross Collar Choke/from Knee on Belly/Defender|Cross Collar Choke from Knee on Belly as the defender]] · **Both sides**: [[Submissions/Cross Collar Choke/from Knee on Belly|Cross Collar Choke from Knee on Belly]]
 
 </section>
 

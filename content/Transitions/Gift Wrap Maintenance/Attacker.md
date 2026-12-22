@@ -191,7 +191,8 @@ description: "Learn Gift Wrap Maintenance attacking techniques in BJJ. Master ar
       "thumbnailUrl": "https://i.ytimg.com/vi/TqKNr2lC7B0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TqKNr2lC7B0",
       "url": "https://www.youtube.com/watch?v=TqKNr2lC7B0",
-      "duration": "PT113S"
+      "duration": "PT113S",
+      "uploadDate": "2019-04-30T20:19:10-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Learn Gift Wrap Maintenance attacking techniques in BJJ. Master ar
 Maintaining the Gift Wrap from top demands continuous micro-adjustments rather than static holding. The attacker must manage multiple control points simultaneously—wrist grip on the trapped arm, arm threading angle, chest-to-back connection, hook depth, and hip pressure—while reading and preempting the opponent's escape attempts. Effective maintenance creates a stable platform from which every Gift Wrap submission and positional advance becomes available, making it the foundational skill for the entire Gift Wrap attacking system. The attacker who masters maintenance converts a fleeting positional advantage into a sustained submission machine, cycling between offensive threats and control resets until the opponent's defenses collapse under accumulated pressure.
 
 **From Position**: [[Positions/Gift Wrap]] (Top)
+
+**Other side**: [[Transitions/Gift Wrap Maintenance/Defender|Gift Wrap Maintenance as the defender]] · **Both sides**: [[Transitions/Gift Wrap Maintenance|Gift Wrap Maintenance]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "How to execute Turtle to Back Control in BJJ. Attacking perspectiv
       "thumbnailUrl": "https://i.ytimg.com/vi/gvFU2sS3fLE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gvFU2sS3fLE",
       "url": "https://www.youtube.com/watch?v=gvFU2sS3fLE",
-      "duration": "PT99S"
+      "duration": "PT99S",
+      "uploadDate": "2017-05-14T10:13:05-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute Turtle to Back Control in BJJ. Attacking perspectiv
 The Turtle to Back Control transition is a fundamental back-taking sequence that exploits the defensive turtle position's inherent vulnerability: back exposure. When an opponent assumes turtle to protect against pins or submissions, they surrender rear access, creating a high-percentage opportunity for the most dominant position in BJJ. This transition involves systematically breaking down the turtle structure through strategic grip placement, hip control, and body positioning to achieve full back control. The key to successful execution lies in understanding the top-down control progression: seatbelt first, hip block second, hooks last. Rushing any step dramatically reduces success rate. This technique forms the cornerstone of effective top turtle work and is essential for competitors at all levels, offering direct pathways to both dominant positioning and submission attacks from the back.
 
 **From Position**: [[Positions/Turtle]] (Top)
+
+**Other side**: [[Transitions/Turtle to Back Control/Defender|Turtle to Back Control as the defender]] · **Both sides**: [[Transitions/Turtle to Back Control|Turtle to Back Control]]
 
 </section>
 

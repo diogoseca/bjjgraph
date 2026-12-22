@@ -233,7 +233,10 @@ byte ratchet at once; `--set-floors --reason` moves one, `--update` never touche
 detector (PR only, via `e2e-full.yml`: a content edit legitimately moves it, so re-seed in the same
 PR with `validate:build-shape:update`) · `validate:seo`
 crawlable-surface ratchet · `validate:sitemap-dates` the built sitemap's `<lastmod>`: none after the
-built commit or the clock, ≥5 UTC days, ≥99% dated (both deploys, e2e-full) ·
+built commit or the clock, ≥5 UTC days, ≥99% dated; and `sitemap-index.xml`'s files, one per family
+(`regenerate:sitemaps`), add up to `sitemap.xml` (both deploys, e2e-full) ·
+`validate:internal-links` every internal link of the built site reaches a page it emitted, 0 dead
+(both deploys, e2e-full) ·
 `validate:headers` cache/security headers · `validate:redirect-limits` the built `_redirects`
 through an exact port of Cloudflare's parser (it loads 100 wildcard rules, and every rule after
 the first wildcard counts as one), plus the category table the middleware bundles and answers first;
@@ -252,6 +255,7 @@ walk, zero attempt-mass loss, no dead-end state — and it writes
 ruleset mask or is named in `tests/artifacts/ruleset_surfaces.json` with a reason ·
 `validate:flow` the FLOW selfcheck (adjoint vs finite differences) plus the content ratchet on
 `tests/artifacts/flow_validation_baseline.json` ·
+`validate:video-items`(`:built`) upload dates ·
 **`validate:claudemd`** this file's own char ratchet and reference integrity.
 
 **The corpus census.** Corpus sizes are hard-coded across specs as tripwires, on purpose. `tests/corpus_census.test.mjs` computes every one of them from the wire (~0.5s, no browser) and fails naming EVERY stale literal at once with `file:line` and `old -> new`; `npm run census:update` rewrites them. Mark a new literal with a trailing `// census:<key>` comment — the line must carry exactly one number outside strings, or the scan refuses it rather than guessing. **This runs in `test:units`, so it fires on a push to dev** — which is the whole point: a push to dev runs no Playwright, so before the census a content change met its stale e2e literals one at a time, a deploy later. That happened twice (v1.155.2, v1.158.1).
@@ -485,6 +489,7 @@ Numbers live where they are enforced, never in prose here — prose copies drift
 | `tests/artifacts/deploy_gate.json` | `tests/deploy_gate.test.mjs`, e2e-full's listing step, `posttest:curated` | one row per `@curated` test, with its tier and reason: a tag with no row fails, a row with no test fails, and so does a gate run whose passed tests are not exactly the rows; `tests/artifacts/deploy_gate_budget.json` holds the line, which both deploys' tripwire reads after the upload |
 | `tests/artifacts/wikilink_ambiguity_baseline.json` | `regenerate:md` | bare names no family decides; a new one fails, a cleared one fails `--all`; move with `--accept-ambiguity --reason` |
 | `tests/artifacts/question_length_baseline.json` | `validate:question-length` | playable questions over 70 characters: any other count fails, a fall too until locked; move with `--accept --reason` |
+| `tests/artifacts/video_items_baseline.json` | `validate:video-items` | dateless clips by id; built item floor; flag + `--reason` |
 
 **Suites own dedicated ports** (core :8133, gen :8127, share :8129, replay :8151), all with
 `reuseExistingServer:false`. A config that reuses another worktree's server tests *that worktree's*

@@ -191,7 +191,8 @@ description: "Step-by-step guide to finishing the Arm Triangle from Twister Side
       "thumbnailUrl": "https://i.ytimg.com/vi/yO920SUlJBI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yO920SUlJBI?start=141",
       "url": "https://www.youtube.com/watch?v=yO920SUlJBI",
-      "duration": "PT334S"
+      "duration": "PT334S",
+      "uploadDate": "2021-04-21T15:41:37-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Step-by-step guide to finishing the Arm Triangle from Twister Side
       "thumbnailUrl": "https://i.ytimg.com/vi/CuhFzPhwvQA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CuhFzPhwvQA",
       "url": "https://www.youtube.com/watch?v=CuhFzPhwvQA",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-10-28T08:00:07-07:00"
     }
   ]
 }
@@ -217,6 +219,8 @@ The Arm Triangle from Twister Side Control attacks the carotid arteries using th
 
 **From Position**: [[Positions/Twister Control/Twister Side Control]] (Top)
 
+
+**Other side**: [[Submissions/Arm Triangle/from Twister Side Control/Defender|Arm Triangle from Twister Side Control as the defender]] · **Both sides**: [[Submissions/Arm Triangle/from Twister Side Control|Arm Triangle from Twister Side Control]]
 
 </section>
 

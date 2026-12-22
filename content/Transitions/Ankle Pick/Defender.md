@@ -165,7 +165,8 @@ description: "How to defend against the Ankle Pick takedown in BJJ. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/2QWHX4NpMvs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2QWHX4NpMvs",
       "url": "https://www.youtube.com/watch?v=2QWHX4NpMvs",
-      "duration": "PT22S"
+      "duration": "PT22S",
+      "uploadDate": "2017-07-12T16:59:55-07:00"
     }
   ]
 }
@@ -182,6 +183,8 @@ Defending the Ankle Pick requires early recognition and decisive response before
 The defensive hierarchy against the ankle pick follows three stages: prevention through posture and grip denial, reaction through sprawl or foot retraction when the attack initiates, and recovery through guard pull or scramble if the attacker establishes their grip. Understanding which stage you are in determines your optimal response. Attempting a sprawl when the attacker already has a locked heel cup is far less effective than pulling guard to neutralize the takedown threat. Conversely, pulling guard preemptively when you could simply deny the collar tie wastes a positional opportunity. Reading the attack's progression accurately is the foundation of effective ankle pick defense.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Ankle Pick/Attacker|Ankle Pick as the attacker]] · **Both sides**: [[Transitions/Ankle Pick|Ankle Pick]]
 
 </section>
 

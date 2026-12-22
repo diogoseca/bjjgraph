@@ -159,7 +159,8 @@ description: "Guard Recovery from Zombie (defender): Keep a useful forearm betwe
       "thumbnailUrl": "https://i.ytimg.com/vi/lwwIfCAA7Zc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lwwIfCAA7Zc",
       "url": "https://www.youtube.com/watch?v=lwwIfCAA7Zc",
-      "duration": "PT207S"
+      "duration": "PT207S",
+      "uploadDate": "2023-02-23T05:00:36-08:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "Guard Recovery from Zombie (defender): Keep a useful forearm betwe
       "thumbnailUrl": "https://i.ytimg.com/vi/Xb4-phb4BhE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Xb4-phb4BhE",
       "url": "https://www.youtube.com/watch?v=Xb4-phb4BhE",
-      "duration": "PT251S"
+      "duration": "PT251S",
+      "uploadDate": "2016-10-12T08:11:50-07:00"
     }
   ]
 }
@@ -190,6 +192,8 @@ Retract the elbow toward your ribs through available space, stopping if the shou
 Move through available space with a stable base. Stop and release any trapped neck, shoulder or knee before changing direction; do not force a roll or stack to preserve the route.
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Zombie]] (Bottom)
+
+**Other side**: [[Transitions/Guard Recovery from Zombie/Attacker|Guard Recovery from Zombie as the attacker]] · **Both sides**: [[Transitions/Guard Recovery from Zombie|Guard Recovery from Zombie]]
 
 </section>
 

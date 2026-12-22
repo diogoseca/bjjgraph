@@ -165,7 +165,8 @@ description: "Complete defensive guide against sweeps from Standing Guard in BJJ
       "thumbnailUrl": "https://i.ytimg.com/vi/HbJrdjEZk-8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HbJrdjEZk-8?start=46",
       "url": "https://www.youtube.com/watch?v=HbJrdjEZk-8",
-      "duration": "PT310S"
+      "duration": "PT310S",
+      "uploadDate": "2022-08-23T18:14:44-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Complete defensive guide against sweeps from Standing Guard in BJJ
 Defending against sweeps from Standing Guard is essential for any practitioner who employs standing guard passing. The standing position offers significant passing advantages but creates inherent vulnerability to sweep attacks that exploit the elevated center of gravity and relatively narrow base. Effective defense requires anticipating sweep attempts before they develop, maintaining base width and weight distribution that resist off-balancing forces, and having immediate counter-responses prepared for each sweep variant. The defender must balance their passing objectives with constant awareness of sweep threats, developing the ability to address sweep mechanics early in their development rather than fighting fully committed sweep attempts. Understanding the attacker's grip requirements and force vectors allows the defender to disrupt sweep setups before they reach the point of execution, making early recognition and proactive grip fighting the most energy-efficient defensive strategy.
 
 **Opponent's Starting Position**: [[Positions/Standing Guard]] (Bottom)
+
+**Other side**: [[Transitions/Sweep from Standing Guard/Attacker|Sweep from Standing Guard as the attacker]] · **Both sides**: [[Transitions/Sweep from Standing Guard|Sweep from Standing Guard]]
 
 </section>
 

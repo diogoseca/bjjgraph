@@ -170,7 +170,8 @@ description: "Master Double Unders top position in BJJ. Dominant pressure passin
       "thumbnailUrl": "https://i.ytimg.com/vi/wBZrTpuXV50/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wBZrTpuXV50",
       "url": "https://www.youtube.com/watch?v=wBZrTpuXV50",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2022-06-01T13:28:30-07:00"
     }
   ]
 }
@@ -185,6 +186,8 @@ description: "Master Double Unders top position in BJJ. Dominant pressure passin
 Double Unders Top Position is a dominant pressure passing position where the top practitioner controls both of the bottom player's legs by threading their arms underneath, typically securing a grip behind the opponent's back or on their belt. This position represents a critical transition point in guard passing, offering exceptional control over the opponent's hip mobility and creating intense chest-to-chest pressure that makes guard retention extremely difficult. The position is characterized by the top player's ability to stack the opponent's weight onto their shoulders while controlling their legs, effectively neutralizing most guard recovery attempts and creating a crushing pressure that fatigues the defensive player rapidly.
 
 The Double Unders position excels at breaking down various open guard styles, particularly butterfly guard, half guard, and seated guards where the opponent's legs are elevated. By controlling both legs simultaneously, the passer eliminates the bottom player's ability to create effective frames or establish threatening guard positions. The crushing pressure and limited mobility make this an extremely fatiguing position for the defensive player, often forcing them into poor defensive decisions or creating opportunities for the pass to complete. High-level competitors frequently use this position as a pressure-passing gateway, transitioning smoothly to side control, mount, or back control depending on the opponent's defensive reactions. The position typically resolves within 20-45 seconds as the top player advances to a scoring position or the bottom player executes an escape to deep half guard or turtle.
+
+**Other side**: [[Positions/Double Unders/Bottom|Double Unders from the bottom]] · **Both sides**: [[Positions/Double Unders|Double Unders]]
 
 </section>
 

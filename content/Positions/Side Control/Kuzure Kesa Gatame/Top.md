@@ -171,7 +171,8 @@ description: "Offensive guide for controlling and attacking from modified scarf 
       "thumbnailUrl": "https://i.ytimg.com/vi/oXzrusNRq70/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oXzrusNRq70",
       "url": "https://www.youtube.com/watch?v=oXzrusNRq70",
-      "duration": "PT19S"
+      "duration": "PT19S",
+      "uploadDate": "2020-07-23T19:00:10-07:00"
     },
     {
       "@type": "VideoObject",
@@ -181,7 +182,8 @@ description: "Offensive guide for controlling and attacking from modified scarf 
       "thumbnailUrl": "https://i.ytimg.com/vi/TfNpVcekHGg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TfNpVcekHGg",
       "url": "https://www.youtube.com/watch?v=TfNpVcekHGg",
-      "duration": "PT120S"
+      "duration": "PT120S",
+      "uploadDate": "2020-01-07T12:07:34-08:00"
     }
   ]
 }
@@ -203,6 +205,8 @@ The fundamental structure of top Kuzure Kesa Gatame involves sitting beside the 
 What distinguishes Kuzure Kesa Gatame from other side control variations is the submission proximity it offers. While standard side control requires multiple transitions to create submission opportunities, Kuzure Kesa Gatame places you immediately in position to attack the isolated arm. This creates a tactical dilemma for the opponent: defending the submission threats requires specific arm positioning and tension that limits their ability to work escapes, while focusing on escapes creates openings for submissions. Skilled practitioners exploit this dilemma by flowing between submission attempts and position consolidation, never allowing the opponent to settle into effective defense.
 
 The position also serves a critical strategic role in competition and training scenarios. When opponents develop sophisticated defenses against standard side control, transitioning to Kuzure Kesa Gatame resets the control dynamic and presents them with a different set of problems to solve. The position is particularly effective against larger opponents, as the mechanical advantage of the arm isolation and the efficiency of the hip pressure allow smaller practitioners to control and submit bigger adversaries. Mastering this position—both its control mechanics and submission sequences—represents a significant milestone in developing a complete top game.
+
+**Other side**: [[Positions/Side Control/Kuzure Kesa Gatame/Bottom|Kuzure Kesa Gatame from the bottom]] · **Both sides**: [[Positions/Side Control/Kuzure Kesa Gatame|Kuzure Kesa Gatame]]
 
 </section>
 
@@ -289,12 +293,12 @@ The position also serves a critical strategic role in competition and training s
 
 
 **Else if opponent extends trapped arm attempting to create frame or push:**
-- Execute **[[Submissions/Far Side Armbar/Attacker|Far Side Armbar]]** → [[Positions/Armbar Control]] (Probability: 75%)
-- Execute **[[Submissions/Americana/Attacker|Americana]]** → [[Positions/Kimura Trap]] (Probability: 68%)
+- Execute **[[Submissions/Far Side Armbar|Far Side Armbar]]** → [[Positions/Armbar Control]] (Probability: 75%)
+- Execute **[[Submissions/Americana|Americana]]** → [[Positions/Kimura Trap]] (Probability: 68%)
 
 
 **Else if opponent bridges and attempts to roll you over posting leg:**
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 65%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 65%)
 - Execute **[[Transitions/Gift Wrap Control/Attacker|Gift Wrap Control]]** → [[Positions/Gift Wrap]] (Probability: 58%)
 
 

@@ -158,7 +158,8 @@ description: "Invisible Collar bottom perspective: Keep the elbow separated from
       "thumbnailUrl": "https://i.ytimg.com/vi/CHT81JnfD2Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CHT81JnfD2Q",
       "url": "https://www.youtube.com/watch?v=CHT81JnfD2Q",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2017-06-29T14:36:35-07:00"
     },
     {
       "@type": "VideoObject",
@@ -168,7 +169,8 @@ description: "Invisible Collar bottom perspective: Keep the elbow separated from
       "thumbnailUrl": "https://i.ytimg.com/vi/km9506KvIJg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/km9506KvIJg",
       "url": "https://www.youtube.com/watch?v=km9506KvIJg",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2023-10-28T14:48:42-07:00"
     }
   ]
 }
@@ -189,6 +191,8 @@ Hold the upper body close with the whole leg configuration rather than squeezing
 The collar is a leg-based posture-control configuration; it does not require a jacket collar or place the attacker behind the opponent. Neck-cleared arm isolation distinguishes the basic path from a high guard that still contains both arms. Avoid sustained neck compression, forced stacking, and foot pulling against a fixed knee. Agree on verbal taps and open both the hand and leg controls immediately on a stop signal.
 
 Use the reinforced leg connection to manage posture while an inside forearm prevents chest pressure from collapsing the space in front of you. If the partner starts to stack, release enough of the high clinch to recover safe frames instead of pulling the knees toward the head.
+
+**Other side**: [[Positions/Rubber Guard/Invisible Collar/Top|Invisible Collar from the top]] · **Both sides**: [[Positions/Rubber Guard/Invisible Collar|Invisible Collar]]
 
 </section>
 

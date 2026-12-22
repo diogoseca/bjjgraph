@@ -164,6 +164,8 @@ Successful defense requires proactive grip management rather than reactive grip 
 
 **Opponent's Starting Position**: [[Positions/Gogoplata Control]] (Top)
 
+**Other side**: [[Transitions/Hand Control to Extract/Attacker|Hand Control to Extract as the attacker]] · **Both sides**: [[Transitions/Hand Control to Extract|Hand Control to Extract]]
+
 </section>
 
 

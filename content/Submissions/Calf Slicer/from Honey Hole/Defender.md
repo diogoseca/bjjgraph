@@ -159,7 +159,8 @@ description: "Defend against the calf slicer from Honey Hole. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/UIaZYXwrDJM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UIaZYXwrDJM",
       "url": "https://www.youtube.com/watch?v=UIaZYXwrDJM",
-      "duration": "PT21S"
+      "duration": "PT21S",
+      "uploadDate": "2016-10-24T06:26:50-07:00"
     }
   ]
 }
@@ -175,6 +176,8 @@ Defending the calf slicer from Honey Hole requires immediate recognition of the 
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Honey Hole]] (Top)
 
+
+**Other side**: [[Submissions/Calf Slicer/from Honey Hole/Attacker|Calf Slicer from Honey Hole as the attacker]] · **Both sides**: [[Submissions/Calf Slicer/from Honey Hole|Calf Slicer from Honey Hole]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "Execute the Elbow Escape from Mount with systematic hip movement, 
       "thumbnailUrl": "https://i.ytimg.com/vi/KirbkTs_Bk4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KirbkTs_Bk4",
       "url": "https://www.youtube.com/watch?v=KirbkTs_Bk4",
-      "duration": "PT29S"
+      "duration": "PT29S",
+      "uploadDate": "2013-07-24T03:45:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Execute the Elbow Escape from Mount with systematic hip movement, 
       "thumbnailUrl": "https://i.ytimg.com/vi/pUZcLTWHAzk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pUZcLTWHAzk",
       "url": "https://www.youtube.com/watch?v=pUZcLTWHAzk",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2021-12-09T19:37:28-08:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Execute the Elbow Escape from Mount with systematic hip movement, 
 Executing the Elbow Escape from Mount requires systematic coordination of framing, hip movement, and knee insertion against an opponent applying heavy top pressure. The attacker (bottom player) must create and preserve incremental space through lateral hip escapes while maintaining defensive frames that prevent the top player from following and re-centering. Success demands patience, precise timing of each movement phase, and the discipline to chain small movements rather than relying on explosive strength. The fundamental sequence involves establishing a frame on the opponent's hip or thigh, executing a hip escape to create space, inserting the knee as a wedge, and recovering to half guard where offensive options become available. The escape rewards practitioners who treat each phase as a discrete checkpoint rather than rushing through a single continuous motion.
 
 **From Position**: [[Positions/Mount]] (Bottom)
+
+**Other side**: [[Transitions/Elbow Escape from Mount/Defender|Elbow Escape from Mount as the defender]] · **Both sides**: [[Transitions/Elbow Escape from Mount|Elbow Escape from Mount]]
 
 </section>
 

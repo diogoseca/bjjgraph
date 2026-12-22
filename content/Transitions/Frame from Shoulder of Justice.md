@@ -51,7 +51,8 @@ description: "Master framing from Shoulder of Justice in BJJ. Defensive guide to
       "thumbnailUrl": "https://i.ytimg.com/vi/__VUVYcI3uA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/__VUVYcI3uA",
       "url": "https://www.youtube.com/watch?v=__VUVYcI3uA",
-      "duration": "PT47S"
+      "duration": "PT47S",
+      "uploadDate": "2019-08-07T23:52:08-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master framing from Shoulder of Justice in BJJ. Defensive guide to
       "thumbnailUrl": "https://i.ytimg.com/vi/GFyuu8sAUtg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GFyuu8sAUtg",
       "url": "https://www.youtube.com/watch?v=GFyuu8sAUtg",
-      "duration": "PT127S"
+      "duration": "PT127S",
+      "uploadDate": "2023-06-04T22:02:34-07:00"
     }
   ]
 }

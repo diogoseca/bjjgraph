@@ -191,7 +191,8 @@ description: "How to execute Turtle to Truck in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/FR-0JbBzCPQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FR-0JbBzCPQ",
       "url": "https://www.youtube.com/watch?v=FR-0JbBzCPQ",
-      "duration": "PT126S"
+      "duration": "PT126S",
+      "uploadDate": "2025-09-30T06:15:54-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute Turtle to Truck in BJJ. Attacking perspective with 
 The transition to Truck is a fundamental movement within the 10th Planet Jiu-Jitsu system and modern no-gi grappling. When an opponent assumes the turtle position, the Truck offers a devastating alternative to traditional back takes, providing access to the Twister submission, various calf slicers, and back control options. The Truck position involves controlling the opponent's leg while maintaining a specific body configuration that creates the signature "truck" shape - hence the name. This transition is particularly effective because it exploits the turtle position's inherent vulnerability to leg attacks while the opponent focuses on defending their neck and preventing traditional back takes. The Truck serves as a gateway position within the larger Twister system, allowing the attacker to create multiple submission threats simultaneously. What makes this transition especially valuable is its ability to bypass traditional back defense protocols, as most practitioners are conditioned to defend against seat belt control rather than leg-based attacks from turtle. The success of this transition relies on timing, understanding weight distribution, and the ability to coordinate upper and lower body control simultaneously.
 
 **From Position**: [[Positions/Turtle]] (Top)
+
+**Other side**: [[Transitions/Turtle to Truck/Defender|Turtle to Truck as the defender]] · **Both sides**: [[Transitions/Turtle to Truck|Turtle to Truck]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "How to execute Standing up in Base from turtle bottom in BJJ. Step
       "thumbnailUrl": "https://i.ytimg.com/vi/onQvqp-HePo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/onQvqp-HePo",
       "url": "https://www.youtube.com/watch?v=onQvqp-HePo",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2018-07-10T06:48:22-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute Standing up in Base from turtle bottom in BJJ. Step
 The technical standup from base is a fundamental defensive movement that allows a grounded fighter to safely return to standing position while maintaining defensive posture and base. This essential skill bridges the gap between ground-based positions and standing engagement, providing both escape utility and offensive opportunity. The technique emphasizes proper weight distribution, frame creation, and sequential base-building to prevent opponent interference during the standup process. Understanding this movement is critical for guard retention, scramble navigation, and preventing opponents from consolidating top position control. The standup sequence involves establishing a stable posting base, creating distance through frames, and executing a coordinated hip elevation that brings you to your feet while maintaining defensive awareness. This technique serves as a gateway movement that connects various bottom positions to standing engagements, making it indispensable for complete positional fluency in Brazilian Jiu-Jitsu.
 
 **From Position**: [[Positions/Turtle]] (Bottom)
+
+**Other side**: [[Transitions/Standing up in Base/Defender|Standing up in Base as the defender]] · **Both sides**: [[Transitions/Standing up in Base|Standing up in Base]]
 
 </section>
 

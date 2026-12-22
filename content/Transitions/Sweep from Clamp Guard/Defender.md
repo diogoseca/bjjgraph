@@ -165,7 +165,8 @@ description: "Learn to defend and counter the Sweep from Clamp Guard. Recognitio
       "thumbnailUrl": "https://i.ytimg.com/vi/58LkTy6v3KQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/58LkTy6v3KQ",
       "url": "https://www.youtube.com/watch?v=58LkTy6v3KQ",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2020-10-23T16:27:04-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Learn to defend and counter the Sweep from Clamp Guard. Recognitio
 Defending the Sweep from Clamp Guard begins with recognizing that your compromised base from the arm trap makes you inherently vulnerable to directional sweeps. The primary defensive priority is maintaining your free arm as a dedicated posting point rather than committing it to extraction or attacks. Base width, hip positioning, and weight distribution become critical when only one arm is available for structural support. Understanding the sweep triggers — forward weight shift, free arm commitment, and posture changes — allows you to avoid the positions where the sweep becomes high-percentage. The most effective defense operates on two levels simultaneously: preventing the sweep through base management while actively working to extract the trapped arm and escape the clamp entirely.
 
 **Opponent's Starting Position**: [[Positions/Clamp Guard]] (Bottom)
+
+**Other side**: [[Transitions/Sweep from Clamp Guard/Attacker|Sweep from Clamp Guard as the attacker]] · **Both sides**: [[Transitions/Sweep from Clamp Guard|Sweep from Clamp Guard]]
 
 </section>
 

@@ -165,7 +165,8 @@ description: "Stack from Chill Dog (defender): Keep the opposing hand on the mat
       "thumbnailUrl": "https://i.ytimg.com/vi/dH6Cj-nv3vU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dH6Cj-nv3vU",
       "url": "https://www.youtube.com/watch?v=dH6Cj-nv3vU",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2020-03-28T09:10:34-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Stack from Chill Dog (defender): Keep the opposing hand on the mat
       "thumbnailUrl": "https://i.ytimg.com/vi/12F5eAkrS4s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/12F5eAkrS4s",
       "url": "https://www.youtube.com/watch?v=12F5eAkrS4s",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2008-05-14T15:23:20-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Stack from Chill Dog (defender): Keep the opposing hand on the mat
       "thumbnailUrl": "https://i.ytimg.com/vi/gFYyMkaMz34/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gFYyMkaMz34",
       "url": "https://www.youtube.com/watch?v=gFYyMkaMz34",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2022-05-30T14:32:49-07:00"
     }
   ]
 }
@@ -208,6 +211,8 @@ Move through available space with a stable base. Stop and release any trapped ne
 When the high connection must open, use a supported hip escape and a knee returning inside for guard retention. A forearm at the shoulder blocks a crossface and incoming chest pressure while you make that space.
 
 **Opponent's Starting Position**: [[Positions/Rubber Guard/Chill Dog]] (Top)
+
+**Other side**: [[Transitions/Stack from Chill Dog/Attacker|Stack from Chill Dog as the attacker]] · **Both sides**: [[Transitions/Stack from Chill Dog|Stack from Chill Dog]]
 
 </section>
 

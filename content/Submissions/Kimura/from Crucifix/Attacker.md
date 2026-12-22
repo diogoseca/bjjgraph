@@ -191,7 +191,8 @@ description: "Learn to attack with the Kimura from Crucifix. Step-by-step finish
       "thumbnailUrl": "https://i.ytimg.com/vi/e_PO61Eu1G8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/e_PO61Eu1G8",
       "url": "https://www.youtube.com/watch?v=e_PO61Eu1G8",
-      "duration": "PT44S"
+      "duration": "PT44S",
+      "uploadDate": "2018-03-22T06:01:30-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ The Kimura from Crucifix exploits the defining advantage of crucifix position: c
 
 **From Position**: [[Positions/Crucifix]] (Top)
 
+
+**Other side**: [[Submissions/Kimura/from Crucifix/Defender|Kimura from Crucifix as the defender]] · **Both sides**: [[Submissions/Kimura/from Crucifix|Kimura from Crucifix]]
 
 </section>
 

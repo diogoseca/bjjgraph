@@ -152,6 +152,8 @@ When your opponent attempts to turn and extract from your kneebar control, your 
 
 **Opponent's Starting Position**: [[Positions/Kneebar Control]] (Bottom)
 
+**Other side**: [[Transitions/Turn and Extract from Kneebar/Attacker|Turn and Extract from Kneebar as the attacker]] · **Both sides**: [[Transitions/Turn and Extract from Kneebar|Turn and Extract from Kneebar]]
+
 </section>
 
 

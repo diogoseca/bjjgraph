@@ -171,7 +171,8 @@ description: "Defend against being flattened from half guard bottom. Learn frame
       "thumbnailUrl": "https://i.ytimg.com/vi/N_TFrnd2RT0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/N_TFrnd2RT0",
       "url": "https://www.youtube.com/watch?v=N_TFrnd2RT0",
-      "duration": "PT122S"
+      "duration": "PT122S",
+      "uploadDate": "2023-05-24T16:09:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -181,7 +182,8 @@ description: "Defend against being flattened from half guard bottom. Learn frame
       "thumbnailUrl": "https://i.ytimg.com/vi/I05XdrbakZQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/I05XdrbakZQ",
       "url": "https://www.youtube.com/watch?v=I05XdrbakZQ",
-      "duration": "PT338S"
+      "duration": "PT338S",
+      "uploadDate": "2022-05-11T10:42:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -191,7 +193,8 @@ description: "Defend against being flattened from half guard bottom. Learn frame
       "thumbnailUrl": "https://i.ytimg.com/vi/ALhb8nFaFgA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ALhb8nFaFgA",
       "url": "https://www.youtube.com/watch?v=ALhb8nFaFgA",
-      "duration": "PT369S"
+      "duration": "PT369S",
+      "uploadDate": "2019-10-30T14:24:32-07:00"
     }
   ]
 }
@@ -206,6 +209,8 @@ description: "Defend against being flattened from half guard bottom. Learn frame
 As the bottom player in half guard, preventing your opponent from flattening you is arguably the single most important defensive skill in the position. Once your frames collapse and your back hits the mat with your opponent's chest on yours, your offensive options drop precipitously and your energy expenditure to recover skyrockets. The defense against flattening is not a single technique but a continuous process of frame maintenance, underhook fighting, and angle preservation that must be sustained throughout the entire half guard exchange. Understanding the top player's flattening sequence allows you to recognize the early warning signs and intervene before the process reaches the point of no return, where chest-to-chest contact eliminates your defensive structure.
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Half Guard to Flattened Half Guard/Attacker|Half Guard to Flattened Half Guard as the attacker]] · **Both sides**: [[Transitions/Half Guard to Flattened Half Guard|Half Guard to Flattened Half Guard]]
 
 </section>
 

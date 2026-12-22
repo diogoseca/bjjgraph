@@ -166,7 +166,8 @@ description: "How to defend against Uchi Mata in BJJ. Recognition cues, defensiv
       "thumbnailUrl": "https://i.ytimg.com/vi/0Fpw60A1_pw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0Fpw60A1_pw",
       "url": "https://www.youtube.com/watch?v=0Fpw60A1_pw",
-      "duration": "PT33S"
+      "duration": "PT33S",
+      "uploadDate": "2018-05-31T05:00:01-07:00"
     },
     {
       "@type": "VideoObject",
@@ -176,7 +177,8 @@ description: "How to defend against Uchi Mata in BJJ. Recognition cues, defensiv
       "thumbnailUrl": "https://i.ytimg.com/vi/lctx64XV6gE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lctx64XV6gE",
       "url": "https://www.youtube.com/watch?v=lctx64XV6gE",
-      "duration": "PT316S"
+      "duration": "PT316S",
+      "uploadDate": "2015-10-17T00:06:14-07:00"
     }
   ]
 }
@@ -194,6 +196,8 @@ description: "How to defend against Uchi Mata in BJJ. Recognition cues, defensiv
 Defending Uchi Mata requires early recognition and decisive action because once the thrower commits to full rotation with proper kuzushi, the throw becomes extremely difficult to stop. The defender's primary goal is to prevent the attacker from achieving the conditions necessary for the throw: close hip contact, forward off-balancing, and the inner thigh sweep. Effective defense begins long before the throw itself, starting with grip fighting to deny dominant grips and maintaining a posture that keeps your center of gravity low and your hips away from the attacker's hip line. Understanding the mechanical requirements of Uchi Mata allows you to systematically remove each element the attacker needs. If you can deny hip contact, the throw has no fulcrum. If you can prevent forward kuzushi, there is no weight to sweep. If you can read the entry early enough, you can counter-attack before the rotation develops. The most dangerous moment is when the attacker has already stepped in and begun rotating. At this stage, your options narrow to sprawling, posting, or attempting a counter-throw. Developing the ability to recognize Uchi Mata entries early, ideally during the kuzushi phase before the step-in, gives you the maximum number of defensive options and the best chance of maintaining or improving your position.
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Top)
+
+**Other side**: [[Transitions/Uchi Mata/Attacker|Uchi Mata as the attacker]] · **Both sides**: [[Transitions/Uchi Mata|Uchi Mata]]
 
 </section>
 

@@ -51,7 +51,8 @@ description: "Master the toe hold from Inside Ashi-Garami. Complete guide to gri
       "thumbnailUrl": "https://i.ytimg.com/vi/h3f04mxXQ8M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/h3f04mxXQ8M",
       "url": "https://www.youtube.com/watch?v=h3f04mxXQ8M",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2018-12-04T06:30:59-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the toe hold from Inside Ashi-Garami. Complete guide to gri
       "thumbnailUrl": "https://i.ytimg.com/vi/zsnGef5-N2g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zsnGef5-N2g",
       "url": "https://www.youtube.com/watch?v=zsnGef5-N2g",
-      "duration": "PT201S"
+      "duration": "PT201S",
+      "uploadDate": "2022-04-05T08:00:36-07:00"
     }
   ]
 }

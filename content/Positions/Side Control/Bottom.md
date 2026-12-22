@@ -172,7 +172,8 @@ description: "Master escaping Side Control Bottom in BJJ. Systematic defensive f
       "thumbnailUrl": "https://i.ytimg.com/vi/mBFVriM0ojQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mBFVriM0ojQ",
       "url": "https://www.youtube.com/watch?v=mBFVriM0ojQ",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2023-09-20T21:00:32-07:00"
     },
     {
       "@type": "VideoObject",
@@ -182,7 +183,8 @@ description: "Master escaping Side Control Bottom in BJJ. Systematic defensive f
       "thumbnailUrl": "https://i.ytimg.com/vi/Zw_QEoWDvcw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Zw_QEoWDvcw",
       "url": "https://www.youtube.com/watch?v=Zw_QEoWDvcw",
-      "duration": "PT82S"
+      "duration": "PT82S",
+      "uploadDate": "2020-07-07T13:51:57-07:00"
     },
     {
       "@type": "VideoObject",
@@ -192,7 +194,8 @@ description: "Master escaping Side Control Bottom in BJJ. Systematic defensive f
       "thumbnailUrl": "https://i.ytimg.com/vi/TPkmg7qRcSc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TPkmg7qRcSc",
       "url": "https://www.youtube.com/watch?v=TPkmg7qRcSc",
-      "duration": "PT127S"
+      "duration": "PT127S",
+      "uploadDate": "2021-12-09T13:02:17-08:00"
     }
   ]
 }
@@ -209,6 +212,8 @@ description: "Master escaping Side Control Bottom in BJJ. Systematic defensive f
 <section id="overview" class="content-section">
 
 Side Control Bottom is one of the most challenging defensive positions in Brazilian Jiu-Jitsu, where you are pinned on your back with your opponent's chest perpendicular to your torso, controlling your upper body and hips. This position represents a critical moment where effective defense can prevent submission and enable escape or guard recovery. Understanding the systematic approach to escaping side control is essential for all practitioners, as it directly impacts your ability to survive and counter dominant positions. The bottom player must focus on creating frames, generating space through hip movement, and systematically working toward guard recovery or escape while defending against constant submission threats. Success from this position requires technical precision, timing, patience, and the ability to recognize and exploit small windows of opportunity when the top player transitions or attacks. The defensive hierarchy prioritizes first preventing submissions, second preventing position advancement to mount or back, and third creating escape opportunities through systematic space creation and guard recovery sequences. The mechanical principle that makes side control escapes possible is the creation of space through hip movement combined with framing structures that prevent the opponent from following your movement. When you shrimp your hips away, you must simultaneously create a frame with your forearms against the opponent's shoulders or hips to prevent them from simply following your movement and maintaining the pin. The timing element is critical - attempts to escape when the opponent has stable base and settled weight will fail regardless of technique quality.
+
+**Other side**: [[Positions/Side Control/Top|Side Control from the top]] · **Both sides**: [[Positions/Side Control|Side Control]]
 
 </section>
 
@@ -301,7 +306,7 @@ Side Control Bottom is one of the most challenging defensive positions in Brazil
 <p class="section-subtitle">What should you do from Side Control (Bottom)?</p>
 
 **If opponent settles heavy chest pressure with tight crossface and hip control:**
-- Execute **[[Principles/Frames/Attacker|Frames]]** → [[Defensive frames established]] (Probability: 60%)
+- Execute **[[Principles/Frames|Frames]]** → Defensive frames established (Probability: 60%)
 - Execute **[[Transitions/Ghost Escape from Side Control/Attacker|Ghost Escape from Side Control]]** → [[Positions/Turtle]] (Probability: 35%)
 
 

@@ -165,7 +165,8 @@ description: "Defend against collar sleeve guard passes in BJJ. Learn grip reten
       "thumbnailUrl": "https://i.ytimg.com/vi/8nYx62htPrk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8nYx62htPrk",
       "url": "https://www.youtube.com/watch?v=8nYx62htPrk",
-      "duration": "PT162S"
+      "duration": "PT162S",
+      "uploadDate": "2020-01-12T06:30:28-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend against collar sleeve guard passes in BJJ. Learn grip reten
 From the guard player's perspective, defending against a direct collar sleeve guard pass requires maintaining active grip fighting, recognizing passing patterns early, and having multiple contingency responses when grips are broken. The primary defensive strategy centers on re-establishing broken grips before the passer can capitalize on the momentary structural advantage. When re-gripping is not possible, the defender must transition smoothly to alternative guard positions or execute counter-attacks during the narrow timing windows created by the passer's forward commitment. Understanding the passer's sequential approach allows you to identify the most effective intervention point in their passing chain.
 
 **Opponent's Starting Position**: [[Positions/Collar Sleeve Guard]] (Top)
+
+**Other side**: [[Transitions/Pass Collar Sleeve Guard/Attacker|Pass Collar Sleeve Guard as the attacker]] · **Both sides**: [[Transitions/Pass Collar Sleeve Guard|Pass Collar Sleeve Guard]]
 
 </section>
 

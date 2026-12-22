@@ -170,7 +170,8 @@ description: "Attacking perspective in reversed leg entanglement. Master control
       "thumbnailUrl": "https://i.ytimg.com/vi/UDqDce6ydrM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UDqDce6ydrM",
       "url": "https://www.youtube.com/watch?v=UDqDce6ydrM",
-      "duration": "PT1219S"
+      "duration": "PT1219S",
+      "uploadDate": "2022-01-15T16:55:10-08:00"
     }
   ]
 }
@@ -193,6 +194,8 @@ Offensive success in ushiro ashi-garami requires understanding how the reversed 
 The position frequently occurs in high-level no-gi competition when opponents attempt sophisticated ashi-garami escapes through inversion. Attackers who lack ushiro maintenance skills lose control entirely during these escape attempts, while those who have developed the position can maintain offensive pressure throughout the opponent's defensive movements. This technical knowledge gap often determines outcomes in leg entanglement exchanges between advanced practitioners.
 
 Control maintenance in ushiro ashi-garami requires constant adjustment to the opponent's escape efforts. Unlike more static positions, ushiro ashi-garami exists in a state of dynamic tension where both participants are moving through transitional sequences. The attacker must balance commitment to immediate submission attempts against readiness to follow further positional changes, maintaining offensive initiative throughout the scramble sequence.
+
+**Other side**: [[Positions/Ashi Garami/Ushiro Ashi-Garami/Bottom|Ushiro Ashi-Garami from the bottom]] · **Both sides**: [[Positions/Ashi Garami/Ushiro Ashi-Garami|Ushiro Ashi-Garami]]
 
 </section>
 
@@ -266,23 +269,23 @@ Control maintenance in ushiro ashi-garami requires constant adjustment to the op
 <p class="section-subtitle">What should you do from Ushiro Ashi-Garami (Top)?</p>
 
 **If opponent's inversion is shallow and leg clearing has not progressed significantly:**
-- Execute **[[Immediate Heel Hook Attempt/Attacker|Immediate Heel Hook Attempt]]** → [[game-over]] (Probability: 50%)
+- Execute **Immediate Heel Hook Attempt** → [[game-over]] (Probability: 50%)
 - Execute **[[Transitions/Estima Lock to Saddle/Attacker|Estima Lock to Saddle]]** → [[Positions/Ashi Garami/Saddle]] (Probability: 55%)
 
 
 **If opponent is actively rotating toward turtle with committed movement:**
 - Execute **[[Transitions/Follow to Back Control/Attacker|Follow to Back Control]]** → [[Positions/Back Control]] (Probability: 60%)
-- Execute **[[Ankle Lock During Transition/Attacker|Ankle Lock During Transition]]** → [[game-over]] (Probability: 45%)
+- Execute **Ankle Lock During Transition** → [[game-over]] (Probability: 45%)
 
 
 **If opponent has cleared outside leg and is working to clear inside leg:**
-- Execute **[[Immediate Saddle Transition/Attacker|Immediate Saddle Transition]]** → [[Positions/Ashi Garami/Saddle]] (Probability: 55%)
+- Execute **Immediate Saddle Transition** → [[Positions/Ashi Garami/Saddle]] (Probability: 55%)
 - Execute **[[Transitions/Return to Outside Ashi/Attacker|Return to Outside Ashi]]** → [[Positions/Ashi Garami/Outside Ashi-Garami]] (Probability: 50%)
 
 
 **If opponent is attempting counter-attack on attacker's legs:**
-- Execute **[[Accelerate Heel Hook Finish/Attacker|Accelerate Heel Hook Finish]]** → [[game-over]] (Probability: 50%)
-- Execute **[[Cross Ashi Defense/Attacker|Cross Ashi Defense]]** → [[Positions/Ashi Garami/Cross Ashi-Garami]] (Probability: 45%)
+- Execute **Accelerate Heel Hook Finish** → [[game-over]] (Probability: 50%)
+- Execute **Cross Ashi Defense** → [[Positions/Ashi Garami/Cross Ashi-Garami]] (Probability: 45%)
 
 
 

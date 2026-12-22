@@ -165,7 +165,8 @@ description: "Learn to defend the Double Sleeve to Spider Guard transition. Reco
       "thumbnailUrl": "https://i.ytimg.com/vi/wje0dLTWHlo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wje0dLTWHlo",
       "url": "https://www.youtube.com/watch?v=wje0dLTWHlo",
-      "duration": "PT247S"
+      "duration": "PT247S",
+      "uploadDate": "2020-03-29T19:42:24-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Learn to defend the Double Sleeve to Spider Guard transition. Reco
 As the defender against the Double Sleeve to Spider transition, your objective is to prevent the bottom player from upgrading their guard to spider guard, which would give them superior distance control and attacking options. The transition window—when their feet leave your hips to travel to your biceps—represents your best opportunity to strip grips, close distance, and initiate passing sequences. Recognizing the early indicators of this transition attempt allows you to act preemptively rather than reactively. Your defensive strategy centers on three options: preventing the transition by maintaining arm position and stripping grips, exploiting the transition window to advance position, or managing the partially-established spider guard if prevention fails.
 
 **Opponent's Starting Position**: [[Positions/Double Sleeve Guard]] (Bottom)
+
+**Other side**: [[Transitions/Double Sleeve to Spider/Attacker|Double Sleeve to Spider as the attacker]] · **Both sides**: [[Transitions/Double Sleeve to Spider|Double Sleeve to Spider]]
 
 </section>
 

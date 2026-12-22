@@ -157,7 +157,8 @@ description: "Learn to defend and prevent the reversal from flattened half guard
       "thumbnailUrl": "https://i.ytimg.com/vi/dOdO6xJ-TcU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dOdO6xJ-TcU",
       "url": "https://www.youtube.com/watch?v=dOdO6xJ-TcU",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2023-10-03T18:54:36-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Learn to defend and prevent the reversal from flattened half guard
 As the defender against this reversal, you are the top player in flattened half guard who must prevent the bottom player from achieving a positional reversal to side control. Your primary task is recognizing the underhook acquisition that precedes every reversal attempt and addressing it before the bottom player can combine the underhook with a committed bridge. Skilled bottom players will disguise reversal setups as frame recovery attempts, making early recognition essential. Your defensive strategy operates on two levels: preventing the prerequisites from being established, and maintaining base if the bridge is initiated. The most effective defense is proactive - denying the underhook through sustained shoulder pressure and hip positioning that keeps the bottom player truly flat. When prevention fails, your reactive defense depends on posting, hip sprawling, and potentially capitalizing on the failed attempt to advance to mount.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Flattened Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Reversal from Flattened Half Guard/Attacker|Reversal from Flattened Half Guard as the attacker]] · **Both sides**: [[Transitions/Reversal from Flattened Half Guard|Reversal from Flattened Half Guard]]
 
 </section>
 

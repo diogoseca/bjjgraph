@@ -51,7 +51,8 @@ description: "Standing Escape starts on top in Invisible Collar. Clear the high 
       "thumbnailUrl": "https://i.ytimg.com/vi/_sBB-O8fqP4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_sBB-O8fqP4",
       "url": "https://www.youtube.com/watch?v=_sBB-O8fqP4",
-      "duration": "PT114S"
+      "duration": "PT114S",
+      "uploadDate": "2020-08-16T21:00:09-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Standing Escape starts on top in Invisible Collar. Clear the high 
       "thumbnailUrl": "https://i.ytimg.com/vi/mBFVriM0ojQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mBFVriM0ojQ",
       "url": "https://www.youtube.com/watch?v=mBFVriM0ojQ",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2023-09-20T21:00:32-07:00"
     }
   ]
 }

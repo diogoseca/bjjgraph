@@ -185,7 +185,8 @@ description: "How to execute 50-50 Guard to Inside Ashi in BJJ. Attacking perspe
       "thumbnailUrl": "https://i.ytimg.com/vi/FBxL7t27d-Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FBxL7t27d-Q?start=56",
       "url": "https://www.youtube.com/watch?v=FBxL7t27d-Q",
-      "duration": "PT128S"
+      "duration": "PT128S",
+      "uploadDate": "2025-05-13T10:18:32-07:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ The technique requires understanding the precise moment when your opponent's gri
 This transition is particularly valuable against opponents who play defensive 50-50, hiding their heel and refusing to engage. By converting to inside ashi, you gain superior heel access, better control over their hip movement, and a direct pathway to submissions like straight ankle locks and heel hooks. The position also opens transitions to more advanced entanglements like honey hole or saddle that are difficult to access from standard 50-50.
 
 **From Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
+
+**Other side**: [[Transitions/50-50 Guard to Inside Ashi/Defender|50-50 Guard to Inside Ashi as the defender]] · **Both sides**: [[Transitions/50-50 Guard to Inside Ashi|50-50 Guard to Inside Ashi]]
 
 </section>
 

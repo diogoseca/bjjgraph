@@ -191,7 +191,8 @@ description: "Complete attacking guide for passing Double Sleeve Guard. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/_vUNYRbf-fo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_vUNYRbf-fo?start=30",
       "url": "https://www.youtube.com/watch?v=_vUNYRbf-fo",
-      "duration": "PT190S"
+      "duration": "PT190S",
+      "uploadDate": "2017-02-25T13:34:30-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Complete attacking guide for passing Double Sleeve Guard. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/eTYDVOtBAYg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eTYDVOtBAYg?start=24",
       "url": "https://www.youtube.com/watch?v=eTYDVOtBAYg",
-      "duration": "PT830S"
+      "duration": "PT830S",
+      "uploadDate": "2020-03-16T15:33:31-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Complete attacking guide for passing Double Sleeve Guard. Step-by-
 As the attacker passing Double Sleeve Guard, your primary objective is to systematically dismantle the guard player's bilateral sleeve control while maintaining posture and base. The pass requires a methodical approach: first neutralize the grips that give the guard player their control framework, then immediately establish your own controlling grips before they can recover. The critical insight is that the sleeve grips and foot placement work as an integrated system — breaking grips without addressing the feet, or vice versa, leaves the pass incomplete and the guard player can quickly reset. Your posture is your most important asset; every successful double sleeve sweep and submission entry requires breaking your posture forward, so maintaining upright alignment with hips back defeats the majority of the guard player's offensive threats before they begin.
 
 **From Position**: [[Positions/Double Sleeve Guard]] (Top)
+
+**Other side**: [[Transitions/Pass Double Sleeve Guard/Defender|Pass Double Sleeve Guard as the defender]] · **Both sides**: [[Transitions/Pass Double Sleeve Guard|Pass Double Sleeve Guard]]
 
 </section>
 

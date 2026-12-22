@@ -171,7 +171,8 @@ description: "How to defend against Leg Drag Pass in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/fO9mvIlh4Yw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fO9mvIlh4Yw",
       "url": "https://www.youtube.com/watch?v=fO9mvIlh4Yw",
-      "duration": "PT200S"
+      "duration": "PT200S",
+      "uploadDate": "2019-08-20T20:06:48-07:00"
     }
   ]
 }
@@ -186,6 +187,8 @@ description: "How to defend against Leg Drag Pass in BJJ. Recognition cues, defe
 Defending the leg drag pass requires early recognition and immediate action because this pass accelerates rapidly once the drag position is secured. The defender's primary challenge is that the leg drag removes one leg from the defensive equation by pinning it across the body, eliminating the guard retention structures that rely on bilateral leg coordination. Once the passer establishes chest pressure on the trapped leg and begins circling, escape becomes exponentially more difficult with each passing second. Effective defense therefore operates on a timeline: prevention before the drag is established, disruption during the drag motion, and recovery after the drag is partially or fully completed. The guard player must develop sensitivity to the early grip fighting sequences that precede a leg drag attempt and learn to address them before the passer commits to the drag. If prevention fails, the defender must immediately prioritize reconnecting their dragged leg to their centerline through hip movement, framing, and active foot positioning. The worst outcome is passively accepting the drag and allowing the passer to settle chest pressure without resistance. Even partial defensive success, such as inserting a knee shield to recover half guard, represents a significant positional improvement compared to conceding full side control or back exposure.
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Top)
+
+**Other side**: [[Transitions/Leg Drag Pass/Attacker|Leg Drag Pass as the attacker]] · **Both sides**: [[Transitions/Leg Drag Pass|Leg Drag Pass]]
 
 </section>
 

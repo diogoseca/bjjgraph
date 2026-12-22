@@ -149,7 +149,8 @@ description: "Learn to defend against the Seat Belt Peel Escape from top back co
       "thumbnailUrl": "https://i.ytimg.com/vi/MwxnveKrlxU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MwxnveKrlxU",
       "url": "https://www.youtube.com/watch?v=MwxnveKrlxU",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2022-05-04T09:41:18-07:00"
     },
     {
       "@type": "VideoObject",
@@ -159,7 +160,8 @@ description: "Learn to defend against the Seat Belt Peel Escape from top back co
       "thumbnailUrl": "https://i.ytimg.com/vi/eioeT2_os88/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eioeT2_os88",
       "url": "https://www.youtube.com/watch?v=eioeT2_os88",
-      "duration": "PT524S"
+      "duration": "PT524S",
+      "uploadDate": "2019-03-19T17:20:54-07:00"
     }
   ]
 }
@@ -174,6 +176,8 @@ description: "Learn to defend against the Seat Belt Peel Escape from top back co
 Defending the Seat Belt Peel Escape means maintaining your seat belt grip integrity from the top back control position while your opponent systematically attacks your hand connection. As the controlling player, you must recognize the specific grip-breaking mechanics of the peel escape and deploy appropriate counter-strategies that either reinforce your grip connection, punish the escape attempt with submission entries, or adjust your control configuration to render the peel ineffective. Understanding the defender perspective is essential because the peel escape exploits predictable grip weaknesses, and awareness of these vulnerabilities allows you to preemptively strengthen your control before the escape gains momentum.
 
 **Opponent's Starting Position**: [[Positions/Back Control/Seat Belt Control Back]] (Bottom)
+
+**Other side**: [[Transitions/Seat Belt Peel Escape/Attacker|Seat Belt Peel Escape as the attacker]] · **Both sides**: [[Transitions/Seat Belt Peel Escape|Seat Belt Peel Escape]]
 
 </section>
 

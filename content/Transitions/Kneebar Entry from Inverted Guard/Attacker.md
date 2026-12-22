@@ -185,7 +185,8 @@ description: "How to execute Kneebar Entry from Inverted Guard in BJJ. Attacking
       "thumbnailUrl": "https://i.ytimg.com/vi/4W6-SDBRPo4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4W6-SDBRPo4",
       "url": "https://www.youtube.com/watch?v=4W6-SDBRPo4",
-      "duration": "PT66S"
+      "duration": "PT66S",
+      "uploadDate": "2019-05-05T02:16:21-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ From a systematic perspective, the Kneebar Entry from Inverted Guard functions a
 The inverted nature of this entry makes it particularly effective in no-gi competition where the absence of gi grips means the top player cannot easily control your inverting motion. The technique gained prominence through modern leg lock systems that emphasize attacking from bottom positions against standing opponents, reversing traditional assumptions about who holds positional advantage.
 
 **From Position**: [[Positions/Inverted Guard]] (Bottom)
+
+**Other side**: [[Transitions/Kneebar Entry from Inverted Guard/Defender|Kneebar Entry from Inverted Guard as the defender]] · **Both sides**: [[Transitions/Kneebar Entry from Inverted Guard|Kneebar Entry from Inverted Guard]]
 
 </section>
 

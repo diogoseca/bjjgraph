@@ -143,7 +143,8 @@ description: "How to defend against Kneebar from Half Guard in BJJ. Recognition,
       "thumbnailUrl": "https://i.ytimg.com/vi/wBRG0fY94fs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wBRG0fY94fs",
       "url": "https://www.youtube.com/watch?v=wBRG0fY94fs",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2019-01-25T09:54:07-08:00"
     },
     {
       "@type": "VideoObject",
@@ -153,7 +154,8 @@ description: "How to defend against Kneebar from Half Guard in BJJ. Recognition,
       "thumbnailUrl": "https://i.ytimg.com/vi/NuWBh3LN-SY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NuWBh3LN-SY",
       "url": "https://www.youtube.com/watch?v=NuWBh3LN-SY",
-      "duration": "PT21S"
+      "duration": "PT21S",
+      "uploadDate": "2021-06-19T13:40:27-07:00"
     }
   ]
 }
@@ -169,6 +171,8 @@ Defending the kneebar from half guard requires early recognition and decisive ac
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Kneebar/from Half Guard/Attacker|Kneebar from Half Guard as the attacker]] · **Both sides**: [[Submissions/Kneebar/from Half Guard|Kneebar from Half Guard]]
 
 </section>
 

@@ -165,7 +165,8 @@ description: "Defend the guard pull from clinch in BJJ. Recognition cues, sprawl
       "thumbnailUrl": "https://i.ytimg.com/vi/HC0O_1S2r9g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HC0O_1S2r9g?start=34",
       "url": "https://www.youtube.com/watch?v=HC0O_1S2r9g",
-      "duration": "PT169S"
+      "duration": "PT169S",
+      "uploadDate": "2021-11-09T08:51:33-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend the guard pull from clinch in BJJ. Recognition cues, sprawl
 As the defender against a guard pull from clinch, your primary objective is to either prevent the guard pull entirely by maintaining the standing exchange or capitalize on the transition moment to establish an immediate dominant passing position. The guard pull creates a brief but exploitable window of vulnerability where your opponent's legs are not yet locked and their base is compromised during the descent from standing to seated. Recognizing guard pull cues early — within the first half-second — allows you to sprawl, strip grips, or drive forward to establish a dominant top position before closed guard is established. Successful defense transforms what your opponent intended as an aggressive tactical choice into a positional disaster for them.
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Bottom)
+
+**Other side**: [[Transitions/Guard Pull from Clinch/Attacker|Guard Pull from Clinch as the attacker]] · **Both sides**: [[Transitions/Guard Pull from Clinch|Guard Pull from Clinch]]
 
 </section>
 

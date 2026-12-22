@@ -165,7 +165,8 @@ description: "How to defend against Rolling to Guard in BJJ. Recognition cues, c
       "thumbnailUrl": "https://i.ytimg.com/vi/fbBUFqO6Pso/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fbBUFqO6Pso?start=35",
       "url": "https://www.youtube.com/watch?v=fbBUFqO6Pso",
-      "duration": "PT324S"
+      "duration": "PT324S",
+      "uploadDate": "2020-10-07T06:00:08-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Rolling to Guard in BJJ. Recognition cues, c
       "thumbnailUrl": "https://i.ytimg.com/vi/WeKW5XTMUxY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WeKW5XTMUxY",
       "url": "https://www.youtube.com/watch?v=WeKW5XTMUxY",
-      "duration": "PT223S"
+      "duration": "PT223S",
+      "uploadDate": "2021-03-06T20:01:25-08:00"
     }
   ]
 }
@@ -190,6 +192,8 @@ description: "How to defend against Rolling to Guard in BJJ. Recognition cues, c
 As the defender against Rolling to Guard, you are the top player in turtle who must prevent the bottom player from converting your dominant position into a guard-based exchange that favors them. Your primary objective is to recognize the roll attempt early through telltale body mechanics - frame creation, shoulder loading, and hip shifting - and respond with appropriate counters that either maintain your turtle top control or advance to a superior position like back control. The defensive game here is fundamentally about denying space and maintaining connection: the roll requires separation to execute, so your strategy centers on eliminating the space the bottom player needs while keeping your weight and grips attached to their body. Understanding the attacker's mechanics allows you to predict their rolling direction and either follow with maintained pressure or exploit the transitional moment to advance your own position. The best defenders do not simply react to the roll but create conditions that make the roll unattractive, forcing the bottom player into slower escape options that are easier to control.
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Bottom)
+
+**Other side**: [[Transitions/Rolling to Guard/Attacker|Rolling to Guard as the attacker]] · **Both sides**: [[Transitions/Rolling to Guard|Rolling to Guard]]
 
 </section>
 

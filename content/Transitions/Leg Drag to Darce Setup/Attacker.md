@@ -185,7 +185,8 @@ description: "How to execute Leg Drag to Darce Setup in BJJ. Attacking perspecti
       "thumbnailUrl": "https://i.ytimg.com/vi/SnBX6wF9kvU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SnBX6wF9kvU",
       "url": "https://www.youtube.com/watch?v=SnBX6wF9kvU",
-      "duration": "PT119S"
+      "duration": "PT119S",
+      "uploadDate": "2015-02-20T08:37:20-08:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ The mechanics of this transition rely on timing and angle recognition. As the op
 Strategically, this technique transforms what many consider a neutral exchange (opponent escaping to turtle) into an offensive opportunity. High-level competitors often bait the turtle escape from leg drag specifically to attack this sequence. The Darce setup from leg drag is particularly effective because the opponent's defensive movement generates the momentum you need to sink the arm through. Understanding this transition changes how you view leg drag control—it becomes not just a passing position but a launching pad for high-percentage submission attacks.
 
 **From Position**: [[Positions/Leg Drag Control]] (Top)
+
+**Other side**: [[Transitions/Leg Drag to Darce Setup/Defender|Leg Drag to Darce Setup as the defender]] · **Both sides**: [[Transitions/Leg Drag to Darce Setup|Leg Drag to Darce Setup]]
 
 </section>
 

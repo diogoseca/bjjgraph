@@ -165,7 +165,8 @@ description: "How to defend against Lapel Clear to Toreando Pass in BJJ. Recogni
       "thumbnailUrl": "https://i.ytimg.com/vi/Ad4250mBWKc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ad4250mBWKc",
       "url": "https://www.youtube.com/watch?v=Ad4250mBWKc",
-      "duration": "PT84S"
+      "duration": "PT84S",
+      "uploadDate": "2019-03-15T06:46:46-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The critical defensive insight is that the transition between clearing and passi
 Successful defense also requires contingency planning. If the lapel is cleared and the toreando is initiated, you must have rehearsed hip escape patterns, knee shield insertions, and inversion mechanics that function without the lapel as your primary control tool. Practitioners who rely exclusively on the lapel configuration without developing backup guard systems are particularly vulnerable to this pass.
 
 **Opponent's Starting Position**: [[Positions/Lapel Guard]] (Top)
+
+**Other side**: [[Transitions/Lapel Clear to Toreando Pass/Attacker|Lapel Clear to Toreando Pass as the attacker]] · **Both sides**: [[Transitions/Lapel Clear to Toreando Pass|Lapel Clear to Toreando Pass]]
 
 </section>
 

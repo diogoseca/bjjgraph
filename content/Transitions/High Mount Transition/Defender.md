@@ -164,6 +164,8 @@ Understanding the attacker's mechanics is essential for timing defensive respons
 
 **Opponent's Starting Position**: [[Positions/Gogoplata Control]] (Bottom)
 
+**Other side**: [[Transitions/High Mount Transition/Attacker|High Mount Transition as the attacker]] · **Both sides**: [[Transitions/High Mount Transition|High Mount Transition]]
+
 </section>
 
 

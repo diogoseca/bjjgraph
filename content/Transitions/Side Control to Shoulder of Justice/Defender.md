@@ -157,7 +157,8 @@ description: "How to prevent and defend the Transition to Shoulder of Justice fr
       "thumbnailUrl": "https://i.ytimg.com/vi/kYcMvSDftVo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kYcMvSDftVo?start=17",
       "url": "https://www.youtube.com/watch?v=kYcMvSDftVo",
-      "duration": "PT187S"
+      "duration": "PT187S",
+      "uploadDate": "2012-09-08T14:39:08-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "How to prevent and defend the Transition to Shoulder of Justice fr
       "thumbnailUrl": "https://i.ytimg.com/vi/nP9qNUwpRO0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nP9qNUwpRO0",
       "url": "https://www.youtube.com/watch?v=nP9qNUwpRO0",
-      "duration": "PT125S"
+      "duration": "PT125S",
+      "uploadDate": "2022-03-31T11:59:23-07:00"
     }
   ]
 }
@@ -182,6 +184,8 @@ description: "How to prevent and defend the Transition to Shoulder of Justice fr
 Defending the Transition to Shoulder of Justice requires recognizing the attack before it fully materializes and disrupting the attacker's chest walk-up and shoulder angle adjustment before concentrated jaw pressure is established. Once the Shoulder of Justice is locked in, escape becomes significantly more difficult than escaping standard side control because the focused pressure creates a dilemma system where every reactive movement opens offensive pathways for the top player. Your defensive priority is therefore prevention first: maintaining active frames that block the shoulder insertion, timing shrimp escapes during the transitional window when the attacker's hips are momentarily lighter, and denying the conditions that allow the transition to begin. If prevention fails and the position is established, your strategy shifts to patience, controlled breathing, and systematic pressure relief using micro-frames rather than desperate reactive movements that feed into the attacker's offensive chains.
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
+
+**Other side**: [[Transitions/Side Control to Shoulder of Justice/Attacker|Side Control to Shoulder of Justice as the attacker]] · **Both sides**: [[Transitions/Side Control to Shoulder of Justice|Side Control to Shoulder of Justice]]
 
 </section>
 

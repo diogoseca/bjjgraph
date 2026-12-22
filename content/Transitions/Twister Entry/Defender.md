@@ -165,7 +165,8 @@ description: "How to defend against Twister in BJJ. Recognition cues, defensive 
       "thumbnailUrl": "https://i.ytimg.com/vi/Va1YNgx2E6M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Va1YNgx2E6M",
       "url": "https://www.youtube.com/watch?v=Va1YNgx2E6M",
-      "duration": "PT165S"
+      "duration": "PT165S",
+      "uploadDate": "2022-02-19T02:21:45-08:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The defender must simultaneously manage two competing priorities: maintaining st
 If the hook does thread and the figure-four begins to lock, the defender's priorities shift immediately to preventing full spinal rotation and working to extract the trapped leg before the entanglement consolidates. At this stage, turning into the attacker to align the spine becomes the highest-priority escape, even if it means conceding a less dominant position like half guard. The Twister system carries genuine spinal injury risk, so the defender must maintain awareness of when continued resistance becomes dangerous and tapping is the correct decision for long-term training safety.
 
 **Opponent's Starting Position**: [[Positions/Cross Body Ride]] (Top)
+
+**Other side**: [[Transitions/Twister Entry/Attacker|Twister Entry as the attacker]] · **Both sides**: [[Transitions/Twister Entry|Twister Entry]]
 
 </section>
 

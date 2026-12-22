@@ -51,7 +51,8 @@ description: "Master the Bull Pass from Seated Guard in BJJ. Learn this pressure
       "thumbnailUrl": "https://i.ytimg.com/vi/EjOfbJli308/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EjOfbJli308?start=44",
       "url": "https://www.youtube.com/watch?v=EjOfbJli308",
-      "duration": "PT352S"
+      "duration": "PT352S",
+      "uploadDate": "2014-01-22T20:34:18-08:00"
     }
   ]
 }

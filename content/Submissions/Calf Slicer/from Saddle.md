@@ -51,7 +51,8 @@ description: "Learn the calf slicer from saddle position with step-by-step finis
       "thumbnailUrl": "https://i.ytimg.com/vi/FDCL7MV5G7s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FDCL7MV5G7s",
       "url": "https://www.youtube.com/watch?v=FDCL7MV5G7s",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2022-06-09T21:34:45-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Learn the calf slicer from saddle position with step-by-step finis
       "thumbnailUrl": "https://i.ytimg.com/vi/7ni5VwepAbs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7ni5VwepAbs",
       "url": "https://www.youtube.com/watch?v=7ni5VwepAbs",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2020-10-29T23:38:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Learn the calf slicer from saddle position with step-by-step finis
       "thumbnailUrl": "https://i.ytimg.com/vi/Io-zglFj2q0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Io-zglFj2q0",
       "url": "https://www.youtube.com/watch?v=Io-zglFj2q0",
-      "duration": "PT299S"
+      "duration": "PT299S",
+      "uploadDate": "2016-07-18T17:29:12-07:00"
     }
   ]
 }

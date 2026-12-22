@@ -165,7 +165,8 @@ description: "How to defend the Smash Pass in BJJ. Recognition cues, defensive f
       "thumbnailUrl": "https://i.ytimg.com/vi/Q813h3cqIXk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Q813h3cqIXk",
       "url": "https://www.youtube.com/watch?v=Q813h3cqIXk",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2019-10-09T14:58:15-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The defensive hierarchy against the smash pass prioritizes maintaining your side
 Advanced defenders use the smash pass attempt as an opportunity rather than simply surviving it. When the top player commits weight forward for the crossface, they become vulnerable to specific sweeps and transitions. Understanding the attacker's progression stages allows the defender to time counter-movements at the moments of greatest vulnerability, transforming a defensive position into an offensive launching point.
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Smash Pass/Attacker|Smash Pass as the attacker]] · **Both sides**: [[Transitions/Smash Pass|Smash Pass]]
 
 </section>
 

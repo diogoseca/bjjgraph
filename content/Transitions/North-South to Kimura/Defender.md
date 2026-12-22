@@ -165,7 +165,8 @@ description: "How to defend against North-South to Kimura in BJJ. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/ZT4QcOFksxs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZT4QcOFksxs",
       "url": "https://www.youtube.com/watch?v=ZT4QcOFksxs",
-      "duration": "PT25S"
+      "duration": "PT25S",
+      "uploadDate": "2014-12-26T12:41:03-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against North-South to Kimura in BJJ. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/n-qXtiqiCho/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/n-qXtiqiCho",
       "url": "https://www.youtube.com/watch?v=n-qXtiqiCho",
-      "duration": "PT180S"
+      "duration": "PT180S",
+      "uploadDate": "2019-10-05T20:52:43-07:00"
     }
   ]
 }
@@ -190,6 +192,8 @@ description: "How to defend against North-South to Kimura in BJJ. Recognition cu
 Defending the North-South to Kimura transition requires early recognition and disciplined arm management from the bottom position. The defender faces a significant positional disadvantage: their shoulders are pinned under the attacker's perpendicular chest pressure, their hip mobility is restricted, and breathing is labored. The primary defensive strategy centers on preventing arm isolation before the Kimura grip is established, as once the figure-four is locked with proper depth, escape becomes exponentially more difficult. Defenders must understand the sequential nature of the attack - arm exposure, wrist control, cross-body feed, figure-four grip, angle adjustment - and interrupt the chain at the earliest possible stage. Keeping elbows pinched tight to the ribs, fighting for inside wrist control, and timing defensive movements to the attacker's weight shifts are the cornerstones of effective defense. When prevention fails and the grip is established, the defender must choose between turning into the attacker to relieve shoulder pressure (risking back exposure), bridging explosively during the attacker's angle adjustment phase, or inserting a knee to recover half guard. Each defensive option carries specific risks and rewards that must be weighed against the attacker's progression toward the finish.
 
 **Opponent's Starting Position**: [[Positions/North-South]] (Top)
+
+**Other side**: [[Transitions/North-South to Kimura/Attacker|North-South to Kimura as the attacker]] · **Both sides**: [[Transitions/North-South to Kimura|North-South to Kimura]]
 
 </section>
 

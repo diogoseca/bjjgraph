@@ -191,7 +191,8 @@ description: "Learn to attack with the North-South Choke from North-South. Step-
       "thumbnailUrl": "https://i.ytimg.com/vi/2YiwcA6bCPg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2YiwcA6bCPg?start=33",
       "url": "https://www.youtube.com/watch?v=2YiwcA6bCPg",
-      "duration": "PT257S"
+      "duration": "PT257S",
+      "uploadDate": "2023-07-29T06:00:03-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Attacking with the North-South Choke from the standard North-South position leve
 
 **From Position**: [[Positions/North-South]] (Top)
 
+
+**Other side**: [[Submissions/North-South Choke/from North-South/Defender|North-South Choke from North-South as the defender]] · **Both sides**: [[Submissions/North-South Choke/from North-South|North-South Choke from North-South]]
 
 </section>
 

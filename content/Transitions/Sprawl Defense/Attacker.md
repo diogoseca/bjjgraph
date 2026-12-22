@@ -197,7 +197,8 @@ description: "How to execute Sprawl Defense in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/8AaRLOSM61U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8AaRLOSM61U",
       "url": "https://www.youtube.com/watch?v=8AaRLOSM61U",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2013-04-26T11:12:47-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "How to execute Sprawl Defense in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/Io79xaXZx_c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Io79xaXZx_c",
       "url": "https://www.youtube.com/watch?v=Io79xaXZx_c",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2020-03-04T10:01:37-08:00"
     },
     {
       "@type": "VideoObject",
@@ -217,7 +219,8 @@ description: "How to execute Sprawl Defense in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/LiRrlPGboK8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LiRrlPGboK8",
       "url": "https://www.youtube.com/watch?v=LiRrlPGboK8",
-      "duration": "PT122S"
+      "duration": "PT122S",
+      "uploadDate": "2015-11-06T15:19:05-08:00"
     }
   ]
 }
@@ -232,6 +235,8 @@ description: "How to execute Sprawl Defense in BJJ. Attacking perspective with s
 The sprawl is the fundamental defensive response to takedown attempts in Brazilian Jiu-Jitsu and wrestling. It involves explosively driving the hips back and down while simultaneously shooting the legs back to prevent an opponent from completing a double leg or single leg takedown. This critical defensive technique transforms a potentially vulnerable position into an offensive opportunity, often transitioning to front headlock control or guillotine attacks. The sprawl's effectiveness lies in its ability to redirect an opponent's forward momentum while creating downward pressure that flattens them to the mat. When executed properly, the sprawl not only defends the takedown but establishes dominant top position, forcing the attacker to carry your weight while you control their head and arm. Mastering the sprawl is essential for maintaining standing position in BJJ, preventing takedowns in competition, and creating offensive opportunities from defensive situations.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Sprawl Defense/Defender|Sprawl Defense as the defender]] · **Both sides**: [[Transitions/Sprawl Defense|Sprawl Defense]]
 
 </section>
 

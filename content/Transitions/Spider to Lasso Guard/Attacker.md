@@ -191,7 +191,8 @@ description: "Master the Spider to Lasso Guard transition from the attacker pers
       "thumbnailUrl": "https://i.ytimg.com/vi/PVNVyU6xFWk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PVNVyU6xFWk?start=49",
       "url": "https://www.youtube.com/watch?v=PVNVyU6xFWk",
-      "duration": "PT154S"
+      "duration": "PT154S",
+      "uploadDate": "2020-03-11T18:59:51-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the Spider to Lasso Guard transition from the attacker pers
 From Spider Guard Bottom, the transition to Lasso Guard represents a strategic upgrade in your guard control hierarchy. By threading your shin underneath and across the opponent's arm while maintaining your sleeve grip, you convert simple bicep pressure into a powerful lever system that dramatically restricts the top player's ability to pass. This transition requires precise timing and grip coordination, as the brief window during leg threading creates vulnerability that the opponent can exploit. Mastering this entry is essential for any serious gi guard player, as it allows you to reactively escalate control whenever the opponent begins settling against your spider guard or attempts to break your foot-on-bicep pressure.
 
 **From Position**: [[Positions/Spider Guard]] (Bottom)
+
+**Other side**: [[Transitions/Spider to Lasso Guard/Defender|Spider to Lasso Guard as the defender]] · **Both sides**: [[Transitions/Spider to Lasso Guard|Spider to Lasso Guard]]
 
 </section>
 

@@ -185,7 +185,8 @@ description: "How to execute Leg Drag to Inside Ashi in BJJ. Attacking perspecti
       "thumbnailUrl": "https://i.ytimg.com/vi/xUd-Wl2m90o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xUd-Wl2m90o",
       "url": "https://www.youtube.com/watch?v=xUd-Wl2m90o",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2021-06-23T11:15:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Leg Drag to Inside Ashi in BJJ. Attacking perspecti
       "thumbnailUrl": "https://i.ytimg.com/vi/6aU1TgtnAN8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6aU1TgtnAN8?start=80",
       "url": "https://www.youtube.com/watch?v=6aU1TgtnAN8",
-      "duration": "PT200S"
+      "duration": "PT200S",
+      "uploadDate": "2018-09-05T06:51:20-07:00"
     }
   ]
 }
@@ -214,6 +216,8 @@ This transition exemplifies the modern approach to grappling where positional pa
 Strategically, this option expands your threat matrix significantly. Opponents who successfully defend traditional leg drag follow-ups (back take, mount, side control) by staying heavy on their hips suddenly face a different category of danger. The psychological pressure of knowing that strong positional defense opens leg attack vulnerabilities creates hesitation and uncertainty, making all your attacks more effective.
 
 **From Position**: [[Positions/Leg Drag Control]] (Top)
+
+**Other side**: [[Transitions/Leg Drag to Inside Ashi/Defender|Leg Drag to Inside Ashi as the defender]] · **Both sides**: [[Transitions/Leg Drag to Inside Ashi|Leg Drag to Inside Ashi]]
 
 </section>
 

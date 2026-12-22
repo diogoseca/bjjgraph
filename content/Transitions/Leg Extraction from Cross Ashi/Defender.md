@@ -157,7 +157,8 @@ description: "Defend against Leg Extraction from your Cross Ashi-Garami control.
       "thumbnailUrl": "https://i.ytimg.com/vi/_8F3paq-8O4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_8F3paq-8O4?start=29",
       "url": "https://www.youtube.com/watch?v=_8F3paq-8O4",
-      "duration": "PT160S"
+      "duration": "PT160S",
+      "uploadDate": "2026-01-20T03:01:11-08:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Defend against Leg Extraction from your Cross Ashi-Garami control.
 As the defender (the person maintaining cross ashi-garami control while the opponent attempts leg extraction), your objective is to preserve the crossed leg structure that gives this position its mechanical advantage. The cross is the keystone of your control: if the opponent clears your outside crossing leg, the entanglement degrades to loose standard ashi with dramatically reduced retention. Your defensive strategy combines maintaining the cross through active re-crossing when cleared, following the opponent's hip movement to prevent gap creation, and opportunistically advancing to saddle during the windows created by their grip-fighting focus. Understanding that the opponent must clear the outside cross before extraction becomes viable tells you exactly what to protect: keep that cross tight and re-establish it immediately whenever partially cleared.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Cross Ashi-Garami]] (Bottom)
+
+**Other side**: [[Transitions/Leg Extraction from Cross Ashi/Attacker|Leg Extraction from Cross Ashi as the attacker]] · **Both sides**: [[Transitions/Leg Extraction from Cross Ashi|Leg Extraction from Cross Ashi]]
 
 </section>
 

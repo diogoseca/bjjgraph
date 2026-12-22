@@ -185,7 +185,8 @@ description: "How to execute Guillotine from Turtle in BJJ. Attacking perspectiv
       "thumbnailUrl": "https://i.ytimg.com/vi/6mHJ8Mh6fDs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6mHJ8Mh6fDs",
       "url": "https://www.youtube.com/watch?v=6mHJ8Mh6fDs",
-      "duration": "PT22S"
+      "duration": "PT22S",
+      "uploadDate": "2020-10-28T20:40:34-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Guillotine from Turtle in BJJ. Attacking perspectiv
       "thumbnailUrl": "https://i.ytimg.com/vi/Mw5qLLzjay4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Mw5qLLzjay4",
       "url": "https://www.youtube.com/watch?v=Mw5qLLzjay4",
-      "duration": "PT49S"
+      "duration": "PT49S",
+      "uploadDate": "2020-05-01T12:09:17-07:00"
     }
   ]
 }
@@ -210,6 +212,8 @@ description: "How to execute Guillotine from Turtle in BJJ. Attacking perspectiv
 The Guillotine from Turtle is a high-percentage submission setup that capitalizes on the opponent's defensive turtle position. When an opponent turtles to avoid back exposure, they inadvertently expose their neck to front headlock attacks. This transition exploits the fundamental weakness of turtle position: the head and neck are accessible while the opponent focuses on protecting their back. The technique requires precise timing, proper grip mechanics, and understanding of when to finish from standing versus when to pull guard. The guillotine from turtle represents a critical junction in modern grappling where the top player must decide between back attacks and front headlock submissions. Understanding this transition is essential for anyone developing a complete top game, as it creates a dilemma for the bottom player: defend the back or defend the neck. The technique's success rate increases dramatically with proper setup and grip configuration, making it one of the most reliable submissions from turtle position.
 
 **From Position**: [[Positions/Turtle]] (Top)
+
+**Other side**: [[Transitions/Guillotine from Turtle/Defender|Guillotine from Turtle as the defender]] · **Both sides**: [[Transitions/Guillotine from Turtle|Guillotine from Turtle]]
 
 </section>
 

@@ -186,7 +186,8 @@ description: "How to execute Osoto Gari in BJJ. Attacking perspective with setup
       "thumbnailUrl": "https://i.ytimg.com/vi/Z1axdCFVCJE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Z1axdCFVCJE",
       "url": "https://www.youtube.com/watch?v=Z1axdCFVCJE",
-      "duration": "PT45S"
+      "duration": "PT45S",
+      "uploadDate": "2021-10-14T12:10:26-07:00"
     }
   ]
 }
@@ -204,6 +205,8 @@ description: "How to execute Osoto Gari in BJJ. Attacking perspective with setup
 Osoto Gari (Major Outer Reap) is a fundamental judo throw that has been successfully integrated into Brazilian Jiu-Jitsu as a high-percentage standing technique. This technique involves reaping your opponent's weight-bearing leg from the outside while simultaneously driving their upper body backward, creating a powerful off-balancing motion that results in a controlled takedown. The beauty of Osoto Gari lies in its simplicity and effectiveness - it requires minimal setup compared to other throws and can be executed from various gripping configurations. In the BJJ context, Osoto Gari is particularly valuable because it allows the practitioner to maintain upper body control throughout the throw, often landing directly in dominant positions such as Side Control or Scarf Hold (Kesa Gatame). The technique capitalizes on fundamental principles of off-balancing and leverage, making it accessible to practitioners of all levels while remaining effective at the highest levels of competition. Unlike many judo throws that require extensive kuzushi (off-balancing) preparation, Osoto Gari can be executed explosively when the opponent is slightly forward-weighted, making it an excellent counter-attacking technique.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Osoto Gari/Defender|Osoto Gari as the defender]] · **Both sides**: [[Transitions/Osoto Gari|Osoto Gari]]
 
 </section>
 

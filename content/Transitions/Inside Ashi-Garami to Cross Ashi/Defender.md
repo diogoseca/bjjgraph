@@ -165,7 +165,8 @@ description: "How to defend against Inside Ashi-Garami to Cross Ashi in BJJ. Rec
       "thumbnailUrl": "https://i.ytimg.com/vi/0T4T2so40C4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0T4T2so40C4",
       "url": "https://www.youtube.com/watch?v=0T4T2so40C4",
-      "duration": "PT171S"
+      "duration": "PT171S",
+      "uploadDate": "2023-09-10T11:08:36-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The most dangerous aspect of this transition from the defender's perspective is 
 Successful defense relies on three pillars: early recognition of the transition attempt, aggressive exploitation of the control gap when the outside leg releases, and disciplined leg retraction mechanics that protect your heel throughout the escape. Advanced defenders also develop the ability to convert defensive movement into counter-entanglement opportunities, turning the attacker's transitional vulnerability into your own leg attack entries.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
+
+**Other side**: [[Transitions/Inside Ashi-Garami to Cross Ashi/Attacker|Inside Ashi-Garami to Cross Ashi as the attacker]] · **Both sides**: [[Transitions/Inside Ashi-Garami to Cross Ashi|Inside Ashi-Garami to Cross Ashi]]
 
 </section>
 

@@ -197,7 +197,8 @@ description: "How to execute Stack Pass in BJJ. Complete attacking guide with se
       "thumbnailUrl": "https://i.ytimg.com/vi/ZhB5ipMXXPQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZhB5ipMXXPQ?start=57",
       "url": "https://www.youtube.com/watch?v=ZhB5ipMXXPQ",
-      "duration": "PT363S"
+      "duration": "PT363S",
+      "uploadDate": "2021-08-25T15:40:36-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "How to execute Stack Pass in BJJ. Complete attacking guide with se
 The Stack Pass is a fundamental pressure passing technique that uses vertical pressure and weight distribution to break through the guard. By driving the opponent's knees toward their chest and stacking their hips over their shoulders, you create a mechanical disadvantage that makes guard retention extremely difficult. This pass is particularly effective against opponents who rely on active guard retention, as the stacking pressure limits their hip mobility and ability to create defensive frames. The technique requires excellent base, timing, and the ability to maintain heavy top pressure while navigating past the legs. When executed properly, the Stack Pass transitions seamlessly into dominant side control or mount positions.
 
 **From Position**: [[Positions/Closed Guard]] (Top)
+
+**Other side**: [[Transitions/Stack Pass/Defender|Stack Pass as the defender]] · **Both sides**: [[Transitions/Stack Pass|Stack Pass]]
 
 </section>
 

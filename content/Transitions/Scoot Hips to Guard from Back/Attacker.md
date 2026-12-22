@@ -197,7 +197,8 @@ description: "Complete guide to executing the hip scoot escape from back control
       "thumbnailUrl": "https://i.ytimg.com/vi/rHcCpVSH4b8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rHcCpVSH4b8",
       "url": "https://www.youtube.com/watch?v=rHcCpVSH4b8",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2019-04-05T11:38:02-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Complete guide to executing the hip scoot escape from back control
 As the bottom player in back control, executing the hip scoot escape requires systematic methodology that prioritizes neck defense before hip movement. Your goal is to lower your center of mass below your opponent's hooks through controlled scooting, then capitalize on the freed hip space to turn and face them in half guard. This escape demands patience during the hand fighting phase and decisive action during the scooting phase. The technique works by exploiting the fundamental vulnerability of standard back control: hooks can only control hips that remain within their range, and by sliding your hips below that range, you remove the opponent's primary control mechanism. Mastering this escape transforms back control from a panic-inducing position into a solvable problem with clear mechanical steps.
 
 **From Position**: [[Positions/Back Control]] (Bottom)
+
+**Other side**: [[Transitions/Scoot Hips to Guard from Back/Defender|Scoot Hips to Guard from Back as the defender]] · **Both sides**: [[Transitions/Scoot Hips to Guard from Back|Scoot Hips to Guard from Back]]
 
 </section>
 

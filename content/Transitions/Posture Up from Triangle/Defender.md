@@ -157,7 +157,8 @@ description: "Defend against the Posture Up from Triangle in BJJ. Maintain trian
       "thumbnailUrl": "https://i.ytimg.com/vi/wuu5WWcNfY0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wuu5WWcNfY0",
       "url": "https://www.youtube.com/watch?v=wuu5WWcNfY0",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2023-08-05T13:08:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Defend against the Posture Up from Triangle in BJJ. Maintain trian
       "thumbnailUrl": "https://i.ytimg.com/vi/M3_VDLm6PoE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/M3_VDLm6PoE",
       "url": "https://www.youtube.com/watch?v=M3_VDLm6PoE",
-      "duration": "PT142S"
+      "duration": "PT142S",
+      "uploadDate": "2022-01-02T20:49:02-08:00"
     }
   ]
 }
@@ -182,6 +184,8 @@ description: "Defend against the Posture Up from Triangle in BJJ. Maintain trian
 As the triangle holder, your primary defensive objective against the posture-up attempt is maintaining broken posture and preventing your opponent from recovering spinal alignment. The posture-up represents the most fundamental escape your opponent will attempt, making your response to it a critical skill for finishing triangles consistently. Your defensive system relies on three interconnected mechanisms: active head control that resists the upward drive, hip extension that maintains choking pressure, and angle preservation that ensures optimal compression geometry even as the opponent fights for posture. Understanding that the opponent's posture-up is hip-driven rather than neck-driven informs your response—you must address their hip movement and connected grip rather than simply pulling their head down. The most effective defense combines constant downward pull on the head with sustained hip extension and rapid angle adjustment to make posture recovery progressively more difficult and energy-expensive for the escaping player.
 
 **Opponent's Starting Position**: [[Positions/Triangle Control]] (Top)
+
+**Other side**: [[Transitions/Posture Up from Triangle/Attacker|Posture Up from Triangle as the attacker]] · **Both sides**: [[Transitions/Posture Up from Triangle|Posture Up from Triangle]]
 
 </section>
 

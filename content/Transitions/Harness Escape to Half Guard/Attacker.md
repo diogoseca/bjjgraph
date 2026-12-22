@@ -197,7 +197,8 @@ description: "Complete guide to executing the Harness Escape to Half Guard. Lear
       "thumbnailUrl": "https://i.ytimg.com/vi/YEP39kvH66M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YEP39kvH66M",
       "url": "https://www.youtube.com/watch?v=YEP39kvH66M",
-      "duration": "PT288S"
+      "duration": "PT288S",
+      "uploadDate": "2023-05-20T12:17:56-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Complete guide to executing the Harness Escape to Half Guard. Lear
 Executing the Harness Escape to Half Guard requires a disciplined sequence that prioritizes choking arm control before any positional movement. The escape begins with systematic grip fighting to neutralize the rear naked choke threat, progresses through hook clearing and hip escape mechanics, and concludes with threading your legs around the opponent's leg to establish half guard. Success depends on disrupting the opponent's chest-to-back alignment through diagonal movement rather than explosive bridging, and on catching the half guard position before the opponent can transition to mount or re-establish hooks. The escape is most effective when executed as part of a chain with other back defense options, creating a defensive system where each attempt feeds into the next if unsuccessful.
 
 **From Position**: [[Positions/Harness]] (Bottom)
+
+**Other side**: [[Transitions/Harness Escape to Half Guard/Defender|Harness Escape to Half Guard as the defender]] · **Both sides**: [[Transitions/Harness Escape to Half Guard|Harness Escape to Half Guard]]
 
 </section>
 

@@ -143,7 +143,8 @@ description: "Defend against the Mount to Modified Mount transition in BJJ. Lear
       "thumbnailUrl": "https://i.ytimg.com/vi/lhZV216v92M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lhZV216v92M?start=35",
       "url": "https://www.youtube.com/watch?v=lhZV216v92M",
-      "duration": "PT143S"
+      "duration": "PT143S",
+      "uploadDate": "2020-12-19T11:35:40-08:00"
     },
     {
       "@type": "VideoObject",
@@ -153,7 +154,8 @@ description: "Defend against the Mount to Modified Mount transition in BJJ. Lear
       "thumbnailUrl": "https://i.ytimg.com/vi/KU9xJzpdGU8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KU9xJzpdGU8",
       "url": "https://www.youtube.com/watch?v=KU9xJzpdGU8",
-      "duration": "PT150S"
+      "duration": "PT150S",
+      "uploadDate": "2015-01-23T09:40:57-08:00"
     }
   ]
 }
@@ -168,6 +170,8 @@ description: "Defend against the Mount to Modified Mount transition in BJJ. Lear
 Defending Mount to Modified Mount means disrupting the transition during the brief window when the top player climbs their hips and posts the leg, before the bridge-proof base and the armbar threat consolidate. Once the post settles and the hips rotate toward your shoulder, an armbar is one motion away and the kickstand has neutralized your bridge, so prevention is far easier than escape. The defender's best tools are reading the high-hips climb early, inserting a knee shield into the space a loose post creates, and protecting the near-side arm before it can be isolated. If the position fully establishes, the priority shifts to keeping the elbow bent and tight while working a frame-and-shrimp recovery toward half guard on the posted-leg side.
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
+
+**Other side**: [[Transitions/Mount to Modified Mount/Attacker|Mount to Modified Mount as the attacker]] · **Both sides**: [[Transitions/Mount to Modified Mount|Mount to Modified Mount]]
 
 </section>
 

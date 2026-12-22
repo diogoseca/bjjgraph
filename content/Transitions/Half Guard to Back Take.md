@@ -51,7 +51,8 @@ description: "Master the Half Guard to Back Take in BJJ. Complete guide to under
       "thumbnailUrl": "https://i.ytimg.com/vi/YSYEB6YZ-BM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YSYEB6YZ-BM?start=55",
       "url": "https://www.youtube.com/watch?v=YSYEB6YZ-BM",
-      "duration": "PT516S"
+      "duration": "PT516S",
+      "uploadDate": "2020-04-01T17:59:55-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Half Guard to Back Take in BJJ. Complete guide to under
       "thumbnailUrl": "https://i.ytimg.com/vi/XqH1Bt0-AgY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XqH1Bt0-AgY",
       "url": "https://www.youtube.com/watch?v=XqH1Bt0-AgY",
-      "duration": "PT39S"
+      "duration": "PT39S",
+      "uploadDate": "2022-03-08T08:43:07-08:00"
     }
   ]
 }

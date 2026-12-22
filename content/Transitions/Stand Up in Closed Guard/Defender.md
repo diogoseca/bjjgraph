@@ -165,7 +165,8 @@ description: "Defend against the standing guard break in closed guard. Learn rec
       "thumbnailUrl": "https://i.ytimg.com/vi/weabtq_uapY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/weabtq_uapY",
       "url": "https://www.youtube.com/watch?v=weabtq_uapY",
-      "duration": "PT44S"
+      "duration": "PT44S",
+      "uploadDate": "2018-07-10T21:08:07-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "Defend against the standing guard break in closed guard. Learn rec
 As the defender against the stand up in closed guard, you are the bottom player in closed guard whose opponent is attempting to stand to break your guard open. Your defensive strategy operates on three layers: first, prevent the stand-up entirely through grip fighting and posture attacks; second, if they begin standing, exploit the transitional phase for sweeps and submissions; third, if they achieve standing position, manage the guard opening to transition into an organized offensive open guard rather than a scramble. Understanding each layer and recognizing the correct timing to switch between them is essential for effective defense. The best defenders do not simply react to the stand-up—they create conditions that make standing dangerous, turning the opponent's guard-breaking attempt into an offensive opportunity for sweeps and back takes.
 
 **Opponent's Starting Position**: [[Positions/Closed Guard]] (Top)
+
+**Other side**: [[Transitions/Stand Up in Closed Guard/Attacker|Stand Up in Closed Guard as the attacker]] · **Both sides**: [[Transitions/Stand Up in Closed Guard|Stand Up in Closed Guard]]
 
 </section>
 

@@ -185,7 +185,8 @@ description: "How to execute the Clock Choke in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/_qmq81d5X0M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_qmq81d5X0M",
       "url": "https://www.youtube.com/watch?v=_qmq81d5X0M",
-      "duration": "PT119S"
+      "duration": "PT119S",
+      "uploadDate": "2012-07-10T16:31:28-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute the Clock Choke in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/1qVlaITDNGI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1qVlaITDNGI?start=29",
       "url": "https://www.youtube.com/watch?v=1qVlaITDNGI",
-      "duration": "PT151S"
+      "duration": "PT151S",
+      "uploadDate": "2021-07-31T08:49:48-07:00"
     }
   ]
 }
@@ -212,6 +214,8 @@ The Clock Choke attack begins from turtle top with a deep thumb-inside collar gr
 The technique creates a fundamental dilemma for the turtled opponent: defending the collar grip exposes the back, rolling relieves pressure but concedes position, and remaining static allows the choke to tighten. This branching threat structure makes the Clock Choke valuable even when not finished directly, as every defensive reaction opens alternative attacks including back takes, crucifix entries, and positional advancement to side control.
 
 **From Position**: [[Positions/Turtle]] (Top)
+
+**Other side**: [[Transitions/Clock Choke/Defender|Clock Choke as the defender]] · **Both sides**: [[Transitions/Clock Choke|Clock Choke]]
 
 </section>
 

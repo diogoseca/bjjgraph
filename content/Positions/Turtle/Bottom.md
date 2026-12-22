@@ -170,7 +170,8 @@ description: "Master Turtle Bottom position in BJJ. Defensive position with guar
       "thumbnailUrl": "https://i.ytimg.com/vi/gufPd37zsU4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gufPd37zsU4",
       "url": "https://www.youtube.com/watch?v=gufPd37zsU4",
-      "duration": "PT226S"
+      "duration": "PT226S",
+      "uploadDate": "2019-12-23T10:00:06-08:00"
     }
   ]
 }
@@ -183,6 +184,8 @@ description: "Master Turtle Bottom position in BJJ. Defensive position with guar
 <section id="overview" class="content-section">
 
 Turtle Bottom is a defensive position where the bottom practitioner is on their hands and knees with their back exposed to the opponent. While traditionally viewed as a weak position in wrestling due to back exposure, modern BJJ has transformed the turtle into a dynamic guard recovery platform. The turtle position serves as a critical transitional state between being passed and recovering guard, offering numerous defensive options, sweep opportunities, and even submission threats. The key to effective turtle play lies in maintaining a tight defensive structure while actively working to improve position rather than remaining static. The position requires excellent awareness of back defense, understanding of weight distribution, and precise timing to execute rolls, stand-ups, and guard recoveries before the opponent can establish dominant control or take the back. Success in turtle bottom depends on maintaining constant motion, fighting grips aggressively, and recognizing the optimal moment to explode into escape sequences based on opponent's weight commitment and positioning.
+
+**Other side**: [[Positions/Turtle/Top|Turtle from the top]] · **Both sides**: [[Positions/Turtle|Turtle]]
 
 </section>
 
@@ -259,28 +262,28 @@ Turtle Bottom is a defensive position where the bottom practitioner is on their 
 <p class="section-subtitle">What should you do from Turtle (Bottom)?</p>
 
 **If opponent has seatbelt control but no hooks in:**
-- Execute **[[Principles/Hand Fighting/Attacker|Hand Fighting]]** → [[Positions/Closed Guard]] (Probability: 50%)
-- Execute **[[Explosive Standup/Attacker|Explosive Standup]]** → [[Positions/Standing Position]] (Probability: 40%)
+- Execute **[[Principles/Hand Fighting|Hand Fighting]]** → [[Positions/Closed Guard]] (Probability: 50%)
+- Execute **Explosive Standup** → [[Positions/Standing Position]] (Probability: 40%)
 
 
 **If opponent is attempting front headlock control:**
-- Execute **[[Circle Away from Choking Arm/Attacker|Circle Away from Choking Arm]]** → [[Positions/Closed Guard]] (Probability: 45%)
-- Execute **[[Sit Through to Half Guard/Attacker|Sit Through to Half Guard]]** → [[Positions/Half Guard]] (Probability: 50%)
+- Execute **Circle Away from Choking Arm** → [[Positions/Closed Guard]] (Probability: 45%)
+- Execute **Sit Through to Half Guard** → [[Positions/Half Guard]] (Probability: 50%)
 
 
 **If opponent's weight is high and forward:**
-- Execute **[[Granby Roll/Attacker|Granby Roll]]** → [[Positions/Closed Guard]] (Probability: 55%)
+- Execute **Granby Roll** → [[Positions/Closed Guard]] (Probability: 55%)
 - Execute **[[Transitions/Peterson Roll/Attacker|Peterson Roll]]** → [[Positions/Half Guard]] (Probability: 40%)
 
 
 **If opponent has one hook in but no harness control:**
-- Execute **[[Kick Back Hook Out/Attacker|Kick Back Hook Out]]** → [[Positions/Standing Position]] (Probability: 45%)
-- Execute **[[Roll Over Hook Side/Attacker|Roll Over Hook Side]]** → [[Positions/Half Guard]] (Probability: 50%)
+- Execute **Kick Back Hook Out** → [[Positions/Standing Position]] (Probability: 45%)
+- Execute **Roll Over Hook Side** → [[Positions/Half Guard]] (Probability: 50%)
 
 
 **If opponent is low and heavy with underhooks:**
-- Execute **[[Deep Half Escape/Attacker|Deep Half Escape]]** → [[Positions/Half Guard/Deep Half Guard]] (Probability: 40%)
-- Execute **[[Technical Standup/Attacker|Technical Standup]]** → [[Positions/Standing Position]] (Probability: 35%)
+- Execute **Deep Half Escape** → [[Positions/Half Guard/Deep Half Guard]] (Probability: 40%)
+- Execute **Technical Standup** → [[Positions/Standing Position]] (Probability: 35%)
 
 
 

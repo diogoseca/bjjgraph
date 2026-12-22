@@ -185,7 +185,8 @@ description: "How to execute Position reversal sweep to top in BJJ. Attacking pe
       "thumbnailUrl": "https://i.ytimg.com/vi/ApUlhig3oH4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ApUlhig3oH4?start=22",
       "url": "https://www.youtube.com/watch?v=ApUlhig3oH4",
-      "duration": "PT141S"
+      "duration": "PT141S",
+      "uploadDate": "2021-09-04T05:34:56-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Position reversal sweep to top in BJJ. Attacking pe
       "thumbnailUrl": "https://i.ytimg.com/vi/1VozlOhclEo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1VozlOhclEo",
       "url": "https://www.youtube.com/watch?v=1VozlOhclEo",
-      "duration": "PT237S"
+      "duration": "PT237S",
+      "uploadDate": "2022-09-20T08:59:28-07:00"
     }
   ]
 }
@@ -214,6 +216,8 @@ From the bottom 50-50 position, you face significant disadvantage due to your op
 This sweep integrates into the modern leg lock game as an essential defensive tool. Rather than simply extracting legs and disengaging, the reversal allows you to turn a bad position into an attacking platform. Once on top, you inherit all the offensive opportunities of top 50-50 including heel hooks, kneebars, and back takes. The sweep represents the principle that every defensive position should contain offensive counter-opportunities.
 
 **From Position**: [[Positions/Ashi Garami/50-50 Guard]] (Bottom)
+
+**Other side**: [[Transitions/Position reversal sweep to top/Defender|Position reversal sweep to top as the defender]] · **Both sides**: [[Transitions/Position reversal sweep to top|Position reversal sweep to top]]
 
 </section>
 

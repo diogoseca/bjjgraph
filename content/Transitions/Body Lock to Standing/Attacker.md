@@ -186,6 +186,8 @@ From the attacker's perspective, the Body Lock to Standing transition is a calcu
 
 **From Position**: [[Positions/Body Lock]] (Top)
 
+**Other side**: [[Transitions/Body Lock to Standing/Defender|Body Lock to Standing as the defender]] · **Both sides**: [[Transitions/Body Lock to Standing|Body Lock to Standing]]
+
 </section>
 
 

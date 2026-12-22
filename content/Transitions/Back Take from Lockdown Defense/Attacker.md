@@ -190,6 +190,8 @@ From a tactical perspective, this technique punishes overly aggressive lockdown 
 
 **From Position**: [[Positions/Half Guard/Electric Chair]] (Top)
 
+**Other side**: [[Transitions/Back Take from Lockdown Defense/Defender|Back Take from Lockdown Defense as the defender]] · **Both sides**: [[Transitions/Back Take from Lockdown Defense|Back Take from Lockdown Defense]]
+
 </section>
 
 

@@ -191,7 +191,8 @@ description: "Execute the Escape from Reverse Half Guard as the bottom player. C
       "thumbnailUrl": "https://i.ytimg.com/vi/wZbDX4X6ZCM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wZbDX4X6ZCM?start=2",
       "url": "https://www.youtube.com/watch?v=wZbDX4X6ZCM",
-      "duration": "PT388S"
+      "duration": "PT388S",
+      "uploadDate": "2013-04-17T22:34:38-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Execute the Escape from Reverse Half Guard as the bottom player. C
 As the bottom player trapped in Reverse Half Guard, your primary objective is recovering standard Half Guard through controlled hip rotation and frame establishment. This position is inherently compromised because your back faces the opponent, limiting your offensive options and exposing you to back takes and passing sequences. The escape requires precise timing, coordinated frame creation against the opponent's hips and shoulders, and explosive hip rotation to re-establish a facing orientation. Success depends on maintaining leg control throughout the rotation to prevent the opponent from extracting their leg and completing a pass. The key to executing this escape effectively is reading the opponent's weight distribution and committing to the rotation when they shift their pressure or begin setting up their own attack.
 
 **From Position**: [[Positions/Half Guard/Reverse Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Escape Reverse Half Guard/Defender|Escape Reverse Half Guard as the defender]] · **Both sides**: [[Transitions/Escape Reverse Half Guard|Escape Reverse Half Guard]]
 
 </section>
 

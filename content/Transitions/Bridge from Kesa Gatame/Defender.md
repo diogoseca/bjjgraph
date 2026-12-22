@@ -157,7 +157,8 @@ description: "Defend against the bridge-and-roll reversal from scarf hold top in
       "thumbnailUrl": "https://i.ytimg.com/vi/kJMQ90cP0g0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kJMQ90cP0g0",
       "url": "https://www.youtube.com/watch?v=kJMQ90cP0g0",
-      "duration": "PT142S"
+      "duration": "PT142S",
+      "uploadDate": "2015-10-13T23:34:59-07:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "Defend against the bridge-and-roll reversal from scarf hold top in
 Defending against the bridge-and-roll reversal from scarf hold requires the top player to recognize the three-element setup sequence and preemptively disrupt it before the bottom player can coordinate arm trap, leg hook, and explosive bridge. The defender's primary objective is maintaining a structural base that resists rotational force while keeping their head-wrapping arm mobile and free from trapping. Understanding the mechanics of the bridge reversal allows the defender to anticipate each setup element and address it individually rather than fighting the fully coordinated explosive bridge. The most effective defenders convert failed bridge attempts into positional advancement by stepping over to mount when the bottom player's hips elevate, turning the escape attempt into a catastrophic positional loss for the bottom player. Maintaining scarf hold control requires constant vigilance against bridge setups and proactive base adjustment whenever the bottom player repositions their feet or reaches for your arm.
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kesa Gatame]] (Bottom)
+
+**Other side**: [[Transitions/Bridge from Kesa Gatame/Attacker|Bridge from Kesa Gatame as the attacker]] · **Both sides**: [[Transitions/Bridge from Kesa Gatame|Bridge from Kesa Gatame]]
 
 </section>
 

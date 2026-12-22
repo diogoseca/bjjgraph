@@ -165,7 +165,8 @@ description: "How to defend against the transition to feet on hips guard in BJJ.
       "thumbnailUrl": "https://i.ytimg.com/vi/fqC0g2NEbq0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fqC0g2NEbq0",
       "url": "https://www.youtube.com/watch?v=fqC0g2NEbq0",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2021-02-19T20:19:28-08:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against the transition to feet on hips guard in BJJ.
 As the defender (top player), your objective is to prevent the bottom player from establishing the controlled feet-on-hips frame that gives them distance management, sweep threats, and guard transition options. The defense operates on a simple principle: deny the bottom player access to your hips before their feet arrive, or immediately strip their feet once they land before they can coordinate grips and pushing tension. The critical defensive window is the 1-2 seconds during which the bottom player is transitioning from unstructured open guard to the feet-on-hips configuration—during this window, they are committing their legs forward and their hip elevation creates vulnerability to pressure passing. Effective defenders recognize the transition attempt early through visual and tactile cues and respond with either preemptive grip control (grabbing ankles before feet reach hips), immediate pressure (driving forward to collapse the frames before tension establishes), or angle creation (circling laterally to prevent bilateral hip placement). The defender must act decisively during this window because once the bottom player establishes feet on hips with grips and active tension, dismantling the position becomes a systematic technical challenge rather than a quick positional gain.
 
 **Opponent's Starting Position**: [[Positions/Open Guard]] (Bottom)
+
+**Other side**: [[Transitions/Open Guard to Feet on Hips Guard/Attacker|Open Guard to Feet on Hips Guard as the attacker]] · **Both sides**: [[Transitions/Open Guard to Feet on Hips Guard|Open Guard to Feet on Hips Guard]]
 
 </section>
 

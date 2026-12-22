@@ -154,6 +154,8 @@ Effective defense requires recognizing that the bottom player's counter throw be
 
 **Opponent's Starting Position**: [[Positions/Standing Rear Clinch]] (Bottom)
 
+**Other side**: [[Transitions/Counter Throw from Standing Rear Clinch/Attacker|Counter Throw from Standing Rear Clinch as the attacker]] · **Both sides**: [[Transitions/Counter Throw from Standing Rear Clinch|Counter Throw from Standing Rear Clinch]]
+
 </section>
 
 

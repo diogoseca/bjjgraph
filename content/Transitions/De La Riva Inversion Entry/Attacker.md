@@ -186,7 +186,8 @@ description: "How to invert from De La Riva into Inverted Guard in BJJ. Attackin
       "thumbnailUrl": "https://i.ytimg.com/vi/BG3c7JlQbow/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BG3c7JlQbow",
       "url": "https://www.youtube.com/watch?v=BG3c7JlQbow",
-      "duration": "PT27S"
+      "duration": "PT27S",
+      "uploadDate": "2016-09-03T10:11:51-07:00"
     },
     {
       "@type": "VideoObject",
@@ -196,7 +197,8 @@ description: "How to invert from De La Riva into Inverted Guard in BJJ. Attackin
       "thumbnailUrl": "https://i.ytimg.com/vi/2BHshl7AeGU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2BHshl7AeGU",
       "url": "https://www.youtube.com/watch?v=2BHshl7AeGU",
-      "duration": "PT34S"
+      "duration": "PT34S",
+      "uploadDate": "2021-11-12T18:06:29-08:00"
     }
   ]
 }
@@ -218,6 +220,8 @@ The defining mechanic is timing the inversion to the opponent's weight shift. Wh
 Done well, this transition turns an apparent guard-pass scramble into a leg-attack opportunity. Done poorly — inverting late, releasing the hook, or rolling without tracking the opponent's hips — it gives up the back or stalls back into De La Riva. Treat the inversion as a committed, time-boxed action with a specific leg-attack target already in mind.
 
 **From Position**: [[Positions/De La Riva Guard]] (Bottom)
+
+**Other side**: [[Transitions/De La Riva Inversion Entry/Defender|De La Riva Inversion Entry as the defender]] · **Both sides**: [[Transitions/De La Riva Inversion Entry|De La Riva Inversion Entry]]
 
 </section>
 

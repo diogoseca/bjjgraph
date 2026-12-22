@@ -186,7 +186,8 @@ description: "How to execute the Half Guard Whizzer Counter in BJJ. Top-game per
       "thumbnailUrl": "https://i.ytimg.com/vi/8mXBDHXrAu4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8mXBDHXrAu4",
       "url": "https://www.youtube.com/watch?v=8mXBDHXrAu4",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2020-07-30T19:47:16-07:00"
     }
   ]
 }
@@ -208,6 +209,8 @@ The whizzer works because it inverts the leverage of the exchange. The bottom pl
 This counter is high-percentage because it is reactive and timing-based rather than strength-based. You are not creating the grip out of nothing; you are answering a grip the opponent hands you. The most common error is overhooking without sealing the armpit or without flattening the opponent first, which leaves a gap they exploit to finish their underhook offense. Done correctly, the whizzer counter turns the most dangerous moment in half guard passing into your entry to a controlling, attacking position.
 
 **From Position**: [[Positions/Half Guard]] (Top)
+
+**Other side**: [[Transitions/Half Guard Whizzer Counter/Defender|Half Guard Whizzer Counter as the defender]] · **Both sides**: [[Transitions/Half Guard Whizzer Counter|Half Guard Whizzer Counter]]
 
 </section>
 

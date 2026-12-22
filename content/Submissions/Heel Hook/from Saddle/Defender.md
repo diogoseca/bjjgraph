@@ -165,7 +165,8 @@ description: "Essential guide to surviving and escaping heel hook attacks from t
       "thumbnailUrl": "https://i.ytimg.com/vi/1-17BEM8qgI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1-17BEM8qgI?start=60",
       "url": "https://www.youtube.com/watch?v=1-17BEM8qgI",
-      "duration": "PT282S"
+      "duration": "PT282S",
+      "uploadDate": "2022-02-01T08:51:55-08:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending the heel hook from saddle is among the most urgent and dangerous defen
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Saddle]] (Top)
 
+
+**Other side**: [[Submissions/Heel Hook/from Saddle/Attacker|Heel Hook from Saddle as the attacker]] · **Both sides**: [[Submissions/Heel Hook/from Saddle|Heel Hook from Saddle]]
 
 </section>
 

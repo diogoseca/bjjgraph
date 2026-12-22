@@ -191,7 +191,8 @@ description: "How to execute the Transition to Rodeo Ride from turtle top in BJJ
       "thumbnailUrl": "https://i.ytimg.com/vi/S6o_HLxqd3c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/S6o_HLxqd3c?start=10",
       "url": "https://www.youtube.com/watch?v=S6o_HLxqd3c",
-      "duration": "PT230S"
+      "duration": "PT230S",
+      "uploadDate": "2014-12-08T20:34:38-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute the Transition to Rodeo Ride from turtle top in BJJ
       "thumbnailUrl": "https://i.ytimg.com/vi/EWDM-ozukW8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EWDM-ozukW8",
       "url": "https://www.youtube.com/watch?v=EWDM-ozukW8",
-      "duration": "PT409S"
+      "duration": "PT409S",
+      "uploadDate": "2018-09-06T09:43:00-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "How to execute the Transition to Rodeo Ride from turtle top in BJJ
 Executing the Transition to Rodeo Ride requires converting your standard turtle top control into an asymmetric riding position through deliberate angle change, grip establishment, and hip loading. The attacker must shift from a position of even bilateral pressure to one where the hips are loaded onto the opponent's torso from a perpendicular angle, one leg is posted for base, and the near arm is controlled to prevent defensive posting. The transition happens in a narrow timing window—after you have initial turtle control but before the opponent begins an escape sequence. Success depends on reading the opponent's defensive posture, selecting the appropriate grip configuration (gi vs no-gi), and committing to the angle change with enough speed to prevent the opponent from adjusting their defensive structure. The entire entry should flow as one continuous movement rather than a series of discrete steps, with each phase setting up the next.
 
 **From Position**: [[Positions/Turtle]] (Top)
+
+**Other side**: [[Transitions/Turtle to Rodeo Ride/Defender|Turtle to Rodeo Ride as the defender]] · **Both sides**: [[Transitions/Turtle to Rodeo Ride|Turtle to Rodeo Ride]]
 
 </section>
 

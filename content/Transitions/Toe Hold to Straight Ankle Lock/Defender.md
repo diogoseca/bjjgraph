@@ -152,6 +152,8 @@ From the defender's perspective, the attacker's grip switch from toe hold to str
 
 **Opponent's Starting Position**: [[Positions/Toe Hold Control]] (Top)
 
+**Other side**: [[Transitions/Toe Hold to Straight Ankle Lock/Attacker|Toe Hold to Straight Ankle Lock as the attacker]] · **Both sides**: [[Transitions/Toe Hold to Straight Ankle Lock|Toe Hold to Straight Ankle Lock]]
+
 </section>
 
 

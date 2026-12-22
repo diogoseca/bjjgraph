@@ -165,7 +165,8 @@ description: "How to defend against Triangle from Mount in BJJ. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/l-HhOV9UjJU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/l-HhOV9UjJU",
       "url": "https://www.youtube.com/watch?v=l-HhOV9UjJU",
-      "duration": "PT104S"
+      "duration": "PT104S",
+      "uploadDate": "2020-04-01T12:00:11-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The defender's strategic framework centers on three priorities in order: prevent
 At competition level, defending the mounted triangle demands composure under extreme pressure. Panic responses—thrashing, extending arms, or bridging without direction—accelerate the attacker's finishing sequence. The defender who stays calm, protects the trapped arm, maintains chin tuck, and times explosive movement to the attacker's commitment points has realistic escape pathways even from deeply locked positions. The goal is never to simply survive but to convert defensive crisis into positional recovery, ideally returning to closed guard where the positional dynamic resets entirely.
 
 **Opponent's Starting Position**: [[Positions/Mount/3-4 Mount]] (Top)
+
+**Other side**: [[Transitions/Triangle from Mount/Attacker|Triangle from Mount as the attacker]] · **Both sides**: [[Transitions/Triangle from Mount|Triangle from Mount]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "Complete attacking guide for the Leg Hook to Side Control pass. Le
       "thumbnailUrl": "https://i.ytimg.com/vi/xThHE-44Flk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xThHE-44Flk?start=28",
       "url": "https://www.youtube.com/watch?v=xThHE-44Flk",
-      "duration": "PT194S"
+      "duration": "PT194S",
+      "uploadDate": "2015-10-05T21:32:23-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Complete attacking guide for the Leg Hook to Side Control pass. Le
 As the top player executing this pass completion, your objective is to clear the bottom player's remaining leg entanglement and establish full side control in a single decisive sequence. The leg hook has already given you significant mechanical advantage—you have upper body control, forward pressure, and partial leg dominance. This transition converts that advantage into a completed pass. The critical challenge is extracting the hooked leg without creating space for guard recovery. Your upper body pressure must intensify during extraction to compensate for the momentary reduction in lower body control. Every successful execution follows the same principle: the legs follow the upper body, never the other way around. Establish crushing upper body dominance first, then the leg clearance becomes a mechanical formality rather than a contested battle.
 
 **From Position**: [[Positions/Leg Hook]] (Top)
+
+**Other side**: [[Transitions/Leg Hook to Side Control/Defender|Leg Hook to Side Control as the defender]] · **Both sides**: [[Transitions/Leg Hook to Side Control|Leg Hook to Side Control]]
 
 </section>
 

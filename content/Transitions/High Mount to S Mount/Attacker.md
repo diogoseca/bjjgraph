@@ -186,6 +186,8 @@ From the attacker's perspective, the High Mount to S Mount transition is the dec
 
 **From Position**: [[Positions/Mount/High Mount]] (Top)
 
+**Other side**: [[Transitions/High Mount to S Mount/Defender|High Mount to S Mount as the defender]] · **Both sides**: [[Transitions/High Mount to S Mount|High Mount to S Mount]]
+
 </section>
 
 

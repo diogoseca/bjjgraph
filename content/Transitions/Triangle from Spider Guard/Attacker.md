@@ -197,7 +197,8 @@ description: "Complete guide to executing the Triangle from Spider Guard in BJJ.
       "thumbnailUrl": "https://i.ytimg.com/vi/7ItTf1BFDZA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7ItTf1BFDZA",
       "url": "https://www.youtube.com/watch?v=7ItTf1BFDZA",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2023-08-28T22:52:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Complete guide to executing the Triangle from Spider Guard in BJJ.
       "thumbnailUrl": "https://i.ytimg.com/vi/wl48JJRddV8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wl48JJRddV8",
       "url": "https://www.youtube.com/watch?v=wl48JJRddV8",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2020-06-14T23:12:27-07:00"
     }
   ]
 }
@@ -222,6 +224,8 @@ description: "Complete guide to executing the Triangle from Spider Guard in BJJ.
 Executing the Triangle from Spider Guard requires mastering the push-pull mechanic that converts bilateral arm control into unilateral arm isolation. The key insight is that spider guard's fundamental structure—feet on biceps with sleeve grips—already creates the positional framework for triangle entry. Your task is to weaponize the asymmetry by driving one arm away while dragging the other across the centerline, then replacing your bicep hook with a triangle lock. Success depends on hip elevation timing, maintaining sleeve control through the transition phase, and immediately establishing the correct finishing angle once the lock is secured. The technique rewards precision over athleticism—proper mechanics make this entry available to practitioners of all body types.
 
 **From Position**: [[Positions/Spider Guard]] (Bottom)
+
+**Other side**: [[Transitions/Triangle from Spider Guard/Defender|Triangle from Spider Guard as the defender]] · **Both sides**: [[Transitions/Triangle from Spider Guard|Triangle from Spider Guard]]
 
 </section>
 

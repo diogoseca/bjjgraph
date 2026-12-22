@@ -165,7 +165,8 @@ description: "Defend against the heel hook from 50-50 Guard. Recognition cues, h
       "thumbnailUrl": "https://i.ytimg.com/vi/pGfZotHVstE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pGfZotHVstE",
       "url": "https://www.youtube.com/watch?v=pGfZotHVstE",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2020-12-27T19:59:41-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend against the heel hook from 50-50 Guard. Recognition cues, h
       "thumbnailUrl": "https://i.ytimg.com/vi/_hyZqLRwsWE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_hyZqLRwsWE",
       "url": "https://www.youtube.com/watch?v=_hyZqLRwsWE",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2020-04-01T21:40:41-07:00"
     }
   ]
 }
@@ -191,6 +193,8 @@ Defending the heel hook from 50-50 Guard requires immediate recognition and prio
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/50-50 Guard]] (Top)
 
+
+**Other side**: [[Submissions/Heel Hook/from 50-50 Guard/Attacker|Heel Hook from 50-50 Guard as the attacker]] · **Both sides**: [[Submissions/Heel Hook/from 50-50 Guard|Heel Hook from 50-50 Guard]]
 
 </section>
 

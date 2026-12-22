@@ -191,7 +191,8 @@ description: "Master the Seat Belt Peel Escape execution from back control botto
       "thumbnailUrl": "https://i.ytimg.com/vi/vJfeAgF0oHM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vJfeAgF0oHM",
       "url": "https://www.youtube.com/watch?v=vJfeAgF0oHM",
-      "duration": "PT160S"
+      "duration": "PT160S",
+      "uploadDate": "2022-10-08T10:00:11-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Master the Seat Belt Peel Escape execution from back control botto
 Executing the Seat Belt Peel Escape requires precise hand mechanics, strategic timing, and coordinated hip movement to break the structural foundation of your opponent's back control. As the person trapped in seat belt control, your goal is to systematically separate your opponent's clasped hands by isolating their over-arm and peeling it away from their under-arm connection point. This technique demands patience over explosiveness, using incremental grip degradation and properly timed hip escapes to convert grip separation into positional recovery. The peel mechanic works by applying rotational force to the weakest point of the opponent's grip connection while simultaneously creating torque through hip movement that amplifies the separation effect.
 
 **From Position**: [[Positions/Back Control/Seat Belt Control Back]] (Bottom)
+
+**Other side**: [[Transitions/Seat Belt Peel Escape/Defender|Seat Belt Peel Escape as the defender]] · **Both sides**: [[Transitions/Seat Belt Peel Escape|Seat Belt Peel Escape]]
 
 </section>
 

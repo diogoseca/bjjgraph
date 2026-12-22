@@ -162,6 +162,8 @@ The defender's primary advantage is timing. The transition from leg drag to ashi
 
 **Opponent's Starting Position**: [[Positions/Leg Drag Control]] (Top)
 
+**Other side**: [[Transitions/Leg Drag to Inside Ashi/Attacker|Leg Drag to Inside Ashi as the attacker]] · **Both sides**: [[Transitions/Leg Drag to Inside Ashi|Leg Drag to Inside Ashi]]
+
 </section>
 
 

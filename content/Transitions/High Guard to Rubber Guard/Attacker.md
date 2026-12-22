@@ -197,7 +197,8 @@ description: "Master the High Guard to Rubber Guard transition as the bottom pla
       "thumbnailUrl": "https://i.ytimg.com/vi/WliTCjEDA-8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WliTCjEDA-8",
       "url": "https://www.youtube.com/watch?v=WliTCjEDA-8",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2022-10-11T08:46:44-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Master the High Guard to Rubber Guard transition as the bottom pla
 As the bottom player executing the High Guard to Rubber Guard transition, your objective is to convert standard closed guard control into the more dominant Rubber Guard configuration. This requires systematic posture breaking, climbing your guard high on the opponent's back, and threading your leg across their shoulder to establish Mission Control. Success depends on precise timing, adequate flexibility, and maintaining continuous control throughout each phase of the transition to prevent the opponent from recovering posture or opening your guard. The transition creates a decision tree where every defensive reaction from the top player opens a different offensive pathway within the Rubber Guard system.
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
+
+**Other side**: [[Transitions/High Guard to Rubber Guard/Defender|High Guard to Rubber Guard as the defender]] · **Both sides**: [[Transitions/High Guard to Rubber Guard|High Guard to Rubber Guard]]
 
 </section>
 

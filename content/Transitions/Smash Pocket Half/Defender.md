@@ -152,6 +152,8 @@ Defending the Smash Pocket Half requires understanding the sequential nature of 
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Pocket Half Guard]] (Top)
 
+**Other side**: [[Transitions/Smash Pocket Half/Attacker|Smash Pocket Half as the attacker]] · **Both sides**: [[Transitions/Smash Pocket Half|Smash Pocket Half]]
+
 </section>
 
 

@@ -184,6 +184,8 @@ Strategically, the Reverse X to Back Take creates a powerful dilemma for the opp
 
 **From Position**: [[Positions/X-Guard/Reverse X-Guard]] (Bottom)
 
+**Other side**: [[Transitions/Reverse X to Back Take/Defender|Reverse X to Back Take as the defender]] · **Both sides**: [[Transitions/Reverse X to Back Take|Reverse X to Back Take]]
+
 </section>
 
 

@@ -181,6 +181,8 @@ The Spine Lock is an advanced spinal compression submission that targets the opp
 **From Position**: [[Positions/Twister Control/Truck]] (Top)
 
 
+**Other side**: [[Submissions/Spine Lock/from Truck/Defender|Spine Lock from Truck as the defender]] · **Both sides**: [[Submissions/Spine Lock/from Truck|Spine Lock from Truck]]
+
 </section>
 
 

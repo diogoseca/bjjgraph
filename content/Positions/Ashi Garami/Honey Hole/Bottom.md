@@ -170,7 +170,8 @@ description: "Master Honey Hole defense in BJJ. Escape techniques, heel hook def
       "thumbnailUrl": "https://i.ytimg.com/vi/PhS9Xj-4KbA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PhS9Xj-4KbA",
       "url": "https://www.youtube.com/watch?v=PhS9Xj-4KbA",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2022-09-22T09:05:12-07:00"
     }
   ]
 }
@@ -187,6 +188,8 @@ Honey Hole Position Bottom (also called Inside Ashi Garami Bottom, Saddle Bottom
 From bottom of Honey Hole, your leg is trapped between opponent's legs with their inside leg triangled around your leg, controlling your hip and preventing rotation. Your heel is exposed and captured by opponent's hands, positioned for immediate heel hook application. The position is characterized by extreme limitation of defensive options - you cannot effectively pull your leg free, rotation is restricted by leg triangle, and opponent's control enables rapid submission finishing.
 
 Strategically, being on bottom of Honey Hole is survival situation rather than competitive position. Goal is immediate escape or, if escape impossible, recognizing submission inevitability and tapping before injury. Position is so dominant for top player that defensive success rates are significantly lower than other defensive positions. Modern leg lock systems have made Honey Hole bottom one of most feared positions in competition.
+
+**Other side**: [[Positions/Ashi Garami/Honey Hole/Top|Honey Hole from the top]] · **Both sides**: [[Positions/Ashi Garami/Honey Hole|Honey Hole]]
 
 </section>
 
@@ -274,7 +277,7 @@ Strategically, being on bottom of Honey Hole is survival situation rather than c
 
 
 **If opponent has locked heel hook grip with triangle secured and begins applying pressure:**
-- Execute **[[Tap Out/Attacker|Tap Out]]** → [[game-over]] (Probability: 95%)
+- Execute **Tap Out** → [[game-over]] (Probability: 95%)
 - Execute **[[Transitions/Rolling Back Take/Attacker|Rolling Back Take]]** → [[Positions/Open Guard]] (Probability: 5%)
 
 

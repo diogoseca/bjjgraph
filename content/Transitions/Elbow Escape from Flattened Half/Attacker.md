@@ -186,6 +186,8 @@ Executing the elbow escape from flattened half guard demands patience, precision
 
 **From Position**: [[Positions/Half Guard/Flattened Half Guard]] (Bottom)
 
+**Other side**: [[Transitions/Elbow Escape from Flattened Half/Defender|Elbow Escape from Flattened Half as the defender]] · **Both sides**: [[Transitions/Elbow Escape from Flattened Half|Elbow Escape from Flattened Half]]
+
 </section>
 
 

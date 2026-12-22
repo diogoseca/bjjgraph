@@ -185,7 +185,8 @@ description: "How to execute Leg Drag to North-South in BJJ. Attacking perspecti
       "thumbnailUrl": "https://i.ytimg.com/vi/AwwJ1HI7D20/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AwwJ1HI7D20",
       "url": "https://www.youtube.com/watch?v=AwwJ1HI7D20",
-      "duration": "PT75S"
+      "duration": "PT75S",
+      "uploadDate": "2017-12-13T00:00:00-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Leg Drag to North-South in BJJ. Attacking perspecti
       "thumbnailUrl": "https://i.ytimg.com/vi/yCIUXFyowFs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yCIUXFyowFs?start=40",
       "url": "https://www.youtube.com/watch?v=yCIUXFyowFs",
-      "duration": "PT159S"
+      "duration": "PT159S",
+      "uploadDate": "2024-07-04T04:35:14-07:00"
     }
   ]
 }
@@ -214,6 +216,8 @@ This transition exploits a fundamental positional reality: when opponents focus 
 From a systematic perspective, the leg drag to north-south fills an essential gap in the leg drag passing system. Without this option, determined defenders can effectively stall the leg drag position by maintaining strong shoulder frames and preventing the standard consolidation pathways. Adding north-south as a tertiary option creates a complete dilemma system: defend the back take, defend the mount, or defend north-south—but defending all three simultaneously becomes mechanically impossible. This transition is particularly effective against opponents who have strong frames but less mobile hips, as it punishes static defensive structures.
 
 **From Position**: [[Positions/Leg Drag Control]] (Top)
+
+**Other side**: [[Transitions/Leg Drag to North-South/Defender|Leg Drag to North-South as the defender]] · **Both sides**: [[Transitions/Leg Drag to North-South|Leg Drag to North-South]]
 
 </section>
 

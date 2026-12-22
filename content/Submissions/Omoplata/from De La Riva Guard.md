@@ -51,7 +51,8 @@ description: "Master the omoplata from De La Riva Guard. Leverage DLR hooks and 
       "thumbnailUrl": "https://i.ytimg.com/vi/-8A6PGIp-P4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-8A6PGIp-P4",
       "url": "https://www.youtube.com/watch?v=-8A6PGIp-P4",
-      "duration": "PT116S"
+      "duration": "PT116S",
+      "uploadDate": "2019-06-03T12:58:04-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the omoplata from De La Riva Guard. Leverage DLR hooks and 
       "thumbnailUrl": "https://i.ytimg.com/vi/CK-STgse6C0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CK-STgse6C0",
       "url": "https://www.youtube.com/watch?v=CK-STgse6C0",
-      "duration": "PT124S"
+      "duration": "PT124S",
+      "uploadDate": "2019-06-18T05:37:55-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the omoplata from De La Riva Guard. Leverage DLR hooks and 
       "thumbnailUrl": "https://i.ytimg.com/vi/akGJ-RfjkAg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/akGJ-RfjkAg",
       "url": "https://www.youtube.com/watch?v=akGJ-RfjkAg",
-      "duration": "PT164S"
+      "duration": "PT164S",
+      "uploadDate": "2015-05-26T14:47:46-07:00"
     },
     {
       "@type": "VideoObject",
@@ -81,7 +84,8 @@ description: "Master the omoplata from De La Riva Guard. Leverage DLR hooks and 
       "thumbnailUrl": "https://i.ytimg.com/vi/cQEVTjYCq0M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cQEVTjYCq0M",
       "url": "https://www.youtube.com/watch?v=cQEVTjYCq0M",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2019-01-12T05:01:14-08:00"
     }
   ]
 }

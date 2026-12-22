@@ -157,7 +157,8 @@ description: "Complete defensive guide against the Suplex from Rear Clinch. Cove
       "thumbnailUrl": "https://i.ytimg.com/vi/LXn4w_Gq8a4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LXn4w_Gq8a4",
       "url": "https://www.youtube.com/watch?v=LXn4w_Gq8a4",
-      "duration": "PT78S"
+      "duration": "PT78S",
+      "uploadDate": "2023-06-13T12:15:38-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Complete defensive guide against the Suplex from Rear Clinch. Cove
       "thumbnailUrl": "https://i.ytimg.com/vi/gbTSgq2M4ns/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gbTSgq2M4ns",
       "url": "https://www.youtube.com/watch?v=gbTSgq2M4ns",
-      "duration": "PT279S"
+      "duration": "PT279S",
+      "uploadDate": "2022-01-23T20:00:36-08:00"
     }
   ]
 }
@@ -182,6 +184,8 @@ description: "Complete defensive guide against the Suplex from Rear Clinch. Cove
 As the defender against a Suplex from Rear Clinch, your immediate priority is preventing the opponent from generating the lifting force needed to execute the throw. This requires recognizing the suplex setup early through tactile and positional cues, then deploying specific defensive mechanics that neutralize the lift before it develops dangerous momentum. The suplex is one of the most difficult takedowns to defend once it has been fully initiated, making early recognition and proactive defense essential. Your defensive hierarchy should prioritize preventing the lift entirely, then if lifted, controlling the landing angle to minimize positional damage, and finally recovering to the best possible position if the throw completes.
 
 **Opponent's Starting Position**: [[Positions/Standing Rear Clinch]] (Top)
+
+**Other side**: [[Transitions/Suplex from Rear Clinch/Attacker|Suplex from Rear Clinch as the attacker]] · **Both sides**: [[Transitions/Suplex from Rear Clinch|Suplex from Rear Clinch]]
 
 </section>
 

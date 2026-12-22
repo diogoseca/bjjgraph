@@ -165,7 +165,8 @@ description: "How to defend against Double Leg Entry in BJJ. Recognition cues, d
       "thumbnailUrl": "https://i.ytimg.com/vi/Io79xaXZx_c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Io79xaXZx_c?start=22",
       "url": "https://www.youtube.com/watch?v=Io79xaXZx_c",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2020-03-04T10:01:37-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Double Leg Entry in BJJ. Recognition cues, d
       "thumbnailUrl": "https://i.ytimg.com/vi/iPZ2ZB0A1Fs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iPZ2ZB0A1Fs",
       "url": "https://www.youtube.com/watch?v=iPZ2ZB0A1Fs",
-      "duration": "PT85S"
+      "duration": "PT85S",
+      "uploadDate": "2019-10-09T18:13:24-07:00"
     }
   ]
 }
@@ -192,6 +194,8 @@ Defending the double leg entry requires a layered defensive system that begins w
 Once the shot is initiated, the defender's response must be immediate and mechanically sound. The sprawl remains the highest-percentage defensive response, but it must be complemented by hand positioning that controls the attacker's head and shoulders, denying them the structural connection needed to complete the entry. The defender who understands that the double leg requires continuous forward momentum can exploit this commitment by redirecting the attacker's energy rather than simply resisting it. Counter-offensive opportunities arise naturally from successful defense - the sprawl creates front headlock positioning, the guillotine threatens during poor head placement, and guard pulling converts a failed defense into a controlled ground position. Understanding these counter-pathways transforms defense from survival into strategic advantage.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Double Leg Entry/Attacker|Double Leg Entry as the attacker]] · **Both sides**: [[Transitions/Double Leg Entry|Double Leg Entry]]
 
 </section>
 

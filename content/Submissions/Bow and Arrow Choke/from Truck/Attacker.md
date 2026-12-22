@@ -191,7 +191,8 @@ description: "Attack the Bow and Arrow Choke from Truck. Collar grip setup from 
       "thumbnailUrl": "https://i.ytimg.com/vi/PsmALCcIBic/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PsmALCcIBic",
       "url": "https://www.youtube.com/watch?v=PsmALCcIBic",
-      "duration": "PT131S"
+      "duration": "PT131S",
+      "uploadDate": "2016-07-12T14:27:53-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Attacking with the Bow and Arrow Choke from the Truck requires understanding tha
 
 **From Position**: [[Positions/Twister Control/Truck]] (Top)
 
+
+**Other side**: [[Submissions/Bow and Arrow Choke/from Truck/Defender|Bow and Arrow Choke from Truck as the defender]] · **Both sides**: [[Submissions/Bow and Arrow Choke/from Truck|Bow and Arrow Choke from Truck]]
 
 </section>
 

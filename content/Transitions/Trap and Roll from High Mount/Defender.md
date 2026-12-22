@@ -152,6 +152,8 @@ Defending the Trap and Roll from High Mount requires the top player to recognize
 
 **Opponent's Starting Position**: [[Positions/Mount/High Mount]] (Bottom)
 
+**Other side**: [[Transitions/Trap and Roll from High Mount/Attacker|Trap and Roll from High Mount as the attacker]] · **Both sides**: [[Transitions/Trap and Roll from High Mount|Trap and Roll from High Mount]]
+
 </section>
 
 

@@ -191,7 +191,8 @@ description: "Execute the bridge escape from Kesa Gatame to recover half guard. 
       "thumbnailUrl": "https://i.ytimg.com/vi/PfkG6R7bbeo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PfkG6R7bbeo",
       "url": "https://www.youtube.com/watch?v=PfkG6R7bbeo",
-      "duration": "PT171S"
+      "duration": "PT171S",
+      "uploadDate": "2018-11-08T09:46:07-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Execute the bridge escape from Kesa Gatame to recover half guard. 
 As the bottom player executing the bridge escape from Kesa Gatame, your objective is to generate explosive upward displacement that disrupts the top player's base, create space through hip rotation, and recover half guard by inserting your knee before the opponent can re-consolidate control. The escape requires systematic preparation—controlling the opponent's far arm, planting feet optimally, and identifying the correct timing window—before committing to the explosive bridge. Success depends on treating this as a coordinated sequence rather than a single explosive movement, with each preparatory step increasing the probability of the bridge generating enough displacement for guard recovery.
 
 **From Position**: [[Positions/Side Control/Kesa Gatame]] (Bottom)
+
+**Other side**: [[Transitions/Bridge Escape from Kesa Gatame/Defender|Bridge Escape from Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Bridge Escape from Kesa Gatame|Bridge Escape from Kesa Gatame]]
 
 </section>
 

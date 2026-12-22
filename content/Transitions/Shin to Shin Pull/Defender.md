@@ -162,6 +162,8 @@ Successful defense operates on a timeline: the earlier you react, the more optio
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
 
+**Other side**: [[Transitions/Shin to Shin Pull/Attacker|Shin to Shin Pull as the attacker]] · **Both sides**: [[Transitions/Shin to Shin Pull|Shin to Shin Pull]]
+
 </section>
 
 

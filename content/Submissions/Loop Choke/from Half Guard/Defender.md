@@ -165,7 +165,8 @@ description: "How to defend the Loop Choke from Half Guard Bottom in BJJ. Recogn
       "thumbnailUrl": "https://i.ytimg.com/vi/pZmJpXSwRTk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pZmJpXSwRTk",
       "url": "https://www.youtube.com/watch?v=pZmJpXSwRTk",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2021-01-10T17:02:22-08:00"
     }
   ]
 }
@@ -183,6 +184,8 @@ Once the collar is threaded under the chin and the attacker begins sprawling, th
 
 **Opponent's Starting Position**: [[Positions/Half Guard]] (Top)
 
+
+**Other side**: [[Submissions/Loop Choke/from Half Guard/Attacker|Loop Choke from Half Guard as the attacker]] · **Both sides**: [[Submissions/Loop Choke/from Half Guard|Loop Choke from Half Guard]]
 
 </section>
 

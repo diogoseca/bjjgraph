@@ -51,7 +51,8 @@ description: "Master the Bow and Arrow Choke from Truck. Learn collar grip setup
       "thumbnailUrl": "https://i.ytimg.com/vi/PsmALCcIBic/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PsmALCcIBic",
       "url": "https://www.youtube.com/watch?v=PsmALCcIBic",
-      "duration": "PT131S"
+      "duration": "PT131S",
+      "uploadDate": "2016-07-12T14:27:53-07:00"
     }
   ]
 }

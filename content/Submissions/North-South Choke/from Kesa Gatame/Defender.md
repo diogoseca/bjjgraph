@@ -165,7 +165,8 @@ description: "How to defend and escape the North-South Choke from Kesa Gatame. R
       "thumbnailUrl": "https://i.ytimg.com/vi/O-2iSvT8zDk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/O-2iSvT8zDk",
       "url": "https://www.youtube.com/watch?v=O-2iSvT8zDk",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2020-08-15T20:09:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend and escape the North-South Choke from Kesa Gatame. R
       "thumbnailUrl": "https://i.ytimg.com/vi/CC8b5mR79OI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CC8b5mR79OI",
       "url": "https://www.youtube.com/watch?v=CC8b5mR79OI",
-      "duration": "PT159S"
+      "duration": "PT159S",
+      "uploadDate": "2018-12-05T13:24:44-08:00"
     }
   ]
 }
@@ -193,6 +195,8 @@ The defender must prioritize keeping their chin tucked to limit arm threading de
 
 **Opponent's Starting Position**: [[Positions/Side Control/Kesa Gatame]] (Top)
 
+
+**Other side**: [[Submissions/North-South Choke/from Kesa Gatame/Attacker|North-South Choke from Kesa Gatame as the attacker]] · **Both sides**: [[Submissions/North-South Choke/from Kesa Gatame|North-South Choke from Kesa Gatame]]
 
 </section>
 

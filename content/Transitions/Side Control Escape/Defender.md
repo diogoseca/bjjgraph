@@ -157,7 +157,8 @@ description: "How to maintain side control against escape attempts in BJJ. Recog
       "thumbnailUrl": "https://i.ytimg.com/vi/XaYoAcTeKkk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XaYoAcTeKkk",
       "url": "https://www.youtube.com/watch?v=XaYoAcTeKkk",
-      "duration": "PT32S"
+      "duration": "PT32S",
+      "uploadDate": "2022-11-17T06:41:55-08:00"
     }
   ]
 }
@@ -172,6 +173,8 @@ description: "How to maintain side control against escape attempts in BJJ. Recog
 The Side Control Escape Defender is the top player working to maintain dominant side control position while the bottom player attempts to escape and recover guard. Defending against side control escapes requires understanding the bottom player's escape mechanics so you can preemptively shut down each stage of their sequence - framing, bridging, hip escape, hip rotation, and guard recovery. Effective retention combines heavy crossface pressure to prevent hip rotation, hip-to-hip connection to eliminate shrimping space, and near-side arm control to limit the bottom player's framing options. The defender must recognize early indicators of escape attempts and apply appropriate counters before the escape sequence gains momentum, because once the bottom player successfully turns their hips and inserts a knee shield, re-establishing side control becomes extremely difficult. The best defenders use the bottom player's escape reactions as triggers for position advancement to mount or knee on belly, or as openings for submission attacks, transforming the opponent's defensive movements into offensive opportunities.
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Bottom)
+
+**Other side**: [[Transitions/Side Control Escape/Attacker|Side Control Escape as the attacker]] · **Both sides**: [[Transitions/Side Control Escape|Side Control Escape]]
 
 </section>
 

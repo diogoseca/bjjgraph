@@ -191,7 +191,8 @@ description: "Execute the collar sleeve to spider guard transition. Master grip 
       "thumbnailUrl": "https://i.ytimg.com/vi/gmZKStViqNo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gmZKStViqNo?start=39",
       "url": "https://www.youtube.com/watch?v=gmZKStViqNo",
-      "duration": "PT325S"
+      "duration": "PT325S",
+      "uploadDate": "2023-11-28T14:58:26-08:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "Execute the collar sleeve to spider guard transition. Master grip 
 As the attacker executing the collar sleeve to spider guard transition, your objective is to convert your current asymmetric grip structure into the bilateral control of spider guard without sacrificing positional integrity. The transition demands precise sequencing where your feet lead the conversion by establishing bicep contact before your hands change grips. The critical moment occurs when you release the collar grip to reach for the second sleeve, creating a brief vulnerability window that must be minimized through preparatory foot positioning and opponent off-balancing. Success depends on reading your opponent's posture and timing the grip switch during moments when they cannot capitalize on the temporary control gap.
 
 **From Position**: [[Positions/Collar Sleeve Guard]] (Bottom)
+
+**Other side**: [[Transitions/Collar Sleeve to Spider Guard/Defender|Collar Sleeve to Spider Guard as the defender]] · **Both sides**: [[Transitions/Collar Sleeve to Spider Guard|Collar Sleeve to Spider Guard]]
 
 </section>
 

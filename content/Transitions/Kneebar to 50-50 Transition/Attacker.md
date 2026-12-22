@@ -197,7 +197,8 @@ description: "Master the attacker perspective for the kneebar to 50-50 transitio
       "thumbnailUrl": "https://i.ytimg.com/vi/Q97KDIJayWo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Q97KDIJayWo?start=37",
       "url": "https://www.youtube.com/watch?v=Q97KDIJayWo",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2013-04-12T20:24:22-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Master the attacker perspective for the kneebar to 50-50 transitio
 From the attacker's perspective, the kneebar to 50-50 transition is a calculated positional upgrade that converts a defended submission position into a versatile attacking platform. The attacker must read their opponent's kneebar defense, recognize when the finish probability has dropped below a productive threshold, and smoothly redirect into 50-50 where fresh attack chains become available. The transition requires maintaining continuous leg control throughout the positional shift while threading into a new entanglement configuration. Timing is paramount: initiating too early abandons a viable kneebar, while waiting too long allows the defender to build frames and begin their own escape sequence. The attacker who masters this transition transforms every kneebar defense into a pathway toward heel hooks, calf slicers, and back takes.
 
 **From Position**: [[Positions/Kneebar Control]] (Top)
+
+**Other side**: [[Transitions/Kneebar to 50-50 Transition/Defender|Kneebar to 50-50 Transition as the defender]] · **Both sides**: [[Transitions/Kneebar to 50-50 Transition|Kneebar to 50-50 Transition]]
 
 </section>
 

@@ -191,7 +191,8 @@ description: "Master completing the guard pass from quarter guard top position. 
       "thumbnailUrl": "https://i.ytimg.com/vi/foE-SZ3npu8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/foE-SZ3npu8",
       "url": "https://www.youtube.com/watch?v=foE-SZ3npu8",
-      "duration": "PT34S"
+      "duration": "PT34S",
+      "uploadDate": "2017-07-27T17:20:31-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Master completing the guard pass from quarter guard top position. 
       "thumbnailUrl": "https://i.ytimg.com/vi/kTSMGYlVJKY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kTSMGYlVJKY",
       "url": "https://www.youtube.com/watch?v=kTSMGYlVJKY",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2021-09-11T18:39:09-07:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Master completing the guard pass from quarter guard top position. 
 Completing the pass from quarter guard is the top player's highest-priority action from this transitional position. You have already invested significant energy winning the underhook battle, establishing crossface control, and advancing your hips past the opponent's centerline. The complete pass converts that investment into three IBJJF points and access to the side control submission platform. The technique demands coordinated upper body pressure maintenance during leg extraction—the moment you reduce crossface weight to free your leg, the bottom player will attempt to recover frames, insert a knee shield, or initiate sweeps. Your success depends on making the extraction invisible under sustained pressure rather than treating it as a separate phase that telegraphs your intention.
 
 **From Position**: [[Positions/Quarter Guard]] (Top)
+
+**Other side**: [[Transitions/Complete Pass from Quarter/Defender|Complete Pass from Quarter as the defender]] · **Both sides**: [[Transitions/Complete Pass from Quarter|Complete Pass from Quarter]]
 
 </section>
 

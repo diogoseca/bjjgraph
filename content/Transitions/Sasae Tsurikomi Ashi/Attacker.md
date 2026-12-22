@@ -191,7 +191,8 @@ description: "How to execute Sasae Tsurikomi Ashi in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/CnQcCKjqiic/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CnQcCKjqiic",
       "url": "https://www.youtube.com/watch?v=CnQcCKjqiic",
-      "duration": "PT137S"
+      "duration": "PT137S",
+      "uploadDate": "2024-07-31T16:12:05-07:00"
     }
   ]
 }
@@ -206,6 +207,8 @@ description: "How to execute Sasae Tsurikomi Ashi in BJJ. Attacking perspective 
 Sasae Tsurikomi Ashi (propping drawing ankle throw) is a classic judo foot sweep technique that has been successfully adapted into modern Brazilian Jiu-Jitsu for standing exchanges. This technique exploits forward momentum and circular movement, using precise timing to block the opponent's ankle while simultaneously lifting and pulling their upper body. The beauty of Sasae Tsurikomi Ashi lies in its minimal force requirement - when executed with proper timing, the opponent's own movement and weight distribution do most of the work. Unlike power-based takedowns, this technique relies on kuzushi (off-balancing) and precise placement of the blocking foot. The throw is particularly effective against opponents who step forward aggressively or maintain an upright, forward-leaning posture. In BJJ competition, this technique offers a clean takedown that can lead directly to dominant positions, making it valuable for competitors who prefer technical entries over wrestling-heavy approaches.
 
 **From Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Sasae Tsurikomi Ashi/Defender|Sasae Tsurikomi Ashi as the defender]] · **Both sides**: [[Transitions/Sasae Tsurikomi Ashi|Sasae Tsurikomi Ashi]]
 
 </section>
 

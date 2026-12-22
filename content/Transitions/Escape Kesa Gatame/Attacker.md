@@ -191,7 +191,8 @@ description: "Execute the Escape from Kesa Gatame in BJJ. Step-by-step guide to 
       "thumbnailUrl": "https://i.ytimg.com/vi/chpoSczCLTI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/chpoSczCLTI",
       "url": "https://www.youtube.com/watch?v=chpoSczCLTI",
-      "duration": "PT19S"
+      "duration": "PT19S",
+      "uploadDate": "2022-09-29T13:28:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Execute the Escape from Kesa Gatame in BJJ. Step-by-step guide to 
       "thumbnailUrl": "https://i.ytimg.com/vi/2M_6VytUaus/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2M_6VytUaus",
       "url": "https://www.youtube.com/watch?v=2M_6VytUaus",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2021-03-09T19:43:15-08:00"
     }
   ]
 }
@@ -216,6 +218,8 @@ description: "Execute the Escape from Kesa Gatame in BJJ. Step-by-step guide to 
 As the attacker executing the Escape from Kesa Gatame, your objective is to systematically dismantle the top player's perpendicular pin through frame creation, base disruption, and explosive escape mechanics. Unlike standard side control escapes that rely on shrimping, kesa gatame escapes demand bridge-and-turn mechanics that exploit the unique vulnerabilities of the perpendicular angle. Your escape progression begins with establishing breathing space through frames, proceeds through attacking the opponent's base stability, and culminates in explosive guard recovery or turtle transition. The key tactical insight is that scarf hold becomes vulnerable when the top player commits weight in any direction, creating escape windows on the opposite side.
 
 **From Position**: [[Positions/Side Control/Kesa Gatame]] (Bottom)
+
+**Other side**: [[Transitions/Escape Kesa Gatame/Defender|Escape Kesa Gatame as the defender]] · **Both sides**: [[Transitions/Escape Kesa Gatame|Escape Kesa Gatame]]
 
 </section>
 

@@ -52,7 +52,8 @@ description: "Master the Arm Triangle choke in BJJ. Setup from side control, exe
       "thumbnailUrl": "https://i.ytimg.com/vi/tc-XXMg7v48/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tc-XXMg7v48",
       "url": "https://www.youtube.com/watch?v=tc-XXMg7v48",
-      "duration": "PT145S"
+      "duration": "PT145S",
+      "uploadDate": "2021-08-28T04:30:08-07:00"
     },
     {
       "@type": "VideoObject",
@@ -62,7 +63,8 @@ description: "Master the Arm Triangle choke in BJJ. Setup from side control, exe
       "thumbnailUrl": "https://i.ytimg.com/vi/YHCZ7SHep5k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YHCZ7SHep5k",
       "url": "https://www.youtube.com/watch?v=YHCZ7SHep5k",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2023-09-11T22:35:36-07:00"
     },
     {
       "@type": "VideoObject",
@@ -72,7 +74,8 @@ description: "Master the Arm Triangle choke in BJJ. Setup from side control, exe
       "thumbnailUrl": "https://i.ytimg.com/vi/wrZCRBlAB3Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wrZCRBlAB3Y",
       "url": "https://www.youtube.com/watch?v=wrZCRBlAB3Y",
-      "duration": "PT265S"
+      "duration": "PT265S",
+      "uploadDate": "2021-09-22T06:00:36-07:00"
     },
     {
       "@type": "VideoObject",
@@ -82,7 +85,8 @@ description: "Master the Arm Triangle choke in BJJ. Setup from side control, exe
       "thumbnailUrl": "https://i.ytimg.com/vi/WSz5MbUhb_0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WSz5MbUhb_0",
       "url": "https://www.youtube.com/watch?v=WSz5MbUhb_0",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2018-04-10T02:55:28-07:00"
     }
   ]
 }

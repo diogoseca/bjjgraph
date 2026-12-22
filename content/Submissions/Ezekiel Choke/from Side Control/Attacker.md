@@ -197,7 +197,8 @@ description: "Learn to attack with the Ezekiel Choke from side control top. Step
       "thumbnailUrl": "https://i.ytimg.com/vi/l5E5EYTOkYI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/l5E5EYTOkYI",
       "url": "https://www.youtube.com/watch?v=l5E5EYTOkYI",
-      "duration": "PT123S"
+      "duration": "PT123S",
+      "uploadDate": "2023-06-30T12:37:46-07:00"
     }
   ]
 }
@@ -213,6 +214,8 @@ Attacking with the Ezekiel Choke from side control exploits the perpendicular bo
 
 **From Position**: [[Positions/Side Control]] (Top)
 
+
+**Other side**: [[Submissions/Ezekiel Choke/from Side Control/Defender|Ezekiel Choke from Side Control as the defender]] · **Both sides**: [[Submissions/Ezekiel Choke/from Side Control|Ezekiel Choke from Side Control]]
 
 </section>
 

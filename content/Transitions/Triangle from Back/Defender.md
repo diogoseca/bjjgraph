@@ -165,7 +165,8 @@ description: "How to defend against Triangle from Back in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/qZ5ahQCqrTE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qZ5ahQCqrTE?start=43",
       "url": "https://www.youtube.com/watch?v=qZ5ahQCqrTE",
-      "duration": "PT110S"
+      "duration": "PT110S",
+      "uploadDate": "2023-02-16T16:19:07-08:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ The defensive priority hierarchy is clear: first, prevent the leg from clearing 
 Successful defense against this technique demands a balance between defending the rear naked choke and denying the triangle entry. Experienced defenders learn to keep one hand fighting the choke while the other monitors the attacker's hip and leg movement, ready to block any leg threading attempt. This split-attention defensive posture is more demanding but eliminates the binary choice between choke defense and triangle vulnerability that the attacker is trying to exploit.
 
 **Opponent's Starting Position**: [[Positions/Harness]] (Top)
+
+**Other side**: [[Transitions/Triangle from Back/Attacker|Triangle from Back as the attacker]] · **Both sides**: [[Transitions/Triangle from Back|Triangle from Back]]
 
 </section>
 

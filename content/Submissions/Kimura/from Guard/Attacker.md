@@ -185,7 +185,8 @@ description: "How to execute Kimura from Guard in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/KAxTmcxGc60/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KAxTmcxGc60",
       "url": "https://www.youtube.com/watch?v=KAxTmcxGc60",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2022-01-29T10:14:17-08:00"
     }
   ]
 }
@@ -201,6 +202,8 @@ The Kimura from Guard is a fundamental shoulder lock that can be applied from mu
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
+
+**Other side**: [[Submissions/Kimura/from Guard/Defender|Kimura from Guard as the defender]] · **Both sides**: [[Submissions/Kimura/from Guard|Kimura from Guard]]
 
 </section>
 

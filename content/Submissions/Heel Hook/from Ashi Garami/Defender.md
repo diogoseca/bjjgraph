@@ -170,7 +170,8 @@ description: "Defend against the heel hook from Ashi Garami with early recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/KmGhb2j68Ng/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KmGhb2j68Ng",
       "url": "https://www.youtube.com/watch?v=KmGhb2j68Ng",
-      "duration": "PT33S"
+      "duration": "PT33S",
+      "uploadDate": "2023-09-07T20:53:36-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Defend against the heel hook from Ashi Garami with early recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/2RLgyzWN71Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2RLgyzWN71Y",
       "url": "https://www.youtube.com/watch?v=2RLgyzWN71Y",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2021-08-24T01:59:07-07:00"
     }
   ]
 }
@@ -199,6 +201,8 @@ Defending the heel hook from Ashi Garami demands early recognition and immediate
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami]] (Bottom)
 
+
+**Other side**: [[Submissions/Heel Hook/from Ashi Garami/Attacker|Heel Hook from Ashi Garami as the attacker]] · **Both sides**: [[Submissions/Heel Hook/from Ashi Garami|Heel Hook from Ashi Garami]]
 
 </section>
 

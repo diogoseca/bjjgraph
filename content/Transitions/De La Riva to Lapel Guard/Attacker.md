@@ -178,7 +178,8 @@ description: "How to enter lapel guard from De La Riva in BJJ. Attacking perspec
       "thumbnailUrl": "https://i.ytimg.com/vi/n5_uWP0hc_c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/n5_uWP0hc_c?start=262",
       "url": "https://www.youtube.com/watch?v=n5_uWP0hc_c",
-      "duration": "PT670S"
+      "duration": "PT670S",
+      "uploadDate": "2026-03-10T16:58:43-07:00"
     }
   ]
 }
@@ -200,6 +201,8 @@ The entry capitalizes on the geometry De La Riva already provides: your hook is 
 The transition rewards patience and timing over speed. Rushing the extraction before the opponent commits their weight forward usually results in losing the hook and conceding the guard. The strongest entries happen when the opponent stands to pass or postures aggressively, momentarily fixing their lead leg in place and giving you the window to complete the wrap.
 
 **From Position**: [[Positions/De La Riva Guard]] (Bottom)
+
+**Other side**: [[Transitions/De La Riva to Lapel Guard/Defender|De La Riva to Lapel Guard as the defender]] · **Both sides**: [[Transitions/De La Riva to Lapel Guard|De La Riva to Lapel Guard]]
 
 </section>
 

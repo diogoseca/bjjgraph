@@ -51,7 +51,8 @@ description: "Master the Kimura to Back Take transition in BJJ. Learn to convert
       "thumbnailUrl": "https://i.ytimg.com/vi/MGotqppgD0w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MGotqppgD0w",
       "url": "https://www.youtube.com/watch?v=MGotqppgD0w",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2020-07-09T10:37:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Kimura to Back Take transition in BJJ. Learn to convert
       "thumbnailUrl": "https://i.ytimg.com/vi/xpEueRuYcnM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xpEueRuYcnM",
       "url": "https://www.youtube.com/watch?v=xpEueRuYcnM",
-      "duration": "PT69S"
+      "duration": "PT69S",
+      "uploadDate": "2023-02-24T09:13:14-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Kimura to Back Take transition in BJJ. Learn to convert
       "thumbnailUrl": "https://i.ytimg.com/vi/OoCf7ukKR54/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OoCf7ukKR54",
       "url": "https://www.youtube.com/watch?v=OoCf7ukKR54",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2023-03-07T14:09:04-08:00"
     }
   ]
 }

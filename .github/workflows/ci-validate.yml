@@ -330,6 +330,14 @@ jobs:
       - name: No person's name in clip credits, structured data, the payload, authored prose or cards
         run: python3 scripts/check_no_names.py
 
+      # VIDEO (v1.416.0): a video item needs name, thumbnailUrl and uploadDate, and the markup emits one only for a
+      # clip whose upload_date is stored. The source half (no build): every stored date has the host's own form (date,
+      # time, offset), one id carries one date, the seven clip schemas hold that pattern, and the clips left without a
+      # date equal tests/artifacts/video_items_baseline.json by count and by id (a rise or a fall fails; it moves only
+      # with --accept --reason). The built half runs on the PR's own build (e2e-full.yml) and on both deploys.
+      - name: Every clip carries its upload date, or is named in the baseline (source half, no build)
+        run: npm run validate:video-items
+
       # Pure-unit suites (node --test, no browser, no build, ~4s): the share-link wire codec, the
       # neural deck-hydration contract, and the FLOW selfcheck. Separate from the Playwright
       # gates. Needs the payload above — see the ordering note there before moving either step.

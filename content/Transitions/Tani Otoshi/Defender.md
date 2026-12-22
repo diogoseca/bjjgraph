@@ -166,7 +166,8 @@ description: "How to defend against Tani Otoshi in BJJ. Recognition cues, defens
       "thumbnailUrl": "https://i.ytimg.com/vi/6G3ornKcN7I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6G3ornKcN7I",
       "url": "https://www.youtube.com/watch?v=6G3ornKcN7I",
-      "duration": "PT36S"
+      "duration": "PT36S",
+      "uploadDate": "2023-05-24T10:10:14-07:00"
     }
   ]
 }
@@ -184,6 +185,8 @@ description: "How to defend against Tani Otoshi in BJJ. Recognition cues, defens
 Defending Tani Otoshi requires early recognition and immediate reaction, because once the thrower commits to the sacrifice drop with proper angle and leg placement, the mechanical advantage makes escape extremely difficult. The defender's primary goal is to prevent the throw from developing by recognizing the setup cues - the lateral angle step, the grip tightening, and the weight shift that precede the drop. If the throw is already in progress, the defender must choose between widening their base to step over the blocking leg, sprawling their hips back to deny the rotational pull, or posting a hand to arrest the fall and convert to a scramble. Understanding the attacker's mechanics is essential: the throw relies on your forward weight commitment combined with the rigid leg block, so maintaining a balanced, reactive stance with hips slightly back is the strongest preventive posture. Successful defense often leads to advantageous positions because a failed sacrifice throw leaves the attacker seated on the mat.
 
 **Opponent's Starting Position**: [[Positions/Standing Position]] (Top)
+
+**Other side**: [[Transitions/Tani Otoshi/Attacker|Tani Otoshi as the attacker]] · **Both sides**: [[Transitions/Tani Otoshi|Tani Otoshi]]
 
 </section>
 

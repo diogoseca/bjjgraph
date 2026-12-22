@@ -151,7 +151,8 @@ description: "Master defending the Underhook from Knee Shield in BJJ. Learn reco
       "thumbnailUrl": "https://i.ytimg.com/vi/dOdO6xJ-TcU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dOdO6xJ-TcU",
       "url": "https://www.youtube.com/watch?v=dOdO6xJ-TcU",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2023-10-03T18:54:36-07:00"
     }
   ]
 }
@@ -166,6 +167,8 @@ description: "Master defending the Underhook from Knee Shield in BJJ. Learn reco
 As the defender (top player) against the Underhook from Knee Shield, your objective is to either prevent the underhook from being established or counter it immediately before the bottom player can elevate to Dogfight. The knee shield removal creates a momentary vulnerability that you must exploit—when the bottom player drops their primary defensive frame to swim for the underhook, they are briefly exposed to crossface pressure and flattening that can convert their offensive attempt into a worse defensive position. The most effective defense is proactive prevention through sustained crossface pressure and near-side arm control that makes the underhook path physically impossible, rather than reactive countering after the underhook is partially established. Recognizing the pre-movement cues that signal an incoming underhook attempt gives you the critical split-second advantage needed to shut down the transition before it develops momentum.
 
 **Opponent's Starting Position**: [[Positions/Half Guard/Knee Shield Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Underhook from Knee Shield/Attacker|Underhook from Knee Shield as the attacker]] · **Both sides**: [[Transitions/Underhook from Knee Shield|Underhook from Knee Shield]]
 
 </section>
 

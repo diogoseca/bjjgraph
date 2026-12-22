@@ -170,7 +170,8 @@ description: "Master passing Lasso Guard from top position. Learn systematic cle
       "thumbnailUrl": "https://i.ytimg.com/vi/RmeptYbx1to/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RmeptYbx1to",
       "url": "https://www.youtube.com/watch?v=RmeptYbx1to",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2015-10-22T15:10:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master passing Lasso Guard from top position. Learn systematic cle
       "thumbnailUrl": "https://i.ytimg.com/vi/ES5Kz7zHK5E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ES5Kz7zHK5E",
       "url": "https://www.youtube.com/watch?v=ES5Kz7zHK5E",
-      "duration": "PT349S"
+      "duration": "PT349S",
+      "uploadDate": "2020-08-23T00:26:25-07:00"
     }
   ]
 }
@@ -205,6 +207,8 @@ The position also offers offensive opportunities when approached correctly. If t
 Advanced understanding involves recognizing the relationship between your posture, weight distribution, and the lasso's effectiveness. Upright posture makes you vulnerable to sweeps but helps maintain base. Driving forward reduces sweep angles but exposes you to submissions. Learning to dynamically adjust between these positions based on the opponent's reactions separates competent passers from those who struggle consistently against lasso guard.
 
 Developing competency on top in lasso guard situations builds fundamental skills applicable across many guard passing scenarios: grip fighting under disadvantage, maintaining composure under constant pressure, and systematic problem-solving when faced with mechanical disadvantages. These attributes prove valuable far beyond this specific position.
+
+**Other side**: [[Positions/Lasso Guard/Bottom|Lasso Guard from the bottom]] · **Both sides**: [[Positions/Lasso Guard|Lasso Guard]]
 
 </section>
 
@@ -308,7 +312,7 @@ Developing competency on top in lasso guard situations builds fundamental skills
 
 
 **If opponent over-commits to lasso and exposes their non-lasso arm or neck:**
-- Execute **[[Submissions/Kimura/Attacker|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 45%)
+- Execute **[[Submissions/Kimura|Kimura]]** → [[Positions/Kimura Trap]] (Probability: 45%)
 - Execute **[[Transitions/Smash Pass/Attacker|Smash Pass]]** → [[Positions/Side Control]] (Probability: 50%)
 
 

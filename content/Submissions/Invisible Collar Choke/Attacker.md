@@ -185,7 +185,8 @@ description: "The bottom Invisible Collar holder applies the vascular choke from
       "thumbnailUrl": "https://i.ytimg.com/vi/8wYsegjBqRA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8wYsegjBqRA",
       "url": "https://www.youtube.com/watch?v=8wYsegjBqRA",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2008-05-13T18:24:34-07:00"
     }
   ]
 }
@@ -207,6 +208,8 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 
 **From Position**: [[Positions/Rubber Guard/Invisible Collar]] (Bottom)
 
+
+**Other side**: [[Submissions/Invisible Collar Choke/Defender|Invisible Collar Choke as the defender]] · **Both sides**: [[Submissions/Invisible Collar Choke|Invisible Collar Choke]]
 
 </section>
 

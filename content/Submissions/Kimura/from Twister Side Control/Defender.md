@@ -165,7 +165,8 @@ description: "Defend against the Kimura from Twister Side Control. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/bf0uZt2gjCk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bf0uZt2gjCk?start=229",
       "url": "https://www.youtube.com/watch?v=bf0uZt2gjCk",
-      "duration": "PT2589S"
+      "duration": "PT2589S",
+      "uploadDate": "2024-01-15T21:58:31-08:00"
     }
   ]
 }
@@ -181,6 +182,8 @@ Defending the Kimura from Twister Side Control requires early recognition that t
 
 **Opponent's Starting Position**: [[Positions/Twister Control/Twister Side Control]] (Top)
 
+
+**Other side**: [[Submissions/Kimura/from Twister Side Control/Attacker|Kimura from Twister Side Control as the attacker]] · **Both sides**: [[Submissions/Kimura/from Twister Side Control|Kimura from Twister Side Control]]
 
 </section>
 

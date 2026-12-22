@@ -165,7 +165,8 @@ description: "How to defend against Back Step in BJJ. Recognition cues, defensiv
       "thumbnailUrl": "https://i.ytimg.com/vi/ipBdnq-j--g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ipBdnq-j--g",
       "url": "https://www.youtube.com/watch?v=ipBdnq-j--g",
-      "duration": "PT302S"
+      "duration": "PT302S",
+      "uploadDate": "2024-09-05T22:32:13-07:00"
     }
   ]
 }
@@ -180,6 +181,8 @@ description: "How to defend against Back Step in BJJ. Recognition cues, defensiv
 Defending the back step requires the bottom player to recognize early that their opponent is abandoning the leg entanglement in favor of a pressure pass. As the person playing outside ashi-garami bottom, your leg attacks rely on maintaining the entanglement structure - once the opponent begins driving forward with chest pressure and clearing your top leg, your offensive position is rapidly deteriorating. The defensive priority shifts from finishing your leg attack to retaining your guard structure, recovering leg entanglement, or at minimum preventing the pass to side control. Successful defense against the back step centers on three principles: maintaining your seated posture against forward pressure, keeping your leg configuration tight so the opponent cannot free their trapped leg, and having a contingency plan for guard recovery if the entanglement is broken. The timing window for defense is narrow - once the opponent's leg clears over your body and their shoulder drives into your chest, recovery becomes exponentially more difficult. Early recognition and immediate response are essential.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Top)
+
+**Other side**: [[Transitions/Back Step/Attacker|Back Step as the attacker]] · **Both sides**: [[Transitions/Back Step|Back Step]]
 
 </section>
 

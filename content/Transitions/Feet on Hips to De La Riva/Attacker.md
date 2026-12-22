@@ -192,6 +192,8 @@ As the bottom player in feet on hips guard, transitioning to De La Riva represen
 
 **From Position**: [[Positions/Feet on Hips Guard]] (Bottom)
 
+**Other side**: [[Transitions/Feet on Hips to De La Riva/Defender|Feet on Hips to De La Riva as the defender]] · **Both sides**: [[Transitions/Feet on Hips to De La Riva|Feet on Hips to De La Riva]]
+
 </section>
 
 

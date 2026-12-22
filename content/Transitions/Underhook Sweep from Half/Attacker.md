@@ -185,7 +185,8 @@ description: "How to execute Underhook Sweep from Half in BJJ. Attacking perspec
       "thumbnailUrl": "https://i.ytimg.com/vi/K7U2uBUfq-c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/K7U2uBUfq-c",
       "url": "https://www.youtube.com/watch?v=K7U2uBUfq-c",
-      "duration": "PT128S"
+      "duration": "PT128S",
+      "uploadDate": "2022-05-17T17:16:34-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Underhook Sweep from Half in BJJ. Attacking perspec
       "thumbnailUrl": "https://i.ytimg.com/vi/sPLKK9xvQ38/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sPLKK9xvQ38",
       "url": "https://www.youtube.com/watch?v=sPLKK9xvQ38",
-      "duration": "PT276S"
+      "duration": "PT276S",
+      "uploadDate": "2019-12-31T10:37:29-08:00"
     }
   ]
 }
@@ -210,6 +212,8 @@ description: "How to execute Underhook Sweep from Half in BJJ. Attacking perspec
 The Underhook Sweep from Half Guard is a fundamental attacking technique that exploits the power of the underhook control to off-balance and sweep opponents from bottom half guard. This sweep represents one of the highest percentage attacks available from half guard, combining proper angle creation, hip movement, and timing to reverse position. The technique capitalizes on the underhook's ability to control the opponent's posture and weight distribution, creating the mechanical advantage necessary to complete the reversal. By establishing the underhook on the trapped leg side, you create a powerful lever that disrupts your opponent's base while simultaneously generating the momentum needed for the sweep. This technique serves as a cornerstone of modern half guard systems, offering a reliable pathway from defensive bottom position to dominant top control.
 
 **From Position**: [[Positions/Half Guard]] (Bottom)
+
+**Other side**: [[Transitions/Underhook Sweep from Half/Defender|Underhook Sweep from Half as the defender]] · **Both sides**: [[Transitions/Underhook Sweep from Half|Underhook Sweep from Half]]
 
 </section>
 

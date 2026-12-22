@@ -51,7 +51,8 @@ description: "Defending Chill Dog opens the high-leg enclosure before advancing 
       "thumbnailUrl": "https://i.ytimg.com/vi/Yct0FnRjGP8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Yct0FnRjGP8",
       "url": "https://www.youtube.com/watch?v=Yct0FnRjGP8",
-      "duration": "PT133S"
+      "duration": "PT133S",
+      "uploadDate": "2009-04-02T16:59:58-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Defending Chill Dog opens the high-leg enclosure before advancing 
       "thumbnailUrl": "https://i.ytimg.com/vi/kaVklKMW3aw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kaVklKMW3aw",
       "url": "https://www.youtube.com/watch?v=kaVklKMW3aw",
-      "duration": "PT94S"
+      "duration": "PT94S",
+      "uploadDate": "2008-10-26T15:13:47-07:00"
     }
   ]
 }

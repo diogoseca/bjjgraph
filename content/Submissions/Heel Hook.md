@@ -51,7 +51,8 @@ description: "Master the Heel Hook in BJJ. Complete safety-first guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/U1vlUbJN3sc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/U1vlUbJN3sc",
       "url": "https://www.youtube.com/watch?v=U1vlUbJN3sc",
-      "duration": "PT34S"
+      "duration": "PT34S",
+      "uploadDate": "2022-10-07T05:12:20-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Heel Hook in BJJ. Complete safety-first guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/UuluKZKDt8w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UuluKZKDt8w",
       "url": "https://www.youtube.com/watch?v=UuluKZKDt8w",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2022-06-17T13:17:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Heel Hook in BJJ. Complete safety-first guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/eb6ujAO09SY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eb6ujAO09SY",
       "url": "https://www.youtube.com/watch?v=eb6ujAO09SY",
-      "duration": "PT123S"
+      "duration": "PT123S",
+      "uploadDate": "2019-09-04T11:54:17-07:00"
     },
     {
       "@type": "VideoObject",
@@ -81,7 +84,8 @@ description: "Master the Heel Hook in BJJ. Complete safety-first guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/m4sGDhukUmk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/m4sGDhukUmk",
       "url": "https://www.youtube.com/watch?v=m4sGDhukUmk",
-      "duration": "PT141S"
+      "duration": "PT141S",
+      "uploadDate": "2020-11-07T08:12:53-08:00"
     }
   ]
 }

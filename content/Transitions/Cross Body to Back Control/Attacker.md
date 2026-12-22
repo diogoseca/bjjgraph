@@ -197,7 +197,8 @@ description: "Master the attacker perspective for Cross Body to Back Control. Le
       "thumbnailUrl": "https://i.ytimg.com/vi/aX87dPPVcGU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aX87dPPVcGU",
       "url": "https://www.youtube.com/watch?v=aX87dPPVcGU",
-      "duration": "PT106S"
+      "duration": "PT106S",
+      "uploadDate": "2023-03-23T05:04:38-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Master the attacker perspective for Cross Body to Back Control. Le
 As the attacker executing Cross Body to Back Control, your objective is to convert the perpendicular pressure of the cross body ride into the most dominant position in grappling—full back control with hooks and seatbelt. The transition requires you to rotate your body from a perpendicular angle to a parallel position behind the opponent while maintaining crushing chest-to-back pressure throughout. The critical skill is threading hooks and grips without ever creating space that allows your opponent to escape. You must treat this as a continuous compression sequence where your weight never lifts, your chest never separates, and your grips never release until all control points of back control are fully established.
 
 **From Position**: [[Positions/Cross Body Ride]] (Top)
+
+**Other side**: [[Transitions/Cross Body to Back Control/Defender|Cross Body to Back Control as the defender]] · **Both sides**: [[Transitions/Cross Body to Back Control|Cross Body to Back Control]]
 
 </section>
 

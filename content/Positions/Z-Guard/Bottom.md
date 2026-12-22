@@ -171,7 +171,8 @@ description: "Master Z-Guard Bottom position in BJJ. Complete guide covering kne
       "thumbnailUrl": "https://i.ytimg.com/vi/L6X-zOwKKCw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/L6X-zOwKKCw",
       "url": "https://www.youtube.com/watch?v=L6X-zOwKKCw",
-      "duration": "PT218S"
+      "duration": "PT218S",
+      "uploadDate": "2020-08-12T16:42:55-07:00"
     },
     {
       "@type": "VideoObject",
@@ -181,7 +182,8 @@ description: "Master Z-Guard Bottom position in BJJ. Complete guide covering kne
       "thumbnailUrl": "https://i.ytimg.com/vi/j2Yo87312cg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/j2Yo87312cg",
       "url": "https://www.youtube.com/watch?v=j2Yo87312cg",
-      "duration": "PT765S"
+      "duration": "PT765S",
+      "uploadDate": "2019-08-21T07:20:06-07:00"
     }
   ]
 }
@@ -201,6 +203,8 @@ Z-Guard Bottom is a dynamic half guard variation characterized by an active knee
 The Z-Guard Bottom excels as a position that combines defensive soundness with offensive potential. Unlike traditional half guard where the bottom player often accepts significant pressure, Z-Guard maintains active frames and space, allowing the practitioner to control distance and tempo. The knee shield serves as both a defensive barrier preventing the pass and an offensive launching point for sweeps, with the extended leg providing leverage for off-balancing attacks. The position gained prominence through competitors who demonstrated its effectiveness at the highest levels of competition, particularly in no-gi formats where traditional grips are unavailable.
 
 From a strategic perspective, Z-Guard Bottom represents a critical position in the modern guard retention hierarchy. It serves as an intermediary position between open guard and deep half guard, allowing practitioners to maintain distance against pressure passers while setting up transitions to more offensive positions. The position's effectiveness stems from its ability to nullify the opponent's weight advantage through proper framing and angle creation, while simultaneously threatening with sweeps that capitalize on the opponent's forward pressure. Understanding Z-Guard Bottom is essential for any serious competitor, as it addresses the fundamental problem of dealing with heavy top pressure while maintaining offensive capabilities.
+
+**Other side**: [[Positions/Z-Guard/Top|Z-Guard from the top]] · **Both sides**: [[Positions/Z-Guard|Z-Guard]]
 
 </section>
 
@@ -426,7 +430,7 @@ Start from flattened half guard or nearly-passed position. Bottom player must re
 
 ## Related Positions and Techniques
 
-- **[[Z-Guard Top]]** - Opponent's perspective - understanding top game helps improve bottom defense
+- **Z-Guard Top** - Opponent's perspective - understanding top game helps improve bottom defense
 - **[[Positions/Half Guard/Deep Half Guard]]** - Primary transition when knee shield is collapsed - critical backup position
 - **[[Positions/Half Guard/Lockdown]]** - Alternative half guard retention system when Z-Guard is compromised
 - **[[Positions/Half Guard]]** - Parent position category - Z-Guard is specialized variation

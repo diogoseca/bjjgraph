@@ -197,7 +197,8 @@ description: "Master the attacker perspective for RDLR to Crab Ride in BJJ. Step
       "thumbnailUrl": "https://i.ytimg.com/vi/a8wrADdyZPA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/a8wrADdyZPA",
       "url": "https://www.youtube.com/watch?v=a8wrADdyZPA",
-      "duration": "PT229S"
+      "duration": "PT229S",
+      "uploadDate": "2020-08-18T17:54:45-07:00"
     }
   ]
 }
@@ -212,6 +213,8 @@ description: "Master the attacker perspective for RDLR to Crab Ride in BJJ. Step
 Executing RDLR to Crab Ride requires precise coordination of hip elevation, rotational mechanics, and immediate hook insertion upon arrival at the target position. The attacker uses the Reverse De La Riva hook as a fulcrum to generate rotational momentum needed to thread underneath the opponent, arriving perpendicular to their spine in the crab ride position. Unlike direct berimbolo entries that commit to full back rotation, this transition provides a controlled stopping point at crab ride where the attacker can consolidate control before advancing to back takes or submissions. Success depends on reading the opponent's weight distribution to identify the optimal inversion window, timing the entry precisely when their base is compromised, and transitioning smoothly from guard player to dominant crab ride controller without losing connection during the inversion.
 
 **From Position**: [[Positions/De La Riva Guard/Reverse De La Riva Guard]] (Bottom)
+
+**Other side**: [[Transitions/RDLR to Crab Ride/Defender|RDLR to Crab Ride as the defender]] · **Both sides**: [[Transitions/RDLR to Crab Ride|RDLR to Crab Ride]]
 
 </section>
 

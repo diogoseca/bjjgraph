@@ -196,6 +196,8 @@ The technique requires precise coordination between shoulder mechanics, hip move
 
 **From Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Bottom)
 
+**Other side**: [[Transitions/Arm Recovery to Guard/Defender|Arm Recovery to Guard as the defender]] · **Both sides**: [[Transitions/Arm Recovery to Guard|Arm Recovery to Guard]]
+
 </section>
 
 
