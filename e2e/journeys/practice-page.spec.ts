@@ -233,6 +233,7 @@ test("P1-D: a late planner preserves a revealed answer and in-flight press, then
     await page.evaluate(() => {
       (window as any).__practiceIdentity = { s: (window as any).__neural._session, answer: document.querySelector("[data-mini-a]"), button: document.querySelector("[data-mini-got]") };
     });
+    await barTakes(page);   // (a raw press: it waits here for the bar's own 400 ms after Reveal, F6)
     const b = await page.locator('[data-mini-got]:visible').boundingBox(); expect(b).not.toBeNull();
     await page.mouse.move(b!.x + b!.width / 2, b!.y + b!.height / 2); await page.mouse.down();
     release();
