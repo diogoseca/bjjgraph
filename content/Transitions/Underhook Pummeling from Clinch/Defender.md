@@ -165,7 +165,8 @@ description: "Learn to defend against underhook pummeling in the clinch. Recogni
       "thumbnailUrl": "https://i.ytimg.com/vi/i5pNuC1_uyA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/i5pNuC1_uyA",
       "url": "https://www.youtube.com/watch?v=i5pNuC1_uyA",
-      "duration": "PT74S"
+      "duration": "PT74S",
+      "uploadDate": "2017-07-06T04:14:39-07:00"
     }
   ]
 }

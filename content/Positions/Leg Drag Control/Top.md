@@ -170,7 +170,8 @@ description: "Master leg drag control from top position. Complete strategic guid
       "thumbnailUrl": "https://i.ytimg.com/vi/9CkRlTtnYOk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9CkRlTtnYOk",
       "url": "https://www.youtube.com/watch?v=9CkRlTtnYOk",
-      "duration": "PT597S"
+      "duration": "PT597S",
+      "uploadDate": "2018-03-17T08:48:33-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master leg drag control from top position. Complete strategic guid
       "thumbnailUrl": "https://i.ytimg.com/vi/H9hckrLXcRQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/H9hckrLXcRQ",
       "url": "https://www.youtube.com/watch?v=H9hckrLXcRQ",
-      "duration": "PT29S"
+      "duration": "PT29S",
+      "uploadDate": "2016-11-01T20:20:50-07:00"
     }
   ]
 }

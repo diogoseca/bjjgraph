@@ -51,7 +51,8 @@ description: "Master the Cartwheel Escape from Omoplata in BJJ. Complete guide t
       "thumbnailUrl": "https://i.ytimg.com/vi/_2dhd21ffbc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_2dhd21ffbc",
       "url": "https://www.youtube.com/watch?v=_2dhd21ffbc",
-      "duration": "PT7S"
+      "duration": "PT7S",
+      "uploadDate": "2016-06-05T15:32:54-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Cartwheel Escape from Omoplata in BJJ. Complete guide t
       "thumbnailUrl": "https://i.ytimg.com/vi/i1SFYSZvMJU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/i1SFYSZvMJU",
       "url": "https://www.youtube.com/watch?v=i1SFYSZvMJU",
-      "duration": "PT29S"
+      "duration": "PT29S",
+      "uploadDate": "2017-07-01T11:03:46-07:00"
     }
   ]
 }

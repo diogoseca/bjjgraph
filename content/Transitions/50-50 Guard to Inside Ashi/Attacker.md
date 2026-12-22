@@ -185,7 +185,8 @@ description: "How to execute 50-50 Guard to Inside Ashi in BJJ. Attacking perspe
       "thumbnailUrl": "https://i.ytimg.com/vi/FBxL7t27d-Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FBxL7t27d-Q?start=56",
       "url": "https://www.youtube.com/watch?v=FBxL7t27d-Q",
-      "duration": "PT128S"
+      "duration": "PT128S",
+      "uploadDate": "2025-05-13T10:18:32-07:00"
     }
   ]
 }

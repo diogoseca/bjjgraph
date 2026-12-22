@@ -159,7 +159,8 @@ description: "Complete defense guide against the Americana from Kimura Trap. Lea
       "thumbnailUrl": "https://i.ytimg.com/vi/qfoEZtys84k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qfoEZtys84k",
       "url": "https://www.youtube.com/watch?v=qfoEZtys84k",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2018-10-24T21:15:26-07:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "Complete defense guide against the Americana from Kimura Trap. Lea
       "thumbnailUrl": "https://i.ytimg.com/vi/_j0LjApmSMc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_j0LjApmSMc",
       "url": "https://www.youtube.com/watch?v=_j0LjApmSMc",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2017-01-20T13:29:45-08:00"
     }
   ]
 }

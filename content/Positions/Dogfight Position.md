@@ -51,7 +51,8 @@ description: "Master the Dogfight position in BJJ half guard. Dynamic kneeling p
       "thumbnailUrl": "https://i.ytimg.com/vi/8mXBDHXrAu4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8mXBDHXrAu4",
       "url": "https://www.youtube.com/watch?v=8mXBDHXrAu4",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2020-07-30T19:47:16-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Dogfight position in BJJ half guard. Dynamic kneeling p
       "thumbnailUrl": "https://i.ytimg.com/vi/X4jR2wWOy2M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/X4jR2wWOy2M",
       "url": "https://www.youtube.com/watch?v=X4jR2wWOy2M",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2018-01-22T20:37:52-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Dogfight position in BJJ half guard. Dynamic kneeling p
       "thumbnailUrl": "https://i.ytimg.com/vi/fjDBmFzfhgI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fjDBmFzfhgI",
       "url": "https://www.youtube.com/watch?v=fjDBmFzfhgI",
-      "duration": "PT144S"
+      "duration": "PT144S",
+      "uploadDate": "2020-10-15T07:32:01-07:00"
     }
   ]
 }

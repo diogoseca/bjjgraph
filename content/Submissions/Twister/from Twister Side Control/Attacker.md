@@ -191,7 +191,8 @@ description: "Step-by-step guide to finishing the Twister spinal lock from Twist
       "thumbnailUrl": "https://i.ytimg.com/vi/MxE2Jmkm-g4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MxE2Jmkm-g4",
       "url": "https://www.youtube.com/watch?v=MxE2Jmkm-g4",
-      "duration": "PT263S"
+      "duration": "PT263S",
+      "uploadDate": "2008-07-04T13:02:57-07:00"
     }
   ]
 }

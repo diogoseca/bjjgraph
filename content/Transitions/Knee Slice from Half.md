@@ -51,7 +51,8 @@ description: "Master the Knee Slice from Half Guard pass in BJJ. High-percentage
       "thumbnailUrl": "https://i.ytimg.com/vi/yj_6xcl2emA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yj_6xcl2emA",
       "url": "https://www.youtube.com/watch?v=yj_6xcl2emA",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2022-08-22T14:49:13-07:00"
     }
   ]
 }

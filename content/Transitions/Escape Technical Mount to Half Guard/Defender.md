@@ -165,7 +165,8 @@ description: "Defend against the Technical Mount to Half Guard escape in BJJ. Le
       "thumbnailUrl": "https://i.ytimg.com/vi/Al5CODiamZM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Al5CODiamZM",
       "url": "https://www.youtube.com/watch?v=Al5CODiamZM",
-      "duration": "PT150S"
+      "duration": "PT150S",
+      "uploadDate": "2017-06-08T10:26:43-07:00"
     }
   ]
 }

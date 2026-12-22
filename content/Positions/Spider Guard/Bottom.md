@@ -170,7 +170,8 @@ description: "Master Spider Guard Bottom in BJJ. Complete guide covering sleeve 
       "thumbnailUrl": "https://i.ytimg.com/vi/GENLH8FOczM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GENLH8FOczM",
       "url": "https://www.youtube.com/watch?v=GENLH8FOczM",
-      "duration": "PT207S"
+      "duration": "PT207S",
+      "uploadDate": "2022-07-12T08:00:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Spider Guard Bottom in BJJ. Complete guide covering sleeve 
       "thumbnailUrl": "https://i.ytimg.com/vi/D-VuUJqNDZc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/D-VuUJqNDZc",
       "url": "https://www.youtube.com/watch?v=D-VuUJqNDZc",
-      "duration": "PT216S"
+      "duration": "PT216S",
+      "uploadDate": "2021-07-06T10:28:16-07:00"
     },
     {
       "@type": "VideoObject",
@@ -190,7 +192,8 @@ description: "Master Spider Guard Bottom in BJJ. Complete guide covering sleeve 
       "thumbnailUrl": "https://i.ytimg.com/vi/aXTKuGGfwOs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aXTKuGGfwOs",
       "url": "https://www.youtube.com/watch?v=aXTKuGGfwOs",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2023-09-07T09:39:39-07:00"
     }
   ]
 }

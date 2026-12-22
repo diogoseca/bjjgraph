@@ -185,7 +185,8 @@ description: "How to execute Single Leg X Entry in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/PGQ7YYfu76Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PGQ7YYfu76Q",
       "url": "https://www.youtube.com/watch?v=PGQ7YYfu76Q",
-      "duration": "PT65S"
+      "duration": "PT65S",
+      "uploadDate": "2022-02-11T09:18:22-08:00"
     }
   ]
 }

@@ -197,7 +197,8 @@ description: "Execute the complete triangle escape as the trapped practitioner. 
       "thumbnailUrl": "https://i.ytimg.com/vi/dJOw0ZEyXXc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dJOw0ZEyXXc",
       "url": "https://www.youtube.com/watch?v=dJOw0ZEyXXc",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2018-06-03T09:43:56-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Execute the complete triangle escape as the trapped practitioner. 
       "thumbnailUrl": "https://i.ytimg.com/vi/_bfIvH9wB8Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_bfIvH9wB8Y",
       "url": "https://www.youtube.com/watch?v=_bfIvH9wB8Y",
-      "duration": "PT111S"
+      "duration": "PT111S",
+      "uploadDate": "2019-01-16T16:24:06-08:00"
     }
   ]
 }

@@ -173,7 +173,8 @@ description: "Learn to defend the cross collar choke from body triangle. Recogni
       "thumbnailUrl": "https://i.ytimg.com/vi/QIRF2B9riAA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QIRF2B9riAA",
       "url": "https://www.youtube.com/watch?v=QIRF2B9riAA",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2021-07-20T21:06:01-07:00"
     }
   ]
 }

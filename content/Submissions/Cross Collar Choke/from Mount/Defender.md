@@ -159,7 +159,8 @@ description: "Defend the Cross Collar Choke from Mount with grip stripping, post
       "thumbnailUrl": "https://i.ytimg.com/vi/iTr1-K7N9S4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iTr1-K7N9S4",
       "url": "https://www.youtube.com/watch?v=iTr1-K7N9S4",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2020-01-20T19:17:30-08:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "Defend the Cross Collar Choke from Mount with grip stripping, post
       "thumbnailUrl": "https://i.ytimg.com/vi/6rMCDkWRlgg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6rMCDkWRlgg",
       "url": "https://www.youtube.com/watch?v=6rMCDkWRlgg",
-      "duration": "PT93S"
+      "duration": "PT93S",
+      "uploadDate": "2020-01-20T19:12:42-08:00"
     },
     {
       "@type": "VideoObject",
@@ -179,7 +181,8 @@ description: "Defend the Cross Collar Choke from Mount with grip stripping, post
       "thumbnailUrl": "https://i.ytimg.com/vi/be-iHHhJGng/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/be-iHHhJGng",
       "url": "https://www.youtube.com/watch?v=be-iHHhJGng",
-      "duration": "PT130S"
+      "duration": "PT130S",
+      "uploadDate": "2022-06-07T07:38:54-07:00"
     }
   ]
 }

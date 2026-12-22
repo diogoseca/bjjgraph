@@ -158,7 +158,8 @@ description: "Master bottom gogoplata control mechanics including shin positioni
       "thumbnailUrl": "https://i.ytimg.com/vi/DLQvIjijQlc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DLQvIjijQlc",
       "url": "https://www.youtube.com/watch?v=DLQvIjijQlc",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2008-08-16T00:47:47-07:00"
     }
   ]
 }

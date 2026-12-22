@@ -191,7 +191,8 @@ description: "How to execute Turtle to Truck in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/FR-0JbBzCPQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FR-0JbBzCPQ",
       "url": "https://www.youtube.com/watch?v=FR-0JbBzCPQ",
-      "duration": "PT126S"
+      "duration": "PT126S",
+      "uploadDate": "2025-09-30T06:15:54-07:00"
     }
   ]
 }

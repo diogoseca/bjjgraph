@@ -185,7 +185,8 @@ description: "How to execute Meathook to Gogoplata Control in BJJ. Attacking per
       "thumbnailUrl": "https://i.ytimg.com/vi/aBfXnTglIrk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aBfXnTglIrk?start=55",
       "url": "https://www.youtube.com/watch?v=aBfXnTglIrk",
-      "duration": "PT126S"
+      "duration": "PT126S",
+      "uploadDate": "2019-07-25T17:07:36-07:00"
     }
   ]
 }

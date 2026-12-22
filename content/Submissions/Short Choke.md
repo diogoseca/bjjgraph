@@ -51,7 +51,8 @@ description: "Master the Short Choke in BJJ. Devastating lapel strangle from top
       "thumbnailUrl": "https://i.ytimg.com/vi/Sb-atqD_TqQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Sb-atqD_TqQ",
       "url": "https://www.youtube.com/watch?v=Sb-atqD_TqQ",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2018-06-09T08:27:40-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Short Choke in BJJ. Devastating lapel strangle from top
       "thumbnailUrl": "https://i.ytimg.com/vi/E_M4Y0_hxsk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/E_M4Y0_hxsk",
       "url": "https://www.youtube.com/watch?v=E_M4Y0_hxsk",
-      "duration": "PT14S"
+      "duration": "PT14S",
+      "uploadDate": "2022-03-25T11:02:55-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Short Choke in BJJ. Devastating lapel strangle from top
       "thumbnailUrl": "https://i.ytimg.com/vi/EJaBa7Q3qVI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EJaBa7Q3qVI",
       "url": "https://www.youtube.com/watch?v=EJaBa7Q3qVI",
-      "duration": "PT188S"
+      "duration": "PT188S",
+      "uploadDate": "2021-11-08T22:58:10-08:00"
     }
   ]
 }

@@ -157,7 +157,8 @@ description: "Use arm and leg hooks to maintain contact, redirect weight, and su
       "description": "Hooks film study: Creating room to insert your hook.",
       "thumbnailUrl": "https://i.ytimg.com/vi/6PO2N-GcQkY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6PO2N-GcQkY",
-      "url": "https://www.youtube.com/watch?v=6PO2N-GcQkY"
+      "url": "https://www.youtube.com/watch?v=6PO2N-GcQkY",
+      "uploadDate": "2026-07-08T10:01:32-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Use arm and leg hooks to maintain contact, redirect weight, and su
       "thumbnailUrl": "https://i.ytimg.com/vi/0WG1MYvgXAM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0WG1MYvgXAM",
       "url": "https://www.youtube.com/watch?v=0WG1MYvgXAM",
-      "duration": "PT853S"
+      "duration": "PT853S",
+      "uploadDate": "2020-01-30T06:00:01-08:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Use arm and leg hooks to maintain contact, redirect weight, and su
       "thumbnailUrl": "https://i.ytimg.com/vi/WB9_9TgcH1o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WB9_9TgcH1o",
       "url": "https://www.youtube.com/watch?v=WB9_9TgcH1o",
-      "duration": "PT295S"
+      "duration": "PT295S",
+      "uploadDate": "2021-01-21T13:56:27-08:00"
     }
   ]
 }

@@ -191,7 +191,8 @@ description: "How to execute Standing up in Base from turtle bottom in BJJ. Step
       "thumbnailUrl": "https://i.ytimg.com/vi/onQvqp-HePo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/onQvqp-HePo",
       "url": "https://www.youtube.com/watch?v=onQvqp-HePo",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2018-07-10T06:48:22-07:00"
     }
   ]
 }

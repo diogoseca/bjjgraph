@@ -191,7 +191,8 @@ description: "Learn to execute the Triangle Choke from Open Guard. Step-by-step 
       "thumbnailUrl": "https://i.ytimg.com/vi/yQVALraYswM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yQVALraYswM",
       "url": "https://www.youtube.com/watch?v=yQVALraYswM",
-      "duration": "PT331S"
+      "duration": "PT331S",
+      "uploadDate": "2019-05-08T08:01:50-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the Triangle Choke from Open Guard. Step-by-step 
       "thumbnailUrl": "https://i.ytimg.com/vi/UGp6VzbkReA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UGp6VzbkReA",
       "url": "https://www.youtube.com/watch?v=UGp6VzbkReA",
-      "duration": "PT735S"
+      "duration": "PT735S",
+      "uploadDate": "2022-01-29T06:38:18-08:00"
     }
   ]
 }

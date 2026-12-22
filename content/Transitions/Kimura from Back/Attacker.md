@@ -191,7 +191,8 @@ description: "How to execute Kimura from Back in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/5hkkc0Q-DuE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5hkkc0Q-DuE?start=83",
       "url": "https://www.youtube.com/watch?v=5hkkc0Q-DuE",
-      "duration": "PT114S"
+      "duration": "PT114S",
+      "uploadDate": "2022-09-15T21:59:44-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Kimura from Back in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/qWD_chlEMPo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qWD_chlEMPo",
       "url": "https://www.youtube.com/watch?v=qWD_chlEMPo",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2016-06-17T11:25:21-07:00"
     }
   ]
 }

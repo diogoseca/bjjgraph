@@ -177,7 +177,8 @@ description: "Americana from an established triangle entanglement, with attack a
       "thumbnailUrl": "https://i.ytimg.com/vi/10UZQfOCzLE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/10UZQfOCzLE",
       "url": "https://www.youtube.com/watch?v=10UZQfOCzLE",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2012-09-09T19:47:25-07:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +188,8 @@ description: "Americana from an established triangle entanglement, with attack a
       "thumbnailUrl": "https://i.ytimg.com/vi/gcLBBQcHOc8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gcLBBQcHOc8",
       "url": "https://www.youtube.com/watch?v=gcLBBQcHOc8",
-      "duration": "PT192S"
+      "duration": "PT192S",
+      "uploadDate": "2020-11-23T19:05:58-08:00"
     }
   ]
 }

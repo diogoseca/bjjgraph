@@ -51,7 +51,8 @@ description: "Master inverted guard in BJJ. Complete guide covering berimbolo en
       "thumbnailUrl": "https://i.ytimg.com/vi/Ez4LvZ2PtRk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ez4LvZ2PtRk",
       "url": "https://www.youtube.com/watch?v=Ez4LvZ2PtRk",
-      "duration": "PT17S"
+      "duration": "PT17S",
+      "uploadDate": "2015-04-03T09:59:19-07:00"
     }
   ]
 }

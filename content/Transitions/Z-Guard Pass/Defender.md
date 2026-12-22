@@ -165,7 +165,8 @@ description: "Complete guide to defending the Z-Guard Pass from bottom position.
       "thumbnailUrl": "https://i.ytimg.com/vi/OtyqyWjMUwk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OtyqyWjMUwk",
       "url": "https://www.youtube.com/watch?v=OtyqyWjMUwk",
-      "duration": "PT173S"
+      "duration": "PT173S",
+      "uploadDate": "2019-02-05T20:03:57-08:00"
     }
   ]
 }

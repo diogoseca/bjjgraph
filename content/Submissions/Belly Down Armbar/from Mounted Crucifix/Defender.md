@@ -157,7 +157,8 @@ description: "Defend and escape the belly down armbar from mounted crucifix. Rec
       "thumbnailUrl": "https://i.ytimg.com/vi/AApmPQUUmYI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AApmPQUUmYI",
       "url": "https://www.youtube.com/watch?v=AApmPQUUmYI",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2025-06-04T13:43:50-07:00"
     }
   ]
 }

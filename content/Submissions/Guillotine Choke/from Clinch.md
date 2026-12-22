@@ -51,7 +51,8 @@ description: "Master the Guillotine Choke from Clinch in BJJ. Complete guide to 
       "thumbnailUrl": "https://i.ytimg.com/vi/2Ioe4B7HF38/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2Ioe4B7HF38",
       "url": "https://www.youtube.com/watch?v=2Ioe4B7HF38",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2015-11-26T05:46:49-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Guillotine Choke from Clinch in BJJ. Complete guide to 
       "thumbnailUrl": "https://i.ytimg.com/vi/-x0MJel3Ru0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-x0MJel3Ru0",
       "url": "https://www.youtube.com/watch?v=-x0MJel3Ru0",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2016-10-17T12:55:41-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Guillotine Choke from Clinch in BJJ. Complete guide to 
       "thumbnailUrl": "https://i.ytimg.com/vi/ilxJA4hIEFE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ilxJA4hIEFE",
       "url": "https://www.youtube.com/watch?v=ilxJA4hIEFE",
-      "duration": "PT123S"
+      "duration": "PT123S",
+      "uploadDate": "2023-06-27T06:00:33-07:00"
     }
   ]
 }

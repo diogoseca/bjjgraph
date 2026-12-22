@@ -51,7 +51,8 @@ description: "Master the Straight Footlock finish in BJJ. Complete guide to ankl
       "thumbnailUrl": "https://i.ytimg.com/vi/jb-N_bthNeo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jb-N_bthNeo",
       "url": "https://www.youtube.com/watch?v=jb-N_bthNeo",
-      "duration": "PT49S"
+      "duration": "PT49S",
+      "uploadDate": "2019-07-08T16:43:08-07:00"
     }
   ]
 }

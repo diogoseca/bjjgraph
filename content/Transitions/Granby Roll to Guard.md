@@ -51,7 +51,8 @@ description: "The turtled player rolls across the shoulder and upper back, keeps
       "thumbnailUrl": "https://i.ytimg.com/vi/oE-9VFLlIZM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oE-9VFLlIZM",
       "url": "https://www.youtube.com/watch?v=oE-9VFLlIZM",
-      "duration": "PT81S"
+      "duration": "PT81S",
+      "uploadDate": "2017-06-06T09:57:04-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "The turtled player rolls across the shoulder and upper back, keeps
       "thumbnailUrl": "https://i.ytimg.com/vi/dfT1aTfiYU0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dfT1aTfiYU0",
       "url": "https://www.youtube.com/watch?v=dfT1aTfiYU0",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2025-06-05T20:20:15-07:00"
     }
   ]
 }

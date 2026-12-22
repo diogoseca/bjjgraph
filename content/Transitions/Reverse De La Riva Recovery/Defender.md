@@ -157,7 +157,8 @@ description: "How to prevent Reverse De La Riva Recovery in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/K3qRyXTPixY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/K3qRyXTPixY",
       "url": "https://www.youtube.com/watch?v=K3qRyXTPixY",
-      "duration": "PT68S"
+      "duration": "PT68S",
+      "uploadDate": "2020-07-24T17:42:50-07:00"
     }
   ]
 }

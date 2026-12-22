@@ -170,7 +170,8 @@ description: "Master Ashi Garami from bottom with systematic leg control, hierar
       "thumbnailUrl": "https://i.ytimg.com/vi/pYnp2_gJIoM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pYnp2_gJIoM",
       "url": "https://www.youtube.com/watch?v=pYnp2_gJIoM",
-      "duration": "PT330S"
+      "duration": "PT330S",
+      "uploadDate": "2021-04-13T08:00:18-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Ashi Garami from bottom with systematic leg control, hierar
       "thumbnailUrl": "https://i.ytimg.com/vi/hhOOwMNfV-0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hhOOwMNfV-0",
       "url": "https://www.youtube.com/watch?v=hhOOwMNfV-0",
-      "duration": "PT606S"
+      "duration": "PT606S",
+      "uploadDate": "2026-06-03T07:45:20-07:00"
     }
   ]
 }

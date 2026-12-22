@@ -191,7 +191,8 @@ description: "Learn to execute the Inside Heel Hook from Honey Hole. Step-by-ste
       "thumbnailUrl": "https://i.ytimg.com/vi/n6EoUkDwUVc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/n6EoUkDwUVc",
       "url": "https://www.youtube.com/watch?v=n6EoUkDwUVc",
-      "duration": "PT101S"
+      "duration": "PT101S",
+      "uploadDate": "2021-08-20T09:00:41-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the Inside Heel Hook from Honey Hole. Step-by-ste
       "thumbnailUrl": "https://i.ytimg.com/vi/3KAO2Ck4HRg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3KAO2Ck4HRg",
       "url": "https://www.youtube.com/watch?v=3KAO2Ck4HRg",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2017-03-17T04:50:34-07:00"
     }
   ]
 }

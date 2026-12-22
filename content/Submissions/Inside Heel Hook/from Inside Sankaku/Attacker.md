@@ -191,7 +191,8 @@ description: "Learn to finish the heel hook from Inside Sankaku with systematic 
       "thumbnailUrl": "https://i.ytimg.com/vi/n6EoUkDwUVc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/n6EoUkDwUVc",
       "url": "https://www.youtube.com/watch?v=n6EoUkDwUVc",
-      "duration": "PT101S"
+      "duration": "PT101S",
+      "uploadDate": "2021-08-20T09:00:41-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master North-South to Kimura transition in BJJ. Step-by-step arm i
       "thumbnailUrl": "https://i.ytimg.com/vi/nPie9yUU4LM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nPie9yUU4LM?start=20",
       "url": "https://www.youtube.com/watch?v=nPie9yUU4LM",
-      "duration": "PT472S"
+      "duration": "PT472S",
+      "uploadDate": "2023-08-29T16:36:52-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master North-South to Kimura transition in BJJ. Step-by-step arm i
       "thumbnailUrl": "https://i.ytimg.com/vi/VGJ88g6aqxA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VGJ88g6aqxA",
       "url": "https://www.youtube.com/watch?v=VGJ88g6aqxA",
-      "duration": "PT115S"
+      "duration": "PT115S",
+      "uploadDate": "2020-12-19T20:53:50-08:00"
     }
   ]
 }

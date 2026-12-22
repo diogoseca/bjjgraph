@@ -157,7 +157,8 @@ description: "Counter the hip scoot escape from back control. Learn to maintain 
       "thumbnailUrl": "https://i.ytimg.com/vi/abIQHEI0k0w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/abIQHEI0k0w",
       "url": "https://www.youtube.com/watch?v=abIQHEI0k0w",
-      "duration": "PT330S"
+      "duration": "PT330S",
+      "uploadDate": "2017-07-09T01:29:00-07:00"
     }
   ]
 }

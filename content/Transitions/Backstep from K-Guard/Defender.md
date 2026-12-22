@@ -157,7 +157,8 @@ description: "Learn to defend the Backstep from K-Guard as the bottom player. Re
       "thumbnailUrl": "https://i.ytimg.com/vi/kyHs1S3t64Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kyHs1S3t64Y?start=53",
       "url": "https://www.youtube.com/watch?v=kyHs1S3t64Y",
-      "duration": "PT237S"
+      "duration": "PT237S",
+      "uploadDate": "2025-08-13T11:29:42-07:00"
     }
   ]
 }

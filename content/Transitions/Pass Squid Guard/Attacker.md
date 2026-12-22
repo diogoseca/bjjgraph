@@ -197,7 +197,8 @@ description: "Complete guide to passing Squid Guard as the top player. Systemati
       "thumbnailUrl": "https://i.ytimg.com/vi/JsjYzJuL1_Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JsjYzJuL1_Y?start=27",
       "url": "https://www.youtube.com/watch?v=JsjYzJuL1_Y",
-      "duration": "PT145S"
+      "duration": "PT145S",
+      "uploadDate": "2023-12-20T12:56:18-08:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Complete guide to passing Squid Guard as the top player. Systemati
       "thumbnailUrl": "https://i.ytimg.com/vi/jgVMq5C4NXA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jgVMq5C4NXA",
       "url": "https://www.youtube.com/watch?v=jgVMq5C4NXA",
-      "duration": "PT251S"
+      "duration": "PT251S",
+      "uploadDate": "2025-10-18T18:54:00-07:00"
     }
   ]
 }

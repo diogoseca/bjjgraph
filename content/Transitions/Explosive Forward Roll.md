@@ -51,7 +51,8 @@ description: "Master the Explosive Forward Roll escape from standing back contro
       "thumbnailUrl": "https://i.ytimg.com/vi/Dqnh7bhBdEc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Dqnh7bhBdEc",
       "url": "https://www.youtube.com/watch?v=Dqnh7bhBdEc",
-      "duration": "PT39S"
+      "duration": "PT39S",
+      "uploadDate": "2020-03-22T19:34:25-07:00"
     }
   ]
 }

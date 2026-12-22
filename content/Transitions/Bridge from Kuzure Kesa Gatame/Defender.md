@@ -151,7 +151,8 @@ description: "Defend against bridge escapes from Kuzure Kesa Gatame top. Learn r
       "thumbnailUrl": "https://i.ytimg.com/vi/9LwgMBBFmR0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9LwgMBBFmR0?start=166",
       "url": "https://www.youtube.com/watch?v=9LwgMBBFmR0",
-      "duration": "PT265S"
+      "duration": "PT265S",
+      "uploadDate": "2021-07-01T07:14:01-07:00"
     }
   ]
 }

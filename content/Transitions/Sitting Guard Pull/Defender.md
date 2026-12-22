@@ -165,7 +165,8 @@ description: "How to defend against Sitting Guard Pull in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/YPg7dUaYsBI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YPg7dUaYsBI",
       "url": "https://www.youtube.com/watch?v=YPg7dUaYsBI",
-      "duration": "PT225S"
+      "duration": "PT225S",
+      "uploadDate": "2022-12-14T16:00:08-08:00"
     }
   ]
 }

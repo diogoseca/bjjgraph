@@ -191,7 +191,8 @@ description: "Step-by-step guide to finishing the Americana from Modified Mount.
       "thumbnailUrl": "https://i.ytimg.com/vi/Tgj7ZVWheog/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Tgj7ZVWheog",
       "url": "https://www.youtube.com/watch?v=Tgj7ZVWheog",
-      "duration": "PT21S"
+      "duration": "PT21S",
+      "uploadDate": "2021-06-01T08:08:21-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Step-by-step guide to finishing the Americana from Modified Mount.
       "thumbnailUrl": "https://i.ytimg.com/vi/SkFE9CBKvsA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SkFE9CBKvsA",
       "url": "https://www.youtube.com/watch?v=SkFE9CBKvsA",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2020-03-02T13:54:21-08:00"
     }
   ]
 }

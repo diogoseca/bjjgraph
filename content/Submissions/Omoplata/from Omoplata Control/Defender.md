@@ -151,7 +151,8 @@ description: "Essential defensive guide against the omoplata finish from control
       "thumbnailUrl": "https://i.ytimg.com/vi/ocIHY3jBYIQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ocIHY3jBYIQ",
       "url": "https://www.youtube.com/watch?v=ocIHY3jBYIQ",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-05-26T17:17:44-07:00"
     }
   ]
 }

@@ -191,7 +191,8 @@ description: "Execute the bridge escape from S Mount in BJJ. Step-by-step mechan
       "thumbnailUrl": "https://i.ytimg.com/vi/Tuu8yYGwRWI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Tuu8yYGwRWI",
       "url": "https://www.youtube.com/watch?v=Tuu8yYGwRWI",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2022-02-17T03:48:23-08:00"
     }
   ]
 }

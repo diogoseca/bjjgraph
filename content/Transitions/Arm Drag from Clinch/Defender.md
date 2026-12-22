@@ -157,7 +157,8 @@ description: "Defend against the arm drag from clinch with early recognition, pu
       "thumbnailUrl": "https://i.ytimg.com/vi/T3ChZk__H9c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/T3ChZk__H9c?start=22",
       "url": "https://www.youtube.com/watch?v=T3ChZk__H9c",
-      "duration": "PT141S"
+      "duration": "PT141S",
+      "uploadDate": "2021-03-04T08:17:38-08:00"
     }
   ]
 }

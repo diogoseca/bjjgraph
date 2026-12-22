@@ -165,7 +165,8 @@ description: "Posture Recovery to Closed Guard (defender): Establish the first h
       "thumbnailUrl": "https://i.ytimg.com/vi/o55M0DMesfE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/o55M0DMesfE",
       "url": "https://www.youtube.com/watch?v=o55M0DMesfE",
-      "duration": "PT173S"
+      "duration": "PT173S",
+      "uploadDate": "2015-11-02T10:22:49-08:00"
     }
   ]
 }

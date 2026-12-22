@@ -191,7 +191,8 @@ description: "Execute the Armbar from High Mount in BJJ. Step-by-step mechanics 
       "thumbnailUrl": "https://i.ytimg.com/vi/d2bpsh45KQE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/d2bpsh45KQE?start=25",
       "url": "https://www.youtube.com/watch?v=d2bpsh45KQE",
-      "duration": "PT109S"
+      "duration": "PT109S",
+      "uploadDate": "2021-12-22T11:59:53-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Execute the Armbar from High Mount in BJJ. Step-by-step mechanics 
       "thumbnailUrl": "https://i.ytimg.com/vi/8yYKRJJANa8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8yYKRJJANa8",
       "url": "https://www.youtube.com/watch?v=8yYKRJJANa8",
-      "duration": "PT309S"
+      "duration": "PT309S",
+      "uploadDate": "2022-09-27T17:55:30-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Execute the Armbar from High Mount in BJJ. Step-by-step mechanics 
       "thumbnailUrl": "https://i.ytimg.com/vi/cajDQH-ZiH8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cajDQH-ZiH8",
       "url": "https://www.youtube.com/watch?v=cajDQH-ZiH8",
-      "duration": "PT44S"
+      "duration": "PT44S",
+      "uploadDate": "2018-06-09T11:08:22-07:00"
     }
   ]
 }

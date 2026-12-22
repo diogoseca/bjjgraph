@@ -172,7 +172,8 @@ description: "How to defend against Toreando Pass in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/Ad4250mBWKc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ad4250mBWKc",
       "url": "https://www.youtube.com/watch?v=Ad4250mBWKc",
-      "duration": "PT84S"
+      "duration": "PT84S",
+      "uploadDate": "2019-03-15T06:46:46-07:00"
     }
   ]
 }

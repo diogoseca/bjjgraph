@@ -170,7 +170,8 @@ description: "Master Ringworm Guard Bottom in BJJ. Advanced lapel guard with pow
       "thumbnailUrl": "https://i.ytimg.com/vi/DFoCy86fsds/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DFoCy86fsds?start=26",
       "url": "https://www.youtube.com/watch?v=DFoCy86fsds",
-      "duration": "PT422S"
+      "duration": "PT422S",
+      "uploadDate": "2020-04-14T20:23:43-07:00"
     }
   ]
 }

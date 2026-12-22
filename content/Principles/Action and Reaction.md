@@ -158,7 +158,8 @@ description: "Action and reaction uses a credible threat to draw a defense, then
       "thumbnailUrl": "https://i.ytimg.com/vi/UhLeghq_8TM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UhLeghq_8TM",
       "url": "https://www.youtube.com/watch?v=UhLeghq_8TM",
-      "duration": "PT118S"
+      "duration": "PT118S",
+      "uploadDate": "2022-12-29T22:00:13-08:00"
     },
     {
       "@type": "VideoObject",
@@ -168,7 +169,8 @@ description: "Action and reaction uses a credible threat to draw a defense, then
       "thumbnailUrl": "https://i.ytimg.com/vi/X0pxgQGcvgI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/X0pxgQGcvgI",
       "url": "https://www.youtube.com/watch?v=X0pxgQGcvgI",
-      "duration": "PT872S"
+      "duration": "PT872S",
+      "uploadDate": "2020-04-11T14:13:23-07:00"
     },
     {
       "@type": "VideoObject",
@@ -178,7 +180,8 @@ description: "Action and reaction uses a credible threat to draw a defense, then
       "thumbnailUrl": "https://i.ytimg.com/vi/BivcEB-1MCY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BivcEB-1MCY",
       "url": "https://www.youtube.com/watch?v=BivcEB-1MCY",
-      "duration": "PT615S"
+      "duration": "PT615S",
+      "uploadDate": "2020-11-22T13:00:10-08:00"
     }
   ]
 }

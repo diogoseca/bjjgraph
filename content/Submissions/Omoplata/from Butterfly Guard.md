@@ -51,7 +51,8 @@ description: "Master the Omoplata from Butterfly Guard. Learn hook elevation ent
       "thumbnailUrl": "https://i.ytimg.com/vi/mXI1NZ5L3eA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mXI1NZ5L3eA",
       "url": "https://www.youtube.com/watch?v=mXI1NZ5L3eA",
-      "duration": "PT38S"
+      "duration": "PT38S",
+      "uploadDate": "2022-03-08T08:48:50-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Omoplata from Butterfly Guard. Learn hook elevation ent
       "thumbnailUrl": "https://i.ytimg.com/vi/O_uTvq4s3LQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/O_uTvq4s3LQ",
       "url": "https://www.youtube.com/watch?v=O_uTvq4s3LQ",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2022-12-22T08:44:33-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Omoplata from Butterfly Guard. Learn hook elevation ent
       "thumbnailUrl": "https://i.ytimg.com/vi/zjhkmmfU1gg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zjhkmmfU1gg",
       "url": "https://www.youtube.com/watch?v=zjhkmmfU1gg",
-      "duration": "PT119S"
+      "duration": "PT119S",
+      "uploadDate": "2021-04-03T05:30:12-07:00"
     }
   ]
 }

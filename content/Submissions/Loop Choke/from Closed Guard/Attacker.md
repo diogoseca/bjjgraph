@@ -191,7 +191,8 @@ description: "How to execute the Loop Choke from Closed Guard in BJJ. Attacking 
       "thumbnailUrl": "https://i.ytimg.com/vi/hBKRP0Ss8qk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hBKRP0Ss8qk",
       "url": "https://www.youtube.com/watch?v=hBKRP0Ss8qk",
-      "duration": "PT14S"
+      "duration": "PT14S",
+      "uploadDate": "2020-04-09T03:43:16-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute the Loop Choke from Closed Guard in BJJ. Attacking 
       "thumbnailUrl": "https://i.ytimg.com/vi/7MTvWfHIHtc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7MTvWfHIHtc",
       "url": "https://www.youtube.com/watch?v=7MTvWfHIHtc",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2022-09-29T13:28:08-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "How to execute the Loop Choke from Closed Guard in BJJ. Attacking 
       "thumbnailUrl": "https://i.ytimg.com/vi/ruk0kdlr-Qw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ruk0kdlr-Qw",
       "url": "https://www.youtube.com/watch?v=ruk0kdlr-Qw",
-      "duration": "PT85S"
+      "duration": "PT85S",
+      "uploadDate": "2018-01-30T17:14:23-08:00"
     }
   ]
 }

@@ -151,7 +151,8 @@ description: "The top half guard player denying the arm and preventing the figur
       "thumbnailUrl": "https://i.ytimg.com/vi/K-jNAtORHf8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/K-jNAtORHf8?start=617",
       "url": "https://www.youtube.com/watch?v=K-jNAtORHf8",
-      "duration": "PT778S"
+      "duration": "PT778S",
+      "uploadDate": "2022-06-30T22:00:14-07:00"
     }
   ]
 }

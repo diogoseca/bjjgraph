@@ -185,7 +185,8 @@ description: "How to execute the Bolo Sweep in BJJ. Complete attacking guide wit
       "thumbnailUrl": "https://i.ytimg.com/vi/n61ObZSjBW8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/n61ObZSjBW8",
       "url": "https://www.youtube.com/watch?v=n61ObZSjBW8",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2015-09-17T15:00:32-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute the Bolo Sweep in BJJ. Complete attacking guide wit
       "thumbnailUrl": "https://i.ytimg.com/vi/fuQZmEoMui8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fuQZmEoMui8",
       "url": "https://www.youtube.com/watch?v=fuQZmEoMui8",
-      "duration": "PT126S"
+      "duration": "PT126S",
+      "uploadDate": "2021-05-02T11:47:51-07:00"
     }
   ]
 }

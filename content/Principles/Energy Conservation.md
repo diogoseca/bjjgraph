@@ -157,7 +157,8 @@ description: "Energy conservation means using structure, useful grips, and well-
       "description": "Energy Conservation film study: Breathing to manage your energy while rolling.",
       "thumbnailUrl": "https://i.ytimg.com/vi/5v-0tJzzWI8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5v-0tJzzWI8",
-      "url": "https://www.youtube.com/watch?v=5v-0tJzzWI8"
+      "url": "https://www.youtube.com/watch?v=5v-0tJzzWI8",
+      "uploadDate": "2025-09-30T11:58:37-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Energy conservation means using structure, useful grips, and well-
       "thumbnailUrl": "https://i.ytimg.com/vi/cRLnxkS0N6g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cRLnxkS0N6g",
       "url": "https://www.youtube.com/watch?v=cRLnxkS0N6g",
-      "duration": "PT351S"
+      "duration": "PT351S",
+      "uploadDate": "2025-02-28T10:18:32-08:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Energy conservation means using structure, useful grips, and well-
       "thumbnailUrl": "https://i.ytimg.com/vi/bhSpo8fYL7U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bhSpo8fYL7U",
       "url": "https://www.youtube.com/watch?v=bhSpo8fYL7U",
-      "duration": "PT407S"
+      "duration": "PT407S",
+      "uploadDate": "2025-04-15T10:30:15-07:00"
     }
   ]
 }

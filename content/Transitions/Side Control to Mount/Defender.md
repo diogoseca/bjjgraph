@@ -165,7 +165,8 @@ description: "How to defend against Side Control to Mount in BJJ. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/zPaf6wCX1OE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zPaf6wCX1OE?start=30",
       "url": "https://www.youtube.com/watch?v=zPaf6wCX1OE",
-      "duration": "PT230S"
+      "duration": "PT230S",
+      "uploadDate": "2015-10-10T11:46:09-07:00"
     }
   ]
 }

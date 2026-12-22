@@ -165,7 +165,8 @@ description: "Learn to defend the Lasso Guard Stack Pass in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/DMUuThQPX4M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DMUuThQPX4M",
       "url": "https://www.youtube.com/watch?v=DMUuThQPX4M",
-      "duration": "PT302S"
+      "duration": "PT302S",
+      "uploadDate": "2021-08-08T07:36:48-07:00"
     }
   ]
 }

@@ -158,7 +158,8 @@ description: "Connect sleeve grips to hip movement and other controls to manage 
       "thumbnailUrl": "https://i.ytimg.com/vi/MR4nJQ6qhuU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MR4nJQ6qhuU",
       "url": "https://www.youtube.com/watch?v=MR4nJQ6qhuU",
-      "duration": "PT485S"
+      "duration": "PT485S",
+      "uploadDate": "2021-05-09T09:00:07-07:00"
     },
     {
       "@type": "VideoObject",
@@ -168,7 +169,8 @@ description: "Connect sleeve grips to hip movement and other controls to manage 
       "thumbnailUrl": "https://i.ytimg.com/vi/kPZh0ZZyZj0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kPZh0ZZyZj0",
       "url": "https://www.youtube.com/watch?v=kPZh0ZZyZj0",
-      "duration": "PT718S"
+      "duration": "PT718S",
+      "uploadDate": "2022-05-19T09:00:22-07:00"
     },
     {
       "@type": "VideoObject",
@@ -178,7 +180,8 @@ description: "Connect sleeve grips to hip movement and other controls to manage 
       "thumbnailUrl": "https://i.ytimg.com/vi/1szGHQx-dv0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1szGHQx-dv0",
       "url": "https://www.youtube.com/watch?v=1szGHQx-dv0",
-      "duration": "PT80S"
+      "duration": "PT80S",
+      "uploadDate": "2018-10-31T05:30:52-07:00"
     }
   ]
 }

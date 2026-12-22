@@ -165,7 +165,8 @@ description: "Learn to defend the arm triangle from Kuzure Kesa Gatame. Recogniz
       "thumbnailUrl": "https://i.ytimg.com/vi/CmXniIPFMhU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CmXniIPFMhU",
       "url": "https://www.youtube.com/watch?v=CmXniIPFMhU",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2020-09-25T08:05:13-07:00"
     }
   ]
 }

@@ -476,6 +476,7 @@
     "clips": [
       {
         "id": "2evEh7OBnBg",
+        "upload_date": "2019-02-14T05:00:01-08:00",
         "title": "Kami-shiho-gatame - Demo",
         "channel": "Efficient Judo",
         "duration": 31,
@@ -485,6 +486,7 @@
       },
       {
         "id": "pvu4nhEHqkM",
+        "upload_date": "2021-09-12T21:22:15-07:00",
         "title": "Kami-Shiho-Gatame Tips",
         "channel": "Riki Judo Dojo",
         "duration": 227,
@@ -891,6 +893,7 @@
     "clips": [
       {
         "id": "XaLBmGnHm78",
+        "upload_date": "2022-09-13T21:10:47-07:00",
         "title": "4th stripe - North South inverted spin escape",
         "by": "SBG Australia",
         "vertical": false,
@@ -1020,6 +1023,7 @@
   "clips": [
     {
       "id": "XaLBmGnHm78",
+      "upload_date": "2022-09-13T21:10:47-07:00",
       "title": "4th stripe - North South inverted spin escape",
       "by": "SBG Australia",
       "vertical": false,

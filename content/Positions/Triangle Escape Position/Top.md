@@ -170,7 +170,8 @@ description: "Master escaping the triangle from top position. Complete guide cov
       "thumbnailUrl": "https://i.ytimg.com/vi/DLmrzSs1hWI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DLmrzSs1hWI",
       "url": "https://www.youtube.com/watch?v=DLmrzSs1hWI",
-      "duration": "PT23S"
+      "duration": "PT23S",
+      "uploadDate": "2020-01-30T16:28:24-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master escaping the triangle from top position. Complete guide cov
       "thumbnailUrl": "https://i.ytimg.com/vi/51J5IsX_Ss4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/51J5IsX_Ss4",
       "url": "https://www.youtube.com/watch?v=51J5IsX_Ss4",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2020-03-26T09:36:10-07:00"
     }
   ]
 }

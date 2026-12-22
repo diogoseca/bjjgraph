@@ -191,7 +191,8 @@ description: "Learn to execute the reguard from butterfly half guard. Step-by-st
       "thumbnailUrl": "https://i.ytimg.com/vi/MBBwCFkk3aQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MBBwCFkk3aQ?start=215",
       "url": "https://www.youtube.com/watch?v=MBBwCFkk3aQ",
-      "duration": "PT495S"
+      "duration": "PT495S",
+      "uploadDate": "2019-08-02T10:20:19-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the armbar setup from New York rubber guard. Complete guide
       "thumbnailUrl": "https://i.ytimg.com/vi/Y4xZE6kPiuw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Y4xZE6kPiuw",
       "url": "https://www.youtube.com/watch?v=Y4xZE6kPiuw",
-      "duration": "PT255S"
+      "duration": "PT255S",
+      "uploadDate": "2017-10-17T20:26:57-07:00"
     }
   ]
 }

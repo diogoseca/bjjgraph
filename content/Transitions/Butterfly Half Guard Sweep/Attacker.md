@@ -191,7 +191,8 @@ description: "Complete guide to executing the Butterfly Half Guard Sweep. Setup 
       "thumbnailUrl": "https://i.ytimg.com/vi/oyBedW2q0Qo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oyBedW2q0Qo",
       "url": "https://www.youtube.com/watch?v=oyBedW2q0Qo",
-      "duration": "PT29S"
+      "duration": "PT29S",
+      "uploadDate": "2023-09-18T20:43:49-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Complete guide to executing the Butterfly Half Guard Sweep. Setup 
       "thumbnailUrl": "https://i.ytimg.com/vi/hTQ29eG4cqY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hTQ29eG4cqY",
       "url": "https://www.youtube.com/watch?v=hTQ29eG4cqY",
-      "duration": "PT38S"
+      "duration": "PT38S",
+      "uploadDate": "2018-12-24T08:01:42-08:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Complete guide to executing the Butterfly Half Guard Sweep. Setup 
       "thumbnailUrl": "https://i.ytimg.com/vi/mwXARWfRC0I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mwXARWfRC0I",
       "url": "https://www.youtube.com/watch?v=mwXARWfRC0I",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2017-10-14T07:00:05-07:00"
     }
   ]
 }

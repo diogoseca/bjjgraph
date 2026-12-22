@@ -197,7 +197,8 @@ description: "Execute the Underhook Sweep from Dogfight to reverse position in B
       "thumbnailUrl": "https://i.ytimg.com/vi/K7U2uBUfq-c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/K7U2uBUfq-c",
       "url": "https://www.youtube.com/watch?v=K7U2uBUfq-c",
-      "duration": "PT128S"
+      "duration": "PT128S",
+      "uploadDate": "2022-05-17T17:16:34-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Execute the Underhook Sweep from Dogfight to reverse position in B
       "thumbnailUrl": "https://i.ytimg.com/vi/fjDBmFzfhgI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fjDBmFzfhgI",
       "url": "https://www.youtube.com/watch?v=fjDBmFzfhgI",
-      "duration": "PT144S"
+      "duration": "PT144S",
+      "uploadDate": "2020-10-15T07:32:01-07:00"
     }
   ]
 }

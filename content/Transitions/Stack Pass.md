@@ -51,7 +51,8 @@ description: "Master the Stack Pass in BJJ. High-pressure guard passing techniqu
       "thumbnailUrl": "https://i.ytimg.com/vi/ZhB5ipMXXPQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZhB5ipMXXPQ?start=57",
       "url": "https://www.youtube.com/watch?v=ZhB5ipMXXPQ",
-      "duration": "PT363S"
+      "duration": "PT363S",
+      "uploadDate": "2021-08-25T15:40:36-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Learn Kimura from Triangle Control: retain the triangle entangleme
       "thumbnailUrl": "https://i.ytimg.com/vi/32-6U-k6-Hg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/32-6U-k6-Hg",
       "url": "https://www.youtube.com/watch?v=32-6U-k6-Hg",
-      "duration": "PT149S"
+      "duration": "PT149S",
+      "uploadDate": "2013-07-25T21:45:43-07:00"
     }
   ]
 }

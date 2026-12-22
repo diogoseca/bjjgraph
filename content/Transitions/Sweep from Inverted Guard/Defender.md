@@ -165,7 +165,8 @@ description: "Learn to defend the Sweep from Inverted Guard. Recognition cues, b
       "thumbnailUrl": "https://i.ytimg.com/vi/ORVVk4OJl5w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ORVVk4OJl5w",
       "url": "https://www.youtube.com/watch?v=ORVVk4OJl5w",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2019-11-20T21:40:41-08:00"
     }
   ]
 }

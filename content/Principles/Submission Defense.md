@@ -157,7 +157,8 @@ description: "Recognize submission setups early, protect the controls they need,
       "description": "Submission Defense film study: Five tips for defending the guillotine.",
       "thumbnailUrl": "https://i.ytimg.com/vi/fRgtPEBn9IA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fRgtPEBn9IA",
-      "url": "https://www.youtube.com/watch?v=fRgtPEBn9IA"
+      "url": "https://www.youtube.com/watch?v=fRgtPEBn9IA",
+      "uploadDate": "2026-06-03T15:37:34-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Recognize submission setups early, protect the controls they need,
       "thumbnailUrl": "https://i.ytimg.com/vi/775gXyYzB08/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/775gXyYzB08",
       "url": "https://www.youtube.com/watch?v=775gXyYzB08",
-      "duration": "PT521S"
+      "duration": "PT521S",
+      "uploadDate": "2019-08-02T10:17:46-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Recognize submission setups early, protect the controls they need,
       "thumbnailUrl": "https://i.ytimg.com/vi/kNdKfUdgO4I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kNdKfUdgO4I",
       "url": "https://www.youtube.com/watch?v=kNdKfUdgO4I",
-      "duration": "PT92S"
+      "duration": "PT92S",
+      "uploadDate": "2024-08-08T09:00:42-07:00"
     }
   ]
 }

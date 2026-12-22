@@ -185,7 +185,8 @@ description: "X Pass (attacker): Stay balanced over the open guard with the feet
       "thumbnailUrl": "https://i.ytimg.com/vi/KaQAG_wuvNo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KaQAG_wuvNo",
       "url": "https://www.youtube.com/watch?v=KaQAG_wuvNo",
-      "duration": "PT156S"
+      "duration": "PT156S",
+      "uploadDate": "2019-08-01T07:00:02-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "X Pass (attacker): Stay balanced over the open guard with the feet
       "thumbnailUrl": "https://i.ytimg.com/vi/6Zk6D6IHswM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6Zk6D6IHswM",
       "url": "https://www.youtube.com/watch?v=6Zk6D6IHswM",
-      "duration": "PT444S"
+      "duration": "PT444S",
+      "uploadDate": "2007-02-21T15:09:06-08:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "X Pass (attacker): Stay balanced over the open guard with the feet
       "thumbnailUrl": "https://i.ytimg.com/vi/8huFMFJPsZM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8huFMFJPsZM?start=105",
       "url": "https://www.youtube.com/watch?v=8huFMFJPsZM",
-      "duration": "PT543S"
+      "duration": "PT543S",
+      "uploadDate": "2019-09-07T16:48:25-07:00"
     },
     {
       "@type": "VideoObject",
@@ -215,7 +218,8 @@ description: "X Pass (attacker): Stay balanced over the open guard with the feet
       "thumbnailUrl": "https://i.ytimg.com/vi/CJF-Go8RO9Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CJF-Go8RO9Y",
       "url": "https://www.youtube.com/watch?v=CJF-Go8RO9Y",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2023-03-08T05:00:07-08:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master standing back control in BJJ. Strategic guide covering when
       "thumbnailUrl": "https://i.ytimg.com/vi/HWrsepCcaUk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HWrsepCcaUk",
       "url": "https://www.youtube.com/watch?v=HWrsepCcaUk",
-      "duration": "PT194S"
+      "duration": "PT194S",
+      "uploadDate": "2020-10-06T18:00:03-07:00"
     }
   ]
 }

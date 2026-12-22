@@ -165,7 +165,8 @@ description: "How to defend against Peterson Roll in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/Va6feldqmRk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Va6feldqmRk",
       "url": "https://www.youtube.com/watch?v=Va6feldqmRk",
-      "duration": "PT53S"
+      "duration": "PT53S",
+      "uploadDate": "2014-10-01T18:56:38-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Peterson Roll in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/6soZwuIvrrY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6soZwuIvrrY",
       "url": "https://www.youtube.com/watch?v=6soZwuIvrrY",
-      "duration": "PT131S"
+      "duration": "PT131S",
+      "uploadDate": "2016-03-18T12:54:28-07:00"
     }
   ]
 }

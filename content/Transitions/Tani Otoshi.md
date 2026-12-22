@@ -52,7 +52,8 @@ description: "Master Tani Otoshi (Valley Drop) in BJJ. Step-by-step sacrifice th
       "thumbnailUrl": "https://i.ytimg.com/vi/AndVGmS5KR8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AndVGmS5KR8",
       "url": "https://www.youtube.com/watch?v=AndVGmS5KR8",
-      "duration": "PT78S"
+      "duration": "PT78S",
+      "uploadDate": "2020-10-05T06:14:40-07:00"
     },
     {
       "@type": "VideoObject",
@@ -62,7 +63,8 @@ description: "Master Tani Otoshi (Valley Drop) in BJJ. Step-by-step sacrifice th
       "thumbnailUrl": "https://i.ytimg.com/vi/MYF56XYb-nc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MYF56XYb-nc",
       "url": "https://www.youtube.com/watch?v=MYF56XYb-nc",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2017-11-10T20:17:48-08:00"
     }
   ]
 }

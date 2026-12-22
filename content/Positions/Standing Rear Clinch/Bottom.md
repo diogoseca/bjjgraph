@@ -152,7 +152,8 @@ description: "Escape the Standing Rear Clinch in BJJ. Defensive guide to survivi
       "thumbnailUrl": "https://i.ytimg.com/vi/aW0nNv2UWh0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aW0nNv2UWh0",
       "url": "https://www.youtube.com/watch?v=aW0nNv2UWh0",
-      "duration": "PT170S"
+      "duration": "PT170S",
+      "uploadDate": "2023-01-04T21:42:48-08:00"
     },
     {
       "@type": "VideoObject",
@@ -162,7 +163,8 @@ description: "Escape the Standing Rear Clinch in BJJ. Defensive guide to survivi
       "thumbnailUrl": "https://i.ytimg.com/vi/DFXdqByRxNg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DFXdqByRxNg",
       "url": "https://www.youtube.com/watch?v=DFXdqByRxNg",
-      "duration": "PT318S"
+      "duration": "PT318S",
+      "uploadDate": "2023-03-04T08:00:14-08:00"
     }
   ]
 }

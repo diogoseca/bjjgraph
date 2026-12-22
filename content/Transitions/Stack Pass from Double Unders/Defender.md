@@ -165,7 +165,8 @@ description: "Learn to defend the Stack Pass from Double Unders in BJJ. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/uILaTRBgpG0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uILaTRBgpG0",
       "url": "https://www.youtube.com/watch?v=uILaTRBgpG0",
-      "duration": "PT28S"
+      "duration": "PT28S",
+      "uploadDate": "2018-09-25T18:42:51-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Learn to defend the Stack Pass from Double Unders in BJJ. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/1UOj60dc540/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1UOj60dc540",
       "url": "https://www.youtube.com/watch?v=1UOj60dc540",
-      "duration": "PT68S"
+      "duration": "PT68S",
+      "uploadDate": "2021-12-23T20:56:07-08:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Learn to defend the Stack Pass from Double Unders in BJJ. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/Ad0qtay9IVQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ad0qtay9IVQ",
       "url": "https://www.youtube.com/watch?v=Ad0qtay9IVQ",
-      "duration": "PT130S"
+      "duration": "PT130S",
+      "uploadDate": "2022-05-02T04:45:20-07:00"
     }
   ]
 }

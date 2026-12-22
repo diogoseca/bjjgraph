@@ -165,7 +165,8 @@ description: "How to defend against Inside Ashi-Garami to Cross Ashi in BJJ. Rec
       "thumbnailUrl": "https://i.ytimg.com/vi/0T4T2so40C4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0T4T2so40C4",
       "url": "https://www.youtube.com/watch?v=0T4T2so40C4",
-      "duration": "PT171S"
+      "duration": "PT171S",
+      "uploadDate": "2023-09-10T11:08:36-07:00"
     }
   ]
 }

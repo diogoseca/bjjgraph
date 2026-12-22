@@ -51,7 +51,8 @@ description: "Master the Deep Half Entry from Half Guard in BJJ. Complete guide 
       "thumbnailUrl": "https://i.ytimg.com/vi/i_GRH8pQgU8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/i_GRH8pQgU8?start=17",
       "url": "https://www.youtube.com/watch?v=i_GRH8pQgU8",
-      "duration": "PT354S"
+      "duration": "PT354S",
+      "uploadDate": "2020-05-07T16:13:01-07:00"
     }
   ]
 }

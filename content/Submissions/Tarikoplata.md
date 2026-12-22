@@ -51,7 +51,8 @@ description: "Master the Tarikoplata shoulder lock in BJJ. Advanced guard submis
       "thumbnailUrl": "https://i.ytimg.com/vi/jpNqecvfuFg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jpNqecvfuFg",
       "url": "https://www.youtube.com/watch?v=jpNqecvfuFg",
-      "duration": "PT63S"
+      "duration": "PT63S",
+      "uploadDate": "2022-11-29T22:10:00-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Tarikoplata shoulder lock in BJJ. Advanced guard submis
       "thumbnailUrl": "https://i.ytimg.com/vi/hVXGAvOrwyA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hVXGAvOrwyA",
       "url": "https://www.youtube.com/watch?v=hVXGAvOrwyA",
-      "duration": "PT8S"
+      "duration": "PT8S",
+      "uploadDate": "2021-09-12T14:02:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Tarikoplata shoulder lock in BJJ. Advanced guard submis
       "thumbnailUrl": "https://i.ytimg.com/vi/ZbFNUmyWQkM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZbFNUmyWQkM",
       "url": "https://www.youtube.com/watch?v=ZbFNUmyWQkM",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2021-12-29T06:17:13-08:00"
     }
   ]
 }

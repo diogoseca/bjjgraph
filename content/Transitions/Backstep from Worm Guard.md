@@ -51,7 +51,8 @@ description: "Master the Backstep from Worm Guard pass in BJJ. Step-by-step guid
       "thumbnailUrl": "https://i.ytimg.com/vi/AAESEsenTuM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AAESEsenTuM?start=139",
       "url": "https://www.youtube.com/watch?v=AAESEsenTuM",
-      "duration": "PT643S"
+      "duration": "PT643S",
+      "uploadDate": "2026-03-24T16:54:31-07:00"
     }
   ]
 }

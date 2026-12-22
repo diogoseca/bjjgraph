@@ -170,7 +170,8 @@ description: "Master Kimura Trap Top in BJJ. Dominant offensive position combini
       "thumbnailUrl": "https://i.ytimg.com/vi/iiF0S-B_81o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iiF0S-B_81o",
       "url": "https://www.youtube.com/watch?v=iiF0S-B_81o",
-      "duration": "PT1325S"
+      "duration": "PT1325S",
+      "uploadDate": "2022-04-28T19:52:27-07:00"
     }
   ]
 }

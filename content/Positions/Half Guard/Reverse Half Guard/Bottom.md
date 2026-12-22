@@ -170,7 +170,8 @@ description: "Master Reverse Half Guard Bottom in BJJ. Inverted half guard posit
       "thumbnailUrl": "https://i.ytimg.com/vi/97sDVawCawk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/97sDVawCawk",
       "url": "https://www.youtube.com/watch?v=97sDVawCawk",
-      "duration": "PT279S"
+      "duration": "PT279S",
+      "uploadDate": "2011-09-08T09:32:43-07:00"
     }
   ]
 }

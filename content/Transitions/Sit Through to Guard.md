@@ -51,7 +51,8 @@ description: "Master the Sit Through to Guard escape from turtle. Complete guide
       "thumbnailUrl": "https://i.ytimg.com/vi/5ciGUMhx1hw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5ciGUMhx1hw",
       "url": "https://www.youtube.com/watch?v=5ciGUMhx1hw",
-      "duration": "PT76S"
+      "duration": "PT76S",
+      "uploadDate": "2020-09-10T11:31:19-07:00"
     }
   ]
 }

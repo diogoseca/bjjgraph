@@ -157,7 +157,8 @@ description: "Complete defensive guide against the Suplex from Rear Clinch. Cove
       "thumbnailUrl": "https://i.ytimg.com/vi/LXn4w_Gq8a4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LXn4w_Gq8a4",
       "url": "https://www.youtube.com/watch?v=LXn4w_Gq8a4",
-      "duration": "PT78S"
+      "duration": "PT78S",
+      "uploadDate": "2023-06-13T12:15:38-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Complete defensive guide against the Suplex from Rear Clinch. Cove
       "thumbnailUrl": "https://i.ytimg.com/vi/gbTSgq2M4ns/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gbTSgq2M4ns",
       "url": "https://www.youtube.com/watch?v=gbTSgq2M4ns",
-      "duration": "PT279S"
+      "duration": "PT279S",
+      "uploadDate": "2022-01-23T20:00:36-08:00"
     }
   ]
 }

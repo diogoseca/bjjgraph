@@ -157,7 +157,8 @@ description: "How to defend and counter the sit out from turtle in BJJ. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/S0pmTHUZJE8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/S0pmTHUZJE8",
       "url": "https://www.youtube.com/watch?v=S0pmTHUZJE8",
-      "duration": "PT177S"
+      "duration": "PT177S",
+      "uploadDate": "2020-05-06T10:36:07-07:00"
     }
   ]
 }

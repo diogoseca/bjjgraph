@@ -51,7 +51,8 @@ description: "Master pulling guard from ground position in BJJ. Complete guide c
       "thumbnailUrl": "https://i.ytimg.com/vi/c9zYACjPEWo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/c9zYACjPEWo",
       "url": "https://www.youtube.com/watch?v=c9zYACjPEWo",
-      "duration": "PT53S"
+      "duration": "PT53S",
+      "uploadDate": "2021-01-06T09:24:40-08:00"
     }
   ]
 }

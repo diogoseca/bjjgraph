@@ -170,7 +170,8 @@ description: "Master Knee Shield Half Guard Top in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/Y815hmtzGZA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Y815hmtzGZA",
       "url": "https://www.youtube.com/watch?v=Y815hmtzGZA",
-      "duration": "PT30S"
+      "duration": "PT30S",
+      "uploadDate": "2021-09-18T04:01:14-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Knee Shield Half Guard Top in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/yj_6xcl2emA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yj_6xcl2emA",
       "url": "https://www.youtube.com/watch?v=yj_6xcl2emA",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2022-08-22T14:49:13-07:00"
     },
     {
       "@type": "VideoObject",
@@ -190,7 +192,8 @@ description: "Master Knee Shield Half Guard Top in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/_XjuF0no1Uw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_XjuF0no1Uw",
       "url": "https://www.youtube.com/watch?v=_XjuF0no1Uw",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2023-01-20T05:52:52-08:00"
     }
   ]
 }

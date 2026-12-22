@@ -170,7 +170,8 @@ description: "Master Triangle Control Bottom in BJJ. Dominant submission control
       "thumbnailUrl": "https://i.ytimg.com/vi/UGp6VzbkReA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UGp6VzbkReA",
       "url": "https://www.youtube.com/watch?v=UGp6VzbkReA",
-      "duration": "PT735S"
+      "duration": "PT735S",
+      "uploadDate": "2022-01-29T06:38:18-08:00"
     }
   ]
 }

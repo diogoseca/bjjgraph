@@ -151,7 +151,8 @@ description: "How to defend against Muscle Sweep in BJJ. Recognition cues, defen
       "thumbnailUrl": "https://i.ytimg.com/vi/HRvNci4EU2c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HRvNci4EU2c",
       "url": "https://www.youtube.com/watch?v=HRvNci4EU2c",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2017-06-06T17:10:21-07:00"
     }
   ]
 }

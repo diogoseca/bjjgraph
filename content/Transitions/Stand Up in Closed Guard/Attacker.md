@@ -197,7 +197,8 @@ description: "Master the standing guard break from closed guard top. Step-by-ste
       "thumbnailUrl": "https://i.ytimg.com/vi/E4UjJi0n0mM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/E4UjJi0n0mM",
       "url": "https://www.youtube.com/watch?v=E4UjJi0n0mM",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2017-04-27T18:05:21-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Master the standing guard break from closed guard top. Step-by-ste
       "thumbnailUrl": "https://i.ytimg.com/vi/3tvI0nmCXRk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3tvI0nmCXRk",
       "url": "https://www.youtube.com/watch?v=3tvI0nmCXRk",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2022-10-22T07:29:52-07:00"
     }
   ]
 }

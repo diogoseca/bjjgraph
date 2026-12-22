@@ -191,7 +191,8 @@ description: "Complete guide to executing the Smash Pass from X-Guard. Learn pre
       "thumbnailUrl": "https://i.ytimg.com/vi/A8bgvt7zi10/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/A8bgvt7zi10?start=95",
       "url": "https://www.youtube.com/watch?v=A8bgvt7zi10",
-      "duration": "PT271S"
+      "duration": "PT271S",
+      "uploadDate": "2016-08-02T09:40:19-07:00"
     }
   ]
 }

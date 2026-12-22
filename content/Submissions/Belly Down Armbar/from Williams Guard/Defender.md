@@ -159,7 +159,8 @@ description: "Defend the belly down armbar from Williams Guard. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/AApmPQUUmYI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AApmPQUUmYI",
       "url": "https://www.youtube.com/watch?v=AApmPQUUmYI",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2025-06-04T13:43:50-07:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "Defend the belly down armbar from Williams Guard. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/FlFGsSpqYdE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FlFGsSpqYdE",
       "url": "https://www.youtube.com/watch?v=FlFGsSpqYdE",
-      "duration": "PT84S"
+      "duration": "PT84S",
+      "uploadDate": "2007-09-09T19:21:33-07:00"
     }
   ]
 }

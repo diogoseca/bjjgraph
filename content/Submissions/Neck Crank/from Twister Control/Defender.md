@@ -167,7 +167,8 @@ description: "Learn to defend and escape the neck crank from Twister Control. Re
       "thumbnailUrl": "https://i.ytimg.com/vi/Va1YNgx2E6M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Va1YNgx2E6M",
       "url": "https://www.youtube.com/watch?v=Va1YNgx2E6M",
-      "duration": "PT165S"
+      "duration": "PT165S",
+      "uploadDate": "2022-02-19T02:21:45-08:00"
     }
   ]
 }

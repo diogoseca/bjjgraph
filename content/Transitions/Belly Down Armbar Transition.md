@@ -51,7 +51,8 @@ description: "Master the belly down armbar transition from armbar control. Learn
       "thumbnailUrl": "https://i.ytimg.com/vi/lJbLgKzzI1c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lJbLgKzzI1c",
       "url": "https://www.youtube.com/watch?v=lJbLgKzzI1c",
-      "duration": "PT109S"
+      "duration": "PT109S",
+      "uploadDate": "2020-11-11T05:03:40-08:00"
     }
   ]
 }

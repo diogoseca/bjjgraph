@@ -51,7 +51,8 @@ description: "Master the Pressure Pass in BJJ. Complete guide to heavy pressure 
       "thumbnailUrl": "https://i.ytimg.com/vi/kBZpBEY-t-o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kBZpBEY-t-o",
       "url": "https://www.youtube.com/watch?v=kBZpBEY-t-o",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2025-05-10T22:00:54-07:00"
     }
   ]
 }

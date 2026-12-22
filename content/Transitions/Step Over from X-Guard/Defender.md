@@ -157,7 +157,8 @@ description: "Defend and counter the Step Over pass from X-Guard. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/kfBDdx0t_fo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kfBDdx0t_fo",
       "url": "https://www.youtube.com/watch?v=kfBDdx0t_fo",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2011-03-31T10:55:34-07:00"
     }
   ]
 }

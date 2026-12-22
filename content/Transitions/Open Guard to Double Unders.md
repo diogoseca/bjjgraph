@@ -52,7 +52,8 @@ description: "Establish the Double Unders stacking control from Open Guard top. 
       "thumbnailUrl": "https://i.ytimg.com/vi/DVeabSxZcJY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DVeabSxZcJY",
       "url": "https://www.youtube.com/watch?v=DVeabSxZcJY",
-      "duration": "PT11S"
+      "duration": "PT11S",
+      "uploadDate": "2016-06-05T17:46:02-07:00"
     }
   ]
 }

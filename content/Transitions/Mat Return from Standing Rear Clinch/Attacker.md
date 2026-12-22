@@ -191,7 +191,8 @@ description: "Learn to execute the mat return from standing rear clinch. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/HMLEV7fMA-M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HMLEV7fMA-M",
       "url": "https://www.youtube.com/watch?v=HMLEV7fMA-M",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2020-04-20T05:23:22-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the mat return from standing rear clinch. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/ovl7eZIzBaU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ovl7eZIzBaU",
       "url": "https://www.youtube.com/watch?v=ovl7eZIzBaU",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2022-06-21T12:11:14-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Learn to execute the mat return from standing rear clinch. Step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/suN-j2avPtQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/suN-j2avPtQ",
       "url": "https://www.youtube.com/watch?v=suN-j2avPtQ",
-      "duration": "PT65S"
+      "duration": "PT65S",
+      "uploadDate": "2020-03-22T17:45:54-07:00"
     }
   ]
 }

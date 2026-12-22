@@ -173,7 +173,8 @@ description: "Learn to defend the Duck Under from Clinch in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/cB4ACnSA0gU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cB4ACnSA0gU?start=27",
       "url": "https://www.youtube.com/watch?v=cB4ACnSA0gU",
-      "duration": "PT85S"
+      "duration": "PT85S",
+      "uploadDate": "2023-11-22T07:36:06-08:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "Learn to defend the Duck Under from Clinch in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/XdKf5MhjEA0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XdKf5MhjEA0?start=326",
       "url": "https://www.youtube.com/watch?v=XdKf5MhjEA0",
-      "duration": "PT557S"
+      "duration": "PT557S",
+      "uploadDate": "2022-03-25T18:23:43-07:00"
     }
   ]
 }

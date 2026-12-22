@@ -157,7 +157,8 @@ description: "Fork attacks maintain two credible threats from one control, allow
       "description": "Fork Attacks film study: Open-elbow and closed-elbow attack dilemma.",
       "thumbnailUrl": "https://i.ytimg.com/vi/KPs4zToxj74/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KPs4zToxj74",
-      "url": "https://www.youtube.com/watch?v=KPs4zToxj74"
+      "url": "https://www.youtube.com/watch?v=KPs4zToxj74",
+      "uploadDate": "2026-08-30T08:30:57-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Fork attacks maintain two credible threats from one control, allow
       "thumbnailUrl": "https://i.ytimg.com/vi/MubbYrvhahY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MubbYrvhahY",
       "url": "https://www.youtube.com/watch?v=MubbYrvhahY",
-      "duration": "PT591S"
+      "duration": "PT591S",
+      "uploadDate": "2019-06-25T12:11:17-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Fork attacks maintain two credible threats from one control, allow
       "thumbnailUrl": "https://i.ytimg.com/vi/Z_FBT8ZDSmo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Z_FBT8ZDSmo",
       "url": "https://www.youtube.com/watch?v=Z_FBT8ZDSmo",
-      "duration": "PT498S"
+      "duration": "PT498S",
+      "uploadDate": "2022-01-03T08:45:29-08:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Fork attacks maintain two credible threats from one control, allow
       "thumbnailUrl": "https://i.ytimg.com/vi/p8fY7R6Rnu0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/p8fY7R6Rnu0",
       "url": "https://www.youtube.com/watch?v=p8fY7R6Rnu0",
-      "duration": "PT135S"
+      "duration": "PT135S",
+      "uploadDate": "2021-04-16T12:48:38-07:00"
     }
   ]
 }

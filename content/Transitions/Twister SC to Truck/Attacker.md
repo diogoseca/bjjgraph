@@ -191,7 +191,8 @@ description: "Execute the Twister Side Control to Truck transition with systemat
       "thumbnailUrl": "https://i.ytimg.com/vi/im8KbQUyxLY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/im8KbQUyxLY",
       "url": "https://www.youtube.com/watch?v=im8KbQUyxLY",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2020-11-20T16:10:24-08:00"
     }
   ]
 }

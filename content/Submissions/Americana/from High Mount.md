@@ -51,7 +51,8 @@ description: "Master the Americana shoulder lock from High Mount. Finishing guid
       "thumbnailUrl": "https://i.ytimg.com/vi/Z44VF9pmJBg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Z44VF9pmJBg",
       "url": "https://www.youtube.com/watch?v=Z44VF9pmJBg",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2013-08-27T09:20:02-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Americana shoulder lock from High Mount. Finishing guid
       "thumbnailUrl": "https://i.ytimg.com/vi/mk4jR6Anm8g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mk4jR6Anm8g",
       "url": "https://www.youtube.com/watch?v=mk4jR6Anm8g",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2022-04-25T21:18:29-07:00"
     }
   ]
 }

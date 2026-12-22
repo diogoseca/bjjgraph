@@ -170,7 +170,8 @@ description: "Master Shin-to-Shin Guard from bottom perspective. Learn shin conn
       "thumbnailUrl": "https://i.ytimg.com/vi/sUJIGs8Othc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sUJIGs8Othc",
       "url": "https://www.youtube.com/watch?v=sUJIGs8Othc",
-      "duration": "PT75S"
+      "duration": "PT75S",
+      "uploadDate": "2023-01-14T07:25:03-08:00"
     }
   ]
 }

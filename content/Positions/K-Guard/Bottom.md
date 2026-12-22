@@ -171,7 +171,8 @@ description: "Master K-Guard Bottom in BJJ. Dynamic half guard variation with in
       "thumbnailUrl": "https://i.ytimg.com/vi/sixNuvnjL6s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sixNuvnjL6s",
       "url": "https://www.youtube.com/watch?v=sixNuvnjL6s",
-      "duration": "PT876S"
+      "duration": "PT876S",
+      "uploadDate": "2023-08-03T07:36:13-07:00"
     },
     {
       "@type": "VideoObject",
@@ -181,7 +182,8 @@ description: "Master K-Guard Bottom in BJJ. Dynamic half guard variation with in
       "thumbnailUrl": "https://i.ytimg.com/vi/5b7391EWCPs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5b7391EWCPs",
       "url": "https://www.youtube.com/watch?v=5b7391EWCPs",
-      "duration": "PT1203S"
+      "duration": "PT1203S",
+      "uploadDate": "2026-01-11T11:00:10-08:00"
     }
   ]
 }

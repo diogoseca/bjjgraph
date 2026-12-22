@@ -165,7 +165,8 @@ description: "How to defend against Back Control Maintenance in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/k-78AJwPYig/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/k-78AJwPYig",
       "url": "https://www.youtube.com/watch?v=k-78AJwPYig",
-      "duration": "PT63S"
+      "duration": "PT63S",
+      "uploadDate": "2023-05-03T17:17:28-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Back Control Maintenance in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/485wvqwlBYA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/485wvqwlBYA",
       "url": "https://www.youtube.com/watch?v=485wvqwlBYA",
-      "duration": "PT91S"
+      "duration": "PT91S",
+      "uploadDate": "2023-05-03T17:17:28-07:00"
     }
   ]
 }

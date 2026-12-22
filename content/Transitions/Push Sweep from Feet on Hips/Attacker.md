@@ -197,7 +197,8 @@ description: "Learn to execute the push sweep from feet on hips guard. Step-by-s
       "thumbnailUrl": "https://i.ytimg.com/vi/WzT_DVarJGE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WzT_DVarJGE",
       "url": "https://www.youtube.com/watch?v=WzT_DVarJGE",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2017-06-25T07:42:30-07:00"
     }
   ]
 }

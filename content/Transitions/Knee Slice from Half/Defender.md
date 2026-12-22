@@ -165,7 +165,8 @@ description: "How to defend against Knee Slice from Half in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/XhZs3IX_p2s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XhZs3IX_p2s",
       "url": "https://www.youtube.com/watch?v=XhZs3IX_p2s",
-      "duration": "PT163S"
+      "duration": "PT163S",
+      "uploadDate": "2017-03-30T10:55:16-07:00"
     }
   ]
 }

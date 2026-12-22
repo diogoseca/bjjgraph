@@ -191,7 +191,8 @@ description: "Learn to execute the Twister from Cross Body Ride with step-by-ste
       "thumbnailUrl": "https://i.ytimg.com/vi/FjWN_aBp2eE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FjWN_aBp2eE",
       "url": "https://www.youtube.com/watch?v=FjWN_aBp2eE",
-      "duration": "PT49S"
+      "duration": "PT49S",
+      "uploadDate": "2021-09-21T16:30:42-07:00"
     }
   ]
 }

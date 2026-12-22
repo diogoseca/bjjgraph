@@ -140,7 +140,8 @@ description: "Carni top perspective: A leg clearing the head with an overhook is
       "thumbnailUrl": "https://i.ytimg.com/vi/_QBVfCG5tBg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_QBVfCG5tBg",
       "url": "https://www.youtube.com/watch?v=_QBVfCG5tBg",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2015-05-25T02:07:26-07:00"
     }
   ]
 }

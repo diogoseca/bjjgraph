@@ -159,7 +159,8 @@ description: "Prevent guard recovery from your triangle control as the bottom pl
       "thumbnailUrl": "https://i.ytimg.com/vi/2PVYV08GAG8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2PVYV08GAG8",
       "url": "https://www.youtube.com/watch?v=2PVYV08GAG8",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2019-10-22T22:01:22-07:00"
     }
   ]
 }

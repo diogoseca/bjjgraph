@@ -191,7 +191,8 @@ description: "Master the Step Over pass from X-Guard as the attacker. Detailed e
       "thumbnailUrl": "https://i.ytimg.com/vi/5EGR9NJXeDk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5EGR9NJXeDk",
       "url": "https://www.youtube.com/watch?v=5EGR9NJXeDk",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2025-10-16T11:56:21-07:00"
     }
   ]
 }

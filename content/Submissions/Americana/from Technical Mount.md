@@ -51,7 +51,8 @@ description: "Master the Americana shoulder lock from Technical Mount in BJJ. Co
       "thumbnailUrl": "https://i.ytimg.com/vi/mk4jR6Anm8g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mk4jR6Anm8g?start=23",
       "url": "https://www.youtube.com/watch?v=mk4jR6Anm8g",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2022-04-25T21:18:29-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Americana shoulder lock from Technical Mount in BJJ. Co
       "thumbnailUrl": "https://i.ytimg.com/vi/N-bZMbI2jSo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/N-bZMbI2jSo",
       "url": "https://www.youtube.com/watch?v=N-bZMbI2jSo",
-      "duration": "PT110S"
+      "duration": "PT110S",
+      "uploadDate": "2023-01-06T09:00:16-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Americana shoulder lock from Technical Mount in BJJ. Co
       "thumbnailUrl": "https://i.ytimg.com/vi/IGcqUUmdi3A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IGcqUUmdi3A",
       "url": "https://www.youtube.com/watch?v=IGcqUUmdi3A",
-      "duration": "PT17S"
+      "duration": "PT17S",
+      "uploadDate": "2022-05-11T14:52:36-07:00"
     }
   ]
 }

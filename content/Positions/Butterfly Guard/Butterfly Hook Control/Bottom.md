@@ -170,7 +170,8 @@ description: "Master Butterfly Hook Control Bottom in BJJ. Complete guide coveri
       "thumbnailUrl": "https://i.ytimg.com/vi/SIyEqd4PrvI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SIyEqd4PrvI",
       "url": "https://www.youtube.com/watch?v=SIyEqd4PrvI",
-      "duration": "PT291S"
+      "duration": "PT291S",
+      "uploadDate": "2022-04-04T12:18:18-07:00"
     }
   ]
 }

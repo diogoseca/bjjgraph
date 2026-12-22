@@ -197,7 +197,8 @@ description: "Complete guide to executing the Sweep from Double Unders as the bo
       "thumbnailUrl": "https://i.ytimg.com/vi/uILaTRBgpG0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uILaTRBgpG0",
       "url": "https://www.youtube.com/watch?v=uILaTRBgpG0",
-      "duration": "PT28S"
+      "duration": "PT28S",
+      "uploadDate": "2018-09-25T18:42:51-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the Kimura from Half Guard in BJJ. Complete guide with safe
       "thumbnailUrl": "https://i.ytimg.com/vi/_sOOFebck4s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_sOOFebck4s",
       "url": "https://www.youtube.com/watch?v=_sOOFebck4s",
-      "duration": "PT231S"
+      "duration": "PT231S",
+      "uploadDate": "2026-03-01T09:00:51-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Kimura from Half Guard in BJJ. Complete guide with safe
       "thumbnailUrl": "https://i.ytimg.com/vi/dgYwflmcxKk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dgYwflmcxKk",
       "url": "https://www.youtube.com/watch?v=dgYwflmcxKk",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2020-03-01T09:00:07-08:00"
     }
   ]
 }

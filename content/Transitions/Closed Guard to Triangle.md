@@ -51,7 +51,8 @@ description: "Learn the Triangle setup from Closed Guard in BJJ. Complete execut
       "thumbnailUrl": "https://i.ytimg.com/vi/QOWZKuEtXjc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QOWZKuEtXjc",
       "url": "https://www.youtube.com/watch?v=QOWZKuEtXjc",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2021-08-17T07:50:52-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Learn the Triangle setup from Closed Guard in BJJ. Complete execut
       "thumbnailUrl": "https://i.ytimg.com/vi/8zbp7hnlWcc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8zbp7hnlWcc",
       "url": "https://www.youtube.com/watch?v=8zbp7hnlWcc",
-      "duration": "PT94S"
+      "duration": "PT94S",
+      "uploadDate": "2020-05-17T23:06:57-07:00"
     }
   ]
 }

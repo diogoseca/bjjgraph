@@ -197,7 +197,8 @@ description: "Master the Reguard to Butterfly Guard from the attacker perspectiv
       "thumbnailUrl": "https://i.ytimg.com/vi/cHzeigPygw0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cHzeigPygw0",
       "url": "https://www.youtube.com/watch?v=cHzeigPygw0",
-      "duration": "PT331S"
+      "duration": "PT331S",
+      "uploadDate": "2025-12-06T06:24:27-08:00"
     }
   ]
 }

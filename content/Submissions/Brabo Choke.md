@@ -51,7 +51,8 @@ description: "Master the Brabo Choke in BJJ. Complete guide with safety protocol
       "thumbnailUrl": "https://i.ytimg.com/vi/BMU1_wfjYTw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BMU1_wfjYTw",
       "url": "https://www.youtube.com/watch?v=BMU1_wfjYTw",
-      "duration": "PT101S"
+      "duration": "PT101S",
+      "uploadDate": "2021-01-10T12:01:26-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Brabo Choke in BJJ. Complete guide with safety protocol
       "thumbnailUrl": "https://i.ytimg.com/vi/dS5HQNSyuXs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dS5HQNSyuXs",
       "url": "https://www.youtube.com/watch?v=dS5HQNSyuXs",
-      "duration": "PT94S"
+      "duration": "PT94S",
+      "uploadDate": "2016-03-27T05:15:36-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Brabo Choke in BJJ. Complete guide with safety protocol
       "thumbnailUrl": "https://i.ytimg.com/vi/pad9c-Ldljg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pad9c-Ldljg",
       "url": "https://www.youtube.com/watch?v=pad9c-Ldljg",
-      "duration": "PT46S"
+      "duration": "PT46S",
+      "uploadDate": "2019-12-10T04:13:57-08:00"
     }
   ]
 }

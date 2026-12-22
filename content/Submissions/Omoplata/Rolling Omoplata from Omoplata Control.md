@@ -51,7 +51,8 @@ description: "Master the Rolling Omoplata in BJJ. Dynamic shoulder lock from fai
       "thumbnailUrl": "https://i.ytimg.com/vi/OnKvESUeB5g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OnKvESUeB5g?start=25",
       "url": "https://www.youtube.com/watch?v=OnKvESUeB5g",
-      "duration": "PT98S"
+      "duration": "PT98S",
+      "uploadDate": "2015-04-16T10:45:33-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Rolling Omoplata in BJJ. Dynamic shoulder lock from fai
       "thumbnailUrl": "https://i.ytimg.com/vi/3-sSkw3fdsQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3-sSkw3fdsQ",
       "url": "https://www.youtube.com/watch?v=3-sSkw3fdsQ",
-      "duration": "PT78S"
+      "duration": "PT78S",
+      "uploadDate": "2019-06-18T07:33:41-07:00"
     }
   ]
 }

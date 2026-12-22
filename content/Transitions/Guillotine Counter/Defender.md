@@ -173,7 +173,8 @@ description: "How to defend against your opponent's guillotine counter in BJJ. M
       "thumbnailUrl": "https://i.ytimg.com/vi/TSHvgheCXpw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TSHvgheCXpw",
       "url": "https://www.youtube.com/watch?v=TSHvgheCXpw",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2026-05-19T22:13:13-07:00"
     }
   ]
 }

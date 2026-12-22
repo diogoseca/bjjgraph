@@ -165,7 +165,8 @@ description: "How to defend against Russian Tie to Back Take in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/r5oJK-OE8rU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/r5oJK-OE8rU",
       "url": "https://www.youtube.com/watch?v=r5oJK-OE8rU",
-      "duration": "PT116S"
+      "duration": "PT116S",
+      "uploadDate": "2023-07-27T18:41:45-07:00"
     }
   ]
 }

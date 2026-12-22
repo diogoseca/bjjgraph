@@ -51,7 +51,8 @@ description: "Master the Lasso Guard Backstep Pass in BJJ. Learn rotational pass
       "thumbnailUrl": "https://i.ytimg.com/vi/5cHvD1SdzOY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5cHvD1SdzOY",
       "url": "https://www.youtube.com/watch?v=5cHvD1SdzOY",
-      "duration": "PT165S"
+      "duration": "PT165S",
+      "uploadDate": "2023-11-28T23:58:53-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Lasso Guard Backstep Pass in BJJ. Learn rotational pass
       "thumbnailUrl": "https://i.ytimg.com/vi/3gfur_PACjM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3gfur_PACjM",
       "url": "https://www.youtube.com/watch?v=3gfur_PACjM",
-      "duration": "PT178S"
+      "duration": "PT178S",
+      "uploadDate": "2022-10-03T08:34:05-07:00"
     }
   ]
 }

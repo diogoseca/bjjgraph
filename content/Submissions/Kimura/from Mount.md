@@ -51,7 +51,8 @@ description: "Master the Kimura from Mount in BJJ. Complete guide with safety pr
       "thumbnailUrl": "https://i.ytimg.com/vi/Lkh8kQG8ArA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Lkh8kQG8ArA",
       "url": "https://www.youtube.com/watch?v=Lkh8kQG8ArA",
-      "duration": "PT66S"
+      "duration": "PT66S",
+      "uploadDate": "2020-04-15T16:39:48-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Kimura from Mount in BJJ. Complete guide with safety pr
       "thumbnailUrl": "https://i.ytimg.com/vi/nH4ly3vk7WI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nH4ly3vk7WI",
       "url": "https://www.youtube.com/watch?v=nH4ly3vk7WI",
-      "duration": "PT24S"
+      "duration": "PT24S",
+      "uploadDate": "2019-09-10T10:38:54-07:00"
     }
   ]
 }

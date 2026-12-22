@@ -51,7 +51,8 @@ description: "Master the Triangle from Clamp Guard in BJJ. Complete guide to con
       "thumbnailUrl": "https://i.ytimg.com/vi/UWdTY2pVj08/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UWdTY2pVj08?start=37",
       "url": "https://www.youtube.com/watch?v=UWdTY2pVj08",
-      "duration": "PT94S"
+      "duration": "PT94S",
+      "uploadDate": "2023-01-28T14:12:45-08:00"
     }
   ]
 }

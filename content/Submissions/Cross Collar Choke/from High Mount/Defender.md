@@ -165,7 +165,8 @@ description: "Defend the Cross Collar Choke from High Mount in BJJ. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/iTr1-K7N9S4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iTr1-K7N9S4",
       "url": "https://www.youtube.com/watch?v=iTr1-K7N9S4",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2020-01-20T19:17:30-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend the Cross Collar Choke from High Mount in BJJ. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/YaDKRPbIzYY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YaDKRPbIzYY",
       "url": "https://www.youtube.com/watch?v=YaDKRPbIzYY",
-      "duration": "PT124S"
+      "duration": "PT124S",
+      "uploadDate": "2012-07-27T15:50:14-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Defend the Cross Collar Choke from High Mount in BJJ. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/F1qoGHKy_uE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/F1qoGHKy_uE",
       "url": "https://www.youtube.com/watch?v=F1qoGHKy_uE",
-      "duration": "PT22S"
+      "duration": "PT22S",
+      "uploadDate": "2021-06-15T06:26:33-07:00"
     }
   ]
 }

@@ -157,7 +157,8 @@ description: "Master defending against hand fights from seat belt back control. 
       "thumbnailUrl": "https://i.ytimg.com/vi/y_GjhMb6Qf8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/y_GjhMb6Qf8",
       "url": "https://www.youtube.com/watch?v=y_GjhMb6Qf8",
-      "duration": "PT25S"
+      "duration": "PT25S",
+      "uploadDate": "2017-04-29T07:59:20-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Master defending against hand fights from seat belt back control. 
       "thumbnailUrl": "https://i.ytimg.com/vi/MwxnveKrlxU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MwxnveKrlxU",
       "url": "https://www.youtube.com/watch?v=MwxnveKrlxU",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-05-04T09:41:18-07:00"
     }
   ]
 }

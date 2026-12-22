@@ -170,7 +170,8 @@ description: "Master Rubber Guard bottom using the 10th Planet system. Learn Mis
       "thumbnailUrl": "https://i.ytimg.com/vi/WwcWSfurE2A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WwcWSfurE2A",
       "url": "https://www.youtube.com/watch?v=WwcWSfurE2A",
-      "duration": "PT273S"
+      "duration": "PT273S",
+      "uploadDate": "2021-01-21T08:59:42-08:00"
     }
   ]
 }

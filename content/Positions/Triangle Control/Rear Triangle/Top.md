@@ -170,7 +170,8 @@ description: "Master Rear Triangle Top position in BJJ. Control opponent's back 
       "thumbnailUrl": "https://i.ytimg.com/vi/EchKKSAYMqM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EchKKSAYMqM",
       "url": "https://www.youtube.com/watch?v=EchKKSAYMqM",
-      "duration": "PT1559S"
+      "duration": "PT1559S",
+      "uploadDate": "2023-04-30T00:47:06-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Rear Triangle Top position in BJJ. Control opponent's back 
       "thumbnailUrl": "https://i.ytimg.com/vi/l5ayCZh3W78/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/l5ayCZh3W78",
       "url": "https://www.youtube.com/watch?v=l5ayCZh3W78",
-      "duration": "PT32S"
+      "duration": "PT32S",
+      "uploadDate": "2020-05-26T21:37:54-07:00"
     }
   ]
 }

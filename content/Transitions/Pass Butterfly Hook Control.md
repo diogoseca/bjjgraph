@@ -51,7 +51,8 @@ description: "Master passing butterfly hook control in BJJ. Step-by-step guide c
       "thumbnailUrl": "https://i.ytimg.com/vi/IKs6ZDfahHE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IKs6ZDfahHE",
       "url": "https://www.youtube.com/watch?v=IKs6ZDfahHE",
-      "duration": "PT44S"
+      "duration": "PT44S",
+      "uploadDate": "2022-02-24T09:03:13-08:00"
     }
   ]
 }

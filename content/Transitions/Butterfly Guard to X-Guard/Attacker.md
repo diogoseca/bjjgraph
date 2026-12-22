@@ -191,7 +191,8 @@ description: "How to execute Butterfly Guard to X-Guard in BJJ. Attacking perspe
       "thumbnailUrl": "https://i.ytimg.com/vi/YSkgoJ5JWWg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YSkgoJ5JWWg",
       "url": "https://www.youtube.com/watch?v=YSkgoJ5JWWg",
-      "duration": "PT85S"
+      "duration": "PT85S",
+      "uploadDate": "2017-04-07T09:49:58-07:00"
     }
   ]
 }

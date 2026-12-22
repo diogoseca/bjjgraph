@@ -173,7 +173,8 @@ description: "How to defend against Double Leg Setup in BJJ. Recognition cues, d
       "thumbnailUrl": "https://i.ytimg.com/vi/0sIifRbIGMc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0sIifRbIGMc",
       "url": "https://www.youtube.com/watch?v=0sIifRbIGMc",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2020-03-20T09:50:06-07:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "How to defend against Double Leg Setup in BJJ. Recognition cues, d
       "thumbnailUrl": "https://i.ytimg.com/vi/hyZLgN2v_qs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hyZLgN2v_qs",
       "url": "https://www.youtube.com/watch?v=hyZLgN2v_qs",
-      "duration": "PT159S"
+      "duration": "PT159S",
+      "uploadDate": "2017-03-14T17:46:09-07:00"
     }
   ]
 }

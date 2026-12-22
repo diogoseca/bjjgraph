@@ -51,7 +51,8 @@ description: "Master the Bow and Arrow Choke in BJJ. Complete guide with safety 
       "thumbnailUrl": "https://i.ytimg.com/vi/xqNhZVNhxnE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xqNhZVNhxnE",
       "url": "https://www.youtube.com/watch?v=xqNhZVNhxnE",
-      "duration": "PT45S"
+      "duration": "PT45S",
+      "uploadDate": "2022-03-30T08:00:37-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Bow and Arrow Choke in BJJ. Complete guide with safety 
       "thumbnailUrl": "https://i.ytimg.com/vi/rc77idEskwo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rc77idEskwo",
       "url": "https://www.youtube.com/watch?v=rc77idEskwo",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2022-04-25T15:00:16-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Bow and Arrow Choke in BJJ. Complete guide with safety 
       "thumbnailUrl": "https://i.ytimg.com/vi/vlydEGpl50k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vlydEGpl50k",
       "url": "https://www.youtube.com/watch?v=vlydEGpl50k",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2022-02-27T19:00:58-08:00"
     },
     {
       "@type": "VideoObject",
@@ -81,7 +84,8 @@ description: "Master the Bow and Arrow Choke in BJJ. Complete guide with safety 
       "thumbnailUrl": "https://i.ytimg.com/vi/R5LFNqtx1ps/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/R5LFNqtx1ps",
       "url": "https://www.youtube.com/watch?v=R5LFNqtx1ps",
-      "duration": "PT66S"
+      "duration": "PT66S",
+      "uploadDate": "2019-01-31T11:45:01-08:00"
     }
   ]
 }

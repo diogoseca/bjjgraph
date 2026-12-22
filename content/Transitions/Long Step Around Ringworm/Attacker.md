@@ -185,7 +185,8 @@ description: "How to execute Long Step Around Ringworm in BJJ. Attacking perspec
       "thumbnailUrl": "https://i.ytimg.com/vi/gJkAst5TRYs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gJkAst5TRYs",
       "url": "https://www.youtube.com/watch?v=gJkAst5TRYs",
-      "duration": "PT468S"
+      "duration": "PT468S",
+      "uploadDate": "2026-02-14T15:23:42-08:00"
     }
   ]
 }

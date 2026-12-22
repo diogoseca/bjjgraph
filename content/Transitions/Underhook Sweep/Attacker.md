@@ -185,7 +185,8 @@ description: "How to execute the Underhook Sweep from Butterfly Guard in BJJ. At
       "thumbnailUrl": "https://i.ytimg.com/vi/VasQ_iEEnW4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VasQ_iEEnW4",
       "url": "https://www.youtube.com/watch?v=VasQ_iEEnW4",
-      "duration": "PT36S"
+      "duration": "PT36S",
+      "uploadDate": "2026-09-17T13:04:19-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute the Underhook Sweep from Butterfly Guard in BJJ. At
       "thumbnailUrl": "https://i.ytimg.com/vi/pgirRo7keLo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pgirRo7keLo",
       "url": "https://www.youtube.com/watch?v=pgirRo7keLo",
-      "duration": "PT162S"
+      "duration": "PT162S",
+      "uploadDate": "2023-09-14T09:00:43-07:00"
     }
   ]
 }

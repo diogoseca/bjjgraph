@@ -165,7 +165,8 @@ description: "How to defend against North-South to Kimura in BJJ. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/ZT4QcOFksxs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZT4QcOFksxs",
       "url": "https://www.youtube.com/watch?v=ZT4QcOFksxs",
-      "duration": "PT25S"
+      "duration": "PT25S",
+      "uploadDate": "2014-12-26T12:41:03-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against North-South to Kimura in BJJ. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/n-qXtiqiCho/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/n-qXtiqiCho",
       "url": "https://www.youtube.com/watch?v=n-qXtiqiCho",
-      "duration": "PT180S"
+      "duration": "PT180S",
+      "uploadDate": "2019-10-05T20:52:43-07:00"
     }
   ]
 }

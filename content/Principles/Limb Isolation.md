@@ -157,7 +157,8 @@ description: "Separate a limb from its supports and block its return to create p
       "description": "Limb Isolation film study: Isolating the arm for triangle and armbar attacks.",
       "thumbnailUrl": "https://i.ytimg.com/vi/iMrrpT7rLaQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iMrrpT7rLaQ",
-      "url": "https://www.youtube.com/watch?v=iMrrpT7rLaQ"
+      "url": "https://www.youtube.com/watch?v=iMrrpT7rLaQ",
+      "uploadDate": "2026-09-04T08:31:20-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Separate a limb from its supports and block its return to create p
       "thumbnailUrl": "https://i.ytimg.com/vi/WBX03jm1qFA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WBX03jm1qFA",
       "url": "https://www.youtube.com/watch?v=WBX03jm1qFA",
-      "duration": "PT278S"
+      "duration": "PT278S",
+      "uploadDate": "2018-02-26T11:52:07-08:00"
     }
   ]
 }

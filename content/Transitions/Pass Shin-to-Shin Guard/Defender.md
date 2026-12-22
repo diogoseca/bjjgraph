@@ -165,7 +165,8 @@ description: "Complete defensive guide against Shin-to-Shin Guard passing attemp
       "thumbnailUrl": "https://i.ytimg.com/vi/tTQlgZzGHsY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tTQlgZzGHsY",
       "url": "https://www.youtube.com/watch?v=tTQlgZzGHsY",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2016-01-27T14:49:47-08:00"
     }
   ]
 }

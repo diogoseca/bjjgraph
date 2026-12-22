@@ -157,7 +157,8 @@ description: "Learn to defend and prevent the reversal from flattened half guard
       "thumbnailUrl": "https://i.ytimg.com/vi/dOdO6xJ-TcU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dOdO6xJ-TcU",
       "url": "https://www.youtube.com/watch?v=dOdO6xJ-TcU",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2023-10-03T18:54:36-07:00"
     }
   ]
 }

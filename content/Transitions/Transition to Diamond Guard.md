@@ -51,7 +51,8 @@ description: "Master the transition to Diamond Guard from closed guard. Complete
       "thumbnailUrl": "https://i.ytimg.com/vi/oqR6MLjUrd4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oqR6MLjUrd4",
       "url": "https://www.youtube.com/watch?v=oqR6MLjUrd4",
-      "duration": "PT252S"
+      "duration": "PT252S",
+      "uploadDate": "2021-04-17T07:35:54-07:00"
     }
   ]
 }

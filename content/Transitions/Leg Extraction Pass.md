@@ -51,7 +51,8 @@ description: "Master the Leg Extraction Pass from leg entanglements. Step-by-ste
       "thumbnailUrl": "https://i.ytimg.com/vi/mZp355NAIYk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mZp355NAIYk",
       "url": "https://www.youtube.com/watch?v=mZp355NAIYk",
-      "duration": "PT111S"
+      "duration": "PT111S",
+      "uploadDate": "2020-08-14T17:21:22-07:00"
     }
   ]
 }

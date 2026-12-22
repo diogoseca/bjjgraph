@@ -51,7 +51,8 @@ description: "Master the toe hold from Estima Lock in BJJ. Expert guide covering
       "thumbnailUrl": "https://i.ytimg.com/vi/xwaJm1Ft5lc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xwaJm1Ft5lc",
       "url": "https://www.youtube.com/watch?v=xwaJm1Ft5lc",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2020-12-17T10:13:54-08:00"
     }
   ]
 }

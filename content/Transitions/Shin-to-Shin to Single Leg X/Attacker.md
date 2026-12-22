@@ -191,7 +191,8 @@ description: "Learn to execute the Shin-to-Shin to Single Leg X-Guard entry. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/o23bQAC1jN4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/o23bQAC1jN4",
       "url": "https://www.youtube.com/watch?v=o23bQAC1jN4",
-      "duration": "PT99S"
+      "duration": "PT99S",
+      "uploadDate": "2023-03-23T04:54:00-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the Shin-to-Shin to Single Leg X-Guard entry. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/o0TTMzFEG0Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/o0TTMzFEG0Q",
       "url": "https://www.youtube.com/watch?v=o0TTMzFEG0Q",
-      "duration": "PT128S"
+      "duration": "PT128S",
+      "uploadDate": "2020-03-28T07:21:14-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Learn to execute the Shin-to-Shin to Single Leg X-Guard entry. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/vKjAcZbsTwI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vKjAcZbsTwI",
       "url": "https://www.youtube.com/watch?v=vKjAcZbsTwI",
-      "duration": "PT138S"
+      "duration": "PT138S",
+      "uploadDate": "2019-08-30T01:00:37-07:00"
     }
   ]
 }

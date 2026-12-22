@@ -51,7 +51,8 @@ description: "Master the Kimura from Lockdown in BJJ. Learn how the lockdown hal
       "thumbnailUrl": "https://i.ytimg.com/vi/xHQ152Wxywk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xHQ152Wxywk",
       "url": "https://www.youtube.com/watch?v=xHQ152Wxywk",
-      "duration": "PT107S"
+      "duration": "PT107S",
+      "uploadDate": "2019-12-17T04:19:09-08:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the body triangle squeeze finish in BJJ. Detailed guide cov
       "thumbnailUrl": "https://i.ytimg.com/vi/8gNZDH1RvyQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8gNZDH1RvyQ",
       "url": "https://www.youtube.com/watch?v=8gNZDH1RvyQ",
-      "duration": "PT271S"
+      "duration": "PT271S",
+      "uploadDate": "2026-01-10T23:12:13-08:00"
     }
   ]
 }

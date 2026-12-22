@@ -157,7 +157,8 @@ description: "Complete guide to defending the reversal from triangle escape in B
       "thumbnailUrl": "https://i.ytimg.com/vi/RiVzzip_7ls/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RiVzzip_7ls",
       "url": "https://www.youtube.com/watch?v=RiVzzip_7ls",
-      "duration": "PT110S"
+      "duration": "PT110S",
+      "uploadDate": "2011-02-20T13:43:16-08:00"
     }
   ]
 }

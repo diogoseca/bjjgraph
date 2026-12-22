@@ -157,7 +157,8 @@ description: "Defend and escape the mounted triangle squeeze in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/wDxn4Ah_0qM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wDxn4Ah_0qM",
       "url": "https://www.youtube.com/watch?v=wDxn4Ah_0qM",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2011-07-21T19:53:07-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Defend and escape the mounted triangle squeeze in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/mUCi_COJlTg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mUCi_COJlTg?start=44",
       "url": "https://www.youtube.com/watch?v=mUCi_COJlTg",
-      "duration": "PT590S"
+      "duration": "PT590S",
+      "uploadDate": "2022-04-07T15:06:50-07:00"
     }
   ]
 }

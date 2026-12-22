@@ -51,7 +51,8 @@ description: "Master the Ezekiel Choke from inside closed guard top. Gi sleeve g
       "thumbnailUrl": "https://i.ytimg.com/vi/5vLZ1RB10fU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5vLZ1RB10fU?start=40",
       "url": "https://www.youtube.com/watch?v=5vLZ1RB10fU",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2020-09-22T06:55:52-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Ezekiel Choke from inside closed guard top. Gi sleeve g
       "thumbnailUrl": "https://i.ytimg.com/vi/fSipr-4-G0E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fSipr-4-G0E",
       "url": "https://www.youtube.com/watch?v=fSipr-4-G0E",
-      "duration": "PT98S"
+      "duration": "PT98S",
+      "uploadDate": "2020-05-05T11:30:49-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Ezekiel Choke from inside closed guard top. Gi sleeve g
       "thumbnailUrl": "https://i.ytimg.com/vi/I3aJL0VttX4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/I3aJL0VttX4",
       "url": "https://www.youtube.com/watch?v=I3aJL0VttX4",
-      "duration": "PT114S"
+      "duration": "PT114S",
+      "uploadDate": "2024-07-06T07:55:23-07:00"
     }
   ]
 }

@@ -170,7 +170,8 @@ description: "Master Backside 50-50 Bottom in BJJ. Complete guide covering defen
       "thumbnailUrl": "https://i.ytimg.com/vi/RTzSOGlxSWg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RTzSOGlxSWg",
       "url": "https://www.youtube.com/watch?v=RTzSOGlxSWg",
-      "duration": "PT240S"
+      "duration": "PT240S",
+      "uploadDate": "2021-01-08T01:09:51-08:00"
     }
   ]
 }

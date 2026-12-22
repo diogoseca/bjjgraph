@@ -51,7 +51,8 @@ description: "A sweep from Chill Dog needs a controlled posting arm and an off-b
       "thumbnailUrl": "https://i.ytimg.com/vi/Q2aYW-20B44/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Q2aYW-20B44",
       "url": "https://www.youtube.com/watch?v=Q2aYW-20B44",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2021-03-24T23:22:40-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "A sweep from Chill Dog needs a controlled posting arm and an off-b
       "thumbnailUrl": "https://i.ytimg.com/vi/2zillrf6gGs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2zillrf6gGs",
       "url": "https://www.youtube.com/watch?v=2zillrf6gGs",
-      "duration": "PT195S"
+      "duration": "PT195S",
+      "uploadDate": "2021-03-21T18:50:07-07:00"
     }
   ]
 }

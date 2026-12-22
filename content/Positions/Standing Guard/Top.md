@@ -170,7 +170,8 @@ description: "Master Standing Guard Top position in BJJ. Complete guide covering
       "thumbnailUrl": "https://i.ytimg.com/vi/kauFzWg6v_A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kauFzWg6v_A",
       "url": "https://www.youtube.com/watch?v=kauFzWg6v_A",
-      "duration": "PT274S"
+      "duration": "PT274S",
+      "uploadDate": "2016-06-23T10:55:08-07:00"
     }
   ]
 }

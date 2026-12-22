@@ -157,7 +157,8 @@ description: "Adjust support points, limb position, and force direction to make 
       "description": "Levers film study: Maximizing Kimura leverage against bigger opponents.",
       "thumbnailUrl": "https://i.ytimg.com/vi/pcTXJ6qK9rE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pcTXJ6qK9rE",
-      "url": "https://www.youtube.com/watch?v=pcTXJ6qK9rE"
+      "url": "https://www.youtube.com/watch?v=pcTXJ6qK9rE",
+      "uploadDate": "2026-04-17T11:02:46-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Adjust support points, limb position, and force direction to make 
       "thumbnailUrl": "https://i.ytimg.com/vi/RDlDO3DipSU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RDlDO3DipSU",
       "url": "https://www.youtube.com/watch?v=RDlDO3DipSU",
-      "duration": "PT1019S"
+      "duration": "PT1019S",
+      "uploadDate": "2018-03-10T20:29:57-08:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Adjust support points, limb position, and force direction to make 
       "thumbnailUrl": "https://i.ytimg.com/vi/PbpwQzUwmE8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PbpwQzUwmE8",
       "url": "https://www.youtube.com/watch?v=PbpwQzUwmE8",
-      "duration": "PT363S"
+      "duration": "PT363S",
+      "uploadDate": "2022-12-16T07:00:21-08:00"
     }
   ]
 }

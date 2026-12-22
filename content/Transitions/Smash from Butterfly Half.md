@@ -51,7 +51,8 @@ description: "Master the smash pass from butterfly half guard. Learn to kill the
       "thumbnailUrl": "https://i.ytimg.com/vi/TaiXKQlwj3g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TaiXKQlwj3g?start=24",
       "url": "https://www.youtube.com/watch?v=TaiXKQlwj3g",
-      "duration": "PT153S"
+      "duration": "PT153S",
+      "uploadDate": "2023-03-11T05:09:07-08:00"
     }
   ]
 }

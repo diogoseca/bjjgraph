@@ -51,7 +51,8 @@ description: "Master pulling guard from standing in BJJ. Complete guide covering
       "thumbnailUrl": "https://i.ytimg.com/vi/_CR9bNLYuEk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_CR9bNLYuEk",
       "url": "https://www.youtube.com/watch?v=_CR9bNLYuEk",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2022-01-13T00:43:32-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master pulling guard from standing in BJJ. Complete guide covering
       "thumbnailUrl": "https://i.ytimg.com/vi/s1l1pyN6DsE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/s1l1pyN6DsE",
       "url": "https://www.youtube.com/watch?v=s1l1pyN6DsE",
-      "duration": "PT139S"
+      "duration": "PT139S",
+      "uploadDate": "2022-08-08T16:44:54-07:00"
     }
   ]
 }

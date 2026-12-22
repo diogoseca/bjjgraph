@@ -51,7 +51,8 @@ description: "Master the Technical Stand Up to Single Leg in BJJ. Chain defensiv
       "thumbnailUrl": "https://i.ytimg.com/vi/BZbYrEONUxA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BZbYrEONUxA",
       "url": "https://www.youtube.com/watch?v=BZbYrEONUxA",
-      "duration": "PT118S"
+      "duration": "PT118S",
+      "uploadDate": "2016-09-01T14:57:19-07:00"
     }
   ]
 }

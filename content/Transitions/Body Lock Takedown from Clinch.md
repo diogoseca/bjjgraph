@@ -51,7 +51,8 @@ description: "Master the body lock takedown from clinch in BJJ. Complete guide c
       "thumbnailUrl": "https://i.ytimg.com/vi/GOwulE_PIMg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GOwulE_PIMg?start=26",
       "url": "https://www.youtube.com/watch?v=GOwulE_PIMg",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2021-03-25T16:01:46-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the body lock takedown from clinch in BJJ. Complete guide c
       "thumbnailUrl": "https://i.ytimg.com/vi/2gknwIfTeN0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2gknwIfTeN0",
       "url": "https://www.youtube.com/watch?v=2gknwIfTeN0",
-      "duration": "PT193S"
+      "duration": "PT193S",
+      "uploadDate": "2022-11-29T07:00:11-08:00"
     }
   ]
 }

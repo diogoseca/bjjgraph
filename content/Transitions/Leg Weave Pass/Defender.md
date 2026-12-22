@@ -165,7 +165,8 @@ description: "Leg Weave Pass (defender): The passer's arm connecting your legs i
       "thumbnailUrl": "https://i.ytimg.com/vi/9i-U4ivd108/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9i-U4ivd108",
       "url": "https://www.youtube.com/watch?v=9i-U4ivd108",
-      "duration": "PT116S"
+      "duration": "PT116S",
+      "uploadDate": "2021-07-28T08:06:21-07:00"
     }
   ]
 }

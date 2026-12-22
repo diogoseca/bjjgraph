@@ -170,7 +170,8 @@ description: "Master Cross Body Ride Top position in BJJ. Dominant turtle top co
       "thumbnailUrl": "https://i.ytimg.com/vi/tQdLbooJjvI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tQdLbooJjvI",
       "url": "https://www.youtube.com/watch?v=tQdLbooJjvI",
-      "duration": "PT13S"
+      "duration": "PT13S",
+      "uploadDate": "2022-10-05T02:03:38-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Cross Body Ride Top position in BJJ. Dominant turtle top co
       "thumbnailUrl": "https://i.ytimg.com/vi/aX87dPPVcGU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aX87dPPVcGU",
       "url": "https://www.youtube.com/watch?v=aX87dPPVcGU",
-      "duration": "PT107S"
+      "duration": "PT107S",
+      "uploadDate": "2023-03-23T05:04:38-07:00"
     },
     {
       "@type": "VideoObject",
@@ -190,7 +192,8 @@ description: "Master Cross Body Ride Top position in BJJ. Dominant turtle top co
       "thumbnailUrl": "https://i.ytimg.com/vi/PTe4-NhLXf8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PTe4-NhLXf8",
       "url": "https://www.youtube.com/watch?v=PTe4-NhLXf8",
-      "duration": "PT24S"
+      "duration": "PT24S",
+      "uploadDate": "2023-04-14T11:25:24-07:00"
     }
   ]
 }

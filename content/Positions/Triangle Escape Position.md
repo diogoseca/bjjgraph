@@ -51,7 +51,8 @@ description: "Master both sides of the triangle in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/DLmrzSs1hWI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DLmrzSs1hWI",
       "url": "https://www.youtube.com/watch?v=DLmrzSs1hWI",
-      "duration": "PT23S"
+      "duration": "PT23S",
+      "uploadDate": "2020-01-30T16:28:24-08:00"
     }
   ]
 }

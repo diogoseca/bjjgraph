@@ -185,7 +185,8 @@ description: "An omoplata from Crackhead Control requires releasing the reinforc
       "thumbnailUrl": "https://i.ytimg.com/vi/mxp2kAwshzE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mxp2kAwshzE",
       "url": "https://www.youtube.com/watch?v=mxp2kAwshzE",
-      "duration": "PT48S"
+      "duration": "PT48S",
+      "uploadDate": "2008-05-13T18:56:48-07:00"
     }
   ]
 }

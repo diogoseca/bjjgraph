@@ -51,7 +51,8 @@ description: "Master the Underhook Sweep from Half Guard in BJJ. Step-by-step ex
       "thumbnailUrl": "https://i.ytimg.com/vi/K7U2uBUfq-c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/K7U2uBUfq-c",
       "url": "https://www.youtube.com/watch?v=K7U2uBUfq-c",
-      "duration": "PT128S"
+      "duration": "PT128S",
+      "uploadDate": "2022-05-17T17:16:34-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Underhook Sweep from Half Guard in BJJ. Step-by-step ex
       "thumbnailUrl": "https://i.ytimg.com/vi/sPLKK9xvQ38/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sPLKK9xvQ38",
       "url": "https://www.youtube.com/watch?v=sPLKK9xvQ38",
-      "duration": "PT276S"
+      "duration": "PT276S",
+      "uploadDate": "2019-12-31T10:37:29-08:00"
     }
   ]
 }

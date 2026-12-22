@@ -51,7 +51,8 @@ description: "Master the Anaconda to Side Control transition in BJJ. Learn gator
       "thumbnailUrl": "https://i.ytimg.com/vi/Sc-ZPyDTOWA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Sc-ZPyDTOWA?start=78",
       "url": "https://www.youtube.com/watch?v=Sc-ZPyDTOWA",
-      "duration": "PT259S"
+      "duration": "PT259S",
+      "uploadDate": "2022-04-12T10:00:09-07:00"
     }
   ]
 }

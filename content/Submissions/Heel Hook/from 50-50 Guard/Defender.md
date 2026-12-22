@@ -165,7 +165,8 @@ description: "Defend against the heel hook from 50-50 Guard. Recognition cues, h
       "thumbnailUrl": "https://i.ytimg.com/vi/pGfZotHVstE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pGfZotHVstE",
       "url": "https://www.youtube.com/watch?v=pGfZotHVstE",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2020-12-27T19:59:41-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend against the heel hook from 50-50 Guard. Recognition cues, h
       "thumbnailUrl": "https://i.ytimg.com/vi/_hyZqLRwsWE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_hyZqLRwsWE",
       "url": "https://www.youtube.com/watch?v=_hyZqLRwsWE",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2020-04-01T21:40:41-07:00"
     }
   ]
 }

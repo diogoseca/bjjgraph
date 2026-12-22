@@ -170,7 +170,8 @@ description: "Master defensive strategies for standing back control bottom posit
       "thumbnailUrl": "https://i.ytimg.com/vi/DFXdqByRxNg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DFXdqByRxNg",
       "url": "https://www.youtube.com/watch?v=DFXdqByRxNg",
-      "duration": "PT318S"
+      "duration": "PT318S",
+      "uploadDate": "2023-03-04T08:00:14-08:00"
     }
   ]
 }

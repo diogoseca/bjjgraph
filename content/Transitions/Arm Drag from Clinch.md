@@ -51,7 +51,8 @@ description: "Master the arm drag from clinch in BJJ. Complete guide to grip mec
       "thumbnailUrl": "https://i.ytimg.com/vi/Kp3ABmsn1I0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Kp3ABmsn1I0",
       "url": "https://www.youtube.com/watch?v=Kp3ABmsn1I0",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2017-12-01T20:11:57-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the arm drag from clinch in BJJ. Complete guide to grip mec
       "thumbnailUrl": "https://i.ytimg.com/vi/wB0ifzwxrBQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wB0ifzwxrBQ",
       "url": "https://www.youtube.com/watch?v=wB0ifzwxrBQ",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2020-04-21T14:51:44-07:00"
     }
   ]
 }

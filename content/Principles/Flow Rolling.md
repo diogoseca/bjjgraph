@@ -157,7 +157,8 @@ description: "Flow rolling is cooperative sparring that keeps movement continuou
       "description": "Flow Rolling film study: How to flow and play roll.",
       "thumbnailUrl": "https://i.ytimg.com/vi/kjCFTtUPghc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kjCFTtUPghc",
-      "url": "https://www.youtube.com/watch?v=kjCFTtUPghc"
+      "url": "https://www.youtube.com/watch?v=kjCFTtUPghc",
+      "uploadDate": "2026-06-12T05:00:08-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Flow rolling is cooperative sparring that keeps movement continuou
       "thumbnailUrl": "https://i.ytimg.com/vi/OGI90-g4pOg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OGI90-g4pOg",
       "url": "https://www.youtube.com/watch?v=OGI90-g4pOg",
-      "duration": "PT332S"
+      "duration": "PT332S",
+      "uploadDate": "2020-02-19T04:00:11-08:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Flow rolling is cooperative sparring that keeps movement continuou
       "thumbnailUrl": "https://i.ytimg.com/vi/yoKvYc7yU30/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yoKvYc7yU30",
       "url": "https://www.youtube.com/watch?v=yoKvYc7yU30",
-      "duration": "PT211S"
+      "duration": "PT211S",
+      "uploadDate": "2018-03-20T15:30:00-07:00"
     }
   ]
 }

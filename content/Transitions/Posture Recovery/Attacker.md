@@ -191,7 +191,8 @@ description: "How to execute Posture Recovery in BJJ. Step-by-step guide for reg
       "thumbnailUrl": "https://i.ytimg.com/vi/Snz7V8YgV_M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Snz7V8YgV_M",
       "url": "https://www.youtube.com/watch?v=Snz7V8YgV_M",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2017-07-12T13:44:09-07:00"
     }
   ]
 }

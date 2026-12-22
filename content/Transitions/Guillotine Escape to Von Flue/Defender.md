@@ -173,7 +173,8 @@ description: "Defend against the Von Flue choke counter to your guillotine. Reco
       "thumbnailUrl": "https://i.ytimg.com/vi/sVTvrJqnXww/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sVTvrJqnXww",
       "url": "https://www.youtube.com/watch?v=sVTvrJqnXww",
-      "duration": "PT158S"
+      "duration": "PT158S",
+      "uploadDate": "2022-05-29T04:30:09-07:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "Defend against the Von Flue choke counter to your guillotine. Reco
       "thumbnailUrl": "https://i.ytimg.com/vi/xYDGYbZXvw0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xYDGYbZXvw0?start=42",
       "url": "https://www.youtube.com/watch?v=xYDGYbZXvw0",
-      "duration": "PT175S"
+      "duration": "PT175S",
+      "uploadDate": "2020-11-11T08:17:17-08:00"
     }
   ]
 }

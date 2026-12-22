@@ -51,7 +51,8 @@ description: "Master the Calf Slicer from Truck in BJJ. Complete guide with safe
       "thumbnailUrl": "https://i.ytimg.com/vi/DvPs-12-APM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DvPs-12-APM",
       "url": "https://www.youtube.com/watch?v=DvPs-12-APM",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2026-03-02T12:34:50-08:00"
     }
   ]
 }

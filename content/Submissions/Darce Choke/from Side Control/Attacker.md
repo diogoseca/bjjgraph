@@ -177,7 +177,8 @@ description: "Thread and finish the D'Arce from Side Control, with a controlled 
       "thumbnailUrl": "https://i.ytimg.com/vi/teH_4kdSrFU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/teH_4kdSrFU?start=11",
       "url": "https://www.youtube.com/watch?v=teH_4kdSrFU",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2018-11-19T14:34:10-08:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +188,8 @@ description: "Thread and finish the D'Arce from Side Control, with a controlled 
       "thumbnailUrl": "https://i.ytimg.com/vi/hCiHjCbhGyE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hCiHjCbhGyE",
       "url": "https://www.youtube.com/watch?v=hCiHjCbhGyE",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2020-09-10T06:44:06-07:00"
     },
     {
       "@type": "VideoObject",
@@ -197,7 +199,8 @@ description: "Thread and finish the D'Arce from Side Control, with a controlled 
       "thumbnailUrl": "https://i.ytimg.com/vi/1jsDC-jaPoU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1jsDC-jaPoU",
       "url": "https://www.youtube.com/watch?v=1jsDC-jaPoU",
-      "duration": "PT78S"
+      "duration": "PT78S",
+      "uploadDate": "2016-08-06T22:16:10-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +210,8 @@ description: "Thread and finish the D'Arce from Side Control, with a controlled 
       "thumbnailUrl": "https://i.ytimg.com/vi/Mp7Ffm85k0A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Mp7Ffm85k0A",
       "url": "https://www.youtube.com/watch?v=Mp7Ffm85k0A",
-      "duration": "PT113S"
+      "duration": "PT113S",
+      "uploadDate": "2019-12-31T10:09:20-08:00"
     }
   ]
 }

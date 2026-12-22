@@ -157,7 +157,8 @@ description: "Defend against the Bodylock Pass from Seated Guard with recognitio
       "thumbnailUrl": "https://i.ytimg.com/vi/AdEb7U9e4Z8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AdEb7U9e4Z8",
       "url": "https://www.youtube.com/watch?v=AdEb7U9e4Z8",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2022-09-18T20:08:16-07:00"
     }
   ]
 }

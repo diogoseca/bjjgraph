@@ -51,7 +51,8 @@ description: "Master Crucifix Maintenance in BJJ. Learn systematic control adjus
       "thumbnailUrl": "https://i.ytimg.com/vi/FEeFnztwpUQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FEeFnztwpUQ",
       "url": "https://www.youtube.com/watch?v=FEeFnztwpUQ",
-      "duration": "PT251S"
+      "duration": "PT251S",
+      "uploadDate": "2026-11-03T09:00:21-08:00"
     }
   ]
 }

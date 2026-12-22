@@ -171,7 +171,8 @@ description: "Master closed guard top with defensive posture strategies, systema
       "thumbnailUrl": "https://i.ytimg.com/vi/1XBRElmmJ5E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1XBRElmmJ5E",
       "url": "https://www.youtube.com/watch?v=1XBRElmmJ5E",
-      "duration": "PT349S"
+      "duration": "PT349S",
+      "uploadDate": "2022-04-09T12:00:00-07:00"
     }
   ]
 }

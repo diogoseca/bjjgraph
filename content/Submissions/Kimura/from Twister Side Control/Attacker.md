@@ -191,7 +191,8 @@ description: "Learn to attack the Kimura from Twister Side Control with expert f
       "thumbnailUrl": "https://i.ytimg.com/vi/hJ2dxqPNfRI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hJ2dxqPNfRI",
       "url": "https://www.youtube.com/watch?v=hJ2dxqPNfRI",
-      "duration": "PT231S"
+      "duration": "PT231S",
+      "uploadDate": "2021-06-06T13:31:22-07:00"
     }
   ]
 }

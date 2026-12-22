@@ -165,7 +165,8 @@ description: "Learn to defend the Triangle from Armbar transition in BJJ. Recogn
       "thumbnailUrl": "https://i.ytimg.com/vi/jWsd_dZsm-I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jWsd_dZsm-I?start=423",
       "url": "https://www.youtube.com/watch?v=jWsd_dZsm-I",
-      "duration": "PT551S"
+      "duration": "PT551S",
+      "uploadDate": "2018-06-07T13:33:23-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Learn to defend the Triangle from Armbar transition in BJJ. Recogn
       "thumbnailUrl": "https://i.ytimg.com/vi/zwjI3DYP6Z0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zwjI3DYP6Z0",
       "url": "https://www.youtube.com/watch?v=zwjI3DYP6Z0",
-      "duration": "PT212S"
+      "duration": "PT212S",
+      "uploadDate": "2018-05-11T08:18:42-07:00"
     }
   ]
 }

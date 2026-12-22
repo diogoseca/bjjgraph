@@ -170,7 +170,8 @@ description: "Master offensive strategies for standing back control top position
       "thumbnailUrl": "https://i.ytimg.com/vi/HWrsepCcaUk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HWrsepCcaUk",
       "url": "https://www.youtube.com/watch?v=HWrsepCcaUk",
-      "duration": "PT194S"
+      "duration": "PT194S",
+      "uploadDate": "2020-10-06T18:00:03-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master offensive strategies for standing back control top position
       "thumbnailUrl": "https://i.ytimg.com/vi/lF5kkB2rq5Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lF5kkB2rq5Y",
       "url": "https://www.youtube.com/watch?v=lF5kkB2rq5Y",
-      "duration": "PT194S"
+      "duration": "PT194S",
+      "uploadDate": "2023-02-08T18:51:47-08:00"
     }
   ]
 }

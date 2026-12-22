@@ -51,7 +51,8 @@ description: "Master Boston Crab submission in BJJ. Complete guide covering setu
       "thumbnailUrl": "https://i.ytimg.com/vi/iarztc8kRHk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iarztc8kRHk",
       "url": "https://www.youtube.com/watch?v=iarztc8kRHk",
-      "duration": "PT148S"
+      "duration": "PT148S",
+      "uploadDate": "2017-03-20T07:36:20-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Boston Crab submission in BJJ. Complete guide covering setu
       "thumbnailUrl": "https://i.ytimg.com/vi/UGmbBqnAQiw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UGmbBqnAQiw",
       "url": "https://www.youtube.com/watch?v=UGmbBqnAQiw",
-      "duration": "PT111S"
+      "duration": "PT111S",
+      "uploadDate": "2019-09-24T07:57:08-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master Boston Crab submission in BJJ. Complete guide covering setu
       "thumbnailUrl": "https://i.ytimg.com/vi/fA1NxkhnYdM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fA1NxkhnYdM",
       "url": "https://www.youtube.com/watch?v=fA1NxkhnYdM",
-      "duration": "PT276S"
+      "duration": "PT276S",
+      "uploadDate": "2015-07-17T04:47:29-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the Heel Drag Escape from mount in BJJ. Learn precise heel 
       "thumbnailUrl": "https://i.ytimg.com/vi/KirbkTs_Bk4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KirbkTs_Bk4",
       "url": "https://www.youtube.com/watch?v=KirbkTs_Bk4",
-      "duration": "PT29S"
+      "duration": "PT29S",
+      "uploadDate": "2013-07-24T03:45:11-07:00"
     }
   ]
 }

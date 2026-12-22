@@ -197,7 +197,8 @@ description: "Complete guide to executing the pummeling escape from body lock. L
       "thumbnailUrl": "https://i.ytimg.com/vi/g3SleYi4WW0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/g3SleYi4WW0",
       "url": "https://www.youtube.com/watch?v=g3SleYi4WW0",
-      "duration": "PT126S"
+      "duration": "PT126S",
+      "uploadDate": "2012-04-17T21:12:46-07:00"
     }
   ]
 }

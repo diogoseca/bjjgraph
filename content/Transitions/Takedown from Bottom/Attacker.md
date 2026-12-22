@@ -191,7 +191,8 @@ description: "Execute takedowns from a disadvantaged standing position. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/dJasvoIiKiU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dJasvoIiKiU",
       "url": "https://www.youtube.com/watch?v=dJasvoIiKiU",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2021-06-05T09:06:57-07:00"
     }
   ]
 }

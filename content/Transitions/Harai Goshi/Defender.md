@@ -171,7 +171,8 @@ description: "How to defend against Harai Goshi in BJJ. Recognition cues, defens
       "thumbnailUrl": "https://i.ytimg.com/vi/Lpx5dn3D9uI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Lpx5dn3D9uI?start=50",
       "url": "https://www.youtube.com/watch?v=Lpx5dn3D9uI",
-      "duration": "PT248S"
+      "duration": "PT248S",
+      "uploadDate": "2022-04-26T05:22:01-07:00"
     }
   ]
 }

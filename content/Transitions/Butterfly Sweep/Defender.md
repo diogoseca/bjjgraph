@@ -165,7 +165,8 @@ description: "How to defend against Butterfly Sweep in BJJ. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/Wgnw31_o3kk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Wgnw31_o3kk",
       "url": "https://www.youtube.com/watch?v=Wgnw31_o3kk",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2019-05-07T18:33:16-07:00"
     }
   ]
 }

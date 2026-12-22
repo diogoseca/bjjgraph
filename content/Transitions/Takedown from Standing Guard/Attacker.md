@@ -197,7 +197,8 @@ description: "Execute the Takedown from Standing Guard in BJJ. Level changes, pe
       "thumbnailUrl": "https://i.ytimg.com/vi/4FIPSW38vCA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4FIPSW38vCA?start=49",
       "url": "https://www.youtube.com/watch?v=4FIPSW38vCA",
-      "duration": "PT422S"
+      "duration": "PT422S",
+      "uploadDate": "2023-09-25T12:00:02-07:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "Learn to defend the Spider Sweep in BJJ. Recognition cues, base ad
       "thumbnailUrl": "https://i.ytimg.com/vi/90yyv729caY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/90yyv729caY",
       "url": "https://www.youtube.com/watch?v=90yyv729caY",
-      "duration": "PT203S"
+      "duration": "PT203S",
+      "uploadDate": "2017-09-05T07:55:46-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master Triangle from Spider Guard. Setup from spider hooks, angle 
       "thumbnailUrl": "https://i.ytimg.com/vi/7ItTf1BFDZA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7ItTf1BFDZA",
       "url": "https://www.youtube.com/watch?v=7ItTf1BFDZA",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2023-08-28T22:52:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Triangle from Spider Guard. Setup from spider hooks, angle 
       "thumbnailUrl": "https://i.ytimg.com/vi/aR907qucSvk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aR907qucSvk",
       "url": "https://www.youtube.com/watch?v=aR907qucSvk",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2021-04-25T13:02:53-07:00"
     }
   ]
 }

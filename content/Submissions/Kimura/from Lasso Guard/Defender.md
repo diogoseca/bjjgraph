@@ -165,7 +165,8 @@ description: "Complete defense guide for the Kimura from Lasso Guard. Learn earl
       "thumbnailUrl": "https://i.ytimg.com/vi/UmpGRjmyOak/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UmpGRjmyOak",
       "url": "https://www.youtube.com/watch?v=UmpGRjmyOak",
-      "duration": "PT122S"
+      "duration": "PT122S",
+      "uploadDate": "2017-02-26T15:13:25-08:00"
     }
   ]
 }

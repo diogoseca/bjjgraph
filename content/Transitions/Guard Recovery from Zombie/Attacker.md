@@ -185,7 +185,8 @@ description: "Guard Recovery from Zombie (attacker): The bottom player has broke
       "thumbnailUrl": "https://i.ytimg.com/vi/gFYyMkaMz34/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gFYyMkaMz34",
       "url": "https://www.youtube.com/watch?v=gFYyMkaMz34",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2022-05-30T14:32:49-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Guard Recovery from Zombie (attacker): The bottom player has broke
       "thumbnailUrl": "https://i.ytimg.com/vi/fTBl0AclzH4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fTBl0AclzH4",
       "url": "https://www.youtube.com/watch?v=fTBl0AclzH4",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-10-25T10:22:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "Guard Recovery from Zombie (attacker): The bottom player has broke
       "thumbnailUrl": "https://i.ytimg.com/vi/o9sXXKqd4sc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/o9sXXKqd4sc",
       "url": "https://www.youtube.com/watch?v=o9sXXKqd4sc",
-      "duration": "PT157S"
+      "duration": "PT157S",
+      "uploadDate": "2019-12-10T09:52:45-08:00"
     }
   ]
 }

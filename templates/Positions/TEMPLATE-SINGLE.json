@@ -779,8 +779,8 @@
         },
         "upload_date": {
           "type": "string",
-          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
-          "description": "Provenance: video publish date. Filled by a future yt-dlp enrichment pass (residential IP; per-video fetches are bot-checked from datacenter IPs). When present, emitted as VideoObject.uploadDate in generated markdown."
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}[+-]\\d{2}:\\d{2}$",
+          "description": "The video's first publication, exactly as its public watch page states it: date, time and UTC offset (2019-11-27T15:03:06-08:00). Read by scripts/enrich_clip_dates.py, and by scripts/source_clips.py through the same function when it accepts a clip; never guessed. Emitted as VideoObject.uploadDate: a clip without it emits no item, and scripts/check_video_items.py counts every entry left without one."
         }
       }
     }

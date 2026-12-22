@@ -165,7 +165,8 @@ description: "How to defend against Long Step Pass in BJJ. Recognition cues, def
       "thumbnailUrl": "https://i.ytimg.com/vi/6td9ZiochpY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6td9ZiochpY?start=20",
       "url": "https://www.youtube.com/watch?v=6td9ZiochpY",
-      "duration": "PT80S"
+      "duration": "PT80S",
+      "uploadDate": "2022-04-20T04:23:30-07:00"
     }
   ]
 }

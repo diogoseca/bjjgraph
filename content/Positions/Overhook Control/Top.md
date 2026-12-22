@@ -170,7 +170,8 @@ description: "Master overhook control from top positions. Wrestling-based whizze
       "thumbnailUrl": "https://i.ytimg.com/vi/IQJ2k2Nbst8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IQJ2k2Nbst8",
       "url": "https://www.youtube.com/watch?v=IQJ2k2Nbst8",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2018-12-18T20:38:22-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master overhook control from top positions. Wrestling-based whizze
       "thumbnailUrl": "https://i.ytimg.com/vi/8mXBDHXrAu4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8mXBDHXrAu4",
       "url": "https://www.youtube.com/watch?v=8mXBDHXrAu4",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2020-07-30T19:47:16-07:00"
     }
   ]
 }

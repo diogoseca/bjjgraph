@@ -51,7 +51,8 @@ description: "Learn Extract Legs and Stand Up escape from 50-50 Guard. Step-by-s
       "thumbnailUrl": "https://i.ytimg.com/vi/kvDnNTzT2wc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kvDnNTzT2wc?start=39",
       "url": "https://www.youtube.com/watch?v=kvDnNTzT2wc",
-      "duration": "PT284S"
+      "duration": "PT284S",
+      "uploadDate": "2022-05-23T09:00:24-07:00"
     }
   ]
 }

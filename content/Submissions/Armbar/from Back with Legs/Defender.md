@@ -165,7 +165,8 @@ description: "How to defend against Armbar from Back with Legs in BJJ. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/s_X84S_o8_A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/s_X84S_o8_A",
       "url": "https://www.youtube.com/watch?v=s_X84S_o8_A",
-      "duration": "PT246S"
+      "duration": "PT246S",
+      "uploadDate": "2019-08-18T03:45:00-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Armbar from Back with Legs in BJJ. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/kNdKfUdgO4I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kNdKfUdgO4I",
       "url": "https://www.youtube.com/watch?v=kNdKfUdgO4I",
-      "duration": "PT92S"
+      "duration": "PT92S",
+      "uploadDate": "2024-08-08T09:00:42-07:00"
     }
   ]
 }

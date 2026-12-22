@@ -51,7 +51,8 @@ description: "Master the ankle lock counter in BJJ. Complete guide to neutralizi
       "thumbnailUrl": "https://i.ytimg.com/vi/wpLZv31LDm8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wpLZv31LDm8?start=48",
       "url": "https://www.youtube.com/watch?v=wpLZv31LDm8",
-      "duration": "PT81S"
+      "duration": "PT81S",
+      "uploadDate": "2024-12-15T11:46:00-08:00"
     }
   ]
 }

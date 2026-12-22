@@ -191,7 +191,8 @@ description: "How to execute the Matrix Back Take in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/v5NUdUDnmB0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/v5NUdUDnmB0",
       "url": "https://www.youtube.com/watch?v=v5NUdUDnmB0",
-      "duration": "PT197S"
+      "duration": "PT197S",
+      "uploadDate": "2021-02-13T10:31:40-08:00"
     }
   ]
 }

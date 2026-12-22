@@ -157,7 +157,8 @@ description: "Dominant angles put your body off the opponent’s strongest line,
       "description": "Dominant Angles film study: Resetting the hip angle against a knee-cut frame.",
       "thumbnailUrl": "https://i.ytimg.com/vi/yOTkN1187H4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yOTkN1187H4",
-      "url": "https://www.youtube.com/watch?v=yOTkN1187H4"
+      "url": "https://www.youtube.com/watch?v=yOTkN1187H4",
+      "uploadDate": "2026-08-12T09:04:46-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Dominant angles put your body off the opponent’s strongest line,
       "thumbnailUrl": "https://i.ytimg.com/vi/55zx0wJVo3I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/55zx0wJVo3I",
       "url": "https://www.youtube.com/watch?v=55zx0wJVo3I",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2023-10-26T10:00:05-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Dominant angles put your body off the opponent’s strongest line,
       "thumbnailUrl": "https://i.ytimg.com/vi/IlWRaPI6BLA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IlWRaPI6BLA",
       "url": "https://www.youtube.com/watch?v=IlWRaPI6BLA",
-      "duration": "PT548S"
+      "duration": "PT548S",
+      "uploadDate": "2023-03-30T08:32:07-07:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Dominant angles put your body off the opponent’s strongest line,
       "thumbnailUrl": "https://i.ytimg.com/vi/l4stVpjco6E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/l4stVpjco6E",
       "url": "https://www.youtube.com/watch?v=l4stVpjco6E",
-      "duration": "PT600S"
+      "duration": "PT600S",
+      "uploadDate": "2019-06-30T12:00:07-07:00"
     }
   ]
 }

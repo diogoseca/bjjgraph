@@ -185,7 +185,8 @@ description: "Learn to execute the Americana shoulder lock from S Mount. Detaile
       "thumbnailUrl": "https://i.ytimg.com/vi/qTDn85u0KNY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qTDn85u0KNY",
       "url": "https://www.youtube.com/watch?v=qTDn85u0KNY",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2021-04-21T18:04:18-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Learn to execute the Americana shoulder lock from S Mount. Detaile
       "thumbnailUrl": "https://i.ytimg.com/vi/9XZSamucGkg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9XZSamucGkg",
       "url": "https://www.youtube.com/watch?v=9XZSamucGkg",
-      "duration": "PT131S"
+      "duration": "PT131S",
+      "uploadDate": "2022-12-11T14:03:35-08:00"
     }
   ]
 }

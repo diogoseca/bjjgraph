@@ -51,7 +51,8 @@ description: "Master the Rear Naked Choke from Gift Wrap in BJJ. Learn how the a
       "thumbnailUrl": "https://i.ytimg.com/vi/f24j2L4nYSU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/f24j2L4nYSU?start=54",
       "url": "https://www.youtube.com/watch?v=f24j2L4nYSU",
-      "duration": "PT107S"
+      "duration": "PT107S",
+      "uploadDate": "2022-05-10T14:57:10-07:00"
     }
   ]
 }

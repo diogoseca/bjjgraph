@@ -165,7 +165,8 @@ description: "Defend and escape the cross face pass from flattened half guard. R
       "thumbnailUrl": "https://i.ytimg.com/vi/HNbYkUtICYI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HNbYkUtICYI",
       "url": "https://www.youtube.com/watch?v=HNbYkUtICYI",
-      "duration": "PT171S"
+      "duration": "PT171S",
+      "uploadDate": "2022-05-20T19:05:10-07:00"
     }
   ]
 }

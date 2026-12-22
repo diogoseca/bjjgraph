@@ -165,7 +165,8 @@ description: "Defend the North-South Choke from North-South position. Recognitio
       "thumbnailUrl": "https://i.ytimg.com/vi/AyL9eW7ytq4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AyL9eW7ytq4",
       "url": "https://www.youtube.com/watch?v=AyL9eW7ytq4",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2020-10-26T19:13:58-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend the North-South Choke from North-South position. Recognitio
       "thumbnailUrl": "https://i.ytimg.com/vi/O-2iSvT8zDk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/O-2iSvT8zDk",
       "url": "https://www.youtube.com/watch?v=O-2iSvT8zDk",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2020-08-15T20:09:42-07:00"
     }
   ]
 }

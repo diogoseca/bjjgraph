@@ -165,7 +165,8 @@ description: "How to prevent and counter the technical standup from turtle top i
       "thumbnailUrl": "https://i.ytimg.com/vi/v37tHX8oKuY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/v37tHX8oKuY?start=112",
       "url": "https://www.youtube.com/watch?v=v37tHX8oKuY",
-      "duration": "PT355S"
+      "duration": "PT355S",
+      "uploadDate": "2022-05-17T08:00:35-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to prevent and counter the technical standup from turtle top i
       "thumbnailUrl": "https://i.ytimg.com/vi/7QBW031Crmg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7QBW031Crmg",
       "url": "https://www.youtube.com/watch?v=7QBW031Crmg",
-      "duration": "PT415S"
+      "duration": "PT415S",
+      "uploadDate": "2022-06-27T00:22:39-07:00"
     }
   ]
 }

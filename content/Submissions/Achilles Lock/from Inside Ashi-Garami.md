@@ -51,7 +51,8 @@ description: "Master the Achilles Lock from Inside Ashi-Garami in BJJ. Blade pla
       "thumbnailUrl": "https://i.ytimg.com/vi/MlQrVhlY_vg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MlQrVhlY_vg",
       "url": "https://www.youtube.com/watch?v=MlQrVhlY_vg",
-      "duration": "PT142S"
+      "duration": "PT142S",
+      "uploadDate": "2020-11-04T20:05:26-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Achilles Lock from Inside Ashi-Garami in BJJ. Blade pla
       "thumbnailUrl": "https://i.ytimg.com/vi/9jaSEuYbq_4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9jaSEuYbq_4",
       "url": "https://www.youtube.com/watch?v=9jaSEuYbq_4",
-      "duration": "PT420S"
+      "duration": "PT420S",
+      "uploadDate": "2020-12-11T09:15:01-08:00"
     }
   ]
 }

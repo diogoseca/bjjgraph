@@ -51,7 +51,8 @@ description: "Master the Mount to Armbar transition in BJJ. Complete guide to ex
       "thumbnailUrl": "https://i.ytimg.com/vi/oKBZV3ckG3w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oKBZV3ckG3w",
       "url": "https://www.youtube.com/watch?v=oKBZV3ckG3w",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2023-02-22T09:53:50-08:00"
     }
   ]
 }

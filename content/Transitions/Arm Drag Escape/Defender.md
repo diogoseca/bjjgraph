@@ -165,7 +165,8 @@ description: "How to defend against Arm Drag Escape in BJJ. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/guHPx-OKi0M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/guHPx-OKi0M?start=22",
       "url": "https://www.youtube.com/watch?v=guHPx-OKi0M",
-      "duration": "PT158S"
+      "duration": "PT158S",
+      "uploadDate": "2022-07-16T11:39:28-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Arm Drag Escape in BJJ. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/Qnxy36vyAms/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Qnxy36vyAms?start=80",
       "url": "https://www.youtube.com/watch?v=Qnxy36vyAms",
-      "duration": "PT117S"
+      "duration": "PT117S",
+      "uploadDate": "2016-10-14T11:12:04-07:00"
     }
   ]
 }

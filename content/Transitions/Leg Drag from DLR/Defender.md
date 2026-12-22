@@ -157,7 +157,8 @@ description: "Defend the leg drag from De La Riva Guard. Recognition cues, timin
       "thumbnailUrl": "https://i.ytimg.com/vi/fO9mvIlh4Yw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fO9mvIlh4Yw",
       "url": "https://www.youtube.com/watch?v=fO9mvIlh4Yw",
-      "duration": "PT200S"
+      "duration": "PT200S",
+      "uploadDate": "2019-08-20T20:06:48-07:00"
     }
   ]
 }

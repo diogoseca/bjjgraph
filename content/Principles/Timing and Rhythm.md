@@ -157,7 +157,8 @@ description: "Read weight shifts and defensive reactions, then vary pace so tech
       "description": "Timing and Rhythm film study: Improving your BJJ reaction time.",
       "thumbnailUrl": "https://i.ytimg.com/vi/_wp-WXBVKW4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_wp-WXBVKW4",
-      "url": "https://www.youtube.com/watch?v=_wp-WXBVKW4"
+      "url": "https://www.youtube.com/watch?v=_wp-WXBVKW4",
+      "uploadDate": "2026-03-21T14:03:34-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Read weight shifts and defensive reactions, then vary pace so tech
       "thumbnailUrl": "https://i.ytimg.com/vi/JMrGBjDctd4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JMrGBjDctd4",
       "url": "https://www.youtube.com/watch?v=JMrGBjDctd4",
-      "duration": "PT1548S"
+      "duration": "PT1548S",
+      "uploadDate": "2019-06-19T10:38:08-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Read weight shifts and defensive reactions, then vary pace so tech
       "thumbnailUrl": "https://i.ytimg.com/vi/B4g1FM2thlE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/B4g1FM2thlE",
       "url": "https://www.youtube.com/watch?v=B4g1FM2thlE",
-      "duration": "PT100S"
+      "duration": "PT100S",
+      "uploadDate": "2023-02-12T12:44:43-08:00"
     }
   ]
 }

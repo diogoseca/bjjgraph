@@ -149,6 +149,13 @@ jobs:
         if: ${{ !cancelled() && steps.site-build.outcome == 'success' }}
         run: npm run validate:internal-links
 
+      # VIDEO (v1.416.0): the gate both deploys run (scripts/check_video_items.py --built), here too so a PR that emits a
+      # video item without its name, thumbnail or upload date, or that loses items under the floor, goes red on its own
+      # build. Guarded by scripts/check_build_chains.py (pr_build_gates), as the sitemap and links gates are.
+      - name: Every video item carries its name, thumbnail and upload date (gate)
+        if: ${{ !cancelled() && steps.site-build.outcome == 'success' }}
+        run: npm run validate:video-items:built
+
       # THE DEPLOY GATE'S LEDGER, TITLE FOR TITLE (v1.263.0, GATE5). Playwright's own `--list --grep @curated`, which is
       # exactly what the deploy gate runs, must equal tests/artifacts/deploy_gate.json's rows. It runs here and not in
       # ci-validate because 9 spec files read built files while Playwright collects them. test:units checks the same

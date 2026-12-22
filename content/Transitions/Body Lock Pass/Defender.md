@@ -165,7 +165,8 @@ description: "How to defend against Body Lock Pass in BJJ. Recognition cues, fra
       "thumbnailUrl": "https://i.ytimg.com/vi/eL2tHbzAe68/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eL2tHbzAe68",
       "url": "https://www.youtube.com/watch?v=eL2tHbzAe68",
-      "duration": "PT232S"
+      "duration": "PT232S",
+      "uploadDate": "2023-07-18T10:53:44-07:00"
     }
   ]
 }

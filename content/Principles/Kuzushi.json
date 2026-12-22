@@ -470,6 +470,7 @@
   "clips": [
     {
       "id": "PvOPqX5jQHA",
+      "upload_date": "2026-08-20T08:58:42-07:00",
       "title": "Denying base to make sweeps work",
       "by": "Rory Van Vliet",
       "vertical": true,
@@ -478,6 +479,7 @@
     },
     {
       "id": "0ryNzeo3eoc",
+      "upload_date": "2020-09-19T08:00:01-07:00",
       "title": "All about kuzushi: breaking balance in depth",
       "by": "Shintaro Higashi",
       "vertical": false,
@@ -487,6 +489,7 @@
     },
     {
       "id": "hOlLwI3dMMA",
+      "upload_date": "2022-12-24T06:00:30-08:00",
       "title": "The essential physics behind kuzushi",
       "by": "Shintaro Nakano",
       "vertical": false,
@@ -496,6 +499,7 @@
     },
     {
       "id": "b1zpi81TLPs",
+      "upload_date": "2021-08-12T12:04:33-07:00",
       "title": "Kuzushi: breaking balance in 30 seconds",
       "by": "Rener Gracie",
       "vertical": false,

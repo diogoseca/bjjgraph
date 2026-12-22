@@ -191,7 +191,8 @@ description: "How to execute the Armbar Finish in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/kZsCLF6O-Cg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kZsCLF6O-Cg?start=29",
       "url": "https://www.youtube.com/watch?v=kZsCLF6O-Cg",
-      "duration": "PT146S"
+      "duration": "PT146S",
+      "uploadDate": "2017-02-22T15:00:02-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute the Armbar Finish in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/gDn6uThIABM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gDn6uThIABM",
       "url": "https://www.youtube.com/watch?v=gDn6uThIABM",
-      "duration": "PT75S"
+      "duration": "PT75S",
+      "uploadDate": "2022-10-08T17:31:00-07:00"
     }
   ]
 }

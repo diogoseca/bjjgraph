@@ -157,7 +157,8 @@ description: "Support shoulder contact with body alignment and base to control t
       "description": "Shoulder Pressure film study: Adding side-control pressure with a shoulder adjustment.",
       "thumbnailUrl": "https://i.ytimg.com/vi/IN9odK9Of94/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IN9odK9Of94",
-      "url": "https://www.youtube.com/watch?v=IN9odK9Of94"
+      "url": "https://www.youtube.com/watch?v=IN9odK9Of94",
+      "uploadDate": "2022-07-26T10:37:29-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Support shoulder contact with body alignment and base to control t
       "thumbnailUrl": "https://i.ytimg.com/vi/mzAgY0QUtnc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mzAgY0QUtnc",
       "url": "https://www.youtube.com/watch?v=mzAgY0QUtnc",
-      "duration": "PT785S"
+      "duration": "PT785S",
+      "uploadDate": "2021-02-13T08:58:34-08:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Support shoulder contact with body alignment and base to control t
       "thumbnailUrl": "https://i.ytimg.com/vi/kWxijyG-6BE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kWxijyG-6BE",
       "url": "https://www.youtube.com/watch?v=kWxijyG-6BE",
-      "duration": "PT840S"
+      "duration": "PT840S",
+      "uploadDate": "2022-06-02T09:00:26-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the Lumberjack Sweep from half guard in BJJ. Step-by-step e
       "thumbnailUrl": "https://i.ytimg.com/vi/R86onRIUcyg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/R86onRIUcyg",
       "url": "https://www.youtube.com/watch?v=R86onRIUcyg",
-      "duration": "PT159S"
+      "duration": "PT159S",
+      "uploadDate": "2023-02-04T10:15:07-08:00"
     }
   ]
 }

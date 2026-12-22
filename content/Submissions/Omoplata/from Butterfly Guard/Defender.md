@@ -151,7 +151,8 @@ description: "Defend the Omoplata from Butterfly Guard with early recognition, p
       "thumbnailUrl": "https://i.ytimg.com/vi/ocIHY3jBYIQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ocIHY3jBYIQ",
       "url": "https://www.youtube.com/watch?v=ocIHY3jBYIQ",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-05-26T17:17:44-07:00"
     },
     {
       "@type": "VideoObject",
@@ -161,7 +162,8 @@ description: "Defend the Omoplata from Butterfly Guard with early recognition, p
       "thumbnailUrl": "https://i.ytimg.com/vi/xqBK1Y2BdSg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xqBK1Y2BdSg",
       "url": "https://www.youtube.com/watch?v=xqBK1Y2BdSg",
-      "duration": "PT17S"
+      "duration": "PT17S",
+      "uploadDate": "2017-07-26T04:59:34-07:00"
     }
   ]
 }

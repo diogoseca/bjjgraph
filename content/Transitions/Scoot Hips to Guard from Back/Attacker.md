@@ -197,7 +197,8 @@ description: "Complete guide to executing the hip scoot escape from back control
       "thumbnailUrl": "https://i.ytimg.com/vi/rHcCpVSH4b8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rHcCpVSH4b8",
       "url": "https://www.youtube.com/watch?v=rHcCpVSH4b8",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2019-04-05T11:38:02-07:00"
     }
   ]
 }

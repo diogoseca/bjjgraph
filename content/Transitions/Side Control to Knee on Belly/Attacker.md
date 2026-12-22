@@ -197,7 +197,8 @@ description: "Master attacking the Side Control to Knee on Belly transition. Com
       "thumbnailUrl": "https://i.ytimg.com/vi/sM2SRp7XxOY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sM2SRp7XxOY",
       "url": "https://www.youtube.com/watch?v=sM2SRp7XxOY",
-      "duration": "PT197S"
+      "duration": "PT197S",
+      "uploadDate": "2020-04-27T18:13:21-07:00"
     }
   ]
 }

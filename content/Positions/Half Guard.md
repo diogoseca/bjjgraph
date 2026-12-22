@@ -52,7 +52,8 @@ description: "Master Half Guard in BJJ with comprehensive bottom and top strateg
       "thumbnailUrl": "https://i.ytimg.com/vi/X4jR2wWOy2M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/X4jR2wWOy2M",
       "url": "https://www.youtube.com/watch?v=X4jR2wWOy2M",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2018-01-22T20:37:52-08:00"
     }
   ]
 }

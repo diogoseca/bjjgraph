@@ -185,7 +185,8 @@ description: "High Elbow Guillotine from Hindulotine (attacker): Control the low
       "thumbnailUrl": "https://i.ytimg.com/vi/NUnTxPvjCa0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NUnTxPvjCa0",
       "url": "https://www.youtube.com/watch?v=NUnTxPvjCa0",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2022-08-28T13:40:35-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "High Elbow Guillotine from Hindulotine (attacker): Control the low
       "thumbnailUrl": "https://i.ytimg.com/vi/9U5nyBImGj4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9U5nyBImGj4",
       "url": "https://www.youtube.com/watch?v=9U5nyBImGj4",
-      "duration": "PT45S"
+      "duration": "PT45S",
+      "uploadDate": "2020-07-17T07:27:28-07:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "High Elbow Guillotine from Hindulotine (attacker): Control the low
       "thumbnailUrl": "https://i.ytimg.com/vi/HPAWgC8qxFY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HPAWgC8qxFY",
       "url": "https://www.youtube.com/watch?v=HPAWgC8qxFY",
-      "duration": "PT47S"
+      "duration": "PT47S",
+      "uploadDate": "2019-04-12T10:39:31-07:00"
     }
   ]
 }

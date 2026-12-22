@@ -185,7 +185,8 @@ description: "Learn to execute the kneebar finish from established kneebar contr
       "thumbnailUrl": "https://i.ytimg.com/vi/mZs0vLcyvAo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mZs0vLcyvAo",
       "url": "https://www.youtube.com/watch?v=mZs0vLcyvAo",
-      "duration": "PT282S"
+      "duration": "PT282S",
+      "uploadDate": "2019-08-14T08:29:56-07:00"
     }
   ]
 }

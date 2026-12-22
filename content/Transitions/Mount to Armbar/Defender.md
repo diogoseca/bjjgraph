@@ -165,7 +165,8 @@ description: "How to defend against Mount to Armbar in BJJ. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/ODecb0D7Ux4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ODecb0D7Ux4?start=6",
       "url": "https://www.youtube.com/watch?v=ODecb0D7Ux4",
-      "duration": "PT401S"
+      "duration": "PT401S",
+      "uploadDate": "2023-08-16T23:48:41-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Mount to Armbar in BJJ. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/DLvoR1NORh4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DLvoR1NORh4",
       "url": "https://www.youtube.com/watch?v=DLvoR1NORh4",
-      "duration": "PT19S"
+      "duration": "PT19S",
+      "uploadDate": "2022-05-23T18:51:32-07:00"
     }
   ]
 }

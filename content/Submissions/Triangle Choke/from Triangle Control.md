@@ -51,7 +51,8 @@ description: "Master the triangle choke finish from triangle control. Learn prec
       "thumbnailUrl": "https://i.ytimg.com/vi/YVHyDfE6L3w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YVHyDfE6L3w",
       "url": "https://www.youtube.com/watch?v=YVHyDfE6L3w",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2011-02-28T06:01:21-08:00"
     }
   ]
 }

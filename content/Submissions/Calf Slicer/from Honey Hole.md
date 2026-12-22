@@ -51,7 +51,8 @@ description: "Master the calf slicer from Honey Hole position in BJJ. Complete g
       "thumbnailUrl": "https://i.ytimg.com/vi/FDCL7MV5G7s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FDCL7MV5G7s",
       "url": "https://www.youtube.com/watch?v=FDCL7MV5G7s",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2022-06-09T21:34:45-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the calf slicer from Honey Hole position in BJJ. Complete g
       "thumbnailUrl": "https://i.ytimg.com/vi/IX7ABEXpMVw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IX7ABEXpMVw",
       "url": "https://www.youtube.com/watch?v=IX7ABEXpMVw",
-      "duration": "PT164S"
+      "duration": "PT164S",
+      "uploadDate": "2020-02-02T15:00:02-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the calf slicer from Honey Hole position in BJJ. Complete g
       "thumbnailUrl": "https://i.ytimg.com/vi/4hjnzSE-VgY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4hjnzSE-VgY",
       "url": "https://www.youtube.com/watch?v=4hjnzSE-VgY",
-      "duration": "PT113S"
+      "duration": "PT113S",
+      "uploadDate": "2020-12-22T13:01:04-08:00"
     }
   ]
 }

@@ -172,7 +172,8 @@ description: "Escape North-South bottom position in BJJ. Comprehensive guide to 
       "thumbnailUrl": "https://i.ytimg.com/vi/XaLBmGnHm78/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XaLBmGnHm78",
       "url": "https://www.youtube.com/watch?v=XaLBmGnHm78",
-      "duration": "PT36S"
+      "duration": "PT36S",
+      "uploadDate": "2022-09-13T21:10:47-07:00"
     }
   ]
 }

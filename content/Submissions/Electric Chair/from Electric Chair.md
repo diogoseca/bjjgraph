@@ -51,7 +51,8 @@ description: "Master the Electric Chair in BJJ. Complete lockdown submission gui
       "thumbnailUrl": "https://i.ytimg.com/vi/Mpy_9vGEbeE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Mpy_9vGEbeE",
       "url": "https://www.youtube.com/watch?v=Mpy_9vGEbeE",
-      "duration": "PT117S"
+      "duration": "PT117S",
+      "uploadDate": "2014-12-18T06:08:14-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Electric Chair in BJJ. Complete lockdown submission gui
       "thumbnailUrl": "https://i.ytimg.com/vi/9ruPuY0XBOI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9ruPuY0XBOI",
       "url": "https://www.youtube.com/watch?v=9ruPuY0XBOI",
-      "duration": "PT181S"
+      "duration": "PT181S",
+      "uploadDate": "2019-08-30T14:02:26-07:00"
     }
   ]
 }

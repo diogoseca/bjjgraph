@@ -51,7 +51,8 @@ description: "Master the neck crank from Twister Control in BJJ. Learn cervical 
       "thumbnailUrl": "https://i.ytimg.com/vi/mUrSkN4Zegs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mUrSkN4Zegs",
       "url": "https://www.youtube.com/watch?v=mUrSkN4Zegs",
-      "duration": "PT49S"
+      "duration": "PT49S",
+      "uploadDate": "2017-01-13T15:40:49-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the neck crank from Twister Control in BJJ. Learn cervical 
       "thumbnailUrl": "https://i.ytimg.com/vi/vHEYftsqG9Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vHEYftsqG9Y",
       "url": "https://www.youtube.com/watch?v=vHEYftsqG9Y",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2013-06-22T06:22:35-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the neck crank from Twister Control in BJJ. Learn cervical 
       "thumbnailUrl": "https://i.ytimg.com/vi/MxE2Jmkm-g4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MxE2Jmkm-g4",
       "url": "https://www.youtube.com/watch?v=MxE2Jmkm-g4",
-      "duration": "PT263S"
+      "duration": "PT263S",
+      "uploadDate": "2008-07-04T13:02:57-07:00"
     }
   ]
 }

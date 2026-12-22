@@ -165,7 +165,8 @@ description: "How to defend the Smash Pass in BJJ. Recognition cues, defensive f
       "thumbnailUrl": "https://i.ytimg.com/vi/Q813h3cqIXk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Q813h3cqIXk",
       "url": "https://www.youtube.com/watch?v=Q813h3cqIXk",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2019-10-09T14:58:15-07:00"
     }
   ]
 }

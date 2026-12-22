@@ -165,7 +165,8 @@ description: "Defend against guard passes from Williams Guard bottom position. L
       "thumbnailUrl": "https://i.ytimg.com/vi/iyTRevvOlMo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iyTRevvOlMo?start=35",
       "url": "https://www.youtube.com/watch?v=iyTRevvOlMo",
-      "duration": "PT581S"
+      "duration": "PT581S",
+      "uploadDate": "2020-03-16T15:31:28-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the Z-Guard to Half Guard transition in BJJ. Step-by-step g
       "thumbnailUrl": "https://i.ytimg.com/vi/K7U2uBUfq-c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/K7U2uBUfq-c",
       "url": "https://www.youtube.com/watch?v=K7U2uBUfq-c",
-      "duration": "PT128S"
+      "duration": "PT128S",
+      "uploadDate": "2022-05-17T17:16:34-07:00"
     }
   ]
 }

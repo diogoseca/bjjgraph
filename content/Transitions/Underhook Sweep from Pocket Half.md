@@ -51,7 +51,8 @@ description: "Master the Underhook Sweep from Pocket Half Guard. Step-by-step gu
       "thumbnailUrl": "https://i.ytimg.com/vi/vYhkl2Xb98U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vYhkl2Xb98U?start=26",
       "url": "https://www.youtube.com/watch?v=vYhkl2Xb98U",
-      "duration": "PT168S"
+      "duration": "PT168S",
+      "uploadDate": "2019-01-18T13:56:55-08:00"
     }
   ]
 }

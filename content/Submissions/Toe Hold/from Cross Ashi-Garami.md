@@ -51,7 +51,8 @@ description: "Master the toe hold from cross ashi-garami with grip mechanics, ro
       "thumbnailUrl": "https://i.ytimg.com/vi/Kx8gZ3QdO8s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Kx8gZ3QdO8s",
       "url": "https://www.youtube.com/watch?v=Kx8gZ3QdO8s",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2023-12-19T20:47:43-08:00"
     }
   ]
 }

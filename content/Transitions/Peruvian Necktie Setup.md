@@ -51,7 +51,8 @@ description: "Learn Peruvian Necktie Setup in BJJ. Step-by-step execution from F
       "thumbnailUrl": "https://i.ytimg.com/vi/4ob2ZrEH3Yc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4ob2ZrEH3Yc",
       "url": "https://www.youtube.com/watch?v=4ob2ZrEH3Yc",
-      "duration": "PT113S"
+      "duration": "PT113S",
+      "uploadDate": "2020-01-22T01:50:59-08:00"
     }
   ]
 }

@@ -197,7 +197,8 @@ description: "Master heel hook defense escape execution from Honey Hole bottom. 
       "thumbnailUrl": "https://i.ytimg.com/vi/ufTGwJ4ZF74/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ufTGwJ4ZF74",
       "url": "https://www.youtube.com/watch?v=ufTGwJ4ZF74",
-      "duration": "PT944S"
+      "duration": "PT944S",
+      "uploadDate": "2023-11-11T10:34:39-08:00"
     }
   ]
 }

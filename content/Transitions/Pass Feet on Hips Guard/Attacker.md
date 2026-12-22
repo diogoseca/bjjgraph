@@ -197,7 +197,8 @@ description: "Complete attacking guide to passing feet on hips guard in BJJ. Gri
       "thumbnailUrl": "https://i.ytimg.com/vi/fqC0g2NEbq0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fqC0g2NEbq0",
       "url": "https://www.youtube.com/watch?v=fqC0g2NEbq0",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2021-02-19T20:19:28-08:00"
     }
   ]
 }

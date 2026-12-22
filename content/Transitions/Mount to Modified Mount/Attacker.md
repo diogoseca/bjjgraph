@@ -191,7 +191,8 @@ description: "Master the offensive mechanics of converting standard mount into m
       "thumbnailUrl": "https://i.ytimg.com/vi/gze6HZzBOfY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gze6HZzBOfY",
       "url": "https://www.youtube.com/watch?v=gze6HZzBOfY",
-      "duration": "PT76S"
+      "duration": "PT76S",
+      "uploadDate": "2022-05-05T08:13:23-07:00"
     }
   ]
 }

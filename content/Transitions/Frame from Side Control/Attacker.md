@@ -191,7 +191,8 @@ description: "Master the offensive frame technique from Side Control bottom. Com
       "thumbnailUrl": "https://i.ytimg.com/vi/dlIH3VjvDRo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dlIH3VjvDRo",
       "url": "https://www.youtube.com/watch?v=dlIH3VjvDRo",
-      "duration": "PT220S"
+      "duration": "PT220S",
+      "uploadDate": "2019-01-30T08:32:53-08:00"
     }
   ]
 }

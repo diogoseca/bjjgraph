@@ -186,7 +186,8 @@ description: "How to execute Ippon Seoi Nage in BJJ. Attacking perspective cover
       "thumbnailUrl": "https://i.ytimg.com/vi/agDa_93SWtE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/agDa_93SWtE",
       "url": "https://www.youtube.com/watch?v=agDa_93SWtE",
-      "duration": "PT109S"
+      "duration": "PT109S",
+      "uploadDate": "2024-01-04T11:48:32-08:00"
     },
     {
       "@type": "VideoObject",
@@ -196,7 +197,8 @@ description: "How to execute Ippon Seoi Nage in BJJ. Attacking perspective cover
       "thumbnailUrl": "https://i.ytimg.com/vi/pkiShFuNC14/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pkiShFuNC14",
       "url": "https://www.youtube.com/watch?v=pkiShFuNC14",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2019-08-21T01:16:36-07:00"
     }
   ]
 }

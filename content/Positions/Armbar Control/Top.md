@@ -170,7 +170,8 @@ description: "Master armbar control from top position in BJJ. Learn arm isolatio
       "thumbnailUrl": "https://i.ytimg.com/vi/I8f9wkX7n4Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/I8f9wkX7n4Y",
       "url": "https://www.youtube.com/watch?v=I8f9wkX7n4Y",
-      "duration": "PT29S"
+      "duration": "PT29S",
+      "uploadDate": "2022-01-29T09:54:21-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master armbar control from top position in BJJ. Learn arm isolatio
       "thumbnailUrl": "https://i.ytimg.com/vi/BFmncj84lNE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BFmncj84lNE",
       "url": "https://www.youtube.com/watch?v=BFmncj84lNE",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2022-03-19T09:42:14-07:00"
     }
   ]
 }

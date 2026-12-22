@@ -165,7 +165,8 @@ description: "Master defending the Pocket Half Pass in BJJ. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/-S230cttiTk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-S230cttiTk",
       "url": "https://www.youtube.com/watch?v=-S230cttiTk",
-      "duration": "PT690S"
+      "duration": "PT690S",
+      "uploadDate": "2019-11-20T13:55:32-08:00"
     }
   ]
 }

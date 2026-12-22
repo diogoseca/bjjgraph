@@ -51,7 +51,8 @@ description: "Master the Forward Roll escape from Turtle in BJJ. Complete guide 
       "thumbnailUrl": "https://i.ytimg.com/vi/W0TCGKRcniA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/W0TCGKRcniA",
       "url": "https://www.youtube.com/watch?v=W0TCGKRcniA",
-      "duration": "PT21S"
+      "duration": "PT21S",
+      "uploadDate": "2016-06-17T11:36:27-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Forward Roll escape from Turtle in BJJ. Complete guide 
       "thumbnailUrl": "https://i.ytimg.com/vi/Ba9EahLaXkg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ba9EahLaXkg",
       "url": "https://www.youtube.com/watch?v=Ba9EahLaXkg",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2022-12-21T16:06:09-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Forward Roll escape from Turtle in BJJ. Complete guide 
       "thumbnailUrl": "https://i.ytimg.com/vi/ILvdMiqeJaY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ILvdMiqeJaY",
       "url": "https://www.youtube.com/watch?v=ILvdMiqeJaY",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2023-08-27T16:08:53-07:00"
     }
   ]
 }

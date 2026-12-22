@@ -197,7 +197,8 @@ description: "Learn to execute the Forward Drive Sweep from Dogfight in BJJ. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/4G7QrGbNkVA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4G7QrGbNkVA?start=137",
       "url": "https://www.youtube.com/watch?v=4G7QrGbNkVA",
-      "duration": "PT198S"
+      "duration": "PT198S",
+      "uploadDate": "2023-06-15T22:51:10-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Learn to execute the Forward Drive Sweep from Dogfight in BJJ. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/fjDBmFzfhgI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fjDBmFzfhgI",
       "url": "https://www.youtube.com/watch?v=fjDBmFzfhgI",
-      "duration": "PT144S"
+      "duration": "PT144S",
+      "uploadDate": "2020-10-15T07:32:01-07:00"
     },
     {
       "@type": "VideoObject",
@@ -217,7 +219,8 @@ description: "Learn to execute the Forward Drive Sweep from Dogfight in BJJ. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/hotSXTK9oGI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hotSXTK9oGI",
       "url": "https://www.youtube.com/watch?v=hotSXTK9oGI",
-      "duration": "PT169S"
+      "duration": "PT169S",
+      "uploadDate": "2020-11-16T07:10:09-08:00"
     }
   ]
 }

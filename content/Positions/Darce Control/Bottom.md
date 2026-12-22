@@ -170,7 +170,8 @@ description: "Master Darce Control from bottom position in BJJ. Learn defensive 
       "thumbnailUrl": "https://i.ytimg.com/vi/d1YBV8UTKds/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/d1YBV8UTKds",
       "url": "https://www.youtube.com/watch?v=d1YBV8UTKds",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2022-07-21T04:41:20-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Darce Control from bottom position in BJJ. Learn defensive 
       "thumbnailUrl": "https://i.ytimg.com/vi/iNZpCbutyrM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iNZpCbutyrM",
       "url": "https://www.youtube.com/watch?v=iNZpCbutyrM",
-      "duration": "PT53S"
+      "duration": "PT53S",
+      "uploadDate": "2022-04-21T10:48:36-07:00"
     }
   ]
 }

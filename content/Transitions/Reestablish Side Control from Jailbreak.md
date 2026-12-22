@@ -51,7 +51,8 @@ description: "Master reestablishing Side Control from Jailbreak in BJJ. Systemat
       "thumbnailUrl": "https://i.ytimg.com/vi/EV_xmwb3l-8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EV_xmwb3l-8",
       "url": "https://www.youtube.com/watch?v=EV_xmwb3l-8",
-      "duration": "PT191S"
+      "duration": "PT191S",
+      "uploadDate": "2020-06-10T13:28:20-07:00"
     }
   ]
 }

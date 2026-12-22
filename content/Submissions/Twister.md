@@ -51,7 +51,8 @@ description: "Master the Twister spinal lock in BJJ. Complete guide covering Tru
       "thumbnailUrl": "https://i.ytimg.com/vi/odT3-cVWXdc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/odT3-cVWXdc",
       "url": "https://www.youtube.com/watch?v=odT3-cVWXdc",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-06-06T00:00:18-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Twister spinal lock in BJJ. Complete guide covering Tru
       "thumbnailUrl": "https://i.ytimg.com/vi/FjWN_aBp2eE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FjWN_aBp2eE",
       "url": "https://www.youtube.com/watch?v=FjWN_aBp2eE",
-      "duration": "PT49S"
+      "duration": "PT49S",
+      "uploadDate": "2021-09-21T16:30:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Twister spinal lock in BJJ. Complete guide covering Tru
       "thumbnailUrl": "https://i.ytimg.com/vi/R55lmkc6Mus/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/R55lmkc6Mus",
       "url": "https://www.youtube.com/watch?v=R55lmkc6Mus",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2022-11-11T08:00:13-08:00"
     },
     {
       "@type": "VideoObject",
@@ -81,7 +84,8 @@ description: "Master the Twister spinal lock in BJJ. Complete guide covering Tru
       "thumbnailUrl": "https://i.ytimg.com/vi/RVr67Kb-6ec/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RVr67Kb-6ec",
       "url": "https://www.youtube.com/watch?v=RVr67Kb-6ec",
-      "duration": "PT24S"
+      "duration": "PT24S",
+      "uploadDate": "2021-03-30T19:19:16-07:00"
     }
   ]
 }

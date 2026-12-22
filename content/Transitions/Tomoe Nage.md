@@ -52,7 +52,8 @@ description: "Learn Tomoe Nage sacrifice throw for BJJ. Master execution from st
       "thumbnailUrl": "https://i.ytimg.com/vi/1f2S-JKMbrk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1f2S-JKMbrk",
       "url": "https://www.youtube.com/watch?v=1f2S-JKMbrk",
-      "duration": "PT123S"
+      "duration": "PT123S",
+      "uploadDate": "2021-08-05T08:00:01-07:00"
     }
   ]
 }

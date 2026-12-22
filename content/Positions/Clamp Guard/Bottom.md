@@ -170,7 +170,8 @@ description: "Master Clamp Guard in BJJ. Complete guide to trapping opponent's a
       "thumbnailUrl": "https://i.ytimg.com/vi/A6OG_3e1srY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/A6OG_3e1srY",
       "url": "https://www.youtube.com/watch?v=A6OG_3e1srY",
-      "duration": "PT136S"
+      "duration": "PT136S",
+      "uploadDate": "2023-02-12T10:00:04-08:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master Japanese Necktie in BJJ. Complete guide with safety protoco
       "thumbnailUrl": "https://i.ytimg.com/vi/4ob2ZrEH3Yc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4ob2ZrEH3Yc",
       "url": "https://www.youtube.com/watch?v=4ob2ZrEH3Yc",
-      "duration": "PT113S"
+      "duration": "PT113S",
+      "uploadDate": "2020-01-22T01:50:59-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Japanese Necktie in BJJ. Complete guide with safety protoco
       "thumbnailUrl": "https://i.ytimg.com/vi/hfifEH_SNVc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hfifEH_SNVc",
       "url": "https://www.youtube.com/watch?v=hfifEH_SNVc",
-      "duration": "PT187S"
+      "duration": "PT187S",
+      "uploadDate": "2022-09-05T14:15:24-07:00"
     }
   ]
 }

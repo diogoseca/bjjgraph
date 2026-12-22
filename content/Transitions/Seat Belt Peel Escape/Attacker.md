@@ -191,7 +191,8 @@ description: "Master the Seat Belt Peel Escape execution from back control botto
       "thumbnailUrl": "https://i.ytimg.com/vi/vJfeAgF0oHM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vJfeAgF0oHM",
       "url": "https://www.youtube.com/watch?v=vJfeAgF0oHM",
-      "duration": "PT160S"
+      "duration": "PT160S",
+      "uploadDate": "2022-10-08T10:00:11-07:00"
     }
   ]
 }

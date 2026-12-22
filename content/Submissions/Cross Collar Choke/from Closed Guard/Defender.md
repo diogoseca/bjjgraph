@@ -165,7 +165,8 @@ description: "Defend the cross collar choke from closed guard with early grip re
       "thumbnailUrl": "https://i.ytimg.com/vi/QIRF2B9riAA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QIRF2B9riAA",
       "url": "https://www.youtube.com/watch?v=QIRF2B9riAA",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2021-07-20T21:06:01-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend the cross collar choke from closed guard with early grip re
       "thumbnailUrl": "https://i.ytimg.com/vi/be-iHHhJGng/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/be-iHHhJGng",
       "url": "https://www.youtube.com/watch?v=be-iHHhJGng",
-      "duration": "PT130S"
+      "duration": "PT130S",
+      "uploadDate": "2022-06-07T07:38:54-07:00"
     }
   ]
 }

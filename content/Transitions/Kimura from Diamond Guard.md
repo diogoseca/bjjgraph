@@ -51,7 +51,8 @@ description: "Master the Kimura from Diamond Guard in BJJ. Convert overhook cont
       "thumbnailUrl": "https://i.ytimg.com/vi/rYqsDLsoqYo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rYqsDLsoqYo?start=171",
       "url": "https://www.youtube.com/watch?v=rYqsDLsoqYo",
-      "duration": "PT360S"
+      "duration": "PT360S",
+      "uploadDate": "2019-03-28T15:02:02-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Kimura from Diamond Guard in BJJ. Convert overhook cont
       "thumbnailUrl": "https://i.ytimg.com/vi/aMW3uuln4P4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aMW3uuln4P4",
       "url": "https://www.youtube.com/watch?v=aMW3uuln4P4",
-      "duration": "PT207S"
+      "duration": "PT207S",
+      "uploadDate": "2010-01-26T13:18:23-08:00"
     }
   ]
 }

@@ -197,7 +197,8 @@ description: "Master the cross face pass from flattened half guard as the top pl
       "thumbnailUrl": "https://i.ytimg.com/vi/_7k06N-1p38/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_7k06N-1p38",
       "url": "https://www.youtube.com/watch?v=_7k06N-1p38",
-      "duration": "PT182S"
+      "duration": "PT182S",
+      "uploadDate": "2022-12-08T07:09:52-08:00"
     }
   ]
 }

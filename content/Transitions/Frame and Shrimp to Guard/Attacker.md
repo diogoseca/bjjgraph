@@ -185,7 +185,8 @@ description: "How to execute Frame and Shrimp to Guard in BJJ. Attacking perspec
       "thumbnailUrl": "https://i.ytimg.com/vi/0LzaRsziUW4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0LzaRsziUW4",
       "url": "https://www.youtube.com/watch?v=0LzaRsziUW4",
-      "duration": "PT1330S"
+      "duration": "PT1330S",
+      "uploadDate": "2022-09-15T20:25:54-07:00"
     }
   ]
 }

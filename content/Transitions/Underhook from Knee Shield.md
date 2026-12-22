@@ -51,7 +51,8 @@ description: "Master the Underhook from Knee Shield in BJJ. Essential half guard
       "thumbnailUrl": "https://i.ytimg.com/vi/OSToEZOVdr0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OSToEZOVdr0",
       "url": "https://www.youtube.com/watch?v=OSToEZOVdr0",
-      "duration": "PT132S"
+      "duration": "PT132S",
+      "uploadDate": "2021-02-11T01:58:11-08:00"
     }
   ]
 }

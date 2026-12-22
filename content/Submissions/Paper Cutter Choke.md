@@ -51,7 +51,8 @@ description: "Master Paper Cutter Choke in BJJ. Complete guide with safety proto
       "thumbnailUrl": "https://i.ytimg.com/vi/AKfEIInO9Tk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AKfEIInO9Tk",
       "url": "https://www.youtube.com/watch?v=AKfEIInO9Tk",
-      "duration": "PT38S"
+      "duration": "PT38S",
+      "uploadDate": "2021-11-10T06:51:17-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Paper Cutter Choke in BJJ. Complete guide with safety proto
       "thumbnailUrl": "https://i.ytimg.com/vi/5z7hF2YJxeo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5z7hF2YJxeo",
       "url": "https://www.youtube.com/watch?v=5z7hF2YJxeo",
-      "duration": "PT112S"
+      "duration": "PT112S",
+      "uploadDate": "2019-12-16T12:10:50-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master Paper Cutter Choke in BJJ. Complete guide with safety proto
       "thumbnailUrl": "https://i.ytimg.com/vi/vhFpxC1vCag/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vhFpxC1vCag",
       "url": "https://www.youtube.com/watch?v=vhFpxC1vCag",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2021-12-31T16:43:58-08:00"
     }
   ]
 }

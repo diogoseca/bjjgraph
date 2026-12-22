@@ -868,6 +868,7 @@
     "clips": [
       {
         "id": "1Ceb4MC3foM",
+        "upload_date": "2018-11-18T16:40:41-08:00",
         "title": "Williams Guard BJJ",
         "channel": "Code 4 Concepts Chad Lyman",
         "duration": 89,
@@ -876,6 +877,7 @@
       },
       {
         "id": "9H9AoNHN8mU",
+        "upload_date": "2021-09-10T23:47:49-07:00",
         "title": "Guarda Williams, detalhes",
         "channel": "Puro Academy",
         "duration": 100,
@@ -1002,6 +1004,7 @@
   "clips": [
     {
       "id": "9H9AoNHN8mU",
+      "upload_date": "2021-09-10T23:47:49-07:00",
       "title": "Guarda Williams, detalhes",
       "channel": "Puro Academy",
       "duration": 100,

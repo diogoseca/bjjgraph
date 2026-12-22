@@ -51,7 +51,8 @@ description: "Master the Bow and Arrow Choke from Rodeo Ride. Learn gi lapel cho
       "thumbnailUrl": "https://i.ytimg.com/vi/iNKRhe39iT0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iNKRhe39iT0",
       "url": "https://www.youtube.com/watch?v=iNKRhe39iT0",
-      "duration": "PT50S"
+      "duration": "PT50S",
+      "uploadDate": "2020-11-23T19:02:00-08:00"
     }
   ]
 }

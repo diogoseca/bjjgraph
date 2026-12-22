@@ -197,7 +197,8 @@ description: "Execute the North-South Choke from Ushiro Kesa Gatame Hold. Comple
       "thumbnailUrl": "https://i.ytimg.com/vi/TkdKbLp5Ugo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TkdKbLp5Ugo",
       "url": "https://www.youtube.com/watch?v=TkdKbLp5Ugo",
-      "duration": "PT78S"
+      "duration": "PT78S",
+      "uploadDate": "2023-06-24T04:45:02-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Execute the North-South Choke from Ushiro Kesa Gatame Hold. Comple
       "thumbnailUrl": "https://i.ytimg.com/vi/SfUhu8rbz68/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SfUhu8rbz68",
       "url": "https://www.youtube.com/watch?v=SfUhu8rbz68",
-      "duration": "PT86S"
+      "duration": "PT86S",
+      "uploadDate": "2020-04-01T23:05:37-07:00"
     }
   ]
 }

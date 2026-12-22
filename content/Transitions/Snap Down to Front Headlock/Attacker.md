@@ -191,7 +191,8 @@ description: "How to execute Snap Down to Front Headlock in BJJ. Attacking persp
       "thumbnailUrl": "https://i.ytimg.com/vi/O0Wz6fbOV1I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/O0Wz6fbOV1I",
       "url": "https://www.youtube.com/watch?v=O0Wz6fbOV1I",
-      "duration": "PT32S"
+      "duration": "PT32S",
+      "uploadDate": "2012-05-12T15:27:33-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Snap Down to Front Headlock in BJJ. Attacking persp
       "thumbnailUrl": "https://i.ytimg.com/vi/6MG6bloYM0k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6MG6bloYM0k",
       "url": "https://www.youtube.com/watch?v=6MG6bloYM0k",
-      "duration": "PT36S"
+      "duration": "PT36S",
+      "uploadDate": "2020-04-26T16:24:37-07:00"
     }
   ]
 }

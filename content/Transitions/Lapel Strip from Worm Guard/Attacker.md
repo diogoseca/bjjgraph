@@ -191,7 +191,8 @@ description: "Master the attacker perspective for the Lapel Strip from Worm Guar
       "thumbnailUrl": "https://i.ytimg.com/vi/Q2cf-qMDo2w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Q2cf-qMDo2w",
       "url": "https://www.youtube.com/watch?v=Q2cf-qMDo2w",
-      "duration": "PT107S"
+      "duration": "PT107S",
+      "uploadDate": "2014-06-23T12:53:41-07:00"
     }
   ]
 }

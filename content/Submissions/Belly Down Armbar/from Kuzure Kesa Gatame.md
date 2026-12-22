@@ -51,7 +51,8 @@ description: "Master the belly down armbar finish from Kuzure Kesa Gatame. Exper
       "thumbnailUrl": "https://i.ytimg.com/vi/9XqsAx3qE5A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9XqsAx3qE5A",
       "url": "https://www.youtube.com/watch?v=9XqsAx3qE5A",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2023-11-22T17:45:21-08:00"
     }
   ]
 }

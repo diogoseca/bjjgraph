@@ -51,7 +51,8 @@ description: "Master the Double Sleeve to Lasso guard transition in BJJ. Learn g
       "thumbnailUrl": "https://i.ytimg.com/vi/C2mC8OiW7_s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/C2mC8OiW7_s",
       "url": "https://www.youtube.com/watch?v=C2mC8OiW7_s",
-      "duration": "PT138S"
+      "duration": "PT138S",
+      "uploadDate": "2022-09-26T08:57:36-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Double Sleeve to Lasso guard transition in BJJ. Learn g
       "thumbnailUrl": "https://i.ytimg.com/vi/GOzoDB10XkY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GOzoDB10XkY",
       "url": "https://www.youtube.com/watch?v=GOzoDB10XkY",
-      "duration": "PT244S"
+      "duration": "PT244S",
+      "uploadDate": "2019-08-26T19:41:06-07:00"
     }
   ]
 }

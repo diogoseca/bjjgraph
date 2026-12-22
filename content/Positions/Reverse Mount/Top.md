@@ -153,7 +153,8 @@ description: "Master Reverse Mount position in BJJ. Learn transitional control m
       "thumbnailUrl": "https://i.ytimg.com/vi/erRqwOhySaU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/erRqwOhySaU",
       "url": "https://www.youtube.com/watch?v=erRqwOhySaU",
-      "duration": "PT402S"
+      "duration": "PT402S",
+      "uploadDate": "2009-05-26T13:02:42-07:00"
     }
   ]
 }

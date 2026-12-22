@@ -51,7 +51,8 @@ description: "Master the Transition to Rodeo Ride from turtle top in BJJ. Learn 
       "thumbnailUrl": "https://i.ytimg.com/vi/S6o_HLxqd3c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/S6o_HLxqd3c?start=10",
       "url": "https://www.youtube.com/watch?v=S6o_HLxqd3c",
-      "duration": "PT230S"
+      "duration": "PT230S",
+      "uploadDate": "2014-12-08T20:34:38-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Transition to Rodeo Ride from turtle top in BJJ. Learn 
       "thumbnailUrl": "https://i.ytimg.com/vi/EWDM-ozukW8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EWDM-ozukW8",
       "url": "https://www.youtube.com/watch?v=EWDM-ozukW8",
-      "duration": "PT409S"
+      "duration": "PT409S",
+      "uploadDate": "2018-09-06T09:43:00-07:00"
     }
   ]
 }

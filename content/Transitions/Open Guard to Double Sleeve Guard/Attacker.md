@@ -191,7 +191,8 @@ description: "How to execute the Transition to Double Sleeve Guard in BJJ. Step-
       "thumbnailUrl": "https://i.ytimg.com/vi/gYtjQ70nhjA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gYtjQ70nhjA?start=115",
       "url": "https://www.youtube.com/watch?v=gYtjQ70nhjA",
-      "duration": "PT224S"
+      "duration": "PT224S",
+      "uploadDate": "2024-02-07T13:31:39-08:00"
     }
   ]
 }

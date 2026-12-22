@@ -185,7 +185,8 @@ description: "Learn to attack with the heel hook from Inside Ashi-Garami includi
       "thumbnailUrl": "https://i.ytimg.com/vi/FfkVEt5YHbY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FfkVEt5YHbY",
       "url": "https://www.youtube.com/watch?v=FfkVEt5YHbY",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2023-10-22T06:48:16-07:00"
     }
   ]
 }

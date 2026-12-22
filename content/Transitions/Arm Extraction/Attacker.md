@@ -185,7 +185,8 @@ description: "How to execute Arm Extraction in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/YhkVpXhiAho/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YhkVpXhiAho",
       "url": "https://www.youtube.com/watch?v=YhkVpXhiAho",
-      "duration": "PT127S"
+      "duration": "PT127S",
+      "uploadDate": "2023-03-17T16:00:13-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Arm Extraction in BJJ. Attacking perspective with s
       "thumbnailUrl": "https://i.ytimg.com/vi/aw_eTRRuDz8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aw_eTRRuDz8",
       "url": "https://www.youtube.com/watch?v=aw_eTRRuDz8",
-      "duration": "PT206S"
+      "duration": "PT206S",
+      "uploadDate": "2022-05-26T00:00:01-07:00"
     }
   ]
 }

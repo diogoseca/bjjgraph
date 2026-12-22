@@ -51,7 +51,8 @@ description: "Master the outside heel hook from cross ashi-garami. Learn grip me
       "thumbnailUrl": "https://i.ytimg.com/vi/tLcHN042w48/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tLcHN042w48",
       "url": "https://www.youtube.com/watch?v=tLcHN042w48",
-      "duration": "PT85S"
+      "duration": "PT85S",
+      "uploadDate": "2022-04-03T17:59:19-07:00"
     }
   ]
 }

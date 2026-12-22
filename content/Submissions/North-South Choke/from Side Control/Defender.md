@@ -157,7 +157,8 @@ description: "Complete defensive guide against the North-South Choke from Side C
       "thumbnailUrl": "https://i.ytimg.com/vi/fLEjqZrQNzI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fLEjqZrQNzI?start=38",
       "url": "https://www.youtube.com/watch?v=fLEjqZrQNzI",
-      "duration": "PT110S"
+      "duration": "PT110S",
+      "uploadDate": "2014-03-07T15:02:20-08:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Complete defensive guide against the North-South Choke from Side C
       "thumbnailUrl": "https://i.ytimg.com/vi/CC8b5mR79OI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CC8b5mR79OI",
       "url": "https://www.youtube.com/watch?v=CC8b5mR79OI",
-      "duration": "PT159S"
+      "duration": "PT159S",
+      "uploadDate": "2018-12-05T13:24:44-08:00"
     }
   ]
 }

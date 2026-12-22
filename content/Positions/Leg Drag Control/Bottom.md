@@ -170,7 +170,8 @@ description: "Navigate leg drag control from bottom position. Master defensive t
       "thumbnailUrl": "https://i.ytimg.com/vi/IhRQp9IUhKU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IhRQp9IUhKU",
       "url": "https://www.youtube.com/watch?v=IhRQp9IUhKU",
-      "duration": "PT330S"
+      "duration": "PT330S",
+      "uploadDate": "2020-09-29T07:30:13-07:00"
     }
   ]
 }

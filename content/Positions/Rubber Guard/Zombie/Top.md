@@ -146,7 +146,8 @@ description: "Zombie top perspective: Keep a useful forearm between the bodies b
       "thumbnailUrl": "https://i.ytimg.com/vi/gtsKv_sDRnw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gtsKv_sDRnw",
       "url": "https://www.youtube.com/watch?v=gtsKv_sDRnw",
-      "duration": "PT359S"
+      "duration": "PT359S",
+      "uploadDate": "2022-05-16T16:17:52-07:00"
     },
     {
       "@type": "VideoObject",
@@ -156,7 +157,8 @@ description: "Zombie top perspective: Keep a useful forearm between the bodies b
       "thumbnailUrl": "https://i.ytimg.com/vi/xIkXPK5h-4A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xIkXPK5h-4A",
       "url": "https://www.youtube.com/watch?v=xIkXPK5h-4A",
-      "duration": "PT438S"
+      "duration": "PT438S",
+      "uploadDate": "2017-03-31T18:30:00-07:00"
     }
   ]
 }

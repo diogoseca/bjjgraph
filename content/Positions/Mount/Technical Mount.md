@@ -51,7 +51,8 @@ description: "Master Technical Mount in BJJ. Advanced mount variation with stepp
       "thumbnailUrl": "https://i.ytimg.com/vi/pNp2-2-r2Ec/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pNp2-2-r2Ec",
       "url": "https://www.youtube.com/watch?v=pNp2-2-r2Ec",
-      "duration": "PT174S"
+      "duration": "PT174S",
+      "uploadDate": "2016-10-21T13:53:00-07:00"
     }
   ]
 }

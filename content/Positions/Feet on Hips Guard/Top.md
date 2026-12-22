@@ -170,7 +170,8 @@ description: "Master feet on hips guard top position in BJJ. Complete passing st
       "thumbnailUrl": "https://i.ytimg.com/vi/fqC0g2NEbq0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fqC0g2NEbq0",
       "url": "https://www.youtube.com/watch?v=fqC0g2NEbq0",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2021-02-19T20:19:28-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master feet on hips guard top position in BJJ. Complete passing st
       "thumbnailUrl": "https://i.ytimg.com/vi/_vUNYRbf-fo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_vUNYRbf-fo",
       "url": "https://www.youtube.com/watch?v=_vUNYRbf-fo",
-      "duration": "PT190S"
+      "duration": "PT190S",
+      "uploadDate": "2017-02-25T13:34:30-08:00"
     }
   ]
 }

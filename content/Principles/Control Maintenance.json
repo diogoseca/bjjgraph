@@ -445,6 +445,7 @@
   "clips": [
     {
       "id": "d50kv5VdpG4",
+      "upload_date": "2022-07-15T10:14:29-07:00",
       "title": "Side control maintenance: beating the knee frame",
       "by": "Rory Van Vliet",
       "vertical": true,
@@ -453,6 +454,7 @@
     },
     {
       "id": "kft2AkvKhWU",
+      "upload_date": "2021-08-16T09:00:32-07:00",
       "title": "How to maintain and control the mount",
       "by": "Gordon Ryan",
       "vertical": false,
@@ -462,6 +464,7 @@
     },
     {
       "id": "URGwWYwdoAs",
+      "upload_date": "2021-04-05T09:00:11-07:00",
       "title": "Guard retention: never get your guard passed",
       "by": "Gordon Ryan",
       "vertical": false,

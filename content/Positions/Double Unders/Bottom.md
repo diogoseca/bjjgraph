@@ -170,7 +170,8 @@ description: "Master Double Unders Bottom defensive position in BJJ. Complete su
       "thumbnailUrl": "https://i.ytimg.com/vi/q-D9e1ZD__g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/q-D9e1ZD__g",
       "url": "https://www.youtube.com/watch?v=q-D9e1ZD__g",
-      "duration": "PT157S"
+      "duration": "PT157S",
+      "uploadDate": "2015-07-23T08:14:55-07:00"
     }
   ]
 }

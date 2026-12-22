@@ -165,7 +165,8 @@ description: "How to defend against Single Leg X Sweep in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/gwEmeb9RSk4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gwEmeb9RSk4",
       "url": "https://www.youtube.com/watch?v=gwEmeb9RSk4",
-      "duration": "PT227S"
+      "duration": "PT227S",
+      "uploadDate": "2023-03-03T04:00:25-08:00"
     }
   ]
 }

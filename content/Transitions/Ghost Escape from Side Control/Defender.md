@@ -173,7 +173,8 @@ description: "Defend the Ghost Escape to guard from side control top. Recognitio
       "thumbnailUrl": "https://i.ytimg.com/vi/uxXAQgtNzgY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uxXAQgtNzgY?start=39",
       "url": "https://www.youtube.com/watch?v=uxXAQgtNzgY",
-      "duration": "PT285S"
+      "duration": "PT285S",
+      "uploadDate": "2026-08-25T13:02:56-07:00"
     }
   ]
 }

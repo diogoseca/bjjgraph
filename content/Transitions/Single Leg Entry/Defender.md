@@ -165,7 +165,8 @@ description: "How to defend against Single Leg Entry in BJJ. Recognition cues, d
       "thumbnailUrl": "https://i.ytimg.com/vi/OYZfgkzjFEg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OYZfgkzjFEg",
       "url": "https://www.youtube.com/watch?v=OYZfgkzjFEg",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2023-03-06T11:17:18-08:00"
     }
   ]
 }

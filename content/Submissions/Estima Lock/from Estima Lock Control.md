@@ -51,7 +51,8 @@ description: "Master the Estima Lock finish from Estima Lock control. Complete g
       "thumbnailUrl": "https://i.ytimg.com/vi/2njD9FdoLtg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2njD9FdoLtg?start=25",
       "url": "https://www.youtube.com/watch?v=2njD9FdoLtg",
-      "duration": "PT197S"
+      "duration": "PT197S",
+      "uploadDate": "2023-07-26T09:38:47-07:00"
     }
   ]
 }

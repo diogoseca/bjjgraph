@@ -51,7 +51,8 @@ description: "Master the Knee on Belly transition in BJJ. Learn proper knee plac
       "thumbnailUrl": "https://i.ytimg.com/vi/jV_z0mC4SNw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jV_z0mC4SNw",
       "url": "https://www.youtube.com/watch?v=jV_z0mC4SNw",
-      "duration": "PT15S"
+      "duration": "PT15S",
+      "uploadDate": "2023-03-22T11:26:54-07:00"
     }
   ]
 }

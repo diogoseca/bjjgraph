@@ -51,7 +51,8 @@ description: "Chill Dog is a rubber-guard control reached after New York by clea
       "thumbnailUrl": "https://i.ytimg.com/vi/RJ7Iutti8cY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RJ7Iutti8cY",
       "url": "https://www.youtube.com/watch?v=RJ7Iutti8cY",
-      "duration": "PT521S"
+      "duration": "PT521S",
+      "uploadDate": "2020-02-01T06:00:05-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Chill Dog is a rubber-guard control reached after New York by clea
       "thumbnailUrl": "https://i.ytimg.com/vi/wUDqbU2jwxg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wUDqbU2jwxg",
       "url": "https://www.youtube.com/watch?v=wUDqbU2jwxg",
-      "duration": "PT278S"
+      "duration": "PT278S",
+      "uploadDate": "2008-09-23T17:37:28-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Chill Dog is a rubber-guard control reached after New York by clea
       "thumbnailUrl": "https://i.ytimg.com/vi/1_BA6b13AsA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1_BA6b13AsA",
       "url": "https://www.youtube.com/watch?v=1_BA6b13AsA",
-      "duration": "PT763S"
+      "duration": "PT763S",
+      "uploadDate": "2022-02-14T09:18:23-08:00"
     }
   ]
 }

@@ -158,7 +158,8 @@ description: "Competition mindset keeps attention on useful decisions, preparati
       "thumbnailUrl": "https://i.ytimg.com/vi/itkTbAJhMY4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/itkTbAJhMY4",
       "url": "https://www.youtube.com/watch?v=itkTbAJhMY4",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2023-07-22T04:51:25-07:00"
     },
     {
       "@type": "VideoObject",
@@ -168,7 +169,8 @@ description: "Competition mindset keeps attention on useful decisions, preparati
       "thumbnailUrl": "https://i.ytimg.com/vi/1MmBdy70dN0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1MmBdy70dN0",
       "url": "https://www.youtube.com/watch?v=1MmBdy70dN0",
-      "duration": "PT700S"
+      "duration": "PT700S",
+      "uploadDate": "2021-04-14T09:00:01-07:00"
     }
   ]
 }

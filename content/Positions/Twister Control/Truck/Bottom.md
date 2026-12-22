@@ -170,7 +170,8 @@ description: "Defensive survival position requiring systematic escape mechanics 
       "thumbnailUrl": "https://i.ytimg.com/vi/a6AMOyZ5cZA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/a6AMOyZ5cZA",
       "url": "https://www.youtube.com/watch?v=a6AMOyZ5cZA",
-      "duration": "PT899S"
+      "duration": "PT899S",
+      "uploadDate": "2011-04-13T01:50:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Defensive survival position requiring systematic escape mechanics 
       "thumbnailUrl": "https://i.ytimg.com/vi/WEpVDP7MRpo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WEpVDP7MRpo",
       "url": "https://www.youtube.com/watch?v=WEpVDP7MRpo",
-      "duration": "PT209S"
+      "duration": "PT209S",
+      "uploadDate": "2023-06-08T09:00:19-07:00"
     }
   ]
 }

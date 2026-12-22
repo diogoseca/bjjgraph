@@ -191,7 +191,8 @@ description: "How to finish the straight ankle lock from ankle lock control. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/2tEym-VSeMQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2tEym-VSeMQ",
       "url": "https://www.youtube.com/watch?v=2tEym-VSeMQ",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2024-05-13T22:24:47-07:00"
     }
   ]
 }

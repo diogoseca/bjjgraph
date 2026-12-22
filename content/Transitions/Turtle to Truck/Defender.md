@@ -165,7 +165,8 @@ description: "How to defend against Turtle to Truck in BJJ. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/_0TeNLuarPU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_0TeNLuarPU",
       "url": "https://www.youtube.com/watch?v=_0TeNLuarPU",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2020-01-28T10:30:15-08:00"
     }
   ]
 }

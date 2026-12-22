@@ -51,7 +51,8 @@ description: "Master the flattened half guard position in BJJ. Complete guide co
       "thumbnailUrl": "https://i.ytimg.com/vi/NWie1oi3JSg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NWie1oi3JSg",
       "url": "https://www.youtube.com/watch?v=NWie1oi3JSg",
-      "duration": "PT273S"
+      "duration": "PT273S",
+      "uploadDate": "2022-08-08T10:21:06-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master Lapel Grip Break and Posture Recovery from Ringworm Guard. 
       "thumbnailUrl": "https://i.ytimg.com/vi/BbON-7b8iM4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BbON-7b8iM4?start=56",
       "url": "https://www.youtube.com/watch?v=BbON-7b8iM4",
-      "duration": "PT289S"
+      "duration": "PT289S",
+      "uploadDate": "2022-08-24T14:09:52-07:00"
     }
   ]
 }

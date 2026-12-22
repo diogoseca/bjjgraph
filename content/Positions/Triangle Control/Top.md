@@ -164,7 +164,8 @@ description: "Master Triangle Control defense from top in BJJ. Learn escape tech
       "thumbnailUrl": "https://i.ytimg.com/vi/dJOw0ZEyXXc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dJOw0ZEyXXc",
       "url": "https://www.youtube.com/watch?v=dJOw0ZEyXXc",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2018-06-03T09:43:56-07:00"
     },
     {
       "@type": "VideoObject",
@@ -174,7 +175,8 @@ description: "Master Triangle Control defense from top in BJJ. Learn escape tech
       "thumbnailUrl": "https://i.ytimg.com/vi/sR2rS2dwpNY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sR2rS2dwpNY",
       "url": "https://www.youtube.com/watch?v=sR2rS2dwpNY",
-      "duration": "PT117S"
+      "duration": "PT117S",
+      "uploadDate": "2017-03-22T07:54:41-07:00"
     }
   ]
 }

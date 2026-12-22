@@ -51,7 +51,8 @@ description: "Master the Armbar from Technical Mount in BJJ. Complete guide to s
       "thumbnailUrl": "https://i.ytimg.com/vi/4zVQ4maQdB0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4zVQ4maQdB0",
       "url": "https://www.youtube.com/watch?v=4zVQ4maQdB0",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2020-01-05T23:00:01-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Armbar from Technical Mount in BJJ. Complete guide to s
       "thumbnailUrl": "https://i.ytimg.com/vi/PE61YGNeYzU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PE61YGNeYzU",
       "url": "https://www.youtube.com/watch?v=PE61YGNeYzU",
-      "duration": "PT82S"
+      "duration": "PT82S",
+      "uploadDate": "2023-10-06T11:03:44-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Armbar from Technical Mount in BJJ. Complete guide to s
       "thumbnailUrl": "https://i.ytimg.com/vi/92INP2YJIMg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/92INP2YJIMg",
       "url": "https://www.youtube.com/watch?v=92INP2YJIMg",
-      "duration": "PT81S"
+      "duration": "PT81S",
+      "uploadDate": "2022-08-24T01:00:05-07:00"
     }
   ]
 }

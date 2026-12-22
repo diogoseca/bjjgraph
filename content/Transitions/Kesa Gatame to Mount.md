@@ -51,7 +51,8 @@ description: "Master the Kesa Gatame to Mount transition in BJJ. Complete guide 
       "thumbnailUrl": "https://i.ytimg.com/vi/Xv02YMCdbwQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Xv02YMCdbwQ",
       "url": "https://www.youtube.com/watch?v=Xv02YMCdbwQ",
-      "duration": "PT161S"
+      "duration": "PT161S",
+      "uploadDate": "2008-10-24T08:09:16-07:00"
     }
   ]
 }

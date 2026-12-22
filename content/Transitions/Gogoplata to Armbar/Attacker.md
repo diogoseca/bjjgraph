@@ -191,7 +191,8 @@ description: "Execute the gogoplata to armbar chain attack from bottom position.
       "thumbnailUrl": "https://i.ytimg.com/vi/LCmJe22yPMM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LCmJe22yPMM",
       "url": "https://www.youtube.com/watch?v=LCmJe22yPMM",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2026-02-07T07:19:38-08:00"
     }
   ]
 }

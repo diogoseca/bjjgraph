@@ -157,7 +157,8 @@ description: "How to prevent and counter the Ashi Garami Escape in BJJ. Retentio
       "thumbnailUrl": "https://i.ytimg.com/vi/TfphXCUTdIk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TfphXCUTdIk?start=237",
       "url": "https://www.youtube.com/watch?v=TfphXCUTdIk",
-      "duration": "PT426S"
+      "duration": "PT426S",
+      "uploadDate": "2020-11-15T05:54:14-08:00"
     }
   ]
 }

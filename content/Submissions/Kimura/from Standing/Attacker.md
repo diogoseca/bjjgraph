@@ -191,7 +191,8 @@ description: "How to execute Kimura from Standing in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/HDnP_Kksmf8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HDnP_Kksmf8",
       "url": "https://www.youtube.com/watch?v=HDnP_Kksmf8",
-      "duration": "PT22S"
+      "duration": "PT22S",
+      "uploadDate": "2019-04-15T20:30:22-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Kimura from Standing in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/Fxpu62evbwk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Fxpu62evbwk",
       "url": "https://www.youtube.com/watch?v=Fxpu62evbwk",
-      "duration": "PT44S"
+      "duration": "PT44S",
+      "uploadDate": "2021-03-09T19:49:56-08:00"
     }
   ]
 }

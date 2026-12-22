@@ -165,7 +165,8 @@ description: "Defend against collar sleeve guard passes in BJJ. Learn grip reten
       "thumbnailUrl": "https://i.ytimg.com/vi/8nYx62htPrk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8nYx62htPrk",
       "url": "https://www.youtube.com/watch?v=8nYx62htPrk",
-      "duration": "PT162S"
+      "duration": "PT162S",
+      "uploadDate": "2020-01-12T06:30:28-08:00"
     }
   ]
 }

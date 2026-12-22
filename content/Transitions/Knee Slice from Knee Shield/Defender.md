@@ -165,7 +165,8 @@ description: "Complete defensive guide for stopping the knee slice pass from kne
       "thumbnailUrl": "https://i.ytimg.com/vi/0v_uN9FlWQw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0v_uN9FlWQw",
       "url": "https://www.youtube.com/watch?v=0v_uN9FlWQw",
-      "duration": "PT134S"
+      "duration": "PT134S",
+      "uploadDate": "2018-03-12T13:34:08-07:00"
     }
   ]
 }

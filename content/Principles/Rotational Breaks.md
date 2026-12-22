@@ -157,7 +157,8 @@ description: "Recognize the isolation and rotation behind shoulder and leg attac
       "description": "Rotational Breaks film study: Three Kimura finishing mechanics.",
       "thumbnailUrl": "https://i.ytimg.com/vi/Xtwg59n7Yls/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Xtwg59n7Yls",
-      "url": "https://www.youtube.com/watch?v=Xtwg59n7Yls"
+      "url": "https://www.youtube.com/watch?v=Xtwg59n7Yls",
+      "uploadDate": "2025-10-20T12:22:05-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Recognize the isolation and rotation behind shoulder and leg attac
       "thumbnailUrl": "https://i.ytimg.com/vi/-6m7kyxrgRM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-6m7kyxrgRM",
       "url": "https://www.youtube.com/watch?v=-6m7kyxrgRM",
-      "duration": "PT760S"
+      "duration": "PT760S",
+      "uploadDate": "2026-05-17T06:55:38-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Recognize the isolation and rotation behind shoulder and leg attac
       "thumbnailUrl": "https://i.ytimg.com/vi/nF301WIHEdw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nF301WIHEdw",
       "url": "https://www.youtube.com/watch?v=nF301WIHEdw",
-      "duration": "PT933S"
+      "duration": "PT933S",
+      "uploadDate": "2026-06-07T13:17:53-07:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Recognize the isolation and rotation behind shoulder and leg attac
       "thumbnailUrl": "https://i.ytimg.com/vi/XXPJc-i4_Co/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XXPJc-i4_Co",
       "url": "https://www.youtube.com/watch?v=XXPJc-i4_Co",
-      "duration": "PT12S"
+      "duration": "PT12S",
+      "uploadDate": "2022-08-03T09:08:26-07:00"
     }
   ]
 }

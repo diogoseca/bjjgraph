@@ -191,7 +191,8 @@ description: "Learn to finish the Darce Choke from established Darce Control. St
       "thumbnailUrl": "https://i.ytimg.com/vi/22EYQ2uhxQw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/22EYQ2uhxQw",
       "url": "https://www.youtube.com/watch?v=22EYQ2uhxQw",
-      "duration": "PT75S"
+      "duration": "PT75S",
+      "uploadDate": "2022-11-08T20:56:27-08:00"
     }
   ]
 }

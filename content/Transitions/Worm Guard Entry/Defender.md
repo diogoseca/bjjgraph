@@ -165,7 +165,8 @@ description: "How to defend against Worm Guard Entry in BJJ. Recognition cues, d
       "thumbnailUrl": "https://i.ytimg.com/vi/h-BN0Hpx13o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/h-BN0Hpx13o?start=128",
       "url": "https://www.youtube.com/watch?v=h-BN0Hpx13o",
-      "duration": "PT717S"
+      "duration": "PT717S",
+      "uploadDate": "2022-03-28T11:00:05-07:00"
     }
   ]
 }

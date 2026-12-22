@@ -191,7 +191,8 @@ description: "Master completing the guard pass from quarter guard top position. 
       "thumbnailUrl": "https://i.ytimg.com/vi/foE-SZ3npu8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/foE-SZ3npu8",
       "url": "https://www.youtube.com/watch?v=foE-SZ3npu8",
-      "duration": "PT34S"
+      "duration": "PT34S",
+      "uploadDate": "2017-07-27T17:20:31-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Master completing the guard pass from quarter guard top position. 
       "thumbnailUrl": "https://i.ytimg.com/vi/kTSMGYlVJKY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kTSMGYlVJKY",
       "url": "https://www.youtube.com/watch?v=kTSMGYlVJKY",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2021-09-11T18:39:09-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the Arm Drag Sweep from closed guard in BJJ. Step-by-step e
       "thumbnailUrl": "https://i.ytimg.com/vi/VU5hNAnHzXA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VU5hNAnHzXA",
       "url": "https://www.youtube.com/watch?v=VU5hNAnHzXA",
-      "duration": "PT102S"
+      "duration": "PT102S",
+      "uploadDate": "2023-04-03T20:33:13-07:00"
     }
   ]
 }

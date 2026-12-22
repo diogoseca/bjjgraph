@@ -191,7 +191,8 @@ description: "How to execute Spider Guard Pass in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/18F7wxj6xqg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/18F7wxj6xqg",
       "url": "https://www.youtube.com/watch?v=18F7wxj6xqg",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2016-04-27T04:56:41-07:00"
     }
   ]
 }

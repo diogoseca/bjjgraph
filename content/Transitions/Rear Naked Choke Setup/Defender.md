@@ -165,7 +165,8 @@ description: "How to defend against Rear Naked Choke Setup in BJJ. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/zQfqWkK5tZ0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zQfqWkK5tZ0",
       "url": "https://www.youtube.com/watch?v=zQfqWkK5tZ0",
-      "duration": "PT132S"
+      "duration": "PT132S",
+      "uploadDate": "2023-02-01T07:20:20-08:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the Backstep from K-Guard in BJJ. Extract your trapped leg 
       "thumbnailUrl": "https://i.ytimg.com/vi/kyHs1S3t64Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kyHs1S3t64Y?start=53",
       "url": "https://www.youtube.com/watch?v=kyHs1S3t64Y",
-      "duration": "PT237S"
+      "duration": "PT237S",
+      "uploadDate": "2025-08-13T11:29:42-07:00"
     }
   ]
 }

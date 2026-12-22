@@ -51,7 +51,8 @@ description: "Master the Transition to Z-Guard from Knee Shield Half Guard. Lear
       "thumbnailUrl": "https://i.ytimg.com/vi/BNb_ZIq6JhE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BNb_ZIq6JhE",
       "url": "https://www.youtube.com/watch?v=BNb_ZIq6JhE",
-      "duration": "PT139S"
+      "duration": "PT139S",
+      "uploadDate": "2023-04-28T21:32:20-07:00"
     }
   ]
 }

@@ -185,7 +185,8 @@ description: "Buggy Choke to North-South (attacker): Watch for an arm reaching p
       "thumbnailUrl": "https://i.ytimg.com/vi/n4sA0G8bIKk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/n4sA0G8bIKk",
       "url": "https://www.youtube.com/watch?v=n4sA0G8bIKk",
-      "duration": "PT32S"
+      "duration": "PT32S",
+      "uploadDate": "2021-06-08T08:19:00-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Buggy Choke to North-South (attacker): Watch for an arm reaching p
       "thumbnailUrl": "https://i.ytimg.com/vi/U-eR63GzcIo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/U-eR63GzcIo",
       "url": "https://www.youtube.com/watch?v=U-eR63GzcIo",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2022-07-01T11:29:28-07:00"
     }
   ]
 }

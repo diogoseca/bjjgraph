@@ -165,7 +165,8 @@ description: "How to counter the Forward Roll escape from turtle in BJJ. Recogni
       "thumbnailUrl": "https://i.ytimg.com/vi/fbBUFqO6Pso/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fbBUFqO6Pso?start=38",
       "url": "https://www.youtube.com/watch?v=fbBUFqO6Pso",
-      "duration": "PT324S"
+      "duration": "PT324S",
+      "uploadDate": "2020-10-07T06:00:08-07:00"
     }
   ]
 }

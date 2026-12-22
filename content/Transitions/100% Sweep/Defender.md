@@ -165,7 +165,8 @@ description: "How to defend against the 100% Sweep in BJJ. Recognition cues, def
       "thumbnailUrl": "https://i.ytimg.com/vi/20u9c6mOy4A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/20u9c6mOy4A",
       "url": "https://www.youtube.com/watch?v=20u9c6mOy4A",
-      "duration": "PT775S"
+      "duration": "PT775S",
+      "uploadDate": "2019-06-20T16:00:56-07:00"
     }
   ]
 }

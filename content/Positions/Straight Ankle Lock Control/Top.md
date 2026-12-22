@@ -170,7 +170,8 @@ description: "Master defensive strategies from top of straight ankle lock contro
       "thumbnailUrl": "https://i.ytimg.com/vi/l7u1ce88jqM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/l7u1ce88jqM",
       "url": "https://www.youtube.com/watch?v=l7u1ce88jqM",
-      "duration": "PT211S"
+      "duration": "PT211S",
+      "uploadDate": "2023-11-01T13:47:26-07:00"
     }
   ]
 }

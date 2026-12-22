@@ -51,7 +51,8 @@ description: "Master the Long Step Pass in BJJ. Complete guide to pressure passi
       "thumbnailUrl": "https://i.ytimg.com/vi/48BAeXxcAK4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/48BAeXxcAK4",
       "url": "https://www.youtube.com/watch?v=48BAeXxcAK4",
-      "duration": "PT122S"
+      "duration": "PT122S",
+      "uploadDate": "2023-03-30T05:00:02-07:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "Complete guide to defending the Butterfly Hook Sweep. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/dtS-yeqGtUM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dtS-yeqGtUM",
       "url": "https://www.youtube.com/watch?v=dtS-yeqGtUM",
-      "duration": "PT113S"
+      "duration": "PT113S",
+      "uploadDate": "2013-04-04T20:23:22-07:00"
     }
   ]
 }

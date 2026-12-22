@@ -165,7 +165,8 @@ description: "Crackhead Control to New York (defender): Keep a useful forearm be
       "thumbnailUrl": "https://i.ytimg.com/vi/cY1xCIx-9-I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cY1xCIx-9-I",
       "url": "https://www.youtube.com/watch?v=cY1xCIx-9-I",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2017-01-05T22:14:39-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Crackhead Control to New York (defender): Keep a useful forearm be
       "thumbnailUrl": "https://i.ytimg.com/vi/ANxiPpAzACU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ANxiPpAzACU",
       "url": "https://www.youtube.com/watch?v=ANxiPpAzACU",
-      "duration": "PT443S"
+      "duration": "PT443S",
+      "uploadDate": "2015-02-14T10:47:24-08:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Crackhead Control to New York (defender): Keep a useful forearm be
       "thumbnailUrl": "https://i.ytimg.com/vi/iwcfKUPNZNs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iwcfKUPNZNs",
       "url": "https://www.youtube.com/watch?v=iwcfKUPNZNs",
-      "duration": "PT792S"
+      "duration": "PT792S",
+      "uploadDate": "2022-11-30T09:04:35-08:00"
     }
   ]
 }

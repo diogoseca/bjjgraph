@@ -165,7 +165,8 @@ description: "How to defend against Snap Down to Front Headlock in BJJ. Recognit
       "thumbnailUrl": "https://i.ytimg.com/vi/OZkTT8kT1G8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OZkTT8kT1G8",
       "url": "https://www.youtube.com/watch?v=OZkTT8kT1G8",
-      "duration": "PT86S"
+      "duration": "PT86S",
+      "uploadDate": "2021-03-01T13:00:03-08:00"
     }
   ]
 }

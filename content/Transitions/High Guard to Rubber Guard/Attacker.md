@@ -197,7 +197,8 @@ description: "Master the High Guard to Rubber Guard transition as the bottom pla
       "thumbnailUrl": "https://i.ytimg.com/vi/WliTCjEDA-8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WliTCjEDA-8",
       "url": "https://www.youtube.com/watch?v=WliTCjEDA-8",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2022-10-11T08:46:44-07:00"
     }
   ]
 }

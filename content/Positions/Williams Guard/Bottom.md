@@ -170,7 +170,8 @@ description: "Master Williams Guard Bottom in BJJ. Innovative shoulder lock guar
       "thumbnailUrl": "https://i.ytimg.com/vi/1Ceb4MC3foM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1Ceb4MC3foM",
       "url": "https://www.youtube.com/watch?v=1Ceb4MC3foM",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2018-11-18T16:40:41-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Williams Guard Bottom in BJJ. Innovative shoulder lock guar
       "thumbnailUrl": "https://i.ytimg.com/vi/9H9AoNHN8mU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9H9AoNHN8mU",
       "url": "https://www.youtube.com/watch?v=9H9AoNHN8mU",
-      "duration": "PT100S"
+      "duration": "PT100S",
+      "uploadDate": "2021-09-10T23:47:49-07:00"
     }
   ]
 }

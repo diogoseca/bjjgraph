@@ -185,7 +185,8 @@ description: "How to execute Guard Pull in BJJ. Attacking perspective with setup
       "thumbnailUrl": "https://i.ytimg.com/vi/nw8Psj0tm5k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nw8Psj0tm5k",
       "url": "https://www.youtube.com/watch?v=nw8Psj0tm5k",
-      "duration": "PT20S"
+      "duration": "PT20S",
+      "uploadDate": "2019-10-28T10:52:13-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Guard Pull in BJJ. Attacking perspective with setup
       "thumbnailUrl": "https://i.ytimg.com/vi/sWK9QdT0I_M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sWK9QdT0I_M",
       "url": "https://www.youtube.com/watch?v=sWK9QdT0I_M",
-      "duration": "PT36S"
+      "duration": "PT36S",
+      "uploadDate": "2018-03-08T01:10:22-08:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "How to execute Guard Pull in BJJ. Attacking perspective with setup
       "thumbnailUrl": "https://i.ytimg.com/vi/CI1w02grvCs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CI1w02grvCs",
       "url": "https://www.youtube.com/watch?v=CI1w02grvCs",
-      "duration": "PT44S"
+      "duration": "PT44S",
+      "uploadDate": "2022-12-18T23:02:34-08:00"
     }
   ]
 }

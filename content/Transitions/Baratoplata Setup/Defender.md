@@ -157,7 +157,8 @@ description: "How to defend against Baratoplata Setup in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/rx4XoCFWeq8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rx4XoCFWeq8",
       "url": "https://www.youtube.com/watch?v=rx4XoCFWeq8",
-      "duration": "PT74S"
+      "duration": "PT74S",
+      "uploadDate": "2023-06-21T17:15:21-07:00"
     }
   ]
 }

@@ -159,7 +159,8 @@ description: "Defend against the Bow and Arrow Choke from Seat Belt back control
       "thumbnailUrl": "https://i.ytimg.com/vi/gm5xJHibwZk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gm5xJHibwZk",
       "url": "https://www.youtube.com/watch?v=gm5xJHibwZk",
-      "duration": "PT20S"
+      "duration": "PT20S",
+      "uploadDate": "2014-03-22T15:28:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "Defend against the Bow and Arrow Choke from Seat Belt back control
       "thumbnailUrl": "https://i.ytimg.com/vi/Iz0aesx6cKk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Iz0aesx6cKk",
       "url": "https://www.youtube.com/watch?v=Iz0aesx6cKk",
-      "duration": "PT35S"
+      "duration": "PT35S",
+      "uploadDate": "2015-05-29T08:07:59-07:00"
     }
   ]
 }

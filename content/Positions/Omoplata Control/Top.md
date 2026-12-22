@@ -164,7 +164,8 @@ description: "Master Omoplata Control Top in BJJ. Dominant shoulder lock control
       "thumbnailUrl": "https://i.ytimg.com/vi/WdGe841yhsU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WdGe841yhsU",
       "url": "https://www.youtube.com/watch?v=WdGe841yhsU",
-      "duration": "PT101S"
+      "duration": "PT101S",
+      "uploadDate": "2021-06-01T10:06:01-07:00"
     }
   ]
 }

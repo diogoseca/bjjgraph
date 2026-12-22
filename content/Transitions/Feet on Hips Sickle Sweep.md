@@ -51,7 +51,8 @@ description: "Master the Feet on Hips Sickle Sweep in BJJ. Step-by-step guide to
       "thumbnailUrl": "https://i.ytimg.com/vi/MAfNPSnw9Nk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MAfNPSnw9Nk",
       "url": "https://www.youtube.com/watch?v=MAfNPSnw9Nk",
-      "duration": "PT34S"
+      "duration": "PT34S",
+      "uploadDate": "2017-07-01T11:23:55-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Feet on Hips Sickle Sweep in BJJ. Step-by-step guide to
       "thumbnailUrl": "https://i.ytimg.com/vi/liPOgAeOrko/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/liPOgAeOrko",
       "url": "https://www.youtube.com/watch?v=liPOgAeOrko",
-      "duration": "PT195S"
+      "duration": "PT195S",
+      "uploadDate": "2020-03-19T13:36:03-07:00"
     }
   ]
 }

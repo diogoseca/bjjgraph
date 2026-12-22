@@ -51,7 +51,8 @@ description: "Master the Bow and Arrow Choke from Rear Triangle in BJJ. Learn co
       "thumbnailUrl": "https://i.ytimg.com/vi/iNKRhe39iT0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iNKRhe39iT0",
       "url": "https://www.youtube.com/watch?v=iNKRhe39iT0",
-      "duration": "PT49S"
+      "duration": "PT49S",
+      "uploadDate": "2020-11-23T19:02:00-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Bow and Arrow Choke from Rear Triangle in BJJ. Learn co
       "thumbnailUrl": "https://i.ytimg.com/vi/R5LFNqtx1ps/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/R5LFNqtx1ps",
       "url": "https://www.youtube.com/watch?v=R5LFNqtx1ps",
-      "duration": "PT66S"
+      "duration": "PT66S",
+      "uploadDate": "2019-01-31T11:45:01-08:00"
     }
   ]
 }

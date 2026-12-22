@@ -173,7 +173,8 @@ description: "How to defend against Buggy Choke in BJJ. Recognition, escape path
       "thumbnailUrl": "https://i.ytimg.com/vi/6na3oiDkWek/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6na3oiDkWek",
       "url": "https://www.youtube.com/watch?v=6na3oiDkWek",
-      "duration": "PT81S"
+      "duration": "PT81S",
+      "uploadDate": "2023-03-03T20:51:35-08:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "How to defend against Buggy Choke in BJJ. Recognition, escape path
       "thumbnailUrl": "https://i.ytimg.com/vi/6VmI-HMAQso/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6VmI-HMAQso",
       "url": "https://www.youtube.com/watch?v=6VmI-HMAQso",
-      "duration": "PT238S"
+      "duration": "PT238S",
+      "uploadDate": "2021-06-24T08:00:02-07:00"
     }
   ]
 }

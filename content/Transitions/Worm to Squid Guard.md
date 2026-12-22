@@ -51,7 +51,8 @@ description: "Master the Worm to Squid Guard transition in BJJ. Complete guide t
       "thumbnailUrl": "https://i.ytimg.com/vi/fQTBObybYOI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fQTBObybYOI",
       "url": "https://www.youtube.com/watch?v=fQTBObybYOI",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2022-11-13T16:56:51-08:00"
     }
   ]
 }

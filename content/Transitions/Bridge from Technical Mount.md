@@ -51,7 +51,8 @@ description: "Master the bridge escape from technical mount in BJJ. Complete gui
       "thumbnailUrl": "https://i.ytimg.com/vi/flEsNMXs5qM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/flEsNMXs5qM?start=46",
       "url": "https://www.youtube.com/watch?v=flEsNMXs5qM",
-      "duration": "PT166S"
+      "duration": "PT166S",
+      "uploadDate": "2024-08-05T10:01:10-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the Rolling Kneebar Entry from Inverted Guard Guard. Dynami
       "thumbnailUrl": "https://i.ytimg.com/vi/NHyBpBC4apY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NHyBpBC4apY",
       "url": "https://www.youtube.com/watch?v=NHyBpBC4apY",
-      "duration": "PT138S"
+      "duration": "PT138S",
+      "uploadDate": "2021-08-18T13:24:55-07:00"
     }
   ]
 }

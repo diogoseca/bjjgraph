@@ -51,7 +51,8 @@ description: "Master the Inverted Lasso Sweep in BJJ. Complete guide to sweep me
       "thumbnailUrl": "https://i.ytimg.com/vi/G5tcck1GPiE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/G5tcck1GPiE",
       "url": "https://www.youtube.com/watch?v=G5tcck1GPiE",
-      "duration": "PT99S"
+      "duration": "PT99S",
+      "uploadDate": "2023-08-22T16:54:00-07:00"
     }
   ]
 }

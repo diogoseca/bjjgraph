@@ -51,7 +51,8 @@ description: "Master the bridge escape from Kesa Gatame in BJJ. Complete guide t
       "thumbnailUrl": "https://i.ytimg.com/vi/PfkG6R7bbeo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PfkG6R7bbeo",
       "url": "https://www.youtube.com/watch?v=PfkG6R7bbeo",
-      "duration": "PT171S"
+      "duration": "PT171S",
+      "uploadDate": "2018-11-08T09:46:07-08:00"
     }
   ]
 }

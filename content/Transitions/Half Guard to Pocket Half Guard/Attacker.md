@@ -191,7 +191,8 @@ description: "How to execute the Transition to Pocket Half Guard from Half Guard
       "thumbnailUrl": "https://i.ytimg.com/vi/A__mIUaNZfw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/A__mIUaNZfw",
       "url": "https://www.youtube.com/watch?v=A__mIUaNZfw",
-      "duration": "PT241S"
+      "duration": "PT241S",
+      "uploadDate": "2025-09-17T09:42:35-07:00"
     }
   ]
 }

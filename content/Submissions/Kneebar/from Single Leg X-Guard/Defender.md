@@ -159,7 +159,8 @@ description: "How to defend against the kneebar from Single Leg X-Guard in BJJ. 
       "thumbnailUrl": "https://i.ytimg.com/vi/HwU4-0-JBUM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HwU4-0-JBUM",
       "url": "https://www.youtube.com/watch?v=HwU4-0-JBUM",
-      "duration": "PT533S"
+      "duration": "PT533S",
+      "uploadDate": "2013-06-05T22:03:59-07:00"
     }
   ]
 }

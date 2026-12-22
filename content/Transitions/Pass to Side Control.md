@@ -51,7 +51,8 @@ description: "Master Pass to Side Control from 50-50 Guard in BJJ. Extract legs 
       "thumbnailUrl": "https://i.ytimg.com/vi/Q-ZBPkqGOgE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Q-ZBPkqGOgE",
       "url": "https://www.youtube.com/watch?v=Q-ZBPkqGOgE",
-      "duration": "PT134S"
+      "duration": "PT134S",
+      "uploadDate": "2022-09-27T08:43:06-07:00"
     }
   ]
 }

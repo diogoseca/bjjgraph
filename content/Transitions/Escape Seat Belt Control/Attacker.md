@@ -191,7 +191,8 @@ description: "Master the systematic seat belt escape from back control. Step-by-
       "thumbnailUrl": "https://i.ytimg.com/vi/_X1ZpmEswzI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_X1ZpmEswzI",
       "url": "https://www.youtube.com/watch?v=_X1ZpmEswzI",
-      "duration": "PT18S"
+      "duration": "PT18S",
+      "uploadDate": "2018-05-01T21:35:19-07:00"
     }
   ]
 }

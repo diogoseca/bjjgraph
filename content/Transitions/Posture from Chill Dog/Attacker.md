@@ -185,7 +185,8 @@ description: "Posture from Chill Dog (attacker): Keep the free hand available fo
       "thumbnailUrl": "https://i.ytimg.com/vi/8YvYkGr5FIU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8YvYkGr5FIU",
       "url": "https://www.youtube.com/watch?v=8YvYkGr5FIU",
-      "duration": "PT47S"
+      "duration": "PT47S",
+      "uploadDate": "2023-08-30T10:00:05-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Posture from Chill Dog (attacker): Keep the free hand available fo
       "thumbnailUrl": "https://i.ytimg.com/vi/rj3LRhRCtCA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rj3LRhRCtCA",
       "url": "https://www.youtube.com/watch?v=rj3LRhRCtCA",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2016-07-16T03:34:01-07:00"
     }
   ]
 }
