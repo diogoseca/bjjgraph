@@ -17,7 +17,10 @@ on:
       - "site/**"
       # PWA artifact, rendered Head and deploy-chain unit tests read these inputs.
       - "pwa/**"
-      - "branding/icon.svg"
+      - "branding/**"
+      - "source/quartz/static/icon*.png"
+      - "source/quartz/static/og-image.png"
+      - "source/quartz/static/og/**"
       - ".github/workflows/deploy.yaml"
       - ".github/workflows/deploy-dev.yaml"
       - "functions/**"

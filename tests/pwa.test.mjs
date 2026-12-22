@@ -1,4 +1,5 @@
 // Executes the real emitter, checker and Head; malformed/missing assets must go red.
+// The site's icons and share pictures too (v1.417.0): what the checked pages name must be there, at its size.
 // Workflow fixtures also prove that losing one deploy step or its configuration is red.
 // Not covered: live HTTPS headers/redirects, Play signing, device verification, offline
 // launch or a service worker. Phase 1 deliberately makes none of those claims.
@@ -45,19 +46,23 @@ function bad(result, pattern) {
 function head(slug) {
   return render(makeHead()({
     cfg: { locale: "en-US", baseUrl: "bjjgraph.org", theme: { cdnCaching: false } },
-    fileData: { slug, frontmatter: { title: "Fixture" } },
+    fileData: { slug, frontmatter: { title: "Fixture" }, schemas: [{ "@type": "WebPage", name: "Fixture" }] },
     externalResources: { css: [], js: [] },
   }));
 }
+const CATEGORIES = ["Learning", "Positions", "Principles", "Submissions", "Systems", "Transitions"];
 function fixture(t) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "pwa-test-"));
   t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
-  for (const slug of ["index", "Positions/Mount/Top", "404"]) {
+  for (const slug of ["index", "Positions/Mount/Top", "404", ...CATEGORIES.flatMap((c) => [`${c}/index`, `${c}/Fixture`])]) {
     const file = path.join(dir, `${slug}.html`);
     fs.mkdirSync(path.dirname(file), { recursive: true });
     fs.writeFileSync(file, head(slug));
   }
   fs.copyFileSync(path.join(ROOT, "source/quartz/static/_headers"), path.join(dir, "_headers"));
+  // the engine copies source/quartz/static to /static as it is
+  for (const file of fs.readdirSync(path.join(ROOT, "source/quartz/static")).filter((f) => /^(icon|og)/.test(f)))
+    fs.cpSync(path.join(ROOT, "source/quartz/static", file), path.join(dir, "static", file), { recursive: true });
   return dir;
 }
 
@@ -69,7 +74,7 @@ test("real Head resolves install metadata from root, category, deep, trailing sl
     ["404", "/missing/deep/path"], ["404", "/missing/deep/path/"],
   ]) {
     const html = head(slug);
-    for (const [rel, expected] of [["manifest", "/manifest.webmanifest"], ["apple-touch-icon", "/static/pwa/icon-192.png"]]) {
+    for (const [rel, expected] of [["manifest", "/manifest.webmanifest"], ["apple-touch-icon", "/apple-touch-icon.png"]]) {
       const links = [...html.matchAll(new RegExp(`<link rel="${rel}"[^>]*href="([^"]+)"`, "g"))];
       assert.equal(links.length, 1, `${slug} ${rel}`);
       assert.equal(new URL(links[0][1], `https://bjjgraph.org${route}`).href, `https://bjjgraph.org${expected}`, `${slug} ${route}`);
@@ -158,6 +163,39 @@ test("checker rejects absent assets, broken deep links, stale icons, bad DAL and
   bad(run("check_pwa.py", dir), /Stale or altered/);
 });
 
+// The four claims of the site's pictures, each with the change that breaks it. The checker is the one both deploys run on
+// the built site, so a red here is a deploy that stops.
+test("every address answers with the size its page declares; each category carries its own picture, and a missing one is red", (t) => {
+  const dir = fixture(t);
+  good(run("regenerate_pwa.py", dir));
+  assert.match(run("check_pwa.py", dir).stdout, /14 pictures on pages of 6 categories/);
+  const swap = (relative, from) => fs.copyFileSync(path.join(dir, from), path.join(dir, relative));
+  const icon = (n) => new RegExp(`static/icon${n}\\.png holds .* the page says`);
+  for (const [relative, mutate, error] of [
+    ...CATEGORIES.map((c) => [`static/og/${c.toLowerCase()}.jpg`, (f) => fs.rmSync(f), new RegExp(`${c}/index\\.html: names a picture the build does not hold.*og/${c.toLowerCase()}`)]),
+    ["static/og/positions.jpg", () => swap("static/og/positions.jpg", "static/icon.png"), /og\/positions\.jpg holds 256x256, the page says 1200x630/],
+    ["static/og-image.png", (f) => fs.rmSync(f), /index\.html: names a picture the build does not hold/],
+    ["static/icon-48.png", () => swap("static/icon-48.png", "static/icon-96.png"), icon("-48")],
+    ["static/icon-96.png", () => swap("static/icon-96.png", "static/icon-48.png"), icon("-96")],
+    ["static/icon-144.png", () => swap("static/icon-144.png", "static/icon-48.png"), icon("-144")],
+    ["static/icon.png", () => swap("static/icon.png", "static/icon-48.png"), icon("")],
+    ["apple-touch-icon.png", () => swap("apple-touch-icon.png", "static/pwa/icon-192.png"), /Stale or altered root icon/],
+    ["favicon.ico", (f) => fs.rmSync(f), /No such file/],
+    ["Systems/Fixture.html", (f) => fs.writeFileSync(f, fs.readFileSync(f, "utf8").replaceAll("og/systems.jpg", "og/positions.jpg")), /Systems\/Fixture\.html: must carry \/static\/og\/systems\.jpg/],
+    ["Learning/index.html", (f) => fs.writeFileSync(f, fs.readFileSync(f, "utf8").replaceAll("og/learning.jpg", "og-image.png")), /Learning\/index\.html: must carry/],
+    ["Principles/Fixture.html", (f) => fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace('"image":"https://bjjgraph.org/static/og/principles.jpg"', '"image":"x"')), /WebPage block carries x/],
+    ["404.html", (f) => fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace('"/favicon.ico"', '"favicon.ico"')), /must be root-absolute/],
+    ["index.html", (f) => fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("static/pwa/icon-512.png", "static/icon.png")), /icon\.png holds 256x256, the page says 512x512/],
+  ]) {
+    const file = path.join(dir, relative), original = fs.readFileSync(file);
+    mutate(file);
+    assert.ok(!fs.existsSync(file) || !fs.readFileSync(file).equals(original), `the mutant changed nothing: ${relative}`);
+    bad(run("check_pwa.py", dir), error);
+    fs.writeFileSync(file, original);
+  }
+  good(run("check_pwa.py", dir));
+});
+
 function chainError(workflow) {
   const steps = Object.values(workflow.jobs).flatMap(j => j.steps || []);
   const engine = steps.findIndex(s => /quartz build/.test(s.run || ""));
@@ -196,7 +234,7 @@ test("root and BOTH explicit deploy chains emit then validate; removal/reorderin
     }
   }
   const ci = yaml.load(fs.readFileSync(path.join(ROOT, ".github/workflows/ci-validate.yml"), "utf8"));
-  for (const input of ["pwa/**", "branding/icon.svg", ".github/workflows/deploy.yaml", ".github/workflows/deploy-dev.yaml"]) {
+  for (const input of ["pwa/**", "branding/**", "source/quartz/static/icon*.png", "source/quartz/static/og-image.png", "source/quartz/static/og/**", ".github/workflows/deploy.yaml", ".github/workflows/deploy-dev.yaml"]) {
     assert.ok(ci.on.pull_request.paths.includes(input), input);
   }
 });

@@ -28963,6 +28963,30 @@ Retired with their code: the bar rows of `neural_app_mutants.mjs` (`winbar-hidde
 > 2. "`winbar-retired.spec.ts` (renamed from `winbar-states.spec.ts`, whose state drivers it keeps)": one was dropped and not named, "a landing with its card and its moves put away". It is back since v1.416.1, at both sizes.
 > 3. "A deadline re-armed for ever, or a hand that never settles, is red at that wait": in v1.415.0 only for a deadline never further off than the window and a quarter second (1.25 to 1.75 s). A map that woke itself every 2 s for ever passed. True since v1.416.1 for any period up to 5 s, in that spec's first test.
 
+## v1.417.0 — The site's own mark, and a share picture for each category (ICONS part 1; the orchestrator's brief, 22 Dec 2026)
+
+**The mark** replaces the cube everywhere a browser, a phone or a search engine shows an icon: the player's avatar holding one place of the map (Side Control, Bottom: its red seat with every link that leaves it lit) and a white belt tied round it. It is not a second drawing of anything. The map is the app's own `ingest()` and `draw()`, recorded in Node and painted with cairo; the belt is `NG_BELT_KNOT`. Under a 96 px disc 378 links are noise, so the small sizes draw the strongest 6 to 12 by their true direction.
+
+| address | what |
+|---|---|
+| `/favicon.ico` (new) | 16, 32 and 48 in one file |
+| `/static/icon.png` | 256, at the address it always had: search engines ask for a favicon URL that stays |
+| `/static/icon-48.png`, `-96`, `-144` (new) | the same, by size |
+| `/apple-touch-icon.png` (new) | 180, on the app's ground (it was the 192 install icon) |
+| `/static/pwa/icon-192.png`, `-512`, `-maskable-512` | same names, so `pwa/manifest.json` does not move |
+| `/static/og-image.png` | the site's share picture, 1200 x 630 |
+| `/static/og/<category>.jpg` (new, six) | one share picture for each category, no counts on any |
+
+**The head** (`Head.tsx`). A page under one of the six categories carries its category's picture; the home page, `/l/<code>` (which copies the home page's head) and the rest carry the site's. The size tags are the right ones now: `og:image:width` and `og:image:height`, 1200 and 630, where `og:width` 1200 and `og:height` 675 named no property of the protocol and a height no picture had. `Organization.logo` is the 512 px tile, because a logo is shown on white. The page's own JSON-LD block (`WebPage`, `Article` or `CollectionPage`) gains `image`, the same picture, unless it brings one.
+
+**The drawer's head** wears the mark at 32 px in place of a 22 px inline drawing. `neural.js` 261,520 to 261,453 B gzip, 67 B less (both built from clean folders, against v1.416.1). `loading="lazy"` keeps the picture out of the first download: at 390 x 631 and 1440 x 900 nothing under `/static/icon` was asked for before the drawer opened, one request came after, and the row stayed 44 px high. `margin:0` undoes `base.scss`'s bare `img` rule.
+
+**The renderer is a maintainer's tool**, not a build step (`scripts/render_brand_marks.py` and `.mjs`; `render_pwa_icons.py`, the cube's masters and the unlinked `dice-icon.svg` are gone). It stops on a canvas call it does not know, on a knot whose classes it does not style, and when the lit links do not start at the seat's orb: the app of v1.416.1 draws them 5.1 map units off (its active-edges pass reads the stored `y`, where every orb stands at `LY(n)`), and the renderer refuses it. The committed files were drawn from a copy of the app with that pass repaired. Every file with an approved drawing was compared with it: the three favicon sizes are equal to the pixel, the larger PNGs within 4 levels of 255, the JPEGs within 15. The 96, 144 and 256 px icons had none and were looked at.
+
+**Gates.** `validate:pwa`, which both deploys already run on the built site, opens every icon, logo and share picture named by the home page, the 404 and two pages of each category, reads the pixel size from the file's own bytes and compares it with what the page declares: 14 addresses. The categories are read from `content/`, so a seventh folder with no picture is red. `tests/pwa.test.mjs` breaks each of those once (19 changes, all red). `tests/brand_marks.test.mjs` holds the 18 committed files to `branding/marks.json` by hash and size, and goes red when the knot moves. Twelve more mutants, all killed, are in the two files' own terms: a byte of an icon, the knot's name, an ICO of two sizes, a category out of the head's list, `lazy` off the drawer's mark, the 675, the block's `image`, the logo, the root icons not emitted, one category's picture under another's name.
+
+**Not covered.** How a chat app crops or recompresses a picture, and how a tab bar draws the icon. A committed picture does not follow the map: after a content change its links are a few behind until somebody draws it again.
+
 ## v1.416.1 — What the reader of the bar's retirement found (WINBAR-F; the orchestrator's brief, 22 Dec 2026)
 
 Tests, one probe and the docs; no app code, so no bundle, no app row and no payload figure moves. PR #576 merged as it stood: its independent reader found nothing a player would see break, and two tests that had lost strength with the bar.
