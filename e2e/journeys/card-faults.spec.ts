@@ -547,7 +547,12 @@ test.describe("F1, more, 1440x900", () => {
 
 /** a press on a control the player would scroll to first */
 async function reach(page: Page, selector: string, what: string, touch: boolean) {
-  await page.evaluate((sel) => document.querySelector(sel)?.scrollIntoView({ block: "center" }), selector)
+  // opening a row scrolls the list once, one frame later (`_scrollFocusedDeck`; 158 px on the phone): a point measured before that
+  // frame is not where the control stands when the press lands (CI, two tests red), so the frame passes first
+  await page.evaluate(async (sel) => {
+    for (let i = 0; i < 2; i++) await new Promise((r) => requestAnimationFrame(r))
+    document.querySelector(sel)?.scrollIntoView({ block: "center" })
+  }, selector)
   await press(page, selector, what, touch)
 }
 /** a finger drawn 120 px across the open card, as a player swipes: left is the next card, right the one before */
