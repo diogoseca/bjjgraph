@@ -51,7 +51,8 @@ description: "Master Sasae Tsurikomi Ashi for BJJ. Complete guide to this judo f
       "thumbnailUrl": "https://i.ytimg.com/vi/CnQcCKjqiic/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CnQcCKjqiic",
       "url": "https://www.youtube.com/watch?v=CnQcCKjqiic",
-      "duration": "PT137S"
+      "duration": "PT137S",
+      "uploadDate": "2024-07-31T16:12:05-07:00"
     }
   ]
 }

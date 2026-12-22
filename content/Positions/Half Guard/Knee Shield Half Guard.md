@@ -51,7 +51,8 @@ description: "Master Knee Shield Half Guard in BJJ. Strategic guide covering set
       "thumbnailUrl": "https://i.ytimg.com/vi/q_ND-09HiWg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/q_ND-09HiWg",
       "url": "https://www.youtube.com/watch?v=q_ND-09HiWg",
-      "duration": "PT263S"
+      "duration": "PT263S",
+      "uploadDate": "2017-03-02T16:04:10-08:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "Prevent the Elbow Escape from 3-4 Mount as the top player. Learn t
       "thumbnailUrl": "https://i.ytimg.com/vi/iS017eyM0eQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iS017eyM0eQ",
       "url": "https://www.youtube.com/watch?v=iS017eyM0eQ",
-      "duration": "PT264S"
+      "duration": "PT264S",
+      "uploadDate": "2022-08-18T06:43:37-07:00"
     }
   ]
 }

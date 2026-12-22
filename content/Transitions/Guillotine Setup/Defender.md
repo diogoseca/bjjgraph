@@ -165,7 +165,8 @@ description: "How to defend against Guillotine Setup in BJJ. Recognition cues, d
       "thumbnailUrl": "https://i.ytimg.com/vi/Qb8gtundzPg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Qb8gtundzPg",
       "url": "https://www.youtube.com/watch?v=Qb8gtundzPg",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2018-06-27T10:59:35-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Guillotine Setup in BJJ. Recognition cues, d
       "thumbnailUrl": "https://i.ytimg.com/vi/lV4cgzaVhb8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lV4cgzaVhb8",
       "url": "https://www.youtube.com/watch?v=lV4cgzaVhb8",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2022-02-20T19:39:30-08:00"
     }
   ]
 }

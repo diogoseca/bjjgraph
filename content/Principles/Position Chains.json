@@ -438,6 +438,7 @@
   "clips": [
     {
       "id": "gtHMHpP3sd4",
+      "upload_date": "2026-02-12T15:25:38-08:00",
       "title": "Transitioning into mount",
       "by": "Stephan Kesting",
       "vertical": true,
@@ -446,6 +447,7 @@
     },
     {
       "id": "X0pxgQGcvgI",
+      "upload_date": "2020-04-11T14:13:23-07:00",
       "title": "Combinations and sequencing techniques",
       "by": "Marcelo Garcia",
       "vertical": false,
@@ -455,6 +457,7 @@
     },
     {
       "id": "JDpqQJdktq4",
+      "upload_date": "2018-08-02T15:00:02-07:00",
       "title": "How to develop your own submission chains",
       "by": "Nick Albin",
       "vertical": false,
@@ -464,6 +467,7 @@
     },
     {
       "id": "e3NL2SQZPV0",
+      "upload_date": "2022-08-19T11:25:33-07:00",
       "title": "Seven-submission flow chain",
       "by": "Johnny Jitsu",
       "vertical": false,

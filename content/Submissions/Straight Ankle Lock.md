@@ -51,7 +51,8 @@ description: "Master the Straight Ankle Lock in BJJ. Complete guide with safety 
       "thumbnailUrl": "https://i.ytimg.com/vi/-VpByetjzqs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-VpByetjzqs",
       "url": "https://www.youtube.com/watch?v=-VpByetjzqs",
-      "duration": "PT84S"
+      "duration": "PT84S",
+      "uploadDate": "2021-11-10T03:00:00-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Straight Ankle Lock in BJJ. Complete guide with safety 
       "thumbnailUrl": "https://i.ytimg.com/vi/PsyAVXfRhyY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PsyAVXfRhyY",
       "url": "https://www.youtube.com/watch?v=PsyAVXfRhyY",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2022-06-06T00:27:33-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Straight Ankle Lock in BJJ. Complete guide with safety 
       "thumbnailUrl": "https://i.ytimg.com/vi/GVwnRuiKk-Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GVwnRuiKk-Y",
       "url": "https://www.youtube.com/watch?v=GVwnRuiKk-Y",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2023-09-18T09:15:00-07:00"
     }
   ]
 }

@@ -185,7 +185,8 @@ description: "How to execute the Overhook Sweep from closed guard in BJJ. Step-b
       "thumbnailUrl": "https://i.ytimg.com/vi/QPL5y0hIVV4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QPL5y0hIVV4",
       "url": "https://www.youtube.com/watch?v=QPL5y0hIVV4",
-      "duration": "PT17S"
+      "duration": "PT17S",
+      "uploadDate": "2021-05-25T13:08:41-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute the Overhook Sweep from closed guard in BJJ. Step-b
       "thumbnailUrl": "https://i.ytimg.com/vi/SONTST7yTT8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SONTST7yTT8",
       "url": "https://www.youtube.com/watch?v=SONTST7yTT8",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2021-07-05T09:57:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "How to execute the Overhook Sweep from closed guard in BJJ. Step-b
       "thumbnailUrl": "https://i.ytimg.com/vi/T_SZtIWwoik/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/T_SZtIWwoik",
       "url": "https://www.youtube.com/watch?v=T_SZtIWwoik",
-      "duration": "PT162S"
+      "duration": "PT162S",
+      "uploadDate": "2022-09-19T06:11:37-07:00"
     }
   ]
 }

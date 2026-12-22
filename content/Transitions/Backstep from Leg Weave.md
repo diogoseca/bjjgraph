@@ -51,7 +51,8 @@ description: "Backstep from Leg Weave uses the passer's woven arm and upper-body
       "thumbnailUrl": "https://i.ytimg.com/vi/y06sw8BX8Wg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/y06sw8BX8Wg?start=27",
       "url": "https://www.youtube.com/watch?v=y06sw8BX8Wg",
-      "duration": "PT278S"
+      "duration": "PT278S",
+      "uploadDate": "2016-10-25T12:08:10-07:00"
     }
   ]
 }

@@ -191,7 +191,8 @@ description: "Step-by-step guide to finishing the arm triangle from high mount. 
       "thumbnailUrl": "https://i.ytimg.com/vi/A1yTocyGrxw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/A1yTocyGrxw?start=6",
       "url": "https://www.youtube.com/watch?v=A1yTocyGrxw",
-      "duration": "PT517S"
+      "duration": "PT517S",
+      "uploadDate": "2026-06-27T12:00:36-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Step-by-step guide to finishing the arm triangle from high mount. 
       "thumbnailUrl": "https://i.ytimg.com/vi/wrZCRBlAB3Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wrZCRBlAB3Y",
       "url": "https://www.youtube.com/watch?v=wrZCRBlAB3Y",
-      "duration": "PT265S"
+      "duration": "PT265S",
+      "uploadDate": "2021-09-22T06:00:36-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Step-by-step guide to finishing the arm triangle from high mount. 
       "thumbnailUrl": "https://i.ytimg.com/vi/YHCZ7SHep5k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YHCZ7SHep5k",
       "url": "https://www.youtube.com/watch?v=YHCZ7SHep5k",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2023-09-11T22:35:36-07:00"
     }
   ]
 }

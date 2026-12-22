@@ -165,7 +165,8 @@ description: "How to defend against Morote Seoi Nage in BJJ. Recognition cues, d
       "thumbnailUrl": "https://i.ytimg.com/vi/qEE09xFbu8I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qEE09xFbu8I",
       "url": "https://www.youtube.com/watch?v=qEE09xFbu8I",
-      "duration": "PT28S"
+      "duration": "PT28S",
+      "uploadDate": "2022-12-29T13:46:31-08:00"
     }
   ]
 }

@@ -197,7 +197,8 @@ description: "Master the Knee Through from Quarter Guard attack. Step-by-step gu
       "thumbnailUrl": "https://i.ytimg.com/vi/bWYpnOWXuzk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bWYpnOWXuzk?start=65",
       "url": "https://www.youtube.com/watch?v=bWYpnOWXuzk",
-      "duration": "PT186S"
+      "duration": "PT186S",
+      "uploadDate": "2023-03-07T19:04:44-08:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "Master the Knee Through from Quarter Guard attack. Step-by-step gu
       "thumbnailUrl": "https://i.ytimg.com/vi/MHkLdz5_qsw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MHkLdz5_qsw",
       "url": "https://www.youtube.com/watch?v=MHkLdz5_qsw",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2019-08-21T21:23:28-07:00"
     }
   ]
 }

@@ -197,7 +197,8 @@ description: "Complete guide to executing the Honey Hole to Saddle transition. L
       "thumbnailUrl": "https://i.ytimg.com/vi/5hhSK86xBFc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5hhSK86xBFc",
       "url": "https://www.youtube.com/watch?v=5hhSK86xBFc",
-      "duration": "PT259S"
+      "duration": "PT259S",
+      "uploadDate": "2023-03-25T02:00:03-07:00"
     }
   ]
 }

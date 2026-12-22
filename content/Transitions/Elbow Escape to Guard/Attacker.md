@@ -185,7 +185,8 @@ description: "How to execute Elbow Escape to Guard in BJJ. Step-by-step attackin
       "thumbnailUrl": "https://i.ytimg.com/vi/myIsFYohrNA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/myIsFYohrNA",
       "url": "https://www.youtube.com/watch?v=myIsFYohrNA",
-      "duration": "PT32S"
+      "duration": "PT32S",
+      "uploadDate": "2012-11-15T09:38:31-08:00"
     }
   ]
 }

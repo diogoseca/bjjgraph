@@ -191,7 +191,8 @@ description: "Execute the complete bridge-and-roll reversal from scarf hold bott
       "thumbnailUrl": "https://i.ytimg.com/vi/NBBNLMCFvWM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NBBNLMCFvWM",
       "url": "https://www.youtube.com/watch?v=NBBNLMCFvWM",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2021-10-06T03:09:17-07:00"
     }
   ]
 }

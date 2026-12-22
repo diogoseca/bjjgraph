@@ -51,7 +51,8 @@ description: "Learn Anaconda from Turtle in BJJ. Step-by-step execution from Tur
       "thumbnailUrl": "https://i.ytimg.com/vi/Euk9ztoKs-k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Euk9ztoKs-k",
       "url": "https://www.youtube.com/watch?v=Euk9ztoKs-k",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2020-04-26T16:16:01-07:00"
     }
   ]
 }

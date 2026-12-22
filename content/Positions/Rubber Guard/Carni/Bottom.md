@@ -152,7 +152,8 @@ description: "Carni bottom perspective: Use the guard and shoulder connection to
       "thumbnailUrl": "https://i.ytimg.com/vi/EMyodFAwXZk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EMyodFAwXZk",
       "url": "https://www.youtube.com/watch?v=EMyodFAwXZk",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2016-07-01T06:00:01-07:00"
     }
   ]
 }

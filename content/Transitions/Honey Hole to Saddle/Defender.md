@@ -165,7 +165,8 @@ description: "Complete guide to defending the Honey Hole to Saddle transition. L
       "thumbnailUrl": "https://i.ytimg.com/vi/8D4EFJ3kG9w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8D4EFJ3kG9w",
       "url": "https://www.youtube.com/watch?v=8D4EFJ3kG9w",
-      "duration": "PT200S"
+      "duration": "PT200S",
+      "uploadDate": "2019-05-13T12:31:03-07:00"
     }
   ]
 }

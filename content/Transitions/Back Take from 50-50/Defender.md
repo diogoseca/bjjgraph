@@ -165,7 +165,8 @@ description: "How to defend against Back Take from 50-50 in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/3rTUggUmhBk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3rTUggUmhBk",
       "url": "https://www.youtube.com/watch?v=3rTUggUmhBk",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2023-04-16T18:45:37-07:00"
     }
   ]
 }

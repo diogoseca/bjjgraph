@@ -159,7 +159,8 @@ description: "Defend the Ezekiel Choke from closed guard bottom. Recognize sleev
       "thumbnailUrl": "https://i.ytimg.com/vi/9J9JTB17-Sk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9J9JTB17-Sk",
       "url": "https://www.youtube.com/watch?v=9J9JTB17-Sk",
-      "duration": "PT135S"
+      "duration": "PT135S",
+      "uploadDate": "2018-01-15T15:26:16-08:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "Defend the Ezekiel Choke from closed guard bottom. Recognize sleev
       "thumbnailUrl": "https://i.ytimg.com/vi/AaZPuF7ppY8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AaZPuF7ppY8",
       "url": "https://www.youtube.com/watch?v=AaZPuF7ppY8",
-      "duration": "PT176S"
+      "duration": "PT176S",
+      "uploadDate": "2013-11-06T16:45:49-08:00"
     }
   ]
 }

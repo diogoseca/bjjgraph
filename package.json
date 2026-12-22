@@ -42,6 +42,8 @@
     "validate:affiliate": "python3 scripts/check_affiliate_surface.py",
     "validate:no-names": "python3 scripts/check_no_names.py",
     "validate:no-names:built": "python3 scripts/check_no_names.py --built",
+    "validate:video-items": "python3 scripts/check_video_items.py",
+    "validate:video-items:built": "python3 scripts/check_video_items.py --built",
     "validate:raw-wikilinks": "python3 scripts/check_raw_wikilinks.py",
     "validate:analytics:nokey": "node scripts/check_analytics_nokey.mjs",
     "validate:analytics": "python3 scripts/check_analytics_surface.py",

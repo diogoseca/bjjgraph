@@ -185,7 +185,8 @@ description: "How to execute Kneebar from Guard in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/AdsspiCkSMg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AdsspiCkSMg?start=13",
       "url": "https://www.youtube.com/watch?v=AdsspiCkSMg",
-      "duration": "PT84S"
+      "duration": "PT84S",
+      "uploadDate": "2017-08-03T07:00:00-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Kneebar from Guard in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/12rNXPlqVXo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/12rNXPlqVXo",
       "url": "https://www.youtube.com/watch?v=12rNXPlqVXo",
-      "duration": "PT20S"
+      "duration": "PT20S",
+      "uploadDate": "2023-01-31T06:52:37-08:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "How to execute Kneebar from Guard in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/HQSxxYL1Aew/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HQSxxYL1Aew",
       "url": "https://www.youtube.com/watch?v=HQSxxYL1Aew",
-      "duration": "PT26S"
+      "duration": "PT26S",
+      "uploadDate": "2021-10-22T20:55:48-07:00"
     }
   ]
 }

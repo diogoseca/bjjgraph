@@ -170,7 +170,8 @@ description: "Attacking perspective in reversed leg entanglement. Master control
       "thumbnailUrl": "https://i.ytimg.com/vi/UDqDce6ydrM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UDqDce6ydrM",
       "url": "https://www.youtube.com/watch?v=UDqDce6ydrM",
-      "duration": "PT1219S"
+      "duration": "PT1219S",
+      "uploadDate": "2022-01-15T16:55:10-08:00"
     }
   ]
 }

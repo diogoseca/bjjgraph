@@ -191,7 +191,8 @@ description: "Master the guard pull from clinch as the attacker. Step-by-step gr
       "thumbnailUrl": "https://i.ytimg.com/vi/2RxcGbEFS_s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2RxcGbEFS_s",
       "url": "https://www.youtube.com/watch?v=2RxcGbEFS_s",
-      "duration": "PT26S"
+      "duration": "PT26S",
+      "uploadDate": "2021-09-04T23:11:46-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Master the guard pull from clinch as the attacker. Step-by-step gr
       "thumbnailUrl": "https://i.ytimg.com/vi/c9zYACjPEWo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/c9zYACjPEWo",
       "url": "https://www.youtube.com/watch?v=c9zYACjPEWo",
-      "duration": "PT53S"
+      "duration": "PT53S",
+      "uploadDate": "2021-01-06T09:24:40-08:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Master the guard pull from clinch as the attacker. Step-by-step gr
       "thumbnailUrl": "https://i.ytimg.com/vi/q_PpBsX4lCc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/q_PpBsX4lCc",
       "url": "https://www.youtube.com/watch?v=q_PpBsX4lCc",
-      "duration": "PT76S"
+      "duration": "PT76S",
+      "uploadDate": "2022-09-29T13:28:09-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master sweeps against Combat Base in BJJ. Complete guide to exploi
       "thumbnailUrl": "https://i.ytimg.com/vi/Ge4PxqkgVN4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ge4PxqkgVN4?start=28",
       "url": "https://www.youtube.com/watch?v=Ge4PxqkgVN4",
-      "duration": "PT205S"
+      "duration": "PT205S",
+      "uploadDate": "2022-06-27T09:00:14-07:00"
     }
   ]
 }

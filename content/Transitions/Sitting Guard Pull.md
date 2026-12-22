@@ -51,7 +51,8 @@ description: "Learn the Sitting Guard Pull in BJJ. Step-by-step guide to safely 
       "thumbnailUrl": "https://i.ytimg.com/vi/YPg7dUaYsBI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YPg7dUaYsBI",
       "url": "https://www.youtube.com/watch?v=YPg7dUaYsBI",
-      "duration": "PT225S"
+      "duration": "PT225S",
+      "uploadDate": "2022-12-14T16:00:08-08:00"
     }
   ]
 }

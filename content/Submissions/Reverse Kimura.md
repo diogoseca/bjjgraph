@@ -51,7 +51,8 @@ description: "Master Reverse Kimura in BJJ. Complete guide with safety protocols
       "thumbnailUrl": "https://i.ytimg.com/vi/8tW1t_KO1T4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8tW1t_KO1T4",
       "url": "https://www.youtube.com/watch?v=8tW1t_KO1T4",
-      "duration": "PT69S"
+      "duration": "PT69S",
+      "uploadDate": "2020-09-19T13:03:47-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Reverse Kimura in BJJ. Complete guide with safety protocols
       "thumbnailUrl": "https://i.ytimg.com/vi/dw9YtuvroXI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dw9YtuvroXI",
       "url": "https://www.youtube.com/watch?v=dw9YtuvroXI",
-      "duration": "PT27S"
+      "duration": "PT27S",
+      "uploadDate": "2020-04-12T19:59:25-07:00"
     }
   ]
 }

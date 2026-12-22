@@ -157,7 +157,8 @@ description: "Complete guide to defending the Knee Slide from Combat Base. Early
       "thumbnailUrl": "https://i.ytimg.com/vi/rP8SOouke1s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rP8SOouke1s",
       "url": "https://www.youtube.com/watch?v=rP8SOouke1s",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2019-10-24T08:18:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Complete guide to defending the Knee Slide from Combat Base. Early
       "thumbnailUrl": "https://i.ytimg.com/vi/yiIHeo7NgsE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yiIHeo7NgsE",
       "url": "https://www.youtube.com/watch?v=yiIHeo7NgsE",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2020-02-19T18:15:49-08:00"
     }
   ]
 }

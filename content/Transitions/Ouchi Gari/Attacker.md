@@ -192,7 +192,8 @@ description: "How to execute Ouchi Gari in BJJ. Attacking perspective with setup
       "thumbnailUrl": "https://i.ytimg.com/vi/I3BWf1ZoIuc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/I3BWf1ZoIuc?start=3",
       "url": "https://www.youtube.com/watch?v=I3BWf1ZoIuc",
-      "duration": "PT130S"
+      "duration": "PT130S",
+      "uploadDate": "2017-12-21T05:00:05-08:00"
     }
   ]
 }

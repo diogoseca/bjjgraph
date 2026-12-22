@@ -172,7 +172,8 @@ description: "Master escaping Side Control Bottom in BJJ. Systematic defensive f
       "thumbnailUrl": "https://i.ytimg.com/vi/mBFVriM0ojQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mBFVriM0ojQ",
       "url": "https://www.youtube.com/watch?v=mBFVriM0ojQ",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2023-09-20T21:00:32-07:00"
     },
     {
       "@type": "VideoObject",
@@ -182,7 +183,8 @@ description: "Master escaping Side Control Bottom in BJJ. Systematic defensive f
       "thumbnailUrl": "https://i.ytimg.com/vi/Zw_QEoWDvcw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Zw_QEoWDvcw",
       "url": "https://www.youtube.com/watch?v=Zw_QEoWDvcw",
-      "duration": "PT82S"
+      "duration": "PT82S",
+      "uploadDate": "2020-07-07T13:51:57-07:00"
     },
     {
       "@type": "VideoObject",
@@ -192,7 +194,8 @@ description: "Master escaping Side Control Bottom in BJJ. Systematic defensive f
       "thumbnailUrl": "https://i.ytimg.com/vi/TPkmg7qRcSc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TPkmg7qRcSc",
       "url": "https://www.youtube.com/watch?v=TPkmg7qRcSc",
-      "duration": "PT127S"
+      "duration": "PT127S",
+      "uploadDate": "2021-12-09T13:02:17-08:00"
     }
   ]
 }

@@ -185,7 +185,8 @@ description: "How to execute Leg Drag to Mount in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/E9jOTgIHX9I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/E9jOTgIHX9I",
       "url": "https://www.youtube.com/watch?v=E9jOTgIHX9I",
-      "duration": "PT290S"
+      "duration": "PT290S",
+      "uploadDate": "2020-02-03T15:31:52-08:00"
     }
   ]
 }

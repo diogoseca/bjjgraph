@@ -185,7 +185,8 @@ description: "How to execute Open Guard to Deep Half in BJJ. Attacking perspecti
       "thumbnailUrl": "https://i.ytimg.com/vi/fwDc07B1UTQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fwDc07B1UTQ?start=57",
       "url": "https://www.youtube.com/watch?v=fwDc07B1UTQ",
-      "duration": "PT142S"
+      "duration": "PT142S",
+      "uploadDate": "2023-08-25T08:00:07-07:00"
     }
   ]
 }

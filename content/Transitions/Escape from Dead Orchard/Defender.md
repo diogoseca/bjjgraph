@@ -166,7 +166,8 @@ description: "Escape from Dead Orchard (defender): Treat a high leg triangle con
       "thumbnailUrl": "https://i.ytimg.com/vi/VVjEXr-X3hg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VVjEXr-X3hg",
       "url": "https://www.youtube.com/watch?v=VVjEXr-X3hg",
-      "duration": "PT183S"
+      "duration": "PT183S",
+      "uploadDate": "2024-03-01T07:52:21-08:00"
     },
     {
       "@type": "VideoObject",
@@ -176,7 +177,8 @@ description: "Escape from Dead Orchard (defender): Treat a high leg triangle con
       "thumbnailUrl": "https://i.ytimg.com/vi/IL04RCsCrac/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IL04RCsCrac",
       "url": "https://www.youtube.com/watch?v=IL04RCsCrac",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-08-28T04:00:07-07:00"
     }
   ]
 }

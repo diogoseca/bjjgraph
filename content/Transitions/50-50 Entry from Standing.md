@@ -51,7 +51,8 @@ description: "Master the 50-50 Entry from Standing in BJJ. Step-by-step executio
       "thumbnailUrl": "https://i.ytimg.com/vi/hTHrjyV62nU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hTHrjyV62nU",
       "url": "https://www.youtube.com/watch?v=hTHrjyV62nU",
-      "duration": "PT84S"
+      "duration": "PT84S",
+      "uploadDate": "2010-05-22T09:50:32-07:00"
     }
   ]
 }

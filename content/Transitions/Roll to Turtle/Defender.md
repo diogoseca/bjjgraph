@@ -165,7 +165,8 @@ description: "How to defend against Roll to Turtle in BJJ. Recognition cues, cou
       "thumbnailUrl": "https://i.ytimg.com/vi/O3VaYxTRXrs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/O3VaYxTRXrs",
       "url": "https://www.youtube.com/watch?v=O3VaYxTRXrs",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2015-04-20T16:15:56-07:00"
     }
   ]
 }

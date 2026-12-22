@@ -191,7 +191,8 @@ description: "Complete guide to executing the Bodylock Pass from Seated Guard. S
       "thumbnailUrl": "https://i.ytimg.com/vi/nqFlswgRLnE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nqFlswgRLnE",
       "url": "https://www.youtube.com/watch?v=nqFlswgRLnE",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2023-08-12T09:21:15-07:00"
     }
   ]
 }

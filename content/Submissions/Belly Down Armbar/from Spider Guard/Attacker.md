@@ -185,7 +185,8 @@ description: "Learn to execute the belly down armbar finish from Spider Guard. S
       "thumbnailUrl": "https://i.ytimg.com/vi/CqiU-5v9JX0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CqiU-5v9JX0",
       "url": "https://www.youtube.com/watch?v=CqiU-5v9JX0",
-      "duration": "PT270S"
+      "duration": "PT270S",
+      "uploadDate": "2023-02-11T09:15:25-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Learn to execute the belly down armbar finish from Spider Guard. S
       "thumbnailUrl": "https://i.ytimg.com/vi/HiHDLJkQgBA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HiHDLJkQgBA",
       "url": "https://www.youtube.com/watch?v=HiHDLJkQgBA",
-      "duration": "PT296S"
+      "duration": "PT296S",
+      "uploadDate": "2017-11-07T12:46:15-08:00"
     }
   ]
 }

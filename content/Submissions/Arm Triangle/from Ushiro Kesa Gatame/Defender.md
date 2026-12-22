@@ -165,7 +165,8 @@ description: "Learn to defend the Arm Triangle from Ushiro Kesa Gatame. Recogniz
       "thumbnailUrl": "https://i.ytimg.com/vi/Jxd9UkmU5Co/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Jxd9UkmU5Co?start=35",
       "url": "https://www.youtube.com/watch?v=Jxd9UkmU5Co",
-      "duration": "PT82S"
+      "duration": "PT82S",
+      "uploadDate": "2023-09-10T14:59:43-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Learn to defend the Arm Triangle from Ushiro Kesa Gatame. Recogniz
       "thumbnailUrl": "https://i.ytimg.com/vi/D2vkZGTD78I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/D2vkZGTD78I",
       "url": "https://www.youtube.com/watch?v=D2vkZGTD78I",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2020-12-23T19:30:06-08:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Learn to defend the Arm Triangle from Ushiro Kesa Gatame. Recogniz
       "thumbnailUrl": "https://i.ytimg.com/vi/CmXniIPFMhU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CmXniIPFMhU",
       "url": "https://www.youtube.com/watch?v=CmXniIPFMhU",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2020-09-25T08:05:13-07:00"
     }
   ]
 }

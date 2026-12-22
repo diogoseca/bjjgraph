@@ -170,7 +170,8 @@ description: "Master Single Leg X-Guard Top in BJJ. Control, pass, and attack fr
       "thumbnailUrl": "https://i.ytimg.com/vi/AQbJMBiWYfU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AQbJMBiWYfU",
       "url": "https://www.youtube.com/watch?v=AQbJMBiWYfU",
-      "duration": "PT140S"
+      "duration": "PT140S",
+      "uploadDate": "2022-09-22T05:49:52-07:00"
     }
   ]
 }

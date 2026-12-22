@@ -157,7 +157,8 @@ description: "Complete defensive guide against the Americana from Ushiro Kesa Ga
       "thumbnailUrl": "https://i.ytimg.com/vi/qfoEZtys84k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qfoEZtys84k",
       "url": "https://www.youtube.com/watch?v=qfoEZtys84k",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2018-10-24T21:15:26-07:00"
     }
   ]
 }

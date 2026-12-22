@@ -165,7 +165,8 @@ description: "How to defend against the Over-Under Pass in BJJ. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/oWFZS5L73do/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oWFZS5L73do?start=12",
       "url": "https://www.youtube.com/watch?v=oWFZS5L73do",
-      "duration": "PT234S"
+      "duration": "PT234S",
+      "uploadDate": "2021-02-11T01:57:26-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against the Over-Under Pass in BJJ. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/RonrS17I1mA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RonrS17I1mA",
       "url": "https://www.youtube.com/watch?v=RonrS17I1mA",
-      "duration": "PT141S"
+      "duration": "PT141S",
+      "uploadDate": "2020-03-10T11:30:29-07:00"
     }
   ]
 }

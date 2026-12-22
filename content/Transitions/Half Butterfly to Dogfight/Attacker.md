@@ -191,7 +191,8 @@ description: "Master executing the Half Butterfly to Dogfight transition. Comple
       "thumbnailUrl": "https://i.ytimg.com/vi/xl67taBKp3g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xl67taBKp3g?start=103",
       "url": "https://www.youtube.com/watch?v=xl67taBKp3g",
-      "duration": "PT362S"
+      "duration": "PT362S",
+      "uploadDate": "2026-06-19T15:48:53-07:00"
     }
   ]
 }

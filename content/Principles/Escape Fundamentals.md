@@ -157,7 +157,8 @@ description: "Escape fundamentals combine threat defense, frames, hip movement, 
       "description": "Escape Fundamentals film study: Forearms versus hands when escaping tight positions.",
       "thumbnailUrl": "https://i.ytimg.com/vi/9PSw0CLEbFw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9PSw0CLEbFw",
-      "url": "https://www.youtube.com/watch?v=9PSw0CLEbFw"
+      "url": "https://www.youtube.com/watch?v=9PSw0CLEbFw",
+      "uploadDate": "2026-06-13T11:47:23-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Escape fundamentals combine threat defense, frames, hip movement, 
       "thumbnailUrl": "https://i.ytimg.com/vi/g0G7LYfW9Y8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/g0G7LYfW9Y8",
       "url": "https://www.youtube.com/watch?v=g0G7LYfW9Y8",
-      "duration": "PT118S"
+      "duration": "PT118S",
+      "uploadDate": "2021-02-15T09:00:16-08:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Escape fundamentals combine threat defense, frames, hip movement, 
       "thumbnailUrl": "https://i.ytimg.com/vi/JiqEETm20Wo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JiqEETm20Wo",
       "url": "https://www.youtube.com/watch?v=JiqEETm20Wo",
-      "duration": "PT1287S"
+      "duration": "PT1287S",
+      "uploadDate": "2023-03-22T10:56:48-07:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Escape fundamentals combine threat defense, frames, hip movement, 
       "thumbnailUrl": "https://i.ytimg.com/vi/775gXyYzB08/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/775gXyYzB08",
       "url": "https://www.youtube.com/watch?v=775gXyYzB08",
-      "duration": "PT521S"
+      "duration": "PT521S",
+      "uploadDate": "2019-08-02T10:17:46-07:00"
     }
   ]
 }

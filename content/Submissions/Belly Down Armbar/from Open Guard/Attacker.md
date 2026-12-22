@@ -191,7 +191,8 @@ description: "Learn to attack the belly down armbar finish from open guard. Step
       "thumbnailUrl": "https://i.ytimg.com/vi/AnNeGbovZKs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AnNeGbovZKs",
       "url": "https://www.youtube.com/watch?v=AnNeGbovZKs",
-      "duration": "PT473S"
+      "duration": "PT473S",
+      "uploadDate": "2017-10-24T13:57:03-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to attack the belly down armbar finish from open guard. Step
       "thumbnailUrl": "https://i.ytimg.com/vi/EdYFELAO6B0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EdYFELAO6B0",
       "url": "https://www.youtube.com/watch?v=EdYFELAO6B0",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2021-12-30T18:16:28-08:00"
     }
   ]
 }

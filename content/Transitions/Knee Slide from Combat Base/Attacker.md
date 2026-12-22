@@ -191,7 +191,8 @@ description: "Complete guide to executing the Knee Slide from Combat Base. Step-
       "thumbnailUrl": "https://i.ytimg.com/vi/yPxcNpuyr0w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yPxcNpuyr0w",
       "url": "https://www.youtube.com/watch?v=yPxcNpuyr0w",
-      "duration": "PT143S"
+      "duration": "PT143S",
+      "uploadDate": "2022-08-02T15:59:59-07:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "Defend the guard pull from clinch in BJJ. Recognition cues, sprawl
       "thumbnailUrl": "https://i.ytimg.com/vi/HC0O_1S2r9g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HC0O_1S2r9g?start=34",
       "url": "https://www.youtube.com/watch?v=HC0O_1S2r9g",
-      "duration": "PT169S"
+      "duration": "PT169S",
+      "uploadDate": "2021-11-09T08:51:33-08:00"
     }
   ]
 }

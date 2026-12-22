@@ -51,7 +51,8 @@ description: "Learn Whip-up Sweep from Lockdown in BJJ. Momentum-based reversal 
       "thumbnailUrl": "https://i.ytimg.com/vi/EMvNZfNLCY0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EMvNZfNLCY0",
       "url": "https://www.youtube.com/watch?v=EMvNZfNLCY0",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2020-03-24T16:29:32-07:00"
     }
   ]
 }

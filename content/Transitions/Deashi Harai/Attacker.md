@@ -197,7 +197,8 @@ description: "How to execute Deashi Harai in BJJ. Attacking perspective with set
       "thumbnailUrl": "https://i.ytimg.com/vi/Ckv5xkIoWUk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ckv5xkIoWUk",
       "url": "https://www.youtube.com/watch?v=Ckv5xkIoWUk",
-      "duration": "PT34S"
+      "duration": "PT34S",
+      "uploadDate": "2023-09-02T09:00:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "How to execute Deashi Harai in BJJ. Attacking perspective with set
       "thumbnailUrl": "https://i.ytimg.com/vi/9pUI4_Nrg9Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9pUI4_Nrg9Q",
       "url": "https://www.youtube.com/watch?v=9pUI4_Nrg9Q",
-      "duration": "PT38S"
+      "duration": "PT38S",
+      "uploadDate": "2016-05-24T19:01:38-07:00"
     }
   ]
 }

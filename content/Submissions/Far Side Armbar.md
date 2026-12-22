@@ -51,7 +51,8 @@ description: "Master Far Side Armbar from top positions. Complete guide with saf
       "thumbnailUrl": "https://i.ytimg.com/vi/XxdFHCKd568/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XxdFHCKd568",
       "url": "https://www.youtube.com/watch?v=XxdFHCKd568",
-      "duration": "PT49S"
+      "duration": "PT49S",
+      "uploadDate": "2021-12-22T11:47:41-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Far Side Armbar from top positions. Complete guide with saf
       "thumbnailUrl": "https://i.ytimg.com/vi/iPnQx-6RYpU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iPnQx-6RYpU",
       "url": "https://www.youtube.com/watch?v=iPnQx-6RYpU",
-      "duration": "PT198S"
+      "duration": "PT198S",
+      "uploadDate": "2020-10-28T02:09:33-07:00"
     }
   ]
 }

@@ -157,7 +157,8 @@ description: "Cross face control uses upper-body contact to limit an opponent’
       "description": "Cross Face Control film study: A modified crossface for control.",
       "thumbnailUrl": "https://i.ytimg.com/vi/IvTJBVitYT0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IvTJBVitYT0",
-      "url": "https://www.youtube.com/watch?v=IvTJBVitYT0"
+      "url": "https://www.youtube.com/watch?v=IvTJBVitYT0",
+      "uploadDate": "2026-07-03T12:12:44-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Cross face control uses upper-body contact to limit an opponent’
       "thumbnailUrl": "https://i.ytimg.com/vi/PTe4-NhLXf8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PTe4-NhLXf8",
       "url": "https://www.youtube.com/watch?v=PTe4-NhLXf8",
-      "duration": "PT24S"
+      "duration": "PT24S",
+      "uploadDate": "2023-04-14T11:25:24-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Cross face control uses upper-body contact to limit an opponent’
       "thumbnailUrl": "https://i.ytimg.com/vi/eA9MZmfVrmA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eA9MZmfVrmA",
       "url": "https://www.youtube.com/watch?v=eA9MZmfVrmA",
-      "duration": "PT435S"
+      "duration": "PT435S",
+      "uploadDate": "2020-08-02T21:00:06-07:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Cross face control uses upper-body contact to limit an opponent’
       "thumbnailUrl": "https://i.ytimg.com/vi/IugFZC3fjDg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IugFZC3fjDg",
       "url": "https://www.youtube.com/watch?v=IugFZC3fjDg",
-      "duration": "PT326S"
+      "duration": "PT326S",
+      "uploadDate": "2018-09-13T12:00:03-07:00"
     }
   ]
 }

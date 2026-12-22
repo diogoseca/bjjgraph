@@ -51,7 +51,8 @@ description: "Learn the calf slicer from twister side control with expert finish
       "thumbnailUrl": "https://i.ytimg.com/vi/9awAompYTpM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9awAompYTpM",
       "url": "https://www.youtube.com/watch?v=9awAompYTpM",
-      "duration": "PT109S"
+      "duration": "PT109S",
+      "uploadDate": "2017-05-11T23:30:12-07:00"
     }
   ]
 }

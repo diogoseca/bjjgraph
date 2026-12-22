@@ -157,7 +157,8 @@ description: "Base is the support that keeps you balanced as you resist sweeps, 
       "description": "Base film study: Base control and sweeping.",
       "thumbnailUrl": "https://i.ytimg.com/vi/i5UqDfgwn3I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/i5UqDfgwn3I",
-      "url": "https://www.youtube.com/watch?v=i5UqDfgwn3I"
+      "url": "https://www.youtube.com/watch?v=i5UqDfgwn3I",
+      "uploadDate": "2026-08-22T09:01:26-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Base is the support that keeps you balanced as you resist sweeps, 
       "thumbnailUrl": "https://i.ytimg.com/vi/Fy9h-dF6dcA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Fy9h-dF6dcA",
       "url": "https://www.youtube.com/watch?v=Fy9h-dF6dcA",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2021-03-12T08:42:32-08:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Base is the support that keeps you balanced as you resist sweeps, 
       "thumbnailUrl": "https://i.ytimg.com/vi/azzYS65sqks/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/azzYS65sqks",
       "url": "https://www.youtube.com/watch?v=azzYS65sqks",
-      "duration": "PT379S"
+      "duration": "PT379S",
+      "uploadDate": "2023-07-02T07:55:59-07:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Base is the support that keeps you balanced as you resist sweeps, 
       "thumbnailUrl": "https://i.ytimg.com/vi/Wy6Si0FuQaU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Wy6Si0FuQaU",
       "url": "https://www.youtube.com/watch?v=Wy6Si0FuQaU",
-      "duration": "PT890S"
+      "duration": "PT890S",
+      "uploadDate": "2018-04-25T02:04:54-07:00"
     }
   ]
 }

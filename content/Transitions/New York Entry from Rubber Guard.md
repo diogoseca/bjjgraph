@@ -51,7 +51,8 @@ description: "Learn the New York entry from Rubber Guard position. Complete guid
       "thumbnailUrl": "https://i.ytimg.com/vi/wUDqbU2jwxg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wUDqbU2jwxg?start=82",
       "url": "https://www.youtube.com/watch?v=wUDqbU2jwxg",
-      "duration": "PT278S"
+      "duration": "PT278S",
+      "uploadDate": "2008-09-23T17:37:28-07:00"
     }
   ]
 }

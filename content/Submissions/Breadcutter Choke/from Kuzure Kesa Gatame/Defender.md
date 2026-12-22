@@ -159,7 +159,8 @@ description: "Defend against the Breadcutter Choke from Kuzure Kesa Gatame with 
       "thumbnailUrl": "https://i.ytimg.com/vi/oUAtAggATDg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oUAtAggATDg",
       "url": "https://www.youtube.com/watch?v=oUAtAggATDg",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2020-01-05T20:17:46-08:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "Defend against the Breadcutter Choke from Kuzure Kesa Gatame with 
       "thumbnailUrl": "https://i.ytimg.com/vi/u3QCYxp87uk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/u3QCYxp87uk",
       "url": "https://www.youtube.com/watch?v=u3QCYxp87uk",
-      "duration": "PT225S"
+      "duration": "PT225S",
+      "uploadDate": "2018-05-09T14:28:09-07:00"
     }
   ]
 }

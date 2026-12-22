@@ -165,7 +165,8 @@ description: "Carni to Gogoplata Setup (defender): Use an inside forearm frame b
       "thumbnailUrl": "https://i.ytimg.com/vi/gkijX3Hbd_s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gkijX3Hbd_s",
       "url": "https://www.youtube.com/watch?v=gkijX3Hbd_s",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2021-08-30T06:30:16-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Carni to Gogoplata Setup (defender): Use an inside forearm frame b
       "thumbnailUrl": "https://i.ytimg.com/vi/ROgt8e30a3s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ROgt8e30a3s",
       "url": "https://www.youtube.com/watch?v=ROgt8e30a3s",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2012-08-26T05:47:43-07:00"
     }
   ]
 }

@@ -170,7 +170,8 @@ description: "Master Gift Wrap control from top in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/5bw7poxVJ1E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5bw7poxVJ1E",
       "url": "https://www.youtube.com/watch?v=5bw7poxVJ1E",
-      "duration": "PT111S"
+      "duration": "PT111S",
+      "uploadDate": "2024-03-25T05:00:05-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Gift Wrap control from top in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/-ypj83J2Ngk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-ypj83J2Ngk",
       "url": "https://www.youtube.com/watch?v=-ypj83J2Ngk",
-      "duration": "PT23S"
+      "duration": "PT23S",
+      "uploadDate": "2020-02-20T13:10:51-08:00"
     },
     {
       "@type": "VideoObject",
@@ -190,7 +192,8 @@ description: "Master Gift Wrap control from top in BJJ. Complete guide covering 
       "thumbnailUrl": "https://i.ytimg.com/vi/eKTd-9SkrVk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/eKTd-9SkrVk",
       "url": "https://www.youtube.com/watch?v=eKTd-9SkrVk",
-      "duration": "PT80S"
+      "duration": "PT80S",
+      "uploadDate": "2023-07-31T22:15:01-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master passing Reverse Half Guard in BJJ. Complete guide to leg ex
       "thumbnailUrl": "https://i.ytimg.com/vi/4mHVpST5lLw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4mHVpST5lLw?start=35",
       "url": "https://www.youtube.com/watch?v=4mHVpST5lLw",
-      "duration": "PT86S"
+      "duration": "PT86S",
+      "uploadDate": "2018-01-22T20:36:30-08:00"
     }
   ]
 }

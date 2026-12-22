@@ -197,7 +197,8 @@ description: "Execute the Old School Position Sweep from half guard lockdown. St
       "thumbnailUrl": "https://i.ytimg.com/vi/c5aHZxvr2bk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/c5aHZxvr2bk",
       "url": "https://www.youtube.com/watch?v=c5aHZxvr2bk",
-      "duration": "PT33S"
+      "duration": "PT33S",
+      "uploadDate": "2021-01-07T21:18:49-08:00"
     }
   ]
 }

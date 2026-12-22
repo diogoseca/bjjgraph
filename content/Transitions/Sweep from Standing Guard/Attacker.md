@@ -197,7 +197,8 @@ description: "Complete attacker guide for executing sweeps from Standing Guard i
       "thumbnailUrl": "https://i.ytimg.com/vi/sb1qqB60GHU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sb1qqB60GHU",
       "url": "https://www.youtube.com/watch?v=sb1qqB60GHU",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2012-08-27T21:09:09-07:00"
     }
   ]
 }

@@ -185,7 +185,8 @@ description: "A Baratoplata attempt from Crackhead Control requires a separate D
       "thumbnailUrl": "https://i.ytimg.com/vi/vLjB3BJ9O5w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vLjB3BJ9O5w",
       "url": "https://www.youtube.com/watch?v=vLjB3BJ9O5w",
-      "duration": "PT154S"
+      "duration": "PT154S",
+      "uploadDate": "2016-03-03T17:09:25-08:00"
     }
   ]
 }

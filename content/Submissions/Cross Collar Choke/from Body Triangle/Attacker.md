@@ -185,7 +185,8 @@ description: "Learn to execute the cross collar choke from body triangle. Step-b
       "thumbnailUrl": "https://i.ytimg.com/vi/nKIMxCzXvl0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nKIMxCzXvl0",
       "url": "https://www.youtube.com/watch?v=nKIMxCzXvl0",
-      "duration": "PT176S"
+      "duration": "PT176S",
+      "uploadDate": "2022-07-14T12:27:34-07:00"
     }
   ]
 }

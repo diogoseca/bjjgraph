@@ -157,7 +157,8 @@ description: "How to defend against Switch to Triangle in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/HLWwfq8FNMI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HLWwfq8FNMI",
       "url": "https://www.youtube.com/watch?v=HLWwfq8FNMI",
-      "duration": "PT18S"
+      "duration": "PT18S",
+      "uploadDate": "2022-02-06T18:12:16-08:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "How to defend against Switch to Triangle in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/dJOw0ZEyXXc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dJOw0ZEyXXc",
       "url": "https://www.youtube.com/watch?v=dJOw0ZEyXXc",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2018-06-03T09:43:56-07:00"
     }
   ]
 }

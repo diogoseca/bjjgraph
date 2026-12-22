@@ -51,7 +51,8 @@ description: "Master Electric Chair Transition from Lockdown. Step-by-step eleva
       "thumbnailUrl": "https://i.ytimg.com/vi/Mpy_9vGEbeE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Mpy_9vGEbeE",
       "url": "https://www.youtube.com/watch?v=Mpy_9vGEbeE",
-      "duration": "PT117S"
+      "duration": "PT117S",
+      "uploadDate": "2014-12-18T06:08:14-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Electric Chair Transition from Lockdown. Step-by-step eleva
       "thumbnailUrl": "https://i.ytimg.com/vi/adarj-QUB4Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/adarj-QUB4Y",
       "url": "https://www.youtube.com/watch?v=adarj-QUB4Y",
-      "duration": "PT47S"
+      "duration": "PT47S",
+      "uploadDate": "2021-07-20T03:19:27-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master Electric Chair Transition from Lockdown. Step-by-step eleva
       "thumbnailUrl": "https://i.ytimg.com/vi/9CxxyZEd7-E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9CxxyZEd7-E",
       "url": "https://www.youtube.com/watch?v=9CxxyZEd7-E",
-      "duration": "PT76S"
+      "duration": "PT76S",
+      "uploadDate": "2019-01-18T13:09:44-08:00"
     }
   ]
 }

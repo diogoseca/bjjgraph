@@ -197,7 +197,8 @@ description: "Learn to execute the Escape Leg Hook from bottom position. Systema
       "thumbnailUrl": "https://i.ytimg.com/vi/6jTzVV7dV1Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6jTzVV7dV1Q",
       "url": "https://www.youtube.com/watch?v=6jTzVV7dV1Q",
-      "duration": "PT123S"
+      "duration": "PT123S",
+      "uploadDate": "2023-07-10T05:56:41-07:00"
     }
   ]
 }

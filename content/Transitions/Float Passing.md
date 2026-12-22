@@ -51,7 +51,8 @@ description: "Master Float Passing in BJJ. Dynamic guard passing using movement,
       "thumbnailUrl": "https://i.ytimg.com/vi/cza7vpaSRWU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cza7vpaSRWU",
       "url": "https://www.youtube.com/watch?v=cza7vpaSRWU",
-      "duration": "PT119S"
+      "duration": "PT119S",
+      "uploadDate": "2021-04-05T08:00:12-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Float Passing in BJJ. Dynamic guard passing using movement,
       "thumbnailUrl": "https://i.ytimg.com/vi/X3gjk5iQx3Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/X3gjk5iQx3Q",
       "url": "https://www.youtube.com/watch?v=X3gjk5iQx3Q",
-      "duration": "PT169S"
+      "duration": "PT169S",
+      "uploadDate": "2012-10-09T07:38:49-07:00"
     }
   ]
 }

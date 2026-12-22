@@ -157,7 +157,8 @@ description: "Connections are the grips, frames, hooks, and body contacts that l
       "description": "Connection Principles film study: Anchoring your gi grips.",
       "thumbnailUrl": "https://i.ytimg.com/vi/kIWRE6WBnr4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kIWRE6WBnr4",
-      "url": "https://www.youtube.com/watch?v=kIWRE6WBnr4"
+      "url": "https://www.youtube.com/watch?v=kIWRE6WBnr4",
+      "uploadDate": "2022-07-18T11:05:43-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Connections are the grips, frames, hooks, and body contacts that l
       "thumbnailUrl": "https://i.ytimg.com/vi/x05l4enyJzc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/x05l4enyJzc",
       "url": "https://www.youtube.com/watch?v=x05l4enyJzc",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-02-19T17:42:53-08:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Connections are the grips, frames, hooks, and body contacts that l
       "thumbnailUrl": "https://i.ytimg.com/vi/2oB9q88tXFc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2oB9q88tXFc",
       "url": "https://www.youtube.com/watch?v=2oB9q88tXFc",
-      "duration": "PT692S"
+      "duration": "PT692S",
+      "uploadDate": "2021-07-27T07:55:50-07:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Connections are the grips, frames, hooks, and body contacts that l
       "thumbnailUrl": "https://i.ytimg.com/vi/qmenbqzxJHM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qmenbqzxJHM",
       "url": "https://www.youtube.com/watch?v=qmenbqzxJHM",
-      "duration": "PT1136S"
+      "duration": "PT1136S",
+      "uploadDate": "2021-05-12T08:05:47-07:00"
     }
   ]
 }

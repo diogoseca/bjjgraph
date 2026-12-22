@@ -172,7 +172,8 @@ description: "Master offensive strategies from top Mount in BJJ. Learn control m
       "thumbnailUrl": "https://i.ytimg.com/vi/SGZ5wD3z73Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SGZ5wD3z73Q",
       "url": "https://www.youtube.com/watch?v=SGZ5wD3z73Q",
-      "duration": "PT106S"
+      "duration": "PT106S",
+      "uploadDate": "2017-02-15T07:17:54-08:00"
     }
   ]
 }

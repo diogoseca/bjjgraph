@@ -165,7 +165,8 @@ description: "How to defend against the Overhook Sweep in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/58LkTy6v3KQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/58LkTy6v3KQ",
       "url": "https://www.youtube.com/watch?v=58LkTy6v3KQ",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2020-10-23T16:27:04-07:00"
     }
   ]
 }

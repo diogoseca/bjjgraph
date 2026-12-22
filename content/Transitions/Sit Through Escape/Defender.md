@@ -159,7 +159,8 @@ description: "How to defend against Sit Through Escape in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/X06h6EJpV24/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/X06h6EJpV24",
       "url": "https://www.youtube.com/watch?v=X06h6EJpV24",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2023-10-25T11:30:20-07:00"
     }
   ]
 }

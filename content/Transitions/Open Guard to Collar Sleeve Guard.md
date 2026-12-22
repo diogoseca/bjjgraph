@@ -51,7 +51,8 @@ description: "Learn to establish collar sleeve guard from open guard bottom. Mas
       "thumbnailUrl": "https://i.ytimg.com/vi/PKQEms4w9T4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PKQEms4w9T4",
       "url": "https://www.youtube.com/watch?v=PKQEms4w9T4",
-      "duration": "PT339S"
+      "duration": "PT339S",
+      "uploadDate": "2018-07-12T05:33:39-07:00"
     }
   ]
 }

@@ -170,7 +170,8 @@ description: "Master Diamond Guard in BJJ. Closed guard variation using overhook
       "thumbnailUrl": "https://i.ytimg.com/vi/oqR6MLjUrd4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oqR6MLjUrd4",
       "url": "https://www.youtube.com/watch?v=oqR6MLjUrd4",
-      "duration": "PT251S"
+      "duration": "PT251S",
+      "uploadDate": "2021-04-17T07:35:54-07:00"
     }
   ]
 }

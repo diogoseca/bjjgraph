@@ -190,7 +190,8 @@ description: "Execute the Kimura from Butterfly Guard with precise grip mechanic
       "thumbnailUrl": "https://i.ytimg.com/vi/4eReTBx5fI0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4eReTBx5fI0",
       "url": "https://www.youtube.com/watch?v=4eReTBx5fI0",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2020-05-26T12:15:59-07:00"
     },
     {
       "@type": "VideoObject",
@@ -200,7 +201,8 @@ description: "Execute the Kimura from Butterfly Guard with precise grip mechanic
       "thumbnailUrl": "https://i.ytimg.com/vi/vCZsK0FL8o0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vCZsK0FL8o0",
       "url": "https://www.youtube.com/watch?v=vCZsK0FL8o0",
-      "duration": "PT135S"
+      "duration": "PT135S",
+      "uploadDate": "2017-07-01T07:29:57-07:00"
     },
     {
       "@type": "VideoObject",
@@ -210,7 +212,8 @@ description: "Execute the Kimura from Butterfly Guard with precise grip mechanic
       "thumbnailUrl": "https://i.ytimg.com/vi/dgYwflmcxKk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dgYwflmcxKk",
       "url": "https://www.youtube.com/watch?v=dgYwflmcxKk",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2020-03-01T09:00:07-08:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "Prevent posture recovery against your triangle choke in BJJ. Maint
       "thumbnailUrl": "https://i.ytimg.com/vi/9ZhiHdHJBgs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9ZhiHdHJBgs",
       "url": "https://www.youtube.com/watch?v=9ZhiHdHJBgs",
-      "duration": "PT178S"
+      "duration": "PT178S",
+      "uploadDate": "2026-06-05T15:07:04-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Prevent posture recovery against your triangle choke in BJJ. Maint
       "thumbnailUrl": "https://i.ytimg.com/vi/0BQpXYOU4FI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0BQpXYOU4FI",
       "url": "https://www.youtube.com/watch?v=0BQpXYOU4FI",
-      "duration": "PT309S"
+      "duration": "PT309S",
+      "uploadDate": "2018-09-13T20:00:29-07:00"
     }
   ]
 }

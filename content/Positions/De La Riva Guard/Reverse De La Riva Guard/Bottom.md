@@ -170,7 +170,8 @@ description: "Master Reverse De La Riva Guard Bottom in BJJ. Complete guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/_beJGS2-yIE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_beJGS2-yIE",
       "url": "https://www.youtube.com/watch?v=_beJGS2-yIE",
-      "duration": "PT121S"
+      "duration": "PT121S",
+      "uploadDate": "2025-01-12T04:20:08-08:00"
     }
   ]
 }

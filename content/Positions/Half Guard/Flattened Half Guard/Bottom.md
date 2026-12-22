@@ -170,7 +170,8 @@ description: "Learn defensive tactics for surviving and escaping flattened half 
       "thumbnailUrl": "https://i.ytimg.com/vi/BhNZGloJ56c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BhNZGloJ56c",
       "url": "https://www.youtube.com/watch?v=BhNZGloJ56c",
-      "duration": "PT102S"
+      "duration": "PT102S",
+      "uploadDate": "2023-01-02T12:41:55-08:00"
     }
   ]
 }

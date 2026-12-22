@@ -170,7 +170,8 @@ description: "Master passing Seated Guard in BJJ. Strategic guide covering dista
       "thumbnailUrl": "https://i.ytimg.com/vi/EmQ8Sloj1Oo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EmQ8Sloj1Oo",
       "url": "https://www.youtube.com/watch?v=EmQ8Sloj1Oo",
-      "duration": "PT412S"
+      "duration": "PT412S",
+      "uploadDate": "2022-12-27T10:30:30-08:00"
     }
   ]
 }

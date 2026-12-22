@@ -51,7 +51,8 @@ description: "Learn Triangle to Armbar transition in BJJ. Step-by-step execution
       "thumbnailUrl": "https://i.ytimg.com/vi/r8rBt5Mp3B4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/r8rBt5Mp3B4",
       "url": "https://www.youtube.com/watch?v=r8rBt5Mp3B4",
-      "duration": "PT47S"
+      "duration": "PT47S",
+      "uploadDate": "2012-09-19T10:38:55-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Learn Triangle to Armbar transition in BJJ. Step-by-step execution
       "thumbnailUrl": "https://i.ytimg.com/vi/5fuUTE9QN3U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5fuUTE9QN3U",
       "url": "https://www.youtube.com/watch?v=5fuUTE9QN3U",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2020-04-27T08:23:15-07:00"
     }
   ]
 }

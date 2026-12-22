@@ -171,7 +171,8 @@ description: "Master Inside Sankaku top perspective. Complete control mechanics,
       "thumbnailUrl": "https://i.ytimg.com/vi/RbuQjr3-F2I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RbuQjr3-F2I",
       "url": "https://www.youtube.com/watch?v=RbuQjr3-F2I",
-      "duration": "PT290S"
+      "duration": "PT290S",
+      "uploadDate": "2025-04-09T13:00:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -181,7 +182,8 @@ description: "Master Inside Sankaku top perspective. Complete control mechanics,
       "thumbnailUrl": "https://i.ytimg.com/vi/Jn_JST6ZJ3o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Jn_JST6ZJ3o",
       "url": "https://www.youtube.com/watch?v=Jn_JST6ZJ3o",
-      "duration": "PT137S"
+      "duration": "PT137S",
+      "uploadDate": "2019-02-09T23:40:51-08:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "Defend takedown attempts from standing in BJJ. Complete guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/LiRrlPGboK8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LiRrlPGboK8",
       "url": "https://www.youtube.com/watch?v=LiRrlPGboK8",
-      "duration": "PT122S"
+      "duration": "PT122S",
+      "uploadDate": "2015-11-06T15:19:05-08:00"
     }
   ]
 }

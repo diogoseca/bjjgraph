@@ -191,7 +191,8 @@ description: "Learn to execute the arm-in guillotine from front headlock with ex
       "thumbnailUrl": "https://i.ytimg.com/vi/6mk44HMm720/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6mk44HMm720?start=155",
       "url": "https://www.youtube.com/watch?v=6mk44HMm720",
-      "duration": "PT233S"
+      "duration": "PT233S",
+      "uploadDate": "2021-05-07T05:11:04-07:00"
     }
   ]
 }

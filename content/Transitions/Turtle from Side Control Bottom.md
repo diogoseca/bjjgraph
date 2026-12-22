@@ -51,7 +51,8 @@ description: "Master the turtle turn escape from side control bottom in BJJ. Com
       "thumbnailUrl": "https://i.ytimg.com/vi/psMJiX4ZIWw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/psMJiX4ZIWw",
       "url": "https://www.youtube.com/watch?v=psMJiX4ZIWw",
-      "duration": "PT140S"
+      "duration": "PT140S",
+      "uploadDate": "2020-09-04T09:36:28-07:00"
     }
   ]
 }

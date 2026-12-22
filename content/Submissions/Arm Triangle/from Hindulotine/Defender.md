@@ -165,7 +165,8 @@ description: "Arm Triangle from Hindulotine (defender): Recover the arm before i
       "thumbnailUrl": "https://i.ytimg.com/vi/D2vkZGTD78I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/D2vkZGTD78I",
       "url": "https://www.youtube.com/watch?v=D2vkZGTD78I",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2020-12-23T19:30:06-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Arm Triangle from Hindulotine (defender): Recover the arm before i
       "thumbnailUrl": "https://i.ytimg.com/vi/n_2zR6BaF8A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/n_2zR6BaF8A",
       "url": "https://www.youtube.com/watch?v=n_2zR6BaF8A",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2021-02-10T09:32:38-08:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Arm Triangle from Hindulotine (defender): Recover the arm before i
       "thumbnailUrl": "https://i.ytimg.com/vi/Nspz2EAIQ_k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Nspz2EAIQ_k",
       "url": "https://www.youtube.com/watch?v=Nspz2EAIQ_k",
-      "duration": "PT27S"
+      "duration": "PT27S",
+      "uploadDate": "2023-10-02T12:24:53-07:00"
     }
   ]
 }

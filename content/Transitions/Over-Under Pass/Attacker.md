@@ -191,7 +191,8 @@ description: "How to execute the Over-Under Pass in BJJ. Attacking perspective w
       "thumbnailUrl": "https://i.ytimg.com/vi/MvsgiCFdQPA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MvsgiCFdQPA",
       "url": "https://www.youtube.com/watch?v=MvsgiCFdQPA",
-      "duration": "PT115S"
+      "duration": "PT115S",
+      "uploadDate": "2023-09-07T09:39:21-07:00"
     }
   ]
 }

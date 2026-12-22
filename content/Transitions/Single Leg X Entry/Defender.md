@@ -165,7 +165,8 @@ description: "How to defend against Single Leg X Entry in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/m1nyuMt3IP4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/m1nyuMt3IP4",
       "url": "https://www.youtube.com/watch?v=m1nyuMt3IP4",
-      "duration": "PT80S"
+      "duration": "PT80S",
+      "uploadDate": "2023-10-01T02:40:31-07:00"
     }
   ]
 }

@@ -173,7 +173,8 @@ description: "Defend the Rear Naked Choke from Body Triangle with chin protectio
       "thumbnailUrl": "https://i.ytimg.com/vi/R6W9P4_SMzY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/R6W9P4_SMzY",
       "url": "https://www.youtube.com/watch?v=R6W9P4_SMzY",
-      "duration": "PT103S"
+      "duration": "PT103S",
+      "uploadDate": "2021-02-28T05:30:02-08:00"
     }
   ]
 }

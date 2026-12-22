@@ -191,7 +191,8 @@ description: "Learn to execute the Sweep from Inverted Guard as the attacker. Co
       "thumbnailUrl": "https://i.ytimg.com/vi/HbgjJXhLIYk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HbgjJXhLIYk",
       "url": "https://www.youtube.com/watch?v=HbgjJXhLIYk",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2020-07-06T07:53:10-07:00"
     }
   ]
 }

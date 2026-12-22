@@ -191,7 +191,8 @@ description: "Learn to finish the Short Choke from Gift Wrap. Step-by-step forea
       "thumbnailUrl": "https://i.ytimg.com/vi/VnDcLU0GUWY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VnDcLU0GUWY?start=65",
       "url": "https://www.youtube.com/watch?v=VnDcLU0GUWY",
-      "duration": "PT146S"
+      "duration": "PT146S",
+      "uploadDate": "2015-12-27T18:55:11-08:00"
     }
   ]
 }

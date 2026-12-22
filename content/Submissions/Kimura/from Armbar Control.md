@@ -51,7 +51,8 @@ description: "Master the Kimura shoulder lock from Armbar Control in BJJ. Learn 
       "thumbnailUrl": "https://i.ytimg.com/vi/g-e2ZrNsoNQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/g-e2ZrNsoNQ",
       "url": "https://www.youtube.com/watch?v=g-e2ZrNsoNQ",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-06-09T15:58:07-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Kimura shoulder lock from Armbar Control in BJJ. Learn 
       "thumbnailUrl": "https://i.ytimg.com/vi/M-xjYAPgKVU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/M-xjYAPgKVU",
       "url": "https://www.youtube.com/watch?v=M-xjYAPgKVU",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2022-02-01T20:30:30-08:00"
     }
   ]
 }

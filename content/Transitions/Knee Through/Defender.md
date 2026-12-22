@@ -165,7 +165,8 @@ description: "How to defend the Knee Through pass in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/RvIIpXaPyJM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RvIIpXaPyJM",
       "url": "https://www.youtube.com/watch?v=RvIIpXaPyJM",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2014-11-27T18:26:16-08:00"
     }
   ]
 }

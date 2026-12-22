@@ -165,7 +165,8 @@ description: "Buggy Choke to Front Headlock (defender): Use safe shoulder and hi
       "thumbnailUrl": "https://i.ytimg.com/vi/lV4cgzaVhb8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lV4cgzaVhb8",
       "url": "https://www.youtube.com/watch?v=lV4cgzaVhb8",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2022-02-20T19:39:30-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Buggy Choke to Front Headlock (defender): Use safe shoulder and hi
       "thumbnailUrl": "https://i.ytimg.com/vi/c8N4F3EgOZk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/c8N4F3EgOZk",
       "url": "https://www.youtube.com/watch?v=c8N4F3EgOZk",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2022-02-21T04:50:21-08:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Buggy Choke to Front Headlock (defender): Use safe shoulder and hi
       "thumbnailUrl": "https://i.ytimg.com/vi/ynXB4QKxzOs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ynXB4QKxzOs",
       "url": "https://www.youtube.com/watch?v=ynXB4QKxzOs",
-      "duration": "PT58S"
+      "duration": "PT58S",
+      "uploadDate": "2018-06-08T23:50:34-07:00"
     }
   ]
 }

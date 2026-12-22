@@ -191,7 +191,8 @@ description: "How to execute Crucifix from Turtle in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/JTw40IV1QlU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JTw40IV1QlU",
       "url": "https://www.youtube.com/watch?v=JTw40IV1QlU",
-      "duration": "PT25S"
+      "duration": "PT25S",
+      "uploadDate": "2015-04-13T14:23:28-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Crucifix from Turtle in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/6NupGdJyV3o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6NupGdJyV3o",
       "url": "https://www.youtube.com/watch?v=6NupGdJyV3o",
-      "duration": "PT26S"
+      "duration": "PT26S",
+      "uploadDate": "2022-01-16T19:26:03-08:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "How to execute Crucifix from Turtle in BJJ. Attacking perspective 
       "thumbnailUrl": "https://i.ytimg.com/vi/dtyrCY42OQg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dtyrCY42OQg",
       "url": "https://www.youtube.com/watch?v=dtyrCY42OQg",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2020-01-08T11:17:02-08:00"
     }
   ]
 }

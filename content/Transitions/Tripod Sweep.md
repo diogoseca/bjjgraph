@@ -51,7 +51,8 @@ description: "Master the Tripod Sweep from Spider Guard in BJJ. Technical breakd
       "thumbnailUrl": "https://i.ytimg.com/vi/0AnyD7w2wQE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0AnyD7w2wQE",
       "url": "https://www.youtube.com/watch?v=0AnyD7w2wQE",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2016-12-21T09:00:00-08:00"
     }
   ]
 }

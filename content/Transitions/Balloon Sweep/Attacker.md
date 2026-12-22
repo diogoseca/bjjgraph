@@ -191,7 +191,8 @@ description: "How to execute the Balloon Sweep from Closed Guard in BJJ. Attacki
       "thumbnailUrl": "https://i.ytimg.com/vi/OLGUxB9k7B0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OLGUxB9k7B0",
       "url": "https://www.youtube.com/watch?v=OLGUxB9k7B0",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2023-06-03T17:43:31-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute the Balloon Sweep from Closed Guard in BJJ. Attacki
       "thumbnailUrl": "https://i.ytimg.com/vi/7jlI3VexQyw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7jlI3VexQyw",
       "url": "https://www.youtube.com/watch?v=7jlI3VexQyw",
-      "duration": "PT101S"
+      "duration": "PT101S",
+      "uploadDate": "2015-07-26T08:10:18-07:00"
     }
   ]
 }

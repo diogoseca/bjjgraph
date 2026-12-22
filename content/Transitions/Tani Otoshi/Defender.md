@@ -166,7 +166,8 @@ description: "How to defend against Tani Otoshi in BJJ. Recognition cues, defens
       "thumbnailUrl": "https://i.ytimg.com/vi/6G3ornKcN7I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6G3ornKcN7I",
       "url": "https://www.youtube.com/watch?v=6G3ornKcN7I",
-      "duration": "PT36S"
+      "duration": "PT36S",
+      "uploadDate": "2023-05-24T10:10:14-07:00"
     }
   ]
 }

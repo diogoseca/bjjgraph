@@ -157,7 +157,8 @@ description: "Learn to defend the Re-flatten from Dogfight as the bottom player.
       "thumbnailUrl": "https://i.ytimg.com/vi/RVA8RrRo9N8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RVA8RrRo9N8?start=23",
       "url": "https://www.youtube.com/watch?v=RVA8RrRo9N8",
-      "duration": "PT209S"
+      "duration": "PT209S",
+      "uploadDate": "2019-02-27T14:00:05-08:00"
     }
   ]
 }

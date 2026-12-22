@@ -191,7 +191,8 @@ description: "How to execute the Whizzer overhook in BJJ. Complete attacking gui
       "thumbnailUrl": "https://i.ytimg.com/vi/8mXBDHXrAu4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8mXBDHXrAu4",
       "url": "https://www.youtube.com/watch?v=8mXBDHXrAu4",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2020-07-30T19:47:16-07:00"
     }
   ]
 }

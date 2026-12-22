@@ -197,7 +197,8 @@ description: "Master the attacking mechanics of Cross Ashi to 50-50. Complete gu
       "thumbnailUrl": "https://i.ytimg.com/vi/h3VbOwfR7-k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/h3VbOwfR7-k",
       "url": "https://www.youtube.com/watch?v=h3VbOwfR7-k",
-      "duration": "PT28S"
+      "duration": "PT28S",
+      "uploadDate": "2021-06-30T06:47:12-07:00"
     }
   ]
 }

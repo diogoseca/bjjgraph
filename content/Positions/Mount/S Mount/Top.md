@@ -170,7 +170,8 @@ description: "Dominate with S Mount attacks in BJJ. Master arm isolation, armbar
       "thumbnailUrl": "https://i.ytimg.com/vi/1ymee3gku_8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1ymee3gku_8",
       "url": "https://www.youtube.com/watch?v=1ymee3gku_8",
-      "duration": "PT415S"
+      "duration": "PT415S",
+      "uploadDate": "2019-10-09T14:15:00-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Dominate with S Mount attacks in BJJ. Master arm isolation, armbar
       "thumbnailUrl": "https://i.ytimg.com/vi/deKLnJCOKHQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/deKLnJCOKHQ",
       "url": "https://www.youtube.com/watch?v=deKLnJCOKHQ",
-      "duration": "PT1800S"
+      "duration": "PT1800S",
+      "uploadDate": "2020-07-17T23:50:15-07:00"
     }
   ]
 }

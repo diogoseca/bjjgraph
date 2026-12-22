@@ -51,7 +51,8 @@ description: "Master the De La Riva to X-Guard transition in BJJ. Convert DLR ho
       "thumbnailUrl": "https://i.ytimg.com/vi/cSYO_xLB7KU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cSYO_xLB7KU",
       "url": "https://www.youtube.com/watch?v=cSYO_xLB7KU",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2018-01-19T07:00:08-08:00"
     }
   ]
 }

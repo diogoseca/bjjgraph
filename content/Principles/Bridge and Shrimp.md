@@ -158,7 +158,8 @@ description: "Bridging shifts an opponent’s weight; shrimping moves your hips 
       "thumbnailUrl": "https://i.ytimg.com/vi/w_0fqd8aQco/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/w_0fqd8aQco",
       "url": "https://www.youtube.com/watch?v=w_0fqd8aQco",
-      "duration": "PT39S"
+      "duration": "PT39S",
+      "uploadDate": "2022-11-13T09:00:43-08:00"
     },
     {
       "@type": "VideoObject",
@@ -168,7 +169,8 @@ description: "Bridging shifts an opponent’s weight; shrimping moves your hips 
       "thumbnailUrl": "https://i.ytimg.com/vi/vHDqBGNTnfY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vHDqBGNTnfY",
       "url": "https://www.youtube.com/watch?v=vHDqBGNTnfY",
-      "duration": "PT325S"
+      "duration": "PT325S",
+      "uploadDate": "2021-06-02T13:32:29-07:00"
     },
     {
       "@type": "VideoObject",
@@ -178,7 +180,8 @@ description: "Bridging shifts an opponent’s weight; shrimping moves your hips 
       "thumbnailUrl": "https://i.ytimg.com/vi/VSdnYRHtCpc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VSdnYRHtCpc",
       "url": "https://www.youtube.com/watch?v=VSdnYRHtCpc",
-      "duration": "PT247S"
+      "duration": "PT247S",
+      "uploadDate": "2020-04-03T10:17:00-07:00"
     }
   ]
 }

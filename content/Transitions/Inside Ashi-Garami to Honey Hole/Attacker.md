@@ -191,7 +191,8 @@ description: "How to execute Inside Ashi-Garami to Honey Hole in BJJ. Attacking 
       "thumbnailUrl": "https://i.ytimg.com/vi/lVYMMNbJjRk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lVYMMNbJjRk",
       "url": "https://www.youtube.com/watch?v=lVYMMNbJjRk",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2020-04-17T08:41:33-07:00"
     }
   ]
 }

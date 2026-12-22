@@ -185,7 +185,8 @@ description: "Aoki Lock from Aoki Lock Control (attacker): Identify the turned-o
       "thumbnailUrl": "https://i.ytimg.com/vi/47RpYri32QE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/47RpYri32QE?start=34",
       "url": "https://www.youtube.com/watch?v=47RpYri32QE",
-      "duration": "PT121S"
+      "duration": "PT121S",
+      "uploadDate": "2020-05-02T16:00:00-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Aoki Lock from Aoki Lock Control (attacker): Identify the turned-o
       "thumbnailUrl": "https://i.ytimg.com/vi/qRH7g21c6xQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qRH7g21c6xQ",
       "url": "https://www.youtube.com/watch?v=qRH7g21c6xQ",
-      "duration": "PT199S"
+      "duration": "PT199S",
+      "uploadDate": "2023-01-14T07:52:50-08:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "Aoki Lock from Aoki Lock Control (attacker): Identify the turned-o
       "thumbnailUrl": "https://i.ytimg.com/vi/vMhOsw3wRQg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vMhOsw3wRQg",
       "url": "https://www.youtube.com/watch?v=vMhOsw3wRQg",
-      "duration": "PT110S"
+      "duration": "PT110S",
+      "uploadDate": "2021-03-11T18:41:19-08:00"
     },
     {
       "@type": "VideoObject",
@@ -215,7 +218,8 @@ description: "Aoki Lock from Aoki Lock Control (attacker): Identify the turned-o
       "thumbnailUrl": "https://i.ytimg.com/vi/6M0HvIFfc-w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6M0HvIFfc-w",
       "url": "https://www.youtube.com/watch?v=6M0HvIFfc-w",
-      "duration": "PT119S"
+      "duration": "PT119S",
+      "uploadDate": "2022-12-17T06:57:59-08:00"
     }
   ]
 }

@@ -170,7 +170,8 @@ description: "Master Seated Guard Bottom in BJJ. Upright open guard with posted 
       "thumbnailUrl": "https://i.ytimg.com/vi/aomPFOrnW9g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aomPFOrnW9g",
       "url": "https://www.youtube.com/watch?v=aomPFOrnW9g",
-      "duration": "PT392S"
+      "duration": "PT392S",
+      "uploadDate": "2023-02-17T08:00:02-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Seated Guard Bottom in BJJ. Upright open guard with posted 
       "thumbnailUrl": "https://i.ytimg.com/vi/H3HHTStUtVs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/H3HHTStUtVs",
       "url": "https://www.youtube.com/watch?v=H3HHTStUtVs",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2022-02-10T11:07:21-08:00"
     }
   ]
 }

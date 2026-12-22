@@ -165,7 +165,8 @@ description: "How to defend against Lasso Guard Pass in BJJ. Recognition cues, d
       "thumbnailUrl": "https://i.ytimg.com/vi/QT_3oCZJ-3Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QT_3oCZJ-3Y",
       "url": "https://www.youtube.com/watch?v=QT_3oCZJ-3Y",
-      "duration": "PT193S"
+      "duration": "PT193S",
+      "uploadDate": "2020-02-02T07:16:41-08:00"
     }
   ]
 }

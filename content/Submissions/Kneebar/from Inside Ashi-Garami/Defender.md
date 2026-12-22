@@ -151,7 +151,8 @@ description: "Defend and escape the kneebar from inside ashi-garami with early r
       "thumbnailUrl": "https://i.ytimg.com/vi/3zJthP57wXw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3zJthP57wXw",
       "url": "https://www.youtube.com/watch?v=3zJthP57wXw",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2022-05-21T11:36:34-07:00"
     }
   ]
 }

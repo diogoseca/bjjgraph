@@ -157,7 +157,8 @@ description: "Learn to counter the Frame Escape from Darce in BJJ. Techniques fo
       "thumbnailUrl": "https://i.ytimg.com/vi/dtdUpUmx4GA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dtdUpUmx4GA?start=28",
       "url": "https://www.youtube.com/watch?v=dtdUpUmx4GA",
-      "duration": "PT135S"
+      "duration": "PT135S",
+      "uploadDate": "2020-05-16T16:10:27-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the Rear Triangle Choke Finish in BJJ. Learn squeeze mechan
       "thumbnailUrl": "https://i.ytimg.com/vi/krzVywNd1lM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/krzVywNd1lM",
       "url": "https://www.youtube.com/watch?v=krzVywNd1lM",
-      "duration": "PT205S"
+      "duration": "PT205S",
+      "uploadDate": "2025-10-25T15:06:38-07:00"
     }
   ]
 }

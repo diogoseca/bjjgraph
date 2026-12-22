@@ -191,7 +191,8 @@ description: "Learn to execute the knee slice pass from seated guard in BJJ. Ste
       "thumbnailUrl": "https://i.ytimg.com/vi/Op44Sijyotw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Op44Sijyotw",
       "url": "https://www.youtube.com/watch?v=Op44Sijyotw",
-      "duration": "PT140S"
+      "duration": "PT140S",
+      "uploadDate": "2023-01-10T08:51:19-08:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the grip fight escape from rear triangle in BJJ. Systematic
       "thumbnailUrl": "https://i.ytimg.com/vi/kpUNco4wp0U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kpUNco4wp0U",
       "url": "https://www.youtube.com/watch?v=kpUNco4wp0U",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2020-07-26T20:43:16-07:00"
     }
   ]
 }

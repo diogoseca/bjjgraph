@@ -51,7 +51,8 @@ description: "Master the Triangle from Spider Guard in BJJ. Learn to convert sle
       "thumbnailUrl": "https://i.ytimg.com/vi/7ItTf1BFDZA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7ItTf1BFDZA",
       "url": "https://www.youtube.com/watch?v=7ItTf1BFDZA",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2023-08-28T22:52:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Triangle from Spider Guard in BJJ. Learn to convert sle
       "thumbnailUrl": "https://i.ytimg.com/vi/wl48JJRddV8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wl48JJRddV8",
       "url": "https://www.youtube.com/watch?v=wl48JJRddV8",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2020-06-14T23:12:27-07:00"
     }
   ]
 }

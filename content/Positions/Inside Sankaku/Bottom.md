@@ -171,7 +171,8 @@ description: "Master Inside Sankaku bottom perspective. Defensive strategies, es
       "thumbnailUrl": "https://i.ytimg.com/vi/PhS9Xj-4KbA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PhS9Xj-4KbA",
       "url": "https://www.youtube.com/watch?v=PhS9Xj-4KbA",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2022-09-22T09:05:12-07:00"
     }
   ]
 }

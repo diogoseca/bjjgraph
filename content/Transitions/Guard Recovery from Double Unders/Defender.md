@@ -157,7 +157,8 @@ description: "Master defending against guard recovery from double unders. Comple
       "thumbnailUrl": "https://i.ytimg.com/vi/X29_Z3lkVTU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/X29_Z3lkVTU",
       "url": "https://www.youtube.com/watch?v=X29_Z3lkVTU",
-      "duration": "PT150S"
+      "duration": "PT150S",
+      "uploadDate": "2018-10-28T09:01:27-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the North-South Choke from North-South in BJJ. Expert guide
       "thumbnailUrl": "https://i.ytimg.com/vi/2YiwcA6bCPg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2YiwcA6bCPg?start=33",
       "url": "https://www.youtube.com/watch?v=2YiwcA6bCPg",
-      "duration": "PT257S"
+      "duration": "PT257S",
+      "uploadDate": "2023-07-29T06:00:03-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the Darce to Anaconda Switch in BJJ. Complete guide to grip
       "thumbnailUrl": "https://i.ytimg.com/vi/G3MRCCrK6Z0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/G3MRCCrK6Z0?start=127",
       "url": "https://www.youtube.com/watch?v=G3MRCCrK6Z0",
-      "duration": "PT211S"
+      "duration": "PT211S",
+      "uploadDate": "2015-05-19T12:53:14-07:00"
     }
   ]
 }

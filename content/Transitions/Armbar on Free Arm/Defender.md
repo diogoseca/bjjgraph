@@ -165,7 +165,8 @@ description: "How to defend against Armbar on Free Arm in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/b0Efpfxlxbs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/b0Efpfxlxbs?start=82",
       "url": "https://www.youtube.com/watch?v=b0Efpfxlxbs",
-      "duration": "PT1139S"
+      "duration": "PT1139S",
+      "uploadDate": "2018-03-09T12:51:01-08:00"
     }
   ]
 }

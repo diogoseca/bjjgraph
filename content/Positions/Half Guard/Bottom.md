@@ -171,7 +171,8 @@ description: "Master Half Guard Bottom with comprehensive sweeps, submissions, a
       "thumbnailUrl": "https://i.ytimg.com/vi/15kus9CLg2s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/15kus9CLg2s",
       "url": "https://www.youtube.com/watch?v=15kus9CLg2s",
-      "duration": "PT512S"
+      "duration": "PT512S",
+      "uploadDate": "2020-11-08T12:15:11-08:00"
     }
   ]
 }

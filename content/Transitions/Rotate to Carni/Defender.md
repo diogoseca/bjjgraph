@@ -165,7 +165,8 @@ description: "Rotate to Carni (defender): A leg clearing the head with an overho
       "thumbnailUrl": "https://i.ytimg.com/vi/0-SG9igq40E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0-SG9igq40E",
       "url": "https://www.youtube.com/watch?v=0-SG9igq40E",
-      "duration": "PT14S"
+      "duration": "PT14S",
+      "uploadDate": "2019-04-18T12:43:06-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Rotate to Carni (defender): A leg clearing the head with an overho
       "thumbnailUrl": "https://i.ytimg.com/vi/AvivOVuYcCk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AvivOVuYcCk",
       "url": "https://www.youtube.com/watch?v=AvivOVuYcCk",
-      "duration": "PT131S"
+      "duration": "PT131S",
+      "uploadDate": "2022-10-27T08:32:14-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Rotate to Carni (defender): A leg clearing the head with an overho
       "thumbnailUrl": "https://i.ytimg.com/vi/FkthdKIbacI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FkthdKIbacI",
       "url": "https://www.youtube.com/watch?v=FkthdKIbacI",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-06-06T00:00:08-07:00"
     }
   ]
 }

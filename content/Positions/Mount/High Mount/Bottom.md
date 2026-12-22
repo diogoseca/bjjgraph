@@ -170,7 +170,8 @@ description: "Survive and escape High Mount Bottom in BJJ. Emergency defensive s
       "thumbnailUrl": "https://i.ytimg.com/vi/_05Lwonu0mw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_05Lwonu0mw",
       "url": "https://www.youtube.com/watch?v=_05Lwonu0mw",
-      "duration": "PT78S"
+      "duration": "PT78S",
+      "uploadDate": "2022-08-03T14:33:25-07:00"
     }
   ]
 }

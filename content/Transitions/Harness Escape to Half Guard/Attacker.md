@@ -197,7 +197,8 @@ description: "Complete guide to executing the Harness Escape to Half Guard. Lear
       "thumbnailUrl": "https://i.ytimg.com/vi/YEP39kvH66M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YEP39kvH66M",
       "url": "https://www.youtube.com/watch?v=YEP39kvH66M",
-      "duration": "PT288S"
+      "duration": "PT288S",
+      "uploadDate": "2023-05-20T12:17:56-07:00"
     }
   ]
 }

@@ -197,7 +197,8 @@ description: "Execute the Americana shoulder lock from 3-4 Mount. Setup grips, f
       "thumbnailUrl": "https://i.ytimg.com/vi/3iXOWMoZYRA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3iXOWMoZYRA",
       "url": "https://www.youtube.com/watch?v=3iXOWMoZYRA",
-      "duration": "PT33S"
+      "duration": "PT33S",
+      "uploadDate": "2019-06-30T18:35:35-07:00"
     }
   ]
 }

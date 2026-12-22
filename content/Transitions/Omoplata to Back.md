@@ -51,7 +51,8 @@ description: "Master the Omoplata to Back transition in BJJ. Convert your oppone
       "thumbnailUrl": "https://i.ytimg.com/vi/gJlOvuUYr4E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gJlOvuUYr4E?start=55",
       "url": "https://www.youtube.com/watch?v=gJlOvuUYr4E",
-      "duration": "PT204S"
+      "duration": "PT204S",
+      "uploadDate": "2021-05-17T07:56:11-07:00"
     }
   ]
 }

@@ -157,7 +157,8 @@ description: "Defend the Deep Half Sweep in BJJ. Recognition cues, defensive cou
       "thumbnailUrl": "https://i.ytimg.com/vi/wZRvy4-ula4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wZRvy4-ula4",
       "url": "https://www.youtube.com/watch?v=wZRvy4-ula4",
-      "duration": "PT277S"
+      "duration": "PT277S",
+      "uploadDate": "2023-06-29T05:26:47-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the Rear Naked Choke from Body Triangle with expert finishi
       "thumbnailUrl": "https://i.ytimg.com/vi/3OkCuU0B0UE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3OkCuU0B0UE",
       "url": "https://www.youtube.com/watch?v=3OkCuU0B0UE",
-      "duration": "PT27S"
+      "duration": "PT27S",
+      "uploadDate": "2023-07-08T12:23:37-07:00"
     }
   ]
 }

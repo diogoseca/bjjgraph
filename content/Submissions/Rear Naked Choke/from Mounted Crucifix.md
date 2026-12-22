@@ -51,7 +51,8 @@ description: "Learn to finish and defend the rear naked choke from mounted cruci
       "thumbnailUrl": "https://i.ytimg.com/vi/amVyOvT2yJs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/amVyOvT2yJs",
       "url": "https://www.youtube.com/watch?v=amVyOvT2yJs",
-      "duration": "PT14S"
+      "duration": "PT14S",
+      "uploadDate": "2022-01-30T16:09:38-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Learn to finish and defend the rear naked choke from mounted cruci
       "thumbnailUrl": "https://i.ytimg.com/vi/Rda9-d1WqP8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Rda9-d1WqP8?start=74",
       "url": "https://www.youtube.com/watch?v=Rda9-d1WqP8",
-      "duration": "PT117S"
+      "duration": "PT117S",
+      "uploadDate": "2022-09-05T15:59:59-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Learn to finish and defend the rear naked choke from mounted cruci
       "thumbnailUrl": "https://i.ytimg.com/vi/3t6j9HT6Mr8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3t6j9HT6Mr8",
       "url": "https://www.youtube.com/watch?v=3t6j9HT6Mr8",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2019-12-10T12:26:31-08:00"
     },
     {
       "@type": "VideoObject",
@@ -81,7 +84,8 @@ description: "Learn to finish and defend the rear naked choke from mounted cruci
       "thumbnailUrl": "https://i.ytimg.com/vi/pyZ65EYfirU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pyZ65EYfirU",
       "url": "https://www.youtube.com/watch?v=pyZ65EYfirU",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2019-01-02T10:48:10-08:00"
     }
   ]
 }

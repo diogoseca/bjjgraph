@@ -191,7 +191,8 @@ description: "How to execute Gogoplata in BJJ. Attacking perspective with setup,
       "thumbnailUrl": "https://i.ytimg.com/vi/4Opp0j7UmlU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4Opp0j7UmlU",
       "url": "https://www.youtube.com/watch?v=4Opp0j7UmlU",
-      "duration": "PT21S"
+      "duration": "PT21S",
+      "uploadDate": "2018-11-27T06:01:40-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Gogoplata in BJJ. Attacking perspective with setup,
       "thumbnailUrl": "https://i.ytimg.com/vi/PqAJraYllQI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PqAJraYllQI",
       "url": "https://www.youtube.com/watch?v=PqAJraYllQI",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2023-08-12T09:50:37-07:00"
     }
   ]
 }

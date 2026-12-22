@@ -165,7 +165,8 @@ description: "How to defend against Kimura from Guard in BJJ. Recognition, escap
       "thumbnailUrl": "https://i.ytimg.com/vi/a6vbWASwse8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/a6vbWASwse8",
       "url": "https://www.youtube.com/watch?v=a6vbWASwse8",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2018-03-14T19:41:30-07:00"
     }
   ]
 }

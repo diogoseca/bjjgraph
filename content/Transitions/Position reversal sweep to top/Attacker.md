@@ -185,7 +185,8 @@ description: "How to execute Position reversal sweep to top in BJJ. Attacking pe
       "thumbnailUrl": "https://i.ytimg.com/vi/ApUlhig3oH4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ApUlhig3oH4?start=22",
       "url": "https://www.youtube.com/watch?v=ApUlhig3oH4",
-      "duration": "PT141S"
+      "duration": "PT141S",
+      "uploadDate": "2021-09-04T05:34:56-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Position reversal sweep to top in BJJ. Attacking pe
       "thumbnailUrl": "https://i.ytimg.com/vi/1VozlOhclEo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1VozlOhclEo",
       "url": "https://www.youtube.com/watch?v=1VozlOhclEo",
-      "duration": "PT237S"
+      "duration": "PT237S",
+      "uploadDate": "2022-09-20T08:59:28-07:00"
     }
   ]
 }

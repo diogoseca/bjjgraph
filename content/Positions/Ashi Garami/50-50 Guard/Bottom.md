@@ -170,7 +170,8 @@ description: "Master 50-50 Guard Bottom defensive strategies. Learn heel protect
       "thumbnailUrl": "https://i.ytimg.com/vi/c0h_XUG_R_o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/c0h_XUG_R_o",
       "url": "https://www.youtube.com/watch?v=c0h_XUG_R_o",
-      "duration": "PT369S"
+      "duration": "PT369S",
+      "uploadDate": "2021-06-03T09:25:23-07:00"
     }
   ]
 }

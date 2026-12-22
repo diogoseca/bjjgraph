@@ -159,7 +159,8 @@ description: "Complete guide to defending the calf slicer from twister side cont
       "thumbnailUrl": "https://i.ytimg.com/vi/UIaZYXwrDJM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UIaZYXwrDJM",
       "url": "https://www.youtube.com/watch?v=UIaZYXwrDJM",
-      "duration": "PT21S"
+      "duration": "PT21S",
+      "uploadDate": "2016-10-24T06:26:50-07:00"
     }
   ]
 }

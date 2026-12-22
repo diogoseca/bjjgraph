@@ -51,7 +51,8 @@ description: "A Carni-to-Gogoplata setup changes a shoulder-lock configuration i
       "thumbnailUrl": "https://i.ytimg.com/vi/4Opp0j7UmlU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4Opp0j7UmlU",
       "url": "https://www.youtube.com/watch?v=4Opp0j7UmlU",
-      "duration": "PT21S"
+      "duration": "PT21S",
+      "uploadDate": "2018-11-27T06:01:40-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "A Carni-to-Gogoplata setup changes a shoulder-lock configuration i
       "thumbnailUrl": "https://i.ytimg.com/vi/X73jEbuUaxQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/X73jEbuUaxQ",
       "url": "https://www.youtube.com/watch?v=X73jEbuUaxQ",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2021-09-21T19:36:55-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "A Carni-to-Gogoplata setup changes a shoulder-lock configuration i
       "thumbnailUrl": "https://i.ytimg.com/vi/VbLlhI0aZC8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VbLlhI0aZC8",
       "url": "https://www.youtube.com/watch?v=VbLlhI0aZC8",
-      "duration": "PT68S"
+      "duration": "PT68S",
+      "uploadDate": "2022-10-08T15:59:16-07:00"
     }
   ]
 }

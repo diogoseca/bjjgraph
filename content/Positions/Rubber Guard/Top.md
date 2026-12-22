@@ -164,7 +164,8 @@ description: "Defend Rubber Guard from top with systematic escape protocols. Lea
       "thumbnailUrl": "https://i.ytimg.com/vi/AvivOVuYcCk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AvivOVuYcCk",
       "url": "https://www.youtube.com/watch?v=AvivOVuYcCk",
-      "duration": "PT131S"
+      "duration": "PT131S",
+      "uploadDate": "2022-10-27T08:32:14-07:00"
     }
   ]
 }

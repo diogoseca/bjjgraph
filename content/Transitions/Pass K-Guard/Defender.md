@@ -157,7 +157,8 @@ description: "Learn to defend the K-Guard pass from the bottom player perspectiv
       "thumbnailUrl": "https://i.ytimg.com/vi/7nIC9V7U3gk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7nIC9V7U3gk",
       "url": "https://www.youtube.com/watch?v=7nIC9V7U3gk",
-      "duration": "PT113S"
+      "duration": "PT113S",
+      "uploadDate": "2026-11-12T04:00:09-08:00"
     }
   ]
 }

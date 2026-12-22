@@ -185,7 +185,8 @@ description: "Posture Recovery to Closed Guard (attacker): Avoid extending an ar
       "thumbnailUrl": "https://i.ytimg.com/vi/8i0nvpE4aAI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8i0nvpE4aAI",
       "url": "https://www.youtube.com/watch?v=8i0nvpE4aAI",
-      "duration": "PT50S"
+      "duration": "PT50S",
+      "uploadDate": "2019-01-12T17:37:02-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Posture Recovery to Closed Guard (attacker): Avoid extending an ar
       "thumbnailUrl": "https://i.ytimg.com/vi/PYk5Ei2IZBk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PYk5Ei2IZBk",
       "url": "https://www.youtube.com/watch?v=PYk5Ei2IZBk",
-      "duration": "PT53S"
+      "duration": "PT53S",
+      "uploadDate": "2020-08-17T11:31:47-07:00"
     }
   ]
 }

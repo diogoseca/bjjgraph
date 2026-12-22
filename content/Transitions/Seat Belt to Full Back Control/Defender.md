@@ -157,7 +157,8 @@ description: "Learn to prevent hook insertion from seat belt back control. Defen
       "thumbnailUrl": "https://i.ytimg.com/vi/hGzykDrlskc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hGzykDrlskc",
       "url": "https://www.youtube.com/watch?v=hGzykDrlskc",
-      "duration": "PT139S"
+      "duration": "PT139S",
+      "uploadDate": "2023-06-21T09:38:19-07:00"
     }
   ]
 }

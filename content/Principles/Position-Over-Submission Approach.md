@@ -158,7 +158,8 @@ description: "Build and preserve positional control when attacking, and change c
       "thumbnailUrl": "https://i.ytimg.com/vi/MP06_BxtJkU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MP06_BxtJkU",
       "url": "https://www.youtube.com/watch?v=MP06_BxtJkU",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-08-05T10:42:55-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Build and preserve positional control when attacking, and change c
       "description": "Position-Over-Submission Approach film study: What position over submission means.",
       "thumbnailUrl": "https://i.ytimg.com/vi/DmA6Lay6vt4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DmA6Lay6vt4",
-      "url": "https://www.youtube.com/watch?v=DmA6Lay6vt4"
+      "url": "https://www.youtube.com/watch?v=DmA6Lay6vt4",
+      "uploadDate": "2025-10-14T15:21:20-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Build and preserve positional control when attacking, and change c
       "thumbnailUrl": "https://i.ytimg.com/vi/HxLJTGnVsMo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HxLJTGnVsMo",
       "url": "https://www.youtube.com/watch?v=HxLJTGnVsMo",
-      "duration": "PT159S"
+      "duration": "PT159S",
+      "uploadDate": "2013-12-13T07:23:57-08:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Build and preserve positional control when attacking, and change c
       "thumbnailUrl": "https://i.ytimg.com/vi/aJrAulixy9Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aJrAulixy9Y",
       "url": "https://www.youtube.com/watch?v=aJrAulixy9Y",
-      "duration": "PT228S"
+      "duration": "PT228S",
+      "uploadDate": "2022-03-17T06:00:25-07:00"
     }
   ]
 }

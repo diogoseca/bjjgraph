@@ -51,7 +51,8 @@ description: "Invisible Collar is a high rubber-guard clinch in which the bottom
       "thumbnailUrl": "https://i.ytimg.com/vi/KCyIwacRKu8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KCyIwacRKu8",
       "url": "https://www.youtube.com/watch?v=KCyIwacRKu8",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2018-03-05T11:30:01-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Invisible Collar is a high rubber-guard clinch in which the bottom
       "thumbnailUrl": "https://i.ytimg.com/vi/GPWBygTM1b0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GPWBygTM1b0",
       "url": "https://www.youtube.com/watch?v=GPWBygTM1b0",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2011-05-16T16:19:40-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Invisible Collar is a high rubber-guard clinch in which the bottom
       "thumbnailUrl": "https://i.ytimg.com/vi/efFII9gjTrY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/efFII9gjTrY",
       "url": "https://www.youtube.com/watch?v=efFII9gjTrY",
-      "duration": "PT186S"
+      "duration": "PT186S",
+      "uploadDate": "2009-03-31T17:50:32-07:00"
     }
   ]
 }

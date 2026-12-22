@@ -51,7 +51,8 @@ description: "Master the belly down armbar finish from mounted crucifix. Learn p
       "thumbnailUrl": "https://i.ytimg.com/vi/5eA_LJK-gJo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5eA_LJK-gJo",
       "url": "https://www.youtube.com/watch?v=5eA_LJK-gJo",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2021-03-02T19:25:05-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the belly down armbar finish from mounted crucifix. Learn p
       "thumbnailUrl": "https://i.ytimg.com/vi/MIo1Q07Ng6U/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MIo1Q07Ng6U",
       "url": "https://www.youtube.com/watch?v=MIo1Q07Ng6U",
-      "duration": "PT110S"
+      "duration": "PT110S",
+      "uploadDate": "2023-04-23T16:00:09-07:00"
     }
   ]
 }

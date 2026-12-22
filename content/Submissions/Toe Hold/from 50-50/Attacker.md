@@ -191,7 +191,8 @@ description: "How to execute Toe Hold from 50-50 in BJJ. Attacking perspective w
       "thumbnailUrl": "https://i.ytimg.com/vi/xwaJm1Ft5lc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xwaJm1Ft5lc",
       "url": "https://www.youtube.com/watch?v=xwaJm1Ft5lc",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2020-12-17T10:13:54-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Toe Hold from 50-50 in BJJ. Attacking perspective w
       "thumbnailUrl": "https://i.ytimg.com/vi/BbPdLSszYt8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BbPdLSszYt8",
       "url": "https://www.youtube.com/watch?v=BbPdLSszYt8",
-      "duration": "PT69S"
+      "duration": "PT69S",
+      "uploadDate": "2018-02-22T09:10:59-08:00"
     }
   ]
 }

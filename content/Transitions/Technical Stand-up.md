@@ -51,7 +51,8 @@ description: "Master Technical Stand-up in BJJ. Essential escape from bottom to 
       "thumbnailUrl": "https://i.ytimg.com/vi/mr9HJep7zA0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mr9HJep7zA0",
       "url": "https://www.youtube.com/watch?v=mr9HJep7zA0",
-      "duration": "PT145S"
+      "duration": "PT145S",
+      "uploadDate": "2018-06-01T19:05:53-07:00"
     }
   ]
 }

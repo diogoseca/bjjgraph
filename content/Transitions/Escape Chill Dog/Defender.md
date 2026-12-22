@@ -165,7 +165,8 @@ description: "Escape Chill Dog (defender): Keep the free hand available for fram
       "thumbnailUrl": "https://i.ytimg.com/vi/2zillrf6gGs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2zillrf6gGs",
       "url": "https://www.youtube.com/watch?v=2zillrf6gGs",
-      "duration": "PT195S"
+      "duration": "PT195S",
+      "uploadDate": "2021-03-21T18:50:07-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Escape Chill Dog (defender): Keep the free hand available for fram
       "thumbnailUrl": "https://i.ytimg.com/vi/JZ-h0ohQTvA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JZ-h0ohQTvA",
       "url": "https://www.youtube.com/watch?v=JZ-h0ohQTvA",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2018-12-25T15:42:42-08:00"
     }
   ]
 }

@@ -191,7 +191,8 @@ description: "Learn to finish the Americana from Kuzure Kesa Gatame with step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/TJPZ25zTtqk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TJPZ25zTtqk?start=37",
       "url": "https://www.youtube.com/watch?v=TJPZ25zTtqk",
-      "duration": "PT143S"
+      "duration": "PT143S",
+      "uploadDate": "2017-11-22T15:48:58-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to finish the Americana from Kuzure Kesa Gatame with step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/iGVWSwxKCII/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iGVWSwxKCII",
       "url": "https://www.youtube.com/watch?v=iGVWSwxKCII",
-      "duration": "PT141S"
+      "duration": "PT141S",
+      "uploadDate": "2023-04-28T08:48:31-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Learn to finish the Americana from Kuzure Kesa Gatame with step-by
       "thumbnailUrl": "https://i.ytimg.com/vi/SkFE9CBKvsA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SkFE9CBKvsA",
       "url": "https://www.youtube.com/watch?v=SkFE9CBKvsA",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2020-03-02T13:54:21-08:00"
     }
   ]
 }

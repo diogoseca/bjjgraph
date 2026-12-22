@@ -51,7 +51,8 @@ description: "Master the calf slicer from twister control in BJJ. Learn setup me
       "thumbnailUrl": "https://i.ytimg.com/vi/FhaUPcjiQpI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FhaUPcjiQpI",
       "url": "https://www.youtube.com/watch?v=FhaUPcjiQpI",
-      "duration": "PT401S"
+      "duration": "PT401S",
+      "uploadDate": "2020-04-02T10:42:08-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the calf slicer from twister control in BJJ. Learn setup me
       "thumbnailUrl": "https://i.ytimg.com/vi/PeTL7X19Imo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PeTL7X19Imo?start=32",
       "url": "https://www.youtube.com/watch?v=PeTL7X19Imo",
-      "duration": "PT143S"
+      "duration": "PT143S",
+      "uploadDate": "2020-04-05T06:39:31-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the calf slicer from twister control in BJJ. Learn setup me
       "thumbnailUrl": "https://i.ytimg.com/vi/4gzXKLfRlYY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4gzXKLfRlYY",
       "url": "https://www.youtube.com/watch?v=4gzXKLfRlYY",
-      "duration": "PT82S"
+      "duration": "PT82S",
+      "uploadDate": "2019-01-28T11:20:20-08:00"
     }
   ]
 }

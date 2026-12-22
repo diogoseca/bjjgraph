@@ -51,7 +51,8 @@ description: "Master the Smash Pass from Knee Shield in BJJ. Step-by-step guide 
       "thumbnailUrl": "https://i.ytimg.com/vi/K5fo_WDquJ0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/K5fo_WDquJ0",
       "url": "https://www.youtube.com/watch?v=K5fo_WDquJ0",
-      "duration": "PT203S"
+      "duration": "PT203S",
+      "uploadDate": "2013-10-16T07:22:16-07:00"
     }
   ]
 }

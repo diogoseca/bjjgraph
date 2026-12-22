@@ -170,7 +170,8 @@ description: "Defend and escape body triangle position in BJJ. Strategic guide c
       "thumbnailUrl": "https://i.ytimg.com/vi/hgaULMND3ag/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hgaULMND3ag",
       "url": "https://www.youtube.com/watch?v=hgaULMND3ag",
-      "duration": "PT129S"
+      "duration": "PT129S",
+      "uploadDate": "2021-03-28T05:30:10-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Defend and escape body triangle position in BJJ. Strategic guide c
       "thumbnailUrl": "https://i.ytimg.com/vi/XXnVvrZXGOs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XXnVvrZXGOs",
       "url": "https://www.youtube.com/watch?v=XXnVvrZXGOs",
-      "duration": "PT173S"
+      "duration": "PT173S",
+      "uploadDate": "2019-08-13T12:00:07-07:00"
     }
   ]
 }

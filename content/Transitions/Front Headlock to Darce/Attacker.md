@@ -191,7 +191,8 @@ description: "How to execute Front Headlock to Darce in BJJ. Attacking perspecti
       "thumbnailUrl": "https://i.ytimg.com/vi/BMU1_wfjYTw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BMU1_wfjYTw",
       "url": "https://www.youtube.com/watch?v=BMU1_wfjYTw",
-      "duration": "PT100S"
+      "duration": "PT100S",
+      "uploadDate": "2021-01-10T12:01:26-08:00"
     }
   ]
 }

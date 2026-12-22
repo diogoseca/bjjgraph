@@ -157,7 +157,8 @@ description: "Distance control manages the space between players so you can ente
       "description": "Distance Control film study: Managing distance in self-defense.",
       "thumbnailUrl": "https://i.ytimg.com/vi/pawETVGdcGM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pawETVGdcGM",
-      "url": "https://www.youtube.com/watch?v=pawETVGdcGM"
+      "url": "https://www.youtube.com/watch?v=pawETVGdcGM",
+      "uploadDate": "2025-07-09T14:27:28-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Distance control manages the space between players so you can ente
       "thumbnailUrl": "https://i.ytimg.com/vi/zJhskfuh8Ts/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zJhskfuh8Ts",
       "url": "https://www.youtube.com/watch?v=zJhskfuh8Ts",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2022-01-14T06:48:20-08:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Distance control manages the space between players so you can ente
       "thumbnailUrl": "https://i.ytimg.com/vi/TjGVpKRUUWc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TjGVpKRUUWc",
       "url": "https://www.youtube.com/watch?v=TjGVpKRUUWc",
-      "duration": "PT819S"
+      "duration": "PT819S",
+      "uploadDate": "2022-04-04T09:00:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Distance control manages the space between players so you can ente
       "thumbnailUrl": "https://i.ytimg.com/vi/cdV5cRGYsyA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/cdV5cRGYsyA",
       "url": "https://www.youtube.com/watch?v=cdV5cRGYsyA",
-      "duration": "PT513S"
+      "duration": "PT513S",
+      "uploadDate": "2023-03-29T04:49:13-07:00"
     }
   ]
 }

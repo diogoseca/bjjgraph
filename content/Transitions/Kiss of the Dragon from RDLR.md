@@ -51,7 +51,8 @@ description: "Master the Kiss of the Dragon from Reverse De La Riva Guard. Compl
       "thumbnailUrl": "https://i.ytimg.com/vi/mLz3HoS2XLw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mLz3HoS2XLw",
       "url": "https://www.youtube.com/watch?v=mLz3HoS2XLw",
-      "duration": "PT26S"
+      "duration": "PT26S",
+      "uploadDate": "2022-12-08T07:08:29-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Kiss of the Dragon from Reverse De La Riva Guard. Compl
       "thumbnailUrl": "https://i.ytimg.com/vi/yMPxcUHeK38/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yMPxcUHeK38",
       "url": "https://www.youtube.com/watch?v=yMPxcUHeK38",
-      "duration": "PT53S"
+      "duration": "PT53S",
+      "uploadDate": "2022-05-03T16:56:38-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Kiss of the Dragon from Reverse De La Riva Guard. Compl
       "thumbnailUrl": "https://i.ytimg.com/vi/Nj002G_Btm4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Nj002G_Btm4",
       "url": "https://www.youtube.com/watch?v=Nj002G_Btm4",
-      "duration": "PT65S"
+      "duration": "PT65S",
+      "uploadDate": "2020-04-07T10:15:57-07:00"
     }
   ]
 }

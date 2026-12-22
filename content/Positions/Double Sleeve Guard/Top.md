@@ -170,7 +170,8 @@ description: "Master Double Sleeve Guard Top in BJJ. Complete guide covering pas
       "thumbnailUrl": "https://i.ytimg.com/vi/_vUNYRbf-fo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_vUNYRbf-fo",
       "url": "https://www.youtube.com/watch?v=_vUNYRbf-fo",
-      "duration": "PT190S"
+      "duration": "PT190S",
+      "uploadDate": "2017-02-25T13:34:30-08:00"
     }
   ]
 }

@@ -191,7 +191,8 @@ description: "Execute the Escape from Kesa Gatame in BJJ. Step-by-step guide to 
       "thumbnailUrl": "https://i.ytimg.com/vi/chpoSczCLTI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/chpoSczCLTI",
       "url": "https://www.youtube.com/watch?v=chpoSczCLTI",
-      "duration": "PT19S"
+      "duration": "PT19S",
+      "uploadDate": "2022-09-29T13:28:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Execute the Escape from Kesa Gatame in BJJ. Step-by-step guide to 
       "thumbnailUrl": "https://i.ytimg.com/vi/2M_6VytUaus/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2M_6VytUaus",
       "url": "https://www.youtube.com/watch?v=2M_6VytUaus",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2021-03-09T19:43:15-08:00"
     }
   ]
 }

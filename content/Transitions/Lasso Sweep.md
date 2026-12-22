@@ -51,7 +51,8 @@ description: "Master the Lasso Sweep in BJJ. Step-by-step guide to sweeping from
       "thumbnailUrl": "https://i.ytimg.com/vi/yBMlXlVefPA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yBMlXlVefPA",
       "url": "https://www.youtube.com/watch?v=yBMlXlVefPA",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2022-04-06T06:16:45-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Lasso Sweep in BJJ. Step-by-step guide to sweeping from
       "thumbnailUrl": "https://i.ytimg.com/vi/42uccYQUAgE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/42uccYQUAgE",
       "url": "https://www.youtube.com/watch?v=42uccYQUAgE",
-      "duration": "PT84S"
+      "duration": "PT84S",
+      "uploadDate": "2020-09-19T12:59:38-07:00"
     }
   ]
 }

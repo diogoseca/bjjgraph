@@ -157,7 +157,8 @@ description: "Defend the body lock takedown from clinch with systematic grip den
       "thumbnailUrl": "https://i.ytimg.com/vi/zMtDSUENjIA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zMtDSUENjIA?start=86",
       "url": "https://www.youtube.com/watch?v=zMtDSUENjIA",
-      "duration": "PT304S"
+      "duration": "PT304S",
+      "uploadDate": "2022-07-05T12:53:54-07:00"
     }
   ]
 }

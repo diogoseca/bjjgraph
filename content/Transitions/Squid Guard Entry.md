@@ -51,7 +51,8 @@ description: "Learn Squid Guard Entry in BJJ. Step-by-step lapel wrap around opp
       "thumbnailUrl": "https://i.ytimg.com/vi/mIUc5788gsw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mIUc5788gsw",
       "url": "https://www.youtube.com/watch?v=mIUc5788gsw",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2022-01-02T17:54:23-08:00"
     }
   ]
 }

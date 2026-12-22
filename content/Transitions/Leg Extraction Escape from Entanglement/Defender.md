@@ -157,7 +157,8 @@ description: "Defend against the Leg Extraction Escape from your leg entanglemen
       "thumbnailUrl": "https://i.ytimg.com/vi/p0dFynBvQZw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/p0dFynBvQZw?start=25",
       "url": "https://www.youtube.com/watch?v=p0dFynBvQZw",
-      "duration": "PT144S"
+      "duration": "PT144S",
+      "uploadDate": "2020-12-30T07:48:38-08:00"
     }
   ]
 }

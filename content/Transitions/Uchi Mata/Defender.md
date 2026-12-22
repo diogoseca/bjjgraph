@@ -166,7 +166,8 @@ description: "How to defend against Uchi Mata in BJJ. Recognition cues, defensiv
       "thumbnailUrl": "https://i.ytimg.com/vi/0Fpw60A1_pw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0Fpw60A1_pw",
       "url": "https://www.youtube.com/watch?v=0Fpw60A1_pw",
-      "duration": "PT33S"
+      "duration": "PT33S",
+      "uploadDate": "2018-05-31T05:00:01-07:00"
     },
     {
       "@type": "VideoObject",
@@ -176,7 +177,8 @@ description: "How to defend against Uchi Mata in BJJ. Recognition cues, defensiv
       "thumbnailUrl": "https://i.ytimg.com/vi/lctx64XV6gE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lctx64XV6gE",
       "url": "https://www.youtube.com/watch?v=lctx64XV6gE",
-      "duration": "PT316S"
+      "duration": "PT316S",
+      "uploadDate": "2015-10-17T00:06:14-07:00"
     }
   ]
 }

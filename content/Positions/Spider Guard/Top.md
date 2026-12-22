@@ -170,7 +170,8 @@ description: "Master Spider Guard Top in BJJ. Learn grip breaking, passing strat
       "thumbnailUrl": "https://i.ytimg.com/vi/XK-wLG3B0xU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XK-wLG3B0xU",
       "url": "https://www.youtube.com/watch?v=XK-wLG3B0xU",
-      "duration": "PT204S"
+      "duration": "PT204S",
+      "uploadDate": "2023-08-25T10:00:33-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Spider Guard Top in BJJ. Learn grip breaking, passing strat
       "thumbnailUrl": "https://i.ytimg.com/vi/XnpPaSpf5QM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XnpPaSpf5QM",
       "url": "https://www.youtube.com/watch?v=XnpPaSpf5QM",
-      "duration": "PT163S"
+      "duration": "PT163S",
+      "uploadDate": "2019-10-12T08:07:59-07:00"
     },
     {
       "@type": "VideoObject",
@@ -190,7 +192,8 @@ description: "Master Spider Guard Top in BJJ. Learn grip breaking, passing strat
       "thumbnailUrl": "https://i.ytimg.com/vi/w5zek2cOaYA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/w5zek2cOaYA",
       "url": "https://www.youtube.com/watch?v=w5zek2cOaYA",
-      "duration": "PT142S"
+      "duration": "PT142S",
+      "uploadDate": "2023-10-28T01:18:46-07:00"
     }
   ]
 }

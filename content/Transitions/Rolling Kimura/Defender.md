@@ -165,7 +165,8 @@ description: "How to defend against the Rolling Kimura in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/17KEJsZFggA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/17KEJsZFggA",
       "url": "https://www.youtube.com/watch?v=17KEJsZFggA",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2019-03-01T10:58:31-08:00"
     }
   ]
 }

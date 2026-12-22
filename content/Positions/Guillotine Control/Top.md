@@ -170,7 +170,8 @@ description: "Master Guillotine Control Top position in BJJ. Dominant control wi
       "thumbnailUrl": "https://i.ytimg.com/vi/VvkYx4zEWNo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VvkYx4zEWNo",
       "url": "https://www.youtube.com/watch?v=VvkYx4zEWNo",
-      "duration": "PT956S"
+      "duration": "PT956S",
+      "uploadDate": "2020-09-16T10:08:41-07:00"
     }
   ]
 }

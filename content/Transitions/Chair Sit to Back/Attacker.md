@@ -197,7 +197,8 @@ description: "How to execute Chair Sit to Back in BJJ. Attacking perspective wit
       "thumbnailUrl": "https://i.ytimg.com/vi/xyrDkdfSLCk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xyrDkdfSLCk?start=52",
       "url": "https://www.youtube.com/watch?v=xyrDkdfSLCk",
-      "duration": "PT359S"
+      "duration": "PT359S",
+      "uploadDate": "2020-03-31T20:00:16-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the standing guard pull in BJJ. Complete guide covering gri
       "thumbnailUrl": "https://i.ytimg.com/vi/P7mhNq9atUo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/P7mhNq9atUo?start=23",
       "url": "https://www.youtube.com/watch?v=P7mhNq9atUo",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2019-08-05T21:30:51-07:00"
     }
   ]
 }

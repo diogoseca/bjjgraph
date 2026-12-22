@@ -51,7 +51,8 @@ description: "Master Darce Control maintenance in BJJ. Complete guide to grip re
       "thumbnailUrl": "https://i.ytimg.com/vi/k58PT-1jyq0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/k58PT-1jyq0",
       "url": "https://www.youtube.com/watch?v=k58PT-1jyq0",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2020-05-15T09:33:37-07:00"
     }
   ]
 }

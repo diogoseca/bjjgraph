@@ -158,7 +158,8 @@ description: "Clamps use paired limbs to hold an opponent between them, limiting
       "thumbnailUrl": "https://i.ytimg.com/vi/gQWXO_L0jbU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gQWXO_L0jbU",
       "url": "https://www.youtube.com/watch?v=gQWXO_L0jbU",
-      "duration": "PT223S"
+      "duration": "PT223S",
+      "uploadDate": "2021-09-24T03:00:32-07:00"
     },
     {
       "@type": "VideoObject",
@@ -168,7 +169,8 @@ description: "Clamps use paired limbs to hold an opponent between them, limiting
       "thumbnailUrl": "https://i.ytimg.com/vi/ypi3ie6hKTI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ypi3ie6hKTI",
       "url": "https://www.youtube.com/watch?v=ypi3ie6hKTI",
-      "duration": "PT1103S"
+      "duration": "PT1103S",
+      "uploadDate": "2022-07-12T09:00:30-07:00"
     },
     {
       "@type": "VideoObject",
@@ -178,7 +180,8 @@ description: "Clamps use paired limbs to hold an opponent between them, limiting
       "thumbnailUrl": "https://i.ytimg.com/vi/E8x1Cva8hJ8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/E8x1Cva8hJ8",
       "url": "https://www.youtube.com/watch?v=E8x1Cva8hJ8",
-      "duration": "PT1664S"
+      "duration": "PT1664S",
+      "uploadDate": "2019-08-11T19:28:02-07:00"
     }
   ]
 }

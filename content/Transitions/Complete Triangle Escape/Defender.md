@@ -157,7 +157,8 @@ description: "Prevent the complete triangle escape as the attacking triangle hol
       "thumbnailUrl": "https://i.ytimg.com/vi/MiR4MDk68IE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MiR4MDk68IE?start=44",
       "url": "https://www.youtube.com/watch?v=MiR4MDk68IE",
-      "duration": "PT275S"
+      "duration": "PT275S",
+      "uploadDate": "2010-08-02T19:50:14-07:00"
     }
   ]
 }

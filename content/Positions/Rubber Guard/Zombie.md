@@ -51,7 +51,8 @@ description: "Zombie is the rubber-guard arm-pummeling action that moves the opp
       "thumbnailUrl": "https://i.ytimg.com/vi/2ajPv8XKfvY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2ajPv8XKfvY",
       "url": "https://www.youtube.com/watch?v=2ajPv8XKfvY",
-      "duration": "PT115S"
+      "duration": "PT115S",
+      "uploadDate": "2020-05-19T17:35:46-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Zombie is the rubber-guard arm-pummeling action that moves the opp
       "thumbnailUrl": "https://i.ytimg.com/vi/oSQ7BHerIow/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oSQ7BHerIow",
       "url": "https://www.youtube.com/watch?v=oSQ7BHerIow",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-12-02T08:00:33-08:00"
     }
   ]
 }

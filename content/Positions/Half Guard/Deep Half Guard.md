@@ -51,7 +51,8 @@ description: "Master Deep Half Guard in BJJ. Strategic guide covering sweeps, ba
       "thumbnailUrl": "https://i.ytimg.com/vi/_IGB9jEvXfo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_IGB9jEvXfo",
       "url": "https://www.youtube.com/watch?v=_IGB9jEvXfo",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2023-07-01T17:46:25-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Deep Half Guard in BJJ. Strategic guide covering sweeps, ba
       "thumbnailUrl": "https://i.ytimg.com/vi/rYMsh27-f7g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rYMsh27-f7g",
       "url": "https://www.youtube.com/watch?v=rYMsh27-f7g",
-      "duration": "PT263S"
+      "duration": "PT263S",
+      "uploadDate": "2018-04-30T18:54:22-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the Technical Stand Up from Ground in BJJ. Essential guide 
       "thumbnailUrl": "https://i.ytimg.com/vi/4yc0Swz_El0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4yc0Swz_El0",
       "url": "https://www.youtube.com/watch?v=4yc0Swz_El0",
-      "duration": "PT39S"
+      "duration": "PT39S",
+      "uploadDate": "2022-10-25T10:37:42-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Technical Stand Up from Ground in BJJ. Essential guide 
       "thumbnailUrl": "https://i.ytimg.com/vi/bRMQRElVLho/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bRMQRElVLho",
       "url": "https://www.youtube.com/watch?v=bRMQRElVLho",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2019-08-28T07:57:33-07:00"
     }
   ]
 }

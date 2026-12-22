@@ -165,7 +165,8 @@ description: "Defend and counter the Smash Half Butterfly pass in BJJ. Learn rec
       "thumbnailUrl": "https://i.ytimg.com/vi/rMk7qakFD6o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rMk7qakFD6o",
       "url": "https://www.youtube.com/watch?v=rMk7qakFD6o",
-      "duration": "PT165S"
+      "duration": "PT165S",
+      "uploadDate": "2026-01-06T06:14:59-08:00"
     }
   ]
 }

@@ -191,7 +191,8 @@ description: "How to execute Japanese Necktie in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/geGuiTx93x4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/geGuiTx93x4",
       "url": "https://www.youtube.com/watch?v=geGuiTx93x4",
-      "duration": "PT120S"
+      "duration": "PT120S",
+      "uploadDate": "2026-10-29T13:51:16-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Japanese Necktie in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/IZdoJMCc9B0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IZdoJMCc9B0",
       "url": "https://www.youtube.com/watch?v=IZdoJMCc9B0",
-      "duration": "PT334S"
+      "duration": "PT334S",
+      "uploadDate": "2026-02-06T11:30:03-08:00"
     }
   ]
 }

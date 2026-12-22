@@ -159,7 +159,8 @@ description: "Complete guide to defending the backstep from your De La Riva Guar
       "thumbnailUrl": "https://i.ytimg.com/vi/CT0Q1hDPeWQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CT0Q1hDPeWQ",
       "url": "https://www.youtube.com/watch?v=CT0Q1hDPeWQ",
-      "duration": "PT23S"
+      "duration": "PT23S",
+      "uploadDate": "2021-10-28T22:08:38-07:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "Complete guide to defending the backstep from your De La Riva Guar
       "thumbnailUrl": "https://i.ytimg.com/vi/a3ModDEKY6s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/a3ModDEKY6s",
       "url": "https://www.youtube.com/watch?v=a3ModDEKY6s",
-      "duration": "PT145S"
+      "duration": "PT145S",
+      "uploadDate": "2017-06-21T10:54:01-07:00"
     }
   ]
 }

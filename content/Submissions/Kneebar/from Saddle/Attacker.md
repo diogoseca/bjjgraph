@@ -191,7 +191,8 @@ description: "How to execute the kneebar from Saddle position in BJJ. Attacking 
       "thumbnailUrl": "https://i.ytimg.com/vi/fig6JjjU-bE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fig6JjjU-bE?start=59",
       "url": "https://www.youtube.com/watch?v=fig6JjjU-bE",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2022-04-01T12:53:44-07:00"
     }
   ]
 }

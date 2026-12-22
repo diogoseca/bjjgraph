@@ -165,7 +165,8 @@ description: "How to defend against Anaconda from Turtle in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/Yqz0JQuZGes/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Yqz0JQuZGes",
       "url": "https://www.youtube.com/watch?v=Yqz0JQuZGes",
-      "duration": "PT40S"
+      "duration": "PT40S",
+      "uploadDate": "2019-07-29T19:32:29-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Anaconda from Turtle in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/s94GexEkoQ0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/s94GexEkoQ0",
       "url": "https://www.youtube.com/watch?v=s94GexEkoQ0",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2019-07-18T07:15:57-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "How to defend against Anaconda from Turtle in BJJ. Recognition cue
       "thumbnailUrl": "https://i.ytimg.com/vi/N9MbEtAv_Lw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/N9MbEtAv_Lw",
       "url": "https://www.youtube.com/watch?v=N9MbEtAv_Lw",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-06-14T19:53:33-07:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "How to defend against Anaconda Choke in BJJ. Recognition cues, def
       "thumbnailUrl": "https://i.ytimg.com/vi/N9MbEtAv_Lw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/N9MbEtAv_Lw",
       "url": "https://www.youtube.com/watch?v=N9MbEtAv_Lw",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2022-06-14T19:53:33-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Anaconda Choke in BJJ. Recognition cues, def
       "thumbnailUrl": "https://i.ytimg.com/vi/SXm9wA1HcvM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SXm9wA1HcvM",
       "url": "https://www.youtube.com/watch?v=SXm9wA1HcvM",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2017-02-15T06:12:01-08:00"
     }
   ]
 }

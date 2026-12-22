@@ -51,7 +51,8 @@ description: "Master Turtle to Guard recovery in BJJ. Essential defensive transi
       "thumbnailUrl": "https://i.ytimg.com/vi/c-k3lA-yVhU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/c-k3lA-yVhU",
       "url": "https://www.youtube.com/watch?v=c-k3lA-yVhU",
-      "duration": "PT33S"
+      "duration": "PT33S",
+      "uploadDate": "2022-12-18T22:53:12-08:00"
     }
   ]
 }

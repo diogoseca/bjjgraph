@@ -51,7 +51,8 @@ description: "Learn Short Choke Attack from Gift Wrap in BJJ. Step-by-step execu
       "thumbnailUrl": "https://i.ytimg.com/vi/_NZYsO5P6SA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_NZYsO5P6SA",
       "url": "https://www.youtube.com/watch?v=_NZYsO5P6SA",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2016-11-16T11:34:21-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Learn Short Choke Attack from Gift Wrap in BJJ. Step-by-step execu
       "thumbnailUrl": "https://i.ytimg.com/vi/ADtdKI0M5hk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ADtdKI0M5hk?start=22",
       "url": "https://www.youtube.com/watch?v=ADtdKI0M5hk",
-      "duration": "PT145S"
+      "duration": "PT145S",
+      "uploadDate": "2023-01-05T15:53:34-08:00"
     }
   ]
 }

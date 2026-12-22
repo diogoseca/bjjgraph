@@ -165,7 +165,8 @@ description: "How to defend against Grip Break in BJJ. Recognition cues, defensi
       "thumbnailUrl": "https://i.ytimg.com/vi/EQPsSm8W4as/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EQPsSm8W4as?start=26",
       "url": "https://www.youtube.com/watch?v=EQPsSm8W4as",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2019-08-12T07:49:10-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master Arm in Guillotine in BJJ. High-percentage front headlock ch
       "thumbnailUrl": "https://i.ytimg.com/vi/NUnTxPvjCa0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NUnTxPvjCa0",
       "url": "https://www.youtube.com/watch?v=NUnTxPvjCa0",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2022-08-28T13:40:35-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Arm in Guillotine in BJJ. High-percentage front headlock ch
       "thumbnailUrl": "https://i.ytimg.com/vi/8AGCNn4ElSA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8AGCNn4ElSA",
       "url": "https://www.youtube.com/watch?v=8AGCNn4ElSA",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-10-10T19:43:31-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master Arm in Guillotine in BJJ. High-percentage front headlock ch
       "thumbnailUrl": "https://i.ytimg.com/vi/Dg1dvtWkXhE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Dg1dvtWkXhE",
       "url": "https://www.youtube.com/watch?v=Dg1dvtWkXhE",
-      "duration": "PT110S"
+      "duration": "PT110S",
+      "uploadDate": "2023-07-07T11:16:33-07:00"
     },
     {
       "@type": "VideoObject",
@@ -81,7 +84,8 @@ description: "Master Arm in Guillotine in BJJ. High-percentage front headlock ch
       "thumbnailUrl": "https://i.ytimg.com/vi/IvSVZuezQGo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IvSVZuezQGo",
       "url": "https://www.youtube.com/watch?v=IvSVZuezQGo",
-      "duration": "PT171S"
+      "duration": "PT171S",
+      "uploadDate": "2022-03-25T03:00:10-07:00"
     }
   ]
 }

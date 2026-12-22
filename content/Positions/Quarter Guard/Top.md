@@ -170,7 +170,8 @@ description: "Master Quarter Guard Top in BJJ. Complete guide covering passing s
       "thumbnailUrl": "https://i.ytimg.com/vi/-895S8sQTh8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-895S8sQTh8",
       "url": "https://www.youtube.com/watch?v=-895S8sQTh8",
-      "duration": "PT274S"
+      "duration": "PT274S",
+      "uploadDate": "2016-09-30T09:30:01-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the S Mount to Mounted Triangle transition in BJJ. Learn le
       "thumbnailUrl": "https://i.ytimg.com/vi/8-hYlvwOqgU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8-hYlvwOqgU",
       "url": "https://www.youtube.com/watch?v=8-hYlvwOqgU",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2015-06-10T05:16:42-07:00"
     }
   ]
 }

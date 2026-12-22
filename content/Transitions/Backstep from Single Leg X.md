@@ -51,7 +51,8 @@ description: "Master the Backstep from Single Leg X-Guard pass in BJJ. Step-by-s
       "thumbnailUrl": "https://i.ytimg.com/vi/RGcGInZB7uM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RGcGInZB7uM",
       "url": "https://www.youtube.com/watch?v=RGcGInZB7uM",
-      "duration": "PT122S"
+      "duration": "PT122S",
+      "uploadDate": "2023-08-22T10:55:34-07:00"
     }
   ]
 }

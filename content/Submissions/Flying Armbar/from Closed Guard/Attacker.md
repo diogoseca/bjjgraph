@@ -191,7 +191,8 @@ description: "How to execute Flying Armbar in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/chFHrPFWQ6Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/chFHrPFWQ6Q",
       "url": "https://www.youtube.com/watch?v=chFHrPFWQ6Q",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2017-04-13T03:43:36-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Flying Armbar in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/RgZdYVZqbwA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RgZdYVZqbwA?start=48",
       "url": "https://www.youtube.com/watch?v=RgZdYVZqbwA",
-      "duration": "PT248S"
+      "duration": "PT248S",
+      "uploadDate": "2015-08-30T19:51:46-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "How to execute Flying Armbar in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/9BHfe_ar48Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9BHfe_ar48Q",
       "url": "https://www.youtube.com/watch?v=9BHfe_ar48Q",
-      "duration": "PT19S"
+      "duration": "PT19S",
+      "uploadDate": "2022-10-20T06:46:11-07:00"
     }
   ]
 }

@@ -159,7 +159,8 @@ description: "Defend the Breadcutter Choke from Side Control. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/u3QCYxp87uk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/u3QCYxp87uk",
       "url": "https://www.youtube.com/watch?v=u3QCYxp87uk",
-      "duration": "PT225S"
+      "duration": "PT225S",
+      "uploadDate": "2018-05-09T14:28:09-07:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "Defend the Breadcutter Choke from Side Control. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/gwqRwPsnNnQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gwqRwPsnNnQ",
       "url": "https://www.youtube.com/watch?v=gwqRwPsnNnQ",
-      "duration": "PT194S"
+      "duration": "PT194S",
+      "uploadDate": "2025-03-22T22:43:15-07:00"
     }
   ]
 }

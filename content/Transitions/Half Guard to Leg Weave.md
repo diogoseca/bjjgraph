@@ -52,7 +52,8 @@ description: "Entering Leg Weave from half guard threads an arm through the leg 
       "thumbnailUrl": "https://i.ytimg.com/vi/4LIBFmas-oE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4LIBFmas-oE",
       "url": "https://www.youtube.com/watch?v=4LIBFmas-oE",
-      "duration": "PT153S"
+      "duration": "PT153S",
+      "uploadDate": "2023-03-28T09:50:16-07:00"
     }
   ]
 }

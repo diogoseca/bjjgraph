@@ -52,7 +52,8 @@ description: "Master Knee on Belly in BJJ. Strategic control position balancing 
       "thumbnailUrl": "https://i.ytimg.com/vi/Wn01Ynw7O28/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Wn01Ynw7O28",
       "url": "https://www.youtube.com/watch?v=Wn01Ynw7O28",
-      "duration": "PT40S"
+      "duration": "PT40S",
+      "uploadDate": "2023-01-17T02:00:14-08:00"
     }
   ]
 }

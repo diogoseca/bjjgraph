@@ -149,7 +149,8 @@ description: "Master defending against the bottom player's framing attempts from
       "thumbnailUrl": "https://i.ytimg.com/vi/e8OUw05ZBwo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/e8OUw05ZBwo",
       "url": "https://www.youtube.com/watch?v=e8OUw05ZBwo",
-      "duration": "PT245S"
+      "duration": "PT245S",
+      "uploadDate": "2022-10-10T12:21:31-07:00"
     },
     {
       "@type": "VideoObject",
@@ -159,7 +160,8 @@ description: "Master defending against the bottom player's framing attempts from
       "thumbnailUrl": "https://i.ytimg.com/vi/LUxMvOFbxIY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LUxMvOFbxIY",
       "url": "https://www.youtube.com/watch?v=LUxMvOFbxIY",
-      "duration": "PT123S"
+      "duration": "PT123S",
+      "uploadDate": "2017-12-20T12:44:08-08:00"
     }
   ]
 }

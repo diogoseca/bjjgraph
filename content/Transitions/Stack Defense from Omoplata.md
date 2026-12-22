@@ -51,7 +51,8 @@ description: "Master the stack defense from omoplata in BJJ. Complete guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/FtRBzcl9UMA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FtRBzcl9UMA?start=65",
       "url": "https://www.youtube.com/watch?v=FtRBzcl9UMA",
-      "duration": "PT355S"
+      "duration": "PT355S",
+      "uploadDate": "2021-08-17T19:33:24-07:00"
     }
   ]
 }

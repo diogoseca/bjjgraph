@@ -191,7 +191,8 @@ description: "Learn to attack the toe hold from Inside Sankaku with expert grip 
       "thumbnailUrl": "https://i.ytimg.com/vi/srg8HLCGzHU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/srg8HLCGzHU",
       "url": "https://www.youtube.com/watch?v=srg8HLCGzHU",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2022-01-01T12:54:16-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to attack the toe hold from Inside Sankaku with expert grip 
       "thumbnailUrl": "https://i.ytimg.com/vi/lyF2GxQrLoQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lyF2GxQrLoQ",
       "url": "https://www.youtube.com/watch?v=lyF2GxQrLoQ",
-      "duration": "PT106S"
+      "duration": "PT106S",
+      "uploadDate": "2020-03-21T12:32:30-07:00"
     }
   ]
 }

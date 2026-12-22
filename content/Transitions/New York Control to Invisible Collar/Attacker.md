@@ -185,7 +185,8 @@ description: "New York Control to Invisible Collar (attacker): Keep the elbow se
       "thumbnailUrl": "https://i.ytimg.com/vi/KCyIwacRKu8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/KCyIwacRKu8",
       "url": "https://www.youtube.com/watch?v=KCyIwacRKu8",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2018-03-05T11:30:01-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "New York Control to Invisible Collar (attacker): Keep the elbow se
       "thumbnailUrl": "https://i.ytimg.com/vi/_3pJ2tPI0gY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_3pJ2tPI0gY",
       "url": "https://www.youtube.com/watch?v=_3pJ2tPI0gY",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2016-04-05T11:16:40-07:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "New York Control to Invisible Collar (attacker): Keep the elbow se
       "thumbnailUrl": "https://i.ytimg.com/vi/CHT81JnfD2Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CHT81JnfD2Q",
       "url": "https://www.youtube.com/watch?v=CHT81JnfD2Q",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2017-06-29T14:36:35-07:00"
     }
   ]
 }

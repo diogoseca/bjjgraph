@@ -191,7 +191,8 @@ description: "How to execute Rolling to Guard in BJJ. Complete guide covering se
       "thumbnailUrl": "https://i.ytimg.com/vi/W0TCGKRcniA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/W0TCGKRcniA",
       "url": "https://www.youtube.com/watch?v=W0TCGKRcniA",
-      "duration": "PT21S"
+      "duration": "PT21S",
+      "uploadDate": "2016-06-17T11:36:27-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Rolling to Guard in BJJ. Complete guide covering se
       "thumbnailUrl": "https://i.ytimg.com/vi/HQc48KjD-lE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HQc48KjD-lE",
       "url": "https://www.youtube.com/watch?v=HQc48KjD-lE",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2021-10-10T06:21:17-07:00"
     }
   ]
 }

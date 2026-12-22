@@ -158,7 +158,8 @@ description: "Master Standing Guard Bottom in BJJ. Defensive position with dista
       "thumbnailUrl": "https://i.ytimg.com/vi/vQ1AOQP-N_w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vQ1AOQP-N_w",
       "url": "https://www.youtube.com/watch?v=vQ1AOQP-N_w",
-      "duration": "PT266S"
+      "duration": "PT266S",
+      "uploadDate": "2020-02-04T11:22:38-08:00"
     }
   ]
 }

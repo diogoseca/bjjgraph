@@ -165,7 +165,8 @@ description: "Learn to defend and counter the Kiss of the Dragon from Reverse De
       "thumbnailUrl": "https://i.ytimg.com/vi/0QNdTgoDIm8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0QNdTgoDIm8",
       "url": "https://www.youtube.com/watch?v=0QNdTgoDIm8",
-      "duration": "PT95S"
+      "duration": "PT95S",
+      "uploadDate": "2020-04-24T06:06:33-07:00"
     }
   ]
 }

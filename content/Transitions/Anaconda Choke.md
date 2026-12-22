@@ -51,7 +51,8 @@ description: "Master the Anaconda Choke in BJJ. Step-by-step execution from Fron
       "thumbnailUrl": "https://i.ytimg.com/vi/RbkOnRb2lvA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RbkOnRb2lvA",
       "url": "https://www.youtube.com/watch?v=RbkOnRb2lvA",
-      "duration": "PT48S"
+      "duration": "PT48S",
+      "uploadDate": "2017-04-05T21:13:13-07:00"
     }
   ]
 }

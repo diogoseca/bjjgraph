@@ -158,7 +158,8 @@ description: "Place a knee, shin, elbow, or forearm in useful space and support 
       "thumbnailUrl": "https://i.ytimg.com/vi/F0XCE0lFIG8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/F0XCE0lFIG8",
       "url": "https://www.youtube.com/watch?v=F0XCE0lFIG8",
-      "duration": "PT278S"
+      "duration": "PT278S",
+      "uploadDate": "2020-12-30T18:00:02-08:00"
     },
     {
       "@type": "VideoObject",
@@ -168,7 +169,8 @@ description: "Place a knee, shin, elbow, or forearm in useful space and support 
       "thumbnailUrl": "https://i.ytimg.com/vi/lrfCkqXx_-c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lrfCkqXx_-c",
       "url": "https://www.youtube.com/watch?v=lrfCkqXx_-c",
-      "duration": "PT265S"
+      "duration": "PT265S",
+      "uploadDate": "2019-08-15T23:36:00-07:00"
     },
     {
       "@type": "VideoObject",
@@ -178,7 +180,8 @@ description: "Place a knee, shin, elbow, or forearm in useful space and support 
       "thumbnailUrl": "https://i.ytimg.com/vi/SxzrmECSij8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SxzrmECSij8",
       "url": "https://www.youtube.com/watch?v=SxzrmECSij8",
-      "duration": "PT26S"
+      "duration": "PT26S",
+      "uploadDate": "2023-10-15T20:16:29-07:00"
     }
   ]
 }

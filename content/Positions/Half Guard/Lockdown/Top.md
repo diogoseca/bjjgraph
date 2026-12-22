@@ -170,7 +170,8 @@ description: "Master Lockdown Top defense in BJJ. Strategic guide to countering 
       "thumbnailUrl": "https://i.ytimg.com/vi/3A6oRsDf3oU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3A6oRsDf3oU",
       "url": "https://www.youtube.com/watch?v=3A6oRsDf3oU",
-      "duration": "PT285S"
+      "duration": "PT285S",
+      "uploadDate": "2023-02-16T10:42:41-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Lockdown Top defense in BJJ. Strategic guide to countering 
       "thumbnailUrl": "https://i.ytimg.com/vi/-49CypLW9aM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-49CypLW9aM",
       "url": "https://www.youtube.com/watch?v=-49CypLW9aM",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2021-03-02T14:56:11-08:00"
     }
   ]
 }

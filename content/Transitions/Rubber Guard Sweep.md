@@ -51,7 +51,8 @@ description: "Master the Rubber Guard Sweep in BJJ. Complete guide to sweeping f
       "thumbnailUrl": "https://i.ytimg.com/vi/mg-kER88CBw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mg-kER88CBw",
       "url": "https://www.youtube.com/watch?v=mg-kER88CBw",
-      "duration": "PT50S"
+      "duration": "PT50S",
+      "uploadDate": "2021-09-27T19:07:24-07:00"
     }
   ]
 }

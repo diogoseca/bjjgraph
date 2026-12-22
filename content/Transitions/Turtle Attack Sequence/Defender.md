@@ -165,7 +165,8 @@ description: "How to defend against Turtle attacks in BJJ. Recognition cues, gri
       "thumbnailUrl": "https://i.ytimg.com/vi/4XBkuhgMhUI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4XBkuhgMhUI",
       "url": "https://www.youtube.com/watch?v=4XBkuhgMhUI",
-      "duration": "PT154S"
+      "duration": "PT154S",
+      "uploadDate": "2022-06-06T23:49:28-07:00"
     }
   ]
 }

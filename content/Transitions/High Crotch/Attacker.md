@@ -185,7 +185,8 @@ description: "How to execute the High Crotch takedown in BJJ. Penetration step m
       "thumbnailUrl": "https://i.ytimg.com/vi/NkMeJDR7nN8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NkMeJDR7nN8",
       "url": "https://www.youtube.com/watch?v=NkMeJDR7nN8",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2021-03-12T13:00:14-08:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute the High Crotch takedown in BJJ. Penetration step m
       "thumbnailUrl": "https://i.ytimg.com/vi/AJzijsw8iWY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AJzijsw8iWY",
       "url": "https://www.youtube.com/watch?v=AJzijsw8iWY",
-      "duration": "PT171S"
+      "duration": "PT171S",
+      "uploadDate": "2022-01-08T04:30:02-08:00"
     }
   ]
 }

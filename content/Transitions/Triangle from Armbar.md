@@ -51,7 +51,8 @@ description: "Master the Triangle from Armbar transition in BJJ. Exploit armbar 
       "thumbnailUrl": "https://i.ytimg.com/vi/6cCiEfzsmNI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6cCiEfzsmNI",
       "url": "https://www.youtube.com/watch?v=6cCiEfzsmNI",
-      "duration": "PT37S"
+      "duration": "PT37S",
+      "uploadDate": "2018-03-07T12:52:13-08:00"
     }
   ]
 }

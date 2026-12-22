@@ -157,7 +157,8 @@ description: "Use hand placement, grip breaks, and footwork to gain upper-body c
       "description": "Hand Fighting film study: Break a grip, make a grip.",
       "thumbnailUrl": "https://i.ytimg.com/vi/2ejgcBAfnTg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2ejgcBAfnTg",
-      "url": "https://www.youtube.com/watch?v=2ejgcBAfnTg"
+      "url": "https://www.youtube.com/watch?v=2ejgcBAfnTg",
+      "uploadDate": "2022-07-17T10:30:21-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Use hand placement, grip breaks, and footwork to gain upper-body c
       "thumbnailUrl": "https://i.ytimg.com/vi/yquAL8CBldY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yquAL8CBldY",
       "url": "https://www.youtube.com/watch?v=yquAL8CBldY",
-      "duration": "PT243S"
+      "duration": "PT243S",
+      "uploadDate": "2018-05-23T21:03:48-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Use hand placement, grip breaks, and footwork to gain upper-body c
       "thumbnailUrl": "https://i.ytimg.com/vi/peYJDb7LZMM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/peYJDb7LZMM",
       "url": "https://www.youtube.com/watch?v=peYJDb7LZMM",
-      "duration": "PT499S"
+      "duration": "PT499S",
+      "uploadDate": "2023-05-01T12:11:29-07:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Use hand placement, grip breaks, and footwork to gain upper-body c
       "thumbnailUrl": "https://i.ytimg.com/vi/pzJ24HqY-Bg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pzJ24HqY-Bg",
       "url": "https://www.youtube.com/watch?v=pzJ24HqY-Bg",
-      "duration": "PT90S"
+      "duration": "PT90S",
+      "uploadDate": "2022-07-25T17:00:12-07:00"
     }
   ]
 }

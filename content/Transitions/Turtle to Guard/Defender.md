@@ -165,7 +165,8 @@ description: "How to prevent Turtle to Guard recovery in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/fbBUFqO6Pso/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fbBUFqO6Pso",
       "url": "https://www.youtube.com/watch?v=fbBUFqO6Pso",
-      "duration": "PT324S"
+      "duration": "PT324S",
+      "uploadDate": "2020-10-07T06:00:08-07:00"
     }
   ]
 }

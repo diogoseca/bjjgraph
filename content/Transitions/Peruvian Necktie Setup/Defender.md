@@ -173,7 +173,8 @@ description: "How to defend against Peruvian Necktie Setup in BJJ. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/WcVrhdaHaro/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WcVrhdaHaro",
       "url": "https://www.youtube.com/watch?v=WcVrhdaHaro",
-      "duration": "PT140S"
+      "duration": "PT140S",
+      "uploadDate": "2012-11-14T22:14:41-08:00"
     },
     {
       "@type": "VideoObject",
@@ -183,7 +184,8 @@ description: "How to defend against Peruvian Necktie Setup in BJJ. Recognition c
       "thumbnailUrl": "https://i.ytimg.com/vi/yj0xxeLnM5E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yj0xxeLnM5E",
       "url": "https://www.youtube.com/watch?v=yj0xxeLnM5E",
-      "duration": "PT122S"
+      "duration": "PT122S",
+      "uploadDate": "2020-01-27T14:11:46-08:00"
     }
   ]
 }

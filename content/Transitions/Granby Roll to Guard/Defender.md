@@ -149,7 +149,8 @@ description: "Recognize Granby Roll to Guard and interrupt its required connecti
       "thumbnailUrl": "https://i.ytimg.com/vi/s1dUI4yukLY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/s1dUI4yukLY",
       "url": "https://www.youtube.com/watch?v=s1dUI4yukLY",
-      "duration": "PT105S"
+      "duration": "PT105S",
+      "uploadDate": "2022-05-22T10:28:23-07:00"
     },
     {
       "@type": "VideoObject",
@@ -159,7 +160,8 @@ description: "Recognize Granby Roll to Guard and interrupt its required connecti
       "thumbnailUrl": "https://i.ytimg.com/vi/DdycKrM8JQY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DdycKrM8JQY",
       "url": "https://www.youtube.com/watch?v=DdycKrM8JQY",
-      "duration": "PT112S"
+      "duration": "PT112S",
+      "uploadDate": "2022-05-21T06:42:15-07:00"
     }
   ]
 }

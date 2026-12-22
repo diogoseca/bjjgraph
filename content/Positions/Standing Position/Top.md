@@ -170,7 +170,8 @@ description: "Master standing position in BJJ. Complete guide covering grips, ta
       "thumbnailUrl": "https://i.ytimg.com/vi/67RpDNWRPDU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/67RpDNWRPDU",
       "url": "https://www.youtube.com/watch?v=67RpDNWRPDU",
-      "duration": "PT356S"
+      "duration": "PT356S",
+      "uploadDate": "2019-08-04T20:28:54-07:00"
     }
   ]
 }

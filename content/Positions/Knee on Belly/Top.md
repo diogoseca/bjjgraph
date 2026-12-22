@@ -171,7 +171,8 @@ description: "Master Knee on Belly Top control in BJJ. Dynamic offensive positio
       "thumbnailUrl": "https://i.ytimg.com/vi/7vz2X2cGiOs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/7vz2X2cGiOs",
       "url": "https://www.youtube.com/watch?v=7vz2X2cGiOs",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2021-02-22T00:00:14-08:00"
     }
   ]
 }

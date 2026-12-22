@@ -167,7 +167,8 @@ description: "Defend the straight ankle lock from ankle lock control. Boot defen
       "thumbnailUrl": "https://i.ytimg.com/vi/CUnX7TOpb-A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CUnX7TOpb-A",
       "url": "https://www.youtube.com/watch?v=CUnX7TOpb-A",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2016-06-05T15:39:53-07:00"
     }
   ]
 }

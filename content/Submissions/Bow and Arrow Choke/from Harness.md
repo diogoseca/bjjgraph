@@ -51,7 +51,8 @@ description: "Master the Bow and Arrow Choke from Harness position in BJJ. Learn
       "thumbnailUrl": "https://i.ytimg.com/vi/rsrA1GOcywM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rsrA1GOcywM",
       "url": "https://www.youtube.com/watch?v=rsrA1GOcywM",
-      "duration": "PT154S"
+      "duration": "PT154S",
+      "uploadDate": "2017-09-07T19:26:51-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Bow and Arrow Choke from Harness position in BJJ. Learn
       "thumbnailUrl": "https://i.ytimg.com/vi/6yx5No7AKU0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6yx5No7AKU0",
       "url": "https://www.youtube.com/watch?v=6yx5No7AKU0",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2023-08-13T10:42:14-07:00"
     }
   ]
 }

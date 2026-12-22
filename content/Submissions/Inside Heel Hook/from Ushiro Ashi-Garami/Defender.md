@@ -165,7 +165,8 @@ description: "Defend against the inside heel hook from ushiro ashi-garami. Recog
       "thumbnailUrl": "https://i.ytimg.com/vi/5jD4ByQUrDA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5jD4ByQUrDA",
       "url": "https://www.youtube.com/watch?v=5jD4ByQUrDA",
-      "duration": "PT108S"
+      "duration": "PT108S",
+      "uploadDate": "2022-09-07T21:23:36-07:00"
     }
   ]
 }

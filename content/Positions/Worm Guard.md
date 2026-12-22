@@ -51,7 +51,8 @@ description: "Master Worm Guard in BJJ. Innovative lapel-based guard with sweeps
       "thumbnailUrl": "https://i.ytimg.com/vi/LrcdkHwbHK8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/LrcdkHwbHK8",
       "url": "https://www.youtube.com/watch?v=LrcdkHwbHK8",
-      "duration": "PT66S"
+      "duration": "PT66S",
+      "uploadDate": "2021-10-18T01:43:01-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Worm Guard in BJJ. Innovative lapel-based guard with sweeps
       "thumbnailUrl": "https://i.ytimg.com/vi/rE7YuZTNmyE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rE7YuZTNmyE",
       "url": "https://www.youtube.com/watch?v=rE7YuZTNmyE",
-      "duration": "PT1917S"
+      "duration": "PT1917S",
+      "uploadDate": "2025-06-29T18:35:16-07:00"
     }
   ]
 }

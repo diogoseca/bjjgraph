@@ -165,7 +165,8 @@ description: "Master defending the far side armbar from knee on belly. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/QmsUagYxkvY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QmsUagYxkvY",
       "url": "https://www.youtube.com/watch?v=QmsUagYxkvY",
-      "duration": "PT23S"
+      "duration": "PT23S",
+      "uploadDate": "2019-04-23T07:02:43-07:00"
     }
   ]
 }

@@ -165,7 +165,8 @@ description: "Complete defensive guide for surviving and escaping the Americana 
       "thumbnailUrl": "https://i.ytimg.com/vi/Gq_0GK6mMB0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Gq_0GK6mMB0?start=127",
       "url": "https://www.youtube.com/watch?v=Gq_0GK6mMB0",
-      "duration": "PT484S"
+      "duration": "PT484S",
+      "uploadDate": "2025-03-18T16:56:29-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Complete defensive guide for surviving and escaping the Americana 
       "thumbnailUrl": "https://i.ytimg.com/vi/qfoEZtys84k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qfoEZtys84k",
       "url": "https://www.youtube.com/watch?v=qfoEZtys84k",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2018-10-24T21:15:26-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Complete defensive guide for surviving and escaping the Americana 
       "thumbnailUrl": "https://i.ytimg.com/vi/R9pryxCaovU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/R9pryxCaovU",
       "url": "https://www.youtube.com/watch?v=R9pryxCaovU",
-      "duration": "PT317S"
+      "duration": "PT317S",
+      "uploadDate": "2014-02-09T19:01:28-08:00"
     }
   ]
 }

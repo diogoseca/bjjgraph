@@ -191,7 +191,8 @@ description: "How to execute the Rolling Kimura in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/YvTmqi750wQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YvTmqi750wQ",
       "url": "https://www.youtube.com/watch?v=YvTmqi750wQ",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2022-01-30T16:10:43-08:00"
     }
   ]
 }

@@ -185,7 +185,8 @@ description: "How to execute Side Control to North-South in BJJ. Attacking persp
       "thumbnailUrl": "https://i.ytimg.com/vi/-O7SfSANtWU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-O7SfSANtWU?start=26",
       "url": "https://www.youtube.com/watch?v=-O7SfSANtWU",
-      "duration": "PT280S"
+      "duration": "PT280S",
+      "uploadDate": "2023-02-10T20:37:00-08:00"
     }
   ]
 }

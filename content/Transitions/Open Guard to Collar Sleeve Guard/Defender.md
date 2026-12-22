@@ -157,7 +157,8 @@ description: "Learn to prevent collar sleeve guard establishment from top positi
       "thumbnailUrl": "https://i.ytimg.com/vi/zuLPD05QWKI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zuLPD05QWKI",
       "url": "https://www.youtube.com/watch?v=zuLPD05QWKI",
-      "duration": "PT215S"
+      "duration": "PT215S",
+      "uploadDate": "2019-02-27T21:29:58-08:00"
     }
   ]
 }

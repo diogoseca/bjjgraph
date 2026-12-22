@@ -51,7 +51,8 @@ description: "Master the Anaconda Choke in BJJ. Complete guide covering setup fr
       "thumbnailUrl": "https://i.ytimg.com/vi/DHYmDsncdS8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DHYmDsncdS8",
       "url": "https://www.youtube.com/watch?v=DHYmDsncdS8",
-      "duration": "PT126S"
+      "duration": "PT126S",
+      "uploadDate": "2020-02-06T07:11:36-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Anaconda Choke in BJJ. Complete guide covering setup fr
       "thumbnailUrl": "https://i.ytimg.com/vi/RbkOnRb2lvA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RbkOnRb2lvA",
       "url": "https://www.youtube.com/watch?v=RbkOnRb2lvA",
-      "duration": "PT49S"
+      "duration": "PT49S",
+      "uploadDate": "2017-04-05T21:13:13-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Anaconda Choke in BJJ. Complete guide covering setup fr
       "thumbnailUrl": "https://i.ytimg.com/vi/1e2GPOUYR-o/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1e2GPOUYR-o",
       "url": "https://www.youtube.com/watch?v=1e2GPOUYR-o",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2023-04-11T09:58:22-07:00"
     },
     {
       "@type": "VideoObject",
@@ -81,7 +84,8 @@ description: "Master the Anaconda Choke in BJJ. Complete guide covering setup fr
       "thumbnailUrl": "https://i.ytimg.com/vi/dr66s8QK9_g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dr66s8QK9_g",
       "url": "https://www.youtube.com/watch?v=dr66s8QK9_g",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2019-09-24T04:44:08-07:00"
     }
   ]
 }

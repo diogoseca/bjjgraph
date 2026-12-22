@@ -157,7 +157,8 @@ description: "Posture Recovery from Carni (defender): Use the guard and shoulder
       "thumbnailUrl": "https://i.ytimg.com/vi/R4K-UU_bUZQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/R4K-UU_bUZQ",
       "url": "https://www.youtube.com/watch?v=R4K-UU_bUZQ",
-      "duration": "PT75S"
+      "duration": "PT75S",
+      "uploadDate": "2023-03-15T09:48:23-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Posture Recovery from Carni (defender): Use the guard and shoulder
       "thumbnailUrl": "https://i.ytimg.com/vi/h6o7-9u4NHo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/h6o7-9u4NHo",
       "url": "https://www.youtube.com/watch?v=h6o7-9u4NHo",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2019-02-11T04:00:08-08:00"
     }
   ]
 }

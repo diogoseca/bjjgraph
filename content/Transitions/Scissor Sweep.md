@@ -51,7 +51,8 @@ description: "Master the Scissor Sweep from Closed Guard in BJJ. Complete guide 
       "thumbnailUrl": "https://i.ytimg.com/vi/nxdE2JUOlSY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nxdE2JUOlSY",
       "url": "https://www.youtube.com/watch?v=nxdE2JUOlSY",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2021-12-12T18:34:48-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Scissor Sweep from Closed Guard in BJJ. Complete guide 
       "thumbnailUrl": "https://i.ytimg.com/vi/SONTST7yTT8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SONTST7yTT8",
       "url": "https://www.youtube.com/watch?v=SONTST7yTT8",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2021-07-05T09:57:24-07:00"
     }
   ]
 }

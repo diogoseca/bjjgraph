@@ -157,7 +157,8 @@ description: "Complete guide to preventing clinch breaks in BJJ. Learn grip main
       "thumbnailUrl": "https://i.ytimg.com/vi/JInuxUGuJ0g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JInuxUGuJ0g",
       "url": "https://www.youtube.com/watch?v=JInuxUGuJ0g",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2019-03-03T11:14:24-08:00"
     }
   ]
 }

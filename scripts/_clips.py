@@ -5,8 +5,13 @@ verify_clips.py).
 Facts these helpers encode (verified 2026-07-14, v1.55.0):
 - yt-dlp flat-playlist SEARCH works from datacenter IPs and returns real
   {id,title,channel,duration,view_count}; per-video watch-page metadata fetches
-  are bot-checked ("Sign in to confirm you're not a bot"), so duration/channel
-  provenance comes from the SEARCH result, never a follow-up fetch.
+  were bot-checked from datacenter IPs ("Sign in to confirm you're not a bot"), so
+  duration/channel provenance comes from the SEARCH result, never a follow-up fetch.
+  Measured again 2026-12-22 (v1.416.0) from the workstation, not a runner: a plain
+  watch-page fetch, no key and no cookie, one every 3 to 4.5 s, answered with the upload
+  date for all 2,240 of the corpus's distinct ids, in one run of 2 h 20 min, never a 429 or a
+  robot check (scripts/enrich_clip_dates.py, which stops at the first of either, so a run
+  the host refuses ends cleanly). From a datacenter address: not measured again.
 - Existence + embeddability: YouTube oEmbed (200 = exists & embeddable,
   401/403 = embedding disabled, 404 = gone/private).
 - Verticality (Shorts): portrait thumbnail variants include `oardefault.jpg`

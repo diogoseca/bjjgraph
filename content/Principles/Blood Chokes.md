@@ -157,7 +157,8 @@ description: "Blood chokes compress blood vessels in the neck; placement, positi
       "description": "Blood Chokes film study: A detail for tighter chokes.",
       "thumbnailUrl": "https://i.ytimg.com/vi/ITjheLKk7-w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ITjheLKk7-w",
-      "url": "https://www.youtube.com/watch?v=ITjheLKk7-w"
+      "url": "https://www.youtube.com/watch?v=ITjheLKk7-w",
+      "uploadDate": "2026-08-04T15:44:47-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Blood chokes compress blood vessels in the neck; placement, positi
       "thumbnailUrl": "https://i.ytimg.com/vi/IrT8myY3jTQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IrT8myY3jTQ",
       "url": "https://www.youtube.com/watch?v=IrT8myY3jTQ",
-      "duration": "PT73S"
+      "duration": "PT73S",
+      "uploadDate": "2021-04-01T18:05:08-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Blood chokes compress blood vessels in the neck; placement, positi
       "thumbnailUrl": "https://i.ytimg.com/vi/SiBG3CXr3vQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SiBG3CXr3vQ",
       "url": "https://www.youtube.com/watch?v=SiBG3CXr3vQ",
-      "duration": "PT556S"
+      "duration": "PT556S",
+      "uploadDate": "2020-09-04T12:07:47-07:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Blood chokes compress blood vessels in the neck; placement, positi
       "thumbnailUrl": "https://i.ytimg.com/vi/wtgggEGnMOo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wtgggEGnMOo",
       "url": "https://www.youtube.com/watch?v=wtgggEGnMOo",
-      "duration": "PT1021S"
+      "duration": "PT1021S",
+      "uploadDate": "2023-08-28T14:07:48-07:00"
     }
   ]
 }

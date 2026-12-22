@@ -197,7 +197,8 @@ description: "Complete guide to executing the elbow escape from back control. Le
       "thumbnailUrl": "https://i.ytimg.com/vi/uyIV0ez9bUo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uyIV0ez9bUo",
       "url": "https://www.youtube.com/watch?v=uyIV0ez9bUo",
-      "duration": "PT264S"
+      "duration": "PT264S",
+      "uploadDate": "2023-06-14T23:23:03-07:00"
     }
   ]
 }

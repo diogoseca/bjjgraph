@@ -51,7 +51,8 @@ description: "Master the Shin-to-Shin Sweep in BJJ. Learn to convert shin connec
       "thumbnailUrl": "https://i.ytimg.com/vi/Aoe-e4AsujI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Aoe-e4AsujI?start=532",
       "url": "https://www.youtube.com/watch?v=Aoe-e4AsujI",
-      "duration": "PT1116S"
+      "duration": "PT1116S",
+      "uploadDate": "2022-02-24T20:22:08-08:00"
     }
   ]
 }

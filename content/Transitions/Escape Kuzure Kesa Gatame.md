@@ -51,7 +51,8 @@ description: "Learn the frame-and-hip escape from Kuzure Kesa Gatame in BJJ. Sys
       "thumbnailUrl": "https://i.ytimg.com/vi/-zFQ6h4yKT4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-zFQ6h4yKT4",
       "url": "https://www.youtube.com/watch?v=-zFQ6h4yKT4",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2021-01-28T19:32:16-08:00"
     }
   ]
 }

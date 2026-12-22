@@ -165,7 +165,8 @@ description: "How to defend against Closed Guard to Triangle in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/dJOw0ZEyXXc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dJOw0ZEyXXc",
       "url": "https://www.youtube.com/watch?v=dJOw0ZEyXXc",
-      "duration": "PT72S"
+      "duration": "PT72S",
+      "uploadDate": "2018-06-03T09:43:56-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Closed Guard to Triangle in BJJ. Recognition
       "thumbnailUrl": "https://i.ytimg.com/vi/DAmqUAPPYTc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DAmqUAPPYTc",
       "url": "https://www.youtube.com/watch?v=DAmqUAPPYTc",
-      "duration": "PT86S"
+      "duration": "PT86S",
+      "uploadDate": "2023-05-09T19:19:25-07:00"
     }
   ]
 }

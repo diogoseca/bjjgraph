@@ -51,7 +51,8 @@ description: "Master the Americana shoulder lock from Kesa Gatame in BJJ. Comple
       "thumbnailUrl": "https://i.ytimg.com/vi/M7KvRNUC7FE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/M7KvRNUC7FE?start=22",
       "url": "https://www.youtube.com/watch?v=M7KvRNUC7FE",
-      "duration": "PT104S"
+      "duration": "PT104S",
+      "uploadDate": "2020-10-27T08:17:36-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Americana shoulder lock from Kesa Gatame in BJJ. Comple
       "thumbnailUrl": "https://i.ytimg.com/vi/SkFE9CBKvsA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SkFE9CBKvsA",
       "url": "https://www.youtube.com/watch?v=SkFE9CBKvsA",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2020-03-02T13:54:21-08:00"
     }
   ]
 }

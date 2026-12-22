@@ -51,7 +51,8 @@ description: "Master armbar control in BJJ from both offensive and defensive per
       "thumbnailUrl": "https://i.ytimg.com/vi/R2-h9yOwRdU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/R2-h9yOwRdU",
       "url": "https://www.youtube.com/watch?v=R2-h9yOwRdU",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2022-04-11T09:00:20-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master armbar control in BJJ from both offensive and defensive per
       "thumbnailUrl": "https://i.ytimg.com/vi/I8f9wkX7n4Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/I8f9wkX7n4Y",
       "url": "https://www.youtube.com/watch?v=I8f9wkX7n4Y",
-      "duration": "PT29S"
+      "duration": "PT29S",
+      "uploadDate": "2022-01-29T09:54:21-08:00"
     }
   ]
 }

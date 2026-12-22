@@ -51,7 +51,8 @@ description: "Master the Mount to Technical Mount transition in BJJ. Complete gu
       "thumbnailUrl": "https://i.ytimg.com/vi/plD6TW7pFv4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/plD6TW7pFv4",
       "url": "https://www.youtube.com/watch?v=plD6TW7pFv4",
-      "duration": "PT20S"
+      "duration": "PT20S",
+      "uploadDate": "2012-12-03T03:16:57-08:00"
     }
   ]
 }

@@ -191,7 +191,8 @@ description: "Learn to execute the Duck Under from Clinch as the attacker. Step-
       "thumbnailUrl": "https://i.ytimg.com/vi/uFWM0vLzkgI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/uFWM0vLzkgI",
       "url": "https://www.youtube.com/watch?v=uFWM0vLzkgI",
-      "duration": "PT39S"
+      "duration": "PT39S",
+      "uploadDate": "2023-08-28T04:22:52-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the Duck Under from Clinch as the attacker. Step-
       "thumbnailUrl": "https://i.ytimg.com/vi/gzkAdcW9oms/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gzkAdcW9oms",
       "url": "https://www.youtube.com/watch?v=gzkAdcW9oms",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2023-01-03T07:44:27-08:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Learn to execute the Duck Under from Clinch as the attacker. Step-
       "thumbnailUrl": "https://i.ytimg.com/vi/UVtw4quZa0E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UVtw4quZa0E",
       "url": "https://www.youtube.com/watch?v=UVtw4quZa0E",
-      "duration": "PT89S"
+      "duration": "PT89S",
+      "uploadDate": "2022-06-07T12:10:05-07:00"
     }
   ]
 }

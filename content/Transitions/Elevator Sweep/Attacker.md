@@ -197,7 +197,8 @@ description: "How to execute the Elevator Sweep from butterfly guard in BJJ. Att
       "thumbnailUrl": "https://i.ytimg.com/vi/lcQySA01Azw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lcQySA01Azw",
       "url": "https://www.youtube.com/watch?v=lcQySA01Azw",
-      "duration": "PT257S"
+      "duration": "PT257S",
+      "uploadDate": "2020-04-23T14:11:32-07:00"
     }
   ]
 }

@@ -197,7 +197,8 @@ description: "Master the Escape Reverse Mount technique from bottom position. Le
       "thumbnailUrl": "https://i.ytimg.com/vi/bNdt6jVatj4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bNdt6jVatj4",
       "url": "https://www.youtube.com/watch?v=bNdt6jVatj4",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2020-09-04T06:17:06-07:00"
     }
   ]
 }

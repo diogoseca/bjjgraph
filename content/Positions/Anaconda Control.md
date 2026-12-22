@@ -51,7 +51,8 @@ description: "Master Anaconda Control in BJJ. Complete guide covering offensive 
       "thumbnailUrl": "https://i.ytimg.com/vi/6d6Wkgh9imU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6d6Wkgh9imU",
       "url": "https://www.youtube.com/watch?v=6d6Wkgh9imU",
-      "duration": "PT66S"
+      "duration": "PT66S",
+      "uploadDate": "2023-08-02T17:30:04-07:00"
     }
   ]
 }

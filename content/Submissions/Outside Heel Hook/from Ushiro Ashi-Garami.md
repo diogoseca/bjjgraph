@@ -51,7 +51,8 @@ description: "Master the outside heel hook from ushiro ashi-garami. Expert guide
       "thumbnailUrl": "https://i.ytimg.com/vi/CN_k8AXvOyk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/CN_k8AXvOyk",
       "url": "https://www.youtube.com/watch?v=CN_k8AXvOyk",
-      "duration": "PT202S"
+      "duration": "PT202S",
+      "uploadDate": "2021-10-31T14:17:25-07:00"
     }
   ]
 }

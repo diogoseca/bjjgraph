@@ -191,7 +191,8 @@ description: "Complete attacker guide for the knee slice pass from deep half gua
       "thumbnailUrl": "https://i.ytimg.com/vi/yr0gVhjfu58/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yr0gVhjfu58",
       "url": "https://www.youtube.com/watch?v=yr0gVhjfu58",
-      "duration": "PT206S"
+      "duration": "PT206S",
+      "uploadDate": "2024-08-06T23:09:42-07:00"
     }
   ]
 }

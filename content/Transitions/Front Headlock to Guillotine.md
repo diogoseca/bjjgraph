@@ -51,7 +51,8 @@ description: "Master the Front Headlock to Guillotine transition in BJJ. Complet
       "thumbnailUrl": "https://i.ytimg.com/vi/1WxshgULs-s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1WxshgULs-s",
       "url": "https://www.youtube.com/watch?v=1WxshgULs-s",
-      "duration": "PT76S"
+      "duration": "PT76S",
+      "uploadDate": "2019-02-11T16:09:54-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Front Headlock to Guillotine transition in BJJ. Complet
       "thumbnailUrl": "https://i.ytimg.com/vi/GgXRLKAm9pY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GgXRLKAm9pY",
       "url": "https://www.youtube.com/watch?v=GgXRLKAm9pY",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2013-07-26T08:32:36-07:00"
     }
   ]
 }

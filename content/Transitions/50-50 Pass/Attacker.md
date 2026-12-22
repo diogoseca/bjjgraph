@@ -191,7 +191,8 @@ description: "How to execute 50-50 Pass in BJJ. Attacking perspective with setup
       "thumbnailUrl": "https://i.ytimg.com/vi/dFTRdgvZoPU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dFTRdgvZoPU",
       "url": "https://www.youtube.com/watch?v=dFTRdgvZoPU",
-      "duration": "PT16S"
+      "duration": "PT16S",
+      "uploadDate": "2020-06-04T09:06:43-07:00"
     }
   ]
 }

@@ -52,7 +52,8 @@ description: "Master Shoulder of Justice side control in BJJ. Strategic guide co
       "thumbnailUrl": "https://i.ytimg.com/vi/HO877lE69nM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HO877lE69nM",
       "url": "https://www.youtube.com/watch?v=HO877lE69nM",
-      "duration": "PT144S"
+      "duration": "PT144S",
+      "uploadDate": "2023-06-22T14:09:44-07:00"
     }
   ]
 }

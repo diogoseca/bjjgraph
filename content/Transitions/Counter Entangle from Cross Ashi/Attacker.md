@@ -191,7 +191,8 @@ description: "Execute Counter Entangle from Cross Ashi-Garami bottom. Threading 
       "thumbnailUrl": "https://i.ytimg.com/vi/9jZqm9COxo4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9jZqm9COxo4",
       "url": "https://www.youtube.com/watch?v=9jZqm9COxo4",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2021-07-27T06:40:29-07:00"
     }
   ]
 }

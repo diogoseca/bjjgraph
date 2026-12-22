@@ -191,7 +191,8 @@ description: "How to execute Stack Defense in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/YZkWd9yDOjg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YZkWd9yDOjg",
       "url": "https://www.youtube.com/watch?v=YZkWd9yDOjg",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2020-01-10T19:31:41-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Stack Defense in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/Y6R29wW_KrU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Y6R29wW_KrU",
       "url": "https://www.youtube.com/watch?v=Y6R29wW_KrU",
-      "duration": "PT158S"
+      "duration": "PT158S",
+      "uploadDate": "2021-08-26T23:29:20-07:00"
     }
   ]
 }

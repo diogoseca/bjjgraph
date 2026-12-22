@@ -52,7 +52,8 @@ description: "Master the Ezekiel Choke in BJJ. Complete guide to sleeve-based bl
       "thumbnailUrl": "https://i.ytimg.com/vi/U0bEVMh07b0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/U0bEVMh07b0",
       "url": "https://www.youtube.com/watch?v=U0bEVMh07b0",
-      "duration": "PT149S"
+      "duration": "PT149S",
+      "uploadDate": "2021-07-18T11:08:02-07:00"
     },
     {
       "@type": "VideoObject",
@@ -62,7 +63,8 @@ description: "Master the Ezekiel Choke in BJJ. Complete guide to sleeve-based bl
       "thumbnailUrl": "https://i.ytimg.com/vi/B7_MjC4WAoI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/B7_MjC4WAoI",
       "url": "https://www.youtube.com/watch?v=B7_MjC4WAoI",
-      "duration": "PT87S"
+      "duration": "PT87S",
+      "uploadDate": "2023-03-07T03:08:14-08:00"
     },
     {
       "@type": "VideoObject",
@@ -72,7 +74,8 @@ description: "Master the Ezekiel Choke in BJJ. Complete guide to sleeve-based bl
       "thumbnailUrl": "https://i.ytimg.com/vi/omNMiDmWt5w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/omNMiDmWt5w",
       "url": "https://www.youtube.com/watch?v=omNMiDmWt5w",
-      "duration": "PT110S"
+      "duration": "PT110S",
+      "uploadDate": "2022-02-28T09:54:29-08:00"
     },
     {
       "@type": "VideoObject",
@@ -82,7 +85,8 @@ description: "Master the Ezekiel Choke in BJJ. Complete guide to sleeve-based bl
       "thumbnailUrl": "https://i.ytimg.com/vi/73ukcOj5s74/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/73ukcOj5s74",
       "url": "https://www.youtube.com/watch?v=73ukcOj5s74",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2021-05-12T10:23:46-07:00"
     }
   ]
 }

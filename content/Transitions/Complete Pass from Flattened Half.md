@@ -51,7 +51,8 @@ description: "Master the complete guard pass from flattened half guard to side c
       "thumbnailUrl": "https://i.ytimg.com/vi/0JPidMAIG0M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/0JPidMAIG0M?start=596",
       "url": "https://www.youtube.com/watch?v=0JPidMAIG0M",
-      "duration": "PT1185S"
+      "duration": "PT1185S",
+      "uploadDate": "2022-06-09T22:06:25-07:00"
     }
   ]
 }

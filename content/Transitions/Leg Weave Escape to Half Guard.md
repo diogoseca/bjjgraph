@@ -51,7 +51,8 @@ description: "Leg Weave Escape to Half Guard uses inside frames and hip movement
       "thumbnailUrl": "https://i.ytimg.com/vi/Eokc8gkhZbE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Eokc8gkhZbE",
       "url": "https://www.youtube.com/watch?v=Eokc8gkhZbE",
-      "duration": "PT168S"
+      "duration": "PT168S",
+      "uploadDate": "2016-12-19T20:18:52-08:00"
     }
   ]
 }

@@ -197,7 +197,8 @@ description: "Execute the Frame Escape from Shoulder of Justice with systematic 
       "thumbnailUrl": "https://i.ytimg.com/vi/yUHv2mR8WM0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yUHv2mR8WM0?start=93",
       "url": "https://www.youtube.com/watch?v=yUHv2mR8WM0",
-      "duration": "PT325S"
+      "duration": "PT325S",
+      "uploadDate": "2023-05-27T11:04:32-07:00"
     }
   ]
 }

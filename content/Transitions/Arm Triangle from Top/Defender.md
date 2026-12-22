@@ -165,7 +165,8 @@ description: "How to defend against Arm Triangle from Top in BJJ. Recognition cu
       "thumbnailUrl": "https://i.ytimg.com/vi/MhQE5oM5kQM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/MhQE5oM5kQM?start=2",
       "url": "https://www.youtube.com/watch?v=MhQE5oM5kQM",
-      "duration": "PT48S"
+      "duration": "PT48S",
+      "uploadDate": "2023-09-19T08:08:59-07:00"
     }
   ]
 }

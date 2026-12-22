@@ -165,7 +165,8 @@ description: "Defend against the Underhook Sweep from Dogfight in BJJ. Learn to 
       "thumbnailUrl": "https://i.ytimg.com/vi/lEx-a7y8zo8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lEx-a7y8zo8",
       "url": "https://www.youtube.com/watch?v=lEx-a7y8zo8",
-      "duration": "PT149S"
+      "duration": "PT149S",
+      "uploadDate": "2020-02-19T01:56:02-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend against the Underhook Sweep from Dogfight in BJJ. Learn to 
       "thumbnailUrl": "https://i.ytimg.com/vi/GE3rFdjxA-M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GE3rFdjxA-M",
       "url": "https://www.youtube.com/watch?v=GE3rFdjxA-M",
-      "duration": "PT194S"
+      "duration": "PT194S",
+      "uploadDate": "2023-02-06T08:14:14-08:00"
     }
   ]
 }

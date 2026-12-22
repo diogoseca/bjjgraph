@@ -51,7 +51,8 @@ description: "Master Gift Wrap Transition from High Mount in BJJ. Arm isolation 
       "thumbnailUrl": "https://i.ytimg.com/vi/26xN6gftepQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/26xN6gftepQ",
       "url": "https://www.youtube.com/watch?v=26xN6gftepQ",
-      "duration": "PT99S"
+      "duration": "PT99S",
+      "uploadDate": "2025-11-08T12:00:01-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Gift Wrap Transition from High Mount in BJJ. Arm isolation 
       "thumbnailUrl": "https://i.ytimg.com/vi/Dd6AiFrhQ7g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Dd6AiFrhQ7g",
       "url": "https://www.youtube.com/watch?v=Dd6AiFrhQ7g",
-      "duration": "PT137S"
+      "duration": "PT137S",
+      "uploadDate": "2022-03-05T08:42:04-08:00"
     }
   ]
 }

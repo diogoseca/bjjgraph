@@ -164,7 +164,8 @@ description: "Defensive trapped-leg position where the opponent controls your le
       "thumbnailUrl": "https://i.ytimg.com/vi/JSOM86_1lRo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JSOM86_1lRo",
       "url": "https://www.youtube.com/watch?v=JSOM86_1lRo",
-      "duration": "PT111S"
+      "duration": "PT111S",
+      "uploadDate": "2021-12-01T10:11:26-08:00"
     }
   ]
 }

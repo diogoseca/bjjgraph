@@ -185,7 +185,8 @@ description: "How to execute Armbar from Back in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/nsLJ8AiGZ5A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nsLJ8AiGZ5A",
       "url": "https://www.youtube.com/watch?v=nsLJ8AiGZ5A",
-      "duration": "PT40S"
+      "duration": "PT40S",
+      "uploadDate": "2018-08-09T09:00:08-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Armbar from Back in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/4aQQqz-6Baw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4aQQqz-6Baw",
       "url": "https://www.youtube.com/watch?v=4aQQqz-6Baw",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2022-01-15T06:03:08-08:00"
     },
     {
       "@type": "VideoObject",
@@ -205,7 +207,8 @@ description: "How to execute Armbar from Back in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/jf1kPefTmm0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/jf1kPefTmm0",
       "url": "https://www.youtube.com/watch?v=jf1kPefTmm0",
-      "duration": "PT79S"
+      "duration": "PT79S",
+      "uploadDate": "2023-06-30T10:00:28-07:00"
     }
   ]
 }

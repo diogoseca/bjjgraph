@@ -197,7 +197,8 @@ description: "Master executing the Sweep from Electric Chair in BJJ. Step-by-ste
       "thumbnailUrl": "https://i.ytimg.com/vi/9CxxyZEd7-E/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9CxxyZEd7-E",
       "url": "https://www.youtube.com/watch?v=9CxxyZEd7-E",
-      "duration": "PT76S"
+      "duration": "PT76S",
+      "uploadDate": "2019-01-18T13:09:44-08:00"
     }
   ]
 }

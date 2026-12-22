@@ -165,7 +165,8 @@ description: "How to defend against Front Headlock to Anaconda in BJJ. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/At1_GDu4hSc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/At1_GDu4hSc",
       "url": "https://www.youtube.com/watch?v=At1_GDu4hSc",
-      "duration": "PT22S"
+      "duration": "PT22S",
+      "uploadDate": "2016-08-18T10:27:05-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Front Headlock to Anaconda in BJJ. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/s94GexEkoQ0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/s94GexEkoQ0",
       "url": "https://www.youtube.com/watch?v=s94GexEkoQ0",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2019-07-18T07:15:57-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "How to defend against Front Headlock to Anaconda in BJJ. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/SXm9wA1HcvM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/SXm9wA1HcvM",
       "url": "https://www.youtube.com/watch?v=SXm9wA1HcvM",
-      "duration": "PT64S"
+      "duration": "PT64S",
+      "uploadDate": "2017-02-15T06:12:01-08:00"
     }
   ]
 }

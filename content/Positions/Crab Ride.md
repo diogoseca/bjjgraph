@@ -51,7 +51,8 @@ description: "Master Crab Ride position in BJJ. Strategic guide covering turtle 
       "thumbnailUrl": "https://i.ytimg.com/vi/tsxvdEE_qCY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tsxvdEE_qCY",
       "url": "https://www.youtube.com/watch?v=tsxvdEE_qCY",
-      "duration": "PT86S"
+      "duration": "PT86S",
+      "uploadDate": "2018-01-21T16:27:18-08:00"
     }
   ]
 }

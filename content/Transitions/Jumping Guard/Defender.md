@@ -157,7 +157,8 @@ description: "How to defend against Jumping Guard in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/BSmG5ty4tHQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BSmG5ty4tHQ",
       "url": "https://www.youtube.com/watch?v=BSmG5ty4tHQ",
-      "duration": "PT267S"
+      "duration": "PT267S",
+      "uploadDate": "2019-07-09T14:37:52-07:00"
     }
   ]
 }

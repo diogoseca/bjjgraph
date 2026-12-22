@@ -51,7 +51,8 @@ description: "Master the Darce Choke in BJJ. Complete guide covering setup requi
       "thumbnailUrl": "https://i.ytimg.com/vi/ukb_hx28qsM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ukb_hx28qsM",
       "url": "https://www.youtube.com/watch?v=ukb_hx28qsM",
-      "duration": "PT74S"
+      "duration": "PT74S",
+      "uploadDate": "2019-12-01T10:42:52-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Darce Choke in BJJ. Complete guide covering setup requi
       "thumbnailUrl": "https://i.ytimg.com/vi/22EYQ2uhxQw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/22EYQ2uhxQw",
       "url": "https://www.youtube.com/watch?v=22EYQ2uhxQw",
-      "duration": "PT75S"
+      "duration": "PT75S",
+      "uploadDate": "2022-11-08T20:56:27-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Darce Choke in BJJ. Complete guide covering setup requi
       "thumbnailUrl": "https://i.ytimg.com/vi/hCiHjCbhGyE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hCiHjCbhGyE",
       "url": "https://www.youtube.com/watch?v=hCiHjCbhGyE",
-      "duration": "PT67S"
+      "duration": "PT67S",
+      "uploadDate": "2020-09-10T06:44:06-07:00"
     },
     {
       "@type": "VideoObject",
@@ -81,7 +84,8 @@ description: "Master the Darce Choke in BJJ. Complete guide covering setup requi
       "thumbnailUrl": "https://i.ytimg.com/vi/Mp7Ffm85k0A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Mp7Ffm85k0A",
       "url": "https://www.youtube.com/watch?v=Mp7Ffm85k0A",
-      "duration": "PT113S"
+      "duration": "PT113S",
+      "uploadDate": "2019-12-31T10:09:20-08:00"
     }
   ]
 }

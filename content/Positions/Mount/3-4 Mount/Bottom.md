@@ -170,7 +170,8 @@ description: "Master defensive strategies from 3-4 Mount Bottom. Complete escape
       "thumbnailUrl": "https://i.ytimg.com/vi/6YuOQKeZ0P4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6YuOQKeZ0P4",
       "url": "https://www.youtube.com/watch?v=6YuOQKeZ0P4",
-      "duration": "PT219S"
+      "duration": "PT219S",
+      "uploadDate": "2017-06-02T10:50:32-07:00"
     }
   ]
 }

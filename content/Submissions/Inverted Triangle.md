@@ -51,7 +51,8 @@ description: "Master the Inverted Triangle choke in BJJ. Complete guide covering
       "thumbnailUrl": "https://i.ytimg.com/vi/xAW3spYg9vE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xAW3spYg9vE",
       "url": "https://www.youtube.com/watch?v=xAW3spYg9vE",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2022-01-18T11:37:04-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Inverted Triangle choke in BJJ. Complete guide covering
       "thumbnailUrl": "https://i.ytimg.com/vi/i2l9Gx72DU0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/i2l9Gx72DU0",
       "url": "https://www.youtube.com/watch?v=i2l9Gx72DU0",
-      "duration": "PT25S"
+      "duration": "PT25S",
+      "uploadDate": "2023-04-21T00:30:09-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Inverted Triangle choke in BJJ. Complete guide covering
       "thumbnailUrl": "https://i.ytimg.com/vi/RCzCmK7AeVU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RCzCmK7AeVU",
       "url": "https://www.youtube.com/watch?v=RCzCmK7AeVU",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2021-05-28T15:00:25-07:00"
     }
   ]
 }

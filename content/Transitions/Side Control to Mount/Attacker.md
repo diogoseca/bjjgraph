@@ -185,7 +185,8 @@ description: "How to execute Side Control to Mount in BJJ. Attacking perspective
       "thumbnailUrl": "https://i.ytimg.com/vi/Y78snTkc7iI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Y78snTkc7iI",
       "url": "https://www.youtube.com/watch?v=Y78snTkc7iI",
-      "duration": "PT163S"
+      "duration": "PT163S",
+      "uploadDate": "2019-06-01T11:46:54-07:00"
     }
   ]
 }

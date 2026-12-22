@@ -170,7 +170,8 @@ description: "Master Leg Hook Top in BJJ. Control position from half guard top w
       "thumbnailUrl": "https://i.ytimg.com/vi/sLEo5uBwhj0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sLEo5uBwhj0",
       "url": "https://www.youtube.com/watch?v=sLEo5uBwhj0",
-      "duration": "PT150S"
+      "duration": "PT150S",
+      "uploadDate": "2021-03-21T22:00:06-07:00"
     }
   ]
 }

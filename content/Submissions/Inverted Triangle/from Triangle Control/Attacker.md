@@ -191,7 +191,8 @@ description: "Learn to execute the Inverted Triangle from Triangle Control. Step
       "thumbnailUrl": "https://i.ytimg.com/vi/sGEBKhs8_yo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sGEBKhs8_yo?start=40",
       "url": "https://www.youtube.com/watch?v=sGEBKhs8_yo",
-      "duration": "PT227S"
+      "duration": "PT227S",
+      "uploadDate": "2020-11-24T15:35:18-08:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to execute the Inverted Triangle from Triangle Control. Step
       "thumbnailUrl": "https://i.ytimg.com/vi/i2l9Gx72DU0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/i2l9Gx72DU0",
       "url": "https://www.youtube.com/watch?v=i2l9Gx72DU0",
-      "duration": "PT25S"
+      "duration": "PT25S",
+      "uploadDate": "2023-04-21T00:30:09-07:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Learn to execute the Inverted Triangle from Triangle Control. Step
       "thumbnailUrl": "https://i.ytimg.com/vi/xAW3spYg9vE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xAW3spYg9vE",
       "url": "https://www.youtube.com/watch?v=xAW3spYg9vE",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2022-01-18T11:37:04-08:00"
     }
   ]
 }

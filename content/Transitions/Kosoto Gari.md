@@ -52,7 +52,8 @@ description: "Master Kosoto Gari (Minor Outer Reap) in BJJ. Step-by-step executi
       "thumbnailUrl": "https://i.ytimg.com/vi/9nFKizOUCdI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9nFKizOUCdI",
       "url": "https://www.youtube.com/watch?v=9nFKizOUCdI",
-      "duration": "PT20S"
+      "duration": "PT20S",
+      "uploadDate": "2021-06-04T21:51:49-07:00"
     }
   ]
 }

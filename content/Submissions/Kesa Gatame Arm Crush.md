@@ -51,7 +51,8 @@ description: "Master the Kesa Gatame Arm Crush in BJJ. Complete guide covering e
       "thumbnailUrl": "https://i.ytimg.com/vi/fB7gGDIm1i8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/fB7gGDIm1i8",
       "url": "https://www.youtube.com/watch?v=fB7gGDIm1i8",
-      "duration": "PT88S"
+      "duration": "PT88S",
+      "uploadDate": "2023-01-10T19:59:26-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Kesa Gatame Arm Crush in BJJ. Complete guide covering e
       "thumbnailUrl": "https://i.ytimg.com/vi/nKITSItbeyM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nKITSItbeyM",
       "url": "https://www.youtube.com/watch?v=nKITSItbeyM",
-      "duration": "PT220S"
+      "duration": "PT220S",
+      "uploadDate": "2022-02-15T20:54:20-08:00"
     }
   ]
 }

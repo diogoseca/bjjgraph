@@ -52,7 +52,8 @@ description: "Enter the 10th Planet Jailbreak from bottom half guard. Secure the
       "thumbnailUrl": "https://i.ytimg.com/vi/j25mgRF9wE4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/j25mgRF9wE4",
       "url": "https://www.youtube.com/watch?v=j25mgRF9wE4",
-      "duration": "PT153S"
+      "duration": "PT153S",
+      "uploadDate": "2018-02-20T04:31:29-08:00"
     }
   ]
 }

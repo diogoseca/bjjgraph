@@ -12,7 +12,7 @@ Schema markup is generated automatically by Jinja2 templates during build.
 | **FAQ** | Common mistakes sections | Q&A format for featured snippets |
 | **BreadcrumbList** | All pages | Navigation hierarchy |
 | **WebPage** | All pages | Page metadata |
-| **VideoObject** (in ItemList) | Pages with curated `clips` | Film-study YouTube clips; `uploadDate` emitted only when the optional `upload_date` provenance field is present (future enrichment pass) |
+| **VideoObject** (in ItemList) | Pages with curated `clips` | Film-study YouTube clips. An item is emitted only for a clip whose `upload_date` is stored (Google requires `name`, `thumbnailUrl` and `uploadDate`); the visible Film Study section shows every clip. The date is the host's own (`scripts/enrich_clip_dates.py`), and `scripts/check_video_items.py` holds the source and the built tree |
 
 ### How Schema Is Generated
 

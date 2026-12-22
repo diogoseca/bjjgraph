@@ -165,7 +165,8 @@ description: "Defend against the Americana shoulder lock from North-South. Recog
       "thumbnailUrl": "https://i.ytimg.com/vi/qfoEZtys84k/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qfoEZtys84k",
       "url": "https://www.youtube.com/watch?v=qfoEZtys84k",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2018-10-24T21:15:26-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend against the Americana shoulder lock from North-South. Recog
       "thumbnailUrl": "https://i.ytimg.com/vi/bN9pxIdCiPU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bN9pxIdCiPU",
       "url": "https://www.youtube.com/watch?v=bN9pxIdCiPU",
-      "duration": "PT17S"
+      "duration": "PT17S",
+      "uploadDate": "2023-04-18T12:12:47-07:00"
     }
   ]
 }

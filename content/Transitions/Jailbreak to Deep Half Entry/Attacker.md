@@ -191,7 +191,8 @@ description: "How to execute Jailbreak to Deep Half Entry in BJJ. Attacking pers
       "thumbnailUrl": "https://i.ytimg.com/vi/OmFVJvajSno/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/OmFVJvajSno",
       "url": "https://www.youtube.com/watch?v=OmFVJvajSno",
-      "duration": "PT135S"
+      "duration": "PT135S",
+      "uploadDate": "2023-04-05T19:34:55-07:00"
     }
   ]
 }

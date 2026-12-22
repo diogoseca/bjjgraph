@@ -51,7 +51,8 @@ description: "Master the Kimura shoulder lock from Twister Side Control. Complet
       "thumbnailUrl": "https://i.ytimg.com/vi/hJ2dxqPNfRI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hJ2dxqPNfRI",
       "url": "https://www.youtube.com/watch?v=hJ2dxqPNfRI",
-      "duration": "PT231S"
+      "duration": "PT231S",
+      "uploadDate": "2021-06-06T13:31:22-07:00"
     }
   ]
 }

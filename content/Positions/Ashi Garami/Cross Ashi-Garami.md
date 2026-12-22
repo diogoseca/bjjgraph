@@ -51,7 +51,8 @@ description: "Master Cross Ashi-Garami position in BJJ. Strategic guide covering
       "thumbnailUrl": "https://i.ytimg.com/vi/HVc2CKdAfN0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HVc2CKdAfN0",
       "url": "https://www.youtube.com/watch?v=HVc2CKdAfN0",
-      "duration": "PT120S"
+      "duration": "PT120S",
+      "uploadDate": "2022-09-14T11:24:17-07:00"
     }
   ]
 }

@@ -197,7 +197,8 @@ description: "Execute the Meathook Entry from Rubber Guard bottom. Master the 10
       "thumbnailUrl": "https://i.ytimg.com/vi/4HRzdivWEyU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4HRzdivWEyU",
       "url": "https://www.youtube.com/watch?v=4HRzdivWEyU",
-      "duration": "PT364S"
+      "duration": "PT364S",
+      "uploadDate": "2017-07-22T18:40:55-07:00"
     }
   ]
 }

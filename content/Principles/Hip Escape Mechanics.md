@@ -158,7 +158,8 @@ description: "Use frames and coordinated hip movement to make space under a pin 
       "thumbnailUrl": "https://i.ytimg.com/vi/TjGVpKRUUWc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TjGVpKRUUWc",
       "url": "https://www.youtube.com/watch?v=TjGVpKRUUWc",
-      "duration": "PT819S"
+      "duration": "PT819S",
+      "uploadDate": "2022-04-04T09:00:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -168,7 +169,8 @@ description: "Use frames and coordinated hip movement to make space under a pin 
       "thumbnailUrl": "https://i.ytimg.com/vi/nHKXx3TDLaA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nHKXx3TDLaA",
       "url": "https://www.youtube.com/watch?v=nHKXx3TDLaA",
-      "duration": "PT756S"
+      "duration": "PT756S",
+      "uploadDate": "2020-05-24T11:00:27-07:00"
     },
     {
       "@type": "VideoObject",
@@ -178,7 +180,8 @@ description: "Use frames and coordinated hip movement to make space under a pin 
       "thumbnailUrl": "https://i.ytimg.com/vi/qnPzh_CY-Ec/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/qnPzh_CY-Ec",
       "url": "https://www.youtube.com/watch?v=qnPzh_CY-Ec",
-      "duration": "PT59S"
+      "duration": "PT59S",
+      "uploadDate": "2021-07-21T06:20:00-07:00"
     }
   ]
 }

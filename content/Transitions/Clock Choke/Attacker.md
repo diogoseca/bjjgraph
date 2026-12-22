@@ -185,7 +185,8 @@ description: "How to execute the Clock Choke in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/_qmq81d5X0M/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_qmq81d5X0M",
       "url": "https://www.youtube.com/watch?v=_qmq81d5X0M",
-      "duration": "PT119S"
+      "duration": "PT119S",
+      "uploadDate": "2012-07-10T16:31:28-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute the Clock Choke in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/1qVlaITDNGI/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1qVlaITDNGI?start=29",
       "url": "https://www.youtube.com/watch?v=1qVlaITDNGI",
-      "duration": "PT151S"
+      "duration": "PT151S",
+      "uploadDate": "2021-07-31T08:49:48-07:00"
     }
   ]
 }

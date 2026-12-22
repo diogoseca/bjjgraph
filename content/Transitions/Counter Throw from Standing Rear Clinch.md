@@ -51,7 +51,8 @@ description: "Master counter throws from standing rear clinch in BJJ. Learn late
       "thumbnailUrl": "https://i.ytimg.com/vi/K_fKMw83VMY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/K_fKMw83VMY",
       "url": "https://www.youtube.com/watch?v=K_fKMw83VMY",
-      "duration": "PT12S"
+      "duration": "PT12S",
+      "uploadDate": "2020-03-20T08:09:25-07:00"
     }
   ]
 }

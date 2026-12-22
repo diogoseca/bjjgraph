@@ -191,7 +191,8 @@ description: "Master the attacking mechanics of the Ten Finger Guillotine Variat
       "thumbnailUrl": "https://i.ytimg.com/vi/bl3qgsV-l04/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/bl3qgsV-l04",
       "url": "https://www.youtube.com/watch?v=bl3qgsV-l04",
-      "duration": "PT62S"
+      "duration": "PT62S",
+      "uploadDate": "2018-10-03T14:41:17-07:00"
     }
   ]
 }

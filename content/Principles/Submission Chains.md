@@ -157,7 +157,8 @@ description: "Connect submission entries to specific defensive responses and ret
       "description": "Submission Chains film study: Rear naked choke finishing transitions.",
       "thumbnailUrl": "https://i.ytimg.com/vi/UPDuZRb1yhU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UPDuZRb1yhU",
-      "url": "https://www.youtube.com/watch?v=UPDuZRb1yhU"
+      "url": "https://www.youtube.com/watch?v=UPDuZRb1yhU",
+      "uploadDate": "2023-02-01T11:33:52-08:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Connect submission entries to specific defensive responses and ret
       "thumbnailUrl": "https://i.ytimg.com/vi/Ehd846vFUfQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ehd846vFUfQ",
       "url": "https://www.youtube.com/watch?v=Ehd846vFUfQ",
-      "duration": "PT947S"
+      "duration": "PT947S",
+      "uploadDate": "2022-04-15T09:00:06-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Connect submission entries to specific defensive responses and ret
       "thumbnailUrl": "https://i.ytimg.com/vi/JDpqQJdktq4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JDpqQJdktq4",
       "url": "https://www.youtube.com/watch?v=JDpqQJdktq4",
-      "duration": "PT287S"
+      "duration": "PT287S",
+      "uploadDate": "2018-08-02T15:00:02-07:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Connect submission entries to specific defensive responses and ret
       "thumbnailUrl": "https://i.ytimg.com/vi/e3NL2SQZPV0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/e3NL2SQZPV0",
       "url": "https://www.youtube.com/watch?v=e3NL2SQZPV0",
-      "duration": "PT76S"
+      "duration": "PT76S",
+      "uploadDate": "2022-08-19T11:25:33-07:00"
     }
   ]
 }

@@ -170,7 +170,8 @@ description: "Defend and pass collar sleeve guard from top position. Learn grip 
       "thumbnailUrl": "https://i.ytimg.com/vi/N4M0VWhDkMA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/N4M0VWhDkMA",
       "url": "https://www.youtube.com/watch?v=N4M0VWhDkMA",
-      "duration": "PT102S"
+      "duration": "PT102S",
+      "uploadDate": "2022-08-25T15:07:57-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Defend and pass collar sleeve guard from top position. Learn grip 
       "thumbnailUrl": "https://i.ytimg.com/vi/WJ25wu9Ioks/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WJ25wu9Ioks",
       "url": "https://www.youtube.com/watch?v=WJ25wu9Ioks",
-      "duration": "PT104S"
+      "duration": "PT104S",
+      "uploadDate": "2023-04-21T05:00:24-07:00"
     }
   ]
 }

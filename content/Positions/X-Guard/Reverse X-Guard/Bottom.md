@@ -170,7 +170,8 @@ description: "Master Reverse X-Guard Bottom in BJJ. Advanced guard position with
       "thumbnailUrl": "https://i.ytimg.com/vi/dISye8G6dpU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dISye8G6dpU",
       "url": "https://www.youtube.com/watch?v=dISye8G6dpU",
-      "duration": "PT190S"
+      "duration": "PT190S",
+      "uploadDate": "2023-01-09T23:00:10-08:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Reverse X-Guard Bottom in BJJ. Advanced guard position with
       "thumbnailUrl": "https://i.ytimg.com/vi/V81JTcD_fTU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/V81JTcD_fTU",
       "url": "https://www.youtube.com/watch?v=V81JTcD_fTU",
-      "duration": "PT141S"
+      "duration": "PT141S",
+      "uploadDate": "2021-02-12T05:01:11-08:00"
     }
   ]
 }

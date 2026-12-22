@@ -51,7 +51,8 @@ description: "Master Inside Heel Hook in BJJ. Complete guide with safety protoco
       "thumbnailUrl": "https://i.ytimg.com/vi/3KAO2Ck4HRg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3KAO2Ck4HRg",
       "url": "https://www.youtube.com/watch?v=3KAO2Ck4HRg",
-      "duration": "PT52S"
+      "duration": "PT52S",
+      "uploadDate": "2017-03-17T04:50:34-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Inside Heel Hook in BJJ. Complete guide with safety protoco
       "thumbnailUrl": "https://i.ytimg.com/vi/PGQ7YYfu76Q/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PGQ7YYfu76Q",
       "url": "https://www.youtube.com/watch?v=PGQ7YYfu76Q",
-      "duration": "PT65S"
+      "duration": "PT65S",
+      "uploadDate": "2022-02-11T09:18:22-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master Inside Heel Hook in BJJ. Complete guide with safety protoco
       "thumbnailUrl": "https://i.ytimg.com/vi/sIYeSMSkqeE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sIYeSMSkqeE",
       "url": "https://www.youtube.com/watch?v=sIYeSMSkqeE",
-      "duration": "PT18S"
+      "duration": "PT18S",
+      "uploadDate": "2021-05-31T13:34:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -81,7 +84,8 @@ description: "Master Inside Heel Hook in BJJ. Complete guide with safety protoco
       "thumbnailUrl": "https://i.ytimg.com/vi/6gu-n4P9JXo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6gu-n4P9JXo",
       "url": "https://www.youtube.com/watch?v=6gu-n4P9JXo",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2022-08-08T12:30:42-07:00"
     }
   ]
 }

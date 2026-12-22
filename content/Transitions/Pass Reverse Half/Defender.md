@@ -165,7 +165,8 @@ description: "Defend against Reverse Half Guard passing in BJJ. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/wZbDX4X6ZCM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wZbDX4X6ZCM?start=51",
       "url": "https://www.youtube.com/watch?v=wZbDX4X6ZCM",
-      "duration": "PT388S"
+      "duration": "PT388S",
+      "uploadDate": "2013-04-17T22:34:38-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend against Reverse Half Guard passing in BJJ. Recognition cues
       "thumbnailUrl": "https://i.ytimg.com/vi/Lwr3lvoNfLg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Lwr3lvoNfLg?start=23",
       "url": "https://www.youtube.com/watch?v=Lwr3lvoNfLg",
-      "duration": "PT199S"
+      "duration": "PT199S",
+      "uploadDate": "2020-05-24T21:43:18-07:00"
     }
   ]
 }

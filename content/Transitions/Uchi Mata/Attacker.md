@@ -192,7 +192,8 @@ description: "How to execute Uchi Mata in BJJ. Attacking perspective with setup,
       "thumbnailUrl": "https://i.ytimg.com/vi/N9lpgFLKqvE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/N9lpgFLKqvE?start=3",
       "url": "https://www.youtube.com/watch?v=N9lpgFLKqvE",
-      "duration": "PT154S"
+      "duration": "PT154S",
+      "uploadDate": "2018-08-16T05:00:02-07:00"
     }
   ]
 }

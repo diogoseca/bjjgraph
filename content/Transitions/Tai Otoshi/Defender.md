@@ -165,7 +165,8 @@ description: "How to defend against Tai Otoshi in BJJ. Recognition cues, defensi
       "thumbnailUrl": "https://i.ytimg.com/vi/l4WmQJgbMY4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/l4WmQJgbMY4",
       "url": "https://www.youtube.com/watch?v=l4WmQJgbMY4",
-      "duration": "PT11S"
+      "duration": "PT11S",
+      "uploadDate": "2008-08-17T15:56:36-07:00"
     }
   ]
 }

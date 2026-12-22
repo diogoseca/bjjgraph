@@ -51,7 +51,8 @@ description: "Master the Technical Mount to Back Control transition in BJJ. Step
       "thumbnailUrl": "https://i.ytimg.com/vi/9bH-UvKJBf4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/9bH-UvKJBf4",
       "url": "https://www.youtube.com/watch?v=9bH-UvKJBf4",
-      "duration": "PT175S"
+      "duration": "PT175S",
+      "uploadDate": "2022-03-06T21:08:59-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Technical Mount to Back Control transition in BJJ. Step
       "thumbnailUrl": "https://i.ytimg.com/vi/AKYyWIP6qGg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AKYyWIP6qGg",
       "url": "https://www.youtube.com/watch?v=AKYyWIP6qGg",
-      "duration": "PT212S"
+      "duration": "PT212S",
+      "uploadDate": "2023-10-30T10:16:34-07:00"
     }
   ]
 }

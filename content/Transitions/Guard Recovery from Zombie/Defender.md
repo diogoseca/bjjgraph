@@ -159,7 +159,8 @@ description: "Guard Recovery from Zombie (defender): Keep a useful forearm betwe
       "thumbnailUrl": "https://i.ytimg.com/vi/lwwIfCAA7Zc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lwwIfCAA7Zc",
       "url": "https://www.youtube.com/watch?v=lwwIfCAA7Zc",
-      "duration": "PT207S"
+      "duration": "PT207S",
+      "uploadDate": "2023-02-23T05:00:36-08:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "Guard Recovery from Zombie (defender): Keep a useful forearm betwe
       "thumbnailUrl": "https://i.ytimg.com/vi/Xb4-phb4BhE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Xb4-phb4BhE",
       "url": "https://www.youtube.com/watch?v=Xb4-phb4BhE",
-      "duration": "PT251S"
+      "duration": "PT251S",
+      "uploadDate": "2016-10-12T08:11:50-07:00"
     }
   ]
 }

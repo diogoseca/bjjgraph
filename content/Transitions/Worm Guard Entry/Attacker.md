@@ -191,7 +191,8 @@ description: "How to execute Worm Guard Entry in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/wsqvp8j9H6c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wsqvp8j9H6c?start=22",
       "url": "https://www.youtube.com/watch?v=wsqvp8j9H6c",
-      "duration": "PT574S"
+      "duration": "PT574S",
+      "uploadDate": "2024-06-14T05:43:23-07:00"
     }
   ]
 }

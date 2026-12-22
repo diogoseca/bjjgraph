@@ -165,7 +165,8 @@ description: "Learn to defend and counter the Shin-to-Shin to Single Leg X-Guard
       "thumbnailUrl": "https://i.ytimg.com/vi/zFxZXlC_lTg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zFxZXlC_lTg?start=31",
       "url": "https://www.youtube.com/watch?v=zFxZXlC_lTg",
-      "duration": "PT239S"
+      "duration": "PT239S",
+      "uploadDate": "2022-03-21T16:14:47-07:00"
     }
   ]
 }

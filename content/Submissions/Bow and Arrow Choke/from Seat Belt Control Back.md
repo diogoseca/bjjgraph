@@ -51,7 +51,8 @@ description: "Master the Bow and Arrow Choke from Seat Belt back control. Learn 
       "thumbnailUrl": "https://i.ytimg.com/vi/rsrA1GOcywM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rsrA1GOcywM",
       "url": "https://www.youtube.com/watch?v=rsrA1GOcywM",
-      "duration": "PT154S"
+      "duration": "PT154S",
+      "uploadDate": "2017-09-07T19:26:51-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Bow and Arrow Choke from Seat Belt back control. Learn 
       "thumbnailUrl": "https://i.ytimg.com/vi/ejXJPx128qs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ejXJPx128qs",
       "url": "https://www.youtube.com/watch?v=ejXJPx128qs",
-      "duration": "PT28S"
+      "duration": "PT28S",
+      "uploadDate": "2015-11-22T05:23:51-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Bow and Arrow Choke from Seat Belt back control. Learn 
       "thumbnailUrl": "https://i.ytimg.com/vi/6yx5No7AKU0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6yx5No7AKU0",
       "url": "https://www.youtube.com/watch?v=6yx5No7AKU0",
-      "duration": "PT42S"
+      "duration": "PT42S",
+      "uploadDate": "2023-08-13T10:42:14-07:00"
     }
   ]
 }

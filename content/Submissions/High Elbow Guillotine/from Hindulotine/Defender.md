@@ -157,7 +157,8 @@ description: "High Elbow Guillotine from Hindulotine (defender): A support elbow
       "thumbnailUrl": "https://i.ytimg.com/vi/dyTKKiajgzQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dyTKKiajgzQ",
       "url": "https://www.youtube.com/watch?v=dyTKKiajgzQ",
-      "duration": "PT44S"
+      "duration": "PT44S",
+      "uploadDate": "2022-12-28T09:27:43-08:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "High Elbow Guillotine from Hindulotine (defender): A support elbow
       "thumbnailUrl": "https://i.ytimg.com/vi/8okq4cIHMO0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8okq4cIHMO0",
       "url": "https://www.youtube.com/watch?v=8okq4cIHMO0",
-      "duration": "PT44S"
+      "duration": "PT44S",
+      "uploadDate": "2022-07-05T15:07:32-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "High Elbow Guillotine from Hindulotine (defender): A support elbow
       "thumbnailUrl": "https://i.ytimg.com/vi/Qb8gtundzPg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Qb8gtundzPg",
       "url": "https://www.youtube.com/watch?v=Qb8gtundzPg",
-      "duration": "PT57S"
+      "duration": "PT57S",
+      "uploadDate": "2018-06-27T10:59:35-07:00"
     }
   ]
 }

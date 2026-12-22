@@ -51,7 +51,8 @@ description: "Master the Upa Escape (bridge and roll) from bottom Mount in BJJ. 
       "thumbnailUrl": "https://i.ytimg.com/vi/Ye08X4xjiUk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Ye08X4xjiUk",
       "url": "https://www.youtube.com/watch?v=Ye08X4xjiUk",
-      "duration": "PT38S"
+      "duration": "PT38S",
+      "uploadDate": "2022-02-24T20:36:42-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Upa Escape (bridge and roll) from bottom Mount in BJJ. 
       "thumbnailUrl": "https://i.ytimg.com/vi/dPZco4xC4vQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dPZco4xC4vQ",
       "url": "https://www.youtube.com/watch?v=dPZco4xC4vQ",
-      "duration": "PT68S"
+      "duration": "PT68S",
+      "uploadDate": "2020-09-10T11:31:31-07:00"
     }
   ]
 }

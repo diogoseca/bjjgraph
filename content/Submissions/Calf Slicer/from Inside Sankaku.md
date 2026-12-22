@@ -51,7 +51,8 @@ description: "Master the calf slicer from inside sankaku. Complete guide coverin
       "thumbnailUrl": "https://i.ytimg.com/vi/FDCL7MV5G7s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FDCL7MV5G7s",
       "url": "https://www.youtube.com/watch?v=FDCL7MV5G7s",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2022-06-09T21:34:45-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the calf slicer from inside sankaku. Complete guide coverin
       "thumbnailUrl": "https://i.ytimg.com/vi/6M0HvIFfc-w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/6M0HvIFfc-w",
       "url": "https://www.youtube.com/watch?v=6M0HvIFfc-w",
-      "duration": "PT119S"
+      "duration": "PT119S",
+      "uploadDate": "2022-12-17T06:57:59-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the calf slicer from inside sankaku. Complete guide coverin
       "thumbnailUrl": "https://i.ytimg.com/vi/VXmaDAUt-BU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/VXmaDAUt-BU",
       "url": "https://www.youtube.com/watch?v=VXmaDAUt-BU",
-      "duration": "PT172S"
+      "duration": "PT172S",
+      "uploadDate": "2021-09-23T07:48:41-07:00"
     }
   ]
 }

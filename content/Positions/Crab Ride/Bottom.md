@@ -170,7 +170,8 @@ description: "Master Crab Ride Bottom defense in BJJ. Complete guide covering ho
       "thumbnailUrl": "https://i.ytimg.com/vi/-S6bU0mQp1Y/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-S6bU0mQp1Y",
       "url": "https://www.youtube.com/watch?v=-S6bU0mQp1Y",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2021-07-30T20:26:33-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Crab Ride Bottom defense in BJJ. Complete guide covering ho
       "thumbnailUrl": "https://i.ytimg.com/vi/Abo6iBdWEIY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Abo6iBdWEIY",
       "url": "https://www.youtube.com/watch?v=Abo6iBdWEIY",
-      "duration": "PT122S"
+      "duration": "PT122S",
+      "uploadDate": "2011-10-05T08:56:29-07:00"
     }
   ]
 }

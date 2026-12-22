@@ -157,7 +157,8 @@ description: "Defend against the bridge-and-roll reversal from scarf hold top in
       "thumbnailUrl": "https://i.ytimg.com/vi/kJMQ90cP0g0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kJMQ90cP0g0",
       "url": "https://www.youtube.com/watch?v=kJMQ90cP0g0",
-      "duration": "PT142S"
+      "duration": "PT142S",
+      "uploadDate": "2015-10-13T23:34:59-07:00"
     }
   ]
 }

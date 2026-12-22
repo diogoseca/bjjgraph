@@ -51,7 +51,8 @@ description: "Dead Orchard Control is Nathan Orchard's high rubber-guard trap in
       "thumbnailUrl": "https://i.ytimg.com/vi/EbhWFWp-B6s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EbhWFWp-B6s",
       "url": "https://www.youtube.com/watch?v=EbhWFWp-B6s",
-      "duration": "PT81S"
+      "duration": "PT81S",
+      "uploadDate": "2021-02-16T12:48:18-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Dead Orchard Control is Nathan Orchard's high rubber-guard trap in
       "thumbnailUrl": "https://i.ytimg.com/vi/dr66s8QK9_g/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dr66s8QK9_g",
       "url": "https://www.youtube.com/watch?v=dr66s8QK9_g",
-      "duration": "PT96S"
+      "duration": "PT96S",
+      "uploadDate": "2019-09-24T04:44:08-07:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Dead Orchard Control is Nathan Orchard's high rubber-guard trap in
       "thumbnailUrl": "https://i.ytimg.com/vi/GsqBxkrlrKE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/GsqBxkrlrKE",
       "url": "https://www.youtube.com/watch?v=GsqBxkrlrKE",
-      "duration": "PT115S"
+      "duration": "PT115S",
+      "uploadDate": "2014-06-30T21:38:57-07:00"
     }
   ]
 }

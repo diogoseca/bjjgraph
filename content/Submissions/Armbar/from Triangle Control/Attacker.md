@@ -177,7 +177,8 @@ description: "Armbar from an established triangle entanglement, with attack and 
       "thumbnailUrl": "https://i.ytimg.com/vi/yrl903y9jbg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/yrl903y9jbg",
       "url": "https://www.youtube.com/watch?v=yrl903y9jbg",
-      "duration": "PT63S"
+      "duration": "PT63S",
+      "uploadDate": "2017-02-24T07:49:00-08:00"
     }
   ]
 }

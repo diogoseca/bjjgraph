@@ -53,7 +53,8 @@ description: "Master the Mount position in BJJ. Complete guide to control, submi
       "thumbnailUrl": "https://i.ytimg.com/vi/5Gxj5VQj8bc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5Gxj5VQj8bc",
       "url": "https://www.youtube.com/watch?v=5Gxj5VQj8bc",
-      "duration": "PT184S"
+      "duration": "PT184S",
+      "uploadDate": "2019-11-27T15:03:06-08:00"
     }
   ]
 }

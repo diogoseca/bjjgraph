@@ -185,7 +185,8 @@ description: "How to execute Berimbolo Entry in BJJ. Attacking perspective with 
       "thumbnailUrl": "https://i.ytimg.com/vi/kk5yC5phq5s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kk5yC5phq5s?start=21",
       "url": "https://www.youtube.com/watch?v=kk5yC5phq5s",
-      "duration": "PT222S"
+      "duration": "PT222S",
+      "uploadDate": "2022-10-02T10:46:19-07:00"
     }
   ]
 }

@@ -191,7 +191,8 @@ description: "Master hook insertion from seat belt back control. Learn systemati
       "thumbnailUrl": "https://i.ytimg.com/vi/twk68LOuCWY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/twk68LOuCWY?start=22",
       "url": "https://www.youtube.com/watch?v=twk68LOuCWY",
-      "duration": "PT142S"
+      "duration": "PT142S",
+      "uploadDate": "2020-02-27T23:42:48-08:00"
     }
   ]
 }

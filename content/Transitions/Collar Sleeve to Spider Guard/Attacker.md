@@ -191,7 +191,8 @@ description: "Execute the collar sleeve to spider guard transition. Master grip 
       "thumbnailUrl": "https://i.ytimg.com/vi/gmZKStViqNo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/gmZKStViqNo?start=39",
       "url": "https://www.youtube.com/watch?v=gmZKStViqNo",
-      "duration": "PT325S"
+      "duration": "PT325S",
+      "uploadDate": "2023-11-28T14:58:26-08:00"
     }
   ]
 }

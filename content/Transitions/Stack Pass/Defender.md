@@ -165,7 +165,8 @@ description: "How to defend against Stack Pass in BJJ. Recognition cues, defensi
       "thumbnailUrl": "https://i.ytimg.com/vi/mOvf60z4HS0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/mOvf60z4HS0",
       "url": "https://www.youtube.com/watch?v=mOvf60z4HS0",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-07-18T10:52:09-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Stack Pass in BJJ. Recognition cues, defensi
       "thumbnailUrl": "https://i.ytimg.com/vi/Y6R29wW_KrU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Y6R29wW_KrU",
       "url": "https://www.youtube.com/watch?v=Y6R29wW_KrU",
-      "duration": "PT158S"
+      "duration": "PT158S",
+      "uploadDate": "2021-08-26T23:29:20-07:00"
     }
   ]
 }

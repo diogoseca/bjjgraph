@@ -157,7 +157,8 @@ description: "Complete guide to defending the arm drag from clinch. Recognition 
       "thumbnailUrl": "https://i.ytimg.com/vi/JAik-k-lKWY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/JAik-k-lKWY",
       "url": "https://www.youtube.com/watch?v=JAik-k-lKWY",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2012-11-10T12:16:31-08:00"
     }
   ]
 }

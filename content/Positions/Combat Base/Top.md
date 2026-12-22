@@ -170,7 +170,8 @@ description: "Master Combat Base in BJJ. Essential guard passing platform with 7
       "thumbnailUrl": "https://i.ytimg.com/vi/vp3roMWi0dc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vp3roMWi0dc",
       "url": "https://www.youtube.com/watch?v=vp3roMWi0dc",
-      "duration": "PT120S"
+      "duration": "PT120S",
+      "uploadDate": "2020-03-30T18:20:46-07:00"
     }
   ]
 }

@@ -158,7 +158,8 @@ description: "Coordinate an overhook, hip angle, and stance to counter an underh
       "thumbnailUrl": "https://i.ytimg.com/vi/rM6_ocxyhng/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/rM6_ocxyhng",
       "url": "https://www.youtube.com/watch?v=rM6_ocxyhng",
-      "duration": "PT406S"
+      "duration": "PT406S",
+      "uploadDate": "2022-06-23T23:55:01-07:00"
     },
     {
       "@type": "VideoObject",
@@ -168,7 +169,8 @@ description: "Coordinate an overhook, hip angle, and stance to counter an underh
       "thumbnailUrl": "https://i.ytimg.com/vi/QzJvPmdjjFU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/QzJvPmdjjFU",
       "url": "https://www.youtube.com/watch?v=QzJvPmdjjFU",
-      "duration": "PT267S"
+      "duration": "PT267S",
+      "uploadDate": "2022-06-21T18:47:20-07:00"
     },
     {
       "@type": "VideoObject",
@@ -178,7 +180,8 @@ description: "Coordinate an overhook, hip angle, and stance to counter an underh
       "thumbnailUrl": "https://i.ytimg.com/vi/8mXBDHXrAu4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/8mXBDHXrAu4",
       "url": "https://www.youtube.com/watch?v=8mXBDHXrAu4",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2020-07-30T19:47:16-07:00"
     }
   ]
 }

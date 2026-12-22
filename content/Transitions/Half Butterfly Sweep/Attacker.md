@@ -191,7 +191,8 @@ description: "Master executing the Half Butterfly Sweep. Step-by-step guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/oyBedW2q0Qo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oyBedW2q0Qo",
       "url": "https://www.youtube.com/watch?v=oyBedW2q0Qo",
-      "duration": "PT29S"
+      "duration": "PT29S",
+      "uploadDate": "2023-09-18T20:43:49-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Master executing the Half Butterfly Sweep. Step-by-step guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/hTQ29eG4cqY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hTQ29eG4cqY",
       "url": "https://www.youtube.com/watch?v=hTQ29eG4cqY",
-      "duration": "PT38S"
+      "duration": "PT38S",
+      "uploadDate": "2018-12-24T08:01:42-08:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "Master executing the Half Butterfly Sweep. Step-by-step guide cove
       "thumbnailUrl": "https://i.ytimg.com/vi/_PJ9H2B8us8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/_PJ9H2B8us8",
       "url": "https://www.youtube.com/watch?v=_PJ9H2B8us8",
-      "duration": "PT43S"
+      "duration": "PT43S",
+      "uploadDate": "2021-11-23T06:15:05-08:00"
     }
   ]
 }

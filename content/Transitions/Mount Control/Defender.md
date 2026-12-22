@@ -165,7 +165,8 @@ description: "How to defend against Mount Control in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/2uuP147GoBk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/2uuP147GoBk",
       "url": "https://www.youtube.com/watch?v=2uuP147GoBk",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-05-03T17:17:28-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Mount Control in BJJ. Recognition cues, defe
       "thumbnailUrl": "https://i.ytimg.com/vi/pUZcLTWHAzk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pUZcLTWHAzk",
       "url": "https://www.youtube.com/watch?v=pUZcLTWHAzk",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2021-12-09T19:37:28-08:00"
     }
   ]
 }

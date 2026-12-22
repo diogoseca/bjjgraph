@@ -170,7 +170,8 @@ description: "Master offensive strategies from Modified Mount. Learn stability m
       "thumbnailUrl": "https://i.ytimg.com/vi/nbyCNkko1mE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nbyCNkko1mE",
       "url": "https://www.youtube.com/watch?v=nbyCNkko1mE",
-      "duration": "PT228S"
+      "duration": "PT228S",
+      "uploadDate": "2020-03-20T20:46:01-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master offensive strategies from Modified Mount. Learn stability m
       "thumbnailUrl": "https://i.ytimg.com/vi/d-hpSz0L-nk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/d-hpSz0L-nk",
       "url": "https://www.youtube.com/watch?v=d-hpSz0L-nk",
-      "duration": "PT278S"
+      "duration": "PT278S",
+      "uploadDate": "2015-09-27T20:40:54-07:00"
     }
   ]
 }

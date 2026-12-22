@@ -191,7 +191,8 @@ description: "Master the Spider to Lasso Guard transition from the attacker pers
       "thumbnailUrl": "https://i.ytimg.com/vi/PVNVyU6xFWk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/PVNVyU6xFWk?start=49",
       "url": "https://www.youtube.com/watch?v=PVNVyU6xFWk",
-      "duration": "PT154S"
+      "duration": "PT154S",
+      "uploadDate": "2020-03-11T18:59:51-07:00"
     }
   ]
 }

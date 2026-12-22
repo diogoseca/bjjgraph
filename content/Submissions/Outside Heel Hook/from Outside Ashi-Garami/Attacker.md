@@ -185,7 +185,8 @@ description: "Complete attacking guide for the outside heel hook from outside as
       "thumbnailUrl": "https://i.ytimg.com/vi/tLcHN042w48/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/tLcHN042w48",
       "url": "https://www.youtube.com/watch?v=tLcHN042w48",
-      "duration": "PT85S"
+      "duration": "PT85S",
+      "uploadDate": "2022-04-03T17:59:19-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "Complete attacking guide for the outside heel hook from outside as
       "thumbnailUrl": "https://i.ytimg.com/vi/m4sGDhukUmk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/m4sGDhukUmk",
       "url": "https://www.youtube.com/watch?v=m4sGDhukUmk",
-      "duration": "PT141S"
+      "duration": "PT141S",
+      "uploadDate": "2020-11-07T08:12:53-08:00"
     }
   ]
 }

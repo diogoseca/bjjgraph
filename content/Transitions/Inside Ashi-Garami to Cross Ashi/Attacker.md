@@ -197,7 +197,8 @@ description: "How to execute Inside Ashi-Garami to Cross Ashi in BJJ. Attacking 
       "thumbnailUrl": "https://i.ytimg.com/vi/lVYMMNbJjRk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/lVYMMNbJjRk",
       "url": "https://www.youtube.com/watch?v=lVYMMNbJjRk",
-      "duration": "PT71S"
+      "duration": "PT71S",
+      "uploadDate": "2020-04-17T08:41:33-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "How to execute Inside Ashi-Garami to Cross Ashi in BJJ. Attacking 
       "thumbnailUrl": "https://i.ytimg.com/vi/pxncCa02Bzo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pxncCa02Bzo",
       "url": "https://www.youtube.com/watch?v=pxncCa02Bzo",
-      "duration": "PT178S"
+      "duration": "PT178S",
+      "uploadDate": "2017-11-22T03:06:39-08:00"
     }
   ]
 }

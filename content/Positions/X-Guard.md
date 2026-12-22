@@ -52,7 +52,8 @@ description: "Master X-Guard in BJJ with comprehensive analysis covering sweeps,
       "thumbnailUrl": "https://i.ytimg.com/vi/noPXosvgzA0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/noPXosvgzA0",
       "url": "https://www.youtube.com/watch?v=noPXosvgzA0",
-      "duration": "PT83S"
+      "duration": "PT83S",
+      "uploadDate": "2022-03-16T19:30:01-07:00"
     }
   ]
 }

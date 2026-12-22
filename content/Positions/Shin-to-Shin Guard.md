@@ -51,7 +51,8 @@ description: "Master Shin-to-Shin Guard in BJJ. Complete guide covering setup, c
       "thumbnailUrl": "https://i.ytimg.com/vi/sUJIGs8Othc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/sUJIGs8Othc",
       "url": "https://www.youtube.com/watch?v=sUJIGs8Othc",
-      "duration": "PT75S"
+      "duration": "PT75S",
+      "uploadDate": "2023-01-14T07:25:03-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Shin-to-Shin Guard in BJJ. Complete guide covering setup, c
       "thumbnailUrl": "https://i.ytimg.com/vi/YV26zZARJdA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/YV26zZARJdA",
       "url": "https://www.youtube.com/watch?v=YV26zZARJdA",
-      "duration": "PT163S"
+      "duration": "PT163S",
+      "uploadDate": "2020-05-11T10:00:17-07:00"
     }
   ]
 }

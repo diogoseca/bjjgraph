@@ -191,7 +191,8 @@ description: "How to execute Kimura from Side Control in BJJ. Attacking perspect
       "thumbnailUrl": "https://i.ytimg.com/vi/g-e2ZrNsoNQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/g-e2ZrNsoNQ",
       "url": "https://www.youtube.com/watch?v=g-e2ZrNsoNQ",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2023-06-09T15:58:07-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Kimura from Side Control in BJJ. Attacking perspect
       "thumbnailUrl": "https://i.ytimg.com/vi/FYKc-hep22I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/FYKc-hep22I",
       "url": "https://www.youtube.com/watch?v=FYKc-hep22I",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2021-03-03T06:06:19-08:00"
     }
   ]
 }

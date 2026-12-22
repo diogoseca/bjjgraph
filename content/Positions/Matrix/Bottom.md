@@ -170,7 +170,8 @@ description: "Execute the Matrix back take from bottom position. Technical guide
       "thumbnailUrl": "https://i.ytimg.com/vi/NjF4195IuW0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/NjF4195IuW0",
       "url": "https://www.youtube.com/watch?v=NjF4195IuW0",
-      "duration": "PT1131S"
+      "duration": "PT1131S",
+      "uploadDate": "2021-04-09T08:30:31-07:00"
     }
   ]
 }

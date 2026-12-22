@@ -191,7 +191,8 @@ description: "How to execute Back Control Maintenance in BJJ. Attacking perspect
       "thumbnailUrl": "https://i.ytimg.com/vi/y_GjhMb6Qf8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/y_GjhMb6Qf8",
       "url": "https://www.youtube.com/watch?v=y_GjhMb6Qf8",
-      "duration": "PT25S"
+      "duration": "PT25S",
+      "uploadDate": "2017-04-29T07:59:20-07:00"
     }
   ]
 }

@@ -52,7 +52,8 @@ description: "Master the Cross Collar Choke in BJJ. Complete guide covering gi g
       "thumbnailUrl": "https://i.ytimg.com/vi/dfP-Ov8FBUo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dfP-Ov8FBUo",
       "url": "https://www.youtube.com/watch?v=dfP-Ov8FBUo",
-      "duration": "PT80S"
+      "duration": "PT80S",
+      "uploadDate": "2022-05-26T15:35:26-07:00"
     },
     {
       "@type": "VideoObject",
@@ -62,7 +63,8 @@ description: "Master the Cross Collar Choke in BJJ. Complete guide covering gi g
       "thumbnailUrl": "https://i.ytimg.com/vi/DrAxA8KUxbo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/DrAxA8KUxbo",
       "url": "https://www.youtube.com/watch?v=DrAxA8KUxbo",
-      "duration": "PT61S"
+      "duration": "PT61S",
+      "uploadDate": "2021-08-14T21:00:04-07:00"
     },
     {
       "@type": "VideoObject",
@@ -72,7 +74,8 @@ description: "Master the Cross Collar Choke in BJJ. Complete guide covering gi g
       "thumbnailUrl": "https://i.ytimg.com/vi/zSSw_fUcNxU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zSSw_fUcNxU",
       "url": "https://www.youtube.com/watch?v=zSSw_fUcNxU",
-      "duration": "PT134S"
+      "duration": "PT134S",
+      "uploadDate": "2023-09-25T21:41:26-07:00"
     },
     {
       "@type": "VideoObject",
@@ -82,7 +85,8 @@ description: "Master the Cross Collar Choke in BJJ. Complete guide covering gi g
       "thumbnailUrl": "https://i.ytimg.com/vi/ZHjfYIXgNpg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZHjfYIXgNpg",
       "url": "https://www.youtube.com/watch?v=ZHjfYIXgNpg",
-      "duration": "PT45S"
+      "duration": "PT45S",
+      "uploadDate": "2022-02-24T21:55:15-08:00"
     }
   ]
 }

@@ -52,7 +52,8 @@ description: "Master the Bicep Slicer in BJJ. Complete guide with safety protoco
       "thumbnailUrl": "https://i.ytimg.com/vi/u9bpAwBgPVo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/u9bpAwBgPVo",
       "url": "https://www.youtube.com/watch?v=u9bpAwBgPVo",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2014-01-01T13:16:59-08:00"
     },
     {
       "@type": "VideoObject",
@@ -62,7 +63,8 @@ description: "Master the Bicep Slicer in BJJ. Complete guide with safety protoco
       "thumbnailUrl": "https://i.ytimg.com/vi/1BwmKjHGaPg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/1BwmKjHGaPg",
       "url": "https://www.youtube.com/watch?v=1BwmKjHGaPg",
-      "duration": "PT74S"
+      "duration": "PT74S",
+      "uploadDate": "2018-10-16T13:32:59-07:00"
     },
     {
       "@type": "VideoObject",
@@ -72,7 +74,8 @@ description: "Master the Bicep Slicer in BJJ. Complete guide with safety protoco
       "thumbnailUrl": "https://i.ytimg.com/vi/WhRSftl4jlU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/WhRSftl4jlU",
       "url": "https://www.youtube.com/watch?v=WhRSftl4jlU",
-      "duration": "PT218S"
+      "duration": "PT218S",
+      "uploadDate": "2020-04-03T08:56:42-07:00"
     }
   ]
 }

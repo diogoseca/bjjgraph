@@ -51,7 +51,8 @@ description: "Master the Guillotine Escape to Von Flue choke in BJJ. Complete gu
       "thumbnailUrl": "https://i.ytimg.com/vi/4eVRpNHz4cc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4eVRpNHz4cc",
       "url": "https://www.youtube.com/watch?v=4eVRpNHz4cc",
-      "duration": "PT37S"
+      "duration": "PT37S",
+      "uploadDate": "2013-12-21T06:21:29-08:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Guillotine Escape to Von Flue choke in BJJ. Complete gu
       "thumbnailUrl": "https://i.ytimg.com/vi/-bmiNN7x1Uc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-bmiNN7x1Uc",
       "url": "https://www.youtube.com/watch?v=-bmiNN7x1Uc",
-      "duration": "PT167S"
+      "duration": "PT167S",
+      "uploadDate": "2022-08-19T23:01:57-07:00"
     }
   ]
 }

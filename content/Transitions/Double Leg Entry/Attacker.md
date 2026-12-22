@@ -185,7 +185,8 @@ description: "How to execute Double Leg Entry in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/maSM-KwV4AM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/maSM-KwV4AM",
       "url": "https://www.youtube.com/watch?v=maSM-KwV4AM",
-      "duration": "PT33S"
+      "duration": "PT33S",
+      "uploadDate": "2019-04-08T18:39:58-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute Double Leg Entry in BJJ. Attacking perspective with
       "thumbnailUrl": "https://i.ytimg.com/vi/wxNAEByjOoA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/wxNAEByjOoA",
       "url": "https://www.youtube.com/watch?v=wxNAEByjOoA",
-      "duration": "PT82S"
+      "duration": "PT82S",
+      "uploadDate": "2013-03-03T17:27:14-08:00"
     }
   ]
 }

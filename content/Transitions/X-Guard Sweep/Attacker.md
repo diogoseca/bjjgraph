@@ -185,7 +185,8 @@ description: "How to execute X-Guard Sweep in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/zbYb6sOYC8w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zbYb6sOYC8w",
       "url": "https://www.youtube.com/watch?v=zbYb6sOYC8w",
-      "duration": "PT53S"
+      "duration": "PT53S",
+      "uploadDate": "2016-11-05T14:56:05-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +196,8 @@ description: "How to execute X-Guard Sweep in BJJ. Attacking perspective with se
       "thumbnailUrl": "https://i.ytimg.com/vi/m-ueyJXiShY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/m-ueyJXiShY",
       "url": "https://www.youtube.com/watch?v=m-ueyJXiShY",
-      "duration": "PT126S"
+      "duration": "PT126S",
+      "uploadDate": "2016-03-09T16:47:23-08:00"
     }
   ]
 }

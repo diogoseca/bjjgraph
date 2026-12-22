@@ -191,7 +191,8 @@ description: "Learn to attack with the Breadcutter Choke from Kuzure Kesa Gatame
       "thumbnailUrl": "https://i.ytimg.com/vi/xab75xOnHqk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xab75xOnHqk?start=23",
       "url": "https://www.youtube.com/watch?v=xab75xOnHqk",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2020-09-11T11:00:11-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "Learn to attack with the Breadcutter Choke from Kuzure Kesa Gatame
       "thumbnailUrl": "https://i.ytimg.com/vi/AKfEIInO9Tk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/AKfEIInO9Tk",
       "url": "https://www.youtube.com/watch?v=AKfEIInO9Tk",
-      "duration": "PT38S"
+      "duration": "PT38S",
+      "uploadDate": "2021-11-10T06:51:17-08:00"
     }
   ]
 }

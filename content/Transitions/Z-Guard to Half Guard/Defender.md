@@ -159,7 +159,8 @@ description: "Learn to defend against the Z-Guard to Half Guard transition as th
       "thumbnailUrl": "https://i.ytimg.com/vi/h26GaRXjSHo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/h26GaRXjSHo",
       "url": "https://www.youtube.com/watch?v=h26GaRXjSHo",
-      "duration": "PT55S"
+      "duration": "PT55S",
+      "uploadDate": "2022-04-13T06:09:07-07:00"
     },
     {
       "@type": "VideoObject",
@@ -169,7 +170,8 @@ description: "Learn to defend against the Z-Guard to Half Guard transition as th
       "thumbnailUrl": "https://i.ytimg.com/vi/dOdO6xJ-TcU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/dOdO6xJ-TcU",
       "url": "https://www.youtube.com/watch?v=dOdO6xJ-TcU",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2023-10-03T18:54:36-07:00"
     }
   ]
 }

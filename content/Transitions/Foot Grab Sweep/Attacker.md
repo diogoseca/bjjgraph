@@ -197,7 +197,8 @@ description: "How to execute the Foot Grab Sweep in BJJ. Attacking perspective w
       "thumbnailUrl": "https://i.ytimg.com/vi/pF7jaKzHra0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/pF7jaKzHra0",
       "url": "https://www.youtube.com/watch?v=pF7jaKzHra0",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2022-07-03T15:39:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -207,7 +208,8 @@ description: "How to execute the Foot Grab Sweep in BJJ. Attacking perspective w
       "thumbnailUrl": "https://i.ytimg.com/vi/XJxo3E7brlk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/XJxo3E7brlk",
       "url": "https://www.youtube.com/watch?v=XJxo3E7brlk",
-      "duration": "PT113S"
+      "duration": "PT113S",
+      "uploadDate": "2022-05-10T13:37:13-07:00"
     }
   ]
 }

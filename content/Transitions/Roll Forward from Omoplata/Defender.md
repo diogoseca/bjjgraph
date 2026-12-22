@@ -157,7 +157,8 @@ description: "Complete guide to defending the Roll Forward from Omoplata. Recogn
       "thumbnailUrl": "https://i.ytimg.com/vi/Y4TxL4mDSKg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Y4TxL4mDSKg",
       "url": "https://www.youtube.com/watch?v=Y4TxL4mDSKg",
-      "duration": "PT47S"
+      "duration": "PT47S",
+      "uploadDate": "2018-10-01T22:19:28-07:00"
     }
   ]
 }

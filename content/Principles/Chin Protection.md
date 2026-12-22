@@ -157,7 +157,8 @@ description: "Chin protection makes neck access harder while your hands clear gr
       "description": "Chin Protection film study: How attackers work past the chin block.",
       "thumbnailUrl": "https://i.ytimg.com/vi/hWJYESElz-A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hWJYESElz-A",
-      "url": "https://www.youtube.com/watch?v=hWJYESElz-A"
+      "url": "https://www.youtube.com/watch?v=hWJYESElz-A",
+      "uploadDate": "2022-07-10T09:00:21-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Chin protection makes neck access harder while your hands clear gr
       "thumbnailUrl": "https://i.ytimg.com/vi/UuLU4f4NfYo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/UuLU4f4NfYo",
       "url": "https://www.youtube.com/watch?v=UuLU4f4NfYo",
-      "duration": "PT63S"
+      "duration": "PT63S",
+      "uploadDate": "2022-11-08T14:33:39-08:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Chin protection makes neck access harder while your hands clear gr
       "thumbnailUrl": "https://i.ytimg.com/vi/znAUCgUkZ8s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/znAUCgUkZ8s",
       "url": "https://www.youtube.com/watch?v=znAUCgUkZ8s",
-      "duration": "PT272S"
+      "duration": "PT272S",
+      "uploadDate": "2022-06-29T11:08:57-07:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Chin protection makes neck access harder while your hands clear gr
       "thumbnailUrl": "https://i.ytimg.com/vi/q-2iAitqDE4/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/q-2iAitqDE4",
       "url": "https://www.youtube.com/watch?v=q-2iAitqDE4",
-      "duration": "PT306S"
+      "duration": "PT306S",
+      "uploadDate": "2022-07-04T15:30:47-07:00"
     }
   ]
 }

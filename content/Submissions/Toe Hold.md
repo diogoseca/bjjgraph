@@ -52,7 +52,8 @@ description: "Master the Toe Hold leg lock in BJJ. Complete guide with safety pr
       "thumbnailUrl": "https://i.ytimg.com/vi/B_StkmaI3Nc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/B_StkmaI3Nc",
       "url": "https://www.youtube.com/watch?v=B_StkmaI3Nc",
-      "duration": "PT17S"
+      "duration": "PT17S",
+      "uploadDate": "2022-10-07T05:13:27-07:00"
     },
     {
       "@type": "VideoObject",
@@ -62,7 +63,8 @@ description: "Master the Toe Hold leg lock in BJJ. Complete guide with safety pr
       "thumbnailUrl": "https://i.ytimg.com/vi/xwaJm1Ft5lc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/xwaJm1Ft5lc",
       "url": "https://www.youtube.com/watch?v=xwaJm1Ft5lc",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2020-12-17T10:13:54-08:00"
     },
     {
       "@type": "VideoObject",
@@ -72,7 +74,8 @@ description: "Master the Toe Hold leg lock in BJJ. Complete guide with safety pr
       "thumbnailUrl": "https://i.ytimg.com/vi/BbPdLSszYt8/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/BbPdLSszYt8",
       "url": "https://www.youtube.com/watch?v=BbPdLSszYt8",
-      "duration": "PT70S"
+      "duration": "PT70S",
+      "uploadDate": "2018-02-22T09:10:59-08:00"
     },
     {
       "@type": "VideoObject",
@@ -82,7 +85,8 @@ description: "Master the Toe Hold leg lock in BJJ. Complete guide with safety pr
       "thumbnailUrl": "https://i.ytimg.com/vi/Kx8gZ3QdO8s/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Kx8gZ3QdO8s",
       "url": "https://www.youtube.com/watch?v=Kx8gZ3QdO8s",
-      "duration": "PT51S"
+      "duration": "PT51S",
+      "uploadDate": "2023-12-19T20:47:43-08:00"
     }
   ]
 }

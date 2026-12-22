@@ -165,7 +165,8 @@ description: "Defend the Arm Triangle from Side Control. Recognize crossface set
       "thumbnailUrl": "https://i.ytimg.com/vi/3nbeNMmvF-c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/3nbeNMmvF-c?start=63",
       "url": "https://www.youtube.com/watch?v=3nbeNMmvF-c",
-      "duration": "PT405S"
+      "duration": "PT405S",
+      "uploadDate": "2018-10-23T14:00:21-07:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "Defend the Arm Triangle from Side Control. Recognize crossface set
       "thumbnailUrl": "https://i.ytimg.com/vi/Fx6qjR6a_xE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Fx6qjR6a_xE",
       "url": "https://www.youtube.com/watch?v=Fx6qjR6a_xE",
-      "duration": "PT273S"
+      "duration": "PT273S",
+      "uploadDate": "2021-06-03T08:00:05-07:00"
     },
     {
       "@type": "VideoObject",
@@ -185,7 +187,8 @@ description: "Defend the Arm Triangle from Side Control. Recognize crossface set
       "thumbnailUrl": "https://i.ytimg.com/vi/Jxd9UkmU5Co/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Jxd9UkmU5Co",
       "url": "https://www.youtube.com/watch?v=Jxd9UkmU5Co",
-      "duration": "PT82S"
+      "duration": "PT82S",
+      "uploadDate": "2023-09-10T14:59:43-07:00"
     },
     {
       "@type": "VideoObject",
@@ -195,7 +198,8 @@ description: "Defend the Arm Triangle from Side Control. Recognize crossface set
       "thumbnailUrl": "https://i.ytimg.com/vi/D2vkZGTD78I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/D2vkZGTD78I",
       "url": "https://www.youtube.com/watch?v=D2vkZGTD78I",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2020-12-23T19:30:06-08:00"
     }
   ]
 }

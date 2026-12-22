@@ -197,7 +197,8 @@ description: "How to execute Triangle from Back in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/e5-wNLYzJT0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/e5-wNLYzJT0",
       "url": "https://www.youtube.com/watch?v=e5-wNLYzJT0",
-      "duration": "PT101S"
+      "duration": "PT101S",
+      "uploadDate": "2022-01-04T12:51:49-08:00"
     }
   ]
 }

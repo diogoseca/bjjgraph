@@ -51,7 +51,8 @@ description: "Master the Armbar from Back Transition in BJJ. Step-by-step guide 
       "thumbnailUrl": "https://i.ytimg.com/vi/zoVjp50nOFA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/zoVjp50nOFA",
       "url": "https://www.youtube.com/watch?v=zoVjp50nOFA",
-      "duration": "PT31S"
+      "duration": "PT31S",
+      "uploadDate": "2021-06-21T18:34:43-07:00"
     }
   ]
 }

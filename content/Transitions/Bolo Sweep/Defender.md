@@ -165,7 +165,8 @@ description: "How to defend and counter the Bolo Sweep in BJJ. Recognition cues,
       "thumbnailUrl": "https://i.ytimg.com/vi/Aab_52dRa4w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Aab_52dRa4w?start=23",
       "url": "https://www.youtube.com/watch?v=Aab_52dRa4w",
-      "duration": "PT93S"
+      "duration": "PT93S",
+      "uploadDate": "2013-03-24T14:18:18-07:00"
     }
   ]
 }

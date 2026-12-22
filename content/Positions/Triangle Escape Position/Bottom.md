@@ -164,7 +164,8 @@ description: "Master finishing the triangle from the attacking guard position in
       "thumbnailUrl": "https://i.ytimg.com/vi/M3_VDLm6PoE/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/M3_VDLm6PoE",
       "url": "https://www.youtube.com/watch?v=M3_VDLm6PoE",
-      "duration": "PT142S"
+      "duration": "PT142S",
+      "uploadDate": "2022-01-02T20:49:02-08:00"
     }
   ]
 }

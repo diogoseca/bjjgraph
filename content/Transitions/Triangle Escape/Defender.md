@@ -165,7 +165,8 @@ description: "How to defend against Triangle Escape in BJJ. Recognition cues, de
       "thumbnailUrl": "https://i.ytimg.com/vi/B4Vhf6atOBY/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/B4Vhf6atOBY",
       "url": "https://www.youtube.com/watch?v=B4Vhf6atOBY",
-      "duration": "PT144S"
+      "duration": "PT144S",
+      "uploadDate": "2020-01-12T04:27:55-08:00"
     }
   ]
 }

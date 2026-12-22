@@ -171,7 +171,8 @@ description: "Master Z-Guard Bottom position in BJJ. Complete guide covering kne
       "thumbnailUrl": "https://i.ytimg.com/vi/L6X-zOwKKCw/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/L6X-zOwKKCw",
       "url": "https://www.youtube.com/watch?v=L6X-zOwKKCw",
-      "duration": "PT218S"
+      "duration": "PT218S",
+      "uploadDate": "2020-08-12T16:42:55-07:00"
     },
     {
       "@type": "VideoObject",
@@ -181,7 +182,8 @@ description: "Master Z-Guard Bottom position in BJJ. Complete guide covering kne
       "thumbnailUrl": "https://i.ytimg.com/vi/j2Yo87312cg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/j2Yo87312cg",
       "url": "https://www.youtube.com/watch?v=j2Yo87312cg",
-      "duration": "PT765S"
+      "duration": "PT765S",
+      "uploadDate": "2019-08-21T07:20:06-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master the Kimura from Knee Shield Half Guard. Complete guide to s
       "thumbnailUrl": "https://i.ytimg.com/vi/vLCPsXBLbyk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/vLCPsXBLbyk",
       "url": "https://www.youtube.com/watch?v=vLCPsXBLbyk",
-      "duration": "PT147S"
+      "duration": "PT147S",
+      "uploadDate": "2023-05-28T16:10:40-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master the Kimura from Knee Shield Half Guard. Complete guide to s
       "thumbnailUrl": "https://i.ytimg.com/vi/EDAqI3pSOTU/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/EDAqI3pSOTU",
       "url": "https://www.youtube.com/watch?v=EDAqI3pSOTU",
-      "duration": "PT230S"
+      "duration": "PT230S",
+      "uploadDate": "2020-12-21T12:39:22-08:00"
     },
     {
       "@type": "VideoObject",
@@ -71,7 +73,8 @@ description: "Master the Kimura from Knee Shield Half Guard. Complete guide to s
       "thumbnailUrl": "https://i.ytimg.com/vi/5F3ZM01oPVo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/5F3ZM01oPVo",
       "url": "https://www.youtube.com/watch?v=5F3ZM01oPVo",
-      "duration": "PT41S"
+      "duration": "PT41S",
+      "uploadDate": "2022-01-12T04:56:02-08:00"
     },
     {
       "@type": "VideoObject",
@@ -81,7 +84,8 @@ description: "Master the Kimura from Knee Shield Half Guard. Complete guide to s
       "thumbnailUrl": "https://i.ytimg.com/vi/oZFPOBuz_w0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/oZFPOBuz_w0",
       "url": "https://www.youtube.com/watch?v=oZFPOBuz_w0",
-      "duration": "PT75S"
+      "duration": "PT75S",
+      "uploadDate": "2023-06-05T06:00:38-07:00"
     }
   ]
 }

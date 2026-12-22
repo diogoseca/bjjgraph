@@ -157,7 +157,8 @@ description: "How to prevent and defend the Transition to Shoulder of Justice fr
       "thumbnailUrl": "https://i.ytimg.com/vi/kYcMvSDftVo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kYcMvSDftVo?start=17",
       "url": "https://www.youtube.com/watch?v=kYcMvSDftVo",
-      "duration": "PT187S"
+      "duration": "PT187S",
+      "uploadDate": "2012-09-08T14:39:08-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "How to prevent and defend the Transition to Shoulder of Justice fr
       "thumbnailUrl": "https://i.ytimg.com/vi/nP9qNUwpRO0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/nP9qNUwpRO0",
       "url": "https://www.youtube.com/watch?v=nP9qNUwpRO0",
-      "duration": "PT125S"
+      "duration": "PT125S",
+      "uploadDate": "2022-03-31T11:59:23-07:00"
     }
   ]
 }

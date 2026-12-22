@@ -165,7 +165,8 @@ description: "Defend against the backstep from deep half guard bottom. Recogniti
       "thumbnailUrl": "https://i.ytimg.com/vi/aR7AKMKyd9w/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aR7AKMKyd9w",
       "url": "https://www.youtube.com/watch?v=aR7AKMKyd9w",
-      "duration": "PT27S"
+      "duration": "PT27S",
+      "uploadDate": "2016-11-04T08:59:36-07:00"
     }
   ]
 }

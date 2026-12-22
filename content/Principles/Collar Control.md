@@ -157,7 +157,8 @@ description: "Collar control uses gi grips to influence posture, maintain connec
       "description": "Collar Control film study: Collar choke control: less arms, more body.",
       "thumbnailUrl": "https://i.ytimg.com/vi/IeVNnGvIlpk/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/IeVNnGvIlpk",
-      "url": "https://www.youtube.com/watch?v=IeVNnGvIlpk"
+      "url": "https://www.youtube.com/watch?v=IeVNnGvIlpk",
+      "uploadDate": "2022-08-17T10:54:29-07:00"
     },
     {
       "@type": "VideoObject",
@@ -167,7 +168,8 @@ description: "Collar control uses gi grips to influence posture, maintain connec
       "thumbnailUrl": "https://i.ytimg.com/vi/X93MdMlmrUg/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/X93MdMlmrUg",
       "url": "https://www.youtube.com/watch?v=X93MdMlmrUg",
-      "duration": "PT77S"
+      "duration": "PT77S",
+      "uploadDate": "2023-05-19T22:15:02-07:00"
     },
     {
       "@type": "VideoObject",
@@ -177,7 +179,8 @@ description: "Collar control uses gi grips to influence posture, maintain connec
       "thumbnailUrl": "https://i.ytimg.com/vi/P5SeCRensWQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/P5SeCRensWQ",
       "url": "https://www.youtube.com/watch?v=P5SeCRensWQ",
-      "duration": "PT930S"
+      "duration": "PT930S",
+      "uploadDate": "2020-04-13T06:15:00-07:00"
     },
     {
       "@type": "VideoObject",
@@ -187,7 +190,8 @@ description: "Collar control uses gi grips to influence posture, maintain connec
       "thumbnailUrl": "https://i.ytimg.com/vi/Y2XDKeuSOA0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Y2XDKeuSOA0",
       "url": "https://www.youtube.com/watch?v=Y2XDKeuSOA0",
-      "duration": "PT657S"
+      "duration": "PT657S",
+      "uploadDate": "2021-05-15T09:00:10-07:00"
     }
   ]
 }

@@ -51,7 +51,8 @@ description: "Master Spider Guard in BJJ. Strategic guide covering sleeve contro
       "thumbnailUrl": "https://i.ytimg.com/vi/D-VuUJqNDZc/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/D-VuUJqNDZc",
       "url": "https://www.youtube.com/watch?v=D-VuUJqNDZc",
-      "duration": "PT216S"
+      "duration": "PT216S",
+      "uploadDate": "2021-07-06T10:28:16-07:00"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +62,8 @@ description: "Master Spider Guard in BJJ. Strategic guide covering sleeve contro
       "thumbnailUrl": "https://i.ytimg.com/vi/aXTKuGGfwOs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/aXTKuGGfwOs",
       "url": "https://www.youtube.com/watch?v=aXTKuGGfwOs",
-      "duration": "PT60S"
+      "duration": "PT60S",
+      "uploadDate": "2023-09-07T09:39:39-07:00"
     }
   ]
 }

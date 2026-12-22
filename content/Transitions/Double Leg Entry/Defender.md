@@ -165,7 +165,8 @@ description: "How to defend against Double Leg Entry in BJJ. Recognition cues, d
       "thumbnailUrl": "https://i.ytimg.com/vi/Io79xaXZx_c/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Io79xaXZx_c?start=22",
       "url": "https://www.youtube.com/watch?v=Io79xaXZx_c",
-      "duration": "PT56S"
+      "duration": "PT56S",
+      "uploadDate": "2020-03-04T10:01:37-08:00"
     },
     {
       "@type": "VideoObject",
@@ -175,7 +176,8 @@ description: "How to defend against Double Leg Entry in BJJ. Recognition cues, d
       "thumbnailUrl": "https://i.ytimg.com/vi/iPZ2ZB0A1Fs/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/iPZ2ZB0A1Fs",
       "url": "https://www.youtube.com/watch?v=iPZ2ZB0A1Fs",
-      "duration": "PT85S"
+      "duration": "PT85S",
+      "uploadDate": "2019-10-09T18:13:24-07:00"
     }
   ]
 }

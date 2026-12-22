@@ -185,7 +185,8 @@ description: "Learn to finish the rear naked choke from standing back control. S
       "thumbnailUrl": "https://i.ytimg.com/vi/Sb-atqD_TqQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/Sb-atqD_TqQ",
       "url": "https://www.youtube.com/watch?v=Sb-atqD_TqQ",
-      "duration": "PT54S"
+      "duration": "PT54S",
+      "uploadDate": "2018-06-09T08:27:40-07:00"
     }
   ]
 }

@@ -170,7 +170,8 @@ description: "Master Lasso Guard from bottom position. Learn sweep mechanics, su
       "thumbnailUrl": "https://i.ytimg.com/vi/ZPfD3rgEYmM/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZPfD3rgEYmM",
       "url": "https://www.youtube.com/watch?v=ZPfD3rgEYmM",
-      "duration": "PT1045S"
+      "duration": "PT1045S",
+      "uploadDate": "2025-08-09T16:49:20-07:00"
     }
   ]
 }

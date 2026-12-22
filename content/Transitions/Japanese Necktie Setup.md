@@ -51,7 +51,8 @@ description: "Master the Japanese Necktie Setup from Front Headlock in BJJ. Step
       "thumbnailUrl": "https://i.ytimg.com/vi/ZDv7G8DYrx0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/ZDv7G8DYrx0",
       "url": "https://www.youtube.com/watch?v=ZDv7G8DYrx0",
-      "duration": "PT109S"
+      "duration": "PT109S",
+      "uploadDate": "2011-07-24T13:51:10-07:00"
     }
   ]
 }

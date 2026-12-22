@@ -170,7 +170,8 @@ description: "Master body triangle from bottom perspective. Powerful leg control
       "thumbnailUrl": "https://i.ytimg.com/vi/TFKAmteeVIA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/TFKAmteeVIA",
       "url": "https://www.youtube.com/watch?v=TFKAmteeVIA",
-      "duration": "PT186S"
+      "duration": "PT186S",
+      "uploadDate": "2023-09-22T09:00:33-07:00"
     }
   ]
 }

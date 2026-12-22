@@ -165,7 +165,8 @@ description: "How to defend against the Balloon Sweep in BJJ. Recognition cues, 
       "thumbnailUrl": "https://i.ytimg.com/vi/kzleVlgyxJQ/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/kzleVlgyxJQ",
       "url": "https://www.youtube.com/watch?v=kzleVlgyxJQ",
-      "duration": "PT161S"
+      "duration": "PT161S",
+      "uploadDate": "2024-05-30T15:00:34-07:00"
     }
   ]
 }

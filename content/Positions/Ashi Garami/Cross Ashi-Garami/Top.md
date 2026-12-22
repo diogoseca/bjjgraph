@@ -170,7 +170,8 @@ description: "Master Cross Ashi-Garami from top position. Outside leg entangleme
       "thumbnailUrl": "https://i.ytimg.com/vi/RbuQjr3-F2I/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/RbuQjr3-F2I",
       "url": "https://www.youtube.com/watch?v=RbuQjr3-F2I",
-      "duration": "PT290S"
+      "duration": "PT290S",
+      "uploadDate": "2025-04-09T13:00:15-07:00"
     },
     {
       "@type": "VideoObject",
@@ -180,7 +181,8 @@ description: "Master Cross Ashi-Garami from top position. Outside leg entangleme
       "thumbnailUrl": "https://i.ytimg.com/vi/HVc2CKdAfN0/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/HVc2CKdAfN0",
       "url": "https://www.youtube.com/watch?v=HVc2CKdAfN0",
-      "duration": "PT120S"
+      "duration": "PT120S",
+      "uploadDate": "2022-09-14T11:24:17-07:00"
     }
   ]
 }

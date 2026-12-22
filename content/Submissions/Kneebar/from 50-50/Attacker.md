@@ -191,7 +191,8 @@ description: "How to execute Kneebar from 50-50 in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/-5BXaxHLsyo/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/-5BXaxHLsyo",
       "url": "https://www.youtube.com/watch?v=-5BXaxHLsyo",
-      "duration": "PT97S"
+      "duration": "PT97S",
+      "uploadDate": "2019-10-22T07:02:10-07:00"
     },
     {
       "@type": "VideoObject",
@@ -201,7 +202,8 @@ description: "How to execute Kneebar from 50-50 in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/4DMk3pavYFA/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/4DMk3pavYFA",
       "url": "https://www.youtube.com/watch?v=4DMk3pavYFA",
-      "duration": "PT126S"
+      "duration": "PT126S",
+      "uploadDate": "2022-03-05T05:58:53-08:00"
     },
     {
       "@type": "VideoObject",
@@ -211,7 +213,8 @@ description: "How to execute Kneebar from 50-50 in BJJ. Attacking perspective wi
       "thumbnailUrl": "https://i.ytimg.com/vi/hn5ts5EWZ1A/hqdefault.jpg",
       "embedUrl": "https://www.youtube.com/embed/hn5ts5EWZ1A",
       "url": "https://www.youtube.com/watch?v=hn5ts5EWZ1A",
-      "duration": "PT17S"
+      "duration": "PT17S",
+      "uploadDate": "2023-10-15T15:42:18-07:00"
     }
   ]
 }
